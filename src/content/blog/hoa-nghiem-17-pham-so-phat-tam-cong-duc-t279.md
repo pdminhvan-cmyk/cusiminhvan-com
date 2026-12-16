@@ -127,9 +127,9 @@ Bài kệ dài khép lại bằng lời khuyên giản dị: muốn diệt khổ
 <!-- VIETLAI:START -->
 ## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phần này đi lần lượt qua **toàn bộ 38 đoạn kinh** mà bài phụ trách (quyển 17, CBETA T10 no. 279, 0089a04–0095a15), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ trách (quyển 17, CBETA T10 no. 279, 0089a04–0095a15), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/38 · quyển 17 · văn xuôi
+### Đoạn 1/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">初發心功德品第十七</span></p>
@@ -153,13 +153,22 @@ Các mục kinh liệt kê (theo bản Việt):
 9. một phần dụ
 10. nhẫn đến chẳng bằng một phần ưu ba ni sa đà.
 
-### Đoạn 2/38 · quyển 17 · văn xuôi
+### Đoạn 2/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">天帝言：</span></p>
-<p class="viet">Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trọn trăm kiếp, rồi sau đó dạy họ đều tu thập thiện. Cúng dường như vậy trọn trăm ngàn kiếp rồi dạy trụ tứ vô lượng tâm. Cúng dường trọn ức kiếp rồi dạy trụ tứ vô sắc định. Cúng dường trọn trăm ức kiếp rồi dạy trụ quả Tu Ðà Hoàn. Cúng dường trọn ngàn ức kiếp, rồi dạy trụ quả A La Hán. Cúng dường trọn trăm ngàn na do tha ức kiếp, rồi dạy trụ Bích Chi Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trọn trăm kiếp, rồi sau đó dạy họ đều tu thập thiện. Cúng dường như vậy trọn trăm ngàn kiếp rồi dạy trụ tứ vô lượng tâm. Cúng dường trọn ức kiếp rồi dạy trụ tứ vô sắc định. Cúng dường trọn trăm ức kiếp rồi dạy trụ quả Tu Ðà Hoàn. Cúng dường trọn ngàn ức kiếp, rồi dạy trụ quả A La Hán. Cúng dường trọn trăm ngàn na do tha ức kiếp, rồi dạy trụ Bích Chi Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0089a13–0089a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trọn trăm kiếp, rồi sau đó dạy họ đều tu thập thiện.
+2. Cúng dường như vậy trọn trăm ngàn kiếp rồi dạy trụ tứ vô lượng tâm.
+3. Cúng dường trọn ức kiếp rồi dạy trụ tứ vô sắc định.
+4. Cúng dường trọn trăm ức kiếp rồi dạy trụ quả Tu Ðà Hoàn.
+5. Cúng dường trọn ngàn ức kiếp, rồi dạy trụ quả A La Hán.
+6. Cúng dường trọn trăm ngàn na do tha ức kiếp, rồi dạy trụ Bích Chi Phật.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -174,11 +183,25 @@ Các mục kinh liệt kê (theo bản Việt):
 9. một phần dụ
 10. nhẫn đến chẳng bằng một phần ưu ba ni sa đà.
 
-### Đoạn 3/38 · quyển 17 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trọn trăm kiếp, rồi sau đó dạy họ đều tu thập thiện.
+2. Cúng dường như vậy trọn ngàn kiếp rồi dạy tứ thiền.
+3. Cúng dường như vậy trọn trăm ngàn kiếp rồi dạy tứ vô lượng tâm.
+4. Cúng dường trọn ức kiếp rồi dạy trụ tứ vô sắc định.
+5. Cúng dường trọn trăm ức kiếp rồi dạy trụ quả Tu Ðà Hoàn.
+6. Cúng dường trọn ngàn ức kiếp rồi dạy trụ quả Tư Ðà Hàm.
+7. Cúng dường trọn trăm ngàn ức kiếp, rồi dạy trụ quả A Na Hàm.
+8. Cúng dường trọn trăm ngàn na do tha ức kiếp, rồi dạy trụ Bích Chi Phật.
+
+### Đoạn 3/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">天帝言：</span></p>
-<p class="viet">Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trọn trăm kiếp, rồi sau đó dạy họ đều tu thập thiện. Cúng dường như vậy trọn ngàn kiếp rồi dạy tứ thiền. Cúng dường như vậy trọn trăm ngàn kiếp rồi dạy tứ vô lượng tâm. Cúng dường trọn ức kiếp rồi dạy trụ tứ vô sắc định. Cúng dường trọn trăm ức kiếp rồi dạy trụ quả Tu Ðà Hoàn. Cúng dường trọn ngàn ức kiếp rồi dạy trụ quả Tư Ðà Hàm. Cúng dường trọn trăm ngàn ức kiếp, rồi dạy trụ quả A Na Hàm. Cúng dường trọn trăm ngàn na do tha ức kiếp, rồi dạy trụ Bích Chi Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Này Phật tử! Cứ theo ý của ông, công đức của người này có nhiều chăng?</p>
+<p class="viet">Thiên Ðế thưa: "Công đức của người này chỉ có Phật là biết được thôi."</p>
+<p class="viet">Pháp Huệ Bồ Tát nói: "Này Phật tử! Công đức của người này đem so với công đức của Bồ Tát sơ phát tâm chẳng bằng một phần trăm, nhẫn đến chẳng bằng một phần ưu ba ni sa đà.</p>
+<p class="viet">Tại sao thế? Này Phật tử! Tất cả chư Phật lúc sơ phát tâm, chẳng phải chỉ vì đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trải qua trăm kiếp, nhẫn đến trăm ngàn na do tha kiếp mà phát bồ đề tâm. Cũng chẳng phải chỉ vì giáo hóa những chúng sanh ấy tu ngũ giới, thập thiện, tứ thiền, tứ không, nhẫn đến khiến trụ nơi quả A La Hán và Bích Chi Phật mà phát bồ đề tâm. Chính là vì khiến Chủng tánh Như Lai chẳng dứt, vì đầy khắp tất cả thế giới, vì độ thoát tất cả chúng sanh trong tất cả thế giới, vì biết rõ cả sự thành hoại của tất cả thế giới, vì biết rõ chúng sanh cấu tịnh trong tất cả thế giới, vì biết rõ sở thích, phiền não, tập khí của tất cả chúng sanh, vì biết rõ sự chết đây sanh kia của tất cả chúng sanh, vì biết rõ căn tánh phương tiện của tất cả chúng sanh, vì biết rõ tâm hành của tất cả chúng sanh, vì trí biết rõ tam thế chúng sanh, vì biết rõ cảnh giới bình đẳng của tất cả Phật, vì những điều trên đây mà phát tâm vô thượng bồ đề.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0089a29–0089b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -205,7 +228,7 @@ Các mục kinh liệt kê (theo bản Việt):
 19. vì biết rõ cảnh giới bình đẳng của tất cả Phật
 20. vì những điều trên đây mà phát tâm vô thượng bồ đề.
 
-### Đoạn 4/38 · quyển 17 · văn xuôi
+### Đoạn 4/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
@@ -215,22 +238,24 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0089b19–0089c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/38 · quyển 17 · văn xuôi
+### Đoạn 5/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Lại ví dụ: giả sử có người trong khoảng một niệm có thể biết kiếp số thành hoại trong vô số thế giới ở phương Ðông, cứ niệm niệm biết như vậy trọn vô số kiếp.</p>
 <p class="viet">Người thứ hai trong khoảng một niệm có thể biết tất cả kiếp số của người thứ nhứt đã biết trong vô số kiếp, rồi niệm niệm biết như vậy trọn vô số kiếp.</p>
 <p class="viet">Cứ tuần tự tăng lên đến người thứ mười, chín phương kia cũng như vậy.</p>
-<p class="viet">Thế là có cả thảy trăm người. Kiếp số thành hoại của tất cả thế giới trong mười phương qua sự hiểu biết của trăm người này, còn có thể biết được ngằn mé. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Thế là có cả thảy trăm người. Kiếp số thành hoại của tất cả thế giới trong mười phương qua sự hiểu biết của trăm người này, còn có thể biết được ngằn mé. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0089c12–0090a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/38 · quyển 17 · văn xuôi
+### Đoạn 6/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Nghĩa là muốn biết kiếp dài tức là kiếp ngắn, ngắn tức là dài, dài ngắn bình đẳng, một kiếp bình đẳng với vô số kiếp, vô số với một củng vậy, kiếp có Phật bình đẳng với kiếp không Phật, không với có cũng vậy, trong kiếp một Phật có bất khả thuyết Phật, trong kiếp bất khả thuyết Phật có một Phật, hữu lượng kiếp bình đẳng với vô lượng kiếp, vô lượng kiếp bình đẳng với hữu lượng kiếp, hữu tận kiếp bình đẳng với vô tận kiếp, vô tận với hữu tận cũng vậy, bất khả thuyết kiếp bình đẳng với một niệm, một niệm bình đẳng với bất khả thuyết kiếp, tất cả kiếp vào phi kiếp, phi kiếp vào tất cả kiếp. Vì muốn trong một niệm biết hết kiếp số thành hoại của tất cả thế giới trong ba thời quá khứ, vị lai và hiện tại, nên phát tâm vô thượng bồ đề. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ðây gọi là sơ phát tâm đại thệ trang nghiêm trí thần thông rõ biết tất cả kiếp.</p>
+<p class="viet">Lại ví dụ: "Giả sử có người, trong khoảng một niệm có thể biết những tri giải sai biệt của tất cả chúng sanh trong vô số thế giới ở phương Ðông. Niệm niệm biết rõ như vậy mãn vô số kiếp.</p>
+<p class="viet">Người thứ hai trong khoảng một niệm có thể biết những tri giải của tất cả chúng sanh mà người thứ nhứt đã biết trọn vô số kiếp. Lần lượt tuần tự đến người thứ mười. Chín phương kia cũng đều như vậy. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090a06–0090b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -283,63 +308,65 @@ Các mục kinh liệt kê (theo bản Việt):
 45. tùy nhân khởi giải
 46. tùy duyên khởi giải.
 
-### Đoạn 7/38 · quyển 17 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0090b05–0090b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 8/38 · quyển 17 · văn xuôi
+### Đoạn 7/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Vì muốn được như trên đây mà Bồ Tát phát tâm vô thượng chắnh đẳng chánh giác.</p>
 <p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm, có thể biết căn tánh sai biệt của tất cả chúng sanh trong vô số thế giới phương Ðông, niệm niệm biết như vậy trọn vô số kiếp.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0090b05–0090b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 8/37 · quyển 17 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Người thứ hai, trong một niệm, có thể rõ biết tất cả sự biết về căn tánh chúng sanh trọn vô số kiếp của người thứ nhứt.</p>
-<p class="viet">Lần lượt tuần tự đến người thứ mười. Chín phương kia cũng đều như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lần lượt tuần tự đến người thứ mười. Chín phương kia cũng đều như vậy.</p>
+<p class="viet">Những căn tánh sai biệt của bao nhiêu chúng sanh trong bao nhiêu thế giới của trăm người đó rõ biết trọn vô số kiếp, còn có thể biết được ngằn mé.</p>
+<p class="viet">Công đức căn lành của Bồ Tát sơ phát tâm, không ai có thể biết được ngằn mé.</p>
+<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải chỉ vì biết bao nhiêu căn tánh đó, mà chính vì muốn biết rõ trọn vẹn những căn tánh sai biệt của tất cả chúng sanh trong tất cả thế giới. Nói rộng ra, nhẫn đến muốn biết trọn vẹn tất cả lưới căn tánh mà Bồ Tát phát tâm vô thượng bồ đề.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090b17–0090b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/38 · quyển 17 · văn xuôi
+### Đoạn 9/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Công đức căn lành của Bồ Tát sơ phát tâm, không ai có thể biết được ngằn mé.</p>
-<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải chỉ vì biết bao nhiêu căn tánh đó, mà chính vì muốn biết rõ trọn vẹn những căn tánh sai biệt của tất cả chúng sanh trong tất cả thế giới. Nói rộng ra, nhẫn đến muốn biết trọn vẹn tất cả lưới căn tánh mà Bồ Tát phát tâm vô thượng bồ đề.</p>
 <p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm có thể biết những chỗ sở thích của những chúng sanh trong vô số thế giới ở phương Ðông, niệm niệm biết như vậy trọn vô số kiếp. Tuần tự nới rộng đến người thứ mười. Chín phương kia cũng đều như vậy. Chỗ sở thích của thập phương chúng sanh này còn có thể biết được ngằn mé.</p>
+<p class="viet">Công đức thiện căn của Bồ Tát sơ phát tâm, không ai có thể biết được ngằn mé.</p>
+<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải vì chỉ để biết chừng ấy sở thích của bao nhiêu chúng sanh đó, mà chính là vì muốn biết tất cả sở thích của tất cả chúng sanh trong tất cả thế giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090b28–0090c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/38 · quyển 17 · văn xuôi
+### Đoạn 10/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Công đức thiện căn của Bồ Tát sơ phát tâm, không ai có thể biết được ngằn mé.</p>
-<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải vì chỉ để biết chừng ấy sở thích của bao nhiêu chúng sanh đó, mà chính là vì muốn biết tất cả sở thích của tất cả chúng sanh trong tất cả thế giới.</p>
-<p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm có thể biết những phương tiện của những chúng sanh trong vô số thế giới ở phương Ðông. Tuần tự nới rộng như vậy nhẫn đến người thứ mười. Chín phương kia cũng đều như vậy. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Những loại phương tiện cùng thập phương chúng sanh đó còn có thể biết được ngằn mé.</p>
+<p class="viet">Công đức căn lành của Bồ Tát sơ phát tâm không ai có thể biết được ngằn mé.</p>
+<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải vì để biết bao nhiêu phương tiện của thập phương chúng sanh đó, mà chính là để biết trọn vẹn những phương tiện của tất cả chúng sanh trong tất cả thế giới.</p>
+<p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm có thể biết những tâm sai biệt của những chúng sanh trong vô số thế giới ở phương Ðông. Nới rộng nhẫn đến những tâm sai biệt của những chúng sanh trong thập phương thế giới, còn có thể biết ngằn mé. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090c09–0090c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 11/38 · quyển 17 · văn xuôi
+### Đoạn 11/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Công đức căn lành của Bồ Tát sơ phát tâm, không ai có thể biết được ngằn mé.</p>
-<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải chỉ vì để biết ngần ấy tâm sai biệt, mà chính vì để biết trọn vẹn những tâm sai biệt của tất cả chúng sanh trong tất cả thế giới.</p>
-<p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm có thể biết những nghiệp sai biệt của những chúng sanh trong vô số thế giới ở phương Ðông. Nới rộng nhẫn đến những nghiệp sai biệt của những chúng sanh trong thập phương thế giới, còn có thể biết ngằn mé. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
+<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải chỉ vì để biết những nghiệp sai biệt của bao nhiêu chúng sanh đó, mà chính là vì để biết rõ trọn vẹn những nghiệp sai biệt của tất cả chúng sanh trong tất cả thế giới và cả tam thế.</p>
+<p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm, có thể biết những phiền não của chúng sanh trong vô số thế giới ở phương Ðông. Lần lượt nới rộng nói đến người thứ mười và chín phương kia, còn có thể biết được ngằn mé. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090c25–0091a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/38 · quyển 17 · văn xuôi
+### Đoạn 12/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Muốn biết trọn vẹn tham phần, sân phần, si phần và đẳng phần phiền não, để dứt căn bổn phiền não.</p>
-<p class="viet">Muốn biết trọn vẹn ngã phiền não, ngã sở phiền não, ngã mạn phiền não, để giác ngộ hết tất cả phiền não.</p>
-<p class="viet">Muốn biết trọn vẹn từ điên đảo phân biệt sanh ra căn bổn phiền não, tùy phiền não, nhơn thân kiến sanh sáu mươi hai kiến chấp, để điều phục tất cả phiền não.</p>
-<p class="viet">Muốn biết trọn vẹn cái phiền não, chướng phiền não, để phát tâm đại bi, tâm cứu hộ dứt tất cả phiền não khiến tất cả trí tánh thanh tịnh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Muốn biết trọn vẹn cái phiền não, chướng phiền não, để phát tâm đại bi, tâm cứu hộ dứt tất cả phiền não khiến tất cả trí tánh thanh tịnh.</p>
+<p class="viet">Vì muốn được như vậy mà Bồ Tát phát tâm vô thượng bồ đề.</p>
+<p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm đem các thứ thượng vị ẩm thực, y phục, hoa hương, phan lọng, tăng già lam, cung điện thượng diệu, màn trướng báu, những tòa sư tử trang nghiêm và những diệu bửu cung kính cúng dường vô số chư Phật phương Ðông và những chúng sanh trong vô số thế giới, luôn trọn vô số kiếp và cũng khuyên những chúng sanh đó đồng cúng dường Phật. Ðến khi chư Phật nhập diệt đều xây tháp cao rộng trang nghiêm để thờ xá lợi và hình tượng của Phật trọn vô số kiếp. Chín phương kia cũng đều như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0091a20–0091b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -356,14 +383,14 @@ Các mục kinh liệt kê (theo bản Việt):
 9. những tòa sư tử trang nghiêm và những diệu bửu cung kính cúng dường vô số chư Phật phương Ðông và những chúng sanh trong vô số thế giới
 10. luôn trọn vô số kiếp và cũng khuyên những chúng sanh đó đồng cúng dường Phật. Ðến khi chư Phật nhập diệt đều xây tháp cao rộng trang nghiêm để thờ xá lợi và hình tượng của Phật trọn vô số kiếp. Chín phương kia cũng đều như vậy.
 
-### Đoạn 13/38 · quyển 17 · văn xuôi
+### Đoạn 13/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">天帝言：</span></p>
-<p class="viet">Này Phật tử! Công đức của người trên đây, theo ý ông, có nhiều chăng?</p>
 <p class="viet">Thiên Ðế thưa: "Công đức đó chỉ có Ðức Phật là biết được thôi".</p>
 <p class="viet">Pháp Huệ Bồ Tát nói: "Công đức đem sánh với công đức của Bồ Tát sơ phát tâm không bằng một phần trăm, nhẫn đến chẳng bằng một phần ưu ba ni sa đà.</p>
-<p class="viet">Nới rộng như thế tuần tự đến người thứ mười. Công đức cúng dường của tất cả người trên đây cũng không bằng một phần ưu ba ni sa đà đối với công đức của Bồ Tát sơ phát tâm. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nới rộng như thế tuần tự đến người thứ mười. Công đức cúng dường của tất cả người trên đây cũng không bằng một phần ưu ba ni sa đà đối với công đức của Bồ Tát sơ phát tâm.</p>
+<p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải chỉ hạn cúng dường bao nhiêu Ðức Phật như vậy, mà chính vì để cúng dường thập phương tam thế tất cả chư Phật. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0091b02–0091c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -408,12 +435,12 @@ Các mục kinh liệt kê (theo bản Việt):
 9. liền có thể vào tất cả pháp giới tánh
 10. liền có thể được trí huệ quang minh của tất cả Phật.
 
-### Đoạn 14/38 · quyển 17 · văn xuôi
+### Đoạn 14/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，佛神力故，十方各一萬佛剎微塵數世界六種震動。</span></p>
-<p class="viet">Lành thay! Lành thay! Này Pháp Huệ! Nay ông có thể thuyết được pháp đó. Chúng thế gian ở mười phương, đều mười ngàn Phật sát vi trần số chư Phật cũng thuyết pháp đó.</p>
-<p class="viet">Lúc ông thuyết pháp đó, có mười ngàn Phật sát vi trần số Bồ Tát phát tâm vô thượng bồ đề. Chư Phật chúng thế gian đều thọ ký cho họ: qua khỏi ngàn bất khả thuyết vô biên kiếp, đồng xuất thế thành Phật trong một kiếp và đồng hiệu Thanh Tịnh Tâm Như Lai, thế giới khác nhau. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật chúng thế gian sẽ hộ trì pháp này, khiến chư Bồ Tát thời vị lai, người chưa nghe đều được nghe.</p>
+<p class="viet">Như ở Ta Bà thế giới này, trên đảnh Tu di thuyết pháp như vậy khiến các chúng sanh nghe pháp thọ hóa, mười phương trăm ngàn ức na do tha vô lượng, vô biên, tận pháp giới hư không giới, trong tất cả thế giới cũng nói pháp này giáo hóa chúng sanh. Bồ Tát thuyết pháp đồng tên Pháp Huệ. Ðều do thần lực của Phật, nguyện lực của Phật, vì muốn hiển thị Phật pháp, vì dùng trí quang chiếu khắp, vì muốn khai xiển thật nghĩa, vì khiến chứng được pháp tánh, vì khiến hội chúng đều hoan hỷ, vì muốn khai thị nhơn Phật pháp, vì được tất cả Phật bình đẳng, vì rõ pháp giới vô nhị, nên thuyết pháp như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0091c29–0092a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -431,7 +458,7 @@ Các mục kinh liệt kê (theo bản Việt):
 10. muốn tăng trưởng thiện căn thanh tịnh của mình
 11. thừa oai lực của Phật mà nói kệ rằng:
 
-### Đoạn 15/38 · quyển 17 · văn xuôi
+### Đoạn 15/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，法慧菩薩普觀盡虛空界十方國土一切眾會，欲悉成就諸眾生故，欲悉淨治諸業果報故，欲悉開顯清淨法界故，欲悉拔除雜染根本故，欲悉增長廣大信解故，欲悉令知無量眾生根故，欲悉令知三世法平</span></p>
@@ -439,7 +466,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0092a27–0092b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 16/38 · quyển 17 · văn xuôi
+### Đoạn 16/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">如諸佛法皆往詣，</span></p>
@@ -447,7 +474,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0092b08–0092b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 17/38 · quyển 17 · văn xuôi
+### Đoạn 17/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">已住如來平等性，</span></p>
@@ -455,7 +482,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0092b19–0092b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 18/38 · quyển 17 · văn xuôi
+### Đoạn 18/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">眾生根行靡不知，</span></p>
@@ -463,7 +490,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0092c01–0092c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 19/38 · quyển 17 · văn xuôi
+### Đoạn 19/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大悲廣度最無比，</span></p>
@@ -471,7 +498,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0092c12–0092c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 20/38 · quyển 17 · văn xuôi
+### Đoạn 20/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">以信得成不動智，</span></p>
@@ -479,7 +506,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0092c23–0093a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 21/38 · quyển 17 · văn xuôi
+### Đoạn 21/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">十方世界不可說，</span></p>
@@ -487,7 +514,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093a05–0093a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 22/38 · quyển 17 · văn xuôi
+### Đoạn 22/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">身語意想皆已除，</span></p>
@@ -495,7 +522,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093a16–0093a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 23/38 · quyển 17 · văn xuôi
+### Đoạn 23/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">佛力無量此亦然，</span></p>
@@ -503,7 +530,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093a27–0093b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 24/38 · quyển 17 · văn xuôi
+### Đoạn 24/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">身遍法界及虛空，</span></p>
@@ -511,7 +538,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093b09–0093b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 25/38 · quyển 17 · văn xuôi
+### Đoạn 25/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">欲得最勝第一道，</span></p>
@@ -519,7 +546,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093b20–0093c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 26/38 · quyển 17 · văn xuôi
+### Đoạn 26/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">了達世間眾苦法，</span></p>
@@ -527,7 +554,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093c02–0093c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 27/38 · quyển 17 · văn xuôi
+### Đoạn 27/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">菩薩獲此廣大智，</span></p>
@@ -535,7 +562,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093c13–0093c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 28/38 · quyển 17 · văn xuôi
+### Đoạn 28/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">一切眾生至處行，</span></p>
@@ -543,7 +570,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0093c24–0094a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 29/38 · quyển 17 · văn xuôi
+### Đoạn 29/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">於一毛孔見十方，</span></p>
@@ -551,7 +578,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094a06–0094a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 30/38 · quyển 17 · văn xuôi
+### Đoạn 30/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">信心不動如須彌，</span></p>
@@ -559,7 +586,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094a17–0094a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 31/38 · quyển 17 · văn xuôi
+### Đoạn 31/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">又教億眾成緣覺，</span></p>
@@ -567,7 +594,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094a28–0094b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 32/38 · quyển 17 · văn xuôi
+### Đoạn 32/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">悉使修成佛功德，</span></p>
@@ -575,7 +602,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094b10–0094b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 33/38 · quyển 17 · văn xuôi
+### Đoạn 33/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">念念如是持供養，</span></p>
@@ -583,7 +610,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094b21–0094c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 34/38 · quyển 17 · văn xuôi
+### Đoạn 34/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">具足無上大功德，</span></p>
@@ -591,7 +618,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094c03–0094c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 35/38 · quyển 17 · văn xuôi
+### Đoạn 35/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">一切獨覺聲聞乘，</span></p>
@@ -599,7 +626,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094c14–0094c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 36/38 · quyển 17 · văn xuôi
+### Đoạn 36/37 · quyển 17 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">盡未來際依願行，</span></p>
@@ -607,20 +634,12 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0094c25–0095a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 37/38 · quyển 17 · văn xuôi
+### Đoạn 37/37 · quyển 17 · kệ tụng, 483 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">眾生心行可數知，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0095a07–0095a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 38/38 · quyển 17 · kệ tụng, 484 câu
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">和尚【大】下同，和上【聖】下同</span></p>
-<p class="viet">Vì lợi thế gian phát đại tâm<br>Tâm đó khắp cùng cả mười phương<br>Chúng sanh, quốc độ pháp tam thế<br>Phật và Bồ Tát biển tối thắng.<br>Rốt ráo hư không khắp pháp giới<br>Chỗ có tất cả những thế gian<br>Như các Phật pháp đều qua đến<br>Phát tâm như vậy không thối chuyển.<br>Từ niệm chúng sanh không tạm bỏ <em>(… còn 475 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0095a15–0095a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Vì lợi thế gian phát đại tâm<br>Tâm đó khắp cùng cả mười phương<br>Chúng sanh, quốc độ pháp tam thế<br>Phật và Bồ Tát biển tối thắng.<br>Rốt ráo hư không khắp pháp giới<br>Chỗ có tất cả những thế gian<br>Như các Phật pháp đều qua đến<br>Phát tâm như vậy không thối chuyển.<br>Từ niệm chúng sanh không tạm bỏ <em>(… còn 474 câu, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0095a07–0095a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <!-- VIETLAI:END -->
@@ -637,7 +656,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 17)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 17</div><div class="kinh-body">
 <p class="viet">Tuy nhiên, thừa oai thần của Ðức Phật, tôi sẽ nói cho ông.</p>
 <p class="viet">Này Phật tử! Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong vô số thế giới ở mười phương trọn một kiếp; rồi sau đó dạy họ thọ trì ngũ giới thanh tịnh. Cứ theo ý ông, công đức của người này nhiều chăng?</p>
 <p class="viet">Thiên Ðế thưa: "Công đức của người này, trừ Phật ra, không ai có thể lường được."</p>
@@ -1204,7 +1223,6 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Muốn ban vô tận công đức tạng</p>
 <p class="viet">Muốn diệt chúng sanh tất cả khổ</p>
 <p class="viet">Phải nên mau phát bồ đề tâm.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a></span>
 </div></div>
@@ -1722,28 +1740,28 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">欲滅眾生諸苦惱，</p>
 <p class="han">宜應速發菩提心。」</p>
 <p class="han">大方廣佛華嚴經卷第十七</p>
-<p class="han">第【大】＊，〔－〕【聖】＊</p>
-<p class="han">（于闐…譯）十二字【大】＊，新譯【聖】＊</p>
-<p class="han">唇【CB】【明】【宮】，胸【大】</p>
-<p class="han">諭【大】，喻【宮】</p>
-<p class="han">耶【大】，耶不隨順是法耶無所得是法耶【明】</p>
-<p class="han">和尚【大】下同，和上【聖】下同</p>
-<p class="han">鬀【大】，剃【宮】</p>
-<p class="han">〔－〕【CB】【明】，（大方…經）七字【大】</p>
-<p class="han">諭【大】＊，喻【宋】【元】【明】【宮】＊</p>
-<p class="han">復【大】，〔－〕【宋】</p>
-<p class="han">是【大】，是說【宋】【元】【明】</p>
-<p class="han">當【大】，即【宮】</p>
-<p class="han">震【大】，振【聖】</p>
-<p class="han">涌【大】＊，踊【宋】＊【元】＊【明】＊</p>
-<p class="han">妓【大】，伎【宮】</p>
-<p class="han">慈【大】，悉【宮】</p>
-<p class="han">眾【大】，趣【宋】【元】【明】【宮】【聖】</p>
-<p class="han">耀【大】，明【聖】</p>
-<p class="han">功【大】，福【宋】【聖】，明註曰功南藏作福</p>
-<p class="han">心【CB】【金藏乙-CB】【宋】【元】【明】【宮】，身【大】(cf.AC6523-017-0028a21)</p>
-<p class="han">提【CB】【麗-CB】，薩【大】(cf.K08n0080_p0531b09)提【CB】【麗-CB】，薩【大】(cf.K08n0080_p0531b10)己【CB】【磧-CB】，已【大】【麗-CB】(cf.Q07_p0787a20)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>

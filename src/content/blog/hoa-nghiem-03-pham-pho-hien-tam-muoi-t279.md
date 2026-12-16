@@ -127,7 +127,7 @@ Phần này đi lần lượt qua **toàn bộ 9 đoạn kinh** mà bài phụ t
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第七</span></p>
 <p class="viet">3. PHẨM PHỔ HIỀN TAM MUỘI THỨ BA</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 7)</p>
-<p class="viet">Lúc bấy giờ Phổ Hiền Bồ Tát ma ha tát ngồi trên tòa sư tử ở trước Phật, thừa thần lực của Phật mà nhập tam muội tên là Nhứt Thiết Chư Phật Tỳ Lô Giá Na Như Lai Tạng Thân, vào khắp tánh bình đẳng của tất cả Phật, có thể ở nơi pháp giới thị hiện những ảnh tượng rộng lớn vô ngại đồng hư không, pháp giới xoay vần đều theo vào, xuất sanh tất cả tam muội, có thể bao nạp khắp mười phương pháp giới, trí quang minh của tam thế chư Phật đều từ đây mà sanh những sự an lập trong mười phương đều có thể thị hiện, trùm chứa tất cả lực giải thoát của Phật và trí của chư Bồ Tát, có thể khiến tất cả quốc độ vi trần, đều có thể dung thọ vô biên pháp giới, thành tựu biển công đức của tất cả Phật, hiển thị biển đại nguyện của Như Lai, bao pháp luân của tất cả chư Phật đều lưu thông hộ trì không đoạn tuyệt. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lúc bấy giờ Phổ Hiền Bồ Tát ma ha tát ngồi trên tòa sư tử ở trước Phật, thừa thần lực của Phật mà nhập tam muội tên là Nhứt Thiết Chư Phật Tỳ Lô Giá Na Như Lai Tạng Thân, vào khắp tánh bình đẳng của tất cả Phật, có thể ở nơi pháp giới thị hiện những ảnh tượng rộng lớn vô ngại đồng hư không, pháp giới xoay vần đều theo vào, xuất sanh tất cả tam muội, có thể bao nạp khắp mười phương pháp giới, trí quang minh của tam thế chư Phật đều từ đây mà sanh những sự an lập trong mười phương đều có thể thị hiện, trùm chứa tất cả lực giải thoát của Phật và trí của chư Bồ Tát, có thể khiến tất cả quốc độ vi trần, đều có thể dung thọ vô biên pháp giới, thành tựu biển công đức của tất cả Phật, hiển thị biển đại nguyện của Như Lai, bao pháp luân của tất cả chư Phật đều lưu thông hộ trì không đoạn tuyệt. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0032c22–0033a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -135,7 +135,6 @@ Phần này đi lần lượt qua **toàn bộ 9 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，一一普賢菩薩，皆有十方一切諸佛而現其前。</span></p>
-<p class="viet">Lúc đó, trước mỗi Phổ Hiền Bồ Tát đều có thập phương tất cả chánh pháp hiện ra. Chư Phật này đồng khen rằng: lành thay lành thay! Này Thiện Nam Tử! Ông có thể nhập Nhất Thiết Chư Phật Tỳ Lô Giá Na Như Lai Tạng Thân này.</p>
 <p class="viet">Này Phật tử! Ðây là mười phương tất cả chư Phật đồng gia hộ cho ông, do vì nguyện lực của đức Tỳ Lô Giá Na Như Lai, mà cũng do nguyện lực tu tập tất cả Phật hạnh của ông. Chính là ông có thể chuyển pháp luân của chư Phật, chiếu khắp những biển an lập ở mười phương không sót, khiến tất cả chúng sanh trừ tạp nhiễm được thanh tịnh, nhiếp khắp tất cả quốc độ không chấp trước, sâu vào cảnh giới của chư Phật không chướng ngại, hiện bày công đức của chư Phật, vào được thật tướng của các pháp thân lớn trí huệ, quan sát tất cả pháp môn, rõ biết căn của tất cả chúng sanh, hay thọ trì giáo văn của Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0033a15–0033a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_007" target="_blank" rel="noopener">CBETA T0279_007</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmqkkt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -283,7 +282,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 7)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 7</div><div class="kinh-body">
 <p class="viet">3. PHẨM PHỔ HIỀN TAM MUỘI THỨ BA</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 7)</p>
 <p class="viet">Lúc bấy giờ Phổ Hiền Bồ Tát ma ha tát ngồi trên tòa sư tử ở trước Phật, thừa thần lực của Phật mà nhập tam muội tên là Nhứt Thiết Chư Phật Tỳ Lô Giá Na Như Lai Tạng Thân, vào khắp tánh bình đẳng của tất cả Phật, có thể ở nơi pháp giới thị hiện những ảnh tượng rộng lớn vô ngại đồng hư không, pháp giới xoay vần đều theo vào, xuất sanh tất cả tam muội, có thể bao nạp khắp mười phương pháp giới, trí quang minh của tam thế chư Phật đều từ đây mà sanh những sự an lập trong mười phương đều có thể thị hiện, trùm chứa tất cả lực giải thoát của Phật và trí của chư Bồ Tát, có thể khiến tất cả quốc độ vi trần, đều có thể dung thọ vô biên pháp giới, thành tựu biển công đức của tất cả Phật, hiển thị biển đại nguyện của Như Lai, bao pháp luân của tất cả chư Phật đều lưu thông hộ trì không đoạn tuyệt.</p>

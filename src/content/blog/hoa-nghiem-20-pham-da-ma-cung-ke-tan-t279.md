@@ -201,11 +201,10 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">夜摩宮中偈讚品第二十</span></p>
-<p class="viet">20. PHẨM DẠ MA CUNG KỆ TÁN THỨ HAI MƯƠI</p>
-<p class="viet">(Hán Bộ Phần Giữa Quyển 19)</p>
-<p class="viet">Lúc đó do thần lực của Ðức Phật, mười phương đều có một đại Bồ Tát, mỗi vị đều cùng Phật sát vi trần số Bồ Tát câu hộI, từ những thế giới ngoài mười vạn Phật sát vi trần số quốc độ mà đến.</p>
 <p class="viet">Tên của mười vị Bồ Tát đó là:</p>
-<p class="viet">Công Ðức Lâm Bồ Tát, Huệ Lâm Bồ Tát, Thắng Lâm Bồ Tát, Vô Úy Lâm Bồ Tát, Tàm Quý Lâm Bồ Tát, Tinh Tấn Lâm Bồ Tát, Lực Lâm Bồ Tát, Hạnh Lâm Bồ Tát, Giác Lâm Bồ Tát, Trí Lâm Bồ Tát. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
+<p class="viet">Công Ðức Lâm Bồ Tát, Huệ Lâm Bồ Tát, Thắng Lâm Bồ Tát, Vô Úy Lâm Bồ Tát, Tàm Quý Lâm Bồ Tát, Tinh Tấn Lâm Bồ Tát, Lực Lâm Bồ Tát, Hạnh Lâm Bồ Tát, Giác Lâm Bồ Tát, Trí Lâm Bồ Tát.</p>
+<p class="viet">Quốc độ của các Ngài từ đó mà đến theo thứ tự là:</p>
+<p class="viet">Thân Huệ thế giới, Tràng Huệ thế giới, Bửu Huệ thế giới, Thắng Huệ thế giới, Ðăng Huệ thế giới, Kim Cang Huệ thế giới, An Lạc Huệ thế giới, Nhựt Huệ thế giới, Tịnh Huệ thế giới, Phạm Huệ thế giới. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099c13–0100a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -215,29 +214,29 @@ Các mục kinh liệt kê (theo bản Việt):
 2. Thường Trụ Nhãn Phật, Vô Thắng Nhãn Phật, Võ Trụ Nhãn Phật, Bất Ðộng Nhãn Phật, Thiên Nhãn Phật, Giải Thoát Nhãn Phật, Thẩm Ðế Nhãn Phật, Minh Tướng Nhãn Phật, Tói Thượng Nhãn Phật, Cám Thanh Nhãn Phật.
 3. Chư Bồ Tát này đến dưới bửu tòa đảnh lễ Phật, rồi theo phương của mình đến đều riêng hóa hiện tòa sư tử liên hoa tạng mà ngồi kiết già trên đó.
 4. Tất cả Dạ Ma thiên ở thập phương thế giới đều như thế cả. Bồ Tát, quốc độ và Như Lai cũng đồng danh, đồng hiệu như trên.
+5. Lúc đó Ðức Thế Tôn, từ trên hai bàn chưn, phóng ra trăm ngàn ức quang minh màu đẹp chiếu khắp thập phương thế giới. Tất cả đạo tràng, Phật và Bồ Tát đều hiển hiện cả.
 
 ### Đoạn 2/16 · quyển 19 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，世尊從兩足上放百千億妙色光明，普照十方一切世界；</span></p>
-<p class="viet">Lúc đó Ðức Thế Tôn, từ trên hai bàn chưn, phóng ra trăm ngàn ức quang minh màu đẹp chiếu khắp thập phương thế giới. Tất cả đạo tràng, Phật và Bồ Tát đều hiển hiện cả.</p>
 <p class="viet">Bấy giờ, Công Ðức Lâm Bồ Tát thừa oai lực của Ðức Phật, quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100a01–0100a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 3/16 · quyển 19 · văn xuôi
+### Đoạn 3/16 · quyển 19 · kệ tụng, 49 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">淨修於梵行。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Phật phóng đại quang minh<br>Chiếu khắp nơi mười phương<br>Ðều thấy Thiên Nhơn Tôn<br>Thông đạt không chướng ngại.<br>Phật ngồi cung Dạ Ma<br>Khắp cùng mười phương cõi<br>Việc này rất lạ lùng<br>Thế gian rất hi hữu.<br>Trời Dạ Ma Thiên Vương<br>Ca ngợi mười Như Lai<br>Như hội này đã thấy<br>Tất cả hội cũng vậy. <em>(… còn 37 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100a14–0100b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/16 · quyển 19 · kệ tụng, 49 câu
+### Đoạn 4/16 · quyển 19 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「世間大導師，</span></p>
-<p class="viet">Phật phóng đại quang minh<br>Chiếu khắp nơi mười phương<br>Ðều thấy Thiên Nhơn Tôn<br>Thông đạt không chướng ngại.<br>Phật ngồi cung Dạ Ma<br>Khắp cùng mười phương cõi<br>Việc này rất lạ lùng<br>Thế gian rất hi hữu.<br>Trời Dạ Ma Thiên Vương<br>Ca ngợi mười Như Lai<br>Như hội này đã thấy<br>Tất cả hội cũng vậy. <em>(… còn 37 câu, xem Toàn văn)</em></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100b02–0100b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -249,19 +248,19 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0100b17–0100c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/16 · quyển 19 · văn xuôi
+### Đoạn 6/16 · quyển 19 · kệ tụng, 40 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">是故無有生，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Ví như tháng mạnh hạ<br>Không tịnh không mây mù<br>Mặt trời phóng quang huy<br>Thập phương đều sáng chói.<br>Quang minh không hạn lượng<br>Không ai lường biết được<br>Người mắt sáng còn vậy<br>Huống là kẻ mù lòa.<br>Chư Phật cũng như vậy<br>Công đức vô biên tế<br>Bất khả tư nghị kiếp<br>Chẳng thể phân biệt biết. <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100c03–0100c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/16 · quyển 19 · kệ tụng, 40 câu
+### Đoạn 7/16 · quyển 19 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若聞如是法，</span></p>
-<p class="viet">Ví như tháng mạnh hạ<br>Không tịnh không mây mù<br>Mặt trời phóng quang huy<br>Thập phương đều sáng chói.<br>Quang minh không hạn lượng<br>Không ai lường biết được<br>Người mắt sáng còn vậy<br>Huống là kẻ mù lòa.<br>Chư Phật cũng như vậy<br>Công đức vô biên tế<br>Bất khả tư nghị kiếp<br>Chẳng thể phân biệt biết. <em>(… còn 28 câu, xem Toàn văn)</em></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100c19–0101a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -273,19 +272,19 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0101a05–0101a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/16 · quyển 19 · văn xuôi
+### Đoạn 9/16 · quyển 19 · kệ tụng, 41 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">無有敗壞相，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Nếu ai được nghe pháp<br>Hi hữu tự tại này<br>Sanh được lòng hoan hỷ<br>Chóng trừ lưới si lầm.<br>Bực thấy biết tất cả<br>Tự nói lời như vầy<br>Phật không gì chẳng biết<br>Vì thế khó nghĩ bàn.<br>Không có từ vô trí<br>Mà sanh ra trí huệ,<br>Thế gian thường tối tăm<br>Nên không thể sanh được.<br>Như sắc và phi sắc <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101a20–0101b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/16 · quyển 19 · kệ tụng, 41 câu
+### Đoạn 10/16 · quyển 19 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">眾生非眾生，</span></p>
-<p class="viet">Nếu ai được nghe pháp<br>Hi hữu tự tại này<br>Sanh được lòng hoan hỷ<br>Chóng trừ lưới si lầm.<br>Bực thấy biết tất cả<br>Tự nói lời như vầy<br>Phật không gì chẳng biết<br>Vì thế khó nghĩ bàn.<br>Không có từ vô trí<br>Mà sanh ra trí huệ,<br>Thế gian thường tối tăm<br>Nên không thể sanh được.<br>Như sắc và phi sắc <em>(… còn 28 câu, xem Toàn văn)</em></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101b07–0101b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -297,19 +296,19 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0101b22–0101c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/16 · quyển 19 · văn xuôi
+### Đoạn 12/16 · quyển 19 · kệ tụng, 41 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">諸蘊有何性？</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Tất cả chúng sanh giới<br>Ðều ở trong ba thời,<br>Những chúng sanh ba thời<br>Ðều ở trong ngũ uẩn.<br>Nghiệp là gốc của uẩn<br>Tâm là gốc các nghiệp<br>Tâm đó dường như huyễn<br>Thế gian cũng như vậy.<br>Thế gian chẳng tự làm<br>Chẳng phải cái khác làm<br>Mà nó được có thành<br>Cũng lại được có hoại.<br>Thế gian dầu có thành <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101c08–0101c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 13/16 · quyển 19 · kệ tụng, 41 câu
+### Đoạn 13/16 · quyển 19 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">業性本空寂，</span></p>
-<p class="viet">Tất cả chúng sanh giới<br>Ðều ở trong ba thời,<br>Những chúng sanh ba thời<br>Ðều ở trong ngũ uẩn.<br>Nghiệp là gốc của uẩn<br>Tâm là gốc các nghiệp<br>Tâm đó dường như huyễn<br>Thế gian cũng như vậy.<br>Thế gian chẳng tự làm<br>Chẳng phải cái khác làm<br>Mà nó được có thành<br>Cũng lại được có hoại.<br>Thế gian dầu có thành <em>(… còn 28 câu, xem Toàn văn)</em></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101c24–0102a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -321,19 +320,19 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0102a11–0102a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 15/16 · quyển 19 · văn xuôi
+### Đoạn 15/16 · quyển 19 · kệ tụng, 41 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">是人則見佛，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Ví như họa sư kia<br>Phân bố những màu sắc<br>Hư vọng lấy dị tướng<br>Ðại chủng không sai khác.<br>Trong đại chủng không sắc<br>Trong sắc không đại chủng<br>Cũng chẳng ngoài đại chủng<br>Mà có được màu sắc.<br>Trong tâm, không màu vẽ<br>Trong màu vẽ, không tâm<br>Nhưng chẳng rời nơi tâm<br>Mà có được màu vẽ. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0102a26–0102b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 16/16 · quyển 19 · kệ tụng, 41 câu
+### Đoạn 16/16 · quyển 19 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">能現一切色，</span></p>
-<p class="viet">Ví như họa sư kia<br>Phân bố những màu sắc<br>Hư vọng lấy dị tướng<br>Ðại chủng không sai khác.<br>Trong đại chủng không sắc<br>Trong sắc không đại chủng<br>Cũng chẳng ngoài đại chủng<br>Mà có được màu sắc.<br>Trong tâm, không màu vẽ<br>Trong màu vẽ, không tâm<br>Nhưng chẳng rời nơi tâm<br>Mà có được màu vẽ. <em>(… còn 29 câu, xem Toàn văn)</em></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0102b12–0102b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -351,10 +350,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 19)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
-<p class="viet">20. PHẨM DẠ MA CUNG KỆ TÁN THỨ HAI MƯƠI</p>
-<p class="viet">(Hán Bộ Phần Giữa Quyển 19)</p>
-<p class="viet">Lúc đó do thần lực của Ðức Phật, mười phương đều có một đại Bồ Tát, mỗi vị đều cùng Phật sát vi trần số Bồ Tát câu hộI, từ những thế giới ngoài mười vạn Phật sát vi trần số quốc độ mà đến.</p>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 19</div><div class="kinh-body">
 <p class="viet">Tên của mười vị Bồ Tát đó là:</p>
 <p class="viet">Công Ðức Lâm Bồ Tát, Huệ Lâm Bồ Tát, Thắng Lâm Bồ Tát, Vô Úy Lâm Bồ Tát, Tàm Quý Lâm Bồ Tát, Tinh Tấn Lâm Bồ Tát, Lực Lâm Bồ Tát, Hạnh Lâm Bồ Tát, Giác Lâm Bồ Tát, Trí Lâm Bồ Tát.</p>
 <p class="viet">Quốc độ của các Ngài từ đó mà đến theo thứ tự là:</p>

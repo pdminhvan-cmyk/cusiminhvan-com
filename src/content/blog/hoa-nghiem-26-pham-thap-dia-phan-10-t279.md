@@ -90,7 +90,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Lúc Bồ Tát nầy ngồi trên tòa đại liên hoa, thời nơi dưới hai chân phóng trăm vạn vô số quanh minh chiếu khắp các đại địa ngục ở mười phương diệt khổ cho chúng sanh. Nơi hai gối phóng trăm vạn vô số quang minh chiếu khắp mọi loài súc sanh ở mười phương diệt khổ cho chúng sanh. Nơi rún phóng trăm vạn vô số quang minh chiếu khắp cõi Diêm La Vương ở mười phương diệt khổ cho chúng sanh. Nơi hai bên hông phóng trăm vạn vô số quang minh chiếu khắp tất cả nhơn gian ở mười phương diệt khổ cho chúng sanh. Nơi giữa hai tay phóng trăm vạn vô số quang minh chiếu khắp tất cả cung điện của chư Thiên và A Tu La ở mười phương. Nơi trên hai vai phóng trăm vạn vô số quang minh chiếu khắp tất cả Thanh Văn ở mười phương. Nơi cổ và lưng phóng trăm vạn vô số quang minh chiếu khắp thân Bích Chi Phật ở mười phương. Nơi mặt trăm vạn vô số quang minh chiếu khắp hàng Bồ Tát sơ phát tâm đến bực Ðệ Cửu Ðịa. Từ giữa hai chặng mày phóng trăm vạn vô số quang minh chiếu khắp hàng Bồ Tát Thọ Chức ở mười phương. Quang minh nầy làm cho cung điện của Ma Thảy đều chẳng hiện. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Lúc Bồ Tát nầy ngồi trên tòa đại liên hoa, thời nơi dưới hai chân phóng trăm vạn vô số quanh minh chiếu khắp các đại địa ngục ở mười phương diệt khổ cho chúng sanh. Nơi hai gối phóng trăm vạn vô số quang minh chiếu khắp mọi loài súc sanh ở mười phương diệt khổ cho chúng sanh. Nơi rún phóng trăm vạn vô số quang minh chiếu khắp cõi Diêm La Vương ở mười phương diệt khổ cho chúng sanh. Nơi hai bên hông phóng trăm vạn vô số quang minh chiếu khắp tất cả nhơn gian ở mười phương diệt khổ cho chúng sanh. Nơi giữa hai tay phóng trăm vạn vô số quang minh chiếu khắp tất cả cung điện của chư Thiên và A Tu La ở mười phương. Nơi trên hai vai phóng trăm vạn vô số quang minh chiếu khắp tất cả Thanh Văn ở mười phương. Nơi cổ và lưng phóng trăm vạn vô số quang minh chiếu khắp thân Bích Chi Phật ở mười phương. Nơi mặt trăm vạn vô số quang minh chiếu khắp hàng Bồ Tát sơ phát tâm đến bực Ðệ Cửu Ðịa. Từ giữa hai chặng mày phóng trăm vạn vô số quang minh chiếu khắp hàng Bồ Tát Thọ Chức ở mười phương. Quang minh nầy làm cho cung điện của Ma Thảy đều chẳng hiện. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0205b21–0205c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -98,8 +98,8 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại quang minh nầy hiện sự cúng dường như vậy xong, lại nhiễu tất cả thế giới mười phương nơi đạo tràng của chư Phật đủ mười vòng rồi lại từ dưới chân của Phật mà vào. Lúc đó chư Phật và chư Bồ Tát biết nơi thế giới ấy, có đại Bồ Tát ấy có thể làm hạnh quảng đại như vậy đến bực Thọ Chức.</p>
-<p class="viet">Chư Phật tử! Bấy giờ mười phương vô lượng vô biên Bồ Tát nhẫn đến bực Ðệ Cửu Ðịa đều vân tập vây quanh cung kính cúng dường Ðại Bồ Tát nầy, nhứt tâm quán sát. Ðương lúc quán sát, chư Bồ Tát liền đều chứng được mười ngàn tam muội. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Bấy giờ mười phương vô lượng vô biên Bồ Tát nhẫn đến bực Ðệ Cửu Ðịa đều vân tập vây quanh cung kính cúng dường Ðại Bồ Tát nầy, nhứt tâm quán sát. Ðương lúc quán sát, chư Bồ Tát liền đều chứng được mười ngàn tam muội.</p>
+<p class="viet">Lúc đó, những Bồ Tát Thọ Chức ở mười phương đều ở trong đức tướng nơi ngực kim cang trang nghiêm phóng đại quanh minh tên Năng Hoại Ma Oán, có trăm vạn vô số quang minh làm quyến thuộc, chiếu khắp mười phương hiện vô lượng thần thông biến hóa, sau đó quang minh nầy, trở về nhập vào trong ngực kim cang trang nghiêm của đại Bồ Tát. Khi quang minh nhập vào xong, những trí huệ thế lực của đại Bồ Tát nầy thêm lớn trăm ngàn lần. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0205c23–0206a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -107,7 +107,8 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「爾時，十方一切諸佛從眉間出清淨光明，名：</span></p>
-<p class="viet">Bấy giờ thập phương chư Phật, từ chặng mày phóng quang minh thanh tịnh tên Tăng Ích Nhứt Thiết Trí Thần Thông, có vô số quang minh làm quyến thuộc chiếu khắp thế giới mười phương, hữu nhiễu mười vòng, thị hiện sự tự tại quảng đại của Như Lai khai ngộ cho vô lượng trăm ngàn ức na do tha chúng Bồ Tát. Chấn động khắp cả cõi Phật, diệt trừ tất cả khổ của các ác đạo, che ẩn tất cả cung điện của Ma, hiển thị tất cả chỗ của chư Phật chứng Bồ đề và đạo tràng chúng hội oai đức trang nghiêm. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Quang minh nầy chiếu khắp tận hư không biến pháp giới tất cả thế giới rồi lại đến trên pháp hội của đại Bồ Tát nầy hữu nhiễu bao vòng hiển hiện những sự trang nghiêm. Hiện xong, nhập vào trên đảnh đầu của đại Bồ Tát nầy. Những quang minh quyến thuộc cũng đều nhập vào đảnh đầu của chư Bồ Tát.</p>
+<p class="viet">Ðương lúc quanh minh của chư Phật nhập vào đầu, Ðại Bồ Tát nầy chứng được trăm vạn tam muội mà trước kia chưa được. Ðây gọi là đã được bực Thọ Chức vào cảnh giới Phật đầy đủ thập lực dự ở số chư Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0206a08–0206b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -115,7 +116,6 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðây gọi là Bồ Tát thọ chức đại trí. Bồ Tát do chức đại trí này nên có thể làm vô lượng trăm ngàn vạn ức na do tha hạnh khó làm, thêm lớn vô lượng trí huệ công đức, gọi là an trụ bực Pháp Vân Ðịa.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát ở bực Pháp Vân Ðịa nầy, đúng thiệt mà biết dục giới tập, sắc giới tập, vô sắc giới tập, thế giới tập, pháp giới tập, hữu vi giới tập, vô vi giới tập, chúng sanh giới tập, thức giới tập, hư không giới tập, Niết Bàn giới tập, kiến chấp phiền não hành tập, thế giới thành hoại tập, Thanh Văn hạnh tập, Ðộc Giác hạnh tập, Bồ Tát hạnh tập, Như Lai trí lực vô úy sắc thân pháp thân tập, nhứt thiết chủng trí tập, thị hiện thành Phật chuyển pháp luân tập, trí quyết định phân biệt tất cả pháp tập. Tóm lại, đại Bồ Tát nầy dùng nhứt thiết trí mà biết tất cả tập. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0206b02–0206c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -143,7 +143,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Tất cả chư Phật có những trí huệ quảng đại vô lượng, bực Bồ Tát nầy đều có thể chứng nhập.</p>
-<p class="viet">Ðại Bồ Tát trụ bực Pháp Vân Ðịa nầy liền được Bồ Tát bất tư nghì giải thoát, vô chướng ngại giải thoát, tịnh quán sát giải thoát, phổ chiếu minh giải thoát, thông đạt tam thế giải thoát, pháp giới tạng giải thoát, quang minh luân giải thoát, vô dư cảnh giới giải thoát. Mười môn giải thoát nầy làm đầu, lại có vô lượng trăm ngàn vô số môn giải thoát đến vô lượng trăm ngàn vô số môn tam muội, vô lượng trăm ngàn vô số môn đà la ni, vô lượng trăm ngàn vô số môn thần thông, bực nầy đều thành tựu cả. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ðại Bồ Tát trụ bực Pháp Vân Ðịa nầy liền được Bồ Tát bất tư nghì giải thoát, vô chướng ngại giải thoát, tịnh quán sát giải thoát, phổ chiếu minh giải thoát, thông đạt tam thế giải thoát, pháp giới tạng giải thoát, quang minh luân giải thoát, vô dư cảnh giới giải thoát. Mười môn giải thoát nầy làm đầu, lại có vô lượng trăm ngàn vô số môn giải thoát đến vô lượng trăm ngàn vô số môn tam muội, vô lượng trăm ngàn vô số môn đà la ni, vô lượng trăm ngàn vô số môn thần thông, bực nầy đều thành tựu cả. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0206c11–0207a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -151,7 +151,6 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">解脫月菩薩言：</span></p>
-<p class="viet">Giải Thoát Nguyệt Bồ Tát hỏi: Thưa Phật tử! Trong khoảng một niệm, đại Bồ Tát nầy có thể an thọ nhiếp trì đại pháp minh, pháp chiếu, pháp vủ của bao nhiêu Ðức Phật?</p>
 <p class="viet">Kim Cang Tạng Bồ Tát nói: Thưa Phật tử! Chẳng thể đếm tính biết được. Tôi sẽ dùng ví dụ để trình bày việc ấy.</p>
 <p class="viet">Thưa Phật tử! Ví như mười phương, trong mỗi phương đều có mười bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần số thế giới. Trong thế giới đó, mỗi mỗi chúng sanh đều được văn trì đà la ni làm thị giả của Phật đa văn bực nhứt trong hàng Thanh Văn, như Tỳ Kheo Ðại Thắng, thị giả của đức Kim Cang Liên Hoa Thượng Phật. Những pháp của một chúng sanh đã thọ, các chúng sanh khác không thọ trùng. Những pháp của tất cả chúng sanh nầy thọ được có số lượng chăng?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0207a05–0207a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
@@ -163,7 +162,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="hanviet"><span class="han">解脫月菩薩言：</span></p>
 <p class="viet">Giải Thoát Nguyệt Bồ Tát nói: Số đó rất nhiều vô lượng vô biên.</p>
 <p class="viet">Kim Cang Tạng Bồ Tát nói: Tôi xin nói để Phật tử được rõ. Bực Pháp Vân Ðịa Bồ Tát, trong khoảng một niệm, an thọ nhiếp trì đạo pháp minh, pháp chiếu, pháp vũ tam thế pháp tạng của một Ðức Phật nhiều hơn những pháp của tất cả chúng sanh trên kia đã được nhiếp trì trăm phần không kịp một phần nhẫn đến ví dụ dũng chẳng kịp được.</p>
-<p class="viet">Như nơi một Ðức Phật, nơi bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần thế giới chư Phật, lại hơn số nầy vô lượng vô biên, nơi mỗi mỗi Ðức Như Lai có bao nhiêu pháp minh, pháp chiếu, pháp vũ, tam thế pháp tạng, Bồ Tát nầy đều có thể an thọ nhiếp trì trọn vẹn, nên hiệu là Pháp Vân Ðịa. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Như nơi một Ðức Phật, nơi bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần thế giới chư Phật, lại hơn số nầy vô lượng vô biên, nơi mỗi mỗi Ðức Như Lai có bao nhiêu pháp minh, pháp chiếu, pháp vũ, tam thế pháp tạng, Bồ Tát nầy đều có thể an thọ nhiếp trì trọn vẹn, nên hiệu là Pháp Vân Ðịa. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0207a14–0207b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -180,8 +179,10 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Hoặc nơi hai thế giới, ba thế giới nhẫn đến vô lượng trăm ngàn ức na do tha thế giới vi trần số quốc độ cũng đều như vậy. Thế nên bực nầy gọi là Pháp Vân Ðịa.</p>
-<p class="viet">Chư Phật tử! Bực Bồ Tát này trí huệ sáng suốt, thần thông tự tại, tùy tâm niệm của mình, có thể đem thế giới hẹp làm thế giới rộng, thế giới rộng làm thế giới hẹp, thế giới cấu uế làm thế giới thanh tịnh, thế giới thanh tịnh làm thế giới cấu, những thế giới loạn trụ thứ trụ, đảo trụ, chánh trụ, tất cả vô lượng thế giới như vậy đều có thể đổi làm lẫn nhau. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
+<p class="viet">Hoặc tùy tâm niệm nơi trong một vi trần để một thế giới núi Tu Di, sông, biển, v.v… mà thể tướng của vi trần kia vẫn như cũ, trong đó tất cả thế giới đều hiện rõ.</p>
+<p class="viet">Hoặc tùy tâm niệm ở trong một thế giới thị hiện hai thế giới trang nghiêm, nhẫn đến bất khả thuyết thế giới trang nghiêm.</p>
+<p class="viet">Hoặc ở trong một thế giới trang nghiêm thị hiện hai thế giới nhẫn đến bất khả thuyết thế giới.</p>
+<p class="viet">Hoặc tùy tâm niệm đem chúng sanh trong bất khả thuyết thế giới để trong một thế giới. Hoặc đem chúng sanh trong một thế giới để trong bất khả thuyết thế giới, đối với chúng sanh không làm tổn hại. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0207b07–0207c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -189,9 +190,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，會中諸菩薩及天、龍、夜叉、乾闥婆、阿脩羅、護世四王、釋提桓因、梵天、淨居、摩醯首羅諸天子等，咸作是念：</span></p>
-<p class="viet">Hoặc ở nơi tự thân thị hiện Phật thân, hoặc ở Phật thân mà hiện tự thân. Hoặc ở Phật thânh hiện quốc độ của mình, hoặc ở quốc độ mình mà hiện Phật thân.</p>
-<p class="viet">Chư Phật tử! Pháp Vân Ðịa Bồ Tát này có thể hiện như vậy, và còn vô lượng trăm ngàn ức na do tha thần lực tự tại.</p>
-<p class="viet">Bấy giờ trong chúng hội, chư Bồ Tát và Thiên, Long, bát bộ, hộ thế Tứ Thiên Vương, Thiên Ðế, Phạm Vương, Tịnh Cư Thiên, Ðại Tự Tại Thiên Vương, các hàng Thiên Tử đều nghĩ rằng: Nếu Bồ Tát mà thần thông trí lực dường ấy thời Ðức Phật lại thế nào? <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Giải Thoát Nguyệt Bồ Tát biết tâm niệm của chúng hội, bèn bạch Kim Cang Tạng Bồ Tát rằng: Thưa Phật tử! Nay đại chúng nầy nghe nòi thần thông trí lực của bực Ðệ Thập Ðịa Bồ Tát mà sanh lòng nghi. Xin Ngài thị hiện chút ít sự trang nghiêm thần lực của Bồ Tát để dứt lòng nghi cho đại chúng.</p>
+<p class="viet">Kim Cang Tạng Bồ Tát liền nhập Nhứt thiết Phật độ thể tánh tam muội.</p>
+<p class="viet">Lúc Bồ Tát nhập tam muội, tất cả Bồ Tát và đại chúng đều thấy thân mình ở trong thân của Kim Cang Tạng Bồ Tát, trong đây thấy rõ cõi Ðại Thiên có bao nhiêu sự trang nghiêm, cả ức kiếp nói cũng chẳng hết. Lại nơi đây thấy cây Bồ đề chu vi mười muôn Ðại Thiên thế giới, cao trăm muôn Ðại Thiên thế giới, nhánh là che trùm cũng như vậy. Có tòa sư tử xứng với thân cây. Trên tòa có Ðức Phật Nhứt Thiết Trí Thông Vương ngự. Tất cả đại chúng đều thấy Ðức Phật ngự, đủ tất cả tướng hảo trang nghiêm dầu đến ức kiếp kể cũng không hết. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0207c15–0208a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -209,7 +210,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 39)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 39</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Ðại Bồ Tát dùng trí huệ như vậy nhập bực Thọ Chức Ðịa rồi liền được ly cấu tam muội, nhập pháp giới sai biệt tam muội, trang nghiêm đạo tràng tam muội, nhứt thiết chủng hoa quang tam muội, hải tạng tam muội, hải ấn tam muội, hư không giới quảng đại tam muội, quán nhứt thiết pháp tự tánh tam muội, tri nhứt thiết chúng sanh tâm hành tam muội, nhứt thiết Phật giai hiện tiền tam muội, trăm vạn vô số tam muội như vậy đều hiện tiền. Bồ Tát nầy ở nơi các môn tam muội trên đây hoặc nhập, hoặc xuất đều được thiện xảo. Cũng khéo rõ biết tất cả tam muội việc làm sai biệt. Tam muội tối hậu tên là thọ nhứt thiết trí thắng chức vị.</p>
 <p class="viet">Lúc tam muội nầy hiện tiền, bỗng nhiên xuất sanh đại bửu liên hoa. Liên hoa nầy rộng lớn bằng trăm vạn Ðại Thiên thế giới, trang nghiêm với các thứ diệu bửu, vượt hơn tất cả cảnh giới thế gian, do thiện căn xuất thế sanh khởi, do những hạnh biết các pháp như huyễn tánh làm thành, thường phóng quang minh chiếu khắp pháp giới, các cõi trời chẳng có được.</p>
 <p class="viet">Liên hoa nầy, cọng bằng tỳ lưu ly ma ni bửu, đài bằng chiên đàn vương, tua bằng ngọc mã não, cánh bằng vàng Diêm phù đàn, các báu làm tạng, lưới báu che giăng. Hoa nầy thường phóng vô lượng quang minh, có mười Ðại Thiên thế giới vi trần số liên hoa làm quyến thuộc.</p>
@@ -274,6 +275,9 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giải Thoát Nguyệt Bồ Tát biết tâm niệm của chúng hội, bèn bạch Kim Cang Tạng Bồ Tát rằng: Thưa Phật tử! Nay đại chúng nầy nghe nòi thần thông trí lực của bực Ðệ Thập Ðịa Bồ Tát mà sanh lòng nghi. Xin Ngài thị hiện chút ít sự trang nghiêm thần lực của Bồ Tát để dứt lòng nghi cho đại chúng.</p>
 <p class="viet">Kim Cang Tạng Bồ Tát liền nhập Nhứt thiết Phật độ thể tánh tam muội.</p>
 <p class="viet">Lúc Bồ Tát nhập tam muội, tất cả Bồ Tát và đại chúng đều thấy thân mình ở trong thân của Kim Cang Tạng Bồ Tát, trong đây thấy rõ cõi Ðại Thiên có bao nhiêu sự trang nghiêm, cả ức kiếp nói cũng chẳng hết. Lại nơi đây thấy cây Bồ đề chu vi mười muôn Ðại Thiên thế giới, cao trăm muôn Ðại Thiên thế giới, nhánh là che trùm cũng như vậy. Có tòa sư tử xứng với thân cây. Trên tòa có Ðức Phật Nhứt Thiết Trí Thông Vương ngự. Tất cả đại chúng đều thấy Ðức Phật ngự, đủ tất cả tướng hảo trang nghiêm dầu đến ức kiếp kể cũng không hết.</p>
+<p class="viet">Hiện thần lực như vậy rồi, Kim Cang Tạng Bồ Tát làm cho đại chúng trở lại như cũ.</p>
+<p class="viet">Bấy giờ đại chúng được thấy sự chưa từng có cho là rất đặc biệt lạ lùng, ngồi yên lặng nhứt tâm chiêm ngưỡng Kim Cang Tạng Bồ Tát.</p>
+<p class="viet">Giải Thoát Nguyệt Bồ Tát bạch Kim Cang Tạng Bồ Tát rằng: "Thưa Phật tử! Nay tam muội nầy rất là hi hữu, có thế lực lớn, tên gọi là gì?"</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

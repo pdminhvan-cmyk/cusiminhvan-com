@@ -106,6 +106,124 @@ Các mục kinh liệt kê (theo bản Việt):
 34. ca ngợi công hạnh thấy Phật
 35. ca ngợi lý tương ưng với vô ngại. Tiếng thiên nhạc vang khắp tất cả Phật sát.
 
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Có trăm vạn ức sơ phát tâm Bồ Tát vừa thấy bửu tòa nầy lại càng thêm lớn tâm nhứt thiết trí.
+2. Trăm vạn ức Trị Ðịa Bồ Tát tâm tịnh hoan hỷ.
+3. Trăm vạn ức Tu Hành Bồ Tát ngộ giải thanh tịnh.
+4. Trăm vạn ức Sanh Quý Bồ Tát trụ thắng chí lạc.
+5. Trăm vạn ức Phương Tiện Cụ Túc Bồ Tát khởi đại thừa hạnh.
+6. Trăm vạn ức Chánh Tâm Trụ Bồ Tát siêng tu tất cả đạo Bồ Tát.
+7. Trăm vạn ức Bất Thối Bồ Tát tịnh tu tất cả Bồ Tát địa.
+8. Trăm vạn ức Ðồng Chơn Bồ Tát được quang minh tam muội của tất cả Bồ Tát.
+9. Trăm vạn ức Pháp Vương Tử Bồ Tát nhập bất tư nghì chư Phật cảnh giới.
+10. Trăm vạn ức Quán Ðảng Bồ Tát hay hiện thập lực của vô lượng Như Lai.
+11. Trăm ức Bồ Tát được tri giải thanh tịnh.
+12. Trăm vạn ức Bồ Tát sanh long ưa thích.
+13. Trăm vạn ức Bồ Tát thâm tín chẳng hư hoại.
+14. Trăm vạn ức Bồ Tát thế lực rộng lớn.
+15. Trăm vạn ức Bồ Tát thêm lớn danh tiếng.
+16. Trăm vạn ức Bồ Tát diễn thuyết pháp nghĩa khiến trí quyết định.
+17. Trăm vạn ức Bồ Tát chánh niệm chẳng loạn.
+18. Trăm vạn ức Bồ Tát sanh trí quyết định.
+19. Trăm vạn ức Bồ Tát được sức văn trì, trì tất cả Phật pháp.
+20. Trăm vạn ức Bồ Tát xuất sanh vô lượng tri giải rộng lớn.
+21. Trăm vạn ức Bồ Tát an trụ tín căn.
+22. Trăm vạn ức Bồ Tát được đàn ba la mật có thể thí tất cả.
+23. Trăm vạn ức Bồ Tát được thi ba la mật, trì toàn vẹn các giới hạnh.
+24. Trăm vạn ức Bồ Tát được nhẫn ba la mật tâm chẳng vọng động, trọn nhẫn thọ được tất cả Phật pháp.
+25. Trăm vạn ức Bồ Tát được tinh tấn ba la mật, có thể thật hành vô lượng xuất ly tinh tấn.
+26. Trăm vạn ức Bồ Tát được thiền ba la mật, đủ vô lượng thiền định quang minh.
+27. Trăm vạn ức Bồ Tát được bác nhã ba la mật, trí huệ quang minh có thể soi sáng khắp nơi.
+28. Trăm vạn ức Bồ Tát thành tựu đại nguyện trọn đều thanh tịnh.
+29. Trăm vạn ức Bồ Tát được đèn trí huệ soi sáng pháp môn.
+30. Trăm vạn ức Bồ Tát được pháp quang của thập phương chư Phật chiếu đến.
+31. Trăm vạn ức Bồ Tát diễn pháp ly si cùng khắp mười phương.
+32. Trăm vạn ức Bồ Tát vào khắp tất cả quốc độ chư Phật.
+33. Trăm vạn ức Bồ Tát pháp thân đến tất cả Phật độ.
+34. Trăm vạn ức Bồ Tát được Phật âm thinh hay rộng khai ngộ chúng sanh.
+35. Trăm vạn ức Bồ Tát được phương tiện xuất sanh nhứt thiết trí.
+36. Trăm vạn ức Bồ Tát được thành tựu tất cả pháp môn.
+37. Trăm vạn ức Bồ Tát thành tựu pháp trí như bửu tràng có thể hiển thị tất cả Phật pháp.
+38. Trăm vạn ức Bồ Tát có thể trọn thị hiện cảnh giới Như Lai.
+39. Trăm vạn ức Thiên Vương cung kính lễ bái.
+40. Trăm vạn ức Long Vương nhìn ngắm không nhàm.
+41. Trăm vạn ức Dạ Xoa Vương chấp tay trên đầu.
+42. Trăm vạn ức Càn Thác Bà Vương khởi lòng tịnh tín.
+43. Trăm vạn ức A Tu La Vương dứt lòng kiêu mạn.
+44. Trăm vạn ức Ca Lâu La Vương miệng ngậm dải lụa màu.
+45. Trăm vạn ức Khẩn Na La Vương vui mừng hớn hở.
+46. Trăm vạn ức Ma Hầu La Già Vương hoan hỷ chiêm ngưỡng.
+47. Trăm vạn ức thế chúa cúi đầu đảnh lễ.
+48. Trăm vạn ức Ðao lợi Thiên Vương chiêm ngưỡng chẳng nháy mắt.
+49. Trăm vạn ức Da Ma Thiên Vương hoan hỷ ca ngợi.
+50. Trăm vạn ức Ðâu Suất Thiên Vương mọp thân làm lễ.
+51. Trăm vạn ức Hóa Lạc Thiên Vương cung kính đảnh lễ.
+52. Trăm vạn ức Tha Hóa Thiên Vương chấp tay cung kính.
+53. Trăm vạn ức Phạm Vương nhứt tâm quan sát.
+54. Trăm vạn ức Ðại Tự Tại Thiên Vương cung kính cúng dường.
+55. Trăm vạn ức Bồ Tát lên tiếng tán thán.
+56. Trăm vạn ức thiên nữ chuyên tâm cúng dường.
+57. Trăm vạn ức Ðồng Nguyện Thiên hớn hở vui mừng.
+58. Trăm vạn ức Ðồng Trụ Thiên ca ngợi.
+59. Trăm vạn ức Phạm Thân Thiên trải thân kính lễ.
+60. Trăm vạn ức Phạm Phụ Thiên chấp tay trên đầu.
+61. Trăm vạn ức Phạm Chúng Thiên hầu hạ xung quanh.
+62. Trăm vạn ức Ðại Phạm Thiên ca ngợi vô lượng công đức.
+63. Trăm vạn ức Quang Thiên năm vóc gieo xuống đất.
+64. Trăm vạn ức Thiểu Quang Thiên ca ngợi khó gặp Phật xuất thế.
+65. Trăm vạn ức Vô Lượng Quang Thiên vọng lễ Phật.
+66. Trăm vạn ức Quang Âm Thiên tán thán rất khó được thấy Phật.
+67. Trăm vạn ức Tịnh Thiên cùng cung điện đồng đến đây.
+68. Trăm vạn ức Thiểu Tịnh Thiên dùng tâm thanh tịnh cúi đầu làm lễ.
+69. Trăm vạn ức Vô Lượng Tịnh Thiên nguyện muốn thấy Phật.
+70. Trăm vạn ức Biến Tịnh Thiên thân cận tôn trọng cúng dường.
+71. Trăm vạn ức Quảng Thiên nhớ căn lành đời trước.
+72. Trăm vạn ức Thiểu Quang Thiên sanh quan niệm hi hữu đôí với Như Lai.
+73. Trăm vạn ức Vô Lượng Quảng Thiên quyết định tôn trọng sanh các nghiệp lành.
+74. Trăm vạn ức Quảng Quả Thiên cúi mình cung kính.
+75. Trăm vạn ức Vô Phiền Thiên tín căn kiên cố kính lễ.
+76. Trăm vạn ức Vô Nhiệt Thiên chấp tay niệm Phật không lòng mỏi nhàm.
+77. Trăm vạn ức Thiện Kiến Thiên đảnh lễ.
+78. Trăm vạn ức Thiện Hiện Thiên mãi nhớ cúng dường Phật.
+79. Trăm vạn ức Sắc Cứu Cánh Thiên kính lễ.
+80. Trăm vạn ức chư Thiên đều rất hoan hỷ lên tiếng tán thán.
+81. Trăm vạn ức chư Thiên đều khéo tư duy để trang nghiêm.
+82. Trăm vạn ức Bồ Tát Thiên hộ trì Phật tòa không ngớt trang nghiêm.
+83. Trăm vạn ức hoa Thủ Bồ Tát rải tất cả thứ hoa.
+84. Trăm vạn ức Hương Thủ Bồ Tát rải tất cả thứ hương.
+85. Trăm vạn ức Man Thủ Bồ Tát rải tất cả tràng hoa.
+86. Trăm vạn ức Y Thủ Bồ Tát rải tất cả thứ y phục.
+87. Trăm vạn ức Cái Thủ Bồ Tát rải tất cả thứ lọng.
+88. Trăm vạn ức Tràng Thủ Bồ Tát rải tất cả thứ tràng.
+89. Trăm vạn ức Phan Thủ Bồ Tát rải tất cả thứ phan.
+90. Trăm vạn ức Bửu Thủ Bồ Tát rải tất cả thứ bửu.
+91. Trăm vạn ức Trang Nghiêm Thủ Bồ Tát rải tất cả đồ trang nghiêm.
+92. Trăm vạn ức Thiên Tử đến dưới bửu tòa.
+93. Trăm vạn ức Thiên Tử cùng cung điện đồng đến đây với tâm tịnh tín.
+94. Trăm vạn ức Sanh Quý Thiên Tử dùng thân gìn bửu tòa.
+95. Trăm vạn ức Quán Ðảnh Thiên Tử cả thân gìn bửu tòa.
+96. Trăm vạn ức Tu Duy Bồ Tát cung kính tư duy.
+97. Trăm vạn ức Sanh Quý Bồ Tát phát tâm thanh tịnh.
+98. Trăm vạn ức Bồ Tát sáu căn vui đẹp.
+99. Trăm vạn ức Bồ Tát thâm tâm thanh tịnh.
+100. Trăm vạn ức Bồ Tát tín giải thanh tịnh.
+101. Trăm vạn ức Bồ Tát ba nghiệp thanh tịnh.
+102. Trăm vạn ức Bồ Tát thọ sanh tự tại.
+103. Trăm vạn ức Bồ Tát pháp quang chiếu sáng.
+104. Trăm vạn ức Bồ Tát thành tựu các bực.
+105. Trăm vạn ức Bồ Tát khéo giáo hóa tất cả chúng sanh.
+106. Trăm vạn ức thiện căn sanh ra.
+107. Trăm vạn ức Phật hộ trì.
+108. Trăm vạn ức phứơc đức viên mãn.
+109. Trăm vạn ức đại nguyện nghiêm khiết.
+110. Trăm vạn ức hạnh lành sanh khởi.
+111. Trăm vạn ức tâm thù thắng làm thanh tịnh.
+112. Trăm vạn ức pháp lành làm kiên cố.
+113. Trăm vạn ức thần lực thị hiện ra.
+114. Trăm vạn ức công đức làm thành.
+115. Trăm vạn ức pháp tán thán để ca ngợi.
+
 ### Đoạn 2/17 · quyển 22 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
@@ -119,17 +237,33 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">有百萬億初發心菩薩，纔見此座，倍更增長一切智心；</span></p>
 <p class="viet">Như ở thế giới nầy, Ðâu Suất Thiên Vương phụng vì Ðức Như Lai mà trần thiết bửu tòa, trong tất cả thế giới, các Ðâu Suất Thiên Vương cũng vì Ðức Như Lai mà trần thiết bửu tòa đều đồng sự trang nghiêm, đồng nghi tắc, đồng tin ưa, đồng tâm tịnh, đồng vui thích, đồng mừng rỡ, đồng tôn trọng, đồng quan niệm hi hữu, đồng hớn hở, đồng khát ngưỡng như thế cả.</p>
-<p class="viet">Trần thiết bửu tòa xong, Ðâu Suất Thiên Vương với lòng tôn trọng cùng mười vạn ức vô số Ðâu Suất Thiên Tử phụng nghinh Ðức Như Lai. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
+<p class="viet">Trần thiết bửu tòa xong, Ðâu Suất Thiên Vương với lòng tôn trọng cùng mười vạn ức vô số Ðâu Suất Thiên Tử phụng nghinh Ðức Như Lai. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0116b22–0117b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/17 · quyển 22 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
 
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">如此世界兜率天王，奉為如來，敷置高座；</span></p>
-<p class="viet">Chư Bồ Tát nầy đem đồ cúng dường hơn cả chư Thiên để dưng lên Phật: những bửu cái từ ba la mật sanh ra, những hoa trướng từ tri giải thanh tịnh sanh ra, những bửu y từ vô sanh pháp nhẫn sanh ra, những lưới bửu linh từ tâm vô ngại sanh ra, những hương báu từ tâm hiểu pháp như huyễn sanh ra, những bửu tòa từ tâm cùng khắp Phật cảnh giới Như Lai tòa sanh ra, những bửu tràng từ tâm cúng dường Phật chẳng lười trễ sanh ra, những bửu điện từ tâm hoa hỷ hiểu pháp như giấc mơ sanh ra, những mây bửu liên hoa từ thiên căn vô trước vô sanh sanh ra, cùng những mây hương, mây hoa, mây bửu y, mây đồ trang nghiêm hơn cả chư Thiên dưng lên cúng dường Ðức Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0117b19–0117c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+1. Trăm ngàn ức na do tha vô số Ðâu Suất Thiên tử trụ giữa hư không đều khởi tâm cảnh giới trí huệ, đối với Ðức Phật, mà đốt những thứ thiên hương, khói hương kết thành mây đẹp thơm trang nghiêm trên hư không.
+2. Lại với Ðức Phật, họ khởi tâm hoan hỷ mà rưới những mây hoa trời trang nghiêm hư không.
+3. Lại với Ðức Phật, họ khởi tâm tôn trọng rưới những mây lọng Trời trang nghiêm hư không.
+4. Họ lại khởi tâm cúng dường Phật mà rải mây tràng hoa Trời trang nghiêm hư không.
+5. Họ lại khởi tâm tín giải bủa vô số lưới vàng che trùm hư không, có những bửu linh luôn vang tiếng hòa dịu.
+6. Họ lại khởi tâm tối thắng phước điền dùng vô số màn báu trang nghiêm hư không và rưới mây chuỗi ngọc báu không ngớt.
+7. Họ lại sanh tâm thâm tín dùng vô số cung điện Trời trang nghiêm hư không, tất cả thiên nhạc vang tiếng vi diệu.
+8. Họ lại sanh tâm tối thắng khó gặp đối với Ðức Phật, dùng vô số mây thiên y nhiều màu trang nghiêm hư không và rưới vô tỉ những y phục vi diệu.
+9. Họ lại sanh vô lượng tâm hoan hỷ hớn hở dùng vô số thiên bửu quan trang nghiêm hư không và rưới vô lượng thiên quan kết thành mây.
+10. Họ lại khởi tâm hoan hỷ dùng vô số báu nhiều màu trang nghiêm hư không và rưới những mây chuỗi ngọc không ngớt.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Trăm ngàn ức na do tha vô số Thiên tử, đối với Ðức Phật, đều sanh tâm tịnh tín rải vô số thiên hoa nhiều màu, đốt vô số thiên hương để cúng dường Như Lai.
+2. Họ lại khởi tâm đại trang nghiêm biến hóa cầm vô số thiên mạt hương nhiều màu phụng rải cúng dường Ðức Phật.
+3. Họ lại khởi tâm hoan hỷ cầm vô số lọng nhiều màu theo bên Như Lai.
+4. Họ lại khởi tâm tăng thượng cầm vô số y báu nhiều màu trải trên đường để cúng dường Như Lai.
+5. Họ lại khởi tâm thanh tịnh cầm vô số bửu tràng nhiều màu phụng nghinh Như Lai.
+6. Họ lại khởi tâm tăng thượng hoan hỷ cầm vô số đồ trang nghiêm báu cúng dường Như Lai.
+7. Họ lại sanh tâm bất hoại tín cầm vô số tràng hoa báu cúng dường Như Lai.
+8. Họ lại sanh tâm hoan hỷ vô tỉ cầm vô số bửu phan cúng dường Như Lai.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -147,6 +281,14 @@ Các mục kinh liệt kê (theo bản Việt):
 12. mây hoa
 13. mây bửu y
 14. mây đồ trang nghiêm hơn cả chư Thiên dưng lên cúng dường Ðức Phật.
+
+### Đoạn 4/17 · quyển 22 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">如此世界兜率天王，奉為如來，敷置高座；</span></p>
+<p class="viet">Mỗi thân của chư Bồ Tát nầy đều hiện ra bất khả thuyết trăm ngàn ức na do tha Bồ Tát đầy khắp pháp giới hư không giới. Tâm của chư Bồ Tát nầy đồng với tam thế chư Phật, bởi từ pháp không điên đảo khởi lên, vô lượng Như Lai gia hộ, khai thị đạo an ổn cho chúng sanh, đầy đủ bất khả thuyết danh vị cú, vào khắp vô lượng pháp trong tất cả môn đà la ni, sanh tạng biện tài chẳng cùng tận, lòng không e sợ, rất hoan hỷ, dùng bất khả thuyết vô lương vô tận pháp tán thán như thật để ca ngợi Ðức Phật không mỏi nhàm.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0117b19–0117c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 ### Đoạn 5/17 · quyển 22 · văn xuôi
 
@@ -177,7 +319,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，一切諸天及諸菩薩眾，見於如來、應、正等覺——不可思議人中之雄。</span></p>
 <p class="viet">Tất cả chúng sanh theo nghiệp ràng buộc, mãi ngủ trong sanh tử, Ðức Như Lai xuất thế có thể giác ngộ họ, an ủi tâm họ khiến không lo sợ. Người được thấy Phật thời đều khiến chứng nhập nghĩa trí vô y, trí huệ thiện xảo rõ thấu cảnh giới, trang nghiêm tốt đẹp không gì chói lấn được, pháp trí đều đã thanh tịnh.</p>
-<p class="viet">Hoặc hiện thân Phật, hoặc hiện thân Bồ Tát, khiến các chúng sanh đến chỗ không khổ hoạn, trang nghiêm với vô số công đức, công hạnh thành tựu hiện nơi thế gian. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
+<p class="viet">Hoặc hiện thân Phật, hoặc hiện thân Bồ Tát, khiến các chúng sanh đến chỗ không khổ hoạn, trang nghiêm với vô số công đức, công hạnh thành tựu hiện nơi thế gian. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0118b15–0119c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -199,16 +341,8 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">時，彼大眾見如來身，一一毛孔出百千億那由他阿僧祇光明，一一光明有阿僧祇色、阿僧祇清淨、阿僧祇照明，令阿僧祇眾觀察、阿僧祇眾歡喜、阿僧祇眾快樂、阿僧祇眾深信增長、阿僧祇眾志樂清淨、阿</span></p>
-<p class="viet">Lại hiện trăm ngàn ức na do tha bất tư nghì diệu bửu quang diệm, do từ thiện căn đại nguyện thuở trước khởi ra, vì đã từng cúng dường vô lượng Như Lai, vì tu tập hạnh thanh tịnh không phóng dật, vì tâm đại bi vô ngại sanh ra thiện căn, vì hiển bày Phật lực rộng khắp, vì dứt nghi của tất cả chúng sanh, vì khiến đều được thấy Như Lai, vì khiến vô lượng chúng sanh trụ nơi thiện căn, vì hiển bày thần lực tự tại của Như Lai, vì muốn khiến chúng sanh được vào khắp nơi biển rốt ráo, vì khiến tất cả Bồ Tát đại chúng trong các Phật độ đều đến họp, vì muốn khai thị Phật pháp bất tư nghì. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lúc đó, Ðức Như Lai vì lòng đại bi rộng khắp hiển bày tất cả sự trang nghiêm của nhứt thiết trí, muốn cho những chúng sanh trong bất khả thuyết vô số thế giới, kẻ chưa tin thời được tin, đã tin thời thêm lớn, đã thêm lớn thời được thanh tịnh, đã thanh tịnh thời được thuần thục, đã thuần thục thời khiến điều phục, quán sát pháp thậm thâm, đủ vô lượng trí huệ, phát sanh vô lượng tâm quảng đại, tâm từ bi không thối chuyển, chẳng trái pháp tánh, chẳng sợ thiệt tế, chứng lý chơn thiệt, đủ tất cả ba la mật, thật hành thiện căn xuất thế đều thanh tịnh như Phổ Hiền, được Phật tự tại rời lìa cảnh giới ma vào cảnh giới Phật, rõ biết thâm pháp, được trí bất tư nghì, trọn không thối chuyển thệ nguyện đại thừa, thường thấy chư Phật chưa từng bỏ rời, thành tựu chứng trí chứng vô lượng pháp, đủ vô biên tạng phước đức, phát tâm hoan hỷ vào bực vô nghi, thanh tịnh lìa ác, nương nhứt thiết trí thấy pháp bất động, được vào Bồ Tát hội, thường sanh nhà Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0119c02–0119c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 10/17 · quyển 22 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">爾時，如來大悲普覆，示一切智所有莊嚴，欲令不可說百千億那由他阿僧祇世界中眾生，未信者信，已信者增長，已增長者令其清淨，已清淨者令其成熟，已成熟者令心調伏；</span></p>
-<p class="viet">Ðức Thế Tôn hiện sự trang nghiêm như vậy đều do những thiện căn nhóm họp từ thời quá khứ làm thành, vì muốn điều phục chúng sanh, vì khai thị oai đức lớn của Như Lai, vì chiếu sang tạng trí huệ vô ngại, vì thị hiện vô biên thắng đức rất hùng mãnh của Như Lai, vì hiển thị bất tư nghì thần biến lớn của Như Lai, vì dùng thần lực hiện Phật thân trong tất cả loài, vì thị hiện thần thông biến hóa vô biên của Như Lai, vì bổn nguyện đều thành tựu viên mãn, vì hiển thị trí huệ dũng mãnh có thể đến khắp nơi của Như Lai, vì tự tại với tất cả pháp mà thành Pháp Vương, vì xuất sanh tất cả môn trí huệ, vì thị hiện thân Như Lai thanh tịnh, vì hiện thân Phật rất vi diệu, vì hiển thị chứng được pháp bình đẳng của tam thế Phật, vì khai thị tạng thiện căn thanh thịnh, vì hiển bày sắc thân vi diệu tuyệt thế gian, vì hiển bày tướng đầy đủ thập lực khiến ngườ thấy không nhàm, là mặt nhựt của thế gian vì chiếu suốt ba đời.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0119c28–0120a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -233,12 +367,20 @@ Các mục kinh liệt kê (theo bản Việt):
 18. vì hiển bày tướng đầy đủ thập lực khiến ngườ thấy không nhàm
 19. là mặt nhựt của thế gian vì chiếu suốt ba đời.
 
+### Đoạn 10/17 · quyển 22 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">爾時，如來大悲普覆，示一切智所有莊嚴，欲令不可說百千億那由他阿僧祇世界中眾生，未信者信，已信者增長，已增長者令其清淨，已清淨者令其成熟，已成熟者令心調伏；</span></p>
+<p class="viet">Ðấng Pháp Vương tự tại tất cả công đức đều từ thiện căn thuở trước hiện ra. Dầu tất cả Bồ Tát ca ngợi tuyên dương trải qua tất cả kiếp cũng chẳng cùng tận được.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0119c28–0120a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 ### Đoạn 11/17 · quyển 22 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">世尊所現如是莊嚴，皆是過去先所積集善根所成，為欲調伏諸眾生故，開示如來大威德故，照明無礙智慧藏故，示現如來無邊勝德極熾然故，顯示如來不可思議大神變故，以神通力於一切趣現佛身故，示現</span></p>
-<p class="viet">Ðấng Pháp Vương tự tại tất cả công đức đều từ thiện căn thuở trước hiện ra. Dầu tất cả Bồ Tát ca ngợi tuyên dương trải qua tất cả kiếp cũng chẳng cùng tận được.</p>
 <p class="viet">Lúc bấy giờ Ðâu Suất Thiên Vương cùng trăm ngàn ức na do tha vô số Ðâu Suất Thiên Tử chấp tay hướng Phật bạch rằng: 'Lành thay đấng Thế Tôn, đấng Thiện Thệ, đấng Như Lai Ứng Cúng Ðẳng Chánh Giác! Xin đấng đại từ thương xót chúng tôi mà ngự nơi cung điện nầy'.</p>
+<p class="viet">Ðức Thế Tôn vì muốn cho tất cả chúng sanh được hoan hỷ, tất cả Bồ Tát được tỏ ngộ thâm pháp, tất cả Ðâu Suất Thiên Tử thêm lớn chí nguyện, Thiên Vương cúng dường không nhàm, chúng sanh vì nhớ đến Phật mà phất tâm, mà chủng thiện căn phước đức thấy Phật, thường phát khởi lòng tin thanh tịnh, thấy Phật cúng dường không lòng mong cầu, tất cả chí nguyện đều thanh tịnh, siêng tu tập thiện căn không lười nghỉ, phát đại nguyện cầu nhứt thiết trí, nên thọ lời thỉnh của Thiên Vương mà vào ngự trong điện Bửu Trang Nghiêm.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120a12–0120a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -246,7 +388,8 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，兜率陀天王奉為如來嚴辦如是諸供具已，與百千億那由他阿僧祇兜率天子向佛合掌，白佛言：</span></p>
-<p class="viet">Ðức Thế Tôn vì muốn cho tất cả chúng sanh được hoan hỷ, tất cả Bồ Tát được tỏ ngộ thâm pháp, tất cả Ðâu Suất Thiên Tử thêm lớn chí nguyện, Thiên Vương cúng dường không nhàm, chúng sanh vì nhớ đến Phật mà phất tâm, mà chủng thiện căn phước đức thấy Phật, thường phát khởi lòng tin thanh tịnh, thấy Phật cúng dường không lòng mong cầu, tất cả chí nguyện đều thanh tịnh, siêng tu tập thiện căn không lười nghỉ, phát đại nguyện cầu nhứt thiết trí, nên thọ lời thỉnh của Thiên Vương mà vào ngự trong điện Bửu Trang Nghiêm. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Tất cả thế giới ở mười phương cũng đều như vậy cả.</p>
+<p class="viet">Liền lúc Ðức Như Lai ngự trên bửu tòa, điện Bửu Trang Nghiêm tự nhiên trang nghiêm vượt hẳn trên sự trang nghiêm của chư Thiên. Vô số bửu võng giăng khắp bốn phía, khắp nơi rưới mây báu vi diệu vô lượng: mây đồ trang nghiêm, mây bửu y, mây hương chiên đàn, mây hương kiên cố, mây lọng báu, mây hoa báu. Khắp nơi vang bất tư nghì tiếng kỹ nhạc ca ngợi nhứt thiết chủng trí của Như Lai. Tiếng nhạc nầy đều tương ưng với diệu pháp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120a26–0120b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -264,7 +407,6 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，一切寶莊嚴殿，自然而有妙好莊嚴，出過諸天莊嚴之上，一切寶網周匝彌覆，普雨一切上妙寶雲，普雨一切莊嚴具雲，普雨一切寶衣雲，普雨一切栴檀香雲，普雨一切堅固香雲，普雨一切寶莊嚴蓋雲</span></p>
-<p class="viet">Do thần lực của Ðức Phật khiến tâm của Ðâu Suất Thiên Vương không động loạn, thiện căn thuở trước đều được viên mãn, vô lượng thiện pháp càng thêm kiên cố, tăng trưởng lòng tin thanh tịnh, khởi đại tinh tấn, sanh đại hoan hỷ, chí nguyện thanh tịnh phát bồ đề tâm, niệm pháp không dứt, tổng trì chẳng quên.</p>
 <p class="viet">Ðâu Suất Thiên Vương thừa oai lực của Ðức Phật, liền tự nhớ căn lành đã gieo trồng nơi chư Phật quá khứ, nên nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120b12–0120b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -277,19 +419,20 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0120b23–0120c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 15/17 · quyển 22 · văn xuôi
+### Đoạn 15/17 · quyển 22 · kệ tụng, 42 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">彼曾入此山王殿，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Xưa có Phật hiệu Vô Ngại Nguyệt<br>Trong những cát tường là bực nhứt<br>Phật từng vào điện Trang Nghiêm nầy<br>Thế nên chốn nầy rất cát tường.<br>Xưa có Như Lai hiệu Quảng Trí<br>Trong những cát tường là bực nhứt<br>Phật từng vào điện Kim Sắc nầy<br>Thế nên chốn nầy rất cát tường.<br>Xưa có Như Lai hiệu Phổ Nhãn <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120c06–0120c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 16/17 · quyển 22 · kệ tụng, 42 câu
+### Đoạn 16/17 · quyển 22 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">如此世界兜率天王，承佛神力以頌讚歎過去諸佛；</span></p>
-<p class="viet">Xưa có Phật hiệu Vô Ngại Nguyệt<br>Trong những cát tường là bực nhứt<br>Phật từng vào điện Trang Nghiêm nầy<br>Thế nên chốn nầy rất cát tường.<br>Xưa có Như Lai hiệu Quảng Trí<br>Trong những cát tường là bực nhứt<br>Phật từng vào điện Kim Sắc nầy<br>Thế nên chốn nầy rất cát tường.<br>Xưa có Như Lai hiệu Phổ Nhãn <em>(… còn 33 câu, xem Toàn văn)</em></p>
+<p class="viet">Bất khả thuyết chúng Bồ Tát đều từ những quốc độ phương khác cùng đến nhóm họp.</p>
+<p class="viet">Chúng hội thanh tịnh, pháp thân không hai, không sở y mà có thể tự tại khởi thân hạnh của Phật. Khi chúng hội an tọa xong, trong điện Bửu Trang Nghiêm tự nhiên có vô lượng vô số đồ đẹp lạ hơn những đồ cúng dường của chư Thiên, những là tràng hoa, y phục hương thoa, hương bột, lọng báu, tràng phan, kỹ nhạc, ca tán, tất cả đều chẳng thể đếm kể được, dùng tâm quảng đại cung kính cúng dường Ðức Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120c17–0121a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -297,9 +440,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第二十二</span></p>
-<p class="viet">Bất khả thuyết chúng Bồ Tát đều từ những quốc độ phương khác cùng đến nhóm họp.</p>
-<p class="viet">Chúng hội thanh tịnh, pháp thân không hai, không sở y mà có thể tự tại khởi thân hạnh của Phật. Khi chúng hội an tọa xong, trong điện Bửu Trang Nghiêm tự nhiên có vô lượng vô số đồ đẹp lạ hơn những đồ cúng dường của chư Thiên, những là tràng hoa, y phục hương thoa, hương bột, lọng báu, tràng phan, kỹ nhạc, ca tán, tất cả đều chẳng thể đếm kể được, dùng tâm quảng đại cung kính cúng dường Ðức Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0121a06–0121a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Tất cả Ðâu Suất thiên cung ở mười phương đều như thế cả.</p>
+<p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0121a06–0121a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <!-- VIETLAI:END -->
@@ -316,7 +459,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 22)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 22</div><div class="kinh-body">
 <p class="viet">23. PHẨM THĂNG ÐÂU SUẤT THIÊN CUNG THỨ HAI MƯƠI BA</p>
 <p class="viet">(Hán Bộ Trọn Quyển 22)</p>
 <p class="viet">Lúc bây giờ, do thần lực của Đức Phật, thập phương tất cả thế giới, trong mỗi Diêm Phù Ðề đều thấy Ðức Phật ngự dưới cây bồ đề, đều có Bồ Tát thừa oai lực của Phật mà thuyết pháp, không ai chẳng cho rằng Ðức Phật luôn ở trước mình.</p>
@@ -404,7 +547,6 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bất khả thuyết chúng Bồ Tát đều từ những quốc độ phương khác cùng đến nhóm họp.</p>
 <p class="viet">Chúng hội thanh tịnh, pháp thân không hai, không sở y mà có thể tự tại khởi thân hạnh của Phật. Khi chúng hội an tọa xong, trong điện Bửu Trang Nghiêm tự nhiên có vô lượng vô số đồ đẹp lạ hơn những đồ cúng dường của chư Thiên, những là tràng hoa, y phục hương thoa, hương bột, lọng báu, tràng phan, kỹ nhạc, ca tán, tất cả đều chẳng thể đếm kể được, dùng tâm quảng đại cung kính cúng dường Ðức Phật.</p>
 <p class="viet">Tất cả Ðâu Suất thiên cung ở mười phương đều như thế cả.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a></span>
 </div></div>
@@ -472,22 +614,22 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">如此世界兜率天王，承佛神力以頌讚歎過去諸佛；十方一切諸世界中兜率天王，悉亦如是歎佛功德。</p>
 <p class="han">爾時，世尊於一切寶莊嚴殿摩尼寶藏師子座上，結跏趺坐，法身清淨，妙用自在，與三世佛同一境界；住一切智，與一切佛同入一性；佛眼明了，見一切法皆無障礙；有大威力，普遊法界未甞休息；具大神通，隨有可化眾生之處，悉能遍往；以一切諸佛無礙莊嚴而嚴其身，善知其時，為眾說法；不可說諸菩薩眾，各從他方種種國土而共來集；眾會清淨，法身無二，無所依止，而能自在，起佛身行。坐此座已，於其殿中自然而有無量無數殊特妙好出過諸天供養之具，所謂：華鬘、衣服、塗香、末香、寶蓋、幢幡、妓樂、歌讚。如是等事，一一皆悉不可稱數。以廣大心恭敬尊重，供養於佛；十方一切兜率陀天，悉亦如是。</p>
 <p class="han">大方廣佛華嚴經卷第二十二</p>
-<p class="han">所【大】，有【宋】【元】【明】</p>
-<p class="han">越【大】，起【宮】</p>
-<p class="han">寶【大】，〔－〕【宋】【元】【明】【宮】</p>
-<p class="han">耀【大】＊，曜【宮】＊</p>
-<p class="han">香【大】，〔－〕【宮】</p>
-<p class="han">盡【大】，邊【宋】</p>
-<p class="han">諸【大】，〔－〕【宮】</p>
-<p class="han">根【大】，恨【宮】</p>
-<p class="han">辭【大】＊，詞【宋】【元】【明】【宮】＊</p>
-<p class="han">芽【大】，牙【宋】</p>
-<p class="han">于【大】，於【宋】【元】【明】</p>
-<p class="han">諭【大】，喻【宋】【元】【明】【宮】</p>
-<p class="han">辦【CB】【宋】【元】【明】【宮】，辨【大】</p>
-<p class="han">跏【大】，加【宋】【元】</p>
-<p class="han">婆【CB】【麗-CB】，娑【大】(cf.K08n0080_p0557b12;X74n1470_p0170a07)覆【CB】【麗-CB】【磧-CB】，復【大】(cf.K08n0080_p0557c20;Q07_p0810b03)游【CB】【麗-CB】，遊【大】(cf.K08n0080_p0562a05)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>

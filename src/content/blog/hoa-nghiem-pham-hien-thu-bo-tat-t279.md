@@ -283,31 +283,19 @@ So sánh:
 <!-- VIETLAI:START -->
 ## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phần này đi lần lượt qua **toàn bộ 69 đoạn kinh** mà bài phụ trách (quyển 14, 15, CBETA T10 no. 279, 0072a22–0080c01), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+Phần này đi lần lượt qua **toàn bộ 67 đoạn kinh** mà bài phụ trách (quyển 14, 15, CBETA T10 no. 279, 0072a22–0080c01), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/69 · quyển 14 · văn xuôi
+### Đoạn 1/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">賢首品第十二之一</span></p>
-<p class="viet">Nếu được thấy Phật, nên nguyện chúng sanh, được vô ngại nhãn, thấy tất cả Phật.</p>
-<p class="viet">Lúc ngắm kỹ Phật, nên nguyện chúng sanh, đều như Phổ Hiền, xinh đẹp nghiêm tốt.</p>
-<p class="viet">Lúc thấy tháp Phật, nên nguyện chúng sanh, tôn trọng như tháp, thọ trời người cúng.</p>
-<p class="viet">Cung kính xem tháp, nên nguyện chúng sanh, chư thiên và người, cùng nhau chiêm ngưỡng.</p>
-<p class="viet">Ðảnh lễ tháp Phật, nên nguyện chúng sanh, tất cả trời người, chẳng thấy đảnh được.</p>
-<p class="viet">Ði nhiễu tháp Phật, nên nguyện chúng sanh, tu hành không trái, thành nhứt thiết trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0072a22–0072b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 2/69 · quyển 14 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">十方一切諸如來，</span></p>
+<p class="viet">Ði nhiễu tháp Phật, nên nguyện chúng sanh, tu hành không trái, thành nhứt thiết trí.</p>
+<p class="viet">Nhiễu tháp ba vòng, nên nguyện chúng sanh, siêng cầu Phật đạo, lòng không biếng trễ.</p>
+<p class="viet">Khen công Ðức Phật, nên nguyện chúng sanh, đều đủ công đức, ca ngợi vô tận.</p>
 <p class="viet">Khen tướng hảo Phật, nên nguyện chúng sanh, thành tựu Phật thân, chứng pháp vô tướng.</p>
 <p class="viet">Nếu lúc rửa chân, nên nguyện chúng sanh, đủ sức thần túc, chỗ đi vô ngại.</p>
-<p class="viet">Ngủ nghỉ phải thời, nên nguyện chúng sanh, thân được an ổn, lòng không động loạn.</p>
-<p class="viet">Ngủ vừa tỉnh giấc, nên nguyện chúng sanh, tất cả trí giác, ngó khắp mười phương.</p>
-<p class="viet">Phật tử! Nếu chư Bồ Tát dụng tâm như vậy thời được tất cả công đức thắng diệu. Tất cả thế gian: chư thiên, ma, phạm, sa môn, bà la môn, càn thát bà, a tu la v.v... nhẫn đến tất cả Thanh Văn, Duyên Giác không thể làm lay động được. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0072b05–0072b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Ngủ nghỉ phải thời, nên nguyện chúng sanh, thân được an ổn, lòng không động loạn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0072a22–0072b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -322,7 +310,16 @@ Các mục kinh liệt kê (theo bản Việt):
 8. a tu la v.v... nhẫn đến tất cả Thanh Văn
 9. Duyên Giác không thể làm lay động được.
 
-### Đoạn 3/69 · quyển 14 · văn xuôi
+### Đoạn 2/67 · quyển 14 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">十方一切諸如來，</span></p>
+<p class="viet">12. PHẨM HIỀN THỦ THỨ MƯỜI HAI</p>
+<p class="viet">Văn Thù Sư Lợi Bồ Tát nói hạnh thanh tịnh không trược loạn đại công đức rồi, vì muốn hiển thị công đức của bồ đề tâm, nên nói kệ hỏi Hiền Thủ Bồ Tát:</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0072b05–0072b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 3/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">深信於佛及佛法，</span></p>
@@ -330,7 +327,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0072b16–0072b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/69 · quyển 14 · văn xuôi
+### Đoạn 4/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">信能超出眾魔路，</span></p>
@@ -338,7 +335,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0072b27–0072c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/69 · quyển 14 · văn xuôi
+### Đoạn 5/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若常信奉於尊法，</span></p>
@@ -346,7 +343,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0072c09–0072c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/69 · quyển 14 · văn xuôi
+### Đoạn 6/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若為諸佛所護念，</span></p>
@@ -354,7 +351,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0072c20–0073a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/69 · quyển 14 · văn xuôi
+### Đoạn 7/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若常覩見無量佛，</span></p>
@@ -362,7 +359,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073a02–0073a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 8/69 · quyển 14 · văn xuôi
+### Đoạn 8/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若處生死無疲厭，</span></p>
@@ -370,7 +367,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073a13–0073a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/69 · quyển 14 · văn xuôi
+### Đoạn 9/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若能超出四魔境，</span></p>
@@ -378,7 +375,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073a24–0073b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/69 · quyển 14 · văn xuôi
+### Đoạn 10/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若具隨好為嚴飾，</span></p>
@@ -386,7 +383,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073b06–0073b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 11/69 · quyển 14 · văn xuôi
+### Đoạn 11/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">則以智慧為先導，</span></p>
@@ -394,7 +391,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073b17–0073b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/69 · quyển 14 · văn xuôi
+### Đoạn 12/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若獲功德法性身，</span></p>
@@ -402,7 +399,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073b28–0073c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 13/69 · quyển 14 · văn xuôi
+### Đoạn 13/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">則彼所行無與等，</span></p>
@@ -410,7 +407,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073c10–0073c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 14/69 · quyển 14 · văn xuôi
+### Đoạn 14/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">於彼十方世界中，</span></p>
@@ -418,7 +415,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0073c21–0074a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 15/69 · quyển 14 · văn xuôi
+### Đoạn 15/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">施戒忍進及禪定，</span></p>
@@ -426,7 +423,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074a03–0074a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 16/69 · quyển 14 · văn xuôi
+### Đoạn 16/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">能以一手遍三千，</span></p>
@@ -434,7 +431,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074a14–0074a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 17/69 · quyển 14 · văn xuôi
+### Đoạn 17/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">菩薩右手放淨光，</span></p>
@@ -442,7 +439,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074a25–0074b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 18/69 · quyển 14 · văn xuôi
+### Đoạn 18/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">普散十方諸國土，</span></p>
@@ -450,7 +447,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074b07–0074b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 19/69 · quyển 14 · văn xuôi
+### Đoạn 19/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">手出供具難思議，</span></p>
@@ -458,7 +455,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074b18–0074b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 20/69 · quyển 14 · văn xuôi
+### Đoạn 20/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">或以獨覺清淨門，</span></p>
@@ -466,7 +463,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074b29–0074c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 21/69 · quyển 14 · văn xuôi
+### Đoạn 21/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">或以飲食上好味，</span></p>
@@ -474,7 +471,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074c11–0074c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 22/69 · quyển 14 · văn xuôi
+### Đoạn 22/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">悉能應現同其事，</span></p>
@@ -482,7 +479,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0074c22–0075a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 23/69 · quyển 14 · văn xuôi
+### Đoạn 23/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">或有貪欲瞋恚癡，</span></p>
@@ -490,7 +487,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0075a04–0075a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 24/69 · quyển 14 · văn xuôi
+### Đoạn 24/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">或為國王及大臣，</span></p>
@@ -498,7 +495,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0075a15–0075a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 25/69 · quyển 14 · văn xuôi
+### Đoạn 25/67 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">或現邪命種種行，</span></p>
@@ -506,20 +503,12 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0075a26–0075b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 26/69 · quyển 14 · văn xuôi
+### Đoạn 26/67 · quyển 14 · kệ tụng, 550 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">為其方便說妙法，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0075b08–0075b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 27/69 · quyển 14 · kệ tụng, 551 câu
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">結跏【大】，結加【宮】</span></p>
-<p class="viet">Nay tôi đã vì chư Bồ Tát<br>Nói hạnh thanh tịnh Phật đã tu<br>Ngài cũng nên ở trong hội này<br>Diễn đạt tu hành công đức lớn.<br>Lúc đó Hiền Thủ Bồ Tát nói kệ đáp:<br>Lành thay xin ngài lóng nghe đây<br>Những công đức đó chẳng lường được<br>Nay tôi tùy sức, nói ít phần<br>Như một giọt nước trong biển lớn. <em>(… còn 542 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0075b17–0075b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Nay tôi đã vì chư Bồ Tát<br>Nói hạnh thanh tịnh Phật đã tu<br>Ngài cũng nên ở trong hội này<br>Diễn đạt tu hành công đức lớn.<br>Lúc đó Hiền Thủ Bồ Tát nói kệ đáp:<br>Lành thay xin ngài lóng nghe đây<br>Những công đức đó chẳng lường được<br>Nay tôi tùy sức, nói ít phần<br>Như một giọt nước trong biển lớn. <em>(… còn 541 câu, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0075b08–0075b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -590,340 +579,324 @@ Các mục kinh liệt kê (theo bản Việt):
 30. Có người chẳng biết pháp xuất ly
 31. Chẳng cầu giải thoát lìa ồn náo
 
-### Đoạn 28/69 · quyển 15 · văn xuôi
+### Đoạn 27/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">大方廣佛華嚴經卷[＊]第十五</span></p>
+<p class="hanviet"><span class="han">賢首品第十二之二</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0075b20–0075c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0075b23–0075c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 29/69 · quyển 15 · văn xuôi
+### Đoạn 28/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">令執燈明供養佛，</span></p>
+<p class="hanviet"><span class="han">亦然種種諸明炬，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0075c03–0075c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0075c05–0075c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 30/69 · quyển 15 · văn xuôi
+### Đoạn 29/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">專思解脫妙法味。</span></p>
+<p class="hanviet"><span class="han">普滅世間諸渴愛。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0075c14–0075c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0075c16–0075c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 31/69 · quyển 15 · văn xuôi
+### Đoạn 30/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">及以樂法樂眾僧，</span></p>
+<p class="hanviet"><span class="han">普使念佛法僧寶，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0075c25–0076a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0075c27–0076a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 32/69 · quyển 15 · văn xuôi
+### Đoạn 31/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">一切諸法無所有。</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0076a09–0076a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 32/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">此光能覺毀禁者，</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0076a20–0076b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 33/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">速成無上佛菩提。</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0076b02–0076b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 34/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">為菩提故求正法，</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0076b13–0076b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 35/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">悉得正定三昧樂。</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0076b24–0076c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 36/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">此光開悟諸菩薩，</span></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0076c06–0076c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 37/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">是故得成此光明。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076a07–0076a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0076c17–0076c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 33/69 · quyển 15 · văn xuôi
+### Đoạn 38/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">解財如夢如浮雲，</span></p>
+<p class="hanviet"><span class="han">眾香妙華幢蓋等，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076a18–0076a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0076c28–0077a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 34/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">恭敬供養無疲厭。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076a29–0076b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 35/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">諸根智慧悉通達，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076b11–0076b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 36/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">以是得成此光明。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076b22–0076c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 37/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">令求法者意充滿，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076c04–0076c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 38/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">戒定智慧增上法。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076c15–0076c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 39/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">寶幢幡蓋無央數，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0076c26–0077a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 40/69 · quyển 15 · văn xuôi
+### Đoạn 39/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">是故得成此光明。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077a08–0077a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077a10–0077a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 41/69 · quyển 15 · văn xuôi
+### Đoạn 40/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">諸根缺者令具足，</span></p>
+<p class="hanviet"><span class="han">令失心者得正念，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077a19–0077b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077a21–0077b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 42/69 · quyển 15 · văn xuôi
+### Đoạn 41/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">是故得成此光明。</span></p>
+<p class="hanviet"><span class="han">皆令變作妙華鬘。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077b01–0077b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077b03–0077b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 43/69 · quyển 15 · văn xuôi
+### Đoạn 42/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">無量無數如恒沙，</span></p>
+<p class="hanviet"><span class="han">隨彼宿緣同行者，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077b12–0077b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077b14–0077b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 44/69 · quyển 15 · văn xuôi
+### Đoạn 43/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">於此光明莫能覩。</span></p>
+<p class="hanviet"><span class="han">非無德者所能處。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077b23–0077c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077b25–0077c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 45/69 · quyển 15 · văn xuôi
+### Đoạn 44/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">妙好蓮華所圍遶，</span></p>
+<p class="hanviet"><span class="han">具足修行佛功德，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077c05–0077c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077c07–0077c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 46/69 · quyển 15 · văn xuôi
+### Đoạn 45/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">而於東方從定出；</span></p>
+<p class="hanviet"><span class="han">是名菩薩三昧力。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077c16–0077c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077c18–0077c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 47/69 · quyển 15 · văn xuôi
+### Đoạn 46/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">菩薩悉入無有餘，</span></p>
+<p class="hanviet"><span class="han">於色塵中從定出，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0077c27–0078a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0077c29–0078a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 48/69 · quyển 15 · văn xuôi
+### Đoạn 47/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">諸天世人莫能知。</span></p>
+<p class="hanviet"><span class="han">性空寂滅無所作。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078a09–0078a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078a11–0078a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 49/69 · quyển 15 · văn xuôi
+### Đoạn 48/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">於法塵中從定出，</span></p>
+<p class="hanviet"><span class="han">從意起定心不亂，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078a20–0078b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078a22–0078b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 50/69 · quyển 15 · văn xuôi
+### Đoạn 49/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">辟支佛身從定出；</span></p>
+<p class="hanviet"><span class="han">諸天身中從定出；</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078b02–0078b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078b04–0078b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 51/69 · quyển 15 · văn xuôi
+### Đoạn 50/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">金剛地中從定出；</span></p>
+<p class="hanviet"><span class="han">佛光明中從定出；</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078b13–0078b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078b15–0078b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 52/69 · quyển 15 · văn xuôi
+### Đoạn 51/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">眾生業報難思議，</span></p>
+<p class="hanviet"><span class="han">終無有諭能諭此，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078b24–0078c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078b26–0078c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 53/69 · quyển 15 · văn xuôi
+### Đoạn 52/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">影像普遍於十方，</span></p>
+<p class="hanviet"><span class="han">十方普現不思議，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078c06–0078c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078c08–0078c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 54/69 · quyển 15 · văn xuôi
+### Đoạn 53/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">而不能令眾歡喜！</span></p>
+<p class="hanviet"><span class="han">入彼身中生妙辯。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078c17–0078c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0078c19–0079a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 55/69 · quyển 15 · văn xuôi
+### Đoạn 54/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">尚能變化不思議，</span></p>
+<p class="hanviet"><span class="han">彼知天主欲行時，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0078c28–0079a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079a01–0079a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 56/69 · quyển 15 · văn xuôi
+### Đoạn 55/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">而於諸定不自在！</span></p>
+<p class="hanviet"><span class="han">首共須彌正齊等。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079a10–0079a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079a12–0079a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 57/69 · quyển 15 · văn xuôi
+### Đoạn 56/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">猶能摧破大怨敵，</span></p>
+<p class="hanviet"><span class="han">從天業報而生得，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079a21–0079b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079a23–0079b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 58/69 · quyển 15 · văn xuôi
+### Đoạn 57/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">咸令順寂除貪愛。</span></p>
+<p class="hanviet"><span class="han">而不濟度諸群生！</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079b03–0079b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079b05–0079b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 59/69 · quyển 15 · văn xuôi
+### Đoạn 58/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">善法堂內亦如是，</span></p>
+<p class="hanviet"><span class="han">能令眷屬悉歡喜，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079b14–0079b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079b16–0079b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 60/69 · quyển 15 · văn xuôi
+### Đoạn 59/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">於禪解脫不自在！</span></p>
+<p class="hanviet"><span class="han">於一念中皆辨了。</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079b25–0079c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079b27–0079c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 61/69 · quyển 15 · văn xuôi
+### Đoạn 60/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">一切鳥獸諸音聲，</span></p>
+<p class="hanviet"><span class="han">逮得無礙妙辯才，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079c07–0079c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079c09–0079c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 62/69 · quyển 15 · văn xuôi
+### Đoạn 61/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">兜率陀天霜雪色；</span></p>
+<p class="hanviet"><span class="han">大海水上金剛色；</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079c18–0079c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0079c20–0080a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 63/69 · quyển 15 · văn xuôi
+### Đoạn 62/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">龍王住處寶藏色；</span></p>
+<p class="hanviet"><span class="han">閻浮提中帝青色；</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0079c29–0080a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0080a02–0080a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 64/69 · quyển 15 · văn xuôi
+### Đoạn 63/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">種種雜華為莊嚴；</span></p>
+<p class="hanviet"><span class="han">具足種種寶莊嚴，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0080a11–0080a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0080a13–0080a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 65/69 · quyển 15 · văn xuôi
+### Đoạn 64/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">亦雨種種莊嚴寶。</span></p>
+<p class="hanviet"><span class="han">種種樂音皆具足；</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0080a22–0080b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0080a24–0080b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 66/69 · quyển 15 · văn xuôi
+### Đoạn 65/67 · quyển 15 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">尚能現此難思力，</span></p>
+<p class="hanviet"><span class="han">一切譬諭無能顯，</span></p>
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0080b04–0080b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0080b06–0080b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 67/69 · quyển 15 · văn xuôi
+### Đoạn 66/67 · quyển 15 · kệ tụng, 871 câu
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">趣大乘者甚難遇。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0080b15–0080b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 68/69 · quyển 15 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">大方廣佛華嚴經卷第十五</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0080c01–0080c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 69/69 · quyển 15 · kệ tụng, 873 câu
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">瓔珞【大】，纓絡【聖】</span></p>
-<p class="viet">Có thắng tam muội tên an lạc<br>Hay khắp cứu độ các quần sanh<br>Phóng đại quang minh bất tư nghị<br>Khiến ai được thấy đều điều phục.<br>Quang minh đã phóng tên thiện hiện<br>Nếu có ai gặp quang minh này<br>Tất được lợi ích chẳng luống uổng<br>Nhơn đây được thành trí vô thượng,<br>Bồ Tát trước hiện nơi chư Phật <em>(… còn 864 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0080c01–0080c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="hanviet"><span class="han">如法修行真實解！</span></p>
+<p class="viet">Có thắng tam muội tên an lạc<br>Hay khắp cứu độ các quần sanh<br>Phóng đại quang minh bất tư nghị<br>Khiến ai được thấy đều điều phục.<br>Quang minh đã phóng tên thiện hiện<br>Nếu có ai gặp quang minh này<br>Tất được lợi ích chẳng luống uổng<br>Nhơn đây được thành trí vô thượng,<br>Bồ Tát trước hiện nơi chư Phật <em>(… còn 862 câu, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0080b17–0080b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -1047,6 +1020,14 @@ Các mục kinh liệt kê (theo bản Việt):
 30. Thiền định, thần thông còn như ý
 31. Huống đấng xuất thế gian vô thượng
 
+### Đoạn 67/67 · quyển 15 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">大方廣佛華嚴經卷第十五</span></p>
+<p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0080c01–0080c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 <!-- VIETLAI:END -->
 
 ## Ý nghĩa
@@ -1069,12 +1050,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 14, 15)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
-<p class="viet">Nếu được thấy Phật, nên nguyện chúng sanh, được vô ngại nhãn, thấy tất cả Phật.</p>
-<p class="viet">Lúc ngắm kỹ Phật, nên nguyện chúng sanh, đều như Phổ Hiền, xinh đẹp nghiêm tốt.</p>
-<p class="viet">Lúc thấy tháp Phật, nên nguyện chúng sanh, tôn trọng như tháp, thọ trời người cúng.</p>
-<p class="viet">Cung kính xem tháp, nên nguyện chúng sanh, chư thiên và người, cùng nhau chiêm ngưỡng.</p>
-<p class="viet">Ðảnh lễ tháp Phật, nên nguyện chúng sanh, tất cả trời người, chẳng thấy đảnh được.</p>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 14</div><div class="kinh-body">
 <p class="viet">Ði nhiễu tháp Phật, nên nguyện chúng sanh, tu hành không trái, thành nhứt thiết trí.</p>
 <p class="viet">Nhiễu tháp ba vòng, nên nguyện chúng sanh, siêng cầu Phật đạo, lòng không biếng trễ.</p>
 <p class="viet">Khen công Ðức Phật, nên nguyện chúng sanh, đều đủ công đức, ca ngợi vô tận.</p>
@@ -1634,8 +1610,10 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đều nói như vậy đủ tất cả</p>
 <p class="viet">Biết cảnh giới lời bất tư nghị</p>
 <p class="viet">Đây là thuyết pháp tam muội lực.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 15</div><div class="kinh-body">
 <p class="viet">Có thắng tam muội tên an lạc</p>
 <p class="viet">Hay khắp cứu độ các quần sanh</p>
 <p class="viet">Phóng đại quang minh bất tư nghị</p>
@@ -2507,9 +2485,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu tụng trì được phẩm kinh này</p>
 <p class="viet">Phước này tối thắng hơn người trước.</p>
 <p class="viet">Lúc Hiền Thủ Bồ Tát nói kệ này rồi, thập phương thế giới chấn động sáu cách, cung ma ẩn khuất, ác đạo thôi dứt. Thập phương chư Phật đều hiện ra trước đồng đưa tay hữu xoa đảnh ngài và đồng tiếng khen: "Lành thay! Ông khéo nói pháp này. Chúng tinh tấn tất cả đều tùy hỷ".</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
-<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a></span>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
 <p class="han">賢首品第十二之一</p>
@@ -3077,26 +3054,26 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">是名說法三昧力。</p>
 <p class="han">大方廣佛華嚴經卷第十四</p>
 <p class="han">𦓷𢔌</p>
-<p class="han">怨【大】，冤【明】</p>
-<p class="han">妓【大】＊，伎【宮】＊</p>
-<p class="han">和尚【大】，和上【宮】</p>
-<p class="han">結跏【大】，結加【宮】</p>
-<p class="han">帬【大】，裙【宋】【元】【明】【宮】</p>
-<p class="han">具神足力【大】，具足神力【宋】</p>
-<p class="han">〔－〕【CB】【明】，（大方…經）七字【大】</p>
-<p class="han">集【大】＊，習【宋】【元】【明】【宮】＊</p>
-<p class="han">為【大】，得【宋】</p>
-<p class="han">獲【大】，得【宋】【元】【明】【宮】</p>
-<p class="han">言辭【大】＊，言詞【宮】＊</p>
-<p class="han">鐘【大】，鍾【宮】</p>
-<p class="han">蓮【大】，華【宮】</p>
-<p class="han">隨樂【大】，隨業【宮】</p>
-<p class="han">受【大】，愛【明】【宮】</p>
-<p class="han">技【大】，妓【宮】</p>
-<p class="han">醫【大】，毉【宋】【元】【明】</p>
-<p class="han">五熱【大】，三熱【宮】</p>
-<p class="han">辦【CB】，辨【大】輪【CB】【麗-CB】【磧-CB】，論【大】(cf.K08n0080_p0508b20;Q07_p0768a02)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">大方廣佛華嚴經卷[＊]第十五</p>
 <p class="han">[＊]于闐國三[＊]藏實叉難陀[＊]奉制譯</p>
 <p class="han">賢首品第十二之二</p>
@@ -3976,33 +3953,33 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">其福最勝過於彼。」</p>
 <p class="han">時，賢首菩薩說此偈已，十方世界六返震動，魔宮隱蔽，惡道休息。十方諸佛普現其前，各以右手而摩其頂，同聲讚言：「善哉！善哉！快說此法！我等一切悉皆隨喜。」</p>
 <p class="han">大方廣佛華嚴經卷第十五</p>
-<p class="han">二【大】，下【宋】【元】【宮】，下新【聖】</p>
-<p class="han">光【大】，先【宋】【元】【明】</p>
-<p class="han">耀【大】＊，曜【宋】【元】【明】【宮】＊</p>
-<p class="han">酥【大】，蘇【聖】</p>
-<p class="han">決了【大】，便了【宮】</p>
-<p class="han">沒【大】，歿【宮】</p>
-<p class="han">主【大】，王【宋】【元】【明】</p>
-<p class="han">瑩【大】，鎣【明】</p>
-<p class="han">功德【CB】【麗-CB】【宋】【元】【明】【宮】，切德【大】(cf.K08n0080_p0513b16)</p>
-<p class="han">諭【大】＊，喻【宮】＊</p>
-<p class="han">亦【大】，自【宮】</p>
-<p class="han">淨【大】，海【聖】</p>
-<p class="han">三【大】，三【元】【明】</p>
-<p class="han">作【大】，化【宋】【元】【明】</p>
-<p class="han">悴【大】，怖【聖】</p>
-<p class="han">昇【大】下同，升【宋】下同【元】下同【明】下同</p>
-<p class="han">如【大】，妙【聖】</p>
-<p class="han">辨【大】，辯【宋】【元】【明】【宮】【聖】</p>
-<p class="han">碼碯【大】＊，瑪瑙【宮】＊，馬碯【聖】</p>
-<p class="han">玻瓈【大】＊，頗梨【宮】＊</p>
-<p class="han">大【大】，天【宮】</p>
-<p class="han">妓【大】，伎【宮】【聖】</p>
-<p class="han">注【大】，霔【宋】【元】【明】</p>
-<p class="han">瓔珞【大】，纓絡【聖】</p>
-<p class="han">返【大】，反【宋】【元】【明】</p>
-<p class="han">離【CB】【麗-CB】【磧-CB】，難【大】(cf.K08n0080_p0511a23;Q07_p0769c23)己【CB】【磧-CB】，已【大】【麗-CB】(cf.Q07_p0770b20)本【CB】【麗-CB】【磧-CB】，木【大】(cf.K08n0080_p0512c04;Q07_p0771a04)衄【CB】【麗-CB】，衂【大】(cf.K08n0080_p0515a09)以【CB】【麗-CB】，為【大】(cf.K08n0080_p0515c23)赤【CB】【麗-CB】【磧-CB】，亦【大】(cf.K08n0080_p0516b18;Q07_p0774a12)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>

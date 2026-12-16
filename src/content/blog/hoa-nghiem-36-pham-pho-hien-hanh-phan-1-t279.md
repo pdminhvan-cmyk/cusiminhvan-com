@@ -213,6 +213,19 @@ Các mục kinh liệt kê (theo bản Việt):
 
 Các mục kinh liệt kê (theo bản Việt):
 
+1. Một là tâm chẳng xa bỏ tất cả chúng sanh.
+2. Hai là đối với chư Bồ Tát xem như Phật.
+3. Ba là trọn chẳng hủy báng tất cả Phật pháp.
+4. Bốn là biết các quốc độ không có cùng tận.
+5. Năm là rất có lòng tin mến nơi Bồ Tát hạnh.
+6. Sáu là chẳng bỏ tâm bình đẳng hư không pháp giới Bồ Ðề.
+7. Bảy là quán sát Bồ Ðề nhập Như Lai lực.
+8. Tám là siêng năng tu tập vô ngại biện tài.
+9. Chín là giáo hóa chúng sanh không nhàm mỏi.
+10. Mười là trụ nơi tất cả thế giới không tâm nhiễm trước.
+
+Các mục kinh liệt kê (theo bản Việt):
+
 1. Chư Phật Tử! Ðại Bồ Tát an trụ trong mười pháp này rồi thời có thể đầy đủ mười thứ thanh tịnh:
 2. Một là thông đạt thậm thâm pháp thanh tịnh.
 3. Hai là thân cận thiện tri thức thanh tịnh.
@@ -224,6 +237,19 @@ Các mục kinh liệt kê (theo bản Việt):
 9. Tám là chẳng chấp trước các kiếp thanh tịnh.
 10. Chín là quán sát tam thế thanh tịnh.
 11. Mười là tu hành tất cả những Phật pháp thanh tịnh.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là thông đạt thậm thâm pháp thanh tịnh.
+2. Hai là thân cận thiện tri thức thanh tịnh.
+3. Ba là hộ trì chư Phật pháp thanh tịnh.
+4. Bốn là liễu đạt hư không giới thanh tịnh.
+5. Năm là thâm nhập pháp giới thanh tịnh.
+6. Sáu là quán sát vô biên tâm thanh tịnh.
+7. Bảy là cùng Bồ Tát đồng thiện căn thanh tịnh.
+8. Tám là chẳng chấp trước các kiếp thanh tịnh.
+9. Chín là quán sát tam thế thanh tịnh.
+10. Mười là tu hành tất cả những Phật pháp thanh tịnh.
 
 ### Đoạn 4/7 · quyển 49 · văn xuôi
 
@@ -237,9 +263,22 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sáu là trí biết tất cả văn tự biện tài.</p>
 <p class="viet">Bảy là trí biết tất cả ngôn ngữ âm thanh từ biện thiện xảo của chúng sanh.</p>
 <p class="viet">Tám là trí hiện thân mình ở khắp trong tất cả thế giới.</p>
-<p class="viet">Chín là trí hiện ảnh tượng mình ở khắp trong tất cả chúng hội đạo tràng. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chín là trí hiện ảnh tượng mình ở khắp trong tất cả chúng hội đạo tràng. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258b25–0258c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là trí biết tất cả tâm hành của chúng sanh.
+2. Hai là trí biết tất cả nghiệp báo của chúng sanh.
+3. Ba là trí biết tất cả Phật pháp.
+4. Bốn là trí biết lý thú thâm mật của tất cả Phật pháp.
+5. Năm là trí biết tất cả môn đà la ni.
+6. Sáu là trí biết tất cả văn tự biện tài.
+7. Bảy là trí biết tất cả ngôn ngữ âm thanh từ biện thiện xảo của chúng sanh.
+8. Tám là trí hiện thân mình ở khắp trong tất cả thế giới.
+9. Chín là trí hiện ảnh tượng mình ở khắp trong tất cả chúng hội đạo tràng.
+10. Mười là trí ở nơi tất cả chỗ thọ sanh đều đầy đủ Nhứt thiết trí.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -247,18 +286,30 @@ Các mục kinh liệt kê (theo bản Việt):
 2. Một là tất cả thế giới vào một lỗ lông, một lỗ lông vào tất cả thế giới.
 3. Hai là tất cả thân chúng sanh vào một thân, một thân vào tất cả thân chúng sanh.
 4. Ba là tất cả kiếp vào một niệm, một niệm vào tất cả kiếp.
+5. Bốn là tất cả Phật pháp vào một pháp, một pháp vào tất cả Phật pháp.
+6. Năm là bất khả thuyết xứ vào một xứ, một xứ vào bất khả thuyết xứ.
+7. Sáu là bất khả thuyết căn vào một căn, một căn vào bất khả thuyết căn.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là tất cả thế giới vào một lỗ lông, một lỗ lông vào tất cả thế giới.
+2. Hai là tất cả thân chúng sanh vào một thân, một thân vào tất cả thân chúng sanh.
+3. Ba là tất cả kiếp vào một niệm, một niệm vào tất cả kiếp.
+4. Bốn là tất cả Phật pháp vào một pháp, một pháp vào tất cả Phật pháp.
+5. Năm là bất khả thuyết xứ vào một xứ, một xứ vào bất khả thuyết xứ.
+6. Sáu là bất khả thuyết căn vào một căn, một căn vào bất khả thuyết căn.
 
 ### Đoạn 5/7 · quyển 49 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Bốn là tất cả Phật pháp vào một pháp, một pháp vào tất cả Phật pháp.</p>
-<p class="viet">Năm là bất khả thuyết xứ vào một xứ, một xứ vào bất khả thuyết xứ.</p>
-<p class="viet">Sáu là bất khả thuyết căn vào một căn, một căn vào bất khả thuyết căn.</p>
 <p class="viet">Bảy là tất cả căn vào phi căn, phi căn vào tất cả căn.</p>
 <p class="viet">Tám là tất cả tưởng vào một tưởng, một tưởng vào tất cả tưởng.</p>
 <p class="viet">Chín là tất cả ngôn âm vào một ngôn âm, một ngôn âm vào tất cả ngôn âm.</p>
-<p class="viet">Mười là tất cả tam thế vào một thế, một thế vào tất cả tam thế. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
+<p class="viet">Mười là tất cả tam thế vào một thế, một thế vào tất cả tam thế.</p>
+<p class="viet">Chư Phật Tử! Ðại Bồ Tát quán sát như vậy rồi thời an trụ mười tâm thắng diệu:</p>
+<p class="viet">Một là an trụ tâm thắng diệu tất cả thế giới ngữ ngôn phi ngữ ngôn.</p>
+<p class="viet">Hai là an trụ tâm thắng diệu tất cả chúng sanh tưởng niệm không chỗ y chỉ. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258c06–0258c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -276,18 +327,24 @@ Các mục kinh liệt kê (theo bản Việt):
 10. Chín là an trụ tâm thắng diệu tam thế chư Phật bình đẳng.
 11. Mười là an trụ tâm thắng diệu tất cả Phật lực vô lượng.
 
-### Đoạn 6/7 · quyển 49 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là an trụ tâm thắng diệu tất cả thế giới ngữ ngôn phi ngữ ngôn.
+2. Hai là an trụ tâm thắng diệu tất cả chúng sanh tưởng niệm không chỗ y chỉ.
+3. Ba là an trụ tâm thắng diệu rốt ráo hư không giới.
+4. Bốn là an trụ tâm thắng diệu vô biên pháp giới.
+5. Năm là an trụ tâm thắng diệu tất cả Phật pháp thâm mật.
+6. Sáu là an trụ tâm thắng diệu pháp thậm thâm vô sai biệt.
+7. Bảy là an trụ tâm thắng diệu trừ diệt tất cả nghi lầm.
+8. Tám là an trụ tâm thắng diệu tất cả thế bình đẳng vô sai biệt.
+9. Chín là an trụ tâm thắng diệu tam thế chư Phật bình đẳng.
+10. Mười là an trụ tâm thắng diệu tất cả Phật lực vô lượng.
+
+### Đoạn 6/7 · quyển 49 · kệ tụng, 11 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Một là trí thiện xảo liễu đạt và xuất sanh Phật pháp thậm thâm quảng đại.</p>
-<p class="viet">Hai là trí thiện xảo tuyên thuyết các thứ Phật pháp.</p>
-<p class="viet">Ba là trí thiện xảo chứng nhập Phật pháp bình đẳng.</p>
-<p class="viet">Bốn là trí thiện xảo minh liễu Phật pháp sai biệt.</p>
-<p class="viet">Năm là trí thiện xảo ngộ giải Phật pháp vô sai biệt.</p>
-<p class="viet">Sáu là trí thiện xảo thâm nhập trang nghiêm Phật pháp.</p>
-<p class="viet">Bảy là trí thiện xảo một phương tiện vào Phật pháp.</p>
-<p class="viet">Tám là trí thiện xảo vô lượng phương tiện vào Phật pháp. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Hai là trí thiện xảo tuyên thuyết các thứ Phật pháp.<br>Ba là trí thiện xảo chứng nhập Phật pháp bình đẳng.<br>Bốn là trí thiện xảo minh liễu Phật pháp sai biệt.<br>Năm là trí thiện xảo ngộ giải Phật pháp vô sai biệt.<br>Sáu là trí thiện xảo thâm nhập trang nghiêm Phật pháp.<br>Bảy là trí thiện xảo một phương tiện vào Phật pháp. <em>(… còn 5 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258c23–0259a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -317,7 +374,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，佛神力故，法如是故，十方各過十不可說佛剎微塵數世界外，有十佛剎微塵數菩薩摩訶薩來詣此土，充滿十方，作如是言：</span></p>
 <p class="viet">Như ở thế giới này thấy Ðức Như Lai thành Ðẳng Chánh Giác nơi Bồ Ðề tràng dưới cội Bồ Ðề trong Bồ Tát cung điện diễn thuyết pháp này, tất cả thế giới trong mười phương cũng đều như vậy.</p>
-<p class="viet">Bấy giờ do thần lực của Phật, do pháp như vậy, mười phương đều qua khỏi ngoài mười bất khả thuyết Phật sát vi trần số thế giới, có mười Phật sát vi trần số đại Bồ Tát đến cõi này, đông đầy khắp mười phương, đồng nói rằng: Lành thay! Lành thay! Phật tử Phổ Hiền có thể nói thâm pháp thọ ký thệ nguyện rất lớn của Như Lai.</p>
+<p class="viet">Bấy giờ do thần lực của Phật, do pháp như vậy, mười phương đều qua khỏi ngoài mười bất khả thuyết Phật sát vi trần số thế giới, có mười Phật sát vi trần số đại Bồ Tát đến cõi này, đông đầy khắp mười phương, đồng nói rằng: Lành thay! Lành thay! Phật tử Phổ Hiền có thể nói thâm pháp thọ ký thệ nguyện rất lớn của Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0259a08–0259a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -335,7 +392,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 49)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 49</div><div class="kinh-body">
 <p class="viet">36. PHẨM PHỔ HIỀN HẠNH THỨ BA MƯƠI SÁU</p>
 <p class="viet">(Hán Bộ Trọn Quyển 49)</p>
 <p class="viet">Phổ Hiền đại Bồ Tát lại bảo chúng hội Bồ Tát rằng:</p>
@@ -415,6 +472,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ do thần lực của Phật, do pháp như vậy, mười phương đều có mười bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần số thế giới chấn động sáu cách, mưa mây tất cả hoa hơn hẳn chư Thiên, và mây hương, mây hương bột, y, lọng, tràng, phan, ma ni bửu v.v… và cùng mây tất cả đồ trang nghiêm. Mưa mây những kỹ nhạc, mây chư Bồ Tát, mây bất khả thuyết sắc tướng của Như Lai, mây bất khả thuyết khen ngợi Ðức Như Lai: Lành thay! Lại mưa mây âm thanh của Như Lai tràn đầy cả pháp giới, mây bất khả thuyết thế giới trang nghiêm, mây bất khả thuyết tăng trưởng Bồ Ðề, mây bất khả thuyết quang minh chiếu diệu, mây bất khả thuyết thần lực thuyết pháp.</p>
 <p class="viet">Như ở thế giới này thấy Ðức Như Lai thành Ðẳng Chánh Giác nơi Bồ Ðề tràng dưới cội Bồ Ðề trong Bồ Tát cung điện diễn thuyết pháp này, tất cả thế giới trong mười phương cũng đều như vậy.</p>
 <p class="viet">Bấy giờ do thần lực của Phật, do pháp như vậy, mười phương đều qua khỏi ngoài mười bất khả thuyết Phật sát vi trần số thế giới, có mười Phật sát vi trần số đại Bồ Tát đến cõi này, đông đầy khắp mười phương, đồng nói rằng: Lành thay! Lành thay! Phật tử Phổ Hiền có thể nói thâm pháp thọ ký thệ nguyện rất lớn của Như Lai.</p>
+<p class="viet">Phật tử! Chúng tôi tất cả đồng hiệu là Phổ Hiền đều từ thế giới Phổ Thắng nơi đức Phổ Tràng Tự Tại Như Lai mà đến cõi này, đều nhờ thần lực của Phật, diễn thuyết pháp này ở tất cả chỗ, tất cả đều bình đẳng như chỗ đã nói nơi chúng hội này không có thêm bớt.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

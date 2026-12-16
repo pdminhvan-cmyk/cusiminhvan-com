@@ -89,9 +89,9 @@ Kinh cho biết vị dạ thần đánh thức thuở ấy là hóa thân của 
 <!-- VIETLAI:START -->
 ## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ trách (quyển 69, 70, CBETA T10 no. 279, 0375c13–0378a24), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ trách (quyển 69, 70, CBETA T10 no. 279, 0375c13–0378a24), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/16 · quyển 69 · kệ tụng, 42 câu
+### Đoạn 1/15 · quyển 69 · kệ tụng, 42 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，喜目觀察眾生主夜神以頌答曰：</span></p>
@@ -99,7 +99,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0375c13–0375c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 2/16 · quyển 69 · văn xuôi
+### Đoạn 2/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">慈心給侍王。</span></p>
@@ -107,7 +107,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0375c28–0376a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 3/16 · quyển 69 · văn xuôi
+### Đoạn 3/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">見佛諸神變，</span></p>
@@ -115,7 +115,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0376a14–0376a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/16 · quyển 69 · văn xuôi
+### Đoạn 4/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">俱行詣佛所。</span></p>
@@ -123,7 +123,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0376a29–0376b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/16 · quyển 69 · văn xuôi
+### Đoạn 5/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">寶焰山燈王；</span></p>
@@ -131,7 +131,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0376b15–0376c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/16 · quyển 69 · văn xuôi
+### Đoạn 6/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">一一無量眾，</span></p>
@@ -139,7 +139,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0376c01–0376c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/16 · quyển 69 · văn xuôi
+### Đoạn 7/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">第六光莊嚴；</span></p>
@@ -147,7 +147,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0376c16–0377a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 8/16 · quyển 69 · văn xuôi
+### Đoạn 8/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">如空清淨法。</span></p>
@@ -155,7 +155,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0377a02–0377a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/16 · quyển 69 · văn xuôi
+### Đoạn 9/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">一切善分布。</span></p>
@@ -163,7 +163,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0377a17–0377b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/16 · quyển 69 · văn xuôi
+### Đoạn 10/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">次佛名海藏；</span></p>
@@ -171,7 +171,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0377b03–0377b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 11/16 · quyển 69 · văn xuôi
+### Đoạn 11/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">深入諸法海。</span></p>
@@ -179,7 +179,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0377b18–0377c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/16 · quyển 69 · văn xuôi
+### Đoạn 12/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">悉見諸佛海。</span></p>
@@ -187,20 +187,12 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0377c04–0377c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 13/16 · quyển 69 · văn xuôi
+### Đoạn 13/15 · quyển 69 · kệ tụng, 370 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">三世方便海，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Hỉ Mục Dạ Thần nói kệ đáp rằng:<br>Ta nhớ đời quá khứ<br>Qua khỏi sát trần kiếp<br>Cõi hiệu Ma Ni Quang<br>Kiếp tên Tịch Tịnh Âm.<br>Trăm vạn na do tha<br>Câu chi tứ thiên hạ<br>Nhơn vương số cũng vậy<br>Mỗi vua trị mỗi châu.<br>Có một Vương đô thành<br>Hiệu là Hương Tràng Bửu<br>Trang nghiêm rất đẹp lạ<br>Ai thấy cũng hoan hỷ. <em>(… còn 357 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0377c19–0378a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 14/16 · quyển 69 · kệ tụng, 372 câu
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet">Hỉ Mục Dạ Thần nói kệ đáp rằng:<br>Ta nhớ đời quá khứ<br>Qua khỏi sát trần kiếp<br>Cõi hiệu Ma Ni Quang<br>Kiếp tên Tịch Tịnh Âm.<br>Trăm vạn na do tha<br>Câu chi tứ thiên hạ<br>Nhơn vương số cũng vậy<br>Mỗi vua trị mỗi châu.<br>Có một Vương đô thành<br>Hiệu là Hương Tràng Bửu<br>Trang nghiêm rất đẹp lạ<br>Ai thấy cũng hoan hỷ. <em>(… còn 359 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0378a02–0378a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -368,24 +360,24 @@ Các mục kinh liệt kê (theo bản Việt):
 30. Thấy chúng sanh điên đảo
 31. Chấp thường, lạc, ngã, tịnh,
 
-### Đoạn 15/16 · quyển 69 · văn xuôi
+### Đoạn 14/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet">Ta thế nào biết được nói được công đức hạnh đó.</p>
-<p class="viet">Này Thiện Nam Tử! Trong chúng hội đây có một Dạ Thần tên là Phổ Cứu Chúng Sanh Diệu Ðức. Ngươi đến đó hỏi Bồ Tát thế nào nhập Bồ Tát hạnh, tịnh Bồ Tát đạo?</p>
-<p class="viet">Bấy giờ Thiện Tài đồng tử đảnh lễ chân Hỉ Mục Quán Sát Chúng Sanh Chủ Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
-<p class="viet">Tải về dạng file RTF</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0378a14–0378a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Này Thiện Nam Tử! Ta chỉ được môn giải thoát Ðại thế lực phổ hỉ tràng này.</p>
+<p class="viet">Như chư đại Bồ Tát trong mỗi niệm đến khắp trước tất cả chư Phật Như Lai, mau xu nhập được biển nhứt thiết trí, trong mỗi niệm dùng môn phát thu vào tất cả biển đại nguyện. Trong mỗi niệm dùng môn đại nguyện tận kiếp vị lai, mỗi niệm xuất sanh tất cả công hạnh. Trong mỗi hạnh xuất sanh tất cả Phật sát vi trần số thân, mỗi mỗi thân vào khắp tất cả cả pháp giới môn. Mỗi pháp giới môn, trong tất cả cõi Phật, tùy tâm chúng sanh mà nói những diệu hạnh. Trong mỗi vi trần của tất cả cõi đều thấy vô biên chư Phật. Ở chỗ mỗi Như Lai đều thấy khắp pháp giới chư Phật thần thông. Ở chỗ mỗi Như Lai đều thấy đời trước tu Bồ Tát hạnh. Ở chỗ mỗi Như Lai thọ trì thủ hộ những pháp luân. Ở chỗ mỗi Như Lai đều thấy những thần biến của tam thế tất cả Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0378a02–0378a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 16/16 · quyển 70 · văn xuôi
+### Đoạn 15/15 · quyển 69 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">大方廣佛華嚴經卷第七十</span></p>
+<p class="hanviet"><span class="han">「善男子！</span></p>
+<p class="viet">Này Thiện Nam Tử! Trong chúng hội đây có một Dạ Thần tên là Phổ Cứu Chúng Sanh Diệu Ðức. Ngươi đến đó hỏi Bồ Tát thế nào nhập Bồ Tát hạnh, tịnh Bồ Tát đạo?</p>
+<p class="viet">Bấy giờ Thiện Tài đồng tử đảnh lễ chân Hỉ Mục Quán Sát Chúng Sanh Chủ Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
+<p class="viet">Tải về dạng file RTF</p>
 <p class="viet">Thiện Tài được nghe phổ hỉ Tràng giải thoát môn, thời tin hiểu xu nhập biết rõ tùy thuận tư duy tu tập. Nhớ lời dạy của thiện tri thức không tạm bỏ, chẳng tán động, nhứt tâm nguyện được gặp thiện tri thức, siêng tìm cầu khắp mười phương chẳng lười trễ. Nguyện thường được thân cận thiện tri thức để phát sanh những công đức. Cùng thiện tri thức đồng một thiện căn được công hạnh thiện xảo phương tiện của thiện tri thức. Nương thiện tri thức vào biển tinh tấn trong vô lượng kiếp thường chẳng xa lìa.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0378a21–0378a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0378a14–0378a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <!-- VIETLAI:END -->
@@ -402,7 +394,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 69, 70)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 69</div><div class="kinh-body">
 <p class="viet">Vô lượng vô số kiếp</p>
 <p class="viet">Học Phật pháp thậm thâm.</p>
 <p class="viet">Tùy chỗ nên hóa độ</p>
@@ -820,10 +812,12 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ta thế nào biết được nói được công đức hạnh đó.</p>
 <p class="viet">Này Thiện Nam Tử! Trong chúng hội đây có một Dạ Thần tên là Phổ Cứu Chúng Sanh Diệu Ðức. Ngươi đến đó hỏi Bồ Tát thế nào nhập Bồ Tát hạnh, tịnh Bồ Tát đạo?</p>
 <p class="viet">Bấy giờ Thiện Tài đồng tử đảnh lễ chân Hỉ Mục Quán Sát Chúng Sanh Chủ Dạ Thần, hữu nhiễu vô số vòng, ân cần chiêm ngưỡng từ tạ mà đi.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 70</div><div class="kinh-body">
 <p class="viet">Thiện Tài được nghe phổ hỉ Tràng giải thoát môn, thời tin hiểu xu nhập biết rõ tùy thuận tư duy tu tập. Nhớ lời dạy của thiện tri thức không tạm bỏ, chẳng tán động, nhứt tâm nguyện được gặp thiện tri thức, siêng tìm cầu khắp mười phương chẳng lười trễ. Nguyện thường được thân cận thiện tri thức để phát sanh những công đức. Cùng thiện tri thức đồng một thiện căn được công hạnh thiện xảo phương tiện của thiện tri thức. Nương thiện tri thức vào biển tinh tấn trong vô lượng kiếp thường chẳng xa lìa.</p>
-<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a></span>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_070" target="_blank" rel="noopener">CBETA T0279_070</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
 <p class="han">爾時，喜目觀察眾生主夜神以頌答曰：</p>
@@ -1196,20 +1190,20 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">「善男子！此眾會中，有一夜神，名：普救眾生妙德。汝詣彼問：菩薩云何入菩薩行、淨菩薩道？」</p>
 <p class="han">時，善財童子頂禮其足，遶無數匝，慇懃瞻仰，辭退而去。</p>
 <p class="han">大方廣佛華嚴經卷第六十九</p>
-<p class="han">十【大】，智【宋】【元】【明】【宮】</p>
-<p class="han">辦【CB】【宋】【元】【明】【宮】，辨【大】</p>
-<p class="han">又【大】，〔－〕【宋】【元】【明】【宮】</p>
-<p class="han">辭【大】，詞【宮】</p>
-<p class="han">與【大】，興【明】【宮】</p>
-<p class="han">荼【CB】【宮】＊，茶【大】＊</p>
-<p class="han">王【CB】【明】【宮】，主【大】</p>
-<p class="han">蜜【大】＊，密【宮】＊</p>
-<p class="han">揀【大】＊，簡【明】【宮】＊</p>
-<p class="han">寤【大】，悟【宋】【元】【明】【宮】</p>
-<p class="han">月【大】，日【宮】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">明註曰主南藏作王</p>
-<p class="han">間【CB】【麗-CB】【磧-CB】，門【大】(cf.K08n0080_p0864b24;Q08_p0209b23)幢【CB】【磧-CB】，憧【大】【麗-CB】(cf.Q08_p0210c14)其【CB】【麗-CB】，身【大】(cf.K08n0080_p0866b13)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">大方廣佛華嚴經卷第七十</p>
 <p class="han">于闐國[＊]三藏實叉難陀[＊]奉制譯</p>
 <p class="han">入法界品第三十九之十一</p>

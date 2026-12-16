@@ -115,7 +115,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những phương tiện như vậy Bồ Tát phải học.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát này lại nghĩ rằng: Mười nghiệp đạo ác: Thượng phẩm là nhơn địa ngục, trung phẩm là nhơn súc sanh, hạ phẩm là nhơn ngạ quỷ.</p>
 <p class="viet">Trong đây về tội sát sanh có thể làm cho chúng sanh đọa địa ngục, súc sanh, ngạ quỷ. Nếu sanh trong loài người thời mắc hai quả báo: Mạng vắn và nhiều bịnh.</p>
-<p class="viet">Tội trộm cấp cũng làm cho chúng sanh đọa ba ác đạo. Nếu sanh trong loài người thời mắc hai quả báo: Nghèo cùng và tài sản chung không được tự do dùng. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
+<p class="viet">Tội trộm cấp cũng làm cho chúng sanh đọa ba ác đạo. Nếu sanh trong loài người thời mắc hai quả báo: Nghèo cùng và tài sản chung không được tự do dùng. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0185c16–0186a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -123,9 +123,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát này với tất cả chúng sanh phát sanh tâm lợi ích, tâm an lạc, tâm từ, tâm bi, tâm lân mẫn, tâm nhiếp thọ, tâm thủ hộ, tâm tự kỷ, tâm Sư, tâm Ðại Sư.</p>
 <p class="viet">Bồ Tát nghĩ rằng: chúng sanh đáng thương đọa nơi rừng rậm tà kiến, trí ác, muốn ác, đạo ác. Tôi phải làm cho họ trụ nơi chánh kiến tu hành đạo hành đạo chơn thiệt.</p>
-<p class="viet">Bồ Tát lại nghĩ rằng: tất cả chúng sanh phân biệt bỉ ngã phá hoại lẫn nhau, đấu tranh sân hận hẩy hừng không ngớt, tôi phải làm cho họ an trụ trong vô thượng đại từ. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bồ Tát lại nghĩ rằng: tất cả chúng sanh phân biệt bỉ ngã phá hoại lẫn nhau, đấu tranh sân hận hẩy hừng không ngớt, tôi phải làm cho họ an trụ trong vô thượng đại từ.</p>
+<p class="viet">Bồ Tát lại nghĩ rằng: Tất cả chúng sanh tham lấy không biết nhàm, chỉ cầu của cải tự sống bằng cách tà mạng. Tôi phải làm cho họ an trụ trong chánh pháp thân, ngữ, ý thanh tịnh chánh mạng. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186a12–0186b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -206,9 +206,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Tôi phải làm cho họ ở an nơi chỗ tối thắng vô trước, chính là Vô thượng Niết Bàn dứt hết mọi chướng ngại.</p>
-<p class="viet">Bồ Tát lại nghĩ rằng: Tâm của chúng sanh hèn kém, chẳng chịu thật hành đạo có thể Nhứt thiết trí. Dầu họ muốn giải thoát, nhưng họ chỉ thích hai thừa Thanh Văn và Bích Chi Phật. Tôi phải làm cho họ an trụ nơi Phật pháp quảng đại, nơi trí huệ quảng đại.</p>
-<p class="viet">Bồ Tát này hộ trì giới cấm như vậy khéo có thể thêm lớn tâm từ bi. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bồ Tát này hộ trì giới cấm như vậy khéo có thể thêm lớn tâm từ bi.</p>
+<p class="viet">Chư Phật tử! Bồ Tát ở bực Ly Cấu Ðịa này, do nguyện lực mà được thấy nhiều Phật. Như là thấy trăm Ðức Phật, ngàn Ðức Phật, trăm ngàn Ðức Phật, nhẫn đến thấy trăm ngàn ức na do tha Ðức Phật.</p>
+<p class="viet">Ở chỗ Chư Phật, Bồ Tát này dùng tâm quảng đại thâm tâm cung kính tôn trọng phụng thờ, cúng dường những thứ y phục, ăn uống, thuốc men, ngọa cụ, tất cả đồ dùng. Và cũng cúng dường tất cả chúng Tăng. Ðem công đức này hồi hướng Vô thượng Bồ đề. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186b25–0186c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -216,9 +216,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Ví như chơn kim để trong phàn thạch, đúng theo cách thức luyện xong thời lìa tất cả cấu nhơ càng sáng sạch hơn.</p>
-<p class="viet">Bồ Tát trụ bực Ly Cấu Ðịa này cũng như vậy. Trải qua vô lượng trăm ngàn ức na do tha kiếp, vì xa lìa bợn nhơ tham sân phá giới, nên hạnh bố thí, trì giới được thanh tịnh đầy đủ.</p>
-<p class="viet">Chư Phật tử! Trong bốn nhiếp pháp, Bồ Tát này thiên về ái ngữ nhiều. Trong mười môn Ba la mật Bồ Tát này thiên nhiều về trì giới. Với các pháp khác thời tùy phần tùy sức. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Trong bốn nhiếp pháp, Bồ Tát này thiên về ái ngữ nhiều. Trong mười môn Ba la mật Bồ Tát này thiên nhiều về trì giới. Với các pháp khác thời tùy phần tùy sức.</p>
+<p class="viet">Chư Phật tử! Ðây là lược nói về bực Ly Cấu Ðịa.</p>
+<p class="viet">Ðại Bồ Tát trụ bực này, phần nhiều hiện thân làm Chuyển Luân Thánh Vương, làm Ðại pháp chủ, đầy đủ thất bửu, có sức tự tại, có thể trừ cấu nhiễm tham, sân, phá giới của tất cả chúng sanh. Dùng phương tiện khéo làm cho họ an trụ trong mười nghiệp đạo lành. Làm vị đại thí chủ châu ấp vô tận. Bao nhiêu công hạnh như bố thí, ái ngữ, lợi hành, đồng sự đều không rời niệm Phật, niệm Pháp, niệm Tăng, nhẫn đến chẳng rời niệm Nhứt thiết chủng trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186c11–0186c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -238,7 +238,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，金剛藏菩薩欲重宣其義而說頌曰：</span></p>
-<p class="viet">Bồ Tát này lúc muốn bỏ nhà để ở trong Phật pháp tinh tấn tu hành. Liền có thể rời nhà vợ con, quyến thuộc, ngũ dục. Khi đã xuất gia thời siêng năng tu tập, khoảng một niệm được ngàn tam muội, được thấy ngàn Ðức Phật, biết thần lực của ngàn Ðức Phật, có thể chấn động ngàn thế giới, nhẫn đến có thể thị hiện ngàn thân, mỗi thân thị hiện ngàn Bồ Tát làm quyến thuộc. Nếu dùng nguyện lực thù thắng tự tại để thị hiện thời hơn số này, trong trăm ngàn ức na do tha kiếp cũng chẳng đếm biết được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Kim Cang Tạng Bồ Tát muốn tuyên lại nghĩa này bèn nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0186c26–0187a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -258,19 +258,28 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0187a20–0187b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/11 · quyển 35 · văn xuôi
+### Đoạn 10/11 · quyển 35 · kệ tụng, 83 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">散華空中為供養，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Chất trực, nhu nhuyến và kham năng<br>Ðiều phục, tịch tịnh và thuần thiện<br>Ý rộng lớn mau thoát sanh tử<br>Do mười tâm vào đệ Nhị địa.<br>Ở đây thành tựu giới công đức<br>Xa lìa sát sanh chẳng não hại<br>Cũng lìa trộm cắp và tà dâm<br>Lìa hẳn vọng, ác, ly, ỷ ngữ.<br>Chẳng tham của cải thường xót thương <em>(… còn 74 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0187b02–0187b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Giải Thoát Nguyệt Bồ Tát lại thưa:
+2. Mong Kim Cang Tạng đại Bồ Tát
+3. Giảng nói tiến vào đệ Tam địa
+4. Tất cả công đức của bực này.
 
 ### Đoạn 11/11 · quyển 35 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Kim Cang Tạng Bồ Tát nói với Giải Thoát Nguyệt Bồ Tát: "Thưa Phật tử! Ðại Bồ Tát đã thanh tịnh đệ Nhị địa muốn vào đệ Tam địa, phải phát khởi mười thâm tâm".</p>
+<p class="viet">Ðây là mười thâm tâm:</p>
+<p class="viet">Tâm thanh tịnh, tâm an trụ, tâm nhàm bỏ, tâm lìa tham, tâm bất thối, tâm kiên cố, tâm minh thạnh, tâm dũng mãnh, tâm rộng, tâm lớn. Bồ Tát do mười tâm này mà được vào đệ Tam địa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0187b13–0187b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -288,7 +297,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 35)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 35</div><div class="kinh-body">
 <p class="viet">Bồ Tát dùng mười thâm tâm này thời được vào bực Ly Cấu Ðịa thứ hai.</p>
 <p class="viet">Chư Phật tử! Bồ Tát trụ Ly Cấu Ðịa thời tánh tự xa rời tất cả sát sanh, chẳng chứa dao gậy, chẳng có lòng oán hận, có tàm có quý, đầy đủ lòng nhơn thứ. Với tất cả chúng sanh có mạng sống thời thương, sanh lòng từ làm lợi ích.</p>
 <p class="viet">Bồ Tát này còn chẳng có lòng ác não hại chúng sanh, huống là với họ mà có chúng sanh tưởng cố ý làm việc giết hại.</p>
@@ -341,6 +350,92 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát này lại nghĩ rằng: Nơi tất cả chúng sanh tôi sẽ là thượng thủ, là thắng, là tối thắng, là diệu, là vi diệu, là thượng, là vô thượng, nhẫn đến là chỗ y chỉ của Nhứt thiết chủng trí.</p>
 <p class="viet">Bồ Tát này lúc muốn bỏ nhà để ở trong Phật pháp tinh tấn tu hành. Liền có thể rời nhà vợ con, quyến thuộc, ngũ dục. Khi đã xuất gia thời siêng năng tu tập, khoảng một niệm được ngàn tam muội, được thấy ngàn Ðức Phật, biết thần lực của ngàn Ðức Phật, có thể chấn động ngàn thế giới, nhẫn đến có thể thị hiện ngàn thân, mỗi thân thị hiện ngàn Bồ Tát làm quyến thuộc. Nếu dùng nguyện lực thù thắng tự tại để thị hiện thời hơn số này, trong trăm ngàn ức na do tha kiếp cũng chẳng đếm biết được.</p>
 <p class="viet">Kim Cang Tạng Bồ Tát muốn tuyên lại nghĩa này bèn nói kệ rằng:</p>
+<p class="viet">Chất trực, nhu nhuyến và kham năng</p>
+<p class="viet">Ðiều phục, tịch tịnh và thuần thiện</p>
+<p class="viet">Ý rộng lớn mau thoát sanh tử</p>
+<p class="viet">Do mười tâm vào đệ Nhị địa.</p>
+<p class="viet">Ở đây thành tựu giới công đức</p>
+<p class="viet">Xa lìa sát sanh chẳng não hại</p>
+<p class="viet">Cũng lìa trộm cắp và tà dâm</p>
+<p class="viet">Lìa hẳn vọng, ác, ly, ỷ ngữ.</p>
+<p class="viet">Chẳng tham của cải thường xót thương</p>
+<p class="viet">Chánh đạo, trực tâm không siểm ngụy</p>
+<p class="viet">Rời hiểm, bỏ mạn, rất điều nhu</p>
+<p class="viet">Y giáo thật hành chẳng phóng dật.</p>
+<p class="viet">Ðịa ngục, súc sanh chịu khốn khổ</p>
+<p class="viet">Ngạ quỷ đói khát miệng tuôn lửa</p>
+<p class="viet">Tất cả đều do tội ác gây</p>
+<p class="viet">Tôi phải lìa xa trụ thật pháp</p>
+<p class="viet">Nhơn gian tùy ý được thọ sanh</p>
+<p class="viet">Nhẫn đến thiền định Sắc, Vô sắc</p>
+<p class="viet">Thanh Văn, Ðộc Giác đến thành tựu.</p>
+<p class="viet">Tư duy như vậy chẳng phóng dật</p>
+<p class="viet">Tự gìn tịnh giới dạy người trì</p>
+<p class="viet">Lại thấy quần sanh chịu đau khổ</p>
+<p class="viet">Lại càng thêm lớn tâm đại bi.</p>
+<p class="viet">Phàm phu tà kiến hiểu bất chánh</p>
+<p class="viet">Thường giận hay hờn nhiều tranh cãi.</p>
+<p class="viet">Tham cầu nhiễm trước không nhàm đủ</p>
+<p class="viet">Tôi phải độ họ trừ ba độc</p>
+<p class="viet">Ngu si đen tối che trùm lấp</p>
+<p class="viet">Vào đường hiểm lớn lưới tà kiến</p>
+<p class="viet">Nhà giam sanh tử bị nhốt bắt</p>
+<p class="viet">Tôi phải khiến họ dẹp giặc ma.</p>
+<p class="viet">Bốn dòng đẩy trôi tâm chìm đắm</p>
+<p class="viet">Ba cõi đốt thui vô lượng khổ</p>
+<p class="viet">Chấp uẩn làm nhà: ngã ở trong</p>
+<p class="viet">Vì muốn độ họ siêng hành đạo.</p>
+<p class="viet">Dầu muốn giải thoát tâm lại kém</p>
+<p class="viet">Bỏ xa vô thượng Phật trí huệ</p>
+<p class="viet">Tôi muốn khiến họ trụ Ðại thừa</p>
+<p class="viet">Chuyên cần tinh tấn không nhàm đủ.</p>
+<p class="viet">Bồ Tát ở đây chứa công đức</p>
+<p class="viet">Thấy vô lượng Phật đều cúng dường</p>
+<p class="viet">Ức kiếp tu hành thêm sáng sạch</p>
+<p class="viet">Như dùng thuốc tốt luyện chơn kim,</p>
+<p class="viet">Bồ Tát ở đây hiện Luân Vương</p>
+<p class="viet">Ðộ khắp chúng sanh tu thập thiện</p>
+<p class="viet">Bao nhiêu pháp lành đều tu tập</p>
+<p class="viet">Ðể thành Thập lực cứu thế gian</p>
+<p class="viet">Muốn bỏ Vương vị và tài bửu</p>
+<p class="viet">Liền lìa nhà tục nương Phật giáo</p>
+<p class="viet">Dũng mãnh tinh tấn trong một niệm</p>
+<p class="viet">Ðược ngàn tam muội, thấy ngàn Phật.</p>
+<p class="viet">Bao nhiêu tất cả sức thần thông</p>
+<p class="viet">Bồ Tát Nhị địa đều hiện được</p>
+<p class="viet">Nguyện lực đã làm lại hơn đây</p>
+<p class="viet">Vô lượng tự tại độ quần sanh.</p>
+<p class="viet">Người làm lợi ích khắp thế gian</p>
+<p class="viet">Ðã tu Bồ Tát hạnh tối thắng</p>
+<p class="viet">Công đức đệ nhị địa như vậy</p>
+<p class="viet">Vì các Phật tử đã khai diễn.</p>
+<p class="viet">Phật tử được nghe công hạnh này</p>
+<p class="viet">Cảnh giới Bồ Tát khó nghĩ bàn</p>
+<p class="viet">Thảy đều cung kính lòng hoan hỷ</p>
+<p class="viet">Rải hoa hư không để cúng dường.</p>
+<p class="viet">Khen rằng: lành thay đấng Ðại Sĩ</p>
+<p class="viet">Lòng từ thương xót các chúng sanh</p>
+<p class="viet">Khéo nói luật nghi của trí giả</p>
+<p class="viet">Và hành tướng trong đệ Nhị địa.</p>
+<p class="viet">Ðây diệu hạnh của chư Bồ Tát</p>
+<p class="viet">Chơn thiệt không lạ không sai biệt.</p>
+<p class="viet">Vì muốn lợi ích các quần sanh</p>
+<p class="viet">Diễn nói như vậy rất thanh tịnh.</p>
+<p class="viet">Tất cả Nhơn, Thiên đến cúng dường</p>
+<p class="viet">Mong được nghe giảng đệ Tam địa</p>
+<p class="viet">Những trí hạnh cùng pháp tương ưng</p>
+<p class="viet">Cảnh giới như vậy mong nói đủ.</p>
+<p class="viet">Phật có tất cả pháp: thí, giới,</p>
+<p class="viet">Nhẫn nhục, tinh tấn, thiền, trí huệ.</p>
+<p class="viet">Cùng với phương tiện đạo từ bi</p>
+<p class="viet">Phật hạnh thanh tịnh xin nói hết.</p>
+<p class="viet">Giải Thoát Nguyệt Bồ Tát lại thưa:</p>
+<p class="viet">Mong Kim Cang Tạng đại Bồ Tát</p>
+<p class="viet">Giảng nói tiến vào đệ Tam địa</p>
+<p class="viet">Tất cả công đức của bực này.</p>
+<p class="viet">Kim Cang Tạng Bồ Tát nói với Giải Thoát Nguyệt Bồ Tát: "Thưa Phật tử! Ðại Bồ Tát đã thanh tịnh đệ Nhị địa muốn vào đệ Tam địa, phải phát khởi mười thâm tâm".</p>
+<p class="viet">Ðây là mười thâm tâm:</p>
+<p class="viet">Tâm thanh tịnh, tâm an trụ, tâm nhàm bỏ, tâm lìa tham, tâm bất thối, tâm kiên cố, tâm minh thạnh, tâm dũng mãnh, tâm rộng, tâm lớn. Bồ Tát do mười tâm này mà được vào đệ Tam địa.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdskcd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_035" target="_blank" rel="noopener">CBETA T0279_035</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

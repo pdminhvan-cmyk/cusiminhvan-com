@@ -55,11 +55,11 @@ Chuỗi cõi kết thúc ở thế giới Thắng Liên Hoa, nơi Phổ Hiền B
 
 Phần này đi lần lượt qua **toàn bộ 1 đoạn kinh** mà bài phụ trách (quyển 45, CBETA T10 no. 279, 0241a16–0241b05), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/1 · quyển 45 · kệ tụng, 487 câu
+### Đoạn 1/1 · quyển 45 · kệ tụng, 492 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">壽量品第三十一</span></p>
-<p class="viet">Ðức Thế Tôn vì Tâm Vương Bồ Tát mà nói kệ rằng:<br>Bất khả ngôn thuyết bất khả thuyết<br>Sung mãn tất cả bất khả thuyết<br>Trong những kiếp bất khả ngôn thuyết<br>Nói bất khả thuyết chẳng hết được.<br>Bất khả ngôn thuyết các cõi Phật<br>Thảy đều nghiền nát làm vi trần<br>Trong một trần, bất khả thuyết cõi <em>(… còn 479 câu, xem Toàn văn)</em></p>
+<p class="viet">Ðức Thế Tôn vì Tâm Vương Bồ Tát mà nói kệ rằng:<br>Bất khả ngôn thuyết bất khả thuyết<br>Sung mãn tất cả bất khả thuyết<br>Trong những kiếp bất khả ngôn thuyết<br>Nói bất khả thuyết chẳng hết được.<br>Bất khả ngôn thuyết các cõi Phật<br>Thảy đều nghiền nát làm vi trần<br>Trong một trần, bất khả thuyết cõi <em>(… còn 484 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0241a16–0241b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -111,7 +111,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 45)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 45</div><div class="kinh-body">
 <p class="viet">Ðức Thế Tôn vì Tâm Vương Bồ Tát mà nói kệ rằng:</p>
 <p class="viet">Bất khả ngôn thuyết bất khả thuyết</p>
 <p class="viet">Sung mãn tất cả bất khả thuyết</p>
@@ -599,6 +599,11 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở Ta Bà thế giới cõi của Thích Ca Mâu Ni Phật đây một kiếp, nơi Cực Lạc thế giới, cõi A Di Dà Phật là một ngày một đêm.</p>
 <p class="viet">Một kiếp ở Cực Lạc thế giới là một ngày một đêm nơi Ca Sa Tràng thế giới, cõi của Kim Cang Kiên Phật.</p>
 <p class="viet">Một kiếp ở Ca Sa Tràng thế giới là một ngày một đêm nơi Bất Thối Chuyển Âm Thanh Luân thế giới, cõi của Thiện Thắng Quang Minh Liên Hoa Khai Phu Phật.</p>
+<p class="viet">Một kiếp ở Bất Thối Chuyển Âm Thanh Luân thế giới là một ngày một đêm nơi Ly Cấu thế giới, cõi của Pháp Tràng Phật.</p>
+<p class="viet">Một kiếp ở Ly Cấu thế giới là một ngày một đêm nơi Thiện Ðăng thế giới, cõi của Sư Tử Phật.</p>
+<p class="viet">Một kiếp ở Thiện Ðăng thế giới là một ngày một đêm nơi Diệu Quang Minh thế giới, cõi của Quang Minh Tạng Phật.</p>
+<p class="viet">Một kiếp ở Diệu Quang Minh thế giới là một ngày một đêm nơi Nan Siêu Quá thế giới, cõi của Pháp Quang Minh Liên Hoa Khai Phu Phật.</p>
+<p class="viet">Một kiếp ở Nan Siêu Quá thế giới là một ngày một đêm nơi Trang nghiêm Huệ thế giới, cõi của Nhứt Thiết Thần Thông Quang Minh Phật.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

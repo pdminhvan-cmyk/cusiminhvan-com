@@ -152,6 +152,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Trên đây là tri thần thông thứ tư biết tột hết những kiếp thuở vị lai của đại Bồ Tát.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thành tựu vô ngại thanh tịnh thiên nhĩ viên mãn quảng đại thông suốt không chướng, nghe thấu vô ngại thành tựu đầy đủ. Với tất cả âm thanh, muốn nghe hay chẳng muốn nghe đều tùy ý tự tại.</p>
+<p class="viet">Chư Phật tử! Phương đông có bất khả thuyết bất khả thuyết Phật sát vi trần số Phật, chư Phật nầy giảng nói chỉ dạy, chỗ an lập, chỗ giáo hóa, chỗ điều phục, chỗ ức niệm, chỗ phân biệt những pháp thanh tịnh thậm thâm quảng đại các thứ sai biệt vô lượng phương tiện vô lượng thiện xảo. Bồ Tát nầy đều có thể thọ trì tất cả. Lại ở trong đó, hoặc nghĩa hoặc văn, hoặc một người, hoặc chúng hội, đúng như ngôn từ, đúng như trí huệ, như chỗ tỏ thấu, như chỗ thị hiện, như chỗ điều phục, như cảnh giới, như sở y, như đạo xuất ly, Bồ Tát nầy đều hay ghi nhận tất cả chẳng quên chẳng mất, chẳng dứt chẳng thối, không mê không lầm, vì người khác mà diễn nói khiến họ được tỏ ngộ. Trọn chẳng quên mất một văn một câu.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0230b10–0230b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -159,7 +160,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Phương đông có bất khả thuyết bất khả thuyết Phật sát vi trần số Phật, chư Phật nầy giảng nói chỉ dạy, chỗ an lập, chỗ giáo hóa, chỗ điều phục, chỗ ức niệm, chỗ phân biệt những pháp thanh tịnh thậm thâm quảng đại các thứ sai biệt vô lượng phương tiện vô lượng thiện xảo. Bồ Tát nầy đều có thể thọ trì tất cả. Lại ở trong đó, hoặc nghĩa hoặc văn, hoặc một người, hoặc chúng hội, đúng như ngôn từ, đúng như trí huệ, như chỗ tỏ thấu, như chỗ thị hiện, như chỗ điều phục, như cảnh giới, như sở y, như đạo xuất ly, Bồ Tát nầy đều hay ghi nhận tất cả chẳng quên chẳng mất, chẳng dứt chẳng thối, không mê không lầm, vì người khác mà diễn nói khiến họ được tỏ ngộ. Trọn chẳng quên mất một văn một câu. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Như phương đông, chín phương kia cũng như vậy.</p>
+<p class="viet">Trên đây là trí thần thông thiên nhĩ thanh tịnh vô ngại thứ năm của đại Bồ Tát.</p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát trụ vô thể tánh thần thông, vô tác thần thông, bình đẳng thần thông, quảng đại thần thông, vô lượng thần thông, vô y thần thông, tùy niệm thần thông, khởi thần thông, bất khởi thần thông, bất thối thần thông, bất đoạn thần thông, bất hoại thần thông, tăng trưởng thần thông, tùy nghệ thần thông.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0230b29–0230c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -299,16 +302,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thâm nhập vô sắc pháp giới như vậy, hay hiện những loại sắc thân như vậy, làm cho kẻ được giáo hóa thấy và nhớ. Vì kẻ được giáo hóa mà chuyển pháp luân. Tùy theo thời và tướng của kẻ được giáo hóa, làm cho họ thân cận, làm cho họ khai ngộ, vì họ mà khởi các thứ thần thông, vì họ mà hiện các thứ tự tại, vì họ mà ra làm các việc.</p>
+<p class="viet">Trên đây gọi là đại Bồ Tát vì độ tất cả chúng sanh siêng tu thành tựu trí thần thông thứ tám hiện vô số sắc thân. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0231a20–0231c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 9/11 · quyển 44 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây gọi là đại Bồ Tát vì độ tất cả chúng sanh siêng tu thành tựu trí thần thông thứ tám hiện vô số sắc thân.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát dùng nhứt thiết pháp trí thông biết tất cả pháp không có danh tự, không có chủng tánh, không đến không đi, chẳng phải khác, chẳng phải chẳng khác, chẳng phải các thứ, chẳng phải chẳng các thứ, chẳng phải hai, chẳng phải chẳng hai, vô ngã, vô tỉ, bất sanh, bất diệt, chẳng động, chẳng hoại, không thiệt, không hư, nhứt tướng, vô tướng, phi vô, phi hữu, chẳng phải pháp, chẳng phải phi pháp, chẳng tùy tục, chẳng phải chẳng tùy tục, chẳng phải nghiệp, chẳng phải phi nghiệp, chẳng phải báo, chẳng phải phi báo, chẳng phải hữu vi, chẳng phải vô vi, chẳng phải đệ nhứt nghĩa, chẳng phải chẳng đệ nhứt nghĩa, chẳng phải đạo, chẳng phải phi đạo, chẳng phải xuất ly, chẳng phải chẳng xuất ly, phi lượng, phi vô lượng, chẳng phải thế gian, chẳng phải xuất thế gian, chẳng phải từ nhơn sanh, chẳng phải chẳng từ nhơn sanh, chẳng phải quyết định, chẳng phải chẳng quyết định, chẳng phải thành tựu, chẳng phải chẳng thành tựu, chẳng phải xuất, chẳng phải chẳng xuất, chẳng phải phân biệt, chẳng phải chẳng phân biệt, chẳng phải như lý, chẳng phải chẳng như lý. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0231c03–0231c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -367,13 +362,21 @@ Các mục kinh liệt kê (theo bản Việt):
 52. chẳng phải như lý
 53. chẳng phải chẳng như lý.
 
+### Đoạn 9/11 · quyển 44 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Ðại Bồ Tát nầy chẳng lấy thế tục đế, chẳng trụ đệ nhứt nghĩa, chẳng phân biệt các pháp, chẳng kiến lập văn tự, tùy thuận tánh tịch diệt, chẳng bỏ tất cả nguyện, thấy nghĩa biết pháp, bủa mây pháp, xối mưa pháp. Dầu biết thiệt tướng không thể nói phô, mà dùng phương tiện vô tận biện tài, theo pháp theo nghĩa thứ đệ diễn thuyết. Bởi với các pháp, ngôn từ biện thuyết đều được thiện xảo, đại từ đại bi đều đã thanh tịnh. Có thể ở trong tất cả pháp rời văn tự mà xuất sanh văn tự, cùng pháp, cùng nghĩa tùy thuận chẳng trái, mà nói các pháp đều từ duyên khởi. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0231c03–0231c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 ### Đoạn 10/11 · quyển 44 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Dầu có ngôn thuyết mà không chấp trước. Diễn nói tất cả pháp biện tài vô tận, phân biệt an lập khai phát chỉ dạy, làm cho pháp tánh hiển rõ đầy đủ, dứt lưới nghi của đại chúng, tất cả đều được thanh tịnh.</p>
 <p class="viet">Dầu nhiếp chúng sanh mà chẳng bỏ chơn thiệt. Nơi pháp bất nhị mà không thối chuyển. Thường hay diễn thuyết pháp môn vô ngại. Dùng những diệu âm theo tâm chúng sanh mưa pháp vũ khắp nơi chẳng hề lỗi thời.</p>
-<p class="viet">Trên đây gọi là nhứt thiết pháp trí thần thông thứ chín của đại Bồ Tát. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Trên đây gọi là nhứt thiết pháp trí thần thông thứ chín của đại Bồ Tát.</p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát dùng nhứt thiết pháp diệt tận tam muội trí thông trong mỗi niệm nhập nhứt thiết pháp diệt tận tam muội. Nhưng cũng chẳng thối bồ tát đạo, chẳng bỏ bồ tát sự, chẳng rời tâm đại từ đại bi, tu tập ba la mật chưa từng thôi nghỉ, quán sát tất cả cõi Phật không có nhàm mỏi, chẳng bỏ nguyện độ chúng sanh, chẳng dứt sự chuyển pháp luân, chẳng bỏ nghiệp giáo hóa chúng sanh, chẳng bỏ hạnh cúng dường chư Phật, chẳng bỏ môn nhứt thiết pháp tự tại, chẳntg bỏ thường thấy tất cả Phật chẳng bỏ thường nghe tất cả pháp. Biết tất cả pháp bình đẳng vô ngại tự tại thành tựu. Tất cả Phật pháp có bao nhiêu thắng nguyện đều được viên mãn. Rõ biết tất cả cõi nước sai biệt. Vào chủng tánh Phật đến nơi bỉ ngạn. Có thể ở trong những thế giới kia, học tất cả pháp rõ pháp vô tướng. Biết tất cả pháp đều từ duyên khởi không có thể tánh, nhưng tùy thế tục phương tiện diễn thuyết. Dầu ở nơi các pháp tâm vô sở trụ nhưng thuận theo căn tánh sở thích của chúng sanh mà phương tiện vì họ nói các pháp. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0231c27–0232a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -399,7 +402,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Vì muốn lợi ích tất cả chúng sanh nên thần thông biến hóa chẳng thôi dứt, nhưng nơi tam muội vẫn tịch nhiên chẳng động. Ví như ánh sáng mặt nhựt chiếu hiện tất cả.</p>
 <p class="viet">Trên đây là đại Bồ Tát nhập nhứt thiết pháp diệt tận tam muội trí thần thông thứ mười của đại Bồ Tát.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát trụ nơi mười thứ thần thông như vậy, tất cả trời người không nghĩ bàn được, tất cả chúng sanh chẳng nghĩ bàn được tất cả Thanh Văn Ðộc Giác và chúng Bồ Tát khác cũng đều chẳng nghĩ bàn được.</p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát trụ nơi mười thứ thần thông như vậy, tất cả trời người không nghĩ bàn được, tất cả chúng sanh chẳng nghĩ bàn được tất cả Thanh Văn Ðộc Giác và chúng Bồ Tát khác cũng đều chẳng nghĩ bàn được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0232a25–0232b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -417,7 +420,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 44)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 44</div><div class="kinh-body">
 <p class="viet">28. PHẨM THẬP THÔNG THỨ HAI MƯƠI TÁM</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 44)</p>
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát bảo chư Bồ Tát rằng: "Chư Phật tử! Ðại bồ Tát có mười thứ thông:</p>
@@ -458,6 +461,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì muốn lợi ích tất cả chúng sanh nên thần thông biến hóa chẳng thôi dứt, nhưng nơi tam muội vẫn tịch nhiên chẳng động. Ví như ánh sáng mặt nhựt chiếu hiện tất cả.</p>
 <p class="viet">Trên đây là đại Bồ Tát nhập nhứt thiết pháp diệt tận tam muội trí thần thông thứ mười của đại Bồ Tát.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát trụ nơi mười thứ thần thông như vậy, tất cả trời người không nghĩ bàn được, tất cả chúng sanh chẳng nghĩ bàn được tất cả Thanh Văn Ðộc Giác và chúng Bồ Tát khác cũng đều chẳng nghĩ bàn được.</p>
+<p class="viet">Ðại Bồ Tát nầy thân nghiệp chẳng thể nghĩ bàn, ngữ nghiệp và ý nghiệp đều chẳng thể nghĩ bàn, tam muội tự tại, cảng giới trí huệ đều chẳng thể nghĩ bàn. Chỉ trừ chư Phật, và chư Bồ Tát đã được thần thông nầy, ngoài ra không ai có thể nói được công đức của bực Bồ Tát nầy.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

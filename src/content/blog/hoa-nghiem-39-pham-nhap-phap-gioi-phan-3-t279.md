@@ -80,15 +80,32 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，文殊師利童子知福城人悉已來集，隨其心樂現自在身，威光赫奕蔽諸大眾；</span></p>
 <p class="viet">Sau mười tháng, Thiện Tài đản sanh thân hình tay chân đoan chánh đầy đủ. Lúc đó bảy phục tạng từ đất trồi lên ánh sáng chói rực. Mỗi tạng báu ngang dọc cao thấp đều vuông vức bảy thước tay.</p>
-<p class="viet">Trong nhà đó lại tự nhiên có năm trăm món đồ bằng thất bửu, mọi vật đều đựng đầy trong đó. Những là: trong chậu kim cang đựng tất cả thứ hương thơm. Trong chậu hương đựng các thứ y phục. Trong bát mỹ ngọc đựng các thứ thực phẩm thượng diệu. Trong bát ma ni đựng đầy những thứ trân bửu đẹp lạ. Bình vàng đựng bạc. Bình bạc đựng vàng. Trong bình vàng bạc đựng đầy ngọc lưu ly và ma ni. Trong bình pha lê đựng đầy xa cừ. Trong bình xa cừ đựng đầy pha lê. Trong bình mã não đựng đầy chơn châu. Trong bình chơn châu đựng đầy mã não. Bình hỏa ma ni đựng đầy thủy ma ni. Bình thủy ma ni đựng đầy hỏa ma ni. Năm trăm đồ đựng châu bửu như vậy tự nhiên xuất hiện. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
+<p class="viet">Trong nhà đó lại tự nhiên có năm trăm món đồ bằng thất bửu, mọi vật đều đựng đầy trong đó. Những là: trong chậu kim cang đựng tất cả thứ hương thơm. Trong chậu hương đựng các thứ y phục. Trong bát mỹ ngọc đựng các thứ thực phẩm thượng diệu. Trong bát ma ni đựng đầy những thứ trân bửu đẹp lạ. Bình vàng đựng bạc. Bình bạc đựng vàng. Trong bình vàng bạc đựng đầy ngọc lưu ly và ma ni. Trong bình pha lê đựng đầy xa cừ. Trong bình xa cừ đựng đầy pha lê. Trong bình mã não đựng đầy chơn châu. Trong bình chơn châu đựng đầy mã não. Bình hỏa ma ni đựng đầy thủy ma ni. Bình thủy ma ni đựng đầy hỏa ma ni. Năm trăm đồ đựng châu bửu như vậy tự nhiên xuất hiện. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0332b07–0332c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Trong nhà đó lại tự nhiên có năm trăm món đồ bằng thất bửu, mọi vật đều đựng đầy trong đó.
+2. Những là: trong chậu kim cang đựng tất cả thứ hương thơm.
+3. Trong chậu hương đựng các thứ y phục.
+4. Trong bát mỹ ngọc đựng các thứ thực phẩm thượng diệu.
+5. Trong bát ma ni đựng đầy những thứ trân bửu đẹp lạ.
+6. Bình vàng đựng bạc.
+7. Bình bạc đựng vàng.
+8. Trong bình vàng bạc đựng đầy ngọc lưu ly và ma ni.
+9. Trong bình pha lê đựng đầy xa cừ.
+10. Trong bình xa cừ đựng đầy pha lê.
+11. Trong bình mã não đựng đầy chơn châu.
+12. Trong bình chơn châu đựng đầy mã não.
+13. Bình hỏa ma ni đựng đầy thủy ma ni.
+14. Bình thủy ma ni đựng đầy hỏa ma ni.
+15. Năm trăm đồ đựng châu bửu như vậy tự nhiên xuất hiện.
 
 ### Đoạn 2/7 · quyển 62 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，文殊師利菩薩如是觀察善財童子已，安慰開諭，而為演說一切佛法。</span></p>
-<p class="viet">Ngài Văn Thù Sư Lợi Ðồng Tử vì Thiện Tài đồng tử và đại chúng mà nói những pháp như vậy rồi, lại ân cần khuyên dạy cho họ tăng trưởng đạo lực, cho họ hoan hỷ phát tâm Vô thượng Chánh đẳng Chánh giác. Lại làm cho họ tự ghi nhớ thiện căn thuở quá khứ.</p>
 <p class="viet">Ngài lại vì tất cả đại chúng mà tùy nghi thuyết pháp. Sau đó Ngài rời rừng mà đi.</p>
 <p class="viet">Thiện Tài đồng tử được nghe pháp nơi ngài Văn Thù Sư Lợi Bồ Tát, được nghe những công đức của chư Phật như vậy, liền nhứt tâm cần cầu Vô thượng Bồ đề, đi theo ngài Văn Thù Sư Lợi Bồ Tát mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0332c03–0332c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
@@ -118,19 +135,22 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <span class="kinh-cite">CBETA T10 no. 279, 0333a14–0333a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/7 · quyển 62 · văn xuôi
+### Đoạn 6/7 · quyển 62 · kệ tụng, 138 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">慚愧為羈鞅，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Ba cõi làm thành quách<br>Kiêu mạn làm tường vách<br>Các loài làm cửa nẻo<br>Nước ái làm hào ao<br>Tối ngu si đậy che<br>Lửa tham sân cháy rực<br>Ma Vương làm quân chủ<br>Trẻ khờ ở trong đó.<br>Tham ái làm dây trói<br>Dua dối làm cương yên<br>Nghi hoặc che đôi mắt<br>Thẳng vào những đường tà.<br>Vì đầy tham ganh kiêu <em>(… còn 125 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333a29–0333b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/7 · quyển 62 · kệ tụng, 139 câu
+### Đoạn 7/7 · quyển 62 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">智慧滿十方，</span></p>
-<p class="viet">Ba cõi làm thành quách<br>Kiêu mạn làm tường vách<br>Các loài làm cửa nẻo<br>Nước ái làm hào ao<br>Tối ngu si đậy che<br>Lửa tham sân cháy rực<br>Ma Vương làm quân chủ<br>Trẻ khờ ở trong đó.<br>Tham ái làm dây trói<br>Dua dối làm cương yên<br>Nghi hoặc che đôi mắt<br>Thẳng vào những đường tà.<br>Vì đầy tham ganh kiêu <em>(… còn 126 câu, xem Toàn văn)</em></p>
+<p class="viet">Này Thiện Nam Tử! thân cận cúng dường các bực thiện tri thức là nhơn duyên trứơc nhứt để được đầy đủ Nhứt thiết trí.</p>
+<p class="viet">Vì thế nên công việc này ngươi chớ có mỏi nhàm.</p>
+<p class="viet">Thiện Tài đồng tử bạch rằng:</p>
+<p class="viet">Cúi xin đức Thánh vì tôi mà dạy Bồ Tàt phải học Bồ Tát hạnh thế nào? Phải tu Bồ Tát hạnh thế nào? phải đến Bồ Tát hạnh thế nào? Phật thật hành Bồ Tát hạnh thế nào? Phải tịnh Bồ Tát hạnh thế nào? Phải nhập Bồ Tát hạnh thế nào? Phải thành tựu Bồ Tát hạnh thế nào? Phải tùy thuận Bồ Tát hạnh thế nào? Phải ghi nhớ Bồ Tát hạnh thế nào? Phải thêm rộng Bồ Tát hạnh thế nào? Phải làm thế nào cho Phổ Hiền hạnh mau được viên mãn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333b15–0333b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -148,7 +168,7 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 62)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 62</div><div class="kinh-body">
 <p class="viet">Sau mười tháng, Thiện Tài đản sanh thân hình tay chân đoan chánh đầy đủ. Lúc đó bảy phục tạng từ đất trồi lên ánh sáng chói rực. Mỗi tạng báu ngang dọc cao thấp đều vuông vức bảy thước tay.</p>
 <p class="viet">Trong nhà đó lại tự nhiên có năm trăm món đồ bằng thất bửu, mọi vật đều đựng đầy trong đó. Những là: trong chậu kim cang đựng tất cả thứ hương thơm. Trong chậu hương đựng các thứ y phục. Trong bát mỹ ngọc đựng các thứ thực phẩm thượng diệu. Trong bát ma ni đựng đầy những thứ trân bửu đẹp lạ. Bình vàng đựng bạc. Bình bạc đựng vàng. Trong bình vàng bạc đựng đầy ngọc lưu ly và ma ni. Trong bình pha lê đựng đầy xa cừ. Trong bình xa cừ đựng đầy pha lê. Trong bình mã não đựng đầy chơn châu. Trong bình chơn châu đựng đầy mã não. Bình hỏa ma ni đựng đầy thủy ma ni. Bình thủy ma ni đựng đầy hỏa ma ni. Năm trăm đồ đựng châu bửu như vậy tự nhiên xuất hiện.</p>
 <p class="viet">Nơi đó lại mưa các châu bửu và những tài vật làm cho tất cả kho đụn trong nhà đó đều đầy ngập.</p>
@@ -298,6 +318,9 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <p class="viet">Lúc đó ngài Văn Thù Sư Lợi Bồ Tát, như tượng vương, xoay nhìn Thiện Tài đồng tử mà bảo rằng:</p>
 <p class="viet">Lành thay! Lành thay! Này Thiện Nam Tử! Ngươi đã phát tâm Vô thượng Bồ đề, lại muốn thân cận các bực thiện tri thức để hỏi Bồ Tát hạnh, tu Bồ Tát đạo.</p>
 <p class="viet">Này Thiện Nam Tử! thân cận cúng dường các bực thiện tri thức là nhơn duyên trứơc nhứt để được đầy đủ Nhứt thiết trí.</p>
+<p class="viet">Vì thế nên công việc này ngươi chớ có mỏi nhàm.</p>
+<p class="viet">Thiện Tài đồng tử bạch rằng:</p>
+<p class="viet">Cúi xin đức Thánh vì tôi mà dạy Bồ Tàt phải học Bồ Tát hạnh thế nào? Phải tu Bồ Tát hạnh thế nào? phải đến Bồ Tát hạnh thế nào? Phật thật hành Bồ Tát hạnh thế nào? Phải tịnh Bồ Tát hạnh thế nào? Phải nhập Bồ Tát hạnh thế nào? Phải thành tựu Bồ Tát hạnh thế nào? Phải tùy thuận Bồ Tát hạnh thế nào? Phải ghi nhớ Bồ Tát hạnh thế nào? Phải thêm rộng Bồ Tát hạnh thế nào? Phải làm thế nào cho Phổ Hiền hạnh mau được viên mãn.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

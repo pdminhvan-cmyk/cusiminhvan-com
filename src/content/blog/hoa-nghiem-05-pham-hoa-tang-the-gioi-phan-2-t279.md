@@ -286,12 +286,12 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0053b19–0053c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 14/14 · quyển 10 · kệ tụng, 403 câu
+### Đoạn 14/14 · quyển 10 · kệ tụng, 402 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">修行妙音聲。</span></p>
-<p class="viet">Hoa Tạng thế giới hải<br>Pháp giới đồng không khác<br>Trang nghiêm rất thanh tịnh<br>An trụ nơi hư không.<br>Trong thế giới hải này<br>Sát chủng khó nghĩ bàn<br>Mỗi mỗi đều tự tại<br>Ðều riêng không tạp loạn.<br>Biển Hoa Tạng Thế Giới<br>Sát chủng khéo an bày<br>Hình khác, trang nghiêm khác<br>Các loại tướng không đồng. <em>(… còn 391 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0053c05–0053c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Hoa Tạng thế giới hải<br>Pháp giới đồng không khác<br>Trang nghiêm rất thanh tịnh<br>An trụ nơi hư không.<br>Trong thế giới hải này<br>Sát chủng khó nghĩ bàn<br>Mỗi mỗi đều tự tại<br>Ðều riêng không tạp loạn.<br>Biển Hoa Tạng Thế Giới<br>Sát chủng khéo an bày<br>Hình khác, trang nghiêm khác<br>Các loại tướng không đồng. <em>(… còn 390 câu, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0053c05–0053c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qssckgm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -342,7 +342,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 10)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 10</div><div class="kinh-body">
 <p class="viet">Lúc đó, Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật, mà nói kệ rằng:</p>
 <p class="viet">Hoa Tạng thế giới hải</p>
 <p class="viet">Pháp giới đồng không khác</p>
@@ -745,7 +745,6 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thị hiện tiếng tự tại</p>
 <p class="viet">Trong pháp giới mười phương</p>
 <p class="viet">Tất cả đều được nghe.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a></span>
 </div></div>
@@ -1156,14 +1155,14 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">十方法界中，</p>
 <p class="han">一切無不聞。」</p>
 <p class="han">大方廣佛華嚴經卷第十</p>
-<p class="han">明【大】，〔－〕【宋】【元】【明】【宮】</p>
-<p class="han">輪圓【大】，輪圍【宮】</p>
-<p class="han">嚴飾【大】，莊嚴【宮】</p>
-<p class="han">鞕【大】，硬【宋】【元】【明】【宮】</p>
-<p class="han">能【大】，佛【明】【宮】</p>
-<p class="han">嘷【大】，號【宮】</p>
-<p class="han">恒【CB】【麗-CB】，恆【大】(cf.K08n0080_p0483a08)恒【CB】【麗-CB】，恆【大】(cf.K08n0080_p0484a24)與【CB】【麗-CB】【磧-CB】，興【大】(cf.K08n0080_p0485c12;Q07_p0746b19)一【CB】【麗-CB】【磧-CB】，大【大】(cf.K08n0080_p0486c11;Q07_p0747b17)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_010" target="_blank" rel="noopener">CBETA T0279_010</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsqlmqp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>

@@ -273,7 +273,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第十四</span></p>
 <p class="viet">11. PHẨM TỊNH HẠNH THỨ MƯỜI MỘT</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 14)</p>
-<p class="viet">Lúc bấy giờ Trí Thủ Bồ Tát hỏi Văn Thù Sư Lợi Bồ Tát: "Phật tử! Bồ Tát làm thế nào thân, ngữ, ý, ba nghiệp được không lỗi lầm? Thân, ngữ, ý, ba nghiệp được chẳng tổn hại ? Thân, ngữ, ý, ba nghiệp được không thể bị hủy hoại? Thân, ngữ, ý, ba nghiệp được chẳng dao động? Thân, ngữ, ý ba nghiệp được thù thắng ? Thân, ngữ, ý, ba nghiệp được vô nhiễm? Thân, ngữ, ý, ba nghiệp được trí dẫn đạo? <em>(… còn 10 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lúc bấy giờ Trí Thủ Bồ Tát hỏi Văn Thù Sư Lợi Bồ Tát: "Phật tử! Bồ Tát làm thế nào thân, ngữ, ý, ba nghiệp được không lỗi lầm? Thân, ngữ, ý, ba nghiệp được chẳng tổn hại ? Thân, ngữ, ý, ba nghiệp được không thể bị hủy hoại? Thân, ngữ, ý, ba nghiệp được chẳng dao động? Thân, ngữ, ý ba nghiệp được thù thắng ? Thân, ngữ, ý, ba nghiệp được vô nhiễm? Thân, ngữ, ý, ba nghiệp được trí dẫn đạo? <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069b16–0069c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -417,8 +417,8 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，文殊師利菩薩告智首菩薩言：</span></p>
-<p class="viet">Văn Thù Sư Lợi Bồ Tát bảo Trí Thủ Bồ Tát: "Lành thay Phật tử! nay ngài vì muốn nhiều lợi ích, nhiều an ổn, thương xót thế gian, lợi lạc thiên nhơn mà hỏi những nghĩa như vậy.</p>
-<p class="viet">Phật tử! Nếu Bồ Tát khéo dụng tâm thời được tất cả công đức thắng diệu, nơi Phật pháp được tâm vô ngại, được trụ nơi đạo của tam thế chư Phật, trụ theo chúng sanh hằng không bỏ rời, đều có thể thông đạt đúng các pháp tướng, dứt tất cả điều ác, đầy đủ tất cả điều lành, sẽ được hình sắc đệ nhứt như Phổ Hiền, đầy đủ tất cả hạnh nguyện, với tất cả pháp đều được tự tại, sẽ là đạo sư thứ hai của chúng sanh. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Phật tử! Nếu Bồ Tát khéo dụng tâm thời được tất cả công đức thắng diệu, nơi Phật pháp được tâm vô ngại, được trụ nơi đạo của tam thế chư Phật, trụ theo chúng sanh hằng không bỏ rời, đều có thể thông đạt đúng các pháp tướng, dứt tất cả điều ác, đầy đủ tất cả điều lành, sẽ được hình sắc đệ nhứt như Phổ Hiền, đầy đủ tất cả hạnh nguyện, với tất cả pháp đều được tự tại, sẽ là đạo sư thứ hai của chúng sanh.</p>
+<p class="viet">Phật tử! Bồ Tát dụng tâm thế nào mà có thể được tất cả thắng diệu công đức? <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069c23–0070a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -426,39 +426,25 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Phật tử lóng nghe đây:</p>
-<p class="viet">Bồ Tát ở nhà, nên nguyện chúng sanh, biết nhà tánh không, khỏi sự bức ngặt.</p>
 <p class="viet">Hiếu thờ cha mẹ, nên nguyện chúng sanh, kính thờ chư Phật, hộ dưỡng tất cả.</p>
 <p class="viet">Vợ con hội họp, nên nguyện chúng sanh, oán thân bình đẳng, lìa hẳn tham trước.</p>
 <p class="viet">Nếu được ngũ dục, nên nguyện chúng sanh, nhổ mũi tên dục, rốt ráo an ổn.</p>
 <p class="viet">Kỹ nhạc tụ hội, nên nguyện chúng sanh, vui nơi chánh pháp, rõ nhạc chẳng thật.</p>
-<p class="viet">Nếu ở cung thất, nên nguyện chúng sanh, vào nơi thánh địa, trừ hẳn uế dục. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nếu ở cung thất, nên nguyện chúng sanh, vào nơi thánh địa, trừ hẳn uế dục.</p>
+<p class="viet">Lúc đeo trang sức, nên nguyện chúng sanh, bỏ tư trang giả, đến chỗ chơn thật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a04–0070a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Phật tử lóng nghe đây:
-2. Bồ Tát ở nhà, nên nguyện chúng sanh, biết nhà tánh không, khỏi sự bức ngặt.
-3. Hiếu thờ cha mẹ, nên nguyện chúng sanh, kính thờ chư Phật, hộ dưỡng tất cả.
-4. Vợ con hội họp, nên nguyện chúng sanh, oán thân bình đẳng, lìa hẳn tham trước.
-5. Nếu được ngũ dục, nên nguyện chúng sanh, nhổ mũi tên dục, rốt ráo an ổn.
-6. Kỹ nhạc tụ hội, nên nguyện chúng sanh, vui nơi chánh pháp, rõ nhạc chẳng thật.
-7. Nếu ở cung thất, nên nguyện chúng sanh, vào nơi thánh địa, trừ hẳn uế dục.
-8. Lúc đeo trang sức, nên nguyện chúng sanh, bỏ tư trang giả, đến chỗ chơn thật.
-9. Lên trên lâu các, nên nguyện chúng sanh, lên lầu chánh pháp, thấy suốt tất cả.
-10. Nếu có bố thí, nên nguyện chúng sanh, bỏ được tất cả, lòng không ái trước.
 
 ### Đoạn 4/17 · quyển 14 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">成一切智。</span></p>
-<p class="viet">Chúng hội tu tập, nên nguyện chúng sanh, xả những tụ pháp, thành nhứt thiết trí.</p>
 <p class="viet">Nếu ở ách nạn, nên nguyện chúng sanh, tùy ý tự tại, chỗ làm vô ngại.</p>
 <p class="viet">Lúc bỏ cư gia, nên nguyện chúng sanh, xuất gia vô ngại, tâm được giải thoát.</p>
 <p class="viet">Vào tăng già lam, nên nguyện chúng sanh, diễn thuyết các thứ pháp không tranh cãi.</p>
 <p class="viet">Ðến đại, tiểu sư, nên nguyện chúng sanh, khéo thờ sư trưởng, tập làm điều lành.</p>
-<p class="viet">Cầu xin xuất gia, nên nguyện chúng sanh, được pháp bất thối,lòng không chướng ngại. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cầu xin xuất gia, nên nguyện chúng sanh, được pháp bất thối,lòng không chướng ngại.</p>
+<p class="viet">Thoát bỏ tục nhãn, nên nguyện chúng sanh, siêng tu căn lành, bỏ những tội ách. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a17–0070a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -466,12 +452,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Ðắp y ca sa, nên nguyện chúng sanh, lòng không nhiễm trước, đủ đạo đại tiên.</p>
-<p class="viet">Lúc chánh xuất gia, nên nguyện chúng sanh, đồng Phật xuất gia, cứu hộ tất cả.</p>
 <p class="viet">Tự quy y Phật, nên nguyện chúng sanh, nối thạnh Phật chủng, phát tâm vô thượng.</p>
 <p class="viet">Tự quy y Pháp, nên nguyện chúng sanh, sâu vào kinh tạng, trí huệ như biển.</p>
 <p class="viet">Tự quy y Tăng, nên nguyện chúng sanh, thống lý đại chúng, tất cả vô ngại.</p>
-<p class="viet">Lục thọ học giới, nên nguyện chúng sanh, khéo học nơi giới, chẳng làm điều ác. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lục thọ học giới, nên nguyện chúng sanh, khéo học nơi giới, chẳng làm điều ác.</p>
+<p class="viet">Thọ Xà Lê dạy, nên nguyện chúng sanh, đầy đủ oai nghi, chỗ làm chơn thật.</p>
+<p class="viet">Thọ Hòa Thượng dạy, nên nguyện chúng sanh, vào trí vô sanh, đến chỗ vô y. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a29–0070b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -479,12 +465,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">心無所著。</span></p>
-<p class="viet">Nếu vào nhà cửa, nên nguyện chúng sanh, lên nhà vô thượng, an trụ bất động.</p>
-<p class="viet">Nếu trải giường tòa, nên nguyện chúng sanh, trải mở pháp lành, thấy tướng chơn thật.</p>
 <p class="viet">Chánh thân đoan tọa, nên nguyện chúng sanh, ngồi bồ đề toà, tâm không tham trước.</p>
 <p class="viet">Lúc ngồi kiết già, nên nguyện chúng sanh, căn lành kiên cố, được bực bất động.</p>
 <p class="viet">Tu hành nơi định, nên nguyện chúng sanh, dùng định phục tâm, rốt ráo không thừa.</p>
-<p class="viet">Nếu tu pháp quán, nên nguyện chúng sanh, thấy lý như thật, trọn không tranh cãi. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nếu tu pháp quán, nên nguyện chúng sanh, thấy lý như thật, trọn không tranh cãi.</p>
+<p class="viet">Xả ngồi kiết già, nên nguyện chúng sanh, quan sát hành pháp, đều quy tan mất.</p>
+<p class="viet">Lúc để chân đứng, nên nguyện chúng sanh, tâm được giải thoát, an trụ bất động. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070b13–0070b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -492,12 +478,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Lúc mặc quần dưới, nên nguyện chúng sanh, mặc những căn lành, đầy đủ hổ thẹn.</p>
-<p class="viet">Chỉnh áo cột giải, nên nguyện chúng sanh, kiểm thúc căn lành, chẳng để tan mất.</p>
 <p class="viet">Nếu mặc áo trên, nên nguyện chúng sanh, được căn lành lớn, đến bờ pháp kia.</p>
 <p class="viet">Ðấp tăng già lê, nên nguyện chúng sanh, vào ngôi đệ nhứt, được pháp bất động.</p>
 <p class="viet">Tay cầm nhành dương, nên nguyện chúng sanh, đều được diệu pháp,rốt ráo thanh tịnh.</p>
-<p class="viet">Lúc nhăn nhành dương, nên nguyện chúng sanh, tâm ý điều tịnh, nhai các phiền não. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lúc nhăn nhành dương, nên nguyện chúng sanh, tâm ý điều tịnh, nhai các phiền não.</p>
+<p class="viet">Lúc đại tiểu tiện, nên nguyện chúng sanh, bỏ tham sân si, dẹp trừ điều tội.</p>
+<p class="viet">Việc rồi đến nước, nên nguyện chúng sanh, trong pháp xuất thế, qua đến mau chóng. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070b26–0070c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -505,12 +491,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">受天人供。</span></p>
-<p class="viet">Rửa ráy thân nhơ, nên nguyện chúng sanh, thanh tịnh điều nhu, rốt ráo không nhơ.</p>
-<p class="viet">Xối nước trên tay, nên nguyện chúng sanh, được tay thanh tịnh, thọ trì Phật pháp.</p>
-<p class="viet">Dùng nước rửa mặt, nên nguyện chúng sanh, được tịnh pháp môn, trọn không nhơ bợn.</p>
 <p class="viet">Tay cầm tích trượng, nên nguyện chúng sanh, lập hội bố thí, bày đạo như Phật.</p>
 <p class="viet">Tay cầm ứng khí, nên nguyện chúng sanh, thành tựu pháp khí, thọ trời người cúng.</p>
-<p class="viet">Bước chân lên đường, nên nguyện chúng sanh, đến chỗ Phật đi, vào nơi vô y. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bước chân lên đường, nên nguyện chúng sanh, đến chỗ Phật đi, vào nơi vô y.</p>
+<p class="viet">Nếu ở nơi đường, nên nguyện chúng sanh, hay đi đường Phật, hướng pháp vô dư.</p>
+<p class="viet">Theo đường mà đi, nên nguyện chúng sanh, noi tịnh pháp giới,tâm không chướng ngại.</p>
+<p class="viet">Thấy lên đường cao, nên nguyện chúng sanh, khỏi hẳn ba cõi, tâm không khiếp nhược. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070c09–0070c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -518,12 +504,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Thấy xuống đường thấp, nên nguyện chúng sanh, tâm ý khiêm hạ lớn căn lành Phật.</p>
-<p class="viet">Thấy đường quanh co, nên nguyện chúng sanh, bỏ đạo bất chánh, trừ hẳn ác kiến.</p>
 <p class="viet">Nếu thấy đường thẳng, nên nguyện chúng sanh,tâm ý chánh trực,không dua không dối.</p>
 <p class="viet">Thấy đường nhiều bụi, nên nguyện chúng sanh, xa lìa bụi bặm, được pháp thanh tịnh.</p>
 <p class="viet">Thấy đường không bụi, nên nguyện chúng sanh, thường tu đại bi, tâm ý nhuần thấm.</p>
-<p class="viet">Nếu thấy đường hiểm, nên nguyện chúng sanh, trụ chánh pháp giới, lìa những tội nạn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nếu thấy đường hiểm, nên nguyện chúng sanh, trụ chánh pháp giới, lìa những tội nạn.</p>
+<p class="viet">Nếu thấy chúng hội, nên nguyện chúng sanh, nói pháp thậm thâm, tất cả hòa hiệp.</p>
+<p class="viet">Nếu thấy trụ lớn, nên nguyện chúng sanh, lìa tâm chấp ngã, không có phẩn hận. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070c22–0071a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -531,12 +517,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">證菩提道。</span></p>
-<p class="viet">Nếu thấy tòng lâm, nên nguyện chúng sanh, chư thiên và nhơn, chỗ nên kính lễ.</p>
-<p class="viet">Nếu thấy núi cao, nên nguyện chúng sanh, căn lành siêu thoát, không thể tột đảnh.</p>
-<p class="viet">Lúc thấy cây gai, nên nguyện chúng sanh, chóng được cắt bỏ, những gai tam độc.</p>
 <p class="viet">Thấy cây lá rậm, nên nguyện chúng sanh, dùng định giải thoát, để làm che chói.</p>
 <p class="viet">Nếu thấy hoa nở, nên nguyện chúng sanh, các pháp thần thông, như hoa đua nở.</p>
-<p class="viet">Nếu thấy cây hoa, nên nguyện chúng sanh, tướng tốt như hoa, đủ ba mươi hai. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nếu thấy cây hoa, nên nguyện chúng sanh, tướng tốt như hoa, đủ ba mươi hai.</p>
+<p class="viet">Nếu thấy trái hột, nên nguyện chúng sanh, được pháp tối thắng, chứng đạo bồ đề.</p>
+<p class="viet">Nếu thấy sông lớn, nên nguyện chúng sanh, được dự pháp lưu, vào Phật trí hải.</p>
+<p class="viet">Nếu thấy bờ đầm, nên nguyện chúng sanh, chóng ngộ diệu pháp, nhứt vị của Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071a06–0071a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -544,12 +530,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Nếu thấy ao hồ, nên nguyện chúng sanh, ngữ nghiệp hoàn toàn, hay khéo diễn thuyết.</p>
-<p class="viet">Nếu thấy giếng nước, nên nguyện chúng sanh, đầy đủ biện tài, diễn tất cả pháp.</p>
-<p class="viet">Nếu thấy suối chảy, nên nguyện chúng sanh, thêm lớn phương tiện, thiện căn vô tận.</p>
 <p class="viet">Nếu thấy kiều lộ, nên nguyện chúng sanh, rộng độ tất cả, dường như cầu đò.</p>
 <p class="viet">Nếu thấy nước chảy, nên nguyện chúng sanh, được ý nguyện lành, rửa nhơ phiền não.</p>
-<p class="viet">Thấy dọn vườn tược, nên nguyện chúng sanh, trong vườn ngũ dục, dọn sạch cỏ ái. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Thấy dọn vườn tược, nên nguyện chúng sanh, trong vườn ngũ dục, dọn sạch cỏ ái.</p>
+<p class="viet">Thấy rừng vô ưu, nên nguyện chúng sanh, lìa hẳn tham ái, chẳng còn lo sợ.</p>
+<p class="viet">Nếu thấy công viên, nên nguyện chúng sanh, siêng tu hạnh lành, đến Phật bồ đề.</p>
+<p class="viet">Thấy người nghiêm sức, nên nguyện chúng sanh, trang nghiêm thân đẹp, ba mươi hai tướng. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071a18–0071b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -557,12 +543,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">常生淨信。</span></p>
-<p class="viet">Thấy người nghiêm sức, nên nguyện chúng sanh, trang nghiêm thân đẹp, ba mươi hai tướng.</p>
-<p class="viet">Thấy không nghiêm sức, nên nguyện chúng sanh, bỏ những trang sức, đủ hạnh đầu đà.</p>
-<p class="viet">Thấy người ham vui, nên nguyện chúng sanh, vui nơi chánh pháp, ưa thích chẳng bỏ.</p>
-<p class="viet">Thấy không ham vui, nên nguyện chúng sanh, trong sự hữu vi, lòng không ưa thích.</p>
 <p class="viet">Thấy người vui sướng, nên nguyện chúng sanh, thường được an vui, thích cúng dường Phật.</p>
-<p class="viet">Thấy người khổ não, nên nguyện chúng sanh, được căn bổn trí, dứt trừ sự khổ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Thấy người khổ não, nên nguyện chúng sanh, được căn bổn trí, dứt trừ sự khổ.</p>
+<p class="viet">Thấy người mạnh khỏe, nên nguyện chúng sanh, vào chơn thật huệ, trọn không bịnh Khổ.</p>
+<p class="viet">Thấy người tật bịnh, nên nguyện chúng sanh, biết thân không tịch, lìa sự tranh cãi.</p>
+<p class="viet">Thấy người xinh đẹp, nên nguyện chúng sanh, với Phật Bồ Tát, thường kính thường tin.</p>
+<p class="viet">Thấy người xấu xí, nên nguyện chúng sanh, với điều bất thiện, chẳng ưa chẳng thích. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071b02–0071b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -570,12 +556,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Thấy người xấu xí, nên nguyện chúng sanh, với điều bất thiện, chẳng ưa chẳng thích.</p>
-<p class="viet">Thấy người báo ơn, nên nguyện chúng sanh, với Phật Bồ Tát, hay biết ơn đức.</p>
-<p class="viet">Thấy người bội ơn, nên nguyện chúng sanh, với kẻ làm ác, chẳng trả thù oán.</p>
 <p class="viet">Nếu thấy Sa Môn, nên nguyện chúng sanh, điều nhu tịch tịnh, rốt ráo đệ nhứt.</p>
 <p class="viet">Thấy Bà La Môn, nên nguyện chúng sanh, giữ trọn phạm hạnh, lìa tất cả ác.</p>
-<p class="viet">Thấy người khổ hạnh, nên nguyện chúng sanh, y nơi khổ hạnh, đến bực rốt ráo. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Thấy người khổ hạnh, nên nguyện chúng sanh, y nơi khổ hạnh, đến bực rốt ráo.</p>
+<p class="viet">Thấy người hạnh tốt, nên nguyện chúng sanh, giữ bền chí hạnh, chẳng bỏ Phật đạo.</p>
+<p class="viet">Thấy mặc giáp trụ, nên nguyện chúng sanh, thường mặc giáp lành, đến pháp vô sư.</p>
+<p class="viet">Thấy không võ trang, nên nguyện chúng sanh, lìa hẳn tất cả, những nghiệp bất thiện. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071b15–0071b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -583,12 +569,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">心無障礙。</span></p>
-<p class="viet">Thấy không võ trang, nên nguyện chúng sanh, lìa hẳn tất cả, những nghiệp bất thiện.</p>
-<p class="viet">Thấy người luận nghị, nên nguyện chúng sanh, đều dẹp phá được, tất cả dị luận.</p>
-<p class="viet">Thấy người chánh mạng, nên nguyện chúng sanh, được mạng thanh tịnh, không dốg iả dạng.</p>
-<p class="viet">Nếu thấy Quốc vương, nên nguyện chúng sanh, được làm pháp vương, thường chuyển chánh pháp.</p>
 <p class="viet">Nếu thấy vương tử, nên nguyện chúng sanh, từ pháp hóa sanh, mà làm Phật tử.</p>
-<p class="viet">Nếu thấy trưởng giả, nên nguyện chúng sanh, xét đoán sáng suốt, chẳng làm điều ác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nếu thấy trưởng giả, nên nguyện chúng sanh, xét đoán sáng suốt, chẳng làm điều ác.</p>
+<p class="viet">Nếu thấy đại thần, nên nguyện chúng sanh, hằng giữ chánh niệm, tập làm điều thiện.</p>
+<p class="viet">Nếu thấy thành quách, nên nguyện chúng sanh, được thân kiên cố,tâm không hèn nhát.</p>
+<p class="viet">Nếu thấy kinh đô, nên nguyện chúng sanh, công đức đồng nhóm, lòng luôn vui vẻ.</p>
+<p class="viet">Thấy ở rừng vắng, nên nguyện chúng sanh, đáng được trời người, ca ngợi kính ngưỡng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071b27–0071c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -596,12 +582,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Nếu thấy kinh đô, nên nguyện chúng sanh, công đức đồng nhóm, lòng luôn vui vẻ.</p>
-<p class="viet">Thấy ở rừng vắng, nên nguyện chúng sanh, đáng được trời người, ca ngợi kính ngưỡng.</p>
-<p class="viet">Vào xóm khất thực, nên nguyện chúng sanh, nhập thâm pháp giới, tâm không chướng ngại.</p>
-<p class="viet">Ðến cửa nhà người, nên nguyện chúng sanh, vào trong tất cả, cửa nhà Phật pháp.</p>
 <p class="viet">Vào nhà người rồi, nên nguyện chúng sanh, được vào Phật thừa, ba thời bình đẳng.</p>
-<p class="viet">Thấy không thí xả, nên nguyện chúng sanh, thường chẳng bỏ rời, pháp công đức lớn. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Thấy không thí xả, nên nguyện chúng sanh, thường chẳng bỏ rời, pháp công đức lớn.</p>
+<p class="viet">Thấy người thí xả, nên nguyện chúng sanh, được bỏ lìa hẳn, khổ ba ác đạo.</p>
+<p class="viet">Nếu thấy bát không, nên nguyện chúng sanh, tâm ý thanh tịnh, trống sạch phiền não.</p>
+<p class="viet">Nếu thấy bát đầy, nên nguyện chúng sanh, đầy đủ trọn vẹn, tất cả thiện pháp.</p>
+<p class="viet">Nếu được cung kính, nên nguyện chúng sanh, cung kính tu hành, tất cả Phật pháp. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071c11–0071c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -609,12 +595,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">永出三界。</span></p>
-<p class="viet">Nếu được cung kính, nên nguyện chúng sanh, cung kính tu hành, tất cả Phật pháp.</p>
-<p class="viet">Chẳng được cung kính, nên nguyện chúng sanh, chẳng làm tất cả,những điều bất thiện.</p>
-<p class="viet">Thấy người hổ thẹn, nên nguyện chúng sanh, đủ hạnh hổ thẹn, che giữ căn thân.</p>
-<p class="viet">Thấy không hổ thẹn, nên nguyện chúng sanh, lìa bỏ không thẹn, trụ đạo đại từ.</p>
 <p class="viet">Ðược thực phẩm ngon, nên nguyện chúng sanh, đều được mãn nguyện, không lòng tham muốn.</p>
-<p class="viet">Ðược thực phẩm dở, nên nguyện chúng sanh, ai cũng đều được, pháp vị tam muội. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ðược thực phẩm dở, nên nguyện chúng sanh, ai cũng đều được, pháp vị tam muội.</p>
+<p class="viet">Ðược vật thực mềm, nên nguyện chúng sanh, huân tập đại bi, tâm ý nhu nhuyến.</p>
+<p class="viet">Ðược vật thực cứng, nên nguyện chúng sanh, tâm không nhiễm trước, dứt hết tham ái.</p>
+<p class="viet">Nếu lúc ăn cơm, nên nguyện chúng sanh, ăn món thiền duyệt, pháp hỉ no đủ.</p>
+<p class="viet">Lúc thọ mùi vị, nên nguyện chúng sanh, được Phật hương vị, cam lộ đầy đủ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0071c24–0072a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -622,12 +608,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">當願眾生：</span></p>
-<p class="viet">Nếu lúc ăn cơm, nên nguyện chúng sanh, ăn món thiền duyệt, pháp hỉ no đủ.</p>
-<p class="viet">Lúc thọ mùi vị, nên nguyện chúng sanh, được Phật hương vị, cam lộ đầy đủ.</p>
-<p class="viet">Lúc ăn cơm xong, nên nguyện chúng sanh, việc làm đều xong, đủ những Phật pháp.</p>
-<p class="viet">Nếu lúc thuyết pháp, nên nguyện chúng sanh, biện luận vô tận, tuyên rộng pháp yếu.</p>
-<p class="viet">Lúc ra khỏi nhà, nên nguyện chúng sanh, thâm nhập Phật trí, khỏi hẳn ba cõi.</p>
-<p class="viet">Nếu lúc xuống nước, nên nguyện chúng sanh, vào nhứt thiết trí, rõ ba thời đồng. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nếu lúc xuống nước, nên nguyện chúng sanh, vào nhứt thiết trí, rõ ba thời đồng.</p>
+<p class="viet">Tắm rửa thân thể, nên nguyện chúng sanh, thân tâm không nhơ, trong ngoài sáng sạch.</p>
+<p class="viet">Mùa nắng nóng độc, nên nguyện chúng sanh, bỏ lìa khổ não, tất cả đều hết.</p>
+<p class="viet">Hết nắng vừa mát, nên nguyện chúng sanh, chứng pháp vô thượng, rốt ráo mát mẻ.</p>
+<p class="viet">Lúc đọc tụng kinh, nên nguyện chúng sanh, thuận lời Phật dạy, tổng trì chẳng quên.</p>
+<p class="viet">Nếu được thấy Phật, nên nguyện chúng sanh, được vô ngại nhãn, thấy tất cả Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0072a07–0072a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -652,7 +638,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 14)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 14</div><div class="kinh-body">
 <p class="viet">11. PHẨM TỊNH HẠNH THỨ MƯỜI MỘT</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 14)</p>
 <p class="viet">Lúc bấy giờ Trí Thủ Bồ Tát hỏi Văn Thù Sư Lợi Bồ Tát: "Phật tử! Bồ Tát làm thế nào thân, ngữ, ý, ba nghiệp được không lỗi lầm? Thân, ngữ, ý, ba nghiệp được chẳng tổn hại ? Thân, ngữ, ý, ba nghiệp được không thể bị hủy hoại? Thân, ngữ, ý, ba nghiệp được chẳng dao động? Thân, ngữ, ý ba nghiệp được thù thắng ? Thân, ngữ, ý, ba nghiệp được vô nhiễm? Thân, ngữ, ý, ba nghiệp được trí dẫn đạo?</p>
@@ -799,6 +785,11 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mùa nắng nóng độc, nên nguyện chúng sanh, bỏ lìa khổ não, tất cả đều hết.</p>
 <p class="viet">Hết nắng vừa mát, nên nguyện chúng sanh, chứng pháp vô thượng, rốt ráo mát mẻ.</p>
 <p class="viet">Lúc đọc tụng kinh, nên nguyện chúng sanh, thuận lời Phật dạy, tổng trì chẳng quên.</p>
+<p class="viet">Nếu được thấy Phật, nên nguyện chúng sanh, được vô ngại nhãn, thấy tất cả Phật.</p>
+<p class="viet">Lúc ngắm kỹ Phật, nên nguyện chúng sanh, đều như Phổ Hiền, xinh đẹp nghiêm tốt.</p>
+<p class="viet">Lúc thấy tháp Phật, nên nguyện chúng sanh, tôn trọng như tháp, thọ trời người cúng.</p>
+<p class="viet">Cung kính xem tháp, nên nguyện chúng sanh, chư thiên và người, cùng nhau chiêm ngưỡng.</p>
+<p class="viet">Ðảnh lễ tháp Phật, nên nguyện chúng sanh, tất cả trời người, chẳng thấy đảnh được.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

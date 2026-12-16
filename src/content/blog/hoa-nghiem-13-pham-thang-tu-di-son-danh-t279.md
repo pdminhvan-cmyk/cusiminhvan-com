@@ -144,11 +144,11 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0081a03–0081a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/4 · quyển 16 · kệ tụng, 41 câu
+### Đoạn 4/4 · quyển 16 · kệ tụng, 42 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">是故此處最吉祥。</span></p>
-<p class="viet">Ca Diếp Như Lai đủ đại bi<br>Trong những cát tường rất vô thượng<br>Phật ấy từng đến cung điện này<br>Thế nên chốn này rất cát tường.<br>Câu Na Mâu Ni thấy vô ngại<br>Trong những cát tường rất vô thượng<br>Phật ấy từng đến cung điện này<br>Thế nên chốn này rất cát tường.<br>Câu Lưu Tôn Phật như núi vàng <em>(… còn 32 câu, xem Toàn văn)</em></p>
+<p class="viet">Ca Diếp Như Lai đủ đại bi<br>Trong những cát tường rất vô thượng<br>Phật ấy từng đến cung điện này<br>Thế nên chốn này rất cát tường.<br>Câu Na Mâu Ni thấy vô ngại<br>Trong những cát tường rất vô thượng<br>Phật ấy từng đến cung điện này<br>Thế nên chốn này rất cát tường.<br>Câu Lưu Tôn Phật như núi vàng <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0081a14–0081a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -166,7 +166,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 16)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 16</div><div class="kinh-body">
 <p class="viet">13. PHẨM THĂNG TU DI SƠN ÐẢNH THỨ MƯỜI BA</p>
 <p class="viet">(Hán Bộ ở Ðầu Quyển 16)</p>
 <p class="viet">Lúc bấy giờ, do nơi thần lực của Ðức Như Lai, thập phương tất cả thế giới, trong mỗi Diêm Phù Ðề, đều thấy Ðức Phật ngự dưới cội cây bồ đề, đều có Bồ Tát thừa oai thần của Phật mà thuyết pháp, tất cả đều cho rằng mình luôn đối trước Phật.</p>
@@ -217,6 +217,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật ấy từng đến cung điện này</p>
 <p class="viet">Thế nên chốn này rất cát tường.</p>
 <p class="viet">Như Ðạo Lợi Thiên Vương trong thế giới này, do thần lực của Như Lai, nói kệ ca ngợi công đức của mười Ðức Phật thời quá khứ, trong thế giới ở mười phương, chư Thiên Ðế cũng ca ngợi công đức của chư Phật như vậy.</p>
+<p class="viet">Lúc Ðức Thế Tôn ngự kiết già trong điện Diệu Thắng, thoạt nhiên điện này rộng rãi bằng chỗ ở của tất cả chư Thiên. Thập phương thế giới cũng đều như vậy.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

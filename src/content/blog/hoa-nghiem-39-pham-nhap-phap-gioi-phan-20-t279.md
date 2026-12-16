@@ -101,166 +101,216 @@ Các vị ở phần này là thầy giáo, đứa trẻ đi học, một ưu-b�
 <!-- VIETLAI:START -->
 ## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ trách (quyển 76, 77, CBETA T10 no. 279, 0417a10–0419c13), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ trách (quyển 76, 77, CBETA T10 no. 279, 0417a10–0419c13), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/20 · quyển 76 · văn xuôi
+### Đoạn 1/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，善財童子白摩耶夫人言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0417a10–0417a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Cũng như ở cõi Đại Thiên nầy, vô lượng thế giới ở mười phương, trong tất cả kiếp, những bực tu hành hạnh nguyện Phổ Hiền để hóa độ chúng sanh, ta đều tự thấy thân mình làm mẹ của các Ngài.</p>
+<p class="viet">Thiện Tài Bạch rằng :</p>
+<p class="viet">Đại Thánh được môn giải thoát nầy đến nay là bao nhiêu thời gian ?</p>
+<p class="viet">Ma Gia Phu Nhơn nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Thuở xưa, quá bất tư nghì kiếp số, chẳng phải đạo nhãn của bực tối hậu thân Bồ Tát biết được, có kiếp tên là Tịnh Quang, thế giới tên là Tu Di Đức, dầu là năm loài ở lộn lạo, nhưng cõi đó bằng những chất báu thanh tịnh trang nghiêm không có sự nhơ uế xấu xí. Cõi đó có ngàn ức Tứ Thiên Hạ. Trong đó có một Tứ Thiên Hạ tên là Sư Tử Tràng. Nơi đây có tám mươi ức Vương Thành. Có một Vương Thành tên là Tự Tại Tràng, ngự trị bởi Chuyển Luân Vương tên là Đại Oai Đức.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417a10–0417a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 2/20 · quyển 76 · văn xuôi
+### Đoạn 2/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0417a28–0417b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Phía bắc Vương Thành Tự Tại Tràng, có một đạo tràng tên là Mãn Nguyệt Quang Minh. Thần đạo tràng nầy tên là Từ Đức.</p>
+<p class="viet">Bấy giờ có Bồ Tát tên là Ly Cấu Tràng ngồi nơi đạo tràng nầy thành Đẳng Chánh Giác.</p>
+<p class="viet">Có một ác ma tên là Kim Sắc Quang cùng quyến thuộc vô lượng chúng câu hội đến chỗ Bồ Tát.</p>
+<p class="viet">Chuyển Luân Vương Đại Oai Đức đã được Bồ Tát thần thông tự tại, biến hóa binh chúng đông hơn quân ma bao vây đạo tràng. Quân ma sợ hãi tự tan rã. Do đó Bồ Tát Ly Cấu Tràng thành Vô Thượng Chánh Giác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417a28–0417b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 3/20 · quyển 76 · văn xuôi
+### Đoạn 3/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0417b07–0417b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Sau khi phát nguyện, nơi đạo tràng ấy, Thần lại từng cúng dường mười na do tha đức Phật.</p>
+<p class="viet">Nầy Thiện nam tử ! thuở xưa ấy, Thần đạo tràng tên Từ Đức chính là tiền thân của ta.</p>
+<p class="viet">Chuyển Luân Vương Đại Oai Đức là tiền thân của đức Tỳ Lô Giá Na Như Lai.</p>
+<p class="viet">Từ lúc ta phát nguyện thuở xưa ấy, đức Tỳ Lô Giá Na Như Lai phàm thọ sanh ở xứ nào cõi nào tu bồ tát hạnh gieo thiện căn giáo hóa chúng sanh, nhẫn đến thị hiện tối hậu thân, mỗi niệm khắp tất cả thế giới, thị hiện thần-biến bồ tát thọ sanh, thường làm con trai của ta, ta thường làm mẹ của Ngài. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417b07–0417b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/20 · quyển 76 · văn xuôi
+### Đoạn 4/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">天女答言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0417b19–0417c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát Bồ tát đại nguyện trí huyễn nầy.</p>
+<p class="viet">Như chư đại Bồ Tát có đủ tạng đại bi giáo hóa chúng sanh thường không nhàm đủ, dùng sức tự tại mỗi mỗi lỗ lông thị hiện thần biến của vô lượng chư Phật.</p>
+<p class="viet">Ta thế nào biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! Ở thế giới nầy, nơi Đao Lợi Thiên, có thiên vương tên là Chánh Niệm. Thiên vương có người con gái tên là Thiên Chủ Quang.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo ? <em>(… còn 10 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417b19–0417c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/20 · quyển 76 · văn xuôi
+### Đoạn 5/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0417c12–0417c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Diệu Đức, trong kiếp ấy ta cúng dường một Phật sát vi trần số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá-khứ tên là Vô Sở Đắc, trong kiếp ấy ta cúng-dường tám mươi bốn ức trăm ngàn na da tha chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Thiện Quang, trong kiếp ấy ta cúng dường Diêm phù đề vi trần số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Vô Lượng Quang, trong kiếp ấy ta cúng dường hai mươi hằng hà sa số chư Phật Như Lai. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417c12–0417c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/20 · quyển 76 · văn xuôi
+### Đoạn 6/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0417c22–0418a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Thắng Du, trong kiếp ấy ta cúng dường sáu mươi hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Diệu Nguyệt, trong kiếp ấy ta cúng dường bảy mươi hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Nầy Thiện nam tử ! Ghi nhớ quá khứ hằng hà sa số kiếp như vậy, ta thường chẳng bỏ rời chư Phật Như Lai Chánh Đẳng Giác.</p>
+<p class="viet">Ở chỗ chư Như Lai như vậy ta nghe môn giải thoát bồ tát vô ngại niệm thanh tịnh trang nghiêm nầy thọ trì tu hành hằng chẳng quên mất. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0417c22–0418a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/20 · quyển 76 · văn xuôi
+### Đoạn 7/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，善財即至其所，頭頂禮敬，於一面立，白言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0418a03–0418c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Như chư Đại Bồ Tát ra khỏi đêm sanh tử, sáng suốt rời hẳn si tối, chưa từng mê ngủ, tâm không bị che chướng, thân luân khinh an, thanh tịnh biết rõ các pháp tánh, thành tựu thập lực, khai ngộ quần sanh.</p>
+<p class="viet">Ta thế nào biết được nói được công đức hạnh đó ?</p>
+<p class="viet">Nầy Thiện nam tử ! Thành Ca Tỳ La có Đồng Tử Sư tên là biến hữu. Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo.</p>
+<p class="viet">Nhờ nghe pháp, Thiện Tài vui mừng hớn hở thiện căn bất tư nghì tự nhiên thêm lớn rộng bèn đảnh lễ nơi chân Thiên Nữ Thiên Chủ Quang, hữu nhiễu vô số vòng từ tạ mà đi. <em>(… còn 45 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0418a03–0418c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 8/20 · quyển 76 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Ta hằng xướng trì những tự mẫu nầy :
+2. Lúc xướng chữ A, thời nhập Bát Nhã Ba la mật môn tên là Bồ tát oai lực nhập vô sai biệt cảnh giới.
+3. Lúc xướng chữ ĐA, thời nhập Bát Nhã Ba la mật môn tên là vô biên sai biệt môn.
+4. Lúc xướng chữ BA, thời nhập Bát Nhã Ba la mật môn tên là phổ chiếu pháp giới.
+5. Lúc xướng chữ GIẢ, thời nhập Bát Nhã Ba la mật môn tên là phổ luân đoạn sai biệt.
+6. Lúc xướng chữ NA, thời nhập Bát Nhã Ba la mật môn tên là đắc vô y vô thượng.
+7. Lúc xướng chữ LÃ, thời nhập Bát Nhã Ba la mật môn tên là ly y chỉ vô cấu.
+8. Lúc xướng chữ ĐÃ, thời nhập Bát Nhã Ba la mật môn tên là Bất thối chuyển phương tiện.
+9. Lúc xướng chữ BÀ, thời nhập Bát Nhã Ba la mật môn tên là kim cang tràng.
+10. Lúc xướng chữ ĐỒ, thời nhập Bát Nhã Ba la mật môn tên là nhật phổ luân.
+11. Lúc xướng chữ SA, thời nhập Bát Nhã Ba la mật môn tên là hải tạng.
+12. Lúc xướng chữ PHƯỢC, thời nhập Bát Nhã Ba la mật môn tên là phổ sanh an trụ.
+13. Lúc xướng chữ ĐÃ, thời nhập Bát Nhã Ba la mật môn tên là viên mãn quang.
+14. Lúc xướng chữ DÃ, thời nhập Bát Nhã Ba la mật môn tên là sai biệt tích tụ.
+15. Lúc xướng chữ SẮC TRA, thời nhập Bát Nhã Ba la mật môn tên là phổ quang minh tức phiền não.
+16. Lúc xướng chữ CA, thời nhập Bát Nhã Ba la mật môn tên là vô sai biệt vân.
+17. Lúc xướng chữ TA, thời nhập Bát Nhã Ba la mật môn tên là giáng chú đại vũ.
+18. Lúc xướng chữ MẠ, thời nhập Bát Nhã Ba la mật môn tên là đại lưu thoan khích chúng phong tề trĩ.
+19. Lúc xướng chữ GIÀ, thời nhập môn Bát Nhã Ba la mật tên là phổ an lập.
+20. Lúc xướng chữ THA, thời nhập môn Bát Nhã Ba la mật tên là chơn như bình đẳng tạng.
+21. Lúc xướng chữ XÃ, thời nhập môn Bát Nhã Ba la mật tên là nhập thế gian hải thanh tịnh.
+22. Lúc xướng chữ TOẢ, thời nhập môn Bát Nhã Ba la mật tên là niệm nhứt thiết phật trang nghiêm.
+23. Lúc xướng chữ ĐÀ, thời nhập môn Bát Nhã Ba la mật tên là quán sát giản trạch nhất thiết pháp tụ.
+24. Lúc xướng chữ XA, thời nhập môn Bát Nhã Ba la mật tên là tùy thuận nhất thiết phật giáo luân quang minh.
+25. Lúc xướng chữ KHƯ, thời nhập môn Bát Nhã Ba la mật tên là tu nhơn địa trí huệ tạng. Lúc xướng chữ XOA, thời nhập môn Bát Nhã Ba la mật tên là tức chư nghiệp hải tạng.
+26. Lúc xướng chữ TA ĐA, thời nhập môn Bát Nhã Ba la mật tên là quyên chư hoặc chướng khai tịnh quang minh.
+27. Lúc xướng chữ NHƯƠNG, thời nhập môn Bát Nhã Ba la mật tên là tác thế gian trí huệ môn.
+28. Lúc xướng chữ HẠT LÃ ĐA, thời nhập môn Bát Nhã Ba la mật tên là sanh tử cảnh giới trí huệ luân.
+29. Lúc xướng chữ BÀ, thời nhập môn Bát Nhã Ba la mật tên là nhất thiết trí cung điện viên mãn trang nghiêm.
+30. Lúc xướng chữ XA, thời nhập môn Bát Nhã Ba la mật tên là tu hành phương tiện tạng các biệt viên mãn.
+31. Lúc xướng chữ TA MẠ, thời nhập môn Bát Nhã Ba la mật tên là tùy thập phương hiện kiến chư phật.
+
+### Đoạn 8/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0418c02–0418c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Lúc xướng chữ TA PHÃ, thời nhập môn Bát Nhã Ba la mật tên là hóa chúng sanh cứu cánh xứ.</p>
+<p class="viet">Lúc xướng chữ TA CA, thời nhập môn Bát Nhã Ba la mật tên là quảng đại tạng vô ngại biện quang minh luân biến chiếu.</p>
+<p class="viet">Lúc xướng chữ DÃ TA, thời nhập môn Bát Nhã Ba la mật tên là tuyên thuyết nhất thiết phật pháp cảnh giới.</p>
+<p class="viet">Lúc xướng chữ THẤT, thời nhập môn Bát Nhã Ba la mật tên là nhất thiết chúng sanh giới pháp lôi biến hống.</p>
+<p class="viet">Lúc xướng chữ SÁ, thời nhập môn Bát Nhã Ba la mật tên là dĩ vô ngã pháp khai hiểu chúng sanh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0418c02–0418c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/20 · quyển 76 · văn xuôi
+### Đoạn 9/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0418c18–0419a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Những xóm làng thành ấp, cung điện vườn tược, núi, rừng, suối, ao phàm những chỗ ở của tất cả nhơn chúng, Bồ Tát đều có thể phương tiện nhiếp thọ.</p>
+<p class="viet">Bồ Tát lại khéo quán sát thiên văn, địa lý, tướng người tốt xấu, tiếng của chim thú, mây ráng khí-hậu, trúng mùa, thất thu, quốc độ an nguy, tất cả kỷ-nghệ thế-gian Bồ-Tát đều rành rẽ tận nguyên bổn tất cả.</p>
+<p class="viet">Bồ-Tát lại có thể phân-biệt pháp xuất thế, chánh danh biện nghĩa quán-sát thể tướng, tùy thuận tu hành, trí nhập trong đó, không nghi ngại không ngu tối, không ngoan độn, không ưu não, không trầm một, đều hiện chứng tất cả. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0418c18–0419a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/20 · quyển 76 · văn xuôi
+### Đoạn 10/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419a07–0419a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Ta lại được môn vô tận tam muội, vì có thể xuất sanh nhất thiết trí tánh nhãn vô tận, nhĩ vô tận, tỹ vô tận, thiệt vô tận, thân vô tận, ý vô tận, công đức vô tận, trí huệ vô tận, thần thông vô tận.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn Bồ tát giải thoát vô y xứ đạo tràng nầy.</p>
+<p class="viet">Như chư đại Bồ Tát tất cả công đức hạnh không chắp trước, ta thế nào biết được nói được ?</p>
+<p class="viet">Nầy Thiện nam tử ! Phương nam có thành Ốc Điền. Trong thành ấy có trưởng giả Kiên Cố Giải Thoát. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419a07–0419a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 11/20 · quyển 76 · văn xuôi
+### Đoạn 11/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">長者答言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419a16–0419a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô-thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Trưởng giả nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được môn Bồ tát giải thoát tên là Vô Trước Niệm Thanh Tịnh Trang Nghiêm.</p>
+<p class="viet">Từ khi ta được môn giải thoát nầy đến nay, ta siêng cầu chánh-pháp nơi thập phương chư Phật không thôi dứt.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát Vô Trước Niệm Thanh Tịnh Trang-Nghiêm. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419a16–0419a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/20 · quyển 76 · văn xuôi
+### Đoạn 12/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">妙月答言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419a29–0419b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Trưởng giả Diệu Nguyệt nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được Bồ tát giải thoát tên là Tịnh Trí Quang Minh.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát nầy. Như chư đại Bồ Tát chứng được vô lượng môn giải thoát. Ta thế nào biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! phương nam có thành Xuất Sanh. Nơi đó có trưởng giả tên là Vô Thắng Quân. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419a29–0419b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 13/20 · quyển 76 · văn xuôi
+### Đoạn 13/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">長者答言：</span></p>
-<p class="viet">Tải về dạng file RTF</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419b11–0419b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Trưởng giả Vô Thắng Quân nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được bồ-tát giải-thoát tên là vô tận tướng.</p>
+<p class="viet">Ta do chứng môn bồ tát giải thoát nầy nên thấy vô lượng chư Phật, được vô tận tạng.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát vô tận tướng nầy.</p>
+<p class="viet">Như chư đại Bồ Tát được vô hạn trí vô ngại biện tài, Ta làm sao biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! Thành nam nầy có Tụ Lạc Chi Vi Pháp. Trong đó có một Bà La Môn tên là Tối Tịch Tịnh. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419b11–0419b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 14/20 · quyển 76 · văn xuôi
+### Đoạn 14/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">婆羅門答言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419b24–0419c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Bà La Môn nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được môn bồ tát giải thoát tên là Thành Nguyện Ngữ.</p>
+<p class="viet">Chư Bồ Tát quá khứ hiện tại và vị lai do dùng lời nói chơn thành nầy nên được không thối chuyển đạo vô thượng Bồ đề, không đã thối, không hiện thối, không sẽ thối.</p>
+<p class="viet">Do ta trụ nơi lời nói thành nguyện nên làm điều chi cũng được toại ý.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát thành nguyện ngữ nầy. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419b24–0419c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 15/20 · quyển 76 · văn xuôi
+### Đoạn 15/15 · quyển 76 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">時，善財童子於法尊重，禮婆羅門足，遶無數匝，戀仰而去。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419c05–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 16/20 · quyển 76 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">耀【大】，曜【宮】</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 17/20 · quyển 76 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">兵【大】，其【宮】</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 18/20 · quyển 76 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">上聲【大】，音上聲【宋】【元】【宮】【聖】</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 19/20 · quyển 76 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">善男子【大】，〔－〕【聖乙】</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419c07–0419c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 20/20 · quyển 77 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">大方廣佛華嚴經卷第七十七</span></p>
-<p class="viet">Nội dung Kinh này đang cập nhật. Xin quý vị vui lòng quay lại xem sau.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0419c10–0419c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgptqpt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ Tối Tịch Tịnh, hữu nhiễu vô số vòng, từ tạ đi qua phương nam.</p>
+<p class="viet">Thiện Tài đi lần đến thành Diệu Ý Hoa Môn, đảnh lễ Đồng Tử Đức Sanh và Đồng Nữ Hữu-Đức, hữu nhiễu cung kính chắp tay bạch rằng :</p>
+<p class="viet">Đức Thánh ! Tôi đã phát tâm vô thượng bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ? Xin đức Thánh từ mẫn chỉ dạy.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0419c05–0419c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>, <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <!-- VIETLAI:END -->
@@ -278,10 +328,171 @@ Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ 
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 76, 77)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
-<p class="viet">Tải về dạng file RTF</p>
-<p class="viet">Nội dung Kinh này đang cập nhật. Xin quý vị vui lòng quay lại xem sau.</p>
-<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgptqpt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a></span>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 76</div><div class="kinh-body">
+<p class="viet">Cũng như ở cõi Đại Thiên nầy, vô lượng thế giới ở mười phương, trong tất cả kiếp, những bực tu hành hạnh nguyện Phổ Hiền để hóa độ chúng sanh, ta đều tự thấy thân mình làm mẹ của các Ngài.</p>
+<p class="viet">Thiện Tài Bạch rằng :</p>
+<p class="viet">Đại Thánh được môn giải thoát nầy đến nay là bao nhiêu thời gian ?</p>
+<p class="viet">Ma Gia Phu Nhơn nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Thuở xưa, quá bất tư nghì kiếp số, chẳng phải đạo nhãn của bực tối hậu thân Bồ Tát biết được, có kiếp tên là Tịnh Quang, thế giới tên là Tu Di Đức, dầu là năm loài ở lộn lạo, nhưng cõi đó bằng những chất báu thanh tịnh trang nghiêm không có sự nhơ uế xấu xí. Cõi đó có ngàn ức Tứ Thiên Hạ. Trong đó có một Tứ Thiên Hạ tên là Sư Tử Tràng. Nơi đây có tám mươi ức Vương Thành. Có một Vương Thành tên là Tự Tại Tràng, ngự trị bởi Chuyển Luân Vương tên là Đại Oai Đức.</p>
+<p class="viet">Phía bắc Vương Thành Tự Tại Tràng, có một đạo tràng tên là Mãn Nguyệt Quang Minh. Thần đạo tràng nầy tên là Từ Đức.</p>
+<p class="viet">Bấy giờ có Bồ Tát tên là Ly Cấu Tràng ngồi nơi đạo tràng nầy thành Đẳng Chánh Giác.</p>
+<p class="viet">Có một ác ma tên là Kim Sắc Quang cùng quyến thuộc vô lượng chúng câu hội đến chỗ Bồ Tát.</p>
+<p class="viet">Chuyển Luân Vương Đại Oai Đức đã được Bồ Tát thần thông tự tại, biến hóa binh chúng đông hơn quân ma bao vây đạo tràng. Quân ma sợ hãi tự tan rã. Do đó Bồ Tát Ly Cấu Tràng thành Vô Thượng Chánh Giác.</p>
+<p class="viet">Thần đạo tràng thấy sự việc trên đây, lòng hoan hỉ vô lượng, với Chuyển Luân Vương tưởng là con trai của mình, đối trước Phật phát nguyện rằng : Chuyển Luân Vương nầy chẳng luận sanh chỗ nào, nguyện tôi đều làm mẹ của Vương, nhẫn đến đời Vương thành Phật cũng vậy.</p>
+<p class="viet">Sau khi phát nguyện, nơi đạo tràng ấy, Thần lại từng cúng dường mười na do tha đức Phật.</p>
+<p class="viet">Nầy Thiện nam tử ! thuở xưa ấy, Thần đạo tràng tên Từ Đức chính là tiền thân của ta.</p>
+<p class="viet">Chuyển Luân Vương Đại Oai Đức là tiền thân của đức Tỳ Lô Giá Na Như Lai.</p>
+<p class="viet">Từ lúc ta phát nguyện thuở xưa ấy, đức Tỳ Lô Giá Na Như Lai phàm thọ sanh ở xứ nào cõi nào tu bồ tát hạnh gieo thiện căn giáo hóa chúng sanh, nhẫn đến thị hiện tối hậu thân, mỗi niệm khắp tất cả thế giới, thị hiện thần-biến bồ tát thọ sanh, thường làm con trai của ta, ta thường làm mẹ của Ngài.</p>
+<p class="viet">Nầy Thiện nam tử ! Quá khứ và hiện tại thập phương thế giới, vô lượng chư Phật lúc sắp thành Đẳng Chánh Giác, đều từ nơi rốn phóng đại quang minh chiếu đến thân ta và cung điện của ta ở tối hậu thân của các Ngài, ta đều làm mẹ.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát Bồ tát đại nguyện trí huyễn nầy.</p>
+<p class="viet">Như chư đại Bồ Tát có đủ tạng đại bi giáo hóa chúng sanh thường không nhàm đủ, dùng sức tự tại mỗi mỗi lỗ lông thị hiện thần biến của vô lượng chư Phật.</p>
+<p class="viet">Ta thế nào biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! Ở thế giới nầy, nơi Đao Lợi Thiên, có thiên vương tên là Chánh Niệm. Thiên vương có người con gái tên là Thiên Chủ Quang.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài Đồng Tử kính lễ nơi chân Ma Gia Phu Nhơn, hữu nhiễu vô số vòng, luyến mộ chiêm ngưỡng từ tạ mà đi.</p>
+<p class="viet">Thiện Tài đến Thiên Cung Đao Lợi, đảnh lễ Thiên Nữ Thiên Chủ Quang, hữu nhiễu cung kính, chắp tay thưa rằng :</p>
+<p class="viet">Đại Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe Đại Thánh khéo có thể dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Thiên Nữ nói :</p>
+<p class="viet">Nầy Thiện nam tử ! ta được Bồ tát giải thoát môn tên là vô ngại niệm thanh tịnh trang nghiêm.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta ở nơi thế lực của môn giải thoát nầy, ghi nhớ quá khứ có một kiếp tên là Thanh Liên Hoa. Trong kiếp đó ta cúng dường hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Chư Như Lai ấy từ khi mới xuất gia, ta đều săn sóc kính thờ kiến tạo tăng già lam, sắm sửa vật dụng.</p>
+<p class="viet">Lại lúc chư Phật ấy làm Bồ Tát ở thai mẹ, lúc đản sanh lúc đi bảy bước, lúc đại Sư Tử hống, lúc làm Đồng Tử ở tại cung, lúc đến cội Bồ đề thành Đẳng Chánh Giác, lúc chuyển pháp luân hiện thần biến giáo hóa điều phục chúng sanh, tất cả sự việc nhẫn đến pháp tận, ta đều ghi nhớ rõ không sai sót.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Thiện Địa, trong kiếp ấy ta cúng dường mười hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Diệu Đức, trong kiếp ấy ta cúng dường một Phật sát vi trần số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá-khứ tên là Vô Sở Đắc, trong kiếp ấy ta cúng-dường tám mươi bốn ức trăm ngàn na da tha chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Thiện Quang, trong kiếp ấy ta cúng dường Diêm phù đề vi trần số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Vô Lượng Quang, trong kiếp ấy ta cúng dường hai mươi hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Tối Thắng Đức, trong kiếp ấy ta cúng dường một hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Thiện Bi, trong kiếp ấy ta cúng dường tám mươi hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Thắng Du, trong kiếp ấy ta cúng dường sáu mươi hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Ta lại nhớ kiếp quá khứ tên là Diệu Nguyệt, trong kiếp ấy ta cúng dường bảy mươi hằng hà sa số chư Phật Như Lai.</p>
+<p class="viet">Nầy Thiện nam tử ! Ghi nhớ quá khứ hằng hà sa số kiếp như vậy, ta thường chẳng bỏ rời chư Phật Như Lai Chánh Đẳng Giác.</p>
+<p class="viet">Ở chỗ chư Như Lai như vậy ta nghe môn giải thoát bồ tát vô ngại niệm thanh tịnh trang nghiêm nầy thọ trì tu hành hằng chẳng quên mất.</p>
+<p class="viet">Những kiếp trước như vậy có bao nhiêu đức Như Lai từ sơ Bồ tát nhẫn đến pháp tận, tất cả sự việc của chư Phật đã làm, ta dùng sức giải thoát thanh tịnh trang nghiêm, đều ghi nhớ rõ ràng như hiện trước mắt, và ta giữ gìn tùy thuận tuân hành thường không bỏ phế.</p>
+<p class="viet">Nầy Thiện nam tử ! ta chỉ biết môn giải thoát vô ngại niệm thanh tịnh trang nghiêm nầy.</p>
+<p class="viet">Như chư Đại Bồ Tát ra khỏi đêm sanh tử, sáng suốt rời hẳn si tối, chưa từng mê ngủ, tâm không bị che chướng, thân luân khinh an, thanh tịnh biết rõ các pháp tánh, thành tựu thập lực, khai ngộ quần sanh.</p>
+<p class="viet">Ta thế nào biết được nói được công đức hạnh đó ?</p>
+<p class="viet">Nầy Thiện nam tử ! Thành Ca Tỳ La có Đồng Tử Sư tên là biến hữu. Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo.</p>
+<p class="viet">Nhờ nghe pháp, Thiện Tài vui mừng hớn hở thiện căn bất tư nghì tự nhiên thêm lớn rộng bèn đảnh lễ nơi chân Thiên Nữ Thiên Chủ Quang, hữu nhiễu vô số vòng từ tạ mà đi.</p>
+<p class="viet">Thiện Tài từ Thiên Cung xuống đi lần đến thành Ca Tỳ La chỗ của Biến Hữu đảnh lễ hữu nhiễu, đứng chắp tay cung kính thưa rằng :</p>
+<p class="viet">Đại Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe Đại Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Biến Hữu nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Nơi đây có Đồng Tử tên là Thiện Tri Chúng Nghệ học Bồ Tát Tự Trí, ngươi nên đến hỏi.</p>
+<p class="viet">Thiện Tài vâng lời đến đảnh lễ Đồng Tử, cung kính thưa rằng :</p>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ? Tôi nghe Đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Đồng Tử nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được Bồ tát giải thoát môn tên là Thiện Tri Chúng Nghệ.</p>
+<p class="viet">Ta hằng xướng trì những tự mẫu nầy :</p>
+<p class="viet">Lúc xướng chữ A, thời nhập Bát Nhã Ba la mật môn tên là Bồ tát oai lực nhập vô sai biệt cảnh giới.</p>
+<p class="viet">Lúc xướng chữ ĐA, thời nhập Bát Nhã Ba la mật môn tên là vô biên sai biệt môn.</p>
+<p class="viet">Lúc xướng chữ BA, thời nhập Bát Nhã Ba la mật môn tên là phổ chiếu pháp giới.</p>
+<p class="viet">Lúc xướng chữ GIẢ, thời nhập Bát Nhã Ba la mật môn tên là phổ luân đoạn sai biệt.</p>
+<p class="viet">Lúc xướng chữ NA, thời nhập Bát Nhã Ba la mật môn tên là đắc vô y vô thượng.</p>
+<p class="viet">Lúc xướng chữ LÃ, thời nhập Bát Nhã Ba la mật môn tên là ly y chỉ vô cấu.</p>
+<p class="viet">Lúc xướng chữ ĐÃ, thời nhập Bát Nhã Ba la mật môn tên là Bất thối chuyển phương tiện.</p>
+<p class="viet">Lúc xướng chữ BÀ, thời nhập Bát Nhã Ba la mật môn tên là kim cang tràng.</p>
+<p class="viet">Lúc xướng chữ ĐỒ, thời nhập Bát Nhã Ba la mật môn tên là nhật phổ luân.</p>
+<p class="viet">Lúc xướng chữ SA, thời nhập Bát Nhã Ba la mật môn tên là hải tạng.</p>
+<p class="viet">Lúc xướng chữ PHƯỢC, thời nhập Bát Nhã Ba la mật môn tên là phổ sanh an trụ.</p>
+<p class="viet">Lúc xướng chữ ĐÃ, thời nhập Bát Nhã Ba la mật môn tên là viên mãn quang.</p>
+<p class="viet">Lúc xướng chữ DÃ, thời nhập Bát Nhã Ba la mật môn tên là sai biệt tích tụ.</p>
+<p class="viet">Lúc xướng chữ SẮC TRA, thời nhập Bát Nhã Ba la mật môn tên là phổ quang minh tức phiền não.</p>
+<p class="viet">Lúc xướng chữ CA, thời nhập Bát Nhã Ba la mật môn tên là vô sai biệt vân.</p>
+<p class="viet">Lúc xướng chữ TA, thời nhập Bát Nhã Ba la mật môn tên là giáng chú đại vũ.</p>
+<p class="viet">Lúc xướng chữ MẠ, thời nhập Bát Nhã Ba la mật môn tên là đại lưu thoan khích chúng phong tề trĩ.</p>
+<p class="viet">Lúc xướng chữ GIÀ, thời nhập môn Bát Nhã Ba la mật tên là phổ an lập.</p>
+<p class="viet">Lúc xướng chữ THA, thời nhập môn Bát Nhã Ba la mật tên là chơn như bình đẳng tạng.</p>
+<p class="viet">Lúc xướng chữ XÃ, thời nhập môn Bát Nhã Ba la mật tên là nhập thế gian hải thanh tịnh.</p>
+<p class="viet">Lúc xướng chữ TOẢ, thời nhập môn Bát Nhã Ba la mật tên là niệm nhứt thiết phật trang nghiêm.</p>
+<p class="viet">Lúc xướng chữ ĐÀ, thời nhập môn Bát Nhã Ba la mật tên là quán sát giản trạch nhất thiết pháp tụ.</p>
+<p class="viet">Lúc xướng chữ XA, thời nhập môn Bát Nhã Ba la mật tên là tùy thuận nhất thiết phật giáo luân quang minh.</p>
+<p class="viet">Lúc xướng chữ KHƯ, thời nhập môn Bát Nhã Ba la mật tên là tu nhơn địa trí huệ tạng. Lúc xướng chữ XOA, thời nhập môn Bát Nhã Ba la mật tên là tức chư nghiệp hải tạng.</p>
+<p class="viet">Lúc xướng chữ TA ĐA, thời nhập môn Bát Nhã Ba la mật tên là quyên chư hoặc chướng khai tịnh quang minh.</p>
+<p class="viet">Lúc xướng chữ NHƯƠNG, thời nhập môn Bát Nhã Ba la mật tên là tác thế gian trí huệ môn.</p>
+<p class="viet">Lúc xướng chữ HẠT LÃ ĐA, thời nhập môn Bát Nhã Ba la mật tên là sanh tử cảnh giới trí huệ luân.</p>
+<p class="viet">Lúc xướng chữ BÀ, thời nhập môn Bát Nhã Ba la mật tên là nhất thiết trí cung điện viên mãn trang nghiêm.</p>
+<p class="viet">Lúc xướng chữ XA, thời nhập môn Bát Nhã Ba la mật tên là tu hành phương tiện tạng các biệt viên mãn.</p>
+<p class="viet">Lúc xướng chữ TA MẠ, thời nhập môn Bát Nhã Ba la mật tên là tùy thập phương hiện kiến chư phật.</p>
+<p class="viet">Lúc xướng chữ HA BÀ, thời nhập môn Bát Nhã Ba la mật tên là quán sát nhất thiết vô duyên chúng sanh phương tiện nhiếp thọ lịnh xuất sanh vô ngại lực.</p>
+<p class="viet">Lúc xướng chữ THA, thời nhập môn Bát Nhã Ba la mật tên là tu hành xu nhập nhất thiết công đức hải.</p>
+<p class="viet">Lúc xướng chữ GIÀ, thời nhập môn Bát Nhã Ba la mật tên là trì nhất thiết pháp vân kiên cố hải tạng</p>
+<p class="viet">Lúc xướng chữ TRA, thời nhập môn Bát Nhã Ba la mật tên là tùy nguyện phổ kiến thập phương chư Phật.</p>
+<p class="viet">Lúc xướng chữ NÃ, thời nhập môn Bát Nhã Ba la mật tên là quán sát tự luân hữu vô tận chư ức tự.</p>
+<p class="viet">Lúc xướng chữ TA PHÃ, thời nhập môn Bát Nhã Ba la mật tên là hóa chúng sanh cứu cánh xứ.</p>
+<p class="viet">Lúc xướng chữ TA CA, thời nhập môn Bát Nhã Ba la mật tên là quảng đại tạng vô ngại biện quang minh luân biến chiếu.</p>
+<p class="viet">Lúc xướng chữ DÃ TA, thời nhập môn Bát Nhã Ba la mật tên là tuyên thuyết nhất thiết phật pháp cảnh giới.</p>
+<p class="viet">Lúc xướng chữ THẤT, thời nhập môn Bát Nhã Ba la mật tên là nhất thiết chúng sanh giới pháp lôi biến hống.</p>
+<p class="viet">Lúc xướng chữ SÁ, thời nhập môn Bát Nhã Ba la mật tên là dĩ vô ngã pháp khai hiểu chúng sanh.</p>
+<p class="viet">Lúc xướng chữ ĐÀ, thời nhập môn Bát Nhã Ba la mật tên là nhất thiết pháp luân sai biệt tạng.</p>
+<p class="viet">Nầy Thiện nam tử ! Lúc ta xướng những tự mẫu như vậy, thời trước tiên ta nhập bốn mươi hai môn Bát Nhã Ba la mật đây cùng với vô lượng vô số môn Bát Nhã Ba la mật.</p>
+<p class="viet">Nầy Thiện nam tử ! ta chỉ biết môn giải thoát Bồ tát thiện tri chúng nghệ nầy.</p>
+<p class="viet">Như chư đại Bồ-Tát có thể đối với pháp thiện xảo thế gian và xuất thế gian dùng trí thông đạt đến bỉ ngạn. Những phương pháp lạ, những nghề nghiệp khéo đều thấu đáo không sót. Hiểu rành những văn tự toán số. Y phương chú thuật trị lành bịnh tật.</p>
+<p class="viet">Lại biết rành những chỗ sản xuất vàng, bạc, châu, ngọc, san hô, lưu ly, ma ni, xa cừ, tất cả kho tàng bửu vật, những phẩm loại, những giá trị.</p>
+<p class="viet">Những xóm làng thành ấp, cung điện vườn tược, núi, rừng, suối, ao phàm những chỗ ở của tất cả nhơn chúng, Bồ Tát đều có thể phương tiện nhiếp thọ.</p>
+<p class="viet">Bồ Tát lại khéo quán sát thiên văn, địa lý, tướng người tốt xấu, tiếng của chim thú, mây ráng khí-hậu, trúng mùa, thất thu, quốc độ an nguy, tất cả kỷ-nghệ thế-gian Bồ-Tát đều rành rẽ tận nguyên bổn tất cả.</p>
+<p class="viet">Bồ-Tát lại có thể phân-biệt pháp xuất thế, chánh danh biện nghĩa quán-sát thể tướng, tùy thuận tu hành, trí nhập trong đó, không nghi ngại không ngu tối, không ngoan độn, không ưu não, không trầm một, đều hiện chứng tất cả.</p>
+<p class="viet">Ta thế nào biết được nói được công đức hạnh đó ?</p>
+<p class="viet">Nầy Thiện nam tử ! nước Ma Kiệt Đề có một tụ lạc, trong đó co thành Bà Đát Na. Trong thành ấy có một Ưu Bà-Di tên là Hiền Thắng.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ Tri Nghệ Đồng Tử, hữu nhiễu vô số vòng, luyến mộ chiêm ngưỡng từ tạ mà đi.</p>
+<p class="viet">Thiện Tài đến thành Bà Đát Na đảnh lễ Hiền Thắng, hữu nhiễu cung kính, chắp tay thưa rằng :</p>
+<p class="viet">Bạch Đức Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Ưu Bà Di Hiền Thắng nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được môn Bồ tát giải thoát tên là Vô Y Xứ Đạo Tràng. Nơi môn giải thoát nầy ta đã thông đạt và đem dạy người.</p>
+<p class="viet">Ta lại được môn vô tận tam muội, vì có thể xuất sanh nhất thiết trí tánh nhãn vô tận, nhĩ vô tận, tỹ vô tận, thiệt vô tận, thân vô tận, ý vô tận, công đức vô tận, trí huệ vô tận, thần thông vô tận.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn Bồ tát giải thoát vô y xứ đạo tràng nầy.</p>
+<p class="viet">Như chư đại Bồ Tát tất cả công đức hạnh không chắp trước, ta thế nào biết được nói được ?</p>
+<p class="viet">Nầy Thiện nam tử ! Phương nam có thành Ốc Điền. Trong thành ấy có trưởng giả Kiên Cố Giải Thoát.</p>
+<p class="viet">Ngươi nên đến đó hỏi Bồ Tát thế nào học bồ tát hạnh tu bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ Hiền Thắng, hữu nhiễu vô số vòng, luyến mộ chiêm ngưỡng từ tạ mà đi qua hướng nam đến chỗ trưởng-giả đảnh lễ hữu nhiễu cung kính chắp tay thưa rằng :</p>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô-thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Trưởng giả nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được môn Bồ tát giải thoát tên là Vô Trước Niệm Thanh Tịnh Trang Nghiêm.</p>
+<p class="viet">Từ khi ta được môn giải thoát nầy đến nay, ta siêng cầu chánh-pháp nơi thập phương chư Phật không thôi dứt.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát Vô Trước Niệm Thanh Tịnh Trang-Nghiêm.</p>
+<p class="viet">Như chư đại Bồ Tát được Vô Úy Sư Tử Hống, an trụ nơi phước trí quảng đại, mà ta thế nào biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! Chính trong thành nầy có một trưởng giả tên là Diệu Nguyệt, nhà ông thường có quang minh.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ trưởng giả Kiên Cố Giải Thoát hữu nhiễu vô số vòng, từ tạ đi đến nhà trưởng giả Diệu Nguyệt đảnh lễ hữu nhiễu, cung kính chắp tay thưa rằng :</p>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Trưởng giả Diệu Nguyệt nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được Bồ tát giải thoát tên là Tịnh Trí Quang Minh.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát nầy. Như chư đại Bồ Tát chứng được vô lượng môn giải thoát. Ta thế nào biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! phương nam có thành Xuất Sanh. Nơi đó có trưởng giả tên là Vô Thắng Quân.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ trưởng giả Diệu Nguyệt, hữu nhiễu vô số vòng, từ tạ đi qua phương nam, đến đảnh lễ trưởng giả Vô Thắng Quân, cung kính thưa rằng :</p>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô-thượng Bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Trưởng giả Vô Thắng Quân nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được bồ-tát giải-thoát tên là vô tận tướng.</p>
+<p class="viet">Ta do chứng môn bồ tát giải thoát nầy nên thấy vô lượng chư Phật, được vô tận tạng.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát vô tận tướng nầy.</p>
+<p class="viet">Như chư đại Bồ Tát được vô hạn trí vô ngại biện tài, Ta làm sao biết được nói được công đức hạnh ấy ?</p>
+<p class="viet">Nầy Thiện nam tử ! Thành nam nầy có Tụ Lạc Chi Vi Pháp. Trong đó có một Bà La Môn tên là Tối Tịch Tịnh.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ trưởng giả Vô Thắng Quân, hữu nhiễu vô số vòng, luyến mộ chiêm ngưỡng từ tạ đi đến đảnh lễ Tối Tịch Tịnh, hữu nhiễu cung kính chắp tay thưa rằng :</p>
+<p class="viet">Bạch đức Thánh ! Tôi đã phát tâm vô thượng Bồ đề mà chưa biết Bồ Tát thế nào học bồ tát hạnh, thế nào tu bồ tát đạo ?</p>
+<p class="viet">Tôi nghe đức Thánh khéo dạy bảo, xin chỉ dạy cho.</p>
+<p class="viet">Bà La Môn nói :</p>
+<p class="viet">Nầy Thiện nam tử ! Ta được môn bồ tát giải thoát tên là Thành Nguyện Ngữ.</p>
+<p class="viet">Chư Bồ Tát quá khứ hiện tại và vị lai do dùng lời nói chơn thành nầy nên được không thối chuyển đạo vô thượng Bồ đề, không đã thối, không hiện thối, không sẽ thối.</p>
+<p class="viet">Do ta trụ nơi lời nói thành nguyện nên làm điều chi cũng được toại ý.</p>
+<p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát thành nguyện ngữ nầy.</p>
+<p class="viet">Như chư Bồ Tát đi đứng đều chẳng trái với thành nguyện ngữ, lời nói ra quyết là chơn thành chưa bao giờ hư vọng, do đây xuất sanh vô lượng công đức. Ta làm sao biết được nói được công đức hạnh đó ?</p>
+<p class="viet">Nầy Thiện nam tử ! phương nam đây có thành tên là Diệu Ý Hoa Môn. Nơi đó có Đồng Tử tên là Đức Sanh, lại có Đồng Nữ tên là Hữu Đức.</p>
+<p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ?</p>
+<p class="viet">Thiện Tài đảnh lễ Tối Tịch Tịnh, hữu nhiễu vô số vòng, từ tạ đi qua phương nam.</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 77</div><div class="kinh-body">
+<p class="viet">Thiện Tài đi lần đến thành Diệu Ý Hoa Môn, đảnh lễ Đồng Tử Đức Sanh và Đồng Nữ Hữu-Đức, hữu nhiễu cung kính chắp tay bạch rằng :</p>
+<p class="viet">Đức Thánh ! Tôi đã phát tâm vô thượng bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ? Xin đức Thánh từ mẫn chỉ dạy.</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
 <p class="han">爾時，善財童子白摩耶夫人言：「大聖得此解脫，經今幾時？」答言：</p>
@@ -337,87 +548,87 @@ Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ 
 <p class="han">時，善財童子於法尊重，禮婆羅門足，遶無數匝，戀仰而去。</p>
 <p class="han">大方廣佛華嚴經卷第七十六</p>
 <p class="han">𪗇</p>
-<p class="han">大方廣佛華嚴經卷第七十六【大】，（大方廣佛華嚴經入法界品第三十九之十七，七十六）二十一字【聖乙】</p>
-<p class="han">第【大】，〔－〕【聖】</p>
-<p class="han">于闐國三藏實叉難陀奉制譯【大】，新譯【聖】，〔－〕【聖乙】</p>
-<p class="han">三藏【大】，三藏沙門【宋】【元】【明】，三藏法師【宮】</p>
-<p class="han">奉制【大】，〔－〕【宋】【元】【明】【宮】</p>
-<p class="han">（入法…七）十一字【大】，〔－〕【聖乙】</p>
-<p class="han">（無起…言）百十六字【大】，〔－〕【聖乙】</p>
-<p class="han">（應淨…法）四十二字【大】，〔－〕【聖乙】</p>
-<p class="han">辦【大】＊，辯【聖】＊</p>
-<p class="han">耀【大】，曜【宮】</p>
-<p class="han">（法應…成佛(p.414,a29)）四百五十八字【大】，〔－〕【聖乙】</p>
-<p class="han">實【大】，貴【明】</p>
-<p class="han">（得淨…故）九十九字【大】，〔－〕【聖乙】</p>
-<p class="han">（知諸…識(p.414,c05)）二百五十九字【大】，〔－〕【聖乙】</p>
-<p class="han">視【大】，觀【宮】</p>
-<p class="han">涌【大】，踊【宋】【聖】</p>
-<p class="han">（金剛…網）百二十八字【大】，〔－〕【聖乙】</p>
-<p class="han">臺【大】，喜【宮】</p>
-<p class="han">納【大】，網【聖】</p>
-<p class="han">瓔珞【大】＊，纓絡【聖】＊</p>
-<p class="han">（隨心…故）四百八十八字【大】，〔－〕【聖乙】</p>
-<p class="han">想【大】，患【宮】</p>
-<p class="han">身【大】，一【宮】</p>
-<p class="han">（修習…薩）三百二十八字【大】，〔－〕【聖乙】</p>
-<p class="han">之【大】，法【宮】</p>
-<p class="han">（一一…飾(p.416,a29)）五百八十二字【大】，〔－〕【聖乙】</p>
-<p class="han">破【大】，遶【宮】</p>
-<p class="han">（法幢…界）七百五十九字【大】，〔－〕【聖乙】</p>
-<p class="han">炬【大】，明【明】</p>
-<p class="han">薝【大】，瞻【明】</p>
-<p class="han">（當成…界）十七字【大】，〔－〕【聖乙】</p>
-<p class="han">兵【大】，其【宮】</p>
-<p class="han">𪗇【大】，臍【宮】，齊【聖】</p>
-<p class="han">（我唯…德行）六十字【大】，〔－〕【聖乙】</p>
-<p class="han">善男子【大】，〔－〕【聖乙】</p>
-<p class="han">辯【CB】【宋】【元】【明】【宮】，辨【大】</p>
-<p class="han">（又過…來）百六十九字【大】，〔－〕【聖乙】</p>
-<p class="han">（如是…懈廢）四十四字【大】，〔－〕【聖乙】</p>
-<p class="han">（善男…群生）六十一字【大】，〔－〕【聖乙】</p>
-<p class="han">（唱波…藏）八百十一字【大】，〔－〕【聖乙】</p>
-<p class="han">柂【大】，施【聖乙】</p>
-<p class="han">輕呼【大】，音輕呼【宋】【元】【宮】【聖】</p>
-<p class="han">蒲【大】，音蒲【宋】【元】【宮】【聖】</p>
-<p class="han">切【大】＊，反【宮】【聖】＊</p>
-<p class="han">徒【大】，音徒【宋】【元】【聖】</p>
-<p class="han">史【大】，音史【宋】【元】【聖】</p>
-<p class="han">房【大】，音房【宋】【元】【聖】</p>
-<p class="han">都【大】，音都【宋】【元】【聖】</p>
-<p class="han">以【大】，音以【宋】【元】【聖】</p>
-<p class="han">蘇【大】，音蘇【宋】【元】【聖】</p>
-<p class="han">霔【CB】【麗-CB】【宋】【元】【明】【宮】【聖】，霪【大】(cf.K08n0080_p0912c09)</p>
-<p class="han">上聲【大】，音上聲【宋】【元】【宮】【聖】</p>
-<p class="han">他可【大】，音他可【宋】【元】【聖】</p>
-<p class="han">切【大】，反【宋】【宮】【聖】</p>
-<p class="han">揀【大】，簡【宋】【元】【明】【宮】</p>
-<p class="han">尸苛【大】，音尸苛【宋】【元】【宮】【聖】</p>
-<p class="han">切【大】＊，反【宮】＊</p>
-<p class="han">上聲【大】，音上聲【宮】</p>
-<p class="han">呼【大】＊，〔－〕【宮】【聖】＊</p>
-<p class="han">上聲【大】，上聲呼【宋】【元】【明】，音上聲【宮】</p>
-<p class="han">切【大】＊，反【宮】【聖】＊</p>
-<p class="han">二字皆上聲呼【大】，訶婆字並上聲呼之【聖】，訶婆二字皆上聲呼【宋】【元】【明】，二字並上聲呼【宮】</p>
-<p class="han">波【大】，婆【宮】</p>
-<p class="han">舸【大】，可【宮】</p>
-<p class="han">（善知…此）五百六十一字【大】，〔－〕【聖乙】</p>
-<p class="han">技【大】，伎【宮】</p>
-<p class="han">該【大】，揀【聖】</p>
-<p class="han">辨【大】，辯【宮】</p>
-<p class="han">沃【大】，沷【聖】</p>
-<p class="han">（我唯…德行）四十七字【大】，〔－〕【聖乙】</p>
-<p class="han">善男子【大】，〔－〕【聖乙】</p>
-<p class="han">（善男…行）三十八字【大】，〔－〕【聖乙】</p>
-<p class="han">（我以…行(p.419,b16)）五十五字【大】，〔－〕【聖乙】</p>
-<p class="han">（無已…說(p.419,c02)）七十八字【大】，〔－〕【聖乙】</p>
-<p class="han">（大方…六）十二字【大】，〔－〕【聖乙】</p>
-<p class="han">竟【CB】【麗-CB】，究【大】(cf.K08n0080_p0907b22)帳【CB】【麗-CB】【磧-CB】，張【大】(cf.K08n0080_p0908c06;Q08_p0247b12)我【CB】【麗-CB】，餓【大】(cf.K08n0080_p0912c22)癇【CB】【麗-CB】，癎【大】(cf.K08n0080_p0913a24)呾【CB】【麗-CB】，咀【大】(cf.K08n0080_p0913b12;T09n0278_p0766b17)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">大方廣佛華嚴經卷第七十七</p>
 <p class="han">于闐國三藏實叉難陀奉制譯</p>
 <p class="han">入法界品第三十九之十八</p>
-<span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgmlcdc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgptqpt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>, <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

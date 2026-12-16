@@ -124,7 +124,7 @@ Phần này đi lần lượt qua **toàn bộ 21 đoạn kinh** mà bài phụ 
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第十三</span></p>
 <p class="viet">9. PHẨM QUANG MINH GIÁC THỨ CHÍN</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 13)</p>
-<p class="viet">Lúc bấy giờ, Ðức Thế Tôn, từ dưới lòng hai bàn chưn, phóng ra trăm ức tia sáng chiếu khắp Ðại thiên thế giới: trăm ức Diêm Phù Ðề, trăm ức Phất Bà Ðề, trăm ức Cù Gia Ni, trăm ức Uãt Ðơn Việt, trăm ức đại hải, trăm ức Luân Vi Sơn, trăm ức Bồ Tát thọ sanh, trăm ức Bồ Tát xuất gia, trăm ức Như Lai thành chánh giác, trăm ức Như Lai chuyển pháp luân, trăm ức Như Lai nhập Niết Bàn, trăm ức Tu Di Sơn, trăm ức Tứ Vương Thiên, trăm ức Ðao Lợi Thiên, trăm ức Dạ Ma Thiên, trăm ức Ðâu Suất Thiên, trăm ức Hóa Lạc Thiên, trăm ức Tha Hóa Thiên, trăm ức Sơ Thiền Thiên, trăm ức Nhị Thiền Thiên, trăm ức Tâm Thiền Thiên, trăm ức Tứ Thiền Thiên, nhẫn đến trăm ức Sắc Cứu Cánh Thiên. Tất cả vật cảnh trong Ðại Thiên thế giới đều được quang minh của Thế Tôn soi sáng hiển hiện cả. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lúc bấy giờ, Ðức Thế Tôn, từ dưới lòng hai bàn chưn, phóng ra trăm ức tia sáng chiếu khắp Ðại thiên thế giới: trăm ức Diêm Phù Ðề, trăm ức Phất Bà Ðề, trăm ức Cù Gia Ni, trăm ức Uãt Ðơn Việt, trăm ức đại hải, trăm ức Luân Vi Sơn, trăm ức Bồ Tát thọ sanh, trăm ức Bồ Tát xuất gia, trăm ức Như Lai thành chánh giác, trăm ức Như Lai chuyển pháp luân, trăm ức Như Lai nhập Niết Bàn, trăm ức Tu Di Sơn, trăm ức Tứ Vương Thiên, trăm ức Ðao Lợi Thiên, trăm ức Dạ Ma Thiên, trăm ức Ðâu Suất Thiên, trăm ức Hóa Lạc Thiên, trăm ức Tha Hóa Thiên, trăm ức Sơ Thiền Thiên, trăm ức Nhị Thiền Thiên, trăm ức Tâm Thiền Thiên, trăm ức Tứ Thiền Thiên, nhẫn đến trăm ức Sắc Cứu Cánh Thiên. Tất cả vật cảnh trong Ðại Thiên thế giới đều được quang minh của Thế Tôn soi sáng hiển hiện cả. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0062b12–0062c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -175,7 +175,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「若有見正覺，</span></p>
-<p class="viet">Lúc đó, trong tất cả trăm ức đạo tràng, nơi chư Phật ngự, trăm ức Văn Thù Sư Lợi Bồ Tát đồng thời ứng thinh nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0062c12–0062c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -267,19 +267,20 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0064c03–0064c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 14/21 · quyển 13 · văn xuôi
+### Đoạn 14/21 · quyển 13 · kệ tụng, 40 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，一切處文殊師利菩薩，各於佛所，同時發聲，說此頌言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Như Lai rất tự tại<br>Siêu thế vô sở y<br>Ðủ tất cả công đức<br>Ðộ thoát nơi các cõi.<br>Không nhiễm cũng không trước<br>Vô tưởng vô y chỉ<br>Thể tánh không thể lường<br>Ai thấy cũng ca ngợi.<br>Quang minh khắp thanh tịnh<br>Trần lụy đều rửa bỏ<br>Bất động lìa hai bên<br>Ðây là trí Như Lai.<br>Thân tâm lìa phân biệt <em>(… còn 27 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0064c23–0065a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 15/21 · quyển 13 · kệ tụng, 42 câu
+### Đoạn 15/21 · quyển 13 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">無有一與多，</span></p>
-<p class="viet">Như Lai rất tự tại<br>Siêu thế vô sở y<br>Ðủ tất cả công đức<br>Ðộ thoát nơi các cõi.<br>Không nhiễm cũng không trước<br>Vô tưởng vô y chỉ<br>Thể tánh không thể lường<br>Ai thấy cũng ca ngợi.<br>Quang minh khắp thanh tịnh<br>Trần lụy đều rửa bỏ<br>Bất động lìa hai bên<br>Ðây là trí Như Lai.<br>Thân tâm lìa phân biệt <em>(… còn 29 câu, xem Toàn văn)</em></p>
+<p class="viet">Do thần lực của Ðức Phật, mỗi phương đều có một đại Bồ Tát, Văn Thù Sư Lợi Bồ Tát v.v... cùng mười Phật sát vi trần số Bồ Tát đồng câu hội đến chỗ Phật ngự.</p>
+<p class="viet">Bấy giờ, Văn Thù Sư Lợi Bồ Tát, ở trước mỗi Ðức Phật, đồng thời ứng thinh nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0065a09–0065a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -348,11 +349,11 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0066a06–0066a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 21/21 · quyển 13 · văn xuôi
+### Đoạn 21/21 · quyển 13 · kệ tụng, 44 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">住於實際不動搖，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Một niệm quán khắp vô lượng kiếp<br>Vô khứ vô lai cũng vô trụ<br>Như vậy rõ biết việc ba thời<br>Siêu xuất phương tiện thành thập lực.<br>Mười phương vô tỉ hồng danh tốt<br>Lìa hẳn các hạnh thường hoan hỉ<br>Khắp đến trong tất cả quốc độ<br>Vì người tuyên dương pháp như vậy.<br>Vì lợi chúng sanh cúng dường Phật <em>(… còn 35 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0066a17–0066a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -370,7 +371,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 13)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 13</div><div class="kinh-body">
 <p class="viet">9. PHẨM QUANG MINH GIÁC THỨ CHÍN</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 13)</p>
 <p class="viet">Lúc bấy giờ, Ðức Thế Tôn, từ dưới lòng hai bàn chưn, phóng ra trăm ức tia sáng chiếu khắp Ðại thiên thế giới: trăm ức Diêm Phù Ðề, trăm ức Phất Bà Ðề, trăm ức Cù Gia Ni, trăm ức Uãt Ðơn Việt, trăm ức đại hải, trăm ức Luân Vi Sơn, trăm ức Bồ Tát thọ sanh, trăm ức Bồ Tát xuất gia, trăm ức Như Lai thành chánh giác, trăm ức Như Lai chuyển pháp luân, trăm ức Như Lai nhập Niết Bàn, trăm ức Tu Di Sơn, trăm ức Tứ Vương Thiên, trăm ức Ðao Lợi Thiên, trăm ức Dạ Ma Thiên, trăm ức Ðâu Suất Thiên, trăm ức Hóa Lạc Thiên, trăm ức Tha Hóa Thiên, trăm ức Sơ Thiền Thiên, trăm ức Nhị Thiền Thiên, trăm ức Tâm Thiền Thiên, trăm ức Tứ Thiền Thiên, nhẫn đến trăm ức Sắc Cứu Cánh Thiên. Tất cả vật cảnh trong Ðại Thiên thế giới đều được quang minh của Thế Tôn soi sáng hiển hiện cả.</p>
@@ -762,6 +763,50 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bấy giờ, quang minh của Ðức Phật chiếu quá mười ức thế giới, suốt khắp đến trăm ức thế giới, ngàn ức, vạn ức, trăm ngàn ức, na do tha ức, trăm na do tha ức, ngàn na do tha ức, trăm ngàn na do tha ức, nhẫn đến vô số, vô lượng, vô biên, vô đẳng, bất khả số, bất khả xưng, bất khả tư, bất khả lượng, bất khả thuyết, tận pháp giới, hư không giới, tất cả thế giới ở mười phương. Nơi mỗi thế giới từ Diêm Phù Ðề đến Sắc Cứu Cánh Thiên mọi vật cảnh đều được hiển hiện. Nơi mỗi Diêm Phù Ðề đều có Ðức Phật ngự giữa đạo tràng mười Phật sát vi trần số Bồ Tát.</p>
 <p class="viet">Do thần lực của Ðức Phật, mỗi phương đều có một đại Bồ Tát, Văn Thù Sư Lợi Bồ Tát v.v... đều cùng mười Phật sát vi trần số Bồ Tát đồng câu hội đến chỗ Phật ngự.</p>
 <p class="viet">Bấy giờ, Văn Thù Sư Lợi Bồ Tát ở trước mỗi Ðức Phật, đều ứng thinh nói kệ rằng:</p>
+<p class="viet">Một niệm quán khắp vô lượng kiếp</p>
+<p class="viet">Vô khứ vô lai cũng vô trụ</p>
+<p class="viet">Như vậy rõ biết việc ba thời</p>
+<p class="viet">Siêu xuất phương tiện thành thập lực.</p>
+<p class="viet">Mười phương vô tỉ hồng danh tốt</p>
+<p class="viet">Lìa hẳn các hạnh thường hoan hỉ</p>
+<p class="viet">Khắp đến trong tất cả quốc độ</p>
+<p class="viet">Vì người tuyên dương pháp như vậy.</p>
+<p class="viet">Vì lợi chúng sanh cúng dường Phật</p>
+<p class="viet">Ðúng ý nguyện được quả tương tợ</p>
+<p class="viet">Với tất cả pháp đều thuận biết</p>
+<p class="viet">Khắp trong mười phương hiện thần lực.</p>
+<p class="viet">Tối sơ cúng Phật ý nhu nhuẫn</p>
+<p class="viet">Nhập đại thiền định quán pháp tánh</p>
+<p class="viet">Khuyên khắp chúng sanh phát đạo tâm</p>
+<p class="viet">Do đây mau thành quả vô thượng.</p>
+<p class="viet">Mười phương cầu pháp lòng không đổi</p>
+<p class="viet">Vì tu công đức cho đầy đủ</p>
+<p class="viet">Hai tướng có không đều dứt trừ</p>
+<p class="viet">Người này thấy Phật đúng chơn thật.</p>
+<p class="viet">Qua khắp các cõi nước mười phương</p>
+<p class="viet">Nói rộng diệu pháp hưng lợi ích</p>
+<p class="viet">Trụ nơi thật tế chẳng động dao</p>
+<p class="viet">Công đức người này đồng với Phật.</p>
+<p class="viet">Pháp luân vi diệu của Phật dạy</p>
+<p class="viet">Tất cả đều là bồ đề phần</p>
+<p class="viet">Nếu được nghe rồi ngộ pháp tánh</p>
+<p class="viet">Người như đây là thường thấy Phật.</p>
+<p class="viet">Chẳng thấy thập lực không như huyễn</p>
+<p class="viet">Dầu thấy nhưng chẳng thấy như lòa</p>
+<p class="viet">Phân biệt chấp tướng chẳng thấy Phật</p>
+<p class="viet">Rốt ráo lìa chấp mới thấy Phật.</p>
+<p class="viet">Chúng sanh tùy nghiệp đều sai khác</p>
+<p class="viet">Mười phương trong ngoài khó thấy hết</p>
+<p class="viet">Thân Phật vô ngại khắp mười phương</p>
+<p class="viet">Chẳng thể thấy hết cũng như vậy.</p>
+<p class="viet">Như trong không giới vô lượng cõi</p>
+<p class="viet">Không lai không khứ khắp mười phương</p>
+<p class="viet">Sanh thành diệt hoại vô sở y</p>
+<p class="viet">Phật khắp hư không cũng như vậy</p>
+<p class="viet">10. PHẨM BỒ TÁT VẤN MINH THỨ MƯỜI</p>
+<p class="viet">(Hán Bộ Phần Sau Quyển 13)</p>
+<p class="viet">Lúc bấy giờ, Văn Thù Sư Lợi Bồ Tát hỏi Giác Thủ Bồ Tát: "Phật tử! Tâm tánh vốn là một, sao lại thấy có các thứ sai khác? Những là:</p>
+<p class="viet">Ðến đường lành nẻo dữ, căn thân có đủ có thiếu, thọ sanh đồng và khác, đẹp đẽ cùng xấu xí, nào vui nào khổ, nghiệp không biết tâm, mà tâm cũng chẳng biết nghiệp, thọ không rõ báo mà báo cũng chẳng rõ thọ, tâm chẳng biết thọ mà thọ cũng không biết tâm, nhơn không biết duyên mà duyên cũng chẳng biết nhơn, trí chẳng biết cảnh mà cảnh cũng chẳng biết trí.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

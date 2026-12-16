@@ -56,7 +56,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Ðại Bồ Tát đem các căn lành hồi hướng như vầy.</p>
 <p class="viet">Dùng tâm vô trước vô phược giải thoát để thành tựu thân nghiệp, ngữ nghiệp, ý nghiệp của Phổ Hiền. Cũng dùng tâm này để phát khởi hạnh tinh tấn rộng lớn của Phổ Hiền, để đầy đủ môn đà la ni âm thanh vô ngại của Phổ Hiền, âm thanh này vang lớn khắp đến mười phương, cũng để đầy đủ môn đà la ni thấy tất cả Phật của Phổ Hiền, thường thấy tất cả Chư Phật ở mười phương.</p>
-<p class="viet">Dùng tâm vô trước vô phược giải thoát thành tựu môn đà la ni hiểu rõ tất cả cam thanh, đồng tất cả âm thanh thuyết vô lượng pháp. dùng tâm này để thành tựu môn đà la ni trụ tất cả kiếp của Phổ Hiền, tu hạnh Bồ Tát khắp mười phương. <em>(… còn 52 dòng, xem Toàn văn)</em></p>
+<p class="viet">Dùng tâm vô trước vô phược giải thoát thành tựu môn đà la ni hiểu rõ tất cả cam thanh, đồng tất cả âm thanh thuyết vô lượng pháp. dùng tâm này để thành tựu môn đà la ni trụ tất cả kiếp của Phổ Hiền, tu hạnh Bồ Tát khắp mười phương. <em>(… còn 53 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0165b14–0169b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -375,14 +375,6 @@ Các mục kinh liệt kê (theo bản Việt):
 23. trí vô sở y
 24. trí tất cả Phật pháp.
 
-### Đoạn 2/3 · quyển 31 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát dùng tâm vô trước vô phược giải thoát hồi hướng, chẳng phân biệt hoặc thế gian, hoặc pháp thế gian, chẳng phân biệt hoặc Bồ đề hoặc Bồ đề Tát đỏa, chẳng phân biệt hoặc hạnh Bồ Tát hoặc đạo xuất ly, chẳng phân biệt hoặc Phật hoặc tất cả Phật pháp, chẳng phân biệt hoặc điều phục chúng sanh hoặc chẳng điều phục chúng sanh, chẳng phân biệt hoặc thiện căn hoặc hồi hướng, chẳng phân biệt hoặc tự hoặc tha, chẳng phân biệt hoặc vật bố thí hoặc người thọ thí, chẳng phân biệt hoặc Bồ Tát hạnh hoặc Ðẳng Chánh Giác, chẳng phân biệt hoặc pháp hoặc trí. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0169b06–0169b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Ðại Bồ Tát dùng tâm vô trước vô phược giải thoát hồi hướng
@@ -398,20 +390,24 @@ Các mục kinh liệt kê (theo bản Việt):
 11. chẳng phân biệt hoặc Bồ Tát hạnh hoặc Ðẳng Chánh Giác
 12. chẳng phân biệt hoặc pháp hoặc trí.
 
+### Đoạn 2/3 · quyển 31 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát đem thiện căn đây hồi hướng như vầy:</p>
+<p class="viet">Tâm vô trước vô phược giải thoát, thân vô trước vô phược giải thoát, khẩu vô trước vô phược giải thoát, nghiệp vô trước vô phược giải thoát, báo vô trước vô phược giải thoát, thế gian vô trước vô phược giải thoát, Phật độ vô trước vô phược giải thoát, chúng sanh vô trước vô phược giải thoát, pháp vô trước vô phược giải thoát, trí vô trước vô phược giải thoát. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0169b06–0169b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 Các mục kinh liệt kê (theo bản Việt):
 
-1. Lúc đại Bồ Tát hồi hướng như vậy đúng như tam thế Chư Phật hồi hướng lúc còn tu hạnh Bồ Tát:
-2. Học quá khứ Chư Phật hồi hướng
-3. thành vị lai Chư Phật hồi hướng
-4. trụ hiện tại Chư Phật hồi hướng; an trụ nơi đạo hồi hướng của Chư Phật quá khứ; chẳng bỏ đạo hồi hướng của Chư Phật vị lai
-5. tùy thuận đạo hồi hướng của Chư Phật hiện tại; siêng tu giáo pháp của Chư Phật vị lai rõ biết giáo pháp của Chư Phật hiện tại; đầy đủ bình đẳng của Chư Phật quá khứ
-6. thành tựu bình đẳng của Chư Phật vị lai
-7. an trụ bình đẳng của Chư Phật hiện tại; đi nơi cảnh giới của Chư Phật quá khứ
-8. trụ nơi cảnh giới của Chư Phật vị lai
-9. đồng với cảnh giới của Chư Phật hiện tại; được thiện căn của tam thế Chư Phật
-10. đủ chủng tánh của tam thế Chư Phật
-11. trụ nơi công hạnh của tam thế Chư Phật
-12. thuận với cảnh giới của tam thế Chư Phật.
+1. Lúc đại Bồ Tát hồi hướng như vậy đúng như tam thế Chư Phật hồi hướng lúc còn tu hạnh Bồ Tát: Học quá khứ Chư Phật hồi hướng, thành vị lai Chư Phật hồi hướng, trụ hiện tại Chư Phật hồi hướng
+2. an trụ nơi đạo hồi hướng của Chư Phật quá khứ
+3. chẳng bỏ đạo hồi hướng của Chư Phật vị lai, tùy thuận đạo hồi hướng của Chư Phật hiện tại
+4. siêng tu giáo pháp của Chư Phật vị lai rõ biết giáo pháp của Chư Phật hiện tại
+5. đầy đủ bình đẳng của Chư Phật quá khứ, thành tựu bình đẳng của Chư Phật vị lai, an trụ bình đẳng của Chư Phật hiện tại
+6. đi nơi cảnh giới của Chư Phật quá khứ, trụ nơi cảnh giới của Chư Phật vị lai, đồng với cảnh giới của Chư Phật hiện tại
+7. được thiện căn của tam thế Chư Phật, đủ chủng tánh của tam thế Chư Phật, trụ nơi công hạnh của tam thế Chư Phật, thuận với cảnh giới của tam thế Chư Phật.
 
 ### Đoạn 3/3 · quyển 31 · văn xuôi
 
@@ -436,7 +432,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 31)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 31</div><div class="kinh-body">
 <p class="viet">Ðại Bồ Tát đem các căn lành hồi hướng như vầy.</p>
 <p class="viet">Dùng tâm vô trước vô phược giải thoát để thành tựu thân nghiệp, ngữ nghiệp, ý nghiệp của Phổ Hiền. Cũng dùng tâm này để phát khởi hạnh tinh tấn rộng lớn của Phổ Hiền, để đầy đủ môn đà la ni âm thanh vô ngại của Phổ Hiền, âm thanh này vang lớn khắp đến mười phương, cũng để đầy đủ môn đà la ni thấy tất cả Phật của Phổ Hiền, thường thấy tất cả Chư Phật ở mười phương.</p>
 <p class="viet">Dùng tâm vô trước vô phược giải thoát thành tựu môn đà la ni hiểu rõ tất cả cam thanh, đồng tất cả âm thanh thuyết vô lượng pháp. dùng tâm này để thành tựu môn đà la ni trụ tất cả kiếp của Phổ Hiền, tu hạnh Bồ Tát khắp mười phương.</p>

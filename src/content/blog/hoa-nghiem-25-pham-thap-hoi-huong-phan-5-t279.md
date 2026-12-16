@@ -80,7 +80,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Bực đại Bồ Tát đem đất bố thí cho Phật xây dựng Tinh xá. Hoặc đem đất bố thí cho chư Bồ Tát, các bực thiện tri thức tùy ý sử dụng. Hoặc đem đất bố thí cho Chư Tăng cất chỗ ở. Hoặc đem bố thí cho cha mẹ, cho các bực Thanh Văn, Ðộc Giác, hoặc là người khác, nhẫn đến kẻ nghèo khó côi cút, tùy ý họ sử dụng. Hoặc đem đất bố thí để xây cất tháp miếu thờ Phật. Trong tất cả cơ sở đã xây cất lên đó, đại Bồ Tát đều vì họ mà sắm đủ đồ dùng, khỏi lo sợ thiếu thốn. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Bực đại Bồ Tát đem đất bố thí cho Phật xây dựng Tinh xá. Hoặc đem đất bố thí cho chư Bồ Tát, các bực thiện tri thức tùy ý sử dụng. Hoặc đem đất bố thí cho Chư Tăng cất chỗ ở. Hoặc đem bố thí cho cha mẹ, cho các bực Thanh Văn, Ðộc Giác, hoặc là người khác, nhẫn đến kẻ nghèo khó côi cút, tùy ý họ sử dụng. Hoặc đem đất bố thí để xây cất tháp miếu thờ Phật. Trong tất cả cơ sở đã xây cất lên đó, đại Bồ Tát đều vì họ mà sắm đủ đồ dùng, khỏi lo sợ thiếu thốn. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0150b18–0150c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -103,8 +103,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Bực đại Bồ Tát đem trăm ngàn muôn ức kẻ đồng bộc tùy thời nghi mà dâng hiến cho Chư Phật, Bồ Tát, thiện tri thức, chúng Tăng; hoặc cung cấp cho cha mẹ, người bịnh tật, kẻ nghèo cùng côi cút, và tất cả người không kẻ giúp đỡ săn sóc; hoặc để gìn giữ tháp miếu của Ðức Như Lai; hoặc để biên chép chánh pháp của Chư Phật.</p>
-<p class="viet">Những đồng bộc này đều thông minh khéo léo, tánh nết điều thuận, siêng năng không lười biếng, đều có tâm ngay thẳng, tâm vui vẻ, tâm lợi ích, nhơn từ, cung kính, không có lòng oán hận, thù địch. Lại vì do tịnh nghiệp của đại Bồ Tát cảm hóa nên những đồng bộc này đều có tài năng, tùy theo phương tục, hay làm cho người chủ được lợi ích, được vừa ý. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
+<p class="viet">Những đồng bộc này đều thông minh khéo léo, tánh nết điều thuận, siêng năng không lười biếng, đều có tâm ngay thẳng, tâm vui vẻ, tâm lợi ích, nhơn từ, cung kính, không có lòng oán hận, thù địch. Lại vì do tịnh nghiệp của đại Bồ Tát cảm hóa nên những đồng bộc này đều có tài năng, tùy theo phương tục, hay làm cho người chủ được lợi ích, được vừa ý.</p>
+<p class="viet">Ðại Bồ Tát đem căn lành này mà hồi hướng như vầy:</p>
+<p class="viet">Nguyện tất cả chúng sanh được tâm điều thuận tu tập căn lành nơi tất cả Chư Phật. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0150c10–0151a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -157,7 +158,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát được nghe những pháp như vậy nơi Chư Phật, thời hoan hỷ vô lượng, đứng vững trong chánh pháp tự dứt sự nghi lầm, và cũng làm cho người khác dứt, lòng luôn thơ thới, hoàn mãn công đức, đầy đủ thiện căn, luôn luôn có lòng làm lợi ích cho chúng sanh chẳng để thiếu sót, được trí tối thắng thành Kim Cang tạng, gần gũi Chư Phật, thanh tịnh Phật độ, thường siêng cúng dường Chư Phật.</p>
-<p class="viet">Bấy giờ đại Bồ Tát đem những thiện căn trên đây hồi hướng như vầy: <em>(… còn 12 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bấy giờ đại Bồ Tát đem những thiện căn trên đây hồi hướng như vầy: <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0151b03–0151c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -181,27 +182,45 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát đem thân bố thí cho tất cả chúng sanh, vì muốn cho tất cả chúng sanh đều thành tựu thiện căn, ghi nhớ thiện căn.</p>
-<p class="viet">Ðại Bồ Tát tự nguyện thân mình làm đèn sáng lớn, soi sáng khắp tất cả chúng sanh. Làm những nhạc khí, nhiếp thọ khắp tất cả chúng sanh. Làm diệu pháp tạng nhiếp trì khắp tất cả chúng sanh. Làm tịnh quang minh, khai ngộ khắp tất cả chúng sanh. Làm bóng sáng thế gian, khắp tất cả chúng sanh đều thường được ngó thấy. Làm nhơn duyên cho thiện căn, khắp chúng sanh thường được gặp gỡ. Làm chơn thiện tri thức, khắp chúng sanh đều được dạy dỗ. Làm con đường bình thản, tất cả chúng sanh đều được đi trên đó. Làm chỗ an lạc hoàn bị vô thượng, cho tất cả chúng sanh khỏi khổ được thanh tịnh. Làm mặt nhựt sáng trong, cho khắp thế gian được lợi ích bình đẳng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bấy giờ, đại Bồ Tát đem những thiện căn trên đây hồi hướng như vầy:</p>
+<p class="viet">Nguyện tất cả chúng sanh thường gần gũi Chư Phật, được nhập Phật trí. Nguyện tất cả chúng sanh được trí tùy thuận trụ bực Vô thượng giác. Nguyện tất cả chúng sanh thường ở trong pháp hội của Chư Phật, khéo điều phục tâm ý. Nguyện tất cả chúng sanh thật hành đúng pháp tắc, đầy đủ oai nghi của Phật. Nguyện tất cả chúng sanh đều được Niết Bàn, hiểu sâu pháp nghĩa. Nguyện tất cả chúng sanh đủ hạnh tri túc, sanh vào nhà Như Lai. Nguyện tất cả chúng sanh bỏ tham dục vô minh, an trụ trong chí lạc của Phật. Nguyện tất cả chúng sanh sanh căn lành tối thắng, ngồi tòa Bồ đề. Nguyện tất cả chúng sanh giết giặc phiền não, xa lìa lòng oán hại. Nguyện tất cả chúng sanh hộ trì đầy đủ tất cả Phật pháp. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0151c02–0151c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện tất cả chúng sanh thường gần gũi Chư Phật, được nhập Phật trí.
+2. Nguyện tất cả chúng sanh được trí tùy thuận trụ bực Vô thượng giác.
+3. Nguyện tất cả chúng sanh thường ở trong pháp hội của Chư Phật, khéo điều phục tâm ý.
+4. Nguyện tất cả chúng sanh thật hành đúng pháp tắc, đầy đủ oai nghi của Phật.
+5. Nguyện tất cả chúng sanh đều được Niết Bàn, hiểu sâu pháp nghĩa.
+6. Nguyện tất cả chúng sanh đủ hạnh tri túc, sanh vào nhà Như Lai.
+7. Nguyện tất cả chúng sanh bỏ tham dục vô minh, an trụ trong chí lạc của Phật.
+8. Nguyện tất cả chúng sanh sanh căn lành tối thắng, ngồi tòa Bồ đề.
+9. Nguyện tất cả chúng sanh giết giặc phiền não, xa lìa lòng oán hại.
+10. Nguyện tất cả chúng sanh hộ trì đầy đủ tất cả Phật pháp.
 
 ### Đoạn 7/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là đại Bồ Tát bố thí thân mạng đem căn lành hồi hướng nguyện cho tất cả chúng sanh được sự lợi ích ở nơi an ổn vô thượng.</p>
-<p class="viet">Này Chư Phật tử! Ðại Bồ Tát tự đem thân mình hầu hạ Chư Phật. Ðối với Chư Phật luôn nghĩ nhớ đền đáp ơn nặng như nhớ cha mẹ, rất kính tin Chư Phật, hộ trì đạo Bồ đề của Chư Phật với tấm lòng thanh tịnh, an trụ nơi Phật pháp xa lìa quan niệm thế gian, sanh vào nhà Chư Phật, thuận theo Chư Phật xa lìa cảnh ma, rõ thấu công hạnh của Chư Phật, trọn nên pháp khí của tất cả Chư Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bấy giờ, đại Bồ Tát đem căn lành này hồi hướng như vầy:</p>
+<p class="viet">Nguyện tất cả chúng sanh được lòng thanh tịnh, tự trang nghiêm với báu Nhứt thiết trí. Nguyện tất cả chúng sanh khéo tự điều phục xa lìa tất cả nghiệp ác. Nguyện tất cả chúng sanh được quyến thuộc bền chặt không bị phá hoại, đều có thể nhiếp thọ chánh pháp của Chư Phật. Nguyện tất cả chúng sanh làm đệ tử của Phật đến bực Bồ Tát Quán Ðảnh. Nguyện tất cả chúng sanh thường được Chư Phật nhiếp thọ, xa lìa tất cả điều ác. Nguyện tất cả chúng sanh thuận theo Chư Phật, tu hành Bồ Tát hạnh tối thắng. Nguyện tất cả chúng sanh vào cảnh giới Chư Phật, được thọ ký chứng Nhứt thiết trí. Nguyện tất cả chúng sanh đều được bình đẳng với Chư Phật, nơi tất cả Phật pháp đều được tự tại. Nguyện tất cả chúng sanh đều được Chư Phật nhiếp thọ, luôn tự tại những hạnh vô thủ vô trước. Nguyện tất cả chúng sanh thường làm thị giả bực nhứt của Chư Phật, thường tu hạnh trí huệ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0151c22–0152a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 8/16 · quyển 28 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
 
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðối với tất cả tài vật, cõi nước, nhẫn đến ngôi vua, đại Bồ Tát đều thí xả được tất cả. Với mọi thế sự, lòng của đại Bồ Tát đều được tự tại, không ràng buộc, không luyến ái, lìa hẳn nghiệp ác, làm lợi ích cho chúng sanh, chẳng chấp nghiệp quả, chẳng thích thế pháp, chẳng còn tham nhiễm chốn sanh tử. Dầu Bồ Tát ở thế gian nhưng thật ra nơi đây không phải là chổ sanh của Bồ Tát. Lòng Bồ Tát không chấp trước những pháp: Uẩn, xứ, giới. Không trụ không tựa nơi pháp trong, pháp ngoài. Chẳng bao giờ quên mất những hạnh Bồ Tát, chưa từng xa rời các thiện tri thức, gìn giữ hạnh nguyện rộng lớn của Bồ Tát. Thường vui được kính thờ tất cả thiện hữu. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0152a17–0152b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+1. Nguyện tất cả chúng sanh được lòng thanh tịnh, tự trang nghiêm với báu Nhứt thiết trí.
+2. Nguyện tất cả chúng sanh khéo tự điều phục xa lìa tất cả nghiệp ác.
+3. Nguyện tất cả chúng sanh được quyến thuộc bền chặt không bị phá hoại, đều có thể nhiếp thọ chánh pháp của Chư Phật.
+4. Nguyện tất cả chúng sanh làm đệ tử của Phật đến bực Bồ Tát Quán Ðảnh.
+5. Nguyện tất cả chúng sanh thường được Chư Phật nhiếp thọ, xa lìa tất cả điều ác.
+6. Nguyện tất cả chúng sanh thuận theo Chư Phật, tu hành Bồ Tát hạnh tối thắng.
+7. Nguyện tất cả chúng sanh vào cảnh giới Chư Phật, được thọ ký chứng Nhứt thiết trí.
+8. Nguyện tất cả chúng sanh đều được bình đẳng với Chư Phật, nơi tất cả Phật pháp đều được tự tại.
+9. Nguyện tất cả chúng sanh đều được Chư Phật nhiếp thọ, luôn tự tại những hạnh vô thủ vô trước.
+10. Nguyện tất cả chúng sanh thường làm thị giả bực nhứt của Chư Phật, thường tu hạnh trí huệ.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -213,11 +232,32 @@ Các mục kinh liệt kê (theo bản Việt):
 6. chưa từng xa rời các thiện tri thức
 7. gìn giữ hạnh nguyện rộng lớn của Bồ Tát. Thường vui được kính thờ tất cả thiện hữu.
 
+### Đoạn 8/16 · quyển 28 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Bấy giờ đại Bồ Tát đem căn lành đây hồi hướng như vầy:</p>
+<p class="viet">Nguyện cho tất cả chúng sanh làm đại Pháp Vương tự tại với các pháp và rốt ráo đến bờ kia. Nguyện cho tất cả chúng sanh được thành Phật xô dẹp tất cả oán tặc phiền não. Nguyện cho tất cả chúng sanh ở nơi ngôi Phật, được trí huệ Phật khai diễn Phật pháp. Nguyện cho tất cả chúng sanh ở nơi cảnh giới Phật hay chuyển pháp luân tự tại vô thượng. Nguyện cho tất cả chúng sanh, sanh vào nhà Phật được tự tại với các pháp gìn giữ mãi giống Phật không mất. Nguyện cho tất cả chúng sanh khai thị chánh pháp của chư Phật, tạo nên vô biên bực đại Bồ Tát. Nguyện cho tất cả chúng sanh an trụ nơi pháp giới thanh tịnh làm bực đại Pháp Vương hiện thân Phật xuất thế nối luôn không dứt. Nguyện cho tất cả chúng sanh làm vua trí huệ nơi các thế giới giáo hóa mọi loài không tạm ngừng nghỉ. Nguyện cho tất cả chúng sanh làm vua pháp thí của tất cả mọi loài trong khắp pháp giới hư không giới, làm cho mọi loài đều được trụ nơi đại thừa. Nguyện cho tất cả chúng sanh được thành bực đầy đủ pháp lành bình đẳng với chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0152a17–0152b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện cho tất cả chúng sanh làm đại Pháp Vương tự tại với các pháp và rốt ráo đến bờ kia.
+2. Nguyện cho tất cả chúng sanh được thành Phật xô dẹp tất cả oán tặc phiền não.
+3. Nguyện cho tất cả chúng sanh ở nơi ngôi Phật, được trí huệ Phật khai diễn Phật pháp.
+4. Nguyện cho tất cả chúng sanh ở nơi cảnh giới Phật hay chuyển pháp luân tự tại vô thượng.
+5. Nguyện cho tất cả chúng sanh, sanh vào nhà Phật được tự tại với các pháp gìn giữ mãi giống Phật không mất.
+6. Nguyện cho tất cả chúng sanh khai thị chánh pháp của chư Phật, tạo nên vô biên bực đại Bồ Tát.
+7. Nguyện cho tất cả chúng sanh an trụ nơi pháp giới thanh tịnh làm bực đại Pháp Vương hiện thân Phật xuất thế nối luôn không dứt.
+8. Nguyện cho tất cả chúng sanh làm vua trí huệ nơi các thế giới giáo hóa mọi loài không tạm ngừng nghỉ.
+9. Nguyện cho tất cả chúng sanh làm vua pháp thí của tất cả mọi loài trong khắp pháp giới hư không giới, làm cho mọi loài đều được trụ nơi đại thừa.
+10. Nguyện cho tất cả chúng sanh được thành bực đầy đủ pháp lành bình đẳng với chư Phật.
+
 ### Đoạn 9/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là đại Bồ Tát lúc bố thí ngôi vua đem thiện căn hồi hướng, vì muốn khiến cho tất cả chúng sanh được ở chỗ an ổn rốt ráo.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát hiện thân làm vua lúc thấy có người đến xin thành phố tốt, kinh đô của nhà vua, chỗ thâu thuế, đều bố thí cho cả, không chút hối tiếc. Trong tâm của Bồ Tát chỉ chuyên hướng về đạo bồ đề phát nguyện lớn, ở vững nơi đức đại từ, thật hành đại bi, luôn vui vẻ làm lợi ích cho chúng sanh, dùng trí huệ rộng lớn hiểu rõ pháp sâu xa, trụ nơi pháp tánh bình đẳng. Như thế là vì phát tâm cầu được nhứt thiết trí, vì thích pháp tự tại, vì muốn được trí huệ tự tại, vì tịnh tu tất cả công đức, vì muốn trụ nơi trí huệ rộng lớn bền chắc, vì muốn chứa nhóm tất cả căn lành, vì nguyện tu hành tất cả Phật pháp, vì muốn được đại trí tự nhiên giác ngộ, vì được an trụ không thối chuyển nơi tâm Bồ đề, vì muốn tu tập tất cả hạnh nguyện để trọn rốt ráo Nhứt thiết chủng trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0152b10–0152c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -244,12 +284,25 @@ Các mục kinh liệt kê (theo bản Việt):
 18. vì được an trụ không thối chuyển nơi tâm Bồ đề
 19. vì muốn tu tập tất cả hạnh nguyện để trọn rốt ráo Nhứt thiết chủng trí.
 
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện cho tất cả chúng sanh đều có thể trang nghiêm thanh tịnh vô lượng cõi nước rồi đem dưng lên chư Phật để làm chỗ ở.
+2. Nguyện cho tất cả chúng sanh thường thích ở nơi vắng lặng.
+3. Nguyện cho tất cả chúng sanh trọn chẳng y chỉ đô thành, thị xã, chỉ thích tịch tịnh để được thẳng đến quả lành rốt ráo.
+4. Nguyện tất cả chúng sanh trọn chẳng ham ưa cảnh thế gian, nhằm lìa ngôn ngữ thế gian.
+5. Nguyện tất cả chúng sanh lìa được tâm tham, không bao giờ hối tiếc khi bố thí những gì mình có.
+6. Nguyện tất cả chúng sanh được tâm xuất thế rời bỏ gia nghiệp.
+7. Nguyện tất cả chúng sanh có tâm không bỏn xẻn thường hay bố thí.
+8. Nguyện tất cả chúng sanh được tâm không tham trước lìa nhà thế tục.
+9. Nguyện tất cả chúng sanh được khỏi mọi điều khổ, dứt trừ tất cả sự tai vạ khủng bố.
+10. Nguyện tất cả chúng sanh trang nghiêm thanh tịnh tất cả thế giới ở mười phương rồi đem dâng lên chư Phật.
+
 ### Đoạn 10/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Trên đây là đại Bồ Tát lúc bố thí kinh đô đem căn lành hồi hướng, vì muốn cho chúng sanh trang nghiêm thanh tịnh các cõi Phật.</p>
-<p class="viet">Chư Phật tử! Do nghiệp lành rộng lớn nên tất cả quyến thuộc của Bồ Tát, nhẫn đến thị nữ đều tài mạo xuất chúng, xinh đẹp đoan trang, tài năng đầy đủ, trên thân trang sức đủ đồ báu lạ tất cả đều thuận thảo. Nếu có ai đến xin những quyến thuộc thị nữ này, Bồ Tát đều vui vẻ bố thí, trọn không luyến ái, không say mê, không ràng buộc, không chấp lấy, không tham nhiễm, không phân biệt, không theo dõi, không chấp tướng, không thích, không muốn. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Do nghiệp lành rộng lớn nên tất cả quyến thuộc của Bồ Tát, nhẫn đến thị nữ đều tài mạo xuất chúng, xinh đẹp đoan trang, tài năng đầy đủ, trên thân trang sức đủ đồ báu lạ tất cả đều thuận thảo. Nếu có ai đến xin những quyến thuộc thị nữ này, Bồ Tát đều vui vẻ bố thí, trọn không luyến ái, không say mê, không ràng buộc, không chấp lấy, không tham nhiễm, không phân biệt, không theo dõi, không chấp tướng, không thích, không muốn. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0152c03–0153a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -267,39 +320,106 @@ Các mục kinh liệt kê (theo bản Việt):
 10. vì xuất sanh tất cả căn lành
 11. vì vào nhà của chư Phật. Vì những điều trên đây mà Bồ Tát đem căn lành hồi hướng.
 
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện cho tất cả chúng sanh thường được vô lượng tam muội chánh định nối sanh không dứt.
+2. Nguyện tất cả chúng sanh thường thích thấy Phật, đều vào chánh định trang nghiêm của chư Phật.
+3. Nguyện cho tất cả chúng sanh thành tựu chánh định bất tư nghì của Bồ Tát hiện vô lượng thần thông tự tại.
+4. Nguyện tất cả chúng sanh nhập như thật định được bất hoại tâm.
+5. Nguyện tất cả chúng sanh đều được tam muội thậm thâm của Bồ Tát, đối với các môn thiền định đều được tự tại.
+6. Nguyện tất cả chúng sanh được tâm giải thoát trọn nên tất cả tam muội.
+7. Nguyện tất cả chúng sanh đều được khéo giỏi nơi các môn tam muội, đều có thể nhiếp lấy các tướng tam muội.
+8. Nguyện tất cả chúng sanh được thắng trí tam muội, có thể học khắp các môn tam muội.
+9. Nguyện tất cả chúng sanh được tam muội vô ngại nhập thâm thiền định không hề thối thất.
+10. Nguyện tất cả chúng sanh được vô trước tam muội, tâm luôn trụ trong chánh thọ chẳng chấp lấy hai pháp.
+
 ### Đoạn 11/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát có thể đem vợ con rất thân yêu bố thí cho người, như thuở xa xưa Thái tử Tu Ðạt Noa, nhà vua Hiện Trang Nghiêm v.v…</p>
-<p class="viet">Bấy giờ đại Bồ Tát do lòng từ bi mà bố thí, mà tu tập hạnh xả thí. Lòng Bồ Tát luôn thanh tịnh không hề hối tiếc. Xả thí hết cả những gì của mình trân quý để cầu Nhứt thiết trí, làm cho chúng sanh được chí nguyện thâm hậu thành tựu hạnh Bồ đề quán sát đạo Bồ Tát, tưởng niệm Phật Bồ đề, an trụ chủng tánh Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ðại Bồ Tát trọn nên tâm bố thí như vậy rồi, thời quyết định chí cầu thân Như Lai, tự xem thân của mình là hệ thuộc với tất cả không được tự tại. Bồ Tát lại đem thân mình nhiếp khắp chúng sanh, và cấp thí cho tất cả, ai chưa được đầy đủ thời làm cho họ được đầy đủ, như hòn đảo bửu châu.</p>
+<p class="viet">Bồ Tát làm lợi ích chúng sanh như vậy, muốn chính thân mình là ngôi tháp đệ nhứt cho tất cả chúng sanh đều có lòng hoan hỷ, muốn có lòng bình đẳng với tất cả thế gian, muốn làm ao nước mát mẻ cho chúng sanh, muốn ban cho chúng sanh tất cả sự an lạc, muốn làm đại thí chủ của chúng sanh. Bồ Tát có trí huệ tự tại rõ biết công hạnh của Bồ Tát phải làm nên phát nguyện lớn trang nghiêm như vậy hướng đến Nhứt thiết trí mong thành bực trí huệ phước điền vô thượng. Bồ Tát nhớ tưởng khắp cả chúng sanh thường theo gìn giử họ. Do đây tự thân của Bồ Tát được trọn vẹn mọi lợi ích, trí huệ sáng suốt soi khắp thế gian, tâm bố thí rộng lớn thường sốt sắng luôn và thường thích quan sát cảnh giới của Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0153a21–0153b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện cho tất cả chúng sanh an trụ nơi vô thượng giác, hóa thân khắp pháp giới chuyển pháp luân bất thối.
+2. Nguyện cho tất cả chúng sanh được thân tự tại nương nguyện lực đi khắp tất cả cõi Phật.
+3. Nguyện cho tất cả chúng sanh bỏ lòng yêu ghét dứt hẳn tâm tham sân.
+4. Nguyện cho tất cả chúng sanh là chơn Phật tử làm theo hạnh Phật.
+5. Nguyện cho tất cả chúng sanh đối với Phật quả lòng quyết định không thối thất.
+6. Nguyện tất cả chúng sanh thường làm con Phật từ pháp hóa sanh.
+7. Nguyện tất cả chúng sanh trọn nên Phật trí tự tại được bực rốt ráo.
+8. Nguyện tất cả chúng sanh chứng Vô Thượng Giác dứt hẳn phiền não.
+9. Nguyện tất cả chúng sanh có thể diễn nói đủ đạo vô thượng và thường thích thật hành pháp thí vô thượng.
+10. Nguyện tất cả chúng sanh được tâm chánh định, mọi chướng duyên không phá hoại được.
+11. Nguyện tất cả chúng sanh ngồi tòa Bồ đề thành Vô Thượng Giác, khai hóa vô lượng nam nữ trở thành Phật tử.
 
 ### Đoạn 12/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là đại Bồ Tát lúc bố thí vợ con đem căn lành hồi hướng vì muốn cho chúng sanh đều chứng được trí huệ giải thoát vô ngại vô trước.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát sửa soạn nhà cửa và những vật cần dùng. Có ai đến xin Bồ Tát đều vui lòng cấp cho cả, không hề tham luyến nhà cửa, xa lìa quan niệm ở nhà, nhàm chán gia nghiệp và mọi vật cần dùng, lòng không tham, không thích, không chút ràng buộc. Biết nhà cửa dễ hư hoại nên lòng Bồ Tát luôn nhàm bỏ, chỉ muốn xuất gia tu tập hạnh Bồ Tát, chỉ muốn trang nghiêm mình bằng Phật pháp, xả thí tất cả sở hữu không một mảy hối tiếc, thấy người đến xin hết sức vui mừng. Bồ Tát này thường được chư Phật ngợi khen. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bấy giờ Bồ Tát đem căn lành này hồi hướng như vầy:</p>
+<p class="viet">Nguyện cho tất cả chúng sanh lìa bỏ vợ con, trọn nên sự vui xuất gia đệ nhứt. Nguyện cho tất cả chúng sanh thoát khỏi sự buộc ràng của nhà thế tục vào nhà giải thoát tu tập hạnh thanh tịnh trong Phật pháp. Nguyện tất cả chúng sanh lìa bỏ lòng bỏn xẻn thích bố thí không thối thất. Nguyện tất cả chúng sanh lìa hẳn nghiệp nhà, ít muốn biết đủ, không chứa để của cải. Nguyện tất cả chúng sanh ra khỏi nhà thế tục ở nhà Như Lai. Nguyện tất cả chúng sanh được pháp vô ngại dứt trừ mọi thứ chướng ngại chánh pháp. Nguyện tất cả chúng sanh lìa sự ái luyến gia thuộc, dầu hiện ở nhà mà lòng không tham luyến. Nguyện tất cả chúng sanh khéo giáo hóa, chẳng rời gia nghiệp mà diễn nói trí huệ của Phật. Nguyện tất cả chúng sanh hiện thân tại gia mà lòng luôn an trụ nơi Phật trí. Nguyện tất cả chúng sanh hiện ở tại gia mà không rời nhà Phật, làm cho mọi loài sanh lòng hoan hỷ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0153b24–0153c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện cho tất cả chúng sanh lìa bỏ vợ con, trọn nên sự vui xuất gia đệ nhứt.
+2. Nguyện cho tất cả chúng sanh thoát khỏi sự buộc ràng của nhà thế tục vào nhà giải thoát tu tập hạnh thanh tịnh trong Phật pháp.
+3. Nguyện tất cả chúng sanh lìa bỏ lòng bỏn xẻn thích bố thí không thối thất.
+4. Nguyện tất cả chúng sanh lìa hẳn nghiệp nhà, ít muốn biết đủ, không chứa để của cải.
+5. Nguyện tất cả chúng sanh ra khỏi nhà thế tục ở nhà Như Lai.
+6. Nguyện tất cả chúng sanh được pháp vô ngại dứt trừ mọi thứ chướng ngại chánh pháp.
+7. Nguyện tất cả chúng sanh lìa sự ái luyến gia thuộc, dầu hiện ở nhà mà lòng không tham luyến.
+8. Nguyện tất cả chúng sanh khéo giáo hóa, chẳng rời gia nghiệp mà diễn nói trí huệ của Phật.
+9. Nguyện tất cả chúng sanh hiện thân tại gia mà lòng luôn an trụ nơi Phật trí.
+10. Nguyện tất cả chúng sanh hiện ở tại gia mà không rời nhà Phật, làm cho mọi loài sanh lòng hoan hỷ.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Ðại Bồ Tát lúc bố thí những loại vườn rừng, đình đài, chổ vui chơi thời nghĩ rằng: Tôi sẽ vì tất cả chúng sanh làm vườn rừng tốt.
+2. Tôi sẽ vì tất cả chúng sanh mà thị hiện pháp lạc.
+3. Tôi sẽ bố thí cho tất cả chúng sanh ý niệm vui vẻ.
+4. Tôi sẽ chỉ cho chúng sanh vô biên sự hỷ lạc.
+5. Tôi sẽ vì tất cả chúng sanh mà khai thị pháp môn thanh tịnh.
+6. Tôi sẽ làm cho chúng sanh phát tâm hoan hỷ.
+7. Tôi sẽ làm cho Tất cả chúng sanh được Phật trí.
+8. Tôi sẽ làm cho chúng sanh trọn nên nguyện rộng lớn.
+9. Tôi sẽ như là Từ phụ của tất cả chúng sanh.
+10. Tôi sẽ làm cho tất cả chúng sanh được trí huệ quan sát.
+11. Tôi sẽ bố thí tất cả đồ cần dùng cho chúng sanh.
+12. Tôi sẽ như là Từ mẫu của tất cả chúng sanh, sanh trưởng tất cả căn lành nguyện lớn cho họ.
 
 ### Đoạn 13/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là đại Bồ Tát lúc bố thí nhà cửa đem thiện căn hồi hướng, vì muốn cho tất cả chúng sanh trọn nên các môn trí huệ thần thông hạnh nguyện Bồ Tát.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát lúc bố thí những loại vườn rừng, đình đài, chổ vui chơi thời nghĩ rằng: Tôi sẽ vì tất cả chúng sanh làm vườn rừng tốt. Tôi sẽ vì tất cả chúng sanh mà thị hiện pháp lạc. Tôi sẽ bố thí cho tất cả chúng sanh ý niệm vui vẻ. Tôi sẽ chỉ cho chúng sanh vô biên sự hỷ lạc. Tôi sẽ vì tất cả chúng sanh mà khai thị pháp môn thanh tịnh. Tôi sẽ làm cho chúng sanh phát tâm hoan hỷ. Tôi sẽ làm cho Tất cả chúng sanh được Phật trí. Tôi sẽ làm cho chúng sanh trọn nên nguyện rộng lớn. Tôi sẽ như là Từ phụ của tất cả chúng sanh. Tôi sẽ làm cho tất cả chúng sanh được trí huệ quan sát. Tôi sẽ bố thí tất cả đồ cần dùng cho chúng sanh. Tôi sẽ như là Từ mẫu của tất cả chúng sanh, sanh trưởng tất cả căn lành nguyện lớn cho họ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lúc tu hành những căn lành như vậy, đối với chúng sanh ác không hề nhàm bỏ. Dầu cho tất cả chúng sanh khắp thế gian đều không biết ơn, Bồ Tát không hề có một niệm hờn ghét, cũng không mảy may cầu báo đáp, mà chỉ muốn trừ diệt vô lượng sự khổ não cho họ. Ðối với thế gian, lòng Bồ Tát như hư không, chẳng chút nhiễm trước. Bồ Tát quan sát tướng chơn thật của các pháp, phát thệ nguyện lớn cứu khổ chúng sanh, trọn chẳng nhàm bỏ chí nguyện Ðại thừa, dứt tất cả kiến chấp, tu tập các hạnh nguyện bình đẳng của Bồ Tát. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0153c16–0154a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện tất cả chúng sanh luôn luôn sanh thêm vô lượng pháp lành, trọn nên tâm vô thượng.
+2. Nguyện tất cả chúng sanh được pháp bất động, thấy chư Phật đều hoan hỷ.
+3. Nguyện tất cả chúng sanh vui thích vườn pháp, được thấy vườn diệu lạc của Phật.
+4. Nguyện tất cả chúng sanh được tâm tịnh diệu, thường thấy vườn rừng thần thông của Phật.
+5. Nguyện tất cả chúng sanh được sự vui của Phật, thường khéo đi trong cảnh giới trí huệ.
+6. Nguyện tất cả chúng sanh được sự vui thần thông, đến khắp cả đạo tràng pháp hội trong vô lượng cõi.
+7. Nguyện tất cả chúng sanh thành tựu thần thông giải thoát của Bồ Tát, cùng tận kiếp vị lai thật hành hạnh Bồ Tát không hề biết nhọc.
+8. Nguyện tất cả chúng sanh thấy chư Phật đấy khắp pháp giới, phát tâm rộng lớn ở vườn rừng của Phật.
+9. Nguyện tất cả chúng sanh đều đến được khắp các cõi Phật và cúng dường khắp tất cả Phật.
+10. Nguyện tất cả chúng sanh được tâm nguyện lành, trang nghiêm thanh tịnh tất cả cõi Phật.
 
 ### Đoạn 14/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là đại Bồ Tát lúc bố thí vườn rừng đình đài đem căn lành hồi hướng, vì muốn tất cả chúng sanh được thấy chư Phật, được đi trong vườn rừng của Phật.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát mở trăm ngàn ức na do tha vô lượng vô số hội bố thí rộng lớn, tất cả đều thanh tịnh, chư Phật đều ấn khả, trọn không tổn não đến một chúng sanh, làm cho khắp mọi loài xa lìa các điều ác, ba nghiệp thanh tịnh, trọn nên trí huệ, sắp bày trăm ngàn ức na do tha vô lượng vô số cảnh giới thanh tịnh, chứa nhóm trăm ngàn ức na do tha vô lượng, vô số đồ dùng tốt đẹp, phát tâm bồ đề Vô thượng, bố thí không giới hạn, làm cho tất cả chúng sanh an trụ nơi đạo thanh tịnh, tất cả đều lành, đều có lòng tin hiểu thanh tịnh. Tùy theo chổ sở thích của trăm ngàn ức vô lượng chúng sanh mà làm cho họ đều hoan hỷ, dùng lòng đại bi cứu hộ tất cả, cúng dường phụng thờ tam thế chư Phật. Vì muốn thành tựu tất cả Phật chủng nên Bồ Tát tu hành công hạnh bố thí không hề hối tiếc, thêm lớn lòng tin, trọn vẹn hạnh lớn, luôn luôn tiến đến Ðàn Ba La mật. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bấy giờ đại Bồ Tát đem căn lành hồi hướng như vầy:</p>
+<p class="viet">Nguyện tất cả chúng sanh phát tâm Ðại thừa đều được thành tựu hạnh bố thí rộng lớn. Nguyện tất cả chúng sanh đều có thể mở hội bố thí lớn, bố thí tất cả, bố thí lành, bố thí hơn hết, bố thí vô thượng, bố thí vượt trên thế gian, bố thí được tất cả chư Phật ngợi khen. Nguyện tất cả chúng sanh làm thí chủ đệ nhứt, hết lòng cứu khổ cho chúng sanh trong ác đạo đều khiến họ được vào trí huệ vô ngại, tu nguyện bình đẳng, tu thiện căn như thật, được trí vô sai biệt, chứng tự cảnh trí. Nguyện tất cả chúng sanh an trụ trong trí tịch tịnh của các môn thiền định, vào đạo bất tử, trọn nên tất cả trí huệ thần thông, dũng mãnh tinh tiến, chứng đủ các bực, trang nghiêm Phật pháp, đến bờ đại giác trọn không thối chuyển. Nguyện tất cả chúng sanh lập hội bố thí lớn, chẳng nhàm chẳng biết nhọc, cứu giúp chúng sanh không ngừng ngớt, đến rốt ráo chủng trí vô thượng. Nguyện tất cả chúng sanh luôn siêng gieo trồng tất cả căn lành nhẫn đến vô lượng công đức vô thượng. Nguyện tất cả chúng sanh thường được Chư Phật khen ngợi làm đại thí chủ cho thế gian, đầy đủ công đức ban bố sự vui vô thượng khắp thập phương pháp giới. Nguyện tất cả chúng sanh lập hội bố thí lớn, chứa nhiều căn lành, Bồ đề dìu dắt mọi loài đến bờ Vô Thượng Giác. Nguyện tất cả chúng sanh thành hạnh bố thí hơn hết, làm cho khắp mọi loài đều an trụ nơi Nhứt thừa. Nguyện tất cả chúng sanh bố thí đúng thời, xa hẳn sự bố thí trái thời. Nguyện tất cả chúng sanh thành tựu sự bố thí lành nhẫn đến sự bố thí viên mãn rốt ráo của Phật. Nguyện tất cả chúng sanh thường thật hành sự bố thí trang nghiêm rộng lớn rốt ráo, lấy Chư Phật làm Thầy và luôn gần gũi cúng dường. Nguyện tất cả chúng sanh bố thí thanh tịnh, chứa vô lượng phước đức khắp pháp giới đến bờ Chánh Giác. Nguyện tất cả chúng sanh làm bực đại thí chủ của thế gian, thệ độ mọi loài đến quả địa Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0154a18–0154b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -335,14 +455,6 @@ Các mục kinh liệt kê (theo bản Việt):
 28. chứa vô lượng phước đức khắp pháp giới đến bờ Chánh Giác. Nguyện tất cả chúng sanh làm bực đại thí chủ của thế gian
 29. thệ độ mọi loài đến quả địa Như Lai.
 
-### Đoạn 15/16 · quyển 28 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là đại Bồ Tát lập hội bố thí lớn đem căn lành hồi hướng, vì muốn cho tất cả chúng sanh thật hành sự bố thí vô thượng, sự bố thí rốt ráo của Phật, sự bố thí trọn lành, sự bố thí bất hoại, sự bố thí vì cúng dường Phật, sự bố thí không xen hờn giận, sự bố thí cứu khổ mọi loài, sự bố thí trọn nên Nhứt thiết trí, sự bố thí thường thấy Chư Phật, sự bố thí tinh tấn trọn lành, sự bố thí rộng lớn trọn nên công đức của Bồ Tát và trí huệ của Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0154b27–0154c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Trên đây là đại Bồ Tát lập hội bố thí lớn đem căn lành hồi hướng
@@ -358,13 +470,77 @@ Các mục kinh liệt kê (theo bản Việt):
 11. sự bố thí tinh tấn trọn lành
 12. sự bố thí rộng lớn trọn nên công đức của Bồ Tát và trí huệ của Phật.
 
+### Đoạn 15/16 · quyển 28 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát bố thí tất cả vật dụng không chút hối tiếc, chẳng mong đền đáp, chẳng cầu quả báo, không hề mong được sự giàu vui ở đời, rời tâm vọng tưởng, khéo suy gẫm chánh pháp, chỉ vì muốn lợi ích tất cả chúng sanh, xét kỹ thật tánh của tất cả Pháp, tùy theo mọi loài chúng sanh sai khác, chỗ cần chỗ muốn đều khác nhau mà sắm sửa vô lượng vật dụng, tất cả đều bền chắc tốt đẹp, rồi thật hành hạnh bố thí vô biên, bố thí tất cả, bố thí trong thân ngoài của. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0154b27–0154c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện tất cả chúng sanh được điều phục thanh tịnh.
+2. Nguyện tất cả chúng sanh dứt trừ phiền não nghiêm tịnh tất cả cõi Phật.
+3. Nguyện tất cả chúng sanh do tâm thanh tịnh nơi khoảng một niệm đi khắp pháp giới.
+4. Nguyện tất cả chúng sanh có trí huệ khắp cả hư không pháp giới.
+5. Nguyện tất cả chúng sanh được Nhứt thiết trí điều phục chúng sanh khắp cả ba đời, trong tất cả thời gian luôn chuyển pháp luân thanh tịnh bất thối.
+6. Nguyện tất cả chúng sanh đủ Nhứt thiết trí, có thể khéo thị hiện thần thông phương tiện làm lợi ích chúng sanh.
+7. Nguyện tất cả chúng sanh đều có thể tỏ ngộ vào trí huệ Phật, cùng tận kiếp vị lai thường nói chánh pháp khắp thập phương thế giới không thôi nghỉ, cho mọi loài đều được nghe biết.
+8. Nguyện tất cả chúng sanh trong vô lượng kiếp tu hạnh Bồ Tát đều được viên mãn.
+9. Nguyện tất cả chúng sanh tu hạnh Bồ Tát khắp trong tất cả thế giới ở mười phương.
+10. Nguyện tất cả chúng sanh trong mỗi niệm luôn thật hành sự nghiệp của tam thế Chư Phật, giáo hóa mọi loài thẳng đến Nhứt thiết trí.
+
 ### Đoạn 16/16 · quyển 28 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Tùy theo chỗ cần dùng của chúng sanh, đem vô số vật dụng đẹp tốt cung cấp cho họ. Như thế là vì đại Bồ Tát muốn Phật pháp được nối luôn không dứt, vì lòng đại bi cứu khổ tất cả mọi loài, vì lòng đại từ tu hạnh Ðại thừa, không hề trái lời Phật dạy, dùng phương tiện khéo tu những hạnh lành, chẳng dứt chủng tánh của Chư Phật, tùy theo chỗ cầu xin của người mà cấp cho không hề nhàm, xả thí tất cả không hề tiếc, luôn luôn hướng về Nhứt thiết trí. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Tùy theo chỗ cần dùng của chúng sanh, đem vô số vật dụng đẹp tốt cung cấp cho họ. Như thế là vì đại Bồ Tát muốn Phật pháp được nối luôn không dứt, vì lòng đại bi cứu khổ tất cả mọi loài, vì lòng đại từ tu hạnh Ðại thừa, không hề trái lời Phật dạy, dùng phương tiện khéo tu những hạnh lành, chẳng dứt chủng tánh của Chư Phật, tùy theo chỗ cầu xin của người mà cấp cho không hề nhàm, xả thí tất cả không hề tiếc, luôn luôn hướng về Nhứt thiết trí. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0154c23–0155a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Ðại Bồ Tát đem căn lành này hồi hướng
+2. muốn cho tất cả chúng sanh được lợi ích
+3. tất cả chúng sanh được an lạc
+4. tất cả chúng sanh được lợi lớn
+5. tất cả chúng sanh được thanh tịnh
+6. tất cả chúng sanh đều cầu Phật đạo
+7. tất cả chúng sanh đều được bình đẳng
+8. tất cả chúng sanh đều được lòng hiền lành
+9. tất cả chúng sanh đều vào Ðại thừa
+10. tất cả chúng sanh đều được trí huệ lành
+11. tất cả chúng sanh đều trọn đủ hạnh nguyện Phổ Hiền
+12. viên mãn mười trí lực
+13. hiện thành Chánh giác.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Ðại Bồ Tát lúc đem căn lành trên đây hồi hướng như thế
+2. thời thân
+3. ngữ
+4. ý
+5. ba nghiệp đều giải thoát cả: không dính mắc
+6. không buộc ràng
+7. không chúng sanh tưởng
+8. không mạng giả tưởng
+9. không ngã tưởng
+10. không nhơn tưởng
+11. không đồng tử tưởng
+12. không sanh giả tưởng
+13. không tác giả tưởng
+14. không thọ giả tưởng
+15. không hữu tưởng
+16. không vô tưởng
+17. không tưởng đời này đời sau
+18. không tưởng chết đây sanh kia
+19. không tưởng thường
+20. không tưởng vô thường
+21. không tưởng có ba cõi
+22. không tưởng không ba cõi
+23. chẳng phải tưởng
+24. không phải chẳng phải tưởng.
 
 <!-- VIETLAI:END -->
 
@@ -380,7 +556,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 28)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 28</div><div class="kinh-body">
 <p class="viet">Ðại Bồ Tát lại dìu dắt chúng sanh được mau thấy Phật, niệm Phật, về với Phật, tưởng nơi Phật, quan sát Phật, ca ngợi Phật.</p>
 <p class="viet">Ðại Bồ Tát lại vì chúng sanh mà nói gặp Phật là việc rất khó. Vì ngàn vạn ức kiếp, Ðức Phật mới xuất thế một lần.</p>
 <p class="viet">Nhờ sự khuyên bảo của đại Bồ Tát mà chúng sanh được thấy Phật rồi sanh lòng tin thanh tịnh vui mừng hớn hở tôn trọng cúng dường.</p>
@@ -497,6 +673,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ các quốc độ ở mười phương, có vô số loài chúng sanh cùng vô số phước điền đều hội đến chỗ Bồ Tát mà cầu xin. Lòng Bồ Tát rất vui mừng đều nhiếp thọ tất cả, xem họ như bạn lành, lòng đại bi xả thí mạnh mẽ không chút mỏi nhàm, tùy theo chỗ cầu xin của mỗi người mà cung cấp đầy đủ, cho họ hết thiếu thốn.</p>
 <p class="viet">Những người đến xin đều rất hài lòng, hết sức truyền tụng tán dương đức hạnh của Bồ Tát.</p>
 <p class="viet">Thấy họ vui sướng, lòng Bồ Tát cũng hoan hỷ vô lượng. Ðem sự hỷ lạc trong trăm ngàn ức na do tha kiếp của trời Ðế Thích, sự hỷ lạc trong vô số kiếp của trời Dạ Ma, trong vô lượng kiếp của trời Ðâu Suất, trong vô biên kiếp của trời Biến Hóa, trong vô đẳng kiếp của trời Tha Hóa, trong bất khả sổ kiếp của trời Phạm Vương, trong bất khả kiếp của Chuyển Luân Vương, trong bất khả tư kiếp của trời Biến Tịnh, sự diệu lạc trong bất khả thuyết kiếp của trời Tịnh Cư, so sánh cũng không bằng lòng hoan hỷ của đại Bồ Tát lúc thấy người đến cầu xin. Do đây đại Bồ Tát được thêm lớn đức tin, chí nguyện thanh tịnh, sáu căn điều thuận, đầy đủ tín giải nhẫn đến tăng tấn Phật trí.</p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát đem căn lành này hồi hướng, muốn cho tất cả chúng sanh được lợi ích, tất cả chúng sanh được an lạc, tất cả chúng sanh được lợi lớn, tất cả chúng sanh được thanh tịnh, tất cả chúng sanh đều cầu Phật đạo, tất cả chúng sanh đều được bình đẳng, tất cả chúng sanh đều được lòng hiền lành, tất cả chúng sanh đều vào Ðại thừa, tất cả chúng sanh đều được trí huệ lành, tất cả chúng sanh đều trọn đủ hạnh nguyện Phổ Hiền, viên mãn mười trí lực, hiện thành Chánh giác.</p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lúc đem căn lành trên đây hồi hướng như thế, thời thân, ngữ, ý, ba nghiệp đều giải thoát cả: không dính mắc, không buộc ràng, không chúng sanh tưởng, không mạng giả tưởng, không ngã tưởng, không nhơn tưởng, không đồng tử tưởng, không sanh giả tưởng, không tác giả tưởng, không thọ giả tưởng, không hữu tưởng, không vô tưởng, không tưởng đời này đời sau, không tưởng chết đây sanh kia, không tưởng thường, không tưởng vô thường, không tưởng có ba cõi, không tưởng không ba cõi, chẳng phải tưởng, không phải chẳng phải tưởng.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqscms_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_028" target="_blank" rel="noopener">CBETA T0279_028</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

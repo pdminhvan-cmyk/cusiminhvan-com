@@ -74,7 +74,7 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <p class="viet">(Hán Bộ Quyển Phần Ðầu Quyển 48)</p>
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát bảo chư Bồ Tát rằng:</p>
 <p class="viet">Chư Phật tử! Nay tôi sẽ vì các Ngài mà diễn nói những tướng hải của Như Lai.</p>
-<p class="viet">Chư Phật tử! Trên đảnh Ðức Như Lai có ba mươi hai bửu trang nghiêm đại nhơn tướng. Trong đó có đại nhơn tướng tên là Quang chiếu tất cả phương khắp phóng vô lượng lưới đại quang minh, tất cả diệu bửu dùng làm trang nghiêm. Tóc báu cùng khắp kín dầy mềm nhuyễn, mỗi mỗi đều phóng ánh sáng ma ni bửu chiếu khắp tất cả vô biên thế giới, đều hiện thân Phật sắc tướng viên mãn. Ðây là thứ nhứt. <em>(… còn 31 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Trên đảnh Ðức Như Lai có ba mươi hai bửu trang nghiêm đại nhơn tướng. Trong đó có đại nhơn tướng tên là Quang chiếu tất cả phương khắp phóng vô lượng lưới đại quang minh, tất cả diệu bửu dùng làm trang nghiêm. Tóc báu cùng khắp kín dầy mềm nhuyễn, mỗi mỗi đều phóng ánh sáng ma ni bửu chiếu khắp tất cả vô biên thế giới, đều hiện thân Phật sắc tướng viên mãn. Ðây là thứ nhứt. <em>(… còn 32 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0251b21–0252c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -82,8 +82,8 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Trên đây là ba mươi hai tướng đại nhơn trang nghiêm trên đảnh của Ðức Như Lai.</p>
-<p class="viet">Chư Phật tử! Giữa chặng mày của Ðức Như Lai có đại nhơn tướng tên là Biến pháp giới quang minh vân, trang nghiêm với ma ni bửu hoa, phóng đại quang minh đủ những bửu sắc, dường như mặt trời mặt trăng, suốt thấu thanh tịnh. Quang minh này chiếu khắp mười phương quốc độ, trong đó hiển hiện tất cả thân Phật. Lại xuất diệu âm tuyên dương pháp hải. Ðây là thứ ba mươi ba. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Giữa chặng mày của Ðức Như Lai có đại nhơn tướng tên là Biến pháp giới quang minh vân, trang nghiêm với ma ni bửu hoa, phóng đại quang minh đủ những bửu sắc, dường như mặt trời mặt trăng, suốt thấu thanh tịnh. Quang minh này chiếu khắp mười phương quốc độ, trong đó hiển hiện tất cả thân Phật. Lại xuất diệu âm tuyên dương pháp hải. Ðây là thứ ba mươi ba.</p>
+<p class="viet">Mắt của Như Lai có đại nhơn tướng tên là Tự tại phổ kiến vân, trang nghiêm với những diệu bửu, ma ni bửu quang thanh tịnh sáng suốt, thấy khắp tất cả đều không chướng ngại. Ðây là thứ ba mươi bốn. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0252c25–0253b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -91,8 +91,8 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「如來頸有大人相，名：</span></p>
-<p class="viet">Răng của Như Lai có đại nhơn tướng tên là Phổ hiện quang minh vân, giữa mỗi mỗi răng có tướng hải trang nghiêm. Nếu lúc Phật vi tiếu đều phóng quang minh đủ những bửu sắc, bửu diệm ma ni uyển chuyển xoay phía hữu lưu bố pháp giới đều cùng khắp, diễn ngôn âm của Phật, thuyết hạnh Phổ Hiền. Ðây là thứ bốn mươi lăm.</p>
-<p class="viet">Môi Như Lai có đại nhơn tướng tên là Ảnh hiện tất cả bửu quang vân, phóng quang minh quảng đại màu diêm phù đàn kim, màu liên hoa, màu tất cả bửu, chiếu khắp pháp giới làm cho đều thanh tịnh. Ðây là thứ bốn mươi sáu. <em>(… còn 15 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cổ Như Lai có đại nhơn tướng tên là Phổ chiếu tất cả thế giới vân, trang nghiêm với ma ni bửu vương, mềm nhuyễn mịn láng, phóng tỳ lô giá na thanh tịnh quang minh, đầy khắp mười phương tất cả thế giới, trong đó hiện khắp tất cả chư Phật. Ðây là thứ bốn mươi bảy.</p>
+<p class="viet">Vai hữu của Như Lai có đại nhơn tướng tên là Phật quảng đại nhứt thiết bửu vân, phóng quang minh màu tất cả bửu, màu chơn kim, màu liên hoa, thành lưới bửu diệm, chiếu khắp pháp giới trong đó hiện khắp tất cả Bồ Tát. Ðây là thứ bốn mươi tám. <em>(… còn 15 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0253b25–0254a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -100,8 +100,8 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「如來右手有大人相，名：</span></p>
-<p class="viet">Bên tả tướng kiết tường lại có đại nhơn tướng tên là Chuyển pháp luân diệu âm vân, trang nghiêm với tất cả pháp đăng thanh tịnh hương nhụy, phóng đại quang minh tràn đầy pháp giới, trong đó hiện khắp tất cả chư Phật có bao nhiêu tướng hải và tâm hải. Ðây là thứ sáu mươi hai.</p>
-<p class="viet">Bên tả tướng kiết tường lại có đại nhơn tướng tên là trang nghiêm vân, dùng tam thế tất cả Phật hải để trang nghiêm, phóng tịnh quang minh nghiêm tịnh tất cả Phật độ, trong đó hiện khắp tất cả thập phương chư Phật, chư Bồ Tát và những hạnh sở hành của chư Phật, chư Bồ Tát. Ðây là thứ sáu mươi ba. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
+<p class="viet">Tay hữu của Như Lai có đại nhơn tướng tên là Hải chiếu vân, các báu trang nghiêm, hằng phóng nguyệt diệm thanh tịnh quang minh tràn đầy hư không tất cả thế giới, phát đại âm thanh khen ngợi tất cả Bồ Tát hạnh. Ðây là thứ sáu mươi bốn.</p>
+<p class="viet">Tay hữu của Như Lai lại có đại nhơn tướng tên là Ảnh hiện chiếu diệu vân, dùng tỳ lưu ly đế thanh ma ni bửu hoa để trang nghiêm, phóng đại quang minh chiếu khắp liên hoa tạng, ma ni tạng tất cả thế giới của thập phương Bồ Tát an trụ. Trong đó đều hiện vô lượng chư Phật, dùng tịnh pháp thân ngồi cội Bồ Ðề, chấn động tất cả cõi nước mười phương. Ðây là thứ sáu mươi lăm. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0254a25–0254c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -109,8 +109,8 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「如來陰藏有大人相，名：</span></p>
-<p class="viet">Bàn tay hữu của Như Lai có đại nhơn tướng tên là Chiếu diệu vân. Dùng ma ni vương thiên bức bửu luân để trang nghiêm. Phóng bửu quang minh xoay phía hữu tràn đầy pháp giới. Trong đó hiện khắp tất cả chư Phật. Mỗi mỗi thân Phật quang minh rực rỡ, thuyết pháp độ người, làm thanh tịnh thế giới. Ðây là thứ bảy mươi lăm.</p>
-<p class="viet">Bàn tay tả của Như Lai có đại nhơn tướng tên là Diệm luân phổ tăng trưởng hóa hiện pháp giới đạo tràng vân. Dùng nhựt quang ma ni vương thiên bức luân để trang nghiêm. Phóng đại quang minh tràn đầy tất cả những thế giới hải. Trong đó thị hiện tất cả Bồ Tát diễn thuyết tất cả hạnh hải của Phổ Hiền, vào khắp tất cả Phật độ, mỗi Bồ Tát đều khai ngộ vô lượng chúng sanh. Ðây là thứ bảy mươi sáu. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
+<p class="viet">Âm tàng của Như Lai có đại nhơn tướng tên là Phổ lưu xuất Phật âm thanh vân. Dùng tất cả diệu bửu để trang nghiêm. Phóng ma ni đăng hoa diệm quang minh chiếu sáng rực rỡ đủ những màu báu, chiếu khắp hư không pháp giới. Trong đó hiện khắp tất cả chư Phật du hành qua lại cùng khắp mọi nơi. Ðây là thứ bảy mươi bảy.</p>
+<p class="viet">Hông hữu của Như Lai có đại nhơn tướng tên là Bửu đăng mạn phổ chiếu vân, các báu ma ni dùng để trang nghiêm. Phóng bất tư nghì bửu diệm quang minh, giăng bày mười phương tất cả pháp giới, cùng hư không pháp giới đồng làm một tướng mà hay xuất sanh tất cả các tướng. Trong mỗi mỗi tướng đều hiện thần biến tự tại của chư Phật. Ðây là thứ bảy mươi tám. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0254c12–0255a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -118,8 +118,8 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「如來足下有大人相，名：</span></p>
-<p class="viet">Bắp chân lộc vương y ni diên bên tả của Như Lai có đại nhơn tướng tên là Trang nghiêm hải vân, màu như chơn kim, hay khắp du hành tất cả cõi Phật, phóng quang minh tất cả bửu thanh tịnh tràn đầy pháp giới ra làm Phật sự. Ðây là thứ tám mươi ba.</p>
-<p class="viet">Lông trên bắp chân báu của Như Lai có đại nhơn tướng tên là Phổ hiện pháp giới ảnh tượng vân. Lông đó xoay bên hữu. Mỗi mỗi đầu lông phóng bửu quang minh đầy khắp tất cả mười phương tất cả pháp giới, thị hiện tất cả thần lực của chư Phật. Những lỗ lông đó đều phóng quang minh, tất cả cõi Phật đều hiện trong đó. Ðây là thứ tám mươi bốn. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lông trên bắp chân báu của Như Lai có đại nhơn tướng tên là Phổ hiện pháp giới ảnh tượng vân. Lông đó xoay bên hữu. Mỗi mỗi đầu lông phóng bửu quang minh đầy khắp tất cả mười phương tất cả pháp giới, thị hiện tất cả thần lực của chư Phật. Những lỗ lông đó đều phóng quang minh, tất cả cõi Phật đều hiện trong đó. Ðây là thứ tám mươi bốn.</p>
+<p class="viet">Dưới bàn chân của Như Lai có đại nhơn tướng tên là Tất cả Bồ Tát hải an trụ vân, màu như hoa sen thanh tịnh bằng vàng kim cang diêm phù đàn, phóng bửu quang minh chiếu khắp mười phương những thế giới hải. Mây bửu hương diệm cùng khắp mọi nơi. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0255a14–0255c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -127,7 +127,7 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chu vi bàn chân tả của Như Lai có đại nhơn tướng tên là Quang minh biến chiếu pháp giới vân. Dùng ma ni bửu hoa để trang nghiêm. Phóng đại quang minh tràn đầy pháp giới, bình đẳng một tướng. Trong đó thị hiện tất cả thần lực tự tại của chư Phật và chư Bồ Tát, dùng đại diệu âm diễn thuyết pháp giới vô tận pháp môn. Ðây là thứ chín mươi lăm.</p>
+<p class="viet">Ðầu ngón chân tả của Như Lai có đại nhơn tướng tên là Hiện nhứt thiết Phật thần biến vân. Dùng bất tư nghì Phật quang minh nguyệt diệm phổ hương ma ni bửu diệm luân để trang nghiêm. Phóng quang minh thanh tịnh nhiều bửu sắc đầy khắp tất cả thế giới hải. Trong đó thị hiện tất cả chư Phật và chư Bồ Tát diễn thuyết tất cả Phật pháp hải. Ðây là thứ chín mươi bảy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0255c08–0255c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -145,7 +145,7 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 48)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 48</div><div class="kinh-body">
 <p class="viet">34. PHẨM NHƯ LAI NHẬP THÂN TƯỚNG HẢI THỨ BA MƯƠI BỐN</p>
 <p class="viet">(Hán Bộ Quyển Phần Ðầu Quyển 48)</p>
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát bảo chư Bồ Tát rằng:</p>
@@ -247,6 +247,8 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <p class="viet">Lưng bàn chân tả của Như Lai có đại nhơn tướng tên là Hiện chúng sắc tướng vân. Dùng nguyệt diệm tạng tỳ lô giá na bửu và nhơn đà la ni la bửu để trang nghiêm. Niệm niệm du hành các pháp giới hải, phóng ma ni đăng hương diệm quang minh đầy khắp pháp giới. Ðây là thứ chín mươi ba.</p>
 <p class="viet">Chu vi bàn chân hữu của Như Lai có đại nhơn tướng tên là Phổ tạng vân. Dùng nhơn đà la ni la kim cang bửu để trang nghiêm. Phóng bửu quang minh đầy khắp hư không. Trong đó thị hiện tất cả chư Phật ngồi đạo tràng trên tòa sư tử ma ni bửu vương. Ðây là thứ chín mươi bốn.</p>
 <p class="viet">Chu vi bàn chân tả của Như Lai có đại nhơn tướng tên là Quang minh biến chiếu pháp giới vân. Dùng ma ni bửu hoa để trang nghiêm. Phóng đại quang minh tràn đầy pháp giới, bình đẳng một tướng. Trong đó thị hiện tất cả thần lực tự tại của chư Phật và chư Bồ Tát, dùng đại diệu âm diễn thuyết pháp giới vô tận pháp môn. Ðây là thứ chín mươi lăm.</p>
+<p class="viet">Ðầu ngón chân hữu của Như Lai có đại nhơn tướng tên là Thị hiện trang nghiêm vân, rất đáng mến thích, dùng chơn kim thanh tịnh diêm phù đàn để trang nghiêm. Phóng đại quang minh đầy khắp mười phương tất cả pháp giới. Trong đó thị hiện vô tận pháp hải, những thứ công đức, thần thông biến hóa của chư Phật, chư Bồ Tát. Ðây là thứ chín mươi sáu.</p>
+<p class="viet">Ðầu ngón chân tả của Như Lai có đại nhơn tướng tên là Hiện nhứt thiết Phật thần biến vân. Dùng bất tư nghì Phật quang minh nguyệt diệm phổ hương ma ni bửu diệm luân để trang nghiêm. Phóng quang minh thanh tịnh nhiều bửu sắc đầy khắp tất cả thế giới hải. Trong đó thị hiện tất cả chư Phật và chư Bồ Tát diễn thuyết tất cả Phật pháp hải. Ðây là thứ chín mươi bảy.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

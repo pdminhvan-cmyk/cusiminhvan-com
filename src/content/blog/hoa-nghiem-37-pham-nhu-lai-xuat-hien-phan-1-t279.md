@@ -56,9 +56,9 @@ Chữ cộng nghiệp (<span class="han">共業</span>) cũng gợi một trách
 <!-- VIETLAI:START -->
 ## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phần này đi lần lượt qua **toàn bộ 43 đoạn kinh** mà bài phụ trách (quyển 50, 51, CBETA T10 no. 279, 0262a12–0270c10), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+Phần này đi lần lượt qua **toàn bộ 42 đoạn kinh** mà bài phụ trách (quyển 50, 51, CBETA T10 no. 279, 0262a12–0270c10), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/43 · quyển 50 · văn xuôi
+### Đoạn 1/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第五十</span></p>
@@ -68,7 +68,7 @@ Phần này đi lần lượt qua **toàn bộ 43 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0262a12–0262a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 2/43 · quyển 50 · văn xuôi
+### Đoạn 2/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，如來性起妙德菩薩於蓮華座上，偏袒右肩，右跽合掌，一心向佛而說頌言：</span></p>
@@ -76,7 +76,7 @@ Phần này đi lần lượt qua **toàn bộ 43 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0262a26–0262b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 3/43 · quyển 50 · kệ tụng, 41 câu
+### Đoạn 3/42 · quyển 50 · kệ tụng, 41 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">成就最上菩提道，</span></p>
@@ -84,22 +84,22 @@ Phần này đi lần lượt qua **toàn bộ 43 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0262b08–0262b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/43 · quyển 50 · văn xuôi
+### Đoạn 4/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">世間尊導願顯示！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Như Lai Tánh Khởi Diệu Ðức Bồ Tát hỏi Phổ Hiền đại Bồ Tát:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0262b19–0262b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/43 · quyển 50 · văn xuôi
+### Đoạn 5/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，如來性起妙德菩薩問普賢菩薩摩訶薩言：</span></p>
-<p class="viet">Như Lai Tánh Khởi Diệu Ðức Bồ Tát hỏi Phổ Hiền đại Bồ Tát:</p>
 <p class="viet">Thưa Phật tử! Ðức Thế Tôn đã thị hiện thần biến quảng đại làm cho chúng Bồ Tát đều sanh hoan hỷ chẳng thể nghĩ bàn, thế gian chẳng biết được. Ðó là thoại tướng gì?</p>
 <p class="viet">Phổ Hiền đại Bồ Tát nói:</p>
-<p class="viet">Phật tử! Thưở xưa, tôi thấy chư Như Lai Ứng Ðẳng Chánh Giác thị hiện thần biến quảng đại như vậy, liền nói pháp môn Như Lai xuất hiện. Cứ theo tôi suy gẫm: nay Ðức Như Lai hiện tướng này tất sẽ nói pháp môn đó. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
+<p class="viet">Phật tử! Thưở xưa, tôi thấy chư Như Lai Ứng Ðẳng Chánh Giác thị hiện thần biến quảng đại như vậy, liền nói pháp môn Như Lai xuất hiện. Cứ theo tôi suy gẫm: nay Ðức Như Lai hiện tướng này tất sẽ nói pháp môn đó.</p>
+<p class="viet">Lúc Phổ Hiền Bồ Tát nói lời trên xong, tất cả đại địa thảy đều chấn động, xuất sanh vô lượng quang minh vấn pháp. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0262c01–0262c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -110,111 +110,147 @@ Các mục kinh liệt kê (theo bản Việt):
 3. Phật tử đã từng ở chỗ vô lượng trăm ngàn ức na do tha Phật, thừa sự cúng dường, thành tựu diệu hạnh tối thượng của Bồ Tát, nơi môn tam muội đều được tự tại, vào chỗ bí mật của tất cả chư Phật, biết các Phật pháp, dứt những nghi lầm, được thần lực của Phật gia hộ, biết căn khí của chúng sanh tùy theo sở thích của họ mà nói pháp chơn thiệt giải thoát, tùy thuận Phật trí, diễn nói Phật pháp đến nơi bĩ ngạn, có vô lượng công đức như vậy.
 4. Lành thay Phật tử! Xin nói pháp xuất hiện của Như Lai Ðẳng Chánh Giác, những thân tướng, ngôn âm, tâm ý, cảnh giới, hạnh đã làm, thành đạo, chuyển pháp luân, nhẫn đến thị hiện nhập Ðại Niết Bàn, thấy nghe thân cận được sanh thiện căn. Những sự như vậy xin Phật tử nói cho.
 
-### Đoạn 6/43 · quyển 50 · văn xuôi
+### Đoạn 6/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">時，如來性起妙德菩薩欲重明此義，向普賢菩薩而說頌曰：</span></p>
-<p class="viet">Như Lai Tánh Khởi Diệu Ðức Bồ Tát muốn tuyên rõ nghĩa này bèn hướng về Phổ Hiền Bồ Tát mà nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0262c25–0263a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/43 · quyển 50 · kệ tụng, 41 câu
+### Đoạn 7/42 · quyển 50 · kệ tụng, 42 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">有何等利願宣說！</span></p>
-<p class="viet">Lành thay vô ngại đại trí huệ<br>Khéo tỏ vô biên cảnh bình đẳng<br>Nguyện nói công hạnh của chư Phật<br>Ðại chúng được nghe đều mừng rỡ<br>Bồ Tát thế nào tùy thuận nhập<br>Chư Phật Như Lai hiện ra đời<br>Cảnh giới thân, ngữ, ý thế nào<br>Và chỗ thật hành xin đều nói<br>Thế nào chư Phật thành Chánh Giác? <em>(… còn 32 câu, xem Toàn văn)</em></p>
+<p class="viet">Lành thay vô ngại đại trí huệ<br>Khéo tỏ vô biên cảnh bình đẳng<br>Nguyện nói công hạnh của chư Phật<br>Ðại chúng được nghe đều mừng rỡ<br>Bồ Tát thế nào tùy thuận nhập<br>Chư Phật Như Lai hiện ra đời<br>Cảnh giới thân, ngữ, ý thế nào<br>Và chỗ thật hành xin đều nói<br>Thế nào chư Phật thành Chánh Giác? <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0263a07–0263a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 8/43 · quyển 50 · văn xuôi
+### Đoạn 8/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Chỗ này chẳng thể nghĩ bàn. Nghĩa là Ðức Như Lai Ðẳng Chánh Giác, do vô lượng pháp mà được xuất hiện. Vì chẳng phải do một duyên, chẳng phải do một sự, Như Lai xuất hiện được thành tựu, mà do mười vô lượng trăm ngàn vô số sự mới được thành tựu. Những gì là mười?</p>
 <p class="viet">Một là do quá khứ vô lượng Bồ Ðề tâm nhiếp thọ tất cả chúng sanh làm thành.</p>
 <p class="viet">Hai là do quá khứ vô lượng chí nguyện thanh tịnh thù thắng làm thành.</p>
-<p class="viet">Ba là do quá khứ vô lượng đại từ đại bi cứu hộ tất cả chúng sanh làm thành. <em>(… còn 21 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ba là do quá khứ vô lượng đại từ đại bi cứu hộ tất cả chúng sanh làm thành.</p>
+<p class="viet">Bốn là do quá khứ vô lượng hạnh nguyện tương tục làm thành.</p>
+<p class="viet">Năm là do quá khứ vô lượng tu các phước trí tâm không nhàm đủ làm thành.</p>
+<p class="viet">Sáu là do quá khứ vô lượng cúng dường chư Phật giáo hóa chúng sanh làm thành. <em>(… còn 20 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0263a19–0263b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/43 · quyển 50 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là do quá khứ vô lượng Bồ Ðề tâm nhiếp thọ tất cả chúng sanh làm thành.
+2. Hai là do quá khứ vô lượng chí nguyện thanh tịnh thù thắng làm thành.
+3. Ba là do quá khứ vô lượng đại từ đại bi cứu hộ tất cả chúng sanh làm thành.
+4. Bốn là do quá khứ vô lượng hạnh nguyện tương tục làm thành.
+5. Năm là do quá khứ vô lượng tu các phước trí tâm không nhàm đủ làm thành.
+6. Sáu là do quá khứ vô lượng cúng dường chư Phật giáo hóa chúng sanh làm thành.
+7. Bảy là do quá khứ vô lượng trí huệ phương tiện thanh tịnh đạo làm thành.
+8. Tám là do quá khứ vô lượng thanh tịnh công đức tạng làm thành.
+9. Chín là do quá khứ vô lượng trang nghiêm đạo trí làm thành.
+10. Mười là do quá khứ vô lượng thông đạt pháp nghĩa làm thành.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là đại trí phong luân đà la ni niệm trì chẳng quên, vì hay trì tất cả đại pháp vân đại pháp võ của Như Lai.
+2. Hai là đại trí phong luân xuất sanh chỉ quán, vì hay tiêu diệt tất cả phiền não
+3. Ba là đại trí phong luân hồi hướng thiện xảo, vì hay thành tựu tất cả thiện căn.
+4. Bốn là đại trí phong luân xuất sanh ly cấu sai biệt trang nghiêm, vì khiến quá khứ những chúng sanh được hóa độ, thiện căn của họ thanh tịnh, thành tựu sức thiện căn vô lậu của Như Lai.
+
+### Đoạn 9/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ nhứt của Ðức Như Lai Ðẳng Chánh Giác, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như Ðại Thiên thế giới lúc sắp thành, mây lớn tuôn mưa gọi là hồng chú. Tất cả phương xứ chẳng thể thọ, chẳng thể trì, chỉ trừ Ðại Thiên thế giới lúc sắp thành.</p>
-<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác nổi đại pháp vân, tuôn đại pháp vũ, gọi là thành tựu Như Lai xuất hiện, tất cả hàng Nhị thừa tâm chí hẹp kém không thọ được, không trì được, chỉ trừ sức tâm tương tục của chư đại Bồ Tát. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác nổi đại pháp vân, tuôn đại pháp vũ, gọi là thành tựu Như Lai xuất hiện, tất cả hàng Nhị thừa tâm chí hẹp kém không thọ được, không trì được, chỉ trừ sức tâm tương tục của chư đại Bồ Tát.</p>
+<p class="viet">Ðây là tướng xuất hiện thứ hai của Ðức Như Lai Ðẳng Chánh Giác, đại Bồ Tát phải biết như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như chúng sanh vì do nghiệp lực, mây lớn tuôn mưa, đến không từ đâu, đi không về đâu. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0263b25–0263c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/43 · quyển 50 · văn xuôi
+### Đoạn 10/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ ba của Ðức Như Lai Ðẳng Chánh Giác, đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như mây lớn tuôn xối mưa lớn. Trong Ðại Thiên thế giới tất cả chúng sanh không biết được số. Nếu muốn tính đếm, chỉ luống phát cuồng. Duy có Ma Hê Thủ La, chủ của Ðại Thiên thế giới, do sức thiện căn đã tu từ quá khứ, nhẫn đến một giọt đều biết rõ cả.</p>
-<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác nổi đại pháp vân, tuôn đại pháp vũ, tất cả chúng sanh, Thanh Văn, Duyên Giác đều không biết được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác nổi đại pháp vân, tuôn đại pháp vũ, tất cả chúng sanh, Thanh Văn, Duyên Giác đều không biết được.</p>
+<p class="viet">Nếu muốn nghĩ lường tâm ắt cuồng loạn. Chỉ trừ đại Bồ Tát, chủ của tất cả thế gian, do sức giác huệ đã tu từ quá khứ, nhẫn đến một văn một câu nhập vào tâm chúng sanh đều biết rõ cả.</p>
+<p class="viet">Ðây là tướng xuất hiện thứ tư của Ðức Như Lai Ðẳng Chánh Giác. Ðại Bồ Tát phải biết như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như lúc mây lớn tuôn mưa, có mây lớn mưa lớn tên là năng diệt, diệt được hỏa tai. Có mây lớn mưa lớn tên là năng khởi, hay khởi đại thủy. Có mây lớn mưa lớn tên là năng chỉ, hay ngăn đại thủy. Có mây lớn mưa lớn tên là năng thành, hay tất cả các báu ma ni. Có mây lớn mưa lớn tên phân biệt, hay phân biệt Tam thiên Ðại thiên thế giới.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0263c08–0263c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 11/43 · quyển 50 · văn xuôi
+### Đoạn 11/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ tư của Ðức Như Lai Ðẳng Chánh Giác. Ðại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như lúc mây lớn tuôn mưa, có mây lớn mưa lớn tên là năng diệt, diệt được hỏa tai. Có mây lớn mưa lớn tên là năng khởi, hay khởi đại thủy. Có mây lớn mưa lớn tên là năng chỉ, hay ngăn đại thủy. Có mây lớn mưa lớn tên là năng thành, hay tất cả các báu ma ni. Có mây lớn mưa lớn tên phân biệt, hay phân biệt Tam thiên Ðại thiên thế giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cũng vậy, Ðức Như Lai xuất hiện nổi đại pháp vân, tuôn đại pháp vũ. Có đại pháp vũ tên là năng diệt, hay diệt tất cả phiền não chúng sanh. Có đại pháp vũ tên là năng khởi, hay khởi tất cả thiện căn của chúng sanh. Có đại pháp vũ tên là năng chỉ, hay ngăn kiến hoặc của tất cả chúng sanh. Có đại pháp vũ tên là năng thành, hay thành tất cả trí huệ pháp bửu. Có đại pháp bửu tên là phân biệt, phân biệt tất cả tâm sở thích của chúng sanh. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0263c17–0263c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/43 · quyển 50 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Cũng vậy, Ðức Như Lai xuất hiện nổi đại pháp vân, tuôn đại pháp vũ.
+2. Có đại pháp vũ tên là năng diệt, hay diệt tất cả phiền não chúng sanh.
+3. Có đại pháp vũ tên là năng khởi, hay khởi tất cả thiện căn của chúng sanh.
+4. Có đại pháp vũ tên là năng chỉ, hay ngăn kiến hoặc của tất cả chúng sanh.
+5. Có đại pháp vũ tên là năng thành, hay thành tất cả trí huệ pháp bửu.
+6. Có đại pháp bửu tên là phân biệt, phân biệt tất cả tâm sở thích của chúng sanh.
+
+### Đoạn 12/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ năm của Ðức Như Lai, đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như mây lớn tuôn nước đồng một vị mà tùy những chỗ mưa có vô lượng sai biệt.</p>
-<p class="viet">Cũng vậy, Ðức Như Lai xuất hiện tuôn đại bi pháp thủy đồng một vị mà tùy sở nghi thuyết pháp có vô lượng sai biệt.</p>
 <p class="viet">Ðây là tướng xuất hiện thứ sáu của Ðức Như Lai, đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như Ðại Thiên thế giới, lúc mới bắt đầu thành, trước hết thành cung điện của trời cõi Sắc, kế đến thành cung điện của trời cõi Dục, kế đến thành chỗ ở của loài người và những loài khác. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như Ðại Thiên thế giới, lúc mới bắt đầu thành, trước hết thành cung điện của trời cõi Sắc, kế đến thành cung điện của trời cõi Dục, kế đến thành chỗ ở của loài người và những loài khác.</p>
+<p class="viet">Cũng vậy, Ðức Như Lai xuất hiện, trước hết khởi những hạnh trí huệ Bồ Tát, kế khởi những hạnh trí huệ Duyên Giác, kế khởi những hạnh trí huệ thiện căn Thanh Văn, kế khởi những hạnh trí huệ thiện căn hữu vi của các chúng sanh khác. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0263c29–0264a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 13/43 · quyển 50 · văn xuôi
+### Đoạn 13/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ bảy của Ðức Như Lai, đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như lúc thế giới ban đầu sắp thành, có đại thủy khởi đầy khắp Ðại Thiên thế giới, sanh hoa sen lớn tên là Như Lai xuất hiện công đức bửu trang nghiêm, che khắp trên mặt nước, ánh sáng chiếu tất cả thế giới mười phương. Lúc đó Ma Hê Thủ La và Tịnh Cư Thiên thấy hoa sen đó, liền quyết định biết trong kiếp này có bao nhiêu Ðức Phật như vậy xuất thế. <em>(… còn 18 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bấy giờ trong đó có phong luân nổi lên tên là Thiên tịnh quang minh hay làm thành cung điện chư Thiên cõi Sắc. Lại có phong luân tên là Tịnh quang trang nghiêm hay thành cung điện chư Thiên cõi Dục. Lại có phong luân tên là Kiên mật vô năng hoại hay thành những đại và tiểu Luân Vi Sơn cùng Kim Cang Sơn. Lại có phong luân tên là Thắng cao hay thành núi Tu Di. Lại có phong luân tên là Bất động hay thành mười núi lớn là núi Khư Ðà la, núi Tiên Nhơn, núi Phục Ma, núi Ðại Phục Ma, núi Trì Song, núi Di Dân Ðà La, núi Mục Chơn Lân Ðà, núi Ma Ha Mục Chơn Lân Ðà, Hương Sơn và Tuyết Sơn. Có phong luân tên là An trụ hay thành đại địa. Có phong luân khởi tên là Trang Nghiêm hay thành cung điện của Ðịa thiên, Long cung, Càn Thát bà cung. Có phong luân khởi tên là Vô tận tạng hay thành tất cả đại hải trong Ðại thiên thế giới. Có phong luân khởi tên là Phổ quang minh tạng hay thành những ma ni bửu trong Ðại Thiên thế giới. Có phong luân khởi tên là Kiên cố căn hay thành tất cả Như Ý thọ. <em>(… còn 19 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0264a14–0264c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 14/43 · quyển 50 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Bấy giờ trong đó có phong luân nổi lên tên là Thiên tịnh quang minh hay làm thành cung điện chư Thiên cõi Sắc.
+2. Lại có phong luân tên là Tịnh quang trang nghiêm hay thành cung điện chư Thiên cõi Dục.
+3. Lại có phong luân tên là Kiên mật vô năng hoại hay thành những đại và tiểu Luân Vi Sơn cùng Kim Cang Sơn.
+4. Lại có phong luân tên là Thắng cao hay thành núi Tu Di.
+5. Lại có phong luân tên là Bất động hay thành mười núi lớn là núi Khư Ðà la, núi Tiên Nhơn, núi Phục Ma, núi Ðại Phục Ma, núi Trì Song, núi Di Dân Ðà La, núi Mục Chơn Lân Ðà, núi Ma Ha Mục Chơn Lân Ðà, Hương Sơn và Tuyết Sơn.
+6. Có phong luân tên là An trụ hay thành đại địa.
+7. Có phong luân khởi tên là Trang Nghiêm hay thành cung điện của Ðịa thiên, Long cung, Càn Thát bà cung.
+8. Có phong luân khởi tên là Vô tận tạng hay thành tất cả đại hải trong Ðại thiên thế giới.
+9. Có phong luân khởi tên là Phổ quang minh tạng hay thành những ma ni bửu trong Ðại Thiên thế giới.
+10. Có phong luân khởi tên là Kiên cố căn hay thành tất cả Như Ý thọ.
+
+### Đoạn 14/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ tám của Ðức Như Lai Ðẳng Chánh Giác, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Như y hư không khởi bốn phong luân hay giữ lấy thủy luân: một tên là an trụ, hai tên là thường trụ, ba tên là cứu cánh, bốn tên là kiên cố.</p>
 <p class="viet">Bốn phong luân này hay giữ lấy thủy luân. Thủy luân hay giữ lấy đại địa cho khỏi tan hư.</p>
-<p class="viet">Vì thế nên nói địa luân y nơi thủy luân, thủy luân y nơi phong luân, phong luân y nơi hư không, hư không không chỗ y. Dầu không chỗ y mà hư không có thể làm cho Ðại Thiên thế giới được an trụ. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
+<p class="viet">Vì thế nên nói địa luân y nơi thủy luân, thủy luân y nơi phong luân, phong luân y nơi hư không, hư không không chỗ y. Dầu không chỗ y mà hư không có thể làm cho Ðại Thiên thế giới được an trụ.</p>
+<p class="viet">Cũng vậy, Như Lai xuất hiện y nơi quang minh vô ngại huệ phát khởi bốn thứ đại trí phong luân của Phật hay giữ lấy thiện căn của tất cả chúng sanh. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0264c08–0264c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 15/43 · quyển 50 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là đại trí phong luân nhiếp khắp chúng sanh đều làm cho hoan hỷ.
+2. Hai là đại trí phong luân kiến lập chánh pháp khiến các chúng sanh đều sanh ưa thích.
+3. Ba là đại trí phong luân giữ gìn thiện căn của tất cả chúng sanh.
+4. Bốn là đại trí phong luân đủ tất cả phương tiện thông đạt vô lậu giới.
+
+### Đoạn 15/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ chín của Ðức Như Lai Ðẳng Chánh Giác. Ðại Bồ Táhải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như Ðại Thiên thế giới đã thành tựu rồi, nhiêu ích vô lượng chúng sanh. Những loài thủy tộc được lợi ích nơi nước. Lục địa chúng sanh được lợi ích nơi đất liền. Cung điện chúng sanh được lợi ích nơi cung điện. Hư không chúng sanh được lợi ích nơi hư không.</p>
-<p class="viet">Cũng vậy, Như Lai xuất hiện nhiều thứ lợi ích cho vô lượng chúng sanh. Những là người thấy Phật sanh hoan hỷ thời được lợi ích nơi sự hoan hỷ. Kẻ an trụ nơi tịnh giới thời được lợi ích nơi tịnh giới. Kẻ trụ nơi các thiền định và môn vô lượng thời được lợi ích nơi Thánh xuất thế đại thần thông. Kẻ trụ pháp môn quang minh thời được lợi ích nhơn quả chẳng hoại. Kẻ trụ vô sở hữu quang minh thời được lợi ích tất cả pháp chẳng hoại. Vì thế nên nói rằng Ðức Như Lai xuất hiện lợi ích tất cả vô lượng chúng sanh.</p>
+<p class="viet">Cũng vậy, Như Lai xuất hiện nhiều thứ lợi ích cho vô lượng chúng sanh. Những là người thấy Phật sanh hoan hỷ thời được lợi ích nơi sự hoan hỷ. Kẻ an trụ nơi tịnh giới thời được lợi ích nơi tịnh giới. Kẻ trụ nơi các thiền định và môn vô lượng thời được lợi ích nơi Thánh xuất thế đại thần thông. Kẻ trụ pháp môn quang minh thời được lợi ích nhơn quả chẳng hoại. Kẻ trụ vô sở hữu quang minh thời được lợi ích tất cả pháp chẳng hoại. Vì thế nên nói rằng Ðức Như Lai xuất hiện lợi ích tất cả vô lượng chúng sanh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0264c25–0265a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 16/43 · quyển 50 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Ðây là tướng xuất hiện thứ mười của Ðức Như Lai Ðẳng Chánh Giác, đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát biết Như Lai xuất hiện thời biết vô luợng, vì biết thành tựu vô lượng. Thời biết quảng đại, vì biết cùng khắp mười phương. Thời biết không lai khứ, vì biết lìa sanh, trụ, diệt. Thời biết vô hành, vô sở hành, vì biết lìa tâm ý thức. Thời biết không thân, vì biết như hư không. Thời biết bình đẳng, vì biết tất cả chúng sanh đều vô ngã. Thời biết vô tận, vì biết khắp tất cả cõi vô tận. Thời biết vô thối, vì biết tận hậu tế không đoạn tuyệt. Thời biết vô hoại, vì biết Như Lai trí không có đối đãi. Thời biết vô nhị, vì biết bình đẳng quán sát hữu vi và vô vi. Thời biết tất cả chúng sanh đều được lợi ích, vì bổn nguyện hồi hướng tự tại đầy đủ.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0265a06–0265a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -235,15 +271,23 @@ Các mục kinh liệt kê (theo bản Việt):
 14. vì biết bình đẳng quán sát hữu vi và vô vi. Thời biết tất cả chúng sanh đều được lợi ích
 15. vì bổn nguyện hồi hướng tự tại đầy đủ.
 
-### Đoạn 17/43 · quyển 50 · văn xuôi
+### Đoạn 16/42 · quyển 50 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Phổ Hiền đại Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0265a06–0265a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 17/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「十力大雄最無上，</span></p>
-<p class="viet">Phổ Hiền đại Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0265a17–0265a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 18/43 · quyển 50 · văn xuôi
+### Đoạn 18/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">十力境界亦復然，</span></p>
@@ -251,7 +295,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0265a28–0265b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 19/43 · quyển 50 · văn xuôi
+### Đoạn 19/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">若有欲知佛境界，</span></p>
@@ -259,7 +303,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0265b10–0265b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 20/43 · quyển 50 · văn xuôi
+### Đoạn 20/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">眾生善根菩薩力，</span></p>
@@ -267,7 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0265b21–0265c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 21/43 · quyển 50 · văn xuôi
+### Đoạn 21/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">譬如空雲澍大雨，</span></p>
@@ -275,7 +319,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0265c03–0265c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 22/43 · quyển 50 · văn xuôi
+### Đoạn 22/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">然隨所化種種殊，</span></p>
@@ -283,111 +327,138 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0265c14–0265c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 23/43 · quyển 50 · kệ tụng, 152 câu
+### Đoạn 23/42 · quyển 50 · kệ tụng, 155 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">一切佛法依慈悲，</span></p>
-<p class="viet">Thập Lực Ðại Hùng vô thượng nhứt<br>Ví như hư không vô đẳng đẳng<br>Cảnh giới quảng đại chẳng lường được<br>Công đức thứ nhứt siêu thế gian<br>Thập Lực công đức vô biên lượng<br>Tâm ý tư lương chẳng đến được<br>Một pháp môn của Ðức Thế Tôn<br>Chúng sanh ức kiếp chẳng biết được<br>Mười phương quốc độ nghiền làm trần <em>(… còn 143 câu, xem Toàn văn)</em></p>
+<p class="viet">Thập Lực Ðại Hùng vô thượng nhứt<br>Ví như hư không vô đẳng đẳng<br>Cảnh giới quảng đại chẳng lường được<br>Công đức thứ nhứt siêu thế gian<br>Thập Lực công đức vô biên lượng<br>Tâm ý tư lương chẳng đến được<br>Một pháp môn của Ðức Thế Tôn<br>Chúng sanh ức kiếp chẳng biết được<br>Mười phương quốc độ nghiền làm trần <em>(… còn 146 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0265c25–0266a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 24/43 · quyển 50 · văn xuôi
+### Đoạn 24/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng thứ nhứt của thân Như Lai. Chư Ðại Bồ Tát phải thấy như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như hư không rộng rãi chẳng phải sắc mà hay hiển hiện tất cả sắc. Nhưng hư không kia không có phân biệt cũng không hý luận.</p>
-<p class="viet">Thân của Như Lai cũng vậy. Vì do trí quang minh khắp chiếu sáng làm cho tất cả chúng sanh, thế gian, xuất thế gian, các nghiệp thiện căn đều được thành tựu. Nhưng thân Như Lai không có phân biệt cũng không hý luận. Vì từ xưa đến nay, tất cả chấp trước, tất cả hý luận đều đã dứt hẳn. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ðây là tướng thứ hai của thân Như Lai. Chư Ðại Bồ Tát phải thấy như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như mặt nhựt mọc lên, vô lượng chúng sanh ở Diêm Phù Ðề được lợi ích. Những là phá tối làm sáng, biến ướt thành khô, sanh trưởng cỏ cây, thành thục lúa mạ, chói suốt hư không, hoa sen nở xoè, người đi thấy đường, kẻ ở nhà xong công việc. Vì mặt nhựt khắp phóng vô lượng quang minh.</p>
+<p class="viet">Như Lai trí nhựt cũng như vậy, dùng vô lượng sự khắp lợi ích chúng sanh. Những là diệt ác sanh lành, phá ngu làm trí, đại từ cứu hộ, đại bi độ thoát, làm cho họ tăng trưởng căn, lực, giác phần, khiến sanh lòng tin sâu chắc, bỏ lìa tâm ô trược, khiến kẻ thấy nghe chẳng hư nhơn quả, khiến được thiên nhãn thấy chỗ thọ sanh sau khi chết, khiến tâm vô ngại chẳng hư căn lành, khiến trí tỏ sáng mau nở giác hoa, khiến họ phát tâm thành tựu bổn hạnh. Vì thân mặt nhựt trí huệ quảng đại của Như Lai phóng vô lượng quang minh chiếu sáng khắp nơi. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0266a13–0266b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 25/43 · quyển 50 · văn xuôi
+### Đoạn 25/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng thứ ba của thân Như Lai, chư đại Bồ Tát phải thấy như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như mặt nhựt mọc lên, trước hết chiếu những núi lớn như núi Tu Di v.v... , kế chiếu hắc sơn, kế chiếu cao nguyên, sau rốt chiếu khắp đại địa. Mặt nhựt chẳng nghĩ rằng ta trước chiếu đây rồi sau sẽ chiếu nơi kia. Chỉ do núi và mặt đất có cao và thấp nên chiếu có trước và sau.</p>
-<p class="viet">Ðức Như Lai Ðẳng Chánh Giác cũng như vậy. Thành tựu vô biên pháp giới trí luân, thường phóng vô ngại trí huệ quang minh. Trước chiếu chư đại Bồ Tát, kế chiếu Duyên Giác, kế chiếu Thanh Văn, kế chiếu chúng sanh có thiện căn quyết định, tùy theo tâm khí của họ mà thị hiện trí quảng đại, sau rốt chiếu khắp tất cả chúng sanh, nhẫn đến kẻ tà định cũng chiếu đến để làm nhơn duyên lợi ích thưở vị lai khiến họ được thành thục. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nhưng Ðức Như Lai Ðại Trí Nhựt Quang Bồ Tát đại hạnh, nhẫn đến sau rốt sẽ chiếu tà định chúng sanh. Chỉ phóng trí quang bình đẳng chiếu khắp, vô ngại, vô chướng, vô phân biệt. Chư Phật tử! Ví như mặt nhựt, mặt nguyệt, tùy thời xuất hiện, núi lớn, hang tối chiếu khắp không riêng tư.</p>
+<p class="viet">Như Lai trí huệ cũng như vậy, chiếu khắp tất cả không có phân biệt. Tùy theo chúng sanh căn khí, sở thích không đồng mà trí huệ quang minh có nhiều thứ khác nhau. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0266b03–0266b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 26/43 · quyển 50 · văn xuôi
+### Đoạn 26/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Như Lai trí huệ cũng như vậy, chiếu khắp tất cả không có phân biệt. Tùy theo chúng sanh căn khí, sở thích không đồng mà trí huệ quang minh có nhiều thứ khác nhau.</p>
-<p class="viet">Ðây là tướng thứ tư của thân Như Lai, Ðại Bồ Tát phải thấy như vậy.</p>
-<p class="viet">Lại nữa, Chư Phật tử! Ví như mặt nhựt mọc lên, những kẻ sanh manh vì không nhãn căn nên trọn không thấy. Dầu không thấy, nhưng vẫn được ánh sáng mặt nhựt làm lợi ích. Vì do mặt nhựt mà biết thời tiết ngày đêm, thọ dụng các thứ y phục, ẩm thực, khiến thân mạnh khỏe khỏi tật bịnh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Như Lai trí nhựt cũng như vậy. Những kẻ không tin, không hiểu, phá giới, phá kiến tà mạng sanh sống, vì không tín nhãn nên chẳng thấy chư Phật trí huệ. Dầu không thấy, nhưng vẫn được sự lợi ích nơi trí huệ của Phật. Vì do oai lực của Phật làm cho những chúng sanh đó, các sự khổ nơi thân và những phiền nảo nhơn khổ vị lai đều đựơc tiêu diệt.</p>
+<p class="viet">Chư Phật tử! Ðức Như Lai có quang minh tên là tích tập tất cả công đức. Có quang minh tên là chiếu khắp tất cả. Có quang minh tên là thanh tịnh tự tại chiếu. Có quang minh tên là xuất đại diệu âm. Có quang minh tên là hiểu khắp tất cả ngữ ngôn khiến sanh hoan hỷ. Có quang minh tên là thị hiện cảnh giới tự tại dứt hẳn tất cả nghi ngờ. Có quang minh tên là trí vô trụ tự tại chiếu khắp. Có quang minh tên là trí tự tại dứt hẳn tất cả hý luận. Có quang minh tên là tùy sở nghi xuất diệu âm. Có quang minh tên là xuất âm thanh tự tại thanh tịnh trang nghiêm quốc độ thành thục chúng sanh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0266b19–0266c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 27/43 · quyển 50 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Ðức Như Lai có quang minh tên là tích tập tất cả công đức.
+2. Có quang minh tên là chiếu khắp tất cả.
+3. Có quang minh tên là thanh tịnh tự tại chiếu.
+4. Có quang minh tên là xuất đại diệu âm.
+5. Có quang minh tên là hiểu khắp tất cả ngữ ngôn khiến sanh hoan hỷ.
+6. Có quang minh tên là thị hiện cảnh giới tự tại dứt hẳn tất cả nghi ngờ.
+7. Có quang minh tên là trí vô trụ tự tại chiếu khắp.
+8. Có quang minh tên là trí tự tại dứt hẳn tất cả hý luận.
+9. Có quang minh tên là tùy sở nghi xuất diệu âm.
+10. Có quang minh tên là xuất âm thanh tự tại thanh tịnh trang nghiêm quốc độ thành thục chúng sanh.
+
+### Đoạn 27/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Chư Phật tử! Như Lai trí nhựt lợi ích cho hàng sanh manh chúng sanh như vậy, làm cho họ được thiện căn thành thục đầy đủ.</p>
-<p class="viet">Ðây là tướng thứ năm của thân Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như mặt nguyệt có bốn pháp kỳ đặc vị tằng hữu:</p>
 <p class="viet">Một là che chói quang minh của tất cả tinh tú.</p>
 <p class="viet">Hai là theo dõi thời gian mà hiện tròn khuyết.</p>
 <p class="viet">Ba là trong nước đứng trong ở đại địa đều hiện bóng cả.</p>
-<p class="viet">Bốn là tất cả người thấy mặt nguyệt đều đối trước mắt họ, mà nguyệt luân không phân biệt không hý luận. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Bốn là tất cả người thấy mặt nguyệt đều đối trước mắt họ, mà nguyệt luân không phân biệt không hý luận.</p>
+<p class="viet">Chư Phật tử! Thân của Như Lai cũng vậy, có bốn pháp kỳ đặc vị tằng hữu:</p>
+<p class="viet">Một là che chói tất cả hàng Thanh Văn, Duyên Giác, những chúng hữu học, vô học.</p>
+<p class="viet">Hai là tùy theo sở nghi mà thị hiện thọ mạng dài vắn chẳng đồng, nhưng thân Như Lai không tăng giảm. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0266c29–0267a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
-1. Lại nữa, chư Phật tử! Ví như mặt nguyệt có bốn pháp kỳ đặc vị tằng hữu:
-2. Một là che chói quang minh của tất cả tinh tú.
-3. Hai là theo dõi thời gian mà hiện tròn khuyết.
-4. Ba là trong nước đứng trong ở đại địa đều hiện bóng cả.
-5. Bốn là tất cả người thấy mặt nguyệt đều đối trước mắt họ, mà nguyệt luân không phân biệt không hý luận.
+1. Một là che chói quang minh của tất cả tinh tú.
+2. Hai là theo dõi thời gian mà hiện tròn khuyết.
+3. Ba là trong nước đứng trong ở đại địa đều hiện bóng cả.
+4. Bốn là tất cả người thấy mặt nguyệt đều đối trước mắt họ, mà nguyệt luân không phân biệt không hý luận.
 
-### Đoạn 28/43 · quyển 50 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Thân của Như Lai cũng vậy, có bốn pháp kỳ đặc vị tằng hữu:
+2. Một là che chói tất cả hàng Thanh Văn, Duyên Giác, những chúng hữu học, vô học.
+3. Hai là tùy theo sở nghi mà thị hiện thọ mạng dài vắn chẳng đồng, nhưng thân Như Lai không tăng giảm.
+4. Ba là trong căn khí Bồ Ðề chúng sanh tâm tịnh nơi tất cả thế giới đều hiện bóng trong đó.
+5. Bốn là tất cả chúng sanh có ai thấy Như Lai đều cho rằng Ðức Như Lai chỉ hiện trước tôi. Như Lai theo sở thích của họ mà thuyết pháp, theo địa vị của họ khiến được giải thoát, theo chỗ đáng độ khiến thấy thân Phật. Nhưng thân Như Lai vẫn không phân biệt không hý luận. Những điều lợi ích làm ra đều được rốt ráo.
+6. Ðây là tướng thứ sáu của thân Như Lai, chư đại Bồ Tát phải biết như vậy.
+7. Lại nữa, chư Phật tử! Ví như Ðại Phạm Thiên Vương dùng chút phương tiện hiện thân khắp Ðại Thiên thế giới. Tất cả chúng sanh đều thấy Ðại Phạm Vương hiện ở trước mình. Nhưng Ðại Phạm Vương này chẳng phân thân, cũng không các thứ thân.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là che chói tất cả hàng Thanh Văn, Duyên Giác, những chúng hữu học, vô học.
+2. Hai là tùy theo sở nghi mà thị hiện thọ mạng dài vắn chẳng đồng, nhưng thân Như Lai không tăng giảm.
+3. Ba là trong căn khí Bồ Ðề chúng sanh tâm tịnh nơi tất cả thế giới đều hiện bóng trong đó.
+4. Bốn là tất cả chúng sanh có ai thấy Như Lai đều cho rằng Ðức Như Lai chỉ hiện trước tôi. Như Lai theo sở thích của họ mà thuyết pháp, theo địa vị của họ khiến được giải thoát, theo chỗ đáng độ khiến thấy thân Phật. Nhưng thân Như Lai vẫn không phân biệt không hý luận. Những điều lợi ích làm ra đều được rốt ráo.
+
+### Đoạn 28/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Hai là tùy theo sở nghi mà thị hiện thọ mạng dài vắn chẳng đồng, nhưng thân Như Lai không tăng giảm.</p>
-<p class="viet">Ba là trong căn khí Bồ Ðề chúng sanh tâm tịnh nơi tất cả thế giới đều hiện bóng trong đó.</p>
-<p class="viet">Bốn là tất cả chúng sanh có ai thấy Như Lai đều cho rằng Ðức Như Lai chỉ hiện trước tôi. Như Lai theo sở thích của họ mà thuyết pháp, theo địa vị của họ khiến được giải thoát, theo chỗ đáng độ khiến thấy thân Phật. Nhưng thân Như Lai vẫn không phân biệt không hý luận. Những điều lợi ích làm ra đều được rốt ráo. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cũng vậy, chư Phật Như Lai không có phân biệt không hý luận, cũng chẳng phân thân, không các thứ thân. Nhưng tùy sở thích của tất cả chúng sanh mà thị hiện Phật thân, cũng vẫn chẳng nghĩ rằng hiện ngần ấy thân.</p>
+<p class="viet">Ðây là tướng thứ bảy của thân Như Lai, chư đại Bồ Tát phải thấy như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như y vương khéo biết các thứ thuốc và những chú luận, đều dùng được tất cả những thứ thuốc có ở Diêm Phù Ðề. Lại do năng lực của những thiện căn đời trước và sức đại minh chú làm phương tiện, nên chúng sanh được thấy y vương đều được lành mạnh. Y vương này biết mạng sắp chết, nghĩ rằng sau khi ta chết, tất cả chúng sanh không nơi nương dựa. Nay ta phải nên vì họ mà hiện phương tiện. Lúc đó y vương chế thuốc thoa thân mình dùng sức minh chú gia trì, nên dầu đã chết mà thân chẳng rã, chẳng héo, chẳng khô, cử chỉ nhìn nghe không khác lúc còn sống, phàm có chữa trị đều được lành mạnh. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0267a14–0267b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 29/43 · quyển 50 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác vô thượng y vương trải qua vô lượng trăm ngàn ức na do tha kiếp tu luyện pháp dược đã được thành tựu, tu học tất cả phương tiện thiện xảo đại minh chú lực đều được viên mãn đến bĩ ngạn. Khéo trừ diệt được tất cả bịnh phiền não của chúng sanh, và trụ thọ mạng trải qua vô lượng kiếp. Thân Phật thanh tịnh không tư lự, không động dụng, tất cả Phật sự không hề thôi nghỉ. Chúng sanh được thấy, các bịnh phiền não đều được tiêu diệt. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0267b07–0267b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 30/43 · quyển 50 · văn xuôi
+### Đoạn 29/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
 <p class="viet">Chư Phật tử! Thân của chư Như Lai cũng như vậy, là đại bửu tụ, là tạng đại trí huệ tất cả công đức. Nếu có chúng sanh nào chạm phải quang minh của thân Phật thời đồng màu với thân Phật. Nếu ai được thấy thân Phật thời được pháp nhãn thanh tịnh. Tùy chỗ nào mà quang minh của thân Phật chiếu đến đều làm cho các chúng sanh khỏi khổ bần cùng, nhẫn đến đầy đủ sự vui Phật Bồ Ðề.</p>
-<p class="viet">Chư Phật tử! Như Lai pháp thân không phân biệt, cũng không hý luận mà hay vì khắp tất cả chúng sanh làm Phật sự lớn. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Như Lai pháp thân không phân biệt, cũng không hý luận mà hay vì khắp tất cả chúng sanh làm Phật sự lớn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0267b07–0267b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 30/42 · quyển 50 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「復次，佛子！</span></p>
+<p class="viet">Cũng vậy, thân Như Lai tên là hay làm cho tất cả chúng sanh đều được hoan hỷ. Nếu có ai thấy thân Như Lai, nghe danh hiệu Như Lai, khen công Ðức Như Lai thời đều làm cho thoát hẳn khổ hoạn sanh tử. Giả sử tất cả thế giới tất cả chúng sanh đồng thời chuyên tâm muốn thấy Ðức Như Lai, đều làm cho được thấy, sở nguyện được đầy đủ.</p>
+<p class="viet">Chư Phật tử! Chẳng phải chúng sanh ít phước đức mà thấy được thân Như Lai, chỉ trừ thần lực tự tại của Phật gia hộ cho kẻ đáng được điều phục. Nếu có chúng sanh nhơn thấy thân Phật bèn gieo căn lành nhẫn đến thành thục, vì thành thục nên mới khiến thấy thân Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0267b18–0267c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 31/43 · quyển 50 · văn xuôi
+### Đoạn 31/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，普賢菩薩摩訶薩欲重明此義而說頌言：</span></p>
-<p class="viet">Chư Phật tử! Chẳng phải chúng sanh ít phước đức mà thấy được thân Như Lai, chỉ trừ thần lực tự tại của Phật gia hộ cho kẻ đáng được điều phục. Nếu có chúng sanh nhơn thấy thân Phật bèn gieo căn lành nhẫn đến thành thục, vì thành thục nên mới khiến thấy thân Như Lai.</p>
-<p class="viet">Ðây là tướng thứ mười của thân Như Lai, chư đại Bồ Tát phải thấy như vậy. Do vì tâm vô lượng khắp mười phương vậy. Vì sở hành vô ngại như hư không vậy. Vì vào khắp pháp giới vậy. Vì trụ chơn thiệt tế vậy. Vì vô sanh vô diệt vậy. Vì bình đẳng trụ tam thế vậy. Vì lìa hẳn tất cả phân biệt vậy. Vì an trụ thệ nguyện tốt hết thưở vị lai vậy. Vì nghiêm tịnh tất cả thế giới vậy. Vì trang nghiêm mỗi mỗi thân Phật vậy.</p>
+<p class="viet">Phổ Hiền đại Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0267c04–0267c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 32/43 · quyển 50 · văn xuôi
+### Đoạn 32/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">種種品類皆蒙益。</span></p>
-<p class="viet">Phổ Hiền đại Bồ Tát muốn tuyên lại nghĩa này mà nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0267c15–0267c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 33/43 · quyển 50 · văn xuôi
+### Đoạn 33/42 · quyển 50 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">能蔽眾星示盈缺，</span></p>
@@ -395,32 +466,23 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0267c26–0268a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 34/43 · quyển 50 · văn xuôi
+### Đoạn 34/42 · quyển 50 · kệ tụng, 83 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">眾生見者煩惱滅。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0268a08–0268a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Ví như hư không khắp mười phương<br>Hoặc sắc phi sắc, hữu phi sắc<br>Tam thế chúng sanh: thân, quốc độ<br>Ở khắp không biên tế như vậy<br>Cũng thế, chơn thân của chư Phật<br>Tất cả pháp giới đều khắp cả<br>Chẳng thể thấy được, chẳng lấy được<br>Vì độ chúng sanh mà hiện thân<br>Ví như hư không chẳng lấy được <em>(… còn 74 câu, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0268a08–0268a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 35/43 · quyển 50 · kệ tụng, 82 câu
+### Đoạn 35/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">昇【大】，升【宋】【元】【明】</span></p>
-<p class="viet">Ví như hư không khắp mười phương<br>Hoặc sắc phi sắc, hữu phi sắc<br>Tam thế chúng sanh: thân, quốc độ<br>Ở khắp không biên tế như vậy<br>Cũng thế, chơn thân của chư Phật<br>Tất cả pháp giới đều khắp cả<br>Chẳng thể thấy được, chẳng lấy được<br>Vì độ chúng sanh mà hiện thân<br>Ví như hư không chẳng lấy được <em>(… còn 73 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0268a17–0268a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 36/43 · quyển 51 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">大方廣佛華嚴經卷第五十一</span></p>
-<p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát lại nói với chư Bồ Tát:</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát phải biết như thế nào về âm thanh của Ðức Như Lai Ðẳng Chánh Giác?</p>
+<p class="hanviet"><span class="han">如來出現品第三十七之二</span></p>
 <p class="viet">Ðại Bồ Tát phải biết âm thanh của Ðức Như Lai là đến khắp tất cả, khắp đến vô lượng âm thanh.</p>
 <p class="viet">Phải biết âm thanh của Ðức Như Lai, tùy tâm sở thích của thính giả đều làm cho họ hoan hỷ, vì thuyết pháp minh liễu.</p>
-<p class="viet">Phải biết âm thanh của Ðức Như Lai, tùy tín giải của thính giả đều làm cho họ hoan hỉ, vì tâm được thanh lương. <em>(… còn 19 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0268a20–0268c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Phải biết âm thanh của Ðức Như Lai, tùy tín giải của thính giả đều làm cho họ hoan hỉ, vì tâm được thanh lương.</p>
+<p class="viet">Phải biết âm thanh của Ðức Như Lai giáo hóa chẳng lỗi thời, vì người đáng được nghe thời đều được nghe. <em>(… còn 18 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0268a23–0268c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -443,6 +505,13 @@ Các mục kinh liệt kê (theo bản Việt):
 
 Các mục kinh liệt kê (theo bản Việt):
 
+1. Một là âm thanh nói: "Mọi người nên biết Sơ thiền an lạc, rời những lỗi dục nhiễm vượt khỏi cõi dục". Chúng sanh nghe rồi tự nhiên được thành tựu Sơ thiền, bỏ thân cõi dục sanh lên Phạm Thiên.
+2. Hai là âm thanh nói: "Mọi người nên biết Nhị thiền an lạc không giác không quán vượt hơn Phạm Thiên". Chúng sanh nghe xong tự nhiên được thành tựu Nhị thiền, bỏ thân Phạm Thiên sanh lên Quang Âm Thiên.
+3. Ba là âm thanh nói: "Mọi người nên biết Tam thiền an lạc không lỗi lầm vượt hơn Quang Âm Thiên". Chúng sanh nghe xong tự nhiên được thành tựu Tam thiền, bỏ thân Quang Âm Thiên sanh lên Biến Tịnh Thiên.
+4. Bốn là âm thanh nói: "Mọi người nên biết Tứ thiền tịch tịnh hơn Biến Tịnh Thiên". Chúng sanh nghe xong tự nhiên được thành tựu Tứ thiền, bỏ Biến Tịnh Thiên sanh lên Quảng Quả Thiên.
+
+Các mục kinh liệt kê (theo bản Việt):
+
 1. Cũng vậy âm thanh của Ðức Như Lai, không chủ không làm, không có phân biệt, chẳng phải nhập chẳng phải xuất, chỉ từ pháp lực công đức của Như Lai phát sanh bốn thứ âm thanh quảng đại:
 2. Một là âm thanh nói: "Ðại chúng nên biết tất cả hành pháp đều là khổ. Những là địa ngục là khổ, súc sanh là khổ, ngạ quỷ là khổ, không phước đức là khổ, chấp ngã ngã sở là khổ, tạo những ác hạnh là khổ. Muốn sanh cõi trời hay nhơn gian phải gieo căn lành sanh trong nhơn thiên rời khỏi các chỗ nạn". Chúng sanh nghe xong bỏ lìa điên đảo tu những hạnh lành, rời khỏi những chỗ nạn mà sanh trong nhơn thiên.
 3. Hai là âm thanh nói: "Ðại chúng nên biết tất cả hành pháp tràn đầy những khổ như hòn sắt nóng, hành pháp vô thường là pháp diệt mất. Niết Bàn tịch tịnh vô vi an lạc lìa xa khốn khổ, tiêu sạch nhiệt não". Chúng sanh nghe xong siêng tu pháp lành, nơi Thanh Văn thừa được tùy thuận âm thanh nhẫn.
@@ -451,38 +520,12 @@ Các mục kinh liệt kê (theo bản Việt):
 
 Các mục kinh liệt kê (theo bản Việt):
 
-1. Một là âm thanh nói:
-2. "Ðại chúng nên biết tất cả hành pháp đều là khổ. Những là địa ngục là khổ
-3. súc sanh là khổ
-4. ngạ quỷ là khổ
-5. không phước đức là khổ
-6. chấp ngã ngã sở là khổ
-7. tạo những ác hạnh là khổ. Muốn sanh cõi trời hay nhơn gian phải gieo căn lành sanh trong nhơn thiên rời khỏi các chỗ nạn". Chúng sanh nghe xong bỏ lìa điên đảo tu những hạnh lành
-8. rời khỏi những chỗ nạn mà sanh trong nhơn thiên.
+1. Một là âm thanh nói: "Ðại chúng nên biết tất cả hành pháp đều là khổ. Những là địa ngục là khổ, súc sanh là khổ, ngạ quỷ là khổ, không phước đức là khổ, chấp ngã ngã sở là khổ, tạo những ác hạnh là khổ. Muốn sanh cõi trời hay nhơn gian phải gieo căn lành sanh trong nhơn thiên rời khỏi các chỗ nạn". Chúng sanh nghe xong bỏ lìa điên đảo tu những hạnh lành, rời khỏi những chỗ nạn mà sanh trong nhơn thiên.
+2. Hai là âm thanh nói: "Ðại chúng nên biết tất cả hành pháp tràn đầy những khổ như hòn sắt nóng, hành pháp vô thường là pháp diệt mất. Niết Bàn tịch tịnh vô vi an lạc lìa xa khốn khổ, tiêu sạch nhiệt não". Chúng sanh nghe xong siêng tu pháp lành, nơi Thanh Văn thừa được tùy thuận âm thanh nhẫn.
+3. Ba là âm thanh nói: "Ðại chúng nên biết Thanh Văn thừa do lời người khác mà được tỏ ngộ, trí huệ hẹp kém. lại có Ðộc Giác thừa tỏ ngộ chẳng do thầy, đại chúng nên học". Những người thích thắng đạo nghe lời này xong liền bỏ Thanh Văn thừa mà tu Ðộc Giác thừa.
+4. Bốn là âm thanh nói: "Ðại chúng nên biết hơn hàng Nhị thừa còn có thắng đạo gọi là Ðại thừa, là chỗ tu hành của Bồ Tát thuận sáu môn Ba la mật, chẳng dứt hạnh Bồ Tát, chẳng bỏ tâm Bồ Ðề, ở vô lượng sanh tử mà chẳng mỏi nhàm, hơn hàng Nhị thừa, gọi là Ðại thừa, là Ðệ nhứt thừa, là Thắng thừa, là Tối thắng thừa, là Thượng thừa, là Vô thượng thừa, là thừa lợi ích tất cả chúng sanh". Nếu có chúng sanh nào lòng tin hiểu rộng lớn, căn khí mạnh lẹ, đời trước gieo căn lành, được thần lực của Ðức Như Lai gia hộ, có chí nguyện thù thắng mong cầu Phật quả, nghe lời này xong liền phát tâm Bồ Ðề.
 
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Bốn là âm thanh nói:
-2. "Ðại chúng nên biết hơn hàng Nhị thừa còn có thắng đạo gọi là Ðại thừa
-3. là chỗ tu hành của Bồ Tát thuận sáu môn Ba la mật
-4. chẳng dứt hạnh Bồ Tát
-5. chẳng bỏ tâm Bồ Ðề
-6. ở vô lượng sanh tử mà chẳng mỏi nhàm
-7. hơn hàng Nhị thừa
-8. gọi là Ðại thừa
-9. là Ðệ nhứt thừa
-10. là Thắng thừa
-11. là Tối thắng thừa
-12. là Thượng thừa
-13. là Vô thượng thừa
-14. là thừa lợi ích tất cả chúng sanh". Nếu có chúng sanh nào lòng tin hiểu rộng lớn
-15. căn khí mạnh lẹ
-16. đời trước gieo căn lành
-17. được thần lực của Ðức Như Lai gia hộ
-18. có chí nguyện thù thắng mong cầu Phật quả
-19. nghe lời này xong liền phát tâm Bồ Ðề.
-
-### Đoạn 37/43 · quyển 51 · văn xuôi
+### Đoạn 36/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
@@ -502,50 +545,53 @@ Các mục kinh liệt kê (theo bản Việt):
 5. liền bỏ những sự dục lạc trong Thiên cung
 6. cùng nhau đến chỗ Thiên Vương cầu pháp tu hành.
 
-### Đoạn 38/43 · quyển 51 · văn xuôi
+### Đoạn 37/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
 <p class="viet">Vô số chúng sanh được nghe âm thanh này đều rất hoan hỷ siêng tu pháp lành. Ðều ở nơi tự thừa mà cầu xuất ly. Những là hoặc tu Thanh Văn thừa, hoặc tu Ðộc Giác thừa, hoặc tu Bồ Tát vô thượng Ðại thừa. nhưng âm thanh của Như Lai vẫn không trụ phương sở, không có ngôn thuyết.</p>
 <p class="viet">Ðây là tướng thứ ba của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như Tự Tại Thiên Vương có thiên thể nữ tên là Thiện Khẩu. Nơi miệng Thiên nữ này phát ra một âm thanh hay hòa cùng với trăm ngàn thứ nhạc, trong mỗi thứ nhạc lại có trăm ngàn âm thanh sai khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như Tự Tại Thiên Vương có thiên thể nữ tên là Thiện Khẩu. Nơi miệng Thiên nữ này phát ra một âm thanh hay hòa cùng với trăm ngàn thứ nhạc, trong mỗi thứ nhạc lại có trăm ngàn âm thanh sai khác. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0269a07–0269a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 39/43 · quyển 51 · văn xuôi
+### Đoạn 38/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng thứ tư của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như Ðai Phạm Thiên Vương trụ nơi Phạm cung xuất Phạ âm thanh, tất cả Phạm chúng đều đều đựơc nghe, mà âm thanh đó chẳng ra ngoài Phạm chúng. Chư Phạm chúng mỗi đều tự nghỉ Ðai Phạm Thiên Vương riêng nói với tôi.</p>
-<p class="viet">Diệu âm của đưc Như Lai cũng như vậy, chúng hội trong đạo tràng đều được nghe, mà âm thanh đó chẳng ra ngoài chúng hội. Vì người căn chưa thành thục thời chẳng nên nghe. Những người được nghe, mỗi mỗi đều tự nghĩ: Ðức Như Lai Thế Tôn riêng vì tôi mà nói. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Diệu âm của đưc Như Lai cũng như vậy, chúng hội trong đạo tràng đều được nghe, mà âm thanh đó chẳng ra ngoài chúng hội. Vì người căn chưa thành thục thời chẳng nên nghe. Những người được nghe, mỗi mỗi đều tự nghĩ: Ðức Như Lai Thế Tôn riêng vì tôi mà nói.</p>
+<p class="viet">Chư Phật tử! Âm thanh của Ðức Như Lai không xuất không trụ, mà có thể thành tựu tất cả Phật sự.</p>
+<p class="viet">Ðây là tướng thứ năm của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0269a22–0269b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 40/43 · quyển 51 · văn xuôi
+### Đoạn 39/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Ðây là tướng thứ sáu của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như A Na Bà Ðạt Ða Long Vương nổi mây dầy mưa khắp Diêm Phù Ðề. Cây trái lúa mạ đều được sanh trưởng, sông rạch ao suối đều tràn đầy. Nước mưc này chẳng từ thân Long Vương chảy ra, mà có thể thành tựu những việc lợi ích như trên.</p>
-<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác nổi mây đại bi khắp mười phương cõi, khắp rưới pháp cam lồ vô thượng, khiến chúng sanh đều hoan hỷ, thêm lớn pháp lành, viên mãn các thừa. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác nổi mây đại bi khắp mười phương cõi, khắp rưới pháp cam lồ vô thượng, khiến chúng sanh đều hoan hỷ, thêm lớn pháp lành, viên mãn các thừa.</p>
+<p class="viet">Âm thanh của Như Lai chẳng từ ngoài lại, chẳng từ trong ra, mà có thể lợi ích tất cả chúng sanh.</p>
+<p class="viet">Ðây là tướng thứ bảy của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như Ma Na Tư Long Vương muốn làm mưa nhưng chưa tiện mưa liền. Trước kéo mây trùm khắp hư không ngưng đình bảy ngày, chờ các chúng sanh làm việc xong, vì đại Long Vương đó có tâm từ bi chẳng muốn chúng sanh bị não loạn. Quá bảy ngày Long Vương mới mưa nhỏ thấm ướt cả đại địa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0269b07–0269b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 41/43 · quyển 51 · văn xuôi
+### Đoạn 40/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Lại nữa, chư Phật tử! Ví như Ma Na Tư Long Vương muốn làm mưa nhưng chưa tiện mưa liền. Trước kéo mây trùm khắp hư không ngưng đình bảy ngày, chờ các chúng sanh làm việc xong, vì đại Long Vương đó có tâm từ bi chẳng muốn chúng sanh bị não loạn. Quá bảy ngày Long Vương mới mưa nhỏ thấm ướt cả đại địa.</p>
-<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác sắp ban pháp vũ nhưng chưa tiện ban liền, trước nổi pháp vân thành thục chúng sanh, vì muốn lòng họ chẳng kinh sợ. Chờ lúc họ đã thành thục mới ban pháp vũ cam lồ, diễn nói pháp lành thậm thâm vi diệu, lần lần làm cho họ đầy đủ pháp vị vô thượng nhứt thiết chủng trí của Như Lai. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác sắp ban pháp vũ nhưng chưa tiện ban liền, trước nổi pháp vân thành thục chúng sanh, vì muốn lòng họ chẳng kinh sợ. Chờ lúc họ đã thành thục mới ban pháp vũ cam lồ, diễn nói pháp lành thậm thâm vi diệu, lần lần làm cho họ đầy đủ pháp vị vô thượng nhứt thiết chủng trí của Như Lai.</p>
+<p class="viet">Ðây là tướng thứ tám của âm thanh Như Lai chư đại Bồ Tát phải biết như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như trong biển có đại Long Vương tên là Ðại Trang Nghiêm, lúc ở trong đại hải tuôn mưa, hoặc mưa mười thứ trang nghiêm, hoặc trăm, hoặc ngàn, hoặc trăm ngàn thứ trang nghiêm nước vẫn không sai khác chỉ do sức bất tư nghì của Long Vương khiến những thứ trang nghiêm nhẫn đến có trăm ngàn vô lượng thứ sai khác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0269b17–0269b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 42/43 · quyển 51 · văn xuôi
+### Đoạn 41/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Cũng vậy, Ðức Như Lai Ðẳng Chánh Giác lúc vì chúng sanh thuyết pháp, hoặc dùng mười thứ âm thanh để thuyết, hoặc dùng trăm ngàn, hoặc dùng tám vạn bốn ngàn âm thanh để nói tám vạn bốn ngàn hạnh. Nhẫn đến hoặc dùng vô lượng trăm ngàn ức na do tha âm thanh thuyết pháp sai khác, làm cho người nghe đều sanh lòng vui mừng. Âm thanh của Như Lai vẫn không phân biệt, chỉ do chư Phật nơi thậm thâm pháp giới viên mãn thanh tịnh hay tùy theo sở nghi của căn khí chúng sanh mà phát ra nhiều thứ ngôn âm đều làm cho hoan hỷ cả. <em>(… còn 20 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ðây là tướng thứ chín của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
+<p class="viet">Lại nữa, chư Phật tử! Ví như Ta Kiệt La Long Vương muốn hiện sức đại tự tại làm lợi ích chúng sanh đều khiến vui mừng, từ tứ châu thiên hạ nhẫn đến Tha Hóa Tự Tại Thiên, nổi lưới đại vân giăng khắp mọi nơi, đại vân có vô lượng sắc tướng sai khác: hoặc màu sáng chói như vàng diêm phù đàn, như tỳ lưu ly, như bạch ngân, như pha lê, như mã não, như xích chơn châu, như nước trong sạch, như các thứ đồ trang nghiêm, hoặc màu sáng chói như mâu tát la, như thắng tạng, như vô lượng hương, như vô cấu y. Mây lớn đã giăng khắp rồi phát ra nhiều thứ điển quang đủ màu. Mây màu vàng diêm phù đàn phát ra điển quang màu lưu ly, mây màu lưu ly phát ra điển quang màu vàng, mây màu pha lê phát ra điển quang màu bạch ngân, mây màu bạch ngân phát ra điển quang màu pha lê, nhẫn đến mây màu nước trong phát ra điển quang màu các thứ đồ trang nghiêm, mây màu các thứ đồ trang nghiêm phát ra điển quang màu nước trong, mây nhiều màu phát ra điển quang một màu, mây một màu phát ra điển quang nhiều màu. <em>(… còn 23 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0269b29–0270b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -628,27 +674,19 @@ Các mục kinh liệt kê (theo bản Việt):
 9. tiếng tam muội vô tận tạng
 10. tiếng tam muội bất hoại giải thoát lực.
 
-### Đoạn 43/43 · quyển 51 · văn xuôi
+### Đoạn 42/42 · quyển 51 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「復次，佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðức Như Lai Ðẳng Chánh Giác, tâm của Ngài bình đẳng, nơi pháp không lẫn tiếc, chỉ vì chúng sanh căn dục chẳng đồng nên ban pháp vũ thị hiện có sai khác.</p>
-<p class="viet">Ðây là tướng thứ mười của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy.</p>
-<p class="viet">Lại nữa, chư Phật tử! Phải biết âm thanh của Ðức Như Lai có mười thứ vô lượng:</p>
-<p class="viet">Một là như hư không giới vô lượng, vì đến tất cả chỗ.</p>
-<p class="viet">Hai là như pháp giới vô lượng, vì không chỗ nào chẳng khắp. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Ba là như chúng sanh giới vô lượng, vì khiến tất cả tâm hoan hỷ.</p>
+<p class="viet">Bốn là như các nghiệp vô lượng, vì nói quả báo của nghiệp.</p>
+<p class="viet">Năm là như phiền não vô lượng, vì đều làm cho trừ diệt.</p>
+<p class="viet">Sáu là như ngôn âm của chúng sanh vô lượng, vì tùy theo sự hiểu biết mà làm cho được nghe.</p>
+<p class="viet">Bảy là như dục giải của chúng sanh vô lượng, vì khắp quán sát cứu độ.</p>
+<p class="viet">Tám là như tam thế vô lượng, vì vô biên tế.</p>
+<p class="viet">Chín là như trí huệ vô lượng, vì phân biệt tất cả. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0270c01–0270c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Lại nữa, chư Phật tử! Phải biết âm thanh của Ðức Như Lai có mười thứ vô lượng:
-2. Một là như hư không giới vô lượng, vì đến tất cả chỗ.
-3. Hai là như pháp giới vô lượng, vì không chỗ nào chẳng khắp.
-4. Ba là như chúng sanh giới vô lượng, vì khiến tất cả tâm hoan hỷ.
-5. Bốn là như các nghiệp vô lượng, vì nói quả báo của nghiệp.
-6. Năm là như phiền não vô lượng, vì đều làm cho trừ diệt.
-7. Sáu là như ngôn âm của chúng sanh vô lượng, vì tùy theo sự hiểu biết mà làm cho được nghe.
 
 <!-- VIETLAI:END -->
 
@@ -664,7 +702,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 50, 51)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 50</div><div class="kinh-body">
 <p class="viet">37. PHẨM NHƯ LAI XUẤT HIỆN THỨ BA MƯƠI BẢY</p>
 <p class="viet">(Hán Bộ Từ Ðầu Quyển 50 Ðến Hết Quyển 52)</p>
 <p class="viet">Bấy giờ Ðức Thế Tôn từ trong tướng bạch hào giữa chặng mày, phóng đại quang minh tên là Như Lai xuất hiện. Có vô lượng trăm ngàn ức na do tha a tăng kỳ quang minh làm quyến thuộc. Quang minh đó chiếu khắp mười phương tất cả thế giới tận hư không pháp giới, hữu nhiễu bảy vòng, hiển hiện Như Lai vô lượng tự tại, giác ngộ vô số chúng Bồ Tát, chấn động tất cả thập phương thế giới, trừ diệt tất cả khổ ác đạo, chói che tất cả cung điện ma, hiển thị tất cả chư Phật Như Lai ngồi tòa Bồ Ðề thành Ðẳng Chánh Giác và cùng tất cả đạo tràng chúng hội. Quang minh đó làm những sự như vậy rồi trở lại hữu nhiễu chúng Bồ Tát nhập vào đảnh đầu của Như Lai Tánh Khởi Diệu Ðức Bồ Tát.</p>
@@ -1121,8 +1159,10 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Người cầu đều toại theo sở thích</p>
 <p class="viet">Chúng sanh không tin chẳng thấy Phật</p>
 <p class="viet">Chẳng phải Thiện Thệ quên bỏ họ.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 51</div><div class="kinh-body">
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát lại nói với chư Bồ Tát:</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát phải biết như thế nào về âm thanh của Ðức Như Lai Ðẳng Chánh Giác?</p>
 <p class="viet">Ðại Bồ Tát phải biết âm thanh của Ðức Như Lai là đến khắp tất cả, khắp đến vô lượng âm thanh.</p>
@@ -1206,7 +1246,12 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bốn là như các nghiệp vô lượng, vì nói quả báo của nghiệp.</p>
 <p class="viet">Năm là như phiền não vô lượng, vì đều làm cho trừ diệt.</p>
 <p class="viet">Sáu là như ngôn âm của chúng sanh vô lượng, vì tùy theo sự hiểu biết mà làm cho được nghe.</p>
-<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a></span>
+<p class="viet">Bảy là như dục giải của chúng sanh vô lượng, vì khắp quán sát cứu độ.</p>
+<p class="viet">Tám là như tam thế vô lượng, vì vô biên tế.</p>
+<p class="viet">Chín là như trí huệ vô lượng, vì phân biệt tất cả.</p>
+<p class="viet">Mười là như Phật cảnh giới vô lượng, vì nhập Phật pháp giới.</p>
+<p class="viet">Chư Phật tử! Âm thanh của Ðức Như Lai Ðẳng Chánh Giác thành tựu vô số vô lượng như vậy, chư đại Bồ Tát phải biết như vậy.</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
 <p class="han">大方廣佛華嚴經卷第五十</p>
@@ -1553,25 +1598,25 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">非是善逝心棄捨。</p>
 <p class="han">大方廣佛華嚴經卷第五十</p>
 <p class="han">𤻲</p>
-<p class="han">第【大】，〔－〕【聖】</p>
-<p class="han">（于闐…譯）十二字【大】，新譯【聖】</p>
-<p class="han">一【大】，〔－〕【宮】</p>
-<p class="han">震【大】，振【聖】</p>
-<p class="han">昇【大】，升【宋】【元】【明】</p>
-<p class="han">礙【大】，破【聖】</p>
-<p class="han">法【大】，法輪【明】【宮】</p>
-<p class="han">諭【大】＊，喻【宋】【元】【明】【宮】＊</p>
-<p class="han">謂【大】，說【聖】</p>
-<p class="han">句【大】，向【聖】</p>
-<p class="han">于【大】，於【明】</p>
-<p class="han">大【大】，〔－〕【聖】</p>
-<p class="han">相【大】，際【宮】</p>
-<p class="han">蒙【大】，家【聖】</p>
-<p class="han">辦【CB】【宋】【元】【明】【宮】，辨【大】</p>
-<p class="han">耀【大】，曜【宮】</p>
-<p class="han">鍊【大】，練【宮】【聖】</p>
-<p class="han">亦復【CB】【麗-CB】，復亦【大】(cf.K08n0080_p0738a21)己【CB】【磧-CB】，已【大】【麗-CB】(cf.Q08_p0099b17)後【CB】【麗-CB】【磧-CB】，從【大】(cf.K08n0080_p0739c18;Q08_p0100a18)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">大方廣佛華嚴經卷第五十一</p>
 <p class="han">于闐國[＊]三藏實叉難陀[＊]奉制譯</p>
 <p class="han">如來出現品第三十七之二</p>

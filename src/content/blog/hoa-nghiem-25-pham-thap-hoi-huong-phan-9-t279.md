@@ -73,25 +73,25 @@ Với người trẻ, đây là một lời nhắc dễ áp dụng: không cần
 <!-- VIETLAI:START -->
 ## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ trách (quyển 31, 32, 33, CBETA T10 no. 279, 0169c10–0177b07), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
+Phần này đi lần lượt qua **toàn bộ 34 đoạn kinh** mà bài phụ trách (quyển 31, 32, 33, CBETA T10 no. 279, 0169c10–0177b07), theo đúng thứ tự trong kinh. Mỗi đoạn ghi câu Hán then chốt và lời kinh bản Việt của Hòa thượng Thích Trí Tịnh; đoạn dài chỉ trích phần mở đầu, nguyên văn đầy đủ nằm trong khối **Toàn văn** cuối bài.
 
-### Đoạn 1/37 · quyển 31 · văn xuôi
+### Đoạn 1/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，金剛幢菩薩承佛神力，普觀十方而說頌言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Bấy giờ Kim Cang Tràng Bồ Tát thừa thần lực của Phật, quan sát khắp mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0169c10–0169c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 2/37 · quyển 31 · văn xuôi
+### Đoạn 2/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">靡不修行皆了達。</span></p>
-<p class="viet">Bấy giờ Kim Cang Tràng Bồ Tát thừa thần lực của Phật, quan sát khắp mười phương rồi nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0169c21–0170a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 3/37 · quyển 31 · văn xuôi
+### Đoạn 3/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">能令平等入一念，</span></p>
@@ -99,7 +99,7 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170a03–0170a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/37 · quyển 31 · văn xuôi
+### Đoạn 4/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">普遍世間無暫已。</span></p>
@@ -107,7 +107,7 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170a14–0170a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/37 · quyển 31 · văn xuôi
+### Đoạn 5/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">普放無量大光明，</span></p>
@@ -115,7 +115,7 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170a25–0170b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 6/37 · quyển 31 · văn xuôi
+### Đoạn 6/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">亦能解了勤修習。</span></p>
@@ -123,7 +123,7 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170b07–0170b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 7/37 · quyển 31 · văn xuôi
+### Đoạn 7/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">無量無邊等法界，</span></p>
@@ -131,7 +131,7 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170b18–0170b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 8/37 · quyển 31 · văn xuôi
+### Đoạn 8/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">一切悉知無不盡。</span></p>
@@ -139,7 +139,7 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170b29–0170c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 9/37 · quyển 31 · văn xuôi
+### Đoạn 9/34 · quyển 31 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">入一切法亦平等，</span></p>
@@ -147,31 +147,15 @@ Phần này đi lần lượt qua **toàn bộ 37 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0170c11–0170c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/37 · quyển 31 · văn xuôi
+### Đoạn 10/34 · quyển 31 · kệ tụng, 208 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">及以一切佛智慧。</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0170c22–0170c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 11/37 · quyển 31 · kệ tụng, 208 câu
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">【版本記錄】發行日期：</span></p>
 <p class="viet">Ðấng Vô thượng ở khắp mười phương<br>Chẳng hề dám sanh tâm khinh mạn<br>Tùy thuận công đức của Phật tu<br>Và cũng cung kính sanh tôn trọng.<br>Ðã tu tất cả những công đức<br>Chẳng vì tự mình và người khác<br>Thường dùng tâm thắng giải tối thượng<br>Lợi ích chúng sanh nên hồi hướng<br>Chưa từng tạm khởi lòng cao mạn <em>(… còn 199 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0170c27–0171a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0170c22–0171a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 12/37 · quyển 32 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Bực đại Bồ Tát này lấy pháp thí làm đầu, phát sanh tất cả pháp lành thanh tịnh, nhiếp thọ xu hướng tâm Nhứt thiết trí, nguyện lực thù thắng rốt ráo kiên cố càng thêm thành tựu, đủ oai đức lớn, nương thiện tri thức, lòng không dua dối, tư duy quan sát môn Nhứt thiết trí vô biên cảnh giới. Ðem thiện căn này hồi hướng như vầy!</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0171a07–0171a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 13/37 · quyển 32 · văn xuôi
+### Đoạn 11/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
@@ -202,12 +186,12 @@ Các mục kinh liệt kê (theo bản Việt):
 19. phạm hạnh vô loạn
 20. phạm hạnh vô sân.
 
-### Đoạn 14/37 · quyển 32 · văn xuôi
+### Đoạn 12/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Tại sao vậy?</p>
-<p class="viet">Vì đại Bồ Tát nếu tự mình ở nơi phạm hạnh chẳng được thanh tịnh thời không thể làm người khác thanh tịnh, nếu có thối chuyển thời không thể làm người khác chẳng thối chuyển, nếu có lỗn hư thời không thể làm người khác không lỗi hư, nếu có xa lìa thời không thể làm người khác thường chẳng lìa, nếu có giải đãi thời không thể làm người khác chẳng giải đãi, chẳng tin chắc thời không thể làm người khác tin chắc, nếu chẳng an trụ thời không thể làm người khác an trụ, nếu chẳng chứng nhập thời không thể làm người khác chứng nhập, nếu có buông bỏ thời không thể làm người khác chẳng buông bỏ, nhẫn đến tự mình đối với phạm hạnh nếu có tán động thời không thể làm cho tâm người khác chẳng tán động. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<p class="viet">Vì đại Bồ Tát nếu tự mình ở nơi phạm hạnh chẳng được thanh tịnh thời không thể làm người khác thanh tịnh, nếu có thối chuyển thời không thể làm người khác chẳng thối chuyển, nếu có lỗn hư thời không thể làm người khác không lỗi hư, nếu có xa lìa thời không thể làm người khác thường chẳng lìa, nếu có giải đãi thời không thể làm người khác chẳng giải đãi, chẳng tin chắc thời không thể làm người khác tin chắc, nếu chẳng an trụ thời không thể làm người khác an trụ, nếu chẳng chứng nhập thời không thể làm người khác chứng nhập, nếu có buông bỏ thời không thể làm người khác chẳng buông bỏ, nhẫn đến tự mình đối với phạm hạnh nếu có tán động thời không thể làm cho tâm người khác chẳng tán động. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0171b09–0171c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -224,14 +208,6 @@ Các mục kinh liệt kê (theo bản Việt):
 9. nếu có buông bỏ thời không thể làm người khác chẳng buông bỏ
 10. nhẫn đến tự mình đối với phạm hạnh nếu có tán động thời không thể làm cho tâm người khác chẳng tán động.
 
-### Đoạn 15/37 · quyển 32 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Nguyện tôi có thể vì tất cả chúng sanh diễn nói chánh pháp của tam thế Chư Phật, đối với sự sanh khởi của mỗi mỗi pháp, nghĩa lý của mỗi mỗi pháp, danh ngôn của mỗi mỗi pháp, an lập của mỗi mỗi pháp, giải thuyết của mỗi mỗi pháp, hiển thị của mỗi mỗi pháp, môn hộ của mỗi mỗi pháp, ngộ nhập của mỗi mỗi pháp, quan sát của mỗi mỗi pháp, phận vị của mỗi mỗi pháp, tôi đều được vô biên vô tận pháp tạng, được vo sở úy, đủ tứ biện tài vì chúng sanh mà phân biệt giải thuyết vô cùng vô tận suốt thuở vị lai. Như thế là vì muốn cho tất cả chúng sanh lập chí nguyện thù thắng phát sanh biện tài vô ngại không sai lầm, đều được hoan hỷ, đều được thành tựu trí huệ tùy theo tiếng của các loài mà diễn thuyết không dứt. Vì muốn cho tất cả chúng sanh tin chắc vui mừng trụ Nhứt thiết trí, biết rõ các pháp không còn mê lầm, tự nghĩ rằng: Tôi sẽ ở khắp tất cả thế giới vì chúng sanh mà siêng năng tu tập, được thân vô lượng tự tại khắp pháp giới, được tâm vô lượng quảng đại khắp pháp giới, được đủ âm thanh vô lượng thanh tịnh khắp pháp giới, hiện đạo tràng vô lượng khắp pháp giới, tu hạnh Bồ Tát vô lượng khắp pháp giới, được an trụ bực Bồ Tát vô lượng khắp pháp giới, chứng đức bình đẳng vô lượng của Bồ Tát khắp pháp giới, học pháp Bồ Tát vô lượng khắp pháp giới, trụ hạnh Bồ Tát vô lượng khắp pháp giới, nhập hồi hướng Bồ Tát vô lượng khắp pháp giới. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0171c05–0171c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Nguyện tôi có thể vì tất cả chúng sanh diễn nói chánh pháp của tam thế Chư Phật, đối với sự sanh khởi của mỗi mỗi pháp, nghĩa lý của mỗi mỗi pháp, danh ngôn của mỗi mỗi pháp, an lập của mỗi mỗi pháp, giải thuyết của mỗi mỗi pháp, hiển thị của mỗi mỗi pháp, môn hộ của mỗi mỗi pháp, ngộ nhập của mỗi mỗi pháp, quan sát của mỗi mỗi pháp, phận vị của mỗi mỗi pháp, tôi đều được vô biên vô tận pháp tạng, được vo sở úy, đủ tứ biện tài vì chúng sanh mà phân biệt giải thuyết vô cùng vô tận suốt thuở vị lai. Như thế là vì muốn cho tất cả chúng sanh lập chí nguyện thù thắng phát sanh biện tài vô ngại không sai lầm, đều được hoan hỷ, đều được thành tựu trí huệ tùy theo tiếng của các loài mà diễn thuyết không dứt. Vì muốn cho tất cả chúng sanh tin chắc vui mừng trụ Nhứt thiết trí, biết rõ các pháp không còn mê lầm, tự nghĩ rằng:
@@ -247,7 +223,17 @@ Các mục kinh liệt kê (theo bản Việt):
 11. trụ hạnh Bồ Tát vô lượng khắp pháp giới
 12. nhập hồi hướng Bồ Tát vô lượng khắp pháp giới.
 
-### Đoạn 16/37 · quyển 32 · văn xuôi
+### Đoạn 13/34 · quyển 32 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Trên đây là đại Bồ Tát đem các thiện căn để hồi hướng, vì muốn cho chúng sanh đều được thành tựu Nhứt thiết trí.</p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn hồi hướng như vầy:</p>
+<p class="viet">Vì muốn thấy vô lượng Chư Phật khắp pháp giới, vì điều phục vô lượng chúng sanh khắp pháp giới, vì trụ trì vô lượng cõi Phật khắp pháp giới, vì chứng vô lượng trí Bồ Tát khắp pháp giới, vì được vô úy vô lượng khắp pháp giới, vì thành vô lượng đà la ni của Bồ Tát khắp pháp giới, vì được an trụ vô lượng bất tư nghì của Bồ Tát khắp pháp giới, vì đủ vô lượng công đức khắp pháp giới, vì đầy vô lượng thiện căn lợi ích chúng sanh khắp pháp giới.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0171c05–0171c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 14/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
@@ -279,7 +265,7 @@ Các mục kinh liệt kê (theo bản Việt):
 19. thiện căn hồi hướng cũng vậy
 20. làm cho các Bồ Tát chẳng mất hư những hạnh thanh tịnh.
 
-### Đoạn 17/37 · quyển 32 · văn xuôi
+### Đoạn 15/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
@@ -288,65 +274,226 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0172a09–0172a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 18/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện đem thiện căn này phụng thờ thiện căn Chư Phật, chư Bồ Tát đều hoan hỷ.
+2. Nguyện do thiện căn này mau được vào Nhứt thiết trí.
+3. Nguyện do thiện căn này tu Nhứt thiết trí khắp tất cả mọi nơi.
+4. Nguyện do thiện căn này mà tất cả chúng sanh thường được qua thấy tất cả Chư Phật.
+5. Nguyện do tất cả này mà tất cả chúng sanh thường được thấy Chư Phật và hay làm Phật sự.
+6. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, đối với những Phật sự chẳng sanh lòng lười trễ.
+7. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật lòng thanh tịnh hoan hỷ không thối chuyển.
+8. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, lòng khéo hiểu rõ.
+9. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, chẳng sanh lòng chấp trước.
+10. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, thấu suốt vô ngại.
+11. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, thành hạnh Phổ Hiền.
+12. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật hiện ra trước không lúc nào tạm bỏ.
+13. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, phát sanh vô lượng thần lực của Bồ Tát.
+14. Nguyện do thiện căn này làm cho tất cả chúng sanh thường được thấy Phật, nơi tất cả pháp trọn không quên mất.
+
+### Đoạn 16/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem những thiện căn hồi hướng như vầy:</p>
+<p class="viet">Hồi hướng như tánh vô khởi của pháp giới. Hồi hướng như tánh căn bổn của pháp giới. Hồi hướng như tự thể tánh của pháp giới. Hồi hướng như tánh vô sở y của pháp giới. Hồi hướng như tánh không quên mất của pháp giới. Hồi hướng như tánh không vô tánh của pháp giới. Hồi hướng như tánh tịch tịnh của pháp giới. Hồi hướng như tánh vô xứ sở của pháp giới. Hồi hướng như tánh không hiên động của pháp giới. Hồi hướng như tánh vô sai biệt của pháp giới.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0172a24–0172b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 19/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Hồi hướng như tánh vô khởi của pháp giới.
+2. Hồi hướng như tánh căn bổn của pháp giới.
+3. Hồi hướng như tự thể tánh của pháp giới.
+4. Hồi hướng như tánh vô sở y của pháp giới.
+5. Hồi hướng như tánh không quên mất của pháp giới.
+6. Hồi hướng như tánh không vô tánh của pháp giới.
+7. Hồi hướng như tánh tịch tịnh của pháp giới.
+8. Hồi hướng như tánh vô xứ sở của pháp giới.
+9. Hồi hướng như tánh không hiên động của pháp giới.
+10. Hồi hướng như tánh vô sai biệt của pháp giới.
+
+### Đoạn 17/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Hồi hướng như tánh vô khởi của pháp giới. Hồi hướng như tánh căn bổn của pháp giới. Hồi hướng như tự thể tánh của pháp giới. Hồi hướng như tánh vô sở y của pháp giới. Hồi hướng như tánh không quên mất của pháp giới. Hồi hướng như tánh không vô tánh của pháp giới. Hồi hướng như tánh tịch tịnh của pháp giới. Hồi hướng như tánh vô xứ sở của pháp giới. Hồi hướng như tánh không hiên động của pháp giới. Hồi hướng như tánh vô sai biệt của pháp giới. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem pháp thí, có bao nhiêu sự tuyên dạy, có bao nhiêu sự khai ngộ, và những thiện căn do đây phát khởi để hồi hướng như vầy:</p>
+<p class="viet">Nguyện tất cả chúng sanh thành Bồ Tát, Pháp Sư thường được Chư Phật hộ niệm. nguyện tất cả chúng sanh làm Vô thượng Pháp Sư phương tiện an lập tất cả chúng sanh nơi Nhứt thiết trí. Nguyện tất cả chúng sanh làm Pháp Sư không thua sút, không ai vấn nạn cùng tận được. Nguyện tất cả chúng sanh làm vô ngại Pháp Sư được quang minh vô ngại nơi tất cả pháp. Nguyện tất cả chúng sanh làm trí tạng Pháp Sư hay khéo diễn thuyết tất cả Phật pháp. nguyện tất cả chúng sanh thành tự tại Pháp Sư khéo phân biệt trí huệ của Như Lai. Nguyện tất cả chúng sanh làm như nhãn Pháp Sư nói pháp như thiệt không do người khác dạy. Nguyện tất cả chúng sanh làm phước đức ghi nhớ tất cả Phật pháp thuyết pháp đúng lý không trái cú nghĩa. Nguyện tất cả chúng sanh làm Pháp Sư tu hành đạo vô tuớng, tự trang nghiêm với những diệu tướng, phóng vô lượng quang minh khéo vào các pháp. Nguyện tất cả chúng sanh làm đại thân Pháp Sư, thân lớn đầy khắp tất cả quốc độ nổi mây pháp lớn, mưa những Phật pháp. nguyện tất cả chúng sanh làm hộ pháp tạng Pháp Sư, dựng thắng tràng hộ trì Phật pháp khiến biển chánh pháp không khuyết giảm. Nguyện tất cả chúng sanh làm pháp nhựt Pháp Sư được biện tài của Phật khéo nói các pháp. nguyện tất cả chúng sanh làm diệu âm phương tiện Pháp Sư khéo diễn nói vô biên pháp tạng. Nguyện tất cả chúng sanh làm đáo bĩ ngạn Pháp Sư dùng trí thần thông khai tạng chánh pháp. Nguyện tất cả chúng sanh làm an trụ chánh pháp Pháp Sư diễn nói trí huệ rốt ráo của Như Lai. Nguyện tất cả chúng sanh làm liễu đạt chư pháp Pháp Sư hay nói vô lượng vô tận công đức. Nguyện tất cả chúng sanh là Pháp Sư không phỉnh dối thế gian, hay dùng phương tiện làm cho mọi người vào thiệt tế. Nguyện tất cả chúng sanh làm Pháp Sư phá các chúng ma, hay khéo rõ biết tất cả nghiệp ma. Nguyện tất cả chúng sanh làm Pháp Sư được Chư Phật nhiếp thọ, rời tâm ngã, ngã sở và nhiếp thọ. Nguyện tất cả chúng sanh làm Pháp Sư an ổn tất cả thế gian, thành tựu nguyện lực thuyết pháp của Bồ Tát. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0172b11–0172c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 20/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện tất cả chúng sanh thành Bồ Tát, Pháp Sư thường được Chư Phật hộ niệm.
+2. nguyện tất cả chúng sanh làm Vô thượng Pháp Sư phương tiện an lập tất cả chúng sanh nơi Nhứt thiết trí.
+3. Nguyện tất cả chúng sanh làm Pháp Sư không thua sút, không ai vấn nạn cùng tận được.
+4. Nguyện tất cả chúng sanh làm vô ngại Pháp Sư được quang minh vô ngại nơi tất cả pháp.
+5. Nguyện tất cả chúng sanh làm trí tạng Pháp Sư hay khéo diễn thuyết tất cả Phật pháp.
+6. nguyện tất cả chúng sanh thành tự tại Pháp Sư khéo phân biệt trí huệ của Như Lai.
+7. Nguyện tất cả chúng sanh làm như nhãn Pháp Sư nói pháp như thiệt không do người khác dạy.
+8. Nguyện tất cả chúng sanh làm phước đức ghi nhớ tất cả Phật pháp thuyết pháp đúng lý không trái cú nghĩa.
+9. Nguyện tất cả chúng sanh làm Pháp Sư tu hành đạo vô tuớng, tự trang nghiêm với những diệu tướng, phóng vô lượng quang minh khéo vào các pháp.
+10. Nguyện tất cả chúng sanh làm đại thân Pháp Sư, thân lớn đầy khắp tất cả quốc độ nổi mây pháp lớn, mưa những Phật pháp.
+11. nguyện tất cả chúng sanh làm hộ pháp tạng Pháp Sư, dựng thắng tràng hộ trì Phật pháp khiến biển chánh pháp không khuyết giảm.
+12. Nguyện tất cả chúng sanh làm pháp nhựt Pháp Sư được biện tài của Phật khéo nói các pháp.
+13. nguyện tất cả chúng sanh làm diệu âm phương tiện Pháp Sư khéo diễn nói vô biên pháp tạng.
+14. Nguyện tất cả chúng sanh làm đáo bĩ ngạn Pháp Sư dùng trí thần thông khai tạng chánh pháp.
+15. Nguyện tất cả chúng sanh làm an trụ chánh pháp Pháp Sư diễn nói trí huệ rốt ráo của Như Lai.
+16. Nguyện tất cả chúng sanh làm liễu đạt chư pháp Pháp Sư hay nói vô lượng vô tận công đức.
+17. Nguyện tất cả chúng sanh là Pháp Sư không phỉnh dối thế gian, hay dùng phương tiện làm cho mọi người vào thiệt tế.
+18. Nguyện tất cả chúng sanh làm Pháp Sư phá các chúng ma, hay khéo rõ biết tất cả nghiệp ma.
+19. Nguyện tất cả chúng sanh làm Pháp Sư được Chư Phật nhiếp thọ, rời tâm ngã, ngã sở và nhiếp thọ.
+20. Nguyện tất cả chúng sanh làm Pháp Sư an ổn tất cả thế gian, thành tựu nguyện lực thuyết pháp của Bồ Tát.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chẳng vì chấp lấy nghiệp mà hồi hướng.
+2. Chẳng vì chấp lấy báo mà hồi hướng.
+3. Chẳng vì chấp lấy tâm mà hồi hướng.
+4. Chẳng vì chấp lấy sự mà hồi hướng.
+5. Chẳng vì chấp lấy nhơn mà hồi hướng.
+6. Chẳng vì chấp lấy ngữ ngôn, âm thanh mà hồi hướng.
+7. Chẳng vì chấp lấy danh, cú, văn thân mà hồi hướng.
+8. Chẳng vì chấp lấy hồi hướng mà hồi hướng.
+9. Chẳng vì chấp lấy lợi ích chúng sanh mà hồi hướng.
+
+### Đoạn 18/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem các thiện căn hồi hướng như vầy:</p>
-<p class="viet">Chẳng vì chấp lấy nghiệp mà hồi hướng. Chẳng vì chấp lấy báo mà hồi hướng. Chẳng vì chấp lấy tâm mà hồi hướng. Chẳng vì chấp lấy sự mà hồi hướng. Chẳng vì chấp lấy nhơn mà hồi hướng. Chẳng vì chấp lấy ngữ ngôn, âm thanh mà hồi hướng. Chẳng vì chấp lấy danh, cú, văn thân mà hồi hướng. Chẳng vì chấp lấy hồi hướng mà hồi hướng. Chẳng vì chấp lấy lợi ích chúng sanh mà hồi hướng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn hồi hướng như vầy:</p>
+<p class="viet">Chẳng vì tham lấy cảnh giới của sắc, thanh, hương, vị, xúc, pháp mà hồi hướng. Chẳng vì cầu sanh cõi Trời mà hồi hướng. Chẳng vì cầu dục lạc mà hồi hướng. Chẳng vì mến cảnh giới cõi Dục mà hồi hướng. Chẳng vì cầu quyến thuộc mà hồi hướng. Chẳng vì cầu tự tại mà hồi hướng. Chẳng vì cầu vui sanh tử mà hồi hướng. Chẳng vì chấp lấy sanh tử mà hồi hướng. Chẳng vì thích các cõi hữu lậu mà hồi hướng. Chẳng vì cầu sự vui hòa hiệp mà hồi hướng. Chẳng vì cầu chỗ đáng thích lấy mà hồi hướng. Chẳng vì ôm lòng độc hại mà hồi hướng. Vì chẳng để thiện căn hư hoại mà hồi hướng. Vì chẳng y tựa ba cõi mà hồi hướng. Vì chẳng chấp các thiền định giải thoát tam muội mà hồi hướng. Vì chẳng trụ Thanh Văn thừa, Bích Chi Phật thừa mà hồi hướng. Chỉ vì giáo hóa điều phục tất cả chúng sanh mà hồi hướng. Chỉ vì thành tựu viên mãn trí Nhứt thiết trí mà hồi hướng. Chỉ vì được 0trí vô ngại mà hồi hướng. Chỉ vì được thiện căn thanh tịnh vô ngại mà hồi hướng. Chỉ vì làm cho tất cả chúng sanh thoát khỏi sanh tử chứng đại trí huệ mà hồi hướng. Chỉ vì làm cho tâm đại Bồ đề như Kim Cang không hư hoại mà hồi hướng. Chỉ vì thành tựu pháp rốt ráo bất tử mà hồi hướng. Chỉ vì dùng vô lượng trang nghiêm để trang nghiêm chủng tánh Phật thị hiện Nhứt thiết trí tự tại mà hồi hướng. Chỉ vì cầu trí nhứt thiết pháp minh đại thần thông mà hồi hướng. Chỉ vì ở khắp pháp giới hư không giới tất cả Phật độ thật hành hạnh Phổ Hiền viên mãn bất hối, mặc áo giáp đại nguyện kiên cố, làm cho tất cả chúng sanh an trụ nơi bực Phổ Hiền mà hồi hướng. Chỉ vì tột kiếp vị lai độ thoát chúng sanh thường không thôi nghỉ, thị hiện bực Nhứt thiết trí quang minh vô ngại hằng không dứt mà hồi hướng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0172c15–0173a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 21/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chẳng vì tham lấy cảnh giới của sắc, thanh, hương, vị, xúc, pháp mà hồi hướng.
+2. Chẳng vì cầu sanh cõi Trời mà hồi hướng.
+3. Chẳng vì cầu dục lạc mà hồi hướng.
+4. Chẳng vì mến cảnh giới cõi Dục mà hồi hướng.
+5. Chẳng vì cầu quyến thuộc mà hồi hướng.
+6. Chẳng vì cầu tự tại mà hồi hướng.
+7. Chẳng vì cầu vui sanh tử mà hồi hướng.
+8. Chẳng vì chấp lấy sanh tử mà hồi hướng.
+9. Chẳng vì thích các cõi hữu lậu mà hồi hướng.
+10. Chẳng vì cầu sự vui hòa hiệp mà hồi hướng.
+11. Chẳng vì cầu chỗ đáng thích lấy mà hồi hướng.
+12. Chẳng vì ôm lòng độc hại mà hồi hướng.
+13. Vì chẳng để thiện căn hư hoại mà hồi hướng.
+14. Vì chẳng y tựa ba cõi mà hồi hướng.
+15. Vì chẳng chấp các thiền định giải thoát tam muội mà hồi hướng.
+16. Vì chẳng trụ Thanh Văn thừa, Bích Chi Phật thừa mà hồi hướng.
+17. Chỉ vì giáo hóa điều phục tất cả chúng sanh mà hồi hướng.
+18. Chỉ vì thành tựu viên mãn trí Nhứt thiết trí mà hồi hướng.
+19. Chỉ vì được 0trí vô ngại mà hồi hướng.
+20. Chỉ vì được thiện căn thanh tịnh vô ngại mà hồi hướng.
+21. Chỉ vì làm cho tất cả chúng sanh thoát khỏi sanh tử chứng đại trí huệ mà hồi hướng.
+22. Chỉ vì làm cho tâm đại Bồ đề như Kim Cang không hư hoại mà hồi hướng.
+23. Chỉ vì thành tựu pháp rốt ráo bất tử mà hồi hướng.
+24. Chỉ vì dùng vô lượng trang nghiêm để trang nghiêm chủng tánh Phật thị hiện Nhứt thiết trí tự tại mà hồi hướng.
+25. Chỉ vì cầu trí nhứt thiết pháp minh đại thần thông mà hồi hướng.
+26. Chỉ vì ở khắp pháp giới hư không giới tất cả Phật độ thật hành hạnh Phổ Hiền viên mãn bất hối, mặc áo giáp đại nguyện kiên cố, làm cho tất cả chúng sanh an trụ nơi bực Phổ Hiền mà hồi hướng.
+27. Chỉ vì tột kiếp vị lai độ thoát chúng sanh thường không thôi nghỉ, thị hiện bực Nhứt thiết trí quang minh vô ngại hằng không dứt mà hồi hướng.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Dùng tâm bổn tánh bình đẳng mà hồi hướng.
+2. Dùng tâm pháp tánh bình đẳng mà hồi hướng.
+3. Dùng tâm tất cả chúng sanh vô lượng bình đẳng mà hồi hướng.
+4. Dùng tâm vô tránh bình đẳng mà hồi hướng.
+5. Dùng tâm tự tánh vô khởi bình đẳng mà hồi hướng.
+6. Dùng tâm biết các pháp không loạn mà hồi hướng.
+7. Dùng tâm vào tam thế bình đẳng mà hồi hướng.
+8. Dùng tâm phát sanh tam thế Phật chủng tánh mà hồi hướng.
+9. Dùng tâm được thần thông bất thối mà hồi hướng.
+10. Dùng tâm sanh thành hạnh Nhứt thiết trí mà hồi hướng.
+
+### Đoạn 19/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát lúc đem thiện căn đó hồi hướng, thời dùng tâm như vầy mà hồi hướng:</p>
-<p class="viet">Dùng tâm bổn tánh bình đẳng mà hồi hướng. Dùng tâm pháp tánh bình đẳng mà hồi hướng. Dùng tâm tất cả chúng sanh vô lượng bình đẳng mà hồi hướng. Dùng tâm vô tránh bình đẳng mà hồi hướng. Dùng tâm tự tánh vô khởi bình đẳng mà hồi hướng. Dùng tâm biết các pháp không loạn mà hồi hướng. Dùng tâm vào tam thế bình đẳng mà hồi hướng. Dùng tâm phát sanh tam thế Phật chủng tánh mà hồi hướng. Dùng tâm được thần thông bất thối mà hồi hướng. Dùng tâm sanh thành hạnh Nhứt thiết trí mà hồi hướng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Lại vì làm cho tất cả chúng sanh lìa hẳn tất cả địa ngục mà hồi hướng. Vì làm cho tất cả chúng sanh chẳng vào loài súc sanh mà hồi hướng. Vì làm cho tất cả chúng sanh chẳng đến chỗ Diêm Vương mà hồi hướng. Vì làm cho tất cả chúng sanh trừ diệt tất cả pháp chướng đạo mà hồi hướng. Vì làm cho tất cả chúng sanh đầy đủ tất cả thiện căn mà hồi hướng. Vì làm cho tất cả chúng sanh có thể ứng thời chuyển pháp luân khiến mọi loài đều hoan hỷ mà hồi hướng. Vì làm cho tất cả chúng sanh vào Thập lực mà hồi hướng. Vì làm cho tất cả chúng sanh đầy đủ vô biên pháp nguyện thanh tịnh của Bồ Tát mà hồi hướng. Vì làm cho tất cả chúng sanh tùy thuận tất cả thiện tri thức giáo hóa tâm Bồ đề được đầy đủ mà hồi hướng. Vì làm cho tất cả chúng sanh thọ trì tu hành Phật pháp rất sâu được Phật trí huệ mà hồi hướng. Vì làm cho tất cả chúng sanh tu hạnh vô ngại của Bồ Tát luôn hiện tiền mà hồi hướng. Vì làm cho tất cả chúng sanh thường thấy Chư Phật hiện tiền mà hồi hướng. Vì làm cho tất cả chúng sanh được pháp quang minh thanh tịnh thường hiện tiền mà hồi hướng. Vì làm cho tất cả chúng sanh được trí bất tư nghì của Bồ Tát thường hiện tiền mà hồi hướng. Vì làm cho tất cả chúng sanh cứu hộ khắp mọi loài khiến tâm đại bi thanh tịnh thường hiện tiền mà hồi hướng. Vì làm cho tất cả chúng sanh dùng bất khả thuyết bất khả thuyết đồ trang nghiêm thắng diệu để trang nghiêm tất cả Phật độ mà hồi hướng. Vì làm cho tất cả chúng sanh diệt trừ tất cả ma nghiệp mà hồi hướng. Vì làm cho tất cả chúng sanh ở nơi tất cả Phật độ đều không y tựa luôn tu hạnh Bồ Tát mà hồi hướng. Vì làm cho tất cả chúng sanh phát tâm Nhứt thiết chủng trí vào tất cả pháp môn rộng lớn của Phật mà hồi hướng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0173a14–0173b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 22/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
 
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn chánh niệm thanh tịnh mà hồi hướng. Trí huệ quyết định mà hồi hướng. Biết hết tất cả Phật pháp phương tiện mà hồi hướng. Vì thành tựu trí vô lượng vô ngại mà hồi hướng. Vì muốn đầy đủ tâm thanh tịnh thủ thắng mà hồi hướng. Vì tất cả chúng sanh trụ nơi đại từ mà hồi hướng. Vì tất cả chúng sanh trụ nơi đại bi mà hồi hướng. Vì tất cả chúng sanh trụ nơi đại hỷ mà hồi hướng. Vì tất cả chúng sanh trụ nơi đại xả mà hồi hướng. Vì lìa hẳn chấp trước hai bên, an trụ thiện căn thù thắng mà hồi hướng. Vì tư duy quán sát phân biệt diễn thuyết tất cả pháp duyên khởi mà hồi hướng. Vì lập tâm tràng đại dũng mãnh mà hồi hướng. Vì lập tạng tràng vô năng thắng mà hồi hướng. Vì phá các ma chúng mà hồi hướng. Vì được tâm vô ngại thanh tịnh đối với tất cả pháp mà hồi hướng. Vì tu tất cả hạnh Bồ Tát không thối chuyển mà hồi hướng. Vì được tâm thích cầu pháp đệ nhứt thù thắng mà hồi hướng. Vì được tâm thích cầu nghững pháp công đức Nhứt thiết chủng trí tự tại thanh tịnh mà hồi hướng. Vì viên mãn tất cả nguyện, trừ tất cả đấu tránh, được pháp vô ngại thanh tịnh của Phật, vì chúng sanh chuyển pháp luân bất thối mà hồi hướng. Vì được pháp vô thượng thù thắng của Phật do trăm ngàn quang minh của mặt trời trí huệ trang nghiêm chiếu khắp tất cả chúng sanh trong pháp giới mà hồi hướng. Vì muốn điều phục tất cả chúng sanh tùy chỗ họ ưa thích thường làm cho họ được thỏa mãn, chẳng bỏ bổn nguyện, cùng tận thuở vị lai nghe chánh pháp, tu tập đại hạnh, được trí huệ thanh tịnh quang minh không cấu nhiễm, dứt trừ tất cả kiêu mạn, tiêu diệt tất cả phiền não, xé lưới ái dục, phá tối ngu si, đầy đủ pháp vô cấu vô ngại mà hồi hướng. Vì tất cả chúng sanh, trong vô số kiếp thường siêng tu tập hạnh Nhứt thiết trí không thối chuyển, mỗi chúng sanh đều khiến được diệu huệ vô ngại, không ngớt thị hiện thần thông tự tại của Phật mà hồi hướng.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0173b14–0173c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+1. Lại vì làm cho tất cả chúng sanh lìa hẳn tất cả địa ngục mà hồi hướng.
+2. Vì làm cho tất cả chúng sanh chẳng vào loài súc sanh mà hồi hướng.
+3. Vì làm cho tất cả chúng sanh chẳng đến chỗ Diêm Vương mà hồi hướng.
+4. Vì làm cho tất cả chúng sanh trừ diệt tất cả pháp chướng đạo mà hồi hướng.
+5. Vì làm cho tất cả chúng sanh đầy đủ tất cả thiện căn mà hồi hướng.
+6. Vì làm cho tất cả chúng sanh có thể ứng thời chuyển pháp luân khiến mọi loài đều hoan hỷ mà hồi hướng.
+7. Vì làm cho tất cả chúng sanh vào Thập lực mà hồi hướng.
+8. Vì làm cho tất cả chúng sanh đầy đủ vô biên pháp nguyện thanh tịnh của Bồ Tát mà hồi hướng.
+9. Vì làm cho tất cả chúng sanh tùy thuận tất cả thiện tri thức giáo hóa tâm Bồ đề được đầy đủ mà hồi hướng.
+10. Vì làm cho tất cả chúng sanh thọ trì tu hành Phật pháp rất sâu được Phật trí huệ mà hồi hướng.
+11. Vì làm cho tất cả chúng sanh tu hạnh vô ngại của Bồ Tát luôn hiện tiền mà hồi hướng.
+12. Vì làm cho tất cả chúng sanh thường thấy Chư Phật hiện tiền mà hồi hướng.
+13. Vì làm cho tất cả chúng sanh được pháp quang minh thanh tịnh thường hiện tiền mà hồi hướng.
+14. Vì làm cho tất cả chúng sanh được trí bất tư nghì của Bồ Tát thường hiện tiền mà hồi hướng.
+15. Vì làm cho tất cả chúng sanh cứu hộ khắp mọi loài khiến tâm đại bi thanh tịnh thường hiện tiền mà hồi hướng.
+16. Vì làm cho tất cả chúng sanh dùng bất khả thuyết bất khả thuyết đồ trang nghiêm thắng diệu để trang nghiêm tất cả Phật độ mà hồi hướng.
+17. Vì làm cho tất cả chúng sanh diệt trừ tất cả ma nghiệp mà hồi hướng.
+18. Vì làm cho tất cả chúng sanh ở nơi tất cả Phật độ đều không y tựa luôn tu hạnh Bồ Tát mà hồi hướng.
+19. Vì làm cho tất cả chúng sanh phát tâm Nhứt thiết chủng trí vào tất cả pháp môn rộng lớn của Phật mà hồi hướng.
 
-### Đoạn 23/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Ðại Bồ Tát lại đem thiện căn chánh niệm thanh tịnh mà hồi hướng.
+2. Trí huệ quyết định mà hồi hướng.
+3. Biết hết tất cả Phật pháp phương tiện mà hồi hướng.
+4. Vì thành tựu trí vô lượng vô ngại mà hồi hướng.
+5. Vì muốn đầy đủ tâm thanh tịnh thủ thắng mà hồi hướng.
+6. Vì tất cả chúng sanh trụ nơi đại từ mà hồi hướng.
+7. Vì tất cả chúng sanh trụ nơi đại bi mà hồi hướng.
+8. Vì tất cả chúng sanh trụ nơi đại hỷ mà hồi hướng.
+9. Vì tất cả chúng sanh trụ nơi đại xả mà hồi hướng.
+10. Vì lìa hẳn chấp trước hai bên, an trụ thiện căn thù thắng mà hồi hướng.
+11. Vì tư duy quán sát phân biệt diễn thuyết tất cả pháp duyên khởi mà hồi hướng.
+12. Vì lập tâm tràng đại dũng mãnh mà hồi hướng.
+13. Vì lập tạng tràng vô năng thắng mà hồi hướng.
+14. Vì phá các ma chúng mà hồi hướng.
+15. Vì được tâm vô ngại thanh tịnh đối với tất cả pháp mà hồi hướng.
+16. Vì tu tất cả hạnh Bồ Tát không thối chuyển mà hồi hướng.
+17. Vì được tâm thích cầu pháp đệ nhứt thù thắng mà hồi hướng.
+18. Vì được tâm thích cầu nghững pháp công đức Nhứt thiết chủng trí tự tại thanh tịnh mà hồi hướng.
+19. Vì viên mãn tất cả nguyện, trừ tất cả đấu tránh, được pháp vô ngại thanh tịnh của Phật, vì chúng sanh chuyển pháp luân bất thối mà hồi hướng.
+20. Vì được pháp vô thượng thù thắng của Phật do trăm ngàn quang minh của mặt trời trí huệ trang nghiêm chiếu khắp tất cả chúng sanh trong pháp giới mà hồi hướng.
+21. Vì muốn điều phục tất cả chúng sanh tùy chỗ họ ưa thích thường làm cho họ được thỏa mãn, chẳng bỏ bổn nguyện, cùng tận thuở vị lai nghe chánh pháp, tu tập đại hạnh, được trí huệ thanh tịnh quang minh không cấu nhiễm, dứt trừ tất cả kiêu mạn, tiêu diệt tất cả phiền não, xé lưới ái dục, phá tối ngu si, đầy đủ pháp vô cấu vô ngại mà hồi hướng.
+22. Vì tất cả chúng sanh, trong vô số kiếp thường siêng tu tập hạnh Nhứt thiết trí không thối chuyển, mỗi chúng sanh đều khiến được diệu huệ vô ngại, không ngớt thị hiện thần thông tự tại của Phật mà hồi hướng.
+
+### Đoạn 20/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lúc đem những thiện căn hồi hướng như vậy, chẳng tham trước cảnh giới ngũ dục của ba cõi.</p>
 <p class="viet">Tại sao vậy?</p>
-<p class="viet">Vì đại Bồ Tát phải sủng thiện căn không tham mà hồi hướng. Phải dùng thiện căn không sân mà hồi hướng. Phải dùng thiện căn không si mà hồi hướng. Phải dùng thiện căn chẳng hại mà hồi hướng. Phải dùng thiện căn lìa kiêu mạn mà hồi hướng. Phải dùng thiện căn chẳng dua dối mà hồi hướng. Phải dùng thiện căn chất trực mà hồi hướng. Phải dùng thiện căn tinh tấn mà hồi hướng. Phải dùng thiện căn tu tập mà hồi hướng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0173c09–0173c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Vì đại Bồ Tát phải sủng thiện căn không tham mà hồi hướng. Phải dùng thiện căn không sân mà hồi hướng. Phải dùng thiện căn không si mà hồi hướng. Phải dùng thiện căn chẳng hại mà hồi hướng. Phải dùng thiện căn lìa kiêu mạn mà hồi hướng. Phải dùng thiện căn chẳng dua dối mà hồi hướng. Phải dùng thiện căn chất trực mà hồi hướng. Phải dùng thiện căn tinh tấn mà hồi hướng. Phải dùng thiện căn tu tập mà hồi hướng.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0173b14–0173c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 24/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Vì đại Bồ Tát phải sủng thiện căn không tham mà hồi hướng.
+2. Phải dùng thiện căn không sân mà hồi hướng.
+3. Phải dùng thiện căn không si mà hồi hướng.
+4. Phải dùng thiện căn chẳng hại mà hồi hướng.
+5. Phải dùng thiện căn lìa kiêu mạn mà hồi hướng.
+6. Phải dùng thiện căn chẳng dua dối mà hồi hướng.
+7. Phải dùng thiện căn chất trực mà hồi hướng.
+8. Phải dùng thiện căn tinh tấn mà hồi hướng.
+9. Phải dùng thiện căn tu tập mà hồi hướng.
+
+### Đoạn 21/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lúc hồi hướng như vậy, được tâm tính tín, nơi hạnh Bồ Tát vui mừng nhẫn thọ, tu tập đạo thanh tịnh của đại Bồ Tát, đủ Phật chủng tánh, được Phật trí huệ, bỏ tất cả ác, lìa các ma nghiệp, gần gũi thiện hữu, thành tựu đại nguyện của mình, thỉnh các chúng sanh lập hội đại thí.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do pháp thí sanh ra đây mà hồi hướng như vầy:</p>
 <p class="viet">Làm cho tất cả chúng sanh được diệu âm thanh tịnh, được nhu nhuyến âm, được thiên cổ âm, được vô lượng vô số bất tư nghì âm, được khả ái nhạo âm, được thanh tịnh âm, được âm thanh cùng khắp tất cả Phật độ, được âm thanh trang nghiêm với trăm ngàn ức na do tha bất khả thuyết công đức, được âm thanh cao xa, được âm thanh lớn rộng được âm thanh diệt tất cả tán loạn, được âm thanh nhiếp tất cả ngữ ngôn của chúng sanh, được trí biết vô biên âm thanh của tất cả chúng sanh, được trí âm thanh tất cả ngôn ngữ đều thanh tịnh, được trí âm thanh vô lượng ngôn ngữ, được âm thanh tự tại vào trí tất cả âm thanh, được tất cả âm thanh trang nghiêm thanh tịnh, được âm thanh tất cả thế gian không nhàm đủ, được âm thanh rốt ráo chẳng hệ thuộc tất cả thế gian, được hoan hỷ âm, được âm thanh ngôn ngữ thanh tịnh của Phật, được âm thanh diễn thuyết tất cả Phật pháp xa lìa mê lòa danh tiếng đồn khắp được âm thanh khiến tất cả chúng sanh được tất cả pháp đà la ni trang nghiêm, được âm thanh diễn thuyết vô lượng tất cả pháp, được âm thanh đến khắp pháp giới vô lượng chúng hội đạo tràng, được âm thanh nhiếp trì khắp bất tư nghì pháp cú Kim Cang, được âm thanh khai thị tất cả pháp, được âm thanh tạng trí huệ hay nói bất khả thuyết câu chữ sai biệt, được âm thanh chẳng ngớt diễn thuyết tất cả pháp vô sở trước, được âm thanh tất cả pháp sáng chói, được âm thanh có thể làm cho tất cả thế gian thanh tịnh rốt ráo đến Nhứt thiết trí, được âm thanh nhiếp khắp cú nghĩa của tất cả pháp, được âm thanh thần lực hộ trì tự tại vô ngại, được âm thanh đến trí rốt ráo cả thế gian.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0173c19–0174a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0173c09–0173c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -384,12 +531,12 @@ Các mục kinh liệt kê (theo bản Việt):
 31. được âm thanh thần lực hộ trì tự tại vô ngại
 32. được âm thanh đến trí rốt ráo cả thế gian.
 
-### Đoạn 25/37 · quyển 32 · văn xuôi
+### Đoạn 22/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Ðại Bồ Tát lại đem căn lành này làm cho tất cả chúng sanh được âm thanh không hạ liệt, được âm thanh không bố úy, được âm thanh không nhiễm trước, được âm thanh tất cả đạo tràng đại chúng đều hoan hỷ, được âm thanh tùy thuận mỹ diệu, được âm thanh nói tất cả Phật pháp, được âm thanh dứt nghi niệm của tất cả chúng sanh làm cho họ đều được giác ngộ. Ðược âm thanh đầy đủ biện tài, được âm thanh giác ngộ giấc ngủ dài của tất cả chúng sanh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0174a15–0174a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0173c19–0174a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -403,13 +550,33 @@ Các mục kinh liệt kê (theo bản Việt):
 7. được âm thanh dứt nghi niệm của tất cả chúng sanh làm cho họ đều được giác ngộ. Ðược âm thanh đầy đủ biện tài
 8. được âm thanh giác ngộ giấc ngủ dài của tất cả chúng sanh.
 
-### Đoạn 26/37 · quyển 32 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nguyện tất cả chúng sanh được Pháp thân thanh tịnh lìa những lỗi ác.
+2. Nguyện tất cả chúng sanh được công đức tịnh diệu lìa những lỗi ác.
+3. Nguyện tất cả chúng sanh được diệu tướng thanh tịnh lìa những lỗi ác.
+4. Nguyện tất cả chúng sanh được nghiệp quả thanh tịnh lìa những lỗi ác.
+5. Nguyện tất cả chúng sanh được tâm Nhứt thiết trí thanh tịnh lìa những lỗi ác.
+6. Nguyện tất cả chúng sanh được tâm Bồ đề thanh tịnh vô lượng lìa những lỗi ác.
+7. Nguyện tất cả chúng sanh được phương tiện thanh tịnh lìa những lỗi ác, biết rõ các căn lành.
+8. Nguyện tất cả chúng sanh được tín giải thanh tịnh lìa những lỗi ác.
+9. Nguyện tất cả chúng sanh được thanh tịnh siêng tu hạnh nguyện vô ngại lìa những lỗi ác.
+10. Nguyện tất cả chúng sanh được chánh niệm biện tài trí huệ thanh tịnh lìa những lỗi ác.
+
+### Đoạn 23/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại vì tất cả chúng sanh đem tất cả thiện căn hồi hướng như vầy:</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0174a15–0174a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 24/34 · quyển 32 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Nguyện được những thân vi diệu, như là: Thân sáng chói, thân lìa nhơ trược, thân không nhiễm, thân thanh tịnh, thân rất thanh tịnh, thân ly trần, thân lý cấu, thân đáng thích, thân vô ngại.</p>
-<p class="viet">Lại vì tất cả chúng sanh, nơi tất cả thế giới đại Bồ Tát hiện hình tượng nghiệp báo; nơi tất cả thế gian hiện hình tượng ngôn thuyết; nơi tất cả cung điện hiện hình tượng an lập. Như trong gương sáng sạch, tất cả hình tượng đều tự nhiên hiển hiện. Chỉ bày cho chúng sanh hạnh đại Bồ đề, diệu pháp thậm thâm, các thứ công đức, những đạo tu hành, những hạnh thành tựu hạnh nguyện của Bồ Tát. Lại cũng chỉ bày cho chúng sanh thấy biết Ðức Phật xuất thế nơi một thế giới, nơi tất cả thế giới. Chỉ bày thần thông biến hóa của tất cả Phật, chỉ bày oai lực giải thoát bất tư nghì của chư Bồ Tát cho tất cả chúng sanh. Lại chỉ dạy cho tất cả chúng sanh thành mãn hạnh nguyện và tất cả trí tánh của Phổ Hiền Bồ Tát.</p>
+<p class="viet">Lại vì tất cả chúng sanh, nơi tất cả thế giới đại Bồ Tát hiện hình tượng nghiệp báo; nơi tất cả thế gian hiện hình tượng ngôn thuyết; nơi tất cả cung điện hiện hình tượng an lập. Như trong gương sáng sạch, tất cả hình tượng đều tự nhiên hiển hiện. Chỉ bày cho chúng sanh hạnh đại Bồ đề, diệu pháp thậm thâm, các thứ công đức, những đạo tu hành, những hạnh thành tựu hạnh nguyện của Bồ Tát. Lại cũng chỉ bày cho chúng sanh thấy biết Ðức Phật xuất thế nơi một thế giới, nơi tất cả thế giới. Chỉ bày thần thông biến hóa của tất cả Phật, chỉ bày oai lực giải thoát bất tư nghì của chư Bồ Tát cho tất cả chúng sanh. Lại chỉ dạy cho tất cả chúng sanh thành mãn hạnh nguyện và tất cả trí tánh của Phổ Hiền Bồ Tát. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0174a25–0174b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -426,12 +593,10 @@ Các mục kinh liệt kê (theo bản Việt):
 9. thân đáng thích
 10. thân vô ngại.
 
-### Đoạn 27/37 · quyển 32 · văn xuôi
+### Đoạn 25/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Ðại Bồ Tát phương tiện dùng những thân thanh tịnh vi diệu như vậy để nhiếp thủ tất cả chúng sanh, làm cho họ đều thành tựu thân Nhứt thiết trí công đức thanh tịnh.</p>
-<p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do pháp thí phát sanh mà hồi hướng như vầy:</p>
 <p class="viet">Nguyện thân tôi tùy ở thế giới nào mà tu hạnh Bồ Tát, chúng sanh được thấy thời đều chẳng luống uổng, họ đều phát tâm Bồ đề trọn không thối chuyển, thuận theo nghĩa chơn thiệt không bị lay động, nới tất cả thế giới, tột kiếp vi lai luôn an trụ nơi đạo Bồ Tát không hề mỏi nhàm, đại bi tràn khắp lượng đồng pháp giới, biết căn tánh của chúng sanh, thuyết pháp phải thời luôn không thôi nghỉ. Ðối với các bực thiện tri thức tâm thường chánh niệm, nhẫn đến chẳng bỏ rời khoảng một sát na. Tất cả Chư Phật thường hiện tiền lòng vững chánh niệm chưa hề tạm thời giải đãi. Tu những thiện căn không chút hư đối. Ðặt để chúng sanh nơi Nhứt thiết trí làm cho họ không thối chuyển, đủ tất cả ánh sáng Phật pháp, giữ mây đại pháp, thọ mưa đại pháp, tu hạnh Bồ Tát, vào tất cả chúng sanh, vào tất cả Phật độ, vào tất cả pháp, vào tất cả ba đời, vào trí nghiệp báo của tất cả chúng sanh, vào trí phương tiện khéo léo của tất cả Bồ Tát, vào trí xuất sanh của tất cả Bồ Tát, vào trí cảnh giới thanh tịnh của tất cả Bồ Tát, vào thần thông tự tại của tất cả Phật, vào tất cả vô biên pháp giới an trụ nơi đây để tu hạnh Bồ Tát.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0174b11–0174b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
@@ -463,22 +628,14 @@ Các mục kinh liệt kê (theo bản Việt):
 23. vào thần thông tự tại của tất cả Phật
 24. vào tất cả vô biên pháp giới an trụ nơi đây để tu hạnh Bồ Tát.
 
-### Đoạn 28/37 · quyển 32 · văn xuôi
+### Đoạn 26/34 · quyển 32 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第三十二</span></p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0174b26–0174b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 29/37 · quyển 33 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">大方廣佛華嚴經卷[＊]第三十三</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do tu tập pháp thí mà hồi hướng như vầy:</p>
 <p class="viet">Nguyện tất cả cõi Phật thảy đều thanh tịnh, dùng bất khả thuyết bất khả thuyết đồ tốt đẹp để trang nghiêm. Mỗi mỗi cõi Phật rộng lớn như pháp giới, thuần thiện, vô ngại, thanh tịnh, sáng suốt, Chư Phật hiện thành bực Vô thượng Chánh giác ở trong đó. Cảnh giới thanh tịnh trong một cõi Phật đều có thể hiện tất cả cõi Phật. Như một cõi Phật, tất cả cõi Phật cũng như vậy. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0174c02–0175c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0174b26–0175c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -489,6 +646,50 @@ Các mục kinh liệt kê (theo bản Việt):
 4. Lại có vô số bửu quang minh, trí quang thanh tịnh chiếu rõ các pháp. Lại có vô số bửu quang minh người, mỗi mỗi quang minh đều khắp pháp giới. Có vô số bửu xứ, mỗi xứ đều đủ tất cả châu báu. Vô số bửu tạng khai thị tất cả tạng báu chánh pháp. Vô số bửu tràng, tràng tướng Như Lai cao hơn tất cả. Vô số bửu hiền, tượng hiền đại trí thanh tịnh viên mãn. Vô số bửu viên, trong vườn xuất sanh tam muội hỷ lạc của chư Bồ Tát. Vô số bửu âm, diệu âm của Như Lai dạy khắp thế gian. Vô số bửu hình, mỗi mỗi hình đều phóng vô lượng quang minh diệu pháp. Vô số bửu tướng, mỗi mỗi tướng đều vượt hơn các tướng. Vô số bửu oai nghi, ai thấy được đều phát sanh sự hỷ lạc của Bồ Tát. Vô số bửu tụ, ai thấy được đều phát sanh bửu tụ trí huệ. Vô số bửu an trụ, ai thấy được đều sanh bửu tâm thiện trụ. Vô số bửu y phục, ai được mặc thời phát sanh vô tỷ tam muội của chư Bồ Tát. Chúng sanh bửu ca sa, ai được đắp thời vừa phát tâm liền được môn thiện kiến đà la ni. Vô số bửu tu tập, ai được thấy thời biết tất cả bửu đều là nghiệp quả quyết định thanh tịnh. Vô số bửu vô ngại tri kiến, ai được thấy thời được tất cả pháp nhãn thanh tịnh. Vô số bửu quang tạng, ai được thấy thời được thành tựu tạng đại trí huệ. Vô số bửu tòa, Ðức Phật ngự trên đó chuyển diệu pháp luân. Vô số bửu đăng thường phóng quang minh trí huệ thanh tịnh.
 5. Lại có vô số bửu đa la thọ, hàng đều đặn ngay thẳng, dây báu bọc quanh trang nghiêm thanh tịnh. Cây ấy lại có vô số thân báu tròn thẳng, vô số nhánh báu trang nghiêm rậm rạp, vô số chim bay đậu trong đó, luôn hót tiếng hòa diệu tuyên dương chánh pháp, vô số lá báu phóng trí quang lớn chói khắp nơi, vô số bông báu trên đó, có vô số Bồ Tát ngồi kiết già bay đi khắp pháp giới, vô số trái báu ai thấy đều được quả Nhứt thiết chủng trí bất thối.
 6. Lại có vô số bửu tụ lạc, ai thấy đều bỏ lìa pháp tu lạc thế gian, vô số bửu đô ấp, trong đó đông đầy chúng sanh tự tại vô ngại. Vô số bửu cung điện, nhà vua ở trong đó thân Na La Diên mạnh khỏe, mặc áo giáp chánh pháp lòng không thối chuyển. Vô số bửu xá, ai vào đó thời đều trừ được lòng luyến tiếc nhà cửa. Vô số bửu y, ai mặc thời có thể hiểu rõ pháp vô trước. Vô số bửu cung điện, xuất gia Bồ Tát ở đầy trong đó. Vô số trân ngoại báu, người thấy đều sanh vô lượng hoan hỷ. Vô số bửu luân phóng bất tư nghì quang minh trí huệ chuyển pháp luân bất thối. Vô số cây bửu bạt đà bao bằng lưới nhơn đà la trang nghiêm thanh tịnh. Vô số bửu địa, bất tư nghì bửu xen lẫn trang nghiêm. Vô số làn hơi báu, tiếng thanh lượng khắp pháp giới, vô số trống báu, diệu âm hòa nhã chẳng dứt. Vô số bửu chúng sanh đều có thể nhiếp trì pháp bửu vô thượng. Vô số bửu thân đủ vô lượng công đức diệu bửu. Vô số bửu khẩu thường nói tất cả bửu âm diệu pháp. Vô số bửu tâm đủ ý thanh tịnh đại trí nguyện bửu. Vô số bửu niệm dứt những ngu lầm, rốt ráo kiên cố Nhứt thiết trí bửu. Vô số bửu minh tụng trì tất cả pháp bửu của Chư Phật. Vô số bửu huệ quyết rõ pháp tạng của tất cả Chư Phật. Vô số bửu trí được viên mãn Nhứt thiết trí bửu. Vô số bửu nhãn xem gẫm Thập lực bửu không chướng ngại. Vô số bửu nhĩ nghe căn lành thanh âm khắp pháp giới thanh tịnh vô ngại. Vô số bửu tỹ thường ngửi tùy thuận bửu hương thanh tịnh. Vô số bửu thiệt có thể nói vô lượng những pháp ngữ ngôn. Vô số bửu thân đi khắp mười phương vô ngại. Vô số bửu ý thường siêng tu tập hạnh nguyện Phổ Hiền. Vô số bửu âm, âm thanh tịnh diệu khắp mười phương cõi. Vô số bửu thân nghiệp, tất cả việc làm lấy trí làm đầu. Vô số bửu ngữ nghiệp thường nói tu hành trí bửu vô ngại. Vô số bửu ý nghiệp được rốt ráo viên mãn trí bửu rộng lớn vô ngại.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Vô số bửu tóa thanh tịnh trải bửu y.
+2. Vô số bửu trướng rủ giăng bửu võng.
+3. Vô số bửu cái nhiều châu báu chói suốt lẫn nhau.
+4. Vô số bửu vân mưa các châu báu.
+5. Vô số bửu hoa xinh đẹp trong sạch.
+6. Vô số bao lơn lan can thanh tịnh bằng châu ngọc.
+7. Vô số bửu linh luôn vang ra tâm thanh vi diệu của Phật khắp pháp giới.
+8. Vô số bửu liên hoa nở màu đẹp báu chói sáng.
+9. Vô số bửu thọ thành hàng khắp nơi hoa trái đều bằng vô lượng diệu bửu.
+10. Vô số cung điện báu trong đó có căn lành Bồ Tát.
+11. Vô số lâu các báu rộng rãi tráng lệ nối dài xa gần.
+12. Vô số rào giậu báu trang nghiêm xinh đẹp bằng châu báu.
+13. Vô số cửa nẻo báu, chuỗi báu đẹp rủ giăng.
+14. Vô số cửa song báu trang nghiêm thanh tịnh bằng bất tư nghì châu báu.
+15. Vô số bửu đa la hình bán nguyệt các loại châu báu họp thành.
+16. Tất cả như vậy đều bằng châu báu đẹp trang nghiêm thanh tịnh chẳng thể nghĩ bàn, đều do thiện căn của Như Lai phát khởi, đủ vô số bửu tạng trang nghiêm.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Lại có vô số sông ngòi báu chảy ra tất cả pháp lành thanh tịnh.
+2. Vô số biển báu chứa đầy pháp thủy.
+3. Vô số bạch liên hoa thường phát ra tiếng diệu pháp trong trắng.
+4. Vô số núi bửu Tu Di, trí huệ Sơn Vương cao vọi thanh tịnh.
+5. Vô số diệu bửu tám góc, xâu bằng giây báu rất trang nghiêm thanh tịnh, vô số tịnh quang bửu thường phóng đại trí quang minh vô ngại chiếu khắp pháp giới.
+6. Vô số bửu linh khua đánh lẫn nhau vang tiếng vi diệu.
+7. Vô số báu thanh tịnh đầy những Bồ Tát bửu.
+8. Vô số lục màu báu sáng sạch thòng rủ khắp nơi.
+9. Vô số tràng báu đẹp dùng bán nguyệt bửu để trang sức.
+10. Vô số bửu phan khắp rơi vô lượng bửu phan.
+11. Vô số bửu đài giăng rủ giữa hư không trang nghiêm rất đẹp.
+12. Vô số thảm báu mịn màng êm mát.
+13. Vô số vòng báu hiển bày Nhứt thiết trí nhãn của Bồ Tát.
+14. Vô số bửu anh lạc, mỗi anh lạc trăm ngàn Bồ Tát thượng diệu trang nghiêm.
+15. Vô số cung điện báu diệu tuyệt vượt hơn tất cả.
+16. Vô số đồ trang nghiêm báu bằng Kim Cang ma ni.
+17. Vô số các loại trang nghiêm báu luôn hiện màu đẹp thanh tịnh.
+18. Vô số báu thanh tịnh hình khác lạ ánh sáng chói suốt.
+19. Vô số bửu sơn bao quanh làm tường vách thanh tịnh vô ngại.
+20. Vô số bửu hương mùi thơm xông khắp tất cả thế giới.
+21. Vô số bửu biến hóa, mỗi sự biến hóa đều khắp pháp giới.
+22. Vô số quang minh báu, mỗi mỗi quang minh hiện tất cả quang minh.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -527,6 +728,37 @@ Các mục kinh liệt kê (theo bản Việt):
 
 Các mục kinh liệt kê (theo bản Việt):
 
+1. Lại có vô số bửu tụ lạc, ai thấy đều bỏ lìa pháp tu lạc thế gian, vô số bửu đô ấp, trong đó đông đầy chúng sanh tự tại vô ngại.
+2. Vô số bửu cung điện, nhà vua ở trong đó thân Na La Diên mạnh khỏe, mặc áo giáp chánh pháp lòng không thối chuyển.
+3. Vô số bửu xá, ai vào đó thời đều trừ được lòng luyến tiếc nhà cửa.
+4. Vô số bửu y, ai mặc thời có thể hiểu rõ pháp vô trước.
+5. Vô số bửu cung điện, xuất gia Bồ Tát ở đầy trong đó.
+6. Vô số trân ngoại báu, người thấy đều sanh vô lượng hoan hỷ.
+7. Vô số bửu luân phóng bất tư nghì quang minh trí huệ chuyển pháp luân bất thối.
+8. Vô số cây bửu bạt đà bao bằng lưới nhơn đà la trang nghiêm thanh tịnh.
+9. Vô số bửu địa, bất tư nghì bửu xen lẫn trang nghiêm.
+10. Vô số làn hơi báu, tiếng thanh lượng khắp pháp giới, vô số trống báu, diệu âm hòa nhã chẳng dứt.
+11. Vô số bửu chúng sanh đều có thể nhiếp trì pháp bửu vô thượng.
+12. Vô số bửu thân đủ vô lượng công đức diệu bửu.
+13. Vô số bửu khẩu thường nói tất cả bửu âm diệu pháp.
+14. Vô số bửu tâm đủ ý thanh tịnh đại trí nguyện bửu.
+15. Vô số bửu niệm dứt những ngu lầm, rốt ráo kiên cố Nhứt thiết trí bửu.
+16. Vô số bửu minh tụng trì tất cả pháp bửu của Chư Phật.
+17. Vô số bửu huệ quyết rõ pháp tạng của tất cả Chư Phật.
+18. Vô số bửu trí được viên mãn Nhứt thiết trí bửu.
+19. Vô số bửu nhãn xem gẫm Thập lực bửu không chướng ngại.
+20. Vô số bửu nhĩ nghe căn lành thanh âm khắp pháp giới thanh tịnh vô ngại.
+21. Vô số bửu tỹ thường ngửi tùy thuận bửu hương thanh tịnh.
+22. Vô số bửu thiệt có thể nói vô lượng những pháp ngữ ngôn.
+23. Vô số bửu thân đi khắp mười phương vô ngại.
+24. Vô số bửu ý thường siêng tu tập hạnh nguyện Phổ Hiền.
+25. Vô số bửu âm, âm thanh tịnh diệu khắp mười phương cõi.
+26. Vô số bửu thân nghiệp, tất cả việc làm lấy trí làm đầu.
+27. Vô số bửu ngữ nghiệp thường nói tu hành trí bửu vô ngại.
+28. Vô số bửu ý nghiệp được rốt ráo viên mãn trí bửu rộng lớn vô ngại.
+
+Các mục kinh liệt kê (theo bản Việt):
+
 1. Chư Phật tử! Ðại Bồ Tát ở trong tất cả Phật độ kia:
 2. mỗi một cõi
 3. một phương
@@ -535,7 +767,7 @@ Các mục kinh liệt kê (theo bản Việt):
 6. thảy đều thành tựu trí huệ thanh tịnh. Khắp pháp giới
 7. tột hư không giới cũng đều như vậy.
 
-### Đoạn 30/37 · quyển 33 · văn xuôi
+### Đoạn 27/34 · quyển 33 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
@@ -543,46 +775,91 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0175c10–0175c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 31/37 · quyển 33 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
 
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0175c21–0176a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+1. Chư Phật tử! Ðại Bồ Tát đem thiện căn do pháp thí chứa nhóm, vì để làm lớn các thiện căn mà hồi hướng.
+2. Vì nghiêm tịnh tất cả Phật độ mà hồi hướng.
+3. Vì thành tựu tất cả chúng sanh mà hồi hướng.
+4. Vì làm cho tất cả chúng sanh tâm được thanh tịnh bất động mà hồi hướng.
+5. Vì làm cho tất cả chúng sanh đều vào Phật pháp thậm thâm mà hồi hướng.
+6. Vì làm cho tất cả chúng sanh đều được công đức thanh tịnh tối thượng mà hồi hướng.
+7. Vì làm cho tất cả chúng sanh đều được phước lục thanh tịnh bất hoại mà hồi hướng.
+8. Vì làm cho tất cả chúng sanh đều được trí lực vô tận độ muôn loài vào Phật pháp mà hồi hướng.
+9. Vì làm cho tất cả chúng sanh vô lượng ngôn âm bình đẳng thanh tịnh mà hồi hướng.
+10. Vì làm cho tất cả chúng sanh đều được trí nhãn bình đẳng vô ngại khắp pháp giới mà hồi hướng.
+11. Vì làm cho tất cả chúng sanh đều được niệm thanh tịnh biết tất cả thế giới thuở kiếp quá khứ mà hồi hướng.
+12. Vì làm cho tất cả chúng sanh đều được trí huệ vô ngại rộng lớn quyết rõ tất cả pháp tạng mà hồi hướng.
+13. Vì làm cho tất cả chúng sanh đều được đại Bồ đề vô hạnh lượng cùng khắp pháp giới không chướng ngại mà hồi hướng.
+14. Vì làm cho tất cả chúng sanh đều được đồng thể thiện căn bình đẳng vô phân biệt mà hồi hướng.
+15. Vì làm cho tất cả chúng sanh đều được thân, ngữ, ý ba nghiệp đầy đủ công đức thanh tịnh trang nghiêm mà hồi hướng.
+16. Vì làm cho tất cả chúng sanh đều được đồng hạnh Phổ Hiền mà hồi hướng.
+17. Vì làm cho tất cả chúng sanh đều được vào tất cả Phật độ đồng thể thanh tịnh mà hồi hướng.
+18. Vì làm cho tất cả chúng sanh đều quan sát Nhứt thiết trí đều ngộ nhập viên mãn mà hồi hướng.
+19. Vì làm cho tất cả chúng sanh đều được xa lìa thiện căn bất bình đẳng mà hồi hướng.
+20. Vì làm cho tất cả chúng sanh đều được thâm tâm không dị tướng tuần tự viên mãn Nhứt thiết trí mà hồi hướng.
+21. Vì làm cho tất cả chúng sanh đều được an trụ tất cả pháp lành thanh tịnh mà hồi hướng.
+22. Vì làm cho tất cả chúng sanh đều ở trong một niệm rốt ráo chứng được Nhứt thiết trí mà hồi hướng.
+23. Vì làm cho tất cả chúng sanh đều được thành tựu viên mãn đạo Nhứt thiết trí thanh tịnh mà hồi hướng.
 
-### Đoạn 32/37 · quyển 33 · văn xuôi
+### Đoạn 28/34 · quyển 33 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát đem các thiện căn vì khắp tất cả chúng sanh mà hồi hướng như vậy rồi, lại đem thiện căn này muốn diễn thuyết trọn vẹn tất cả pháp lực hạnh thanh tịnh mà hồi hướng. Vì muốn thành tựu oai lực hạnh thanh tịnh, được bất khả thuyết bất khả thuyết pháp hải mà hồi hướng. Vì muốn nơi mỗi mỗi pháp hải đủ vô lượng trí quang minh thanh tịnh khắp pháp giới mà hồi hướng. Vì muốn khai thị diễn nói cú nghĩa sai biệt của tất cả pháp mà hồi hướng. Vì muốn thành tựu vô biên tam muội quảng đại mà hồi hướng. Vì muốn tùy thuận biện tài của tam thế Chư Phật mà hồi hướng. Vì muốn thành tựu thân tự tại của tam thế Chư Phật mà hồi hướng. Vì tôn trọng pháp vô ngại đáng ưa thích của Chư Phật mà hồi hướng. Vì đầy đủ tâm đại bi cứu hộ tất cả chúng sanh thường không thối chuyển mà hồi hướng. Vì muốn thành tựu pháp sai biệt bất tư nghì, trí không chướng ngại, tâm không cấu nhiễm, sáu căn thanh tịnh, vào khắp tất cả đạo tràng mà hồi hướng. Vì muốn thường chuyển pháp luân bất thối bình đẳng nơi tất cả Phật độ khắp pháp giới mà hồi hướng. Vì muốn ở trong mỗi niệm được vô sở úy không cùng tận, trí huệ biện tài khai thị diễn thuyết mà hồi hướng. Vì thích cầu các điều lành phát tâm tu tập thiện căn càng thêm được trí huệ đại thần thông đều biết rõ được tất cả pháp mà hồi hướng. Vì muốn ở nơi tất cả đạo tràng thân cận cúng dường diễn thuyết tất cả pháp cho chúng sanh đều được hoan hỷ mà hồi hướng.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0176a19–0176b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0175c21–0176a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 33/37 · quyển 33 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Ðại Bồ Tát đem các thiện căn vì khắp tất cả chúng sanh mà hồi hướng như vậy rồi, lại đem thiện căn này muốn diễn thuyết trọn vẹn tất cả pháp lực hạnh thanh tịnh mà hồi hướng.
+2. Vì muốn thành tựu oai lực hạnh thanh tịnh, được bất khả thuyết bất khả thuyết pháp hải mà hồi hướng.
+3. Vì muốn nơi mỗi mỗi pháp hải đủ vô lượng trí quang minh thanh tịnh khắp pháp giới mà hồi hướng.
+4. Vì muốn khai thị diễn nói cú nghĩa sai biệt của tất cả pháp mà hồi hướng.
+5. Vì muốn thành tựu vô biên tam muội quảng đại mà hồi hướng.
+6. Vì muốn tùy thuận biện tài của tam thế Chư Phật mà hồi hướng.
+7. Vì muốn thành tựu thân tự tại của tam thế Chư Phật mà hồi hướng.
+8. Vì tôn trọng pháp vô ngại đáng ưa thích của Chư Phật mà hồi hướng.
+9. Vì đầy đủ tâm đại bi cứu hộ tất cả chúng sanh thường không thối chuyển mà hồi hướng.
+10. Vì muốn thành tựu pháp sai biệt bất tư nghì, trí không chướng ngại, tâm không cấu nhiễm, sáu căn thanh tịnh, vào khắp tất cả đạo tràng mà hồi hướng.
+11. Vì muốn thường chuyển pháp luân bất thối bình đẳng nơi tất cả Phật độ khắp pháp giới mà hồi hướng.
+12. Vì muốn ở trong mỗi niệm được vô sở úy không cùng tận, trí huệ biện tài khai thị diễn thuyết mà hồi hướng.
+13. Vì thích cầu các điều lành phát tâm tu tập thiện căn càng thêm được trí huệ đại thần thông đều biết rõ được tất cả pháp mà hồi hướng.
+14. Vì muốn ở nơi tất cả đạo tràng thân cận cúng dường diễn thuyết tất cả pháp cho chúng sanh đều được hoan hỷ mà hồi hướng.
+
+### Đoạn 29/34 · quyển 33 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn này hồi hướng như vầy:</p>
-<p class="viet">Hồi hướng để an trụ nơi pháp giới vô lượng trụ. Hồi hướng để an trụ pháp giới vô lượng thân nghiệp, vô lượng ngữ nghiệp, vô lượng ý nghiệp, pháp giới vô lượng sắc bình đẳng, vô lượng thọ, tưởng, hành, thức bình đẳng. Hồi hướng để an trụ nơi pháp giới vô lượng uẩn xứ giới bình đẳng. Hồi hướng để an trụ pháp giới vô lượng nội pháp ngoại pháp bình đẳng. Hồi hướng để an trụ pháp giới vô lượng phát khởi bình đẳng, thâm tâm bình đẳng, phương tiện bình đẳng, tín giải bình đẳng, căn lực bình đẳng, sơ trung hậu bình đẳng, nghiệp báo bình đẳng, nhiễm tịnh bình đẳng, chúng sanh bình đẳng, Phật độ bình đẳng, chánh pháp bình đẳng, thế gian quang minh bình đẳng, Chư Phật bình đẳng, chư Bồ Tát bình đẳng, hạnh nguyện Bồ Tát bình đẳng, Bồ Tát xuất ly bình đẳng, Bồ Tát giáo hóa điều phục bình đẳng, pháp giới vô nhị bình đẳng. Nhẫn đến hồi hướng để an trụ nơi pháp giới vô lượng đạo tràng bình đẳng của Như Lai. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Hồi hướng để an trụ nơi pháp giới vô lượng trụ. Hồi hướng để an trụ pháp giới vô lượng thân nghiệp, vô lượng ngữ nghiệp, vô lượng ý nghiệp, pháp giới vô lượng sắc bình đẳng, vô lượng thọ, tưởng, hành, thức bình đẳng. Hồi hướng để an trụ nơi pháp giới vô lượng uẩn xứ giới bình đẳng. Hồi hướng để an trụ pháp giới vô lượng nội pháp ngoại pháp bình đẳng. Hồi hướng để an trụ pháp giới vô lượng phát khởi bình đẳng, thâm tâm bình đẳng, phương tiện bình đẳng, tín giải bình đẳng, căn lực bình đẳng, sơ trung hậu bình đẳng, nghiệp báo bình đẳng, nhiễm tịnh bình đẳng, chúng sanh bình đẳng, Phật độ bình đẳng, chánh pháp bình đẳng, thế gian quang minh bình đẳng, Chư Phật bình đẳng, chư Bồ Tát bình đẳng, hạnh nguyện Bồ Tát bình đẳng, Bồ Tát xuất ly bình đẳng, Bồ Tát giáo hóa điều phục bình đẳng, pháp giới vô nhị bình đẳng. Nhẫn đến hồi hướng để an trụ nơi pháp giới vô lượng đạo tràng bình đẳng của Như Lai.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0176a19–0176b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Hồi hướng để an trụ nơi pháp giới vô lượng trụ.
+2. Hồi hướng để an trụ pháp giới vô lượng thân nghiệp, vô lượng ngữ nghiệp, vô lượng ý nghiệp, pháp giới vô lượng sắc bình đẳng, vô lượng thọ, tưởng, hành, thức bình đẳng.
+3. Hồi hướng để an trụ nơi pháp giới vô lượng uẩn xứ giới bình đẳng.
+4. Hồi hướng để an trụ pháp giới vô lượng nội pháp ngoại pháp bình đẳng.
+5. Hồi hướng để an trụ pháp giới vô lượng phát khởi bình đẳng, thâm tâm bình đẳng, phương tiện bình đẳng, tín giải bình đẳng, căn lực bình đẳng, sơ trung hậu bình đẳng, nghiệp báo bình đẳng, nhiễm tịnh bình đẳng, chúng sanh bình đẳng, Phật độ bình đẳng, chánh pháp bình đẳng, thế gian quang minh bình đẳng, Chư Phật bình đẳng, chư Bồ Tát bình đẳng, hạnh nguyện Bồ Tát bình đẳng, Bồ Tát xuất ly bình đẳng, Bồ Tát giáo hóa điều phục bình đẳng, pháp giới vô nhị bình đẳng.
+6. Nhẫn đến hồi hướng để an trụ nơi pháp giới vô lượng đạo tràng bình đẳng của Như Lai.
+
+### Đoạn 30/34 · quyển 33 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Chư Phật tử! Ðại Bồ Tát lúc hồi hướng như vậy, an trụ nơi pháp giới vô lượng thân thanh tịnh bình đẳng, ngữ thanh tịnh bình đẳng, tâm thanh tịnh bình đẳng, Bồ Tát hạnh nguyện thanh tịnh bình đẳng, đạo tràng thanh tịnh bình đẳng.</p>
+<p class="viet">Ðại Bồ Tát này an trụ nơi pháp giới vô lượng bình đẳng vì tất cả Bồ Tát rộng diễn thuyết trí thanh tịnh nơi tất cả pháp. An trụ nơi pháp giới vô lượng bình đẳng có thể vào nơi thân cùng tận pháp giới tất cả thế giới. An trụ nơi pháp giới vô lượng bình đẳng tất cả pháp sáng suốt trong sạch vô úy, có thể dùng một âm thanh dứt hết sự nghi lầm của tất cả chúng sanh, tùy theo căn tánh của họ đều làm cho hoan hỷ, an trụ nơi pháp giải thoát Vô thượng Nhứt thiết chủng trí, Thập lực, tứ vô úy, Thần thông tự tại, công đức rộng lớn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0176b09–0176c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 34/37 · quyển 33 · văn xuôi
+### Đoạn 31/34 · quyển 33 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Chư Phật tử! Ðây là đại Bồ Tát đệ thập trụ đẳng pháp giới vô lượng hồi hướng.</p>
-<p class="viet">Ðại Bồ Tát này lúc đem tất cả thiện căn hồi hướng như vậy, thời thành tựu viên mạn vô lượng vô biên hạnh nguyện Phổ Hiền. Ðều có thể nghiêm tịnh khắp pháp giới hư không giới tất cả cõi Phật, làm cho tất cả chúng sanh cũng được như vậy, thành tựu đủ vô biên trí huệ rõ tất cả pháp, trong mỗi niệm thấy tất cả Phật xuất thế. Trong mỗi niệm thấy vô lượng vô biên tự tại lực của tất cả Phật. Những là:</p>
+<p class="viet">Ðại Bồ Tát này lúc đem tất cả thiện căn hồi hướng như vậy, thời thành tựu viên mạn vô lượng vô biên hạnh nguyện Phổ Hiền. Ðều có thể nghiêm tịnh khắp pháp giới hư không giới tất cả cõi Phật, làm cho tất cả chúng sanh cũng được như vậy, thành tựu đủ vô biên trí huệ rõ tất cả pháp, trong mỗi niệm thấy tất cả Phật xuất thế. Trong mỗi niệm thấy vô lượng vô biên tự tại lực của tất cả Phật. Những là: <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0176c02–0176c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 35/37 · quyển 33 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Tự tại lực rộng lớn, tự tại lực vô trước, tự tại lực vô ngại, tự tại lực bất tư nghì, tự tại lực thanh tịnh tất cả chúng sanh, tự tại lực lập tất cả thế giới, tự tại lực hiện bất khả thuyết ngôn ngữ, tự tại lực tùy thời ứng hiện, tự tại lực an trụ nơi trí thần thông bất thối chuyển, tự tại lực diễn thuyết vô biên tất cả pháp giới không để sót, tự tại lực xuất sanh trí nhãn vô biên tế của Phổ Hiền Bồ Tát, tự tại lực dùng vô ngại nhĩ thức nghe và ghi nhận vô lượng Phật pháp, tự tại lực hiện một thân ngồi kiết già khắp vô lượng pháp giới mười phương mà không chật hẹp đối với chúng sanh, tự tại lực dùng trí viên mãn vào khắp tam thế vô lượng pháp. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0176c12–0177a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -602,13 +879,13 @@ Các mục kinh liệt kê (theo bản Việt):
 13. tự tại lực hiện một thân ngồi kiết già khắp vô lượng pháp giới mười phương mà không chật hẹp đối với chúng sanh
 14. tự tại lực dùng trí viên mãn vào khắp tam thế vô lượng pháp.
 
-### Đoạn 36/37 · quyển 33 · văn xuôi
+### Đoạn 32/34 · quyển 33 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">爾時，佛神力故，十方各百萬佛剎微塵數世界六種震動，所謂：</span></p>
-<p class="viet">Ðộng, biến động, đẳng biến động. Khởi biến khởi, đẳng biến khởi. Dũng, biến dũng, đẳng biến dũng. Chấn, biến chấn, đẳng biến chấn. Hống, biến hống, đẳng biến hống. Kích, biến kích, đẳng biến kích.</p>
-<p class="viet">Vì do thần lực của Phật, vì pháp như vậy, tự nhiên mưa các thứ hoa trời, tràng hoa trời, hương bột và các loại hương trời, y phục trời, tân bửu trời, đồ trang nghiêm trới, báu ma ni trời, hương trầm thủy trời, hương chiên đàn trời, lọng thượng điều trời, các thứ tràng các thứ phan trời, vô số thân trời. Vô lượng pháp âm trời, bất tư nghì tiếng ca ngợi Phật của trời, vô số tiếng hoan hỷ của trời đồng xướng "Thiên Tai!", vô lượng vô số Chư Thiên cung kính lễ bái, vô số Thiên Tử thường niệm Phật mong cầu vô lượng công đức của Phật lòng chẳng bỏ lìa, vô số Thiên tử trổi nhạc ca ngâm khen ngợi cúng dường Như Lai, vô số Chư Thiên phóng đại quang minh chiếu khắp tất cả Phật độ, hiển hiện vô lượng vô số cảnh giới của Chư Phật hóa thân của Như Lai hơn hẳn cõi trời. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0177a09–0177a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Lại được vô lượng thanh tịnh. Những là:</p>
+<p class="viet">Tất cả chúng sanh thanh tịnh, tất cả Phật độ thanh tịnh, tất cả pháp thanh tịnh, trí biết khắp tất cả xứ thanh tịnh, trí vô biên khắp hư không giới thanh tịnh, trí được tất cả ngôn âm sai biệt dùng nhiều loại ngôn âm ứng khắp chúng sanh thanh tịnh, phóng vô lượng quang minh viên mãn chiếu khắp vô biên tất cả thế giới thanh tịnh, trí lực xuất sanh tam thế tất cả Bồ Tát hạnh thanh tịnh, trí lực trong một niệm vào khắp đạo tràng của tam thế tất cả Chư Phật thanh tịnh, vào vô biên tất cả thế gian khiến tất cả chúng sanh đều làm những việc nên làm thanh tịnh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0176c12–0177a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -650,12 +927,13 @@ Các mục kinh liệt kê (theo bản Việt):
 20. vô số Chư Thiên phóng đại quang minh chiếu khắp tất cả Phật độ
 21. hiển hiện vô lượng vô số cảnh giới của Chư Phật hóa thân của Như Lai hơn hẳn cõi trời.
 
-### Đoạn 37/37 · quyển 33 · văn xuôi
+### Đoạn 33/34 · quyển 33 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">爾時，復以佛神力故，十方各過百萬佛剎微塵數世界外，各有百萬佛剎微塵數諸菩薩而來集會，周遍十方，咸作是言：</span></p>
-<p class="viet">Bấy giờ do thần lực của Phật, mỗi phương trong mười phương đều quá ngoài trăm vạn Phật sát vi trần số thế giới, đều có trăm vạn Phật sát vi trần số Bồ Tát đồng đến hội họp và đồng xướng rằng: "Lành thay! Lành thay! Phật tử có thể nói được pháp đại hồi hướng này. chúng tôi đều đồng một hiệu là Kim Cang Tràng, đều từ thế giới Kim Cang Quang của Ðức Phật Kim Cang Tràng mà đến đây. Do thần lực của Phật, nơi các thế giới ấy cũng nói pháp này, chúng hội đại tràng văn từ cú nghĩa cũng như vậy cả không tăng, không giảm. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0177a25–0177b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="hanviet"><span class="han">爾時，佛神力故，十方各百萬佛剎微塵數世界六種震動，所謂：</span></p>
+<p class="viet">Như ở cung Ðâu Suất Ðà nơi thế giới này, cùng khắp mười phương nơi cung Ðâu Suất Ðà của tất cả thế giới cũng đều thuyết pháp như thế.</p>
+<p class="viet">Bấy giờ do thần lực của Phật, mỗi phương trong mười phương đều quá ngoài trăm vạn Phật sát vi trần số thế giới, đều có trăm vạn Phật sát vi trần số Bồ Tát đồng đến hội họp và đồng xướng rằng: "Lành thay! Lành thay! Phật tử có thể nói được pháp đại hồi hướng này. chúng tôi đều đồng một hiệu là Kim Cang Tràng, đều từ thế giới Kim Cang Quang của Ðức Phật Kim Cang Tràng mà đến đây. Do thần lực của Phật, nơi các thế giới ấy cũng nói pháp này, chúng hội đại tràng văn từ cú nghĩa cũng như vậy cả không tăng, không giảm.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0177a09–0177a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -666,6 +944,16 @@ Các mục kinh liệt kê (theo bản Việt):
 4. nơi các thế giới ấy cũng nói pháp này
 5. chúng hội đại tràng văn từ cú nghĩa cũng như vậy cả không tăng
 6. không giảm.
+
+### Đoạn 34/34 · quyển 33 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">爾時，復以佛神力故，十方各過百萬佛剎微塵數世界外，各有百萬佛剎微塵數諸菩薩而來集會，周遍十方，咸作是言：</span></p>
+<p class="viet">Chúng tôi thừa oai thần của Phật đến đây để chứng minh cho Ngài.</p>
+<p class="viet">Như sự chứng minh nơi đây, tất cả cung Ðâu Suất Ðà trong mười phương thế giới, chư Bồ Tát hiện đến chứng minh cũng như vậy.</p>
+<p class="viet">Kim Cang Tràng Bồ Tát thừa thần lực của Phật quan sát tất cả chúng hội khắp mười phương pháp giới, tâm đại từ bi càng thêm rộng lớn, vào công đức của tất cả Phật, thành tựu thân tự tại của Phật, quan sát chỗ sở thích của tất cả chúng sanh và thiện căn của họ đã vun trồng, đều biết rõ tất cả. Bồ Tát tùy thuận pháp thân vì họ mà hiện thân diệu sắc thanh tịnh, liền trong lúc đó nói kệ rằng:</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0177a25–0177b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 <!-- VIETLAI:END -->
 
@@ -681,7 +969,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 31, 32, 33)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 31</div><div class="kinh-body">
 <p class="viet">Bấy giờ Kim Cang Tràng Bồ Tát thừa thần lực của Phật, quan sát khắp mười phương rồi nói kệ rằng:</p>
 <p class="viet">Ðấng Vô thượng ở khắp mười phương</p>
 <p class="viet">Chẳng hề dám sanh tâm khinh mạn</p>
@@ -887,8 +1175,10 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Các pháp công đức cũng như vậy.</p>
 <p class="viet">Ðã chứng Như Lai hạnh vô thượng</p>
 <p class="viet">Ðều biết Chư Phật sức tự tại.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 32</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Thế nào là đại Bồ Tát đẳng pháp giới vô lượng hồi hướng?</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát này lấy lụa vô cấu để bịt đầu mình, trụ ngôi Pháp Sư rộng thật hành pháp thí, khởi lòng đại từ đại bi an lập chúng sanh nơi tâm Bồ đề, thường làm việc lợi ích không hề thôi nghỉ. Dùng tâm Bồ đề để nuội căn lành. Làm đức thầy Ðiều ngự cho tất cả chúng sanh, dạy đạo Nhứt thiết trí. Làm mặt trời pháp cho tất cả chúng sanh, dùng ánh sáng căn lành soi khắp tất cả. Tâm Bồ Tát luôn Bồ đề đối với chúng sanh, tu các hạnh lành không hề thôi dứt. Tâm Bồ Tát thanh tịnh trí huệ tự tại, chẳng bỏ tất cả tất cả thiện căn đạo nghiệp. Làm thượng chủ đại trí cho tất cả chúng sanh, dắt dẫn họ vào nơi đạo chơn chánh an ổn. Bồ Tát làm hướng đạo cho chúng sanh khiến họ tu tập tất cả pháp lành. Bồ Tát làm thiện hữu vững vàng bất hoại cho tất cả chúng sanh, khiến thiện căn của họ được tăng trưởng thành tựu.</p>
 <p class="viet">Chư Phật tử! Bực đại Bồ Tát này lấy pháp thí làm đầu, phát sanh tất cả pháp lành thanh tịnh, nhiếp thọ xu hướng tâm Nhứt thiết trí, nguyện lực thù thắng rốt ráo kiên cố càng thêm thành tựu, đủ oai đức lớn, nương thiện tri thức, lòng không dua dối, tư duy quan sát môn Nhứt thiết trí vô biên cảnh giới. Ðem thiện căn này hồi hướng như vầy!</p>
@@ -939,8 +1229,10 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát phương tiện dùng những thân thanh tịnh vi diệu như vậy để nhiếp thủ tất cả chúng sanh, làm cho họ đều thành tựu thân Nhứt thiết trí công đức thanh tịnh.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do pháp thí phát sanh mà hồi hướng như vầy:</p>
 <p class="viet">Nguyện thân tôi tùy ở thế giới nào mà tu hạnh Bồ Tát, chúng sanh được thấy thời đều chẳng luống uổng, họ đều phát tâm Bồ đề trọn không thối chuyển, thuận theo nghĩa chơn thiệt không bị lay động, nới tất cả thế giới, tột kiếp vi lai luôn an trụ nơi đạo Bồ Tát không hề mỏi nhàm, đại bi tràn khắp lượng đồng pháp giới, biết căn tánh của chúng sanh, thuyết pháp phải thời luôn không thôi nghỉ. Ðối với các bực thiện tri thức tâm thường chánh niệm, nhẫn đến chẳng bỏ rời khoảng một sát na. Tất cả Chư Phật thường hiện tiền lòng vững chánh niệm chưa hề tạm thời giải đãi. Tu những thiện căn không chút hư đối. Ðặt để chúng sanh nơi Nhứt thiết trí làm cho họ không thối chuyển, đủ tất cả ánh sáng Phật pháp, giữ mây đại pháp, thọ mưa đại pháp, tu hạnh Bồ Tát, vào tất cả chúng sanh, vào tất cả Phật độ, vào tất cả pháp, vào tất cả ba đời, vào trí nghiệp báo của tất cả chúng sanh, vào trí phương tiện khéo léo của tất cả Bồ Tát, vào trí xuất sanh của tất cả Bồ Tát, vào trí cảnh giới thanh tịnh của tất cả Bồ Tát, vào thần thông tự tại của tất cả Phật, vào tất cả vô biên pháp giới an trụ nơi đây để tu hạnh Bồ Tát.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a></span>
+</div></div>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 33</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lại đem thiện căn do tu tập pháp thí mà hồi hướng như vầy:</p>
 <p class="viet">Nguyện tất cả cõi Phật thảy đều thanh tịnh, dùng bất khả thuyết bất khả thuyết đồ tốt đẹp để trang nghiêm. Mỗi mỗi cõi Phật rộng lớn như pháp giới, thuần thiện, vô ngại, thanh tịnh, sáng suốt, Chư Phật hiện thành bực Vô thượng Chánh giác ở trong đó. Cảnh giới thanh tịnh trong một cõi Phật đều có thể hiện tất cả cõi Phật. Như một cõi Phật, tất cả cõi Phật cũng như vậy.</p>
 <p class="viet">Mỗi mỗi cõi đều dùng vô lượng vô biên đồ trang nghiêm châu báu thanh tịnh để nghiêm sức. Như là:</p>
@@ -970,7 +1262,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ do thần lực của Phật, mỗi phương trong mười phương đều quá ngoài trăm vạn Phật sát vi trần số thế giới, đều có trăm vạn Phật sát vi trần số Bồ Tát đồng đến hội họp và đồng xướng rằng: "Lành thay! Lành thay! Phật tử có thể nói được pháp đại hồi hướng này. chúng tôi đều đồng một hiệu là Kim Cang Tràng, đều từ thế giới Kim Cang Quang của Ðức Phật Kim Cang Tràng mà đến đây. Do thần lực của Phật, nơi các thế giới ấy cũng nói pháp này, chúng hội đại tràng văn từ cú nghĩa cũng như vậy cả không tăng, không giảm.</p>
 <p class="viet">Chúng tôi thừa oai thần của Phật đến đây để chứng minh cho Ngài.</p>
 <p class="viet">Như sự chứng minh nơi đây, tất cả cung Ðâu Suất Ðà trong mười phương thế giới, chư Bồ Tát hiện đến chứng minh cũng như vậy.</p>
-<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccdcml_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_032" target="_blank" rel="noopener">CBETA T0279_032</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a></span>
+<p class="viet">Kim Cang Tràng Bồ Tát thừa thần lực của Phật quan sát tất cả chúng hội khắp mười phương pháp giới, tâm đại từ bi càng thêm rộng lớn, vào công đức của tất cả Phật, thành tựu thân tự tại của Phật, quan sát chỗ sở thích của tất cả chúng sanh và thiện căn của họ đã vun trồng, đều biết rõ tất cả. Bồ Tát tùy thuận pháp thân vì họ mà hiện thân diệu sắc thanh tịnh, liền trong lúc đó nói kệ rằng:</p>
+<span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">
 <p class="han">爾時，金剛幢菩薩承佛神力，普觀十方而說頌言：</p>
@@ -1179,19 +1472,19 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">已住如來無上行，</p>
 <p class="han">悉知諸佛自在力。</p>
 <p class="han">大方廣佛華嚴經卷第三十一</p>
-<p class="han">于【大】＊，唐于【明】＊</p>
-<p class="han">三藏【大】＊，三藏沙門【宋】＊【元】＊【明】＊，三藏法師【宮】＊</p>
-<p class="han">奉制【大】＊，〔－〕【宋】【元】【明】【宮】＊</p>
-<p class="han">如【大】，亦如【宮】</p>
-<p class="han">辭【大】＊，詞【宋】【元】【明】【宮】＊</p>
-<p class="han">得【大】，行【聖】</p>
-<p class="han">一【大】，一切【宋】【元】【明】</p>
-<p class="han">震【大】，振【宮】【聖】</p>
-<p class="han">使【大】，悉【宮】</p>
-<p class="han">采【大】，婇【宋】【元】【明】</p>
-<p class="han">相【CB】【麗-CB】【宮】，知【大】(cf.K08n0080_p0623a22)</p>
-<p class="han">妄【CB】【麗-CB】【磧-CB】，忘【大】(cf.K08n0080_p0620a19;Q08_p0003c19)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">大方廣佛華嚴經卷[＊]第三十二</p>
 <p class="han">[＊]于闐國[＊]三藏實叉難陀[＊]奉制譯</p>
 <p class="han">十迴向品第二十五之十</p>
@@ -1216,12 +1509,12 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">「佛子！菩薩摩訶薩復以法施所生善根如是迴向：『願身隨住一切世界修菩薩行，眾生見者皆悉不虛，發菩提心永無退轉，順真實義不可傾動；於一切世界，盡未來劫，住菩薩道而無疲厭；大悲均普，量同法界；知眾生根，應時說法，常不休息；於善知識，心常正念，乃至不捨一剎那頃；一切諸佛常現在前，心常正念未曾暫懈，修諸善根無有虛偽；置諸眾生於一切智，令不退轉；具足一切佛法光明，持大法雲，受大法雨，修菩薩行；入一切眾生，入一切佛剎，入一切諸法，入一切三世，入一切眾生業報智，入一切菩薩善巧方便智，入一切菩薩出生智，入一切菩薩清淨境界智，入一切佛自在神通，入一切無邊法界，於此安住，修菩薩行。』</p>
 <p class="han">大方廣佛華嚴經卷第三十二</p>
 <p class="han">𢔌</p>
-<p class="han">辨【大】，辯【宮】</p>
-<p class="han">覲【大】，觀【聖】</p>
-<p class="han">欲【大】，為欲【宋】【元】【明】【宮】</p>
-<p class="han">耀【大】下同，曜【宮】下同</p>
-<p class="han">終【CB】【麗-CB】【磧-CB】，修【大】(cf.K08n0080_p0624a03;Q08_p0006c27)點【大】【思溪-CB】【宮-CB】，玷【北藏-CB】【龍-CB】己【CB】，已【大】，巳【麗-CB】【磧-CB】己【CB】【麗-CB】，已【大】，巳【磧-CB】(cf.K08n0080_p0627a07)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <p class="han">大方廣佛華嚴經卷[＊]第三十三</p>
 <p class="han">[＊]于闐國[＊]三藏實叉難陀[＊]奉制譯</p>
 <p class="han">十迴向品第二十五之十一</p>

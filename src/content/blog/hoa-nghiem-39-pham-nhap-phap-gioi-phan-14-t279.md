@@ -80,7 +80,9 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，開敷一切樹華夜神，欲重明其義，觀察三世如來境界而說頌言：</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Tại sao vậy?</p>
+<p class="viet">Vì đây là cảnh giới trí huệ của Như Lai, tất cả Bồ Tát còn chẳng biết được huống là những chúng sanh khác. Nhưng nay ta do oai lực của Ðức Phật, muốn khiến chúng sanh điều thuận đáng được hóa độ, ý họ mau thanh tịnh. Muốn khiến chúng sanh tu tập thiện căn, tâm họ được tự tại. Nên theo chỗ hỏi của ngươi mà ta tuyên nói.</p>
+<p class="viet">Bấy giờ Dạ Thần Khai Phu Nhất Thiết Thọ Hoa muốn tuyên lại nghĩa nầy, quán sát cảnh giới của tam thế Như Lai mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0392a26–0392b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -88,9 +90,7 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">愛樂白淨法，</span></p>
-<p class="viet">Tại sao vậy?</p>
-<p class="viet">Vì đây là cảnh giới trí huệ của Như Lai, tất cả Bồ Tát còn chẳng biết được huống là những chúng sanh khác. Nhưng nay ta do oai lực của Ðức Phật, muốn khiến chúng sanh điều thuận đáng được hóa độ, ý họ mau thanh tịnh. Muốn khiến chúng sanh tu tập thiện căn, tâm họ được tự tại. Nên theo chỗ hỏi của ngươi mà ta tuyên nói.</p>
-<p class="viet">Bấy giờ Dạ Thần Khai Phu Nhất Thiết Thọ Hoa muốn tuyên lại nghĩa nầy, quán sát cảnh giới của tam thế Như Lai mà nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0392b12–0392b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -102,19 +102,20 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0392b27–0392c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/18 · quyển 72 · văn xuôi
+### Đoạn 4/18 · quyển 72 · kệ tụng, 85 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">親近供養善知識，</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
+<p class="viet">Phật tử ngươi đã hỏi<br>Cảnh giới Phật rất sâu<br>Nam tư sát trần kiếp<br>Nói đó chẳng thể hết<br>Chẳng phải tham sân si<br>Kiêu mạn phiền não che<br>Những chúng sanh như vậy<br>Biết được Phật diệu pháp.<br>Chẳng phải bỏn sẻn ganh<br>Siểm khúc những ý trược<br>Nghiệp phiền não che đậy<br>Mà biết được Phật cảnh. <em>(… còn 73 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0392c09–0392c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 5/18 · quyển 72 · kệ tụng, 85 câu
+### Đoạn 5/18 · quyển 72 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet">Phật tử ngươi đã hỏi<br>Cảnh giới Phật rất sâu<br>Nam tư sát trần kiếp<br>Nói đó chẳng thể hết<br>Chẳng phải tham sân si<br>Kiêu mạn phiền não che<br>Những chúng sanh như vậy<br>Biết được Phật diệu pháp.<br>Chẳng phải bỏn sẻn ganh<br>Siểm khúc những ý trược<br>Nghiệp phiền não che đậy<br>Mà biết được Phật cảnh. <em>(… còn 73 câu, xem Toàn văn)</em></p>
+<p class="viet">Nầy Thiện Nam Tử! Lúc Ðức Phật ấy tu hạnh bồ tát, nghiêm tịnh thế giới hải đó. Trong thế giới hải đó có thế giới vi trần số thế giới chủng. Mỗi thế giới chủng có thế giới vi trần số thế giới. Mỗi thế giới đều có Như Lai xuất thế. Mỗi Như Lai diễn nói thế giới vi trần số tu đa la. Mỗi tu đa la thọ ký cho Phật sát vi trần số Bồ Tát, hiện những thần lực, nói những pháp môn, độ vô lượng chúng sanh.</p>
+<p class="viet">Nầy Thiện Nam Tử! Trong thế giới hải Phổ Quang Minh Chơn Kim Ma Ni Sơn, có thế giới chủng tên là Phổ Trang Nghiêm Tràng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0392c21–0393a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -122,8 +123,10 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「時，彼世界劫欲盡時，有五濁起。</span></p>
-<p class="viet">Nầy Thiện Nam Tử! Lúc Ðức Phật ấy tu hạnh bồ tát, nghiêm tịnh thế giới hải đó. Trong thế giới hải đó có thế giới vi trần số thế giới chủng. Mỗi thế giới chủng có thế giới vi trần số thế giới. Mỗi thế giới đều có Như Lai xuất thế. Mỗi Như Lai diễn nói thế giới vi trần số tu đa la. Mỗi tu đa la thọ ký cho Phật sát vi trần số Bồ Tát, hiện những thần lực, nói những pháp môn, độ vô lượng chúng sanh.</p>
-<p class="viet">Nầy Thiện Nam Tử! Trong thế giới hải Phổ Quang Minh Chơn Kim Ma Ni Sơn, có thế giới chủng tên là Phổ Trang Nghiêm Tràng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Trong Diêm Phù Đề ấy có một Vương Đô tên là Kiên Cố Diệu Bửu Trang Nghiêm Vân Đăng, một vạn đại thành rải rác bao quanh.</p>
+<p class="viet">Thời kỳ người Diêm Phù Đề thọ mạng vạn năm, có vua tên là Nhứt Thiết Pháp Ấm Viên Mãn Cái. Có năm trăm Đại Thần, sáu vạn thế nữ, bảy trăm Vương Tử. Những Vương Tử nầy đều đoan chánh dũng kiện có oai lực lớn.</p>
+<p class="viet">Đức Vua ấy có oai đức ban bố khắp Diêm Phù Đề, không có kẻ oán địch.</p>
+<p class="viet">Thế giới ấy, lúc kiếp sắp tận, có năm thứ trược phát khởi, nhơn chúng thọ mạng ngắn ngủi, của cải thiếu thốn, thân hình xấu xí, nhiều khổ ít vui, chẳng tu thập thiện, chuyên làm nghiệp ác. Giận gây hủy nhục nhau, làm quyến thuộc người xa lìa, ganh ghét hạnh phúc của người, kiến chấp tà vạy, tham cầu phi pháp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0393a06–0393a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -131,20 +134,26 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「爾時，大王聞此語已，得百萬阿僧祇大悲門，一心思惟，發十種大悲語。</span></p>
-<p class="viet">Trong Diêm Phù Đề ấy có một Vương Đô tên là Kiên Cố Diệu Bửu Trang Nghiêm Vân Đăng, một vạn đại thành rải rác bao quanh.</p>
-<p class="viet">Thời kỳ người Diêm Phù Đề thọ mạng vạn năm, có vua tên là Nhứt Thiết Pháp Ấm Viên Mãn Cái. Có năm trăm Đại Thần, sáu vạn thế nữ, bảy trăm Vương Tử. Những Vương Tử nầy đều đoan chánh dũng kiện có oai lực lớn.</p>
-<p class="viet">Đức Vua ấy có oai đức ban bố khắp Diêm Phù Đề, không có kẻ oán địch.</p>
-<p class="viet">Thế giới ấy, lúc kiếp sắp tận, có năm thứ trược phát khởi, nhơn chúng thọ mạng ngắn ngủi, của cải thiếu thốn, thân hình xấu xí, nhiều khổ ít vui, chẳng tu thập thiện, chuyên làm nghiệp ác. Giận gây hủy nhục nhau, làm quyến thuộc người xa lìa, ganh ghét hạnh phúc của người, kiến chấp tà vạy, tham cầu phi pháp. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Đại Vương! Đại Vương! Chúng tôi ngày nay nghèo cùng đói rách, bệnh tật khốn khổ, không chỗ nương tựa, không biết kêu cứu vào đâu. Chúng tôi đồng về nương với Đại Vương.</p>
+<p class="viet">Đại Vương là bực nhơn từ trí huệ, chúng tôi mong được Đại Vương ban cho an lạc, ban cho sự sống. Xin Đại Vương thương xót chúng tôi, nhiếp thọ chúng tôi. Đại Vương là bửu tạng, là cầu đò, là đường sá, là thuyền bè, là hòn đảo châu báu, là tài lợi, là thiên cung của chúng tôi. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0393a22–0393b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nhà vua nghe lời kêu than của dân chúng liền được trăm vạn vô số môn đại bi. Nhứt tâm tư duy phát khởi mười thứ đại bi ngữ:
+2. Một là: Thương thay chúng sanh sa vào hố lớn sanh tử không đáy, ta phải làm cách nào để cứu họ, cho họ an trụ nơi bực nhứt thiết trí.
+3. Hai là: Thương thay chúng sanh bị bức ngặt bởi phiền não, ta phải làm cách nào cứu hộ họ, cho họ an trụ nơi tất cả nghiệp lành.
+4. Ba là: Thương thay chúng sanh bị khủng bố bởi sanh lão bệnh tử, ta phải làm cách nào cho họ về nương, cho họ vĩnh viễn được thân tâm an lạc.
+5. Bốn là: Thương thay chúng sanh thường bị thế gian đại chúng làm ngặt làm khiếp, ta phải làm thế nào hộ trợ họ, cho họ an trụ đạo nhứt thiết trí.
 
 ### Đoạn 8/18 · quyển 72 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「作是語已，擊鼓宣令：</span></p>
-<p class="viet">Đại Vương là bực nhơn từ trí huệ, chúng tôi mong được Đại Vương ban cho an lạc, ban cho sự sống. Xin Đại Vương thương xót chúng tôi, nhiếp thọ chúng tôi. Đại Vương là bửu tạng, là cầu đò, là đường sá, là thuyền bè, là hòn đảo châu báu, là tài lợi, là thiên cung của chúng tôi.</p>
-<p class="viet">Nhà vua nghe lời kêu than của dân chúng liền được trăm vạn vô số môn đại bi. Nhứt tâm tư duy phát khởi mười thứ đại bi ngữ:</p>
-<p class="viet">Một là: Thương thay chúng sanh sa vào hố lớn sanh tử không đáy, ta phải làm cách nào để cứu họ, cho họ an trụ nơi bực nhứt thiết trí. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Năm là: Thương thay chúng sanh không có trí nhãn thường bị thân kiến nghi lầm che đậy, ta phải dùng phương tiện gì cho họ mau giải quyết kiến chấp.</p>
+<p class="viet">Sáu là: Thương thay chúng sanh thường bị si tối làm mê lầm, ta phải thế nào để làm đèn sáng cho họ soi thấy thành nhứt thiết trí.</p>
+<p class="viet">Bảy là: Thương thay chúng sanh thường bị xan tật siểm cuống làm nhơ đục, ta phải thế nào để khai hiểu họ, cho họ chứng được pháp thân thanh tịnh. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0393b12–0393b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -152,11 +161,20 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「其堅固妙寶莊嚴雲燈城，東面有門，名：</span></p>
-<p class="viet">Ba là: Thương thay chúng sanh bị khủng bố bởi sanh lão bệnh tử, ta phải làm cách nào cho họ về nương, cho họ vĩnh viễn được thân tâm an lạc.</p>
-<p class="viet">Bốn là: Thương thay chúng sanh thường bị thế gian đại chúng làm ngặt làm khiếp, ta phải làm thế nào hộ trợ họ, cho họ an trụ đạo nhứt thiết trí.</p>
-<p class="viet">Năm là: Thương thay chúng sanh không có trí nhãn thường bị thân kiến nghi lầm che đậy, ta phải dùng phương tiện gì cho họ mau giải quyết kiến chấp. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
+<p class="viet">Nói như thế xong, đức vua truyền đánh trống ban lịnh:</p>
+<p class="viet">Nay đức vua bố thí khắp tất cả chúng sanh, tùy theo nhu cầu đều làm cho đầy đủ cả.</p>
+<p class="viet">Vua lại ban lịnh cho tất cả thành trong Diêm Phù Đề và các tụ lạc đều khai kho chẩn tế: những là vàng bạc, lương thực, y phục, thuốc men, đồ dùng, giường ghế, nhà cửa, châu báu, xe cộ, lụa là gấm vóc đều đem bố thí. Nhẫn đến đức Vua có thể sẻ xả thí cung điện, vợ con, vương vị, da thịt, tay chưn, môi răng, miệng lưỡi, mũi tai, đầu mắt, tâm can tỳ phế. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0393b24–0393c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Nói như thế xong, đức vua truyền đánh trống ban lịnh:
+2. Nay đức vua bố thí khắp tất cả chúng sanh, tùy theo nhu cầu đều làm cho đầy đủ cả.
+3. Vua lại ban lịnh cho tất cả thành trong Diêm Phù Đề và các tụ lạc đều khai kho chẩn tế: những là vàng bạc, lương thực, y phục, thuốc men, đồ dùng, giường ghế, nhà cửa, châu báu, xe cộ, lụa là gấm vóc đều đem bố thí. Nhẫn đến đức Vua có thể sẻ xả thí cung điện, vợ con, vương vị, da thịt, tay chưn, môi răng, miệng lưỡi, mũi tai, đầu mắt, tâm can tỳ phế.
+4. Phía đông của Vương đô có cổng tên là Ma Ni Sơn Quang Minh. Ngoài cổng thành ấy có hội trường bố thí rộng rãi bằng phẳng trống trải rất mực trang nghiêm, đều là quả báo do tịnh nghiệp của Bồ Tát.
+5. Trong thí hội nầy có tòa sư tử, đất bằng mười thứ báu, lan can mười thứ báu, mười thứ cây báu bao quanh, dưới là kim cang bửu luân. Dùng tất cả thứ báu làm tượng long thần cầm bửu vật để trang sức hội trường, tràng phan bày hàng, lưới báu giăng che, vô lượng thứ hương luôn phất mùi thơm vi diệu, hàng lụa báu đẹp trải giăng khắp nơi, trăm ngàn âm nhạc luôn hòa tấu. Lại có bửu cái thường phóng vô lượng bửu quang minh như vàng diêm phù đàn hực hở thanh tịnh. Những anh lạc bửu linh hằng phát ra âm thanh vi diệu khuyên các chúng sanh tu hành nghiệp lành.
+6. Lúc đó đức Vua ngự tòa sư tử, hình dung đoan chánh đủ những tướng tốt, thân na la diên không hư hoại, tánh hiền thiện, tài pháp hai thứ đều tự tại, biện luận vô ngại trí huệ siêu phàm, trị nước không ai trái mạng lịnh.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -185,8 +203,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「爾時，閻浮提無量無數百千萬億那由他眾生——種種國土、種種族類、種種形貌、種種衣服、種種言辭、種種欲樂，俱來此會，觀察彼王，咸言：</span></p>
-<p class="viet">Phía đông của Vương đô có cổng tên là Ma Ni Sơn Quang Minh. Ngoài cổng thành ấy có hội trường bố thí rộng rãi bằng phẳng trống trải rất mực trang nghiêm, đều là quả báo do tịnh nghiệp của Bồ Tát.</p>
-<p class="viet">Trong thí hội nầy có tòa sư tử, đất bằng mười thứ báu, lan can mười thứ báu, mười thứ cây báu bao quanh, dưới là kim cang bửu luân. Dùng tất cả thứ báu làm tượng long thần cầm bửu vật để trang sức hội trường, tràng phan bày hàng, lưới báu giăng che, vô lượng thứ hương luôn phất mùi thơm vi diệu, hàng lụa báu đẹp trải giăng khắp nơi, trăm ngàn âm nhạc luôn hòa tấu. Lại có bửu cái thường phóng vô lượng bửu quang minh như vàng diêm phù đàn hực hở thanh tịnh. Những anh lạc bửu linh hằng phát ra âm thanh vi diệu khuyên các chúng sanh tu hành nghiệp lành.</p>
+<p class="viet">Bấy giờ vô lượng vô số chúng sanh trong Diêm Phù Đề đua nhau đến hội trường bố thí nầy, thấy đức vua ngự trên tòa sư tử, đều cho là người đại trí, đại phước, là bực đủ đức đủ hạnh đủ nguyện, là nhà đại thí chủ.</p>
+<p class="viet">Nhà vua thấy những người đến cầu xin liền sanh lòng bi mẫn, lòng hoan hỉ, lòng tôn trọng, lòng thiện hữu, lòng quảng đại, lòng tương tục, lòng tinh tấn, lòng bất thối, lòng thí xả, lòng châu biến.</p>
+<p class="viet">Lòng hoan hỉ trong giây lát của nhà vua khi thấy những người đến xin còn hơn sự khoái lạc trong trăm ngàn ức na do tha kiếp của Đao Lợi Thiên Vương, Dạ ma Thiên Vương, Đâu Suất Đà Thiên Vương, nhẫn đến hơn cả sự vui tịch tịnh trong bất khả thuyết kiếp của Tịnh Cư Thiên Vương. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0393c16–0394a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -194,20 +213,9 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「善男子！</span></p>
-<p class="viet">Lúc đó đức Vua ngự tòa sư tử, hình dung đoan chánh đủ những tướng tốt, thân na la diên không hư hoại, tánh hiền thiện, tài pháp hai thứ đều tự tại, biện luận vô ngại trí huệ siêu phàm, trị nước không ai trái mạng lịnh.</p>
-<p class="viet">Bấy giờ vô lượng vô số chúng sanh trong Diêm Phù Đề đua nhau đến hội trường bố thí nầy, thấy đức vua ngự trên tòa sư tử, đều cho là người đại trí, đại phước, là bực đủ đức đủ hạnh đủ nguyện, là nhà đại thí chủ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0394a01–0394a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 12/18 · quyển 72 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「於來乞者，生一子想，生父母想，生福田想，生難得想，生恩益想，生堅固想、師想、佛想。</span></p>
-<p class="viet">Lòng hoan hỉ của nhà vua khi thấy những người đến cầu xin cũng như vậy.</p>
-<p class="viet">Nầy Thiện Nam Tử! Nhà vua ấy nhờ thiện tri thức nên được tăng trưởng tri giải và chí nguyện nơi Phật bồ đề, các căn thành tựu, tín tâm thanh tịnh hoan hỉ viên mãn.</p>
 <p class="viet">Tại sao vậy?</p>
-<p class="viet">Vì nhà vua là bực Bồ Tát siêng tu các công hạnh cầu nhứt thiết trí. Nguyện được lợi ích tất cả chúng sanh. Nguyện được bồ đề vô lượng diệu lạc. Rời bỏ tất cả những tâm bất thiện. Thường thích chứa nhóm tất cả thiện căn. Thường nguyện cứu hộ tất cả chúng sanh. Thường thích quán sát đạo trí huệ. Thường ham tu hành pháp nhứt thiết trí. Làm thỏa mãn nguyện vọng của tất cả chúng sanh. Vào biển lớn công đức của tất cả Phật. Phá tất cả núi ma nghiệp hoặc chướng. Tùy thuận giáo hạnh của tất cả Như Lai. Thật hành đạo nhất thiết trí vô ngại. Đã có thể thâm nhập dòng nhất thiết trí. Tất cả pháp lưu thường hiện tiền. Đại nguyện vô tận làm Đại Trượng Phu, trụ pháp đại nhân. Chứa nhóm tất cả tạng lành phổ môn, lìa tất cả chấp, chẳng nhiễm tất cả cảnh giới thế gian. Biết các pháp tánh dường như hư không. Với những người đến xin xem như con một, xem như cha mẹ, xem là phước điền, xem là khó được, xem là ân nhân, xem là chỗ bền chắc, xem là Thầy, là Phật. Chẳng chọn xứ sở, chẳng lựa chủng tộc, chẳng phân hình mạo.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0394a17–0394b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Vì nhà vua là bực Bồ Tát siêng tu các công hạnh cầu nhứt thiết trí. Nguyện được lợi ích tất cả chúng sanh. Nguyện được bồ đề vô lượng diệu lạc. Rời bỏ tất cả những tâm bất thiện. Thường thích chứa nhóm tất cả thiện căn. Thường nguyện cứu hộ tất cả chúng sanh. Thường thích quán sát đạo trí huệ. Thường ham tu hành pháp nhứt thiết trí. Làm thỏa mãn nguyện vọng của tất cả chúng sanh. Vào biển lớn công đức của tất cả Phật. Phá tất cả núi ma nghiệp hoặc chướng. Tùy thuận giáo hạnh của tất cả Như Lai. Thật hành đạo nhất thiết trí vô ngại. Đã có thể thâm nhập dòng nhất thiết trí. Tất cả pháp lưu thường hiện tiền. Đại nguyện vô tận làm Đại Trượng Phu, trụ pháp đại nhân. Chứa nhóm tất cả tạng lành phổ môn, lìa tất cả chấp, chẳng nhiễm tất cả cảnh giới thế gian. Biết các pháp tánh dường như hư không. Với những người đến xin xem như con một, xem như cha mẹ, xem là phước điền, xem là khó được, xem là ân nhân, xem là chỗ bền chắc, xem là Thầy, là Phật. Chẳng chọn xứ sở, chẳng lựa chủng tộc, chẳng phân hình mạo. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0394a01–0394a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -226,11 +234,21 @@ Các mục kinh liệt kê (theo bản Việt):
 12. chẳng lựa chủng tộc
 13. chẳng phân hình mạo.
 
+### Đoạn 12/18 · quyển 72 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「於來乞者，生一子想，生父母想，生福田想，生難得想，生恩益想，生堅固想、師想、佛想。</span></p>
+<p class="viet">Trong thí hội nầy có Trưởng Giả Nữ tên là Bửu Quang Minh cùng sáu mươi đồng nữ câu hội, hình dung đoan chánh đẹp lạ, mọi người thích thấy da màu chơn kim, tóc và mắt màu xanh biếc thân phát mùi thơm, miệng diễn phạm âm, bửu y thượng diệu trang nghiêm trên thân, thường có lòng tàm quý chánh niệm chẳng loạn, đầy đủ oai nghi cung kính sư trưởng, thường nhớ thuận hành công hạnh vi diệu thậm thâm, những pháp đã nghe ghi nhớ chẳng quên, thiện căn đời trước chảy nhuầu nơi tâm, thanh tịnh quảng đại dường như hư không, khắp an lợi chúng sanh, thường thấy chư Phật cầu nhất thiết trí. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0394a17–0394b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 ### Đoạn 13/18 · quyển 72 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「時，寶光明女去王不遠，合掌頂禮，作如是念：</span></p>
-<p class="viet">Tùy theo chỗ muốn của họ, nhà vua vẫn một tâm từ bi bình đẳng vô ngại cung cấp đầy đủ cho tất cả. Người cầu lương thực thời cho lương thực. Người xin y phục thời cho y phục. Người xin vàng bạc thời cho vàng bạc. Nhẫn đến những người cầu xin xe cộ, ruộng vườn, nhà cửa, voi ngựa, châu báu, phan lọng, hương hoa, quyến thuộc vân vân, nhà vua đều cấp cho tất cả.</p>
+<p class="viet">Nơi nhà vua, nàng nghĩ là Đại Sư, là thiện tri thức, là đủ từ bi, là hay nhiếp thọ. Tâm nàng chánh trực rất vui mừng, liền cổi anh lạc dâng lên vua mà nguyện rằng:</p>
+<p class="viet">Nay Đại Vương nầy làm chỗ nương cho vô lượng vô biên chúng sanh mê tối, nguyện ngày sau tôi cũng như vậy.</p>
+<p class="viet">Như đại Vương đây, những pháp đã biết, thừa đã theo, đạo đã tu, sắc tướng đã đủ, tài sản đã có, chúng hội đã nhiếp vô biên, vô tận, khó hơn khó hoại nguyện ngày sau tôi đều được như vậy. Đức vua đây sanh ở đâu tôi đều theo sanh nơi đó. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0394b03–0394b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -238,7 +256,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「爾時，大王知此童女發如是心，而告之言：</span></p>
-<p class="viet">Trong thí hội nầy có Trưởng Giả Nữ tên là Bửu Quang Minh cùng sáu mươi đồng nữ câu hội, hình dung đoan chánh đẹp lạ, mọi người thích thấy da màu chơn kim, tóc và mắt màu xanh biếc thân phát mùi thơm, miệng diễn phạm âm, bửu y thượng diệu trang nghiêm trên thân, thường có lòng tàm quý chánh niệm chẳng loạn, đầy đủ oai nghi cung kính sư trưởng, thường nhớ thuận hành công hạnh vi diệu thậm thâm, những pháp đã nghe ghi nhớ chẳng quên, thiện căn đời trước chảy nhuầu nơi tâm, thanh tịnh quảng đại dường như hư không, khắp an lợi chúng sanh, thường thấy chư Phật cầu nhất thiết trí.</p>
+<p class="viet">Nghe đức vua nói, nàng Bửu Quang Minh rất hoan hỷ tín tâm thanh tịnh, liền nói kệ ca ngợi đức vua:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0394b12–0394b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -246,9 +264,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">草木皆枯槁，</span></p>
-<p class="viet">Bấy giờ nàng Bửu Quang minh cách đức Vua không xa, chắp tay đảnh lễ, tự nghĩ rằng: Tôi được lợi lành tôi được lợi lành. Nay tôi được thấy bực thiện tri thức.</p>
-<p class="viet">Nơi nhà vua, nàng nghĩ là Đại Sư, là thiện tri thức, là đủ từ bi, là hay nhiếp thọ. Tâm nàng chánh trực rất vui mừng, liền cổi anh lạc dâng lên vua mà nguyện rằng:</p>
-<p class="viet">Nay Đại Vương nầy làm chỗ nương cho vô lượng vô biên chúng sanh mê tối, nguyện ngày sau tôi cũng như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0394b26–0394c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -256,9 +272,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">昔時人作惡，</span></p>
-<p class="viet">Đức vua biết nàng ấy phát tâm như vậy nên bảo rằng:</p>
-<p class="viet">Nầy Đồng Nữ! Tùy ý nàng muốn ta đều cấp cho. Tất cả sở hữu nay ta đều xả cả, cho các chúng sanh đều được đầy đủ.</p>
-<p class="viet">Nghe đức vua nói, nàng Bửu Quang Minh rất hoan hỷ tín tâm thanh tịnh, liền nói kệ ca ngợi đức vua:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0394c12–0394c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -293,7 +307,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 72)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 72</div><div class="kinh-body">
 <p class="viet">Tại sao vậy?</p>
 <p class="viet">Vì đây là cảnh giới trí huệ của Như Lai, tất cả Bồ Tát còn chẳng biết được huống là những chúng sanh khác. Nhưng nay ta do oai lực của Ðức Phật, muốn khiến chúng sanh điều thuận đáng được hóa độ, ý họ mau thanh tịnh. Muốn khiến chúng sanh tu tập thiện căn, tâm họ được tự tại. Nên theo chỗ hỏi của ngươi mà ta tuyên nói.</p>
 <p class="viet">Bấy giờ Dạ Thần Khai Phu Nhất Thiết Thọ Hoa muốn tuyên lại nghĩa nầy, quán sát cảnh giới của tam thế Như Lai mà nói kệ rằng:</p>

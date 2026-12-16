@@ -176,11 +176,11 @@ Các mục kinh liệt kê (theo bản Việt):
 <span class="kinh-cite">CBETA T10 no. 279, 0099b20–0099c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 4/4 · quyển 19 · kệ tụng, 38 câu
+### Đoạn 4/4 · quyển 19 · kệ tụng, 41 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">是故此處最吉祥。</span></p>
-<p class="viet">Danh Xưng Như Lai khắp mười phương<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện Ma ni này<br>Vì thế chỗ này rất cát tường.<br>Bửu Vương Như Lai đèn thế gian<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện thanh tịnh này<br>Vì thế chỗ này rất cát tường.<br>Hỷ Mục Như Lai thấy vô ngại <em>(… còn 29 câu, xem Toàn văn)</em></p>
+<p class="viet">Danh Xưng Như Lai khắp mười phương<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện Ma ni này<br>Vì thế chỗ này rất cát tường.<br>Bửu Vương Như Lai đèn thế gian<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện thanh tịnh này<br>Vì thế chỗ này rất cát tường.<br>Hỷ Mục Như Lai thấy vô ngại <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099c02–0099c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -198,7 +198,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 19)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 19</div><div class="kinh-body">
 <p class="viet">19. PHẨM DẠ MA THIÊN CUNG THỨ MƯỜI CHÍN</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 19)</p>
 <p class="viet">Lúc bấy giờ do thần lực của Ðức Phật, khắp thập phương thế giới, trong Diêm Phù Ðề và trên đảnh Tu Di đều thấy Như Lai ngự giữa chúng hội. Chư Bồ Tát thừa oai thần của Phật mà diễn thuyết diệu pháp. Tất cả chúng đều cho rằng Ðức Phật luôn ở trước.</p>
@@ -247,6 +247,9 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì thế chỗ này rất cát tường.</p>
 <p class="viet">Khắp thập phương thế giới, tất cả Dạ Ma Thiên Vương đều ca ngợi công đức của Phật như vậy cả.</p>
 <p class="viet">Lúc Ðức Thế Tôn vào điện Ma Ni ngồi kiết già trên bửu tòa sư tử, điện này bỗng rộng rãi bao la bằng tất cả chỗ ở của thiên chúng. Thập phương thế giới cũng như vậy.</p>
+<p class="viet">20. PHẨM DẠ MA CUNG KỆ TÁN THỨ HAI MƯƠI</p>
+<p class="viet">(Hán Bộ Phần Giữa Quyển 19)</p>
+<p class="viet">Lúc đó do thần lực của Ðức Phật, mười phương đều có một đại Bồ Tát, mỗi vị đều cùng Phật sát vi trần số Bồ Tát câu hộI, từ những thế giới ngoài mười vạn Phật sát vi trần số quốc độ mà đến.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

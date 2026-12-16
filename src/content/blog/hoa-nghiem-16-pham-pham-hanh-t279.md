@@ -125,7 +125,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 17)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 17</div><div class="kinh-body">
 <p class="viet">16. PHẨM PHẠM HẠNH THỨ MƯỜI SÁU</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 17)</p>
 <p class="viet">Lúc bấy giờ Chánh Niệm Thiên Tử bạch Pháp Huệ Bồ Tát rằng: Thưa Phật tử! Trong tất cả thế giới, chư Bồ Tát y theo giáo pháp của Như Lai nhuộm y xuất gia, thế nào mà được phạm hạnh thanh tịnh, từ địa vị Bồ Tát đến đạo vô thượng bồ đề?"</p>

@@ -100,7 +100,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，金剛幢菩薩承佛神力，觀察十方一切眾會暨于法界已，善知文義，增廣大心，大悲普覆一切眾生，繫心安住三世佛種，善入一切佛功德法，成就諸佛自在之身，觀諸眾生心之所樂，及其所種一切善根</span></p>
-<p class="viet">Kim Cang Tràng Bồ Tát thừa thần lực của Phật quan sát tất cả chúng hội khắp mười phương pháp giới, tâm đại từ bi càng thêm rộng lớn, vào công đức của tất cả Phật, thành tựu thân tự tại của Phật, quan sát chỗ sở thích của tất cả chúng sanh và thiện căn của họ đã vun trồng, đều biết rõ tất cả. Bồ Tát tùy thuận pháp thân vì họ mà hiện thân diệu sắc thanh tịnh, liền trong lúc đó nói kệ rằng:</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0177b08–0177b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -168,12 +168,12 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <span class="kinh-cite">CBETA T10 no. 279, 0178b08–0178b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 10/10 · quyển 33 · kệ tụng, 190 câu
+### Đoạn 10/10 · quyển 33 · kệ tụng, 189 câu
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">功德邊際無能測。</span></p>
-<p class="viet">Bồ Tát thành tựu pháp trí huệ<br>Ngộ giải vô biên chánh pháp môn<br>Là pháp quang minh Ðiều Ngự Sư<br>Biết rõ pháp chơn thiệt vô ngại.<br>Bồ Tát là pháp đại Ðạo Sư<br>Khai thị pháp thậm thâm khó được<br>Dẫn đạo vô lượng chúng mười phương<br>Ðiều khiến an trụ trong chánh pháp.<br>Bồ Tát đã uống biển Phật pháp <em>(… còn 181 câu, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0178b19–0178b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Bồ Tát thành tựu pháp trí huệ<br>Ngộ giải vô biên chánh pháp môn<br>Là pháp quang minh Ðiều Ngự Sư<br>Biết rõ pháp chơn thiệt vô ngại.<br>Bồ Tát là pháp đại Ðạo Sư<br>Khai thị pháp thậm thâm khó được<br>Dẫn đạo vô lượng chúng mười phương<br>Ðiều khiến an trụ trong chánh pháp.<br>Bồ Tát đã uống biển Phật pháp <em>(… còn 180 câu, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0178b19–0178b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 <!-- VIETLAI:END -->
@@ -183,8 +183,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 33)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
-<p class="viet">Kim Cang Tràng Bồ Tát thừa thần lực của Phật quan sát tất cả chúng hội khắp mười phương pháp giới, tâm đại từ bi càng thêm rộng lớn, vào công đức của tất cả Phật, thành tựu thân tự tại của Phật, quan sát chỗ sở thích của tất cả chúng sanh và thiện căn của họ đã vun trồng, đều biết rõ tất cả. Bồ Tát tùy thuận pháp thân vì họ mà hiện thân diệu sắc thanh tịnh, liền trong lúc đó nói kệ rằng:</p>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 33</div><div class="kinh-body">
 <p class="viet">Bồ Tát thành tựu pháp trí huệ</p>
 <p class="viet">Ngộ giải vô biên chánh pháp môn</p>
 <p class="viet">Là pháp quang minh Ðiều Ngự Sư</p>
@@ -373,7 +372,6 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="viet">Vi trần các cõi biết được số</p>
 <p class="viet">Như vậy Chư Phật chơn Phật tử</p>
 <p class="viet">Hạnh nguyện đã tu không lường được.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a></span>
 </div></div>
@@ -569,16 +567,16 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="han">所住行願無能量。」</p>
 <p class="han">大方廣佛華嚴經卷第三十三</p>
 <p class="han">𢔌</p>
-<p class="han">綵【大】，采【宋】</p>
-<p class="han">彩【大】，采【宋】</p>
-<p class="han">跏【大】＊，加【宋】【元】【宮】＊</p>
-<p class="han">皆【大】，皆得【宋】【元】【明】【宮】</p>
-<p class="han">涌【大】＊，踊【宋】【元】【明】【宮】【聖】＊</p>
-<p class="han">妓【大】，伎【宋】【宮】</p>
-<p class="han">辭【大】，詞【宮】</p>
-<p class="han">諭【大】，喻【宋】【元】【明】【宮】</p>
-<p class="han">迥【CB】【麗-CB】，迴【大】(cf.K08n0080_p0628c25)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_033" target="_blank" rel="noopener">CBETA T0279_033</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sccpsck_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>

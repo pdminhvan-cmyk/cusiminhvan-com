@@ -155,7 +155,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="hanviet"><span class="han">爾時，世尊知諸菩薩心之所念，各隨其類，為現神通。</span></p>
 <p class="viet">Mong Ðức Thế Tôn cũng vì chúng tôi mà diễn thuyết cho!</p>
 <p class="viet">Lúc đó Ðức Thế Tôn rõ tâm niệm của chư Bồ Tát, đều tùy theo từng loại mà vì họ hiện thần thông.</p>
-<p class="viet">Sau khi Ðức Phật hiện thần thông, phương đông, quá mười Phật sát vi trần số thế giới, có thế giới hiệu Kim Sắc, Phật hiệu Bất Ðộng Trí, nơi đó có Bồ Tát tên Văn Thù Sư Lợi, cùng mười Phật sát vi trần số Bồ Tát đồng đến đây lễ Phật, rồi hóa hiện tòa liên hoa tạng sư tử ở phía đông mà ngồi kiết già trên đó. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
+<p class="viet">Sau khi Ðức Phật hiện thần thông, phương đông, quá mười Phật sát vi trần số thế giới, có thế giới hiệu Kim Sắc, Phật hiệu Bất Ðộng Trí, nơi đó có Bồ Tát tên Văn Thù Sư Lợi, cùng mười Phật sát vi trần số Bồ Tát đồng đến đây lễ Phật, rồi hóa hiện tòa liên hoa tạng sư tử ở phía đông mà ngồi kiết già trên đó. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0058a18–0058c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -163,9 +163,10 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">爾時，文殊師利菩薩摩訶薩，承佛威力，普觀一切菩薩眾會而作是言：</span></p>
-<p class="viet">Thượng phương, quá mười Phật sát vi trần số thế giới, có thế giới Bình Ðẳng Sắc, Phật hiệu Quan Sát Trí, có Bồ Tát Hiền Thủ cùng mười Phật sát vi trần số Bồ Tát đồng đến đây lễ Phật, rồi hóa hiện tòa Liên hoa tạng sư tử ở thượng phương mà ngồi kiết già trên đó.</p>
 <p class="viet">Bấy giờ, Văn Thù Sư Lợi Ðại Bồ Tát thừa thừa oai lực của Phật quan sát tất cả chúng hội Bồ Tát mà nói rằng: "Chư Bồ Tát này rất hi hữu".</p>
-<p class="viet">Chư Phật tử! Phật quốc độ chẳng thể nghĩ bàn. Phật trụ, Phật sát trang nghiêm, Phật pháp tánh, Phật sát thanh tịnh, Phật thuyết pháp, Phật xuất hiện, Phật sát thành tựu, Phật vô thượng bồ đề đều chẳng thể nghĩ bàn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Chư Phật tử! Phật quốc độ chẳng thể nghĩ bàn. Phật trụ, Phật sát trang nghiêm, Phật pháp tánh, Phật sát thanh tịnh, Phật thuyết pháp, Phật xuất hiện, Phật sát thành tựu, Phật vô thượng bồ đề đều chẳng thể nghĩ bàn.</p>
+<p class="viet">Tại sao thế?</p>
+<p class="viet">Chư Phật tử! Tất cả chư Phật trong mười phương biết rằng chúng sanh ưa thích không đồng, nên tùy chỗ thích nghi mà thuyết pháp điều phục họ, nhẫn đến khắp pháp giới, hư không giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0058c03–0058c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -173,8 +174,8 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「諸佛子！</span></p>
-<p class="viet">Chư Phật tử! Ðức Như Lai nơi thế giới Ta Bà này, trong những tứ châu thiên hạ, thị hiện nhiều thân, nhiều hiệu, nhiều sắc tướng, nhiều dài ngắn, nhiều tuổi thọ, nhiều xứ sở, nhiều căn, nhiều chỗ sanh, nhiều tiếng lời, nhiều quan sát, khiến chúng sanh đều thấy biết khác nhau.</p>
 <p class="viet">Chư Phật tử! Ðức Như Lai ở trong tứ châu thiên hạ này, hoặc hiệu Nhứt Thiết Nghĩa Thành, hoặc hiệu Viên Mãn Nguyệt, hoặc hiệu Sư Tửu Hống, hoặc hiệu Thích Ca Mâu Ni, hoặc hiệu Ðệ Nhất Tiên, hoặc hiệu Tỳ Lô Giá Na, hoặc hiệu Cù Ðàm Thị, hoặc hiệu Ðại Sa Môn, hoặc hiệu Tối Thắng, hoặc hiệu Ðạo Sư, có mười ngàn hiệu như vậy, khiến chúng sanh thấy biết riêng khác.</p>
+<p class="viet">Chư Phật tử! Phương đông của tứ thiên hạ này, có thế giới tên Thiện Hộ Ðức. Như Lai ở tại thế giới đó, hoặc hiệu Kim Cang, hoặc hiệu Tự Tại, hoặc hiệu Hữu Trí Huệ, hoặc hiệu Nan Thắng, hoặc hiệu Vân Vương, hoặc hiệu Vô Tránh, hoặc hiệu Năng Vi Chủ, hoặc hiệu Tâm Hoan Hỉ, hoặc hiệu Vô Giữ Ðẳng, hoặc hiệu Ðoạn Ngôn Luận, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết riêng khác.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0058c14–0058c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -194,15 +195,6 @@ Các mục kinh liệt kê (theo bản Việt):
 12. có mười ngàn hiệu như vậy
 13. khiến chúng sanh thấy biết riêng khác.
 
-### Đoạn 6/15 · quyển 12 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「諸佛子！</span></p>
-<p class="viet">Chư Phật tử! Phương đông của tứ thiên hạ này, có thế giới tên Thiện Hộ Ðức. Như Lai ở tại thế giới đó, hoặc hiệu Kim Cang, hoặc hiệu Tự Tại, hoặc hiệu Hữu Trí Huệ, hoặc hiệu Nan Thắng, hoặc hiệu Vân Vương, hoặc hiệu Vô Tránh, hoặc hiệu Năng Vi Chủ, hoặc hiệu Tâm Hoan Hỉ, hoặc hiệu Vô Giữ Ðẳng, hoặc hiệu Ðoạn Ngôn Luận, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết riêng khác.</p>
-<p class="viet">Chư Phật tử! Phương nam của tứ thiên hạ này, có thế giới tên Nan Nhẫn. Ủức Như Lai ở thế giới đó hoặc tên Ðế Thích, hoặc hiệu Bửu Xưng, hoặc hiệu Ly Cấu, hoặc hiệu Thật Ngữ, hoặc hiệu Năng Ðiều Phục, hoặc hiệu Cụ Túc Hỉ, hoặc hiệu Ðại Danh Xưng, hoặc hiệu Năng Lợi Ích, hoặc hiệu Vô Biên, hoặc hiệu Tối Thắng, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết riêng khác.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0058c23–0059a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Phương đông của tứ thiên hạ này
@@ -219,6 +211,14 @@ Các mục kinh liệt kê (theo bản Việt):
 12. hoặc hiệu Ðoạn Ngôn Luận
 13. có mười ngàn hiệu như vậy
 14. khiến các chúng sanh thấy biết riêng khác.
+
+### Đoạn 6/15 · quyển 12 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「諸佛子！</span></p>
+<p class="viet">Chư Phật tử! Phương nam của tứ thiên hạ này, có thế giới tên Nan Nhẫn. Ủức Như Lai ở thế giới đó hoặc tên Ðế Thích, hoặc hiệu Bửu Xưng, hoặc hiệu Ly Cấu, hoặc hiệu Thật Ngữ, hoặc hiệu Năng Ðiều Phục, hoặc hiệu Cụ Túc Hỉ, hoặc hiệu Ðại Danh Xưng, hoặc hiệu Năng Lợi Ích, hoặc hiệu Vô Biên, hoặc hiệu Tối Thắng, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết riêng khác.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0058c23–0059a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -241,6 +241,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「諸佛子！</span></p>
 <p class="viet">Chư Phật tử! Phương tây của tứ thiên hạ này, có thế giới tên Thân Huệ. Ðức Như Lai ở thế giới đó hoặc hiệu Thủy Thiên, hoặc hiệu Hỉ Kiến, hoặc hiệu Tối Thắng Vương, hoặc hiệu Chơn Thiệt Huệ, hoặc hiệu Ðáo Cứu Cánh, hoặc hiệu Hoan Hỉ, hoặc hiệu Pháp Huệ, hoặc hiệu Sở Tác Dĩ Biện, hoặc hiệu Thiện Trụ, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
+<p class="viet">Chư Phật tử! Phương bắc của tứ thiên hạ này có thế giới tên Hữu Sư Tử. Ðức Như Lai ở thế giới đó hoặc hiệu Ðại Mâu Ni, hoặc hiệu Khổ Hạnh, hoặc hiệu Thế Sở Tôn, hoặc hiệu Tối Thắng Ðiền, hoặc hiệu Nhứt Thiết Trí, hoặc hiệu Thiện Ý, hoặc hiệu Thanh Tịnh, hoặc hiệu Kề La Bạt Na, hoặc hiệu Tối Thượng Thí, hoặc hiệu Khổ Hạnh Ðắc, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0059a04–0059a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -259,15 +260,6 @@ Các mục kinh liệt kê (theo bản Việt):
 11. có mười ngàn hiệu như vậy
 12. khiến các chúng sanh thấy biết khác nhau.
 
-### Đoạn 8/15 · quyển 12 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「諸佛子！</span></p>
-<p class="viet">Chư Phật tử! Phương bắc của tứ thiên hạ này có thế giới tên Hữu Sư Tử. Ðức Như Lai ở thế giới đó hoặc hiệu Ðại Mâu Ni, hoặc hiệu Khổ Hạnh, hoặc hiệu Thế Sở Tôn, hoặc hiệu Tối Thắng Ðiền, hoặc hiệu Nhứt Thiết Trí, hoặc hiệu Thiện Ý, hoặc hiệu Thanh Tịnh, hoặc hiệu Kề La Bạt Na, hoặc hiệu Tối Thượng Thí, hoặc hiệu Khổ Hạnh Ðắc, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
-<p class="viet">Chư Phật tử! Phương đông bắc của tứ thiên hạ này có thế giới tên Diệu Quan Sát. Ðức Như Lai ở thế giới đó hoặc hiệu Ðiều Phục Ma, hoặc hiệu Thành Tựu, hoặc hiệu Tức Diệt, hoặc hiệu Hiền Thiên, hoặc hiệu Ly Tham, hoặc hiệu Thắng Huệ, hoặc hiệu Tâm Bình Ðẳng, hoặc hiệu Vô Năng Thắng, hoặc hiệu Trí Huệ Âm, hoặc hiệu Nan Xuất Hiện, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0059a14–0059a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Phương bắc của tứ thiên hạ này có thế giới tên Hữu Sư Tử. Ðức Như Lai ở thế giới đó hoặc hiệu Ðại Mâu Ni
@@ -282,6 +274,15 @@ Các mục kinh liệt kê (theo bản Việt):
 10. hoặc hiệu Khổ Hạnh Ðắc
 11. có mười ngàn hiệu như vậy
 12. khiến các chúng sanh thấy biết khác nhau.
+
+### Đoạn 8/15 · quyển 12 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「諸佛子！</span></p>
+<p class="viet">Chư Phật tử! Phương đông bắc của tứ thiên hạ này có thế giới tên Diệu Quan Sát. Ðức Như Lai ở thế giới đó hoặc hiệu Ðiều Phục Ma, hoặc hiệu Thành Tựu, hoặc hiệu Tức Diệt, hoặc hiệu Hiền Thiên, hoặc hiệu Ly Tham, hoặc hiệu Thắng Huệ, hoặc hiệu Tâm Bình Ðẳng, hoặc hiệu Vô Năng Thắng, hoặc hiệu Trí Huệ Âm, hoặc hiệu Nan Xuất Hiện, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
+<p class="viet">Chư Phật tử! Phương đông nam của thứ thiên hạ này có thế giới tên Hỉ Lạc. Ðức Như Lai ở thế giới đó hoặc hiệu Quang Diệm Tụ, hoặc hiệu Biến Tri, hoặc hiệu Bí Mật, hoặc hiệu Giải Thoát, hoặc hiệu Tánh An Trụ, hoặc hiệu Như Pháp Hành, hoặc hiệu Tịnh Nhãn Vương, hoặc hiệu Ðại Dũng Kiện, hoặc hiệu Tinh Tấn Lực, có mười ngàn hiệu như vậy khiến các chúng sanh thấy biết khác nhau.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0059a14–0059a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -298,15 +299,6 @@ Các mục kinh liệt kê (theo bản Việt):
 11. có mười ngàn hiệu như vậy
 12. khiến các chúng sanh thấy biết khác nhau.
 
-### Đoạn 9/15 · quyển 12 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「諸佛子！</span></p>
-<p class="viet">Chư Phật tử! Phương đông nam của thứ thiên hạ này có thế giới tên Hỉ Lạc. Ðức Như Lai ở thế giới đó hoặc hiệu Quang Diệm Tụ, hoặc hiệu Biến Tri, hoặc hiệu Bí Mật, hoặc hiệu Giải Thoát, hoặc hiệu Tánh An Trụ, hoặc hiệu Như Pháp Hành, hoặc hiệu Tịnh Nhãn Vương, hoặc hiệu Ðại Dũng Kiện, hoặc hiệu Tinh Tấn Lực, có mười ngàn hiệu như vậy khiến các chúng sanh thấy biết khác nhau.</p>
-<p class="viet">Chư Phật tử! Phương tây nam của tứ thiên hạ này có thế giới tên Thậm Kiên Lao. Ðức Như Lai ở thế giới đó hoặc hiệu An Trụ, hoặc hiệu Trí Vương, hoặc hiệu Viên Mãn, hoặc hiệu Bất Ðộng, hoặc hiệu Diệu Nhãn, hoặc hiệu Ðảnh Vương, hoặc hiệu Tự Tại Âm, hoặc hiệu Nhứt Thiết Thí, hoặc hiệu Trì Chúng Tiên, hoặc hiệu Thắng Tu Di, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0059a24–0059b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Phương đông nam của thứ thiên hạ này có thế giới tên Hỉ Lạc. Ðức Như Lai ở thế giới đó hoặc hiệu Quang Diệm Tụ
@@ -319,6 +311,14 @@ Các mục kinh liệt kê (theo bản Việt):
 8. hoặc hiệu Ðại Dũng Kiện
 9. hoặc hiệu Tinh Tấn Lực
 10. có mười ngàn hiệu như vậy khiến các chúng sanh thấy biết khác nhau.
+
+### Đoạn 9/15 · quyển 12 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「諸佛子！</span></p>
+<p class="viet">Chư Phật tử! Phương tây nam của tứ thiên hạ này có thế giới tên Thậm Kiên Lao. Ðức Như Lai ở thế giới đó hoặc hiệu An Trụ, hoặc hiệu Trí Vương, hoặc hiệu Viên Mãn, hoặc hiệu Bất Ðộng, hoặc hiệu Diệu Nhãn, hoặc hiệu Ðảnh Vương, hoặc hiệu Tự Tại Âm, hoặc hiệu Nhứt Thiết Thí, hoặc hiệu Trì Chúng Tiên, hoặc hiệu Thắng Tu Di, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết khác nhau.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0059a24–0059b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -379,6 +379,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「諸佛子！</span></p>
 <p class="viet">Chư Phật tử! Thượng phương của tứ thiên hạ này có thế giới tên Nhựt Trì Ðịa, Ðức Như Lai ở đó, hoặc hiệu Hữu Trí Huệ, hoặc hiệu Thanh Tịnh Diện, hoặc hiệu Giác Huệ, hoặc hiệu Thượng Thủ, hoặc hiệu Hạnh Trang Nghiêm, hoặc hiệu Phát Hoan Hỉ, hoặc hiệu Ý Thành Mãn, hoặc hiệu Như Thạch Hỏa, hoặc hiệu Trì Giới, hoặc hiệu Nhứt Ðạo, có mười ngàn hiệu như vậy, khiến các chúng sanh thấy biết sai khác.</p>
+<p class="viet">Chư Phật tử! Cõi Ta Bà này có trăm ức tứ châu thiên hạ. Ðức Như Lai ở đây có tất cả trăm vạn ức danh hiệu, khiến các chúng sanh thấy biết sai khác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0059b17–0059b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -399,15 +400,6 @@ Các mục kinh liệt kê (theo bản Việt):
 13. có mười ngàn hiệu như vậy
 14. khiến các chúng sanh thấy biết sai khác.
 
-### Đoạn 12/15 · quyển 12 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「諸佛子！</span></p>
-<p class="viet">Chư Phật tử! Cõi Ta Bà này có trăm ức tứ châu thiên hạ. Ðức Như Lai ở đây có tất cả trăm vạn ức danh hiệu, khiến các chúng sanh thấy biết sai khác.</p>
-<p class="viet">Chư Phật tử! Phương đông của cõi Ta Bà này, có thế giới tên Mật Huấn. Ðức Như Lai ở đó hoặc hiệu Bình Ðẳng, hoặc hiệu Thù Thắng, hoặc hiệu An Ủy, hoặc hiệu Khai Hiểu Ý, hoặc hiệu Văn Huệ, hoặc hiệu Chơn Thiệt Ngữ, hoặc hiệu Ðắc Tự Tại, hoặc hiệu Tối Thăng Thân, hoặc hiệu Ðại Dũng Mãnh, hoặc hiệu Vô Ðẳng Trí, có trăm vạn ức hiệu như vậy, khiến các chúng sanh thấy biết sai khác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0059b25–0059c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Phương đông của cõi Ta Bà này
@@ -424,6 +416,15 @@ Các mục kinh liệt kê (theo bản Việt):
 12. có trăm vạn ức hiệu như vậy
 13. khiến các chúng sanh thấy biết sai khác.
 
+### Đoạn 12/15 · quyển 12 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「諸佛子！</span></p>
+<p class="viet">Chư Phật tử! Phương nam của cõi Ta Bà này có thế giới tên Phong Dật. Ðức Như Lai ở đó hoặc hiệu Bổn Tánh, hoặc hiệu Cần Ý, hoặc hiệu Vô Thượng Tôn, hoặc hiệu Ðại Trí Cự, hoặc hiệu Vô Sở Y, hoặc hiệu Quang Minh Tạng, hoặc hiệu Trí Huệ Tạng, hoặc hiệu Phước Ðức Tạng, hoặc hiệu Thiên Trung Thiên, hoặc hiệu Ðại Tự Tại, có trăm vạn ức hiệu như vậy khiến chúng sanh thấy biết sai khác.</p>
+<p class="viet">Chư Phật tử! Phương tây của cõi Ta Bà này có thế giới tên Ly Cấu. Ðức Như Lai ở đó hoặc hiệu Ý Thành, hoặc hiệu Tri Ðạo, hoặc hiệu An Trụ Bổn, hoặc hiệu Năng Giải Phược, hoặc hiệu Thông Ðạt Nghĩa, hoặc hiệu Nhạo Phân Biệt, hoặc hiệu Tối Thắng Kiến, hoặc hiệu Ðiều Phục Hạnh, hoặc hiệu Chúng Khổ Hạnh, hoặc hiệu Cụ Túc Lực, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0059b25–0059c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Phương nam của cõi Ta Bà này có thế giới tên Phong Dật. Ðức Như Lai ở đó hoặc hiệu Bổn Tánh
@@ -437,14 +438,6 @@ Các mục kinh liệt kê (theo bản Việt):
 9. hoặc hiệu Thiên Trung Thiên
 10. hoặc hiệu Ðại Tự Tại
 11. có trăm vạn ức hiệu như vậy khiến chúng sanh thấy biết sai khác.
-
-### Đoạn 13/15 · quyển 12 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「諸佛子！</span></p>
-<p class="viet">Chư Phật tử! Phương tây của cõi Ta Bà này có thế giới tên Ly Cấu. Ðức Như Lai ở đó hoặc hiệu Ý Thành, hoặc hiệu Tri Ðạo, hoặc hiệu An Trụ Bổn, hoặc hiệu Năng Giải Phược, hoặc hiệu Thông Ðạt Nghĩa, hoặc hiệu Nhạo Phân Biệt, hoặc hiệu Tối Thắng Kiến, hoặc hiệu Ðiều Phục Hạnh, hoặc hiệu Chúng Khổ Hạnh, hoặc hiệu Cụ Túc Lực, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0059c06–0059c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -460,13 +453,13 @@ Các mục kinh liệt kê (theo bản Việt):
 10. hoặc hiệu Cụ Túc Lực
 11. có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.
 
-### Đoạn 14/15 · quyển 12 · văn xuôi
+### Đoạn 13/15 · quyển 12 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「諸佛子！</span></p>
 <p class="viet">Chư Phật tử! Phương bắc của cõi Ta Bà này có thế giới tên Phong Lạc. Ðức Như Lai ở đó hoặc hiệu Chiêm Bặc Hoa Sắc, hoặc hiệu Nhựt Tạng, hoặc hiệu Thiện Trụ, hoặc hiệu Hiện Thần Thông, hoặc hiệu Tánh Siêu Mại, hoặc hiệu Huệ Nhựt, hoặc hiệu Vô Ngại, hoặc hiệu Như Nguyệt Hiện, hoặc hiệu Tấn Tật Phong, hoặc hiệu Thanh Tịnh Thân, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
 <p class="viet">Chư Phật tử! Phương đông bắc của cõi Ta Bà này có thế giới tên Nhiếp Thủ. Ðức Như Lai ở đó hoặc hiệu Vĩnh Ly Khổ, hoặc hiệu Phổ Giải Thoát, hoặc hiệu Ly Thế Gian, hoặc hiệu Vô Ngại Ðịa, hoặc hiệu Ðại Phục Tạng, hoặc hiệu Giải Thoát Trí, hoặc hiệu Quá Khứ Tạng, hoặc hiệu Bửu Quang Minh, hoặc hiệu Tịnh Tín Tạng, hoặc hiệu Tâm Bất Ðộng, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0059c17–0059c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0059c06–0059c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -497,13 +490,12 @@ Các mục kinh liệt kê (theo bản Việt):
 10. hoặc hiệu Tâm Bất Ðộng
 11. có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.
 
-### Đoạn 15/15 · quyển 12 · văn xuôi
+### Đoạn 14/15 · quyển 12 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「諸佛子！</span></p>
 <p class="viet">Chư Phật tử! Phương đông nam của cõi Ta Bà này có thế giới tên Nhiêu Ích. Ðức Như Lai ở đó hoặc hiệu Hiện Quang Minh, hoặc hiệu Tận Trí, hoặc hiệu Mỹ Âm, hoặc hiệu Thắng Căn, hoặc hiệu Trang Nghiêm Cái, hoặc hiệu Tinh Tấn Căn, hoặc hiệu Ðáo Phân Biệt Bỉ Ngạn, hoặc hiệu Thắng Ðịnh, hoặc hiệu Giản Ngôn Từ, hoặc hiệu Trí Huệ Hải, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
-<p class="viet">Chư Phật tử! Phương tây nam của cõi Ta Bà này có thế giới tên Tiển Thiểu. Ðức Như Lai ở đó hoặc hiệu Mâu Ni Chủ, hoặc hiệu Cụ Chúng Bửu, hoặc hiệu Thế Giải Thoát, hoặc hiệu Biến Tri Căn, hoặc hiệu Thắng Ngôn Từ, hoặc hiệu Minh Liễu Kiến, hoặc hiệu Căn Tự Tại, hoặc hiệu Ðại Tiên Sư, hoặc hiệu Khai Ðạo Nghiệp, hoặc hiệu Kim Cang Sư Tử, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0059c28–0060a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0059c17–0059c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -520,6 +512,15 @@ Các mục kinh liệt kê (theo bản Việt):
 10. hoặc hiệu Trí Huệ Hải
 11. có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.
 
+### Đoạn 15/15 · quyển 12 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「諸佛子！</span></p>
+<p class="viet">Chư Phật tử! Phương tây nam của cõi Ta Bà này có thế giới tên Tiển Thiểu. Ðức Như Lai ở đó hoặc hiệu Mâu Ni Chủ, hoặc hiệu Cụ Chúng Bửu, hoặc hiệu Thế Giải Thoát, hoặc hiệu Biến Tri Căn, hoặc hiệu Thắng Ngôn Từ, hoặc hiệu Minh Liễu Kiến, hoặc hiệu Căn Tự Tại, hoặc hiệu Ðại Tiên Sư, hoặc hiệu Khai Ðạo Nghiệp, hoặc hiệu Kim Cang Sư Tử, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
+<p class="viet">Chư Phật tử! Phương tây bắc của thế giới Ta Bà này có thế giới tên Hoan Hỉ. Ðức Như Lai ở đó hoặc hiệu Diệu Hoa Tụ, hoặc hiệu Chiên Ðàn Cái, hoặc hiệu Liên Hoa Tạng, hoặc hiệu Siêu Việt Chư Pháp, hoặc hiệu Pháp Bửu, hoặc hiệu Phục Xuất Sanh, hoặc hiệu Quảng Ðại Nhãn, hoặc hiệu Hữu Thiện Pháp, hoặc hiệu Chuyên Niệm Pháp, hoặc hiệu Võng Tạng, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0059c28–0060a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 Các mục kinh liệt kê (theo bản Việt):
 
 1. Chư Phật tử! Phương tây nam của cõi Ta Bà này có thế giới tên Tiển Thiểu. Ðức Như Lai ở đó hoặc hiệu Mâu Ni Chủ
@@ -532,6 +533,20 @@ Các mục kinh liệt kê (theo bản Việt):
 8. hoặc hiệu Ðại Tiên Sư
 9. hoặc hiệu Khai Ðạo Nghiệp
 10. hoặc hiệu Kim Cang Sư Tử
+11. có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Chư Phật tử! Phương tây bắc của thế giới Ta Bà này có thế giới tên Hoan Hỉ. Ðức Như Lai ở đó hoặc hiệu Diệu Hoa Tụ
+2. hoặc hiệu Chiên Ðàn Cái
+3. hoặc hiệu Liên Hoa Tạng
+4. hoặc hiệu Siêu Việt Chư Pháp
+5. hoặc hiệu Pháp Bửu
+6. hoặc hiệu Phục Xuất Sanh
+7. hoặc hiệu Quảng Ðại Nhãn
+8. hoặc hiệu Hữu Thiện Pháp
+9. hoặc hiệu Chuyên Niệm Pháp
+10. hoặc hiệu Võng Tạng
 11. có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.
 
 <!-- VIETLAI:END -->
@@ -548,7 +563,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 12)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 12</div><div class="kinh-body">
 <p class="viet">7. PHẨM NHƯ LAI DANH HIỆU THỨ BẢY</p>
 <p class="viet">(Hán Bộ Phần Ðầu Quyển 12)</p>
 <p class="viet">Lúc bấy giờ Ðức Thế Tôn ở nước Ma Kiệt Ðề, trong đạo tràng bồ đề, sơ thỉ thành chánh giác, nơi điện Phổ Quang Minh, ngồi trên tòa Liên Hoa tạng sư tử, diệu ngộ đều viên mãn, tuyệt hẳn hai hạnh, đạt pháp vô tướng, an trụ nơi chỗ trụ của chư Phật, được Phật bình đẳng, đến chỗ vô chướng, chỗ làm vô ngại, đứng nơi bất tư nghì, thấy khắp tam thế.</p>
@@ -592,6 +607,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Phương đông bắc của cõi Ta Bà này có thế giới tên Nhiếp Thủ. Ðức Như Lai ở đó hoặc hiệu Vĩnh Ly Khổ, hoặc hiệu Phổ Giải Thoát, hoặc hiệu Ly Thế Gian, hoặc hiệu Vô Ngại Ðịa, hoặc hiệu Ðại Phục Tạng, hoặc hiệu Giải Thoát Trí, hoặc hiệu Quá Khứ Tạng, hoặc hiệu Bửu Quang Minh, hoặc hiệu Tịnh Tín Tạng, hoặc hiệu Tâm Bất Ðộng, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
 <p class="viet">Chư Phật tử! Phương đông nam của cõi Ta Bà này có thế giới tên Nhiêu Ích. Ðức Như Lai ở đó hoặc hiệu Hiện Quang Minh, hoặc hiệu Tận Trí, hoặc hiệu Mỹ Âm, hoặc hiệu Thắng Căn, hoặc hiệu Trang Nghiêm Cái, hoặc hiệu Tinh Tấn Căn, hoặc hiệu Ðáo Phân Biệt Bỉ Ngạn, hoặc hiệu Thắng Ðịnh, hoặc hiệu Giản Ngôn Từ, hoặc hiệu Trí Huệ Hải, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
 <p class="viet">Chư Phật tử! Phương tây nam của cõi Ta Bà này có thế giới tên Tiển Thiểu. Ðức Như Lai ở đó hoặc hiệu Mâu Ni Chủ, hoặc hiệu Cụ Chúng Bửu, hoặc hiệu Thế Giải Thoát, hoặc hiệu Biến Tri Căn, hoặc hiệu Thắng Ngôn Từ, hoặc hiệu Minh Liễu Kiến, hoặc hiệu Căn Tự Tại, hoặc hiệu Ðại Tiên Sư, hoặc hiệu Khai Ðạo Nghiệp, hoặc hiệu Kim Cang Sư Tử, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
+<p class="viet">Chư Phật tử! Phương tây bắc của thế giới Ta Bà này có thế giới tên Hoan Hỉ. Ðức Như Lai ở đó hoặc hiệu Diệu Hoa Tụ, hoặc hiệu Chiên Ðàn Cái, hoặc hiệu Liên Hoa Tạng, hoặc hiệu Siêu Việt Chư Pháp, hoặc hiệu Pháp Bửu, hoặc hiệu Phục Xuất Sanh, hoặc hiệu Quảng Ðại Nhãn, hoặc hiệu Hữu Thiện Pháp, hoặc hiệu Chuyên Niệm Pháp, hoặc hiệu Võng Tạng, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a></span>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T10 no. 279</div><div class="kinh-body">

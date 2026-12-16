@@ -73,16 +73,8 @@ Phần này đi lần lượt qua **toàn bộ 24 đoạn kinh** mà bài phụ 
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0247a08–0247a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 2/24 · quyển 47 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Tất cả chư Phật đủ Nhứt thiết trí, nơi vô lượng pháp đều đã thấy biết, dưới cội Bồ Ðề thành Ðẳng Chánh Giác, hàng phục ma quân, oai đức đặc tôn. Thân Phật sung mãn tất cả thế giới. Thần lực chỗ làm vô biên vô tận. Nơi Nhứt thiết trí đúng nghĩa sở hành đều được tự tại. Tu các công đức đều đã viên mãn. Tòa Bồ Ðề của Phật đầy đủ trang nghiêm cùng khắp mười phương tất cả thế giới, Phật ngồi trên tòa này chuyển diệu Pháp luân, nói tất cả hạnh nguyện của Bồ Tát, khai thị vô lượng Phật cảnh giới cho chư Bồ Tát đều được ngộ nhập, tu hành những diệu hạnh thanh tịnh, lại hay giáo hóa tất cả chúng sanh, khiến họ gieo căn lành sanh trong đất bình đẳng của Như Lai, trụ nơi vô biên diệu hạnh của Bồ Tát, thành tựu tất cả pháp công đức tối thắng. Tất cả thế giới, tất cả chúng sanh, tất cả cõi Phật, tất cả Pháp, tất cả Bồ Tát, tất cả giáo hóa, tất cả tam thế, tất cả điều phục, tất cả thần biến, tất cả tâm sở thích của tất cả chúng sanh đều khéo biết rõ mà làm Phật sự. Ðây là Phật sự quảng đại thứ năm.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0247a17–0247b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0247a08–0247a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -110,19 +102,45 @@ Các mục kinh liệt kê (theo bản Việt):
 21. tất cả thần biến
 22. tất cả tâm sở thích của tất cả chúng sanh đều khéo biết rõ mà làm Phật sự. Ðây là Phật sự quảng đại thứ năm.
 
-### Đoạn 3/24 · quyển 47 · văn xuôi
+### Đoạn 2/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Tất cả chư Phật chuyển bất thối pháp luân, vì làm cho chư Bồ Tát chẳng thối chuyển. Chuyển vô lượng pháp luân, vì làm cho tất cả thế gian đều biết rõ. Chuyển khai ngộ tất cả pháp luân, vì hay đại úy sư tử hống. Chuyển nhứt thiết pháp trí tạng pháp luân, vì khai cửa pháp tạng trừ ám chướng. Chuyển vô ngại pháp luân, vì đồng hư không. Chuyển vô trước pháp luân, vì quán tất cả pháp chẳng có chẳng không. Chuyển chiếu thế pháp luân, vì làm cho tất cả chúng sanh được tịnh pháp nhãn. Chuyển khai thị nhứt thiết trí pháp luân, vì cùng khắp tất cả tam thế pháp. Chuyển tất cả Phật đồng nhất pháp luân, vì tất cả Phật pháp chẳng trái nhau. Tất cả chư Phật dùng vô lượng vô số trăm ngàn ức na do tha pháp luân như vậy, tùy theo tâm sai biệt của các chúng sanh mà làm Phật sự chẳng thể nghĩ bàn. Ðây là Phật sự quảng đại thứ sáu.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0247a17–0247b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 3/24 · quyển 47 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Tất cả chư Phật vào nơi tất cả vương đô thành ấp, vì những chúng sanh mà làm Phật sự. Những là đô ấp của Nhơn Vương, đô ấp của Thiên Vương, của Long Vương, Dạ Xoa Vương, Càn Thát Bà Vương, A Tu La Vương, Ca Lâu La Vương, Khẩn Na La Vương, Ma Hầu La Già Vương, La Sát Vương, Tỳ Xá Xà Vương. Tất cả đô ấp của chư Vương như vậy lúc Phật vào cửa thành thời đại địa chấn động, quang minh chiếu khắp. Người đui được thấy, kẻ điếc được nghe, kẻ điên cuồng được tỉnh, kẻ nghèo thiếu khốn khổ được no ấm yên vui. Tất cả nhạc khí được kêu. Những đồ trang sức, hoặc đeo hay chẳng đeo đều tự phát diệu âm, ai nghe tiếng đều vui mừng cả. Tất cả chư Phật sắc thân thanh tịnh đầy đủ tướng tốt, người thấy không chán, hay vì chúng sanh mà làm Phật sự. Những là hoặc đoái ngó, hoặc quán sát, hoặc động chuyển, hoặc co duỗi, hoặc đi, đứng, ngồi, nằm, hoặc nín, hoặc nói, hoặc hiện thần thông, hoặc thuyết pháp, hoặc dạy bảo, tất cả như vậy đều vì chúng sanh mà làm Phật sự. Tất cả chư Phật khắp ở vô số thế giới, trong biển tâm sở thích của các loài chúng sanh mà khuyên họ niệm Phật, thường siêng quán sát gieo những căn lành, tu hạnh Bồ Tát, khen Phật sắc tướng vi diệu đệ nhứt, tất cả chúng sanh khó gặp gỡ. Nếu ai được thấy Phật mà sanh lòng kính tin thời phát khởi vô lượng pháp lành, chứa Phật công đức đều khắp thanh tịnh. Khen ngợi Phật công đức như vậy rồi, phân thân qua khắp mười phương thế giới khiến các chúng sanh đều được chiêm ngưỡng phụng thờ, tư duy quán sát cung kính cúng dường, trồng những căn lành được Phật hoan hỷ, thêm lớn Phật chủng, đều được thành Phật. Dùng hạnh như vậy mà làm Phật sự. Hoặc vì chúng sanh mà thị hiện sắc thân, hoặc phát diệu âm, hoặc chỉ vi tiếu, khiến họ tin mến, cúi đầu đảnh lễ, khom mình chấp tay, ca ngợi khen tặng thăm viếng hỏi thăm, dùng đây mà làm Phật sự. Tất cả chư Phật dùng vô lượng, vô số, bất khả thuyết, bất khả tư những Phật sự như vậy, ở trong tất cả thế giới tùy tâm chúng sanh sở thích, dùng sức bổn nguyện, sức đại từ bi, sức nhứt thiết trí, phương tiện giáo hóa đều làm cho họ được điều phục. Ðây là Phật sự quảng đại thứ bảy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0247b01–0247b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Tất cả chư Phật vào nơi tất cả vương đô thành ấp, vì những chúng sanh mà làm Phật sự.
+2. Những là đô ấp của Nhơn Vương, đô ấp của Thiên Vương, của Long Vương, Dạ Xoa Vương, Càn Thát Bà Vương, A Tu La Vương, Ca Lâu La Vương, Khẩn Na La Vương, Ma Hầu La Già Vương, La Sát Vương, Tỳ Xá Xà Vương.
+3. Tất cả đô ấp của chư Vương như vậy lúc Phật vào cửa thành thời đại địa chấn động, quang minh chiếu khắp.
+4. Người đui được thấy, kẻ điếc được nghe, kẻ điên cuồng được tỉnh, kẻ nghèo thiếu khốn khổ được no ấm yên vui.
+5. Tất cả nhạc khí được kêu.
+6. Những đồ trang sức, hoặc đeo hay chẳng đeo đều tự phát diệu âm, ai nghe tiếng đều vui mừng cả.
+7. Tất cả chư Phật sắc thân thanh tịnh đầy đủ tướng tốt, người thấy không chán, hay vì chúng sanh mà làm Phật sự.
+8. Những là hoặc đoái ngó, hoặc quán sát, hoặc động chuyển, hoặc co duỗi, hoặc đi, đứng, ngồi, nằm, hoặc nín, hoặc nói, hoặc hiện thần thông, hoặc thuyết pháp, hoặc dạy bảo, tất cả như vậy đều vì chúng sanh mà làm Phật sự.
+9. Tất cả chư Phật khắp ở vô số thế giới, trong biển tâm sở thích của các loài chúng sanh mà khuyên họ niệm Phật, thường siêng quán sát gieo những căn lành, tu hạnh Bồ Tát, khen Phật sắc tướng vi diệu đệ nhứt, tất cả chúng sanh khó gặp gỡ.
+10. Nếu ai được thấy Phật mà sanh lòng kính tin thời phát khởi vô lượng pháp lành, chứa Phật công đức đều khắp thanh tịnh.
+11. Khen ngợi Phật công đức như vậy rồi, phân thân qua khắp mười phương thế giới khiến các chúng sanh đều được chiêm ngưỡng phụng thờ, tư duy quán sát cung kính cúng dường, trồng những căn lành được Phật hoan hỷ, thêm lớn Phật chủng, đều được thành Phật.
+12. Dùng hạnh như vậy mà làm Phật sự.
+13. Hoặc vì chúng sanh mà thị hiện sắc thân, hoặc phát diệu âm, hoặc chỉ vi tiếu, khiến họ tin mến, cúi đầu đảnh lễ, khom mình chấp tay, ca ngợi khen tặng thăm viếng hỏi thăm, dùng đây mà làm Phật sự.
+14. Tất cả chư Phật dùng vô lượng, vô số, bất khả thuyết, bất khả tư những Phật sự như vậy, ở trong tất cả thế giới tùy tâm chúng sanh sở thích, dùng sức bổn nguyện, sức đại từ bi, sức nhứt thiết trí, phương tiện giáo hóa đều làm cho họ được điều phục.
+15. Ðây là Phật sự quảng đại thứ bảy.
 
 ### Đoạn 4/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Tất cả chư Phật vào nơi tất cả vương đô thành ấp, vì những chúng sanh mà làm Phật sự. Những là đô ấp của Nhơn Vương, đô ấp của Thiên Vương, của Long Vương, Dạ Xoa Vương, Càn Thát Bà Vương, A Tu La Vương, Ca Lâu La Vương, Khẩn Na La Vương, Ma Hầu La Già Vương, La Sát Vương, Tỳ Xá Xà Vương. Tất cả đô ấp của chư Vương như vậy lúc Phật vào cửa thành thời đại địa chấn động, quang minh chiếu khắp. Người đui được thấy, kẻ điếc được nghe, kẻ điên cuồng được tỉnh, kẻ nghèo thiếu khốn khổ được no ấm yên vui. Tất cả nhạc khí được kêu. Những đồ trang sức, hoặc đeo hay chẳng đeo đều tự phát diệu âm, ai nghe tiếng đều vui mừng cả. Tất cả chư Phật sắc thân thanh tịnh đầy đủ tướng tốt, người thấy không chán, hay vì chúng sanh mà làm Phật sự. Những là hoặc đoái ngó, hoặc quán sát, hoặc động chuyển, hoặc co duỗi, hoặc đi, đứng, ngồi, nằm, hoặc nín, hoặc nói, hoặc hiện thần thông, hoặc thuyết pháp, hoặc dạy bảo, tất cả như vậy đều vì chúng sanh mà làm Phật sự. Tất cả chư Phật khắp ở vô số thế giới, trong biển tâm sở thích của các loài chúng sanh mà khuyên họ niệm Phật, thường siêng quán sát gieo những căn lành, tu hạnh Bồ Tát, khen Phật sắc tướng vi diệu đệ nhứt, tất cả chúng sanh khó gặp gỡ. Nếu ai được thấy Phật mà sanh lòng kính tin thời phát khởi vô lượng pháp lành, chứa Phật công đức đều khắp thanh tịnh. Khen ngợi Phật công đức như vậy rồi, phân thân qua khắp mười phương thế giới khiến các chúng sanh đều được chiêm ngưỡng phụng thờ, tư duy quán sát cung kính cúng dường, trồng những căn lành được Phật hoan hỷ, thêm lớn Phật chủng, đều được thành Phật. Dùng hạnh như vậy mà làm Phật sự. Hoặc vì chúng sanh mà thị hiện sắc thân, hoặc phát diệu âm, hoặc chỉ vi tiếu, khiến họ tin mến, cúi đầu đảnh lễ, khom mình chấp tay, ca ngợi khen tặng thăm viếng hỏi thăm, dùng đây mà làm Phật sự. Tất cả chư Phật dùng vô lượng, vô số, bất khả thuyết, bất khả tư những Phật sự như vậy, ở trong tất cả thế giới tùy tâm chúng sanh sở thích, dùng sức bổn nguyện, sức đại từ bi, sức nhứt thiết trí, phương tiện giáo hóa đều làm cho họ được điều phục. Ðây là Phật sự quảng đại thứ bảy.</p>
+<p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0247b11–0247c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -130,7 +148,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Tất cả chư Phật hoặc trụ A lan nhã mà làm Phật sự. Hoặc ở chỗ tịch tịnh mà làm Phật sự. Hoặc ở chỗ rãnh rang mà làm Phật sự. Hoặc ở chỗ của Phật mà làm Phật sự. Hoặc trụ trong tam muội mà làm Phật sự. Hoặc ở một mình nơi vườn rừng mà làm Phật sự. Hoặc ẩn thân chẳng hiện mà làm Phật sự. Hoặc trụ nơi trí thậm thâm mà làm Phật sự. Hoặc trụ cảnh giới vô tỷ của Phật mà làm Phật sự. Hoặc trụ những thân hành bất khả kiến, tùy tâm sở thích sở nguyện của chúng sanh phương tiện giáo hóa không thôi nghỉ mà làm Phật sự. Hoặc dùng thân Trời cầu nhứt thiết trí mà làm Phật sự. Hoặc dùng thân Rồng, thân Dạ Xoa, nhẫn đến thân Nhơn và Phi nhơn cầu nhứt thiết trí mà làm Phật sự. Hoặc dùng thân Thanh Văn, thân Ðộc Giác, thân Bồ Tát cầu nhứt thiết trí mà làm Phật sự. Hoặc có lúc thuyết pháp, có lúc nín lặng mà làm Phật sự. Hoặc nói một Phật, hoặc nói nhiều Phật mà làm Phật sự. Hoặc nói chư Bồ Tát, tất cả hạnh, tất cả nguyện làm một hạnh nguyện mà làm Phật sự. Hoặc nói cảnh giới Phật là cảnh giới thế gian mà làm Phật sự. Hoặc nói cảnh giới thế gian là cảnh giới Phật mà làm Phật sự. Hoặc nói cảnh giới Phật là chẳng phải cảnh giới mà làm Phật sự, hoặc trụ một ngày, hoặc trụ một đêm, hoặc trụ nửa tháng, hoặc trụ một tháng, hoặc trụ một năm, nhẫn đến trụ bất khả thuyết kiếp vì các chúng sanh mà làm Phật sự. Ðây là Phật sự quảng đại thứ tám.</p>
+<p class="viet">Tất cả chư Phật hoặc trụ A lan nhã mà làm Phật sự. Hoặc ở chỗ tịch tịnh mà làm Phật sự. Hoặc ở chỗ rãnh rang mà làm Phật sự. Hoặc ở chỗ của Phật mà làm Phật sự. Hoặc trụ trong tam muội mà làm Phật sự. Hoặc ở một mình nơi vườn rừng mà làm Phật sự. Hoặc ẩn thân chẳng hiện mà làm Phật sự. Hoặc trụ nơi trí thậm thâm mà làm Phật sự. Hoặc trụ cảnh giới vô tỷ của Phật mà làm Phật sự. Hoặc trụ những thân hành bất khả kiến, tùy tâm sở thích sở nguyện của chúng sanh phương tiện giáo hóa không thôi nghỉ mà làm Phật sự. Hoặc dùng thân Trời cầu nhứt thiết trí mà làm Phật sự. Hoặc dùng thân Rồng, thân Dạ Xoa, nhẫn đến thân Nhơn và Phi nhơn cầu nhứt thiết trí mà làm Phật sự. Hoặc dùng thân Thanh Văn, thân Ðộc Giác, thân Bồ Tát cầu nhứt thiết trí mà làm Phật sự. Hoặc có lúc thuyết pháp, có lúc nín lặng mà làm Phật sự. Hoặc nói một Phật, hoặc nói nhiều Phật mà làm Phật sự. Hoặc nói chư Bồ Tát, tất cả hạnh, tất cả nguyện làm một hạnh nguyện mà làm Phật sự. Hoặc nói cảnh giới Phật là cảnh giới thế gian mà làm Phật sự. Hoặc nói cảnh giới thế gian là cảnh giới Phật mà làm Phật sự. Hoặc nói cảnh giới Phật là chẳng phải cảnh giới mà làm Phật sự, hoặc trụ một ngày, hoặc trụ một đêm, hoặc trụ nửa tháng, hoặc trụ một tháng, hoặc trụ một năm, nhẫn đến trụ bất khả thuyết kiếp vì các chúng sanh mà làm Phật sự. Ðây là Phật sự quảng đại thứ tám. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0247c09–0247c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -153,20 +171,32 @@ Các mục kinh liệt kê (theo bản Việt):
 15. hoặc trụ một năm
 16. nhẫn đến trụ bất khả thuyết kiếp vì các chúng sanh mà làm Phật sự. Ðây là Phật sự quảng đại thứ tám.
 
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Tất cả chư Phật là tạng sanh ra thiện căn thanh tịnh, làm cho các chúng sanh ở trong Phật pháp sanh tín giải thanh tịnh, các căn điều phục lìa hẳn thế gian.
+2. Làm cho chư Bồ Tát ở nơi đạo Bồ Ðề đủ sáng trí huệ chẳng do tha ngộ.
+3. Hoặc hiện thế gian thảy đều vô thường mà làm Phật sự.
+4. Hoặc nói chỗ làm thảy đều đã xong mà làm Phật sư.
+5. Hoặc nói công đức viên mãn không thiếu mà làm Phật sự.
+6. Hoặc nói dứt hẳn những căn bổn mà làm Phật sự.
+7. Hoặc khiến chúng sanh nhàm rời thế gian tùy thuận tâm Phật mà làm Phật sự.
+8. Hoặc nói thọ mạng trọn về nơi hết mà làm Phật sự.
+9. Hoặc nói thế gian không một việc đáng vui mà làm Phật sự.
+10. Hoặc vì tuyên nói tận vị lai tế cúng dường chư Phật mà làm Phật sự.
+11. Hoặc nói chư Phật chuyển tịnh pháp luân khiến người được nghe rất vui mừng mà làm Phật sự.
+12. Hoặc vì tuyên nói cảnh giới của chư Phật khiến họ phát tâm tu hành mà làm Phật sự.
+13. Hoặc vì tuyên nói niệm Phật tam muội, khiến họ phát tâm thường thích thấy Phật mà làm Phật sự.
+14. Hoặc vì tuyên nói các căn thanh tịnh, siêng cầu Phật đạo tâm không lười trễ mà làm Phật sự.
+15. Hoặc chỉ tất cả cõi Phật, quán sát những cảnh giới các loại nhơn duyên mà làm Phật sự.
+16. Hoặc nhiếp tất cả những thân chúng sanh đều làm thân Phật, làm cho những chúng sanh lười biếng buông lung đều an trụ nơi cấm giới thanh tịnh của Như Lai, mà làm Phật sự.
+17. Ðây là Phật sự quảng đại thứ chín.
+
 ### Đoạn 6/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Tất cả chư Phật là tạng sanh ra thiện căn thanh tịnh, làm cho các chúng sanh ở trong Phật pháp sanh tín giải thanh tịnh, các căn điều phục lìa hẳn thế gian. Làm cho chư Bồ Tát ở nơi đạo Bồ Ðề đủ sáng trí huệ chẳng do tha ngộ. Hoặc hiện thế gian thảy đều vô thường mà làm Phật sự. Hoặc nói chỗ làm thảy đều đã xong mà làm Phật sư. Hoặc nói công đức viên mãn không thiếu mà làm Phật sự. Hoặc nói dứt hẳn những căn bổn mà làm Phật sự. Hoặc khiến chúng sanh nhàm rời thế gian tùy thuận tâm Phật mà làm Phật sự. Hoặc nói thọ mạng trọn về nơi hết mà làm Phật sự. Hoặc nói thế gian không một việc đáng vui mà làm Phật sự. Hoặc vì tuyên nói tận vị lai tế cúng dường chư Phật mà làm Phật sự. Hoặc nói chư Phật chuyển tịnh pháp luân khiến người được nghe rất vui mừng mà làm Phật sự. Hoặc vì tuyên nói cảnh giới của chư Phật khiến họ phát tâm tu hành mà làm Phật sự. Hoặc vì tuyên nói niệm Phật tam muội, khiến họ phát tâm thường thích thấy Phật mà làm Phật sự. Hoặc vì tuyên nói các căn thanh tịnh, siêng cầu Phật đạo tâm không lười trễ mà làm Phật sự. Hoặc chỉ tất cả cõi Phật, quán sát những cảnh giới các loại nhơn duyên mà làm Phật sự. Hoặc nhiếp tất cả những thân chúng sanh đều làm thân Phật, làm cho những chúng sanh lười biếng buông lung đều an trụ nơi cấm giới thanh tịnh của Như Lai, mà làm Phật sự. Ðây là Phật sự quảng đại thứ chín.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0247c29–0248a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-### Đoạn 7/24 · quyển 47 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Tất cả chư Phật lúc nhập Niết Bàn, vô lượng chúng sanh rất lo khổ kêu gào khóc than, nhìn nhau mà nói rằng: Ðức Như Lai Thế Tôn có đại từ bi, thương xót lợi ích tất cả thế gian, làm nơi cứu, làm chỗ về cho các chúng sanh. Ðức Như Lai xuất thế rất khó gặp. Phước điền vô thượng nay đã mất hẳn. Dùng việc như vậy làm cho chúng sanh mến luyến buồn khóc mà làm Phật sự. Lại vì hóa độ tất cả trời, người, bát bộ, nên tùy theo sự thích muốn của họ, mà nát thân Phật thành ngọc Xá Lợi vô lượng vô số bất tư nghì, khiến các chúng sanh phát lòng tin thanh tịnh, cung kính tôn trọng, hoan hỷ cúng dường, tu các công đức đầy đủ viên mãn, lại xây tháp các thứ trang nghiêm đặt ở trong cung điện của Trời, Người, Bát Bộ để cúng dường. Răng, móng, tóc của Phật cũng đều dựng tháp cúng dường. Làm cho người thấy đều niệm Phật, niệm Pháp, niệm Tăng, tin mến không thôi, thành kính tôn trọng, bố thí cúng dường khắp mọi nơi, tu các công đức. Do phước này, họ được sanh cõi trời hay trong nhân gian, dòng họ tôn vinh, tài sản đầy đủ, những quyến thuộc đều thanh tịnh, chẳng đoạ ác thú, thường sanh thiện đạo, hằng được thấy Phật đủ những pháp lành, mau được xuất ly ba cõi, đều tùy sở nguyện được chứng quả nơi thừa của họ đã tu. Ðối với Ðức Như Lai thời biết ơn và báo ơn. Trọn làm chỗ quy y cho thế gian. Chư Phật Thế Tôn dầu nhập đại Niết Bàn, vẫn làm phước điền thanh tịnh bất tư nghì cho chúng sanh, là phước điền tối thượng công đức vô tận, làm cho các chúng sanh đầy đủ thiện căn, phước đức viên mãn. Ðây là Phật sự quảng đại thứ mười của chư Phật.</p>
-<span class="kinh-cite">CBETA T10 no. 279, 0248a19–0248b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<span class="kinh-cite">CBETA T10 no. 279, 0247c29–0248a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -209,52 +239,57 @@ Các mục kinh liệt kê (theo bản Việt):
 36. làm cho các chúng sanh đầy đủ thiện căn
 37. phước đức viên mãn. Ðây là Phật sự quảng đại thứ mười của chư Phật.
 
-### Đoạn 8/24 · quyển 47 · văn xuôi
+### Đoạn 7/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
 <p class="viet">Phật tử! Những Phật sự này quảng đại vô lượng bất tư nghì, tất cả thế gian trời, người, nhẫn đến tam thế Thanh Văn, Ðộc Giác đều chẳng biết được. Chỉ trừ khi oai thần của Như Lai gia hộ.</p>
 <p class="viet">Phật tử! Chư Phật Thế Tôn có mười điều vô nhị thật hành pháp tự tại:</p>
 <p class="viet">Một là tất cả chư Phật đều hay khéo nói lời thọ ký, quyết định không hai.</p>
-<p class="viet">Hai là tất cả chư Phật đều hay tùy thuận tâm niệm của chúng sanh làm cho ý họ được thỏa mãn, quyết định không hai. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0248b12–0248b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Hai là tất cả chư Phật đều hay tùy thuận tâm niệm của chúng sanh làm cho ý họ được thỏa mãn, quyết định không hai.</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0248a19–0248b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Phật tử! Chư Phật Thế Tôn có mười điều vô nhị thật hành pháp tự tại:
-2. Một là tất cả chư Phật đều hay khéo nói lời thọ ký, quyết định không hai.
-3. Hai là tất cả chư Phật đều hay tùy thuận tâm niệm của chúng sanh làm cho ý họ được thỏa mãn, quyết định không hai.
-4. Ba là tất cả chư Phật đều hay hiện giác tất cả pháp, diễn thuyết ý nghĩa, quyết định không hai.
-5. Bốn là tất cả chư Phật đều hay đầy đủ tam thế Phật trí huệ, quyết định không hai.
-6. Năm là tất cả chư Phật đều biết tam thế tất cả sát na là một sát na, quyết định không hai.
-7. Sáu là tất cả chư Phật đều biết tam thế tất cả cõi Phật vào một cõi Phật, quyết định không hai.
-8. Bảy là tất cả chư Phật đều biết tam thế tất cả lời Phật là một lời Phật, quyết định không hai.
-9. Tám là tất cả chư Phật đều biết tam thế tất cả chư Phật cùng tất cả chúng sanh được giáo hóa thể tánh bình đẳng, quyết định không hai.
-10. Chín là tất cả chư Phật đều biết thế pháp và Phật pháp tánh không sai khác, quyết định không hai.
-11. Mười là tất cả chư Phật đều biết tam thế chư Phật có bao nhiêu thiện căn đều đồng một thiện căn, quyết định không hai.
-
-### Đoạn 9/24 · quyển 47 · kệ tụng, 21 câu
+### Đoạn 8/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Chư Phật Thế Tôn có mười pháp trụ, để an trụ tất cả pháp:<br>Một là tất cả chư Phật trụ giác ngộ tất cả pháp giới.<br>Hai là tất cả chư Phật trụ đại bi ngữ.<br>Ba là tất cả chư Phật trụ bổn đại nguyện.<br>Bốn là tất cả chư Phật trụ chẳng bỏ điều phục chúng sanh.<br>Năm là tất cả chư Phật trụ pháp không tự tánh. <em>(… còn 15 câu, xem Toàn văn)</em></p>
+<p class="viet">Ba là tất cả chư Phật đều hay hiện giác tất cả pháp, diễn thuyết ý nghĩa, quyết định không hai.</p>
+<p class="viet">Bốn là tất cả chư Phật đều hay đầy đủ tam thế Phật trí huệ, quyết định không hai.</p>
+<p class="viet">Năm là tất cả chư Phật đều biết tam thế tất cả sát na là một sát na, quyết định không hai.</p>
+<p class="viet">Sáu là tất cả chư Phật đều biết tam thế tất cả cõi Phật vào một cõi Phật, quyết định không hai.</p>
+<p class="viet">Bảy là tất cả chư Phật đều biết tam thế tất cả lời Phật là một lời Phật, quyết định không hai. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0248b12–0248b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+### Đoạn 9/24 · quyển 47 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Một là tất cả chư Phật trụ giác ngộ tất cả pháp giới.</p>
+<p class="viet">Hai là tất cả chư Phật trụ đại bi ngữ.</p>
+<p class="viet">Ba là tất cả chư Phật trụ bổn đại nguyện.</p>
+<p class="viet">Bốn là tất cả chư Phật trụ chẳng bỏ điều phục chúng sanh.</p>
+<p class="viet">Năm là tất cả chư Phật trụ pháp không tự tánh.</p>
+<p class="viet">Sáu là tất cả chư Phật trụ bình đẳng lợi ích.</p>
+<p class="viet">Bảy là tất cả chư Phật trụ pháp không quên mất.</p>
+<p class="viet">Tám là tất cả chư Phật trụ tâm không chướng ngại.</p>
+<p class="viet">Chín là tất cả chư Phật trụ tâm hằng chánh định. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0248b28–0248c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
-1. Phật tử! Chư Phật Thế Tôn có mười pháp trụ, để an trụ tất cả pháp:
-2. Một là tất cả chư Phật trụ giác ngộ tất cả pháp giới.
-3. Hai là tất cả chư Phật trụ đại bi ngữ.
-4. Ba là tất cả chư Phật trụ bổn đại nguyện.
-5. Bốn là tất cả chư Phật trụ chẳng bỏ điều phục chúng sanh.
-6. Năm là tất cả chư Phật trụ pháp không tự tánh.
-7. Sáu là tất cả chư Phật trụ bình đẳng lợi ích.
-8. Bảy là tất cả chư Phật trụ pháp không quên mất.
-9. Tám là tất cả chư Phật trụ tâm không chướng ngại.
-10. Chín là tất cả chư Phật trụ tâm hằng chánh định.
-11. Mười là tất cả chư Phật trụ vào khắp tất cả pháp chẳng trái tướng thiệt tế.
+1. Một là tất cả chư Phật trụ giác ngộ tất cả pháp giới.
+2. Hai là tất cả chư Phật trụ đại bi ngữ.
+3. Ba là tất cả chư Phật trụ bổn đại nguyện.
+4. Bốn là tất cả chư Phật trụ chẳng bỏ điều phục chúng sanh.
+5. Năm là tất cả chư Phật trụ pháp không tự tánh.
+6. Sáu là tất cả chư Phật trụ bình đẳng lợi ích.
+7. Bảy là tất cả chư Phật trụ pháp không quên mất.
+8. Tám là tất cả chư Phật trụ tâm không chướng ngại.
+9. Chín là tất cả chư Phật trụ tâm hằng chánh định.
+10. Mười là tất cả chư Phật trụ vào khắp tất cả pháp chẳng trái tướng thiệt tế.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -268,16 +303,21 @@ Các mục kinh liệt kê (theo bản Việt):
 8. Bảy là biết hết tất cả những phần vị thượng trung hạ thiện căn của Bồ Tát, không thừa sót.
 9. Tám là biết hết tất cả trí viên mãn và những thiện căn của Phật chẳng tăng, chẳng giảm, không thừa sót.
 10. Chín là biết hết tất cả Pháp đều từ duyên khởi, không thừa sót.
+11. Mười là biết hết tất cả thế giới chủng, trong tất cả pháp giới những sự sai biệt như lưới Thiên Ðế, không thừa sót.
+12. Phật tử! Chư Phật Thế Tôn có mười thứ lực. Những là: quảng đại lực, tối thượng lực, vô lượng lực, đại oai đức lực, nan hoạch lực, bất thối lực, kiên cố lực, bất khả hoại lực, tất cả thế gian bất tư nghì lực, tất cả chúng sanh vô năng động lực.
 
-### Đoạn 10/24 · quyển 47 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
 
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Mười là biết hết tất cả thế giới chủng, trong tất cả pháp giới những sự sai biệt như lưới Thiên Ðế, không thừa sót.</p>
-<p class="viet">Phật tử! Chư Phật Thế Tôn có mười thứ lực. Những là: quảng đại lực, tối thượng lực, vô lượng lực, đại oai đức lực, nan hoạch lực, bất thối lực, kiên cố lực, bất khả hoại lực, tất cả thế gian bất tư nghì lực, tất cả chúng sanh vô năng động lực.</p>
-<p class="viet">Phật tử! Chư Phật Thế Tôn có mười thứ tràng đại kim cang dũng kiện pháp: <em>(… còn 2 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0248c17–0249a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+1. Một là biết hết tất cả pháp quá khứ, không thừa sót.
+2. Hai là biết hết tất cả pháp vị lai, không thừa sót.
+3. Ba là biết hết tất cả pháp hiện tại, không thừa sót.
+4. Bốn là biết hết tất cả pháp ngôn ngữ, không thừa sót.
+5. Năm là biết hết tất cả đạo thế gian, không thừa sót.
+6. Sáu là biết hết tất cả tâm chúng sanh, không thừa sót.
+7. Bảy là biết hết tất cả những phần vị thượng trung hạ thiện căn của Bồ Tát, không thừa sót.
+8. Tám là biết hết tất cả trí viên mãn và những thiện căn của Phật chẳng tăng, chẳng giảm, không thừa sót.
+9. Chín là biết hết tất cả Pháp đều từ duyên khởi, không thừa sót.
+10. Mười là biết hết tất cả thế giới chủng, trong tất cả pháp giới những sự sai biệt như lưới Thiên Ðế, không thừa sót.
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -293,11 +333,20 @@ Các mục kinh liệt kê (theo bản Việt):
 10. tất cả thế gian bất tư nghì lực
 11. tất cả chúng sanh vô năng động lực.
 
+### Đoạn 10/24 · quyển 47 · văn xuôi
+
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Tất cả chư Phật thân chẳng hư hoại, mạng chẳng thể dứt, thế gian độc dược không thể trúng, tất cả thế giới những tai thủy, hỏa, phong, điều không thể làm hại đến thân Phật. Tất cả các ma, thiên, long, bát bộ, quỷ, thần, hết thế lực của họ mưa kim cang lớn như núi Tu Di và núi Thiết Vi khắp cả Ðại Thiên thế giới đồng thời rơi xuống, chẳng thể làm tâm Phật kinh sợ, nhẫn đến một sợi lông cũng chẳng lay động, Phật vẫn đi đứng ngồi nằm như thường không đổi. Chỗ của Phật ngự, bốn phương xa gần chẳng cho rớt xuống thời không thể mưa xuống được. Giả sử Phật không ngăn mà tha hồ cho mưa, thời cũng trọn chẳng bị tổn hại. Nếu có chúng sanh được Phật hộ trì và Phật sai sử còn chẳng làm hại được, huống là thân của Như Lai. Ðây là tràng đại na la diên dũng kiện pháp thứ nhứt của Phật. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0248c17–0249a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
 ### Đoạn 11/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật có thể trong khoảng một niệm bước được bất khả thuyết bất khả thuyết thế giới vi trần số bước. Mỗi mỗi bước đó bất khả thuyết bất khả thuyết Phật sát vi trần số quốc độ. Ði mãi như vậy trải qua tất cả vi trần số kiếp. Giả sử có một tòa núi đại kim cang lớn bằng tất cả quốc độ mà Ðức Phật đã bước quan trên kia. Có bất khả thuyết bất khả thuyết Phật sát vi trần số núi đại kim cang như vậy, chư Phật có thể đem tất cả để vào một lỗ lông. Số lỗ lông nơi thân Phật bằng với số lỗ lông của tất cả thân chúng sanh trong pháp giới cộng lại. Nơi mỗi mỗi lỗ lông trên thân Phật đều để số núi đại kim cang như trên rồi giữ lấy mà du hành khắp thập phương tất cả thế giới, từ tiền tế suốt đến vị lai tế tất cả kiếp không ngơi nghỉ. Thân Phật không tổn cũng không mỏi nhọc. Tâm Phật luôn trụ đại định không tán loạn. Ðây là tràng đại kim cang dũng kiện pháp thứ ba của chư Phật.</p>
+<p class="viet">Phật tử! Tất cả chư Phật khi đã một lần ngồi ăn xong, ngồi kiết già trải qua tiền tế hậu tế bất khả thuyết kiếp, nhập nơi an lạc bất tư nghì của chư Phật hưởng. Thân Phật an trụ vắng lặng bất động, nhưng cũng chẳng bỏ phế việc hoá độ chúng sanh.</p>
+<p class="viet">Phật tử! Ví như có người nơi mỗi mỗi thế giới khắp hư không đều dùng đầu sợi lông thứ để đo lường. Chư Phật có thể ở nơi chỗ một đầu lông ngồi kiết già suốt kiếp vị lai, như nơi chỗ một đầu lông, tất cả chỗ đầu lông cũng đều như vậy</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249a11–0249a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -305,49 +354,39 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật khi đã một lần ngồi ăn xong, ngồi kiết già trải qua tiền tế hậu tế bất khả thuyết kiếp, nhập nơi an lạc bất tư nghì của chư Phật hưởng. Thân Phật an trụ vắng lặng bất động, nhưng cũng chẳng bỏ phế việc hoá độ chúng sanh.</p>
-<p class="viet">Phật tử! Ví như có người nơi mỗi mỗi thế giới khắp hư không đều dùng đầu sợi lông thứ để đo lường. Chư Phật có thể ở nơi chỗ một đầu lông ngồi kiết già suốt kiếp vị lai, như nơi chỗ một đầu lông, tất cả chỗ đầu lông cũng đều như vậy <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Phật tử! Giả sử mười phương thế giới, tất cả chúng sanh trong đó, thân của họ đều lớn bằng tất cả thuyết Phật sát vi trần số thế giới, nhẹ nặng cũng bằng. Chư Phật có thể để tất cả chúng sanh đó trên đầu một ngón tai, tất cả đầu ngón tai cũng đều như vậy, trải qua suốt tất cả kiếp vị lai, đem tất cả chúng sanh ấy vào mỗi mỗi thế giới khắp hư không cùng pháp giới không thừa sót. Mà thân tâm của Phật trọn không mỏi nhọc. Ðây là tràng đại kim cang dũng kiện pháp thứ tư của chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249a23–0249b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Phật tử! Tất cả chư Phật có thể ở nơi một thân hóa hiện bất khả thuyết bất khả thuyết Phật sát vi trần số đầu.
+2. Mỗi mỗi đầu hóa hiện bất khả thuyết bất khả thuyết Phật sát vi trần số lưỡi.
+3. Mỗi mỗi lưỡi hóa suất bất khả thuyết bất khả thuyết Phật sát vi trần số âm thanh sai khác, chúng sanh trong pháp giới không ai chẳng nghe.
+4. Mỗi mỗi âm thanh diễn bất khả thuyết bất khả thuyết Phật sát vi trần số tạng tu đa la.
+5. Mỗi mỗi tạng khế kinh diễn bất khả thuyết bất khả thuyết Phật sát vi trần số pháp.
+6. Mỗi mỗi pháp có bất khả thuyết bất khả thuyết Phật sát vi trần số văn tự cú nghĩa.
+7. Như vậy diễn thuyết suốt bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp.
+8. Mãn số kiếp này rồi lại diễn thuyết suốt bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp.
+9. Thứ đệ như vậy nhẫn đến hết tất cả thế giới vi trần số, hết tất cả chúng sanh tâm niệm số, vị lai tế kiếp còn có thể cùng tận, Như Lai hóa thân chuyển pháp luân không có cùng tận: những là trí huệ diễn thuyết pháp luân, dứt những nghi hoặc pháp luân, chiếu tất cả pháp pháp luân, khai vô ngại tạng pháp luân, khiến vô lượng chúng sanh hoan hỷ điều phục pháp luân, khai thị tất cả Bồ Tát hạnh pháp luân, cao thăng viên mãn mặt nhựt đại trí huệ pháp luân, khắp thắp đèn sáng trí huệ soi thế gian pháp luân, biện tài vô úy các thứ trang nghiêm pháp luân.
+10. Như một thân Phật dùng sức thần thông chuyển những pháp luân sai biệt như vậy, tất cả thế pháp không ví dụ được.
+11. Khắp hư không giới mỗi mỗi chỗ bằng đầu lông, có bất khả thuyết bất khả thuyết Phật sát vi trần số thế giới, trong mỗi mỗi thế giới, niệm niệm hiện bất khả thuyết bất khả thuyết Phật sát vi trần số hóa thân, mỗi mỗi hóa thân cũng đều chuyển pháp luân như vậy.
+12. Âm thanh thuyết pháp, văn tự, câu nghĩa, mỗi mỗi sung mãn tất cả pháp giới, trong đó chúng sanh đều hiểu rõ được, mà ngôn âm của Phật không đổi, không dứt, không cùng tận.
+13. Ðây là tràng đại kim cang dũng kiện pháp thứ năm của chư Phật.
 
 ### Đoạn 13/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật có thể ở nơi một thân hóa hiện bất khả thuyết bất khả thuyết Phật sát vi trần số đầu. Mỗi mỗi đầu hóa hiện bất khả thuyết bất khả thuyết Phật sát vi trần số lưỡi. Mỗi mỗi lưỡi hóa suất bất khả thuyết bất khả thuyết Phật sát vi trần số âm thanh sai khác, chúng sanh trong pháp giới không ai chẳng nghe. Mỗi mỗi âm thanh diễn bất khả thuyết bất khả thuyết Phật sát vi trần số tạng tu đa la. Mỗi mỗi tạng khế kinh diễn bất khả thuyết bất khả thuyết Phật sát vi trần số pháp. Mỗi mỗi pháp có bất khả thuyết bất khả thuyết Phật sát vi trần số văn tự cú nghĩa. Như vậy diễn thuyết suốt bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp. Mãn số kiếp này rồi lại diễn thuyết suốt bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp. Thứ đệ như vậy nhẫn đến hết tất cả thế giới vi trần số, hết tất cả chúng sanh tâm niệm số, vị lai tế kiếp còn có thể cùng tận, Như Lai hóa thân chuyển pháp luân không có cùng tận: những là trí huệ diễn thuyết pháp luân, dứt những nghi hoặc pháp luân, chiếu tất cả pháp pháp luân, khai vô ngại tạng pháp luân, khiến vô lượng chúng sanh hoan hỷ điều phục pháp luân, khai thị tất cả Bồ Tát hạnh pháp luân, cao thăng viên mãn mặt nhựt đại trí huệ pháp luân, khắp thắp đèn sáng trí huệ soi thế gian pháp luân, biện tài vô úy các thứ trang nghiêm pháp luân. Như một thân Phật dùng sức thần thông chuyển những pháp luân sai biệt như vậy, tất cả thế pháp không ví dụ được. Khắp hư không giới mỗi mỗi chỗ bằng đầu lông, có bất khả thuyết bất khả thuyết Phật sát vi trần số thế giới, trong mỗi mỗi thế giới, niệm niệm hiện bất khả thuyết bất khả thuyết Phật sát vi trần số hóa thân, mỗi mỗi hóa thân cũng đều chuyển pháp luân như vậy. Âm thanh thuyết pháp, văn tự, câu nghĩa, mỗi mỗi sung mãn tất cả pháp giới, trong đó chúng sanh đều hiểu rõ được, mà ngôn âm của Phật không đổi, không dứt, không cùng tận. Ðây là tràng đại kim cang dũng kiện pháp thứ năm của chư Phật.</p>
+<p class="viet">Phật tử! Tất cả chư Phật đều dùng đức tướng trang nghiêm hông ngực như kim cang không bị tổn hoại. Ngồi kiết già dưới cội Bồ Ðề, quân ma số đông vô biên, các thứ dị hình rất đáng kinh sợ, chúng sanh thấy đó không ai chẳng kinh sợ, hãi hùng cuồng loạn hoặc ngất chết. Chúng ma như vậy đầy chật hư không, Như Lai thấy đó lòng chẳng sợ, chẳng biến sắc, chẳng động một lông, cũng chẳng phân biệt lìa những hỉ nộ, vắng lặng thanh tịnh, trụ chỗ của Phật trụ, đủ sức từ bi, các căn điều phục, tâm vô úy và hay dẹp phục tất cả quân ma, khiến chúng ma hồi tâm cúi đầu quy y, rồi sau đó Ðức Phật dùng tam luân giáo hóa, khiến họ đều phát tâm Vô thượng Bồ Ðề, vĩnh viễn chẳng thối chuyển. Ðây là tràng đại kim cang dũng kiện pháp thứ sáu của chư Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249b06–0249c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Phật tử! Tất cả chư Phật có thể ở nơi một thân hóa hiện bất khả thuyết bất khả thuyết Phật sát vi trần số đầu. Mỗi mỗi đầu hóa hiện bất khả thuyết bất khả thuyết Phật sát vi trần số lưỡi. Mỗi mỗi lưỡi hóa suất bất khả thuyết bất khả thuyết Phật sát vi trần số âm thanh sai khác, chúng sanh trong pháp giới không ai chẳng nghe. Mỗi mỗi âm thanh diễn bất khả thuyết bất khả thuyết Phật sát vi trần số tạng tu đa la. Mỗi mỗi tạng khế kinh diễn bất khả thuyết bất khả thuyết Phật sát vi trần số pháp. Mỗi mỗi pháp có bất khả thuyết bất khả thuyết Phật sát vi trần số văn tự cú nghĩa. Như vậy diễn thuyết suốt bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp. Mãn số kiếp này rồi lại diễn thuyết suốt bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp. Thứ đệ như vậy nhẫn đến hết tất cả thế giới vi trần số, hết tất cả chúng sanh tâm niệm số, vị lai tế kiếp còn có thể cùng tận, Như Lai hóa thân chuyển pháp luân không có cùng tận:
-2. những là trí huệ diễn thuyết pháp luân
-3. dứt những nghi hoặc pháp luân
-4. chiếu tất cả pháp pháp luân
-5. khai vô ngại tạng pháp luân
-6. khiến vô lượng chúng sanh hoan hỷ điều phục pháp luân
-7. khai thị tất cả Bồ Tát hạnh pháp luân
-8. cao thăng viên mãn mặt nhựt đại trí huệ pháp luân
-9. khắp thắp đèn sáng trí huệ soi thế gian pháp luân
-10. biện tài vô úy các thứ trang nghiêm pháp luân. Như một thân Phật dùng sức thần thông chuyển những pháp luân sai biệt như vậy
-11. tất cả thế pháp không ví dụ được. Khắp hư không giới mỗi mỗi chỗ bằng đầu lông
-12. có bất khả thuyết bất khả thuyết Phật sát vi trần số thế giới
-13. trong mỗi mỗi thế giới
-14. niệm niệm hiện bất khả thuyết bất khả thuyết Phật sát vi trần số hóa thân
-15. mỗi mỗi hóa thân cũng đều chuyển pháp luân như vậy. Âm thanh thuyết pháp
-16. văn tự
-17. câu nghĩa
-18. mỗi mỗi sung mãn tất cả pháp giới
-19. trong đó chúng sanh đều hiểu rõ được
-20. mà ngôn âm của Phật không đổi
-21. không dứt
-22. không cùng tận. Ðây là tràng đại kim cang dũng kiện pháp thứ năm của chư Phật.
 
 ### Đoạn 14/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật đều dùng đức tướng trang nghiêm hông ngực như kim cang không bị tổn hoại. Ngồi kiết già dưới cội Bồ Ðề, quân ma số đông vô biên, các thứ dị hình rất đáng kinh sợ, chúng sanh thấy đó không ai chẳng kinh sợ, hãi hùng cuồng loạn hoặc ngất chết. Chúng ma như vậy đầy chật hư không, Như Lai thấy đó lòng chẳng sợ, chẳng biến sắc, chẳng động một lông, cũng chẳng phân biệt lìa những hỉ nộ, vắng lặng thanh tịnh, trụ chỗ của Phật trụ, đủ sức từ bi, các căn điều phục, tâm vô úy và hay dẹp phục tất cả quân ma, khiến chúng ma hồi tâm cúi đầu quy y, rồi sau đó Ðức Phật dùng tam luân giáo hóa, khiến họ đều phát tâm Vô thượng Bồ Ðề, vĩnh viễn chẳng thối chuyển. Ðây là tràng đại kim cang dũng kiện pháp thứ sáu của chư Phật.</p>
+<p class="viet">Phật tử! Tất cả chư Phật có âm thanh vô ngại. Âm thanh đó khắp tất cả thế giới mười phương, chúng sanh được nghe tự nhiên điều phục. Âm thanh của chư Như Lai phát ra, tất cả núi lớn như Tu Di đều không ngăn chướng được. Cung trời, cung rồng, cung của bát bộ thần cũng không ngăn chướng được. Những âm thanh cao lớn của tất cả thế giới cũng không che chướng được. Tùy theo tất cả chúng sanh đáng được hoá độ đều được nghe, đều hiểu rõ văn tự cú nghĩa. Ðây là tràng đại kim cang dũng kiện pháp thứ bảy của chư Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249c02–0249c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -355,7 +394,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật có âm thanh vô ngại. Âm thanh đó khắp tất cả thế giới mười phương, chúng sanh được nghe tự nhiên điều phục. Âm thanh của chư Như Lai phát ra, tất cả núi lớn như Tu Di đều không ngăn chướng được. Cung trời, cung rồng, cung của bát bộ thần cũng không ngăn chướng được. Những âm thanh cao lớn của tất cả thế giới cũng không che chướng được. Tùy theo tất cả chúng sanh đáng được hoá độ đều được nghe, đều hiểu rõ văn tự cú nghĩa. Ðây là tràng đại kim cang dũng kiện pháp thứ bảy của chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
+<p class="viet">Phật tử! Tất cả chư Phật tâm không chướng ngại. Trong trăm ngàn ức na do tha bất khả thuyết bất khả thuyết kiếp hằng khéo thanh tịnh. Tam thế tất cả chư Phật đồng một thể tánh, không đục, không mờ, không ngã, không ngã sở, chẳng trong, chẳng ngoài, rõ cảnh trống lặng chẳng sanh vọng tưởng, không sở y, không sở tác, chẳng trụ các tướng, dứt hẳn phân biệt, bổn tánh thanh tịnh, bỏ rời tất cả phan duyên ức niệm, với tất cả pháp thường không chống đối. Trụ nơi thiệt tế ly dục thanh tịnh, nhập chơn pháp giới. Diễn thuyết vô tận, rời số lượng, chẳng số lượng, bao nhiêu vọng tưởng tuyệt vi vô vi. Tất cả ngôn thuyết, nơi bất khả thuyết vô biên cảnh giới đều đã thông đạt, vô ngại, vô tận trí huệ phương tiện thành tựu Thập lực. Tất cả công đức trang nghiêm thanh tịnh. Diễn thuyết vô lượng những pháp đều chẳng trái với thiệt tướng. Nơi những pháp quá khứ vị lai hiện tại trong pháp giới đều bình đẳng không khác rốt ráo tự tại. Nhập tạng tối thắng của tất cả pháp. Với tất cả pháp môn chánh niệm chẳng lầm. An trụ mười phương tất cả cõi Phật mà không động chuyển. Ðược trí bất đoạn, biết tất cả pháp rốt ráo không sót. Hết những hữu lậu, tâm khéo giải thoát, huệ khéo giải thoát, trụ nơi thiệt tế thông đạt vô ngại, tâm thường chánh định. Nơi tam thế pháp và tâm hành của tất cả chúng sanh, khoảng một niệm liễu đạt tất cả đều không chướng ngại. Ðây là tràng đại kim cang dũng kiện pháp thứ tám của chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249c13–0250a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -363,15 +402,37 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật đồng một pháp thân, cảnh giới vô lượng thân, công đức vô biên thân, thế gian vô tận thân, tam giới bất nhiễm thân, tùy niệm thị hiện thân, chẳng thiệt chẳng hư bình đẳng thanh tịnh thân, không lai không khứ vô vi bất hoại thân, nhứt tướng vô tướng pháp tự tánh thân, không xứ không phương khắp tất cả thân, thần biến tự tại vô biên sắc tướng thân, các loại thị hiện vào khắp tất cả thân, diệu pháp phương tiện thân, trí tạng phổ chiếu thân, thị pháp bình đẳng thân, phổ biến pháp giới thân, không động không phân biệt, chẳng có chẳng không thường thanh tịnh thân, chẳng phương tiện chẳng không phương tiện, chẳng diệt chẳng không diệt, tùy theo những tín giải của tất cả chúng sanh đáng hóa độ mà thị hiện thân. Từ tất cả công đức mà sanh ra thân, đủ tất cả Phật pháp chơn như thân, bổn tánh tịch tịnh không chướng ngại thân, thành tựu tất cả vô ngại pháp thân, trụ khắp tất cả pháp giới thanh tịnh thân, phân hình cùng khắp tất cả thế gian thân, không phan duyên không thối chuyển trọn giải thoát đủ nhứt thiết trí rõ thấu khắp cả thân. Ðây là tràng đại kim cang dũng kiện pháp thứ chín của chư Phật.</p>
+<p class="viet">Phật tử! Tất cả chư Phật đồng ngộ tất cả Như Lai pháp, đồng tu tất cả Bồ Tát hạnh, hoặc nguyện hoặc trí thanh tịnh bình đẳng, cũng như đại hải đều được đầy đủ, hành lực tôn thắng chưa từng thối kiếp, trụ nơi vô lượng cảnh giới của các tam muội, hiển thị tất cả đạo, khuyến thiện căn ác, trí lực đệ nhất, diễn pháp vô úy, tùy có ai hỏi đều khéo đáp, trí huệ thuyết pháp bình đẳng thanh tịnh, thân ngữ ý hành đều không tạp. Trụ nơi Phật chủng tánh của chư Phật đã trụ. Dùng trí huệ Phật mà làm Phật sự. Trụ nhứt thiết trí diễn vô lượng pháp, không có căn bổn, không có biên tế, thần thông trí tuệ bất tư nghì. Tất cả thế gian không ai hiểu được. Trí huệ thâm nhập thấy tất cả các pháp vi diệu quảng đại vô lượng vô biên, tam thế pháp môn điều khéo thông đạt, tất cả thế giới đều hay khai hiểu. Dùng trí xuất thế nơi các thế gian làm bất khả thuyết Phật sự. Thành trí bất thối vào số chư Phật. Dầu đã chứng được pháp chẳng thể ngôn thuyết rời văn tự, mà hay khai thị các thứ ngôn từ. Dùng trí Phổ Hiền nhóm những hạnh lành. Thành tựu diệu huệ một niệm tương ưng, đều biết rõ được tất cả pháp. Tất cả chúng sanh như trước đã nhớ, điều y theo tự thừa để ban dạy pháp đó. Tất cả các pháp, tất cả thế giới, tất cả chúng sanh, tất cả tam thế, ở trong pháp giới cảnh giới như vậy có vô lượng vô biên, dùng trí vô ngại điều thấy biết được. Tất cả chư Phật trong một niệm, tùy chỗ đáng hóa độ mà xuất thế, ở cõi thanh tịnh thành Ðẳng Chánh Giác, hiện thần thông lực, khai ngộ tam thế tất cả chúng sanh, tâm ý và thức chẳng lỗi thời. Chúng sanh vô biên, thế giới vô biên, pháp giới vô biên, tam thế vô biên chư Phật tối thắng cũng vô biên điều hiện trong đó mà thành Chánh Giác, dùng Phật trí huệ phương tiện khai ngộ không thôi dứt. Tất cả chư Phật dùng thần thông lực hiện tối diệu thân, trụ vô biên xứ, đại bi phương tiện tâm không chướng ngại, trong tất cả thời gian thường vì chúng sanh thuyết pháp không thôi dứt. Ðây là tràng đại kim cang dũng kiện pháp thứ mười của chư Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0250a08–0250a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Phật tử! Tất cả chư Phật đồng ngộ tất cả Như Lai pháp, đồng tu tất cả Bồ Tát hạnh, hoặc nguyện hoặc trí thanh tịnh bình đẳng, cũng như đại hải đều được đầy đủ, hành lực tôn thắng chưa từng thối kiếp, trụ nơi vô lượng cảnh giới của các tam muội, hiển thị tất cả đạo, khuyến thiện căn ác, trí lực đệ nhất, diễn pháp vô úy, tùy có ai hỏi đều khéo đáp, trí huệ thuyết pháp bình đẳng thanh tịnh, thân ngữ ý hành đều không tạp.
+2. Trụ nơi Phật chủng tánh của chư Phật đã trụ.
+3. Dùng trí huệ Phật mà làm Phật sự.
+4. Trụ nhứt thiết trí diễn vô lượng pháp, không có căn bổn, không có biên tế, thần thông trí tuệ bất tư nghì.
+5. Tất cả thế gian không ai hiểu được.
+6. Trí huệ thâm nhập thấy tất cả các pháp vi diệu quảng đại vô lượng vô biên, tam thế pháp môn điều khéo thông đạt, tất cả thế giới đều hay khai hiểu.
+7. Dùng trí xuất thế nơi các thế gian làm bất khả thuyết Phật sự.
+8. Thành trí bất thối vào số chư Phật.
+9. Dầu đã chứng được pháp chẳng thể ngôn thuyết rời văn tự, mà hay khai thị các thứ ngôn từ.
+10. Dùng trí Phổ Hiền nhóm những hạnh lành.
+11. Thành tựu diệu huệ một niệm tương ưng, đều biết rõ được tất cả pháp.
+12. Tất cả chúng sanh như trước đã nhớ, điều y theo tự thừa để ban dạy pháp đó.
+13. Tất cả các pháp, tất cả thế giới, tất cả chúng sanh, tất cả tam thế, ở trong pháp giới cảnh giới như vậy có vô lượng vô biên, dùng trí vô ngại điều thấy biết được.
+14. Tất cả chư Phật trong một niệm, tùy chỗ đáng hóa độ mà xuất thế, ở cõi thanh tịnh thành Ðẳng Chánh Giác, hiện thần thông lực, khai ngộ tam thế tất cả chúng sanh, tâm ý và thức chẳng lỗi thời.
+15. Chúng sanh vô biên, thế giới vô biên, pháp giới vô biên, tam thế vô biên chư Phật tối thắng cũng vô biên điều hiện trong đó mà thành Chánh Giác, dùng Phật trí huệ phương tiện khai ngộ không thôi dứt.
+16. Tất cả chư Phật dùng thần thông lực hiện tối diệu thân, trụ vô biên xứ, đại bi phương tiện tâm không chướng ngại, trong tất cả thời gian thường vì chúng sanh thuyết pháp không thôi dứt.
+17. Ðây là tràng đại kim cang dũng kiện pháp thứ mười của chư Phật.
 
 ### Đoạn 17/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tất cả chư Phật đồng ngộ tất cả Như Lai pháp, đồng tu tất cả Bồ Tát hạnh, hoặc nguyện hoặc trí thanh tịnh bình đẳng, cũng như đại hải đều được đầy đủ, hành lực tôn thắng chưa từng thối kiếp, trụ nơi vô lượng cảnh giới của các tam muội, hiển thị tất cả đạo, khuyến thiện căn ác, trí lực đệ nhất, diễn pháp vô úy, tùy có ai hỏi đều khéo đáp, trí huệ thuyết pháp bình đẳng thanh tịnh, thân ngữ ý hành đều không tạp. Trụ nơi Phật chủng tánh của chư Phật đã trụ. Dùng trí huệ Phật mà làm Phật sự. Trụ nhứt thiết trí diễn vô lượng pháp, không có căn bổn, không có biên tế, thần thông trí tuệ bất tư nghì. Tất cả thế gian không ai hiểu được. Trí huệ thâm nhập thấy tất cả các pháp vi diệu quảng đại vô lượng vô biên, tam thế pháp môn điều khéo thông đạt, tất cả thế giới đều hay khai hiểu. Dùng trí xuất thế nơi các thế gian làm bất khả thuyết Phật sự. Thành trí bất thối vào số chư Phật. Dầu đã chứng được pháp chẳng thể ngôn thuyết rời văn tự, mà hay khai thị các thứ ngôn từ. Dùng trí Phổ Hiền nhóm những hạnh lành. Thành tựu diệu huệ một niệm tương ưng, đều biết rõ được tất cả pháp. Tất cả chúng sanh như trước đã nhớ, điều y theo tự thừa để ban dạy pháp đó. Tất cả các pháp, tất cả thế giới, tất cả chúng sanh, tất cả tam thế, ở trong pháp giới cảnh giới như vậy có vô lượng vô biên, dùng trí vô ngại điều thấy biết được. Tất cả chư Phật trong một niệm, tùy chỗ đáng hóa độ mà xuất thế, ở cõi thanh tịnh thành Ðẳng Chánh Giác, hiện thần thông lực, khai ngộ tam thế tất cả chúng sanh, tâm ý và thức chẳng lỗi thời. Chúng sanh vô biên, thế giới vô biên, pháp giới vô biên, tam thế vô biên chư Phật tối thắng cũng vô biên điều hiện trong đó mà thành Chánh Giác, dùng Phật trí huệ phương tiện khai ngộ không thôi dứt. Tất cả chư Phật dùng thần thông lực hiện tối diệu thân, trụ vô biên xứ, đại bi phương tiện tâm không chướng ngại, trong tất cả thời gian thường vì chúng sanh thuyết pháp không thôi dứt. Ðây là tràng đại kim cang dũng kiện pháp thứ mười của chư Phật.</p>
+<p class="viet">Phật tử! Tràng đại kim cang dũng kiện pháp của tất cả chư Phật vô lượng vô biên bất tư nghì. Tất cả chúng sanh và hàng nhị thừa không hiểu biết được. Chỉ trừ người được Ðức Như Lai dùng thần lực gia hộ.</p>
+<p class="viet">Phật tử! Chư Phật Thế Tôn có mười pháp quyết định:</p>
+<p class="viet">Những là tất cả chư Phật quyết định từ Trời Ðâu Suất thọ mãn hạ sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0250a22–0250b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
@@ -379,33 +440,13 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Phật tử! Tràng đại kim cang dũng kiện pháp của tất cả chư Phật vô lượng vô biên bất tư nghì. Tất cả chúng sanh và hàng nhị thừa không hiểu biết được. Chỉ trừ người được Ðức Như Lai dùng thần lực gia hộ.</p>
-<p class="viet">Phật tử! Chư Phật Thế Tôn có mười pháp quyết định:</p>
-<p class="viet">Những là tất cả chư Phật quyết định từ Trời Ðâu Suất thọ mãn hạ sanh.</p>
 <p class="viet">Tất cả chư Phật quyết định thị hiện thọ sanh ở thai mười tháng.</p>
-<p class="viet">Tất cả chư Phật quyết định nhàm chán thế tục thích cầu xuất gia. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0250b19–0250c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Phật tử! Chư Phật Thế Tôn có mười pháp quyết định:
-2. Những là tất cả chư Phật quyết định từ Trời Ðâu Suất thọ mãn hạ sanh.
-3. Tất cả chư Phật quyết định thị hiện thọ sanh ở thai mười tháng.
-4. Tất cả chư Phật quyết định nhàm chán thế tục thích cầu xuất gia.
-5. Tất cả chư Phật quyết định ngồi dưới cây Bồ Ðề ngộ các Phật pháp thành Ðẳng Chánh Giác.
-
-### Đoạn 19/24 · quyển 47 · văn xuôi
-
-<div class="kinh"><div class="kinh-body">
-<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Tất cả chư Phật quyết định nhàm chán thế tục thích cầu xuất gia.</p>
+<p class="viet">Tất cả chư Phật quyết định ngồi dưới cây Bồ Ðề ngộ các Phật pháp thành Ðẳng Chánh Giác.</p>
 <p class="viet">Tất cả chư Phật quyết định trong một niệm ngộ tất cả pháp, tất cả thế giới thị hiện thần lực.</p>
 <p class="viet">Tất cả chư Phật quyết định hay ứng thời chuyển diệu pháp luân.</p>
-<p class="viet">Tất cả chư Phật quyết định hay tùy kia đã gieo căn lành ứng thời thuyết pháp để thọ ký cho họ.</p>
-<p class="viet">Tất cả chư Phật quyết định hay ứng thời vì họ mà làm Phật sự.</p>
-<p class="viet">Tất cả chư Phật quyết định hay vì chư Bồ Tát đã thành tựu mà thọ ký.</p>
-<p class="viet">Tất cả chư Phật quyết định hay một niệm đáp khắp lời hỏi của tất cả chúng sanh. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0250c04–0250c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Tất cả chư Phật quyết định hay tùy kia đã gieo căn lành ứng thời thuyết pháp để thọ ký cho họ. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0250b19–0250c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
@@ -414,20 +455,24 @@ Các mục kinh liệt kê (theo bản Việt):
 2. Một là tất cả chư Phật, nếu có người thấy Phật, thời mau được xa lìa tất cả ác thú.
 3. Hai là tất cả chư Phật, nếu có người thấy Phật thời mau được viên mãn công đức thù thắng.
 4. Ba là tất cả chư Phật, nếu có người thấy Phật, thời mau được thành tựu thiện căn quảng đại.
-5. Bốn là tất cả chư Phật, nếu có người thấy Phật, thời mau được sanh lên trời tịnh diệu.
-6. Năm là tất cả chư Phật, nếu có người thấy Phật, thời mau trừ dứt được tất cả nghi lầm.
 
-### Đoạn 20/24 · quyển 47 · văn xuôi
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là tất cả chư Phật, nếu có người thấy Phật, thời mau được xa lìa tất cả ác thú.
+2. Hai là tất cả chư Phật, nếu có người thấy Phật thời mau được viên mãn công đức thù thắng.
+3. Ba là tất cả chư Phật, nếu có người thấy Phật, thời mau được thành tựu thiện căn quảng đại.
+
+### Đoạn 19/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Sáu là tất cả chư Phật, nếu có người đã phát Bồ Ðề tâm mà được thấy Phật, thời mau được thành tựu tín giải quãng đại vĩnh viễn không thối chuyển, có thể tùy chỗ đáng độ mà giáo hóa chúng sanh. Nếu người chưa phát tâm Bồ Ðề mà được thấy Phật thời mau phát tâm Vô Thượng Chánh Ðẳng Giác.</p>
-<p class="viet">Bảy là tất cả chư Phật, nếu người chưa nhập chánh vị mà được thấy Phật thời mau nhập chánh vị.</p>
-<p class="viet">Tám là tất cả chư Phật, nếu ai được thấy Phật, thời mau được thanh tịnh tất cá các căn thế gian và xuất thế gian. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0250c17–0250c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Bốn là tất cả chư Phật, nếu có người thấy Phật, thời mau được sanh lên trời tịnh diệu.</p>
+<p class="viet">Năm là tất cả chư Phật, nếu có người thấy Phật, thời mau trừ dứt được tất cả nghi lầm.</p>
+<p class="viet">Sáu là tất cả chư Phật, nếu có người đã phát Bồ Ðề tâm mà được thấy Phật, thời mau được thành tựu tín giải quãng đại vĩnh viễn không thối chuyển, có thể tùy chỗ đáng độ mà giáo hóa chúng sanh. Nếu người chưa phát tâm Bồ Ðề mà được thấy Phật thời mau phát tâm Vô Thượng Chánh Ðẳng Giác. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0250c04–0250c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-### Đoạn 21/24 · quyển 47 · văn xuôi
+### Đoạn 20/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
@@ -436,74 +481,77 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bốn là tất cả chư Phật thành tựu đại nguyện, tất cả Bồ Tát phải thường ghi nhớ.</p>
 <p class="viet">Năm là tất cả chư Phật chứa nhóm thiện căn, tất cả Bồ Tát phải thường ghi nhớ.</p>
 <p class="viet">Sáu là tất cả chư Phật đã đủ phạm hạnh, tất cả Bồ Tát phải thường ghi nhớ.</p>
-<p class="viet">Bảy là tất cả chư Phật hiện thành Chánh giác, tất cả Bồ Tát phải thường ghi nhớ. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0250c28–0251a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Bảy là tất cả chư Phật hiện thành Chánh giác, tất cả Bồ Tát phải thường ghi nhớ. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0250c17–0250c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
-Các mục kinh liệt kê (theo bản Việt):
+### Đoạn 21/24 · quyển 47 · văn xuôi
 
-1. Phật tử! Chư Phật Thế Tôn có mười điều trụ nơi nhứt thiết trí:
-2. Một là tất cả chư Phật ở trong một niệm đều biết tam thế tất cả chúng sanh tâm và tâm sở hành.
-3. Hai là tất cả chư Phật ở trong một niệm đều biết tam thế tất cả chúng sanh chứa nhóm các nghiệp và nghiệp quả báo.
-4. Ba là tất cả chư Phật ở trong một niệm đều biết tất cả chúng sanh tùy sở nghi mà dùng tam luân giáo hóa điều phục.
-5. Bốn là tất cả chư Phật ở trong một niệm biết hết pháp giới tất cả chúng sanh chỗ có tâm tướng, ở tất cả xứ khắp hiện Phật xuất thế, khiến họ đều được phương tiện nhiếp thọ.
+<div class="kinh"><div class="kinh-body">
+<p class="hanviet"><span class="han">「佛子！</span></p>
+<p class="viet">Hai là tất cả chư Phật ở trong một niệm đều biết tam thế tất cả chúng sanh chứa nhóm các nghiệp và nghiệp quả báo.</p>
+<p class="viet">Ba là tất cả chư Phật ở trong một niệm đều biết tất cả chúng sanh tùy sở nghi mà dùng tam luân giáo hóa điều phục.</p>
+<p class="viet">Bốn là tất cả chư Phật ở trong một niệm biết hết pháp giới tất cả chúng sanh chỗ có tâm tướng, ở tất cả xứ khắp hiện Phật xuất thế, khiến họ đều được phương tiện nhiếp thọ.</p>
+<p class="viet">Năm là tất cả chư Phật ở trong một niệm tùy khắp tâm nhạo dục giải của tất cả chúng sanh trong pháp giới mà thị hiện thuyết pháp cho họ điều phục. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
+<span class="kinh-cite">CBETA T10 no. 279, 0250c28–0251a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
 
 ### Đoạn 22/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Năm là tất cả chư Phật ở trong một niệm tùy khắp tâm nhạo dục giải của tất cả chúng sanh trong pháp giới mà thị hiện thuyết pháp cho họ điều phục.</p>
-<p class="viet">Sáu là tất cả chư Phật ở trong một niệm đều biết tâm sở thích của tất cả chúng sanh trong pháp giới mà vì hiện thần lực.</p>
-<p class="viet">Bảy là tất cả chư Phật ở trong một niệm khắp tất cả chỗ tùy theo tất cả chúng sanh đáng được hóa độ mà thị hiện xuất thế, vì họ nói thân Phật chẳng nên thủ trước. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
+<p class="viet">Một là tất cả chư Phật hằng tại chánh định ở trong một niệm khắp tất cả chỗ vì khắp chúng sanh mà nói rộng diệu pháp.</p>
+<p class="viet">Hai là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vì các chúng sanh mà nói vô ngã tế.</p>
+<p class="viet">Ba là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vào suốt tam thế.</p>
+<p class="viet">Bốn là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vào khắp mười phương Phật độ quảng đại. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0251a16–0251b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
 Các mục kinh liệt kê (theo bản Việt):
 
-1. Phật tử! Chư Phật Thế Tôn có mười Phật tam muội vô lượng bất tư nghì:
-2. Một là tất cả chư Phật hằng tại chánh định ở trong một niệm khắp tất cả chỗ vì khắp chúng sanh mà nói rộng diệu pháp.
-3. Hai là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vì các chúng sanh mà nói vô ngã tế.
-4. Ba là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vào suốt tam thế.
-5. Bốn là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vào khắp mười phương Phật độ quảng đại.
+1. Một là tất cả chư Phật hằng tại chánh định ở trong một niệm khắp tất cả chỗ vì khắp chúng sanh mà nói rộng diệu pháp.
+2. Hai là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vì các chúng sanh mà nói vô ngã tế.
+3. Ba là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vào suốt tam thế.
+4. Bốn là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ vào khắp mười phương Phật độ quảng đại.
+5. Năm là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ hiện khắp vô lượng Phật thân.
+6. Sáu là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ tùy những tâm giải của các chúng sanh mà hiện thân ngữ ý.
+7. Bảy là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ nói chơn tế ly dục của tất cả pháp.
+8. Tám là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ diễn thuyết tất cả duyên khởi tự tánh.
+9. Chín là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ thị hiện vô lượng sự trang nghiêm quảng đại của thế gian và xuất thế gian, khiến các chúng sanh thường được thấy Phật.
+10. Mười là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ khiến các chúng sanh đều được thông đạt tất cả Phật pháp vô lượng giải thoát, rốt ráo đến nơi bĩ ngạn vô thượng.
 
 ### Đoạn 23/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">「佛子！</span></p>
-<p class="viet">Năm là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ hiện khắp vô lượng Phật thân.</p>
-<p class="viet">Sáu là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ tùy những tâm giải của các chúng sanh mà hiện thân ngữ ý.</p>
-<p class="viet">Bảy là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ nói chơn tế ly dục của tất cả pháp.</p>
-<p class="viet">Tám là tất cả chư Phật hằng tại chánh định, ở trong một niệm khắp tất cả chỗ diễn thuyết tất cả duyên khởi tự tánh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
+<p class="viet">Một là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật xuất thế.</p>
+<p class="viet">Hai là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật chuyển tịnh pháp luân.</p>
+<p class="viet">Ba là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chúng sanh được giáo hóa điều phục.</p>
+<p class="viet">Bốn là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật quốc độ.</p>
+<p class="viet">Năm là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết Bồ Tát thọ ký. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0251b05–0251b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+Các mục kinh liệt kê (theo bản Việt):
+
+1. Một là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật xuất thế.
+2. Hai là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật chuyển tịnh pháp luân.
+3. Ba là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chúng sanh được giáo hóa điều phục.
+4. Bốn là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật quốc độ.
+5. Năm là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết Bồ Tát thọ ký.
+6. Sáu là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả chư Phật.
+7. Bảy là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả thế giới chủng.
+8. Tám là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả thần thông.
+9. Chín là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả chúng sanh.
+10. Mười là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả Phật sự.
 
 ### Đoạn 24/24 · quyển 47 · văn xuôi
 
 <div class="kinh"><div class="kinh-body">
 <p class="hanviet"><span class="han">大方廣佛華嚴經卷第四十七</span></p>
-<p class="viet">Phật tử! Chư Phật Thế Tôn có mười vô ngại giải thoát:</p>
-<p class="viet">Một là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật xuất thế.</p>
-<p class="viet">Hai là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật chuyển tịnh pháp luân.</p>
-<p class="viet">Ba là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chúng sanh được giáo hóa điều phục.</p>
-<p class="viet">Bốn là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật quốc độ. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
-<span class="kinh-cite">CBETA T10 no. 279, 0251b18–0251b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
+<p class="viet">Tải về dạng file RTF</p>
+<span class="kinh-cite">CBETA T10 no. 279, 0251b18–0251b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-
-Các mục kinh liệt kê (theo bản Việt):
-
-1. Phật tử! Chư Phật Thế Tôn có mười vô ngại giải thoát:
-2. Một là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật xuất thế.
-3. Hai là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật chuyển tịnh pháp luân.
-4. Ba là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chúng sanh được giáo hóa điều phục.
-5. Bốn là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết chư Phật quốc độ.
-6. Năm là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết Bồ Tát thọ ký.
-7. Sáu là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả chư Phật.
-8. Bảy là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả thế giới chủng.
-9. Tám là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả thần thông.
-10. Chín là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả chúng sanh.
-11. Mười là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả Phật sự.
-12. « Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »
-13. Tải về dạng file RTF
 
 <!-- VIETLAI:END -->
 
@@ -519,7 +567,7 @@ Các mục kinh liệt kê (theo bản Việt):
 
 <details class="toan-van">
 <summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 47)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 47</div><div class="kinh-body">
 <p class="viet">Tất cả chư Phật đủ Nhứt thiết trí, nơi vô lượng pháp đều đã thấy biết, dưới cội Bồ Ðề thành Ðẳng Chánh Giác, hàng phục ma quân, oai đức đặc tôn. Thân Phật sung mãn tất cả thế giới. Thần lực chỗ làm vô biên vô tận. Nơi Nhứt thiết trí đúng nghĩa sở hành đều được tự tại. Tu các công đức đều đã viên mãn. Tòa Bồ Ðề của Phật đầy đủ trang nghiêm cùng khắp mười phương tất cả thế giới, Phật ngồi trên tòa này chuyển diệu Pháp luân, nói tất cả hạnh nguyện của Bồ Tát, khai thị vô lượng Phật cảnh giới cho chư Bồ Tát đều được ngộ nhập, tu hành những diệu hạnh thanh tịnh, lại hay giáo hóa tất cả chúng sanh, khiến họ gieo căn lành sanh trong đất bình đẳng của Như Lai, trụ nơi vô biên diệu hạnh của Bồ Tát, thành tựu tất cả pháp công đức tối thắng. Tất cả thế giới, tất cả chúng sanh, tất cả cõi Phật, tất cả Pháp, tất cả Bồ Tát, tất cả giáo hóa, tất cả tam thế, tất cả điều phục, tất cả thần biến, tất cả tâm sở thích của tất cả chúng sanh đều khéo biết rõ mà làm Phật sự. Ðây là Phật sự quảng đại thứ năm.</p>
 <p class="viet">Tất cả chư Phật chuyển bất thối pháp luân, vì làm cho chư Bồ Tát chẳng thối chuyển. Chuyển vô lượng pháp luân, vì làm cho tất cả thế gian đều biết rõ. Chuyển khai ngộ tất cả pháp luân, vì hay đại úy sư tử hống. Chuyển nhứt thiết pháp trí tạng pháp luân, vì khai cửa pháp tạng trừ ám chướng. Chuyển vô ngại pháp luân, vì đồng hư không. Chuyển vô trước pháp luân, vì quán tất cả pháp chẳng có chẳng không. Chuyển chiếu thế pháp luân, vì làm cho tất cả chúng sanh được tịnh pháp nhãn. Chuyển khai thị nhứt thiết trí pháp luân, vì cùng khắp tất cả tam thế pháp. Chuyển tất cả Phật đồng nhất pháp luân, vì tất cả Phật pháp chẳng trái nhau. Tất cả chư Phật dùng vô lượng vô số trăm ngàn ức na do tha pháp luân như vậy, tùy theo tâm sai biệt của các chúng sanh mà làm Phật sự chẳng thể nghĩ bàn. Ðây là Phật sự quảng đại thứ sáu.</p>
 <p class="viet">Tất cả chư Phật vào nơi tất cả vương đô thành ấp, vì những chúng sanh mà làm Phật sự. Những là đô ấp của Nhơn Vương, đô ấp của Thiên Vương, của Long Vương, Dạ Xoa Vương, Càn Thát Bà Vương, A Tu La Vương, Ca Lâu La Vương, Khẩn Na La Vương, Ma Hầu La Già Vương, La Sát Vương, Tỳ Xá Xà Vương. Tất cả đô ấp của chư Vương như vậy lúc Phật vào cửa thành thời đại địa chấn động, quang minh chiếu khắp. Người đui được thấy, kẻ điếc được nghe, kẻ điên cuồng được tỉnh, kẻ nghèo thiếu khốn khổ được no ấm yên vui. Tất cả nhạc khí được kêu. Những đồ trang sức, hoặc đeo hay chẳng đeo đều tự phát diệu âm, ai nghe tiếng đều vui mừng cả. Tất cả chư Phật sắc thân thanh tịnh đầy đủ tướng tốt, người thấy không chán, hay vì chúng sanh mà làm Phật sự. Những là hoặc đoái ngó, hoặc quán sát, hoặc động chuyển, hoặc co duỗi, hoặc đi, đứng, ngồi, nằm, hoặc nín, hoặc nói, hoặc hiện thần thông, hoặc thuyết pháp, hoặc dạy bảo, tất cả như vậy đều vì chúng sanh mà làm Phật sự. Tất cả chư Phật khắp ở vô số thế giới, trong biển tâm sở thích của các loài chúng sanh mà khuyên họ niệm Phật, thường siêng quán sát gieo những căn lành, tu hạnh Bồ Tát, khen Phật sắc tướng vi diệu đệ nhứt, tất cả chúng sanh khó gặp gỡ. Nếu ai được thấy Phật mà sanh lòng kính tin thời phát khởi vô lượng pháp lành, chứa Phật công đức đều khắp thanh tịnh. Khen ngợi Phật công đức như vậy rồi, phân thân qua khắp mười phương thế giới khiến các chúng sanh đều được chiêm ngưỡng phụng thờ, tư duy quán sát cung kính cúng dường, trồng những căn lành được Phật hoan hỷ, thêm lớn Phật chủng, đều được thành Phật. Dùng hạnh như vậy mà làm Phật sự. Hoặc vì chúng sanh mà thị hiện sắc thân, hoặc phát diệu âm, hoặc chỉ vi tiếu, khiến họ tin mến, cúi đầu đảnh lễ, khom mình chấp tay, ca ngợi khen tặng thăm viếng hỏi thăm, dùng đây mà làm Phật sự. Tất cả chư Phật dùng vô lượng, vô số, bất khả thuyết, bất khả tư những Phật sự như vậy, ở trong tất cả thế giới tùy tâm chúng sanh sở thích, dùng sức bổn nguyện, sức đại từ bi, sức nhứt thiết trí, phương tiện giáo hóa đều làm cho họ được điều phục. Ðây là Phật sự quảng đại thứ bảy.</p>
@@ -641,7 +689,6 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tám là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả thần thông.</p>
 <p class="viet">Chín là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả chúng sanh.</p>
 <p class="viet">Mười là tất cả chư Phật hay ở nơi một vi trần hiện tam thế tất cả Phật sự.</p>
-<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 80 quyển » » Xem quyển tiếp theo »</p>
 <p class="viet">Tải về dạng file RTF</p>
 <span class="kinh-cite">Bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Hán <a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a></span>
 </div></div>
@@ -676,26 +723,26 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="han">「佛子！諸佛世尊有十種無量不可思議佛三昧。何等為十？所謂：一切諸佛恒在正定，於一念中遍一切處，普為眾生廣說妙法；一切諸佛恒在正定，於一念中遍一切處，普為眾生說無我際；一切諸佛恒住正定，於一念中遍一切處，普入三世；一切諸佛恒在正定，於一念中遍一切處，普入十方廣大佛剎；一切諸佛恒在正定，於一念中遍一切處，普現無量種種佛身；一切諸佛恒在正定，於一念中遍一切處，隨諸眾生種種心解現身、語、意；一切諸佛恒在正定，於一念中遍一切處，說一切法離欲真際；一切諸佛恒住正定，於一念中遍一切處，演說一切緣起自性；一切諸佛恒住正定，於一念中遍一切處，示現無量世、出世間廣大莊嚴，令諸眾生常得見佛；一切諸佛恒住正定，於一念中遍一切處，令諸眾生悉得通達一切佛法、無量解脫，究竟到於無上彼岸。是為十。</p>
 <p class="han">「佛子！諸佛世尊有十種無礙解脫。何等為十？所謂：一切諸佛能於一塵現不可說不可說諸佛出興於世；一切諸佛能於一塵現不可說不可說諸佛轉淨法輪；一切諸佛能於一塵現不可說不可說眾生受化調伏；一切諸佛能於一塵現不可說不可說諸佛國土；一切諸佛能於一塵現不可說不可說菩薩授記；一切諸佛能於一塵現去、來、今一切諸佛；一切諸佛能於一塵現去、來、今諸世界種；一切諸佛能於一塵現去、來、今一切神通；一切諸佛能於一塵現去、來、今一切眾生；一切諸佛能於一塵現去、來、今一切佛事。是為十。」</p>
 <p class="han">大方廣佛華嚴經卷第四十七</p>
-<p class="han">卷首缺【聖】</p>
-<p class="han">二【大】，下【宋】【元】【宮】</p>
-<p class="han">族【CB】【宮】，旋【大】</p>
-<p class="han">普【CB】【明】【宮】，昔【大】</p>
-<p class="han">辦【CB】【宋】【元】【明】【宮】，辨【大】</p>
-<p class="han">辭【大】，詞【宮】</p>
-<p class="han">二【CB】【宋】【元】【明】【宮】【聖】，一【大】</p>
-<p class="han">種力何等為十所謂【CB】【明】【宮】，種【大】</p>
-<p class="han">力是為十【CB】【明】【宮】，力【大】</p>
-<p class="han">佛子諸佛世尊有十種【CB】，〔－〕【大】，佛子諸佛世尊有種【明】【宮】</p>
-<p class="han">跏【大】＊，加【宋】【元】【聖】＊</p>
-<p class="han">昇【大】，升【宋】【元】【明】</p>
-<p class="han">諭【大】，喻【宋】【元】【明】【宮】</p>
-<p class="han">豎【大】，竪【宮】</p>
-<p class="han">別【大】，莂【宋】【明】</p>
-<p class="han">常【大】，〔－〕【聖】</p>
-<p class="han">令【大】，念【聖】</p>
-<p class="han">授【大】，受【宮】【聖】</p>
-<p class="han">敕【CB】【麗-CB】，勅【大】(cf.K08n0080_p0716b24)回【CB】【麗-CB】，迴【大】(cf.K08n0080_p0717b19;T54n2128_p0448a05)令【CB】【麗-CB】【磧-CB】，今【大】(cf.K08n0080_p0719a20;Q08_p0083b14)</p>
-<p class="han">【版本記錄】發行日期：2026-12，最後更新：2026-11-16【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，佛教電腦資訊庫功德會提供，摩訶工作室提供新式標點【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
+<p class="han"></p>
 <span class="kinh-cite">Hán: CBETA, T10, no. 279 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>; CC BY-NC-SA) · Việt: bản dịch Hòa thượng Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 </details>
