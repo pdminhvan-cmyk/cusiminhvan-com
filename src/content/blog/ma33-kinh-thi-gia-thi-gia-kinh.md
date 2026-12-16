@@ -135,8 +135,8 @@ Sau khi Phật nhập diệt không lâu, Tôn giả Kim Cang Tử nhập địn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Bấy giờ, có các đại đệ tử, là các Tỳ-kheo Trưởng lão Thượng tôn Danh đức, được nhiều người biết đến; đó là Tôn giả Câu-lân-nhã, A-nhiếp-bối, Tôn giả Thích-ca Vương Bạt-đề, Tôn giả Ma-ha-nam Câu-lệ, Tôn giả Hòa-phá, Tôn giả Da-xá, Tôn giả Bân-nậu, Tôn giả Duy-ma-la, Tôn giả Già-hòa-ba-đề, Tôn giả Tu-đà-da, Tôn giả Xá-lợi-phất, Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la, Tôn giả Lệ-ba-đá, Tôn giả Đại Mục-kiền-liên, Tôn giả Đại Ca-diếp, Tôn giả Đại Câu-hi-la, Tôn giả Đại Châu-na, Tôn giả Đại Ca-chiên-diên, Tôn giả Bân-nạu-da-nậu-tả trưởng lão, Tôn giả Da-xá Hành Trù trưởng lão, rất nhiều các vị Tỳ-kheo Trưởng lão Thượng tôn Danh đức, đại đệ tử, được mọi người biết đến, tương tự như vậy, cũng ở thành Vương Xá. Tất cả đều trú gần ngôi nhà lá của Phật.</p>
 <p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo rằng:</p>

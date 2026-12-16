@@ -116,8 +116,8 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 45)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 45) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 45</div><div class="kinh-body">
 <p class="viet">Một kiếp ở Trang Nghiêm Huệ thế giới là một ngày một đêm nơi Cảnh Quang Minh thế giới, cõi của Nguyệt Trí Phật.</p>
 <p class="viet">Chư Phật tử! Tuần tự như vậy, nhẫn đến quá trăm vạn a tăng kỳ thế giới, một kiếp ở thế giới rốt sau là một ngày một đêm nơi Thắng Liên Hoa thế giới, cõi của Hiền Thắng Phật. Phổ Hiền Bồ Tát và chư đại Bồ Tát đồng hạnh đông đầy trong thế giới Thắng Liên Hoa này.</p>

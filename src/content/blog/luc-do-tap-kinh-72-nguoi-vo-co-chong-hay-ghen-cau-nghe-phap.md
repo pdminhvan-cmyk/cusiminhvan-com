@@ -64,8 +64,8 @@ Một trong số ít truyện Bồ-tát làm thân nữ; tinh tấn giữa hoàn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 72: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 72: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 72</div><div class="kinh-body">
 <p class="viet">72- Kinh Người Nữ cầu Nguyện.</p>
 <p class="viet">Bồ-tát thuở xưa, thân làm nữ nhân, có chồng tánh khí ngu ác, hay ghen. Mỗi lần đi buôn bán hắn đem vợ gởi cho bà góa lối xóm. Mẹ góa này vâng giữ giới luật của Phật, tu hạnh thanh tín. Khi Đức Phật vào nước đó, vua cùng thần dân không ai là không thọ giới. Người mẹ góa nghe kinh, trở về nhà nói lại cho người đàn bà ấy nghe. Người đàn bà vui mừng nói:</p>

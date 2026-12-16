@@ -73,8 +73,8 @@ Lý do Đức Phật "thị hiện" Niết-bàn được nói rõ trong phẩm: 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 16: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 16: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Phật bảo các Bồ tát và tất cả đại chúng:</p>
 <p class="viet">Các Thiện nam tử! Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>

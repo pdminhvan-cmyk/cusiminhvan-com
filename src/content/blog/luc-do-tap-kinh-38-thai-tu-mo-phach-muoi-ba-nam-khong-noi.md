@@ -65,8 +65,8 @@ Tương đương truyện Temiya trong Jātaka Pāli; chủ đề là thấy rõ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 38: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 38: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 38</div><div class="kinh-body">
 <p class="viet">38- Kinh Thái tử Mộ Phách.</p>
 <p class="viet">Nghe như vầy:</p>

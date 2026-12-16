@@ -58,8 +58,8 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
 <p class="han">心是根、法是塵，<br>兩種猶如鏡上痕；<br>痕垢盡除光始現，<br>心法雙忘性即真。</p>
 <p class="han">嗟末法、惡時世，<br>眾生福薄難調制；<br>去聖遠兮邪見深，<br>魔強法弱多恐害，</p>

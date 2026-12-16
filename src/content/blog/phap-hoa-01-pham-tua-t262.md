@@ -78,8 +78,8 @@ Cuối kệ, Văn Thù nói: "Tướng nay như điềm xưa, là phương tiệ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 1: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 1: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 1</div><div class="kinh-body">
 <p class="viet">Tôi nghe như thế này: Một thuở nọ Đức Phật ở trong núi Kỳ Xà Quật, nơi thành Vương Xá cùng chúng đại Tỳ kheo 12000 người câu hội. Các vị đó đều là bậc A la hán, các lậu đã hết, không còn phiền não, việc lợi mình đã xong dứt sự ràng buộc trong các cõi tâm được tự tại. Tên của các vị đó là: A Nhã Kiều Trần Như, Ma Ha Ca Diếp, Ưu Lâu Tần Loa Ca Diếp, Dà Da Ca Diếp, Na Đề Ca Diếp, Xá Lợi Phất, Ma Ha Mục Kiền Liên, Ma Ha Ca Chiên Diên, A Nậu Lâu Đà, Kiếp Tân Na, Kiều Phạm Ba Đề, Ly Bà Đa, Tất Lăng Dà Bà Ta, Bạc Câu La, Ma Ha Câu Hy La, Nan Đà, Tôn Đà La Nan Đà, Phú Lâu Na, Di Đa La Ni Tử, Tu Bồ Đề, A Nan, La Lầu La,… đó là những vị đại A la hán hàng tri thức của chúng.</p>
 <p class="viet">Lại có bậc Hữu học và Vô học hai ngàn người.</p>

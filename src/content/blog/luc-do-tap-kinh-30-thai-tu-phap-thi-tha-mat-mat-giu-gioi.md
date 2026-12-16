@@ -62,8 +62,8 @@ Bản Việt ghi lời kết: thà chịu móc mắt mà chết chứ không ph�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 30: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 30: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
 <p class="viet">30- Thuở xưa, Bồ-tát làm thái tử con vua, tên là Pháp Thí, trong ngoài đều trong sạch, thường lấy cái họa đi theo nẻo tà để tự răn lòng, tôn trọng Hiền thánh, hiếu đễ với người thân, luôn thương xót cứu giúp chúng sinh.</p>
 <p class="viet">Mỗi khi thái tử vào chầu, thường đợi tướng quốc, tới lui đúng lễ, chưa từng mất oai nghi. Người thiếp yêu của vua, lòng dạ dâm tà, một hôm ra tay ôm kéo thái tử. Thái tử tận lực tránh né nên thoát được, tay đụng vào đầu tướng quốc, miệng thì bảo: “Đi đi”. Mũ của tướng quốc rơi xuống đất, để lộ cái đầu không tóc. Người thiếp yêu của vua cười, tướng quốc xấu hổ, ôm giận. Sau đó, người thiếp gặp vua tâu:</p>

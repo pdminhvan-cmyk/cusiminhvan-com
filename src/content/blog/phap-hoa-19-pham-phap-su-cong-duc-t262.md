@@ -71,8 +71,8 @@ Con số 800 và 1.200 công đức thuộc lối tính của luận gia, không
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 19: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 19: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Phật bảo Ngài Thường Tinh Tấn Đại Bồ Tát rằng:</p>
 <p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn thọ trì kinh Pháp Hoa này, hoặc đọc, hoặc tụng, hoặc giải nói, hoặc biên chép, người đó sẽ được 800 công đức nơi mắt, 1200 công đức nơi tai, 800 công đức nơi mũi, 1200 công đức nơi lưỡi, 800 công đức nơi thân, 1200 công đức nơi ý, dùng những công đức này trang nghiêm Lục căn đều được thanh tịnh.</p>

@@ -124,8 +124,8 @@ So hai kinh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Duy Lực) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Duy Lực) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Duy Lực</div><div class="kinh-body">
 <p class="viet">- Thế Tôn! Pháp sở thuyết trong kinh Phật nói tự Tánh của Như Lai Tạng vốn trong sạch thường trụ chẳng đoạn, chẳng có biến đổi. đầy đủ ba mươi hai tướng nơi thân của tất cả chúng sanh, vì áo nhơ ấm, giới, nhập che khuất, nên bị cấu bẩn vọng phân biệt tham, sân, si sở ô nhiễm, giống như bửu vật vô giá ẩn trong áo nhơ. Mà ngoại đạo có cái thuyết '' Chơn Ngã là kẻ tác giả thường trụ, lìa nơi y chỉ, tự tại chẳng diệt''. Vậy, cái nghĩa '' Như Lai Tạng '' của Phật sở thuyết, há chẳng đồng như cái thuyết '' Chơn Ngã '' của ngoại đạo ư?</p>
 <p class="viet">Phật bảo Đại Huệ :</p>

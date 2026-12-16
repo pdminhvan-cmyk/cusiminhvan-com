@@ -64,8 +64,8 @@ Mở đầu chương Minh độ, truyện giải thích các mối duyên quanh 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 83: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 83: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 83</div><div class="kinh-body">
 <p class="viet">83-Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ, với một ngàn hai trăm vị Tỳ-kheo, một vạn vị Bồ-tát cùng an tọa. Đệ tử thứ nhất là Thu Lộ Tử, đến trước Đức Phật cúi đầu quỳ gốì, bạch:</p>

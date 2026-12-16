@@ -231,8 +231,8 @@ Ba điều đầu tiên trùng khớp với định nghĩa **chánh tư duy** tr
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 360</div><div class="kinh-body">
 <p class="han">「『設我得佛，國中人、天、一切萬物嚴淨光麗，形色殊特，窮微極妙，無能稱量。其諸眾生乃至逮得天眼，有能明了辨其名數者，不取正覺。</p>
 <p class="han">「『設我得佛，國中菩薩乃至少功德者，不能知見其道場樹無量光色高四百萬里者，不取正覺。</p>

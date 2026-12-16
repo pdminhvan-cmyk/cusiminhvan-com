@@ -295,8 +295,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 35)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 35) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 35</div><div class="kinh-body">
 <p class="viet">Bồ Tát dùng mười thâm tâm này thời được vào bực Ly Cấu Ðịa thứ hai.</p>
 <p class="viet">Chư Phật tử! Bồ Tát trụ Ly Cấu Ðịa thời tánh tự xa rời tất cả sát sanh, chẳng chứa dao gậy, chẳng có lòng oán hận, có tàm có quý, đầy đủ lòng nhơn thứ. Với tất cả chúng sanh có mạng sống thời thương, sanh lòng từ làm lợi ích.</p>

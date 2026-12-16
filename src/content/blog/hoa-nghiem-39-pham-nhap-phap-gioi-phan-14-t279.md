@@ -305,8 +305,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 72)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 72) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 72</div><div class="kinh-body">
 <p class="viet">Tại sao vậy?</p>
 <p class="viet">Vì đây là cảnh giới trí huệ của Như Lai, tất cả Bồ Tát còn chẳng biết được huống là những chúng sanh khác. Nhưng nay ta do oai lực của Ðức Phật, muốn khiến chúng sanh điều thuận đáng được hóa độ, ý họ mau thanh tịnh. Muốn khiến chúng sanh tu tập thiện căn, tâm họ được tự tại. Nên theo chỗ hỏi của ngươi mà ta tuyên nói.</p>

@@ -653,8 +653,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 61, 62)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 61, 62) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 61</div><div class="kinh-body">
 <p class="viet">Ðây là mười:</p>
 <p class="viet">Diễn thuyết pháp cú có thể thị hiện đồng trong pháp giới tất cả Phật sát vi trần, chư Phật thứ đệ xuất thế, các cõi thứ đệ thành hoại.</p>

@@ -62,8 +62,8 @@ Nhẫn của bậc có thần lực khi bị bắt giữ, đối lập với s�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 50: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 50: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 50</div><div class="kinh-body">
 <p class="viet">50- Thuở xưa, vua nước Câu-thâm tên là úc-ca-đạt, nước ấy rộng lớn, dân chúng đông đúc, vua dùng pháp chánh trị nước, không ép uổng muôn dân. Nhà vua có hai người con, một trai, một gái, trai tên là Tu-đạt, gái tên là An-xà-nan, đều giữ hạnh thanh tịnh, nhà vua rất yêu quý, xây cho ao tắm bằng vàng để hai con vào tắm. Trong ao có con rùa tên là Kim, mù một mắt cũng ở trong nước đùa giỡn, chạm phải thân hai đứa trẻ, khiến chúng cả kinh hét lớn. Nhà vua hỏi nguyên do, chúng đáp:</p>
 <p class="viet">-Trong ao có con gì chạm phải, làm chúng con sợ.</p>

@@ -62,8 +62,8 @@ Một hành động nhỏ với con vật nhỏ cũng mang nhân duyên; chuyệ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 26: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 26: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26</div><div class="kinh-body">
 <p class="viet">26- Thuở xưa, Bồ-tát tu hạnh Sa-môn, thường ở nơi núi rừng, lòng Từ thương xót nghĩ tới chúng sinh bị luân chuyển trong ba cõi chịu khổ lâu dài mãi, lấy gì để cứu độ họ? Đang tĩnh tâm suy nghĩ, tìm ra nguồn đạo lớn để cứu vớt họ, thì trong áo lại có rận làm thân ngứa ngáy, lòng bực bội, chí đạo không định. Bèn lấy tay lần tìm, bắt được con rận, lòng thương xót, muốn tìm cách làm cho nó yên sông, vừa thấy có xương thú, nên đem nó đặt vào đấy. Con rận được ăn bảy ngày, hết rồi bỏ đi nơi khác, cuộc sinh tử đắp đổi lại qua… Còn Bồ-tát thì tu thành Phật, lui tới khắp chốn giáo hóa. Một hôm trời đổ tuyết nhiều lấp hết đường đi lại. Trong nước có một người nhà giàu thỉnh Phật cùng vài ngàn Tỳ-kheo về nhà cúng dường, trong bảy ngày, hết lòng cung kính cả gia đình đều thế. Bảy ngày qua rồi mà tuyết vẫn chưa tạnh ráo, Đức Phật bảo Tôn giả A-nan báo tin cho các Tỳ-kheo lui về tinh xá. Tôn giả A-nan thưa:</p>
 <p class="viet">-Chủ nhân vẫn cung kính, lòng chưa biểu hiện điều thiếu sót, lơ là. Hơn nữa, ngoài trời tuyết nhiều chưa dứt, không có nơi đi khất thực được.</p>

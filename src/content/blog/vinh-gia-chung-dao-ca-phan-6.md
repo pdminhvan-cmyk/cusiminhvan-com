@@ -58,8 +58,8 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
 <p class="han">了即業障本來空，<br>未了應須還夙債；<br>饑逢王饍不能飡，<br>病遇醫王爭得瘥？</p>
 <p class="han">在欲行禪知見力，<br>火中生蓮終不壞；<br>勇施犯重悟無生，<br>早時成佛于今在。</p>

@@ -63,8 +63,8 @@ Truyện cuối chương Tinh tấn; người ít học vẫn được thọ ký
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 73: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 73: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 73</div><div class="kinh-body">
 <p class="viet">73- Kinh Người Thắp Đèn Được Thọ Ký.</p>
 <p class="viet">Bồ-tát thuở xưa, thân làm người nữ, trẻ đã góa bụa, thủ tiết, quy y ba ngôi báu, sống đời nghèo, vui đạo pháp, tinh tấn không mệt mỏi, từ bỏ những thứ lợi dữ, lấy việc bán dầu làm nghề nghiệp.</p>

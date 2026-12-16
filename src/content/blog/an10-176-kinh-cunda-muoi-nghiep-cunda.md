@@ -77,8 +77,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Pàvà, trong vườn xoài của Cunda, con người thợ rèn. Rồi Cunda, con người thợ rèn đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với Cunda, còn người thợ rèn đang ngồi một bên:</p>
 <p class="viet">—Này Cunda, trong những tịnh hạnh của ai, Ông cảm thấy thích thú?</p>

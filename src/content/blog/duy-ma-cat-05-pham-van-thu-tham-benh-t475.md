@@ -61,8 +61,8 @@ Cách an ủi người bệnh ở đây rất tinh tế: nói thân vô thườn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 5 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 5 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 5</div><div class="kinh-body">
 <p class="han">文殊師利問疾品第五</p>
 <p class="han">爾時佛告文殊師利：「汝行詣維摩詰問疾。」</p>

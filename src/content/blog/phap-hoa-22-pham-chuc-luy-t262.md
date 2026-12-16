@@ -72,8 +72,8 @@ Như Lai "không có tánh bỏn sẻn" - kinh Pali cũng ghi lời Phật nói 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 22: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 22: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thích Ca Mâu Ni Phật từ nơi pháp tòa đứng dậy, hiện sức thần thông lớn, dùng tay mặt xoa đảnh của vô lượng Bồ Tát mà nói rằng:</p>
 <p class="viet">Ta ở trong vô lượng trăm nghìn muôn ức vô số kiếp tu tập pháp Vô thượng Chánh đẳng Chánh giác khó được này, nay đem phó chúc cho các ông, các ông nên phải một lòng lưu bố pháp này làm cho thêm nhiều rộng.</p>

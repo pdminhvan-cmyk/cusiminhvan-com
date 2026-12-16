@@ -1415,8 +1415,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 40, 41, 42, 43)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 40, 41, 42, 43) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 40</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Đại Bồ Tát nầy có mười pháp môn vô tận.</p>
 <p class="viet">Đây là mười: một là chư Phật xuất hiện trí vô tận, hai là chúng sanh biến hóa trí vô tận, ba là thế giới như ảnh trí vô tận, bốn là thâm nhập pháp giới trí vô tận, năm là thiện nhiếp bồ tát trí vô tận, sáu là Bồ Tát bất thối trí vô tận, bảy là thiện quán nhứt thiết pháp nghĩa trí vô tận, tám là thiện trì tâm lực trí vô tận, chín là trụ quảng đại bồ đề tâm trí vô tận, mười là trụ nhứt thiết Phật pháp nhứt thiết trí nguyện lực trí vô tận.</p>

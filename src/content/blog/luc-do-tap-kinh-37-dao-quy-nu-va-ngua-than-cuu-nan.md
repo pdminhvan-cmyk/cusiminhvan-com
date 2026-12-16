@@ -63,8 +63,8 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 37: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 37: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 37</div><div class="kinh-body">
 <p class="viet">37- Thuở xưa, có vị Bồ-tát đi thuyền vượt biển tìm kiếm châu báu để cứu giúp người nghèo khổ. Trên bờ biển có thành quách, vườn tược đầy đủ. Gái đẹp lên bãi đón họ, nói:</p>
 <p class="viet">-Nước này giàu có, đẹp đẽ, châu báu muốn bao nhiêu cũng được, nên chịu khó vào thành xem dân có không?</p>

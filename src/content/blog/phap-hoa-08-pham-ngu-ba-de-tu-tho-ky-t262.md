@@ -84,8 +84,8 @@ Thí dụ này không nói về một kho báu ở xa phải đi tìm, mà về 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 8: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 8: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 8</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Mãn Từ Tử từ nơi Đức Phật nghe trí huệ phương tiện tùy cơ nghi nói pháp như thế, lại nghe thọ ký cho các vị đệ tử lớn sẽ thành Vô thượng Chánh đẳng Chánh giác, lại nghe việc nhân duyên đời trước, lại nghe các Đức Phật có sức tự tại thần thông lớn, được điều chưa từng có, lòng thanh tịnh hớn hở, liền từ chỗ ngồi đứng dậy, đến trước Phật, đầu mặt lễ chân Phật rồi đứng qua một bên chiêm ngưỡng dung nhan của Phật mắt không tạm rời, mà nghĩ thế này:</p>
 <p class="viet">Thế Tôn rất riêng lạ, việc làm ít có, thuận theo bao nhiêu chủng tánh ở trong đời, dùng sức phương tiện tri kiến mà vì đó nói pháp, vớt chúng sanh ra khỏi chỗ tham trước, chúng con ở nơi công đức của Phật không thể dùng lời nói mà tuyên bày được, chỉ có Đức Thế Tôn hay biết bổn nguyện trong thâm tâm của chúng con.</p>

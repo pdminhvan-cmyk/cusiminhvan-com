@@ -193,8 +193,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú nước Xá-vệ, trú tại Đông viên, trong giảng đường Lộc tử mẫu.</p>
 <p class="viet">Bấy giờ, có hai người thuộc dòng Bà-la-môn là Bà-tư-tra và Bà-la-bà, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo. Các Bà-la-môn khác thấy vậy, chỉ trích họ dữ dội, nói những lời rất gay gắt và cay đắng, rằng: “Dòng Bà-la-môn là hơn hết, không dòng nào bằng; dòng Bà-la-môn là trắng, ngoài ra đều là đen; Bà-la-môn được thanh tịnh, không phải Bà-la-môn thì không được thanh tịnh; Bà-la-môn con Phạm thiên, sanh từ miệng Phạm thiên, được hóa sanh từ Phạm thiên. Các ông bỏ nơi thù thắng mà đi theo chỗ thấp hèn, bỏ trắng theo đen. Bọn Sa-môn đầu trọc kia bị trói buộc vào da đen, nên tuyệt tự, không con cái. Cho nên, các ông đã làm chuyện đại cực ác, phạm việc đại sai lầm."</p>

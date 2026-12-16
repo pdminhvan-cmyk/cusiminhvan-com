@@ -528,8 +528,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 76)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 76) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 76</div><div class="kinh-body">
 <p class="viet">Thiện tài tự nghỉ rằng : Thiện tri thức nầy xa lìa thế gian an trụ nơi vô sở trụ, siêu quá sáu trần, lìa tất cả chấp trước, biết đạo vô ngại, đủ pháp thân thanh tịnh, dùng nghiệp như huyễn ma hiện hóa thân, dùng trí như huyễn mà quán thế gian, dùng nguyện như huyễn mà gìn giữ thân Phật. Theo thân ý thân, không thân sanh diệt, không thân lai khứ, chẳng phải thân hư thiệt, thân chẳng biến hoại, thân không khởi tận, có bao nhiêu tướng đều là thân một tướng thân rời hai bên, thân không chỗ tựa nương, thân vô cùng tận, thân như ảnh hiện rời phân biệt. Biết thân như mộng, như tượng trong gương. Thân như tịnh nhựt, thân hóa hiện khắp mười phương. Thân ở tam thế không đổi khác. Thân chẳng phải thân tâm, dường như hư không chỗ đi vô ngại siêu thế gian nhãn, chỉ tịnh nhãn của Phổ Hiền mới thấy được.</p>
 <p class="viet">Hạng người như vậy, tôi làm sao được thân cận để kính thờ cúng dường, để được cùng ở hầu quán sát dung mạo, nghe tiếng nói, suy nghỉ lời dạy và nhận lãnh.</p>

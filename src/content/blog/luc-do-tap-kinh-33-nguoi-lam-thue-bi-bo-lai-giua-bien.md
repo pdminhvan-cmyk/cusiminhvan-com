@@ -63,8 +63,8 @@ Truyện nhấn mạnh sự tin vào giới và lòng từ hơn là tin cầu c�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 33: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 33: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 33</div><div class="kinh-body">
 <p class="viet">33- Thuở xưa, Bồ-tát sống đời bần cùng, làm thuê cho thương nhân, theo họ vào biển tìm lấy tài lợi. Một hôm thuyền dừng lại không chịu đi, bọn thương nhân lớn nhỏ ai nấy đều sợ hãi, cầu đảo thần linh trên dưới giúp đỡ. Riêng người làm thuê này chỉ hướng về Tam bảo, giữ giới không phạm, ăn năn, tự trách lỗi của mình, mỗi ngày đêm ba lần, đem tâm Từ thệ nguyện:</p>
 <p class="viet">-Nguyện cho mười phương chúng sinh không còn sợ hãi như hôm nay. Sau này ta thành Phật sẽ độ hết các loài ấy.</p>

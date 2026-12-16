@@ -63,8 +63,8 @@ Biểu tượng của việc không tiếc thân vì người khác.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 67: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 67: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 67</div><div class="kinh-body">
 <p class="viet">67- Kinh Giết Mình Cứu Người Đi Buôn.</p>
 <p class="viet">Thuở xưa, có Bồ-tát cùng năm trăm thương nhân đi vào biển cả để tìm các của báu. Họ vào biển mấy tháng, kiếm được nhiều châu báu, chở nặng đầy thuyền. Lúc sắp quay về quê cũ, thì gặp gió bão, sấm chớp chấn động đất trời, thần nước tụ lại vây kín như thành lũy, mắt họ như tóe lửa, sóng vỗ ướt núi, mọi người than khóc:</p>

@@ -511,8 +511,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 29, 30, 31)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 29, 30, 31) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 29</div><div class="kinh-body">
 <p class="viet">Bấy giờ Kim Cang Tràng Bồ Tát nương thần lực của Phật quán sát khắp mười phương mà nói kệ rằng:</p>
 <p class="viet">Bồ Tát tu hành những công đức</p>

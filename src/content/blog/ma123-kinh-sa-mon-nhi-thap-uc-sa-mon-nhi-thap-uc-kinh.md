@@ -145,8 +145,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc. Bấy giờ, Tôn giả Sa-môn Nhị Thập Ức cũng trú tại nước Xá-vệ, trong rừng Ám lâm; đầu đêm, giữa đêm và cuối đêm đều học tập không ngủ, tinh cần chánh trụ, tu tập đạo phẩm. Khi ấy Tôn giả Sa-môn Nhị Thập Ức sống một mình nơi yên tĩnh, thiền tọa tư duy, tâm khởi lên ý nghĩ: “Nếu có đệ tử nào của Đức Thế Tôn tinh cần học tập pháp luật chân chánh thì ta là người bậc nhất, thế mà tâm vẫn chưa giải thoát được các lậu. Nhà cha mẹ ta cực kỳ phú quý, có nhiều tiền của, nay ta có nên xả giới, bỏ đạo hạnh, chuyên việc bố thí, tu tập các phước nghiệp chăng?”</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bằng tha tâm trí biết rõ tâm niệm của Tôn giả Sa-môn Nhị Thập Ức, liền bảo một Tỳ-kheo:</p>

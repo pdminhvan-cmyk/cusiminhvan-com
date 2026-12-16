@@ -336,8 +336,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 71)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 71) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 71</div><div class="kinh-body">
 <p class="viet">Thiện Tài đến chỗ Dạ Thần Tịch Tịnh Ấm Hải, đảnh lễ nơi chân Dạ Thần hữu nhiễu vô số vòng, chắp tay cung kính thưa rằng:</p>
 <p class="viet">Bạch đức Thánh! Tôi đã phát tâm vô thượng bồ đề. Tôi muốn nương theo thiện tri thức để học bồ tát hạnh, nhập bồ tát hạnh, tu bồ tát hạnh, trụ bồ tát hạnh. Mong đức Thánh thương xót vì tôi mà tuyên nói Bồ Tát thế nào học bồ tát hạnh, thế nào tu bồ tát đạo?</p>

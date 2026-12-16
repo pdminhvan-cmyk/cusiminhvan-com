@@ -70,8 +70,8 @@ Chuyện có màu sắc phiêu lưu biển cả, cho thấy chí bố thí đư�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 9: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 9: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
 <p class="viet">9- Xưa, có vị Bồ-tát sinh vào gia đình giàu sang. Vừa ra đời đãnói:</p>
 <p class="viet">-Chúng sinh muôn vàn tai họa, ta phải cứu giúp. Họ chẳng thấy bóng Phật, chẳng được nghe pháp sáng, ta phải mở tai mắt, dứt trừ đui điếc cho họ, khiến họ nghe thấy được giáo pháp Chánh chân vô thượng, là vua của các Thánh, là cội nguồn của pháp tắc rõ ràng, dẫn dắt tinh tấn bố thí, không ai là không phục tùng.</p>

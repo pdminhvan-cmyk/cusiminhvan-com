@@ -95,8 +95,8 @@ Câu "chẳng cần vì ta mà dựng chùa tháp" thật táo bạo trong một
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 17: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 17: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, trong đại hội nghe Phật nói thọ mệnh, kiếp số dài lâu như thế, vô lượng, vô biên, vô số chúng sanh được lợi ích lớn.</p>
 <p class="viet">Khi đó, Đức Thế Tôn bảo Ngài Di Lặc Đại Bồ tát:</p>

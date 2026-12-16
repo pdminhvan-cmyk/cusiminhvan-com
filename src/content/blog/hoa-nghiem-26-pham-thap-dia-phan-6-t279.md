@@ -403,8 +403,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 37)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 37) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 37</div><div class="kinh-body">
 <p class="viet">Bồ Tát quán sát các pháp như vậy , tự tánh thanh tịnh , tuỳ thuận không trái được vào đệ lục hiện tiền địa , được minh lợi tuỳ thuận nhẫn, chưa được vô sanh pháp nhẫn .</p>
 <p class="viet">Chư Phật tử! đại Bồ Tát này quán như vậy rồi , lại lấy đại làm đầu , đại bi tăng thượng , đại bi đầy đủ , quán thế gian sanh diệt mà nghĩ rằng:</p>

@@ -118,8 +118,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ sau bữa ăn trưa, các Tỳ-kheo tụ tập ngồi tại giảng đường bàn luận thế này: “Này chư Hiền, thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó cần phải làm các việc lành, cần tu phạm hạnh, vì đã sanh ra thì không thể không chết. Nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc lành, việc tốt lại không thực hành, cũng chẳng mong cầu.”</p>

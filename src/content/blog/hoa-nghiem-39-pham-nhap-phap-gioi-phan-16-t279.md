@@ -507,8 +507,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 73, 74)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 73, 74) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 73</div><div class="kinh-body">
 <p class="viet">Bạch Đại Thánh! Xin vì tôi mà nói môn giải thoát nầy tên là gì? Ngài phát tâm đã được bao lâu? Chừng nào ngài sẽ chứng vô thượng bồ đề?</p>
 <p class="viet">Dạ Thần nói:</p>

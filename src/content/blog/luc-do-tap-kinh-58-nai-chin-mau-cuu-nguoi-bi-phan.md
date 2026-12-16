@@ -62,8 +62,8 @@ Tương đương truyện Ruru; nổi tiếng qua bích họa Đôn Hoàng (hang
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 58: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 58: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 58</div><div class="kinh-body">
 <p class="viet">58- Thuở xưa, Bồ-tát thân làm nai chúa tên là Tu Phàm, lông trên thân có chín màu, thật trên đời hiếm thấy. Một hôm, dạo chơi bên bờ sông, thấy có người bị chìm đang kêu trời cầu cứu, nai thương xót, nghĩ: “Mạng người khó được, mà sắp phải mất sao! Ta thà lao vào chỗ nguy hiểm để cứu kẻ ấy”. Bèn bơi đến đó, nói: Ngươi chớ sợ! Hãy vịn vào sườn này rồi cỡi lên lưng ta, thì sẽ được cứu ngay.</p>
 <p class="viet">Người ấy làm theo như lời. Nai đem người ra khỏi chỗ nước, mệt gần đứt hơi. Người được cứu sống mừng lắm, liền đi quanh nai ba vòng, cúi đẩu thưa:</p>

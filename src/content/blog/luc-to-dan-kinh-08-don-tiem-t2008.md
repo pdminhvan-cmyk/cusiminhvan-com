@@ -136,8 +136,8 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 8: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 8: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ TÁM: ĐỐN TIỆM</p>
 <p class="viet">Khi ấy Tổ ở chùa Bảo Lâm tại Tào Khê, còn Thần Tú Đại sư ở chùa Ngọc Tuyền tại Kinh Nam. Bấy giờ hai Tông thạnh hóa, người đều gọi là Nam Năng Bắc Tú nên có hai Tông Nam Bắc, chia ra đốn tiệm, mà người học không biết tông thú. Tổ bảo chúng rằng: “Pháp vốn một tông, người có Nam Bắc, pháp tức là một thứ, thấy có mau và chậm. Sao gọi là đốn tiệm? Pháp không có đốn tiệm, người có lợi căn, độn căn, nên gọi là đốn tiệm.” Nhưng đồ đệ của ngài Thần Tú thường chê Tổ sư Nam Tông là không biết một chữ, có cái gì hay. Thần Tú nói rằng: “Kia (Tổ Huệ Năng) được trí vô sư, thâm ngộ được pháp thượng thừa, tôi không bằng vậy. Vả lại Thầy tôi là Ngũ Tổ, chính Ngài truyền y pháp, há lại suông ư? Tôi hận không thể đi xa để thân cận, luống thọ ân Quốc vương, vậy những người các ông không nên kẹt ở đây, nên đến Tào Khê tham hỏi.” Một hôm Ngài sai đệ tử là Chí Thành rằng: “Ông thông minh nhiều trí, nên vì tôi mà đến Tào Khê nghe pháp, nếu nghe được điều gì, hết lòng ghi lấy, trở về nói cho tôi nghe.”</p>

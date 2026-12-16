@@ -554,8 +554,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 28)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 28) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 28</div><div class="kinh-body">
 <p class="viet">Ðại Bồ Tát lại dìu dắt chúng sanh được mau thấy Phật, niệm Phật, về với Phật, tưởng nơi Phật, quan sát Phật, ca ngợi Phật.</p>
 <p class="viet">Ðại Bồ Tát lại vì chúng sanh mà nói gặp Phật là việc rất khó. Vì ngàn vạn ức kiếp, Ðức Phật mới xuất thế một lần.</p>

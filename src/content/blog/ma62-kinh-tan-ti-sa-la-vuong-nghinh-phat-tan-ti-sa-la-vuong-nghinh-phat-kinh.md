@@ -121,8 +121,8 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Ma-kiệt-đà, cùng với đại chúng Tỳ-kheo gồm một nghìn vị, đều là những Bậc Vô Trước Chí Chơn, trước vốn là những đạo sĩ bện tóc. Ngài đi đến ấp Ma-kiệt-đà ở thành Vương xá.</p>
 <p class="viet">Bấy giờ Vua xứ Ma-kiệt-đà là Tần-tì-sa-la nghe Đức Thế Tôn trú tại nước Ma-kiệt-đà cùng với chúng đại Tỳ-kheo, gồm một nghìn vị, đều là những bậc Vô Trước Chí Chơn, trước vốn là những đạo sĩ bện tóc, đến ấp Ma-kiệt-đà ở thành Vương xá này. Sau khi nghe vậy, Vua Tần-tì-sa-la nước Ma-kiệt-đà liền cho sắp đặt bốn loại quân, là quân voi, quân ngựa, quân xe, và bộ quân. Chuẩn bị bốn loại quân xong, Vua với đông đủ vô số thuộc hạ, kéo dài trên một do-tuần, cùng đi đến chỗ Phật.</p>

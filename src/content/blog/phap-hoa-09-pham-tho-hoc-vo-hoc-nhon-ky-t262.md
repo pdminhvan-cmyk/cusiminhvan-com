@@ -93,8 +93,8 @@ Hữu học (*sekha*) là người đã vào dòng nhưng còn phải tu; Vô h�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 9: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 9: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 9</div><div class="kinh-body">
 <p class="viet">Bấy giờ, ngài A Nan và ngài La Hầu La nghĩ như vầy:</p>
 <p class="viet">Chúng ta tự suy nghĩ, nếu được thọ ký thời sung sướng lắm.</p>

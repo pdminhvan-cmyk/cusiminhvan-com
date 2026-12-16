@@ -113,8 +113,8 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong Đông viên, giảng đường Lộc mẫu. Hắc Tỳ-kheo, con bà Lộc Mẫu, thường ưa tranh cãi, đi đến chỗ Phật. Thế Tôn thấy Hắc Tỳ-kheo từ xa đi lại, nhân vì có Hắc Tỳ-kheo nên Ngài nói với các Tỳ-kheo:</p>
 <p class="viet">“Hoặc có người thường ưa tranh cãi, không khen việc đình chỉ tranh cãi. Nếu có người thường ưa tranh cãi, không khen việc đình chỉ tranh cãi, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>

@@ -64,8 +64,8 @@ Minh độ được kể như sức quán chiếu phá được mê hoặc.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 85: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 85: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 85</div><div class="kinh-body">
 <p class="viet">85- Kinh Bồ-tát Dùng Trí Tuệ Xa Rời vợ Quỷ.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm ngựời phàm, năm lên mười sáu tuổi tánh khí thông minh, học nhiều thấy rộng, không kinh nào là không thấu triệt, luyện kỹ nghĩ sâu về đạo thuật của các kinh, xem kinh nào làđúng nhất, đạo nào là an nhất; Suy nghĩ rồi bùi ngùi nói:</p>

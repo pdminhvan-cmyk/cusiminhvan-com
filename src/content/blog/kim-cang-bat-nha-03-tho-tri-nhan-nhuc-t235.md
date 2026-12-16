@@ -127,8 +127,8 @@ Nhẫn ở đây không phải nén chịu, mà là thấy rõ cơn giận cũng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
 <p class="viet">Bởi vì sao? Nầy Tu-Bồ-Đề, đức Phật nói Bát-nhã Ba-la-mật, chính chẳng phải Bát-nhã ba-la-mật, đó gọi là Bát-nhã Ba-la-mật.</p>
 <p class="viet">Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Đức Như-Lai có chỗ nào nói pháp chăng?"</p>

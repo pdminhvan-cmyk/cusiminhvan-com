@@ -67,8 +67,8 @@ Nhẫn của người có sức mạnh là không dùng sức mạnh để trả
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 48: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 48: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48</div><div class="kinh-body">
 <p class="viet">48- Thuở xưa, Bồ-tát cùng A-nan đều có tội phải làm thân rồng. Một con rồng nói:</p>
 <p class="viet">-Ta với anh cùng ở trong biển, không chỗ nào là không trông thấy, nay chúng ta có thể lên đất liền dạo chơi chăng?</p>

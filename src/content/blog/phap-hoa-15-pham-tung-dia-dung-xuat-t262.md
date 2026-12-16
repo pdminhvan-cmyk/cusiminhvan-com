@@ -68,8 +68,8 @@ Thắc mắc của Di-lặc là thắc mắc của lý trí thông thường: th
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 15: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 15: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, các vị Đại Bồ tát ở cõi nước phương khác đông hơn số cát của tám sông Hằng, ở trong đại chúng đứng dậy chắp tay làm lễ mà bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Nếu bằng lòng cho chúng con lúc sau khi Phật diệt độ ở tại cõi Ta Bà này siêng tu tinh tấn, giữ gìn đọc tụng, biên chép cúng dàng kinh điển này, thời chúng con sẽ ở trong cõi đây mà rộng nói đó.</p>

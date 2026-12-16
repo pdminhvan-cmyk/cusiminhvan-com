@@ -104,8 +104,8 @@ Tên "đại nhân giác" có gốc rõ trong AN 8.30: tám suy niệm của b�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T17 no. 779</div><div class="kinh-body">
 <p class="han">佛說八大人覺經</p>
 <p class="han">後漢安息國三藏安世高譯</p>

@@ -125,8 +125,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời Tôn giả Nandaka trú ở Sàvatthi, tại Ðông Viên, ở lâu đài mẹ của Migàra.</p>
 <p class="viet">Rồi Sàlhà, cháu của Migàra, và Rohana, cháu của Pekhuniya đi đến Tôn giả Nandaka; sau khi đến, đảnh lễ Tôn giả Nandaka rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Nandaka nói với Sàlhà, cháu trai của Migàra như sau:</p>

@@ -340,8 +340,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 10)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 10) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 10</div><div class="kinh-body">
 <p class="viet">Lúc đó, Phổ Hiền Bồ Tát muốn tuyên lại nghĩa này, thừa oai lực của Phật, mà nói kệ rằng:</p>
 <p class="viet">Hoa Tạng thế giới hải</p>

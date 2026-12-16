@@ -62,8 +62,8 @@ Nhẫn trước sự phụ ơn trắng trợn; truyện cũng cho thấy giới 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 47: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 47: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47</div><div class="kinh-body">
 <p class="viet">47- Thuở xưa, Bồ-tát thân làm con vượn, sức quản bầy nhỏ, minh triết hơn người, thường mang lòng Từ rộng lớn cứu vớt chúng sinh. Một hôm, leo cây hái trái, vượn thấy trong hang núi có người bị rớt xuống đấy không thể tự lên được, suốt ngày khóc thương, kêu trời xin được sống. Nghe tiếng kêu bi ai, vượn rơi nước mắt, nghĩ: “Ta thề dốc thành Phật là vì những chúng sinh như thế. Nay nếu không đem được người này ra khỏi hang thì anh ta sẽ chết. Ta phải tìm cách xuống hang cõng hắn ra.” Vượn liền xuống hang tối, bảo người ấy tựa vào mình, rồi níu vịn cỏ leo lên núi, đặt vào chỗ đất bằng, chỉ đường cho hắn, rồi nói:</p>
 <p class="viet">-Tại đây ngươi đi được rồi, từ nay về sau phải thận trọng, không nên làm điều ác.</p>

@@ -137,8 +137,8 @@ Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời, Phật trú tại Ba-la-nại, trú ở Tiên nhân đọa xứ, trong vườn Lộc dã.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau bữa ăn trưa, vì một nhân duyên nhỏ nên tụ tập ngồi tại giảng đường cùng bàn luận vấn đề này:</p>

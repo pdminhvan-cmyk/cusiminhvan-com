@@ -63,8 +63,8 @@ Kinh đặt mạng sống của dân lên trên quyền vị của người cai 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 11: Hán văn (CBETA T152, quyển 2)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 11: Hán văn (CBETA T152, quyển 2) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 2, chuyện (11)</div><div class="kinh-body">
 <p class="han">（一一）波耶王經「昔者波羅㮈國王名波耶，治國以仁，干戈廢，杖楚滅，囹圄毀，路無呼嗟，群生得所，國豐民熾，諸天歎仁。王城廣長四百里，圍千六百里，王日飯此中人，皆從其願。鄰國聞其國豐熟，災害消滅，與臣謀曰：『彼國豐熟兆民富樂，吾欲得之，往必剋矣。』臣妾僉曰：『喜從王願。』即興師之仁國。「仁國群臣以聞，欲距之矣。仁王慘然而曰：『以吾一人之身，戮兆民身，愛吾一人命，杌兆民之命，一口再食、一身數衣，與時何諍？而去春天之德，取豺狼之殘乎？吾寧去一世之命，不去大志，恕己安群生，蓋天之仁也。</p>
 <p class="han">』權謂臣曰：『各退，明日更議。』夜則踰城，遁邁入山坐一樹下。「有梵志來，其年六十，問王曰：『彼仁國王萬福無恙乎？』答曰：『彼王已喪命矣。』梵志聞之頓地哀慟。王問之曰：『汝哀何甚重乎？』答曰：『吾聞彼王，仁逮群生潤如帝釋，故馳歸命；而彼凋喪，吾老窮矣。』王曰：『彼仁王者，我則是也。隣國王聞吾國豐熟，民熾寶多，命其武士曰：「得吾首者，賞男女之使各千人，馬千疋、牛千頭，金銀各千斤。」今子取吾首，金冠及劒為明證，之彼王所，賞重多，可為傳世之資。</p>

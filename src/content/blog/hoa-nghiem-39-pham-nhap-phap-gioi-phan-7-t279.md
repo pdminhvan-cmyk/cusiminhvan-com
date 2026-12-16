@@ -620,8 +620,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 67, 68)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 67, 68) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 67</div><div class="kinh-body">
 <p class="viet">Thành đông có núi tên là Thiện Ðức. Giửa đêm Thiện Tài thấy đỉnh núi ấy, có cây đồi gộp đều sáng chói như mặt trời mới mọc.</p>
 <p class="viet">Thiện Tài mừng rỡ nghĩ rằng: Tôi chắc được gặp thiện tri thức nơi núi ấy.</p>

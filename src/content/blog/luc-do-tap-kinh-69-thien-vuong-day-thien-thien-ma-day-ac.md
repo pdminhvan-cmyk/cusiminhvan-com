@@ -63,8 +63,8 @@ Một cuộc đối thoại thiện ác khá trực diện.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 69: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 69: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 69</div><div class="kinh-body">
 <p class="viet">69- Kinh Điều-đạt Dạy Người Làm Ác.</p>
 <p class="viet">Thuở xưa có vị Bồ-tát ở ngôi thiên vương, giữ hạnh tinh chuyên, chí tiến như nước chảy, mỗi lần đến ngày trai, cỡi ngựa đi tuần du bốn phương, tuyên giảng nghĩa lý sâu xa của kinh Phật, giáo hóa chúng sinh, tiêu trừ những lầm lỗi nhơ bẩn, khiến họ tôn sùng đạo giáo quý của Đức Như Lai ứng Nghi Chánh Chân Giác, bậc trời trong các trời, vua trong các Thánh, lìa bỏ gốc các khổ trong ba đường.</p>

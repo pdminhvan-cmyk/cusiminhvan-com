@@ -58,8 +58,8 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
 <p class="han">永嘉證道歌<br>唐慎水沙門玄覺撰<br>君不見，<br>絕學無為閒道人，<br>不除妄想不求真；</p>
 <p class="han">無明實性即佛性，<br>幻化空身即法身。<br>法身覺了無一物，<br>本源自性天真佛；</p>

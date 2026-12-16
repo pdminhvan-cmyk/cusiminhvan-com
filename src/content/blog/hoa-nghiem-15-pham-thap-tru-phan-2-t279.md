@@ -476,8 +476,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 16)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 16) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 16</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Vị Bồ Tát này nên khuyên học mười pháp:</p>
 <p class="viet">Tất cả pháp vô tướng, tất cả pháp vô thể, tất cả pháp chẳng thể tự tại, tất cả pháp vô sở hữu, tất cả pháp không chơn thiệt, tất cả pháp không, tất cả pháp vô tánh, tất cả pháp như huyễn, tất cả pháp như mộng, tất cả pháp vô phân biệt.</p>

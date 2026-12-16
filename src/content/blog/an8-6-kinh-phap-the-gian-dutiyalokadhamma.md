@@ -87,8 +87,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Tám thế gian pháp này, này các Tỷ-kheo, tùy chuyển thế giới. Thế giới tùy chuyển theo tám pháp thế gian này. Thế nào là tám?</p>
 <p class="viet">Lợi dưỡng và không lợi dưỡng, danh vọng và không danh vọng, tán thán và chỉ trích, an lạc và đau khổ.</p>

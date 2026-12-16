@@ -73,8 +73,8 @@ Những người khinh ngài phải chịu khổ lâu dài - kinh nói theo lu�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 20: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 20: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 20</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Phật bảo Ngài Đại Bồ tát Đắc Đại Thế rằng:</p>
 <p class="viet">Ông nay nên biết! Nếu có Tỳ kheo, Tỳ kheo ni, Ưu ba tắc, Ưu bà di nào thọ trì kinh Pháp Hoa này được công đức như trước đã nói, mắt, tai, mũi, lưỡi, thân cùng ý thanh tịnh, như có người nói thô ác mắng nhiếc chê bai, mắc tội báo lớn cũng như trước đã nói.</p>

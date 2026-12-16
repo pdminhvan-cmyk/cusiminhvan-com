@@ -316,8 +316,8 @@ Bản **Chú giải** của Trung A-hàm (Hán) hiện **chưa có trong kho tư
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ Tỳ-kheo Trà-đế Kê-hòa-đa Tử sanh ác kiến như vầy: “Tôi hiểu Thế Tôn nói pháp như vầy: Ở đây, thức này luân chuyển và tái sanh, nhưng không đổi khác.”</p>

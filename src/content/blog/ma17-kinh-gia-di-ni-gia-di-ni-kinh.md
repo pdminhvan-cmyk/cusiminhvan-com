@@ -126,8 +126,8 @@ Bản Hán xem Già-di-ni là tên riêng của một vị trời con; bản Pā
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại Na-lan-đà, ở xóm Tường, rừng Nại.</p>
 <p class="viet">Bấy giờ A-tư-la thiên có người con là Già-di-ni, sắc tướng uy nghi, chói sáng rực rỡ, lúc đêm gần về sáng, đi đến nơi Đức Phật, cúi lạy dưới chân Phật rồi ngồi sang một bên.</p>

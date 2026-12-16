@@ -136,8 +136,8 @@ So sánh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Quang</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ đại bồ tát Quảng tuệ thưa Phật: Bạch đức Thế tôn, như Ngài nói Bồ tát khéo biết mật nghĩa (51) tâm ý thức, vậy Bồ tát khéo biết mật nghĩa tâm ý thức là ngang đâu mới được gọi là Bồ tát khéo biết mật nghĩa tâm ý thức? và ngang đâu mới được Ngài qui định vị Bồ tát ấy là Bồ tát khéo biết mật nghĩa tâm ý thức (52) ? Đại bồ tát Quảng tuệ bạch hỏi như vậy rồi, đức Thế tôn dạy ngài: Tốt lắm, Quảng tuệ, ông có thể hỏi Như lai cái thâm nghĩa như vậy. Vậy là ông muốn lợi ích yên vui cho vô lượng chúng sinh. Ông thương tưởng cả thế giới loài người, và tám bộ loại khác, muốn làm cho họ được lợi thật, được yên vui, nên phát ra câu hỏi vừa rồi. Ông hãy nghe kỹ. Như lai sẽ nói cho ông về mật nghĩa tâm ý thức.</p>
 <p class="viet">Lược Giải.-</p>

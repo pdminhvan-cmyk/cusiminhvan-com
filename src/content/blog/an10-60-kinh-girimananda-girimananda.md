@@ -122,8 +122,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn của ông Anàthapindika. Lúc bấy giờ, Tôn giả Girimànanda bị bịnh, khổ đau, bị trọng bịnh. Rồi Tôn giả Ananda đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Ananda bạch Thế Tôn:</p>
 <p class="viet">—Tôn giả Girimànanda, bạch Thế Tôn, bị bệnh, khổ đau, bị trọng bệnh. Lành thay, nếu Thế Tôn đi đến Tôn giả Girimànanda, vì lòng từ mẫn.</p>

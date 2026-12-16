@@ -64,8 +64,8 @@ Tương đương truyện Sumedha; điểm khởi đầu của hành trình Bồ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 86: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 86: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 86</div><div class="kinh-body">
 <p class="viet">86- Kinh Nho Đồng Thọ Ký.</p>
 <p class="viet">Thuở xưa, Bồ-tát sinh ở nước Bát-ma, làm Phạm chí tên là Nho Đồng, tự tìm thầy học hỏi, ngửa xem thiên văn, các sách về mưu lược, sấm ký, hễ nghe thấy là liền hiểu, giữ chân, chuộng hiếu. Nho sĩ trong nước đều khen ngợi. Một hôm, thầy hỏi:</p>

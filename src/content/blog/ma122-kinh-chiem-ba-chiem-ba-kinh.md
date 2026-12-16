@@ -132,8 +132,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 122</div><div class="kinh-body">
 <p class="han">（一二二）瞻波經我聞如是：一時，佛遊瞻波，在恒伽池邊。爾時，世尊月十五日說從解脫時，於比丘眾前敷座而坐。世尊坐已，即便入定，以他心智觀察眾心，觀眾心已，至初夜竟，默然而坐。於是，有一比丘即從坐起，偏袒著衣，叉手向佛，白曰：「世尊！初夜已訖，佛及比丘眾集坐來久，唯願世尊說從解脫。」爾時，世尊默然不答。於是，世尊復至中夜默然而坐。</p>
 <p class="han">彼一比丘再從坐起，偏袒著衣，叉手向佛，白曰：「世尊！初夜已過，中夜將訖，佛及比丘眾集坐來久，唯願世尊說從解脫。」世尊亦再默然不答。於是，世尊復至後夜默然而坐。</p>

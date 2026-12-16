@@ -158,8 +158,8 @@ index: false
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 1: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 1: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 1</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ NHẤT: HÀNH DO</p>
 <p class="viet">Khi ấy Đại sư đến chùa Bảo Lâm tại Thiều Châu, Thứ sử Vi Cừ cùng với quan liêu vào núi thỉnh Sư đến trong thành, ở chùa Đại Phạm, tại giảng đường vì chúng khai duyên nói pháp. Sư đăng tòa, Thứ sử quan liêu hơn ba mươi người, Nho tông học sĩ hơn ba mươi người, Tăng Ni đạo tục hơn một ngàn người đồng thời làm lễ, nguyện được nghe pháp yếu. Lục Tổ bảo chúng rằng: Này Thiện tri thức, Bồ-đề tự tánh xưa nay thanh tịnh, chỉ dùng tâm này, thẳng đó trọn được thành Phật. Này Thiện tri thức, hãy lắng nghe Huệ Năng nói về hành do được pháp. Nghiêm phụ của Huệ Năng bổn quán ở Phạm Dương, bị giáng đày ra Lãnh Nam, làm thường dân ở Tân Châu. Thân này bất hạnh, cha lại mất sớm, mẹ góa con côi dời đến Nam Hải, gian nan nghèo khổ, thường ra chợ bán củi. Khi ấy có một người khách mua, bảo gánh đến khách điếm, khách nhận củi xong, Huệ Năng lãnh tiền, lui ra khỏi cửa, thấy một người khách tụng kinh, Huệ Năng một phen nghe lời kinh, tâm liền khai ngộ, bèn hỏi khách tụng kinh gì. Khách bảo: “Kinh Kim Cang.” Huệ Năng lại hỏi: “Ở đâu đến thọ trì kinh này?” Khách bảo: “Tôi từ chùa Đông Thiền, huyện Huỳnh Mai, Kỳ Châu đến. Chùa ấy do Ngũ Tổ Hoằng Nhẫn Đại sư làm chủ giáo hóa, đệ tử có hơn một ngàn người, tôi đến đó lễ bái, nghe nhận kinh này. Đại sư thường khuyên kẻ tăng người tục chỉ trì kinh Kim Cang liền được thấy tánh, thẳng đó thành Phật.” Huệ Năng nghe nói, do đời trước có duyên, mới được một người khách cho Huệ Năng một số bạc là mười lượng để giúp nuôi dưỡng mẹ già và bảo đến Huỳnh Mai tham vấn Ngũ Tổ.</p>

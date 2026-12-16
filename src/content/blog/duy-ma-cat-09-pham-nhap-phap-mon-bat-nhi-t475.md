@@ -72,8 +72,8 @@ Văn Thù nói bất nhị là "không lời, không nói, không chỉ, không 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 9 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 9 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 9</div><div class="kinh-body">
 <p class="han">維摩詰所說經入不二法門品第九</p>
 <p class="han">爾時維摩詰謂眾菩薩言：「諸仁者！云何菩薩入不二法門？各隨所樂說之。」</p>

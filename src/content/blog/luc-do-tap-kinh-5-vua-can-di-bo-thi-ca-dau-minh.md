@@ -68,8 +68,8 @@ Có kẻ lợi dụng lòng tốt để hại người tốt; câu chuyện ghi 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 5: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 5: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
 <p class="viet">5- Thuở xưa có vị Bồ-tát làm bậc đại quốc vương, nước tên Càn-di, vua hiệu là Thiên Duyệt, trong sáng, ngoài nhân, nét mặt luôn hiền hòa, thẳng thắn, muôn dân thuận theo đức giáo hóa của vua, ngục tù đều trống rỗng, dân chúng nghèo thiếu xin gì cũng cho, đức từ thấm nhuần, ân như Đế Thích. Các Thệ tâm nơi nước khácđều kính phục sự nhân từ, luôn bố thí theo ý muốn của mọi người của vua. Bọn tà ganh ghét, đem ngụy hủy chân, bèn đến cửa cung, nói:</p>
 <p class="viet">-Ta nghe bậc vua sáng cứu giúp dân chúng nghèo thiếu như ân trời phủ khắp mọi nơi.</p>

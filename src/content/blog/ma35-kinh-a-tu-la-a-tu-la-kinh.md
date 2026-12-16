@@ -124,8 +124,8 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại Tì-lan-nhã, trong vườn Hoàng lô.</p>
 <p class="viet">Bấy giờ vua A-tu-la là Bà-la-la con trai của Mâu-lê-già A-tu-la, sắc tướng uy nghi, ánh sáng chói rực, vào lúc đêm gần sáng, đi đến chỗ Phật, đảnh lễ dưới chân Thế Tôn rồi ngồi sang một bên.</p>

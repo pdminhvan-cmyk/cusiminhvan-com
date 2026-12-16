@@ -126,8 +126,8 @@ Ba bậc trong kinh: giữ bốn hạnh (không sát, không trộm, không ph�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ có một Cư sĩ tên là Thật Ý, vào buổi sáng sớm, ông rời thành Vương xá, muốn đến chỗ Đức Phật để cúng dường lễ sự. Lúc bấy giờ Cư sĩ Thật Ý nghĩ rằng: “Hãy gác qua chuyện đi đến chỗ Phật. Thế Tôn và các Tỳ-kheo có thể vẫn còn đang thiền định. Ta hãy vào rừng Ưu-đàm-bà-la, đến Dị học viên”.</p>

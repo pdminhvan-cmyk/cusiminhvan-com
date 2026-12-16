@@ -219,8 +219,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 48)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 48) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 48</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Tỳ Lô Giá Na Như Lai có hoa tạng thế giới hải vi trần số đại nhơn tướng như vậy. Mỗi mỗi thân phần của Như Lai dùng những tướng vi diệu báu đẹp để trang nghiêm.</p>
 <p class="viet">35. PHẨM NHƯ LAI TÙY HẢO CÔNG MINH QUANG ÐỨC THỨ BA MƯƠI LĂM</p>

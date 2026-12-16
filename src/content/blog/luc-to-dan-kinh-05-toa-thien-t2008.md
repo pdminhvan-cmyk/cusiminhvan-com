@@ -53,8 +53,8 @@ Phẩm thứ năm là phẩm ngắn nhất của Đàn Kinh, định nghĩa lạ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 5: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 5: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 5</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ NĂM: TỌA THIỀN</p>
 <p class="viet">Tổ dạy chúng: Pháp môn Tọa Thiền này vốn không chấp nơi tâm, cũng không chấp nơi tịnh, cũng chẳng phải chẳng động. Nếu nói chấp tâm, tâm vốn là vọng, biết tâm như huyễn nên không có chỗ chấp vậy. Nếu nói chấp tịnh, tánh người vốn là tịnh, bởi vì vọng niệm che đậy chân như, chỉ không có vọng tưởng thì tánh tự thanh tịnh. Khởi tâm chấp tịnh trở lại sanh ra cái tịnh vọng. Vọng không có chỗ nơi, chấp ấy là vọng; tịnh không hình tướng trở lại lập tướng tịnh, nói là công phu, người khởi kiến giải này là chướng tự bản tánh trở lại bị tịnh trói.</p>

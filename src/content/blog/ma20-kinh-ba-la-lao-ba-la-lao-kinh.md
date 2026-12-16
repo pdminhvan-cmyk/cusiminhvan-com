@@ -145,8 +145,8 @@ Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú ở Câu-lệ-sấu, cùng với đại chúng Tỳ-kheo, đi đến Bắc thôn, trú ở phía Bắc của thôn trong rừng Thi-nhiếp-hòa.</p>
 <p class="viet">Bấy giờ Ba-la-lao Già-di-ni nghe rằng: “Sa-môn Cù-đàm thuộc dòng họ Thích, đã từ bỏ dòng họ Thích, xuất gia học đạo, đang trú tại Câu-lệ-sấu, cùng đại chúng Tỳ-kheo, đi đến Bắc thôn, trú ở phía Bắc của thôn trong rừng Thi-nhiếp-hòa. Vị Sa-môn Cù-đàm ấy có tiếng tăm lớn, truyền khắp mười phương rằng: ‘Sa-môn Cù-đàm là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy ở trong thế gian này giữa Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ loài người cho đến loài trời, tự tri tự giác, tự tác chứng, thành tựu và an trụ. Pháp mà vị ấy thuyết, khoảng đầu thiện, khoảng giữa thiện, cứu cánh cũng thiện, có nghĩa, có văn, hiển hiện phạm hạnh thanh tịnh trọn đủ’. Nếu gặp được Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, để tôn trọng, lễ bái cúng dường, thừa sự, thì sẽ được nhiều thiện lợi”. Người kia suy nghĩ rằng: “Ta nên đến yết kiến Sa-môn Cù-đàm để lễ bái, cúng dường”.</p>

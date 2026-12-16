@@ -58,8 +58,8 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
 <p class="han">貧則身常披縷褐，<br>道則心藏無價珍。<br>無價珍、用無盡，<br>利物應機終不悋；</p>
 <p class="han">三身四智體中圓，<br>八解六通心地印。<br>上士一決一切了，<br>中下多聞多不信；</p>

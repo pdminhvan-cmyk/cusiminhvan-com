@@ -64,8 +64,8 @@ Một truyện thú vị về thích nghi văn hóa; nhẫn là mềm mỏng mà
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 52: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 52: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 52</div><div class="kinh-body">
 <p class="viet">52- Kinh Đến Nước Khỏa Thân</p>
 <p class="viet">Thuở xưa, Bồ-tát là hai anh em chú bác, đều có vốn liếng trong nước. Một lần họ đem của cải đến quê hương người khỏa thân. Người em nói:</p>

@@ -62,8 +62,8 @@ Giới không chỉ là không làm ác khi bị bắt gặp, mà là không là
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 32: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 32: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32</div><div class="kinh-body">
 <p class="viet">32- Thuở xưa, Bồ-tát làm kẻ phàm phu, học rộng kinh Phật rõ sâu tội phước, các môn về y thuật, cả đến tiếng kêu hót của các loài cầm thú thảy đều thấu tỏ. Thấy đời rối loạn nhơ nhớp, nên ngài ở ẩn không ra làm quan, chuộng thờ giới cấm của Phật, chỉ tin theo điều chân chánh. Cuộc đời nghèo khốn, phải làm thuê vác đồ cho thương nhân. Một hôm, đến bên bờ sông ăn uống, đàn quạ kêu vang, khiến người lái buôn lo sợ nổi da gà, còn Bồ-tát thì mỉm cười. Ăn uống xong, liền ra đi.</p>
 <p class="viet">Khi về lại nước mình, người chủ nhìn kỹ người gánh thuê, hỏingay:</p>

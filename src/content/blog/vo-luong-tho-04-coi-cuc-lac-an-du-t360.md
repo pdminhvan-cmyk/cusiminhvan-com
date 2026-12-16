@@ -179,8 +179,8 @@ Câu này là chìa khóa để đọc toàn bộ phần mô tả: cõi An Lạc
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
 <p class="viet">Vì thế nên Đức Phật Vô Lượng Thọ hiệu là Vô Lượng Quang Phật, Vô Biên Quang Phật, Vô Ngại Quang Phật, Vô Ðối Quang Phật, Viêm Vương Ngại Quang Phật, Thanh Tịnh Quang Phật, Hoan Hỉ Quang Phật, Trí Huệ Quang Phật, Bất Ðoạn Quang Phật, Nan Tư Quang Phật, Vô Xưng Quang Phật và Siêu Nhựt Nguyệt Quang Phật.</p>
 </div></div>

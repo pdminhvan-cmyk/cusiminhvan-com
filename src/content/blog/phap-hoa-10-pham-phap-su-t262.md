@@ -76,8 +76,8 @@ Ba điều này là từ bi, nhẫn nhục và trí tuệ - một bản tóm g�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 10: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 10: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thế Tôn nhân nói với Dược Vương Bồ tát để bảo tám muôn Đại sĩ rằng:</p>
 <p class="viet">Dược Vương! Trong đại chúng đây vô lượng hàng chư trời, rồng vương, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn cùng phi nhơn, và Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di, hạng cầu Thanh văn, hạng cầu Bích chi Phật, hạng cầu Phật đạo, các loại như thế đều ở trước Phật nghe kinh Diệu Pháp Liên Hoa một bài kệ một câu nhẫn đến một niệm tùy hỷ đó, ta đều thọ ký cho sẽ được Vô thượng Chánh đẳng Chánh giác.</p>

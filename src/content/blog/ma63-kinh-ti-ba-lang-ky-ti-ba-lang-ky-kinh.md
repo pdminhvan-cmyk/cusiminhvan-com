@@ -339,8 +339,8 @@ Kể xong câu chuyện xa xưa, Đức Phật hướng về Tôn giả A-nan v�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Bấy giờ Đức Thế Tôn và đại chúng Tỳ-kheo cùng đi trên đường; giữa đường, Ngài mỉm cười rạng rỡ. Tôn giả A-nan thấy Thế Tôn mỉm cười, liền chắp tay hướng về Thế Tôn và bạch:</p>
 <p class="viet">“Bạch Thế Tôn, do nhân duyên gì Thế Tôn mỉm cười? Các Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, nếu không có nhân duyên gì, thì không bao giờ cười suông. Con mong nghe được ý nghĩa ấy.”</p>

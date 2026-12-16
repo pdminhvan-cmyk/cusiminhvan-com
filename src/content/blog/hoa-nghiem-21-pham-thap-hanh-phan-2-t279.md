@@ -322,8 +322,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 20)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 20) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 20</div><div class="kinh-body">
 <p class="viet">Thưa Phật-tử ! Thừa oai-lực của Phật, chúng tôi đến đây để chứng-minh cho ngài.</p>
 <p class="viet">Công-Ðức-Lâm Bồ-Tát thừa thần-lực của đức Phật quan-sát khắp mười phương tất cả chúng-hội, cùng tận pháp-giới, vì muốn phật-chủng chẳng dứt, vì muốn chủng-tánh Bồ-Tát thanh-tịnh, vì muốn nguyện chủng-tánh chẳng thối chuyển, vì muốn hạnh chủng-tánh thường tương-tục, vì muốn tam-thế chủng-tánh đều bình-đẳng, vì muốn nhiếp tam-thế tất cả phật-chủng, vì muốn khai diễn những thiện-căn của mình vun-trồng, vì muốn quan-sát tất cả căn-tánh, vì muốn hiểu phiền-não, tập-khí, tâm-hành chỗ-làm, vì muốn soi rõ Phật bồ-đề, nên nói kệ rằng :</p>

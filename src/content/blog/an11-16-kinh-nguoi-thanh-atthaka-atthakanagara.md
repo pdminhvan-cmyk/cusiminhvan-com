@@ -95,8 +95,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Tôn giả Ananda trú ở Vesàli, tại làng Beluvagàmaka. Lúc bấy giờ, gia chủ Dasama, trú ở thành Atthaka, đã đi đến Pàtiliputta vì một vài công việc. Rồi gia chủ Dasama, dân ở thành Atthaka đi đến một Tỷ-kheo, sau khi đến, thưa với Tỷ-kheo ấy:</p>
 <p class="viet">—Thưa Tôn giả, Tôn giả Ananda nay trú ở đâu? Thưa Tôn giả, con muốn yết kiến Tôn giả Ananda.</p>

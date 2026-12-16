@@ -131,8 +131,8 @@ Vị tỳ-kheo thọ trì, về sống một mình, tinh cần, và:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại Úc-già-chi-la, ở bên bờ hồ Hằng thủy. Bấy giờ, một Tỳ-kheo vào lúc xế, từ chỗ tĩnh tọa đứng dậy, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi qua một bên, bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, mong Thế Tôn khéo léo thuyết pháp ngắn gọn cho con. Được nghe pháp Đức Thế Tôn dạy, con sẽ sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần. Nhân sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần để đạt đến cứu cánh mà một thiện nam tử đã cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo là để đạt được vô thượng phạm hạnh, ngay trong đời này tự tri tự giác, tự thân tác chứng, thành tựu an trú, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa”.</p>

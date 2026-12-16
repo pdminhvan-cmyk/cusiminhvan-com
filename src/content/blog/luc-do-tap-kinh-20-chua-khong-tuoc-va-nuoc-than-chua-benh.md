@@ -64,8 +64,8 @@ Kinh chuyển một câu chuyện săn bắt thành câu chuyện chữa lành; 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 20: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 20: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
 <p class="viet">20- Xưa, Bồ-tát làm chúa Khổng tước, vợ hầu có đến năm trăm, nhưng đã bỏ hết vợ cũ để ham theo cô vợ Thanh tước. Cô Thanh tước này chỉ thích uống nước ngọt và ăn quả ngon. Khổng tước vì vợ nên ngày ngày phải đi kiếm lấy. Phu nhân của vua nước ấy có bệnh, nằm mơ thấy Khổng tước nói:</p>
 <p class="viet">-Thịt nó có thể làm thuốc.</p>

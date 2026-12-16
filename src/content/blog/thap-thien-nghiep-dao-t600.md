@@ -110,8 +110,8 @@ Mười điều lành vì vậy không phải điều kiện để được phư
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T15 no. 600</div><div class="kinh-body">
 <p class="han">十善業道經</p>
 <p class="han">大唐于闐三藏實叉難陀奉制譯</p>

@@ -63,8 +63,8 @@ Truyện chứa câu Lê Mạnh Thát hay dẫn: chư Phật coi lòng nhân là
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 31: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 31: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 31</div><div class="kinh-body">
 <p class="viet">31- Thuở xưa, có vị Bồ-tát, anh em ba người gặp lúc đời khô hạn, dân chúng ăn thịt lẫn nhau. Họ cùng đi kiếm ăn để nuôi sống thân mạng hèn mọn. Trải qua núi non hiểm trở, có ngày thiếu ăn, hai anh nói:</p>
 <p class="viet">-Phải dùng đến thịt vợ để cứu lấy mạng được chăng?</p>

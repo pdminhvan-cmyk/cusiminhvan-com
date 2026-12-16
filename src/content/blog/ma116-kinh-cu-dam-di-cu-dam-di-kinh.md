@@ -160,8 +160,8 @@ Kinh kể thêm hai lần xin nữa, lần thứ ba ở tinh xá Na-ma-đề Ki�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú Thích-ki-sấu, tại Ca-duy-la-vệ, vườn Ni-câu-loại, cùng với đại chúng Tỳ-kheo đồng thọ hạ an cư.</p>
 <p class="viet">Bấy giờ, Cù-đàm-di Đại Ái đi đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật, rồi ngồi qua một bên mà bạch rằng:</p>

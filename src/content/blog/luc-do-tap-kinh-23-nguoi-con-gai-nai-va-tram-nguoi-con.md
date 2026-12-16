@@ -62,8 +62,8 @@ Học giả Việt Nam thường so sánh truyện này với truyền thuyết 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 23: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 23: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 23</div><div class="kinh-body">
 <p class="viet">23- Xưa, có một người mẹ góa làm thuê cho Lý gia coi giữ ruộng vườn. Chủ nhân không được rảnh rỗi, thường cho ăn quá giờ. Đến lúc sắp được ăn thì vị Sa-môn đến xin. Lòng bà nghĩ: “Người ấy dứt dục, bỏ tà, ắt đức hạnh thanh cao chân chánh. Cứu giúp cho người đói trong bốn biển không bằng cúng dường chút ít cho bậc chân hiền giới hạnh thanh tịnh”.</p>
 <p class="viet">Rồi bà đem hết phần ăn của mình trút vào bát rồi cắm một cành hoa sen lên để hiến cúng. Đạo nhân hiện thần thông, phóng hào quang sáng ngời. Bà vui vẻ khen:</p>

@@ -86,8 +86,8 @@ Cảnh Phật nhấn ngón chân xuống đất và cả cõi hiện ra trang ng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 1 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 1 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 1</div><div class="kinh-body">
 <p class="han">佛國品第一</p>
 <p class="han">如是我聞：</p>

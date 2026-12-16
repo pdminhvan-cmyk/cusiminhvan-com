@@ -63,8 +63,8 @@ Gần với hình tượng Bồ-tát Thường Đề (Sadāprarudita) trong văn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 81: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 81: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 81</div><div class="kinh-body">
 <p class="viet">81- Đức Phật tự kể:</p>
 <p class="viet">-Khi Ta còn làm Bồ-tát tên là Thường Bi. Bồ-tát Thường Bi thường vừa đi vừa rơi nước mắt. Đời bấy giờ không có Phật, kinh điển đều mất hết, không gặp được chúng Sa-môn Hiền thánh, mà Bồ-tát thường ao ước được thấy Phật, nghe diệu chỉ của kinh điển. Đời khi ấy uế trược, quay lưng với chánh, theo tà, ưa dối ham lợi, như loài thiêu thân thíchlửa. Đâu biết Tứ đẳng tâm, Sáu độ làm cho nhà cửa an lành mãi, mà đời thì bỏ pháp ấy của Phật, chuốc lấy tai họa hiểm nguy kia để tự phá tan nát mình. Vì thế Bồ-tát mới buồn bã vừa đi vừa khóc.</p>

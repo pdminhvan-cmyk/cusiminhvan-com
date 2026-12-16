@@ -78,8 +78,8 @@ Kinh Pāḷi nhiều lần nói đến sự khác nhau về căn (*indriya*) c�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 5: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 5: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thế Tôn bảo ngài Ma Ha Ca Diếp và các vị đại đệ tử:</p>
 <p class="viet">Hay thay! Hay thay! Ca Diếp. Khéo nói được công đức chơn thật của Đức Như Lai. Đúng như lời các ông vừa nói; Đức Như Lai lại còn có vô lượng vô biên a tăng kỳ công đức, các ông dầu trải qua vô lượng ức kiếp nói cũng không hết được.</p>

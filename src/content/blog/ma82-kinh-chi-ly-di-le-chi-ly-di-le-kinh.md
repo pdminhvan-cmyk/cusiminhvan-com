@@ -120,8 +120,8 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ một số đông các Tỳ-kheo sau giờ ăn trưa, có ít việc cần làm nên tụ họp ngồi ở giảng đường để giải quyết một vụ tranh chấp, tức thảo luận điều này có phải là pháp luật, điều này có phải là lời Phật dạy. Lúc bấy giờ Tỳ-kheo Chất-đa-la Tượng Tử cũng hiện diện trong chúng.</p>

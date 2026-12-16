@@ -208,8 +208,8 @@ Hai điểm đáng chú ý: ở bản Hán, chuỗi tâm dài hơn một bước
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú Thích-ki-sấu, ở tại Ca-duy-la-vệ.</p>
 <p class="viet">Bấy giờ sau khi đêm tối qua, vào buổi sáng sớm, Đức Thế Tôn đắp y, ôm bát, vào Ca-tì-la-vệ khấtthực. Sau khi ăn xong, sau buổi trưa, thâu cất y bát, rửa tay chân, rồi lấy ni-sư-đàn vắt lên vai, đi đến rừng trúc trong chùa Thích-ca, rồi Ngài đi vào Đại lâm, đến dưới một gốc cây, trải ni-sư-đàn ngồi kiết già.</p>

@@ -58,8 +58,8 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
 <p class="han">震法靁、擊法鼓，<br>布慈雲兮灑甘露；<br>龍象蹴踏潤無邊，<br>三乘五性皆醒悟。</p>
 <p class="han">雪山肥膩更無雜，<br>純出醍醐我常納。<br>一性圓通一切性，<br>一法遍含一切法；</p>

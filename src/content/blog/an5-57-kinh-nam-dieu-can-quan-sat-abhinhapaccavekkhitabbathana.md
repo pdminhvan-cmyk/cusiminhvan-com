@@ -76,8 +76,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Có năm sự kiện này, này các Tỷ-kheo, cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. Thế nào là năm?</p>
 <p class="viet">“Ta phải bị già, không thoát khỏi già” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Ta phải bị bệnh, không thoát khỏi bệnh” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Ta phải bị chết, không thoát khỏi chết” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Tất cả pháp khả ái, khả ý đối với ta sẽ phải đổi khác, sẽ phải biến diệt”, là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Ta là chủ nhân của nghiệp, là thừa tự của nghiệp, nghiệp là thai tạng, nghiệp là quyến thuộc, nghiệp là điểm tựa. Phàm nghiệp nào ta sẽ làm thiện hay ác, ta sẽ thừa tự nghiệp ấy” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. Và do duyên lợi ích như thế nào, này các Tỷ-kheo, “Ta phải bị già, không thoát khỏi già”, là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia.</p>

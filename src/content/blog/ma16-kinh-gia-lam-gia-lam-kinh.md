@@ -128,8 +128,8 @@ Vì bản Hán không có danh sách này, những câu trích Kinh Kālāma que
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại Già-lam viên, cùng đại chúng Tỳ-kheo, đến Ki-xá Tử, trụ trong vườn Thi-nhiếp-hòa, phía Bắc thôn Ki-xá Tử.</p>
 <p class="viet">Bấy giờ những người Già-lam ở Ki-xá Tử nghe đồn Sa-môn Cù-đàm thuộc dòng họ Thích, đã từ bỏ dòng họ Thích, xuất gia học đạo, đang trú tại Già-lam viên, và cùng đại chúng Tỳ-kheo đến Ki-xá Tử này, trụ trong rừng Thi-nhiếp-hòa ở phía Bắc thôn Ki-xá Tử. Vị Sa-môn Cù-đàm ấy có tiếng tăm lớn, truyền khắp mười phương rằng: ‘Sa-môn Cù-đàm là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy ở trong thế gian này giữa Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ loài người cho đến loài trời, tự tri tự giác, tự tác chứng, thành tựu và an trụ. Pháp mà vị ấy thuyết, khoảng đầu thiện, khoảng giữa thiện, cứu cánh cũng thiện, có nghĩa, có văn, hiển hiện phạm hạnh thanh tịnh trọn đủ’. Nếu gặp được Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác để tôn trọng, lễ bái cúng dường, thừa sự, thì sẽ được nhiều thiện lợi. Chúng ta hãy cùng nhau đến gặp Sa-môn Cù-đàm để lễ bái, cúng đường”.</p>

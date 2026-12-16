@@ -68,8 +68,8 @@ Bố thí của Bồ-tát không đặt trên cuộc mặc cả phước báo; n
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 1: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 1: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 1</div><div class="kinh-body">
 <p class="viet">1- Xưa có vị Bồ-tát lòng thông nẻo chánh, thấy đời vô thường, mạng sống khó giữ nên đem hết của cải bố thí. Trời Đế Thích thấy Bồ-tát đem lòng Từ nuôi dưỡng muôn loài, bố thí cứu giúp mọi người, công cao vòi vọi, đức dội mười phương, ông sợ Bồ-tát đoạt mất ngôi vị của mình nên hóa ra cảnh địa ngục trước mặt Ngài, rồi hiện đến nói:</p>
 <p class="viet">-Bố thí giúp người, sau khi chết thần hồn đi vào địa ngục Thái sơn, bị thiêu nấu vạn lần đau khổ. Bố thí mà phải chịu hại như vậy thì ông bố thí làm gì?</p>

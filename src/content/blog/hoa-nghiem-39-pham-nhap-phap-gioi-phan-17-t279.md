@@ -467,8 +467,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 74, 75)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 74, 75) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 74</div><div class="kinh-body">
 <p class="viet">Thiện-Tài đến đảnh lễ chân Thần Diệu-Đức, cung kính chắp tay bạch rằng:</p>
 <p class="viet">Đại-Thánh ! Tôi đã phát tâm vô-thượng bồ-đề, mà chưa biết được Bồ-Tát thế nào tu bồ-tát-hạnh sanh nhà Như-Lai làm ánh sáng cho đời ?</p>

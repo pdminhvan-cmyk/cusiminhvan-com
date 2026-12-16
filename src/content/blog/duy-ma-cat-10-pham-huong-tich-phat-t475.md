@@ -75,8 +75,8 @@ Các Bồ-tát cõi thơm vừa nghe rằng Phật Thích-ca phải dùng "lời
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 10 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 10 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 10</div><div class="kinh-body">
 <p class="han">香積佛品第十</p>
 <p class="han">於是舍利弗心念：「日時欲至，此諸菩薩當於何食？」</p>

@@ -72,8 +72,8 @@ Phật kể nhiều cách "làm Phật sự": bằng ánh sáng, bằng cây B�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 11 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 11 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 11</div><div class="kinh-body">
 <p class="han">維摩詰所說經菩薩行品第十一</p>
 <p class="han">是時佛說法於菴羅樹園，其地忽然廣博嚴事，一切眾會皆作金色。阿難白佛言：「世尊！以何因緣，有此瑞應？是處忽然廣博嚴事，一切眾會皆作金色。」</p>

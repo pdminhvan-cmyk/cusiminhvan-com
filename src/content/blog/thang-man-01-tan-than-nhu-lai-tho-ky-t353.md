@@ -93,8 +93,8 @@ Cõi Phổ Quang được mô tả không có ác đạo, không già bệnh. N�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 353</div><div class="kinh-body">
 <p class="han">勝鬘師子吼一乘大方便方廣經<br>宋中印度三藏求那跋陀羅譯<br>如來真實義功德章第一</p>
 <p class="han">一時，佛住舍衛國祇樹給孤獨園。時，波斯匿王及末利夫人信法未久，共相謂言：「勝鬘夫人是我之女，聰慧利根，通敏易悟，若見佛者必速解法，心得無疑。宜時遣信，發其道意。」夫人白言：「今正是時。」王及夫人與勝鬘書，略讚如來無量功德，即遣內人名旃提羅，使人奉書至阿踰闍國，入其宮內敬授勝鬘。勝鬘得書歡喜頂受，讀誦受持，生希有心，向旃提羅而說偈言：</p>

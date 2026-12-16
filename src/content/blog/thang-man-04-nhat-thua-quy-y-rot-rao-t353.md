@@ -88,8 +88,8 @@ Câu then chốt: hàng Nhị thừa "tự biết mình còn chỗ dư", nên ti
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 353</div><div class="kinh-body">
 <p class="han">「世尊！不受後有智有二種。謂：如來以無上調御降伏四魔，出一切世間，為一切眾生之所瞻仰，得不思議法身。於一切爾焰地得無礙法自在，於上更無所作。無所得地十力勇猛，昇於第一無上無畏之地，一切爾炎無礙智觀不由於他，不受後有智師子吼。</p>
 <p class="han">「世尊！阿羅漢、辟支佛度生死畏，次第得解脫樂，作是念：『我離生死恐怖，不受生死苦。』世尊！阿羅漢、辟支佛觀察時，得不受後有，觀第一蘇息處涅槃地。世尊！彼先所得地，不愚於法、不由於他，亦自知得有餘地，必當得阿耨多羅三藐三菩提。何以故？聲聞、緣覺乘皆入大乘，大乘者即是佛乘，是故三乘即是一乘。得一乘者得阿耨多羅三藐三菩提，阿耨多羅三藐三菩提者即是涅槃界，涅槃界者即是如來法身，得究竟法身者則究竟一乘，無異如來、無異法身，如來即法身；得究竟法身者，則究竟一乘，究竟者即是無邊不斷。</p>

@@ -91,8 +91,8 @@ Tên tam-muội đã xuất hiện ở [phẩm 23](/blog/phap-hoa-23-pham-duoc-v
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 24: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 24: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 24</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thích Ca Mâu Ni Phật từ nhục kế tướng đại nhân phóng ra ánh sáng, và phóng ánh sáng nơi tướng lông trắng giữa chân mày, soi khắp 800 muôn ức na do tha hằng hà sa các cõi Phật ở phương Đông.</p>
 <p class="viet">Qua khỏi số đó có thế giới tên Tịnh Quang Trang Nghiêm. Nước đó có Phật hiệu: Tịnh Hoa Tú Vương Trí Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn, được vô lượng vô biên đại chúng Bồ tát cung kính vây quanh, mà vì chúng nói pháp.</p>

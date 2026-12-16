@@ -63,8 +63,8 @@ Dấu vết Bát-nhã trong tập truyện thế kỷ 3; phước của một l�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 66: Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 66: Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T03 no. 152, quyển 6, chuyện (66)</div><div class="kinh-body">
 <p class="han">（六六）小兒聞法即解經「昔有比丘，精進守法，少持禁戒，初不毀犯，常守梵行，在精舍止。所可諷誦是般若波羅蜜，說經聲妙無能及者，其有聞此比丘音聲，莫不歡喜。有一小兒厥年七歲，城外牧牛，遙聞比丘誦說經聲，即尋音往詣精舍中，禮比丘已却坐一面，聽其經言，時說色本，聞之即解，兒大歡喜。經句絕已，便問比丘。比丘應答，不可兒意。是時小兒反為解說，其義甚妙，昔所希聞。比丘聞之，歡喜甚悅，怪此小兒乃有智慧，非是凡人。時，兒即去，還至牛所，所牧牛犢散走入山，兒尋其迹追逐求索。</p>
 <p class="han">爾時，值虎害此小兒，小兒命終，魂神即轉，生長者家，第一夫人作子。「夫人懷妊，口便能說般若波羅蜜，從朝至暮初不懈息。其長者家，素不知法，恠此夫人口為妄語，謂呼鬼病，下問譴祟，無所不至，無能知者。長者甚愁，不知夫人那得此病，家中內外皆悉憂惶。是時比丘入城分衛詣長者門，遙聞經聲心甚喜悅，住門有頃。主人偶出，見此比丘亦不作禮，比丘怪之：『此賢者家內說經聲妙乃爾乎！今此長者不與我語。』即問長者：『內中誰有說深經者，音聲微妙乃如是耶！』長者報言：『我內中婦聞得鬼病，晝夜妄語，口初不息。</p>

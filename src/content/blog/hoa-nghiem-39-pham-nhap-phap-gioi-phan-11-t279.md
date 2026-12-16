@@ -764,8 +764,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 70, 71)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 70, 71) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 70</div><div class="kinh-body">
 <p class="viet">Phát nguyện như vậy rồi, Thiện Tài đến chỗ Dạ Thần Phổ Cứu Chúng Sanh Diệu Ðức.</p>
 <p class="viet">Dạ Thần này vì Thiện Tài mà thị hiện Bồ Tát điều phục chúng sanh giải thoát thần lực, dùng những tướng hảo trang nghiêm thân mình. Giửa chặng mày phóng đại quanh minh tên là Trí đăng phổ chiếu thanh tịnh tràng, có vô lượng quang minh làm quyến thuộc. Quang minh này chiếu khắp tất cả thế gian, rồi xoay lại chiếu vào đảnh đầu Thiện Tài sung mãn cả thân.</p>

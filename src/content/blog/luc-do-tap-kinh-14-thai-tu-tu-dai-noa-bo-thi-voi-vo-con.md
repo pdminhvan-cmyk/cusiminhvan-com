@@ -63,8 +63,8 @@ Chuyện bố thí gây tranh luận nhất trong văn học Phật giáo; nên 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 14: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 2)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 14: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 2) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
 <p class="viet">14- Kinh Tu-đại-noa.</p>
 <p class="viet">Xưa, vua nước Diệp-ba hiệu là Thấp Tùy, tên là Tát-xà dùng pháp chân chánh trị nước, dân chúng không oán. Nhà vua có vị thái tử tên là Tu-đại-noa, dung mạo tươi sáng hơn đời, lòng nhân đức hiếu khó sánh, luôn đem bốn tâm vô lượng cứu giúp khắp, lời nói không tổn thương người. Vua chỉ có một người con nên vô cùng thương quý.</p>

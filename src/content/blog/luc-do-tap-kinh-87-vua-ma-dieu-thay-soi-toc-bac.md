@@ -64,8 +64,8 @@ Tương đương truyện Makhādeva và kinh MN83; tóc bạc là sứ giả c�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 87: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 87: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 87</div><div class="kinh-body">
 <p class="viet">87- Kỉnh Vua Ma-điều.</p>
 <p class="viet">Nghe như vầy:</p>

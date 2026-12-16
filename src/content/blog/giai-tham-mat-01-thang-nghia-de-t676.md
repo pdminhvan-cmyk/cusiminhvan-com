@@ -168,8 +168,8 @@ Chữ Pāli *atakkāvacaro* (không thuộc phạm vi của suy luận) được
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Quang</div><div class="kinh-body">
 <p class="viet">Một thời đức Thế tôn (1) ở trong đại cung điện (1B) , nơi (2) được cấu trúc bằng bảy chất liệu quí báu rực rỡ hơn hết, phóng ánh sáng lớn chiếu khắp vô biên quốc độ, nơi có vô số khu vức được trang sức tuyệt diệu và vị trí xen nhau, nơi mà hình lượng tràn đầy một cách vô giới hạn và khó ước tính, nơi mà hình lượng ấy siêu việt lĩnh vực ba cõi, nơi được tạo thành bởi loại thiện căn tối thượng và siêu việt thế gian, nơi lấy tâm thức cực trong sạch và cực tự tại mà làm bản thể, nơi đức Thế tôn đóng đô, nơi các đại bồ tát (3) vân tập, nơi vô số tám bộ thường xuyên tùy tùng, nơi sống (4) bằng sự vui thích mùi vị chánh pháp quảng đại, nơi xuất phát mọi sự ích lợi chân thật cho chúng sinh, nơi dứt tuyệt phiền não, tai nạn, buộc ràng và dơ bẩn, nơi tách rời các loại ma (5) , nơi được sự trang hoàng của Phật, một sự trang hoàng vượt quá mọi sự trang hoàng, nơi lấy đại niệm, đại tuệ và đại hạnh mà làm đường đi, nơi lấy sự chỉ vĩ đại và sự quán tinh tế mà làm cỗ xe, nơi lấy sự không vĩ đại, sự vô tướng vĩ đại và sự vô nguyện vĩ đại mà làm cửa vào, nơi kiến thiết trên hoa sen chúa làm bằng ngọc lớn và trang trí bởi vô số lượng công đức (6) .</p>
 <p class="viet">Lược Giải.-</p>

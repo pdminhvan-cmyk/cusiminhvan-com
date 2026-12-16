@@ -133,8 +133,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Có ba Thiên sứ này, này các Tỷ-kheo, Thế nào là ba?</p>
 <p class="viet">Ở đây, này các Tỷ-kheo, có người thân làm ác, miệng nói ác, ý nghĩ ác. Sau khi thân làm ác, miệng nói ác, ý nghĩ ác, khi thân hoại mạng chung, người ấy sanh vào cõi dữ, ác thú, đọa xứ, địa ngục. Rồi này các Tỳ kheo, những người lính địa ngục với hai cánh tay bắt người ấy dẫn đến Vua Yama (Diêm vương) và thưa:</p>

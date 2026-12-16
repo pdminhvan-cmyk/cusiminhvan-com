@@ -78,8 +78,8 @@ Hình ảnh "người thừa kế" có gốc rất sâu trong kinh Pāḷi. Tron
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 4: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 4: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, các ngài Huệ mệnh Tu Bồ Đề, Ma Ha Ca Chiên Diên, Ma Ha Ca Diếp, Ma Ha Mục Kiền Liên, từ nơi Phật được nghe pháp chưa từng có. Đức Thế Tôn dự ghi cho Ngài Xá Lợi Phất sẽ thành Vô thượng Chánh đẳng Chánh giác, sanh lòng hy hữu hớn hở vui mừng, liền từ chỗ ngồi đứng dậy sửa y phục trịch bày vai hữu, gối hữu chấm đất, một lòng chấp tay cúi mình cung kính chiêm ngưỡng dung nhan Phật mà bạch cùng Phật rằng:</p>
 <p class="viet">Chúng con ở đầu trong hàng Tăng, tuổi đều già lụn, tự cho đã được Niết bàn không kham nhiệm gì nữa, chẳng còn thẳng cầu thêm đạo Vô thượng Chánh đẳng Chánh giác.</p>

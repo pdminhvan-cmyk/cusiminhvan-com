@@ -86,8 +86,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Sàvathi, tại Jetavana, khu vườn ông Anàthapindika. Tại đấy, Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”.—“Bạch Thế Tôn”. Các Tỷ-kheo ấy vâng đáp Thế Tôn, Thế Tôn nói như sau:</p>
 <p class="viet">—Này các Tỷ-kheo, nếu các du sĩ ngoại đạo hỏi như sau: “Thưa chư Hiền, các pháp chánh giác phần lấy gì làm sở y để tu tập?”</p>

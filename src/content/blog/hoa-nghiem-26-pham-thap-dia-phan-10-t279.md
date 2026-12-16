@@ -208,8 +208,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 39)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 39) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 39</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Ðại Bồ Tát dùng trí huệ như vậy nhập bực Thọ Chức Ðịa rồi liền được ly cấu tam muội, nhập pháp giới sai biệt tam muội, trang nghiêm đạo tràng tam muội, nhứt thiết chủng hoa quang tam muội, hải tạng tam muội, hải ấn tam muội, hư không giới quảng đại tam muội, quán nhứt thiết pháp tự tánh tam muội, tri nhứt thiết chúng sanh tâm hành tam muội, nhứt thiết Phật giai hiện tiền tam muội, trăm vạn vô số tam muội như vậy đều hiện tiền. Bồ Tát nầy ở nơi các môn tam muội trên đây hoặc nhập, hoặc xuất đều được thiện xảo. Cũng khéo rõ biết tất cả tam muội việc làm sai biệt. Tam muội tối hậu tên là thọ nhứt thiết trí thắng chức vị.</p>
 <p class="viet">Lúc tam muội nầy hiện tiền, bỗng nhiên xuất sanh đại bửu liên hoa. Liên hoa nầy rộng lớn bằng trăm vạn Ðại Thiên thế giới, trang nghiêm với các thứ diệu bửu, vượt hơn tất cả cảnh giới thế gian, do thiện căn xuất thế sanh khởi, do những hạnh biết các pháp như huyễn tánh làm thành, thường phóng quang minh chiếu khắp pháp giới, các cõi trời chẳng có được.</p>

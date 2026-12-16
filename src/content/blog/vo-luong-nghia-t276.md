@@ -123,8 +123,8 @@ So hai kinh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 276</div><div class="kinh-body">
 <p class="han">無量義經序蕭齊荊州隱士劉虬作無量義經者，取其無相一灋，廣生眾教，含義不貲，故曰無量。</p>
 <p class="han">夫三界群生，隨業而轉；一極正覺，任機而通。流轉起滅者，必在苦而希樂，此叩聖之感也；順通示現者，亦施悲而用慈，即救世之應也。根異教殊，其階成七。先為波利等說五戒，所謂人天善根一也；次為拘隣等轉四諦，所謂授聲聞乘二也；次為中根演十二因緣，所謂授緣覺乘三也；次為上根舉六波羅蜜，所謂授以大乘四也。眾教宣融，群疑須導，次說無量義經。既稱得道差品，復云未顯真實，使發求實之冥機，用開一極之由緒五也。故法華接唱顯一除三，順彼求實之心，去此施權之名六也。雖權開而實現，猶掩常住之正義；在雙樹而臨崖，乃暢我淨之玄音七也。過此以往法門雖多，撮其大歸數盡於此；亦由眾聲不出五音之表，百氏竝在六家之內。</p>

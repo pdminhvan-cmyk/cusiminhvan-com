@@ -64,8 +64,8 @@ Giá trị của lễ vật nằm ở tâm và sự đều đặn, không ở s�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 16: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 16: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16</div><div class="kinh-body">
 <p class="viet">16- Phật nói kinh Tứ tánh.</p>
 <p class="viet">Nghe như vầy:</p>

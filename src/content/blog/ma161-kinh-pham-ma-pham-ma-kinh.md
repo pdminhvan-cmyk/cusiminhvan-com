@@ -333,8 +333,8 @@ Nhìn chung hai bản trùng khít về cốt truyện và kết quả (Phạm-m
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Vi-đề-hi, cùng với đại chúng Tỳ-kheo.</p>
 <p class="viet">Bấy giờ ở Di-tát-la có Bà-la-môn tên là Phạm-ma giàu có, của cải vô lượng, sản nghiệp chăn nuôi không thể tính toán, phong hộ, thực ấp đầy đủ mọi thứ. Di-tát-la này, cho đến nước, cỏ, cây, đều là đặc tặng, là ân tứ của A-xà-thế, con bà Vi-đề-hi, vua nước Ma-kiệt-đà. Bà-la-môn Phạm-ma có một Ma-nạp tên là Ưu-đa-la được cha mẹ sanh ra với sự thọ sanh thanh tịnh cho đến bảy đời cha mẹ, chủng tộc không tuyệt, đời đời không bị, học rộng, thông suốt, tụng đọc hết bốn loại kinh điển, thấu triệt nhân duyên, chánh văn, hí truyện, và thứ năm là cú thuyết. Bà-la-môn Phạm-ma nghe có Sa-môn Cù-đàm, con dòng tộc Thích, đã từ giả dòng họ Thích, cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, đang trú tại nước Bệ-đà-đề cùng với chúng Đại Tỳ-kheo. Sa-môn Cù-đàm ấy có danh tiếng lớn lao, muời phương đều nghe: ‘Sa-môn Cù-đàm là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy ở trong thế gian này giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ loài người cho đến loài trời, tự tri tự giác, tự tác chứng, thành tựu và an trụ. Pháp mà vị ấy thuyết, khoảng đầu thiện, khoảng giữa thiện, cứu cánh cũng thiện, có nghĩa, có văn, hiển hiện phạm hạnh thanh tịnh trọn đủ.’</p>

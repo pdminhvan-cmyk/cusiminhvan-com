@@ -152,8 +152,8 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 71</div><div class="kinh-body">
 <p class="han">（七一）蜱肆經中阿含經卷第十六東晉罽賓三藏瞿曇僧伽提婆譯</p>
 <p class="han">我聞如是：一時，尊者鳩摩羅迦葉遊拘薩羅國，與大比丘眾俱，往詣斯惒提，住彼村北尸攝惒林。</p>

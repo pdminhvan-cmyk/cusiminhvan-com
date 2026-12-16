@@ -62,8 +62,8 @@ Mô-típ "cứu vật vật trả ơn, cứu người người trả oán" có m
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 25: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 25: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
 <p class="viet">25- Thuở xưa, Bồ-tát là một Lý gia lớn, tích chứa của cải nhiều vô số, thường phụng thờ ba ngôi báu, lòng thương khắp chúng sinh. Một hôm đi ra chợ, thấy một con ba ba, động lòng thương xót, mới hỏi giá cả bao nhiêu. Người chủ con ba ba biết Bồ-tát có đức nhân từ rộng rãi, ưa tế độ chúng sinh, giàu có của cải không kể xiết, giá mắc rẻ không từ chối, nên mới đáp:</p>
 <p class="viet">-Đủ một trăm vạn thì có thể lấy đi được, bằng không tôi sẽ làm thịt nó.</p>

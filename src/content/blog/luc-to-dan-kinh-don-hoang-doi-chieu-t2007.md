@@ -116,8 +116,8 @@ Bài này trích bản Hán CBETA T2007 và bản dịch của **Hòa thượng 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2007</div><div class="kinh-body">
 <p class="han">南宗頓教最上大乘摩訶般若波羅蜜經六祖惠能大師於韶州大梵寺施法壇經一卷</p>
 <p class="han">兼授無相戒弘法弟子法海集記惠能大師於大梵寺講堂中，昇高座，說摩訶般若波羅蜜法，授無相戒。其時座下僧尼、道俗一萬餘人，韶州刺史韋據及諸官僚三十餘人，儒士三十餘人，同請大師說摩訶般若波羅蜜法。刺史遂令門人僧法海集記，流行後代，與學道者承此宗旨，遞相傳授，有所依約，以為稟承，說此《壇經》。</p>

@@ -75,8 +75,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Ai nói như sau, này các Tỷ-kheo: “Người này làm nghiệp như thế nào, như thế nào, người ấy cảm thọ như vậy, như vậy”. Nếu sự kiện là vậy, này các Tỷ-kheo, thời không có đời sống Phạm hạnh, không có cơ hội để nêu rõ đau khổ được chơn chánh đoạn diệt. Và này các Tỷ-kheo, ai nói như sau: “Người này làm nghiệp được cảm thọ như thế nào, như thế nào, người ấy cảm thọ quả dị thục như vậy, như vậy”. Nếu sự kiện là vậy, này các Tỷ-kheo, thời có đời sống Phạm hạnh, có cơ hội để nêu rõ đau khổ được chơn chánh đoạn diệt.</p>
 <p class="viet">Ở đây, này các Tỷ-kheo, có người làm nghiệp ác nhỏ mọn, và nghiệp ác ấy đưa người ấy vào địa ngục. Ở đây, này các Tỷ-kheo, có người làm nghiệp ác nhỏ mọn tương tợ, và nghiệp ác ấy đưa người ấy đến cảm thọ ngay trong hiện tại, cho đến chút ít cũng không thấy được (trong đời sau), nói gì là nhiều.</p>

@@ -88,8 +88,8 @@ Hiểu theo gốc chữ, đà-la-ni gần với **niệm** (*sati*) trong kinh P
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 26: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 26: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Dược Vương Bồ tát liền từ chỗ ngồi đứng dậy, trệch áo bày vai hữu chấp tay hướng Phật mà bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Nếu có Thiện nam tử, Thiện nữ nhơn hay thọ trì được kinh Pháp Hoa này, hoặc đọc tụng thông lẹ, hoặc biên chép quyển kinh, được bao nhiêu phước đức?</p>

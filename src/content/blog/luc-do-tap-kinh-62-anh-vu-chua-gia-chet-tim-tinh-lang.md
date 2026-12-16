@@ -62,8 +62,8 @@ Tinh tấn đôi khi là can đảm rời bỏ cái vui đang có.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 62: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 62: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 62</div><div class="kinh-body">
 <p class="viet">62-Thuở xưa, Bồ-tát làm chúa chim Anh vũ, cả đàn đông tới ba ngàn con. Có hai con Anh vũ sức lực tài giỏi hơn đàn, miệng ngậm cành trúc làm xe chở, vua Anh vũ cỡi trên đó để bay, dừng dạo chơi. Vua thường cỡi xe cành trúc, trên dưới trước sau, tả hữu các chim Anh vũ bay theo mỗi phía năm trăm con, như vậy sáu mặt có ba ngàn con bay theo hỗ trợ, dâng hiến các món quý, hoặc vui chơi tùy lúc. Vua Anh vũ thầm nghĩ: “Những hoan lạc này làm loạn đức, không làm sao đạt được tâm định, ta sẽ quyền biến, thác bệnh không ăn, rồi giả hô chết để bỏ bọn chúng”.</p>
 <p class="viet">Các chim Anh vũ thấy vậy liền lấy cỏ phủ lên xác vua Anh vũ, rồi đều bỏ đi. Vua Anh vũ trở dậy kiếm ăn. Đàn Anh vũ đó bay đến chỗ vua Anh vũ khác, thưa:</p>

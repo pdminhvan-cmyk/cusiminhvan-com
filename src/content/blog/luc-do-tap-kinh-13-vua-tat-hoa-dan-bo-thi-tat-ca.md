@@ -64,8 +64,8 @@ Bản Hán gắn chuyện với Văn-thù, một dấu vết Đại thừa đán
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 13: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 2)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 13: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 2) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
 <p class="viet">13- Kinh Vua Tát-hòa-đàn.</p>
 <p class="viet">Xưa có vị quốc vương hiệu là Tát-hòa-đàn, có nghĩa là Bố thí khắp tất cả. Ai có điều cầu xin đều không trái ý. Do bố thí như thế nên tên tuổi vua ấy vang khắp tám phương, không ai là không nghe biết.</p>

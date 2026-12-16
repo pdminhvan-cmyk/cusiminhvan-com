@@ -85,8 +85,8 @@ Bài kệ kết mở ra hai phẩm sau: "nhân duyên đời trước" giữa Ph
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 6: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 6: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 6</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thế Tôn nói bài kệ đó rồi, bảo các đại chúng xướng lời thế nầy:</p>
 <p class="viet">Ông Ma Ha Ca Diếp, đệ tử của Ta, ở đời vị lai sẽ phụng thờ ba trăm muôn ức các Đức Thế Tôn, cúng dường cung kính tôn trọng ngợi khen, rộng nói vô lượng đại pháp của các Đức Phật, ở nơi thân rốt sau được thành Phật hiệu là Quang Minh Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Nước tên là Quang Đức, kiếp tên là Đại Trang Nghiêm, Phật thọ mười hai tiểu kiếp. Chánh pháp trụ thế hai mươi tiểu kiếp. Cõi nước tốt đẹp, không có các thứ dơ xấu, ngói sỏi gai góc cùng đồ tiện lợi chẳng sạch. Cõi đó bằng thẳng không có cao thấp hầm hố gò nổng, đất bằng lưu ly, cây báu thẳng giăng bên đường, rải các hoa báu khắp nơi sạch sẽ. Bồ tát trong nước đó đông vô lượng nghìn ức, các chúng Thanh văn cũng lại vô số. Không có việc ma, dầu là có ma và dân ma, nhưng đều hộ trì Phật pháp.</p>

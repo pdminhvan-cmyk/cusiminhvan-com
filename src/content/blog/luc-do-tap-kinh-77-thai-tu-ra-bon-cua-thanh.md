@@ -69,8 +69,8 @@ Lục Độ Tập Kinh đặt chuyện bốn cửa vào chương thiền, nhấn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 77: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 77: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 77</div><div class="kinh-body">
 <p class="viet">77- Thái tử ra ngoài dạo chơi, nhà vua ra lệnh cho trong nước dẹp hết các thứ ô uế có trên đường thái tử đi qua. Thái tử ra khỏi thành, vua cõi trời thứ hai hóa làm một người già, đứng ở trước xe, đầu bạc, lưng còng, chống gậy lần bước đi. Thái tử hỏi:</p>
 <p class="viet">-Đây là người gì?</p>

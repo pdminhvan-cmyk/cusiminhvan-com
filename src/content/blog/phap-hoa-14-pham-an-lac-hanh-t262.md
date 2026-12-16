@@ -69,8 +69,8 @@ Thí dụ <span class="han">髻中明珠</span> (minh châu trong búi tóc) là
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 14: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 14: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 14</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Văn Thù Sư Lợi Đại Bồ tát bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Các vị Bồ tát này rất là ít có, vì kính thuận Phật nên phát thệ nguyện lớn: ở nơi đời ác sau, hộ trì đọc nói kinh Pháp Hoa này.</p>

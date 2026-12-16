@@ -64,8 +64,8 @@ Tinh tấn ở đây là sức bền của lòng thương, chịu đau đến c�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 57: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 57: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 57</div><div class="kinh-body">
 <p class="viet">57- Thuở xưa, Bồ-tát thân làm nai chúa, sức lực vượt hơn đồng loại, nhân ái trùm khắp, lũ nai ái mộ theo về. Một hôm, bầy nai dạo chơi gần vườn ngự, người giữ việc chăn nuôi thấy được, tâu lên vua. Nhà vua đốc suất quân sĩ bao vây đuổi bắt. Nai chúa rơi nước mắt nói:</p>
 <p class="viet">-Các ngươi bị ách nạn này là do ta cả. Ta sẽ hy sinh thân mình để cứu các ngươi.</p>

@@ -1239,8 +1239,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 25, 26, 27, 28)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 25, 26, 27, 28) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 25</div><div class="kinh-body">
 <p class="viet">Ðược quyết định biện tài vô tận tạng, vì diễn thuyết tất cả Phật pháp bình đẳng khiến chúng sanh đều hiểu rõ.</p>
 <p class="viet">Ðược thập lực vô úy vô tận tạng, vì đầy đủ Bồ Tát hạnh, được ly cấu đến Nhứt Thiết trí vô ngại.</p>

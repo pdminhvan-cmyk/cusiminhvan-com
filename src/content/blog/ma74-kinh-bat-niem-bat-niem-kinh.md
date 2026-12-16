@@ -133,8 +133,8 @@ Sau khi đắc A-la-hán, Tôn giả nói bài tụng. Bốn câu cuối:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại Bà-kì-sấu, ở rừng Bố trong núi Ngạc, trong vườn Lộc dã.</p>
 <p class="viet">Bấy giờ Tôn giả A-na-luật-đà ở tại Chi-đề-sấu, trong rừng Thủy chử. Tôn giả A-na-luật-đà ở chỗ yên tĩnh, tĩnh tọa tư duy, tâm nghĩ rằng: “Đạo chứng đắc từ vô dục, chứ chẳng phải từ hữu dục. Đạo chứng đắc từ tri túc, chứ không phải là không nhàm chán. Đạo chứng đắc từ viễn ly, chứ không phải từ sự ưa tụ hội, không phải từ sự sống tụ hội, không phải từ sự hội hợp tụ hội. Đạo chứng đắc từ sự tinh cần, chứ không phải từ sự biếng nhác. Đạo chứng đắc từ chánh niệm, chứ không phải từ tà niệm. Đạo chứng đắc từ định tâm, chứ không phải từ loạn ý. Đạo chứng đắc từ trí tuệ, chứ không phải từ ngu si”.</p>

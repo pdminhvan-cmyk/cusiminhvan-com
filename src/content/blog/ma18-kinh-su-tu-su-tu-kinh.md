@@ -139,8 +139,8 @@ Phần sau của bản Pāḷi (cúng dường Ni-kiền, bữa trai) không có
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 18</div><div class="kinh-body">
 <p class="han">（一八）師子經中阿含經卷第四東晉罽賓三藏瞿曇僧伽提婆譯</p>
 <p class="han">我聞如是：一時，佛遊鞞舍離，在獼猴水邊高樓臺觀。爾時，眾多鞞舍離麗掣集在聽堂，數稱歎佛，數稱歎法及比丘眾。彼時，尼乾弟子師子大臣亦在眾中。</p>

@@ -118,8 +118,8 @@ So sánh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Quang</div><div class="kinh-body">
 <p class="viet">Đức bản, tánh của các pháp đại lược có ba mặt: một là biến kế chấp tánh, hai là y tha khởi tánh, ba là viên thành thật tánh. Biến kế chấp tánh là thế nào, là tự tánh và sai biệt (60B) của các pháp, được giả thiết bởi danh từ, cho đến làm cho theo đó mà phát sinh ngôn ngữ. Y tha khởi tánh là thế nào, là đặc tính duyên sinh của các pháp, cái này có thì cái kia có, cái này sinh thì cái kia sinh, vô minh duyên sinh hành, cho đến tập hợp cả đống đau khổ thuần nhất và lớn lao. Viên thành thật tánh là thế nào, là chân như nhất quán của các pháp, chân như mà Bồ tát phải do các duyên tố tinh tiến dũng mãnh, tác ý đúng lý và tư duy không ngược mới thông đạt, bằng vào sự thông đạt này mà tuần tự tu tập, cho đến vô thượng chánh biến giác mới chứng ngộ viên mãn.</p>
 <p class="viet">Lược Giải.-</p>

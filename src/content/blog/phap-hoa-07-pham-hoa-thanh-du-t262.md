@@ -82,8 +82,8 @@ Thí dụ có ba nhân vật: đoàn người mỏi mệt, vị đạo sư "nh�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 7: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 7: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 7</div><div class="kinh-body">
 <p class="viet">Đức Phật bảo các thầy Tỳ kheo:</p>
 <p class="viet">Thuở quá khứ vô lượng vô biên bất khả tư nghì a tăng kỳ kiếp đã qua, lúc bấy giờ có Đức Phật hiệu Đại Thông Trí Thắng Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Nước đó tên là Hảo Thành, kiếp tên Đại Tướng.</p>

@@ -172,8 +172,8 @@ So hai kinh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T24 no. 1488</div><div class="kinh-body">
 <p class="han">優婆塞戒經卷第一北涼中印度三藏曇無讖譯集會品第一</p>
 <p class="han">如是我聞：一時，佛在舍衛國祇樹林中阿那邠坻精舍，與大比丘僧千二百五十人，五百比丘尼，千優婆塞，五百乞兒。</p>

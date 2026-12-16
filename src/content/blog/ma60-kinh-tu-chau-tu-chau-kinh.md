@@ -127,8 +127,8 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 60</div><div class="kinh-body">
 <p class="han">（六〇）四洲經我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，尊者阿難在安靜處，燕坐思惟而作是念：「世人甚少少能於欲有滿足意，少有厭患於欲而命終者；世人於欲有滿足意，厭患於欲而命終者，為甚難得。」</p>
 <p class="han">尊者阿難則於晡時從燕坐起，往詣佛所，到已作禮，却住一面，白曰：「世尊！我今在安靜處，燕坐思惟而作是念：『世人甚少少能於欲有滿足意，少有厭患於欲而命終者；世人於欲有滿足意，厭患於欲而命終者，為甚難得。』」</p>

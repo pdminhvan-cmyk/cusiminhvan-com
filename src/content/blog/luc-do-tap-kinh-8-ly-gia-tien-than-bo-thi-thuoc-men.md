@@ -68,8 +68,8 @@ Bố thí biết nhìn nhu cầu thật: khi người ta no rồi thì cái cầ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 8: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 8: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
 <p class="viet">8- Xưa, Bồ-tát là một đại Lý gia tên Tiên Thán giàu sang, của cải vô kể, thấy giáo pháp sáng tỏ của Phật, biết đời vô thường, thân mạng khó giữ, của cải không phải do mình có, chỉ có công đức bố thí là chẳng hư hoại, liền báo cho dân chúng biết: “Nếu ai nghèo thiếu thì cứ theo chỗ cần dùng mà đến lấy!”. Kéo dài trong nhiều tháng như thế.</p>
 <p class="viet">Bấy giờ, nhà nước thi hành chính sách rộng rãi, dân chúng đều giàu có, không còn kẻ nghèo khó. Tiên Thán suy nghĩ: “Chỉ nên mua thuốc men, giúp người bệnh tật”. Liền mua thuốc hay, cứu mạng chúng sinh, lòng Từ bi nuôi dưỡng lan khắp, ân huệ không đâu là không thấm. Bố thí trải qua nhiều năm, hương đức tỏa xa, người bệnh từ bốn phương kéo đến, ai ai cũng khen ân kia thấm rộng, đức sánh cùng trời. Của cải hết sạch, nên tự mình đi tìm của báu. Cách nhà hơn trăm dặm, ở trên một bến sông, gặp mấy chiếc xe chở những người bệnh nặng, Tiên Thán hỏi:</p>

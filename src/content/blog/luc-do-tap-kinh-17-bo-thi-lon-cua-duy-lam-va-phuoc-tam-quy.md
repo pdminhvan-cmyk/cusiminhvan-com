@@ -62,8 +62,8 @@ Truyện 17 được học giả nhắc tới vì đặt tam quy, ngũ giới v�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 17: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 17: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17</div><div class="kinh-body">
 <p class="viet">17- Xưa có vị Phạm chí tên là Duy Lam, ngôi cao, sang quý, làm Phi hành hoàng đế, của cải nhiều không thể tính kể, tánhưabố thí, đem cả con gái sắc đẹp nổi tiếng, phục sức rực rỡ bố thí chongười. Bát vàng đựng đầy gạo bạc, bát bạc đựng đầy gạovàng, chậu giặt, thau rửa, mâm đựng đồ đều làm bằng bốn thứ báu.Trong đỉnh làm bằng vàng bạc dùng đựng đồ ăn có đến trăm vị. Trâu danh tiếng sông Tần đều lấy vàng ròng che phủ kín. Mỗi contrâu ấy mỗi ngày cho ra bốn thăng sữa, trâu nghé theo sau. Áo báu dệt thành đính đầy ngọc minh châu. Giường ghế, mùng màn, làmbằng vàng bạc, chuỗi báu giăng treo lóa mắt. Voi quý, ngựa tốt, yên cương đều treo đầy cấc châu báu. Các xe có tàng hoa che, chỗ ngồi phủ da cọp, hoa văn, chạm trổ đẹp đẽ muôn phần. Từ con gáiđẹp nổi tiếng cho tới xe báu, những thứ như thế, mỗi loại có đến một ngàn không trăm tám mươi bốn cái, tất cả đều đem bố thí cho người.</p>
 <p class="viet">Duy Lam từ bi thi ân khắp tám phương, trên dưới. Trời, Rồng, Thiên thần không ai là không hoan hỷ trợ giúp.</p>

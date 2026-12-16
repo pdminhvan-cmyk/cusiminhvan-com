@@ -166,8 +166,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 62)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 62) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 62</div><div class="kinh-body">
 <p class="viet">Sau mười tháng, Thiện Tài đản sanh thân hình tay chân đoan chánh đầy đủ. Lúc đó bảy phục tạng từ đất trồi lên ánh sáng chói rực. Mỗi tạng báu ngang dọc cao thấp đều vuông vức bảy thước tay.</p>
 <p class="viet">Trong nhà đó lại tự nhiên có năm trăm món đồ bằng thất bửu, mọi vật đều đựng đầy trong đó. Những là: trong chậu kim cang đựng tất cả thứ hương thơm. Trong chậu hương đựng các thứ y phục. Trong bát mỹ ngọc đựng các thứ thực phẩm thượng diệu. Trong bát ma ni đựng đầy những thứ trân bửu đẹp lạ. Bình vàng đựng bạc. Bình bạc đựng vàng. Trong bình vàng bạc đựng đầy ngọc lưu ly và ma ni. Trong bình pha lê đựng đầy xa cừ. Trong bình xa cừ đựng đầy pha lê. Trong bình mã não đựng đầy chơn châu. Trong bình chơn châu đựng đầy mã não. Bình hỏa ma ni đựng đầy thủy ma ni. Bình thủy ma ni đựng đầy hỏa ma ni. Năm trăm đồ đựng châu bửu như vậy tự nhiên xuất hiện.</p>

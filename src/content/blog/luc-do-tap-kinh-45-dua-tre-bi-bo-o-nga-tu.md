@@ -62,8 +62,8 @@ Truyện cho thấy nhẫn như một cách đối đãi kiên trì với ngư�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 45: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 45: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 45</div><div class="kinh-body">
 <p class="viet">45- Ngày xưa, có vị Bồ-tát sinh vào một gia đình nghèo. Gia đình nghèo này không nuôi, bèn bọc trong tấm áo lót, chờ đến tối vắng người, đem bỏ ở ngã tư đường với một ngàn đồng tiền đặt trên đầu. Tục của nước này lấy ngày hôm ấy là ngày lành, cả nước tổ chức lễ hội. Người quân tử, kẻ tiểu nhân đều theo từng loại tổ chức ăn uống, vui chơi. Có một Phạm chí tham gia buổi hội vui, khen:</p>
 <p class="viet">-Vui thay! Những người dự hội hôm nay, riêng có kẻ như lúa canh gạo trắng thuần không chút lẫn lộn, mùi hương thơm phức. Nếu ngày này mà ai sinh được con trai, hay con gái thì đã quý lại hiền.</p>

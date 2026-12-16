@@ -191,8 +191,8 @@ So hai kinh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Duy Lực) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Duy Lực) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Duy Lực</div><div class="kinh-body">
 <p class="viet">Ta nghe như vầy, một hôm Phật ở trên đảnh núi Lăng Già tại bờ biển Nam, có đủ các thứ hoa báu trang nghiêm, khi ấy các Đại Tỳ Kheo Tăng và chúng Đại Bồ Tát từ các cõi Phật đến, những Đại Bồ Tát ấy đều đủ sức tự tại, vô lượng chánh định, du hý thần thông.</p>
 <p class="viet">Bồ Tát Đại Huệ là bậc thượng thủ (đại diện đương cơ của Kinh này), được tất cả chư Phật đích thân làm phép quán đảnh, cảnh giới tự tâm hiện lượng của Ngài đối với mọi chúng sanh, mọi tâm và sắc, vô lượng pháp môn, cho đến năm pháp của tự tánh và hai thứ Vô ngã đều được từng loại phổ hiện, khéo giải nghĩa lý, thông đạt cứu cánh.</p>

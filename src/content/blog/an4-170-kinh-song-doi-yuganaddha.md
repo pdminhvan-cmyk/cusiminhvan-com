@@ -69,8 +69,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Tôn giả Ananda sống ở Kosàmbi, tại khu vườn Ghosita. Tại đấy, Tôn giả Ananda gọi các Tỷ-kheo:</p>
 <p class="viet">—Thưa các Hiền giả Tỷ-kheo.</p>

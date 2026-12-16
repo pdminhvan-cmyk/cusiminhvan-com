@@ -111,8 +111,8 @@ Kinh Di Giáo cho thấy Đại Thừa và Nguyên thủy dùng chung một nề
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 389</div><div class="kinh-body">
 <p class="han">佛垂般涅槃略說教誡經</p>
 <p class="han">後秦龜茲國三藏鳩摩羅什奉詔譯</p>

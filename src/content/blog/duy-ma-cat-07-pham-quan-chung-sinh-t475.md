@@ -77,8 +77,8 @@ Tôn giả Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" -
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 7 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 7 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 7</div><div class="kinh-body">
 <p class="han">維摩詰所說經觀眾生品第七</p>
 <p class="han">爾時文殊師利問維摩詰言：「菩薩云何觀於眾生？」</p>

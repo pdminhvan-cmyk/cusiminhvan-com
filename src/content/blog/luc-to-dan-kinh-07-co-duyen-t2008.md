@@ -180,8 +180,8 @@ Phẩm thứ bảy là một chuỗi đối đáp ngắn, mỗi người đến 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 7: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 7: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 7</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ BẢY: CƠ DUYÊN</p>
 <p class="viet">Tổ từ được pháp ở Huỳnh Mai, về đến Thiều Châu, thôn Tào Hầu, mọi người đều không biết (Có bản khác nói: Khi Tổ đi đến thôn Tào Hầu, ở lại hơn chín tháng, nhưng Tổ tự nói: Không quá hơn ba mươi ngày, liền đến Huỳnh Mai. Đây là tâm cầu đạo chí thiết, đâu có dừng ở, như vậy cho thời gian đi là không phải). Có một nho sĩ là Lưu Chí Lược kính trọng Ngài lắm. Chí Lược có người cô làm Ni tên là Vô Tận Tạng, thường tụng kinh Đại Niết-bàn, Tổ nghe qua liền biết được diệu nghĩa, mới vì cô Ni giải nói. Ni cầm quyển kinh hỏi chữ. Tổ bảo: “Chữ thì không biết, nghĩa tức mời hỏi.”</p>

@@ -917,8 +917,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 34, 35)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 34, 35) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 34</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Bồ Tát phát khởi những tâm như vậy bèn lấy đại bi làm trước, trí huệ tăng thượng, phương tiện khéo diệu, thâm tâm tối thượng là chỗ nhiếp lấy, Phật lực là chỗ giữ gìn, vô lượng trí khéo quan sát, sức phân biệt dũng mãnh, sức trí huệ vô ngại hiện tiền, tùy thuận tự nhiên trí, có thể thọ lãnh tất cả Phật pháp dùng trí huệ để giáo hóa, quảng đại như pháp giới, rốt ráo dường hư không suốt thuở vị lai.</p>
 <p class="viet">Này Phật tử! Bồ Tát mới bắt đầu phát tâm như vậy liền được vượt khỏi hạng phàm phu mà vào ngôi Bồ Tát, sanh vào nhà Như Lai. Không ai có thể nói chủng tộc của Ngài lỗ lầm. Ngài đã rời loài thế gian mà vào đạo xuất thế, được pháp Bồ Tát, ở chỗ Bồ Tát, nhập tam thế bình đẳng, ở trong chủng tánh Như Lai quyết định sẽ thành Vô Thượng Giác. Bồ Tát an trụ những pháp như vậy gọi là trụ bực "Bồ Tát Hoan Hỷ Ðịa", vì đã tương ưng với chơn như bất động.</p>

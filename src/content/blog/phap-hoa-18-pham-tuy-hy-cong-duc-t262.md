@@ -73,8 +73,8 @@ Trước đoạn này kinh liệt kê dung mạo đẹp đẽ của người khu
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 18: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 18: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 18</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Di Lặc Bồ Tát bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Nếu có Thiện nam tử, Thiện nữ nhơn nào nghe kinh Pháp Hoa này mà tùy hỷ đó, được bao nhiêu phước đức?</p>

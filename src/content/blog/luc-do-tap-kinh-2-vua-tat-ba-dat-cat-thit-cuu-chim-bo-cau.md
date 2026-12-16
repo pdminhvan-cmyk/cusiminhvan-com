@@ -69,8 +69,8 @@ Một lời hứa che chở được giữ trọn bằng chính thân mình; đi
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 2: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 2: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
 <p class="viet">2- Xưa có vị Bồ-tát tên hiệu Tát-ba-đạt, là vua một nước lớn, bố thí cho chúng sinh thỏa theo đòi hỏi của họ, cứu giúp ách nạn, luôn có lòng thương xót. Trời Đế Thích thấy đức từ bi thi ân của nhà vua trùm khắp mười phương. Trời, Thần, Quỷ, Rồng đều cho rằng:</p>
 <p class="viet">-Ngôi vua trời cao quý xưa nay thường không phải của một người. Bậc nào giới đủ, hạnh cao, đức từ, phước lớn, sau khi mạng chung nhất định sẽ làm vua trời.</p>

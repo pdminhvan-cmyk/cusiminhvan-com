@@ -63,8 +63,8 @@ Truyện ngắn nhất chương bố thí, đặt tình mẹ và lòng hiếu c�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 19: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 19: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 19</div><div class="kinh-body">
 <p class="viet">19- Thuở xưa, Bồ-tát làm thân thiên nga, sinh được ba con. Gặp lúc trời hạn hán, không có gì nuôi con, thiên nga mẹ đành rỉa thịt dưới nách để cứu mạng các con. Ba con nghĩ: “Thịt này mùi vị cùng với hơi hướng nơi thân mẹ ta không khác. Không lẽ mẹ đã dùng thịt mình làm đồ ăn cho chúng ta?” Ba con xót xa lòng đầy bi thương, lại nói:</p>
 <p class="viet">-Thà mất mạng chúng ta cứ không thể mất mạng mẹ. Thề rồi chúng ngậm miệng không ăn. Mẹ thấy con không ăn thì lại rỉa thêm thịt. Thiên thần khen:</p>

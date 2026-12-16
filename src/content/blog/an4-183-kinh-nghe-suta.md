@@ -59,8 +59,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Ràjagaha (Vương Xá) tại Veluvana (Trúc Lâm), chỗ nuôi dưỡng các con sóc. Rồi Bà-la-môn Vassakàra, vị đại thần nước Magadha đi đến Thế Tôn, sau khi đến, nói lên với Thế Tôn những lời chào đón thăm hỏi. Sau khi nói lên với Thế Tôn những lời chào đón thăm hỏi thân hữu, Bà-la-môn Vassakàra, vị đại thần nước Magadha bạch Thế Tôn:</p>
 <p class="viet">—Thưa Tôn giả Gotama, tôi nói như sau, thấy như sau: “Khi người nào nói lên điều mình thấy: “Tôi thấy như vậy”. Do vậy, người ấy không có lỗi gì. Khi người nào nói lên điều mình nghe: “Tôi nghe như vậy”. Do vậy, người ấy không có lỗi gì. Khi người nào nói lên điều mình cảm giác: “Tôi cảm giác như vậy”. Do vậy, người ấy không có lỗi gì. Khi người nào nói lên điều mình thức tri: “Tôi thức tri như vậy”. Do vậy, người ấy không có lỗi gì”.</p>

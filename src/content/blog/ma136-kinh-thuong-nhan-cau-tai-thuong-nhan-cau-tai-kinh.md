@@ -113,8 +113,8 @@ Thương nhân có trí lén đi về phương Nam, thấy thành sắt không c
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 136</div><div class="kinh-body">
 <p class="han">（一三六）商人求財經中阿含經卷第三十四東晉罽賓三藏瞿曇僧伽提婆譯</p>
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，世尊告諸比丘：「乃往昔時，閻浮洲中諸商人等皆共集會在賈客堂，而作是念：『我等寧可乘海裝船，入大海中取財寶來，以供家用。』復作是念：『諸賢入海，不可豫知安隱、不安隱，我等寧可各各備辦浮海之具，謂羖羊皮囊、大瓠、押栰。』彼於後時各各備辦浮海之具，羖羊皮囊、大瓠、押栰，便入大海。彼在海中為摩竭魚王破壞其船，彼商人等各各自乘浮海之具，羖羊皮囊、大瓠、押栰，浮向諸方。</p>

@@ -62,8 +62,8 @@ Hình ảnh con thỏ trên mặt trăng trong nhiều nền văn hóa châu Á 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 21: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 21: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 21</div><div class="kinh-body">
 <p class="viet">21- Ngày xưa, có một vị Phạm chí sống đến một trăm hai mươi tuổi, vẫn giữ trinh không cưới vợ, chuyện dâm dục không màng đến, sông tĩnh lặng nơi núi đầm, không Ưa đời phú quý, dùng cỏ tranh làm lều; cỏ bồng, cỏ hoa làm chiếu, uống nước suối, ăn quả rừng, cốt để giữ mạng sống, chí rộng, hạnh cao, thiên hạ đều ca ngợi đức độ. Nhà vua đã từng mời làm tướng quốc, nhưng ông một lòng vì đạo không ra làm quan. Ông ở chốn núi đầm này hơn mấy mươi năm, nhân từ trùm khắp, cả loài cầm thú đều được nhờ cậy. Bấy giờ có bốn con thú là cáo, rái cá, vượn và thỏ, hàng ngày chúng cúng dường đạo sĩ và tĩnh tâm nghe kinh. Sự việc trải qua nhiều năm, trái cây nơi núi này dần dần hết cả, đạo sĩ muốn đi tìm nơi khác có nhiều trái cây hơn. Bốn con thú lo buồn, nói:</p>
 <p class="viet">-Tuy có kẻ sĩ vinh hoa khắp cả nước, nhưng như nước bẩn đầy cả biển không bằng một thưng, một đấu nước cam lộ. Đạo sĩ đi rồi không còn được nghe Thánh điển nữa, chúng ta sẽ bị suy thôi. Vậy mỗi chúng ta phải tùy nghi xoay sở tìm đồ ăn thức uống cúng dường đạo sĩ, thỉnh ngài ở lại núi này để được nghe đại pháp.</p>

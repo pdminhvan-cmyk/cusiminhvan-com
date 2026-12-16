@@ -430,8 +430,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 31)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 31) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 31</div><div class="kinh-body">
 <p class="viet">Ðại Bồ Tát đem các căn lành hồi hướng như vầy.</p>
 <p class="viet">Dùng tâm vô trước vô phược giải thoát để thành tựu thân nghiệp, ngữ nghiệp, ý nghiệp của Phổ Hiền. Cũng dùng tâm này để phát khởi hạnh tinh tấn rộng lớn của Phổ Hiền, để đầy đủ môn đà la ni âm thanh vô ngại của Phổ Hiền, âm thanh này vang lớn khắp đến mười phương, cũng để đầy đủ môn đà la ni thấy tất cả Phật của Phổ Hiền, thường thấy tất cả Chư Phật ở mười phương.</p>

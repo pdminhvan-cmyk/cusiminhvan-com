@@ -68,8 +68,8 @@ Chuyện nổi tiếng về xả thân; đọc như một biểu tượng của 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 4: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 4: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 4</div><div class="kinh-body">
 <p class="viet">4- Xưa, Bồ-tát lúc làm Thệ tâm (Phạm chí) thường ở nơi núi đầm, chuyên cần giữ đạo, không phạm các việc ác, ăn trái cây, uống nước suối, không giữ lấy vật gì, luôn nghĩ thương chúng sinh ngu si tự khốn, thấy kẻ nguy ách thì xả thân cứu giúp.</p>
 <p class="viet">Một hôm trên đường đi tìm hoa quả, gặp một cọp mẹ đang cho con bú. Cho cọp con bú xong, cọp mẹ vì thiếu ăn nên mệt đuối, do đói khát nên lòng hoang mang, muốn trở lại ăn thịt con mình. Bồ-tát thấy vậy động lòng thương xót, ngậm ngùi nghĩ đến chủng sinh sống ở đời ưu khổ thật không lường, mẹ ăn thịt con, nỗi đau đớn ấy thật khó nói nên nghẹn ngào rơi nước mắt. Bồ-tát bèn quay nhìn bốn phía tìm xem có gì cho cọp mẹ ăn, để cứu lấy mạng cọp con, nhưng đều chẳng thấy, trong lòng tự nghĩ: “Cọp là loài ăn thịt!”. Lại nghĩ tiếp: “Ta lập chí học đạo, chỉ vì chúng sinh bị chìm đắm trong biển khổ, lòng muốn cứu vớt khiến họ dứt bỏ tai họa, để thân mạng luôn được, yên ổn. Sau này, ta rồi cũng già chết, thân này rốt cuộc cũng bỏ đi, chi bằng đem thân bố thí cho chúng sinh để tạo thành phước đức”. Bồ-tát nghĩ như vậy rồi, bèn tự đưa đầu mình vào miệng cọp. Đem đầu cho cọp, là muốn mau chết để khỏi cảm thấy đau đớn. Cọp mẹ, cọp con đều được toàn mạng.</p>

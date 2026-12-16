@@ -124,8 +124,8 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại Thích-ki-sấu nước Ca-duy-la-vệ, trong vườn Ni-câu-loại.</p>
 <p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên cùng với đại chúng Tỳ-kheo, sau giờ ăn trưa, do có việc nên tập họp ngồi tại giảng đường. Lúc bấy giờ Ni-kiền có một người đệ tử thuộc dòng họ Thích tên Hòa-phá, sau giờ ăn trưa, thong thả đi đến chỗ Tôn giả Đại Mục-kiền-liên; cùng chào hỏi nhau rồi ngồi sang một bên.</p>

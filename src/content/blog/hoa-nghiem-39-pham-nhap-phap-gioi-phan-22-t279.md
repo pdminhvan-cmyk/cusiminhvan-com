@@ -1116,8 +1116,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 78, 79, 80)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 78, 79, 80) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 78</div><div class="kinh-body">
 <p class="viet">Nầy đại chúng ! Chư Bồ Tát khác trải qua vô lượng trăm ngàn muôn ức na do tha kiếp mới có thể đầy đủ bồ tát hạnh nguyện, mới có thể gần phật Bồ đề.</p>
 <p class="viet">Đồng Tử nầy trong một đời có thể tịnh phật độ, có thể hóa chúng sanh, có thể dùng trí huệ thâm nhập pháp giới, có thể thành tựu các môn Ba la mật, có thể thêm rộng tất cả hạnh, có thể viên mãn tất cả đại nguyện, có thể siêu xuất tất cả ma nghiệp, có thể thừa sự tất cả thiện hữu, có thể thanh tịnh Bồ tát đạo, có thể đầy đủ những hạnh Phổ Hiền.</p>

@@ -93,8 +93,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Nàdika, tại Ginjakàvasattha. Tại đấy, Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”—“Thưa vâng, bạch Thế Tôn”.</p>
 <p class="viet">Các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn nói như sau:</p>

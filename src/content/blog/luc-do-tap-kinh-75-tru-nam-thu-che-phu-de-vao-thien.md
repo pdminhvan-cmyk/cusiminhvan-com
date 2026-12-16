@@ -62,8 +62,8 @@ Một bản giảng thiền ngắn gọn, gần với các kinh Pāli về năm 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 75: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 75: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 75</div><div class="kinh-body">
 <p class="viet">75–Thuở xưa có vị Tỳ-kheo ăn xong rửa tay, súc miệng, đi vào núi sâu, nơi gò mả, bên gốc cây mà ngồi, chấp tay, cúi thấp đầu, nhất tâm diệt tạp niệm, trong tâm ý quyết tiêu trừ năm thứ phủ che. Năm thứ ấy diệt rồi thì tâm kia bừng sáng, tối tăm lui mất, sáng suốt hoàn toàn ngự trị. Bèn nhìn lại thương xót trời người, các loại bò bay máy cựa, thương chúng ngu si mê hoặc mãi ôm nặng năm thứ phủ che, ngăn dứt cái tâm lành sáng suốt. Trừ bỏ năm thứ che phủ thì các thiện liền mạnh, giống như người nghèo vay nợ để làm ăn, được lợi trả nợ, của cải còn dư dùng sửa nhà ở, hàng ngày có lợi thu vào, lòng người ấy vui mừng.</p>
 <p class="viet">Lại như hàng nô tỳ được thoát làm người dân lương thiện, kẻ khỏi được bệnh khốn cùng, họ hàng ngày một đông đảo, như kẻ bị tội nặng giam cầm trong ngục, gặp dịp ân xá được thoát khỏi.</p>

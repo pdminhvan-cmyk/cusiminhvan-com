@@ -636,8 +636,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 28, 29)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 28, 29) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 28</div><div class="kinh-body">
 <p class="viet">Như thế là hồi hướng không hệ phược, hồi hướng không hệ phược giải thoát, hồi hướng chẳng phải nghiệp, hồi hướng chẳng phải nghiệp báo, hồi hướng chẳng phải phân biệt, hồi hướng chẳng phải vô phân biệt, hồi hướng chẳng phải đã tư duy, hồi hướng chẳng phải tâm, hồi hướng chẳng phải vô tâm.</p>
 <p class="viet">Chư Phật tử! Ðại Bồ Tát lúc hồi hướng như thế không chấp trong chấp ngoài, không chấp năng duyên, không chấp sở duyên, chẳng chấp nhơn, chẳng chấp quả, chẳng chấp pháp, chẳng chấp phi pháp, chẳng chấp tu duy, không chấp chẳng tư duy, chẳng chấp sắc, thọ, tưởng, hành, thức, chẳng chấp sắc, thọ, tưởng, hành, thức diệt.</p>

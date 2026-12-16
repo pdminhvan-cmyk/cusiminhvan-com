@@ -101,8 +101,8 @@ Câu hỏi này cho thấy kinh ý thức rõ vấn đề đạo đức của "p
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 3: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 3: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 3</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ Ngài Xá Lợi Phất hớn hở vui mừng, liền đứng dậy chấp tay chiêm ngưỡng dung nhan của Đức Phật mà bạch Phật rằng:</p>
 <p class="viet">Nay con theo đức Thế Tôn nghe được tiếng pháp này, trong lòng hớn hở được điều chưa từng có. Vì sao?</p>

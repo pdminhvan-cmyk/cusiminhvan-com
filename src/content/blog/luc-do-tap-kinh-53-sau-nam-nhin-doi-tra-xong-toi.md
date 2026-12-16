@@ -63,8 +63,8 @@ Một truyện giải thích nhân quả cho sáu năm khổ hạnh; cũng là b
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 53: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 53: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 53</div><div class="kinh-body">
 <p class="viet">53- Kinh Sáu Năm Nhịn Đói Trả Xong Tội.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm vua nước lớn, quy kính ba ngôi báu, phụng giữ đủ mười điều thiện, đức bao trùm gần xa, không ai là không thuận theo. Binh đao không dấy, lao ngục không có, gió mưa đúng thời, nước mạnh dân giàu, bốn phương bình an, trên đường không lời ta thán. Sách tà nhảm nhí cả nước không đọc, lời chân của sáu độ mọi người đều tụng.</p>

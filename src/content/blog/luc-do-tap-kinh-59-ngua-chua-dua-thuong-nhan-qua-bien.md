@@ -63,8 +63,8 @@ Cùng mô-típ truyện 37; ngựa chúa là biểu tượng của chánh pháp 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 59: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 59: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 59</div><div class="kinh-body">
 <p class="viet">59- Bồ-tát thuở xưa, thân làm ngựa chúa, tên là Khu-da, thường ở ven biển để độ người nổi trôi.</p>
 <p class="viet">Bấy giờ, ở bờ bên kia, có bọn quỷ dâm nữ rất đông. Chúng thấy các lái buôn đi qua, liền hóa làm thành quách, nơi ở, vườn tược, kỹ nhạc, đồ ăn thức uống, rồi biến làm người đẹp, nhan sắc rực rỡ, gọi mời đám thương nhân ấy, rượu nhạc vui chơi. Quỷ mị mê hoặc bao người, khiến họ đều lưu lại ăn ở với chúng. Chừng khoảng một năm thì quỷ dâm nhàm chán, dùng dao sắt đâm vào cổ họng họ để uống máu, ăn thịt, hút tủy. Ngựa chúa xa trông thấy bọn quỷ dâm ăn thịt người mà rơi nước mắt, nhân bay qua biển đến bờ bên kia, kiếm được gạo giả trắng, ngựa chúa ăn uống xong, lên núi kêu lớn tiếng:</p>

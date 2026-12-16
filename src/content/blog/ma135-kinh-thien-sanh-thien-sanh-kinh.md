@@ -111,8 +111,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại thành Vương-xá, trong rừng Nhiêu hà mô.</p>
 <p class="viet">Bấy giờ, trong thành Vương xá có con của vị Cư sĩ tên là Thiện Sanh. Khi người cha sắp lâm chung, nhân sáu phương mà trối trăn, khéo dạy khéo quở rằng:</p>

@@ -71,8 +71,8 @@ Khi không có của cải, Bồ-tát vẫn còn thân mạng và lòng thương
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 3: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 3: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
 <p class="viet">3- Xưa có vị Bồ-tát nghèo cực khốn khó, cùng với các thương nhân đi sang nước khác. Những người này đều có lòng tin Phật, bố thí kẻ nghèo thiếu, cứu giúp chúng sinh. Mọi người đều nói:</p>
 <p class="viet">-Chúng tôi đều có lòng thương xót, giúp cho, còn ông thì lấy gì để bố thí?</p>

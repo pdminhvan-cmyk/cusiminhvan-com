@@ -115,8 +115,8 @@ Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc]
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Kim cang, thành Viết-địa.</p>
 <p class="viet">Bấy giờ cõi đất kia bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>

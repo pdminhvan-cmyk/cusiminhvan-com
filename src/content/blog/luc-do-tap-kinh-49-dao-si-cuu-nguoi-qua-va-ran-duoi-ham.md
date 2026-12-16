@@ -63,8 +63,8 @@ Cùng mô-típ truyện 25; lần này đặt trong chương nhẫn để nhấn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 49: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 49: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 49</div><div class="kinh-body">
 <p class="viet">49- Thuở xưa, có đất Nước tên là Ma-thiên-la, vị vua tên là Nan, học thông thần minh, không chỗ tối nào là không thấy. Biết rõ cõi đời là vô thường, nên nói:</p>
 <p class="viet">-Thân ta rồi sẽ mục nát làm phân bón cho đời, thì đất nước làm sao giữ mãi được!</p>

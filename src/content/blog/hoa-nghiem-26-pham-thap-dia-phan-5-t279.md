@@ -359,8 +359,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 36, 37)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 36, 37) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 36</div><div class="kinh-body">
 <p class="viet">Ðây là mười tâm:</p>
 <p class="viet">Tâm bình đẳng thanh tịnh đối với Phật pháp quá khứ, tâm bình đẳng thanh tịnh đối với Phật pháp vị lai, tâm bình đẳng thanh tịnh đối với Phật pháp hiện tại, tâm bình đẳng thanh tịnh đối với giới, tâm bình đẳng thanh tịnh đối với tâm, tâm bình đẳng thanh tịnh dứt trừ kiến nghi hối, tâm bình đẳng thanh tịnh nơi trí đạo phi đạo, tâm bình đẳng thanh tịnh tu hành tri kiến, tâm bình đẳng thanh tịnh nơi thượng thượng quán sát tất cả pháp Bồ đề phần, tâm bình đẳng thanh tịnh giáo hóa tất cả chúng sanh.</p>

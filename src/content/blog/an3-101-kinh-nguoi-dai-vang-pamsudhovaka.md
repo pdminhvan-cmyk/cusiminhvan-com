@@ -70,8 +70,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Này các Tỷ-kheo, có những uế nhiễm thô tạp của vàng như bụi, cát, đá, sạn và đá sỏi. Người đãi lọc bụi hay đệ tử của người đã lọc bụi đem đổ vào trong cái máng, rồi rửa sạch qua, rửa sạch lại, rửa sạch thêm nữa.</p>
 <p class="viet">Làm như vậy xong, làm như vậy hoàn tất, còn lại những uế nhiễm bậc trung của vàng, như cát đá, sạn tế nhị và các hột cát thô tạp. Người đãi lọc bụi hay đệ tử của người đãi lọc bụi rửa sạch, rửa sạch thêm nữa, rửa sạch hoàn toàn.</p>

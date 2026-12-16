@@ -63,8 +63,8 @@ Liên hệ với niệm thân và niệm hơi thở; cũng gần với An Ban Th
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 76: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 76: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 76</div><div class="kinh-body">
 <p class="viet">76- Chí đạo của Bồ-tát, thường dùng mấy sự việc có thể khiến cho trong tâm thanh tịnh chuyên nhất, chứng đắc thiền. Khi thấy người già đầu bạc, răng rụng, hình thể đổi khác, thấy thế thì lòng hiểu rằng: “Ta sau này ắt như vậy”. Một lòng hiểu vậy thì đạt được thiền.</p>
 <p class="viet">Hoặc thấy người bệnh, thân tâm khôn đốn, đau đớn như bị đánh gậy, bùi ngùi hiểu ra: “Ta sau này cũng như thế”. Một lòng hiểu như vậy thì đạt được thiền.</p>

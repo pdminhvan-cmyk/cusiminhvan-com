@@ -62,8 +62,8 @@ Tương đương truyện Sāma; một trong những truyện hiếu đạo đư
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 43: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 43: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 43</div><div class="kinh-body">
 <p class="viet">43- Thuở xưa, có vị Bồ-tát tên là Thiểm, thường mang lòng Từ rộng lớn thấm nhuần khắp chúng sinh, thương xót hạng ngu muội không thấy ba ngôi báu, bèn đem cha mẹ mình vào ở trong chốn núi đầm. Cha mẹ tuổi đã cao, đôi mắt lại mù lòa, nên Thiểm lấy làm thương xót, khổ sở, nói ra rơi nước mắt. Đêm đêm, ông thức dậy ba lần để chăm sóc, hàn huyên, hạnh chí hiếu tỏa đức thơm lừng trời đất. Thần đất, rồng biển, người trong nước… đều hay biết. Ông phụng thờ Phật, làm mười điều thiện, không giết hại chúng sinh, không nhặt của rơi trên đường, giữ trinh không cưới vợ, các họa của thân đều dứt sạch. Nói hai lưỡi, nói lời ác độc, nói dối, nói thêu dệt, khen chê tà vạy… lỗi nơi miệng cũng đều diệt hết. Những dơ bẩn trong lòng như ganh ghét, sân giận, tham lam, tâm cấu uế… cũng đều tịch tịnh cả. Ông tin làm thiện được phước, làm ác mang họa, lấy cỏ tranh làm lều, lấy rơm rác làm chiếu, thanh tịnh vô dục, chí như vàng trời. Trong núi có suối chảy, giữa dòng sen mọc, quanh bờ trái cây ngon ngọt đầy khắp. Sớm dậy đi hái quả, chưa từng dành phần trước, lòng nhân từ ấy thấu xa, cầm thú gần gũi cậy nhờ.Một hôm, ông Thiểm đi lấy nước về cho cha mẹ dùng thì gặp phải lức vua nước Ca-di vào núi săn bắn. Nhà vua giương cung lắp tên bắn hươu nai núi, nhưng lại nhầm trúng vào ngực Thiểm. Chất độc của mũi tên hoành hành, đau đớn không thể tả. Ông ngoái trông hai bên, rồi khóc kêu lớn:</p>
 <p class="viet">-Ai đã dùng một mũi tên mà giết chết ba đạo sĩ? Song thân ta tuổi cao, lại đều bị mù lòa, một ngày không có ta, chắc đều phải mất mạng.</p>

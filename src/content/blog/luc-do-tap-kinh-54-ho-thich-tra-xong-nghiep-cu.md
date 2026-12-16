@@ -63,8 +63,8 @@ Truyện khó và nặng nề; đọc như cách kinh lý giải bi kịch lịc
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 54: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 54: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 54</div><div class="kinh-body">
 <p class="viet">54- Kinh Nhà Họ Thích Hết Tội.</p>
 <p class="viet">Thuở xưa có Bồ-tát giữ giới hạnh thanh tịnh, tích lũy công đức, nên mới chứng được đạo quả Như Lai Vô Sở Trước Chánh Chân Giác Đạo Tối Chánh Giác. Khi đi du hóa ở nước Xá-vệ, trời, rồng, quỷ thần, vua chúa, thần dân, không ai là không theo về với ngài. Đạo tà, thuật quấy gặp thời Phật hưng thịnh, giống như trước ánh mặt trời thì lửa đom đóm phải tàn lụi. Tham lam ganh ghét nổi lên, không thấy lửa cháy đốt mất thân, bàn mưu kết với bọn xấu xúi giục nữ đệ tử, tên là Hảo Thủ đến hủy hoại Đấng Thiên Tôn. Người trong nước những kẻ chưa hiểu được lẽ thật, có vẻ trầm ngâm ngờ vực, lòng nghi các vị Sa-môn, vua cũng lấy làm dạ. Bọn đạo tà tham bẩn, tranh của cải tố cáo nhau. Uế trược hiện ra, tai họa theo ngay, tức thời bị phế bộ. Trinh chân chiếu rõ, người trời ngợi khen. Nhà vua đến tinh xá cúi đầu hối lỗi, do đó có lòng hổ thẹn, nên nhờ mai mối, thưa hỏi xin được kết hôn với cô em gái Đức Phật để dứt tuyệt mối oán hờn với dòng họ Thích. Đức Thế Tôn nói:</p>

@@ -68,8 +68,8 @@ Thiện Đức mở hội đại thí bảy ngày, cúng dường Sa-môn, Bà-l
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 4 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 4 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 4</div><div class="kinh-body">
 <p class="han">維摩詰所說經菩薩品第四</p>
 <p class="han">於是佛告彌勒菩薩：「汝行詣維摩詰問疾。」</p>

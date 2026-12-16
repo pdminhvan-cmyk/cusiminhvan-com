@@ -147,8 +147,8 @@ Chỗ đáng chú ý: SC xếp AN9.13 là tương đương đầy đủ, nhưng 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại thành Vương Xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ, vào lúc xế chiều, Tôn giả Xá-lợi-phất từ chỗ tĩnh tọa đứng dậy, đi đến chỗ Tôn giả Đại Câu-hi-la, chào hỏi lẫn nhau, rồi ngồi xuống một bên.</p>

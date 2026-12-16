@@ -112,8 +112,8 @@ Bản Hán ghi rõ <span class="han">第四禪</span> <span class="hanviet-inlin
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời sau khi Phật nhập Niết-bàn không bao lâu, có một số đông Tỳ-kheo Thượng tôn Trưởng lão trú tại Tì-xá-li, ở bên dòng sông Di hầu, tại ngôi lầu cao.</p>
 <p class="viet">Bấy giờ Trưởng giả Úc-già tổ chức đại bố thí như sau: Đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom Tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Ông tổ chức đại bố thí như vậy.</p>

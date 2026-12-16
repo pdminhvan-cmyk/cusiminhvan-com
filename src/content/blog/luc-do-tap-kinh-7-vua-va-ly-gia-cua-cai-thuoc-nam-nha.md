@@ -72,8 +72,8 @@ Của cải vốn không bền; người cầm quyền nghe được lời can t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 7: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 7: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7</div><div class="kinh-body">
 <p class="viet">7- Xưa có vị Bồ-tát làm đại quốc vương, dùng lẽ chánh trực để trị dân, lòng không thiên lệch, nhưng chẳng chịu đi xem xét dân tình. Vị tướng quốc tâu:</p>
 <p class="viet">-Xin vua rời cung đi xem xét dân tình một lần.</p>

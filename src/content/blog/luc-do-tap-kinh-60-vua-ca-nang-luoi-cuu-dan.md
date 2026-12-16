@@ -62,8 +62,8 @@ Một truyện ngắn về sự tỉnh táo giữa hoảng loạn.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 60: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 60: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 60</div><div class="kinh-body">
 <p class="viet">60- Bồ-tát thuở xưa, thân làm vua cá, có hai bề tôi tả hữu, đều là những bậc có hạnh cao, thường ghi nhớ lời Phật dạy, khi ăn lúc thở đều không hề xao lãng. Vua tôi ăn rong nơi nước tạm để nuôi sống thân mạng, nhân từ nuôi dưỡng đàn cá nhỏ như tự nuôi chính bản thân mình, theo nước triều dạo chơi, đem giới hạnh của Phật để dạy bảo. Không ngờ bị người đánh cá tung lưới bắt đượcẺ Cả đàn cá lớn nhỏ không con nào là không sợ cái họa bị đem nấu nướng. Vua cá thương xót bảo:</p>
 <p class="viet">-Thận trọng đừng nên sợ hãi. Cứ một lòng niệm Phật, nguyện cho chúng sinh được an lành, thề lớn thương khắp, trời sẽ cứu độ như vang ứng tiếng. Hãy mau tìm lại bên nhau, ta sẽ cứu các ngươi.</p>

@@ -107,8 +107,8 @@ Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hàn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Không thể biết biên tế tối sơ của hữu ái, rằng trước vốn không có hữu ái, mà nay sanh ra hữu ái. Nhưng có thể biết được sở nhân của hữu ái.</p>

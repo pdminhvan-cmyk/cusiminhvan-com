@@ -87,8 +87,8 @@ Kinh Pháp Hoa khép lại ở đây, không phải bằng một cảnh thần t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 28: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 28: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Phổ Hiền Bồ tát dùng sức thần thông tự tại oai đức danh văn, cùng vô lượng vô biên bất khả xưng sổ chúng Đại Bồ tát từ phương Đông mà đến; các nước đi ngang qua khắp đều rung động, rưới hoa sen báu, trổi vô lượng trăm nghìn muôn ức các thứ kỹ nhạc.</p>
 <p class="viet">Lại cùng vô số các đại chúng: trời, rồng, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn, phi nhơn… vây quanh, đều hiện sức oai đức thần thông đến cõi Ta Bà trong núi Kỳ Xà Quật, đầu mặt lạy Đức Thích Ca Mâu Ni Phật đi quanh bên hữu bảy vòng, bạch Phật rằng:</p>

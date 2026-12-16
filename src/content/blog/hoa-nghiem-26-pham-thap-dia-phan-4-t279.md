@@ -444,8 +444,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 35, 36)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 35, 36) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 35</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Ðại Bồ Tát đã an trụ nơi đệ Tam địa quán sát tất cả pháp hữu vi đúng với tướng chơn thật của nó. Chính là: Vô thường, khổ, bất tịnh, chẳng an ổn, bại hoại, chẳng ở lâu, sát na sanh diệt, chẳng phải từ thuở trước sanh, cũng chẳng phải theo thuở sau diệt, và chẳng phải trụ ở hiện tại.</p>
 <p class="viet">Bồ Tát lại quan sát những pháp này không được cứu, không chỗ tựa, mà đồng ở với lo, buốn, khổ, não, ràng buộc bởi yêu ghét, sầu thảm càng nhiều không hề dừng, tham, sân, si hẩy hừng chẳng hề dứt, những họa hoạn vấn vít ngày đêm thêm lớn, toàn là như huyễn hóa không thiệt.</p>

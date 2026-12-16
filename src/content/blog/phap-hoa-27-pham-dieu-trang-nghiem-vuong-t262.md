@@ -87,8 +87,8 @@ Hai người con chính là Dược Vương - vị Bồ-tát của [phẩm 23](/
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 27: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 27: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 27</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Phật bảo hàng đại chúng rằng:</p>
 <p class="viet">Về thuở xưa, cách đây vô lượng vô biên bất khả tư nghì a tăng kỳ kiếp, có Đức Phật hiệu là Vân Lôi Âm Tú Vương Hoa Trí Như Lai, Ứng Cúng, Chánh Biến Tri. Nước đó tên Quang Minh Trang Nghiêm, kiếp tên Hỷ Kiến.</p>

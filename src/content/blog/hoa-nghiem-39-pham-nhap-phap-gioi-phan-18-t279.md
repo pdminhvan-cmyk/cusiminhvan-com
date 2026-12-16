@@ -850,8 +850,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 75, 76)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 75, 76) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 75</div><div class="kinh-body">
 <p class="viet">Trong giảng đường nầy có thần hiệu Vô-Ưu-Đức cùng một vạn Chủ-Cung-Điện Thần câu hội đồng nghinh tiếp Thiện-Tài và nói rằng :</p>
 <p class="viet">Thiện lai Trượng-Phu ! Có trí-huệ lớn, có dũng mãnh lớn khéo tu môn giải thoát tự tại bất tư nghì, tâm không bao giờ bỏ thệ nguyện rộng lớn, khéo quán sát cảnh giới của các pháp, an trụ nơi pháp thành, nhập vô lượng môn phương tiện, thành tựu biển công đức rộng lớn, được biện tài vi diệu khéo điều phục chúng sanh, được thân thánh trí hằng thuận tu hành, biết các chúng-sanh tâm hành sai khác làm cho họ hoan hỉ xu hướng phật-đạo.</p>

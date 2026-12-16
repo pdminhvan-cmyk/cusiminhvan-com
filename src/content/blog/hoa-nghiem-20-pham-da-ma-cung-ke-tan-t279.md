@@ -348,8 +348,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 19)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 19) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 19</div><div class="kinh-body">
 <p class="viet">Tên của mười vị Bồ Tát đó là:</p>
 <p class="viet">Công Ðức Lâm Bồ Tát, Huệ Lâm Bồ Tát, Thắng Lâm Bồ Tát, Vô Úy Lâm Bồ Tát, Tàm Quý Lâm Bồ Tát, Tinh Tấn Lâm Bồ Tát, Lực Lâm Bồ Tát, Hạnh Lâm Bồ Tát, Giác Lâm Bồ Tát, Trí Lâm Bồ Tát.</p>

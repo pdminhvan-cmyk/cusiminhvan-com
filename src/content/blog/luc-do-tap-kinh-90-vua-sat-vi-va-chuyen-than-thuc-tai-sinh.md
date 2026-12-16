@@ -63,8 +63,8 @@ Một ví dụ sinh động về sự quên lãng giữa các đời; cách gi�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 90: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 90: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 90</div><div class="kinh-body">
 <p class="viet">90-Kinh Vua Sát Vi.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm đại quốc vương tên là Sát Vi, chí trong hạnh sạch, chỉ quy y ba ngôi báu, xem đọc kinh Phật lắng lòng hiểu nghĩa, thấy rõ nguồn gốc của con người vốn tự vô sinh. Nguyên khímạnh là đất, mềm nhuyễn là nước, nóng là lửa, lay động là gió, bốn thứ ấy hòa hợp thần thức sinh ra, bậc Thượng trí có thể biết, nên ngừng dục, rỗng lòng, thần thức trở về với gốc không. Nhân đó, ngài bèn thề:</p>

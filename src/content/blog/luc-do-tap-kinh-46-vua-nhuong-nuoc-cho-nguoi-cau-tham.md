@@ -62,8 +62,8 @@ Cùng mô-típ truyện 10 và 11: vua nhân từ chọn mất nước hơn là 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 46: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 46: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
 <p class="viet">46- Thuở xưa, Bồ-tát làm đại quốc vương, thường đem bốn thứ tâm để nuôi dưỡng, hộ trì chúng sinh, tiếng tăm vang động xa gần, không ai là không khen ngợi. Người cậu làm vua ở một nước khác, tánh tình tham lam không biết hổ thẹn, lấy hung tàn làm sức mạnh, các bậc Khai sĩ đều than trách. Bồ-tát mang lòng nhân huệ của trời đất, còn ông cậu thì chuyên dối trá, vu khống, chê bai, tạo mối hiềm khích, để dấy binh muốn đoạt nước của Bồ-tát. Bồ-tát cùng quần thần đều nói:</p>
 <p class="viet">-Thà làm kẻ giữ đạo nhân của trời mà nghèo, chứ không thèm làm giống sài lang mà sang giàu.</p>

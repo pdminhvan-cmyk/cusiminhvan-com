@@ -150,8 +150,8 @@ Phẩm thứ ba gồm những câu hỏi rất đời thường: làm việc thi
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 3: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 3: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 3</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ BA: NGHI VẤN</p>
 <p class="viet">Một hôm Vi Thứ sử vì Tổ thiết đại hội trai, trai xong, Thứ sử thỉnh Tổ đăng tòa, quan liêu sĩ thứ đều thành kính lễ bái, hỏi rằng: “Đệ tử nghe Hòa thượng thuyết pháp, thật không thể nghĩ bàn, nay có một ít nghi, cúi mong Ngài đại từ đại bi đặc biệt vì giải nói.”</p>

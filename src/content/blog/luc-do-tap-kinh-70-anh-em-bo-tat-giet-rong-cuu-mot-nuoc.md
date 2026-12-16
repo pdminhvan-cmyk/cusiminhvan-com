@@ -63,8 +63,8 @@ Truyện mang tính biểu tượng: rồng dữ là tà kiến và tai họa c�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 70: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 70: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 70</div><div class="kinh-body">
 <p class="viet">70. Kinh Giết Rồng Cứu cảNước.</p>
 <p class="viet">Thưở xưa có anh em Bồ-tát một chí như nhau, đều đi học đạo, ngưỡng mộ chư Phật, các hạnh khó theo kịp, đọc tụng kinh văn, giải thích nghĩa diệu, khai thị dắt dẫn sáu nẻo tối tăm, luyện bỏ lòng cấu uế, chỉ quấn tịch tĩnh. Mỗi khi nghe các nước không biết tới ba ngôi báu, hai anh liền đến để dẫn dạy, khiến họ phụng trì diệu hạnh chân chánh của sáu độ.</p>

@@ -139,8 +139,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 143</div><div class="kinh-body">
 <p class="han">（一四三）傷歌邏經我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
 <p class="han">爾時，傷歌邏摩納中後彷徉，往詣佛所，共相問訊，却坐一面，白曰：「瞿曇！我欲有所問，聽乃敢陳。」</p>

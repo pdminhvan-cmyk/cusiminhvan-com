@@ -73,8 +73,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở giữa dân chúng Bhagga tại núi Sumsumàra, rừng Bhesakalà, ở vườn Nai. Rồi Thế Tôn, vào buổi sáng đắp y, cầm y bát, đi đến trú xứ gia chủ cha Nakulà, sau khi đến, ngồi xuống trên chỗ đã soạn sẵn. Rồi gia chủ cha Nakulà và nữ gia chủ mẹ Nakulà đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, gia chủ cha Nakulà bạch Thế Tôn:</p>
 <p class="viet">—Từ khi nữ gia chủ mẹ Nakulà được đem về đây cho con khi con còn trẻ tuổi, con không bao giờ biết con có điều gì xâm phạm đến vợ con, cho đến ý nghĩ cũng không, chớ đừng nói gì đến thân. Vì rằng bạch Thế Tôn, chúng con muốn thấy mặt nhau trong đời này, mà còn muốn thấy mặt nhau trong đời sau nữa.</p>

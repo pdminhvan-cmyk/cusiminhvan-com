@@ -135,8 +135,8 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 80</div><div class="kinh-body">
 <p class="han">（八〇）迦絺那經我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，尊者阿那律陀亦在舍衛國，住娑羅邏巖山中。於是，尊者阿那律陀過夜平旦，著衣持鉢，入舍衛乞食。尊者阿難亦復平旦著衣持鉢，入舍衛乞食。</p>
 <p class="han">尊者阿那律陀見尊者阿難亦行乞食，見已，語曰：「賢者阿難！當知我三衣麤素壞盡。賢者！今可倩諸比丘為我作衣。」尊者阿難為尊者阿那律陀默然許倩。</p>

@@ -93,8 +93,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Tôn giả Ananda trú ở Kosambi, tại khu vườn Ghosita. Rồi một Tỷ-kheo ni gọi một người và nói:</p>
 <p class="viet">“—Hãy đến đây, thưa Ông. Hãy đi đến Tôn giả Ananda, và nhân danh tôi, với đầu đảnh lễ chân Tôn giả Ananda và nói: “Thưa Tôn giả, Tỷ-kheo-ni tên là … bị bệnh, khổ đau, bị trọng bệnh. Tỷ-kheo-ni với đầu đảnh lễ Tôn giả Ananda và nói như sau: “Thưa Tôn giả, lành thay, nếu Tôn giả đi đến trú xứ của Tỷ-kheo-ni, đi đến Tỷ-kheo-ni ấy vì lòng từ mẫn”.</p>

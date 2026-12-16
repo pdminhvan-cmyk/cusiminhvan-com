@@ -72,8 +72,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Tâm này, này các Tỷ-kheo, là sáng chói. Và tâm này bị ô nhiễm bởi các cấu uế từ ngoài vào. Kẻ phàm phu ít nghe, không như thật rõ biết tâm ấy. Do vậy, Ta nói rằng tâm kẻ phàm phu ít nghe, không được tu tập.</p>
 <p class="viet">Tâm này, này các Tỷ-kheo, là sáng chói. Và tâm này được gột sạch các cấu uế từ ngoài vào. Bậc Thánh đệ tử nghe nhiều, như thật rõ biết tâm ấy. Do vậy, Ta nói rằng tâm bậc Thánh đệ tử nghe nhiều có được tu tập.</p>

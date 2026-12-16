@@ -78,8 +78,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Thuở xưa, này các Tỷ-kheo, Thiên chủ Sakka đang thuyết giảng cho chư Thiên ở cõi Trời thứ Ba mươi ba, trong khi ấy, nói lên bài kệ như sau:</p>
 <p class="viet">Ngày mười bốn, ngày rằm</p>

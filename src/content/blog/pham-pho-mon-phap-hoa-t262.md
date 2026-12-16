@@ -135,8 +135,8 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 25: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 25: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 25</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Vô Tận Ý Bồ tát liền từ chỗ ngồi đứng dậy trịch áo bày vai hữu, chấp tay hướng Phật mà bạch rằng:</p>
 <p class="viet">Thế Tôn! Ngài Quán Thế Âm Bồ tát do nhân duyên gì mà tên là Quán Thế Âm?</p>

@@ -66,8 +66,8 @@ Tương đương đoạn Pukkusa trong Kinh Đại Bát Niết-bàn Pāli.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 80: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 80: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 80</div><div class="kinh-body">
 <p class="viet">80- Một hôm, Đức Phật đi vào một lỐi nhỏ, bên đường có một cây lớn, Ngài ngồi bên gốc cây cùng với một ngàn hai trăm năm mươi vị Tỳ-kheo, một lòng nhập định. Có năm trăm cỗ xe đi qua. Khi ấy Đức Phật khát nước, nên gọi Tôn giả A-nan bảo:</p>
 <p class="viet">-Ông đi lấy nước! Ta đang muốn uống.</p>

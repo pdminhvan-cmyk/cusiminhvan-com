@@ -62,8 +62,8 @@ Voi chúa giữ lòng kính trọng chiếc áo tu ngay cả khi người mặc 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 28: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 28: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
 <p class="viet">28-Thuở xưa, Bồ-tát thân làm voi chúa, tấm lòng rộng xa, biết có Phật, có Pháp, có Tỳ-kheo Tăng, thường quy y Tam bảo, luôn đem lòng Từ rộng lớn cứu giúp chúng sinh, nguyện khi thành Phật sẽ độ tất cả. Bầy voi đi theo có năm trăm con, trong đó có hai con là vợ voi chúa. Một hôm, voi chúa dầm mình trong nước hái được một cành hoa sen màu sắc rất đẹp đem về cho vợ cả. Vợ cả được hoa, vui sướng nói:</p>
 <p class="viet">-Băng giá rất lạnh, làm sao có được hoa này?</p>

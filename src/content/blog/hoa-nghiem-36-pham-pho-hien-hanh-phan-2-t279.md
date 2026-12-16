@@ -352,8 +352,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 49)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 49) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 49</div><div class="kinh-body">
 <p class="viet">Chúng tôi đều thừa oai thần của Phật đến đạo tràng này chứng minh cho Phật tử.</p>
 <p class="viet">Như tại đạo tràng này, chúng tôi mười Phật sát vi trần số đại Bồ Tát đến chứng minh, trong tất cả thế giới ở mười phương cũng đều như vậy.</p>

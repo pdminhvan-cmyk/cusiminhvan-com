@@ -95,8 +95,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Này các Tỷ-kheo, có bảy pháp này được người thù địch ưa thích, tác thành kẻ thù địch đi đến người phẫn nộ, đàn bà hay đàn ông. Thế nào là bảy?</p>
 <p class="viet">Ở đây, này các Tỷ-kheo, người thù địch mong muốn kẻ thù địch của mình như sau: “Mong rằng kẻ này trở thành xấu xí!' Vì cớ sao? Này các Tỷ-kheo, người thù địch không hoan hỷ kẻ thù địch của mình có dung sắc. Này các Tỷ-kheo, hạng người nào phẫn nộ, bị phẫn nộ chinh phục, bị phẫn nộ chi phối, dầu cho người ấy khéo tắm rửa, khéo chải chuốt, tóc râu khéo sửa soạn, mặc toàn đồ trắng rồi người ấy cũng trở thành xấu xí, vì bị phẫn nộ chinh phục. Này các Tỷ-kheo, đây là pháp thứ nhất, được người thù địch ưa thích, tác thành kẻ thù địch đi đến người phẫn nộ, đàn bà hoặc đàn ông.</p>

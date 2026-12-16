@@ -282,8 +282,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 12)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 12) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 12</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Hạ phương của cõi Ta Bà này có thế giới tên Quan Thược. Ðức Như Lai ở đó hoặc hiệu Phát Khởi Diệm, hoặc hiệu Ðiều Phục Ðộc, hoặc hiệu Ðế Thích Cung, hoặc hiệu Vô Thường Sở, hoặc hiệu Giác Ngự Bổn, hoặc hiệu Ðoạn Tăng Trưởng, hoặc hiệu Ðại Tốc Tật, hoặc hiệu Thường Lạc Thí, hoặc hiệu Phân Biệt Ðạo, hoặc hiệu Tòi Phục Tràng, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>
 <p class="viet">Chư Phật tử! Thượng phương cũa cõi Ta Bà này có thế giới tên Chấn Âm. Ðức Như Lai ở đó hoặc hiệu Dũng Mãnh Tràng, hoặc hiệu Vô Lượng Bửu, hoặc hiệu Lạc Ðại Thí, hoặc hiệu Thiên Quang, hoặc hiệu Cát Hưng, hoặc hiệu Siêu Cảnh Giới, hoặc hiệu Nhứt Thiết Chủ, hoặc hiệu Bất Thối Luân, hoặc hiệu Ly Chúng Ác, hoặc hiệu Nhứt Thiết Trí, có trăm vạn ức hiệu như vậy khiến các chúng sanh thấy biết sai khác.</p>

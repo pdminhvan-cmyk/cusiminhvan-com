@@ -62,8 +62,8 @@ Truyện cuối chương Thiền nói về việc dùng năng lực thiền đ�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 82: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 82: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 82</div><div class="kinh-body">
 <p class="viet">82- Thuở xưa, có hai vị Bồ-tát, chí hạnh thanh tịnh, bên trong lặng, vô dục, bên ngoài như vàng trời, lìa bỏ lũ uế trược, vào sông nơi núi đầm, khoét đá làm nhà, ở yên chí tịnh, áo cỏ, chiếu rơm, ăn trái cây, uống nước suối, thanh tịnh vô vi, tâm ý như hư không, gồm đủ bốn Thiền, chứng được trí năm thông: Một là có thể nhìn thấu suốt, không chỗ xa nào là không thấy. Hai là có thể nghe thổng, không tiếng nhỏ nào là không nghe. Ba là có thể bay lượn vào ra, khống gì ngăn trở được. Bốn là có thể biết rõ các ý niệm trong lòng chúng sinh khắp mười phương. Năm là có thể tự biết những thay đổi của đời mình từ vô số kiếp đến nay. Phạm vương, Đế Thích, Tiên thánh các Trời, Rồng, Quỷ… không ai là không cúi đầu đảnh lễ. Hai vị ở trong núi đầm đã hơn sáu mươi năm, thương xót nghĩ đến chúng sinh trôi nổi trong cảnh ngu tối, không biết làm ác, sau có tai ương nặng, hạn chế tình, từ bỏ dục, kính phụng ba ngôi báu, phước ứng liền ngay, ắt được giàu sang. Hai vị Phạm chí ấy, một tên là Đề-kỳ- la, một tên Na-lại. Đề-kỳ-la đêm dậy tụng kinh, mệt quá nằm ngủ, khi ấy Na-lại cũng dậy tụng kinh, lỡ đạp nhầm đầu của Đề-kỳ-la. Đề-kỳ-la liền thức dậy, nói:</p>
 <p class="viet">-Ai đạp đầu ta, sáng mai khi mặt trời mọc một sào, ta sẽ đập bể đầu người ấy làm bảy phần, được chăng?</p>

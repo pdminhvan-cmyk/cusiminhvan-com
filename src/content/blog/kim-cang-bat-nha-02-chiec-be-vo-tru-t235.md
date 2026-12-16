@@ -149,8 +149,8 @@ Phần 6–10 của Kim Cang đi sâu một bước: không chỉ buông cái t�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
 <p class="viet">Ông Tu-Bồ-Đề bạch cùng đức Phật rằng: "Bạch đức Thế-Tôn! Như có chúng-sanh nào được nghe những câu trong bài giảng- giải như vậy, mà sanh lòng tin là thiệt chăng?"</p>
 <p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Ông chớ nói lời ấy! Sau khi đức Như-Lai diệt-độ, năm trăm năm sau, có người trì-giới, tu phước, có thể sanh lòng tin nơi những câu trong bài nầy mà cho đó là thiệt, thời phải biết rằng người ấy chẳng phải chỉ vun trồng căn-lành từ nơi một đức Phật, hai đức Phật, ba, bốn, năm đức Phật, mà người đó đã vun-trồng căn-lành từ nơi vô-lượng nghìn muôn đức Phật rồi.</p>

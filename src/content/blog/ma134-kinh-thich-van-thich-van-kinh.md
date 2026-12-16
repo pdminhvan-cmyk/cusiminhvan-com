@@ -105,8 +105,8 @@ Thiên vương Thích hỏi tiếp từng bậc: bỏn sẻn, ganh tị do đâu
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại phía Đông thành Vương xá, nước Ma-kiệt-đà, trong động đá Nhân-đà-la, trên núi Tì-đà-đề, phía Bắc thôn Nại lâm.</p>
 <p class="viet">Bấy giờ Thiên vương Thích nghe Phật trú tại phía Đông thành Vương xá, nước Ma-kiệt-đà, trong động Nhân-đà-la, trên núi Tì-đà-đề, phía Bắc thôn Nại lâm. Khi ấy, Thiên vương Thích bảo Ngũ Kết nhạc tử rằng:</p>

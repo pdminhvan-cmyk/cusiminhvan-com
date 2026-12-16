@@ -63,8 +63,8 @@ Mở đầu chương Tinh tấn: sự quý trọng một câu pháp trong thời
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 55: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 55: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 55</div><div class="kinh-body">
 <p class="viet">55- Thuở xưa, có Bồ-tát khi làm người phàm, nghe được danh hiệu, tướng tốt và đạo lực của Phật, công đức lồng lộng, chư Thiên đều ngưỡng mộ. Người theo cao hạnh thì các khổ đều diệt. Bồ-tát luôn nhớ tưởng, than khóc không yên nói:</p>
 <p class="viet">-Ta làm sao được đọc tụng tu tập kinh điển của bậc Thầy trời người, phụng hành cho đến khi được thành Phật, để cứu lành bệnh của chúng sinh, khiến họ trở về với bản tánh thanh tịnh đây?</p>

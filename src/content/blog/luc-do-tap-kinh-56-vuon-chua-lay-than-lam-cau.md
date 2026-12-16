@@ -63,8 +63,8 @@ Tương đương truyện Mahākapi; người lãnh đạo gánh trọn rủi ro
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 56: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 56: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 56</div><div class="kinh-body">
 <p class="viet">56- Thuở xưa, Bồ-tát làm vua loài vượn, thường dẫn theo năm trăm con vượn dạo chơi. Bấy giờ gặp lúc trời khô hạn, trái cây không nhiều. Có tòa thành của quốc vương kia, cách núi không xa, chỉ lội qua một dòng nước nhỏ. Vượn chúa bèn dẫn bầy vượn vào vườn vua để ăn quả. Quan giữ vườn đem việc này tâu lên, nhà vua nói:</p>
 <p class="viet">-Hãy canh giữ cẩn thận, đừng để cho bọn chúng chạy thoát.</p>

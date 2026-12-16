@@ -72,8 +72,8 @@ Phẩm thứ chín ghi chiếu chỉ mời Lục Tổ và cuộc vấn đáp v�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 9: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 9: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ CHÍN: TUYÊN CHIẾU</p>
 <p class="viet">Niên hiệu Thần Long năm đầu (705 TL) vào ngày rằm tháng giêng vua Trung Tông và Tắc Thiên ban chiếu rằng: “Trẫm thỉnh hai sư An và Tú vào trong cung cúng dường, mỗi khi rảnh việc thì nghiên cứu về nhất thừa, hai Sư đều nhường rằng: Phương Nam có Huệ Năng Thiền sư được mật trao pháp y của Đại sư Hoằng Nhẫn, được truyền Phật tâm ấn, nên thỉnh người đến thưa hỏi. Nay sai Nội thị Tiết Giản mang chiếu nghinh thỉnh, mong Thầy từ niệm, chóng đến Kinh đô.” Tổ dâng biểu từ bệnh, nguyện trọn đời ở nơi rừng núi. Tiết Giản thưa: “Ở Kinh thành, các Thiền đức đều nói rằng: Muốn được hội đạo ắt phải tọa thiền tập định, nếu chẳng nhân nơi thiền định mà được giải thoát là chưa từng có vậy, chưa biết Thầy nói pháp như thế nào?”</p>

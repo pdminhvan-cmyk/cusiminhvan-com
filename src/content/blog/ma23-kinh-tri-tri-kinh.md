@@ -149,8 +149,8 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 23</div><div class="kinh-body">
 <p class="han">（二三）智經我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，牟利破群［少／兔］比丘捨戒罷道，黑齒比丘聞牟利破群［少／兔］比丘捨戒罷道，即詣尊者舍梨子所，稽首禮足，却坐一面，坐已，白曰：「尊者舍梨子！當知牟利破群［少／兔］比丘捨戒罷道。」</p>
 <p class="han">尊者舍梨子曰：「牟利破群［少／兔］比丘於此法中而愛樂耶？」黑齒比丘問曰：「尊者舍梨子！於此法中而愛樂耶？」</p>

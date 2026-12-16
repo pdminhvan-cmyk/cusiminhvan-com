@@ -73,8 +73,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Rồi Thiên tử Rohitassa sau khi đêm gần mãn, với dung sắc thù thắng chiếu sáng toàn vùng Jetavana, đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi đứng một bên. Ðứng một bên, thiên tử Rohitassa bạch Thế Tôn:</p>
 <p class="viet">—Tại chỗ nào, bạch Thế Tôn, không bị sanh, không bị già, không bị chết, không có từ bỏ (đời này), không có sanh khởi (đời khác), chúng con có thể đi đến để thấy, để biết, để đạt đến chỗ tận cùng của thế giới không?</p>

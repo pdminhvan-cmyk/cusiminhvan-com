@@ -138,8 +138,8 @@ Kinh còn chen một nhánh phụ: từ ái sinh tầm cầu, lợi đắc, phâ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở Kiếm-ma-sắt-đàm, một đô ấp của Câu-lâu.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan, một mình tĩnh tọa tại một nơi vắng vẻ, tâm nghĩ như vầy, ‘Kỳ diệu thay, pháp duyên khởi này! Thật là vô cùng sâu sắc và ánh sáng cũng thật là vô cùng sâu sắc, nhưng ta quán sát thấy rất nông cạn, rất nông cạn!’</p>

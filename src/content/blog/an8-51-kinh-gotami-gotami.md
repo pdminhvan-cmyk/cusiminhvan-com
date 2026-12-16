@@ -74,8 +74,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở giữa dân chúng Sakka, tại Kapilavatthu, khu vườn Nigrodha. Rồi Mahàpajàpatì Gotamì đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi đứng một bên. Ðứng một bên, Mahàpajàpatì Gotamì bạch Thế Tôn:</p>
 <p class="viet">—Lành thay, bạch Thế Tôn, nếu nữ nhân được xuất gia, từ bỏ gia đình, sống không gia đình trong Pháp và Luật do Như Lai thuyết giảng.</p>

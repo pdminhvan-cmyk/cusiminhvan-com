@@ -110,8 +110,8 @@ Cách hiểu cân bằng là: con đường của Thanh văn không bị xem nh�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 2: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 2: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 2</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Thế Tôn từ chánh định an lành mà dậy, bảo ngài Xá Lợi Phất:</p>
 <p class="viet">Trí huệ của các Đức Phật rất sâu vô lượng, môn trí huệ đó khó hiểu khó vào, tất cả hàng Thanh văn cùng Bích chi Phật đều không biết được. Vì sao?</p>

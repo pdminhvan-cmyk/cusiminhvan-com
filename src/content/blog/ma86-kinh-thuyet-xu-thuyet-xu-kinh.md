@@ -124,8 +124,8 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật đến nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Tôn giả A-nan vào lúc xế, rời chỗ ngồi tĩnh tọa đứng dậy, dẫn các Tỳ-kheo niên thiếu đi đến chỗ Phật, cúi lạy dưới chân Phật rồi ngồi qua một bên. Các Tỳ-kheo niên thiếu cũng cúi lạy chân Phật, rồi ngồi qua một bên.</p>

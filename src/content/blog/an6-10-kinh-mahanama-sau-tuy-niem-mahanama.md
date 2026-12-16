@@ -76,8 +76,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú giữa các vị Thích-ca, tại Kapilavatthu, khu vườn Nigrodha. Rồi họ Thích Mahànàma đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, họ Thích Mahànàma bạch Thế Tôn:</p>
 <p class="viet">—Vị Thánh đệ tử này, bạch Thế Tôn, đã đi đến quả, đã liễu giải giáo pháp, đời sống gì vị ấy sống một cách sung mãn?</p>

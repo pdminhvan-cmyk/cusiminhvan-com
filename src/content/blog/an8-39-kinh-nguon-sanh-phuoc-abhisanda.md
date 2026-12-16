@@ -63,8 +63,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Này các Tỷ-kheo, có tám nguồn nước công đức này, là nguồn nước thiện, món ăn cho an lạc làm nhơn sanh Thiên, quả dị thục an lạc, đưa đến cõi trời, dẫn đến khả ái, khả hỷ, khả ý, hạnh phúc, an lạc. Thế nào là tám?</p>
 <p class="viet">Ở đây, này các Tỷ-kheo, Thánh đệ tử quy y Phật. Này các Tỷ-kheo, đây là nguồn nước công đức thứ nhất, là nguồn nước thiện … hạnh phúc, an lạc.</p>

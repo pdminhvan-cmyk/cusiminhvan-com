@@ -62,8 +62,8 @@ Tương đương truyện Khantivādī; lời nguyện độ người hại mìn
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 44: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 44: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
 <p class="viet">44- Thuở xưa, Bồ-tát lúc làm Phạm chí, tên là San-đề-hòa, sống tại núi đầm, ngồi thiền bên gốc cây, dùng trái rừng, nước suối làm đồ ăn thức uống. Tâm cấu nhiễm được gột sạch, ở chỗ vắng lặng, sáu căn rộng tỏ, biết được hết mọi thứ. Hương thơm trí tuệ tỏa lừng tám hướng và trên dưới. Mười phương các Đức Phật, Duyên giác, Ứng nghi, cùng Thánh chúng không ai là không khen ngợi. Phạm vương, Đế Thích, Tứ thiên vương, rồng biển, thần đất… sớm chiều cung kính chắp tay cúi đầu, vâng theo đúng cách, ủng hộ nước ấy, gió mưa thuận thời, ngũ cốc được mùa, độc hại tiêu trừ, tai ương diệt hết, vua tôi giàu thịnh.</p>
 <p class="viet">Vua nước này tên là Ca-lê vào núi săn bắn, đuổi theo hươu nai, tìm dấu chân chúng. Khi đi qua trước chỗ Bồ-tát, nhà vua hỏi đạo sĩ:</p>

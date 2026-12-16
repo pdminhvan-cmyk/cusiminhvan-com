@@ -63,8 +63,8 @@ Nụ cười của Đức Phật trong kinh luôn đi kèm một bài học về
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 65: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 65: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 65</div><div class="kinh-body">
 <p class="viet">65- Kinh Đức Phật Lấy Ba Việc Để Cười.</p>
 <p class="viet">Thuở xưa, Bồ-tát làm Thanh tín sĩ, quy mạng ba ngôi báu, nhân từ rộng khắp, quên mình cứu giúp quần sinh, giữ trong sạch không trộm cắp, bố thí đến cùng, trinh thuận không dâm dật, quán xét từ bỏ lòng dâm, đức tin giống bốn mùa, nặng như Tu-di, tuyệt không uống rượu, tôn trọng hiếu đạo, khuyến dụ người thân, tháng giêng giữ vẹn chay sáu ngày, tinh tấn không mệt mỏi. Sinh đời gặp Phật nên đức hạnh ngày một tăng thêm, rồi chứng được đạo quả Như Lai Vô Sở Trước Chánh Chân Giác Đạo Pháp Ngự Thiên Nhân sư, giáo hóa khắp chốn.</p>

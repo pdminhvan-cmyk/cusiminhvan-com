@@ -68,8 +68,8 @@ Bài kệ vẽ chân dung khá sắc nét của những người tu giả: "gi�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 13: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 13: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Dược Vương Đại Bồ tát và Ngài Đại Nhạo Thuyết Bồ tát Ma ha tát cùng chung với quyến thuộc hai muôn vị Bồ tát đều ở trước Phật nói lời thệ rằng:</p>
 <p class="viet">Cúi mong Đức Thế Tôn chớ lo, sau khi Phật diệt độ chúng con sẽ phụng trì đọc tụng nói kinh điển này, đời ác sau, chúng sanh căn lành càng ít, nhiều kẻ tăng thượng mạn tham lợi dưỡng cúng dường, thêm lớn căn chẳng lành, xa lìa đạo giải thoát, dầu khó có thể giáo hóa, chúng con sẽ khởi sức nhẫn lớn đọc tụng kinh này, thọ trì giải nói biên chép, dùng các món cúng dường cho đến chẳng tiếc thân mạng.</p>

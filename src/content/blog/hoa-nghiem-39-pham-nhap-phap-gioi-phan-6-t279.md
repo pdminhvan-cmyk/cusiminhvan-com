@@ -796,8 +796,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 66, 67)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 66, 67) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 66</div><div class="kinh-body">
 <p class="viet">Thiện Tài đi lần đến nước Ðằng Căn, tìm hỏi thành Phổ Môn. Dầu trải qua nhiều gian lao nhưng chẳng nệ nhọc, chỉ nhớ lời dạy của thiện tri thức, nguyện thường được thân cận để phụng thờ cúng dường, sách tấn chư căn lìa những phóng dật.</p>
 <p class="viet">Sau đó thiện Tài đến thành Phổ Môn, thấy trăm ngàn tụ lạc bao vây chung quanh. Tường thành cao nghiêm, đường sá rộng bằng.</p>

@@ -54,8 +54,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Này các Tỷ-kheo, có bốn hạng người có mặt, hiện hữu ở đời. Thế nào là bốn?</p>
 <p class="viet">Không hướng đến lợi mình, lợi người; hướng đến lợi người, không lợi mình; hướng đến lợi mình, không lợi người; hướng đến lợi mình và lợi người.</p>

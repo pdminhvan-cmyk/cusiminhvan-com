@@ -62,8 +62,8 @@ Truyện gần với tích khỉ và cá sấu quen thuộc; ở đây được 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 36: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 36: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36</div><div class="kinh-body">
 <p class="viet">36- Xưa, có Bồ-tát, trong vô số kiếp, anh em lo mua bán kiếm lời, nuôi dưỡng cha mẹ. Đi đến một nước khác, người anh bảo em đem châu báu dâng lên vua nước ấy. Nhà vua thấy người em vóc dáng đẹp đẽ nên mừng rỡ ưng ý, hứa gả công chúa cho. Kiếm được rất nhiều ngọc rồi, người em trở về nói lại với anh. Người anh tìm đến chỗ vua. Nhà vua thấy người anh dung mạo đường hoàng, nói năng hợp Thánh điển, hình tướng nho nhã khó ai bằng, nên càng mừng rỡ hơn, đổi ý đem công chúa hứa gả cho người anh. Người anh lòng nghĩ: “Anh của chồng như cha, em dâu như con! Ta với cô này có tình thân như cha con, há có chuyện thành vợ chồng được sao! Vua nước này ở địa vị nhân vương mà xử sự theo hành vi của loài cầm thú.</p>
 <p class="viet">Bèn dẫn em đi về. Công chúa lên đài cao nhìn theo nói:</p>

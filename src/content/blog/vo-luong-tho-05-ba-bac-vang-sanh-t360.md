@@ -119,8 +119,8 @@ Hai kinh gặp nhau ở một ý: **hướng tâm hằng ngày quyết định h
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 360</div><div class="kinh-body">
 <p class="han">佛說無量壽經卷下曹魏天竺三藏康僧鎧譯佛告阿難：「其有眾生生彼國者，皆悉住於正定之聚。所以者何？彼佛國中無諸邪聚及不定之聚，十方恒沙諸佛如來皆共讚歎無量壽佛威神功德不可思議。諸有眾生聞其名號信心歡喜，乃至一念，至心迴向願生彼國，即得往生住不退轉，唯除五逆、誹謗正法。」</p>
 <p class="han">佛告阿難：「十方世界諸天人民，其有至心願生彼國，凡有三輩。其上輩者，捨家棄欲而作沙門，發菩提心，一向專念無量壽佛，修諸功德願生彼國。此等眾生臨壽終時，無量壽佛與諸大眾現其人前，即隨彼佛往生其國，便於七寶華中自然化生，住不退轉，智慧勇猛，神通自在。是故，阿難！其有眾生欲於今世見無量壽佛，應發無上菩提之心，修行功德，願生彼國。」</p>

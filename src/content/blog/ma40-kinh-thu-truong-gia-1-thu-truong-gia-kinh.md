@@ -138,8 +138,8 @@ Ghi chú: ở đoạn mời Tỳ-kheo thọ thực, bản Việt HT. Thích Tu�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Môt thời Phật trú tại A-la-bệ Già-la, trong Hòa lâm.</p>
 <p class="viet">Bấy giờ Thủ Trưởng giả, cùng với năm trăm Đại trưởng giả đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên. Năm trăm Trưởng giả cũng cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên.</p>

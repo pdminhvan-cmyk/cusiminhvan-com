@@ -72,8 +72,8 @@ Kinh Pali đã có tiếng nói tương tự. Khi Ma vương chế giễu Tỳ-k
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 12: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 12: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Đức Phật bảo các vị Bồ tát và hàng trời, người, bốn chúng:</p>
 <p class="viet">Ta ở trong vô lượng kiếp về thời quá khứ cầu kinh Pháp Hoa không có lười mỏi. Trong nhiều kiếp thường làm vị quốc vương phát nguyện cầu đạo Vô thượng Bồ đề, lòng bất thối chuyển. Vì muốn đầy đủ Lục độ Ba la mật nên siêng làm việc bố thí lòng không lẫn tiếc, bố thí voi, ngựa, bảy báu, nước thành, vợ, con, tôi tớ, bạn bè, cho đến đầu, mắt, tủy, óc, thân, thịt, tay, chân, chẳng tiếc thân mạng.</p>

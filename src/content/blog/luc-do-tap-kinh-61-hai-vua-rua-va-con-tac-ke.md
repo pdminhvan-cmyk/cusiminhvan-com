@@ -63,8 +63,8 @@ Nhìn thấy dấu hiệu nhỏ và hành động kịp thời cũng là tinh t�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 61: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 61: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 61</div><div class="kinh-body">
 <p class="viet">61-Bồ-tát thuở xưa thân làm vua rùa, ngày đêm tinh tấn nghĩ ra các phương tiện lành để khiến cho thần tánh của chúng sinh được trở về với bản thể không. Lại có một vua rùa khác, cũng cùng ở nơi rừng sâu này, hằng ngày đều thấy những con tắc kè leo lên cây rồi lao mình xuống. Như thế thật là không yên. Bồ-tát dự đoán, nói:</p>
 <p class="viet">-Đây là hiện tượng sẽ nguy hại đến thân mạng, chúng ta phải sớm tránh xa là tốt.</p>

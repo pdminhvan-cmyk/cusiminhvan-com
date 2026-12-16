@@ -107,8 +107,8 @@ So sánh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Duy Lực) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Duy Lực) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Duy Lực</div><div class="kinh-body">
 <p class="viet">- Cúi xin Thế Tôn vì chúng con nói công đức và tội lỗi của người ăn thịt và không ăn thịt. Con và các Bồ Tát nơi hiện tại vị lai sẽ vì những chúng sanh ham thích ăn thịt phân biệt thuyết pháp, khiến họ hướng về từ tâm. Đắc Từ Tâm rồi, đối với các Trụ Địa phiền não, thanh tịnh thấu hiểu, chóng đắc Cứu Cánh Vô Thượng Bồ Đề. Thanh Văn, Duyên Giác nơi Địa tự chứng ngưng nghĩ đã rồi, cũng được tiến lên mau thành Vô Thượng Bồ Đề. Bọn ngoại đạo tác ác lập luận, chấp kiến đoạn thường, điên đảo so đo, còn có Pháp Giá ( như Giá Giới của Phật ) không cho ăn thịt, huống là Như Lai thành tựu chánh pháp, cứu hộ thế gian mà ăn thịt ư?</p>
 <p class="viet">Phật bảo Đại Huệ :</p>

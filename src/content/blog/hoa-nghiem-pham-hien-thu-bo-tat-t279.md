@@ -1048,8 +1048,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 14, 15)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 14, 15) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 14</div><div class="kinh-body">
 <p class="viet">Ði nhiễu tháp Phật, nên nguyện chúng sanh, tu hành không trái, thành nhứt thiết trí.</p>
 <p class="viet">Nhiễu tháp ba vòng, nên nguyện chúng sanh, siêng cầu Phật đạo, lòng không biếng trễ.</p>

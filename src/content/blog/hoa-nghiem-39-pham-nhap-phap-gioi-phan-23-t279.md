@@ -514,8 +514,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 80)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 80) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 80</div><div class="kinh-body">
 <p class="viet">Bấy giờ Văn Thù Sư Lợi Bồ Tát từ xa đưa tay hữu qua khỏi một trăm mười do tuần áp trên đầu Thiện Tài mà nói rằng :</p>
 <p class="viet">Lành thay ! lành thay ! Nầy Thiện nam tử ! nếu rời tín căn thời tâm yếu kém, lo sợ an năn công hạnh chẳng tròn đủ, thối thất tinh cần, nơi một thiện căn sanh lòng trụ trước, với chút ít công đức đã cho là đủ. chẳng thể phát khởi hạnh nguyện, chẳng được Thiện tri thức nhiếp thọ, chẳng được Như Lai ức niệm, Chẳng biết được pháp tánh như vậy, lý thú như vậy, pháp môn như vậy, công hạnh như vậy, cảnh giới như vậy, đều không thể biết khắp, biết nhiều, tột nguồn đáy, hiểu rõ, xu nhập giải thoát, phân biệt, chứng biết, chứng đắc, tất cả điều trên đây đều không thể được.</p>

@@ -65,8 +65,8 @@ Một chuyện rất ngắn về liêm chính trong công việc làm thuê.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 34: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 34: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34</div><div class="kinh-body">
 <p class="viet">34- Thuở xưa, Bồ-tát giữ giới ở ẩn, không chuộng nẻo vinh hoa, nương náu nơi nhà giàu làm người giữ nghĩa địa cho họ. Nếu có ai đến chôn cất, ngài liền ra sức giúp đỡ, tang chủ cảm động, đem của báu biếu cho. Có được ít nhiều đều đem nộp lại cho chủ. Nhà giàu nói:</p>
 <p class="viet">-Ông ra sức mới có được của báu này, sao lại đem đưa cho ta?</p>

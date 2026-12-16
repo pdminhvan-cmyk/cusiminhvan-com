@@ -63,8 +63,8 @@ Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Ph�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 29: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 29: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 29</div><div class="kinh-body">
 <p class="viet">29- Thuở xưa, Bồ-tát làm vua Oanh vũ, thường vâng theo lời Phật dạy, quy mạng ba ngôi báu. Khi phải chết thì chết không hề phạm mười điều ác, đem lòng Từ giáo hóa, luôn lấy sáu độ làm đầu.</p>
 <p class="viet">Bây giờ, quốc vương thích ăn thịt chim Oanh vũ, thợ săn tranh nhau tìm bắt, thấy đàn chim ấy, họ dùng lưới chăng bắt sạch hết chúng, đem dâng cho thái quan. Người lo việc giết thịt thâu nhận, con nào béo liền làm thịt nâu thức ăn dâng vua. Vua Oanh vũ thầm nghĩ:</p>

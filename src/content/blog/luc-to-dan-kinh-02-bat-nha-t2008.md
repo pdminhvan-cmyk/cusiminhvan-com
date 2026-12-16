@@ -143,8 +143,8 @@ Phẩm thứ hai là bài pháp chính của Lục Tổ tại chùa Đại Phạ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 2: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 2: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 2</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ HAI: BÁT-NH&Atilde;</p>
 <p class="viet">Ngày khác, Vi Sử quân thưa thỉnh, Tổ đăng tòa bảo đại chúng: “Tất cả nên tịnh tâm niệm Ma-ha Bát-nhã Ba-la-mật-đa.” Lại bảo: “Này Thiện tri thức, trí Bát-nhã Bồ-đề, người đời vốn tự có, chỉ nhân vì tâm mê không thể tự ngộ, phải nhờ đến Đại thiện tri thức chỉ đường mới thấy được tánh. Phải biết người ngu, người trí Phật tánh vốn không có khác, chỉ duyên mê ngộ không đồng, nên có ngu có trí. Nay tôi vì nói pháp Ma-ha Bát-nhã Ba-la-mật, khiến cho các ông, mỗi người được trí tuệ, nên chí tâm lắng nghe, tôi vì các ông mà nói. Này Thiện tri thức, người đời trọn ngày miệng tụng Bát-nhã nhưng không biết tự tánh Bát-nhã ví như nói ăn mà không no, miệng chỉ nói Không, muôn kiếp chẳng được thấy tánh, trọn không có ích. Này Thiện tri thức, Ma-ha Bát-nhã Ba-la-mật là tiếng Phạn, Trung Hoa dịch là Đại Trí Tuệ Đến Bờ Kia, nó phải là hành nơi tâm, không phải tụng ở miệng. Miệng tụng mà tâm chẳng hành như huyễn như hóa, như sương, như điện. Miệng niệm mà tâm hành ắt tâm và miệng hợp nhau, bản tánh là Phật, lìa tánh không riêng có Phật.</p>

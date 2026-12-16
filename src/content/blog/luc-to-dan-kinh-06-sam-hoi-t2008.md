@@ -161,8 +161,8 @@ Phẩm thứ sáu chuyển các nghi thức quen thuộc (dâng hương, sám h�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 6: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 6: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 6</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ SÁU: SÁM HỐI</p>
 <p class="viet">Khi ấy Tổ thấy sĩ thứ bốn phương từ Quảng Châu, Thiều Châu đua nhau đến trong núi nghe pháp, Tổ mới đăng tòa bảo chúng: “Đến đây, các Thiện tri thức, tánh này phải từ trong tự tánh mà khởi, trong tất cả thời, mỗi niệm tự tịnh tâm kia, tự tu, tự hành, thấy Pháp thân của mình, thấy tâm Phật của mình, tự độ, tự giới mới được, không nhờ đến đây. Đã từ xa đến, một hội ở đây đều cùng có duyên, nay có thể mỗi vị quì gối, trước tôi vì truyền cho Tự Tánh Ngũ phần Pháp thân hương, kế đó là trao Vô tướng sám hối.”</p>

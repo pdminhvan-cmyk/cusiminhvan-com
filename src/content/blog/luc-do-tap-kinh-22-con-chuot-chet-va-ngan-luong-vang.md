@@ -64,8 +64,8 @@ Vốn quý nhất là chí và cách dùng của; lời dạy đúng gặp ngư�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 22: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 22: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22</div><div class="kinh-body">
 <p class="viet">22- Thuở xưa, Bồ-tát là một nhà giàu có, tích chứa của báu ngang với kho tàng cả nước, thường ưa cứu giúp kẻ bần cùng, bố thí cho khắp chúng sinh, nhận tất cả muôn loài nương nhờ như biển cả nhận các dòng sông.</p>
 <p class="viet">Bấy giờ có đứa con người bạn, do hành động phóng đãng, nên cửa nhà tiêu tan. Người nhà giàu thương xót dạy:</p>

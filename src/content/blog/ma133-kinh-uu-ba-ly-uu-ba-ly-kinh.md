@@ -390,8 +390,8 @@ Ngay khi Ưu-ba-ly nói pháp ấy, ông **xa lìa trần cấu, con mắt pháp
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại Na-nan-đà, trong vườn xoài Ba-bà-ly.</p>
 <p class="viet">Lúc bấy giờ có người Ni-kiền là Trường Khổ Hạnh sau giờ ăn trưa, ung dung đi đến chỗ Phật, và sau khi chào hỏi, ngồi xuống một bên.</p>

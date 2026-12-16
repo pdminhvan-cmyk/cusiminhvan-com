@@ -81,8 +81,8 @@ Chuỗi thí dụ "như lạnh được lửa, như con gặp mẹ, như qua sô
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 23: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 23: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Ngài Tú Vương Hoa Bồ tát bạch Phật rằng:</p>
 <p class="viet">Thế Tôn! Ngài Dược Vương Bồ tát dạo đi nơi cõi Ta Bà như thế nào?</p>

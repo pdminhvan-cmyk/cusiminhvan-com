@@ -89,8 +89,8 @@ Câu "Phật là cội gốc của chánh pháp, là nơi nương tựa của ch
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T12 no. 353</div><div class="kinh-body">
 <p class="han">「世尊！我從今日乃至菩提，於所受戒不起犯心。</p>
 <p class="han">「世尊！我從今日乃至菩提，於諸尊長不起慢心。</p>

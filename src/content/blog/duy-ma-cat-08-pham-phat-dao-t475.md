@@ -86,8 +86,8 @@ Bốn câu kệ ngắn này tóm cả phẩm: "trong lửa sanh hoa sen" là đi
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 8 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 8 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 8</div><div class="kinh-body">
 <p class="han">維摩詰所說經佛道品第八</p>
 <p class="han">爾時文殊師利問維摩詰言：「菩薩云何通達佛道？」</p>

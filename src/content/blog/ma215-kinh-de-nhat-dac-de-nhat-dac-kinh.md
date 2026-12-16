@@ -98,8 +98,8 @@ Bản Taishō trong CBETA chèn sau chỗ này một đoạn ngắn về ba phá
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 215</div><div class="kinh-body">
 <p class="han">（二一五）第一得經我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
 <p class="han">爾時，世尊告諸比丘：「若拘薩羅王波斯匿所有境界，教令所及，彼中拘薩羅王波斯匿最為第一。拘薩羅王波斯匿者，變易有異，多聞聖弟子如是觀則厭彼，厭彼已，尚不欲第一，況復下賤？所謂日月境界，光明所照，所照諸方，謂千世界。此千世界，有千日、千月、千弗于逮、千閻浮洲、千拘陀尼洲、千欝單越洲、千須彌山、千四大王天、千四天王子、千三十三天、千釋天因陀羅、千焰摩天、千須焰摩天子，千兜率哆天、千兜率哆天子，千化樂天、千善化樂天子、千他化樂天、千自在天子，千梵世界及千別梵。彼中有一梵大梵，富祐作化尊，造眾生父，已有當有。彼大梵者，變易有異。多聞聖弟子如是觀則厭彼，厭彼已，尚不欲第一，況復下賤？後時此世敗壞，此世敗壞時，眾生生晃昱天中。彼中有色乘意生，具足一切，支節不減，諸根不壞，以喜為食，形色清淨，自身光照，飛乘虛空，住彼久遠。晃昱天者，變易有異。多聞聖弟子如是觀則厭彼，厭彼已，尚不欲第一，況復下賤？</p>

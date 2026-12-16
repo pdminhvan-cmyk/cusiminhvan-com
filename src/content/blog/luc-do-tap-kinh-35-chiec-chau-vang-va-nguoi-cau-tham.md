@@ -64,8 +64,8 @@ Giới không nói dối và không gian lận trong buôn bán, kể bằng m�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 35: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 35: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 35</div><div class="kinh-body">
 <p class="viet">35-Thuở xưa, Bồ-tát, thân làm người phàm, quy mạng ba ngôi báu, giữ giới không thiếu sót, cùng người cậu đi buôn bán để nuôithân. Họ đến một nước xa lạ kia, người cậu qua sông trước, nghỉ tạm ở nhà một người mẹ góa. Trong nhà có một cô gái nhỏ, thưa với mẹ:</p>
 <p class="viet">-Sau nhà có cái chậu rửa, có thể đem đổi cho người lái buôn để lấy ngọc trắng.</p>

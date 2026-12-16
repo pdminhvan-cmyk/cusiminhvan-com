@@ -597,8 +597,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 23, 24)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 23, 24) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 23</div><div class="kinh-body">
 <p class="viet">Sẽ diễn thuyết pháp gì? Chính là diễn nói Thập hồi hướng của chư Bồ Tát vậy.</p>
 <p class="viet">Thiện Nam Tử! Ông nên thừa thần lực của Phật mà diễn pháp ấy, vì để được Phật hộ niệm, vì an trụ nhà Phật, vì thêm lớn công đức xuất thế, vì được đà la ni quang minh, vì nhập Phật pháp vô ngại, vì đại quang chiếu khắp pháp giới, vì họp pháp thanh tịnh không lỗi, vì trụ cảnh giới trí quảng đại, vì được pháp quang vô ngại.</p>

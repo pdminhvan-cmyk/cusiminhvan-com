@@ -122,8 +122,8 @@ A-di-na đáp rằng thầy mình nói lúc nào cũng biết thấy không chư
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trú tại Đông viên, giảng đường Lộc tử mẫu.</p>
 <p class="viet">Bấy giờ, vào lúc xế chiều, Đức Thế Tôn từ tĩnh tọa đứng dậy, bước xuống giảng đường, đi kinh hành trên khoảng đất trống, trong bóng mát của giảng đường và thuyết giảng rộng rãi về pháp thậm thâm vi diệu cho các Tỳ-kheo nghe.</p>

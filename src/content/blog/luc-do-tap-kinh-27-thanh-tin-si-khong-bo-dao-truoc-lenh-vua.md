@@ -63,8 +63,8 @@ Mở đầu chương Giới: giữ giới là giữ điều mình tin đúng khi
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 27: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 27: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 4) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
 <p class="viet">27- Thuở xưa, Bồ-tát làm Thanh tín sĩ. Vua của đất nước ấy làm điều chân chánh, khuyên dặn các quan và dân chúng biết đến ba ngôi báu. Ai giữ giới, ăn chay thì được tha thuế má, miễn sưu dịch. Dân chúng lớn nhỏ đều thấy vua chuộng hiền đức, nên phần nhiều giả lương thiện mà âm thầm làm điều tà vạy. Nhà vua dùng giới luật của Phật để xem xét tiết tháo nơi dân chúng, thấy lắm kẻ chỉ tốt bề ngoài mà trong lòng thì xấu, trái với sự giáo hóa trong sạch của Phật. Nhà vua liền giả vờ xuống sắc lệnh:</p>
 <p class="viet">-Ai dám tôn trọng đạo Phật thì bị tội chết bêu chợ.</p>

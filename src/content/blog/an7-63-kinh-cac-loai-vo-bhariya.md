@@ -63,8 +63,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở Sàvavatthì, tại Jetavana, khu vườn ông Anàthapindika. Rồi Thế Tôn đắp y, vào buổi sáng, cầm y bát, đi đến trú xứ của Anàthapindika; sau khi đến, ngồi xuống trên chỗ đã soạn sẵn. Lúc bấy giờ, trong trú xứ của gia chủ Anàthapindika có nhiều người nói cao tiếng, nói lớn tiếng. Rồi Anàthapindika đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi một bên. Thế Tôn nói với gia chủ Anàthapindika đang ngồi xuống một bên:</p>
 <p class="viet">—Này Gia chủ, vì sao trong nhà của Ông lại có nhiều người nói cao tiếng, nói lớn tiếng như những người đánh cá đang giành giựt cá?</p>

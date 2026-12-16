@@ -647,8 +647,8 @@ Giống nhau ở khung lớn (Kosambī tranh cãi → Phật ra đi → Bhagu �
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại Câu-xá-di, trong vườn Cù-sư-la. Bấy giờ các Tỳ-kheo ở Câu-xá-di đã nhiều lần cãi vã nhau. Do đó Đức Thế Tôn bảo các Tỳ-kheo ở Câu-xá-di rằng:</p>
 <p class="viet">“Này các Tỳ-kheo, các ngươi chớ cãi vã nhau. Vì sao?</p>

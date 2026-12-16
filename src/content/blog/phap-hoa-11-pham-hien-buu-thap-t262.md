@@ -73,8 +73,8 @@ Phần kệ cuối phẩm (không trích ở đây) nêu một loạt "việc d�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 11: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 11: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, trước Phật có tháp bằng bảy báu, cao năm trăm do tuần, ngang rộng hai trăm năm mươi do tuần, từ dưới đất nổi lên trụ ở giửa hư không; các món vật báu trau giồi, năm nghìn bao lơn, nghìn muôn phòng nhà, vô số tràng phan để nghiêm sức đó, chuỗi ngọc báu rủ xuống, muôn nghìn linh báu treo trên tháp. Bốn mặt đều thoảng đưa ra mùi hương gỗ ly cấu chiên đàn khắp cùng cả cõi nước.</p>
 <p class="viet">Các phan lọng đều dùng bảy thứ báu, vàng, bạc, lưu ly, xà cừ, mã não, trân châu và mai khôi hợp lại thành, cao đến ngang cung trời Tứ Thiên vương, trời Đao Lợi rưới hoa Mạn đà la cúng dường tháp báu.</p>

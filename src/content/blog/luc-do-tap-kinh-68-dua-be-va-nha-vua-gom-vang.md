@@ -62,8 +62,8 @@ Sự can đảm và trí khôn của một đứa trẻ trước quyền lực v
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 68: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 68: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 68</div><div class="kinh-body">
 <p class="viet">68- Thuở xưa, có Bồ-tát làm con một người mẹ góa, sớm tìm đến chùa, bỏ tà, chuộng chân, đảnh lễ Sa-môn, thọ nhận sự thần hóa của Đức Phật, sáng học hỏi, chiều lo tu tập. Bình minh, mặt trời mọc, tìm hiểu các kinh, những gương Hiền thánh, hiếu hạnh xưa luôn tinh thành ngưỡng mộ, như người đói mơ thấy được ăn. Nước của Bồ-tát sống có quốc vương vô đạo, tham tài, trọng sắc, bạc đãi người hiền, khinh rẻ dân chúng. Nhà vua nhớ đến vô thường, nên tự nghĩ:</p>
 <p class="viet">-Ta làm những việc bất thiện thì chết sẽ vào ngục Thái sơn thôi! Sao ta không tích tụ vàng để dâng cho vua ngục Thái sơn?</p>

@@ -356,8 +356,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 37, 38)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 37, 38) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 37</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! mười môn ba la mật này, trong mỗi niệm Bồ Tát đều đã đầy đủ .</p>
 <p class="viet">Cũng vậy, bốn nhiếp pháp, bốn pháp trì, ba mươi bảy phẩm trợ đạo, ba môn giải thoát, lược nói nhẫn đến tất cả pháp Bồ đề phần, trong mỗi niệm, Bồ Tát này đều viên mãn cả.</p>

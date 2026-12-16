@@ -59,8 +59,8 @@ Núi Tu-di vào hạt cải mà hạt cải không lớn ra, núi không nhỏ l
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 6 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 6 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 6</div><div class="kinh-body">
 <p class="han">維摩詰所說經不思議品第六</p>
 <p class="han">爾時舍利弗見此室中無有床座，作是念：「斯諸菩薩、大弟子眾，當於何坐？」</p>

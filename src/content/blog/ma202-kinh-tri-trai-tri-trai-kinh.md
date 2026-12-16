@@ -134,8 +134,8 @@ Bảy chi còn lại cùng khuôn: xa lìa lấy của không cho, phi phạm h�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trụ trong Đông viên, Lộc tử mẫu giảng đường.</p>
 <p class="viet">Bấy giờ Lộc Tử Mẫu Tì-xá-khư, vào lúc sáng sớm, tắm gội, mặc chiếc áo trắng tinh, dẫn các con dâu với đoàn tùy tùng vây quanh đi đến chỗ Phật. Cúi đầu làm lễ, rồi đứng sang một bên, Thế Tôn hỏi:</p>

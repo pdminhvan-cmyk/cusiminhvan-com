@@ -68,8 +68,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Rồi Kesi, người đánh xe điều phục ngựa đi đến Thế tôn, sau khi đến, đảnh lễ Thế tôn rồi ngồi xuống một bên. Thế tôn nói với Kesi, người đánh xe điều phục ngựa đang ngồi một bên:</p>
 <p class="viet">—Này Kesi, Ông là người đánh xe điều phục ngựa, có chế ngự. Và này Kesi, Ông nhiếp phục ngựa như thế nào?</p>

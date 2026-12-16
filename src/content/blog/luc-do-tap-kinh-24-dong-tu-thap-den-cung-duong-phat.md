@@ -63,8 +63,8 @@ Việc không ai nhận có khi là việc quý nhất; truyện cũng nối v�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 24: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 24: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24</div><div class="kinh-body">
 <p class="viet">24- Thuở xưa, Bồ-tát có thời làm Phạm chí, thông tỏ kinh luật, được người cả nước tôn làm thầy. Phạm chí có năm trăm người đệ tử, đều là những kẻ đức độ, nho nhã, ưa bố thí như tự giữ gìn bản thân mình.</p>
 <p class="viet">Đời bây giờ có Đức Phật hiệu là Tiệp Như Lai Vô Sở Trước Chánh Chân Tôn Tối Chánh Giác dẫn đường cho ba cõi, thần trở về nơi gốc không. Bồ-tát gặp Đức Phật, mừng rỡ tự quy y, thỉnh Phật và chúng Tăng lưu lại nhà bảy ngày, dùng lễ cúng dường. Các đệ tử của Phạm chí tranh nhau làm chủ từng việc. Có một người tuổi nhỏ, thầy bảo đi về mà không về, trở lại xin làm việcThầy nói:</p>

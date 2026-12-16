@@ -65,8 +65,8 @@ Ngủ nghỉ là một trong năm triền cái; tinh tấn là tỉnh thức.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 64: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 64: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 64</div><div class="kinh-body">
 <p class="viet">64- Đức Phật Thuyết Giảng Kinh Vua Ong Mật.</p>
 <p class="viet">Nghe như vầy:</p>

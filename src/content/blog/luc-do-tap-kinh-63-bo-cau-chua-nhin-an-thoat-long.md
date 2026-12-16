@@ -62,8 +62,8 @@ Gần với truyện 29; lặp mô-típ để nhấn mạnh giữ giới với m
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 63: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 63: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 63</div><div class="kinh-body">
 <p class="viet">63-Bồ-tát thuở xưa, thân làm vua bồ câu, cả đàn có năm trăm con, bay lượn đến nơi vườn vua để kiếm ăn. Nhà vua trông thấy chúng nên ra lệnh cho người chăn nuôi chăng lưới bắt hết, lớn nhỏ không sót con nào, đem nhốt chúng vào lồng, nuôi bằng gạo ngon, con nào béo lên thì thái quan đem làm món ăn dâng vua. Bồ câu chúa bị bắt thì một lòng niệm Phật, ăn năn lỗi lầm, dấy lên lòng Từ, nguyện xin cho chúng sinh bị bắt được giải thoát, chóng xa lìa tám nạn, không bị như mình hôm nay. Rồi bồ câu chúa bảo các bồ câu kia:</p>
 <p class="viet">-Các giới của kinh Phật, tham là đầu mối. Tham để được vinh hoa, như người đói được uống thứ nước độc, niềm vui đắc chí kia chỉ mau như chớp, còn các khốn khổ mà mình phải chịu thì đến hàng ức đời. Các ngươi bỏ ăn thì thân mạng toàn vẹn vậy.</p>

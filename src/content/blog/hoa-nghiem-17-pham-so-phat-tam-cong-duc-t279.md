@@ -654,8 +654,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 17)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 17) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 17</div><div class="kinh-body">
 <p class="viet">Tuy nhiên, thừa oai thần của Ðức Phật, tôi sẽ nói cho ông.</p>
 <p class="viet">Này Phật tử! Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong vô số thế giới ở mười phương trọn một kiếp; rồi sau đó dạy họ thọ trì ngũ giới thanh tịnh. Cứ theo ý ông, công đức của người này nhiều chăng?</p>

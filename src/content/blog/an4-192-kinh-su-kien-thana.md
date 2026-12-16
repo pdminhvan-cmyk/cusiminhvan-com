@@ -87,8 +87,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">—Này các Tỷ-kheo, có bốn trường hợp này, cần phải được hiểu với bốn trường hợp. Thế nào là bốn?</p>
 <p class="viet">Này các Tỷ-kheo, với cộng trú, giới cần phải được hiểu biết, như vậy, trong một thời gian dài, không thể khác được, có tác ý, không có không tác ý, với trí tuệ, không phải với liệt tuệ.</p>

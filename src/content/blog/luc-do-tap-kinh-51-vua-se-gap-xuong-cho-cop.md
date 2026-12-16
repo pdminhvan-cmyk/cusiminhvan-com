@@ -63,8 +63,8 @@ Tương đương truyện Javasakuṇa; giúp người không có nghĩa là ng�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 51: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 51: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 5) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 51</div><div class="kinh-body">
 <p class="viet">51- Kinh Vua sẻ.</p>
 <p class="viet">Thuở xưa, Bồ-tát thân làm vua sẻ, lòng Từ luôn cứu giúp chúne sinh, hơn cả mẹ hiền thương các con gian khổ, thân sơ bình đẳng, thây người thọ nhận đạo pháp thì vui mừng như chính mình làm được, thương yêu nuôi dưỡng muôn loài như tự chăm sóc vết thương nơi thân mình.</p>

@@ -493,8 +493,8 @@ Các mục kinh liệt kê (theo bản Việt):
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 44)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 44) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 44</div><div class="kinh-body">
 <p class="viet">Chư Phật tử! Ðây là mười thứ thần thông của đại Bồ Tát. Nếu đại Bồ Tát trụ thần thông nầy, đều được tất cả tam thế trí thần thông vô ngại.</p>
 <p class="viet">29. PHẨM THẬP NHẪN THỨ HAI MƯƠI CHÍN</p>

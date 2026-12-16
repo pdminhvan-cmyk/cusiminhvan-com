@@ -123,8 +123,8 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 65</div><div class="kinh-body">
 <p class="han">（六五）烏鳥喻經中阿含王相應品第一（有七經第二日誦名小土城有四品半合有五十二經）</p>
 <p class="han">中阿含經卷第十三東晉罽賓三藏瞿曇僧伽提婆譯烏鳥喻、說本天［木＊奈］林、善見</p>

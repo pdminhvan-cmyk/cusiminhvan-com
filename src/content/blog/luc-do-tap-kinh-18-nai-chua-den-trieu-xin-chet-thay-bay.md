@@ -63,8 +63,8 @@ Người dẫn đầu nhận trách nhiệm trước tiên; lòng thương của
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 18: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 18: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
 <p class="viet">18- Thuở xưa, Bồ-tát làm thân nai chúa, thân hình cao lớn, lông có năm màu, móng sừng đẹp lạ, hàng ngàn nai khác phục tùng đi theo từng bầy.</p>
 <p class="viet">Một hôm, quốc vương nước ấy đi săn, bầy nai bị phân tán, con thì lao vào hang núi, con thì rớt xuống vực sâu, húc vào cây, đâm vào gai, da nát xương gãy, tử thương và bị giết không ít. Nai chúa thây thế, nghẹn ngào nghĩ: “Ta là trưởng đàn, đáng lẽ phải sáng suốt chọn đường đất mà đi kiếm ăn. Chỉ vì cỏ non mà quanh quẩn ở đây, làm cho lũ nhỏ bị tiêu tán, lỗi này tại ta”. Rồi nai chúa theo đường tắt, tự đi vào thành. Người trong nước thấy nó đều nói:</p>

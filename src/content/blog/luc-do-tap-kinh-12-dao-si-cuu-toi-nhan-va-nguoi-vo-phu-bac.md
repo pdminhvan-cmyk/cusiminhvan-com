@@ -64,8 +64,8 @@ Lòng thương không đòi người được cứu phải biết ơn; nhân qu�
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 12: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 2)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 12: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 2) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
 <p class="viet">12- Kinh vua nước Ba-la-nại.</p>
 <p class="viet">Xưa kia, thái tử của vua nước Ba-la-nại, tên là Ca-lan, có hai anh em. Khi vua cha qua đời, anh em nhường cho nhau, không chịu lên ngôi. Người anh đem vợ trốn vào trong núi học đạo, đến ngụ bên bờ sông.</p>

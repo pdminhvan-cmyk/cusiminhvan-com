@@ -71,8 +71,8 @@ Tôn giả Xá-lợi-phất hỏi một câu rất bình thường: ông từ đ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 12 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 12 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 12</div><div class="kinh-body">
 <p class="han">維摩詰所說經見阿閦佛品第十二</p>
 <p class="han">爾時世尊問維摩詰：「汝欲見如來，為以何等觀如來乎？」</p>

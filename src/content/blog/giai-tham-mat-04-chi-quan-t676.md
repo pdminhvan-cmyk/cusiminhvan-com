@@ -140,8 +140,8 @@ So sánh:
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Quang) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Quang</div><div class="kinh-body">
 <p class="viet">Vào lúc bấy giờ đại bồ tát Từ thị thưa Phật: bạch đức Thế tôn, trong Đại thừa, các vị Bồ tát y cứ vào chỗ nào và trú ở vào chỗ nào mà tu tập chỉ quán? Đức Thế tôn dạy đại bồ tát Từ thị: Thiện nam tử, hãy nhận thức rằng, trong Đại thừa, các vị Bồ tát tu tập chỉ quán thì lấy giáo pháp của Như lai thiết lập mà làm chỗ y cứ, lấy sự không bỏ mất tâm nguyện vô thượng bồ đề mà làm chỗ trú ở.</p>
 <p class="viet">Nói Sở Duyên Của Chỉ Quán</p>

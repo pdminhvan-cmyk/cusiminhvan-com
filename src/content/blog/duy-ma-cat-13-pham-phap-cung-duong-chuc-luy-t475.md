@@ -98,8 +98,8 @@ Kinh kết bằng hai tên: "Duy-ma-cật sở thuyết" và "Pháp môn giải 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 13 và 14 (CBETA T475, bản dịch Cưu-ma-la-thập)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn Hán văn phẩm 13 và 14 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 13</div><div class="kinh-body">
 <p class="han">維摩詰所說經法供養品第十三</p>
 <p class="han">爾時釋提桓因於大眾中白佛言：「世尊！我雖從佛及文殊師利聞百千經，未曾聞此不可思議、自在神通、決定實相經典。如我解佛所說義趣，若有眾生聞是經法，信解、受持、讀誦之者，必得是法不疑，何況如說修行？斯人即為閉眾惡趣開諸善門，常為諸佛之所護念；降伏外學，摧滅魔怨；修治菩提，安處道場；履踐如來所行之跡。世尊！若有受持讀誦、如說修行者，我當與諸眷屬供養給事；所在聚落城邑、山林曠野有是經處，我亦與諸眷屬聽受法故，共到其所；其未信者，當令生信，其已信者，當為作護。」</p>

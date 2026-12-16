@@ -107,8 +107,8 @@ Phật không bàn chuyện ai đúng ai sai. Ngài kể chuyện cây Thiện t
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ, Tôn giả Đàm-di, vị tôn trưởng địa phương làm chủ Phật-đồ, được mọi người tôn sùng, tánh tình hung bạo, nóng nảy, rất cộc cằn thô lỗ, hay mắng nhiếc các vị Tỳ-kheo. Vì vậy, các vị Tỳ-kheo địa phương đều bỏ đi, không muốn sống ở đó. Các Ưu-bà-tắc địa phương thấy các vị Tỳ-kheo địa phương đều bỏ đi, không muốn ở đó, liền nghĩ rằng: “Các vị Tỳ-kheo địa phương này vì sao lại bỏ đi, không muốn sống ở đây?” Rồi các vị Ưu-bà-tắc địa phương nghe được rằng: “Tôn giả Đàm-di, vị tôn trưởng địa phương, làm chủ Phật-đồ, được mọi người tôn sùng, mà tánh tình hung bạo, nóng nảy, rất cộc cằn thô lỗ, hay mắng nhiếc các Tỳ-kheo. Vì vậy các Tỳ-kheo địa phương đều bỏ đi, không muốn sống ở đó.”</p>

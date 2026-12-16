@@ -69,8 +69,8 @@ Bố thí đi kèm khổ đau thật cho cả gia đình; kinh không né tránh
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 6: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 6: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 1) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
 <p class="viet">6- Thuở xưa, có vị Bồ-tát làm đại quốc vương, dùng lòng nhân từ trị dân, quên mình giúp người. Hàng tháng vua đi tuần, gặp kẻ nghèo thiếu thì cứu giúp, kẻ cô quả bệnh tật thì cho thuốc thang, cơm cháo. Mỗi lần đi tuần thú thì lệnh cho xe chở theo sau nào châu báu, quần áo, thuốc men… Hễ gặp người chết thì lo chôn cất, thấy dân chúng nghèo thì tự trách lỗi mình:</p>
 <p class="viet">-Vua thiếu đức nên dân phải khổ. Vua giàu nhân đức thì dân đầy đủ ấm no. Nay dân nghèo tức ta nghèo.</p>

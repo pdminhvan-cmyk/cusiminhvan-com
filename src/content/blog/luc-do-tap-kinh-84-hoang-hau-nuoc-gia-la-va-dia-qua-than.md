@@ -65,8 +65,8 @@ Tương đương truyện Kusa; trí tuệ và đức hạnh quý hơn dung mạ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 84: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 84: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 8) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 8, chuyện 84</div><div class="kinh-body">
 <p class="viet">84- Kinh Vua Nước Già-La.</p>
 <p class="viet">Thuở xưa, vua nước Già-la, vì người chánh hậu không con nối dối, nên rất buồn rầu, ra lệnh:</p>

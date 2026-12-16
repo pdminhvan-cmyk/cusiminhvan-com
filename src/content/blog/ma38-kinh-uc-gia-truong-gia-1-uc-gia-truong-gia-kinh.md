@@ -112,8 +112,8 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại Tì-xá-li, trong Đại lâm.</p>
 <p class="viet">Bấy giờ Trưởng giả Úc-già, chỉ có một số phụ nữ theo hầu hạ và ông đang ở trước các phụ nữ ấy, từ Tì-xá-li ra đi, đến khoảng giữa Đại lâm và Tì-xá-li, chỉ để hoan lạc với các kỹ nữ, như vị quốc vương.</p>

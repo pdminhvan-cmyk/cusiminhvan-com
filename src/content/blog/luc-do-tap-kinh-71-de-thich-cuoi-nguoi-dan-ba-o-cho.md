@@ -63,8 +63,8 @@ Một truyện có tính hài hước nhẹ, nói về sự mù quáng trước 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 71: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 71: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 6) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 6, chuyện 71</div><div class="kinh-body">
 <p class="viet">71- Kinh Di-lặc Làm Thân Nữ Nhân.</p>
 <p class="viet">Thuở xưa có vị Bồ-tát làm trời Đế Thích, ngôi vị sang quý cao tột, nhưng chí vẫn nhớ về vô thường, khổ, không, vô ngã. Ngồi thì tư duy, đi thì giáo hóa, thương xót người ngu, yêu mến kẻ trí, đem trí tuệ dạy bảo, tinh tấn không ngừng nghỉ. Bồ-tát quan sát thấy người bạn xưa ấy nay làm thân người nữ, làm vợ một người giàu có, mê nơi tài sắc, không hiểu về vô thường, sông nơi chợ bán quán. Trời Đế Thích hóa làm người lái buôn, giả vờ đi chợ, đến đứng trước người đàn bà. Bà ta vui vẻ, vội sai con về nhà lấy ghế ra định mời ngồi. Người lái buôn mới ngắm nhìn người đàn bà mà mỉm cười. Người đàn bà giữ tiết hạnh cao, ý lay làm lạ về người lái buôn đứng cười không phải cách. Đứa bé đi lấy ghế ngồi trễ nên khi đem lại liền bị đánh, người lái buôn lại đứng cười. Bên cạnh có một đứa trẻ đang rung trống cơm nhảy đùa chơi, người lái buôn lại cười. Có một người cha bị bệnh, người con đem trâu đi tế quỷ, ông lái buôn cũng cười. Có một người đàn bà bổng con nâng niu đi dạo trong chợ, đứa bé cào rách mặt mẹ, máu chảy quanh cổ, người lái buôn lại cười nữa. Khi ấy, vợ người nhà giàu hỏi:</p>

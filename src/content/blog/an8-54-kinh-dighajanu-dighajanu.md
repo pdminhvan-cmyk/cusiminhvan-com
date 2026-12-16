@@ -106,8 +106,8 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Minh Châu) và Pāli (SuttaCentral) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Minh Châu</div><div class="kinh-body">
 <p class="viet">Một thời, Thế Tôn trú ở giữa dân chúng Koliya, tại một thị trấn của dân chúng Koliya tên là Kakkarapatta. Rồi Koliya tử Dìghajànu (đầu gối dài) đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Koliya tử Dìghajànu bạch Thế Tôn:</p>
 <p class="viet">—Bạch Thế Tôn, chúng con là những người gia chủ thọ hưởng những dục vọng, sống hệ phược với vợ con, dùng các hương chiên-đàn ở Kàsi đeo, và dùng các vòng hoa, hương liệu, phấn sáp, thọ lãnh vàng và bạc; bạch Thế Tôn, Thế Tôn hãy thuyết pháp cho những người như chúng con, thuyết như thế nào để những pháp ấy đem đến cho chúng con hạnh phúc an lạc ngay trong hiện tại, và hạnh phúc an lạc trong tương lai.</p>

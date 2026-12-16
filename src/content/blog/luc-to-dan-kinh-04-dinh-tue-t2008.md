@@ -62,8 +62,8 @@ Phẩm thứ tư ngắn nhưng chứa ba khái niệm then chốt của Đàn Ki
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 4: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 4: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 4</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ TƯ: ĐỊNH TUỆ</p>
 <p class="viet">Tổ dạy chúng: “Này Thiện tri thức, pháp môn của ta đây lấy Định Tuệ làm gốc, đại chúng chớ lầm nói Định Tuệ riêng, Định Tuệ một thể không phải là hai. Định là thể của Tuệ, Tuệ là dụng của Định, ngay khi Tuệ, Định ở tại Tuệ, ngay khi Định, Tuệ ở tại Định, nếu biết được nghĩa này tức là cái học Định Tuệ bình đẳng. Những người học đạo chớ nói trước Định rồi sau mới phát Tuệ, trước Tuệ rồi sau mới phát Định, mỗi cái riêng khác. Khởi cái thấy như thế ấy thì pháp có hai tướng. Miệng nói lời thiệïn mà trong tâm không thiện thì không có Định Tuệ, Định Tuệ không bình đẳng. Nếu tâm, miệng đều là thiện, trong ngoài một thứ, Định Tuệ tức là bình đẳng. Tự ngộ tu hành không ở chỗ tranh cãi, nếu tranh trước sau tức là đồng với người mê, không dứt sự hơn thua, trở lại tăng ngã và pháp, không lìa bốn tướng.</p>

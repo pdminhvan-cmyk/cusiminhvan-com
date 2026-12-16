@@ -109,8 +109,8 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, ở trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Tôn giả Xá-lợi-phất cùng chúng Tỳ-kheo vân tập tại giảng đường vào ban đêm, nhân đó đem các nội kết sử và ngoại kết sử mà phân biệt nghĩa lý cho các Tỳ-kheo.</p>

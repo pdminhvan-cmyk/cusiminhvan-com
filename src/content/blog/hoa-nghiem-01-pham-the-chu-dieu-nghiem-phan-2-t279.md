@@ -625,8 +625,8 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 2, 3)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T279, quyển 2, 3) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh, quyển 2</div><div class="kinh-body">
 <p class="viet">Rõ biết pháp tánh là vô ngại</p>
 <p class="viet">Hiện khắp mười phương vô lượng cõi</p>

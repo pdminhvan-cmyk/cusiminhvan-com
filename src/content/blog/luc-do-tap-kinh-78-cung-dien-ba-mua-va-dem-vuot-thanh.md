@@ -64,8 +64,8 @@ Phiên bản Hán sớm của câu chuyện xuất gia.
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn chuyện 78: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn chuyện 78: bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh) và Hán văn (CBETA T152, quyển 7) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 7, chuyện 78</div><div class="kinh-body">
 <p class="viet">78- Lúc thái tử mới sinh, vua bảo thầy xem tướng. Thầy tướngtâu:</p>
 <p class="viet">-Ở lại trị nước ắt sẽ làm Phi hành hoàng đế, nếu bỏ nước đi làm Sa-môn thì sẽ làm bậc thầy của trời người.</p>

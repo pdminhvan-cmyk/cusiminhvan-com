@@ -262,8 +262,8 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 10: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 10: bản Việt (HT. Thích Thanh Từ) và Hán văn (CBETA T2008) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
 <p class="viet">PHẨM THỨ MƯỜI: PHÓ CHÚC</p>
 <p class="viet">Một hôm Tổ gọi đệ tử là Pháp Hải, Chí Thành, Pháp Đạt, Thần Hội, Trí Thường, Trí Thông, Chí Triệt, Chí Đạo, Pháp Trân, Pháp Như v.v... bảo rằng: “Các ông không đồng với những người khác, sau khi tôi diệt độ, mỗi người làm Thầy một phương, nay tôi dạy các ông nói pháp không mất bản tông, trước phải dùng ba khoa pháp môn, động dụng thành ba mươi sáu đối, ra vào tức lìa hai bên, nói tất cả pháp chớ lìa tự tánh; chợt có người hỏi pháp, ông xuất lời nói trọn trong đối đãi, đều lấy pháp đối đi lại làm nhân cho nhau, cứu kính hai pháp thảy đều trừ, lại không có chỗ đi. Ba khoa pháp môn là ấm, giới, nhập vậy. Ấm là ngũ ấm: sắc, thọ, tưởng, hành, thức; nhập là thập nhị nhập, ngoài có sáu trần là sắc, thanh, hương, vị, xúc, pháp, trong có sáu cửa là mắt, tai, mũi, lưỡi, thân, ý; giới là thập bát giới: sáu trần, sáu cửa và sáu thức. Tự tánh hay gồm muôn pháp gọi là hàm tàng thức, nếu khởi suy nghĩ tức là chuyển thức sanh sáu thức ra sáu cửa, thấy sáu trần, như thế thành mười tám giới, đều từ nơi tự tánh khởi dụng. Tự tánh nếu tà thì khởi mười tám tà, tự tánh nếu chánh thì khởi mười tám chánh, gồm ác dụng tức là dụng chúng sanh, thiện dụng tức là dụng Phật, dụng do những gì? Do tự tánh mà có.</p>

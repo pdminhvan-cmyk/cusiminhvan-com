@@ -72,8 +72,8 @@ Tướng lưỡi rộng dài là một trong [ba mươi hai tướng đại nhâ
 <!-- TOANVAN:START -->
 ## Toàn văn đoạn kinh của bài
 
-<details class="toan-van">
-<summary>Bấm để mở toàn văn phẩm 21: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<details class="toan-van" open>
+<summary>Toàn văn phẩm 21: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch) (bấm để thu gọn)</summary>
 <div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 21</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, các vị Đại Bồ tát như số vi trần trong nghìn thế giới từ dưới đất vọt lên đó, đều ở trước Đức Phật một lòng chấp tay, chiêm ngưỡng dung nhan của Phật mà bạch cùng Phật rằng:</p>
 <p class="viet">Thế Tôn! Sau khi Phật diệt độ, ở nơi cõi nước của đức Thế Tôn phân thân diệt độ, chúng con sẽ rộng nói kinh này.</p>
