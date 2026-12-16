@@ -132,6 +132,6 @@ Ja 368 dạy thái độ trước nghịch cảnh: làm hết sức bằng phư�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja366](https://suttacentral.net/ja366/pli/ms), [ja367](https://suttacentral.net/ja367/pli/ms), [ja368](https://suttacentral.net/ja368/pli/ms), [ja369](https://suttacentral.net/ja369/pli/ms), [ja370](https://suttacentral.net/ja370/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).

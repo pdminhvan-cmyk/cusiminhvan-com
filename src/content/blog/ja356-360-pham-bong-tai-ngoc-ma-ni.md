@@ -134,6 +134,6 @@ Ja 358 và Ja 359 nói về tình thương chịu hy sinh: người phụ nữ x
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja356](https://suttacentral.net/ja356/pli/ms), [ja357](https://suttacentral.net/ja357/pli/ms), [ja358](https://suttacentral.net/ja358/pli/ms), [ja359](https://suttacentral.net/ja359/pli/ms), [ja360](https://suttacentral.net/ja360/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-10.htm).

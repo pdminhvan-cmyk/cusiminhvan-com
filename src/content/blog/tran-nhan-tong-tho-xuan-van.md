@@ -10,8 +10,8 @@ heroImage: "/images/posts/tran-nhan-tong-tho-xuan-van-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Xuân vãn của Trần Nhân Tông"
 faq:
   - { q: "\"Xuân vãn\" là thể thơ gì?", a: "Thất ngôn tứ tuyệt." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
@@ -65,5 +65,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

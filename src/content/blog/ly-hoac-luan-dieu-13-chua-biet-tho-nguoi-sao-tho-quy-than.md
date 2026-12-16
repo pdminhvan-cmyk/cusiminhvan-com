@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: chưa biết thờ người sao thờ qu
 faq:
   - { q: "Điều 13 Lý Hoặc Luận hỏi gì?", a: "Khổng Tử nói: 'Chưa biết thờ người, sao biết thờ quỷ?', 'Chưa biết việc sống, sao biết việc chết?'. Đây là những điều Thánh nhân ghi chép." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khổng tử vân. Vị năng sự nhân yên năng sự quỷ. Vị tri sanh yên tri tử. Thử thánh nhân chi sở tuyệt dã. Kim Phật gia triếp thuyết sanh tử chi sự quỷ thần chi vụ. Thử đãi phi thánh triết chi ngữ dã. Phu lý đạo giả. Đương hư vô đàm phạ quy chí chất phác. Hà vi nãi đạo sanh tử dĩ loạn chí thuyết quỷ thần chi dư sự hồ. Mưu tử viết. Nhược tử chi ngôn. Sở vị kiến ngoại vị thức nội giả dã.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3b24-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 13 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 13 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: "Khổng Tử nói: 'Chưa biết thờ người, sao biết thờ quỷ?', 'Chưa biết việc sống, sao biết việc chết?'. Đây là những điều Thánh nhân ghi chép. Nay nhà Phật lại hay nói chuyện sống chết, việc quỷ thần, đây hẳn không phải lời của bậc Thánh triết. Người hành đạo nên hư vô điềm đạm, giữ chí chất phác. Cớ sao lại bàn chuyện sống chết làm loạn tâm chí, thuyết chuyện quỷ thần là việc dư thừa?"</p>
 <p class="viet">Mâu Tử đáp: "Lời ông nói là thấy vẻ ngoài mà chưa hiểu bên trong. Khổng Tử ghét Tử Lộ không hỏi gốc ngọn nên mới dùng lời đó ức chế mà thôi. Hiếu Kinh nói: 'Lập tông miếu để quỷ hưởng tế; xuân thu cúng tế theo thời mà tưởng nhớ'. Lại nói: 'Lúc sống thờ bằng lòng yêu kính, khi chết thờ bằng nỗi đau buồn'. Há chẳng phải dạy người thờ quỷ thần, biết chuyện sống chết sao!</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

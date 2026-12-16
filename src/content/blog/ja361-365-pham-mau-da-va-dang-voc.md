@@ -131,6 +131,6 @@ Ja 362 đặt giới hạnh lên trên kiến thức, dòng dõi và sắc đẹ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-05.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja361](https://suttacentral.net/ja361/pli/ms), [ja362](https://suttacentral.net/ja362/pli/ms), [ja363](https://suttacentral.net/ja363/pli/ms), [ja364](https://suttacentral.net/ja364/pli/ms), [ja365](https://suttacentral.net/ja365/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-11.htm).

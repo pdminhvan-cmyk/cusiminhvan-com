@@ -149,6 +149,6 @@ Ja 384 cảnh giác người khoác vẻ đạo đức mà làm điều ác; Ja 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-06.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja381](https://suttacentral.net/ja381/pli/ms), [ja382](https://suttacentral.net/ja382/pli/ms), [ja383](https://suttacentral.net/ja383/pli/ms), [ja384](https://suttacentral.net/ja384/pli/ms), [ja385](https://suttacentral.net/ja385/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-13.htm).

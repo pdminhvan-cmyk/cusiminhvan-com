@@ -59,7 +59,7 @@ Pháp Bảo Đàn Kinh nhấn vào thấy tánh ngay nơi tâm, nhưng không b�
 
 !["Lục Tổ chặt trúc", tranh của Lương Khải, đời Nam Tống (phạm vi công cộng, bản gốc)](/images/references/luc-to-tl-01-chat-tre.webp)
 
-![Tượng Lục Tổ Huệ Năng (Ảnh: Vanthodc, CC BY-SA 3.0, bản gốc)](/images/references/luc-to-tl-02-tuong.webp)
+![Tượng Lục Tổ Huệ Năng (Ảnh: Vanthodc, CC BY-SA 3.0)](/images/references/luc-to-tl-02-tuong.webp)
 
 ## Tác phẩm trên site
 

@@ -182,6 +182,6 @@ Ja 278 là bài học nhẫn nại không cần trả đũa, tương ứng với
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja271](https://suttacentral.net/ja271/pli/ms), [ja272](https://suttacentral.net/ja272/pli/ms), [ja273](https://suttacentral.net/ja273/pli/ms), [ja274](https://suttacentral.net/ja274/pli/ms), [ja275](https://suttacentral.net/ja275/pli/ms), [ja276](https://suttacentral.net/ja276/pli/ms), [ja277](https://suttacentral.net/ja277/pli/ms), [ja278](https://suttacentral.net/ja278/pli/ms), [ja279](https://suttacentral.net/ja279/pli/ms), [ja280](https://suttacentral.net/ja280/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-01.htm).

@@ -208,6 +208,6 @@ Ja 489 cho thấy giới hạnh của một người tại gia được kể b�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-14.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja488](https://suttacentral.net/ja488/pli/ms), [ja489](https://suttacentral.net/ja489/pli/ms), [ja490](https://suttacentral.net/ja490/pli/ms), [ja491](https://suttacentral.net/ja491/pli/ms), [ja492](https://suttacentral.net/ja492/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-04.htm).

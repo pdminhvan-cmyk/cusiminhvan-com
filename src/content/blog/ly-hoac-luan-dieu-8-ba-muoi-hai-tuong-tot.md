@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: ba mươi hai tướng tốt"
 faq:
   - { q: "Điều 8 Lý Hoặc Luận hỏi gì?", a: "Nói rằng Phật có ba mươi hai tướng tốt, tám mươi vẻ đẹp, sao lại khác người đến thế? Đó chắc là lời nói ngoa dụ, không phải chuyện có thực." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân Phật hữu tam thập nhị tương bát thập chủng hảo. Hà kỳ dị ư nhân chi thậm dã. Đãi phú nhĩ chi ngữ. Phi thực chi vân dã. Mưu tử viết. Ngạn vân thiểu sở kiến đa sở quái. Đổ trách đà ngôn mã trũng bối. Nghiêu mi bát thái. Thuấn mục trùng đồng. Cao đào mã uế. Văn vương tứ nhũ. Vũ nhĩ tam lậu. Chu công bối lâu. Phục hy long tỵ. Trọng ni phản vũ. Lão tử nhật giác nguyệt huyền tỵ hữu song trụ.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2c09-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 8 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 8 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Nói rằng Phật có ba mươi hai tướng tốt, tám mươi vẻ đẹp, sao lại khác người đến thế? Đó chắc là lời nói ngoa dụ, không phải chuyện có thực.”</p>
 <p class="viet">Mâu Tử đáp: “Tục ngữ có câu: Thấy ít thì lạ nhiều, nhìn thấy lạc đà lại bảo là con ngựa bị sưng lưng. Vua Nghiêu lông mày tám màu, vua Thuấn mắt có hai con ngươi, Cao Dao mỏ chim, Văn Vương bốn đầu vú, Hạ Vũ tai có ba lỗ, Chu Công lưng còng, Phục Hy mũi rồng, Trọng Ni đầu lõm; Lão Tử trán nổi hình sừng mặt lộ vẻ huyền vi, mũi có hai sống, tay nắm mười chữ, chân đạp hai số năm.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

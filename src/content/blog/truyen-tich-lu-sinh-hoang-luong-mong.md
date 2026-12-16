@@ -113,7 +113,7 @@ Trọn một đời năm mươi năm vinh nhục, từ cưới vợ, đỗ đạ
 <span class="kinh-cite">Nguyên văn: <a href="https://zh.wikisource.org/wiki/%E6%9E%95%E4%B8%AD%E8%A8%98" target="_blank" rel="noopener">Chẩm trung ký</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
 </div></div>
 
-Ghi chú: bản bản dịch cộng đồng ghi năm Khai Nguyên thứ bảy; một số bản khác ghi khác. Tên quan chức trong truyện được dịch thoáng cho dễ đọc.
+Ghi chú: bản lưu hành phổ biến ghi năm Khai Nguyên thứ bảy; một số bản khác ghi khác. Tên quan chức trong truyện được dịch thoáng cho dễ đọc.
 
 ## Bài học
 

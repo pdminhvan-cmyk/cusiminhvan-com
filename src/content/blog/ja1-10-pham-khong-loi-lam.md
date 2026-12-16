@@ -159,6 +159,6 @@ Vì Tam Tạng chỉ giữ lại bài kệ, nhiều kệ (như Ja 5, Ja 7) đọ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja1](https://suttacentral.net/ja1/pli/ms), [ja2](https://suttacentral.net/ja2/pli/ms), [ja3](https://suttacentral.net/ja3/pli/ms), [ja4](https://suttacentral.net/ja4/pli/ms), [ja5](https://suttacentral.net/ja5/pli/ms), [ja6](https://suttacentral.net/ja6/pli/ms), [ja7](https://suttacentral.net/ja7/pli/ms), [ja8](https://suttacentral.net/ja8/pli/ms), [ja9](https://suttacentral.net/ja9/pli/ms), [ja10](https://suttacentral.net/ja10/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-01.htm).

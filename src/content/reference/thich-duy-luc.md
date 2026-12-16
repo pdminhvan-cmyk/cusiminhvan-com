@@ -22,7 +22,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Chân dung Hòa thượng Thích Duy Lực (Ảnh tư liệu)](/images/references/duy-luc-01-chan-dung.webp)
+![Chân dung Hòa thượng Thích Duy Lực (Ảnh: tư liệu)](/images/references/duy-luc-01-chan-dung.webp)
 
 > **Tóm tắt nhanh:** Hòa thượng Thích Duy Lực (1923-2000), họ La, húy Du, pháp tự Giác Khai, pháp hiệu Duy Lực, là người Hoa sinh ở Long Tuyền (Cần Thơ). Trước khi xuất gia, Ngài là thầy giáo tiếng Hoa rồi lương y bốc thuốc miễn phí. Năm 1973, ở tuổi 50, Ngài xuất gia với Hòa thượng Hoằng Tu tại chùa Từ Ân (Chợ Lớn), dòng **Tào Động**. Từ 1977 Ngài mở các khóa **Tổ Sư Thiền** theo pháp **tham thoại đầu**, sau lập Từ Ân Thiền Đường ở Los Angeles. Ngài dịch và biên soạn hơn hai mươi bộ kinh, luận, ngữ lục; viên tịch tại California năm 2000 sau một tai nạn giao thông.
 

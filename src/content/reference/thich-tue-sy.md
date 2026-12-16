@@ -127,4 +127,4 @@ Ngài giảng nhiều lần các bộ kinh Đại thừa lớn — **Hoa Nghiêm
 </div>
 
 ---
-*Nguồn:* [Tiểu sử Hòa thượng Thích Tuệ Sỹ](https://khatsi.com/blog/tieu-su-thich-tue-sy/) (tổng hợp từ tài liệu Phật giáo Việt Nam). Ảnh tư liệu: <a href="https://giacngo.vn" target="_blank" rel="noopener">bản gốc</a>. Bản dịch kinh tra tại [SuttaCentral](https://suttacentral.net/).
+*Nguồn:* [Tiểu sử Hòa thượng Thích Tuệ Sỹ](https://khatsi.com/blog/tieu-su-thich-tue-sy/) (tổng hợp từ tài liệu Phật giáo Việt Nam). Ảnh: tư liệu (<a href="https://giacngo.vn" target="_blank" rel="noopener">nguồn</a>). Bản dịch kinh tra tại [SuttaCentral](https://suttacentral.net/).

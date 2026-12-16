@@ -176,6 +176,6 @@ Ja 457-459 đi từ con đường ra ngoài đến đời sống bên trong. Ch�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-11.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-11.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja455](https://suttacentral.net/ja455/pli/ms), [ja456](https://suttacentral.net/ja456/pli/ms), [ja457](https://suttacentral.net/ja457/pli/ms), [ja458](https://suttacentral.net/ja458/pli/ms), [ja459](https://suttacentral.net/ja459/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-09.htm).

@@ -251,6 +251,6 @@ Ja 507 và Ja 509 kể sự từ bỏ theo hai chiều. Hoàng tử từ cõi Ph
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-20b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/33/33-20b.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja506](https://suttacentral.net/ja506/pli/ms), [ja507](https://suttacentral.net/ja507/pli/ms), [ja508](https://suttacentral.net/ja508/pli/ms), [ja509](https://suttacentral.net/ja509/pli/ms), [ja510](https://suttacentral.net/ja510/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-06.htm).

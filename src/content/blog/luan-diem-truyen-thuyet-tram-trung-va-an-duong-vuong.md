@@ -34,9 +34,9 @@ Tác giả cho rằng thay vì chỉ tranh luận tin hay không tin truyền th
 
 Theo tóm lược của tác giả cho rằng chuyện An Dương Vương đánh bại Hùng Vương thứ 18 trong Đại Việt sử ký toàn thư không có thật, mà là một phiên bản truyện Mahabharata truyền vào thời Hùng Vương; con số 18 đời Hùng Vương có thể bắt nguồn từ 18 đạo quân trong trận Kuru.
 
-<div class="kinh"><div class="kinh-head">mục từ Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mục từ bách khoa về Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Cho rằng truyền thuyết trăm trứng có khởi nguồn từ Lục độ tập kinh , trước kia chỉ biết có truyền thuyết trăm trứng là hồn thiêng dân tộc, nhưng khởi nguồn thì không biết từ đâu.</p>
-<span class="kinh-cite">Trích: mục từ Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: mục từ bách khoa về Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -56,6 +56,6 @@ Theo tóm lược của tác giả cho rằng chuyện An Dương Vương đánh
 ## Nguồn tham khảo
 
 - Lê Mạnh Thát, Lục Độ tập kinh và lịch sử khởi nguyên dân tộc ta (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-115/Luc-Do-tap-kinh-va-Lich-su-khoi-nguyen-dan-toc-ta.html" target="_blank" rel="noopener">bản gốc</a>
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

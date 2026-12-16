@@ -8,7 +8,7 @@ tags: ["lê mạnh thát", "thế thân", "duy thức", "vasubandhu", "triết h
 work: "The Philosophy of Vasubandhu (Lê Mạnh Thát, luận án Wisconsin 1974; in 2003) - Triết học Thế Thân, Đạo Sinh dịch (2005-2006)"
 heroImage: "/images/posts/triet-hoc-the-than-le-manh-that-hero-v1.webp"
 heroAlt: "Minh họa bài Triết học Thế Thân (The Philosophy of Vasubandhu)"
-source: "Lê Mạnh Thát, Triết học Thế Thân · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Triết học Thế Thân · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ bách khoa về Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -46,5 +46,5 @@ Phần lớn sách lịch sử triết học Ấn Độ xếp Thế Thân vào D
 
 - Lê Mạnh Thát, Triết học Thế Thân (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-190/Triet-Hoc-The-Than.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

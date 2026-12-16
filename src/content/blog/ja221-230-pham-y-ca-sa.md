@@ -169,6 +169,6 @@ Phần còn lại của phẩm là những đức tính và tật xấu cụ th�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja221](https://suttacentral.net/ja221/pli/ms), [ja222](https://suttacentral.net/ja222/pli/ms), [ja223](https://suttacentral.net/ja223/pli/ms), [ja224](https://suttacentral.net/ja224/pli/ms), [ja225](https://suttacentral.net/ja225/pli/ms), [ja226](https://suttacentral.net/ja226/pli/ms), [ja227](https://suttacentral.net/ja227/pli/ms), [ja228](https://suttacentral.net/ja228/pli/ms), [ja229](https://suttacentral.net/ja229/pli/ms), [ja230](https://suttacentral.net/ja230/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-11.htm).

@@ -157,6 +157,6 @@ Ja 425 dùng mười một hình ảnh phi lý để nói một lời từ chố
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-08.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-08.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja422](https://suttacentral.net/ja422/pli/ms), [ja423](https://suttacentral.net/ja423/pli/ms), [ja424](https://suttacentral.net/ja424/pli/ms), [ja425](https://suttacentral.net/ja425/pli/ms), [ja426](https://suttacentral.net/ja426/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-04.htm).

@@ -58,5 +58,5 @@ Theo giới nghiên cứu, đây là phát hiện do tác giả tuyên bố; gi�
 - Lê Mạnh Thát dịch Lục Độ Tập Kinh (Tổng tập Văn học Phật giáo Việt Nam): <a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn5.htm" target="_blank" rel="noopener">bản gốc</a>
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

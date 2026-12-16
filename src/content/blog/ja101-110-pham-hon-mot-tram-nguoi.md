@@ -155,6 +155,6 @@ Hai bài Ja 107-108 đề cao việc học nghệ, Ja 109 nói tấm lòng quan 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja101](https://suttacentral.net/ja101/pli/ms), [ja102](https://suttacentral.net/ja102/pli/ms), [ja103](https://suttacentral.net/ja103/pli/ms), [ja104](https://suttacentral.net/ja104/pli/ms), [ja105](https://suttacentral.net/ja105/pli/ms), [ja106](https://suttacentral.net/ja106/pli/ms), [ja107](https://suttacentral.net/ja107/pli/ms), [ja108](https://suttacentral.net/ja108/pli/ms), [ja109](https://suttacentral.net/ja109/pli/ms), [ja110](https://suttacentral.net/ja110/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-11.htm).

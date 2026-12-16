@@ -170,6 +170,6 @@ Ngọn lửa luyến ái của con cá (Ja 216) và lời khinh tài sản của
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja211](https://suttacentral.net/ja211/pli/ms), [ja212](https://suttacentral.net/ja212/pli/ms), [ja213](https://suttacentral.net/ja213/pli/ms), [ja214](https://suttacentral.net/ja214/pli/ms), [ja215](https://suttacentral.net/ja215/pli/ms), [ja216](https://suttacentral.net/ja216/pli/ms), [ja217](https://suttacentral.net/ja217/pli/ms), [ja218](https://suttacentral.net/ja218/pli/ms), [ja219](https://suttacentral.net/ja219/pli/ms), [ja220](https://suttacentral.net/ja220/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-10.htm).

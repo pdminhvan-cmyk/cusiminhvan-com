@@ -155,6 +155,6 @@ Hai bài kệ về voi (Ja 26, Ja 27) cùng chỉ ra một điều: môi trườ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja21](https://suttacentral.net/ja21/pli/ms), [ja22](https://suttacentral.net/ja22/pli/ms), [ja23](https://suttacentral.net/ja23/pli/ms), [ja24](https://suttacentral.net/ja24/pli/ms), [ja25](https://suttacentral.net/ja25/pli/ms), [ja26](https://suttacentral.net/ja26/pli/ms), [ja27](https://suttacentral.net/ja27/pli/ms), [ja28](https://suttacentral.net/ja28/pli/ms), [ja29](https://suttacentral.net/ja29/pli/ms), [ja30](https://suttacentral.net/ja30/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-03.htm).

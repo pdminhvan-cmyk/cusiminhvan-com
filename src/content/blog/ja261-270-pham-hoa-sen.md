@@ -184,6 +184,6 @@ Ja 262 và Ja 263 cùng kết bằng một bài kệ răn về sức thiêu đ�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja261](https://suttacentral.net/ja261/pli/ms), [ja262](https://suttacentral.net/ja262/pli/ms), [ja263](https://suttacentral.net/ja263/pli/ms), [ja264](https://suttacentral.net/ja264/pli/ms), [ja265](https://suttacentral.net/ja265/pli/ms), [ja266](https://suttacentral.net/ja266/pli/ms), [ja267](https://suttacentral.net/ja267/pli/ms), [ja268](https://suttacentral.net/ja268/pli/ms), [ja269](https://suttacentral.net/ja269/pli/ms), [ja270](https://suttacentral.net/ja270/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-15.htm).

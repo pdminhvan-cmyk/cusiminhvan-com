@@ -67,9 +67,9 @@ Trên trang:
 
 ## Hình ảnh tư liệu
 
-![Lăng vua Trần Thái Tông (Chiêu Lăng) ở Thái Bình (Ảnh: Pvloc90, CC BY-SA 3.0, bản gốc)](/images/references/tran-thai-tong-01-lang.webp)
+![Lăng vua Trần Thái Tông (Chiêu Lăng) ở Thái Bình (Ảnh: Pvloc90, CC BY-SA 3.0)](/images/references/tran-thai-tong-01-lang.webp)
 
-![Đền Trần Thái Bình, nơi thờ các vua Trần (Ảnh: Kien1980v, phạm vi công cộng, bản gốc)](/images/references/tran-thai-tong-03-den-tran.webp)
+![Đền Trần Thái Bình, nơi thờ các vua Trần (Ảnh: Kien1980v, phạm vi công cộng)](/images/references/tran-thai-tong-03-den-tran.webp)
 
 ## Niên biểu
 

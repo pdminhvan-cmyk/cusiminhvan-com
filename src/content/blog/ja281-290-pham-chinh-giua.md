@@ -181,6 +181,6 @@ Phẩm khép lại bằng Ja 290, ba bài kệ ngắn gọn khen giới: giới 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-03.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja281](https://suttacentral.net/ja281/pli/ms), [ja282](https://suttacentral.net/ja282/pli/ms), [ja283](https://suttacentral.net/ja283/pli/ms), [ja284](https://suttacentral.net/ja284/pli/ms), [ja285](https://suttacentral.net/ja285/pli/ms), [ja286](https://suttacentral.net/ja286/pli/ms), [ja287](https://suttacentral.net/ja287/pli/ms), [ja288](https://suttacentral.net/ja288/pli/ms), [ja289](https://suttacentral.net/ja289/pli/ms), [ja290](https://suttacentral.net/ja290/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-03.htm).

@@ -191,6 +191,6 @@ Ja 335 cảnh tỉnh sự tự lượng sức; Ja 339 so sánh sự xuất hiệ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja331](https://suttacentral.net/ja331/pli/ms), [ja332](https://suttacentral.net/ja332/pli/ms), [ja333](https://suttacentral.net/ja333/pli/ms), [ja334](https://suttacentral.net/ja334/pli/ms), [ja335](https://suttacentral.net/ja335/pli/ms), [ja336](https://suttacentral.net/ja336/pli/ms), [ja337](https://suttacentral.net/ja337/pli/ms), [ja338](https://suttacentral.net/ja338/pli/ms), [ja339](https://suttacentral.net/ja339/pli/ms), [ja340](https://suttacentral.net/ja340/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-08.htm).

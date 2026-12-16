@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-son-phong-man-hung-i-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Sơn phòng mạn hứng I của Trần Nhân Tông"
 faq:
   - { q: "\"Sơn phòng mạn hứng I\" là thể thơ gì?", a: "Thất ngôn tứ tuyệt." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Sơn phòng mạn hứng I là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Bài thơ Sơn phòng mạn hứng I là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,26 +23,26 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Nguyên văn chữ Hán</div><div class="kinh-body">
 <p class="viet">誰縛更將求解脫，</p>
 <p class="viet">不凡何必覓神仙。</p>
 <p class="viet">猿閑馬倦人應老，</p>
 <p class="viet">依舊雲庄一榻禪。</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Phiên âm Hán Việt</div><div class="kinh-body">
 <p class="viet">Thùy phược cánh tương cầu giải thoát,</p>
 <p class="viet">Bất phàm, hà tất mịch thần tiên.</p>
 <p class="viet">Viên nhàn mã quyện nhân ưng lão,</p>
 <p class="viet">Y cựu vân trang nhất tháp thiền.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Sơn phòng mạn hứng I, Dịch nghĩa</div><div class="kinh-body">
 <p class="viet">Ai trói buộc mà phải tìm phương giải thoát,</p>
 <p class="viet">[Phẩm cách] chẳng phàm tục cần gì tìm thần tiên.</p>
 <p class="viet">Vượn nhàn, ngựa mỏi, người cũng đã già,</p>
 <p class="viet">Vẫn một chiếc giường thiền ở am mây cũ.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/S%C6%A1n_ph%C3%B2ng_m%E1%BA%A1n_h%E1%BB%A9ng/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -58,5 +58,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

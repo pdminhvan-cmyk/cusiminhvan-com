@@ -11,7 +11,7 @@ heroImage: "/images/posts/luan-diem-the-than-khong-phai-nha-duy-tam-hero-v1.webp
 heroAlt: "Minh họa bài Luận điểm: Thế Thân không phải nhà duy tâm"
 faq:
   - { q: "Luận án của Lê Mạnh Thát về ai?", a: "Về triết học Thế Thân (Vasubandhu), bảo vệ tại Đại học Wisconsin năm 1974." }
-source: "Lê Mạnh Thát, Triết học Thế Thân · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Triết học Thế Thân · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ bách khoa về Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -57,5 +57,5 @@ Chính lời tựa ghi nhận quan điểm đối lập là thông lệ: nhìn c
 
 - Lê Mạnh Thát, Triết học Thế Thân (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-190/Triet-Hoc-The-Than.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

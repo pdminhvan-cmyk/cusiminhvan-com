@@ -159,6 +159,6 @@ Nửa sau phẩm tập trung vào sự giả dối: lấy đạo đức làm v�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja121](https://suttacentral.net/ja121/pli/ms), [ja122](https://suttacentral.net/ja122/pli/ms), [ja123](https://suttacentral.net/ja123/pli/ms), [ja124](https://suttacentral.net/ja124/pli/ms), [ja125](https://suttacentral.net/ja125/pli/ms), [ja126](https://suttacentral.net/ja126/pli/ms), [ja127](https://suttacentral.net/ja127/pli/ms), [ja128](https://suttacentral.net/ja128/pli/ms), [ja129](https://suttacentral.net/ja129/pli/ms), [ja130](https://suttacentral.net/ja130/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-01.htm).

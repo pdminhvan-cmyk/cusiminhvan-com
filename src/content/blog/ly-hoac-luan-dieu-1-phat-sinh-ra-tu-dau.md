@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: phật sinh ra từ đâu"
 faq:
   - { q: "Điều 1 Lý Hoặc Luận hỏi gì?", a: "Phật sinh ra từ đâu? Có tổ tiên và quốc ấp không? Hành trạng thế nào? Hình dáng ra sao?\"." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tòng hà xuất sanh. Ninh hữu tiên tổ cập quốc ấp bất. Giai hà thí hành. Trạng hà loại hồ. Mưu tử viết. Phú tai vấn dã. Thỉnh dĩ bất mẫn. Lược thuyết kỳ yêu. Cái văn Phật hoa chi vi trạng dã. Tích luỵ đạo đức. Số thiên ức tải bất khả kỷ ký. Nhiên lâm đắc Phật thời. Sanh ư thiên trúc. Giả hình ư bạch tịnh vương phu nhân. Trú tẩm mộng thừa bạch tượng thân hữu lục nha hân nhiên duyệt chi. Toại cảm nhi dựng.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 1c01-2a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 1 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 1 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Có người hỏi: "Phật sinh ra từ đâu? Có tổ tiên và quốc ấp không? Hành trạng thế nào? Hình dáng ra sao?".</p>
 <p class="viet">Mâu Tử đáp: "Câu hỏi phong phú thay! Xin lấy sự kém cỏi này mà nói lược điểm chính. Nghe rằng sự hóa hiện của Phật tích lũy đạo đức qua nghìn ức năm không thể ghi chép hết. Lúc sắp đắc quả Phật, Ngài sinh tại Thiên Trúc, mượn thân nơi phu nhân vua Bạch Tịnh. Bà nằm ngủ trưa mơ thấy cưỡi voi trắng sáu ngà, lòng vui mừng rồi cảm ứng thụ thai. Ngày mồng tám tháng tư, Ngài từ sườn phải mẹ sinh ra.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -58,5 +58,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

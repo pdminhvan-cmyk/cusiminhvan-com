@@ -174,6 +174,6 @@ Bài kệ hộ trì Ja 203 là chỗ đặc biệt của phẩm: thay vì xua đ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja201](https://suttacentral.net/ja201/pli/ms), [ja202](https://suttacentral.net/ja202/pli/ms), [ja203](https://suttacentral.net/ja203/pli/ms), [ja204](https://suttacentral.net/ja204/pli/ms), [ja205](https://suttacentral.net/ja205/pli/ms), [ja206](https://suttacentral.net/ja206/pli/ms), [ja207](https://suttacentral.net/ja207/pli/ms), [ja208](https://suttacentral.net/ja208/pli/ms), [ja209](https://suttacentral.net/ja209/pli/ms), [ja210](https://suttacentral.net/ja210/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-09.htm).

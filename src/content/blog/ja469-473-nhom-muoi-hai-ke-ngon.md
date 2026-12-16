@@ -178,6 +178,6 @@ Ja 471-473 nói về việc nhìn cho đúng. Các bậc trí cần nơi thanh v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-12.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-12.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja469](https://suttacentral.net/ja469/pli/ms), [ja470](https://suttacentral.net/ja470/pli/ms), [ja471](https://suttacentral.net/ja471/pli/ms), [ja472](https://suttacentral.net/ja472/pli/ms), [ja473](https://suttacentral.net/ja473/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập IV, [bản gốc](http://budsas.net/uni/u-kinh-tieubo7/tb7-12.htm).

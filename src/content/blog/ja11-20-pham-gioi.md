@@ -155,6 +155,6 @@ Hai bài kệ Ja 18 và Ja 19 là lời phê phán rõ ràng việc giết hại
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja11](https://suttacentral.net/ja11/pli/ms), [ja12](https://suttacentral.net/ja12/pli/ms), [ja13](https://suttacentral.net/ja13/pli/ms), [ja14](https://suttacentral.net/ja14/pli/ms), [ja15](https://suttacentral.net/ja15/pli/ms), [ja16](https://suttacentral.net/ja16/pli/ms), [ja17](https://suttacentral.net/ja17/pli/ms), [ja18](https://suttacentral.net/ja18/pli/ms), [ja19](https://suttacentral.net/ja19/pli/ms), [ja20](https://suttacentral.net/ja20/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-02.htm).

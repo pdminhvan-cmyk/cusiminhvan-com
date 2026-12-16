@@ -190,6 +190,6 @@ Ja 328 và Ja 329 là hai bài học về vô thường: tuổi thọ dứt tron
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja321](https://suttacentral.net/ja321/pli/ms), [ja322](https://suttacentral.net/ja322/pli/ms), [ja323](https://suttacentral.net/ja323/pli/ms), [ja324](https://suttacentral.net/ja324/pli/ms), [ja325](https://suttacentral.net/ja325/pli/ms), [ja326](https://suttacentral.net/ja326/pli/ms), [ja327](https://suttacentral.net/ja327/pli/ms), [ja328](https://suttacentral.net/ja328/pli/ms), [ja329](https://suttacentral.net/ja329/pli/ms), [ja330](https://suttacentral.net/ja330/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-07.htm).

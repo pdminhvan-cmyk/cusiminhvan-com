@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: vô vi, bố thí và giữ giới"
 faq:
   - { q: "Điều 16 Lý Hoặc Luận hỏi gì?", a: "Phật đạo trọng vô vi, vui bố thí, giữ giới luật, nơm nớp như đứng bên vực sâu." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật đạo trùng vô vi lạc thí dữ trì giới căng căng như lâm thâm uyên giả. Kim sa môn đam hảo tửu tương. Hoặc súc thê tử. Thủ tiện mại quý. Chuyên hành trá đãi. Thử nãi thế chi đại nguỵ. Nhi Phật đạo vị chi vô vi da. Mưu tử viết. Công thâu năng dữ nhân phủ cân thừng mặc. Nhi bất năng sử nhân công. Thánh nhân năng thụ nhân đạo. Bất năng sử nhân lý nhi hành chi dã. Cao đào năng tội đạo nhân.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4a14-a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 16 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 16 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: "Phật đạo trọng vô vi, vui bố thí, giữ giới luật, nơm nớp như đứng bên vực sâu. Nay Sa-môn ham mê rượu chè, hoặc nuôi vợ con, mua rẻ bán đắt, chuyên làm việc dối trá, đó là sự giả dối lớn trong đời, mà Phật đạo gọi là vô vi sao?"</p>
 <p class="viet">Mâu Tử đáp: "Công Thâu Ban có thể cho người ta rìu đục dây mực, nhưng không thể khiến người ta thành thợ giỏi; Thánh nhân có thể truyền đạo cho người, nhưng không thể bắt họ phải thực hành đúng. Cao Dao có thể trị tội kẻ trộm, nhưng không thể khiến kẻ tham thành như Bá Di, Thúc Tề; ngũ hình có thể giết kẻ vô đạo, nhưng không thể khiến đứa con ác thành như Tăng Sâm, Mân Tử Khiên.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

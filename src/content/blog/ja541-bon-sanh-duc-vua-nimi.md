@@ -240,6 +240,6 @@ Ja 541 đặt câu hỏi của vua Nimi, bố thí hay Phạm hạnh cái nào l
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/34/34-541.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập III (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 34), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/34/34-541.htm); bản PDF [34_Ja_III.pdf](https://tamtangpaliviet.net/TTPV/34_Ja_III.pdf).
 - Pāḷi: [ja541](https://suttacentral.net/ja541/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập VII, [bản gốc](http://budsas.net/uni/u-kinh-tieubo10/tb10-02.htm).

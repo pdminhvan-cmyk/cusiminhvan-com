@@ -171,6 +171,6 @@ Hai chuyện Ja 184 và Ja 186 cùng một ý: ta giống cái mình gần gũi,
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja181](https://suttacentral.net/ja181/pli/ms), [ja182](https://suttacentral.net/ja182/pli/ms), [ja183](https://suttacentral.net/ja183/pli/ms), [ja184](https://suttacentral.net/ja184/pli/ms), [ja185](https://suttacentral.net/ja185/pli/ms), [ja186](https://suttacentral.net/ja186/pli/ms), [ja187](https://suttacentral.net/ja187/pli/ms), [ja188](https://suttacentral.net/ja188/pli/ms), [ja189](https://suttacentral.net/ja189/pli/ms), [ja190](https://suttacentral.net/ja190/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-07.htm).

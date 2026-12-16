@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: đạo đều vô vi là một"
 faq:
   - { q: "Điều 33 Lý Hoặc Luận hỏi gì?", a: "Đạo đều vô vi là một. Sao ông lại phân biệt sắp đặt, nói là có khác biệt? Lại khiến người học đâm ra hồ nghi, tôi cho là tốn công mà không có ích." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đạo giai vô vi nhất dã. Tử hà dĩ phân biệt la liệt vân kỳ dị hồ. Canh lệnh học giả hồ nghi. Bộc dĩ vi phí nhi vô ích dã. Mưu tử viết. Câu vị chi thảo. Chúng thảo chi tính bất khả thắng ngôn. Câu vị chi kim. Chúng kim chi tính bất khả thắng ngôn. Đồng loại thù tính. Vạn vật giai nhiên. Khải đồ đạo hồ. Tích dương mặc tắc quần nho chi lộ. Xa bất đắc tiền nhân bất đắc bộ. Mạnh kha tịch chi nãi tri sở tòng.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6b15-b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 33 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 33 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Đạo đều vô vi là một. Sao ông lại phân biệt sắp đặt, nói là có khác biệt? Lại khiến người học đâm ra hồ nghi, tôi cho là tốn công mà không có ích.”</p>
 <p class="viet">Mâu Tử đáp: “Đều gọi là cỏ nhưng tính của muôn cỏ không thể nói hết; đều gọi là kim loại nhưng tính của các kim loại không thể nói hết. Cùng loài khác tính, vạn vật đều như vậy, há chỉ có đạo đâu? Xưa Dương, Mặc chắn đường của quần nho, xe không thể tiến trước, người không thể bước đi. Mạnh Kha bác bỏ họ, người ta mới biết chỗ theo.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

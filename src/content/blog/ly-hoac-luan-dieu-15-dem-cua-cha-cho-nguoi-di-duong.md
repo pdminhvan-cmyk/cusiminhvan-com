@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: đem của cha cho người đi đườn
 faq:
   - { q: "Điều 15 Lý Hoặc Luận hỏi gì?", a: "Lấy của cải của cha cho người đi đường thì không thể gọi là ban ơn; cha mẹ còn sống mà giết mình thay người thì không thể gọi là nhân." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cái dĩ phụ chi tài khất lộ nhân. Bất khả vị huệ. Nhị thân thượng tồn sát kỷ đại nhân. Bất khả vị nhân. Kim Phật kinh vân. Thái tử tu đại nã. Dĩ phụ chi tài thí dữ viễn nhân. Quốc chi bảo tượng dĩ tứ oán gia. Thê tử tự dữ tha nhân. Bất kính kỳ thân. Nhi kính tha nhân giả. Vị chi bội lễ. Bất ái kỳ thân. Nhi ái tha nhân giả. Vị chi bội đức. Tu đại nã bất hiếu bất nhân. Nhi Phật gia tôn chi.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3c27-4a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 15 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 15 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: "Lấy của cải của cha cho người đi đường thì không thể gọi là ban ơn; cha mẹ còn sống mà giết mình thay người thì không thể gọi là nhân. Nay kinh Phật chép: Thái tử Tu Đại lấy của cải của cha bố thí cho người phương xa; lấy voi báu của nước tặng kẻ thù; đem cả vợ con cho người khác. Không kính cha mẹ mà kính người ngoài gọi là nghịch lễ; không yêu cha mẹ mà yêu người ngoài gọi là nghịch đức.</p>
 <p class="viet">Mâu Tử đáp: "Nghĩa trong Ngũ Kinh là lập con trưởng. Văn Vương thấy chí của Cơ Xương nên chuyển ngôi đích cho con thứ, rốt cuộc thành nghiệp nhà Chu, đạt đến thái bình. Nghĩa cưới vợ là phải thưa cha mẹ; vua Thuấn không thưa mà cưới để thành đại luân.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

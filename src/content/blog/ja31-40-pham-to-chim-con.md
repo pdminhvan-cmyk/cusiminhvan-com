@@ -155,6 +155,6 @@ Phẩm cũng có những lời khuyên xử thế quen thuộc: đoàn kết th�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja31](https://suttacentral.net/ja31/pli/ms), [ja32](https://suttacentral.net/ja32/pli/ms), [ja33](https://suttacentral.net/ja33/pli/ms), [ja34](https://suttacentral.net/ja34/pli/ms), [ja35](https://suttacentral.net/ja35/pli/ms), [ja36](https://suttacentral.net/ja36/pli/ms), [ja37](https://suttacentral.net/ja37/pli/ms), [ja38](https://suttacentral.net/ja38/pli/ms), [ja39](https://suttacentral.net/ja39/pli/ms), [ja40](https://suttacentral.net/ja40/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-04.htm).

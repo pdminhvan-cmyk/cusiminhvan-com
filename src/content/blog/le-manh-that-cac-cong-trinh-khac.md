@@ -9,7 +9,7 @@ tags: ["lê mạnh thát", "thư mục", "ngữ pháp tiếng phạn", "tạp ch
 work: "Thư mục các công trình của Lê Mạnh Thát (theo Tu viện Quảng Đức)"
 heroImage: "/images/posts/le-manh-that-cac-cong-trinh-khac-hero-v1.webp"
 heroAlt: "Minh họa bài Các công trình khác của Lê Mạnh Thát: ngữ pháp, luận tập, bài báo"
-source: "Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát"
+source: "Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ bách khoa về Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -60,5 +60,5 @@ Bài này là thư mục, ghi theo trang tiểu sử và thư mục của Tu vi�
 ## Nguồn tham khảo
 
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

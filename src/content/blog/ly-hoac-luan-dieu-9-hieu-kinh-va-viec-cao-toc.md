@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: hiếu kinh và việc cạo tóc"
 faq:
   - { q: "Điều 9 Lý Hoặc Luận hỏi gì?", a: "Hiếu Kinh nói: ‘Thân thể, tóc da, nhận từ cha mẹ, không dám hủy thương’. Tăng Tử lúc sắp mất, bảo mở tay mở chân ta xem." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hiếu kinh ngôn. Thân thể phát phu thọ chi phụ mẫu. Bất cảm huỷ thương. Tằng tử lâm một. Khởi dư thủ khởi dư túc. Kim sa môn thế đầu. Hà kỳ vi thánh nhân chi ngữ. Bất cáp hiếu tử chi đạo dã. Ngô tử thường hảo luận thị phi bình khúc trực. Nhi phản thiện chi hồ. Mưu tử viết. Phu san thánh hiền bất nhân. Bình bất trung bất trí dã. Bất nhân bất trí hà dĩ thụ đức. Đức tương bất thụ ngoan ngân chi trù dã.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2c16-3a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 9 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 9 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Hiếu Kinh nói: ‘Thân thể, tóc da, nhận từ cha mẹ, không dám hủy thương’. Tăng Tử lúc sắp mất, bảo mở tay mở chân ta xem. Nay Sa-môn cạo đầu, sao lại trái với lời Thánh nhân, không hợp với đạo con hiếu như vậy? Ông thường thích luận bàn thị phi, phân định cong thẳng, mà ngược lại cho việc đó là tốt sao?”</p>
 <p class="viet">Mâu Tử đáp: “Nói xấu thánh hiền là bất nhân, phân định không đúng là bất trí. Bất nhân bất trí thì lấy gì lập đức? Đức đã không lập, thì cũng như hạng ngu muội. Luận bàn đâu có dễ dàng! Xưa có người nước Tề đi thuyền qua sông, cha bị ngã xuống nước, con giật cánh tay, túm tóc cha, kéo lộn ngược để nước trong miệng chảy ra, nhờ đó mạng cha được cứu sống.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

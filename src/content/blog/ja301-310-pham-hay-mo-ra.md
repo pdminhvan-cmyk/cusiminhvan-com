@@ -194,6 +194,6 @@ Ja 305 có câu kệ nổi tiếng: không có chỗ kín cho kẻ làm ác, nơ
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja301](https://suttacentral.net/ja301/pli/ms), [ja302](https://suttacentral.net/ja302/pli/ms), [ja303](https://suttacentral.net/ja303/pli/ms), [ja304](https://suttacentral.net/ja304/pli/ms), [ja305](https://suttacentral.net/ja305/pli/ms), [ja306](https://suttacentral.net/ja306/pli/ms), [ja307](https://suttacentral.net/ja307/pli/ms), [ja308](https://suttacentral.net/ja308/pli/ms), [ja309](https://suttacentral.net/ja309/pli/ms), [ja310](https://suttacentral.net/ja310/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-05.htm).

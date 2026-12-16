@@ -171,6 +171,6 @@ Hai bài kệ Ja 244 là chỗ thuần giáo lý nhất của phẩm: ước mu�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja241](https://suttacentral.net/ja241/pli/ms), [ja242](https://suttacentral.net/ja242/pli/ms), [ja243](https://suttacentral.net/ja243/pli/ms), [ja244](https://suttacentral.net/ja244/pli/ms), [ja245](https://suttacentral.net/ja245/pli/ms), [ja246](https://suttacentral.net/ja246/pli/ms), [ja247](https://suttacentral.net/ja247/pli/ms), [ja248](https://suttacentral.net/ja248/pli/ms), [ja249](https://suttacentral.net/ja249/pli/ms), [ja250](https://suttacentral.net/ja250/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-13.htm).

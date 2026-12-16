@@ -172,6 +172,6 @@ Phần còn lại của phẩm đi qua nhiều mặt của đời sống: làm v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja151](https://suttacentral.net/ja151/pli/ms), [ja152](https://suttacentral.net/ja152/pli/ms), [ja153](https://suttacentral.net/ja153/pli/ms), [ja154](https://suttacentral.net/ja154/pli/ms), [ja155](https://suttacentral.net/ja155/pli/ms), [ja156](https://suttacentral.net/ja156/pli/ms), [ja157](https://suttacentral.net/ja157/pli/ms), [ja158](https://suttacentral.net/ja158/pli/ms), [ja159](https://suttacentral.net/ja159/pli/ms), [ja160](https://suttacentral.net/ja160/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-04.htm).

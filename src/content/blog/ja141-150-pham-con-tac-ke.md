@@ -155,6 +155,6 @@ Bài kệ cây một lá (Ja 149) có lẽ là lời nhắc dễ nhớ nhất c�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01c.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja141](https://suttacentral.net/ja141/pli/ms), [ja142](https://suttacentral.net/ja142/pli/ms), [ja143](https://suttacentral.net/ja143/pli/ms), [ja144](https://suttacentral.net/ja144/pli/ms), [ja145](https://suttacentral.net/ja145/pli/ms), [ja146](https://suttacentral.net/ja146/pli/ms), [ja147](https://suttacentral.net/ja147/pli/ms), [ja148](https://suttacentral.net/ja148/pli/ms), [ja149](https://suttacentral.net/ja149/pli/ms), [ja150](https://suttacentral.net/ja150/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-03.htm).

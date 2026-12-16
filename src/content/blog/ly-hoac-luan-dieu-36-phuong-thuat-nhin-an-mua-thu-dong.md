@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: phương thuật nhịn ăn mùa thu đ�
 faq:
   - { q: "Điều 36 Lý Hoặc Luận hỏi gì?", a: "Phương thuật thần tiên mùa thu mùa đông không ăn, hoặc vào phòng mười ngày không ra, có thể gọi là điềm đạm đến cùng cực. Tôi cho là đáng tôn đáng quý, hẳn là Phật đạo không bằng chăng?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thần tiên chi thuật thu đông bất thực. Hoặc nhập thất luỵ tuần nhi bất xuất. Khả vị [ ＊ ] đảm phạ chi chí dã. Bộc dĩ vi khả tôn nhi quý. Đãi Phật đạo chi bất nhược hồ. Mưu tử viết. Chỉ nam vi bắc tự vị bất hoặc. Dĩ tây vi đông tự vị bất mông. Dĩ 鵄 kiêu nhi tiếu phượng hoàng. Chấp lâu dẫn nhi điệu quy long. Thiền chi bất thực quân tử bất quý. Oa mãng huyệt tạng thánh nhân bất trùng. Khổng tử viết.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6c18-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 36 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 36 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Phương thuật thần tiên mùa thu mùa đông không ăn, hoặc vào phòng mười ngày không ra, có thể gọi là điềm đạm đến cùng cực. Tôi cho là đáng tôn đáng quý, hẳn là Phật đạo không bằng chăng?”</p>
 <p class="viet">Mâu Tử đáp: “Chỉ Nam làm Bắc tự bảo không lầm; lấy Tây làm Đông tự bảo không mê; lấy chim cú chim diều mà cười chim phượng hoàng; bắt con sâu con giun mà trêu rùa thần rồng thiêng. Con ve không ăn, quân tử không quý; ếch rắn trốn hang, thánh nhân không trọng. Khổng Tử nói: ‘Tính của trời đất con người là quý’. Chưa từng nghe tôn sùng ve rắn vậy.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

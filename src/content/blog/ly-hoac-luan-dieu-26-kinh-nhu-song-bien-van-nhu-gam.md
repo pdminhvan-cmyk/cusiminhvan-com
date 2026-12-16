@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: kinh như sông biển, văn như gấm"
 faq:
   - { q: "Điều 26 Lý Hoặc Luận hỏi gì?", a: "Ông nói kinh như sông biển, văn như gấm vóc, sao không dùng kinh Phật để đáp lời tôi hỏi, mà lại dẫn Kinh Thi, Kinh Thư, gộp cái khác làm cái giống nhau?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tử vân kinh như giang hải kỳ văn như cẩm tú. Hà bất dĩ Phật kinh đáp ngô vấn. Nhi phục dẫn thi thư. Cáp dị vi đồng hồ. Mưu tử viết. Khát giả bất tất tu giang hải nhi ẩm. Cơ giả bất tất đãi ngao thương nhi bão. Đạo vi trí giả thiết. Biện vi đạt giả thông. Thư vi hiểu giả truyền. Sự vi kiến giả minh. Ngô dĩ tử tri kỳ ý cố dẫn kỳ sự. Nhược thuyết Phật kinh chi ngữ. Đàm vô vi chi yêu.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b29-c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 26 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 26 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Ông nói kinh như sông biển, văn như gấm vóc, sao không dùng kinh Phật để đáp lời tôi hỏi, mà lại dẫn Kinh Thi, Kinh Thư, gộp cái khác làm cái giống nhau?”</p>
 <p class="viet">Mâu Tử đáp: “Người khát không nhất thiết phải đợi sông biển mới uống, người đói không nhất thiết phải đợi kho vựa mới no. Đạo mở cho người trí, biện thông cho người đạt, sách truyền cho người hiểu, việc sáng cho người thấy. Tôi vì biết ông hiểu ý đó nên dẫn việc đó. Nếu nói lời kinh Phật, bàn điều cốt yếu của vô vi, thì ví như đối với người mù mà nói năm màu, vì người điếc mà gảy năm âm vậy.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

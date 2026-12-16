@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: ngũ kinh và đạo phật"
 faq:
   - { q: "Điều 4 Lý Hoặc Luận hỏi gì?", a: "Khổng Tử dùng Ngũ Kinh làm đạo giáo, có thể chắp tay mà tụng, dốc lòng mà hành. Nay ông nói Đạo hư vô thấp thoáng, không thấy ý tứ, không chỉ rõ sự việc, sao lại khác biệt với lời Thánh nhân như vậy?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khổng tử dĩ ngũ kinh vi đạo giáo. Khả củng nhi tụng lý nhi hành. Kim tử thuyết đạo hư vô hoảng hốt. Bất kiến kỳ ý. Bất chỉ kỳ sự. Hà dữ thánh nhân ngôn dị hồ. Mưu tử viết. Bất khả dĩ sở tập vi trùng sở hy vi khinh. Hoặc ư ngoại loại thất ư trung tình. Lập sự bất thất đạo đức. Do điệu huyền bất thất cung thương. Thiên đạo pháp tứ thời. Nhân đạo pháp ngũ thường. Lão tử viết. Hữu vật hỗn thành tiên thiên địa sanh.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2a19-a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 4 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 4 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Khổng Tử dùng Ngũ Kinh làm đạo giáo, có thể chắp tay mà tụng, dốc lòng mà hành. Nay ông nói Đạo hư vô thấp thoáng, không thấy ý tứ, không chỉ rõ sự việc, sao lại khác biệt với lời Thánh nhân như vậy?”</p>
 <p class="viet">Mâu Tử đáp: “Không nên xem trọng những gì mình đã quen, xem nhẹ những gì mình hiếm thấy. Hoặc bị lầm lẫn bởi vẻ bề ngoài mà đánh mất cái thực chất bên trong. Lập sự không rời đạo đức, giống như điều chỉnh dây đàn không sai cung thương. Thiên đạo phỏng theo bốn mùa, nhân đạo phỏng theo ngũ thường. Lão Tử nói: ‘Có vật hỗn thành, sinh trước cả trời đất, có thể làm mẹ thiên hạ.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

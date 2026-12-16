@@ -192,6 +192,6 @@ Ja 349 cảnh tỉnh về lời đâm thọc: chia rẽ được cả sư tử v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-04.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja341](https://suttacentral.net/ja341/pli/ms), [ja342](https://suttacentral.net/ja342/pli/ms), [ja343](https://suttacentral.net/ja343/pli/ms), [ja344](https://suttacentral.net/ja344/pli/ms), [ja345](https://suttacentral.net/ja345/pli/ms), [ja346](https://suttacentral.net/ja346/pli/ms), [ja347](https://suttacentral.net/ja347/pli/ms), [ja348](https://suttacentral.net/ja348/pli/ms), [ja349](https://suttacentral.net/ja349/pli/ms), [ja350](https://suttacentral.net/ja350/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập III, [bản gốc](http://budsas.net/uni/u-kinh-tieubo6/tb6-09.htm).

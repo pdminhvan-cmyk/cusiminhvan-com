@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: sách phật ở đông quán, thái h�
 faq:
   - { q: "Điều 27 Lý Hoặc Luận hỏi gì?", a: "Tôi xưa ở kinh sư, vào Đông Quán chơi Thái Học, xem điều các bậc tuấn sĩ quy định, nghe điều chốn nho lâm luận bàn. Chưa từng nghe việc tu Phật đạo là quý, tự hủy hoại dung mạo là cao thượng." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngô tích tại kinh sư. Nhập đông quán du thái học. Thị tuấn sĩ chi sở quy. Thính nho lâm chi sở luận. Vị văn tu Phật đạo dĩ vi quý. Tự tổn dung dĩ vi thướng dã. Ngô tử hạt vi đam chi tai. Phu hành mê tắc cải lộ. Thuật cùng tắc phản cố. Khả bất tư dữ. Mưu tử viết. Phu trường ư biến giả bất khả thị dĩ trá thông ư đạo giả bất khả kinh dĩ quái. Thẩm ư từ giả bất khả hoặc dĩ ngôn.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5c11-c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 27 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 27 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Tôi xưa ở kinh sư, vào Đông Quán chơi Thái Học, xem điều các bậc tuấn sĩ quy định, nghe điều chốn nho lâm luận bàn. Chưa từng nghe việc tu Phật đạo là quý, tự hủy hoại dung mạo là cao thượng. Ông cớ sao lại say mê thế? Phải chăng đi lầm đường thì đổi lối, học thuật cùng thì quay về cội cũ, há không thể nghĩ lại sao?”</p>
 <p class="viet">Mâu Tử đáp: “Kẻ giỏi biến hóa không thể cho xem sự dối trá, người thông suốt đạo không thể làm kinh hãi bằng sự quái dị, kẻ xét kỹ lời không thể làm mê hoặc bằng ngôn từ, người đạt thấu nghĩa không thể làm lay động bằng lợi lộc vậy. Lão Tử nói: ‘Danh là cái hại của thân, lợi là cái uế của hạnh’. Lại nói: ‘Bày dối trá lập quyền biến, hư vô tự làm quý’.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

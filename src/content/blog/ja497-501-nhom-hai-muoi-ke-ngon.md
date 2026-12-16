@@ -240,6 +240,6 @@ Ja 498 và Ja 500 cùng hỏi cái gì đáng giá hơn. Hai người bạn cũ,
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-20a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/33/33-20a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja497](https://suttacentral.net/ja497/pli/ms), [ja498](https://suttacentral.net/ja498/pli/ms), [ja499](https://suttacentral.net/ja499/pli/ms), [ja500](https://suttacentral.net/ja500/pli/ms), [ja501](https://suttacentral.net/ja501/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-05.htm).

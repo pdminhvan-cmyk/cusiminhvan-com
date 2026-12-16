@@ -155,6 +155,6 @@ Giữa phẩm là ba bài kệ về giới và lời nói: con rắn độc bi�
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja81](https://suttacentral.net/ja81/pli/ms), [ja82](https://suttacentral.net/ja82/pli/ms), [ja83](https://suttacentral.net/ja83/pli/ms), [ja84](https://suttacentral.net/ja84/pli/ms), [ja85](https://suttacentral.net/ja85/pli/ms), [ja86](https://suttacentral.net/ja86/pli/ms), [ja87](https://suttacentral.net/ja87/pli/ms), [ja88](https://suttacentral.net/ja88/pli/ms), [ja89](https://suttacentral.net/ja89/pli/ms), [ja90](https://suttacentral.net/ja90/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-09.htm).

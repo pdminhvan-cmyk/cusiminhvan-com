@@ -11,11 +11,11 @@ heroAlt: "Minh họa Cư Trần Lạc Đạo Phú đệ ngũ hội"
 faq:
   - { q: "Đệ ngũ hội mở đầu thế nào?", a: "Vậy mới hay!." }
   - { q: "Cư Trần Lạc Đạo Phú viết bằng chữ gì?", a: "Chữ Nôm, riêng bài kệ cuối bằng chữ Hán." }
-source: "bản dịch cộng đồng (chữ Nôm, quốc ngữ)"
+source: "bản lưu hành phổ biến (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Đệ ngũ hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Vậy mới hay!" và gồm 21 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Đệ ngũ hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Vậy mới hay!" và gồm 21 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,32 +23,32 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 
 ## Mở đầu hội
 
-<div class="kinh"><div class="kinh-head">Đệ ngũ hội, chữ Nôm - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ ngũ hội, chữ Nôm</div><div class="kinh-body">
 <p class="viet">丕買処</p>
 <p class="viet">孛於宮茹</p>
 <p class="viet">庄沛寻賒</p>
 <p class="viet">因虧本年些寻孛</p>
 <p class="viet">典谷処㐱孛羅些</p>
 <p class="viet">禪午朩句,聮釀工圭何有</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_ng%C5%A9_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_ng%C5%A9_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Đệ ngũ hội, quốc ngữ - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ ngũ hội, quốc ngữ</div><div class="kinh-body">
 <p class="viet">Vậy mới hay!</p>
 <p class="viet">Bụt ở cong nhà;</p>
 <p class="viet">Chẳng phải tìm xa.</p>
 <p class="viet">Nhân khuây bản nên ta tìm bụt;</p>
 <p class="viet">Đến cốc hay chỉn bụt là ta.</p>
 <p class="viet">Thiền ngỏ năm câu, nằm nhãng cong quê Hà Hữu;</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_ng%C5%A9_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_ng%C5%A9_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết hội
 
-<div class="kinh"><div class="kinh-head">Đệ ngũ hội, quốc ngữ (kết) - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ ngũ hội, quốc ngữ (kết)</div><div class="kinh-body">
 <p class="viet">Lẩy cội tìm cành, còn khá tiếc Câu Chi trưởng lão;</p>
 <p class="viet">Quay đầu chớp bóng, ắt kham cười Diễn Nhã Đạt Đa.</p>
 <p class="viet">Lọt quyển kim cương, há mặt hầu thông nên nóng;</p>
 <p class="viet">Nuốt bồng lật cức, nào tay phải xước tượng da.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_ng%C5%A9_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_ng%C5%A9_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc hội này thế nào
 
@@ -65,5 +65,6 @@ Bài phú dùng nhiều điển Thiền tông và thuật ngữ Phật học Há
 - [Cư Trần Lạc Đạo Phú: tổng quan](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

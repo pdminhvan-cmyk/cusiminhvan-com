@@ -155,6 +155,6 @@ Hai bài kệ Ja 55-56 đặc biệt vì dùng thẳng ngôn ngữ tu giải tho
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja51](https://suttacentral.net/ja51/pli/ms), [ja52](https://suttacentral.net/ja52/pli/ms), [ja53](https://suttacentral.net/ja53/pli/ms), [ja54](https://suttacentral.net/ja54/pli/ms), [ja55](https://suttacentral.net/ja55/pli/ms), [ja56](https://suttacentral.net/ja56/pli/ms), [ja57](https://suttacentral.net/ja57/pli/ms), [ja58](https://suttacentral.net/ja58/pli/ms), [ja59](https://suttacentral.net/ja59/pli/ms), [ja60](https://suttacentral.net/ja60/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-06.htm).

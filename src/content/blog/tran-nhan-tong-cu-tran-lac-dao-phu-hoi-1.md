@@ -11,11 +11,11 @@ heroAlt: "Minh họa Cư Trần Lạc Đạo Phú đệ nhất hội"
 faq:
   - { q: "Đệ nhất hội mở đầu thế nào?", a: "Mình ngồi thành thị." }
   - { q: "Cư Trần Lạc Đạo Phú viết bằng chữ gì?", a: "Chữ Nôm, riêng bài kệ cuối bằng chữ Hán." }
-source: "bản dịch cộng đồng (chữ Nôm, quốc ngữ)"
+source: "bản lưu hành phổ biến (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Đệ nhất hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Mình ngồi thành thị" và gồm 14 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Đệ nhất hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Mình ngồi thành thị" và gồm 14 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,32 +23,32 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 
 ## Mở đầu hội
 
-<div class="kinh"><div class="kinh-head">Đệ nhất hội, chữ Nôm - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ nhất hội, chữ Nôm</div><div class="kinh-body">
 <p class="viet">命憹城市</p>
 <p class="viet">涅用山林</p>
 <p class="viet">怺業朗安閑體性</p>
 <p class="viet">姅挧耒自在身心</p>
 <p class="viet">貪愛源停,庄群汝珠腰玉貴</p>
 <p class="viet">是非曢朗,特油牐燕說鶯吟</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Đệ nhất hội, quốc ngữ - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ nhất hội, quốc ngữ</div><div class="kinh-body">
 <p class="viet">Mình ngồi thành thị;</p>
 <p class="viet">Nết dụng sơn lâm.</p>
 <p class="viet">Muôn nghiệp lặng an nhàn thể tính;</p>
 <p class="viet">Nửa ngày rồi tự tại thân tâm.</p>
 <p class="viet">Tham ái nguồn dừng, chẳng còn nhớ châu yêu ngọc quý;</p>
 <p class="viet">Thị phi tiếng lặng, được dầu nghe yến thốt oanh ngâm.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết hội
 
-<div class="kinh"><div class="kinh-head">Đệ nhất hội, quốc ngữ (kết) - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ nhất hội, quốc ngữ (kết)</div><div class="kinh-body">
 <p class="viet">Lo hoán cốt ước phi thăng, đan thần mới phục;</p>
 <p class="viet">Nhắm trường sinh về thượng giới, thuốc thỏ còn đam.</p>
 <p class="viet">Sách dễ xem chơi, yêu tính sáng yêu hơn châu báu;</p>
 <p class="viet">Kinh nhàn đọc dấu, trọng lòng rồi trọng nữa hoàng kim.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BA%A5t_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc hội này thế nào
 
@@ -64,5 +64,6 @@ Bài phú dùng nhiều điển Thiền tông và thuật ngữ Phật học Há
 - [Cư Trần Lạc Đạo Phú: tổng quan](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

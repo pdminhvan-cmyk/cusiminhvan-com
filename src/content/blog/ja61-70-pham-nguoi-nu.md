@@ -155,6 +155,6 @@ Các bài cuối mở rộng sang những giá trị khác: tình anh em ruột 
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja61](https://suttacentral.net/ja61/pli/ms), [ja62](https://suttacentral.net/ja62/pli/ms), [ja63](https://suttacentral.net/ja63/pli/ms), [ja64](https://suttacentral.net/ja64/pli/ms), [ja65](https://suttacentral.net/ja65/pli/ms), [ja66](https://suttacentral.net/ja66/pli/ms), [ja67](https://suttacentral.net/ja67/pli/ms), [ja68](https://suttacentral.net/ja68/pli/ms), [ja69](https://suttacentral.net/ja69/pli/ms), [ja70](https://suttacentral.net/ja70/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-07.htm).

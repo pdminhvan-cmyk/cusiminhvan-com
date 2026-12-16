@@ -11,7 +11,7 @@ heroAlt: "Minh họa Trần Nhân Tông ở Yên Tử"
 faq:
   - { q: "Trần Nhân Tông sinh và mất năm nào?", a: "1258–1308." }
   - { q: "Thiền phái Trúc Lâm do ai sáng lập?", a: "Trần Nhân Tông, sơ tổ Trúc Lâm Yên Tử." }
-source: "bản dịch cộng đồng"
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
@@ -32,12 +32,12 @@ Nguồn chính về cuộc đời Trần Nhân Tông là Đại Việt Sử Ký 
 
 ## Tinh thần cư trần lạc đạo
 
-<div class="kinh"><div class="kinh-head">Kệ kết Cư Trần Lạc Đạo Phú - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Kệ kết Cư Trần Lạc Đạo Phú</div><div class="kinh-body">
 <p class="viet">Cư trần lạc đạo thả tùy duyên,</p>
 <p class="viet">Cơ tắc xan hề khốn tắc miên.</p>
 <p class="viet">Gia trung hữu bảo hưu tầm mịch,</p>
 <p class="viet">Đối kính vô tâm mạc vấn thiền.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/K%E1%BB%87_v%C3%A2n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/K%E1%BB%87_v%C3%A2n" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Tác phẩm còn lại
 
@@ -93,5 +93,6 @@ Các tác phẩm chỉ còn tên hoặc chưa có văn bản đã kiểm trong k
 - [Chứng Đạo Ca của Vĩnh Gia](/blog/vinh-gia-chung-dao-ca-tong-quan/)
 - [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

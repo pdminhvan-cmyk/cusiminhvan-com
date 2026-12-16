@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-nguyet-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Nguyệt của Trần Nhân Tông"
 faq:
   - { q: "\"Nguyệt\" là thể thơ gì?", a: "Thất ngôn tứ tuyệt." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Nguyệt là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Bài thơ Nguyệt là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,26 +23,26 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Nguyệt, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Nguyệt, Nguyên văn chữ Hán</div><div class="kinh-body">
 <p class="viet">半窗燈影滿床書，</p>
 <p class="viet">露滴秋庭夜氣虛。</p>
 <p class="viet">睡起砧聲無覓處，</p>
 <p class="viet">木樨花上月來初。</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Nguy%E1%BB%87t" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Nguy%E1%BB%87t" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Nguyệt, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Nguyệt, Phiên âm Hán Việt</div><div class="kinh-body">
 <p class="viet">Bán song đăng ảnh mãn sàng thư,</p>
 <p class="viet">Lộ trích thu đình dạ khí hư.</p>
 <p class="viet">Thụy khởi châm thanh vô mịch xứ,</p>
 <p class="viet">Mộc tê hoa thượng nguyệt lai sơ.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Nguy%E1%BB%87t" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Nguy%E1%BB%87t" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Nguyệt, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Nguyệt, Dịch nghĩa</div><div class="kinh-body">
 <p class="viet">Bóng đèn soi nửa cửa sổ, sách đầy giường,</p>
 <p class="viet">Móc rơi trên sân thu, hơi đêm thoáng mát.</p>
 <p class="viet">Tỉnh giấc không biết tiếng chày nện vải ở nơi nào,</p>
 <p class="viet">Trên chùm hoa quế trăng vừa mọc.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Nguy%E1%BB%87t" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Nguy%E1%BB%87t" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -58,5 +58,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

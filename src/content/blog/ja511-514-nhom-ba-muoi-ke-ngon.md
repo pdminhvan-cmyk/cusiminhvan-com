@@ -235,6 +235,6 @@ Ja 513 và Ja 514 đặt sự giữ lời và sự nhẫn cạnh nhau. Cha con v
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/33/33-30a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập II (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 33), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/33/33-30a.htm); bản PDF [33_Ja_II.pdf](https://tamtangpaliviet.net/TTPV/33_Ja_II.pdf).
 - Pāḷi: [ja511](https://suttacentral.net/ja511/pli/ms), [ja512](https://suttacentral.net/ja512/pli/ms), [ja513](https://suttacentral.net/ja513/pli/ms), [ja514](https://suttacentral.net/ja514/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập V, [bản gốc](http://budsas.net/uni/u-kinh-tieubo8/tb8-07.htm).

@@ -170,6 +170,6 @@ Giữa phẩm, Ja 196 nói thẳng về lời Phật dạy như con ngựa bay �
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja191](https://suttacentral.net/ja191/pli/ms), [ja192](https://suttacentral.net/ja192/pli/ms), [ja193](https://suttacentral.net/ja193/pli/ms), [ja194](https://suttacentral.net/ja194/pli/ms), [ja195](https://suttacentral.net/ja195/pli/ms), [ja196](https://suttacentral.net/ja196/pli/ms), [ja197](https://suttacentral.net/ja197/pli/ms), [ja198](https://suttacentral.net/ja198/pli/ms), [ja199](https://suttacentral.net/ja199/pli/ms), [ja200](https://suttacentral.net/ja200/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm).

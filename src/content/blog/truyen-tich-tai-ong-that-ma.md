@@ -113,5 +113,5 @@ Khác biệt cần nói rõ: Hoài Nam Tử dừng ở chỗ "họa phúc khó l
 
 ## Nguồn tham khảo
 
-- Hoài Nam Tử, thiên Nhân gian huấn, bản dịch cộng đồng (kiểm 28/11/2026).
+- Hoài Nam Tử, thiên Nhân gian huấn, bản lưu hành phổ biến (kiểm 28/11/2026).
 - Tài liệu "Úc văn hoa chương", Cục Giáo dục Hồng Kông, bài 32 "Tái ông thất mã" (đối chiếu nguyên văn, kiểm 28/11/2026).

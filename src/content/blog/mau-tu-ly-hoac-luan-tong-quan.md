@@ -11,7 +11,7 @@ heroAlt: "Minh họa tổng quan Lý Hoặc Luận"
 faq:
   - { q: "Lý Hoặc Luận có bao nhiêu điều?", a: "37 điều vấn đáp, cùng lời tựa và phần kết." }
   - { q: "Lý Hoặc Luận ở đâu trong Đại tạng?", a: "Hoằng Minh Tập quyển 1, T52 no. 2102." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -97,5 +97,5 @@ Số thứ tự theo cách chia 37 điều truyền thống. Bản Hán CBETA c�
 ## Nguồn tham khảo
 
 - Hán: T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

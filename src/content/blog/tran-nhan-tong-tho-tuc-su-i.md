@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-tuc-su-i-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Tức sự I của Trần Nhân Tông"
 faq:
   - { q: "\"Tức sự I\" là thể thơ gì?", a: "thơ chữ Hán." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Tức sự I là một bài thơ chữ hán của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Bài thơ Tức sự I là một bài thơ chữ hán của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,20 +23,20 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Tức sự I, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tức sự I, Nguyên văn chữ Hán</div><div class="kinh-body">
 <p class="viet">會稽舊事君須記，</p>
 <p class="viet">驩演猶存十萬兵。</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Tức sự I, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tức sự I, Phiên âm Hán Việt</div><div class="kinh-body">
 <p class="viet">Cối Kê cựu sự quân tu ký,</p>
 <p class="viet">Hoan Diễn do tồn thập vạn binh.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Tức sự I, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tức sự I, Dịch nghĩa</div><div class="kinh-body">
 <p class="viet">Việc cũ ở Cối Kê ngươi nên nhớ,</p>
 <p class="viet">Châu Hoan, Châu Diễn đang còn hàng chục vạn quân.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/T%E1%BB%A9c_s%E1%BB%B1_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29/I" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -52,5 +52,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

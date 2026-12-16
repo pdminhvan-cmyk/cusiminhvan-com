@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-tao-mai-ii-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Tảo mai II của Trần Nhân Tông"
 faq:
   - { q: "\"Tảo mai II\" là thể thơ gì?", a: "Thất ngôn bát cú." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Tảo mai II là một bài thất ngôn bát cú của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Bài thơ Tảo mai II là một bài thất ngôn bát cú của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,7 +23,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Tảo mai II, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tảo mai II, Nguyên văn chữ Hán</div><div class="kinh-body">
 <p class="viet">五日驚寒懶出門，</p>
 <p class="viet">東風先已到孤根。</p>
 <p class="viet">影橫水面冰初泮，</p>
@@ -32,9 +32,9 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">畫龍吹濕玉關雲。</p>
 <p class="viet">一枝迷入故人夢，</p>
 <p class="viet">覺後不堪持贈君。</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/T%E1%BA%A3o_mai/II" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/T%E1%BA%A3o_mai/II" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Tảo mai II, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tảo mai II, Phiên âm Hán Việt</div><div class="kinh-body">
 <p class="viet">Ngũ nhật kinh hàn lãn xuất môn,</p>
 <p class="viet">Đông phong tiên dĩ đáo cô côn (căn).</p>
 <p class="viet">Ảnh hoành thủy diện băng sơ bạn,</p>
@@ -43,9 +43,9 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Họa long xuy thấp Ngọc Quan vân.</p>
 <p class="viet">Nhất chi mê nhập cố nhân mộng,</p>
 <p class="viet">Giác hậu bất kham trì tặng quân.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/T%E1%BA%A3o_mai/II" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/T%E1%BA%A3o_mai/II" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Tảo mai II, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Tảo mai II, Dịch nghĩa</div><div class="kinh-body">
 <p class="viet">Chỉ năm ngày sợ rét lười ra khỏi cửa,</p>
 <p class="viet">Mà gió xuân đã sớm đến với gốc cây cô đơn.</p>
 <p class="viet">Bóng ngả trên mặt nước, băng giá bắt đầu tan,</p>
@@ -54,7 +54,7 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 <p class="viet">Tiếng sáo Họa long ẩm ướt đám mây Ngọc Quan.</p>
 <p class="viet">Một cành hoa lạc vào giấc mộng cố nhân,</p>
 <p class="viet">Tỉnh dậy, không thể đem tặng anh được.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/T%E1%BA%A3o_mai/II" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/T%E1%BA%A3o_mai/II" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -70,5 +70,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

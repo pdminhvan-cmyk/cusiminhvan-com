@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: lời chân thật và kinh phật nhi�
 faq:
   - { q: "Điều 5 Lý Hoặc Luận hỏi gì?", a: "Phát ngôn chân thực nhất thì không hoa mỹ, lời lẽ chí lý nhất thì không trang sức. Lời tóm lược mà đạt ý là đẹp, sự việc ít ỏi mà thông suốt là sáng suốt." }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,10 +28,10 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phu chí thực bất hoa. Chí từ bất sức. Ngôn yêu nhi chí giả ly. Sự quả nhi đạt giả minh. Cố châu ngọc thiểu nhi quý. Ngoã lịch đa nhi tiện. Thánh nhân chế thất kinh chi bản. Bất quá tam vạn ngôn. Chúng sự bị yên. Kim Phật kinh cuộn dĩ vạn kế. Ngôn dĩ ức số. Phi nhất nhân lực sở năng kham dã. Bộc dĩ vi phiền nhi bất yêu hĩ. Mưu tử viết. Giang hải sở dĩ dị ư hành lạo giả. Dĩ kỳ thâm quảng dã.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2a29-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 5 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 5 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Phát ngôn chân thực nhất thì không hoa mỹ, lời lẽ chí lý nhất thì không trang sức. Lời tóm lược mà đạt ý là đẹp, sự việc ít ỏi mà thông suốt là sáng suốt. Cho nên châu ngọc ít thì quý, ngói sỏi nhiều thì rẻ. Thánh nhân chế định cái gốc của Thất Kinh không quá ba vạn lời, mà muôn việc đều đầy đủ ở trong. Nay kinh Phật quyển tính bằng hàng vạn, lời tính bằng hàng ức, không phải sức một người có thể kham nổi.</p>
 <p class="viet">Mâu Tử đáp: “Sông biển sở dĩ khác với nước vũng rãnh là vì nó sâu rộng; năm núi lớn sở sở dĩ khác với gò đồi là vì nó cao lớn. Nếu núi cao không vượt hơn gò đống, cừu què cũng leo lên đỉnh; vực sâu không tách rời dòng nước nhỏ, trẻ con cũng tắm ở trong đầm. Ngựa kỳ ký không ở trong vườn thú, cá nuốt thuyền không bơi ở khe nước sâu vài thước.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đoạn kết của điều này
 
@@ -42,7 +42,7 @@ index: false
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -59,5 +59,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

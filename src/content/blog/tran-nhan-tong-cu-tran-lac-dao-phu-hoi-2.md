@@ -11,11 +11,11 @@ heroAlt: "Minh họa Cư Trần Lạc Đạo Phú đệ nhị hội"
 faq:
   - { q: "Đệ nhị hội mở đầu thế nào?", a: "Biết vậy!." }
   - { q: "Cư Trần Lạc Đạo Phú viết bằng chữ gì?", a: "Chữ Nôm, riêng bài kệ cuối bằng chữ Hán." }
-source: "bản dịch cộng đồng (chữ Nôm, quốc ngữ)"
+source: "bản lưu hành phổ biến (chữ Nôm, quốc ngữ)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Đệ nhị hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Biết vậy!" và gồm 15 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Đệ nhị hội của Cư Trần Lạc Đạo Phú, bài phú chữ Nôm của Phật hoàng Trần Nhân Tông. Hội này mở đầu bằng câu "Biết vậy!" và gồm 15 vế. Bài trích nguyên văn Nôm và quốc ngữ theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,32 +23,32 @@ Cư Trần Lạc Đạo Phú gồm mười hội (đoạn) viết bằng chữ N
 
 ## Mở đầu hội
 
-<div class="kinh"><div class="kinh-head">Đệ nhị hội, chữ Nôm - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ nhị hội, chữ Nôm</div><div class="kinh-body">
 <p class="viet">別丕</p>
 <p class="viet">免特峼耒</p>
 <p class="viet">庄群法恪</p>
 <p class="viet">廛性瞆性買侯安</p>
 <p class="viet">裵念妄念停庄錯</p>
 <p class="viet">悉除人我時歯相實金剛</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Đệ nhị hội, quốc ngữ - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ nhị hội, quốc ngữ</div><div class="kinh-body">
 <p class="viet">Biết vậy!</p>
 <p class="viet">Miễn được lòng rồi;</p>
 <p class="viet">Chẳng còn phép khác.</p>
 <p class="viet">Gìn tính sáng tính mới hầu an;</p>
 <p class="viet">Nén niềm vọng niềm dừng chẳng thác.</p>
 <p class="viet">Dứt trừ nhân ngã thời ra tướng báu kim cương;</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Kết hội
 
-<div class="kinh"><div class="kinh-head">Đệ nhị hội, quốc ngữ (kết) - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đệ nhị hội, quốc ngữ (kết)</div><div class="kinh-body">
 <p class="viet">Ăn rau ăn trái, nghiệp miệng chẳng hiềm thửa đắng cay;</p>
 <p class="viet">Vận giấy vận sồi, thân căn có ngại chi đen bạc.</p>
 <p class="viet">Nhược chỉn vui bề đạo đức, nửa gian lều quý nửa thiên cung;</p>
 <p class="viet">Dầu năng miễn thửa nhân nghì, ba phiến ngói yêu hơn lầu gác.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/C%C6%B0_tr%E1%BA%A7n_l%E1%BA%A1c_%C4%91%E1%BA%A1o_ph%C3%BA/%C4%90%E1%BB%87_nh%E1%BB%8B_h%E1%BB%99i" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc hội này thế nào
 
@@ -65,5 +65,6 @@ Bài phú dùng nhiều điển Thiền tông và thuật ngữ Phật học Há
 - [Cư Trần Lạc Đạo Phú: tổng quan](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Trần Nhân Tông: cuộc đời và tác phẩm](/blog/tran-nhan-tong-cuoc-doi-va-tac-pham/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

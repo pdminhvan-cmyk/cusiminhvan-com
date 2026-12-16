@@ -8,7 +8,7 @@ tags: ["lê mạnh thát", "từ điển phật học", "a-di-đà", "bách khoa
 work: "Từ điển Bách khoa Phật giáo Việt Nam, tập I-II (Lê Mạnh Thát, Tu thư Vạn Hạnh, 1981-1982)"
 heroImage: "/images/posts/tu-dien-bach-khoa-phat-giao-viet-nam-le-manh-that-hero-v1.webp"
 heroAlt: "Minh họa bài Từ điển Bách khoa Phật giáo Việt Nam (Lê Mạnh Thát)"
-source: "Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ Lê Mạnh Thát"
+source: "Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II · Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát · mục từ bách khoa về Lê Mạnh Thát"
 draft: false
 index: false
 ---
@@ -46,5 +46,5 @@ Hai tập đầu mới đi được một phần rất nhỏ của vần A, cho 
 
 - Lê Mạnh Thát, Từ điển Bách khoa Phật giáo Việt Nam tập II (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-1608/Tu-dien-BACH-KHOA-PHAT-GIAO-VIET-NAM-tap-II-.html" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

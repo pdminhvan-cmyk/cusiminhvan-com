@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: tu đạo để khỏi bệnh"
 faq:
   - { q: "Điều 32 Lý Hoặc Luận hỏi gì?", a: "Người tu đạo nói có thể đẩy lùi tật bệnh không đau, không dùng châm thuốc mà khỏi. Có chuyện đó không? Sao nhà Phật có bệnh lại dùng châm thuốc?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vi đạo chi nhân vân. Năng 却 tật bất bệnh. Bất ngự châm dược nhi dũ hữu chi hồ. Hà dĩ Phật gia hữu bệnh nhi tiến châm dược da. Mưu tử viết. Lão tử vân. Vật tráng tắc lão. Vị chi bất đạo. Bất đạo tảo dĩ duy hữu đắc đạo giả bất sanh. Bất sanh diệc bất tráng. Bất tráng diệc bất lão. Bất lão diệc bất bệnh. Bất bệnh diệc bất hủ thị dĩ lão tử dĩ thân vi đại hoạn yên. Võ vương cư bệnh chu công khất mạng.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6b05-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 32 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 32 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Người tu đạo nói có thể đẩy lùi tật bệnh không đau, không dùng châm thuốc mà khỏi. Có chuyện đó không? Sao nhà Phật có bệnh lại dùng châm thuốc?”</p>
 <p class="viet">Mâu Tử đáp: “Lão Tử nói: ‘Vật tráng thì già, gọi là không hợp đạo’. Không hợp đạo thì sớm hết, chỉ có người đắc đạo là không sinh. Không sinh thì không tráng, không tráng thì không già, không già thì không bệnh, không bệnh thì không mục nát. Thế nên Lão Tử lấy thân làm nỗi lo lớn vậy. Vũ Vương nằm bệnh, Chu Công cầu mệnh; Trọng Ni có bệnh, Tử Lộ xin cầu đảo.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

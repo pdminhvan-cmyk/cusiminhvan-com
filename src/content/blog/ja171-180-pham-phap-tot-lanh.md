@@ -170,6 +170,6 @@ Con rùa luyến bãi bùn (Ja 178) là hình ảnh của sự bám víu chỗ q
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja171](https://suttacentral.net/ja171/pli/ms), [ja172](https://suttacentral.net/ja172/pli/ms), [ja173](https://suttacentral.net/ja173/pli/ms), [ja174](https://suttacentral.net/ja174/pli/ms), [ja175](https://suttacentral.net/ja175/pli/ms), [ja176](https://suttacentral.net/ja176/pli/ms), [ja177](https://suttacentral.net/ja177/pli/ms), [ja178](https://suttacentral.net/ja178/pli/ms), [ja179](https://suttacentral.net/ja179/pli/ms), [ja180](https://suttacentral.net/ja180/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu và Giáo sư Trần Phương Lan, Chuyện Tiền Thân Đức Phật tập II, [bản gốc](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm).

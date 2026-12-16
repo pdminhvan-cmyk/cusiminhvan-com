@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-khue-oan-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Khuê oán của Trần Nhân Tông"
 faq:
   - { q: "\"Khuê oán\" là thể thơ gì?", a: "Thất ngôn tứ tuyệt." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Khuê oán là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Bài thơ Khuê oán là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,26 +23,26 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Khuê oán, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Khuê oán, Nguyên văn chữ Hán</div><div class="kinh-body">
 <p class="viet">睡起鉤簾看墜紅，</p>
 <p class="viet">黃鸝不語怨東風。</p>
 <p class="viet">無端落日西樓外，</p>
 <p class="viet">花影枝頭盡向東。</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Khu%C3%AA_o%C3%A1n_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Khu%C3%AA_o%C3%A1n_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Khuê oán, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Khuê oán, Phiên âm Hán Việt</div><div class="kinh-body">
 <p class="viet">Thụy khởi câu liêm khán trụy hồng,</p>
 <p class="viet">Hoàng ly bất ngữ oán đông phong.</p>
 <p class="viet">Vô đoan lạc nhật tây lâu ngoại,</p>
 <p class="viet">Hoa ảnh, chi đầu tận hướng đông.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Khu%C3%AA_o%C3%A1n_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Khu%C3%AA_o%C3%A1n_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Khuê oán, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Khuê oán, Dịch nghĩa</div><div class="kinh-body">
 <p class="viet">Ngủ dậy, cuốn mành xem cánh hồng rụng.</p>
 <p class="viet">Chim oanh vàng bặt tiếng, oán gió đông.</p>
 <p class="viet">Không dưng mặt trời lặn phía ngoài lầu tây,</p>
 <p class="viet">Đầu cành bóng hoa đều hướng về phía đông.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Khu%C3%AA_o%C3%A1n_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Khu%C3%AA_o%C3%A1n_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -58,5 +58,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

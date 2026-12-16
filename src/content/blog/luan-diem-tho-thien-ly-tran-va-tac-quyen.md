@@ -30,9 +30,9 @@ Bài thơ được nhiều thế hệ bình là kiệt tác của Huyền Quang;
 
 Trong 59 bài thơ được xem là của Hương Hải chép trong Hương Hải thiền sư ngữ lục, tác giả cho rằng 47 bài không phải của thiền sư.
 
-<div class="kinh"><div class="kinh-head">mục từ Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mục từ bách khoa về Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Bài khác cũng được Lê Quý Đôn chép trong Kiến văn tiểu lục, ghi là của Hương Hải thiền sư thời nhà Lê.</p>
-<span class="kinh-cite">Trích: mục từ Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: mục từ bách khoa về Lê Mạnh Thát (<a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Quan điểm khác và tranh luận
 
@@ -51,6 +51,6 @@ Trong 59 bài thơ được xem là của Hương Hải chép trong Hương Hả
 
 ## Nguồn tham khảo
 
-- mục từ Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
+- Mục từ bách khoa về Lê Mạnh Thát: <a href="https://vi.wikipedia.org/wiki/L%C3%AA_M%E1%BA%A1nh_Th%C3%A1t" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Toàn tập Trần Thái Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-191/Toan-Tap-Tran-Thai-Tong.html" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

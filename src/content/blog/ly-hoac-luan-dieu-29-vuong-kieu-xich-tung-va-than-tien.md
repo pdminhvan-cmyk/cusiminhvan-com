@@ -11,7 +11,7 @@ heroAlt: "Minh họa Lý Hoặc Luận: vương kiều, xích tùng và thần t
 faq:
   - { q: "Điều 29 Lý Hoặc Luận hỏi gì?", a: "Vương Kiều, Xích Tùng vào sổ thần tiên, sách thần có một trăm bảy mươi quyển. Chuyện trường sinh ấy với kinh Phật há giống nhau sao?" }
   - { q: "Lý Hoặc Luận do ai soạn?", a: "Mâu Tử, soạn ở Giao Chỉ cuối thế kỷ 2 (niên đại còn tranh luận)." }
-source: "CBETA T2102 (Hán) · bản dịch cộng đồng (Việt)"
+source: "CBETA T2102 (Hán) · bản Việt thuộc phạm vi công cộng"
 index: false
 ---
 
@@ -28,14 +28,14 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vương kiều xích tùng bát tiên chi lục thần thư bách thất thập cuộn. Trường sanh chi sự dữ Phật kinh khải đồng hồ. Mưu tử viết. Tỷ kỳ loại do ngũ bá chi dữ ngũ đế. Dương hoá chi dữ trọng ni. Tỷ kỳ hình do khâu điệt chi dữ hoa hằng. Quyên độc chi dữ giang hải. Tỷ kỳ văn do hổ khuếch chi dữ dương bì. Ban trữ chi dữ cẩm tú dã. Đạo hữu cửu thập lục chủng. Chí ư tôn đại. Mạc thượng Phật đạo dã. Thần tiên chi thư.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6a04-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu điều 29 - Biên dịch: Lý Hoặc Luận</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu điều 29 - Lý Hoặc Luận (bản Việt)</div><div class="kinh-body">
 <p class="viet">Hỏi: “Vương Kiều, Xích Tùng vào sổ thần tiên, sách thần có một trăm bảy mươi quyển. Chuyện trường sinh ấy với kinh Phật há giống nhau sao?”</p>
 <p class="viet">Mâu Tử đáp: “So sánh loại đó như Ngũ bá so với Ngũ đế, Dương Hóa so với Trọng Ni; so sánh hình thể ấy như gò đống so với núi Hoa núi Hằng, dòng nước nhỏ so với sông biển; so sánh văn phong ấy như da hổ trơn so với da cừu, hoa văn rực rỡ so với gấm vóc vậy. Đạo có chín mươi sáu thứ, đến như tôn đại không gì hơn Phật đạo. Sách thần tiên nghe thì tràn ngập bên tai, nhưng tìm hiệu quả của nó thì như nắm gió bắt bóng.</p>
-<span class="kinh-cite">Việt: Biên dịch: Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc điều này thế nào
 
-Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản dịch cộng đồng; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
+Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.
 
 ## Tra cứu trong bài
 
@@ -52,5 +52,5 @@ Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão T
 ## Nguồn tham khảo
 
 - Hán: Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (弘明集), T52 no. 2102, quyển 1, bản CBETA.
-- Việt: Biên dịch: Lý Hoặc Luận (bản dịch cộng đồng, giấy phép tự do).
+- Việt: bản dịch Lý Hoặc Luận lưu hành phổ biến (giấy phép tự do).
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

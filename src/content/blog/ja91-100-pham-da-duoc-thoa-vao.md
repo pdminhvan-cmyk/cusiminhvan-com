@@ -155,6 +155,6 @@ Các bài còn lại là những lời răn đời thường: gian dối bị qu
 
 ## Nguồn tham khảo
 
-- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [bản gốc](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), [bản song ngữ Pāḷi - Việt](https://tamtangpaliviet.net/VHoc/32/32-01b.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
 - Pāḷi: [ja91](https://suttacentral.net/ja91/pli/ms), [ja92](https://suttacentral.net/ja92/pli/ms), [ja93](https://suttacentral.net/ja93/pli/ms), [ja94](https://suttacentral.net/ja94/pli/ms), [ja95](https://suttacentral.net/ja95/pli/ms), [ja96](https://suttacentral.net/ja96/pli/ms), [ja97](https://suttacentral.net/ja97/pli/ms), [ja98](https://suttacentral.net/ja98/pli/ms), [ja99](https://suttacentral.net/ja99/pli/ms), [ja100](https://suttacentral.net/ja100/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
 - Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập I, [bản gốc](http://budsas.net/uni/u-kinh-tieubo4/tb4-10.htm).

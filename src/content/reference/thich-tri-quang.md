@@ -24,7 +24,7 @@ related:
 updated: 2026-12-15
 ---
 
-![Chân dung Hòa thượng Thích Trí Quang (Ảnh tư liệu: GHPGVN tỉnh Thừa Thiên - Huế)](/images/references/tri-quang-01-chan-dung.webp)
+![Chân dung Hòa thượng Thích Trí Quang (Ảnh: tư liệu GHPGVN tỉnh Thừa Thiên - Huế)](/images/references/tri-quang-01-chan-dung.webp)
 
 > **Tóm tắt nhanh:** Hòa thượng Thích Trí Quang (1923-2019), thế danh Phạm Quang, sinh ở Đồng Hới (Quảng Bình cũ). Xuất gia năm 1936 với **Hòa thượng Thích Trí Độ**, Ngài là một trong những tăng sinh xuất sắc của phong trào chấn hưng Phật giáo miền Trung. Năm 1963, Ngài là gương mặt hàng đầu của cuộc vận động đòi bình đẳng tôn giáo ở Huế và Sài Gòn; đến 1966, sau biến động miền Trung, Ngài bị quản thúc và từ đó rút khỏi mọi hoạt động xã hội. Gần năm mươi năm cuối đời, Ngài chuyên **dịch, chú giải kinh luật** - để lại một khối dịch phẩm lớn với văn phong cô đọng riêng biệt.
 
@@ -65,7 +65,7 @@ Trên trang (bản Việt của Hòa thượng được dùng làm nguồn đố
 
 ## Hình ảnh tư liệu
 
-![Đài kỷ niệm sự kiện Phật giáo năm 1963 tại Huế (Ảnh: Lưu Ly, CC BY 3.0, bản gốc)](/images/references/tri-quang-02-hue-1963.webp)
+![Đài kỷ niệm sự kiện Phật giáo năm 1963 tại Huế (Ảnh: Lưu Ly, CC BY 3.0)](/images/references/tri-quang-02-hue-1963.webp)
 
 ## Niên biểu
 

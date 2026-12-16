@@ -10,12 +10,12 @@ heroImage: "/images/posts/tran-nhan-tong-tho-mai-hero-v1.webp"
 heroAlt: "Minh họa bài thơ Mai của Trần Nhân Tông"
 faq:
   - { q: "\"Mai\" là thể thơ gì?", a: "Thất ngôn tứ tuyệt." }
-  - { q: "Nguồn văn bản?", a: "bản dịch cộng đồng." }
-source: "bản dịch cộng đồng"
+  - { q: "Nguồn văn bản?", a: "bản Việt lưu hành phổ biến, thuộc phạm vi công cộng." }
+source: "bản Việt lưu hành phổ biến (phạm vi công cộng)"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Bài thơ Mai là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản dịch cộng đồng.
+> **Tóm tắt nhanh:** Bài thơ Mai là một bài thất ngôn tứ tuyệt của Phật hoàng Trần Nhân Tông. Bài trích nguyên văn, phiên âm và dịch nghĩa theo bản lưu hành phổ biến.
 
 ## Bối cảnh
 
@@ -23,26 +23,26 @@ Trần Nhân Tông để lại nhiều bài thơ chữ Hán, phần lớn là th
 
 ## Nguyên văn và bản dịch
 
-<div class="kinh"><div class="kinh-head">Mai, Nguyên văn chữ Hán - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mai, Nguyên văn chữ Hán</div><div class="kinh-body">
 <p class="viet">鐵膽石肝凌曉雪，</p>
 <p class="viet">素裙練帨迓東風。</p>
 <p class="viet">人間儉素漢文帝，</p>
 <p class="viet">天下英雄唐太宗。</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mai, Phiên âm Hán Việt - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mai, Phiên âm Hán Việt</div><div class="kinh-body">
 <p class="viet">Thiết đảm, thạch can lăng hiểu tuyết,</p>
 <p class="viet">Tố quần, luyện thế nhạ đông phong.</p>
 <p class="viet">Nhân gian kiệm tố Hán Văn Đế,</p>
 <p class="viet">Thiên hạ anh hùng Đường Thái Tông.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mai, Dịch nghĩa - bản dịch cộng đồng</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mai, Dịch nghĩa</div><div class="kinh-body">
 <p class="viet">Gan dạ sắt đá vượt lên tuyết buổi sáng,</p>
 <p class="viet">Quần lụa mộc, khăn lụa trắng đón gió đông.</p>
 <p class="viet">Như Hán Văn Đế là người tiết kiệm, mộc mạc trong nhân gian,</p>
 <p class="viet">Và Đường Thái Tông là bậc anh hùng trong thiên hạ.</p>
-<span class="kinh-cite">Việt: bản dịch cộng đồng (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: bản lưu hành phổ biến (<a href="https://vi.wikisource.org/wiki/Mai_%28Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng%29" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 ## Đọc bài thơ
 
@@ -58,5 +58,6 @@ Thơ Trần Nhân Tông thường dùng cảnh vật giản dị (thôn xóm, tr
 - [Cư Trần Lạc Đạo Phú](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan/)
 - [Bài kệ Cư trần lạc đạo](/blog/tran-nhan-tong-cu-tran-lac-dao-phu-ke/)
 
-## Nguồn tham khảo - văn bản thuộc phạm vi công cộng.
+## Nguồn tham khảo
+- Các văn bản trích dẫn thuộc phạm vi công cộng.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
