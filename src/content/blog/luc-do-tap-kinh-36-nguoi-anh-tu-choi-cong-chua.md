@@ -23,35 +23,59 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua hứa gả công chúa cho người em rồi đổi ý muốn gả cho người anh; người anh coi em dâu như con nên từ chối. Công chúa ôm hận. Nhiều đời sau, người anh làm vượn, người em và công chúa làm đôi ba ba muốn lừa vượn lấy gan; vượn thoát bằng trí khôn.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36</div><div class="kinh-body">
+<p class="viet">36- Xưa, có Bồ-tát, trong vô số kiếp, anh em lo mua bán kiếm lời, nuôi dưỡng cha mẹ. Đi đến một nước khác, người anh bảo em đem châu báu dâng lên vua nước ấy. Nhà vua thấy người em vóc dáng đẹp đẽ nên mừng rỡ ưng ý, hứa gả công chúa cho. Kiếm được rất nhiều ngọc rồi, người em trở về nói lại với anh. Người anh tìm đến chỗ vua. Nhà vua thấy người anh dung mạo đường hoàng, nói năng hợp Thánh điển, hình tướng nho nhã khó ai bằng, nên càng mừng rỡ hơn, đổi ý đem công chúa hứa gả cho người anh. Người anh lòng nghĩ: “Anh của chồng như cha, em dâu như con! Ta với cô này có tình thân như cha con, há có chuyện thành vợ chồng được sao! Vua nước này ở địa vị nhân vương mà xử sự theo hành vi của loài cầm thú.</p>
+<p class="viet">Bèn dẫn em đi về. Công chúa lên đài cao nhìn theo nói:</p>
+<p class="viet">-Ta sẽ làm quỷ độc ăn gan người anh này mới đáng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 36 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，無數劫時，兄弟資貨求利養親。之于異國，令弟以珠現其國王。王覩弟顏華，欣然可之，以女許焉，求珠千萬。弟還告兄，兄追之王所，王又覩兄容貌堂堂，言輙聖典，雅相難齊。王重嘉焉，轉女許之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, vô số kiếp thời, huynh đệ tư hoá cầu lợi dưỡng thân. Chi vu dị quốc, lệnh đệ dĩ châu hiện kỳ quốc vương. Vương đổ đệ nhan hoa, hân nhiên khả chi, dĩ nữ hứa yên, cầu châu thiên vạn. Đệ hoàn cáo huynh, huynh đôi chi vương sở, vương hựu đổ huynh dung mạo đường đường, ngôn triếp thánh điển, nhã tương nan tề. Vương trùng gia yên, chuyển nữ hứa chi.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 19b25-c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+Hai anh em Bồ-tát đi buôn nuôi cha mẹ; người em dâng châu báu lên vua một nước và được hứa gả công chúa. Khi người anh đến, vua thấy dáng vẻ nho nhã hơn nên đổi ý gả công chúa cho người anh; người anh nghĩ anh của chồng như cha, em dâu như con, nên cho việc ấy là hành vi của cầm thú và dẫn em về. Công chúa đứng trên đài nhìn theo, thề sẽ làm quỷ độc ăn gan người anh.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 36 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa, có Bồ-tát, trong vô số kiếp, anh em lo mua bán kiếm lời, nuôi dưỡng cha mẹ. Đi đến một nước khác, người anh bảo em đem châu báu dâng lên vua nước ấy. Nhà vua thấy người em vóc dáng đẹp đẽ nên mừng rỡ ưng ý, hứa gả công chúa cho. Kiếm được rất nhiều ngọc rồi, người em trở về nói lại với anh. Người anh tìm đến chỗ vua.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36</div><div class="kinh-body">
+<p class="viet">Lần hồi trong cõi sinh tử, một kiếp kia, người anh làm con vượn, công chúa và người em làm một cặp vợ chồng ba ba. Một hôm ba ba vợ bệnh, thèm ăn gan vượn. Con đực đi tìm, thấy vượn xuống uống nước, bèn nói:</p>
+<p class="viet">-Người đã từng nghe nhạc chưa?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Chưa!</p>
+<p class="viet">Ba ba nói:</p>
+<p class="viet">-Nhà ta cổ nhạc hay, ngươi muốn nghe không?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Muốn chứ.</p>
+<p class="viet">Ba ba nói:</p>
+<p class="viet">-Ngươi lên lưng ta, ta đưa ngươi về nghe.</p>
+<p class="viet">Vượn lên lưng ba ba, đi theo được nửa dòng suối, ba ba nói:</p>
+<p class="viet">-Vợ ta thèm ăn gan ngươi, chứ trong suối làm gì có nhạc.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 36 kết như sau:
+Trải qua sinh tử, người anh làm vượn, công chúa và người em làm vợ chồng ba ba. Ba ba vợ bệnh thèm gan vượn, ba ba chồng rủ vượn về nhà nghe nhạc, cõng đi được nửa dòng suối thì nói thật là vợ mình thèm gan vượn.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 36 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">』」佛告諸比丘：「兄者，即吾身是也，常執貞淨，終不犯淫亂，畢宿餘殃墮獼猴中。弟及王女俱受鼈身，雄者調達是，雌者調達妻是。菩薩執志度無極行持戒如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Huynh giả, tức ngô thân thị dã, thường chấp trinh tịnh, chung bất phạm dâm loạn, tất túc dư ương đoạ my hầu trung. Đệ cập vương nữ câu thọ ba thân, hùng giả điệu đạt thị, thư giả điệu đạt thê thị. Bồ tát chấp chí độ vô cực hành trì giới như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 19b25-c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 36 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Người anh là thân Ta, thường giữ lòng trinh sạch, trọn không phạm điều dâm loạn, nghiệp cuối của kiếp trước còn tai ương nên phải đọa làm thân vượn. Người em và con gái vua đều làm thân loài ba ba. Con đực là Điều-đạt, con cái là vợ của Điều-đạt. Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36</div><div class="kinh-body">
+<p class="viet">Lòng vượn có chút thẹn, nghĩ: “Phàm giới là đạo thường để giữ điều lành, quyền biến là việc lớn để cứu nạn.” Bèn nói:</p>
+<p class="viet">-Ấy! Sao ngươi không nói sớm, ta đã đem gan treo lên cây kiarồi.</p>
+<p class="viet">Ba ba tin thật, quay lại chỗ cây. Vượn nhảy lên bờ, nói:</p>
+<p class="viet">-Đồ ba ba chết tiệt! Há có chuyện gan ở trong bụng mà lại đem treo ở trên cây sao?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36; trích nguyên văn trọn đoạn</span></div></div>
+
+Vượn nghĩ giới là đạo thường để giữ điều lành, quyền biến là việc lớn để cứu nạn, bèn nói đã treo gan trên cây. Ba ba tin, quay lại, vượn nhảy lên bờ và mắng: làm gì có chuyện gan trong bụng lại đem treo trên cây.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Người anh là thân Ta, thường giữ lòng trinh sạch, trọn không phạm điều dâm loạn, nghiệp cuối của kiếp trước còn tai ương nên phải đọa làm thân vượn. Người em và con gái vua đều làm thân loài ba ba. Con đực là Điều-đạt, con cái là vợ của Điều-đạt.</p>
+<p class="viet">Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 36; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy người anh là thân Ngài, thường giữ lòng trinh sạch không phạm dâm loạn, chỉ vì tai ương còn sót của kiếp trước mà làm vượn. Ba ba đực là Điều-đạt, ba ba cái là vợ của Điều-đạt; chuyện kết bằng câu về hạnh trì giới.
 
 ## Ý nghĩa
 
@@ -110,4 +134,3 @@ Truyện gần với tích khỉ và cá sấu quen thuộc; ở đây được 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

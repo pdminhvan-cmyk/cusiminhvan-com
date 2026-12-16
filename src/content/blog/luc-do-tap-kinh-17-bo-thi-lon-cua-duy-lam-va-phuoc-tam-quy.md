@@ -23,35 +23,53 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật kể cho ông Tứ tánh nghe về Phạm chí Duy Lam, một vị vua giàu có bố thí vô số vàng bạc, voi ngựa, xe báu. Thế nhưng phước ấy vẫn không bằng người tuy chỉ có cháo rau chiếu cỏ mà giữ Tam quy, mang bốn tâm vô lượng và thọ trì năm giới.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17</div><div class="kinh-body">
+<p class="viet">17- Xưa có vị Phạm chí tên là Duy Lam, ngôi cao, sang quý, làm Phi hành hoàng đế, của cải nhiều không thể tính kể, tánhưabố thí, đem cả con gái sắc đẹp nổi tiếng, phục sức rực rỡ bố thí chongười. Bát vàng đựng đầy gạo bạc, bát bạc đựng đầy gạovàng, chậu giặt, thau rửa, mâm đựng đồ đều làm bằng bốn thứ báu.Trong đỉnh làm bằng vàng bạc dùng đựng đồ ăn có đến trăm vị. Trâu danh tiếng sông Tần đều lấy vàng ròng che phủ kín. Mỗi contrâu ấy mỗi ngày cho ra bốn thăng sữa, trâu nghé theo sau. Áo báu dệt thành đính đầy ngọc minh châu. Giường ghế, mùng màn, làmbằng vàng bạc, chuỗi báu giăng treo lóa mắt. Voi quý, ngựa tốt, yên cương đều treo đầy cấc châu báu. Các xe có tàng hoa che, chỗ ngồi phủ da cọp, hoa văn, chạm trổ đẹp đẽ muôn phần. Từ con gáiđẹp nổi tiếng cho tới xe báu, những thứ như thế, mỗi loại có đến một ngàn không trăm tám mươi bốn cái, tất cả đều đem bố thí cho người.</p>
+<p class="viet">Duy Lam từ bi thi ân khắp tám phương, trên dưới. Trời, Rồng, Thiên thần không ai là không hoan hỷ trợ giúp.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 17 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔有梵志，名曰維藍，榮尊位高，為飛行皇帝，財難籌算，體好布施：名女上色，服飾光世，以施與人；金鉢盛銀粟，銀鉢盛金粟，澡甕盥槃四寶交錯；金銀食鼎，中有百味；秦水名牛皆以黃金韜衣其角，一牛者日出四升湩；皆從犢子，織</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích hữu phạn chí, danh viết duy lam, vinh tôn vị cao, vi phi hành hoàng đế, tài nan trù toán, thể hảo bố thí: danh nữ thướng sắc, phục sức quang thế, dĩ thí dữ nhân; kim bát thịnh ngân túc, ngân bát thịnh kim túc, táo úng quán bàn tứ bảo giao thác; kim ngân thực đỉnh, trung hữu bách vị; tần thủy danh ngưu giai dĩ hoàng kim thao y kỳ giác, nhất ngưu giả nhật xuất tứ thăng đống; giai tòng độc tử, chức</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 12a23-b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+Phạm chí Duy Lam làm Phi hành hoàng đế, giàu không kể xiết, đem bố thí con gái đẹp, bát vàng bạc, trâu, áo báu, voi ngựa, xe báu, mỗi thứ một ngàn không trăm tám mươi bốn cái. Lòng từ ấy khắp tám phương nên trời, rồng, thiên thần đều hoan hỷ trợ giúp.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 17 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa có vị Phạm chí tên là Duy Lam, ngôi cao, sang quý, làm Phi hành hoàng đế, của cải nhiều không thể tính kể, tánhưabố thí, đem cả con gái sắc đẹp nổi tiếng, phục sức rực rỡ bố thí chongười. Bát vàng đựng đầy gạo bạc, bát bạc đựng đầy gạovàng, chậu giặt, thau rửa, mâm đựng đồ đều làm bằng bốn thứ báu.Trong đỉnh làm bằng vàng bạc dùng đựng đồ ăn có đến trăm vị. Trâu danh tiếng sông Tần đều lấy vàng ròng che phủ kín. Mỗi contrâu ấy mỗi ngày cho ra bốn thăng sữa, trâu nghé theo sau.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17</div><div class="kinh-body">
+<p class="viet">Như Phạm chí Duy Lam bốthí để cứu giúp dân nghèo, suốt cả một đời, không ngày nào ngừng nghỉ, cũng không bằng một ngày dâng cơm cho một nữ thanh tín thọ trì đủ giới luật. Phước bố thí đó hơn phước kia không thể tính kể.</p>
+<p class="viet">Lại bố thí cho một trăm vị thanh tín nữ như trên, không bằng dâng một bữa cơm cho một vị thanh tín nam đầy đủ giới đức. Dâng Cúng cơm cho một trăm thanh tín nam đầy đủ giới đức, không bằng dâng một bữa cơm cho một Tỳ-kheo-ni đầy đủ giới đức. Bố thí cho một trăm vị Tỳ-kheo-ni đầy đủ giới đức, không bằng dâng một bữa cơm cho một vị Sa-di cao hạnh. Cúng dường một trăm vị Sa-di cao hạnh, không bằng cúng dường cho một vị Sa-môn đầy đủ giới hạnh, tâm không uế trược, trong ngoài đều thanh khiết. Người phàm phu như gạch đá, còn các bậc cao hạnh, đầy đủ giới đức thì như ngọcbáu minh nguyệt. Ngói đá đầy khắp bốn châu thiên hạ chẳng bằng một viên trân châu.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 17 kết như sau:
+Kinh so sánh: bố thí cả đời như Duy Lam không bằng một ngày dâng cơm cho một nữ thanh tín giữ đủ giới. Rồi lần lượt lên cao: thanh tín nam, Tỳ-kheo-ni, Sa-di cao hạnh, Sa-môn giới hạnh thanh khiết; người phàm như gạch đá, bậc đủ giới đức như ngọc minh nguyệt.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 17 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">四姓聞經，心大歡喜，作禮而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tứ tính văn kinh, tâm đại hoan hỷ, tác lễ nhi khứ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 12b27-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 17 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Phạm chí Duy Lam ngày ấy chính là thân Ta đó. Tứ tánh nghe kinh, lòng rất vui mừng, lễ Phật rồi ra về.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17</div><div class="kinh-body">
+<p class="viet">Lại như Duy Lam, bố thí cúng dường cho nhiều vị đầy đủ giới hạnh, cũng không bằng cúng dường cho một vị Câu cảng (Tu-đà- hoàn). Cúng dường cho một trăm vị Câu cảng, không bằng cúng dường cho một vị Tần lai (Tư-đà-hàm). Cúng dường cho một trăm vị Tần lai, không bằng cúng dường cho một vị Bất hoàn (A-na-hàm). Cúng dường một trăm vị Bất hoàn không bằng cúng dường một vị ứng chân (A-la-hán).</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Cúng dường nhiều vị đủ giới hạnh không bằng cúng dường một vị Câu cảng (Tu-đà-hoàn). Bậc thang tiếp nối: một trăm Câu cảng không bằng một Tần lai, một trăm Tần lai không bằng một Bất hoàn, một trăm Bất hoàn không bằng một Ứng chân (A-la-hán).
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17</div><div class="kinh-body">
+<p class="viet">Lại như Duy Lam, trước bố thí và dâng cơm cho các bậc Hiền thánh, không bằng hiếu thảo phụng dưỡng cha mẹ. Con hiếu thảo luôn dốc hết lòng phụng dưỡng, không chút riêng tư. Trăm đời hiếu thuận với cha mẹ, không bằng cúng dường cơm cho một vị Bích-chi- phật. Cúng dường cho một trăm vị Bích-chi-phật, không bằng cúng dường cơm cho một vị Phật. Cúng dường một trăm Đức Phật không bằng tạo lập một ngôi chùa, giữ tam quy là quy y Phật, quy y Pháp, quy y Tăng. Thể hiện trọn lòng nhân từ, không sát sinh; giữ trong sạch không trộm cắp; giữ trinh tiết không xâm phạm vợ của người khác; phụng trì chữ tín không lừa gạt, hiếu thuận nên không say sưa. Thọ trì năm giới, hằng tháng ăn sáu ngày chay, thì công đức cao vòi vọi, hơn hẳn Duy Lam bố thí vạn thứ quý giá cùng dâng cúng cơm các bậc Hiền thánh như đã nêu trên, phước đức ấy thật khó tính kể. Công đức trì giới không bằng dùng bốn Tâm vô lượng thương xót nuôi dưỡng chúng sinh, phước đức ấy là không cùng tận. Tuy là cháo rau, chiếu cỏ, mà giữ gìn Tam quy, lòng mang bốn Tâm vô lượng, thọ trì năm giới, thì núi cao, biển rộng còn đo lường được chứ phước đức ấy khó tính toán nổi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Cúng dường các bậc Hiền thánh không bằng hiếu dưỡng cha mẹ; trăm đời hiếu thuận không bằng cúng dường một vị Bích-chi-phật, rồi một vị Phật, rồi dựng một ngôi chùa và giữ Tam quy. Giữ năm giới, mỗi tháng sáu ngày chay thì công đức hơn hẳn bố thí của Duy Lam, và trì giới lại không bằng dùng bốn Tâm vô lượng nuôi dưỡng chúng sinh. Dù chỉ cháo rau chiếu cỏ, người giữ Tam quy, bốn Tâm vô lượng và năm giới có phước khó tính kể.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo ông Tứ tánh:</p>
+<p class="viet">-Phạm chí Duy Lam ngày ấy chính là thân Ta đó.</p>
+<p class="viet">Tứ tánh nghe kinh, lòng rất vui mừng, lễ Phật rồi ra về.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho ông Tứ tánh biết Phạm chí Duy Lam thuở ấy chính là thân Ngài. Tứ tánh nghe kinh rất vui mừng, lễ Phật rồi ra về.
 
 ## Ý nghĩa
 
@@ -98,4 +116,3 @@ Truyện 17 được học giả nhắc tới vì đặt tam quy, ngũ giới v�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

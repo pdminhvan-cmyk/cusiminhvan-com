@@ -23,35 +23,101 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Nhẫn nhục độ vô cực: các chuyện 42–54](/blog/luc-do-tap-kinh-nhan-nhuc-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phạm chí San-đề-hòa ngồi thiền trong núi, không chỉ đường cho vua Ca-lê đi săn để khỏi hại thú. Vua giận, chặt tay chân xẻo tai mũi; ngài vẫn không oán, nguyện khi thành Phật sẽ độ vua trước tiên. Đức Phật cho biết vua ấy nay là Câu-lân (Kiều-trần-như).
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">44- Thuở xưa, Bồ-tát lúc làm Phạm chí, tên là San-đề-hòa, sống tại núi đầm, ngồi thiền bên gốc cây, dùng trái rừng, nước suối làm đồ ăn thức uống. Tâm cấu nhiễm được gột sạch, ở chỗ vắng lặng, sáu căn rộng tỏ, biết được hết mọi thứ. Hương thơm trí tuệ tỏa lừng tám hướng và trên dưới. Mười phương các Đức Phật, Duyên giác, Ứng nghi, cùng Thánh chúng không ai là không khen ngợi. Phạm vương, Đế Thích, Tứ thiên vương, rồng biển, thần đất… sớm chiều cung kính chắp tay cúi đầu, vâng theo đúng cách, ủng hộ nước ấy, gió mưa thuận thời, ngũ cốc được mùa, độc hại tiêu trừ, tai ương diệt hết, vua tôi giàu thịnh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 44 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，時為梵志，名羼提和，處在山澤，樹下精思，以果泉水而為飲食。內垢消盡，處在空寂，弘明六通得盡知之。智名香熏聞八方上下，十方諸佛、緣一覺道、應儀聖眾靡不咨嗟。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thời vi phạn chí, danh sạn đề hòa, xử tại sơn trạch, thụ hạ tinh tư, dĩ quả tuyền thủy nhi vi ẩm thực. Nội cấu tiêu tận, xử tại không tịch, hoằng minh lục thông đắc tận tri chi. Trí danh hương huân văn bát phương thướng hạ, thập phương chư Phật, duyên nhất giáo đạo, ưng nghi thánh chúng my bất tư ta.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 25a15-b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm Phạm chí San-đề-hòa, ngồi thiền nơi núi đầm, tâm cấu nhiễm gột sạch, hương trí tuệ tỏa khắp. Chư Phật và Thánh chúng khen ngợi, Phạm vương, Đế Thích, thần rồng ủng hộ nước ấy nên mưa gió thuận, được mùa, vua tôi giàu thịnh.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 44 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát lúc làm Phạm chí, tên là San-đề-hòa, sống tại núi đầm, ngồi thiền bên gốc cây, dùng trái rừng, nước suối làm đồ ăn thức uống. Tâm cấu nhiễm được gột sạch, ở chỗ vắng lặng, sáu căn rộng tỏ, biết được hết mọi thứ. Hương thơm trí tuệ tỏa lừng tám hướng và trên dưới. Mười phương các Đức Phật, Duyên giác, Ứng nghi, cùng Thánh chúng không ai là không khen ngợi.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">Vua nước này tên là Ca-lê vào núi săn bắn, đuổi theo hươu nai, tìm dấu chân chúng. Khi đi qua trước chỗ Bồ-tát, nhà vua hỏi đạo sĩ:</p>
+<p class="viet">-Dấu thú qua đây, chúng về hướng nào?</p>
+<p class="viet">Bồ-tát im lặng suy nghĩ: “Chúng sinh luôn bị rối loạn chỉ vì thân mạng, ham sống sợ chết, lòng ta nào có khác! Giả như ta chỉ cho nhà vua thì là bạo ngược, giết hại bất nhân, tội đồng với vua. Còn ta nói không thấy thì là nói dối gạt”. Lòng cảm thấy xấu hổ, nên cúi đầu không nói. Nhà vua liền nổi giận, bảo:</p>
+<p class="viet">-Người ăn mày đáng chết! Ta là bậc chí tôn trong một nước mà hỏi ngươi không trả lời còn giả vờ cúi đầu ư?</p>
+<p class="viet">Nước kia có lệ cho khảy móng tay là không nói.</p>
+<p class="viet">Bồ-tát buồn bã, khảy móng tay nói “không biết”. Bèn nói rõ với vua là mình không thấy.</p>
+<p class="viet">Vua bảo:</p>
+<p class="viet">-Dấu chân thú qua đây mà nói rằng không thấy, thì với thế lực lớn của nhà vua không giết ông được ư?</p>
+<p class="viet">Bồ-tát nói:</p>
+<p class="viet">-Tôi xin nghe theo lời vua.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh nhẫn nhục "như vậy". Chuyện 44 kết như sau:
+Vua Ca-lê đi săn, hỏi đạo sĩ dấu thú đi hướng nào. Bồ-tát nghĩ chỉ đường thì đồng tội giết hại, nói không thấy thì là nói dối, nên cúi đầu im lặng; vua giận, ngài theo lệ nước khảy móng tay nói không biết, và vua đe dọa giết, ngài chỉ đáp xin nghe theo lời vua.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 44 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「時羼提和者，即吾身是。弟者，彌勒是。王者，羅漢拘隣是。菩薩法忍度無極行忍辱如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Thời sạn đề hòa giả, tức ngô thân thị. Đệ giả, di lặc thị. Vương giả, la hán câu lân thị. Bồ tát pháp nhẫn độ vô cực hành nhẫn nhục như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 25c05-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 44 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Ông San-đề-hòa khi ấy là thân Ta, người em là Đức Di-lặc, nhà vua nay là La-hán Câu-lân. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">Nhà vua hỏi:</p>
+<p class="viet">-Ông là ai vậy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Tôi là người nhẫn nhục.</p>
+<p class="viet">Vua nổi giận rút kiếm chém cánh tay phải. Bồ-tát nghĩ: “Chí ta chuộng đạo pháp, không tranh với đời, mà ông vua này còn dùng dao hại ta, huống gì là đối với dân chúng! Ta nguyện khi thành Phật sẽ trước độ ông ấy, để cho chúng sinh khỏi bắt chước theo những hành vi độc ác.”</p>
+<p class="viet">Nhà vua lại hỏi:</p>
+<p class="viet">-Ông là ai?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Tôi là người nhẫn nhục.</p>
+<p class="viet">Vua lại chặt cánh tay trái của Bồ-tát. Rồi cứ một lần hỏi là một lần chặt một bộ phận nơi thân thể. Vua chặt chân, cắt mũi, cắt tai…, máu chảy như suối, đau đớn vô lượng. Trời đất vì việc này mà chấn động, mặt trời liền tối sầm lại. Bốn Đại thiên vương đều kịp thời đến, giận dữ đồng thanh nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua hỏi ngài là ai, ngài đáp là người nhẫn nhục, vua chặt cánh tay phải; ngài nguyện khi thành Phật sẽ độ vua trước để chúng sinh khỏi bắt chước điều ác. Cứ mỗi lần hỏi, ngài lại đáp như cũ, và vua lần lượt chặt tay trái, chân, cắt mũi, tai; trời đất chấn động, mặt trời tối sầm.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">-Tên vua này tàn ác hết mực, thật không ai bằng!</p>
+<p class="viet">Rồi họ nói với đạo sĩ.</p>
+<p class="viet">-Không phải bận lòng, chúng tôi sẽ giết bỏ tên vua này, cả vợ con, cùng tiêu diệt luôn cả nước để nêu rõ cái ác của hắn.</p>
+<p class="viet">Đạo sĩ đáp:</p>
+<p class="viet">-Mấy ông nói gì thế? Cái tai ương này là do đời trước không vâng theo lời dạy của Đức Phật, đã gia hại ông ấy. Do đó làm ác thì họa theo như bóng theo hình. Xưa gieo trồng ít mà nay gặt hái nhiều. Ta nếu thuận theo ý của các vị thì họa như trời đất, phải nhiều kiếp chịu tội lỗi, há có thể hết được sao?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
+
+Bốn Đại thiên vương giận dữ, muốn giết vua cùng vợ con và diệt cả nước. Đạo sĩ ngăn lại, nói tai ương này do đời trước không theo lời Phật mà đã hại vua ấy; nếu thuận theo các vị thì họa lớn như trời đất, nhiều kiếp chịu tội.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">Chúng dân thấy có biến vội vàng chạy đến, nhận lỗi, đồng thanh nói:</p>
+<p class="viet">-Đạo sĩ ở đây, ân lớn giúp đỡ khắp đất nước, tai ương qua hết, dịch bệnh tiêu trừ, mà ông vua này quá ư ngu si không biết phải trái, không rồ nẻo tới lui, mà giết hại đức Thánh! Cúi xin Thánh nhân đừng đem chúng con, tâu lên Thượng đế!</p>
+<p class="viet">Bồ-tátđáp:</p>
+<p class="viet">-Vua đem điều ác vô cùng làm khốn khổ thân ta, nhưng lòng ta vẫn thương xót như mẹ hiền thương con. Còn chúng dân đây thì đâu có lỗi gì mà ta oán họ! Nếu còn nghi ngờ thì các ngươi cầm cánh tay của ta đã bị chặt đem lại đây.</p>
+<p class="viet">Dân chúng cầm lấy, thì dòng sữa vọt ra. Bồ-tát nói:</p>
+<p class="viet">-Vì ta có nỗi xót thương của người mẹ hiền nên nay bằng chứng ấy đã hiện ngay đây.</p>
+<p class="viet">Dân chúng thấy được bằng chứng rộng lớn, không ai là không vâng theo lời dạy và vui mừng lui về.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
+
+Dân chúng chạy đến nhận lỗi, xin đạo sĩ đừng tâu với Thượng đế. Ngài nói dù bị vua hại vẫn thương vua như mẹ hiền thương con, dân không có lỗi gì; để làm chứng, ngài bảo họ cầm cánh tay bị chặt, thì sữa vọt ra, và dân vâng lời, vui mừng lui về.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">Bồ-tát có người em, cũng đã thấy được nguồn đạo, đang ở tại một núi khác, dùng Thiên nhãn nhìn thấu suốt, thấy Trời, Thần, Quỷ, Rồng hội nhau bàn bạc về cái ác của vị vua kia, không ai là không phẫn nộ. Sợ người anh mình có chỗ tổn hại đến tâm đức nên dùng thần lực đi đến chỗ người anh, hỏi:</p>
+<p class="viet">-Những vết thương ấy có đau đớn lắm không?</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Không sao! Nếu em muốn rõ về bằng chứng của ta thì hãylấy tay, chân, tai, mũi rời ra đó sắp vào chỗ cũ. Nếu nó liền lại thì niềm tin của ta đã hiện rõ.</p>
+<p class="viet">Người em nối các thi thể của anh, tức thì chúng đã liền lại. Người anh nói:</p>
+<p class="viet">-Niềm tin về lòng Từ bi rộng khắp của ta đến nay đã hiện rõ.</p>
+<p class="viet">Thần trời, Thần đất không ai là không vui mừng, cúi đầu khen ngợi, rồi khuyến khích dắt dẫn nhau lập chí tu hạnh cao, thọ giới mà lui về.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
+
+Người em của Bồ-tát dùng Thiên nhãn thấy trời, thần, quỷ, rồng phẫn nộ, sợ anh tổn hại tâm đức nên dùng thần lực đến hỏi. Bồ-tát bảo em ráp tay, chân, tai, mũi vào chỗ cũ, nếu liền lại thì niềm tin của mình hiện rõ; các phần thân liền lại, thần trời đất vui mừng khen ngợi và thọ giới.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44</div><div class="kinh-body">
+<p class="viet">Từ đó về sau mặt trời mặt trăng, không còn ánh sáng, năm sao cũng hết thấy dạng, yêu quái dẫy đầy, thời tiết khô hạn, ngũ cốc khan hiếm, dân chúng khốn khổ đều đem lòng oán thán vị vua. Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Ông San-đề-hòa khi ấy là thân Ta, người em là Đức Di-lặc, nhà vua nay là La-hán Câu-lân.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 44; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ đó mặt trời mặt trăng mất ánh sáng, yêu quái dẫy đầy, khô hạn mất mùa, dân oán vua. Đức Phật nhận diện: San-đề-hòa là thân Ngài, người em là Đức Di-lặc, nhà vua là La-hán Câu-lân; chuyện kết bằng câu về hạnh nhẫn nhục.
 
 ## Ý nghĩa
 
@@ -134,4 +200,3 @@ Tương đương truyện Khantivādī; lời nguyện độ người hại mìn
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
 - Việt: Kinh Lục Độ Tập. (quyển 5).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,38 +23,40 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vị đạo sĩ ẩn mình làm người giữ nghĩa địa cho nhà giàu. Tang chủ biếu của báu, ông đều đem nộp chủ đất vì cho rằng theo lẽ phải đó là của chủ. Nhà giàu cảm phục, gả người hầu đức hạnh cho ông và chia gia tài.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 34 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，守戒隱居，不慕時榮，依蔭四姓為其守墓，若有喪葬，輙展力助。喪主感焉，以寶惠之，所獲多少，輙還四姓。四姓曰：『子展力致此寶，胡為相還？』道士曰：『吾守君野，彼葬君地，大義論之，寶即君有也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thủ giới ẩn cư, bất mộ thời vinh, y ấm tứ tính vi kỳ thủ mộ, nhược hữu tang táng, triếp triển lực trợ. Tang chủ cảm yên, dĩ bảo huệ chi, sở hoạch đa thiểu, triếp hoàn tứ tính. Tứ tính viết: ‘Tử triển lực trí thử bảo, hồ vi tương hoàn?’ Đạo sĩ viết: ‘Ngô thủ quân dã, bỉ táng quân địa, đại nghĩa luận chi, bảo tức quân hữu dã.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 19a25-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 34 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát giữ giới ở ẩn, không chuộng nẻo vinh hoa, nương náu nơi nhà giàu làm người giữ nghĩa địa cho họ. Nếu có ai đến chôn cất, ngài liền ra sức giúp đỡ, tang chủ cảm động, đem của báu biếu cho. Có được ít nhiều đều đem nộp lại cho chủ. Nhà giàu nói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34</div><div class="kinh-body">
+<p class="viet">34- Thuở xưa, Bồ-tát giữ giới ở ẩn, không chuộng nẻo vinh hoa, nương náu nơi nhà giàu làm người giữ nghĩa địa cho họ. Nếu có ai đến chôn cất, ngài liền ra sức giúp đỡ, tang chủ cảm động, đem của báu biếu cho. Có được ít nhiều đều đem nộp lại cho chủ. Nhà giàu nói:</p>
 <p class="viet">-Ông ra sức mới có được của báu này, sao lại đem đưa cho ta?</p>
 <p class="viet">Đạo sĩ trả lời:</p>
 <p class="viet">-Tôi giữ đất cho ông, người ta đến mai táng trên đất của ông, luận theo đại nghĩa thì của báu ấy là của ông.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Bồ-tát giữ giới ở ẩn, làm người giữ nghĩa địa cho một nhà giàu, ai đến chôn cất thì ngài ra sức giúp và được tang chủ biếu của báu. Ngài đem nộp hết cho chủ, vì người ta an táng trên đất của chủ nên theo đại nghĩa của ấy là của chủ.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 34 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 34 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">道士曰：『進其行，高其德。』爾時，貧道士者，吾身是也。妻者，裘夷是。菩薩執志度無極行持戒如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đạo sĩ viết: ‘Tiến kỳ hành, cao kỳ đức.’ Nhĩ thời, bần đạo sĩ giả, ngô thân thị dã. Thê giả, cừu di thị. Bồ tát chấp chí độ vô cực hành trì giới như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 19a25-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34</div><div class="kinh-body">
+<p class="viet">Người giàu khen:</p>
+<p class="viet">-Hay thay! Người hiền thuở trước há có thể vượt được ông ư?</p>
+<p class="viet">Bèn lựa trong đám con hầu một cô đức hạnh hiền thục, có nhan sắc, gả làm vợ, chia cho gia tài, để vợ chồng sinh sống. Đạo sĩ nói:</p>
+<p class="viet">-Hạnh ấy càng tiến, đức ấy càng cao!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 34 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đạo sĩ nghèo lúc bấy giờ là thân Ta, người vợ là Cừu-di. Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Nhà giàu khen người hiền thuở trước cũng không hơn được ông, bèn gả một cô hầu đức hạnh, có nhan sắc và chia gia tài cho vợ chồng sinh sống. Đạo sĩ nói hạnh ấy càng tiến thì đức ấy càng cao.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34</div><div class="kinh-body">
+<p class="viet">Đạo sĩ nghèo lúc bấy giờ là thân Ta, người vợ là Cừu-di.</p>
+<p class="viet">Bồ-tát giữ chí, tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 34; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết đạo sĩ nghèo là thân Ngài, người vợ là Cừu-di. Chuyện kết: Bồ-tát giữ chí tu hạnh Độ vô cực, thực hành trì giới như vậy.
 
 ## Ý nghĩa
 
@@ -100,4 +102,3 @@ Một chuyện rất ngắn về liêm chính trong công việc làm thuê.
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,36 +23,72 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua săn làm bầy nai tan tác, chết bị thương rất nhiều. Nai chúa tự nhận lỗi là kẻ dẫn đàn, đi thẳng vào triều xin mỗi ngày nộp một con cho bếp vua để bầy khỏi bị tàn sát. Lòng nhân ấy cảm hóa nhà vua, ân đức thấm đến cả cỏ cây.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
+<p class="viet">18- Thuở xưa, Bồ-tát làm thân nai chúa, thân hình cao lớn, lông có năm màu, móng sừng đẹp lạ, hàng ngàn nai khác phục tùng đi theo từng bầy.</p>
+<p class="viet">Một hôm, quốc vương nước ấy đi săn, bầy nai bị phân tán, con thì lao vào hang núi, con thì rớt xuống vực sâu, húc vào cây, đâm vào gai, da nát xương gãy, tử thương và bị giết không ít. Nai chúa thây thế, nghẹn ngào nghĩ: “Ta là trưởng đàn, đáng lẽ phải sáng suốt chọn đường đất mà đi kiếm ăn. Chỉ vì cỏ non mà quanh quẩn ở đây, làm cho lũ nhỏ bị tiêu tán, lỗi này tại ta”. Rồi nai chúa theo đường tắt, tự đi vào thành. Người trong nước thấy nó đều nói:</p>
+<p class="viet">-Vua ta có đức chí nhân, khiến nai thần đến tận triều.</p>
+<p class="viet">Vì cho là điềm lành của đất nước, không ai dám động tới nai chúa nên nai chúa mới đến được trước điện vua, quỳ xuống tâu:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 18 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩身為鹿王，厥體高大，身毛五色，蹄角奇雅，眾鹿伏從數千為群。國王出獵，群鹿分散，投巖墮坑，盪樹貫棘，摧破死傷所殺不少。鹿王覩之，哽噎曰：『吾為眾長，宜當明慮擇地而遊，苟為美草而翔於斯，凋殘群小，罪在我也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát thân vi lộc vương, quyết thể cao đại, thân mao ngũ sắc, đề giác cơ nhã, chúng lộc phục tòng số thiên vi quần. Quốc vương xuất liệp, quần lộc phân tản, đầu nham đoạ khanh, đãng thụ quán cức, tồi phá tử thương sở sát bất thiểu. Lộc vương đổ chi, ngạnh ế viết: ‘Ngô vi chúng trường, nghi đương minh lự trạch địa nhi du, cẩu vi mỹ thảo nhi tường ư tư, điêu tàn quần tiểu, tội tại ngã dã.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 12b29-c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm nai chúa lông năm màu, dẫn hàng ngàn nai. Khi vua đi săn khiến bầy nai chết và bị thương nhiều, nai chúa nhận lỗi về mình vì chỉ ham cỏ non mà quanh quẩn nơi ấy, rồi tự vào thành; người trong nước cho là điềm lành nên không ai dám động đến.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 18 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát làm thân nai chúa, thân hình cao lớn, lông có năm màu, móng sừng đẹp lạ, hàng ngàn nai khác phục tùng đi theo từng bầy.</p>
-<p class="viet">Một hôm, quốc vương nước ấy đi săn, bầy nai bị phân tán, con thì lao vào hang núi, con thì rớt xuống vực sâu, húc vào cây, đâm vào gai, da nát xương gãy, tử thương và bị giết không ít. Nai chúa thây thế, nghẹn ngào nghĩ: “Ta là trưởng đàn, đáng lẽ phải sáng suốt chọn đường đất mà đi kiếm ăn.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
+<p class="viet">-Loài thú nhỏ tham sông, gởi thân nơi đất nước ngài, bởi gặp thợ săn, loài vật chúng tôi chạy trốn, hoặc sống thì lạc nhau, hoặc chết thì la liệt. Lòng nhân của trời luôn thương yêu loài vật, thật đáng buồn đau. Chúng tôi tự chọn mỗi ngày dâng nạp thái quan, xin cho biết số lượng, không đám dối gạt.</p>
+<p class="viet">Nhà vua lấy làm lạ, đáp:</p>
+<p class="viet">-Thái quan dùng một ngày không quá một con. Ta không biết các ngươi bị tử thương quá nhiều. Nếu quả thật như lời ngươi nói, thì ta thề không đi săn nữa.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 18 kết như sau:
+Nai chúa quỳ trước điện tâu rằng bầy nai bị săn đuổi chết la liệt, xin mỗi ngày tự nạp số nai cho nhà bếp, không dám dối. Vua ngạc nhiên vì nhà bếp mỗi ngày dùng không quá một con, và thề nếu đúng như vậy thì không đi săn nữa.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 18 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「時鹿王者，是吾身也。國王者，舍利弗是。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Thời lộc vương giả, thị ngô thân dã. Quốc vương giả, Xá-lợi-phất thị. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 13a02-a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 18 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Nai chúa thời đó chính là thân Ta, còn quốc vương là Xá-lợi-phất. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
+<p class="viet">Nai chúa về họp cả bầy nai, nói hết ý ấy, chỉ rồ chỗ họa phước. Cả bầy nai nghe rồi đều phục tùng, tự phân thứ tự, con nào phải đi trước. Mỗi khi con nào sắp đi chịu chết đều đến từ biệt nai chúa, nai chúa đều rơi nước mắt, thương xót dặn dò:</p>
+<p class="viet">-Sinh ra trên đời đều phải chết, có ai được miễn đâu. Con nên tìm đường niệm Phật, nhân hiếu từ tâm, đối với vua kia, chớ có oán giận.</p>
+<p class="viet">Hàng ngày đều như thế cả.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18; trích nguyên văn trọn đoạn</span></div></div>
+
+Nai chúa về họp bầy, nói rõ họa phước, và cả bầy tự chia thứ tự đi chịu chết. Mỗi con đến từ biệt, nai chúa rơi nước mắt dặn: sinh ra đều phải chết, hãy niệm Phật, giữ lòng nhân từ, chớ oán giận nhà vua.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
+<p class="viet">Một hôm, đến lượt một con nai phải ra đi, mà thân mang thai gần ngày sinh. Nó thưa:</p>
+<p class="viet">-Chết tôi không dám trốn tránh, nhưng xin được tạm miễn để sinh con.</p>
+<p class="viet">Bèn chọn con kế tiếp để thay, con này dập đầu khóc thưa:</p>
+<p class="viet">-Tôi nhất định là phải chết rồi! Nhưng hãy còn sống được một ngày một đêm nữa. Dù mạng sống chỉ giây lát, nhưng giờ đến thì mới không ân hận.</p>
+<p class="viet">Nai chúa không nỡ ép uổng các sinh mạng ấy. Rạng ngày, nai chúa bèn trốn đàn, đích thân đến thẳng chỗ thái quan. Người nhà bếp biết được liền tâu lên vua.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18; trích nguyên văn trọn đoạn</span></div></div>
+
+Đến lượt một nai mẹ sắp sinh xin tạm miễn để sinh con, còn con kế tiếp khóc xin được sống thêm một ngày một đêm. Không nỡ ép, nai chúa rời đàn, tự đến chỗ nhà bếp, và người nhà bếp tâu lên vua.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
+<p class="viet">Nhà vua hỏi duyên cớ, nai chúa đem sự việc như trên đáp lại. Nhà vua bùi ngùi thương xót, rơi nước mắt: Há có loài thú mà mang lòng nhân từ như trời đất, giết thân mình để cứu cả đàn, đi theo hạnh từ bi rộng lớn của cổ nhân. Còn ta là vua của con người, hàng ngày giết bao mạng chúng sinh chỉ để béo tốt cho thân mình! Ta ưa nẻo hung ngược, chuộng nết của loài sài lang sao! Loài thú mà làm điều nhân từ như thế là tôn phụng cái đức hiếu sinh của trời.</p>
+<p class="viet">Nhà vua bảo nai chú trở về chỗ cũ, rồi hạ lệnh cho cả nước, nếu có người xâm phạm đến loài nai thì coi đồng với tội giết người. Từ đó về sau vua và quần thần đều cải hóa, dân chúng tuân theo nẻo nhân không sát sinh. Ân đức thấm nhuần đến cả cỏ cây, đất nước được thái bình.</p>
+<p class="viet">Bồ-tát đời đời hy sinh thân mình để cứu giúp muôn vật. Công nên, đức lớn, trở thành bậc Đại hùng tôn quý.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe chuyện, vua rơi nước mắt, tự trách mình là vua loài người mà ngày ngày giết sinh mạng để béo thân, còn loài thú lại xả thân cứu đàn. Vua thả nai chúa về và ra lệnh ai phạm đến loài nai thì tội như giết người; vua quan và dân chúng theo nẻo không sát sinh, nước được thái bình. Kinh nói Bồ-tát đời đời hy sinh thân mình cứu muôn vật nên thành bậc Đại hùng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Nai chúa thời đó chính là thân Ta, còn quốc vương là Xá-lợi-phất.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 18; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho các Tỳ-kheo biết nai chúa là thân Ngài, quốc vương là Xá-lợi-phất. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như thế.
 
 ## Ý nghĩa
 
@@ -111,4 +147,3 @@ Người dẫn đầu nhận trách nhiệm trước tiên; lòng thương của
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

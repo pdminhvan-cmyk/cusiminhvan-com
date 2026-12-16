@@ -23,37 +23,91 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Người anh nhường ngôi, đưa vợ vào núi tu. Ông vớt một tội nhân bị chặt tay chân thả trôi sông, chăm sóc suốt bốn năm. Người vợ tư thông với tội nhân và mưu hại chồng. Câu chuyện kết rằng nhà vua (Bồ-tát) cùng thần dân sinh lên trời, còn hai kẻ phản bội đọa địa ngục.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 12 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者波羅㮈國王太子名迦蘭，兄弟二人，父王喪身，以國相讓，無適立者。兄將妻遁邁入山學道，止臨江水。時，他國有犯罪者，國政杌其手足、截其鼻耳，敗舡流之。罪人呼天相屬。道士聞之愴然，悲楚曰：『彼何人哉？厥困尤甚。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả ba la 㮈 quốc vương thái tử danh ca lan, huynh đệ nhị nhân, phụ vương tang thân, dĩ quốc tương nhượng, vô thích lập giả. Huynh tương thê độn mại nhập sơn học đạo, chỉ lâm giang thủy. Thời, tha quốc hữu phạm tội giả, quốc chính ngột kỳ thủ túc, tiệt kỳ tỵ nhĩ, bại hang lưu chi. Tội nhân hô thiên tương thuộc. Đạo sĩ văn chi sảng nhiên, bi sở viết: ‘Bỉ hà nhân tai? Quyết khốn vưu thậm.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 6c11-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_002" target="_blank" rel="noopener">CBETA T0152_002</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh vua nước Ba-la-nại.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
+<p class="viet">12- Kinh vua nước Ba-la-nại.</p>
 <p class="viet">Xưa kia, thái tử của vua nước Ba-la-nại, tên là Ca-lan, có hai anh em. Khi vua cha qua đời, anh em nhường cho nhau, không chịu lên ngôi. Người anh đem vợ trốn vào trong núi học đạo, đến ngụ bên bờ sông.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Đây là Kinh vua nước Ba-la-nại. Hai anh em thái tử nhường ngôi cho nhau, người anh tên Ca-lan đem vợ vào núi học đạo, ở bên bờ sông.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
 <p class="viet">Bấy giờ, ở nước khác có một tội phạm, theo phép nước bị chặt cả tay chân, cắt tai mũi, bỏ bè trôi sông. Tội nhân kêu trời kể lể. Đạo sĩ nghe tiếng kêu thảm thiết, động lòng thương cảm, nghĩ:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">– Ôi! Người ấy là ai mà khốn khổ đến thế! Phàm người có tâm Từ bao la là quên mình nguy khốn để cứu ách nạn cho muôn loài, đó chinh là sự nghiệp của bậc Đại sĩ.</p>
+<p class="viet">Liền lao mình xuống nước, rẽ sóng, lướt dòng, kéo bè vô bờ, rồi cõng anh ta về chỗ ở, hết lòng chăm sóc, thương tật khỏi dần, tánh mạng được an toàn, suốt bốn năm trời thương nuôi không mệt mỏi. Người vợ dâm đãng không ngần ngại tư thông với tội nhân, âm mưu giết chồng. Người vợ kia bảo:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Một tội nhân nước khác bị chặt tay chân, cắt tai mũi, thả bè trôi sông, kêu khóc thảm thiết. Đạo sĩ nghĩ quên mình cứu nạn cho muôn loài là sự nghiệp của bậc Đại sĩ, liền lao xuống nước kéo bè vào, cõng về nuôi suốt bốn năm cho đến khi lành. Người vợ dâm đãng lại tư thông với tội nhân và mưu giết chồng.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 12 kết như sau:
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 12 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「時王者，我身是。罪人者，調達是，妻者，懷杅女子是。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Thời vương giả, ngã thân thị. Tội nhân giả, điệu đạt thị, thê giả, hoài vu nữ tử thị. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 7a20-a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_002" target="_blank" rel="noopener">CBETA T0152_002</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
+<p class="viet">– Ngươi giết hắn đi, để ta cùng ngươi chung sống với nhau.</p>
+<p class="viet">Tội nhân nói:</p>
+<p class="viet">– Ông ấy là người hiền, cớ sao giết đi?</p>
+<p class="viet">Người vợ lại nói như lần trơớc. Tội nhân nói:</p>
+<p class="viet">– Tôi không còn tay chân, không thể giết được.</p>
+<p class="viet">Người vợ nói:</p>
+<p class="viet">– Ông cứ ngồi đó, tự ta có kế vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">– Vị vua ấy là thân Ta, tội nhân là Điều-đạt, người vợ là con gái củ a Hoài Vu. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Người vợ bảo tội nhân giết chồng mình; anh ta nói đạo sĩ là người hiền, lại không còn tay chân để giết. Bà nói cứ ngồi đó, tự bà có kế.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
+<p class="viet">Bèn giả đau đầu, bảo chồng:</p>
+<p class="viet">– Đây chắc là do thần núi làm ra, thiếp muốn giải trừ. Sáng mai, thiếp theo chàng cùng đi cầu phúc.</p>
+<p class="viet">Chồng nói:</p>
+<p class="viet">– Rất tốt.</p>
+<p class="viet">Rạng ngày vợ chồng liền lên sườn núi cao đến bốn mươi dặm, ba mặt vách núi dựng đứng, nhìn thấy đã sợ rồi. Người vợ nói với chồng:</p>
+<p class="viet">– Theo đúng phép, chà g phải đứng hướng về phía mặt trời, để tự thiếp cúng lễ.</p>
+<p class="viet">Người chồng liền hướng theo phía mặt trời. Người vợ giả vờ đi quanh vài vòng, rồi thình lình xô chồng rơi xuống núi. Nhưng nhờ lưng chừng núi có cây nhô ra, lá cây rậm rạp lại mềm mại, đạo sĩ chụp lấy cành dừng lại được. Trái cây ấy ngon ngọt, ăn vào thì toàn mạng. Cạnh cây có một con rùa, hàng ngày cũng đến ăn trái cây, thấy trên cây có người, nên sợ chẳng dám đến. Nhịn đói đã năm ngày, rùa bèn liều tới tìm trái cây, cả hai không hại nhau nên trở thành gầ n gũi. Một hôm, đạo sĩ nhảy cỡi lên lưng rùa, rùa hoảng kinh phóng đại xuống đất. Nhờ Thiên thần nâng đỡ, nên cả hai không hề hấn gì Nhân đó, đạo sĩ trở về nước cũ. Người em đem đất nước nhường lại cho anh. Người anh lấy lòng độ lượng rộng lớn của mình thương khắp, cứu giúp quần sinh, làm vua cai trị nước ấy. Cứ sáng ngày ra là bố thí, trong vò g bốn trăm dặm, người, ngựa, xe, cộ, các vật báu, đồ ăn thức uống… mọi người tự do lấy mà dùng. Đông, Tây, Nam, Bắc vua đều ban ân huệ, nuôi dưỡng như vậy. Công ân, tiếng tốt vang khắp nơi, mười phương đều ca ngợi đức độ của vua.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà giả đau đầu, rủ chồng lên núi cầu phúc, bảo chồng đứng quay về phía mặt trời rồi xô xuống vực. Đạo sĩ chụp được cành cây lưng chừng núi, ăn trái mà sống, rồi nhờ cưỡi lưng rùa và được thiên thần đỡ mà xuống đất an toàn. Về nước cũ, người em nhường ngôi; ngài làm vua, sáng nào cũng bố thí trong vòng bốn trăm dặm, tiếng tốt vang khắp mười phương.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
+<p class="viet">Người vợ, tưởng chồng đã chết, người trong nước không ai biết mình, nên cõng người chồng tàn tật về nước, rồi tự giải bày về hoàn cảnh cưới nhau, gặp lúc đời suy loạn, thân lại tàn phế, nghe thiên vương từ bi thi ân nên đến xin được cứu giúp. Người trong nước khen bà như vậy nên mách rằng:</p>
+<p class="viet">-Thiên vương lòng Từ ban khắp, nuôi dưỡng hết quần sinh, sáng mai ngài sẽ ra cửa thành đông bố thí, ngươi đến đó mà đón xin. Quý trọng hạnh tốt của ngươi, ắt ngài sẽ cho ngươi nhiều đấy.</p>
+<p class="viet">Rạng ngày, chúng theo vua xin ăn. Nhà vua ngầm biết đó là vợ mình, nên nói hết đầu đuôi sự việc về người vợ ấy cho quần thần nghe. Một vị quan tâu:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Tưởng chồng đã chết, người vợ cõng tội nhân về nước ấy, tự kể là vợ chồng gặp lúc suy loạn, xin vua cứu giúp. Người trong nước khen bà và mách đến cửa thành đông đón vua xin; vua nhận ra vợ mình và kể hết đầu đuôi cho quần thần.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
+<p class="viet">– Phải thiêu sống người đó đi.</p>
+<p class="viet">Một vị khác thưa:</p>
+<p class="viet">– Phải chém đi.</p>
+<p class="viet">Vị quan chấp pháp tâu:</p>
+<p class="viet">– Phàm gây tội, không gì lớn hơn là bỏ chánh theo tà, làm những điều bội nghịch. Vậy phải đem người đàn ông hung dữ đóng đinh lên lưng người đàn bà độc ác, để chúng cõng nhau mãi mãi.</p>
+<p class="viet">Quần thần đều nói:</p>
+<p class="viet">– Phải đấy! Hãy cho chúng theo chỗ chúng thích, để làm rõ việc giữ đúng pháp.</p>
+<p class="viet">Nhà vua đem mười điều thiện giáo hóa muôn dân, mọi người đều vui mừng đón nhận. Nhà vua cùng thần dân sau khi chết đều sinh lên cõi trời, còn vợ chồng tội nhân kia sau khi chết bị đọa vào địa ngục.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Các quan bàn nên thiêu hoặc chém; quan chấp pháp đề nghị đóng đinh người đàn ông lên lưng người đàn bà để họ cõng nhau mãi, và quần thần tán thành. Vua dùng mười điều thiện giáo hóa dân; vua và thần dân chết sinh lên trời, còn hai kẻ kia đọa địa ngục.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">– Vị vua ấy là thân Ta, tội nhân là Điều-đạt, người vợ là con gái củ a Hoài Vu.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: vua là thân Ngài, tội nhân là Điều-đạt, người vợ là con gái của Hoài Vu. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -125,4 +179,3 @@ Lòng thương không đòi người được cứu phải biết ơn; nhân qu�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
 - Việt: Kinh Lục Độ Tập. (quyển 2).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

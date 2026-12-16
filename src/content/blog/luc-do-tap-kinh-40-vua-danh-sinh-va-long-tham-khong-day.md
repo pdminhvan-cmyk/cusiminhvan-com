@@ -23,37 +23,94 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua Đảnh Sinh có đủ bảy báu, lần lượt chinh phục cõi phía Tây, Nam, Đông, Bắc, mỗi lần đều nghĩ có thêm đất nữa thì sung sướng hơn, rồi còn muốn lên cõi trời. Lòng muốn không bao giờ dừng. Kinh kết: vua được mọi sở nguyện là nhờ đời trước tu sáu độ, chứ không phải tự nhiên mà có.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 40 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時佛在舍衛國祇樹給孤獨園。是時阿難閑居深惟：「眾生自始至終，厭五欲者尠。」過日中後，至向佛所，稽首畢退白言：「[＊]唯世尊！吾閑坐深惟：『眾生知足者尠，不厭五欲者眾。』」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Thị thời A-nan nhàn cư thâm duy: “Chúng sanh tự thủy chí chung, yếm ngũ dục giả tiển.” Quá nhật trung hậu, chí hướng Phật sở, kê thủ tất thoái bạch ngôn: “[ ＊ ] duy Thế Tôn! Ngô nhàn tọa thâm duy: ‘Chúng sanh tri túc giả tiển, bất yếm ngũ dục giả chúng.’”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 21c09-c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 40 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Đảnh Sinh Thánh vương.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">40- Kinh Đảnh Sinh Thánh vương.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ. Khi ấy Tôn giả A-nan rảnh rỗi, nên suy nghĩ sâu xa: “Chúng sinh từ đầu đến cuối, ít người chán ghét năm dục”. Sau bữa trưa, Tôn giả đến chỗ Đức Phật, cúi đầu lễ xong lui ra, bạch:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Thưa Đức Thế Tôn, nhân lúc ngồi rảnh con suy nghĩ kỹ, thấy rằng chúng sinh, ít người biết đủ, còn kẻ không biết chán năm dục thì rất đông.</p>
+<p class="viet">Đức Thế Tôn khen:</p>
+<p class="viet">-Hay thay! Hay thay! Đúng như ông nói đó. sở dĩ như vậy là vì. Đức Phật kể tiếp:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Đảnh Sinh Thánh vương, mở đầu "Nghe như vầy", tại Kỳ-đà Cấp Cô Độc, nước Xá-vệ. Tôn giả A-nan suy nghĩ rằng ít chúng sinh biết đủ, còn kẻ không chán năm dục thì rất đông, và đến bạch Đức Phật; Đức Thế Tôn khen đúng và kể chuyện xưa.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 40 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 40 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛說經竟，阿難歡喜，為佛作禮。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết kinh cánh, A-nan hoan hỷ, vi Phật tác lễ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 22b14-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">-Thuở xưa, có vị vua tên là Đảnh Sinh, Đông, Tây, Nam, Bắc không ai là không thần phục. Vua có bảy báu là: đao của bánh xe vàng bay, voi trắng, ngựa tía, ngọc minh nguyệt, vợ ngọc nữ, tôi phụ chính giỏi, tôi điều binh tài. Những thứ bảy báu của vua xem ra trên đời thật ít có. Vua lại có một ngàn người con đoan chánh, tươi đẹp, thông minh, trí rộng, thiên hạ xưng tụng là Thánh, có sức mạnh chế ngự mọi người, như là sư tử. Vua đã là Thánh lại nhân từ, khắp trời an vui thần thuộc, thọ mạng có đến hàng ức năm. Lòng vua thường nghĩ: “Ta có một cõi thiên hạ Câu-da-ni, đất đai ngang dọc ba mươi hai vạn dặm, dân chúng đông đúc, ngũ cốc dồi dào, nhà nhà giàu có, những gì đời hiếm thì nước ta gồm đủ cả. Tuy nhiên ta vẫn cầu nguyện vua trời kia hãy mưa xuống tiền vàng, tiền bạc bảy ngày bảy đêm, cho ta như thế, há chẳng tốt sao?”.</p>
+<p class="viet">Trời theo ý nguyện của vua, mưa xuống hai thứ báu trên đầy cả mọi chốn. Ánh sáng của báu trời rực rỡ khắp nước. Nhà vua vui sướng không lường, thiên hạ lại tạ mừng rỡ. Hàng ngày cùng quần thần, nhà vua vui chơi thỏa thích. Muôn dân đều khen ngợi tốt đẹp vì luôn được an lạc vô bờ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 40 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Phi hành hoàng đế sở dĩ mọi ước nguyện đều đạt được, không hề trái với ý là vì do kiếp trước đã tu tập các pháp Bố thí, Trì giới, Nhẫn nhục, Tinh tấn, Thiền định, Trí tuệ, chứ không phải tự nhiên mà có. Vua Đảnh Sinh ấy chính là thân Ta. Đức Phật nóikinh xong, Tôn giả A-nan vui mừng đảnh lễPhật.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Vua Đảnh Sinh có bảy báu, một ngàn người con và thọ hàng ức năm, cai trị cõi Câu-da-ni ba mươi hai vạn dặm giàu có. Vua vẫn cầu trời mưa tiền vàng, tiền bạc bảy ngày bảy đêm, và trời mưa xuống như nguyện, cả nước vui sướng.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">Qua được vài ngàn vạn năm, nhà vua lại nghĩ: “Ta có đất phía Tây rộng tới ba mươi hai vạn dặm, tốt tươi, đủ bảy báu, có ngàn đứa con, rạng rỡ cả đất nước, được trời mưa tiền báu, chưa từng có trên đời. Tuy nhiên, ta nghe ở phương Nam có cõi Diêm-phù-đề, đất rộng, dài có đến hai mươi tám vạn dặm, dân chúng đông đúc, cầu gì được nấy. Ta mà được đất ấy há chẳng sung sướng lắm sao!”.</p>
+<p class="viet">Ý vua vừa nghĩ, thì bánh xe vàng hướng về Nam, bốn binh chủng bảy báu nhẹ nhàng bay đi, cùng tới trên đất ấy. Vua và thần dân nước đó không ai là không tùng phục. Vua dân nước đó trọn ngày hân hoan. Nhà vua dừng lại đó giáo hóa mọi người. Trải qua số năm như trên, nhà vua lại nghĩ: “Ta có đất phía Tây, nay lại có đất phía Nam, các báu nơi trời, người cầu gì mà không có. Bây giờ ta nghe ở phương Đông có cõi Phất-vu-đãi, rộng dài ba mươi sáu vạn dặm. Vua dân cõi đó, các báu, ngữ cốc, các thứ báu quý… mong gì được nấy. Nếu ta được đất ấy thì chẳng càng thích thú sao?”. Miệng vừa nói như vậy, thì bánh xe vàng liền hướng về phía Đông, bốn binh chủng đều bay đi đến đó. Vua, tôi, dân chúng nước ấy không ai là không tuân phục. Vua lại dùng chánh pháp, nhân từ giáo hóa muôn dân, số’ năm dài như trên, nhà nhà đều mang ân đức của vua. Rồi nhà vua lại nghĩ: “Ta có đất ở các cõi Tây, Nam, Đông. Trời, người các báu, không có báu quý gì mà ta không có. Nay nghe phương Bắc có cõi uất-đan-việt, nếu ta làm vua cõi ấy thì chẳng tốt lắm ư?’Vừa mở miệng nói lời nguyện, thì bánh xe vàng đã hướng về phía Bắc, bốn binh chủng đều bay như trước. Vừa vào cõi ấy, xa xa thấy đất xanh như sắc lông chim thúy, nhà vua hỏi:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
+
+Vài ngàn vạn năm sau, vua lại muốn có cõi Diêm-phù-đề ở phương Nam; bánh xe vàng đưa bốn binh chủng bay đến, nước ấy thần phục. Rồi vua lại muốn cõi Phất-vu-đãi phương Đông, cũng được như ý, và tiếp đó muốn cõi Uất-đan-việt phương Bắc, thấy từ xa đất xanh như lông chim thúy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">-Các người thấy đất xanh chứ?</p>
+<p class="viet">Họ thưa:</p>
+<p class="viet">-Dạ thấy.</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Đây là đất uất-đan-việt.</p>
+<p class="viet">Lại thấy đất trắng, vua hỏi họ thấy không, họ đáp:</p>
+<p class="viet">-Có thấy.</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Đất đây đã thành cơm gạo rồi, các ngươi ăn đi!</p>
+<p class="viet">Rồi lại thấy các cây báu, trên đó nào là áo quần mịn đẹp, xuyến, nhẫn, chuỗi ngọc lạ lùng, nhà vua hỏi:</p>
+<p class="viet">-Các ngươi thấy đó chứ?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Dạ thấy.</p>
+<p class="viet">Nhà vua bảo:</p>
+<p class="viet">-Các ngươi lấy mà mặc vào đi!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
+
+Ở Uất-đan-việt, vua chỉ cho quân thấy đất xanh, đất trắng đã thành cơm gạo, và cây báu có sẵn áo đẹp, chuỗi ngọc, bảo họ cứ ăn, cứ mặc. Mỗi điều vua hỏi, họ đều thưa đã thấy.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">Nhà vua cai trị bằng lòng nhân từ, giáo hóa dân bằng lòng khoan thứ, số năm ở đấy lâu như trên. Rồi lại sinh ý nghĩ: “Ta đã có ba cõi thiên hạ, nay được thêm cõi phương Bắc bốn mươi vạn dặm, bây giờ thì muốn lên cõi trời Đao-lợi, đến chỗ của Đế Thích”. Vua vừa nghĩ vậy thì bánh xe vàng liền hướng lên trên, bốn binh chủng bảy báu bay lên trời, vào cung Đế Thích. Đế Thích thấy nhà vua đến thì vui mừng nghinh đón, nói:</p>
+<p class="viet">-Nghe cao danh đã lâu, muốn được gặp gỡ, nay ngài bay lên đây, thật là sung sướng lắm!</p>
+<p class="viet">Đế Thích bèn cầm tay cùng ngồi, nhường vua tòa ngồi. Nhà vua ngoái nhìn tả hữu thấy cung điện trên trời làm bằng vàng ròng, bạc trắng, thủy tinh, lưu ly, xa cừ, hổ phách, trân châu… lòng càng hớn hở, lại nghĩ: “Ta có bốn nước, tiền báu vô số, nhưng ở đây sang quý khó tả xiết, nếu khiến cho trời Đế Thích chết đi, để ta ở ngôi vị ấy thì chẳng thỏa nguyện lắm sao?”</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
+
+Cai trị bốn cõi, vua lại muốn lên cõi trời Đao-lợi; bánh xe vàng đưa vua vào cung Đế Thích, được Đế Thích đón và nhường nửa tòa. Thấy cung trời sang quý, vua khởi ý muốn Đế Thích chết để mình thay ngôi.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">Niệm dữ vừa dấy lên thì thần túc liền bị diệt hết. Đế Thích đưa về cung cũ thì lâm bệnh nặng, quan phụ chính tâu:</p>
+<p class="viet">-Thiên vương bệnh nặng, nếu có mệnh hệ nào thì sẽ có di huấn gì không?.</p>
+<p class="viet">Nhà vua nói: .</p>
+<p class="viet">-Như có ai hỏi vì sao nhà vua mất đi thì hãy đáp như chỗ ngươiđã thấy. Do tham mà bị bệnh, đến nỗi mất mạng, ôi, tham lam là lưỡi dao hại mạng, là cái gốc của sự mất nước, xa ba ngôi báu để theo ba đường ác thảy đều do đấy mà ra cả. Kẻ nối dõi về sau phải lấy đó làm điều răn, xem lửa tham, si là gốc thiêu đốt thân mình, vậy nên cẩn thận chớ tham. Phàm càng sang quý nhiều thì họa càng cao, của báu nhiều thì oán kia càng lắm.</p>
+<p class="viet">Sau khi vua mất rồi, những người nối tiếp thuộc nằm lòng những lời răn dạy về tham ấy, nương vào đó làm của báu truyền đời. Dân chúng trong bốn cõi thiên hạ tôn trọng sự giáo hóa nhân từ, phụng thờ ba ngôi báu, làm theo mười điều thiện nên được phước lâu đài.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
+
+Niệm ác vừa khởi thì thần túc mất hết, vua bị đưa về cung cũ và lâm bệnh nặng. Vua để lời rằng mình chết vì tham, tham là dao hại mạng, gốc mất nước và đọa ba đường ác, càng sang quý càng nhiều họa; người nối dõi giữ lời răn ấy, dân bốn cõi thờ Tam bảo, làm mười điều thiện.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">-Xem ra ở đời ít kẻ có thể bỏ vinh quý, vứt năm dục. Chỉ có những bậc chứng được các quả Câu cảng, Tần lai, Bất hoàn, ứng nghi, Duyên giác, Vô Thượng Chánh Chân Đạo Tối Chánh Giác Đạo Pháp Ngự Nhân Thiên Sư, thì mới cỏ thể dứt tuyệt được. Phi hành hoàng đế sở dĩ mọi ước nguyện đều đạt được, không hề trái với ý là vì do kiếp trước đã tu tập các pháp Bố thí, Trì giới, Nhẫn nhục, Tinh tấn, Thiền định, Trí tuệ, chứ không phải tự nhiên mà có. Vua Đảnh Sinh ấy chính là thân Ta.</p>
+<p class="viet">Đức Phật nóikinh xong, Tôn giả A-nan vui mừng đảnh lễPhật.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 40; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn dạy ít người bỏ được vinh quý và năm dục, chỉ các bậc đã chứng quả mới dứt tuyệt; Phi hành hoàng đế được như ý là nhờ kiếp trước tu sáu pháp Bố thí, Trì giới, Nhẫn nhục, Tinh tấn, Thiền định, Trí tuệ. Vua Đảnh Sinh chính là thân Ngài, và Tôn giả A-nan vui mừng đảnh lễ.
 
 ## Ý nghĩa
 
@@ -130,4 +187,3 @@ Tương đương truyện Mandhātu; ngay cả quyền lực tột đỉnh cũng
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

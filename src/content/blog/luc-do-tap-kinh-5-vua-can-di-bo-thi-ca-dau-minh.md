@@ -23,41 +23,65 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua Thiên Duyệt nước Càn-di nổi tiếng không từ chối ai. Một Phạm chí ganh ghét đến xin chính cái đầu của vua; vua đem đầu bằng bảy báu ra đổi cũng không được, liền tự buộc tóc vào cây để cho. Thần cây không chịu nổi việc vô đạo, tát kẻ cầm dao làm rơi dao. Đức Phật cho biết vị Phạm chí ấy là Điều-đạt.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
+<p class="viet">5- Thuở xưa có vị Bồ-tát làm bậc đại quốc vương, nước tên Càn-di, vua hiệu là Thiên Duyệt, trong sáng, ngoài nhân, nét mặt luôn hiền hòa, thẳng thắn, muôn dân thuận theo đức giáo hóa của vua, ngục tù đều trống rỗng, dân chúng nghèo thiếu xin gì cũng cho, đức từ thấm nhuần, ân như Đế Thích. Các Thệ tâm nơi nước khácđều kính phục sự nhân từ, luôn bố thí theo ý muốn của mọi người của vua. Bọn tà ganh ghét, đem ngụy hủy chân, bèn đến cửa cung, nói:</p>
+<p class="viet">-Ta nghe bậc vua sáng cứu giúp dân chúng nghèo thiếu như ân trời phủ khắp mọi nơi.</p>
+<p class="viet">Rồi chúng bảo vệ sĩ:</p>
+<p class="viet">-Ngươi có thể trình tấu lên vua chăng?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 5 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，國名乾夷，王號偏悅，內明外仁，顏和正平，民從其化，獄無繫囚，黎民貧乏恣所求索，慈惠和潤，恩如帝釋。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, quốc danh càn di, vương gào thiên duyệt, nội minh ngoại nhân, nhan hòa chánh bình, dân tòng kỳ hoa, ngục vô hệ tù, lê dân bần phạp tứ sở cầu sách, từ huệ hòa nhuận, ân như Đế Thích.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 2b27-c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+Vua nước Càn-di hiệu Thiên Duyệt trị dân bằng đức nhân, ngục tù trống rỗng, ai nghèo thiếu xin gì cũng cho. Các Thệ tâm nước khác kính phục, nhưng bọn tà ganh ghét đã đến cửa cung, nhờ vệ sĩ tâu lên vua.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa có vị Bồ-tát làm bậc đại quốc vương, nước tên Càn-di, vua hiệu là Thiên Duyệt, trong sáng, ngoài nhân, nét mặt luôn hiền hòa, thẳng thắn, muôn dân thuận theo đức giáo hóa của vua, ngục tù đều trống rỗng, dân chúng nghèo thiếu xin gì cũng cho, đức từ thấm nhuần, ân như Đế Thích.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
+<p class="viet">Cận thần tâu lên, vua liền xuất hiện, Thệ tâm đến thưa:</p>
+<p class="viet">-Đức vua sáng suốt, lòng nhân thấm đến bốn cõi, các loài hữu thức, không loài nào là không khen ngợi. Dám xin chấp nhận nguyện vọng mà tôi muốn tâu lên.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Rất tốt.</p>
+<p class="viet">Thệ tâm tâu:</p>
+<p class="viet">-Vua trời ưa bố thí, nếu cầu xin chắc không trái ý. Lúc này, tôi cần đầu người để làm một việc, nguyện xin đầu của đức vua để thỏa điều mong ước.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 5 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xưa có Bồ Tát làm đại quốc vương, nước tên Càn Di, vua hiệu Thiên Duyệt, trong sáng ngoài nhân, nét mặt hiền hòa ngay thẳng công bình, dân theo đức hóa, ngục không nhốt tù, lê dân nghèo thiếu, mặc lòng cầu xin, vua thương cho khắp, ân sánh Đế Thích, đạo sĩ nước khác phục vua nhân từ, bố thí theo lòng chúng muốn.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Một Thệ tâm khen lòng nhân của vua thấm khắp bốn cõi, xin vua chấp nhận nguyện vọng của mình, và vua đáp "rất tốt". Hắn bèn nói vì vua ưa bố thí nên xin cái đầu của vua.
 
-## Đoạn kết và lời nhận diện tiền thân
+### Đoạn 3
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 5 kết như sau:
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
+<p class="viet">Vua nói:</p>
+<p class="viet">-Đầu ta có gì tốt đẹp mà ngươi muốn xin? Ta có nhiều châu báu cho ngươi lợi hơn.</p>
+<p class="viet">Thệ tâm không nhận. Nhà vua lại sai thợ khéo tạo ra đầu bằng bảy thứ châu báu, số lượng có đến mấy trăm cái để cho Thệ tâm.</p>
+<p class="viet">Thệ tâm nói:</p>
+<p class="viet">-Ta chỉ muốn cái đầu của nhà vua mà thôi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 5 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸沙門：「時乾夷國王者，即吾身也。逝心者，調達是。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư sa môn: “Thời càn di quốc vương giả, tức ngô thân dã. Thệ tâm giả, điệu đạt thị. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 2c18-c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+Vua hỏi đầu mình có gì tốt mà xin, và đem châu báu, rồi mấy trăm cái đầu làm bằng bảy báu ra đổi. Thệ tâm đều không nhận, chỉ muốn chính đầu của vua.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Vua nước Càn-di lấc đó là thân Ta, Thệ tâm kia là Điều-đạt. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
+<p class="viet">Vua chưa từng trái ý người xin, liền tự bước xuống khỏi điện, dùng tóc buộc vào cây, bảo:</p>
+<p class="viet">-Ta đưa đầu cho ngươi đây!</p>
+<p class="viet">Thệ tâm rút dao nhanh chân bước đến. Thần cây thấy sự việc giận kẻ vô đạo kia, nên dùng tay tát vào má hắn, thân hắn liền xoay vòng, mặt bị trẹo ngược, buông tay rơi dao. Nhà vua được bình an, thần dân đến chúc thọ, vui buồn lẫn lộn. Chư Thiên tán thán công đức của vua: “Đáng gọi là nội thí”. Bốn vua trời ủng hộ, các độc tiêu tan, trong nước không tật bệnh, lúa thóc được mùa, nhà tù phá bỏ hết, vua tôi đều vui vẻ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Chưa từng trái ý người xin, vua bước xuống điện, buộc tóc vào cây và trao đầu. Khi Thệ tâm rút dao bước đến, thần cây tát hắn khiến mặt trẹo ngược, dao rơi; vua được an toàn, chư Thiên khen là "nội thí", trong nước hết tật bệnh, được mùa, vua tôi vui vẻ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5</div><div class="kinh-body">
+<p class="viet">Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Vua nước Càn-di lấc đó là thân Ta, Thệ tâm kia là Điều-đạt.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưthế.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho các vị Sa-môn biết vua Càn-di là tiền thân Ngài, còn Thệ tâm là Điều-đạt. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như thế.
 
 ## Ý nghĩa
 
@@ -114,5 +138,4 @@ Có kẻ lợi dụng lòng tốt để hại người tốt; câu chuyện ghi 
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

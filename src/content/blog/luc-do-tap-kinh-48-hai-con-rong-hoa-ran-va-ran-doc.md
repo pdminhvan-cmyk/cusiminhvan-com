@@ -23,40 +23,68 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Nhẫn nhục độ vô cực: các chuyện 42–54](/blog/luc-do-tap-kinh-nhan-nhuc-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Hai con rồng hóa rắn nhỏ lên bờ dạo chơi, gặp rắn hổ phun độc. Một con muốn dùng thần lực giết rắn, con kia can: bậc cao sĩ phải tha cho kẻ ngu. Về sau hai rồng còn chịu khổ trong tay người nhưng vẫn giữ nhẫn.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 48 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩與阿難俱畢罪為龍。其一龍曰：『惟吾與卿共在海中靡所不覩，寧可俱上陸地遊戲乎？』答曰：『陸地人惡，起逢非常，不可出也。』一龍重曰：『化為小蛇耳。若路無人，尋大道戲；逢人則隱。何所憂乎？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát dữ A-nan câu tất tội vi long. Kỳ nhất long viết: ‘Duy ngô dữ khanh cộng tại hải trung my sở bất đổ, ninh khả câu thướng lục địa du hí hồ?’ Đáp viết: ‘Lục địa nhân ác, khởi phùng phi thường, bất khả xuất dã.’ Nhất long trùng viết: ‘Hoa vi tiểu xà nhĩ. Nhược lộ vô nhân, tầm đại đạo hí; phùng nhân tắc ẩn. Hà sở ưu hồ?</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 27c02-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 48 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát cùng A-nan đều có tội phải làm thân rồng. Một con rồng nói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48</div><div class="kinh-body">
+<p class="viet">48- Thuở xưa, Bồ-tát cùng A-nan đều có tội phải làm thân rồng. Một con rồng nói:</p>
 <p class="viet">-Ta với anh cùng ở trong biển, không chỗ nào là không trông thấy, nay chúng ta có thể lên đất liền dạo chơi chăng?</p>
 <p class="viet">Một con đáp:</p>
 <p class="viet">-Người ở trên đất liền hay dấy lòng ác, nếu gặp phải chuyện bất thường thì mình không thể thoát ra.</p>
 <p class="viet">Rồng nọ lại nói:</p>
 <p class="viet">-Hay ta hóa làm rắn nhỏ! Nếu đường không người thì ta tìm đường lớn đi chơi, gặp người thì trốn, nào lo sợ gì?</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">Cả hai đều đồng ý, liền lên đất liền dạo chơi. Ra khỏi biển chưa bao lâu, giữa đường gặp con rắn hổ ngậm độc. Con rắn hổ thấy hai con rắn nhỏ thì niệm ác phát sinh, lòng muốn đến hại, liền phun bọt độc vào hai con rắn nhỏ. Một con rắn nảy ý muốn dùng thần oai giết chết con rắn hổ kia. Một con thì tâm Từ nhịn nhục, can ngăn:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Bồ-tát và A-nan vì có tội nên làm thân rồng. Một con muốn lên đất liền dạo chơi, con kia lo người trên đất hay khởi ác; họ bàn hóa làm rắn nhỏ, gặp người thì trốn. Giữa đường gặp rắn hổ độc phun bọt độc vào mình, một con muốn dùng thần oai giết nó, còn một con giữ tâm Từ nhịn nhục.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh nhẫn nhục "như vậy". Chuyện 48 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 48 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">說忍法龍者，吾身是也。含毒蚖者，調達是也。菩薩所在世世行忍，雖處禽獸不忘其行也。菩薩法忍度無極行忍辱如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết nhẫn pháp long giả, ngô thân thị dã. Hàm độc ngoan giả, điệu đạt thị dã. Bồ tát sở tại thế thế hành nhẫn, tuy xử cầm thú bất vong kỳ hành dã. Bồ tát pháp nhẫn độ vô cực hành nhẫn nhục như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 27c25-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48</div><div class="kinh-body">
+<p class="viet">-Phàm là kẻ cao sĩ thì phải xá cho bọn ngu dại chứ. Phải nhẫn được điều không thể nhẫn được, đó mới là đại giới chân chánh của Phật. Liền nói kệ:</p>
+<p class="viet">Tham dục làm điên dại</p>
+<p class="viet">Không có lòng nghĩa nhân</p>
+<p class="viet">Ganh ghét muốn hại Thánh</p>
+<p class="viet">Chỉ lặng nhẫn là yên.</p>
+<p class="viet">Ai phi pháp khổng tuân</p>
+<p class="viet">Trong lòng không thương xốt</p>
+<p class="viet">Tham ác hại bố thí</p>
+<p class="viet">Chỉ lặng nhẫn là yên.</p>
+<p class="viet">Người phóng dật không giới</p>
+<p class="viet">Khốc hại mang lòng ác</p>
+<p class="viet">Không vâng thuận đạo đức</p>
+<p class="viet">Chỉ lặng nhẫn là yên.</p>
+<p class="viet">Quên ân không đền đáp</p>
+<p class="viet">Giả vờ làm dối nịnh</p>
+<p class="viet">Ấy là ngu sỉ quá</p>
+<p class="viet">Chỉ lặng nhẫn là yên.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 48 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bồ-tát đời đời tu hành nhẫn nhục. Tuy ở loài cầm thú mà không hề quên hạnh ấy. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Con rồng nhẫn nhục can rằng bậc cao sĩ phải tha kẻ ngu, nhẫn được điều khó nhẫn là đại giới chân chánh của Phật, rồi nói bốn bài kệ. Các kệ lần lượt nói về kẻ tham dục ganh ghét, kẻ phi pháp tham ác, kẻ phóng dật không giới, kẻ quên ân dối nịnh, và mỗi kệ đều kết bằng câu "chỉ lặng nhẫn là yên".
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48</div><div class="kinh-body">
+<p class="viet">Một con rắn thì ca tụng đức nhẫn nhục, nói kệ để nêu bày đủ nghĩa lý, còn một con thì cung kính thọ trì nên không hại con rắn hổ độc kia. Một con rắn nói:</p>
+<p class="viet">-Thôi chúng ta trở về biển, nên chăng?</p>
+<p class="viet">Rồi cùng nhau đồng ý ra về, trổ oai thần làm chấn động cả trời đất, nổi mây sa mưa, rồng thiên biến hóa làm sáng rực cả vùng biển, người quỷ đều kinh hãi. Con rắn hổ kinh hoàng sợ hãi, chết giấc không biết, bảy ngày bỏ cả ăn uống.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48; trích nguyên văn trọn đoạn</span></div></div>
+
+Một con nói kệ khen đức nhẫn, con kia cung kính thọ trì nên không hại rắn hổ. Hai con cùng trở về biển, trổ oai thần chấn động trời đất, nổi mây mưa; rắn hổ kinh hoàng chết giấc, bảy ngày bỏ ăn.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Con rồng muốn hại con rắn độc lúc bấy giờ là ông A-nan, con rồng nói pháp nhẫn là thân Ta, còn con rắn hổ ngậm độc là Điều- đạt.</p>
+<p class="viet">Bồ-tát đời đời tu hành nhẫn nhục. Tuy ở loài cầm thú mà không hề quên hạnh ấy.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 48; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: con rồng muốn hại rắn độc là A-nan, con rồng nói pháp nhẫn là thân Ngài, rắn hổ là Điều-đạt. Kinh nói Bồ-tát đời đời tu nhẫn nhục, dù ở loài cầm thú cũng không quên hạnh ấy.
 
 ## Ý nghĩa
 
@@ -125,4 +153,3 @@ Nhẫn của người có sức mạnh là không dùng sức mạnh để trả
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
 - Việt: Kinh Lục Độ Tập. (quyển 5).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

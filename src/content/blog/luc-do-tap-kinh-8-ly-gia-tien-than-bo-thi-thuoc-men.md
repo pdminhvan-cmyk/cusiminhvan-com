@@ -23,41 +23,82 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Lý gia Tiên Thán thấy đời vô thường nên mở kho cho ai cần cứ đến lấy. Khi dân đã đủ ăn, ông chuyển sang mua thuốc chữa bệnh cho người bốn phương. Của cải hết, ông tự đi tìm báu vật để tiếp tục bố thí, và cuối cùng cả vua lẫn dân cùng xin thọ giới.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
+<p class="viet">8- Xưa, Bồ-tát là một đại Lý gia tên Tiên Thán giàu sang, của cải vô kể, thấy giáo pháp sáng tỏ của Phật, biết đời vô thường, thân mạng khó giữ, của cải không phải do mình có, chỉ có công đức bố thí là chẳng hư hoại, liền báo cho dân chúng biết: “Nếu ai nghèo thiếu thì cứ theo chỗ cần dùng mà đến lấy!”. Kéo dài trong nhiều tháng như thế.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 8 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大理家，名曰仙歎，財富無數。覩佛明典，覺世無常，榮命難保，財非己有，唯有布施功德不朽。令告黎民：『若有貧乏，恣願取之。』如斯數月。時，政寬民富無財乏者。仙歎念曰：『惟當市藥，供護眾疾耳。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại lý gia, danh viết tiên thán, tài phú vô số. Đổ Phật minh điển, giáo thế vô thường, vinh mạng nan bảo, tài phi kỷ hữu, duy hữu bố thí công đức bất hủ. Lệnh cáo lê dân: ‘Nhược hữu bần phạp, tứ nguyện thủ chi.’ Như tư số nguyệt. Thời, chính khoan dân phú vô tài phạp giả. Tiên thán niệm viết: ‘Duy đương thị dược, cung hộ chúng tật nhĩ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 3c12-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+Lý gia Tiên Thán giàu có, thấy giáo pháp của Phật nên biết đời vô thường, của cải không thật của mình, chỉ công đức bố thí không hư hoại. Ông báo cho dân ai thiếu thốn cứ đến lấy theo nhu cầu, kéo dài nhiều tháng.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa, Bồ-tát là một đại Lý gia tên Tiên Thán giàu sang, của cải vô kể, thấy giáo pháp sáng tỏ của Phật, biết đời vô thường, thân mạng khó giữ, của cải không phải do mình có, chỉ có công đức bố thí là chẳng hư hoại, liền báo cho dân chúng biết: “Nếu ai nghèo thiếu thì cứ theo chỗ cần dùng mà đến lấy!”. Kéo dài trong nhiều tháng như thế.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
+<p class="viet">Bấy giờ, nhà nước thi hành chính sách rộng rãi, dân chúng đều giàu có, không còn kẻ nghèo khó. Tiên Thán suy nghĩ: “Chỉ nên mua thuốc men, giúp người bệnh tật”. Liền mua thuốc hay, cứu mạng chúng sinh, lòng Từ bi nuôi dưỡng lan khắp, ân huệ không đâu là không thấm. Bố thí trải qua nhiều năm, hương đức tỏa xa, người bệnh từ bốn phương kéo đến, ai ai cũng khen ân kia thấm rộng, đức sánh cùng trời. Của cải hết sạch, nên tự mình đi tìm của báu. Cách nhà hơn trăm dặm, ở trên một bến sông, gặp mấy chiếc xe chở những người bệnh nặng, Tiên Thán hỏi:</p>
+<p class="viet">-Các ông đi đâu vậy?</p>
+<p class="viet">Họ đáp:</p>
+<p class="viet">-Đi đến chỗ của Tiên Thán để mong được sống sót.</p>
+<p class="viet">Tiên Thán liền quay về, đến chỗ vua vay năm trăm lượng vàng, mua thuốc trị lành bệnh hết số người đó. Rồi tự mình cùng với các thương nhân vào biển tìm châu báu. Khi đã kiếm được nhiều, họ bỏ thuyền đi bộ trở về nựớc. Trên đường đi thiếu nước uống, Tiên Thán tìm được một giếng nước, gọi mọi người lại múc, rồi tự mình lấy nước uống. Đám người buôn thấy Tiên Thán kiếm được viên ngọc trắng, sáng lóng lánh, tuyệt đẹp, lòng tham khiến con người thêm xấu ác, muốn hủy phạm bậc Thánh, hại người nhân nghĩa, nên họ cùng nhau xô Tiên Thán xuống giếng ấy. Nhưng vì Bồ-tát nhân đức nên cảm động đến Thần linh, Thiên thần đỡ nâng nên không bị thương tích. Đám người buôn về đến nước. Vua hỏi họ:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 8 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xưa Bồ tát là một nhà giàu lớn tên Tiên Thán, của giàu vô số, thấy giáo pháp sáng suốt của Phật, biết đời vô thường, mạng sống khó giữ, của cải chẳng phải mình có, chỉ có công đức bố thí là không hư mất, liền báo cho dân rằng: “Nếu ai nghèo thiếu thì cứ theo ý muốn mà đến lấy đi”. Như vậy trải qua vài tháng.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Khi dân đã đủ đầy, Tiên Thán chuyển sang mua thuốc cứu người bệnh suốt nhiều năm, đến khi của cải hết sạch. Đi tìm của báu, gặp xe chở người bệnh đang tìm đến mình, ông quay về vay vua năm trăm lượng vàng chữa cho họ, rồi theo thương nhân vào biển. Trên đường về, đám lái buôn tham viên ngọc trắng của ông nên xô ông xuống giếng, nhưng thiên thần đỡ nên không bị thương.
 
-## Đoạn kết và lời nhận diện tiền thân
+### Đoạn 3
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 8 kết như sau:
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
+<p class="viet">-Tiên Thán đi đâu rồi?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Vừa rời khỏi nước liền biệt dạng, không biết đi đâu!</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Lũ ngươi đã giết ông ấy rồi sao?</p>
+<p class="viet">Họ trả lời:</p>
+<p class="viet">-Không hề làm thế!</p>
+<p class="viet">Tiên Thán ở dưới giếng, thấy bên cạnh có lỗ trống, nhờ đó mà ra khỏi giếng của nhà ấy. Chừng đúng bảy ngày, Tiên Thán về đến nước mình. Nhà vua hỏi:</p>
+<p class="viet">-Vì sao về tay không vậy?</p>
+<p class="viet">Tiên Thán thưa:</p>
+<p class="viet">-Không tìm gặp châu báu.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 8 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛言：「時仙歎者，是我身也。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Thời tiên thán giả, thị ngã thân dã. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 4a15-a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+Vua hỏi Tiên Thán đâu, đám lái buôn chối là không biết và không hề giết ông. Tiên Thán theo lỗ trống bên giếng ra ngoài, bảy ngày sau về nước, và chỉ thưa với vua là không tìm được châu báu.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Tiên Thán lúc đó chính là thân Ta. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
+<p class="viet">Nhà vua yên lặng suy nghĩ: “Hẳn phải có duyên cớ gì đây.” Bèn triệu đám người buôn đến, hỏi:</p>
+<p class="viet">-Các ngươi nếu thành thật thú nhận tội thì được sống, còn như, dối trá ta thì phải chết.</p>
+<p class="viet">Những người buôn đều thú nhận, liền bị bắt bỏ ngục, chờ ngày định tội. Tiên Thán khóc lóc, vội đến cửa cung vua khâu đầu xin tội cho những kẻ kia. Vua nói:</p>
+<p class="viet">-Điều ấy trái với phép nước.</p>
+<p class="viet">Tiên Thán lại xin một lần nữa:</p>
+<p class="viet">-Người ngu thấy biết luôn sai trái, chưa đủ sáng suốt, xin thacho sự không hiểu biết của họ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua đoán có duyên cớ, triệu đám lái buôn hứa tha nếu thú thật; họ nhận tội và bị giam chờ xử. Tiên Thán khóc, đến cung khấu đầu xin tha cho họ, nói người ngu thấy biết sai lầm, chưa đủ sáng suốt.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
+<p class="viet">Nhà vua khen đức nhân từ bao trùm của Tiên Thán, tha tội dữ cho đám lái buôn kia, ra lệnh trả lại vật báu đã lấy. Đám người buôn đều nói:</p>
+<p class="viet">-Nếu Tiên Thán không thờ Phật thì đâu có lòng nhân từ nhưvậy.</p>
+<p class="viet">Đám kia đều lựa các châu báu để hoàn trả cho ông ấy. Tiên Thán chỉ nhận của mỗi người một nữa. Những người buôn ấy đều cúi thưa:</p>
+<p class="viet">-Chịu ân ngài cứu mạng, xin thâu nạp hết cho!</p>
+<p class="viet">Tiên Thán nhận lấy của ấy đem vàng trả lại cho vua, lại tiếp tục bố thí lớn hơn nữa. Vua và thần dân cùng nhau xin thọ giới. Con hiếu, tổi trung, trời thần phò hộ, nước giàu, dân an, bốn cõi chịu ân đức, không ai là không khen tốt đẹp.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua khen lòng nhân của ông, tha tội và bắt trả lại châu báu; đám lái buôn nói nếu không thờ Phật thì đâu có lòng nhân như vậy. Tiên Thán chỉ nhận một nửa, nhưng họ xin ông nhận hết; ông trả vàng cho vua, bố thí lớn hơn nữa, vua và thần dân cùng thọ giới, nước giàu dân an.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8</div><div class="kinh-body">
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Tiên Thán lúc đó chính là thân Ta.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết Tiên Thán lúc ấy chính là thân Ngài. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -125,5 +166,4 @@ Bố thí biết nhìn nhu cầu thật: khi người ta no rồi thì cái cầ
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

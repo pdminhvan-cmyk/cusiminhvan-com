@@ -23,44 +23,94 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một người nghèo đi cùng các thương nhân, không có của để cho nên tự gieo mình xuống biển cho đàn cá nhỏ khỏi bị ăn. Thần thức hóa làm cá lớn dài mấy dặm, tự dạt vào bờ một nước đang hạn đói để dân lấy thịt ăn. Sau đó tái sinh làm thái tử, tự trách mình khi nước gặp hạn và cầu cho dân được mưa thuận gió hòa.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 3 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩貧窶尤困，與諸商人俱之他國，其眾皆有信佛之志，布施窮乏濟度眾生。等人僉曰：『眾皆慈惠，爾將何施？』答曰：『夫身假借之類靡不棄捐，吾覩海魚，巨細相吞，心為愴愴。吾當以身代其小者，令得須臾之命也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát bần cũ vưu khốn, dữ chư thương nhân câu chi tha quốc, kỳ chúng giai hữu tín Phật chi chí, bố thí cùng phạp tể độ chúng sanh. Đẳng nhân thiêm viết: ‘Chúng giai từ huệ, nhĩ tương hà thí?’ Đáp viết: ‘Phu thân giả tá chi loại my bất khí quyên, ngô đổ hải ngư, cự tế tương thôn, tâm vi sảng sảng. Ngô đương dĩ thân đại kỳ tiểu giả, lệnh đắc tu du chi mạng dã.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 1c26-2a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa có vị Bồ-tát nghèo cực khốn khó, cùng với các thương nhân đi sang nước khác. Những người này đều có lòng tin Phật, bố thí kẻ nghèo thiếu, cứu giúp chúng sinh. Mọi người đều nói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">3- Xưa có vị Bồ-tát nghèo cực khốn khó, cùng với các thương nhân đi sang nước khác. Những người này đều có lòng tin Phật, bố thí kẻ nghèo thiếu, cứu giúp chúng sinh. Mọi người đều nói:</p>
 <p class="viet">-Chúng tôi đều có lòng thương xót, giúp cho, còn ông thì lấy gì để bố thí?</p>
 <p class="viet">Bồ-tát đáp:</p>
 <p class="viet">-Ôi! Thân mạng là thứ mượn tạm, không gì là chẳng thể từ bỏ.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Một vị Bồ-tát nghèo khó đi cùng các thương nhân có lòng tin Phật và ưa bố thí. Khi bị hỏi lấy gì để bố thí, Ngài đáp thân mạng chỉ là thứ mượn tạm, không gì không thể từ bỏ.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 3 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xưa có vị Bồ tát rất đỗi nghèo khổ, cùng các lái buôn đi đến nước khác.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">Tôi thấy cá dưới biển, lớn bé ăn nuốt lẫn nhau, nên lòng ngậm ngùi thương xót. Vậy tôi sẽ đem thân này thay cho đám cá nhỏ, để chúng được sống trong chốc lát.</p>
+<p class="viet">Nói rồi liền tự gieo mình xuống biển, cá lớn nhờ đấy được no, cá nhỏ được sống. Hồn linh của Bồ-tát hóa làm vua cá Chiên, thân dài đến mấy dặm.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 3 kết như sau:
+Thấy cá dưới biển lớn bé ăn nuốt lẫn nhau, Bồ-tát gieo mình xuống biển để cá lớn được no, cá nhỏ được sống. Hồn linh Ngài sau đó hóa làm vua cá Chiên, thân dài đến mấy dặm.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 3 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛言：「時貧人者，吾身是也。累劫仁惠拯濟眾生，功不徒朽，今果得佛，號天中天，為三界雄。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Thời bần nhân giả, ngô thân thị dã. Luỵ kiếp nhân huệ chửng tể chúng sanh, công bất đồ hủ, kim quả đắc Phật, gào thiên trung thiên, vi tam giới hùng. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 2b04-b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Người nghèo thuở ấy chính là thân Ta, vì nhiều kiếp thực hiện nhân từ bố thí, cứu vớt chúng sinh, công đức không hề bị hủy hoại, nên nay đắc quả Phật, hiệu Thiên Trung Thiên, là Bậc Đại Hùng trong ba cõi. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">Bên bờ biển có một đất nước đang bị hạn hán, dân chúng đói khát nên ăn thịt lẫn nhau. Vua cá thấy vậy, rơi nước mắt, nói:</p>
+<p class="viet">-Chúng sinh hỗn loạn, nỗi khổ ấy thật bức bách! Thân ta thịt nhiều đến mấy dặm, có thể cung ứng cho sự túng thiếu của lê dân trong mười tháng.</p>
+<p class="viet">Cá bèn tự phơi thân lên bãi biển của đất nước đang bị khô hạn. Cả nước nhờ ăn thịt cá mà bảo tồn được sinh mạng. Dân chúng lấy thịt ăn đến mấy tháng mà cá vẫn sống. Thiên thần xuống nói với cá;</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
+
+Một nước bên bờ biển bị hạn hán, dân đói ăn thịt lẫn nhau. Vua cá rơi nước mắt, tự phơi thân lên bãi để cả nước lấy thịt ăn nhiều tháng, mà cá vẫn còn sống.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">-Người có thể kham chịu nỗi khổ đến thế sao? Sao không chết đi để khỏi phải chịu nỗi đau đớn như vậy?</p>
+<p class="viet">Cá đáp:</p>
+<p class="viet">-Nếu ta chết đi thì hồn lìa thân nát, sau này dân chúng đói khát, sẽ lại ăn thịt lẫn nhau. Ta chẳng nỡ nhìn, vì lòng thương cảm!</p>
+<p class="viet">Thiên thần nói:</p>
+<p class="viet">-Lòng từ bi của Bồ-tát thật khó sánh.</p>
+<p class="viet">Thiên thần vì thế càng đau lòng, nói:</p>
+<p class="viet">-Ngài ắt thành Phật để cứu độ chúng sinh thoát khổ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
+
+Thiên thần hỏi sao cá không chết đi cho khỏi đau đớn. Cá đáp nếu mình chết thì về sau dân lại đói và ăn thịt nhau, nên vì thương mà không nỡ; thiên thần khen lòng từ bi khó sánh và nói Ngài ắt sẽ thành Phật.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">Có người dùng búa chặt lấy đầu, nên cá chết, hồn linh của cá liền thác sinh làm thái tử con vua. Vừa sinh ra, thái tử đã có trí sáng của bậc Thượng thánh; lòng Từ tỏa rộng, bốn ân nhuần thấm khắp trời đất, thương dân khôn cùng, nói năng hiền hòa. Thế nhưng đất nước vẫn còn hạn hán. Vua tịnh tâm trai giới, từ chối mọi sự ăn uống, dập đầu hối lỗi nói:</p>
+<p class="viet">-Dân tình không gặp điều tốt đẹp, lỗi tại thân ta! Nguyện bỏ thân mạng này, cho muôn dân được hưởng mưa móc nhuần thấm.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi có người chặt đầu khiến cá chết, hồn linh cá thác sinh làm thái tử, về sau làm vua, có trí sáng và lòng thương dân. Nước vẫn hạn hán, vua trai giới, nhịn ăn, nhận lỗi về mình và nguyện bỏ thân mạng để dân được mưa.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">Tháng ngày buồn thương, vua như người con chí hiếu gặp phải tang cha lànhlòng chí thành lan xa, liền có chư Phật gồm năm trăm vị đi đến nước ấy. Nhà vua nghe tin lòng vui mừng như</p>
+<p class="viet">quên mình, cung kính nghinh đón, rước về chánh điện. Hoàng hậu, thái tử… ai ai cũng thành khẩn. Món ngon, pháp phục đẹp, đều cúng dường đầy đủ, năm vóc gieo xuống đất, cúi đầu khóc mà thưa:</p>
+<p class="viet">-Con tâm hạnh uế trược, chẳng vâng theo lời dạy về bốn ân của Tam tôn, gây khổ cho nhân dân, tội thật đáng chém, hoặc đày nơi hèn khốn. Nhiều năm khô hạn, muôn dân đói khát, oán giận, thống khổ, thương tâm, nguyện xin dứt trừ tai ách cho dân, dồn tội họa cho con.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
+
+Lòng chí thành ấy khiến năm trăm vị Phật đến nước. Vua cùng hoàng hậu, thái tử cung kính cúng dường, gieo năm vóc khóc thưa rằng tội gây khổ cho dân là của mình, xin dồn tai họa của dân về thân mình.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Ông là vị vua biết thương người, có lòng nhân từ, luôn ban phát ân huệ, đức ngang với trời Đế Thích, chư Phật đều biết. Nay trao cho nhà vua hạnh phúc này, chớ có lo lắng, mau chỉ dạy dân gieo trồng lúa thóc.</p>
+<p class="viet">Vua liền vâng theo lời dạy. Nam nữ có nghề, dân chúng thảy đều làm việc. Lúc lúa đã kết hạt, quan coi về nông nghiệp tâu lên vua. Vua nói:</p>
+<p class="viet">-Phải để thật chín.</p>
+<p class="viet">Kết quả khắp nước đều có lúa gạo, mỗi nhà mấy hộc, vị gạo thơm ngon, hương lan khắp chốn. Cả nước vui mừng, ngợi khen công đức của vua. Các nước bốn phía vốn thù địch nay đều đến xưng thần. Dân chúng thêm đông đúc, bờ cõi ngày một mở rộng, khắp nước đều giữ giới, quy kính Tam bảo. Vua và dân chúng sau khi lâm chung đều sinh lên cõi trời.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật khen vua nhân từ, đức ngang trời Đế Thích, bảo đừng lo và mau dạy dân gieo trồng. Vua làm theo, lúa chín khắp nước, dân no đủ, nước thù địch xin thần phục, cả nước giữ giới quy kính Tam bảo, vua và dân sau khi mất đều sinh lên trời.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3</div><div class="kinh-body">
+<p class="viet">Đức Phật dạy:</p>
+<p class="viet">-Người nghèo thuở ấy chính là thân Ta, vì nhiều kiếp thực hiện nhân từ bố thí, cứu vớt chúng sinh, công đức không hề bị hủy hoại, nên nay đắc quả Phật, hiệu Thiên Trung Thiên, là Bậc Đại Hùng trong ba cõi.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 3; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết người nghèo thuở ấy chính là thân Ngài: nhờ nhiều kiếp nhân từ bố thí, cứu vớt chúng sinh mà nay thành Phật. Chuyện kết bằng câu: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -127,5 +177,4 @@ Khi không có của cải, Bồ-tát vẫn còn thân mạng và lòng thương
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

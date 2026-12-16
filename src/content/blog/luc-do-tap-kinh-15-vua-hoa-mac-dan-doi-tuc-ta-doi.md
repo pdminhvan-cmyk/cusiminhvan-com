@@ -23,37 +23,93 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua Hòa Mặc trị nước bằng chánh pháp, thương dân như con. Kinh ghi lời vua: dân đói tức ta đói, dân lạnh như ta không có gì che thân. Vua mở kho cứu dân, ban mười giới; khi mạng chung, vua sinh cõi trời Đao-lợi và dân giữ giới cũng không đọa ba đường ác.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 15 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時佛在舍衛國祇樹給孤獨園，佛告諸比丘：「昔者有國王號和默，王行仁平，愛民若子，正法治國，民無怨心。其國廣大郡縣甚多，境界熾盛，五穀豐熟，國無災毒，壽八萬歲。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên, Phật cáo chư Tỳ-kheo: “Tích giả hữu quốc vương gào hòa mặc, vương hành nhân bình, ái dân nhược tử, chánh pháp trị quốc, dân vô oán tâm. Kỳ quốc quảng đại quận huyện thậm đa, cảnh giới sí thịnh, ngũ cốc phong thục, quốc vô tai độc, thọ bát vạn tuế.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 11b06-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 15 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Nghe như vầy:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">15- Nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc, thuộc nước Xá-vệ. Đức Phật bảo các vị Tỳ-kheo:</p>
-<p class="viet">-Thuở xưa có vị quốc vương hiệu là Hòa Mặc. Nhà vua thi hành chính sách nhân từ, bình đẳng, thương dân như con, theo đúng pháp trị nước, nên dân chúng không hờn oán.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Kinh mở đầu theo lối "Nghe như vầy": Đức Phật ở khu lâm viên Kỳ-đà Cấp Cô Độc, nước Xá-vệ, và kể chuyện xưa cho các vị Tỳ-kheo.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 15 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 15 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">諸沙門聞經皆大歡喜，為佛作禮而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư sa môn văn kinh giai đại hoan hỷ, vi Phật tác lễ nhi khứ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 11c17-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">-Thuở xưa có vị quốc vương hiệu là Hòa Mặc. Nhà vua thi hành chính sách nhân từ, bình đẳng, thương dân như con, theo đúng pháp trị nước, nên dân chúng không hờn oán. Đất nước ấy rất rộng lớn, nhiều quận, huyện, mọi xứ đều sung túc, ngũ cốc được mùa, trong nước không có thiên tai độc hại, con người sống đến tám vạn tuổi. Hòa Mặc là bậc vua Thánh, mệnh lệnh luôn rõ ràngẾ Hoàng hậu, quý nhân, bá quan, người hầu… đều phải chấp hành đúng kỷ cương của phận làm tôi, đem chánh pháp dạy cho bộ phận của mình quản lý. Nhà vua thường thể hiện tâm từ, thương tưởng chúng sinh, buồn cho họ vì ngu mê điên đảo để tự đọa lạc, nên dốc tìm giữ nguồn đạo, thương yêu cứu giúp, muôn loài như trời Đế Thích. Tâm sát sinh, trộm cấp, dâm dật, nói hai lưỡi, nói lời độc dữ, nói dối, nói thêu dệt, ganh ghét, sân hận, ngu si… những điều hung ác như thế không còn. Hiếu thuận với cha mẹ, kính yêu tộc họ, tìm theo người hiền, quý trọng bậc Thánh, tin Phật, tin Pháp, tin theo lời dạy của bậc Sa-môn, tin làm lành thì được phước, làm ác thì bị họa, lấy mười điều thiện-trumg chánh ấy làm pháp sáng, tự mình chấp hành. Ngoài ra, còn ban lệnh từ hoàng hậu, cung phi xuống đến tiện thiếp, đều khiến tuân theo, cùng nhau làm điều lành, bố cáo cho thần dân lớn nhỏ khắp bôn trấn mang đọc, lòng ghi nhớ để tu tập.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 15 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Vua Hòa Mặc thời đó là thân Ta. Các vị Sa-môn nghe kinh xong đều rất hoan hỷ, lễ Phật và luira.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Vua Hòa Mặc trị nước nhân từ, bình đẳng, thương dân như con, nước rộng lớn được mùa và người sống đến tám vạn tuổi. Vua dứt mười điều ác, hiếu thuận cha mẹ, tin Phật, Pháp và lời dạy của Sa-môn, tự mình giữ mười điều thiện và ban lệnh cho từ hoàng hậu đến thần dân cùng tu tập.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">Bấy giờ, trong nước có một người nghèo khổ không chịu nổi cảnh khôn cùng, chẳng còn kế gì nên đi ăn trộm, người chủ tóm được đem đến tâu vua. Nhà vua hỏi:</p>
+<p class="viet">-Ngươi ăn trộm phải không?</p>
+<p class="viet">Kẻ trộm tâu:</p>
+<p class="viet">-Quả thật là con ăn trộm!</p>
+<p class="viet">Vua hỏi:</p>
+<p class="viet">-Vì sao ngươi đi ăn trộm?</p>
+<p class="viet">Kẻ trộm thưa:</p>
+<p class="viet">-Con thật quá cùng khốn, không có gì để nuôi thân, đành trái phép sáng của bậc Thánh, đạp lửa mà đi ăn trộm.</p>
+<p class="viet">Nhà vua thương xót kẻ ấy, khen là thành thật, nhưng trong lòng cảm thấy hổ thẹn, bèn than dài:</p>
+<p class="viet">-Dân đói tức là ta đói, dân lạnh tức như ta không có gì để chethân.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Một người nghèo cùng đường đi ăn trộm, bị bắt đến trước vua và thành thật nhận tội vì không có gì nuôi thân. Vua thương, khen là thành thật nhưng tự thấy hổ thẹn, than rằng dân đói tức là mình đói, dân lạnh như chính mình không có gì che thân.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">Lại nói:</p>
+<p class="viet">-Thế lực của ta có thể làm cho nước không còn người nghèo. Cái khổ, cái vui của dân đều do nơi ta mà thôi.</p>
+<p class="viet">Nhà vua liền đại xá cho cả nước, lệnh xuất châu báu trong kho bố thí cho kẻ nghèo thiếu, người đói khát liền được ăn uống, người rét được áo, kẻ bệnh được cấp thuốc men, ruộng vườn, nhà cửa, vàng bạc, châu báu, xe ngựa, trâu tiền. Vua cứ cho theo ý của dân xin. Các loài chim bay, thú chạy, cho tới côn trùng, cả đến ngũ cốc, cỏ cây cũng theo sở thích của chúng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua nói thế lực mình có thể làm cho nước không còn người nghèo, khổ vui của dân đều do mình. Vua đại xá cả nước, mở kho cấp cho người đói, người rét, người bệnh đủ thứ họ cần, và cả chim thú, côn trùng cũng được theo sở thích của chúng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">Từ khi nhà vua thực hành bố thí thì nước mạnh, dân giàu, cùng thúc đẩy nhau giữ đạo. Dân không có người sát sinh, trộm cắp của người khác, gian dâm đối với phụ nữ, nói hai lưỡi, nói lời ác, nói dối, nói lời thêu dệt, ganh ghét, sân hận, ngu si. Lòng hung ác, ngu muội lặng lẽ tiêu mất. Nhân dân đều tin Phật, tin Pháp, tin Sa-môn, tin làm lành được phước, làm ác bị họa. cả nước đều vui, roi gậy không thi hành, kẻ cừu địch đến xưng thần, dụng cụ chiến tranh mục nát trong kho, lao ngục không còn nhốt tù nhân, dân chúng đều khen hay:</p>
+<p class="viet">-Ta sinh ra gặp thời!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ khi vua bố thí, nước mạnh dân giàu, dân không còn phạm mười điều ác, đều tin Phật, Pháp, Sa-môn và tin nhân quả. Roi gậy không dùng, kẻ thù xưng thần, khí giới mục trong kho, ngục không còn tù, và dân khen mình sinh ra gặp thời.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">Trời, Rồng, Quỷ thần đều vui vẻ giúp đỡ, ủng hộ đất nước ấy. Độc hại tiêu sạch, năm thứ lúa thóc được mùa, nhà nhà có dư. Lòng vua riêng vui mừng liền được năm phước là:</p>
+<p class="viet">Sống lâu.</p>
+<p class="viet">Sắc diện ngày một thêm đẹp đẽ.</p>
+<p class="viet">Đức độ vang đến mọi chôn mọi nơi.</p>
+<p class="viet">Không bệnh hoạn, khí lực ngày một tăng.</p>
+<p class="viet">Bốn cõi luôn an ổn, lòng thường vui vẻ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Trời, rồng, quỷ thần đều ủng hộ, độc hại tiêu sạch, nhà nhà dư dật. Vua được năm phước: sống lâu, sắc diện thêm đẹp, đức độ vang khắp nơi, không bệnh và khí lực tăng, bốn cõi an ổn và lòng thường vui.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">Nhà vua khi lâm chung vẫn như một người cường tráng, ăn no, nằm an tĩnh chốc lát được sinh lên cõi trời Đao-lợi. Dân chúng trong nước đều vâng giữ mười giới của vua ban dạy, khi mạng chung đều được sinh lên cõi trời, không bị đọa vào ba đường ác: địa ngục, ngạ quỷ, súc sinh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi lâm chung vua vẫn như người cường tráng, nằm an tĩnh chốc lát rồi sinh lên cõi trời Đao-lợi. Dân chúng giữ mười giới vua dạy, khi chết đều sinh lên trời, không đọa ba đường ác.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Vua Hòa Mặc thời đó là thân Ta.</p>
+<p class="viet">Các vị Sa-môn nghe kinh xong đều rất hoan hỷ, lễ Phật và luira.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho các Sa-môn biết vua Hòa Mặc thuở ấy là thân Ngài. Các vị nghe kinh xong hoan hỷ, lễ Phật và lui ra.
 
 ## Ý nghĩa
 
@@ -120,4 +176,3 @@ Một câu nói ngắn gói trọn lý tưởng vua nhân từ của Lục Độ
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

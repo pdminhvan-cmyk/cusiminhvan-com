@@ -23,35 +23,42 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Người làm thuê vác hàng thông tiếng chim nghe đàn quạ xúi giết chủ lấy ngọc. Ông chỉ cười và kể lại cho chủ. Ông nói thà giữ đạo mà nghèo chết chứ không làm việc vô đạo để giàu sống.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32</div><div class="kinh-body">
+<p class="viet">32- Thuở xưa, Bồ-tát làm kẻ phàm phu, học rộng kinh Phật rõ sâu tội phước, các môn về y thuật, cả đến tiếng kêu hót của các loài cầm thú thảy đều thấu tỏ. Thấy đời rối loạn nhơ nhớp, nên ngài ở ẩn không ra làm quan, chuộng thờ giới cấm của Phật, chỉ tin theo điều chân chánh. Cuộc đời nghèo khốn, phải làm thuê vác đồ cho thương nhân. Một hôm, đến bên bờ sông ăn uống, đàn quạ kêu vang, khiến người lái buôn lo sợ nổi da gà, còn Bồ-tát thì mỉm cười. Ăn uống xong, liền ra đi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 32 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，時為凡夫，博學佛經，深解罪福，眾道醫術，禽獸鳴啼，靡不具照。覩世憒濁，隱而不仕，尊尚佛戒[＊]唯正是從。處貧窮困，為商賃擔。過水邊飯，群烏眾噪，商人心懼，森然毛竪，菩薩笑之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thời vi phàm phu, bác học Phật kinh, thâm giải tội phúc, chúng đạo y thuật, cầm thú minh đề, my bất cụ chiếu. Đổ thế hội trọc, ẩn nhi bất sĩ, tôn thượng Phật giới [ ＊ ] duy chánh thị tòng. Xử bần cùng khốn, vi thương lẫm đảm. Quá thủy biên phạn, quần ô chúng táo, thương nhân tâm cụ, sâm nhiên mao thụ, bồ tát tiếu chi.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 18c22-19a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát là một phàm phu học rộng kinh Phật, giỏi y thuật và hiểu tiếng chim thú, thấy đời rối loạn nên ở ẩn, giữ giới cấm. Nghèo khốn, ngài làm thuê gánh đồ cho thương nhân; một hôm bên bờ sông, đàn quạ kêu khiến người lái buôn sợ hãi, còn ngài thì mỉm cười.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 32 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát làm kẻ phàm phu, học rộng kinh Phật rõ sâu tội phước, các môn về y thuật, cả đến tiếng kêu hót của các loài cầm thú thảy đều thấu tỏ. Thấy đời rối loạn nhơ nhớp, nên ngài ở ẩn không ra làm quan, chuộng thờ giới cấm của Phật, chỉ tin theo điều chân chánh. Cuộc đời nghèo khốn, phải làm thuê vác đồ cho thương nhân. Một hôm, đến bên bờ sông ăn uống, đàn quạ kêu vang, khiến người lái buôn lo sợ nổi da gà, còn Bồ-tát thì mỉm cười.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32</div><div class="kinh-body">
+<p class="viet">Khi về lại nước mình, người chủ nhìn kỹ người gánh thuê, hỏingay:</p>
+<p class="viet">-Quạ kêu ngươi cười, là có ý gì?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Quạ kêu nói rằng: “Chủ có ngọc trắng quý, giá trị rất lớn, ngươi siết hắn lấy ngọc ấy, còn bọn ta thì ăn thịt hắn”, vì thế nên tôi cười.</p>
+<p class="viet">Người chủ nói:</p>
+<p class="viet">-Ngươi không giết ta vì sao vậy?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Kẻ không thấy kinh Phật, thì làm ác đầy trời mà cho là không có tai họa, đó chỉ là tự lừa dối mình. Ta học kinh sách vô thượng chánh chân, quan sát hạnh nhân từ thanh tịnh của Bồ-tát, nên đối với loài vật bò, bay, máy, cựa, đều thương yêu không giết hại, còn rau cỏ nếu không phải của mình thì không lấy. Phàm kẻ ưa giết hại là bất nhân, ưa lấy của phi nghĩa là không trong sạch. Ta kiếp trước vì ham thích lấy nhiều, nên nay chịu tai ương, cuộc sống nghèo khốn, hèn mọn, phải làm thuê cho khách… giờ không lẽ phạm nữa, gieo nhân tội lỗi vô lượng thì không phải là đệ tử của Phật. Ta thà giữ đạo chịu nghèo hèn mà chết chứ không làm việc vô đạo, được giàu sang mà sống.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 32 kết như sau:
+Về nước, người chủ hỏi vì sao cười; ngài đáp quạ bảo hãy siết cổ chủ lấy ngọc trắng quý, còn chúng thì ăn thịt. Hỏi vì sao không giết, ngài nói người không thấy kinh Phật mới tưởng làm ác không bị họa; mình học hạnh nhân từ nên không giết loài nào, không lấy cả rau cỏ không phải của mình. Ngài nói kiếp trước tham lấy nhiều nên nay nghèo hèn, thà giữ đạo mà chết nghèo chứ không làm việc vô đạo để giàu sang.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 32 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">吾寧守道貧賤而死，不為無道富貴而生也。』貨主曰：『善哉！[＊]唯佛教真。』菩薩執志度無極行持戒如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngô ninh thủ đạo bần tiện nhi tử, bất vi vô đạo phú quý nhi sanh dã.’ Hoá chủ viết: ‘Thiện tai! [ ＊ ] duy Phật giáo chân.’ Bồ tát chấp chí độ vô cực hành trì giới như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 18c22-19a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 32 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Hay thay! Chỉ có lời Phật dạy là chân chánh. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32</div><div class="kinh-body">
+<p class="viet">Người chủ nói:</p>
+<p class="viet">-Hay thay! Chỉ có lời Phật dạy là chân chánh.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 32; trích nguyên văn trọn đoạn</span></div></div>
+
+Người chủ khen chỉ có lời Phật dạy là chân chánh. Chuyện kết: Bồ-tát giữ chí tu hạnh Độ vô cực, thực hành trì giới như vậy.
 
 ## Ý nghĩa
 
@@ -100,4 +107,3 @@ Giới không chỉ là không làm ác khi bị bắt gặp, mà là không là
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

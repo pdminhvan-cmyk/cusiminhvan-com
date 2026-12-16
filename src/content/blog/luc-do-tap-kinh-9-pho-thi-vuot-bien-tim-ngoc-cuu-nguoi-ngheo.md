@@ -24,42 +24,134 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Bồ-tát sinh ra đã nói lời muốn cứu chúng sinh, được đặt tên là Phổ Thí. Lớn lên, ngài vượt biển qua các thành bạc, vàng, lưu ly để tìm ngọc quý đem về cứu người nghèo, trải qua nhiều thử thách. Phần kết nhận diện các nhân vật với vua Bạch Tịnh, Câu-di, A-nan, Mục-kiền-liên, Xá-lợi-phất.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 9 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩從四姓生，墮地即曰：『眾生萬禍，吾當濟焉。不覩佛儀，不聞明法，吾當開其耳目，除其盲聾，令之覩聞無上正真，眾聖之王、明範之原也。布施誘進靡不服從矣。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát tòng tứ tính sanh, đoạ địa tức viết: ‘Chúng sanh vạn hoạ, ngô đương tể yên. Bất đổ Phật nghi, bất văn minh pháp, ngô đương khai kỳ nhĩ mục, trừ kỳ manh lung, lệnh chi đổ văn vô thướng chánh chân, chúng thánh chi vương, minh phạm chi nguyên dã. Bố thí dụ tiến my bất phục tòng hĩ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 4a17-a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa, có vị Bồ-tát sinh vào gia đình giàu sang. Vừa ra đời đãnói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">9- Xưa, có vị Bồ-tát sinh vào gia đình giàu sang. Vừa ra đời đãnói:</p>
 <p class="viet">-Chúng sinh muôn vàn tai họa, ta phải cứu giúp. Họ chẳng thấy bóng Phật, chẳng được nghe pháp sáng, ta phải mở tai mắt, dứt trừ đui điếc cho họ, khiến họ nghe thấy được giáo pháp Chánh chân vô thượng, là vua của các Thánh, là cội nguồn của pháp tắc rõ ràng, dẫn dắt tinh tấn bố thí, không ai là không phục tùng.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">Họ hàng kinh hãi, bảo:</p>
+<p class="viet">-Xưa nay chưa từng nghe trẻ con nói những lời như thế. Đây chắc là sự linh ứng của Trời, Rồng, Quỷ thần chăng? cần bói thử xemsao?</p>
+<p class="viet">Đứa bé liền đáp lời người thân:</p>
+<p class="viet">-Tôi từ chỗ bậc Thượng thánh hóa ra, tự nhiên thấu suốt khắp chứ không phải là hàng yêu quỷ, hãy yên tâm, chớ nghi ngờ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Vừa sinh ra, Bồ-tát đã nói sẽ cứu giúp chúng sinh chưa thấy Phật, chưa nghe pháp, khiến họ nghe được giáo pháp Chánh chân vô thượng. Họ hàng kinh hãi định bói xem, nhưng đứa bé nói mình từ chỗ bậc Thượng thánh hóa ra, không phải yêu quỷ, xin đừng nghi.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 9 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xưa có Bồ tát sinh vào nhà giàu, mới rơi xuống đất, liền nói: “Chúng sinh muôn họa, ta phải cứu giúp, họ không thấy bóng Phật, không nghe pháp sáng, ta phải mở tai mắt, để trừ đui điếc cho họ, khiến họ thấy nghe đạo chính chân vô thượng, làm vua các thánh, làm nguồn cho phép tắc rõ ràng, dụ dẫn tinh tấn bố thí, không ai là không phục tùng”.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Nói rồi liền lặng yên. Cha mẹ nói:</p>
+<p class="viet">-Con có chí lớn rộng khắp trời đất, sẽ là hạng khác thường chăng?</p>
+<p class="viet">Bèn đặt tên cho con là Phổ Thí. Mới lên mười tuổi, mà các kinh điển Phật giáo, mọi học thuật thế gian, không gì là không thông suốt, liền từ giã cha mẹ đi cứu giúp mọi người, bố thí cho những kẻ nghèo cùng. Cha mẹ nói:</p>
+<p class="viet">-Nhà ta có tiếng là rất giàu, con cứ mặc sức mà bố thí cho kẻ nghèo thiếu.</p>
+<p class="viet">Phổ Thí đáp:</p>
+<p class="viet">-Không đủ đâu! Con xin làm Sa-môn, cho con đủ y bát, tích trượng, để làm công việc cứu độ muôn người, đó là ý nguyện của cả đời con.</p>
+<p class="viet">Cha mẹ nhớ lại lời thề của con khi mới sinh, nên không ngăn cản, từ chối. Họ liền theo ý nguyện, cho con làm Sa-môn, đi khắp chốn giáo hóa.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 9 kết như sau:
+Cha mẹ đặt tên con là Phổ Thí; mười tuổi đã thông kinh Phật và học thuật thế gian. Cha mẹ bảo cứ dùng của nhà mà bố thí, nhưng Phổ Thí nói như thế chưa đủ và xin làm Sa-môn để cứu độ muôn người; nhớ lời thề lúc mới sinh, cha mẹ thuận cho đi giáo hóa.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 9 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">琉璃城中天者，舍利弗是。菩薩累劫勤行四恩，誓願求佛，拯濟眾生。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Lưu ly thành trung thiên giả, Xá-lợi-phất thị. Bồ tát luỵ kiếp cần hành tứ ân, thệ nguyện cầu Phật, chửng tể chúng sanh. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 5a14-a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bồ-tát nhiều kiếp siêng năng, thực hành bốn ân, thệ nguyện cầu thành Phật để cứu vớt chúng sinh. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Qua một nước lớn, nước ấy có một nhà giàu, cũng thông hiểu sách vở, thấy Phổ Thí cung cách đàng hoàng, dung mạo đẹp đẽ, tánh tình chững chạc, sạch như vàng trời, có dáng dấp của bậc Thượng thánh, sẽ làm bậc anh hùng ở đời, nên gọi Phổ Thí, bảo:</p>
+<p class="viet">-Muốn gì thì xin cứ nói, ta sẽ làm vừa lòng Thánh nhân. Ta có đứa con gái hèn, xin đem cho ngài sai khiến.</p>
+<p class="viet">Phổ Thí đáp:</p>
+<p class="viet">-Rất tốt. Nhưng phải đợi tôi trở về.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Ở một nước lớn, một nhà giàu thấy dáng dấp bậc Thượng thánh nơi Phổ Thí, muốn gả con gái cho ngài sai khiến. Phổ Thí nhận lời nhưng hẹn đợi mình trở về.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Phổ Thí liền lên đường đến ven biển, rồi ngồi thuyền qua biển, lên bờ vào núi, đến chỗ không người ở. Từ xa trông thấy một tòa thành bằng bạc, cung điện sáng đẹp, có một con rắn độc quấn quanh thành bảy vòng, thân lớn trăm khoanh, thấy Phổ Thí đến thì cất cao đầu lên. Phổ Thí nghĩ: “Đây là loài có độc ắt có tâm hại, ta phải khởi lên lòng Từ bao la để diệt độc ấy. Hung ác là lửa, từ bi là nước, dùng nước diệt lửa thì sao không được.” Bèn ngồi nhập định, khởi lên lòng Từ, nguyện cho chúng sinh sớm lìa tám nạn, lòng bỏ niệm ác, gặp Phật, thấy pháp, cùng với Sa-môn hội ngộ, được nghe đạo sáng Chánh chân vô thượng, lòng mở, diệt như chỗ thấy biết của ta. Khi khởi tâm Từ do pháp định ấy thì độc nơi rắn liền diệt, nên nó cúi đầu xuống mà ngủ. Phổ Thí bước lên đầu rắn vào thành. Trong thành có một vị Thiên thần, thấy Phổ Thí đến thì vui mừng, nói:</p>
+<p class="viet">-Từ lâu vốn cảm phục Thánh đức, nay ngài đã cung dụng đến đây, thật hợp với bản tâm của tôi. Xin lưu lại một thời gian chín mươi ngày.</p>
+<p class="viet">Phổ Thí nhận lời. Vua trời liền đem việc triều chính giao phó cho cận thần, tự mình dâng hầu các thức ăn uống, sớm tối vâng giữ, tu tập các hạnh cao của chư Phật về vô thường, khổ, không, vô ngã là các pháp sáng để cứu độ chúng sinh. Thời hạn cúng dường đã mãn, Phổ Thí lên đường, Thiên vương đem một viên ngọc báu minh nguyệt tặng rồi tiễn chân, nói:</p>
+<p class="viet">-Đem viên ngọc báu này theo mình thì tỏa sáng bốn mươi dặm, như lòng khởi cầu mong gì thì các báu hiện ra đầy đủ. Nếu sau này ngài thành Phật thì tôi xin được làm đệ tử thân cận hầu hạ.</p>
+<p class="viet">Phổ Thí đáp:</p>
+<p class="viet">-Được.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Vượt biển vào núi, Phổ Thí gặp thành bạc có rắn độc quấn bảy vòng; ngài nhập định khởi lòng Từ, nghĩ rằng hung ác là lửa, từ bi là nước, nên độc rắn tiêu và ngài vào thành. Vị trời trong thành thỉnh ngài ở chín mươi ngày, tự dâng thức ăn, học các pháp vô thường, khổ, không, vô ngã, rồi tặng viên ngọc minh nguyệt sáng bốn mươi dặm và xin sau này làm đệ tử thân cận hầu hạ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Phổ Thí lại đi về phía trước, thấy một tòa thành bằng vàng, trang hoàng đẹp đẽ hơn hẳn thành bạc. Lại có con rắn độc quấn quanh thành mười bốn vòng, thân lớn gấp đôi con trước, đầu cất cao mấy trượng. Phổ Thí lại tư duy với pháp định thể hiện lòng Từ rộng lớn, độc của rắn liền tiêu nên rũ đầu xuống ngủ, Phổ Thí bước qua mình nó, vào thành. Trong thành ấy có vị Thiên nhân, thấy Phổ Thí đến thì mừng rỡ, nói:</p>
+<p class="viet">-Từ lâu vốn mến phục bậc Thánh linh, nay ngài đã đến là rất tốt! Xin ở lại đây hai thời một trăm tám mươi ngày, tôi nguyện tận tình cúng dường, chỉ xin lưu lại uy thần.</p>
+<p class="viet">Phổ Thí liền nhận lời ở lại, vì vị Thiên nhân ấy thuyết giảng đạo pháp về hạnh sáng vô thượng. Đủ một trăm tám mươi ngày từ giã ra đi. Vị Thiên nhân ấy lại dùng viên ngọc thần tiễn đưa. Ngọc chiếu sáng tám mươi dặm, chí vừa mong cầu thì các báu sẽ hiện đầy. Thiên nhân nói:</p>
+<p class="viet">-Nếu ngài đắc đạo, tôi nguyện làm đệ tử có thần túc vô thượng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Đến thành vàng có rắn quấn mười bốn vòng, Phổ Thí lại dùng định Từ làm tiêu độc mà vào. Vị Thiên nhân thỉnh ngài ở một trăm tám mươi ngày nghe pháp, tặng ngọc thần sáng tám mươi dặm và nguyện làm đệ tử có thần túc vô thượng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Nhận viên ngọc thần xong Phổ Thí lại lên đường trong thấymột thành bằng lưu ly, rực rỡ hơn thành trước. Lại có con rắn độc, thân rất lớn, quấn quanh thành hai mươi mốt vòng, ngẩng đầu trừng mắt canh cửa thành ấy. Phổ Thí lại ngồi xuống, nhập định, tư duy sâu rộng về lòng Từ trùm khắp, thề tế độ chứng sinh. Rắn tiêu nọc độc, rũ đầu nằm yến, Phổ Thí lại bước qua nó mà vào. Trong thành có vị trời vui mừng tiếp đón như trước, thỉnh lưu lại ba thời, xin hết lòng cúng dường, đúng theo sở nguyện. Hạn kỳ hết, lại từ giã lên đường, cũng tiễn đưa bằng một viên ngọc thần chiếu sáng đến một trăm sáu mươi dặm. Ngọc ở đâu thì các loại báu sẽ hiện đầy cả trong vùng ánh sáng ấy theo ý mình muốn, không cầu gì mà không được. Vị trời cũng xin rằng:</p>
+<p class="viet">-Nếu ngài đạt được đạo quả Vô thượng Chánh đẳng Chánh giác thì tôi xin làm đệ tử có trí tuệ sáng suốt hơn hết.</p>
+<p class="viet">Phổ Thí đáp:</p>
+<p class="viet">-Chắc chắn sẽ thỏa nguyện của ông.</p>
+<p class="viet">Phổ Thí được ngọc báu rồi, nói:</p>
+<p class="viet">-Chừng ấy là đủ để cứu giúp mọi sự khôn khó của chúng sinh!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Đến thành lưu ly có rắn quấn hai mươi mốt vòng, ngài cũng nhập định với lòng Từ trùm khắp mà vào; vị trời ở đây tặng ngọc sáng một trăm sáu mươi dặm và nguyện làm đệ tử trí tuệ hơn hết. Có đủ ba viên ngọc, Phổ Thí nói chừng ấy đủ để cứu mọi khốn khó của chúng sinh.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Bèn lên đường trở về chốn cũ. Các Thần rồng ở biển cùng nhau bàn rằng:</p>
+<p class="viet">-Biển lớn của chúng ta chỉ cần ba viên ngọc thần diệu ấy làm cho chúng ta vinh hoa, nay đạo sĩ kia đã được cả, thì chúng ta lấy gì để được giàu sang? Thà mất hết các thứ của báu khác chứ không thể để mất ba viên ngọc báu ấy.</p>
+<p class="viet">Thần biển hóa làm người phàm, chận đường Phổ Thí nói:</p>
+<p class="viet">-Tôi nghe ngài có được của báu nhất trên đời, có thể cho xem được chăng?</p>
+<p class="viet">Phổ Thí vừa bày ngọc ra, Thần biển liền đập vào đầu Phổ Thí để đoạt số ngọc ấy. Phổ Thí nghĩ: “Ta trải qua hiểm nguy, vượt qua biển lớn mới có được ngọc báu ấy, muốn đem nó để cứu giúp mọi sự khốn khó của chúng sinh. Ngờ đâu lại bị vị thần này xem thấy mà đoạt mất”. Nghĩ xong liền bảo:</p>
+<p class="viet">-Ngươi trả ngọc báu lại cho ta, nếu không ta sẽ làm cạn biển của ngươi đấy!</p>
+<p class="viet">Thần biển đáp:</p>
+<p class="viet">-Ngươi nói khoác lác gì thế? Đây là biển lớn, sâu rộng khó lường, ai có thể làm khô cạn được? Mặt trời có thể rơi rụng, gió bão có thể dừng lại, còn biển thì dễ gì làm cho cạn kiệt, cũng như hư không khó có thể hư hoại được!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Các thần rồng ở biển tiếc ba viên ngọc, thần biển hóa người phàm xin xem rồi đánh vào đầu Phổ Thí để đoạt. Phổ Thí đòi lại, nếu không sẽ tát cạn biển; thần biển chê là khoác lác vì biển sâu rộng khó lường.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Phổ Thí nói:</p>
+<p class="viet">-Xưa kia, trước Đức Phật Định Quang ta đã phát nguyện đạt được đạo lực lật úp các biển, tay nâng Tu-di lên, lay động đất trời, chuyển dời các cõi. Đức Phật theo ý muốn ấy, cho ta đạt được như nguyện. Nay ta đã được đạo lực đó rồi, còn người chỉ có sức tà như tơ tóc các loài yêu quỷ, làm sao có thể ngăn cản được sức mạnh chân chánh của ta.</p>
+<p class="viet">Liền nói kinh:</p>
+<p class="viet">-Ta từ vô sốkiếp đến nay, uống dòng sữa mẹ, nước mắt khóc, máu chảy thân chết, biển đã không nhận, ân ái khó tuyệt, sinh tử khó dừng. Ta vẫn muốn dứt tuyệt gốc ân ái, ngừng hẳn thần sinh tử. Đời nay tháo gỡ không dứt thì đời đời xin tháo gỡ.</p>
+<p class="viet">Liền đứng thế hai chân bằng nhau, tháo bầu nước biển mà quăng ra ngoài núi Thiết vi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Phổ Thí nói trước Đức Phật Định Quang ngài đã phát nguyện được đạo lực lật biển, nâng núi Tu-di, và nay đã được, còn sức tà của thần chỉ như tơ tóc. Ngài nói rằng từ vô số kiếp nước mắt, máu chảy, sữa mẹ đã uống nhiều hơn biển, và nguyện dứt gốc ân ái, dừng sinh tử; rồi đứng vững hai chân, tát nước biển ra ngoài núi Thiết Vi.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Bấy giờ có vị trời tên Biến Tịnh, từ xa nghe được lời thâm diệu ấy, nên tự nghĩ: “Xưa kia, trước Đức Phật Định Quang, ta từng nghe người này có được chí nguyện ấy, ắt sẽ làm Bậc Thế Tôn tế độ tất cả chúng sinh”. Vị trời ấy liền xuống trợ lực, giúp tháo bầu nước, nước mười phần mất hết tám. Thần biển hốì hận, sợ hãi nói:</p>
+<p class="viet">-Ôi, người này là ai mà linh ứng vô biên như vậy? Nước ở đây mà hết thì chỗ ở của chúng ta sẽ không còn!</p>
+<p class="viet">Liền đem hết mọi vật báu nơi các kho tàng trao cho Phổ Thí. Phổ Thí không nhận, nói:</p>
+<p class="viet">-Ta chỉ muốn nhận lại ngọc báu thôi.</p>
+<p class="viet">Các thần biển trả lại ngọc báu. Phổ Thí thì trả lại nước, rồi đi khắp đất nước mình, tìm đường để bố thí. Những nước Phổ Thí đi qua thì dân nước ấy không còn nghèo nữa. Tất cả các nước, không nước nào là không cải cách thay đổi, đều lấy năm giới, mười điều thiện làm chính sách trị nước của quốc gia, mở ngục đại xá. Ân đức thấm khắp chúng sinh, Ngài bèn đạt được quả vị Phật-đà.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị trời Biến Tịnh nhớ chí nguyện ấy từ thời Đức Phật Định Quang nên xuống trợ lực, nước biển mất tám phần mười. Thần biển sợ hãi đem hết kho báu dâng, Phổ Thí chỉ nhận lại ngọc và trả nước; ngài đi khắp nơi bố thí, các nước lấy năm giới, mười điều thiện trị nước, và về sau ngài đạt quả Phật.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Sa-môn:</p>
+<p class="viet">-Phổ Thí chính là thân Ta, người cha là vua Bạch Tịnh, ngườimẹ nay là Diệu Xá mẹ ta, vị nữ đại sĩ là Câu-di, vị trời trong thành bạc nay là A-nan, vị trời trong thành vàng nay là Mục-kiền-liên, vị trời trong thành lưu ly nay là Xá-lợi-phất.</p>
+<p class="viet">Bồ-tát nhiều kiếp siêng năng, thực hành bốn ân, thệ nguyện cầu thành Phật để cứu vớt chúng sinh.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: Phổ Thí là thân Ngài, cha là vua Bạch Tịnh, mẹ là Diệu Xá, người nữ là Câu-di, ba vị trời ở thành bạc, vàng, lưu ly là A-nan, Mục-kiền-liên, Xá-lợi-phất. Chuyện kết bằng lời rằng Bồ-tát nhiều kiếp thực hành bốn ân, tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -156,5 +248,4 @@ Chuyện có màu sắc phiêu lưu biển cả, cho thấy chí bố thí đư�
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

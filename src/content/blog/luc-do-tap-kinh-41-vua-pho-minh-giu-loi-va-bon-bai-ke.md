@@ -23,38 +23,270 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một vị vua nghiện thịt người bị đuổi khỏi nước, thành kẻ ăn thịt người và bắt trăm vua để tế. Vua Phổ Minh bị bắt, xin về bố thí giữ lời hứa rồi quay lại chịu chết. Lòng tín và bốn bài kệ vô thường của vua cảm hóa kẻ ác, cứu sống cả trăm vua.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 41 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時佛在舍衛國祇樹給孤獨園。佛告諸比丘：「昔者菩薩為大國王，名曰普明，慈惠光被，十方歌懿，民賴其休，猶慈子之寧親也。隣國有王，治法以正，力如師子，走攫飛鳥。宰人亡肉，晨犇市索，路覩新屍，取之為肴，味兼畜肉。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Phật cáo chư Tỳ-kheo: “Tích giả bồ tát vi đại quốc vương, danh viết phổ minh, từ huệ quang bị, thập phương ca ý, dân lại kỳ hưu, do từ tử chi ninh thân dã. Lân quốc hữu vương, trị pháp dĩ chánh, lực như sư tử, tẩu quắp phi điểu. Tể nhân vong nhục, thần bôn thị sách, lộ đổ tân thi, thủ chi vi hào, vị kiêm súc nhục.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 22b17-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 41 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh vua Phổ Minh.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">41- Kinh vua Phổ Minh.</p>
 <p class="viet">Nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại khu lâm viên Kỳ-đà cấp cô độc thuộc nước Xá-vệ, Đức Phật bảo các vị Tỳ-kheo:</p>
 <p class="viet">-Thuở xưa, có Bồ-tát làm đại vương tên là Phổ Minh, lòng Từ thi ân tỏa trùm khắp, mười phương đều ca ngợi, dân chúng nguyện nhà vua luôn được an lành như con hiền hỏi thăm cha mẹ.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh vua Phổ Minh, mở đầu "Nghe như vầy", tại Kỳ-đà Cấp Cô Độc, nước Xá-vệ. Đức Phật kể Bồ-tát xưa làm đại vương Phổ Minh, lòng từ trùm khắp, dân chúng mong vua an lành như con hiền thăm cha mẹ.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 41 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 41 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">𮌉[雨/(?*ㄗ)]𮆛𩲱[(魅-未+舌)-ㄙ]𥥧[冗-几+(一/豖)]𤦲𣑮</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> 𮌉 [ vũ / ( ? * ㄗ ) ] 𮆛 𩲱 [ ( mị - vị + thiệt ) - ㄙ ] 𥥧 [ nhũng - cơ + ( nhất / súc ) ] 𤦲 𣑮</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 24a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Nước bên cạnh có vị vua cai trị theo đúng phép, sức mạnh như sư tử, đuổi bắt được chim bay. Một hôm, người lo thịt ăn cho vua bị mất thịt, nên sáng sớm đã vội đến chợ tìm mua, trên đường đi hắn thấy thây người vừa mới chết, bèn lấy thịt đó về làm món ăn, hương vị ngon hơn thịt súc vật. Hôm sau, hắn làm đồ ăn không ngon bằng trước, nhà vua trách hỏi Thái quan, người phụ trách về thịt đến cúi đầu thú nhận sự việc. Lòng vua bẽn lẽn nói:</p>
+<p class="viet">-Thịt người ngon đấy chứ!</p>
+<p class="viet">Rồi vua ngầm ra lệnh cho đầu bếp dùng thịt ấy làm món ăn thường ngày.</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">-Con người, hễ đắm sâu nơi mùi vị thì đạo nhân mỏng, nẻo nhân mỏng thì lòng lang sói dấy mạnh. Ôi! Làm chó sói thì ham mùi vị thịt, giết hại mạng sống loài vật, nên thiên hạ oán thù.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 41 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Khiến người gặp được Phật, đắc đạo được như sở nguyện, cúng dường ba ngôi báu, dù có ít như tơ tóc. Sa-môn đem lòng Từ chú nguyện cho người bố thí, nói như lời người ấy nói thì được cả vạn mà không sót một người nào. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hiện trì giới như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Vua nước bên có sức mạnh như sư tử; một hôm người lo thịt lấy thịt người chết làm món ăn, vua thấy ngon hơn thịt súc vật và ngầm ra lệnh dùng thường xuyên. Đức Thế Tôn dạy người đắm mùi vị thì đạo nhân mỏng, lòng lang sói dấy mạnh, giết hại nên bị thiên hạ oán.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Đầu bếp vâng lệnh, lặng lẽ đi giết người để cung phụng theo ý muốn của vua. Thần dân xôn xao, dâng biểuxin vua truy tầm kẻ giết người. Nhà vua đành phải đồng ý, nhưng mật bảo đầu bếp:</p>
+<p class="viet">-Ngươi hãy cẩn thận đấy!</p>
+<p class="viet">Một hôm, có quan chức bắt được kẻ giết người, hắn nói:</p>
+<p class="viet">-Vua ra lệnh cho tôi đó.</p>
+<p class="viet">Quần thần đến can vua:</p>
+<p class="viet">-Chúng thần trộm nghe, bậc vua là đức theo pháp nhân từ, anh minh thì nhật nguyệt cùng tỏa sáng, đất dày thấm nhuần ân như trời đất, ôm giữ chúng sinh như là hư không, vậy mới đáng là vua của thiên hạ. Nếu bỏ nhân từ theo nẻo tàn bạo tức là loài sài lang, bỏ sáng theo tối, ấy là bọn đui mù, bỏ cứu vớt để tự đắm chìm là lũ đục phá thuyền, bỏ thấm ướt ưa thích khô ráo tức là giết mình trong lửa hạn. Quay lưng với chỗ rộng thoáng để hướng về chốn ngột ngạt tức là tâm của loài người đá. Ôi! Hành động của những kẻ lang sói tham tàn, mù tối, đắm chìm, thiêu đốt, người đá, thật không đáng làm người coi đám đầu bếp há đâu có thể làm vua trong thiên hạ? Nếu tôn sùng đức thì thạnh, ưa tàn hại thì vong, hai nghĩa thiện ác ấy, vua nghĩ thế nào?</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Trẻ sơ sinh dứt sữa được không?</p>
+<p class="viet">Quần thần đáp:</p>
+<p class="viet">-Không thể được.</p>
+<p class="viet">Nhà vua bảo:</p>
+<p class="viet">-Ta cũng như thế.</p>
+<p class="viet">Quần thần đều nói:</p>
+<p class="viet">-Sài lang không đáng nuôi dưỡng, kẻ vô đạo không đáng làmvua.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Đầu bếp đi giết người cung phụng vua, dân xôn xao xin truy bắt, vua ngoài thì đồng ý mà trong thì dặn đầu bếp cẩn thận. Kẻ giết người bị bắt, khai do vua sai; quần thần can rằng bỏ nhân theo tàn bạo là loài sài lang, nhưng vua ví mình như trẻ sơ sinh không dứt được sữa, nên quần thần nói kẻ vô đạo không đáng làm vua.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Thần dân một lòng đồng thanh đuổi đi. Vua chạy vào núi thấy thần cây, bèn cúi đầu thưa:</p>
+<p class="viet">-Khiến tôi được trở về lại đất nước, tôi xin dâng cho thần một trăm vua.</p>
+<p class="viet">Thề xong liền đi. Bèn rình chờ các vua ra ngoài, đột kích bắt lấy, như diều cắt tóm bắt chim én, sẻ. Hắn bắt giữ được chín mươi chín vị vua. Thần cây hiện hình người, dung mạo đẹp đẽ khác thường, gọi A Quần bảo:</p>
+<p class="viet">-Người làm việc vô đạo, nên đánh mất ngôi vua sang quý, nay lại làm điều tàn ác lớn hơn, còn muốn trông chờ gì nữa?</p>
+<p class="viet">A Quần chạy tới phía trước, bỗng nhiên người ấy biến mất. Vừa khi vua Phổ Minh đi quan sát dân tình khổ, vui thế nào. Trên đường gặp một Phạm chí, vị ấy nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Bị dân đuổi, vua chạy vào núi, thề với thần cây nếu được về nước sẽ dâng một trăm vua, rồi rình bắt được chín mươi chín vua. Thần cây hiện hình người quở A Quần đã mất ngôi vì vô đạo mà nay còn làm ác lớn hơn, rồi biến mất.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">-Xin đại vương trở về cung, tôi có điều muốn thưa.</p>
+<p class="viet">Nhà vua bảo:</p>
+<p class="viet">-Hôm qua đã ban lệnh rồi, nay phải thực hiện, chữ tín khó làm trái. Xin mời đạo sĩ đến cung ngồi, ta quay về ngay.</p>
+<p class="viet">Rồi vua ra đi, thì bị A Quần bắt được, ném bên gốc cây. Nhà vua nói:</p>
+<p class="viet">-Ta không sợ mất mạng, chỉ hận vì chữ tín của ta bị hủy bỏ.</p>
+<p class="viet">A Quần hỏi:</p>
+<p class="viet">-Vì sao vậy?</p>
+<p class="viet">Nhà vua liền nói rõ về lời thề của mình khi gặp đạo sĩ và xin gặp ông ấy một lần để nhận giới trọng, đem ít của báu dâng lên, rồi trở lại chịu chết, không ân hận.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua Phổ Minh đi xem dân tình, gặp một Phạm chí xin vua về cung nghe điều muốn nói; vua vì đã ban lệnh từ hôm trước, giữ chữ tín, nên mời đạo sĩ đến cung chờ. Trên đường vua bị A Quần bắt, nói không sợ chết, chỉ hận chữ tín bị hủy, và xin về gặp đạo sĩ thọ giới, dâng của rồi sẽ trở lại chịu chết.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">A Quần thả nhà vua trở về gặp đạo sĩ. Vua đích thân bày tòa cao mời đạo sĩ lên ngồi. Đạo sĩ liền nói bài kệ:</p>
+<p class="viet">Số kiếp đã hết</p>
+<p class="viet">Lửa cháy đất trời</p>
+<p class="viet">Tu-di biển lớn</p>
+<p class="viet">Đều ra tro rồi.</p>
+<p class="viet">Trời rồng hết phước</p>
+<p class="viet">Về trong tiêu tan.</p>
+<p class="viet">Đất trời còn mất</p>
+<p class="viet">Nước sao thường ngôi?</p>
+<p class="viet">Sinh, lão, bệnh, tử</p>
+<p class="viet">Luân chuyển không bờ.</p>
+<p class="viet">Việc cùng nguyện trái</p>
+<p class="viet">Buồn lo ấy hại</p>
+<p class="viet">Dục chất họa chồng</p>
+<p class="viet">Không ngoài bướu nhọt</p>
+<p class="viet">Ba cõi đều khổ</p>
+<p class="viet">Nước chỗ nào nhờ?</p>
+<p class="viet">Có vốn từ không</p>
+<p class="viet">Nhân duyên nên thành?</p>
+<p class="viet">Thạnh ắt phải suy</p>
+<p class="viet">Thật tất có hư!</p>
+<p class="viet">Chúng sinh xuẩn ngu</p>
+<p class="viet">Đều duyên chốn huyễn</p>
+<p class="viet">Tiếng vang đều không</p>
+<p class="viet">Đất nước cũng vậy</p>
+<p class="viet">Thần thức vô hình</p>
+<p class="viet">Xe kéo bốn rắn.</p>
+<p class="viet">Vô mình quý dưỡng</p>
+<p class="viet">Dùng làm xe vui</p>
+<p class="viet">Hình, vô thường chủ</p>
+<p class="viet">Thần, vô thường nhà</p>
+<p class="viet">Ba cõi đều ảo</p>
+<p class="viet">Nào có nước đâu?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+A Quần thả vua về; vua bày tòa cao mời đạo sĩ, và đạo sĩ nói bốn bài kệ. Kệ nói khi kiếp tận, lửa thiêu cả Tu-di và biển lớn, trời rồng hết phước cũng tiêu tan, đất trời còn mất thì nước sao thường còn; sinh lão bệnh tử luân chuyển, ba cõi đều khổ; có vốn từ không, thạnh ắt suy; thần thức vô hình như xe bốn rắn kéo, ba cõi đều ảo thì nào có nước.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Nhận bài kệ xong, nhà vua liền hiến cúng một vạn hai ngàn tiền vàng cho vị Phạm chí. Phạm chí lại dạy:</p>
+<p class="viet">-Ông nên nhớ nghĩ đến bốn vô thường thì họa kia ắt tiêu diệt. Nhà vua đáp:</p>
+<p class="viet">-Thưa vâng, không dám trái lời dạy sáng suốt.</p>
+<p class="viet">Rồi nhà vua đến chỗ gốc cây đã hẹn. Thấy nhà vua vừa đi vừamỉm cười, A Quần nói:</p>
+<p class="viet">-Mạng nguy đến nơi sao vui được mà cười?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">Lời dạy của Đức Thế Tôn, ba cõi ít kẻ nghe, nay ta được nghe và nhớ, sao lại còn tiếc đất nước, thân mạng?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua dâng một vạn hai ngàn tiền vàng; Phạm chí dạy hãy nhớ bốn vô thường thì họa sẽ tiêu. Vua trở lại gốc cây, vừa đi vừa cười, và đáp A Quần rằng đã được nghe lời dạy ba cõi ít người nghe thì đâu còn tiếc nước và thân.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">A Quần vòi vĩnh nói:</p>
+<p class="viet">-Xin được nghe lời dạy quý giá.</p>
+<p class="viet">Nhà vua liền đem bốn bài kệ trao cho. A Quần vừa sợ vừa mừng, khen:</p>
+<p class="viet">-Đức Thế Tôn lồng lộng thay! Đã nêu bày rõ bốn vô thường. Ôi! Ta vì không được nghe, thấy, nên đã làm những việc ngông cuồng, sai trái.</p>
+<p class="viet">Rồi ông liền thả một trăm vị vua, ai về nước nấy. A Quần sám hối lỗi lầm, tự sửa đổi, lấy gốc cây làm chỗ ở, ngày ngày luôn nhớ nghỉ về bốn bài kệ. Đến khi lâm chung, hồn chuyển đến làm Vương thái tử. Cưới vợ không sinh được con trai, nhà vua càng thêm lo buồn, nhân đó tuyển mộ con gái trong nước rồi dạy dỗ, khiến có con trai, về sau, thái tử trở nên dâm dật, phóng đãng, không theo đạo chân, nhà vua giận dữ sai phơi thây thái tử ở ngã tư đường, ra lệnh cho người đi đường dùng ngón tay gõ vào đầu để làm nhục. Gõ vừa đúng chín mươi chín người thì thái tử mới chết. Linh hồn ông biến hóa, luân chuyển mãi không thôi, đến khi sinh ra ở nước Xá-vệ thì gặp Phật tại thế. Ông sớm mồ côi cha, cùng mẹ sống cô đơn theo đạo Phạm chí, tánh thuần, lời tín, sức mạnh địch cả voi, được thầy yêu, bạn kính, gần xa đều khen là hiền.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+A Quần xin nghe, vua trao bốn bài kệ; A Quần vừa sợ vừa mừng, khen bốn vô thường, thả cả trăm vua, sám hối và ngày ngày nhớ nghĩ bốn bài kệ. Sau khi chết, A Quần làm thái tử, phóng đãng nên bị vua cha bắt phơi thây cho người qua đường gõ đầu, đúng chín mươi chín người thì chết; trôi lăn đến khi sinh ở nước Xá-vệ thời có Phật, theo đạo Phạm chí, tánh thuần, sức địch cả voi, được khen là hiền.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Mỗi lần đi du hóa, thầy đều giao cho ông trông coi việc nhà. Một hôm, người vợ yêu của thầy kéo tay ông, dùng lời dâm dục dụ dỗ. A Quần từ chối:</p>
+<p class="viet">-Bạn già ở đời, đàn ông là cha ta, đàn bà là mẹ ta, huống chi thầy là chỗ ta kính trọng! Bảo thiêu đốt thân mạng còn có thể làm theo, chớ loạn luân thì ta không dám thuận.</p>
+<p class="viet">Vợ thầy xấu hổ lui vào nghĩ kế, chồng về, vợ nói:</p>
+<p class="viet">-Ông khen hắn hiền, đủ rõ là ông không biết gì về hắn cả.</p>
+<p class="viet">Rồi mụ đặt điều nói đủ lỗi của ông. Lời yêu nữ nói ra như thật, khiến Phạm chí tin. Phạm chí nói với A Quần:</p>
+<p class="viet">-Ngươi muốn thành Tiên không?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Dạ muốn.</p>
+<p class="viet">Thầy bảo:</p>
+<p class="viet">-Ngươi giết một trăm người, chặt lấy một trăm ngón tay của họ là được thành tiên ngay.</p>
+<p class="viet">Vâng lời thầy, A Quần vác kiếm tìm gặp người là giết, thu được chín mươi chín ngón tay, mọi người đều chạy trốn hết, cả nước chấn động. Không còn ai, hắn thấy mẹ mình, mừng rỡ nói:</p>
+<p class="viet">-Mẹ nữa là đủ số, ta sẽ thành Tiên ngay thôi!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Vợ thầy dụ dỗ, A Quần từ chối vì xem đàn bà như mẹ, thầy là chỗ kính trọng; bà xấu hổ, đặt điều vu cáo. Thầy tin, bảo A Quần giết một trăm người lấy trăm ngón tay thì thành tiên; ông giết được chín mươi chín người, cả nước chấn động, rồi thấy mẹ mình thì mừng vì sắp đủ số.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Thấy cảnh ấy, Đức Phật nghĩ: “Tà đạo mê hoặc mọi người, hạng ấy có mặt ở khắp nơi.” Ngài liền hóa làm một vị Sa-môn, đi ở đàng trước A Quần. Hắn nói:</p>
+<p class="viet">-A, có người này là đủ sốrồi!</p>
+<p class="viet">Bèn chạy đuổi theo sau mà không kịp được. Hắn kêu:</p>
+<p class="viet">-Này! Sa-môn, hãy dừng lại.</p>
+<p class="viet">Đức Phật đáp:</p>
+<p class="viet">-Ta dừng đă lâu rồi, chỉ có ngươi là không dừng thôi.</p>
+<p class="viet">Hắn hỏi:</p>
+<p class="viet">-Dừng nghĩa là thế nào?</p>
+<p class="viet">Đức Phật đáp:</p>
+<p class="viet">-Ta, các việc ác đều dừng, còn ngươi thì các việc ác đều bừnglên.</p>
+<p class="viet">A Quần tâm mở rộng, bỗng như mây tan, gieo năm vóc xuống đất, cúi đầu hối lỗi, chắp tay xin theo.</p>
+<p class="viet">Đức Phật đem về tinh xá, cho làm Sa-môn, lại vì ông thuyết giảng về hạnh kiếp trước, hiện rõ bốn vô thường, ông chứng được đạo quả Câu cảng, lui về bên gốc cây ngồi nhắm mắt chắp tay, tu luyện trừ bỏ các thú cấu nhiễm còn sót lại, tiến lên chứng được đạo quả Vô trước.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật hóa làm Sa-môn đi trước, A Quần đuổi mà không kịp, gọi dừng lại; Ngài đáp Ta dừng đã lâu, các việc ác đều dừng, còn ngươi thì các việc ác đều bừng lên. A Quần tâm mở, gieo năm vóc hối lỗi, được làm Sa-môn, nghe về hạnh kiếp trước và bốn vô thường, chứng Câu cảng rồi tiến lên quả Vô trước.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Trong khi ấy, quốc vương triệu tập quân sư, chiến sĩ vài vạn, ra lệnh tìm bắt yêu tặc giết người, chưa biết đi đâu. Trên đường đi qua chỗ Đức Phật, thấy vua, Đức Phật hỏi:</p>
+<p class="viet">-Nhà vua từ đâu đến mà thân lấm bụi đất?</p>
+<p class="viet">Vua đáp:</p>
+<p class="viet">-Trong nước có yêu tặc giết hại quá nhiều mạng dân, nay đi tìm bắt nó.</p>
+<p class="viet">Đức Thế Tôn hỏi:</p>
+<p class="viet">-Nếu dân chúng trước tu đức hạnh, mà sau thoái lui chuộng tà đạo thì phép trị nước xử như thế nào?</p>
+<p class="viet">Vua đáp:</p>
+<p class="viet">-Trước quý, sau hèn thì dùng phép chánh mà trị.</p>
+<p class="viet">Đức Phật hỏi tiếp:</p>
+<p class="viet">-Còn nếu trước mang lòng súc vật, sau bỏ đi mà giữ lấy đức Thánh thì chánh pháp ra sao?</p>
+<p class="viet">Vua đáp:</p>
+<p class="viet">-Trước hèn, sau quý thì dùng chánh pháp mà ban thưởng.</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Yêu tặc mà ngài tìm, nay đã bỏ tà chuộng chân rồi, hiện đang làm Sa-môn.</p>
+<p class="viet">Nhà vua khen:</p>
+<p class="viet">-Hay thay, Đức Như Lai Vô Sở Trước Chánh Chân Đạo Tối Chánh Giác Đạo Pháp Ngự Thiên Nhân Sư đã giáo hóa cao thượng, thần diệu đến như thế ư! Trước là kẻ sài lang, nay là người có lòng nhân từ của trời đất.</p>
+<p class="viet">Nhà vua cúi đầu dưới chân Như Lai, rồi lại khen:</p>
+<p class="viet">-Việc hóa độ này lạ lắm, con nguyện được một lần nhìn thấy người này.</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">-Được.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Quốc vương dẫn vài vạn quân đi bắt kẻ giết người, gặp Đức Phật. Ngài hỏi người trước thiện sau ác thì xử thế nào, người trước như súc vật sau giữ đức Thánh thì xử thế nào; vua đáp trước thì trị, sau thì thưởng, và Đức Phật cho biết kẻ ấy nay đã làm Sa-môn. Vua khen sự giáo hóa thần diệu và xin được gặp người ấy.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Vua cùng các quan đi theo kéo đến chỗ A Quần, nói:</p>
+<p class="viet">-Này hiền giả đức cao! Hãy một lần mở mắt để thấy nhau được không?</p>
+<p class="viet">Nhà vua nói như vậy ba lần, A Quần mới đáp:</p>
+<p class="viet">-Tia mắt sáng ngời của ta chiếu tỏa ra, thật khó mà đương nổi!</p>
+<p class="viet">Nhà vua cúi đầu nói:</p>
+<p class="viet">-Ngày mai, bày một buổi tiệc nhỏ, xin được đón đến.</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Dọn nơi nhà xí thì đến, còn dọn ở cung điện thì không.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Xin vâng</p>
+<p class="viet">Trở về, nhà vua cho phá nhà xí, đào bỏ đất cũ, thay vào đất mới. Những thứ gỗ quý như chương tử, chiên-đàn được dựng làm rường cột, nước thơm rải thấm đất. Các thứ hương như chiên-đàn, tô hợp, uất kim, hòa với nhau làm vữa, tô vách, len, dạ, lụa là, dùng làmtòa ngồi. Chạm khắc hoa văn, đem các thứ vật báu làm đẹp tăng thêm rực rỡ, huy hoàng, có khi còn hơn cả cung điện. Rạng ngày đích thân nhà vua bưng lư hương đến đón. A Quần vào chỗ ngồi, nhà vua vénáo, đi gối hầu hạ. Thọ cúng dường xong, liền thuyết giảng kinh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+A Quần ba lần mới đáp vua, nói ánh mắt mình khó ai đương nổi, và nhận lời thỉnh nếu dọn tiệc ở nhà xí chứ không ở cung điện. Vua cho phá nhà xí, thay đất mới, dựng gỗ quý, tô vách bằng hương chiên-đàn, trang hoàng hơn cả cung điện, rồi đích thân bưng lư hương đón và hầu hạ.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">-Ngày trước nhà xí ô uế, há có thể dọn ăn được ư?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Không được.</p>
+<p class="viet">Hỏi:</p>
+<p class="viet">— Nay thì dọn được ư?</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">Được vậy.</p>
+<p class="viet">A Quần nói:</p>
+<p class="viet">— Ta khi chưa gặp Phật thì tin thờ yêu quái, lòng nghĩ, miệng nói, thân làm toàn các việc tà vạy, đạo tà dơ bẩn nên chúng trở thành hôi thối càng quá hơn nhà xí. Phân dơ còn rửa sạch còn cấu uế thì khó trừ, nhưng nhờ phúc kiếp trước nên sanh vào đời có Phật, được tắm gội bằng sự giáo hóa sạch trong, khử mùi thối, thấm hương thơm. Trong ngoài thanh tịnh như trân châu của trời. Ôi! Nếu không gặp được Phật, không nhận biết bốn vô thường, thì xem ra cái chí kia chẳng khác nào người cuồng dại do say rượu, Không gần gũi bậc Hiền mà nương theo mưới ác, thì hẳn cùng với sài lang cùng một bè vậy.</p>
+<p class="viet">Nhà Vua nói:</p>
+<p class="viet">Hay thay! Lạ thay! Chỉ có sự giaó hóa của đức Phật mới khiến cho mùi hôi thối của nhà xí hóa thành hương chiên đàn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+A Quần hỏi nhà xí ngày trước có dọn ăn được không, nay thì sao, và giảng rằng khi chưa gặp Phật thì thân, miệng, ý mình hôi thối hơn nhà xí, nhờ giáo hóa của Phật mà được tắm sạch. Không gặp Phật, không biết bốn vô thường thì như người say, gần mười ác là cùng bè với sài lang; vua khen giáo hóa của Phật biến mùi nhà xí thành hương chiên-đàn.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Nói Kinh xong, A Quần liền đi ngang qua chợ, nghe có người đàn bà sinh ngược, mạng sống chỉ trong hơi thở, liền trở về thưa rõ lên đức Phật. Đức Phật nói:</p>
+<p class="viet">Ngươi nhìn người sinh và nói như thế này. Ta từ khi sinh ra đến nay, đem lòng Từ hướng về chúng sinh, cứu giúp thấm nhuần khắp trời đất, mẹ con ngươi đều được an toàn!</p>
+<p class="viet">Ông nhận lời dạy bảo rồi ra đi, đến nơi, đem lời ân đức của Phật đọc lên thì người đàn bà kia được mẹ tròn con vuông. Trên đường trở về, ông ngỡ mình có tội ác giết người mà nói là thương khắp. Bèn cúi đầu hỏi lại Đức Phật. Đức Phật bảo A Quần:</p>
+<p class="viet">-Ngày mà lòng phàm của ngươi mở ra thọ nhận đạo pháp, có thể gọi là mới sinh. Không gặp ba ngôi báu, không thọ giới trọng, như đứa trẻ còn trong thai, có mắt mà nào thấy được gì, có tai mà nào nghe được gì, nên nói là chưa sinh!</p>
+<p class="viet">A Quần tâm mở liền chứng được đạo quả Ứng chân.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+A Quần gặp người đàn bà sinh ngược, về thưa Đức Phật, và được dạy đọc lời rằng từ khi sinh ra đã đem lòng Từ hướng về chúng sinh; nhờ vậy mẹ con được an toàn. Ông ngờ mình từng giết người, Đức Phật dạy ngày tâm mở ra thọ nhận đạo pháp mới gọi là sinh, chưa gặp Tam bảo thì như còn trong thai; A Quần liền chứng quả Ứng chân.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Vua Phổ Minh thưở ấy chính là thân Ta. Ta đời trước đã trao cho A Quần bốn bài kệ, một lúc đã cứu sống một trăm vua, nay khiến đắc đạo, không chịu tội nặng. A Quần kiếp trước đã từng làm Tỳ- kheo vác một hộc gạo đưa vào trong chùa, làm một lưỡi dao dâng cúng, hoan hỷ, ca ngợi Đức Thế Tôn, cúi đầu mà đi. Vác gạo nên có nhiều sức mạnh, dâng cúng dao nên được nhiều của báu, hoan hỷ nên được đoan chánh, ca ngợi Đức Thế Tôn nên được làm vua, cúi đầu làm lễ Phật nên được người trong nước sùng bái. Còn chín mươi chín người gõ vào đầu cho đến chết là trả oán trước đã chặt ngón tay của họ. Người đến sau muốn gõ nữa thì thấy đã chết, lại thấy Sa-môn, liền có Từ tâm. Người đến sau tức là mẹ A Quần bây giờ, ban đầu có ý ác, nên A Quần ban đầu cũng có ý ác (định giết mẹ), thấy Sa-môn lại có tâm Từ nên thấy Phật là hiếu thuận ngay. Gieo giông tinh thuần thì được thuần, gieo giống tạp thì được tạp, thiện ác làm ra, phước họa tìm đến, như bóng theo hình, vang ứng theo tiếng, tất cả đều có nguyên do, không phải là tự nhiên. Các Tỳ-kheo nguyện:</p>
+<p class="viet">-Khiến người gặp được Phật, đắc đạo được như sở nguyện, cúng dường ba ngôi báu, dù có ít như tơ tóc. Sa-môn đem lòng Từ chú nguyện cho người bố thí, nói như lời người ấy nói thì được cả vạn mà không sót một người nào.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hiện trì giới như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 41; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết vua Phổ Minh là thân Ngài, bốn bài kệ thuở ấy đã cứu trăm vua và nay khiến A Quần đắc đạo. Ngài giải thích túc duyên: vác gạo vào chùa nên sức mạnh, dâng dao nên giàu, hoan hỷ nên đoan chánh, khen Phật nên làm vua; chín mươi chín người gõ đầu là trả oán, và gieo giống thuần thì được thuần, thiện ác đều có nguyên do. Các Tỳ-kheo phát nguyện, và chuyện kết bằng câu về hạnh trì giới.
 
 ## Ý nghĩa
 
@@ -260,4 +492,3 @@ Tương đương truyện Sutasoma; giữ lời hứa được kể như một g
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

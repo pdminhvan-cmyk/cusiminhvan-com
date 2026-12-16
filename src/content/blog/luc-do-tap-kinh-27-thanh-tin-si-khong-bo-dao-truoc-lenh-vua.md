@@ -24,35 +24,68 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Nhà vua thấy nhiều người giả làm thiện để được miễn thuế, bèn giả ra lệnh ai theo đạo Phật sẽ bị xử chết. Kẻ giả dối bỏ đạo ngay, chỉ có một Thanh tín sĩ già nói thà chết chứ không bỏ chân theo tà. Vua lộ ý thử, tôn ông làm tướng quốc.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
+<p class="viet">27- Thuở xưa, Bồ-tát làm Thanh tín sĩ. Vua của đất nước ấy làm điều chân chánh, khuyên dặn các quan và dân chúng biết đến ba ngôi báu. Ai giữ giới, ăn chay thì được tha thuế má, miễn sưu dịch. Dân chúng lớn nhỏ đều thấy vua chuộng hiền đức, nên phần nhiều giả lương thiện mà âm thầm làm điều tà vạy. Nhà vua dùng giới luật của Phật để xem xét tiết tháo nơi dân chúng, thấy lắm kẻ chỉ tốt bề ngoài mà trong lòng thì xấu, trái với sự giáo hóa trong sạch của Phật. Nhà vua liền giả vờ xuống sắc lệnh:</p>
+<p class="viet">-Ai dám tôn trọng đạo Phật thì bị tội chết bêu chợ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 27 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為清信士，所處之國其王行真，勸導臣民令知三尊，執戒奉齋者捐賦除役；黎庶巨細見王尚賢，多偽善而潛行邪。王以佛戒觀察民操，有外善內穢，違佛清化，即權令而勅曰：『敢有奉佛道者罪至棄市。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi thanh tín sĩ, sở xử chi quốc kỳ vương hành chân, khuyến đạo thần dân lệnh tri tam tôn, chấp giới phụng trai giả quyên phú trừ dịch; lê thứ cự tế kiến vương thượng hiền, đa nguỵ thiện nhi tiềm hành tà. Vương dĩ Phật giới quán sát dân thao, hữu ngoại thiện nội uế, vi Phật thanh hoa, tức quyền lệnh nhi sắc viết: ‘Cảm hữu phụng Phật đạo giả tội chí khí thị.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 16c15-17a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm một Thanh tín sĩ dưới thời một vị vua chân chánh, người giữ giới ăn chay được miễn thuế và sưu dịch. Thấy nhiều người chỉ giả lương thiện bề ngoài, vua giả ban lệnh ai tôn trọng đạo Phật sẽ bị tội chết bêu chợ.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 27 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát làm Thanh tín sĩ. Vua của đất nước ấy làm điều chân chánh, khuyên dặn các quan và dân chúng biết đến ba ngôi báu. Ai giữ giới, ăn chay thì được tha thuế má, miễn sưu dịch. Dân chúng lớn nhỏ đều thấy vua chuộng hiền đức, nên phần nhiều giả lương thiện mà âm thầm làm điều tà vạy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
+<p class="viet">Bọn giả làm lành không đứa nào là không bỏ điều chân chánh, buông lòng quay về gốc tà ngụy của chúng. Bồ-tát tuổi già, lòng giữ sự sáng suốt chân chánh rộng lớn, nghe lệnh vua thì cả kinh, nói:</p>
+<p class="viet">-Bỏ chân theo tà, dù được làm đế vương, sống ngang trời đất, giàu không ai hơn, sáu vui thỏa lòng, ta trọn không làm. Tuy sống chỉ trong một bữa ăn mà được thấy sự giáo hóa chân thật của Tam bảo, ta cũng vui lòng phụng sự. Còn ôm nhớ hàng vạn sách vở ghi chép về thế tục, thân sống trong cung trời, thọ mạng ngang trời mà mờ mịt về ba ngôi báu, không nghe được kinh Phật, thì ta không mong cầu. Vâng theo lời Đức Phật dạy, dù gặp phải họa giết chóc ta cũng cam lòng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 27 kết như sau:
+Bọn giả làm lành liền bỏ đạo quay về tà ngụy. Bồ-tát tuổi già nghe lệnh thì kinh hãi, nói rằng bỏ chân theo tà thì dù được làm đế vương, sống ngang trời đất cũng không làm; chỉ sống một bữa ăn mà thấy giáo hóa của Tam bảo vẫn vui lòng, dù gặp họa giết chóc cũng cam.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 27 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">』拜為國相，委任治政，捨佛清化之疇者，復其賦役，於是國境莫尚為善。」佛告諸沙門：「時國王者，彌勒是也。清信士者。吾身是也。菩薩執志度無極行持戒如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bái vi quốc tương, ủy nhâm trị chính, xả Phật thanh hoa chi trù giả, phục kỳ phú dịch, ư thị quốc cảnh mạc thượng vi thiện.” Phật cáo chư sa môn: “Thời quốc vương giả, di lặc thị dã. Thanh tín sĩ giả. Ngô thân thị dã. Bồ tát chấp chí độ vô cực hành trì giới như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 17a04-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 27 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Vị quốc vương lúc đó là Di-lặc, còn vị Thanh tín sĩ là thân ta. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
+<p class="viet">Kinh dạy:</p>
+<p class="viet">-Chúng sinh tự lao mình vào ba đường, có những cái khó: được làm người là khó; được ở vùng giữa là khó; sáu căn đầy đủ là khó; sinh trong nước có đạo là khó; thân cận với Bồ-tát là khó; gặp được kinh mà tin là khó; thấu hiểu điều sâu xa vi diệu là khó; gặp Sa- môn hạnh cao, tâm thanh tịnh, dốc lòng cúng dường là khó; gặp Phật và được thọký là khó.</p>
+<p class="viet">Ta nhờ công đức đời trước, nay thấy kinh Phật, được thờ Tam bảo, nên dù gặp phải sự vô đạo tàn khốc, hoặc muối thịt, ngâm thân, hoặc nước sôi, lửa bỏng, ta trọn cũng không bỏ nẻo chánh chân để theo thứ yêu mị, độc hại kia.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông dẫn lời kinh về những điều khó: được làm người, sinh ở vùng giữa, đủ sáu căn, sinh nơi nước có đạo, gần Bồ-tát, gặp kinh mà tin, hiểu nghĩa sâu, gặp Sa-môn hạnh cao để cúng dường, gặp Phật được thọ ký. Nhờ công đức đời trước được thờ Tam bảo, nên dù bị muối thịt, nước sôi lửa bỏng, ông cũng không bỏ nẻo chánh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
+<p class="viet">Nhà vua giao cho quan Hữu Ty truy xét những người trái lệnh thì đem giết bêu chợ. Người tra xét thấy Bồ-tát bền chí phụng thờ Tam bảo không chuyển, lòng thành không suy giảm, liền bắt đem tâu lên vua. Nhà vua phán:</p>
+<p class="viet">-Đem ra chợ chém!</p>
+<p class="viet">Rồi kín đáo sai người theo nghe ngóng xem ông ấy nói gì. Bồ- tát sắp đến chết còn dạy con:</p>
+<p class="viet">-Trời đất từ lúc mới dựng, có người sống đến nay, chúng sinh ở đời do sáu tình loạn hành, cuồng say quá lắm, ít được gặp Tam bảo dẫn dắt giáo hóa, để trở thành sáng suốt, trong sạch. Con nay may mắn biết được đạo pháp, hãy thận trọng không nên bỏ. Ôi! Bỏ hạnh của Phật pháp mà làm theo hành vi hư ngụy của quỷ yêu thì chắc chắn mất nước thôi. Ta thà bỏ thân mạng này, chớ không hề bỏ nẻo chân chánh. Nhà vua nay đã sai lầm, con không được nghe theo.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27; trích nguyên văn trọn đoạn</span></div></div>
+
+Quan tra xét thấy ông bền chí thờ Tam bảo nên bắt tâu vua; vua ra lệnh đem chém nhưng ngầm sai người nghe ông nói gì. Sắp chết, ông dạy con chớ bỏ đạo pháp, vì bỏ hạnh Phật mà theo quỷ yêu thì mất nước, và vua nay đã sai lầm nên con không được nghe theo.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
+<p class="viet">Người tra xét tâu lên vua những điều được nghe. Nhà vua biết Bồ-tát giữ hành chân chánh, liền vui mừng mời đến, nắm tay dắt lên điện, nói:</p>
+<p class="viet">-Khanh chân chánh, đáng gọi là đệ tử của Phật.</p>
+<p class="viet">Rồi vua phong làm tướng quốc, giao cho việc trị nước. Còn bọn người bỏ sự giáo hóa thanh tịnh của Phật thì lại phải đóng thuế, sưudịch. Từ đây, trong nước không ai là không ham chuộng điều thiện.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe tâu lại, vua biết ông giữ hạnh chân chánh, vui mừng nắm tay dắt lên điện, khen là đệ tử của Phật và phong làm tướng quốc. Những kẻ bỏ đạo phải đóng thuế, sưu dịch trở lại, và từ đó cả nước đều chuộng điều thiện.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Vị quốc vương lúc đó là Di-lặc, còn vị Thanh tín sĩ là thân ta.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 27; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: vị quốc vương là Di-lặc, Thanh tín sĩ là thân Ngài. Chuyện kết: Bồ-tát giữ chí tu hạnh Độ vô cực, thực hành trì giới như vậy.
 
 ## Ý nghĩa
 
@@ -107,4 +140,3 @@ Mở đầu chương Giới: giữ giới là giữ điều mình tin đúng khi
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

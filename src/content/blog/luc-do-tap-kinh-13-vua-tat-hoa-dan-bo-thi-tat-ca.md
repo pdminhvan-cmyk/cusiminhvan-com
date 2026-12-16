@@ -23,37 +23,127 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vua Tát-hòa-đàn, tên có nghĩa là Bố thí tất cả, được Văn-thù-sư-lợi hóa làm Bà-la-môn trẻ đến thử. Vua cho đến cả bản thân và phu nhân làm nô tỳ. Văn-thù hóa người thay vua giữ nước, rồi cuối cùng hiện thân trên tòa sen, khen ngợi lòng bố thí chí thành.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 13 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者國王號薩和檀，解曰一切施也，有所求索不逆人意。布施如是，其王名字流聞八方，莫不聞知。時，文殊師利欲往試之，化作年少婆羅門，從異國來詣王宮門，語守門者：『我從遠來，欲見大王。』時守門者即白如此。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả quốc vương gào tát hòa đàn, giải viết nhất thiết thí dã, hữu sở cầu sách bất nghịch nhân ý. Bố thí như thị, kỳ vương danh tự lưu văn bát phương, mạc bất văn tri. Thời, văn thù sư lợi dục vãng thí chi, hoa tác niên thiểu Bà-la-môn, tòng dị quốc lai nghệ vương cung môn, ngữ thủ môn giả: ‘Ngã tòng viễn lai, dục kiến đại vương.’ Thời thủ môn giả tức bạch như thử.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 7a24-b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_002" target="_blank" rel="noopener">CBETA T0152_002</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Vua Tát-hòa-đàn.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">13- Kinh Vua Tát-hòa-đàn.</p>
 <p class="viet">Xưa có vị quốc vương hiệu là Tát-hòa-đàn, có nghĩa là Bố thí khắp tất cả. Ai có điều cầu xin đều không trái ý. Do bố thí như thế nên tên tuổi vua ấy vang khắp tám phương, không ai là không nghe biết.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Đây là Kinh Vua Tát-hòa-đàn; tên vua có nghĩa là Bố thí khắp tất cả. Ai xin gì vua cũng không trái ý, nên tiếng tăm vang khắp tám phương.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
 <p class="viet">Bấy giờn đức Văn-thù-sư-lợi muốn đến xem thử, nên hóa làm một người Bà-la-môn trẻ tuổi, từ nước khác đến thẳng cửa vương cung, nói với quan giữ cửa:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">– Tôi từ xa đến muốn được yết kiến đại vương.</p>
+<p class="viet">Khi nghe quan giữ cửa tâu như vậy, nhà vua rất vui mừng, liền ra tiếp đón như con gặp cha, trước là chào hỏi, mời ngồi, rồi thưa:</p>
+<p class="viet">– Đạo nhân từ đâu lại trên đường lặn lội đến đây có được khỏe không?</p>
+<p class="viet">Bà-la-môn nói:</p>
+<p class="viet">– Tôi ở nước khác, nghe công đức của vua nên đến để được gặp, nay muốn xin của cải.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">– Tốt lắm! Muốn xin gì là được ngay, chớ có ngần ngại! Tên ta gọi là Bố thí tất cả. Vậy ngài muốn xin những vật gì?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đức Văn-thù-sư-lợi muốn đến xem thử, hóa làm một Bà-la-môn trẻ đến cửa cung xin yết kiến. Vua vui mừng ra đón như con gặp cha, và bảo muốn xin gì cứ nói, vì tên vua là Bố thí tất cả.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 13 kết như sau:
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 13 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">我宿命時，布施如是，用一切人故不惜身命，至無數劫無有恨悔，無所榮冀，自致正覺。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã túc mạng thời, bố thí như thị, dụng nhất thiết nhân cố bất tích thân mạng, chí vô số kiếp vô hữu hận hối, vô sở vinh ký, tự trí chánh giáo. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 7c23-c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_002" target="_blank" rel="noopener">CBETA T0152_002</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Vị Bà-la-môn nói:</p>
+<p class="viet">– Tôi không xin vật gì khác, chỉ muốn được thân vua làm đầy tớ trai cho tôi và vợ vua thì làm tớ gái cho tôi. Nếu được như thế thì nhà vua đi theo tôi.</p>
+<p class="viet">Nhà vua rất vui mừng, đáp:</p>
+<p class="viet">– Tốt lắm! Nay thân ta thì ta tự định được, nguyện đem thân này giao cho đạo nhân sai khiến. Còn vợ ta vốn là con gái của một vị đại quốc vương, phải đến hỏi ý kiến xem sao.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">– Này A-nan, Ta kiếp trước đã từng bố thí như thế, vì tất cả mọi người nên không tiếc thân mạng, trải qua vô số kiếp không hề hối hận, không hề mong cầu danh lợi, tự đạt đến Chánh giác. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Bà-la-môn không xin vật gì, chỉ xin vua làm đầy tớ trai và hoàng hậu làm tớ gái cho mình. Vua vui mừng nhận ngay phần thân mình, còn phần phu nhân thì phải hỏi ý.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Nhà vua liền vào nói với phu nhân:</p>
+<p class="viet">– Nay có vị đạo nhân, tuổi trẻ, đoan chánh, từ phương xa đến, muốn xin thân ta về làm tớ trai, nay lại muốn xin luôn khanh về làm tớ gái, ý khanh thế nào?</p>
+<p class="viet">Phu nhân hỏi :</p>
+<p class="viet">– Nhà vua đã trả lời ra làm sao?</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">– Ta đã hứa làm tớ trai cho ông ấy rồi, nhưng chưa hứa cho khanh.</p>
+<p class="viet">Phu nhân nói:</p>
+<p class="viet">– Vua vì được việc cho riêng mình mà muốn bỏ nhau, không nghĩ đến việc độ cho thiếp.</p>
+<p class="viet">Rồi phu nhân theo vua ra thưa với đạo nhân:</p>
+<p class="viet">– Nguyện được đem thân này dâng cho đạo nhân sai khiến.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua vào hỏi phu nhân và cho biết mình đã hứa thân mình nhưng chưa hứa thay cho bà. Phu nhân trách vua chỉ lo việc riêng mà không nghĩ đến việc độ cho mình, rồi ra thưa với đạo nhân xin dâng thân mình làm tớ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Vị Bà-la-môn lại nói với vua:</p>
+<p class="viet">– Vua đã xét kỹ chưa? Bây giờ ta muốn đi đây.</p>
+<p class="viet">Vua thưa với đạo nhân:</p>
+<p class="viet">– Tôi bình sinh bố thí chưa từng hối hận, xin theo đạo nhân.</p>
+<p class="viet">Bà-la-môn nói:</p>
+<p class="viet">– Các vị theo ta đều phải đi chân đất, không được mang giầy, đúng theo phép tôi tớ, không được che giấu.</p>
+<p class="viet">Nhà vua và phu nhân đều nói:</p>
+<p class="viet">– Thưa vâng! Xin theo lời đại gia dạy bảo, không dám trái lệnh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà-la-môn hỏi vua đã xét kỹ chưa; vua thưa bình sinh bố thí chưa từng hối hận. Ông buộc hai người đi chân đất theo đúng phép tôi tớ, và cả hai đều vâng lời.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Bấy giờ, vị Bà-la-môn liền dẫ n hai nô tỳ băng đường mà đi. Đức Văn-thù-sư-lợi liền hóa ra người khác, thay cho vua Tát-hòa-đàn và phu nhân ở lạ i lo việc nước, khiến ở đó mọi việc như cũ. Phu nhân của vua vốn là con gái của mộ t đại quốc vương, đoan chánh vô song, tay yếu chân mềm, sinh trưởng ở chốn thân cung, không hề cực khổ, thân lại mang thai mấy tháng, bà gắng đi bộ theo đại gia, toàn thân đau đớn, chân cẳng bị thương, không thể tiến lên trước, đành mệt nhọc lê bước theo sau. Vị Bà -la-môn ngoảnh lại mắng:</p>
+<p class="viet">– Ngươi là tớ gái phải theo phép tớ gái, không thể có thái độ như ngày trước.</p>
+<p class="viet">Phu nhân quỳ dài, thưa:</p>
+<p class="viet">– Không dám thế, chỉ hơi mệt mỏi một chút nên phải dừng lại nghỉ thôi.</p>
+<p class="viet">Vị Bà-la-môn la:</p>
+<p class="viet">– Hãy mau đến đây, theo sau ta ngay!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Văn-thù-sư-lợi hóa người khác thay vua và phu nhân lo việc nước. Phu nhân vốn là con gái đại quốc vương, đang mang thai, đi bộ đau đớn phải lê bước theo sau; Bà-la-môn mắng bà phải giữ phép tớ gái và giục đi nhanh.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Khi đến phía trước chợ của một nước, ông Bà-la-môn bèn bán riêng mỗi nô tỳ cho một chủ, cách nhau vài dặm. Có ông trưởng giả mua được tớ trai ấy, sai giữ nhà đất cho ông ta, có ai đem chôn người chết thì thu thuế, không được làm chuyện sai quấy. Lúc này người tớ gái đã thuộc về phu nhân của một đại gia hay ghen, ngày đêm bắt nàng làm việc không hở tay. Sau đó vài ngày thì người tớ gái chuyển bụng, sinh được một đứa con trai. Phu nhân chủ giận dữ nói:</p>
+<p class="viet">– Người là tớ sao có đứa con ấy, mau đem giết đi!</p>
+<p class="viet">Theo lời bảo của vợ đại gia, người nữ tỳ liền đem giết đứa bé ấy rồi mang đi chôn, ghé sang chỗ người tớ trai. Hai người được gặp nhau, nàng nói:</p>
+<p class="viet">– Thiếp sinh được một đứa con trai, nhưng nay đã chết rồi, mà không mang theo tiền, đâu có thể dối chôn được ở đây, phải không?</p>
+<p class="viet">Người tớ trai nói:</p>
+<p class="viet">– Đại gia rất nóng nảy, ông ấy mà biết được thì tội tôi không nhỏ. Nàng hãy mang đi tìm chỗ khác, không nên đứng ở đây.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Đến chợ một nước, hai người bị bán cho hai chủ cách nhau vài dặm: vua giữ bãi chôn người chết để thu thuế, phu nhân hầu một bà chủ hay ghen. Bà sinh con trai, bị bà chủ bắt giết, đem chôn và ghé gặp vua; vua sợ chủ trách nên bảo bà tìm chỗ khác.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Vua và phu nhân tuy được gặp nhau, nhưng không hề kể lể về chuyện cực khổ, lòng đều không oán giận. Nói năng như vậy trong giây lát, chập chờn như trong giấc mơ, vua và phu nhân tự nhiên trở lại ngồi trên chánh điện trong cung tại nước mình như trước, không gì khác. Các quầ n thần, hậu cung thể nữ thảy đề u như cũ. Thái tử vừa sinh cũng tự nhiên sống. Trong lòng vua và phu nhân tự hoài nghi: “Duyên cớ gì đến như vầy?”</p>
+<p class="viet">Đức Văn-thù-sư-lợi, hiện thân sắc tướng ngồi trên tòa sen bảy báu ở trong không trung, khen:</p>
+<p class="viet">– Lành thay! Nay ông bố thí chí thành như vậy!</p>
+<p class="viet">Vua và phu nhân vô cùng vui mừng, liền đến trước mặt làm lễ đức Văn-thù-sư-lợi vì họ thuyết giảng kinh pháp. Ba ngàn quốc độ đều chấn động mạnh, dân chúng khắp cả nước đều phát tâm cầu đạo quả Vô thượng Chánh đẳng Chánh giác. Vua và phu nhân ngay lúc đó liền đạt được quả Pháp nhẫn bất khởi (Vô sinh pháp nhẫn).</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai người gặp nhau mà không kể khổ, không oán giận; chập chờn như trong mơ, họ trở lại ngồi trên chánh điện như cũ, thái tử cũng tự nhiên sống. Đức Văn-thù-sư-lợi hiện trên tòa sen bảy báu khen sự bố thí chí thành ấy và thuyết pháp; dân cả nước phát tâm Vô thượng Chánh đẳng Chánh giác, vua và phu nhân đạt Pháp nhẫn bất khởi.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả A-nan:</p>
+<p class="viet">– Đức vua thời đó chính là thân Ta, phu nhân ngày ấy nay là Câu-di, thái tử nay là La-vân.</p>
+<p class="viet">Đức Phật dạy:</p>
+<p class="viet">– Này A-nan, Ta kiếp trước đã từng bố thí như thế, vì tất cả mọi người nên không tiếc thân mạng, trải qua vô số kiếp không hề hối hận, không hề mong cầu danh lợi, tự đạt đến Chánh giác.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
+<p class="viet">* *</p>
+<p class="viet">*</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 13; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho Tôn giả A-nan biết vua là thân Ngài, phu nhân là Câu-di, thái tử là La-vân. Ngài dạy rằng kiếp trước Ngài bố thí như thế vì tất cả mọi người, không tiếc thân mạng, không hối hận, không cầu danh lợi mà tự đạt Chánh giác.
 
 ## Ý nghĩa
 
@@ -148,4 +238,3 @@ Bản Hán gắn chuyện với Văn-thù, một dấu vết Đại thừa đán
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
 - Việt: Kinh Lục Độ Tập. (quyển 2).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

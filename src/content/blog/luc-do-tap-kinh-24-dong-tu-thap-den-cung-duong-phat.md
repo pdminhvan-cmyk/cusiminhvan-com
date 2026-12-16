@@ -23,36 +23,62 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một vị Phạm chí thầy của năm trăm đệ tử thỉnh Phật về nhà cúng dường bảy ngày. Người đệ tử nhỏ nhất nhận việc thắp đèn, việc không ai làm, với tấm lòng thành kính tuyệt đối. Đức Phật cho biết đồng tử ấy sau là Phật Định Quang, còn vị thầy là tiền thân Đức Phật.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24</div><div class="kinh-body">
+<p class="viet">24- Thuở xưa, Bồ-tát có thời làm Phạm chí, thông tỏ kinh luật, được người cả nước tôn làm thầy. Phạm chí có năm trăm người đệ tử, đều là những kẻ đức độ, nho nhã, ưa bố thí như tự giữ gìn bản thân mình.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 24 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，時為梵志，經學明達，國人師焉。弟子五百，皆有儒德，體好布施，猶自護身。時世有佛，號啑如來、無所著、正真尊、最正覺，將導三界還神本無。菩薩覩佛，欣然自歸，請佛及僧七日留家，以禮供養。梵志弟子各諍所主。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thời vi phạn chí, kinh học minh đạt, quốc nhân sư yên. Đệ tử ngũ bách, giai hữu nho đức, thể hảo bố thí, do tự hộ thân. Thời thế hữu Phật, gào điệp Như Lai, vô sở trước, chánh chân tôn, tối chánh giáo, tương đạo tam giới hoàn thần bản vô. Bồ tát đổ Phật, hân nhiên tự quy, thỉnh Phật cập tăng thất nhật lưu gia, dĩ lễ cung dưỡng. Phạn chí đệ tử các tránh sở chủ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 14c19-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm một Phạm chí thông tỏ kinh luật, được cả nước tôn làm thầy, có năm trăm đệ tử đức độ, ưa bố thí.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 24 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát có thời làm Phạm chí, thông tỏ kinh luật, được người cả nước tôn làm thầy. Phạm chí có năm trăm người đệ tử, đều là những kẻ đức độ, nho nhã, ưa bố thí như tự giữ gìn bản thân mình.</p>
-<p class="viet">Đời bây giờ có Đức Phật hiệu là Tiệp Như Lai Vô Sở Trước Chánh Chân Tôn Tối Chánh Giác dẫn đường cho ba cõi, thần trở về nơi gốc không. Bồ-tát gặp Đức Phật, mừng rỡ tự quy y, thỉnh Phật và chúng Tăng lưu lại nhà bảy ngày, dùng lễ cúng dường. Các đệ tử của Phạm chí tranh nhau làm chủ từng việc.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24</div><div class="kinh-body">
+<p class="viet">Đời bây giờ có Đức Phật hiệu là Tiệp Như Lai Vô Sở Trước Chánh Chân Tôn Tối Chánh Giác dẫn đường cho ba cõi, thần trở về nơi gốc không. Bồ-tát gặp Đức Phật, mừng rỡ tự quy y, thỉnh Phật và chúng Tăng lưu lại nhà bảy ngày, dùng lễ cúng dường. Các đệ tử của Phạm chí tranh nhau làm chủ từng việc. Có một người tuổi nhỏ, thầy bảo đi về mà không về, trở lại xin làm việcThầy nói:</p>
+<p class="viet">-Xem có việc gì không có người làm thì ngươi nhận mà làm.</p>
+<p class="viet">Đồng tử thưa:</p>
+<p class="viet">-Chỉ có việc đèn lửa là chưa có ai làm.</p>
+<p class="viet">Thầy nói:</p>
+<p class="viet">-Hay thay! Này đệ tử, hãy lấy bình dầu mè, tự tắm rửa sạch sẽ, dùng khăn trắng quấn quanh đầu, tự tay châm lửa đốt đầu mình. Trời, Người, Rồng, Quỷ nhìn thấy sức mạnh ấy, không ai là không vỗ tay kinh ngạc và khen ngợi:</p>
+<p class="viet">-Trên đời chưa từng có, người ấy ắt sẽ thành Phật.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 24 kết như sau:
+Gặp Đức Phật hiệu Tiệp Như Lai, Phạm chí quy y và thỉnh Phật cùng chúng Tăng về nhà cúng dường bảy ngày, các đệ tử tranh nhau nhận việc. Một đồng tử nhỏ xin làm việc chưa ai làm là thắp đèn; được thầy cho phép, cậu tắm rửa, quấn khăn trắng trên đầu và tự châm lửa đốt đầu mình làm đèn, khiến trời, người, rồng, quỷ kinh ngạc khen người ấy ắt sẽ thành Phật.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 24 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告舍利弗：「童子者，錠光佛是。梵志者，吾身是也。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Xá-lợi-phất: “Đồng tử giả, đĩnh quang Phật thị. Phạn chí giả, ngô thân thị dã. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 15a13-a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 24 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Đồng tử là Đức Phật Định Quang, còn Phạm chí là thân Ta. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24</div><div class="kinh-body">
+<p class="viet">Đức Phật khen người đó, khiến đèn sáng suốt đêm mà đầu không bị tổn thương. Lòng định nơi kinh, hoát nhiên dứt tưởng. Bảy ngày như thế, không chút lười mỏi. Đức Phật liền thọ ký:</p>
+<p class="viet">-Qua vô số kiếp, con sẽ thành Phật hiệu là Định Quang, nơi đỉnh đầu, trên vai, đều có hào quang, dạy bảo, cứu vớt độ được chúng sinh nhiều vô lượng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật khiến đèn sáng suốt đêm mà đầu không tổn thương, đồng tử định tâm nơi kinh suốt bảy ngày không lười mỏi. Đức Phật thọ ký qua vô số kiếp cậu sẽ thành Phật hiệu Định Quang, nơi đỉnh đầu và vai có hào quang, độ chúng sinh vô lượng.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24</div><div class="kinh-body">
+<p class="viet">Trời, Người, Quỷ, Rồng nghe người ấy sẽ được thành Phật, không ai là không khen ngợi, cúi đầu lạy mừng. Vị Phạm chí nghĩ: “Người kia được Phật thọ ký làmPhật, ta ắt cũng được như vậy.” Bèn đợi Phật thọ ký, nhưng Phật đã ra đi. Phạm chí đến trước Đức Phật, cúi đầu bạch:</p>
+<p class="viet">-Nay thiết lễ mọn cúng dường, lòng con chân thành nguyện xin Đức Phật thọ ký.</p>
+<p class="viet">Đức Phật bảo Phạm chí:</p>
+<p class="viet">-Khi đồng tử đó thành Phật sẽ thọ ký cho ông.</p>
+<p class="viet">Phạm chí nghe sẽ được làm Phật, vui mừng quên cả thân. Từ đó về sau luôn làm bố thí lớn: kẻ đói cho ăn, người rét cho mặc, bệnh cấp thuốc thang, các loài bò, bay, máy, cựa. Theo sự ăn uống của chúng luôn kịp thời cứu giúp. Các nước trong tám phương đều gọi là bậc cha nhân từ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24; trích nguyên văn trọn đoạn</span></div></div>
+
+Phạm chí mong cũng được thọ ký, đến trước Đức Phật thành tâm thỉnh cầu. Đức Phật dạy khi đồng tử ấy thành Phật sẽ thọ ký cho ông; Phạm chí vui mừng quên thân, từ đó bố thí lớn cho người đói, rét, bệnh và cả muôn loài, được các nước gọi là bậc cha nhân từ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả Xá-lợi-phất:</p>
+<p class="viet">-Đồng tử là Đức Phật Định Quang, còn Phạm chí là thân Ta.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 24; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho Tôn giả Xá-lợi-phất biết đồng tử là Đức Phật Định Quang, còn Phạm chí là thân Ngài. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -108,4 +134,3 @@ Việc không ai nhận có khi là việc quý nhất; truyện cũng nối v�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,42 +23,99 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đế Thích sai Biên vương hóa làm bồ câu, còn mình hóa làm chim ưng, để thử vua Tát-ba-đạt. Bồ câu nương dưới chân vua; chim ưng đòi lại món ăn. Vua giữ lời đã che chở, tự cắt thịt mình bù cho bằng con bồ câu, đến khi thịt hết vẫn không hối tiếc. Đế Thích hiện nguyên hình, cúi đầu xin lỗi và chữa lành thân vua.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 2 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，號薩波達，布施眾生恣其所索，愍濟厄難常有悲愴。天帝釋覩王慈惠德被十方，天神鬼龍僉然而曰：『天帝尊位初無常人，戒具行高慈惠福隆，命盡神遷則為天帝。』懼奪己位，欲往試之，以照真偽。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, gào tát ba đạt, bố thí chúng sanh tứ kỳ sở sách, mẫn tể ách nan thường hữu bi sảng. Thiên Đế Thích đổ vương từ huệ đức bị thập phương, thiên thần quỷ long thiêm nhiên nhi viết: ‘Thiên đế tôn vị sơ vô thường nhân, giới cụ hành cao từ huệ phúc long, mạng tận thần thiên tắc vi thiên đế.’ Cụ đoạt kỷ vị, dục vãng thí chi, dĩ chiếu chân nguỵ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 1b12-b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa có vị Bồ-tát tên hiệu Tát-ba-đạt, là vua một nước lớn, bố thí cho chúng sinh thỏa theo đòi hỏi của họ, cứu giúp ách nạn, luôn có lòng thương xót. Trời Đế Thích thấy đức từ bi thi ân của nhà vua trùm khắp mười phương. Trời, Thần, Quỷ, Rồng đều cho rằng:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">2- Xưa có vị Bồ-tát tên hiệu Tát-ba-đạt, là vua một nước lớn, bố thí cho chúng sinh thỏa theo đòi hỏi của họ, cứu giúp ách nạn, luôn có lòng thương xót. Trời Đế Thích thấy đức từ bi thi ân của nhà vua trùm khắp mười phương. Trời, Thần, Quỷ, Rồng đều cho rằng:</p>
 <p class="viet">-Ngôi vua trời cao quý xưa nay thường không phải của một người. Bậc nào giới đủ, hạnh cao, đức từ, phước lớn, sau khi mạng chung nhất định sẽ làm vua trời.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Chuyện giới thiệu vua Tát-ba-đạt, một vị Bồ-tát bố thí thỏa theo đòi hỏi của chúng sinh và luôn thương xót. Đức từ bi ấy trùm khắp mười phương, đến mức trời, thần, quỷ, rồng đều cho rằng người giới đủ, hạnh cao, phước lớn như vậy sau khi chết sẽ làm vua trời.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 2 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xưa có Bồ tát là vua nước lớn, hiệu Tát Ba Đạt, bố thí chúng sinh, xin gì đều cho, thương giúp người nạn, lòng thương xót xa.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Đế Thích sợ nhà vua đoạt mất ngôi của mình nên muốn đến thăm dò thực hư thế nào, Đế Thích lệnh cho Biên vương:</p>
+<p class="viet">-Nay vị nhân vương kia lòng Từ nhuần thấm như mưa, phước đức vòi vọi, e rằng chí của ông ấy muốn đoạt mất đế vị của ta. Vậy ngươi phải hóa thành chim bồ câu, mau bay đến chỗ vua, làm ra vẻ sợ hãi, cầu sự thương xót. Nhà vua vốn nhân từ tất nhận ngươi về. Ta sẽ tìm đến sau, theo vua ấy đòi ngươi lại. Nhà vua hẳn là không trả phải ra chợ mua thịt, bằng với thịt ngươi để đổi. Ta sẽ tiếp tục dối gạt, lòng vua trong sạch chân chất, đã hứa thì nhất định không trái lời, sẽ đồng ý tự cắt thịt nơi thân mình tương đương với trọng lượng của thân ngươi để đổi. Nếu thịt cân cứ theo đây nặng dần lên thì khi thịt hết, thân đau, ắt vua phải hối hận. Nếu ý có chút hối hận thì chí nguyện không thành.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 2 kết như sau:
+Đế Thích sợ mất ngôi nên bày kế thử: sai Biên vương hóa làm bồ câu đến xin vua che chở, còn mình sẽ theo đòi lại. Kế ấy tính trước rằng vua sẽ phải cắt thịt mình đổi cho bồ câu, và khi thịt cân cứ nặng dần thì vua sẽ đau mà hối hận, chí nguyện không thành.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 2 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">』天帝即使天醫神藥，傳身瘡愈、色力踰前，身瘡斯須豁然都愈。釋却稽首，遶王三匝歡喜而去。自是之後，布施踰前。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiên đế tức sử thiên y thần dược, truyền thân sang dũ, sắc lực du tiền, thân sang tư tu khoát nhiên đô dũ. Thích 却 kê thủ, nhiễu vương tam táp hoan hỷ nhi khứ. Tự thị chi hậu, bố thí du tiền. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 1c12-c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Từ đó về sau, nhà vua lại bố thí hơn trước. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Đế Thích liền hóa làm chim ưng, Biên vương hóa làm bồ câu. Bồ câu vội bay đến đáp dưới chân vua, sợ hãi nói:</p>
+<p class="viet">-Đại vương ơi, mạng tôi cùng rồi!</p>
+<p class="viet">Vua bảo:</p>
+<p class="viet">-Chớ sợ, chớ sợ! Ta nay sẽ cứu sống ngươi!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích hóa chim ưng, Biên vương hóa bồ câu. Bồ câu bay đến nép dưới chân vua kêu mạng mình sắp hết, và vua liền hứa cứu sống nó.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Chim ưng liền bay đến sau, hướng về chỗ vua nói:</p>
+<p class="viet">-Bồ câu của tôi vừa đến đây, bồ câu là món ăn của tôi, xin nhà vua giao trả lại cho!</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Bồ câu đem thân mạng đến nương tựa vào ta, ta cũng đã nhận sự nương nhờ đó rồi. Ta nói ra là phải thủ tín, trước sau không trái! Ngươi muốn có thịt thì ta sẽ nạp đủ hơn trăm lần!</p>
+<p class="viet">Chim ưng nói:</p>
+<p class="viet">-Tôi chỉ muốn thịt bồ câu thôi, không dùng thịt khác. Mong vua cho lại, chứ sao đoạt lấy miếng ăn của tôi?</p>
+<p class="viet">Vua đáp:</p>
+<p class="viet">-Ta đã nhận cho chim nương nhờ, chữ tín nặng ngang trời đất, thì lòng nào mà trái được? Theo ngươi, thì ta phải lấy vật gì để ngươi cho bồ câu ở lại và vui vẻ ra đi?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
+
+Chim ưng đến đòi lại bồ câu là món ăn của mình. Vua nói bồ câu đã đem thân mạng nương tựa, lời đã hứa phải giữ, và sẵn lòng đền thịt khác gấp trăm lần; khi chim ưng nhất định chỉ muốn thịt bồ câu, vua hỏi phải lấy gì để đổi.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Chim ưng nói:</p>
+<p class="viet">-Nếu vua từ bi suy xét, nhất định muốn cứu giúp chúng sinh, vậy xin vua cho cắt thịt vua cho bằng thịt bồ câu, thì tôi vui lòng nhận ngay.</p>
+<p class="viet">Vua nói:</p>
+<p class="viet">-Rất tốt.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
+
+Chim ưng đưa ra điều kiện: nếu vua thật muốn cứu chúng sinh thì hãy cắt thịt mình cho bằng thịt bồ câu. Vua đáp "rất tốt", nhận ngay điều kiện ấy.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Vua liền tự cắt thịt đùi của mình để cân cho bằng thịt của bồ câu. Chim bồ câu cứ nặng dần, nhà vua tự cắt thịt mình như vậy, cho tới khi thịt hết mà trọng lượng vẫn chưa bằng. Nổi đau đớn của thân xác bị thương kia thật không kể xiết. Nhà vua vì lòng Từ bi mà chịu đựng mong cho bồ câu được sống, nên ra lệnh cho cận thần:</p>
+<p class="viet">-Ngươi mau giết ta, lấy tủy để cân cho bằng với thịt của bồ câu. Ta kính thờ chư Phật, thọ trọng giới chân chánh nhằm cứu nguy ách của chúng sinh. Tuy có bị lũ tà quấy nhiễu, nhưng cũng như làn gió thoảng nhẹ, đâu có thể lay động được núi Thái?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua tự cắt thịt đùi đặt lên cân, nhưng bồ câu cứ nặng dần cho đến khi thịt hết mà vẫn chưa bằng. Chịu đau không kể xiết, vua còn bảo cận thần giết mình lấy tủy để cân, và nói tà quấy nhiễu cũng chỉ như gió thoảng, không lay được núi Thái.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Chim ưng biết rõ chí của nhà vua giữ đạo không đổi, lòng Từ</p>
+<p class="viet">bi thi ân khó ai bằng được, nên cả hai liền hiện lại nguyên hình như trước. Đế Thích, Biên vương cúi đầu sát đất thưa:</p>
+<p class="viet">-Đại vương mong đạt điều gì mà chịu khổ não như vậy?</p>
+<p class="viet">Vua người trả lời:</p>
+<p class="viet">-Chí của ta không cầu ngôi vị vua trời Đế Thích hay Phi hành hoàng đế… Ta thấy chúng sinh mãi chìm đắm trong tăm tối, không thấy ba ngôi báu, không nghe lời Phật dạy, buông lòng làm những việc hung ác, ném thân vào chốn địa ngục Vô trạch, thấy họ ngu si, mê lầm như vậy mà thương xót nên lập thệ nguyện cầu đạt quả Phật để cứu vớt chúng sinh khỏi mọi khổ ách, khiến họ chứng đắc Nê- hoàn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
+
+Thấy chí vua giữ đạo không đổi, cả hai hiện lại nguyên hình và cúi đầu hỏi vua mong đạt điều gì. Vua đáp mình không cầu ngôi Đế Thích hay Phi hành hoàng đế, mà vì thương chúng sinh chìm trong tăm tối, làm ác rồi đọa địa ngục, nên lập nguyện thành Phật để cứu họ đến Nê-hoàn.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2</div><div class="kinh-body">
+<p class="viet">Trời Đế Thích kinh hãi thưa:</p>
+<p class="viet">-Tôi ngu si cứ tưởng đại vương muốn đoạt ngôi vị của mình nên đã quấy nhiễu đến ngài, vậy ngài có điều gì để dạy bảo?</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hãy khiến cho thương tích nơi thân thể ta lành lại như cũ, để cho chí của ta vốn ưa chuộng các hạnh bố thí, cứu giúp còn cao cả hơn hôm nay.</p>
+<p class="viet">Trời Đế Thích liền sai lương y cõi trời đem thần dược truyền vào thân vua, thương tích của vua liền lành, sắc lực hơn trước, những dấu bị cắt cứa nơi thân thể, trong giây lát bỗng nhiên lành lặn. Đế Thích cúi đầu từ tạ, nhiễu quanh ba vòng rồi vui vẻ ra về.</p>
+<p class="viet">Từ đó về sau, nhà vua lại bố thí hơn trước.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 2; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích nhận mình ngu si đã quấy nhiễu và xin lời dạy; vua chỉ xin thân thể lành lại để chí bố thí còn cao hơn. Thần dược cõi trời làm vết thương lành hẳn, sắc lực hơn trước, Đế Thích nhiễu ba vòng từ tạ, và từ đó vua bố thí hơn trước. Chuyện kết bằng câu: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -130,5 +187,4 @@ Một lời hứa che chở được giữ trọn bằng chính thân mình; đi
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

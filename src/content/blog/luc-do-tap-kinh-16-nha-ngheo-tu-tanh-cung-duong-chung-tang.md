@@ -23,37 +23,57 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Gia đình Tứ tánh rất nghèo, chỉ có cháo rau chiếu cỏ, nhưng ngày nào cũng cúng dường chúng Tăng. Các vị Sa-môn ngại nhận vì thấy nhà quá thiếu thốn; Đức Phật hỏi chuyện, khen tấm lòng ấy và dạy về phước của sự cúng dường đúng tâm.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 16 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">一時佛在舍衛國祇樹給孤獨園。是時四姓家遭宿命殃，貧窶尤困，草衣草席，菜糜自供；雖為極困，足不蹈無道之宅，手不執無道之惠，志行清淨，眾邪不能染其心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Thị thời tứ tính gia tao túc mạng ương, bần cũ vưu khốn, thảo y thảo tịch, thái my tự cung; tuy vi cực khốn, túc bất đạo vô đạo chi trạch, thủ bất chấp vô đạo chi huệ, chí hành thanh tịnh, chúng tà bất năng nhiễm kỳ tâm.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 11c20-12a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 16 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Phật nói kinh Tứ tánh.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16</div><div class="kinh-body">
+<p class="viet">16- Phật nói kinh Tứ tánh.</p>
 <p class="viet">Nghe như vầy:</p>
-<p class="viet">-Một thời, Đức Phật ở tại khu lâm viên Kỳ-đà Cấp cô độc thuộc nước Xá-vệ. Lúc ấy, nhà của Tứ tánh gặp phải tai ương từ kiếp trước, nên nghèo túng khôn cùng, mặc áo cỏ, nằm chiếu rơm, cháo rau qua ngày.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Một thời, Đức Phật ở tại khu lâm viên Kỳ-đà Cấp cô độc thuộc nước Xá-vệ. Lúc ấy, nhà của Tứ tánh gặp phải tai ương từ kiếp trước, nên nghèo túng khôn cùng, mặc áo cỏ, nằm chiếu rơm, cháo rau qua ngày. Tuy là nghèo cực, nhưng chân không bước tới nhà kẻ vô đạo, tay không cầm lấy vật của người vô đạo cho, chí hạnh trong sạch, các thứ tà vọng không thể làm ô nhiễm lòng mình. Sáng học, chiều giảng kinh, giới không ngớt nơi miệng, được Đức Thế Tôn khen ngợi, các bậc trí cung kính. Tuy áo cơm không đủ nuôi thân miệng, nhưng luôn cúng dường Thánh chúng, tùy theo khả năng của gia đình, dù chỉ là cháo rau, chiếu cỏ, cũng không một ngày thiếu vắng. Các vị Sa-môn nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là kinh Tứ tánh, mở đầu bằng "Nghe như vầy", lúc Đức Phật ở Kỳ-đà Cấp Cô Độc, nước Xá-vệ. Gia đình Tứ tánh nghèo túng vì tai ương đời trước, áo cỏ chiếu rơm, cháo rau qua ngày, nhưng giữ chí hạnh trong sạch, sáng học chiều giảng kinh. Dù cơm áo không đủ, gia đình vẫn cúng dường Thánh chúng mỗi ngày tùy khả năng.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 16 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 16 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">惠以好物，四等敬奉，手自斟酌，存意三尊，誓令眾生逢佛昇天，苦毒消滅，後世所生願無不得，值佛生天必如志願也。」此章，別本在《薩和檀王經》後</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Huệ dĩ hảo vật, tứ đẳng kính phụng, thủ tự châm chước, tồn ý tam tôn, thệ lệnh chúng sanh phùng Phật thăng thiên, khổ độc tiêu diệt, hậu thế sở sanh nguyện vô bất đắc, trị Phật sanh thiên tất như chí nguyện dã.” Thử chương, biệt bản tại 《 tát hòa đàn vương kinh 》 hậu</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 12a06-a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16</div><div class="kinh-body">
+<p class="viet">-Gia đình Tứ tánh nghèo khốn, thường lộ vẻ thiếu đói, chúng ta không nên thọ nhận vật cúng dường của ông. Trong kinh nói: “Bậc Sa-môn một lòng giữ điều chân chánh, giới đủ, hạnh cao, chí như vàng quý, không trọng tài sắc, chỉ có kinh điển là vật báu, dứt tuyệt sáu thứ đói, nên thề xuất gia. Vậy còn xấu hổ gì vì việc xin ăn mà không đi ư?”</p>
+<p class="viet">Rồi cùng nhau đi đến chỗ Đức Phật, thuật rõ đầu đuôi. Đức Thế Tôn im lặng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 16 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
+Các vị Sa-môn thấy nhà Tứ tánh đói thiếu nên bàn không nhận cúng dường nữa, dẫn lời kinh rằng Sa-môn không nên hổ thẹn khi đi khất thực. Họ thưa đầu đuôi với Đức Phật, và Đức Thế Tôn im lặng.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16</div><div class="kinh-body">
+<p class="viet">Hôm sau, Tứ tánh tự thân đến tịnh xá, cúi đầu lễ Phật xong, ngồi sang một bên. Đức Phật nghĩ tới lời thưa của các vị Sa-môn hôm trước, nên hỏi Tứ tánh:</p>
+<p class="viet">-Hằng ngày ông đem lòng Từ bố thí, cúng dường các Tỳ-kheo phải không?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Thưa vâng! Gia đình con hàng ngày cúng dường, chỉ hiềm một nỗi nhà nghèo, chỉ có rau cháo, chiếu cỏ, làm cực nhọc các vị Thánh hiền, nên lấy làm áy náy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Hôm sau Tứ tánh đến tịnh xá lễ Phật. Đức Phật hỏi ông có hằng ngày cúng dường các Tỳ-kheo không; ông thưa có, chỉ áy náy vì nhà nghèo chỉ có rau cháo, chiếu cỏ.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">-Hạnh bố thí cốt ở bốn ý: lòng Từ hướng về người thọ thí, lòng Bi luôn thương xót họ, lòng Hỷ khi thấy họ có được những thành tựu, lòng Hộ (Xả) luôn cứu giúp chúng sinh, thì dù là bố thí ít ỏi, nhưng phước đức sau này thường được sinh vào hai đường trời, người, mọi sở nguyện sẽ luôn như ý. Mắt nhìn sắc, tai nghe tiếng, mũi ngửi hương, miệng nếm vị, thân mặc quần áo tốt, tất cả vui vẻ thỏa lòng, không sợ thiếu thốn. Nếu bố thí lắm thứ, nhiều đồ mà lòng không vui thì sau này được phước, phước ấy cũng mỏng manh. Dù được ngôi quan bảy báu vẫn thấy không đủ sang. Ở trong phước mộng ấy mà lòng lại tham lam keo kiệt, chẳng dám ăn mặc, lo sợ ngay ngáy, chưa từng được vui vẻ, bụng đói, thân lạnh chẳng khác gì người ăn xin, sống dở chết dở, không có được chút phước lành để tự giúp mình. Nếu bố thí mà lòng tốt không thành khẩn, kiêu ngạo, tự thị, thân không cung kính, chỉ cốt cầu danh để tiếng tăm mình được vang xa, thì sau cũng có ít của cải, người đời chỉ xưng tụng suông, cho là ức triệu, lòng lo sợ cướp đoạt, áo thường thô mỏng, ăn chưa từng nếm món ngon cũng là sống uổng chết không.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn dạy bố thí cốt ở bốn ý Từ, Bi, Hỷ, Hộ (Xả): bố thí ít với tâm ấy thì đời sau sinh trong trời, người, sở nguyện như ý. Bố thí nhiều mà lòng không vui thì phước mỏng, giàu mà vẫn keo kiệt sợ hãi; bố thí vì cầu danh, kiêu ngạo, không cung kính thì chỉ được ít của và tiếng suông.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16</div><div class="kinh-body">
 <p class="viet">Các Tỳ-kheo chưa từng bước đến nhà, kẻ ấy vốn xa lìa ba ngôi báu, luôn gần đường ác. Nếu ai đem các vật tốt bố thí dùng bốn Đẳng tâm kính dâng, tự tay san sẻ đặt bày, luôn ghi nhớ Tam bảo, cầu nguyện cho chúng sinh sống được gặp Phật, chết được sinh lên cõi trời, khổ độc tiêu trừ, đời sau sinh ra không cầu monggì mà không đạt được: gặp Phật, sinh lên cõi trời, ắt được như chí nguyện.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">(Chương này trong bản khác xếp ở sau kinh Vua Tát-hóa-đàn)</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Người chưa từng mời Tỳ-kheo đến nhà là xa lìa Tam bảo, gần đường ác. Còn ai đem vật tốt bố thí với bốn Đẳng tâm, tự tay dâng, nhớ Tam bảo và cầu cho chúng sinh gặp Phật, thì đời sau cầu gì cũng được. Cuối bản có ghi chú rằng bản khác xếp chương này sau kinh Vua Tát-hòa-đàn.
 
 ## Ý nghĩa
 
@@ -104,4 +124,3 @@ Giá trị của lễ vật nằm ở tâm và sự đều đặn, không ở s�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

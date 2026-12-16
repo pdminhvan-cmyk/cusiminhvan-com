@@ -23,35 +23,102 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Nhẫn nhục độ vô cực: các chuyện 42–54](/blog/luc-do-tap-kinh-nhan-nhuc-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Người cậu tham tàn làm vua nước khác, vu khống rồi đem binh đánh nước của Bồ-tát. Vua khóc vì không muốn vì một thân mình mà hại hàng triệu người, bèn rời bỏ ngai vàng. Nguyên phi giữ trinh tiết qua nhiều nạn, cảm hóa cả kẻ gian.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">46- Thuở xưa, Bồ-tát làm đại quốc vương, thường đem bốn thứ tâm để nuôi dưỡng, hộ trì chúng sinh, tiếng tăm vang động xa gần, không ai là không khen ngợi. Người cậu làm vua ở một nước khác, tánh tình tham lam không biết hổ thẹn, lấy hung tàn làm sức mạnh, các bậc Khai sĩ đều than trách. Bồ-tát mang lòng nhân huệ của trời đất, còn ông cậu thì chuyên dối trá, vu khống, chê bai, tạo mối hiềm khích, để dấy binh muốn đoạt nước của Bồ-tát. Bồ-tát cùng quần thần đều nói:</p>
+<p class="viet">-Thà làm kẻ giữ đạo nhân của trời mà nghèo, chứ không thèm làm giống sài lang mà sang giàu.</p>
+<p class="viet">Dân chúng thì nói:</p>
+<p class="viet">-Thà làm loài vật của người hữu đạo, còn hơn làm dân của người vô đạo.</p>
+<p class="viet">Rồi họ tuyển chọn võ sĩ, bày binh, bố trận. Quốc vương lên đài quan sát quân tình, khóc lóc, nước mắt chảy quanh cổ, nói:</p>
+<p class="viet">-Vì ta, chỉ một thân này mà hủy hoại hàng triệu mạng dân. Mất nước khó phục hồi, thân người khó giữ được, ta trốn đi xa thì cả nước được yên, sẽ không có ai bị hoạn nạn!</p>
+<p class="viet">Nhà vua cùng nguyên phi bỏ nước ra đi. Người cậu vào cai trị nước ấy, lấy tham tàn làm quốc sách, giết hại kẻ trung trinh, tin dùng kẻ nịnh hót, độc hại. Chánh sự hà khắc, dân tình khốn khổ, oán than đẩy dẫy. Họ ca ngợi, nhớ nghĩ đến vua cũ, như người con hiếu luôn canh cánh bên lòng về cha mẹ mình.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 46 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，常以四等育護眾生，聲動遐邇靡不歎懿。舅亦為王，處在異國，性貪無耻，以兇為健。開士林歎：『菩薩懷二儀之仁惠。』虛誣謗訕為造訧端，興兵欲奪菩薩國。菩薩群僚僉曰：『寧為天仁賤，不為犲狼貴也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, thường dĩ tứ đẳng dục hộ chúng sanh, thanh động hà nhĩ my bất thán ý. Cữu diệc vi vương, xử tại dị quốc, tính tham vô 耻, dĩ hung vi kiện. Khai sĩ lâm thán: ‘Bồ tát hoài nhị nghi chi nhân huệ.’ Hư vu báng san vi tạo vưu đoan, hưng binh dục đoạt bồ tát quốc. Bồ tát quần liêu thiêm viết: ‘Ninh vi thiên nhân tiện, bất vi 犲 lang quý dã.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 26c06-c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm vua dùng bốn tâm nuôi dưỡng chúng sinh, còn người cậu làm vua nước khác tham lam hung tàn, dấy binh muốn đoạt nước. Quần thần và dân chúng thà nghèo mà giữ đạo nhân, chọn võ sĩ bày trận; nhưng vua lên đài khóc, nói không thể vì một thân mình mà hại triệu mạng dân, rồi cùng nguyên phi bỏ nước ra đi. Người cậu cai trị hà khắc, dân khốn khổ và nhớ vua cũ như con nhớ cha mẹ.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 46 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát làm đại quốc vương, thường đem bốn thứ tâm để nuôi dưỡng, hộ trì chúng sinh, tiếng tăm vang động xa gần, không ai là không khen ngợi. Người cậu làm vua ở một nước khác, tánh tình tham lam không biết hổ thẹn, lấy hung tàn làm sức mạnh, các bậc Khai sĩ đều than trách. Bồ-tát mang lòng nhân huệ của trời đất, còn ông cậu thì chuyên dối trá, vu khống, chê bai, tạo mối hiềm khích, để dấy binh muốn đoạt nước của Bồ-tát. Bồ-tát cùng quần thần đều nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">Bây giờ, vua và nguyên phi đang ở nơi núi rừng. Biển có một con rồng tà, mê sắc đẹp của nguyên phi, nên hóa làm một Phạm chí, giả bộ chắp tay, cúi đầu ngồi yên lặng suy nghĩ, giống như lúc đạo sĩ tư duy thiền định. Nhà vua nhìn thấy, lòng hớn hở, ngày ngày đi hái trái cây cúng dường. Con rồng rình chờ nhà vua đi khỏi, trộm gắp lấy vương phi mang đi, đem về chỗ cư trú ở biển. Đường nó đi là một lối tắt kẹp giữa hai ngọn núi. Núi có chim lớn, giương cánh chận lôi đi, cùng với rồng đánh nhau. Rồng dùng sẩm sét đánh xệ cánh bên phải của chim, nên thoát được đem nguyên phi trở về biển. Nhà vua hái quả trở về, không thấy người phi của mình, bùi ngùi nói:</p>
+<p class="viet">-Ta kiếp trước làm chuyện sai trái, nay tội vạ xảy ra mau thế ư?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh nhẫn nhục "như vậy". Chuyện 46 kết như sau:
+Ở nơi núi rừng, một con rồng tà mê sắc đẹp của nguyên phi, hóa làm Phạm chí ngồi như thiền định, được vua ngày ngày hái trái cúng dường. Rình lúc vua đi vắng, rồng bắt nguyên phi mang về biển; một con chim lớn chặn đường đánh nhau với rồng, bị sét đánh xệ cánh phải. Vua về không thấy phi, than tội vạ kiếp trước đến nhanh.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 46 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「時國王者，我身是也。妃者，俱夷是。舅者，調達是。天帝釋者，彌勒是也。菩薩法忍度無極行忍辱如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Thời quốc vương giả, ngã thân thị dã. Phi giả, câu di thị. Cữu giả, điệu đạt thị. Thiên Đế Thích giả, di lặc thị dã. Bồ tát pháp nhẫn độ vô cực hành nhẫn nhục như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 27b11-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 46 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Quốc vương khi đó là thân Ta, nguyên phi là Câu-di, người cậu là Điều-đạt, Thiên đế Thích là Di-lặc. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">Rồi cầm cung, mang tên, đi qua khắp ngọn núi để tìm kiếm nguyên phi. Thấy có một dòng suối đầy, lầm tìm theo đến tận nguồn thì gặp một con vượn lớn đang buồn thảm. Nhà vua thương xót hỏi:</p>
+<p class="viet">-Ngươi sao buồn vậy?</p>
+<p class="viet">Vượn đáp:</p>
+<p class="viet">-Tôi cùng với người cậu họ hợp nhau làm vua. Cậu dùng thế mạnh đoạt hết người của tôi. Chỉ biết than thở chứ còn biết kiện ai. Còn ông nay sao lại phiêu bạt đến núi này?</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Ta cùng ngươi có nỗi buồn như nhau. Nhưng ta lại mất người phi chưa biết nàng ở đâu?</p>
+<p class="viet">Vượn nói:</p>
+<p class="viet">-Ông giúp tôi chiến đấu giành lại quân sĩ của tôi, tôi sẽ vì ông tìm lại nàng phi cho. Thế nào rồi cũng tìm được thôi.</p>
+<p class="viet">Nhà vua đồng ý nói:</p>
+<p class="viet">-Được.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
+
+Đi tìm phi, vua gặp một con vượn lớn buồn bã vì bị cậu họ đoạt hết quân. Hai bên cùng cảnh, vượn xin vua giúp lấy lại quân, đổi lại sẽ tìm nguyên phi, và vua đồng ý.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">Rạng ngày, con vượn cùng cậu nó đánh nhau. Vua lấy cung lắp tên vào, cánh tay và đùi vế đang ở vào tư thế giương cung bắn. Con vượn cậu từ xa trông thấy sợ run lên, vội tìm đường chạy trốn. Đám quân của vua vượn đều quay trở lại. Vua vượn liền ra lệnh cho chúng:</p>
+<p class="viet">-Người phi của vua người lạc mất tại núi này, các ngươi phải tỏa ra tìm cho cùng khắp.</p>
+<p class="viet">Bọn vượn đều ra đi, gặp con chim bị đau ở cánh, chim hỏi:</p>
+<p class="viet">-Các ngươi đi tìm cái gì vậy?Đáp:</p>
+<p class="viet">-Vua trời bị mất nguyên phi, chúng tôi đi tìm bà ấy.</p>
+<p class="viet">Chim nói:</p>
+<p class="viet">-Con rồng đã bắt trộm bà ấy rồi. Thế lực ta không bằng hắn, nên hiện nay hắn đang ở bẽn cồn lớn, trong biển cả đó.</p>
+<p class="viet">Nói xong thì chim chết. Vua vượn đốc suất chúng vượn theo đường tắt đến biển. Đang buồn lo không biết làm sao để vượt biển, thì trời Đế Thích hóa làm con vượn thân bệnh ghẻ lở, tiến đến thưa:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi vượn đánh nhau với cậu, vua giương cung khiến vượn cậu sợ bỏ chạy, quân vượn trở về. Vua vượn sai bầy vượn đi tìm, gặp con chim gãy cánh báo rằng rồng đã bắt phi về một cồn lớn giữa biển, nói xong thì chết.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">-Nay muốn vượt biển, quân sĩ đông nhiều như thế sao lại lo không đến được cồn kia. Nay hãy ra lệnh ai nấy đều vác đá lấp biển, có thể làm thành núi cao thì không những chỉ thông đến cồn kia mà thôi.</p>
+<p class="viet">Vua vượn liền phong cho nó làm giám sát, điều khiển bọn vượn. Theo kế hoạch ấy vác đá lấp biển thành công, bọn vượn qua được biển, bao vây cồn ấy trùng điệp. Rồng tung mù độc, bọn vượn bị bệnh đều ngã lăn ra đất. Hai vua buồn bã, con vượn nhỏ lại thưa:</p>
+<p class="viet">-Cứ để con làm chúng khỏi bệnh, khỏi nhọc đến Thánh ý.</p>
+<p class="viet">Nó liền dùng thuốc trời truyền vào trong mũi chúng, bọn vượn hắt hơi rồi đứng lên, sức mạnh vượt hơn trước. Rồng liền nổi gió mây che tối cả mặt trời, chớp lòa sáng biển, đột nhiên nổi trận lôi đình chấn động trời đất. Vượn nhỏ nói:</p>
+<p class="viet">-Vua người bắn giỏi, chỗ trắng lóa đó tức rồng đấy, nên buông tên trúng vào chỗ ấy để trừ hung ác, đem lại phước cho dân, các Thánh không hề trách đâu.</p>
+<p class="viet">Chờ khi sấm sét, nhà vua buông tên trúng ngay ngực rồng. Rồng bị bắn chết, bọn vượn khen tốt, vượn nhỏ rút khóa nhà rồng, mở cửa đem vị phi ra. Trời, quỷ đều vui mừng. Hai vua trở về núi cũ, cùng nhau từ tạ, nhún mình nhường nhau. Trong lúc đó, ông vua cậu chết không có con nối dõi, thần dân vội vàng đi tìm kiếm vua cũ, đến chỗ núi non hiểm trở kia thì vua tôi gặp nhau, cùng thương khóc trở về. Vua cũ lên làm vua, sáp nhập luôn nước của cậu vào, hàng triệu dân vui mừng, tung hô vạn tuế. Nhà vua ra lệnh đại xá, thi hành chính sách khoan thứ, lòng dân hân hoan, vừa đi vừa mỉm cười. Vua nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích hóa làm con vượn ghẻ lở, bày kế vác đá lấp biển, và bầy vượn qua được biển vây cồn. Rồng tung mù độc, vượn nhỏ dùng thuốc trời chữa khỏi; rồng nổi sấm sét, vượn nhỏ chỉ chỗ lóa trắng là rồng, vua bắn trúng ngực rồng chết, và nguyên phi được cứu ra. Người cậu chết không con nối, thần dân đến núi đón vua cũ về, vua sáp nhập nước của cậu và đại xá.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">-Đàn bà xa chồng, đi riêng chỉ một đêm thôi mà mọi người còn nghi ngờ dị nghị, huống gì nàng đi cả hai tuần! Nàng nên trở về lại nhà nàng cho hợp với lễ nghi xưa.</p>
+<p class="viet">Nguyên phi nói:</p>
+<p class="viet">-Tôi tuy ở trong hang loài vật dơ bẩn, nhưng cũng như hoa sen ở nơi bùn lầy. Nếu lời tôi thành thật đáng tin thì xin đất chỗ này nứt rễ.</p>
+<p class="viet">Lời vừa dứt thì đất nứt toác ra. Nguyên phi nói:</p>
+<p class="viet">-Lòng thành tín của tôi đã hiện rõ rồi đấy.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay! Sự trinh khiết ấy là hạnh của bậc Sa-môn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua nói đàn bà xa chồng một đêm còn bị nghi, nên bảo nguyên phi về nhà mình cho hợp lễ. Nguyên phi nói mình ở hang loài vật nhưng như sen trong bùn, nếu lời thành thật thì xin đất nứt ra; đất liền nứt, và vua khen sự trinh khiết ấy là hạnh của bậc Sa-môn.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46</div><div class="kinh-body">
+<p class="viet">Từ đó trong nước, người buôn bán thì nhường lợi, kẻ sĩ thì từ chối địa vị, người hào hiệp có thể nhịn kẻ tiện, kẻ mạnh không lăng nhục kẻ yếu. tất cả là nhờ đức của vua. Đàn bà dâm đãng cải đổi thành tiết hạnh, dù nguy hiểm đến tánh mạng vẫn giữ trinh tiết, kẻ lừa dối chuộng trung tín, đứa xảo ngụy giữ lòng ngay thật… tất cả là nhờ đức cảm hóa của nguyên phi.</p>
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Quốc vương khi đó là thân Ta, nguyên phi là Câu-di, người cậu là Điều-đạt, Thiên đế Thích là Di-lặc.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 46; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ đó người buôn nhường lợi, kẻ mạnh không lấn kẻ yếu nhờ đức của vua; đàn bà giữ tiết hạnh, kẻ dối trá chuộng trung tín nhờ đức của nguyên phi. Đức Phật nhận diện: vua là thân Ngài, nguyên phi là Câu-di, người cậu là Điều-đạt, Đế Thích là Di-lặc.
 
 ## Ý nghĩa
 
@@ -135,4 +202,3 @@ Cùng mô-típ truyện 10 và 11: vua nhân từ chọn mất nước hơn là 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
 - Việt: Kinh Lục Độ Tập. (quyển 5).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

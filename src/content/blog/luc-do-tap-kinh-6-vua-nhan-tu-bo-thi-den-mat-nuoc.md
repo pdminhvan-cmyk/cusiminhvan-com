@@ -23,42 +23,101 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một vị vua nhân từ hằng tháng đi tuần cứu người nghèo bệnh. Đế Thích sợ mất ngôi, hóa Phạm chí xin bạc, xin nước, xin cả xe; vua cùng vợ con ra đi, rồi phải cầm vợ con để trả nợ cho Phạm chí. Trải nhiều gian nan, cả nhà được đoàn tụ và thần dân nước cũ tìm đến đón vua về.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 6 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，理民以慈，恕己度彼，月月巡行貧乏，拔濟鰥寡、疾藥糜粥。每出巡狩，則命後車具載眾寶衣被醫藥，死者葬之。每覩貧民輙自咎責：『君貧德，民窮矣；君富德，民家足。今民貧，則吾貧矣。』王慈若斯，名被十方。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, lý dân dĩ từ, thứ kỷ độ bỉ, nguyệt nguyệt tuần hành bần phạp, bạt tể quan quả, tật dược my dục. Mỗi xuất tuần thú, tắc mạng hậu xa cụ tải chúng bảo y bị y dược, tử giả táng chi. Mỗi đổ bần dân triếp tự cữu trách: ‘Quân bần đức, dân cùng hĩ; quân phú đức, dân gia túc. Kim dân bần, tắc ngô bần hĩ.’ Vương từ nhược tư, danh bị thập phương.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 2c21-3a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, có vị Bồ-tát làm đại quốc vương, dùng lòng nhân từ trị dân, quên mình giúp người. Hàng tháng vua đi tuần, gặp kẻ nghèo thiếu thì cứu giúp, kẻ cô quả bệnh tật thì cho thuốc thang, cơm cháo. Mỗi lần đi tuần thú thì lệnh cho xe chở theo sau nào châu báu, quần áo, thuốc men… Hễ gặp người chết thì lo chôn cất, thấy dân chúng nghèo thì tự trách lỗi mình:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">6- Thuở xưa, có vị Bồ-tát làm đại quốc vương, dùng lòng nhân từ trị dân, quên mình giúp người. Hàng tháng vua đi tuần, gặp kẻ nghèo thiếu thì cứu giúp, kẻ cô quả bệnh tật thì cho thuốc thang, cơm cháo. Mỗi lần đi tuần thú thì lệnh cho xe chở theo sau nào châu báu, quần áo, thuốc men… Hễ gặp người chết thì lo chôn cất, thấy dân chúng nghèo thì tự trách lỗi mình:</p>
 <p class="viet">-Vua thiếu đức nên dân phải khổ. Vua giàu nhân đức thì dân đầy đủ ấm no. Nay dân nghèo tức ta nghèo.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Vị vua Bồ-tát trị dân bằng lòng nhân, mỗi tháng đi tuần mang theo châu báu, áo quần, thuốc men để giúp người nghèo, bệnh, chôn cất người chết. Thấy dân nghèo, vua tự trách: vua thiếu đức nên dân khổ, dân nghèo tức là ta nghèo.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 6 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xư a có Bồ tát làm đại quốc vương, lấy lòng nhân trị dân quên mình giúp người. Tháng tháng đi tuần để cứu giúp kẻ nghèo thiếu. Người cô quả bệnh tật thì cho thuốc men cơm cháo. Mỗi khi đi tuần thú, bảo hậu xa chở đủ các vật báu, áo mền thuốc men… người chết cho chôn. Khi thấy dân nghèo, vua tự trách lỗi mình: “Vua nghèo đức, dân mới mghèo; Vua giàu đức thì nhà dân đủ. Nay dân nghèo tức ta nghèo”.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">Vua nhân từ như vậy nên tiếng tốt đồn khắp mười phương. Vị trời Đế Thích thứ hai ngồi lo lắng bức rức. Lòng Đế Thích sợ nghĩ: “Đức của vua kia cao vòi vọi, ắt sẽ đoạt mất ngôi vị của ta. Ta phải hủy hoại chí nguyện của ông ấy, thì hạnh đó mới dứt”. Đế Thích bèn hóa làm một lão Phạm chí theo vua xin một ngàn đồng bạc. Nhà vua liền cho. Được bạc rồi, Phạm chí tâu:</p>
+<p class="viet">-Tôi đã già cả, sợ người ta lấy trộm mất số bạc này, nên xin gởi lại nhà vua giữ giúp.</p>
+<p class="viet">Nhà vua đáp:</p>
+<p class="viet">-Nước ta không có kẻ trộm.</p>
+<p class="viet">Phạm chí lại tâu:</p>
+<p class="viet">-Cứ xin gởi cho vua.</p>
+<p class="viet">Nhà vua liền nhận giữ. Trời Đế Thích lại hóa làm một Phạm chí khác đi đến cửa cung. Cận thần tâu lên, nhà vua liền đi ra. Phạm chí khen:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 6 kết như sau:
+Đế Thích sợ đức của vua sẽ đoạt ngôi mình nên quyết phá chí nguyện ấy. Ông hóa làm lão Phạm chí xin một ngàn đồng bạc, được rồi lại gửi vua giữ hộ dù vua nói nước không có trộm.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 6 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">子者，羅云是。天帝者，調達是。山中梵志，舍利弗是。彼國王者，彌勒是。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tử giả, la vân thị. Thiên đế giả, điệu đạt thị. Sơn trung phạn chí, Xá-lợi-phất thị. Bỉ quốc vương giả, di lặc thị. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 3b05-b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Nhà vua thời đó là thân Ta, người vợ nay là Câu-di, đứa con nay là La-vân, trời Đế Thích nay là Điều-đạt, đạo sĩ trong núi nay là Xá-lợi-phất, nhà vua chủ đất là Di-lặc. Bồ-tát từ bi thi ân, tu hạnh bố thí độ vô cực như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">-Công trạng danh tiếng của đại vương truyền khắp tám hướng, đức hạnh hiếm có nên nay tôi từ xa đến đây có điều muốn xin.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Rắt tốt.</p>
+<p class="viet">Phạm chí tâu:</p>
+<p class="viet">-Trước tôi vốn phước mỏng, nên sinh vào hàng tầm thường, nhưng rất ham thích sang quý, nên muốn xin cả đất nước này.</p>
+<p class="viet">Nhà vua đáp:</p>
+<p class="viet">-Tốt lắm!</p>
+<p class="viet">Rồi liền cùng vợ con lên xe nhỏ ra đi. Vua trời lại hóa làm một Phạm chí, theo vua xin chiếc xe. Vua bèn đem xe ngựa trao cho, rồi cùng vợ con lên đường, dựa nơi núi dừng nghỉ, ngủ qua đêm. Có một vị đạo sĩ chứng được năm thần thông là bạn với vua, bỗng nhớ về đức độ của nhà vua; nên ngửa xem sao trời, biết vua đã mất nước, bèn tĩnh tâm thiền định, tức thì thấy trời Đế Thích vì tham lam ganh ghét đã chiếm đoạt mất nước, khiến vua phải khôn đốn, tiều tụy. Đạo sĩ liền dùng thần túc, trong chốc lát hiện đến chỗ vua, thưa:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích hóa Phạm chí khác đến xin cả đất nước, vua đáp "tốt lắm" và cùng vợ con lên xe nhỏ ra đi; ông lại hóa người xin luôn cỗ xe. Một đạo sĩ năm thần thông, bạn của vua, nhập định thấy Đế Thích vì tham lam ganh ghét đã chiếm nước, liền dùng thần túc đến gặp vua.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">-Vua mong cầu gì mà phải nhọc chí đến như vậy?</p>
+<p class="viet">Nhà vua đáp:</p>
+<p class="viet">-Chí của ta muốn gì thì ông đã biết rồi đó.</p>
+<p class="viet">Vị đạo sĩ liền hóa ra một chiếc xe hai càng để đưa nhà vua trở về, lúc sao sớm đã mờ.</p>
+<p class="viet">Trời Đế Thích lại hóa ra một Phạm chí khác theo xin chiếc xe ấy, nhà vua liền cho luôn. Rồi vua và gia đình đi dần về.Cách nước ấy chừng vài mươi dặm, trời Đế Thích lại hóa ra ông Phạm chí ban đầu đến đòi tiền bạcNhà vua nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua chỉ nói đạo sĩ đã biết chí mình. Đạo sĩ hóa xe đưa vua về, nhưng Đế Thích lại hóa người xin mất xe ấy, rồi hóa lại Phạm chí ban đầu đến đòi tiền gửi.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">-Ta đã đem nước cho người nên quên mất tiền của ông rồi.</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">-Hẹn vua trong ba ngày phải trả đủ tiền cho tôi.</p>
+<p class="viet">Nhà vua liền đem vợ con đến cầm nơi một gia đình nọ, lấy được một ngàn đồng bạc để trả lại cho Phạm chí.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua nói đã đem nước cho người nên quên mất tiền ấy; Phạm chí hẹn trong ba ngày phải trả. Vua bèn đem vợ con cầm cho một gia đình để lấy một ngàn đồng bạc trả lại.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">Vợ vua làm người hầu cho cô gái chủ nhà ấy. Cô gái đi tắm, cởi các thứ vàng ngọc châu báu treo lên giá, trời Đế Thích lại hóa làm chim ưng cắp lấy y phục và châu báu bay đi. Cô gái chủ nhà cho là người hầu đã trộm lấy nên buộc tội giam ngục. Đứa con của vua thì cùng ngủ với con của người chủ, đêm đến, trời Đế Thích tới giết con của người chủ nhà, gia đình người chủ ấy liền bắt con vua bỏ ngục. Như vậy cả hai mẹ con đều bị bắt giam, đói khát, tiều tụy, kêu than không ai cứu, suốt ngày chỉ biết khóc lóc. Khi tội đã định, đem bỏ ngoài chợ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
+
+Ở nhà ấy, Đế Thích hóa chim ưng cắp châu báu của cô chủ khiến vợ vua bị buộc tội trộm, rồi giết con chủ nhà khiến con vua bị bắt. Hai mẹ con bị giam, đói khát, và khi tội định thì bị đem bỏ ngoài chợ.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">Nhà vua làm thuê kiếm được đủ một ngàn đồng bạc, liền đến để chuộc lại vợ con. Khi đi ngang qua chợ, thấy vợ con như vậy, nhàvua liền tưởng nhớ đến mười phương chư Phật và tự hối lỗi:</p>
+<p class="viet">-Kiếp trước ta độc ác đến thế sao!</p>
+<p class="viet">Rồi tĩnh tâm thiền định, nhờ ánh sáng của thần thông, nên thấy việc này do trời Đế Thích làm. Trên không trung có tiếng nói:</p>
+<p class="viet">-Sao không mau giết nó đi!</p>
+<p class="viet">Nhà vua đáp:</p>
+<p class="viet">-Ta nghe Đế Thích cứu giúp khắp chúng sinh, lòng son thương xót, dưỡng nuôi hơn mẹ lành, cả đến loài ngậm máu phun người, không ai là không chịu ân giúp đỡ. Ông cũng vì không có duyên ác nên mới được ngôi vị Đế Thích đấy. Đế Thích vì ôm lòng độc dữ, khi ác độc chín muồi thì thành tội, thân còn sống mà đã đọa vào địa ngục Thái sơn.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua làm thuê đủ tiền đến chuộc vợ con, thấy cảnh ấy thì nhớ chư Phật mười phương và tự hối lỗi kiếp trước. Nhập định, vua thấy việc này do Đế Thích làm; giữa tiếng nói trên không trung, vua nói Đế Thích được ngôi vị vì không có duyên ác, còn ôm lòng độc dữ thì khi ác chín muồi sẽ đọa địa ngục Thái Sơn.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6</div><div class="kinh-body">
+<p class="viet">Trời, Người, Rồng, Quỷ, không ai làkhông khen vua tốt. Vua chủ đất liền giải tội cho vợ con vua. Hai vua gặp nhau, tìm hỏi căn nguyên, kể rõ đuôi đầu, trong nước lớn nhỏ ai cũng rơi lệ. Nhà vua chủ đất cùng chia nước cho vua cai trị. Thần dân nước cũ tìm đến chỗ vua nước mình, rồi tổ chức nghinh đón. Vua tôi hai nước, bên buồn bên vui.</p>
+<p class="viet">Nhà vua thời đó là thân Ta, người vợ nay là Câu-di, đứa con nay là La-vân, trời Đế Thích nay là Điều-đạt, đạo sĩ trong núi nay là Xá-lợi-phất, nhà vua chủ đất là Di-lặc.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh bố thí độ vô cực như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 6; trích nguyên văn trọn đoạn</span></div></div>
+
+Trời, người, rồng, quỷ đều khen vua; vua chủ đất tha tội cho vợ con vua, nghe rõ đầu đuôi thì chia nước cho vua cai trị, và thần dân nước cũ đến nghinh đón. Đức Phật nhận diện: vua là thân Ngài, vợ là Câu-di, con là La-vân, Đế Thích là Điều-đạt, đạo sĩ là Xá-lợi-phất, vua chủ đất là Di-lặc.
 
 ## Ý nghĩa
 
@@ -132,5 +191,4 @@ Bố thí đi kèm khổ đau thật cho cả gia đình; kinh không né tránh
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

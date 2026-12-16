@@ -23,36 +23,31 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Gặp hạn hán, thiên nga mẹ rỉa thịt dưới nách để nuôi ba con. Ba con nhận ra mùi vị giống hơi mẹ, thà chết chứ không ăn. Thiên thần khen: mẹ hiền khó ai hơn, con hiếu thật hiếm có. Đức Phật cho biết ba con là Xá-lợi-phất, Mục-kiền-liên và A-nan.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 19 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩身為鵠鳥，生子有三。時，國大旱，無以食之，裂腋下肉以濟其命。三子疑曰：『斯肉氣味與母身氣相似無異，得無吾母以身肉飡吾等乎？』三子愴然有悲傷之情。又曰：『寧殞吾命，不損母體也。』於是閉口不食。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát thân vi cốc điểu, sanh tử hữu tam. Thời, quốc đại hạn, vô dĩ thực chi, liệt dịch hạ nhục dĩ tể kỳ mạng. Tam tử nghi viết: ‘Tư nhục khí vị dữ mẫu thân khí tương tự vô dị, đắc vô ngô mẫu dĩ thân nhục xan ngô đẳng hồ?’ Tam tử sảng nhiên hữu bi thương chi tình. Hựu viết: ‘Ninh vẫn ngô mạng, bất tổn mẫu thể dã.’ Ư thị bế khẩu bất thực.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 13a05-a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 19 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát làm thân thiên nga, sinh được ba con. Gặp lúc trời hạn hán, không có gì nuôi con, thiên nga mẹ đành rỉa thịt dưới nách để cứu mạng các con. Ba con nghĩ: “Thịt này mùi vị cùng với hơi hướng nơi thân mẹ ta không khác. Không lẽ mẹ đã dùng thịt mình làm đồ ăn cho chúng ta?” Ba con xót xa lòng đầy bi thương, lại nói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 19</div><div class="kinh-body">
+<p class="viet">19- Thuở xưa, Bồ-tát làm thân thiên nga, sinh được ba con. Gặp lúc trời hạn hán, không có gì nuôi con, thiên nga mẹ đành rỉa thịt dưới nách để cứu mạng các con. Ba con nghĩ: “Thịt này mùi vị cùng với hơi hướng nơi thân mẹ ta không khác. Không lẽ mẹ đã dùng thịt mình làm đồ ăn cho chúng ta?” Ba con xót xa lòng đầy bi thương, lại nói:</p>
 <p class="viet">-Thà mất mạng chúng ta cứ không thể mất mạng mẹ. Thề rồi chúng ngậm miệng không ăn. Mẹ thấy con không ăn thì lại rỉa thêm thịt. Thiên thần khen:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Mẹ hiền thương cho khó có ai hơn được, còn con hiếu kính thật là ít có.</p>
+<p class="viet">Rồi chư Thiên giúp đỡ, nguyện xin gì đều được thỏa.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 19; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Bồ-tát làm thiên nga mẹ có ba con; gặp hạn hán, thiên nga rỉa thịt dưới nách để nuôi con. Ba con nhận ra mùi vị giống hơi mẹ, thề thà mình chết chứ không để mẹ chết nên ngậm miệng không ăn, và mẹ lại rỉa thêm thịt. Thiên thần khen mẹ hiền, con hiếu đều hiếm có, chư Thiên giúp đỡ cho mọi nguyện được thỏa.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 19 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 19 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「鵠母者，吾身是也。三子者，舍利弗、目連、阿難是也。菩薩慈惠度無極行布施如是。」此章，別本在〈維藍章〉後</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Cốc mẫu giả, ngô thân thị dã. Tam tử giả, Xá-lợi-phất, mục liên, A-nan thị dã. Bồ tát từ huệ độ vô cực hành bố thí như thị.” Thử chương, biệt bản tại 〈 duy lam chương 〉 hậu</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 13a02-a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 19</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Thiên nga mẹ là thân Ta đó, ba con ấy là Xá-lợi-phất, Mục- kiền-liên và A-nan.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<p class="viet">(Chương này trong bản khác xếp ở sau kinh Duy Lam).</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 19; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 19 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Thiên nga mẹ là thân Ta đó, ba con ấy là Xá-lợi-phất, Mục- kiền-liên và A-nan. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Đức Phật cho biết thiên nga mẹ là thân Ngài, ba con là Xá-lợi-phất, Mục-kiền-liên và A-nan. Chuyện kết bằng câu: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy; ghi chú cho biết bản khác xếp chương này sau kinh Duy Lam.
 
 ## Ý nghĩa
 
@@ -96,4 +91,3 @@ Truyện ngắn nhất chương bố thí, đặt tình mẹ và lòng hiếu c�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

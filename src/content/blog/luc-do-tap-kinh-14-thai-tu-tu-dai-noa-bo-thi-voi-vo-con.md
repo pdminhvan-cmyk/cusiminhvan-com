@@ -23,36 +23,348 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Chuyện dài nhất quyển 2: thái tử Tu-đại-noa (Vessantara) bố thí voi quý của nước nên bị vua cha đuổi vào núi; ở đó ngài còn cho cả hai con và vợ. Cuối cùng gia đình đoàn tụ, thái tử được đón về. Phần kết nhận diện Phạm chí bán trẻ con là Điều-đạt.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 14 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者葉波國王號曰濕隨，其名薩闍，治國以正，黎庶無怨。王有太子，名須大拏，容儀光世，慈孝難齊，四等普護，言不傷人。王有一子寶之無量，太子事親同之於天。有知之來，『常願布施拯濟群生，令吾後世受福無窮。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả diệp ba quốc vương gào viết thấp tùy, kỳ danh tát đồ, trị quốc dĩ chánh, lê thứ vô oán. Vương hữu thái tử, danh tu đại nã, dung nghi quang thế, từ hiếu nan tề, tứ đẳng phổ hộ, ngôn bất thương nhân. Vương hữu nhất tử bảo chi vô lượng, thái tử sự thân đồng chi ư thiên. Hữu tri chi lai, ‘Thường nguyện bố thí chửng tể quần sanh, lệnh ngô hậu thế thọ phúc vô cùng.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 7c28-8a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_002" target="_blank" rel="noopener">CBETA T0152_002</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Kinh Tu-đại-noa.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">14- Kinh Tu-đại-noa.</p>
 <p class="viet">Xưa, vua nước Diệp-ba hiệu là Thấp Tùy, tên là Tát-xà dùng pháp chân chánh trị nước, dân chúng không oán. Nhà vua có vị thái tử tên là Tu-đại-noa, dung mạo tươi sáng hơn đời, lòng nhân đức hiếu khó sánh, luôn đem bốn tâm vô lượng cứu giúp khắp, lời nói không tổn thương người. Vua chỉ có một người con nên vô cùng thương quý.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">Thái tử thờ kính cha như thờ trời. Tới tuổi hiểu biết, thường nguyện bố thí, cứu giúp muôn loài để đời sau được hưởng phước vô cùng. Người ngu không thấy sự biến đổi vô thường, nên cho là có thể bảo tồn được. Kẻ sĩ có trí thấy rõ năm nhà nên hay chuộng bố thí. Chư Phật mười phương, Duyên giác, Bậc Vô Sở Trước, không ai là không khen ngợi: Bố thí là điều quý nhất trên đời. Thái tử liền bố thí cùng khắp, ban cho tất cả các loài. Người muốn xin được ăn mặc, đáp lời cho ngay; kẻ muốn vàng bạc, chân báu xe ngựa, ruộng nhà… xin gì cho nấy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Đây là Kinh Tu-đại-noa. Vua nước Diệp-ba trị nước chân chánh, có thái tử Tu-đại-noa nhân hiếu, thờ cha như thờ trời. Thái tử thường nguyện bố thí cứu giúp muôn loài, vì thấy người ngu không thấy lẽ vô thường mà cứ tưởng của cải giữ được mãi.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 14 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 14 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">布施度無極經此有十一章</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bố thí độ vô cực kinh thử hữu thập nhất chương</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 11b05-b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Tiếng thơm lan xa, bốn biển khen ngợi. Vua cha có con voi trắng sức lực dũng mãnh chống cự một lúc được sáu mươi con voi thường. Nước địch đến gây chiến, voi trắng luôn chiến thắng. Các vua bàn nhau:</p>
+<p class="viet">– Thái tử là bậc Hiền thánh xin gì cũng cho, nên sai tám người Phạm chí đến chỗ thái tử xin con voi trắng ấy. Nếu xin được voi, chúng ta sẽ trọng thưởng cho họ.</p>
+<p class="viet">Đám Phạm chí lãnh mạng đi liền. Họ mặc áo da nai, mang dép, cầm bình, chống gậy, lặn lội trải qua các quận, huyện xa xôi, có hơn ngàn dặm mới đến được nước Diệp-ba. Họ đều chống gậy, đứng một chân, hướng về cửa cung, gọi thị vệ nói:</p>
+<p class="viet">– Ta nghe Thái tử bố thí kẻ nghèo khó, ân nhuần khắp muôn loài nên từ xa lặn lội đến xin cái ta thiếu.</p>
+<p class="viet">Vệ sĩ liền đem sự việc thưa lên. Thái tử nghe xong thì vui mừng, vội vàng ra đón tiếp, như con gặp cha mẹ, cúi đầu sát chân, an ủi, hỏi:</p>
+<p class="viet">– Do đâu mà quý vị khổ nhọc đến thân thể vậy! Muốn cầu xin điều gì mà phải đứng một chân thế?</p>
+<p class="viet">Họ thưa:</p>
+<p class="viet">– Đức sáng của thái tử chiếu khắp tám phương, trên thấu đến trời xanh, dưới xuống tận suối vàng, vòi vọi như Thái sơn, ai mà không khen ngợi, kính ngưỡng. Ngài là con của vua trời, lời nói ra ắt đáng tin tưởng, thường bố thí không trái ý nguyện của mọi người. Nay chúng tôi muốn xin ngài “con voi trắng đi trên hoa sen” tên là La-xà-hòa-đại-đàn.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Tốt lắm! Xin dâng các vị vàng bạc, chân báu, cứ mặc lòng chọn lấy, không nên tự làm khó!</p>
+<p class="viet">Liền ra lệnh người hầu mau chóng trang bị cho voi trắng nào là bành vàng, dàm bạc, rồi dắt đến ngay. Thái tử tay trái nắm dàm voi, tay phải bưng bình vàng rót nước rửa tay các Phạm chí. Các Phạm chí vui mừng, chú nguyện xong họ đều cỡi lên voi, mỉm cười ra đi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thân mạng ta từ xưa đến nay luôn chuyên cần, thọ khổ không lường, nhưng trọn không hề sợ hãi mà trái với lời thề lớn, đem pháp bố thí vì các đệ tử mà thuyết giảng rõ. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q2/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Vua cha có con voi trắng địch nổi sáu mươi con voi thường, nhờ nó mà nước luôn thắng giặc. Các vua thù địch sai tám Phạm chí lặn lội hơn ngàn dặm đến, đứng một chân trước cửa cung xin voi; thái tử vui mừng đón tiếp, trang bị bành vàng dàm bạc, rót nước rửa tay rồi trao voi cho họ.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Tướng quốc, các quan không ai là không buồn bã, cùng nói với nhau:</p>
+<p class="viet">– Con voi ấy sức lực hùng mạnh, nước nhà nhờ nó mà được an ổn. Kẻ địch đến đánh đều bị thua chạy. Nay thái tử đã đem cho nước cừu địch thì ta còn dựa vào đâu?</p>
+<p class="viet">Họ cùng đến yết kiến vua, tâu rõ:</p>
+<p class="viet">– Con voi trắng ấy sức lực có thể quật ngã sáu mươi con voi khác. Đối với nước, nó là của báu chống địch, vậy mà thái tử đem cho kẻ thù. Còn kho tàng trong nước mỗi ngày một rỗng mà thái tử tự ý bố thí không ngừng nghỉ, khoảng vài năm nữa chúng thần e rằng vợ con cả nước ắt sẽ trở thành vật bố thí hết.</p>
+<p class="viet">Nhà vua nghe lời ấy, lặng buồn hồi lâu, rồi nói:</p>
+<p class="viet">– Thái tử ham chuộng đạo Phật, lấy việc cứu giúp kẻ bần cùng, từ bi nuô i dưỡng muôn loài làm đầu các hạnh. Như thế, nếu ta cấm chỉ, hoặc bắt phạt thái tử thì vô đạo.</p>
+<p class="viet">Bá quan đều nói:</p>
+<p class="viet">– Lời dạy thiết tha khuôn phép của đại vương, chúng thần không dám trái, nhưng bắt phạt vì chuyện ngang ngược, chúng thần xin mạnh dạn tâu, cho trục xuất thái tử ra khỏi nước đến nơi đồng ruộng thôn dã khoảng mười năm, để thái tử thẹn mà tự hối lỗi. Đó là ý nguyện của chúng thần.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Tướng quốc và các quan lo nước mất chỗ dựa, tâu vua rằng thái tử đem báu vật cho kẻ thù và bố thí làm kho tàng trống rỗng. Vua buồn, cho rằng ngăn cấm việc cứu giúp kẻ nghèo là vô đạo; bá quan xin đày thái tử ra khỏi nước mười năm.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Nhà vua liền sai sứ giả đến bảo thái tử:</p>
+<p class="viet">– Voi là vật báu của nước, sao lại đem cho kẻ địch? Nhà vua không nỡ phạt tội, vậy hãy mau ra khỏi nước!</p>
+<p class="viet">Sứ giả phụng mạng đến nói như thế. Thái tử đáp:</p>
+<p class="viet">– Không dám trái với mạng trời, nhưng nguyện xin bố thí giúp kẻ nghèo thêm bảy ngày, rồi sẽ ra khói nước, không chút ân hận.</p>
+<p class="viet">Sứ giả về tâu, vua bảo:</p>
+<p class="viet">– Đi mau, ta không cho phép!</p>
+<p class="viet">Sứ giả quay lại nói:</p>
+<p class="viet">– Lệnh vua chẳng cho.</p>
+<p class="viet">Thái tử xin một lần nữa:</p>
+<p class="viet">– Không dám trái mệnh trời, nhưng ta có của riêng, không dám xâm phạm của nước.</p>
+<p class="viet">Sứ giả về tâu lại vua, vua liền cho phép. Thái tử vui vẻ lệnh cho người hầu xem trong nước có ai nghèo thiếu thì khuyên họ đến mau, theo chỗ cầu xin của họ mà thi ân cho hết. Đất nước, quan tước, ruộng nhà, của báu… đều là các thứ mộng ảo, tất cả đều bị hao mòn, hủy diệt.</p>
+<p class="viet">Hàng triệu dân chúng lớn nhỏ vội chạy đến cửa cung. Thái tử đem đồ ăn, thức uống, quần áo, bảy báu và các thứ châu ngọc khác, tất cả đều cho theo chỗ mong muốn của dân chúng. Bố thí xong xuôi, kẻ nghèo đều trở nên giàu.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua sai sứ bảo thái tử ra khỏi nước. Thái tử xin bố thí thêm bảy ngày, bị từ chối, rồi xin dùng của riêng chứ không dám đụng của nước, và vua cho phép. Hàng triệu người đến cửa cung, thái tử cho đồ ăn, áo quần, bảy báu theo ý muốn, đến khi kẻ nghèo đều thành giàu.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Vợ thái tử tên là Man-để, con gái hàng vương giả, nhan sắc xinh đẹp, cả nước không hai, từ đầu đến chân đều mang chuỗi ngọc bảy báu.</p>
+<p class="viet">Thái tử gọi vợ đến hỏi:</p>
+<p class="viet">– Hãy nghe lời ta nói! Đại vương đày ta đến núi Đàn-đặc, thời hạn là mười năm, nàng có biết không?</p>
+<p class="viet">Người vợ cả kinh đứng lên nhìn thái tử, rơi lệ, nói:</p>
+<p class="viet">– Chàng có tội tình gì mà bị trục xuất, phải bỏ đất nước giàu sang đến ở nơi rừng sâu núi thẳm vậy?</p>
+<p class="viet">Thái tử đ p lời vợ:</p>
+<p class="viet">– Vì ta bố thí làm hao tổn tài sản quốc gia, con voi danh tiếng là vật báu để chiến đấu mà ta cũng đem cho kẻ địch, nên vua cùng quần thần giận dữ trục xuất ta.</p>
+<p class="viet">Vợ thái tử liền bày tỏ lời nguyện cho đất nước được giàu thịnh, vua, tôi, cùng hàng triệu dân chúng được sung túc, sống lâu vô cùng. Riêng nàng sẽ lập chí, cùng thái tử vào chốn núi đầm để thành tựu đạo quả với thệ nguyện rộng lớn.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Núi đầm kia là nơi đầy những thứ đáng sợ, hổ lang, thú dữ, rất khó dung thân. Lại còn độc trùng, yêu cây, quái đá, tệ quỷ, sấm chớp, giông bão, gió mưa, mây mù … thật là ghê rợn. Lạnh nóng quá mức, cây cối khó nương, gai gốc, sỏi đá … nàng không kham nổi đâu. Nàng là con của bậc vương giả, sinh ở chốn vinh hoa, lớn lên trong cung cấm, áo quần mịn màng, ăn uống ngon ngọt, nằm thì màn trướng, âm nhạc luôn vui tai, muốn gì được nấy. Nay ở nơi núi đầm, nằm thì gối cỏ, ăn thì hoa trái, không phải ai cũng chịu được, liệu nàng kham nổi chăng?</p>
+<p class="viet">Vợ đáp:</p>
+<p class="viet">– Mịn màng, tốt đẹp, vật báu, trướng màn, ngon ngọt… liệu có ích gì cho mình khi cùng với thái tử phải sinh ly? Lúc vua ra đi, dùng cờ làm hiệu, lửa lấy khói làm hiệu, vợ lấy chồng làm hiệu. Thiếp nay cậy nhờ thái tử như con trẻ nương dựa mẹ cha. Lúc thái tử còn ở trong nước bố thí khắp nơi, thiếp luôn đồng tình, nay chàng sẽ trải hiểm nguy mà thiếp thì ở lại giữ lấy vinh hoa, há còn là nhân đạo sao! Hoặc giả có kẻ đến xin, mà thiếp không còn thấy thái tử đâu thì lòng thiếp thương nhớ không nguôi, ắt là phải chết; chứ không còn nghi ngờ gì nữa.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Nếu người nước xa đến xin vợ con, ta thì không trái ý cầu xin của họ, còn nàng thì vì tình quyến luyến mà không chịu, hóa ra trái với đạo bố thí làm dứt tuyệt ân lớn lao đã từng thấm nhuần khắp, hủy hoại trách nhiệm nặng nề của ta.</p>
+<p class="viet">Vợ thưa:</p>
+<p class="viet">– Sự bố thí của thái tử thật là hiếm thấy trên đời! Nên quyết thành tựu lời thệ nguyện lớn chớ có mệt mỏi. Trăm ngàn kiếp không ai như chàng, luôn tiếp nối và phát huy trách nhiệm nặng nề của Phật, thiếp chẳng dám trái ý.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Tốt.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử báo cho vợ là Man-để việc bị đày lên núi Đàn-đặc mười năm vì bố thí voi và của nước. Thái tử kể những hiểm nguy nơi núi rừng, nhưng nàng nguyện cùng đi, ví mình nương chồng như cờ làm hiệu cho vua. Thái tử nói trước rằng nếu có người đến xin vợ con thì mình sẽ không trái ý; nàng chấp nhận và tán thán chí bố thí ấy.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Bèn đem vợ con đến từ biệt mẹ, cúi đầu sát đất, xót xa từ tạ:</p>
+<p class="viet">– Xin mẹ đừng lo nghĩ về chúng con, hãy giữ gìn vóc ngọc, việc nước có gì xin mẹ nhiều phen dùng tâm Từ can gián, không nên để triều đình mặc sức làm oan uổng muôn dân. Phải nhẫn chịu điều không thể nhẫn, nhẫn được là quý.</p>
+<p class="viet">Người mẹ nghe lời từ biệt, quay lại nói với kẻ hầu:</p>
+<p class="viet">– Thân ta như đá, lòng như thép cứng. Nay có một đứa con mà bị đuổi đi, lòng ta sao nỡ? Khi chưa có con thì kết nguyện cầu tự, những ngày mang thai thì như cây ngậm hoa, đợi ngày nở nhụy. Trời không cướp lời thệ ước nên cho ta có con, nuôi đến lúc trưởng thành mà nay phải sinh ly sao?</p>
+<p class="viet">Các phu nhân, phi tần, hầ u thiếp… những người vốn ganh ghét thì vui mừng ra mặt, chẳng còn kính nể. Thái tử và vợ con cúi đầu lạy mẹ rồi lui ra. Trong cung, người lớn kẻ nhỏ ai ai cũng nghẹn ngào. Thái tử ra cửa thành cùng với trăm quan và dân chúng buồn bã nói lời từ biệt rồi tất cả đều đi ra khỏi thành. Mọi người không ai là không trộm nghĩ:</p>
+<p class="viet">– Thái tử là Thánh linh của đất nước, là thứ tôn quý nhất trong các vật báu, sao cha mẹ ngài đành lòng trục xuất?</p>
+<p class="viet">Thái tử ngồi ở ngoài thành, cảm tạ những người tiễn đưa, bảo họ trở về nhà. Dân chúng đều bái phục, ai cũng thương xót. Có người lăn ra đất kêu trời, âm thanh vang động cả nước.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử dắt vợ con từ biệt mẹ, khuyên mẹ giữ gìn và dùng tâm Từ can gián việc nước. Hoàng hậu đau xót than thân như đá, lòng như thép; người trong cung nghẹn ngào, dân chúng tiễn đưa ra ngoài thành, có người lăn ra đất kêu trời.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Thái tử cùng vợ con lên đường. Khi biết mình đã cách xa đất nước, thì cả nhà tạm ngồi nghỉ dưới một bóng cây. Có một Phạm chí từ xa đến xin, thái tử liền cởi chiếc áo quý nơi thân mình và các châu ngọc của vợ cho hết, rồ i bảo vợ con lên xe tự tay mình cầm cương. Vừa sắp lên đường, thì có một Phạm chí đến xin con ngựa, Thái tử bèn tháo ngựa ra cho, rồi tự mình kéo xe ra đi. Lại gặp Phạm chí khác đến xin chiếc xe, thái tử liền dìu vợ con xuống xe, lấy xe cho kẻ ấy. Xe ngựa, áo quần, châu báu trên người và các vật khác đều đã cho hết không còn gì. Thái tử bèn bảo vợ bế con gái, còn mình thì bồng con trai ra đi. Khi còn ở trong nước, bố thí cho kẻ khác voi quý, châu báu, xe ngựa… đến nỗi bị đuổi ra khỏi nước lưu đày mà chưa hề giận dữ, hối hận, lòng vẫn luôn hòa hợp vui vẻ đi vào núi.</p>
+<p class="viet">Trải qua hai mươi mốt ngày mới đến được núi Đàn-đặc. Thái tử thấy trong núi cây cối sum sê, suối chảy nước trong, trái ngọt đầy dẫy, le le, nhạn, uyên ương… dạo chơi đây đó, hàng trăm loài chim ríu rít hòa nhau vui hót. Thái tử thấy thế, gọi vợ bảo:</p>
+<p class="viet">– Nàng xem núi ấy cây cối rợp trời, ít có gẫy đổ, chim bầy kêu hót giọng thật dễ thương, nơi nơi đều có suối chảy, hoa quả rất nhiều, có thể dùng làm đồ ăn thức uống, chỉ lấy đạo làm sự nghiệp, không nên trái với thệ nguyện.</p>
+<p class="viet">Trong núi các đạo sĩ đều giữ vững tiết tháo, hiếu học.</p>
+<p class="viet">Có một đạo sĩ tên là A-châu-đà, ở lâu trong núi, đạo đức thâm diệu cao xa. Thái tử cùng vợ con tìm đến đảnh lễ, rồi chắp tay đứng, hướng về đạo sĩ, thưa:</p>
+<p class="viet">– Tôi đem vợ con đến đây học đạo, cúi xin ngài rủ lòng Từ rộng lớn dạy bảo cho chí nguyện tôi được thành tựu.</p>
+<p class="viet">Đạo sĩ chỉ dạy gì thái tử đều nghe theo. Rồi lấy cây cỏ làm nhà, y phục sơ sài, ăn trái cây, uống nước suối. Đứa con trai tên là Da-lợi mặc áo cỏ nhỏ, thường theo bên cha, bé gái tên là Kế-noa-diên mặc áo da nai theo mẹ ra vào. Ở trong núi qua một đêm thì trời làm cho nước suối tăng thêm vị ngọt, sinh nhiều cây thuốc quý, quả ngon đầy cành.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Dọc đường thái tử bố thí cả áo quý và châu ngọc của vợ. Sau hai mươi mốt ngày đến núi Đàn-đặc cây cối sum suê, suối trong, chim hót; thái tử đảnh lễ đạo sĩ A-châu-đà xin học đạo, cả nhà sống bằng nhà cỏ, áo sơ sài, ăn trái cây, uống nước suối.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Về sau, có ông Phạm chí già nghèo, ở huyện Cưu-lưu, vợ ông tuy nhiều tuổi nhưng nhan sắc đoan chánh, thường mang bình đi lấy nước, hôm ấy, gặp một người trẻ tuổi ngăn lại, đùa cợt:</p>
+<p class="viet">– Bà sống nghèo khổ vậy thì lấy gì để nuôi thân? Tham chi tài sản của lão già ấy mà theo sống với hắn? Lão già ấy học đạo sai đúng không thông, thời gian giáo hóa khó mong thành được, một người ngu si điếc lác mà bà còn tham gì ở đấy? Hình dáng thì vừa xấu vừa đen, mũi thì méo lệch, thân thể thì quắt queo, mặt nhăn nhúm, môi vễu ra, nói năng lắp bắp, hai mắt lại xanh giống như mắt quỷ… toàn thân không chỗ nào đẹp, ai mà chẳng gớm ghiếc! Bà làm vợ hắn không thấy xấu hổ, chán ngấy sao?</p>
+<p class="viet">Người vợ nghe lời chê bai ấy bèn rơi nước mắt, nói:</p>
+<p class="viet">– Tôi thấy ông ấy tóc bạc phơ như sương phủ cây, sớm hiện chiều tan, lòng mong cho ông ta sớm chết nhưng chưa được toại nguyện. Không như thế thì làm gì?</p>
+<p class="viet">Bà trở về nhà kể lại việc trên với chồng, rồi nói:</p>
+<p class="viet">– Ông phải có tôi tớ để sai bảo, tôi không đi lấy nước nữa đâu. Nếu gặp chuyện như hôm nay thì tôi bỏ ông thôi.</p>
+<p class="viet">Người chồng bảo:</p>
+<p class="viet">– Tôi nghèo lấy đâu ra tôi tớ để sai khiến?</p>
+<p class="viet">Người vợ nói:</p>
+<p class="viet">– Tôi nghe có bậc Thượng sĩ bố thí tên là Tu-đại-noa, vì lòng Từ rộng lớn cứu giúp mọi người làm hao tổn của cải quốc gia, nên vua cùng quần thần đày vào trong núi. Vị ấy có hai người con, nếu ông xin thì sẽ cho ngay.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Ở huyện Cưu-lưu, vợ trẻ của một lão Phạm chí nghèo bị người chê cười khi đi lấy nước, về đòi chồng phải có tôi tớ, nếu không sẽ bỏ đi. Bà nói thái tử Tu-đại-noa có hai người con, xin là được.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Người vợ nói nhiều lần, vì thương vợ nên khó trái ý, ông ta liền nghe theo lời vợ tìm đến nước Diệp-ba, tới thẳng cửa cung, nói:</p>
+<p class="viet">– Thái tử được bình an chăng?</p>
+<p class="viet">Vệ sĩ tâu lên, vua nghe lời ấy thì nghẹn ngào, nước mắt chan hòa, hồi lâu mới nói:</p>
+<p class="viet">– Thái tử bị đuổi đi cũng chỉ vì bọn này, mà nay lại đến nữa sao?</p>
+<p class="viet">Vua cho người gọi đến, an ủi rồi hỏi hắn tới làm gì?</p>
+<p class="viet">Phạm chí thưa:</p>
+<p class="viet">– Tiếng thơm của thái tử thấm nhuần khắp, xa gần đều ca ngợi, nên tôi từ xa tìm tới đây để nương nhờ, mong được sống tiếp.</p>
+<p class="viet">Vua bảo:</p>
+<p class="viet">– Châu báu của thái tử bố thí hết sạch rồi, nay đang ở trong núi sâu, ăn mặc còn không đủ, lấy gì bố thí cho ông?</p>
+<p class="viet">Lão thưa:</p>
+<p class="viet">– Đức mầu của thái tử lồng lộng, dù xa xôi cũng hết sức ngưỡng mộ, huống chi được nhìn thấy dung quang, thì dù mất mạng cũng không hối hận.</p>
+<p class="viet">Vua sai người chỉ cho lão đường tắt. Trên đường đi gặp người thợ săn, lão hỏi:</p>
+<p class="viet">– Ông từng trải qua nhiều núi, có gặp thái tử chăng?</p>
+<p class="viet">Người thợ săn vốn biết thái tử bị trục xuất là vì bọn này, nên nổi giận mắng:</p>
+<p class="viet">– Ta chém đầu ngươi đấy; chớ hỏi thái tử làm chi?</p>
+<p class="viet">Phạm chí vừa xấu hổ vừa rồi sợ hãi, nghĩ: “Ta ắt bị tên này giết mất”. Rồi lão quyền biến, nói dối với người thợ săn:</p>
+<p class="viet">– Vua và quần thần sai tôi đi gọi thái tử về lại nước để làm vua.</p>
+<p class="viet">Người thợ săn đá p:</p>
+<p class="viet">– Tốt 1ắm.</p>
+<p class="viet">Rồi vui vẻ chỉ chỗ ở của tháỉ tử. Lão từ xa trong thấy một mái nhà nhỏ, thái tử cũng thấy lão đi đến. Hai đứa bé thấy lão Phạm chí này thì trong lòng kinh sợ, anh em bàn với nhau:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Lão Phạm chí đến cửa cung nước Diệp-ba; vua nghẹn ngào vì thái tử bị đày cũng chỉ vì những người như vậy, nhưng vẫn cho người chỉ đường. Gặp người thợ săn nổi giận định chém, lão nói dối là đi gọi thái tử về làm vua, nên được chỉ đến chỗ thái tử.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">– Cha ta vốn ưa bố thí, mà nay ông này tìm đến của cải lại không còn gì, ắt cha đem anh em mình cho ông ấy chăng!</p>
+<p class="viet">Chúng bèn dắt tay nhau chạy trốn. Có sẵn hố do mẹ đào từ trước có thể dung thân được, hai đứa bèn vào trong đó, lấy củi phủ lên, cùng dặn nhau:</p>
+<p class="viet">– Cha có gọi thì đừng lên tiếng.</p>
+<p class="viet">Thái tử hỏi thăm lão ta và mời ngồi trước mình, lấy trái cây, nước uống bày trước mặt. Ăn quả, uống nước xong, thái tử an ủi ông ấy:</p>
+<p class="viet">– Trải qua đường xa chắc ông mệt mỏi lắm?</p>
+<p class="viet">Lão đáp:</p>
+<p class="viet">– Tôi từ xa đến, toàn thân đau nhức và rất đói khát, đức thơm của thái tử lan tỏa khắp, nơi nơi đều ca tụng, lồng lộng chiếu xa như Thái sơn, Thiên thần, Địa kỳ, ai mà không vui mừng. Vì thế nên nay từ xa đến, tìm chỗ nương cho sự nghèo cùng, ngõ hầu kéo dài mạng sống nhỏ nhoi.</p>
+<p class="viet">Thái tử áy náy đáp:</p>
+<p class="viet">– Tôi không tiếc với ông gì cả, nhưng của cải đều hết rồi.</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">– Có thể đem hai đứa trẻ cấp dưỡng cho già này.</p>
+<p class="viet">Thái tử đáp:</p>
+<p class="viet">– Ông từ xa đến đây xin hai đứa trẻ, ắt không trái ý.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai đứa trẻ đoán cha sẽ đem mình cho ông lão, nên trốn vào hố mẹ đào sẵn và phủ củi lên. Thái tử mời lão ăn trái uống nước; lão xin hai đứa trẻ để cấp dưỡng tuổi già, và thái tử nhận lời.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Thái tử lớn tiếng gọi con. Anh em chúng sợ quá nên nói với nhau:</p>
+<p class="viet">– Cha ta gọi tìm, ắt là đem cho quỷ đấy!</p>
+<p class="viet">Chúng trái lệnh không lên tiếng. Biết chúng ẩn núp trong hố kia, thái tử bèn giở củi ra thấy chúng. Hai đứa trẻ vội chạy ra ôm 1ấy cha, run bần bật, khóc lóc. Chúng vừa nức nở vừa nói:</p>
+<p class="viet">– Đó là quỷ chứ không phải Phạm chí đâu. Con mấy lần thấy Phạm chí rồi, nhưng chưa thấy thứ người nào mặt mày như vậy cả. Cha đừng đem chúng con cho quỷ ăn thịt. Mẹ ơi! Sao mẹ hái quả về chậm thế, hôm nay nhất định là bị quỷ nuốt rồi. Mẹ về tìm con, như trâu mẹ tìm trâu nghé, thương xót chạy như điên dại, nhất định cha sẽ hối hận cho mà xem.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Ta từ lúc làm chuyện bố thí, chưa hề có chút hối hận. Cha đã hứa rồi, các con không được trái lời.</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">– Ngài đã lấy lòng Từ rộng khắp mà cho tôi, nếu để mẹ các cháu về ắt làm hỏng ân lớn của ngài, mà cũng trái với bản nguyện của tôi, chi bằng sớm đem đi thì hơn.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Ông cầu xin trẻ nên từ xa tìm đến, tôi nhất định không dám trái, vậy hãy mau đi đi.</p>
+<p class="viet">Rồi thái tử tay phải rót nước rửa tay cho Phạm chí, tay trái dắt con giao cho lão ta.</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">– Tôi già yếu, nếu hai trẻ chạy trốn về nơi chỗ mẹ chúng thì tôi làm sao bắt được? Thái tử rộng cho xin hãy trói chúng lại rồi mới trao cho tôi.</p>
+<p class="viet">Thái tử giữ hai con để cho Phạm chí trói lại, tự tay nắm mối dây, hai đứa trẻ lăn ra đất, vật vã trước mặt cha, nức nở gào kêu mẹ:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử gọi con, giở củi lên thấy chúng; hai đứa ôm cha khóc, nói đó là quỷ chứ không phải Phạm chí. Thái tử nói mình bố thí chưa từng hối hận và đã hứa rồi; theo lời lão sợ mẹ chúng về sẽ cản trở, thái tử rót nước rửa tay trao con, để lão trói chúng lại.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">– Thiên thần địa kỳ, các Thần núi rừng, xin hãy một lượt thúc gọi lòng dạ mẹ con: “Hai trẻ đã bị đem cho người rồi, phải mau bỏ việc hái hoa quả kia để được một lần gặp gỡ!”</p>
+<p class="viet">Ai oán cảm động cả trời đất, thần núi xót thương tạo nên tiếng vang như sấm động. Người mẹ lúc này đang hái trái, thấy lòng bỗng nôn nao, ngước nhìn trời xanh không thấy mây mưa, mắt bên phải máy động, nách bên trái ngứa ngáy, hai vú sữa chảy ra liên tục. Người mẹ nghĩ: “Điều này lạ quá! Ta còn hái quả làm chi, phải mau trở về xem thử con ta có chuyện gì chăng?”</p>
+<p class="viet">Rồi bà bỏ việc hái quả, vội vàng quay về, bàng hoàng như cuồng dại. Đế Thích nghĩ: “Bồ-tát chí cao cả, muốn hoàn thành trách nhiệm nặng nề của lời thệ nguyện sâu rộng ấy, nếu vợ về đến thì sẽ hủy hoại chí cao kia”. Bèn hóa ra sư tử ngồi lù lù ngang giữa đường đi. Người vợ nói:</p>
+<p class="viet">– Ngươi là chúa trong loà i thú, ta cũng là con vua của loài người, đều ở trong núi này. Ta có hai đứa con hãy còn thơ dại, sáng giờ chưa ă gì đang mong ta về</p>
+<p class="viet">Sư tử tránh đi, người vợ lên đường. Rồi trời lại hóa cọp… đợi cho Phạm chi đi xa rồi mới chịu lui. Người vợ trở về, thấy thái tử ngồi một mình, nàng buồn bã, sợ hãi hỏi:</p>
+<p class="viet">– Con ta đâu rồi mà chàng ngồi một mình? Hai con thường ngóng trông thần thiếp hái quả về là chạy a vào người thiếp, nằm lăn ra đất, rồi lại đứng dậy, nhảy nhót vui cười nói rằng mẹ đã về, con đói được no! Nay sao không thấy chúng, hay đã đem cho người nào rồi? Khi thiếp ngồi thì con đứng, đứa bên phải, đứa bên trái, thấy mình thiếp lấm bụi chúng tranh nhau phủi sạch. Nay con không thấy lại chỗ mẹ, cũng chẳng thấy đâu cả, hay chàng đã đem cho ai sao? Hãy mau nói ra cho thiếp biết. Cầu cúng trời đất, thật tình khó nói, chàng cho cả đến con hiền nối dõi! Nay đồ chơi của con, nào voi ngựa, trâu, heo… bằng đất và các vật khác ngổn ngang trên mặt đất này, thấy mà thương tâm, thiếp đến phát cuồng mất. Chàng đã đem con làm mồi cho cọp, sói, quỷ quái, đạo tặc nuốt rồi sao? Hãy mau cởi mở gút mắc này, nếu không thiếp chẳng thể sống nổi!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai đứa trẻ lăn ra đất gọi thiên thần, thần núi báo cho mẹ, tiếng ai oán vang như sấm. Người mẹ đang hái trái thấy điềm lạ, vội quay về; Đế Thích sợ bà làm hỏng chí nguyện của Bồ-tát nên hóa sư tử, rồi hóa cọp chặn đường cho đến khi lão đi xa. Về đến nơi, bà thấy thái tử ngồi một mình và hỏi con đâu.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Thái tử hồi lâu mới lên tiếng:</p>
+<p class="viet">– Có một Phạm chí từ xa đến xin hai con. ông ta nói là tuổi già sức yếu muốn có người giúp đỡ nên tôi đem chúng cho ông ấy rồi.</p>
+<p class="viet">Người vợ nghe nói thế, xúc động lăn ra đất, vật vã, khóc thương, nước mắt đầm đìa, nói:</p>
+<p class="viet">– Thật đúng như ta đã thấy trong giấc mộng. Một đêm thiếp nằm mơ thấy một Phạm chí già nghèo túng, quẫn bách đến cắt hai vú của thiếp rồi mang chạy đi mất. Thì ra chính là chuyện hôm nay đây!</p>
+<p class="viet">Rồi bà khóc lóc kêu trời, vang động cả một vùng núi:</p>
+<p class="viet">– Con ta đã như thế, biết đâu mà tìm!</p>
+<p class="viet">Thái tử thấy vợ buồn thương quá thảm thiết bèn gọi, bảo:</p>
+<p class="viet">– Ta vốn cùng nàng đã thề tuân giữ nẻo hiếu cao rộng, chí ta theo đạo lớn cứu giúp chúng sinh, nên họ xin gì ta cho nấy. Lời thề đã rõ ràng, mà nay sao nàng quá buồn thương làm loạn tâm ta?</p>
+<p class="viet">Vợ nói:</p>
+<p class="viet">– Thái tử cầu đạo, phải khó nhọc đến thế sao! Phàm kẻ sĩ sống nơi gia đình, đều quý trọng vợ con, ai ai cũng vậy. Huống chi là bậc được mọi người tôn kính. Rồi nguyện: “Xin cho cầu gì được nấy như Bậc Nhất Thiết Trí”.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử cho biết đã đem hai con cho Phạm chí; nàng vật vã khóc, nhớ giấc mộng thấy một Phạm chí cắt hai vú mình mang đi. Thái tử nhắc lời thề cùng theo đạo lớn, ai xin gì cho nấy; nàng than cầu đạo khó nhọc đến thế, rồi nguyện cho chồng cầu gì được nấy như Bậc Nhất Thiết Trí.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Đế Thích và chư Thiên cùng bàn với nhau:</p>
+<p class="viet">– Đạo bố thí của thái tử rộng lớn vô cùng, chúng ta nên thử thách đến vợ, xem lòng ngài thế nào?</p>
+<p class="viet">Rồi Đế Thích hóa thành vị Phạm chí đến trước thái tử thưa:</p>
+<p class="viet">– Nghe ngài mang lòng nhân từ như trời đất, tế độ khắp quần sinh, bố thí không trái ý người xin, nên đến nhờ cậy. Đức hiền trinh của vợ ngài thơm tỏa lan xa nên tôi đến xin bà, chắc ngài chịu cho chứ?</p>
+<p class="viet">Thái tử đáp:</p>
+<p class="viet">– Rất tốt.</p>
+<p class="viet">Rồi thái tử tay phải rót nước rửa tay cho Phạm chí, tay trái dắt vợ. Khi vừa muốn trao cho ông ấy thì chư Thiên ca ngợi, không ai là không khen hay. Trời đất bỗng nhiên chấn động mạnh, người quỷ đều kinh hãi. Phạm chí nói:</p>
+<p class="viet">– Thôi ta không nhận đâu.</p>
+<p class="viet">Thái tử hỏi:</p>
+<p class="viet">– Người vợ này há có gì xấu sao? Mọi cái xấu của đàn bà người này đều không có, còn về lễ nghĩa của phái nữ thì người này đứng đầu, đầy đủ. Hơn nữa, vua cha nàng chỉ có một người con gái này thôi. Nàng đã hết lòng theo lễ thờ chồng, không nề hà chuyện lầm than khổ cực. Ăn mặc thú vui, không hề đòi hỏi ngon đẹp; siêng năng khỏe khoắn, nhan sắc hơn người. Ông nên nhận cho tôi vui lòng, đó là cách tốt nhất để dứt mọi bận lo về sau.</p>
+<p class="viet">Phạm chí nói:</p>
+<p class="viet">– Vợ ngài hiền đức đúng như lời vừa nói, tôi xin kính nhận lấy, rồi đem gởi lại cho ngài không được đem cho người khác.</p>
+<p class="viet">Rồi trời lại nói tiếp:</p>
+<p class="viet">– Ta là trời Đế Thích, không phải là người thế tục, đến là để thử thách ngài. Ngài chuộng trí tuệ giác ngộ của Phật, hình bóng phép tắc ấy khó ai sánh .được. Nay ngài muốn nguyện gì, cứ mặc sức xin, sẽ được như ý.</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">– Tôi nguyện được giàu lớn, thường ưa bố thí, không hề tham lam hơn cả hiện nay. Xin khiến phụ vương tôi và quần thần, dân chúng trong nước nghĩ đến việc gặp nhau.</p>
+<p class="viet">Trời Đế Thích nói:</p>
+<p class="viet">– Tốt.</p>
+<p class="viet">Ngay khi đó liền biến mất.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Đế Thích hóa Phạm chí đến xin vợ thái tử để thử, và thái tử rót nước rửa tay dắt vợ trao đi, trời đất chấn động. Phạm chí nhận rồi gửi lại, không cho đem cho ai khác, và tự nhận là Đế Thích, bảo thái tử muốn nguyện gì cứ xin. Thái tử nguyện được giàu lớn để thường bố thí, và nguyện vua cha cùng dân chúng nghĩ đến việc gặp lại mình.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Nói về lão Phạm chí xin được hai đưa trẻ kia, mừng được như ý nên đi không biết mệt, lôi dẫn hai trẻ vì sắp được thỏa ước nguyện sai khiến. Hai đứa trẻ này vốn con cháu hàng vương giả, giàu sướng tự do, nay phải rời cha mẹ, bị dây trói buộc, khắp mình thương tích, thường khóc gọi mẹ, nhưng sợ đòn roi nên phải chạy theo lão già. Nhân lúc Phạm chí ngủ, hai trẻ bèn chạy trốn, tự ngâm mình trong ao, lấy lá sen cỏ nhược phủ lên, trùng nước bám đầy nơi thân. Phạm chí tỉnh dậy đi tìm được hai trẻ, dùng gậy đánh chúng dọc ngang khắp thân thể, máu chảy đỏ đất. Thiên thần thương xót nên mở dây, trị lành thương tích, làm ra quả ngọt, khiến đất trên đường đi mềm mại, anh em hái quả trao cho nhau ăn, cùng bảo:</p>
+<p class="viet">– Vị ngọt trái này khác nào trái trong vườn vua, đất đây mềm mại giống như nệm bông của vua.</p>
+<p class="viet">Anh em ôm nhau ngước lên trời gọi mẹ, khóc than nước mắt ướt cả thân mình. Chỗ Phạm chí đi thì đất ấy gập gềnh, đầy những sỏi đá gai góc… thân và chân hắn giẫm phải, gây lở lói đau đớn. Còn nếu thấy trái cây thì toàn là đắng hoặc cay. Phạm chí trở nên gầy ốm, da bọc lấy xương, còn hai đứa trẻ thì da dẻ hồng hào, nhan sắc trở lại như trước. Khi về tới nhà, Phạm chí hí hửng nói với vợ:</p>
+<p class="viet">– Ta vì nàng xin được hai đứa nô tỳ, từ đây tha hồ sai khiến.</p>
+<p class="viet">Người vợ nhìn bọn trẻ, nói:</p>
+<p class="viet">– Nô tỳ không phải thế! Hai đứa trẻ này đoan chánh, chân tay mềm mại, không làm được việc nặng nhọc, mau đem ra chợ bán đi rồi mua lại đứa khác để sai bảo.</p>
+<p class="viet">Lại bị vợ sai khiến, lão định sang nước khác để bán hai đứa trẻ. Nhưng trời làm lộn đường, mới trở lại nước cũ. Dân chúng nhận biết ngay, đều nói:</p>
+<p class="viet">– Đó là con của thái tử, cháu của đại vương đấy.</p>
+<p class="viet">Họ nghẹn ngào chạy đến cửa cung tâu lên. Vua cho gọi Phạm chí đem hai trẻ vào cung. Cung nhân lớn nhỏ ai ai cũng sục sùi. Nhà vua gọi chúng lại muốn bồng, hai trẻ không đến, Nhà vua hỏi tại sao? Đứa trẻ trai thưa:</p>
+<p class="viet">– Xưa là cháu vua, nay là nô tỳ. Kẻ nô tỳ hạ tiện sao dám ngồi trên gối vua được?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Lão Phạm chí dẫn hai trẻ đi, chúng khóc gọi mẹ, còn lão đi trên sỏi gai đau đớn. Vợ lão chê hai trẻ mềm yếu, bảo đem bán; lão định sang nước khác nhưng trời làm lạc đường về nước cũ, dân nhận ra cháu vua và đưa vào cung. Vua muốn bồng, đứa con trai nói nay mình là nô tỳ, không dám ngồi trên gối vua.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Vua hỏi Phạm chí:</p>
+<p class="viet">– Ngươi hãy nói rõ, do đâu mà có hai đứa trẻ này?</p>
+<p class="viet">Phạm chí cứ như sự việc cũ trình bày. Nhà vua hỏi:</p>
+<p class="viet">– Bán trẻ được bao nhiêu tiền?</p>
+<p class="viet">Phạm chí chưa kịp đáp thì đứa cháu trai đã vội cất tiếng nói:</p>
+<p class="viet">– Con trai giá một ngàn đồng bạc, trâu đực một trăm con. Con gái thì giá hai ngàn đồng vàng, trâu cái hai trăm con.</p>
+<p class="viet">Nhà vua hỏi:</p>
+<p class="viet">– Con trai lớn hơn mà giá thấp, con gái nhỏ hơn mà giá cao, vì duyên cớ gì vậy?</p>
+<p class="viet">Đứa bé đáp:</p>
+<p class="viet">– Thái tử vừa là bậc Thánh vừa có lòng nhân từ, bố thí thấm nhuần khắp cả trời đất, thiên hạ vui mừng, nhờ cậy y như con trẻ nương vào cha mẹ. Ông ấy đã đạt được nẻo sáng chói tốt đẹp cho thiên hạ mà bị lưu đày nơi núi đầm xa xôi, làm bạn với cọp sói, độc trùng, ăn trái cây, mặc áo cỏ, mưa gió sấm sét luôn đe dọa con người, quả là thứ tệ mạt cùng loại với cỏ rác! Nhìn thấy sự ruồng bỏ nà đủ bi t con tra gi thấp. Cò con gá củ a thứ dân có chút nhan sắc thì được đem vào cung, nằm thì đệm lông, đắp thì trướng báu, mặc thì áo quần nổi tiếng trong thiên hạ, ăn đều là những món của thiên hạ cống dâng. Xem đó thì biết con gái đắt giá hơn.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">– Trẻ con mới tám tuổi mà đã có cách lý luận của bậc cao sĩ, huống chi là cha nó!</p>
+<p class="viet">Cung nhân lớn nhỏ nghe cháu vua nói lời bóng gió như vậy, không ai mà không thương xót. Phạm chí nói:</p>
+<p class="viet">– Tôi xin bán bọn trẻ giá một ngàn đồng bạc, trâu đực trâu cái mỗi thứ một trăm con. Đúng như vậy thì tốt, bằng không thì thôi.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">– Được.</p>
+<p class="viet">Rồi vua liền ban cho đủ số đó. Phạm chí lui ra. Vua ẵm hai cháu đặt lên gối mình rồi hỏi:</p>
+<p class="viet">– Lúc trước cháu không đến đây, sao bây giờ đến mau vậy?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua hỏi giá bán, đứa con trai nói con trai giá thấp, con gái giá cao, và giải thích bằng lời bóng gió rằng cha nó bị lưu đày dù đem phúc cho thiên hạ. Vua khen đứa trẻ tám tuổi mà biết lý luận như bậc cao sĩ, trả đủ tiền và trâu cho lão, rồi ẵm hai cháu lên gối.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Thưa:</p>
+<p class="viet">– Lúc trước cháu là nô tỳ, còn bây giờ là cháu vua.</p>
+<p class="viet">Vua hỏi:</p>
+<p class="viet">– Cha cháu ở trong núi tự kiếm ăn ra sao?</p>
+<p class="viet">Hai trẻ đáp:</p>
+<p class="viet">– Tự sống được là nhờ rau cỏ và trái cây. Ngày ngày vui với muông thú, chim chóc, lòng không vướng bận chút buồn lo.</p>
+<p class="viet">Nhà vua sai sứ đi đón thái tử về. Sứ giả lên đường.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai đứa trẻ nói nay chúng là cháu vua nên mới đến, và kể cha sống bằng rau cỏ, trái cây, vui với muông chim, không vướng buồn lo. Vua sai sứ đi đón thái tử về.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Bấy giờ trong núi cây cối đều cúi xuống ngẩng lên, co duỗi tợ như quỳ lại làm lễ. Hàng trăm loài chim hót bi ai làm cảm động lò ng người. Thái tử nói:</p>
+<p class="viet">– Điềm ứng gì đây?</p>
+<p class="viet">Người vợ nằm dưới đất nói:</p>
+<p class="viet">– Lòng của phụ vương đã cởi mở, cho sứ đến đón chúng ta về! Thần đất rất vui, nên khởi lên điềm như thế.</p>
+<p class="viet">Từ khi mất con, vợ thái tử cứ nằm mãi dưới đất. Khi sứ giả đến, mới đứng dậy bái mệnh vua. Sứ giả nói:</p>
+<p class="viet">– Vua cùng hoàng hậu bỏ ăn, nuốt lệ, thân mạng ngày một suy yếu, nhớ trông mong gặp thái tử.</p>
+<p class="viet">Thái tử quay người nhìn khắp bốn phía, quyến luyến cảnh cây cối suối nước nơi núi rừng, gạt nước mắt mà bước lên xe.</p>
+<p class="viet">Từ lúc sứ giả ra đi, cả nước vui mừng, quét dọn đường sá sạch sẽ, treo sẵn trướng màn, đốt hương, tung hô, tấu kỷ nhạc, giăng treo cờ đẹp lọng quý… Cả nước kéo nhau đi chúc thọ đông nhiều vô kể. Thái tử vào thành dập đầu tạ lỗi, rồi lui ra an ủi hỏi han mọi người. Nhà vua lại đem kho báu của nước giao cho thái tử, khuyến khích ngài bố thí. Dân chúng nghèo khó của các nước láng giềng đầu đuôi quy thuận như các dòng sông đổ về biển cả. Những thù oán cũ đều tiêu tan, thảy đến triều bái dưng biểu xưng thần, vâng lệnh hiến cống. Giặc cướp chuộng nhân từ, trộm cắp đua nhau bố thí, đao binh cất vào kho, nhà tù được dẹp bỏ, muôn loài mãi an lạc, mười phương đều khen ngợi tích đức không ngừng, nên đạt được đạo Chánh chân vô sở trước của Như Lai, là đạo Chánh giác tối thượng, một mình qua lại ba cõi, làm vua của các bậc Thánh.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Cây cối trong núi cúi ngẩng như làm lễ, chim hót bi ai; người vợ nói đó là điềm vua cha đã cởi lòng. Sứ giả đến báo vua và hoàng hậu nhớ thái tử; thái tử quyến luyến núi rừng rồi lên xe, cả nước quét đường, treo cờ, đốt hương đón thái tử vào thành.
+
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14</div><div class="kinh-body">
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">– Ta nhận lấy trách nhiệm nặng nề của chư Phật, thề cứu giúp muôn loài, tuy phải chịu nhiều cực khổ, nay mới làm bậc tôn quý, dứt mọi sự ngăn che.</p>
+<p class="viet">Thái tử sau khi chết sinh lên cõi trời Đâu-suất. Từ cõi ấy, hạ sinh nơi cung vua Bạch Tịnh, nay là thân ta. Còn phụ vương lúc đó là A-nan, người vợ nay là Câu-di, con trai là La-vân, con gái là mẹ của A-la-hán Châu Trì, trời Đế Thích là Đức Di-lặc, thợ săn là Ưu-đà-da, đạo sĩ A-châu-đà là Đại Ca-diếp, người Phạm chí bán trẻ con là Điều-đạt, vợ Phạm chí ấy nay là vợ của Điều-đạt, tên là Chiên-già.</p>
+<p class="viet">Thân mạng ta từ xưa đến nay luôn chuyên cần, thọ khổ không lường, nhưng trọn không hề sợ hãi mà trái với lời thề lớn, đem pháp bố thí vì các đệ tử mà thuyết giảng rõ.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 2, chuyện 14; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy Ngài nhận trách nhiệm của chư Phật, thề cứu muôn loài, chịu nhiều khổ mới thành bậc tôn quý. Thái tử sau sinh lên cõi trời Đâu-suất, rồi hạ sinh nơi cung vua Bạch Tịnh; Ngài nhận diện các nhân vật như vợ là Câu-di, con trai là La-vân. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -318,4 +630,3 @@ Chuyện bố thí gây tranh luận nhất trong văn học Phật giáo; nên 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 2, bản CBETA (.tw/zh/T0152_002).
 - Việt: Kinh Lục Độ Tập. (quyển 2).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

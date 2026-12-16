@@ -23,35 +23,188 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một lý gia bỏ tiền lớn chuộc con ba ba rồi thả. Ba ba báo trước lũ lụt; ông cứu được ba ba, cáo, rắn và một người trôi sông. Các con vật đều đền ơn, riêng người được cứu thì vu cáo ông. Sự thật sáng tỏ, nhà vua kính phục, đất nước thái bình.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">25- Thuở xưa, Bồ-tát là một Lý gia lớn, tích chứa của cải nhiều vô số, thường phụng thờ ba ngôi báu, lòng thương khắp chúng sinh. Một hôm đi ra chợ, thấy một con ba ba, động lòng thương xót, mới hỏi giá cả bao nhiêu. Người chủ con ba ba biết Bồ-tát có đức nhân từ rộng rãi, ưa tế độ chúng sinh, giàu có của cải không kể xiết, giá mắc rẻ không từ chối, nên mới đáp:</p>
+<p class="viet">-Đủ một trăm vạn thì có thể lấy đi được, bằng không tôi sẽ làm thịt nó.</p>
+<p class="viet">Bồtát đáp:</p>
+<p class="viet">-Rất tốt.</p>
+<p class="viet">Liền trả tiền đúng giá, mang ba ba về nhà, rửa giúp vết thương rồi đem ra bờ sông thả. Nhìn nó bơi đi, buồn vui lẫn lộn, Bồ-tát thề rằng:</p>
+<p class="viet">-Mong loài chúng sinh, ngạ quỷ trong địa ngục Thái sơn, những kẻ bị lao ngục trên đời… sớm được thoát nạn, thân mạng an toàn như ngươi hôm nay.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 25 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，為大理家，積財巨億，常奉三尊，慈向眾生。觀市覩鼈，心悼之焉，問價貴賤。鼈主知菩薩有普慈之德、尚濟眾生，財富難數，貴賤無違，答曰：『百萬，能取者善，不者吾當烹之。』菩薩答曰：『大善！</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, vi đại lý gia, tích tài cự ức, thường phụng tam tôn, từ hướng chúng sanh. Quán thị đổ ba, tâm điệu chi yên, vấn giá quý tiện. Ba chủ tri bồ tát hữu phổ từ chi đức, thượng tể chúng sanh, tài phú nan số, quý tiện vô vi, đáp viết: ‘Bách vạn, năng thủ giả thiện, bất giả ngô đương phanh chi.’ Bồ tát đáp viết: ‘Đại thiện!</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 15a16-a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát là đại Lý gia giàu có, thờ Tam bảo, ra chợ thấy con ba ba thì thương, hỏi giá. Người bán biết ông giàu và nhân từ nên đòi một trăm vạn; Bồ-tát trả đủ, rửa vết thương rồi thả ba ba xuống sông, nguyện cho chúng sinh trong địa ngục, ngạ quỷ và người bị lao ngục sớm thoát nạn như nó.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 25 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát là một Lý gia lớn, tích chứa của cải nhiều vô số, thường phụng thờ ba ngôi báu, lòng thương khắp chúng sinh. Một hôm đi ra chợ, thấy một con ba ba, động lòng thương xót, mới hỏi giá cả bao nhiêu. Người chủ con ba ba biết Bồ-tát có đức nhân từ rộng rãi, ưa tế độ chúng sinh, giàu có của cải không kể xiết, giá mắc rẻ không từ chối, nên mới đáp:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">Rồi cúi đầu lạy khắp mười phương, chắp tay nguyện tiếp:</p>
+<p class="viet">-Chúng sinh, khổ kia không lường. Ta sẽ xin làm trời, đất, vì hạn làm mưa nhuần, vì nổi trôi làm chiếc bè, đói cho ăn, khát cho uống, rét cho ấm, nóng cho mát, vì người bệnh cho thuốc, vì chỗ tối tăm cho ánh sáng. Nếu có đời dơ dục, gặp thời điên đảo, Ta sẽ ở trong cõi đó thành Phật, tế độ chúng sinh ấy.</p>
+<p class="viet">Mười phương chư Phật đều tán thán lời thề đó:</p>
+<p class="viet">-Hay thay! Ông ắt được như chí nguyện.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 25 kết như sau:
+Bồ-tát lạy khắp mười phương, nguyện làm mưa cho đất hạn, làm bè cho người trôi nổi, làm thức ăn, áo ấm, thuốc men, ánh sáng cho chúng sinh, và sẽ thành Phật nơi đời dơ dục điên đảo để tế độ họ. Chư Phật mười phương đều khen lời thề ấy và nói ông sẽ được như nguyện.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 25 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">國王者，彌勒是。鼈者，阿難是。狐者，鶖鷺子是。蛇者，目連是。漂人者，調達是。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quốc vương giả, di lặc thị. Ba giả, A-nan thị. Hồ giả, thu lộ tử thị. Xà giả, mục liên thị. Phiêu nhân giả, điệu đạt thị. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 16a23-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 25 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Lý gia đó là thân Ta. Quốc vương là Di-lặc, con ba ba là A- nan, con cáo là Thu Lộ Tử, con rắn là Mục-kiền-liên, còn người bị trôi là Điều-đạt. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">Đêm hôm sau, con ba ba đến cắn cửa nhà Bồ-tát. Ông lấy làm lạ sao ngoài cửa có tiếng động, sai người ra coi thử thì thấy con ba ba. Người nhà nói lại sự việc, Bồ-tát ra xem thì thấy con ba ba nói tiếng người:</p>
+<p class="viet">-Tôi thọ ân nhuần của ngài, thân thể được an toàn, không biết lấy gì để đáp tạ ân sâu. Vật sống dưới nước nên biết trước được nước đầy hay vơi. Tôi biết nạn hồng thủy sắp đến ắt sẽ gây hại lớn, xin mau chuẩn bị thuyền bè, đến lúc đó tôi sẽ đón ngài.</p>
+<p class="viet">Bồ-tátđáp:</p>
+<p class="viet">-Tốt lắm.</p>
+<p class="viet">Sáng sớm hôm sau, Bồ-tát bèn đến cung vua tâu rõ sự việc trên. Nhà vua biết Bồ-tát từng nổi tiếng là bậc Hiền thiện, nên tin lời ông ngay, liền ra lệnh dời hết dân ở vùng thấp lên chỗ cao. Đến khi lụt bắt đầu, ba ba tới nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Đêm sau, ba ba đến cửa nói tiếng người, báo sắp có lụt lớn và dặn chuẩn bị thuyền để nó đến đón. Sáng hôm sau Bồ-tát tâu vua, vua tin và cho dân vùng thấp dời lên chỗ cao.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">-Nạn hồng thủy đến rồi, hãy mau xuống thuyền, bơi theo sau tôi thì được an toàn.</p>
+<p class="viet">Thuyền của Bồ-tát bơi theo sau con ba ba ấy. Bơi được một lúc thì có con rắn bơi theo thuyền. Bồ-tát hỏi:</p>
+<p class="viet">-Cứu lấy nó chứ?</p>
+<p class="viet">Ba ba đáp:</p>
+<p class="viet">-Tốt lắm.</p>
+<p class="viet">Rồi lại thấy một con cáo bị trôi, Bồ-tát hỏi:</p>
+<p class="viet">-Cứu lấy nó chứ?</p>
+<p class="viet">Con ba ba cũng đáp:</p>
+<p class="viet">-Tốt.</p>
+<p class="viet">Một lúc nữa, lại gặp một người bị trôi, đang tự vỗ vào mặt kêutrời:</p>
+<p class="viet">-Hãy thương cứu lấy mạng tôi!</p>
+<p class="viet">Đại Lý gia hỏi:</p>
+<p class="viet">-Cứu lấy hắn chứ?</p>
+<p class="viet">Con ba ba đáp hãy thận trọng, không nên cứu. Lòng người đờidối trá, ít có trung tín, vong ân bội nghĩa, chạy theo thế lực, ưa làm những việc hung nghịch.</p>
+<p class="viet">Bồ-tát nói:</p>
+<p class="viet">-Loài vật ngươi cứu, còn loài người mà ta xử tệ thì đâu là nhân từ nữa. Ta không đành lòng.</p>
+<p class="viet">Rồi Bồ-tát cứu lấy người ấy. Ba ba nói:</p>
+<p class="viet">-Ôi! Rồi ngài sẽ hối hận.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi lụt đến, thuyền Bồ-tát theo ba ba, cứu thêm một con rắn và một con cáo. Gặp một người bị trôi kêu cứu, ba ba khuyên đừng cứu vì lòng người dối trá, vong ân; Bồ-tát nói cứu loài vật mà bỏ người thì không phải nhân từ, nên vẫn cứu, và ba ba nói rồi ông sẽ hối hận.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">Đến được chỗ đất yên lành, ba ba từ tạ:</p>
+<p class="viet">-Đền ân đã xong, tôi xin cáo lui.</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Khi ta chứng được đạo quả Như Lai Vô Sở Trước Chí Chân Chánh Giác thì ta sẽ độ cho ngươi.</p>
+<p class="viet">Ba ba đáp:</p>
+<p class="viet">-Tốt lắm.</p>
+<p class="viet">Ba ba lui rồi thì rắn, cáo cũng đều ra đi. Con cáo đào hang làm chỗ ở, gặp được kho vàng ròng của người xưa có đến trăm cân, vui mừng nghĩ: “Ta sẽ đem của này đền đáp ân cứu mạng kia.” Rồi nó vội trở lại gặp Bồ-tát, thưa:</p>
+<p class="viet">-Loài vật nhỏ nhoi này chịu ân cứu mạng. Tôi vốn là loài vật ở hang nên trong lúc đào hang để ở, bắt gặp một trăm cân vàng. Hang ấy không phải mồ mả, không phải nhà cửa, của này không phải là của cướp đoạt, cũng không phải là của trộm cắp. Tôi được nó là do lòng thuần thành, nên nguyện đem đến hiến cúng cho ngài.</p>
+<p class="viet">Bồ-tát ngẫm nghĩ: “Không nhận lấy mà bỏ đi thì không ích lợi gì cho dân nghèo. Nếu nhận lấy rồi đem bố thí thì chúng sinh được cứu giúp, vậy chẳng tốt hơn sao?”. Nghĩ rồi liền theo cáo tới lấy của ấy. Người bị trôi thấy vậy, nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Đến chỗ yên, ba ba từ tạ, Bồ-tát hứa khi thành Phật sẽ độ cho nó. Con cáo đào hang được trăm cân vàng không phải của trộm cướp, đem dâng để đền ơn; Bồ-tát nghĩ nhận lấy đem bố thí thì giúp được dân nghèo, nên theo cáo đến lấy.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">-Chia cho tôi một nửa!</p>
+<p class="viet">Bồ-tát liền lấy mười cân cho hắn. Người bị trôi nói:</p>
+<p class="viet">-Ông đào mả cướp vàng, tội ấy phải thế nào? Nếu không chia cho phân nửa, thì tôi ắt tố cáo với quan.</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Dân nghèo thiếu thốn, ta muốn đem bố thí đều cho họ, mà ngươi muôn đoạt hết số của đó, chẳng là bất công lắm sao?</p>
+<p class="viet">Người bị trôi bèn báo với quan Hữu ty. Bồ-tát bị bắt, hết cách biện bạch, chỉ còn cách quy mạng Tam tôn, hối lỗi tự trách, nguyện cho chủng sinh mau lìa tám nạn, không còn oán kết như mình hôm nay. Rắn và cáo gặp nhau bàn:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Người bị trôi đòi chia một nửa; Bồ-tát cho mười cân, hắn dọa tố cáo tội đào mả cướp vàng, và Bồ-tát nói của ấy để bố thí cho dân nghèo. Hắn báo quan, Bồ-tát bị bắt, chỉ còn quy mạng Tam tôn, nguyện cho chúng sinh lìa tám nạn.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">-Việc này sao đây?</p>
+<p class="viet">Rắn nói:</p>
+<p class="viet">-Tôi sẽ giúp cho.</p>
+<p class="viet">Rồi nó ngậm thuốc hay, mở khóa vào nhà giam, thấy tình trạng Bồ-tát, vóc dáng suy tổn mà xót xa buồn lòng. Nó thưa với Bồ-tát:</p>
+<p class="viet">-Ngài mang thuốc này trong mình, tôi sẽ tìm cắn thái tử. Nọc tôi cắn rất độc, không ai có thể cứu được, ngài cứ đem thuốc này dâng lên vua, uống vào là khỏi ngay.</p>
+<p class="viet">Bồ-tát lặng thinh, còn rắn thì làm như đã nói. Mạng thái tử sắp mất, nhà vua truyền lệnh:</p>
+<p class="viet">-Ai có thể cứu thái tử thì phong làm tướng quốc, cùng với ta tham gia trị nước.</p>
+<p class="viet">Bồ-tát dâng thuốc lên, thái tử uống vào liền khỏi ngay. Nhà vua vui mừng hỏi nguyên do, tù nhân tự bày tỏ đầu đuôi câu chuyện. Nhà vua bùi ngùi tự trách lỗi:</p>
+<p class="viet">-Ta tối tăm lắm thay!</p>
+<p class="viet">Vua bèn xuống lệnh giết tên bị trôi kia, đại xá cho cả nước, phong Bồ-tát làm tướng quốc, nắm tay đi vào cung, cùng ngồi mà nói:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Rắn ngậm thuốc vào ngục, bảo Bồ-tát giữ thuốc, rồi đi cắn thái tử. Vua hứa phong tướng quốc cho ai cứu được; Bồ-tát dâng thuốc, thái tử khỏi, vua nghe đầu đuôi thì tự trách, giết kẻ vong ân, đại xá và phong Bồ-tát làm tướng quốc.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">-Hiền giả đọc sách gì, tin theo đạo nào mà làm việc nhân từ của trời đất, ban ân huệ khắp chúng sinh như thế?</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Tôi đọc kinh Phật, tin theo đạo Phật.</p>
+<p class="viet">Nhà vua hỏi:</p>
+<p class="viet">-Phật có yếu quyết gì chăng?</p>
+<p class="viet">Thưa:</p>
+<p class="viet">-Có chứ. Đức Phật dạy về bốn vô thường, ai giữ được thì sẽ dứt hết các họa, phước lớn thịnh.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Xin được nghe lời dạy quý báu kia.</p>
+<p class="viet">Bồ-tát đáp:</p>
+<p class="viet">-Khi trời đất kết cuộc thì bảy mặt trời cùng thiêu đốt, biển lớn đều khô cạn, trời đất rực lửa, núi Tu-di băng hoại. Trời, Người, Quỷ, Rồng…, thân mạng chúng sinh bị cháy thiêu đốt ngay. Trước thịnh sau suy, đó gọi là vô thường. Người sáng suốt luôn giữ ý niệm vô thường, biết rằng trời đất còn vậy huống chi là quan tước, đất nước đâu có trường tồn. Đạt được ý niệm này mới có chí thương xót rộng khắp.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua hỏi ông theo đạo nào mà nhân từ như vậy; Bồ-tát đáp theo đạo Phật, với yếu quyết bốn vô thường. Ông giảng về vô thường: khi trời đất kết cuộc, bảy mặt trời thiêu đốt, biển khô, núi Tu-di băng hoại, nên quan tước, đất nước cũng không trường tồn.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Trời đất còn vậy huống chi là đất nước. Đức Phật dạy “vô thường” lòng ta tin lắm thay!</p>
+<p class="viet">Bồ-tát lại nói:</p>
+<p class="viet">-Cái khổ càng khổ hơn nữa, vua nên biết về điều ấy.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Xin được nghe lời dạy sáng suốt</p>
+<p class="viet">Bồ-tát nói:</p>
+<p class="viet">-Linh thức chúng sinh vi diệu khó biết, nhìn không thấy hình, nghe không thấy tiếng, rộng khắp thiên hạ, cao không gì che được, mênh mông không gì nêu tỏ nổi, luân chuyển không cõi bờ. Nhưng nó đói khát theo sáu dục, như biển cả với bao nhiêu sổng đổ về vẫn không đủ, vì vậy nhiều lần thay đổi, ngục Thái sơn thiêu đốt, chịu các khổ độc, hoặc làm ngạ quỷ bị nước đồng sôi rót vào miệng, bắt làm lao dịch trong ngục; hoặc làm súc sinh bị mổ, lột, róc xé, chết liền theo dao, thọ khổ vô cùng. Như được làm người thì ở trong thai mười tháng, đến lúc sinh thì chật vật như dây tơ buộc thân, nỗi thống khổ sinh ra trên đất như từ cao rơi xuống, gió thổi như lửa thiêu mình, tắm nước ấm như rót nước đồng sôi vào thân, tay xoa vào thân như dao tự róc. Những nỗi đau đớn ấy rất là khổ, khó nêu bày hết. Sau khi lớn tuổi, các căn đều suy sụp, tóc bạc, răng rụng… Trong ngoài đều hư hao, chỉ còn nỗi lòng buồn, rồi chuyển thành bệnh nặng, bốn đại muốn rời bỏ, các bộ phận trong người đều đau nhức, ngồi nằm phải nhờ người, thầy thuốc đến càng thêm lo sầu. Khi sắp chết các gió cùng dậy, đứt gân nát xương, các lỗ bế tắc, hơi thở dứt, thần hồn lìa theo nghiệp dẫn dắt. Nếu được lên trời thì trời cũng có giàu nghèo, sang hèn, thọ mạng kéo dài, hay có chừng mực. Khi phước hết, tội đến thì bị đọa vào địa ngục, ngạ quỷ, súc sinh. Nhữngviệc ấy gọi là khổ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua tin lời ấy, và Bồ-tát giảng tiếp về khổ: thần thức đói khát theo sáu dục nên trôi lăn trong địa ngục, ngạ quỷ, súc sinh. Làm người thì khổ khi ở thai, khi sinh, khi già, bệnh và chết; lên trời rồi hết phước cũng lại đọa.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay! Đức Phật nói yếu quyết về “khổ”, lòng ta tin ngay! Lý gia lại nói:</p>
+<p class="viet">-Phàm đã có ắt phải không, giống như hai khúc cây cọ xát vào nhau thì sinh ra lửa, lửa lại đốt cây, lửa và cây đều hết, cả hai đều không. Xưa các tiên vương, cung điện, thần dân, nay đã tiêu tan, không còn thấy đâu nữa, đó cũng là không.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay! Đức Phật nói yếu quyết của “không”, lòng ta tinngay.</p>
+<p class="viet">Bồ-tát lại nói:</p>
+<p class="viet">-Phàm thân là đất, nước, gió, lửa hợp lại. Cái cứng là đất, cái mềm là nước, cái nóng là lửa, hơi thở là gió. Thân mạng chết, thần hồn ra đi, bốn đại lìa bỏ, không thể bảo toàn được. Do đó nên gọi là vô ngã.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay! Đức Phật nói về “vô ngã”, lòng ta tin ngay! Thân còn không giữ được, huống chi đất nước này ư! Ôi, đau đớn thay cho tiên vương ta, không nghe được lời dạy của Bậc Vô Thượng Chánh Chân Tối Chánh Giác về vô thường, khổ, không, vô ngã. Lý gia nói.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua tin lời về khổ; Bồ-tát giảng về không: có ắt phải không, như hai khúc cây cọ nhau sinh lửa, lửa đốt hết cây, và cung điện của tiên vương nay cũng không còn. Rồi giảng vô ngã: thân do đất, nước, lửa, gió hợp lại, chết thì bốn đại lìa tan; vua tin cả, và tiếc tiên vương không được nghe lời dạy ấy.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">-Trời, đất còn vô thường, thì ai có thể giữ được đất nước này mãi! Sao không đem hết của kho, bố thí cho người nghèo thiếu?</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Hay thay! Lời dạy của người thầy sáng suốt! Thật vui sướngthay!</p>
+<p class="viet">Nhà vua liền đem hết của cải trong các kho bố thí cho kẻ nghèo thiếu. Những người góa vợ, góa chồng, các em cô nhi thì đều khiến cho họ được làm cha làm mẹ, làm con cái. Dân chúng ăn mặc sáng đẹp, giàu nghèo như nhau, cả nước hân hoan, vừa cười, vừa đi, ngửa mặt lên trời khen:</p>
+<p class="viet">-Bồ-tát thần hóa đến thế ư!</p>
+<p class="viet">Bốn phương khen ngợi thần đức của vua, đất nước được tháibình.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Lý gia khuyên trời đất còn vô thường thì nên đem hết kho bố thí cho người nghèo. Vua vui mừng làm theo, giúp người góa bụa, mồ côi có gia đình, dân giàu nghèo như nhau, cả nước hân hoan và được thái bình.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Lý gia đó là thân Ta. Quốc vương là Di-lặc, con ba ba là A- nan, con cáo là Thu Lộ Tử, con rắn là Mục-kiền-liên, còn người bị trôi là Điều-đạt.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 25; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: Lý gia là thân Ngài, quốc vương là Di-lặc, ba ba là A-nan, cáo là Thu Lộ Tử, rắn là Mục-kiền-liên, người bị trôi là Điều-đạt. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -190,4 +343,3 @@ Mô-típ "cứu vật vật trả ơn, cứu người người trả oán" có m
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

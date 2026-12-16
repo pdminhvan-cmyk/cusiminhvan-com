@@ -23,35 +23,113 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Người thiếp yêu của vua quyến rũ thái tử Pháp Thí; thái tử tránh né và lỡ làm rơi mũ vị tướng quốc. Hai người ôm hận vu cáo, thái tử bị móc mắt. Ngài vẫn không oán, giữ giới trong sạch; về sau sự thật sáng tỏ.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">30- Thuở xưa, Bồ-tát làm thái tử con vua, tên là Pháp Thí, trong ngoài đều trong sạch, thường lấy cái họa đi theo nẻo tà để tự răn lòng, tôn trọng Hiền thánh, hiếu đễ với người thân, luôn thương xót cứu giúp chúng sinh.</p>
+<p class="viet">Mỗi khi thái tử vào chầu, thường đợi tướng quốc, tới lui đúng lễ, chưa từng mất oai nghi. Người thiếp yêu của vua, lòng dạ dâm tà, một hôm ra tay ôm kéo thái tử. Thái tử tận lực tránh né nên thoát được, tay đụng vào đầu tướng quốc, miệng thì bảo: “Đi đi”. Mũ của tướng quốc rơi xuống đất, để lộ cái đầu không tóc. Người thiếp yêu của vua cười, tướng quốc xấu hổ, ôm giận. Sau đó, người thiếp gặp vua tâu:</p>
+<p class="viet">-Thiếp tuy hèn mọn nhưng cũng là vợ vua, mà thái tử không biết tự chế, có lòng ham muốn thiếp.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 30 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，為王太子，名曰法施，內清外淨，常以履邪之禍自戒其心，尊聖孝親，慈濟眾生。太子朝覲，輙須相國，進退如禮未甞失儀。王之幸妾，內懷邪淫，出援太子，太子力爭而獲免焉，拍相首曰：『去矣。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, vi vương thái tử, danh viết pháp thí, nội thanh ngoại tịnh, thường dĩ lý tà chi hoạ tự giới kỳ tâm, tôn thánh hiếu thân, từ tể chúng sanh. Thái tử triều cận, triếp tu tương quốc, tiến thoái như lễ vị thường thất nghi. Vương chi hạnh thiếp, nội hoài tà dâm, xuất viện thái tử, thái tử lực tranh nhi hoạch miễn yên, phách tương thủ viết: ‘Khứ hĩ.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 17c23-18a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+Thái tử Pháp Thí trong ngoài trong sạch, tôn Hiền thánh, hiếu đễ, thương chúng sinh. Một hôm người thiếp yêu của vua ôm kéo thái tử; thái tử vùng thoát, tay đụng rơi mũ tướng quốc làm lộ đầu không tóc, người thiếp cười, tướng quốc xấu hổ ôm giận. Người thiếp liền tâu vua rằng thái tử có lòng ham muốn mình.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 30 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát làm thái tử con vua, tên là Pháp Thí, trong ngoài đều trong sạch, thường lấy cái họa đi theo nẻo tà để tự răn lòng, tôn trọng Hiền thánh, hiếu đễ với người thân, luôn thương xót cứu giúp chúng sinh.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Ta biết thái tử là người tiết tháo, không phải chí nguyện của Phật thì không nghĩ tới, không phải lời Phật dạy thì không nói ra,việc không đúng với giáo lý của Phật thì không làm bao giờ, tám phương khen ngợi đức hạnh, các nước không có ai bằng, há lại làm chuyện sai trái như thế sao?</p>
+<p class="viet">Người thiếp yêu dùng bao lời tâu sàm tỉ tê để mê hoặc lòng vua. Nhà vua nói:</p>
+<p class="viet">-Cốt nhục tương tàn, đó là giặc loạn, ta không thể làm!</p>
+<p class="viet">Bèn phong cho thái tử làm vua vùng biên giới, cách đất nước tám ngàn dặm và dặn:</p>
+<p class="viet">-Con trấn nhậm cõi ngoài thì nên theo phép trời làm nhân nghĩa, không được tàn hại dân lành, không nên vơ vét làm cùng khốn trăm họ, phải tôn trọng người già như cha mẹ, phải yêu thương dân như con, phải thận trọng tu trì giới cấm của Đức Phật, giữ đạo cho đến chết. Đời nhiều gian dối, khi có lời dạy từ ấn răn con mới nên tin theo.</p>
+<p class="viet">Thái tử cúi đầu khóc, tâu:</p>
+<p class="viet">-Con không dám bỏ qua lời dạy của cha.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 30 kết như sau:
+Vua tin thái tử giữ tiết tháo theo lời Phật, nhưng trước những lời sàm tâu, vua không muốn cốt nhục tương tàn nên phong thái tử làm vua vùng biên cách tám ngàn dặm. Vua dặn con trị dân nhân nghĩa, giữ giới Phật, và chỉ tin lệnh nào có dấu ấn răng của vua; thái tử khóc hứa không bỏ lời cha.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 30 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">爾時，太子法施者，我身是也。相國者，調達是。嬖妾者，調達妻是也。菩薩執志度無極行持戒如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, thái tử pháp thí giả, ngã thân thị dã. Tương quốc giả, điệu đạt thị. Bế thiếp giả, điệu đạt thê thị dã. Bồ tát chấp chí độ vô cực hành trì giới như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 18b08-b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 30 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thái tử Pháp Thí lúc ấy là thân Ta. Tướng quốc là Điều-đạt, người thiếp yêu của vua là vợ Điều-đạt. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Rồi thái tử liền đến nhận đất phong, đem năm giới, mười đức, thương xót giáo hóa dân trong nước mình. Thái tử lên ngôi được một năm, dân chúng xa gần mến mộ ân đức nên theo về đông đúc, hộ dân tăng hàng vạn. Thái tử viết biểu dâng lên, ca ngợi đức của vua cha chiếu thấu nơi xa nên mới được như vậy. Nhà vua cùng hoàng hậu, cung phi vui mừng khen thái tử, riêng người thiếp thì vẫn ôm mối oán thù, nên cùng với tướng quốc làm điều gian, mưu trừ thái tử, rình chờ nhà vua nằm ngủ, lén lấy sáp ong làm ấn, rồi dối viết thư:</p>
+<p class="viet">-Người can tội phạm thượng, ta không nỡ giết ngay! Vậy nhận được thư này, mau móc đôi mắt giao cho sứ giả mang về kinh đô.</p>
+<p class="viet">Khi sứ giả đến, xem thư xong, quần thần của thái tử đều nói:</p>
+<p class="viet">-Đấy là sứ giả của kẻ yêu loạn, không phải của đại vươngđâu!</p>
+<p class="viet">Thái tử nói:</p>
+<p class="viet">-Đại vương trước đã thân tình dặn dò, nay có dấu ấn răng làm tin đến đây rồi, nếu yêu quý thân mạng mình mà trái lệnh cha thì đó là đại nghịch.</p>
+<p class="viet">Liền cùng với quần thần vui chơi ba ngày, dạo khắp trong nước, chu câp cho kẻ nghèo cùng, giúp đỡ người thiếu thốn, đem hình ảnh Đức Phật làm khuôn phép, lấy lòng Từ giáo huấn chúng dân, rồi tìm người có thể móc mắt mình. Có đứa trẻ bán cỏ đã giúp thái tử lấy mắt ra đem giao cho sứ giả. Hắn bỏ đôi mắt vào hộp rồi vội vã mang về nước. Tướng quốc đem đôi mắt ấy giao cho người ái thiếp của vua. Bà này treo đôi mắt trước giường, mắng:</p>
+<p class="viet">-Không theo ý muốn của ta thì bị khoét mắt, vậy có thích không?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử dùng năm giới, mười đức giáo hóa, một năm dân theo về tăng hàng vạn hộ. Người thiếp cùng tướng quốc lấy sáp ong lấy dấu răng lúc vua ngủ, làm thư giả bắt thái tử móc mắt; quần thần can, nhưng thái tử cho rằng có ấn răng làm tin mà trái lệnh cha là đại nghịch. Sau ba ngày bố thí và giáo huấn dân, thái tử nhờ một đứa trẻ bán cỏ lấy mắt mình giao sứ giả, và người thiếp treo đôi mắt trước giường mà mắng.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Đại vương nằm mộng thấy thái tử bị ong độc chích nơi mắt, tỉnh dậy nghẹn ngào nói:</p>
+<p class="viet">-Con ta chắc có chuyện lạ gì đây?</p>
+<p class="viet">Người thiếp yêu của vua tâu:</p>
+<p class="viet">-Vua luôn nghĩ đến con nên nằm mơ thấy đấy thôi, ắt không có gì lạ đâu!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua mơ thấy thái tử bị ong độc chích vào mắt, tỉnh dậy nghẹn ngào. Người thiếp nói vua chỉ vì nhớ con nên mơ vậy.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Thái tử dùng đàn hát kiếm ăn nuôi thân, lần hồi qua nhiều nước. Tới nước vua cha của hậu phi, là cung phi của vua cha thái tử. Nhà vua nước này có cây đàn kỳ diệu, nên gọi thái tử tấu đàn để nghe. Đầu tiên tiếng đàn khen ngợi công đức của tiên vương, sau là âm thanh buồn thảm nói về số phận của cô nhi không cha mẹ. Bà hậu phi kia thâu hiểu tiếng đàn ấy nên nghẹn ngào nói:</p>
+<p class="viet">-Ôi! Thái tử con vua chồng ta cùng cực đến thế sao!</p>
+<p class="viet">Nhà vua hỏi:</p>
+<p class="viet">-Con nói cái gì?</p>
+<p class="viet">Người phi thuật lại đầy đủ về sự việc của thái tử, rồi nói lời từ giã cha mẹ:</p>
+<p class="viet">-Việc này là do lệnh của ả nghiệt thiếp kia. Đàn bà hai họ thì chẳng phải là trinh tráng, con xin được theo người quân tử chí hiếuấy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
+
+Thái tử đàn hát kiếm sống qua nhiều nước, đến nước cha của người phi vốn là vợ thái tử. Tiếng đàn trước khen công đức tiên vương, sau than thân phận cô nhi, khiến người phi hiểu ra và nghẹn ngào; nàng kể đầu đuôi với vua cha và xin theo người chồng chí hiếu.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Cha mẹ bà đều buồn thương. Người phi đem thái tử trở về nước cũ. Nhà vua nghe có tiếng đàn kỳ diệu, liền gọi vào tấu nhạc để thưởng thức, thấy hình dung thái tử tiều tụy, chỉ nhận biết qua tiếng nói. Vua hỏi:</p>
+<p class="viet">-Ngươi có phải là Pháp Thí, con của ta không?</p>
+<p class="viet">Thái tử cúi đầu sát xuống đất, nghẹn ngào. Vua, hoàng hậu, cung nhân cả nước lớn nhỏ không ai là không thương xót. Người phitâu rõ đầu đuôi sự việc. Nhà vua than:</p>
+<p class="viet">-Hỡi ơi! Người nữ bất nhân! Chẳng khác nào chất độc lẫn lộn trong cơm gạo ngon! Đức Phật dạy nên xa lìa chúng, thật chẳng đúng lắm sao!</p>
+<p class="viet">Rồi nhà vua liền cho bắt tướng quốc và người ái thiếp, dùng roi gai đánh chúng, rót nhựa cây nấu chảy vào vết thương, hơ lửa nóng cho nứt ra, sau đó đào hầm chôn sống chúng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
+
+Người phi đưa thái tử về nước cũ; vua nghe đàn, nhận ra con qua tiếng nói. Biết rõ sự việc, vua than người nữ bất nhân như chất độc lẫn trong cơm ngon, rồi trị tội tướng quốc và người thiếp bằng roi gai, nhựa nóng và chôn sống.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">-Túc mạng của thái tử từng là người bán ngọc trắng.</p>
+<p class="viet">Người thiếp kia thời đó là con gái nhà giàu, ngồi xe đi đường, còn quan tướng quốc ngày ấy là người đánh xe. Hắn gọi đồng tử bán ngọc:</p>
+<p class="viet">-Đem ngọc của ngươi lại đây nào!</p>
+<p class="viet">Rồi họ cầm ngọc khen nhưng không mua, lại nhìn nhau có vẻ dâm đãm, buông lời đùa cợt. Đồng tử nổi giận nói:</p>
+<p class="viet">-Không trả lại ngọc cho ta, lại còn nhìn dâm đãng, ta sẽ móc mắt các ngươi đấy.</p>
+<p class="viet">Cô gái và người đánh xe đều nói:</p>
+<p class="viet">-Ta lấy roi gai đánh, rồi đổ nhựa cây nóng vào vết thương cho nứt thịt ra, sau đó thì chôn sống ngươi được chăng?</p>
+<p class="viet">Ôi, thiện ác đã làm, thì họa phước sẽ liền theo sau như bóng theo hình, ác chín mùi tội thành ngay, như âm vang ứng với tiếng. Làm ác mà muốn khỏi tai ương chẳng khác nào gieo giống mà không muôn mọc.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kể túc duyên: thái tử từng là đồng tử bán ngọc, bị cô gái nhà giàu và người đánh xe cầm ngọc không trả, còn buông lời đùa cợt; cậu dọa móc mắt họ, họ dọa đánh roi, đổ nhựa nóng và chôn sống cậu. Ngài dạy thiện ác đã làm thì họa phước theo như bóng theo hình, làm ác mà mong khỏi tai ương như gieo giống mà không muốn mọc.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30</div><div class="kinh-body">
+<p class="viet">Bồ-tát giữ giới thanh thịnh của Phật, thà chịu móc mắt mà chết chứ không phạm dâm để sống.</p>
+<p class="viet">Thái tử Pháp Thí lúc ấy là thân Ta. Tướng quốc là Điều-đạt, người thiếp yêu của vua là vợ Điều-đạt.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới như vậy.</p>
+<p class="viet">* *</p>
+<p class="viet">*</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 30; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát giữ giới thanh tịnh, thà bị móc mắt mà chết chứ không phạm dâm để sống. Đức Phật nhận diện: thái tử Pháp Thí là thân Ngài, tướng quốc là Điều-đạt, người thiếp là vợ Điều-đạt; chuyện kết bằng câu về hạnh trì giới.
 
 ## Ý nghĩa
 
@@ -139,4 +217,3 @@ Bản Việt ghi lời kết: thà chịu móc mắt mà chết chứ không ph�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

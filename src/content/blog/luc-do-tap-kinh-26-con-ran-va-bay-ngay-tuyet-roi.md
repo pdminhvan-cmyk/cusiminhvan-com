@@ -23,35 +23,49 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một vị Sa-môn đang thiền bị con rận làm ngứa, ông không giết mà đặt nó vào khúc xương thú cho sống bảy ngày. Về sau thành Phật, Ngài được một nhà giàu thỉnh cúng dường đúng bảy ngày trong mùa tuyết, rồi dẫn Tăng về dù tuyết chưa tan, vì nhân duyên đã mãn. Phần cuối kể Bồ-tát thà chịu chết chứ không làm mười điều ác.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26</div><div class="kinh-body">
+<p class="viet">26- Thuở xưa, Bồ-tát tu hạnh Sa-môn, thường ở nơi núi rừng, lòng Từ thương xót nghĩ tới chúng sinh bị luân chuyển trong ba cõi chịu khổ lâu dài mãi, lấy gì để cứu độ họ? Đang tĩnh tâm suy nghĩ, tìm ra nguồn đạo lớn để cứu vớt họ, thì trong áo lại có rận làm thân ngứa ngáy, lòng bực bội, chí đạo không định. Bèn lấy tay lần tìm, bắt được con rận, lòng thương xót, muốn tìm cách làm cho nó yên sông, vừa thấy có xương thú, nên đem nó đặt vào đấy. Con rận được ăn bảy ngày, hết rồi bỏ đi nơi khác, cuộc sinh tử đắp đổi lại qua… Còn Bồ-tát thì tu thành Phật, lui tới khắp chốn giáo hóa. Một hôm trời đổ tuyết nhiều lấp hết đường đi lại. Trong nước có một người nhà giàu thỉnh Phật cùng vài ngàn Tỳ-kheo về nhà cúng dường, trong bảy ngày, hết lòng cung kính cả gia đình đều thế. Bảy ngày qua rồi mà tuyết vẫn chưa tạnh ráo, Đức Phật bảo Tôn giả A-nan báo tin cho các Tỳ-kheo lui về tinh xá. Tôn giả A-nan thưa:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 26 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為沙門行，恒處山林，慈心悲愍，眾生長苦輪轉三界，何以濟之？靖心思惟，索道弘原，當以拯眾。而衣有虱，身痒心擾，道志不立，手探尋之即獲虱矣。中心愴然，求以安之。正有獸骨，徐以置中矣。虱得七日之食，盡乃捨邁。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi sa môn hành, hằng xử sơn lâm, từ tâm bi mẫn, chúng sanh trường khổ luân chuyển tam giới, hà dĩ tể chi? Tĩnh tâm tư duy, sách đạo hoằng nguyên, đương dĩ chửng chúng. Nhi y hữu sắt, thân dưỡng tâm nhiễu, đạo chí bất lập, thủ thám tầm chi tức hoạch sắt hĩ. Trung tâm sảng nhiên, cầu dĩ an chi. Chánh hữu thú cốt, từ dĩ trí trung hĩ. Sắt đắc thất nhật chi thực, tận nãi xả mại.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 16a28-b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát tu hạnh Sa-môn trong núi, đang suy nghĩ cách cứu chúng sinh thì bị con rận làm ngứa; ngài bắt nó và vì thương nên đặt vào một khúc xương thú, con rận được ăn bảy ngày rồi bỏ đi. Về sau Bồ-tát thành Phật; một năm tuyết rơi lấp đường, một nhà giàu thỉnh Đức Phật và vài ngàn Tỳ-kheo về cúng dường bảy ngày, cả nhà đều cung kính.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 26 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát tu hạnh Sa-môn, thường ở nơi núi rừng, lòng Từ thương xót nghĩ tới chúng sinh bị luân chuyển trong ba cõi chịu khổ lâu dài mãi, lấy gì để cứu độ họ? Đang tĩnh tâm suy nghĩ, tìm ra nguồn đạo lớn để cứu vớt họ, thì trong áo lại có rận làm thân ngứa ngáy, lòng bực bội, chí đạo không định. Bèn lấy tay lần tìm, bắt được con rận, lòng thương xót, muốn tìm cách làm cho nó yên sông, vừa thấy có xương thú, nên đem nó đặt vào đấy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26</div><div class="kinh-body">
+<p class="viet">-Chủ nhân vẫn cung kính, lòng chưa biểu hiện điều thiếu sót, lơ là. Hơn nữa, ngoài trời tuyết nhiều chưa dứt, không có nơi đi khất thực được.</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">-Ý chủ nhân đã hết, không còn cúng dường nữa!</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 26 kết như sau:
+Hết bảy ngày, tuyết chưa tạnh, Đức Phật bảo Tôn giả A-nan báo các Tỳ-kheo về tinh xá. Tôn giả thưa chủ nhà vẫn cung kính và ngoài trời không có nơi khất thực; Đức Thế Tôn đáp ý chủ nhà đã hết, không còn cúng dường nữa.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 26 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">𤚩𦵧麨𤹪𩲐𣩠𦧧𨽁𤬪</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> 𤚩 𦵧 麨 𤹪 𩲐 𣩠 𦧧 𨽁 𤬪</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 16c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 26 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đức Phật nói như vậy, các vị Tỳ-kheo đều hoan hỷ cúi đầu vâng làm. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26</div><div class="kinh-body">
+<p class="viet">Rồi Đức Phật dẫn các Sa-môn trở về tinh xá. Sáng hôm sau, Đức Thế Tôn bảo Tôn giả A-nan đến nhà người chủ đó khất thực. Tôn giả A-nan vâng lời dạy, đi đến nhà người chủ kia. Người nhà ra nhìn thấy mà không hỏi han gì cả. Chờ đợi một lúc, Tôn giả A-nan trở về quỳ xuống cúi đầu thưa trình hết sự việc, lại hỏi nguyên do về lòng dạ bất thường của người chủ kia, sao lại thay đổi chóng vậy? Đức Phật liền vì Tôn giả mà nói đầy đủ về chuyện quá khứ như trên. Đức Phật lai bảo:</p>
+<p class="viet">-Này A-nan, Ta đem lòng Từ, cứu giúp cái mạng nhỏ nhoi của con rận, cho nó nắm xương mục ăn được bảy ngày, nên nay được nhận sự cúng dường các món ăn ngon nhất đời. Kiếp trước Ta làm ân, ân đó tương đương với bảy ngày cúng dường, vì đã đủ nên ý người ấy ngưng lại, không cúng dường như trước nữa. Huống chi đem lòng Từ hướng về Đức Phật cùng chúng Sa-môn, những người hạnh cao, trì giới thanh tịnh, vô dục, nội tâm đoan chánh, ngoại hiện từ hóa. Cung kính cúng dường một vị hạnh cao đó thì phước báo vượt xa sự tận tình bốthí cho người thường trải qua nhiều kiếp. Sở dĩ như thế nên các Tỳ-kheo phải luôn nhớ giữ. Kinh Phật có giới, có định, có huệ, có giải thoát và giải thoát tri kiến. Các vị ấy đã dùng năm đức đó thương xót chúng sinh, khiến họ xa lìa cái họa muôn khổ trong ba cõi.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Hôm sau Tôn giả A-nan đến nhà ấy khất thực thì người nhà nhìn mà không hỏi han, nên về thưa hỏi nguyên do. Đức Phật kể chuyện con rận: ân ngày trước tương đương bảy ngày cúng dường, đủ rồi nên ý người ấy dừng. Ngài dạy cúng dường một vị hạnh cao, giữ giới thanh tịnh thì phước hơn bố thí người thường nhiều kiếp, và các Tỳ-kheo có năm đức giới, định, huệ, giải thoát, giải thoát tri kiến để cứu chúng sinh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan nói:</p>
+<p class="viet">-Lý gia ấy may mắn thay! Đích thân được thương nuôi cúng dường Đức Như Lai Vô Sở Trước Chánh Chân Đạo Tối Chánh Giác, Đạo Pháp Ngự Thiên Nhân Sư cùng các vị Sa-môn, hoặc đã chứng các bậc Câu cảng, Tần lai, Bất hoàn, Ứng chân (Tu-đà-hoàn, Tu-đà- hàm, A-na-hàm, A-la-hán) hoặc có vị là bậc Khai sĩ, mở lòng Từ rộng lớn dẫn đường cho chúng sinh, phước ấy khó lường, chẳng khác gì biển cả, phưởc ấy khó sánh, chẳng khác gì đất.</p>
+<p class="viet">Đức Phật nói:</p>
+<p class="viet">-Hay thay! Này A-nan, thật đúng như Tôn giả đã nói! Khó gặp Phật ra đời, đạo pháp khó được nghe, Tỳ-kheo Tăng khó được cúng dường, như hoa Ưu-đàm chỉ một lần nở!</p>
+<p class="viet">Đức Phật nói như vậy, các vị Tỳ-kheo đều hoan hỷ cúi đầu vâng làm.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 26; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan khen Lý gia may mắn được cúng dường Đức Như Lai và chúng Sa-môn đã chứng các quả, phước lớn như biển, như đất. Đức Phật xác nhận và dạy Phật ra đời, nghe pháp, cúng dường Tăng đều khó gặp như hoa Ưu-đàm; các Tỳ-kheo hoan hỷ vâng làm.
 
 ## Ý nghĩa
 
@@ -102,4 +116,3 @@ Một hành động nhỏ với con vật nhỏ cũng mang nhân duyên; chuyệ
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,35 +23,36 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Nhẫn nhục độ vô cực: các chuyện 42–54](/blog/luc-do-tap-kinh-nhan-nhuc-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vượn chúa cõng người rơi xuống hang lên mặt đất rồi nằm nghỉ vì mệt. Người ấy đói, lấy đá đập đầu vượn định ăn thịt. Vượn không oán, chỉ nguyện đời sau gặp Phật và đừng như người ấy.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47</div><div class="kinh-body">
+<p class="viet">47- Thuở xưa, Bồ-tát thân làm con vượn, sức quản bầy nhỏ, minh triết hơn người, thường mang lòng Từ rộng lớn cứu vớt chúng sinh. Một hôm, leo cây hái trái, vượn thấy trong hang núi có người bị rớt xuống đấy không thể tự lên được, suốt ngày khóc thương, kêu trời xin được sống. Nghe tiếng kêu bi ai, vượn rơi nước mắt, nghĩ: “Ta thề dốc thành Phật là vì những chúng sinh như thế. Nay nếu không đem được người này ra khỏi hang thì anh ta sẽ chết. Ta phải tìm cách xuống hang cõng hắn ra.” Vượn liền xuống hang tối, bảo người ấy tựa vào mình, rồi níu vịn cỏ leo lên núi, đặt vào chỗ đất bằng, chỉ đường cho hắn, rồi nói:</p>
+<p class="viet">-Tại đây ngươi đi được rồi, từ nay về sau phải thận trọng, không nên làm điều ác.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 47 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為獼猴，力幹尠輩，明哲踰人，常懷普慈拯濟眾生。處在深山，登樹採果，覩山谷中有窮陷人，不能自出，數日哀號，呼天乞活。獼猴聞哀，愴為流淚曰：『吾誓求佛，唯為斯類耳。今不出此人，其必窮死。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi my hầu, lực cán tiển bối, minh triết du nhân, thường hoài phổ từ chửng tể chúng sanh. Xử tại thâm sơn, đăng thụ thái quả, đổ sơn cốc trung hữu cùng hãm nhân, bất năng tự xuất, số nhật ai gào, hô thiên khất hoạt. My hầu văn ai, sảng vi lưu lệ viết: ‘Ngô thệ cầu Phật, duy vi tư loại nhĩ. Kim bất xuất thử nhân, kỳ tất cùng tử.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 27b14-b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm vượn, thấy một người rơi xuống hang núi không lên được, khóc kêu trời. Vượn nghĩ mình thề thành Phật chính vì những chúng sinh như vậy, liền xuống hang cõng người ấy leo lên, chỉ đường và dặn từ nay phải thận trọng, chớ làm điều ác.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 47 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát thân làm con vượn, sức quản bầy nhỏ, minh triết hơn người, thường mang lòng Từ rộng lớn cứu vớt chúng sinh. Một hôm, leo cây hái trái, vượn thấy trong hang núi có người bị rớt xuống đấy không thể tự lên được, suốt ngày khóc thương, kêu trời xin được sống. Nghe tiếng kêu bi ai, vượn rơi nước mắt, nghĩ: “Ta thề dốc thành Phật là vì những chúng sinh như thế. Nay nếu không đem được người này ra khỏi hang thì anh ta sẽ chết.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47</div><div class="kinh-body">
+<p class="viet">Đem người ra khỏi hang mệt nhọc quá, nên vượn nằm lăn ra nghỉ. Người ấy nghĩ: “Ở trong hang bị đói khát, nay ra ngoài cũng vậy, nào có khác gì đâu!”. Lòng hắn nghĩ phải giết con vượn này ăn thịt, để cứu mạng mình, chẳng phải là nên lắm sao! Rồi hắn dùng đá đập vào đầu vượn, máu tuôn đỏ cả đất. Vượn đang nằm cả kinh thức dậy, leo vội lên cây, nhưng lòng không ý giận, còn từ bi thương xót cho người đã mang lòng ác độc. Rồi vượn tự nghĩ: “Sức ta không thể độ được, xin nguyện đời sau thường gặp được chư Phật, tin theo đạo giáo và tu hành theo đó để được độ, đời đời chớ có niệm ác như người này.”</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh nhẫn nhục "như vậy". Chuyện 47 kết như sau:
+Vượn mệt nằm nghỉ; người ấy nghĩ ra ngoài vẫn đói như trong hang, nên lấy đá đập đầu vượn để ăn thịt, máu chảy đỏ đất. Vượn tỉnh dậy leo lên cây, không giận mà thương người mang lòng ác, nguyện đời sau gặp chư Phật, tu theo đạo để được độ và đời đời đừng có ác niệm như người này.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 47 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸比丘：「獼猴者，吾身是也。谷中人者，調達是。菩薩法忍度無極行忍辱如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “My hầu giả, ngô thân thị dã. Cốc trung nhân giả, điệu đạt thị. Bồ tát pháp nhẫn độ vô cực hành nhẫn nhục như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 27b28-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_005" target="_blank" rel="noopener">CBETA T0152_005</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 47 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Con vượn là thân Ta, còn người ở trong hang là Điều-đạt. Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q5/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">-Con vượn là thân Ta, còn người ở trong hang là Điều-đạt.</p>
+<p class="viet">Bồ-tát thực hành pháp Nhẫn độ vô cực đã nhẫn nhục như vậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 5, chuyện 47; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: con vượn là thân Ngài, người trong hang là Điều-đạt. Chuyện kết: Bồ-tát thực hành pháp Nhẫn độ vô cực, đã nhẫn nhục như vậy.
 
 ## Ý nghĩa
 
@@ -94,4 +95,3 @@ Nhẫn trước sự phụ ơn trắng trợn; truyện cũng cho thấy giới 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 5, bản CBETA (.tw/zh/T0152_005).
 - Việt: Kinh Lục Độ Tập. (quyển 5).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

@@ -23,37 +23,61 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Một người giàu cho con của bạn ngàn lượng vàng làm vốn nhưng hắn ăn chơi tiêu hết. Ông chỉ con chuột chết trên đống phân và bảo người khôn còn dựng nghiệp được từ đó. Một đứa trẻ ăn xin nghe được, nhặt chuột chết đem nướng bán lấy hai tiền, dần dần làm ăn nên giàu có.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 22 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大理家，積寶齊國，常好濟貧惠逮眾生，受一切歸猶海含流。時，有友子，以泆蕩之行，家賄消盡。理家愍焉，教之曰：『治生以道，福利無盡。』以金千兩給子為本。對曰：『敬諾。不敢違明誨。』即以行賈。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại lý gia, tích bảo tề quốc, thường hảo tể bần huệ đãi chúng sanh, thọ nhất thiết quy do hải hàm lưu. Thời, hữu hữu tử, dĩ dật đãng chi hành, gia hối tiêu tận. Lý gia mẫn yên, giáo chi viết: ‘Trị sanh dĩ đạo, phúc lợi vô tận.’ Dĩ kim thiên lưỡng cấp tử vi bản. Đối viết: ‘Kính nặc. Bất cảm vi minh hối.’ Tức dĩ hành giả.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 13c24-14a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 22 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát là một nhà giàu có, tích chứa của báu ngang với kho tàng cả nước, thường ưa cứu giúp kẻ bần cùng, bố thí cho khắp chúng sinh, nhận tất cả muôn loài nương nhờ như biển cả nhận các dòng sông.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22</div><div class="kinh-body">
+<p class="viet">22- Thuở xưa, Bồ-tát là một nhà giàu có, tích chứa của báu ngang với kho tàng cả nước, thường ưa cứu giúp kẻ bần cùng, bố thí cho khắp chúng sinh, nhận tất cả muôn loài nương nhờ như biển cả nhận các dòng sông.</p>
 <p class="viet">Bấy giờ có đứa con người bạn, do hành động phóng đãng, nên cửa nhà tiêu tan. Người nhà giàu thương xót dạy:</p>
 <p class="viet">-Lấy đạo lý sống với đời thì phúc lợi không bao giờ hết. Ta đem ngàn lượng vàng cho con để làm vốn.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">Hắn thưa:</p>
+<p class="viet">-Thưa vâng! Con không dám trái lời dạy dỗ sáng suốt.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Bồ-tát là nhà giàu có của báu ngang kho tàng cả nước, thường cứu giúp kẻ nghèo, nhận muôn loài nương nhờ như biển nhận sông. Thấy con người bạn phóng đãng đến tán gia, ông dạy sống theo đạo lý thì phúc lợi không hết và cho ngàn lượng vàng làm vốn; người ấy hứa vâng lời.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 22 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 22 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">言行相扶，明猶日月，含懷眾生成濟萬物，斯大人之明也。行者是地，萬物所由生矣。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngôn hành tương phò, minh do nhật nguyệt, hàm hoài chúng sanh thành tể vạn vật, tư đại nhân chi minh dã. Hành giả thị địa, vạn vật sở do sanh hĩ. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 14a17-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22</div><div class="kinh-body">
+<p class="viet">Hắn liền đem số vàng ấy làm vốn đi buôn bán. Nhưng hắn vốn tánh hạnh tà hèn, ưa việc quỷ mị, dâm đãng, rượu chè, vui chơi nên của cái đó hết dần, trở lại bần cùng. Do có năm hạnh như thế nên tiền của sạch túi, nghèo cũng hoàn nghèo. Khi đó, ngoài cửa nhà người giàu ấy có con chuột chết trên đống phân, người nhà giàu bèn chỉ cho hắn ta thấy và bảo:</p>
+<p class="viet">-Này, kẻ sĩ thông minh với cái thây con chuột chết kia cũng có thể nuôi sống mình và tạo nên sự nghiệp, huống hồ là con có ngàn lượng vàng mà lại cùng khốn sao? Nay ta lại cấp cho con một ngàn lượng vàng nữa.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 22 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Còn Tỳ-kheo Bàn Đặc chỉ nhớ làm theo một câu nói của Ta cho đến đổi đời. Ôi! Có nói không làm thì như mỡ gặp ánh nắng tự hoại. Ây là trí của kẻ tiểu nhân. Lời nói đi đôi với việc làm thì sáng như mặt trời mặt trăng, thương tưởng chúng sinh, giúp thành muôn vật. Ấy là sự sáng suốt của bậc Đại nhân. Người thực hiện là đất, muôn vật do đó sinh ra. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Vì tánh tà hèn, ham quỷ mị, dâm đãng, rượu chè, người ấy tiêu hết vốn và lại nghèo. Nhà giàu chỉ con chuột chết trên đống phân, nói kẻ sĩ thông minh dùng xác chuột cũng có thể lập nghiệp, huống là có ngàn lượng vàng, rồi cho thêm ngàn lượng nữa.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22</div><div class="kinh-body">
+<p class="viet">Lúc ấy, có một đứa trẻ ăn xin từ xa nghe được lời dạy ấy, lòng bồi hồi xúc động. Đi xin ăn xong trở lại, nó lấy con chuột chết ấy đem về. Theo lời dạy hay của người nhà giàu, nó xin đủ các thứ gia vị ướp rồi nướng, đem bán được hai tiền. Nó dùng số tiền ấy làm vốn mua bán rau, dần dà có hơn bạc trăm. Từ buôn bán nhỏ trở thành buôn bán lớn, chẳng mấy lúc trở thành người giàu có trong vùng. Lúc rảnh rỗi bèn nhớ lại: “Ta vốn là đứa trẻ ăn xin, nhờ nhân duyên gì mà được của này?”. Rồi sực tỉnh ra: nhờ lời dạy hiền thiện của người giàu kia cho một đứa trẻ ương bướng mà ta có được của báu này. Đã thọ ân thì phải đáp trả mới là người sáng suốt.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22; trích nguyên văn trọn đoạn</span></div></div>
+
+Một đứa trẻ ăn xin nghe lời ấy, đem con chuột chết về ướp nướng bán được hai tiền, dùng làm vốn buôn rau, dần thành người giàu trong vùng. Lúc rảnh nó nghĩ lại, nhận ra mình giàu là nhờ lời dạy của nhà giàu kia, và cho rằng đã thọ ân thì phải đền đáp.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22</div><div class="kinh-body">
+<p class="viet">Bèn làm một cái mâm bạc và con chuột bằng vàng, trong bụng chứa đầy các thứ châu báu danh tiếng, dùng lụa phủ lên. Lại đem chuột vàng báu ấy bày lên mâm bạc, bốn bên kết treo các thứ chuỗi ngọc báu và các thứ ngon quý, rồi mang sang lễ nhà giàu kia, thuật rõ lý do, nên nay xin đền đáp ân trời biển nọ. Người nhà giàu nói: Hay thay bậc Trượng phu đã có thể làm theo lời giáo huấnđó!</p>
+<p class="viet">Rồi người nhà giàu liền đem con gái gả cho, cả gia sản cũng giao luôn và nói:</p>
+<p class="viet">-Con là con cháu của ta, phải thờ Phật, quy y Tam bảo, đem bốn thứ tâm để cứu giúp chúng sinh.</p>
+<p class="viet">Anh ta thưa:</p>
+<p class="viet">-Con quyết tâm tu theo lời Phật dạy.</p>
+<p class="viet">Sau này làm người kế thừa gia thế ấy, cả nước đều khen là người con hiếu đạo.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22; trích nguyên văn trọn đoạn</span></div></div>
+
+Anh làm mâm bạc và con chuột vàng chứa đầy châu báu đem đến tạ ơn, kể rõ lý do. Nhà giàu khen anh biết làm theo lời dạy, gả con gái và giao gia sản, dặn phải thờ Phật, quy y Tam bảo, dùng bốn tâm cứu giúp chúng sinh; anh hứa tu theo lời Phật, về sau được cả nước khen là con hiếu.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Sa-môn:</p>
+<p class="viet">-Người nhà giàu là thân Ta. Tên đãng tử kia là Điều-đạt, người nhờ chuột mà trở nên giàu kia là Tỳ-kheo Bàn Đặc. Điều-đạt nhớ tới sáu ức phẩm kinh của Ta, nhưng nói thuận làm nghịch, khi chết bị đọa vào địa ngục Thái sơn. Còn Tỳ-kheo Bàn Đặc chỉ nhớ làm theo một câu nói của Ta cho đến đổi đời. Ôi! Có nói không làm thì như mỡ gặp ánh nắng tự hoại. Ây là trí của kẻ tiểu nhân. Lời nói đi đôi với việc làm thì sáng như mặt trời mặt trăng, thương tưởng chúng sinh, giúp thành muôn vật. Ấy là sự sáng suốt của bậc Đại nhân. Người thực hiện là đất, muôn vật do đó sinh ra.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 22; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: nhà giàu là thân Ngài, kẻ đãng tử là Điều-đạt, người nhờ chuột mà giàu là Tỳ-kheo Bàn Đặc. Điều-đạt nhớ sáu ức phẩm kinh mà nói thuận làm nghịch nên đọa địa ngục, còn Bàn Đặc chỉ làm theo một câu mà đổi đời; có nói không làm như mỡ gặp nắng, lời đi đôi với việc làm thì sáng như mặt trời mặt trăng.
 
 ## Ý nghĩa
 
@@ -108,4 +132,3 @@ Vốn quý nhất là chí và cách dùng của; lời dạy đúng gặp ngư�
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

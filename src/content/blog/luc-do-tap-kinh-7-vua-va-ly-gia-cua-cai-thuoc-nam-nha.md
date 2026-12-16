@@ -23,45 +23,64 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Vị vua công minh lần đầu đi xem dân tình, thấy nhà giàu sung túc liền muốn trưng thu để nuôi quân. Một lý gia tâu rằng của cải thật ra là phần của năm nhà (những thế lực có thể lấy mất của bất cứ lúc nào), chỉ công đức bố thí là còn. Vua tỉnh ngộ, mở kho bố thí, nước giàu dân yên.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 7 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為大國王，理民以正，心無偏頗，然不遊觀。國相啟曰：『願一出遊。』王曰：『大善！』明日即出。人民悅豫，普得其所，覩國富姓居舍妙雅，瓦以金銀，服飾光道，曰：『吾國豐哉！』心甚欣豫。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi đại quốc vương, lý dân dĩ chánh, tâm vô thiên pha, nhiên bất du quán. Quốc tương khởi viết: ‘Nguyện nhất xuất du.’ Vương viết: ‘Đại thiện!’ Minh nhật tức xuất. Nhân dân duyệt dự, phổ đắc kỳ sở, đổ quốc phú tính cư xá diệu nhã, ngoã dĩ kim ngân, phục sức quang đạo, viết: ‘Ngô quốc phong tai!’ Tâm thậm hân dự.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 3b09-b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa có vị Bồ-tát làm đại quốc vương, dùng lẽ chánh trực để trị dân, lòng không thiên lệch, nhưng chẳng chịu đi xem xét dân tình. Vị tướng quốc tâu:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7</div><div class="kinh-body">
+<p class="viet">7- Xưa có vị Bồ-tát làm đại quốc vương, dùng lẽ chánh trực để trị dân, lòng không thiên lệch, nhưng chẳng chịu đi xem xét dân tình. Vị tướng quốc tâu:</p>
 <p class="viet">-Xin vua rời cung đi xem xét dân tình một lần.</p>
 <p class="viet">Nhà vua nói:</p>
 <p class="viet">-Rất tốt!</p>
 <p class="viet">Rạng ngày liền ra đi. Dân chúng vui mừng, đều được như ý. Vua thấy nhà giàu trong nước chỗ ở đẹp đẽ, lợp ngói vàng bạc, phục sức lộng lẫy. Vua rất vui mừng, bèn nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Nước ta giàu có thay!</p>
+<p class="viet">Trở về cung, nhớ việc này, nhà vua nói:</p>
+<p class="viet">-Các Lý gia (Ly-xa) ấy đã đem lại ích lợi gì cho đất nước?</p>
+<p class="viet">Bèn ra lệnh trưng dụng số tài sản kia để nuôi quân.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7; trích nguyên văn trọn đoạn</span></div></div>
 
-Bản dịch của Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát (quyển 1) diễn đạt cùng đoạn này theo lối văn gọn, gần sát câu bốn chữ của bản Hán:
+Vị vua Bồ-tát trị dân chánh trực nhưng không đi xem xét dân tình, nên tướng quốc khuyên vua ra khỏi cung. Thấy nhà giàu lợp ngói vàng bạc, vua mừng vì nước giàu, nhưng về cung lại hỏi các Lý gia ấy có ích gì cho nước, rồi ra lệnh trưng dụng tài sản của họ để nuôi quân.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 7 (bản Lê Mạnh Thát) - Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam)</div><div class="kinh-body">
-<p class="viet">Xưa có Bồ tát làm đại quốc vương, lấy điều ngay thẳng trị dân, lòng không thiên lệch, nhưng không đi xem xét dân tình. Vị tướng quốc tâu: “Xin vua đi xem một lần”. Vua nói: “Tốt lắm”. Hôm sau liền đi. Dân chúng vui vẻ, đều được như ý, vua thấy nhà giàu trong nước ở nhà đẹp đẽ, lợp ngói vàng bạc, ăn mặc rực đường.</p>
-<span class="kinh-cite">Việt: Lê Mạnh Thát dịch (Tổng tập Văn học Phật giáo Việt Nam) (<a href="https://thuvienphatviet.com/le-manh-that-dich-luc-do-tap-kinh/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7</div><div class="kinh-body">
+<p class="viet">Có một Lý gia tài sản riêng có đến ba ngàn vạn, viết sớ trình lên vua. Vua giận, nói:</p>
+<p class="viet">-Sao dấm khinh ta?</p>
+<p class="viet">Người ấy thưa:</p>
+<p class="viet">-Thần từ nhỏ đến lớn lo làm ăn, nói chung là có được ít nhiều của riêng. Còn châu báu trong nhà đều là phần của năm nhà, không phải của riêng thần có.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Sao gọi là của riêng?</p>
+<p class="viet">Người đó đáp:</p>
+<p class="viet">-Lòng nghĩ đến công Phật, miệng nói lời Phật dạy, thân làm việc Phật, bỏ phần của năm nhà ra để xây dựng chùa am thờ Phật, thờ kính Thánh chúng, cúng dường thức ăn uống, y phục, từ bi nuôi dưỡng các loài bò, bay, máy, cựa… Việc gì lòng đã không ưa thì không đem đến cho kẻ khác. Phước đức ây gắn liền với ta như bóng theo hình, nên gọi là của riêng. Còn phần của năm nhà ấy, một là nước, hai là lửa, ba là giặc, bốn là quan, năm là vì mạng hết. Thân mất rồi của báu trong nhà bỏ lại cho đời, ra đi một mình, cửa họa phúc chưa biết về đâu. Thấy đời như mộng huyễn nên chẳng dám có. Nếu tính phần của năm nhà thì có đến hàng mười ức. Đấy chính là hang ổ của tai họa, thường sợ nguy đến mình nên đâu dám có của riêng. Xin quân sĩ hãy chở đi để trừ cái lo cho thần.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 7 kết như sau:
+Một Lý gia có ba ngàn vạn của riêng dâng sớ, khiến vua giận cho là khinh mình. Ông giải thích: của riêng thật sự là phước đức do nghĩ, nói, làm việc Phật, dựng chùa, cúng dường, thương nuôi muôn loài, theo mình như bóng theo hình; còn châu báu trong nhà là phần của năm nhà — nước, lửa, giặc, quan và lúc mạng hết — nên xin quân sĩ cứ chở đi.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 7 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸沙門：「時王者，吾身是。理家者，秋鷺子是。勸王觀國者，阿難是。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư sa môn: “Thời vương giả, ngô thân thị. Lý gia giả, thu lộ tử thị. Khuyến vương quán quốc giả, A-nan thị. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 3c09-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_001" target="_blank" rel="noopener">CBETA T0152_001</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 7 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Nhà vua thời ấy chính là thân Ta, người Lý gia là Tôn giả Thu Lộ Tử (Xá-lợi-phất), người khuyên vua đi xem xét dân tình là Tôn giá A-nan. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q1/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7</div><div class="kinh-body">
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Lời đó thật lòng thay!</p>
+<p class="viet">Bèn cho phép người ấy ra đi. Vua lui vào trai phòng, tĩnh tâm suy nghĩ, liền tỉnh ngộ:</p>
+<p class="viet">-Thân còn chẳng giữ được, huống chi là đất nước, vợ con, những thứ ấy có thể tồn tại lâu dài được sao?</p>
+<p class="viet">Nhà vua liền soạn chép kinh Phật, đọc tụng, giải nghĩa, tâm cấu uế được trừ sạch, tiến cử quan trung hậu, nhận lời can gián đại xá cho cả nước, trả châu báu lại cho dân, hậu đãi quan lại, bàn việc khoan chánh. Vua gọi quần thần bảo:</p>
+<p class="viet">-Phàm người không thấy được nghĩa sâu, trọng của kinh Phật thì chỉ là hạng mù điếc thôi! Lý gia kia giàu có, chỉ ta là nghèo thôi,</p>
+<p class="viet">Vua liền ra lệnh phân chia của báu cho trong nước, cứu giúp những người nghèo khốn, cho dân chúng những gì họ muốn, lập chùa, am thờ Phật, thắp hương, cúng dường thức ăn uống cho các vị Sa-môn, bản thân nhà vua thực hiện sáu ngày trai. Cứ như vậy suốt ba năm, bốn cõi yên tịnh, trộm cướp đều dứt, năm thứ lúa thóc được mùa, dân chúng hết cảnh cơ hàn. Sau khi chết nhà vua liền được sinh lên cõi trời thứ hai.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua nhận lời ấy là thật, cho người ra về, rồi vào trai phòng suy nghĩ và tỉnh ngộ rằng thân còn không giữ được, huống là nước và vợ con. Vua chép, tụng, giảng kinh Phật, đại xá, trả châu báu cho dân, phân chia của cải giúp người nghèo, lập chùa, cúng dường Sa-môn, giữ sáu ngày trai; ba năm sau nước yên, được mùa, và vua sinh lên cõi trời thứ hai.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Sa-môn:</p>
+<p class="viet">-Nhà vua thời ấy chính là thân Ta, người Lý gia là Tôn giả Thu Lộ Tử (Xá-lợi-phất), người khuyên vua đi xem xét dân tình là Tôn giá A-nan.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 1, chuyện 7; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: vua là thân Ngài, Lý gia là Tôn giả Thu Lộ Tử (Xá-lợi-phất), người khuyên vua xem dân tình là Tôn giả A-nan. Chuyện kết: Bồ-tát tu hạnh Độ vô cực, thực hành bố thí như vậy.
 
 ## Ý nghĩa
 
@@ -125,5 +144,4 @@ Của cải vốn không bền; người cầm quyền nghe được lời can t
 ## Nguồn tham khảo
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 1, bản CBETA (.tw/zh/T0152_001).
-- Việt: Kinh Lục Độ Tập. (quyển 1). Lê Mạnh Thát dịch.
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Kinh Lục Độ Tập. (quyển 1). Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát dịch.

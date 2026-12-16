@@ -23,35 +23,87 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Giới độ vô cực: các chuyện 27–41](/blog/luc-do-tap-kinh-tri-gioi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Voi chúa đem hoa sen tặng vợ cả; vợ nhỏ ghen hận chết, tái sinh làm phu nhân của vua và sai thợ săn giả làm Sa-môn bắn voi lấy ngà. Voi chúa thấy áo Sa-môn nên không chống lại, tự cho ngà. Phu nhân cầm ngà thì bị sét đánh, đọa địa ngục.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
+<p class="viet">28-Thuở xưa, Bồ-tát thân làm voi chúa, tấm lòng rộng xa, biết có Phật, có Pháp, có Tỳ-kheo Tăng, thường quy y Tam bảo, luôn đem lòng Từ rộng lớn cứu giúp chúng sinh, nguyện khi thành Phật sẽ độ tất cả. Bầy voi đi theo có năm trăm con, trong đó có hai con là vợ voi chúa. Một hôm, voi chúa dầm mình trong nước hái được một cành hoa sen màu sắc rất đẹp đem về cho vợ cả. Vợ cả được hoa, vui sướng nói:</p>
+<p class="viet">-Băng giá rất lạnh, làm sao có được hoa này?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 28 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩，身為象王，其心弘遠，照知有佛、有法、有比丘僧，常三自歸，每以普慈拯濟眾生，誓願得佛當度一切。從五百象，時有兩妻。象王於水中得一蓮華，厥色甚妙，以惠嫡妻。嫡妻得華，欣懌曰：『氷寒尤甚，何緣有斯華乎？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát, thân vi tượng vương, kỳ tâm hoằng viễn, chiếu tri hữu Phật, hữu pháp, hữu Tỳ-kheo tăng, thường tam tự quy, mỗi dĩ phổ từ chửng tể chúng sanh, thệ nguyện đắc Phật đương độ nhất thiết. Tòng ngũ bách tượng, thời hữu lưỡng thê. Tượng vương ư thủy trung đắc nhất liên hoa, quyết sắc thậm diệu, dĩ huệ đích thê. Đích thê đắc hoa, hân dịch viết: ‘Băng hàn vưu thậm, hà duyên hữu tư hoa hồ?</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 17a19-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+Bồ-tát làm voi chúa quy y Tam bảo, đem lòng Từ cứu chúng sinh, dẫn đàn năm trăm voi, trong đó có hai vợ. Voi chúa hái được một cành sen đẹp giữa lúc băng giá đem cho vợ cả, và voi vợ cả vui mừng.
 
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 28 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thuở xưa, Bồ-tát thân làm voi chúa, tấm lòng rộng xa, biết có Phật, có Pháp, có Tỳ-kheo Tăng, thường quy y Tam bảo, luôn đem lòng Từ rộng lớn cứu giúp chúng sinh, nguyện khi thành Phật sẽ độ tất cả. Bầy voi đi theo có năm trăm con, trong đó có hai con là vợ voi chúa. Một hôm, voi chúa dầm mình trong nước hái được một cành hoa sen màu sắc rất đẹp đem về cho vợ cả. Vợ cả được hoa, vui sướng nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Đoạn 2
 
-## Đoạn kết và lời nhận diện tiền thân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
+<p class="viet">Vợ nhỏ tánh tham lam ganh ghét, giận dữ thề: “Có cơ hội ta sẽ dùng thứ độc cực mạnh giết chết ngươi”. Sau đó, vì uất khí mà chết. Hồn linh hóa làm con gái của nhà Tứ tánh, nhan sắc hơn người, tâm trí thông sáng, hiểu rộng việc xưa nay, ngửa xem thiên văn, biết rõ thời suy thịnh. Nhà vua nghe được, nên cưới về làm phu nhân. Vừa vào cung là tâu rõ về chính sách trị nước, nghĩa lý phù hợp với một bề tôi trung thành. Nhà vua đẹp lòng nên càng yêu kính, mỗi lời nói ra liền được vua nghe theo. Một hôm phu nhân nói:</p>
+<p class="viet">-Thiếp nằm mơ thấy con voi sáu ngà, lòng muôn lấy ngà ấylàm đồ trang sức, nếu nhà vua không cho, thiếp chắc không sống nổi.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Đừng nói chuyện gàn dở, người nghe sẽ cười cho!</p>
+<p class="viet">Phu nhân thưa rồi liền sinh mối ưu uất.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh trì giới "như vậy". Chuyện 28 kết như sau:
+Voi vợ nhỏ ganh ghét, thề sẽ dùng độc giết vợ cả, rồi uất khí mà chết, tái sinh làm con gái nhà Tứ tánh, thông minh xinh đẹp và được vua cưới làm phu nhân. Bà nói mơ thấy voi sáu ngà, đòi lấy ngà làm đồ trang sức, nếu không sẽ không sống nổi; vua gạt đi, bà sinh ưu uất.
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 28 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">佛告諸沙門：「爾時象王者，我身是也。大婦者，求夷是。獵者，調達是。小夫人者，好首是。菩薩執志度無極行持戒如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư sa môn: “Nhĩ thời tượng vương giả, ngã thân thị dã. Đại phụ giả, cầu di thị. Liệp giả, điệu đạt thị. Tiểu phu nhân giả, hảo thủ thị. Bồ tát chấp chí độ vô cực hành trì giới như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 17b26-c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_004" target="_blank" rel="noopener">CBETA T0152_004</a>; trích một phần đoạn)</span></div></div>
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 28 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Chúa voi ấy là thân Ta, vợ lớn của voi nay là Cừu-di, thợ săn là Điều-đạt, vợ bé là Hảo Thủ. Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q4/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
+<p class="viet">Vua cho mời bốn vị quan đến để luận bàn, tự cho rằng mình nằm mộng, rồi hỏi:</p>
+<p class="viet">-Xưa nay có con voi như thế sao?</p>
+<p class="viet">Một bề tôi thưa:</p>
+<p class="viet">-Không hề có như vậy.</p>
+<p class="viet">Một bề tôi khác nói:</p>
+<p class="viet">-Nhà vua không nằm mơ như thế.</p>
+<p class="viet">Một vị quan nữa tâu:</p>
+<p class="viet">-Đã từng nghe có nó nhưng ở xa lắm.</p>
+<p class="viet">Một ông khác nói:</p>
+<p class="viet">-Nếu có thể đến đó được thì nay trời Đế Thích đang bay liệng ở chỗ ấy.</p>
+<p class="viet">Bốn vị bề tôi liền cho gọi đám thợ săn bốn phương tới hỏi. Thợ săn phương Nam đáp:</p>
+<p class="viet">-Người cha quá cố của tôi thường kể: Có con voi như thế nhưng ở xa và khó đến lắm.</p>
+<p class="viet">Các quan tâu lên rằng có người kia biết. Nhà vua liền cho đòi hắn đến gấp. Hắn tới, phu nhân bảo:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua giả nói là mình nằm mộng và hỏi bốn vị quan; mỗi người đáp một cách, có người nói từng nghe có voi ấy ở rất xa. Họ gọi thợ săn bốn phương đến, và thợ săn phương Nam nói cha mình từng kể có con voi như vậy, nên vua cho đòi hắn.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
+<p class="viet">-Ngươi đi thẳng về phương Nam chừng ba ngàn dặm thì gặp núi, vào núi, đi chừng hai ngày nữa thì đến chỗ voi ở. Rồi ngươi đào hầm bên đường, cạo bỏ râu tóc, mặc đồ Sa-môn, ngồi trong hầm bắn voi, cắt lấy hai ngà của nó rồi mang về đây.</p>
+<p class="viet">Thợ săn theo lời chỉ bảo mà làm, đi đến chỗ voi ở. Trước khi bắn voi, hắn mặc pháp phục, mang bình bát, đứng đợi trong hầm. Voi chúa thấy Sa-môn liền cúi đầu nói:</p>
+<p class="viet">-Kính chào đạo sĩ! Đạo sĩ vì việc gì mà muốn hại thân mạngtôi?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">-Muốn được cặp ngà của ngươi.</p>
+<p class="viet">Voi chúa nói:</p>
+<p class="viet">-Ta đau đớn khó chịu nổi, ngươi mau lấy ngà đi đi, đừng khuấy động lòng ta khiến sinh niệm ác.Ai tâm đã nghĩ ác thì chết sẽ đọa vào đường địa ngục, ngạ quỷ, súc sinh. Còn ai giữ nhẫn, làm từ, ác đến thiện đi là hạnh cao của Bồ-tát, cho dù có bị băm vằm xương thịt, trọn không hề trái với hạnh ấy. Ai tu theo hạnh đó, chết liền sinh lên cõi trời, chóng được diệt độ.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Phu nhân chỉ đường về phương Nam, dặn đào hầm, cạo râu tóc, mặc đồ Sa-môn mà bắn voi lấy ngà. Thấy người mặc pháp phục, voi chúa cúi đầu hỏi vì sao muốn hại mình; nghe đáp muốn lấy ngà, voi bảo mau lấy đi kẻo mình sinh niệm ác, vì giữ nhẫn, làm từ dù bị băm vằm cũng không trái là hạnh cao của Bồ-tát.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
+<p class="viet">Người thợ săn liền cắt lấy ngà. Voi chúa nói:</p>
+<p class="viet">-Đạo sĩ phải đi ngay, không nên để bầy voi tìm được dấuchân!</p>
+<p class="viet">Voi chờ thợ săn đi xa, đau đớn khó nhịn nổi, liền lăn ra đất, rống to lên một lát thì chết, tức khắc được sinh lên trời. Bốn phíabầy voi chạy lại, chúng đều nói:</p>
+<p class="viet">-Người nào đã giết hại vua ta.</p>
+<p class="viet">Rồi chúng đi tìm, nhưng không thấy gì liền trở lại ôm lấy xác voi chúa thương khóc</p>
+<p class="viet">Thợ săn đem ngà voi về triều. Nhà vua thấy ngà voi lòng liền hoảng sợ. Phu nhân lấy ngà voi cầm trong tay, vừa muốn xem thì sấm chớp nổ vang đánh bà hộc máu, chết đọa vào địa ngục.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Voi chúa dặn thợ săn đi ngay kẻo bầy voi tìm thấy dấu chân, chờ hắn đi xa rồi mới lăn ra chết và liền sinh lên trời. Bầy voi tìm kẻ giết vua mình không được, trở lại ôm xác khóc thương. Thợ săn đem ngà về, vua thấy thì hoảng sợ, còn phu nhân vừa cầm ngà thì bị sấm sét đánh chết, đọa địa ngục.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các vị Sa-môn.</p>
+<p class="viet">-Chúa voi ấy là thân Ta, vợ lớn của voi nay là Cừu-di, thợ săn là Điều-đạt, vợ bé là Hảo Thủ.</p>
+<p class="viet">Bồ-tát giữ chí tu hạnh Độ vô cực, đã thực hành trì giới nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 4, chuyện 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nhận diện: voi chúa là thân Ngài, vợ lớn là Cừu-di, thợ săn là Điều-đạt, vợ bé là Hảo Thủ. Chuyện kết: Bồ-tát giữ chí tu hạnh Độ vô cực, thực hành trì giới như vậy.
 
 ## Ý nghĩa
 
@@ -126,4 +178,3 @@ Voi chúa giữ lòng kính trọng chiếc áo tu ngay cả khi người mặc 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 4, bản CBETA (.tw/zh/T0152_004).
 - Việt: Kinh Lục Độ Tập. (quyển 4).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.

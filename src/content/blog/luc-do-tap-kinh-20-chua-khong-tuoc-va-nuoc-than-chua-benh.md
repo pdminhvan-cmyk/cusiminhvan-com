@@ -23,37 +23,80 @@ index: false
 
 Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
-## Câu chuyện (diễn ý)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Phu nhân của vua nằm mộng thấy thịt khổng tước chữa được bệnh; thợ săn bắt được chúa Khổng tước bằng mồi mật. Khổng tước xin không bị giết mà dùng nước được chú nguyện để chữa bệnh cho phu nhân và người trong nước. Từ đó chim đi khắp nơi đem thuốc bố thí.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Linh Sơn Pháp Bảo Đại Tạng Kinh), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phần trên là tóm lược của người biên tập, không phải bản dịch. Dưới đây là nguyên văn Hán (CBETA) ở đầu và cuối chuyện, đặt cạnh bản Việt đã công bố.
+### Đoạn 1
 
-## Nguyên văn mở đầu
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 20 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">昔者菩薩為孔雀王，從妻五百，委其舊匹，欲青雀妻。青雀[＊]唯食甘露好菓，孔雀為妻日行取之。其國王夫人有疾，夢覩孔雀，云其肉可為藥。寤以啟聞，王命獵士疾行索之。夫人曰：『誰能得之，娉以季女，賜金百斤。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích giả bồ tát vi khổng tước vương, tòng thê ngũ bách, ủy kỳ cựu thất, dục thanh tước thê. Thanh tước [ ＊ ] duy thực cam lộ hảo quả, khổng tước vi thê nhật hành thủ chi. Kỳ quốc vương phu nhân hữu tật, mộng đổ khổng tước, vân kỳ nhục khả vi dược. Ngụ dĩ khởi văn, vương mạng liệp sĩ tật hành sách chi. Phu nhân viết: ‘Thuỳ năng đắc chi, phinh dĩ quý nữ, tứ kim bách cân.</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 13a15-a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
-
-<div class="kinh"><div class="kinh-head">Mở đầu chuyện 20 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Xưa, Bồ-tát làm chúa Khổng tước, vợ hầu có đến năm trăm, nhưng đã bỏ hết vợ cũ để ham theo cô vợ Thanh tước. Cô Thanh tước này chỉ thích uống nước ngọt và ăn quả ngon. Khổng tước vì vợ nên ngày ngày phải đi kiếm lấy. Phu nhân của vua nước ấy có bệnh, nằm mơ thấy Khổng tước nói:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
+<p class="viet">20- Xưa, Bồ-tát làm chúa Khổng tước, vợ hầu có đến năm trăm, nhưng đã bỏ hết vợ cũ để ham theo cô vợ Thanh tước. Cô Thanh tước này chỉ thích uống nước ngọt và ăn quả ngon. Khổng tước vì vợ nên ngày ngày phải đi kiếm lấy. Phu nhân của vua nước ấy có bệnh, nằm mơ thấy Khổng tước nói:</p>
 <p class="viet">-Thịt nó có thể làm thuốc.</p>
 <p class="viet">Thức dậy, bèn tâu lên. Nhà vua liền ra lệnh cho thợ săn mau tìm bắt. Phu nhân nói:</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<p class="viet">-Ai bắt được Khổng tước thì sẽ gả con gái út cho và biếu thêm trăm cân vàng.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đoạn kết và lời nhận diện tiền thân
+Bồ-tát làm chúa Khổng tước, bỏ năm trăm vợ cũ để ham theo cô Thanh tước, ngày ngày phải đi kiếm nước ngọt, quả ngon cho cô. Phu nhân của vua nước ấy bệnh, mơ thấy thịt Khổng tước làm được thuốc; vua ra lệnh săn bắt, và phu nhân hứa gả con gái út cùng trăm cân vàng cho người bắt được.
 
-Phần lớn chuyện trong Lục Độ Tập Kinh kết bằng lời Đức Phật cho biết ai trong chuyện là tiền thân của Ngài và các đệ tử, rồi điệp khúc về hạnh bố thí "như vậy". Chuyện 20 kết như sau:
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 20 - Lục Độ Tập Kinh (T0152)</div><div class="kinh-body">
-<p class="han">孔雀王者，吾身是。國王者。舍利弗是。獵士者，調達是。夫人者。調達妻是也。菩薩慈惠度無極行布施如是。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khổng tước vương giả, ngô thân thị. Quốc vương giả. Xá-lợi-phất thị. Liệp sĩ giả, điệu đạt thị. Phu nhân giả. Điệu đạt thê thị dã. Bồ tát từ huệ độ vô cực hành bố thí như thị.”</p>
-<span class="kinh-cite">Hán: CBETA, T03, no. 152, p. 13b25-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0152_003" target="_blank" rel="noopener">CBETA T0152_003</a>; trích một phần đoạn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
+<p class="viet">Thợ săn trong nước chia nhau đi tìm khắp. Họ thấy Khổng tước chúa theo Thanh tước ở chỗ thường kiếm ăn, liền lấy mật trộn với lương khô, bôi lên cây ở mọi chốn. Khổng tước bèn lấy đem về cho vợ. Một thợ săn dùng thứ lương khô trộn mật ấy bôi nơi thân mình rồi ngồi đợi. Khổng tước đến lấy thức ăn, người này nhân đó bắt được. Khổng tước nói:</p>
+<p class="viet">-Ông đã đốc hết thân ắt là vì lợi. Tôi sẽ chỉ cho ông cả núi vàng, có thể là của báu vô tận, đổi lại, ông hãy tha mạng cho tôi.</p>
+<p class="viet">Người ấy nói:</p>
+<p class="viet">-Đại vương hứa cho ta cả trăm cân vàng và gả gái út làm vợ. Ta há tin được lời của ngươi?</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết chuyện 20 - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">-Chúa Khổng tước từ đó về sau, đi khắp tám phương, với tấm lòng lành đem thần dược bố thí, chữa khỏi bệnh tật cho chúng sinh. Chúa Khổng tước chính là thân Ta, quốc vương là Xá-lợi-phất, người thợ săn là Điều-đạt, phu nhân của vua ấy nay là vợ của Điều- đạt. Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://thienphatgiao.org/kinh-luc-do-tap-q3/" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+Thợ săn bôi lương khô trộn mật lên thân mình ngồi đợi, bắt được Khổng tước khi nó đến lấy thức ăn cho vợ. Khổng tước xin chỉ cả núi vàng để đổi mạng, nhưng người ấy không tin, chỉ tin lời hứa của vua.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
+<p class="viet">Thợ săn liền đem dâng lên vua. Khổng tước tâu:</p>
+<p class="viet">-Nhà vua giữ lòng nhân, đức ấy đâu đâu cũng thấm nhuần. Xin nghe lời mọn này: “Hãy cho tôi chút nước, tôi sẽ dùng tâm Từ chú nguyện, uống vào là lành bệnh ngay. Nếu không hiệu nghiệm,sẽ xin chịu tội cũng không muộn”.</p>
+<p class="viet">Nhà vua thuận theo ý của chim. Phu nhân dùng nước đã chú nguyện của Khổng tước, các bệnh đều khỏi, sắc đẹp rạng rỡ. Cung nhân cũng đều như thế. Cả nước khen vua lòng nhân từ bao la, xin tha mạng cho Khổng tước để người cả nước được tăng thêm tuổi thọ. Khổng tước nói:</p>
+<p class="viet">-Xin được ném thân vào hồ lớn kia để chú nguyện cho nước ở đó, nhằm chữạ bệnh cho dân chúng khắp nước. Nếu có nghi ngờ nguyện vọng này, xin cứ dùng gậy đánh vào thân tôi.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Được!</p>
+<p class="viet">Khổng tước liền chú nguyện nước nơi hồ. Dân chúng uống nước ấy, người điếc được nghe, người mù được thấy, người câm thì nói được, người gù được thẳng lưng, các bệnh đều lành như thế. Bệnh của phu nhân dứt hẳn, dân cả nước cũng đều dứt tật, không ai có tâm muốn hại Khổng tước. Khổng tước biết rõ điều ấy nên hướng về vua tâu bày:</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20; trích nguyên văn trọn đoạn</span></div></div>
+
+Bị dâng lên vua, Khổng tước xin chút nước để chú nguyện bằng tâm Từ, nếu không hiệu nghiệm thì chịu tội. Phu nhân và cung nhân uống nước ấy đều khỏi bệnh, dân xin tha mạng cho chim; Khổng tước lại xin chú nguyện nước hồ lớn, và dân uống vào thì người điếc nghe, người mù thấy, các bệnh đều lành.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
+<p class="viet">-Thọ ân lớn của vua tha mạng, tôi đã cứu mạng cả nước để đền đáp. Việc đã hoàn tất, xin được cáo lui.</p>
+<p class="viet">Nhà vua nói:</p>
+<p class="viet">-Được.</p>
+<p class="viet">Khổng tước liền bay vòng quanh, rồi đậu lên cây, lại nói:</p>
+<p class="viet">-Thiên hạ có ba kẻ ngu si.</p>
+<p class="viet">Vua hỏi:</p>
+<p class="viet">-Sao gọi là ba?</p>
+<p class="viet">Chim đáp:</p>
+<p class="viet">-Một là tôi ngu si, hai là thợ săn ngu si, ba là đại vương ngu si.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20; trích nguyên văn trọn đoạn</span></div></div>
+
+Khổng tước tâu rằng mình đã cứu cả nước để đền ơn tha mạng, xin cáo lui, và vua cho phép. Bay lên đậu trên cây, chim nói thiên hạ có ba kẻ ngu: chính mình, thợ săn và nhà vua.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
+<p class="viet">Nhà vua xin chim giải thích. Khổng tước nói:</p>
+<p class="viet">-Giới trọng của chư Phật cho sắc dục là lửa dữ thiêu đốt thân thể, nguy hại đến tánh mạng đều do đấy. Tôi bỏ sự hầu hạ của năm trăm vợ để ham mê con Thanh tước, phải đi kiếm đồ ăn cung phụng nó như một tên đầy tớ, nên bị thợ săn chăng lưới bắt được, suýt nguy đên tánh mạng. Đó là cái ngu si của tôi. Còn cái ngu si của người thợ săn là hắn không tin lời nói chí thành của tôi, bỏ cả một núi vàng, vất cả một kho báu vô tận, lại đi tin lời dối gạt sai vạy của phu nhân, hy vọng được cưới con gái út làm vợ. Xem ra người đời cuồng ngu đều cùng một loại như thế cả. Họ bỏ đi lời răn dạy chí thành của Phật, để tin theo sự lừa dối của quỷ mị. Rượu nhạc, dâm loạn, thì hoặc dẫn đến cái họa phá tan cửa nhà, hoặc sau khi chết bị đọa vào địa ngục Thái sơn, khổ ấy thật vô sô”. Nghĩ kỹ lại, làm người như con chim không cánh, mà muốn bay lên trời, há chẳng phải là khó lắm sao! sắc đẹp của dâm nữ dụ dỗ mê hoặc, nên mất nước, hại thân đều từ đó mà ra cả. Vậy mà kẻ ngu trên đời lại tôn thờ nó. Vạn lời của nó không một lời thành thật, thế mà bọn thợ săn tin theo. Ấy là cái ngu si của thợ săn. Còn đại vương thì có được thuốc trời trừ hết bệnh cho cả nước, các độc hại đều diệt, sắc diện mọi người như hoa thắm, kẻ lớn, người nhỏ đều hớn hở cậy nhờ. Ấy mà nhà vua lại thả đi. Đó là cái ngu si của đại vương.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20; trích nguyên văn trọn đoạn</span></div></div>
+
+Chim giải thích: mình ngu vì ham sắc dục, bỏ năm trăm vợ để hầu Thanh tước nên suýt mất mạng; thợ săn ngu vì bỏ núi vàng mà tin lời dối của phu nhân, như người đời bỏ lời Phật dạy mà tin quỷ mị. Còn vua ngu vì có được thuốc trời chữa bệnh cả nước mà lại thả đi.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Tôn giả Xá-lợi-phất:</p>
+<p class="viet">-Chúa Khổng tước từ đó về sau, đi khắp tám phương, với tấm lòng lành đem thần dược bố thí, chữa khỏi bệnh tật cho chúng sinh. Chúa Khổng tước chính là thân Ta, quốc vương là Xá-lợi-phất, người thợ săn là Điều-đạt, phu nhân của vua ấy nay là vợ của Điều- đạt.</p>
+<p class="viet">Bồ-tát từ bi thi ân, tu hạnh Độ vô cực, đã thực hành bố thí nhưvậy.</p>
+<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh, quyển 3, chuyện 20; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho Tôn giả Xá-lợi-phất biết từ đó chúa Khổng tước đi khắp tám phương đem thần dược bố thí chữa bệnh cho chúng sinh. Ngài nhận diện: Khổng tước là thân Ngài, quốc vương là Xá-lợi-phất, thợ săn là Điều-đạt, phu nhân là vợ của Điều-đạt.
 
 ## Ý nghĩa
 
@@ -121,4 +164,3 @@ Kinh chuyển một câu chuyện săn bắt thành câu chuyện chữa lành; 
 
 - Hán: Lục Độ Tập Kinh (六度集經), T03 no. 152, quyển 3, bản CBETA (.tw/zh/T0152_003).
 - Việt: Kinh Lục Độ Tập. (quyển 3).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
