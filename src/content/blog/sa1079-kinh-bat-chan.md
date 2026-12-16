@@ -53,10 +53,16 @@ Cứ mỗi vật đào được, Bà-la-môn lại bảo "trừ vật ấy đi, 
 
 Bảy vật đầu đều bị lệnh "trừ đi, đào thêm". Khuôn lặp ấy trích trọn ở vật đầu (con rùa) làm mẫu — sáu vật kế (cù lâu, miếng thịt, chỗ giết chóc, lăng-kỳ, hai đường, cánh cửa) lặp đúng lời ấy, chỉ đổi tên vật.
 
-<div class="kinh"><div class="kinh-head">Con rùa lớn (khuôn lặp, lấy làm mẫu) - SA 1079 ¶3</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Rùa, cá lưu và các vật kế tiếp - SA 1079 ¶3</div><div class="kinh-body">
 <p class="han">又見大龜，婆羅門見已，作是言：『除此大龜，發掘者智，持以刀劍。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hựu kiến đại quy, Bà-la-môn kiến dĩ, tác thị ngôn: ‘Trừ thử đại quy, phát quật giả trí, trì dĩ đao kiếm.’</p>
 <p class="viet">“Lại thấy con rùa lớn. Bà-la-môn thấy rồi nói: ‘Trừ đi con rùa này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có cái cù lâu, Bà-la-môn thấy rồi nói: ‘Trừ đi cái cù lâu này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có miếng thịt. Bà-la-môn thấy rồi nói: ‘Trừ đi miếng thịt này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy chỗ giết chóc. ‘Trừ đi chỗ giết chóc này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy cái lăng-kỳ, Bà-la-môn thấy rồi nói: ‘Trừ đi cái lăng-kỳ này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có hai đường. Bà-la-môn thấy rồi nói: ‘Trừ đi hai đường này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có một cánh cửa. Bà-la-môn thấy rồi nói: ‘Trừ đi cánh cửa này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
 <span class="kinh-cite">SA 1079 - T99 0282a28–0282b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1079/vi/tue_sy-thang" target="_blank" rel="noopener">sa1079/vi/tue_sy-thang</a>)</span>
 </div></div>
 

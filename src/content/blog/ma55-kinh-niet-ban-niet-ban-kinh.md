@@ -47,6 +47,19 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Niết-bàn hữu tập, phi vô tập. Hà vị Niết-bàn tập? Đáp viết giải (giới, giái) thoát vi (vy, vị) tập. Giải thoát diệc hữu tập, phi vô tập. Hà vị giải thoát tập? Đáp viết vô dục vi tập.</p>
 <p class="viet">Niết-bàn có tập chứ không phải không tập. Tập của Niết-bàn là gì?—Giải thoát là tập.</p>
 <p class="viet">“Giải thoát cũng có tập chứ không phải không tập. Tập của giải thoát là gì? Vô dục là tập.</p>
+<p class="viet">“Vô dục cũng có tập chứ không phải không tập. Tập của vô dục là gì? Yếm ly là tập.</p>
+<p class="viet">“Yếm ly cũng có tập chứ không phải không tập. Tập của yếm ly là gì? Thấy như thật, biết như chơn là tập.</p>
+<p class="viet">“Thấy như thật, biết như chơn cũng có tập chứ không phải không tập. Tập của thấy như thật, biết như chơn là gì? Định là tập.</p>
+<p class="viet">“Định cũng có tập chứ không phải không tập. Tập của định là gì? Lạc là tập.</p>
+<p class="viet">“Lạc cũng có tập chứ không phải không tập. Tập của lạc là gì? An chỉ là tập.</p>
+<p class="viet">“An chỉ cũng có tập chứ không phải không tập. Tập của an chỉ là gì? Hỷ là tập.</p>
+<p class="viet">“Hỷ cũng có tập chứ không phải không tập. Tập của hỷ là gì? Hân hoan là tập.</p>
+<p class="viet">“Hân hoan cũng có tập chứ không phải không tập. Tập của hân hoan là gì? Không hối hận là tập.</p>
+<p class="viet">“Không hối hận cũng có tập chứ không phải không tập. Tập của không hối hận là gì? Hộ giới là tập.</p>
+<p class="viet">“Hộ giới cũng có tập chứ không phải không tập. Tập của hộ giới là gì? Thủ hộ các căn là tập.</p>
+<p class="viet">“Thủ hộ các căn cũng có tập chứ không phải không tập. Tập của thủ hộ các căn là gì? Chánh niệm chánh trí là tập.</p>
+<p class="viet">“Chánh niệm chánh trí cũng có tập chứ không phải không tập. Tập của chánh niệm chánh trí là gì? Chánh tư duy là tập.</p>
+<p class="viet">“Chánh tư duy cũng có tập chứ không phải không tập. Tập của chánh tư duy là gì? Tín là tập.</p>
 <span class="kinh-cite">MA 55 - T26 0490c02–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
@@ -65,6 +78,11 @@ Nửa trên của chuỗi giống [MA54 Kinh Tận Trí](/blog/ma54-kinh-tan-tri
 <p class="viet">“Thủ cũng có tập chứ không phải không tập. Tập của thủ là gì? Thọ là tập.</p>
 <p class="viet">“Thọ cũng có tập chứ không phải không tập. Tập của thọ là gì? Ái là tập.</p>
 <p class="viet">“Ái cũng có tập chứ không phải không tập. Tập của ái là gì?Xúc là tập.</p>
+<p class="viet">“Xúc cũng có tập chứ không phải không tập. Tập của xúc là gì? Sáu xứ là tập.</p>
+<p class="viet">“Sáu xứ cũng có tập chứ không phải không tập. Tập của sáu xứ là gì? Danh sắc là tập.</p>
+<p class="viet">“Danh sắc cũng có tập chứ không phải không tập. Tập của danh sắc là gì? Thức là tập.</p>
+<p class="viet">“Thức cũng có tập chứ không phải không tập. Tập của thức là gì? Hành là tập.</p>
+<p class="viet">“Hành cũng có tập chứ không phải không tập. Tập của hành là gì? Vô minh là tập.</p>
 <span class="kinh-cite">MA 55 - T26 0490c20–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 

@@ -44,7 +44,6 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Ba trạng thái - MA 95</div><div class="kinh-body">
 <p class="han">我說退善法不住、不增，我說住善法不退、不增，我說增善法不退、不住。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thuyết (duyệt, thuế) thoái thiện pháp bất trụ, bất tăng, ngã thuyết trụ thiện pháp bất thoái, bất tăng, ngã thuyết tăng thiện pháp bất thoái, bất trụ.</p>
 <p class="viet">“Ta nói về sự thối thất của thiện pháp, không đình trụ cũng không tăng tiến. Ta nói về sự đình trụ của thiện pháp, không thối thất không tăng tiến. Ta nói về sự tăng tiến của thiện pháp, không thối thất cũng không đình trụ.</p>
 <span class="kinh-cite">MA 95 - T26 0577b05–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma95/vi/tue_sy" target="_blank" rel="noopener">ma95/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
@@ -59,7 +58,6 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Tự quán - MA 95</div><div class="kinh-body">
 <p class="han">比丘者作如是觀，必多所饒益：『我為多行增伺，為多行無增伺？我為多行瞋恚心，為多行無瞋恚心？我為多行睡眠纏，為多行無睡眠纏？我為多行調貢高，為多行無調貢高？我為多行疑惑，為多行無疑惑？我為多行身諍，為多行無身諍？我為多行穢污心，為多行無穢污心？我為多行信，為多行不信？我為多行精進，為多行懈怠？我為多行念，為多行無念？我為多行定，為多行無定？我為多行惡慧，為多行無惡慧？』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo giả tác như thị quán (quan), tất đa sở nhiêu ích: ‘Ngã vị (vi, vy) đa hành (hạnh, hàng, hạng) tăng tứ, vi đa hành vô tăng tứ? Ngã vị đa hành sân khuể tâm, vi đa hành vô sân khuể tâm? Ngã vị đa hành thụy miên triền, vi đa hành vô thụy miên triền? Ngã vị đa hành điều (điệu) cống cao, vi đa hành vô điều cống cao? Ngã vị đa hành nghi hoặc, vi đa hành vô nghi hoặc? Ngã vị đa hành thân tránh, vi đa hành vô thân tránh? Ngã vị đa hành uế ô tâm, vi đa hành vô uế ô tâm? Ngã vị đa hành tín, vi đa hành bất tín? Ngã vị đa hành tinh tiến, vi đa hành giải đãi? Ngã vị đa hành niệm, vi đa hành vô niệm? Ngã vị đa hành định, vi đa hành vô định? Ngã vị đa hành ác (ố, ô) tuệ, vi đa hành vô ác tuệ? ’</p>
 <p class="viet">“Tỳ-kheo chắc chắn được nhiều lợi ích nếu quán như vầy: ‘Ta sống nhiều với tham lam hay sống không nhiều tham lam? Ta sống nhiều với tâm sân nhuế hay không nhiều tâm sân nhuế? Ta sống với thùy miên hay sống không thùy miên? Ta sống với nhiều trạo cử, cống cao hay là sống không nhiều trạo cử, cống cao? Ta sống với nhiều nghi hoặc hay sống không nhiều nghi hoặc. Ta sống với nhiều thân tránh hay sống không nhiều thân tránh? Ta sống với nhiều cấu uế hay sống không nhiều cấu uế tâm? Ta sống với nhiều tín hay sống với nhiều bất tín? Ta sống với nhiều tinh tấn hay sống với nhiều giải đãi? Ta sống với nhiều chánh niệm hay sống với nhiều vô niệm? Ta sống với nhiều chánh định hay sống với nhiều vô định? Ta sống với nhiều ác tuệ hay sống với nhiều không ác tuệ?’</p>
 <span class="kinh-cite">MA 95 - T26 0577b16–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma95/vi/tue_sy" target="_blank" rel="noopener">ma95/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
@@ -76,7 +74,6 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Lửa cháy đầu - MA 95</div><div class="kinh-body">
 <p class="han">猶人為火燒頭、燒衣，急求方便救頭、救衣。如是比丘欲滅此惡不善法故，便以速求方便，學極精勤，正念正智，忍不令退。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhân vi (vy, vị) hỏa thiêu đầu, thiêu y, cấp cầu phương tiện cứu đầu, cứu y. Như thị Tỳ-kheo dục diệt thử ác (ố, ô) bất thiện pháp cố, tiện dĩ tốc cầu phương tiện, học cực tinh cần, chính niệm chính trí, nhẫn bất lệnh (linh) thoái.</p>
 <p class="viet">“Như người bị lửa cháy đầu, cháy áo, gấp rút cầu phương tiện cứu đầu cứu áo. Cũng như thế, vì muốn diệt trừ các pháp ác bất thiện này nên vị Tỳ-kheo ấy gấp rút cầu phương tiện học, hết sức tinh cần, chánh niệm, chánh trí, nhẫn, không để thoái lui.</p>
 <span class="kinh-cite">MA 95 - T26 0577c01–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma95/vi/tue_sy" target="_blank" rel="noopener">ma95/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
