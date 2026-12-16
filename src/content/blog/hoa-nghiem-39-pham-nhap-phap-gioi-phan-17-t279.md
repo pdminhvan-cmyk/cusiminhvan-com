@@ -104,6 +104,7 @@ Phần này đi lần lượt qua **toàn bộ 26 đoạn kinh** mà bài phụ 
 <p class="viet">Nầy thiện-nam-tử ! Bồ-Tát có mười tạng thọ sanh. Nếu Bồ-Tát thành-tựu pháp nầy thời sanh nhà Như-Lai, niệm niệm tăng trưởng thiện-căn của Bồ-Tát, chẳng mỏi, chẳng lười, chẳng nhàm, chẳng thối, không dứt, không mất, rời những mê lầm, chẳng sanh lòng khiếp hèn não hối, đến nhứt-thiết-trí, nhập môn pháp-giới, phát tâm quảng-đại, tăng trưởng những ba-la-mật thành-tựu vô-thượng bồ-đề, rời thế-gian, vào bực Như-Lai, được thắng thần-thông, phật-pháp thường hiện-tiền, thuận cảnh nhứt-thiết-trí chơn-thiệt.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0401c16–0401c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đảnh lễ Thần Diệu Đức ở vườn Lâm Tỳ Ni và hỏi Bồ Tát tu hạnh thế nào để sanh vào nhà Như Lai. Câu hỏi lần này xoay quanh việc “thọ sanh” của Bồ Tát.</p>
 
 ### Đoạn 2/26 · quyển 74 · kệ tụng, 11 câu
 
@@ -112,6 +113,7 @@ Phần này đi lần lượt qua **toàn bộ 26 đoạn kinh** mà bài phụ 
 <p class="viet">Đây là mười tạng thọ-sanh của Bồ-Tát :<br>Một là tạng thọ-sanh nguyện thường cúng-dường tất cả chư Phật.<br>Hai là tạng thọ-sanh phát bồ-đề-tâm.<br>Ba là tạng thọ-sanh quán các pháp-môn siêng tu hành.<br>Bốn là tạng thọ-sanh dùng tâm thanh-tịnh chiếu khắp tam thế.<br>Năm là tạng thọ-sanh bình-đẳng quang-minh. <em>(… còn 5 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0401c25–0402a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thần nói có mười tạng thọ sanh của Bồ Tát: một là nguyện thường cúng dường chư Phật, hai là phát bồ đề tâm, ba là quán các pháp… Mười tạng được nêu tên trước, rồi giảng từng tạng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -150,6 +152,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát nầy phát tâm vô-thượng bồ-đề, những là phát khởi tâm đại-bi vì cứu hộ tất cả chúng-sanh; phát tâm cúng-dường Phật, vì rốt ráo kính thờ; khởi tâm cầu khắp chánh pháp, vì tất cả không lẫn tiếc, khởi tâm quảng-đại xu-hướng, vì cầu nhất-thiết-trí; khởi tâm từ vô-lượng, vì nhiếp khắp chúng-sanh; khởi tâm chẳng bỏ tất cả chúng-sanh, vì mặc giáp kiên-thệ cầu nhất-thiết-trí; khởi tâm không siểm cuống, vì được như-thiệt-trí; khởi tâm làm đúng như lời, vì tu bồ-tát-đạo; khởi tâm chẳng dối chư Phật, vì thú-hộ đại thệ nguyện của Phật; khởi tâm nguyện nhất-thiết-trí, vì tận vị-lai giáo hóa chúng-sanh không thôi dứt. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0402a09–0402a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tạng thọ sanh thứ nhất: khi mới phát tâm, Bồ Tát nguyện tôn trọng, cung kính, cúng dường tất cả chư Phật. Nguyện cúng dường Phật là hạt giống đầu tiên.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -179,6 +182,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại Bồ-Tát nầy phát khởi tâm quán tất cả pháp-môn-hải, phát khởi tâm hồi-hướng nhất-thiết-trí viên-mãn đạo, phát khởi tâm chánh-niệm không nghiệp lỗi lầm, phát khởi tâm tất cả bồ-tát tam-muội-hải thanh-tịnh, phát khởi tâm tu thành công-đức của tất cả Bồ-Tát, phát khởi tâm trang-nghiêm tất cả đạo bồ-tát, phát khởi tâm cầu nhất-thiết-trí hạnh đại tinh-tấn tu các công-đức như kiếp-hỏa hẩy hừng không thôi dứt, phát khởi tâm tu hạnh phổ-hiền giáo-hóa chúng-sanh. Phát khởi tâm khéo học tất cả oai-nghi, tu công-đức của Bồ-Tát bỏ lìa tất cả sở-hữu an-trụ nơi chân-thiệt vô-sở-hữu. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0402a24–0402b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đại Bồ Tát phát khởi tâm quán biển pháp môn, tâm hồi hướng đạo nhất thiết trí viên mãn, tâm chánh niệm không lỗi lầm. Các tâm này thuộc những tạng thọ sanh kế tiếp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -200,6 +204,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại Bồ-Tát nầy đầy đủ công-hạnh hóa độ khắp chúng-sanh, tất cả sở-hữu đều có thể bỏ, an-trụ nơi cảnh-giới-hạnh thanh-tịnh rốt ráo của Phật, đầy đủ pháp-nhẫn, thành-tựu quang-minh pháp-nhẫn của Phật, dùng đại tinh-tấn đến nhất-thiết-trí, đến nơi bỉ-ngạn, tu tập các môn thiền được phổ-môn định, tịnh trí viên-mãn, dùng trí-huệ-nhật chiếu rõ các pháp, được vô-ngại-nhãn thấy biển chư Phật, ngộ nhập tất cả pháp-tánh chân thiệt, tất cả thế-gian người thấy hoan-hỉ, khéo tu tập được pháp-môn như thiệt. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0402b10–0402b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tạng thọ sanh quang minh bình đẳng: Bồ Tát đủ công hạnh hóa độ khắp chúng sanh, mọi sở hữu đều bỏ được, an trụ nơi cảnh giới bình đẳng. Bình đẳng ở đây gắn với buông xả.</p>
 
 ### Đoạn 6/26 · quyển 74 · văn xuôi
 
@@ -209,6 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại Bồ-Tát nầy thâm nhập phật-lực, du hành các phật-độ lòng không thối chuyển, cúng-dường thừa sự chúng hội Bồ-Tát không có mỏi nhàm, rõ tất cả pháp đều như huyển mà sanh khởi, biết các thế-gian như cảnh trong mộng, tất cả sắc tướng dường như quang ảnh, thần-thông hiện ra đều như biến hóa, tất cả thọ sanh đều như bóng, chư Phật thuyết pháp đều như tiếng vang nơi hang núi, khai thị pháp-giới đều rốt ráo. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0402b24–0402c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tạng thọ sanh Phật lực quang minh: Bồ Tát thâm nhập Phật lực, du hành các cõi Phật không thối chuyển, cúng dường thừa sự chư Phật.</p>
 
 ### Đoạn 7/26 · quyển 74 · văn xuôi
 
@@ -218,6 +224,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại Bồ-Tát nầy có thể nhiều cách trang-nghiêm vô-lượng cõi Phật, có thể khắp hóa hiện tất cả chúng-sanh và những thân Phật được vô-sở-úy, diễn pháp thanh-tịnh châu-lưu pháp-giới không chướng-ngại, tùy tâm sở-thích khiến thấy biết tất cả, thị-hiện những hạnh thành bồ-đề, khiến sanh đạo nhất-thiết-trí vô-ngại, việc làm như vậy chẳng lỗi thời, mà thường ở nơi tạng tam-muội tỳ-lô-giá-na trí-huệ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0402c09–0402c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tạng thọ sanh khắp hiện trang nghiêm: Bồ Tát nhiều cách trang nghiêm vô lượng cõi Phật và hóa hiện khắp chúng sanh.</p>
 
 ### Đoạn 8/26 · quyển 74 · văn xuôi
 
@@ -226,6 +233,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Nếu Đại Bồ-Tát nơi mười pháp nầy tu tập tăng trưởng viên mãn thành tựu, thời có ở trong một trang nghiêm hiện nhiều thứ trang nghiêm. Như vậy trang nghiêm tất cả quốc độ, khai ngộ tất cả chúng sanh, tận vị lai kiếp không thôi dứt, diễn nói tất cả Phật pháp, những cảnh giới, những thành thục, xoay vần truyền đến vô lượng pháp, hiện bất tư nghì Phật tự tại lực sung mãn tất cả hư không pháp giới, ở trong biển tâm hành của các chúng sanh mà chuyển pháp luân, thị hiện thành Phật ở tất cả thế giới hằng không gián đoạn, dùng bất khả thuyết, ngôn âm thanh tịnh để nói tất cả pháp, trụ vô lượng xứ thông đạt vô ngại, dùng tất cả pháp trang nghiêm đạo tràng, tùy các chúng sanh dục giải sai biệt mà hiện thành Phật, khai thị vô lượng pháp tạng thậm thâm, giáo hóa thành tựu tất cả thế gian.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0402c23–0403a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nếu Đại Bồ Tát tu tập mười pháp này cho viên mãn thì trong một trang nghiêm hiện nhiều trang nghiêm. Mười tạng là con đường để được sanh vào nhà Như Lai.</p>
 
 ### Đoạn 9/26 · quyển 74 · văn xuôi
 
@@ -234,6 +242,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lam Tỳ Ni Lâm Thần muốn tuyên lại nghĩa nầy, dùng Phật thần lực quán sát khắp mười phương mà nói kệ rằng :</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0403a05–0403a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thần Lâm Tỳ Ni nương thần lực Phật, quán khắp mười phương rồi nói kệ tuyên lại nghĩa.</p>
 
 ### Đoạn 10/26 · quyển 74 · văn xuôi
 
@@ -250,6 +259,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tâm thanh tịnh ly cấu tối thượng<br>Thấy tất cả Phật không nhàm đủ<br>Nguyện tận vị lai thường cúng dường<br>Là tạng thọ sanh của bậc trí.<br>Trong tất cả tam thế quốc độ<br>Có những chúng sanh và chư Phật<br>Đều nguyện độ thoát, hằng kính thờ<br>Là tạng thọ sanh bậc nan tư.<br>Nghe pháp không nhàm thích quán sát <em>(… còn 50 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0403a28–0403b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói: tâm thanh tịnh lìa cấu tối thượng, thấy Phật không nhàm đủ, nguyện tận vị lai thường cúng dường, đó là tạng thọ sanh của bậc trí. Kệ nhắc lại tạng thứ nhất.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -288,6 +298,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Lúc Ma Gia Phu Nhơn ra khởi thành Ca Ti La đi vào khu vườn nầy, lại hiện mười quang minh thoại tướng, khiến các chúng sanh được pháp quang minh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0403b25–0403c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thần kể mười điềm lành hiện trong vườn Lâm Tỳ Ni; khi chúng hiện ra, các Thiên Vương biết sắp có Bồ Tát hạ sanh. Thần thấy điềm lành mà hoan hỷ vô lượng.</p>
 
 ### Đoạn 13/26 · quyển 74 · văn xuôi
 
@@ -304,6 +315,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Quang minh phương tiện trí của tất cả Bồ Tát giáo hóa chúng sanh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0403c05–0403c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó là mười điềm quang minh: quang minh của tạng hoa báu, của tạng hương báu, của sen báu phát diệu âm chân thật. Ánh sáng báo hiệu Bồ Tát sắp đản sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -328,6 +340,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ma Gia Phu Nhơn oai đức thù thắng, các lỗ lông nơi thân đều phóng quang minh chiếu khắp Đại Thiên thế giới không chướng ngại, chói lấn tất cả quang minh khác, diệt trừ tất cả phiền não và khổ ác đạo. Đây là thần biến thứ nhứt của Bồ Tát lúc sắp đản sanh. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0403c14–0403c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi Bồ Tát sắp đản sanh, chư thiên cõi sắc, cõi dục, Long, Dạ Xoa, Càn Thát Bà, A Tu La cùng quyến thuộc đều đến. Mọi loài đều về dự sự kiện.</p>
 
 ### Đoạn 15/26 · quyển 74 · văn xuôi
 
@@ -337,6 +350,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại trong mỗi lỗ lông nơi thân của Ma Gia Phu Nhơn đều hiện thuở xưa lúc Bồ Tát tu bồ tát hạnh, ở thế giới, thành ấp, tụ lạc, núi rừng, sông biển, chúng sanh, kiếp số, gặp Phật xuất thế, nhập tịnh quốc độ, y chỉ thiện tri thức, tu hành pháp lành, thọ mạng dài vắn, Ma Gia Phu Nhơn thường là sanh mẫu của Bồ Tát. Đây là thần biến thứ tư của Bồ Tát lúc sắp đản sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0403c25–0404a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mọi lỗ lông trên thân Ma Gia Phu Nhơn đều hiện cảnh Bồ Tát xưa tu hành, cúng dường chư Phật và nghe pháp. Thân mẹ hiện lại lịch sử tu hành của người con.</p>
 
 ### Đoạn 16/26 · quyển 74 · văn xuôi
 
@@ -346,6 +360,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại trong mỗi lỗ lông của Ma Gia Phu Nhơn đều hiện thuở xưa lúc Bồ-Tát tu hạnh bố-thí, xả thí cả những vật khó xả như đầu, mắt, tai, mũi, môi, lưỡi, răng, tay, chân, máu, thịt, gân, xương, vợ, con, thành ấp, cung điện, y phục, anh lạc, vàng bạc, châu báu. Cũng thấy hình mạo của những người thọ thí và chổ nơi của họ. Đây là thần biến thứ sáu của Bồ Tát lúc sắp đản sanh. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0404a06–0404a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mỗi lỗ lông còn hiện các đời Bồ Tát tu hạnh: sanh ở xứ nào, hình mạo, y phục, ăn uống, khổ vui ra sao. Từng chi tiết của các đời trước đều hiện rõ.</p>
 
 ### Đoạn 17/26 · quyển 74 · văn xuôi
 
@@ -355,6 +370,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc Ma Gia Phu Nhơn vào vườn nầy, từ nơi thân của Phu Nhơn xuất hiện mười bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần số Bồ Tát. Những Bồ Tát nầy, thân hình dung mạo, tướng hảo quang-minh, oai-nghi đi đứng, thần thông quyến thuộc đều đồng như Tỳ Lô Giá Na Bồ Tát, tất cả đồng thời tán thán Như Lai. Đây là thần biến thứ chín của Bồ Tát sắp đản sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0404a16–0404a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi Ma Gia Phu Nhơn vào vườn, từ thân bà xuất hiện cung điện lầu các ma ni vương hơn cung điện của trời, rồng, bát bộ và loài người.</p>
 
 ### Đoạn 18/26 · quyển 74 · văn xuôi
 
@@ -363,6 +379,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc Ma Gia Phu Nhơn sắp đản sanh Bồ Tát ở trước mặt Phu Nhơn bỗng từ kim cang tế mọc lên hoa sen lớn tên là Nhất Thiết Bửu Trang Nghiêm Tạng, kim cang làm cộng, các báu làm tua, như ý châu vương làm đài, có phật sát vi trần số cánh, tất cả đều bằng châu ma ni. Lưới báu, lọng báu che phía trên. Tất cả Thiên Vương cầm giữ. Tất cả Long Vương mưa hương vũ. Tất cả Dạ Xoa Vương cung kính rải thiên hoa. Tất cả Càn Thát Bà Vương dùng âm thanh vi diệu ca ngợi công đức của Bồ-Tát thuở xưa cúng dường chư Phật. Tất cả A Tu La Vương bỏ tâm kiêu mạn mà cúi đầu kính lễ. Tất cả Ca Lâu La Vương thòng phan báu khắp hư không. Tất cả Khẩn Na La Vương hoan hỉ chiêm ngưỡng ca ngâm khen ngợi công đức của Bồ Tát. Tất cả Ma Hầu La Già Vương đều hoan hỉ tán thán mưa tất cả mây bửu trang nghiêm. Đây là thần biến thứ mười của Bồ Tát sắp đản sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0404a27–0404b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lúc sắp đản sanh, trước mặt phu nhơn từ kim cang tế mọc lên hoa sen lớn tên Nhất Thiết Bửu Trang Nghiêm Tạng, cọng bằng kim cang. Đây là thần biến cuối cùng trước khi đản sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -387,6 +404,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Lúc đó dầu hiện sơ sinh nhưng Bồ Tát đả tỏ thấu tất cả pháp như mộng, như huyễn, như ảnh, như tượng, không đến không đi, chẳng sanh chẳng diệt. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0404b11–0404b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Sau mười thần biến, Bồ Tát đản sanh như mặt trời hiện giữa hư không, như mây lành hiện trên đảnh núi. Các ví dụ nói sự xuất hiện sáng rỡ, an lành.</p>
 
 ### Đoạn 20/26 · quyển 74 · văn xuôi
 
@@ -400,6 +418,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong thế giới Phổ Bửu có tứ thiên hạ tên là Diệu Quang Trang Nghiêm. Trong Diêm Phù Đề có một Vương Đô tên là Tu Di Trang Nghiêm Tràng, Quốc Vương tên là Bửu Diệm Nhãn, Phu Nhơn tên là Hỉ Quang. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0404b25–0404c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi Thần được môn giải thoát này đã bao lâu. Thần kể thuở xưa cách vô số kiếp, có một kiếp tên là Duyệt Lạc.</p>
 
 ### Đoạn 21/26 · quyển 74 · văn xuôi
 
@@ -410,6 +429,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhũ mẫu lãnh bồng Bồ Tát, lòng rất hoan hỉ liền được Bồ tát phổ nhãn tam muội. Được tam muội nầy, nhũ mẫu thấy vô lượng chư Phật mười phương. Nhũ mẫu lại được môn giải thoát Bồ Tát ở tất cả chỗ thị hiện thọ sanh tự tại, như thần thức lúc tối sơ thọ thai, mau chống vô ngại. Vì được môn giải thoát nầy nên thấy tất cả Phật thừa bổn nguyện lực thọ sanh tự tại. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0404c05–0404c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phu nhơn Hỉ Quang vịn nhánh cây Nhất Thiết Thí mà đản sanh Bồ Tát; chư Thiên Vương đem nước thơm tắm cho Bồ Tát rồi trao cho nhũ mẫu. Cảnh đản sanh thuở xưa giống cảnh ở Lâm Tỳ Ni.</p>
 
 ### Đoạn 22/26 · quyển 74 · văn xuôi
 
@@ -442,6 +462,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đồng-Tử ngươi đã hỏi<br>Cảnh thậm thâm của Phật<br>Nay ngươi phải lắng nghe<br>Ta nói nhơn duyên ấy.<br>Quá ức sát trần kiếp<br>Có kiếp tên Duyệt-Lạc<br>Tám mươi na do tha<br>Như Lai xuất thế gian.<br>Tối sơ Như Lai hiệu<br>Tự Tại Công Đức Tràng<br>Ta ở vườn Kim Hoa<br>Thấy Bồ Tát sơ sanh,<br>Lúc ấy ta làm nhũ mẫu <em>(… còn 83 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0405b08–0405b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói: Đồng tử đã hỏi cảnh giới thậm thâm của Phật, hãy lắng nghe nhân duyên; cách vô số kiếp có kiếp Duyệt Lạc, tám mươi na do tha Như Lai ra đời. Kệ tóm lại câu chuyện vừa kể.</p>
 
 ### Đoạn 26/26 · quyển 74 · văn xuôi
 
@@ -453,6 +474,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy Giờ Thiện Tài Đồng Tử tư duy tu tập môn thọ sanh giải thoát, tăng trưởng quảng đại ghi nhớ chẳng bỏ. Hướng về phía thành Ca Tỳ La Thiện Tài đi lần đến giảng đường Bồ Tát Tập hội Phổ Hiện Pháp Giới Quang Minh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0405b19–0405c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_074" target="_blank" rel="noopener">CBETA T0279_074</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>, <a href="https://buddhamountain.ca/HN-39V-C.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thần chỉ Thiện Tài đến thành Ca Tỳ La hỏi cô gái họ Thích tên Cù Ba về việc Bồ Tát ở trong sanh tử mà giáo hóa chúng sanh. Thiện Tài đảnh lễ rồi đi.</p>
 
 <!-- VIETLAI:END -->
 

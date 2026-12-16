@@ -120,6 +120,7 @@ Phần này đi lần lượt qua **toàn bộ 11 đoạn kinh** mà bài phụ 
 <p class="viet">Thuở xưa thành ấp nầy<br>Lúc chưa có Đại Vương<br>Không có mảy may vui<br>Dường như xứ ngạ quỷ.<br>Chúng sanh sát hại nhau<br>Cướp trộm và dâm dật,<br>Lưỡng thiệt nói dối trá<br>Lời thô ác vô nghĩa,<br>Tham lam tài vật người<br>Sân hận lòng độc ác,<br>Tà kiến làm điều quấy<br>Chết rồi đọa ác đạo.<br>Bởi những chúng sanh nầy <em>(… còn 205 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0395b20–0395c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ của nàng Bửu Quang Minh kể: thuở thành ấp chưa có Đại Vương, không có chút vui, như xứ ngạ quỷ; chúng sanh giết hại, trộm cướp, dâm dật, nói dối, nói lời thô ác. Cảnh xưa được kể để làm nổi công đức nhà vua.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -166,6 +167,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những chúng sanh được đức Vua dùng pháp tứ nhiếp để nhiếp thọ, nay đây là những Bồ Tát bất thối chuyển trong pháp hội nầy, hoặc bậc sơ địa nhẫn đến bậc thập địa, đủ đại nguyện, nhóm trợ đạo, tu diệu hạnh, đủ trang nghiêm, được thần thông, trụ giải thoát, nay ở trong hội nầy ở nơi những cung điện diệu pháp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0395c20–0396a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dạ Thần cho biết: vua Nhất Thiết Pháp Âm Viên Mãn Cái thuở ấy nay là Tỳ Lô Giá Na Như Lai; Quang Minh Vương thuở ấy nay là Tịnh Phạn Vương. Câu chuyện xưa được nối với Đức Phật và thân quyến hiện tại.</p>
 
 ### Đoạn 5/11 · quyển 72 · văn xuôi
 
@@ -182,6 +184,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ta có quảng đại nhãn<br>Thấy khắp cả mười phương<br>Trong tất cả sát hải<br>Ngũ thú luân hồi thảy<br>Cũng thấy chư Phật đó<br>Ngồi dưới cội bồ đề<br>Thần thông khắp mười phương<br>Thuyết pháp độ chúng sanh.<br>Ta có thanh tịnh nhĩ<br>Nghe khắp tất cả tiếng<br>Cũng nghe Phật thuyết pháp<br>Hoan hỉ tin thọ trì. <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0396a17–0396a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dạ Thần nói kệ: ta có mắt rộng lớn thấy khắp mười phương, thấy năm đường luân hồi trong mọi biển cõi, cũng thấy chư Phật ngồi dưới cội bồ đề, thần thông thuyết pháp khắp mười phương.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -218,6 +221,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài đến chỗ Dạ Thần Đại Nguyện Tinh Tấn Lực Cứu Hộ Nhứt Thiết Chúng Sanh. Thấy Dạ Thần nầy ở trong đại chúng ngồi tòa sư tử Phổ Hiện Nhứt Thiết Cung Điện Ma Ni Vương Tạng. Lưới ma ni bửu che phía trên. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0396a28–0396b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_072" target="_blank" rel="noopener">CBETA T0279_072</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkdcdl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài chỉ Thiện Tài đến Dạ Thần Đại Nguyện Tinh Tấn Lực Cứu Hộ Nhứt Thiết Chúng Sanh trong đạo tràng này, hỏi Bồ Tát giáo hóa chúng sanh thế nào. Vị thiện tri thức kế tiếp ở ngay trong đạo tràng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -258,6 +262,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bốn là nơi thiện tri thức sanh tâm thành tựu tất cả Phật pháp, vì dạy dỗ tôi tu hành đạo hạnh. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0396b27–0396c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài khởi các tâm đối với thiện tri thức: một là xem thiện tri thức đồng với mình, để siêng làm xong pháp trợ đạo nhất thiết trí; hai là sanh tâm thanh tịnh nơi tự nghiệp. Mỗi tâm đều có lý do cụ thể.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -285,6 +290,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đồng cảnh, vì chiếu khắp cảnh sở hành của chư Phật. <em>(… còn 77 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0396c14–0397b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh liệt kê các điều “đồng” với thiện tri thức: đồng niệm vì thường nhớ chư Phật mười phương ba đời, đồng huệ vì phân biệt rõ biển pháp sai biệt, đồng xu hướng. Người học và thầy cùng một chí hướng.</p>
 
 ### Đoạn 10/11 · quyển 73 · văn xuôi
 
@@ -293,6 +299,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài đồng tử quán sát Chủ Dạ Thần Đại Nguyện Tinh Tấn Lực Cứu Hộ Nhất Thiết Chúng Sanh, Phát khởi mười tâm thanh tịnh, được Phật sát vi trần số đồng bồ tát hạnh như vậy, tâm càng thanh tịnh hơn, trịch vai áo phía hữu, đảnh lễ chắp tay nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0397b19–0397c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài quán sát Dạ Thần Đại Nguyện Tinh Tấn Lực, phát mười tâm thanh tịnh và được vô số hạnh Bồ Tát đồng như vậy. Quán thầy cũng là một cách tu.</p>
 
 ### Đoạn 11/11 · quyển 73 · kệ tụng, 41 câu
 
@@ -301,6 +308,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tôi phát ý kiên cố<br>Chí cầu vô thượng giác<br>Nay nơi thiện tri thức<br>Khởi tâm là chính mình.<br>Bởi thấy thiện tri thức<br>Họp vô tận pháp lành<br>Diệt trừ những tội nhơ<br>Thành tựu quả bồ đề.<br>Tôi thấy thiện tri thức<br>Tâm công đức trang nghiêm<br>Tận trần kiếp vị lai<br>Siêng tu đạo bồ tát.<br>Tôi nhớ thiện tri thức <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0397c04–0397c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_073" target="_blank" rel="noopener">CBETA T0279_073</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgkpqpk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nói kệ: tôi phát ý kiên cố cầu vô thượng giác, nay nơi thiện tri thức khởi tâm xem như chính mình; nhờ thấy thiện tri thức mà họp vô tận pháp lành, diệt trừ tội nhơ.</p>
 
 <!-- VIETLAI:END -->
 

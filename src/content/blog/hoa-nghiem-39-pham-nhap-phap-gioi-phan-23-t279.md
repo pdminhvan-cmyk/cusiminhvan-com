@@ -83,6 +83,7 @@ Phần này đi lần lượt qua **toàn bộ 34 đoạn kinh** mà bài phụ 
 <p class="viet">Lành thay ! lành thay ! Nầy Thiện nam tử ! nếu rời tín căn thời tâm yếu kém, lo sợ an năn công hạnh chẳng tròn đủ, thối thất tinh cần, nơi một thiện căn sanh lòng trụ trước, với chút ít công đức đã cho là đủ. chẳng thể phát khởi hạnh nguyện, chẳng được Thiện tri thức nhiếp thọ, chẳng được Như Lai ức niệm, Chẳng biết được pháp tánh như vậy, lý thú như vậy, pháp môn như vậy, công hạnh như vậy, cảnh giới như vậy, đều không thể biết khắp, biết nhiều, tột nguồn đáy, hiểu rõ, xu nhập giải thoát, phân biệt, chứng biết, chứng đắc, tất cả điều trên đây đều không thể được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0439b06–0439b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Văn Thù Sư Lợi từ xa đưa tay hữu qua một trăm mười do tuần xoa đầu Thiện Tài và khen: lành thay. Con số một trăm mười gợi lại số thiện tri thức Thiện Tài đã đi qua.</p>
 
 ### Đoạn 2/34 · quyển 80 · văn xuôi
 
@@ -92,6 +93,7 @@ Phần này đi lần lượt qua **toàn bộ 34 đoạn kinh** mà bài phụ 
 <p class="viet">Thiện Tài tư duy quán sát nhất tâm nguyện thấy Văn Thù Sư Lợi Bồ Tát, và muốn thấy Đại Thiên thế giới vi trần số Thiện tri thức để gần gũi cung kính phụng thờ tuân hành giáo pháp không chống trái, tăng trưởng xu cầu tất cả trí huệ, làm rộng biển đại bi, thêm mây đại từ, quán sát khắp mọi loài sanh lòng hoan hỷ, an trụ pháp môn tịch tịnh của Bồ Tát, duyên khắp tất cả cảnh giới quảng đại, học tất cả công đức quảng đại của Phật, nhập tất cả tri kiến quyết định của Phật, thêm pháp trợ đạo cho nhất thiết trí, khéo tu thâm tâm của tất cả Bồ Tát, biết tam thế Phật thứ đệ xuất thế, vào biển nhất thiết pháp, chuyển xe nhất thiết pháp, sanh trong tất cả thế gian, nhập nơi tất cả Bồ tát nguyện hải, trụ tất cả kiếp tu Bồ tát hạnh, chiếu rõ tất cả cảnh giới Như Lai, trưởng dưỡng chư căn của tất cả Bồ Tát, được quang minh thanh tịnh của nhất thiết trí, chiếu khắp mười phương, trừ hết tối tăm chướng ngại, biết khắp pháp giới, hiện thân mình khắp tất cả cõi tất cả loài, dẹp tất cả chướng, vào khắp vô ngại, trụ nơi bực pháp giới bình đẳng, quán sát cảnh giới giải thoát của Phổ Hiền, được nghe danh tự hạnh nguyện của Phổ Hiền đại Bồ Tát, cũng nghe trợ đạo, chánh đạo, bật chư địa, phương tiện địa, nhập địa, thắng tấn địa, trụ địa, tu tập địa, cảnh giới địa, oai lực địa, đồng trụ khát ngưỡng. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0439b18–0439c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù để Thiện Tài ở chỗ cũ rồi thu thần lực không hiện. Thiện Tài tư duy quán sát, nhất tâm nguyện thấy Văn Thù. Lần này Thiện Tài phải tự hướng tâm mà tìm.</p>
 
 ### Đoạn 3/34 · quyển 80 · văn xuôi
 
@@ -104,6 +106,7 @@ Phần này đi lần lượt qua **toàn bộ 34 đoạn kinh** mà bài phụ 
 <p class="viet">Thấy tất cả phật độ thanh tịnh tất cả chúng sanh thân tâm thanh tịnh. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0439c11–0440a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi Thiện Tài khởi các tâm ấy, nhờ sức thiện căn của mình, sức gia hộ của Như Lai và sức đồng thiện căn với Bồ Tát Phổ Hiền, các điềm lành hiện ra. Việc gặp Phổ Hiền đã được chuẩn bị.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -129,6 +132,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong mỗi mỗi vi trần xuất sanh tất cả thế giới vi trần số những diệu hương vân cùng khắp mười phương khen ngợi tất cả hạnh nguyện đại công đức hải của Phổ Hiền. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0440a01–0440a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mỗi vi trần xuất sanh mây quang minh của Phật nhiều sắc tướng khắp pháp giới. Cảnh giới trùng trùng hiện trong từng hạt bụi.</p>
 
 ### Đoạn 5/34 · quyển 80 · văn xuôi
 
@@ -138,6 +142,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Dùng trí huệ nhãn quán sát phổ hiền đạo, tâm quảng đại dường như hư không, đại bi kiên cố như Kim Cang. Nguyện tận vị lai thường được theo Phổ Hiền, niệm niệm tùy thuận tu phổ hiền hạnh, thành tựu trí huệ, nhập Như Lai cảnh, trụ Phổ Hiền địa. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0440a18–0440a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nhiếp khắp thiện căn, nhất tâm cầu thấy Bồ Tát Phổ Hiền, khởi đại tinh tấn không thối, dùng mắt phổ nhãn quán sát mười phương. Đây là cuộc gặp gỡ sau cùng của hành trình.</p>
 
 ### Đoạn 6/34 · quyển 80 · văn xuôi
 
@@ -148,6 +153,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy mỗi mỗi lỗ lông xuất sanh tất cả phật sát vi trần số tạp hoa vân, khắp pháp giới hư không giới tất cả chư Phật chúng hội đạo tràng, mưa những diệu hoa. <em>(… còn 17 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0440a28–0440c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy mỗi lỗ lông của Phổ Hiền xuất sanh vô số mây quang minh khắp pháp giới, trừ diệt khổ của chúng sanh. Thân Phổ Hiền là pháp giới thu nhỏ.</p>
 
 ### Đoạn 7/34 · quyển 80 · văn xuôi
 
@@ -157,6 +163,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại thấy mỗi mỗi thân phần, mỗi mỗi lỗ chân lông của Phổ Hiền đều có Đại Thiên thế giới phong luân, thủy luân, địa luân, hỏa luân, đại hải, giang hà và những bửu sơn, Tu Di, Thiết Vi, thành ấp, cung điện, viên lâm, tất cả xứ của địa ngục, ngạ quỷ, súc sanh, Diêm La Vương, những cung điện của Thiên, Long, Bát Bộ, nhân và phi nhân, cõi dục, cõi sắc, cõi vô sắc, nhật, nguyệt, tinh tú, gió, mây, sấm, chớp, ngày, đêm, tháng, giờ đến năm, kiếp, chư Phật xuất thế, chúng hội Bồ Tát, đạo tràng trang nghiêm, những sự như vậy đều thấy rõ cả. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0440c19–0441a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy thần thông tự tại ấy, Thiện Tài hoan hỷ vô lượng, rồi lại thấy trong mỗi phần thân, mỗi lỗ chân lông đều hiện cảnh giới. Niềm vui đi cùng cái thấy ngày càng sâu.</p>
 
 ### Đoạn 8/34 · quyển 80 · văn xuôi
 
@@ -170,6 +177,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí Ba la mật trong mỗi niệm tư duy pháp luân của tất cả Như Lai. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0441a13–0441a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy vô lượng thần lực của Phổ Hiền, Thiện Tài liền được mười thứ trí Ba la mật. Thấy được cảnh giới Phổ Hiền tức là được trí.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -195,6 +203,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mỗi mỗi tam muội đều thấy tất cả phật sát vi trần số phật đại hải mà từ xưa chưa thấy, tích tập tất cả phật sát vi trần số nhất thiết trí trợ đạo, sanh đủ tất cả phật sát vi trần số nhất thiết trí thượng diệu pháp, phát tất cả phật sát vi trần số nhất thiết trí đại thệ nguyện, nhập tất cả phật sát vi trần số đại nguyện hải, trụ tất cả phật sát vi trần số nhất thiết trí xuất yếu đạo, tu tất cả phật sát vi trần số Bồ tát hạnh, khởi tất cả phật sát vi trần số nhất thiết trí đại tinh tấn, được tất cả phật sát vi trần số nhất thiết trí tịnh quang minh. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0441a27–0441b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Được Phổ Hiền xoa đầu, Thiện Tài được vô số môn tam muội, mỗi tam muội lại có vô số tam muội quyến thuộc. Sự xoa đầu là sự gia trì trao truyền.</p>
 
 ### Đoạn 10/34 · quyển 80 · văn xuôi
 
@@ -208,6 +217,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Thuở quá khứ bất khả thuyết bất khả thuyết Phật sát vi trần số kiếp, ta thật hành bồ tát hạnh, cầu nhất thiết trí. Trong mỗi mỗi kiếp vì muốn thanh tịnh Bồ đề tâm, nên kính thờ bất khả thuyết bất khả thuyết Phật sát vi trần số Phật. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0441b12–0441c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền hỏi Thiện Tài có thấy thần lực của ngài không; Thiện Tài đáp đã thấy, những thần thông ấy chỉ Như Lai mới biết được. Ngài xác nhận điều Thiện Tài vừa trải qua.</p>
 
 ### Đoạn 11/34 · quyển 80 · văn xuôi
 
@@ -218,6 +228,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Trong pháp hải của ta, không có một chử không có một câu. Chẳng phải thí xả ngôi Chuyển Luân Vương mà cầu được. Chẳng phải thí xả tất cả sở hữu mà cầu được. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0441c02–0441c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền kể ngài trang nghiêm Phật độ, dùng tâm đại bi cứu hộ chúng sanh, giáo hóa thành tựu, cúng dường chư Phật, thờ thiện tri thức để cầu chánh pháp. Ngay bậc Phổ Hiền cũng từng thờ thiện tri thức.</p>
 
 ### Đoạn 12/34 · quyển 80 · văn xuôi
 
@@ -226,6 +237,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Vì thế nên ta dùng sức trợ đạo pháp như vậy, những sức thiện căn, sức đại chí nguyện, sức tu công đức, sức như thiệt tư duy tất cả pháp, sức trí huệ nhãn, sức Phật oai thần, sức đại từ bi, sức tịnh thần thông, sức thiện tri thức như vậy nên ta được pháp thân thanh tịnh tam thế bình đẳng rốt ráo nầy. Ta lại được sắc thân thanh tịnh vô thượng siêu các thế gian, tùy sở thích của tâm chúng sanh mà hiện hình vào tất cả cõi khắp tất cả xứ, nơi các thế giới rộng hiện thần thông, làm cho người thấy đều vui mừng. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0441c19–0442a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài dùng sức trợ đạo: sức thiện căn, sức đại chí nguyện, sức tu công đức, sức như thật tư duy các pháp. Thân thanh tịnh của ngài thành tựu từ những sức ấy.</p>
 
 ### Đoạn 13/34 · quyển 80 · văn xuôi
 
@@ -238,6 +250,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài quán sát tướng hảo chi tiết nơi thân Phổ Hiền Bồ Tát. Trong mỗi mỗi lỗ lông đều có bất khả thuyết bất khả thuyết phật sát hải. Mỗi mỗi sát hải đều có chư Phật xuất thế và chúng hội Bồ Tát. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0442a12–0442a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài dùng vô số phương tiện khiến chúng sanh chẳng thối chuyển nơi vô thượng Bồ đề; chúng sanh nào được thấy, nghe ngài đều được lợi ích.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -257,6 +270,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong một niệm mà hiện nay Thiện Tài nhập sát hải của chư Phật ở trong một lỗ lông của Phổ Hiền, sánh với thời gian từ sơ pháp tâm đến nay đã nhập sát hải, thời nhiều hơn đến số bất khả thuyết bất khả thuyết phật sát vi trần. Như nơi một lỗ lông, tất cả lỗ lông cũng đều như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0442a26–0442b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện căn và trí quang Thiện Tài được khi thân cận vô số thiện tri thức, so với thiện căn khi thấy Phổ Hiền thì không bằng một phần nhỏ. Cuộc gặp Phổ Hiền là đỉnh của hành trình.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -293,6 +307,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đương lúc đó, Thiện Tài thứ đệ được những hạnh nguyện hải của Phổ Hiền Bồ Tát, đồng với Phổ Hiền, đồng với chư Phật một thân sung mãn tất cả thế giới, đồng quốc độ, đồng hạnh, đồng chánh giác, đồng thần thông, đồng pháp luân, đồng biện tài, đồng ngôn từ, đồng âm thanh, đồng lực vô úy, đồng Phật sở trụ, đồng đại từ bi, bất tư nghì giải thoát tự tại đều đồng.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0442b16–0442b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đi trong các biển cõi nơi lỗ lông của Phổ Hiền, có cõi trải qua một kiếp, có cõi trải qua vô số kiếp, mà vẫn chưa đi hết. Cảnh giới Phổ Hiền không có biên giới.</p>
 
 ### Đoạn 16/34 · quyển 80 · kệ tụng, 19 câu
 
@@ -301,6 +316,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Phổ Hiền đại Bồ Tát liền nói kệ rằng :<br>Các ngài phải trừ những phiền nã o<br>Nhất tâm bất loạn mà lắng nghe<br>Tôi nói Như Lai Đủ các độ<br>Tất cả đạo chân thiệt giải thoát.<br>Xuất thế điều nhu Thắng Trượng Phu<br>Trong lòng thanh tịnh như hư không<br>Hằng phóng trí nhật đại quang minh <em>(… còn 11 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0442b26–0442c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nói kệ: các ngài hãy trừ phiền não, nhất tâm lắng nghe, tôi nói Như Lai đủ các độ và tất cả đạo. Phần kệ tổng kết bắt đầu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -330,6 +346,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Các Ngài lắng nghe ! Nay tôi muốn nói tướng một giọt trong biển công đức của Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0442c10–0442c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Phổ Hiền công đức trí huệ đầy đủ, như hoa sen không dính trần cấu ba cõi, bảo chúng Bồ Tát lắng nghe. Bài kệ dài tiếp theo (bản Việt gộp nhiều đoạn) tán thán công đức của Phật.</p>
 
 ### Đoạn 18/34 · quyển 80 · văn xuôi
 
@@ -466,6 +483,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Hiền đại Bồ Tát liền nói kệ rằng :<br>Phật trí rộng lớn đồng hư không<br>Khắp cùng tất cả tâm chúng sanh<br>Đều rõ thế gian như vọng tưởng<br>Chẳng khởi những phân biệt sai khác.<br>Một niệm đều biết pháp tam thế<br>Cũng rõ tất cả căn chúng sanh<br>Ví như nhà ảo thuật thiện xảo<br>Mỗi niệm thị hiện vô biên sự <em>(… còn 373 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0444c23–0444c30 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_080" target="_blank" rel="noopener">CBETA T0279_080</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền nói kệ: trí Phật rộng lớn như hư không, cùng khắp tâm chúng sanh, biết rõ thế gian như vọng tưởng mà chẳng khởi phân biệt. Kệ khép lại phẩm Nhập Pháp Giới bằng trí Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

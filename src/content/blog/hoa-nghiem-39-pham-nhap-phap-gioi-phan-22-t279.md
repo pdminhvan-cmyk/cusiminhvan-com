@@ -117,6 +117,7 @@ Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ 
 <p class="viet">Đồng Tử nầy trong một đời có thể tịnh phật độ, có thể hóa chúng sanh, có thể dùng trí huệ thâm nhập pháp giới, có thể thành tựu các môn Ba la mật, có thể thêm rộng tất cả hạnh, có thể viên mãn tất cả đại nguyện, có thể siêu xuất tất cả ma nghiệp, có thể thừa sự tất cả thiện hữu, có thể thanh tịnh Bồ tát đạo, có thể đầy đủ những hạnh Phổ Hiền.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0429b15–0429b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói với đại chúng: các Bồ Tát khác phải trải vô lượng kiếp mới đủ hạnh nguyện, mới gần Bồ đề; còn đồng tử này trong một đời đã đi được rất xa. Đây là lời khen sự tinh tấn của Thiện Tài.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -140,6 +141,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Ngươi được lợi lành, khéo được thân người, khéo trụ thọ mạng, khéo gặp đức Như Lai xuất hiện, khéo thấy Văn Thù Sư Lợi đại Thiện tri thức, thân của ngươi là thiện khí được những thiện căn đượm nhuần, được pháp lành nuôi lớn, bao nhiêu giải dục đều được thanh tịnh đã được chư Phật đồng hộ niệm, đã được thiện hữu nhiếp thọ. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0429b25–0430c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lời khen của Di Lặc làm vô lượng chúng sanh phát tâm Bồ đề. Rồi ngài bảo Thiện Tài: lành thay, lành thay, và bắt đầu giảng về công đức của tâm Bồ đề.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -268,6 +270,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! ví như có người được thuốc vô úy thời rời năm điều khủng bố. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431a02–0431a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tâm Bồ đề thành tựu vô lượng công đức; tóm lại, tâm Bồ đề đồng với công đức của tất cả Phật pháp, vì mọi hạnh Bồ Tát và Phật pháp đều từ đó mà ra. Từ đây Di Lặc dùng một chuỗi dài ví dụ.</p>
 
 ### Đoạn 5/20 · quyển 78 · văn xuôi
 
@@ -278,6 +281,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như có người cầm thuốc ma ha ưng già, rắn độc nghe mùi thời liền tránh xa. Cũng vậy, đại Bồ Tát gìn lấy thuốc đại ưng già Bồ đề tâm, thời tất cả rắn độc ác phiền não nghe hơi thảy đều tan mất. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431a13–0431a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đại Bồ Tát được thuốc nhất thiết trí là tâm Bồ đề thì lửa tham không đốt được, độc sân không hại được, dao mê hoặc không cắt được, dòng hữu lậu không cuốn trôi được. Tâm Bồ đề như thuốc hộ thân.</p>
 
 ### Đoạn 6/20 · quyển 78 · văn xuôi
 
@@ -288,6 +292,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như có dược thọ tên san đà na,có ai lấy vỏ dùng thoa ghẻ, thời ghẻ liền lành, vỏ cây ấy vừa lấy là sanh lại liền, lấy không hết được. Cũng vậy, đại Bồ Tát từ Bồ đề tâm sanh cây nhất thiết trí, có ai thấy mà sanh lòng tin, thời ghẻ phiền não nghiệp đều được tiêu diệt, cây nhất thiết trí không hề tổn. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431a24–0431b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như người cầm thuốc tỳ cấp ma khiến tên độc tự rơi; Bồ Tát cầm tâm Bồ đề làm tên độc tham sân si tự rơi rụng.</p>
 
 ### Đoạn 7/20 · quyển 78 · văn xuôi
 
@@ -298,6 +303,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như thuốc đại liên hoa, nếu ai uống thuốc nầy thời sẽ sống lâu một kiếp. Cũng vậy, đại Bồ Tát uống Bồ đề tâm thời được thọ mạng tự tại trong vô số kiếp.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431b05–0431b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như thuốc A lam bà thoa thân thì thân tâm có sức kham năng; tâm Bồ đề làm thân tâm Bồ Tát tăng trưởng pháp lành.</p>
 
 ### Đoạn 8/20 · quyển 78 · văn xuôi
 
@@ -307,6 +313,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Như biển có châu vương tên là Phổ Tập Chúng Bửu. Châu nầy nếu còn, giả sử kiếp hỏa đốt cháy thế gian cũng không thể làm cho biển nầy giảm được một giọt nước. Cũng vậy, tâm Bồ đề ở trong biển đại nguyện của Bồ Tát, nếu thường ghi nhớ gìn giữ chẳng thối thất, thời không thể hư hoại một thiện căn của Bồ Tát. Nếu thối tâm Bồ đề thời tất cả pháp lành đều diệt tan. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431b15–0431b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như thuốc ẩn hình khiến người và phi nhân không thấy; Bồ Tát cầm tâm Bồ đề thì các chúng ma không thấy được. Ma không tìm được chỗ để quấy phá.</p>
 
 ### Đoạn 9/20 · quyển 78 · văn xuôi
 
@@ -317,6 +324,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu có người được bửu châu của rồng rồi cầm đi vào Long-Cung, không bị các loài rồng rắn làm hại. Cũng vậy, đại Bồ Tát được tâm Bồ đề vào trong dục giới, tất cả phiền não không làm hại được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431b26–0431c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như châu thủy thanh lóng trong nước đục, tâm Bồ đề lóng sạch phiền não; như người đeo châu Trụ Thủy xuống biển không bị chìm. Tâm Bồ đề giúp đi trong biển sanh tử mà không đắm.</p>
 
 ### Đoạn 10/20 · quyển 78 · văn xuôi
 
@@ -327,6 +335,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như có người được châu Nguyệt Tinh cầm hướng về phía ánh sáng mặt trăng thời sanh ra nước. Cũng vậy, đại Bồ Tát được tâm Bồ đề xoay về hồi hướng thời sanh tất cả thiện căn đại nguyện. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431c08–0431c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như được châu như ý thì hết nghèo khổ; Bồ Tát được tâm Bồ đề thì xa lìa tà mạng và sợ hãi.</p>
 
 ### Đoạn 11/20 · quyển 78 · văn xuôi
 
@@ -337,6 +346,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như châu lưu ly trăm ngàn năm ở trong chỗ nhơ uế mà chẳng nhiễm nhơ uế, vì tánh nó bổn lai trong sạch. Cũng vậy, Bồ đề tâm của đại Bồ Tát ở dục giới trăm ngàn kiếp mà chẳng bị sự lỗi ác của cõi dục làm nhiễm, vì tánh nó thanh tịnh như pháp giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0431c18–0432a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như ma ni báu của Chuyển Luân Vương để trong cung phóng sáng phá tối; Bồ Tát đặt tâm Bồ đề ở cõi dục mà phóng ánh sáng đại trí.</p>
 
 ### Đoạn 12/20 · quyển 78 · văn xuôi
 
@@ -346,6 +356,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như trong biển có vô giá bửu, người đi buôn châu báu lượm được đem về thành thị, tất cả quang sắc của những châu ngọc khác không bằng được. Cũng vậy, Bồ đề tâm ở trong biển lớn sanh tử, đại Bồ Tát dùng thuyền đại nguyện chở đem vô thành giải thoát, công đức của hàng nhị thừa không bằng được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432a02–0432a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như châu hỏa diệm trừ mọi tối tăm, tâm Bồ đề diệt trừ tối tăm của vô tri.</p>
 
 ### Đoạn 13/20 · quyển 78 · văn xuôi
 
@@ -355,6 +366,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như trong biển có bửu châu hải tạng. Châu nầy hiện khắp những sự trang nghiêm trong biển. Cũng vậy, Bồ đề tâm của Bồ Tát hiện khắp những sự trang nghiêm của nhất thiết trí. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432a12–0432a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như bửu châu tự tại vương quý hơn mọi tài vật dưới ánh nhật nguyệt, tâm Bồ đề quý hơn mọi công đức khác. Ví dụ nói giá trị vô song của tâm Bồ đề.</p>
 
 ### Đoạn 14/20 · quyển 78 · văn xuôi
 
@@ -365,6 +377,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như hắc chiên đàn hương trên trời, nếu đốt một chỉ thời hơi hương xông khắp Tiểu Thiên thế giới, giá trị của tất cả trân bửu trong Đại Thiên thế giới đều không bằng. Cũng vậy, một niệm công đức của Bồ đề tâm của đại Bồ Tát xông khắp pháp giới, tất cả công đức của Thanh Văn Duyên Giác đều không bằng được.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432a23–0432b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như người giỏi phép thâu rồng được tự tại giữa loài rồng, tâm Bồ đề được tự tại giữa mọi phiền não.</p>
 
 ### Đoạn 15/20 · quyển 78 · văn xuôi
 
@@ -375,6 +388,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như cây ba lợi chất đa la, hương khí của vỏ cây nầy không có cây hoa nào ở Diêm Phù Đề thơm bằng. Cũng vậy, hương công đức đại nguyện của bồ đề tâm của đại Bồ Tát hơn hẳn công đức của hương giới, định, huệ, giải thoát và giải thoát tri kiến của tất cả hàng nhị thừa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432b05–0432b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như bạch chiên đàn thoa thân trừ nhiệt não, thân tâm thanh lương; tâm Bồ đề trừ nhiệt não của phân biệt, tham sân.</p>
 
 ### Đoạn 16/20 · quyển 78 · văn xuôi
 
@@ -384,6 +398,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như dùng hoa ba lợi chất đa la để ướp y phục trong một ngày, thời mùi thơm hơn hẳn dùng các thứ hoa thơm khác ướp y phục trong ngàn năm. Cũng vậy, tâm bồ đề của đại Bồ Tát huân tập công đức trong một đời hơn hẳn công-đức vô lậu của hàng nhị thừa huân tập trong trăm ngàn kiếp.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432b14–0432b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như cây ba lợi chất đa la dù chưa trổ hoa vẫn là nơi sẽ sanh vô lượng hoa; tâm Bồ đề dù chưa trổ quả vẫn là nơi sanh vô lượng công đức. Người mới phát tâm không nên tự xem nhẹ mình.</p>
 
 ### Đoạn 17/20 · quyển 78 · văn xuôi
 
@@ -393,6 +408,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như có nước thuốc tên là ha trạch ca, nếu dùng một lượng nước thuốc nầy thời biến được ngàn lượng đồng đều thành chân kim, chẳng phải đồng biến được thuốc nầy. Cũng vậy, đại Bồ Tát dùng thuốc trí hồi hướng của Bồ đề tâm, biến tất cả pháp nghiệp hoặc làm cho đều thành tướng nhất thiết trí, chẳng phải nghiệp hoặc biến được tâm nầy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432b23–0432c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như cây gia tử ở hải đảo, rễ, lá, hoa, trái được người dùng mãi không hết; tâm Bồ đề cũng nuôi dưỡng chúng sanh không cùng.</p>
 
 ### Đoạn 18/20 · quyển 78 · văn xuôi
 
@@ -402,6 +418,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như đem một ngọn đèn vào trong nhà tối, thời có thể phá trừ sự tối tăm đã trăm ngàn năm. Cũng vậy, Bồ đề tâm của đại Bồ Tát đem vào trong tâm của chúng sanh, thời có thể trừ hết những phiền não nghiệp chướng trong trăm ngàn vạn ức bất khả thuyết kiếp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432c04–0432c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như một ngọn đèn thắp sang trăm ngàn đèn khác mà không tổn giảm; tâm Bồ đề sanh thành trí Phật ba đời mà tự nó không giảm. Ví dụ ngọn đèn nói sự trao truyền không mất mát.</p>
 
 ### Đoạn 19/20 · quyển 78 · văn xuôi
 
@@ -411,6 +428,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như lúc sư tử vương gầm rống, sư tử con nghe tiếng đều thêm mạnh mẽ, còn các muôn thú khác đều kinh sợ lẫn trốn. Cũng vậy Bồ đề tâm của Pháp Vương gầm rống, chư Bồ Tát Pháp Vương Tử nghe tiếng Phật thời thêm công đức, còn người có sở đắc nghe tiếng Phật thời đều thối tán. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432c15–0432c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như mũ trời Diêm phù đàn kim của Tha Hóa Tự Tại Thiên Vương, đồ trang nghiêm của chư thiên cõi dục không sánh bằng; tâm Bồ đề vượt hơn công đức của hàng Nhị thừa.</p>
 
 ### Đoạn 20/20 · quyển 78 · văn xuôi
 
@@ -420,6 +438,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như chim Ca Lăng Tần Già lúc còn ở trong vỏ trứng đã có thế lực, các loài chim khác đều không bằng được. Cũng vậy, bồ đề tâm của đại Bồ Tát có những thế lực công đức đại bi, hàng Thanh Văn và Duyên Giác không bằng được.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0432c27–0433a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như một giọt sữa sư tử nhỏ vào biển sữa dê sữa bò thì các thứ sữa ấy biến hoại, còn sữa sư tử đi thẳng qua; một chút tâm Bồ đề cũng phá được nghiệp phiền não chứa lâu đời. Sức tâm Bồ đề không cần nhiều mới mạnh.</p>
 
 <!-- VIETLAI:END -->
 

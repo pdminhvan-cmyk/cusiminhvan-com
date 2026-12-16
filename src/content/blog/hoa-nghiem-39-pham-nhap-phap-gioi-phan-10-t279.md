@@ -98,6 +98,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Vô lượng vô số kiếp<br>Học Phật pháp thậm thâm.<br>Tùy chỗ nên hóa độ<br>Hiển hiện diệu sắc thân.<br>Biết rõ các chúng sanh<br>Trầm mê mắc vọng tưởng<br>Ðều hiện nhiều thân hình<br>Tùy nghi điều phục họ.<br>Pháp thân hằng tịch tịnh<br>Thanh tịnh không hai tướng<br>Vì giáo hóa chúng sanh<br>Thị hiện những thân hình. <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0375c13–0375c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nói kệ khen Dạ Thần Hỉ Mục: trải vô lượng kiếp học Phật pháp sâu xa, tùy chỗ nên độ mà hiện thân mầu nhiệm; biết chúng sanh trầm mê vọng tưởng nên hiện nhiều thân tùy nghi giáo hóa. Bài kệ dài này (bản Việt gộp chung nhiều đoạn) tóm lại những gì Thiện Tài vừa thấy.</p>
 
 ### Đoạn 2/15 · quyển 69 · văn xuôi
 
@@ -194,6 +195,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Hỉ Mục Dạ Thần nói kệ đáp rằng:<br>Ta nhớ đời quá khứ<br>Qua khỏi sát trần kiếp<br>Cõi hiệu Ma Ni Quang<br>Kiếp tên Tịch Tịnh Âm.<br>Trăm vạn na do tha<br>Câu chi tứ thiên hạ<br>Nhơn vương số cũng vậy<br>Mỗi vua trị mỗi châu.<br>Có một Vương đô thành<br>Hiệu là Hương Tràng Bửu<br>Trang nghiêm rất đẹp lạ<br>Ai thấy cũng hoan hỷ. <em>(… còn 357 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0377c19–0378a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dạ Thần Hỉ Mục nói kệ đáp, kể đời quá khứ cách vô số kiếp, ở cõi Ma Ni Quang, kiếp tên Tịch Tịnh Âm, có trăm vạn na do tha câu chi tứ thiên hạ. Ngài kể lại nhân duyên xưa đã đưa ngài đến môn giải thoát này.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -368,6 +370,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như chư đại Bồ Tát trong mỗi niệm đến khắp trước tất cả chư Phật Như Lai, mau xu nhập được biển nhứt thiết trí, trong mỗi niệm dùng môn phát thu vào tất cả biển đại nguyện. Trong mỗi niệm dùng môn đại nguyện tận kiếp vị lai, mỗi niệm xuất sanh tất cả công hạnh. Trong mỗi hạnh xuất sanh tất cả Phật sát vi trần số thân, mỗi mỗi thân vào khắp tất cả cả pháp giới môn. Mỗi pháp giới môn, trong tất cả cõi Phật, tùy tâm chúng sanh mà nói những diệu hạnh. Trong mỗi vi trần của tất cả cõi đều thấy vô biên chư Phật. Ở chỗ mỗi Như Lai đều thấy khắp pháp giới chư Phật thần thông. Ở chỗ mỗi Như Lai đều thấy đời trước tu Bồ Tát hạnh. Ở chỗ mỗi Như Lai thọ trì thủ hộ những pháp luân. Ở chỗ mỗi Như Lai đều thấy những thần biến của tam thế tất cả Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0378a02–0378a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài nói chỉ được môn giải thoát Đại thế lực phổ hỉ tràng. Chư đại Bồ Tát thì trong mỗi niệm đến khắp trước chư Phật, mau vào biển nhất thiết trí. Lời khiêm tốn quen thuộc lại mở ra cảnh giới cao hơn.</p>
 
 ### Đoạn 15/15 · quyển 69 · văn xuôi
 
@@ -379,6 +382,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài được nghe phổ hỉ Tràng giải thoát môn, thời tin hiểu xu nhập biết rõ tùy thuận tư duy tu tập. Nhớ lời dạy của thiện tri thức không tạm bỏ, chẳng tán động, nhứt tâm nguyện được gặp thiện tri thức, siêng tìm cầu khắp mười phương chẳng lười trễ. Nguyện thường được thân cận thiện tri thức để phát sanh những công đức. Cùng thiện tri thức đồng một thiện căn được công hạnh thiện xảo phương tiện của thiện tri thức. Nương thiện tri thức vào biển tinh tấn trong vô lượng kiếp thường chẳng xa lìa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0378a14–0378a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggtmdp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài chỉ Thiện Tài đến Dạ Thần Phổ Cứu Chúng Sanh Diệu Đức ngay trong chúng hội ấy, hỏi cách nhập Bồ Tát hạnh, tịnh Bồ Tát đạo. Vị thiện tri thức kế tiếp ở ngay bên cạnh.</p>
 
 <!-- VIETLAI:END -->
 

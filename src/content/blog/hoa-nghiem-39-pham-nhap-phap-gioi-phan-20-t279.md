@@ -114,6 +114,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Nầy Thiện nam tử ! Thuở xưa, quá bất tư nghì kiếp số, chẳng phải đạo nhãn của bực tối hậu thân Bồ Tát biết được, có kiếp tên là Tịnh Quang, thế giới tên là Tu Di Đức, dầu là năm loài ở lộn lạo, nhưng cõi đó bằng những chất báu thanh tịnh trang nghiêm không có sự nhơ uế xấu xí. Cõi đó có ngàn ức Tứ Thiên Hạ. Trong đó có một Tứ Thiên Hạ tên là Sư Tử Tràng. Nơi đây có tám mươi ức Vương Thành. Có một Vương Thành tên là Tự Tại Tràng, ngự trị bởi Chuyển Luân Vương tên là Đại Oai Đức.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0417a10–0417a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ma Gia Phu Nhơn nói: không chỉ ở cõi Đại Thiên này, mà ở vô lượng thế giới mười phương, trong mọi kiếp, các bậc tu hạnh nguyện Phổ Hiền hóa độ chúng sanh đều được bà làm mẹ. Vai trò Phật Mẫu của bà trải khắp các cõi.</p>
 
 ### Đoạn 2/15 · quyển 76 · văn xuôi
 
@@ -125,6 +126,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Chuyển Luân Vương Đại Oai Đức đã được Bồ Tát thần thông tự tại, biến hóa binh chúng đông hơn quân ma bao vây đạo tràng. Quân ma sợ hãi tự tan rã. Do đó Bồ Tát Ly Cấu Tràng thành Vô Thượng Chánh Giác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0417a28–0417b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bà kể chuyện xưa: phía bắc Vương thành Tự Tại Tràng có đạo tràng Mãn Nguyệt Quang Minh, thần đạo tràng tên Từ Đức; khi ấy có Bồ Tát Ly Cấu Tràng ngồi nơi đạo tràng. Đây là nhân duyên phát nguyện của bà.</p>
 
 ### Đoạn 3/15 · quyển 76 · văn xuôi
 
@@ -136,6 +138,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Từ lúc ta phát nguyện thuở xưa ấy, đức Tỳ Lô Giá Na Như Lai phàm thọ sanh ở xứ nào cõi nào tu bồ tát hạnh gieo thiện căn giáo hóa chúng sanh, nhẫn đến thị hiện tối hậu thân, mỗi niệm khắp tất cả thế giới, thị hiện thần-biến bồ tát thọ sanh, thường làm con trai của ta, ta thường làm mẹ của Ngài. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0417b07–0417b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Sau khi phát nguyện, thần đạo tràng Từ Đức còn cúng dường mười na do tha Đức Phật; vị thần ấy chính là tiền thân của bà. Nguyện làm mẹ Phật có gốc từ đời ấy.</p>
 
 ### Đoạn 4/15 · quyển 76 · văn xuôi
 
@@ -148,6 +151,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Ngươi đến đó hỏi Bồ Tát thế nào học Bồ tát hạnh tu Bồ tát đạo ? <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0417b19–0417c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bà nói chỉ biết môn giải thoát Bồ Tát đại nguyện trí huyễn. Chư đại Bồ Tát đủ tạng đại bi, giáo hóa chúng sanh thường không nhàm đủ.</p>
 
 ### Đoạn 5/15 · quyển 76 · văn xuôi
 
@@ -159,6 +163,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Ta lại nhớ kiếp quá khứ tên là Vô Lượng Quang, trong kiếp ấy ta cúng dường hai mươi hằng hà sa số chư Phật Như Lai. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0417c12–0417c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vị thiện tri thức kể nhớ các kiếp quá khứ: kiếp Diệu Đức cúng dường vô số chư Phật, kiếp Vô Sở Đắc cũng vậy. Mỗi kiếp đều gắn với việc cúng dường Phật.</p>
 
 ### Đoạn 6/15 · quyển 76 · văn xuôi
 
@@ -170,6 +175,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Ở chỗ chư Như Lai như vậy ta nghe môn giải thoát bồ tát vô ngại niệm thanh tịnh trang nghiêm nầy thọ trì tu hành hằng chẳng quên mất. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0417c22–0418a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài tiếp tục nhớ kiếp Thắng Du cúng dường sáu mươi hằng hà sa chư Phật, kiếp Diệu Nguyệt… Danh sách các kiếp cho thấy công phu tích lũy rất lâu dài.</p>
 
 ### Đoạn 7/15 · quyển 76 · văn xuôi
 
@@ -181,6 +187,7 @@ Phần này đi lần lượt qua **toàn bộ 15 đoạn kinh** mà bài phụ 
 <p class="viet">Nhờ nghe pháp, Thiện Tài vui mừng hớn hở thiện căn bất tư nghì tự nhiên thêm lớn rộng bèn đảnh lễ nơi chân Thiên Nữ Thiên Chủ Quang, hữu nhiễu vô số vòng từ tạ mà đi. <em>(… còn 45 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0418a03–0418c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư đại Bồ Tát ra khỏi đêm sanh tử, rời hẳn si tối, chưa từng mê ngủ, tâm không che chướng, thân khinh an, biết rõ tánh các pháp. Hình ảnh thức tỉnh khỏi giấc ngủ dài.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -227,6 +234,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc xướng chữ SÁ, thời nhập môn Bát Nhã Ba la mật tên là dĩ vô ngã pháp khai hiểu chúng sanh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0418c02–0418c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn này thuộc pháp môn xướng các chữ: khi xướng chữ TA PHÃ thì nhập môn Bát Nhã Ba la mật hóa chúng sanh cứu cánh xứ, xướng chữ TA CA thì nhập một môn khác. Mỗi âm chữ là một cửa vào trí tuệ.</p>
 
 ### Đoạn 9/15 · quyển 76 · văn xuôi
 
@@ -237,6 +245,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ-Tát lại có thể phân-biệt pháp xuất thế, chánh danh biện nghĩa quán-sát thể tướng, tùy thuận tu hành, trí nhập trong đó, không nghi ngại không ngu tối, không ngoan độn, không ưu não, không trầm một, đều hiện chứng tất cả. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0418c18–0419a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mọi chỗ ở của người, từ xóm làng, thành ấp, cung điện, vườn tược đến núi rừng, suối ao, Bồ Tát đều phương tiện nhiếp thọ. Không nơi nào nằm ngoài sự giáo hóa.</p>
 
 ### Đoạn 10/15 · quyển 76 · văn xuôi
 
@@ -248,6 +257,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Phương nam có thành Ốc Điền. Trong thành ấy có trưởng giả Kiên Cố Giải Thoát. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419a07–0419a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vị thiện tri thức được môn vô tận tam muội, xuất sanh nhãn, nhĩ, tỷ, thiệt, thân, ý vô tận của tánh nhất thiết trí, và công đức vô tận. Chữ “vô tận” được lặp lại để nói tánh không cùng của trí.</p>
 
 ### Đoạn 11/15 · quyển 76 · văn xuôi
 
@@ -261,6 +271,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát Vô Trước Niệm Thanh Tịnh Trang-Nghiêm. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419a16–0419a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài lại đảnh lễ và hỏi câu hỏi quen thuộc: Bồ Tát học hạnh, tu đạo thế nào. Câu hỏi không đổi qua mỗi lần gặp thầy.</p>
 
 ### Đoạn 12/15 · quyển 76 · văn xuôi
 
@@ -274,6 +285,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! phương nam có thành Xuất Sanh. Nơi đó có trưởng giả tên là Vô Thắng Quân. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419a29–0419b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở vị thiện tri thức kế tiếp, Thiện Tài lặp lại đúng câu hỏi ấy. Sự lặp lại cho thấy lòng cầu học kiên trì.</p>
 
 ### Đoạn 13/15 · quyển 76 · văn xuôi
 
@@ -288,6 +300,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Thành nam nầy có Tụ Lạc Chi Vi Pháp. Trong đó có một Bà La Môn tên là Tối Tịch Tịnh. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419b11–0419b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trưởng giả Vô Thắng Quân nói ngài được Bồ Tát giải thoát tên “vô tận tướng”, và bắt đầu kể những gì đã chứng.</p>
 
 ### Đoạn 14/15 · quyển 76 · văn xuôi
 
@@ -301,6 +314,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Ta chỉ biết môn giải thoát thành nguyện ngữ nầy. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419b24–0419c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Một vị Bà La Môn nói ngài được môn giải thoát “Thành Nguyện Ngữ”, là lời chân thật mà chư Bồ Tát quá khứ đã nương theo. Pháp môn gắn với sức của lời nguyện chân thật.</p>
 
 ### Đoạn 15/15 · quyển 76 · văn xuôi
 
@@ -312,6 +326,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đức Thánh ! Tôi đã phát tâm vô thượng bồ đề mà chưa biết Bồ Tát thế nào học Bồ tát hạnh, thế nào tu Bồ tát đạo ? Xin đức Thánh từ mẫn chỉ dạy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419c05–0419c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_076" target="_blank" rel="noopener">CBETA T0279_076</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>, <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đảnh lễ Tối Tịch Tịnh, hữu nhiễu vô số vòng rồi đi về phương nam để gặp vị thiện tri thức kế tiếp.</p>
 
 <!-- VIETLAI:END -->
 
