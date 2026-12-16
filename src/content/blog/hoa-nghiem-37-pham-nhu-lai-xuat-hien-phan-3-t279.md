@@ -66,7 +66,7 @@ Phần này đi lần lượt qua **toàn bộ 12 đoạn kinh** mà bài phụ 
 <p class="viet">Phổ Hiền đại Bồ Tát muốn rõ lại nghĩa này mà nói kệ rằng:<br>Như Lai pháp luân không sở chuyển<br>Tam thế vô khởi cũng vô đắc<br>Như văn tự không thời gian hết<br>Thập Lực pháp luân cũng như vậy<br>Như chữ vào khắp mà không đến<br>Chánh Giác pháp luân cũng như vậy<br>Vào các ngôn âm không chỗ vào <em>(… còn 15 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0276a17–0276a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i ph?p lu?n Nh? Lai kh?ng ch? chuy?n, ba ??i kh?ng kh?i. Ti?p theo Ph? Hi?n n?i v? Ni?t B?n c?a Nh? Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói pháp luân Như Lai không chỗ chuyển, ba đời không khởi. Tiếp theo Phổ Hiền nói về Niết Bàn của Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -114,7 +114,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật Như Lai vì muốn làm cho chúng sanh có lòng mến thích nên xuất hiện ra đời. Vì muốn chúng sanh luyến mộ mà thị hiện Niết Bàn. Nhưng thiệt ra Ðức Như Lai không có xuất thế cũng không Niết Bàn. Vì Ðức Như Lai thường trụ thanh tịnh pháp giới, tùy theo tâm của chúng sanh mà thị hiện. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0276a28–0276c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? Lai kh?ng v? B? T?t m? n?i ch? Ph?t r?t r?o Ni?t B?n, c?ng kh?ng v? B? T?t m? th? hi?n vi?c ?y. Ni?t B?n ch? l? th? hi?n cho ch?ng sanh c?n th?y.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như Lai không vì Bồ Tát mà nói chư Phật rốt ráo Niết Bàn, cũng không vì Bồ Tát mà thị hiện việc ấy. Niết Bàn chỉ là thị hiện cho chúng sanh cần thấy.</p>
 
 ### Đoạn 3/12 · quyển 52 · văn xuôi
 
@@ -125,7 +125,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nữa, chư Phật tử! Lúc Ðức Như Lai Ðẳng Chánh Giác thị hiện Niết Bàn, bèn nhập bất động tam muội. Nhập tam muội này rồi, ở mỗi mỗi thân Phật đều phóng vô lượng trăm ngàn ức na do tha đại quang minh. Mỗi mỗi quang minh đều hiện vô số hoa sen. Mỗi mỗi hoa sen đều có bất khả thuyết nhị hoa diệu bửu. Mỗi mỗi nhị hoa đều có tòa sư tử. Trên mỗi mỗi toà đều có Ðức Như Lai ngồi kiết già. Số thân Phật bằng với số tất cả chúng sanh, đều đủ mọi sự công đức trang nghiêm thượng diệu, từ bổn nguyện lực mà sanh khởi.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0276c05–0276c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? nh? huy?n thu?t gi?i hi?n th?n ? kh?p n?i, Nh? Lai d?ng tr? ph??ng ti?n hi?n th?n kh?p c?c c?i r?i th? hi?n Ni?t B?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như nhà huyễn thuật hiện thân ở khắp nơi, Như Lai dùng trí phương tiện hiện thân khắp các cõi rồi thị hiện Niết Bàn.</p>
 
 ### Đoạn 4/12 · quyển 52 · văn xuôi
 
@@ -137,7 +137,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðức Như Lai trụ nơi vô lượng vô ngại cứu cánh pháp giới, hư không giới, chơn như, pháp tánh, vô sanh, vô diệt và thiệt tế, vì các chúng sanh mà tùy thời thị hiện. Do bổn nguyện giữ gìn nên không thôi nghỉ. Chẳng bỏ tất cả chúng sanh, tất cả cõi, tất cả pháp.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0276c16–0277a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch?ng sanh c?n l?nh th?nh th?c th?y Ph?t th? th? gi?o h?a. Nh?ng th?n Ph?t su?t v? lai kh?ng th?t di?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh căn lành thành thục thấy Phật và thọ giáo hóa. Nhưng thân Phật suốt vị lai không thật diệt.</p>
 
 ### Đoạn 5/12 · quyển 52 · kệ tụng, 27 câu
 
@@ -146,7 +146,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phổ Hiền Ðại Bồ Tát muốn rõ lại nghĩa này mà nói kệ rằng:<br>Mặt nhựt phóng sáng chiếu thế gian<br>Ðồ hư nước lọt bóng liền mất,<br>Tối Thắng Thế Tôn cũng như vậy<br>Chúng sanh không tin thấy nhập diệt<br>Như hỏa đại thành lửa thế gian<br>Hoặc một thành ấp có lúc tắt,<br>Tối Thắng Thế Tôn khắp pháp giới <em>(… còn 19 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0277a02–0277a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? d?ng v? d? m?t tr?i chi?u th? gian, ?? v?t v? th? kh?ng c?n th?y b?ng; Ph?t th? hi?n Ni?t B?n c?ng nh? v?y. Ti?p theo l? ph?n th?y nghe g?n g?i Nh? Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ dùng ví dụ mặt trời chiếu thế gian, đồ chứa nước vỡ thì không còn thấy bóng; Phật thị hiện Niết Bàn cũng như vậy. Tiếp theo là phần thấy nghe gần gũi Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -185,7 +185,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Giả sử cỏ khô chất đống lớn bằng núi Tu Di, ném vào cỏ một đóm lửa nhỏ tất sẽ cháy hết cả. Vì lửa hay cháy vậy. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0277a13–0277b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? ng??i ?n m?t ch?t kim cang th? kh?ng ti?u m? ph?i xuy?n ra ngo?i th?n; gieo ch?t c?n l?nh n?i Nh? Lai c?ng v?y, nh?t ??nh d?t phi?n n?o v? ??n Ph?t tr?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như người ăn một chút kim cang thì không tiêu mà phải xuyên ra ngoài thân; gieo chút căn lành nơi Như Lai cũng vậy, nhất định dứt phiền não và đến Phật trí.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -216,7 +216,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Pháp môn này Ðức Như Lai chẳng nói với những chúng sanh khác. Chỉ nói với chư Bồ Tát xu hướng Ðại thừa, chỉ nói với chư Bồ Tát ngồi nơi bất tư nghì thừa. Pháp môn này chẳng vào tay của tất cả chúng sanh khác, chỉ trừ chư Ðại Bồ Tát. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0277b20–0278a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ph?p m?n n?y g?i l? ch? b? m?t c?a Nh? Lai, ch? th? gian kh?ng bi?t ???c, l? c?a v?o ?n c?a Nh? Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Pháp môn này gọi là chỗ bí mật của Như Lai, mọi thế gian không biết được, là cửa vào ấn của Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -250,7 +250,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thấy nghe cúng dường chư Như Lai<br>Thời được công đức vô biên lượng<br>Ở trong hữu vi trọn không hết<br>Tất diệt phiền não lìa những khổ<br>Như người nuốt chút ít kim cang<br>Tất không tiêu được phải ra ngoài<br>Công đức cúng dường đấng Thập Lực<br>Diệt phiền não đến kim cang trí<br>Như cỏ khô bằng núi Tu Di <em>(… còn 9 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0278a06–0278a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i th?y, nghe, c?ng d??ng ch? Nh? Lai ???c c?ng ??c v? bi?n, ? trong h?u vi kh?ng bao gi? h?t, t?t di?t phi?n n?o.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói thấy, nghe, cúng dường chư Như Lai được công đức vô biên, ở trong hữu vi không bao giờ hết, tất diệt phiền não.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -297,7 +297,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Phật tử! Mười phương chúng ta tám mươi bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần số chư Phật đồng hiệu Phổ Hiền đều nói pháp này. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0278a28–0278b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> M??i ph??ng v? s? th? gi?i ch?n ??ng, m?a hoa, v? v? s? B? T?t t? c?c ph??ng ??n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mười phương vô số thế giới chấn động, mưa hoa, và vô số Bồ Tát từ các phương đến.</p>
 
 ### Đoạn 10/12 · quyển 52 · văn xuôi
 
@@ -306,7 +306,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay Phật tử! Ngài có thể nói pháp bất khả hoại của Như Lai đây.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0278b16–0278b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? B? T?t khen: l?nh thay Ph?t t?, Ng?i c? th? n?i ph?p kh?ng th? ho?i c?a Nh? Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát khen: lành thay Phật tử, Ngài có thể nói pháp không thể hoại của Như Lai.</p>
 
 ### Đoạn 11/12 · quyển 52 · văn xuôi
 
@@ -317,7 +317,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như chúng tôi đến đây, mười phương khắp hư không khắp pháp giới tất cả thế giới bốn châu thiên hạ cũng như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0278b29–0278c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? B? T?t n?i: ch?ng t?i ??u hi?u Ph? Hi?n, t? th? gi?i Ph? Quang Minh ??n ch?ng minh. Kh?p m??i ph??ng c?ng ??u nh? v?y.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát nói: chúng tôi đều hiệu Phổ Hiền, từ thế giới Phổ Quang Minh đến chứng minh. Khắp mười phương cũng đều như vậy.</p>
 
 ### Đoạn 12/12 · quyển 52 · kệ tụng, 17 câu
 
@@ -326,7 +326,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả Như Lai những công hạnh<br>Thế gian ví dụ không kịp được<br>Vì khiến chúng sanh được ngộ giải<br>Chẳng dụ làm dụ mà hiển thị<br>Pháp thậm thâm vi mật như vậy<br>Trăm ngàn muôn kiếp khó được nghe<br>Người tinh tấn trí huệ điều phục<br>Mới được nghe nghĩa bí áo này<br>Nếu nghe pháp này sanh hoan hỉ <em>(… còn 8 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0278c15–0278c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? k?t: t?t c? c?ng h?nh c?a Nh? Lai, v? d? th? gian kh?ng th? s?nh, ch? v? khi?n ch?ng sanh ng? gi?i n?n l?y c?i kh?ng ph?i v? d? l?m v? d?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ kết: tất cả công hạnh của Như Lai, mọi thế gian không thể sánh, chỉ vì khiến chúng sanh ngộ giải nên lấy cái không phải ví dụ làm ví dụ.</p>
 
 <!-- VIETLAI:END -->
 

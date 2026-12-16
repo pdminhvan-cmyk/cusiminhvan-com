@@ -86,7 +86,7 @@ Phần này đi lần lượt qua **toàn bộ 8 đoạn kinh** mà bài phụ t
 <p class="viet">Ðại Bồ Tát thấy có chúng sanh ngu si cuồng loạn hoặc dùng lời ác thô tệ để hủy nhục, hoặc dùng dao gậy ngói đá để làm tổn hại, trọn không vì việc nầy mà bỏ tâm bồ tát, chỉ nhẫn nhục nhu hòa chuyên tu Phật pháp, trụ đạo tối thắng, nhập ngôi ly sanh. Ðây là ấn thứ hai. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287c29–0288b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> An tr? ph?p n?y th? ???c ph?p thanh t?nh v? th??ng c?a t?t c? Nh? Lai. C?c nh?m m??i ph?p ti?p n?i t? thanh t?nh sang tr? quang chi?u.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ pháp này thì được pháp thanh tịnh vô thượng của tất cả Như Lai. Các nhóm mười pháp tiếp nối từ thanh tịnh sang trí quang chiếu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -130,7 +130,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí quang chiếu giáo hóa tất cả chúng sanh đều khiến an trụ Như Lai địa. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0288b08–0288b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i tr? quang chi?u, nh? tr? quang chi?u bi?t quy?t ??nh s? th?nh v? th??ng ch?nh gi?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười trí quang chiếu, như trí quang chiếu biết quyết định sẽ thành vô thượng chánh giác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -156,7 +156,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát gieo tất cả thiện căn đồng pháp giới, mà ở trong đó chẳng có một chút chấp lấy. Ðây là vô đẳng trụ thứ hai. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0288b18–0288c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> An tr? ph?p n?y th? ???c tr? quang chi?u v? th??ng c?a ch? Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ pháp này thì được trí quang chiếu vô thượng của chư Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -186,7 +186,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nghĩ rằng: Tôi sẽ tích tập tạng tất cả phước đức. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0288c16–0289b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t ph?t m??i t?m kh?ng h? li?t, nh? ngh?: t?i s? h?ng ph?c t?t c? thi?n ma. ??y l? ch? kh? l?n c?a ng??i tu ??i th?a.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát phát mười tâm không hạ liệt, nhớ nghĩ: tôi sẽ hàng phục tất cả thiên ma. Đây là chí khí lớn của người tu đại thừa.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -284,7 +284,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu có chúng sanh mắng nhục, hủy báng, đánh đập, cắt chém, làm thân hình Bồ Tát khổ đau nhẫn đến chết. Những sự trên đây Bồ Tát đều nhẫn chịu được, trọn không sanh lòng động loạn, lòng sân hại, cũng chẳng thối bỏ hoằng thệ đại bi, trái lại càng thêm tăng trưởng không thôi ngớt. Vì Bồ Tát nơi tất cả pháp như thiệt xuất ly, thành tựu hạnh xả, vì chứng được tất cả Phật pháp, nhẫn nhục nhu hòa đã tự tại. Ðây là tâm tăng thượng như núi thứ năm. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0289b04–0290a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_055" target="_blank" rel="noopener">CBETA T0279_055</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> V? c?u t?t c? Ph?t ph?p, B? T?t k?nh th? c?c thi?n tri th?c v?i t?m b?nh ??ng, kh?ng mong c?u g? kh?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vì cầu tất cả Phật pháp, Bồ Tát kính thờ các thiện tri thức với tâm bình đẳng, không mong cầu gì khác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -311,7 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trí như biển nơi quá khứ vị lai hiện tại chư Phật, Bồ Tát, Pháp Sư, Thanh Văn, Ðộc Giác và tất cả phàm phu chứa nhóm thiện căn, đã nhóm, sẽ nhóm, tam thế chư Phật đã thành, nay thành và sẽ thànhVô thượng Bồ đề, tam thế chư Phật thuyết pháp điều phục tất cả chúng sanh, đã nói, nay nói, sẽ nói. Có bao nhiêu thiện căn, Bồ Tát đều rõ biết tất cả, thâm tín tùy hỉ, nguyện thích tu tập không nhàm đủ. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0290a05–0290c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_055" target="_blank" rel="noopener">CBETA T0279_055</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? tr? nh? bi?n, bi?t t?t c? h? kh?ng gi?i v? l??ng v? ng?i, v?o kh?p l??i th? gi?i sai bi?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có trí như biển, biết tất cả hư không giới vô lượng vô ngại, vào khắp lưới thế giới sai biệt.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -390,7 +390,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Biết từ một Pháp xuất sanh tất cả Pháp mà hay đều viên phân biệt diễn thuyết, bởi những nghĩa của tất cả Pháp rốt ráo đều là một nghĩa. Ðây là như thiệt trụ thứ tư. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0290c15–0291b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_055" target="_blank" rel="noopener">CBETA T0279_055</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ? ch? ch? Ph?t, B? T?t l?ng nghe ch?nh ph?p, th? tr? ghi nh? kh?ng qu?n, ph?n bi?t t? duy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở chỗ chư Phật, Bồ Tát lắng nghe chánh pháp, thọ trì ghi nhớ không quên, phân biệt tư duy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -427,7 +427,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nghĩ rằng: Mười phương thế giới vô lương vô bien⠫hông có ngằn mé, không thể cùng tận. Tôi sẽ dùng Phật độ tối thựơng trang nghiêm, để trang nghiêm tất cả thế giới như vậy, bao nhiêu sự trang nghiêm thảy đều chơn thiệt. Ðây là tâm thệ nguyện Ðại thừa như Kim cang thứ ba. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0291b03–0292a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_055" target="_blank" rel="noopener">CBETA T0279_055</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t ngh?: c?c ph?p kh?ng c? bi?n t?, kh?ng c?ng t?n, t?i s? d?ng tr? t?n ba ??i ?? gi?c ng?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nghĩ: các pháp không có biên tế, không cùng tận, tôi sẽ dùng trí khắp ba đời để giác ngộ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

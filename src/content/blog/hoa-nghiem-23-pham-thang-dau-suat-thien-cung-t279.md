@@ -67,7 +67,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Ðức Thế Tôn lại dùng thần lực chăng rời các chỗ: cây bồ đề, đảnh Tu Di Sơn, Dạ Ma thiên cung, mà qua đến Ðâu Suất Ðà thiên nơi điện Diệu Bửu Trang Nghiêm. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0115a09–0115c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Do th?n l?c c?a ??c Ph?t, m??i ph??ng th? gi?i, trong m?i Di?m Ph? ?? ??u th?y Nh? Lai ng?i d??i c?i b? ??. ??c Ph?t kh?ng r?i c?c ch? ?y m? h??ng l?n cung tr?i ??u Su?t, n?i Thi?n V??ng ?? tr?n thi?t b?u t?a.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Do thần lực của đức Phật, mười phương thế giới, trong mỗi Diêm Phù Đề đều thấy Như Lai ngồi dưới cội bồ đề. Đức Phật không rời các chỗ ấy mà hướng lên cung trời Đâu Suất, nơi Thiên Vương đã sắp đặt bửu tòa.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -241,7 +241,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trần thiết bửu tòa xong, Ðâu Suất Thiên Vương với lòng tôn trọng cùng mười vạn ức vô số Ðâu Suất Thiên Tử phụng nghinh Ðức Như Lai. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0116b22–0117b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??u Su?t Thi?n V??ng trang nghi?m b?u t?a ?? ??n Nh? Lai, v? kh?p m?i th? gi?i c?ng ??u nh? v?y. Kinh m? t? s? trang nghi?m kh?ng th? k? xi?t, ??u do c?n l?nh v? oai l?c c?a Ph?t m? th?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đâu Suất Thiên Vương trang nghiêm bửu tòa để đón Như Lai, và khắp mọi thế giới cũng đều như vậy. Kinh mô tả sự trang nghiêm không thể kể xiết, đều do căn lành và oai lực của Phật mà thành.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -291,7 +291,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mỗi thân của chư Bồ Tát nầy đều hiện ra bất khả thuyết trăm ngàn ức na do tha Bồ Tát đầy khắp pháp giới hư không giới. Tâm của chư Bồ Tát nầy đồng với tam thế chư Phật, bởi từ pháp không điên đảo khởi lên, vô lượng Như Lai gia hộ, khai thị đạo an ổn cho chúng sanh, đầy đủ bất khả thuyết danh vị cú, vào khắp vô lượng pháp trong tất cả môn đà la ni, sanh tạng biện tài chẳng cùng tận, lòng không e sợ, rất hoan hỷ, dùng bất khả thuyết vô lương vô tận pháp tán thán như thật để ca ngợi Ðức Phật không mỏi nhàm.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0117b19–0117c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> M?i th?n B? T?t hi?n ra v? s? B? T?t ??y kh?p ph?p gi?i. T?m c?c Ng?i ??ng v?i tam th? ch? Ph?t, cho th?y h?i ch?ng ??u Su?t h?a nh?p tr?n v?n v?o c?nh gi?i Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mỗi thân Bồ Tát hiện ra vô số Bồ Tát đầy khắp pháp giới. Tâm các Ngài đồng với tam thế chư Phật, cho thấy hội chúng Đâu Suất hòa nhập trọn vẹn vào cảnh giới Phật.</p>
 
 ### Đoạn 5/17 · quyển 22 · văn xuôi
 
@@ -300,7 +300,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó tất cả chư Thiên, và tất cả Bồ Tát thấy Ðức Như Lai vô thượng chánh giác thân vô lượng không thể đếm lường, hiện bất tư nghì thần biến, khiến vô số chúng sanh lòng rất vui mừng, dùng Phật trang nghiêm mà trang nghiêm cả pháp giới hư không giới, khiến các chúng sanh an trụ thiện căn, thị hiện vô lượng Phật thần lực, vượt khỏi tất cả đường ngữ ngôn, chư Ðại Bồ Tát đồng khâm kính, tùy chỗ đáng được độ đều khiến hoan hỷ trụ nơi thân rộng lớn của chư Phật, công đức thiện căn đều đã thanh tịnh, sắc tướng đệ nhứt, trí huệ cảnh giới không thể cùng tận, từ vô tỉ tam muội sanh ra, thân Phật không ngằn mé trụ khắp trong thân của tất cả chúng sanh, khiến vô lượng chúng sanh đều vui mừng, khiến Phật chủng tánh chẳng dứt, trụ nơi chỗ trụ rốt ráo của Ðức Phật, sanh nơi nhà tam thế chư Phật, khiến vô số chúng sanh tín giải thanh tịnh, khiến tất cả Bồ Tát trí huệ thành tựu, căn thân vui thích, pháp vân trùm khắp pháp giới hư không giới giáo hóa điều phục không thừa sót, tùy tâm chúng sanh đều khiến đầy đủ, khiến họ an trụ trí vô phân biệt, được nhứt thiết trí, phóng đại quang minh, thiện căn đời trước đều khiến hiển hiện, khiến khắp tất cả phát tâm rộng lớn, khiến tắt cả chúng sanh an trụ trí Phổ Hiền, trụ khắp các quốc độ, từ trong chánh pháp bất thối mà sanh, trụ nơi pháp giới bình đẳng, hiểu rõ cơ nghi của tâm chúng sanh, hiện bất khả thuyết bất khả thuyết thân Như Lai sai biệt, có thể khiến tất cả chúng thường nghĩ đến sự niệm Phật, đầy khắp pháp giới rộng độ quần sanh, tùy người sơ phát tâm chỗ muốn lợi ích mà đem pháp dạy cho, khiến họ điều phục tín giải thanh tịnh, thị hiện sắc thân bất tư nghì, bình đẳng xem chúng sanh không lòng chấp trước, trụ bực vô ngại, được Phật thập lực, tâm thường tịch định không tán loạn, trụ nhứt thiết trí, khéo có thể khai diễn những nghĩa chơn thật của văn cú, có thể nhập trọn trong biển sâu trí huệ, xuất sanh vô lượng huệ tạng công đức, luôn dùng huệ nhựt chiếu khắp pháp giới, tùy bổn nguyện lực hiện luôn không ẩn mất, luôn trụ nơi pháp giới, trụ nơi chỗ trụ của Phật không đổi khác, trọn không chấp ngã ngã sở, trụ pháp xuất thế không nhiễm thế pháp, nơi tất cả thế gian dựng tràng trí huệ, trí đó rộng lớn không nhiễm trước vượt hơn thế gian, cứu các chúng sanh khiến ra khỏi bùn lầy để nơi chỗ trí huệ vô lượng, có bao nhiêu phước đức đều đem lợi ích chúng sanh mà vẫn vô tận, rõ biết trí huệ của tất cả Bồ Tát, tin và xu hướng quyết định sẽ thành chánh giác, dùng đại từ bi hiện vô lượng thân Phật đủ sự trang nghiêm, dùng âm thinh vi diệu diễn vô lượng pháp, tùy theo ý của chúng sanh đều khiến đầy đủ, với ba thời lòng luôn thanh tịnh, khiến các chúng sanh chẳng tham chấp cảnh giới, hằng thọ ký cho chư Bồ Tát khiến đều nhập chủng tánh Phật và sanh nhà Phật, được Phật quán đảnh, thường du thập phương không thôi ngớt mà đối với tất cả không nhiễm trước, đều có thể qua khắp các Phật độ trong các pháp giới, biết tất cả tâm chúng sanh, chẳng trụ sanh tử mà như bóng hiện khắp trong thế gian, dùng trí huệ chiếu khắp pháp giới, rõ thấu tất cả đều vô sở đắc, hằng dùng trí huệ biết các thế gian như huyễn, như mộng, như bóng, như hóa, tất cả đều dùng tâm làm tự tánh mà trụ như vậy, tùy các chúng sanh nghiệp báo không đồng, sở thích sai biệt, các căn đều khác, mà hiện Phật thân. Ðức Như Lai luôn dùng vô số chúng sanh làm sở duyên mà vì họ nói thế gian đều từ duyên mà khởi, biết các pháp tướng thảy đều vô tướng, chỉ là tướng duy nhứt, gốc của trí huệ. Muốn khiến chúng sanh lìa sự chấp tướng nên thị hiện tất cả tánh tướng thế gian mà đi trong đời vì họ khai thị vô thượng bồ đề. Vì muốn cứu hộ tất cả chúng sanh nên xuất hiện thế gian khai thị Phật đạo khiến họ được thấy thân tướng của Như Lai, để ghi nhớ siêng tu tập trừ diệt tướng phiền não thế gian, tu hạnh bồ đề tâm chẳng tán động, nơi môn đại thừa đều được viên mãn, thành tựu sự lợi ích của chư Phật, đều có thể quan sát thiện căn của chúng sanh mà chẳng hoại diệt nghiệp báo thanh tịnh, trí huệ sang rõ vào khắp ba thời, lìa hẳn tất cả sự phân biệt của thế gian, phóng quang minh chiếu khắp mười phương, tất cả thế giới đều đầy khắp, sắc thân tốt đẹp không nhàm. Dùng công đức trí huệ thần thông lớn hiện ra cảnh giới các căn các hạnh của chư Bồ Tát, làm những Phật sự tự tại viên mãn, làm xong liền ẩn. Khéo hay khai thị đạo nhứt thiết trí trong ba thời. Vì các Bồ Tát khắp rưới vô lượng đà la ni, khiến phát khởi chí nguyện quảng đại, thọ trì tu tập thành tựu tất cả công đức của chư Phật. Vô biên diệu sắc trang nghiêm nơi thân, tất cả thế gian đều hiện thấy, lìa hẳn tất cả sự chướng ngại. Nơi nghĩa chơn thiệt của tất cả pháp đã được thanh tịnh. Nơi pháp công đức đã được tự tại. Làm Ðại Pháp Vương chiếu khắp như mặt nhựt. Ðủ oai đức lớn làm phước điền thế gian. Hiện hóa thân khắp trong tất cả thế gian. Phóng ánh sáng trí huệ đều khiến khai ngộ, muốn cho chúng sanh biết Ðức Phật đầy đủ vô biên công đức. Dùng trí vô ngại thọ ngôi. Tùy thuận thế gian mà phương tiện khai thị dắt dìu. Dùng cánh tay trí huệ an ủi chúng sanh. Làm đại Y Vương khéo trị lành bịnh chúng sanh. Có thể qua khắp vô lượng quốc độ chưa từng thôi nghỉ. Huệ nhãn thanh tịnh rời những chướng lòa đều có thể thấy rõ cả. Với những chúng sanh làm nghiệp ác thời nhiều cách điều phục khiến họ nhập đạo, khéo nắm lấy thời nghi không thôi nghỉ. Nếu các chúng sanh khởi tâm bình đẳng, liền vì họ hóa hiện nghiệp báo bình đẳng. Tùy sở thích của họ, tùy nghiệp quả của họ mà vì họ hiện Phật thân các thứ thần biến để thuyết pháp cho họ được tỏ ngộ, được pháp trí huệ, lòng rất hoan hỷ, các căn hớn hở, thấy vô lượng Phật khởi lòng tin sâu, sanh các thiện căn trọn không thối chuyển.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0117c07–0117c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? Thi?n v? B? T?t th?y th?n Nh? Lai v? l??ng kh?ng th? ?o l??ng, hi?n th?n bi?n b?t t? ngh?. V? s? ch?ng sanh th?y v?y ??u hoan h?, t?m ? thanh t?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Thiên và Bồ Tát thấy thân Như Lai vô lượng không thể đo lường, hiện thần biến bất tư nghì. Vô số chúng sanh thấy vậy đều hoan hỷ, tâm ý thanh tịnh.</p>
 
 ### Đoạn 6/17 · quyển 22 · văn xuôi
 
@@ -326,7 +326,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hoặc hiện thân Phật, hoặc hiện thân Bồ Tát, khiến các chúng sanh đến chỗ không khổ hoạn, trang nghiêm với vô số công đức, công hạnh thành tựu hiện nơi thế gian. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0118b15–0119c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch?ng sanh b? nghi?p tr?i bu?c, m?i ng? trong sanh t?; Nh? Lai xu?t th? ?? ??nh th?c v? an ?i, khi?n kh?ng c?n lo s?. Ai ???c th?y Ph?t ??u kh?i t?m thanh t?nh, gieo tr?ng c?n l?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh bị nghiệp trói buộc, mãi ngủ trong sanh tử; Như Lai xuất thế để đánh thức và an ủi, khiến không còn lo sợ. Ai được thấy Phật đều khởi tâm thanh tịnh, gieo trồng căn lành.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -349,7 +349,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó, Ðức Như Lai vì lòng đại bi rộng khắp hiển bày tất cả sự trang nghiêm của nhứt thiết trí, muốn cho những chúng sanh trong bất khả thuyết vô số thế giới, kẻ chưa tin thời được tin, đã tin thời thêm lớn, đã thêm lớn thời được thanh tịnh, đã thanh tịnh thời được thuần thục, đã thuần thục thời khiến điều phục, quán sát pháp thậm thâm, đủ vô lượng trí huệ, phát sanh vô lượng tâm quảng đại, tâm từ bi không thối chuyển, chẳng trái pháp tánh, chẳng sợ thiệt tế, chứng lý chơn thiệt, đủ tất cả ba la mật, thật hành thiện căn xuất thế đều thanh tịnh như Phổ Hiền, được Phật tự tại rời lìa cảnh giới ma vào cảnh giới Phật, rõ biết thâm pháp, được trí bất tư nghì, trọn không thối chuyển thệ nguyện đại thừa, thường thấy chư Phật chưa từng bỏ rời, thành tựu chứng trí chứng vô lượng pháp, đủ vô biên tạng phước đức, phát tâm hoan hỷ vào bực vô nghi, thanh tịnh lìa ác, nương nhứt thiết trí thấy pháp bất động, được vào Bồ Tát hội, thường sanh nhà Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0119c02–0119c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? Lai v? ??i bi hi?n b?y s? trang nghi?m c?a nh?t thi?t tr?. Ng?i mu?n nh?ng ch?ng sanh ch?a t?ng g?p Ph?t ???c th?y Ph?t, ng??i ?? th?y th? th?m l?n c?n l?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như Lai vì đại bi hiện bày sự trang nghiêm của nhứt thiết trí. Ngài muốn những chúng sanh chưa từng gặp Phật được thấy Phật, người đã thấy thì thêm lớn căn lành.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -380,7 +380,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðấng Pháp Vương tự tại tất cả công đức đều từ thiện căn thuở trước hiện ra. Dầu tất cả Bồ Tát ca ngợi tuyên dương trải qua tất cả kiếp cũng chẳng cùng tận được.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0119c28–0120a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??ng Ph?p V??ng t? t?i, t?t c? c?ng ??c ??u t? thi?n c?n thu? tr??c hi?n ra. D? t?t c? B? T?t ca ng?i tr?i m?i ki?p c?ng kh?ng c?ng t?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đấng Pháp Vương tự tại, tất cả công đức đều từ thiện căn thuở trước hiện ra. Dù tất cả Bồ Tát ca ngợi trải mọi kiếp cũng không cùng tận.</p>
 
 ### Đoạn 11/17 · quyển 22 · văn xuôi
 
@@ -390,7 +390,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðức Thế Tôn vì muốn cho tất cả chúng sanh được hoan hỷ, tất cả Bồ Tát được tỏ ngộ thâm pháp, tất cả Ðâu Suất Thiên Tử thêm lớn chí nguyện, Thiên Vương cúng dường không nhàm, chúng sanh vì nhớ đến Phật mà phất tâm, mà chủng thiện căn phước đức thấy Phật, thường phát khởi lòng tin thanh tịnh, thấy Phật cúng dường không lòng mong cầu, tất cả chí nguyện đều thanh tịnh, siêng tu tập thiện căn không lười nghỉ, phát đại nguyện cầu nhứt thiết trí, nên thọ lời thỉnh của Thiên Vương mà vào ngự trong điện Bửu Trang Nghiêm.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120a12–0120a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??u Su?t Thi?n V??ng c?ng v? s? Thi?n t? ch?p tay h??ng Ph?t, x?ng t?n Th? T?n, Thi?n Th?, Nh? Lai v? cung k?nh th?nh Ph?t v?o cung ?i?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đâu Suất Thiên Vương cùng vô số Thiên tử chắp tay hướng Phật, xưng tán Thế Tôn, Thiện Thệ, Như Lai và cung kính thỉnh Phật vào cung điện.</p>
 
 ### Đoạn 12/17 · quyển 22 · văn xuôi
 
@@ -400,7 +400,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Liền lúc Ðức Như Lai ngự trên bửu tòa, điện Bửu Trang Nghiêm tự nhiên trang nghiêm vượt hẳn trên sự trang nghiêm của chư Thiên. Vô số bửu võng giăng khắp bốn phía, khắp nơi rưới mây báu vi diệu vô lượng: mây đồ trang nghiêm, mây bửu y, mây hương chiên đàn, mây hương kiên cố, mây lọng báu, mây hoa báu. Khắp nơi vang bất tư nghì tiếng kỹ nhạc ca ngợi nhứt thiết chủng trí của Như Lai. Tiếng nhạc nầy đều tương ưng với diệu pháp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120a26–0120b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Ph?t nh?n l?i ng? l?n b?u t?a, v? m??i ph??ng th? gi?i c?ng ??u nh? v?y. Ngay l?c ?y, ?i?n B?u Trang Nghi?m t? nhi?n trang nghi?m v??t h?n m?i cung tr?i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật nhận lời ngự lên bửu tòa, và mười phương thế giới cũng đều như vậy. Ngay lúc ấy, điện Bửu Trang Nghiêm tự nhiên trang nghiêm vượt hơn mọi cung trời.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -419,7 +419,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðâu Suất Thiên Vương thừa oai lực của Ðức Phật, liền tự nhớ căn lành đã gieo trồng nơi chư Phật quá khứ, nên nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120b12–0120b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??u Su?t Thi?n V??ng th?a oai l?c Ph?t, nh? c?n l?nh ?? gieo n?i ch? Ph?t qu? kh?, li?n n?i k?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đâu Suất Thiên Vương thừa oai lực Phật, nhớ căn lành đã gieo nơi chư Phật quá khứ, liền nói kệ.</p>
 
 ### Đoạn 14/17 · quyển 22 · văn xuôi
 
@@ -436,7 +436,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Xưa có Phật hiệu Vô Ngại Nguyệt<br>Trong những cát tường là bực nhứt<br>Phật từng vào điện Trang Nghiêm nầy<br>Thế nên chốn nầy rất cát tường.<br>Xưa có Như Lai hiệu Quảng Trí<br>Trong những cát tường là bực nhứt<br>Phật từng vào điện Kim Sắc nầy<br>Thế nên chốn nầy rất cát tường.<br>Xưa có Như Lai hiệu Phổ Nhãn <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120c06–0120c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thi?n V??ng k? c?c ??c Ph?t x?a nh? V? Ng?i Nguy?t Nh? Lai, Qu?ng Tr? Nh? Lai t?ng v?o ?i?n Trang Nghi?m n?y. V? v?y n?i ??y l? ch? c?t t??ng b?c nh?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên Vương kể các đức Phật xưa như Vô Ngại Nguyệt Như Lai, Quảng Trí Như Lai từng vào điện Trang Nghiêm này. Vì vậy nơi đây là chỗ cát tường bậc nhất.</p>
 
 ### Đoạn 16/17 · quyển 22 · văn xuôi
 
@@ -446,7 +446,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chúng hội thanh tịnh, pháp thân không hai, không sở y mà có thể tự tại khởi thân hạnh của Phật. Khi chúng hội an tọa xong, trong điện Bửu Trang Nghiêm tự nhiên có vô lượng vô số đồ đẹp lạ hơn những đồ cúng dường của chư Thiên, những là tràng hoa, y phục hương thoa, hương bột, lọng báu, tràng phan, kỹ nhạc, ca tán, tất cả đều chẳng thể đếm kể được, dùng tâm quảng đại cung kính cúng dường Ðức Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0120c17–0121a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> V? s? B? T?t t? c?c qu?c ?? ph??ng kh?c ??n nh?m h?p. Ch?ng h?i thanh t?nh, ph?p th?n kh?ng hai, kh?ng n??ng t?a ??u m? t? t?i kh?i h?nh B? T?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vô số Bồ Tát từ các quốc độ phương khác đến nhóm họp. Chúng hội thanh tịnh, pháp thân không hai, không nương tựa đâu mà tự tại khởi hạnh Bồ Tát.</p>
 
 ### Đoạn 17/17 · quyển 22 · văn xuôi
 
@@ -456,7 +456,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet"></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0121a06–0121a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_022" target="_blank" rel="noopener">CBETA T0279_022</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stlkmpl_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmtkdk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> T?t c? cung tr?i ??u Su?t ? m??i ph??ng c?ng ??u nh? v?y. C?u k?t n?y nh?c r?ng s? ki?n kh?ng ch? x?y ra ? m?t c?i m? ??ng th?i kh?p ph?p gi?i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tất cả cung trời Đâu Suất ở mười phương cũng đều như vậy. Câu kết này nhắc rằng sự kiện không chỉ xảy ra ở một cõi mà đồng thời khắp pháp giới.</p>
 
 <!-- VIETLAI:END -->
 

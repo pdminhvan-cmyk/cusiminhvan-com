@@ -207,7 +207,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Thân Huệ thế giới, Tràng Huệ thế giới, Bửu Huệ thế giới, Thắng Huệ thế giới, Ðăng Huệ thế giới, Kim Cang Huệ thế giới, An Lạc Huệ thế giới, Nhựt Huệ thế giới, Tịnh Huệ thế giới, Phạm Huệ thế giới. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099c13–0100a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> M??i v? ??i B? T?t c? t?n ??u t?n c?ng b?ng ch? L?m, nh? C?ng ??c L?m, Hu? L?m, Th?ng L?m, c?ng t? c?c c?i ph??ng xa ??n cung D? Ma. M?i v? ??nh l? Ph?t r?i h?a t?a ng?i ki?t gi? n?i ph??ng m?nh ??n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mười vị đại Bồ Tát có tên đều tận cùng bằng chữ Lâm, như Công Đức Lâm, Huệ Lâm, Thắng Lâm, cùng từ các cõi phương xa đến cung Dạ Ma. Mỗi vị đảnh lễ Phật rồi hóa tòa ngồi kiết già nơi phương mình đến.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -224,7 +224,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ, Công Ðức Lâm Bồ Tát thừa oai lực của Ðức Phật, quan sát mười phương rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100a01–0100a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> C?ng ??c L?m B? T?t l? v? ??u ti?n th?a oai l?c c?a ??c Ph?t, quan s?t m??i ph??ng r?i n?i k?. Sau Ng?i, ch?n v? B? T?t c?n l?i l?n l??t n?i k? t?n th?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Công Đức Lâm Bồ Tát là vị đầu tiên thừa oai lực của đức Phật, quan sát mười phương rồi nói kệ. Sau Ngài, chín vị Bồ Tát còn lại lần lượt nói kệ tán thán.</p>
 
 ### Đoạn 3/16 · quyển 19 · kệ tụng, 49 câu
 
@@ -233,7 +233,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật phóng đại quang minh<br>Chiếu khắp nơi mười phương<br>Ðều thấy Thiên Nhơn Tôn<br>Thông đạt không chướng ngại.<br>Phật ngồi cung Dạ Ma<br>Khắp cùng mười phương cõi<br>Việc này rất lạ lùng<br>Thế gian rất hi hữu.<br>Trời Dạ Ma Thiên Vương<br>Ca ngợi mười Như Lai<br>Như hội này đã thấy<br>Tất cả hội cũng vậy. <em>(… còn 37 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100a14–0100b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? t?n th?n vi?c Ph?t ph?ng quang chi?u kh?p m??i ph??ng, ai c?ng th?y Thi?n Nh?n T?n. Ph?t ng?i cung D? Ma m? c?ng kh?p m??i ph??ng c?i, ?? l? vi?c r?t hi h?u c?a th? gian.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ tán thán việc Phật phóng quang chiếu khắp mười phương, ai cũng thấy Thiên Nhân Tôn. Phật ngồi cung Dạ Ma mà cùng khắp mười phương cõi, đó là việc rất hi hữu của thế gian.</p>
 
 ### Đoạn 4/16 · quyển 19 · văn xuôi
 
@@ -250,7 +250,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðấng đạo sư thế gian<br>Ðấng ly cấu vô thượng<br>bất khả tư nghị kiếp<br>Khó được gặp gỡ Phật.<br>Phật phóng đại quang minh<br>Thế gian đều khắp thấy<br>Vì chúng rộng diễn bày<br>Lợi ích những quần sanh.<br>Như Lai xuất thế gian<br>Vì đời trừ si tối<br>Là đèn sáng thế gian<br>Hi hữu khó thấy được.<br>Ðã tu thí, giới, nhẫn <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100b17–0100c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Ph?t l? ??o s? c?a th? gian, b?c ly c?u v? th??ng, tr?i b?t kh? t? ngh? ki?p m?i ???c g?p. Nh? Lai xu?t th? ?? tr? si t?i cho ??i, ph?ng quang minh ?? l?i ?ch c?c qu?n sanh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật là đạo sư của thế gian, bậc ly cấu vô thượng, trải bất khả tư nghì kiếp mới được gặp. Như Lai xuất thế để trừ si tối cho đời, phóng quang minh để lợi ích các quần sanh.</p>
 
 ### Đoạn 6/16 · quyển 19 · kệ tụng, 40 câu
 
@@ -259,7 +259,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như tháng mạnh hạ<br>Không tịnh không mây mù<br>Mặt trời phóng quang huy<br>Thập phương đều sáng chói.<br>Quang minh không hạn lượng<br>Không ai lường biết được<br>Người mắt sáng còn vậy<br>Huống là kẻ mù lòa.<br>Chư Phật cũng như vậy<br>Công đức vô biên tế<br>Bất khả tư nghị kiếp<br>Chẳng thể phân biệt biết. <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0100c03–0100c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? d?ng v? d? m?t tr?i gi?a m?a h?, tr?i trong kh?ng m?y, chi?u s?ng kh?p m??i ph??ng. Ng??i m?t s?ng c?n kh?ng l??ng ???c ?nh s?ng ?y, hu?ng l? ng??i m?; c?ng ??c ch? Ph?t c?ng v?y, v??t ngo?i s? ?o l??ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ dùng ví dụ mặt trời giữa mùa hạ, trời trong không mây, chiếu sáng khắp mười phương. Người mắt sáng còn không lường được ánh sáng ấy, huống là người mù; công đức chư Phật cũng vậy, vượt ngoài sự đo lường.</p>
 
 ### Đoạn 7/16 · quyển 19 · văn xuôi
 
@@ -276,7 +276,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thân Như Lai rộng lớn<br>Rốt ráo nơi pháp giới<br>Chẳng rời bửu tòa này<br>Mà khắp tất cả chỗ.<br>Nếu ai nghe pháp này<br>Mà cung kính tin ưa<br>Rời hẳn ba ác đạo<br>Tất cả những khổ nạn.<br>Giả sử như có người<br>Qua vô lượng thế giới<br>Chuyên tâm muốn được nghe<br>Sức tự tại của Phật,<br>Những Phật pháp như vậy <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101a05–0101a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Th?n Nh? Lai r?ng l?n, r?t r?o c?ng ph?p gi?i, kh?ng r?i b?u t?a n?y m? c? m?t kh?p n?i. Ai nghe ph?p n?y m? cung k?nh tin ?a th? l?a h?n ba ???ng ?c v? m?i kh? n?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thân Như Lai rộng lớn, rốt ráo cùng pháp giới, không rời bửu tòa này mà có mặt khắp nơi. Ai nghe pháp này mà cung kính tin ưa thì lìa hẳn ba đường ác và mọi khổ nạn.</p>
 
 ### Đoạn 9/16 · quyển 19 · kệ tụng, 41 câu
 
@@ -285,7 +285,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu ai được nghe pháp<br>Hi hữu tự tại này<br>Sanh được lòng hoan hỷ<br>Chóng trừ lưới si lầm.<br>Bực thấy biết tất cả<br>Tự nói lời như vầy<br>Phật không gì chẳng biết<br>Vì thế khó nghĩ bàn.<br>Không có từ vô trí<br>Mà sanh ra trí huệ,<br>Thế gian thường tối tăm<br>Nên không thể sanh được.<br>Như sắc và phi sắc <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101a20–0101b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nghe ???c ph?p t? t?i hi h?u n?y m? sanh hoan h? th? mau tr? l??i si m?. K? kh?ng ??nh tr? tu? kh?ng th? sanh t? v? tr?, v? Ph?t bi?t t?t c? n?n kh? ngh? b?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nghe được pháp tự tại hi hữu này mà sanh hoan hỷ thì mau trừ lưới si mê. Kệ nhấn mạnh trí tuệ của Phật biết tất cả, sâu xa khó nghĩ bàn.</p>
 
 ### Đoạn 10/16 · quyển 19 · văn xuôi
 
@@ -302,7 +302,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Các pháp vô sai biệt<br>Không ai biết được đó<br>Chỉ Phật cùng Phật biết<br>Vì trí huệ rốt ráo.<br>Như vàng và màu vàng<br>Tánh nó vô sai biệt<br>Pháp phi pháp cũng vậy<br>Chúng sanh phi chúng sanh<br>Hai đều không chơn thật<br>Như vậy các pháp tánh<br>Thật nghĩa đều chẳng có.<br>Ví như thời vị lai<br>Không có tất cả tướng. <em>(… còn 25 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101b22–0101c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> C?c ph?p v?n kh?ng sai bi?t, ch? Ph?t v?i Ph?t m?i bi?t v? tr? tu? r?t r?o. Nh? v?ng v? m?u v?ng kh?ng kh?c t?nh, ph?p v? phi ph?p, ch?ng sanh v? phi ch?ng sanh c?ng ??u kh?ng ch?n th?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các pháp vốn không sai biệt, chỉ Phật với Phật mới biết vì trí tuệ rốt ráo. Như vàng và màu vàng không khác tánh, pháp và phi pháp, chúng sanh và phi chúng sanh cũng đều không chân thật.</p>
 
 ### Đoạn 12/16 · quyển 19 · kệ tụng, 41 câu
 
@@ -311,7 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả chúng sanh giới<br>Ðều ở trong ba thời,<br>Những chúng sanh ba thời<br>Ðều ở trong ngũ uẩn.<br>Nghiệp là gốc của uẩn<br>Tâm là gốc các nghiệp<br>Tâm đó dường như huyễn<br>Thế gian cũng như vậy.<br>Thế gian chẳng tự làm<br>Chẳng phải cái khác làm<br>Mà nó được có thành<br>Cũng lại được có hoại.<br>Thế gian dầu có thành <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0101c08–0101c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch?ng sanh ??u ? trong ba th?i, trong n?m u?n; nghi?p l? g?c c?a u?n, t?m l? g?c c?a nghi?p. T?m nh? huy?n n?n th? gian c?ng nh? huy?n, th? gian ch?ng t? t?o, c?ng ch?ng do c?i kh?c t?o.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh đều ở trong ba thời, trong năm uẩn; nghiệp là gốc của uẩn, tâm là gốc của nghiệp. Tâm như huyễn nên thế gian cũng như huyễn, thế gian chẳng tự tạo, cũng chẳng do cái khác tạo.</p>
 
 ### Đoạn 13/16 · quyển 19 · văn xuôi
 
@@ -328,7 +328,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như mười phương cõi<br>Tất cả những địa chủng<br>Tự tánh vốn không có<br>Không chỗ nào chẳng khắp.<br>Thân Phật cũng như vậy<br>Cùng khắp các thế giới<br>Những sắc tướng sai khác<br>Không dừng, không chỗ đến.<br>Chỉ do vì các nghiệp<br>Nói tên là chúng sanh<br>Cũng chẳng lìa chúng sanh<br>Mà có được các nghiệp. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0102a11–0102a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> V? nh? ??a ch?ng kh?p m??i ph??ng, t? t?nh v?n kh?ng m? kh?ng ??u ch?ng c?. Th?n Ph?t c?ng v?y, c?ng kh?p c?c th? gi?i, s?c t??ng sai kh?c m? kh?ng d?ng, kh?ng ch? ??n; ch? do nghi?p m? n?i c? t?n g?i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ví như địa chủng khắp mười phương, tự tánh vốn không mà không đâu chẳng có. Thân Phật cũng vậy, cùng khắp các thế giới, sắc tướng sai khác mà không đến, không đi; chỉ do nghiệp mà nói có tên gọi.</p>
 
 ### Đoạn 15/16 · quyển 19 · kệ tụng, 41 câu
 
@@ -337,7 +337,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ví như họa sư kia<br>Phân bố những màu sắc<br>Hư vọng lấy dị tướng<br>Ðại chủng không sai khác.<br>Trong đại chủng không sắc<br>Trong sắc không đại chủng<br>Cũng chẳng ngoài đại chủng<br>Mà có được màu sắc.<br>Trong tâm, không màu vẽ<br>Trong màu vẽ, không tâm<br>Nhưng chẳng rời nơi tâm<br>Mà có được màu vẽ. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0102a26–0102b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? b?i k? n?i ti?ng c?a Gi?c L?m B? T?t: v? nh? h?a s? ph?n b? m?u s?c, t?m c?ng nh? h?a s? v? ra c?c th? gian. N?m u?n ??u t? t?m sanh, kh?ng ph?p n?o m? t?m kh?ng t?o; t?m, Ph?t v? ch?ng sanh, c? ba kh?ng sai bi?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đây là bài kệ nổi tiếng của Giác Lâm Bồ Tát: ví như họa sư phân bố màu sắc, tâm cũng như họa sư vẽ ra các thế gian. Năm uẩn đều từ tâm sanh, không pháp nào mà tâm không tạo; tâm, Phật và chúng sanh, cả ba không sai biệt.</p>
 
 ### Đoạn 16/16 · quyển 19 · văn xuôi
 

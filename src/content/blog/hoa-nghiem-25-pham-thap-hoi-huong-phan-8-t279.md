@@ -59,7 +59,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <p class="viet">Dùng tâm vô trước vô phược giải thoát thành tựu môn đà la ni hiểu rõ tất cả cam thanh, đồng tất cả âm thanh thuyết vô lượng pháp. dùng tâm này để thành tựu môn đà la ni trụ tất cả kiếp của Phổ Hiền, tu hạnh Bồ Tát khắp mười phương. <em>(… còn 53 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0165b14–0169b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> H?i h??ng th? ch?n l? t?m kh?ng ch?p tr??c, kh?ng tr?i bu?c, gi?i tho?t. B? T?t d?ng t?m ?y ?? th?nh t?u th?n nghi?p, ng? nghi?p, ? nghi?p thanh t?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hồi hướng thứ chín là tâm không chấp trước, không trói buộc, giải thoát. Bồ Tát dùng tâm ấy để thành tựu thân nghiệp, ngữ nghiệp, ý nghiệp thanh tịnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -399,7 +399,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tâm vô trước vô phược giải thoát, thân vô trước vô phược giải thoát, khẩu vô trước vô phược giải thoát, nghiệp vô trước vô phược giải thoát, báo vô trước vô phược giải thoát, thế gian vô trước vô phược giải thoát, Phật độ vô trước vô phược giải thoát, chúng sanh vô trước vô phược giải thoát, pháp vô trước vô phược giải thoát, trí vô trước vô phược giải thoát. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0169b06–0169b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t h?i h??ng v?i t?m, th?n v? m?i h?nh ??ng ??u kh?ng ch?p tr??c, kh?ng tr?i bu?c, gi?i tho?t. C?n l?nh ???c h?i h??ng m? kh?ng b? ch?nh s? h?i h??ng r?ng bu?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát hồi hướng với tâm, thân và mọi hành động đều không chấp trước, không trói buộc, giải thoát. Căn lành được hồi hướng mà không bị chính sự hồi hướng ràng buộc.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -419,7 +419,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát lúc trụ bực hồi hướng này, tất cả núi Kim Cang Luân Vi đều không thể chướng hoại. Ðược sắc tướng đệ nhứt trong tất cả chúng sanh không ai bằng. Có thể phá các ma, các tà nghiệp. Hiện tu hạnh Bồ Tát khắp tất cả thế giới mười phương. Vì muốn khai ngộ tất cả chúng sanh nên dùng phương tiện khéo diễn nói Phật pháp được trí huệ lớn. Tâm không còn mê lầm đối với Phật pháp. hiện thọ sanh nơi chốn nào, hoặc đi hoặc ở thường được gặp quyến thuộc vững bền. Dùng tâm niệm thanh tịnh đều có thể thọ trì chánh pháp của tam thế Chư Phật diễn xướng. Tu hạnh Bồ Tát tột kiếp vị lai luôn không thôi nghỉ, không dựa, không chấp. Thêm lớn đầy đủ hạnh nguyện Phổ Hiền, được Nhứt thiết trí ra làm Phật sự, thành tựu thần thông tự tại của Bồ Tát.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0169b29–0169c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_031" target="_blank" rel="noopener">CBETA T0279_031</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sctmkcm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??y l? h?i h??ng th? ch?n. Tr? b?c n?y, B? T?t ph? ???c m?i ch??ng ng?i v? th?nh t?u c?c m?n gi?i tho?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đây là hồi hướng thứ chín. Trụ bậc này, Bồ Tát phá được mọi chướng ngại và thành tựu các môn giải thoát.</p>
 
 <!-- VIETLAI:END -->
 

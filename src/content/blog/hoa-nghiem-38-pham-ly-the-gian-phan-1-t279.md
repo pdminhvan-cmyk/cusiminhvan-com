@@ -82,7 +82,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Bấy giờ Ðức Thế Tôn ở nước Ma Kiệt Ðề trong đạo tràng Bồ Ðề A Lan Nhã điện Phổ Quang Minh, ngồi tòa Liên Hoa Tạng Sư Tử diệu ngộ viên mãn, tuyệt hẳn hai hạnh, đạt pháp vô tướng, an trụ nơi chỗ trụ của Phật, được Phật bình đẳng, đến chỗ không chướng ngại pháp chẳng thể chuyển, chỗ làm vô ngại lập bất tư nghì, thấy khắp tam thế, thân hằng đầy khắp tất cả quốc độ, trí hằng sáng thấu tất cả pháp, rõ tất cả hạnh, hết tất cả nghi, thân không thể lường, trí đồng với chỗ cầu của tất cả Bồ Tát, đến bỉ ngạn rốt ráo không hai của Phật, đầy đủ bình đẳng giải thoát của Như Lai, chứng bực Phật bình đẳng không trung biên, tột nơi pháp giới, khắp hư không giới, cùng bất khả thuyết trăm ngàn na do tha Phật sát vi trần số đại Bồ Tát câu hội. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0279a02–0279b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Th? T?n ? ?i?n Ph? Quang Minh n??c Ma Ki?t ??, ng?i t?a s? t? hoa sen, c?ng v? s? ??i B? T?t ??u ?? th?nh t?u h?nh Ph? Hi?n. Ph?m Ly Th? Gian n?i v? h?nh B? T?t ? gi?a th? gian m? l?a th? gian.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Thế Tôn ở điện Phổ Quang Minh nước Ma Kiệt Đà, ngồi tòa sư tử hoa sen, cùng vô số đại Bồ Tát đều đã thành tựu hạnh Phổ Hiền. Phẩm Ly Thế Gian nói về hạnh Bồ Tát ở giữa thế gian mà lìa thế gian.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -115,7 +115,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những gì là y chỉ của đại Bồ Tát? Những gì là kỳ đặc tưởng? Những gì là hạnh? Những gì là thiện tri thức? Những gì là siêng tinh tấn? Những gì là tâm được an ổn? Những gì là thành tựu chúng sanh? Những gì là giới? Những gì là tự biết thọ ký? Những gì là nhập Bồ Tát? Những gì là nhập Như Lai? Những gì là nhập tâm hành của chúng sanh? Những gì là nhập thế giới? Những gì là nhập kiếp? Những gì là nói tam thế? Những gì là biết tam thế? Những gì là phát tâm không mỏi nhàm ? Những gì là trí sai biệt? Những gì là đà la ni? Những gì là diễn thuyết Phật? Những gì là phát tâm Phổ Hiền? Những gì là Phổ Hiền hạnh pháp? Do những cớ gì mà sanh lòng đại bi? Những gì là nhơn duyên phát bồ đề tâm? Những gì là sanh tâm tôn trọng đối với thiện tri thức? Những gì là thanh tịnh? Những gì là các ba la mật? Những gì là trí tùy giác? Những gì là chứng tri? Những gì là lực? Những gì là bình đẳng? Những gì là Phật pháp thiệt nghĩa cú? Những gì là thuyết pháp? Những gì là trì? Những gì là biện tài? Những gì là tự tại? Những gì là tánh vô trước? Những gì là tâm bình đẳng? Những gì là xuất sanh trí huệ? Những gì là biến hóa? Những gì là lực trì? Những gì là được đại hân ủy? Những gì là thâm nhập Phật pháp? Những gì là y chỉ? Những gì là phát tâm vô úy? Những gì là phát tâm không nghi hoặc? Những gì là bất tư nghì? Những gì là xảo mật ngữ ? Những gì là xảo phân biệt trí? Những gì là nhập tam muội? Những gì là biến nhập? Những gì là môn giải thoát? Những gì là thần thông? Những gì là minh? Những gì là giải thoát? Những gì là viên lâm? Những gì là cung điện? Những gì là sở nhạo? Những gì là trang nghiêm? Những gì là phát tâm bất động? Những gì là chẳng bỏ tâm thâm đại? Những gì là quán sát ? Những gì là thuyết pháp? Những gì là thanh tịnh? Những gì là ấn? Những gì là trí quang chiếu? Những gì là vô đẳng trụ? Những gì là tâm không hạ liệt? Những gì là tâm tăng thượng như núi? Những gì là trí như biển nhập vô thượng bồ đề? Những gì là như thiệt trụ? Những gì là phát tâm đại thừa thệ nguyện như kim cang? Những gì là đại phát khởi? Những gì là cứu cánh đại sự? Những gì là bất hoại tín? Những gì là thọ ký? Những gì là thiện căn hồi hướng? Những gì là được trí huệ? Những gì là phát tâm vô biên quảng đại? Những gì là phục tạng? Những gì là luật nghi? Những gì là tự tại? Những gì là vô ngại dụng? Những gì là chúng sanh vô ngại dụng? Những gì là quốc độ vô ngại dụng? Những gì là pháp vô ngại dụng? Những gì là thân vô ngại dụng? Những gì là nguyện vô ngại dụng? Những gì là cảnh giới vô ngại dụng? Những gì là trí vô ngại dụng? Những gì là thần thông vô ngại dụng? Những gì là thần lực vô ngại dụng? Những gì là lực vô ngại dụng? Những gì là du hí? Những gì là cảnh giới? Những gì là lực? Những gì là vô úy? Những gì là pháp bất cộng? Những gì là nghiệp? Những gì là thân? Những gì là thân nghiệp? Những gì là ngữ? Những gì là tịnh tu ngữ nghiệp? Những gì là được thủ hộ? Những gì là thành xong việc lớn? Những gì là tâm? Những gì là phát tâm? Những gì là tâm châu biến? Những gì là chư căn? Những gì là thân tâm? Những gì là thâm tâm tăng thượng? Những gì là siêng tu? Những gì là quyết định giải? Những gì là quyết định giải nhập thế giới? Những gì là quyết định giải nhập chúng sanh giới? Những gì là tập khí? Những gì là thủ? Những gì là tu? Những gì là thành tựu Phật pháp? Những gì là thối thất Phật pháp đạo? Những gì là ly sanh đạo? Những gì là quyết định pháp? Những gì là xuất sanh Phật pháp đạo? Những gì là đại trượng phu danh hiệu? Những gì là đạo ? Những gì là vô lượng đạo? Những gì là trợ đạo? Những gì là tu đạo? Những gì là trang nghiêm đạo? Những gì là chưn? Những gì là tay? Những gì là bụng? Những gì là tạng? Những gì là tâm? Những gì là mặc giáp? Những gì là khí trượng? Những gì là đầu? Những gì là mắt? Những gì là tai? Những gì là mũi? Những gì là lưỡi? Những gì là thân? Những gì là ý? Những gì là đi? Những gì là đứng? Những gì là ngồi? Những gì là nằm? Những gì là chỗ sở trụ? Những gì là chỗ sở hành? Những gì là quán sát? Những gì là khắp quán sát? Những gì là phấn tấn? Những gì là sư tử hống? Những gì là thanh tịnh thí? Những gì là thanh tịnh giới? Những gì là thanh tịnh nhẫn? Những gì là thanh tịnh tinh tấn? Những gì là thanh tịnh định? Những gì là thanh tịnh huệ? Những gì là thanh tịnh từ? Những gì là thanh tịnh bi? Những gì là thanh tịnh hỉ? Những gì là thanh tịnh xả? Những gì là nghĩa? Những gì là pháp? Những gì là phước đức trợ đạo cụ? Những gì là trí huệ trợ đạo cụ? Những gì là minh túc? Những gì là cầu pháp ? Những gì là minh liễu pháp? Những gì là tu hành pháp? Những gì là ma? Những gì là ma nghiệp? Những gì là bỏ rời ma nghiệp? Những gì là thấy Phật ? Những gì là Phật nghiệp? Những gì là mạn nghiệp? Những gì là trí nghiệp ? Những gì là ma nhiếp trì? Những gì là Phật nhiếp trì? Những gì là pháp nhiếp trì? Những gì là công nghiệp trụ Ðâu Suất thiên? Cớ gì nơi Ðâu Suất Thiên Cung mất? Cớ gì hiện ở thai? Những gì là hiện vi tế thú? Cớ gì hiện sơ sanh? Cớ gì hiện vi tiếu? Cớ gì hiện đi bảy bước? Cớ gì hiện đồng tử? Cớ gì hiện ở nội cung? Cớ gì hiện xuất gia? Cớ gì hiện khổ hạnh ? Qua đến đạo tràng thế nào? Ngồi đạo tràng thế nào? Những gì là tướng kỳ đặc khi ngồi đạo tràng? Cớ gì hiện hàng ma? Những gì thành Như Lai lực? Chuyển pháp luân thế nào? Cớ gì nhơn chuyển pháp luân được pháp bạch tịnh? Cớ gì Ðức Như Lai Ðẳng Chánh Giác hiện nhập Niết Bàn?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0279b16–0280b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Hi?n B? T?t nh?p tam mu?i Ph?t Hoa Trang Nghi?m, m??i ph??ng ch?n ??ng. Xu?t ??nh r?i, Ph? Hu? B? T?t h?i Ng?i hai tr?m c?u v? h?nh B? T?t, t? ch? y ch? cho ??n Ni?t B?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền Bồ Tát nhập tam muội Phật Hoa Trang Nghiêm, mười phương chấn động. Xuất định rồi, Phổ Huệ Bồ Tát hỏi Ngài hai trăm câu về hạnh Bồ Tát, từ chỗ y chỉ cho đến Niết Bàn.</p>
 
 ### Đoạn 3/14 · quyển 53 · văn xuôi
 
@@ -124,7 +124,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay Phật tử! Những pháp như vậy xin ngài diễn nói cho.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280b06–0280b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Hu? B? T?t th?nh: nh?ng ph?p nh? v?y xin Ng?i di?n n?i. M?i c?u h?i s? ???c Ph? Hi?n ??p b?ng m??i ph?p, t?ng c?ng hai ng?n c?u ??p.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Huệ Bồ Tát thưa: những pháp như vậy xin Ngài diễn nói. Mỗi câu hỏi sẽ được Phổ Hiền đáp bằng mười pháp, tổng cộng hai ngàn câu đáp.</p>
 
 ### Đoạn 4/14 · quyển 53 · kệ tụng, 25 câu
 
@@ -133,7 +133,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Phổ Hiền Bồ Tát bảo Phổ Huệ và chư Bồ Tát rằng:<br>Chư Phật tử! Ðại Bồ Tát có mười chỗ y chỉ:<br>Dùng bồ đề tâm làm y chỉ, vì hằng chẳng quên mất.<br>Dùng thiện tri thức làm y chỉ, vì hòa hiệp như một.<br>Dùng thiện căn làm y chỉ, vì tu tập tăng trưởng.<br>Dùng ba la mật làm y chỉ, vì tu hành đầy đủ. <em>(… còn 19 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280b15–0280c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Hi?n B? T?t ??p c?u ??u: ??i B? T?t c? m??i ch? y ch?, nh? n??ng t?m b? ??, n??ng thi?n tri th?c, n??ng c?n l?nh. B? T?t d?a v?o ?? ?? tu h?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền Bồ Tát đáp câu đầu: đại Bồ Tát có mười chỗ y chỉ, như nương tâm bồ đề, nương thiện tri thức, nương căn lành. Bồ Tát dựa vào đó để tu hành.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -172,7 +172,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát có mười thứ hạnh:<br>Tất cả chúng sanh hạnh, vì làm cho khắp được thành thục.<br>Tất cả cầu pháp hạnh, vì tu học tất cả.<br>Tất cả thiện căn hạnh, vì đều khiến tăng trưởng.<br>Tất cả tam muội hạnh, vì nhứt tâm bất loạn.<br>Tất cả trí huệ hạnh, vì không chi chẳng biết rõ. <em>(… còn 15 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280c02–0280c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i th? h?nh, nh? h?nh v? t?t c? ch?ng sanh ?? khi?n h? ??u th?nh th?c. M?i h?nh ??u c? m?c ??ch l?i tha r? r?ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ hạnh, như hạnh vì tất cả chúng sanh để khiến họ đều thành thục. Mọi hạnh đều có mục đích lợi tha rõ ràng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -217,7 +217,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Siêng tinh tấn dẹp phá tất cả quân ma. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280c17–0281a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i th? thi?n tri th?c: thi?n tri th?c khi?n an tr? h?nh Ph? Hi?n, khi?n v?o tr? ch? Ph?t ?? v?o. Thi?n tri th?c l? tr? duy?n quan tr?ng tr?n ???ng tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ thiện tri thức: thiện tri thức khiến an trụ hạnh Phổ Hiền, khiến vào trí chư Phật đã vào. Thiện tri thức là trợ duyên quan trọng trên đường tu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -253,7 +253,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mình viên mãn nhứt thiết trí bồ đề nguyện cũng khiến người viên mãn nhứt thiết trí bồ đề nguyện, nên tâm được an ổn. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281a02–0281a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> M?nh sanh trong nh? Ph?t th? c?ng khi?n ng??i sanh trong nh? Ph?t. ??y l? c?c ph?p si?ng tu v? t?m an ?n c?a B? T?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mình sanh trong nhà Phật thì cũng khiến người sanh trong nhà Phật. Đây là các pháp siêng tu và tâm an ổn của Bồ Tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -274,7 +274,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Dùng những thần thông biến hiện để thành tựu chúng sanh.<br>Dùng những phương tiện vi mật thiện xảo để thành tựu chúng sanh.<br>Bồ Tát dùng mười pháp nầy để thành tựu chúng sanh giới.<br>Chư Phật tử! Ðại Bồ Tát có mười loại giới:<br>Giới chẳng bỏ bồ đề tâm.<br>Giới xa lìa bực nhị thừa. <em>(… còn 9 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281a16–0281a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t d?ng th?n th?ng bi?n hi?n v? ph??ng ti?n thi?n x?o vi m?t ?? th?nh t?u ch?ng sanh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng thần thông biến hiện và phương tiện thiện xảo vi mật để thành tựu chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -298,7 +298,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát có mười pháp thọ ký, Bồ Tát do đây mà biết mình thọ ký:<br>Dùng ý thù thắng phát bồ đề tâm, tự biết thọ ký.<br>Trọn chẳng nhàm bỏ hạnh bồ tát, tự biết thọ ký.<br>Trụ tất cả kiếp thật hành hạnh bồ tát, tự biết thọ ký.<br>Tu tất cả Phật pháp, tự biết thọ ký. <em>(… còn 8 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281a25–0281b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i ph?p th? k? m? nh? ?? t? bi?t m?nh ???c th? k?, nh? d?ng ? th? th?ng ph?t t?m b? ??.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười pháp thọ ký mà nhờ đó tự biết mình được thọ ký, như dùng ý thù thắng phát tâm bồ đề.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -323,7 +323,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhập vô biên thành chánh giác. Nhập vô biên chuyển pháp luân. Nhập vô biên pháp phương tiện. Nhập vô biên âm thanh sai biệt. Nhập vô biên điều phục chúng sanh. Nhập vô biên thần lực tự tại. Nhập vô biên những thân sai biệt. Nhập vô biên tam muội. Nhập vô biên lực vô úy. Nhập vô biên thị hiện Niết Bàn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281b07–0281b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t d?ng m??i ph?p ?? v?o kh?p t?t c? B? T?t ba ??i, r?i l?i c? m??i ph?p v?o kh?p ch? Nh? Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng mười pháp để vào khắp tất cả Bồ Tát ba đời, rồi lại có mười pháp vào khắp chư Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -345,7 +345,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát dùng mười pháp nầy nhập khắp tam thế tất cả Như Lai.<br>Chư Phật tử! Ðại Bồ Tát có mười pháp nhập chúng sanh hạnh:<br>Nhập tất cả chúng sanh quá khứ hạnh.<br>Nhập tất cả chúng sanh vị lai hạnh.<br>Nhập tất cả chúng sanh hiện tại hạnh.<br>Nhập tất cả chúng sanh thiện hạnh.<br>Nhập tất cả chúng sanh bất thiện hạnh. <em>(… còn 11 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281b18–0281b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t d?ng m??i ph?p v?o kh?p t?t c? Nh? Lai ba ??i, l?i c? m??i ph?p v?o th? gi?i v? v?o ki?p.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng mười pháp vào khắp tất cả Như Lai ba đời, lại có mười pháp vào thế giới và vào kiếp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -398,7 +398,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát dùng pháp nầy nói khắp tam thế. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281b29–0281c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t d?ng c?c ph?p ?y v?o kh?p m?i ki?p. Ti?p ?? l? m??i c?ch n?i v? ba ??i: qu? kh? n?i qu? kh?, qu? kh? n?i v? lai, v? c?c c?ch kh?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng các pháp ấy vào khắp mọi kiếp. Tiếp đó là mười cách nói về ba đời: quá khứ nói quá khứ, quá khứ nói vị lai, và các cách khác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -420,7 +420,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cúng dường tất cả chư Phật tâm không mỏi nhàm.<br>Gần gũi tất cả thiện tri thức tâm không mỏi nhàm.<br>Cầu tất cả pháp tâm không mỏi nhàm.<br>Nghe chánh pháp tâm không mỏi nhàm.<br>Tuyên nói chánh pháp tâm không mỏi nhàm.<br>Giáo hóa điều phục tất cả chúng sanh tâm không mỏi nhàm. <em>(… còn 14 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281c14–0282a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c?ng d??ng t?t c? ch? Ph?t, g?n g?i t?t c? thi?n tri th?c, c?u t?t c? ph?p m? t?m kh?ng m?i nh?m.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát cúng dường tất cả chư Phật, gần gũi tất cả thiện tri thức, cầu tất cả pháp mà tâm không mỏi nhàm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -453,7 +453,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chủng chủng biện tài đà la ni, vì diễn nói vô biên những Phật pháp.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0282a02–0282a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? c?c m?n ?? la ni nh? vi?n ?m ?? la ni ?? hi?u r? ?m thanh ng?n ng? b?t t? ngh?, tam th? ?? la ni ?? di?n n?i ba ??i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có các môn đà la ni như viên âm đà la ni để hiểu rõ âm thanh ngôn ngữ bất tư nghì, tam thế đà la ni để diễn nói ba đời.</p>
 
 <!-- VIETLAI:END -->
 

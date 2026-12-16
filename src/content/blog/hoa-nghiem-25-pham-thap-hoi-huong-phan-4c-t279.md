@@ -35,7 +35,7 @@ Phần này đi lần lượt qua **toàn bộ 12 đoạn kinh** mà bài phụ 
 <p class="viet">Nguyện tất cả chúng sanh được tướng ngôn ngữ trang nghiêm khả ái của Phật, khiến các chúng sanh nghe pháp vui mừng tu hạnh thanh tịnh. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0143a18–0143b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t nguy?n ch?ng sanh ???c t??ng t?t trang nghi?m kh?ng t?p lo?n, d?ng m?i t??ng trang nghi?m th?n m?nh. Nh?ng nguy?n n?y g?n v?i vi?c b? th? ?? trang s?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nguyện chúng sanh được tướng tốt trang nghiêm không tạp loạn, dùng mọi tướng trang nghiêm thân mình. Những nguyện này gắn với việc bố thí đồ trang sức.</p>
 
 ### Đoạn 2/12 · quyển 26 · văn xuôi
 
@@ -48,7 +48,7 @@ Phần này đi lần lượt qua **toàn bộ 12 đoạn kinh** mà bài phụ 
 <p class="viet">Nguyện tất cả chúng sanh dùng minh châu trí huệ cột trên đảnh đầu mình, tất cả thế gian không ai thấy đến được. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0143b11–0143c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t nguy?n ch?ng sanh tr?n ?? ??nh t??ng, ???c tr? b?c nh?t ??n b? kia, d?ng b?u tr? vi di?u nhi?p kh?p m?i lo?i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nguyện chúng sanh trên hết mọi tư tưởng, được trí bậc nhất đến bờ kia, dùng báu trí vi diệu nhiếp khắp mọi loài.</p>
 
 ### Đoạn 3/12 · quyển 26 · văn xuôi
 
@@ -57,7 +57,7 @@ Phần này đi lần lượt qua **toàn bộ 12 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Ðại Bồ Tát thấy có chúng sanh bị gian cầm cùm xiềng nơi lao ngục tối tăm quá khổ sở không ai cứu vớt, liền liều bỏ của cải vợ con nhẫn đến tự thân mà vào ngục tù cứu các chúng sanh ấy, như Ðại Bi Bồ Tát, Diệu Nhãn Vương Bồ Tát. Khi đã cứu độ rồi, tùy theo chỗ cần dùng của họ mà cung cấp đầy đủ, khiến họ được an ổn. Sau đó mới ban cho họ pháp bửu vô thượng, khiến họ tu hành rời phóng dật, gieo căn lành, chẳng thối chuyển nơi Phật pháp. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0143c01–0143c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y ch?ng sanh b? c?m t?, c?m xi?ng trong ng?c t?i kh?ng ai c?u, B? T?t li?u b? c?a c?i, v? con, c? th?n m?nh ?? c?u h? ra kh?i lao ng?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy chúng sanh bị cùm trói, xiềng xích trong ngục tối không ai cứu, Bồ Tát liền bỏ của cải, vợ con, cả thân mình để cứu họ ra khỏi lao ngục.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -82,7 +82,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được thân mạng rốt ráo tận, lìa hẳn tất cả tai hoạnh bức não. Nguyện tất cả chúng sanh y Chư Phật mà trụ được thọ ký sẽ thành Phật. Nguyện tất cả chúng sanh cứu khắp hàm thức khiến lìa bố úy thoát hẳn ác đạo. Nguyện tất cả chúng sanh được tất cả thọ mạng vào cảnh trí huệ bất tử. Nguyện tất cả chúng sanh lìa hẳn oán địch nạn khổ, luôn được Chư Phật, và thiện hữu nhiếp thọ. Nguyện tất cả chúng sanh lìa bỏ tất cả dao gươm, võ khí nghiệp ác, tu hành những nghiệp lành thanh tịnh. Nguyện tất cả chúng sanh lìa khỏi sự bố úy, dưới cội Bồ đề phá quân ma. Nguyện tất cả chúng sanh lìa đại bố úy, nơi pháp vô thượng tâm thanh tịnh vô úy có thể làm bực đại sư tử hống vô thượng. Nguyện tất cả chúng sanh được trí vô ngại tu hành chánh nghiệp nơi các thế gian. Nguyện tất cả chúng sanh đến chỗ vô úy, thường nhớ cứu hộ những chúng sanh khổ. Ðây là đại Bồ Tát lúc tự xả thân cứu những tử tù sắp bị hành hình mà đem thiện căn hồi hướng, muốn cho chúng sanh lìa khổ sanh tử được sự vui vi diệu vô thượng của Như Lai.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0143c24–0144a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Th?y t? nh?n s?p b? x? t? v?i ?? c?c h?nh, B? T?t x? th?n thay m?ng cho h?. Ng?i nguy?n ch?ng sanh tho?t kh?, ???c th?n m?ng b?t t? c?a tr? tu?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy tù nhân sắp bị xử tử với các hình phạt, Bồ Tát xả thân thay mạng cho họ. Ngài nguyện chúng sanh thoát khổ, được thân mạng bất tử của trí tuệ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -121,7 +121,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc tay cầm dao bén lóc trọn da đầu, liền với búi tóc cung kính trao cho kẻ đến xin, đại Bồ Tát không lòng động loạn, chỉ chánh niệm tam thế Chư Phật, lòng hoan hỷ thêm lớn chí nguyện, khéo hiểu các pháp chẳng thấy đau khổ, rõ biết sự khổ vốn vô tướng vô sanh, khổ vui thay nhau không có thường trụ, thật hành hạnh đại xả đồng với tam thế Bồ Tát, phát tín nguyện sâu cầu Nhứt thiết trí không thối chuyển, chẳng do sức thiện tri thức khác dạy trao. Ðem thiện căn này hồi hướng như vầy: <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0144a24–0144c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_026" target="_blank" rel="noopener">CBETA T0279_026</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stppmpc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t b? th? c? b?i t?c l?n da ??u cho ng??i xin, nh? B?u K? V??ng B? T?t v? v? l??ng B? T?t kh?c ?? l?m. Ng?i nguy?n ch?ng sanh ???c ??nh t??ng c?a Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát bố thí đầu cho người xin, như Bửu Kế Vương Bồ Tát và vô lượng Bồ Tát khác đã làm. Ngài nguyện chúng sanh được đảnh tướng của Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -145,7 +145,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được mắt tối thắng dìu dắt tất cả mọi loài. Nguyện tất cả chúng sanh được mắt vô ngại mở kho trí huệ rộng lớn. Nguyện tất cả chúng sanh được nhục nhãn thanh tịnh quang minh soi suốt không gì che được. Nguyện tất cả chúng sanh được thiên nhãn thanh tịnh trọn thấy nghiệp quả của tất cả chúng sanh. Nguyện tất cả chúng sanh được pháp nhãn thanh tịnh, có thể tùy thuận vào cảnh giới Như Lai. Nguyện tất cả chúng sanh được huệ nhãn lìa bỏ tất cả sự phân biệt chấp trước. Nguyện tất cả chúng sanh viên mãn Phật nhãn đều có thể giác ngộ tất cả các pháp. Nguyện tất cả chúng sanh thành tựu phổ nhãn cùng tận các cảnh giới không bị chướng ngại. Nguyện tất cả chúng sanh thành tựu mắt thanh tịnh không mê mờ, rõ chúng sanh giới rỗng không vô sở hữu. Nguyện tất cả chúng sanh đầy đủ mắt thanh tịnh vô ngại trọn vẹn mười trí lực. Ðây là đại Bồ Tát lúc bố thí tròng mắt đem thiện căn hồi hướng khiến tất cả chúng sanh được mắt thanh tịnh Nhứt thiết trí. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0144c04–0145a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? tr?ng m?t, B? T?t th??ng m?n ng??i xin, v? h? l?p h?i b? th? v? t?ng th?m ph?p l?c. Ng?i nguy?n ch?ng sanh ???c m?t thanh t?nh th?y t?t c?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tròng mắt, Bồ Tát thương mến người xin, vì họ lập hội bố thí và tăng thêm pháp lạc. Ngài nguyện chúng sanh được mắt thanh tịnh thấy tất cả.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -170,7 +170,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được tai vô ngại nghe khắp tất cả âm thinh thuyết pháp. Nguyện tất cả chúng sanh được tai vô ngại có thể hiểu rõ trọn tất cả âm thinh. Nguyện tất cả chúng sanh được tai Phật thông thấu tất cả không bị trệ ngại. Nguyện tất cả chúng sanh được tai thanh tịnh, chẳng vì tai nghe mà sanh lòng phân biệt. Nguyện tất cả chúng sanh không tai điếc lảng, khiến rốt ráo không có sự nghe sai mờ. Nguyện tất cả chúng sanh được tai khắp pháp giới nghe biết trọn pháp âm của Chư Phật. Nguyện tất cả chúng sanh được tai vô ngại khai ngộ tất cả pháp vô ngại, khéo biết các luận không ai phá được. Nguyện tất cả chúng sanh được tai nghe khắp thanh tịnh rộng lớn. Nguyện tất cả chúng sanh đầy đủ Thiên nhĩ nhẫn đến Phật nhĩ. Ðây là lúc bố thí tai, đại Bồ Tát đem thiện căn hồi hướng, khiến các chúng sanh đều được tai thanh tịnh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0145a01–0145b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? tai, m?i, B? T?t gi? l?ng t?ch t?nh, ?i?u ph?c c?c c?n, c? g?ng c?u ch?ng sanh tho?t hi?m n?n v? nu?i l?n c?ng ??c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tai, mũi, Bồ Tát giữ lòng tịch tịnh, điều phục các căn, cố gắng cứu chúng sanh thoát hiểm nạn và nuôi lớn công đức.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -238,7 +238,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện tất cả chúng sanh được nanh răng trắng bén thành tháp tối thắng thọ sự cúng dường của Nhơn, Thiên. Nguyện tất cả chúng sanh được răng đều bằng như răng Phật không hở khuyết. Nguyện tất cả chúng sanh được tâm điều phục khéo đến hạnh Ba la mật của Bồ Tát. Nguyện tất cả chúng sanh miệng lành thanh tịnh, nanh răng bóng trắng sáng rỡ. Nguyện tất cả chúng sanh được nanh răng trang nghiêm, miệng thanh tịnh không tướng xấu. Nguyện tất cả chúng sanh trọn đủ bốn mươi răng, luôn thoảng ra những mùi thơm vi diệu hi hữu. Nguyện tất cả chúng sanh ý khéo điều phục răng bóng sạch như hoa sen trắng, phóng vô lượng ánh sáng chiếu khắp nơi. Nguyện tất cả chúng sanh nanh răng bén chắc, ăn không tham nhiễm làm phước điền vô thượng. Nguyện tất cả chúng sanh nơi kẻ răng thường phóng quang minh thọ ký chư Bồ Tát. Ðây là đại Bồ Tát lúc bố thí nanh răng đem thiện căn hồi hướng, khiến chúng sanh đủ Nhứt thiết trí, vì được trí huệ thanh tịnh ở trong các pháp vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0145b11–0145c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? r?ng, B? T?t nguy?n ch?ng sanh c? r?ng tr?ng b?n nh? th?p t?i th?ng, nh?n s? c?ng d??ng c?a tr?i ng??i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí răng, Bồ Tát nguyện chúng sanh có răng trắng bén tối thắng, nhận sự cúng dường của trời người.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -301,7 +301,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Bồ Tát đem thiện căn này hồi hướng như vầy: <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0145c29–0146a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t an tr? ph?p n?y th? ?? v?o ch?ng t?nh Ph?t, h?c h?nh b? th? c?a Ph?t v? sanh l?ng tin thanh t?nh n?i Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát an trụ pháp này thì được vào chủng tánh Phật, học hạnh bố thí của Phật và sanh lòng tin thanh tịnh nơi Phật.</p>
 
 ### Đoạn 11/12 · quyển 27 · văn xuôi
 
@@ -311,7 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát đem căn lành này hồi hướng như vầy: <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0146a22–0146b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi b? th? tay ch?n, B? T?t d?ng t?m qu?ng ??i v? l??ng m? b?y ph?p m?n thanh t?nh, nguy?n ch?ng sanh th?nh t?u tay b? th? c?a ch? Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi bố thí tay chân, Bồ Tát dùng tâm quảng đại vô lượng mở bày pháp môn thanh tịnh, nguyện chúng sanh thành tựu tay bố thí của chư Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -330,7 +330,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ở trong các loài, lúc bố thí máu nơi thân, đại Bồ Tát khởi tâm thành tựu Nhứt thiết trí, khởi tâm hân ngưỡng đại Bồ đề, khởi tâm thích tu hạnh Bồ Tát, khởi tâm chẳng chấp lấy khổ thọ, khởi tâm thích thấy người xin, khởi tâm chẳng hiềm người đến xin, khởi tâm xu hướng Bồ Tát đạo, khởi tâm gìn giữ hạnh xả của tất cả Bồ Tát, khởi tâm làm thêm rộng hạnh bố thí lành của Bồ Tát, khởi tâm bất thối chuyển, tâm chẳng thôi nghỉ, tâm không luyến nơi mình. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0146b20–0146c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_027" target="_blank" rel="noopener">CBETA T0279_027</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stqgkdt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c?n r?ch th?n l?y m?u b? th? cho ch?ng sanh. M?i ph?n th?n th? ???c x? ??u k?m l?i h?i h??ng v? nh?t thi?t tr?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát cắt rách thân lấy máu bố thí cho chúng sanh. Mỗi phần thân thể được xả đều kèm lời hồi hướng về nhứt thiết trí.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -139,7 +139,7 @@ Phần này đi lần lượt qua **toàn bộ 20 đoạn kinh** mà bài phụ 
 <p class="viet">Công-Ðức-Lâm Bồ-Tát thừa thần-lực của đức Phật quan-sát khắp mười phương tất cả chúng-hội, cùng tận pháp-giới, vì muốn phật-chủng chẳng dứt, vì muốn chủng-tánh Bồ-Tát thanh-tịnh, vì muốn nguyện chủng-tánh chẳng thối chuyển, vì muốn hạnh chủng-tánh thường tương-tục, vì muốn tam-thế chủng-tánh đều bình-đẳng, vì muốn nhiếp tam-thế tất cả phật-chủng, vì muốn khai diễn những thiện-căn của mình vun-trồng, vì muốn quan-sát tất cả căn-tánh, vì muốn hiểu phiền-não, tập-khí, tâm-hành chỗ-làm, vì muốn soi rõ Phật bồ-đề, nên nói kệ rằng :</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0108c14–0108c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? B? T?t m??i ph??ng n?i ??n ?? ch?ng minh. C?ng ??c L?m B? T?t th?a th?n l?c Ph?t quan s?t kh?p m??i ph??ng ch?ng h?i, r?i n?i k? t?m l?i to?n b? ? ngh?a m??i h?nh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát mười phương đều đến để chứng minh. Công Đức Lâm Bồ Tát thừa thần lực Phật quan sát khắp mười phương chúng hội, rồi nói kệ tóm lại toàn bộ ý nghĩa mười hạnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -310,7 +310,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhứt tâm kính lễ đấng Thập-Lực<br>Ly-cấu, thanh-tịnh, thấy vô-ngại,<br>Cảnh-giới sâu xa, không ngang sánh<br>Trụ, như hư-không, có trong đạo.<br>Quá-khứ, đấng Tối-Thắng trong người<br>Công-đức vô-lượng không sở-trước<br>Dũng-mãnh đệ-nhứt không sánh bằng<br>Bực ly-trần kia hành đạo này.<br>Hiện-tại thập-phương các quốc-độ <em>(… còn 394 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0111a19–0111a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_020" target="_blank" rel="noopener">CBETA T0279_020</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkgcpp_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stkqsdm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? m? ??u b?ng nh?t t?m k?nh l? ??ng Th?p L?c, ly c?u thanh t?nh, th?y v? ng?i, c?nh gi?i s?u xa kh?ng g? s?nh. T? ?? B? T?t l?n l??t t?n th?n ch? Ph?t qu? kh? v? t?m t?t c?c h?nh ?? tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ mở đầu bằng nhất tâm kính lễ đấng Thập Lực, ly cấu thanh tịnh, thấy vô ngại, cảnh giới sâu xa không gì sánh. Từ đó Bồ Tát lần lượt tán thán chư Phật quá khứ và tóm tắt các hạnh đã tu.</p>
 
 <!-- VIETLAI:END -->
 

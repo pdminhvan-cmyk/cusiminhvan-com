@@ -86,7 +86,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="viet">Bồ Tát đã được ý bất hoại<br>Tu hành tất cả những nghiệp lành<br>Nên có thể khiến Phật hoan hỷ<br>Người trí do đây mà hồi hướng<br>Cúng dường vô lượng vô biên Phật<br>Bố thí trì giới phục các căn<br>Vì muốn lợi ích các chúng sanh<br>Khiến khắp tất cả đều thanh tịnh.<br>Tất cả những hương hoa thượng diệu <em>(… còn 94 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0129a19–0129b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> K? n?i B? T?t ?? ???c ? kh?ng h? ho?i, tu m?i nghi?p l?nh khi?n ch? Ph?t hoan h?. Ng??i tr? do ?? h?i h??ng, c?ng d??ng v? l??ng v? bi?n Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ nói Bồ Tát đã được ý không hư hoại, tu mọi nghiệp lành khiến chư Phật hoan hỷ. Người trí do đó hồi hướng, cúng dường vô lượng vô biên Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -113,7 +113,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nguyện đem thiện căn của tôi vun trồng hiện nay làm cho sự vui của Chư Phật càng thêm. Những là sự vui nơi an trụ bất tư nghì của Phật, sự nơi tam muội vô tỷ của Chư Phật, sự vui đại từ bi vô hạn lượng, sự vui giải thoát của tất cả Chư Phật, sự vui đại thần thông ngằn mé, sự vui đại tự tại rất mực tôn trọng, sự vui vô lượng lực rốt ráo rộng lớn, sự vui tịch tịnh lìa những tri giác, sự vui thường chánh định trụ nơi vô ngại trụ, sự vui thật hành hạnh vô nhị không đổi khác. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0129b01–0129b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t ???c an l?c r?i l?i ph?t t?m h?i h??ng v? ch? Ph?t, nguy?n ?em c?n l?nh hi?n tu l?m t?ng th?m s? an vui c?a ch? Ph?t. ??y l? t?m h?i h??ng b?nh ??ng nh? ch? Ph?t ba ??i ?? l?m.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát được an lạc rồi lại phát tâm hồi hướng về chư Phật, nguyện đem căn lành hiện tu làm tăng thêm sự an vui của chư Phật. Đây là tâm hồi hướng bình đẳng như chư Phật ba đời đã làm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -144,7 +144,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát có bao nhiêu thiện căn đều do đại nguyện phát khởi, chánh phát khởi, tích tập chánh tích tập, tăng trưởng chánh tăng trưởng, đều rộng lớn đầy đủ. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0129b22–0129c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t h?i h??ng cho Thanh V?n, B?ch Chi Ph?t c?ng nh? v?y. L?i nguy?n ch?ng sanh l?a h?n ??a ng?c, ng? qu?, s?c sanh v? c?nh Di?m La V??ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát hồi hướng cho Thanh Văn, Bích Chi Phật cũng như vậy. Lại nguyện chúng sanh lìa hẳn địa ngục, ngạ quỷ, súc sanh và cảnh Diêm La Vương.</p>
 
 ### Đoạn 7/10 · quyển 24 · văn xuôi
 
@@ -154,7 +154,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì muốn lợi ích tất cả chúng sanh, mà Bồ Tát an trụ vô lượng đại nguyện Bồ Ðề, nhiếp thủ vô số thiện căn rộng lớn, siêng thật hành những đều lành, cứu độ khắp tất cả mọi loài, xa tất cả kiêu mạn phóng dật, quyết định đến bực Nhứt thiết trí, trọn chẳng để tâm đến những đạo khác, thường quán sát Chư Phật Bồ Ðề, bỏ hẳn tất cả những pháp tạp nhiễm, tu hành tất cả chỗ sở học của Bồ Tát, nơi đạo Nhứt thiết trí, không bị chướng ngại, trụ nơi trí địa, ưa thích tụng tập, dùng vô lượng trí huệ họp những thiện căn, tâm chẳng luyến thích tất cả thế gian, cũng chẳng nhiễm trước nơi công hạnh của mình thật hành, chuyên tâm thọ trì giáo pháp của Chư Phật. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0129c10–0130a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t d? ? nh? lo s? nghi?p c?ng ch?a t?ng t?m b? t?m nh?t thi?t tr?. Khi m?c ?o, ?n u?ng, d?ng thu?c, m?i vi?c th??ng ng?y ??u ???c h?i h??ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dù ở nơi đáng lo sợ cũng chưa từng tạm bỏ tâm nhứt thiết trí. Khi mặc áo, ăn uống, dùng thuốc, mọi việc thường ngày đều được hồi hướng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -177,7 +177,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bao nhiêu thiện căn đã, sẽ và hiện tập họp đều đem hồi hướng như vậy cả. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0130a03–0130b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> T? l?c s? ph?t t?m, B? T?t nhi?p kh?p ch?ng sanh, ?em m?i c?n l?nh h?i h??ng, mong h? tho?t h?n sanh t? v? ???c an l?c v? ng?i c?a ch? Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ lúc sơ phát tâm, Bồ Tát nhiếp khắp chúng sanh, đem mỗi căn lành hồi hướng, mong họ thoát hẳn sanh tử và được an lạc vô ngại của chư Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -232,7 +232,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát đem những thiện căn chánh hồi hướng như thế rồi, thời thành tựu thân, ngữ, ý nghiệp thanh tịnh, trụ nơi an trụ của Bồ Tát, không có các lỗi lầm, tu tập nghiệp lành, lìa sự ác nơi thân, ngữ, tâm, ý không tội lỗi, tu Nhứt thiết trí, trụ nơi tâm quảng đại, biết tất cả pháp không sở tác, trụ pháp xuất thế, chẳng nhiễm thế pháp, phân biệt rõ biết vô lượng các nghiệp, thành tựu hồi hướng phương tiện khéo léo, nhổ hẳn tất cả cội gốc chấp trước. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0130b01–0130b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> H?i h??ng ch?n ch?nh nh? v?y th? th?n, ng?, ? thanh t?nh, tr? n?i an tr? c?a B? T?t v? kh?ng c?n c?c l?i l?m.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hồi hướng chân chánh như vậy thì thân, ngữ, ý thanh tịnh, trụ nơi chỗ an trụ của Bồ Tát và không còn các lỗi lầm.</p>
 
 ### Đoạn 10/10 · quyển 24 · văn xuôi
 
@@ -241,7 +241,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát trụ bực hồi hướng này, thâm nhập nghiệp hạnh của tất cả Như Lai, xu hướng công đức thắng diệu của Như Lai, vào sâu trong cảnh giới trí huệ thanh tịnh, chẳng rời hạnh nghiệp của tất cả Bồ Tát, hay khéo phân biệt phương tiện xảo diệu, nhập thâm pháp giới, khéo biết thứ đệ tu hành của Bồ Tát, vào chúng tánh của Phật, dùng phương tiện xảo diệu phân biệt rõ biết vô lượng vô biên tất cả các pháp. Dầu hiện thân sanh vào thế gian nhưng không nhiễm trước thế pháp. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0130b14–0130b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_024" target="_blank" rel="noopener">CBETA T0279_024</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stmmcpg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tr? b?c h?i h??ng n?y, B? T?t th?m nh?p nghi?p h?nh c?a t?t c? Nh? Lai, h??ng v? c?ng ??c th?ng di?u c?a Nh? Lai v? v?o s?u c?nh gi?i tr? tu?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trụ bậc hồi hướng này, Bồ Tát thâm nhập nghiệp hạnh của tất cả Như Lai, hướng về công đức thắng diệu của Như Lai và vào cảnh giới trí tuệ sâu xa.</p>
 
 <!-- VIETLAI:END -->
 

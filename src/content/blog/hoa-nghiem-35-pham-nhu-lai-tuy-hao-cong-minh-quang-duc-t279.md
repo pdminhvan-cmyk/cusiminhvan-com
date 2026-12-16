@@ -74,7 +74,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="viet">Phật tử! Như Lai Ứng Ðẳng Chánh Giác có tùy hảo tên là Viên Mãn Vương. Trong tùy hảo này phóng đại quang minh tên là Xí Thạnh, có bảy trăm vạn a tăng kỳ quang minh làm quyến thuộc. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0255c11–0255c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> T? L? Gi? Na Nh? Lai c? s? ??i nh?n t??ng b?ng s? vi tr?n c?a bi?n th? gi?i Hoa T?ng, m?i ph?n th?n ??u trang nghi?m. Ph?m sau ??c Ph?t n?i v?i B?u Th? B? T?t v? c?ng ??c quang minh c?a t?y h?o.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Lô Giá Na Như Lai có số đại nhơn tướng bằng số vi trần của biển thế giới Hoa Tạng, mỗi phần thân đều trang nghiêm. Phẩm sau đức Phật nói với Bửu Thủ Bồ Tát về công đức quang minh của tùy hảo.</p>
 
 ### Đoạn 2/10 · quyển 48 · văn xuôi
 
@@ -83,7 +83,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="viet">Phật tử! Dưới bàn chân của Bồ Tát có thiên bức luân tên là Quang minh phổ chiếu vương. Nơi đây có tùy hảo tên là Viên Mãn Vương thường phóng bốn mươi thứ quang minh. Trong đó có một quang minh tên là thanh tịnh công đức có thể chiếu ức na do tha Phật sát vi trần số thế giới, tùy những nghiệp hành, những dục lạc của chúng sanh đều làm cho họ được thành thục: Chúng sanh nơi A Tỳ địa ngục gặp quang minh này thời đều mạng chung sanh về cõi trời Ðâu Suất. Ðã sanh thiên rồi, thời nơi trống phát âm bảo họ rằng: Lành thay! Lành thay! Các Thiên Tử! Tỳ Lô Giá Na Bồ Tát nhập ly cấu tam muội, các Thiên Tử nên đảnh lễ. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0255c24–0256b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> D??i b?n ch?n c?a Nh? Lai khi c?n l? B? T?t c? b?nh xe ng?n c?m t?n Quang Minh Ph? Chi?u V??ng, trong ?? c? m?t t?y h?o ph?ng quang chi?u xu?ng ??a ng?c, khi?n ch?ng sanh ? ?? m?ng chung sanh l?n tr?i ??u Su?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dưới bàn chân của Như Lai khi còn là Bồ Tát có bánh xe ngàn căm tên Quang Minh Phổ Chiếu Vương, trong đó có một tùy hảo phóng quang chiếu xuống địa ngục, khiến chúng sanh ở đó mạng chung sanh lên trời Đâu Suất.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -112,7 +112,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Thiên Tử nghe tiếng trống trên đây xong, đều được chưa từng có. Liền hóa làm một vạn lùm mây hoa, một vạn lùm mây hương, một vạn lùm mây âm nhạc, một vạn lùm mây tràng, một vạn lùm mây lọng, một vạn lùm cây ca tụng, rồi cùng nhau qua cung điện của Tỳ Lô Giá Na Bồ Tát ngự, đồng chắp tay cung kính đứng qua một phía muốn được chiêm ngưỡng Bồ Tát mà chẳng được thấy. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0256b09–0256c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tr?n tr?i ??u Su?t, ch? Thi?n t? nghe ti?ng tr?ng tr?i n?i: nh? ta kh?ng ph?i nam, kh?ng ph?i n? m? hi?n v? l??ng s? b?t t? ngh?. Ti?ng tr?ng ?y do c?n l?nh c?a B? T?t m? ph?t ra.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trên trời Đâu Suất, chư Thiên tử nghe tiếng trống trời nói: như ta không phải nam, không phải nữ mà hiện vô lượng sự bất tư nghì. Tiếng trống ấy do căn lành của Bồ Tát mà phát ra.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -156,7 +156,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như thiên cổ ta nói nghiệp, nói báo, nói hạnh, nói giới, nói hỷ, nói an, nói các tam muội. Chư Phật và Bồ Tát cũng như vậy, nói ngã, nói ngã sở, nói chúng sanh, nói tham sân si, nói các loại nghiệp. Mà thiệt ra không ngã, không ngã sở. Những nghiệp tạo ra, quả báo của sáu loài, tìm cầu mười phương đều chẳng thể được. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0256c02–0257a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? Thi?n t? hoan h? h?i tr?ng tr?i: ??i B? T?t s?m h?i c?c l?i th? n?o? Tr?ng tr?i d?y v? s?m h?i v? t?nh kh?ng c?a nghi?p.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Thiên tử hoan hỷ hỏi trống trời: đại Bồ Tát sám hối các lỗi thế nào? Trống trời dạy về sám hối nơi tánh không của nghiệp.</p>
 
 ### Đoạn 5/10 · quyển 48 · văn xuôi
 
@@ -167,7 +167,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc nói pháp này, Chư Ðâu Suất Thiên Tử trong trăm ngàn ức na do tha Phật sát vi trần số thế giới được vô sanh pháp nhẫn. Vô lượng bất tư nghì vô số Lục Dục Thiên Tử phát tâm Vô thượng Bồ Ðề. Trong thời Lục Dục, tất cả Thiên nữ đều bỏ thân nữ phát tâm Vô thượng Bồ Ðề. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257a01–0257a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? nh? huy?n thu?t l?m m? m?t ng??i, c?c nghi?p c?ng v?y, kh?ng t? ??u ??n, kh?ng ?i v? ??u. Bi?t nh? v?y l? s?m h?i ch?n th?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như nhà huyễn thuật làm mê mắt người, các nghiệp cũng vậy, không từ đâu đến, không đi về đâu. Biết như vậy là sám hối chân thật.</p>
 
 ### Đoạn 6/10 · quyển 48 · văn xuôi
 
@@ -176,7 +176,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ chư Thiên Tử đem những hoa trên, lại ở trên thân mỗi lỗ lông hóa làm những mây hoa đẹp bằng số chúng sanh cúng dường đức Tỳ Lô Giá Na Như Lai bằng cách rải hoa lên chỗ Phật. Tất cả hoa đó đều dừng ở trên thân Phật. Những mây hương rưới khắp vô lượng Phật sát vi trần số thế giới. Nếu có chúng sanh nào thân được thấm hương thời được an lạc như Tỳ Kheo nhập đệ Tứ thiền, tất cả nghiệp chướng đều tiêu diệt. Nếu có ai được ngửi, thời đối với năm trần sắc, thinh, hương, vị và xúc, trong đó có năm trăm phiền não, ngoài đó cũng có năm trăm phiền não, kẻ tham nhiều có hai vạn một ngàn phiền não, kẻ sân nhiều có hai vạn một ngàn phiền não, kẻ si nhiều có một vạn hai ngàn phiền não, kẻ đẳng phần có một vạn hai ngàn phiền não, rõ biết tất cả đều hư vọng. Biết như vậy rồi được thành tựu hương tràng vân tự tại quang minh thanh tịnh thiện căn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257a13–0257a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch? Thi?n t? ?em hoa tr?i, tr?n m?i l? l?ng h?a th?nh m?y hoa ??p nhi?u b?ng s? ch?ng sanh ?? c?ng d??ng Nh? Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Thiên tử đem hoa trời, trên mỗi lỗ lông hóa thành mây hoa đẹp nhiều bằng số chúng sanh để cúng dường Như Lai.</p>
 
 ### Đoạn 7/10 · quyển 48 · văn xuôi
 
@@ -187,7 +187,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật Tử! Như đức Nguyệt Trí Như Lai ở Minh Cảnh thế giới, thường có tứ chúng ở các thế giới khác hóa hiện thân họ đến nghe pháp. Như Lai này rộng vì họ mà diễn thuyết những sự bổn sanh, chưa từng có một niệm gián đoạn. Nếu có chúng sanh nào nghe danh hiệu Nguyệt Trí Phật, thời được sanh về thế giới của Phật đó. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257a24–0257b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ch?ng sanh th?y l?ng ?y th? gieo ???c c?n l?nh b?ng m?t v? chuy?n lu?n v??ng. C?ng ??c th?y v? c?ng d??ng ???c n?i r?ng kh?ng c?ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh thấy lọng ấy thì gieo được căn lành bằng một vị chuyển luân vương. Công đức thấy và cúng dường được nói rằng không cùng.</p>
 
 ### Đoạn 8/10 · quyển 48 · văn xuôi
 
@@ -196,7 +196,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật Tử! Giả sử có người đem ức na do tha Phật sát nghiền làm vi trần, một vi trần là một cõi, lại đem vi trần số Phật sát đó nghiền làm vi trần. Những vi trần này đều để trên bàn tay tả, cầm đi qua phương Ðông khỏi ngần ấy vi trần số thế giới mới bỏ xuống một vi trần, đi mãi đến hết số vi trần ấy, chín phương kia cũng như vậy. Mười phương tất cả những thế giới như vậy, hoặc dính vi trần hoặc chẳng dính đều đem hiệp làm một Phật độ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257b10–0257b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ph?t d?ng v? d? nghi?n v? s? c?i Ph?t l?m vi tr?n ?? n?i c?ng ??c kh?ng th? t?nh ??m c?a quang minh t?y h?o.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phật dùng ví dụ nghiền vô số cõi Phật làm vi trần để nói công đức không thể tính đếm của quang minh tùy hảo.</p>
 
 ### Đoạn 9/10 · quyển 48 · văn xuôi
 
@@ -206,7 +206,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Bửu Thủ! Giả sử lại có người đem ngàn ức Phật sát vi trần số Phật độ rộng lớn như trên đã nói nghiền làm vi trần, rồi đem vi trần này y theo ví dụ trước mỗi mỗi bỏ xuống nhẫn đến hiệp làm một Phật độ. Lại nghiền làm vi trần. Thứ đệ như vậy lần lượt đến tám mươi lần. Tất cả Phật độ quảng đại như vậy có bao nhiêu vi trần, nhục nhãn thanh tịnh nghiệp báo của Bồ Tát, trong một niệm đều có thể thấy rõ. Cũng thấy trăm ức Phật sát rộng lớn vi trần số Phật như gương pha lê trong sạch sáng suốt chiếu mười phương Phật sát vi trần số thế giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257b20–0257c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Ph?t x?c nh?n l?i B?u Th? B? T?t: thi?n nam t?, thi?n n? nh?n nghe v? d? n?y m? sanh l?ng tin hi?u th? c?ng ??c c?n h?n nh?ng s? l??ng v?a n?i.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật xác nhận với Bửu Thủ Bồ Tát: thiện nam tử, thiện nữ nhân nghe ví dụ này mà sanh lòng tin hiểu thì công đức còn hơn những số lượng vừa nói.</p>
 
 ### Đoạn 10/10 · quyển 48 · văn xuôi
 

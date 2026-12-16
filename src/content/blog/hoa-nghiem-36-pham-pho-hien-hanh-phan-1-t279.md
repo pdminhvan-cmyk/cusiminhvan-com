@@ -82,7 +82,7 @@ Phần này đi lần lượt qua **toàn bộ 7 đoạn kinh** mà bài phụ t
 <p class="viet">Chư Phật Thế Tôn vì các chúng sanh vô trí làm ác, chấp ngã và ngã sở, chấp trước lấy thân, điên đảo nghi lầm, tà kiến phân biệt, hằng tương ưng với những kiết phược, theo dòng sanh tử, xa đạo Như Lai nên mới xuất thế. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257c06–0258b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ph? Hi?n B? T?t b?o ch?ng h?i r?ng ch? Ph?t xu?t th? l? v? ch?ng sanh ?c tr??c. Ng?i n?i kh?ng th?y l?i n?o l?n b?ng vi?c B? T?t sanh t?m s?n h?n v?i B? T?t kh?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền Bồ Tát bảo chúng hội rằng chư Phật xuất thế là vì chúng sanh ác trược. Ngài nói không thấy lỗi nào lớn bằng việc Bồ Tát sanh tâm sân hận với Bồ Tát khác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -203,7 +203,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật Tử! Nếu Bồ Tát đối với Bồ Tát mà sanh một tâm sân thời thành tựu trăm vạn chướng môn như vậy. Tôi chẳng thấy có một pháp nào lỗi ác lớn như chư Bồ Tát sanh lòng sân với Bồ Tát khác. Vì thế nên chư đại Bồ Tát muốn mau đầy đủ hạnh Bồ Tát phải siêng tu mười pháp:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258b02–0258b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> M?t ni?m s?n c?a B? T?t ??i v?i B? T?t th?nh t?u tr?m v?n c?a ch??ng, nh? ch??ng kh?ng th?y Ph?t, ch??ng kh?ng nghe ch?nh ph?p. L?i d?y nh?n m?nh hi?m h?a c?a s?n gi?a nh?ng ng??i c?ng tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Một niệm sân của Bồ Tát đối với Bồ Tát thành tựu trăm vạn chướng môn, như chướng không thấy Phật, chướng không nghe chánh pháp. Lời dạy nhấn mạnh hiểm họa của sân giữa những người cùng tu.</p>
 
 ### Đoạn 3/7 · quyển 49 · kệ tụng, 22 câu
 
@@ -212,7 +212,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Một là tâm chẳng xa bỏ tất cả chúng sanh.<br>Hai là đối với chư Bồ Tát xem như Phật.<br>Ba là trọn chẳng hủy báng tất cả Phật pháp.<br>Bốn là biết các quốc độ không có cùng tận.<br>Năm là rất có lòng tin mến nơi Bồ Tát hạnh.<br>Sáu là chẳng bỏ tâm bình đẳng hư không pháp giới Bồ Ðề. <em>(… còn 16 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258b12–0258b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ?? mau ??y ?? h?nh B? T?t, ph?i tu m??i ph?p: t?m kh?ng b? ch?ng sanh, xem ch? B? T?t nh? Ph?t, kh?ng h?y b?ng Ph?t ph?p, v? c?c ph?p kh?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Để mau đầy đủ hạnh Bồ Tát, phải tu mười pháp: tâm không bỏ chúng sanh, xem chư Bồ Tát như Phật, không hủy báng Phật pháp, và các pháp khác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -269,7 +269,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chín là trí hiện ảnh tượng mình ở khắp trong tất cả chúng hội đạo tràng. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258b25–0258c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t l?i c? m??i tr? bi?t kh?p: tr? bi?t t?m h?nh c?a ch?ng sanh, tr? bi?t nghi?p b?o c?a ch?ng sanh, v? t?m tr? kh?c.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát lại có mười trí biết khắp: trí biết tâm hành của chúng sanh, trí biết nghiệp báo của chúng sanh, và tám trí khác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -316,7 +316,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hai là an trụ tâm thắng diệu tất cả chúng sanh tưởng niệm không chỗ y chỉ. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258c06–0258c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t v?o m??i ph?p ph? nh?p: t?t c? c?n v?o phi c?n, phi c?n v?o t?t c? c?n, t?t c? t??ng v?o m?t t??ng, m?t t??ng v?o t?t c? t??ng. M?t v? nhi?u dung nhi?p nhau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát vào mười pháp phổ nhập: tất cả căn vào phi căn, phi căn vào tất cả căn, tất cả tưởng vào một tưởng, một tưởng vào tất cả tưởng. Một và nhiều dung nhiếp nhau.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -352,7 +352,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hai là trí thiện xảo tuyên thuyết các thứ Phật pháp.<br>Ba là trí thiện xảo chứng nhập Phật pháp bình đẳng.<br>Bốn là trí thiện xảo minh liễu Phật pháp sai biệt.<br>Năm là trí thiện xảo ngộ giải Phật pháp vô sai biệt.<br>Sáu là trí thiện xảo thâm nhập trang nghiêm Phật pháp.<br>Bảy là trí thiện xảo một phương tiện vào Phật pháp. <em>(… còn 5 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0258c23–0259a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> B? T?t c? m??i tr? thi?n x?o, nh? kh?o tuy?n n?i c?c Ph?t ph?p v? kh?o ch?ng nh?p Ph?t ph?p b?nh ??ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười trí thiện xảo, như khéo tuyên nói các Phật pháp và khéo chứng nhập Phật pháp bình đẳng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -383,7 +383,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ do thần lực của Phật, do pháp như vậy, mười phương đều qua khỏi ngoài mười bất khả thuyết Phật sát vi trần số thế giới, có mười Phật sát vi trần số đại Bồ Tát đến cõi này, đông đầy khắp mười phương, đồng nói rằng: Lành thay! Lành thay! Phật tử Phổ Hiền có thể nói thâm pháp thọ ký thệ nguyện rất lớn của Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0259a08–0259a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nh? ? th? gi?i n?y th?y Nh? Lai th?nh ??ng Ch?nh Gi?c d??i c?i B? ??, kh?p m??i ph??ng c?ng th?y nh? v?y. V? s? B? T?t m??i ph??ng ??n ch?ng minh l?i Ph? Hi?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như ở thế giới này thấy Như Lai thành Đẳng Chánh Giác dưới cội bồ đề, khắp mười phương cũng thấy như vậy. Vô số Bồ Tát mười phương đến chứng minh lời Phổ Hiền.</p>
 
 <!-- VIETLAI:END -->
 

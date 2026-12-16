@@ -118,7 +118,7 @@ Phần này đi lần lượt qua **toàn bộ 4 đoạn kinh** mà bài phụ t
 <p class="viet">Lúc đó, Ðức Thế Tôn không rời cội Bồ đề và đảnh núi Tu Di mà hướng đến điện Bửu Trang Nghiêm nơi Dạ Ma Thiên Cung. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099a16–0099b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Do th?n l?c c?a ??c Ph?t, kh?p m??i ph??ng th? gi?i ??u th?y Nh? Lai ng? gi?a ch?ng h?i, n?i Di?m Ph? ?? v? tr?n ??nh Tu Di. R?i ??c Ph?t kh?ng r?i ch? ?y m? l?n cung tr?i D? Ma. Thi?n V??ng D? Ma th?y Ph?t ??n li?n trang nghi?m b?u t?a, cung k?nh th?nh Ph?t.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Do thần lực của đức Phật, khắp mười phương thế giới đều thấy Như Lai ngự giữa chúng hội, nơi Diêm Phù Đề và trên đỉnh Tu Di. Rồi đức Phật không rời chỗ ấy mà lên cung trời Dạ Ma. Thiên Vương Dạ Ma thấy Phật đến liền trang nghiêm bửu tòa, cung kính thỉnh Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -168,7 +168,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Thiên Vương liền tự nhớ thiện căn đã vun trồng nơi chư Phật thời quá khứ, thừa oai lực của Ðức Phật mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099b10–0099b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> ??c Ph?t th? th?nh, ng? l?n b?u t?a, v? kh?p m??i ph??ng t?t c? cung D? Ma ??u nh? v?y. Thi?n V??ng nh? l?i thi?n c?n ?? tr?ng n?i ch? Ph?t qu? kh?, th?a oai l?c Ph?t m? n?i k? t?n th?n.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật thọ thỉnh, ngự lên bửu tòa, và khắp mười phương tất cả cung Dạ Ma đều như vậy. Thiên Vương nhớ lại thiện căn đã trồng nơi chư Phật quá khứ, thừa oai lực Phật mà nói kệ tán thán.</p>
 
 ### Đoạn 3/4 · quyển 19 · văn xuôi
 
@@ -185,7 +185,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Danh Xưng Như Lai khắp mười phương<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện Ma ni này<br>Vì thế chỗ này rất cát tường.<br>Bửu Vương Như Lai đèn thế gian<br>Trong những cát tường vô thượng nhứt<br>Phật từng vào điện thanh tịnh này<br>Vì thế chỗ này rất cát tường.<br>Hỷ Mục Như Lai thấy vô ngại <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0099c02–0099c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_019" target="_blank" rel="noopener">CBETA T0279_019</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgpkdq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thi?n V??ng k? t?n m??i ??c Nh? Lai th?i qu? kh? nh? Danh X?ng Nh? Lai, B?u V??ng Nh? Lai, c?c Ng?i ??u t?ng v?o ?i?n Ma Ni n?y. V? v?y ch? n?y r?t c?t t??ng. K? cho th?y Ph?t hi?n t?i ??n ??y l? n?i ti?p ch? Ph?t x?a, n?i Ph?t ng? tr? th?nh ch?n t?i th?ng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên Vương kể tên mười đức Như Lai thời quá khứ như Danh Xưng Như Lai, Bửu Vương Như Lai, các Ngài đều từng vào điện Ma Ni này. Vì vậy chỗ này rất cát tường. Kệ cho thấy Phật hiện tại đến đây là nối tiếp chư Phật xưa, nơi Phật ngự trở thành chỗ tối thắng.</p>
 
 <!-- VIETLAI:END -->
 

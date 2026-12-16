@@ -83,7 +83,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <p class="viet">(Hán Bộ Phần Sau Quyển 45) <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0241b06–0241c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> M?t ki?p ? th? gi?i Trang Nghi?m Hu? l? m?t ng?y ??m ? th? gi?i C?nh Quang Minh, c?i c?a Nguy?t Tr? Ph?t. Sau ph?n th? l??ng, T?m V??ng B? T?t n?i v? c?c n?i ch? B? T?t th??ng ?.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Một kiếp ở thế giới Trang Nghiêm Huệ là một ngày đêm ở thế giới Cảnh Quang Minh, cõi của Nguyệt Trí Phật. Sau phần thọ lượng, Tâm Vương Bồ Tát nói về các nơi chư Bồ Tát thường ở.</p>
 
 ### Đoạn 2/3 · quyển 45 · văn xuôi
 
@@ -96,7 +96,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <p class="viet">Thành Thanh Tịnh Bĩ Ngạn có một xứ tên là Chơn Lân Ðà Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0241c06–0241c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trong ??i h?i c? x? t?n Trang Nghi?m Qu?t, t? x?a c?c ch?ng B? T?t th??ng ?. Kinh k? nhi?u n?i ? c?i Di?m Ph? ?? c? B? T?t tr?, cho th?y B? T?t hi?n di?n g?n g?i v?i nh?n gian.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong đại hải có xứ tên Trang Nghiêm Quật, từ xưa các chúng Bồ Tát thường ở. Kinh kể nhiều nơi ở cõi Diêm Phù Đề có Bồ Tát trụ, cho thấy Bồ Tát hiện diện gần gũi với nhân gian.</p>
 
 ### Đoạn 3/3 · quyển 45 · văn xuôi
 
