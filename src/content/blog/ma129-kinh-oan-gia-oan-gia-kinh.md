@@ -19,7 +19,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** <span class="han">怨家經</span> <span class="hanviet-inline">(oán gia kinh)</span> (*Kinh Oán Gia*). Phật nêu bảy pháp oán gia (<span class="han">七怨家法</span> <span class="hanviet-inline">(thất oán gia pháp)</span>): bảy điều kẻ thù mong xảy ra cho người mình ghét. Người bị sân nhuế (<span class="han">瞋恚</span> <span class="hanviet-inline">(sân khuể)</span>) che lấp thì tự đem cả bảy điều ấy đến cho mình.
+> **Tóm tắt nhanh:** <span class="han">怨家經</span> (*Kinh Oán Gia*). Phật nêu bảy pháp oán gia (<span class="han">七怨家法</span>): bảy điều kẻ thù mong xảy ra cho người mình ghét. Người bị sân nhuế (<span class="han">瞋恚</span>) che lấp thì tự đem cả bảy điều ấy đến cho mình.
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA129 tương đương **AN7.64** (Tăng Chi Bộ) (xem [suttacentral.net/ma129](https://suttacentral.net/ma129)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
@@ -31,7 +31,7 @@ Phẩm trước, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (
 
 ## Bối cảnh
 
-Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, và dạy các Tỳ-kheo. CBETA ghi cuối kinh: <span class="han">怨家經第十三竟</span> <span class="hanviet-inline">(oán gia kinh đệ thập tam cánh)</span>, 1.115 chữ. Đây là kinh thứ mười ba của Đại phẩm, sau ba kinh dạy cư sĩ là [MA126 Kinh Hành Dục](/blog/ma126-kinh-hanh-duc-hanh-duc-kinh/), [MA127 Kinh Phước Điền](/blog/ma127-kinh-phuoc-dien-phuoc-dien-kinh/) và [MA128 Kinh Ưu-bà-tắc](/blog/ma128-kinh-uu-ba-tac-uu-ba-tac-kinh/).
+Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, và dạy các Tỳ-kheo. CBETA ghi cuối kinh: <span class="han">怨家經第十三竟</span>, 1.115 chữ. Đây là kinh thứ mười ba của Đại phẩm, sau ba kinh dạy cư sĩ là [MA126 Kinh Hành Dục](/blog/ma126-kinh-hanh-duc-hanh-duc-kinh/), [MA127 Kinh Phước Điền](/blog/ma127-kinh-phuoc-dien-phuoc-dien-kinh/) và [MA128 Kinh Ưu-bà-tắc](/blog/ma128-kinh-uu-ba-tac-uu-ba-tac-kinh/).
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
@@ -44,7 +44,6 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Tắm gội xức hương vẫn xấu - MA 129</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「有七怨家法而作怨家，謂男女輩瞋恚時來。云何為七？怨家者，不欲令怨家有好色。所以者何？怨家者，不樂怨家有好色，人有瞋恚，習瞋恚，瞋恚所覆，心不捨瞋恚，彼雖好沐浴，名香塗身，然色故惡。所以者何？因瞋恚所覆，心不捨瞋恚故。是謂第一怨家法而作怨家，謂男女輩瞋恚時來。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu thất oán gia pháp nhi tác oán gia, vị nam nữ bối sân khuể thời lai. Vân hà vi (vy, vị) thất? Oán gia giả, bất dục lệnh (linh) oán gia hữu hảo (hiếu) sắc. Sở dĩ giả hà? Oán gia giả, bất lạc (nhạc, nhạo) oán gia hữu hảo sắc, nhân hữu sân khuể, tập sân khuể, sân khuể sở phú (phúc), tâm bất xả sân khuể, bỉ tuy hảo mộc dục, danh hương đồ thân, nhiên sắc cố ác (ố, ô). Sở dĩ giả hà? Nhân sân khuể sở phú, tâm bất xả sân khuể cố. Thị vị đệ nhất oán gia pháp nhi tác oán gia, vị nam nữ bối sân khuể thời lai.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bảy pháp oán gia để gây thành oán gia; tức là khi mà bọn nam nữ nổi lên sân nhuế.</p>
 <p class="viet">“Những gì là bảy?</p>
@@ -76,7 +75,6 @@ Sân nhuế che tâm khiến điều đáng được lợi hóa thành bất l�
 
 <div class="kinh"><div class="kinh-head">Bạn thân lánh mặt - MA 129</div><div class="kinh-body">
 <p class="han">不欲令怨家有朋友。所以者何？怨家者，不樂怨家有朋友，人有瞋恚，習瞋恚，瞋恚所覆，心不捨瞋恚。彼若有親朋友，捨離避去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất dục lệnh (linh) oán gia hữu bằng hữu. Sở dĩ giả hà? Oán gia giả, bất lạc (nhạc, nhạo) oán gia hữu bằng hữu, nhân hữu sân khuể, tập sân khuể, sân khuể sở phú (phúc), tâm bất xả sân khuể. Bỉ nhược hữu thân bằng hữu, xả ly tị khứ.</p>
 <p class="viet">oán gia thì không muốn oán gia có bằng hữu. Vì sao oán gia không muốn oán gia có bằng hữu? Người hay sân nhuế bị tác động bởi tâm sân nhuế, bị chi phối bởi tâm sân nhuế, tâm không bỏ sân nhuế, người ấy nếu có bằng hữu thân thiết, họ cũng tìm cách lánh mặt bỏ đi.</p>
 <span class="kinh-cite">MA 129 - T26 0617c14–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma129/vi/tue_sy" target="_blank" rel="noopener">ma129/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
@@ -105,7 +103,6 @@ Nghiệp thân, khẩu, ý tạo ra trong cơn sân khiến người ấy mất 
 
 <div class="kinh"><div class="kinh-head">Thân hoại mạng chung - MA 129</div><div class="kinh-body">
 <p class="han">不欲令怨家身壞命終，必至善處，生於天上。所以者何？怨家者，不樂怨家往至善處，人有瞋恚，習瞋恚，瞋恚所覆，心不捨瞋恚，身、口、意惡行，彼身、口、意惡行已，身壞命終，必至惡處，生地獄中。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất dục lệnh (linh) oán gia thân hoại mạng chung, tất chí thiện xứ (xử), sinh ư thiên thượng. Sở dĩ giả hà? Oán gia giả, bất lạc (nhạc, nhạo) oán gia vãng chí thiện xứ, nhân hữu sân khuể, tập sân khuể, sân khuể sở phú (phúc), tâm bất xả sân khuể, thân, khẩu, ý ác (ố, ô) hành (hạnh, hàng, hạng), bỉ thân, khẩu, ý ác hành dĩ, thân hoại mạng chung, tất chí ác xứ, sinh địa ngục trung (trúng).</p>
 <p class="viet">oán gia thì không muốn để oán gia khi thân hoại mạng chung được đến chỗ an lành, sanh ở cõi trời. Vì sao oán gia không muốn oán gia đến chỗ an lành? Người hay sân nhuế bị tác động bởi sân nhuế, bị chi phối bởi sân nhuế, tâm không bỏ sân nhuế, thân khẩu ý tạo ác nghiệp; người ấy sau khi thân, khẩu, ý tạo ác nghiệp, thân hoại mạng chung chắc chắn đến chỗ ác, sanh trong địa ngục.</p>
 <span class="kinh-cite">MA 129 - T26 0618a02–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma129/vi/tue_sy" target="_blank" rel="noopener">ma129/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_030" target="_blank" rel="noopener">CBETA T0026_030</a></span>
 </div></div>
@@ -114,7 +111,6 @@ Nghiệp thân, khẩu, ý tạo ra trong cơn sân khiến người ấy mất 
 
 <div class="kinh"><div class="kinh-head">Cơn giận như lửa - MA 129</div><div class="kinh-body">
 <p class="han">恚初發惡色，猶火始起烟，從是生憎嫉，緣是諸人瞋。若瞋者所作，善行及不善，於後瞋恚止，煩熱如火燒。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khuể sơ phát ác (ố, ô) sắc, do hỏa thủy khởi yên, tùng (thung, tung, tòng, túng, tụng) thị sinh tăng tật, duyên thị chư nhân sân. Nhược sân giả sở tác, thiện hạnh (hành, hàng, hạng) cập bất thiện, ư hậu sân khuể chỉ, phiền nhiệt như hỏa thiêu.</p>
 <p class="viet">Nhuế dậy, sắc da ghê,</p>
 <p class="viet">Như lửa mới bốc khói,</p>
 <p class="viet">Từ đó sanh ghét ghen,</p>
@@ -130,7 +126,6 @@ Nghiệp thân, khẩu, ý tạo ra trong cơn sân khiến người ấy mất 
 
 <div class="kinh"><div class="kinh-head">Tịch diệt, không còn lậu - MA 129</div><div class="kinh-body">
 <p class="han">小小不善業，慧者了能除，當堪耐是行，欲令無惡色。無恚亦無憂，除烟無貢高，調御斷瞋恚，滅訖無有漏。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tiểu tiểu bất thiện nghiệp, tuệ giả liễu năng trừ, đương (đáng) kham nại thị hành (hạnh, hàng, hạng), dục lệnh (linh) vô ác (ố, ô) sắc. Vô khuể diệc vô ưu, trừ yên vô cống cao, điều (điệu) ngự đoạn sân khuể, diệt ngật vô hữu lậu. ”</p>
 <p class="viet">Nghiệp bất thiện dù nhỏ,</p>
 <p class="viet">Người trí biết liền trừ.</p>
 <p class="viet">Nên nhẫn nại hạnh này,</p>
@@ -159,7 +154,7 @@ Nghiệp thân, khẩu, ý tạo ra trong cơn sân khiến người ấy mất 
 
 **3. Thuốc chữa là tuệ và nhẫn.** Bài tụng không chỉ kể tai hại. Đoạn cuối khuyên "Dùng tuệ mới biết được", "Nên nhẫn nại hạnh này" ([bản Việt](https://suttacentral.net/ma129/vi/tue_sy)), tức [nhẫn nhục](/tra-cuu/nhan-nhuc/), cho đến khi đoạn sân nhuế, không còn lậu.
 
-> **Ghi chú đối chiếu:** Ở pháp oán gia thứ ba, bản Hán ghi <span class="han">彼應得利而不得利，應不得利而得利。彼此二法更互相違</span> <span class="hanviet-inline">(bỉ ưng (ứng) đắc lợi nhi bất đắc lợi, ưng bất đắc lợi nhi đắc lợi. Bỉ thử nhị pháp cánh (canh) hỗ tương (tướng) vi)</span>, bản Việt trên SuttaCentral ghi "người ấy đáng lẽ được lợi, hai điều ấy không trái nhau, thật là bất lợi lớn" ([suttacentral.net/ma129/vi/tue_sy](https://suttacentral.net/ma129/vi/tue_sy)), thiếu một vế. Bài giữ nguyên.
+> **Ghi chú đối chiếu:** Ở pháp oán gia thứ ba, bản Hán ghi <span class="han">彼應得利而不得利，應不得利而得利。彼此二法更互相違</span>, bản Việt trên SuttaCentral ghi "người ấy đáng lẽ được lợi, hai điều ấy không trái nhau, thật là bất lợi lớn" ([suttacentral.net/ma129/vi/tue_sy](https://suttacentral.net/ma129/vi/tue_sy)), thiếu một vế. Bài giữ nguyên.
 
 ## Đối chiếu các tạng
 
@@ -181,4 +176,3 @@ Nghiệp thân, khẩu, ý tạo ra trong cơn sân khiến người ấy mất 
 - Hán: Trung A-hàm, T26, quyển 30, kinh số 129: [CBETA T0026_030](https://cbetaonline.dila.edu.tw/zh/T0026_030)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma129/vi/tue_sy](https://suttacentral.net/ma129/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma129](https://suttacentral.net/ma129)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -19,7 +19,7 @@ draft: false
 index: false
 ---
 
-> **Tóm tắt nhanh:** <span class="han">意行經</span> <span class="hanviet-inline">(ý hành (hạnh, hàng, hạng) kinh)</span> (*Kinh Ý Hành*). Phật giảng sự tái sinh theo ý hành: Tỳ-kheo chứng tầng thiền nào, ưa trụ trong đó, thì sau khi chết sinh lên cõi trời tương ứng, và niềm vui ở đây với niềm vui ở cõi ấy không khác. Chín bậc định đi lần lên, đến định diệt thọ tưởng là tối thượng, như tinh tô từ sữa.
+> **Tóm tắt nhanh:** <span class="han">意行經</span> (*Kinh Ý Hành*). Phật giảng sự tái sinh theo ý hành: Tỳ-kheo chứng tầng thiền nào, ưa trụ trong đó, thì sau khi chết sinh lên cõi trời tương ứng, và niềm vui ở đây với niềm vui ở cõi ấy không khác. Chín bậc định đi lần lên, đến định diệt thọ tưởng là tối thượng, như tinh tô từ sữa.
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi [MN120 - Kinh Hành Sanh](/blog/mn120-kinh-hanh-sanh-sankharupapatti/) và AN 4.123. SC ghi chú rằng MA168 khác MN120 ở nhiều điểm, nên có thể xem là tương đương một phần. Không có kinh Trường Bộ (DN) tương đương.
 
@@ -33,7 +33,7 @@ Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh
 
 ## Bối cảnh
 
-Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh thuộc phẩm <span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân (phận) biệt phẩm)</span>. Tên kinh theo lời Phật là <span class="han">分別意行經</span> <span class="hanviet-inline">(phân (phận) biệt ý hành (hạnh, hàng, hạng) kinh)</span>. CBETA ghi cuối kinh <span class="han">意行經第七竟</span> <span class="hanviet-inline">(ý hành (hạnh, hàng, hạng) kinh đệ thất cánh)</span>, 1.319 chữ.
+Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh thuộc phẩm <span class="han">根本分別品</span>. Tên kinh theo lời Phật là <span class="han">分別意行經</span>. CBETA ghi cuối kinh <span class="han">意行經第七竟</span>, 1.319 chữ.
 
 Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
@@ -46,9 +46,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Ý hành sinh là gì - MA 168</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「我今為汝說法，初妙、中妙、竟亦妙，有義有文，具足清淨，顯現梵行，謂分別意行經，如意行生。諦聽，諦聽，善思念之。」時，諸比丘受教而聽。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim vị (vi, vy) nhữ thuyết (duyệt, thuế) pháp, sơ diệu, trung (trúng) diệu, cánh diệc diệu, hữu nghĩa hữu văn, cụ túc thanh tịnh, hiển hiện phạm hạnh (hành, hàng, hạng), vị phân (phận) biệt ý hành kinh, như ý hành sinh. Đế thính, đế thính, thiện tư (tai, tứ) niệm chi. ”thời, chư Tỳ-kheo thọ giáo nhi thính.</p>
 <p class="han">佛言：「云何意行生？若有比丘離欲，離惡不善之法，有覺、有觀，離生喜、樂，得初禪成就遊。彼此定樂欲住，彼此定樂欲住已，必有是處，住彼樂彼，命終生梵身天中。諸梵身天者，生彼住彼，受離生喜、樂，及比丘住此，入初禪，受離生喜、樂，此二離生喜、樂無有差別，二俱等等。所以者何？先此行定，然後生彼，彼此定如是修、如是習、如是廣布，生梵身天中，如是意行生。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Vân hà ý hành (hạnh, hàng, hạng) sinh? Nhược hữu Tỳ-kheo ly dục, ly ác (ố, ô) bất thiện chi pháp, hữu giác, hữu quán (quan), ly sinh hỷ, lạc (nhạc, nhạo), đắc sơ thiền thành tựu du. Bỉ thử định lạc dục trụ, bỉ thử định lạc dục trụ dĩ, tất hữu thị xứ (xử), trụ bỉ lạc bỉ, mạng chung sinh phạm thân thiên trung (trúng). Chư phạm thân thiên giả, sinh bỉ trụ bỉ, thọ ly sinh hỷ, lạc, cập Tỳ-kheo trụ thử, nhập sơ thiền, thọ ly sinh hỷ, lạc, thử nhị ly sinh hỷ, lạc vô hữu sai biệt, nhị câu đẳng đẳng. Sở dĩ giả hà? Tiên thử hành định, nhiên hậu sinh bỉ, bỉ thử định như thị tu, như thị tập, như thị quảng bố, sinh phạm thân thiên trung, như thị ý hành sinh.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Nay Ta sẽ nói pháp cho các ngươi nghe, vi diệu ở đoạn đầu, vi diệu ở đoạn giữa, và đoạn cuối cũng vi diệu; có văn, có nghĩa đầy đủ, thanh tịnh, hiển hiện phạm hạnh. Đó là kinh ‘Phân biệt ý hành’ nói về sự thọ sanh theo ý hành. Hãy lắng nghe, hãy khéo tư niệm kỹ!”</p>
 <p class="viet">Bấy giờ các Tỳ-kheo vâng lời, lắng nghe.</p>
@@ -61,7 +59,6 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Định sinh hỷ lạc - MA 168</div><div class="kinh-body">
 <p class="han">「復次，比丘覺、觀已息，內靖、一心，無覺、無觀，定生喜、樂，得第二禪成就遊。彼此定樂欲住，彼此定樂欲住已，必有是處，住彼樂彼，命終生晃昱天中。諸晃昱天者，生彼住彼，受定生喜、樂，及比丘住此，入第二禪，受定生喜、樂，此二定生喜、樂無有差別，二俱等等。所以者何？先此行定，然後生彼，彼此定如是修、如是習、如是廣布，生晃昱天中，如是意行生。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục (phúc) thứ, Tỳ-kheo giác, quán (quan) dĩ tức, nội tĩnh, nhất tâm, vô giác, vô quán, định sinh hỷ, lạc (nhạc, nhạo), đắc đệ nhị thiền thành tựu du. Bỉ thử định lạc dục trụ, bỉ thử định lạc dục trụ dĩ, tất hữu thị xứ (xử), trụ bỉ lạc bỉ, mạng chung sinh Hoảng Dục thiên trung (trúng). Chư Hoảng Dục thiên giả, sinh bỉ trụ bỉ, thọ định sinh hỷ, lạc, cập Tỳ-kheo trụ thử, nhập đệ nhị thiền, thọ định sinh hỷ, lạc, thử nhị định sinh hỷ, lạc vô hữu sai biệt, nhị câu đẳng đẳng. Sở dĩ giả hà? Tiên thử hành (hạnh, hàng, hạng) định, nhiên hậu sinh bỉ, bỉ thử định như thị tu, như thị tập, như thị quảng bố, sinh Hoảng Dục thiên trung, như thị ý hành sinh.</p>
 <p class="viet">“Lại nữa, Tỳ-kheo tầm tứ đã tịch tĩnh, nội tĩnh, nhất tâm, không tầm, không tứ, chứng đệ Nhị thiền, thành tựu và an trụ. Đối với định lực này, vị ấy vui sướng muốn trụ ở đó. Đối với định này, khi đã trụ ở đó, tất có trường hợp này: trụ nơi đó, khoái lạc nơi đó, mạng chung sanh vào cõi trời Hoảng dục. Các trời Hoảng dục sanh ở đó, sống ở đó, thọ hưởng hỷ lạc do định sanh; và Tỳ-kheo trụ ở đây, nhập đệ nhị thiền, thọ hưởng hỷ lạc do định sanh. Hai hỷ lạc do định sanh này không có sai khác, cả hai đều đồng nhau. Vì sao vậy? Vì trước tiên ở đây hành định, sau đó sanh vào chỗ kia. Kia đối với định này, tu như vậy, tập như vậy, phát triển như vậy, sẽ sanh trong cõi Hoảng dục thiên. Như vậy gọi là ý hành sanh.</p>
 <span class="kinh-cite">MA 168 - T26 0700c10–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma168/vi/tue_sy" target="_blank" rel="noopener">ma168/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_043" target="_blank" rel="noopener">CBETA T0026_043</a></span>
 </div></div>
@@ -80,7 +77,6 @@ Bậc thứ ba: ly hỷ, trú xả, chánh niệm chánh trí, thân cảm lạc
 
 <div class="kinh"><div class="kinh-head">Xả, niệm thanh tịnh - MA 168</div><div class="kinh-body">
 <p class="han">「復次，比丘樂滅、苦滅，喜、憂本已滅，不苦不樂、捨、念、清淨，得第四禪成就遊。彼此定樂欲住，彼此定樂欲住已，必有是處，住彼樂彼，命終生果實天中。諸果實天者，生彼住彼，受捨、念、清淨樂，及比丘住此，入第四禪，受捨、念、清淨樂，此二捨、念、清淨樂無有差別，二俱等等。所以者何？先此行定，然後生彼，彼此定如是修、如是習、如是廣布，生果實天中，如是意行生。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục (phúc) thứ, Tỳ-kheo lạc (nhạc, nhạo) diệt, khổ diệt, hỷ, ưu bản dĩ diệt, bất khổ bất lạc, xả, niệm, thanh tịnh, đắc đệ tứ thiền thành tựu du. Bỉ thử định lạc dục trụ, bỉ thử định lạc dục trụ dĩ, tất hữu thị xứ (xử), trụ bỉ lạc bỉ, mạng chung sinh quả thật thiên trung (trúng). Chư quả thật thiên giả, sinh bỉ trụ bỉ, thọ xả, niệm, thanh tịnh lạc, cập Tỳ-kheo trụ thử, nhập đệ tứ thiền, thọ xả, niệm, thanh tịnh lạc, thử nhị xả, niệm, thanh tịnh lạc vô hữu sai biệt, nhị câu đẳng đẳng. Sở dĩ giả hà? Tiên thử hành (hạnh, hàng, hạng) định, nhiên hậu sinh bỉ, bỉ thử định như thị tu, như thị tập, như thị quảng bố, sinh quả thật thiên trung, như thị ý hành sinh.</p>
 <p class="viet">“Lại nữa Tỳ-kheo, diệt lạc, diệt khổ, hỷ và ưu vốn có từ trước cũng đã diệt, không khổ không lạc, xả, niệm thanh tịnh, chứng đệ Tứ thiền, thành tựu an trụ. Đối với định này, vị ấy vui sướng muốn trụ ở đó, tất có trường hợp này: trụ ở đó, khoái lạc ở đó, khi thân hoại mạng chung sanh lên cõi trời Quả thật thiên. Các trời Quả thật thiên, sanh ở đó, sống ở đó, thọ hưởng diệu lạc do xả niệm thanh tịnh; và Tỳ-kheo sốngï ở đây, nhập đệ Tứ thiền, thọ hưởng diệu lạc do xả, niệm thanh tịnh. Hai diệu lạc do xả, niệm thanh tịnh này không có sai khác, cả hai đều đồng nhau. Vì sao vậy? Vì trước tiên ở đây hành định, sau đó sanh vào chỗ kia. Kia đối với định này, tu như vậy, tập như vậy, phát triển như vậy, sẽ sanh trong cõi Quả thật thiên. Như vậy là ý hành sanh.</p>
 <span class="kinh-cite">MA 168 - T26 0700c27–0701a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma168/vi/tue_sy" target="_blank" rel="noopener">ma168/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_043" target="_blank" rel="noopener">CBETA T0026_043</a></span>
 </div></div>
@@ -129,7 +125,6 @@ Bậc thứ tám: vượt vô sở hữu xứ, nhập phi tưởng phi phi tư�
 
 <div class="kinh"><div class="kinh-head">Như tinh tô từ sữa - MA 168</div><div class="kinh-body">
 <p class="han">「復次，比丘度一切非有想非無想處，想知滅身觸成就遊。慧見諸漏盡斷智，彼諸定中，此定說最第一、最大、最上、最勝、最妙。猶如因牛有乳，因乳有酪，因酪有生酥，因生酥有熟酥，因熟酥有酥精，酥精者說最第一、最大、最上最勝、最妙。如是彼諸定中，此定說最第一、最大、最上、最勝、最妙，得此定、依此定、住此定已，不復受生老病死苦，是說苦邊。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục (phúc) thứ, Tỳ-kheo độ (đạc) nhất thiết phi hữu tưởng phi vô tưởng xứ (xử), tưởng tri diệt thân xúc thành tựu du. Tuệ kiến (hiện) chư lậu tận đoạn trí, bỉ chư định trung (trúng), thử định thuyết (duyệt, thuế) tối đệ nhất, tối đại, tối thượng, tối thắng, tối diệu. Do như nhân ngưu hữu nhũ, nhân nhũ hữu lạc, nhân lạc hữu sinh tô, nhân sinh tô hữu thục tô, nhân thục tô hữu tô tinh, tô tinh giả thuyết tối đệ nhất, tối đại, tối thượng tối thắng, tối diệu. Như thị bỉ chư định trung, thử định thuyết tối đệ nhất, tối đại, tối thượng, tối thắng, tối diệu, đắc thử định, y thử định, trụ thử định dĩ, bất phục thọ sinh lão bệnh tử khổ, thị thuyết khổ biên. ”</p>
 <p class="viet">“Lại nữa Tỳ-kheo, vượt qua tất cả phi tưởng phi phi tưởng xứ tưởng, nhập tưởng thọ diệt, tự thân tác chứng, thành tựu an trụ, do tuệ kiến đoạn trừ các lậu, chứng đắc tận trí. Trong các định, định này được nói là tối đệ nhất, tối đại, tối thượng, tối diệu. Ví như do bò mà có sữa, do sữa có lạc, do lạc có sanh tô, do sanh tô có thục tô, do thục tô có tinh tô. Tô tinh này được nói là tối đệ nhất, tối đại, tối thượng, tối thắng, tối diệu. Do chứng đắc định này, y nơi định này, trụ ở định này, không còn thọ lãnh sự khổ của sanh, già, bệnh, chết. Đó là tận cùng sự khổ.”</p>
 <span class="kinh-cite">MA 168 - T26 0701b11–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma168/vi/tue_sy" target="_blank" rel="noopener">ma168/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_043" target="_blank" rel="noopener">CBETA T0026_043</a></span>
 </div></div>
@@ -173,4 +168,3 @@ Bậc thứ tám: vượt vô sở hữu xứ, nhập phi tưởng phi phi tư�
 - Hán: Trung A-hàm, T26, quyển 43, kinh số 168: [CBETA T0026_043](https://cbetaonline.dila.edu.tw/zh/T0026_043)
 - Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma168/vi/tue_sy](https://suttacentral.net/ma168/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma168](https://suttacentral.net/ma168)
-- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính ); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
