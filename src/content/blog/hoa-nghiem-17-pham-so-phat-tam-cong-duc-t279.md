@@ -161,7 +161,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giả sử có người đem tất cả đồ sở thích cúng dường chúng sanh trong mười vô số thế giới ở mười phương trọn trăm kiếp, rồi sau đó dạy họ đều tu thập thiện. Cúng dường như vậy trọn trăm ngàn kiếp rồi dạy trụ tứ vô lượng tâm. Cúng dường trọn ức kiếp rồi dạy trụ tứ vô sắc định. Cúng dường trọn trăm ức kiếp rồi dạy trụ quả Tu Ðà Hoàn. Cúng dường trọn ngàn ức kiếp, rồi dạy trụ quả A La Hán. Cúng dường trọn trăm ngàn na do tha ức kiếp, rồi dạy trụ Bích Chi Phật. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0089a13–0089a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Giả sử có người cúng dường chúng sanh trong mười vô số thế giới suốt trăm kiếp, rồi dạy họ tu hành đến chứng quả. Ví dụ được nêu để so sánh với công đức phát tâm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giả sử có người cúng dường chúng sanh trong mười vô số thế giới suốt trăm kiếp, rồi dạy họ tu hành đến chứng quả.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -322,7 +322,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm, có thể biết căn tánh sai biệt của tất cả chúng sanh trong vô số thế giới phương Ðông, niệm niệm biết như vậy trọn vô số kiếp.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090b05–0090b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Vì muốn được những điều như trên mà Bồ Tát phát tâm vô thượng chánh đẳng chánh giác. Tâm Bồ đề bao trùm mọi trí ấy chứ không chỉ một phần.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vì muốn được những điều như trên mà Bồ Tát phát tâm vô thượng chánh đẳng chánh giác.</p>
 
 ### Đoạn 8/37 · quyển 17 · văn xuôi
 
@@ -369,7 +369,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm, có thể biết những phiền não của chúng sanh trong vô số thế giới ở phương Ðông. Lần lượt nới rộng nói đến người thứ mười và chín phương kia, còn có thể biết được ngằn mé. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0090c25–0091a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Vì Bồ Tát phát tâm không chỉ để biết những điều ấy, mà để biết trọn vẹn mọi thế giới, mọi chúng sanh, mọi pháp. Tâm Bồ đề không giới hạn nên công đức không giới hạn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vì Bồ Tát phát tâm không chỉ để biết những điều ấy, mà để biết trọn vẹn mọi thế giới, mọi chúng sanh, mọi pháp.</p>
 
 ### Đoạn 12/37 · quyển 17 · văn xuôi
 
@@ -380,7 +380,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại ví dụ: Giả sử có người trong khoảng một niệm đem các thứ thượng vị ẩm thực, y phục, hoa hương, phan lọng, tăng già lam, cung điện thượng diệu, màn trướng báu, những tòa sư tử trang nghiêm và những diệu bửu cung kính cúng dường vô số chư Phật phương Ðông và những chúng sanh trong vô số thế giới, luôn trọn vô số kiếp và cũng khuyên những chúng sanh đó đồng cúng dường Phật. Ðến khi chư Phật nhập diệt đều xây tháp cao rộng trang nghiêm để thờ xá lợi và hình tượng của Phật trọn vô số kiếp. Chín phương kia cũng đều như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0091a20–0091b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát muốn biết trọn phiền não và chướng phiền não để phát tâm đại bi, cứu hộ, dứt mọi phiền não, khiến trí tánh thanh tịnh. Mục đích của phát tâm là lợi tha.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát muốn biết trọn phiền não và chướng phiền não để phát tâm đại bi, cứu hộ, dứt mọi phiền não, khiến trí tánh thanh tịnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -405,7 +405,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tại sao vậy? Vì Bồ Tát phát tâm chẳng phải chỉ hạn cúng dường bao nhiêu Ðức Phật như vậy, mà chính vì để cúng dường thập phương tam thế tất cả chư Phật. <em>(… còn 13 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0091b02–0091c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_017" target="_blank" rel="noopener">CBETA T0279_017</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdlsgt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên Đế lại đáp công đức ấy chỉ Phật mới biết; Pháp Huệ nói đem so với công đức Bồ Tát sơ phát tâm thì vẫn không bằng. Điệp khúc so sánh nhấn mạnh giá trị của phát tâm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiên Đế lại đáp công đức ấy chỉ Phật mới biết; Pháp Huệ nói đem so với công đức Bồ Tát sơ phát tâm thì vẫn không bằng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

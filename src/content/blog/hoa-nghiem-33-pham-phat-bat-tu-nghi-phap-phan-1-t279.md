@@ -291,7 +291,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nam là tất cả chư Phật đều đầy đủ bình đẳng đại bi, hằng chẳng bỏ lìa tất cả chúng sanh. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0243a04–0243a17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật có mười pháp vào khắp, như thân tịnh diệu vào khắp ba đời. Cảnh giới Phật không bị thời gian hay không gian giới hạn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật có mười pháp vào khắp: thân tịnh diệu vào khắp ba đời, đủ ba thứ tự tại giáo hóa khắp chúng sanh, đủ các đà la ni thọ trì tất cả Phật pháp, đủ bốn biện tài chuyển pháp luân thanh tịnh, đủ đại bi bình đẳng không bỏ chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -383,7 +383,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bảy là đại bi chẳng bỏ tất cả chúng sanh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0243b28–0243c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nếu có chúng sanh chuyên tâm nghĩ nhớ thì Phật hiện trước họ; nếu tâm chúng sanh không loạn thì Phật luôn ở bên. Phật không bỏ người niệm Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nếu có chúng sanh chuyên tâm nghĩ nhớ thì Phật hiện ra trước họ; nếu có chúng sanh tâm chưa điều thuận thì Phật vì họ mà thuyết pháp; ai sanh lòng tin thanh tịnh thì Phật khiến họ được vô lượng căn lành. Chư Phật giáo hóa không mỏi nhàm, đại bi không bỏ chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -426,7 +426,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chín là tất cả chư Phật giáo hóa chúng sanh xong rồi thường thị hiện nhập Vô dư Niết Bàn. <em>(… còn 14 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0243c19–0244a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_046" target="_blank" rel="noopener">CBETA T0279_046</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsdmlc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật nói tất cả pháp thường lìa hẳn mê lầm và luôn đầy đủ đại bi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật đối với tất cả pháp thường lìa hẳn mê lầm, thường đủ đại bi, đủ thập lực, thường chuyển pháp luân, thường vì chúng sanh thị hiện thành chánh giác, giáo hóa xong thì thị hiện nhập Niết Bàn.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

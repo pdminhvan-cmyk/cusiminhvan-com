@@ -96,7 +96,7 @@ Phần này đi lần lượt qua **toàn bộ 3 đoạn kinh** mà bài phụ t
 <p class="viet">Thành Thanh Tịnh Bĩ Ngạn có một xứ tên là Chơn Lân Ðà Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó. <em>(… còn 8 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0241c06–0241c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trong đại hải có xứ tên Trang Nghiêm Quật, từ xưa các chúng Bồ Tát thường ở. Kinh kể nhiều nơi ở cõi Diêm Phù Đề có Bồ Tát trụ, cho thấy Bồ Tát hiện diện gần gũi với nhân gian.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong đại hải có xứ tên Trang Nghiêm Quật, từ xưa các chúng Bồ Tát thường ở. Kinh kể tiếp nhiều nơi khác như Thiện Trụ Căn phía nam Tỳ Xá Ly, Mãn Túc Quật ở thành Ma Độ La, Pháp Tọa ở thành Câu Trân Na, đều là chỗ các chúng Bồ Tát từ xưa thường ở.</p>
 
 ### Đoạn 3/3 · quyển 45 · văn xuôi
 

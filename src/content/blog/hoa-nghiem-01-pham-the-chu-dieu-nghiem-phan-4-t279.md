@@ -127,7 +127,7 @@ Phần này đi lần lượt qua **toàn bộ 56 đoạn kinh** mà bài phụ 
 <p class="viet">Phật xưa tu tập hạnh bồ đề<br>Phước đức trí huệ đều viên mãn<br>Tất cả trí lực trọn đủ đầy<br>Phóng đại quang minh mà xuất thế.<br>Ðại bi vô lượng khắp chúng sanh<br>Như Lai thuở xưa tu thanh tịnh<br>Nên nay hay làm lợi thế gian<br>Trạc Thơ Quang Thần biết rõ được.<br>Nếu người thấy Phật được một lần <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0018b26–0018c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật xưa tu hạnh bồ đề, phước đức trí huệ đều viên mãn, đủ mọi trí lực, phóng đại quang minh mà ra đời. Quả Phật là kết quả của phước và trí cùng tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật xưa tu hạnh bồ đề, phước đức trí huệ đều viên mãn, đủ mọi trí lực, phóng đại quang minh mà ra đời.</p>
 
 ### Đoạn 5/56 · quyển 4 · văn xuôi
 
@@ -157,7 +157,7 @@ Phần này đi lần lượt qua **toàn bộ 56 đoạn kinh** mà bài phụ 
 <p class="viet">Xưa tự tại thắng hạnh rộng vô biên<br>Nay được thần thông cũng vô lượng<br>Rộng mở pháp môn nhiều vô số<br>Ðều khiến chúng sanh được tỏ ngộ.<br>Tướng hảo nghiêm thân khắp thế gian<br>Ánh sáng chưn lông đều thanh tịnh<br>Ðại từ phương tiện bày tất cả<br>Diệu Kế Sơn Thần ngộ môn này.<br>Phật thân hiện khắp vô biên cõi <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0019a03–0019a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: xưa hạnh thù thắng tự tại rộng vô biên, nay được thần thông cũng vô lượng, rộng mở vô số pháp môn khiến chúng sanh đều tỏ ngộ. Nhân rộng thì quả cũng rộng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: xưa hạnh thù thắng tự tại rộng vô biên, nay được thần thông cũng vô lượng, rộng mở vô số pháp môn khiến chúng sanh đều tỏ ngộ.</p>
 
 ### Đoạn 8/56 · quyển 4 · văn xuôi
 
@@ -187,7 +187,7 @@ Phần này đi lần lượt qua **toàn bộ 56 đoạn kinh** mà bài phụ 
 <p class="viet">Như Lai thuở xưa trong mỗi niệm<br>Môn đại từ bi bất khả thuyết<br>Tu hành như vậy không thôi ngừng<br>Nên được bền chắc thân bất hoại.<br>Tam thế chúng sanh và Bồ Tát<br>Tất cả phước đức đã tạo được<br>Ðều hiện chưn lông của Như Lai<br>Phước Nghiêm Ðịa Thần đã được thấy.<br>Tam muội tịch tịnh rất rộng lớn <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0019b09–0019b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Như Lai thuở xưa trong mỗi niệm tu vô số môn đại từ bi không ngừng, nên được thân bền chắc bất hoại. Thân kim cang của Phật đến từ lòng từ bi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Như Lai thuở xưa trong mỗi niệm tu vô số môn đại từ bi không ngừng, nên được thân bền chắc bất hoại.</p>
 
 ### Đoạn 11/56 · quyển 4 · văn xuôi
 
@@ -308,7 +308,7 @@ Phần này đi lần lượt qua **toàn bộ 56 đoạn kinh** mà bài phụ 
 <p class="viet">Tôi nhớ vi trần kiếp về trước<br>Có Phật Diệu Quang hiện xuất thế<br>Thế Tôn nơi Ðức Như Lai kia<br>Phát tâm cúng dường tất cả Phật.<br>Như Lai thân phóng đại quang minh<br>Quang chiếu pháp giới đều đầy khắp<br>Chúng sanh gặp được tâm điều phục<br>Quang Chiếu Phương Thần đã được thấy.<br>Như Lai tiếng tâm khắp các cõi <em>(… còn 41 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0021a17–0021b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: tôi nhớ vô số kiếp về trước có Phật Diệu Quang ra đời; Thế Tôn nơi Đức Như Lai ấy phát tâm cúng dường tất cả Phật. Vị thần nhớ lại khởi điểm tu hành của Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: tôi nhớ vô số kiếp về trước có Phật Diệu Quang ra đời; Thế Tôn nơi Đức Như Lai ấy phát tâm cúng dường tất cả Phật.</p>
 
 ### Đoạn 24/56 · quyển 4 · văn xuôi
 
@@ -604,7 +604,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vô lượng chúng sanh ở trong hội<br>Các môn tin hiểu tâm thanh tịnh<br>Ðều ngộ nhập được trí Như Lai<br>Liễu đạt tất cả trang nghiêm cảnh.<br>Ðều khởi tịnh nguyện tu các hạnh<br>Ðều từng cúng dường vô lượng Phật<br>Thấy thân chân thật của Như Lai<br>Cũng thấy tất cả những thần biến.<br>Hoặc có thấy được Phật pháp thân <em>(… còn 32 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0025c15–0026a12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_005" target="_blank" rel="noopener">CBETA T0279_005</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslmskd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: vô lượng chúng sanh trong hội, các môn tin hiểu, tâm thanh tịnh, đều ngộ nhập trí Như Lai, liễu đạt mọi cảnh trang nghiêm. Phẩm đầu kết bằng lợi ích của đại chúng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: vô lượng chúng sanh trong hội, các môn tin hiểu, tâm thanh tịnh, đều ngộ nhập trí Như Lai, liễu đạt mọi cảnh trang nghiêm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

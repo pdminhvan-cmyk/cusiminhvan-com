@@ -34,7 +34,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet">Lại thấy thế giới Ca Sa Tràng ở phương Bắc, Bất Khả Hoại Kim Cang Như Lai Ðẳng Chánh Giác, đạo tràng chúng hội vây quanh. Kim Cang Dũng Mãnh Bồ Tát làm thượng thủ. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0339b20–0339c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trưởng giả Giải Thoát kể những gì ngài thấy: phương Nam có thế giới Tốc Tật Lực với Phổ Hương Như Lai, phương Tây có thế giới Hương Quang với Tu Di Đăng Vương Như Lai. Mỗi đạo tràng đều có chúng hội vây quanh và một vị Bồ Tát làm thượng thủ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trưởng giả Giải Thoát kể những gì ngài thấy: phương Nam có thế giới Tốc Tật Lực với Phổ Hương Như Lai, phương Tây có thế giới Hương Quang với Tu Di Đăng Vương Như Lai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -58,7 +58,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Nam Tử! phải biết Bồ Tát tu những Phật pháp, tịnh những Phật độ, tích tập diệu hạnh, điều phục chúng sanh, phát đại thệ nguyện, nhập nhứt thiết trí, tự tại du hí bất tư nghì môn giải thoát, được Phật Bồ đề, hiện đại thần thông, qua khắp tất cả mười phương pháp giới, dùng vi tế trí nhập khắp các kiếp, tất cả như vậy đều do tự tâm. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0339c19–0340a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đây là chỗ then chốt của môn giải thoát: ngài biết chư Phật và tâm mình đều như mộng, như ảnh tượng, như huyễn, như vang. Ngài nói thẳng: chư Phật được thấy đều do tự tâm. Cái thấy Phật khắp mười phương không rời tâm người thấy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đây là chỗ then chốt của môn giải thoát: ngài biết chư Phật và tâm mình đều như mộng, như ảnh tượng, như huyễn, như vang. Ngài nói thẳng: chư Phật được thấy đều do tự tâm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -81,7 +81,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Còn như chư đại Bồ Tát được vô ngại trí, trụ vô ngại hạnh, được tam muội "thường thấy tất cả Phật", được tam muội "chẳng trụ Niết Bàn tế", rõ thấu tam muội "Phổ môn cảnh giới". Với những pháp tam thế thảy đều bình đẳng. Hay khéo phân thân khắp tất cả cõi. An trụ nơi cảnh giới bình đẳng của chư Phật. Cảnh giới mười phương đều hiện tiền. Trí huệ quán sát đều thấy biết rõ ràng tất cả. Ở trong thân mình đều hiện tất cả thế giới thành hoại, nhưng đối với thân mình và các thế giới không có tưởng nghĩ là hai.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0340a03–0340a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trưởng giả Giải Thoát nói ngài chỉ nhập xuất được môn giải thoát “Như Lai vô ngại trang nghiêm”. Còn chư đại Bồ Tát được vô ngại trí, được tam muội “thường thấy tất cả Phật”, tam muội “chẳng trụ Niết Bàn tế”, thì vượt xa hơn. Lời khiêm tốn này lặp lại ở mỗi vị thiện tri thức.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trưởng giả Giải Thoát nói ngài chỉ nhập xuất được môn giải thoát “Như Lai vô ngại trang nghiêm”. Còn chư đại Bồ Tát được vô ngại trí, được tam muội “thường thấy tất cả Phật”, tam muội “chẳng trụ Niết Bàn tế”, thì vượt xa hơn.</p>
 
 ### Đoạn 4/17 · quyển 63 · văn xuôi
 
@@ -102,7 +102,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài Ðồng Tử nhất tâm chánh niệm lời dạy của Giải Thoát Trưởng giả, quán sát lời dạy của Trưởng giả. Ghi nhớ môn bất tư nghì Bồ Tát Giải Thoát của Trưởng giả. Tư duy bất tư nghì Bồ Tát trí quang minh của Trưởng giả. Thâm nhập bất tư nghì pháp giới môn của Trưởng giả. Xu hướng bất tư nghì Bồ Tát phổ nhập môn của Trưởng giả. Thấy rõ bất tư nghì Như Lai thần biến của Trưởng giả. Hiểu rõ bất tư nghì phổ nhập Phật độ của Trưởng giả. Phân biệt bất tư nghì Phật lực trang nghiêm của Trưởng giả. Suy gẫm bất tư nghì Bồ Tát tam muội giải thoát cảnh giới phần vị của Trưởng giả. Rõ thấu bất tư nghì thế giới sai biệt cứu cánh vô ngại của Trưởng giả. Tu hành bất tư nghì Bồ Tát kiên cố thâm tâm của Trưởng giả. Phát khởi bất tư nghì Bồ Tát đại nguyện nghiệp của Trưởng giả. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0340a23–0340b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nhất tâm chánh niệm và quán sát lời dạy của Trưởng giả Giải Thoát. Ngài ghi nhớ môn giải thoát, tư duy trí quang minh, thâm nhập pháp giới môn bất tư nghì của Trưởng giả. Lời dạy được nghe xong liền thành công phu tư duy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nhất tâm chánh niệm và quán sát lời dạy của Trưởng giả Giải Thoát. Ngài ghi nhớ môn giải thoát, tư duy trí quang minh, thâm nhập pháp giới môn bất tư nghì của Trưởng giả.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -130,7 +130,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những là làm cho người nghèo được đầy đủ, người bệnh được lành, người nguy được an, người kinh sợ được y tựa, người ưu sầu được sung sướng. Lại dùng phương tiện để khuyến dụ họ, lám cho họ đều bỏ ác làm lành.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0340b10–0340b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Từ đây kinh tả thân Tỳ Kheo Hải Tràng trong tam muội. Từ hai gối ngài xuất hiện trăm ngàn ức Sát Đế Lợi, Bà La Môn, dùng ái ngữ và đồng sự nhiếp hóa chúng sanh, giúp người nghèo được đầy đủ. Mỗi phần thân hiện ra một loại chúng sanh làm lợi ích.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ đây kinh tả thân Tỳ Kheo Hải Tràng trong tam muội. Từ hai gối ngài xuất hiện trăm ngàn ức Sát Đế Lợi, Bà La Môn, dùng ái ngữ và đồng sự nhiếp hóa chúng sanh, giúp người nghèo được đầy đủ.</p>
 
 ### Đoạn 7/17 · quyển 63 · văn xuôi
 
@@ -169,7 +169,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ tướng chữ "vạn" trước ngực xuất hiện vô số trăm ngàn ức A Tu La Vương, thảy đều thị hiện bất tư nghì huyễn lực tự tại, làm chấn động cả trăm thế giới. Tất cả nước biển tự nhiên sôi trào. Tất cả Sơn Vương tự nhiên xung kích. Chư Thiên cung điện đều lay động. Quang minh của chư ma đều bị che khuất. Chúng ma quân đều bị xô dẹp. Khiến khắp chúng sanh bỏ tâm kiêu mạng, trừ tâm sân hại, phá núi phiền não, dứt các pháp ác, thêm lớn pháp vô tránh, hằng hòa lành nhau. Lại dùng huyễn lực khai ngộ chúng sanh, làm cho họ diệt tội ác, sợ sanh tử, khỏi các loài, lìa nhiễm trước. Khiến họ an trụ tâm Vô Thượng Bồ Ðề, khiến họ tu tất cả hạnh Bồ Tát, khiến mạnh các môn Ba la mật, khiến nhập tất cả bực Bồ Tát, khiến quán sát tất cả pháp môn vi diệu, khiến biết tất cả phương tiện của chư Phật. Những việc làm trên đây cùng khắp pháp giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0340c04–0340c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Từ tướng chữ “vạn” trước ngực xuất hiện vô số A Tu La Vương, thị hiện huyễn lực tự tại làm chấn động trăm thế giới. Biển sôi, núi xung kích, cung trời lay động, quang minh của chư ma bị che khuất. Sức mạnh ấy được dùng để chế phục ma, không để hại người.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ tướng chữ “vạn” trước ngực xuất hiện vô số A Tu La Vương, thị hiện huyễn lực tự tại làm chấn động trăm thế giới. Biển sôi, núi xung kích, cung trời lay động, quang minh của chư ma bị che khuất.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -191,7 +191,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ hai vai của Hải Tràng Tỳ Kheo xuất hiện vô số trăm ngàn ức Dạ Xoa Vương, La Sát Vương: những hình mạo, những sắc tướng, hoặc cao hoặc thấp đều đáng kinh sợ. Vô lượng quyến thuộc vây quanh. Chư Vương này thủ hộ tất cả chúng sanh làm lành và các Hiền Thánh chúng hội Bồ Tát, người hướng chánh trụ và người chánh trụ. Hoặc hiện làm thần Chấp Kim Cang thủ hộ chư Phật và chỗ chư Phật ngự. Hoặc khắp thủ hộ thế gian: làm cho người hãi sợ được an ổn. Người tật bệnh được lành. Người khổ não được hết khổ. Người có lỗi lầm thời ăn năn. Người bị tai nạn thời khổ nạn. Lợi ích tất cả chúng sanh như vậy đều làm cho họ bỏ sanh tử luân mà chuyển chánh pháp luân. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0340c23–0341a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Từ hai vai ngài xuất hiện vô số Dạ Xoa Vương, La Sát Vương hình mạo đáng sợ. Nhưng các vua này thủ hộ chúng sanh làm lành, các Hiền Thánh và hội chúng Bồ Tát. Hình tướng đáng sợ mà việc làm là che chở.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ hai vai ngài xuất hiện vô số Dạ Xoa Vương, La Sát Vương hình mạo đáng sợ. Nhưng các vua này thủ hộ chúng sanh làm lành, các Hiền Thánh và hội chúng Bồ Tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -220,7 +220,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ trên mặt của Hải Tràng Tỳ Kheo xuất hiện vô số trăm ngàn ức Chuyển Luân Thánh Vương, thất bửu đầy đủ, bốn đội binh vây quanh, phóng ánh sáng đại xả, mưa vô lượng bửu làm cho người nghèo thiếu đều được no đủ và làm cho họ bỏ hẳn sự trộm cắp. Thể nữ sinh đẹp vô số trăm ngàn đều đem xả thí không tiếc, làm cho họ bỏ hẳn sự tà dâm; làm cho họ sanh lòng từ chẳng giết hại; làm cho họ rốt ráo thường nói lời chân thật, chẳng dối phỉnh, chẳng luận đàm vô ích; làm cho họ nói lời hòa giải vui thuận chẳng làm sự ly gián; làm cho họ nói lời diệu dàng không có thô ác; làm cho họ thường diễn thuyết những nghĩa thậm thâm nhất định minh liễu, chẳng nói lời vô nghĩa trau chuốt. Vì họ mà nói thiểu dục cho họ trừ tham ái lòng không nhơ bợn. Vì họ mà nói đại bi cho họ trừ sân hận tâm ý được thanh tịnh. Vì họ mà nói thật nghĩa khiến họ quán sát tất cả pháp thâm nhập nhơn duyên, khéo rõ đế lý, nhổ gai tà kiến, phá núi nghi hoặc, trừ diệt tất cả chướng ngại. Những việc làm như vậy đều đầy khắp pháp giới.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0341a10–0341a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Từ mặt ngài xuất hiện vô số Chuyển Luân Thánh Vương đủ thất bửu, mưa vô lượng báu cho người nghèo được no đủ, khiến họ bỏ hẳn trộm cắp. Bố thí ở đây vừa cứu thiếu thốn vừa dứt gốc tội lỗi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ mặt ngài xuất hiện vô số Chuyển Luân Thánh Vương đủ thất bửu, mưa vô lượng báu cho người nghèo được no đủ, khiến họ bỏ hẳn trộm cắp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -238,7 +238,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ hai mắt của Hải Tràng tỳ kheo xuất hiện vô số trăm ngàn ức nhật luân chiếu khắp tất cả những đại địa ngục và những ác thú ,đều làm cho họ khỏi khổ. Lại chiếu chặng giữa tất cả thế giới để trừ tăm tối. Lại chiếu chúng sanh mười phương đều làm cho họ bỏ lìa ngu si ế chướng. Nơi quốc độ cấu trược phóng thanh tịnh quang. Cõi nước bạch ngân phóng ánh sáng màu huỳnh kim. Nơi cõi nước huỳnh kim phóng ánh sáng màu bạch ngân. Nơi cõi nước lưu ly phóng ánh sáng màu pha lê. Cõi nước pha lê phóng ánh sáng màu lưu ly. Cõi nước xa cừ phóng ánh sáng màu mã não. Cõi nước mã não phóng ánh sáng màu xa cừ. Cõi nước đế thanh phóng ánh sáng màu nhật tạng ma ni vương. Cõi nước nhật tạng ma ni vương phóng ánh sáng màu đế thanh. Cõi nước xích chơn châu phóng ánh sáng nguyệt quang võng tạng ma ni vương. Cõi nước nguyệt quang võng tạng ma ni vương phóng ánh sáng màu xích chơn châu. Cõi nước một thứ bửu làm thành phóng ánh sáng màu nhiều thứ báu. Cõi nước nhiều thứ báu làm thành phóng ánh sáng màu một thứ báu. Những ánh sáng này chiếu đến tâm rừng rậm của chúng sanh, làm xong vô lượng sự nghiệp của chúng sanh, nghiêm sức tất cả cảnh giới thế gian, làm cho các chúng sanh tâm được mát mẻ rất hoan hỷ. Những sự như vậy sung mãn pháp giới.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0341a23–0341b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Từ hai mắt ngài xuất hiện vô số nhật luân chiếu khắp địa ngục và ác thú cho họ khỏi khổ, chiếu chỗ tăm tối giữa các thế giới, và khiến chúng sanh mười phương lìa ngu si ế chướng. Ánh sáng ở đây vừa là ánh sáng thật, vừa là trí phá si mê.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ hai mắt ngài xuất hiện vô số nhật luân chiếu khắp địa ngục và ác thú cho họ khỏi khổ, chiếu chỗ tăm tối giữa các thế giới, và khiến chúng sanh mười phương lìa ngu si ế chướng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -296,7 +296,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ trên đảnh của Hải Tràng Tỳ Kheo xuất hiện vô số trăm ngàn ức thân Như Lai. Thân đó không ai bằng, đủ các tướng hảo thanh tịnh trang nghiêm, oai quang rực rỡ như tòa núi vàng vô lượng quang minh chiếu khắp mười phương, pháp diệu âm thanh sung mãn pháp giới, thị hiện vô lượng sức thần thông. Vì tất cả thế gian mà mưa pháp vũ: vì chư Bồ Tát ngồi Bồ đề đạo tràng mà mưa pháp vũ bình đẳng biết khắp. Vì chư Bồ Tát ở ngôi quán đảnh mà mưa pháp vũ nhập phổ môn. Vì chư Bồ Tát Pháp Vương Tử vị mà mưa pháp vũ phổ trang nghiêm. Vì chư Bồ Tát đồng tử vị mà mưa pháp vũ kiên cố sơn. Vì chư Bồ Tát bất thối vị mà mưa pháp vũ hải tạng. Vì chư Bồ Tát thành tựu chánh tâm vị mà mưa pháp vũ phổ cảnh giới. Vì chư Bồ Tát phương tiện cụ túc vị mà mưa pháp vũ tự tánh môn. Vì chư Bồ Tát sanh quý vị mà mưa pháp vũ tùy thuận thế gian. Vì chư Bồ Tát tu hành vị mà mưa pháp vũ khắp bi mẫn. Vì chư Bồ Tát tân học mà mưa pháp vũ tích tập tạng. Vì chư Bồ Tát sơ phát tâm mà mưa pháp vũ nhiếp chúng sanh. Vì chư Bồ Tát tín giải mà mưa pháp vũ vô tận cảnh giới khắp hiện tiền. Vì Sắc giới các chúng sanh mà mưa pháp vũ phổ môn. Vì chư Phạm Thiên mà mưa pháp vũ sanh lực. Vì chư ma chúng mà mưa pháp vũ tâm tràng. vì chư Thiên Hóa Lạc mà mưa pháp vũ tịnh niệm. Vì chư Thiên Ðâu Suất ma mưa pháp vũ sanh ý. Vì chư Thiên Dạ Ma mà mưa pháp vũ hoan hỷ. Vì chư Thiên Ðao Lợi mà mưa pháp vũ mau trang nghiêm cõi hư không. Vì chư Dạ Xoa Vương mà mưa pháp vũ hoan hỷ. Vì chư Càn Thát Ba Vương mà mưa pháp vũ kim cang luân. Vì chư A Tu La Vương mà mưa pháp vũ đại cảnh giới. Vì chư Ca Lâu La Vương mà mưa pháp vũ vô biên quang minh. Vì chư Khẩn Na La Vương mà mưa pháp vũ tất cả thế gian trí thù thắng. Vì chư Nhơn Vương mà mưa pháp vũ không say đắm. Vì chư Long Vương mà mưa pháp vũ hoan hỷ tràng. Vì chư Ma Hầu La Già Vương mà mưa pháp vũ bất hưu tức. Vì các chúng sanh địa ngục mà mưa pháp vũ chánh niệm trang nghiêm. Vì các súc sanh mà mưa pháp vũ trí huệ tạng. Vì các chúng sanh cõi Diêm La Vương mà mưa pháp vũ vô úy. Vì các chúng sanh ở xứ ách nạn mà mưa pháp vũ phổ an ủy. Ðều làm cho tất cả chúng sanh được vào chúng hội Hiền Thánh. Những sự như vậy sung mãn pháp giới.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0341c04–0341c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Từ đảnh ngài xuất hiện vô số thân Như Lai đủ tướng hảo, oai quang như núi vàng, quang minh chiếu khắp mười phương, pháp âm sung mãn pháp giới. Thứ tự từ gối lên đảnh đi từ loài người, tiên, thần, vua trời cho đến thân Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Từ đảnh ngài xuất hiện vô số thân Như Lai đủ tướng hảo, oai quang như núi vàng, quang minh chiếu khắp mười phương, pháp âm sung mãn pháp giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -343,7 +343,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nơi tất cả lỗ lông trên thân của Hải Tràng tỳ Kheo, mỗi mỗi đều phóng ra vô số Phật sát vi trần số quang minh võng. Mỗi mỗi quang minh võng đủ vô số sắc tướng, vô số trang nghiêm, vô cảnh giới, vô số sự nghiệp, sung mãn tất cả thế giới mười phương.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0341c22–0342a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Mỗi lỗ lông trên thân ngài đều phóng vô số lưới quang minh, mỗi lưới đủ vô số sắc tướng, trang nghiêm và sự nghiệp, sung mãn mười phương. Đây là cảnh tam muội hiện khắp, không còn giới hạn ở một phần thân nào.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mỗi lỗ lông trên thân ngài đều phóng vô số lưới quang minh, mỗi lưới đủ vô số sắc tướng, trang nghiêm và sự nghiệp, sung mãn mười phương.</p>
 
 ### Đoạn 16/17 · quyển 63 · văn xuôi
 
@@ -352,7 +352,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Thiện Tài đồng tử nhất tâm quán sát Hải Tràng Tỳ Kheo lòng rất khát ngưỡng. Ghi nhớ tam muội giải thoát của Tỳ kheo. Tư duy bất tư nghì Bồ Tát tam muội của Tỳ kheo. Tư duy bất tư nghì phương tiện lợi ích chúng sanh của Tỳ kheo. Tư duy bất tư nghì vô tác dụng phổ trang nghiêm môn của Tỳ kheo. Tư duy trí thanh tịnh trang nghiêm pháp giới của Tỳ kheo. Tư duy trí thọ Phật gia trì của Tỳ kheo. Tư duy sức tự tại xuất sanh Bồ Tát của Tỳ kheo. Tư duy sức đại nguyện kiên cố Bồ Tát của Tỳ kheo. Tư duy sức thêm rộng Bồ Tát hạnh của Tỳ Kheo Hải Tràng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0342a21–0342b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_063" target="_blank" rel="noopener">CBETA T0279_063</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdstgqk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nhất tâm quán sát Tỳ Kheo Hải Tràng, lòng rất khát ngưỡng, ghi nhớ và tư duy tam muội, phương tiện lợi ích chúng sanh của ngài. Kinh kể Thiện Tài lặng quán như vậy trước khi thưa hỏi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nhất tâm quán sát Tỳ Kheo Hải Tràng, lòng rất khát ngưỡng, ghi nhớ và tư duy tam muội, phương tiện lợi ích chúng sanh của ngài.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

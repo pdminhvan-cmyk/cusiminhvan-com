@@ -194,7 +194,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì muốn khiến vị Bồ Tát này tăng tiến, nơi tất cả pháp khéo hay xuất ly, có được nghe pháp liền tự hiểu chẳng do người khác dạy.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085b03–0085b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nên học mười pháp quảng đại: nói một chính là nhiều, nói nhiều chính là một; văn tùy nơi nghĩa. Đây là lý một và nhiều dung thông của Hoa Nghiêm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nên học mười pháp quảng đại: nói một chính là nhiều, nói nhiều chính là một; văn tùy nơi nghĩa.</p>
 
 ### Đoạn 3/24 · quyển 16 · văn xuôi
 
@@ -273,7 +273,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chúng tôi đồng tên Pháp Huệ, quốc độ đồng hiệu Pháp Vân, Như Lai ở các cõi đó đều hiệu Diệu Pháp, Nơi pháp hội của Thế Tôn chúng tôi cũng giảng thuyết thập trụ, câu văn nghĩa lý và chúng hội quyến thuộc cũng đồng như nơi đây, không có tăng giảm. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0085c28–0086a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_016" target="_blank" rel="noopener">CBETA T0279_016</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stdtcqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Như ở thế giới này, mười phương thế giới nơi điện Đế Thích cũng nói pháp thập trụ và hiện thần biến như vậy. Pháp hội Hoa Nghiêm diễn ra đồng thời khắp nơi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như ở thế giới này, mười phương thế giới nơi điện Đế Thích cũng nói pháp thập trụ và hiện thần biến như vậy.</p>
 
 ### Đoạn 7/24 · quyển 16 · văn xuôi
 

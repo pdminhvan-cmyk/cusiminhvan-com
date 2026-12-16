@@ -56,7 +56,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài nghe bất tư nghì vi diệu pháp âm như vậy, thân tâm hoan hỉ nhu nhuyến liền được vô lượng môn tổng trì, vô lượng môn biện tài, các thiền, các nhẫn, các nguyện, các độ, các thông, các minh và các giải thoát các môn tam muội. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0436b04–0436b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nghe có Bồ Tát thủ hộ chánh pháp làm đại pháp sư: hành pháp thí, dựng pháp tràng, thổi pháp loa, đánh pháp cổ, mưa pháp vũ. Các hình ảnh nói việc truyền bá chánh pháp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài nghe có Bồ Tát thủ hộ chánh pháp làm đại pháp sư: hành pháp thí, dựng pháp tràng, thổi pháp loa, đánh pháp cổ, mưa pháp vũ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -90,7 +90,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài lại thấy trong tất cả cột báu phóng lưới đại quang minh ma ni vương, hoặc xanh, hoặc vàng, hoặc đỏ, hoặc trắng, hoặc màu pha lê, hoặc màu thủy tinh, hoặc màu đế thanh, hoặc màu hồng nghệ, hoặc màu vàng diêm phù đàn, hoặc làm thành màu tất cả quang minh. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0436b14–0436b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trong các thế giới ấy có vô số đại Bồ Tát đi đứng làm nhiều sự nghiệp, như khởi đại bi thương xót chúng sanh. Lầu các hiện ra mọi hạnh Bồ Tát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong các thế giới ấy có vô số đại Bồ Tát đi đứng làm nhiều sự nghiệp, như khởi đại bi thương xót chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -122,7 +122,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như là tượng nam, tượng nữ, tượng đồng-nam, tượng đồng-nữ, tượng Thích, Phạm, Hộ Thế, Thiên, Long, Dạ Xoa, Càn Thát Bà, A Tu La, Ca Lâu La, khẩn Na La, Ma Hầu La Già, tượng Thanh Văn, Duyên Giác, Bồ Tát .</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0436b29–0436c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy chuỗi chân châu xuất sanh nước thơm đủ tám công đức, chuỗi lưu ly phóng trăm ngàn quang minh. Đồ trang nghiêm trong lầu các cũng làm Phật sự.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy chuỗi chân châu xuất sanh nước thơm đủ tám công đức, chuỗi lưu ly phóng trăm ngàn quang minh.</p>
 
 ### Đoạn 5/22 · quyển 79 · văn xuôi
 
@@ -149,7 +149,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hoặc bố thí đầu, mắt, tay, chân, môi, lưỡi, răng, nướu, tai, mũi, máu, thịt, da thứa, xương tủy, nhẫn đến móng, tóc. Hoặc bố thí vợ con, thành ấp, tụ lạc, quốc độ, ngôi vua. Làm cho người ở lao ngục thời được ra khỏi, kẻ bị trói buộc thời được cởi mở, người bệnh tật thời được lành, người vào đường tà thời chỉ cho đường chánh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0436c22–0437a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy quang minh nhiều màu: chân kim, bạch ngân, san hô, đế thanh, Tỳ lô giá na bửu. Kinh tả sắc ánh sáng thật cụ thể.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy quang minh nhiều màu: chân kim, bạch ngân, san hô, đế thanh, Tỳ lô giá na bửu.</p>
 
 ### Đoạn 7/22 · quyển 79 · văn xuôi
 
@@ -158,7 +158,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Hoặc thấy Di Lặc Bồ Tát làm lái thuyền đưa qua biển lớn. Hoặc làm mã vương cứu hộ ác nạn. Hoặc làm đại tiên khéo giảng luận. Hoặc làm Luân Vương, khuyên tu thập thiện. Hoặc làm y vương, khéo chữa các bệnh. Hoặc hiếu thuận cha mẹ. Hoặc thân cận thiện hữu. Hoặc làm Thanh Văn, Duyên Giác, Bồ Tát. Hoặc làm Như Lai giáo hóa điều phục tất cả chúng sanh. Hoặc làm pháp sư, phụng hành phật giáo, thọ trì, đọc tụng, tư duy đúng lý. Lập phật tháp, tạo phật-tượng, hoặc mình cúng-dường, hoặc khuyên người cúng, thoa hương, rải hoa, cung kính lễ bái. Những sự như trên thật hành luôn không dứt. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437a03–0437a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy Di Lặc làm người lái thuyền đưa qua biển lớn, làm mã vương cứu nạn, làm đại tiên khéo giảng luận, làm Luân Vương khuyên làm lành. Di Lặc hiện nhiều thân để giáo hóa.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài thấy Di Lặc làm người lái thuyền đưa qua biển lớn, làm mã vương cứu nạn, làm đại tiên khéo giảng luận, làm Luân Vương khuyên làm lành.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -184,7 +184,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó vì được sức ghi nhớ chẳng quên, vì được mắt thanh tịnh thấy mười phương, vì được trí vô ngại khéo quán sát, vì được trí tự tại của Bồ Tát, vì được quảng đại giải của chư Bồ Tát đã nhập trí địa nên Thiện Tài ở trong mỗi vật của tất cả lâu các đều thấy vô lượng cảnh giới bất tư nghì như vậy. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437a22–0437b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Các thiện tri thức hiện ra bảo Thiện Tài: hãy nhìn những sự bất tư nghì của Bồ Tát Di Lặc, chớ nhàm mỏi. Thiện Tài được khích lệ quan sát cho trọn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Các thiện tri thức hiện ra bảo Thiện Tài: hãy nhìn những sự bất tư nghì của Bồ Tát Di Lặc, chớ nhàm mỏi.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -201,7 +201,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Người làm lành thời thấy cung điện trời, vô lượng thiên chúng, thiên nữ y phục trang nghiêm, cung điện viên lâm đều đẹp tốt. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437b04–0437b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Như người sắp mạng chung thấy tướng thọ báo theo nghiệp: người ác nghiệp thấy cảnh khổ địa ngục, ngạ quỷ, súc sanh. Ví dụ này giải thích cảnh trong lầu các do nhân duyên mà hiện.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như người sắp mạng chung thấy tướng thọ báo theo nghiệp: người ác nghiệp thấy cảnh khổ địa ngục, ngạ quỷ, súc sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -224,7 +224,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cũng vậy trong lâu các nầy, Thiện Tài thấy khắp tất cả cảnh giới trang nghiêm, nhiều thứ sai khác chẳng tạp loạn nhau. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437b16–0437b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Như người bị rồng nhiếp trì, tự cho mình là rồng vào Long Cung, thời gian ngắn mà tưởng đã qua nhiều ngày tháng năm. Thời gian trong cảnh giới ấy không giống thời gian thường.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như người bị rồng nhiếp trì, tự cho mình là rồng vào Long Cung, thời gian ngắn mà tưởng đã qua nhiều ngày tháng năm.</p>
 
 ### Đoạn 11/22 · quyển 79 · văn xuôi
 
@@ -237,7 +237,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như nhà ảo thuật, dùng ảo lực hiện những ảo sự. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437b25–0437c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài vào lầu các thấy mọi cảnh giới hiện rõ, như người trên không thấy thành Càn Thát Bà đủ trang nghiêm. Thành Càn Thát Bà là ví dụ quen thuộc cho cảnh như huyễn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài vào lầu các thấy mọi cảnh giới hiện rõ, như người trên không thấy thành Càn Thát Bà đủ trang nghiêm.</p>
 
 ### Đoạn 12/22 · quyển 79 · văn xuôi
 
@@ -249,7 +249,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! ngươi ở trong giải thoát tự tại bất tư nghì của Bồ Tát thọ những hỉ lạc tam muội của Bồ Tát, có thể thấy cung điện trang nghiêm của Bồ Tát thần lực gia trì, của trợ đạo lưu xuất của nguyện trí hiễn hiện. Ngươi thấy Bồ tát hạnh, nghe Bồ tát pháp, biết Bồ tát đức, rõ Như Lai nguyện. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437c06–0437c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc bảo Thiện Tài đứng dậy: pháp tánh như vậy; đó là tướng của trí Bồ Tát do nhân duyên tụ tập mà hiện, tự tánh như huyễn. Cảnh vừa thấy không có thật thể riêng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc bảo Thiện Tài đứng dậy: pháp tánh như vậy; đó là tướng của trí Bồ Tát do nhân duyên tụ tập mà hiện, tự tánh như huyễn.</p>
 
 ### Đoạn 13/22 · quyển 79 · văn xuôi
 
@@ -279,7 +279,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cũng vậy, sự trang nghiêm nầy không từ đâu lại, cũng không chỗ đi. Dầu không lại không đi, nhưng do quen tập sức huyễn trí bất tư nghì và do sức đại nguyện thuở xưa mà hiển hiện như vậy. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0437c27–0438a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Cảnh giới ấy chẳng thể nghĩ bàn; những sự trang nghiêm trong lầu các chẳng ở trong, chẳng ở ngoài. Không thể định vị cảnh giới bằng trong ngoài.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cảnh giới ấy chẳng thể nghĩ bàn; những sự trang nghiêm trong lầu các chẳng ở trong, chẳng ở ngoài.</p>
 
 ### Đoạn 15/22 · quyển 79 · văn xuôi
 
@@ -294,7 +294,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Từ chỗ phương tiện trí huệ mà đến, vì tùy thuận tất cả chúng sanh. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0438a14–0438a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói Bồ Tát từ chỗ đại từ mà đến vì muốn cứu hộ chúng sanh, từ chỗ tịnh giới mà đến vì tùy sở thích mà thọ sanh, từ chỗ đại nguyện mà đến vì sức nguyện. Đó là “chỗ đến” thật của Bồ Tát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói Bồ Tát từ chỗ đại từ mà đến vì muốn cứu hộ chúng sanh, từ chỗ tịnh giới mà đến vì tùy sở thích mà thọ sanh, từ chỗ đại nguyện mà đến vì sức nguyện.</p>
 
 ### Đoạn 16/22 · quyển 79 · văn xuôi
 
@@ -311,7 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại bi là sanh xứ của Bồ Tát, vì là nhà sanh tứ nhiếp pháp. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0438a26–0438b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi sanh xứ của Bồ Tát. Di Lặc nói có mười sanh xứ, trước hết tâm Bồ đề là sanh xứ của Bồ Tát. Bồ Tát sanh từ pháp chứ không chỉ từ cha mẹ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi sanh xứ của Bồ Tát. Di Lặc nói có mười sanh xứ, trước hết tâm Bồ đề là sanh xứ của Bồ Tát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -357,7 +357,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Thân ta sanh khắp tất cả pháp giới, đồng sắc tướng sai biệt với tất cả chúng sanh, đồng ngôn âm sai khác với tất cả chúng sanh, đồng những danh hiệu với tất cả chúng sanh, đồng những cử chỉ sở thích của tất cả chúng sanh để tùy thuận thế gian giáo hóa điều phục, thị hiện thọ sanh đồng với tất cả chúng sanh thanh tịnh, những sự nghiệp làm ra đồng với tất cả phàm phu chúng sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0438b24–0438c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói thân ngài sanh khắp pháp giới, đồng sắc tướng sai biệt, đồng ngôn âm sai khác với chúng sanh. Ngài hòa vào mọi loài để giáo hóa.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói thân ngài sanh khắp pháp giới, đồng sắc tướng sai biệt, đồng ngôn âm sai khác với chúng sanh.</p>
 
 ### Đoạn 19/22 · quyển 79 · văn xuôi
 
@@ -403,7 +403,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Văn Thù Sư Lợi đều được rốt ráo tất cả xứ.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0439a15–0439a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_079" target="_blank" rel="noopener">CBETA T0279_079</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài khuyên Thiện Tài trở lại chỗ Văn Thù chớ nhàm mỏi, vì trước kia Thiện Tài được thấy các thiện tri thức là nhờ sức của Văn Thù. Hành trình quay về điểm khởi đầu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài khuyên Thiện Tài trở lại chỗ Văn Thù chớ nhàm mỏi, vì trước kia Thiện Tài được thấy các thiện tri thức là nhờ sức của Văn Thù.</p>
 
 ### Đoạn 22/22 · quyển 79 · văn xuôi
 

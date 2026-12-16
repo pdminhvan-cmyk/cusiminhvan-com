@@ -169,7 +169,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát trụ vô thể tánh thần thông, vô tác thần thông, bình đẳng thần thông, quảng đại thần thông, vô lượng thần thông, vô y thần thông, tùy niệm thần thông, khởi thần thông, bất khởi thần thông, bất thối thần thông, bất đoạn thần thông, bất hoại thần thông, tăng trưởng thần thông, tùy nghệ thần thông.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0230b29–0230c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Như phương đông, chín phương khác cũng vậy, Bồ Tát nghe rõ mọi âm thanh mà không bị âm thanh lôi kéo. Đây là thông thứ năm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như phương đông, chín phương khác cũng vậy; đó là thông thứ năm, thiên nhĩ thanh tịnh vô ngại. Tiếp theo Bồ Tát trụ các thần thông vô thể tánh, vô tác, bình đẳng, quảng đại, vô lượng, vô y, tùy niệm, bất thối, bất đoạn, bất hoại.</p>
 
 ### Đoạn 6/11 · quyển 44 · văn xuôi
 
@@ -178,7 +178,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát nầy nghe danh hiệu chư Phật trong tất cả thế giới rất xa. Những là vô số thế giới, vô lượng thế giới, nhẫn đến danh hiệu chư Phật trong bất khả thuyết bất khả thuyết Phật sát vi trần số thế giới. Nghe danh hiệu chư Phật xong thời tự thấy thân mình ở chỗ chư Phật đó. Các thế giới đó hoặc ngửa hoặc úp, những hình trạng khác, những sai biệt, vô biên vô ngại các thứ cõi nước, các thứ thời kiếp, vô lượng công đức đều trang nghiêm khác nhau. Chư Phật Như Lai đó xuất hiện trong ấy, thị hiện thần biến, xưng dương danh hiệu, vô lượng vô số riêng khác chẳng đồng. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0230c14–0231a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nghe danh hiệu chư Phật trong các thế giới rất xa và có thể đến chỗ các Ngài mà thân không di động. Đây là thần thông đến khắp các cõi Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nghe danh hiệu chư Phật trong vô số thế giới rất xa, nghe xong liền tự thấy thân mình ở chỗ chư Phật ấy. Các thế giới ấy hoặc ngửa hoặc úp, hình trạng sai khác vô biên, Bồ Tát đều đến được mà không chướng ngại.</p>
 
 ### Đoạn 7/11 · quyển 44 · văn xuôi
 
@@ -377,7 +377,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðại Bồ Tát nầy chẳng lấy thế tục đế, chẳng trụ đệ nhứt nghĩa, chẳng phân biệt các pháp, chẳng kiến lập văn tự, tùy thuận tánh tịch diệt, chẳng bỏ tất cả nguyện, thấy nghĩa biết pháp, bủa mây pháp, xối mưa pháp. Dầu biết thiệt tướng không thể nói phô, mà dùng phương tiện vô tận biện tài, theo pháp theo nghĩa thứ đệ diễn thuyết. Bởi với các pháp, ngôn từ biện thuyết đều được thiện xảo, đại từ đại bi đều đã thanh tịnh. Có thể ở trong tất cả pháp rời văn tự mà xuất sanh văn tự, cùng pháp, cùng nghĩa tùy thuận chẳng trái, mà nói các pháp đều từ duyên khởi. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0231c03–0231c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát không chấp thủ tác ý, không trụ đệ nhất nghĩa, không phân biệt các pháp, không lập văn tự mà vẫn tùy thuận chúng sanh để nói pháp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát không chấp lấy thế tục đế, không trụ đệ nhất nghĩa, không phân biệt các pháp, không lập văn tự, tùy thuận tánh tịch diệt mà không bỏ các nguyện. Dù biết thật tướng không thể nói, Ngài vẫn dùng phương tiện và biện tài vô tận, theo pháp theo nghĩa mà lần lượt diễn nói.</p>
 
 ### Đoạn 10/11 · quyển 44 · văn xuôi
 
@@ -415,7 +415,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát trụ nơi mười thứ thần thông như vậy, tất cả trời người không nghĩ bàn được, tất cả chúng sanh chẳng nghĩ bàn được tất cả Thanh Văn Ðộc Giác và chúng Bồ Tát khác cũng đều chẳng nghĩ bàn được. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0232a25–0232b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Vì lợi ích chúng sanh, thần thông biến hóa không ngừng mà nơi tam muội vẫn tịch nhiên bất động. Đây là đặc điểm của mười thông: dụng khắp mà thể vẫn lặng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Vì lợi ích chúng sanh, thần thông biến hóa không ngừng mà nơi tam muội vẫn tịch nhiên bất động, như ánh sáng mặt trời chiếu hiện tất cả. Bồ Tát trụ mười thần thông này thì trời, người, Thanh Văn, Độc Giác và các Bồ Tát khác đều không thể nghĩ bàn được.</p>
 
 <!-- VIETLAI:END -->
 

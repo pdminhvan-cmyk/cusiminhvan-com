@@ -219,7 +219,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ở thế giới Nhiếp Thủ, về khổ diệt đạo thánh đế, hoặc gọi là ly ngôn, là vô tránh, là giáo đạo, là thiện hồi hướng, là đại thiện xảo, là sai biệt phương tiện, là như hư không, là tịch tịnh hạnh, là thắng trí, là năng liễu nghĩa. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0061b01–0061b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Nhiếp Thủ, khổ tập thánh đế được gọi là tham trước, là ác thành biện, là quá ác, là tốc tật. Tham trước là gốc của khổ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ở thế giới Nhiếp Thủ, khổ tập thánh đế được gọi là tham trước, là ác thành biện, là quá ác, là tốc tật.</p>
 
 ### Đoạn 8/13 · quyển 12 · văn xuôi
 

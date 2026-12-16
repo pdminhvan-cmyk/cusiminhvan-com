@@ -187,7 +187,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật Tử! Như đức Nguyệt Trí Như Lai ở Minh Cảnh thế giới, thường có tứ chúng ở các thế giới khác hóa hiện thân họ đến nghe pháp. Như Lai này rộng vì họ mà diễn thuyết những sự bổn sanh, chưa từng có một niệm gián đoạn. Nếu có chúng sanh nào nghe danh hiệu Nguyệt Trí Phật, thời được sanh về thế giới của Phật đó. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257a24–0257b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh thấy lọng ấy thì gieo được căn lành bằng một vị chuyển luân vương. Công đức thấy và cúng dường được nói rằng không cùng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chúng sanh nào thấy lọng ấy thì gieo được căn lành của một vị Chuyển Luân Vương kim võng thanh tịnh, nhiều như cát một sông Hằng. Bồ Tát trụ ngôi Chuyển Luân Vương này giáo hóa chúng sanh trong vô số thế giới, như đức Nguyệt Trí Như Lai ở thế giới Minh Cảnh, ai nghe danh hiệu thì được sanh về cõi ấy.</p>
 
 ### Đoạn 8/10 · quyển 48 · văn xuôi
 
@@ -196,7 +196,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật Tử! Giả sử có người đem ức na do tha Phật sát nghiền làm vi trần, một vi trần là một cõi, lại đem vi trần số Phật sát đó nghiền làm vi trần. Những vi trần này đều để trên bàn tay tả, cầm đi qua phương Ðông khỏi ngần ấy vi trần số thế giới mới bỏ xuống một vi trần, đi mãi đến hết số vi trần ấy, chín phương kia cũng như vậy. Mười phương tất cả những thế giới như vậy, hoặc dính vi trần hoặc chẳng dính đều đem hiệp làm một Phật độ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257b10–0257b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phật dùng ví dụ nghiền vô số cõi Phật làm vi trần để nói công đức không thể tính đếm của quang minh tùy hảo.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phật dùng ví dụ nghiền vô số cõi Phật làm vi trần, mỗi lần đi qua ngần ấy thế giới mới bỏ một hạt, rồi gom tất cả thế giới ấy làm một cõi Phật, và hỏi Bửu Thủ cõi ấy có nghĩ bàn được chăng. Bửu Thủ thưa cõi ấy rộng lớn vô lượng, không thể nghĩ bàn.</p>
 
 ### Đoạn 9/10 · quyển 48 · văn xuôi
 
@@ -206,7 +206,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Bửu Thủ! Giả sử lại có người đem ngàn ức Phật sát vi trần số Phật độ rộng lớn như trên đã nói nghiền làm vi trần, rồi đem vi trần này y theo ví dụ trước mỗi mỗi bỏ xuống nhẫn đến hiệp làm một Phật độ. Lại nghiền làm vi trần. Thứ đệ như vậy lần lượt đến tám mươi lần. Tất cả Phật độ quảng đại như vậy có bao nhiêu vi trần, nhục nhãn thanh tịnh nghiệp báo của Bồ Tát, trong một niệm đều có thể thấy rõ. Cũng thấy trăm ức Phật sát rộng lớn vi trần số Phật như gương pha lê trong sạch sáng suốt chiếu mười phương Phật sát vi trần số thế giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0257b20–0257c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_048" target="_blank" rel="noopener">CBETA T0279_048</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtkcks_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật xác nhận với Bửu Thủ Bồ Tát: thiện nam tử, thiện nữ nhân nghe ví dụ này mà sanh lòng tin hiểu thì công đức còn hơn những số lượng vừa nói.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đức Phật xác nhận: thiện nam tử, thiện nữ nhân nào nghe ví dụ này mà sanh lòng tin, Phật thọ ký người ấy quyết định sẽ thành Vô Thượng Chánh Đẳng Chánh Giác. Rồi Phật lại nêu ví dụ nghiền cõi Phật lần lượt đến tám mươi lần để nói số vi trần ấy.</p>
 
 ### Đoạn 10/10 · quyển 48 · văn xuôi
 

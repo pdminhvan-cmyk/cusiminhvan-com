@@ -193,7 +193,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Phổ Ðức Tịnh Quang Thần thừa oai lực của Phật quan sát khắp tất cả chúng Chủ Dạ Thần mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0014b01–0014b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Đức Tịnh Quang Thần nương oai lực Phật quán sát chúng Chủ Dạ Thần rồi nói kệ. Vị này sẽ là một thiện tri thức trong phẩm Nhập Pháp Giới.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Đức Tịnh Quang Thần nương oai lực Phật quán sát chúng Chủ Dạ Thần rồi nói kệ.</p>
 
 ### Đoạn 4/30 · quyển 3 · văn xuôi
 
@@ -263,7 +263,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Như Lai mắt rộng lớn<br>Như hư không thanh tịnh<br>Thấy khắp các chúng sanh<br>Tất cả đều tỏ rõ.<br>Thân Phật rất sáng chói<br>Chiếu khắp mười phương cõi<br>Mọi nơi đều hiện tiền<br>Phổ Du Thần xem thấy.<br>Thân Phật như hư không<br>Vô sanh vô sở thủ<br>Vô tánh vô khả đắc<br>Cát Tường Thần rõ thấu.<br>Phật từ vô lượng kiếp <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0015b08–0015b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mắt Như Lai rộng lớn như hư không thanh tịnh, thấy rõ mọi chúng sanh; thân Phật sáng chói chiếu khắp mười phương. Hình ảnh hư không hợp với vị thần hư không.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: mắt Như Lai rộng lớn như hư không thanh tịnh, thấy rõ mọi chúng sanh; thân Phật sáng chói chiếu khắp mười phương.</p>
 
 ### Đoạn 12/30 · quyển 3 · văn xuôi
 
@@ -289,7 +289,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Tất cả Phật Pháp rất sâu rộng<br>Phương tiện vô ngại khắp vào được<br>Phật thường xuất hiện khắp thế gian<br>Không tướng, không hình, không ảnh tượng.<br>Ông xemnl thuở xa xưa<br>Một niệm cúng dường vô lượng Phật<br>Như vậy dũng mãnh hạnh bồ đề<br>Phổ Hiện Dũng Nghiệp được tỏ ngộ.<br>Như Lai cứu thế bất tư nghì <em>(… còn 43 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0015c21–0016a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật pháp rất sâu rộng, phương tiện vô ngại vào được khắp nơi; Phật thường xuất hiện khắp thế gian mà không tướng, không hình. Như gió, Phật có mặt mà không thấy hình.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật pháp rất sâu rộng, phương tiện vô ngại vào được khắp nơi; Phật thường xuất hiện khắp thế gian mà không tướng, không hình.</p>
 
 ### Đoạn 15/30 · quyển 4 · văn xuôi
 
@@ -380,7 +380,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Phổ Sanh Hoan Hỷ Thần được giải thoát môn tu hành đầy đủ bố thí khiến tất cả chúng sanh lìa hẳn bỏn sẻn. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0017a11–0017a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_004" target="_blank" rel="noopener">CBETA T0279_004</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qslccsg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ly Trần Tịnh Nhãn Thần được môn giải thoát dùng phương tiện đại bi rửa sạch trần cấu phiền não của chúng sanh. Tên thần và chỗ chứng tương ứng với nhau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ly Trần Tịnh Nhãn Thần được môn giải thoát dùng phương tiện đại bi rửa sạch trần cấu phiền não của chúng sanh.</p>
 
 ### Đoạn 24/30 · quyển 4 · văn xuôi
 

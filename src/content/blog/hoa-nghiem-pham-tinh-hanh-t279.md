@@ -464,7 +464,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thọ Hòa Thượng dạy, nên nguyện chúng sanh, vào trí vô sanh, đến chỗ vô y. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0070a29–0070b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_014" target="_blank" rel="noopener">CBETA T0279_014</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ba lời tự quy y Phật, Pháp, Tăng là những nguyện quen thuộc nhất của phẩm này: nguyện thể theo đạo lớn, sâu vào kinh tạng trí huệ như biển, thống lý đại chúng hết thảy không ngại. Tiếp theo là nguyện khi thọ học giới, khi vào nhà, khi trải tòa ngồi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ba lời tự quy y Phật, Pháp, Tăng là những nguyện quen thuộc nhất của phẩm này: nguyện chúng sanh nối thạnh giống Phật, phát tâm vô thượng; sâu vào kinh tạng, trí tuệ như biển; thống lý đại chúng, tất cả vô ngại. Tiếp theo là nguyện khi thọ học giới, khi nhận lời dạy của A Xà Lê và Hòa Thượng.</p>
 
 ### Đoạn 6/17 · quyển 14 · văn xuôi
 

@@ -164,7 +164,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại Bồ Tát nầy lại được mười thứ pháp ấn, để ấn tất cả pháp: một là đồng thiện căn bình đẳng với tam thế chư Phật, hai là đồng được trí huệ pháp thân vô biên tế với chư Phật, ba là đồng chư Như Lai trụ pháp bất nhị, bốn là đồng chư Như Lai quan sát tam thế vô lượng cảnh giới thẩy đều bình đẳng, năm là đồng chư Như Lai được liễu đạt pháp giới vô ngại cảnh giới, sáu là đồng chư Như Lai thành tựu thập lực thật là vô ngại, bảy là đồng chư Như Lai tuyệt hẳn hai hạnh, trụ pháp vô tránh, tám là đồng chư Như Lai giáo hóa chúng sanh hằng chẳng thôi nghỉ, chín là đồng chư Như Lai ở trong trí thiện xảo nghĩa thiện xảo hay khéo quan sát, mười là đồng chư Như Lai cùng với tất cả Phật bình đẳng không hai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0217c28–0218a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_041" target="_blank" rel="noopener">CBETA T0279_041</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmgstm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát được mười thứ pháp ấn, ấn chứng tất cả pháp, như đồng căn lành bình đẳng với chư Phật ba đời. Pháp ấn bảo đảm sự tu của Bồ Tát không lệch khỏi Phật đạo.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát được mười thứ pháp ấn để ấn tất cả pháp, như đồng căn lành bình đẳng với chư Phật ba đời, đồng chư Phật được pháp thân trí tuệ không ngằn mé, đồng chư Như Lai trụ pháp không hai.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -430,7 +430,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Cũng vậy, đại Bồ Tát trụ nơi tam muội nầy, trong đồng nhập định trong dị khởi, trong dị nhập định trong đồng khởi. <em>(… còn 15 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0220a12–0220c18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ví như nhà huyễn thuật trì chú thành thục hiện được nhiều hình tượng; chú khác huyễn mà làm ra huyễn. Tam muội của Bồ Tát cũng hiện vô số cảnh mà tự thể không đổi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ví như nhà huyễn thuật trì chú thành thục, hiện được nhiều hình tướng; chú khác với huyễn mà làm ra huyễn, chú chỉ là âm thanh mà hiện ra sắc, thanh, hương, vị, xúc cho các thức biết. Bồ Tát trụ tam muội này cũng vậy: trong đồng nhập định, trong dị khởi định; trong dị nhập định, trong đồng khởi định.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

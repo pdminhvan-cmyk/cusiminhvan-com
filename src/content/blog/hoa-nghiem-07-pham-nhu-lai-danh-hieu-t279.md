@@ -160,7 +160,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Sau khi Ðức Phật hiện thần thông, phương đông, quá mười Phật sát vi trần số thế giới, có thế giới hiệu Kim Sắc, Phật hiệu Bất Ðộng Trí, nơi đó có Bồ Tát tên Văn Thù Sư Lợi, cùng mười Phật sát vi trần số Bồ Tát đồng đến đây lễ Phật, rồi hóa hiện tòa liên hoa tạng sư tử ở phía đông mà ngồi kiết già trên đó. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0058a18–0058c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thế Tôn biết tâm niệm chư Bồ Tát, tùy từng loại mà hiện thần thông. Phật đáp bằng thị hiện trước khi có lời giảng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thế Tôn biết tâm niệm chư Bồ Tát, tùy từng loại mà hiện thần thông.</p>
 
 ### Đoạn 4/15 · quyển 12 · văn xuôi
 
@@ -172,7 +172,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Tất cả chư Phật trong mười phương biết rằng chúng sanh ưa thích không đồng, nên tùy chỗ thích nghi mà thuyết pháp điều phục họ, nhẫn đến khắp pháp giới, hư không giới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0058c03–0058c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_012" target="_blank" rel="noopener">CBETA T0279_012</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsspcql_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Văn Thù Sư Lợi nương oai lực Phật quán sát chúng hội và nói: chư Bồ Tát này rất hy hữu. Từ hội này, Văn Thù là vị chủ giảng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Văn Thù Sư Lợi nương oai lực Phật quán sát chúng hội và nói: chư Bồ Tát này rất hy hữu.</p>
 
 ### Đoạn 5/15 · quyển 12 · văn xuôi
 

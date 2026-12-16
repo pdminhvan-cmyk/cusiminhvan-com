@@ -251,7 +251,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Tam muội nầy tên là quá khứ thanh tịnh tạng. Trong một niệm có thể nhập trăm kiếp, có thể nhập ngàn kiếp, có thể nhập trăm ngàn kiếp, có thể nhập trăm ngàn ức na do tha kiếp, có thể nhập vô số kiếp, có thể nhập vô lượng kiếp, có thể nhập vô biên kiếp, có thể nhập vô đẳng kiếp, có thể nhập bất khả sổ kiếp, có thể nhập bất khả xưng kiếp, có thể nhập bất khả tư kiếp, có thể nhập bất khả lượng kiếp, có thể nhập bất khả thuyết kiếp, có thể nhập bất khả thuyết bất khả thuyết kiếp. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0215c07–0216a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_041" target="_blank" rel="noopener">CBETA T0279_041</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmgstm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ trí biết vô biên, Bồ Tát biết chư Phật, các cõi và các pháp thời quá khứ. Các tam muội tiếp theo mở rộng sự biết ấy ra khắp ba đời.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ được trí biết thứ lớp vô biên, Bồ Tát biết chư Phật, các cõi, pháp môn, các kiếp, các tâm, chúng sanh và phiền não thời quá khứ. Tam muội này tên là Quá Khứ Thanh Tịnh Tạng; trong một niệm có thể nhập trăm kiếp, ngàn kiếp cho đến vô số kiếp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -397,7 +397,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát đã trụ tam muội nầy rồi thời khéo hay trụ bất khả thuyết bất khả thuyết kiếp, khéo hay trụ bất khả thuyết bất khả thuyết cõi, khéo hay biết bất khả thuyết bất khả thuyết các loài chúng sanh, khéo hay biết bất khả thuyết bất khả thuyết tướng khác nhau của chúng sanh, khéo hay biết bất khả thuyết bất khả thuyết nghiệp báo đồng dị, khéo hay biết bất khả thuyết bất khả thuyết những căn tinh tấn tập khí tiếp nối các hạnh sai biệt, khéo hay biết bất khả thuyết bất khả thuyết vô lượng nhiễm tịnh các thứ tư duy, khéo hay biết bất khả thuyết bất khả thuyết các loại pháp nghĩa vô lượng văn tự ngôn từ diễn thuyết, khéo hay biết bất khả thuyết bất khả thuyết chư Phật xuất thế chủng tộc thời tiết hiện tướng thuyết pháp thi vi Phật sự nhập Niết Bàn, khéo hay biết bất khả thuyết bất khả thuyết vô biên môn trí huệ, khéo hay biết bất khả thuyết bất khả thuyết tất cả thần thông vô lượng biến hiện. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0216b19–0216c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_041" target="_blank" rel="noopener">CBETA T0279_041</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmgstm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ sức tinh tấn nên Bồ Tát tu hành không ngừng nghỉ; nhờ sức thiện hữu nên khiến vô biên chúng sanh được thanh tịnh. Các sức gia trì ấy nuôi giữ hạnh Bồ Tát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ nhập sức trí gia trì nên Bồ Tát tu hạnh Bồ Tát không ngừng nghỉ; nhờ nhập sức thiện hữu gia trì nên khiến vô biên chúng sanh được thanh tịnh; nhờ nhập sức pháp gia trì nên dùng trí phương tiện vô ngại biết tự tánh các pháp vốn thanh tịnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

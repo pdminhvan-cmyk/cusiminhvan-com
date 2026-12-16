@@ -146,7 +146,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì được tam muội này thời tất nhiên như vậy, vì bổn nguyện phát khởi, vì thâm tâm thiện tịnh, vì trí luân thiện tịnh, vì khéo chứa nhóm trợ đạo, vì khéo tu sửa công hạnh, vì nhớ vô lượng pháp khí, vì biết tín giải thanh tịnh, vì được tổng trì không lầm lộn, vì khéo ấn khả với pháp giới trí ấn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0179b03–0179b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn này giải thích vì sao Bồ-tát được gia hộ: được tam muội ấy thì tự nhiên như vậy, lại do bổn nguyện, thâm tâm thanh tịnh, khéo chứa nhóm trợ đạo và tu sửa công hạnh. Mỗi lý do đều được kinh kể ra theo lối liệt kê nối nhau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn này giải thích vì sao Bồ-tát được gia hộ: được tam muội ấy thì tự nhiên như vậy, lại do bổn nguyện, thâm tâm thanh tịnh, khéo chứa nhóm trợ đạo và tu sửa công hạnh.</p>
 
 ### Đoạn 4/14 · quyển 34 · văn xuôi
 

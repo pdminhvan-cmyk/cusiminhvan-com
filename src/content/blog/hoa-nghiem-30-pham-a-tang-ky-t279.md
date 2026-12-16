@@ -146,7 +146,7 @@ Phần này đi lần lượt qua **toàn bộ 24 đoạn kinh** mà bài phụ 
 <p class="viet">Phật bảo Tâm Vương Bồ Tát: "Lành thay! Lành thay! Nầy Thiện Nam Tử! Nay ngươi muốn cho các thế gian nhập vào nghĩa số lượng của Phật đã biết mà hỏi Ðức Như Lai Ứng Ðẳng Chánh Giác. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0237b04–0237b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tâm Vương Bồ Tát bạch Phật về các con số a tăng kỳ, vô lượng, vô biên, bất khả thuyết. Đức Phật lần lượt nói các đơn vị đếm, mỗi đơn vị là bình phương của đơn vị trước, cho đến bất khả thuyết bất khả thuyết chuyển. Các con số ấy được dùng để gợi tả công đức và cảnh giới Phổ Hiền vượt mọi đo lường.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tâm Vương Bồ Tát bạch Phật về các con số a tăng kỳ, vô lượng, vô biên cho đến bất khả thuyết bất khả thuyết. Đức Phật khen lời hỏi, rồi lần lượt nói các đơn vị đếm, mỗi đơn vị là bình phương của đơn vị trước, cho đến bất khả thuyết bất khả thuyết chuyển.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -297,7 +297,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Phật tử! Mười phương chúng ta tám mươi bất khả thuyết trăm ngàn ức na do tha Phật sát vi trần số chư Phật đồng hiệu Phổ Hiền đều nói pháp này. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0278a28–0278b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Mười phương vô số thế giới chấn động, mưa hoa, và vô số Bồ Tát từ các phương đến.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bấy giờ mười phương, ngoài vô số thế giới, có vô số Như Lai đồng hiệu Phổ Hiền hiện ra trước Phổ Hiền Bồ Tát, khen rằng: lành thay Phật tử, ông đã thừa oai lực Phật, tùy thuận pháp tánh mà diễn nói pháp Như Lai xuất hiện bất tư nghì.</p>
 
 ### Đoạn 10/12 · quyển 52 · văn xuôi
 

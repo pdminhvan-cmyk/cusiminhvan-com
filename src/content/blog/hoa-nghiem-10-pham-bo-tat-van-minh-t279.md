@@ -229,7 +229,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tài Thủ Bồ Tát nói kệ đáp rằng:<br>Ðây là cảnh của bực<br>Ða Văn thích tịch diệt,<br>Nay tôi vì ngài đáp<br>Xin ngài chú ý nghe.<br>Phân biệt quán nội thân<br>Trong đây gì là ta?<br>Nếu hiểu được như vậy<br>Thời biết ta không.<br>Thân này là giả tạo<br>Chỗ trụ không nơi chỗ<br>Người thiệt biết thân này<br>Trong đây không chấp trước. <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0066c07–0066c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Tài Thủ đáp: đây là cảnh giới của bậc đa văn ưa tịch diệt; ngài bắt đầu nói về sự phân biệt và quán sát. Mỗi vị Bồ Tát đáp một vấn đề riêng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Tài Thủ đáp: đây là cảnh giới của bậc đa văn ưa tịch diệt; ngài bắt đầu nói về sự phân biệt và quán sát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -294,7 +294,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bửu Thủ Bồ Tát nói kệ đáp rằng:<br>Cứ theo nghiệp đã tạo<br>Sanh quả báu như vậy<br>Ðều không có tác giả<br>Ðây là lời chư Phật.<br>Như mặt gương sáng sạch<br>Tùy theo cảnh đối tượng<br>Hiện bóng sai khác nhau<br>Nghiệp tánh cũng như vậy.<br>Cũng như ruộng gieo giống<br>Chúng đều chẳng biết nhau<br>Tự nhiên mọc lên cây <em>(… còn 30 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067a06–0067a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Bửu Thủ đáp: tùy nghiệp đã tạo mà sanh quả báo, nhưng đều không có tác giả, đó là lời chư Phật; như mặt gương hiện bóng theo vật. Nghiệp quả vận hành mà không có cái ta làm chủ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Bửu Thủ đáp: tùy nghiệp đã tạo mà sanh quả báo, nhưng đều không có tác giả, đó là lời chư Phật; như mặt gương hiện bóng theo vật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -425,7 +425,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Mục Thủ Bồ Tát nói kệ đáp rằng:<br>Như tất cả vẫn là một<br>Theo giống mọc mầm khác<br>Ðất không ý thân sơ<br>Phật phước điền cũng vậy.<br>Lại như nước một vị<br>Nhơn đồ đựng có khác<br>Phật phước điền vẫn một<br>Do tâm người thành khác.<br>Như nhà ảo thuật khéo<br>Làm mọi người hoan hỉ<br>Phật phước điền cũng vậy <em>(… còn 29 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067c09–0067c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Mục Thủ đáp: như đất chỉ là một mà theo giống mọc ra mầm khác nhau; đất không có ý thân sơ, ruộng phước của Phật cũng vậy. Sai khác do hạt giống của mỗi người.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Mục Thủ đáp: như đất chỉ là một mà theo giống mọc ra mầm khác nhau; đất không có ý thân sơ, ruộng phước của Phật cũng vậy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -468,7 +468,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó Văn Thù Sư Lợi Bồ Tát hỏi Cần Thủ Bồ Tát: "Phật tử! Phật giáo là một, chúng sanh được thấy biết, cớ sao không liền đều dứt trừ tất cả phiền não hệ phược mà được xuất ly? Nhưng nơi chúng sanh, sắc, thọ, tưởng, hành và thức, năm uẩn, dục, sắc, vô sắc, ba cõi, vô minh, tham ái đều không sai khác. Như thế thời Phật giáo, đối với chúng sanh, hoặc có lợi ích, hoặc không có lợi ích?</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0067c21–0068a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù hỏi Bồ Tát Cần Thủ: Phật giáo là một, chúng sanh được thấy biết, vì sao không đều liền dứt phiền não. Câu hỏi về sự chênh lệch giữa nghe pháp và giải thoát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù hỏi Bồ Tát Cần Thủ: Phật giáo là một, chúng sanh được thấy biết, vì sao không đều liền dứt phiền não.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -728,7 +728,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Văn Thù Sư Lợi Bồ Tát nói kệ đáp rằng:<br>Như Lai cảnh giới sâu<br>Lượng đó khắp hư không<br>Tất cả chúng sanh vào<br>Mà thật không chỗ nhập.<br>Như Lai cảnh giới sâu<br>Bao nhiêu nhơn thắng diệu<br>Ức kiếp thường tuyên nói<br>Cũng lại chẳng thể hết.<br>Tùy tâm trí huệ mình<br>Khuyến tấn đều khiến lợi. <em>(… còn 1 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0069b11–0069b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttqmqg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù đáp: cảnh giới Như Lai sâu, lượng khắp hư không; chúng sanh vào đó mà thật không có chỗ vào. Cảnh giới Phật không thể định vị bằng trong ngoài.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Văn Thù đáp: cảnh giới Như Lai sâu, lượng khắp hư không; chúng sanh vào đó mà thật không có chỗ vào.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -379,7 +379,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðức Như Lai có quang minh tên là tích tập tất cả công đức. Có quang minh tên là chiếu khắp tất cả. Có quang minh tên là thanh tịnh tự tại chiếu. Có quang minh tên là xuất đại diệu âm. Có quang minh tên là hiểu khắp tất cả ngữ ngôn khiến sanh hoan hỷ. Có quang minh tên là thị hiện cảnh giới tự tại dứt hẳn tất cả nghi ngờ. Có quang minh tên là trí vô trụ tự tại chiếu khắp. Có quang minh tên là trí tự tại dứt hẳn tất cả hý luận. Có quang minh tên là tùy sở nghi xuất diệu âm. Có quang minh tên là xuất âm thanh tự tại thanh tịnh trang nghiêm quốc độ thành thục chúng sanh. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0266b19–0266c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_050" target="_blank" rel="noopener">CBETA T0279_050</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Những người không tin, phá giới, tà kiến, tà mạng cũng được ánh sáng trí Như Lai làm lợi ích, gieo nhân giải thoát về sau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Những người không tin, không hiểu, phá giới, tà kiến, tà mạng không thấy được mặt trời trí tuệ của Phật, nhưng vẫn được lợi ích: nhờ oai lực Phật, các khổ nơi thân và phiền não là nhân khổ đời sau của họ đều được tiêu diệt.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -591,7 +591,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ðây là tướng thứ năm của âm thanh Như Lai, chư đại Bồ Tát phải biết như vậy. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0269a22–0269b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Diệu âm của Như Lai chỉ chúng hội trong đạo tràng nghe được, không ra ngoài chúng hội. Âm thanh tùy duyên mà đến, không lan tràn vô ích.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Diệu âm của Như Lai chỉ chúng hội trong đạo tràng nghe được, không ra ngoài chúng hội, vì người căn chưa thuần thục thì không nên nghe. Ai nghe cũng tự nghĩ: đức Thế Tôn riêng vì tôi mà nói. Âm thanh ấy không xuất không trụ mà thành tựu mọi Phật sự.</p>
 
 ### Đoạn 39/42 · quyển 51 · văn xuôi
 
@@ -718,7 +718,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chín là như trí huệ vô lượng, vì phân biệt tất cả. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0270c01–0270c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Âm thanh Như Lai vô lượng như chúng sanh giới vô lượng, như các nghiệp vô lượng, vì khiến mọi tâm hoan hỷ và theo đó nhận quả báo.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Âm thanh Như Lai vô lượng như chúng sanh giới vô lượng, vì khiến mọi tâm hoan hỷ; như các nghiệp vô lượng, vì nói quả báo của nghiệp; như phiền não vô lượng, vì đều khiến trừ diệt; như ngôn âm chúng sanh vô lượng, vì tùy chỗ hiểu mà khiến được nghe.</p>
 
 <!-- VIETLAI:END -->
 

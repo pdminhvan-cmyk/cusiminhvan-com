@@ -196,7 +196,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Thiện Tư Duy Âm Thiên Vương được giải thoát môn có thể trải qua kiếp số diễn thuyết nghĩa và phương tiện của tất cả địa. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0006c25–0007a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tự Tại Âm Thiên Vương được môn giải thoát trong một niệm hiện khắp năng lực phước đức cho chúng sanh trong vô biên kiếp. Kinh tiếp tục kể chỗ chứng của từng vị trời.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tự Tại Âm Thiên Vương được môn giải thoát trong một niệm hiện khắp năng lực phước đức cho chúng sanh trong vô biên kiếp; Tối Thắng Niệm Trí Thiên Vương được môn khiến thế gian thành, trụ, hoại đều như hư không thanh tịnh.</p>
 
 ### Đoạn 4/50 · quyển 2 · văn xuôi
 
@@ -226,7 +226,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Tịch Tịnh Quang Minh Nhãn Phạm Vương được giải thoát môn hiện tất cả tướng nghiệp báo thế gian đều sai khác. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0007b05–0007b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Huệ Quang Phạm Vương được môn giải thoát khiến chúng sanh nhập chánh thiền định; Thiện Tư Huệ Quang Minh Phạm Vương được môn khác. Các vị Phạm Vương chứng những pháp gắn với thiền định.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Huệ Quang Phạm Vương được môn giải thoát khiến chúng sanh nhập chánh thiền định; Thiện Tư Huệ Quang Minh Phạm Vương được môn vào khắp tất cả pháp bất tư nghì; Phổ Vân Âm Phạm Vương được môn vào biển âm thanh của chư Phật.</p>
 
 ### Đoạn 7/50 · quyển 2 · văn xuôi
 
@@ -284,7 +284,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó Thiện Hóa Thiên Vương, thừa oai lực của Phật, quan sát khắp tất cả Hóa Lạc Thiên Chúng rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0008a29–0008b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Hỷ Huệ Thiên Vương được môn giải thoát sức tinh tấn khiến mọi công việc không ai phá hoại được. Mỗi vị trời được một phần công đức của Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hỷ Huệ Thiên Vương được môn giải thoát sức tinh tấn khiến mọi công việc không ai phá hoại được. Rồi Thiện Hóa Thiên Vương nương oai lực Phật quán sát chúng trời Hóa Lạc và nói kệ.</p>
 
 ### Đoạn 13/50 · quyển 2 · kệ tụng, 45 câu
 
@@ -393,7 +393,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Trí huệ quang Như Lai rộng lớn<br>Chiếu khắp mười phương các quốc độ<br>Chúng sanh đều thấy Ðức Như Lai<br>Ðiều phục quần mê nhiều phương tiện.<br>Như Lai sắc tướng thật vô biên<br>Hiện thân theo lòng chúng sanh thích<br>Khắp mở trí huệ cho thế gian<br>Diệm Nhãn Thiên Tử quan sát thấy.<br>Phật thân vô tỉ không ai bằng <em>(… còn 44 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0010a20–0010b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_002" target="_blank" rel="noopener">CBETA T0279_002</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsgsmsl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: ánh sáng trí huệ Như Lai rộng lớn chiếu khắp mười phương; chúng sanh đều thấy Như Lai dùng nhiều phương tiện điều phục người mê. Hình ảnh ánh sáng hợp với vị trời mặt trời.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: ánh sáng trí huệ Như Lai rộng lớn chiếu khắp mười phương; chúng sanh đều thấy Như Lai dùng nhiều phương tiện điều phục người mê.</p>
 
 ### Đoạn 24/50 · quyển 2 · văn xuôi
 
@@ -590,7 +590,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Ðại Hải Xứ Nhiếp Trì Lực Vương được giải thoát môn vào biển công hạnh trí huệ rộng lớn của Phật. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013a16–0013a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đại Tốc Tật Lực Ca Lâu La Vương được môn giải thoát mắt vô ngại vô trước quán khắp chúng sanh giới. Ca Lâu La là chim cánh vàng, có mắt nhìn xa.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đại Tốc Tật Lực Ca Lâu La Vương được môn giải thoát mắt vô ngại vô trước quán sát khắp chúng sanh giới; Bất Khả Hoại Bửu Kế Vương được môn giải thoát an trụ khắp pháp giới giáo hóa chúng sanh.</p>
 
 ### Đoạn 45/50 · quyển 3 · văn xuôi
 
@@ -621,7 +621,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Kiên Cố Hạnh Diệu Trang Nghiêm Vương được giải thoát môn khắp họp thiện căn sạch các nhiễm trước chẳng thể phá hoại. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013b20–0013c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Ma Chất Đa A Tu La Vương được môn giải thoát thị hiện vô lượng kiếp; Xảo Huyễn Thuật Vương được môn tiêu diệt khổ của chúng sanh. Ngay loài A Tu La cũng có chỗ chứng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Ma Chất Đa A Tu La Vương được môn giải thoát thị hiện vô lượng kiếp; Xảo Huyễn Thuật Vương được môn tiêu diệt khổ của chúng sanh khiến được thanh tịnh.</p>
 
 ### Đoạn 48/50 · quyển 3 · văn xuôi
 
@@ -647,7 +647,7 @@ Phần này đi lần lượt qua **toàn bộ 50 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó, Thị Hiện Cung Ðiện Thần thừa oai lực của Phật quan sát khắp tất cả chúng Chủ Trú Thần rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0013c25–0014a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_003" target="_blank" rel="noopener">CBETA T0279_003</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsklkkk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thị Hiện Cung Điện Thần nương oai lực Phật quán sát chúng Chủ Trú Thần rồi nói kệ. Danh sách các vị thần tiếp tục.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thị Hiện Cung Điện Thần nương oai lực Phật quán sát chúng Chủ Trú Thần rồi nói kệ.</p>
 
 <!-- VIETLAI:END -->
 

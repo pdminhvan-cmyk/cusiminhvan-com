@@ -96,7 +96,7 @@ Phần này đi lần lượt qua **toàn bộ 30 đoạn kinh** mà bài phụ 
 <p class="viet">Bấy giờ Phổ Hiền đại Bồ Tát thừa thần lực của Phật, quán sát tất cả đại chúng mười phương, khắp đến pháp giới, rồi nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0313c22–0314a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát mười phương khen Phổ Hiền đã khéo học, khéo nói pháp này và dùng oai lực hộ trì. Rồi Phổ Hiền nói kệ dài tóm lại toàn phẩm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật mười phương khen Phổ Hiền: Phật tử đã khéo học, khéo nói pháp này, dùng oai lực hộ trì pháp này; chư Phật đều tùy hỷ và đồng tâm hộ trì kinh này cho Bồ Tát hiện tại, vị lai. Rồi Phổ Hiền nói kệ dài tóm lại toàn phẩm.</p>
 
 ### Đoạn 2/30 · quyển 59 · văn xuôi
 

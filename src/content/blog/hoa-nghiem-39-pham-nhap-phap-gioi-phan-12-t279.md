@@ -85,7 +85,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Nầy thiện nam Tử! ta phát khởi tâm nguyện bình đẳng thanh tịnh. Ta phát khởi tâm nguyện ly tất cả trần cấu thế gian thanh tịnh kiên cố trang nghiêm chẳng hư hại. Ta phát khởi tâm trọn chẳng thối chuyển phan duyên địa vị bất thối chuyển. Ta phát khởi tâm bất động trang nghiêm công đức bửu sơn. Ta phát khởi tâm vô trụ xứ. Ta phát khởi tâm cứu hộ hiện thân trước khắp tất cả chúng sanh. Ta phát khởi tâm không nhàm đủ thấy tất cả Phật hải. Ta phát khởi tâm nguyện lực thanh tịnh cầu tất cả Bồ Tát. Ta phát khởi tâm trụ nơi đại trí quang minh hải. Ta phát khởi tâm làm cho tất cả chúng sanh vượt khỏi đồng hoang lo buồn. Ta phát khởi tâm làm cho tất cả chúng sanh bỏ rời sầu lo khổ não. Ta phát khởi tâm làm cho tất cả chúng sanh bỏ rời sắc thanh hương vị xúc pháp chẳng vừa ý. Ta phát khởi tâm làm cho tất cả chúng sanh bỏ rời ái biệt ly khổ và oán tắng hội khổ. Ta phát khởi tâm làm cho tất cả chúng sanh bỏ rời những khổ ác duyên ngu si. Ta phát khởi tâm làm chỗ nương tựa cho tất cả chúng sanh bị hiểm nạn. Ta phát khởi tâm làm cho tất cả chúng sanh thoát khỏi chỗ khổ sanh tử. Ta phát khởi tâm làm cho tất cả chúng sanh bỏ rời những khổ sinh, lão, bệnh, tử. Ta phát khởi tâm làm cho tất cả chúng sanh thành tựu pháp lạc vô thượng của Như Lai. Ta phát khởi tâm làm cho tất cả chúng sanh đều thọ hỉ lạc.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0384a27–0384b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi môn giải thoát có sự nghiệp, cảnh giới, phương tiện và cách quán sát thế nào. Dạ Thần đáp: ngài phát khởi tâm nguyện bình đẳng đối với chúng sanh. Câu hỏi bốn mặt giúp hiểu trọn một pháp môn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi môn giải thoát có sự nghiệp, cảnh giới, phương tiện và cách quán sát thế nào. Dạ Thần đáp: ngài phát khởi tâm nguyện bình đẳng đối với chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -119,7 +119,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu thấy chúng sanh mến luyến vợ con, thời ta vì họ mà thuyết pháp, cho họ bỏ rời sanh tử ái nhiễm khởi tâm đại bi, với tất cả chúng sanh bình đẳng vô nhị. <em>(… còn 30 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0384b18–0385a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phát các tâm ấy rồi, ngài thuyết pháp cho chúng sanh lần đến nhất thiết trí. Ví như thấy chúng sanh mến luyến nhà cửa cung điện, ngài nói pháp giúp họ buông bỏ. Pháp được nói đúng chỗ dính mắc của từng người.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phát các tâm ấy rồi, ngài thuyết pháp cho chúng sanh lần đến nhất thiết trí. Ví như thấy chúng sanh mến luyến nhà cửa cung điện, ngài nói pháp giúp họ buông bỏ.</p>
 
 ### Đoạn 4/16 · quyển 71 · văn xuôi
 
@@ -131,7 +131,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó ta bèn được đại hoan hỉ pháp quang minh hải. Tâm ta vui vẻ an ổn thư thới. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0385a10–0385a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy chúng sanh kiêu mạn, ngài nói pháp nhẫn bình đẳng; thấy chúng sanh siểm khúc, ngài nói trực tâm của Bồ Tát. Mỗi bệnh tâm có một vị thuốc pháp riêng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thấy chúng sanh kiêu mạn, ngài nói pháp nhẫn bình đẳng; thấy chúng sanh siểm khúc, ngài nói trực tâm của Bồ Tát.</p>
 
 ### Đoạn 5/16 · quyển 71 · văn xuôi
 
@@ -143,7 +143,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại thấy Ðức Như Lai, mỗi lỗ lông, niệm niệm xuất hiện vô lượng Phật sát vi trần số quang minh hải. Mỗi quang minh có vô lượng Phật sát vi trần số quang minh làm quyến thuộc, mỗi mỗi châu biến tất cả pháp giới, tiêu diệt tất cả chúng sanh khổ. Thấy như vậy rồi, lòng ta rất vui mừng. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0385a24–0385b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài quán sát chúng hội đạo tràng, biết thần lực Phật vô lượng nên rất hoan hỷ; ngài quán Tỳ Lô Giá Na Như Lai trong từng niệm. Niềm vui của ngài đến từ việc quán Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài quán sát chúng hội đạo tràng, biết thần lực Phật vô lượng nên rất hoan hỷ; ngài quán Tỳ Lô Giá Na Như Lai trong từng niệm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -180,7 +180,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giải thoát nầy vô tế, vì vào trong tâm tất cả chúng sanh không giới hạn. <em>(… còn 24 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0385b27–0386a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Lý do được nêu: vì biết rõ tướng pháp giới, biết tất cả pháp chỉ một tướng, bình đẳng vào đạo ba đời, nói được vô biên pháp. Đây là nền trí tuệ của môn giải thoát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lý do được nêu: vì biết rõ tướng pháp giới, biết tất cả pháp chỉ một tướng, bình đẳng vào đạo ba đời, nói được vô biên pháp.</p>
 
 ### Đoạn 7/16 · quyển 71 · văn xuôi
 
@@ -194,7 +194,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện Nam Tử! Nay ta vì ngươi mà nói những ví dụ nầy. Ngươi nên tư duy tùy thuận ngộ nhập. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0386a03–0386a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Môn giải thoát được ví như cây chúa lớn nở hoa thần thông, như kim cang vốn không thể phá hoại, như châu ma ni xuất sanh vô lượng. Mỗi ví dụ nói một phẩm chất của giải thoát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Môn giải thoát được ví như cây chúa lớn nở hoa thần thông, như kim cang vốn không thể phá hoại, như châu ma ni xuất sanh vô lượng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -227,7 +227,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu chư Bồ Tát an trụ mười pháp tạng nầy thời có thể chứng được giải thoát như vậy. <em>(… còn 20 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0386a19–0386b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh liệt kê các pháp tạng quảng đại ngài tu: thứ tám là nguyện, vì tận vị lai tu Bồ Tát hạnh khắp mọi cõi Phật và chúng sanh; thứ chín là lực. Các pháp được kể theo thứ tự có số.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kinh liệt kê các pháp tạng quảng đại ngài tu: thứ tám là nguyện, vì tận vị lai tu Bồ Tát hạnh khắp mọi cõi Phật và chúng sanh; thứ chín là lực.</p>
 
 ### Đoạn 9/16 · quyển 71 · văn xuôi
 
@@ -240,7 +240,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó có Như Lai xuất thế hiệu là Trí Lực Sơn Vương. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0386b28–0386c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó có Như Lai hiệu Pháp Dũng Diệu Đức Tràng ra đời; ngài làm Dạ Thần gặp Phật, kính thờ cúng dường và được một tam muội về Như Lai ba đời. Mỗi lần gặp Phật ngài được thêm một tam muội.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó có Như Lai hiệu Pháp Dũng Diệu Đức Tràng ra đời; ngài làm Dạ Thần gặp Phật, kính thờ cúng dường và được một tam muội về Như Lai ba đời.</p>
 
 ### Đoạn 10/16 · quyển 71 · văn xuôi
 
@@ -251,7 +251,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Kế đó gặp đức Tỳ Lô Giá Na Như Lai thành Đẳng Chánh Giác nơi đạo tràng nầy niệm niệm thị hiện đại thần thông lực. Do đó ta được môn giải thoát niệm niệm xuất sanh quảng đại hỉ trang nghiêm. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0386c16–0387a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó ngài gặp đức Câu Na Hàm Mâu Ni Như Lai, được tam muội Phổ hiện nhất thiết chư sát hải; rồi gặp đức Ca Diếp Như Lai cũng kính thờ cúng dường. Đây là các vị Phật quá khứ gần với hiện kiếp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kế đó ngài gặp đức Câu Na Hàm Mâu Ni Như Lai, được tam muội Phổ hiện nhất thiết chư sát hải; rồi gặp đức Ca Diếp Như Lai cũng kính thờ cúng dường.</p>
 
 ### Đoạn 11/16 · quyển 71 · văn xuôi
 
@@ -260,7 +260,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Ta hiểu rõ tất cả pháp môn như vậy. Trong mỗi mỗi pháp môn, hiểu rõ tất cả tu đa la vân. Trong mỗi mỗi tu đa la vân, ta hiểu rõ tất cả pháp hải. Trong mỗi mỗi pháp hải, ta hiểu rõ tất cả pháp phẩm. Trong mỗi mỗi pháp phẩm, ta hiểu rõ tất cả pháp vân. Trong mỗi mỗi pháp vân, ta hiểu rõ tất cả pháp lưu. Trong mỗi mỗi pháp lưu xuất sanh tất cả đại hỉ hải. Mỗi đại hỉ hải xuất sanh tất cả địa. Mỗi địa xuất sanh tất cả tam muội hải. Mỗi tam muội hải được tất cả kiến Phật hải. Mỗi kiến Phật hải được tất cả trí quang hải. Mỗi trí quang hải chiếu khắp tam thế, vào khắp mười phương, biết những hạnh hải thuở xưa của vô lượng Như Lai, biết những bổn sự hải của vô lượng Như Lai, biết năng xả nan thí hải của vô lượng Như Lai, biết thanh tịnh giới luân hải của vô lượng Như Lai, biết thanh tịnh kham nhẫn hải của vô lượng Như Lai, biết quảng đại tinh tấn hải của vô lượng Như Lai, biết thậm thâm thiền định hải của vô lượng Như Lai, biết bát nhã ba la mật hải của vô lượng Như Lai, biết phương tiện ba la mật hải của vô lượng Như Lai, biết nguyện ba la mật hải của vô lượng Như Lai, biết lực ba la mật hải của vô lượng Như Lai, biết trí ba la mật hải của vô lượng Như Lai, biết vô lượng Như Lai thuở xưa siêu bồ tát địa, trụ bồ tát địa, hiện thần thông lực trong vô lượng kiếp hải. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0387a09–0387b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài hiểu rõ các pháp môn; trong mỗi pháp môn hiểu rõ các mây kinh, trong mỗi mây kinh hiểu rõ các biển pháp. Sự hiểu biết đi từ rộng vào sâu, lớp trong lớp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài hiểu rõ các pháp môn; trong mỗi pháp môn hiểu rõ các mây kinh, trong mỗi mây kinh hiểu rõ các biển pháp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -300,7 +300,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Biết vô lượng Như Lai thị hiện thân hải. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0387b03–0387b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài biết vô lượng Như Lai thuở làm Bồ Tát đã thị hiện các phương tiện điều phục chúng sanh, biết các Ngài phóng đại quang minh chiếu khắp. Ngài thấu biết con đường của chư Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài biết vô lượng Như Lai thuở làm Bồ Tát đã thị hiện các phương tiện điều phục chúng sanh, biết các Ngài phóng đại quang minh chiếu khắp.</p>
 
 ### Đoạn 13/16 · quyển 71 · văn xuôi
 
@@ -311,7 +311,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Chủ Dạ Thần Tịch Tịnh Ấm Hải muốn tuyên lại nghĩa giải thoát nầy, vì Thiện Tài Đồng Tử mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0387b15–0387c01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mọi thế giới và mọi kiếp vị lai có chư Phật, ngài cũng thân cận cúng dường như vậy. Rồi ngài nhắc đến thế giới Thanh Tịnh Quang Kim Trang Nghiêm. Nguyện cúng dường của ngài trải đến tận vị lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mọi thế giới và mọi kiếp vị lai có chư Phật, ngài cũng thân cận cúng dường như vậy. Rồi ngài nhắc đến thế giới Thanh Tịnh Quang Kim Trang Nghiêm.</p>
 
 ### Đoạn 14/16 · quyển 71 · văn xuôi
 
@@ -328,7 +328,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài nghe ta nói<br>Môn thanh tịnh giải thoát<br>Nghe rồi sanh vui mừng<br>Siêng tu cho rốt ráo<br>Xưa, vi trần kiếp hải.<br>Ta phát tính nguyện lớn<br>Thanh tịnh như hư không<br>Thường quán nhất thiết trí<br>Ta nơi tam thế Phật<br>Đều có lòng tin mến<br>Cùng chúng hội đạo tràng<br>Đều nguyện thường thân cận. <em>(… còn 33 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0387c14–0387c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_071" target="_blank" rel="noopener">CBETA T0279_071</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sggmgpm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Dạ Thần nói kệ: Thiện Tài nghe ta nói môn giải thoát thanh tịnh, nghe rồi vui mừng, hãy siêng tu cho rốt ráo; ta xưa trong vô số kiếp đã phát nguyện lớn thanh tịnh như hư không. Kệ kết bằng lời khuyên tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dạ Thần nói kệ: Thiện Tài nghe ta nói môn giải thoát thanh tịnh, nghe rồi vui mừng, hãy siêng tu cho rốt ráo; ta xưa trong vô số kiếp đã phát nguyện lớn thanh tịnh như hư không.</p>
 
 ### Đoạn 16/16 · quyển 71 · văn xuôi
 

@@ -86,7 +86,7 @@ Phần này đi lần lượt qua **toàn bộ 8 đoạn kinh** mà bài phụ t
 <p class="viet">Ðại Bồ Tát thấy có chúng sanh ngu si cuồng loạn hoặc dùng lời ác thô tệ để hủy nhục, hoặc dùng dao gậy ngói đá để làm tổn hại, trọn không vì việc nầy mà bỏ tâm bồ tát, chỉ nhẫn nhục nhu hòa chuyên tu Phật pháp, trụ đạo tối thắng, nhập ngôi ly sanh. Ðây là ấn thứ hai. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0287c29–0288b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ pháp này thì được pháp thanh tịnh vô thượng của tất cả Như Lai. Các nhóm mười pháp tiếp nối từ thanh tịnh sang trí quang chiếu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ pháp này thì được pháp thanh tịnh vô thượng của tất cả Như Lai. Tiếp theo Bồ Tát có mười ấn: ấn thứ nhất là biết khổ khổ, hoại khổ, hành khổ mà chuyên cầu Phật pháp không giải đãi, tu hạnh Bồ Tát không mỏi, không kinh sợ, không bỏ đại nguyện.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -186,7 +186,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nghĩ rằng: Tôi sẽ tích tập tạng tất cả phước đức. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0288c16–0289b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_054" target="_blank" rel="noopener">CBETA T0279_054</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgqmkg_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát phát mười tâm không hạ liệt, nhớ nghĩ: tôi sẽ hàng phục tất cả thiên ma. Đây là chí khí lớn của người tu đại thừa.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát phát mười tâm không hạ liệt, nghĩ rằng: tôi sẽ hàng phục tất cả thiên ma và quyến thuộc, sẽ phá các ngoại đạo và tà pháp, sẽ dùng lời khéo lành khai thị dạy bảo tất cả chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

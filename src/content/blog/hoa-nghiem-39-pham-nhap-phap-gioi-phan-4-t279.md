@@ -74,7 +74,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc đó ngài Văn Thù Sư Lợ Bồ Tát vì Thiện Tài đồng tử mà nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333b27–0333c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn này mở đầu bài kệ ngài Văn Thù Sư Lợi Bồ Tát nói cho Thiện Tài đồng tử. Bài kệ là lời khích lệ trước khi Thiện Tài bắt đầu cuộc tham vấn các thiện tri thức.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn này mở đầu bài kệ ngài Văn Thù Sư Lợi Bồ Tát nói cho Thiện Tài đồng tử.</p>
 
 ### Đoạn 2/16 · quyển 62 · kệ tụng, 44 câu
 
@@ -83,7 +83,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Lành thay tạng công đức<br>Có thể đến gặp ta<br>Pháp khởi tâm đại bi<br>Siêng cầu Vô Thượng Giác.<br>Ðã pháp nguyện rộng lớn<br>Diệt trừ khổ chúng sanh<br>Vì khắp các chúng sanh<br>Tu hành Bồ Tát hạnh.<br>Nếu có các Bồ Tát<br>Chẳng nhàm khổ sanh tử<br>Thời đủ đạo Phổ Hiền<br>Tất cả không hoại được.<br>Phước quang, phước oai lực <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333c08–0333c23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Văn Thù khen Thiện Tài là “tạng công đức”, vì đã khởi tâm đại bi, siêng cầu Vô Thượng Giác và phát nguyện diệt khổ cho chúng sanh. Kệ nói rõ: Bồ Tát nào chẳng nhàm khổ sanh tử thì đủ đạo Phổ Hiền, không gì phá hoại được. Đây là nền tảng tâm nguyện cho toàn bộ hành trình phía sau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Văn Thù khen Thiện Tài là “tạng công đức”, vì đã khởi tâm đại bi, siêng cầu Vô Thượng Giác và phát nguyện diệt khổ cho chúng sanh. Kệ nói rõ: Bồ Tát nào chẳng nhàm khổ sanh tử thì đủ đạo Phổ Hiền, không gì phá hoại được.</p>
 
 ### Đoạn 3/16 · quyển 62 · văn xuôi
 
@@ -93,7 +93,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Phương nam này có một nước tên là Thắng Lạc. Trong nước Thắng Lạc có tòa núi tên là Diệu Phong. Trên núi đó có một Tý kheo tên là Ðức Vân. Ngươi nên đến hỏi Tỳ Kheo Ðức Vân: Bồ Tát phải học Bố Tát hạnh thế nào? Phải tu Bồ Tát hạnh thế nào? Nhẫn đến phải như thế nào để được mau viên mãn hạnh Phổ Hiền? Tỳ Kheo Ðức Vân sẽ chỉ bảo cho ngươi. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0333c23–0334a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Văn Thù dạy bốn điều khi gặp thiện tri thức: cầu chớ mỏi lười, thấy chớ nhàm đủ, lời dạy đều tùy thuận, nơi phương tiện thiện xảo chớ thấy lỗi lầm. Rồi ngài chỉ đường về phương nam, nước Thắng Lạc, núi Diệu Phong, nơi có Tỳ Kheo Đức Vân. Đó là vị thiện tri thức đầu tiên Thiện Tài được giới thiệu tới.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Văn Thù dạy bốn điều khi gặp thiện tri thức: cầu chớ mỏi lười, thấy chớ nhàm đủ, lời dạy đều tùy thuận, nơi phương tiện thiện xảo chớ thấy lỗi lầm. Rồi ngài chỉ đường về phương nam, nước Thắng Lạc, núi Diệu Phong, nơi có Tỳ Kheo Đức Vân.</p>
 
 ### Đoạn 4/16 · quyển 62 · văn xuôi
 
@@ -103,7 +103,7 @@ Phần này đi lần lượt qua **toàn bộ 16 đoạn kinh** mà bài phụ 
 <p class="viet">Bạch Ðức Thánh! Tôi đã phát tâm Vô thượng Bồ đề, mà chưa biết Bồ Tát phải học Bồ Tát hạnh thế nào? Phải tu Bồ Tát hạnh thế nào? Nhẫn đến phải thế nào để được mau viên mãn hạnh Phổ Hiền? Tôi nghe đức Thánh khéo có thể dạy bảo, mong đức Thánh thương xót dạy cho tôi thế nào Bồ Tát được thành Vô thượng Chánh đẳng Chánh giác. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0334a09–0334a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đến đảnh lễ, hữu nhiễu ba vòng rồi hỏi Tỳ Kheo Đức Vân: Bồ Tát phải học và tu Bồ Tát hạnh thế nào để mau viên mãn hạnh Phổ Hiền. Câu hỏi này được Thiện Tài lặp lại với mỗi vị thiện tri thức về sau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đến đảnh lễ, hữu nhiễu ba vòng rồi hỏi Tỳ Kheo Đức Vân: Bồ Tát phải học và tu Bồ Tát hạnh thế nào để mau viên mãn hạnh Phổ Hiền.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -127,7 +127,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những là thấy phương đông một Ðức Phật, hai Ðức Phật, mười Ðức Phật, trăm Ðức Phật, ngàn Ðức Phật, ức Ðức Phật, trăm ức Ðức Phật, ngàn ức Ðức Phật, trăm ngàn ức Ðức Phật, na do tha ức Ðức Phật, trăm na do tha ức Ðức Phật, ngàn na do tha ức Ðức Phật, trăm ngàn na do tha ức Ðức Phật, nhẫn đến thấy vô số, vô lượng, vô biên vô đẳng, bất khả sổ, bất khả xưng, bất khả tư, bất khả lượng, bất khả thuyết, bất khả thuyết bất khả thuyết Ðức Phật. Nhẫn đến thấy chư Phật bằng số vi trần trong Diêm Phù Ðề, bằng số vi trần trong bốn châu thiên hạ, bằng số vi trần trong Tiểu thiên thế giới, bằng số vi trần trong nhị thiên thế giới bằng số vi trần trong Ðại Thiên thế giới, bằng số Phật sát vi trần nhẫn đến thấy chư Phật bằng số bất khả thuyết bất khả thuyết Phật sát vi trần. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0334a24–0334b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn kinh kể cảnh giới thấy Phật ở phương đông, số lượng tăng dần từ một, hai, mười Đức Phật cho đến vô số, vô lượng, vô biên. Lối liệt kê tăng dần cho thấy cái thấy ấy không có giới hạn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn kinh kể cảnh giới thấy Phật ở phương đông, số lượng tăng dần từ một, hai, mười Đức Phật cho đến vô số, vô lượng, vô biên.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -217,7 +217,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài đồng tử nhứt tâm suy gẫm lời dạy của thiện tri thức. Chánh niệm quán sát trí huệ quang minh môn, Bồ Tát giải thoát môn, Bồ Tát tam muội môn, Bồ Tát đại hải môn, chư Phật hiện tiền môn, chư Phật phương sở môn, chư Phật quỹ tắc môn, chư Phật đẳng hư không giới môn, chư Phật xuất hiện thứ đệ môn, chư Phật sở nhập phương tiện môn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0334c23–0335a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đảnh lễ từ tạ Tỳ Kheo Đức Vân, trên đường đi nhứt tâm suy gẫm lời dạy. Kinh liệt kê các “môn” Thiện Tài chánh niệm quán sát: trí huệ quang minh, Bồ Tát giải thoát, Bồ Tát tam muội, chư Phật hiện tiền… Lời dạy được nghe xong liền thành công phu quán sát, chứ không dừng ở nghe.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài đảnh lễ từ tạ Tỳ Kheo Đức Vân, trên đường đi nhứt tâm suy gẫm lời dạy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -240,7 +240,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bạch đức Thánh! Tôi đã phát tâm Vô thượng Bồ đề, muốn nhập tất cả trí hải vô thượng, mà chưa biết Bồ Tát thế nào có thể bỏ nhà thế tục sanh vào nhà Như Lai? Thế nào có thể qua khỏi biển sanh tử vào được biển Phật trí? Thế nào lìa được hàng phàm phu vào được hàng Như Lai? Thế nào dứt được dòng sanh tử vào được dòng Bồ Tát hạnh? Thế nào phá được xe sanh tử thành xe Bồ Tát nguyện? Thế nào diệt được cảnh giới ma hiển dược cảnh giới Phật? Thế nào cạn được biển ái dục thêm lớn biển đại bi? Thế nào đóng được cửa các nạn các ác đạo mở được cửa đại Niết Bàn? Thế nào ra khỏi thành tam giới vào được thành Nhứt thiết trí? Thế nào vất bỏ được tất cả vật ngoạn hảo để đem lợi ích tất cả chúng sanh? <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0335a05–0335a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đến nước Hải Môn, Thiện Tài đảnh lễ Tỳ Kheo Hải Vân và hỏi: làm sao bỏ nhà thế tục mà sanh vào nhà Như Lai, làm sao vượt qua biển sanh tử. Câu hỏi nhắm vào chỗ chuyển hóa tận gốc của người cầu đạo.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đến nước Hải Môn, Thiện Tài đảnh lễ Tỳ Kheo Hải Vân và hỏi: làm sao bỏ nhà thế tục mà sanh vào nhà Như Lai, làm sao vượt qua biển sanh tử.</p>
 
 ### Đoạn 9/16 · quyển 62 · văn xuôi
 
@@ -250,7 +250,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">bỏ tất cả chướng ngại. Phát tâm quảng đại, vì tất cả pháp giới đều đầy khắp. Phát tâm vô biên, vì khắp cõi hư không đều qua đến. Phát tâm rộng rãi, vì đều thấy tất cả Như Lai. Phát tâm thanh tịnh, vì trí không trái với pháp tam thế. Phát tâm trí huệ, vì vào khắp biển nhứt thiết trí huệ.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0335a22–0335b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Kheo Hải Vân giảng phát Bồ đề tâm qua từng mặt: tâm đại bi để cứu khắp chúng sanh, tâm đại từ để giúp khắp thế gian, tâm an lạc để diệt khổ, tâm lợi ích để chúng sanh lìa ác pháp, tâm ai mẫn để che chở người kinh sợ. Mỗi tâm đều đi kèm lý do vì chúng sanh, cho thấy Bồ đề tâm luôn hướng ra lợi tha.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Kheo Hải Vân giảng phát Bồ đề tâm qua từng mặt: tâm đại bi để cứu khắp chúng sanh, tâm đại từ để giúp khắp thế gian, tâm an lạc để diệt khổ, tâm lợi ích để chúng sanh lìa ác pháp, tâm ai mẫn để che chở người kinh sợ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -269,7 +269,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những là suy gẫm đại hải quảng đại vô lượng. Suy gẫm đại hải rất sâu khó lường. Suy gẫm đại hải lần lần sâu rộng. Suy gẫm đại hải vô lượng châu báu kỳ diệu trang nghiêm. Suy gẫm đại hải chứa vô lượng nước. Suy gẫm đại hải màu nước chẳng đồng không thể nghĩ bàn. Suy gẫm đại hải là chỗ ở vô lượng chúng sanh. Suy gẫm đại hải dung thọ những chúng sanh thân to lớn. Suy gẫm đại hải nạp thọ được nước của trận mưa lớn. Suy gẫm đại hải không tăng không giảm. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0335b02–0335b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Kheo Hải Vân kể đã ở nước Hải Môn mười hai năm, lấy đại hải làm cảnh giới quán sát. Ngài suy gẫm biển rộng lớn vô lượng, sâu khó lường, chứa vô lượng châu báu và vô lượng nước. Biển là cảnh quán ngài dùng trong những năm ấy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Kheo Hải Vân kể đã ở nước Hải Môn mười hai năm, lấy đại hải làm cảnh giới quán sát. Ngài suy gẫm biển rộng lớn vô lượng, sâu khó lường, chứa vô lượng châu báu và vô lượng nước.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -308,7 +308,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc đó, Ðức Như Lai ấy liền đưa tay hữu rờ đảnh đầu của ta, vì ta mà diễn nói phổ nhãn pháp môn, khai thị cảnh giới tất cả Như Lai, hiển pháp tất cả hạnh Bồ Tát, xiển minh tất cả diệu pháp của chư Phật, tất cả pháp luân đều nhập trong đó. Có thể thanh tịnh tất cả Phật độ. Có thể dẹp tất cả dị đạo tà luận. Có thể diệt tất cả quân ma. Có thể làm cho chúng sanh đều sanh hoan hỷ. Có thể soi tất cả tâm hành của các chúng sanh. Có thể biết những căn cơ của tất cả chúng sanh, tùy tâm chúng sanh đều làm cho được khai ngộ.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0335c17–0335c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Kheo Hải Vân nhớ lại những điều bất tư nghì của Đức Phật ấy: thuở xưa tu hành, tự tại thành đạo, diệu âm diễn pháp, phổ môn thị hiện. Rồi Đức Như Lai đưa tay hữu rờ đảnh đầu ngài. Đây là cảnh truyền trao pháp môn được kể tiếp ở đoạn sau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Tỳ Kheo Hải Vân nhớ lại những điều bất tư nghì của Đức Phật ấy: thuở xưa tu hành, tự tại thành đạo, diệu âm diễn pháp, phổ môn thị hiện. Rồi Đức Như Lai đưa tay hữu rờ đảnh đầu ngài.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -329,7 +329,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Này Thiện Nam Tử! Ở nơi Ðức Phật ấy, ta thọ trì pháp môn phổ nhãn như vậy trọn một ngàn hai trăm năm. Trong mỗi ngày, ta dùng văn trì đà la ni quang minh lãnh thọ vô số phẩm. Dùng tịch tịnh môn đà la ni quang minh xu nhập vô số phẩm. Dùng vô biên triền đà la ni quang minh vào khắp vô số phẩm. Dùng tùy tha quán sát đà la ni quang minh phân biệt vô số phẩm . Dùng oai lực đà la ni quang minh nhiếp khắp vô số phẩm. dùng liên hoa trang nghiêm đà la ni quang minh dẫn phát vô số phẩm. Dùng thanh tịnh ngôn âm đà la ni quang minh khai diễn vô số phẩm. Dùng hư không tạng đà la ni quang minh hiển thị vô số phẩm. Dùng quang tụ đà ni quang minh thêm rộng vô số phẩm. Dùng hải tạng đà la ni quang minh luận biện phân tích vô số phẩm.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0335c28–0336a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Hải Vân được nghe pháp môn phổ nhãn nơi Đức Như Lai ấy, thọ trì, đọc tụng, ghi nhớ, quán sát. Kinh ví dụ: dù dùng mực nhiều như nước đại hải, viết chất cao như núi Tu Di cũng chép chẳng hết một câu trong một nghĩa của pháp môn này. Ví dụ ấy nói lên pháp môn rộng sâu không thể ghi chép cho cùng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài Hải Vân được nghe pháp môn phổ nhãn nơi Đức Như Lai ấy, thọ trì, đọc tụng, ghi nhớ, quán sát. Kinh ví dụ: dù dùng mực nhiều như nước đại hải, viết chất cao như núi Tu Di cũng chép chẳng hết một câu trong một nghĩa của pháp môn này.</p>
 
 ### Đoạn 14/16 · quyển 62 · văn xuôi
 
@@ -338,7 +338,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu có chúng sanh từ mười phương đến, hoặc Thiên, hoặc Thiên Vương, hoặc Long, hoặc Long Vương, hoặc Dạ Xoa, hoặc Dạ Xoa Vương, hoặc Càn Thát Bà, hoặc Càn Thát Bà Vương, hoặc A Tu La, hoặc A Tu La Vương, hoặc Ca Lâu La, hoặc Ca Lâu La Vương, hoặc Khẩn Na la, hoặc Khẩn Na La Vương, hoặc Ma Hầu La Già, hoặc Ma Hầu La Già Vương, hoặc Nhơn, hoặc Nhơn Vương, hoặc Phạm hoặc Phạm Vương. Tất cả đại chúng như vậy đều đến chỗ ta. Ta đều vì họ mà khai thị giải thích xưng dương tán thán. Ðều làm cho họ mến thích xu nhập an trụ quang minh phổ nhãn pháp môn này. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0336a09–0336a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn kinh liệt kê chúng sanh từ mười phương đến: trời và Thiên Vương, rồng và Long Vương, Dạ Xoa, Càn Thát Bà, A Tu La, Ca Lâu La, Khẩn Na La, Ma Hầu La Già cùng các vua của họ. Pháp môn được trao cho mọi loài đến cầu, không phân biệt.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn kinh liệt kê chúng sanh từ mười phương đến: trời và Thiên Vương, rồng và Long Vương, Dạ Xoa, Càn Thát Bà, A Tu La, Ca Lâu La, Khẩn Na La, Ma Hầu La Già cùng các vua của họ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -372,7 +372,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện tài đồng tử vừa tư duy suy gẫm đi lần qua phương Nam, đến bên đường Lăng Già, nơi tụ lạc Hải Ngạn, xem xét mười phương tìm cầu Thiện Trụ Tỳ Kheo. Thấy Thiện Trụ Tỳ Kheo đi kinh hành qua lại ở trên hư không. <em>(… còn 12 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0336b08–0336c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_062" target="_blank" rel="noopener">CBETA T0279_062</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdqkmgl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trên đường đi, Thiện Tài chuyên niệm lời dạy của thiện tri thức, chuyên niệm pháp môn phổ nhãn và thần lực của Phật. Kinh kể từng chỗ Thiện Tài nhập vào: pháp hải môn, pháp sai biệt, pháp hư không, trừ sạch ế chướng. Một lần nữa, những gì được nghe đều thành công phu trên đường đi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trên đường đi, Thiện Tài chuyên niệm lời dạy của thiện tri thức, chuyên niệm pháp môn phổ nhãn và thần lực của Phật. Kinh kể từng chỗ Thiện Tài nhập vào: pháp hải môn, pháp sai biệt, pháp hư không, trừ sạch ế chướng.</p>
 
 <!-- VIETLAI:END -->
 

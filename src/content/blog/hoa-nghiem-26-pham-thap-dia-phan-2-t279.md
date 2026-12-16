@@ -315,7 +315,7 @@ Phần này đi lần lượt qua **toàn bộ 18 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Bồ Tát trụ bực Hoan Hỷ Ðịa vì nhớ Chư Phật nên sanh vui mừng, vì nhớ Phật pháp nên sanh vui mừng, vì nhớ chư Bồ Tát nên sanh vui mừng, vì nhớ hạnh Bồ Tát nên sanh vui mừng, vì nhớ thanh tịnh Ba la mật nên sanh vui mừng, vì nhớ Bồ Tát địa thù thắng nên sanh vui mừng, vì nhớ Bồ Tát không hư hoại nên sanh vui mừng, vì hớ Chư Phật giáo hóa chúng sanh nên sanh vui mừng, vì nhớ có thể làm lợi ích cho chúng sanh nên sanh vui mừng, vì nhớ vào trí phương tiện của Chư Phật nên sanh vui mừng. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0181a27–0181b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_034" target="_blank" rel="noopener">CBETA T0279_034</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scdgmmg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát trụ Hoan Hỷ Địa sanh vui mừng vì nhớ nghĩ: nhớ chư Phật, Phật pháp, chư Bồ-tát, hạnh Bồ-tát, các Ba-la-mật thanh tịnh. Niềm vui của địa thứ nhất được kinh nêu bằng chuỗi nhớ nghĩ nối tiếp nhau như vậy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ-tát trụ Hoan Hỷ Địa sanh vui mừng vì nhớ nghĩ: nhớ chư Phật, Phật pháp, chư Bồ-tát, hạnh Bồ-tát, các Ba-la-mật thanh tịnh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

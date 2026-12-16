@@ -901,7 +901,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Có thắng tam muội tên an lạc<br>Hay khắp cứu độ các quần sanh<br>Phóng đại quang minh bất tư nghị<br>Khiến ai được thấy đều điều phục.<br>Quang minh đã phóng tên thiện hiện<br>Nếu có ai gặp quang minh này<br>Tất được lợi ích chẳng luống uổng<br>Nhơn đây được thành trí vô thượng,<br>Bồ Tát trước hiện nơi chư Phật <em>(… còn 862 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0080b17–0080b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_015" target="_blank" rel="noopener">CBETA T0279_015</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stckkgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Hiền Thủ Bồ Tát kể các tam muội thù thắng như tam muội an lạc, có thể phóng quang minh bất tư nghì, khiến ai thấy cũng được điều phục. Mỗi quang minh có tên riêng, mỗi tên ứng với một hạnh Bồ Tát đã tu trong quá khứ, cho thấy công đức hiển bày từ nhân tu tập.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hiền Thủ Bồ Tát kể các tam muội thù thắng như tam muội An Lạc, có thể cứu độ khắp quần sanh, phóng quang minh bất tư nghì khiến ai thấy cũng được điều phục. Như quang minh tên Thiện Hiện, ai gặp được đều được lợi ích không luống uổng, nhân đó thành trí vô thượng.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

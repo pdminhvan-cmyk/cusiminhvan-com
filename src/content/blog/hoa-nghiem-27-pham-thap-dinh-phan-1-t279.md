@@ -212,7 +212,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật nói: "Nầy Phổ Nhãn! Phổ Hiền Bồ Tát hiện đương ngồi gần bên ta không hề dời chỗ." <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0211c08–0211c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát tôn trọng khát ngưỡng muốn thấy Phổ Hiền Bồ Tát, nhìn khắp mọi nơi mà không thấy, cũng không thấy tòa ngồi của Ngài. Đây là dấu hiệu Phổ Hiền ở khắp mà không có chỗ để nắm bắt.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Bồ Tát tôn trọng khát ngưỡng muốn thấy Phổ Hiền Bồ Tát, nhìn khắp mọi nơi mà không thấy Ngài, cũng không thấy tòa ngồi. Kinh nói đó là do oai lực của Như Lai và thần thông tự tại của Phổ Hiền; Phật bảo Phổ Hiền đang ngồi ngay gần bên Phật, chưa hề dời chỗ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -234,7 +234,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Phổ Nhãn! Như ý ngươi nghĩ sao? Có người nào nói được trụ xứ của các huyễn tướng ở trong huyễn thuật văn tự chăng?" <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0211c29–0212a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Nhãn Bồ Tát xuất tam muội thưa: con đã nhập mười ngàn vô số tam muội để tìm Phổ Hiền Bồ Tát mà vẫn không thấy. Đức Phật giải thích Phổ Hiền trụ nơi cảnh giới sâu xa không thể thấy bằng cách thông thường.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Nhãn Bồ Tát xuất tam muội thưa: con đã nhập mười ngàn vô số tam muội để tìm Phổ Hiền Bồ Tát mà vẫn không thấy thân, lời, ý hay chỗ ngồi của Ngài. Phật dạy đó là vì Phổ Hiền an trụ trong sức giải thoát bất tư nghì, như không ai chỉ ra được chỗ ở của các tướng huyễn trong huyễn thuật.</p>
 
 ### Đoạn 5/9 · quyển 40 · văn xuôi
 
@@ -245,7 +245,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật bảo Phổ Nhãn Bồ Tát và đại chúng: "Chư Phật tử! Các ngươi lại phải kính lễ Phổ Hiền Bồ Tát ân cần cầu thỉnh. Rồi phải chuyên tâm quan sát mười phương, tưởng thân Phổ Hiền hiện ở trước mình. Suy gẫm như vậy khắp cả pháp giới, thâm tâm tín giải, nhàm lìa tất cả, thệ đồng một hạnh nguyện với Phổ Hiền Bồ Tát vào nơi pháp chơn thiệt bất nhị, thân mình hiện khắp tất cả thế gian, biết rõ các căn tánh sai biệt của chúng sanh, khắp mọi nơi tập họp đạo Phổ Hiền. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212a21–0212b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Nhãn và chúng Bồ Tát khát ngưỡng, đồng xướng lên quy mạng chư Phật và Phổ Hiền Bồ Tát, nhiều lần ân cần cầu thấy. Lòng tôn kính chân thành là điều kiện để được thấy Phổ Hiền.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Nhãn và chúng Bồ Tát khát ngưỡng, đồng xướng: Nam mô nhứt thiết chư Phật, Nam mô Phổ Hiền Bồ Tát, ba lần rồi cúi đầu đảnh lễ. Phật dạy họ phải kính lễ, ân cần cầu thỉnh, chuyên tâm quán sát mười phương, tưởng thân Phổ Hiền hiện ngay trước mình.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -276,7 +276,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bất khả thuyết thế giới chấn động sáu cách, trổi các thứ nhạc trời, tiếng vang xa đến bất khả thuyết thế giới. Phóng quang minh chiếu khắp bất khả thuyết thế giới làm cho ba ác đạo đều được thoát khổ. Nghiêm tịnh bất khả thuyết thế giới làm cho bất khả thuyết Bồ Tát nhập hạnh Phổ Hiền, bất khả thuyết Bồ Tát viên mãn hạnh nguyện Phổ Hiền thành bực vô thượng chánh giác. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0212b13–0212b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_040" target="_blank" rel="noopener">CBETA T0279_040</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sclqclp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Do thần lực Phật, sức tín giải của chúng Bồ Tát và bổn nguyện của Phổ Hiền Bồ Tát, tự nhiên mưa xuống mười ngàn thứ mây trang nghiêm. Ba nhân duyên ấy hội đủ thì cảnh giới Phổ Hiền hiện bày.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Do thần lực Phật, sức tín giải của chúng Bồ Tát và bổn nguyện của Phổ Hiền Bồ Tát, tự nhiên kết tụ mười ngàn thứ mây báu: mây hoa, mây hương, mây lọng, mây y phục. Bất khả thuyết thế giới chấn động sáu cách, nhạc trời vang khắp, quang minh chiếu khiến ba đường ác được thoát khổ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -306,7 +306,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử phải hoan hỷ<br>Bỏ lìa những chướng cái<br>Nhứt tâm cung kính nghe<br>Hạnh nguyện của Bồ Tát<br>Thưở xưa, chư Bồ Tát<br>Tối Thắng Nhơn Sư Tử<br>Như kia đã tu hành<br>Tôi sẽ tuần tự nói<br>Cũng nói những kiếp số<br>Thế giới và các nghiệp<br>Và đến đấng Vô Ðẳng<br>Ở đó mà xuất thế<br>Quá khứ Phật như vậy <em>(… còn 472 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0261c24–0262a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_049" target="_blank" rel="noopener">CBETA T0279_049</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdtsqsq_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdclmkp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ khuyên Phật tử hoan hỷ, bỏ các triền cái, nhất tâm cung kính nghe hạnh nguyện của chư Bồ Tát thuở xưa. Hạnh Phổ Hiền được trao lại như con đường chung của mọi Bồ Tát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ khuyên Phật tử hoan hỷ, bỏ các triền cái, nhất tâm cung kính nghe hạnh nguyện của chư Bồ Tát. Phổ Hiền sẽ lần lượt nói chư Bồ Tát thuở xưa đã tu hành ra sao, các kiếp số, thế giới và nghiệp, và chư Phật quá khứ do đại nguyện mà xuất thế diệt khổ cho chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

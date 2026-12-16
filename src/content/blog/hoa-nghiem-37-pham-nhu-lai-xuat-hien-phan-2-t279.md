@@ -214,7 +214,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như Lai trí huệ cũng như vậy. Hoặn Thanh Văn trí, hoặc Ðộc Giác trí, hoặc Bồ Tát trí, hoặc hữu vi hạnh trí, hoặc vô vi hạnh trí, tất cả đều nương Như Lai trí mà khởi mà trụ. Vì trí huệ của Như Lai khắp tất cả. Dầu dung khắp tất cả vô lượng trí huệ, mà Như Lai trí huệ vẫn không phân biệt. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0271c29–0272a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đây là tướng thứ năm của tâm Như Lai.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kết tướng thứ năm của tâm Như Lai. Tiếp theo: như từ thủy tế lên đến trời Phi Tưởng Phi Phi Tưởng, chúng sanh ba cõi đều nương hư không mà khởi, mà trụ, hư không dung khắp mà không phân biệt; trí Như Lai cũng làm chỗ nương cho trí Thanh Văn, Độc Giác, Bồ Tát mà không phân biệt.</p>
 
 ### Đoạn 9/24 · quyển 51 · văn xuôi
 
@@ -233,7 +233,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại nữa, chư Phật tử! Ví như Ðại Thiên thế giới, lúc kiếp hỏa khởi đốt cháy tất cả cây cỏ lùm rừng, nhẫn đến núi Thiết Vi, núi Ðại Thiết Vi đều cháy không thừa sót. Giả sử có người cầm cỏ khô ném vào trong lửa đó tất là phải cháy hết. Nhưng cũng cho là cỏ đó được chẳng cháy. Chớ còn không thể nói rằng trí huệ của Ðức Như Lai phân biệt không biết hết tam thế tất cả chúng sanh, tất cả quốc độ, tất cả kiếp số, tất cả các pháp. Vì trí huệ Như Lai bình đẳng thấu rõ tất cả. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0272b12–0272c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_051" target="_blank" rel="noopener">CBETA T0279_051</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddcgsm_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đây là tướng thứ bảy của tâm Như Lai, tiếp theo là ví dụ về đại thiên thế giới.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kết tướng thứ bảy của tâm Như Lai. Tiếp theo là ví dụ lửa kiếp thiêu đại thiên thế giới, cây cỏ cho đến núi Thiết Vi đều cháy hết; dù có thể nói nắm cỏ khô ném vào lửa ấy mà không cháy, cũng không thể nói trí Như Lai có điều gì không biết.</p>
 
 ### Đoạn 11/24 · quyển 51 · văn xuôi
 
@@ -510,7 +510,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Người biết được Ðức Như Lai chuyển pháp luân như vậy, phải biết người này đã tùy thuận tất cả Phật pháp. Không biết như vậy thời chẳng phải là tùy thuận. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0276a06–0276a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_052" target="_blank" rel="noopener">CBETA T0279_052</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sddpckl_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Như Lai có tam muội tên Cứu Cánh Vô Ngại Vô Úy; nhập tam muội rồi, mỗi thân phần đều phóng quang và thuyết pháp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như Lai có tam muội tên Cứu Cánh Vô Ngại Vô Úy; nhập tam muội rồi, nơi mỗi thân, mỗi miệng thành Đẳng Chánh Giác đều phát ra ngôn âm bằng số chúng sanh, mỗi ngôn âm đủ các tiếng khác nhau mà chuyển pháp luân, khiến tất cả chúng sanh hoan hỷ.</p>
 
 <!-- VIETLAI:END -->
 

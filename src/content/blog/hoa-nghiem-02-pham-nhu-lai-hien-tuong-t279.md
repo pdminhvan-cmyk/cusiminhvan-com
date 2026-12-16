@@ -132,7 +132,7 @@ Phần này đi lần lượt qua **toàn bộ 39 đoạn kinh** mà bài phụ 
 <p class="viet">Lúc bấy giờ, chư Bồ Tát và tất cả Thế Gian Chủ nghĩ rằng: "Thế nào là địa vị của chư Phật? Thế nào là cảnh giới của chư Phật? Thế nào là chư Phật gia trì? Thế nào là chỗ làm của chư Phật? Thế nào là lực của chư Phật? Thế nào là vô sở úy của chư Phật? Thế nào là tam muội của chư Phật? Thế nào là thần thông của chư Phật? Thế nào là chư Phật tự tại? Thế nào là chư Phật không ai nhiếp thủ được? Thế nào là mắt của chư Phật? Thế nào là tai của chư Phật? Thế nào là mũi của chư Phật? Thế nào là lưỡi của chư Phật? Thế nào là thân của chư Phật? Thế nào là ý của chư Phật? Thế nào là thân quang của chư Phật? Thế nào là quang minh của chư Phật? Thế nào là tiếng của chư Phật? Thế nào là trí của chư Phật? Mong Ðức Thế Tôn xót thương chúng tôi mà khai diễn cho. Lại thập phương chư Phật đều vì chư Bồ Tát mà diễn thuyết thế giới hải, chúng sanh hải, pháp giới an lập hải, Phật hải, Phật ba la mật hải, Phật giải thoát hải, Phật biến hóa hải, Phật diễn thuyết hải, Phật danh hiệu hải, Phật thọ lượng hải, và diễn nói Bồ Tát thệ nguyện hải, Bồ Tát phát thu hải, Bồ Tát trợ đạo hải, Bồ Tát thừa hải, Bồ Tát hạnh hải, Bồ Tát xuất ly hải, Bồ Tát thần thông hải, Bồ Tát ba la mật hải, Bồ Tát địa hải, Bồ Tát trí hải. Mong Ðức Thế Tôn cũng vì chúng tôi mà diễn thuyết như vậy". Lúc đó, do thần lực của chư Bồ Tát, nơi trong tất cả lùm mây đồ cúng dường tự nhiên vang ra tiếng nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0026a16–0026b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Mở đầu phẩm Như Lai Hiện Tướng, chư Bồ Tát và các Thế Gian Chủ thầm nghĩ, mong được Phật khai thị về các địa, cảnh giới, công đức của chư Phật. Pháp hội bắt đầu từ những câu hỏi trong tâm đại chúng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Mở đầu phẩm Như Lai Hiện Tướng, chư Bồ Tát và các Thế Gian Chủ thầm nghĩ, mong được Phật khai thị về các địa, cảnh giới, công đức của chư Phật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -184,7 +184,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lúc bấy giờ Ðức Thế Tôn biết tâm niệm của chư Bồ Tát liền từ trên mặt, trong răng phóng ra vi trần số quang minh. Những là quang minh bửu hoa khắp soi sáng, những quang minh các thứ tiếng trang nghiêm pháp giới, những quang minh giăng bủa mây vi diệu, những quang minh thập phương chư Phật ngồi đạo tràng hiện thần biến, những quang minh mây lọng báu, những quang minh đầy khắp pháp giới vô ngại, những quang minh trang nghiêm khắp soi tất cả cõi Phật, những quang minh kiến lập bửu tràng kim cang thanh tịnh, những quang minh khắp trang nghiêm chúng hội đạo tràng Bồ Tát, những quang minh diệu âm xưng dương tất cả danh hiệu chư Phật. Phật phóng ra vi trần số quang minh như vậy. Mỗi quang minh này lại có vi trần số quang minh làm quyến thuộc. Tất cả quang minh đủ màu báu đẹp, chiếu khắp mười phương đều một ức Phật sát vi trần số thế giới. Chúng Bồ Tát trong những thế giới đó từ nơi quang minh đều được thấy Hoa Tạng thế giới trang nghiêm này. Do thần lực của Phật, quang minh đó ở trước tất cả chúng hội Bồ Tát xướng kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0026b29–0026c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Biết tâm niệm của chư Bồ Tát, Thế Tôn từ trong răng nơi mặt phóng ra vô số quang minh. Phật trả lời câu hỏi thầm bằng ánh sáng trước khi có lời.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Biết tâm niệm của chư Bồ Tát, Thế Tôn từ trong răng nơi mặt phóng ra vô số quang minh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -475,7 +475,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong mười ức Phật sát vi trần số thế giới hải như vậy có mười ức vi trần số đại Bồ Tát, mỗi Ðại Bồ Tát có thế giới hải vi trần số chúng Bồ Tát đồng đến tập hội. Mỗi Bồ Tát đều hiện thế giới hải vi trần số mây, các thứ đồ trang nghiêm cúng dường đều khắp hư không mà chẳng tan mất. Hiện những mây như thế rồi, chư Bồ Tát đồng hướng Phật kính lễ, cúng dường. Tùy theo phương hướng của mình đến, chư Bồ Tát đều hóa làm các thứ bửu tòa sư tử trang nghiêm rồi ngồi kiết già trên bửu tòa đó.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028c10–0028c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mười ức biển thế giới như vậy có vô số đại Bồ Tát, mỗi vị có vô số Bồ Tát quyến thuộc theo cùng. Pháp hội bao trùm pháp giới.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Trong mười ức biển thế giới như vậy có vô số đại Bồ Tát, mỗi vị có vô số Bồ Tát quyến thuộc theo cùng.</p>
 
 ### Đoạn 17/39 · quyển 6 · văn xuôi
 
@@ -487,7 +487,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Trong mỗi vi trần đó đều có mười thế giới vi trần số những cõi rộng lớn. Trong mỗi cõi này đều có tam thế chư Phật Thế Tôn. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0028c26–0029b12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Sau khi ngồi, trong mỗi lỗ chân lông của chư Bồ Tát hiện vô số quang minh nhiều màu báu. Thân Bồ Tát cũng là nơi hiện cảnh giới.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Sau khi ngồi, trong mỗi lỗ chân lông của chư Bồ Tát hiện vô số quang minh nhiều màu báu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -691,7 +691,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Tất cả chư Như Lai<br>Xa lìa các hình tướng<br>Nếu biết được pháp này<br>Mới thấy đấng Ðạo Sư.<br>Bồ Tát trong chánh định<br>Huệ Quang khắp sáng rõ<br>Biết được tất cả Phật<br>Thể tánh vốn tự tại.<br>Thấy Phật thể chơn thật<br>Thời hộ pháp thậm thâm<br>Khắp quan sát pháp giới<br>Tùy nguyện mà thọ thân.<br>Từ nơi biển phước sanh <em>(… còn 28 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0031c01–0031c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_006" target="_blank" rel="noopener">CBETA T0279_006</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_qsmdmsc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: chư Như Lai xa lìa các hình tướng; ai biết được pháp này mới thấy được Đạo Sư. Thấy Phật là thấy pháp, không chấp tướng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: chư Như Lai xa lìa các hình tướng; ai biết được pháp này mới thấy được Đạo Sư.</p>
 
 ### Đoạn 33/39 · quyển 6 · văn xuôi
 

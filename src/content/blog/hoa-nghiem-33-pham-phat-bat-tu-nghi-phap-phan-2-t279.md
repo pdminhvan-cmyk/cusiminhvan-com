@@ -367,7 +367,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử! Giả sử mười phương thế giới, tất cả chúng sanh trong đó, thân của họ đều lớn bằng tất cả thuyết Phật sát vi trần số thế giới, nhẹ nặng cũng bằng. Chư Phật có thể để tất cả chúng sanh đó trên đầu một ngón tai, tất cả đầu ngón tai cũng đều như vậy, trải qua suốt tất cả kiếp vị lai, đem tất cả chúng sanh ấy vào mỗi mỗi thế giới khắp hư không cùng pháp giới không thừa sót. Mà thân tâm của Phật trọn không mỏi nhọc. Ðây là tràng đại kim cang dũng kiện pháp thứ tư của chư Phật. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249a23–0249b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Giả sử chúng sanh mười phương đều có thân lực lớn, cùng lúc dồn hết sức, cũng không lay động được một sợi lông của Phật. Đây là sức lực vô tận của chư Phật.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Giả sử chúng sanh khắp mười phương đều có thân lớn bằng vô số thế giới, chư Phật có thể đặt tất cả chúng sanh ấy trên một đầu ngón tay, suốt kiếp vị lai đưa đi khắp các thế giới cùng pháp giới, mà thân tâm Phật vẫn không hề mỏi mệt.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -392,7 +392,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật tử! Tất cả chư Phật đều dùng đức tướng trang nghiêm hông ngực như kim cang không bị tổn hoại. Ngồi kiết già dưới cội Bồ Ðề, quân ma số đông vô biên, các thứ dị hình rất đáng kinh sợ, chúng sanh thấy đó không ai chẳng kinh sợ, hãi hùng cuồng loạn hoặc ngất chết. Chúng ma như vậy đầy chật hư không, Như Lai thấy đó lòng chẳng sợ, chẳng biến sắc, chẳng động một lông, cũng chẳng phân biệt lìa những hỉ nộ, vắng lặng thanh tịnh, trụ chỗ của Phật trụ, đủ sức từ bi, các căn điều phục, tâm vô úy và hay dẹp phục tất cả quân ma, khiến chúng ma hồi tâm cúi đầu quy y, rồi sau đó Ðức Phật dùng tam luân giáo hóa, khiến họ đều phát tâm Vô thượng Bồ Ðề, vĩnh viễn chẳng thối chuyển. Ðây là tràng đại kim cang dũng kiện pháp thứ sáu của chư Phật.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0249b06–0249c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật có hạng ngồi trang nghiêm như kim cang, không bị tổn hoại, ngồi kiết già vững chãi.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật có thân ngực trang nghiêm như kim cang, không bị tổn hoại. Khi Phật ngồi kiết già dưới cội bồ đề, quân ma đông vô biên với hình dạng đáng sợ đầy chật hư không, Như Lai thấy mà lòng không sợ, không biến sắc, không động một sợi lông.</p>
 
 ### Đoạn 14/24 · quyển 47 · văn xuôi
 
@@ -450,7 +450,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những là tất cả chư Phật quyết định từ Trời Ðâu Suất thọ mãn hạ sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0250a22–0250b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Pháp kim cang dũng mãnh của chư Phật vô lượng vô biên bất tư nghì, vượt mọi chúng sanh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Pháp tràng kim cang dũng mãnh của chư Phật vô lượng vô biên bất tư nghì, chúng sanh và hàng nhị thừa không thể hiểu biết, trừ người được Như Lai dùng thần lực gia hộ. Tiếp đó kinh nói mười pháp quyết định, như chư Phật quyết định từ trời Đâu Suất hạ sanh.</p>
 
 ### Đoạn 18/24 · quyển 47 · văn xuôi
 
@@ -552,7 +552,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Năm là tất cả chư Phật hay ở nơi một vi trần hiện bất khả thuyết bất khả thuyết Bồ Tát thọ ký. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0251b05–0251b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_047" target="_blank" rel="noopener">CBETA T0279_047</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scsqktt_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật trong một vi trần hiện vô số chư Phật xuất thế. Lớn nhỏ không ngăn ngại là nét đặc trưng của cảnh giới Hoa Nghiêm.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Chư Phật có thể trong một vi trần hiện bất khả thuyết chư Phật xuất thế, chuyển pháp luân thanh tịnh, và vô số chúng sanh được giáo hóa điều phục.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

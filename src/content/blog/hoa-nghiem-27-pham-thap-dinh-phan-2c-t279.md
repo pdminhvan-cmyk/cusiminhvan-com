@@ -33,7 +33,7 @@ Phần này đi lần lượt qua **toàn bộ 8 đoạn kinh** mà bài phụ t
 <p class="viet">Bồ Tát lại ở trong vô lượng kiếp như vậy mà trụ nơi tam muội nầy: cũng nhập, cũng khởi, cũng thành tựu thế giới, cũng điều phục chúng sanh, cũng rõ khắp pháp giới, cũng biết khắp tam thế, cũng diễn thuyết các pháp, cũng hiện đại thần thông các thứ phương tiện vô trước vô ngại, vì nơi pháp giới được tự tại. Khéo phân biệt nhãn, khéo phân biệt nhĩ, tỷ, thiệt, thân, khéo phân biệt ý. Các thứ sai biệt chẳng đồng như vậy đều khéo phân biệt tột ngằn mé. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0220c19–0221a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát ở trong các thế giới không ngừng tu hạnh Bồ Tát, một kiếp, trăm kiếp cho đến vô số kiếp. Thời gian dài không làm Ngài mỏi mệt.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát ở trong các thế giới không ngừng tu hạnh Bồ Tát, một kiếp, trăm kiếp cho đến bất khả thuyết kiếp. Trong vô lượng kiếp ấy, Ngài trụ tam muội này, vừa nhập vừa khởi, vừa thành tựu thế giới vừa điều phục chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -80,7 +80,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát trụ tam muội nầy được đông phương mười ngàn vô số Phật sát vi trần số danh hiệu chư Phật nhiếp thọ. Mỗi mỗi danh hiệu Phật nầy lại có mười ngàn vô số Phật sát vi trần số Phật đều riêng khác. Như đông phương, chín phương kia cũng như vậy. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0221a18–0221b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Những công đức ấy Bồ Tát đều đã làm xong, đã gom góp, đã trang nghiêm, đủ thanh tịnh. Tu hành trong tam muội là tu trọn vẹn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Những công đức ấy Bồ Tát đều đã làm xong, đã chứa nhóm, đã trang nghiêm, đã thanh tịnh, đã thấu suốt, đã nhiếp thọ, đáng được khen ngợi, kiên cố và thành tựu.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -223,7 +223,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Đại Bồ Tát trụ nơi tam muội nầy có thể rõ biết vô số vô lượng vô biên vô đẳng bất khả sổ bất khả xưng bất khả tư bất khả lượng bất khả thuyết bất khả thuyết bất khả thuyết tất cả tam muội. Cảnh giới của mỗi mỗi tam muội đó quảng đại vô lượng. Trong cảnh giới đó hoặc nhập, hoặc xuất, hoặc trụ, chỗ có tướng trạng, chỗ có thị hiện, chỗ có hành xứ, chỗ có đẳng lưu, chỗ có tự tánh,chỗ có trừ diệt, chỗ có xuất ly, tất cả như vậy đều thấy rõ cả. <em>(… còn 48 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0222a12–0223b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_042" target="_blank" rel="noopener">CBETA T0279_042</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scmsmll_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát biết rõ vô số, vô lượng, vô biên, không thể đếm, không thể nói những tam muội và cảnh giới. Ngôn ngữ chỉ có thể dùng các con số bất khả để gợi tả.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát trụ tam muội này biết rõ vô số, vô lượng, bất khả thuyết tam muội; cảnh giới mỗi tam muội rộng lớn vô lượng, chỗ nhập, xuất, trụ, tướng trạng, tự tánh và xuất ly đều thấy rõ. Kinh ví như từ cung Long Vương ở ao A Nậu Đạt chảy ra bốn dòng sông lớn.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

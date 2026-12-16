@@ -97,7 +97,7 @@ Phần này đi lần lượt qua **toàn bộ 49 đoạn kinh** mà bài phụ 
 <p class="viet">Tất cả pháp đều là huyễn-trụ, do những huyễn duyên ngã kiến vân vân sanh khởi. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0419c14–0420a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng tử Đức Sanh và đồng nữ Hữu Đức nói hai vị chứng được Bồ Tát giải thoát tên “Huyễn Trụ”, nhờ đó thấy tất cả thế giới đều là huyễn trụ. Thấy mọi sự như huyễn là nền của pháp môn này.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng tử Đức Sanh và đồng nữ Hữu Đức nói hai vị chứng được Bồ Tát giải thoát tên “Huyễn Trụ”, nhờ đó thấy tất cả thế giới đều là huyễn trụ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -123,7 +123,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lâu các nầy có ra là do bồ tát thiện căn quả báo do bồ tát niệm lực, nguyện lực, tự tại lực, thần thông lực, do bồ tát thiện xảo phương tiện, do Bồ tát phước đức trí huệ. <em>(… còn 6 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0420a02–0420a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nói xong môn giải thoát, hai vị dùng sức thiện căn bất tư nghì làm thân Thiện Tài nhu nhuyến, sáng bóng, rồi dặn dò thêm. Thầy không chỉ dạy mà còn nâng đỡ thân tâm người học.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nói xong môn giải thoát, hai vị dùng sức thiện căn bất tư nghì làm thân Thiện Tài nhu nhuyến, sáng bóng, rồi dặn dò thêm.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -155,7 +155,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Di Lặc Bồ Tát có thể nhuận trạch thiện căn của ngươi. Có thể tăng trưởng tâm Bồ đề của ngươi, có thể kiên cố chí của ngươi, có thể thêm pháp lành cho ngươi, có thể lớn căn Bồ tát cho ngươi, có thể chỉ bày pháp vô ngại cho ngươi, có thể làm cho vào bậc Phổ Hiền, có thể nói nguyện Bồ tát cho ngươi, có thể nói hạnh Phổ Hiền cho ngươi, có thể vì ngươi mà nói tất cả Bồ tát hạnh nguyện làm thành công đức. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0420a27–0420b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Hai vị nói Bồ Tát Di Lặc có thể nhuận thiện căn, tăng trưởng tâm Bồ đề, làm kiên cố chí nguyện của Thiện Tài. Thiện Tài được hướng đến vị Bồ Tát sẽ thành Phật kế tiếp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hai vị nói Bồ Tát Di Lặc có thể nhuận thiện căn, tăng trưởng tâm Bồ đề, làm kiên cố chí nguyện của Thiện Tài.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -178,7 +178,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Vì Bồ Tát phải gieo vô lượng thiện căn, phải chứa vô lượng Bồ đề cụ, phải tu vô lượng Bồ đề nhơn, phải học vô-lượng xảo hồi hướng, phải giáo hóa vô lượng chúng sanh giới, phải biết vô lượng chúng sanh tâm, phải biết vô lượng chúng sanh căn, phải rõ vô lượng chúng sanh giải, phải quán vô lượng chúng sanh hạnh, phải điều phục vô lượng chúng sanh, phải đoạn vô lượng phiền não, phải tịnh vô lượng nghiệp tập, phải diệt vô lượng tà kiến, phải trừ vô lượng tâm tạp nhiễm, phải phát vô lượng tâm thanh tịnh, phải nhổ vô lượng tên độc khổ, phải cạn vô lượng biển aí dục, phải phá vô lượng tối vô minh, phải xô vô lượng núi ngã mạn, phải bức đứt vô lượng dây sanh tử, phải qua khỏi vô lượng vòng hữu lậu, phải khô vô lượng biển thọ sanh, phải làm cho vô lượng chúng sanh ra khỏi bùn lầy ngũ dục, phải khiến vô lượng chúng sanh lìa ngục tù tam giới, phải đặt vô lượng chúng sanh ở trong thánh đạo, phải tiêu diệt vô lượng hạnh tham dục, phải trừ sạch vô lượng hạnh sân hận, phải phá trừ vô lượng hạnh ngu si, phải siêu vô lượng lưới ma, phải lìa vô lượng nghiệp ma, phải rửa sạch Bồ tát vô lượng dục lạc, phải tăng trưởng Bồ tát vô lượng phương tiện, phải xuất sanh bồ tát vô-lượng căn tăng thượng, phải sáng sạch Bồ tát vô lượng quyết định giải, phải xu nhập Bồ tát vô lượng bình đẳng, phải thanh tịnh bồ tát vô lượng công đức, phải tu tập Bồ tát vô lượng công hạnh, phải thị hiện Bồ tát vô lượng hạnh tùy thuận thế gian, phải sanh vô lượng sức tịnh tín, phải trụ vô lượng sức tinh tấn, phải thanh tịnh vô lượng sức chánh niệm, phải thành mãn vô lượng sức tam muội, phải khởi vô lượng sức tịnh huệ, phải kiên cố vô lượng sức thắng giải, phải tích tập vô lượng sức phước đức, phải lớn vô lượng sức trí huệ, phải phát khởi vô lượng sức Bồ tát, phải viên mãn vô lượng sức Như Lai, phải phân biệt vô lượng pháp môn, phải rõ biết vô lượng pháp môn, phải thanh tịnh vô lượng pháp môn, phải sanh vô-lượng pháp quang minh, phải làm vô lượng pháp chiếu diệu, phải chiếu vô lượng phẩm loại căn, phải biết vô lượng phiền não bịnh, phải chứa vô lượng diệu pháp dược, phải chữa vô lượng bịnh của chúng sanh, phải sắm sửa vô lượng đồ cúng cam lộ, phải đến vô lượng Phật độ, phải cúng dường vô lượng Như Lai, phải vào vô lượng Bồ tát hội, phải thọ vô lượng Phật giáo, phải nhẫn vô lượng tội chúng sanh, phải diệt vô lượng nạn ác đạo, phải khiến vô lượng chúng sanh sanh về thiện đạo, phải dùng pháp tứ nhiếp để nhiếp vô lượng chúng sanh, phải tu vô lượng môn tổng trì, phải sanh vô lượng môn đại nguyện, phải tu vô lượng sức đại từ đại nguyện, phải siêng cầu vô lượng phật pháp thường không thôi dứt, phải khởi vô lượng sức tư duy, phải khởi vô lượng sự thần thông, phải tịnh vô lượng trí quang minh, phải qua đến vô lượng loài chúng sanh, phải thọ vô-lượng đời trong các cõi, phải hiện vô lượng thân sai biệt, phải biết vô lượng pháp ngôn từ, phải nhập vô-lượng tâm sai biệt, phải biết Bồ tát đại cảnh giới, phải trụ Bồ tát đại cung điện, phải quán bồ tát thậm thâm diệu pháp, phải biết cảnh giới khó biết của Bồ Tát, phải thật hành những hạnh khó làm của Bồ Tát, phải đầy đủ oai đức tôn trọng của Bồ Tát, phải đi theo chánh vị khó nhập của Bồ Tát, phải biết những hạnh của Bồ Tát, phải hiện thần lực phổ biến của Bồ Tát, phải thọ pháp vân bình đẳng của Bồ Tát, phải làm rộng vô biên hạnh của Bồ Tát, phải viên mãn Ba la mật của Bồ Tát, phải thọ vô lượng ký biệt của Bồ Tát, phải nhập vô lượng nhẫn môn của Bồ Tát, phải tu vô lượng địa vị của Bồ Tát, phải thanh tịnh vô lượng pháp môn của Bồ Tát, phải đồng với chư Bồ Tát : Trụ vô biên kiếp cúng dường vô lượng Phật, nghiêm tịnh bất khả thuyết phật độ. Xuất sanh bất khả thuyết Bồ tát nguyện. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0420b09–0421a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Hai vị dặn: chớ đem tâm có hạn lượng mà tu lục độ, trụ thập địa, tịnh cõi Phật, thờ thiện tri thức. Bồ Tát phải gieo căn lành không giới hạn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hai vị dặn: chớ đem tâm có hạn lượng mà tu lục độ, trụ thập địa, tịnh cõi Phật, thờ thiện tri thức.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -301,7 +301,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Ngươi cầu Thiện tri thức chẳng nên nhàm mỏi. Ngươi thỉnh hỏi Thiện tri thức chớ sợ khổ nhọc. Ngươi gần gũi Thiện tri thức chớ có thối chuyển. Ngươi cúng dường Thiện tri thức chớ có thôi nghỉ. Ngươi lãnh thọ lời dạy của Thiện tri thức chớ có lầm lộn, ngươi học hạnh của Thiện tri thức chớ có nghi hoặc. Ngươi nghe Thiện tri thức diễn nói môn xuất ly chẳng nên dụ dự. Thấy Thiện tri thức tùy phiền não hành chớ có hiềm lạ. Ở chỗ Thiện tri thức phải sanh lòng thâm tín tôn kính chẳng nên biến đổi. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0421a04–0421a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Lời dặn tiếp: cầu thiện tri thức chớ nhàm mỏi, thưa hỏi chớ sợ khổ nhọc, gần gũi chớ thối chuyển. Đây là thái độ cần có suốt đường tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lời dặn tiếp: cầu thiện tri thức chớ nhàm mỏi, thưa hỏi chớ sợ khổ nhọc, gần gũi chớ thối chuyển.</p>
 
 ### Đoạn 6/49 · quyển 77 · văn xuôi
 
@@ -310,7 +310,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Bồ Tát do Thiện tri thức nhiệm trì nên chẳng đọa ác đạo, do Thiện tri thức nhiếp thọ mà chẳng thối đại thừa, do Thiện tri thức hộ niệm mà chẳng phạm Bồ tát giới, do Thiện tri thức thủ hộ mà chẳng theo ác tri thức, do Thiện tri thức dưỡng dục mà chẳng quyết Bồ tát pháp, do Thiện tri thức nhiếp thủ mà siêu việt hạng phàm phu, do Thiện tri thức giáo hối mà siêu việt bực nhị thừa, do Thiện tri thức dìu dắt mà được ra khỏi thế gian, do Thiện tri thức trưởng dưỡng mà có thể chẳng nhiễm thế pháp, do kính thờ Thiện tri thức mà tu tất cả bồ tát hạnh, do cúng dường Thiện tri thức mà đủ tất cả pháp trợ đạo, do thân cận Thiện tri thức mà chẳng bị nghiệp hoặc nhiếp phục, do nương dựa Thiện tri thức mà thế lực kiên cố chẳng sợ ma chúng, do y chỉ Thiện tri thức mà tăng trưởng tất cả pháp Bồ đề phần. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0421a28–0421b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nhờ thiện tri thức gìn giữ nên chẳng đọa ác đạo, nhờ nhiếp thọ nên chẳng thối đại thừa, nhờ hộ niệm nên chẳng phạm lỗi. Mỗi lợi ích đều nhờ thầy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát nhờ thiện tri thức gìn giữ nên chẳng đọa ác đạo, nhờ nhiếp thọ nên chẳng thối đại thừa, nhờ hộ niệm nên chẳng phạm lỗi.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -380,7 +380,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Thiện tri thức như từ-mẫu, vì xuất sanh phật chủng. Như từ phụ, vì lợi ích rộng lớn. Như nhũ mẫu, vì thủ hộ chẳng cho làm ác. Như giáo sư, vì dạy sở học của Bồ Tát. Như đạo sư, vì hay chỉ đường Ba la mật. Như lương y, vì hay chữa bịnh phiền não. Như Tuyết Sơn, vì tăng trưởng thuốc nhất thiết trí. Như dũng tướng, vì dẹp trừ tất cả sự bố úy. Như người đưa đò, vì làm cho ra khỏi dòng sanh tử. Như lái thuyền, vì khiến đến bửu sở trí huệ. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0421b25–0421c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện tri thức như mẹ hiền vì xuất sanh giống Phật, như cha hiền vì lợi ích rộng lớn, như nhũ mẫu vì giữ gìn chẳng cho làm ác, như thầy dạy. Các ví dụ cho thấy ơn thầy toàn diện.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện tri thức như mẹ hiền vì xuất sanh giống Phật, như cha hiền vì lợi ích rộng lớn, như nhũ mẫu vì giữ gìn chẳng cho làm ác, như thầy dạy.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -414,7 +414,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại phải ở nơi tự thân, tưởng cầu được độ. Nơi Thiện tri thức, tưởng là người lái thuyền. Nơi pháp của Thiện tri thức dạy, tưởng là thuyền là chèo. Nơi chỗ tu hành, tưởng là đến bờ kia. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0421c19–0422a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Với tự thân hãy tưởng là người bệnh, với thiện tri thức hãy tưởng là y vương, với pháp thầy dạy hãy tưởng là thuốc. Ví dụ thầy thuốc chữa bệnh được dùng cho việc học đạo.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Với tự thân hãy tưởng là người bệnh, với thiện tri thức hãy tưởng là y vương, với pháp thầy dạy hãy tưởng là thuốc.</p>
 
 ### Đoạn 9/49 · quyển 77 · văn xuôi
 
@@ -425,7 +425,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại phải ở nơi tự thân, tưởng là con cái. Nơi Thiện tri thức, tưởng là cha mẹ. Nơi pháp của Thiện tri thức dạy, tưởng là gia nghiệp. Nơi chỗ tu hành, tưởng là nối nghiệp nhà. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0422a11–0422a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Lại tưởng tự thân là kẻ đang gặp chỗ đáng sợ, thiện tri thức là người dũng mãnh, pháp thầy dạy là dao gậy để tự vệ. Thêm một ví dụ về sự cần thiết của thầy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lại tưởng tự thân là kẻ đang gặp chỗ đáng sợ, thiện tri thức là người dũng mãnh, pháp thầy dạy là dao gậy để tự vệ.</p>
 
 ### Đoạn 10/49 · quyển 77 · văn xuôi
 
@@ -439,7 +439,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện tri thức thanh tịnh tâm Bồ đề, như lửa hừng luyện chơn kim. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0422a23–0422b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phát tâm và suy nghĩ như vậy mà gần thiện tri thức thì chí nguyện được thanh tịnh. Thái độ đúng quyết định lợi ích của việc gần thầy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phát tâm và suy nghĩ như vậy mà gần thiện tri thức thì chí nguyện được thanh tịnh.</p>
 
 ### Đoạn 11/49 · quyển 77 · văn xuôi
 
@@ -451,7 +451,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Tóm lại, Bồ Tát nếu có thể tùy thuận lời dạy của Thiện tri thức, thời được mười bất khả thuyết trăm ngàn ức na do tha công đức thời thanh tịnh mười bất khả thuyết trăm ngàn na do tha thâm tâm, thời lớn mười bất khả thuyết trăm ngàn ức na do tha Bồ tát căn, thời thành mười bất khả thuyết trăm ngàn ức na do tha Bồ tát lực, thời dứt mười bất khả thuyết trăm ngàn ức a tăng kỳ chướng, thời siêu mười bất khả thuyết trăm ngàn ức a tăng kỳ ma cảnh, thời nhập mười bất khả thuyết trăm ngàn ức a tăng kỳ pháp môn, thời mãn mười bất khả thuyết trăm ngàn ức a tăng kỳ trợ đạo, thời tu mười bất khả thuyết trăm ngàn ức a tăng kỳ diệu hạnh, thời phát mười bất khả thuyết trăm ngàn ức a tăng kỳ đại nguyện.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0422b03–0422b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện tri thức tăng trưởng pháp lành như trăng tròn sáng đầy, soi sáng pháp giới như mặt trời chiếu khắp thế gian. Lời tán thán khép lại phần dạy về thiện tri thức.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện tri thức tăng trưởng pháp lành như trăng tròn sáng đầy, soi sáng pháp giới như mặt trời chiếu khắp thế gian.</p>
 
 ### Đoạn 12/49 · quyển 77 · văn xuôi
 
@@ -460,7 +460,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nầy Thiện nam tử ! Ta lại lược nói Bồ tát hạnh, tất cả Bồ Tát Ba la mật, tất cả Bồ tát địa, tất cả Bồ tát nhẫn, tất cả Bồ tát tổng trì môn, tất cả Bồ tát tam muội môn, tất cả Bồ tát thần thông trí, tất cả Bồ tát hồi hướng, tất cả Bồ tát nguyện, tất cả Bồ tát thành tựu phật pháp. Đều do sức của Thiện tri thức. Đều dùng Thiện tri thức làm căn bổn. Đều nương Thiện tri thức mà sanh. Đều nương Thiện tri thức mà ra. Đều nương Thiện tri thức mà lớn. Đều nương Thiện tri thức mà trụ. Đều do Thiện tri thức làm nhân duyên. Đều do Thiện tri thức hay phát khởi. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0422b14–0422c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Hai vị nói lược về hạnh Bồ Tát: các Ba la mật, các địa, các nhẫn, các môn tổng trì, các tam muội. Tất cả đều nhờ thiện tri thức mà được.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Hai vị nói lược về hạnh Bồ Tát: các Ba la mật, các địa, các nhẫn, các môn tổng trì, các tam muội.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -496,7 +496,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thiện Tài lại quán thân nầy là nhà khổ sanh lão bịnh tử. Nguyện tận kiếp vị lai tu Bồ tát đạo giáo hóa chúng sanh, gặp chư Như Lai thành tựu phật pháp, du hành tất cả cõi phật, kính thờ tất cả pháp sư, trụ trì tất cả phật giáo, tìm cầu tất cả pháp lữ, thấy tất cả Thiện tri thức, chứa họp tất cả những phật pháp, làm nhơn duyên cho tất cả Bồ tát nguyện trí thân. Lúc nghĩ như vậy, Thiện Tài được thêm lớn vô lượng thiện căn. Liền ở nơi tất cả Bồ Tát thâm tín tôn trọng, tưởng là hi hữu, tưởng là đại sư, các căn thanh tịnh, pháp lành càng thêm, khởi tất cả Bồ tát cung kính cúng dường, làm tất cả Bồ Tát cúi mình chắp tay, sanh con mắt thấy khắp thế gian của tất cả Bồ Tát, khởi lòng nhớ khắp chúng sanh của tất cả Bồ Tát, hiện vô lượng thân nguyện hóa của tất cả Bồ Tát, xuất âm thanh nói khen thanh tịnh của tất cả Bồ Tát, thấy tất cả chư Phật và Bồ Tát quá khứ, hiện tại, thị hiện thành đạo và thần thông biến hóa ở khắp mọi nơi. Nhẫn đến không có một chỗ nhỏ nào bằng đầu sợi lông mà chẳng châu biến.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0422c04–0422c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài quán thân này là nhà khổ của sanh già bệnh chết, nguyện tận vị lai tu Bồ Tát đạo, giáo hóa chúng sanh, gặp chư Như Lai. Quán khổ đi đôi với phát nguyện.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài quán thân này là nhà khổ của sanh già bệnh chết, nguyện tận vị lai tu Bồ Tát đạo, giáo hóa chúng sanh, gặp chư Như Lai.</p>
 
 ### Đoạn 14/49 · quyển 77 · văn xuôi
 
@@ -516,7 +516,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Vì sức đại nguyện tín giải sâu nên nhập môn trí huệ thân bình đẳng khắp tất cả xứ. Hiện thân mình ở khắp trước chư Như Lai, chư Bồ Tát, chư Thiện tri thức, chư Phật tháp miếu, chư Phật hình tượng, ở trước tất cả chỗ ở của chư Phật chư Bồ Tát, tất cả pháp bửu, tất cả Thanh Văn, Bích Chi Phật và tháp miếu của chư vị ấy. Cũng hiện thân mình ở trước tất cả Thánh Chúng, tất cả Phụ Mẫu, Tất cả Chúng sanh, tất cả chỗ, Thiện Tài đều tôn trọng lễ tán suốt vị lai tế không thôi nghỉ, khắp hư không vì chẳng có biên lượng, khắp pháp giới vì không chướng ngại, khắp thiệt tế vì khắp tất cả, khắp Như Lai vì vô phân biệt, dường như bóng vì tùy trí hiện, dường như mộng vì từ tư duy khởi, giống như tượng vì thị hiện tất cả, dường như vang vì theo duyên mà phát, không có sanh vì xoay vần khởi diệt, không có tánh vì theo duyên mà chuyển. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0423a01–0423a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đến nước Hải Ngạn, Thiện Tài dùng tâm tôn trọng, cúng dường, xưng tán, quán sát, nguyện lực, tưởng niệm như vậy mà hướng về lầu các của Bồ Tát Di Lặc. Mọi tâm lành đều dồn về cuộc gặp này.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đến nước Hải Ngạn, Thiện Tài dùng tâm tôn trọng, cúng dường, xưng tán, quán sát, nguyện lực, tưởng niệm như vậy mà hướng về lầu các của Bồ Tát Di Lặc.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -567,7 +567,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Rời đoạn kiến nên biết hồi hướng, rời thường kiến nên biết vô sanh, rời vô nhơn kiến nên biết chánh nhơn, rời điên đảo kiến nên biết như thật lý, rời tự tại kiến nên biết chẳng do nơi khác, rời tự tha kiến nên biết từ duyên khởi, rời biên chấp kiến nên biết pháp giới vô biên, rời vãng lai kiến nên biết như ảnh tượng, rời hữu vô kiến nên biết chẳng sanh diệt, rời nhất thiết pháp kiến nên biết không vô sanh, nên biết chẳng tự tại, nên biết do nguyện lực xuất sanh, rời nhất thiết tướng kiến nên nhập vô tướng tế. <em>(… còn 57 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0423a18–0424a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài khen lầu các là chỗ ở của người rời đoạn kiến nên biết hồi hướng, rời thường kiến nên biết vô sanh, rời vô nhân kiến nên biết chánh nhân. Mỗi tà kiến được bỏ đi kèm một chánh kiến.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài khen lầu các là chỗ ở của người rời đoạn kiến nên biết hồi hướng, rời thường kiến nên biết vô sanh, rời vô nhân kiến nên biết chánh nhân.</p>
 
 ### Đoạn 17/49 · quyển 77 · văn xuôi
 
@@ -576,7 +576,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Là chỗ ở của bậc dầu hành cửu thứ đệ định mà chẳng nhàm lìa thọ sanh dục giới, dầu biết tất cả pháp vô sanh vô diệt mà chẳng tác chứng nơi thiệt tế, dầu nhập ba môn giải thoát mà chẳng lấy quả giải thoát của Thanh Văn, dầu quán tứ thánh đế mà chẳng trụ quả Tiểu thừa, dầu quán duyên khởi thậm thâm mà chẳng trụ rốt ráo tịch diệt, dầu tu bát thánh đạo mà chẳng cầu thoát hẳn thế gian, dầu siêu phàm phu địa mà chẳng sa Thanh Văn Bích Chi Phật Địa, dầu quán ngũ thủ uẩn mà chẳng diệt hẳn các uẩn, dầu siêu xuất tứ ma mà chẳng phân biệt các ma, dầu chẳng chấp lục xứ mà chẳng dứt hẳn lục xứ, dầu an trụ chân như, mà chẳng đọa thiệt tế, dầu nói tất cả thừa mà chẳng bỏ đại thừa.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0424a11–0424a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Lầu các là chỗ ở của bậc tuy tu chín thứ đệ định mà không nhàm thọ sanh cõi dục, tuy biết các pháp vô sanh vô diệt mà không chứng nhập thật tế. Bồ Tát ở trong đời mà không bị đời trói buộc.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Lầu các là chỗ ở của bậc tuy tu chín thứ đệ định mà không nhàm thọ sanh cõi dục, tuy biết các pháp vô sanh vô diệt mà không chứng nhập thật tế.</p>
 
 ### Đoạn 18/49 · quyển 77 · văn xuôi
 
@@ -814,7 +814,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đại chúng xem Thiện Tài<br>Tâm trí huệ thanh tịnh<br>Vì cầu hạnh Bồ đề<br>Nên đến lầu của ta<br>Lành thay viên mãn từ !<br>Lành thay thanh tịnh bi !<br>Lành thay tịch diệt nhãn !<br>Tu hành không lười mỏi.<br>Lành thay thanh tịnh ý !<br>Lành thay quảng đại tâm !<br>Lành thay bất thối căn !<br>Tu hành không lười mỏi. <em>(… còn 440 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0428a08–0428a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ của Di Lặc: đại chúng hãy xem Thiện Tài tâm trí thanh tịnh, vì cầu hạnh Bồ đề mà đến lầu ta; lành thay từ viên mãn, bi thanh tịnh, mắt tịch diệt. Di Lặc giới thiệu Thiện Tài như tấm gương.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ của Di Lặc: đại chúng hãy xem Thiện Tài tâm trí thanh tịnh, vì cầu hạnh Bồ đề mà đến lầu ta; lành thay từ viên mãn, bi thanh tịnh, mắt tịch diệt.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -857,7 +857,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ Di Lặc Bồ Tát xoa đầu Thiện Tài mà nói kệ rằng :<br>Lành thay, lành thay chơn Phật Tử :<br>Tinh tấn các căn không lười mỏi<br>Chẳng lâu sẽ đủ các công-đức<br>Giống như Văn Thù và Di Lặc.<br>Thiện Tài nói kệ kính thưa :<br>Tôi nghĩ thiện tri thức<br>Ức kiếp khó được gặp<br>Nay đều được thân cận <em>(… còn 9 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0428a19–0428b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_077" target="_blank" rel="noopener">CBETA T0279_077</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>, <a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Di Lặc xoa đầu Thiện Tài nói kệ: lành thay chơn Phật tử, tinh tấn các căn không lười mỏi, chẳng lâu sẽ đủ công đức. Lời thọ ký cho người cầu đạo kiên trì.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát Di Lặc xoa đầu Thiện Tài nói kệ: lành thay chơn Phật tử, tinh tấn các căn không lười mỏi, chẳng lâu sẽ đủ công đức.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -954,7 +954,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Những sự trên đây xin Đại Thánh chỉ dạy cho. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0428c11–0428c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi: Bồ Tát học hạnh, tu đạo thế nào, làm sao tùy chỗ tu học mà mau đủ Phật pháp, độ thoát chúng sanh. Câu hỏi giờ đây được hỏi trọn vẹn nhất.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Thiện Tài hỏi: Bồ Tát học hạnh, tu đạo thế nào, làm sao tùy chỗ tu học mà mau đủ Phật pháp, độ thoát chúng sanh.</p>
 
 ### Đoạn 46/49 · quyển 78 · văn xuôi
 
@@ -965,7 +965,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đồng Tử nầy xu hướng Đại thừa, đi nơi đại huệ, phát đại dũng mãnh, choàng giáp đại bi, dùng tâm đại từ cứu hộ chúng sanh, khởi đại hạnh đại tinh tấn Ba la mật, làm đại thương chủ hộ trợ các chúng sanh, làm thuyền pháp lớn vượt qua biển hữu lậu, trụ ở đại đạo chứa họp pháp bửu lớn. Người như thế rất khó được nghe, rất khó được thấy, rất khó được gần gũi cùng ở cùng đi. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0428c25–0429a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc kể với đại chúng: đồng tử này thọ giáo nơi Văn Thù, đi về phương nam cầu thiện tri thức, trải qua một trăm mười vị mới đến đây. Hành trình dài được tóm lại trong một câu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc kể với đại chúng: đồng tử này thọ giáo nơi Văn Thù, đi về phương nam cầu thiện tri thức, trải qua một trăm mười vị mới đến đây.</p>
 
 ### Đoạn 47/49 · quyển 78 · văn xuôi
 
@@ -974,7 +974,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đồng Tử nầy vì những người bị bốn dòng hữu lậu cuốn trôi mà tạo thuyền đại pháp. Vì những người bị sình lầy kiến chấp lún chìm mà lập cầu đại pháp. Vì những người bị si tối làm hôn mê mà thắp đèn đại trí, vì những người đi trong đồng hoan sanh tử mà khai thị Thánh đạo. Vì những người mang bịnh nặng phiền não mà điều hòa pháp dược. Cho người bị khổ sanh lão tử uống cam lộ để được an ổn. Vì người vào trong lửa tham sân si mà tưới định thủy cho họ được thanh lương. Với người nhiều lo sầu thời an ủi cho họ được an. Với người bị nhốt trong ngục hữu lậu thời khuyên bảo họ thoát ra. Với người vào lưới kiến chấp thời mở lưới bằng kiếm trí huệ. Với người ở trong thành tam giới thời chỉ cửa giải thoát. Với người ở chỗ hiểm nạn thời dắt họ đến chỗ an ổn. Với người sợ giặc kiết sử thời cho họ pháp vô úy. Với người đọa ác thú thời trao cho họ tay từ bi. Với người bị hại về ngũ uẩn thời chỉ cho họ thành niết bàn, với người bị ràng buộc trong thập bát giới thời dùng Thánh đạo để mở. Với người đắm nơi trong tụ lạc lục xứ trống rỗng thời dùng ánh sáng trí huệ để dẫn họ ra. Người ở nơi đạo tà thời dùng chánh đạo cứu họ. Người gần ác hữu thời chỉ thiện hữu cho họ. Người ưa phàm pháp thời dạy cho Thánh pháp, người ham sanh tử thời làm cho họ xu hướng thành nhất thiết trí.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0429a08–0429a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng tử này vì người bị bốn dòng hữu lậu cuốn trôi mà làm thuyền đại pháp, vì người lún trong bùn kiến chấp mà làm cầu đại pháp. Việc cầu pháp của Thiện Tài là vì chúng sanh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng tử này vì người bị bốn dòng hữu lậu cuốn trôi mà làm thuyền đại pháp, vì người lún trong bùn kiến chấp mà làm cầu đại pháp.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -1004,7 +1004,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Đồng Tử nầy hằng dùng những công hạnh như vậy để cứu hộ chúng sanh, phát Bồ đề tâm chưa từng thôi dứt, cầu đại thừa đạo chưa từng lười mỏi, uống những pháp thủy không lòng nhàm đủ, hằng siêng chứa nhóm hạnh trợ đạo, thường thích tịnh tu tất cả pháp-môn, tu hạnh Bồ tát chẳng bỏ tinh tấn, thành mãn đại nguyện, khéo thật hành phương tiện, luôn muốn được thấy thiện tri thức, kính thờ thiện tri thức thân không lười mỏi, nghe thiện tri thức dạy bảo thời luôn tùy thuận thật hành chưa từng trái nghịch.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0429a21–0429b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng tử này thường dùng công hạnh như vậy cứu hộ chúng sanh, phát Bồ đề tâm chưa từng dứt, cầu đại thừa chưa từng mỏi. Di Lặc nhấn vào sự bền bỉ không gián đoạn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đồng tử này thường dùng công hạnh như vậy cứu hộ chúng sanh, phát Bồ đề tâm chưa từng dứt, cầu đại thừa chưa từng mỏi.</p>
 
 ### Đoạn 49/49 · quyển 78 · văn xuôi
 
@@ -1014,7 +1014,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lại có thể cầu bồ-tát đạo như vậy, tịnh Bồ tát hạnh như vậy, thờ Thiện tri thức như vậy, như chữa dầu cháy như vậy, thuận theo lời dạy của Thiện tri thức như vậy, kiên cố tu hành như vậy, chứa nhóm Bồ đề phần như vậy, chẳng cầu tiếng tăm lợi dưỡng như vậy, chẳng bỏ tâm bồ-tát thuần nhứt như vậy, chẳng thích nhà cửa như vậy, chẳng ham dục lạc, chẳng luyến cha mẹ thân thích tri thức, chẳng thích theo cầu Bồ tát bạn lữ, lại có thể chẳng đoái đến thân mạng mà chỉ nguyện siêng tu đạo nhứt thiết trí như vậy, thời nên biết đó là lần lượt càng khó hơn.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0429b08–0429b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_078" target="_blank" rel="noopener">CBETA T0279_078</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://buddhamountain.ca/HN-39V-D.php" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói với đại chúng: chúng sanh phát được tâm vô thượng Bồ đề là rất hy hữu; phát tâm rồi lại tinh tấn phương tiện chứa nhóm Phật pháp thì càng hy hữu hơn. Lời khen khép lại bằng bài học cho cả hội chúng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Di Lặc nói với đại chúng: chúng sanh phát được tâm vô thượng Bồ đề là rất hy hữu; phát tâm rồi lại tinh tấn phương tiện chứa nhóm Phật pháp thì càng hy hữu hơn.</p>
 
 <!-- VIETLAI:END -->
 

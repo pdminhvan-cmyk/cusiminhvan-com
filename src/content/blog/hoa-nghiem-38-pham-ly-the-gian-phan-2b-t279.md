@@ -275,7 +275,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Giải tự tại, vì thấy Phật đầy khắp tất cả thế giới. <em>(… còn 5 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0293b21–0293c03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_055" target="_blank" rel="noopener">CBETA T0279_055</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdkkgsd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ pháp này thì được luật nghi đại trí vô thượng. Giới luật ở đây gắn liền với trí tuệ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> An trụ pháp này thì được luật nghi đại trí vô thượng. Tiếp theo Bồ Tát có mười tự tại: mạng tự tại vì trụ thọ mạng bất khả thuyết kiếp, tâm tự tại vì trí tuệ nhập vô số tam muội, đồ dùng tự tại vì trang nghiêm được tất cả thế giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -443,7 +443,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nhập cảnh giới vô chúng sanh tế, mà chẳng bỏ giáo hoá tất cả chúng sanh, vô ngại dụng. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0294b15–0294b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_056" target="_blank" rel="noopener">CBETA T0279_056</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdltckc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Cảnh giới vô ngại dụng: trụ cảnh giới tịch tịnh mà không bị cảnh giới tán loạn, trụ cảnh như hư không mà không bỏ thế gian.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Cảnh giới vô ngại dụng: trụ cảnh giới tịch tịnh mà không bỏ cảnh giới tán loạn; trụ cảnh giới như hư không, không đến không đi, không hý luận, mà không bỏ cảnh giới hý luận của chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -516,7 +516,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nơi thân Thanh Văn, thân Ðộc Giác thị hiện Phật thân, mà chẳng tăng trưởng thân Thanh Văn, thân Ðộc Giác, là môn du hý của Bồ Tát. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0295a19–0295b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_056" target="_blank" rel="noopener">CBETA T0279_056</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdltckc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười môn du hí, như lấy thân chúng sanh làm thân quốc độ mà không hoại thân chúng sanh. Du hí là tự tại trong thần biến mà không vướng mắc.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười môn du hý, như lấy thân chúng sanh làm thân quốc độ mà không hoại thân chúng sanh, lấy thân quốc độ làm thân chúng sanh mà không hoại thân quốc độ, nơi thân Phật thị hiện thân Thanh Văn, Độc Giác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

@@ -124,7 +124,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay Phật tử! Những pháp như vậy xin ngài diễn nói cho.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280b06–0280b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Huệ Bồ Tát thưa: những pháp như vậy xin Ngài diễn nói. Mỗi câu hỏi sẽ được Phổ Hiền đáp bằng mười pháp, tổng cộng hai ngàn câu đáp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Huệ Bồ Tát nêu xong các câu hỏi rồi thưa: lành thay Phật tử, những pháp như vậy xin Ngài diễn nói cho.</p>
 
 ### Đoạn 4/14 · quyển 53 · kệ tụng, 25 câu
 
@@ -172,7 +172,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Chư Phật tử! Ðại Bồ Tát có mười thứ hạnh:<br>Tất cả chúng sanh hạnh, vì làm cho khắp được thành thục.<br>Tất cả cầu pháp hạnh, vì tu học tất cả.<br>Tất cả thiện căn hạnh, vì đều khiến tăng trưởng.<br>Tất cả tam muội hạnh, vì nhứt tâm bất loạn.<br>Tất cả trí huệ hạnh, vì không chi chẳng biết rõ. <em>(… còn 15 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280c02–0280c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ hạnh, như hạnh vì tất cả chúng sanh để khiến họ đều thành thục. Mọi hạnh đều có mục đích lợi tha rõ ràng.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ hạnh: hạnh vì tất cả chúng sanh để khiến họ đều thành thục, hạnh cầu tất cả pháp để tu học tất cả, hạnh căn lành để khiến tăng trưởng, hạnh tam muội để nhất tâm không loạn, hạnh trí tuệ để không gì không biết rõ.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -217,7 +217,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Siêng tinh tấn dẹp phá tất cả quân ma. <em>(… còn 10 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0280c17–0281a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ thiện tri thức: thiện tri thức khiến an trụ hạnh Phổ Hiền, khiến vào trí chư Phật đã vào. Thiện tri thức là trợ duyên quan trọng trên đường tu.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Đoạn kết mười thứ thiện tri thức: thiện tri thức khiến an trụ hạnh Phổ Hiền, khiến vào trí mà chư Phật đã vào. Tiếp theo là mười sự siêng tinh tấn: siêng giáo hóa tất cả chúng sanh, siêng thâm nhập tất cả pháp, siêng nghiêm tịnh tất cả thế giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -345,7 +345,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát dùng mười pháp nầy nhập khắp tam thế tất cả Như Lai.<br>Chư Phật tử! Ðại Bồ Tát có mười pháp nhập chúng sanh hạnh:<br>Nhập tất cả chúng sanh quá khứ hạnh.<br>Nhập tất cả chúng sanh vị lai hạnh.<br>Nhập tất cả chúng sanh hiện tại hạnh.<br>Nhập tất cả chúng sanh thiện hạnh.<br>Nhập tất cả chúng sanh bất thiện hạnh. <em>(… còn 11 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0281b18–0281b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_053" target="_blank" rel="noopener">CBETA T0279_053</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdgdqsk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng mười pháp vào khắp tất cả Như Lai ba đời, lại có mười pháp vào thế giới và vào kiếp.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát dùng mười pháp vào khắp tất cả Như Lai ba đời. Tiếp theo là mười pháp vào hạnh của chúng sanh: vào hạnh quá khứ, vị lai, hiện tại, hạnh thiện và bất thiện của tất cả chúng sanh.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

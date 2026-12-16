@@ -70,7 +70,7 @@ Phần này đi lần lượt qua **toàn bộ 14 đoạn kinh** mà bài phụ 
 <p class="viet">Tâm bình đẳng thanh tịnh đối với Phật pháp quá khứ, tâm bình đẳng thanh tịnh đối với Phật pháp vị lai, tâm bình đẳng thanh tịnh đối với Phật pháp hiện tại, tâm bình đẳng thanh tịnh đối với giới, tâm bình đẳng thanh tịnh đối với tâm, tâm bình đẳng thanh tịnh dứt trừ kiến nghi hối, tâm bình đẳng thanh tịnh nơi trí đạo phi đạo, tâm bình đẳng thanh tịnh tu hành tri kiến, tâm bình đẳng thanh tịnh nơi thượng thượng quán sát tất cả pháp Bồ đề phần, tâm bình đẳng thanh tịnh giáo hóa tất cả chúng sanh. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0191b11–0191b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_036" target="_blank" rel="noopener">CBETA T0279_036</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scglcmc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Để vào đệ Ngũ địa, Bồ-tát phát mười tâm bình đẳng thanh tịnh: đối với Phật pháp quá khứ, vị lai, hiện tại, đối với giới, với tâm, với việc dứt kiến chấp và nghi hối, với trí phân biệt đạo và phi đạo. Kinh liệt kê lần lượt từng tâm như vậy.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Để vào đệ Ngũ địa, Bồ-tát phát mười tâm bình đẳng thanh tịnh: đối với Phật pháp quá khứ, vị lai, hiện tại, đối với giới, với tâm, với việc dứt kiến chấp và nghi hối, với trí phân biệt đạo và phi đạo.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

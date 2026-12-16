@@ -238,7 +238,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Phật nơi pháp thậm thâm<br>Thông đạt không ai sánh<br>Chúng sanh không thấy được<br>Phật tuần tự khai thị<br>Ngã tánh chưa từng có<br>Ngã sở cũng không tịch<br>Cớ sao chư Như Lai<br>Lại được có thân thể<br>Ðấng giải thoát Minh Hạnh<br>Vô số vô đẳng luân<br>Các nhơn lượng thế gian<br>Tìm lỗi không thể được. <em>(… còn 31 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0064a05–0064a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật thông đạt pháp thậm thâm không ai sánh; chúng sanh không thấy được nên Phật tuần tự khai thị: ngã tánh chưa từng có, ngã sở cũng không. Pháp sâu được mở ra từng bước.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: Phật thông đạt pháp thậm thâm không ai sánh; chúng sanh không thấy được nên Phật tuần tự khai thị: ngã tánh chưa từng có, ngã sở cũng không.</p>
 
 ### Đoạn 10/21 · quyển 13 · văn xuôi
 
@@ -291,7 +291,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bấy giờ, Văn Thù Sư Lợi Bồ Tát, ở trước mỗi Ðức Phật, đồng thời ứng thinh nói kệ rằng:</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0065a09–0065a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ thần lực Phật, mỗi phương đều có một đại Bồ Tát như Văn Thù Sư Lợi cùng vô số Bồ Tát đến dự hội. Ánh sáng Phật đem cả mười phương về một hội.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Nhờ thần lực Phật, mỗi phương đều có một đại Bồ Tát như Văn Thù Sư Lợi cùng vô số Bồ Tát đến dự hội.</p>
 
 ### Đoạn 16/21 · quyển 13 · văn xuôi
 
@@ -367,7 +367,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Một niệm quán khắp vô lượng kiếp<br>Vô khứ vô lai cũng vô trụ<br>Như vậy rõ biết việc ba thời<br>Siêu xuất phương tiện thành thập lực.<br>Mười phương vô tỉ hồng danh tốt<br>Lìa hẳn các hạnh thường hoan hỉ<br>Khắp đến trong tất cả quốc độ<br>Vì người tuyên dương pháp như vậy.<br>Vì lợi chúng sanh cúng dường Phật <em>(… còn 35 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0066a17–0066a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_013" target="_blank" rel="noopener">CBETA T0279_013</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sttdsgk_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: một niệm quán khắp vô lượng kiếp, không đến, không đi, không trụ; rõ biết việc ba đời như vậy mà thành thập lực. Trí Phật vượt khỏi ràng buộc thời gian.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Kệ: một niệm quán khắp vô lượng kiếp, không đến, không đi, không trụ; rõ biết việc ba đời như vậy mà thành thập lực.</p>
 
 <!-- VIETLAI:END -->
 

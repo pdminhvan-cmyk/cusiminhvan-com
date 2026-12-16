@@ -80,7 +80,7 @@ Phần này đi lần lượt qua **toàn bộ 27 đoạn kinh** mà bài phụ 
 <p class="viet">Ðại Bồ Tát phải dùng phương tiện mau cầu xa rời mười thứ ma này. <em>(… còn 11 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0307c17–0308a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát biết mười thứ ma: uẩn ma vì sanh chấp thủ, phiền não ma vì thường tạp nhiễm, nghiệp ma, tâm ma, tử ma, thiên ma và các ma khác. Biết rõ ma là bước đầu để vượt ma.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ ma: uẩn ma vì sanh các chấp thủ, phiền não ma vì thường tạp nhiễm, nghiệp ma vì hay chướng ngại, tâm ma vì khởi cao mạn, tử ma vì bỏ chỗ sanh, thiên ma vì kiêu căng phóng túng, thiện căn ma vì thường chấp thủ, tam muội ma và các ma khác.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -215,7 +215,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Nếu chư Bồ Tát lìa mười mạn nghiệp này thời được mười trí nghiệp. <em>(… còn 9 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0308c24–0309a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_058" target="_blank" rel="noopener">CBETA T0279_058</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmcmgs_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Có chúng sanh bị tâm khinh mạn che lấp, Phật ra đời mà không thể gần gũi cung kính cúng dường. Đây là một trong những lý do Bồ Tát thị hiện các phương tiện.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Có chúng sanh bị tâm khinh mạn che lấp, Phật ra đời mà không thể gần gũi cung kính cúng dường; căn lành mới không sanh, căn lành cũ tiêu mất, không nên nói lại nói, không nên cãi lại cãi, đời vị lai phải đọa vào hố sâu hiểm nạn.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -716,7 +716,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Lành thay! Lành thay! Phật tử bèn có thể diễn thuyết pháp môn phẩm xuất thế gian vào khắp tất cả Phật pháp, nghĩa hoa quyết định, hành xứ công đức của tất cả đại Bồ Tát này.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0313c12–0313c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_059" target="_blank" rel="noopener">CBETA T0279_059</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdmpgqq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Khi Phổ Hiền Bồ Tát nói phẩm này, do thần lực Phật và pháp tất nhiên của pháp môn, vô lượng thế giới chấn động, mưa hoa cúng dường.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Khi Phổ Hiền Bồ Tát nói phẩm này, do thần lực Phật và pháp tất nhiên của pháp môn, vô lượng thế giới chấn động lớn, quang minh chiếu khắp mười phương. Bấy giờ chư Phật mười phương đều hiện ra trước Phổ Hiền Bồ Tát mà khen ngợi.</p>
 
 <!-- VIETLAI:END -->
 

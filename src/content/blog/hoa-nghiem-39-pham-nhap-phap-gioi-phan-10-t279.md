@@ -370,7 +370,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Như chư đại Bồ Tát trong mỗi niệm đến khắp trước tất cả chư Phật Như Lai, mau xu nhập được biển nhứt thiết trí, trong mỗi niệm dùng môn phát thu vào tất cả biển đại nguyện. Trong mỗi niệm dùng môn đại nguyện tận kiếp vị lai, mỗi niệm xuất sanh tất cả công hạnh. Trong mỗi hạnh xuất sanh tất cả Phật sát vi trần số thân, mỗi mỗi thân vào khắp tất cả cả pháp giới môn. Mỗi pháp giới môn, trong tất cả cõi Phật, tùy tâm chúng sanh mà nói những diệu hạnh. Trong mỗi vi trần của tất cả cõi đều thấy vô biên chư Phật. Ở chỗ mỗi Như Lai đều thấy khắp pháp giới chư Phật thần thông. Ở chỗ mỗi Như Lai đều thấy đời trước tu Bồ Tát hạnh. Ở chỗ mỗi Như Lai thọ trì thủ hộ những pháp luân. Ở chỗ mỗi Như Lai đều thấy những thần biến của tam thế tất cả Như Lai. <em>(… còn 1 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0378a02–0378a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_069" target="_blank" rel="noopener">CBETA T0279_069</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sgdkqpq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài nói chỉ được môn giải thoát Đại thế lực phổ hỉ tràng. Chư đại Bồ Tát thì trong mỗi niệm đến khắp trước chư Phật, mau vào biển nhất thiết trí. Lời khiêm tốn quen thuộc lại mở ra cảnh giới cao hơn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Ngài nói chỉ được môn giải thoát Đại thế lực phổ hỉ tràng. Chư đại Bồ Tát thì trong mỗi niệm đến khắp trước chư Phật, mau vào biển nhất thiết trí.</p>
 
 ### Đoạn 15/15 · quyển 69 · văn xuôi
 

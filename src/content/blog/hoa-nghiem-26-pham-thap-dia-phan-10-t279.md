@@ -85,7 +85,7 @@ Phần này đi lần lượt qua **toàn bộ 10 đoạn kinh** mà bài phụ 
 <p class="viet">Chư Phật tử! Ðại Bồ Tát dùng trí huệ như vậy nhập bực Thọ Chức Ðịa rồi liền được ly cấu tam muội, nhập pháp giới sai biệt tam muội, trang nghiêm đạo tràng tam muội, nhứt thiết chủng hoa quang tam muội, hải tạng tam muội, hải ấn tam muội, hư không giới quảng đại tam muội, quán nhứt thiết pháp tự tánh tam muội, tri nhứt thiết chúng sanh tâm hành tam muội, nhứt thiết Phật giai hiện tiền tam muội, trăm vạn vô số tam muội như vậy đều hiện tiền. Bồ Tát nầy ở nơi các môn tam muội trên đây hoặc nhập, hoặc xuất đều được thiện xảo. Cũng khéo rõ biết tất cả tam muội việc làm sai biệt. Tam muội tối hậu tên là thọ nhứt thiết trí thắng chức vị. <em>(… còn 4 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0205a23–0205b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_039" target="_blank" rel="noopener">CBETA T0279_039</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scldktq_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Dùng trí huệ như vậy, Bồ-tát vào Thọ Chức Địa và liền được nhiều tam-muội: ly cấu, nhập pháp giới sai biệt, trang nghiêm đạo tràng, hải tạng, hải ấn, hư không giới quảng đại, quán nhứt thiết pháp tự tánh. Kinh kể lần lượt tên từng tam-muội.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Dùng trí huệ như vậy, Bồ-tát vào Thọ Chức Địa và liền được nhiều tam-muội: ly cấu, nhập pháp giới sai biệt, trang nghiêm đạo tràng, hải tạng, hải ấn, hư không giới quảng đại, quán nhứt thiết pháp tự tánh.</p>
 
 ### Đoạn 2/10 · quyển 39 · văn xuôi
 

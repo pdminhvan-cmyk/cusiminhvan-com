@@ -64,7 +64,7 @@ Phần này đi lần lượt qua **toàn bộ 17 đoạn kinh** mà bài phụ 
 <p class="viet"><br>Chư Phật tử! Ðại Bồ Tát có mười thứ tập khí:<br>Tập khí của Bồ đề tâm.<br>Tập khí của thiện căn.<br>Tập khí giáo hóa chúng sanh.<br>Tập khí thấy Phật.<br>Tập khí thọ sanh nơi thế giới thanh tịnh.<br>Tập khí của công hạnh.<br>Tập khí của thệ nguyện.<br>Tập khí của Ba la mật. <em>(… còn 18 câu, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0299b05–0299b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_056" target="_blank" rel="noopener">CBETA T0279_056</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdltckc_viet1.html" target="_blank" rel="noopener">bản gốc</a>, <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_sdllqst_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ tập khí, như tập khí của tâm bồ đề, tập khí của căn lành. Đây là những thói quen tốt được huân tập qua nhiều đời.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát có mười thứ tập khí: tập khí của tâm bồ đề, của căn lành, của việc giáo hóa chúng sanh, của việc thấy Phật, của sự thọ sanh nơi thế giới thanh tịnh, của công hạnh, thệ nguyện và ba la mật.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 

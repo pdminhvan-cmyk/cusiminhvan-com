@@ -171,7 +171,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Một là tinh tấn bất thối; hai là chẳng tiếc thân mạng; bình đẳng là không mong cầu lợi dưỡng; bốn là biết tất cả pháp đều như hư không; năm là khéo quan sát vào khắp pháp giới; sáu là biết các pháp ấn lòng không ỷ trước; bảy là luôn phát đại nguyện; tám là thành tựu nhẫn trí; chín là quan sát pháp lành của mình lòng không tăng giảm; mười là y vô tác môn tu những tịnh hạnh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0096a08–0096a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát trụ bất phóng dật, phát đại tinh tấn, khởi chánh niệm, sanh thắng nguyện, tu không dứt, tâm không nương tựa pháp nào. Bất phóng dật là nền của mọi hạnh.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát trụ bất phóng dật, phát đại tinh tấn, khởi chánh niệm, sanh thắng nguyện, tu không dứt, tâm không nương tựa pháp nào.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -230,7 +230,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát đó suy nghĩ rằng: chúng ta phải nên mau vào các địa. Vì nếu chúng ta trụ trong các địa thành tựu công đức rộng lớn như vậy. Ðã đủ công đức thời lần lần vào Phật địa. Ðã trụ Phật địa thời có thể làm vô biên Phật sự rộng lớn. Do đây nên phải thường siêng tu tập không thôi nghỉ, không mỏi nhọc. Dùng đại công đức mà tự trang nghiêm vào bồ tát địa. <em>(… còn 3 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0096b07–0096b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát lúc mới trụ địa phải khéo quan sát tùy nơi mình: pháp môn đã có, trí huệ sâu, nhân đã tu, quả đã được, cảnh giới. Biết rõ mình để tu đúng chỗ.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát lúc mới trụ địa phải khéo quan sát tùy nơi mình: pháp môn đã có, trí huệ sâu, nhân đã tu, quả đã được, cảnh giới.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -331,7 +331,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát đối với người nhiều tham dục thời thuyết bất tịnh, với người nhiều sân hận thời thuyết đại từ, với người nhiều ngu si thời dạy họ siêng quan sát, với người ba độc đồng đều, thời thuyết pháp môn thành tựu thắng trí, với người ưa thích sanh tử thời thuyết ba sự khổ, với người chấp trước thời thuyết không tịch, với người giải đãi thời thuyết tinh tấn, với người ngã mạn thời thuyết pháp bình đẳng, với người nhiều dua phỉnh thời thuyết tâm chất trực, với người thích tịch tịnh thời thuyết pháp rộng, khiến họ được thành tựu. <em>(… còn 7 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0096c28–0097a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát thuyết pháp tùy bệnh: người nhiều tham dục thì nói bất tịnh, người nhiều sân hận thì nói đại từ, người nhiều ngu si thì dạy quán sát. Đây là phương pháp đối trị quen thuộc.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát thuyết pháp tùy bệnh: người nhiều tham dục thì nói bất tịnh, người nhiều sân hận thì nói đại từ, người nhiều ngu si thì dạy quán sát.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -437,7 +437,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thưa Phật tử! Bồ Tát đầy đủ trí huệ như vậy làm cho tam bảo chủng trọn chẳng đoạn tuyệt. Vì Bồ Tát dạy các chúng sanh phát tâm bồ đề nên có thể làm cho Phật chủng chẳng dứt. Vì thường khai xiển pháp tạng cho chúng sanh nên có thể làm cho pháp chủng chẳng dứt. Vì khéo thọ trì giáo pháp không trái nghịch nên có thể làm cho tăng chủng chẳng dứt.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0097c07–0097c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Như thuở mới phát tâm, thấy vô lượng chúng sanh đọa ác đạo, Bồ Tát rống tiếng sư tử: tôi sẽ dùng các pháp môn tùy nghi độ họ. Nguyện ban đầu được giữ trọn.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Như thuở mới phát tâm, thấy vô lượng chúng sanh đọa ác đạo, Bồ Tát rống tiếng sư tử: tôi sẽ dùng các pháp môn tùy nghi độ họ.</p>
 
 ### Đoạn 14/21 · quyển 18 · văn xuôi
 
@@ -479,7 +479,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Bồ Tát trụ trong pháp này, siêng năng tu tập, dùng ánh sáng trí huệ dứt trừ si tối; dùng sức từ bi dẹp phục quân ma; dùng trí huệ lớn và sức phước đức chế các ngoại đạo; dùng kim cang định dứt trừ tất cả tâm nhơ phiền não; dùng sức tinh tấn họp các căn lành; dùng những sức thiện căn tịnh Phật độ mà xa lìa tất cả ác đạo và các nạn; dùng sức vô trước mà thanh tịnh cảnh giới của trí; dùng sức trí huệ phương tiện mà xuất sanh tất cả Bồ Tát địa, các ba la mật, các tam muội, lục thông, tam minh, tứ vô úy đều khiến thanh tịnh. Dùng tất cả thiện pháp lực để hoàn thành tất cả Phật độ, vô biên tướng hảo, thân, ngữ và tâm trang nghiêm toàn vẹn; dùng sức trí tự tại quan sát thập lực, tứ vô úy, pháp bất cộng của tất cả Như Lai đều bình đẳng; dùng sức trí huệ rộng lớn rõ biết cảnh giới của nhứt thiết chủng trí; dùng nguyện lực thuở trước mà tùy nghi ứng hóa, hiện Phật độ, chuyển pháp luân, độ thoát vô lượng vô biên chúng sanh.</p>
 <span class="kinh-cite">CBETA T10 no. 279, 0098a27–0098b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát trụ pháp này, dùng ánh sáng trí huệ dứt si tối, dùng sức từ bi dẹp phục quân ma, dùng đại trí huệ và phước lực. Trí và bi đi cùng nhau.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Bồ Tát trụ pháp này, dùng ánh sáng trí huệ dứt si tối, dùng sức từ bi dẹp phục quân ma, dùng đại trí huệ và phước lực.</p>
 
 Các mục kinh liệt kê (theo bản Việt):
 
@@ -531,7 +531,7 @@ Các mục kinh liệt kê (theo bản Việt):
 <p class="viet">Thưa Phật tử! Bồ Tát được tự tại lực như vậy rồi, giả sử có đạo tràng rộng lớn lượng bằng bất khả thuyết thế giới, chúng sanh đông đầy trong đó, mỗi chúng sanh sắc tướng oai đức đều như Ðại thiên thế giới chủ, Bồ Tát này vừa hiện thân đến đạo tràng thời có thể che chói tất cả đại chúng trên đây. Rồi dùng đại từ bình đẳng an định sự khiếp nhược của chúng, dùng thâm trí huệ xét sở thích của chúng, dùng biện tài vô úy vì chúng thuyết pháp, làm cho tất cả chúng đều vui mừng. <em>(… còn 2 dòng, xem Toàn văn)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0098c04–0098c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_018" target="_blank" rel="noopener">CBETA T0279_018</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_stgcmps_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
-<p class="dan-giai"><strong>Dẫn giải:</strong> Được tự tại lực rồi, dù đạo tràng lớn bằng vô số thế giới, chúng sanh đầy khắp, Bồ Tát vẫn đáp được mọi câu hỏi trong một lúc. Đây là sức biện tài của Bồ Tát.</p>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Được tự tại lực rồi, dù đạo tràng lớn bằng vô số thế giới, chúng sanh đầy khắp, Bồ Tát vẫn đáp được mọi câu hỏi trong một lúc.</p>
 
 ### Đoạn 19/21 · quyển 18 · văn xuôi
 
