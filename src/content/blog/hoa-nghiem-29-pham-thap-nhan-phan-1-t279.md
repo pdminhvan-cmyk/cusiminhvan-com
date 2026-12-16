@@ -79,6 +79,7 @@ Phần này đi lần lượt qua **toàn bộ 1 đoạn kinh** mà bài phụ t
 <p class="viet"><em>(bản Việt gộp đoạn này vào đoạn kề bên)</em></p>
 <span class="kinh-cite">CBETA T10 no. 279, 0232b05–0232b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_044" target="_blank" rel="noopener">CBETA T0279_044</a>) · Bản Việt HT. Thích Trí Tịnh (<a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqcclg_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+<p class="dan-giai"><strong>Dẫn giải:</strong> Phổ Hiền Bồ Tát nêu mười nhẫn: âm thanh nhẫn, thuận nhẫn, vô sanh pháp nhẫn, như huyễn, như diệm, như mộng, như hưởng, như ảnh, như hóa, như không nhẫn. Kinh dùng ví dụ ánh nắng dợn không có phương sở, tiếng vang trong hang do duyên phát ra, bóng mặt trời mặt trăng hiện trong nước, gương mà chẳng một chẳng khác. Bồ Tát thấy các pháp như vậy nên không chấp có, không chấp không, mà vẫn tùy duyên giáo hóa chúng sanh.</p>
 
 <!-- VIETLAI:END -->
 

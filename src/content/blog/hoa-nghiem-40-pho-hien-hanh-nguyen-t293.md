@@ -64,6 +64,8 @@ Sám hối ở đây gồm ba bước rõ ràng: nhận ra gốc tham, sân, si;
 <span class="kinh-cite">Hán: CBETA, T10, no. 293, p. 845c24–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0293_040" target="_blank" rel="noopener">CBETA T0293_040</a>; trích một phần đoạn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://www.tuvienquangduc.com.au/kinhdien/212hoanghiem40.html" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
+Nguyện thứ chín, hằng thuận chúng sinh: Bồ-tát tùy thuận mọi loài, phụng sự họ như phụng sự cha mẹ, thầy và chư Phật. Lý do kinh nêu rõ: chư Phật lấy tâm đại bi làm thể, nên làm chúng sinh vui tức là làm chư Phật vui. Đoạn kế tiếp giải thích điều này bằng hình ảnh cây bồ-đề.
+
 <div class="kinh"><div class="kinh-head">Quyển 40: cây bồ-đề giữa sa mạc sinh tử - T0293</div><div class="kinh-body">
 <p class="han">生死曠野菩提樹王，亦復如是。一切眾生而為樹根，諸佛菩薩而為華果</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sanh tử khoáng dã bồ đề thụ vương, diệc phục như thị. Nhất thiết chúng sanh nhi vi thụ căn, chư Phật bồ tát nhi vi hoa quả</p>
