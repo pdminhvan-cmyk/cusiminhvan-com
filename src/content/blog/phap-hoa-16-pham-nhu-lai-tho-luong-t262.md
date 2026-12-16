@@ -74,29 +74,75 @@ Lý do Đức Phật "thị hiện" Niết-bàn được nói rõ trong phẩm: 
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 16 (CBETA T262, bản dịch Cưu-ma-la-thập)</summary>
+<summary>Bấm để mở toàn văn phẩm 16: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Phật bảo các Bồ tát và tất cả đại chúng:</p>
+<p class="viet">Các Thiện nam tử! Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>
+<p class="viet">Lại bảo đại chúng:</p>
+<p class="viet">Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>
+<p class="viet">Lại bảo các đại chúng:</p>
+<p class="viet">Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>
+<p class="viet">Lúc đó đại chúng Bồ tát, Ngài Di Lặc làm đầu, chắp tay bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Cúi mong nói đó, chúng con sẽ tin nhận lời Phật.</p>
+<p class="viet">Ba phen bạch như thế rồi lại nói:</p>
+<p class="viet">Cúi mong nói đó, chúng con sẽ tin nhận lời Phật.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn biết các vị Bồ tát ba phen thỉnh chẳng thôi, mà bảo đó rằng:</p>
+<p class="viet">Các ông lóng nghe! Sức bí mật thần thông của Như Lai, tất cả trong đời, trời, người và A tu la đều cho rằng nay Đức Thích Ca Mâu Ni Phật ra khỏi cung họ Thích, cách thành Già Da chẳng bao xa, ngồi nơi đạo tràng được vô thượng chính đảng chính giác.</p>
+<p class="viet">Nhưng, Thiện nam tử! Thực ta thành Phật nhẫn lại đây, đã vô lượng vô biên trăm nghìn muôn ức na do tha kiếp. Ví như năm trăm nghìn muôn ức na do tha a tăng kỳ cõi Tam thiên Đại thiên, giả sử có người nghiền làm vi trần qua phương đông, cách năm trăm nghìn muôn ức na do tha a tăng kỳ cõi nước, bèn rơi một bụi trần, đi qua phía đông như thế cho đến hết vi trần đó.</p>
+<p class="viet">Các Thiện nam tử! Ý ông nghĩ sao? Các thế giới đó có thể suy gẫm so tánh biết được số đó chăng?</p>
+<p class="viet">Di Lặc Bồ tát, thảy đều bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Các thế giới đó vô lượng vô biên, chẳng phải tánh được, đếm được, cũng chẳng phải tâm lực biết đến được. Tất cả Thanh văn, Duyên giác dùng trí vô lậu, chẳng có thể suy nghĩ biết được hạn số đó, chúng con trụ bậc bất thối, ở trong việc này cũng chẳng thông đạt.</p>
+<p class="viet">Thế Tôn! Các thế giới như thế, nhiều vô lượng vô biên.</p>
+<p class="viet">Bấy giờ, Phật bảo các chúng Bồ tát:</p>
+<p class="viet">Các Thiện nam tử! Nay ta sẽ tuyên nói rành rõ cho các ông. Các thế giới đó, hoặc dính vi trần hoặc chẳng dính, đều nghiền cả làm vi trần, cứ một trần là một kiếp, từ ta thành Phật nhẫn lại đến nay, lại lâu hơn số đó trăm nghìn muôn ức na do tha a tăng kỳ kiếp. Từ đó nhẫn lại, ta thường ở cõi Ta Bà này nói pháp giáo hóa, cũng ở trong trăm nghìn muôn ức na do tha a tăng kỳ cõi nước khác dắt dẫn lợi ích chúng sanh.</p>
+<p class="viet">Các Thiện nam tử! Nếu có chúng sanh nào đến chỗ ta, ta dùng Phật nhãn quan sát: tín,… các căn lợi độn của chúng, tùy theo chỗ đáng độ, nơi nơi tự nói văn tự chẳng đồn, niên kỷ hoặc lớn, hoặc nhỏ, cũng hại hiện nói sẽ nhập Niết bàn, lại dùng các trí phương tiện nói pháp vi diệu, có thể làm cho chúng sanh phát lòng vui mừng.</p>
+<p class="viet">Các Thiện nam tử! Như Lai thấy những chúng sanh ưa nơi pháp Tiểu thừa, đức mỏng tội nặng. Phật vì người đó nói: Ta lúc trẻ xuất gia được Vô thượng Chánh đẳng Chánh giác, nhưng thực, từ ta thành Phật nhẫn lại, lâu xa dường ấy, chỉ dùng phương tiện giáo hóa chúng sanh, khiến vào Phật đạo, nên nói như thế.</p>
+<p class="viet">Các Thiện nam tử! Kinh điển của Đức Như Lai nói ra, đều vì độ thoát chúng sanh, hoặc nói thân mình, hoặc nói thân người, hoặc chỉ thân mình, hoặc chỉ thân người, hoặc chỉ việc mình, hoặc chỉ việc người, các lời nói đều thực chẳng dối.</p>
+<p class="viet">Vì sao? Vì Đức Như Lai đúng như thực thấy biết tướng của tam giới, không có sanh tử, hoặc thối, hoặc xuất, cũng không ở đời và diệt độ, chẳng phải thực, chẳng phải hư, chẳng phải như, chẳng phải dị, chẳng phải như ba cõi mà thấy nơi ba cõi. Các việc như thế Như Lai thấy rõ, không có sai lầm.</p>
+<p class="viet">Bởi các chúng sanh có các món tánh, các món dục, các món hạnh, các món nhớ tưởng phân biệt, muốn làm cho sanh các căn lành, nên dùng bao nhiêu nhân duyên, thí dụ ngôn từ, các cách nói pháp, chỗ làm Phật sự, chưa từng tạm bỏ. Như thế, từ ta thành Phật nhẫn lại, thực là lâu xa, thọ mệnh vô lượng a tăng kỳ kiếp, thường còn chẳng mất.</p>
+<p class="viet">Các Thiện nam tử! Ta xưa tu hành đạo Bồ tát, cảm thành thọ mệnh, nay vẫn chưa hết, lại còn hơn số trên, nhưng nay chẳng phải thực diệt độ, mà bèn xướng nói sẽ diệt độ. Đức Như Lai dùng phương tiện đó, giáo hóa chúng sanh.</p>
+<p class="viet">Vì sao? Vì nếu Phật ở lâu nơi đời, thời người đức mỏng, chẳng trồng gốc lành, nghèo cùng hèn hạ, ham ưa năm món dục, sa vào trong lưới nhớ tưởng vọng kiến. Nếu thấy Đức Như Lai thường còn chẳng mất, bèn sanh lòng buông lung nhàm trễ, chẳng có thể sanh ra ý tưởng khó gặp gỡ cùng lòng cung kính, cho nên Đức Như Lai dùng phương tiện nói rằng:<br>Tỳ kheo phải biết, các Đức Phật ra đời, khó có thể gặp gỡ.</p>
+<p class="viet">Vì sao? Những người đức mỏng, trải qua trăm nghìn muôn ức kiếp, hoặc có người thấy Phật hoặc người chẳng thấy, do việc này, nên ta nói rằng:<br>Tỳ kheo! Đức Như Lai khó có thể được thấy.</p>
+<p class="viet">Các chúng sanh đó nghe lời như thế, ắt sẽ sanh ý tưởng khó gặp gỡ, ôm lòng luyến mộ khát ngưỡng nơi Phật, bèn trồng gốc lành, cho nên đức Như Lai dầu chẳng diệt mà nói diệt độ.</p>
+<p class="viet">Lại Thiện nam tử! Phương pháp của các Đức Phật Như Lai đều như thế, vì độ chúng sanh đều thực chẳng dối.</p>
+<p class="viet">Ví như vị lương y, trí huệ sáng suốt, khéo luyện phương thuốc trị các bệnh. Người đó nhiều con cái, hoặc mười, hai mươi nhẫn đến số trăm, do có sự duyên đến nước xa khác. Sau lúc đó các người con uống thuốc độc khác, thuốc phát muộn loạn lăn lộn trên đất.</p>
+<p class="viet">Bãy giờ, người cha từ nước xa trở về nhà. Các con uống thuốc độc, hoặc làm mất bản tâm, hoặc chẳng mất, xa thấy cha về đều rất vui mừng, quỳ lạy hỏi thăm:<br>An lành về an ổn. Chúng con ngu si, lầm uống thuốc độc, xin cứu lành cho, lại ban thọ mệnh cho chúng con.</p>
+<p class="viet">Cha thấy các con khổ não như thế, y theo các kinh phương, tìm cỏ thuốc tốt, mùi sắc vị ngon, thảy đều đầy đủ. Đâm nghiền hòa hợp, đưa bảo các con uống mà nói rằng:<br>Thuốc đại lương dược này mùi sắc vị ngon, thảy đều đầy đủ, các con nên uống, mau trừ khổ não, không còn lại có các bệnh hoạn.</p>
+<p class="viet">Trong các con, những người chẳng thất tâm, thấy thuốc lương dược ấy, sắc hương đều tốt, liền bèn uống đó, bệnh trừ hết, được lành mạnh. Ngoài ra, những người thất tâm, thấy cha về dầu cũng vui mừng hỏi thăm, cầu xin trị bệnh, song trao thuốc cho mà không chịu uống.</p>
+<p class="viet">Vì sao? Vì hơi độc đã thâm nhập làm mất bản tâm, nơi thuốc tốt thơm đẹp này mà cho là không ngon. Người cha nghĩ rằng:<br>Người con này đáng thương, bị trúng độc, tâm đều điên đảo, dầu thấy ta về, mừng cầu xin cứu lành, nhưng thuốc tốt như thế, mà chẳng chịu uống, nay ta bày chước phương tiện, khiến chúng uống thuốc này.</p>
+<p class="viet">Nghĩ thế rồi liền bảo rằng:<br>Các con phải biết, ta nay già suy, giờ chết đã đến, thuốc lương dược tốt này nay để ở đây, các con nên lấy uống, chớ lo không lành.</p>
+<p class="viet">Bảo thế, rồi lại đến nước khác, sai sứ về nói:<br>Cha các ngươi đã chết.</p>
+<p class="viet">Bãy giờ, các con nghe cha chết, lòng rất sầu khổ mà nghĩ rằng:<br>Nếu cha ta còn, thương xót chúng ta,có thể được cứu hộ, hôm nay bỏ ta xa chết ở nước khác.</p>
+<p class="viet">Tự nghĩ mình nay côi cút, không có chổ cậy nhờ, lòng thường bi cảm, tâm bèn tỉnh ngộ biết thuốc này, sắc hương vị ngon, liền lấy uống đó, bệnh độc đều lành. Người cha nghe các con đều đã lành mạnh, liền trở về cho các con đều thấy.</p>
+<p class="viet">Các Thiện nam tử! Ý ông nghĩ sao? Vả có người nào có thể nói ông lương y đó mắc tội hư dối chăng?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">Thưa Thế Tôn, không thể được!</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">Ta cũng như thế, từ khi thành Phật đến nay đã vô lượng vô biên trăm nghìn muôn ức na do tha a tăng kỳ kiếp, vì chúng sanh dùng sức phương tiện nói:<br>Sẽ diệt độ, cũng không ai có thể đúng như pháp mà nói ta có lỗi hư dối.</p>
+<p class="viet">Khi đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Từ ta thành Phật lại<br>Trải qua các kiếp số<br>Vô lượng trăm nghìn muôn<br>A tăng kỳ ức năm<br>Thường nói pháp giáo hóa<br>Vô số ức chúng sanh<br>Khiến vào nơi Phật đạo<br>Đến nay vô lượng kiếp<br>Vì độ chúng sanh vậy<br>Phương tiện hiện Niết bàn<br>Mà thực chẳng diệt độ<br>Thường trụ đây nói pháp<br>Ta thường trụ ở đây<br>Dùng các sức thần thông<br>Khiến chúng sanh điên đảo<br>Dầu gần mà chẳng thấy<br>Chúng thấy ta diệt độ<br>Rộng cúng dàng xá lợi<br>Thảy đều hoài luyến mộ<br>Mà sanh lòng khát ngưỡng,<br>Chúng sanh đã tín phục<br>Ngay thực ý diệu hòa<br>Một lòng muốn thấy Phật<br>Chẳng tự tiếc thân mệnh<br>Giờ ta cùng chúng tăng<br>Đều ra khỏi Linh Thứu<br>Ta nói với chúng sanh<br>Thường ở đây chẳng diệt<br>Vì dùng sức phương tiện<br>Hiện có diệt chẳng diệt.<br>Nước khác có chúng sanh<br>Lòng cung kính tín nhạo<br>Ta ở lại trong đó<br>Vì nói pháp vô thượng<br>Ông chẳng nghe việc đó<br>Chỉ nói ta diệt độ.<br>Ta thấy các chúng sanh<br>Chìm ở trong khổ não<br>Nên chẳng vì hiện thân<br>Cho kia sanh khát ngưỡng<br>Nhân tâm kia luyến mộ<br>Hiện ra vì nói pháp<br>Sức thần thông như thế<br>Ở trong vô số kiếp<br>Thường tại núi Linh Thứu<br>Và các trụ xứ khác.<br>Chúng sanh thấy tận kiếp<br>Lúc lửa lớn thiêu đốt<br>Cõi ta đây an ổn<br>Trời người thường đông vầy<br>Vườn rừng các nhà gác<br>Những món báu trang nghiêm<br>Cây báu nhiều hoa trái<br>Chỗ chúng sanh vui chơi<br>Các trời đánh trống trời<br>Thường trổi những kỹ nhạc<br>Rưới hoa Mạn đà la<br>Cúng Phật và đại chúng.<br>Tịnh Độ ta chẳng hư<br>Mà chúng thấy cháy rã<br>Lo sợ các khổ não<br>Như thế đều đầy dẫy<br>Các chúng sanh tội đó<br>Vì nhân duyên nghiệp dữ<br>Quá a tăng kỳ kiếp<br>Chẳng nghe tên Tam Bảo.<br>Người nhu hòa ngay thực<br>Có tu các công đức<br>Thời đều thấy thân ta<br>Ở tại đây nói pháp.<br>Hoặc lúc vì chúng này<br>Nói Phật thọ vô lượng,<br>Người lâu thấy Phật<br>Vì nói Phật khó gặp.<br>Trí lực ta như thế<br>Huệ quang soi vô lượng<br>Thọ mệnh vô số kiếp<br>Tu hành lâu cảm được.<br>Các ông người có trí<br>Chớ ở đây sanh nghi<br>Nên dứt khiến hết hẳn<br>Lời Phật thật không dối.<br>Như lương y chước khéo<br>Vì để trị cuồng tử<br>Thực còn mà nói chết<br>Không thể nói hư dối.<br>Ta là cha trong đời<br>Cứu các người đau khổ<br>Vì phàm phu điên đảo<br>Thực còn mà nói diệt,<br>Vì cớ thường thấy ta<br>Mà sanh lòng kiêu tứ<br>Buông lung ham ngũ dục<br>Sa vào trong đường dữ.<br>Ta thường biết chúng sanh<br>Hành đạo chẳng hành đạo<br>Tùy chổ đáng độ được<br>Vì nói các Pháp môn<br>Hằng tự nghĩ thế này:<br>Lãy gì cho chúng sanh<br>Được vào huệ vô thượng<br>Mau thành tựu thân Phật.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 262, Diệu Pháp Liên Hoa Kinh, phẩm 16</div><div class="kinh-body">
 <p class="han">妙法蓮華經如來壽量品第十六</p>
-<p class="han">爾時，佛告諸菩薩及一切大眾：「諸善男子！汝 等當信解如來誠諦之語。」復告大眾：「汝等 當信解如來誠諦之語。」又復告諸大眾：「汝 等當信解如來誠諦之語。」</p>
-<p class="han">是時菩薩大眾， 彌勒為首，合掌白佛言：「世尊！唯願說之， 我等當信受佛語。」如是三白已，復言：「唯願 說之，我等當信受佛語。」</p>
-<p class="han">爾時世尊知諸 菩薩三請不止，而告之言：「汝等諦聽，如來 祕密神通之力。一切世間天、人及阿修羅，皆 謂：『今釋迦牟尼佛，出釋氏宮，去伽耶城不 遠，坐於道場，得阿耨多羅三藐三菩提。』然， 善男子！我實成佛已來無量無邊百千萬億 那由他劫。譬如五百千萬億那由他阿僧祇 三千大千世界，假使有人末為微塵，過於 東方五百千萬億那由他阿僧祇國乃下一 塵，如是東行，盡是微塵。諸善男子！於意云 何？是諸世界，可得思惟校計知其數不？」</p>
-<p class="han">彌勒菩薩等俱白佛言：「世尊！是諸世界，無量 無邊，非算數所知，亦非心力所及；一切聲 聞、辟支佛，以無漏智，不能思惟知其限數； 我等住阿惟越致地，於是事中亦所不達。 世尊！如是諸世界，無量無邊。」</p>
-<p class="han">爾時佛告大 菩薩眾：「諸善男子！今當分明宣語汝等。是 諸世界，若著微塵及不著者盡以為塵，一 塵一劫，我成佛已來，復過於此百千萬億那 由他阿僧祇劫。自從是來，我常在此娑婆 世界說法教化，亦於餘處百千萬億那由 他阿僧祇國導利眾生。</p>
-<p class="han">「諸善男子！於是中 間，我說燃燈佛等，又復言其入於涅槃， 如是皆以方便分別。</p>
-<p class="han">「諸善男子！若有眾 生來至我所，我以佛眼，觀其信等諸根利 鈍，隨所應度，處處自說，名字不同、年紀大 小，亦復現言當入涅槃，又以種種方便說 微妙法，能令眾生發歡喜心。</p>
-<p class="han">「諸善男子！如 來見諸眾生樂於小法、德薄垢重者，為是 人說：『我少出家，得阿耨多羅三藐三菩提。』 然我實成佛已來久遠若斯，但以方便，教 化眾生，令入佛道，作如是說。</p>
-<p class="han">「諸善男子！ 如來所演經典，皆為度脫眾生，或說己身、 或說他身，或示己身、或示他身，或示 己事、或示他事，諸所言說，皆實不虛。所 以者何？如來如實知見三界之相，無有生 死、若退若出，亦無在世及滅度者，非實非 虛，非如非異，不如三界見於三界，如斯 之事，如來明見，無有錯謬。以諸眾生有 種種性、種種欲、種種行、種種憶想分別故，欲 令生諸善根，以若干因緣、譬喻、言辭種種 說法，所作佛事，未曾暫廢。如是，我成佛 已來，甚大久遠，壽命無量阿僧祇劫，常住不 滅。</p>
-<p class="han">「諸善男子！我本行菩薩道所成壽命，今猶 未盡，復倍上數。然今非實滅度，而便唱言： 『當取滅度。』如來以是方便，教化眾生。所 以者何？若佛久住於世，薄德之人，不種善 根，貧窮下賤，貪著五欲，入於憶想妄見網 中。若見如來常在不滅，便起憍恣而懷厭 怠，不能生難遭之想、恭敬之心。是故如 來以方便說：『比丘當知！諸佛出世，難可值 遇。』所以者何？諸薄德人，過無量百千萬億 劫，或有見佛，或不見者，以此事故，我作 是言：『諸比丘！如來難可得見。』斯眾生等 聞如是語，必當生於難遭之想，心懷戀慕， 渴仰於佛，便種善根。是故如來雖不實滅， 而言滅度。</p>
+<p class="han">爾時，佛告諸菩薩及一切大眾：「諸善男子！汝等當信解如來誠諦之語。」復告大眾：「汝等當信解如來誠諦之語。」又復告諸大眾：「汝等當信解如來誠諦之語。」</p>
+<p class="han">是時菩薩大眾，彌勒為首，合掌白佛言：「世尊！唯願說之，我等當信受佛語。」如是三白已，復言：「唯願說之，我等當信受佛語。」</p>
+<p class="han">爾時世尊知諸菩薩三請不止，而告之言：「汝等諦聽，如來祕密神通之力。一切世間天、人及阿修羅，皆謂：『今釋迦牟尼佛，出釋氏宮，去伽耶城不遠，坐於道場，得阿耨多羅三藐三菩提。』然，善男子！我實成佛已來無量無邊百千萬億那由他劫。譬如五百千萬億那由他阿僧祇三千大千世界，假使有人末為微塵，過於東方五百千萬億那由他阿僧祇國乃下一塵，如是東行，盡是微塵。諸善男子！於意云何？是諸世界，可得思惟校計知其數不？」</p>
+<p class="han">彌勒菩薩等俱白佛言：「世尊！是諸世界，無量無邊，非算數所知，亦非心力所及；一切聲聞、辟支佛，以無漏智，不能思惟知其限數；我等住阿惟越致地，於是事中亦所不達。世尊！如是諸世界，無量無邊。」</p>
+<p class="han">爾時佛告大菩薩眾：「諸善男子！今當分明宣語汝等。是諸世界，若著微塵及不著者盡以為塵，一塵一劫，我成佛已來，復過於此百千萬億那由他阿僧祇劫。自從是來，我常在此娑婆世界說法教化，亦於餘處百千萬億那由他阿僧祇國導利眾生。</p>
+<p class="han">「諸善男子！於是中間，我說燃燈佛等，又復言其入於涅槃，如是皆以方便分別。</p>
+<p class="han">「諸善男子！若有眾生來至我所，我以佛眼，觀其信等諸根利鈍，隨所應度，處處自說，名字不同、年紀大小，亦復現言當入涅槃，又以種種方便說微妙法，能令眾生發歡喜心。</p>
+<p class="han">「諸善男子！如來見諸眾生樂於小法、德薄垢重者，為是人說：『我少出家，得阿耨多羅三藐三菩提。』然我實成佛已來久遠若斯，但以方便，教化眾生，令入佛道，作如是說。</p>
+<p class="han">「諸善男子！如來所演經典，皆為度脫眾生，或說己身、或說他身，或示己身、或示他身，或示己事、或示他事，諸所言說，皆實不虛。所以者何？如來如實知見三界之相，無有生死、若退若出，亦無在世及滅度者，非實非虛，非如非異，不如三界見於三界，如斯之事，如來明見，無有錯謬。以諸眾生有種種性、種種欲、種種行、種種憶想分別故，欲令生諸善根，以若干因緣、譬喻、言辭種種說法，所作佛事，未曾暫廢。如是，我成佛已來，甚大久遠，壽命無量阿僧祇劫，常住不滅。</p>
+<p class="han">「諸善男子！我本行菩薩道所成壽命，今猶未盡，復倍上數。然今非實滅度，而便唱言：『當取滅度。』如來以是方便，教化眾生。所以者何？若佛久住於世，薄德之人，不種善根，貧窮下賤，貪著五欲，入於憶想妄見網中。若見如來常在不滅，便起憍恣而懷厭怠，不能生難遭之想、恭敬之心。是故如來以方便說：『比丘當知！諸佛出世，難可值遇。』所以者何？諸薄德人，過無量百千萬億劫，或有見佛，或不見者，以此事故，我作是言：『諸比丘！如來難可得見。』斯眾生等聞如是語，必當生於難遭之想，心懷戀慕，渴仰於佛，便種善根。是故如來雖不實滅，而言滅度。</p>
 <p class="han">「又，善男子！諸佛如來，法皆如是，為度眾生，皆實不虛。譬如良醫，智慧聰達，明練方藥，善治眾病。其人多諸子息——若十、二十乃至百數，以有事緣，遠至餘國。諸子於後，飲他毒藥，藥發悶亂，宛轉于地。是時其父還來歸家，諸子飲毒，或失本心、或不失者，遙見其父，皆大歡喜，拜跪問訊：『善安隱歸。我等愚癡，誤服毒藥，願見救療，更賜壽命。』父見子等苦惱如是，依諸經方，求好藥草，色香美味皆悉具足，擣篩和合與子令服，而作是言：『此大良藥，色香美味皆悉具足，汝等可服，速除苦惱，無復眾患。</p>
 <p class="han">』其諸子中不失心者，見此良藥、色香俱好，即便服之，病盡除愈。餘失心者，見其父來，雖亦歡喜問訊，求索治病，然與其藥而不肯服。所以者何？毒氣深入，失本心故，於此好色香藥而謂不美。父作是念：『此子可愍，為毒所中，心皆顛倒。雖見我喜，求索救療；如是好藥而不肯服。我今當設方便，令服此藥。』即作是言：『汝等當知！我今衰老，死時已至，是好良藥，今留在此，汝可取服，勿憂不差。』作是教已，復至他國，遣使還告：『汝父已死。』是時諸子聞父背喪，心大憂惱而作是念：『若父在者，慈愍我等，能見救護，今者捨我遠喪他國。</p>
 <p class="han">』自惟孤露，無復恃怙，常懷悲感，心遂醒悟，乃知此藥色味香美，即取服之，毒病皆愈。其父聞子悉已得差，尋便來歸，咸使見之。</p>
-<p class="han">「諸善男子！於意云何？頗有人能說此良醫 虛妄罪不？」</p>
+<p class="han">「諸善男子！於意云何？頗有人能說此良醫虛妄罪不？」</p>
 <p class="han">「不也，世尊！」</p>
-<p class="han">佛言：「我亦如是，成佛 已來、無量無邊百千萬億那由他阿僧祇劫， 為眾生故，以方便力、言當滅度，亦無有 能如法說我虛妄過者。」</p>
-<p class="han">爾時世尊欲重宣 此義，而說偈言：</p>
-<p class="han">「自我得佛來，所經諸劫數，無量百千萬，億載阿僧祇，常說法教化，無數億眾生，令入於佛道。爾來無量劫，為度眾生故，方便現涅槃，而實不滅度，常住此說法。我常住於此，以諸神通力，令顛倒眾生，雖近而不見。眾見我滅度，廣供養舍利，咸皆懷戀慕，而生渴仰心。眾生既信伏，質直意柔軟，一心欲見佛，不自惜身命。時我及眾僧，俱出靈鷲山，我時語眾生：『常在此不滅，以方便力故，現有滅不滅。』餘國有眾生，恭敬信樂者，我復於彼中，為說無上法。汝等不聞此，但謂我滅度。我見諸眾生，沒在於苦惱，故不為現身，令其生渴仰，因其心戀慕，乃出為說法。</p>
-<p class="han">神通力如是，於阿僧祇劫，常在靈鷲山，及餘諸住處。眾生見劫盡，大火所燒時，我此土安隱，天人常充滿。園林諸堂閣，種種寶莊嚴，寶樹多花菓，眾生所遊樂。諸天擊天鼓，常作眾伎樂，雨曼陀羅花，散佛及大眾。我淨土不毀，而眾見燒盡，憂怖諸苦惱，如是悉充滿。是諸罪眾生，以惡業因緣，過阿僧祇劫，不聞三寶名。諸有修功德，柔和質直者，則皆見我身，在此而說法。或時為此眾，說佛壽無量，久乃見佛者，為說佛難值。我智力如是，慧光照無量，壽命無數劫，久修業所得。汝等有智者，勿於此生疑，當斷令永盡，佛語實不虛。</p>
-<p class="han">如醫善方便，為治狂子故，實在而言死，無能說虛妄。我亦為世父，救諸苦患者，為凡夫顛倒，實在而言滅。以常見我故，而生憍恣心，放逸著五欲，墮於惡道中。我常知眾生，行道不行道，隨所應可度，為說種種法。每自作是意，以何令眾生，得入無上慧，速成就佛身。」</p>
+<p class="han">佛言：「我亦如是，成佛已來、無量無邊百千萬億那由他阿僧祇劫，為眾生故，以方便力、言當滅度，亦無有能如法說我虛妄過者。」</p>
+<p class="han">爾時世尊欲重宣此義，而說偈言：</p>
+<p class="han">「自我得佛來，所經諸劫數，<br>無量百千萬，億載阿僧祇，<br>常說法教化，無數億眾生，<br>令入於佛道。爾來無量劫，<br>為度眾生故，方便現涅槃，<br>而實不滅度，常住此說法。<br>我常住於此，以諸神通力，<br>令顛倒眾生，雖近而不見。<br>眾見我滅度，廣供養舍利，<br>咸皆懷戀慕，而生渴仰心。<br>眾生既信伏，質直意柔軟，<br>一心欲見佛，不自惜身命。<br>時我及眾僧，俱出靈鷲山，<br>我時語眾生：『常在此不滅，<br>以方便力故，現有滅不滅。』<br>餘國有眾生，恭敬信樂者，<br>我復於彼中，為說無上法。<br>汝等不聞此，但謂我滅度。<br>我見諸眾生，沒在於苦惱，<br>故不為現身，令其生渴仰，<br>因其心戀慕，乃出為說法。<br>神通力如是，於阿僧祇劫，<br>常在靈鷲山，及餘諸住處。<br>眾生見劫盡，大火所燒時，<br>我此土安隱，天人常充滿。<br>園林諸堂閣，種種寶莊嚴，<br>寶樹多花菓，眾生所遊樂。<br>諸天擊天鼓，常作眾伎樂，<br>雨曼陀羅花，散佛及大眾。<br>我淨土不毀，而眾見燒盡，<br>憂怖諸苦惱，如是悉充滿。<br>是諸罪眾生，以惡業因緣，<br>過阿僧祇劫，不聞三寶名。<br>諸有修功德，柔和質直者，<br>則皆見我身，在此而說法。<br>或時為此眾，說佛壽無量，<br>久乃見佛者，為說佛難值。<br>我智力如是，慧光照無量，<br>壽命無數劫，久修業所得。<br>汝等有智者，勿於此生疑，<br>當斷令永盡，佛語實不虛。<br>如醫善方便，為治狂子故，<br>實在而言死，無能說虛妄。<br>我亦為世父，救諸苦患者，<br>為凡夫顛倒，實在而言滅。<br>以常見我故，而生憍恣心，<br>放逸著五欲，墮於惡道中。<br>我常知眾生，行道不行道，<br>隨所應可度，為說種種法。<br>每自作是意，以何令眾生，<br>得入無上慧，速成就佛身。」</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

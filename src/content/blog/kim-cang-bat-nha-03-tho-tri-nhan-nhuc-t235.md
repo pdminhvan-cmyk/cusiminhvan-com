@@ -124,6 +124,86 @@ Nhẫn ở đây không phải nén chịu, mà là thấy rõ cơn giận cũng
 - **Nhẫn trước lời ác**: Kinh Ví Dụ Cái Cưa (MN 21) dạy dù bị cưa xẻ thân thể cũng không để tâm sinh ác ý — gần với tinh thần đoạn này.
 - **Sáu ba-la-mật**: bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, bát-nhã — xem [Bát-nhã](/tra-cuu/bat-nha/).
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<p class="viet">Bởi vì sao? Nầy Tu-Bồ-Đề, đức Phật nói Bát-nhã Ba-la-mật, chính chẳng phải Bát-nhã ba-la-mật, đó gọi là Bát-nhã Ba-la-mật.</p>
+<p class="viet">Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Đức Như-Lai có chỗ nào nói pháp chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch Phật rằng: "Bạch đức Thế-Tôn! Đức Như-Lai không có chỗ nào nói pháp".</p>
+<p class="viet">"Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Bao nhiêu vi-trần trong cõi tam-thiên, đại-thiên, thế là nhiều chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn! Rất nhiều".</p>
+<p class="viet">"Nầy Tu-Bồ-Đề! Những vi-trần ấy, đức Như-Lai nói chẳng phải vi-trần, đó tạm gọi là vi-trần. Đức Như-Lai nói thế-giới cũng chẳng phải thế-giới, chỉ tạm gọi là thế-giới.</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Nơi ý của ông nghĩ thế nào? Có thể do ba-mươi- hai tướng mà thấy Như-Lai chăng?"</p>
+<p class="viet">"Bạch đức Thế-Tôn! Không.- Chẳng có thể do ba-mươi-hai tướng mà thấy được Như-Lai.</p>
+<p class="viet">Bởi vì sao? Đức Như-Lai nói ba-mươi-hai tướng chính chẳng phải tướng, đó chỉ tạm gọi tên là ba-mươi-hai tướng."</p>
+<p class="viet">"Tu-Bồ-Đề! Như có trang thiện-nam, người thiện-nữ nào, đem thân-mạng, bằng số cát sông Hằng ra bố-thí. Nếu lại có người giữ theo trong kinh nầy, mà thọ-trì nhẫn đến những bài kệ bốn câu v.v..., mà giảng nói cho người khác nghe, thời phước của người nầy nhiều hơn người trên."</p>
+<p class="viet">Bấy giờ, ông Tu-Bồ-Đề nghe đức Phật nói kinh nầy, thời ông hiểu thấu nghĩa-thú của kinh, nên ông buồn khóc, rơi lệ mà bạch với đức Phật rằng:</p>
+<p class="viet">"Hi-hữu thay, đức Thế-Tôn! Đức Phật nói kinh điển rất sâu xa dường ấy, từ ngày trước khi đặng huệ-nhãn đến nay, con chưa từng được nghe kinh điển như thế nầy.</p>
+<p class="viet">"Bạch đức Thế-Tôn! Nếu lại có người được nghe kinh nầy, mà có lòng tin thanh-tịnh, thời chính là sanh thiệt-tướng. Phải biết người ấy thành-tựu công-đức hi-hữu bực nhất.</p>
+<p class="viet">Bạch đức Thế-Tôn! Thiệt-tướng đó chính chẳng phải tướng, cho nên đức Như-Lai gọi là thiệt tướng.</p>
+<p class="viet">Bạch đức Thế-Tôn! Nay con được nghe kinh-điển như thế nầy, con tin hiểu, thọ trì, chẳng đủ lấy làm khó.</p>
+<p class="viet">Nếu khoảng năm-trăm năm rốt sau ở đời tương-lai, mà có chúng-sanh nào đặng nghe kinh nầy, rồi tin hiểu thọ-trì, thời người ấy chính là hi-hữu bực nhứt.</p>
+<p class="viet">Bởi vì sao? Người ấy không có tướng ngã, không có tướng nhân, không có tướng chúng-sanh, không có tướng thọ-giả.</p>
+<p class="viet">Vì sao thế? Vì tướng ngã chính là không phải tướng, tướng nhân, tướng chúng-sanh, tướng thọ-giả, chính là không phải tướng!</p>
+<p class="viet">Bởi vì sao? Vì rời lìa tất cả tướng, chính đó gọi là chư Phật".</p>
+<p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Đúng thế! Đúng thế! Lại như có người được nghe kinh nầy mà lòng không kinh-hãi, không e sợ, không nhút-nhát, thời phải biết, người đó rất là hi-hữu. Bởi vì sao? Nầy Tu-Bồ-Đề! Đức Như-Lai nói môn Ba-la-mật thứ nhất chính chẳng phải môn Ba-la-mật thứ nhất, đó tạm gọi là môn Ba-la-mật thứ nhất.</p>
+<p class="viet">Tu-Bồ-Đề! Môn Nhẫn- nhục Ba-la-mật, đức Như-Lai nói đó chẳng phải Nhẫn-nhục Ba-la-mật, mà tạm gọi là Nhẫn-nhục Ba-la-mật.</p>
+<p class="viet">Bởi vì sao? Nầy Tu-Bồ-Đề! Như Ta thuở xưa, bị vua Ca-Lợi chặt đứt thân thể. Trong lúc đó, Ta không có tướng ngã, không có tướng nhân, không có tướng chúng-sanh, không có tướng thọ-giả.</p>
+<p class="viet">Vì sao vậy? Vì thuở xưa, trong lúc thân phận bị chặt rời rã đó, nếu Ta còn có tướng ngã, tướng nhân, tướng chúng-sanh, tướng thọ-giả, thời lẽ ra Ta khởi lòng hờn-giận.</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Ta lại nhớ hồi thuở quá-khứ, trong năm trăm đời, Ta làm vị Tiên nhẫn-nhục. Trong bao nhiêu đời đó, Ta không tướng ngã, không tướng nhân, không tướng chúng-sanh, không tướng thọ-giả.</p>
+<p class="viet">Tu-Bồ-Đề! Vì thế nên, Bồ-tát phải rời lìa tất cả tướng, phát tâm Vô-thượng Chánh-đẳng Chánh-giác. Chẳng nên trụ-trước nơi sắc mà sanh tâm, chẳng nên trụ-trước nơi thanh, hương, vị, xúc, pháp, mà sanh tâm. Nên sanh tâm không trụ-trước vào đâu cả.</p>
+<p class="viet">Nếu như tâm còn có chỗ để trụ, thời chính là chẳng phải trụ, cho nên đức Phật nói, tâm của Bồ-tát chẳng nên trụ-trước nơi sắc mà bố-thí.</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Bồ-tát vì lợi-ích cho tất cả chúng-sanh, nên phải bố-thí như thế. Đức Như-Lai nói tất cả các tướng chính là không phải tướng, lại nói tất cả chúng-sanh chính là chẳng phải chúng-sanh.</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Đức Như-Lai là bực nói lời chân-chánh, lời chắc-thiệt, lời đứng-đắn, lời không phỉnh-phờ, lời không sai-khác.</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Pháp của đức Như-Lai chứng đặng, pháp ấy, không thiệt, không hư.</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Nếu tâm của Bồ-tát trụ-trước nơi pháp mà làm việc bố-thí, thời như người vào chỗ tối-tăm, liền không thấy đặng chi cả.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T08 no. 235</div><div class="kinh-body">
+<p class="han">爾時，須菩提白佛言：「世尊！當何名此經？我等云何奉持？」佛告須菩提：「是經名為『金剛般若波羅蜜』。以是名字，汝當奉持。所以者何？須菩提！佛說般若波羅蜜，則非般若波羅蜜。須菩提！於意云何？如來有所說法不？」</p>
+<p class="han">須菩提白佛言：「世尊！如來無所說。」「須菩提！於意云何？三千大千世界所有微塵是為多不？」</p>
+<p class="han">須菩提言：「甚多，世尊！」「須菩提！諸微塵，如來說非微塵，是名微塵。如來說世界，非世界，是名世界。</p>
+<p class="han">「須菩提！於意云何？可以三十二相見如來不？」「不也，世尊！不可以三十二相得見如來。何以故？如來說三十二相，即是非相，是名三十二相。」</p>
+<p class="han">「須菩提！若有善男子、善女人，以恒河沙等身命布施；若復有人，於此經中，乃至受持四句偈等，為他人說，其福甚多。」</p>
+<p class="han">爾時，須菩提聞說是經，深解義趣，涕淚悲泣，而白佛言：「希有世尊！佛說如是甚深經典，我從昔來所得慧眼，未曾得聞如是之經。世尊！若復有人得聞是經，信心清淨，則生實相，當知是人，成就第一希有功德。世尊！是實相者，則是非相，是故如來說名實相。世尊！我今得聞如是經典，信解、受持不足為難，若當來世後五百歲，其有眾生得聞是經，信解、受持，是人則為第一希有。何以故？此人無我相、人相、眾生相、壽者相。所以者何？我相即是非相，人相、眾生相、壽者相即是非相。何以故？離一切諸相，則名諸佛。」</p>
+<p class="han">佛告須菩提：「如是，如是！若復有人得聞是經，不驚、不怖、不畏，當知是人甚為希有。何以故？須菩提！如來說第一波羅蜜，非第一波羅蜜，是名第一波羅蜜。須菩提！忍辱波羅蜜，如來說非忍辱波羅蜜。何以故？須菩提！如我昔為歌利王割截身體，我於爾時，無我相、無人相、無眾生相、無壽者相。何以故？我於往昔節節支解時，若有我相、人相、眾生相、壽者相，應生瞋恨。須菩提！又念過去於五百世作忍辱仙人，於爾所世，無我相、無人相、無眾生相、無壽者相。是故，須菩提！菩薩應離一切相，發阿耨多羅三藐三菩提心，不應住色生心，不應住聲、香、味、觸、法生心，應生無所住心。若心有住，則為非住。是故，佛說菩薩心不應住色布施。</p>
+<p class="han">「須菩提！菩薩為利益一切眾生，應如是布施。如來說：『一切諸相，即是非相。』又說：『一切眾生，則非眾生。』</p>
+<p class="han">「須菩提！如來是真語者、實語者、如語者、不誑語者、不異語者。「須菩提！如來所得法，此法無實無虛。須菩提！若菩薩心住於法而行布施，如人入闇，則無所見；若菩薩心不住法而行布施，如人有目，日光明照，見種種色。</p>
+<p class="han">「須菩提！當來之世，若有善男子、善女人，能於此經受持、讀誦，則為如來以佛智慧悉知是人，悉見是人，皆得成就無量無邊功德。</p>
+<p class="han">「須菩提！若有善男子、善女人，初日分以恒河沙等身布施，中日分復以恒河沙等身布施，後日分亦以恒河沙等身布施，如是無量百千萬億劫以身布施；若復有人，聞此經典，信心不逆，其福勝彼，何況書寫、受持、讀誦、為人解說。</p>
+<p class="han">「須菩提！以要言之，是經有不可思議、不可稱量、無邊功德。如來為發大乘者說，為發最上乘者說。若有人能受持、讀誦、廣為人說，如來悉知是人，悉見是人，皆得成就不可量、不可稱、無有邊、不可思議功德，如是人等，則為荷擔如來阿耨多羅三藐三菩提。何以故？須菩提！若樂小法者，著我見、人見、眾生見、壽者見，則於此經，不能聽受、讀誦、為人解說。</p>
+<p class="han">「須菩提！在在處處若有此經，一切世間天、人、阿修羅所應供養；當知此處則為是塔，皆應恭敬、作禮、圍繞，以諸華香而散其處。</p>
+<p class="han">「復次，須菩提！善男子、善女人受持、讀誦此經，若為人輕賤，是人先世罪業應墮惡道，以今世人輕賤故，先世罪業則為消滅，當得阿耨多羅三藐三菩提。</p>
+<p class="han">「須菩提！我念過去無量阿僧祇劫，於然燈佛前，得值八百四千萬億那由他諸佛，悉皆供養承事，無空過者；若復有人，於後末世，能受持、讀誦此經，所得功德，於我所供養諸佛功德，百分不及一，千萬億分乃至算數、譬喻所不能及。</p>
+<p class="han">「須菩提！若善男子、善女人於後末世，有受持、讀誦此經所得功德，我若具說者，或有人聞，心則狂亂，狐疑不信。須菩提！當知是經義不可思議，果報亦不可思議。」</p>
+<p class="han">爾時，須菩提白佛言：「世尊！善男子、善女人發阿耨多羅三藐三菩提心，云何應住？云何降伏其心？」</p>
+<p class="han">佛告須菩提：「善男子、善女人發阿耨多羅三藐三菩提者，當生如是心：『我應滅度一切眾生。滅度一切眾生已，而無有一眾生實滅度者。』何以故？須菩提！若菩薩有我相、人相、眾生相、壽者相，則非菩薩。所以者何？須菩提！實無有法發阿耨多羅三藐三菩提者。</p>
+<p class="han">「須菩提！於意云何？如來於然燈佛所，有法得阿耨多羅三藐三菩提不？」</p>
+<p class="han">「不也，世尊！如我解佛所說義，佛於然燈佛所，無有法得阿耨多羅三藐三菩提。」</p>
+<p class="han">佛言：「如是，如是！須菩提！實無有法，如來得阿耨多羅三藐三菩提。須菩提！若有法，如來得阿耨多羅三藐三菩提者，然燈佛則不與我受記：『汝於來世當得作佛，號釋迦牟尼。』以實無有法得阿耨多羅三藐三菩提，是故然燈佛與我受記，作是言：『汝於來世當得作佛，號釋迦牟尼。』何以故？如來者，即諸法如義。</p>
+<p class="han">「若有人言『如來得阿耨多羅三藐三菩提』，須菩提！實無有法，佛得阿耨多羅三藐三菩提。須菩提！如來所得阿耨多羅三藐三菩提，於是中無實無虛，是故如來說：『一切法皆是佛法。』須菩提！所言一切法者，即非一切法，是故名一切法。</p>
+<p class="han">「須菩提！譬如人身長、大。」須菩提言：「世尊！如來說人身長、大，則為非大身，是名大身。」</p>
+<p class="han">「須菩提！菩薩亦如是，若作是言『我當滅度無量眾生』，則不名菩薩。何以故？須菩提！實無有法名為菩薩。是故，佛說：『一切法無我、無人、無眾生、無壽者。』須菩提！若菩薩作是言『我當莊嚴佛土』，是不名菩薩。何以故？如來說莊嚴佛土者，即非莊嚴，是名莊嚴。須菩提！若菩薩通達無我、法者，如來說名真是菩薩。</p>
+<p class="han">「須菩提！於意云何？如來有肉眼不？」「如是，世尊！如來有肉眼。」「須菩提！於意云何？如來有天眼不？」</p>
+<p class="han">「如是，世尊！如來有天眼。」「須菩提！於意云何？如來有慧眼不？」「如是，世尊！如來有慧眼。」</p>
+<p class="han">「須菩提！於意云何？如來有法眼不？」「如是，世尊！如來有法眼。」「須菩提！於意云何？如來有佛眼不？」</p>
+<p class="han">「如是，世尊！如來有佛眼。」「須菩提！於意云何？恒河中所有沙，佛說是沙不？」</p>
+<p class="han">「如是，世尊！如來說是沙。」「須菩提！於意云何？如一恒河中所有沙，有如是等恒河，是諸恒河所有沙數佛世界，如是寧為多不？」</p>
+<p class="han">「甚多，世尊！」佛告須菩提：「爾所國土中，所有眾生若干種心，如來悉知。何以故？如來說諸心，皆為非心，是名為心。所以者何？須菩提！過去心不可得，現在心不可得，未來心不可得。</p>
+<p class="han">「須菩提！於意云何？若有人滿三千大千世界七寶以用布施，是人以是因緣得福多不？」</p>
+<p class="han">「如是，世尊！此人以是因緣得福甚多。」「須菩提！若福德有實，如來不說得福德多；以福德無故，如來說得福德多。</p>
+<p class="han">「須菩提！於意云何？佛可以具足色身見不？」「不也，世尊！如來不應以具足色身見。何以故？如來說具足色身，即非具足色身，是名具足色身。」</p>
+<p class="han">「須菩提！於意云何？如來可以具足諸相見不？」「不也，世尊！如來不應以具足諸相見。何以故？如來說諸相具足，即非具足，是名諸相具足。」</p>
+<p class="han">「須菩提！汝勿謂如來作是念，『我當有所說法』。莫作是念，何以故？若人言『如來有所說法』，即為謗佛，不能解我所說故。須菩提！說法者，無法可說，是名說法。」</p>
+<p class="han">爾時，慧命須菩提白佛言：「世尊！頗有眾生於未來世，聞說是法生信心不？」</p>
+<p class="han">佛言：「須菩提！彼非眾生，非不眾生。何以故？須菩提！眾生、眾生者，如來說非眾生，是名眾生。」</p>
+<p class="han">須菩提白佛言：「世尊！佛得阿耨多羅三藐三菩提，為無所得耶？」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

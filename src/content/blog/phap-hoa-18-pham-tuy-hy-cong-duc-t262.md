@@ -74,23 +74,48 @@ Trước đoạn này kinh liệt kê dung mạo đẹp đẽ của người khu
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 18 (CBETA T262, bản dịch Cưu-ma-la-thập)</summary>
+<summary>Bấm để mở toàn văn phẩm 18: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 18</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Di Lặc Bồ Tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Nếu có Thiện nam tử, Thiện nữ nhơn nào nghe kinh Pháp Hoa này mà tùy hỷ đó, được bao nhiêu phước đức?</p>
+<p class="viet">Liền nói kệ rằng:</p>
+<p class="viet">Sau khi Phật diệt độ<br>Có người nghe kinh nầy<br>Nếu hay tùy hỷ đó<br>Lại được bao nhiêu phước?</p>
+<p class="viet">Khi đó Phật bảo Ngài Di Lặc Bồ Tát rằng:</p>
+<p class="viet">A Dật Đa! Sau khi Như Lai diệt độ nếu có Tỳ kheo, Tỳ kheo ni, Ưu ba tắc, Ưu bà di và người trí khác, hoặc lớn, hoặc nhỏ nghe kinh này mà tùy hỷ rồi, từ trong Pháp hội ra đến chỗ khác, hoặc tại tăng phường, hoặc chỗ vắng vẻ, hoặc thành ấp, đường xá, xóm làng, ruộng rẫy, đem pháp đúng như chỗ đã nghe mà vì cha mẹ tôn thân, thiện hữu tri thức tuỳ sức diễn nói. Các người đó nghe rồi tùy hỷ lại đi truyền dạy người khác nghe rồi cũng tuỳ hỷ truyền dạy, xoay vần như thế đến người thứ năm mươi.</p>
+<p class="viet">A Dật Đa! Công đức tùy hỷ của Thiện nam tử, Thiện nữ nhơn thứ năm mươi đó, ta nay nói, ông phải lóng nghe.</p>
+<p class="viet">Nếu có trăm muôn ức vô số thế giới có sáu đường chúng sanh trong bốn loài sanh; noãn sanh, thai sanh, thấp sanh, hoá sanh, hoặc có hình, không hình, có tưởng, không tưởng, chẳng phải có tưởng, chẳng phải không tưởng, không chân, hai chân, bốn chân, nhiều chân, tất cả trong số chúng sanh như thế, có người cầu phước tuỳ theo đồ ưa thích của chúng muốn diều cung cấp cho đó. Mỗi mỗi chúng sanh cho các trân bảo tốt: vàng, bạc, lưu ly, xà cừ, mã não, san hô, hổ phách đầy cả Diêm Phù Đề và voi, ngựa, xe cộ, bảy báu làm thành những cung điện lầu gác…</p>
+<p class="viet">Vị đại thí chủ đó bố thí như thế đủ tám mươi năm rồi mà nghĩ rằng:<br>Ta đã ban cho chúng sanh những đồ ưa thích tùy theo ý muốn, những chúng sanh nầy đều già suy tuổi quá tám mươi, tóc bạc mặt nhăn gần chết chẳng lâu, ta phải dùng Phật pháp mà dạy bảo dìu dắt chúng.</p>
+<p class="viet">Liền nhóm chúng sanh đó tuyên bày pháp giáo hóa, chỉ dạy lợi ích vui mừng. Đồng thời được đạo Tu đa hoàn, đạo Tư đà hàm, đạo A na hàm, đạo A la hán dứt hết cả hữu lậu, với những thiền định sâu đều được tự tại, đủ tám giải thoát.</p>
+<p class="viet">Ý ông nghĩ sao? Công đức của vị đại thí chủ đó được, có nhiều chăng?</p>
+<p class="viet">Ngài Di Lặc bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Công đức của người đó rất nhiều vô lượng vô biên. Nếu vị thí chủ đó chỉ thí tất cả đồ ưa thích cho chúng sanh công đức đã vô lượng rồi, huống làm cho đều được quả A la hán.</p>
+<p class="viet">Phật bảo Ngài Di Lặc:</p>
+<p class="viet">Ta nay rành rẽ nói cùng ông, người đó đem tất cả đồ vui thích thí cho sáu đường chúng sanh trong bốn trăm ức vô số thế giới lại khiến được quả A la hán, công đức của người đó chẳng được bằng công đức của người thứ năm mươi kia nghe một bài kệ kinh Pháp Hoa mà tùy hỷ, trăm phần nghìn phần, muôn ức phần chẳng bằng một phần, nhẫn đến tánh, đếm, thí dụ không thể biết được.</p>
+<p class="viet">A Dật Đa! Người thứ năm mươi như thế, xoay vần nghe kinh Pháp Hoa, công đức tuỳ hỷ còn vô lượng vô biên a tăng kỳ, huống là người tối sơ ở trong hội nghe kinh mà tùy hỷ, phước đó lại hơn vô lượng vô biên a tăng kỳ không thể sánh được.</p>
+<p class="viet">A Dật Đa! Nếu có người vì kinh này mà qua đến tăng phường, hoặc ngồi, hoặc đứng, trong chốc lát nghe nhận, nhờ công đức đó chuyển thân sanh ra được voi, ngựa, xe cộ, kiệu, cáng bằng trân bảo tốt đẹp bậc thượng và ở thiên cung. Nếu có người ngồi trong chỗ giảng pháp, sau lại có người đến bèn khuyên mời ngồi nghe, hoặc chia chỗ cho ngồi, công đức của người đó chuyển thân được chỗ ngồi của Đế Thích hoặc chỗ ngồi của Phạm vương hoặc chỗ ngồi của Chuyển luân thánh vương.</p>
+<p class="viet">A Dật Đa! Nếu lại có người nói với người khác rằng:</p>
+<p class="viet">Có kinh tên Pháp Hoa nên cùng nhau qua nghe. Liền nhận lời bảo nhẫn đến nghe trong giây lát, công đức của người đó, chuyển thân đặng với Đà La Ni Bồ tát, sanh chung một chỗ, căn tánh lanh lợi, có trí huệ, trăm nghìn muôn đời, trọn chẳng ngọng câm, hơi miệng chẳng hôi, lưỡi thường không bịnh, miệng cũng không bịnh, răng chẳng đen dơ, chẳng vàng, chẳng thưa, cũng chẳng thiếu rụng, chẳng so le, chẳng sếu gãy, môi chẳng trớt, cũng chẳng rút túm, chẳng thô rít, chẳng ghẻ mụt, cũng chẳng sứt hư, cũng chẳng cong vẹo, cũng dày chẳng lớn, cũng chẳng đen nám, không có các tướng đáng chê.</p>
+<p class="viet">Mũi chẳng xẹp giẹp, cũng chẳng cong gãy, sắc mặt chẳng đen, chẳng hẹp dài cũng chẳng hóm gãy, không có tất cả tướng chẳng đáng ư, môi lưỡi răng nướu thảy điều nghiêm tốt, mũi lớn cao thẳng, diện mạo tròn đầy, mày cao mà dài, trán rộng bằng thẳng, tướng người đầy đủ, đời sanh ra thấy Phật, nghe pháp tin nhận lời dạy bảo.</p>
+<p class="viet">A Dật Đa! Người hãy xem khuyên nơi một người khiến qua nghe pháp mà công đức như thế, huống là một lòng nghe, nói, đọc, tụng, lại ở trong đại chúng vì người phân biệt, đúng như lời dạy mà tu hành.</p>
+<p class="viet">Khi đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Nếu người trong Pháp hội<br>Được nghe kinh điển này<br>Nhẫn đến một bài kệ<br>Tùy hỷ vì người nói<br>Xoay vần lại như thế<br>Đến người thứ năm mươi<br>Người rốt sau được phước<br>Nay sẽ phân biệt đó.<br>Như có đại thí chủ<br>Cung cấp vô lượng chúng<br>Đầy đủ tám mươi năm<br>Tùy ý chúng ưa muốn<br>Thấy chúng: tướng già suy<br>Tóc bạc và mặt nhăn<br>Răng thưa, thân khô gầy<br>Nghĩ họ sắp phải chết<br>Ta nay phải nên dạy<br>Cho chúng được đạo quả<br>Liền vì phương tiện nói<br>Pháp Niết bàn chân thật<br>Đời đều chẳng bền chắc<br>Như bọt bóng ánh nắng<br>Các ngươi đều nên phải<br>Mau sanh lòng nhàm lìa.<br>Các người nghe pháp đó<br>Đều được A la hán<br>Đầy đủ sáu thần thông<br>Ba minh tám giải thoát.<br>Người năm mươi rốt sau<br>Nghe một kệ tùy hỷ<br>Người này phước hơn kia.<br>Không thể thí dụ được<br>Xoay vần nghe như thế.<br>Phúc đó còn vô lượng<br>Huống là trong Pháp hội<br>Người tùy hỷ ban đầu.<br>Nếu có khuyên một người<br>Dắt đến nghe Pháp Hoa<br>Rằng: kinh nầy rất mầu<br>Nghìn muôn kiếp khó gặp<br>Liền nhận lời qua nghe<br>Nhẫn đến nghe giây lát<br>Phước báo của người đó<br>Nay nên phân biệt nói.<br>Đời đời miệng không bệnh<br>Răng chẳng thưa, vàng, đen,<br>Môi chẳng dày teo thiếu<br>Không có tướng đáng chê.<br>Lưỡi chẳng khô đen ngắn<br>Mũi cao lớn mà ngay<br>Trán rộng và bằng phẳng<br>Mặt, mắt đều đoan nghiêm<br>Được người thấy ưa mến<br>Hơi miệng không hôi nhơ<br>Mùi thơm bông ưu bát<br>Thường từ trong miệng ra.<br>Nếu cố đến tăng phường<br>Muốn nghe kinh Pháp Hoa<br>Giây lát nghe vui mừng<br>Nay sẽ nói phước đó:<br>Sau sanh trong trời người<br>Được voi, xe, ngựa tốt<br>Kiệu, cáng bằng trân báu,<br>Cùng ở cung điện trời.<br>Nếu trong chỗ giảng pháp<br>Khuyên người ngồi nghe kinh<br>Nhân vì phước đó được<br>Tòa Thích, Phạm, Chuyển luân<br>Huống là một lòng nghe<br>Giải nói nghĩa thú kinh<br>Đúng như pháp mà tu<br>Phước đó chẳng lường được.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 262, Diệu Pháp Liên Hoa Kinh, phẩm 18</div><div class="kinh-body">
 <p class="han">隨喜功德品第十八</p>
-<p class="han">爾時，彌勒菩薩摩訶薩白佛言：「世尊！若有善 男子、善女人，聞是法華經隨喜者，得幾所 福？」</p>
+<p class="han">爾時，彌勒菩薩摩訶薩白佛言：「世尊！若有善男子、善女人，聞是法華經隨喜者，得幾所福？」</p>
 <p class="han">而說偈言：</p>
-<p class="han">「世尊滅度後，其有聞是經， 若能隨喜者，為得幾所福？」</p>
-<p class="han">爾時，佛告彌勒菩薩摩訶薩：「阿逸多！如來滅 後，若比丘、比丘尼、優婆塞、優婆夷，及餘智者 若長若幼，聞是經隨喜已，從法會出，至於 餘處，若在僧坊，若空閑地，若城邑、巷陌、聚落、 田里，如其所聞，為父母、宗親、善友、知識，隨 力演說。是諸人等，聞已隨喜，復行轉教；餘人 聞已，亦隨喜轉教。如是展轉，至第五十。</p>
-<p class="han">「阿逸 多！其第五十善男子、善女人，隨喜功德，我今 說之，汝當善聽。若四百萬億阿僧祇世界，六 趣四生眾生——卵生、胎生、濕生、化生，若有形、無 形，有想、無想，非有想、非無想，無足、二足、四足、 多足，如是等在眾生數者——有人求福，隨 其所欲娛樂之具，皆給與之。一一眾生，與滿 閻浮提金、銀、琉璃、車𤦲馬腦、珊瑚、虎珀，諸 妙珍寶，及象、馬車乘，七寶所成宮殿樓閣等。 是大施主，如是布施滿八十年已，而作是 念：『我已施眾生娛樂之具，隨意所欲，然此 眾生，皆已衰老年過八十，髮白面皺，將死 不久，我當以佛法而訓導之。』即集此眾生， 宣布法化，示教利喜，一時皆得須陀洹道、 斯陀含道、阿那含道、阿羅漢道，盡諸有漏，於 深禪定皆得自在，具八解脫。於汝意云何， 是大施主所得功德寧為多不？」</p>
-<p class="han">彌勒白佛 言：「世尊！是人功德甚多，無量無邊。若是施 主，但施眾生一切樂具，功德無量；何況令 得阿羅漢果。」</p>
-<p class="han">佛告彌勒：「我今分明語汝，是 人以一切樂具，施於四百萬億阿僧祇世界 六趣眾生，又令得阿羅漢果，所得功德，不 如是第五十人，聞法華經一偈隨喜功德， 百分、千分、百千萬億分、不及其一，乃至算數 譬喻所不能知。</p>
-<p class="han">「阿逸多！如是第五十人展 轉聞法華經隨喜功德，尚無量無邊阿僧祇， 何況最初於會中聞而隨喜者，其福復勝，無 量無邊阿僧祇，不可得比。</p>
-<p class="han">「又，阿逸多！若人 為是經故，往詣僧坊，若坐、若立須臾聽受， 緣是功德，轉身所生，得好上妙象、馬車乘、 珍寶輦輿，及乘天宮。若復有人於講法 處坐，更有人來，勸令坐聽，若分座令坐， 是人功德，轉身得帝釋坐處，若梵王坐處， 若轉輪聖王所坐之處。</p>
-<p class="han">「阿逸多！若復有人，語 餘人言：『有經，名法華，可共往聽。』即受其 教，乃至須臾間聞，是人功德，轉身得與陀 羅尼菩薩共生一處，利根智慧，百千萬世 終不瘖瘂，口氣不臭，舌常無病，口亦無病， 齒不垢黑、不黃、不踈，亦不缺落，不差、不 曲，脣不下垂亦不褰縮、不麁澁、不瘡胗， 亦不缺壞，亦不喎斜，不厚、不大，亦不黧 黑，無諸可惡。鼻不匾㔸，亦不曲戾，面色 不黑，亦不狹長，亦不窊曲，無有一切不 可喜相。脣舌牙齒悉皆嚴好，鼻修高直，面貌 圓滿，眉高而長，額廣平正，人相具足，世世 所生，見佛聞法、信受教誨。</p>
-<p class="han">「阿逸多！汝且 觀是，勸於一人令往聽法，功德如此，何況 一心聽說、讀誦，而於大眾為人分別、如說 修行？」</p>
+<p class="han">「世尊滅度後，其有聞是經，<br>若能隨喜者，為得幾所福？」</p>
+<p class="han">爾時，佛告彌勒菩薩摩訶薩：「阿逸多！如來滅後，若比丘、比丘尼、優婆塞、優婆夷，及餘智者若長若幼，聞是經隨喜已，從法會出，至於餘處，若在僧坊，若空閑地，若城邑、巷陌、聚落、田里，如其所聞，為父母、宗親、善友、知識，隨力演說。是諸人等，聞已隨喜，復行轉教；餘人聞已，亦隨喜轉教。如是展轉，至第五十。</p>
+<p class="han">「阿逸多！其第五十善男子、善女人，隨喜功德，我今說之，汝當善聽。若四百萬億阿僧祇世界，六趣四生眾生——卵生、胎生、濕生、化生，若有形、無形，有想、無想，非有想、非無想，無足、二足、四足、多足，如是等在眾生數者——有人求福，隨其所欲娛樂之具，皆給與之。一一眾生，與滿閻浮提金、銀、琉璃、車𤦲馬腦、珊瑚、虎珀，諸妙珍寶，及象、馬車乘，七寶所成宮殿樓閣等。是大施主，如是布施滿八十年已，而作是念：『我已施眾生娛樂之具，隨意所欲，然此眾生，皆已衰老年過八十，髮白面皺，將死不久，我當以佛法而訓導之。』即集此眾生，宣布法化，示教利喜，一時皆得須陀洹道、斯陀含道、阿那含道、阿羅漢道，盡諸有漏，於深禪定皆得自在，具八解脫。於汝意云何，是大施主所得功德寧為多不？」</p>
+<p class="han">彌勒白佛言：「世尊！是人功德甚多，無量無邊。若是施主，但施眾生一切樂具，功德無量；何況令得阿羅漢果。」</p>
+<p class="han">佛告彌勒：「我今分明語汝，是人以一切樂具，施於四百萬億阿僧祇世界六趣眾生，又令得阿羅漢果，所得功德，不如是第五十人，聞法華經一偈隨喜功德，百分、千分、百千萬億分、不及其一，乃至算數譬喻所不能知。</p>
+<p class="han">「阿逸多！如是第五十人展轉聞法華經隨喜功德，尚無量無邊阿僧祇，何況最初於會中聞而隨喜者，其福復勝，無量無邊阿僧祇，不可得比。</p>
+<p class="han">「又，阿逸多！若人為是經故，往詣僧坊，若坐、若立須臾聽受，緣是功德，轉身所生，得好上妙象、馬車乘、珍寶輦輿，及乘天宮。若復有人於講法處坐，更有人來，勸令坐聽，若分座令坐，是人功德，轉身得帝釋坐處，若梵王坐處，若轉輪聖王所坐之處。</p>
+<p class="han">「阿逸多！若復有人，語餘人言：『有經，名法華，可共往聽。』即受其教，乃至須臾間聞，是人功德，轉身得與陀羅尼菩薩共生一處，利根智慧，百千萬世終不瘖瘂，口氣不臭，舌常無病，口亦無病，齒不垢黑、不黃、不踈，亦不缺落，不差、不曲，脣不下垂亦不褰縮、不麁澁、不瘡胗，亦不缺壞，亦不喎斜，不厚、不大，亦不黧黑，無諸可惡。鼻不匾㔸，亦不曲戾，面色不黑，亦不狹長，亦不窊曲，無有一切不可喜相。脣舌牙齒悉皆嚴好，鼻修高直，面貌圓滿，眉高而長，額廣平正，人相具足，世世所生，見佛聞法、信受教誨。</p>
+<p class="han">「阿逸多！汝且觀是，勸於一人令往聽法，功德如此，何況一心聽說、讀誦，而於大眾為人分別、如說修行？」</p>
 <p class="han">爾時世尊欲重宣此義，而說偈言：</p>
-<p class="han">「若人於法會，得聞是經典，乃至於一偈，隨喜為他說，如是展轉教，至于第五十，最後人獲福，今當分別之。如有大施主，供給無量眾，具滿八十歲，隨意之所欲。見彼衰老相，髮白而面皺，齒踈形枯竭，念其死不久，我今應當教，令得於道果。即為方便說，涅槃真實法，世皆不牢固，如水沫泡焰，汝等咸應當，疾生厭離心。諸人聞是法，皆得阿羅漢，具足六神通，三明八解脫。最後第五十，聞一偈隨喜，是人福勝彼，不可為譬喻。如是展轉聞，其福尚無量，何況於法會，初聞隨喜者。若有勸一人，將引聽法華，言此經深妙，千萬劫難遇，即受教往聽，乃至須臾聞，斯人之福報，今當分別說。</p>
-<p class="han">世世無口患，齒不踈黃黑，脣不厚褰缺，無有可惡相，舌不乾黑短，鼻高修且直，額廣而平正，面目悉端嚴，為人所喜見，口氣無臭穢，優鉢華之香、常從其口出。若故詣僧坊，欲聽法華經，須臾聞歡喜，今當說其福。後生天人中，得妙象馬車，珍寶之輦輿，及乘天宮殿。若於講法處，勸人坐聽經，是福因緣得，釋梵轉輪座。何況一心聽，解說其義趣，如說而修行，其福不可量。」</p>
+<p class="han">「若人於法會，得聞是經典，<br>乃至於一偈，隨喜為他說，<br>如是展轉教，至于第五十，<br>最後人獲福，今當分別之。<br>如有大施主，供給無量眾，<br>具滿八十歲，隨意之所欲。<br>見彼衰老相，髮白而面皺，<br>齒踈形枯竭，念其死不久，<br>我今應當教，令得於道果。<br>即為方便說，涅槃真實法，<br>世皆不牢固，如水沫泡焰，<br>汝等咸應當，疾生厭離心。<br>諸人聞是法，皆得阿羅漢，<br>具足六神通，三明八解脫。<br>最後第五十，聞一偈隨喜，<br>是人福勝彼，不可為譬喻。<br>如是展轉聞，其福尚無量，<br>何況於法會，初聞隨喜者。<br>若有勸一人，將引聽法華，<br>言此經深妙，千萬劫難遇，<br>即受教往聽，乃至須臾聞，<br>斯人之福報，今當分別說。<br>世世無口患，齒不踈黃黑，<br>脣不厚褰缺，無有可惡相，<br>舌不乾黑短，鼻高修且直，<br>額廣而平正，面目悉端嚴，<br>為人所喜見，口氣無臭穢，<br>優鉢華之香、常從其口出。<br>若故詣僧坊，欲聽法華經，<br>須臾聞歡喜，今當說其福。<br>後生天人中，得妙象馬車，<br>珍寶之輦輿，及乘天宮殿。<br>若於講法處，勸人坐聽經，<br>是福因緣得，釋梵轉輪座。<br>何況一心聽，解說其義趣，<br>如說而修行，其福不可量。」</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

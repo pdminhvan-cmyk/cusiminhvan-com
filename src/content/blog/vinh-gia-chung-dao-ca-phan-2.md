@@ -61,17 +61,17 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <details class="toan-van">
 <summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
-<p class="han">貧則身常披縷褐，道則心藏無價珍。無價珍、用無盡，利物應機終不悋；</p>
-<p class="han">三身四智體中圓，八解六通心地印。上士一決一切了，中下多聞多不信；</p>
-<p class="han">但自懷中解垢衣，誰能向外誇精進。從他謗、任他非，把火燒天徒自疲；</p>
-<p class="han">我聞恰似飲甘露，銷融頓入不思議。觀惡言、是功德，此即成吾善知識；</p>
-<p class="han">不因訕謗起冤親，何表無生慈忍力。宗亦通、說亦通，定慧圓明不滯空；</p>
-<p class="han">非但我今獨達了，恒沙諸佛體皆同。師子吼、無畏說，百獸聞之皆腦裂；</p>
-<p class="han">香象奔波失却威，天龍寂聽生欣悅。遊江海、涉山川，尋師訪道為參禪；</p>
-<p class="han">自從認得曹谿路，了知生死不相關。行亦禪、坐亦禪，語默動靜體安然；</p>
-<p class="han">縱遇鋒刀常坦坦，假饒毒藥也閒閒。我師得見然燈佛，多劫曾為忍辱仙。</p>
-<p class="han">幾迴生、幾迴死，生死悠悠無定止；自從頓悟了無生，於諸榮辱何憂喜。</p>
-<p class="han">入深山、住蘭若，岑崟幽邃長松下；優游靜坐野僧家，閴寂安居實蕭灑。</p>
+<p class="han">貧則身常披縷褐，<br>道則心藏無價珍。<br>無價珍、用無盡，<br>利物應機終不悋；</p>
+<p class="han">三身四智體中圓，<br>八解六通心地印。<br>上士一決一切了，<br>中下多聞多不信；</p>
+<p class="han">但自懷中解垢衣，<br>誰能向外誇精進。<br>從他謗、任他非，<br>把火燒天徒自疲；</p>
+<p class="han">我聞恰似飲甘露，<br>銷融頓入不思議。<br>觀惡言、是功德，<br>此即成吾善知識；</p>
+<p class="han">不因訕謗起冤親，<br>何表無生慈忍力。<br>宗亦通、說亦通，<br>定慧圓明不滯空；</p>
+<p class="han">非但我今獨達了，<br>恒沙諸佛體皆同。<br>師子吼、無畏說，<br>百獸聞之皆腦裂；</p>
+<p class="han">香象奔波失却威，<br>天龍寂聽生欣悅。<br>遊江海、涉山川，<br>尋師訪道為參禪；</p>
+<p class="han">自從認得曹谿路，<br>了知生死不相關。<br>行亦禪、坐亦禪，<br>語默動靜體安然；</p>
+<p class="han">縱遇鋒刀常坦坦，<br>假饒毒藥也閒閒。<br>我師得見然燈佛，<br>多劫曾為忍辱仙。</p>
+<p class="han">幾迴生、幾迴死，<br>生死悠悠無定止；<br>自從頓悟了無生，<br>於諸榮辱何憂喜。</p>
+<p class="han">入深山、住蘭若，<br>岑崟幽邃長松下；<br>優游靜坐野僧家，<br>閴寂安居實蕭灑。</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

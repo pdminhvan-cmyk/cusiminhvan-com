@@ -146,6 +146,96 @@ Phần 6–10 của Kim Cang đi sâu một bước: không chỉ buông cái t�
 - **Subhūti, bậc vô tranh**: AN 1, phẩm Etadagga; xem mục [Subhūti](/tra-cuu/subhuti/).
 - **Ngã mạn của bậc thánh**: kinh Pāḷi nói A-la-hán đã đoạn ba loại mạn (hơn, bằng, kém) — gần với ý "không tự nghĩ ta đã đắc".
 
+<!-- TOANVAN:START -->
+## Toàn văn đoạn kinh của bài
+
+<details class="toan-van">
+<summary>Bấm để mở toàn văn bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh</div><div class="kinh-body">
+<p class="viet">Ông Tu-Bồ-Đề bạch cùng đức Phật rằng: "Bạch đức Thế-Tôn! Như có chúng-sanh nào được nghe những câu trong bài giảng- giải như vậy, mà sanh lòng tin là thiệt chăng?"</p>
+<p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Ông chớ nói lời ấy! Sau khi đức Như-Lai diệt-độ, năm trăm năm sau, có người trì-giới, tu phước, có thể sanh lòng tin nơi những câu trong bài nầy mà cho đó là thiệt, thời phải biết rằng người ấy chẳng phải chỉ vun trồng căn-lành từ nơi một đức Phật, hai đức Phật, ba, bốn, năm đức Phật, mà người đó đã vun-trồng căn-lành từ nơi vô-lượng nghìn muôn đức Phật rồi.</p>
+<p class="viet">Như có ai nghe những câu trong bài nầy sanh lòng tin trong sạch nhẫn đến chừng trong khoảng một niệm. Tu-Bồ-Đề! Đức Như-Lai đều thấy, đều biết, những chúng-sanh đó đặng phước-đức vô-lượng dường ấy. Tại vì sao? Vì những chúng-sanh đó không còn có tướng ngã, tướng nhân, tướng chúng-sanh, tướng thọ-giả, không có tướng pháp, cũng không có tướng phi-pháp. Tại vì sao? Vì những chúng-sanh đó, nếu trong lòng chấp tướng, thời chính là chấp ngã, nhân, chúng-sanh, thọ-giả.</p>
+<p class="viet">Nếu chấp tướng pháp, thời chính là chấp ngã, nhân, chúng-sanh, thọ-giả, và vì nếu chấp tướng phi-pháp, thời cũng chính là chấp ngã, nhân, chúng-sanh, thọ-giả, vì thế cho nên, chẳng nên chấp pháp, và cũng chẳng nên chấp phi-pháp.</p>
+<p class="viet">Cũng bởi nghĩa đó, Như-Lai thường dạy rằng: "Nầy, các Tỳ-kheo, các ông phải biết rằng, pháp của Ta nói ra đó, dụ cũng như thuyền bè, đến pháp còn phải xả bỏ, huống nữa là phi-pháp!"</p>
+<p class="viet">Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Đức Như-Lai có chứng được quả Vô-thượng Chánh-đẳng Chánh-giác chăng? Đức Như-Lai có nói pháp chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Như con hiểu ý nghĩa của Phật nói, thời không có pháp nhứt định nào, gọi là Vô-thượng Chánh-đẳng Chánh-giác, cũng không có pháp nhứt định nào, mà đức Như-Lai có thể nói được. Bởi vì sao? Vì pháp của đức Như-Lai nói, đều không thể vin lấy, không thể nói được, chẳng phải pháp, chẳng phải "không-phải-pháp". Tại vì sao? Vì tất cả Hiền-Thánh, đều do nơi pháp vô-vi mà có từng-bực khác nhau".</p>
+<p class="viet">"Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Như có người đem bảy thứ báu, đầy cả cõi tam-thiên, đại-thiên, để làm việc bố-thí, phước-đức của người đó đặng, có nhiều hay chăng?"</p>
+<p class="viet">Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn, rất nhiều! Tại làm sao? Vì phước-đức đó, chính là không phải thật phước-đức, cho nên đức Như-Lai nói là phước-đức nhiều".</p>
+<p class="viet">"Còn như có người, nơi trong kinh nầy, nhẫn đến thọ-trì một bài kệ bốn câu v.v... lại giảng nói cho người khác, thời phước-đức nầy trội hơn phước-đức trước. Bởi vì sao? Nầy Tu-Bồ-Đề! Tất cả các đức Phật, và pháp Vô-thượng Chánh-đẳng Chánh-giác của các đức Phật, đều từ kinh này mà có ra. Nầy Tu-Bồ-Đề! Phật-pháp nói đó chính chẳng phải là Phật-pháp.</p>
+<p class="viet">"Tu-Bồ-Đề! Vị Tu-Đà-Hoàn có thể tự nghĩ là mình chứng được quả Tu-Đà-Hoàn chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn, không thể được! Bởi vì sao? Vì vị Tu-Đà-Hoàn, gọi là bực Nhập-Lưu, và chính không nhập vào nơi đâu, chẳng vào sắc, thanh, hương, vị, xúc, pháp, đó gọi là Tu-Đà-Hoàn".</p>
+<p class="viet">"Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Vị Tư-Đà-Hàm có thể tự nghĩ rằng mình được quả Tư-Đà-Hàm chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn không thể được! Bởi vì sao? Vì vị Tư-Đà-Hàm gọi là bực Nhất-Vãng-Lai, mà thiệt không có vãng-lai, đó gọi là Tư-Đà-Hàm".</p>
+<p class="viet">"Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Vị A-Na-Hàm có thể tự nghĩ rằng, mình được quả A-Na-Hàm chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn không thể được! Bởi vì sao? Vì vị A-Na-Hàm gọi là bực Bất-Lai, mà thiệt không có tướng bất-lai, cho nên gọi là A-Na-Hàm".</p>
+<p class="viet">"Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Vị A-La-Hán có thể tự nghĩ rằng, mình chứng được quả vị A-La-Hán chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn không thể được! Bởi vì sao? Vì thiệt không có pháp chi gọi là A-La-Hán. Bạch đức Thế-Tôn! Nếu như vị A-La-Hán nghĩ thế nầy: Ta chứng được quả vị A-La-Hán, thời chính là còn chấp-trước tướng ngã, nhân, chúng-sanh, thọ-giả.</p>
+<p class="viet">Bạch đức Thế-Tôn! Đức Phật dạy rằng con được môn "vô-tranh tam-muội", là bực nhứt trong mọi người, là bực A-La-Hán ly-dục thứ nhứt.</p>
+<p class="viet">Bạch đức Thế-Tôn! Nếu con tự nghĩ rằng mình được quả-vị A-La-Hán, thời chắc đức Thế-Tôn chẳng nói: Tu-Bồ-Đề là người ưa hạnh tịch-tịnh. Bởi Tu-Bồ-Đề thiệt không khởi một niệm, mới gọi Tu-Bồ-Đề là ưa hạnh tịch tịnh".</p>
+<p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Ý của ông nghĩ thế nào? Thuở xưa, hồi ở chỗ đức Phật Nhiên-Đăng, đức Như-Lai có chứng đắc nơi pháp chăng?"</p>
+<p class="viet">"Bạch đức Thế-Tôn! Không. Hồi ở chỗ đức Phật Nhiên-Đăng, nơi pháp, đức Như-Lai thiệt không có chỗ chứng đắc."</p>
+<p class="viet">"Này, Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Bồ-tát có trang-nghiêm Phật độ chăng?"</p>
+<p class="viet">"Bạch đức Thế-Tôn! Không, tại vì sao? Vì trang-nghiêm Phật-độ đó, chính chẳng phải trang-nghiêm, đó tạm gọi là trang-nghiêm."</p>
+<p class="viet">"Này, Tu-Bồ-Đề! Vì thế các vị đại Bồ-tát, phải nên sanh tâm thanh-tịnh như vầy: chẳng nên trụ-trước nơi sắc mà sanh tâm, chẳng nên trụ-trước nơi thanh, hương, vị, xúc, và pháp, mà sanh tâm, nên "không-chỗ-trụ-trước" mà sanh tâm thanh-tịnh kia.</p>
+<p class="viet">Này, Tu-Bồ-Đề! Ví như có người, thân như núi chúa Tu-Di, ý của ông nghĩ thế nào? Thân của người đó, có lớn chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn! Rất lớn. Bởi vì sao? Vì đức Phật nói chẳng phải thân, đó mới gọi là thân lớn."</p>
+<p class="viet">"Tu-Bồ-Đề! Như trong một sông Hằng có bao nhiêu số cát, lại có những sông Hằng nhiều như số cát đó. Ý của ông nghĩ thế nào? Số cát trong những-sông-Hằng đó, chừng có nhiều chăng?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn! Rất nhiều. Nội những-sông-Hằng đã là nhiều vô-số rồi, huống nữa là số cát trong sông!"</p>
+<p class="viet">"Này, Tu-Bồ-Đề! Nay Ta nói thật mà bảo ông: Nếu có trang nam-tử, thiện nữ-nhơn nào đem bảy thứ báu đầy cả ngần ấy Hằng-hà sa-số cõi Tam-thiên đại-thiên để làm việc bố-thí, người đó đặng phước có nhiều không?"</p>
+<p class="viet">Ông Tu-Bồ-Đề bạch rằng: "Bạch đức Thế-Tôn! Rất nhiều."</p>
+<p class="viet">Đức Phật bảo ông Tu-Bồ-Đề: "Nơi trong kinh này, nếu có trang thiện-nam, người thiện-nữ nào, thọ-trì nhẫn đến một bài kệ bốn câu v.v... và giảng nói cho người khác nghe, thời phước-đức này hơn phước-đức trước kia.</p>
+<p class="viet">Này Tu-Bồ-Đề! Lại nữa, tùy chỗ nào giảng nói kinh nầy, nhẫn đến một bài kệ bốn câu v.v... phải biết chỗ đó, tất cả Trời, Người, A-Tu-La... trong đời, đều nên cúng-dường như là tháp miếu thờ đức Phật. Huống nữa là, có người nào hay thọ-trì, đọc-tụng, trọn cả kinh nầy!</p>
+<p class="viet">Nầy Tu-Bồ-Đề! Phải biết người ấy thành-tựu pháp tối-thượng, hy-hữu bực nhứt.</p>
+<p class="viet">Còn nếu kinh điển nầy ở tại chỗ nào, thời chỗ đó chính là có đức Phật, hoặc có hàng tôn-trọng Đệ-Tử của Phật."</p>
+<p class="viet">Bấy giờ, ông Tu-Bồ-Đề bạch đức Phật rằng: "Bạch đức Thế-Tôn! Tên gọi kinh nầy là gì? Chúng con phải phụng-trì thế nào?"</p>
+<p class="viet">Đức Phật bảo ông Tu-Bồ-Đề rằng: "Kinh nầy tên là Kim-Cang Bát-Nhã Ba-La-Mật, ông nên theo danh-tự ấy mà phụng-trì.</p>
+<p class="viet">Bởi vì sao? Nầy Tu-Bồ-Đề, đức Phật nói Bát-nhã Ba-la-mật, chính chẳng phải Bát-nhã ba-la-mật, đó gọi là Bát-nhã Ba-la-mật.</p>
+<p class="viet">Tu-Bồ-Đề! Ý của ông nghĩ thế nào? Đức Như-Lai có chỗ nào nói pháp chăng?"</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Hán văn - CBETA T08 no. 235</div><div class="kinh-body">
+<p class="han">佛告須菩提：「莫作是說。如來滅後後五百歲，有持戒修福者，於此章句能生信心，以此為實，當知是人不於一佛二佛、三、四、五佛而種善根，已於無量千萬佛所種諸善根。聞是章句，乃至一念生淨信者，須菩提！如來悉知悉見是諸眾生得如是無量福德。何以故？是諸眾生無復我相、人相、眾生相、壽者相。</p>
+<p class="han">「無法相，亦無非法相。何以故？是諸眾生若心取相，則為著我、人、眾生、壽者。</p>
+<p class="han">「若取法相，即著我、人、眾生、壽者。何以故？若取非法相，即著我、人、眾生、壽者。是故不應取法，不應取非法。以是義故，如來常說：『汝等比丘，知我說法，如筏喻者，法尚應捨，何況非法。』</p>
+<p class="han">「須菩提！於意云何？如來得阿耨多羅三藐三菩提耶？如來有所說法耶？」</p>
+<p class="han">須菩提言：「如我解佛所說義，無有定法名阿耨多羅三藐三菩提，亦無有定法如來可說。何以故？如來所說法，皆不可取、不可說、非法、非非法。所以者何？一切賢聖皆以無為法而有差別。」</p>
+<p class="han">「須菩提！於意云何？若人滿三千大千世界七寶以用布施，是人所得福德，寧為多不？」</p>
+<p class="han">須菩提言：「甚多，世尊！何以故？是福德即非福德性，是故如來說福德多。」</p>
+<p class="han">「若復有人，於此經中受持乃至四句偈等，為他人說，其福勝彼。何以故？須菩提！一切諸佛及諸佛阿耨多羅三藐三菩提法，皆從此經出。須菩提！所謂佛法者，即非佛法。</p>
+<p class="han">「須菩提！於意云何？須陀洹能作是念，『我得須陀洹果』不？」須菩提言：「不也，世尊！何以故？須陀洹名為入流，而無所入，不入色、聲、香、味、觸、法，是名須陀洹。」</p>
+<p class="han">「須菩提！於意云何？斯陀含能作是念，『我得斯陀含果』不？」須菩提言：「不也，世尊！何以故？斯陀含名一往來，而實無往來，是名斯陀含。」</p>
+<p class="han">「須菩提！於意云何？阿那含能作是念，『我得阿那含果』不？」須菩提言：「不也，世尊！何以故？阿那含名為不來，而實無來，是故名阿那含。」</p>
+<p class="han">「須菩提！於意云何？阿羅漢能作是念，『我得阿羅漢道』不？」須菩提言：「不也，世尊！何以故？實無有法名阿羅漢。世尊！若阿羅漢作是念『我得阿羅漢道』，即為著我、人、眾生、壽者。世尊！佛說我得無諍三昧人中最為第一，是第一離欲阿羅漢。我不作是念：『我是離欲阿羅漢。』世尊！我若作是念『我得阿羅漢道』，世尊則不說須菩提是樂阿蘭那行者。以須菩提實無所行，而名須菩提是樂阿蘭那行。」</p>
+<p class="han">佛告須菩提：「於意云何？如來昔在然燈佛所，於法有所得不？」「世尊！如來在然燈佛所，於法實無所得。」</p>
+<p class="han">「須菩提！於意云何？菩薩莊嚴佛土不？」「不也，世尊！何以故？莊嚴佛土者，則非莊嚴，是名莊嚴。」</p>
+<p class="han">「是故須菩提，諸菩薩摩訶薩應如是生清淨心，不應住色生心，不應住聲、香、味、觸、法生心，應無所住而生其心。</p>
+<p class="han">「須菩提！譬如有人，身如須彌山王，於意云何？是身為大不？」須菩提言：「甚大，世尊！何以故？佛說非身，是名大身。」</p>
+<p class="han">「須菩提！如恒河中所有沙數，如是沙等恒河，於意云何？是諸恒河沙寧為多不？」</p>
+<p class="han">須菩提言：「甚多，世尊！但諸恒河尚多無數，何況其沙。」「須菩提！我今實言告汝，若有善男子、善女人，以七寶滿爾所恒河沙數三千大千世界以用布施，得福多不？」</p>
+<p class="han">須菩提言：「甚多，世尊！」佛告須菩提：「若善男子、善女人於此經中，乃至受持四句偈等，為他人說，而此福德勝前福德。</p>
+<p class="han">「復次，須菩提！隨說是經，乃至四句偈等，當知此處，一切世間天、人、阿修羅皆應供養，如佛塔廟，何況有人盡能受持讀誦？須菩提！當知是人成就最上、第一、希有之法，若是經典所在之處，則為有佛，若尊重弟子。」</p>
+<p class="han">爾時，須菩提白佛言：「世尊！當何名此經？我等云何奉持？」佛告須菩提：「是經名為『金剛般若波羅蜜』。以是名字，汝當奉持。所以者何？須菩提！佛說般若波羅蜜，則非般若波羅蜜。須菩提！於意云何？如來有所說法不？」</p>
+<p class="han">須菩提白佛言：「世尊！如來無所說。」「須菩提！於意云何？三千大千世界所有微塵是為多不？」</p>
+<p class="han">須菩提言：「甚多，世尊！」「須菩提！諸微塵，如來說非微塵，是名微塵。如來說世界，非世界，是名世界。</p>
+<p class="han">「須菩提！於意云何？可以三十二相見如來不？」「不也，世尊！不可以三十二相得見如來。何以故？如來說三十二相，即是非相，是名三十二相。」</p>
+<p class="han">「須菩提！若有善男子、善女人，以恒河沙等身命布施；若復有人，於此經中，乃至受持四句偈等，為他人說，其福甚多。」</p>
+<p class="han">爾時，須菩提聞說是經，深解義趣，涕淚悲泣，而白佛言：「希有世尊！佛說如是甚深經典，我從昔來所得慧眼，未曾得聞如是之經。世尊！若復有人得聞是經，信心清淨，則生實相，當知是人，成就第一希有功德。世尊！是實相者，則是非相，是故如來說名實相。世尊！我今得聞如是經典，信解、受持不足為難，若當來世後五百歲，其有眾生得聞是經，信解、受持，是人則為第一希有。何以故？此人無我相、人相、眾生相、壽者相。所以者何？我相即是非相，人相、眾生相、壽者相即是非相。何以故？離一切諸相，則名諸佛。」</p>
+<p class="han">佛告須菩提：「如是，如是！若復有人得聞是經，不驚、不怖、不畏，當知是人甚為希有。何以故？須菩提！如來說第一波羅蜜，非第一波羅蜜，是名第一波羅蜜。須菩提！忍辱波羅蜜，如來說非忍辱波羅蜜。何以故？須菩提！如我昔為歌利王割截身體，我於爾時，無我相、無人相、無眾生相、無壽者相。何以故？我於往昔節節支解時，若有我相、人相、眾生相、壽者相，應生瞋恨。須菩提！又念過去於五百世作忍辱仙人，於爾所世，無我相、無人相、無眾生相、無壽者相。是故，須菩提！菩薩應離一切相，發阿耨多羅三藐三菩提心，不應住色生心，不應住聲、香、味、觸、法生心，應生無所住心。若心有住，則為非住。是故，佛說菩薩心不應住色布施。</p>
+<p class="han">「須菩提！菩薩為利益一切眾生，應如是布施。如來說：『一切諸相，即是非相。』又說：『一切眾生，則非眾生。』</p>
+<p class="han">「須菩提！如來是真語者、實語者、如語者、不誑語者、不異語者。「須菩提！如來所得法，此法無實無虛。須菩提！若菩薩心住於法而行布施，如人入闇，則無所見；若菩薩心不住法而行布施，如人有目，日光明照，見種種色。</p>
+<p class="han">「須菩提！當來之世，若有善男子、善女人，能於此經受持、讀誦，則為如來以佛智慧悉知是人，悉見是人，皆得成就無量無邊功德。</p>
+<p class="han">「須菩提！若有善男子、善女人，初日分以恒河沙等身布施，中日分復以恒河沙等身布施，後日分亦以恒河沙等身布施，如是無量百千萬億劫以身布施；若復有人，聞此經典，信心不逆，其福勝彼，何況書寫、受持、讀誦、為人解說。</p>
+<p class="han">「須菩提！以要言之，是經有不可思議、不可稱量、無邊功德。如來為發大乘者說，為發最上乘者說。若有人能受持、讀誦、廣為人說，如來悉知是人，悉見是人，皆得成就不可量、不可稱、無有邊、不可思議功德，如是人等，則為荷擔如來阿耨多羅三藐三菩提。何以故？須菩提！若樂小法者，著我見、人見、眾生見、壽者見，則於此經，不能聽受、讀誦、為人解說。</p>
+<p class="han">「須菩提！在在處處若有此經，一切世間天、人、阿修羅所應供養；當知此處則為是塔，皆應恭敬、作禮、圍繞，以諸華香而散其處。</p>
+<p class="han">「復次，須菩提！善男子、善女人受持、讀誦此經，若為人輕賤，是人先世罪業應墮惡道，以今世人輕賤故，先世罪業則為消滅，當得阿耨多羅三藐三菩提。</p>
+<p class="han">「須菩提！我念過去無量阿僧祇劫，於然燈佛前，得值八百四千萬億那由他諸佛，悉皆供養承事，無空過者；若復有人，於後末世，能受持、讀誦此經，所得功德，於我所供養諸佛功德，百分不及一，千萬億分乃至算數、譬喻所不能及。</p>
+<p class="han">「須菩提！若善男子、善女人於後末世，有受持、讀誦此經所得功德，我若具說者，或有人聞，心則狂亂，狐疑不信。須菩提！當知是經義不可思議，果報亦不可思議。」</p>
+<p class="han">爾時，須菩提白佛言：「世尊！善男子、善女人發阿耨多羅三藐三菩提心，云何應住？云何降伏其心？」</p>
+<p class="han">佛告須菩提：「善男子、善女人發阿耨多羅三藐三菩提者，當生如是心：『我應滅度一切眾生。滅度一切眾生已，而無有一眾生實滅度者。』何以故？須菩提！若菩薩有我相、人相、眾生相、壽者相，則非菩薩。所以者何？須菩提！實無有法發阿耨多羅三藐三菩提者。</p>
+<p class="han">「須菩提！於意云何？如來於然燈佛所，有法得阿耨多羅三藐三菩提不？」</p>
+</div></div>
+</details>
+<!-- TOANVAN:END -->
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

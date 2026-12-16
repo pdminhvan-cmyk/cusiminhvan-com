@@ -89,33 +89,80 @@ Hiểu theo gốc chữ, đà-la-ni gần với **niệm** (*sati*) trong kinh P
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 26 (CBETA T262, bản dịch Cưu-ma-la-thập)</summary>
+<summary>Bấm để mở toàn văn phẩm 26: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 26</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Dược Vương Bồ tát liền từ chỗ ngồi đứng dậy, trệch áo bày vai hữu chấp tay hướng Phật mà bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Nếu có Thiện nam tử, Thiện nữ nhơn hay thọ trì được kinh Pháp Hoa này, hoặc đọc tụng thông lẹ, hoặc biên chép quyển kinh, được bao nhiêu phước đức?</p>
+<p class="viet">Phật bảo Ngài Dược Vương:</p>
+<p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn cúng dường 800 muôn ức na do tha hằng hà sa các Đức Phật.</p>
+<p class="viet">Ý ông nghĩ sao? Người đó được phước đức có nhiều chăng?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">Thưa Thế Tôn! Rất nhiều.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn ở nơi kinh này có thể thọ trì nhẫn đến một bài kệ bốn câu đọc tụng giải nghĩa, đúng như lời mà tu hành thì công đức rất nhiều.</p>
+<p class="viet">Lúc đó, Ngài Dược Vương Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con nay sẽ cho người nói kinh Pháp Hoa chú Đà la ni để giữ gìn đó.</p>
+<p class="viet">Liền nói chú rằng:</p>
+<p class="viet">Aniê Maniê Manê Màmanê Kittê Càritê Samê Samitàvi Santê Muttê Múttatàmê Samê Avisamê Samasamê Gadê Sadê Asìnê Săntêsani Đaràni Alôkabàsê Racha Vêsàni Niđìni Abyantaravisìtê Utcùlê Mutkùlê Asàdê Paràđê Sucănsi Asamasamê Butđavì Lôkìtê Đacma Pàrisìtê Sanganìgôsàni Nìgô Sàni Bada Bada Sôđàni Mantrê Mantra Sadàtê Ruta Côsalìê Asàdê Asavanatàda Vacùlê Valồđa Amanyantàya.</p>
+<p class="viet">Thế Tôn! Thần chú Đà la ni này là của 62 ức hằng hà sa các Đức Phật nói. Nếu có người xâm hủy vị Pháp sư này, thì là xâm hủy các Đức Phật rồi.</p>
+<p class="viet">Lúc đó, Đức Thích Ca Mâu Ni Phật khen Dược Vương Bồ tát rằng:</p>
+<p class="viet">Hay thay! Hay thay! Dược Vương! Ông thương xót muốn ủng hộ vị Pháp sư đó, nên nói chú Đà la ni này, được nhiều lợi ích ở nơi các chúng sanh.</p>
+<p class="viet">Lúc bấy giờ, Ngài Dõng Thí Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con cũng vì ủng hộ người đọc tụng thọ trì kinh Pháp Hoa mà nói chú Đà la ni. Nếu vị Pháp sư đó được chú Đà la ni này, hoặc Dạ xoa, La sát hoặc Phú đan na hoặc Cát giá, hoặc Cưu bàn trà, hoặc ngạ quỷ,… rình tìm chỗ dở của Pháp sư không thể được tiện lợi.</p>
+<p class="viet">Liền ở trước Phật mà nói chú rằng:</p>
+<p class="viet">Valê Mahavalê Útkê Mutkê Ađê Ađavàti Trichê Tricha Vàti Ichìni Vichìni Kichìni Tritti Tricha Vàti Xoaha.</p>
+<p class="viet">Thế Tôn! Thần chú Đà la ni này của hằng hà sa các Đức Phật nói, cũng đều tùy hỷ. Nếu có người xâm hủy vị Pháp sư này thì là xâm hủy các Đức Phật đó rồi.</p>
+<p class="viet">Bấy giờ, Tỳ Sa Môn Thiên vương, vì trời hộ đời bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con cũng vì thương tưởng chúng sanh ủng hộ vị Pháp sư đó mà nói Đà la ni này.</p>
+<p class="viet">Liền nói chú rằng:</p>
+<p class="viet">Áttê Náttê Vanáttê Anađê Nađi Cùnađi Xoaha.</p>
+<p class="viet">Thế Tôn! Dùng thần chú này ủng hộ Pháp sư, con cũng tự phải ủng hộ người trì kinh này, làm cho trong khoảng trăm do tuần không có các điều tai hoạn.</p>
+<p class="viet">Bấy giờ Trì Quốc Thiên vương ở trong hội này cùng với nghìn muôn ức na do tha chúng Càn thát bà cung kính vây quanh đến trước chỗ Phật, chấp tay bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con cũng dùng thần chú Đà la ni ủng hộ người trì kinh Pháp Hoa.</p>
+<p class="viet">Liền nói chú rằng:</p>
+<p class="viet">Aganê Ganê Gôri Ganđàri Kanđàli Matăngi Bùcasi Sanculê Rùxaly Xoaha.</p>
+<p class="viet">Thế Tôn! Thần chú Đà la ni này là của bốn mươi hai ức các Đức Phật nói, nếu có người xâm hủy vị Pháp sư này thì là xâm hủy các Đức Phật đó rồi.</p>
+<p class="viet">Bấy giờ có những La sát nữ: một, tên Lam Bà; hai, tên Tỳ Lam Bà; ba, tên Khúc Xỉ; bốn, tên Hoa Xỉ; năm, tên Hắc Xỉ; sáu, tên Đa Phát; bảy, tên Vô Yếm Túc; tám, tên Trì Anh Lạc; chín, tên Cao Đế; mười, tên Đoạt Nhứt Thiết Chúng Sanh Tinh Khí. Mười vị La sát nữ đó cùng với quỷ Tử Mẫu, con và quyến thuộc đều đến chỗ Phật, đồng tiếng bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng muốn ủng hộ người đọc tụng thọ trì kinh Pháp Hoa, trừ sự khổ hoạn cho người đó. Nếu có kẻ rình tìm chỗ dở của Pháp sư, thì làm cho chẳng được tiện lợi.</p>
+<p class="viet">Liền ở trước Phật mà nói chú rằng:</p>
+<p class="viet">Ichìmê Ichìmê Ichìmê Ichìmê Ichìmê Nìmê Nìmê Nìmê Nìmê Nìmê Rùhê Rùhê Rùhê Rùhê Rùhê Stùhê Stùhê Stùhê Stùhê Stùhê Xoaha.</p>
+<p class="viet">Thà trèo lên đầu chúng con, chớ đừng não hại Pháp sư, hoặc Dạ xoa, hoặc La sát, hoặc ngạ quỷ hoặc Phú đan na, hoặc Cát giá hoặc Tỳ đà la, hoặc Kiền đà hoặc Ô ma lặc đà, hoặc A bạt ma la, hoặc Dạ xoa cát giá, hoặc Nhân cát giá, hoặc quỷ làm bệnh nóng, hoặc một ngày, hoặc hai ngày, hoặc ba ngày, hoặc bốn ngày, hoặc đến bảy ngày, hoặc làm bệnh nóng luôn, hoặc hình trai, hoặc hình gái, hoặc hình đồng nam, hoặc hình đồng nữ, nhẫn đến trong chiêm bao cũng lại chớ não hại.</p>
+<p class="viet">Liền ở nơi trước Phật mà nói kệ rằng:</p>
+<p class="viet">Nếu chẳng thuận chú ta<br>Não loạn người nói pháp<br>Đầu vỡ làm bảy phần<br>Như nhánh cây A lê<br>Như tội giết cha mẹ<br>Cũng như họa ép dầu<br>Cân lường khi dối người<br>Tội Điều đạt phá Tăng<br>Kẻ phạm Pháp sư đây<br>Sẽ mắc họa như thế.</p>
+<p class="viet">Những La sát nữ nói kệ đó rồi, bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng sẽ tự mình ủng hộ người thọ trì đọc tụng tu hành kinh này, làm cho được an ổn, lìa các sự khổ hoạn, tiêu các thuốc độc.</p>
+<p class="viet">Phật bảo các La sát nữ:</p>
+<p class="viet">Hay thay! Hay thay! Các người chỉ có thể ủng hộ người thọ trì tên kinh Pháp Hoa phước chẳng thể lường được rồi, huống là ủng hộ người thọ trì toàn bộ cúng dường quyển kinh, hoa hương, chuỗi ngọc, hương bột, hương xoa, hương đốt, phan, lọng, kỹ nhạc, thắp các thứ đèn: đèn nến, đèn dầu, các thứ đèn dầu thơm, đèn dầu hoa Tô na ma, đèn dầu hoa chiêm bặc, đèn dầu hoa Bà sư ca, đèn dầu hoa Ưu bát la, nghìn trăm thứ cúng dường như thế.</p>
+<p class="viet">Cao Đế! Các người cùng quyến thuộc phải nên ủng hộ những Pháp sư như thế.</p>
+<p class="viet">Lúc nói phẩm Đà la ni này, có sáu muôn tám nghìn người được Vô sanh Pháp nhẫn.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 262, Diệu Pháp Liên Hoa Kinh, phẩm 26</div><div class="kinh-body">
 <p class="han">妙法蓮華經陀羅尼品第二十六</p>
-<p class="han">爾時，藥王菩薩即從座起，偏袒右肩，合掌 向佛，而白佛言：「世尊！若善男子、善女人，有 能受持法華經者——若讀誦通利，若書寫經 卷——得幾所福？」</p>
-<p class="han">佛告藥王：「若有善男子、善女 人，供養八百萬億那由他恒河沙等諸佛。於 汝意云何？其所得福，寧為多不？」</p>
+<p class="han">爾時，藥王菩薩即從座起，偏袒右肩，合掌向佛，而白佛言：「世尊！若善男子、善女人，有能受持法華經者——若讀誦通利，若書寫經卷——得幾所福？」</p>
+<p class="han">佛告藥王：「若有善男子、善女人，供養八百萬億那由他恒河沙等諸佛。於汝意云何？其所得福，寧為多不？」</p>
 <p class="han">「甚多，世尊。」</p>
-<p class="han">佛言：「若善男子、善女人，能於是經，乃至受 持一四句偈，讀誦、解義、如說修行，功德甚 多。」</p>
-<p class="han">爾時藥王菩薩白佛言：「世尊！我今當與 說法者陀羅尼呪，以守護之。」即說呪曰：</p>
-<p class="han">「安爾　曼爾　摩禰　摩摩禰　旨隷　遮梨 第　賒咩　賒履多瑋　羶帝 　目帝　目多履　娑履　阿瑋娑履　桑履　娑 履　叉裔　阿叉裔　阿耆膩　羶帝　賒履 　陀羅尼　阿盧伽婆娑簸蔗毘叉膩 　禰毘剃　阿便哆邏禰履剃　阿 亶哆波隷輸地　漚究隷　牟究隷 　阿羅隷　波羅隷　首迦差　阿 三磨三履　佛䭾毘吉利袠帝　達磨 波利差帝　僧伽涅瞿沙禰　婆舍婆 舍輸地　曼哆邏　曼哆邏叉夜多　郵 樓哆　郵樓哆憍舍略　惡叉邏 　惡叉冶多冶　阿婆盧　阿摩若那 多夜</p>
-<p class="han">「世尊！是陀羅尼神咒，六十二億恒河沙等諸 佛所說，若有侵毀此法師者，則為侵毀是 諸佛已。」</p>
-<p class="han">時釋迦牟尼佛讚藥王菩薩言：「善 哉，善哉！藥王！汝愍念擁護此法師故，說是 陀羅尼，於諸眾生，多所饒益。」</p>
-<p class="han">爾時勇施菩薩白佛言：「世尊！我亦為擁護 讀誦受持法華經者，說陀羅尼。若此法師 得是陀羅尼，若夜叉、若羅剎、若富單那、若 吉遮、若鳩槃茶、若餓鬼等，伺求其短，無 能得便。」即於佛前而說呪曰：</p>
-<p class="han">「痤隷摩訶痤隷郁枳目枳阿 隷阿羅婆第涅隷第涅隷多婆第伊 緻柅韋緻柅旨緻柅涅隷𡎰 柅涅犁𡎰婆底</p>
-<p class="han">「世尊！是陀羅尼神呪，恒河沙等諸佛所說，亦 皆隨喜，若有侵毀此法師者，則為侵毀是 諸佛已。」</p>
-<p class="han">爾時毘沙門天王護世者白佛言：「世尊！我 亦為愍念眾生、擁護此法師故，說是陀 羅尼。」即說呪曰：</p>
-<p class="han">「阿梨那梨㝹那梨阿那盧那履 拘那履</p>
-<p class="han">「世尊！以是神呪擁護法師，我亦自當擁護 持是經者，令百由旬內無諸衰患。」</p>
-<p class="han">爾時持 國天王在此會中，與千萬億那由他乾闥婆 眾，恭敬圍繞，前詣佛所，合掌白佛言：「世尊！ 我亦以陀羅尼神呪，擁護持法華經者。」即 說呪曰：</p>
-<p class="han">「阿伽禰伽禰瞿利乾陀利旃陀利 摩蹬耆常求利浮樓莎柅頞底</p>
-<p class="han">「世尊！是陀羅尼神呪，四十二億諸佛所說，若 有侵毀此法師者，則為侵毀是諸佛已。」</p>
-<p class="han">爾時有羅剎女等，一名藍婆，二名毘藍 婆，三名曲齒，四名華齒，五名黑齒，六 名多髮，七名無厭足，八名持瓔珞，九 名睪帝，十名奪一切眾生精氣，是十羅 剎女，與鬼子母，并其子及眷屬，俱詣佛 所，同聲白佛言：「世尊！我等亦欲擁護讀 誦受持法華經者，除其衰患。若有伺求法 師短者，令不得便。」即於佛前，而說呪曰：</p>
-<p class="han">「伊提履伊提泯伊提履阿提履伊提 履泥履泥履泥履泥履泥履樓醯 樓醯樓醯樓醯多醯多醯多醯 兜醯㝹醯</p>
-<p class="han">「寧上我頭上，莫惱於法師。若夜叉、若羅剎、 若餓鬼、若富單那、若吉遮、若毘陀羅、若 犍馱、若烏摩勒伽、若阿跋摩羅、若夜叉 吉遮、若人吉遮，若熱病若一日、若二日、若 三日、若四日乃至七日，若常熱病，若男形、若 女形、若童男形、若童女形，乃至夢中，亦復莫 惱。」即於佛前而說偈言：</p>
-<p class="han">「若不順我呪，惱亂說法者， 頭破作七分，如阿梨樹枝。 如殺父母罪，亦如壓油殃， 斗秤欺誑人，調達破僧罪。 犯此法師者，當獲如是殃。」</p>
-<p class="han">諸羅剎女說此偈已，白佛言：「世尊！我等亦 當身自擁護受持、讀誦、修行是經者，令 得安隱，離諸衰患，消眾毒藥。」</p>
-<p class="han">佛告諸羅剎 女：「善哉，善哉！汝等但能擁護受持法華名 者，福不可量，何況擁護具足受持，供養經 卷——華、香、瓔珞，末香、塗香、燒香，幡蓋、伎樂； 燃種種燈：酥燈、油燈、諸香油燈、蘇摩那華 油燈、瞻蔔華油燈、婆師迦華油燈、優鉢 羅華油燈，如是等百千種供養者。睪帝！汝 等及眷屬應當擁護如是法師。」</p>
-<p class="han">說是陀羅 尼品時，六萬八千人得無生法忍。</p>
+<p class="han">佛言：「若善男子、善女人，能於是經，乃至受持一四句偈，讀誦、解義、如說修行，功德甚多。」</p>
+<p class="han">爾時藥王菩薩白佛言：「世尊！我今當與說法者陀羅尼呪，以守護之。」即說呪曰：</p>
+<p class="han">「安爾曼爾摩禰摩摩禰旨隷遮梨第賒咩賒履多瑋羶帝目帝目多履娑履阿瑋娑履桑履娑履叉裔阿叉裔阿耆膩羶帝賒履陀羅尼阿盧伽婆娑簸蔗毘叉膩禰毘剃阿便哆邏禰履剃阿亶哆波隷輸地漚究隷牟究隷阿羅隷波羅隷首迦差阿三磨三履佛䭾毘吉利袠帝達磨波利差帝僧伽涅瞿沙禰婆舍婆舍輸地曼哆邏曼哆邏叉夜多郵樓哆郵樓哆憍舍略惡叉邏惡叉冶多冶阿婆盧阿摩若那多夜</p>
+<p class="han">「世尊！是陀羅尼神咒，六十二億恒河沙等諸佛所說，若有侵毀此法師者，則為侵毀是諸佛已。」</p>
+<p class="han">時釋迦牟尼佛讚藥王菩薩言：「善哉，善哉！藥王！汝愍念擁護此法師故，說是陀羅尼，於諸眾生，多所饒益。」</p>
+<p class="han">爾時勇施菩薩白佛言：「世尊！我亦為擁護讀誦受持法華經者，說陀羅尼。若此法師得是陀羅尼，若夜叉、若羅剎、若富單那、若吉遮、若鳩槃茶、若餓鬼等，伺求其短，無能得便。」即於佛前而說呪曰：</p>
+<p class="han">「痤隷摩訶痤隷郁枳目枳阿隷阿羅婆第涅隷第涅隷多婆第伊緻柅韋緻柅旨緻柅涅隷𡎰柅涅犁𡎰婆底</p>
+<p class="han">「世尊！是陀羅尼神呪，恒河沙等諸佛所說，亦皆隨喜，若有侵毀此法師者，則為侵毀是諸佛已。」</p>
+<p class="han">爾時毘沙門天王護世者白佛言：「世尊！我亦為愍念眾生、擁護此法師故，說是陀羅尼。」即說呪曰：</p>
+<p class="han">「阿梨那梨㝹那梨阿那盧那履拘那履</p>
+<p class="han">「世尊！以是神呪擁護法師，我亦自當擁護持是經者，令百由旬內無諸衰患。」</p>
+<p class="han">爾時持國天王在此會中，與千萬億那由他乾闥婆眾，恭敬圍繞，前詣佛所，合掌白佛言：「世尊！我亦以陀羅尼神呪，擁護持法華經者。」即說呪曰：</p>
+<p class="han">「阿伽禰伽禰瞿利乾陀利旃陀利摩蹬耆常求利浮樓莎柅頞底</p>
+<p class="han">「世尊！是陀羅尼神呪，四十二億諸佛所說，若有侵毀此法師者，則為侵毀是諸佛已。」</p>
+<p class="han">爾時有羅剎女等，一名藍婆，二名毘藍婆，三名曲齒，四名華齒，五名黑齒，六名多髮，七名無厭足，八名持瓔珞，九名睪帝，十名奪一切眾生精氣，是十羅剎女，與鬼子母，并其子及眷屬，俱詣佛所，同聲白佛言：「世尊！我等亦欲擁護讀誦受持法華經者，除其衰患。若有伺求法師短者，令不得便。」即於佛前，而說呪曰：</p>
+<p class="han">「伊提履伊提泯伊提履阿提履伊提履泥履泥履泥履泥履泥履樓醯樓醯樓醯樓醯多醯多醯多醯兜醯㝹醯</p>
+<p class="han">「寧上我頭上，莫惱於法師。若夜叉、若羅剎、若餓鬼、若富單那、若吉遮、若毘陀羅、若犍馱、若烏摩勒伽、若阿跋摩羅、若夜叉吉遮、若人吉遮，若熱病若一日、若二日、若三日、若四日乃至七日，若常熱病，若男形、若女形、若童男形、若童女形，乃至夢中，亦復莫惱。」即於佛前而說偈言：</p>
+<p class="han">「若不順我呪，惱亂說法者，<br>頭破作七分，如阿梨樹枝。<br>如殺父母罪，亦如壓油殃，<br>斗秤欺誑人，調達破僧罪。<br>犯此法師者，當獲如是殃。」</p>
+<p class="han">諸羅剎女說此偈已，白佛言：「世尊！我等亦當身自擁護受持、讀誦、修行是經者，令得安隱，離諸衰患，消眾毒藥。」</p>
+<p class="han">佛告諸羅剎女：「善哉，善哉！汝等但能擁護受持法華名者，福不可量，何況擁護具足受持，供養經卷——華、香、瓔珞，末香、塗香、燒香，幡蓋、伎樂；燃種種燈：酥燈、油燈、諸香油燈、蘇摩那華油燈、瞻蔔華油燈、婆師迦華油燈、優鉢羅華油燈，如是等百千種供養者。睪帝！汝等及眷屬應當擁護如是法師。」</p>
+<p class="han">說是陀羅尼品時，六萬八千人得無生法忍。</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

@@ -61,17 +61,17 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <details class="toan-van">
 <summary>Bấm để mở toàn văn Hán văn (CBETA)</summary>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2014, Vĩnh Gia Chứng Đạo Ca</div><div class="kinh-body">
-<p class="han">覺即了、不施功，一切有為法不同；住相布施生天福，猶如仰箭射虛空。</p>
-<p class="han">勢力盡、箭還墜，招得來生不如意；爭似無為實相門，一超直入如來地。</p>
-<p class="han">但得本、莫愁末，如淨瑠璃含寶月；既能解此如意珠，自利利他終不竭。</p>
-<p class="han">江月照、松風吹，永夜清宵何所為；佛性戒珠心地印，霧露雲霞體上衣。</p>
-<p class="han">降龍鉢、解虎錫，兩鈷金環鳴歷歷；不是標形虛事持，如來寶杖親蹤跡。</p>
-<p class="han">不求真、不斷妄，了知二法空無相；無相無空無不空，即是如來真實相。</p>
-<p class="han">心鏡明、鑒無礙，廓然瑩徹周沙界；萬象森羅影現中，一顆圓光非內外。</p>
-<p class="han">豁達空、撥因果，莽莽蕩蕩招殃禍；棄有著空病亦然，還如避溺而投火。</p>
-<p class="han">捨妄心、取真理，取捨之心成巧偽；學人不了用修行，深成認賊將為子。</p>
-<p class="han">損法財、滅功德，莫不由斯心意識；是以禪門了却心，頓入無生知見力。</p>
-<p class="han">大丈夫、秉慧劍，般若鋒兮金剛焰；非但空摧外道心，早曾落却天魔膽。</p>
+<p class="han">覺即了、不施功，<br>一切有為法不同；<br>住相布施生天福，<br>猶如仰箭射虛空。</p>
+<p class="han">勢力盡、箭還墜，<br>招得來生不如意；<br>爭似無為實相門，<br>一超直入如來地。</p>
+<p class="han">但得本、莫愁末，<br>如淨瑠璃含寶月；<br>既能解此如意珠，<br>自利利他終不竭。</p>
+<p class="han">江月照、松風吹，<br>永夜清宵何所為；<br>佛性戒珠心地印，<br>霧露雲霞體上衣。</p>
+<p class="han">降龍鉢、解虎錫，<br>兩鈷金環鳴歷歷；<br>不是標形虛事持，<br>如來寶杖親蹤跡。</p>
+<p class="han">不求真、不斷妄，<br>了知二法空無相；<br>無相無空無不空，<br>即是如來真實相。</p>
+<p class="han">心鏡明、鑒無礙，<br>廓然瑩徹周沙界；<br>萬象森羅影現中，<br>一顆圓光非內外。</p>
+<p class="han">豁達空、撥因果，<br>莽莽蕩蕩招殃禍；<br>棄有著空病亦然，<br>還如避溺而投火。</p>
+<p class="han">捨妄心、取真理，<br>取捨之心成巧偽；<br>學人不了用修行，<br>深成認賊將為子。</p>
+<p class="han">損法財、滅功德，<br>莫不由斯心意識；<br>是以禪門了却心，<br>頓入無生知見力。</p>
+<p class="han">大丈夫、秉慧劍，<br>般若鋒兮金剛焰；<br>非但空摧外道心，<br>早曾落却天魔膽。</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

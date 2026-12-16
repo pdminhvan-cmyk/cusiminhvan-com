@@ -73,12 +73,28 @@ Như Lai "không có tánh bỏn sẻn" - kinh Pali cũng ghi lời Phật nói 
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 22 (CBETA T262, bản dịch Cưu-ma-la-thập)</summary>
+<summary>Bấm để mở toàn văn phẩm 22: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 22</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Đức Thích Ca Mâu Ni Phật từ nơi pháp tòa đứng dậy, hiện sức thần thông lớn, dùng tay mặt xoa đảnh của vô lượng Bồ Tát mà nói rằng:</p>
+<p class="viet">Ta ở trong vô lượng trăm nghìn muôn ức vô số kiếp tu tập pháp Vô thượng Chánh đẳng Chánh giác khó được này, nay đem phó chúc cho các ông, các ông nên phải một lòng lưu bố pháp này làm cho thêm nhiều rộng.</p>
+<p class="viet">Phật ba phen xoa đảnh các Đại Bồ tát như thế mà nói rằng:</p>
+<p class="viet">Ta ở trong vô lượng trăm nghìn muôn ức vô số kiếp tu tập pháp Vô thượng Chánh đẳng Chánh giác khó được này, nay đem phó chúc cho các ông; các ông phải thọ trì, đọc tụng rộng tuyên nói pháp này cho tất cả chúng sanh đều được nghe biết.</p>
+<p class="viet">Vì sao? Đức Như Lai có lòng từ bi lớn, không có tánh bỏn sẻn, cũng không sợ sệt, có thể cho chúng sanh trí huệ của Phật, trí huệ của Như Lai, trí huệ tự nhiên. Như Lai là đại thí chủ cho tất cả chúng sanh, các ông cũng nên thọ học pháp của Như Lai, chớ sanh lòng bỏn sẻn. Ở đời vị lai nếu có người Thiện nam tử, Thiện nữ nhơn nào tin trí huệ của Như Lai, thời các ông phải vì đó diễn nói kinh Diệu Pháp Liên Hoa này khiến đều được nghe biết, vì muốn cho người đó được trí huệ của Phật vậy.</p>
+<p class="viet">Nếu có chúng sanh nào chẳng tin nhận thì phải ở trong pháp sâu khác của Như Lai chỉ dạy cho được lợi ích vui mừng, các ông nếu được như thế thì là đã báo được ơn của các Đức Phật.</p>
+<p class="viet">Lúc đó, các vị Đại Bồ tát nghe Phật nói thế rồi, đều rất vui mừng khắp đầy nơi thân càng thêm cung kính, nghiêng mình cúi đầu chấp tay hướng Phật, đồng lên tiếng bạch rằng:</p>
+<p class="viet">Như lời Thế Tôn dạy, chúng con sẽ vâng làm đầy đủ, kính xin Thế Tôn chớ có lo.</p>
+<p class="viet">Các chúng Đại Bồ tát ba phen như thế, đều lên tiếng bạch rằng:</p>
+<p class="viet">Như lời Thế Tôn dạy, chúng con sẽ vâng làm đầy đủ, kính xin Đức Thế Tôn chớ có lo.</p>
+<p class="viet">Khi đó Đức Thích Ca Mâu Ni Phật khiến các Đức Phật phân thân ở mười phương đến, đều trở về bổn độ mà nói rằng:</p>
+<p class="viet">Các Phật đều về yên chỗ, tháp của Phật Đa Bảo được hoàn như cũ.</p>
+<p class="viet">Phật nói lời đó rồi, vô lượng các Đức Phật phân thân ở mười phương ngồi trên tòa sư tử dưới cây báu, và Phật Đa Bảo, cùng vô biên vô số đại chúng Bồ tát, bậc thượng hạnh thảy, ngài Xá Lợi Phất,… bốn chúng hàng Thanh văn và tất cả trong đời: trời, người, A tu la,… nghe Phật nói rồi đều rất vui mừng.</p>
+<p class="viet">NAM MÔ TỐI THƯỢNG THỪA VIÊN GIÁO DIỆU PHÁP LIÊN HOA KINH PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 262, Diệu Pháp Liên Hoa Kinh, phẩm 22</div><div class="kinh-body">
 <p class="han">妙法蓮華經囑累品第二十二</p>
-<p class="han">爾時，釋迦牟尼佛從法座起，現大神力，以 右手摩無量菩薩摩訶薩頂，而作是言：「我 於無量百千萬億阿僧祇劫，修習是難得阿 耨多羅三藐三菩提法，今以付囑汝等。汝等 應當一心流布此法，廣令增益。」如是三摩 諸菩薩摩訶薩頂，而作是言：「我於無量百 千萬億阿僧祇劫，修習是難得阿耨多羅三 藐三菩提法，今以付囑汝等。汝等當受持、 讀誦、廣宣此法，令一切眾生普得聞知。所 以者何？如來有大慈悲，無諸慳悋，亦無所 畏，能與眾生，佛之智慧、如來智慧、自然智慧， 如來是一切眾生之大施主。汝等亦應隨學 如來之法，勿生慳悋。於未來世，若有善 男子、善女人，信如來智慧者，當為演說此 法華經，使得聞知，為令其人得佛慧故。 若有眾生不信受者，當於如來餘深法中， 示教利喜。汝等若能如是，則為已報諸佛 之恩。」</p>
-<p class="han">時諸菩薩摩訶薩，聞佛作是說已，皆 大歡喜遍滿其身，益加恭敬，曲躬、低頭，合 掌向佛，俱發聲言：「如世尊勅，當具奉行。唯 然，世尊！願不有慮。」諸菩薩摩訶薩眾，如是 三反，俱發聲言：「如世尊勅，當具奉行。唯然， 世尊！願不有慮。」</p>
-<p class="han">爾時釋迦牟尼佛令十方 來諸分身佛各還本土，而作是言：「諸佛各 隨所安，多寶佛塔還可如故。」說是語時，十 方無量分身諸佛——坐寶樹下師子座上者，及 多寶佛，并上行等無邊阿僧祇菩薩大眾，舍 利弗等聲聞四眾，及一切世間天、人、阿修羅 等，聞佛所說，皆大歡喜。</p>
+<p class="han">爾時，釋迦牟尼佛從法座起，現大神力，以右手摩無量菩薩摩訶薩頂，而作是言：「我於無量百千萬億阿僧祇劫，修習是難得阿耨多羅三藐三菩提法，今以付囑汝等。汝等應當一心流布此法，廣令增益。」如是三摩諸菩薩摩訶薩頂，而作是言：「我於無量百千萬億阿僧祇劫，修習是難得阿耨多羅三藐三菩提法，今以付囑汝等。汝等當受持、讀誦、廣宣此法，令一切眾生普得聞知。所以者何？如來有大慈悲，無諸慳悋，亦無所畏，能與眾生，佛之智慧、如來智慧、自然智慧，如來是一切眾生之大施主。汝等亦應隨學如來之法，勿生慳悋。於未來世，若有善男子、善女人，信如來智慧者，當為演說此法華經，使得聞知，為令其人得佛慧故。若有眾生不信受者，當於如來餘深法中，示教利喜。汝等若能如是，則為已報諸佛之恩。」</p>
+<p class="han">時諸菩薩摩訶薩，聞佛作是說已，皆大歡喜遍滿其身，益加恭敬，曲躬、低頭，合掌向佛，俱發聲言：「如世尊勅，當具奉行。唯然，世尊！願不有慮。」諸菩薩摩訶薩眾，如是三反，俱發聲言：「如世尊勅，當具奉行。唯然，世尊！願不有慮。」</p>
+<p class="han">爾時釋迦牟尼佛令十方來諸分身佛各還本土，而作是言：「諸佛各隨所安，多寶佛塔還可如故。」說是語時，十方無量分身諸佛——坐寶樹下師子座上者，及多寶佛，并上行等無邊阿僧祇菩薩大眾，舍利弗等聲聞四眾，及一切世間天、人、阿修羅等，聞佛所說，皆大歡喜。</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

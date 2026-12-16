@@ -94,28 +94,62 @@ Hữu học (*sekha*) là người đã vào dòng nhưng còn phải tu; Vô h�
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 9 (CBETA T262, bản dịch Cưu-ma-la-thập)</summary>
+<summary>Bấm để mở toàn văn phẩm 9: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 9</div><div class="kinh-body">
+<p class="viet">Bấy giờ, ngài A Nan và ngài La Hầu La nghĩ như vầy:</p>
+<p class="viet">Chúng ta tự suy nghĩ, nếu được thọ ký thời sung sướng lắm.</p>
+<p class="viet">Liền từ chỗ ngồi đứng dậy đến trước Phật, đầu mặt lạy chân Phật đồng bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con trong đây cũng đáng có phần, chỉ có Đức Như Lai, là chỗ về nương của chúng con. Lại chúng con là người quen biết của tất cả trời, người, A tu la trong đời. A Nan thường làm vị thị giả hộ trì tạng pháp, La Hầu La là con của Phật, nếu Phật thọ ký đạo Vô thượng Chánh đẳng Chánh giác cho, thời lòng nguyện cầu của con đã mãn, mà lòng trông của chúng cũng được đủ.</p>
+<p class="viet">Lúc đó, hàng đệ tử Thanh văn, bậc học cùng Vô học, hai nghìn người đều từ chỗ ngồi đứng dậy, trệch vai áo bên hữu đến trước Phật chấp tay một lòng chiêm ngưỡng dung nhan của Thế Tôn như chỗ nguyện cầu của A Nan và La Hầu La rồi đứng qua một phía.</p>
+<p class="viet">Bấy giờ, Đức Phật bảo A Nan:</p>
+<p class="viet">Ông ở đời sau sẽ được làm Phật hiệu là Sơn Hải Huệ Tự Tại Thông Vương Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn; ông sẽ cúng dường 62 ức Đức Phật, hộ trì tạng pháp vậy sau chứng được đạo Vô thượng Chánh đẳng Chánh giác, giáo hóa hai mươi nghìn muôn ức hằng hà sa các chúng Bồ tát… làm cho thành đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Nước tên là Thường Lập Thắng Phan, cõi đó thanh tịnh, đất bằng chất lưu ly, kiếp tên Diệu Âm Biến Mãn. Đức Phật đó thọ mạng vô lượng nghìn muôn ức vô lượng a tăng kỳ kiếp tánh đếm số kể chẳng có thể biết được, Chánh pháp trụ đời gấp bội thọ mạng, tượng pháp lại gấp bội Chánh pháp.</p>
+<p class="viet">A Nan! Đức Phật Sơn Hải Huệ Tự Tại Thông Vươngđó, được vô lượng nghìn muôn ức hằng hà sa các Đức Phật Như Lai ở mười phương đồng ngợi khen công đức của ngài.</p>
+<p class="viet">Khi đó Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Nay Ta nói trong Tăng<br>A Nan, người trì pháp<br>Sẽ cúng dường các Phật<br>Vậy sau thành chánh giác<br>Hiệu rằng: Sơn Hải Huệ<br>Tự Tại Thông Vương Phật<br>Cõi nước kia thanh tịnh<br>Tên Thường Lập Thắng Phan<br>Giáo hóa các Bồ tát<br>Số đông như hằng sa<br>Phật có oai đức lớn<br>Tiếng đồn khắp mười phương<br>Vì bởi thương chúng sanh<br>Nên sống lâu vô lượng<br>Chánh pháp bội thọ mạng<br>Tượng pháp lại bội chánh<br>Vô số hàng chúng sanh<br>Đông như cát sông Hằng<br>Ở trong pháp Phật đó<br>Gieo nhân duyên Phật đạo.</p>
+<p class="viet">Bấy giờ, trong hội hàng Bồ tát mới phát tâm, tám nghìn người, đều nghĩ thế này:</p>
+<p class="viet">Chúng ta còn chưa nghe các vị Bồ tát lớn được thọ ký như thế, có nhân duyên gì mà các Thanh văn được thọ ký như thế.</p>
+<p class="viet">Lúc ấy, Đức Thế Tôn biết tâm niệm của các vị Bồ tát mà bảo rằng:</p>
+<p class="viet">Các Thiện nam tử! Ta cùng bọn ông A Nan ở chỗ Đức Phật Thông Vương đồng thời phát tâm Vô thượng Chánh đẳng Chánh giác. A Nan thường ưa học rộng, còn ta thường siêng năng tinh tấn, cho nên nay ta đã thành Vô thượng Chánh đẳng Chánh giác mà A Nan hộ trì pháp của ta, ông cũng sẽ hộ trì pháp tạng của các Đức Phật tương lai, giáo hóa thành tựu các chúng Bồ tát. Bổn nguyện của ông như thế nên được thọ ký dường ấy.</p>
+<p class="viet">Ngài A Nan tận mặt ở trước Phật, tự nghe Phật thọ ký cùng cõi nước trang nghiêm, chỗ mong cầu đã đủ, lòng rất vui mừng được đều chưa từng có. Tức thời nghĩ nhớ tạng pháp của vô lượng nghìn muôn ức các Đức Phật thuở quá khứ, suốt thấu không ngại như hiện nay nghe và cũng biết bổn nguyện.</p>
+<p class="viet">Khi đó, ngài A Nan nói kệ rằng:</p>
+<p class="viet">Thế Tôn rất ít có<br>Khiến con nhớ quá khứ<br>Vô lượng các Phật pháp<br>Như chỗ nghe ngày nay<br>Con nay không còn nghi<br>An trụ trong Phật đạo<br>Phương tiện làm thị giả<br>Hộ trì các Phật pháp.</p>
+<p class="viet">Bấy giờ, Phật bảo ông La Hầu La:</p>
+<p class="viet">Ông ở đời sau sẽ được làm Phật hiệu Đạo Thất Bảo Hoa Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Ông sẽ cúng dường các Đức Như Lai như số vi trần trong mười phương thế giới. Thường vì các Đức Phật mà làm trưởng tử, cũng như hiện nay.</p>
+<p class="viet">Đức Phật Đạo Thất Bảo Hoa đó, cõi nước trang nghiêm, kiếp số thọ mạng, giáo hóa đệ tử, Chánh pháp và tượng pháp cũng đồng như đức Sơn Hải Huệ Tự Tại Thông Vương Như Lai không khác. Ông cũng làm trưởng tử cho Phật này, qua sau đây rồi sẽ được đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Lúc đó Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Lúc ta làm Thái tử<br>La Hầu làm trưởng tử.<br>Ta nay thành Phật đạo<br>Thọ pháp làm pháp tử.<br>Ở trong đời vị lai<br>Gặp vô lượng ức Phật<br>Làm trưởng tử cho kia<br>Một lòng cầu Phật đạo.<br>Hạnh kín của La Hầu<br>Chỉ ta biết được thôi<br>Hiện làm con cả ta<br>Để chỉ các chúng sanh<br>Vô lượng ức nghìn muôn<br>Công đức không thể đếm<br>An trụ trong Phật pháp<br>Để cầu đạo vô thượng.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn thấy bậc Hữu học cùng Vô học hai nghìn người, chí ý hòa dịu vắng lặng trong sạch, một lòng nhìn Phật, Phật bảo A Nan:</p>
+<p class="viet">Ông thấy bực Hữu học Vô học nghìn người đây chăng?</p>
+<p class="viet">Vâng! Con đã thấy.</p>
+<p class="viet">A Nan! Các người sẽ cúng dường các Đức Như Lai như số vi trần trong năm mươi thế giới, cung kính tôn trọng hộ trì pháp tạng. Rốt sau đồng thời ở cõi nước trong mười phương đều được thành Phật, đều đồng một hiệu là Bảo Tướng Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu. Thiên Nhân Sư, Phật Thế Tôn, sống lâu một kiếp, cõi nước trang nghiêm, Thanh văn, Bồ tát, Chánh pháp, tượng pháp thảy đều đồng nhau.</p>
+<p class="viet">Lúc đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Hai nghìn Thanh văn đây<br>Nay đứng ở trước ta<br>Thảy đều thọ ký cho<br>Đời sau sẽ thành Phật<br>Cúng dường các Đức Phật<br>Như số trần nói trên.<br>Hộ trì tạng pháp Phật<br>Sau sẽ thành chánh giác<br>Đều ở nơi mười phương<br>Thảy đồng một danh hiệu<br>Đồng thời ngồi đạo tràng<br>Để chứng huệ vô thượng<br>Đều hiệu là Bảo Tướng<br>Cõi nước cùng đệ tử<br>Chánh pháp và tượng pháp<br>Thảy đều không có khác.<br>Đều dùng các thần thông<br>Độ mười phương chúng sanh<br>Tiếng đồn vang khắp cùng<br>Lần nhập vào Niết bàn.</p>
+<p class="viet">Lúc đó, bậc Hữu học cùng Vô học hai nghìn người nghe Đức Phật thọ ký vui mừng hớn hở mà nói kệ rằng:</p>
+<p class="viet">Thế Tôn đèn huệ sáng<br>Con nghe tiếng thọ ký<br>Lòng vui mừng đầy đủ<br>Như được nước cam lộ.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 262, Diệu Pháp Liên Hoa Kinh, phẩm 9</div><div class="kinh-body">
 <p class="han">妙法蓮華經授學無學人記品第九</p>
-<p class="han">爾時阿難、羅睺羅而作是念：「我等每自思 惟：『設得受記，不亦快乎。』」即從座起，到於 佛前，頭面禮足，俱白佛言：「世尊！我等於此 亦應有分，唯有如來，我等所歸。又我等為 一切世間天、人、阿修羅所見知識——阿難常為 侍者，護持法藏；羅睺羅是佛之子——若佛見 授阿耨多羅三藐三菩提記者，我願既滿，眾 望亦足。」爾時，學、無學聲聞弟子二千人，皆從 座起，偏袒右肩，到於佛前，一心合掌，瞻仰 世尊，如阿難、羅睺羅所願，住立一面。</p>
-<p class="han">爾 時佛告阿難：「汝於來世當得作佛，號山 海慧自在通王如來、應供、正遍知、明行足、善逝、 世間解、無上士、調御丈夫、天人師、佛、世尊。當 供養六十二億諸佛，護持法藏，然後得阿 耨多羅三藐三菩提。教化二十千萬億恒河 沙諸菩薩等，令成阿耨多羅三藐三菩提。 國名常立勝幡，其土清淨，琉璃為地。劫名 妙音遍滿。其佛壽命，無量千萬億阿僧祇 劫，若人於千萬億無量阿僧祇劫中算數校 計，不能得知。正法住世倍於壽命，像法住 世復倍正法。阿難！是山海慧自在通王佛， 為十方無量千萬億恒河沙等諸佛如來所 共讚歎，稱其功德。」</p>
-<p class="han">爾時世尊欲重宣此義， 而說偈言：</p>
-<p class="han">「我今僧中說，阿難持法者， 當供養諸佛，然後成正覺， 號曰：山海慧自在通王佛。 其國土清淨，名常立勝幡， 教化諸菩薩，其數如恒沙。 佛有大威德，名聞滿十方。 壽命無有量，以愍眾生故， 正法倍壽命，像法復倍是。 如恒河沙等、無數諸眾生， 於此佛法中，種佛道因緣。」</p>
-<p class="han">爾時會中新發意菩薩八千人，咸作是念：「我 等尚不聞諸大菩薩得如是記，有何因緣 而諸聲聞得如是決？」</p>
-<p class="han">爾時世尊知諸菩薩 心之所念，而告之曰：「諸善男子！我與阿難 等，於空王佛所，同時發阿耨多羅三藐三 菩提心。阿難常樂多聞，我常勤精進，是故 我已得成阿耨多羅三藐三菩提，而阿難護 持我法，亦護將來諸佛法藏，教化成就諸 菩薩眾，其本願如是，故獲斯記。」</p>
-<p class="han">阿難面於 佛前，自聞授記及國土莊嚴，所願具足，心 大歡喜，得未曾有。即時憶念過去無量千萬 億諸佛法藏，通達無礙，如今所聞，亦識本 願。</p>
-<p class="han">爾時阿難而說偈言：</p>
-<p class="han">「世尊甚希有，令我念過去， 無量諸佛法，如今日所聞。 我今無復疑，安住於佛道， 方便為侍者，護持諸佛法。」</p>
-<p class="han">爾時佛告羅睺羅：「汝於來世當得作佛， 號蹈七寶華如來、應供、正遍知、明行足、善逝、 世間解、無上士、調御丈夫、天人師、佛、世尊。當 供養十世界微塵等數諸佛如來，常為諸佛 而作長子，猶如今也。是蹈七寶華佛，國土 莊嚴，壽命劫數，所化弟子，正法、像法，亦如 山海慧自在通王如來無異，亦為此佛而 作長子。過是已後，當得阿耨多羅三藐三 菩提。」</p>
+<p class="han">爾時阿難、羅睺羅而作是念：「我等每自思惟：『設得受記，不亦快乎。』」即從座起，到於佛前，頭面禮足，俱白佛言：「世尊！我等於此亦應有分，唯有如來，我等所歸。又我等為一切世間天、人、阿修羅所見知識——阿難常為侍者，護持法藏；羅睺羅是佛之子——若佛見授阿耨多羅三藐三菩提記者，我願既滿，眾望亦足。」爾時，學、無學聲聞弟子二千人，皆從座起，偏袒右肩，到於佛前，一心合掌，瞻仰世尊，如阿難、羅睺羅所願，住立一面。</p>
+<p class="han">爾時佛告阿難：「汝於來世當得作佛，號山海慧自在通王如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。當供養六十二億諸佛，護持法藏，然後得阿耨多羅三藐三菩提。教化二十千萬億恒河沙諸菩薩等，令成阿耨多羅三藐三菩提。國名常立勝幡，其土清淨，琉璃為地。劫名妙音遍滿。其佛壽命，無量千萬億阿僧祇劫，若人於千萬億無量阿僧祇劫中算數校計，不能得知。正法住世倍於壽命，像法住世復倍正法。阿難！是山海慧自在通王佛，為十方無量千萬億恒河沙等諸佛如來所共讚歎，稱其功德。」</p>
 <p class="han">爾時世尊欲重宣此義，而說偈言：</p>
-<p class="han">「我為太子時，羅睺為長子， 我今成佛道，受法為法子。 於未來世中，見無量億佛， 皆為其長子，一心求佛道。 羅睺羅密行，唯我能知之， 現為我長子，以示諸眾生。 無量億千萬，功德不可數， 安住於佛法，以求無上道。」</p>
-<p class="han">爾時世尊見學、無學二千人，其意柔軟，寂然 清淨，一心觀佛。佛告阿難：「汝見是學、無學 二千人不？」</p>
+<p class="han">「我今僧中說，阿難持法者，<br>當供養諸佛，然後成正覺，<br>號曰：山海慧自在通王佛。<br>其國土清淨，名常立勝幡，<br>教化諸菩薩，其數如恒沙。<br>佛有大威德，名聞滿十方。<br>壽命無有量，以愍眾生故，<br>正法倍壽命，像法復倍是。<br>如恒河沙等、無數諸眾生，<br>於此佛法中，種佛道因緣。」</p>
+<p class="han">爾時會中新發意菩薩八千人，咸作是念：「我等尚不聞諸大菩薩得如是記，有何因緣而諸聲聞得如是決？」</p>
+<p class="han">爾時世尊知諸菩薩心之所念，而告之曰：「諸善男子！我與阿難等，於空王佛所，同時發阿耨多羅三藐三菩提心。阿難常樂多聞，我常勤精進，是故我已得成阿耨多羅三藐三菩提，而阿難護持我法，亦護將來諸佛法藏，教化成就諸菩薩眾，其本願如是，故獲斯記。」</p>
+<p class="han">阿難面於佛前，自聞授記及國土莊嚴，所願具足，心大歡喜，得未曾有。即時憶念過去無量千萬億諸佛法藏，通達無礙，如今所聞，亦識本願。</p>
+<p class="han">爾時阿難而說偈言：</p>
+<p class="han">「世尊甚希有，令我念過去，<br>無量諸佛法，如今日所聞。<br>我今無復疑，安住於佛道，<br>方便為侍者，護持諸佛法。」</p>
+<p class="han">爾時佛告羅睺羅：「汝於來世當得作佛，號蹈七寶華如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。當供養十世界微塵等數諸佛如來，常為諸佛而作長子，猶如今也。是蹈七寶華佛，國土莊嚴，壽命劫數，所化弟子，正法、像法，亦如山海慧自在通王如來無異，亦為此佛而作長子。過是已後，當得阿耨多羅三藐三菩提。」</p>
+<p class="han">爾時世尊欲重宣此義，而說偈言：</p>
+<p class="han">「我為太子時，羅睺為長子，<br>我今成佛道，受法為法子。<br>於未來世中，見無量億佛，<br>皆為其長子，一心求佛道。<br>羅睺羅密行，唯我能知之，<br>現為我長子，以示諸眾生。<br>無量億千萬，功德不可數，<br>安住於佛法，以求無上道。」</p>
+<p class="han">爾時世尊見學、無學二千人，其意柔軟，寂然清淨，一心觀佛。佛告阿難：「汝見是學、無學二千人不？」</p>
 <p class="han">「唯然，已見。」</p>
-<p class="han">「阿難！是諸人等，當供 養五十世界微塵數諸佛如來，恭敬尊重，護 持法藏。末後同時於十方國各得成佛， 皆同一號，名曰寶相如來、應供、正遍知、明行 足、善逝、世間解、無上士、調御丈夫、天人師、佛、世 尊。壽命一劫。國土莊嚴，聲聞、菩薩，正法、像 法、皆悉同等。」</p>
-<p class="han">爾時世尊欲重宣此義，而說 偈言：</p>
-<p class="han">「是二千聲聞，今於我前住， 悉皆與授記，未來當成佛。 所供養諸佛，如上說塵數， 護持其法藏，後當成正覺。 各於十方國，悉同一名號， 俱時坐道場，以證無上慧， 皆名為寶相。國土及弟子， 正法與像法，悉等無有異。 咸以諸神通，度十方眾生， 名聞普周遍，漸入於涅槃。」</p>
-<p class="han">爾時學、無學二千人，聞佛授記，歡喜踊躍， 而說偈言：</p>
-<p class="han">「世尊慧燈明，我聞授記音， 心歡喜充滿，如甘露見灌。」</p>
+<p class="han">「阿難！是諸人等，當供養五十世界微塵數諸佛如來，恭敬尊重，護持法藏。末後同時於十方國各得成佛，皆同一號，名曰寶相如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。壽命一劫。國土莊嚴，聲聞、菩薩，正法、像法、皆悉同等。」</p>
+<p class="han">爾時世尊欲重宣此義，而說偈言：</p>
+<p class="han">「是二千聲聞，今於我前住，<br>悉皆與授記，未來當成佛。<br>所供養諸佛，如上說塵數，<br>護持其法藏，後當成正覺。<br>各於十方國，悉同一名號，<br>俱時坐道場，以證無上慧，<br>皆名為寶相。國土及弟子，<br>正法與像法，悉等無有異。<br>咸以諸神通，度十方眾生，<br>名聞普周遍，漸入於涅槃。」</p>
+<p class="han">爾時學、無學二千人，聞佛授記，歡喜踊躍，而說偈言：</p>
+<p class="han">「世尊慧燈明，我聞授記音，<br>心歡喜充滿，如甘露見灌。」</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

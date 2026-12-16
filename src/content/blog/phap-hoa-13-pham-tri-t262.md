@@ -69,23 +69,52 @@ Bài kệ vẽ chân dung khá sắc nét của những người tu giả: "gi�
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van">
-<summary>Bấm để mở toàn văn Hán văn phẩm 13 (CBETA T262, bản dịch Cưu-ma-la-thập)</summary>
+<summary>Bấm để mở toàn văn phẩm 13: bản Việt (HT. Thích Trí Tịnh) và Hán văn (CBETA T262, Cưu-ma-la-thập dịch)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Trí Tịnh dịch, phẩm 13</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Dược Vương Đại Bồ tát và Ngài Đại Nhạo Thuyết Bồ tát Ma ha tát cùng chung với quyến thuộc hai muôn vị Bồ tát đều ở trước Phật nói lời thệ rằng:</p>
+<p class="viet">Cúi mong Đức Thế Tôn chớ lo, sau khi Phật diệt độ chúng con sẽ phụng trì đọc tụng nói kinh điển này, đời ác sau, chúng sanh căn lành càng ít, nhiều kẻ tăng thượng mạn tham lợi dưỡng cúng dường, thêm lớn căn chẳng lành, xa lìa đạo giải thoát, dầu khó có thể giáo hóa, chúng con sẽ khởi sức nhẫn lớn đọc tụng kinh này, thọ trì giải nói biên chép, dùng các món cúng dường cho đến chẳng tiếc thân mạng.</p>
+<p class="viet">Lúc đó, trong chúng có năm trăm vị A la hán đã được thọ ký đồng bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng tự thệ nguyện ở nơi cõi khác rộng nói kinh này.</p>
+<p class="viet">Lại có bậc học và Vô học tám nghìn người đã được thọ ký đồng từ chỗ ngồi đứng dậy, chấp tay hướng về phía Phật nói lời thệ rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng sẽ ở cõi khác rộng nói kinh này.</p>
+<p class="viet">Vì sao? Vì người trong nước Ta Bà nhiều điều tệ ác, ôm lòng tăng thượng mạn, công đức cạn mỏng, giận hờn, tà vạy tâm không chơn thật. Khi đó, dì của Phật là Đại Ái Đạo Tỳ kheo ni cùng chung với bậc Hữu học và Vô học Tỳ kheo ni sáu nghìn người đồng từ chỗ ngồi đứng dậy chấp tay chiêm ngưỡng dung nhan của Phật mắt chẳng tạm rời.</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo Kiều Đàm Di:</p>
+<p class="viet">Cớ chi có sắc buồn mà nhìn Như Lai, tâm ngươi toan không cho rằng ta chẳng nói đến tên ngươi, để thọ ký thành Vô thượng Chánh đẳng Chánh giác ư?</p>
+<p class="viet">Kiều Đàm Di! Ta trước tổng nói tất cả Thanh văn đều đã được thọ ký, nay ngươi muốn biết thọ ký đó, đời tương lai sau ngươi sẽ ở trong Pháp hội của sáu muôn tám nghìn ức Đức Phật làm vị đại Pháp sư và sáu nghìn vị Hữu học, Vô học Tỳ kheo ni đều làm Pháp sư. Ngươi lần lần đủ đạo hạnh Bồ tát như thế sẽ được thành Phật hiệu là Nhứt Thiết Chúng Sanh Hỷ Kiến Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn.</p>
+<p class="viet">Kiều Đàm Di! Đức Nhứt Thiết Chúng Sanh Hỷ Kiến Phật đó và sáu nghìn Bồ Tát tuần tự thọ ký được đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Bấy giờ, mẹ của La Hầu La là bà Da Du Đà LA Tỳ kheo ni nghĩ rằng:</p>
+<p class="viet">Thế Tôn ở nơi trong hội thọ ký riêng chẳng nói đến tên tôi.</p>
+<p class="viet">Phật bảo bà Da Du Đà La:</p>
+<p class="viet">Ngươi ở đời sau trong Pháp hội của trăm nghìn muôn ức Đức Phật, tu hạnh Bồ tát, làm vị đại Pháp sư, lần lần đầy đủ Phật đạo ở trong cõi Thiện Quốc sẽ được thành Phật hiệu là Cụ Túc Thiên Vạn Quang Tướng Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Phật sống lâu vô lượng vô số kiếp.</p>
+<p class="viet">Lúc đó bà Đại Ái Đạo Tỳ kheo ni và bà Da Du Đà LA Tỳ kheo ni cùng cả quyến thuộc đều rất vui mừng được việc chưa từng có, liền ở trước Phật mà nói kệ rằng:</p>
+<p class="viet">Đấng Thế Tôn Đạo sư<br>Làm an ổn trời người<br>Chúng con nghe thọ ký<br>Lòng an vui đầy đủ.</p>
+<p class="viet">Các vị Tỳ kheo ni nói kệ đó rồi, bạch Phật rằng:</p>
+<p class="viet">Chúng con cũng có thể ở cõi nước phương khác rộng tuyên nói kinh này.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn nhìn tám mươi muôn ức na do tha vị Đại Bồ tát, các vị Bồ tát đó đều là bậc Bất thối chuyển, Chuyển pháp luân bất thối được các pháp tổng trì, liền từ chỗ ngồi đứng dậy, đến trước Phật một lòng chấp tay mà nghĩ rằng:</p>
+<p class="viet">Nếu Đức Thế Tôn dạy bảo chúng ta nói kinh này, thời chúng ta sẽ như là Phật dạy rộng tuyên nói pháp này.</p>
+<p class="viet">Các vị đó lại nghĩ:</p>
+<p class="viet">Nay Đức Phật yên lặng chẳng thấy dạy bảo, chúng ta phải làm thế nào?</p>
+<p class="viet">Lúc đó, các vị Bồ Tát kính thuận ý của Phật, và muốn tự thỏa mãn bổn nguyện, bèn ở trước Phật nói lớn tiếng mà phát lời thệ rằng:</p>
+<p class="viet">Thế Tôn, sau khi Như Lai diệt độ, chúng con đi giáp vòng qua lại khắp mười phương thế giới hay khiến chúng sanh biên chép kinh này, thọ trì, đọc tụng, giải nói nghĩa lý, nghĩ nhớ chơn chánh, đúng như pháp mà tu hành, như thế đều là sức oai thần của Phật.</p>
+<p class="viet">Cúi mong Đức Thế Tôn ở phương khác xa giữ gìn cho.</p>
+<p class="viet">Tức thời các vị Bồ tát đều đồng tiếng mà nói kệ rằng:</p>
+<p class="viet">Cúi mong Phật chớ lo<br>Sau khi Phật diệt độ<br>Trong đời ác ghê sợ<br>Chúng con sẽ rộng nói.<br>Có những người vô trí<br>Lời ác mắng rủa thảy<br>Và dao gậy đánh đập<br>Chúng con đều phải nhẫn.<br>Tỳ kheo trong đời ác<br>Trí tà lòng dua vạy<br>Chưa được nói đã được<br>Lòng ngã mạn dẫy đầy,<br>Hoặc người mặc áo nạp<br>Lặng lẽ ở chỗ vắng<br>Tự nói tu chơn đạo<br>Khinh rẻ trong nhân gian<br>Vì ham ưa danh lợi<br>Nói pháp cho bạch y<br>Được người đời cung kính<br>Như lục thông La hán<br>Người đó ôm lòng ác<br>Thường nghĩ việc thế tục<br>Giả danh A luyện nhã<br>Ưa nói lỗi chúng con<br>Mà nói như thế này<br>Các bọn Tỳ kheo này<br>Vì lòng tham lợi dưỡng<br>Nói luận nghĩa ngoại đạo<br>Tự làm kinh điển đó<br>Dối lầm người trong đời<br>Vì muốn cầu danh tiếng<br>Mà giải nói kinh đó<br>Thường ở trong đại chúng<br>Vì muốn phá chúng con<br>Đến quốc vương, quan lớn<br>Bà la môn, cư sĩ<br>Và chúng Tỳ kheo khác<br>Chê bai nói xấu con<br>Đó là người tà kiến<br>Nói luận nghĩa ngoại đạo<br>Chúng con vì kính Phật<br>Đều nhẫn các ác đó<br>Bị người đó khinh rằng<br>Các ngươi đều là Phật<br>Lời khinh mạn dường ấy<br>Đều sẽ nhẫn thọ đó.<br>Trong đời ác kiếp trược<br>Nhiều các sự sợ sệt<br>Quỷ dữ nhập thân kia<br>Mắng rủa hủy nhục con<br>Chúng con kính tin Phật<br>Sẽ mặc giáp nhẫn nhục<br>Vì để nói kinh này<br>Nên nhẫn các việc khó,<br>Con chẳng mến thân mạng<br>Chỉ tiếc đạo vô thượng.<br>Chúng con ở đời sau<br>Hộ trì lời Phật dặn<br>Thế Tôn tự nên biết<br>Tỳ kheo đời ác trược<br>Chẳng biết Phật phương tiện<br>Tùy cơ nghi nói pháp<br>Chau mày nói lời ác<br>Luôn luôn bị xua đuổi<br>Xa rời nơi chùa tháp<br>Các điều ác như thế<br>Nhớ lời Phật dặn bảo<br>Đều sẽ nhẫn việc đó<br>Các thành ấp xóm làng<br>Kia có người cầu pháp<br>Con đều đến chỗ đó<br>Nói pháp của Phật dặn.<br>Con là sứ của Phật<br>Ở trong chúng không sợ<br>Con sẽ khéo nói pháp<br>Xin Phật an lòng ở<br>Con ở trước Thế Tôn<br>Mười phương Phật đến nhóm<br>Phát lời thệ như thế<br>Phật tự rõ lòng con.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+</div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T09 no. 262, Diệu Pháp Liên Hoa Kinh, phẩm 13</div><div class="kinh-body">
 <p class="han">妙法蓮華經勸持品第十三</p>
-<p class="han">爾時藥王菩薩摩訶薩及大樂說菩薩摩訶 薩，與二萬菩薩眷屬俱，皆於佛前作是誓 言：「唯願世尊不以為慮。我等於佛滅後， 當奉持、讀誦、說此經典。後惡世眾生，善根轉 少，多增上慢，貪利供養，增不善根，遠離解 脫。雖難可教化，我等當起大忍力，讀誦 此經，持說、書寫、種種供養，不惜身命。」</p>
-<p class="han">爾時眾 中五百阿羅漢得受記者、白佛言：「世尊！我 等亦自誓願，於異國土、廣說此經。」</p>
-<p class="han">復有學、 無學八千人、得受記者，從座而起，合掌向 佛作是誓言：「世尊！我等亦當於他國土 廣說此經。所以者何？是娑婆國中，人多弊 惡，懷增上慢，功德淺薄、瞋濁諂曲，心不實 故。」</p>
-<p class="han">爾時佛姨母摩訶波闍波提比丘尼，與學、 無學比丘尼六千人俱，從座而起，一心合掌， 瞻仰尊顏，目不暫捨。於時世尊告憍曇彌： 「何故憂色而視如來，汝心將無謂我不說 汝名，授阿耨多羅三藐三菩提記耶？憍曇 彌！我先總說一切聲聞皆已授記，今汝欲知 記者，將來之世，當於六萬八千億諸佛法 中為大法師，及六千學、無學比丘尼俱為法 師。汝如是漸漸具菩薩道，當得作佛，號 一切眾生喜見如來、應供、正遍知、明行足、善 逝、世間解、無上士、調御丈夫、天人師、佛、世尊。 憍曇彌！是一切眾生喜見佛及六千菩薩， 轉次授記得阿耨多羅三藐三菩提。」</p>
-<p class="han">爾時羅 睺羅母耶輸陀羅比丘尼作是念：「世尊於授 記中，獨不說我名。」</p>
-<p class="han">佛告耶輸陀羅：「汝於來 世百千萬億諸佛法中修菩薩行，為大法 師，漸具佛道。於善國中當得作佛，號具 足千萬光相如來、應供、正遍知、明行足、善逝、世 間解、無上士、調御丈夫、天人師、佛、世尊。佛壽 無量阿僧祇劫。」</p>
-<p class="han">爾時摩訶波闍波提比丘尼 及耶輸陀羅比丘尼，并其眷屬，皆大歡喜，得 未曾有，即於佛前而說偈言：</p>
-<p class="han">「世尊導師，安隱天人，我等聞記， 心安具足。」</p>
-<p class="han">諸比丘尼說是偈已，白佛言：「世尊！我等亦 能於他方國土廣宣此經。」</p>
-<p class="han">爾時世尊視八 十萬億那由他諸菩薩摩訶薩。是諸菩薩——皆 是阿惟越致，轉不退法輪，得諸陀羅尼——即 從座起，至於佛前，一心合掌，而作是念：「若 世尊告勅我等持說此經者，當如佛教，廣 宣斯法。」復作是念：「佛今默然，不見告勅，我 當云何？」時諸菩薩敬順佛意，并欲自滿本 願，便於佛前，作師子吼而發誓言：「世尊！我 等於如來滅後，周旋往返十方世界，能令 眾生書寫此經，受持、讀誦，解說其義，如法修 行，正憶念，皆是佛之威力。唯願世尊，在於 他方遙見守護。」</p>
-<p class="han">即時諸菩薩俱同發聲、而 說偈言：</p>
-<p class="han">「唯願不為慮，於佛滅度後，恐怖惡世中，我等當廣說。有諸無智人，惡口罵詈等，及加刀杖者，我等皆當忍。惡世中比丘，邪智心諂曲，未得謂為得，我慢心充滿。或有阿練若，納衣在空閑，自謂行真道，輕賤人間者。貪著利養故，與白衣說法，為世所恭敬，如六通羅漢。是人懷惡心，常念世俗事，假名阿練若，好出我等過，而作如是言：『此諸比丘等，為貪利養故，說外道論議；自作此經典，誑惑世間人，為求名聞故，分別於是經。』常在大眾中，欲毀我等故，向國王大臣，婆羅門居士，及餘比丘眾，誹謗說我惡，謂是邪見人，說外道論議。</p>
-<p class="han">我等敬佛故，悉忍是諸惡。為斯所輕言，汝等皆是佛，如此輕慢言，皆當忍受之。濁劫惡世中，多有諸恐怖，惡鬼入其身，罵詈毀辱我。我等敬信佛，當著忍辱鎧，為說是經故，忍此諸難事。我不愛身命，但惜無上道，我等於來世，護持佛所囑，世尊自當知。濁世惡比丘，不知佛方便，隨宜所說法，惡口而顰蹙，數數見擯出，遠離於塔寺。如是等眾惡，念佛告勅故，皆當忍是事。諸聚落城邑，其有求法者，我皆到其所，說佛所囑法。我是世尊使，處眾無所畏，我當善說法，願佛安隱住。我於世尊前，諸來十方佛，發如是誓言，佛自知我心。</p>
-<p class="han">」</p>
+<p class="han">爾時藥王菩薩摩訶薩及大樂說菩薩摩訶薩，與二萬菩薩眷屬俱，皆於佛前作是誓言：「唯願世尊不以為慮。我等於佛滅後，當奉持、讀誦、說此經典。後惡世眾生，善根轉少，多增上慢，貪利供養，增不善根，遠離解脫。雖難可教化，我等當起大忍力，讀誦此經，持說、書寫、種種供養，不惜身命。」</p>
+<p class="han">爾時眾中五百阿羅漢得受記者、白佛言：「世尊！我等亦自誓願，於異國土、廣說此經。」</p>
+<p class="han">復有學、無學八千人、得受記者，從座而起，合掌向佛作是誓言：「世尊！我等亦當於他國土廣說此經。所以者何？是娑婆國中，人多弊惡，懷增上慢，功德淺薄、瞋濁諂曲，心不實故。」</p>
+<p class="han">爾時佛姨母摩訶波闍波提比丘尼，與學、無學比丘尼六千人俱，從座而起，一心合掌，瞻仰尊顏，目不暫捨。於時世尊告憍曇彌：「何故憂色而視如來，汝心將無謂我不說汝名，授阿耨多羅三藐三菩提記耶？憍曇彌！我先總說一切聲聞皆已授記，今汝欲知記者，將來之世，當於六萬八千億諸佛法中為大法師，及六千學、無學比丘尼俱為法師。汝如是漸漸具菩薩道，當得作佛，號一切眾生喜見如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。憍曇彌！是一切眾生喜見佛及六千菩薩，轉次授記得阿耨多羅三藐三菩提。」</p>
+<p class="han">爾時羅睺羅母耶輸陀羅比丘尼作是念：「世尊於授記中，獨不說我名。」</p>
+<p class="han">佛告耶輸陀羅：「汝於來世百千萬億諸佛法中修菩薩行，為大法師，漸具佛道。於善國中當得作佛，號具足千萬光相如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。佛壽無量阿僧祇劫。」</p>
+<p class="han">爾時摩訶波闍波提比丘尼及耶輸陀羅比丘尼，并其眷屬，皆大歡喜，得未曾有，即於佛前而說偈言：</p>
+<p class="han">「世尊導師，安隱天人，我等聞記，<br>心安具足。」</p>
+<p class="han">諸比丘尼說是偈已，白佛言：「世尊！我等亦能於他方國土廣宣此經。」</p>
+<p class="han">爾時世尊視八十萬億那由他諸菩薩摩訶薩。是諸菩薩——皆是阿惟越致，轉不退法輪，得諸陀羅尼——即從座起，至於佛前，一心合掌，而作是念：「若世尊告勅我等持說此經者，當如佛教，廣宣斯法。」復作是念：「佛今默然，不見告勅，我當云何？」時諸菩薩敬順佛意，并欲自滿本願，便於佛前，作師子吼而發誓言：「世尊！我等於如來滅後，周旋往返十方世界，能令眾生書寫此經，受持、讀誦，解說其義，如法修行，正憶念，皆是佛之威力。唯願世尊，在於他方遙見守護。」</p>
+<p class="han">即時諸菩薩俱同發聲、而說偈言：</p>
+<p class="han">「唯願不為慮，於佛滅度後，<br>恐怖惡世中，我等當廣說。<br>有諸無智人，惡口罵詈等，<br>及加刀杖者，我等皆當忍。<br>惡世中比丘，邪智心諂曲，<br>未得謂為得，我慢心充滿。<br>或有阿練若，納衣在空閑，<br>自謂行真道，輕賤人間者。<br>貪著利養故，與白衣說法，<br>為世所恭敬，如六通羅漢。<br>是人懷惡心，常念世俗事，<br>假名阿練若，好出我等過，<br>而作如是言：『此諸比丘等，<br>為貪利養故，說外道論議；<br>自作此經典，誑惑世間人，<br>為求名聞故，分別於是經。』<br>常在大眾中，欲毀我等故，<br>向國王大臣，婆羅門居士，<br>及餘比丘眾，誹謗說我惡，<br>謂是邪見人，說外道論議。<br>我等敬佛故，悉忍是諸惡。<br>為斯所輕言，汝等皆是佛，<br>如此輕慢言，皆當忍受之。<br>濁劫惡世中，多有諸恐怖，<br>惡鬼入其身，罵詈毀辱我。<br>我等敬信佛，當著忍辱鎧，<br>為說是經故，忍此諸難事。<br>我不愛身命，但惜無上道，<br>我等於來世，護持佛所囑，<br>世尊自當知。濁世惡比丘，<br>不知佛方便，隨宜所說法，<br>惡口而顰蹙，數數見擯出，<br>遠離於塔寺。如是等眾惡，<br>念佛告勅故，皆當忍是事。<br>諸聚落城邑，其有求法者，<br>我皆到其所，說佛所囑法。<br>我是世尊使，處眾無所畏，<br>我當善說法，願佛安隱住。<br>我於世尊前，諸來十方佛，<br>發如是誓言，佛自知我心。」</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->
