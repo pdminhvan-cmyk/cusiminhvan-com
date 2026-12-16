@@ -22,68 +22,161 @@ Phẩm này nối thẳng phẩm 16. Người hỏi là Bồ-tát Di-lặc (A-d�
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Lợi ích khi nghe Như Lai thọ lượng
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Đại chúng được lợi - T262 phẩm 17</div><div class="kinh-body">
-<p class="han">爾時大會，聞佛說壽命劫數長遠如是，無量無邊阿僧祇眾生得大饒益。於時世尊告彌勒菩薩摩訶薩：阿逸多！我說是如來壽命長遠時，六百八十萬億那由他恒河沙眾生，得無生法忍；復有千倍菩薩摩訶薩，得聞持陀羅尼門；復有一世界微塵數菩薩摩訶薩，得樂說無礙辯才；復有一世界微塵數菩薩摩訶薩，得百千萬億無量旋陀羅尼；復有三千大千世界微塵數菩薩摩訶薩，能轉不退法輪；復有二千中國土微塵數菩薩摩訶薩，能轉清淨法輪；復有小千國土微塵數菩薩摩訶薩，八生當得阿耨多羅三藐三菩提；復有四四天下微塵數菩薩摩訶薩，四生當得阿耨多羅三藐三菩提；復有三四天下微塵數菩薩摩訶薩，三生當得阿耨多羅三藐三菩提；復有二四天下微塵數菩薩摩訶薩，二生當得阿耨多羅三藐三菩提；復有一四天下微塵數菩薩摩訶薩，一生當得阿耨多羅三藐三菩提；復有八世界微塵數眾生，皆發阿耨多羅三藐三菩提心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời đại hội, văn Phật thuyết thọ mạng kiếp số trường viễn như thị, vô lượng vô biên a-tăng-kỳ chúng sinh đắc đại nhiêu ích. Ư thời Thế Tôn cáo Di-Lặc Bồ-tát ma-ha-tát: A-dật-đa! Ngã thuyết thị Như Lai thọ mạng trường viễn thời, lục bách bát thập vạn ức na-do-tha Hằng hà sa chúng sinh, đắc vô sinh pháp nhẫn; phục hữu thiên bội Bồ-tát ma-ha-tát, đắc văn trì đà la ni môn; phục hữu nhất thế giới vi trần số Bồ-tát ma-ha-tát, đắc lạc thuyết vô ngại biện tài; phục hữu nhất thế giới vi trần số Bồ-tát ma-ha-tát, đắc bách thiên vạn ức vô lượng toàn đà la ni; phục hữu tam thiên đại thiên thế giới vi trần số Bồ-tát ma-ha-tát, năng chuyển bất thoái pháp luân; phục hữu nhị thiên trung quốc thổ vi trần số Bồ-tát ma-ha-tát, năng chuyển thanh tịnh pháp luân; phục hữu tiểu thiên quốc thổ vi trần số Bồ-tát ma-ha-tát, bát sinh đương đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề; phục hữu tứ tứ thiên hạ vi trần số Bồ-tát ma-ha-tát, tứ sinh đương đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề; phục hữu tam tứ thiên hạ vi trần số Bồ-tát ma-ha-tát, tam sinh đương đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề; phục hữu nhị tứ thiên hạ vi trần số Bồ-tát ma-ha-tát, nhị sinh đương đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề; phục hữu nhất tứ thiên hạ vi trần số Bồ-tát ma-ha-tát, nhất sinh đương đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề; phục hữu bát thế giới vi trần số chúng sinh, giai phát A-nậu-đa-la Tam-miệu Tam-bồ-đề tâm.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, trong đại hội nghe Phật nói thọ mệnh, kiếp số dài lâu như thế, vô lượng, vô biên, vô số chúng sanh được lợi ích lớn.</p>
 <p class="viet">Khi đó, Đức Thế Tôn bảo Ngài Di Lặc Đại Bồ tát:</p>
 <p class="viet">A Dật Đa! Lúc ta nói Đức Như Lai thọ mệnh dài lâu như thế, có sáu trăm tám muôn ức na do tha hằng hà sa chúng sanh được Vô sanh Pháp nhẫn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe Đức Phật nói thọ mạng lâu dài vô lượng, vô số chúng sinh trong đại hội được lợi ích lớn. Đức Thế Tôn bảo Bồ Tát Di Lặc (A Dật Đa): khi Ngài nói thọ mạng Như Lai, sáu trăm tám muôn ức na do tha hằng hà sa chúng sinh được Vô sanh pháp nhẫn.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Lại có Đại Bồ tát nghìn lần gấp bội được môn Văn trì Đà la ni.</p>
 <p class="viet">Lại có một thế giới vi trần số Đại Bồ tát được Nhạo thuyết vô ngại biện tài.</p>
 <p class="viet">Lại có một thế giới vi trần số Đại Bồ tát được trăm nghìn muôn ức vô lượng môn Triền Đà la ni.</p>
 <p class="viet">Lại có Tam thiên Đại thiên thế giới vi trần số Đại Bồ tát chuyển được Pháp luân bất thối.</p>
 <p class="viet">Lại có Nhị thiên Trung quốc độ vi trần số Đại Bồ tát chuyển được Pháp luân thanh tịnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kể tiếp các lợi ích theo từng bậc: nhiều Đại Bồ Tát được Văn trì Đà la ni, được Nhạo thuyết vô ngại biện tài, được vô lượng Triền Đà la ni; số Bồ Tát như vi trần cõi tam thiên đại thiên chuyển pháp luân bất thối; số như vi trần cõi nhị thiên chuyển pháp luân thanh tịnh.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Lại có Tiểu thiên quốc độ vi trần số Đại Bồ tát tám đời sẽ được Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Lại có bốn Tứ thiên hạ vi trần số Đại Bồ tát bốn đời sẽ được Chánh đẳng Chánh giác.</p>
 <p class="viet">Lại có ba Tứ thiên hạ vi trần số Đại Bồ tát ba đời sẽ được Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Lại có hai Tứ thiên hạ vi trần số Đại Bồ tát hai đời sẽ được Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Lại có một Tứ thiên hạ vi trần số Đại Bồ tát một đời sẽ được Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">Lại có tám thế giới vi trần số chúng sanh đều phát tâm Vô thượng Chánh đẳng Chánh giác.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 44a06-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-17-phan-biet-cong-duc/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
 
-Danh sách dài các tầng chứng đắc - Vô sanh pháp nhẫn, Đà-la-ni, biện tài, "chuyển pháp luân" - là cách kinh Đại thừa nói rằng cùng một bài pháp mà mỗi người nhận được tùy căn cơ. Kinh Pali cũng ghi nhiều lần như vậy: cuối một bài kinh, có người chứng quả, có người chỉ phát tâm quy y. Điều chung là pháp được nghe với tâm sẵn sàng thì sinh quả; con số "vi trần thế giới" ở đây là lối nói phóng đại để nhấn mạnh độ rộng của lợi ích, không cần đếm theo nghĩa đen.
+Lại có các Đại Bồ Tát còn tám đời, bốn đời, ba đời, hai đời, một đời sẽ thành Vô thượng Chánh đẳng Chánh giác, số nhiều như vi trần các cõi tương ứng; và số chúng sinh như vi trần tám thế giới đều phát tâm Vô thượng Bồ đề.
 
-## Một niệm tin hiểu
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Một niệm tín giải - T262 phẩm 17 - T262 phẩm 17</div><div class="kinh-body">
-<p class="han">爾時佛告彌勒菩薩摩訶薩：阿逸多！其有眾生，聞佛壽命長遠如是，乃至能生一念信解，所得功德，無有限量。若有善男子、善女人，為阿耨多羅三藐三菩提故，於八十萬億那由他劫，行五波羅蜜——檀波羅蜜、尸羅波羅蜜、羼提波羅蜜、毘梨耶波羅蜜、禪波羅蜜——除般若波羅蜜，以是功德比前功德，百分、千分、百千萬億分、不及其一，乃至算數譬喻所不能知。若善男子、善女人，有如是功德，於阿耨多羅三藐三菩提退者，無有是處。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Phật cáo Di-Lặc Bồ-tát ma-ha-tát: A-dật-đa! Kỳ hữu chúng sinh, văn Phật thọ mạng trường viễn như thị, nãi chí năng sinh nhất niệm tín giải, sở đắc công đức, vô hữu hạn lượng. Nhược hữu thiện nam tử, thiện nữ nhân, vi A-nậu-đa-la Tam-miệu Tam-bồ-đề cố, ư bát thập vạn ức na-do-tha kiếp, hành ngũ Ba-la-mật: đàn Ba-la-mật, thi la Ba-la-mật, sạn đề Ba-la-mật, tỳ lê da Ba-la-mật, thiền Ba-la-mật: trừ Bát-nhã Ba-la-mật, dĩ thị công đức tỳ tiền công đức, bách phân, thiên phân, bách thiên vạn ức phân, bất cập kỳ nhất, nãi chí toán số thí dụ sở bất năng tri. Nhược thiện nam tử, thiện nữ nhân, hữu như thị công đức, ư A-nậu-đa-la Tam-miệu Tam-bồ-đề thoái giả, vô hữu thị xứ.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">Lúc Đức Phật nói các vị Đại Bồ tát đó được pháp lợi, trên giữa hư không, rưới hoa Mạn đà la, hoa Ma ha Mạn đà la để rải vô lượng trăm nghìn muôn ức các Đức Phật ngồi trên tòa sư tử dưới gốc cây báu, và rải Đức Thích Ca Mâu Ni Phật cùng Đức Đa Bửu Phật ngồi trên tòa sư tử trong tháp bảy báu, cùng rải tất cả các Đại Bồ tát và bốn bộ chúng. Lại rưới bột gỗ chiên đàn, trầm thủy hương,… trong hư không, trốn trời tự kêu tiếng hay sâu xa.</p>
+<p class="viet">Lại rải nghìn thứ thiên y, thòng các chuỗi ngọc chân châu, chuỗi châu ma ni, chuỗi châu như ý khắp cả chín phương, các lò hương báu đốt hương vô giá, tự nhiên khắp đến cúng dàng đại chúng. Trên mỗi Đức Phật có các vị Bồ tát nắm cầm phan lọng, thứ đệ mà lên đến trời Phạm Thiên. Các vị Bồ tát đó dùng tiếng tăm hay, ca vô lượng bài tụng ngợi khen các Đức Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi ấy trên hư không mưa hoa Mạn đà la, Ma ha Mạn đà la rải lên vô lượng Đức Phật dưới cây báu, lên Đức Thích Ca và Đức Đa Bảo trong tháp bảy báu, lên các Bồ Tát và bốn chúng; mưa bột chiên đàn, trầm thủy, trống trời tự vang, thiên y và chuỗi ngọc rủ xuống, lò hương báu tự nhiên cúng dường. Các Bồ Tát cầm phan lọng nối lên đến cõi Phạm Thiên, dùng tiếng hay ca tụng chư Phật.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">Khi ấy Ngài Di Lặc Bồ tát từ chỗ ngồi đứng dậy, trịch áo bày vai hữu, chắp tay hướng về phía Phật mà nói kệ rằng:</p>
+<p class="viet">Phật nói pháp ít có<br>Từ xưa chưa từng nghe<br>Thế Tôn có sức lớn<br>Thọ mệnh chẳng thể lường.<br>Vô số các Phật tử<br>Nghe Thế Tôn phân biệt<br>Nói được pháp lợi đó<br>Vui mừng đầy khắp thân<br>Hoặc trụ bậc bất thối<br>Hoặc được Đà la ni<br>Hoặc vô ngại Nhạo thuyết<br>Muôn ức triên tổng trì.<br>Hoặc có cõi đại thiên<br>Số vi trần Bồ tát<br>Mỗi vị đều nói được<br>Pháp luân bất thối chuyển.<br>Hoặc có trung thiên giới<br>Số vi trần Bồ tát<br>Mỗi vị đều có thể<br>Chuyển pháp luân thanh tịnh.<br>Lại có Tiểu thiên giới<br>Số vi trần Bồ tát<br>Còn dư lại tám đời<br>Sẽ được thành Phật đạo.<br>Lại có bốn, ba, hai<br>Tứ thiên hạ như thế<br>Số vi trần Bồ tát<br>Theo số đời thành Phật.<br>Hoặc một Tứ thiên hạ<br>Số vi trần Bồ tát<br>Còn dư có một đời<br>Sẽ thành nhất thiết trí.<br>Hàng chúng sanh như thế<br>Nghe Phật thọ dài lâu<br>Được vô lượng quả báo<br>Vô lậu rất thanh tịnh.<br>Lại có tám thế giới<br>Số vi trần chúng sanh<br>Nghe Phật nói thọ mệnh<br>Đều phát tâm vô thượng.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Di Lặc đứng dậy, chắp tay nói kệ: Đức Phật nói pháp ít có, xưa chưa từng nghe, thọ mạng không thể lường. Kệ nhắc lại các bậc lợi ích: được bất thối, Đà la ni, biện tài vô ngại, chuyển pháp luân bất thối và thanh tịnh, còn tám đời đến một đời thành Phật; nghe Phật thọ dài lâu được quả báo vô lậu thanh tịnh, và số chúng sinh như vi trần tám thế giới phát tâm vô thượng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">Thế Tôn nói vô lượng<br>Bất khả tư nghì pháp<br>Nhiều được có lợi ích<br>Như hư không vô biên<br>Rưới hoa thiên Mạn đà<br>Hoa Ma ha Mạn đà<br>Thích, Phạm như hằng sa<br>Vô số cõi Phật đến<br>Rưới chiên đàn trầm thủy<br>Lăng xăng loạn sa xuống<br>Như chiêm bay liệng xuống<br>Rải cúng các Đức Phật.<br>Trống trời trong hư không<br>Tự nhiên vang tiếng mầu,<br>Áo trời nghìn muôn thứ<br>Xoay chuyển mà rơi xuống<br>Các lò hương đẹp báu<br>Đốt hương quý vô giá<br>Tự nhiên đều cùng khắp<br>Cúng dàng các Thế Tôn.<br>Chúng Đại Bồ tát kia<br>Cầm phan lọng bảy báu<br>Cao đẹp muôn ức thứ<br>Thứ lớp đến Phạm Thiên.<br>Trước mỗi mỗi Đức Phật<br>Tràng báu treo phan tốt<br>Cũng dùng nghìn muôn kệ<br>Ca vịnh các Như Lai<br>Như thế các món việc<br>Từ xưa chưa từng có<br>Nghe Phật thọ vô lượng<br>Tất cả đều vui nừng<br>Phật tiếng đồn mười phương<br>Rộng lợi ích chúng sanh<br>Tất cả đủ căn lành<br>Để trợ tâm vô thượng.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tiếp: pháp Thế Tôn nói đem lợi ích vô biên như hư không; hoa trời, hương chiên đàn trầm thủy rơi như chim liệng, trống trời vang, thiên y xoay rơi, lò hương báu cúng dường, Bồ Tát cầm phan lọng lên đến Phạm Thiên và ca vịnh chư Như Lai. Những việc ấy xưa chưa từng có; tất cả đều vui mừng, đủ căn lành để trợ tâm vô thượng.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Phật bảo Ngài Di Lặc Đại Bồ tát rằng:</p>
 <p class="viet">A Dật Đa! Có chúng sanh nào nghe Đức Phật thọ mệnh dài lâu như thế, nhẫn đến có thể sanh một niệm tín giải, được công đức không hạn lượng được.</p>
 <p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn, vì đạo Vô thượng Chánh đẳng Chánh giác, trong tám muôn ức na do tha kiếp tu năm pháp Ba la mật: Bố thí Ba la mật, Trì giới Ba la mật, Nhẫn nhục Ba la mật, Tinh tấn Ba la mật, Thiền định Ba la mật, trừ Bát nhã Ba la mật, đem công đức này sánh với công đức tín giải trước, trăm phần, nghìn phần, trăm nghìn muôn ức phần chẳng kịp một, nhẫn đến tánh đếm, thí dụ, không thể biết được.</p>
 <p class="viet">Nếu Thiện nam tử, Thiện nữ nhơn có công đức như thế mà thối thất nơi Vô thượng Chánh đẳng Chánh giác, thời quyết không có lẽ đó.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 44c19-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-17-phan-biet-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
 
-Kinh so một niệm tin hiểu (tín giải, <span class="han">信解</span>) với năm ba-la-mật tu trong tám mươi muôn ức kiếp - thiếu Bát-nhã - và nói một niệm kia hơn. Đây không phải chê bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định; điểm nhấn là chữ "giải": tin mà hiểu, chứ không tin suông. Kinh Caṅkī ([MN 95](/blog/mn95-kinh-canki-canki/)) mô tả lộ trình ấy rất rõ: có lòng tin thì đến gần, lắng nghe, ghi nhớ, quán sát ý nghĩa, rồi mới tinh tấn thể nghiệm. Tin là cửa vào; tuệ mới là nơi đến.
+Đức Phật dạy: ai nghe thọ mạng Phật lâu dài như thế mà sinh một niệm tin hiểu thì công đức không thể hạn lượng. Người tu năm Ba la mật (bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trừ Bát nhã) suốt tám muôn ức na do tha kiếp, công đức ấy so với một niệm tin hiểu kia không bằng một phần trăm nghìn muôn ức. Có công đức ấy mà thối thất Vô thượng Bồ đề thì quyết không có lẽ đó.
 
-## Thấy Phật thường ở Linh Thứu
+### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Tướng tin hiểu sâu - T262 phẩm 17 - T262 phẩm 17</div><div class="kinh-body">
-<p class="han">阿逸多！若有聞佛壽命長遠，解其言趣，是人所得功德無有限量，能起如來無上之慧。何況廣聞是經、若教人聞，若自持、若教人持，若自書、若教人書，若以華、香、瓔珞、幢幡、繒蓋、香油、酥燈，供養經卷，是人功德無量無邊，能生一切種智。阿逸多！若善男子、善女人，聞我說壽命長遠，深心信解，則為見佛常在耆闍崛山，共大菩薩、諸聲聞眾圍繞說法。又見此娑婆世界，其地琉璃，坦然平正，閻浮檀金以界八道，寶樹行列，諸臺樓觀皆悉寶成，其菩薩眾咸處其中。若有能如是觀者，當知是為深信解相。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-dật-đa! Nhược hữu văn Phật thọ mạng trường viễn, giải kỳ ngôn thú, thị nhân sở đắc công đức vô hữu hạn lượng, năng khởi Như Lai vô thượng chi tuệ. Hà huống quảng văn thị kinh, nhược giáo nhân văn, nhược tự trì, nhược giáo nhân trì, nhược tự thư, nhược giáo nhân thư, nhược dĩ hoa, hương, anh lạc, tràng phan, tăng cái, hương du, tô đăng, cúng dưỡng kinh quyển, thị nhân công đức vô lượng vô biên, năng sinh nhất thiết chủng trí. A-dật-đa! Nhược thiện nam tử, thiện nữ nhân, văn ngã thuyết thọ mạng trường viễn, thâm tâm tín giải, tắc vi kiến Phật thường tại kỳ xà quật sơn, cộng đại Bồ-tát, chư Thanh văn chúng vi nhiễu thuyết pháp. Hựu kiến thử Ta-bà thế giới, kỳ địa lưu ly, thản nhiên bình chính, Diêm-phù đàn kim dĩ giới bát đạo, bảo thụ hành liệt, chư đài lâu quán giai tất bảo thành, kỳ Bồ-tát chúng hàm xứ kỳ trung. Nhược hữu năng như thị quán giả, đương tri thị vi thâm tín giải tướng.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Nếu người cầu huệ Phật.<br>Trong tám nươi muôn ức<br>na do tha kiếp số<br>Tu năm Ba la mật<br>Ở trong các kiếp đó<br>Bố thí cúng dàng Phật<br>Và Duyên giác đệ tử<br>Cùng các chúng Bồ tát,<br>Đồ uống ăn báu lạ<br>Thượng phục và đồ nằm<br>Chiên đàn dựng tinh xá<br>Dùng vườn rừng trang nghiêm<br>Bố thí như thế thảy<br>Các món đều vi diệu<br>Hết các kiếp số này<br>Để hồi hướng Phật đạo,<br>Nếu lại gìn cấm giớI<br>Thanh tịnh không thiếu sót<br>Cầu nơi đạo vô thượng<br>Được các Phật khen ngợI<br>Nếu lại tu nhẫn nhục<br>Trụ nơi chỗ điều nhu<br>Dầu các ác đến hại<br>Tâm đó chẳng khuynh động<br>Các người có được pháp<br>Cưu lòng tăng thượng mạn<br>Bị bọn này khinh não<br>Như thế đều nhẫn được<br>Hoặc lại siêng tinh tấn<br>Chí niệm thường bền vững<br>Trong vô lượng ức kiếp<br>Một lòng chẳng trể thôi.<br>Lại trong vô số kiếp<br>Trụ nơi chỗ vắng vẻ<br>Hoặc ngồi hoặc kinh hành<br>Trừ ngủ thường nhiếp tâm<br>Do các nhân duyên đó<br>Hay sanh các thuyền định,<br>Tám mươi ức muôn kiếp<br>An trụ tâm chẳng loạn<br>Đem phước thiền định đó<br>Nguyện cầu đạo vô thượng<br>Ta được nhất thiết trí<br>Tận ngằn các thuyền định<br>Người đó trong trăm nghìn<br>Muôn ức kiếp số lâu<br>Tu các công đức này<br>Như trên đã nói rõ.<br>Có thiện nam, tín nữ.<br>Nghe ta nói thọ mệnh<br>Nhẫn đến một niềm tin<br>Phước đã hơn phước kia<br>Nếu người trọn không có<br>Tất cả các nghi hối<br>Thân tâm giây lát tin<br>Phước đó nhiều như thế.<br>Nếu có các Bồ tát<br>Vô lượng kiếp hành đạo<br>Nghe ta nói thọ mệnh<br>Đây thời tin nhận được<br>Các hàng người như thế<br>Đỉnh thụ kinh điển này<br>Nguyện ta thuở vị lai<br>Sống lâu độ chúng sanh<br>Như Thế Tôn ngày nay<br>Vua trong các họ Thích<br>Đạo tràng rền tiếng lớn<br>Nói pháp không sợ sệt<br>Chúng ta đời vị lai<br>Được mọi người tôn kính<br>Lúc ngồi nơi đạo tràng<br>Nói thọ mệnh cũng thế,<br>Nếu có người thâm tâm<br>Trong sạch mà ngay thực<br>Học rộng hay tổng trì<br>Tùy nghĩa giải lời Phật<br>Những người như thế đó<br>Nơi đây không có nghi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: người suốt vô số kiếp bố thí đồ quý, giữ giới thanh tịnh, nhẫn chịu kẻ ác và kẻ tăng thượng mạn, tinh tấn không trễ, ở nơi vắng tu thiền định không loạn, phước ấy vẫn không bằng người nghe Phật nói thọ mạng mà sinh một niệm tin, không chút nghi hối. Bồ Tát hành đạo lâu thì tin nhận được, nguyện đời sau cũng sống lâu độ chúng sinh như Thế Tôn; người tâm trong sạch ngay thật, học rộng tổng trì thì không nghi điều này.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Lại A Dật Đa! Nếu có người nghe nói Đức Phật thọ mệnh dài lâu, hiểu ý thú của lời nói đó, người này được công đức không có hạn lượng, có thể sanh huệ vô thượng của Như Lai. Huống là người rộng nghe kinh này, hoặc bảo người nghe, hoặc tự chép, hoặc bảo người chép, hoặc đem hoa hương, chuỗi ngọc, tràng phan, lọng nhiễu, dầu thơm, đèn nến cúng dàng quyển kinh, công đức của người này vô lượng vô biên có thể sanh nhất thiết chủng trí.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Ai nghe Phật thọ mạng lâu dài mà hiểu ý thú lời ấy thì được công đức vô hạn, sinh được tuệ vô thượng của Như Lai. Huống là người rộng nghe kinh, bảo người nghe, tự chép, bảo người chép, dùng hoa hương, phan lọng, đèn dầu cúng dường quyển kinh; công đức ấy vô lượng, có thể sinh Nhất thiết chủng trí.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">A Dật Đa! Nếu Thiện nam tử, Thiện nữ nhân nghe ta nói thọ mệnh dài lâu sanh lòng tin hiểu chắc, thời chánh là thấy Đức Phật thường ở núi Kỳ Xà Quật, cùng chúng Bồ tát lớn và hàng Thanh văn vây quanh nói pháp.</p>
 <p class="viet">Lại thấy cõi Ta Bà này đất bằng lưu ly ngang liền bằng phẳng, dây vàng Diêm phù đàn để ngăn tám nẻo đường, cây báu bày hàng, các đài lầu nhà thảy đều các thú báu hợp thành, chúng Bồ tát đều ở trong đó. Nếu có người tưởng quán được như thế, phải biết đó là tướng tin hiểu sâu chắc.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 45b11-b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-17-phan-biet-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
 
-"Thấy Phật thường ở núi Kỳ-xà-quật" là thấy điều gì? Đọc cùng phẩm 16, Phật "thường trụ" ở đây là Pháp thân - sự thật mà Phật đã chứng - chứ không phải một nhân vật đứng mãi trên đỉnh núi. Kinh Pali có câu nổi tiếng Phật nói với tỳ-kheo Vakkali: "Ai thấy Pháp là thấy Ta, ai thấy Ta là thấy Pháp" (SN 22.87). Cõi Ta-bà hiện ra bằng lưu ly cũng vậy: cùng một thế giới, tâm tin hiểu sâu thì thấy chỗ mình đứng chính là nơi tu đạo.
+Người tin hiểu chắc chắn về thọ mạng lâu dài thì thấy Đức Phật thường ở núi Kỳ Xà Quật nói pháp giữa Bồ Tát và Thanh văn; thấy cõi Ta Bà đất lưu ly bằng phẳng, dây vàng ngăn tám đường, cây báu, lầu đài bằng báu, Bồ Tát ở trong đó. Quán được như thế là tướng tin hiểu sâu chắc.
 
-## Người hành trì là tháp sống
+### Đoạn 11
 
-<div class="kinh"><div class="kinh-head">Không cần xây tháp - T262 phẩm 17 - T262 phẩm 17</div><div class="kinh-body">
-<p class="han">又復如來滅後，若聞是經而不毀呰，起隨喜心，當知已為深信解相，何況讀誦、受持之者，斯人則為頂戴如來。阿逸多！是善男子、善女人，不須為我復起塔寺，及作僧坊、以四事供養眾僧。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hựu phục Như Lai diệt hậu, nhược văn thị kinh nhi bất hủy tử, khởi tùy hỷ tâm, đương tri dĩ vi thâm tín giải tướng, hà huống độc tụng, thọ trì chi giả, tư nhân tắc vi đỉnh đái Như Lai. A-dật-đa! Thị thiện nam tử, thiện nữ nhân, bất tu vi ngã phục khởi tháp tự, cập tác tăng phường, dĩ tứ sự cúng dưỡng chúng tăng.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
 <p class="viet">Và lại sau Đức Như Lai diệt độ, nếu có người nghe kinh này mà không chê bai, sanh lòng tùy hỷ phải biết đó đã là tướng tin hiểu sâu chắc, huống là người đọc, tụng, thụ trì kinh này, người này thời là kẻ đầu đội Đức Như Lai.</p>
-<p class="viet">A Dật Đa! Thiện nam tử cùng Thiện nữ nhân đó chẳng cần lại vì ta mà dựng chùa tháp, và cất Tăng phường dùng bốn sự cúng dàng để cúng dàng chúng Tăng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 45b22-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-17-phan-biet-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu "chẳng cần vì ta mà dựng chùa tháp" thật táo bạo trong một nền văn hóa chuộng xây tháp. Người thọ trì, đọc tụng kinh đã là dựng tháp, cúng dường Tăng. Kinh Đại Bát Niết-bàn Pali (DN 16) có ý rất gần: khi hoa trời rơi trên thân Phật nằm giữa hai cây Sa-la, Ngài dạy rằng đó chưa phải cách tôn kính cao nhất; người sống đúng theo Pháp mới là người cung kính Như Lai bằng sự cúng dường tối thượng. Thừa tự Pháp chứ đừng thừa tự tài vật ([MN 3](/blog/mn3-kinh-thua-tu-phap-dhammadayada/)).
+Sau khi Như Lai diệt độ, nghe kinh này mà không chê bai, sinh lòng tùy hỷ đã là tướng tin hiểu sâu chắc; huống là người đọc tụng thọ trì, người ấy là đầu đội Như Lai.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">A Dật Đa! Thiện nam tử cùng Thiện nữ nhân đó chẳng cần lại vì ta mà dựng chùa tháp, và cất Tăng phường dùng bốn sự cúng dàng để cúng dàng chúng Tăng.</p>
+<p class="viet">Vì sao? Vì Thiện nam tử, Thiện nữ nhân đó thụ trì, đọc tụng kinh điển này thời là đã dựng tháp tạo lập Tăng phường cúng dàng chúng tăng, thời là đem xá lợi của Phật dựng tháp bảy báu cao rộng nhỏ lần lên đến trời Phạm Thiên, treo các phan lọng và các linh báu, hoa, hương, chuỗi ngọc, hương bột, hương xoa, hương đốt, các trống, kỹ nhạc, ống tiêu, ống địch, không hầu các thứ múa chơi, dùng tiếng giọng tốt ca ngâm khen ngợi, thời là ở trong vô lượng nghìn muôn ức kiếp đã làm việc cúng dàng đó rồi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Người thọ trì, đọc tụng kinh này không cần dựng chùa tháp, lập Tăng phường, cúng bốn sự cho Tăng; vì việc thọ trì ấy đã là dựng tháp bảy báu thờ xá lợi cao đến Phạm Thiên, treo phan lọng, cúng hoa hương kỹ nhạc, ca ngâm khen ngợi suốt vô lượng kiếp.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">A Dật Đa! Nếu sau khi ta diệt độ, nghe kinh điển này, có người hay thụ trì, hoặc tự chép hoặc bảo người chép, đó là dựng lập Tăng phường, dùng gỗ chiên đàn đỏ làm các cung điện nhà cửa ba mươi hai sở, cao bằng tám cây đa la, cao rộng nghiêm đẹp, trăm nghìn Tỳ kheo ở nơi trong đó. Vườn, rừng, ao tắm, chỗ kinh hành, hang ngồi thuyền, y phục đồ uống ăn, giường nệm, thuốc thang tất cả đồ vui dẫy đầy trong đó, Tăng phường có ngần ấy trăm nghìn muôn ức nhà gác như thế, số đó nhiều vô lượng, dùng để hiện tiền cúng dàng nơi ta và Tỳ kheo tăng.</p>
+<p class="viet">Cho nên ta nói: Sau khi Như Lai diệt độ nếu có người thụ trì, đọc tụng, vì người khác nói. Hoặc mình chép hoặc bảo người chép, cúng dàng kinh quyển thời chẳng cần lại dựng chùa tháp và tạo lập Tăng phường cúng dàng chúng Tăng. Huống lại có người hay thụ trì kinh này mà gồm tu hành, bố thí, trì giới, nhẫn nhục, tinh tấn, nhất tâm, trí huệ, công đức của người đây rất thù thắng vô lượng vô biên.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau khi Phật diệt độ, ai thọ trì, tự chép hay bảo người chép kinh này thì như đã dựng Tăng phường bằng gỗ chiên đàn đỏ, ba mươi hai tòa cao tám cây Đa la, đầy đủ vườn rừng, ao tắm, chỗ kinh hành, hang ngồi thiền, y phục, ăn uống, thuốc thang, để hiện tiền cúng dường Đức Phật và Tăng. Huống là người thọ trì kinh lại kiêm tu bố thí, trì giới, nhẫn nhục, tinh tấn, nhất tâm, trí tuệ, công đức thù thắng vô lượng.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">Thí như hư không, đông, tây, nam, bắc, bốn phía trên, dưới vô lượng vô biên, công đức của người đó cũng lại như thế vô lượng vô biên mau đến bậc nhất thiết chủng trí. Nếu có người đọc tụng thụ trì kinh này vì người khác nói, hoặc tự chép, hoặc bảo người chép, lại có thể dựng tháp cùng tạo lập Tăng phường cúng dàng khen ngợi chúng Thanh văn tăng, cũng dùng trăm nghìn muôn pháp ngợi khen mà ngợi khen công đức của Bồ tát.</p>
+<p class="viet">Lại vì người khác dùng các món nhân duyên theo nghĩa giải nói kinh Pháp Hoa này, lại có thể thanh tịnh trì giới cùng người nhu hòa mà chung cùng ở, nhẫn nhục không sân, chí niệm bền vững, thường quý ngồi thuyền được các món định sâu, tinh tấn mạnh mẽ nhiếp các pháp lành, căn lành trí sáng, giỏi gạn hỏi đáp.</p>
+<p class="viet">A Dật Đa! Nếu sau khi ta diệt độ các Thiện nam tử, Thiện nữ nhân thụ trì, đọc tụng kinh điển này lại có các công đức lành như thế, phải biết người đó đã đến đạo tràng gần Vô thượng Chánh đẳng Chánh giác ngồi dưới gốc đạo thụ.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Công đức ấy vô biên như hư không mười phương, mau đến Nhất thiết chủng trí. Người đọc tụng, thọ trì, nói cho người, biên chép, lại dựng tháp, lập Tăng phường, khen ngợi Thanh văn và Bồ Tát, giải nói kinh theo nghĩa, giữ giới thanh tịnh, sống với người nhu hòa, nhẫn không sân, thường ngồi thiền, tinh tấn, trí sáng khéo hỏi đáp; nên biết người ấy đã đến đạo tràng, gần Vô thượng Bồ đề, ngồi dưới cây đạo.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">A Dật Đa! Chỗ của Thiện nam tử cùng Thiện nữ nhân đó hoặc ngồi, hoặc đứng, hoặc đi, trong đó bèn nên xây tháp, tất cả trời người đều phải cúng dàng như tháp của Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Chỗ người ấy ngồi, đứng, đi đều nên dựng tháp; tất cả trời người phải cúng dường như tháp của Phật.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 17</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Sau khi ta diệt độ<br>Hay phụng trì kinh này<br>Người đó phúc vô lượng<br>Như trên đã nói rõ.<br>Đó thời là đầy đủ<br>Tất cả các cúng dàng<br>Dùng xá lợi xây tháp<br>Bảy báu để trang nghiêm.<br>Chùa chiền rất cao rộng<br>Nhỏ lần đến Phạm Thiên<br>Linh báu nghìn muôn ức<br>Gió động vang tiếng mầu,<br>Lại trong vô lượng kiếp<br>Mà cúng dàng tháp đó<br>Hoa hương, các chuỗi ngọc<br>Thiên y, các kỹ nhạc<br>Thắp đèn dầu nến thơm<br>Quanh khắp thường soi sáng,<br>Lúc đời ác mạt pháp<br>Người hay trì kinh này<br>Thời là đã đầy đủ<br>Các cúng dàng như trên.<br>Nếu hay trì kinh này<br>Thời như Phật hiện tại<br>Dùng ngưu đầu chiên đàn<br>Dựng Tăng phường cúng dàng<br>Nhà ba mươi hai sở<br>Cao tám cây Đa la<br>Đồ ngon y phục tốt<br>Giường nằm đều đầy đủ.<br>Trăm nghìn chúng nương ở<br>Vườn rừng các ao tắm<br>Chỗ kinh hành, ngồi thuyền<br>Các món đều nghiêm tốt.<br>Nếu có lòng tín hiểu<br>Thụ trì, đọc tụng biên<br>Nếu lại bảo người biên<br>Và cúng dàng kinh quyển.<br>Rải hoa hương, hương bột<br>Dùng tu mạn, chiêm bặc<br>A đề, Mục đa dà<br>Ướp dầu thường đốt đó<br>Người cúng dàng như thế<br>Được công đức vô lượng<br>Như hư không vô biên<br>Phước đó cũng như thế.<br>Huống lại trì kinh này<br>Gồm bố thí trì giới,<br>Nhẫn nhục ưa thuyền định<br>Chẳng sân, chẳng ác khẩu<br>Cung kính nơi tháp miếu<br>Khiêm hạ các Tỳ kheo<br>Xa lìa tâm tự cao<br>Thường nghĩ suy trí huệ,<br>Có gạn hỏi chẳng sân<br>Tùy thuận vì giải nói<br>Nếu làm được hạnh đó<br>Công đức chẳng lường được.<br>Nếu thấy Pháp sư này<br>Nên công đức như thế<br>Phải dùng hoa trời rải<br>Áo trời trùm thân kia<br>Đầu mặt tiếp chân lạy<br>Sanh lòng tưởng như Phật,<br>Lại nên nghĩ thế này:<br>Chẳng lâu đến đạo thụ<br>Được vô lậu vô vi<br>Rộng lợi các người trời<br>Chỗ trụ chỉ của kia<br>Kinh hành hoặc ngồi nằm<br>Nhẫn đến nói một kệ<br>Trong đây nên xây tháp<br>Trang nghiêm cho tốt đẹp<br>Các món đem cúng dàng,<br>Phật tử ở chỗ này<br>Thời là Phật thụ dụng<br>Thường ở nơi trong đó<br>Kinh hành và ngồi nằm.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 17; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: sau khi Phật diệt độ, người phụng trì kinh này trong đời ác mạt pháp là đã đầy đủ mọi cúng dường: dựng tháp bảy báu, cúng dường vô lượng kiếp, lập Tăng phường chiên đàn. Huống là kiêm bố thí, trì giới, nhẫn nhục, thiền định, không sân, khiêm hạ, xa tâm tự cao. Thấy vị Pháp sư ấy nên rải hoa, lấy áo trời trùm thân, lạy như lạy Phật, nghĩ người ấy chẳng lâu sẽ đến cây đạo; chỗ người ấy ở, cho đến nói một kệ, nên dựng tháp cúng dường, vì đó là chỗ Phật thọ dụng.
 
 ## Ý nghĩa
 

@@ -22,49 +22,160 @@ index: false
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Một câu, một niệm tùy hỷ
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Tùy hỷ một câu - T262 phẩm 10</div><div class="kinh-body">
-<p class="han">佛告藥王：又如來滅度之後，若有人聞妙法華經，乃至一偈一句，一念隨喜者，我亦與授阿耨多羅三藐三菩提記。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo dược vương: Hựu Như Lai diệt độ chi hậu, nhược hữu nhân văn diệu Pháp-Hoa kinh, nãi chí nhất kệ nhất cú, nhất niệm tùy hỷ giả, ngã diệc dữ thụ A-nậu-đa-la Tam-miệu Tam-bồ-đề ký.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Đức Thế Tôn nhân nói với Dược Vương Bồ tát để bảo tám muôn Đại sĩ rằng:</p>
+<p class="viet">Dược Vương! Trong đại chúng đây vô lượng hàng chư trời, rồng vương, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn cùng phi nhơn, và Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di, hạng cầu Thanh văn, hạng cầu Bích chi Phật, hạng cầu Phật đạo, các loại như thế đều ở trước Phật nghe kinh Diệu Pháp Liên Hoa một bài kệ một câu nhẫn đến một niệm tùy hỷ đó, ta đều thọ ký cho sẽ được Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Qua Bồ Tát Dược Vương, Đức Thế Tôn bảo tám muôn Đại sĩ: tất cả đại chúng trước Phật, dù là trời, rồng, tám bộ, bốn chúng hay người cầu Thanh văn, Bích chi Phật, Phật đạo, hễ nghe kinh Diệu Pháp Liên Hoa một kệ một câu, cho đến một niệm tùy hỷ, Ngài đều thọ ký sẽ thành Vô thượng Chánh đẳng Chánh giác.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
 <p class="viet">Phật bảo Dược Vương:</p>
 <p class="viet">Lại sau khi Đức Như Lai diệt độ, nếu có người nghe kinh Diệu Pháp Liên Hoa, nhẫn đến một câu niệm tùy hỷ đó, ta cũng thọ ký đạo Vô thượng Chánh đẳng Chánh giác cho.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 30c07-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<p class="viet">Nếu lại có người thọ trì, đọc tụng, giải nói, biên chép kinh Diệu Pháp Liên Hoa, nhẫn đến một bài kệ, đối kinh điển này cung kính xem như Phật. Các thứ cúng dường, hoa, hương, chuỗi ngọc hương bột, hương xoa, hương đốt, lọng lụa, tràng phan, y phục, kỹ nhạc, nhẫn đến chấp tay cung kính.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
 
-Lời hứa này rất rộng: chỉ một niệm tùy hỷ với một câu kinh cũng là hạt giống. Cách đọc theo hướng tu tập là: một câu Pháp được nghe đúng lúc, được vui mừng đón nhận, có thể thay đổi cả hướng đi của một đời người - như vị du sĩ Tôn giả Sāriputta nghe bốn câu kệ về [duyên khởi](/tra-cuu/duyen-khoi/) từ Tôn giả Assaji mà mở mắt Pháp. Điều quan trọng không phải con số "một câu", mà là tâm thật sự đón nhận.
+Sau khi Như Lai diệt độ, ai nghe kinh này dù chỉ một câu mà một niệm tùy hỷ, Ngài cũng thọ ký như vậy. Huống chi người thọ trì, đọc tụng, giải nói, biên chép dù một bài kệ, kính kinh như kính Phật, dùng hoa hương, phan lọng, kỹ nhạc cúng dường, cho đến chắp tay cung kính.
 
-## Đào giếng nơi gò cao
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Thí dụ đào giếng - T262 phẩm 10</div><div class="kinh-body">
-<p class="han">藥王！譬如有人渴乏須水，於彼高原穿鑿求之，猶見乾土，知水尚遠；施功不已，轉見濕土，遂漸至泥，其心決定、知水必近。菩薩亦復如是，若未聞、未解、未能修習是法華經者，當知是人去阿耨多羅三藐三菩提尚遠；若得聞解、思惟、修習，必知得近阿耨多羅三藐三菩提。所以者何？一切菩薩阿耨多羅三藐三菩提，皆屬此經——此經開方便門，示真實相。是法華經藏，深固幽遠，無人能到，今佛教化成就菩薩而為開示。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dược vương! Thí như hữu nhân khát phạp tu thủy, ư bỉ cao nguyên xuyên tạc cầu chi, do kiến can thổ, tri thủy thượng viễn; thí công bất dĩ, chuyển kiến thấp thổ, toại tiệm chí nê, kỳ tâm quyết định, tri thủy tất cận. Bồ-tát diệc phục như thị, nhược vị văn, vị giải, vị năng tu tập thị Pháp-Hoa kinh giả, đương tri thị nhân khứ A-nậu-đa-la Tam-miệu Tam-bồ-đề thượng viễn; nhược đắc văn giải, tư duy, tu tập, tất tri đắc cận A-nậu-đa-la Tam-miệu Tam-bồ-đề. Sở dĩ giả hà? Nhất thiết Bồ-tát A-nậu-đa-la Tam-miệu Tam-bồ-đề, giai thuộc thử kinh: thử kinh khai phương tiện môn, thị chân thật tướng. Thị Pháp-Hoa kinh tàng, thâm cố u viễn, vô nhân năng đáo, kim Phật giáo hóa thành tựu Bồ-tát nhi vị khai thị.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương nên biết! Các người trên đó đã từng cúng dường mười muôn ức Phật, ở chỗ các Đức Phật thành tựu chí nguyện lớn vì thương xót chúng sanh mà sanh vào nhân gian.</p>
+<p class="viet">Dược Vương! Nếu có người hỏi những chúng sanh nào ở đời vị lai sẽ được làm Phật? Nên chỉ các người trên đó ở đời vị lai ắt được làm Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Những người ấy đã từng cúng dường mười muôn ức Phật, thành tựu chí nguyện lớn, vì thương chúng sinh mà sinh vào nhân gian. Nếu có ai hỏi chúng sinh nào đời vị lai sẽ thành Phật, nên chỉ những người ấy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Vì sao? Nếu có gã thiện nam, người thiện nữ nào ở nơi kinh Pháp Hoa nhẫn đến một câu, thọ trì, đọc tụng, giải nói biên chép. Các thứ cúng dường kinh quyển, hoa, hương, chuỗi ngọc, hương bột, hương xoa, hương đốt lọng lụa, tràng phan, y phục, kỹ nhạc chấp tay cung kính. Người đó tất cả trong đời đều nên chiêm ngưỡng sùng phụng. Nên đem đồ cúng dường Như Lai mà cúng đó.</p>
+<p class="viet">Phải biết người đó là Bồ tát lớn thành xong đạo Vô thượng Chánh đẳng Chánh giác, vì thương xót chúng sanh mà nguyện sanh trong đời để rộng nói phân biệt kinh Diệu Pháp Liên Hoa, huống lại người trọn hay thọ trì và các thứ cúng dường.</p>
+<p class="viet">Dược Vương nên biết! Người đó tự bỏ nghiệp báo thanh tịnh sau khi ta diệt độ vì thương chúng sanh mà sanh nơi đời ác, rộng nói kinh này. Nếu người thiện nam, người thiện nữ đó, sau khi ta diệt độ có thể riêng vì một người nói kinh Pháp Hoa, nhẫn đến một câu, phải biết người đó là sứ của Như Lai, Đức Như Lai sai làm việc của Như Lai, huống là ở trong đại chúng rộng vì người nói.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Người thọ trì, đọc tụng, giải nói, biên chép, cúng dường kinh Pháp Hoa dù một câu thì cả thế gian nên chiêm ngưỡng, dùng đồ cúng Như Lai mà cúng dường; đó là Bồ Tát lớn đã thành đạo, vì thương chúng sinh mà nguyện sinh trong đời ác để rộng nói kinh. Sau khi Phật diệt độ, ai vì dù một người nói kinh Pháp Hoa, dù một câu, là sứ giả của Như Lai, được Như Lai sai làm việc Như Lai; huống là nói rộng giữa đại chúng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương! Nếu có người ác dùng tâm không lành ở trong một kiếp hiện ở trước Phật thường chê mắng Phật, tội đó còn nhẹ. Nếu có người dùng một lời dữ chê mắng người tại gia hay xuất gia đọc tụng kinh Pháp Hoa, tội đây rất nặng.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Kẻ ác trong một kiếp thường chê mắng Phật ngay trước mặt, tội còn nhẹ; nhưng dùng một lời dữ chê mắng người tại gia hay xuất gia đọc tụng kinh Pháp Hoa thì tội rất nặng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương! Có người đọc tụng kinh Pháp Hoa, phải biết người đó dùng đức trang nghiêm của Phật tự trang nghiêm mình, thời được Như Lai dùng vai mang vác. Người đó đến đâu, mọi người nên hướng theo làm lễ, một lòng chắp tay cung kính cúng dường, tôn trọng, ngợi khen: hoa, hương, chuỗi ngọc, hương bột, hương xoa, hương đốt, lọng nhiễu, tràng phan, y phục, đồ cúng bậc thượng của trong loài người mà đem cúng dường cho người đó, nên cầm hoa báu trời mà rải cúng đó, nên đem đống báu trên trời dâng cho đó.</p>
+<p class="viet">Vì sao? Người đó hoan hỷ nói pháp, giây lát nghe pháp liền được rốt ráo Vô thượng Chánh đẳng Chánh giác vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Người đọc tụng kinh Pháp Hoa là dùng đức trang nghiêm của Phật mà trang nghiêm mình, được Như Lai mang trên vai. Người ấy đến đâu, mọi người nên hướng về lễ kính, cúng dường bằng đồ cúng thượng hạng của cõi người và báu trời; vì người ấy hoan hỷ nói pháp, nghe giây lát liền được rốt ráo Vô thượng Bồ đề.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Nếu muốn trụ Phật đạo<br>Thành tựu trí tự nhiên<br>Thường phải siêng cúng dường<br>Người thọ trì Pháp Hoa.<br>Có ai muốn mau được<br>Nhứt thiết chủng trí huệ<br>Nên thọ trì kinh này<br>Và cúng dường người trì.<br>Nếu người hay thọ trì<br>Kinh Diệu Pháp Liên Hoa<br>Nên biết là sứ Phật<br>Thương nhớ các chúng sanh<br>Những người hay thọ trì<br>Kinh Diệu Pháp Liên Hoa<br>Xa bỏ cõi thanh tịnh<br>Thương chúng nên sanh đây<br>Phải biết người như thế<br>Chỗ muốn sanh tự tại<br>Ở nơi đời ác này<br>Rộng nói pháp vô thượng,<br>Nên đem hoa, hương trời<br>Và y phục, báu trời<br>Đống báu tốt trên trời<br>Cúng dường người nói pháp<br>Đời ác, sau ta diệt<br>Người hay trì kinh này<br>Phải chấp tay lễ kính<br>Như cúng dường Thế Tôn,<br>Đồ ngon ngọt bậc thượng<br>Và các món y phục<br>Cúng dường Phật tử đó<br>Mong được giây lát nghe.<br>Nếu người ở đời sau<br>Hay thọ trì kinh này<br>Ta khiến ở trong người<br>Làm việc của Như Lai.<br>Nếu ở trong một kiếp<br>Thường ôm lòng chẳng lành<br>Đỏ mặt mà mắng Phật<br>Mắc vô lượng tội nặng<br>Có người đọc tụng trì<br>Kinh Diệu Pháp Hoa này<br>Giây lát dùng lời mắng<br>Tội đây còn hơn kia.<br>Có người cầu Phật đạo<br>Mà ở trong một kiếp<br>Chấp tay ở trước ta<br>Dùng vô số kệ khen<br>Do vì khen Phật vậy<br>Được vô lượng công đức.<br>Khen ngợi người trì kinh<br>Phước đây lại hơn kia.<br>Trong tám mươi ức kiếp<br>Dùng sắc thanh tối diệu<br>Và cùng hương, vị, xúc<br>Cúng dường người trì kinh<br>Cúng dường như thế rồi<br>Mà được chốc lát nghe<br>Thời nên tự mừng vui<br>Nay ta được lợi lớn<br>Dược Vương! Nay bảo ông<br>Các kinh của ta nói<br>Mà ở trong kinh đó<br>Pháp Hoa tột thứ nhất.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: muốn trụ Phật đạo, mau được Nhất thiết chủng trí thì nên thọ trì kinh này và cúng dường người trì kinh, vì đó là sứ của Phật, bỏ cõi thanh tịnh mà sinh vào đời ác vì thương chúng sinh. Mắng người trì kinh giây lát tội nặng hơn mắng Phật suốt một kiếp; khen người trì kinh phước hơn khen Phật suốt một kiếp. Trong các kinh Phật nói, Pháp Hoa là bậc nhất.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Phật lại bảo Ngài Dược Vương Đại Bồ tát:</p>
+<p class="viet">Kinh điển của ta nói nhiều vô lượng nghìn muôn ức, đã nói, hiện nói, sẽ nói, mà ở trong đó kinh Pháp Hoa rất là khó tin khó hiểu. Dược Vương kinh này là tạng bí yếu của các Đức Phật, chẳng có thể chia bủa vọng trao cho người. Kinh đây là của các Đức Phật giữ gìn từ xưa đến nay chưa từng bày nói, mà chính kinh này khi Như Lai đương hiện tại còn nhiều kẻ oán ghét, huống là sau lúc Phật diệt độ.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy Dược Vương: trong vô lượng kinh Ngài đã nói, đang nói và sẽ nói, kinh Pháp Hoa khó tin khó hiểu nhất. Đây là tạng bí yếu của chư Phật, không thể trao bừa cho người, chư Phật giữ gìn từ xưa chưa từng bày nói; ngay khi Như Lai còn tại thế còn nhiều người oán ghét, huống là sau khi diệt độ.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương nên biết! Sau khi Như Lai diệt độ, người nào có thể biên chép, thọ trì, đọc tụng, cúng dường vì người khác mà nói, thời được Như Lai lấy y trùm đó, lại được các căn lành, phải biết người đó cùng Như Lai ở chung, được Đức Như Lai lấy tay xoa đầu.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau khi Như Lai diệt độ, ai biên chép, thọ trì, đọc tụng, cúng dường và vì người nói kinh này thì được Như Lai lấy y trùm cho, được các căn lành, ở chung với Như Lai và được Như Lai xoa đầu.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương! Nơi nơi, chổ chổ, hoặc nói, hoặc đọc, hoặc tụng, hoặc chép, hoặc chỗ có quyển kinh này đều nên dựng tháp bằng bảy thứ báu cho tột cao rộng đẹp đẽ, chẳng cần để xá lợi.</p>
+<p class="viet">Vì sao? Vì trong đó đã có toàn thân của Đức Như Lai rồi. Tháp đó nên dùng tất cả hoa, hương, chuỗi ngọc, lọng lụa, tràng phan, kỹ nhạc, ca tụng, để cúng dường cung kính tôn trọng ngợi khen. Nếu có người thấy được pháp này mà lễ lạy cúng dường, phải biết những người đó đều gần đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Bất cứ chỗ nào nói, đọc, tụng, chép hay có quyển kinh này đều nên dựng tháp bảy báu cao rộng, không cần để xá lợi, vì trong đó đã có toàn thân Như Lai. Ai thấy tháp ấy mà lễ lạy cúng dường thì đều gần đạo Vô thượng Bồ đề.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương! Có rất nhiều người tại gia làm đạo Bồ tát, nếu chẳng có thể thấy nghe, đọc tụng, biên chép thọ trì, cúng dường được kinh Pháp Hoa này, phải biết người đó chưa khéo tu đạo Bồ tát. Nếu có người được nghe kinh điển này, mới là khéo tu đạo Bồ tát. Có chúng sanh nào cầu Phật đạo hoặc thấy hoặc nghe kinh Pháp Hoa này, nghe xong tin hiểu thọ trì, nên biết người đó được gần đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Người tại gia hay xuất gia tu đạo Bồ Tát mà không thể thấy, nghe, đọc tụng, biên chép, thọ trì, cúng dường kinh Pháp Hoa là chưa khéo tu đạo Bồ Tát; được nghe kinh này mới là khéo tu. Ai cầu Phật đạo mà thấy nghe kinh này, tin hiểu thọ trì, thì gần Vô thượng Bồ đề.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
 <p class="viet">Dược Vương! Thí như có người khát tìm nước ở nơi gò cao kia xoi đào tìm đó, vẫn thấy đất khô biết rằng nước còn xa, ra công đào không thôi, lần thấy đất ướt rồi thấy đến bùn, tâm người đó quyết chắc biết rằng nước ắt gần.</p>
 <p class="viet">Bồ tát cũng lại như thế, nếu chưa nghe chưa hiểu chưa có thể tu tập kinh Pháp Hoa này, phải biết người đó cách đạo Vô thượng Chánh đẳng Chánh giác còn xa.</p>
 <p class="viet">Nếu được nghe hiểu suy gẫm tu tập kinh này, thời chắc biết được gần Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Ví dụ người khát đào giếng trên gò cao: còn thấy đất khô thì biết nước còn xa, gặp đất ướt rồi bùn thì biết nước gần. Bồ Tát chưa nghe, chưa hiểu, chưa tu kinh Pháp Hoa thì còn xa Vô thượng Bồ đề; nghe hiểu, suy gẫm, tu tập thì biết chắc đã gần.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
 <p class="viet">Vì sao? Vì đạo Vô thượng Chánh đẳng Chánh giác của Bồ tát đều thuộc kinh này, kinh này mở môn phương tiện bày tướng chân thật. Tạng kinh Pháp Hoa này, xa kín nhiệm sâu không có người đến được, nay Phật vì giáo hóa để thành tựu Bồ tát mà chỉ bày cho.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 31c09-c19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
 
-Thí dụ này nói về sự kiên trì và về dấu hiệu tiến bộ. Người đào không thấy nước ngay; họ thấy đất khô, rồi đất ẩm, rồi bùn. Ngồi thiền hay giữ giới cũng vậy: kết quả không đến tức thì, nhưng có những dấu hiệu nhỏ - tâm bớt phản ứng, ít buông lung hơn - cho biết mình đang đi đúng hướng. Kinh Pali có hình ảnh tương tự: người thợ mộc thấy cán rìu mòn dần dù không biết mỗi ngày mòn bao nhiêu, cũng như lậu hoặc mòn dần nhờ tu tập (SN 22.101). Bốn động từ của kinh - **nghe, hiểu, suy gẫm, tu tập** - chính là văn, tư, tu.
+Vì Vô thượng Bồ đề của Bồ Tát đều thuộc kinh này; kinh mở cửa phương tiện, bày tướng chân thật. Tạng kinh này sâu kín không ai đến được, nay Phật vì giáo hóa thành tựu Bồ Tát mà chỉ bày.
 
-## Nhà, áo và tòa Như Lai
+### Đoạn 14
 
-<div class="kinh"><div class="kinh-head">Tam quỹ hoằng kinh - T262 phẩm 10</div><div class="kinh-body">
-<p class="han">藥王！若有善男子、善女人，如來滅後，欲為四眾說是法華經者，云何應說？是善男子、善女人，入如來室，著如來衣，坐如來座，爾乃應為四眾廣說斯經。如來室者，一切眾生中大慈悲心是；如來衣者，柔和忍辱心是；如來座者，一切法空是。安住是中，然後以不懈怠心，為諸菩薩及四眾廣說是法華經。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dược vương! Nhược hữu thiện nam tử, thiện nữ nhân, Như Lai diệt hậu, dục vi tứ chúng thuyết thị Pháp-Hoa kinh giả, vân hà ưng thuyết? Thị thiện nam tử, thiện nữ nhân, nhập Như Lai thất, trước Như Lai y, tọa Như Lai tọa, nhĩ nãi ưng vi tứ chúng quảng thuyết tư kinh. Như Lai thất giả, nhất thiết chúng sinh trung đại từ bi tâm thị; Như Lai y giả, nhu hòa nhẫn nhục tâm thị; Như Lai tọa giả, nhất thiết pháp không thị. An trụ thị trung, nhiên hậu dĩ bất giải đãi tâm, vị chư Bồ-tát cập tứ chúng quảng thuyết thị Pháp-Hoa kinh.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương! Nếu có Bồ tát nghe kinh Pháp Hoa này mà kinh nghi sợ sệt, phải biết đó là Bồ tát mới phát tâm. Nếu hàng Thanh văn nghe kinh này mà kinh nghi sợ sệt, phải biết đó là hàng tăng thượng mạn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát nghe kinh này mà kinh nghi sợ sệt là Bồ Tát mới phát tâm; Thanh văn nghe mà kinh nghi sợ sệt là người tăng thượng mạn.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
 <p class="viet">Dược Vương! Nếu có người thiện nam, người thiện nữ nào, sau khi Đức Như Lai diệt độ muốn vì hàng bốn chúng mà nói kinh Pháp Hoa này thời phải nói cách thế nào? Người thiện nam, thiện nữ đó phải vào nhà Như Lai, mặc y Như Lai, ngồi tòa Như Lai, rồi mới nên vì bốn chúng mà rộng nói kinh này.</p>
 <p class="viet">Nhà Như Lai chính là tâm từ bi lớn đối với trong tất cả chúng sanh, y Như Lai chính là lòng nhu hòa nhẫn nhục, tòa Như Lai chính là nhứt thiết pháp không. An trụ trong đây, sau rồi dùng tâm không biếng trễ vì các Bồ tát và bốn chúng rộng nói kinh Pháp Hoa này.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 31c21-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
 
-Đây là đoạn được trích dẫn nhiều nhất của phẩm, truyền thống gọi là "ba phép tắc hoằng kinh" (<span class="han">弘經三軌</span>):
+Sau khi Như Lai diệt độ, muốn nói kinh Pháp Hoa cho bốn chúng thì phải vào nhà Như Lai, mặc y Như Lai, ngồi tòa Như Lai. Nhà Như Lai là tâm từ bi lớn với tất cả chúng sinh, y Như Lai là lòng nhu hòa nhẫn nhục, tòa Như Lai là tất cả pháp không; an trụ trong đó rồi không biếng trễ mà rộng nói kinh.
 
-- **Nhà Như Lai = tâm [từ bi](/tra-cuu/tu-bi/) lớn.** Nói Pháp mà không vì thương người nghe thì chỉ là phô diễn. Kinh Pali dạy Pháp phải được nói "với tâm từ" (AN 5.159 nêu năm điều người thuyết pháp cần giữ, trong đó có không nói vì lợi lộc và không làm tổn hại ai).
-- **Áo Như Lai = nhu hòa nhẫn nhục.** Người giữ Pháp sẽ gặp chê bai. Thí dụ cái cưa trong [MN 21](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/) đòi hỏi giữ tâm từ ngay cả khi bị kẻ cướp cưa tay chân - một chiếc "áo" không dễ mặc.
-- **Tòa Như Lai = tất cả pháp là không.** Ngồi trên tòa ấy là không chấp vào mình là người giảng, không chấp vào chỗ đứng, danh tiếng. Đây tương ứng với tuệ quán [vô ngã](/tra-cuu/vo-nga/) và [Tiểu kinh Không (MN 121)](/blog/mn121-kinh-tieu-khong-culasunnata/).
+### Đoạn 16
 
-Ba điều này là từ bi, nhẫn nhục và trí tuệ - một bản tóm gọn của toàn bộ đời sống tu tập, không riêng gì người thuyết pháp.
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Dược Vương! Bấy giờ ta ở nước khác sai hàng hóa nhơn làm chúng nhóm nghe pháp của người đó, ta cũng sai hóA Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di nghe người đó nói pháp. Các người biến hóa đó nghe pháp tin nhận thuận theo không hề trái. Nếu người nói pháp ở chổ vắng vẻ, ta liền sai nhiều trời, rồng, quỷ, thần, Càn thát bà, A tu la,… nghe người đó nói pháp. Ta dầu ở nước khác nhưng luôn luôn khiến người nói pháp đó được thấy thân ta. Nếu ở trong kinh này quên mất câu lối, ta lại vì nói cho đó được đầy đủ.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi ấy Đức Phật dù ở nước khác cũng sai người hóa làm thính chúng và hóa bốn chúng đến nghe, tin nhận không trái; nếu người nói pháp ở nơi vắng, Ngài sai trời, rồng, quỷ thần đến nghe. Ngài luôn khiến người nói pháp được thấy thân Ngài, và nếu người ấy quên câu chữ thì Ngài nói lại cho đầy đủ.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Tịnh dịch, phẩm 10</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Muốn bỏ tánh biếng lười<br>Nên phải nghe kinh này<br>Kinh này khó được nghe<br>Người tin nhận cũng khó.<br>Như người khát cần nước<br>Xoi đào nơi gò cao<br>Vẫn thấy đất khô ráo<br>Biết cách nước còn xa<br>Lần thấy đất ướt bùn<br>Quyết chắc biết gần nước<br>Dược Vương! Ông nên biết<br>Các người như thế đó<br>Chẳng nghe kinh Pháp Hoa<br>Cách trí Phật rất xa,<br>Nếu nghe kinh sâu này<br>Quyết rõ pháp Thanh văn<br>Đây là vua các kinh<br>Nghe xong suy gẫm kỹ<br>Phải biết rằng người đó<br>Gần nơi trí huệ Phật.<br>Nếu người nói kinh này<br>Nên vào nhà Như Lai<br>Mặc y của Như Lai<br>Mà ngồi tòa Như Lai<br>Ở trong chúng không sợ<br>Rộng vì người giải nói,<br>Từ bi lớn làm nhà<br>Y nhu hòa nhẫn nhục<br>Các pháp không làm tòa<br>Ở đó vì người nói.<br>Nếu lúc nói kinh này<br>Có người lời ác mắng<br>Dao, gậy, ngói, đá đánh<br>Nhớ Phật nên phải nhịn.<br>Ta trong muôn ức cõi<br>Hiện thân sạch bền chắc<br>Trải vô lượng ức kiếp<br>Vì chúng sanh nói pháp.<br>Sau khi ta diệt độ<br>Nếu hay nói kinh này<br>Ta sai hóa tứ chúng<br>Tỳ kheo, Tỳ kheo ni<br>Và nam, nữ thanh tịnh<br>Cúng dường nơi Pháp sư<br>Dẫn dắt các chúng sanh<br>Nhóm đó khiến nghe pháp.<br>Nếu người muốn làm hại<br>Dao gậy cùng ngói đá<br>Thời khiến người biến hóa<br>Giữ gìn cho người đó<br>Nếu người nói Pháp Hoa<br>Ở riêng nơi vắng vẻ<br>Lặng lẽ không tiếng người<br>Đọc tụng kinh điển này<br>Bấy giờ ta vì hiện<br>Thân thanh tịnh sáng suốt<br>Nếu quên mất chương cú<br>Vì nói khiến thông thuộc.<br>Nếu người đủ đức này<br>Hoặc vì bốn chúng nói<br>Chổ vắng đọc tụng kinh<br>Đều được thấy thân ta<br>Nếu người ở chổ vắng<br>Ta sai trời, Long vương<br>Dạ xoa, quỷ, thần thảy<br>Vì làm chúng nghe pháp.<br>Người đó ưa nói pháp<br>Phân giải không trở ngại<br>Nhờ các Phật hộ niệm<br>Hay khiến đại chúng mừng<br>Nếu ai gần Pháp sư<br>Mau được đạo Bồ tát<br>Thuận theo thầy đó học<br>Được thấy hằng sa Phật.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: muốn bỏ biếng lười nên nghe kinh này; kinh khó được nghe, tin nhận cũng khó. Như người đào giếng, chưa nghe Pháp Hoa thì xa trí Phật, nghe và suy gẫm thì gần. Người nói kinh vào nhà từ bi, mặc y nhẫn nhục, ngồi tòa các pháp không; bị mắng, bị đánh bằng dao gậy ngói đá thì nhớ Phật mà nhẫn. Phật sai hóa nhân hộ trì, hiện thân nơi chỗ vắng, nhắc lại chương cú; ai gần gũi vị Pháp sư ấy, thuận theo học thì mau được đạo Bồ Tát, thấy hằng sa Đức Phật.
 
 ## Ý nghĩa
 

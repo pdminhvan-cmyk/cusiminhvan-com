@@ -22,46 +22,153 @@ Ba lần Đức Phật dặn "phải tin hiểu lời nói chắc thực của N
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Thành Phật từ lâu xa
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Cửu viễn thật thành - T262 phẩm 16</div><div class="kinh-body">
-<p class="han">汝等諦聽，如來祕密神通之力。一切世間天、人及阿修羅，皆謂：今釋迦牟尼佛，出釋氏宮，去伽耶城不遠，坐於道場，得阿耨多羅三藐三菩提。然，善男子！我實成佛已來無量無邊百千萬億那由他劫。譬如五百千萬億那由他阿僧祇三千大千世界，假使有人末為微塵，過於東方五百千萬億那由他阿僧祇國乃下一塵，如是東行，盡是微塵。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng đế thính, Như Lai bí mật thần thông chi lực. Nhất thiết thế gian thiên, nhân cập A-tu-la, giai vị: Kim Thích-ca Mâu-ni Phật, xuất thích thị cung, khứ già da thành bất viễn, tọa ư đạo tràng, đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề. Nhiên, thiện nam tử! Ngã thật thành Phật dĩ lai vô lượng vô biên bách thiên vạn ức na-do-tha kiếp. Thí như ngũ bách thiên vạn ức na-do-tha a-tăng-kỳ tam thiên đại thiên thế giới, giả sử hữu nhân mạt vi vi trần, quá ư Đông phương ngũ bách thiên vạn ức na-do-tha a-tăng-kỳ quốc nãi hạ nhất trần, như thị đông hành, tận thị vi trần.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Phật bảo các Bồ tát và tất cả đại chúng:</p>
+<p class="viet">Các Thiện nam tử! Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>
+<p class="viet">Lại bảo đại chúng:</p>
+<p class="viet">Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>
+<p class="viet">Lại bảo các đại chúng:</p>
+<p class="viet">Các ông phải tin hiểu lời nói chắc thực của Như Lai.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Ba lần Đức Phật bảo đại chúng phải tin hiểu lời nói chắc thật của Như Lai. Lời dặn lặp lại ba lần cho thấy điều sắp nói rất khó tin, cần tâm tin nhận trước khi nghe.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Lúc đó đại chúng Bồ tát, Ngài Di Lặc làm đầu, chắp tay bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Cúi mong nói đó, chúng con sẽ tin nhận lời Phật.</p>
+<p class="viet">Ba phen bạch như thế rồi lại nói:</p>
+<p class="viet">Cúi mong nói đó, chúng con sẽ tin nhận lời Phật.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn biết các vị Bồ tát ba phen thỉnh chẳng thôi, mà bảo đó rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Di Lặc dẫn đầu đại chúng chắp tay, ba lần thưa thỉnh và hứa sẽ tin nhận lời Phật. Thấy các Bồ Tát ba lần thỉnh không thôi, Đức Thế Tôn mới bắt đầu nói.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
 <p class="viet">Các ông lóng nghe! Sức bí mật thần thông của Như Lai, tất cả trong đời, trời, người và A tu la đều cho rằng nay Đức Thích Ca Mâu Ni Phật ra khỏi cung họ Thích, cách thành Già Da chẳng bao xa, ngồi nơi đạo tràng được vô thượng chính đảng chính giác.</p>
 <p class="viet">Nhưng, Thiện nam tử! Thực ta thành Phật nhẫn lại đây, đã vô lượng vô biên trăm nghìn muôn ức na do tha kiếp. Ví như năm trăm nghìn muôn ức na do tha a tăng kỳ cõi Tam thiên Đại thiên, giả sử có người nghiền làm vi trần qua phương đông, cách năm trăm nghìn muôn ức na do tha a tăng kỳ cõi nước, bèn rơi một bụi trần, đi qua phía đông như thế cho đến hết vi trần đó.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 42b08-b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-16-nhu-lai-tho-luong/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<p class="viet">Các Thiện nam tử! Ý ông nghĩ sao? Các thế giới đó có thể suy gẫm so tánh biết được số đó chăng?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kinh này dễ bị hiểu thành một vị Phật bất tử ngự đâu đó để ban phước. Truyền thống chú giải thì đọc khác: "Như Lai" ở đây là chân lý mà Phật chứng ngộ - vốn không sanh không diệt. Kinh Pali nói gần như vậy: "Ai thấy Pháp là thấy Ta, ai thấy Ta là thấy Pháp" (SN 22.87, lời Phật nói với Vakkali). Thân xác của Đức Phật lịch sử chịu [vô thường](/tra-cuu/vo-thuong/); cái "thọ lượng vô lượng" là Pháp - duyên khởi, Tứ đế - luôn sẵn đó cho bất cứ ai thực hành.
+Mọi người trong đời đều nghĩ Đức Thích Ca rời cung họ Thích, ngồi đạo tràng gần thành Già Da mà thành Chánh giác. Nhưng thật ra Ngài thành Phật đã vô lượng vô biên kiếp; Ngài ví dụ nghiền vô số cõi tam thiên đại thiên thành vi trần, đi về phương Đông cứ qua vô số cõi mới rơi một hạt, và hỏi các thế giới ấy có thể đếm biết chăng.
 
-## Lương y và thuốc tốt
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Lương y dụ - T262 phẩm 16</div><div class="kinh-body">
-<p class="han">譬如良醫，智慧聰達，明練方藥，善治眾病。其人多諸子息——若十、二十乃至百數，以有事緣，遠至餘國。諸子於後，飲他毒藥，藥發悶亂，宛轉于地。是時其父還來歸家，諸子飲毒，或失本心、或不失者，遙見其父，皆大歡喜，拜跪問訊：善安隱歸。我等愚癡，誤服毒藥，願見救療，更賜壽命。父見子等苦惱如是，依諸經方，求好藥草，色香美味皆悉具足，擣篩和合與子令服，而作是言：此大良藥，色香美味皆悉具足，汝等可服，速除苦惱，無復眾患。其諸子中不失心者，見此良藥、色香俱好，即便服之，病盡除愈。餘失心者，見其父來，雖亦歡喜問訊，求索治病，然與其藥而不肯服。所以者何？毒氣深入，失本心故，於此好色香藥而謂不美。父作是念：</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như lương y, trí tuệ thông đạt, minh luyện phương dược, thiện trị chúng bệnh. Kỳ nhân đa chư tử tức: nhược thập, nhị thập nãi chí bách số, dĩ hữu sự duyên, viễn chí dư quốc. Chư tử ư hậu, ẩm tha độc dược, dược phát muộn loạn, uyển chuyển vu địa. Thị thời kỳ phụ hoàn lai quy gia, chư tử ẩm độc, hoặc thất bản tâm, hoặc bất thất giả, dao kiến kỳ phụ, giai đại hoan hỷ, bái quỵ vấn tấn: Thiện an ổn quy. Ngã đẳng ngu si, ngộ phục độc dược, nguyện kiến cứu liệu, cánh tứ thọ mạng. Phụ kiến tử đẳng khổ não như thị, y chư kinh phương, cầu hảo dược thảo, sắc hương mỹ vị giai tất cụ túc, đảo si hòa hợp dữ tử lệnh phục, nhi tác thị ngôn: Thử đại lương dược, sắc hương mỹ vị giai tất cụ túc, nhữ đẳng khả phục, tốc trừ khổ não, vô phục chúng hoạn. Kỳ chư tử trung bất thất tâm giả, kiến thử lương dược, sắc hương câu hảo, tức tiện phục chi, bệnh tận trừ dũ. Dư thất tâm giả, kiến kỳ phụ lai, tuy diệc hoan hỷ vấn tấn, cầu sách trị bệnh, nhiên dữ kỳ dược nhi bất khẳng phục. Sở dĩ giả hà? Độc khí thâm nhập, thất bản tâm cố, ư thử hảo sắc hương dược nhi vị bất mỹ. Phụ tác thị niệm:</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Di Lặc Bồ tát, thảy đều bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Các thế giới đó vô lượng vô biên, chẳng phải tánh được, đếm được, cũng chẳng phải tâm lực biết đến được. Tất cả Thanh văn, Duyên giác dùng trí vô lậu, chẳng có thể suy nghĩ biết được hạn số đó, chúng con trụ bậc bất thối, ở trong việc này cũng chẳng thông đạt.</p>
+<p class="viet">Thế Tôn! Các thế giới như thế, nhiều vô lượng vô biên.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Di Lặc và đại chúng thưa: các thế giới ấy vô lượng vô biên, không thể tính đếm, không phải sức tâm biết được; Thanh văn, Duyên giác dùng trí vô lậu cũng không biết, các Bồ Tát bất thối cũng không thông đạt việc này.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Phật bảo các chúng Bồ tát:</p>
+<p class="viet">Các Thiện nam tử! Nay ta sẽ tuyên nói rành rõ cho các ông. Các thế giới đó, hoặc dính vi trần hoặc chẳng dính, đều nghiền cả làm vi trần, cứ một trần là một kiếp, từ ta thành Phật nhẫn lại đến nay, lại lâu hơn số đó trăm nghìn muôn ức na do tha a tăng kỳ kiếp. Từ đó nhẫn lại, ta thường ở cõi Ta Bà này nói pháp giáo hóa, cũng ở trong trăm nghìn muôn ức na do tha a tăng kỳ cõi nước khác dắt dẫn lợi ích chúng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói rõ: lấy hết các thế giới ấy, dù có rơi hạt bụi hay không, nghiền thành vi trần, mỗi hạt là một kiếp, thì thời gian từ khi Ngài thành Phật còn lâu hơn số ấy. Từ đó Ngài thường ở cõi Ta Bà và vô số cõi khác nói pháp, dắt dẫn lợi ích chúng sinh.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Các Thiện nam tử! Nếu có chúng sanh nào đến chỗ ta, ta dùng Phật nhãn quan sát: tín,… các căn lợi độn của chúng, tùy theo chỗ đáng độ, nơi nơi tự nói văn tự chẳng đồn, niên kỷ hoặc lớn, hoặc nhỏ, cũng hại hiện nói sẽ nhập Niết bàn, lại dùng các trí phương tiện nói pháp vi diệu, có thể làm cho chúng sanh phát lòng vui mừng.</p>
+<p class="viet">Các Thiện nam tử! Như Lai thấy những chúng sanh ưa nơi pháp Tiểu thừa, đức mỏng tội nặng. Phật vì người đó nói: Ta lúc trẻ xuất gia được Vô thượng Chánh đẳng Chánh giác, nhưng thực, từ ta thành Phật nhẫn lại, lâu xa dường ấy, chỉ dùng phương tiện giáo hóa chúng sanh, khiến vào Phật đạo, nên nói như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Với chúng sinh đến với mình, Như Lai dùng Phật nhãn xem căn lợi độn, tùy chỗ đáng độ mà nói danh hiệu, tuổi tác khác nhau, cũng hiện nói sẽ nhập Niết bàn, dùng phương tiện nói pháp vi diệu cho chúng vui mừng. Với người ưa Tiểu thừa, đức mỏng tội nặng, Ngài nói mình xuất gia lúc trẻ mà thành Phật; đó là phương tiện để đưa họ vào Phật đạo.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Các Thiện nam tử! Kinh điển của Đức Như Lai nói ra, đều vì độ thoát chúng sanh, hoặc nói thân mình, hoặc nói thân người, hoặc chỉ thân mình, hoặc chỉ thân người, hoặc chỉ việc mình, hoặc chỉ việc người, các lời nói đều thực chẳng dối.</p>
+<p class="viet">Vì sao? Vì Đức Như Lai đúng như thực thấy biết tướng của tam giới, không có sanh tử, hoặc thối, hoặc xuất, cũng không ở đời và diệt độ, chẳng phải thực, chẳng phải hư, chẳng phải như, chẳng phải dị, chẳng phải như ba cõi mà thấy nơi ba cõi. Các việc như thế Như Lai thấy rõ, không có sai lầm.</p>
+<p class="viet">Bởi các chúng sanh có các món tánh, các món dục, các món hạnh, các món nhớ tưởng phân biệt, muốn làm cho sanh các căn lành, nên dùng bao nhiêu nhân duyên, thí dụ ngôn từ, các cách nói pháp, chỗ làm Phật sự, chưa từng tạm bỏ. Như thế, từ ta thành Phật nhẫn lại, thực là lâu xa, thọ mệnh vô lượng a tăng kỳ kiếp, thường còn chẳng mất.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Kinh điển Như Lai nói, dù chỉ thân mình hay thân người, việc mình hay việc người, đều vì độ chúng sinh và đều chân thật. Như Lai thấy đúng như thật tướng ba cõi: không sinh tử, không thối không xuất, không ở đời không diệt độ, chẳng thật chẳng hư, chẳng như chẳng dị. Vì chúng sinh có nhiều tánh, dục, hạnh, tưởng khác nhau, Ngài dùng đủ nhân duyên, thí dụ mà làm Phật sự không tạm bỏ; thọ mạng vô lượng, thường còn chẳng mất.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Các Thiện nam tử! Ta xưa tu hành đạo Bồ tát, cảm thành thọ mệnh, nay vẫn chưa hết, lại còn hơn số trên, nhưng nay chẳng phải thực diệt độ, mà bèn xướng nói sẽ diệt độ. Đức Như Lai dùng phương tiện đó, giáo hóa chúng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Thọ mạng do tu đạo Bồ Tát mà thành ấy nay vẫn chưa hết, còn gấp bội số trên; nay chẳng thật diệt độ mà nói sẽ diệt độ, đó là phương tiện giáo hóa.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Vì sao? Vì nếu Phật ở lâu nơi đời, thời người đức mỏng, chẳng trồng gốc lành, nghèo cùng hèn hạ, ham ưa năm món dục, sa vào trong lưới nhớ tưởng vọng kiến. Nếu thấy Đức Như Lai thường còn chẳng mất, bèn sanh lòng buông lung nhàm trễ, chẳng có thể sanh ra ý tưởng khó gặp gỡ cùng lòng cung kính, cho nên Đức Như Lai dùng phương tiện nói rằng:<br>Tỳ kheo phải biết, các Đức Phật ra đời, khó có thể gặp gỡ.</p>
+<p class="viet">Vì sao? Những người đức mỏng, trải qua trăm nghìn muôn ức kiếp, hoặc có người thấy Phật hoặc người chẳng thấy, do việc này, nên ta nói rằng:<br>Tỳ kheo! Đức Như Lai khó có thể được thấy.</p>
+<p class="viet">Các chúng sanh đó nghe lời như thế, ắt sẽ sanh ý tưởng khó gặp gỡ, ôm lòng luyến mộ khát ngưỡng nơi Phật, bèn trồng gốc lành, cho nên đức Như Lai dầu chẳng diệt mà nói diệt độ.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Lý do: nếu Phật ở đời lâu, người đức mỏng, không trồng gốc lành, ham năm dục, kẹt trong vọng kiến sẽ sinh buông lung, không nghĩ Phật khó gặp, không cung kính. Vì vậy Ngài nói chư Phật ra đời khó gặp; nghe thế, chúng sinh sinh lòng khát ngưỡng mà trồng gốc lành. Cho nên Như Lai dù không diệt mà nói diệt độ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Lại Thiện nam tử! Phương pháp của các Đức Phật Như Lai đều như thế, vì độ chúng sanh đều thực chẳng dối.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Pháp của chư Phật đều như vậy: vì độ chúng sinh nên đều chân thật, không hư dối.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
 <p class="viet">Ví như vị lương y, trí huệ sáng suốt, khéo luyện phương thuốc trị các bệnh. Người đó nhiều con cái, hoặc mười, hai mươi nhẫn đến số trăm, do có sự duyên đến nước xa khác. Sau lúc đó các người con uống thuốc độc khác, thuốc phát muộn loạn lăn lộn trên đất.</p>
-<p class="viet">Bãy giờ, người cha từ nước xa trở về nhà. Các con uống thuốc độc, hoặc làm mất bản tâm, hoặc chẳng mất, xa thấy cha về đều rất vui mừng, quỳ lạy hỏi thăm:</p>
-<p class="viet">Cha thấy các con khổ não như thế, y theo các kinh phương, tìm cỏ thuốc tốt, mùi sắc vị ngon, thảy đều đầy đủ. Đâm nghiền hòa hợp, đưa bảo các con uống mà nói rằng: </p>
+<p class="viet">Bãy giờ, người cha từ nước xa trở về nhà. Các con uống thuốc độc, hoặc làm mất bản tâm, hoặc chẳng mất, xa thấy cha về đều rất vui mừng, quỳ lạy hỏi thăm:<br>An lành về an ổn. Chúng con ngu si, lầm uống thuốc độc, xin cứu lành cho, lại ban thọ mệnh cho chúng con.</p>
+<p class="viet">Cha thấy các con khổ não như thế, y theo các kinh phương, tìm cỏ thuốc tốt, mùi sắc vị ngon, thảy đều đầy đủ. Đâm nghiền hòa hợp, đưa bảo các con uống mà nói rằng:<br>Thuốc đại lương dược này mùi sắc vị ngon, thảy đều đầy đủ, các con nên uống, mau trừ khổ não, không còn lại có các bệnh hoạn.</p>
 <p class="viet">Trong các con, những người chẳng thất tâm, thấy thuốc lương dược ấy, sắc hương đều tốt, liền bèn uống đó, bệnh trừ hết, được lành mạnh. Ngoài ra, những người thất tâm, thấy cha về dầu cũng vui mừng hỏi thăm, cầu xin trị bệnh, song trao thuốc cho mà không chịu uống.</p>
-<p class="viet">Vì sao? Vì hơi độc đã thâm nhập làm mất bản tâm, nơi thuốc tốt thơm đẹp này mà cho là không ngon. Người cha nghĩ rằng:</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 43a08-a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-16-nhu-lai-tho-luong/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Vì sao? Vì hơi độc đã thâm nhập làm mất bản tâm, nơi thuốc tốt thơm đẹp này mà cho là không ngon. Người cha nghĩ rằng:<br>Người con này đáng thương, bị trúng độc, tâm đều điên đảo, dầu thấy ta về, mừng cầu xin cứu lành, nhưng thuốc tốt như thế, mà chẳng chịu uống, nay ta bày chước phương tiện, khiến chúng uống thuốc này.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
 
-Đức Phật như lương y là hình ảnh có từ kinh Pali: Tứ diệu đế được giải thích theo khuôn mẫu y học - bệnh, nguyên nhân, sự lành bệnh, phương thuốc. Trong MN 105 Đức Phật ví mình như y sĩ rút mũi tên tẩm độc. Thuốc độc trong thí dụ là tham, sân, si; "mất bản tâm" là khi phiền não đã ngấm sâu đến mức người ta chê thuốc tốt là đắng. Đây là quan sát rất thật về tâm lý: người khổ chưa chắc muốn hết khổ, nếu cái khổ đã thành thói quen.
+Ví dụ: một lương y giỏi có nhiều con, đi xa; các con uống lầm thuốc độc, lăn lộn khổ sở. Cha về, các con mừng rỡ xin cứu. Cha chế thuốc tốt đủ sắc hương vị cho uống. Những con chưa mất bản tâm uống liền khỏi bệnh; những con mất bản tâm tuy xin cứu nhưng chê thuốc không ngon, không chịu uống. Người cha thương xót, nghĩ cách phương tiện để chúng chịu uống.
 
-## Tỉnh ngộ khi thầy vắng mặt
+### Đoạn 12
 
-<div class="kinh"><div class="kinh-head">Tâm bèn tỉnh ngộ - T262 phẩm 16</div><div class="kinh-body">
-<p class="han">自惟孤露，無復恃怙，常懷悲感，心遂醒悟，乃知此藥色味香美，即取服之，毒病皆愈。其父聞子悉已得差，尋便來歸，咸使見之。諸善男子！於意云何？頗有人能說此良醫虛妄罪不？不也，世尊！</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tự duy cô lộ, vô phục thị hỗ, thường hoài bi cảm, tâm toại tỉnh ngộ, nãi tri thử dược sắc vị hương mỹ, tức thủ phục chi, độc bệnh giai dũ. Kỳ phụ văn tử tất dĩ đắc sai, tầm tiện lai quy, hàm sử kiến chi. Chư thiện nam tử! Ư ý vân hà? Phả hữu nhân năng thuyết thử lương y hư vọng tội phủ? Phất dã, Thế Tôn!</p>
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Nghĩ thế rồi liền bảo rằng:<br>Các con phải biết, ta nay già suy, giờ chết đã đến, thuốc lương dược tốt này nay để ở đây, các con nên lấy uống, chớ lo không lành.</p>
+<p class="viet">Bảo thế, rồi lại đến nước khác, sai sứ về nói:<br>Cha các ngươi đã chết.</p>
+<p class="viet">Bãy giờ, các con nghe cha chết, lòng rất sầu khổ mà nghĩ rằng:<br>Nếu cha ta còn, thương xót chúng ta,có thể được cứu hộ, hôm nay bỏ ta xa chết ở nước khác.</p>
 <p class="viet">Tự nghĩ mình nay côi cút, không có chổ cậy nhờ, lòng thường bi cảm, tâm bèn tỉnh ngộ biết thuốc này, sắc hương vị ngon, liền lấy uống đó, bệnh độc đều lành. Người cha nghe các con đều đã lành mạnh, liền trở về cho các con đều thấy.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Người cha bảo mình già sắp chết, để thuốc lại rồi đi nước khác, sai người về báo cha đã chết. Các con sầu khổ, thấy mình côi cút không chỗ nương, tâm tỉnh ngộ, nhận ra thuốc ngon mà uống, bệnh độc đều lành. Nghe các con đã khỏe, người cha liền trở về.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
 <p class="viet">Các Thiện nam tử! Ý ông nghĩ sao? Vả có người nào có thể nói ông lương y đó mắc tội hư dối chăng?</p>
 <p class="viet">Đáp:</p>
 <p class="viet">Thưa Thế Tôn, không thể được!</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 43b02-b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-16-nhu-lai-tho-luong/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Phật nói:</p>
+<p class="viet">Ta cũng như thế, từ khi thành Phật đến nay đã vô lượng vô biên trăm nghìn muôn ức na do tha a tăng kỳ kiếp, vì chúng sanh dùng sức phương tiện nói:<br>Sẽ diệt độ, cũng không ai có thể đúng như pháp mà nói ta có lỗi hư dối.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
 
-Lý do Đức Phật "thị hiện" Niết-bàn được nói rõ trong phẩm: nếu Phật ở mãi, người ta sinh lười biếng, coi thường, không quý thời gian. Đây là tinh thần của lời dạy cuối cùng trong DN 16: "Các pháp hữu vi là vô thường, hãy tinh tấn chớ buông lung". Khi không còn ai để dựa, người con mới tự mình uống thuốc. Câu hỏi "có ai nói lương y nói dối chăng?" là cách kinh biện minh cho [phương tiện](/blog/phap-hoa-02-pham-phuong-tien-t262/): lời nói vì lợi ích, đúng lúc, xuất phát từ từ bi - tiêu chuẩn chánh ngữ mà Đức Phật nêu trong MN 58.
+Đức Phật hỏi có ai nói lương y ấy mắc tội hư dối không; đại chúng đáp không thể. Ngài nói mình cũng vậy: thành Phật đã vô lượng kiếp, vì chúng sinh mà dùng sức phương tiện nói sẽ diệt độ, không ai có thể đúng pháp mà nói Ngài hư dối.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 16</div><div class="kinh-body">
+<p class="viet">Khi đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Từ ta thành Phật lại<br>Trải qua các kiếp số<br>Vô lượng trăm nghìn muôn<br>A tăng kỳ ức năm<br>Thường nói pháp giáo hóa<br>Vô số ức chúng sanh<br>Khiến vào nơi Phật đạo<br>Đến nay vô lượng kiếp<br>Vì độ chúng sanh vậy<br>Phương tiện hiện Niết bàn<br>Mà thực chẳng diệt độ<br>Thường trụ đây nói pháp<br>Ta thường trụ ở đây<br>Dùng các sức thần thông<br>Khiến chúng sanh điên đảo<br>Dầu gần mà chẳng thấy<br>Chúng thấy ta diệt độ<br>Rộng cúng dàng xá lợi<br>Thảy đều hoài luyến mộ<br>Mà sanh lòng khát ngưỡng,<br>Chúng sanh đã tín phục<br>Ngay thực ý diệu hòa<br>Một lòng muốn thấy Phật<br>Chẳng tự tiếc thân mệnh<br>Giờ ta cùng chúng tăng<br>Đều ra khỏi Linh Thứu<br>Ta nói với chúng sanh<br>Thường ở đây chẳng diệt<br>Vì dùng sức phương tiện<br>Hiện có diệt chẳng diệt.<br>Nước khác có chúng sanh<br>Lòng cung kính tín nhạo<br>Ta ở lại trong đó<br>Vì nói pháp vô thượng<br>Ông chẳng nghe việc đó<br>Chỉ nói ta diệt độ.<br>Ta thấy các chúng sanh<br>Chìm ở trong khổ não<br>Nên chẳng vì hiện thân<br>Cho kia sanh khát ngưỡng<br>Nhân tâm kia luyến mộ<br>Hiện ra vì nói pháp<br>Sức thần thông như thế<br>Ở trong vô số kiếp<br>Thường tại núi Linh Thứu<br>Và các trụ xứ khác.<br>Chúng sanh thấy tận kiếp<br>Lúc lửa lớn thiêu đốt<br>Cõi ta đây an ổn<br>Trời người thường đông vầy<br>Vườn rừng các nhà gác<br>Những món báu trang nghiêm<br>Cây báu nhiều hoa trái<br>Chỗ chúng sanh vui chơi<br>Các trời đánh trống trời<br>Thường trổi những kỹ nhạc<br>Rưới hoa Mạn đà la<br>Cúng Phật và đại chúng.<br>Tịnh Độ ta chẳng hư<br>Mà chúng thấy cháy rã<br>Lo sợ các khổ não<br>Như thế đều đầy dẫy<br>Các chúng sanh tội đó<br>Vì nhân duyên nghiệp dữ<br>Quá a tăng kỳ kiếp<br>Chẳng nghe tên Tam Bảo.<br>Người nhu hòa ngay thực<br>Có tu các công đức<br>Thời đều thấy thân ta<br>Ở tại đây nói pháp.<br>Hoặc lúc vì chúng này<br>Nói Phật thọ vô lượng,<br>Người lâu thấy Phật<br>Vì nói Phật khó gặp.<br>Trí lực ta như thế<br>Huệ quang soi vô lượng<br>Thọ mệnh vô số kiếp<br>Tu hành lâu cảm được.<br>Các ông người có trí<br>Chớ ở đây sanh nghi<br>Nên dứt khiến hết hẳn<br>Lời Phật thật không dối.<br>Như lương y chước khéo<br>Vì để trị cuồng tử<br>Thực còn mà nói chết<br>Không thể nói hư dối.<br>Ta là cha trong đời<br>Cứu các người đau khổ<br>Vì phàm phu điên đảo<br>Thực còn mà nói diệt,<br>Vì cớ thường thấy ta<br>Mà sanh lòng kiêu tứ<br>Buông lung ham ngũ dục<br>Sa vào trong đường dữ.<br>Ta thường biết chúng sanh<br>Hành đạo chẳng hành đạo<br>Tùy chổ đáng độ được<br>Vì nói các Pháp môn<br>Hằng tự nghĩ thế này:<br>Lãy gì cho chúng sanh<br>Được vào huệ vô thượng<br>Mau thành tựu thân Phật.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 16; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: Phật thành đạo đã vô lượng kiếp, thường trụ nói pháp, phương tiện hiện Niết bàn mà thật chẳng diệt; chúng sinh điên đảo dù gần mà chẳng thấy. Khi chúng sinh tín phục, ngay thật, một lòng muốn thấy Phật không tiếc thân mạng, Ngài cùng chúng Tăng hiện ra nơi Linh Thứu. Lúc chúng sinh thấy kiếp tận lửa cháy, cõi Phật vẫn an ổn trang nghiêm; người nhu hòa ngay thật, tu công đức thì thấy Phật ở đây nói pháp. Như lương y nói chết để cứu con, Phật là cha trong đời, thật còn mà nói diệt để chúng sinh khỏi buông lung, và Ngài hằng nghĩ làm sao cho chúng sinh vào tuệ vô thượng, mau thành thân Phật.
 
 ## Ý nghĩa
 

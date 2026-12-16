@@ -24,52 +24,249 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 
 **Lưu ý khi đọc:** trong truyền thống, câu chuyện đốt thân là văn học biểu tượng. Giới luật của cả Nam truyền và Bắc truyền đều không tán thành việc tự hủy thân; tự làm hại thân là phạm giới. Phần luận giải dưới đây đọc theo hướng ấy.
 
-## Tam-muội hiện tất cả sắc thân
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nhất Thiết Chúng Sanh Hỷ Kiến - T262 phẩm 23</div><div class="kinh-body">
-<p class="han">爾時彼佛為一切眾生憙見菩薩，及眾菩薩、諸聲聞眾，說法華經。是一切眾生憙見菩薩，樂習苦行，於日月淨明德佛法中，精進經行，一心求佛，滿萬二千歲已，得現一切色身三昧。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời bỉ Phật vi nhất thiết chúng sinh hí kiến Bồ-tát, cập chúng Bồ-tát, chư Thanh văn chúng, thuyết Pháp-Hoa kinh. Thị nhất thiết chúng sinh hí kiến Bồ-tát, lạc tập khổ hành, ư nhật nguyệt tịnh minh đức Phật pháp trung, tinh tiến kinh hành, nhất tâm cầu Phật, mãn vạn nhị thiên tuế dĩ, đắc hiện nhất thiết sắc thân tam-muội.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Tú Vương Hoa Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Ngài Dược Vương Bồ tát dạo đi nơi cõi Ta Bà như thế nào?</p>
+<p class="viet">Thế Tôn! Ngài Dược Vương Bồ tát đó, có bao nhiêu nghìn muôn ức na do tha hạnh khổ khó làm?</p>
+<p class="viet">Hay thay Thế Tôn! Nguyện giải, nói cho một ít, các hàng trời, rồng, thần, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn, cùng phi nhơn,… và các vị Bồ tát ở các nước khác đến cùng chúng Thanh văn đây nghe đều vui mừng.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Tú Vương Hoa thưa hỏi Bồ Tát Dược Vương đã dạo cõi Ta Bà thế nào, đã làm bao nhiêu hạnh khổ khó làm, và xin Đức Phật nói đôi chút để trời, rồng, tám bộ chúng, các Bồ Tát phương khác và Thanh văn nghe đều vui mừng.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Lúc đó, Phật bảo Ngài Tú Vương Hoa Bồ tát:</p>
+<p class="viet">Về thuở quá khứ vô lượng hằng hà sa kiếp trước, có Phật hiệu Nhật Nguyệt Tịnh Minh Đức Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn.</p>
+<p class="viet">Phật đó có tám mươi ức Đại Bồ tát, bảy mươi hai hằng hà sa chúng đại Thanh văn. Phật sống lâu bốn muôn hai nghìn kiếp, Bồ tát sống lâu cũng bằng Phật. Nước đó không có người nữ, điạ ngục, ngạ quỷ, súc sanh, A tu la,… và với các khổ nạn. Đất bằng như bàn tay, chất lưu ly làm thành, cây báu trang nghiêm, màn báu trùm lên, thòng các phan báu đẹp, bình báu, lò hương khắp cùng cả nước, bảy món báu làm đài, một cây có một đài, cây đó cách đài đều một lằn tên. Các cây báu đó đều có Bồ tát, Thanh văn ngồi ở dưới. Trên các đài báu đều có trăm ức chư thiên trổi kỹ nhạc trời, ca khen Đức Phật để làm việc cúng dường.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kể: vô lượng hằng hà sa kiếp trước có Đức Nhật Nguyệt Tịnh Minh Đức Như Lai, với tám mươi ức Đại Bồ Tát và bảy mươi hai hằng hà sa Thanh văn, sống lâu bốn muôn hai nghìn kiếp. Cõi ấy không có người nữ, không ba đường ác và khổ nạn; đất lưu ly bằng như bàn tay, cây báu, đài báu, chư thiên trỗi nhạc ca khen cúng dường Phật.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
 <p class="viet">Bấy giờ, Đức Phật đó vì Ngài Nhứt Thiết Chúng Sanh Hỷ kiến Bồ tát cùng chúng Bồ tát và chúng Thanh văn nói kinh Pháp Hoa.</p>
 <p class="viet">Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát đó ưa tu tập khổ hạnh, ở trong Pháp hội của Đức Nhật Nguyệt Tịnh Minh Đức Phật, tinh tấn kinh hành, một lòng cầu thành Phật, mãn một muôn hai nghìn năm được Hiện nhứt thiết sắc thân Tam ma địa.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 53a22-a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-23-duoc-vuong-bo-tat-bon-su/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<p class="viet">Được Tam ma địa đó rồi lòng rất vui mừng, liền nghĩ rằng:<br>Ta được Hiện nhứt thiết sắc thân Tam ma địa này đều là do sức được nghe kinh Pháp Hoa, ta nay nên cúng dường Nhật Nguyệt Tịnh Minh Đức Phật và kinh Pháp Hoa.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
 
-Tên vị Bồ-tát - "Tất cả chúng sanh vui khi thấy" - đã nói lên hạnh nguyện. Ngài tinh tấn kinh hành mười hai nghìn năm, chứng tam-muội "hiện tất cả sắc thân", tức khả năng hiện thân thích hợp để giúp mọi loài (tam-muội này trở lại ở [phẩm 24](/blog/phap-hoa-24-pham-dieu-am-t262/)). Kinh nói rõ: tam-muội ấy có được là nhờ nghe kinh Pháp Hoa - tức nhờ tuệ, không phải nhờ khổ hạnh tự thân.
+Đức Phật ấy nói kinh Pháp Hoa cho Bồ Tát Nhất Thiết Chúng Sanh Hỷ Kiến và đại chúng. Bồ Tát ưa tu khổ hạnh, tinh tấn kinh hành một lòng cầu thành Phật, đủ một muôn hai nghìn năm được Hiện nhất thiết sắc thân Tam ma địa. Ngài nghĩ định ấy có được là nhờ nghe kinh Pháp Hoa, nên muốn cúng dường Đức Phật và kinh.
 
-## Chân pháp cúng dường
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Thí bậc nhất - T262 phẩm 23 - T262 phẩm 23</div><div class="kinh-body">
-<p class="han">善男子！是真精進，是名真法供養如來。若以華、香、瓔珞、燒香、末香、塗香、天繒、幡蓋及海此岸栴檀之香，如是等種種諸物供養，所不能及；假使國城、妻子布施，亦所不及。善男子！是名第一之施，於諸施中最尊最上，以法供養諸如來故。作是語已而各默然。其身火燃千二百歲，過是已後，其身乃盡。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện nam tử! Thị chân tinh tiến, thị danh chân pháp cúng dưỡng Như Lai. Nhược dĩ hoa, hương, anh lạc, thiêu hương, mạt hương, đồ hương, thiên tăng, phan cái cập hải thử ngạn chiên đàn chi hương, như thị đẳng chủng chủng chư vật cúng dưỡng, sở bất năng cập; giả sử quốc thành, thê tử bố thí, diệc sở bất cập. Thiện nam tử! Thị danh đệ nhất chi thí, ư chư thí trung tối tôn tối thượng, dĩ pháp cúng dưỡng chư Như Lai cố. Tác thị ngữ dĩ nhi các mặc nhiên. Kỳ thân hỏa nhiên thiên nhị bách tuế, quá thị dĩ hậu, kỳ thân nãi tận.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Tức thời nhập Tam ma địa đó, ở giữa hư không rưới hoa Mạn đà la, hoa Ma ha Mạn đa la, cùng bột kiên hắc chiên đàn đầy trong hư không như mây mà rưới xuống. Lại rưới hương Hải thử ngạn chiên đàn, sáu thù hương này giá trị cõi Ta Bà để cúng dường Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài nhập định, từ hư không mưa hoa Mạn đà la và bột chiên đàn như mây, lại mưa hương Hải thử ngạn chiên đàn quý giá để cúng dường Phật.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Cúng dường như thế đó rồi, từ Tam ma địa dậy mà tự nghĩ rằng:<br>Ta dầu dùng thần lực cúng dường nơi Phật, chẳng bằng dùng thân cúng dường. Liền uống các chất thơm; chiên đàn, huân lục, Đâu lâu bà, Tất lực ca, Trầm thủy giao hương; lại uống dầu thơm các thứ bông chiên bặc,… mãn 1200 năm, rồi lấy dầu thơm xoa thân ở trước Đức Nhật Nguyệt Tịnh Minh Đức Phật dùng y báu cõi trời mà tự quấn thân, rưới các thứ dầu thơm, dùng sức nguyện thần thông mà tự đốt thân.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Xuất định, Ngài nghĩ dùng thần lực cúng dường không bằng dùng thân cúng dường. Ngài uống các chất thơm và dầu thơm suốt một nghìn hai trăm năm, xoa dầu thơm lên thân, quấn y báu cõi trời trước Đức Phật, rồi dùng sức nguyện thần thông tự đốt thân.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Ánh sáng khắp soi cả tám mươi ức hằng hà sa thế giới, các Đức Phật trong đó đồng thời khen rằng:<br>Hay thay! Hay thay!</p>
 <p class="viet">Thiện nam tử! Đó là chân thật tinh tấn gọi là chân pháp cúng dường Như Lai. Nếu dùng hoa hương chuỗi ngọc, hương đốt, hương bột, hương xoa, phan, lọng, bằng lụa cõi trời và hương Hải thử ngạn chiên đàn, dùng các món vật cúng dường như thế đều chẳng bằng được. Giả sử quốc thành thê tử bố thí cũng chẳng bằng.</p>
 <p class="viet">Thiện nam tử! Đó gọi là món thí thứ nhất, ở trong các món thí rất tôn rất thượng, bởi dùng pháp cúng dường các Đức Như Lai vậy, các Đức Phật nói lời đó rồi đều yên lặng. Thân của Bồ tát lửa cháy 1200 năm, qua sau lúc đó thân Bồ tát mới hết.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 53b11-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-23-duoc-vuong-bo-tat-bon-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
 
-Chư Phật khen: hoa hương, cả quốc thành thê tử đem bố thí cũng không bằng - vì đây là "pháp cúng dường". Kinh Pali phân hai loại bố thí: tài thí và pháp thí, và pháp thí là bậc nhất (Itivuttaka 98). Thân là thứ con người chấp chặt nhất; ngọn lửa trong chuyện là hình ảnh buông bỏ hoàn toàn cái "của tôi" nơi [năm uẩn](/tra-cuu/ngu-uan/). Kinh Ví dụ con rắn ([MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/)) dạy: "Cái gì không phải của các ông, hãy từ bỏ" - sắc, thọ, tưởng, hành, thức. Đó là điều cần đốt, chứ không phải thân thể.
+Ánh sáng soi tám mươi ức hằng hà sa thế giới; chư Phật đồng khen đó là chân thật tinh tấn, là chân pháp cúng dường Như Lai, hơn mọi thứ cúng dường bằng hoa hương, phan lọng, hơn cả bố thí quốc thành vợ con; là món thí bậc nhất vì dùng pháp cúng dường chư Như Lai. Thân Bồ Tát cháy một nghìn hai trăm năm mới hết.
 
-## Đốt một ngón tay?
+### Đoạn 7
 
-<div class="kinh"><div class="kinh-head">Công đức thọ trì một bài kệ - T262 phẩm 23 - T262 phẩm 23</div><div class="kinh-body">
-<p class="han">宿王華！若有發心欲得阿耨多羅三藐三菩提者，能燃手指，乃至足一指，供養佛塔，勝以國城、妻子，及三千大千國土山林河池、諸珍寶物而供養者，若復有人，以七寶滿三千大千世界，供養於佛，及大菩薩、辟支佛、阿羅漢，是人所得功德，不如受持此法華經，乃至一四句偈，其福最多。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Túc vương hoa! Nhược hữu phát tâm dục đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề giả, năng nhiên thủ chỉ, nãi chí túc nhất chỉ, cúng dưỡng Phật tháp, thắng dĩ quốc thành, thê tử, cập tam thiên đại thiên quốc thổ sơn lâm hà trì, chư trân bảo vật nhi cúng dưỡng giả, nhược phục hữu nhân, dĩ thất bảo mãn tam thiên đại thiên thế giới, cúng dưỡng ư Phật, cập đại Bồ-tát, Bích-chi Phật, A-la-hán, thị nhân sở đắc công đức, bất như thọ trì thử Pháp-Hoa kinh, nãi chí nhất tứ cú kệ, kỳ phúc tối đa.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát làm việc pháp cúng dường như thế xong, sau khi mạng chung, lại sanh trong nước của Nhật Nguyệt Tịnh Minh Đức Phật, ở nơi nhà vua Tịnh Đức bỗng nhiên ngồi xếp bằng hoá sanh ra, liền vì vua cha mà nói kệ rằng:</p>
+<p class="viet">Đại vương nay nên biết!<br>Tôi kinh hành chốn kia<br>Tức thời được nhứt thiết<br>Hiện chư thân Tam ma địa<br>Siêng tu rất tinh thân<br>Bỏ thân thể đáng yêu<br>Cúng dường Đức Thế Tôn<br>Để cầu huệ vô thượng.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau khi mạng chung, Bồ Tát hóa sinh ngồi kiết già trong nhà vua Tịnh Đức ở cõi Đức Nhật Nguyệt Tịnh Minh Đức, và nói kệ với vua cha: nhờ kinh hành mà được định hiện mọi thân, siêng tu tinh tấn, bỏ thân đáng yêu cúng dường Thế Tôn để cầu tuệ vô thượng.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Nói kệ đó rồi thưa vua cha rằng:<br>Đức Nhật Nguyệt Tịnh Minh Đức Phật nay vẫn hiện còn, tôi trước cúng dường Phật xong, đặng Giải nhứt thiết chúng sanh ngữ ngôn Đà la ni lại nghe kinh Pháp Hoa này 800 nghìn muôn ức na do tha, Chân ca la, Tần bà la, A súc bà các bài kệ.</p>
+<p class="viet">Đại vương! Tôi nay lại nên cúng dường Đức Phật đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài thưa vua cha rằng Đức Phật ấy vẫn còn tại thế; trước kia cúng dường Phật xong, Ngài được Giải nhất thiết chúng sanh ngữ ngôn Đà la ni và nghe vô số bài kệ kinh Pháp Hoa, nay nên lại cúng dường Đức Phật.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Thưa xong, liền ngồi đài bảy báu, bay lên hư không, cao bằng bảy cây Đa la, qua đến chỗ Phật đầu quay mặt lạy chân, chấp tay nói kệ khen rằng:</p>
+<p class="viet">Dung nhan rất đẹp lạ<br>Ánh sáng soi mười phương<br>Con vừa từng cúng dường<br>Nay lại về thân thấy.</p>
+<p class="viet">Lúc đó Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát nói kệ xong và bạch Phật rằng:<br>Thế Tôn! Đức Thế Tôn vẫn còn ở đời ư?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài ngồi đài bảy báu bay lên hư không cao bảy cây Đa la, đến lễ Phật, nói kệ khen dung nhan đẹp lạ, ánh sáng soi mười phương, và hỏi Đức Thế Tôn vẫn còn ở đời chăng.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Nhật Nguyệt Tịnh Minh Đức Phật bảo Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát rằng:<br>Thiện nam tử! Giờ ta nhập Niết bàn đã đến, giờ diệt tận đã đến, ông nên sắp đặp giường tòa. Ta trong đêm nay sẽ nhập Niết bàn.</p>
+<p class="viet">Phật lại bảo Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát rằng:<br>Thiện nam tử! Ta đem Phật pháp giao phó cho ông, và các Bồ tát đại đệ tử cùng pháp Vô thượng Chánh đẳng Chánh giác, cũng đem cõi thất bảo Tam thiên Đại thiên, các cây báu, đài báu và hàng chư thiên cung cấp hầu hạ đều giao phó cho ông.</p>
+<p class="viet">Sau khi ta diệt độ có bao nhiêu xá lợi cũng phó chúc cho ông, nên làm lưu bố rộng bày các việc cúng dường, nên xây bao nhiêu nghìn tháp.</p>
+<p class="viet">Đức Nhật Nguyệt Tịnh Minh Đức Phật bảo Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát như thế rồi, vào khoảng cuối đêm nhập Niết bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo giờ nhập Niết bàn đã đến, dặn sắp giường tòa, đêm nay Ngài sẽ diệt độ. Ngài phó chúc cho Bồ Tát Phật pháp, các Bồ Tát đại đệ tử, pháp Vô thượng Bồ đề, cõi nước bảy báu cùng chư thiên hầu hạ, và toàn bộ xá lợi để lưu bố cúng dường, xây nhiều nghìn tháp; rồi cuối đêm nhập Niết bàn.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Lúc đó, Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát thấy Phật diệt độ buồn cảm sầu khổ, luyến mộ nơi Phật, liền dùng Hải thử ngạn chiên đàn làm giàn để cúng dường thân Phật mà thiêu đó.</p>
+<p class="viet">Sau khi lửa tắt, thâu lấy xá lợi đựng trong tám muôn bốn nghìn bình báu, để xây tám muôn bốn nghìn tháp cao ba thế giới, châng dọn trang nghiêm thòng các phan lọng treo các linh báu.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát buồn khổ luyến mộ, dùng gỗ Hải thử ngạn chiên đàn làm giàn thiêu thân Phật để cúng dường. Lửa tắt, Ngài thu xá lợi vào tám muôn bốn nghìn bình báu, xây tám muôn bốn nghìn tháp cao ba thế giới, trang nghiêm phan lọng, linh báu.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Bấy giờ Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát lại tự nghĩ rằng:<br>Ta dầu làm việc cúng dường đó lòng còn chưa đủ, ta nay lại nên cúng dường xá lợi.</p>
+<p class="viet">Liền nói với các Bồ tát đại đệ tử và trời, rồng, Dạ xoa,… tất cả đại chúng rằng:<br>Các ông phải một lòng ghi nhớ, tôi nay cúng dường xá lợi của Đức Nhật Nguyệt Tịnh Minh Đức Phật.</p>
+<p class="viet">Nói xong liền ở trước tám muôn bốn nghìn tháp đốt cánh tay trăm phước trang nghiêm, mãn bảy muôn hai nghìn năm để cúng dường. Khiến vô số chúng cầu Thanh văn, vô lượng vô số người phát tâm Vô thượng Chánh đẳng Chánh giác, đều làm cho trụ trong Hiện nhứt thiết sắc thân Tam ma địa.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài nghĩ cúng dường như vậy vẫn chưa đủ, nên báo với đại chúng sẽ cúng dường xá lợi, rồi trước tám muôn bốn nghìn tháp đốt cánh tay trăm phước trang nghiêm suốt bảy muôn hai nghìn năm. Việc ấy khiến vô số người cầu Thanh văn và vô lượng người phát tâm Vô thượng Bồ đề, đều được trụ trong Hiện nhất thiết sắc thân Tam ma địa.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Lúc đó, các Bồ tát, Trời, Người, A tu la,… thấy Ngài không có tay bèn sầu khổ buồn thương mà nói rằng:<br>Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát này là thầy chúng ta, giáo hoá chúng ta, mà nay đốt tay, thân chẳng đầy đủ.</p>
+<p class="viet">Lúc ấy, Ngài Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát ở trong đại chúng lập lời thề rằng:<br>Tôi bỏ hai tay ắt sẽ được thân sắc vàng của Phật, nếu thật không dối, thời khiến hai tay tôi hoàn phục, như cũ.</p>
+<p class="viet">Nói lời thề xong hai tay tự nhiên hoàn phục, đó là do phước đức trí huệ thuần hậu của Bồ tát cảm nên.</p>
+<p class="viet">Đương lúc đó cõi Tam thiên Đại thiên thế giới sáu điệu vang động, trời rưới hoa báu, tất cả người, trời được việc chưa từng có.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại chúng thấy Ngài mất tay thì buồn thương vì thầy mình thân không đầy đủ. Ngài lập lời thề: bỏ hai tay ắt sẽ được thân sắc vàng của Phật; nếu thật không dối thì hai tay hoàn phục như cũ. Thề xong, hai tay tự nhiên hoàn phục, do phước đức trí tuệ thuần hậu cảm nên; cõi tam thiên đại thiên rung động, trời mưa hoa báu.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo Ngài Tú Vương Hoa Bồ tát:</p>
+<p class="viet">Ý ông nghĩ sao? Nhứt Thiết Chúng Sanh Hỷ Kiến Bồ tát đâu phải người nào lạ, chính là Dược Vương Bồ tát đó. Ông ấy bỏ thân số nhiều vô lượng trăm nghìn muôn ức na do tha như thế.</p>
 <p class="viet">Tú Vương Hoa! Nếu người phát tâm muốn đặng đạo Vô thượng Chánh đẳng Chánh giác, có thể đốt một ngón tay nhẫn đến một ngón chân để cúng dường pháp của Phật, hơn đem quốc thành, thê tử và cõi Tam thiên Đại thiên: núi, rừng, sông, ao, các vật trân báu mà cúng dường.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết Bồ Tát Nhất Thiết Chúng Sanh Hỷ Kiến chính là Bồ Tát Dược Vương, đã bỏ thân vô lượng lần như thế. Ngài dạy người phát tâm cầu Vô thượng Bồ đề có thể đốt một ngón tay, một ngón chân cúng dường pháp Phật thì hơn đem quốc thành, vợ con và mọi trân báu cõi tam thiên đại thiên cúng dường.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
 <p class="viet">Nếu lại có người đem bảy thứ báu đầy cả cõi Tam thiên Đại thiên cúng dường nơi Phật, cùng Đại Bồ tát, Duyên giác và A la hán, công Đức của người đó được, chẳng bằng người thọ trì kinh Pháp Hoa này nhẫn đến một bài kệ bốn câu, phước của người này rất nhiều.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 54a12-a19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-23-duoc-vuong-bo-tat-bon-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu "đốt một ngón tay, ngón chân cúng dường" đã có thời bị làm theo nghĩa đen. Nhưng đọc liền câu sau: bảy báu đầy tam thiên đại thiên đem cúng vẫn không bằng thọ trì một bài kệ bốn câu. Kinh tự đặt thọ trì - tức hiểu và sống theo - lên trên mọi sự hy sinh vật chất, kể cả thân thể. Ý chính là mức độ dứt khoát của tâm buông xả, không phải nghi thức làm đau thân.
+Nhưng đem bảy báu đầy cõi tam thiên đại thiên cúng dường Phật, Bồ Tát, Duyên giác, A la hán, công đức vẫn không bằng người thọ trì kinh Pháp Hoa dù chỉ một bài kệ bốn câu.
 
-## Như qua sông gặp thuyền
+### Đoạn 16
 
-<div class="kinh"><div class="kinh-head">Kinh như thuốc, như thuyền - T262 phẩm 23 - T262 phẩm 23</div><div class="kinh-body">
-<p class="han">宿王華！此經能救一切眾生者，此經能令一切眾生離諸苦惱，此經能大饒益一切眾生，充滿其願。如清涼池！能滿一切諸渴乏者，如寒者得火，如裸者得衣，如商人得主，如子得母，如渡得船，如病得醫，如暗得燈，如貧得寶，如民得王，如賈客得海，如炬除暗；此法華經亦復如是，能令眾生離一切苦、一切病痛，能解一切生死之縛。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Túc vương hoa! Thử kinh năng cứu nhất thiết chúng sinh giả, thử kinh năng lệnh nhất thiết chúng sinh ly chư khổ não, thử kinh năng đại nhiêu ích nhất thiết chúng sinh, sung mãn kỳ nguyện. Như thanh lương trì! Năng mãn nhất thiết chư khát phạp giả, như hàn giả đắc hỏa, như khỏa giả đắc y, như thương nhân đắc chủ, như tử đắc mẫu, như độ đắc thuyền, như bệnh đắc y, như ám đắc đăng, như bần đắc bảo, như dân đắc vương, như cổ khách đắc hải, như cự trừ ám; thử Pháp-Hoa kinh diệc phục như thị, năng lệnh chúng sinh ly nhất thiết khổ, nhất thiết bệnh thống, năng giải nhất thiết sinh tử chi phược.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Tú Vương Hoa! Thí như trong các dòng nước: sông, ngòi, kinh, rạch, thời biển là lớn nhất; kinh Pháp Hoa này cũng như thế, ở trong các kinh của Đức Như Lai nói rất là sâu lớn.</p>
+<p class="viet">Lại như trong các núi non: Thổ Sơn, Hắc Sơn, núi tiểu Thiết Vi, núi đại Thiết Vi cùng núi báu thời núi Diệu Cao bậc nhất, kinh Pháp Hoa này cũng như thế, ở trong các kinh rất lớn là bậc thượng.</p>
+<p class="viet">Lại như trong các ngôi sao, mặt trăng là bậc nhất, kinh Pháp Hoa này cũng như thế, ở trong nghìn muôn ức các kinh pháp là sáng.</p>
+<p class="viet">Lại như mặt trời hay trừ các chỗ tối tăm, kinh Pháp Hoa này cũng như thế, hay phá tất cả sự tối bất tiện.</p>
+<p class="viet">Lại như trong các vua nhỏ, vua Chuyển luân thánh vương rất là bậc nhất, kinh này cũng như thế, ở trong các kinh là bậc tôn kính hơn cả.</p>
+<p class="viet">Lại như Đế Thích là vua trong ba mươi ba cõi trời, kinh này cũng thế, là vua trong các kinh.</p>
+<p class="viet">Lại như trời đại Phạm Thiên vương là cha tất cả chúng sanh, kinh này cũng như thế, là cha tất cả hiền thánh: bậc Hữu học, Vô học cùng hàng pháp lòng Bồ đề.</p>
+<p class="viet">Lại như trong tất cả các phàm phu thời bậc Dự lưu, Nhất lai, Bất lai, Vô sanh, Duyên giác, là bậc nhất, kinh này cũng như thế, tất cả Như Lai nói, hoặc Bồ tát, hoặc Thanh văn nói trong, các kinh pháp là bậc nhất hơn cả, có người thọ trì được kinh điển này cũng lại như thế, ở trong tất cả chúng sanh cũng là bậc nhất.</p>
+<p class="viet">Trong tất cả Thanh văn cùng Duyên giác, Bồ tát là bậc nhất, kinh này cũng lại thế trong tất cả các kinh pháp rất là bậc nhất.</p>
+<p class="viet">Như Phật là vua của các pháp, kinh này cũng thế là vua của các kinh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dùng nhiều ví dụ để nói kinh Pháp Hoa bậc nhất: như biển lớn nhất trong các dòng nước, núi Diệu Cao cao nhất trong các núi, mặt trăng sáng nhất trong các vì sao, mặt trời phá tối tăm, Chuyển luân vương trên các vua nhỏ, Đế Thích vua cõi trời, Phạm Thiên vương là cha chúng sinh; như các bậc thánh hơn phàm phu, Bồ Tát hơn Thanh văn Duyên giác, Phật là vua các pháp. Người thọ trì kinh này cũng bậc nhất trong chúng sinh.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
 <p class="viet">Tú Vương Hoa! Kinh này có thể cứu tất cả chúng sanh, kinh này có thể làm cho tất cả chúng sanh xa rời các khổ não, kinh này có thể lợi ích cho tất cả chúng sanh, đầy mãn chỗ mong cầu của chúng như ao nước trong mát có thể đầy đủ cho những người khát nước, như kẻ lạnh được lửa, như kẻ trần truồng được y phục, như người buôn được chủ, như con gặp mẹ, như qua sông gặp thuyền, như người bệnh gặp thầy thuốc, như tối được đèn, như nghèo gặp của báu, như dân gặp vua, như khách buôn được biển, như đuốc trừ tối. Kinh Pháp Hoa này cũng thế, có thể làm cho chúng sanh xa rời tất cả khổ, tất cả bệnh tật đau đớn, có thể mở sự trăn trói của tất cả sanh tử.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 54b11-b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-23-duoc-vuong-bo-tat-bon-su/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
 
-Chuỗi thí dụ "như lạnh được lửa, như con gặp mẹ, như qua sông gặp thuyền, như bệnh gặp thầy thuốc" cho thấy kinh là phương tiện, như chiếc bè trong [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/): dùng để qua sông, không phải để vác trên vai. Hình ảnh lương y cũng có trong kinh Pali: Phật như người thầy thuốc rút mũi tên độc ([MN 105](/blog/mn105-kinh-thien-tinh-sunakkhatta/)). "Mở trói buộc sanh tử" là kết quả của việc thực hành, không phải phép màu của trang giấy.
+Kinh này cứu tất cả chúng sinh, khiến xa lìa khổ não, đầy đủ điều mong cầu: như ao mát cho người khát, lửa cho người lạnh, áo cho người trần truồng, con gặp mẹ, qua sông gặp thuyền, người bệnh gặp thầy thuốc, tối được đèn, nghèo được của báu; kinh mở được sự trói buộc của sinh tử.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Nếu người nghe được kinh Pháp Hoa này, hoặc chép hoặc bảo người chép, được công đức, dùng trí huệ cuả Phật tánh lường nhiều ít chẳng thể được ngằn mé đó.</p>
+<p class="viet">Nếu chép kinh sách này, dùng hoa, hương, chuỗi ngọc, hương đốt, hương bột, hương xoa, phan, lọng, y phục, các thứ đèn: đèn nến, đèn dầu, các thứ đèn dầu thơm, đèn dầu chiêm bặc, đèn dầu Tu mạn na, đèn dầu Ba la la, đèn dầu Bà lợi sư ca, đèn dầu Na bà ma lợi đem cúng dường, công Đức cũng là vô lượng.</p>
+<p class="viet">Tú Vương Hoa! Nếu có người nghe phẩm Dược Vương Bồ Tát Bổn Sự này cũng được vô lượng vô biên công đức.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Người nghe, chép hay bảo người chép kinh Pháp Hoa được công đức mà trí tuệ Phật đo lường cũng không thấy bờ mé; chép kinh rồi dùng hoa hương, phan lọng, các thứ đèn dầu thơm cúng dường thì công đức cũng vô lượng. Người nghe phẩm Dược Vương Bồ Tát Bổn Sự này cũng được công đức vô biên.
+
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Nếu có người nữ nghe phẩm Dược Vương Bồ Tát Bổn Sự này mà có thể thọ trì, thời sau khi dứt báo thân đàn bà đó không còn thọ lại nữa.</p>
+<p class="viet">Sau khi Như Lai diệt độ, năm trăm năm sau, nếu có người nữ nghe kinh điển này, đúng như lời mà tu hành, thời khi ở đây chết liền qua cõi An Lạc, chỗ trụ xứ của Đức A Di Đà Phật cùng chúng Đại Bồ tát vây quanh, mà sanh trên tòa báu trong hoa sen.</p>
+<p class="viet">Chẳng còn bị lòng tham dục làm khổ cũng lại chẳng bị lòng giận dỗi, ngu si làm khổ, cũng lại chẳng bị lòng kiêu mạn ghen ghét các tánh nhơ làm khổ, được thần thông Vô sanh Pháp nhẫn của Bồ tát, được pháp nhẫn đó thì Nhãn căn thanh tịnh. Do Nhãn căn thanh tịnh đó thấy bảy trăm muôn hai nghìn ức na do tha hằng hà sa các Đức Phật Như Lai.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Người nữ nghe và thọ trì phẩm này thì hết báo thân nữ không còn thọ lại. Năm trăm năm sau khi Như Lai diệt độ, người nữ nghe kinh mà tu đúng như lời, khi mạng chung liền sinh cõi An Lạc của Đức A Di Đà, trên tòa báu trong hoa sen; không còn bị tham, sân, si, kiêu mạn, ganh ghét làm khổ, được thần thông và Vô sanh pháp nhẫn, nhãn căn thanh tịnh, thấy vô số chư Phật.
+
+### Đoạn 20
+
+<div class="kinh"><div class="kinh-head">Đoạn 20 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Bấy giờ, các Đức Phật đồng nói khen rằng:</p>
+<p class="viet">Hay thay! Hay thay!</p>
+<p class="viet">Thiện nam tử! Ông có thể ở trong Pháp hội của Đức Thích Ca Mâu Ni Phật mà thọ trì, đọc tụng, suy gẫm kinh này vì người khác nói, ông được công đức vô lượng vô biên, lửa chẳng đốt được, nước chẳng trôi được, công đức của ông, nghìn Phật nói chung cũng chẳng thể hết được. Ông nay có thể phá giặc ma, hoại quân sanh tử, các oán địch khác thảy đều trừ diệt.</p>
+<p class="viet">Thiện nam tử! Trăm nghìn các Đức Phật dùng sức thần thông đồng chung thủ hộ ông, tất cả trời người trong đời không ai bằng ông. Chỉ trừ các Đức Như Lai, bao nhiêu thiền định trí huệ cuả các Thanh văn, Duyên giác, nhẫn đến Bồ tát không có ai bằng ông.</p>
+<p class="viet">Tú Vương Hoa! Vị Bồ tát đó thành tựu sức công đức trí huệ như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Chư Phật đồng khen người ấy: thọ trì, đọc tụng, suy gẫm và vì người nói kinh này trong pháp hội của Đức Thích Ca thì công đức vô biên, lửa không đốt, nước không trôi, nghìn Phật nói không hết; phá được giặc ma, hoại quân sinh tử; được trăm nghìn Đức Phật thủ hộ, ngoài Như Lai, không Thanh văn, Duyên giác hay Bồ Tát nào bằng về thiền định trí tuệ.
+
+### Đoạn 21
+
+<div class="kinh"><div class="kinh-head">Đoạn 21 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Nếu có người nghe phẩm Dược Vương Bồ Tát Bổn Sự này mà có tùy hỷ khen ngợi, thì người đó trong thời hiện tại trong miệng thường thoảng ra mùi thơm hoa sen xanh; trong lỗ chân lông nơi thân, thường thoảng ra mùi thơm Ngưu đầu chiên đàn, được công đức như đã nói ở trên.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Ai nghe phẩm này mà tùy hỷ khen ngợi thì ngay đời này miệng thường thơm mùi hoa sen xanh, lỗ chân lông thơm mùi Ngưu đầu chiên đàn, và được công đức như trên.
+
+### Đoạn 22
+
+<div class="kinh"><div class="kinh-head">Đoạn 22 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Tú Vương Hoa! Vì thế ta đem phẩm Dược Vương Bồ Tát Bổn Sự này chúc lụy cho ông. Năm trăm năm sau khi ta diệt độ phải tuyên nói lưu bố rộng truyền ở nơi cõi Diêm Phù Đề, chớ để dứt mất. Chớ cho hàng ác ma, dân ma, các trời, rồng, Dạ xoa, Cưu bàn trà,… phá khuấy đặng.</p>
+<p class="viet">Tú Vương Hoa! Ông phải dùng sức thần thông giữ gìn kinh này.</p>
+<p class="viet">Vì sao? Vì kinh này là món lương dược của người bệnh trong cõi Diêm Phù Đề; nếu người có bịnh được nghe kinh này bệnh liền tiêu diệt, chẳng già, chẳng chết.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật phó chúc phẩm này cho Bồ Tát Tú Vương Hoa: năm trăm năm sau khi Ngài diệt độ, phải tuyên nói, lưu bố rộng ở cõi Diêm Phù Đề, không để dứt mất hay bị ma và các loài phá khuấy; phải dùng thần lực giữ gìn, vì kinh này là thuốc hay cho người bệnh cõi Diêm Phù Đề, nghe kinh thì bệnh liền tiêu, chẳng già chẳng chết.
+
+### Đoạn 23
+
+<div class="kinh"><div class="kinh-head">Đoạn 23 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Tú Vương Hoa! Nếu ông thấy có người thọ trì kinh này, phải dùng hoa sen xanh đựng đầy hương hột rải trên người đó. Rải xong nghĩ rằng: Người này chẳng bao lâu quyết sẽ lấy cỏ trải ngồi nơi đạo tràng, phá các quân ma, sẽ thổi ốc pháp, đánh trống pháp, độ thoát tất cả chúng sanh ra khỏi biển sanh, già, bệnh, chết.</p>
+<p class="viet">Cho nên người cầu Phật đạo thấy có người thọ trì kinh điển này, nên phải sanh lòng cung kính như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Thấy người thọ trì kinh này, nên dùng hoa sen xanh đựng đầy hương bột rải lên người ấy và nghĩ rằng người này chẳng bao lâu sẽ ngồi đạo tràng, phá quân ma, thổi ốc pháp, đánh trống pháp, độ chúng sinh ra khỏi biển sinh già bệnh chết. Người cầu Phật đạo phải cung kính người trì kinh như thế.
+
+### Đoạn 24
+
+<div class="kinh"><div class="kinh-head">Đoạn 24 - HT. Thích Trí Tịnh dịch, phẩm 23</div><div class="kinh-body">
+<p class="viet">Lúc Đức Phật nói phẩm Dược Vương Bồ Tát Bổn Sự này, có tám muôn bốn nghìn Bồ tát được pháp Giải nhứt thiết chúng sanh ngữ ngôn Đà la ni.</p>
+<p class="viet">Đức Đa Bảo Như Lai ở trong tháp báu khen Ngài Tú Vương Hoa Bồ tát rằng:</p>
+<p class="viet">Hay thay! Hay thay!</p>
+<p class="viet">Tú Vương Hoa! Ông thành tựu bất khả tư nghì công đức mới có thể hỏi Đức Thích Ca Mâu Ni Phật việc như thế, làm vô lượng lợi ích cho tất cả chúng sanh.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 23; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi nói phẩm này, tám muôn bốn nghìn Bồ Tát được Giải nhất thiết chúng sanh ngữ ngôn Đà la ni. Đức Đa Bảo trong tháp báu khen Bồ Tát Tú Vương Hoa đã thành tựu công đức không thể nghĩ bàn mới hỏi được việc này, đem lợi ích vô lượng cho chúng sinh.
 
 ## Ý nghĩa
 

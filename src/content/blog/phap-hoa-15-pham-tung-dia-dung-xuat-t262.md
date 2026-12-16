@@ -22,41 +22,190 @@ Từ [phẩm 13](/blog/phap-hoa-13-pham-tri-t262/) đến [phẩm 14](/blog/phap
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Thôi, chẳng cần các ông
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Từ đất vọt lên - T262 phẩm 15</div><div class="kinh-body">
-<p class="han">爾時佛告諸菩薩摩訶薩眾：止，善男子！不須汝等護持此經。所以者何？我娑婆世界自有六萬恒河沙等菩薩摩訶薩，一一菩薩各有六萬恒河沙眷屬，是諸人等，能於我滅後，護持、讀誦、廣說此經。佛說是時，娑婆世界三千大千國土地皆震裂，而於其中，有無量千萬億菩薩摩訶薩同時踊出。是諸菩薩，身皆金色，三十二相，無量光明，先盡在此娑婆世界之下、此界虛空中住。是諸菩薩，聞釋迦牟尼佛所說音聲，從下發來。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Phật cáo chư Bồ-tát ma-ha-tát chúng: Chỉ, thiện nam tử! Bất tu nhữ đẳng hộ trì thử kinh. Sở dĩ giả hà? Ngã Ta-bà thế giới tự hữu lục vạn Hằng hà sa đẳng Bồ-tát ma-ha-tát, nhất nhất Bồ-tát các hữu lục vạn Hằng hà sa quyến thuộc, thị chư nhân đẳng, năng ư ngã diệt hậu, hộ trì, độc tụng, quảng thuyết thử kinh. Phật thuyết thị thời, Ta-bà thế giới tam thiên đại thiên quốc thổ địa giai chấn liệt, nhi ư kỳ trung, hữu vô lượng thiên vạn ức Bồ-tát ma-ha-tát đồng thời dũng xuất. Thị chư Bồ-tát, thân giai kim sắc, tam thập nhị tướng, vô lượng quang minh, tiên tận tại thử Ta-bà thế giới chi hạ, thử giới hư không trung trụ. Thị chư Bồ-tát, văn Thích-ca Mâu-ni Phật sở thuyết âm thanh, tùng hạ phát lai.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, các vị Đại Bồ tát ở cõi nước phương khác đông hơn số cát của tám sông Hằng, ở trong đại chúng đứng dậy chắp tay làm lễ mà bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Nếu bằng lòng cho chúng con lúc sau khi Phật diệt độ ở tại cõi Ta Bà này siêng tu tinh tấn, giữ gìn đọc tụng, biên chép cúng dàng kinh điển này, thời chúng con sẽ ở trong cõi đây mà rộng nói đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Đại Bồ Tát từ phương khác, đông hơn cát tám sông Hằng, đứng dậy chắp tay xin Đức Phật cho phép sau khi Ngài diệt độ, các vị được ở cõi Ta Bà siêng năng giữ gìn, đọc tụng, biên chép, cúng dường và rộng nói kinh này.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
 <p class="viet">Khi đó Phật bảo các chúng Đại Bồ tát:</p>
 <p class="viet">Thiện nam tử! Thôi đi chẳng cần các ông hộ trì kinh này.</p>
 <p class="viet">Vì sao? Vì cõi Ta Bà của ta tự có chúng Đại Bồ tát số đông bằng số cát của sáu muôn sông Hằng. Mỗi vị Bồ tát có sáu muôn hằng hà sa quyến thuộc, những người đó có thể sau khi ta diệt độ hộ trì đọc tụng rộng nói kinh này.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo thôi, không cần các vị hộ trì kinh này; vì cõi Ta Bà tự có các Đại Bồ Tát đông như cát sáu muôn sông Hằng, mỗi vị có sáu muôn hằng hà sa quyến thuộc, sẽ hộ trì, đọc tụng, rộng nói kinh này sau khi Ngài diệt độ.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
 <p class="viet">Lúc Phật nói lời đó, cõi Ta Bà trong Tam thiên Đại thiên cõi nước đất đều rúng nứt, mà ở trong đó có vô lượng nghìn muôn ức vị Đại Bồ tát đồng thời vọt ra. Các vị Bồ tát đó thân đều sắc vàng, đủ ba mươi hai tướng tốt cùng vô lượng ánh sáng, trước đây đều ở dưới cõi Ta Bà này, cõi đó trụ giữa hư không. Các vị Bồ tát đó nghe tiếng nói của Đức Thích Ca Mâu Ni Phật nên từ dưới mà đến.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 39c23-40a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-15-tung-dia-dung-xuat/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<p class="viet">Mỗi vị Bồ tát đều là bậc đạo thủ trong đại chúng, đều đem theo sáu muôn hằng hà sa quyến thuộc, huống là những vị đem năm muôn, bốn muôn, ba muôn, hai muôn, một muôn hằng hà sa quyến thuộc.</p>
+<p class="viet">Huống là nhẫn đến những vị đem một hằng hà sa, nửa hằng hà sa, một phần hằng hà sa, nhẫn đến một phần trong nghìn muôn ức na do tha phần hằng hà sa quyến thuộc.</p>
+<p class="viet">Huống là những vị đem nghìn muôn ức na do tha quyến thuộc, huống là đem muôn ức quyến thuộc, huống là đem nghìn trăm muôn nhẫn đến một muôn, huống là đem một nghìn, một trăm nhẫn đến mười quyến thuộc, huống là năm, bốn, ba, hai, một người đệ tử.</p>
+<p class="viet">Huống lại là những vị riêng một mình ưa hạnh viễn ly, số đông vô lượng vô biên dường ấy, tánh đếm thí dụ chẳng có thể biết được.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
 
-Lời từ chối nghe như khước từ lòng tốt, nhưng thông điệp sâu hơn: Pháp ở nơi nào phải được giữ bởi chính người nơi ấy. Không cần đợi ai từ xa đến cứu; sức mạnh tu tập nằm ngay dưới chân mình. Kinh Pali có lời dạy cốt lõi cùng tinh thần: "Hãy tự mình làm hòn đảo cho chính mình, nương tựa chính mình, nương tựa Pháp" (DN 16; SN 22.43). Đất nứt ra là hình ảnh của tiềm năng vẫn luôn có đó, chỉ chờ đủ duyên để hiện.
+Lời vừa dứt, đất cõi Ta Bà rúng nứt, vô lượng nghìn muôn ức Đại Bồ Tát đồng thời vọt lên, thân sắc vàng, đủ ba mươi hai tướng, ánh sáng vô lượng; trước đây các vị ở trong hư không phía dưới cõi Ta Bà, nghe tiếng Đức Thích Ca mà đến. Mỗi vị là bậc dẫn đạo trong chúng, đem theo quyến thuộc từ sáu muôn hằng hà sa lần xuống đến một người, thậm chí có vị một mình ưa hạnh viễn ly; số đông không thể tính đếm.
 
-## Ưa chỗ vắng, chuyên tinh tấn
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Hạnh viễn ly - T262 phẩm 15</div><div class="kinh-body">
-<p class="han">阿逸多！是諸善男子等，不樂在眾多有所說；常樂靜處，懃行精進未曾休息；亦不依止人天而住。常樂深智，無有障礙，亦常樂於諸佛之法，一心精進，求無上慧。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-dật-đa! Thị chư thiện nam tử đẳng, bất lạc tại chúng đa hữu sở thuyết; thường lạc tĩnh xứ, cần hành tinh tiến vị tằng hưu tức; diệc bất y chỉ nhân thiên nhi trụ. Thường lạc thâm trí, vô hữu chướng ngại, diệc thường lạc ư chư Phật chi pháp, nhất tâm tinh tiến, cầu vô thượng tuệ.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Các vị Bồ tát đó từ dưới đất lên, đều đến nơi tháp đẹp bảy báu, chỗ của Đức Đa Bửu Như Lai và Thích Ca Mâu Ni Phật, đến nơi rồi hướng về hai vị Thế Tôn mà đầu mặt lạy chân Phật, và đến chỗ các Đức Phật ngồi trên tòa sư tử dưới cội cây báu, cũng đều làm lễ. Đi quanh bên mặt ba vòng, chắp tay cung kính dùng các cách ngợi khen của Bồ tát mà ngợi khen Phật, rồi đứng qua một phía, ưa vui chiêm ngưỡng hai đấng Thế Tôn.</p>
+<p class="viet">Từ lúc các vị Bồ tát do từ dưới đất vọt lên dùng các cách ngợi khen của Bồ tát mà khen ngợi Phật, thời gian đó trải qua năm mươi tiểu kiếp. Bấy giờ, Đức Thích Ca Mâu Ni Phật nín lặng ngồi yên, cùng hàng tứ chúng cũng đều nín lặng, năm mươi tiểu kiếp, vì do sức thần của Phật, khiến hàng đại chúng cho là như nửa ngày.</p>
+<p class="viet">Bãy giờ, hàng tứ chúng cũng nhờ sức thần của Phật, thấy các Bồ tát đầy khắp vô lượng nghìn muôn ức cõi nước hư không.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Bồ Tát đến tháp bảy báu, đảnh lễ Đức Đa Bảo và Đức Thích Ca, lễ các Đức Phật dưới cây báu, nhiễu quanh, ngợi khen rồi đứng một bên chiêm ngưỡng. Thời gian ngợi khen trải năm mươi tiểu kiếp, Đức Phật và bốn chúng đều lặng yên, nhưng do thần lực Phật, đại chúng thấy như nửa ngày; bốn chúng cũng nhờ thần lực mà thấy Bồ Tát đầy khắp hư không vô lượng cõi nước.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Trong chúng Bồ tát đó có bốn vị đạo sư: Thượng Hạnh, Vô Biên Hạnh, Tịnh Hạnh, An Lập Hạnh. Bốn vị Bồ tát này là bậc thượng thủ Xướng đạo sư trong chúng đó, ở trước đại chúng, bốn vị đồng chắp tay nhìn Đức Thích Ca Mâu Ni Phật mà hỏi thăm rằng:</p>
+<p class="viet">Thưa Thế Tôn! Có được ít bịnh, ít não, an vui luôn chăng, những người đáng độ thụ giáo dễ chăng, chẳng làm cho Đức Thế Tôn sanh mỏi nhọc chăng?</p>
+<p class="viet">Khi đó, bốn vị Bồ tát nói kệ rằng:</p>
+<p class="viet">Thế Tôn được an vui<br>Ít bện cùng ít não,<br>Giáo hóa các chúng sanh,<br>Được không mỏi nhọc ư?<br>Lại các hàng chúng sanh<br>Thụ hóa có dễ chăng?<br>Chẳng làm cho Thế Tôn<br>Sanh nhọc mệt đó ư?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Trong chúng ấy có bốn vị thượng thủ Xướng đạo sư: Thượng Hạnh, Vô Biên Hạnh, Tịnh Hạnh, An Lập Hạnh. Bốn vị chắp tay thăm hỏi Đức Thế Tôn ít bệnh ít não, an vui chăng, chúng sinh đáng độ có dễ thọ giáo, không làm Thế Tôn mỏi nhọc chăng; rồi nói kệ nhắc lại lời thăm hỏi.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ Đức Thế Tôn ở trong đại chúng Bồ tát mà nói rằng:</p>
+<p class="viet">Đúng thế! Đúng thế! Các Thiện nam tử! Đức Như Lai an vui, ít bịnh, ít não, các hàng chúng sanh hóa độ được dễ, không có nhọc mệt.</p>
+<p class="viet">Vì sao? Vì các chúng sanh đó, từ nhiều đời nhẫn lại, thường được ta dạy bảo, mà cũng từng ở nơi các Phật quá khứ, cung kính, tôn trọng, trồng các cội lành. Các chúng sanh đó vừa mới thấy thân ta, nghe ta nói pháp, liền đều tín nhận, vào được trong huệ của Như Lai, trừ người trước đã tu tập học hành Tiểu thừa; những người như thế ta cũng khiến được nghe kinh này, vào trong huệ của Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn đáp Ngài an vui, chúng sinh dễ độ, không mỏi nhọc; vì các chúng sinh ấy nhiều đời thường được Ngài dạy bảo, đã trồng căn lành nơi chư Phật quá khứ, vừa thấy thân nghe pháp liền tin nhận, vào tuệ Như Lai. Trừ những người trước đã tu học Tiểu thừa; những người ấy Ngài cũng khiến được nghe kinh này mà vào tuệ Phật.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Lúc ấy các vị Bồ tát nói kệ rằng:</p>
+<p class="viet">Hay thay! Hay thay!<br>Đức đại hùng Thế Tôn<br>Các hàng chúng sanh thảy<br>Đều hóa độ được dễ<br>Hay hỏi các Đức Phật<br>Về trí huệ rất sâu<br>Nghe pháp rồi tin làm<br>Chúng con đều tùy hỷ.</p>
+<p class="viet">Khi đó, Đức Thế Tôn khen ngợi các vị Đại Bồ tát thượng thủ:</p>
+<p class="viet">Hay thay! Hay thay! Thiện nam tử! Các ông có thể đối với Đức Như Lai mà phát lòng tùy hỷ.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Bồ Tát nói kệ khen chúng sinh dễ được hóa độ, hay hỏi chư Phật về trí tuệ sâu xa, nghe pháp rồi tin làm, và các vị đều tùy hỷ. Đức Thế Tôn khen các Bồ Tát thượng thủ đã phát lòng tùy hỷ đối với Như Lai.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Bấy giờ Ngài Di Lặc Bồ tát cùng tám nghìn hằng hà sa các chúng Bồ tát đều nghĩ rằng:</p>
+<p class="viet">Chúng ta từ xưa nhẫn lại chẳng thấy, chẳng nghe các chúng Đại Bồ tát như thế, từ dưới đất vọt lên, đứng trước Đức Thế Tôn, chắp tay cúng dàng thăm hỏi Như Lai.</p>
+<p class="viet">Lúc đó, Ngài Di Lặc Bồ tát biết tâm niệm của tám nghìn hằng hà sa chúng Bồ tát, cùng muốn tự giải quyết chỗ nghi của mình, bèn chắp tay hướng về phía Phật, nói kệ rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Di Lặc và tám nghìn hằng hà sa Bồ Tát nghĩ rằng từ xưa chưa từng thấy nghe các Đại Bồ Tát từ đất vọt lên như thế. Biết tâm niệm đại chúng và muốn giải nghi của mình, Ngài Di Lặc chắp tay hướng về Phật.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Vô lượng nghìn muôn ức<br>Các Bồ tát đại chúng<br>Từ xưa chưa từng thấy<br>Nguyện đấng Lưỡng túc nói<br>Là từ chốn nào đến<br>Do nhân duyên gì nhóm<br>Thân lớn đại thần thông<br>Trí huệ chẳng nghĩ bàn<br>Chí niệm kia bền vững<br>Có sức nhẫn nhục lớn<br>Chúng sanh chỗ ưa thấy<br>Là từ chốn nào đến?<br>Mỗi mỗi hàng Bồ tát<br>Đem theo các quyến thuộc<br>Số đông không thể lường<br>Như số hằng hà sa<br>Hoặc có Đại Bồ tát<br>Đem sáu muôn hằng sa<br>Các đại chúng như thế<br>Một lòng cầu Phật đạo,<br>Những đại sư đó thảy<br>Sáu muôn hằng hà sa<br>Đều đến cúng dàng Phật<br>Cùng hộ trì kinh này.<br>Đem năm muôn hằng sa<br>Số này hơn số trên<br>Bốn muôn và ba muôn<br>Hai muôn đến một muôn<br>Một nghìn một trăm thảy<br>Nhẫn đến một hằng sa<br>Nửa và ba bốn phần<br>Một phần trong ức muôn<br>Nghìn muôn na do tha<br>Muôn ức các đệ tử<br>Nhẫn đến đem nửa ức<br>Số đông lại hơn trên.<br>Trăm muôn đến một muôn<br>Một nghìn và một trăm<br>Năm mươi cùng một mươi<br>Nhẫn đến ba, hai, một<br>Riêng mình không quyến thuộc<br>Ưa thích ở riêng vắng<br>Đều đi đến cõ Phật<br>Số đây càng hơn trên.<br>Các đại chúng như thế<br>Nếu người phát thẻ đếm<br>Quá nơi kiếp hằng sa<br>Còn chẳng thể biết hết.<br>Các vị uy đức lớn<br>Chúng Bồ tát tinh tấn<br>Ai vì đó nói pháp<br>Giáo hóa cho thành tựu<br>Từ ai, đầu phát tâm?<br>Xưng dương Phật pháp nào?<br>Thụ trì tu kinh gì?<br>Tu tập Phật đạo nào?<br>Các Bồ tát như thế<br>Thần thông sức trí lớn<br>Đất bốn phương rúng nứt<br>Đều từ đất vọt lên<br>Thế Tôn! Con từ xưa<br>Chưa từng thấy việc đó<br>Xin Phật nói danh hiệu<br>Cõi nước của kia ở.<br>Con thường qua các nước<br>Chưa từng thấy chúng này<br>Con ở trong chúng đây<br>Bèn chẳng quen một người<br>Thoạt vậy từ đất lên<br>Mong nói nhân duyên đó.<br>Nay trong đại hội này<br>Vô lượng trăm nghìn ức<br>Các chúng Bồ tát đây<br>Đều muốn biết việc này<br>Hằng Bồ tát chúng kia<br>Gốc ngọn nhân duyên đó<br>Thế Tôn đức vô lượng<br>Cúi mong quyết lòng nghi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Di Lặc nói kệ hỏi: vô lượng Bồ Tát thân lớn, thần thông, trí tuệ, chí niệm bền vững, sức nhẫn lớn này từ đâu đến, do nhân duyên gì nhóm họp? Mỗi vị đem quyến thuộc đông vô kể, đếm qua hằng sa kiếp cũng không hết. Ai đã nói pháp, giáo hóa các vị; các vị phát tâm từ ai, trì kinh gì, tu đạo nào? Ngài đi khắp các nước mà không quen một người, nên xin Thế Tôn nói rõ nhân duyên gốc ngọn để dứt nghi.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Khi ấy các vị Phật của Đức Thích Ca Mâu Ni phân thân, từ vô lượng nghìn muôn ức cõi nước ở phương khác đến, ngồi xếp bằng trên tòa sư tử, dưới các gốc cây báu nơi trong tám phương. Hàng thị giả của Phật đó, đều thấy đại chúng Bồ tát ở bốn phương cõi Tam thiên Đại thiên, từ đất vọt lên trụ trên hư không, đều bạch với Phật mình rằng:</p>
+<p class="viet">Thế Tôn! Các đại chúng vô lượng vô biên a tăng kỳ Bồ tát đó, từ chốn nào mà đến?</p>
+<p class="viet">Lúc ấy các Đức Phật đều bảo thị giả:</p>
+<p class="viet">Các Thiện nam tử! Hãy chờ giây lát, hiện có vị Đại Bồ tát tên là Di Lặc, là vị mà Đức Thích Ca Mâu Ni Phật thọ ký kế đây sẽ làm Phật đã hỏi việc đó, Đức Phật sẽ đáp, các ông tự đương, nhân đây mà được nghe.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Các thị giả của chư Phật phân thân ở tám phương cũng thấy các Bồ Tát từ đất vọt lên, hỏi Phật mình các vị ấy từ đâu đến. Chư Phật bảo chờ giây lát: Bồ Tát Di Lặc, người được Đức Thích Ca thọ ký sẽ thành Phật kế tiếp, đã hỏi việc ấy, Đức Phật sẽ đáp và các vị nhân đó được nghe.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thích Ca Mâu Ni Phật bảo Ngài Di Lặc Bồ tát:</p>
+<p class="viet">Hay thay! Hay thay! A Dật Đa, bèn có thể hỏi Phật việc lớn như thế, các ông phải chung một lòng, mặc giáp tinh tấn, phát ý bền vững. Nay Đức Như Lai muốn hiển phát tuyên bày trí huệ của các Đức Phật, sức thần thông tự tại của các Đức Phật, sức sư tử mạnh nhanh của các Đức Phật, sức uy thế mạnh lớn của các Đức Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thích Ca khen Ngài A Dật Đa đã hỏi việc lớn, dặn đại chúng một lòng, mặc giáp tinh tấn, phát ý bền vững; vì nay Như Lai muốn hiển bày trí tuệ, sức thần thông tự tại, sức sư tử mạnh nhanh và sức uy thế lớn của chư Phật.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Khi đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Phải một lòng tinh tấn<br>Ta muốn nói việc này<br>Chớ nên có nghi hối<br>Trí Phật chẳng nghĩ bàn<br>Ông nay gắng sức tin<br>Trụ nơi trong nhẫn thiện<br>Chỗ pháp xưa chưa nghe<br>Nay đều sẽ được nghe<br>Nay ta an ủi ông<br>Chớ ôm lòng nghi sợ<br>Phật không lời chẳng thực<br>Trí huệ chẳng nghĩ bàn<br>Phật được pháp bậc nhất<br>Rất sâu khó phân biệt<br>Như thế nay sẽ nói<br>Các ông một lòng nghe.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng: phải một lòng tinh tấn, chớ nghi hối, vì trí Phật không thể nghĩ bàn. Hãy gắng tin, trụ trong thiện nhẫn; pháp xưa chưa nghe nay sẽ được nghe. Phật không nói lời không thật; pháp bậc nhất rất sâu khó phân biệt, nay sẽ nói, các ông một lòng nghe.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Khi Đức Thế Tôn nói kệ đó, bảo Ngài Di Lặc Bồ tát:</p>
+<p class="viet">Nay ta ở trong đại chúng này, tuyên bảo các ông.</p>
+<p class="viet">A Dật Đa! Các hàng Đại Bồ tát vô lượng vô số a tăng kỳ, từ dưới đất vọt ra mà các ông từ xưa chưa từng thấy đó, chính ta ở cõi Ta Bà lúc được Vô thượng Chánh đẳng Chánh giác rồi, giáo hóa chỉ dẫn các Bồ tát đó, điều phục tâm kia khiến phát đạo tâm. Các vị Bồ tát đó, ở phía dưới cõi Ta Bà, cõi đó trụ giữa hư không, ở trong các kinh điển đọc tụng thông lẹ, suy ngẫm rõ hiểu, nghĩ tưởng chân chính.</p>
 <p class="viet">A Dật Đa! Các Thiện nam tử đó chẳng thích ở trong chúng nhiều nói bàn, thường ưa ở chỗ vắng, siêng tu tinh tấn chưa từng thôi dứt. Cũng chẳng nương tựa người trời mà ở, thường ham trí huệ sâu không có chướng ngại, cũng thường ham nơi pháp của Đức Phật, chuyên lòng tinh tấn cầu huệ vô thượng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 41b06-b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-15-tung-dia-dung-xuat/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
 
-Đức Phật mô tả các vị Bồ-tát ấy bằng những phẩm chất rất "Pali": không ưa nói nhiều giữa đám đông, thường ưa chỗ vắng, tinh tấn không nghỉ, không nương tựa trời người. Đó gần như từng chữ của các pháp [thiểu dục, tri túc](/tra-cuu/thieu-duc-tri-tuc/), viễn ly, tinh tấn trong tám điều suy niệm của bậc đại nhân (AN 8.30). Bồ-tát Đại Thừa ở đây không phải người ồn ào hoằng hóa, mà là người sống sâu lắng - và chính vì thế mà giữ được Pháp.
+Đức Phật tuyên bố: vô số Đại Bồ Tát từ đất vọt lên ấy là do chính Ngài, sau khi thành Vô thượng Bồ đề ở cõi Ta Bà, đã giáo hóa, điều phục tâm và khiến phát đạo tâm. Các vị ở trong hư không phía dưới cõi Ta Bà, đọc tụng thông suốt kinh điển, suy gẫm, nghĩ tưởng chân chánh; không ưa ồn náo nói bàn, thường ở nơi vắng tinh tấn, không nương tựa trời người, ham trí tuệ sâu và chuyên cầu tuệ vô thượng.
 
-## Chàng trai và ông già trăm tuổi
+### Đoạn 14
 
-<div class="kinh"><div class="kinh-head">Phụ thiếu tử lão - T262 phẩm 15</div><div class="kinh-body">
-<p class="han">世尊！如此之事，世所難信。譬如有人，色美髮黑，年二十五，指百歲人，言：是我子。其百歲人，亦指年少，言：是我父，生育我等。是事難信。佛亦如是</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Như thử chi sự, thế sở nan tín. Thí như hữu nhân, sắc mỹ phát hắc, niên nhị thập ngũ, chỉ bách tuế nhân, ngôn: Thị ngã tử. Kỳ bách tuế nhân, diệc chỉ niên thiểu, ngôn: Thị ngã phụ, sinh dục ngã đẳng. Thị sự nan tín. Phật diệc như thị</p>
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Lúc đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">A Dật ông nên biết!<br>Các Bồ tát lớn này<br>Từ vô số kiếp lại<br>Tu tập trí huệ Phật<br>Đều là ta hóa độ<br>Khiến phát đại đạo tâm<br>Chúng đó là con ta<br>Y chỉ thế giới này<br>Thường tu hạnh đầu đà<br>Chỉ thích ở chỗ vắng<br>Bỏ đại chúng ồn náo<br>Chẳng ưa nói bàn nhiều,<br>Các vị đó như thế<br>Học tập đạo pháp ta<br>Ngày đêm thường tinh tấn<br>Vì để cầu Phật đạo<br>Ở phương dưới Ta Bà<br>Trụ giữa khoảng hư không<br>Sức chí niệm bền vững<br>Thường siêng cầu trí huệ<br>Nói các món pháp mầu<br>Tâm kia không sợ sệt.<br>Ta ở thành Già Da<br>Ngồi dưới gốc Bồ đề<br>Thành bậc tối chính giác<br>Chuyển pháp luân vô thượng<br>Rồi mới giáo hóa đó<br>Khiến đều phát đạo tâm<br>Nay đều trụ bất thối<br>Đều sẽ được thành Phật.<br>Nay ta nói lời thực<br>Các ông một lòng tin<br>Ta từ lâu xa lại<br>Giáo hóa các chúng đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: các Bồ Tát ấy từ vô số kiếp tu trí tuệ Phật, đều do Đức Phật hóa độ, là con của Ngài, nương thế giới này, tu hạnh đầu đà, ưa chỗ vắng, ngày đêm tinh tấn. Sau khi thành Chánh giác dưới cội Bồ đề ở Già Da, Ngài giáo hóa các vị phát đạo tâm, nay đều trụ bất thối và sẽ thành Phật; Ngài đã giáo hóa họ từ lâu xa.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Di Lặc Bồ tát cùng vô số chúng Bồ tát, lòng sanh nghi hoặc, lấy làm lạ chưa từng có mà nghĩ rằng:</p>
+<p class="viet">Thế nào Đức Thế Tôn ở trong thời gian rất ngắn mà có thể giáo hóa vô lượng vô biên a tăng kỳ các Đại Bồ tát đó, làm cho trụ nơi Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Liền bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Đức Như Lai lúc làm thái tử rời khỏi cung dòng Thích, ngồi nơi đạo tràng cách thành Già Da chẳng bao xa, được thành Vô thượng Chánh đẳng Chánh giác. Từ đó đến nay mới hơn bốn mươi năm, Đức Thế Tôn thế nào ở trong thời gian ngắn đó làm nên Phật sự lớn! Do thế lực của Phật, do công đức của Phật, giáo hóa vô lượng chúng Bồ tát lớn như thế sẽ thành Vô thượng Chánh đẳng Chánh giác?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Di Lặc và đại chúng sinh nghi: Đức Thế Tôn rời cung họ Thích, thành đạo gần thành Già Da mới hơn bốn mươi năm, làm sao trong thời gian ngắn ấy giáo hóa được vô lượng Đại Bồ Tát như vậy.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Chúng Đại Bồ tát này giả sử có người trong nghìn muôn ức kiếp đếm không thể hết, chẳng được ngằn mé, chúng đó từ lâu nhẫn lại, ở nơi vô lượng vô biên các Đức Phật, trồng các gốc lành, thành tựu đạo Bồ tát thường tu phạm hạnh.</p>
 <p class="viet">Thế Tôn! Việc như thế đời rất khó tin. Thí như có người sắc đẹp tóc đen, tuổi hai mươi lăm, chỉ người trăm tuổi, nói đó chỉ là con của ta. Người trăm tuổi nọ cũng chỉ gã tuổi nhỏ nói là cha ta, đẻ nuôi ta thảy, việc đó khó tin. Đức Phật cũng như thế.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 41c12-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_005" target="_blank" rel="noopener">CBETA T0262, quyển 5</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-15-tung-dia-dung-xuat/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
 
-Thắc mắc của Di-lặc là thắc mắc của lý trí thông thường: thời gian tuyến tính không cho phép điều đó. Kinh cố ý dựng nghịch lý để chuẩn bị cho phẩm kế tiếp, nơi Đức Phật nói về tuổi thọ "rất lâu xa" của Như Lai. Với người tu, điểm đáng giữ là thái độ của Di-lặc: ông không im lặng nuốt nghi, cũng không bác bỏ, mà **hỏi thẳng** - như lời Phật dạy người Kālāma: đừng tin chỉ vì truyền thống hay vì người nói là thầy mình, hãy xét kỹ (AN 3.65).
+Các Bồ Tát này đông đến nghìn muôn ức kiếp đếm không hết, đã trồng căn lành nơi vô lượng Đức Phật từ lâu. Việc ấy đời khó tin, như một người trẻ hai mươi lăm tuổi chỉ người trăm tuổi mà nói là con mình, người trăm tuổi cũng chỉ người trẻ mà nói là cha đã sinh nuôi mình.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Từ lúc thành đạo nhẫn đến nay, kỳ thực chưa bao lâu, mà các đại chúng Bồ tát đó, đã ở nơi vô lượng nghìn muôn ức kiếp, vì Phật đạo nên siêng tu tinh tấn, khéo nhập xuất trụ nơi vô lượng nghìn muôn ức Tam ma địa được thần thông lớn, tu hạnh thanh tịnh đã lâu, khéo hay thứ đệ tập các pháp lành, giỏi nơi vấn đáp, là báu quý trong loài người, tất cả thế gian rất là ít có.</p>
+<p class="viet">Ngày nay Đức Thế Tôn mới nói, lúc được Phật đạo, bắt đầu khiến kia phát tâm, giáo hóa chỉ dạy dìu dắt, làm cho kia hướng về Vô thượng Chánh đẳng Chánh giác. Đức Thế Tôn thành Phật chưa bao lâu mà bèn có thể làm được việc công đức lớn này.</p>
+<p class="viet">Chúng con dầu lại tin Phật tùy cơ nghi nói pháp, lời Phật nói ra chưa từng hư vọng, chỗ Phật biết thảy đều thông suốt, như các Bồ tát mới phát tâm, sau khi Phật diệt độ nếu nghe lời này boặc chẳng tin nhận, sanh nhân duyên tội nghiệp phá chính pháp.</p>
+<p class="viet">Kính thưa Thế Tôn! Mong vì chúng giải nói trừ lòng nghi của chúng con, và các Thiện nam tử đời vị lai nghe việc này rồi cũng chẳng sanh nghi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật thành đạo chưa bao lâu mà các Bồ Tát này đã tu tinh tấn vô lượng kiếp, khéo vào ra vô lượng Tam ma địa, được thần thông lớn, giỏi vấn đáp, là báu trong loài người; nay Thế Tôn lại nói chính Ngài khiến họ phát tâm. Đại chúng tin lời Phật không hư vọng, nhưng sợ Bồ Tát mới phát tâm đời sau nghe mà không tin, sinh tội phá Chánh pháp; nên xin Ngài giải nói để trừ nghi cho hiện tại và vị lai.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Trí Tịnh dịch, phẩm 15</div><div class="kinh-body">
+<p class="viet">Lúc đó Ngài Di Lặc muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Phật xưa từ dòng Thích<br>Xuất gia gần Già Da<br>Ngồi dưới cây Bồ đề<br>Đến nay còn chưa xa.<br>Các hàng Phật tử này<br>Số đông không thể lường<br>Lâu đã tu Phật đạo<br>Trụ nơi sức thần thông<br>Khéo học đạo Bồ tát<br>Chẳng nhiễm pháp thế gian<br>Như hoa sen trong nước<br>Từ đất mà vọt ra<br>Đều sanh lòng cung kính<br>Đứng nơi trước Thế Tôn,<br>Việc đó khó nghĩ bàn<br>Thế nào mà tin được<br>Phật được đạo rất gần<br>Chỗ thành tựu rất nhiều<br>Mong vì trừ lòng nghi<br>Như thực phân biệt nói<br>Thí như người trẻ mạnh<br>Tuổi mới hai mươi lăm<br>Chỉ người trăm tuổi già<br>Tóc bạc và mặt nhăn:<br>Bọn này của ta sanh<br>Con cũng nói là cha<br>Cha trẻ mà con già<br>Mọi người đều chẳng tin.<br>Thế Tôn cũng như thế<br>Được đạo đến nay gần<br>Các chúng Bồ tát này<br>Chí vững không hiếp nhược<br>Từ vô lượng kiếp lại<br>Mà tu đạo Bồ tát<br>Giỏi nơi gạn hỏi đáp<br>Tâm kia không sợ sệt<br>Nhẫn nhục lòng quyết định<br>Đoan chính có uy đức<br>Mười phương Phật khen ngợi<br>Khéo hay phân biệt nói<br>Chẳng thích ở trong chúng<br>Thường ưa ở thuyền định<br>Vì cầu Phật đạo vậy<br>Trụ hư không phương dưới.<br>Chúng con từ Phật nghe<br>Nơi việc này không nghi<br>Nguyện Phật vì người sau<br>Diễn nói khiến rõ hiểu,<br>Nếu người ở kinh này<br>Sanh nghi lòng chẳng tin<br>Liền phải đọa đường dữ<br>Mong nay vì giải nói:<br>Vô lượng Bồ tát đó<br>Thế nào thời gian ngắn<br>Giáo hóa khiến phát tâm<br>Mà trụ bậc bất thối?</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 15; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Di Lặc nói kệ nhắc lại mối nghi: Phật thành đạo chưa xa mà các Phật tử này đã tu lâu, không nhiễm pháp thế gian như hoa sen trong nước, từ đất vọt lên. Như cha trẻ mà con già, người đời khó tin. Các vị chí vững, giỏi vấn đáp, nhẫn nhục, được mười phương Phật khen; nếu người đời sau nghi kinh này sẽ đọa đường ác, nên xin Phật giải nói vì sao trong thời gian ngắn mà giáo hóa vô lượng Bồ Tát trụ bậc bất thối.
 
 ## Ý nghĩa
 

@@ -22,52 +22,177 @@ index: false
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Tháp báu vọt lên
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Tháp bảy báu - T262 phẩm 11</div><div class="kinh-body">
-<p class="han">爾時佛前有七寶塔，高五百由旬，縱廣二百五十由旬，從地踊出，住在空中，種種寶物而莊校之。五千欄楯，龕室千萬，無數幢幡以為嚴飾，垂寶瓔珞寶鈴萬億而懸其上。四面皆出多摩羅跋栴檀之香，充遍世界。其諸幡蓋，以金、銀、琉璃、車𤦲、馬腦、真珠、玫瑰、七寶合成，高至四天王宮。三十三天雨天曼陀羅華，供養寶塔。餘諸天、龍、夜叉、乾闥婆、阿修羅、迦樓羅、緊那羅、摩睺羅伽、人非人等，千萬億眾，以一切華、香、瓔珞、幡蓋、伎樂，供養寶塔，恭敬、尊重、讚歎。爾時寶塔中出大音聲歎言：善哉，善哉！釋迦牟尼世尊！能以平等大慧，教菩薩法，佛所護念，妙法華經，為大眾說。如是，如是！釋迦牟尼世尊！如所說者，皆是真實。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Phật tiền hữu thất bảo tháp, cao ngũ bách do tuần, túng quảng nhị bách ngũ thập do tuần, tùng địa dũng xuất, trụ tại không trung, chủng chủng bảo vật nhi trang hiệu chi. Ngũ thiên lan thuẫn, khám thất thiên vạn, vô số tràng phan dĩ vi nghiêm sức, thùy bảo anh lạc bảo linh vạn ức nhi huyền kỳ thượng. Tứ diện giai xuất đa ma la bạt chiên đàn chi hương, sung biến thế giới. Kỳ chư phan cái, dĩ kim, ngân, lưu ly, xa cừ, mã não, trân châu, mai khôi, thất bảo hợp thành, cao chí tứ thiên vương cung. Tam thập tam thiên vũ thiên Mạn-đà-la hoa, cúng dưỡng bảo tháp. Dư chư thiên, long, Dạ-xoa, Càn-thát-bà, A-tu-la, Ca-lâu-la, Khẩn-na-la, Ma-hầu-la-già, nhân phi nhân đẳng, thiên vạn ức chúng, dĩ nhất thiết hoa, hương, anh lạc, phan cái, kỹ lạc, cúng dưỡng bảo tháp, cung kính, tôn trọng, tán thán. Nhĩ thời bảo tháp trung xuất đại âm thanh thán ngôn: Thiện tai, thiện tai! Thích-ca Mâu-ni Thế Tôn! Năng dĩ bình đẳng đại tuệ, giáo Bồ-tát pháp, Phật sở hộ niệm, diệu Pháp-Hoa kinh, vi đại chúng thuyết. Như thị, như thị! Thích-ca Mâu-ni Thế Tôn! Như sở thuyết giả, giai thị chân thật.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, trước Phật có tháp bằng bảy báu, cao năm trăm do tuần, ngang rộng hai trăm năm mươi do tuần, từ dưới đất nổi lên trụ ở giửa hư không; các món vật báu trau giồi, năm nghìn bao lơn, nghìn muôn phòng nhà, vô số tràng phan để nghiêm sức đó, chuỗi ngọc báu rủ xuống, muôn nghìn linh báu treo trên tháp. Bốn mặt đều thoảng đưa ra mùi hương gỗ ly cấu chiên đàn khắp cùng cả cõi nước.</p>
 <p class="viet">Các phan lọng đều dùng bảy thứ báu, vàng, bạc, lưu ly, xà cừ, mã não, trân châu và mai khôi hợp lại thành, cao đến ngang cung trời Tứ Thiên vương, trời Đao Lợi rưới hoa Mạn đà la cúng dường tháp báu.</p>
 <p class="viet">Các trời khác và rồng, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn, phi nhơn,… nghìn muôn ức chúng đều đem tất cả hoa, hương, chuỗi ngọc, phan lọng, kỹ nhạc mà cúng dường tháp báu, đồng cung kính tôn trọng ngợi khen.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Trước Đức Phật, một tháp bảy báu cao năm trăm do tuần từ dưới đất vọt lên trụ giữa hư không, trang nghiêm bằng bao lơn, phòng nhà, tràng phan, chuỗi ngọc, linh báu, tỏa hương chiên đàn khắp cõi nước. Trời Đao Lợi mưa hoa Mạn đà la; các trời, tám bộ chúng, người và phi nhân đều đem hoa hương, kỹ nhạc cúng dường, cung kính ngợi khen.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
 <p class="viet">Bấy giờ trong tháp báu vang tiếng lớn ra khen rằng:</p>
 <p class="viet">Hay thay! Hay thay! Đức Thích Ca Mâu Ni Thế Tôn! Có thể dùng huệ lớn bình đẳng vì đại chúng nói kinh Diệu Pháp Liên Hoa là pháp giáo hóa Bồ tát được chư Phật hộ niệm.</p>
 <p class="viet">Đúng thế! Đức Thích Ca Mâu Ni Thế Tôn! Như lời Phật nói đó, đều chân thật.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 32b17-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
 
-Có thể đọc cảnh này như một sự chứng minh: điều Đức Phật nói "đều chân thật" (<span class="han">皆是真實</span>), và chân lý ấy không thuộc riêng một thời. Kinh Pali có cùng ý dưới dạng giản dị hơn: dù Như Lai có xuất hiện hay không, tính chất [duyên khởi](/tra-cuu/duyen-khoi/) vẫn an trụ - "pháp trú, pháp định" (SN 12.20). Phật quá khứ và Phật hiện tại cùng chứng một Pháp. Không nên hiểu tháp báu như vật linh thiêng để cầu xin; trong kinh, tháp xuất hiện **vì Pháp được nói**, không vì lễ vật.
+Trong tháp vang ra tiếng lớn khen: lành thay, Đức Thích Ca Mâu Ni Thế Tôn đã dùng tuệ lớn bình đẳng nói kinh Diệu Pháp Liên Hoa, là pháp giáo hóa Bồ Tát, được chư Phật hộ niệm; những lời Ngài nói đều chân thật.
 
-## Mở cửa tháp, chia nửa tòa
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Nhị Phật tịnh tọa - T262 phẩm 11</div><div class="kinh-body">
-<p class="han">於是釋迦牟尼佛，以右指開七寶塔戶，出大音聲，如却關鑰開大城門。即時一切眾會，皆見多寶如來於寶塔中坐師子座，全身不散，如入禪定。又聞其言：善哉，善哉！釋迦牟尼佛！快說是法華經，我為聽是經故而來至此。爾時四眾等，見過去無量千萬億劫滅度佛說如是言，歎未曾有，以天寶華聚，散多寶佛及釋迦牟尼佛上。爾時多寶佛於寶塔中分半座與釋迦牟尼佛，而作是言：釋迦牟尼佛！可就此座。即時釋迦牟尼佛入其塔中，坐其半座，結加趺坐。爾時，大眾見二如來在七寶塔中師子座上結加趺坐，各作是念：佛座高遠，唯願如來以神通力，令我等輩俱處虛空。即時釋迦牟尼佛以神通力，接諸大眾皆在虛空，以大音聲普告四眾：誰能於此娑婆國土廣說妙法華經，今正是時。如來不久當入涅槃，佛欲以此妙法華經付囑有在。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị Thích-ca Mâu-ni Phật, dĩ hữu chỉ khai thất bảo tháp hộ, xuất đại âm thanh, như khước quan thược khai đại thành môn. Tức thời nhất thiết chúng hội, giai kiến đa bảo Như Lai ư bảo tháp trung tọa sư tử tọa, toàn thân bất tán, như nhập thiền định. Hựu văn kỳ ngôn: Thiện tai, thiện tai! Thích-ca Mâu-ni Phật! Khoái thuyết thị Pháp-Hoa kinh, ngã vi thính thị kinh cố nhi lai chí thử. Nhĩ thời tứ chúng đẳng, kiến quá khứ vô lượng thiên vạn ức kiếp diệt độ Phật thuyết như thị ngôn, thán vị tằng hữu, dĩ thiên bảo hoa tụ, tán đa bảo Phật cập Thích-ca Mâu-ni Phật thượng. Nhĩ thời đa bảo Phật ư bảo tháp trung phân bán tọa dữ Thích-ca Mâu-ni Phật, nhi tác thị ngôn: Thích-ca Mâu-ni Phật! Khả tựu thử tọa. Tức thời Thích-ca Mâu-ni Phật nhập kỳ tháp trung, tọa kỳ bán tọa, kết-già-phu-tọa. Nhĩ thời, đại chúng kiến nhị Như Lai tại thất bảo tháp trung sư tử tọa thượng kết-già-phu-tọa, các tác thị niệm: Phật tọa cao viễn, duy nguyện Như Lai dĩ thần thông lực, lệnh ngã đẳng bối câu xứ hư không. Tức thời Thích-ca Mâu-ni Phật dĩ thần thông lực, tiếp chư đại chúng giai tại hư không, dĩ đại âm thanh phổ cáo tứ chúng: Thùy năng ư thử Ta-bà quốc thổ quảng thuyết diệu Pháp-Hoa kinh, kim chính thị thời. Như Lai phủ cửu đương nhập Niết-bàn, Phật dục dĩ thử diệu Pháp-Hoa kinh phó chúc hữu tại.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Bấy giờ, bốn chúng thấy tháp báu lớn trụ trong hư không, lại nghe trong tháp vang tiếng nói ra đều được pháp hỷ, lấy làm lạ chưa từng có, liền từ chỗ ngồi đứng dậy cung kính chấp tay rồi đứng một bên.</p>
+<p class="viet">Lúc đó, có vị Đại Bồ tát tên Đại Nhạo Thuyết biết lòng nghi của tất cả trời, người, A tu la,… trong thế gian mà bạch Phật rằng:</p>
+<p class="viet">Bạch Thế Tôn! Do nhân duyên gì mà có tháp này từ đất nổi lên, lại ở trong tháp vang ra tiếng như thế?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Bốn chúng thấy tháp, nghe tiếng, được pháp hỷ, lấy làm lạ, đứng dậy chắp tay. Bồ Tát Đại Nhạo Thuyết biết mối nghi của đại chúng nên thưa hỏi nhân duyên gì mà tháp vọt lên và có tiếng như thế.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Lúc đó, Phật bảo Ngài Đại Nhạo Thuyết Bồ tát:</p>
+<p class="viet">Trong tháp báu này có toàn thân Như Lai, thời quá khứ về trước cách đây vô lượng nghìn muôn ức vô số cõi nước ở phương Đông có nước tên Bảo Tịnh, trong nước đó có Phật hiệu là Đa Bảo, Đức Phật đó tu hành đạo Bồ tát phát lời thệ nguyện lớn rằng:<br>Nếu ta được thành Phật sau khi diệt độ trong cõi nước ở mười phương có chỗ nào nói kinh Pháp Hoa, thời tháp miếu của ta vì nghe kinh đó mà nổi ra nơi trước để làm chứng minh khen rằng:<br>Hay thay!</p>
+<p class="viet">Đức Phật đó thành Phật rồi lúc sắp diệt độ ở trong đại chúng trời, người bảo các Tỳ kheo rằng:<br>Sau khi ta diệt độ muốn cúng dường toàn thân của ta thời nên dựng một tháp lớn. Đức Phật đó dùng sức nguyện thần thông nơi nơi chỗ chỗ trong mười phương cõi nước, nếu có nói kinh Pháp Hoa, thời tháp báu đó đều nổi ra nơi trước, toàn thân Phật ở trong tháp khen rằng:<br>Hay thay! Hay thay!</p>
+<p class="viet">Đại Nhạo Thuyết! Nay tháp của Đa Bảo Như Lai vì nghe nói kinh Pháp Hoa nên từ dưới đất nổi lên khen rằng:<br>Hay thay! Hay thay!</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết trong tháp có toàn thân Như Lai: thuở xưa ở nước Bảo Tịnh phương Đông có Đức Phật Đa Bảo, khi tu đạo Bồ Tát đã thệ nguyện rằng sau khi diệt độ, nơi nào trong mười phương nói kinh Pháp Hoa thì tháp của Ngài sẽ vọt lên trước để chứng minh và khen lành thay. Lúc sắp diệt độ, Ngài dặn dựng một tháp lớn thờ toàn thân; nay vì nghe kinh Pháp Hoa mà tháp ấy vọt lên khen ngợi.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Ngài Đại Nhạo Thuyết Bồ tát do sức thần của Đức Như Lai mà bạch Phật rằng:</p>
+<p class="viet">Bạch Thế Tôn! Chúng con nguyện muốn thấy thân của Đức Phật đó.</p>
+<p class="viet">Phật bảo Ngài Đại Nhạo Thuyết Bồ Tát Ma ha tát:</p>
+<p class="viet">Phật Đa Bảo đó có nguyện sâu nặng: Nếu lúc tháp báu của ta vì nghe kinh Pháp Hoa mà hiện ra nơi trước các Đức Phật, có Phật nào muốn đem thân ta chỉ bày cho bốn chúng, thời các vị Phật của Phật đó phân thân ra nói pháp ở các cõi nước trong mười phương đều phải nhóm cả một chỗ, vậy sau thân của ta mới hiện ra.</p>
+<p class="viet">Đại Nhạo Thuyết! Các vị Phật của ta phân thân nói pháp ở các cõi nước trong mười phương nay nên sẽ nhóm lại.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Nhờ thần lực Như Lai, Đại Nhạo Thuyết xin được thấy thân Phật Đa Bảo. Đức Phật nói Phật Đa Bảo có nguyện sâu nặng: nếu có Đức Phật muốn chỉ thân Ngài cho bốn chúng thấy, thì các vị Phật phân thân của Đức Phật ấy đang nói pháp ở mười phương phải nhóm về một chỗ, sau đó thân Ngài mới hiện ra. Vì vậy các Phật phân thân của Đức Thích Ca nay sẽ nhóm lại.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Ngài Đại Nhạo Thuyết bạch Phật rằng:</p>
+<p class="viet">Thưa Thế Tôn! Chúng con cũng nguyện muốn thấy các vị Phật của Thế Tôn phân thân để lễ lạy cúng dường.</p>
+<p class="viet">Bấy giờ, Phật phóng một lằn sáng nơi lông trắng giữa chặn mày, liền thấy năm trăm muôn ức na do tha hằng hà sa cõi nước ở phương Đông. Các cõi nước đó đều dùng pha lê làm đất, cây báu, y báu để làm đồ trang nghiêm, vô số nghìn muôn ức Bồ tát đầy dẫy trong nước đó. Khắp nơi giăng màn báu, lưới báu phủ trên, Đức Phật trong nước đó đều dùng tiếng lớn tốt mà nói các pháp, và thấy vô lượng nghìn muôn ức Bồ tát khắp đầy trong nước đó vì chúng sanh mà nói pháp. Phương nam, tây, bắc, bốn phía, trên dưới chỗ tướng sáng lông trắng chiếu đến cũng lại như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Nhạo Thuyết xin được thấy các Phật phân thân để lễ lạy cúng dường. Đức Phật phóng ánh sáng từ lông trắng giữa chân mày, hiện ra vô số cõi nước phương Đông, đất pha lê, cây báu, Bồ Tát đầy khắp, mỗi Đức Phật đều đang nói pháp; các phương khác cũng vậy.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Lúc đó, các Phật ở mười phương đều bảo chúng Bồ tát rằng:</p>
+<p class="viet">Thiện nam tử! Ta nay phải qua thế giới Ta Bà, chỗ của Đức Thích Ca Mâu Ni Phật, cùng để cúng dường tháp báu của Đa Bảo Như Lai.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Chư Phật mười phương đều bảo chúng Bồ Tát của mình rằng các Ngài sẽ qua cõi Ta Bà, đến chỗ Đức Thích Ca, và cúng dường tháp báu của Đức Đa Bảo Như Lai.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, cõi Ta Bà liền biến thành thanh tịnh, đất bằng lưu ly, cây báu trang nghiêm, vàng ròng làm dây để giăng ngăn tám đường, không có các tụ lạc làng xóm, thành ấp, biển cả, sông ngòi, núi sông cùng rừng bụi. Đốt hương báu lớn, hoa Mạn đà la trải khắp cõi đất, dùng lưới màn báu giăng trùm ở trên, treo những linh báu, chỉ lưu lại chúng trong hội này, dời các trời người để ở cõi khác.</p>
+<p class="viet">Lúc đó các Đức Phật đều đem theo một vị Bồ tát lớn để làm thị giả qua cõi Ta Bà đều đến dưới cây báu, mỗi mỗi cây báu cao năm trăm do tuần, nhánh lá hoa trái thứ lớp rất trang nghiêm. Dưới các cây báu đều có tòa sư tử cao năm do tuần cũng dùng đồ báu tốt mà trau giồi đó.</p>
+<p class="viet">Khi ấy, các Đức Phật đều ngồi xếp bằng trên tòa này, như thế lần lượt đến khắp đầy cả cõi Tam thiên Đại thiên mà ở nơi thân của Đức Thích Ca Mâu Ni Phật phân ra trong một phương vẫn còn chưa hết.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Cõi Ta Bà liền biến thành thanh tịnh: đất lưu ly, cây báu, dây vàng ngăn tám đường, không còn làng xóm, biển sông, núi rừng; hương báu, hoa Mạn đà la, lưới màn báu khắp nơi; chỉ giữ lại chúng trong hội, dời trời người sang cõi khác. Mỗi Đức Phật đem theo một Đại Bồ Tát làm thị giả, ngồi tòa sư tử dưới cây báu; ngồi đầy cõi tam thiên đại thiên mà các Phật phân thân của một phương vẫn chưa hết.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thích Ca Mâu Ni vì muốn dung thọ các vị Phật của mình phân thân, nên ở tám phương lại biến thành hai trăm muôn ức na do tha cõi nước, đều làm cho thanh tịnh, không có địa ngục, ngạ quỷ, súc sanh cùng A tu la, lại cũng dời các hàng trời người để ở cõi khác.</p>
+<p class="viet">Những nước của Phật biến hóa ra đó cũng dùng lưu ly làm đất, cây báu trang nghiêm cao năm trăm do tuần, nhánh lá hoa trái đều có thứ lớp tốt đẹp, dưới cây đều có tòa báu sư tử cao năm do tuần, dùng các thứ báu để trau giồi. Những nước đó cũng không có biển cả sông ngòi và các núi lớn: núi Mục Chân Lân Đà, núi Thiết Vi, núi Đại Thiết Vi, núi Tu Di,… thông làm một cõi nước Phật, đất báu bằng thẳng, các báu xen lẫn nhau làm màn trùm khắp ở trên, treo các phan lọng, đốt hương báu lớn, các hoa trời báu trải khắp trên đất.</p>
+<p class="viet">Đức Thích Ca Mâu Ni Phật vì các Phật sẽ đến ngồi, nên ở nơi tám phương lại đều biến thành hai trăm muôn ức na do tha cõi nước, đều làm cho thanh tịnh, không có địa ngục, ngạ quỷ, súc sanh và A tu la, lại dời các hàng trời người để ở cõi khác. Những nước biến hóa ra đó cũng dùng lưu ly làm đất, cây báu trang nghiêm, cao năm trăm do tuần nhánh lá hoa trái thứ tự bằng báu cao năm do tuần, cũng dùng chất báu tốt mà trau giồi đó.</p>
+<p class="viet">Những nước này cũng không có biển cả sông ngòi và các núi: núi Mục Chân Lân Đà, núi Đại Mục Chân Lân Đà, núi Thiết Vi, núi Đại Thiết Vi, núi Tu Di,… thông lại làm một cõi nước Phật đất báu bằng thẳng, các báu đương xen lẫn nhau thành màn trùm khắp ở trên, treo các phan lọng, đốt hương báu tốt, các thứ hoa trời báu trải khắp trên đất.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Để dung chứa các Phật phân thân, Đức Thích Ca hai lần biến tám phương thêm hai trăm muôn ức na do tha cõi nước, đều thanh tịnh, không có địa ngục, ngạ quỷ, súc sanh, A tu la, dời trời người đi nơi khác. Các cõi biến hóa đều đất lưu ly, cây báu, tòa sư tử, không biển sông và các núi lớn, thông làm một cõi Phật, phủ màn báu, trải hoa trời.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Bấy giờ, ở phương Đông, các Đức Phật trong trăm nghìn muôn ức na do tha hằng hà sa cõi nước của Đức Thích Ca Mâu Ni Phật phân thân ra, thảy đều nói pháp đến nhóm ở cõi này. Tuần tự như thế, các Đức Phật trong cõi nước ở mười phương thảy đều đến mỗi mỗi phương các Đức Như Lai ngồi khắp đầy trong bốn trăm muôn ức na do tha cõi nước.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Đức Phật phân thân của Đức Thích Ca từ vô số cõi phương Đông và tuần tự từ mười phương đều đến nhóm, ngồi đầy bốn trăm muôn ức na do tha cõi nước ở mỗi phương.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Lúc đó, các Đức Phật đều ngồi tòa sư tử dưới cây báu, đều sai vị thị giả qua thăm viếng Đức Thích Ca Mâu Ni Phật, đều đưa cho đầy bụm hoa báu mà bảo thị giả rằng:</p>
+<p class="viet">Thiện nam tử! Ngươi qua đến núi Kỳ Xà Quật, chỗ của Đức Thích Ca Mâu Ni Phật, theo như lời của ta mà thưa cùng Phật thế này:<br>Như Lai có được ít bệnh ít khổ sức khỏe an vui, và chúng Bồ tát cùng Thanh văn đều an ổn chăng?</p>
+<p class="viet">Rồi đem hoa báu này rải trên Phật để cúng dường mà thưa rằng:<br>Đức Phật kia cùng muốn mở tháp báu này. Các Đức Phật sai người đến cũng như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Đức Phật ngồi dưới cây báu đều sai thị giả mang đầy bụm hoa báu đến núi Kỳ Xà Quật thăm hỏi Đức Thích Ca: ít bệnh ít khổ, khí lực an vui, chúng Bồ Tát và Thanh văn có an ổn chăng; rồi rải hoa cúng dường và thưa rằng các Phật cùng muốn mở tháp báu.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thích Ca Mâu Ni Phật thấy các vị Phật của mình phân thân đến ngồi trên tòa sư tử, đều nghe các Phật cùng muốn đồng mở tháp báu, Phật liền từ chổ ngồi đứng dậy trụ trên hư không, tất cả hàng bốn chúng đồng đứng dậy chấp tay một lòng nhìn Phật.</p>
 <p class="viet">Khi ấy Đức Thích Ca Mâu Ni Phật dùng ngón tay hữu mở cửa tháp bảy báu vang ra tiếng lớn, như tháo khóa chốt mở cửa thành lớn. Tức thời tất cả chúng trong hội đều thấy Đức Đa Bảo Như Lai ở trong tháp báu ngồi tòa sư tử, toàn thân không rã như vào cảnh thiền định lại nghe Phật đó nói:</p>
 <p class="viet">Hay thay! Hay thay!</p>
 <p class="viet">Thích Ca Mâu Ni Phật sướng thích nói kinh Pháp Hoa đó, ta vì nghe kinh đó mà đến cõi này.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Thấy các Phật phân thân đã đến và đều muốn mở tháp, Đức Thích Ca đứng dậy trụ giữa hư không, bốn chúng đứng chắp tay nhìn Phật. Ngài dùng ngón tay phải mở cửa tháp, tiếng vang như mở cửa thành lớn; cả hội thấy Đức Đa Bảo ngồi tòa sư tử, toàn thân không rã như nhập thiền định, và nghe Ngài khen: lành thay, Đức Thích Ca vui nói kinh Pháp Hoa, Ta vì nghe kinh mà đến cõi này.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
 <p class="viet">Bấy giờ, hàng tứ chúng thấy Đức Phật đã diệt độ vô lượng nghìn muôn ức kiếp về trước nói lời như thế đều khen là việc chưa từng có, đều đem hoa trời báu rải trên Đức Phật Đa Bảo và Phật Thích Ca Mâu Ni. Lúc đó Đức Đa Bảo Phật ở trong tháp báu chia nửa tòa cho Thích Ca Mâu Ni Phật mà nói rằng:</p>
 <p class="viet">Thích Ca Mâu Ni có thể đến ngồi trên tòa này. Tức thời Đức Thích Ca Mâu Ni Phật vào trong tháp báu ngồi xếp bằng trên nửa tòa đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Bốn chúng thấy Đức Phật đã diệt độ vô lượng kiếp mà còn nói như vậy, khen là chưa từng có, rải hoa trời cúng dường hai Đức Phật. Đức Đa Bảo chia nửa tòa trong tháp mời Đức Thích Ca ngồi, và Đức Thích Ca liền vào tháp ngồi xếp bằng trên nửa tòa ấy.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
 <p class="viet">Bấy giờ, hàng đại chúng thấy hai Đức Như Lai xếp bằng trên tòa sư tử trong tháp bảy báu thời đều nghĩ rằng:</p>
 <p class="viet">Đức Phật ngồi trên cao xa, cúi mong Đức Như Lai dùng sức thần thông làm cho bọn chúng con đều được ở trên hư không.</p>
 <p class="viet">Tức thời Đức Thích Ca Mâu Ni Phật dùng sức thần thông tiếp hàng đại chúng đều ở hư không, rồi dùng tiếng lớn mà khắp bảo đó rằng:</p>
 <p class="viet">Ai có thể ở trong cõi Ta Bà này rộng nói kinh Diệu Pháp Liên Hoa nay chính phải lúc. Như Lai không bao lâu sẽ vào Niết bàn, Phật muốn đem kinh Pháp Hoa này phó chúc cho có người.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 33b26-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
 
-Hình ảnh hai Đức Phật ngồi chung một tòa (<span class="han">二佛並坐</span>) được khắc rất nhiều trong nghệ thuật Phật giáo Trung Hoa, đặc biệt ở các hang đá Bắc Ngụy. Ý nghĩa thường được nêu: quá khứ và hiện tại không tách rời; giác ngộ không có "của tôi" hay "của ngài". Chi tiết Phật Đa Bảo "toàn thân không rã, như vào thiền định" gợi đến trạng thái định sâu - sự an tĩnh không bị thời gian bào mòn.
+Đại chúng thấy hai Đức Như Lai ngồi trên cao, mong được ở trên hư không; Đức Thích Ca dùng thần lực tiếp đại chúng lên hư không, rồi lớn tiếng hỏi ai có thể ở cõi Ta Bà rộng nói kinh Diệu Pháp Liên Hoa, nay đúng lúc, vì Như Lai không bao lâu sẽ vào Niết bàn và muốn phó chúc kinh này.
 
-Câu hỏi cuối đoạn là trọng tâm thực tế: "Ai có thể ở cõi Ta-bà này rộng nói kinh?" Đức Phật sắp nhập Niết-bàn và cần người tiếp nối. Trong Kinh Đại Bát Niết-bàn (DN 16), Đức Phật cũng dặn sau khi Ngài đi, Pháp và Luật sẽ là thầy; phẩm này đặt cùng câu hỏi bằng ngôn ngữ biểu tượng.
+### Đoạn 15
 
-## Sáu việc khó, chín việc dễ
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Đấng thánh chúa Thế Tôn.<br>Dù diệt độ đã lâu<br>Ở trong tháp báu này<br>Còn vì pháp mà đến<br>Các ông lại thế nào<br>Há chẳng siêng vì pháp?<br>Phật Đa Bảo diệt độ<br>Đã vô lượng số kiếp<br>Nơi nơi đến nghe pháp<br>Vì khó gặp được vậy.<br>Phật kia bản nguyện rằng:<br>Sau khi ta diệt độ<br>Nơi nơi tháp ta qua<br>Thường vì nghe Pháp Hoa<br>Lại vô lượng các Phật.<br>Số nhiều như hằng sa<br>Của ta phân thân ra<br>Vì muốn đến nghe pháp<br>Và cùng để ra mắt<br>Phật diệt độ Đa Bảo.<br>Nên đều bỏ cõi đẹp.<br>Cùng với chúng đệ tử<br>Trời, người, rồng, thần thảy<br>Và các việc cúng dường<br>Muốn pháp lâu ở đời<br>Cho nên đến cõi này.<br>Ta vì các Phật ngồi<br>Dùng sức thần thông lớn<br>Dời vô lượng trời người<br>Làm cho nước thanh tịnh.<br>Các Đức Phật mỗi mỗi<br>Đều đến dưới cây báu<br>Như hoa sen trang nghiêm<br>Nơi ao báu trong sạch<br>Dưới mỗi cây báu đó<br>Có tòa báu sư tử<br>Phật xếp bằng ngồi trên<br>Sáng suốt rất đẹp đẽ<br>Như giữa đêm tối tăm<br>Đốt đuốc lớn lửa sáng.<br>Thân Phật thoảng hương thơm<br>Bay khắp mười phương nước<br>Chúng sanh được hương xông<br>Vui mừng không kể xiết<br>Thí như luồng gió lớn<br>Thổi lay nhánh cây nhỏ<br>Dùng cách phương tiện đó<br>Làm cho pháp ở lâu.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kệ: sáu việc khó, chín việc dễ - T262 phẩm 11</div><div class="kinh-body">
-<p class="han">諸餘經典，數如恒沙，雖說此等，未足為難。若接須彌，擲置他方，無數佛土，亦未為難。若以足指，動大千界，遠擲他國，亦未為難。若立有頂，為眾演說，無量餘經，亦未為難。若佛滅後，於惡世中，能說此經，是則為難。假使有人，手把虛空，而以遊行，亦未為難。於我滅後，若自書持，若使人書，是則為難。若以大地，置足甲上，昇於梵天，亦未為難。佛滅度後，於惡世中，暫讀此經，是則為難。假使劫燒，擔負乾草，入中不燒，亦未為難。我滅度後，若持此經、為一人說，是則為難。若持八萬，四千法藏，十二部經，為人演說，令諸聽者，得六神通，雖能如是，亦未為難。於我滅後，聽受此經，問其義趣，是則為難。若人說法，令千萬億，無量無數，恒沙眾生，得阿羅漢，具六神通，雖有是益，亦未為難。於我滅後，若能奉持，如斯經典，是則為難。我為佛道，於無量土，從始至今，廣說諸經，而於其中，此經第一。若有能持，則持佛身。諸善男子！於我滅後，誰能受持、讀誦此經，今於佛前、自說誓言。此經難持，若暫持者，我則歡喜，諸佛亦然。</p>
-<p class="viet">Bao nhiêu kinh điển khác<br>Số nhiều như hằng sa<br>Dầu nói hết kinh đó<br>Cũng chưa đủ làm khó,<br>Hoặc đem núi Diệu Cao<br>Ném để ở phương khác<br>Cách vô số cõi Phật<br>Cũng chưa lấy làm khó.<br>Nếu người dùng ngón chân<br>Động cõi nước Đại thiên<br>Ném xa qua cõi khác<br>Cũng chưa lấy làm khó,<br>Hoặc đứng trên Hữu Đảnh<br>Nói vô lượng kinh khác<br>Vì để dạy bảo người<br>Cũng chưa lấy làm khó.<br>Nếu sau lúc Phật diệt<br>Người ở trong đời ác<br>Có thể nói kinh này<br>Đây thì rất là khó,<br>Giả sử lại có người<br>Dùng tay nắm hư không<br>Để mà khắp dạo đi<br>Cũng chưa lấy làm khó.<br>Sau khi ta diệt độ<br>Nếu người tự thư trì<br>Hoặc bảo người thư trì<br>Đây thời là rất khó,<br>Hoặc đem cả cõi đất<br>Để trên móng ngón chân<br>Bay lên đến Phạm Thiên<br>Cũng chưa lấy làm khó,<br>Sau khi Phật diệt độ<br>Người ở trong đời ác<br>Tạm đọc kinh pháp này<br>Đây thì mới là khó.<br>Giả sử gặp kiếp Thiêu<br>Gánh mang những cỏ khô<br>Vào lửa không bị cháy<br>Cũng chưa lấy làm khó,<br>Sau khi ta diệt độ<br>Nếu người trì kinh này<br>Vì một người mà nói<br>Đây thì mới là khó<br>Hoặc người trì tám muôn<br>Bốn nghìn các tạng pháp<br>Đủ mười hai bộ kinh<br>Vì người mà diễn nói<br>Khiến các người nghe pháp<br>Đều được sáu thần thông<br>Dù được như thế đó<br>Cũng chưa lấy làm khó<br>Sau khi ta diệt độ<br>Nghe lãnh kinh điển này<br>Hỏi nghĩa thú trong kinh<br>Đây thì mới là khó.<br>Hoặc có người nói pháp<br>Làm cho nghìn muôn ức<br>Đến vô lượng vô số<br>Hằng hà sa chúng sanh<br>Chứng được A la hán<br>Đủ sáu phép thần thông<br>Dầu có lợi ích đó<br>Cũng chưa phải là khó,<br>Sau khi ta diệt độ<br>Nếu người hay phụng trì<br>Những kinh điển như đây<br>Đây thì là rất khó.<br>10. Ta vì hộ Phật đạo<br>Ở trong vô lượng cõi<br>Từ thuở trước đến nay<br>Rộng nói nhiều các kinh<br>Mà ở trong kinh đó<br>Kinh này là bậc nhứt<br>Nếu có người trì được<br>Thì là trì thân Phật,<br>Các Thiện nam tử này<br>Sau khi ta diệt độ<br>Ai có thể thọ trì<br>Và đọc tụng kinh này<br>Thì nay ở trước Phật<br>Nên tự nói lời thệ.<br>Kinh pháp đây khó trì<br>Nếu người tạm trì đó<br>Thời ta rất vui mừng<br>Các Đức Phật cũng thế</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, quyển 4, phẩm 11 (phần kệ) (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-11-hien-buu-thap/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+Kệ tụng: Đức Đa Bảo diệt độ đã lâu còn vì pháp mà đến, sao các ông chẳng siêng vì pháp. Các Phật phân thân nhiều như hằng sa bỏ cõi đẹp đến đây để nghe pháp, ra mắt Đức Đa Bảo, muốn pháp ở lâu nơi đời. Đức Phật dời trời người làm cõi thanh tịnh cho các Phật ngồi; các Ngài sáng rỡ như đuốc lớn giữa đêm tối, hương thân bay khắp mười phương; dùng phương tiện ấy làm cho pháp ở lâu.
 
-Phần kệ cuối phẩm (trích trên) nêu một loạt "việc dễ" phi thường - cầm núi Tu-di ném sang phương khác, mang cỏ khô vào lửa lớn mà không cháy - rồi nói: những việc ấy còn dễ, **giữ gìn và giảng nói kinh sau khi Phật diệt độ mới khó**. Phép so sánh cường điệu ấy nhấn vào điều giản dị: thần thông không khó bằng việc kiên trì sống theo Pháp trong đời thường, khi không còn bậc thầy bên cạnh.
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Nói cùng hàng đại chúng<br>Sau khi ta diệt độ<br>Ai có thể hộ trì<br>Đọc nói kinh pháp này<br>Thời nay ở trước Phật<br>Nên tự phát lời thệ.<br>Coi Phật Đa Bảo kia<br>Dầu đã diệt từ lâu<br>Do bản thệ nguyện rộng<br>Mà còn rền tiếng lớn.<br>Đức Đa Bảo Như Lai<br>Và cùng với thân ta<br>Nhóm họp các hóa Phật<br>Phải nên biết ý này.<br>Các hàng Phật tử thảy<br>Ai có thể hộ pháp<br>Nay nên pháp nguyện lớn<br>Khiến pháp ở đời lâu<br>Có ai hay hộ được<br>Kinh Diệu Pháp Hoa này<br>Thời là đã cúng dường<br>Thích Ca cùng Đa Bảo.<br>Đức Đa Bảo Phật đây<br>Ở trong tháp báu lớn<br>Thường dạo qua mười phương<br>Vì để nghe kinh này.<br>Cũng là để cúng dường<br>Các hóa Phật đến nhóm<br>Trang nghiêm rất sáng đẹp<br>Các thế giới vô lượng.<br>Nếu người nói kinh này<br>Thời là đã thấy ta<br>Cùng Đa Bảo Như Lai<br>Và các vị hóa Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật hỏi ai sau khi Ngài diệt độ có thể hộ trì, đọc nói kinh này thì nay trước Phật hãy tự phát lời thệ. Đức Đa Bảo, thân Đức Thích Ca và các hóa Phật nhóm họp chính là vì ý ấy. Ai hộ trì kinh Diệu Pháp Hoa là đã cúng dường Đức Thích Ca và Đức Đa Bảo; người nói kinh này là đã thấy Đức Phật, Đức Đa Bảo và các hóa Phật.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Tịnh dịch, phẩm 11</div><div class="kinh-body">
+<p class="viet">Các Thiện nam tử này<br>Đều nên suy nghĩ kỹ<br>Đây là việc rất khó<br>Phải phát nguyện rộng lớn<br>Bao nhiêu kinh điển khác<br>Số nhiều như hằng sa<br>Dầu nói hết kinh đó<br>Cũng chưa đủ làm khó,<br>Hoặc đem núi Diệu Cao<br>Ném để ở phương khác<br>Cách vô số cõi Phật<br>Cũng chưa lấy làm khó.<br>Nếu người dùng ngón chân<br>Động cõi nước Đại thiên<br>Ném xa qua cõi khác<br>Cũng chưa lấy làm khó,<br>Hoặc đứng trên Hữu Đảnh<br>Nói vô lượng kinh khác<br>Vì để dạy bảo người<br>Cũng chưa lấy làm khó.<br>Nếu sau lúc Phật diệt<br>Người ở trong đời ác<br>Có thể nói kinh này<br>Đây thì rất là khó,<br>Giả sử lại có người<br>Dùng tay nắm hư không<br>Để mà khắp dạo đi<br>Cũng chưa lấy làm khó.<br>Sau khi ta diệt độ<br>Nếu người tự thư trì<br>Hoặc bảo người thư trì<br>Đây thời là rất khó,<br>Hoặc đem cả cõi đất<br>Để trên móng ngón chân<br>Bay lên đến Phạm Thiên<br>Cũng chưa lấy làm khó,<br>Sau khi Phật diệt độ<br>Người ở trong đời ác<br>Tạm đọc kinh pháp này<br>Đây thì mới là khó.<br>Giả sử gặp kiếp Thiêu<br>Gánh mang những cỏ khô<br>Vào lửa không bị cháy<br>Cũng chưa lấy làm khó,<br>Sau khi ta diệt độ<br>Nếu người trì kinh này<br>Vì một người mà nói<br>Đây thì mới là khó<br>Hoặc người trì tám muôn<br>Bốn nghìn các tạng pháp<br>Đủ mười hai bộ kinh<br>Vì người mà diễn nói<br>Khiến các người nghe pháp<br>Đều được sáu thần thông<br>Dù được như thế đó<br>Cũng chưa lấy làm khó<br>Sau khi ta diệt độ<br>Nghe lãnh kinh điển này<br>Hỏi nghĩa thú trong kinh<br>Đây thì mới là khó.<br>Hoặc có người nói pháp<br>Làm cho nghìn muôn ức<br>Đến vô lượng vô số<br>Hằng hà sa chúng sanh<br>Chứng được A la hán<br>Đủ sáu phép thần thông<br>Dầu có lợi ích đó<br>Cũng chưa phải là khó,<br>Sau khi ta diệt độ<br>Nếu người hay phụng trì<br>Những kinh điển như đây<br>Đây thì là rất khó.<br>10. Ta vì hộ Phật đạo<br>Ở trong vô lượng cõi<br>Từ thuở trước đến nay<br>Rộng nói nhiều các kinh<br>Mà ở trong kinh đó<br>Kinh này là bậc nhứt<br>Nếu có người trì được<br>Thì là trì thân Phật,<br>Các Thiện nam tử này<br>Sau khi ta diệt độ<br>Ai có thể thọ trì<br>Và đọc tụng kinh này<br>Thì nay ở trước Phật<br>Nên tự nói lời thệ.<br>Kinh pháp đây khó trì<br>Nếu người tạm trì đó<br>Thời ta rất vui mừng<br>Các Đức Phật cũng thế<br>Người nào được như vậy<br>Các Đức Phật thường khen<br>Đó là rất dũng mãnh<br>Đó là rất tinh tấn<br>Gọi là người trì giới<br>Bậc tu hạnh Đầu đà<br>Thời chắc sẽ mau được<br>Quả vô thượng Phật đạo.<br>Có thể ở đời sau<br>Đọc trì kinh pháp này<br>Là chơn thật Phật tử<br>Trụ ở bậc thuần thiện,<br>Sau khi Phật diệt độ<br>Có thể hiểu nghĩa này<br>Thì là mắt sáng suốt<br>Của trời người trong đời<br>Ở trong đời kinh sợ<br>Hay nói trong chốc lát<br>Tất cả hàng trời người<br>Đều nên cúng dường đó.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 11; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ nêu các việc khó: nói hằng sa kinh khác, ném núi Diệu Cao sang cõi khác, dùng ngón chân ném cõi đại thiên, nắm hư không mà đi, đội đất bay lên Phạm Thiên, gánh cỏ khô vào lửa kiếp không cháy, nói tám muôn bốn nghìn pháp tạng, khiến hằng sa chúng sinh chứng A la hán, đều chưa gọi là khó. Còn sau khi Phật diệt độ, trong đời ác mà nói, chép, tạm đọc, vì một người nói, hỏi nghĩa, phụng trì kinh này mới thật khó. Trong các kinh, kinh này bậc nhất; trì được kinh là trì thân Phật, là dũng mãnh, tinh tấn, trì giới, tu đầu đà, là chân Phật tử, mắt sáng của trời người, mau được Phật đạo, tất cả trời người nên cúng dường.
 
 ## Ý nghĩa
 

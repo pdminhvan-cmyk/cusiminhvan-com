@@ -22,51 +22,99 @@ Nếu phẩm Thí Dụ trả lời câu hỏi "vì sao có ba thừa", thì ph�
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Bản Hán T262 của Ngài Cưu-ma-la-thập kết thúc phẩm này sau phần kệ; một số bản Phạn và bản dịch khác có thêm thí dụ người mù và thầy thuốc, không có trong T262 nên bài không bàn.
 
-## Một trận mưa cho mọi loài cây
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Mây lớn và cỏ cây - T262 phẩm 5</div><div class="kinh-body">
-<p class="han">迦葉！譬如三千大千世界，山川谿谷土地所生卉木叢林及諸藥草，種類若干，名色各異。密雲彌布，遍覆三千大千世界，一時等澍，其澤普洽。卉木叢林及諸藥草，小根小莖、小枝小葉，中根中莖、中枝中葉，大根大莖、大枝大葉，諸樹大小，隨上中下各有所受。一雲所雨，稱其種性而得生長華菓敷實。雖一地所生，一雨所潤，而諸草木，各有差別。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca diệp! Thí như tam thiên đại thiên thế giới, sơn xuyên khê cốc thổ địa sở sinh hủy mộc tùng lâm cập chư dược thảo, chủng loại nhược can, danh sắc các dị. Mật vân di bố, biến phú tam thiên đại thiên thế giới, nhất thời đẳng chú, kỳ trạch phổ hiệp. Hủy mộc tùng lâm cập chư dược thảo, tiểu căn tiểu hành, tiểu chi tiểu diệp, trung căn trung hành, trung chi trung diệp, đại căn đại hành, đại chi đại diệp, chư thụ đại tiểu, tùy thượng trung hạ các hữu sở thọ. Nhất vân sở vũ, xưng kỳ chủng tính nhi đắc sinh trường hoa quả phu thật. Tuy nhất địa sở sinh, nhất vũ sở nhuận, nhi chư thảo mộc, các hữu sai biệt.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Đức Thế Tôn bảo ngài Ma Ha Ca Diếp và các vị đại đệ tử:</p>
+<p class="viet">Hay thay! Hay thay! Ca Diếp. Khéo nói được công đức chơn thật của Đức Như Lai. Đúng như lời các ông vừa nói; Đức Như Lai lại còn có vô lượng vô biên a tăng kỳ công đức, các ông dầu trải qua vô lượng ức kiếp nói cũng không hết được.</p>
+<p class="viet">Ca Diếp nên biết! Đức Như Lai là vua của các pháp nếu có nói ra lời chi đều không hư dối vậy. Phật ở nơi tất cả pháp dùng sức trí huệ phương tiện mà diễn nói, pháp của Phật nói thảy đều đến bậc Nhứt thiết trí. Đức Như Lai xem biết chỗ quy thú của tất cả pháp; cũng rõ biết chỗ tâm sở hành của tất cả chúng sanh không thấu không ngại. Phật lại ở nơi các pháp rốt ráo rõ biết hết, chỉ bày tất cả trí huệ cho các chúng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn khen ngài Ma Ha Ca Diếp đã khéo nói công đức chân thật của Như Lai, nhưng công đức ấy còn vô lượng, nói trải ức kiếp cũng không hết. Như Lai là vua các pháp, lời nói không hư dối; Ngài dùng trí tuệ phương tiện diễn nói, tất cả đều đưa đến Nhất thiết trí, vì Ngài biết chỗ quy thú của các pháp và tâm hành của mọi chúng sinh.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
 <p class="viet">Ca Diếp! Thí như trong cõi Tam thiên Đại thiên nơi núi, sông, khe, hang, ruộng, đất sanh ra cây cối, lùm rừng và các cỏ thuốc, bao nhiêu giống loại tên gọi màu sắc đều khác. Mây dầy bủa giăng trùm khắp cõi Tam thiên Đại thiên đồng thời mưa xối xuống, khắp nơi nhuần thấm, cây cối lùm rừng và các cỏ thuốc: hoặc thứ gốc nhỏ, thân nhỏ, nhánh nhỏ, lá nhỏ, hoặc thứ gốc chỉ vừa, thân vừa, nhánh vừa, lá vừa; hoặc có thứ gốc lớn, thân lớn, nhánh lớn, lá lớn.</p>
 <p class="viet">Các giống cây lớn nhỏ, tùy hạng thượng trung hạ mà hấp thụ khác nhau. Một cụm mây tuôn mưa xuống xứng theo mỗi giống loại mà cây cỏ được sanh trưởng, đơm bông kết trái. Dầu rằng một cõi đất sanh, một trận mưa thấm nhuần mà các cỏ cây đều có sai khác.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 19a27–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_003" target="_blank" rel="noopener">CBETA T0262, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-5-duoc-thao-du/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu then chốt là: "**dầu rằng một cõi đất sanh, một trận mưa thấm nhuần mà các cỏ cây đều có sai khác**". Thí dụ giữ cả hai mặt: sự bình đẳng của mưa và sự khác biệt của cây. Không có cây nào bị bỏ sót, và cũng không cây nào bị ép phải lớn như cây khác.
+Ví dụ: trong cõi tam thiên đại thiên, cây cối, lùm rừng, cỏ thuốc có đủ loại nhỏ, vừa, lớn. Một đám mây dày trùm khắp, đồng thời mưa xuống; các loài tùy sức thượng, trung, hạ mà hấp thụ khác nhau, mỗi loài đều sinh trưởng, ra hoa kết trái. Cùng một đất, cùng một trận mưa mà cỏ cây vẫn sai khác.
 
-Hình ảnh này nhẹ nhàng gỡ một mặc cảm thường gặp ở người học đạo: so sánh mình với người khác. Mỗi người nhận cùng một giáo pháp theo "gốc, thân, nhánh, lá" của mình; điều quan trọng là có được thấm nhuần và lớn lên hay không.
+### Đoạn 3
 
-## Như Lai như đám mây lớn
-
-<div class="kinh"><div class="kinh-head">Tùy căn cơ mà nói pháp - T262 phẩm 5</div><div class="kinh-body">
-<p class="han">迦葉！當知如來亦復如是，出現於世，如大雲起，以大音聲普遍世界天、人、阿修羅，如彼大雲遍覆三千大千國土。於大眾中、而唱是言：我是如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊，未度者令度，未解者令解，未安者令安，未涅槃者令得涅槃，今世後世，如實知之。我是一切知者、一切見者、知道者、開道者、說道者，汝等天、人、阿修羅眾，皆應到此，為聽法故。爾時無數千萬億種眾生，來至佛所而聽法。如來于時，觀是眾生諸根利鈍、精進懈怠，隨其所堪而為說法，種種無量，皆令歡喜，快得善利。是諸眾生聞是法已，現世安隱，後生善處，以道受樂，亦得聞法。既聞法已，離諸障礙，於諸法中，任力所能，漸得入道。如彼大雲，雨於一切卉木叢林及諸藥草，如其種性，具足蒙潤，各得生長。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca diệp! Đương tri Như Lai diệc phục như thị, xuất hiện ư thế, như đại vân khởi, dĩ đại âm thanh phổ biến thế giới thiên, nhân, A-tu-la, như bỉ đại vân biến phú tam thiên đại thiên quốc thổ. Ư đại chúng trung, nhi xướng thị ngôn: Ngã thị Như Lai, ưng cúng, chính biến tri, minh hành túc, thiện thệ, thế gian giải, vô thượng sĩ, điều ngự trượng phu, thiên nhân sư, Phật, Thế Tôn, vị độ giả lệnh độ, vị giải giả lệnh giải, vị an giả lệnh an, vị Niết-bàn giả lệnh đắc Niết-bàn, kim thế hậu thế, như thật tri chi. Ngã thị nhất thiết tri giả, nhất thiết kiến giả, tri đạo giả, khai đạo giả, thuyết đạo giả, nhữ đẳng thiên, nhân, A-tu-la chúng, giai ưng đáo thử, vi thính pháp cố. Nhĩ thời vô số thiên vạn ức chủng chúng sinh, lai chí Phật sở nhi thính pháp. Như Lai vu thời, quán thị chúng sinh chư căn lợi độn, tinh tiến giải đãi, tùy kỳ sở kham nhi vị thuyết pháp, chủng chủng vô lượng, giai lệnh hoan hỷ, khoái đắc thiện lợi. Thị chư chúng sinh văn thị pháp dĩ, hiện thế an ổn, hậu sinh thiện xứ, dĩ đạo thọ lạc, diệc đắc văn pháp. Ký văn pháp dĩ, ly chư chướng ngại, ư chư pháp trung, nhậm lực sở năng, tiệm đắc nhập đạo. Như bỉ đại vân, vũ ư nhất thiết hủy mộc tùng lâm cập chư dược thảo, như kỳ chủng tính, cụ túc mông nhuận, các đắc sinh trường.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
 <p class="viet">Ca Diếp nên biết! Đức Như Lai cũng lại như thế, hiện ra nơi đời như là vừng mây lớn nổi lên, dùng giọng tiếng lớn vang khắp thế giới cả trời, người, A tu la, như mây lớn kia trùm khắp cõi nước Tam thiên Đại thiên. Phật ở trong đại chúng mà xướng lời nầy:</p>
 <p class="viet">Ta là đấng Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Người chưa được độ thời làm cho được độ, người chưa tỏ ngộ thời làm cho tỏ ngộ, người chưa an thời làm cho được an, người chưa chứng Niết bàn thời làm cho chứng Niết bàn, đời nay và đời sau Phật đều biết đúng như thật. Ta là bậc Nhứt thiết trí, bậc Nhứt thiết kiến, là bậc Tri đạo, bậc Khai đạo, bậc Thuyết đạo. Các ngươi, hàng trời, người, A tu la đều nên đến đây vì để nghe pháp vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Như Lai cũng vậy, xuất hiện nơi đời như đám mây lớn, tiếng Ngài vang khắp trời, người, A tu la. Ngài tuyên bố mình là bậc đủ mười hiệu, làm cho người chưa được độ được độ, chưa ngộ được ngộ, chưa an được an, chưa chứng Niết bàn được chứng; là bậc Nhất thiết trí, biết đạo, mở đạo, nói đạo, và gọi mọi loài đến nghe pháp.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
 <p class="viet">Bấy giờ có vô số nghìn muôn ức loài chúng sanh đi đến chỗ Đức Như Lai xem xét các căn lợi độn, tinh tấn hay giải đãi của chúng sanh đó, thuận vừa sức nó kham được mà vì chúng nói pháp, chủng loại nhiều vô lượng, Phật đều khiến vui mừng được nhiều lợi lành. Các chúng sanh nầy nghe pháp rồi, hiện đời an ổn, đời sau sanh về chỗ lành, do đạo được thọ hưởng vui và cũng được thọ hưởng vui và cũng được nghe pháp, đã nghe pháp rồi lìa khỏi các chướng ngại ở trong các pháp theo sức mình kham được lần lần đều được vào đạo. Như mây lớn kia mưa rưới khắp tất cả cỏ cây lùm rừng và các cỏ thuốc, theo giống của mỗi thứ đều được đượm nhuần đầy đủ, đều được sanh trưởng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 19b06–b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_003" target="_blank" rel="noopener">CBETA T0262, quyển 3</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-5-duoc-thao-du/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
 
-Đức Phật tự xưng mười hiệu — Như Lai, Ứng Cúng, Chánh Biến Tri… — đúng như công thức trong kinh Nikāya và A-hàm. Ngài "xem xét các căn lợi độn, tinh tấn hay giải đãi" rồi nói pháp vừa sức mỗi người. Kết quả được mô tả rất cụ thể: hiện đời an ổn, đời sau sinh chỗ lành, lìa các chướng ngại, "theo sức mình kham được, lần lần đều được vào đạo".
+Vô số chúng sinh đến nghe; Như Lai xem căn lợi hay độn, tinh tấn hay biếng nhác của họ mà nói pháp vừa sức, khiến đều vui mừng, được lợi ích. Nghe pháp rồi, đời này an ổn, đời sau sinh chỗ lành, lìa các chướng ngại và theo sức mình lần lần vào đạo, như cỏ cây nhờ mưa mà theo giống mình sinh trưởng.
 
-Kinh Pāḷi nhiều lần nói đến sự khác nhau về căn (*indriya*) của người nghe. [Kinh Kīṭāgiri (MN 70)](/blog/mn70-kinh-kitagiri-kitagiri/) phân biệt bảy hạng người — từ người giải thoát cả hai phần đến người tùy tín hành — và cho thấy mỗi hạng có việc cần làm riêng. Ý "lần lần vào đạo" cũng gần với lời Phật trong kinh ấy: sự chứng ngộ không đến ngay lập tức, mà do học tuần tự, làm tuần tự, tiến bộ tuần tự.
+### Đoạn 5
 
-## Pháp một tướng, một vị
-
-<div class="kinh"><div class="kinh-head">Vị giải thoát - T262 phẩm 5</div><div class="kinh-body">
-<p class="han">如來說法，一相一味——所謂：解脫相、離相、滅相，究竟至於一切種智。其有眾生聞如來法，若持讀誦，如說修行，所得功德，不自覺知。所以者何？唯有如來知此眾生種相體性，念何事、思何事、修何事，云何念、云何思、云何修，以何法念、以何法思、以何法修，以何法得何法。眾生住於種種之地，唯有如來如實見之，明了無礙。如彼卉木叢林諸藥草等，而不自知上中下性。如來知是一相一味之法——所謂：解脫相、離相、滅相——究竟涅槃常寂滅相，終歸於空。佛知是已，觀眾生心欲而將護之，是故不即為說一切種智。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai thuyết pháp, nhất tướng nhất vị: sở vị: Giải thoát tướng, ly tướng, diệt tướng, cứu cánh chí ư nhất thiết chủng trí. Kỳ hữu chúng sinh văn Như Lai pháp, nhược trì độc tụng, như thuyết tu hành, sở đắc công đức, bất tự giác tri. Sở dĩ giả hà? Duy hữu Như Lai tri thử chúng sinh chủng tướng thể tính, niệm hà sự, tư hà sự, tu hà sự, vân hà niệm, vân hà tư, vân hà tu, dĩ hà pháp niệm, dĩ hà pháp tư, dĩ hà pháp tu, dĩ hà pháp đắc hà pháp. Chúng sinh trụ ư chủng chủng chi địa, duy hữu Như Lai như thật kiến chi, minh liễu vô ngại. Như bỉ hủy mộc tùng lâm chư dược thảo đẳng, nhi bất tự tri thượng trung hạ tính. Như Lai tri thị nhất tướng nhất vị chi pháp: sở vị: Giải thoát tướng, ly tướng, diệt tướng: cứu cánh Niết-bàn thường tịch diệt tướng, chung quy ư không. Phật tri thị dĩ, quán chúng sinh tâm dục nhi tương hộ chi, thị cố bất tức vi thuyết nhất thiết chủng trí.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
 <p class="viet">Đức Như Lai nói pháp một tướng một vị, nghĩa là: tướng giải thoát, tướng xa lìa, tướng diệt, rốt ráo đến bậc Nhứt thiết chủng trí. Có chúng sanh nào nghe pháp của Như Lai hoặc thọ trì đọc tụng, đúng như lời mà tu hành, được công đức tự mình không hay biết.</p>
 <p class="viet">Vì sao? Vì chỉ có Như Lai là biết chủng tướng thể tánh của chúng sanh đó: Nhớ việc gì? Nghĩ việc gì? Tu việc gì? Nhớ thế nào? Nghĩ thế nào? Tu thế nào?</p>
 <p class="viet">Dùng pháp gì để nhớ? Dùng pháp gì để nghĩ? Dùng pháp gì để tu? Dùng pháp gì đặng pháp gì?</p>
 <p class="viet">Chúng sanh ở nơi các bậc, chỉ có Đức Như Lai thấy đó đúng như thật, rõ ràng không bị ngại. Như cây cối lùm rừng các cỏ thuốc kia không tự biết tánh thượng trung hạ của nó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Pháp Như Lai nói là một tướng một vị: tướng giải thoát, tướng xa lìa, tướng diệt, rốt ráo đến Nhất thiết chủng trí. Người nghe, thọ trì, tu đúng như lời thì được công đức mà tự mình không hay biết, vì chỉ Như Lai biết rõ chủng tướng thể tánh của chúng sinh: nhớ gì, nghĩ gì, tu gì, nhớ nghĩ tu thế nào, dùng pháp gì được pháp gì. Như cỏ cây không tự biết mình thuộc hạng thượng, trung hay hạ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
 <p class="viet">Đức Như Lai biết pháp một tướng một vị ấy, nghĩa là: tướng giải thoát, tướng xa lìa, tướng diệt, tướng rốt ráo Niết bàn thường tịch diệt, trọn về nơi không, Phật biết như thế rồi xem xét tâm ưa muốn của chúng sanh mà dắt dìu nó, cho nên chẳng liền vì chúng vội nói Nhứt thiết chủng trí.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 19b23–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_003" target="_blank" rel="noopener">CBETA T0262, quyển 3</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-5-duoc-thao-du/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
 
-"Một tướng một vị" (<span class="han">一相一味</span>) được định nghĩa ngay: **tướng giải thoát, tướng xa lìa, tướng diệt**, rốt ráo là Niết-bàn tịch diệt. Đây là chỗ Pháp Hoa gặp gần như nguyên văn một hình ảnh của kinh Pāḷi: trong Kinh Pahārāda (AN 8.19), Đức Phật nói như đại dương chỉ có một vị mặn, Pháp và Luật này cũng chỉ có một vị là **vị giải thoát**.
+Như Lai biết pháp một tướng một vị ấy rốt ráo là Niết bàn thường tịch diệt, trọn về nơi không; nhưng Ngài xem tâm ưa muốn của chúng sinh mà dắt dìu, nên không vội nói ngay Nhất thiết chủng trí.
 
-Đoạn này còn có một nhận xét tinh tế: chúng sinh tu hành "được công đức tự mình không hay biết", như cỏ cây "không tự biết tánh thượng trung hạ của nó". Người tu không cần đo đạc mình đang ở bậc nào; việc cần làm là tiếp tục thấm nhuần. Và vì biết căn cơ của người nghe, Phật "chẳng liền vội nói Nhất thiết chủng trí" — sự chậm rãi cũng là lòng từ.
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
+<p class="viet">Ca Diếp! Các ông rất là hy hữu, có thể biết rõ Đức Như Lai tùy cơ nghi nói pháp, hay tin hay nhận.</p>
+<p class="viet">Vì sao? Vì các Đức Phật Thế Tôn tùy cơ nghi nói pháp khó hiểu khó biết.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật khen Ca Diếp và các đệ tử thật hy hữu, vì đã biết và tin nhận việc Như Lai tùy cơ nghi nói pháp; bởi pháp tùy cơ của chư Phật vốn khó hiểu khó biết.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
+<p class="viet">Khi đó Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Pháp vương phá các cõi<br>Hiện ra trong thế gian<br>Theo tánh của chúng sanh<br>Dùng các cách nói pháp<br>Đức Như Lai tôn trọng<br>Trí huệ rất sâu xa<br>Lâu giữ pháp yếu này<br>Chẳng vội liền nói ra<br>Người trí nếu được nghe<br>Thời có thể tin hiểu,<br>Kẻ không trí nghi hối<br>Thời bèn là mất hẳn.<br>Ca Diếp! Vì cớ đó<br>Theo sức chúng nói pháp<br>Dùng các món nhân duyên<br>Cho chúng được chánh kiến<br>Ca Diếp! Ông nên biết<br>Thí như vừng mây lớn<br>Nổi lên trong thế gian<br>Che trùm khắp tất cả<br>Mây trí huệ chứa nhuần<br>Chớp nhoáng sáng chói lòa<br>Tiếng sấm xa vang động<br>Khiến mọi loài vui đẹp<br>Nhật quang bị che khuất<br>Trên mặt đất mát mẻ<br>Mây mù sa bủa gần<br>Dường có thể nắm tới.<br>Trận mưa đó khắp cùng<br>Bốn phương đều xối xuống<br>Dòng nước tuôn vô lượng<br>Cõi đất đều rút đầy<br>Nơi núi sông hang hiểm<br>Chỗ rậm rợp sanh ra<br>Những cây cối cỏ thuốc<br>Các thứ cây lớn nhỏ<br>Trăm giống lúa mộng mạ<br>Các thứ mía cùng nho<br>Nhờ nước mưa đượm nhuần<br>Thảy đều tươi tốt cả.<br>Đất khô khắp được rưới<br>Thuốc cây đều sum sê<br>Vừng mây kia mưa xuống<br>Nước mưa thuần một vị<br>Mà cỏ cây lùm rừng<br>Tất cả các giống cây<br>Hạng thượng trung cùng hạ<br>Xứng theo tánh lớn nhỏ<br>Đều được sanh trưởng cả.<br>Gốc thân nhánh và lá<br>Trổ bông trái sắc vàng<br>Một trận mưa rưới đến<br>Cây cỏ đều thấm mướt<br>Theo thể tướng của nó<br>Tánh loại chia lớn nhỏ<br>Nước đượm nhuần vẫn một<br>Mà đều được sum sê.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: Pháp vương theo tánh chúng sinh mà nói pháp bằng nhiều cách, lâu giữ pháp yếu không vội nói, vì người trí nghe thì tin hiểu, kẻ không trí nghi hối thì mất hẳn. Rồi kệ tả đám mây lớn với chớp sáng, sấm vang, mưa khắp bốn phương; nước mưa thuần một vị mà cỏ cây theo tánh lớn nhỏ đều được sum suê.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
+<p class="viet">Đức Phật cũng như thế<br>Hiện ra nơi trong đời<br>Ví như vầng mây lớn<br>Che trùm khắp tất cả<br>Đã hiện ra trong đời<br>Bèn vì các chúng sanh<br>Phân biệt diễn nói bày<br>Nghĩa thật của các pháp<br>Đấng Đại thánh Thế Tôn<br>Ở trong hàng trời người<br>Nơi tất cả chúng hội<br>Mà tuyên nói lời nầy:<br>Ta là bậc Như Lai<br>Là đấng Lưỡng túc tôn<br>Hiện ra nơi trong đời<br>Dường như vầng mây lớn<br>Thấm nhuần khắp tất cả<br>Những chúng sanh khô khao<br>Đều làm cho lìa khổ<br>Được an ổn vui sướng<br>Hưởng sự vui thế gian<br>Cùng sự vui Niết bàn.<br>Các chúng trời người nầy<br>Một lòng khéo lóng nghe<br>Đều nên đến cả đây<br>Ra mắt đấng vô thượng.<br>Ta là đấng Thế Tôn<br>Không có ai bằng được<br>Muốn an ổn chúng sanh<br>Nên hiện ra trong đời<br>Vì các đại chúng nói<br>Pháp cam lồ trong sạch<br>Pháp đó thuần một vị<br>Giải thoát Niết bàn thôi.<br>Dùng một giọng tiếng mầu<br>Diễn xướng nghĩa nhiệm nầy<br>Đều thường vì Đại thừa<br>Mà kết làm nhân duyên.<br>Ta xem tất cả chúng<br>Khắp đều bình đẳng cả<br>Không có lòng bỉ thử<br>Cũng không có hạn ngại<br>Hằng vì tất cả chúng<br>Mà bình đẳng nói pháp<br>Như khi vì một người<br>Lúc chúng đông cũng vậy.<br>Thường diễn nói pháp luôn<br>Từng không việc gì khác<br>Ngồi, đứng, hoặc đến, đi<br>Trọn không hề nhàm mỏi<br>Đầy đủ cho thế gian<br>Như mưa khắp thấm nhuần<br>Sang hèn cùng thượng hạ<br>Giữ giới hay phá giới<br>Oai nghi được đầy đủ<br>Và chẳng được đầy đủ<br>Người chánh kiến tà kiến<br>Kẻ độn căn lợi căn<br>Khắp rưới cho mưa pháp<br>Mà không chút nhàm mỏi.<br>Tất cả hàng chúng sanh<br>Được nghe pháp của ta<br>Tùy sức mình lãnh lấy<br>Trụ ở các nơi các bậïc<br>Hoặc là ở trời, người<br>Làm Chuyển luân thánh vương<br>Trời Thích, Phạm, các vua<br>Đó là cỏ thuốc nhỏ<br>Hoặc rõ pháp vô lậu<br>Hay chứng được Niết bàn<br>Khởi sáu pháp thần thông<br>Và được ba món minh<br>Ở riêng trong núi rừng<br>Thường hành môn thiền định<br>Chứng được bậc Duyên giác<br>Là cỏ thuốc bậc trung.<br>Hoặc cầu bực Thế Tôn<br>Ta sẽ được thành Phật<br>Tu hành tinh tấn, định<br>Là cỏ thuốc bậc thượng<br>Lại có hàng Phật tử<br>Chuyên tâm nơi Phật đạo<br>Thường thật hành từ bi<br>Tự biết mình làm Phật<br>Quyết định không còn nghi<br>Gọi đó là cây nhỏ.<br>Hoặc an trụ thần thông<br>Chuyển bất thối pháp luân<br>Độ vô lượng muôn ức<br>Trăm nghìn loài chúng sanh<br>Bồ tát hạng như thế<br>Gọi đó là cây lớn.<br>Phật chỉ bình đẳng nói<br>Như nước mưa một vị<br>Theo căn tánh chúng sanh<br>Mà hưởng thọ không đồng<br>Như những cỏ cây kia<br>Được đượm nhuần đều khác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật như đám mây ấy, tuyên bố mình đến để thấm nhuần chúng sinh khô khát, cho được vui thế gian và vui Niết bàn. Ngài nói pháp thuần một vị là giải thoát Niết bàn, nhìn tất cả bình đẳng, không bỉ thử, nói cho một người hay cho đại chúng cũng vậy, không hề nhàm mỏi. Chúng sinh tùy sức nhận lãnh: trời người, Chuyển luân vương là cỏ thuốc nhỏ; người chứng vô lậu, Duyên giác là cỏ thuốc bậc trung; người cầu thành Phật là cỏ thuốc bậc thượng; Bồ Tát quyết định thành Phật là cây nhỏ; Bồ Tát an trụ thần thông, chuyển pháp luân bất thối là cây lớn.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 5</div><div class="kinh-body">
+<p class="viet">Phật dùng món dụ nầy<br>Để phương tiện chỉ bày<br>Các thứ lời lẽ hay<br>Đều diễn nói một pháp<br>Ở nơi trí huệ Phật<br>Như một giọt trong biển.<br>Ta rưới trận mưa pháp<br>Đầy đủ khắp thế gian<br>Pháp mầu thuần một vị<br>Tùy sức riêng tu hành,<br>Như thể lùm rừng kia<br>Và cỏ thuốc những cây<br>Tùy giống lớn hay nhỏ<br>Lần lần thêm sum suê<br>Pháp của các Đức Phật<br>Thường dùng thuần một vị<br>Khiến cho các thế gian<br>Đều khắp được đầy đủ<br>Lần lựa siêng tu hành<br>Rồi đều được đạo quả.<br>Hàng Thanh văn, Duyên giác,<br>Ở nơi chốn núi rừng,<br>Trụ thân hình rốt sau<br>Nghe Phật pháp được quả<br>Nếu các vị Bồ tát<br>Trí huệ rất vững bền<br>Rõ suốt cả ba cõi<br>Cầu được thừa tối thượng<br>Đó gọi là cây nhỏ<br>Mà được thêm lớn tốt.<br>Lại có vị trụ thiền<br>Được sức thần thông lớn<br>Nghe nói các pháp không<br>Lòng rất sanh vui mừng<br>Phóng vô số hào quang<br>Độ các loài chúng sanh<br>Đó gọi là cây lớn<br>Mà được thêm lớn tốt<br>Như thế, Ca Diếp này!<br>Đức Phật nói pháp ra<br>Thí như vầng mây lớn<br>Dùng nước mưa một vị<br>Đượm nhuần nơi hoa người<br>Đều được kết trái cả.<br>Ca Diếp ông phải biết<br>Ta dùng các nhân duyên<br>Các món thí dụ thảy<br>Để chỉ bày đạo Phật<br>Đó là ta phương tiện<br>Các Đức Phật cũng thế<br>Nay ta vì các ông<br>Nói việc rất chân thật<br>Các chúng thuộc Thanh văn<br>Đều chẳng phải diệt độ<br>Chỗ các ông tu hành<br>Là đạo của Bồ tát<br>Lần lần tu học xong<br>Thảy đều sẽ thành Phật.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 5; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ kết: các lời dụ đều là phương tiện để diễn một pháp. Mưa pháp một vị khắp thế gian, mỗi người tùy sức tu hành mà lần lần được đạo quả. Ngay đây Đức Phật nói việc chân thật: hàng Thanh văn chưa phải là diệt độ; chỗ tu hành của các vị chính là đạo Bồ Tát, lần lần tu học xong đều sẽ thành Phật.
 
 ## Ý nghĩa
 

@@ -22,45 +22,180 @@ Theo các ghi chép kinh lục, phẩm này ban đầu không có trong bản La
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Đề-bà-đạt-đa, thiện tri thức
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nhân thiện tri thức - T262 phẩm 12</div><div class="kinh-body">
-<p class="han">佛告諸比丘：爾時王者，則我身是；時仙人者，今提婆達多是。由提婆達多善知識故，令我具足六波羅蜜，慈悲喜捨，三十二相，八十種好，紫磨金色，十力、四無所畏、四攝法、十八不共神通道力，成等正覺，廣度眾生，皆因提婆達多善知識故。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: Nhĩ thời vương giả, tắc ngã thân thị; thời tiên nhân giả, kim đề bà đạt đa thị. Do đề bà đạt đa thiện tri thức cố, lệnh ngã cụ túc lục Ba-la-mật, từ bi hỷ xả, tam thập nhị tướng, bát thập chủng hảo, tử ma kim sắc, thập lực, tứ vô sở úy, tứ nhiếp pháp, thập bát bất cộng thần thông đạo lực, thành đẳng chính giác, quảng độ chúng sinh, giai nhân đề bà đạt đa thiện tri thức cố.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Đức Phật bảo các vị Bồ tát và hàng trời, người, bốn chúng:</p>
+<p class="viet">Ta ở trong vô lượng kiếp về thời quá khứ cầu kinh Pháp Hoa không có lười mỏi. Trong nhiều kiếp thường làm vị quốc vương phát nguyện cầu đạo Vô thượng Bồ đề, lòng bất thối chuyển. Vì muốn đầy đủ Lục độ Ba la mật nên siêng làm việc bố thí lòng không lẫn tiếc, bố thí voi, ngựa, bảy báu, nước thành, vợ, con, tôi tớ, bạn bè, cho đến đầu, mắt, tủy, óc, thân, thịt, tay, chân, chẳng tiếc thân mạng.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kể: trong vô lượng kiếp quá khứ, Ngài cầu kinh Pháp Hoa không hề lười mỏi. Nhiều kiếp làm quốc vương, phát nguyện cầu Vô thượng Bồ đề không thối chuyển; để đầy đủ Lục độ, Ngài bố thí không lẫn tiếc, từ voi ngựa, bảy báu, nước thành, vợ con cho đến đầu mắt, tủy não, thân mạng.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Thuở đó, nhân dân trong đời sống lâu vô lượng, vua vì mến pháp nên thôi bỏ ngôi vua, giao việc trị nước cho thái tử. Đánh trống ra lệnh cầu pháp khắp bốn phương:<br>Ai có thể vì ta nói pháp Đại thừa, thời ta sẽ trọn đời cung cấp hầu hạ.</p>
+<p class="viet">Khi ấy có vị tiên nhơn đến thưa cùng vua rằng:<br>Ta có pháp Đại thừa tên là kinh Diệu Pháp Liên Hoa, nếu đại vương không trái ý ta, ta sẽ vì đại vương mà tuyên nói.</p>
+<p class="viet">Vua nghe lời vị tiên nhơn nói, vui mừng hớn hở, liền đi theo vị tiên nhơn để cung cấp việc cần dùng: hoặc hái trái, gánh nước, hoặc lượm củi, nấu ăn cho đến dùng thân mình làm giường ghế, thân tâm không biết mỏi. Thuở đó theo phụng thờ vị tiên nhơn trải qua một nghìn năm, vì trọng pháp nên siêng năng cung cấp hầu hạ cho tiên nhơn không thiếu thốn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Vì mến pháp, vua giao nước cho thái tử, đánh trống cầu pháp khắp bốn phương, hứa trọn đời hầu hạ ai nói pháp Đại thừa cho mình. Một vị tiên nhân đến nói mình có kinh Diệu Pháp Liên Hoa, sẽ nói nếu vua không trái ý. Vua vui mừng theo hầu: hái trái, gánh nước, lượm củi, nấu ăn, cả lấy thân làm giường ghế, suốt một nghìn năm không mỏi vì trọng pháp.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Ta nhớ kiếp quá khứ<br>Vì cầu pháp Đại thừa<br>Dầu làm vị quốc vương<br>Chẳng ham vui ngũ dục<br>Đánh chuông rao bốn phương<br>Ai có pháp Đại thừa<br>Nếu vì ta giải nói<br>Thân sẽ làm tôi tớ.<br>Giờ có tiên Trường Thọ<br>Đến thưa cùng Đại vương<br>Ta có pháp nhiệm mầu<br>Trong đời ít có được<br>Nếu có thể tu hành<br>Ta sẽ vì ông nói.<br>Khi vua nghe tiên nói<br>Sanh lòng rất vui đẹp<br>Liền đi theo tiên nhơn<br>Cung cấp đồ cần dùng<br>Lượm củi và rau trái<br>Theo lời cung kính dâng<br>Lòng ham pháp Đại thừa<br>Thân tâm không lười mỏi,<br>Khắp vì các chúng sanh<br>Siêng cầu pháp mầu lớn<br>Cũng không vì thân mình<br>Cùng với vui ngũ dục<br>Nên dầu làm vua lớn<br>Siêng cầu được pháp này<br>Do đó được thành Phật<br>Nay vẫn vì ông nói.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: dù làm vua, Ngài không ham năm dục, rao cầu pháp Đại thừa, nguyện làm tôi tớ cho người nói pháp; tiên Trường Thọ đến, vua cung kính hầu hạ. Ngài cầu pháp vì khắp chúng sinh, không vì thân mình, và do đó được thành Phật, nay nói lại cho đại chúng.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
 <p class="viet">Phật bảo các Tỳ kheo rằng:</p>
 <p class="viet">Thuở ấy, vua đó thời chính thân ta, còn tiên nhơn đó nay chính là ông Đề Bà Đạt Đa. Do nhờ ông thiện tri thức Đề Bà Đạt Đa làm cho ta đầy đủ Lục độ Ba la mật, từ bi hỷ xả, ba mươi hai tướng tốt, tám mươi món đẹp, thân sắc vàng tía, mười trí lực, bốn món vô sở úy, bốn món nhiếp pháp, mười tám món bất cộng, thần thông đạo lực, thành bậc chánh đẳng chánh giác rộng độ chúng sanh, tất cả công đức đó đều là nhân thiện tri thức Đề Bà Đạt Đa cả.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 34c25-35a01 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-12-de-ba-dat-da/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
 
-Trong Luật tạng Pali (Cullavagga 7), Đề-bà-đạt-đa là người lăn đá hại Phật, thả voi dữ, rồi tách Tăng. Kinh Pali không gọi ông là thiện tri thức; trái lại, Đức Phật nói lợi dưỡng và danh tiếng đã hủy hoại ông "như cây chuối ra buồng thì chết" (SN 17.35). Phẩm 12 không phủ nhận những điều ấy. Nó nói một điều khác: chính người gây nghịch cảnh đã giúp vị Bồ-tát tròn đầy hạnh [nhẫn nhục](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/) và các ba-la-mật.
+Đức Phật cho biết vị vua ấy chính là Ngài, còn tiên nhân nay là Đề Bà Đạt Đa. Nhờ thiện tri thức Đề Bà Đạt Đa mà Ngài đầy đủ Lục độ, từ bi hỷ xả, các tướng tốt, mười lực, bốn vô sở úy, mười tám pháp bất cộng, thành Chánh đẳng Chánh giác; tất cả công đức ấy đều nhân nơi Đề Bà Đạt Đa.
 
-Đọc theo hướng tu tập, đây không phải lời biện hộ cho cái ác, mà là cách nhìn: nghịch cảnh là nơi tâm được thử thách và lớn lên. Khi bị đối xử bất công, người tu quán sát cảm thọ và phản ứng của mình, không nuôi sân hận - điều [MN 21](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/) gọi là giữ tâm như đất, như hư không. Việc Đề-bà-đạt-đa cũng được thọ ký nói lên rằng nghiệp ác dù nặng vẫn không đóng vĩnh viễn con đường thiện; tương tự trong kinh Pali, [Angulimāla](/blog/mn86-kinh-angulimala-angulimala/) từng giết người vẫn chuyển hóa được.
+### Đoạn 5
 
-## Long nữ hiến châu
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Phật bảo hàng tứ chúng:</p>
+<p class="viet">Qua vô lượng kiếp về sau, ông Đề Bà Đạt Đa sẽ được thành Phật hiệu là Thiên Vương Như Lai, Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn. Cõi nước đó tên là Thiên Đạo, lúc Thiên Vương Phật trụ ở đời hai mươi trung kiếp, rộng vì các chúng sanh mà nói pháp mầu, hằng hà sa chúng sanh được quả A la hán, vô lượng chúng sanh phát tâm Duyên giác, hằng hà sa chúng sanh phát tâm vô thượng đạo, được vô sanh nhẫn đến bậc Bất thối chuyển.</p>
+<p class="viet">Sau khi Đức Thiên Vương Phật nhập Niết bàn, Chánh pháp trụ lại đời hai mươi trung kiếp, toàn thân xá lợi dựng tháp bằng bảy báu, cao sáu mươi do tuần. Các hàng trời nhân dân đều đem hoa đẹp, hương bột, hương xoa, hương đốt, y phục, chuỗi ngọc, tràng phan, lọng báu, kỹ nhạc, ca tụng để lễ lạy cúng dường tháp đẹp bằng bảy báu đó. Vô lượng chúng sanh được quả A la hán, vô lượng chúng sanh ngộ Bích chi Phật, bất khả tư nghì chúng sanh phát tâm Bồ đề đến bậc Bất thối chuyển.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Long nữ thành Phật - T262 phẩm 12</div><div class="kinh-body">
-<p class="han">時舍利弗語龍女言：汝謂不久得無上道，是事難信。所以者何？女身垢穢，非是法器，云何能得無上菩提。佛道懸曠，經無量劫勤苦積行，具修諸度，然後乃成。又女人身猶有五障：一者、不得作梵天王，二者、帝釋，三者、魔王，四者、轉輪聖王，五者、佛身。云何女身速得成佛？爾時龍女有一寶珠，價直三千大千世界，持以上佛。佛即受之。龍女謂智積菩薩、尊者舍利弗言：我獻寶珠，世尊納受，是事疾不？答言：甚疾。女言：以汝神力，觀我成佛，復速於此。當時眾會，皆見龍女忽然之間變成男子，具菩薩行，即往南方無垢世界，坐寶蓮華，成等正覺，三十二相、八十種好，普為十方一切眾生演說妙法。爾時娑婆世界，菩薩、聲聞、天龍八部、人與非人，皆遙見彼龍女成佛，普為時會人天說法，心大歡喜，悉遙敬禮。無量眾生，聞法解悟，得不退轉；無量眾生，得受道記。無垢世界，六反震動；娑婆世界，三千眾生住不退地，三千眾生發菩提心而得受記。智積菩薩及舍利弗，一切眾會，默然信受。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời Xá-lợi-phất ngữ long nữ ngôn: Nhữ vị bất cửu đắc vô thượng đạo, thị sự nan tín. Sở dĩ giả hà? Nữ thân cấu uế, phi thị pháp khí, vân hà năng đắc vô thượng bồ-đề. Phật đạo huyền khoáng, kinh vô lượng kiếp cần khổ tích hành, cụ tu chư độ, nhiên hậu nãi thành. Hựu nữ nhân thân do hữu ngũ chướng: Nhất giả, bất đắc tác phạm thiên vương, nhị giả, Đế Thích, tam giả, ma vương, tứ giả, Chuyển luân thánh vương, ngũ giả, Phật thân. Vân hà nữ thân tốc đắc thành Phật? Nhĩ thời long nữ hữu nhất bảo châu, giá trực tam thiên đại thiên thế giới, trì dĩ thượng Phật. Phật tức thọ chi. Long nữ vị trí tích Bồ-tát, tôn giả Xá-lợi-phất ngôn: Ngã hiến bảo châu, Thế Tôn nạp thọ, thị sự tật phủ? Đáp ngôn: Thậm tật. Nữ ngôn: Dĩ nhữ thần lực, quán ngã thành Phật, phục tốc ư thử. Đương thời chúng hội, giai kiến long nữ hốt nhiên chi gian biến thành nam tử, cụ Bồ-tát hành, tức vãng nam phương vô cấu thế giới, tọa bảo liên hoa, thành đẳng chính giác, tam thập nhị tướng, bát thập chủng hảo, phổ vi thập phương nhất thiết chúng sinh diễn thuyết diệu pháp. Nhĩ thời Ta-bà thế giới, Bồ-tát, Thanh văn, thiên long bát bộ, nhân dữ phi nhân, giai dao kiến bỉ long nữ thành Phật, phổ vi thời hội nhân thiên thuyết pháp, tâm đại hoan hỷ, tất dao kính lễ. Vô lượng chúng sinh, văn pháp giải ngộ, đắc bất thoái chuyển; vô lượng chúng sinh, đắc thọ đạo ký. Vô cấu thế giới, lục phản chấn động; Ta-bà thế giới, tam thiên chúng sinh trụ bất thoái địa, tam thiên chúng sinh phát bồ-đề tâm nhi đắc thọ ký. Trí tích Bồ-tát cập Xá-lợi-phất, nhất thiết chúng hội, mặc nhiên tín thọ.</p>
+Đức Phật thọ ký: qua vô lượng kiếp, Đề Bà Đạt Đa sẽ thành Phật hiệu Thiên Vương Như Lai, nước Thiên Đạo, trụ đời hai mươi trung kiếp, độ hằng hà sa chúng sinh chứng A la hán, phát tâm Duyên giác, phát tâm vô thượng đạo. Sau khi Ngài nhập Niết bàn, toàn thân xá lợi được thờ trong tháp bảy báu, trời người cúng dường, vô lượng chúng sinh được lợi ích.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ kheo:</p>
+<p class="viet">Trong đời vị lai, nếu có kẻ thiện nam, người thiện nữ nghe kinh Diệu Pháp Liên Hoa phẩm Đề Bà Đạt Đa, sanh lòng trong sạch kính tin chẳng sanh nghi lầm, thời chẳng đọa địa ngục, ngạ quỷ, súc sanh, được sanh ở trước các Đức Phật trong mười phương, chỗ người đó sanh ra thường được nghe kinh này. Nếu sanh vào cõi nhân thiên thời hưởng sự vui thắng diệu, nếu sanh ở trước Phật thờì từ hoa sen hóa sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Đời vị lai, người thiện nam, thiện nữ nghe phẩm Đề Bà Đạt Đa mà tâm trong sạch kính tin, không nghi, thì không đọa ba đường ác, được sinh trước chư Phật mười phương, thường nghe kinh này; sinh cõi trời người thì hưởng vui thù thắng, sinh trước Phật thì hóa sinh từ hoa sen.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Bấy giờ, ở hạ phương vị Bồ tát theo hầu Đức Đa Bảo Như Lai tên là Trí Tích bạch với Đức Đa Bảo Phật nên trở về bổn quốc. Đức Thích Ca Mâu Ni Phật bảo Trí Tích rằng:</p>
+<p class="viet">Thiện nam tử! Chờ giây lát, cõi đây có Bồ tát tên Văn Thù Sư Lợi có thể cùng ra mắt nhau luận nói pháp mầu rồi sẽ về bổn độ.</p>
+<p class="viet">Lúc đó, Ngài Văn Thù Sư Lợi ngồi hoa sen nghìn cánh lớn như bánh xe, các vị Bồ tát cùng theo cũng ngồi hoa sen báu, từ nơi cung rồng Ta Kiệt La trong biển lớn tự nhiên vọt lên trụ trong hư không, đến núi Linh Thứu, từ trên hoa sen bước xuống đến chỗ Phật, làm lễ xong, qua chỗ Trí Tích cùng hỏi thăm nhau rồi ngồi một phía.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Trí Tích, thị giả của Đức Đa Bảo, thưa xin về bổn quốc; Đức Thích Ca bảo chờ giây lát để gặp Bồ Tát Văn Thù Sư Lợi luận pháp. Ngài Văn Thù ngồi hoa sen nghìn cánh, cùng các Bồ Tát từ cung rồng Ta Kiệt La dưới biển vọt lên, đến núi Linh Thứu lễ Phật rồi chào hỏi Trí Tích.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Ngài Trí Tích Bồ tát hỏi Ngài Văn Thù Sư Lợi rằng:</p>
+<p class="viet">Ngài qua cung rồng hóa độ chúng sanh số được bao nhiêu?</p>
+<p class="viet">Ngài Văn Thù Sư Lợi nói:</p>
+<p class="viet">Số đó vô lượng không thể tánh kể, chẳng phải miệng nói được, chẳng phải tâm lường được, chờ chừng giây lát sẽ tự chứng biết.</p>
+<p class="viet">Ngài Văn Thù nói chưa dứt lời, liền có vô số Bồ tát ngồi hoa sen báu từ biển vọt lên đến núi Linh Thứu trụ giữa hư không. Các vị Bồ tát này đều là của Ngài Văn Thù Sư Lợi hóa độ, đủ hạnh Bồ tát đều chung luận nói Lục độ Ba la mật. Những vị mà trước kia là Thanh văn ở giữa hư không nói hạnh Thanh văn nay đều tu hành Nghĩa không của Đại thừa.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Trí Tích hỏi Ngài Văn Thù đã hóa độ được bao nhiêu chúng sinh ở cung rồng; Ngài đáp số ấy không thể kể, chờ giây lát sẽ tự thấy. Liền có vô số Bồ Tát ngồi hoa sen từ biển vọt lên trụ giữa hư không, đều do Ngài Văn Thù hóa độ, cùng luận Lục độ; những vị trước là Thanh văn nay đều tu nghĩa Không của Đại thừa.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Ngài Văn Thù Sư Lợi nói với Ngài Trí Tích rằng:</p>
+<p class="viet">Tôi giáo hóa ở nơi biển việc đó như thế.</p>
+<p class="viet">Lúc ấy, Ngài Văn Thù Sư Lợi nói kệ khen rằng:</p>
+<p class="viet">Đại trí đức mạnh mẽ<br>Hóa độ vô lượng chúng<br>Nay trong hội lớn này<br>Và tôi đều đã thấy<br>Diễn nói nghĩa thật tướng<br>Mở bày pháp nhứt thừa<br>Rộng độ các chúng sanh<br>Khiến mau thành Bồ đề.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Văn Thù nói việc giáo hóa ở biển là như thế. Theo bản dịch, Ngài Văn Thù nói kệ khen bậc đại trí đức mạnh mẽ hóa độ vô lượng chúng, diễn nghĩa thật tướng, mở bày pháp Nhất thừa, khiến chúng sinh mau thành Bồ đề.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Ngài Văn Thù Sư Lợi nói:</p>
+<p class="viet">Ta ở biển chỉ thường tuyên nói kinh Diệu Pháp Liên Hoa.</p>
+<p class="viet">Ngài Trí Tích hỏi Ngài Văn thù sư lợi rằng:</p>
+<p class="viet">Kinh này rất sâu vi diệu là báu trong các kinh, trong đời rất ít có vậy có chúng sanh nào siêng năng tinh tấn tu hành kinh này mau được thành Phật chăng?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Văn Thù cho biết ở biển chỉ thường tuyên nói kinh Diệu Pháp Liên Hoa. Trí Tích hỏi: kinh này sâu mầu, là báu trong các kinh, vậy có chúng sinh nào siêng tu kinh này mà mau thành Phật chăng?
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Ngài Văn Thù Sư Lợi nói:</p>
+<p class="viet">Có con gái của vua rồng Ta Kiệt La mới tám tuổi mà căn tánh lanh lẹ, có trí huệ, khéo biết các căn tánh hành nghiệp của chúng sanh, được pháp tổng trì, các tạng pháp kín rất sâu của các Phật nói đều có thể thọ trì, sâu vào thiền định, rõ thấu các pháp.</p>
+<p class="viet">Trong khoảnh sát na phát tâm Bồ đề được bậc Bất thối chuyển, biện tài vô ngại, thương nhớ chúng sanh như con đỏ, công đức đầy đủ, lòng nghĩ miệng nói pháp nhiệm mầu rộng lớn, từ bi nhân đức khiêm nhường, ý chí hòa nhã, nàng ấy có thể đến Bồ đề.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Văn Thù đáp: có con gái vua rồng Ta Kiệt La mới tám tuổi, căn tánh lanh lợi, có trí tuệ, biết căn tánh hành nghiệp chúng sinh, được tổng trì, thọ trì tạng pháp sâu kín của chư Phật, sâu vào thiền định. Trong khoảnh sát na nàng phát tâm Bồ đề, được bất thối chuyển, biện tài vô ngại, thương chúng sinh như con đỏ, từ bi khiêm hòa, có thể đến Bồ đề.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Trí Tích Bồ tát nói rằng:</p>
+<p class="viet">Tôi thấy Đức Thích Ca Như Lai ở trong vô lượng kiếp làm những hạnh khổ khó làm, chứa nhiều công đức để cầu đạo Bồ đề chưa từng có lúc thôi dứt: Ta xem trong cõi Tam thiên Đại thiên nhẫn đến không có chỗ nhỏ bằng hạt cải, mà không phải là chỗ của Bồ tát bỏ thân mạng để vì lợi ích chúng sanh, vậy sau mới được thành đạo Bồ đề, chẳng tin Long nữ đó ở trong khoảng giây lát chứng thành bậc chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Trí Tích không tin: Đức Thích Ca trải vô lượng kiếp làm hạnh khó làm, trong cõi tam thiên đại thiên không chỗ nào nhỏ bằng hạt cải mà không phải là nơi Ngài bỏ thân mạng vì chúng sinh, vậy sau mới thành đạo; sao Long nữ có thể thành chánh giác trong giây lát.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">Nói luận chưa xong, lúc đó con gái của Long vương bỗng hiện ra nơi trước đầu mặt lễ kính Phật rồi đứng một phía nói kệ khen rằng:</p>
+<p class="viet">Thấu rõ tướng tội phước<br>Khắp soi cả mười phương<br>Pháp thân tịnh vi diệu<br>Đủ ba mươi hai tướng<br>Dùng tám mươi món tốt<br>Để trang nghiêm Pháp thân<br>Trời, người đều kính ngưỡng<br>Long thần thảy cung kính<br>Tất cả loài chúng sanh<br>Không ai chẳng tôn phụng<br>Lại nghe thành Bồ đề<br>Chỉ Phật nên chứng biết<br>Tôi nói pháp Đại thừa<br>Độ thoát khổ chúng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Lời chưa dứt, Long nữ hiện ra lễ Phật, nói kệ khen Đức Phật thấu rõ tướng tội phước, pháp thân vi diệu đủ tướng tốt, trời người đều kính ngưỡng; nàng nói việc thành Bồ đề chỉ Phật chứng biết, và nàng sẽ nói pháp Đại thừa độ chúng sinh khổ.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
 <p class="viet">Bấy giờ, ngài Xá Lợi Phất nói với Long nữ rằng:</p>
 <p class="viet">Ngươi nói không bao lâu chứng được đạo vô thượng, việc đó khó tin.</p>
 <p class="viet">Vì sao? Vì thân gái nhơ uế chẳng phải là pháp khí, thế nào có thể được thành Vô thượng Chánh giác?</p>
 <p class="viet">Đạo Phật xa rộng phải trải qua vô lượng kiếp cần khổ chứa nhóm công hạnh, tu đủ các độ, vậy sau mới thành được. Lại thân gái còn có năm điều chướng: một, chẳng được làm Phạm Thiên vương; hai, chẳng được làm Đế Thích; ba, chẳng được làm Ma vương; bốn, chẳng được làm Chuyển luân thánh vương; năm, chẳng được làm Phật.</p>
 <p class="viet">Thế nào thân gái được mau thành Phật?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Xá Lợi Phất cho rằng việc ấy khó tin: thân nữ nhơ uế chẳng phải pháp khí, đạo Phật phải trải vô lượng kiếp tu đủ các độ mới thành; lại thân nữ có năm chướng, không được làm Phạm Thiên vương, Đế Thích, Ma vương, Chuyển luân thánh vương và Phật. Vậy làm sao mau thành Phật.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
 <p class="viet">Lúc đó, Long nữ có một hột châu báu, giá trị bằng cõi Tam thiên Đại thiên đem dâng Đức Phật. Phật liền nhận lấy. Long nữ nói với Trí Tích Bồ tát cùng tôn giả Xá Lợi Phất rằng:</p>
 <p class="viet">Tôi hiến châu báu, Đức Thế Tôn nạp thọ, việc đó có mau chăng?</p>
 <p class="viet">Đáp:</p>
 <p class="viet">Rất mau.</p>
 <p class="viet">Long nữ nói:</p>
 <p class="viet">Lấy sức thần của các ông xem tôi thành Phật lại mau hơn việc đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Long nữ dâng Đức Phật một viên châu giá trị bằng cõi tam thiên đại thiên, Đức Phật liền nhận. Nàng hỏi Trí Tích và Xá Lợi Phất việc ấy có mau không; các vị đáp rất mau. Nàng nói: hãy dùng sức thần của các ông mà xem, tôi thành Phật còn mau hơn thế.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
 <p class="viet">Đang lúc đó cả chúng hội đều thấy Long nữ thoạt nhiên biến thành nam tử, đủ hạnh Bồ tát, liền qua cõi Vô Cấu ở phương Nam, ngồi tòa sen báu thành bậc chánh đẳng chánh giác, đủ ba mươi hai tướng, tám mươi món đẹp, khắp vì tất cả chúng sanh trong mười phương mà diễn nói pháp mầu.</p>
 <p class="viet">Khi ấy trong cõi Ta Bà hàng Bồ tát, Thanh văn, trời, rồng, bát bộ, nhơn cùng phi nhơn đều xa thấy Long nữ kia thành Phật khắp vì hàng nhơn, thiên trong hội đó mà nói pháp, sanh lòng vui mừng đều xa kính lạy, vô lượng chúng sanh nghe pháp tỏ ngộ được bậc Bất thối chuyển, vô lượng chúng sanh được lãnh lời thọ ký thành Phật. Cõi Vô Cấu sáu điệu vang động, cõi Ta Bà ba nghìn chúng sanh phát lòng Bồ đề mà được lãnh lời thọ ký.</p>
 <p class="viet">Trí Tích Bồ Tát và ngài Xá Lợi Phất tất cả trong chúng hội yên lặng mà tin nhận đó.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 35c06-c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-12-de-ba-dat-da/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
 
-Lời của Tôn giả Xá-lợi-phất phản ánh quan niệm phổ biến thời bấy giờ: thân nữ là chướng ngại. Câu chuyện Long nữ đặt quan niệm ấy trước một sự kiện khiến cả hội "yên lặng tin nhận". Chi tiết "biến thành nam tử" thường được các nhà chú giải hiện đại đọc là sự nhượng bộ với quan niệm đương thời, còn điểm chính là: tuổi tác, giới tính hay xuất thân không quyết định khả năng giác ngộ.
+Ngay lúc ấy cả hội thấy Long nữ biến thành nam tử, đủ hạnh Bồ Tát, qua cõi Vô Cấu phương Nam ngồi tòa sen báu thành Chánh đẳng Chánh giác, đủ tướng tốt, nói pháp cho chúng sinh mười phương. Đại chúng cõi Ta Bà xa thấy đều vui mừng kính lạy; vô lượng chúng sinh được bất thối chuyển và được thọ ký. Trí Tích, Xá Lợi Phất và cả hội yên lặng tin nhận.
 
-Kinh Pali đã có tiếng nói tương tự. Khi Ma vương chế giễu Tỳ-kheo-ni Somā rằng "trí đàn bà chỉ hai ngón tay", bà đáp: khi tâm đã khéo định, trí tuệ đã hiện khởi, thì thân nữ có can hệ gì (SN 5.2). Trưởng Lão Ni Kệ (Therīgāthā) ghi lại lời của hàng trăm vị ni chứng quả. Viên châu Long nữ dâng có thể hiểu như toàn bộ con người được trao trọn cho đạo - và sự "nhanh" là sự quyết định không do dự của tâm.
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Tịnh dịch, phẩm 12</div><div class="kinh-body">
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 12; trích nguyên văn trọn đoạn</span></div></div>
+
+Phẩm kết bằng lời quy kính chư Phật, Bồ Tát trong hội Pháp Hoa.
 
 ## Ý nghĩa
 

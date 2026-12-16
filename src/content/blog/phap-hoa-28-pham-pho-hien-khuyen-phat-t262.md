@@ -22,60 +22,151 @@ Phẩm 28 là phẩm cuối của quyển 7, T262. "Khuyến phát" nghĩa là k
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Bốn pháp để được kinh
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phật đáp Phổ Hiền - T262 phẩm 28</div><div class="kinh-body">
-<p class="han">佛告普賢菩薩：若善男子、善女人，成就四法，於如來滅後，當得是法華經：一者、為諸佛護念，二者、殖眾德本，三者、入正定聚，四者、發救一切眾生之心。善男子、善女人，如是成就四法，於如來滅後，必得是經。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Phổ Hiền Bồ-tát: Nhược thiện nam tử, thiện nữ nhân, thành tựu tứ pháp, ư Như Lai diệt hậu, đương đắc thị Pháp-Hoa kinh: Nhất giả, vị chư Phật hộ niệm, nhị giả, thực chúng đức bản, tam giả, nhập chính định tụ, tứ giả, phát cứu nhất thiết chúng sinh chi tâm. Thiện nam tử, thiện nữ nhân, như thị thành tựu tứ pháp, ư Như Lai diệt hậu, tất đắc thị kinh.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Ngài Phổ Hiền Bồ tát dùng sức thần thông tự tại oai đức danh văn, cùng vô lượng vô biên bất khả xưng sổ chúng Đại Bồ tát từ phương Đông mà đến; các nước đi ngang qua khắp đều rung động, rưới hoa sen báu, trổi vô lượng trăm nghìn muôn ức các thứ kỹ nhạc.</p>
+<p class="viet">Lại cùng vô số các đại chúng: trời, rồng, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la dà, nhơn, phi nhơn… vây quanh, đều hiện sức oai đức thần thông đến cõi Ta Bà trong núi Kỳ Xà Quật, đầu mặt lạy Đức Thích Ca Mâu Ni Phật đi quanh bên hữu bảy vòng, bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con ở nơi nước của Đức Bảo Oai Đức Thượng Vương Phật, xa nghe cõi Ta Bà này nói kinh Pháp Hoa, nên cùng với vô lượng vô biên trăm nghìn muôn ức chúng Bồ tát đồng đến để nghe thọ, cúi mong Đức Thế Tôn nên vì chúng con nói đó.</p>
+<p class="viet">Nếu Thiện nam tử, Thiện nữ nhơn sau khi Như Lai diệt độ, thế nào mà có thể được kinh Pháp Hoa này.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Phổ Hiền cùng vô lượng Đại Bồ Tát từ phương Đông đến, các nước đi qua đều rung động, mưa hoa sen báu, trỗi kỹ nhạc; tám bộ chúng vây quanh. Ngài lễ Đức Thích Ca, nhiễu bảy vòng, thưa rằng từ cõi Phật Bảo Oai Đức Thượng Vương nghe cõi Ta Bà nói kinh Pháp Hoa nên đến nghe, và hỏi: sau khi Như Lai diệt độ, làm sao người thiện nam, thiện nữ có thể được kinh này.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
 <p class="viet">Phật bảo Phổ Hiền Bồ tát rằng:</p>
 <p class="viet">Nếu Thiện nam tử, Thiện nữ nhơn thành tựu bốn pháp, thì sau khi Như Lai diệt độ sẽ được kinh Pháp Hoa này: một là được các Đức Phật hộ niệm; hai là trồng các gốc công đức; ba là vào trong chánh định; bốn là phát lòng cứu tất cả chúng sanh.</p>
 <p class="viet">Thiện nam tử, Thiện nữ nhơn thành tựu bốn pháp như thế, sau khi Như Lai diệt độ quyết được kinh này.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 61a17-a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-27-pho-hien-bo-tat-khuyen-phat/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
 
-Bốn pháp này có thể đọc rất gần với con đường căn bản. "Được chư Phật hộ niệm" là sống trong Pháp mà chư Phật đã dạy. "Trồng các gốc công đức" là giới và các việc lành. "Vào chánh định tụ" (<span class="han">入正定聚</span>) là nhóm người đã chắc chắn hướng về giải thoát - trong kinh Pali, người đã vào "dòng" (Dự lưu) được gọi là *niyato sambodhiparāyaṇo*, chắc chắn đi đến giác ngộ (SN 55.1). Và "phát tâm cứu tất cả chúng sanh" là tâm từ bi rộng lớn của Bồ-tát. Nói gọn: được kinh không phải là có cuốn kinh, mà là có đủ nhân duyên để Pháp sống trong mình.
+Đức Phật dạy thành tựu bốn pháp thì sau khi Như Lai diệt độ quyết được kinh này: được chư Phật hộ niệm, trồng các gốc công đức, vào trong chánh định, và phát lòng cứu tất cả chúng sinh.
 
-## Voi trắng sáu ngà bên người tụng kinh
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Lời nguyện của Phổ Hiền - T262 phẩm 28</div><div class="kinh-body">
-<p class="han">是人若行、若立讀誦此經，我爾時乘六牙白象王，與大菩薩眾俱詣其所，而自現身，供養守護，安慰其心，亦為供養法華經故。是人若坐思惟此經，爾時我復乘白象王現其人前，其人若於法華經有所忘失一句一偈，我當教之，與共讀誦，還令通利。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị nhân nhược hành, nhược lập độc tụng thử kinh, ngã nhĩ thời thừa lục nha bạch tượng vương, dữ đại Bồ-tát chúng câu nghệ kỳ sở, nhi tự hiện thân, cúng dưỡng thủ hộ, an úy kỳ tâm, diệc vi cúng dưỡng Pháp-Hoa kinh cố. Thị nhân nhược tọa tư duy thử kinh, nhĩ thời ngã phục thừa bạch tượng vương hiện kỳ nhân tiền, kỳ nhân nhược ư Pháp-Hoa kinh hữu sở vong thất nhất cú nhất kệ, ngã đương giáo chi, dữ cộng độc tụng, hoàn lệnh thông lợi.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Lúc đó Ngài Phổ Hiền Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Năm trăm năm sau trong đời ác trược nếu có người thọ trì kinh điển này, con sẽ giữ gìn trừ các sự khổ hoạn làm cho được an ổn, khiến không ai được tiện lợi rình tìm làm hại; hoặc ma, hoặc con trai của ma, hoặc con gái của ma, hoặc dân ma, hoặc người bị ma dựa, hoặc Dạ xoa, hoặc La sát, hoặc Cưu bàn trà hoặc Tỳ xá xà, hoặc Cát giá, hoặc Phú đan na, hoặc Vi đà la,… những kẻ làm hại người đều chẳng được tiện lợi.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Phổ Hiền phát nguyện: năm trăm năm sau, trong đời ác trược, ai thọ trì kinh này thì Ngài sẽ giữ gìn, trừ khổ hoạn, khiến được an ổn; ma, quyến thuộc ma, Dạ xoa, La sát và các loài làm hại khác đều không thể tìm dịp hãm hại.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
 <p class="viet">Người đó hoặc đi, hoặc đứng, đọc tụng kinh này, bấy giờ con cưỡi tượng vương trắng sáu ngà cùng chúng Đại Bồ tát, đều đến chỗ người đó mà tự hiện thân ra, để cúng dường thủ hộ an ủi tâm người đó, cũng để cúng dường kinh Pháp Hoa.</p>
 <p class="viet">Người đó nếu ngồi suy nghĩ kinh này, bấy giờ con lại cưỡi tượng vương trắng hiện ra trước người đó, người đó nếu ở trong kinh Pháp Hoa có quên mất một câu một bài kệ, con sẽ dạy người đó chung cùng đọc tụng, làm cho thông thuộc.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 61a28-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-27-pho-hien-bo-tat-khuyen-phat/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Bấy giờ, người thọ trì đọc tụng kinh Pháp Hoa được thấy thân con, lòng rất vui mừng lại càng tinh tấn, do thấy thân con nên liền được Tam ma địa và Đà la ni tên là Triền Đà la ni, Pháp âm phương tiện Đà la ni, được những môn Đà la ni như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
 
-Voi trắng sáu ngà là hình ảnh quen thuộc trong truyền thống Phật giáo (giấc mơ của hoàng hậu Māyā, tiền thân Chaddanta). Truyền thống Đại Thừa thường giải sáu ngà là sáu ba-la-mật, voi là sức vững chãi, nhẫn nại. Đọc như vậy, lời nguyện "con cưỡi voi trắng hiện ra trước người đó" không phải hứa một phép mầu đến từ bên ngoài, mà là: khi đi đứng, ngồi suy nghĩ đều với kinh, thì hạnh nguyện tự hiện trong người tu.
+Người ấy đi đứng tụng kinh, Ngài cưỡi voi trắng sáu ngà cùng các Đại Bồ Tát đến hiện thân, cúng dường, thủ hộ, an ủi tâm người ấy. Khi người ấy ngồi suy nghĩ kinh mà quên một câu một kệ, Ngài sẽ cùng đọc tụng cho thông thuộc. Thấy thân Ngài, người ấy vui mừng tinh tấn thêm, được Tam ma địa và các môn Đà la ni như Triền Đà la ni, Pháp âm phương tiện Đà la ni.
 
-Chi tiết đáng quý nhất là: nếu người ấy quên một câu, một bài kệ, Phổ Hiền sẽ cùng đọc tụng cho thông thuộc. Đây đúng là việc của chánh niệm (*sati*) - kinh Pali định nghĩa niệm là "nhớ được, nhắc lại được điều đã làm, đã nói từ lâu" (SN 48.10), và kể rằng người nghe Pháp thuộc lòng, dù quên, khi tái sinh "câu Pháp hiện về" rồi nhanh chóng nhớ lại (AN 4.191).
+### Đoạn 5
 
-## Chân dung người tu hạnh Phổ Hiền
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Nếu đời sau, sau năm trăm năm trong đời ác trược, hàng Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di, người cầu tìm, người thọ trì, người đọc tụng, người biên chép, mà muốn tu tập kinh Pháp Hoa này, thời trong hai mươi mốt ngày, phải một lòng tinh tấn, mãn hai mươi mốt ngày rồi, con sẽ cưỡi voi trắng sáu ngà, cùng vô lượng Bồ tát vây quanh, dùng thân mà tất cả chúng sanh ưa thấy, hiện nơi trước người đó để vì nói pháp chỉ dạy cho lợi ích vui mừng cũng lại cho chú Đà la ni.</p>
+<p class="viet">Được chú Đà la ni này thì không có phi nhơn nào có thể phá hoại được, cũng chẳng bị người nữ làm hoặc loạn. Con cũng đích thân thường hộ người đó. Cúi mong Đức Thế Tôn nghe con nói chú Đà la ni này, liền ở trước Phật mà nói chú rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Lời Phật dạy Phổ Hiền - T262 phẩm 28</div><div class="kinh-body">
-<p class="han">如是之人不復貪著世樂，不好外道經書、手筆，亦復不喜親近其人及諸惡者——若屠兒、若畜猪羊雞狗、若獵師、若衒賣女色；是人心意質直，有正憶念，有福德力；是人不為三毒所惱，亦復不為嫉妬、我慢、邪慢、增上慢所惱；是人少欲知足，能修普賢之行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị chi nhân bất phục tham trước thế lạc, bất hảo ngoại đạo kinh thư, thủ bút, diệc phục bất hỷ thân cận kỳ nhân cập chư ác giả: nhược đồ nhi, nhược súc trư dương kê cẩu, nhược liệp sư, nhược huyễn mại nữ sắc; thị nhân tâm ý chất trực, hữu chính ức niệm, hữu phúc đức lực; thị nhân bất vi tam độc sở não, diệc phục bất vi tật đố, ngã mạn, tà mạn, tăng thượng mạn sở não; thị nhân thiểu dục tri túc, năng tu Phổ Hiền chi hành.</p>
+Nếu người tu tập kinh Pháp Hoa một lòng tinh tấn hai mươi mốt ngày, Ngài sẽ cưỡi voi trắng sáu ngà, cùng vô lượng Bồ Tát hiện thân mà chúng sinh ưa thấy, nói pháp chỉ dạy và trao chú Đà la ni. Được chú này thì phi nhân không phá hoại được, người nữ không làm mê loạn được; Ngài cũng đích thân thường hộ trì người ấy.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Ađanđê Đanđapàti Đanđavatàni Đanđacùxalê Đanđaxùđari Đari Xùđarapàti Butđapasỳani Đaràni Avatàni Samvatàni Sangapàrisìtê Sanganìgatàni Đạcmapàri Sìtê Sacva Satva Rutacô Salỳa Nugatê Sima Viriđìtê.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Phổ Hiền nói thần chú Đà la ni ngay trước Đức Phật. Thần chú được giữ nguyên theo bản dịch, không giải nghĩa.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Nếu có Bồ tát nào được nghe chú Đà la ni này, phải biết đó là sức thần thông của Phổ Hiền.</p>
+<p class="viet">Nếu kinh Pháp Hoa lưu hành trong Diêm Phù Đề có người thọ trì, thời nên nghĩ rằng: đều là sức oai thần của Phổ Hiền.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài thưa: Bồ Tát nào được nghe chú này, nên biết là nhờ sức thần thông của Phổ Hiền; kinh Pháp Hoa lưu hành ở Diêm Phù Đề mà có người thọ trì, cũng nên nghĩ đều là nhờ sức oai thần của Phổ Hiền.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Nếu có người thọ trì đọc tụng ghi nhớ chân chánh hiểu nghĩa thú trong kinh đúng như lời mà tu hành, phải biết người đó tu hạnh Phổ Hiền, ở nơi vô lượng vô biên các Đức Phật, sâu trồng gốc lành, được các Như Lai, lấy tay xoa đầu. Nếu chỉ in chép, người này mạng chung sẽ sanh lên trời Đao Lợi.</p>
+<p class="viet">Bấy giờ, bốn muôn tám nghìn Thiên nữ trổi các kỹ nhạc mà đến rước, người đó liền đội mũ bảy báu ở trong hàng thể nữ, vui chơi khoái lạc, huống là thọ trì, đọc tụng, ghi nhớ chân chánh hiểu nghĩa thú kinh, đúng như lời mà tu hành.</p>
+<p class="viet">Nếu có người nào thọ trì, đọc tụng, giải nghĩa thú kinh, người đó khi mạng chung được nghìn Đức Phật trao tay, khiến chẳng sợ sệt, chẳng đọa vào đường dữ, liền lên cung trời Đâu Suất, chỗ Di Lặc Bồ tát mà sanh vào trong hàng quyến thuộc trăm nghìn muôn ức Thiên nữ, Đức Di Lặc Bồ tát có ba mươi hai tướng, chúng Đại Bồ tát cùng nhau vây quanh. Có công đức lợi ích như thế cho nên người trí phải một lòng tự chép hoặc bảo người chép thọ trì, đọc tụng, ghi nhớ chân chánh đúng như lời mà tu hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Người thọ trì, đọc tụng, nhớ đúng, hiểu nghĩa và tu đúng như lời là tu hạnh Phổ Hiền, được chư Như Lai xoa đầu. Chỉ biên chép thôi, khi mạng chung cũng sinh lên cõi trời Đao Lợi; huống là thọ trì, hiểu nghĩa. Người thọ trì, giải nghĩa thì khi mạng chung được nghìn Đức Phật trao tay, không sợ hãi, không đọa đường ác, sinh lên cõi trời Đâu Suất chỗ Bồ Tát Di Lặc. Vì vậy người trí nên một lòng tự chép hoặc bảo người chép, thọ trì, tu đúng như lời.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Con nay dùng sức thần thông giữ gìn kinh này, sau khi Như Lai diệt độ, làm cho rộng lưu bố trong Diêm Phù Đề khiến chẳng dứt mất.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ Tát Phổ Hiền nguyện dùng sức thần thông giữ gìn kinh này, sau khi Như Lai diệt độ khiến kinh lưu bố rộng khắp Diêm Phù Đề, không dứt mất.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, Đức Thích Ca Mâu Ni Phật khen rằng:</p>
+<p class="viet">Hay thay! Hay thay! Phổ Hiền! Ông có thể hỗ trợ kinh này làm cho nhiều chúng sanh an vui lợi ích, ông đã thành tựu bất khả tư nghì công đức, lòng từ bi sâu lớn, từ lâu xa đến nay phát tâm Vô thượng Chánh đẳng Chánh giác, mà có thể thực hành nguyện thần thông đó, để giữ gìn kinh này. Ta sẽ dùng sức thần thông giữ gìn người hay thọ trì danh hiệu Phổ Hiền Bồ tát.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thích Ca khen ngợi: Phổ Hiền đã thành tựu công đức không thể nghĩ bàn, lòng từ bi sâu lớn, từ lâu phát tâm Vô thượng Bồ đề mà thực hành nguyện thần thông giữ gìn kinh này. Đức Phật cũng sẽ dùng sức thần thông giữ gìn người thọ trì danh hiệu Bồ Tát Phổ Hiền.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Phổ Hiền! Nếu có người thọ trì, đọc tụng, ghi nhớ chân chánh tu tập biên chép kinh Pháp Hoa này, phải biết người đó thì là thấy Đức Thích Ca Mâu Ni Phật, như từ miệng Phật mà nghe kinh điển này.</p>
+<p class="viet">Phải biết người đó cúng dường cho Đức Thích Ca Mâu Ni Phật, phải biết người đó được Phật Ngài khen lành thay, phải biết người đó được Thích Ca Mâu Ni Phật lấy tay xoa đầu.</p>
+<p class="viet">Phải biết người ấy được Đức Thích Ca Mâu Ni Phật, lấy y trùm cho.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Người thọ trì, đọc tụng, tu tập, biên chép kinh Pháp Hoa thì như được thấy Đức Thích Ca, như từ miệng Phật nghe kinh; người ấy là cúng dường Đức Phật, được Phật khen lành thay, được Phật xoa đầu và lấy y trùm cho.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
 <p class="viet">Người như thế chẳng còn ham ưa sự vui trong đời, chẳng ưa kinh sách viết chép của ngoại đạo, cũng lại chẳng ưa gần gũi ngoại đạo và các kẻ ác, hoặc kẻ hàng thịt, hoặc kẻ nuôi heo, dê, gà, chó, hoặc thợ săn, hoặc kẻ buôn bán sắc gái.</p>
 <p class="viet">Người đó tâm ý ngay thật có lòng nghĩ nhớ chơn chính có sức phước đức. Người đó chẳng bị ba món độc làm não hại, cũng chẳng bị tánh ghen ghét, ngã mạn, tà mạn, tăng thượng mạn làm não hại.</p>
 <p class="viet">Người đó ít muốn biết đủ, có thể tu hạnh Phổ Hiền.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 62a03-a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-27-pho-hien-bo-tat-khuyen-phat/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
 
-Đây có lẽ là đoạn thực tế nhất của phẩm cuối. Người tu hạnh Phổ Hiền không được mô tả bằng thần thông, mà bằng những đức rất căn bản: tránh nghề sát sinh và buôn bán sắc dục (gần với chánh nghiệp, chánh mạng trong [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)); tâm ý ngay thật; có chánh niệm; không bị ba độc tham - sân - si làm não hại; không bị ganh ghét và [các thứ mạn](/tra-cuu/kieu-man/) chi phối; và **[ít muốn biết đủ](/tra-cuu/thieu-duc-tri-tuc/)**. Kinh Pali có danh sách gần như trùng: tám điều suy niệm của bậc đại nhân mở đầu bằng "Pháp này dành cho người ít muốn, không phải người nhiều muốn; cho người biết đủ, không phải người không biết đủ" (AN 8.30 Anuruddha).
+Người như thế không còn ham vui thế gian, không ưa sách ngoại đạo, không gần kẻ ác và những nghề sát hại, buôn bán sắc dục. Tâm ý ngay thẳng, chánh niệm, có sức phước đức; không bị ba độc, ghen ghét và các thứ mạn làm não hại; ít muốn biết đủ, có thể tu hạnh Phổ Hiền.
 
-Hạnh lớn nhất của Đại Thừa, rốt cuộc, được đo bằng những điều nhỏ nhất của đời sống hằng ngày.
+### Đoạn 13
 
-## Kính người trì kinh như kính Phật
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Phổ Hiền! Sau khi Như Lai diệt độ, năm trăm năm sau, nếu có người nào thấy người thọ trì đọc tụng kinh Pháp Hoa phải nghĩ rằng:<br>Người này chẳng bao lâu sẽ đến đạo tràng, phá các chúng ma thành Vô thượng Chánh đẳng Chánh giác, Chuyển pháp luân, đánh pháp cổ, thổi pháp loa, rưới pháp vũ, sẽ ngồi trên pháp tòa sư tử trong đại chúng trời người.</p>
+<p class="viet">Phổ Hiền! Nếu ở đời sau, có người thọ trì đọc tụng kinh điển này, người đó chẳng còn lại ham ưa y phục, giường nằm, những vật nuôi sống, chỗ mong cầu chẳng luống, cũng ở trong hiện đời được phước báo đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Lời kết của Phật - T262 phẩm 28</div><div class="kinh-body">
-<p class="han">是故，普賢！若見受持是經典者，當起遠迎，當如敬佛。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố, Phổ Hiền! Nhược kiến thọ trì thị kinh điển giả, đương khởi viễn nghênh, đương như kính Phật.</p>
+Năm trăm năm sau, thấy người thọ trì kinh Pháp Hoa, nên nghĩ rằng người ấy chẳng bao lâu sẽ đến đạo tràng, phá ma, thành Chánh giác, chuyển pháp luân, ngồi pháp tòa sư tử. Người ấy không ham y phục, đồ dùng; điều mong cầu không luống uổng, ngay đời hiện tại được phước báo.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Nếu có người khinh chê đó rằng:<br>Ông là người điên cuồng vậy, luống làm hạnh ấy trọn không được lợi ích. Tội báo như thế sẽ đời đời không mắt. Nếu có người cúng dường khen ngợi đó, sẽ ở trong đời này được quả báo hiện tại.</p>
+<p class="viet">Nếu lại thấy người thọ trì kinh này mà nói bày lỗi quấy của người đó, hoặc thực, hoặc chẳng thực, người này trong hiện đời mắc bệnh bạch lại. Nếu khinh cười người trì kinh sẽ đời đời răng nướu thưa thiếu, môi xấu, mũi xẹp, tay chân cong quẹo, mắt lé, thân thể hôi dơ, ghẻ dữ máu mủ, bụng thũng hơi ngắn, bị các bệnh nặng dữ.</p>
 <p class="viet">Cho nên Phổ Hiền! Nếu thấy người thọ trì kinh điển này phải đứng dậy xa rước, phải như kính Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 62a23-a24 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-27-pho-hien-bo-tat-khuyen-phat/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
 
-Ngay trước câu này, kinh liệt kê những quả báo nặng cho ai chê bai, bới lỗi người trì kinh. Nên đọc các hình ảnh ấy theo tinh thần nghiệp báo (lời nói ác gieo quả khổ) và như lời răn, không phải như lời nguyền. Kinh Pali cũng nói rõ: lời nói ác như cây búa mọc trong miệng, tự chặt mình (Snp 3.10, SN 6.10). Điều kinh muốn để lại là thái độ: thấy ai đang thực hành Pháp thì đứng dậy, kính trọng như kính Phật - vì Phật dạy "ai thấy Pháp là thấy Ta" (SN 22.87).
+Ai khinh chê người trì kinh là điên cuồng, làm việc vô ích thì đời đời chịu quả báo không mắt; ai cúng dường, khen ngợi thì đời này được quả báo hiện tiền. Nói lỗi người trì kinh, dù thật hay không thật, hiện đời mắc bệnh hủi; khinh cười người trì kinh thì đời đời thân tướng xấu xí, mang nhiều bệnh nặng. Vì vậy, thấy người thọ trì kinh này phải đứng dậy đón từ xa, kính như kính Phật.
 
-Kinh Pháp Hoa khép lại ở đây, không phải bằng một cảnh thần thông, mà bằng lời dặn hãy kính trọng nhau trên con đường tu.
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 28</div><div class="kinh-body">
+<p class="viet">Lúc Phật nói phẩm Phổ Hiền Bồ Tát Khuyến Phát này có hằng hà sa vô lượng vô biên Bồ tát được trăm nghìn muôn ức môn Triền Đà la ni, Tam thiên Đại thiên thế giới vi trần số các Đại Bồ tát, đủ đạo Phổ Hiền.</p>
+<p class="viet">Lúc Phật nói kinh này, Phổ Hiền,… các vị Bồ tát, Xá Lợi Phất,… các vị Thanh văn và hàng trời, rồng, nhơn, phi nhơn,… tất cả đại chúng đều rất vui thọ trì lời Phật làm lễ mà đi.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 28; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi Đức Phật nói phẩm này, vô lượng Bồ Tát được trăm nghìn muôn ức môn Triền Đà la ni; số Đại Bồ tát nhiều như vi trần tam thiên đại thiên thế giới đầy đủ đạo Phổ Hiền. Kinh nói xong, Bồ Tát, Thanh văn, trời, rồng, người và phi nhân, tất cả đại chúng đều rất vui mừng, thọ trì lời Phật, làm lễ mà lui.
 
 ## Ý nghĩa
 
