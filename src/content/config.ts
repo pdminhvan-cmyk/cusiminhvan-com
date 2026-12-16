@@ -37,6 +37,7 @@ const reference = defineCollection({
     aliases: z.array(z.string()).default([]),
     summary: z.string(),            // mô tả ngắn (hiện ở trang tra cứu)
     posts: z.array(z.object({ slug: z.string(), title: z.string() })).default([]),  // bài có đề cập
+    readingOrder: z.array(z.string()).optional(), // tác phẩm: thứ tự đọc (slug bài) khi bài không đánh số
     related: z.array(z.object({ label: z.string(), url: z.string() })).default([]), // kinh/bài liên quan
     updated: z.coerce.date().optional(),
     // Mở rộng (tùy chọn) — mục cũ không cần

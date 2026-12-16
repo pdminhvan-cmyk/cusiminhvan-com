@@ -57,6 +57,13 @@ const normT = (s: any) => String(s || '').toLowerCase().replace(/\s*\(.*?\)\s*/g
 const SNUM = /^([a-z0-9-]+?)-(?:dieu-|chuong-|pham-|phan-|quyen-|bai-|hoi-|chuyen-|kinh-)?(\d+)(?:-|$)/;
 export function workToc(ref: any, blog: any[]) {
   const d = ref.data;
+  if (d.readingOrder && d.readingOrder.length) {
+    const by = new Map(blog.filter((p) => !p.data.draft).map((p) => [p.slug, p]));
+    const main = d.readingOrder.map((x: string) => by.get(x)).filter(Boolean);
+    const ms = new Set(d.readingOrder);
+    const other = (d.posts || []).map((x: any) => by.get(x.slug)).filter((x: any) => x && !ms.has(x.slug));
+    return { main, other };
+  }
   const keys = new Set([d.term, ...(d.aliases || [])].map(normT).filter((k) => k.length > 3));
   const own = new Set((d.posts || []).map((p: any) => p.slug));
   const ps = blog.filter((p) => !p.data.draft && (own.has(p.slug) || (p.data.tags || []).some((t: string) => keys.has(normT(t)))));
@@ -86,4 +93,23 @@ export function workChainOf(slug: string, refs: any[], blog: any[]) {
   return _chains.find((m) => m.some((p) => p.slug === slug)) || null;
   for (const r of refs.filter(isWorkRef)) { const { main } = workToc(r, blog); if (main.some((p) => p.slug === slug)) return main; }
   return null;
+}
+
+// Mục lục tác phẩm cho trang tác giả/nhân vật/giảng sư: nhóm theo trường work, mỗi nhóm sắp bằng workToc
+export function authorToc(ref: any, blog: any[]) {
+  const d = ref.data;
+  const keys = new Set([d.term, ...(d.aliases || [])].map(normT).filter((k) => k.length > 3));
+  const ps = blog.filter((p) => !p.data.draft && (p.data.tags || []).some((t: string) => keys.has(normT(t))));
+  const g = new Map<string, any[]>();
+  for (const p of ps) { const k = String(p.data.work || '').split(/[(,;:—–]| - /)[0].trim() || 'Khác'; g.set(k, [...(g.get(k) || []), p]); }
+  const groups: { name: string; posts: any[] }[] = [], misc: any[] = [];
+  for (const [name, arr] of g) {
+    if (arr.length < 2) { misc.push(...arr); continue; }
+    const fake = { data: { term: name, aliases: [], posts: arr.map((p) => ({ slug: p.slug })) } };
+    const t = workToc(fake, arr);
+    groups.push({ name, posts: [...t.main, ...t.other] });
+  }
+  groups.sort((a, b) => b.posts.length - a.posts.length || natCmp(a.name, b.name));
+  if (misc.length) groups.push({ name: 'Tác phẩm, bài khác', posts: misc.sort((a, b) => natCmp(a.data.title, b.data.title)) });
+  return groups;
 }

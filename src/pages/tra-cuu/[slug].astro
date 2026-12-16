@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { workToc } from '../../lib/series';
+import { workToc, authorToc } from '../../lib/series';
 
 export async function getStaticPaths() {
   const entries = await getCollection('reference');
@@ -43,6 +43,8 @@ const jsonld = [
 ];
 const isWork = allTypes.includes('tac-pham');
 let toc = null;
+const isAuthor = !isWork && allTypes.some((t) => ['tac-gia', 'giang-su', 'nhan-vat'].includes(t));
+const atoc = isAuthor ? authorToc(e, await getCollection('blog')) : [];
 if (isWork) {
   const t = workToc(e, await getCollection('blog'));
   if (t.main.length || t.other.length) toc = t;
@@ -61,6 +63,11 @@ if (isWork) {
           ? <details open><summary>Nguyên tác theo thứ tự ({toc.main.length} bài)</summary><ol style="margin:.4rem 0">{toc.main.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ol></details>
           : <ol style="margin:0">{toc.main.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ol>) : null}
         {toc.other.length ? <><p style="margin:.8rem 0 .3rem;font-weight:600">Bình luận, khảo cứu</p><ul style="margin:0">{toc.other.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ul></> : null}
+      </div></nav>
+    ) : null}
+    {atoc.length ? (
+      <nav class="kinh" id="muc-luc" style="margin:1.2rem 0"><div class="kinh-head">📑 Mục lục tác phẩm ({atoc.reduce((n, g) => n + g.posts.length, 0)} bài)</div><div class="kinh-body">
+        {atoc.map((g) => <details open={g.posts.length <= 30}><summary style="font-weight:600">{g.name} ({g.posts.length})</summary><ol style="margin:.3rem 0 .6rem">{g.posts.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ol></details>)}
       </div></nav>
     ) : null}
     {ext ? (
