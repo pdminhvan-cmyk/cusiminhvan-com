@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 3: Đạo là gì"
-description: "Mâu Tử Lý Hoặc Luận, điều 3: đạo là gì. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource. Đọc kèm nguyên văn Hán và bản Việt."
+description: "Mâu Tử Lý Hoặc Luận, điều 3: đạo là gì. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt. Đọc kèm nguyên văn Hán và bản Việt."
 pubDate: 2026-12-14T03:48:40+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

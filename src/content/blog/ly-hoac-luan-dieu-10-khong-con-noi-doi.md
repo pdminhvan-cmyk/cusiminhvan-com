@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 10: Không con nối dõi"
-description: "Mâu Tử Lý Hoặc Luận, điều 10: không con nối dõi. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 10: không con nối dõi. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:49:50+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

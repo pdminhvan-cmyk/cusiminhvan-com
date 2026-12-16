@@ -1,6 +1,6 @@
 ---
 title: "Thiền Tông Vĩnh Gia Tập: tổng quan mười chương"
-description: "Thiền Tông Vĩnh Gia Tập (T2013) của Huyền Giác: mười chương từ chí mộ đạo đến chỉ quán và phát nguyện, nguyên văn Hán CBETA và giải thích ngắn."
+description: "Thiền Tông Vĩnh Gia Tập (T2013) của Huyền Giác: mười chương từ chí mộ đạo đến chỉ quán và phát nguyện, nguyên văn Hán và giải thích ngắn."
 pubDate: 2026-12-14T03:55:50+07:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

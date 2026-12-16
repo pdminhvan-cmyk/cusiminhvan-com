@@ -5,7 +5,7 @@ import { site, categoryName } from '../../config';
 import { formatDate, isoDate, readingTime, slugify, collectTags, tagPageSlugs } from '../../utils';
 import Playlist from '../../components/Playlist.astro';
 import { subcategoryName } from '../../config';
-import { hubOf, seriesSort, buildParallels, dhpNum as verseNum } from '../../lib/series';
+import { hubOf, seriesSort, buildParallels, dhpNum as verseNum, workChainOf } from '../../lib/series';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -33,7 +33,8 @@ const crumbName = hub ? hub.short : subName ?? categoryName(data.category);
 // Bài trước / bài sau trong cùng bộ (subcategory), theo số kinh / số kệ
 const isPc = verseNum(post.slug) !== null;
 let pcPrev: any = null, pcNext: any = null;
-const series = data.subcategory ? allPosts.filter((p) => p.data.subcategory === data.subcategory).sort(seriesSort) : [];
+const workChain = workChainOf(post.slug, await getCollection('reference'), allPosts);
+const series = workChain ? workChain : data.subcategory ? allPosts.filter((p) => p.data.subcategory === data.subcategory).sort(seriesSort) : [];
 const si = series.findIndex((p) => p.slug === post.slug);
 if (si >= 0) { pcPrev = si > 0 ? series[si - 1] : null; pcNext = si < series.length - 1 ? series[si + 1] : null; }
 const navWord = isPc ? 'Kệ' : data.category === 'kinh-dien' ? 'Kinh' : 'Bài';

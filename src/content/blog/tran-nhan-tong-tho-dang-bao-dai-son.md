@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Đăng Bảo Đài sơn"
-description: "Bài thơ Đăng Bảo Đài sơn của Trần Nhân Tông (thơ chữ hán): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Đăng Bảo Đài sơn của Trần Nhân Tông (thơ chữ hán): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:58:50+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

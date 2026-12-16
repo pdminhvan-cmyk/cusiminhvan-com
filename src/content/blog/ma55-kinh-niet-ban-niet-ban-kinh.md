@@ -1,5 +1,5 @@
 ---
-title: "MA55 - Kinh Niết-bàn (Trung A-hàm 55, không có kinh tương đương trên SuttaCentral)"
+title: "MA55 - Kinh Niết-bàn (Trung A-hàm 55, không có kinh tương đương)"
 seoTitle: "MA55 - Kinh Niết-bàn: từ khổ sinh tín đến Niết-bàn"
 description: "Niết-bàn có tập là giải thoát; lần ngược qua định, hỷ, tín, rồi tín có tập là khổ, khổ đi ngược mười hai duyên đến vô minh. Kinh Niết-bàn, Trung A-hàm 55."
 pubDate: 2026-11-30T23:23:00-06:00

@@ -1,6 +1,6 @@
 ---
 title: "Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện"
-description: "Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện (T2059): gốc Khương Cư, lớn lên ở Giao Chỉ, đến Kiến Nghiệp năm 247, lập chùa Kiến Sơ. Nguyên văn Hán CBETA."
+description: "Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện (T2059): gốc Khương Cư, lớn lên ở Giao Chỉ, đến Kiến Nghiệp năm 247, lập chùa Kiến Sơ. Nguyên văn Hán."
 pubDate: 2026-12-14T03:39:40+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

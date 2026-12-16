@@ -2,7 +2,7 @@
 term: "Phật tánh (tính)"
 aliases: ["Phật tính", "Phat tanh", "Tánh Phật", "Giác tánh", "buddhadhātu", "buddhadhatu", "Buddha nature", "Buddha-nature", "buddhadhātu", "Buddha-nature", "佛性"]
 seoTitle: "Phật tánh là gì? Mọi chúng sanh đều có Phật tánh"
-seoDescription: "Phật tánh (tính) là gì: khả năng thành Phật có sẵn trong mọi chúng sanh theo kinh Niết-bàn T374; ví dụ kho vàng trong nhà người nữ nghèo (q7). Nguồn CBETA."
+seoDescription: "Phật tánh (tính) là gì: khả năng thành Phật có sẵn trong mọi chúng sanh theo kinh Niết-bàn T374; ví dụ kho vàng trong nhà người nữ nghèo (q7). Nguồn Đại Chính tạng."
 hanViet: "Phật tánh (tính)"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-phat-tanh-hero-v1.webp"

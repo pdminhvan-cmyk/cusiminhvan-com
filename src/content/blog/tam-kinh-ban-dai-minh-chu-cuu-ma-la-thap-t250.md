@@ -1,7 +1,7 @@
 ---
 title: "Tâm Kinh bản Cưu-ma-la-thập (T250): Ma-ha Bát-nhã Ba-la-mật Đại Minh Chú Kinh"
 seoTitle: "Tâm Kinh bản Cưu-ma-la-thập (T250) so với bản Huyền Trang"
-description: "Bản Tâm Kinh cổ do Ngài Cưu-ma-la-thập dịch: nguyên văn Hán CBETA, bản Việt, và những chỗ khác với bản Huyền Trang quen thuộc (năm ấm, ba thời, đại minh chú)."
+description: "Bản Tâm Kinh cổ do Ngài Cưu-ma-la-thập dịch: nguyên văn Hán, bản Việt, và những chỗ khác với bản Huyền Trang quen thuộc (năm ấm, ba thời, đại minh chú)."
 pubDate: 2026-12-14T17:16:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

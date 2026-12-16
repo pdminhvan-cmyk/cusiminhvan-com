@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Xuân cảnh"
-description: "Bài thơ Xuân cảnh của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Xuân cảnh của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:03:20+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

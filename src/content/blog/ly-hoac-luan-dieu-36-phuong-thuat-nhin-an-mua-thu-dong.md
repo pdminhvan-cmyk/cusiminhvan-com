@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 36: Phương thuật nhịn ăn mùa thu đông"
-description: "Mâu Tử Lý Hoặc Luận, điều 36: phương thuật nhịn ăn mùa thu đông. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 36: phương thuật nhịn ăn mùa thu đông. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:54:10+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

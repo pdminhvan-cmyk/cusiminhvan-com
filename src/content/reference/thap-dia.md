@@ -2,7 +2,7 @@
 term: "Thập địa (mười địa Bồ-tát)"
 aliases: ["Thập địa Bồ-tát", "Mười địa", "Mười địa Bồ-tát", "Thập địa phẩm", "daśabhūmi", "dasabhumi", "bhumi", "Ten Grounds", "Ten Stages", "daśabhūmi", "Ten Bodhisattva Grounds", "十地"]
 seoTitle: "Thập địa là gì? Mười địa Bồ-tát theo kinh Hoa Nghiêm"
-seoDescription: "Thập địa là gì: mười địa Bồ-tát từ Hoan hỷ đến Pháp vân theo phẩm Thập Địa kinh Hoa Nghiêm (T279 q34). Bảng mười địa, chữ Hán, âm Hán Việt, nguồn CBETA."
+seoDescription: "Thập địa là gì: mười địa Bồ-tát từ Hoan hỷ đến Pháp vân theo phẩm Thập Địa kinh Hoa Nghiêm (T279 q34). Bảng mười địa, chữ Hán, âm Hán Việt, nguồn Đại Chính tạng."
 hanViet: "Thập địa"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-thap-dia-hero-v1.webp"

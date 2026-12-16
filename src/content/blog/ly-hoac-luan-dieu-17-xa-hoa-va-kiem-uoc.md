@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 17: Xa hoa và kiệm ước"
-description: "Mâu Tử Lý Hoặc Luận, điều 17: xa hoa và kiệm ước. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 17: xa hoa và kiệm ước. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:51:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

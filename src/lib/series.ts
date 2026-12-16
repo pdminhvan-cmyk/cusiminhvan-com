@@ -50,3 +50,40 @@ export function buildParallels(posts: any[]) {
   }
   return { ma2mn, mn2ma };
 }
+
+// ===== Mục lục tác phẩm (dùng CHUNG cho trang /tra-cuu/<tác phẩm>/ và bài trước/sau trong bài) =====
+const normT = (s: any) => String(s || '').toLowerCase().replace(/\s*\(.*?\)\s*/g, ' ').trim();
+// số thứ tự lấy từ slug: <tiền tố bộ>-[dieu-|chuong-|pham-…]<số>-…; chỉ tiền tố chiếm đa số trong tác phẩm mới vào chuỗi đọc
+const SNUM = /^([a-z0-9-]+?)-(?:dieu-|chuong-|pham-|phan-|quyen-|bai-|hoi-|chuyen-|kinh-)?(\d+)(?:-|$)/;
+export function workToc(ref: any, blog: any[]) {
+  const d = ref.data;
+  const keys = new Set([d.term, ...(d.aliases || [])].map(normT).filter((k) => k.length > 3));
+  const own = new Set((d.posts || []).map((p: any) => p.slug));
+  const ps = blog.filter((p) => !p.data.draft && (own.has(p.slug) || (p.data.tags || []).some((t: string) => keys.has(normT(t)))));
+  const cnt = new Map<string, number>();
+  for (const p of ps) { const m = p.slug.match(SNUM); if (m) cnt.set(m[1], (cnt.get(m[1]) || 0) + 1); }
+  const top = [...cnt].sort((x, y) => y[1] - x[1])[0];
+  const pre = top && top[1] >= 2 ? top[0] : null;
+  const cls = (p: any): [number, number] => {
+    const t = (p.data.title || '').toLowerCase();
+    if (p.data.order != null) return [1, +p.data.order];
+    if (/lời tựa|tự thuật|tự tựa/.test(t)) return [0, 0];
+    const m = p.slug.match(SNUM);
+    if (pre && m && m[1] === pre) return [1, +m[2]];
+    if (pre && p.slug.startsWith(pre + '-') && /phần kết|lời bạt|đoạn kết/.test(t)) return [2, 0];
+    return [3, 0];
+  };
+  const items = ps.map((p) => ({ p, k: cls(p) }));
+  const main = items.filter((x) => x.k[0] < 3).sort((a, b) => a.k[0] - b.k[0] || a.k[1] - b.k[1] || natCmp(a.p.slug, b.p.slug)).map((x) => x.p);
+  const other = items.filter((x) => x.k[0] === 3).sort((a, b) => natCmp(a.p.data.title, b.p.data.title)).map((x) => x.p);
+  return { main, other };
+}
+const isWorkRef = (r: any) => r.data.type === 'tac-pham' || (r.data.types || []).includes('tac-pham');
+// chuỗi đọc chứa bài (null nếu bài không thuộc phần nguyên tác của tác phẩm nào)
+let _chains: any[][] | null = null;
+export function workChainOf(slug: string, refs: any[], blog: any[]) {
+  if (!_chains) _chains = refs.filter(isWorkRef).map((r) => workToc(r, blog).main);
+  return _chains.find((m) => m.some((p) => p.slug === slug)) || null;
+  for (const r of refs.filter(isWorkRef)) { const { main } = workToc(r, blog); if (main.some((p) => p.slug === slug)) return main; }
+  return null;
+}

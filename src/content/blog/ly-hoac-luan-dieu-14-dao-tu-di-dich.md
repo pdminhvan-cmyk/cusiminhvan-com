@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 14: Đạo từ Di Địch"
-description: "Mâu Tử Lý Hoặc Luận, điều 14: đạo từ di địch. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 14: đạo từ di địch. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:50:30+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

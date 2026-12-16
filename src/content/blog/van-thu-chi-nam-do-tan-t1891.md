@@ -1,7 +1,7 @@
 ---
 title: "Văn Thù chỉ nam đồ tán (T1891): năm mươi tư bài tán theo bước chân Thiện Tài"
 seoTitle: "Văn Thù chỉ nam đồ tán T1891: tranh và kệ hành trình Thiện Tài"
-description: "Tập tranh-kệ đời Tống của thiền sư Phật Quốc Duy Bạch: mỗi lần Thiện Tài tham vấn là một đoạn tóm tắt và một bài tán bảy chữ. Đọc nguyên văn CBETA."
+description: "Tập tranh-kệ đời Tống của thiền sư Phật Quốc Duy Bạch: mỗi lần Thiện Tài tham vấn là một đoạn tóm tắt và một bài tán bảy chữ. Đọc nguyên văn Hán."
 pubDate: 2026-12-14T03:20:40+07:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 7: Vì sao Nghiêu, Thuấn, Chu, Khổng"
-description: "Mâu Tử Lý Hoặc Luận, điều 7: vì sao nghiêu, thuấn, chu, khổng không học phật. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 7: vì sao nghiêu, thuấn, chu, khổng không học phật. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:49:20+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

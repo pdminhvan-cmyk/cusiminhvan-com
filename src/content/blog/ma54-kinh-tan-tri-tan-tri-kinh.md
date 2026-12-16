@@ -1,5 +1,5 @@
 ---
-title: "MA54 - Kinh Tận Trí (Trung A-hàm 54, không có kinh tương đương trên SuttaCentral)"
+title: "MA54 - Kinh Tận Trí (Trung A-hàm 54, không có kinh tương đương)"
 seoTitle: "MA54 - Kinh Tận Trí: từ phụng sự bạn lành đến lậu tận"
 description: "Tận trí có tập là giải thoát; lần ngược qua định, hỷ, giữ giới, tín, nghe pháp, cho đến phụng sự thiện tri thức. Không phụng sự thì hỏng cả chuỗi. MA54."
 pubDate: 2026-11-30T23:22:00-06:00

@@ -1,6 +1,6 @@
 ---
 title: "Cư Trần Lạc Đạo Phú hội 3: Nếu mà cốc"
-description: "Cư Trần Lạc Đạo Phú, đệ tam hội của Trần Nhân Tông: nguyên văn chữ Nôm và phiên âm quốc ngữ theo Wikisource, kèm đọc hiểu ngắn."
+description: "Cư Trần Lạc Đạo Phú, đệ tam hội của Trần Nhân Tông: nguyên văn chữ Nôm và phiên âm quốc ngữ, kèm đọc hiểu ngắn."
 pubDate: 2026-12-14T03:56:50+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

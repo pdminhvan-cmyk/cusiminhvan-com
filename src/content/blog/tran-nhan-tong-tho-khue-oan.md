@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Khuê oán"
-description: "Bài thơ Khuê oán của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Khuê oán của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:50+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

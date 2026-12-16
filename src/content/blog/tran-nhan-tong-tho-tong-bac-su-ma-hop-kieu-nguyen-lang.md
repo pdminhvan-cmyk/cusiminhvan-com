@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Tống Bắc sứ Ma Hợp, Kiều Nguyên Lãng"
-description: "Bài thơ Tống Bắc sứ Ma Hợp, Kiều Nguyên Lãng của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource…"
+description: "Bài thơ Tống Bắc sứ Ma Hợp, Kiều Nguyên Lãng của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa…"
 pubDate: 2026-12-14T04:02:30+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

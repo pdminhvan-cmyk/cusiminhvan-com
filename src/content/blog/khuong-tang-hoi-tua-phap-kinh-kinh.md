@@ -1,6 +1,6 @@
 ---
 title: "Bài tựa Pháp Kính Kinh của Khương Tăng Hội"
-description: "Bài tựa Pháp Kính Kinh của Khương Tăng Hội trong Xuất Tam Tạng Ký Tập (T2145): tâm là gốc các pháp, đời sống xuất gia, nguyên văn Hán CBETA."
+description: "Bài tựa Pháp Kính Kinh của Khương Tăng Hội trong Xuất Tam Tạng Ký Tập (T2145): tâm là gốc các pháp, đời sống xuất gia, nguyên văn Hán."
 pubDate: 2026-12-14T03:39:30+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

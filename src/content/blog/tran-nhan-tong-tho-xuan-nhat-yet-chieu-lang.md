@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Xuân nhật yết Chiêu Lăng"
-description: "Bài thơ Xuân nhật yết Chiêu Lăng của Trần Nhân Tông (ngũ ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Xuân nhật yết Chiêu Lăng của Trần Nhân Tông (ngũ ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:03:40+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

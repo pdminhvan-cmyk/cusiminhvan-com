@@ -1,7 +1,7 @@
 ---
 title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Ngài Cưu-ma-la-thập dịch)"
 seoTitle: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25"
-description: "Vì sao Bồ-tát tên là Quán Thế Âm? Phẩm Phổ Môn kể việc xưng danh thoát nạn, lìa tham sân si và ứng hiện nhiều thân để nói pháp. Hán CBETA, bản dịch HT."
+description: "Vì sao Bồ-tát tên là Quán Thế Âm? Phẩm Phổ Môn kể việc xưng danh thoát nạn, lìa tham sân si và ứng hiện nhiều thân để nói pháp. Hán, bản dịch HT."
 pubDate: 2026-11-26T02:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

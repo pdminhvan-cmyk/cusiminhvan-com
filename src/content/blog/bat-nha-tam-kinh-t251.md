@@ -1,6 +1,6 @@
 ---
 title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Ngài Huyền Trang dịch)"
-description: "Bài kinh Đại Thừa phổ biến nhất chùa Việt: Quán Tự Tại quán năm uẩn đều không. Nguyên văn Hán CBETA, Phạn văn bản ngắn, phiên âm và giải thích từng đoạn."
+description: "Bài kinh Đại Thừa phổ biến nhất chùa Việt: Quán Tự Tại quán năm uẩn đều không. Nguyên văn Hán, Phạn văn bản ngắn, phiên âm và giải thích từng đoạn."
 pubDate: 2026-11-26T02:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,7 +1,7 @@
 ---
 title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
 seoTitle: "Kinh A-di-đà - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
-description: "Phần đầu Kinh A-di-đà (Ngài Cưu-ma-la-thập dịch): cõi Cực Lạc với ao bảy báu, chim nói pháp, và vì sao Đức Phật ấy hiệu A-di-đà. Hán CBETA, bản HT. Trí Tịnh."
+description: "Phần đầu Kinh A-di-đà (Ngài Cưu-ma-la-thập dịch): cõi Cực Lạc với ao bảy báu, chim nói pháp, và vì sao Đức Phật ấy hiệu A-di-đà. Hán, bản HT. Trí Tịnh."
 pubDate: 2026-11-26T04:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

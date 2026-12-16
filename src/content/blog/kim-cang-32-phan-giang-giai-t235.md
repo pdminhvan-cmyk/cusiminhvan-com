@@ -1,7 +1,7 @@
 ---
 title: "Kinh Kim Cang 32 phần: mục lục từng phần và những đoạn kinh Nikāya tương ứng"
 seoTitle: "Kinh Kim Cang giảng giải theo 32 phần, đối chiếu Nikāya"
-description: "Bản đồ 32 phần Kinh Kim Cang (T235): mỗi phần một dòng tóm ý, vị trí trong CBETA, bài đọc chi tiết, và các đoạn Nikāya gần nghĩa như Bọt Nước, Vakkali."
+description: "Bản đồ 32 phần Kinh Kim Cang (T235): mỗi phần một dòng tóm ý, vị trí trong Đại Chính tạng, bài đọc chi tiết, và các đoạn Nikāya gần nghĩa như Bọt Nước, Vakkali."
 pubDate: 2026-12-14T18:34:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

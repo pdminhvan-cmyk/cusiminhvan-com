@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 20: Vì sao dẫn kinh Nho mà không dẫn"
-description: "Mâu Tử Lý Hoặc Luận, điều 20: vì sao dẫn kinh nho mà không dẫn kinh phật. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 20: vì sao dẫn kinh nho mà không dẫn kinh phật. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:51:30+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 9: Hiếu Kinh và việc cạo tóc"
-description: "Mâu Tử Lý Hoặc Luận, điều 9: hiếu kinh và việc cạo tóc. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 9: hiếu kinh và việc cạo tóc. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:49:40+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

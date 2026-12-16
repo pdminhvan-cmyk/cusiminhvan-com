@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Sư đệ vấn đáp"
-description: "Bài thơ Sư đệ vấn đáp của Trần Nhân Tông (phật giáo): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Sư đệ vấn đáp của Trần Nhân Tông (phật giáo): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:01:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

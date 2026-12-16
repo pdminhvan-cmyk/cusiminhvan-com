@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Tán Tuệ Trung thượng sĩ"
-description: "Bài thơ Tán Tuệ Trung thượng sĩ của Trần Nhân Tông (thơ chữ hán): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Tán Tuệ Trung thượng sĩ của Trần Nhân Tông (thơ chữ hán): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:01:10+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

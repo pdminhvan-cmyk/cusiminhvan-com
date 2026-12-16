@@ -2,7 +2,7 @@
 term: "Hồi hướng (pariṇāmanā)"
 aliases: ["Hồi hướng công đức", "Mười hồi hướng", "Thập hồi hướng", "pariṇāmanā", "parinamana", "Dedication of merit", "Transfer of merit", "pariṇāmanā", "Dedication of merit", "迴向"]
 seoTitle: "Hồi hướng là gì? Mười hồi hướng trong kinh Hoa Nghiêm"
-seoDescription: "Hồi hướng là gì: xoay công đức đã làm về chúng sanh và quả bồ-đề; mười hồi hướng theo phẩm Thập Hồi Hướng kinh Hoa Nghiêm (T279 q23). Bảng tên, nguồn CBETA."
+seoDescription: "Hồi hướng là gì: xoay công đức đã làm về chúng sanh và quả bồ-đề; mười hồi hướng theo phẩm Thập Hồi Hướng kinh Hoa Nghiêm (T279 q23). Bảng tên, nguồn Đại Chính tạng."
 hanViet: "Hồi hướng"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-hoi-huong-hero-v1.webp"

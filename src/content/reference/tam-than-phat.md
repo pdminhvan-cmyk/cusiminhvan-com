@@ -2,7 +2,7 @@
 term: "Tam thân Phật (ba thân của Phật)"
 aliases: ["Tam thân", "Ba thân Phật", "Pháp thân", "Báo thân", "Ứng thân", "Hóa thân", "trikāya", "trikaya", "Three Bodies", "dharmakāya", "trikāya", "Three Bodies of the Buddha", "三身"]
 seoTitle: "Tam thân Phật là gì? Hóa thân, ứng thân, pháp thân"
-seoDescription: "Tam thân Phật là gì: ba thân của Như Lai gồm hóa thân, ứng thân, pháp thân theo kinh Kim Quang Minh Tối Thắng Vương (T665 q2). Ý nghĩa, nguồn CBETA."
+seoDescription: "Tam thân Phật là gì: ba thân của Như Lai gồm hóa thân, ứng thân, pháp thân theo kinh Kim Quang Minh Tối Thắng Vương (T665 q2). Ý nghĩa, nguồn Đại Chính tạng."
 hanViet: "Tam thân"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-than-phat-hero-v1.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Quỹ Trương Hiển Khanh xuân bính"
-description: "Bài thơ Quỹ Trương Hiển Khanh xuân bính của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Quỹ Trương Hiển Khanh xuân bính của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:00:30+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

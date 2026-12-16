@@ -1,7 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 12: Phẩm Đề-bà-đạt-đa - Thiện tri thức nghịch cảnh và Long nữ (T262)"
 seoTitle: "Pháp Hoa phẩm 12 Đề-bà-đạt-đa: Long nữ thành Phật"
-description: "Phẩm Đề-bà-đạt-đa Kinh Pháp Hoa: Đức Phật gọi Đề-bà-đạt-đa là thiện tri thức, thọ ký cho ông; Long nữ tám tuổi hiến châu và thành Phật. Hán CBETA, bản dịch HT."
+description: "Phẩm Đề-bà-đạt-đa Kinh Pháp Hoa: Đức Phật gọi Đề-bà-đạt-đa là thiện tri thức, thọ ký cho ông; Long nữ tám tuổi hiến châu và thành Phật. Hán, bản dịch HT."
 pubDate: 2026-11-26T11:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

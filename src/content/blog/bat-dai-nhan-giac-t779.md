@@ -1,7 +1,7 @@
 ---
 title: "Kinh Bát Đại Nhân Giác (T779) - Tám điều giác ngộ của bậc đại nhân"
 seoTitle: "Kinh Bát Đại Nhân Giác - Tám điều giác ngộ của bậc đại nhân"
-description: "Kinh Bát Đại Nhân Giác (An Thế Cao dịch): tám điều chư Phật, Bồ-tát giác ngộ, từ vô thường, ít muốn, biết đủ đến phát tâm Đại Thừa. Hán CBETA và giải thích."
+description: "Kinh Bát Đại Nhân Giác (An Thế Cao dịch): tám điều chư Phật, Bồ-tát giác ngộ, từ vô thường, ít muốn, biết đủ đến phát tâm Đại Thừa. Hán và giải thích."
 pubDate: 2026-11-26T05:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

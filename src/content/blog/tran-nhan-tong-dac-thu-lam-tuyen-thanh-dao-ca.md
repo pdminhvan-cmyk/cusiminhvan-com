@@ -1,6 +1,6 @@
 ---
 title: "Đắc Thú Lâm Tuyền Thành Đạo Ca của Trần Nhân Tông"
-description: "Đắc Thú Lâm Tuyền Thành Đạo Ca: bài ca chữ Nôm bốn chữ của Trần Nhân Tông về niềm vui ẩn cư núi rừng và thành đạo. Trích nguyên văn quốc ngữ theo Wikisource."
+description: "Đắc Thú Lâm Tuyền Thành Đạo Ca: bài ca chữ Nôm bốn chữ của Trần Nhân Tông về niềm vui ẩn cư núi rừng và thành đạo. Trích nguyên văn quốc ngữ."
 pubDate: 2026-12-14T03:58:20+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

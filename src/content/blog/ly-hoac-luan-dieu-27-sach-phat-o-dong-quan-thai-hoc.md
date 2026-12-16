@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 27: Sách Phật ở Đông Quán, Thái Học"
-description: "Mâu Tử Lý Hoặc Luận, điều 27: sách phật ở đông quán, thái học. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 27: sách phật ở đông quán, thái học. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:52:40+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

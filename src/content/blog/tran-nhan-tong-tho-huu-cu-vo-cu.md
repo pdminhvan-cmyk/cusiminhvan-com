@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Hữu cú vô cú"
-description: "Bài thơ Hữu cú vô cú của Trần Nhân Tông (kệ): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Hữu cú vô cú của Trần Nhân Tông (kệ): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:40+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

@@ -1,7 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 9: Phẩm Thọ Học Vô Học Nhơn Ký - Tôn giả A-nan và La-hầu-la được thọ ký (T262)"
 seoTitle: "Pháp Hoa phẩm 9: Tôn giả A-nan và La-hầu-la được thọ ký"
-description: "Phẩm Thọ Học Vô Học Nhơn Ký Kinh Pháp Hoa: Tôn giả A-nan, La-hầu-la và hai nghìn vị Hữu học, Vô học được thọ ký. Hán CBETA, bản dịch HT."
+description: "Phẩm Thọ Học Vô Học Nhơn Ký Kinh Pháp Hoa: Tôn giả A-nan, La-hầu-la và hai nghìn vị Hữu học, Vô học được thọ ký. Hán, bản dịch HT."
 pubDate: 2026-11-26T11:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

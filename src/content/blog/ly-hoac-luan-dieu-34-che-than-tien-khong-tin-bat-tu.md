@@ -1,6 +1,6 @@
 ---
 title: "Lý Hoặc Luận điều 34: Chê thần tiên, không tin bất tử"
-description: "Mâu Tử Lý Hoặc Luận, điều 34: chê thần tiên, không tin bất tử. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt Wikisource."
+description: "Mâu Tử Lý Hoặc Luận, điều 34: chê thần tiên, không tin bất tử. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:53:50+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

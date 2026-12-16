@@ -1,6 +1,6 @@
 ---
 title: "Thơ Trần Nhân Tông: Họa Kiều Nguyên Lãng vận"
-description: "Bài thơ Họa Kiều Nguyên Lãng vận của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo Wikisource tiếng Việt."
+description: "Bài thơ Họa Kiều Nguyên Lãng vận của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:30+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-viet-nam"

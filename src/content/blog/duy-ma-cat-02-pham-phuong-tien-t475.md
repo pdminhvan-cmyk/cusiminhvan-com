@@ -1,7 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 2: Phẩm Phương Tiện - Cư sĩ giữa chợ đời và bài pháp từ thân bệnh (T475)"
 seoTitle: "Duy-ma-cật phẩm 2 Phương Tiện: Bài pháp từ thân bệnh"
-description: "Phẩm Phương Tiện Kinh Duy-ma-cật: cư sĩ sống giữa đời mà không nhiễm, mượn thân bệnh giảng vô thường, Pháp thân sinh từ giới định tuệ. Hán CBETA T475."
+description: "Phẩm Phương Tiện Kinh Duy-ma-cật: cư sĩ sống giữa đời mà không nhiễm, mượn thân bệnh giảng vô thường, Pháp thân sinh từ giới định tuệ. Hán T475."
 pubDate: 2026-11-26T13:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

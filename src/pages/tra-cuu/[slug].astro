@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { workToc } from '../../lib/series';
 
 export async function getStaticPaths() {
   const entries = await getCollection('reference');
@@ -40,6 +41,12 @@ const jsonld = [
     ],
   },
 ];
+const isWork = allTypes.includes('tac-pham');
+let toc = null;
+if (isWork) {
+  const t = workToc(e, await getCollection('blog'));
+  if (t.main.length || t.other.length) toc = t;
+}
 ---
 <BaseLayout title={d.term} seoTitle={d.seoTitle} description={d.seoDescription || d.summary} image={d.image} type="profile" jsonld={jsonld} cjk={!!(d.han || d.hanViet)}>
   <article class="container prose" style="max-width:760px;margin:36px auto">
@@ -48,6 +55,14 @@ const jsonld = [
     {d.aliases && d.aliases.length ? <p class="sub" style="margin-top:0">Còn gọi: {d.aliases.join(' · ')}</p> : null}
     {ext && d.image ? <figure class="term-hero"><img src={d.image} alt={`${d.term}${d.pali ? ' (' + d.pali + ')' : ''}`} width="1200" height="630" fetchpriority="high" /></figure> : null}
     <p class="lead" style="font-size:1.1rem;color:var(--fg-soft,#555)">{ext ? <><strong>{d.term}</strong>: </> : null}{d.summary}</p>
+    {toc ? (
+      <nav class="kinh" id="muc-luc" style="margin:1.2rem 0"><div class="kinh-head">📑 Mục lục: {d.term} ({toc.main.length + toc.other.length} bài)</div><div class="kinh-body">
+        {toc.main.length ? (toc.main.length > 30
+          ? <details open><summary>Nguyên tác theo thứ tự ({toc.main.length} bài)</summary><ol style="margin:.4rem 0">{toc.main.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ol></details>
+          : <ol style="margin:0">{toc.main.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ol>) : null}
+        {toc.other.length ? <><p style="margin:.8rem 0 .3rem;font-weight:600">Bình luận, khảo cứu</p><ul style="margin:0">{toc.other.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.data.title}</a></li>)}</ul></> : null}
+      </div></nav>
+    ) : null}
     {ext ? (
       <div class="term-ext">
         {(d.pali || d.sanskrit || d.han) ? (
@@ -80,7 +95,7 @@ const jsonld = [
       </div>
     ) : <div style="margin:1.2rem 0"><Content /></div>}
 
-    {d.posts && d.posts.length ? (
+    {!toc && d.posts && d.posts.length ? (
       <div class="kinh" style="margin-top:1.5rem"><div class="kinh-head">📄 Xuất hiện trong bài</div><div class="kinh-body">
         <ul style="margin:0">{d.posts.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.title}</a></li>)}</ul>
       </div></div>
