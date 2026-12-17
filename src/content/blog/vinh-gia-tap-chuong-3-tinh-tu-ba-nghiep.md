@@ -236,6 +236,7 @@ Trong phần giảng ý nghiệp, Hòa thượng Thích Thanh Từ có giải c�
 
 ## Đọc tiếp
 
+- [Vĩnh Gia Tập chương 4: Bài tụng về Xa-ma-tha (Chỉ)](/blog/vinh-gia-tap-chuong-4-xa-ma-tha/)
 - [Thiền Tông Vĩnh Gia Tập: tổng quan mười chương](/blog/vinh-gia-thien-tong-vinh-gia-tap-tong-quan/)
 - [Vĩnh Gia Tập chương 2: Răn ý kiêu sa](/blog/vinh-gia-tap-chuong-2-ran-y-kieu-sa/)
 - [Chứng Đạo Ca: tổng quan](/blog/vinh-gia-chung-dao-ca-tong-quan/)
