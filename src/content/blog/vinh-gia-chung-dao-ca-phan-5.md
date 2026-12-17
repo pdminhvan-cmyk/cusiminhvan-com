@@ -102,7 +102,7 @@ Pháp viên đốn phải nói thẳng, ai nghi thì mời tranh luận cho rõ.
 <div class="kinh"><div class="kinh-head">Thi ca 45 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Gọi là THỊ, không tướng mạo lấy chi làm chuẩn!</p>
 <p class="viet">Bảo rằng PHI, không có chuẩn, biết cứ vào đâu?</p>
-<p class="viet">Ngạn nhữ rằng: "nhân mà sai suyển một ly</p>
+<p class="viet">Ngạn ngữ rằng: "nhân mà sai suyển một ly</p>
 <p class="viet">Thì quả sẽ, lệch mục tiêu… vạn dặm"</p>
 <p class="viet">Dựa nhân quả, quyết định SAI hay ĐÚNG</p>
 <p class="viet">Nhân tốt lành, hoa quả mới sum sê</p>
@@ -224,7 +224,7 @@ Bằng Phật nhãn thì căn cảnh là huyễn, đã huyễn thì không thể
 <div class="kinh"><div class="kinh-head">Thi ca 45 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Gọi là THỊ, không tướng mạo lấy chi làm chuẩn!</p>
 <p class="viet">Bảo rằng PHI, không có chuẩn, biết cứ vào đâu?</p>
-<p class="viet">Ngạn nhữ rằng: "nhân mà sai suyển một ly</p>
+<p class="viet">Ngạn ngữ rằng: "nhân mà sai suyển một ly</p>
 <p class="viet">Thì quả sẽ, lệch mục tiêu… vạn dặm"</p>
 <p class="viet">Dựa nhân quả, quyết định SAI hay ĐÚNG</p>
 <p class="viet">Nhân tốt lành, hoa quả mới sum sê</p>
