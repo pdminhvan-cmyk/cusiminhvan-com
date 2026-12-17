@@ -225,6 +225,42 @@ Chân không thực thì lấy gì để lập, vọng không có thật thì t�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+### Lời giảng Thi ca 31
+
+<blockquote>Tu GIỚI, ĐỊNH, TUỆ để hoàn thành tự giác "Chấn pháp lôi", "Kích pháp cổ", "Bổ từ vân", "Sái cam lộ" là công hạnh hoằng pháp để lợi lạc chúng sanh. Đó là "tha giác". Đủ hai hạnh "tự giác", "tha giác" gọi đó là "Giác hạnh viên mãn" là thành bậc Vô Thượng Chánh Giác, thành Phật.</blockquote>
+
+### Lời giảng Thi ca 32
+
+<blockquote>Chủng tánh Đại thừa, nhìn vạn pháp qua tư tưởng liễu nghĩa thượng thừa, hành giả sử dụng "tuệ nhãn", họ thấy rất rõ chân lý: "một" là "tất cả". "Tất cả" là "một". Người chưa có cơ hội nghiên cứu, tu học Đại thừa nghe qua, họ không tiếp thu dễ dàng được, còn nói chi bằng lòng chấp nhận.</blockquote>
+
+### Lời giảng Thi ca 33
+
+<blockquote>ĐỊA có nghĩa là cõi, là cảnh giới. Cảnh giới có loại cảnh giới vật chất, cụ thể như những hành tinh thiên thể mà các nhà thiên văn học đang khám phá, đang tìm hiểu về sự cấu tạo hình thành. Cảnh giới nào có thể có sự sống, cảnh giới nào không...</blockquote>
+
+### Lời giảng Thi ca 34
+
+<blockquote>Người thực học, thực tu và chứng đạo thật. Họ có sự an lành giải thoát thực mà người thường khó biết. Kinh điển Phật gọi đó là: "Bất tư nghì giải thoát pháp môn".</blockquote>
+
+### Lời giảng Thi ca 35
+
+<blockquote>ĐƯỢC, MẤT, LẤY, BỎ, THÀNH, BẠI, THÂN, SƠ...là biểu hiện của tâm chấp ngã và chấp pháp, của phiền não, của vô minh. Chúng là nguyên nhân sanh ra vô vàn đau khổ.</blockquote>
+
+### Lời giảng Thi ca 36
+
+<blockquote>Thiền sư im lặng nhiều, nói ít. Im lặng cả lúc đi, đứng, ngồi, nằm. Sự thật, thấy vậy mà không phải vậy.</blockquote>
+
+### Lời giảng Thi ca 37
+
+<blockquote>"NIÊM HOA ĐỐN NGỘ THỪA ĐƯƠNG LINH THỨU CHẤN TÔNG PHONG Y BÁT CHÂN TRUYỀN VĨNH KẾ HUỲNH MAI HƯNG ĐẠI ĐẠO" Đọc hai câu đối trên gợi trong trí độc giả về truyền thừa chánh pháp của đức Phật qua hai giai đoạn lịch sử ở hai quốc gia: Ấn Độ và Trung Hoa. "Pháp bổn vô pháp pháp Vô pháp pháp diệc pháp Kim phó vô pháp thời Pháp pháp hà tằng pháp" Đó là lời phó chúc Phật truyền cho ông Ca Diếp về "cách nhìn vạn pháp" trong suốt quá trình tu tập.</blockquote>
+
+### Lời giảng Thi ca 38
+
+<blockquote>Bước vào đạo Phật, học đạo, hành đạo, người ta thường quan tâm về CÓ, KHÔNG, TỘI, PHƯỚC, THIỆN, ÁC và cao hơn một bậc là vấn đề CHÂN VỌNG. Người ta hướng về những fì gọi là CHÂN và mong mỏi tìm cầu CHÂN, tha thiết muốn CHỨNG được cái gọi là CHÂN ấy. Đã thi1ch CHÂN thì người ta rất sợ VỌNG.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

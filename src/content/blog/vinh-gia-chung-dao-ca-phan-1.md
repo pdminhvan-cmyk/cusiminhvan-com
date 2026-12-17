@@ -314,6 +314,46 @@ Người tu chấp nhận đi một mình trên đường đạo, vui theo nhị
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+### Lời giảng Thi ca 2
+
+<blockquote>Người chứng đạo quán triệt thật tướng của vạn pháp là vô tướng, người ta sẽ không còn chấp NHƠN và PHÁP. Do diệt bỏ ý niệm chấp mà tâm hồn thanh thoát khinh an đến độ tự tại NHƯ NHƯ BẤT ĐỘNG. Vì vậ, cái gọi là nghiệp A tỳ nếu có, cũng tự hóa giải tiệu vong.</blockquote>
+
+### Lời giảng Thi ca 3
+
+<blockquote>Người tu hành, đến một lúc nào đó có thể chợt tỉnh thức và khi tỉnh thức người ta có khả năng thể nhập, đi sâu vào. Như Lai Thiền là thứ Thiền chỉ khi nào đến địa vị Như Lai mới có. Thể nhập Như Lai Thiền đối với vạn pháp không cần tu mà vạn hạnh tự nhiên đã sẵn đủ.</blockquote>
+
+### Lời giảng Thi ca 4
+
+<blockquote>Nền giáo lý Phật nhằm đào tạo cho con người đức tánh tự tôn. Cái nhân bản của con người là tối tôn và hoàn toàn trong sáng. Con người hãy phát huy đức tánh vốn có ấy để mà sống một cách tự tin ở khả năng, ở nơi nhân bản cao đẹp vốn có của mình.</blockquote>
+
+### Lời giảng Thi ca 5
+
+<blockquote>Tu đạo Phật, rất cần CHÁNH NIỆM mà không cần VÔ NIỆM. Có thể nói: Có chánh niệm là có tất cả đức tốt, hạnh lành. Có chánh niệm rất dễ thành công trên tám nẻo đường "bát chánh".</blockquote>
+
+### Lời giảng Thi ca 6
+
+<blockquote>Thân tứ đại là thân kết hợp bởi bốn chất: địa, thủy, hỏa, phong. Nó là cái thân bị lệ thuộc chi phối bởi luật vô thường như vạn vật hiện tượng khác. Nó còn là cái kết quả của khổ và bất an nhiều mặt.</blockquote>
+
+### Lời giảng Thi ca 7
+
+<blockquote>Quyết định thuyết là lời nói có lập trường, có trách nhiệm, nhằm bảo vệ mục đích và lý tưởng của mình. Lý tưởng của tác giả là chánh pháp liễu nghĩa thượng thừa của Phật tổ đã đinh ninh dặn dò khuyên dạy. Lập trường của tác giả là "nói thẳng, nói thật".</blockquote>
+
+### Lời giảng Thi ca 8
+
+<blockquote>Con người ai cũng có Chân Tâm. Tự thể chân tâm vốn trong sáng, thanh tịnh, vắng lặng, nhiệm mầu. Trong Chân Tâm không có một gợn phiền não khổ đñau bất mãn, bất bình.</blockquote>
+
+### Lời giảng Thi ca 9
+
+<blockquote>Giáo lý đạo Phật dạy rằng, con người có khả năng và quyền xử dụng "ngũ nhãn"." Khả năng" và "quyền" thì mọi người đều có quyền thừa hưởng, xử dụng bình đẳng. Tuy nhiên, đây là thứ bình đẳng có điều kiện.</blockquote>
+
+### Lời giảng Thi ca 10
+
+<blockquote>Những phút giây TỰ NHỦ của tác giả CHỨNG ĐẠO CA, HUYỀN GIÁC, nói lên ý chí quyết liệt và xác định lập trường kiên định của mình trên con đường hành Đạo. Thực vậy, tu hành mà không có mục tiêu cho ý chí vương lên, không có lập trường để định hướng cho hành động, để rồi bạ đâu theo đó, "vui đâu chúc đó", "nghe đâu tin đó" thử hỏi một cuộc đời như thế con người đó sẽ ra sao?</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

@@ -331,6 +331,35 @@ Bất tư nghì, thiện, thường<br>
 An lạc, giải thoát thân<br>
 Cõi pháp thân, tịch mặc</p>
 
+## Phụ lục: 24 món tâm bất tương ưng hành pháp
+
+<p><strong>24 MÓN TÂM BẤT TƯƠNG ƯNG HÀNH PHÁP</strong></p>
+
+<p class="tho">1. Đắc 得<br>
+2. Mạng căn 命根<br>
+3. Chúng đồng phận 眾同分<br>
+4. Dị sanh tánh 異生姓<br>
+5. Vô tưởng định無想定<br>
+6. Diệt tận định 滅盡定<br>
+7. Vô tưởng báo 無想報<br>
+8. Văn thân 文身<br>
+9. Danh thân 名身<br>
+10. Cú thân 句身<br>
+11. Sanh 生<br>
+12. Trụ 住<br>
+13. Lão 老<br>
+14. Vô thường 無常<br>
+15. Lưu chuyển 流轉<br>
+16. Định vị 定位<br>
+17. Tương ưng 相應<br>
+18. Thế tốc 世速<br>
+19. Thứ đệ 次第<br>
+20. Thời 時<br>
+21. Phương 方<br>
+22. Số 數<br>
+23. Hòa hợp tánh 和合性<br>
+24. Bất hòa hợp tánh 不和合性</p>
+
 ## Đọc tiếp
 
 - Bài trước: [Bài thứ mười bốn: tiền ngũ thức](/blog/duy-thuc-hoc-yeu-luan-15-bai-14-tien-ngu-thuc/)

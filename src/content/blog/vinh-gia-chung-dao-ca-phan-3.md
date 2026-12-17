@@ -267,6 +267,50 @@ Bậc đại trượng phu nắm kiếm tuệ, gươm Bát-nhã lóe ánh kim ca
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+### Lời giảng Thi ca 21
+
+<blockquote>Muốn đi con đường Phật, phải chú ý những điều cần thiết ban đầu: • Về pháp môn, đại để có phương tiện và cứu cánh... • Về chủng tánh, đại để có tiểu thừa và đại thừa... • Về giáo lý, đại để có tiệm, đốn, viên..</blockquote>
+
+### Lời giảng Thi ca 22
+
+<blockquote>Nhìn bao quát nắm lấy trọng tâm là cách nhìn của người khôn ngoan trong cuộc sống. Nhà quân sự, cất cánh chiếc máy bay thám thính, bay lượn một vùng trời hàng trăm "cây số" để nhìn bao quát và tìm nắm lấy một mục tiêu, một "trọng tâm" của đối phương trong một vài điểm. Tiều phu vào rừng.</blockquote>
+
+### Lời giảng Thi ca 23
+
+<blockquote>Cái thấy của người chứng đạo đối với việc "tu hành" nhẹ nhàng, cởi mở, tự tại mà hiệu quả rất cao. Người chứng đạo họ có giải thoát thực sự, họ có giác ngộ chân lý thật sự, vì vậy không có gì ràng buộc được thân tâm con người chứng đạo. Dưới mắt của người chứng đạo, vạn pháp đồng nhất thể.</blockquote>
+
+### Lời giảng Thi ca 24
+
+<blockquote>Người học Phật, phải học, hiểu những vấn đề then chốt của nền giáo lý Phật, trước khi vào nhà Phật học đồ sộ. Đó là vấn đề: - Sự - Lý - Phương tiện - Cứu cánh - Bất Liễu nghĩa - Liễu nghĩa - Tục đế - Chơn đế Hiểu được ý nghĩa và công dụng của những cặp phạm trù đó, người đạo sĩ thấy biết rộng sâu vào vấn đề: - Lý pháp giới - Sự pháp giới - Lý sự pháp giới - Sự sự pháp giới - Lý vô ngại - Sự vô ngại - Lý sự vô ngại - Sự sự vô ngại Hiểu rỏ tánh chất "vô ngại" qua bốn cách nhìn "pháp giới", người đạo sĩ chợt nhận ra chân lý "Pháp giới nhất chân".</blockquote>
+
+### Lời giảng Thi ca 25
+
+<blockquote>Giáo lý liễu nghĩa thượng thừa trong đạo Phật, vấn đề CHÂN, VỌNG không là vấn đề đáng được bàn cãi đúng sai chân vọng nữa. "Tánh chân thực của pháp hữu vi là KHÔNG Vì duyên sanh Ví như huyển Bản chất của pháp vô vi, không sanh không diệt Vì không có thật Ví như hoa đốm trong hư không" Chỉ cái vọng, cốt hiển bày CHÂN. Không vọng tự nó CHÂN.</blockquote>
+
+### Lời giảng Thi ca 26
+
+<blockquote>Trong giáo lý Phật, đề cập TÂM là đi vào lãnh vực "chuyên", vào chiều sâu thăm thẳm của tư duy và quán chiếu. Nói cách khác, người học Phật muốn nhận thức về TÂM, thưởng thức được hương vị giải thoát của TÂM, công dụng tuyệt vời thánh thiện của TÂM, người đạo sĩ phải thực hiện THIỀN, phải vận dụng CHÁNH QUÁN.</blockquote>
+
+### Lời giảng Thi ca 27
+
+<blockquote>Chữ CHẤP trong đạo Phật có ý nghĩa rất quan trọng. Chấp đồng nghĩa như chữ "cho là". Sự vật tôi "cho là" CÓ hoặc tôi "cho" sự vật "là" KHÔNG.</blockquote>
+
+### Lời giảng Thi ca 28
+
+<blockquote>Hễ có ý niệm LẤY, BỎ thì cũng có ý niệm tốt, xấu, thương, ghét, thân, sơ, sang, hèn, phải, quấy, ta, người....Đó là những ý niệm phát xuất từ vô minh vọng động, khiến cho CHÂN TÂM thanh tịnh vốn có của con người bị ẨN mất. Ví như sóng mòi, bọt bèo của nước biển không thể hiện được tánh phẳng lặng như tờ của biển.</blockquote>
+
+### Lời giảng Thi ca 29
+
+<blockquote>TÂM tức là đệ bát thức, cũng gọi "A lại da", là "Dị thục" hay "Nhất thiết chủng thức". Nó là tổng thể, hàm chứa hết mọi thứ: cả SẮC, cả TÂM. Tên là ĐỆ BÁT THỨC TÂM VƯƠNG, nhưng nó còn có cái tên "Tàng".</blockquote>
+
+### Lời giảng Thi ca 30
+
+<blockquote>Tôn chỉ của đạo Phật, có TUỆ là có tất cả. Quả VÔ THƯỢNG BỒ ĐỀ là đỉng cao tột của TUỆ. Quả VÔ THƯỢNG NIẾT BÀN là diệu dụng của TUỆ.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

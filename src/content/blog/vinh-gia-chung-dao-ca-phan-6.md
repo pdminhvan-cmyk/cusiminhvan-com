@@ -202,6 +202,42 @@ Voi lớn không đi đường ngoằn ngoèo của thỏ, người đại ngộ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+### Lời giảng Thi ca 49
+
+<blockquote>Giáo lý của đạo Phật dạy rằng: Là một con người, tự mình định đoạt số phận mình không ai thay thế sắp xếp định đoạt cho mình được. Cải tạo và xây dựng là hai mặt tích cực, con người dựa vào đó mà quyết định hướng đi và nơi đến của đời mình.</blockquote>
+
+### Lời giảng Thi ca 50
+
+<blockquote>Người đệ tử Phật, đọc bài thi ca này phải giữ chánh niệm không được phóng tâm buông lơi cảnh giác về "Thừa", về "Giáo", về "Tất đàn", về "Chủng tánh". Phải tự soát lại tư tưởng và nhận định về kiến thức của mình. Giáo lý Đại thừa phải nhân thức bằng tư tưởng đại thừa của người chủng tánh Đại thừa.</blockquote>
+
+### Lời giảng Thi ca 51
+
+<blockquote>Tiếp bài thi ca 50, nói về vấn đề PHẠM GIỚI, mắc tội được giải quyết theo quan điểm và tư tưởng củ Đại thừa. Thi ca 51 nầy, hai Tỳ kheo phạm cùng một tội danh và cùng một tội trạng.</blockquote>
+
+### Lời giảng Thi ca 52
+
+<blockquote>Giúp cho người của cải vật chất chỉ cứu được ngặt, không cứu được nghèo. Họa hoằn một đôi khi có cứu thoát được nghèo nhưng không cứu được khổ. Khổ, khó cứu.</blockquote>
+
+### Lời giảng Thi ca 53
+
+<blockquote>Là môn sinh tử đệ của Phật, cần phải hiểu Phật. Phật không bao giờ bằng lòng cho ai tôn xưng mình là ĐẤNG SIÊU NHÂN SIÊU NHIÊN gì hết. Phật bằng lòng và rất bằng lòng khi người ta hiểu Phật chỉ là con người.</blockquote>
+
+### Lời giảng Thi ca 54
+
+<blockquote>Trước mắt người chứng đạo, thấy vạn vật không có thật vật, thấy người không thật người, thấy Hiền Thánh không thật có Hiền Thánh và Phật cũng không có Phật. Đại thiên thế giới nhiều như cát sông Hằng, cũng chỉ như thứ bọt bèo hữu cùng nổi chìm sanh diệt ở trên mặt nước biển vô cùng, nghĩa là cũng không có thật Đại thiên sa giới...</blockquote>
+
+### Lời giảng Thi ca 55
+
+<blockquote>Áng văn 288 câu dệt thành tác phẩm THI CA CHỨNG ĐẠO thuần chất liệu tư tưởng Đại thừa VIÊN ĐỐN. VIÊN ĐỐN GIÁO VẬT NHÂN TÌNH. Tác giả Chứng Đạo Ca đã tiên liệu một cách chắc chắn rằng sẽ có rất nhiều người , rất nhiều tập đoàn tập thể, họ cũng mệnh danh là đạo này, đức nọ, phê đây phán kia, đối với nguồn tư tưởng liễu nghĩa Đại thừa.</blockquote>
+
+### Lời giảng Thi ca 56
+
+<blockquote>Đường đi của thỏ, nhỏ hẹp ngoằn ngoèo, luồn qua lách lại theo hốc đá kẽ cây. Vì vậy, chỉ có thỏ, đi theo con đường của thỏ. Voi thì đi đường thênh thang rộng lớn, có lúc chà đạp cây rừng, hất văng đá khối để mở lối đi cho mình.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

@@ -251,6 +251,50 @@ Sinh tử nối nhau không kể xiết. Kệ nhắc rằng đức Bổn Sư t�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+### Lời giảng Thi ca 11
+
+<blockquote>Người đạo sĩ trong đạo Phật hoặc cũng có hàng đạo sĩ không phải đạo Phật, thường tự xưng BẦN ĐẠO. Bần đạo là cái từ khiêm tốn nhúng nhường, về kiến thức, đạo hạnh và phước đức...của một đạo sĩ.</blockquote>
+
+### Lời giảng Thi ca 12
+
+<blockquote>Đứng bên "bình đẳng môn" thì Phật tánh ai cũng có như ai. Đứng bên "sinh diệt môn": thì vấn đề CHỦNG TÁNH, CĂN CƠ, góp phần rất quan trọng cho sự "nhất quyết" "nhất thiết liễu" của người tu hành.</blockquote>
+
+### Lời giảng Thi ca 13
+
+<blockquote>Thị phi, nhơn ngã, hỉ nộ, ái ố... suốt ngày ở đâu cũng có, nhà nhà đều có. Hay dở, khen chê, tốt xấu, xứ nào cũng có.</blockquote>
+
+### Lời giảng Thi ca 14
+
+<blockquote>Người nói được cái xấu, dở của ta, người đó đáng là THIỆN HỮU TRI THỨC. Lời hủy báng, sỉ nhục nếu ta có đạo lực, chánh niệm vững vàng thì sự kiện đó làm cho ta tăng thêm nghị lực trên bước đường hành đạo.</blockquote>
+
+### Lời giảng Thi ca 15
+
+<blockquote>Thiền định, trí tuệ và sự thông minh là ba môn rất cần phải có của một tu sĩ Phật giáo. Chỉ có thông minh thôi, sẽ trở thành "Thế trí biện thông" tài tình cho lắm thì cũng chỉ là người giỏi phục vụ cho ăn, mặc, ở, ngủ...suốt đời, mà khó có một ngày bằng lòng trọn vẹn.</blockquote>
+
+### Lời giảng Thi ca 16
+
+<blockquote>Pháp âm của Phật thuyết thường được ví tiếng gầm của sư tử (sư tử hống) hoặc "hải triều" hoặc "chuyển pháp luân". Những từ đó dùng chỉ chân lý có một sức "uy hùng" như tiếng gầm của chúa sơn lâm, sức "áp đảo" như tiếng "gào" của sóng biển, sức "đè bẹp" như sức cán sỏi của "hủ lô".</blockquote>
+
+### Lời giảng Thi ca 17
+
+<blockquote>Là con người không ai dám xem nhẹ vấn đề sinh tử. Ai cũng lo âu, sợ hãi canh cánh suốt cuộc đời.</blockquote>
+
+### Lời giảng Thi ca 18
+
+<blockquote>Xét cho kỹ mọi sinh hoạt ở đời, người ta sẽ thấy THIỀN là một môn luyện tập thuộc phạm trù nội tâm, một phương pháp điều TÂM hiệu quả. Do vậy, người ta ứng dụng hầu hết mọi lãnh vực, mọi ngành nghề. Thiếu chất THIỀN khó mà phát triển tài năng kể cả hai mặt: sinh lý và tâm lý.</blockquote>
+
+### Lời giảng Thi ca 19
+
+<blockquote>Ham sinh sợ tử là việc bình thường. Bởi vì người đời quan niệm rằng "đời có một lần". Một lần sinh ra.</blockquote>
+
+### Lời giảng Thi ca 20
+
+<blockquote>Là con người, ai cũng như ai. Ngày ngày lo toan sinh kế, phục vụ bản thân gia đình, thừa ra đóng góp phần cho xã hội. Ngoài những ngày giờ làm việc mệt nhọc, mỗi người dành cho mình một cách "giải trí", một "thú vui".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)

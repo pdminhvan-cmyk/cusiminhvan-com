@@ -264,6 +264,50 @@ Bằng Phật nhãn thì căn cảnh là huyễn, đã huyễn thì không thể
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+### Lời giảng Thi ca 39
+
+<blockquote>CĂN có sáu: Nhãn, nhĩ, tỷ, thiệt, thân và ý. Đó là cơ quan để cho sáu thức tâm vương biểu hiện thông qua sáu căn ấy. TÂM được biểu hiện qua sáu công dụng: Đó là tánh thấy, nghe, ngửi, nếm, xúc và biết.</blockquote>
+
+### Lời giảng Thi ca 40
+
+<blockquote>Phật pháp là CHÁNH PHÁP. Chánh pháp vô thỉ dĩ chí vô chung, không có MẠT gì cả. Cũng như LỬA vô thỉ đến nay đã nóng, đang nóng, dĩ chí vô chung LỬA mãi mãi là nóng.</blockquote>
+
+### Lời giảng Thi ca 41
+
+<blockquote>Đạo Phật chú trọng TÂM, Ý, THỨC. Tâm, ý thức gọi có ba tên khác nhau là tùy theo diệu dụng biểu hiện ở môi trường, ở địa vị và hoàn cảnh khác nhau mà TÂM là then chốt. TÂM là chủ động cho mọi hành vi và ngôn ngữ biểu lộ trong cuộc sống hằng ngày.</blockquote>
+
+### Lời giảng Thi ca 42
+
+<blockquote>Người có ý chí, quyết đi con đường giải thoát, giác ngộ, tự lập chí, tạo cho mình một hoàn cảnh sống, một thú vui riêng, một môi trường tiêu khiển và giải trí không giống với cách tổ chức, cách sinh hoạt của những bậc phong lưu, những hàng quý phái giàu sang trong xã hội. Tác giả Chứng Đạo Ca phác họa cách tự vui của mình: Vui với cảnh thâm u, tịch mịch, vui với cây cỏ núi rừng, quạnh quẽ cô liêu.</blockquote>
+
+### Lời giảng Thi ca 43
+
+<blockquote>Sư tử con vẫn là giống nòi sư tử, ba năm tuổi đã biết gầm. Sư tử mà gầm thì rung chuyển cả núi rừng, vang dội khắp hang sâu động hiểm. Chó hoang, chó chóc dù có lớn tuổi gấp năm, gấp bảy lần sư tử đi nữa, chó chóc vẫn là chó chóc.</blockquote>
+
+### Lời giảng Thi ca 44
+
+<blockquote>Giáo lý của đạo Phật có nhiều tư tưởng hệ: Thông giáo, biệt giáo, đốn giáo, viên giáo....Có hệ giáo lý khế cơ không khế lý. Có hệ giáo lý khế lý không khế cơ.</blockquote>
+
+### Lời giảng Thi ca 45
+
+<blockquote>THỊ có nghĩa là đúng phải. PHI có nghĩa là sai quấy. Có thể nói THỊ, PHI là vấn đề chót lưỡi đầu môi của mọi người trong cuộc sống hằng ngày.</blockquote>
+
+### Lời giảng Thi ca 46
+
+<blockquote>Văn nhi tư, tư nhi tu là tiến trình, một hệ thống học tu trong đạo Phật. Thông thường, giáo lý kinh điển Phật dạy: Tu phải học. Học cho hiểu chân lý, để phân biệt đâu tà, đâu chánh, đâu chân, đâu ngụy, thế nào là Đại, thế nào là Tiểu, thế nào là Thiên, thế nào là Viên.</blockquote>
+
+### Lời giảng Thi ca 47
+
+<blockquote>Giáo lý của đạo Phật về "bình đẳng môn" thì tất cả chúng sinh là Phật. Tuy nhiên về "sai biệt môn" thì căn cơ chủng tánh là tiêu chuẩn, thước đo để đoán định sự thành công sớm hay muộn trên con đường đi đến đích giác ngộ giải thoát. Người có chủng tánh ngoại đạo khó tiếp thu giáo lý liễu nghĩa thượng thừa.</blockquote>
+
+### Lời giảng Thi ca 48
+
+<blockquote>Hiện tượng sum la, muôn hồng nghìn tía vạn biệt thiên sai trước mắt, nhìn bằng cái nhìn của nhục nhãn thì không ai có thể phủ nhận được điều đó. Qua con mắt của người chứng đạo, CĂN CẢNH đều là một thứ pháp "duyên sinh". Mà duyên sinh thì không có cái "Tự ngã", cái "Thực thể".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [thiền](/tra-cuu/thien-jhana/) · [Phật tánh](/tra-cuu/phat-tanh/)
