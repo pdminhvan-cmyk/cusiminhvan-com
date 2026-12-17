@@ -53,6 +53,20 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.94/pli/ms" target="_blank" rel="noopener">sn22.94:3.1–3.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.94/vi/minh_chau" target="_blank" rel="noopener">sn22.94/vi/minh_chau</a>)</span>
 </div></div>
 
+
+<div class="kinh"><div class="kinh-head">Thế pháp ở trong đời - SN22.94 4.1–7.1</div><div class="kinh-body">
+<p class="pali">Atthi, bhikkhave, loke lokadhammo, taṁ tathāgato abhisambujjhati abhisameti; abhisambujjhitvā abhisametvā taṁ ācikkhati deseti paññapeti paṭṭhapeti vivarati vibhajati uttānīkaroti. Kiñca, bhikkhave, loke lokadhammo, taṁ tathāgato abhisambujjhati abhisameti, abhisambujjhitvā abhisametvā ācikkhati deseti paññapeti paṭṭhapeti vivarati vibhajati uttānīkaroti? Rūpaṁ, bhikkhave, loke lokadhammo taṁ tathāgato abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññapeti paṭṭhapeti vivarati vibhajati uttānīkaroti. Yo, bhikkhave, tathāgatena evaṁ ācikkhiyamāne desiyamāne paññapiyamāne paṭṭhapiyamāne vivariyamāne vibhajiyamāne uttānīkariyamāne na jānāti na passati tamahaṁ, bhikkhave, bālaṁ puthujjanaṁ andhaṁ acakkhukaṁ ajānantaṁ apassantaṁ kinti karomi. Vedanā, bhikkhave, loke lokadhammo …pe… saññā, bhikkhave … saṅkhārā, bhikkhave … viññāṇaṁ, bhikkhave, loke lokadhammo taṁ tathāgato abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññapeti paṭṭhapeti vivarati vibhajati uttānīkaroti. Yo, bhikkhave, tathāgatena evaṁ ācikkhiyamāne desiyamāne paññapiyamāne paṭṭhapiyamāne vivariyamāne vibhajiyamāne uttānīkariyamāne na jānāti na passati tamahaṁ, bhikkhave, bālaṁ puthujjanaṁ andhaṁ acakkhukaṁ ajānantaṁ apassantaṁ kinti karomi.</p>
+<p class="viet">Ở trong đời, này các Tỷ-kheo, có thế pháp. Thế pháp ấy Như Lai hoàn toàn chứng ngộ, hoàn toàn chứng tri. Sau khi hoàn toàn chứng ngộ, hoàn toàn chứng tri, Như Lai tuyên bố, thuyết giảng, trình bày, xác chứng, khai thị, phân tích, hiển lộ.</p>
+<p class="viet">Này các Tỷ-kheo, thế pháp ở trong đời là gì, thế pháp ấy được Như Lai chứng ngộ, chứng tri; sau khi chứng ngộ, chứng tri, Ngài tuyên bố, thuyết giảng, trình bày, xác chứng, khai thị, phân tích, hiển lộ?</p>
+<p class="viet">Sắc, này các Tỷ-kheo, là thế pháp ở trong đời. Thế pháp ấy được Như Lai chứng ngộ, chứng tri, sau khi chứng ngộ, chứng tri, Ngài tuyên bố, thuyết giảng, trình bày, xác chứng, khai thị, phân tích, hiển lộ.</p>
+<p class="viet">Và ai, khi Như Lai tuyên bố, thuyết giảng, trình bày, xác chứng, khai thị, phân tích, hiển lộ như vậy, (vẫn) không biết, không thấy, thì đối với người ấy, Ta xem là vô tích sự, là kẻ ngu si, phàm phu, mù lòa, không có mắt, không có biết, không có thấy.</p>
+<p class="viet">Thọ … Tưởng … Các hành …</p>
+<p class="viet">Thức, này các Tỷ-kheo, là thế pháp ở trong đời. Thế pháp ấy được Như Lai chứng ngộ, chứng tri. Sau khi chứng ngộ, chứng tri, Ngài tuyên bố, thuyết giảng, trình bày, xác chứng, khai thị, phân tích, hiển lộ. Và ai, khi Như Lai tuyên bố, thuyết giảng, trình bày, xác chứng, khai thị, phân tích, hiển lộ như vậy, (vẫn) không biết, không thấy, thì đối với người ấy, Ta xem là vô tích sự, là kẻ ngu si, phàm phu, mù lòa, không có mắt, không có biết, không có thấy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.94/pli/ms" target="_blank" rel="noopener">sn22.94:4.1–7.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.94/vi/minh_chau" target="_blank" rel="noopener">sn22.94/vi/minh_chau</a>)</span>
+</div></div>
+
+Đức Phật dạy: ở trong đời có thế pháp, Như Lai chứng ngộ, rồi tuyên bố, thuyết giảng, trình bày, làm cho rõ ràng; thế pháp ấy chính là sắc, thọ, tưởng, hành, thức. Ai khi được Như Lai giảng như vậy mà vẫn không biết, không thấy, thì Ngài xem người ấy là kẻ ngu si, phàm phu, mù lòa, không có mắt, không biết, không thấy.
+
 ## Như hoa sen
 
 <div class="kinh"><div class="kinh-head">Không bị đời ô nhiễm - SN22.94 8.1–8.2</div><div class="kinh-body">

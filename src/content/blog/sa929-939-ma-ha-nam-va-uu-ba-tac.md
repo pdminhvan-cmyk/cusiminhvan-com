@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa929", "sa930", "sa932", "sa933", "sa934", "sa935", "sa936", "sa939", "cu-si", "tu-bat-hoai-tin", "du-luu", "luc-niem", "luan-hoi", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 929, 930, 932, 933, 934, 935, 936, 939"
-uids: ["sa929", "sa930", "sa932", "sa933", "sa934", "sa935", "sa936", "sa939"]
+uids: ["sa929", "sa930", "sa931", "sa932", "sa933", "sa934", "sa935", "sa936", "sa937", "sa939"]
 heroImage: "/images/posts/sa929-939-hero-v1.webp"
 heroAlt: "Người trẻ đứng giữa con phố đông người qua lại, gương mặt bình thản nhìn về phía trước - Ma-ha-nam và người cư sĩ, Tạp A-hàm 929-939"
 faq:
@@ -83,7 +83,30 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đông đúc. Lời đáp của Phật không hứa hẹn phép lạ, mà nhấn vào thói quen: tâm được nuôi dưỡng mỗi ngày sẽ tự nghiêng về hướng ấy.
 
-## 3. SA932 - Kinh Mười Một Pháp (1) (<span class="han">十一</span>)
+## 3. SA931 - Sáu niệm cho người còn học địa
+
+<div class="kinh"><div class="kinh-head">Sáu niệm cho người còn học địa - SA 931 1-14</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住迦毘羅衛國尼拘律園中。爾時，釋氏摩訶男來詣佛所，稽首禮足，退坐一面，白佛言：「世尊！若比丘在於學地，求所未得，上昇進道，安隱涅槃。世尊！彼當云何修習，多修習住，於此法、律得諸漏盡，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』？」佛告摩訶男：「若比丘在於學地，求所未得，上昇進道，安隱涅槃，彼於爾時，當修六念，乃至進得涅槃。譬如飢人，身體羸瘦，得美味食，身體肥澤。如是，比丘住在學地，求所未得，上昇進道，安隱涅槃，修六隨念，乃至疾得安隱涅槃。「何等六念？謂聖弟子念如來事：『如來、應、等正覺、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛世尊。』聖弟子如是念時，不起貪欲纏，不起瞋恚、愚癡心，其心正直。得如來義，得如來正法，於如來正法、於如來所得隨喜心；隨喜心已，歡悅；歡悅已，身猗息；身猗息已，覺受樂；覺受樂已，其心定；心定已，彼聖弟子於兇嶮眾生中，無諸罣閡，入法流水，乃至涅槃。「復次，聖弟子念於法事，世尊法、律，現法能離生死熾然，不待時節，通達現法，緣自覺知。聖弟子如是念法者，不起貪欲、瞋恚、愚癡，乃至念法所熏，昇進涅槃。「復次，聖弟子念於僧事，世尊弟子善向、正向、直向、誠向，行隨順法，有向須陀洹、得須陀洹，向斯陀含、得斯陀含，向阿那含、得阿那含，向阿羅漢、得阿羅漢，此是四雙八輩賢聖，是名世尊弟子僧，淨戒具足、三昧具足、智慧具足、解脫具足、解脫知見具足，所應奉迎，承事供養，為良福田。聖弟子如是念僧事時，不起貪欲、瞋恚、愚癡，乃至念僧所熏，昇進涅槃。「復次，聖弟子自念淨戒，不壞戒、不缺戒、不污戒、不雜戒、不他取戒、善護戒、明者稱譽戒、智者不厭戒。聖弟子如是念戒時，不起貪欲、瞋恚、愚癡，乃至念戒所熏，昇進涅槃。「復次，聖弟子自念施事，我得善利，於慳垢眾生中而得離慳垢處，於非家行解脫施，常自手施，樂行捨法，具足等施。聖弟子如是念施時，不起貪欲、瞋恚、愚癡，乃至念施所熏，昇進涅槃。「復次，聖弟子念諸天事，有四大天王、三十三天、焰摩天、兜率陀天、化樂天、他化自在天。若有正信心者，於此命終，生彼諸天，我亦當行此正信；彼得淨戒、施、聞、捨、慧，於此命終，生彼諸天，我今亦當行此戒、施、聞、慧。聖弟子如是念天事者，不起貪欲、瞋恚、愚癡，其心正直，緣彼諸天。彼聖弟子如是直心者，得深法利、得深義利、得彼諸天饒益隨喜；隨喜已，生欣悅；欣悅已，身猗息；身猗息已，覺受樂；覺受樂已，得心定；心定已，彼聖弟子處兇嶮眾生中，無諸罣閡，入法水流。念天所熏故，昇進涅槃。「摩訶男！若比丘住於學地，欲求上昇安樂涅槃。如是多修習，疾得涅槃者，於正法、律速盡諸漏，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，釋氏摩訶男聞佛所說，歡喜隨喜，從坐起，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Ni-câu-luật, tại nước Ca-tỳ-la-vệ. Bấy giờ, Ma-ha-nam dòng họ Thích đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu Tỳ-kheo còn ở nơi học địa mà cầu lên Niết-bàn an ổn chưa được, bạch Thế Tôn, người ấy nên tu tập thế nào, tu tập nhiều, để ở trong Pháp luật này được hết các lậu, tâm giải thoát vô lậu, tuệ giải thoát, ngay trong đời này tự tri tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau’?”</p>
+<p class="viet">Phật bảo Ma-ha-nam:</p>
+<p class="viet">“Nếu Tỳ-kheo còn nơi học địa mà cầu lên Niết-bàn an ổn chưa được, thì Tỳ-kheo ấy lúc bấy giờ, nên tu sáu niệm,… cho đến lên được Niết-bàn. Thí như người đói khát, thân thể ốm yếu, được thức ăn ngon, thân thể mập mạp. Cũng vậy Tỳ-kheo trụ nơi học địa, cầu con đường lên Niết-bàn an ổn chưa được, nên tu sáu tùy niệm… cho đến chóng đắc Niết-bàn an ổn.</p>
+<p class="viet">“Những gì là sáu niệm?</p>
+<p class="viet">“Đối với Phật sự, Thánh đệ tử niệm tưởng: Như Lai, Ứng Cúng, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Thánh đệ tử lúc nhớ nghĩ như vậy không khởi tham dục triền, không khởi tâm sân nhuế, ngu si, tâm chánh trực, đạt nghĩa Như Lai và được Chánh pháp của Như Lai. Đối với Chánh pháp Như Lai và đối với Như Lai đạt được tâm tùy hỷ. Do tâm tùy hỷ nên hoan hỷ. Do tâm hoan hỷ nên thân khinh an. Do thân khinh an nên được cảm giác lạc. Do được cảm giác lạc nên tâm được định. Do tâm đã định nên vị Thánh đệ tử này dù ở giữa những chúng sanh hung hiểm mà không bị các chướng ngại, được vào dòng nước pháp… cho đến Niết-bàn.</p>
+<p class="viet">“Lại nữa, đối với Pháp sự, Thánh đệ tử niệm tưởng: Pháp luật của Thế Tôn, ngay trong đời này có thể lìa nhiệt não sanh tử, không đợi thời tiết, thông đạt hiện pháp, duyên tự mình mà giác tri. Thánh đệ tử niệm pháp như vậy, không khởi tham dục, sân nhuế, ngu si… cho đến ý nhớ nghĩ pháp được huân tập, thăng tiến Niết-bàn.</p>
+<p class="viet">“Lại nữa, đối với Tăng sự, Thánh đệ tử niệm tưởng: Đệ tử Thế Tôn là những vị thiện hướng, chánh hướng, trực hướng, thành hướng, hành pháp tùy thuận, có hướng Tu-đà-hoàn, đắc Tu-đà-hoàn; hướng Tư-đà-hàm, đắc Tư-đà-hàm, hướng A-na-hàm, đắc A-na-hàm, hướng A-la-hán, đắc A-la-hán, là bốn đôi tám bậc Hiền thánh. Đó gọi là đệ tử Tỳ-kheo Tăng, tịnh giới có đủ, tam-muọâi có đủ, trí tuệ có đủ, giải thoát có đủ, giải thoát tri kiến có đủ của Thế Tôn; đáng được tôn nghinh, thừa sự cúng dường, là ruộng phước tốt. Thánh đệ tử khi niệm tưởng Tăng sự như vậy thì không khởi tham dục, sân nhuế, ngu si… cho đến niệm tưởng Tăng được huân tập, thăng tiến Niết-bàn.</p>
+<p class="viet">“Lại nữa, đối với Tịnh giới sự, Thánh đệ tử niệm tưởng: Giới không hoại, giới không khuyết, giới không nhơ, giới không tạp, giới không bị nô lệ, giới được khéo hộ trì, giới được người sáng suốt ca ngợi, giới được người trí không nhàm chán. Thánh đệ tử khi niệm tưởng giới như vậy, không khởi tham dục, sân nhuế, ngu si… cho đến niệm tưởng giới được huân tập, thăng tiến Niết-bàn.</p>
+<p class="viet">“Lại nữa, đối với Bố thí sự, Thánh đệ tử tự niệm tưởng: Ta được lợi lộc tốt, giữa những chúng sanh xan cấu mà ta lìa được tâm xan cấu, sống không nhà, thực hành bố thí giải thoát, thường tự tay bố thí; thích pháp hành xả, bố thí bình đẳng có đủ. Lúc Thánh đệ tử niệm tưởng bố thí như vậy, không khởi tham dục, sân nhuế, ngu si,… cho đến niệm tưởng bố thí được huân tập, thăng tiến Niết-bàn.</p>
+<p class="viet">“Lại nữa, đối với chư Thiên, Thánh đệ tử niệm tưởng: Có Tứ đại thiên vương, Tam thập tam thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa tự tại thiên. Nếu người nào có lòng chánh tín, khi mệnh chung ở đây sẽ sanh lên các cõi trời kia. Ta cũng sẽ thực hành chánh tín này. Vị kia có tịnh giới, thí, văn, xả, tuệ đến khi mệnh chung ở đây đã sanh lên cõi trời kia. Nay ta cũng sẽ thực hành giới, thí, văn, xả, tuệ này. Thánh đệ tử niệm tưởng thiên như vậy, không khởi tham dục, sân nhuế, ngu si, tâm chánh trực duyên đến (nhớ nghĩ) chư Thiên. Thánh đệ tử kia do trực tâm như vậy mà đạt được pháp lợi, nghĩa lợi sâu xa, được tùy hỷ lợi ích của chư Thiên. Do tùy hỷ nên sanh hoan hỷ. Do hoan hỷ nên thân khinh an. Do thân đã khinh an nên được cảm giác lạc. Do được cảm giác lạc rồi nên tâm được định. Do tâm đã định nên vị Thánh đệ tử này dù ở giữa những chúng sanh hung hiểm cũng không bị các chướng ngại, được vào dòng nước pháp. Vì niệm tưởng chư Thiên được huân tập, nên thăng tiến Niết-bàn.</p>
+<p class="viet">“Này Ma-ha-nam, nếu Tỳ-kheo nào còn ở học địa, muốn cầu lên Niết-bàn an lạc, mà tu tập nhiều như vậy, tất chóng được Niết-bàn, ở trong Chánh pháp luật các lậu nhanh chóng diệt tận, tâm giải thoát vô lậu, tuệ giải thoát, ngay trong đời này tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, nhưng việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Ma-ha-nam nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ rồi lui.</p>
+<span class="kinh-cite">SA 931 - T99 0237c10–0238b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa931/vi/tue_sy-thang" target="_blank" rel="noopener">sa931/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ma-ha-nam hỏi Tỳ-kheo còn ở học địa nên tu tập thế nào. Thế Tôn dạy tu sáu niệm: niệm Phật, Pháp, Tăng, giới, thí và thiên, như người đói khát ốm yếu được món ăn ngon mà thân thể mạnh lên. Tu sáu niệm thì dần dần lên Niết-bàn an ổn.
+
+## 4. SA932 - Kinh Mười Một Pháp (1) (<span class="han">十一</span>)
 
 <div class="kinh"><div class="kinh-head">Mười một pháp khi vắng Thế Tôn - SA 932 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住迦毘羅衛國尼拘律園中。時，有眾多比丘集於食堂為世尊縫衣。時，釋氏摩訶男聞眾多比丘集於食堂為世尊縫衣，世尊不久三月安居訖，作衣竟，持衣鉢，人間遊行。聞已，往詣佛所，稽首佛足，退坐一面，白佛言：「世尊！我四體不攝，迷於四方，聞法悉忘。以聞眾多比丘集於食堂為世尊縫衣，世尊不久安居訖，作衣竟，持衣鉢，人間遊行，是故我今思惟：『何時當復得見世尊及諸知識比丘？』」佛告摩訶男：「汝正使見世尊、不見世尊，見諸知識比丘及與不見，但當念於五法，精勤修習。摩訶男！當以正信為主，非不正信；戒具足、聞具足、施具足、慧具足為本，非不智慧。如是，摩訶男！依此五法，修六念處。何等為六？此摩訶男！念如來，當如是念：『如來、應、等正覺，乃至佛世尊。』當念法、僧、戒、施、天事，乃至自行得智慧。如是，摩訶男！聖弟子成就十一法者，則為學跡，終不腐敗，堪任知見、堪任決定，住甘露門，近於甘露，不能一切疾得甘露涅槃。「譬如伏鷄伏其卵，或五或十，隨時消息，愛護將養，正復中間放逸，猶能以爪以口啄卵，得生其子。所以者何？以彼鷄母初隨時消息，善愛護故。如是聖弟子成就十一法者，住於學跡，終不腐敗，乃至不能一切疾得甘露涅槃。」佛說此經已，摩訶男釋氏聞佛所說，歡喜隨喜，作禮而去。</p>
@@ -98,7 +121,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <span class="kinh-cite">SA 932 - T99 0238b11–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa932/vi/tue_sy-thang" target="_blank" rel="noopener">sa932/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA933 - Kinh Mười Một Pháp (2) (<span class="han">十二</span>)
+## 5. SA933 - Kinh Mười Một Pháp (2) (<span class="han">十二</span>)
 
 <div class="kinh"><div class="kinh-head">Niệm Phật, Pháp, Tăng, giới, thí, thiên - SA 933 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住迦毘羅衛國尼拘律園中。時，有眾多比丘集於食堂為世尊縫衣。時，釋氏摩訶男聞諸比丘集於食堂為世尊縫衣，世尊不久安居訖，作衣竟，持衣鉢，人間遊行。聞已，詣佛所，稽首禮足，退坐一面，白佛言：「世尊！我今四體不攝，迷於四方，先所聞法，今悉忘失，以聞眾多比丘集於食堂為世尊縫衣，乃至人間遊行，我作是念：『何時當復得見世尊及諸知識比丘？』」佛告摩訶男：「汝見如來、不見如來，見諸比丘、不見諸比丘，且汝常當勤修六法。何等為六？正信為本，戒、施、聞、空、慧以為根本，非不智慧，是故。摩訶男！依此六法已，於上增修六隨念，念如來事，乃至念天。如是十二種念成就，彼聖弟子諸惡退減不增長，消滅不起，離塵垢，不增塵垢，捨離不取；不取故不著，以不取著故，緣自涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，釋氏摩訶男聞佛所說，歡喜隨喜，從坐起，作禮而去。</p>
@@ -112,7 +135,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <span class="kinh-cite">SA 933 - T99 0238c10–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa933/vi/tue_sy-thang" target="_blank" rel="noopener">sa933/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA934 - Kinh Giải Thoát (<span class="han">解脫</span>)
+## 6. SA934 - Kinh Giải Thoát (<span class="han">解脫</span>)
 
 <div class="kinh"><div class="kinh-head">Định trước hay giải thoát trước - SA 934 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住迦毘羅衛國尼拘律園中。爾時，釋氏摩訶男來詣佛所，稽首佛足，退坐一面，白佛言：「世尊！如我解佛所說，正受故解脫，非不正受。云何？世尊！為先正受而後解脫耶？為先解脫而後正受耶？為正受解脫不前不後一時俱生耶？」爾時，世尊默然而住。如是摩訶男第二第三問，佛亦再三默然住。爾時，尊者阿難住於佛後，執扇扇佛。尊者阿難作是念：「釋氏摩訶男以此深義而問世尊，世尊病差未久，我今當說餘事，以引於彼語。「摩訶男！學人亦有戒，無學人亦有戒；學人有三昧，無學人亦有三昧；學人有慧，無學人亦有慧；學人有解脫，無學人亦有解脫。」摩訶男問尊者阿難：「云何為學人戒？云何為無學人戒？云何學人三昧？云何無學人三昧？云何學人慧？云何無學人慧？云何學人解脫？云何無學人解脫？」尊者阿難語摩訶男：「此聖弟子住於戒波羅提木叉律儀，威儀行處，受持學戒，受持學戒具足已；離欲、惡不善法，乃至第四禪具足住；如是三昧具足已，此苦聖諦如實知，此苦集如實知，此苦滅如實知，此苦滅道跡如實知；如是知、如是見已，五下分結已斷已知，謂身見、戒取、疑、貪欲、瞋恚，此五下分結斷，於彼受生，得般涅槃阿那含，不復還生此世。彼當爾時，成就學戒、學三昧、學慧、學解脫，復於餘時盡諸有漏，無漏解脫、慧解脫，自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』彼當爾時成就無學戒、無學三昧、無學慧、無學解脫。如是，摩訶男！是名世尊所說學戒、學三昧、學慧、學解脫，無學戒、無學三昧、無學慧、無學解脫。」爾時，釋氏摩訶男聞尊者阿難所說，歡喜隨喜，從坐起，禮佛而去。爾時，世尊知摩訶男去不久，語尊者阿難：「迦毘羅衛釋氏乃能與諸比丘共論深義？」阿難白佛：「唯然，世尊！迦毘羅衛釋氏能與諸比丘共論深義。」佛告阿難：「迦毘羅衛諸釋氏快得善利，能於甚深佛法賢聖慧眼而得深入。」佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
@@ -139,7 +162,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <span class="kinh-cite">SA 934 - T99 0239a01–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa934/vi/tue_sy-thang" target="_blank" rel="noopener">sa934/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA935 - Kinh Sa-đà (<span class="han">含羅</span>)
+## 7. SA935 - Kinh Sa-đà (<span class="han">含羅</span>)
 
 <div class="kinh"><div class="kinh-head">Tu-đà-hoàn thành tựu bốn pháp - SA 935 ¶1-13</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住迦毘羅衛國尼拘律園中。爾時，釋氏名曰沙陀，語釋氏摩訶男：「世尊說須陀洹成就幾種法？」摩訶男答言：「世尊說須陀洹成就四法。何等為四？謂於佛不壞淨，法、僧不壞淨，聖戒成就，是名四法成就須陀洹。」釋氏沙陀語釋氏摩訶男：「莫作是說！莫作是言世尊說四法成就須陀洹。然彼三法成就須陀洹。何等為三？謂於佛不壞淨、於法不壞淨、於僧不壞淨。如是三法成就須陀洹。」如是第三說。釋氏摩訶男不能令沙陀受四法，釋氏沙陀不能令摩訶男受三法，共詣佛所，稽首佛足，退坐一面。釋氏摩訶男白佛言：「世尊！釋氏沙陀來詣我所，問我言：『世尊說幾法成就須陀洹？』我即答言：『世尊說四法成就須陀洹。何等為四？謂於佛不壞淨，於法、僧不壞淨，聖戒成就。如是四法成就須陀洹。』釋氏沙陀作是言：『釋氏摩訶男！莫作是語，世尊說四法成就須陀洹，但三法成就須陀洹。何等為三？謂於佛不壞淨、於法不壞淨、於僧不壞淨，世尊說如是三法成就須陀洹。』如是再三說，我亦不能令彼釋氏沙陀受四法，釋氏沙陀亦不能令我受三法，是故俱來詣世尊所，今問世尊，須陀洹成就幾法？」時，沙陀釋氏從坐起，為佛作禮，合掌白佛：「世尊！若有如是像類法起，一者世尊，一者比丘僧，我寧隨世尊，不隨比丘僧。或有如是像類法起，一者世尊，一者比丘尼僧、優婆塞、優婆夷、若天、若魔、若梵、若沙門、婆羅門、諸天、世人，我寧隨世尊！不隨餘眾。」爾時，世尊告釋氏摩訶男：「如摩訶男！釋氏沙陀作如是論，汝當云何？」摩訶男白佛：「世尊！彼沙陀釋氏作如是論，我知復可說，我唯言善，唯言真實。」佛告摩訶男：「是故當知四法成就須陀洹，於佛不壞淨，於法、僧不壞淨，聖戒成就。如是受持。」時，釋氏摩訶男聞佛所說，歡喜隨喜，從坐起，作禮而去。</p>
@@ -166,7 +189,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <span class="kinh-cite">SA 935 - T99 0239b13–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa935/vi/tue_sy-thang" target="_blank" rel="noopener">sa935/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA936 - Kinh Người Họ Thích Uống Rượu (<span class="han">麤手</span>)
+## 8. SA936 - Kinh Người Họ Thích Uống Rượu (<span class="han">麤手</span>)
 
 <div class="kinh"><div class="kinh-head">Lời thọ ký tối hậu - SA 936 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住迦毘羅衛國尼拘律園中。時，有迦毘羅衛釋氏集供養堂，作如是論，問：「摩訶男！云何最後記說彼百手釋氏命終，世尊記彼得須陀洹，不墮惡趣法，決定正向三菩提，七有天人往生，究竟苦邊。然彼百手釋氏犯戒飲酒，而復世尊記彼得須陀洹，乃至究竟苦邊。汝摩訶男！當往問佛，如佛所說，我等奉持！」爾時，摩訶男往詣佛所，稽首禮足，退坐一面，白佛言：「世尊！我等迦毘羅衛諸釋氏集供養堂，作如是論，摩訶男：『云何最後記說，是中百手釋氏命終，世尊記說得須陀洹，乃至究竟苦邊。汝今當往重問世尊，如世尊所說，我等奉持！』我今問佛，唯願解說。」佛告摩訶男：「『善逝大師、善逝大師』者，聖弟子所說，口說善逝，而心正念直見，悉入善逝。『正法律、正法律』者，聖弟子所說，口說正法，發心正念直見，悉入正法。『善向僧、善向僧』者，聖弟子所說，口說善向，發心正念直見，悉入善向。如是，摩訶男！聖弟子於佛一向淨信，於法、僧一向淨信，於法利智、出智、決定智，八解脫具足身作證，以智慧見，有漏斷知。如是聖弟子不趣地獄、畜生、餓鬼，不墮惡趣，說阿羅漢俱解脫。「復次，摩訶男！聖弟子一向於佛清淨信，乃至決定智慧，不得八解脫身作證具足住，然彼知見有漏斷，是名聖弟子不墮惡趣，乃至慧解脫。復次，摩訶男！聖弟子一向於佛清淨信，乃至決定智慧，八解脫身作證具足住，而不見有漏斷，是名聖弟子不墮惡趣，乃至身證。「復次，摩訶男！若聖弟子一向於佛清淨信，乃至決定智慧，不得八解脫身作證具足住，然於正法、律如實知見，是名聖弟子不墮惡趣，乃至見到。復次，摩訶男！聖弟子一向於佛清淨信，乃至決定智慧，於正法、律如實知見，不得見到，是名聖弟子不墮惡趣，乃至信解脫。「復次，摩訶男！聖弟子信於佛言說清淨，信法、信僧言說清淨，於五法增上智慧，審諦堪忍，謂信、精進、念、定、慧，是名聖弟子不墮惡趣，乃至隨法行。「復次，摩訶男！聖弟子信於佛言說清淨，信法、信僧言說清淨，乃至五法少慧，審諦堪忍，謂信、精進、念、定、慧，是名聖弟子不墮惡趣，乃至隨信行。「摩訶男！此堅固樹，於我所說能知義者，無有是處！若能知者，我則記說，況復百手釋氏而不記說得須陀洹？摩訶男！百手釋氏臨命終時，受持淨戒，捨離飲酒，然後命終，我記說彼得須陀洹，乃至究竟苦邊。」摩訶男釋氏聞佛所說，歡喜隨喜，從坐起，作禮而去。</p>
@@ -192,7 +215,45 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 
 Ghi chú: bản Việt gọi người này là "Bách Thủ", bản Hán ghi 麤手 (Thô Thủ); kinh Pāḷi tương đương gọi là Sarakāni. Bài giữ nguyên văn bản Việt.
 
-## 8. SA939 - Kinh Sữa Mẹ (<span class="han">母乳</span>)
+## 9. SA937 - Máu chảy nhiều hơn nước biển
+
+<div class="kinh"><div class="kinh-head">Máu chảy nhiều hơn nước biển - SA 937 1-29</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘舍離獼猴池側重閣講堂。時，有四十比丘住波梨耶聚落，一切皆修阿練若行、糞掃衣、乞食，學人未離欲，來詣佛所，稽首佛足，退住一面。爾時，世尊作是念：「此四十比丘住波梨耶聚落，皆修阿練若行、糞掃衣、乞食，學人未離欲，我今當為說法，令其即於此生不起諸漏，心得解脫。」爾時，世尊告波梨耶聚落四十比丘：「眾生無始生死，無明所蓋，愛繫其頸，長夜生死輪轉，不知苦之本際。諸比丘！於意云何？恒水洪流趣於大海，中間恒水為多？汝等本來長夜生死輪轉，破壞身體流血為多？」諸比丘白佛：「如我解世尊所說義，我等長夜輪轉生死，其身破壞流血甚多，多於恒水百千萬倍。」佛告比丘：「置此恒水，乃至四大海水為多？汝等長夜輪轉生死，其身破壞血流為多？」諸比丘白佛：「如我解世尊所說義，我等長夜輪轉生死，其身破壞流血甚多，踰四大海水也。」佛告諸比丘：「善哉！善哉！汝等長夜輪轉生死，所出身血甚多無數，過於恒水及四大海。所以者何？汝於長夜，曾生象中，或截耳、鼻、頭、尾、四足，其血無量。或受馬身，駝、驢、牛、犬諸禽獸類，斷截耳、鼻、頭、足四體，其血無量，汝等長夜或為賊盜，為人所害，斷截頭、足、耳、鼻，分離四體，其血無量。汝等長夜身壞命終，棄於塜間，膿壞流血，其數無量，或墮地獄、畜生、餓鬼，身壞命終，其流血出亦復無量。」佛告比丘：「色為是常，為非常耶？」比丘白佛：「無常。世尊！」佛告比丘：「若無常者，是苦耶？」比丘白佛：「是苦。世尊！」佛告比丘：「若無常、苦者，是變易法，聖弟子寧復於中見是我、異我、相在不？」比丘白佛：「不也，世尊！」受、想、行、識亦復如是。佛告比丘：「若所有色，過去、未來、現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是如實知。受、想、行、識亦復如是。聖弟子如是觀者，於色厭離，於受、想、行、識厭離；厭已不樂，不樂已解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說是法時，四十比丘波梨耶聚落住者不起諸漏，心得解脫。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật trú tại giảng đường Trùng các, bên ao Di hầu, nước Tỳ-xá-ly. Bấy giờ có bốn mươi Tỳ-kheo ở làng Ba-lê-da, tất cả đều tu hạnh a-lan-nhã với y phấn tảo và đi khất thực, còn ở địa vị hữu học, chưa ly dục. Họ cùng đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên.</p>
+<p class="viet">Bấy giờ, Thế Tôn nghĩ thầm: ‘Bốn mươi Tỳ-kheo này đang ở làng Ba-lê-da, đều tu hạnh a-lan-nhã với y phấn tảo và đi khất thực, còn ở địa vị hữu học, chưa ly dục. Hôm nay Ta nên thuyết pháp cho họ để ngay đời này họ chẳng khởi các lậu, tâm được giải thoát.’ Thế Tôn bảo bốn mươi Tỳ-kheo ở làng Ba-lê-da:</p>
+<p class="viet">“Chúng sanh từ vô thỉ sanh tử, bị vô minh che lấp, ái buộc cổ, mãi mãi xoay vần sanh tử, chẳng biết biên tế nguyên thủy của khổ.</p>
+<p class="viet">“Này các Tỳ-kheo, các ông nghĩ thế nào? Nước sông Hằng cuồn cuộn chảy vào biển lớn, trong khoảng ấy nước sông Hằng nhiều? hay là các ông từ trước đến nay bị xoay vần trong sanh tử, thân thể bị phá hoại, máu tuôn chảy nhiều?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Theo chúng con hiểu ý nghĩa của lời Phật nói, chúng con đã trôi lăn trong sanh tử quá lâu, thân chúng con bị phá hoại, máu chảy rất nhiều, nhiều gấp trăm ngàn vạn lần nước sông Hằng.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy bỏ qua nước sông Hằng. Cho đến, nước trong bốn biển lớn là nhiều hay là các ông trôi lăn trong sanh tử, thân xác bị phá hoại, máu tuôn chảy là nhiều?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Như chúng con hiểu ý nghĩa của lời Thế Tôn nói, chúng con đã trôi lăn trong sanh tử, thân bị phá hoại, máu tuôn chảy rất nhiều, nhiều hơn cả nước bốn biển lớn.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Lành thay! Lành thay! Các ông mãi luân chuyển sanh tử, máu trong thân thể tuôn chảy rất nhiều, hơn cả nước sông Hằng và nước bốn biển lớn. Vì sao? Vì các ông đã từng sanh trong loài voi, hoặc bị cắt tai, mũi, đầu, đuôi, bốn chân, máu huyết vô lượng; hoặc mang thân ngựa, thân lạc đà, thân trâu, chó, thân các loài cầm thú bị cắt đứt tai, mũi, đầu, chân, toàn thân, máu tuôn chảy vô lượng. Các ông đã từng bị giặc cướp, bị người sát hại, cắt đứt đầu, chân, tai, mũi, toàn thân bị phân ly, máu tuôn chảy vô lượng. Các ông đã từng chịu thân hoại mệnh chung bỏ trong nghĩa địa, máu huyết tanh nồng, tuôn chảy số lượng không lường; hoặc đọa địa ngục, súc sanh, ngạ quỷ, rồi thân hoại mênh chung, máu huyết tuôn chảy cũng vô lượng.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Sắc là thường hay vô thường?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, vô thường.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Vô thường là khổ chăng?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Là khổ.”</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">“Nếu vô thường, khổ, là pháp biến dịch, Thánh đệ tử có thể ở trong ấy thấy là ngã, khác ngã, hoặc ở trong nhau chăng?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<p class="viet">“Đối thọ, tưởng, hành, thức cũng lại như thế.”</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">“Những gì thuộc về sắc quá khứ, vị lai, hiện tại, hoặc trong hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp hoặc xấu, hoặc xa hoặc gần, tất cả đều chẳng phải ngã, chẳng khác ngã, chẳng ở trong nhau, biết như thật thế. Đối với thọ, tưởng, hành, thức cũng lại như vậy. Thánh đệ tử quán sát như thế đối với sắc sanh chán lìa, đối thọ, tưởng, hành, thức sanh chán lìa, đã chán lìa nên chẳng ưa thích, vì chẳng ưa thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, việc cần làm đã làm xong, tự biết không còn thọ thân sau.”</p>
+<p class="viet">Khi Phật nói pháp này, bốn mươi Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 937 - T99 0240b13–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bốn mươi Tỳ-kheo hạnh a-lan-nhã ở làng Ba-lê-da, còn hữu học, đến gặp Phật. Thế Tôn hỏi: nước sông Hằng chảy vào biển lớn nhiều hơn, hay máu tuôn chảy khi thân bị phá hoại trong vòng sanh tử từ trước đến nay nhiều hơn. Nghe pháp ấy, bốn mươi Tỳ-kheo dứt lậu, tâm giải thoát.
+
+## 10. SA939 - Kinh Sữa Mẹ (<span class="han">母乳</span>)
 
 <div class="kinh"><div class="kinh-head">Sữa mẹ đã uống nhiều hơn nước bốn biển - SA 939 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「眾生於無始生死，無明所蓋，愛繫其頸，長夜輪轉，不知苦之本際。」佛告諸比丘：「於意云何？恒河流水及四大海，其水為多，汝等長夜輪轉生死，飲其母乳為多耶？」比丘白佛：「如我解世尊所說義，我等長夜輪轉生死，飲其母乳，多於恒河及四大海水。」佛告比丘：「善哉！善哉！汝等長夜輪轉生死，飲其母乳，多於恒河及四大海水。所以者何？汝等長夜或生象中，飲其母乳，無量無數。或生駝、馬、牛、驢諸禽獸類飲其母乳，其數無量。汝等長夜棄於塜間，膿血流出，亦復無量。或墮地獄、畜生、餓鬼，髓血流出，亦復如是。比丘！汝等無始生死輪轉已來，不知苦之本際。云何？比丘！色為常耶？為無常耶？」比丘白佛：「非常。世尊！」「乃至聖弟子於五受陰觀察非我、非我所，於諸世間得無所取；不取已，無所著，所作已作，自知不受後有。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

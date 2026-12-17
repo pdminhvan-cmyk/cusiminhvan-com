@@ -24,6 +24,18 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 ## Câu hỏi của vua Pasenadi
 
+
+<div class="kinh"><div class="kinh-head">Vua Pasenadi đến yết kiến - SN3.1 1.1–1.4</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho rājā pasenadi kosalo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho rājā pasenadi kosalo bhagavantaṁ etadavoca:</p>
+<p class="viet">Như vầy tôi nghe.</p>
+<p class="viet">Một thời Thế Tôn trú ở Sāvatthi (Xá-vệ), Jetavana (Thắng Lâm), tại vườn ông Anāthapiṇḍika (Cấp Cô Ðộc).</p>
+<p class="viet">Rồi vua Pasenadi (Ba-tư-nặc) nước Kosala (Kiều-tát-la) đi đến Thế Tôn, sau khi đến, nói lên với Thế Tôn những lời chào đón hỏi thăm, sau khi nói lên những lời chào đón hỏi thăm thân hữu, rồi ngồi xuống một bên.</p>
+<p class="viet">Ngồi xuống một bên, vua Pasenadi nước Kosala bạch Thế Tôn:</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:1.1–1.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
+</div></div>
+
+Kinh mở đầu tại Jetavana, Sāvatthi: vua Pasenadi nước Kosala đến chỗ Thế Tôn, chào hỏi thân mật rồi ngồi xuống một bên để nêu câu hỏi về sự chứng ngộ của Ngài.
+
 <div class="kinh"><div class="kinh-head">Ngài có tự nhận đã giác ngộ không - SN3.1 1.5–1.7</div><div class="kinh-body">
 <p class="pali">“bhavampi no gotamo anuttaraṁ sammāsambodhiṁ abhisambuddhoti paṭijānātī”ti? “Yañhi taṁ, mahārāja, sammā vadamāno vadeyya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti, mameva taṁ sammā vadamāno vadeyya. Ahañhi, mahārāja, anuttaraṁ sammāsambodhiṁ abhisambuddho”ti.</p>
 <p class="viet">—Tôn giả Gotama có tự cho mình đã chứng Vô Thượng Chánh Ðẳng Chánh Giác không?</p>
@@ -47,6 +59,15 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:3.1–3.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
 </div></div>
 
+
+<div class="kinh"><div class="kinh-head">Thế Tôn nói thêm bài kệ - SN3.1 4.1–4.2</div><div class="kinh-body">
+<p class="pali">Idamavoca bhagavā. Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:</p>
+<p class="viet">Thế Tôn nói như vậy. Nói xong, bậc Thiện Thệ lại nói thêm như sau:</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:4.1–4.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
+</div></div>
+
+Sau phần văn xuôi về bốn loại trẻ tuổi không nên khinh thường, bậc Thiện Thệ nói thêm các bài kệ để làm rõ ý.
+
 <div class="kinh"><div class="kinh-head">Chớ khinh vương tử còn trẻ - SN3.1 5.1–5.4</div><div class="kinh-body">
 <p class="pali">“Khattiyaṁ jātisampannaṁ, abhijātaṁ yasassinaṁ; Daharoti nāvajāneyya, na naṁ paribhave naro.</p>
 <p class="viet">Sanh dòng Sát-đế-lỵ,</p>
@@ -55,6 +76,22 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <p class="viet">Chớ miệt thị là nhỏ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:5.1–5.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
 </div></div>
+
+
+<div class="kinh"><div class="kinh-head">Vị Sát-đế-lỵ trẻ khi lên ngôi - SN3.1 6.1–6.6</div><div class="kinh-body">
+<p class="pali">Ṭhānañhi so manujindo, rajjaṁ laddhāna khattiyo; So kuddho rājadaṇḍena, tasmiṁ pakkamate bhusaṁ; Tasmā taṁ parivajjeyya, rakkhaṁ jīvitamattano.</p>
+<p class="viet">Vị Sát-đế-lỵ ấy,</p>
+<p class="viet">Ðến thời lên ngôi vua,</p>
+<p class="viet">Làm chúa tể loài Người,</p>
+<p class="viet">Trị vì cả quốc độ.</p>
+<p class="viet">Vị ấy nếu phẫn nộ,</p>
+<p class="viet">Dùng vương phạt gia hình,</p>
+<p class="viet">Ai bảo tồn mạng mình,</p>
+<p class="viet">Hãy tránh né vị ấy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:6.1–6.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
+</div></div>
+
+Vị Sát-đế-lỵ trẻ tuổi đến thời sẽ lên ngôi, trị vì cả quốc độ; nếu bị khinh thường mà phẫn nộ, vị ấy có thể dùng vương pháp trừng phạt. Vì vậy ai muốn bảo tồn mạng mình thì nên tránh xúc phạm vị ấy.
 
 <div class="kinh"><div class="kinh-head">Con rắn nhỏ - SN3.1 7.1–8.6</div><div class="kinh-body">
 <p class="pali">Gāme vā yadi vā raññe, yattha passe bhujaṅgamaṁ; Daharoti nāvajāneyya, na naṁ paribhave naro. Uccāvacehi vaṇṇehi, urago carati tejasī; So āsajja ḍaṁse bālaṁ, naraṁ nāriñca ekadā; Tasmā taṁ parivajjeyya, rakkhaṁ jīvitamattano.</p>
@@ -88,6 +125,24 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 *Ghi chú bản dịch:* Pāli pahūtabhakkhaṁ jālinaṁ tả ngọn lửa ăn được nhiều nhiên liệu, có ngọn cháy; bản Việt dịch là lửa cháy đầy khát vọng.
 
+
+<div class="kinh"><div class="kinh-head">Rừng bị đốt còn mọc lại, Tỷ-kheo trẻ giới thì không - SN3.1 11.1–12.6</div><div class="kinh-body">
+<p class="pali">Vanaṁ yadaggi ḍahati, pāvako kaṇhavattanī; Jāyanti tattha pārohā, ahorattānamaccaye. Yañca kho sīlasampanno, bhikkhu ḍahati tejasā; Na tassa puttā pasavo, dāyādā vindare dhanaṁ; Anapaccā adāyādā, tālāvatthū bhavanti te.</p>
+<p class="viet">Khu rừng bị lửa đốt,</p>
+<p class="viet">Lửa đốt thiêu, đốt cháy,</p>
+<p class="viet">Sau nhiều đêm và ngày,</p>
+<p class="viet">Rễ mầm lại mọc lên.</p>
+<p class="viet">Còn Tỷ-kheo trẻ giới,</p>
+<p class="viet">Nồng cháy với nhiệt tình,</p>
+<p class="viet">Nhưng không con, không cái,</p>
+<p class="viet">Không của cải truyền thừa,</p>
+<p class="viet">Không con, không thừa tự,</p>
+<p class="viet">Như thân cây tala.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:11.1–12.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
+</div></div>
+
+Rừng bị lửa thiêu, sau nhiều ngày đêm rễ mầm vẫn mọc lại; nhưng người bị Tỷ-kheo trì giới thiêu đốt bằng nhiệt tình thì không con cái, không của cải truyền thừa, như thân cây tala. Đây là lý do thứ tư không nên khinh Tỷ-kheo trẻ.
+
 <div class="kinh"><div class="kinh-head">Hãy biết cách cư xử - SN3.1 13.1–13.6</div><div class="kinh-body">
 <p class="pali">Tasmā hi paṇḍito poso, sampassaṁ atthamattano; Bhujaṅgamaṁ pāvakañca, khattiyañca yasassinaṁ; Bhikkhuñca sīlasampannaṁ, sammadeva samācare”ti.</p>
 <p class="viet">Do vậy, người hiền trí,</p>
@@ -100,6 +155,16 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <p class="viet">Chơn chánh và tốt đẹp.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:13.1–13.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
 </div></div>
+
+
+<div class="kinh"><div class="kinh-head">Vua Pasenadi quy y - SN3.1 14.1–14.5</div><div class="kinh-body">
+<p class="pali">Evaṁ vutte, rājā pasenadi kosalo bhagavantaṁ etadavoca: “abhikkantaṁ, bhante, abhikkantaṁ, bhante. Seyyathāpi, bhante, nikkujjitaṁ vā ukkujjeyya, paṭicchannaṁ vā vivareyya, mūḷhassa vā maggaṁ ācikkheyya, andhakāre vā telapajjotaṁ dhāreyya: ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṁ bhagavatā anekapariyāyena dhammo pakāsito. Esāhaṁ, bhante, bhagavantaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca. Upāsakaṁ maṁ, bhante, bhagavā dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti.</p>
+<p class="viet">Khi nghe nói vậy, vua Pasenadi nước Kosala bạch Thế Tôn:</p>
+<p class="viet">—Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho người bị lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc. Cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương tiện trình bày, giải thích. Bạch Thế Tôn, con xin quy y Thế Tôn, quy y Pháp, quy y chúng Tăng. Mong Thế Tôn nhận con làm đệ tử, từ nay trở đi cho đến mạng chung, con trọn đời quy ngưỡng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn3.1/pli/ms" target="_blank" rel="noopener">sn3.1:14.1–14.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn3.1/vi/minh_chau" target="_blank" rel="noopener">sn3.1/vi/minh_chau</a>)</span>
+</div></div>
+
+Nghe xong, vua Pasenadi tán thán lời dạy vi diệu và xin quy y Thế Tôn, Pháp và chúng Tỷ-kheo, làm cư sĩ trọn đời.
 
 ## Ý nghĩa
 

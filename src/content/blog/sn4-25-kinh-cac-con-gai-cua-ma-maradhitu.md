@@ -61,6 +61,53 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 
 Sau đó, theo kinh, ba người con gái lần lượt hóa thành nhiều dạng người khác nhau, từ thiếu nữ đến phụ nữ lớn tuổi, nhưng kết quả vẫn như vậy.
 
+
+<div class="kinh"><div class="kinh-head">Các ma nữ biến hình nhiều lần - SN4.25 5.1–9.7</div><div class="kinh-body">
+<p class="pali">Atha kho taṇhā ca arati ca ragā ca māradhītaro ekamantaṁ apakkamma evaṁ samacintesuṁ: “uccāvacā kho purisānaṁ adhippāyā. Yannūna mayaṁ ekasataṁ ekasataṁ kumārivaṇṇasataṁ abhinimmineyyāmā”ti. Atha kho taṇhā ca arati ca ragā ca māradhītaro ekasataṁ ekasataṁ kumārivaṇṇasataṁ abhinimminitvā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ etadavocuṁ: “pāde te, samaṇa, paricāremā”ti. Tampi bhagavā na manasākāsi, yathā taṁ anuttare upadhisaṅkhaye vimutto. Atha kho taṇhā ca arati ca ragā ca māradhītaro ekamantaṁ apakkamma evaṁ samacintesuṁ: “uccāvacā kho purisānaṁ adhippāyā. Yannūna mayaṁ ekasataṁ ekasataṁ avijātavaṇṇasataṁ abhinimmineyyāmā”ti. Atha kho taṇhā ca arati ca ragā ca māradhītaro ekasataṁ ekasataṁ avijātavaṇṇasataṁ abhinimminitvā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ etadavocuṁ: “pāde te, samaṇa, paricāremā”ti. Tampi bhagavā na manasākāsi, yathā taṁ anuttare upadhisaṅkhaye vimutto. Atha kho taṇhā ca …pe… yannūna mayaṁ ekasataṁ ekasataṁ sakiṁ vijātavaṇṇasataṁ abhinimmineyyāmāti. Atha kho taṇhā ca …pe… sakiṁ vijātavaṇṇasataṁ abhinimminitvā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ etadavocuṁ: “pāde te, samaṇa, paricāremā”ti. Tampi bhagavā na manasākāsi, yathā taṁ anuttare upadhisaṅkhaye vimutto. Atha kho taṇhā ca …pe… yannūna mayaṁ ekasataṁ ekasataṁ duvijātavaṇṇasataṁ abhinimmineyyāmāti. Atha kho taṇhā ca …pe… duvijātavaṇṇasataṁ abhinimminitvā yena bhagavā …pe… yathā taṁ anuttare upadhisaṅkhaye vimutto. Atha kho taṇhā ca …pe… majjhimitthivaṇṇasataṁ abhinimmineyyāmā”ti. Atha kho taṇhā ca …pe… majjhimitthivaṇṇasataṁ abhinimminitvā …pe… anuttare upadhisaṅkhaye vimutto. Atha kho taṇhā ca …pe… mahitthivaṇṇasataṁ abhinimmineyyāmāti. Atha kho taṇhā ca …pe… mahitthivaṇṇasataṁ abhinimminitvā yena bhagavā …pe… anuttare upadhisaṅkhaye vimutto. Atha kho taṇhā ca arati ca ragā ca māradhītaro ekamantaṁ apakkamma etadavocuṁ: “saccaṁ kira no pitā avoca:</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục đi qua phía một bên và suy nghĩ như sau: “Sở thích của con người cao thấp khác nhau. Vậy chúng ta biến hình thành một trăm thiếu nữ”.</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục, sau khi biến hình thành một trăm thiếu nữ, liền đi đến Thế Tôn; sau khi đến, nói với Thế Tôn:</p>
+<p class="viet">—Thưa Sa-môn, chúng con xin hầu hạ dưới chân Ngài.</p>
+<p class="viet">Nhưng Thế Tôn không chú ý đến, vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục đi qua phía một bên và suy nghĩ như sau: “Sở thích của con người cao thấp khác nhau. Vậy chúng ta hãy biến hình thành một trăm thiếu phụ chưa sanh con”.</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục sau khi biến thành một trăm thiếu phụ chưa sanh con, liền đi đến Thế Tôn; sau khi đến, nói với Thế Tôn:</p>
+<p class="viet">—Thưa Sa-môn, chúng con xin hầu hạ dưới chân Ngài.</p>
+<p class="viet">Nhưng Thế Tôn không chú ý đến, vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.</p>
+<p class="viet">Rồi các nữ ma Khát ái…, … sau khi biến hình thành một thiếu phụ đã sanh một con, đi đến Thế Tôn…, … vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.</p>
+<p class="viet">Rồi các nữ ma Khát ái…, … sau khi biến hình thành một thiếu phụ đã sanh hai con, đi đến Thế Tôn…, … vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.</p>
+<p class="viet">Rồi các nữ ma Khát ái…, … sau khi biến hình thành một thiếu phụ trung niên, đi đến Thế Tôn…, … vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.</p>
+<p class="viet">Rồi các nữ ma Khát ái…, … sau khi biến hình thành một phụ nữ lớn tuổi, đi đến Thế Tôn…, … Vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:5.1–9.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
+</div></div>
+
+Thấy Thế Tôn không để ý, các ma nữ Khát Ái, Bất Lạc và Tham Dục bàn nhau rằng sở thích của con người cao thấp khác nhau, rồi lần lượt biến hình thành trăm thiếu nữ, thành những phụ nữ đã sanh con và ở nhiều lứa tuổi khác, đến xin hầu hạ dưới chân Ngài. Lần nào Thế Tôn cũng không chú ý, vì Ngài đã giải thoát vô thượng, đoạn tận mọi sanh y.
+
+<div class="kinh"><div class="kinh-head">Các ma nữ nhận ra lời cha nói đúng - SN4.25 10.1–11.3</div><div class="kinh-body">
+<p class="pali">‘Arahaṁ sugato loke, na rāgena suvānayo; Māradheyyaṁ atikkanto, tasmā socāmahaṁ bhusan’ti. Yañhi mayaṁ samaṇaṁ vā brāhmaṇaṁ vā avītarāgaṁ iminā upakkamena upakkameyyāma hadayaṁ vāssa phaleyya, uṇhaṁ lohitaṁ vā mukhato uggaccheyya, ummādaṁ vā pāpuṇeyya cittakkhepaṁ vā. Seyyathā vā pana naḷo harito luto ussussati visussati milāyati; evameva ussusseyya visusseyya milāyeyyā”ti.</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục đi qua một bên và nói như sau:</p>
+<p class="viet">—Cha chúng ta nói thật đúng sự thật:</p>
+<p class="viet">Bậc La-hán, Thiện Thệ,</p>
+<p class="viet">Bậc Chánh Giác ở đời,</p>
+<p class="viet">Không dễ dùng ái dục,</p>
+<p class="viet">Khéo nhiếp phục vị ấy.</p>
+<p class="viet">Vị ấy đã vượt qua,</p>
+<p class="viet">Quyền lực của Ác ma,</p>
+<p class="viet">Do vậy ta sầu não,</p>
+<p class="viet">Buồn phiền đến cực độ.</p>
+<p class="viet">Nếu chúng ta tấn công với phương tiện này, một Sa-môn hay Bà-la-môn nào chưa ly ái dục, người ấy sẽ bể tim, hay miệng hộc máu nóng, hay bị loạn tâm, hay bị cuồng ý. Ví như một cây lau xanh bị gặt hái sẽ héo hắt, khô cằn, tiều tụy. Cũng vậy, người ấy sẽ héo hắt, khô cằn, tiều tụy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:10.1–11.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
+</div></div>
+
+Các ma nữ đứng sang một bên và nhận rằng cha mình nói đúng sự thật: bậc A-la-hán, Thiện Thệ không dễ dụ bằng ái dục, vị ấy đã vượt quyền lực của Ác ma. Nếu dùng cách này với Sa-môn hay Bà-la-môn chưa ly tham thì người ấy sẽ bể tim, hộc máu nóng hay loạn tâm, nhưng với Thế Tôn thì vô hiệu.
+
+<div class="kinh"><div class="kinh-head">Khát Ái nói kệ - SN4.25 12.1–12.2</div><div class="kinh-body">
+<p class="pali">Atha kho taṇhā ca arati ca ragā ca māradhītaro yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā ekamantaṁ aṭṭhaṁsu. Ekamantaṁ ṭhitā kho taṇhā māradhītā bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục đi đến Thế Tôn; sau khi đi đến, liền đứng một bên.</p>
+<p class="viet">Ðứng một bên, nữ ma Khát ái nói lên bài kệ với Thế Tôn:</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:12.1–12.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
+</div></div>
+
+Các ma nữ lại đến gần Thế Tôn, và ma nữ Khát Ái nói lên bài kệ chất vấn Ngài vì sao ngồi thiền một mình trong rừng.
+
 ## Hai câu hỏi và hai câu trả lời
 
 <div class="kinh"><div class="kinh-head">Khát ái hỏi: sao Ngài một mình - SN4.25 13.1–14.5</div><div class="kinh-body">
@@ -88,6 +135,15 @@ Sau đó, theo kinh, ba người con gái lần lượt hóa thành nhiều dạ
 <p class="viet">Ðối với Ta không cần.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:13.1–14.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
 </div></div>
+
+
+<div class="kinh"><div class="kinh-head">Bất Lạc nói kệ - SN4.25 15.1–15.1</div><div class="kinh-body">
+<p class="pali">Atha kho arati māradhītā bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="viet">Rồi nữ ma Bất lạc nói lên bài kệ với Thế Tôn:</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:15.1–15.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
+</div></div>
+
+Tiếp theo, ma nữ Bất Lạc nói lên bài kệ hỏi Thế Tôn.
 
 <div class="kinh"><div class="kinh-head">Bất lạc hỏi: thiền thế nào để dục tưởng không bắt được - SN4.25 16.1–18.4</div><div class="kinh-body">
 <p class="pali">“Kathaṁvihārībahulodha bhikkhu, Pañcoghatiṇṇo atarīdha chaṭṭhaṁ; Kathaṁ jhāyiṁ bahulaṁ kāmasaññā, Paribāhirā honti aladdha yo tan”ti. “Passaddhakāyo suvimuttacitto, Asaṅkharāno satimā anoko; Aññāya dhammaṁ avitakkajhāyī, Na kuppati na sarati na thino. Evaṁvihārībahulodha bhikkhu, Pañcoghatiṇṇo atarīdha chaṭṭhaṁ; Evaṁ jhāyiṁ bahulaṁ kāmasaññā, Paribāhirā honti aladdha yo tan”ti.</p>
@@ -118,6 +174,52 @@ Sau đó, theo kinh, ba người con gái lần lượt hóa thành nhiều dạ
 <p class="viet">Không bắt vị ấy được.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:16.1–18.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
 </div></div>
+
+
+<div class="kinh"><div class="kinh-head">Tham Dục nói kệ, Thế Tôn đáp - SN4.25 19.1–21.4</div><div class="kinh-body">
+<p class="pali">Atha kho ragā māradhītā bhagavato santike gāthāya ajjhabhāsi: “Acchejja taṇhaṁ gaṇasaṅghacārī, Addhā carissanti bahū ca saddhā; Bahuṁ vatāyaṁ janataṁ anoko, Acchejja nessati maccurājassa pāran”ti. “Nayanti ve mahāvīrā, saddhammena tathāgatā; Dhammena nayamānānaṁ, kā usūyā vijānatan”ti.</p>
+<p class="viet">Rồi nữ ma Tham dục, nói lên bài kệ này trước mặt Thế Tôn:</p>
+<p class="viet">Ðoạn tận được khát ái,</p>
+<p class="viet">Sống giữa các chúng đoàn,</p>
+<p class="viet">Phần lớn các chúng sanh,</p>
+<p class="viet">Chắc chắn sẽ sống vậy.</p>
+<p class="viet">Vị không tham trước này,</p>
+<p class="viet">Sống từ bỏ đám đông,</p>
+<p class="viet">Ðoạn tận dẫn quần sanh,</p>
+<p class="viet">Thoát khỏi Ma vương quốc.</p>
+<p class="viet">(Thế Tôn):</p>
+<p class="viet">Thật vậy, chư Ðại Hùng,</p>
+<p class="viet">Thật vậy, chư Như Lai,</p>
+<p class="viet">Với chơn vi diệu pháp,</p>
+<p class="viet">Hướng dẫn mọi quần sanh,</p>
+<p class="viet">Ðược Chánh pháp hướng dẫn,</p>
+<p class="viet">Dầu có ganh tức gì,</p>
+<p class="viet">Không thể không biết vậy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:19.1–21.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
+</div></div>
+
+Ma nữ Tham Dục nói kệ: vị đã đoạn khát ái này sẽ đưa nhiều chúng sanh thoát khỏi Ma vương quốc. Thế Tôn đáp: chư Như Lai, bậc Đại Hùng, dẫn dắt chúng sanh bằng Chánh pháp; người được Chánh pháp dẫn dắt thì ganh tị cũng chẳng làm gì được.
+
+<div class="kinh"><div class="kinh-head">Ác ma trách các con gái - SN4.25 22.1–24.4</div><div class="kinh-body">
+<p class="pali">Atha kho taṇhā ca arati ca ragā ca māradhītaro yena māro pāpimā tenupasaṅkamiṁsu. Addasā kho māro pāpimā taṇhañca aratiñca ragañca māradhītaro dūratova āgacchantiyo. Disvāna gāthāhi ajjhabhāsi: “Bālā kumudanāḷehi, pabbataṁ abhimatthatha; Giriṁ nakhena khanatha, ayo dantehi khādatha. Selaṁva sirasūhacca, pātāle gādhamesatha; Khāṇuṁva urasāsajja, nibbijjāpetha gotamā”ti.</p>
+<p class="viet">Rồi các nữ ma Khát ái, Bất lạc và Tham dục đi đến Ác ma.</p>
+<p class="viet">Và Ác ma thấy các nữ ma Khát ái, Bất lạc và Tham dục từ xa đi lại. Thấy vậy, Ác ma liền nói lên bài kệ:</p>
+<p class="viet">Các Ngươi thật kẻ ngu,</p>
+<p class="viet">Lấy cành sen phá đá,</p>
+<p class="viet">Lấy móng tay đào núi,</p>
+<p class="viet">Lấy răng nhai sắt thép.</p>
+<p class="viet">Các Ngươi thật giống người,</p>
+<p class="viet">Lấy đầu húc đá tảng,</p>
+<p class="viet">Cố gắng tìm chân đứng,</p>
+<p class="viet">Trong vực thẳm thâm sâu.</p>
+<p class="viet">Các Ngươi thật giống người,</p>
+<p class="viet">Lấy ngực đâm lao nhọn.</p>
+<p class="viet">Thất vọng, các Ông đến,</p>
+<p class="viet">Giã từ Gotama.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn4.25/pli/ms" target="_blank" rel="noopener">sn4.25:22.1–24.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn4.25/vi/minh_chau" target="_blank" rel="noopener">sn4.25/vi/minh_chau</a>)</span>
+</div></div>
+
+Các ma nữ trở về, Ác ma từ xa thấy liền nói kệ chê trách: các ngươi như kẻ ngu lấy cành sen phá đá, lấy móng tay đào núi, lấy răng nhai sắt, lấy đầu húc đá tảng, tìm chỗ đứng trong vực thẳm. Thất vọng, các ngươi phải rời bỏ Gotama.
 
 ## Như bông gòn trước gió
 

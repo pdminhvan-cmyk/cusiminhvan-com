@@ -119,6 +119,25 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.87/pli/ms" target="_blank" rel="noopener">sn22.87:5.1–5.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.87/vi/minh_chau" target="_blank" rel="noopener">sn22.87/vi/minh_chau</a>)</span>
 </div></div>
 
+
+<div class="kinh"><div class="kinh-head">Vakkali xin đến Isigili; hai vị Thiên bạch Phật - SN22.87 5.2–5.13</div><div class="kinh-body">
+<p class="pali">Atha kho āyasmā vakkali acirapakkantassa bhagavato upaṭṭhāke āmantesi: “etha maṁ, āvuso, mañcakaṁ āropetvā yena isigilipassaṁ kāḷasilā tenupasaṅkamatha. Kathañhi nāma mādiso antaraghare kālaṁ kattabbaṁ maññeyyā”ti? “Evamāvuso”ti kho te bhikkhū āyasmato vakkalissa paṭissutvā āyasmantaṁ vakkaliṁ mañcakaṁ āropetvā yena isigilipassaṁ kāḷasilā tenupasaṅkamiṁsu. Atha kho bhagavā tañca rattiṁ tañca divāvasesaṁ gijjhakūṭe pabbate vihāsi. Atha kho dve devatāyo abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ gijjhakūṭaṁ obhāsetvā yena bhagavā tenupasaṅkamiṁsu …pe… ekamantaṁ aṭṭhaṁsu. Ekamantaṁ ṭhitā kho ekā devatā bhagavantaṁ etadavoca: “vakkali, bhante, bhikkhu vimokkhāya cetetī”ti. Aparā devatā bhagavantaṁ etadavoca: “so hi nūna, bhante, suvimutto vimuccissatī”ti. Idamavocuṁ tā devatāyo. Idaṁ vatvā bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyiṁsu.</p>
+<p class="viet">Rồi Tôn giả Vakkali, sau khi Thế Tôn đi không bao lâu, liền gọi các thị giả:</p>
+<p class="viet">—Hãy đến ta, này chư Hiền, hãy nhắc cái giường ta và đi đến tảng đá đen (kàlasilà), tại sườn núi Isigili (hang của Tiên nhân). Làm sao người như ta, lại nghĩ đến mệnh chung trong một căn nhà?</p>
+<p class="viet">—Thưa vâng, Hiền giả.</p>
+<p class="viet">Các Tỷ-kheo ấy vâng đáp Tôn giả Vakkali, nhắc chiếc giường với Tôn giả Vakkali đi đến tảng đá đen, tại sườn núi Isigili.</p>
+<p class="viet">Thế Tôn, đêm ấy và ngày còn lại, trú tại núi Gijjhakuuta.</p>
+<p class="viet">Rồi hai vị Thiên, trong khi đêm đã gần tàn, với nhan sắc thù thắng, chói sáng toàn vùng núi Gijjakuuta, đi đến Thế Tôn … liền đứng một bên.</p>
+<p class="viet">Ðứng một bên, một vị Thiên bạch Thế Tôn:</p>
+<p class="viet">—Tỷ-kheo Vakkali, bạch Thế Tôn, đang có ý nghĩ muốn giải thoát.</p>
+<p class="viet">Vị Thiên khác bạch Thế Tôn:</p>
+<p class="viet">—Vị ấy muốn giải thoát, chắc chắn được khéo giải thoát.</p>
+<p class="viet">Chư Thiên ấy nói như vậy xong; sau khi nói vậy, liền đảnh lễ Thế Tôn, thân bên hữu hướng về Ngài, rồi biến mất tại chỗ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.87/pli/ms" target="_blank" rel="noopener">sn22.87:5.2–5.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.87/vi/minh_chau" target="_blank" rel="noopener">sn22.87/vi/minh_chau</a>)</span>
+</div></div>
+
+Thế Tôn đi chưa bao lâu, Tôn giả Vakkali nhờ thị giả khiêng giường đến tảng đá đen ở sườn núi Isigili, vì không muốn mạng chung trong nhà. Đêm ấy hai vị Thiên đến bạch Thế Tôn: Vakkali đang hướng tâm đến giải thoát, và chắc chắn sẽ được khéo giải thoát.
+
 <div class="kinh"><div class="kinh-head">Chớ có sợ, Vakkali - SN22.87 6.1–7.10</div><div class="kinh-body">
 <p class="pali">Atha kho bhagavā tassā rattiyā accayena bhikkhū āmantesi: “etha tumhe, bhikkhave, yena vakkali bhikkhu tenupasaṅkamatha; upasaṅkamitvā vakkaliṁ bhikkhuṁ evaṁ vadetha: ‘Suṇāvuso tvaṁ, vakkali, bhagavato vacanaṁ dvinnañca devatānaṁ. Imaṁ, āvuso, rattiṁ dve devatāyo abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ gijjhakūṭaṁ obhāsetvā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhaṁsu. Ekamantaṁ ṭhitā kho, āvuso, ekā devatā bhagavantaṁ etadavoca— vakkali, bhante, bhikkhu vimokkhāya cetetīti. Aparā devatā bhagavantaṁ etadavoca— so hi nūna, bhante, suvimutto vimuccissatīti. Bhagavā ca taṁ, āvuso vakkali, evamāha— mā bhāyi, vakkali; mā bhāyi, vakkali. Apāpakaṁ te maraṇaṁ bhavissati, apāpikā kālakiriyā’”ti.</p>
 <p class="viet">Rồi Thế Tôn, sau khi đêm ấy đã qua, liền gọi các Tỷ-kheo:</p>
@@ -126,11 +145,44 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.87/pli/ms" target="_blank" rel="noopener">sn22.87:6.1–7.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.87/vi/minh_chau" target="_blank" rel="noopener">sn22.87/vi/minh_chau</a>)</span>
 </div></div>
 
+
+<div class="kinh"><div class="kinh-head">Vakkali xin xuống khỏi giường nghe lời Phật - SN22.87 8.1–8.13</div><div class="kinh-body">
+<p class="pali">Atha kho āyasmā vakkali upaṭṭhāke āmantesi: “etha maṁ, āvuso, mañcakā oropetha. Kathañhi nāma mādiso ucce āsane nisīditvā tassa bhagavato sāsanaṁ sotabbaṁ maññeyyā”ti. “Evamāvuso”ti kho te bhikkhū āyasmato vakkalissa paṭissutvā āyasmantaṁ vakkaliṁ mañcakā oropesuṁ. “Imaṁ, āvuso, rattiṁ dve devatāyo abhikkantāya rattiyā …pe… ekamantaṁ aṭṭhaṁsu. Ekamantaṁ ṭhitā kho, āvuso, ekā devatā bhagavantaṁ etadavoca: ‘vakkali, bhante, bhikkhu vimokkhāya cetetī’ti. Aparā devatā bhagavantaṁ etadavoca: ‘so hi nūna, bhante, suvimutto vimuccissatī’ti. Bhagavā ca taṁ, āvuso vakkali, evamāha: ‘mā bhāyi, vakkali; mā bhāyi, vakkali. Apāpakaṁ te maraṇaṁ bhavissati, apāpikā kālakiriyā’”ti.</p>
+<p class="viet">Rồi Tôn giả Vakkali gọi các vị thị giả:</p>
+<p class="viet">—Hãy đến, này chư Hiền! Hãy nhắc tôi ra khỏi giường. Làm sao một người như tôi, có thể nghĩ ngồi trên chỗ ngồi cao để nghe Thế Tôn giảng dạy.</p>
+<p class="viet">—Thưa vâng, này Hiền giả.</p>
+<p class="viet">Các Tỷ-kheo ấy vâng đáp Tôn giả Vakkali, nhắc Tôn giả Vakkali ra khỏi giường.</p>
+<p class="viet">—Này Hiền giả, đêm nay, hai vị Thiên, sau khi đêm đã gần tàn … đứng một bên. Ðứng một bên, này Hiền giả, một vị Thiên bạch Thế Tôn: “Tỷ-kheo Vakkali, bạch Thế Tôn, đang nghĩ đến tự giải thoát”. Vị Thiên kia bạch Thế Tôn: “Vị ấy, bạch Thế Tôn, muốn giải thoát sẽ được khéo giải thoát”. Và Thế Tôn, này Hiền giả Vakkali, nói với Hiền giả như sau: “Chớ có sợ, này Vakkali! Chớ có sợ, này Vakkali! Cái chết của Ông không phải là ác hạnh, sự mệnh chung không phải là ác hạnh!”</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.87/pli/ms" target="_blank" rel="noopener">sn22.87:8.1–8.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.87/vi/minh_chau" target="_blank" rel="noopener">sn22.87/vi/minh_chau</a>)</span>
+</div></div>
+
+Khi nghe lời nhắn của Thế Tôn và hai vị Thiên, Tôn giả Vakkali nhờ thị giả nhắc mình xuống khỏi giường, vì không xứng đáng ngồi trên chỗ cao mà nghe lời dạy của Thế Tôn. Các Tỷ-kheo thuật lại lời hai vị Thiên đã bạch và lời Thế Tôn nhắn gửi.
+
 <div class="kinh"><div class="kinh-head">Con không nghi ngờ - SN22.87 8.14–8.34</div><div class="kinh-body">
 <p class="pali">“Tena hāvuso, mama vacanena bhagavato pāde sirasā vandatha: ‘vakkali, bhante, bhikkhu ābādhiko dukkhito bāḷhagilāno. So bhagavato pāde sirasā vandatī’ti. Evañca vadetha: ‘rūpaṁ aniccaṁ. Tāhaṁ, bhante, na kaṅkhāmi. Yadaniccaṁ taṁ dukkhanti na vicikicchāmi. Yadaniccaṁ dukkhaṁ vipariṇāmadhammaṁ, natthi me tattha chando vā rāgo vā pemaṁ vāti na vicikicchāmi. Vedanā aniccā. Tāhaṁ, bhante, na kaṅkhāmi. Yadaniccaṁ taṁ dukkhanti na vicikicchāmi. Yadaniccaṁ dukkhaṁ vipariṇāmadhammaṁ, natthi me tattha chando vā rāgo vā pemaṁ vāti na vicikicchāmi. Saññā … saṅkhārā aniccā. Tāhaṁ, bhante, na kaṅkhāmi. Yadaniccaṁ taṁ dukkhanti na vicikicchāmi. Yadaniccaṁ dukkhaṁ vipariṇāmadhammaṁ, natthi me tattha chando vā rāgo vā pemaṁ vāti na vicikicchāmi. Viññāṇaṁ aniccaṁ. Tāhaṁ, bhante, na kaṅkhāmi. Yadaniccaṁ taṁ dukkhanti na vicikicchāmi. Yadaniccaṁ dukkhaṁ vipariṇāmadhammaṁ, natthi me tattha chando vā rāgo vā pemaṁ vāti na vicikicchāmī’”ti.</p>
 <p class="viet">—Vậy này chư Hiền, hãy nhân danh ta cúi đầu đảnh lễ chân Thế Tôn và thưa: “Tỷ-kheo Vakkali, bạch Thế Tôn, bị bệnh, đau đớn, bệnh trầm trọng! Vị ấy cúi đầu đảnh lễ chân Thế Tôn, và nói như sau: ‘Sắc là vô thường, bạch Thế Tôn. Con không có ngờ gì vấn đề này, bạch Thế Tôn! Cái gì vô thường là khổ, con không có nghi ngờ gì vấn đề này. Cái gì vô thường, khổ, chịu sự biến hoại, ở đây con không có lòng dục, lòng tham, lòng ái. Con không có nghi ngờ gì vấn đề này. Thọ là vô thường, bạch Thế Tôn, con không có nghi ngờ gì vấn đề này. Cái gì vô thường, khổ, chịu sự biến hoại, ở đây con không có lòng dục, lòng tham, lòng ái. Con không có nghi ngờ gì vấn đề này. Tưởng là vô thường … Các hành là vô thường … Thức là vô thường, bạch Thế Tôn, con không có nghi ngờ gì về vấn đề này. Cái gì vô thường là khổ, con không có nghi ngờ gì vấn đề này. Cái gì vô thường, khổ, chịu sự biến hoại, ở đây con không có lòng dục, lòng tham, lòng ái. Con không có nghi ngờ gì về vấn đề này.’”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.87/pli/ms" target="_blank" rel="noopener">sn22.87:8.14–8.34</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.87/vi/minh_chau" target="_blank" rel="noopener">sn22.87/vi/minh_chau</a>)</span>
 </div></div>
+
+
+<div class="kinh"><div class="kinh-head">Thế Tôn đến Isigili, thấy làn khói đen - SN22.87 9.1–11.4</div><div class="kinh-body">
+<p class="pali">Atha kho te bhikkhū yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā ekamantaṁ nisīdiṁsu. Ekamantaṁ nisinnā kho te bhikkhū bhagavantaṁ etadavocuṁ: “vakkali, bhante, bhikkhu ābādhiko dukkhito bāḷhagilāno; so bhagavato pāde sirasā vandati; evañca vadeti: ‘rūpaṁ aniccaṁ. Tāhaṁ, bhante, na kaṅkhāmi. Yadaniccaṁ taṁ dukkhanti na vicikicchāmi. Yadaniccaṁ dukkhaṁ vipariṇāmadhammaṁ, natthi me tattha chando vā rāgo vā pemaṁ vāti na vicikicchāmi. Vedanā … saññā … saṅkhārā … viññāṇaṁ aniccaṁ. Tāhaṁ, bhante, na kaṅkhāmi. Yadaniccaṁ taṁ dukkhanti na vicikicchāmi. Yadaniccaṁ dukkhaṁ vipariṇāmadhammaṁ, natthi me tattha chando vā rāgo vā pemaṁ vāti na vicikicchāmī’”ti. Atha kho bhagavā bhikkhū āmantesi: “āyāma, bhikkhave, yena isigilipassaṁ kāḷasilā tenupasaṅkamissāma; yattha vakkalinā kulaputtena satthamāharitan”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Atha kho bhagavā sambahulehi bhikkhūhi saddhiṁ yena isigilipassaṁ kāḷasilā tenupasaṅkami. Addasā kho bhagavā āyasmantaṁ vakkaliṁ dūratova mañcake vivattakkhandhaṁ semānaṁ. Tena kho pana samayena dhūmāyitattaṁ timirāyitattaṁ gacchateva purimaṁ disaṁ, gacchati pacchimaṁ disaṁ, gacchati uttaraṁ disaṁ, gacchati dakkhiṇaṁ disaṁ, gacchati uddhaṁ disaṁ, gacchati adho disaṁ, gacchati anudisaṁ. Atha kho bhagavā bhikkhū āmantesi: “passatha no tumhe, bhikkhave, etaṁ dhūmāyitattaṁ timirāyitattaṁ gacchateva purimaṁ disaṁ …pe… gacchati anudisan”ti. “Evaṁ, bhante”.</p>
+<p class="viet">Rồi các Tỷ-kheo ấy đi đến Thế Tôn; sau khi đến, liền ngồi xuống một bên. Ngồi xuống một bên, các Tỷ-kheo ấy bạch Thế Tôn:</p>
+<p class="viet">—Tỷ-kheo Vakkali, bạch Thế Tôn, bị bệnh, đau đớn, bị trọng bệnh. Vị ấy cúi đầu đảnh lễ chân Thế Tôn, và nói như sau: “Sắc là vô thường, bạch Thế Tôn, con không có nghi ngờ gì về vấn đề này. Cái gì vô thường là khổ, con không có nghi ngờ gì về vấn đề này. Cái gì vô thường, khổ, chịu sự biến hoại, ở đây con không có lòng dục, lòng tham, lòng ái. Con không có nghi ngờ gì về vấn đề này. Thọ … Tưởng … Các hành … Thức là vô thường, bạch Thế Tôn, con không có nghi ngờ gì về vấn đề này. Cái gì vô thường là khổ, con không có nghi ngờ gì về vấn đề này. Cái gì vô thường, khổ, chịu sự biến hoại, ở đây con không có lòng dục, lòng tham, lòng ái. Con không có nghi ngờ gì về vấn đề này”.</p>
+<p class="viet">Rồi Thế Tôn gọi các Tỷ-kheo:</p>
+<p class="viet">—Này các Tỷ-kheo, chúng ta hãy đi đến Isigili, chỗ tảng đá đen. Ở đấy, Thiện gia nam tử đem lại con dao.</p>
+<p class="viet">—Thưa vâng, bạch Thế Tôn.</p>
+<p class="viet">Các Tỷ-kheo ấy vâng đáp Thế Tôn.</p>
+<p class="viet">Thế Tôn cùng với số đông Tỷ-kheo đi đến Isigili, chỗ tảng đá đen.</p>
+<p class="viet">Và ở đàng xa, Thế Tôn thấy Tôn giả Vakkali nằm trên giường, với vai co quắp lại.</p>
+<p class="viet">Lúc bấy giờ, một đám khói đen, một luồng ám khí đi về phía Ðông, đi về phía Tây, đi về phía Bắc, đi về phía Nam, đi về phía trên, đi về phía dưới, đi về phía bốn góc.</p>
+<p class="viet">Rồi Thế Tôn gọi các Tỷ-kheo:</p>
+<p class="viet">—Này các Tỷ-kheo, các Ông có thấy đám khói đen ấy, luồng ám khí ấy đi về phía Ðông … đi về phía bốn góc không?</p>
+<p class="viet">—Thưa có, bạch Thế Tôn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.87/pli/ms" target="_blank" rel="noopener">sn22.87:9.1–11.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.87/vi/minh_chau" target="_blank" rel="noopener">sn22.87/vi/minh_chau</a>)</span>
+</div></div>
+
+Các Tỷ-kheo về bạch lại lời Vakkali: sắc, thọ, tưởng, hành, thức là vô thường, và vị ấy không còn nghi ngờ hay tham dục đối với cái gì vô thường, khổ. Thế Tôn cùng chúng Tỷ-kheo đến Isigili, thấy Vakkali nằm trên giường, và chỉ cho chúng thấy một đám khói đen, một luồng ám khí đang đi khắp các phương.
 
 ## Thức không an trú
 

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa68", "sa74", "sa76", "sa77", "sa78", "sa80", "sa82", "sa83", "sa86", "sa87", "ngu-uan", "phap-an", "tam-muoi", "vo-nga", "ma", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 68, 74, 76, 77, 78, 80, 82, 83, 86, 87"
-uids: ["sa68", "sa71", "sa74", "sa76", "sa77", "sa78", "sa80", "sa82", "sa83", "sa86", "sa87"]
+uids: ["sa68", "sa71", "sa74", "sa76", "sa77", "sa78", "sa80", "sa81", "sa82", "sa83", "sa86", "sa87"]
 heroImage: "/images/posts/sa68-87-hero-v1.webp"
 heroAlt: "Gốc cây cổ thụ bị cưa ngang trong rừng thưa, chồi non không mọc lại, ánh nắng xiên, không có người - Thánh pháp ấn, lưới ma và cây Ta-la bị chặt ngọn, Tạp A-hàm 68-87"
 faq:
@@ -167,7 +167,40 @@ Thế Tôn dạy: hữu thân là năm thọ ấm; tập khởi của hữu thâ
 
 Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt Vô tướng, Vô sở hữu. Nói đúng mức chứng của mình là một phần của chánh kiến.
 
-## 8. SA82 - Kinh Trúc Viên (<span class="han">竹園</span>)
+## 8. SA81 - Ma-ha-nam hỏi về thuyết của Phú-lan-na
+
+<div class="kinh"><div class="kinh-head">Ma-ha-nam hỏi về thuyết của Phú-lan-na - SA 81 1-24</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘耶離獼猴池側重閣講堂。爾時，有離車名摩訶男，日日遊行，往詣佛所。時，彼離車作是念：「若我早詣世尊所者，世尊及我知識比丘皆悉禪思，我今當詣七菴羅樹阿耆毘外道所。」即往詣彼富蘭那迦葉住處。時，富蘭那迦葉——外道眾主，與五百外道前後圍遶，高聲嬉戲，論說俗事。時，富蘭那迦葉遙見離車摩訶男來，告其眷屬，令寂靜住：「汝等默然！是離車摩訶男是沙門瞿曇弟子，此是沙門瞿曇白衣弟子，毘耶離中最為上首，常樂靜寂，讚歎寂靜，彼所之詣寂靜之眾，是故汝等應當寂靜。」時，摩訶男詣彼眾富蘭那所，與富蘭那共相問訊，相慰勞已，却坐一面。時，摩訶男語富蘭那言：「我聞富蘭那為諸弟子說法：『無因、無緣眾生有垢，無因、無緣眾生清淨。』世有此論，汝為審有此，為是外人相毀之言？世人所撰，為是法、為非法，頗有世人共論、難問、嫌責以不？」富蘭那迦葉言：「實有此論，非世妄傳。我立此論，是如法論，我說此法，皆是順法，無有世人來共難問而呵責者。所以者何？摩訶男！我如是見、如是說：『無因、無緣眾生有垢，無因、無緣眾生清淨。』」時，摩訶男聞富蘭那所說，心不喜樂，呵罵已，從坐起去，向世尊所，頭面禮足，却坐一面，以向與富蘭那所論事，向佛廣說。佛告離車摩訶男：「彼富蘭那為出意語，不足記也。如是富蘭那愚癡，不辨、不善、非因而作是說：『無因、無緣眾生有垢，無因、無緣眾生清淨。』所以者何？有因、有緣眾生有垢，有因、有緣眾生清淨。「摩訶男！何因、何緣眾生有垢，何因、何緣眾生清淨？摩訶男！若色一向是苦，非樂、非隨樂、非樂長養、離樂者，眾生不應因此而生樂著。摩訶男！以色非一向是苦，是樂、隨樂、樂所長養、不離樂，是故眾生於色染著；染著故繫，繫故有惱。摩訶男！若受、想、行、識一向是苦，非樂、非隨樂、非樂長養、離樂者，眾生不應因此而生樂著。摩訶男！以識非一向是苦，是樂，隨樂、樂所長養、不離樂，是故眾生於識染著；染著故繫，繫故生惱。摩訶男！是名有因、有緣眾生有垢。「摩訶男！何因、何緣眾生清淨？摩訶男！若色一向是樂，非苦、非隨苦、非憂苦長養、離苦者，眾生不應因色而生厭離。摩訶男！以色非一向樂，是苦、隨苦、憂苦長養、不離苦，是故眾生厭離於色；厭故不樂，不樂故解脫。摩訶男！若受、想、行、識一向是樂，非苦、非隨苦、非憂苦長養、離苦者，眾生不應因識而生厭離。摩訶男！以受、想、行、識非一向樂，是苦、隨苦、憂苦長養、不離苦，是故眾生厭離於識；厭故不樂，不樂故解脫。摩訶男！是名有因、有緣眾生清淨。」時，摩訶男聞佛所說，歡喜隨喜，禮佛而退。知法及重擔往詣、觀、欲貪生及與略說法印、富蘭那</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong giảng đường Trùng-các, bên bờ ao Di-hầu, tại Tỳ-da-ly, Bấy giờ có người Ly-xa tên là Ma-ha-nam , thường ngày hay du hành đến chỗ đức Phật. Ly-xa này bấy giờ tự nghĩ: ‘Nếu ta đến sớm chỗ Phật, thì hiện giờ Ðức Thế Tôn và các Tỳ kheo quen biết của ta đều đang thiền tư. Bây giờ ta nên đến chỗ ngoại đạo A-kỳ-tỳ nơi bảy cây Yêm-la.’ Rồi ông đến chỗ ở của Phú-lan-na Ca-diếp này.</p>
+<p class="viet">Hiện Phú-lan-na Ca-diếp đang là thủ lãnh chúng ngoại đạo gồm năm trăm người, đang vây quanh trước sau, tiếng cười đùa huyên náo, bàn luận việc thế gian. Bấy giờ, Ca-diếp từ xa nhìn thấy Ly-xa Ma-ha-man đang đến, liền bảo các quyến thuộc của mình nên giữ yên tĩnh, ‘Các ông nên giữ yên lặng, đó là Ly-xa Ma-ha-man, là đệ tử của Sa môn Cù-đàm. Ông ta là đệ tử tại gia của Sa-môn Cù-đàm, và cũng là người đứng đầu ở Tỳ-da-ly. Ông ta luôn thích sự tĩnh lặng, và khen ngợi sự tĩnh lặng; chỗ Ông ta đến là nơi đồ chúng tĩnh lặng, vì thế cho nên các ông nên giữ sự yên lặng.’</p>
+<p class="viet">Khi Ma-ha-nam đến chỗ đồ chúng Phú-lan-na, cùng với Phú-lan-na thăm hỏi sức khỏe nhau, rồi ngồi qua một bên. Bấy giờ, Ma-ha-nam hỏi Phú-lan-na rằng:</p>
+<p class="viet">“Tôi nghe Phú-lan-na vì các đệ tử nói pháp rằng, sự cấu uế hiện có của chúng sanh không do nhân, không do duyên và, sự thanh tịnh hiện có của chúng sanh cũng không nhân, không duyên. Hiện thế gian đang truyền luận thuyết này. Ông nên xem xét lại, có phải đây là những lời hủy báng nhau của người ngoài, hay người đời bày đặt ra? đó là pháp, hay phi pháp? Ông có cùng tranh luận với người đời, bị nạn vấn, bị chỉ trích không?</p>
+<p class="viet">Phú-lan-na Ca-diếp đáp:</p>
+<p class="viet">“Thật sự, có luận thuyết này, chứ không phải là người đời ngoa truyền. Tôi đã lập ra luận thuyết này. Ðó là luận như pháp. Tôi đã nói pháp này tất cả đều thuận theo pháp. Không có người thế gian nào đến đây nạn vấn và chỉ trích. Vì sao? Ma-ha-nam, tôi thấy như vậy, nói như vậy: ‘sự cấu uế hiện có của chúng sanh là không nhân, không duyên, và sự thanh tịnh hiện có của chúng sanh là không nhân, không duyên.’”</p>
+<p class="viet">Khi Ma-ha-nam nghe những gì Phú-lan-na đã nói, lòng không vui, chỉ trích, rồi từ chỗ ngồi đứng dậy ra về. Ông đến chỗ Ðức Thế Tôn, đầu mặt lạy sát chân Phật, rồi ngồi qua một bên, đem tất cả mọi chuyện đã bàn luận cùng Phú-la-na trình hết lên Thế tôn.</p>
+<p class="viet">Phật bảo Ly-xa Ma-ha-nam:</p>
+<p class="viet">“Ðó là nhừng lời nói không cân nhắc của Phú-lan-na, không đáng để ghi nhớ. Như vậy, Phú-lan-na là người ngu si, thiếu hiểu biết, không thiện xảo, khi chủ trương không nhân mà nói như vầy: ‘Sự cấu uế hiện có của chúng sanh là không nhân, không duyên, và sự thanh tịnh hiện có của chúng sanh cũng không nhân, không duyên.’ Vì sao? Vì có nhân, có duyên chúng sanh có cấu uế; có nhân, có duyên chúng sanh thanh tịnh.</p>
+<p class="viet">“Ma-ha-nam, do nhân gì, duyên gì mà chúng sanh có cấu uế?</p>
+<p class="viet">“Này Ma-ha-nam, nếu sắc chỉ một mực là khổ, không phải lạc, không phải tùy lạc, không được trưởng dưỡng bởi lạc, xa lìa lạc, thì chúng sanh đã không nhân đây mà sanh ra sự ái lạc đắm trước. Nhưng, này Ma-ha-nam, sắc chẳng phải chỉ một mực là khổ, không phải lạc, mà là tùy lạc, được trưởng dưỡng bởi lạc, chẳng xa lìa lạc, cho nên chúng sanh nhiễm đắm sắc. Do nhiễm đắm nên bị trói buộc; vì bị trói buộc, nên có phiền não.</p>
+<p class="viet">“Này Ma-ha-nam, nếu thọ, tưởng, hành, thức chỉ một mực là khổ, không phải lạc, không phải tùy lạc, không được trưởng dưỡng bởi lạc, xa lìa lạc, thì chúng sanh đã không nhân đây mà sanh ra sự ái lạc đắm trước. Nhưng, này Ma-ha-nam, vì …… thức chẳng phải chỉ một mực là khổ, không phải lạc, mà là tùy lạc, được trưởng dưỡng bởi lạc, chẳng xa lìa lạc, cho nên chúng sanh nhiễm đắm …… thức. Vì đã bị nhiễm đắm nên bị trói buộc; vì bị trói buộc nên sanh ra phiền não.</p>
+<p class="viet">“Ðó gọi là có sự cấu uế của chúng sanh là có nhân, có duyên.</p>
+<p class="viet">“Ma-ha-nam, vì nhân gì, duyên gì mà chúng sanh thanh tịnh?</p>
+<p class="viet">“Này Ma-ha-nam, nếu sắc chỉ một mực là lạc, chẳng phải khổ, chẳng phải tùy khổ, chẳng phải trưởng dưỡng ưu khổ, xa lìa khổ, thì chúng sanh không nên nhân sắc này mà sanh ra nhàm chán, xa lìa. Nhưng, này Ma-ha-nam, vì sắc chẳng phải chỉ một mực là lạc, mà là khổ, tùy khổ, nuôi lớn sầu khổ, chẳng xa lìa khổ, cho nên chúng sanh đối với sắc sanh ra nhàm chán, xa lìa. Vì nhàm chán nên không thích; vì không thích nên giải thóat.</p>
+<p class="viet">“Này Ma-ha-nam, nếu thọ, tưởng, hành, thức chỉ một mực là lạc, chẳng phải khổ, chẳng phải tùy khổ, chẳng phải trưởng dưỡng ưu khổ, xa lìa khổ, thì chúng sanh không nên nhân nơi …… thức mà sanh ra nhàm chán, xalìa. Nhưng, này Ma-ha-nam, vì thọ, tưởng, hành, thức chẳng phải chỉ một mực là lạc, mà là khổ, tùy khổ, nuôi lớn sầu khổ, chẳng xa lìa khổ, cho nên chúng sanh đối với sắc sanh ra nhàm chán, xa lìa. Vì nhàm chán nên không thích; vì không thích nên giải thóat.</p>
+<p class="viet">“Này Ma-ha-nam, đó gọi là sự thanh tịnh của chúng sanh là có nhân, có duyên.”</p>
+<p class="viet">Khi Ma-ha-nam nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Bài kệ tóm tắt</p>
+<p class="viet">Tri pháp cùng trọng đảm,</p>
+<p class="viet">Vãng nghệ, quán, dục tham.</p>
+<p class="viet">Kinh sanh, và lược thuyết,</p>
+<p class="viet">Pháp ấn, Phú-lan-na.</p>
+<span class="kinh-cite">SA 81 - T99 0020b29–0021a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ly-xa Ma-ha-nam nghe Phú-lan-na Ca-diếp chủ trương chúng sanh cấu uế hay thanh tịnh đều không nhân, không duyên, liền đến hỏi Phật. Đức Phật bác bỏ: có nhân, có duyên chúng sanh cấu uế; có nhân, có duyên chúng sanh thanh tịnh, và giảng rõ nhân duyên ấy nơi năm uẩn. Kinh kết bằng kệ tóm tắt các kinh trong phẩm.
+
+## 9. SA82 - Kinh Trúc Viên (<span class="han">竹園</span>)
 
 <div class="kinh"><div class="kinh-head">Thấy vô thường, khổ nơi năm uẩn - SA 82 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住支提竹園精舍。爾時，世尊告諸比丘：「多聞聖弟子於何所而見無常、苦？」諸比丘白佛言：「世尊為法根、法眼、法依，唯願為說！諸比丘聞已，當如說奉行。」佛告比丘：「諦聽，善思，當為汝說。多聞聖弟子於色見無常、苦，於受、想、行、識，見無常、苦。比丘！色為是常、無常耶？」比丘白佛：「無常。世尊！」「比丘！無常者是苦耶？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子寧於中見我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！所有諸色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切皆非我、非異我、不相在。受、想、行、識亦復如是。多聞聖弟子如是觀察，厭於色，厭受、想、行、識，厭故不樂，不樂故解脫，解脫故：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，諸比丘聞佛所說，歡喜奉行。</p>
@@ -194,7 +227,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <span class="kinh-cite">SA 82 - T99 0021a26–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa82/vi/tue_sy-thang" target="_blank" rel="noopener">sa82/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA83 - Kinh Tỳ-xá-ly (<span class="han">毗舍利</span>)
+## 10. SA83 - Kinh Tỳ-xá-ly (<span class="han">毗舍利</span>)
 
 <div class="kinh"><div class="kinh-head">Quán chánh xác như thật - SA 83 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘耶離獼猴池側重閣講堂。爾時，世尊告諸比丘：「多聞聖弟子於何所見非我、不異我、不相在。如是平等正觀，如實知見？」比丘白佛：「世尊為法根、法眼、法依，唯願為說！諸比丘聞已，如說奉行。」佛告比丘：「諦聽，善思，當為汝說。多聞聖弟子於色見非我、不異我、不相在，是名如實正觀。受、想、行、識亦復如是。」佛告諸比丘：「色為是常、為無常耶？」比丘白佛：「無常。世尊！」又告比丘：「若無常者，是苦不？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子於中寧見有我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！所有諸色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切皆非我、不異我、不相在，是名如實正觀。受、想、行、識亦復如是。多聞聖弟子如是觀察，於色得解脫，於受、想、行、識得解脫。我說彼解脫生、老、病、死、憂、悲、惱、苦，純大苦聚。」佛說此經時，諸比丘聞佛所說，歡喜奉行。</p>
@@ -222,7 +255,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <span class="kinh-cite">SA 83 - T99 0021b15–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa83/vi/tue_sy-thang" target="_blank" rel="noopener">sa83/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 10. SA86 - Kinh Vô Thường (<span class="han">無常</span>)
+## 11. SA86 - Kinh Vô Thường (<span class="han">無常</span>)
 
 <div class="kinh"><div class="kinh-head">Vì vô thường nên có bệnh, có khổ - SA 86 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若無常色有常者，彼色不應有病、有苦，亦不應於色有所求，欲令如是、不令如是。以色無常故，於色有病、有苦生，亦得不欲令如是、不令如是。受、想、行、識亦復如是。比丘！於意云何？色為常、為無常耶？」比丘白佛：「無常。世尊！」「比丘！無常為是苦不？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子於中寧見是我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、非我所如實知。受、想、行、識亦復如是。多聞聖弟子正觀於色，正觀已，於色生厭、離欲、不樂、解脫；受、想、行、識，生厭、離欲、不樂、解脫：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -246,7 +279,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <span class="kinh-cite">SA 86 - T99 0022a07–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa86/vi/tue_sy-thang" target="_blank" rel="noopener">sa86/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 11. SA87 - Kinh Khổ (<span class="han">苦</span>)
+## 12. SA87 - Kinh Khổ (<span class="han">苦</span>)
 
 <div class="kinh"><div class="kinh-head">Sắc là khổ - SA 87 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「色是苦。若色非是苦者，不應於色有病、有苦生，亦不欲令如是，亦不令不如是。以色是苦，以色是苦故，於色病生，亦得於色欲令如是、不令如是。受、想、行、識亦復如是。比丘！色為常、無常耶？」比丘白佛：「無常。世尊！」「比丘！無常者是苦不？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子寧於中見我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、不異我，不相在，如實觀察。受、想、行、識亦復如是。多聞聖弟子於色得解脫，於受、想、行、識得解脫；我說彼解脫生、老、病、死、憂、悲、惱、苦，純大苦聚。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
