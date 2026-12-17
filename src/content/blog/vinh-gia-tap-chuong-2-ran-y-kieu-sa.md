@@ -10,7 +10,7 @@ heroImage: "/images/posts/vinh-gia-thien-tong-vinh-gia-tap-tong-quan-hero-v1.web
 heroAlt: "Minh họa Thiền Tông Vĩnh Gia Tập"
 faq:
   - { q: "Bốn ân trong chương 2 là gì?", a: "Theo lời giảng: ân cha mẹ, ân thầy tổ, ân đàn-na thí chủ, ân quốc gia." }
-  - { q: "Câu then chốt của chương 2?", a: ""Thà có pháp mà chết còn hơn không pháp mà sống"." }
+  - { q: "Câu then chốt của chương 2?", a: "“Thà có pháp mà chết còn hơn không pháp mà sống”." }
 source: "HT. Thích Thanh Từ dịch (Việt) · CBETA T2013 (Hán đối chiếu)"
 index: false
 ---
