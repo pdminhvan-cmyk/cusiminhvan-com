@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa613", "sa618", "sa626", "sa627", "sa628", "sa629", "sa630", "sa631", "sa632", "sa633", "sa634", "sa635", "sa636", "sa637", "tu-niem-xu", "chanh-niem", "bat-thien-can", "tu-qua", "gioi-luat", "a-nan", "a-na-luat", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 613, 618, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637"
-uids: ["sa613", "sa618", "sa626", "sa627", "sa628", "sa629", "sa630", "sa631", "sa632", "sa633", "sa634", "sa635", "sa636", "sa637"]
+uids: ["sa613", "sa615", "sa616", "sa617", "sa618", "sa619", "sa620", "sa622", "sa623", "sa626", "sa627", "sa628", "sa629", "sa630", "sa631", "sa632", "sa633", "sa634", "sa635", "sa636", "sa637"]
 heroImage: "/images/posts/sa613-637-hero-v1.webp"
 heroAlt: "Người trẻ ngồi thẳng lưng trên bậc thềm gỗ buổi sớm, mắt khép hờ, ánh nắng nghiêng qua hàng cây - Bốn niệm xứ là đống thiện: từ người mới học đến bậc A-la-hán, Tạp A-hàm 613-637"
 faq:
@@ -57,7 +57,78 @@ Kinh mở bằng một phép so sánh rất gọn: có "đống" bất thiện v
 
 Điểm đáng chú ý là chữ "chánh thuyết": gọi ba căn bất thiện là đống bất thiện là nói đúng, vì mọi việc xấu đều mọc ra từ tham, sân, si. Ngược lại, bốn niệm xứ được gọi là đống thiện vì tự nó đã đủ, không lẫn bất thiện.
 
-## 2. SA618 - Kinh Bốn Quả (<span class="han">四果</span>)
+## 2. SA615 - A-nan dạy Tỳ-kheo-ni bốn Niệm xứ
+
+<div class="kinh"><div class="kinh-head">A-nan dạy Tỳ-kheo-ni bốn Niệm xứ - SA 615 1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿難晨朝著衣持鉢，入舍衛城乞食，於路中思惟：「我今先至比丘尼寺。」即往比丘尼寺。諸比丘尼遙見尊者阿難來，疾敷床座，請令就座。時，諸比丘尼禮尊者阿難足，退坐一面，白尊者阿難：「我等諸比丘尼修四念處繫心住，自知前後昇降。」尊者阿難告諸比丘尼：「善哉！善哉！姊妹！當如汝等所說而學，凡修習四念處善繫心住者，應如是知前後昇降。」時，尊者阿難為諸比丘尼種種說法，種種說法已，從座起去。爾時，尊者阿難於舍衛城中乞食還，舉衣鉢，洗足已，詣世尊所，稽首佛足，退坐一面。以比丘尼所說具白世尊。佛告阿難：「善哉！善哉！應如是學四念處善繫心住，知前後昇降。所以者何？心於外求，然後制令求其心，散亂心、不解脫皆如實知。若比丘於身身觀念住，於彼身身觀念住已，若身躭睡，心法懈怠，彼比丘當起淨信，取於淨相，起淨信心；憶念淨相已，其心則悅，悅已生喜；其心喜已，身則猗息；身猗息已，則受身樂；受身樂已，其心則定。心定者，聖弟子當作是學：『我於此義，外散之心攝令休息，不起覺想及已觀想，無覺無觀，捨念樂住；樂住已，如實知。』受、心、法念亦如是說。」佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-nan sáng sớm đắp y, ôm bát vào thành Xá-vệ khất thực. Dọc đường suy nghĩ: ‘Nay ta đến chùa Tỳ-kheo-ni trước.’ Liền đi đến chùa Tỳ-kheo-ni. Từ xa các Tỳ-kheo-ni thấy Tôn giả A-nan đến, vội vàng trải sàng tọa mời ngồi. Các Tỳ-kheo-ni đảnh lễ dưới chân Tôn giả A-nan, rồi ngồi lui qua một bên, bạch Tôn giả A-nan:</p>
+<p class="viet">“Các Tỳ-kheo-ni chúng con đang sống buộc tâm tu bốn Niệm xứ, tự biết có sự trước sau lên xuống.”</p>
+<p class="viet">Tôn giả A-nan bảo các Tỳ-kheo-ni:</p>
+<p class="viet">“Lành thay! Lành thay! Các cô! Hãy như những gì các cô đã nói mà học. Phàm tu tập bốn Niệm xứ, an trú với tâm được buộc chặt, tự biết có sự trước sau lên xuống như vậy.”</p>
+<p class="viet">Rồi, Tôn giả A-nan vì các Tỳ-kheo-ni thuyết pháp với nhiều hình thức. Sau khi thuyết pháp với nhiều hình thức xong, từ chỗ ngồi đứng dậy ra về.</p>
+<p class="viet">Bấy giờ, Tôn giả A-nan sau khi vào thành Xá-vệ khất thực trở về, cất y bát, rửa chân xong, đi đến chỗ Thế Tôn, cúi đầu lễ chân sát Phật, rồi ngồi lui qua một bên, đem những gì các Tỳ-kheo-ni đã nói, trình bày lại đầy đủ cho Thế Tôn. Phật bảo Tôn giả A-nan:</p>
+<p class="viet">“Lành thay! Lành thay! Nên học như vậy, an trụ nơi bốn Niệm xứ với tâm được buộc chặt, biết có sự trước sau lên xuống. Vì sao? Tâm tìm cầu bên ngoài, sau đó mới chế phục khiến tìm cầu tâm ấy; tâm tán loạn, không giải thoát, thảy đều như thật biết. Nếu Tỳ-kheo an trụ niệm xứ quán thân trên thân; vị ấy sau khi an trụ niệm xứ quán thân trên thân, nếu thân ham ngủ, tâm pháp biếng nhác, thì Tỳ-kheo này nên khởi tịnh tín, nắm lấy tướng tịnh. Sau khi khởi tín tâm thanh tịnh, nhớ nghĩ tướng tịnh rồi, tâm vị ấy sẽ khoan khoái; do tâm khoan khoái mà sanh hỷ. Do tâm hỷ nên thân khinh an. Sau khi thân khinh an thì sẽ được cảm thọ thân lạc. Sau khi cảm thọ thân lạc thì tâm sẽ định. Với tâm định, Thánh đệ tử hãy học điều này: ‘Tôi đối với nghĩa này, nếu tâm còn phân tán ra ngoài, thì nên nhiếp phục khiến cho nó dừng nghỉ, không còn khởi giác tưởng và quán tưởng. Không giác, không quán, an trụ lạc với xả và chánh niệm. Sau an trú lạc, thì biết như thật. Niệm xứ thọ, tâm, pháp cũng nói như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 615 - T99 0172a27–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Các Tỳ-kheo-ni thưa với Tôn giả A-nan rằng họ buộc tâm tu bốn Niệm xứ, tự biết có sự tiến bộ trước sau. Tôn giả khen ngợi; Thế Tôn dạy thêm: khi quán thân mà thân ham ngủ, tâm biếng nhác, nên khởi tịnh tín, nắm lấy tướng tịnh, rồi thu nhiếp tâm lại, an trụ lạc với xả và chánh niệm.
+
+## 3. SA616 - Người đầu bếp khéo
+
+<div class="kinh"><div class="kinh-head">Người đầu bếp khéo - SA 616 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當取自心相，莫令外散。所以者何？若彼比丘愚癡、不辨、不善，不取自心相而取外相，然後退減，自生障閡。譬如厨士愚癡、不辨，不善巧便調和眾味，奉養尊主，酸醎酢淡，不適其意。不能善取尊主所嗜，酸醎酢淡，眾味之和。不能親侍尊主左右，司其所須，聽其所欲，善取其心，而自用意調和眾味，以奉尊主。若不適其意，尊主不悅，不悅故不蒙爵賞，亦不愛念。愚癡比丘亦復如是，不辨、不善，於身身觀住，不能除斷上煩惱，不能攝取其心，亦復不得內心寂靜，不得勝妙正念正知，亦復不得四種增上心法、現法樂住、本所未得安隱涅槃，是名比丘愚癡、不辨、不善，不能善攝內心之相而取外相，自生障閡。「若有比丘黠慧才辯，善巧方便，取內心已，然後取於外相，彼於後時終不退減，自生障閡。譬如厨士黠慧聰辯，善巧方便，供養尊主，能調眾味，酸醎酢淡，善取尊主所嗜之相，而和眾味，以應其心，聽其尊主所欲之味，數以奉之，尊主悅已，必得爵祿，愛念倍重。如是黠慧厨士善取尊主之心，比丘亦復如是。身身觀念住，斷上煩惱，善攝其心，內心寂止，正念正知，得四增心法，現法樂住，得所未得安隱涅槃，是名比丘黠慧辯才，善巧方便，取內心相，攝持外相，終無退減，自生障閡，受、心、法觀亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy nắm chặt tướng tự tâm, chớ để phân tán ra ngoài. Vì sao? Vì nếu Tỳ-kheo ngu si, không hiểu biết rõ ràng, không khéo léo, không nắm lấy tướng nội tâm, mà chạy theo tướng bên ngoài, thì Tỳ-kheo này sau đó sẽ bị thoái giảm và tự sanh ra chướng ngại. Giống như người đầu bếp ngu si nếu không hiểu biết, không khéo léo điều hòa các vị để phụng dưỡng tôn chủ; chua, mặn, lạt, không vừa ý; không giỏi nắm bắt sở thích của chủ để điều các vị chua, mặn, lạt; không hay tự thân hầu hạ hai bên chủ, dò xem những nhu cầu của chủ, lắng nghe những sở thích của chủ, khéo nắm bắt được tâm ý chủ, rồi tùy ý pha chế điều hòa các vị để dâng cho chủ. Nếu không vừa ý, ông chủ sẽ không vui lòng; vì không vui lòng nên không ban thưởng và cũng không thương mến. Tỳ-kheo ngu si cũng lại như vậy, nếu không hiểu biết, không khéo léo, sống quán thân trên thân mà không thể dứt trừ tùy phiền não, không thể nhiếp giữ tâm mình; lại cũng không được nội tâm tịch tĩnh, không được chánh niệm, chánh tri thắng diệu; trong hiện tại, cũng không được bốn thứ pháp tăng thượng tâm sốngï an lạc nay trong hiện tại, cứu cánh Niết-bàn an ổn vốn chưa chứng đắc thì không thể chứng đắc. Đó gọi là Tỳ-kheo ngu si không hiểu biết, không khéo léo, không thể khéo thu nhiếp tướng nội tâm, mà chạy theo tướng bên ngoài, tự sanh chướng ngại.</p>
+<p class="viet">“Nếu Tỳ-kheo nào, có trí tuệ biện tài, có phương tiện thiện xảo, sau khi nắm chặt nội tâm, rồi sau đó tiếp nhận tướng bên ngoài, thì Tỳ-kheo này về sau hoàn toàn không bị thoái giảm, hay tự tạo ra chướng ngại. Giống như người đầu bếp trí tuệ thông minh hiểu biết, có phương tiện thiện xảo, để cung phụng tôn chủ; có khả năng điều hòa các vị chua, ngọt, lạt, mặn; khéo bắt nắm dấu hiệu sở thích của chủ mà điều hòa các vị làm sao cho vừa lòng; lắng nghe vị mà chủ ưa thích, nhiều lần cung phụng. Khi chủ đã vừa lòng rồi, thì chắc chắn sẽ được yêu mến gấp bội và sẽ được trọng thưởng. Như vậy người đầu bếp có trí tuệ, khéo léo nắm bắt được tâm người chủ. Tỳ-kheo cũng lại như vậy, sống quán thân trên thân, đoạn trừ tùy phiền não, khéo biết nhiếp tâm mình, nội tâm tịch tĩnh, chánh niệm, chánh tri, đạt được bốn pháp tăng thượng tâm, sống an lạc ngay trong đời, đạt được cứu cánh an ổn Niết-bàn vốn chưa từng chứng đắc. Đó gọi là Tỳ-kheo có trí tuệ, biện tài, có phương tiện thiện xảo, hay nắm bắt tướng nội tâm và nắm bắt tướng bên ngoài, không bao giờ thoái giảm và tự bị chướng ngại.</p>
+<p class="viet">“Quán thọ, tâm, pháp cũng như vậy.”</p>
+<p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 616 - T99 0172b24–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn dạy hãy nắm chặt tướng nội tâm, đừng chạy theo tướng bên ngoài. Ngài ví như người đầu bếp ngu không biết ý chủ nên không được thưởng, còn đầu bếp khéo nắm được sở thích của chủ thì được tưởng thưởng. Tỳ-kheo khéo nắm bắt tướng nội tâm khi quán thân, thọ, tâm, pháp thì không thoái giảm.
+
+## 4. SA617 - Chim La-bà và chim Ưng
+
+<div class="kinh"><div class="kinh-head">Chim La-bà và chim Ưng - SA 617 1-29</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時有一鳥，名曰羅婆，為鷹所捉，飛騰虛空，於空鳴喚言：『我不自覺，忽遭此難，我坐捨離父母境界而遊他處，故遭此難。如何今日為他所困，不得自在。』鷹語羅婆：『汝當何處自有境界而得自在？』羅婆答言：『我於田耕壠中自有境界，足免諸難，是為我家父母境界。』「鷹於羅婆起憍慢言：『放汝令去，還耕壠中，能得脫以不？』於是羅婆得脫鷹爪，還到耕壠大塊之下，安住止處，然後於塊上欲與鷹鬪。「鷹則大怒，彼是小鳥，敢與我鬪，瞋恚極盛，駿飛直搏，於是羅婆入於塊下，鷹鳥飛勢，臆衝堅塊，碎身即死。「時，羅婆鳥深伏塊下，仰說偈言：「『鷹鳥用力來，羅婆依自界，乘瞋猛盛力，致禍碎其身。我具足通達，依於自境界，伏怨心隨喜，自觀欣其力。設汝有兇愚，百千龍象力，不如我智慧，十六分之一。觀我智殊勝，摧滅於蒼鷹。』「如是，比丘！如彼鷹鳥，愚癡自捨所親父母境界，遊於他處，致斯災患。汝等比丘亦應如是，於自境界所行之處，應善守持，離他境界，應當學。「比丘！他處他境界者，謂五欲境界，眼見可意、受、念妙色，欲心染著；耳識聲、鼻識香、舌識味、身識觸，可意、受、念妙觸，欲心染著。是名比丘他處他境界。比丘！自處父母境界者，謂四念處。云何為四？謂身身觀念處，受、心、法法觀念處。是故，比丘！於自行處父母境界而自遊行，遠離他處他境界，應當學。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Thời quá khứ có một con chim tên là La-bà, bị chim Ưng bắt bay lên hư không. Ở giữa hư không nó kêu la: ‘Vì ta không tự cảnh giác nên bỗng gặp nạn này. Vì ta đã lìa bỏ chỗ ở của cha mẹ mà đi chơi chỗ khác nên mới gặp nạn này. Hôm nay bị kẻ khác làm khốn khổ, không được tự do!’</p>
+<p class="viet">“Chim Ưng bảo La-bà:</p>
+<p class="viet">“–Nơi nào là chỗ ở tự do của ngươi?</p>
+<p class="viet">“La-bà đáp:</p>
+<p class="viet">“–Tôi có cảnh giới của mình nơi rãnh cày trong đồng ruộng. Đủ để tránh các tai nạn. Đó là nhà tôi, cảnh giới của cha mẹ nhà tôi.</p>
+<p class="viet">“Chim Ưng tỏ vẻ kiêu mạn đối với La-bà, bảo:</p>
+<p class="viet">“–Cho ngươi trở về nơi rãnh cày trong đồng ruộng, thử có thoát được không?</p>
+<p class="viet">“La-bà này thoát khỏi móng vuốt chim Ưng trở về ở yên dưới một khối đất to nơi rãnh cày. Sau đó ở trên khối đất to, La-bà muốn khiêu chiến cùng chim Ưng. Chim Ưng phẫn nộ mắng: ‘Ngươi là loài chim nhỏ mà muốn giao chiến cùng ta sao?’</p>
+<p class="viet">“Quá đỗi phẫn nộ chim Ưng bay lao thẳng tới bắt lấy, nhưng La-bà lại núp vào dưới khối đất to; chim Ưng đang đà lao tới, ngực bị va vào khối đất cứng, nát thân chết liền. Bấy giờ, chim La-bà đang phục sâu dưới khối đất, ngẩng lên nói kệ:</p>
+<p class="viet">“Chim Ưng dùng sức đến,</p>
+<p class="viet">La-bà trong cõi mình.</p>
+<p class="viet">Sức cường thịnh theo sân,</p>
+<p class="viet">Nên gây họa nát thân.</p>
+<p class="viet">Ta thông đạt tất cả,</p>
+<p class="viet">Nên nương trong cõi mình;</p>
+<p class="viet">Dẹp oán, tâm tùy hỷ,</p>
+<p class="viet">Tự vui xét sức mình.</p>
+<p class="viet">Ngươi dầu có hung ác,</p>
+<p class="viet">Sức trăm ngàn rồng, voi;</p>
+<p class="viet">Không bằng trí tuệ ta,</p>
+<p class="viet">Trong một phần mười sáu.</p>
+<p class="viet">Xem trí ta thù thắng,</p>
+<p class="viet">Tiêu diệt được chim Ưng.”</p>
+<p class="viet">“Như vậy, này Tỳ-kheo, như chim Ưng kia, ngu si bỏ cảnh giới của cha mẹ, dạo chơi nơi khác, đến nỗi phải bị tai hoạn. Tỳ-kheo các ông cũng nên như vậy, phải ở nơi chính cảnh giới sở hành của mình, nên khéo giữ gìn và tránh xa cảnh giới kẻ khác. Hãy nên học.</p>
+<p class="viet">“Này các Tỳ-kheo, chỗ của kẻ khác, cảnh giới của kẻ khác, là chỉ cho cảnh giới của năm dục: Sắc nhận thức bởi mắt, đẹp, đáng yêu, đáng thích, đáng nhớ, được đắm nhiễm với dục tâm; tai biết tiếng, mũi biết mùi, lưỡi biết vị, thân biết xúc, đáng yêu, đáng thích, đáng nhớ, được đắm nhiễm vời dục tâm. Đó gọi là chỗ của kẻ khác, cảnh giới của kẻ khác đối với Tỳ-kheo.</p>
+<p class="viet">“Này các Tỳ-kheo, ở nơi cảnh giới của cha mẹ mình, là chỉ cho bốn Niệm xứ. Những gì là bốn? Đó là niệm xứ quán thân trên thân; niệm xứ quán thọ, tâm, pháp trên pháp. Cho nên, Tỳ-kheo hãy đi dạo nơi cảnh giới của cha mẹ mình, tránh xa chỗ khác, cảnh giới kẻ khác. Hãy học như vậy.”</p>
+<p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ thực hành theo.</p>
+<span class="kinh-cite">SA 617 - T99 0172c25–0173a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn kể chuyện chim La-bà bị chim Ưng bắt vì rời cảnh giới cha mẹ là rãnh cày. Khi được thả về rãnh cày, La-bà thoát được, còn Ưng lao xuống va vào đất mà chết. Cảnh giới của cha mẹ Tỳ-kheo là bốn Niệm xứ; chỗ khác là năm dục, nơi ma có thể bắt được.
+
+## 5. SA618 - Kinh Bốn Quả (<span class="han">四果</span>)
 
 <div class="kinh"><div class="kinh-head">Tu niệm xứ được bốn quả - SA 618 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「於四念處多修習，當得四果，四種福利。云何為四？謂須陀洹果、斯陀含果、阿那含果、阿羅漢果。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -71,7 +142,115 @@ Kinh mở bằng một phép so sánh rất gọn: có "đống" bất thiện v
 
 Kinh ngắn nhất nhóm nhưng nêu đích đến: bốn quả Thánh từ Tu-đà-hoàn đến [A-la-hán](/tra-cuu/a-la-han/) đều do tu tập, tu tập nhiều bốn niệm xứ.
 
-## 3. SA626 - Kinh Tỳ-kheo Vượt Qua Sanh Tử (<span class="han">比丘</span>)
+## 6. SA619 - Thầy trò leo cột phướn
+
+<div class="kinh"><div class="kinh-head">Thầy trò leo cột phướn - SA 619 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在拘薩羅人間遊行，於私伽陀聚落北身恕林中。爾時，世尊告諸比丘：「過去世時有緣幢伎師，肩上竪幢，語弟子言：『汝等於幢上下向護我，我亦護汝，迭相護持，遊行嬉戲，多得財利。』時，伎弟子語伎師言：『不如所言，但當各各自愛護，遊行嬉戲，多得財利，身得無為安隱而下。』伎師答言：『如汝所言，各自愛護，然其此義亦如我說，己自護時即是護他，他自護時亦是護己；心自親近，修習隨護作證，是名自護護他。云何護他自護，不恐怖他、不違他、不害他，慈心哀彼，是名護他自護。』是故，比丘！當如是學。自護者修四念處，護他者亦修四念處。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật du hành trong nhân gian đến trong rừng Thân-thứ, tại phía Bắc xóm Tư-già-đà. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Thời quá khứ có một nghệ sư leo phướn, dựng cột phướn trên vai và bảo học trò: ‘Các con hãy leo lên, leo xuống cột phướn. Hãy hộ trì ta, ta cũng hộ trì các con; thay đổi nhau mà hộ trì, đi dạo làm trò vui, chúng ta sẽ kiếm được nhiều tiền của.’ Lúc ấy, người học trò bạch thầy: ‘Không bằng nói như vầy: Chỉ cần mỗi người tự chăm sóc hộ trì chính mình, đi dạo làm trò vui, thì sẽ kiếm được nhiều tiền của, thân được thư thả an ổn mà lên xuống.’ Ông thầy đáp: ‘Đúng như lời con nói, mỗi người phải tự chăm sóc hộ trì chính mình. Nhưng nghĩa này cũng như ta đã nói. Khi hộ trì mình, tức là hộ trì người khác. Khi hộ trì người khác cũng là hộ trì chính mình.’</p>
+<p class="viet">“Tâm tự thân cận, tu tập; tùy sự hộ trì mà tác chứùng. Đó gọi là tự hộ trì mình tức là hộ trì người. Thế nào là tự hộ trì mình tức là hộ trì người? Không khủng bố người khác, không chống trái người khác, không hại người khác, có từ tâm thương xót người. Đó gọi là tự hộ trì mình tức là hộ trì người. Cho nên các Tỳ-kheo cần phải học như vậy. Người tự hộ trì là tu tập bốn Niệm xứ. Hộ trì người cũng là tu tập bốn Niệm xứ.”</p>
+<p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 619 - T99 0173b06–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn kể chuyện thầy trò nghệ sư leo cột phướn bàn về hộ trì nhau và tự hộ trì. Ngài dạy: tự hộ trì là hộ trì người, hộ trì người là tự hộ trì; tự hộ trì là tu tập bốn Niệm xứ, hộ trì người cũng là tu tập bốn Niệm xứ.
+
+## 7. SA620 - Con khỉ dính keo
+
+<div class="kinh"><div class="kinh-head">Con khỉ dính keo - SA 620 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「大雪山中，寒氷嶮處，尚無猨猴，況復有人。或復有山，猨猴所居，而無有人。或復有山，人獸共居，於猨猴行處，獵師以黐膠塗其草上，有黠猨猴遠避而去，愚癡猨猴不能遠避，以手小觸，即膠其手；復以二手欲解求脫，即膠二手；以足求解，復膠其足；以口嚙草，輒復膠口。五處同膠，聯捲臥地。獵師既至，即以杖貫，擔負而去。「比丘當知，愚癡猨猴捨自境界父母居處，遊他境界，致斯苦惱。如是，比丘！愚癡凡夫依聚落住，晨朝著衣持鉢，入村乞食，不善護身，不守根門，眼見色已，則生染著；耳聲、鼻香、舌味、身觸，皆生染著。愚癡比丘內根外境被五縛已，隨魔所欲。是故，比丘！當如是學，於自所行處父母境界依止而住，莫隨他處他境界行。云何比丘自所行處父母境界？謂四念處——身身觀念住，受、心、法法觀念住。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà nơi thành Vương xá. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Trong núi Đại tuyết, chỗ hiểm trở băng giá, khỉ vượn sống còn không được, huống chi là con người. Hoặc có núi có khỉ, vượn ở mà không có người. Hoặc có núi nơi người và thú cùng ở chung. Trên lối đi của khỉ vượn, thợ săn dùng keo bôi lên cỏ. Những con vượn khỉ nào khôn ngoan thì tránh xa bỏ đi. Những vượn khỉ con ngu si không biết tránh xa, thì dùng tay chạm vào chút xíu, liền bị dính tay. Nó dùng tay kia để gỡ, tức thì dính cả hai tay. Nó lại dùng chân để gỡ, hai chân cũng bị keo dính luôn. Nó dùng miệng cắn cỏ, miệng cũng bị keo dính chặt. Năm chỗ đều bị dính keo, phải nằm co quắp trên đất. Thợ săn đi đến, vội lấy gậy xỏ vào khiêng đi.</p>
+<p class="viet">“Tỳ-kheo nên biết, bọn vượn khỉ ngu si rời bỏ cảnh giới của mình, chỗ ở của cha mẹ, đi chơi nơi cảnh giới kẻ khác, nên bị khổ não này. Cũng vậy, Tỳ-kheo, phàm phu ngu si, sống nương ở nơi làng xóm, sáng sớm đắp y, mang bát vào thôn khất thực, không khéo hộ trì thân và không thủ hộ các căn. Mắt thấy sắc liền sanh ra nhiễm đắm; tai với âm thanh, mũi với mùi, lưỡi với vị, thân với xúc đều sanh ra nhiễm đắm. Tỳ-kheo ngu si sau khi các căn bên trong và các cảnh bên ngoài bị trói buộc năm chỗ, nên bị lệ thuộc vào ước muốn của ma. Cho nên các Tỳ-kheo cần nên học tập như vầy: ‘Hãy chỉ nơi đi lại của mình, chỗ ở của cha mẹ mà sống, chớ đi đến chỗ khác và cảnh giới kẻ khác.’</p>
+<p class="viet">“Thế nào là nơi đi lại của mình, nơi ở của cha mẹ Tỳ-kheo? Là chỉ cho bốn Niệm xứ: Sống với chánh niệm quán thân trên thân, sống quán thọ, tâm, pháp trên pháp.”</p>
+<p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 620 - T99 0173b21–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn kể chuyện thợ săn bôi keo trên lối đi của khỉ: con khỉ ngu chạm vào thì dính cả năm chỗ, bị bắt đi. Tỳ-kheo ngu cũng vậy, đi vào làng xóm không giữ căn môn nhiễm đắm sắc, thanh, hương, vị, xúc thì bị trói buộc. Hãy đi trong cảnh giới của cha mẹ mình là bốn Niệm xứ.
+
+## 8. SA622 - Kỹ nữ Am-la đến
+
+<div class="kinh"><div class="kinh-head">Kỹ nữ Am-la đến - SA 622 1-30</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在跋祇人間遊行，到鞞舍離國菴羅園中住。爾時，菴羅女聞世尊跋祇人間遊行至菴羅園中住，即自莊嚴乘車，出鞞舍離城，詣世尊所，恭敬供養。詣菴羅園門，下車步進，遙見世尊與諸大眾圍遶說法。世尊遙見菴羅女來，語諸比丘：「汝等比丘勤攝心住，正念正智。今菴羅女來，是故誡汝。云何為比丘勤攝心住？若比丘已生惡不善法當斷，生欲、方便，精進攝心。未生惡不善法不令起，未生善法令生，已生善法令住不忘，修習增滿，生欲、方便，精勤攝心，是名比丘勤攝心住。「云何名比丘正智？若比丘去來威儀常隨正智，迴顧視瞻，屈伸俯仰，執持衣鉢，行住坐臥，眠覺語默，皆隨正智住，是正智。「云何正念？若比丘內身身觀念住，精勤方便，正智正念，調伏世間貪憂。如是受、心、法法觀念住，精勤方便，正智正念，調伏世間貪憂，是名比丘正念。是故汝等勤攝其心，正智正念，今菴羅女來，是故誡汝。」時，菴羅女詣世尊所，稽首禮足，却住一面。爾時，世尊為菴羅女種種說法，示、教、照、喜；示、教、照、喜已，默然而住。爾時，菴羅女整衣服，為佛作禮，合掌白佛：「唯願世尊與諸大眾明日受我請中食。」爾時，世尊默然受請。菴羅女知世尊默然受請已，稽首禮足，還歸自家，設種種食，布置床座，晨朝遣使白佛：「時到。」爾時，世尊與諸大眾詣菴羅女舍，就座而坐。時，菴羅女手自供養種種飲食。食訖，澡漱、洗鉢竟。時，菴羅女持一小床坐於佛前，聽佛說法。爾時，世尊為菴羅女說隨喜偈：「施者人愛念，多眾所隨從，名稱日增高，遠近皆悉聞，處眾常和雅，離慳無所畏。是故智慧施，斷慳永無餘。上生忉利天，長夜受快樂，盡壽常修德，娛樂難陀園，百種諸天樂，五欲悅其心。彼於此人間，聞佛所說法，為善逝弟子，樂彼受化生。」爾時，世尊為菴羅女種種說法，示、教、照、喜；示、教、照、喜已，從座起而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú tại Bạt-kỳ, du hành trong nhân gian, đến nghỉ trong vườn Am-la, nước Tỳ-xá-ly. Bấy giờ có nàng kỹ nữ Am-la nghe tin Đức Thế Tôn du hành từ Bạt-kỳ đến ở trong vườn Am-la, liền sửa soạn đánh xe ra khỏi thành Tỳ-xá-ly, đến chỗ Thế Tôn cung kính cúng dường. Khi đến cửa vườn Am-la, xuống xe đi bộ, từ xa trông thấy Thế Tôn thuyết pháp cho đại chúng đang vây quanh. Thế Tôn thấy nàng Am-la sắp đến, bảo các Tỳ-kheo:</p>
+<p class="viet">“Này các Tỳ-kheo, các ông nên tinh cần nhiếp tâm an trụ, chánh niệm, chánh trí. Nay có cô gái Am-la đến, nên phải giáo giới các ông.</p>
+<p class="viet">“Thế nào là Tỳ-kheo tinh cần nhiếp tâm an trụ? Nếu Tỳ-kheo nào đối với pháp ác bất thiện đã sanh thì nên đoạn trừ, phát khởi ý chí, phương tiện, tinh tấn, nhiếp tâm; đối với pháp ác bất thiện nếu chưa sanh, thì đừng để sanh. Đối với pháp thiện chưa sanh thì nên làm cho phát sanh; nếu pháp thiện đã sanh, thì khiến an trụ không để mất. Tu tập đầy đủ, phát khởi ý chí, phương tiện, tinh tấn, nhiếp tâm. Đó gọi là Tỳ-kheo tinh cần an trụ nhiếp tâm.</p>
+<p class="viet">“Thế nào gọi là Tỳ-kheo chánh trí? Nếu Tỳ-kheo nào trong những oai nghi tới, lui, thường theo chánh trí; quay nhìn, trông, ngắm, co, duỗi, cúi, ngước, cầm y bát, đi, đứng, nằm, ngồi, ngủ, nghỉ, thức, nói, im lặng, đều an trụ với chánh trí. Đó là chánh trí.</p>
+<p class="viet">“Thế nào là chánh niệm? Nếu Tỳ-kheo nào an trụ chánh niệm quán thân trên nội thân, tinh cần, phương tiện, chánh trí, chánh niệm, điều phục tham ưu thế gian; an trụ chánh niệm quán thọ, tâm, pháp trên pháp, tinh cần, phương tiện, chánh trí, chánh niệm, điều phục tham ưu thế gian. Đó gọi là Tỳ-kheo chánh niệm. Cho nên, các ông hãy tinh cần nhiếp tâm an trụ, chánh niệm, chánh trí. Nay có cô gái Am-la đến, nên phải giáo giới các ông.”</p>
+<p class="viet">Khi nàng Am-la đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân Phật, rồi đứng lui qua một bên. Bấy giờ, Thế Tôn vì người nữ Am-la nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, sau đó Ngài im lặng.</p>
+<p class="viet">Nàng Am-la sửa lại y phục đảnh lễ Phật, rồi chắp tay bạch Phật:</p>
+<p class="viet">“Xin Thế Tôn và đại chúng nhận lời mời cúng dường trưa mai của con.”</p>
+<p class="viet">Khi ấy, Thế Tôn im lặng nhận lời. Người nữ Am-la biết Thế Tôn đã im lặng nhận lời, cúi đầu đảnh lễ dưới chân Phật rồi cáo từ về nhà mình, sửa soạn thức ăn, sắp xếp bàn ghế. Sáng sớm hôm sau cho người đến bạch Phật là đã đến giờ.</p>
+<p class="viet">Bấy giờ, Thế Tôn và đại chúng cùng đi đến nhà người nữ Am-la, an tọa xong. Lúc này người nữ Am-la tự tay cúng dường các thứ đồ ăn thức uống. Sau khi thọ thực rồi, rửa tay, rửa bát xong, người nữ Am-la đặt một cái ghế nhỏ ngồi trước Phật, nghe Phật nói pháp. Bấy giờ, Thế Tôn vì người nữ Am-la nói kệ tùy hỷ:</p>
+<p class="viet">Bố thí, người yêu mến,</p>
+<p class="viet">Được nhiều người theo mình;</p>
+<p class="viet">Tiếng tăm ngày càng rộng,</p>
+<p class="viet">Gần xa đều nghe hết.</p>
+<p class="viet">Trong chúng thường hòa nhã,</p>
+<p class="viet">Lìa keo kiệt, không sợ;</p>
+<p class="viet">Cho nên trí tuệ thí,</p>
+<p class="viet">Đoạn keo lẫn không còn.</p>
+<p class="viet">Sanh lên trời Đao-lợi,</p>
+<p class="viet">Mãi mãi hưởng khoái lạc;</p>
+<p class="viet">Suốt đời thường tu đức,</p>
+<p class="viet">Vui chơi vườn Nan-đà.</p>
+<p class="viet">Gồm trăm thứ nhạc trời,</p>
+<p class="viet">Năm dục đẹp lòng mình;</p>
+<p class="viet">Kia khi ở đời này,</p>
+<p class="viet">Được nghe Phật nói pháp.</p>
+<p class="viet">Làm đệ tử Thiện Thệ,</p>
+<p class="viet">Vui hóa sanh về đó.</p>
+<p class="viet">Sau khi Thế Tôn vì người nữ Am-la nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ xong, Ngài từ chỗ ngồi đứng dậy ra về.</p>
+<span class="kinh-cite">SA 622 - T99 0174a03–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Khi kỹ nữ Am-la đến cúng dường, Thế Tôn trước dạy các Tỳ-kheo tinh cần nhiếp tâm an trụ, chánh niệm, chánh trí, giải thích từng điều. Sau đó Ngài thuyết pháp cho nàng Am-la, khai thị, chỉ giáo, làm cho hoan hỷ rồi ra về.
+
+## 9. SA623 - Mang bát dầu đầy giữa đám đông
+
+<div class="kinh"><div class="kinh-head">Mang bát dầu đầy giữa đám đông - SA 623 1-31</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅奈仙人住處鹿野苑中。爾時，世尊告諸比丘：「世間言美色，世間美色者，能令多人集聚觀看者不？」諸比丘白佛：「如是，世尊！」佛告比丘：「若世間美色，世間美色者，又能種種歌舞伎樂，復極令多眾聚集看不？」比丘白佛：「如是，世尊！」佛告比丘：「若有世間美色，世間美色者，在於一處，作種種歌舞伎樂戲笑，復有大眾雲集一處，若有士夫不愚不癡，樂樂背苦，貪生畏死，有人語言：『士夫，汝當持滿油鉢，於世間美色者所及大眾中過，使一能殺人者，拔刀隨汝，若失一渧油者，輒當斬汝命。』云何？比丘！彼持油鉢士夫能不念油鉢，不念殺人者，觀彼伎女及大眾不？」比丘白佛：「不也，世尊！所以者何？世尊！彼士夫自見其後有拔刀者，常作是念：『我若落油一渧，彼拔刀者當截我頭。』唯一其心，繫念油鉢，於世間美色及大眾中徐步而過，不敢顧眄。」「如是，比丘！若有沙門、婆羅門正身自重，一其心念，不顧聲色，善攝一切心法，住身念處者，則是我弟子，隨我教者。云何為比丘正身自重，一其心念，不顧聲色，攝持一切心法，住身念處。如是，比丘！身身觀念，精勤方便，正智正念，調伏世間貪憂，受、心、法法觀念住亦復如是。是名比丘正身自重，一其心念，不顧聲色，善攝心法，住四念處。」爾時，世尊即說偈言：「專心正念，護持油鉢，自心隨護，未曾至方，甚難得過，勝妙微細，諸佛所說，言教利劍。當一其心，專精護持，非彼凡人，放逸之事，能入如是，不放逸教。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy.</p>
+<p class="viet">Một thời, Phật ở trong vườn Lộc dã, nơi Tiên nhân trú xứ tại nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Các sắc đẹp thế gian; người có sắc đẹp thế gian có thể khiến cho mọi người tụ tập lại để ngắm nhìn chăng?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy!”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu sắc đẹp thế gian, người có sắc đẹp thế gian, lại có thể múa hát ca nhạc, có càng làm cho mọi người tụ tập lại để xem không?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, có vậy!”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Hoặc có sắc đẹp thế gian, người có sắc đẹp thế gian mà ở một chỗ múa hát, ca nhạc, diễn trò, lại có đám đông tụ tập lại một nơi. Nếu có người không ngu, không si, ham vui, chán khổ, tham sống, sợ chết. Có người khác bảo nó rằng: ‘Người đàn ông kia, ngươi hãy bưng bát dầu đầy này, đi qua giữa người đẹp thế gian và đám đông. Ta sai một kẻ giỏi giết người cầm đao theo sau. Nếu ngươi làm rơi đi một giọt dầu, thì sẽ bị chém chết liền.’ Thế nào, Tỳ-kheo, người bưng bát dầu này có thể không nghĩ đến bát dầu, không nghĩ đến kẻ giết người mà chỉ nhìn xem kỹ nữ và mọi người kia chăng?”</p>
+<p class="viet">Các Tỳ-kheo, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, không thể! Vì sao? Bạch Thế Tôn, vì người này tự thấy ở sau mình có người cầm đao, nên lúc nào cũng nghĩ rằng: ‘Nếu ta làm rơi đi một giọt dầu, thì tên đao phủ kia sẽ chém đầu ta.’ Nên chỉ để hết tâm chú ý vào bát dầu, bước đi chậm rãi giữa mọi người và sắc đẹp thế gian mà không dám liếc ngó quay nhìn.”</p>
+<p class="viet">“Cũng vậy, này các Tỳ-kheo, nếu có Sa-môn và Bà-la-môn nào thân mình ngồi ngay thẳng, tự ổn cố, chuyên nhất tâm mình, không chạy theo âm thanh hình sắc, khéo thu nhiếp tất cả tâm pháp, trụ nơi thân niệm xứ, thì đó là đệ tử của Ta, vâng lời Ta dạy.</p>
+<p class="viet">“Thế nào là Tỳ-kheo thân mình ngồi ngay thẳng, tự ổn cố, chuyên nhất tâm mình, không chạy theo âm thanh hình sắc, khéo thu nhiếp tất cả tâm pháp, trụ nơi thân niệm xứ, Như vậy, này các Tỳ-kheo sống quán niệm thân trên thân, phương tiện tinh cần, chánh trí, chánh niệm, điều phục tham ưu thế gian. Sống quán niệm thọ, tâm, pháp trên pháp, cũng lại như vậy, đó gọi là Tỳ-kheo thân mình ngồi ngay thẳng, tự ổn cố, chuyên nhất tâm mình, không chạy theo âm thanh hình sắc, khéo thu nhiếp tất cả tâm pháp, trụ nơi thân niệm xứ.”</p>
+<p class="viet">Bấy giờ, Thế Tôn nói kệ:</p>
+<p class="viet">Chuyên tâm chánh niệm,</p>
+<p class="viet">Giữ gìn bát dầu;</p>
+<p class="viet">Tự tâm theo giữ,</p>
+<p class="viet">Chưa từng tới đó.</p>
+<p class="viet">Rất khó vượt qua,</p>
+<p class="viet">Vi tế thắng diệu;</p>
+<p class="viet">Những gì Phật dạy,</p>
+<p class="viet">Là lời gươm bén.</p>
+<p class="viet">Cần một lòng mình,</p>
+<p class="viet">Chuyên tinh gìn giữ;</p>
+<p class="viet">Không phải là việc;</p>
+<p class="viet">Buông lung người đời.</p>
+<p class="viet">Như vậy thâm nhập,</p>
+<p class="viet">Giáo không buông lung.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 623 - T99 0174b16–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn hỏi: khi có người đẹp múa hát giữa đám đông, nếu một người phải mang bát dầu đầy đi qua, có kẻ giỏi giết người theo sau, hễ đổ một giọt dầu thì bị giết, người ấy có dám nhìn người đẹp không. Ví dụ này chỉ sự chuyên tâm gìn giữ, buộc niệm nơi thân, như kệ kết: một lòng chuyên tinh, không buông lung.
+
+## 10. SA626 - Kinh Tỳ-kheo Vượt Qua Sanh Tử (<span class="han">比丘</span>)
 
 Đây là một kinh lược: bản Hán và bản Việt chỉ ghi phần khác với kinh trước (SA625, kinh Bà-hê-ca, đã có bài riêng trên site).
 
@@ -84,7 +263,7 @@ Kinh ngắn nhất nhóm nhưng nêu đích đến: bốn quả Thánh từ Tu-�
 
 Phần khác duy nhất là câu kết "vượt qua sanh tử". Bài không điền thêm nội dung mà kinh không ghi.
 
-## 4. SA627 - Kinh A-na-luật (<span class="han">阿那律</span>)
+## 11. SA627 - Kinh A-na-luật (<span class="han">阿那律</span>)
 
 <div class="kinh"><div class="kinh-head">A-na-luật hỏi về người còn đang học - SA 627 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿那律陀詣佛所，稽首禮足，退坐一面，白佛言：「世尊！若有比丘住於學地，未得上進安隱涅槃，而方便求，是聖弟子當云何於正法、律修習多修習，得盡諸漏，乃至自知不受後有？」佛告阿那律：「若聖弟子住於學地，未得上進安隱涅槃，而方便求，彼於爾時，當內身身觀念住，精勤方便，正智正念，調伏世間貪憂。如是受、心、法法觀念住，精勤方便，正智正念，調伏世間貪憂。如是聖弟子多修習已，得盡諸漏，乃至自知不受後有。」爾時，尊者阿那律陀聞佛所說，歡喜隨喜，作禮而去。</p>
@@ -100,7 +279,7 @@ Phần khác duy nhất là câu kết "vượt qua sanh tử". Bài không đi�
 
 Câu hỏi của A-na-luật là câu của người đang tu giữa chừng: chưa tiến lên được thì làm gì? Phật không đưa pháp mới, chỉ dạy an trú bốn niệm xứ cho tới khi lậu tận.
 
-## 5. SA628 - Kinh Thánh Giới (<span class="han">優陀夷</span>)
+## 12. SA628 - Kinh Thánh Giới (<span class="han">優陀夷</span>)
 
 <div class="kinh"><div class="kinh-head">Ưu-đà-di hỏi A-nan về Thánh giới - SA 628 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。時，尊者優陀夷、尊者阿難陀亦住巴連弗邑鷄林精舍。爾時，尊者優陀夷詣尊者阿難所，共相問訊慰勞已，退坐一面，語尊者阿難：「如來、應供、等正覺所知所見，為諸比丘說聖戒，令不斷、不缺、不擇、不離、不戒取，善究竟、善持，智者所歎、所不憎惡。何故如來、應、等正覺所見，為諸比丘說聖戒，不斷、不缺，乃至智者所歎、所不憎惡？」尊者阿難語優陀夷：「為修四念處故。何等為四？謂身身觀念住，受、心、法法觀念住。」時，二正士共論議已，各還本處。</p>
@@ -115,7 +294,7 @@ Câu hỏi của A-na-luật là câu của người đang tu giữa chừng: ch
 
 A-nan trả lời: Phật dạy Thánh giới không đứt, không khuyết là "vì để tu tập bốn niệm xứ". Giới ở đây không phải mục đích tự thân mà là điều kiện cho tâm an trú.
 
-## 6. SA629 - Kinh Bất Thoái Chuyển (<span class="han">行</span>)
+## 13. SA629 - Kinh Bất Thoái Chuyển (<span class="han">行</span>)
 
 Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan ở tinh xá Kê Lâm, cùng một khuôn, chỉ đổi mục tiêu.
 
@@ -131,7 +310,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <span class="kinh-cite">SA 629 - T99 0175b25–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa629/vi/tue_sy-thang" target="_blank" rel="noopener">sa629/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA630 - Kinh Thanh Tịnh (<span class="han">行</span>)
+## 14. SA630 - Kinh Thanh Tịnh (<span class="han">行</span>)
 
 <div class="kinh"><div class="kinh-head">Khiến chúng sanh thanh tịnh, sáng chói - SA 630 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。爾時，尊者阿難、尊者跋陀羅亦在彼住。時，尊者跋陀羅問尊者阿難：「頗有法修習多修習，令不淨眾生而得清淨，轉增光澤耶？」尊者阿難語尊者跋陀羅：「有法修習多修習，能令不淨眾生而得清淨，轉增光澤，謂四念處。身身觀念住，受、心、法法觀念住。」時，二正士共論議已，各還本處。</p>
@@ -145,7 +324,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <span class="kinh-cite">SA 630 - T99 0175c04–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa630/vi/tue_sy-thang" target="_blank" rel="noopener">sa630/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA631 - Kinh Độ Bỉ Ngạn (<span class="han">行</span>)
+## 15. SA631 - Kinh Độ Bỉ Ngạn (<span class="han">行</span>)
 
 <div class="kinh"><div class="kinh-head">Qua bờ bên kia - SA 631 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。爾時，尊者阿難、尊者跋陀羅亦在彼住。時，尊者跋陀羅問尊者阿難：「頗有法修習多修習，能令未度彼岸眾生得度彼岸？」尊者阿難語尊者跋陀羅：「有法修習多修習，能令未度彼岸眾生得度彼岸，謂四念處。何等為四？謂身身觀念住，受、心、法法觀念住。」時，二正士共論議已，各還本處。</p>
@@ -159,7 +338,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <span class="kinh-cite">SA 631 - T99 0175c12–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa631/vi/tue_sy-thang" target="_blank" rel="noopener">sa631/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA632 - Kinh A-la-hán (<span class="han">行</span>)
+## 16. SA632 - Kinh A-la-hán (<span class="han">行</span>)
 
 <div class="kinh"><div class="kinh-head">Đắc quả A-la-hán - SA 632 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。爾時，尊者阿難、尊者跋陀羅亦在彼住。尊者跋陀羅問尊者阿難：「頗有法修習多修習，得阿羅漢？」尊者阿難語尊者跋陀羅：「有法修習多修習，而得阿羅漢，謂四念處。何等為四？謂身身觀念住，受、心、法法觀念住。」時，二正士共論議已，各還本處。</p>
@@ -175,7 +354,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 
 Bốn câu hỏi (không thoái chuyển, thanh tịnh, qua bờ, A-la-hán) đều nhận một câu trả lời: bốn niệm xứ. Khuôn lặp giúp người nghe nhớ rằng một pháp tu có thể mang nhiều lợi ích.
 
-## 10. SA633 - Kinh Tất Cả Pháp (<span class="han">一切法</span>)
+## 17. SA633 - Kinh Tất Cả Pháp (<span class="han">一切法</span>)
 
 <div class="kinh"><div class="kinh-head">Tất cả pháp là bốn niệm xứ - SA 633 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。爾時，世尊告諸比丘：「所說一切法，一切法者，謂四念處，是名正說。何等為四？謂身身觀念住，受、心、法法觀念住。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -189,7 +368,7 @@ Bốn câu hỏi (không thoái chuyển, thanh tịnh, qua bờ, A-la-hán) đ�
 
 Câu "tất cả pháp là bốn niệm xứ" không có nghĩa ngoài bốn niệm xứ không có gì; ý là mọi điều cần thấy để giải thoát đều nằm trong bốn chỗ quán: thân, thọ, tâm, pháp.
 
-## 11. SA634 - Kinh Hiền Thánh (<span class="han">賢聖</span>)
+## 18. SA634 - Kinh Hiền Thánh (<span class="han">賢聖</span>)
 
 <div class="kinh"><div class="kinh-head">Hiền thánh xuất ly - SA 634 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。爾時，世尊告諸比丘：「若比丘於四念處修習多修習，名賢聖出離。何等為四？謂身身觀念住，受、心、法法觀念住。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如出離，如是正盡苦、究竟苦邊、得大果、得大福利、得甘露法、究竟甘露、甘露法作證，如上廣說。</p>
@@ -204,7 +383,7 @@ Câu "tất cả pháp là bốn niệm xứ" không có nghĩa ngoài bốn ni�
 
 Phần lược cuối kinh mở rộng: cũng vậy là hết khổ, giải thoát khổ, được quả lớn, được pháp cam lộ.
 
-## 12. SA635 - Kinh Sáng Chói (<span class="han">光澤</span>)
+## 19. SA635 - Kinh Sáng Chói (<span class="han">光澤</span>)
 
 <div class="kinh"><div class="kinh-head">Thanh tịnh rồi càng sáng chói - SA 635 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住巴連弗邑鷄林精舍。爾時，世尊告諸比丘：「若比丘於四念處修習多修習，未淨眾生令得清淨，已淨眾生令增光澤。何等為四？謂身身觀念住，受、心、法法觀念住。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如淨眾生，如是未度彼岸者令度、得阿羅漢、得辟支佛、得阿耨多羅三藐三菩提，亦如上說。</p>
@@ -219,7 +398,7 @@ Phần lược cuối kinh mở rộng: cũng vậy là hết khổ, giải tho�
 
 Phần lược cuối kinh nối tiếp: qua bờ bên kia, đắc A-la-hán, đắc Bích-chi-phật, đắc Vô thượng Bồ-đề, cũng nói như trên.
 
-## 13. SA636 - Kinh Tỳ-kheo Tu Bốn Niệm Xứ (<span class="han">比丘</span>)
+## 20. SA636 - Kinh Tỳ-kheo Tu Bốn Niệm Xứ (<span class="han">比丘</span>)
 
 Kinh dài nhất nhóm đặt bốn niệm xứ vào trọn con đường: Như Lai ra đời, người nghe pháp sanh tín tâm, xuất gia, giữ giới, phòng hộ sáu căn, chánh niệm tỉnh giác trong mọi oai nghi, ngồi nơi vắng bỏ năm triền cái, rồi an trú quán thân, thọ, tâm, pháp.
 
@@ -238,7 +417,7 @@ Kinh dài nhất nhóm đặt bốn niệm xứ vào trọn con đường: Như 
 
 Thứ tự này đáng nhớ: niệm xứ không đứng một mình. Trước đó là giới và phòng hộ các căn; ngay trước đó là bỏ năm triền cái (tham dục, sân nhuế, thùy miên, trạo hối, nghi) vốn "làm tâm suy yếu, tuệ bạc nhược".
 
-## 14. SA637 - Kinh Ba-la-đề-mộc-xoa (<span class="han">波羅提木叉</span>)
+## 21. SA637 - Kinh Ba-la-đề-mộc-xoa (<span class="han">波羅提木叉</span>)
 
 <div class="kinh"><div class="kinh-head">Giới bổn Ba-la-đề-mộc-xoa như chim có hai cánh - SA 637 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修四念處……」如上廣說。差別者，乃至「如是出家已，住於靜處，攝受波羅提木叉律儀，行處具足，於細微罪生大怖畏，受持學戒，離殺、斷殺、不樂殺生，乃至一切業跡如前說，衣鉢隨身，如鳥兩翼。如是學戒成就，修四念處。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa188", "sa189", "sa192", "sa193", "sa196", "sa201", "sa203", "sau-can", "vo-thuong", "giai-thoat", "vo-minh", "chanh-kien", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 188, 189, 192, 193, 196, 201, 203"
-uids: ["sa188", "sa189", "sa192", "sa193", "sa196", "sa201", "sa203"]
+uids: ["sa188", "sa189", "sa192", "sa193", "sa196", "sa198", "sa199", "sa200", "sa201", "sa203"]
 heroImage: "/images/posts/sa188-203-hero-v1.webp"
 heroAlt: "Sáu ô cửa sổ gỗ cũ mở ra khu vườn sáng sớm có sương, không có người - Quán sáu căn vô thường, lìa dục để tâm giải thoát, Tạp A-hàm 188-203"
 faq:
@@ -98,7 +98,98 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 196 - T99 0050a25–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa196/vi/tue_sy-thang" target="_blank" rel="noopener">sa196/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA201 - Kinh Lậu Tận (<span class="han">比丘盡一切結</span>)
+## 6. SA198 - La-hầu-la hỏi về ngã mạn kết sử (1)
+
+<div class="kinh"><div class="kinh-head">La-hầu-la hỏi về ngã mạn kết sử (1) - SA 198 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城耆闍崛山。爾時，尊者羅睺羅往詣佛所，稽首佛足，退住一面，白佛言：「世尊！云何知、云何見我內識身及外一切相，令我、我所、我慢使繫著不生？」爾時，世尊告羅睺羅：「善哉！羅睺羅！能問如來甚深之義。」佛告羅睺羅：「眼若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、非異我、不相在如實知。耳、鼻、舌、身、意亦復如是。「羅睺羅！作如是知、如是見我此識身及外一切相，令我、我所、我慢使繫著不生。羅睺羅！如是我、我所、我慢使繫著不生者。羅睺羅！是名斷愛濁見，正無間等，究竟苦邊。」佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。如內入處，如是外入處，色、聲、香、味、觸、法，眼識，耳、鼻、舌、身、意識，眼觸，耳、鼻、舌、身、意觸，眼觸生受，耳、鼻、舌、身、意觸生受，眼觸生想，耳、鼻、舌、身、意觸生想，眼觸生思，耳、鼻、舌、身、意觸生思，眼觸生愛，耳、鼻、舌、身、意觸生愛，亦如上說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trên núi Kỳ-xà-quật, thành Vương xá.</p>
+<p class="viet">Bấy giờ Tôn giả La-hầu-la đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Biết như thế nào, thấy như thế nào, để nơi nội thức thân của con cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử?”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn bảo La-hầu-la:</p>
+<p class="viet">“Lành thay, La-hầu-la! Ông đã có thể hỏi Như Lai về ý nghĩa sâu xa này.”</p>
+<p class="viet">Phật bảo La-hầu-la tiếp:</p>
+<p class="viet">“Mắt hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chẳng phải ngã, chẳng phải khác ngã, chẳng phải ở trong nhau, hãy biết như thật như vậy. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
+<p class="viet">“Này La-hầu-la, biết như vậy, thấy như vậy thì nơi nội thức thân của ta cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử.</p>
+<p class="viet">“Này La-hầu-la, như vậy, ngã, ngã sở, ngã mạn kết sử không sanh, thì này La-hầu-la, đó gọi là đoạn trừ kiến chấp ái trược, đắc chánh vô gián đẳng, cứu cánh biên tế của khổ.”</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng như nói về “nội nhập xứ,” cũng vậy, “ngoại nhập xứ: sắc, thanh, hương, vị, xúc, pháp; nhãn thức, nhĩ, tỷ, thiệt, thân, ý thức; nhãn xúc, nhĩ, tỷ, thiệt, thân, ý xúc; thọ phát sanh bởi nhãn xúc, thọ phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc; tưởng phát sanh bởi nhãn xúc, tưởng phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc; tư phát sanh bởi nhãn xúc, tư phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc; ái phát sanh bởi nhãn xúc, ái phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc” đều nói như trên.</p>
+<span class="kinh-cite">SA 198 - T99 0050c08–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả La-hầu-la hỏi biết thế nào, thấy thế nào để nơi thức thân này và mọi tướng bên ngoài không sanh ngã, ngã sở, ngã mạn kết sử. Đức Phật dạy quán các nhập, xúc, thọ, tưởng, tư, ái phát sanh bởi sáu xúc đều chẳng phải ngã, chẳng khác ngã, không ở trong nhau.
+
+## 7. SA199 - La-hầu-la hỏi về ngã mạn kết sử (2)
+
+<div class="kinh"><div class="kinh-head">La-hầu-la hỏi về ngã mạn kết sử (2) - SA 199 1-15</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告羅睺羅：「云何知、云何見，於此識身及外一切相，無有我、我所、我慢使繫著？」羅睺羅白佛言：「世尊是法根、法眼、法依。善哉！世尊！當為諸比丘廣說此義，諸比丘聞已，當受奉行。」佛告羅睺羅：「善哉！諦聽，當為汝說。諸所有眼，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、非異我、不相在如實正觀。羅睺羅！耳、鼻、舌、身意亦復如是。「羅睺羅！如是知、如是見我此識身及外一切相，我、我所、我慢使繫著不生。羅睺羅！如是比丘越於二，離諸相，寂滅解脫。羅睺羅！如是比丘斷諸愛欲，轉去諸結，究竟苦邊。」佛說此經已，羅睺羅聞佛所說，歡喜奉行。如內入，如是外入，乃至意觸因緣生受，亦如是廣說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo La-hầu-la:</p>
+<p class="viet">“Biết như thế nào, thấy như thế nào, để nơi nội thức thân này cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử?”</p>
+<p class="viet">La-hầu-la bạch Phật:</p>
+<p class="viet">“Thế Tôn là căn bản của pháp, là con mắt của pháp, là sở y của pháp. Lành thay, Thế Tôn! Xin vì các Tỳ-kheo mà dạy đầy đủ nghĩa này. Các Tỳ-kheo sau khi nghe xong sẽ vâng lời thực hành.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Lành thay! Hãy lắng nghe cho kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Những gì thuộc về mắt, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau, hãy quán sát chân chánh như vậy.</p>
+<p class="viet">“Này La-hầu-la, đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
+<p class="viet">“Này La-hầu-la, biết như vậy, thấy như vậy, nơi nội thức thân này cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử.”</p>
+<p class="viet">“Này La-hầu-la, Tỳ-kheo như vậy vượt cả hai, xa lìa các tướng, tịch diệt, giải thoát.</p>
+<p class="viet">“Này La-hầu-la, Tỳ-kheo như vậy đoạn trừ các ái dục, chuyển kết sử, cứu cánh biên tế khổ.”</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng như nói về “nội nhập,” cũng vậy, “ngoại nhập,” cho đến “ái phát sanh bởi nhân duyên là ý xúc,” cũng nói chi tiết như vậy.</p>
+<span class="kinh-cite">SA 199 - T99 0050c28–0051a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Lần này chính Thế Tôn nêu câu hỏi cho La-hầu-la, và La-hầu-la thưa Thế Tôn là căn bản của pháp, xin Ngài giảng nói. Nội dung giảng dạy được trình bày tương tự kinh trước, áp dụng cho nội nhập, ngoại nhập, cho đến ái phát sanh bởi nhân duyên là ý xúc.
+
+## 8. SA200 - La-hầu-la thành A-la-hán
+
+<div class="kinh"><div class="kinh-head">La-hầu-la thành A-la-hán - SA 200 1-37</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者羅睺羅往詣佛所，稽首佛足，退坐一面，白佛言：「善哉！世尊！為我說法，我聞法已，獨一靜處，專精思惟，不放逸住；獨一靜處，專精思惟，不放逸住已，如是思惟：『所以族姓子剃除鬚髮，正信非家，出家學道，修持梵行，見法自知作證：「我生已盡，梵行已立，所作已作，自知不受後有。」』」爾時，世尊觀察羅睺羅心，解脫慧未熟，未堪任受增上法。問羅睺羅言：「汝以授人五受陰未？」羅睺羅白佛：「未也。世尊！」佛告羅睺羅：「汝當為人演說五受陰。」爾時，羅睺羅受佛教已，於異時為人演說五受陰，說已，還詣佛所，稽首佛足，退住一面，白佛言：「世尊！我已為人說五受陰，唯願世尊為我說法，我聞法已，獨一靜處，專精思惟，不放逸住，乃至自知不受後有。」爾時，世尊復觀察羅睺羅心，解脫智未熟，不堪任受增上法。問羅睺羅言：「汝為人說六入處未？」羅睺羅白佛：「未也。世尊！」佛告羅睺羅：「汝當為人演說六入處。」爾時，羅睺羅於異時為人演說六入處，說六入處已，來詣佛所，稽首禮足，退住一面，白佛言：「世尊！我已為人演說六入處，唯願世尊為我說法，我聞法已，當獨一靜處，專精思惟，不放逸住，乃至自知不受後有。」爾時，世尊觀察羅睺羅心，解脫智未熟，不堪任受增上法。問羅睺羅言：「汝已為人說尼陀那法未？」羅睺羅白佛言：「未也。世尊！」佛告羅睺羅：「汝當為人演說尼陀那法。」爾時，羅睺羅於異時為人廣說尼陀那法已，來詣佛所，稽首禮足，退住一面，白佛言：「世尊！為我說法，我聞法已，獨一靜處，專精思惟，不放逸住，乃至自知不受後有。」爾時，世尊復觀察羅睺羅心，解脫智未熟……廣說乃至告羅睺羅言：「汝當於上所說諸法，獨於一靜處，專精思惟，觀察其義。」爾時，羅睺羅受佛教勅，如上所聞法、所說法思惟稱量，觀察其義，作是念：「此諸法一切皆順趣涅槃、流注涅槃、後住涅槃。」爾時，羅睺羅往詣佛所，稽首禮足，退住一面，白佛言：「世尊！我已於如上所聞法、所說法獨一靜處，思惟稱量，觀察其義，知此諸法皆順趣涅槃、流注涅槃、後住涅槃。」爾時，世尊觀察羅睺羅心，解脫智熟，堪任受增上法。告羅睺羅言：「羅睺羅！一切無常。何等法無常？謂眼無常，若色、眼識、眼觸……」如上無常廣說。爾時，羅睺羅聞佛所說，歡喜隨喜，禮佛而退。爾時，羅睺羅受佛教已，獨一靜處，專精思惟，不放逸住：「所以族姓子剃除鬚髮，著袈裟衣，正信非家，出家學道，純修梵行，乃至見法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」成阿羅漢，心善解脫。佛說此經已，羅睺羅聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả La-hầu-la đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Lành thay, Thế Tôn! Xin vì con mà nói pháp. Sau khi con nghe pháp, một mình con ở nơi thanh vắng, chuyên tinh tư duy, không buông lung. Sau khi sống một mình ở nơi thanh vắng, chuyên tinh tư duy, sống không buông lung, con sẽ tư duy về mục đích mà một thiện gia nam tử cạo bỏ râu tóc, chánh tín xuất gia học đạo, sống không gia đình, tu trì phạm hạnh, ngay trong đời này, tự tri tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn xét thấy tâm của La-hầu-la tuệ giải thoát chưa thuần thục, chưa có thể nhận lãnh pháp tăng thượng được, nên hỏi La-hầu-la:</p>
+<p class="viet">“Ngươi đã từng truyền dạy năm thọ ấm cho người chưa?”</p>
+<p class="viet">La-hầu-la bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, chưa.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Ngươi nên vì người khác mà diễn nói năm thọ ấm.”</p>
+<p class="viet">Khi La-hầu-la nghe lời dạy của Phật rồi, sau đó vì người khác diễn nói về năm thọ ấm. Nói xong trở lại chỗ Phật, đảnh lễ dưới chân Phật, rồi đứng lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn con đã vì người khác nói về năm thọ ấm rồi, xin Thế Tôn vì con mà nói pháp. Sau khi con nghe pháp xong rồi sẽ ở một mình chuyên tinh suy nghĩ, sống không buông lung và… cho đến ‘tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn lại xét thấy tâm của La-hầu-la Tuệ giải thoát chưa thuần thục, chưa có thể nhận lãnh pháp tăng thượng được, nên hỏi La-hầu-la:</p>
+<p class="viet">“Ngươi đã vì người khác nói về sáu nhập xứ chưa?”</p>
+<p class="viet">La-hầu-la bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, chưa.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Ngươi nên vì người khác diễn nói về sáu nhập xứ.”</p>
+<p class="viet">Rồi, vào một lúc khác, La-hầu-la lại diễn nói sáu nhập xứ cho người khác nghe. Sau khi nói sáu nhập xứ xong, đi đến chỗ Đức Phật, đảnh lễ dưới chân, rồi đứng lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con đã vì người khác mà diễn nói sáu nhập xứ rồi. Xin Đức Thế Tôn vì con mà nói pháp. Sau khi con nghe pháp xong sẽ ở một mình nơi vắng vẻ, chuyên tinh suy nghĩ, sống không buông lung, … cho đến ‘tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn xét thấy tâm của La-hầu-la tuệ giải thoát chưa thuần thục, chưa có thể nhận lãnh pháp tăng thượng được, nên hỏi La-hầu-la:</p>
+<p class="viet">“Ngươi đã vì người khác nói pháp Ni-đà-na chưa?”</p>
+<p class="viet">La-hầu-la bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, chưa.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Ngươi nên vì người khác mà diễn nói pháp Ni-đà-na đi.”</p>
+<p class="viet">Rồi, vào môt lúc khác, La-hầu-la lại vì người khác nói đầy đủ pháp Ni-đà-na xong, đi đến chỗ Phật, đảnh lễ dưới chân, rồi đứng lui sang một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn vì con mà nói pháp, sau khi con nghe pháp xong, sẽ ở một mình nơi chỗ vắng chuyên tinh suy nghĩ, sống không buông lung, … cho đến ‘tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn xét thấy tâm của La-hầu-la tuệ giải thoát vẫn chưa thuần thục, … cho đến bảo La-hầu-la:</p>
+<p class="viet">“Ngươi nên đối với những pháp đã nói ở trên, ở một mình nơi vắng vẻ chuyên tinh suy nghĩ, mà quán sát nghĩa lý của chúng.”</p>
+<p class="viet">Bấy giờ, La-hầu-la vâng lời Phật dạy, như pháp đã nói, như pháp đã được nghe, suy nghĩ cân nhắc, quán sát nghĩa lý của chúng, tự nghĩ: “Các pháp này, tất cả đều thuận hướng Niết-bàn, lưu nhập Niết-bàn, cuối cùng an trụ Niết-bàn.</p>
+<p class="viet">Rồi, một lúc khác, La-hầu-la đi đến chỗ Đức Phật, đảnh lễ dưới chân, rồi lui đứng sang một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, đối với pháp đã được nói, pháp con đã được nghe như trên, con đã ở một mình nơi vắng vẻ, tư duy cân nhắc và quán sát nghĩa lý của chúng, thì biết những pháp này tất cả đều thuận hướng Niết-bàn, lưu nhập Niết-bàn, cuối cùng an trụ Niết-bàn.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn xét thấy tâm của La-hầu-la tuệ giải thoát đã được thuần thục, có thể nhận lãnh được pháp tăng thượng, nên bảo La-hầu-la:</p>
+<p class="viet">“Tất cả đều vô thường. Những pháp nào là vô thường? Mắt là vô thường. Sắc, nhãn thức, nhãn xúc v.v… đều vô thường (chi tiết như các kinh trước).”</p>
+<p class="viet">Tôn giả La-hầu-la sau khi nghe những gì Phật nói, hoan hỷ, làm lễ mà lui.</p>
+<p class="viet">Sau khi La-hầu-la đã vâng theo lời Phật dạy rồi, một mình ở nơi vắng vẻ, sống không buông lung, chuyên tinh tư duy về mục đích mà một thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo, sống không gia đình, chuyên tu phạm hạnh cho đến… ngay trong đời này, tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Thành bậc A-la-hán, tâm khéo giải thoát.</p>
+<p class="viet">Phật nói kinh này xong, La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 200 - T99 0051a16–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+La-hầu-la xin pháp để một mình nơi thanh vắng chuyên tinh tư duy. Thế Tôn dạy pháp, La-hầu-la y theo tu tập, biết những gì cần làm đã làm xong, thành bậc A-la-hán, tâm khéo giải thoát.
+
+## 9. SA201 - Kinh Lậu Tận (<span class="han">比丘盡一切結</span>)
 
 <div class="kinh"><div class="kinh-head">Biết thế nào để chứng lậu tận - SA 201 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有異比丘來詣佛所，稽首佛足，退住一面，白佛言：「世尊！云何知、云何見，次第疾得漏盡？」爾時，世尊告彼比丘：「當正觀無常。何等法無常？謂眼無常，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，當觀無常。耳、鼻、舌、身、意當觀無常。若法、意識、意觸、意觸因緣生受，若苦、若樂、不苦不樂，彼亦無常。比丘！如是知、如是見，次第盡有漏。」時，彼比丘聞佛所說，歡喜作禮而去。如是，比丘所說經。若差別者：「云何知、云何見，次第盡一切結，斷一切縛、斷一切使、斷一切上煩惱、斷一切結、斷諸流、斷諸軛、斷諸取、斷諸觸、斷諸蓋、斷諸纏、斷諸垢、斷諸愛、斷諸意、斷邪見生正見、斷無明生明。比丘！如是觀眼無常，乃至如是知、如是見，次第無明斷，明生。」時，彼比丘聞佛所說歡喜，歡喜已，作禮而去。</p>
@@ -115,7 +206,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 201 - T99 0051c12–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa201/vi/tue_sy-thang" target="_blank" rel="noopener">sa201/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA203 - Kinh Năng Đoạn Nhất Pháp (<span class="han">能斷一切法</span>)
+## 10. SA203 - Kinh Năng Đoạn Nhất Pháp (<span class="han">能斷一切法</span>)
 
 <div class="kinh"><div class="kinh-head">Đoạn trừ một pháp là vô minh - SA 203 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「若有比丘能斷一法者，則得正智，能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』」諸比丘白佛言：「世尊是法根、法眼、法依。」唯願演說，諸比丘聞已，當受奉行。佛告諸比丘：「諦聽，善思，當為汝說。諸比丘！云何一法斷故，乃至不受後有？所謂無明，離欲明生，得正智，能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，有異比丘從坐起，整衣服，偏袒右肩，為佛作禮，右膝著地，合掌白佛言：「世尊！云何知、云何見無明，離欲明生？」佛告比丘：「當正觀察眼無常，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦正觀無常。耳、鼻、舌、身、意亦復如是。比丘！如是知、如是見無明，離欲明生。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

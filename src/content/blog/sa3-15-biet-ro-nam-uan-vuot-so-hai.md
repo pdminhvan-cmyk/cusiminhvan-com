@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa3", "sa4", "sa5", "sa6", "sa11", "sa15", "ngu-uan", "vo-thuong", "giai-thoat", "ly-duc", "tuy-mien", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 3, 4, 5, 6, 11, 15"
-uids: ["sa3", "sa4", "sa5", "sa6", "sa11", "sa15"]
+uids: ["sa3", "sa4", "sa5", "sa6", "sa11", "sa13", "sa14", "sa15"]
 heroImage: "/images/posts/sa3-15-hero-v1.webp"
 heroAlt: "Năm hòn sỏi nhẵn xếp hàng trên mặt đá ướt bên dòng suối buổi sáng, không có người - Biết rõ năm uẩn thì vượt qua sợ hãi sanh, già, bệnh, chết, Tạp A-hàm 3-15"
 faq:
@@ -114,7 +114,52 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 <span class="kinh-cite">SA 11 - T99 0002a22–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa11/vi/tue_sy-thang" target="_blank" rel="noopener">sa11/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA15 - Kinh Sử (<span class="han">使</span>)
+## 6. SA13 - Vị ngọt của năm uẩn (1)
+
+<div class="kinh"><div class="kinh-head">Vị ngọt của năm uẩn (1) - SA 13 1-11</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若眾生於色不味者，則不染於色；以眾生於色味故，則有染著。如是眾生於受、想、行、識不味者，彼眾生則不染於識；以眾生味受、想、行、識故，彼眾生染著於識。「諸比丘！若色於眾生不為患者，彼諸眾生不應厭色，以色為眾生患故，彼諸眾生則厭於色。如是受、想、行、識不為患者，彼諸眾生不應厭識；以受、想、行、識為眾生患故，彼諸眾生則厭於識。「諸比丘！若色於眾生無出離者，彼諸眾生不應出離於色；以色於眾生有出離故，彼諸眾生出離於色。如是受、想、行、識於眾生無出離者，彼諸眾生不應出離於識。以受、想、行、識於眾生有出離故，彼諸眾生出離於識。「諸比丘！若我於此五受陰不如實知味是味、患是患、離是離者，我於諸天、若魔、若梵、沙門、婆羅門、天、人眾中，不脫、不出、不離，永住顛倒，亦不能自證得阿耨多羅三藐三菩提。「諸比丘！我以如實知此五受陰味是味、患是患、離是離故，我於諸天、若魔、若梵、沙門、婆羅門、天、人眾中，自證得脫、得出、得離、得解脫結縛，永不住顛倒，亦能自證得阿耨多羅三藐三菩提。」時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu chúng sanh nào không nếm vị ngọt của sắc thì sẽ không nhiễm đắm sắc. Vì chúng sanh nếm vị ngọt của sắc cho nên bị đắm trước.</p>
+<p class="viet">“Cũng vậy, chúng sanh nào không nếm vị ngọt của thọ, tưởng, hành, thức thì chúng sanh ấy không bị đắm nhiễm thức. Vì chúng sanh nếm vị ngọt của thọ, tưởng, hành, thức cho nên chúng sanh ấy bị nhiễm trước vào thức.</p>
+<p class="viet">“Này các Tỳ-kheo, nếu sắc đối với chúng sanh không phải là sự tai hại, thì chúng sanh ấy không nên nhàm chán sắc. Vì sắc là mối hại của chúng sanh cho nên những chúng sanh ấy nhàm chán sắc.</p>
+<p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức nếu không phải là mối hại thì chúng sanh ấy không nên nhàm chán thức. Vì thọ, tưởng, hành, thức là mối hại của chúng sanh, cho nên những chúng sanh ấy nhàm chán thức.</p>
+<p class="viet">“Này các Tỳ-kheo, nếu sắc đối với chúng sanh mà không có sự xuất ly, thì những chúng sanh ấy không nên thoát ly sắc. Vì sắc đối với chúng sanh có sự xuất ly, cho nên những chúng sanh ấy thoát ly sắc.</p>
+<p class="viet">“Cũng vậy, nếu thọ, tưởng, hành, thức đối với chúng sanh không có sự xuất ly, thì những chúng sanh ấy không nên thoát ly thức. Vì thọ, tưởng, hành, thức đối với chúng sanh có sự xuất ly, cho nên những chúng sanh ấy thoát ly thức.</p>
+<p class="viet">“Này các Tỳ-kheo, nếu Ta đối với năm thọ ấm này mà không biết một cách như thạât vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, thì Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã không thể tự chứng, không được thoát, không vượt ra, không xa lìa, vĩnh viễn an trú trong sự điên đảo, cũng không thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">“Này các Tỳ-kheo, vì Ta đã biết năm thọ ấm này một cách như thật rằng vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, nên Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã có thể tự chứng, đã thoát, đã vượt ra, đã xa lìa, vĩnh viễn không an trú trong sự điên đảo, cũng có thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 13 - T99 0002b16–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn dạy: nếu năm uẩn không có vị ngọt thì chúng sanh không nhiễm đắm; không có tai hoạn thì không nhàm chán; không có xuất ly thì không thể ra khỏi. Biết như thật vị ngọt, tai hoạn và xuất ly của năm uẩn thì vượt khỏi điên đảo, chứng Vô thượng Chánh đẳng Chánh giác.
+
+## 7. SA14 - Vị ngọt của năm uẩn (2)
+
+<div class="kinh"><div class="kinh-head">Vị ngọt của năm uẩn (2) - SA 14 1-16</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我昔於色味有求有行，若於色味隨順覺，則於色味以智慧如實見。如是於受、想、行、識味有求有行，若於受、想、行、識味隨順覺，則於識味以智慧如實見。「諸比丘！我於色患有求有行，若於色患隨順覺，則於色患以智慧如實見；如是受、想、行、識患有求有行，若於識患隨順覺，則於識患以智慧如實見。「諸比丘！我於色離有求有行，若於色離隨順覺，則於色離以智慧如實見；如是受、想、行、識離有求有行，若於受、想、行、識離隨順覺，則於受、想、行、識離以智慧如實見。「諸比丘！我於五受陰不如實知味是味、患是患、離是離者，我於諸天、若魔、若梵、沙門、婆羅門、天、人眾中，不脫、不離、不出，永住顛倒，不能自證得阿耨多羅三藐三菩提。「諸比丘！我以如實知五受陰味是味、患是患、離是離，我於諸天人、若魔、若梵、沙門、婆羅門、天、人眾中，以脫、以離、以出，永不住顛倒，能自證得阿耨多羅三藐三菩提。」時，諸比丘聞佛所說，歡喜奉行。過去四種說厭離及解脫二種說因緣味亦復二種</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Trước kia Ta đã từng đi tìm kiếm vị ngọt của sắc. Nếu khi cảm giác tùy thuận vị ngọt của sắc, thì đối với vị ngọt của sắc Ta dùng trí tuệ thấy rõ như thật.</p>
+<p class="viet">“Cũng vậy, Ta đã từng đi tìm kiếm vị ngọt của thọ, tưởng, hành, thức. Nếu khi cảm giác tùy thuận thọ, tưởng, hành, thức, thì đối với vị ngọt của thức Ta dùng trí tuệ thấy rõ như thật.</p>
+<p class="viet">“Này các Tỳ-kheo, Ta đã từng đi tìm kiếm sự tai hại của sắc. Nếu khi cảm giác tùy thuận sự tai hại của sắc, thì đối với sự tai hại của sắc Ta dùng trí tuệ để thấy rõ như thật.</p>
+<p class="viet">“Cũng vậy, Ta đã từng đi tìm kiếm sự tai hại của thọ, tưởng, hành, thức. Nếu khi cảm giác tùy thuận sự tai hại của thức, thì đối với sự tai hại của thức Ta dùng trí tuệ để thấy rõ như thật.</p>
+<p class="viet">“Này các Tỳ-kheo, Ta đã từng đi tìm cầu sự xuất ly sắc. Nếu khi cảm giác tùy thuận sắc, thì đối với sự xuất ly sắc Ta dùng trí tuệ để thấy rõ như thật.</p>
+<p class="viet">“Cũng vậy, Ta đã từng đi tìm cầu sự xuất ly thọ, tưởng, hành, thức. Nếu khi cảm giác tùy thuận sự xuất ly thọ, tưởng, hành, thức thì đối với sự xuất ly thọ, tưởng, hành, thức Ta dùng trí tuệ để biết rõ như thật.</p>
+<p class="viet">“Này các Tỳ-kheo, nếu Ta đối với năm thọ ấm này mà không biết một cách như thạât vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, thì Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã không thể tự chứng, không được thoát, không vượt ra, không xa lìa, vĩnh viễn an trú trong sự điên đảo, cũng không thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">“Này các Tỳ-kheo, vì Ta đã biết năm thọ ấm này một cách như thật rằng vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, nên Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã có thể tự chứng, đã thoát, đã vượt ra, đã xa lìa, vĩnh viễn không an trú trong sự điên đảo, cũng có thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Bài kệ tóm tắt:</p>
+<p class="viet">Quá khứ nói bốn kinh</p>
+<p class="viet">Yểm ly và giải thoát</p>
+<p class="viet">Nói hai kinh nhân duyên</p>
+<p class="viet">Vị ngọt cũng hai kinh.</p>
+<span class="kinh-cite">SA 14 - T99 0002c12–0003a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn kể trước kia Ngài từng đi tìm vị ngọt, tai hoạn và sự xuất ly của sắc, thọ, tưởng, hành, thức, và dùng trí tuệ thấy rõ như thật từng điều. Chính nhờ thấy như vậy mà Ngài tự chứng Vô thượng Chánh đẳng Chánh giác. Kinh kết bằng kệ tóm tắt các kinh trong phẩm.
+
+## 8. SA15 - Kinh Sử (<span class="han">使</span>)
 
 <div class="kinh"><div class="kinh-head">Sai sử theo sử, chết theo sử - SA 15 ¶1-18</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘來詣佛所，稽首佛足，却住一面，白佛言：「善哉！世尊！今當為我略說法要，我聞法已，當獨一靜處，修不放逸。修不放逸已，當復思惟：『所以善男子出家，剃除鬚髮，身著法服，信家非家出家，為究竟無上梵行，現法作證：「我生已盡，梵行已立，所作已作，自知不受後有。」』」爾時，世尊告彼比丘：「善哉！善哉！比丘快說此言，云：『當為我略說法要，我聞法已，獨一靜處，修不放逸，乃至自知不受後有。』如是說耶？」比丘白佛：「如是，世尊！」佛告比丘：「諦聽！諦聽！善思念之，當為汝說。比丘！若隨使使者，即隨使死；若隨死者，為取所縛。比丘！若不隨使使，則不隨使死；不隨使死者，則於取解脫。」比丘白佛：「知已，世尊！知已，善逝！」佛告比丘：「汝云何於我略說法中，廣解其義？」比丘白佛言：「世尊！色隨使使、色隨使死；隨使使、隨使死者，則為取所縛。如是受、想、行、識，隨使使、隨使死；隨使使、隨使死者，為取所縛。「世尊！若色不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。如是受、想、行、識，不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。如是，世尊！略說法中，廣解其義。」佛告比丘：「善哉！善哉！比丘！於我略說法中，廣解其義。所以者何？色隨使使、隨使死；隨使使、隨使死者，則為取所縛。如是受、想、行、識，隨使使、隨使死；隨使使、隨使死者，則為取所縛。「比丘！色不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。如是受、想、行、識，不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。」時，彼比丘聞佛所說，心大歡喜，禮佛而退。獨在靜處，精勤修習，住不放逸。精勤修習，住不放逸已，思惟：「所以善男子出家，剃除鬚髮，身著法服，信家非家出家，乃至自知不受後有。」時，彼比丘即成羅漢，心得解脫。</p>

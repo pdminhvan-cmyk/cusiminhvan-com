@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa368", "sa369", "sa370", "sa375", "sa376", "sa377", "sa378", "duyen-khoi", "thap-nhi-nhan-duyen", "bon-thuc", "thuc-vinnana", "chu-phat-qua-khu", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 368, 369, 370, 375, 376, 377, 378"
-uids: ["sa368", "sa369", "sa370", "sa375", "sa376", "sa377", "sa378"]
+uids: ["sa368", "sa369", "sa370", "sa373", "sa375", "sa376", "sa377", "sa378"]
 heroImage: "/images/posts/sa368-378-hero-v1.webp"
 heroAlt: "Nắng sớm chiếu qua cửa sổ phía Đông rọi lên vách tường trắng phía Tây, không có người - Phật Tỳ-bà-thi quán mười hai duyên và bốn loại thức ăn, Tạp A-hàm 368-378"
 faq:
@@ -77,7 +77,33 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 370 - T99 0101c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa370/vi/tue_sy-thang" target="_blank" rel="noopener">sa370/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA375 - Kinh Hữu Tham (2) (<span class="han">有貪</span>)
+## 4. SA373 - Bốn loại thức ăn và ví dụ ăn thịt con
+
+<div class="kinh"><div class="kinh-head">Bốn loại thức ăn và ví dụ ăn thịt con - SA 373 1-17</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。云何為四？謂一、麤摶食，二、細觸食，三、意思食，四、識食。「云何比丘觀察摶食？譬如有夫婦二人，唯有一子，愛念將養，欲度曠野嶮道難處，糧食乏盡，飢餓困極，計無濟理，作是議言：『正有一子，極所愛念，若食其肉，可得度難，莫令在此三人俱死。』作是計已，即殺其子，含悲垂淚，強食其肉，得度曠野。云何？比丘！彼人夫婦共食子肉，寧取其味，貪嗜美樂與不？」答曰：「不也，世尊！」復問：「比丘！彼強食其肉，為度曠野嶮道與不？」答言：「如是，世尊！」佛告比丘：「凡食摶食，當如是觀。如是觀者，摶食斷知，摶食斷知已，於五欲功德貪愛則斷，五欲功德貪愛斷者，我不見彼多聞聖弟子於五欲功德上有一結使而不斷者，有一結繫故，則還生此世。「云何比丘觀察觸食？譬如有牛，生剝其皮，在在處處，諸蟲唼食，沙土坌塵，草木針刺，若依於地，地蟲所食，若依於水，水蟲所食，若依空中，飛蟲所食，臥起常有苦毒此身。如是，比丘！於彼觸食，當如是觀。如是觀者，觸食斷知，觸食斷知者，三受則斷，三受斷者，多聞聖弟子於上無所復作，所作已作故。「云何比丘觀察意思食？譬如聚落城邑邊有火起，無煙無炎，時有士夫聰明黠慧，背苦向樂，厭死樂生，作如是念：『彼有大火，無煙無炎，行來當避，莫令墮中，必死無疑。』作是思惟，常生思願，捨遠而去。觀意思食，亦復如是。如是觀者，意思食斷；意思食斷者，三愛則斷；三愛斷者，彼多聞聖弟子於上更無所作，所作已作故。「諸比丘！云何觀察識食？譬如國王，有防邏者，捉捕劫盜，縛送王所……」如前須深經廣說。「以彼因緣，受三百矛苦覺，晝夜苦痛，觀察識食，亦復如是。如是觀者，識食斷知，識食斷知者，名色斷知，名色斷知者，多聞聖弟子於上更無所作，所作已作故。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Đó, một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức.</p>
+<p class="viet">“Tỳ-kheo quán sát thức ăn từng nắm như thế nào?</p>
+<p class="viet">“Ví như hai vợ chồng chỉ có một đứa con để thương yêu nuôi nấng. Họ muốn vượt qua con đường hiểm trong hoang mạc, chỗ có tai nạn. Lương thực thì đã hết sạch, đói khát cùng cực, không còn kế sách nào để cứu vãn, họ bàn nhau: ‘Chúng ta có một đứa con rất mực là thương yêu; nếu ăn thịt con thì mới có thể thoát qua cơn hiểm nạn này. Chớ để cả ba ở đây cùng chịu chết!’ Suy tính như vậy xong, họ ngậm ngùi thương xót rơi lệ, liền giết chết con, gượng ăn thịt con để đi qua khỏi hoang mạc. Thế nào, các Tỳ-kheo, vợ chồng người kia cùng nhau ăn thịt con há vì để nhận vị ngọt hay vì ham thích ngon sướng mà ăn?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không phải vậy!”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Này các Tỳ-kheo, có phải vợ chồng người kia gượng ăn thịt con để vượt qua khỏi đường hiểm trong hoang mạc chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Phàm ăn thức ăn vo nắm nên quán như vậy. Khi quán như vậy thì thức ăn vo nắm được đoạn, được biết; thức ăn vo nắm được đoạn, được biết rồi, đối với năm công đức của dục, tâm tham ái sẽ đoạn trừ. Đối với ngũ dục tâm tham ái đã đoạn trừ, Ta không thấy đa văn Thánh đệ tử kia trên năm công đức của dục còn có một kết sử nào mà không dứt. Bởi vì còn có một kết sử trói buộc thì sẽ tái sanh lại cõi đời này.</p>
+<p class="viet">“Tỳ-kheo quán sát thức ăn bằng xúc chạm như thế nào? Ví như con bò bị lột da sống, khắp mọi nơi trên thân bị các sâu bọ rút rỉa, đất cát, bụi bặm, cây cỏ châm chích. Nếu như nằm nơi đất thì bị trùng ở đất ăn, nếu nằm nơi nước thì bị trùng ở nước ăn, nếu ở nơi hư không thì bị phi trùng ăn; nằm xuống đứng lên thường bị đau đớn thân mình. Như vậy, Tỳ-kheo đối với xúc thực nên quán như thế. Khi quán như thế thì xúc thực được đoạn, được biết. Người đã đoạn đã biết xúc thực, thì ba thọ ắt sẽ đoạn trừ. Ba thọ đã được đoạn trừ, đa văn Thánh đệ tử không còn điều gì cần phải làm thêm nữa, vì những việc cần làm đã làm xong.</p>
+<p class="viet">“Tỳ-kheo quán sát thức ăn bằng ý chí như thế nào? Ví như ven làng xóm hay thành ấp bốc lửa, nhưng không có khói, không có ngọn lửa. Bấy giờ có người thông minh, có trí tuệ, xả bỏ khổ, hướng đến an vui, chán chết, thích sống, liền nghĩ như vầy: ‘Nơi kia có lửa lớn, nhưng không khói, không ngọn, người đi qua phải tránh, chớ để bị lạc vào trong đó, chắc chắn sẽ chết, không nghi gì nữa.’ Suy nghĩ như vậy rồi người này thường mong ước phải bỏ đi xa. Quán ý tư thực cũng như vậy. Người nào quán như vậy thì ý tư thực được đoạn; người trừ được ý tư thực thì ba ái chắc chắn sẽ dứt. Ba ái đã đoạn trừ, đa văn Thánh đệ tử không còn điều gì cần phải làm thêm nữa, vì những việc cần làm đã làm xong.</p>
+<p class="viet">“Tỳ-kheo quán sát thức ăn của thức như thế nào? Ví như quốc vương có quân lính tuần phòng bắt được trộm cướp, trói lại đem đến chỗ nhà vua. (Như trong kinh Tu-thâm đã nói ở trước). Vì nhân duyên này nên phải chịu ba trăm mũi giáo, bị đau đớn khổ sở suốt ngày đêm. Quán sát thức thực cũng lại như vậy. Người nào quán như vậy thì thức thực được đoạn, được biết. Thức thực đã đoạn, đã biết rồi thì danh sắc sẽ được đoạn, được biết. Danh sắc đã đoạn, đã biết, đa văn Thánh đệ tử không còn điều gì cần phải làm thêm nữa, vì những việc cần làm đã làm xong.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 373 - T99 0102b19–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn nói bốn loại thức ăn: đoàn thực, xúc thực, ý tư thực, thức thực. Ngài dùng ví dụ cha mẹ ăn thịt con để vượt sa mạc để chỉ cách quán đoàn thực, cùng các ví dụ con bò bị lột da sống, làng xóm bốc lửa không khói và kẻ tội chịu ba trăm mũi giáo cho ba thực còn lại. Biết rõ bốn thực thì tham ái đoạn, Thánh đệ tử không còn việc gì cần làm thêm.
+
+## 5. SA375 - Kinh Hữu Tham (2) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Bốn loại thức ăn - SA 375 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食有貪有喜，則有憂悲、有塵垢，若於四食無貪無喜，則無憂悲，亦無塵垢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -89,7 +115,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 375 - T99 0103a14–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa375/vi/tue_sy-thang" target="_blank" rel="noopener">sa375/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA376 - Kinh Hữu Tham (3) (<span class="han">有貪</span>)
+## 6. SA376 - Kinh Hữu Tham (3) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Mặt trời và vách phía Tây - SA 376 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。「諸比丘！於此四食有貪有喜，識住增長，乃至純大苦聚集。譬如樓閣宮殿，北西長廣，東西牕牖，日出東方，光照西壁。如是，比丘！於此四食有貪有喜……」如前廣說，乃至「純大苦聚集。「若於四食無貪無喜……」如前廣說，乃至「純大苦聚滅。譬如，比丘！樓閣宮殿，北西長廣，東西牕牖，日出東方，應照何所？」比丘白佛言：「應照西壁。」佛告比丘：「若無西壁，應何所照？」比丘白佛言：「應照虛空，無所攀緣。」「如是，比丘！於此四食無貪無喜，識無所住，乃至如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -111,7 +137,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 376 - T99 0103a22–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa376/vi/tue_sy-thang" target="_blank" rel="noopener">sa376/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA377 - Kinh Hữu Tham (4) (<span class="han">有貪</span>)
+## 7. SA377 - Kinh Hữu Tham (4) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Họa sư vẽ giữa hư không - SA 377 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食有貪有喜，識住增長，乃至純大苦聚集。譬如。比丘！樓閣宮殿，北西長廣，東西牕牖，日出東方，應照何所？」比丘白佛言：「應照西壁。」佛告比丘：「如是，四食有貪有喜，識住增長，乃至如是大苦聚集。若於四食無貪無喜，亦無識住增長，乃至如是純大苦聚滅。譬如，比丘！畫師、畫師弟子集種種彩色，欲粧畫虛空，寧能畫不？」比丘白佛：「不能。世尊！所以者何？彼虛空者，非色、無對、不可見。」「如是，比丘！於此四食無貪無喜，亦無識住增長，乃至如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -131,7 +157,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 377 - T99 0103b09–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa377/vi/tue_sy-thang" target="_blank" rel="noopener">sa377/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA378 - Kinh Hữu Tham (5) (<span class="han">有貪</span>)
+## 8. SA378 - Kinh Hữu Tham (5) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Họa sư vẽ trên sắc chất - SA 378 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食有貪有喜，識住增長，乃至純大苦聚集。譬如。比丘！畫師、若畫師弟子集種種彩，欲粧畫於色，作種種像。諸比丘！於意云何？彼畫師、畫師弟子寧能粧於色不？」比丘白佛：「如是，世尊！能粧畫色。」佛告比丘：「於此四食有貪有喜，識住增長，乃至如是純大苦聚集。諸比丘！若於四食無貪無喜，無有識住增長，乃至如是純大苦聚滅。比丘！譬如畫師、畫師弟子集種種彩，欲離於色有所粧畫，作種種像，寧能畫不？」比丘白佛：「不能。世尊！」「如是，比丘！若於四食無貪無喜，無有識住增長，乃至如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

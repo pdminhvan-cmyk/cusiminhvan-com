@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa238", "sa239", "sa240", "sa242", "sa244", "sa247", "sa248", "sa249", "sa251", "sau-can", "vo-nga", "vo-minh", "duc-tham", "ma", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 238, 239, 240, 242, 244, 247, 248, 249, 251"
-uids: ["sa238", "sa239", "sa240", "sa242", "sa244", "sa247", "sa248", "sa249", "sa251"]
+uids: ["sa238", "sa239", "sa240", "sa241", "sa242", "sa244", "sa245", "sa246", "sa247", "sa248", "sa249", "sa251"]
 heroImage: "/images/posts/sa238-251-hero-v1.webp"
 heroAlt: "Lưỡi câu cũ treo trên cành tre bên bờ hồ yên lặng lúc chiều, không có người - Móc câu của ma, thức không có ngã, minh và vô minh, Tạp A-hàm 238-251"
 faq:
@@ -77,7 +77,28 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 240 - T99 0058a02–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa240/vi/tue_sy-thang" target="_blank" rel="noopener">sa240/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA242 - Kinh Tri (<span class="han">知</span>)
+## 4. SA241 - Thà đốt mắt hơn chấp tướng
+
+<div class="kinh"><div class="kinh-head">Thà đốt mắt hơn chấp tướng - SA 241 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘舍離獼猴池側重閣講堂。爾時，世尊告諸比丘：「愚癡無聞凡夫，比丘！寧以火燒熱銅籌以燒其目，令其熾然，不以眼識取於色相、取隨形好。所以者何？取於色相、取隨形好故，墮惡趣中如沈鐵丸。「愚癡無聞凡夫，寧燒鐵錐以鑽其耳，不以耳識取其聲相、取隨聲好。所以者何？耳識取聲相、取隨聲好者，身壞命終墮惡趣中如沈鐵丸。「愚癡無聞凡夫，寧以利刀斷截其鼻，不以鼻識取於香相、取隨香好。所以者何？以取香相、取隨香好故，身壞命終墮惡趣中如沈鐵丸。「愚癡無聞凡夫，寧以利刀斷截其舌，不以舌識取於味相、取隨味好。所以者何？以取味相、隨味好故，身壞命終墮惡趣中如沈鐵丸。「愚癡無聞凡夫，寧以剛鐵利槍以刺其身，不以身識取於觸相及隨觸好。所以者何？以取觸相及隨觸好故，身壞命終墮惡趣中如沈鐵丸。「諸比丘！睡眠者是愚癡活、是癡命，無利、無福，然諸比丘寧當睡眠，不於彼色而起覺想；若起覺想者，必生纏縛諍訟，能令多眾起於非義，不能饒益安樂天人。「彼多聞聖弟子作如是學：『我今寧以熾然鐵槍以貫其目，不以眼識取於色相，墮三惡趣，長夜受苦。我從今日當正思惟：「觀眼無常、有為、心緣生法，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常、有為、心緣生法。」』耳、鼻、舌、身入處當如是學：『寧以鐵槍貫其身體，不以身識取於觸相及隨觸好故，墮三惡道。我從今日當正思惟：「觀身無常、有為、心緣生法，若觸、身識、身觸、身觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常、有為、心緣生法。」』「多聞聖弟子作如是學：『睡眠者是愚癡活、癡命，無果、無利、無福，我當不眠，亦不起覺想，起想者生於纏縛諍訟，令多人非義饒益，不得安樂。』「多聞聖弟子如是觀者，於眼生厭，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Tỳ-kheo, phàm phu ngu si không học, thà dùng lửa đốt cháy que đồng rồi đem thui con mắt của mình, khiến cho nó cháy thiêu, chứ không để nhãn thức chấp vào sắc tướng mà chấp thủ hình dáng tốt đẹp. Vì sao? Vì chấp vào sắc tướng, chấp thủ những hình ảnh tốt đẹp, nên bị rơi vào đường ác, như hòn sắt bị chìm.</p>
+<p class="viet">“Phàm phu ngu si, không học, thà nung đỏ dùi sắt đem dùi lỗ tai mình còn hơn là dùng nhĩ thức chấp vào âm thanh mà chấp thủ tiếng hay. Vì sao? Vì nhĩ thức chấp vào âm thanh mà chấp thủ tiếng hay, thì khi thân hoại mạng chung sẽ rơi vào trong đường ác, như hòn sắt bị chìm.</p>
+<p class="viet">“Phàm phu ngu si, không học, thà dùng lưỡi dao bén cắt đứt mũi mình đi, còn hơn là dùng tỷ thức chấp vào mùi mà chấp thủ hương thơm. Vì sao? Vì chấp vào hương mà chấp thủ mùi thơm, thì khi thân hoại mạng chung sẽ rơi vào trong dường ác, như hòn sắt bị chìm.</p>
+<p class="viet">“Phàm phu ngu si, không học, thà dùng lưỡi dao bén cắt đứt lưỡi mình đi, còn hơn là dùng thiệt thức chấp vào vị mà chấp thủ vị ngon. Vì sao? Vì chấp vào vị mà chấp thủ vị ngon, thì khi thân hoại mạng chung sẽ rơi vào trong đường ác, như hòn sắt bị chìm.</p>
+<p class="viet">“Phàm phu ngu si, không học, thà dùng thanh sắt cứng, cây giáo mũi nhọn đâm vào thân thể mình, còn hơn là dùng thân thức chấp vào sự xúc chạm mà chấp thủ cảm giác xúc chạm êm ái. Vì sao? Vì chấp vào sự xúc chạm mà chấp thủ cảm giác xúc chạm êm ái, thì khi thân hoại mạng chung, sẽ rơi vào trong đường ác, như hòn sắt bị chìm.</p>
+<p class="viet">“Này các Tỳ-kheo, ham ngủ là sinh hoạt của người ngu, là mạng sống của người ngu, không lợi, không phước. Nhưng này các Tỳ-kheo, thà nên mê ngủ còn hơn là đối với sắc kia mà khởi lên giác tưởng. Nếu khởi lên giác tưởng ắt sẽ sanh ra triền phược, tranh tụng, có thể khiến cho mọi người đưa đến việc làm phi nghĩa, không mang lại lợi ích và an lạc cho trời người.</p>
+<p class="viet">“Đa văn Thánh đệ tử kia nên phải học như vầy: ‘Nay ta thà nung đỏ cây thương bằng sắt đem đâm vào con mắt, còn hơn là dùng nhãn thức để chạy theo sắc tướng thì chắc chắn sẽ bị rơi vào ba đường ác phải chịu khổ lâu dài. Từ hôm nay, ta phải tư duy chân chánh, quán sát mắt là vô thường, hữu vi, là pháp tâm duyên để sanh. Sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng đều là vô thường, hữu vi, là pháp tâm duyên để sanh. Đối với tai, mũi lưỡi, thân nhập xứ, cũng phải học như vậy. Thà dùng cây thương sắt đâm thủng thân mình, còn hơn là đem thân thức chấp vào sự xúc chạm mà chấp thủ cảm giác xúc chạm êm ái, thì sẽ rơi vào ba đường ác. Từ hôm nay, ta phải tư duy đúng, quán sát thân là pháp hữu vi vô thường, tâm duyên sanh. Hoặc xúc, thân thức, thân xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên thân xúc, chúng cũng là vô thường, hữu vi, là pháp tâm duyên để sanh.’</p>
+<p class="viet">“Đa văn Thánh đệ tử nên học như vầy: ‘Ham ngủ là sinh hoạt của người ngu, là mạng sống của người không lợi, không phước. Ta không ham ngủ, cũng không khởi giác tưởng. Nếu khởi giác tưởng thì sẽ sanh ra triền phược, tranh tụng, khiến cho mọi người làm những việc phi nghĩa, không lợi ích, không đem lại an lạc.’</p>
+<p class="viet">“Đa văn Thánh đệ tử quán sát như vậy đối với mắt sanh ra nhàm tởm. Sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, đối với chúng cũng sanh ra nhàm tởm. Do nhàm tởm nên không yêu thích; vì không yêu thích nên được giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 241 - T99 0058a08–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn dạy: thà dùng que đồng nung đỏ thui mắt, còn hơn để nhãn thức chấp sắc tướng, chấp thủ hình dáng tốt đẹp. Đa văn Thánh đệ tử tư duy như vậy, đối với sáu căn sanh nhàm chán, ly dục, giải thoát, tự biết những gì cần làm đã làm xong.
+
+## 5. SA242 - Kinh Tri (<span class="han">知</span>)
 
 <div class="kinh"><div class="kinh-head">Liễu tri để diệt khổ - SA 242 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離獼猴池側重閣講堂。爾時，世尊告諸比丘：「若眼不知、不識、不斷、不離欲，不堪能正盡苦；於眼若知、若識、若斷、若離欲，堪能正盡苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如眼四經，如是乃至意二十四經如上說。</p>
@@ -90,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 242 - T99 0058b22–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa242/vi/tue_sy-thang" target="_blank" rel="noopener">sa242/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA244 - Kinh Ma Câu (<span class="han">魔釣</span>)
+## 6. SA244 - Kinh Ma Câu (<span class="han">魔釣</span>)
 
 <div class="kinh"><div class="kinh-head">Sáu móc câu của ma - SA 244 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離獼猴池側重閣講堂。爾時，世尊告諸比丘：「有六魔鈎。云何為六？眼味著色，是則魔鈎，耳味著聲，是則魔鈎，鼻味著香，是則魔鈎，舌味著味，是則魔鈎，身味著觸，是則魔鈎，意味著法，是則魔鈎。若沙門、婆羅門眼味著色者，當知是沙門、婆羅門魔鈎鈎其咽，於魔不得自在。」穢說淨說，廣說如上。</p>
@@ -102,7 +123,76 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 244 - T99 0058c10–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa244/vi/tue_sy-thang" target="_blank" rel="noopener">sa244/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA247 - Kinh Tập Cận (<span class="han">魔</span>)
+## 7. SA245 - Kinh Tứ phẩm pháp
+
+<div class="kinh"><div class="kinh-head">Kinh Tứ phẩm pháp - SA 245 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住拘留搜調伏駮牛聚落。爾時，世尊告諸比丘：「我今當為汝等說法，初語亦善，中語亦善，後語亦善，善義善味，純一滿淨，清白梵行，謂四品法經。諦聽，善思，當為汝說。「何等為四品法經？有眼識色可愛、可念、可樂、可著，比丘見已，歡喜、讚歎、樂著、堅住，有眼識色不可愛、不可念、不可樂著、苦厭。比丘見已，瞋恚、嫌薄。如是比丘於魔不得自在，乃至不得解脫魔繫。耳、鼻、舌、身、意亦復如是。「有眼識色可愛、可念、可樂、可著，比丘見已，知喜不讚歎、不樂著堅實，有眼識色不可愛、念、樂、著，比丘見已，不瞋恚、嫌薄。如是比丘不隨魔，自在，乃至解脫魔繫。耳、鼻、舌、身、意亦復如是。是名比丘四品法經。」</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở nơi tụ lạc Điều phục bác ngưu, tại Câu-lưu-sấu, lúc bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Nay Ta sẽ vì các ông nói pháp, ngôn ngữ phần đầu thiện xảo, ngôn ngữ phần giữa thiện xảo, ngôn ngữ phần cuối cũng thiện xảo, nghĩa thiện xảo, vị thiện xảo, thuần nhất, thanh tịnh, phạm hạnh thanh bạch. Đó là kinh ‘Tứ phẩm pháp’, hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Kinh Tứ phẩm pháp là gì? Có sắc được nhận thức bởi mắt là đáng yêu, đáng nhớ, đáng thích, đáng say đắm. Tỳ-kheo thấy rồi thì hoan hỷ, tán thán, ái lạc, bám chặt vào đó. Có sắc được nhận thức bởi mắt là không đáng yêu, không đáng nhớ, không đáng thích đắm vào, chỉ có khổ, đáng nhàm tởm. Tỳ-kheo thấy rồi thì sân hận, bất mãn. Những Tỳ-kheo như vậy không được tự tại thoát khỏi ma,… cho đến sẽ không giải thoát khỏi sự trói buộc của ma. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
+<p class="viet">“Có sắc được nhận thức bởi mắt là đáng yêu, đáng nhớ, đáng thích, đáng say đắm. Tỳ-kheo thấy rồi không hoan hỷ, không tán thán, không ái lạc mà bám chặt vào đó. Có sắc được nhận thức bởi mắt là không đáng yêu, không đáng nhớ, không đáng thích đắm vào, chỉ có khổ, đáng nhàm tởm. Tỳ-kheo thấy rồi thì không sân hận, không bất mãn. Tỳ-kheo như vậy, không bị ma tự tại chi phối,… cho đến thoát khỏi mọi sự trói buộc của ma. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là kinh Tứ phẩm pháp của Tỳ-kheo.”</p>
+<span class="kinh-cite">SA 245 - T99 0058c18–0059a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại Câu-lưu-sấu, Thế Tôn nói kinh Tứ phẩm pháp: pháp ngôn đầu, giữa, cuối đều thiện. Tỳ-kheo nào đối với sắc do mắt nhận biết, không đắm nhiễm, không bất mãn, thì không bị ma tự tại chi phối, thoát khỏi mọi trói buộc của ma.
+
+## 8. SA246 - Ma Ba-tuần hoá người cày
+
+<div class="kinh"><div class="kinh-head">Ma Ba-tuần hoá người cày - SA 246 1-46</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城耆闍崛山。爾時，世尊晨朝著衣持鉢，入王舍城乞食。爾時，天魔波旬作是念：「沙門瞿曇晨朝著衣持鉢，入王舍城乞食，我今當往亂其道意。」時，魔波旬化作御車象類，執杖覓牛，著弊衣，蓬頭亂髮，手脚剝裂，手執牛杖，至世尊前問言：「瞿曇！見我牛不？」世尊作是念：「此是惡魔，欲來亂我。」即告魔言：「惡魔！何處有牛？何用牛為？」魔作是念：「沙門瞿曇知我是魔。」而白佛言：「瞿曇！眼觸入處，是我所乘。耳、鼻、舌、身、意觸入處，是我所乘。」復問：「瞿曇！欲何所之？」佛告惡魔：「汝有眼觸入處，耳、鼻、舌、身、意觸入處。若彼無眼觸入處，無耳、鼻、舌、身、意觸入處，汝所不到，我往到彼。」爾時，天魔波旬即說偈言：「若常有我者，彼悉是我所，一切悉屬我，瞿曇何所之。」爾時，世尊說偈答言：「若言有我者，彼說我則非，是故知波旬，即自墮負處。」魔復說偈言：「若說言知道，安隱向涅槃，汝自獨遊往，何煩教他為？」世尊復說偈答言：「若有離魔者，問度彼岸道，為彼平等說，真實永無餘，時習不放逸，永離魔自在。」魔復說偈言：「有石似段肉，餓烏來欲食，彼作軟美想，欲以補飢虛，竟不得其味，折觜而騰虛，我今猶如烏，瞿曇如石生，不入愧而去，猶烏陵虛逝，內心懷愁毒，即彼沒不現。」</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong núi Kỳ-xà-quật tại thành Vương xá. Bấy giờ vào lúc sáng sớm Thế Tôn đắp y bưng bát vào thành Vương xá khất thực. Lúc ấy Thiên ma Ba-tuần nghĩ rằng, “Vừa sáng sớm mà Sa-môn Cù-đàm đã đắp y mang bát vào thành Vương xá khất thực. Nay ta nên đến đó làm nhiễu loạn ý đạo của ông ta.” Bấy giờ, Ma Ba-tuần hóa làm một người đánh xe, cầm roi đi tìm bò, mặc đồ rách rưới, đầu tóc rối bù, tay chân nứt nẻ, tay cầm roi bò, đến trước Thế Tôn hỏi:</p>
+<p class="viet">“Cù-đàm có thấy con bò của tôi ở đâu không?”</p>
+<p class="viet">Đức Thế Tôn liền nghĩ, “Đây là ác ma, muốn đến gây nhiễu loạn Ta.” Ngài liền nói với ma:</p>
+<p class="viet">“Này ác ma, ở đâu có bò? Cần bò để làm gì?”</p>
+<p class="viet">Ma liền nghĩ, Sa-môn Cù-đàm đã biết ta là ma rồi, bèn bạch Phật:</p>
+<p class="viet">“Bạch Cù-đàm, nhãn xúc nhập xứ là xe tôi cưỡi. Tai, mũi, lưỡi, thân, ý xúc nhập xứ là xe tôi cưỡi.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Bạch Cù-đàm, Ngài muốn đi đến đâu?”</p>
+<p class="viet">Phật bảo ác ma:</p>
+<p class="viet">“Ngươi có nhãn xúc nhập xứ, nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ. Nếu kia là chỗ không có nhãn xúc nhập xứ, không có nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ, thì chỗ đó không đến được. Ta đi đến đó.”</p>
+<p class="viet">Bấy giờ Thiên ma Ba-tuần nói kệ rằng:</p>
+<p class="viet">Ở đâu thường có ngã,</p>
+<p class="viet">Chúng đều là của ta,</p>
+<p class="viet">Tất cả thuộc về ta.</p>
+<p class="viet">Cù-đàm đi đến đâu?</p>
+<p class="viet">Đức Thế Tôn dùng kệ đáp lại:</p>
+<p class="viet">Nếu ai nói có ngã,</p>
+<p class="viet">Kia nói ngã là quấy.</p>
+<p class="viet">Như vậy biết Ba-tuần,</p>
+<p class="viet">Tự hãm vào bế tắc.</p>
+<p class="viet">Ma lại nói kệ:</p>
+<p class="viet">Nếu bảo rằng biết đạo,</p>
+<p class="viet">An ổn đến Niết-bàn;</p>
+<p class="viet">Ngài một mình đi đến,</p>
+<p class="viet">Phiền gì dạy người khác?</p>
+<p class="viet">Đức Thế Tôn nói kệ đáp:</p>
+<p class="viet">Nếu có người lìa ma,</p>
+<p class="viet">Hỏi đường qua bờ giác,</p>
+<p class="viet">Vì họ nói bình đẳng,</p>
+<p class="viet">Chân thật quyết không sót,</p>
+<p class="viet">Tu tập không buông lung,</p>
+<p class="viet">Thường khỏi ma chi phối.</p>
+<p class="viet">Ma lại nói kệ:</p>
+<p class="viet">Có đá tựa cục thịt,</p>
+<p class="viet">Quạ đói đến muốn ăn,</p>
+<p class="viet">Nó tưởng là mềm ngon,</p>
+<p class="viet">Muốn lấp vào bụng trống.</p>
+<p class="viet">Xong không được vị kia;</p>
+<p class="viet">Mỏ gãy mà bay đi.</p>
+<p class="viet">Ta nay giống như quạ,</p>
+<p class="viet">Cù-đàm như cục đá,</p>
+<p class="viet">Không được, thẹn mà đi.</p>
+<p class="viet">Như quạ bay giữa trời,</p>
+<p class="viet">Trong lòng ôm sầu độc,</p>
+<p class="viet">Biến nhanh mất đường bay.</p>
+<span class="kinh-cite">SA 246 - T99 0059a04–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn vào thành Vương xá khất thực, Ma Ba-tuần hoá làm người đánh xe cầm roi đi tìm bò, đến hỏi Ngài có thấy bò chăng. Đức Phật biết là ma, chỉ rõ sáu xúc nhập xứ là chỗ ma cưỡi, còn nơi không có sáu xúc nhập xứ thì ma không đến được. Ma biết bị nhận ra, buồn rầu biến mất, tự ví như con quạ mổ cục đá mà mỏ gãy bay đi.
+
+## 9. SA247 - Kinh Tập Cận (<span class="han">魔</span>)
 
 <div class="kinh"><div class="kinh-head">Quen gần gũi thì rơi vào tay ma - SA 247 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城耆闍崛山。爾時，世尊告諸比丘：「若沙門、婆羅門眼習近於色，則隨魔所自在，乃至不得解脫魔繫。耳、鼻、舌、身、意亦復如是。「若沙門、婆羅門眼不習近於色，不隨魔，自在，乃至得解脫魔繫。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如習近，如是繫著、如是味、如是鄰聚，若使受持繫著，我所求欲，淳濃不捨，亦如上說。</p>
@@ -115,7 +205,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 247 - T99 0059b09–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa247/vi/tue_sy-thang" target="_blank" rel="noopener">sa247/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA248 - Kinh Thuần-đà (<span class="han">純陀</span>)
+## 10. SA248 - Kinh Thuần-đà (<span class="han">純陀</span>)
 
 <div class="kinh"><div class="kinh-head">A-nan hỏi Thuần-đà: thức có phải ngã? - SA 248 ¶1-18</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住波吒利弗多羅國雞林園。爾時，尊者阿難往詣尊者大純陀所，共相問訊已，於一面坐。爾時，尊者阿難語尊者純陀言：「欲有所問，寧有閑暇見答與不？」尊者純陀語尊者阿難言：「隨仁所問，知者當答。」尊者阿難問尊者純陀：「如世尊、如來、應、等正覺所知所見，說四大造色，施設顯露，此四大色非我，如來、應、等正覺所知所見，亦復說識非我耶？」尊者純陀語尊者阿難言：「仁者最為多聞，我從遠來詣尊者所，為問此法故，今日，尊者！唯願為說此義。」尊者阿難語純陀言：「我今問尊者，隨意見答。尊者純陀！為有眼、有色、有眼識不？」答言：「有。」尊者阿難復問：「為緣眼及色，生眼識不？」答言：「如是。」尊者阿難復問：「若眼及色生眼識，彼因、彼緣，為常、為無常？」答言：「無常。」尊者阿難又問：「彼因、彼緣生眼識，彼因、彼緣無常變易時，彼識住耶？」答曰：「不也，尊者阿難！」尊者阿難復問：「於意云何？彼法若生、若滅可知，多聞聖弟子於中寧見是我、異我、相在不？」答曰：「不也，尊者阿難！」「耳、鼻、舌、身、意、法，於意云何？有意、有法、有意識不？」答曰：「有。尊者阿難！」復問：「為緣意及法，生意識不？」答曰：「如是，尊者阿難！」復問：「若意緣法生意識，彼因、彼緣，為常、為無常。」答曰：「無常。尊者阿難！」復問：「若因、若緣生意識，彼因、彼緣無常變易時，意識住耶？」答曰：「不也，尊者阿難！」復問：「於意云何？彼法若生、若滅可知，多聞聖弟子寧於中見我、異我、相在不？」答言：「不也，尊者阿難！」尊者阿難語純陀言：「是故，尊者！而如來、應、等正覺所知所見，說識亦無常。譬如士夫持斧入山，見芭蕉樹，謂堪材用，斷根、截斫葉葉、剝皮，求其堅實，剝至於盡，都無堅處。如是多聞聖弟子正觀眼識，耳、鼻、舌、身、意識。當正觀時，都無可取，無可取故，無所著，無所著故，自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」彼二正士說是法時，展轉隨喜，各還其所。</p>
@@ -175,7 +265,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 248 - T99 0059b18–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa248/vi/tue_sy-thang" target="_blank" rel="noopener">sa248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA249 - Kinh Câu-hi-la (1) (<span class="han">拘絺羅</span>)
+## 11. SA249 - Kinh Câu-hi-la (1) (<span class="han">拘絺羅</span>)
 
 <div class="kinh"><div class="kinh-head">Câu-hi-la hỏi về sáu xúc nhập xứ - SA 249 ¶1-18</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿難詣尊者舍利弗所，語尊者舍利弗：「欲有所問，寧有閑暇為解說不？」舍利弗言：「隨仁所問，知者當答。」尊者阿難問尊者舍利弗：「六觸入處盡，離欲、滅、息、沒已，更有餘不？」尊者舍利弗語阿難言：「莫作此問：『六觸入處盡，離欲、滅、息、沒已，更有餘不？』」阿難又問尊者舍利弗：「六觸入處盡，離欲、滅、息、沒已，無有餘耶？」尊者舍利弗答阿難言：「亦復不應作如是問：『六觸入處盡，離欲、滅、息、沒已，無有餘耶？』」阿難復問尊者舍利弗：「六觸入處盡，離欲、滅、息、沒已，有餘無餘、非有餘非無餘耶？」尊者舍利弗答阿難言：「此亦不應作如此問：『六觸入處盡，離欲、滅、息、沒已，有餘無餘、非有餘非無餘耶？』」尊者阿難又問舍利弗：「如尊者所說：『六觸入處盡，離欲、滅、息、沒已，有亦不應說，無亦不應說，有無亦不應說，非有非無亦不應說。』此語有何義？」尊者舍利弗語尊者阿難：「六觸入處盡，離欲、滅、息、沒已，有餘耶？此則虛言。無餘耶？此則虛言。有餘無餘耶？此則虛言。非有餘非無餘耶？此則虛言。若言六觸入處盡，離欲、滅、息、沒已，離諸虛偽，得般涅槃，此則佛說。」時，二正士展轉隨喜，各還本處。</p>
@@ -204,7 +294,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 249 - T99 0059c28–0060a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa249/vi/tue_sy-thang" target="_blank" rel="noopener">sa249/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA251 - Kinh Câu-hi-la (3) (<span class="han">拘絺羅</span>)
+## 12. SA251 - Kinh Câu-hi-la (3) (<span class="han">拘絺羅</span>)
 
 <div class="kinh"><div class="kinh-head">Thế nào là vô minh, thế nào là minh - SA 251 ¶1-11</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗、尊者摩訶拘絺羅俱在耆闍崛山中。尊者摩訶拘絺羅晡時從禪覺，詣尊者舍利弗所，共相問訊已，退坐一面，語尊者舍利弗：「欲有所問，寧有閑暇見答已不？」舍利弗言：「隨仁所問，知者當答。」尊者摩訶拘絺羅問尊者舍利弗言：「謂無明者。云何為無明？」尊者舍利弗言：「所謂無知，無知者是為無明。云何無知？謂眼無常不如實知，是名無知，眼生滅法不如實知，是名無知。耳、鼻、舌、身、意亦復如是。如是，尊者摩訶拘絺羅！於此六觸入處如實不知、不見、不無間等、愚闇、無明、大冥，是名無明。」尊者摩訶拘絺羅又問尊者舍利弗：「所謂明者。云何為明？」舍利弗言：「所謂為知，知者是明，為何所知？謂眼無常、眼無常如實知，眼生滅法、眼生滅法如實知。耳、鼻、舌、身、意亦復如是。尊者摩訶拘絺羅！於此六觸入處如實知、見、明、覺、悟、慧、無間等，是名為明。」時，二正士各聞所說，展轉隨喜，各還其所。</p>

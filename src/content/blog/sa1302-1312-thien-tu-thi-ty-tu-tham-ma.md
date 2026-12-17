@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1302", "sa1303", "sa1306", "sa1308", "sa1310", "sa1312", "thien-tri-thuc", "tri-tue", "ma-vuong", "ngoai-dao", "sariputta", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1302, 1303, 1306, 1308, 1310, 1312"
-uids: ["sa1302", "sa1303", "sa1306", "sa1308", "sa1310", "sa1312"]
+uids: ["sa1302", "sa1303", "sa1306", "sa1307", "sa1308", "sa1310", "sa1312"]
 heroImage: "/images/posts/sa1302-1312-hero-v1.webp"
 heroAlt: "Ngọn đèn dầu nhỏ trên bậu cửa sổ, ngoài trời trăng lưỡi liềm và vệt nắng cuối ngày, không có người - Ánh sáng nào hơn hết: \"Ánh sáng Phật hơn hết\", Tạp A-hàm 1302-1312"
 faq:
@@ -83,7 +83,43 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân trọng điểm mạnh của người khác là một phẩm chất đẹp, cả trong tu tập lẫn làm việc nhóm.
 
-## 4. SA1308 - Kinh Ngoại Đạo (<span class="han">外道諸見</span>)
+## 4. SA1307 - Thiên tử Xích Mã hỏi về bờ kia thế gian
+
+<div class="kinh"><div class="kinh-head">Thiên tử Xích Mã hỏi về bờ kia thế gian - SA 1307 1-27</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有赤馬天子，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。其身光明遍照祇樹給孤獨園。時，彼赤馬天子白佛言：「世尊！頗有能行過世界邊，至不生、不老、不死處不？」佛告赤馬：「無有能過世界邊，至不生、不老、不死處者。」赤馬天子白佛言：「奇哉！世尊！善說斯義。如世尊說言：『無過世界邊，至不生、不老、不死處者。』所以者何？世尊！我自憶宿命，名曰赤馬，作外道仙人，得神通，離諸愛欲。我時，作是念：『我有如是捷疾神足，如健士夫，以利箭橫射過多羅樹影之頃，能登一須彌，至一須彌，足躡東海，超至西海。』我時，作是念：『我今成就如是捷疾神力，今日寧可求世界邊。』作是念已，即便發行，唯除食息便利，減節睡眠，常行百歲，於彼命終，竟不能得過世界邊，至不生、不老、不死之處。」佛告赤馬：「我今但以一尋之身，說於世界、世界集、世界滅、世界滅道跡。赤馬天子！何等為世間？謂五受陰。何等為五？色受陰、受受陰、想受陰、行受陰、識受陰，是名世間。何等為色集？謂當來有愛，貪、喜俱，彼彼染著，是名世間集。云何為世間滅？若彼當來有愛，貪、喜俱，彼彼染著無餘斷、捨、離、盡、無欲、滅、息、沒，是名世間滅。何等為世間滅道跡？謂八聖道，正見、正志、正語、正業、正命、正方便、正念、正定，是名世間滅道跡。「赤馬！了知世間，斷世間；了知世間集，斷世間集；了知世間滅，證世間滅；了知世間滅道跡，修彼滅道跡。赤馬！若比丘於世間苦若知、若斷，世間集若知、若斷，世間滅若知、若證，世間滅道跡若知、若修。赤馬！是名得世界邊，度世間愛。」爾時，世尊重說偈言：「未曾遠遊行，而得世界邊，無得世界邊，終不盡苦邊。以是故牟尼，能知世界邊，善解世界邊，諸梵行已立。於彼世界邊，平等覺知者，是名賢聖行，度世間彼岸。」是時，赤馬天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Thiên tử Xích Mã, dung sắc tuyệt diệu, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên; từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ Thiên tử Xích Mã kia bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, có thể vượt qua biên tế thế giới, đến chỗ không sanh, không già, không chết chăng?”</p>
+<p class="viet">Phật đáp Xích Mã:</p>
+<p class="viet">“Không thể vượt qua biên tế thế giới, đến chỗ không sanh, không già, không chết được.”</p>
+<p class="viet">Thiên tử Xích Mã bạch Phật:</p>
+<p class="viet">“Lạ thay! Thế Tôn khéo nói nghĩa này! Như những gì Thế Tôn đã nói: ‘Không thể vượt qua biên tế thế giới, đến chỗ không sanh, không già, không chết được.’ Vì sao? Bạch Thế Tôn, con tự nhớ kiếp trước tên là Xích Mã, làm Tiên nhân ngoại đạo, đắc thần thông, lìa các ái dục. Lúc đó, con tự nghĩ: ‘Ta có thần túc nhanh chóng như vậy, giống như kiện sĩ, dùng mũi tên nhọn trong khoảnh khắc bắn xuyên qua bóng cây đa-la, có thể lên một núi Tu-di đến một núi Tu-di, cất bước từ biển Đông đến biển Tây.’ Lúc ấy con tự nghĩ: ‘Nay ta đạt được thần lực nhanh chóng như vậy, hôm nay có thể tìm đến biên tế của thế giới được chăng?’ Nghĩ vậy rồi liền khởi hành, chỉ trừ khi ăn, nghỉ, đại tiểu tiện và giảm bớt ngủ nghỉ, đi mãi đến một trăm năm, cho tới khi mạng chung, rốt cuộc không thể vượt đến biên tế của thế giới, đến nơi không sanh, không già, không chết.”</p>
+<p class="viet">Phật bảo Xích Mã:</p>
+<p class="viet">“Nay Ta chỉ bằng cái thân một tầm để nói về thế giới, về sự tập khởi của thế giới, về sự diệt tận của thế giới, về con đường đưa đến sự diệt tận của thế giới. Này Thiên tử Xích Mã, thế giới là gì? Là năm thọ ấm. Những gì là năm? Sắc thọ ấm, thọ thọ ấm, tưởng thọ ấm, hành thọ ấm, thức thọ ấm. Đó gọi là thế giới.</p>
+<p class="viet">“Thế nào là sự tập khởi sắc? Ái đương lai hữu, câu hữu với hỷ tham, ưa thích chỗ này chỗ kia. Đó gọi là sự tập khởi của thế giới.</p>
+<p class="viet">“Thế nào là sự diệt tận thế giới? Sự diệt tận của ái đương lai hữu, câu hữu với hỷ tham, ưa thích chỗ này chỗ kia; đoạn tận, xả ly không còn sót, vô dục, tịch diệt, tịch tĩnh. Đó gọi là sự diệt tận thế giới.</p>
+<p class="viet">“Thế nào là con đường đưa đến sự diệt tận thế giới? Tám Thánh đạo: Chánh kiến, chánh trí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là con đường đưa đến sự diệt tận thế giới.</p>
+<p class="viet">“Này Xích Mã, biết khổ thế giới, đoạn khổ thế giới; biết sự tập khởi thế giới, đoạn sự tập khởi thế giới; biết sự diệt tận thế giới, chứng sự diệt tận thế giới; biết con đường đưa đến sự diệt tận thế giới, tu con đường đưa đến sự diệt tận thế giới. Này Xích Mã, nếu Tỳ-kheo nào đối với khổ thế giới, hoặc biết hoặc đoạn; sự tập khởi thế giới, hoặc biết hoặc đoạn; sự diệt tận thế giới, hoặc biết hoặc chứng; con đường đưa đến sự diệt tận thế giới, hoặc biết hoặc tu, thì này Xích Mã, đó gọi là đạt đến biên tế thế giới, qua khỏi ái thế gian.”</p>
+<p class="viet">Bấy giờ, Thế Tôn nói kệ lập lại:</p>
+<p class="viet">Không bao giờ dạo xa,</p>
+<p class="viet">Mà đến biên thế giới.</p>
+<p class="viet">Chưa đến biên thế giới,</p>
+<p class="viet">Trọn không hết biên khổ.</p>
+<p class="viet">Vì vậy nên Mâu-ni,</p>
+<p class="viet">Biết biên tế thế giới.</p>
+<p class="viet">Khéo rõ biên thế giới,</p>
+<p class="viet">Các phạm hạnh đã lập.</p>
+<p class="viet">Đối biên thế giới kia,</p>
+<p class="viet">Bình đẳng mà giác tri;</p>
+<p class="viet">Đó gọi hạnh Hiền thánh,</p>
+<p class="viet">Qua bờ kia thế gian.</p>
+<p class="viet">Sau khi Thiên tử Xích Mã nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
+<span class="kinh-cite">SA 1307 - T99 0359a11–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thiên tử Xích Mã đến lúc cuối đêm, ánh sáng chiếu khắp rừng Kỳ-đà, hỏi có thể vượt qua biên tế thế giới, đến chỗ không sanh, không già, không chết chăng. Đức Phật dạy dù đi mãi trăm năm cũng không vượt đến biên tế ấy; chỉ ai bình đẳng giác tri biên tế thế giới, theo hạnh Hiền thánh, mới qua được bờ kia thế gian. Thiên tử hoan hỷ, đảnh lễ rồi biến mất.
+
+## 5. SA1308 - Kinh Ngoại Đạo (<span class="han">外道諸見</span>)
 
 <div class="kinh"><div class="kinh-head">Hồ ly không thành sư tử - SA 1308 ¶1-32</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城毘富羅山側。有六天子，本為外道出家，一名阿毘浮、二名增上阿毘浮、三名能求、四名毘藍婆、五名阿俱吒、六名迦藍，來詣佛所。阿毘浮天子即說偈言：「比丘專至心，  常修行厭離，<br> 於初夜後夜，  思惟善自攝，<br> 見聞其所說，  不墮於地獄。」增上阿毘浮天子復說偈言：「厭離於黑闇，  心常自攝護，<br> 永離於世間，  言語諍論法。<br> 從如來大師，  稟受沙門法，<br> 善攝護世間，  不令造眾惡。」能求天子復說偈言：「斷截椎打殺，  供養施迦葉，<br> 不見其為惡，  亦不見為福。」毘藍婆天子復說偈言：「我說彼尼乾，  外道若提子，<br> 出家行學道，  長夜修難行。<br> 於大師徒眾，  遠離於妄語，<br> 我說如是人，  不遠於羅漢。」爾時世尊說偈答言：「死瘦之野狐，  常共師子遊，<br> 終日小羸劣，  不能為師子。<br> 尼乾大師眾，  虛妄自稱嘆，<br> 是惡心妄語，  去羅漢甚遠。」爾時天魔波旬著阿俱吒天子而說偈言：「精勤棄闇冥，  常守護遠離，<br> 深著微妙色，  貪樂於梵世。<br> 我教化斯等，  令得生梵天。」爾時，世尊作是念：「若此阿俱吒天子所說偈，此是天魔波旬加其力故，非彼阿俱吒天子自心所說，作是說言：「『精勤棄闇冥，  守護於遠離，<br>  深著微妙色，  貪樂於梵世。』<br>  當教化斯等，  令得生梵天。」爾時，世尊復說偈言：「若諸所有色，  於此及與彼，<br> 或復虛空中，  各別光照耀。<br> 當知彼一切，  不離魔魔縛，<br> 猶如垂鈎餌，  鉤釣於遊魚。」時，彼天子咸各念言：「今日阿俱吒天子所說偈，沙門瞿曇言是魔所說。何故沙門瞿曇言是魔說？」爾時，世尊知諸天子心中所念，而告之言：「今阿俱吒天子所說偈，非彼天子自心所說，時魔波旬加其力故。」作是說言：「精勤棄闇冥，  守護於遠離，<br> 深著微妙色，  貪樂於梵天。<br> 當教化斯等，  令得生梵天。<br> 是故我說偈：「『若諸所有色，  於此及與彼，<br>  或復虛空中，  各別光照耀。<br>  當知彼一切，  不離魔魔縛，<br>  猶如垂鈎餌，  鈎釣於遊魚。』」時，諸天子復作是念：「奇哉！沙門瞿曇！神力大德，能見天魔波旬，而我等不見，我等當復各各說偈讚歎沙門瞿曇。」即說偈言：「斷除於一切，  有身愛貪想，<br> 令此善護者，  除一切妄語。<br> 若欲斷欲愛，  應供養大師。<br> 斷除三有愛，  破壞於妄語。<br> 已斷於見貪，  應供養大師。<br> 王舍城第一，  名毘富羅山。<br> 雪山諸山最，  金翅鳥中名。<br> 八方及上下，  一切眾生界，<br> 於諸天人中，  等正覺最上。」時，諸天子說偈讚佛已，聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
@@ -131,7 +167,7 @@ Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân
 <span class="kinh-cite">SA 1308 - T99 0359b23–0360b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1308/vi/tue_sy-thang" target="_blank" rel="noopener">sa1308/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA1310 - Kinh Di-kỳ-ca (<span class="han">照明</span>)
+## 6. SA1310 - Kinh Di-kỳ-ca (<span class="han">照明</span>)
 
 <div class="kinh"><div class="kinh-head">Ba loại ánh sáng - SA 1310 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛在舍衛國祇樹給孤獨園。爾時，有彌耆迦天子，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。其身光明遍照祇樹給孤獨園。時，彌耆迦天子說偈問佛：「明照有幾種，  能照明世間，<br> 唯願世尊說，  何等明最上？」爾時，世尊說偈答言：「有三種光明，  能照耀世間，<br> 晝以日為照，  月以照其夜。<br> 燈火晝夜照，  照彼彼色像，<br> 上下及諸方，  眾生悉蒙照。<br> 人天光明中，  佛光明為上。」佛說此經已，彌耆迦天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
@@ -146,7 +182,7 @@ Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân
 <span class="kinh-cite">SA 1310 - T99 0360b18–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1310/vi/tue_sy-thang" target="_blank" rel="noopener">sa1310/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA1312 - Kinh Đa-la-kiền-đà (<span class="han">所斷</span>)
+## 7. SA1312 - Kinh Đa-la-kiền-đà (<span class="han">所斷</span>)
 
 <div class="kinh"><div class="kinh-head">Đoạn năm, xả năm - SA 1312 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有多羅揵陀天子，容色絕妙，於後夜時來詣佛所，稽首佛足，身諸光明遍照祇樹給孤獨園。時，彼天子說偈問佛：「斷幾捨幾法？  幾法上增修？<br> 超越幾積聚，  名比丘度流？」爾時，世尊說偈答言：「斷五捨於五，  五法上增修，<br> 超五種積聚，  名比丘度流。」時，彼多羅揵陀天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>

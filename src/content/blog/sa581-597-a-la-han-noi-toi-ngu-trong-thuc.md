@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa581", "sa582", "sa588", "sa590", "sa591", "sa594", "sa597", "vo-nga", "a-la-han", "tham-duc", "tam-bao", "tri-gioi", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 581, 582, 588, 590, 591, 594, 597"
-uids: ["sa581", "sa582", "sa588", "sa590", "sa591", "sa594", "sa597"]
+uids: ["sa581", "sa582", "sa583", "sa588", "sa590", "sa591", "sa592", "sa593", "sa594", "sa595", "sa597"]
 heroImage: "/images/posts/sa581-597-hero-v1.webp"
 heroAlt: "Đoàn xe bò cũ dừng nghỉ bên rìa sa mạc dưới trời sao, đống lửa nhỏ, không thấy mặt người - A-la-hán vẫn nói \"tôi\", và người ngủ trong khi kẻ khác thức, Tạp A-hàm 581-597"
 faq:
@@ -77,7 +77,56 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 582 - T99 0154c17–0155a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa582/vi/tue_sy-thang" target="_blank" rel="noopener">sa582/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA588 - Kinh Tứ Luân (<span class="han">四轉輪</span>)
+## 3. SA583 - Nguyệt Thiên tử quy y Phật
+
+<div class="kinh"><div class="kinh-head">Nguyệt Thiên tử quy y Phật - SA 583 1-40</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，羅睺羅阿修羅王障月天子。時，諸月天子悉皆恐怖，來詣佛所，稽首佛足，退住一面。說偈歎佛：「今禮最勝覺，能脫一切障，我今遭苦惱，是故來歸依。我等月天子，歸依於善逝，佛哀愍世間，願解阿修羅。」爾時，世尊說偈答言：「破壞諸闇冥，光明照虛空，今毘盧遮那，清淨光明顯。羅睺避虛空，速放飛兔像，羅睺阿修羅，即捨月而還。舉體悉流污，戰怖不自安，神昬志迷亂，猶如重病人。」時，有阿修羅名曰婆稚，見羅睺羅阿修羅疾捨月還，便說偈言：「羅睺阿修羅，捨月一何速，神體悉流污，猶如重病人。」羅睺阿修羅說偈答言：「瞿曇說呪偈，不速捨月者，或頭破七分，受諸隣死苦。」婆稚阿修羅復說偈言：「佛興未曾有，安隱於世間，說呪偈能令，羅睺羅捨月。」佛說此經已，時月天子聞佛所說，歡喜隨喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ.</p>
+<p class="viet">Bấy giờ có La-hầu-la A-tu-la vương che Nguyệt Thiên tử. Lúc ấy các Nguyệt Thiên tử đều sợ hãi, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi đứng lui sang một bên và nói kệ khen ngợi Phật:</p>
+<p class="viet">Nay lễ Tối Thắng Giác,</p>
+<p class="viet">Hay thoát tất cả chướng;</p>
+<p class="viet">Con nay gặp khổ não,</p>
+<p class="viet">Thế nên đến quy y.</p>
+<p class="viet">Chúng con Nguyệt Thiên tử,</p>
+<p class="viet">Quy y Đấng Thiện Thệ;</p>
+<p class="viet">Phật thương xót thế gian,</p>
+<p class="viet">Xin cứu thoát Tu-la.</p>
+<p class="viet">Thế Tôn liền nói kệ đáp:</p>
+<p class="viet">Phá tan mọi tăm tối,</p>
+<p class="viet">Ánh sáng chiếu hư không;</p>
+<p class="viet">Nay Tỳ-lô-giá-na,</p>
+<p class="viet">Bày ánh sáng thanh tịnh.</p>
+<p class="viet">La-hầu tránh hư không,</p>
+<p class="viet">Phóng bay nhanh như thỏ.</p>
+<p class="viet">A-tu-la La-hầu,</p>
+<p class="viet">Vội bỏ trăng trở về;</p>
+<p class="viet">Toàn thân tuôn mồ hôi,</p>
+<p class="viet">Kinh hoảng chẳng an ổn;</p>
+<p class="viet">Thần hôn, chí mê loạn,</p>
+<p class="viet">Giống như người bệnh nặng.</p>
+<p class="viet">Bấy giờ, có A-tu-la tên là Bà-trĩ thấy A-tu-la La-hầu-la vội vàng bỏ mặt trăng trở về liền nói kệ:</p>
+<p class="viet">La-hầu A-tu-la,</p>
+<p class="viet">Bỏ trăng sao nhanh thế?</p>
+<p class="viet">Toàn thân tuôn mồ hôi,</p>
+<p class="viet">Như người bị bệnh nặng.</p>
+<p class="viet">A-tu-la La-hầu-la trả lời bằng bài kệ:</p>
+<p class="viet">Cù-đàm thuyết chú kệ;</p>
+<p class="viet">Nếu không nhanh bỏ trăng.</p>
+<p class="viet">Đầu vỡ làm bảy mảnh,</p>
+<p class="viet">Chịu khổ như sắp chết.</p>
+<p class="viet">A-tu-la Bà-trĩ lại nói bài kệ:</p>
+<p class="viet">Phật xuất hiện, hiếm có;</p>
+<p class="viet">An ổn cho thế gian.</p>
+<p class="viet">Ngài thuyết kệ khiến cho</p>
+<p class="viet">La-hầu bỏ mặt trăng.</p>
+<p class="viet">Phật nói kinh này rồi, bấy giờ Nguyệt Thiên tử sau khi những điều Phật thuyết, hoan hỷ tùy hỷ, làm lễ rồi lui.</p>
+<span class="kinh-cite">SA 583 - T99 0155a08–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+A-tu-la vương La-hầu-la che mặt trăng, Nguyệt Thiên tử sợ hãi đến quy y Phật, xin cứu thoát. Thế Tôn nói kệ, La-hầu-la liền bỏ mặt trăng, kinh hoảng trở về. Vua A-tu-la giải thích: nếu không bỏ mặt trăng thì đầu vỡ làm bảy mảnh, vì Phật xuất hiện ở đời là hiếm có, an ổn cho thế gian.
+
+## 4. SA588 - Kinh Tứ Luân (<span class="han">四轉輪</span>)
 
 <div class="kinh"><div class="kinh-head">Voi lớn trong bùn - SA 588 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有一天子，容色絕妙，於後夜時來詣佛所，稽首佛足，身諸光明遍照祇樹給孤獨園。時，彼天子說偈問佛：「有四轉九門，  充滿貪欲住，<br> 深溺烏泥中，  大象云何出？」爾時，世尊說偈答言：「斷愛喜長縻，  貪欲等諸惡，<br> 拔愛欲根本，  正向於彼處。」時，彼天子復說偈言：「久見婆羅門，  逮得般涅槃，<br> 一切怖已過，  永超世恩愛。」時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
@@ -93,7 +142,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 588 - T99 0156b01–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa588/vi/tue_sy-thang" target="_blank" rel="noopener">sa588/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA590 - Kinh Giác Thụy Miên (<span class="han">古客</span>)
+## 5. SA590 - Kinh Giác Thụy Miên (<span class="han">古客</span>)
 
 <div class="kinh"><div class="kinh-head">Ai thức, ai ngủ - SA 590 ¶1-16</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時，拘薩羅國有諸商人，五百乘車，共行治生，至曠野中。曠野有五百群賊在後隨逐，伺便欲作劫盜。時，曠野中有一天神，止住路側。「時，彼天神作是念：『當往詣彼拘薩羅國諸商人所，問其義理。若彼商人喜我所問，時解說者，我當方便令其安隱，得脫賊難；若不喜我所問者，當放捨之，如餘天神。』「時，彼天神作是念已，即放身光，遍照商人車營，而說偈言：「『誰於覺睡眠，  誰復睡眠覺，<br>  誰有解此義，  誰能為我說。』「爾時，商人中有一優婆塞信佛、信法、信比丘僧，一心向佛、法、僧，歸依佛、法、僧，於佛離疑，於法、僧離疑，於苦、集、滅、道離疑，見四聖諦得第一無間等果，在商人中與諸商人共為行侶。彼優婆塞於後夜時端坐思惟，繫念在前，於十二因緣逆順觀察，所謂是事有故是事有，是事起故是事起。謂緣無明行，緣行識，緣識名色，緣名色六入處，緣六入處觸，緣觸受，緣受愛，緣愛取，緣取有，緣有生，緣生老、死、憂、悲、惱、苦。如是純大苦聚集；如是無明滅則行滅，行滅則識滅，識滅則名色滅，名色滅則六入處滅，六入處滅則觸滅，觸滅則受滅，受滅則愛滅，愛滅則取滅，取滅則有滅，有滅則生滅，生滅則老、死、憂、悲、惱、苦滅，如是如是純大苦聚滅。「時，彼優婆塞如是思惟已，而說偈言：「『我於覺睡眠，  我於睡眠覺，<br>  我解知此義，  能為人記說。』「時，彼天神問優婆塞：『云何覺睡眠？云何睡眠覺？云何能解知？云何能記說？』「時，優婆塞說偈答言：「『貪欲及瞋恚，  愚癡得離欲，<br>  漏盡阿羅漢，  正智心解脫，<br>  彼則為覺悟，  我於彼睡眠，<br>  不知因生苦，  及苦因緣集，<br>  於此一切苦，  得無餘滅盡，<br>  又不知正道，  等趣息苦處，<br>  斯等為常眠，  我於彼則覺，<br>  如是覺睡眠，  如是睡眠覺，<br>  如是善知義，  如是能記說。』「時，彼天神復說偈言：「『善哉覺睡眠，  善哉眠中覺，<br>  善哉解知義，  善哉能記說，<br>  久遠乃今見，  諸兄弟而來，<br>  緣汝恩力故，  令諸商人眾，<br>  得免於劫賊，  隨道安樂去。』「如是，諸比丘！彼拘薩羅澤中諸商人眾皆得安隱從曠野出。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -120,7 +169,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 590 - T99 0156c04–0157a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa590/vi/tue_sy-thang" target="_blank" rel="noopener">sa590/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA591 - Kinh Thâu-ba-la (<span class="han">輸波羅</span>)
+## 6. SA591 - Kinh Thâu-ba-la (<span class="han">輸波羅</span>)
 
 <div class="kinh"><div class="kinh-head">Chê dục mà buông theo dục - SA 591 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時，海洲上優婆塞至他優婆塞舍會坐，極毀呰欲，言：『此欲者，虛妄不實，欺誑之法，猶如幻化，誑於嬰兒。』還自己舍，恣於五欲，是優婆塞舍有天神止住。時，彼天神作是念：『是優婆塞不勝不類，於餘優婆塞舍會坐眾中極毀呰欲，言：「如是欲者，虛偽不實，欺誑之法，如誑嬰兒。」還己舍已，自恣五欲，我今寧可發令覺悟。』而說偈言：「『於大聚會中，  毀呰欲無常，<br>  自沒於愛欲，  如牛溺深泥。<br>  我觀彼會中，  諸優婆塞等，<br>  多聞明解法，  奉持於淨戒。<br>  汝見彼樂法，  而說欲無常，<br>  如何自恣欲，  不斷於貪愛，<br>  何故樂世間，  畜妻子眷屬。』「時，彼天神如是如是開覺彼優婆塞已。如是如是彼優婆塞覺悟已，剃除鬚髮，著袈裟衣，正信非家，出家學道，精勤修習，盡諸有漏，得阿羅漢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -137,7 +186,159 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 591 - T99 0157a27–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa591/vi/tue_sy-thang" target="_blank" rel="noopener">sa591/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA594 - Kinh Thủ Thiên Tử (<span class="han">首長者生天</span>)
+## 7. SA592 - Cấp Cô Độc gặp Phật lần đầu
+
+<div class="kinh"><div class="kinh-head">Cấp Cô Độc gặp Phật lần đầu - SA 592 1-90</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城寒林中丘塚間。時，給孤獨長者有小因緣至王舍城，止宿長者舍。夜見長者告其妻子、僕使、作人言：「汝等皆起，破樵然火，炊飯作餅調和眾味，莊嚴堂舍。」給孤獨長者見已，作是念：「今此長者何所為作，為嫁女娶婦耶？為請賓客、國王、大臣耶？」念已，即問長者：「汝何所作？為嫁女娶婦？為請賓客、國王、大臣耶？」時，彼長者答給孤獨長者言：「我不嫁女娶婦，亦不請呼國王、大臣，唯欲請佛及比丘僧，設供養耳。」時，給孤獨長者聞未曾聞佛名字已，心大歡喜，身諸毛孔皆悉怡悅，問彼長者言：「何名為佛？」長者答言：「有沙門瞿曇，是釋種子，於釋種中剃除鬚髮，著袈裟衣，正信非家，出家學道，得阿耨多羅三藐三菩提，是名為佛。」給孤獨長者言：「云何名僧？」彼長者言：「若婆羅門種剃除鬚髮，著袈裟衣，信家非家，而隨佛出家；或剎利種、毘舍種、首陀羅種善男子等剃除鬚髮，著袈裟衣，正信非家，彼佛出家而隨出家，是名為僧。今日請佛及現前僧，設諸供養。」給孤獨長者問彼長者言：「我今可得往見世尊不？」彼長者答言：「汝且住此，我請世尊來至我舍，於此得見。」時，給孤獨長者即於其夜至心念佛，因得睡眠。天猶未明，忽見明相，謂天已曉，欲出其舍，行向城門，至城門下，夜始二更，城門未開，王家常法，待遠使命來往，至初夜盡，城門乃閉，中夜已盡，輒復開門，欲令行人早得往來。爾時，給孤獨長者見城門開，而作是念：「定是夜過天曉門開。」乘明相出於城門，出城門已，明相即滅，輒還闇冥。給孤獨長者心即恐怖，身毛為竪，得無為人及非人，或姦姣人恐怖我耶？即便欲還。爾時，城門側有天神住。時，彼天神即放身光，從其城門至寒林丘塜間光明普照，告給孤獨長者言：「汝且前進，可得勝利，慎勿退還。」時，彼天神即說偈言：「善良馬百匹，黃金滿百斤，騾車及馬車，各各有百乘，種種諸珍奇，重寶載其上，宿命種善根，得如此福報，若人宗重心，向佛行一步，十六分之一，過前福之上。「是故，長者！汝當前進，慎勿退還！」即復說偈：「雪山大龍象，純金為莊飾，巨身長大牙，以此象施人，不及向佛福，十六分之一。「是故，長者！當速前進，得其大利，非退還也。」復說偈言：「金菩闍國女，其數有百人，種種眾妙寶，瓔珞具莊嚴，以是持施與，不及行向佛，一步之功德，十六分之一。「是故，長者！當速前進，得其勝利，非退還也。」時，給孤獨長者問天神言：「賢者！汝是何人？」天神答言：「我是摩頭息揵大摩那婆先，是長者善知識，於尊者舍利弗、大目揵連所起信敬心，緣斯功德，今得生天，典此城門，是故告長者：『但當進前，慎莫退還，前進得利，非退還也。』」時，給孤獨長者作是念：「佛興於世，非為小事；得聞正法，亦非小事。是故天神勸我令進，往見世尊。」時，給孤獨長者尋其光明，逕至寒林丘塜間。爾時，世尊出房露地經行，給孤獨長者遙見佛已，即至其前，以俗人禮法恭敬問訊：「云何？世尊！安隱臥不？」爾時，世尊說偈答言：「婆羅門涅槃，是則常安樂，愛欲所不染，解脫永無餘。斷一切希望，調伏心熾燃，心得寂止息，止息安隱眠。」爾時，世尊將給孤獨長者往入房中，就座而坐，端身繫念。爾時，世尊為其說法，示、教、照、喜已，世尊說：「諸法無常，宜布施福事、持戒福事、生天福事，欲味、欲患、欲出，遠離之福。」給孤獨長者聞法、見法、得法、入法、解法，度諸疑惑，不由他信，不由他度，入正法、律，心得無畏，即從座起，正衣服，為佛作禮，右膝著地，合掌白佛言：「已度。世尊！已度。善逝！我從今日盡其壽命，歸佛、歸法、歸比丘僧，為優婆塞，證知我。」爾時，世尊問給孤獨長者：「汝名何等？」長者白佛：「名須達多。以常給孤貧辛苦故，時人名我為給孤獨。」世尊復問：「汝居何處？」長者白佛言：「世尊！在拘薩羅人間，城名舍衛，唯願世尊來舍衛國，我當盡壽供養衣被、飲食、房舍、床臥、隨病湯藥。」佛問長者：「舍衛國有精舍不？」長者白佛：「無也，世尊！」佛告長者：「汝可於彼建立精舍，令諸比丘往來宿止。」長者白佛：「但使世尊來舍衛國，我當造作精舍僧房，令諸比丘往來止住。」爾時，世尊默然受請。時，長者知佛世尊默然受請已，從座起，稽首佛足而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ trưởng giả Cấp Cô Độc có chút việc đến thành Vương xá, ngủ đêm lại ở một nhà trưởng giả nọ. Ban đêm, nghe thấy gia chủ bảo với vợ con, tôi tớ, người giúp việc rằng:</p>
+<p class="viet">“Các người nên thức dậy, sửa soạn củi lửa, nấu cơm làm bánh, sửa soạn thức ăn ngon và trang hoàng nhà cửa.”</p>
+<p class="viet">Trưởng giả Cấp Cô Độc nghe vậy nghĩ thầm: ‘Người gia chủ này hôm nay làm gì đây? Hoặc là gả con gái, hay là cưới vợ cho con, hay là mời khách vua, quan?’ Suy nghĩ xong, liền hỏi gia chủ:</p>
+<p class="viet">“Ông làm gì? Có phải là gả con gái, hay cưới dâu, hoặc mời khách vua quan?”</p>
+<p class="viet">Gia chủ này trả lời ông Cấp Cô Độc :</p>
+<p class="viet">“Tôi không gả con, không cưới dâu, không mời khách vua quan gì cả, mà chỉ muốn thỉnh Phật và Tỳ-kheo Tăng để cúng dường.”</p>
+<p class="viet">Chưa bao giờ trưởng giả Cấp Cô Độc nghe danh tự Phật, mà nay được nghe lòng hết sức vui mừng, toàn thân rợn chân lông, vui mừng hỏi gia chủ kia:</p>
+<p class="viet">“Thế nào gọi là Phật?”</p>
+<p class="viet">Gia chủ đáp:</p>
+<p class="viet">“Có Sa-môn Cù-đàm thuộc dòng Thích-ca, trong dòng họ Thích, cạo bỏ râu tóc, mặc áo ca-sa, chánh tín, không nhà, xuất gia học đạo, đắc Vô thượng Chánh đẳng Chánh giác. Đó gọi là Phật.”</p>
+<p class="viet">Trưởng giả Cấp Cô Độc hỏi:</p>
+<p class="viet">“Thế nào gọi là Tăng?”</p>
+<p class="viet">Gia chủ kia đáp:</p>
+<p class="viet">“Nếu người thuộc dòng Bà-la-môn, cạo bỏ râu tóc, mặc áo ca-sa, chánh tín, không nhà, theo Phật xuất gia; hoặc người thuộc dòng Sát-lợi, Tỳ-xá, Thủ-đà-la, những thiện nam này cạo bỏ râu tóc, mặc áo ca-sa, chánh tín, không nhà, theo Phật xuất gia. Đó gọi là Tăng. Hôm nay tôi thỉnh Phật và hiện tiền Tăng thiết lễ cúng dường.”</p>
+<p class="viet">Trưởng giả Cấp Cô Độc hỏi gia chủ kia:</p>
+<p class="viet">“Hôm nay tôi có thể đến gặp Thế Tôn được không?”</p>
+<p class="viet">Gia chủ kia đáp:</p>
+<p class="viet">“Ông cứ ở đây. Tôi thỉnh Thế Tôn đến nhà tôi, ở đây ông sẽ gặp Ngài.”</p>
+<p class="viet">Bấy giờ, trưởng giả Cấp Cô Độc suốt đêm hôm ấy hết lòng nghĩ đến Phật được ngủ một giấc ngon. Trời vẫn chưa sáng, bỗng thấy tướng sáng, tưởng đâu trời đã sáng, bèn đi ra khỏi nhà, đi về phía cửa thành. Đến dưới cửa thành, đêm mới canh hai, cửa thành chưa mở. Theo thường pháp của vua phải đợi lệnh mới cho đi lại. Hết canh một, cửa thành mới đóng. Đến cuối giữa đêm mới lại mở cửa cho người đi lại sớm. Khi trưởng giả Cấp Cô Độc thấy cửa thành mở, nghĩ thầm: ‘Đúng là qua đêm, trời sáng, cửa mở, theo tướng sáng ra khỏi thành.’</p>
+<p class="viet">Đến khi ông ra khỏi cửa thành rồi tướng sáng liền tắt, bỗng trở lại tối tăm. Trưởng giả Cấp Cô Độc cảm thấy trong lòng sợ hãi, toàn thân lông dựng đứng. “Có lẽ bị người lạ hay ma quỷ, hoặc kẻ gian làm cho ta sợ hãi đây?” Ông vội vàng muốn trở về. Bấy giờ, bên cửa thành có Thiên thần đang cư ngụ, thân tỏa ánh sáng từ cửa thành kia đến nghĩa địa Hàn lâm, ánh sáng chiếu khắp, Thiên thần bảo trưởng giả Cấp Cô Độc:</p>
+<p class="viet">“Ông hãy đi tới, có thể được lợi ích tốt đẹp, đừng trở lui.”</p>
+<p class="viet">Thiên thần liền nói kệ:</p>
+<p class="viet">Ngựa hay cả trăm con,</p>
+<p class="viet">Vàng ròng đầy trăm cân,</p>
+<p class="viet">Xe la và xe ngựa,</p>
+<p class="viet">Mỗi thứ đến trăm cổ,</p>
+<p class="viet">Đủ các thứ quý báu,</p>
+<p class="viet">Đều chất đầy trên đó.</p>
+<p class="viet">Do thiện căn đời trước,</p>
+<p class="viet">Được phước báu như vậy,</p>
+<p class="viet">Nếu người tâm kính trọng,</p>
+<p class="viet">Hướng Phật đi một bước,</p>
+<p class="viet">Được phước này nhiều hơn,</p>
+<p class="viet">So với phước trên kia,</p>
+<p class="viet">Bằng một phần mười sáu.</p>
+<p class="viet">“Thế nên trưởng giả cứ đi tới trước, chớ trở lui.”</p>
+<p class="viet">Thiên thần lại nói tiếp kệ:</p>
+<p class="viet">Long tượng tại núi Tuyết,</p>
+<p class="viet">Trang sức bằng vàng ròng,</p>
+<p class="viet">Thân to, ngà dài lớn,</p>
+<p class="viet">Đem voi này cho người,</p>
+<p class="viet">Chẳng bằng phước hướng Phật,</p>
+<p class="viet">Chỉ một phần mười sáu.</p>
+<p class="viet">“Thế nên trưởng giả mau đi tới trước, được lợi ích lớn, đừng trở lui.”</p>
+<p class="viet">Thiên thần liền nói kệ:</p>
+<p class="viet">Gái nước Kim-bồ-xà,</p>
+<p class="viet">Số đến cả trăm người,</p>
+<p class="viet">Đủ các thứ báu đẹp,</p>
+<p class="viet">Trang sức đầy châu ngọc,</p>
+<p class="viet">Đem bố thí tất cả,</p>
+<p class="viet">Cũng chẳng bằng công đức,</p>
+<p class="viet">Hướng đến Phật một bước,</p>
+<p class="viet">Bằng một phần mười sáu.</p>
+<p class="viet">“Thế nên, trưởng giả mau đi nhanh tới trước, sẽ được lợi ích tốt đẹp, đừng trở lui.”</p>
+<p class="viet">Trưởng giả Cấp Cô Độc hỏi Thiên thần:</p>
+<p class="viet">“Hiền giả! Hiền giả là ai?”</p>
+<p class="viet">Thiên thần đáp:</p>
+<p class="viet">“Tôi là Ma-đầu-tức-kiện-đại ma-na-bà, trước đây là người quen của trưởng giả, đối với Tôn giả Xá-lợi-phất, Đại Mục-kiền-liên tôi khởi lòng tin kính, do công đức này được sanh cõi trời, trấn giữ cả thành này. Thế nên tôi bảo trưởng giả chỉ nên đi tới trước, chớ có trở lui cứ đi tới trước sẽ được lợi ích lớn, đừng trở về.”</p>
+<p class="viet">Trưởng giả Cấp Cô Độc suy nghĩ: “Đức Phật xuất hiện ở thế gian chẳng phải là việc nhỏ. Được nghe Chánh pháp chẳng phải là chuyện nhỏ. Bởi thế Thiên thần khuyên ta nên đi tới gặp Phật”.</p>
+<p class="viet">Bấy giờ trưởng giả Cấp Cô Độc theo ánh sáng kia, đi qua nghĩa địa Hàn lâm. Bấy giờ, Thế Tôn ra khỏi phòng, đi kinh hành nơi đất trống, trưởng giả từ xa trông thấy Phật rồi, liền tiến tới trước, theo pháp của thế gian cung kính thăm hỏi:</p>
+<p class="viet">“Bạch Thế Tôn, Ngài có được an ổn?”</p>
+<p class="viet">Thế Tôn nói kệ:</p>
+<p class="viet">Bà-la-môn, Niết-bàn,</p>
+<p class="viet">Là luôn luôn an vui,</p>
+<p class="viet">Chẳng đắm nhiễm ái dục,</p>
+<p class="viet">Đã vĩnh viễn giải thoát,</p>
+<p class="viet">Dứt tất cả mong cầu,</p>
+<p class="viet">Điều phục tâm hừng hẫy,</p>
+<p class="viet">Tâm được lặng, dừng bặt,</p>
+<p class="viet">Tâm lặng, ngủ an ổn.</p>
+<p class="viet">Thế Tôn dẫn trưởng giả Cấp Cô Độc vào trong phòng, ngồi trên chỗ ngồi, thân ngay thẳng, hệ niệm. Khi ấy Thế Tôn vì trưởng giả thuyết pháp, chỉ dạy, soi sáng, làm cho vui mừng. Xong rồi, Thế Tôn nói về các pháp vô thường, khuyên làm việc phước bố thí, trì giới, làm việc phước để sanh về cõi trời, vị ngọt của dục, tai hại của dục và sự xuất ly dục. Trưởng giả nghe pháp, thấy pháp, đắc pháp, thâm nhập pháp, hiểu rõ pháp, dứt hết mọi nghi hoặc, chẳng phải do người khác, được tin, chẳng phải do người khác được độ, vào Chánh pháp luật, tâm được vô úy, liền từ chỗ ngồi đứng lên, sửa lại y phục đảnh lễ Phật, gối phải sát đất, chắp tay bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con đã được độ! Bạch Thiện Thệ, con đã được độ. Từ nay đến suốt đời con quy y Phật, quy y Pháp, quy y Tăng, được làm Ưu-bà-tắc, xin chứng tri cho con!”</p>
+<p class="viet">Thế Tôn hỏi trưởng giả Cấp Cô Độc:</p>
+<p class="viet">“Ông tên là gì?”</p>
+<p class="viet">Trưởng giả bạch Phật:</p>
+<p class="viet">“Con tên là Tu-đạt-đa. Vì con thường hay giúp đỡ cho người cô độc khốn khổ nên người đương thời gọi con là Cấp Cô Độc.”</p>
+<p class="viet">Thế Tôn lại hỏi:</p>
+<p class="viet">“Ông ở đâu?”</p>
+<p class="viet">Trưởng giả bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con ở tại xứ Câu-tát-la, thành Xá-vệ. Xin Thế Tôn đến nước Xá-vệ. Con sẽ suốt đời cúng dường y phục, thức ăn, phòng xá, giường nằm và thuốc men tùy bệnh.”</p>
+<p class="viet">Phật hỏi trưởng giả:</p>
+<p class="viet">“Nước Xá-vệ có tinh xá không?”</p>
+<p class="viet">Trưởng giả bạch Phật:</p>
+<p class="viet">“Thưa không.”</p>
+<p class="viet">Phật bảo trưởng giả:</p>
+<p class="viet">“Ông hãy ở nơi ấy kiến lập tinh xá để các Tỳ-kheo lui tới tạm trú.”</p>
+<p class="viet">Trưởng giả bạch Phật:</p>
+<p class="viet">“Con chỉ mong Thế Tôn đến nước Xá-vệ, con sẽ cất tinh xá, Tăng phòng để các Tỳ-kheo lui tới dừng nghỉ.”</p>
+<p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời, trưởng giả biết Thế Tôn im lặng nhận lời, từ chỗ ngồi đứng lên, cúi đầu lễ chân Phật rồi lui ra.</p>
+<span class="kinh-cite">SA 592 - T99 0157b19–0158b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Trưởng giả Cấp Cô Độc ngủ nhờ ở Vương xá, nghe gia chủ sửa soạn cúng dường Phật và Tăng, lòng vui mừng muốn gặp Phật. Đêm ấy ông lên đường, được Thế Tôn thuyết pháp, thấy pháp, chứng pháp, quy y Tam Bảo. Ông thỉnh Phật về nước Xá-vệ và hứa cất tinh xá, Tăng phòng; Thế Tôn im lặng nhận lời.
+
+## 8. SA593 - Thiên tử Cấp Cô Độc tán thán
+
+<div class="kinh"><div class="kinh-head">Thiên tử Cấp Cô Độc tán thán - SA 593 1-44</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，給孤獨長者疾病命終，生兜率天，為兜率天子，作是念：「我不應久住於此，當往見世尊。」作是念已，如力士屈申臂頃，於兜率天沒，現於佛前，稽首佛足，退坐一面。時，給孤獨天子身放光明，遍照祇樹給孤獨園。時，給孤獨天子而說偈言：「於此祇桓林，仙人僧住止，諸王亦住此，增我歡喜心，深信淨戒業，智慧為勝壽，以此淨眾生，非族姓財物，大智舍利弗，正念常寂默，閑居修遠離，初建業良友。」說此偈已，即沒不現。爾時，世尊其夜過已，入於僧中，敷尼師壇，於眾前坐，告諸比丘：「今此夜中，有一天子，容色絕妙，來詣我所，稽首我足，退坐一面。而說偈言：「於此祇桓林，仙人僧住止，諸王亦住此，增我歡喜心，深信淨戒業，智慧為勝壽，以此淨眾生，非族姓財物，大智舍利弗，正念常寂默，閑居修遠離，初建業良友。」爾時，尊者阿難白佛言：「世尊！如我解世尊所說，給孤獨長者生彼天上，來見世尊，然彼給孤獨長者於尊者舍利弗極相敬重。」佛告阿難：「如是，如是。阿難！給孤獨長者生彼天上，來見於我。」爾時，世尊以尊者舍利弗故，而說偈言：「一切世間智，唯除於如來，比舍利弗智，十六不及一。如舍利弗智，天人悉同等，比於如來智，十六不及一。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, rừng cây Kỳ-đà, vườn Cấp cô độc.</p>
+<p class="viet">Bấy giờ, trưởng giả Cấp Cô Độc bị bệnh nặng, từ trần sanh về cung trời Đâu-suất, làm Thiên tử cõi trời này, suy nghĩ rằng: “Ta chẳng nên ở đây lâu, nên đến gặp Đức Thế Tôn”. Nghĩ như thế rồi, trong khoảnh khắc như người lực sĩ co duỗi cánh tay, biến mất từ trời Đâu-suất, hiện ra trước Phật, cúi đầu lễ chân Phật, rồi lui ngồi một bên. Thiên tử Cấp Cô Độc thân tỏa ánh sáng chiếu khắp rừng Kỳ-đà, vườn Cấp cô độc. Bấy giờ, Thiên tử Cấp Cô Độc nói kệ:</p>
+<p class="viet">Nơi rừng Kỳ-hoàn này,</p>
+<p class="viet">Tiên nhân Tăng trụ đó;</p>
+<p class="viet">Các Vua cũng ở đó,</p>
+<p class="viet">Khiến con càng vui mừng.</p>
+<p class="viet">Tin sâu nghiệp, tịnh giới,</p>
+<p class="viet">Trí tuệ, thọ tối thắng;</p>
+<p class="viet">Lấy đó tịnh chúng sanh,</p>
+<p class="viet">Không dòng họ, tài vật.</p>
+<p class="viet">Xá-lợi-phất Đại trí,</p>
+<p class="viet">Chánh niệm thường tịch tĩnh;</p>
+<p class="viet">An nhàn tu viễn ly,</p>
+<p class="viet">Bạn lành người mới học.</p>
+<p class="viet">Nói kệ này xong liền biến mất.</p>
+<p class="viet">Đức Thế Tôn sau đêm ấy, vào trong chúng Tăng trải tọa cụ ngồi trước chúng rồi bảo các Tỳ-kheo:</p>
+<p class="viet">“Trong đêm này có một Thiên tử dung mạo tuyệt diệu, đi đến chỗ Ta, cúi đầu lễ dưới chân Ta, rồi ngồi lui qua một bên nói kệ:</p>
+<p class="viet">Ở rừng Kỳ-hoàn này,</p>
+<p class="viet">Tiên nhân Tăng trụ đó;</p>
+<p class="viet">Các Vua cũng ở đó,</p>
+<p class="viet">Khiến con càng vui mừng.</p>
+<p class="viet">Tin sâu nghiệp tịnh giới,</p>
+<p class="viet">Trí tuệ, thọ tối thắng;</p>
+<p class="viet">Lấy đó tịnh chúng sanh,</p>
+<p class="viet">Không dòng họ, tài vật.</p>
+<p class="viet">Xá-lợi-phất Đại trí,</p>
+<p class="viet">Chánh niệm thường tịch tĩnh;</p>
+<p class="viet">An nhàn tu viễn ly,</p>
+<p class="viet">Bạn lành người mới học.</p>
+<p class="viet">Bấy giờ, Tôn giả A-nan bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, như con hiểu lời Thế Tôn nói, gia chủ Cấp Cô Độc sanh lên cõi trời kia rồi đến diện kiến Thế Tôn, nhưng gia chủ Cấp Cô Độc kia, đối với Tôn giả Xá-lợi-phất rất mực kính trọng.”</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">“Này A-nan, đúng thế! Này A-nan, gia chủ Cấp Cô Độc sanh về cõi trời kia rồi đến gặp Ta.”</p>
+<p class="viet">Thế Tôn vì Tôn giả Xá-lợi-phất nói kệ:</p>
+<p class="viet">Tất cả trí thế gian,</p>
+<p class="viet">Chỉ trừ trí Như Lai;</p>
+<p class="viet">So trí Xá-lợi-phất,</p>
+<p class="viet">Không bằng phần mười sáu.</p>
+<p class="viet">Như trí Xá-lợi-phất,</p>
+<p class="viet">Cùng tất cả trời người;</p>
+<p class="viet">So với trí Như Lai,</p>
+<p class="viet">Không bằng phần mười sáu.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 593 - T99 0158b25–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Trưởng giả Cấp Cô Độc mạng chung sanh lên cõi trời Đâu-suất, liền trở về đảnh lễ Phật, nói kệ tán thán rừng Kỳ-hoàn, nghiệp, giới, trí tuệ và Tôn giả Xá-lợi-phất. Sáng hôm sau Thế Tôn kể lại cho đại chúng, Tôn giả A-nan đoán biết đó là Thiên tử Cấp Cô Độc; Phật xác nhận và nói kệ trí Xá-lợi-phất so với trí Như Lai không bằng phần mười sáu.
+
+## 9. SA594 - Kinh Thủ Thiên Tử (<span class="han">首長者生天</span>)
 
 <div class="kinh"><div class="kinh-head">Ba pháp không biết đủ - SA 594 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住曠野精舍。時，有曠野長者疾病命終，生無熱天。生彼天已，即作是念：「我今不應久於此住，不見世尊。」作是念已，如力士屈申臂頃，從無熱天沒，現於佛前。時，彼天子天身委地，不能自立，猶如酥油委地，不能自立。如是，彼天子天身細軟，不自持立。爾時，世尊告彼天子：「汝當變化作此麁身，而立於地。」時，彼天子即自化形，作此麁身，而立於地。於是，天子前禮佛足，退坐一面。爾時，世尊告手天子：「汝手天子，本於此間為人身時，所受經法，今故憶念不悉忘耶？」手天子白佛言：「世尊！本所受持，今悉不忘。本人間時，有所聞法，不盡得者，今亦憶念，如世尊善說。世尊說言：『若人安樂處，能憶持法，非為苦處。』此說真實。如世尊在閻浮提，種種雜類，四眾圍遶，而為說法，彼諸四眾聞佛所說，皆悉奉行。我亦如是，於無熱天上，為諸天人大會說法，彼諸天眾悉受修學。」佛告手天子：「汝於此人間時，於幾法無厭足故，而得生彼無熱天中？」手天子白佛：「世尊！我於三法無厭足故，身壞命終，生無熱天。何等三法？我於見佛無厭故，身壞命終生無熱天；我於佛法無厭足故，生無熱天；供養眾僧無厭足故，身壞命終，生無熱天。」時，手天子即說偈言：「見佛無厭足，  聞法亦無厭，<br> 供養於眾僧，  亦未曾知足，<br> 受持賢聖法，  調伏慳著垢，<br> 三法不知足，  故生無熱天。」時，手天子聞佛所說，歡喜隨喜，即沒不現。</p>
@@ -161,7 +362,90 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 594 - T99 0159a02–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa594/vi/tue_sy-thang" target="_blank" rel="noopener">sa594/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA597 - Kinh Thiên Tử (2) (<span class="han">顏色</span>)
+## 10. SA595 - Bảy Tỳ-kheo sanh cõi Vô phiền
+
+<div class="kinh"><div class="kinh-head">Bảy Tỳ-kheo sanh cõi Vô phiền - SA 595 1-74</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有無煩天子，容色絕妙，來詣佛所，稽首佛足，退坐一面。其身光明遍照祇樹給孤獨園。時，彼天子而說偈言：「生彼無煩天，解脫七比丘，貪瞋恚已盡，超世度恩愛，誰度於諸流，難度死魔軍，誰斷死魔縻，永超煩惱軛。」爾時，世尊說偈答言：「尊者優波迦，及波羅揵荼、弗迦羅娑梨、跋提、揵陀疊、亦婆休難提，及波毘瘦［少／兔］，如是等一切，悉皆度諸流，斷絕死魔縻，度彼難度者，斷諸死魔縻，超越諸天軛，說甚深妙法，覺悟難知者，巧便問深義，汝今為是誰？」時，彼天子說偈白佛：「我是阿那含，生彼無煩天，故能知斯等，解脫七比丘，盡貪欲瞋恚，永超世恩愛。」爾時，世尊復說偈言：「眼耳鼻舌身，第六意入處，若彼名及色，得無餘滅盡，能知此諸法，解脫七比丘，貪有悉已盡，永超世恩愛。」時，彼天子復說偈言：「鞞跋楞伽村，我於彼中住，名難提婆羅，造作諸瓦器，迦葉佛弟子，持優婆塞法，供養於父母，離欲修梵行，世世為我友，我亦彼知識，如是等大士，宿命共和合，善修於身心，持此後邊身。」爾時，世尊復說偈言：「如是汝賢士，如汝之所說，鞞跋楞伽村，名難提婆羅，迦葉佛弟子，受優婆塞法，供養於父母，離欲修梵行，昔是汝知識，汝亦彼良友，如是諸正士，宿命共和合，善修其身心，持此後邊身。」佛說此經已，時彼天子聞佛所說，歡喜隨喜，即沒不現。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử Vô phiền tướng mạo tuyệt diệu, đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, thân tỏa ánh sáng chiếu khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Bấy giờ Thiên tử nói kệ:</p>
+<p class="viet">Sanh cõi trời Vô phiền,</p>
+<p class="viet">Bảy Tỳ-kheo giải thoát;</p>
+<p class="viet">Tham, sân, nhuế đã hết,</p>
+<p class="viet">Siêu thoát vượt ân ái.</p>
+<p class="viet">Ai qua khỏi các dòng,</p>
+<p class="viet">Quân ma chết khó vượt?</p>
+<p class="viet">Ai bứt cùm ma chết,</p>
+<p class="viet">Trọn thoát gông phiền não?</p>
+<p class="viet">Thế Tôn nói kệ đáp:</p>
+<p class="viet">Tôn giả Ưu-ba-ca,</p>
+<p class="viet">Cùng Ba-lợi-kiện-trà;</p>
+<p class="viet">Phất-ca-la-sa-lê,</p>
+<p class="viet">Bạt-đề, Kiền-đà-điệp.</p>
+<p class="viet">Với Bà-hưu-nan-đề,</p>
+<p class="viet">Và Bà-tỳ-sấu-nậu;</p>
+<p class="viet">Tất cả bảy vị này,</p>
+<p class="viet">Đều vượt qua các dòng.</p>
+<p class="viet">Bứt tuyệt cùm ma chết,</p>
+<p class="viet">Vượt chỗ khó vượt kia;</p>
+<p class="viet">Bứt cùm các ma chết,</p>
+<p class="viet">Siêu việt ách cõi trời.</p>
+<p class="viet">Nói pháp rất thâm diệu,</p>
+<p class="viet">Giác ngộ người khó biết;</p>
+<p class="viet">Khéo hỏi nghĩa sâu xa,</p>
+<p class="viet">Hiện nay người là ai?</p>
+<p class="viet">Thiên tử ấy nói kệ bạch Phật:</p>
+<p class="viet">Con là A-na-hàm,</p>
+<p class="viet">Sanh cõi trời Vô phiền;</p>
+<p class="viet">Nên biết những điều ấy,</p>
+<p class="viet">Bảy Tỳ-kheo giải thoát.</p>
+<p class="viet">Hết tham dục, sân nhuế,</p>
+<p class="viet">Trọn thoát mọi ân ái.</p>
+<p class="viet">Bấy giờ, Thế Tôn lại nói kệ:</p>
+<p class="viet">Mắt, tai, mũi, lưỡi, thân,</p>
+<p class="viet">Ý nhập xứ thứ sáu;</p>
+<p class="viet">Nếu danh kia và sắc,</p>
+<p class="viet">Được dứt sạch không còn.</p>
+<p class="viet">Biết rõ các pháp này,</p>
+<p class="viet">Bảy Tỳ-kheo giải thoát;</p>
+<p class="viet">Tham hữu đều đã hết,</p>
+<p class="viet">Trọn thoát mọi ân ái.</p>
+<p class="viet">Thiên tử lại nói kệ:</p>
+<p class="viet">Thôn Bệ-bạt-lăng-già,</p>
+<p class="viet">Con cư ngụ trong ấy;</p>
+<p class="viet">Tên Nan-đề-bà-la,</p>
+<p class="viet">Chuyên làm các đồ gốm.</p>
+<p class="viet">Đệ tử Phật Ca-diếp,</p>
+<p class="viet">Giữ pháp Ưu-bà-tắc;</p>
+<p class="viet">Cúng dường bậc cha mẹ,</p>
+<p class="viet">Lìa dục tu phạm hạnh.</p>
+<p class="viet">Đời đời làm bạn con,</p>
+<p class="viet">Con cũng bạn vị ấy;</p>
+<p class="viet">Các Chánh sĩ như vậy,</p>
+<p class="viet">Đời trước cùng hòa hợp,</p>
+<p class="viet">Khéo tu nơi thân tâm,</p>
+<p class="viet">Còn giữ thân cuối này.</p>
+<p class="viet">Bấy giờ Thế Tôn lại nói kệ:</p>
+<p class="viet">Ông là bậc Hiền sĩ,</p>
+<p class="viet">Như lời ông đã nói;</p>
+<p class="viet">Thôn Bệ-bạt-lăng-già,</p>
+<p class="viet">Tên Nan-đề-bà-la.</p>
+<p class="viet">Đệ tử Phật Ca-diếp,</p>
+<p class="viet">Thọ pháp Ưu-bà-tắc;</p>
+<p class="viet">Cúng dường bậc cha mẹ,</p>
+<p class="viet">Lìa dục tu phạm hạnh.</p>
+<p class="viet">Trước kia bạn của ông,</p>
+<p class="viet">Ông cũng là bạn họ;</p>
+<p class="viet">Các Chánh sĩ như vậy,</p>
+<p class="viet">Đời trước cùng hòa hợp,</p>
+<p class="viet">Khéo tu thân tâm kia,</p>
+<p class="viet">Còn giữ thân cuối này.</p>
+<p class="viet">Phật nói kinh này xong, Thiên tử nghe lời Phật dạy, tùy hỷ hoan hỷ rồi biến mất.</p>
+<span class="kinh-cite">SA 595 - T99 0159b05–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thiên tử cõi Vô phiền hỏi ai đã vượt các dòng, bứt cùm ma chết. Thế Tôn nói tên bảy vị: Ưu-ba-ca, Ba-lợi-kiện-trà, Phất-ca-la-sa-lê, Bạt-đề, Kiền-đà-điệp, Bà-hưu-nan-đề và Bà-tỳ-sấu-nậu, đều đã vượt khỏi trói buộc. Ngài còn nhắc rằng các vị ấy đời trước từng là bạn đồng tu của chính Thiên tử.
+
+## 11. SA597 - Kinh Thiên Tử (2) (<span class="han">顏色</span>)
 
 <div class="kinh"><div class="kinh-head">Thân tướng tốt đẹp - SA 597 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有一天子，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。身諸光明遍照祇樹給孤獨園。時，彼天子說偈問佛：「云何諸眾生，  受身得妙色？<br> 云何修方便，  而得乘出道？<br> 眾生住何法，  為何所修習，<br> 為何等眾生，  諸天所供養。」爾時，世尊說偈答言：「持戒明智慧，  自修習正受，<br> 正直心繫念，  熾然憂悉滅，<br> 得平等智慧，  其心善解脫，<br> 斯等因緣故，  受身得妙色，<br> 成就乘出道，  心住於中學，<br> 如是德備者，  為諸天供養。」時，彼天子復說偈言：「久見婆羅門，  逮得般涅槃，<br> 一切怖已過，  永超世恩愛。」時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1109", "sa1111", "sa1112", "sa1113", "sa1115", "sa1117", "sa1118", "sa1119", "sa1120", "de-thich", "tam-bao", "nhan-nhuc", "uposatha", "a-tu-la", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1109, 1111, 1112, 1113, 1115, 1117, 1118, 1119, 1120"
-uids: ["sa1109", "sa1111", "sa1112", "sa1113", "sa1115", "sa1117", "sa1118", "sa1119", "sa1120"]
+uids: ["sa1109", "sa1111", "sa1112", "sa1113", "sa1114", "sa1115", "sa1117", "sa1118", "sa1119", "sa1120"]
 heroImage: "/images/posts/sa1109-1120-hero-v1.webp"
 heroAlt: "Hai nhóm người ngồi đối diện quanh chiếc bàn tròn đang trò chuyện, không khí ôn hòa - Đế Thích kính Tam bảo: thắng bằng lời hay và lòng nhẫn, Tạp A-hàm 1109-1120"
 faq:
@@ -152,7 +152,95 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <span class="kinh-cite">SA 1113 - T99 0293c09–0294a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1113/vi/tue_sy-thang" target="_blank" rel="noopener">sa1113/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA1115 - Kinh Tiên Nhân (<span class="han">仙人</span>)
+## 5. SA1114 - Thích Đề-hoàn Nhân và đức tinh cần
+
+<div class="kinh"><div class="kinh-head">Thích Đề-hoàn Nhân và đức tinh cần - SA 1114 1-79</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時，阿修羅王興四種兵——象兵、馬兵、車兵、步兵。時，三十三天欲共鬪戰。時，天帝釋聞阿修羅王興四種兵——象兵、馬兵、車兵、步兵，來欲共戰。聞已，即告宿毘梨天子言：『阿公知不？阿修羅興四種兵——象兵、馬兵、車兵、步兵，欲與三十三天共戰。阿公可勅三十三天興四種兵——象兵、馬兵、車兵、步兵，與彼阿修羅共戰。』爾時，宿毘梨天子受帝釋教，還自天宮，慢緩寬縱，不勤方便。「阿修羅眾已出在道路，帝釋聞已，復告宿毘梨天子：『阿公！阿修羅軍已在道路，阿公可速告令起四種兵與阿修羅戰。』宿毘梨天子受帝釋教已，即復還宮，懈怠寬縱。「時，阿修羅王軍已垂至，釋提桓因聞阿修羅軍已在近路，復告宿毘梨天子：『阿公知不？阿修羅軍已在近路，阿公！速告諸天起四種兵。』「時，宿毘梨天子即說偈言：「『若有不起處，無為安隱樂，得如是處者，無作亦無憂。當與我是處，令我得安隱。』「爾時，帝釋說偈答言：「『若有不起處，無為安隱樂，若得是處者，無作亦無憂。汝得是處者，亦應將我去。』「宿毘梨天子復說偈言：「『若處無方便，不起安隱樂，若得彼處者，無作亦無憂。當與我是處，令我得安隱。』「時，天帝釋復說偈答言：「『若處無方便，不起安隱樂，若人得是處，無作亦無憂。汝得是處者，亦應將我去。』「宿毘梨天子復說偈言：「『若處不放逸，不起安隱樂，若人得是處，無作亦無憂。當與我是處，令得安隱樂。』「時，天帝釋復說偈言：「『若處不放逸，不起安隱樂，若人得是處，無作亦無憂。汝得是處者，亦應將我去。』「宿毘梨復說偈言：「『懶惰無所起，不知作已作，行欲悉皆會，當與我是處。』「時，天帝釋復說偈言：「『懶惰無所起，得究竟安樂，汝得彼處者，亦應將我去。』「宿毘梨天子復說偈言：「『無事亦得樂，無作亦無憂，若與我是處，令我得安樂。』「天帝釋復說偈言：「『若見若復聞，眾生無所作，汝得是處者，亦應將我去。汝若畏所作，不念於有為，但當速淨除，涅槃之徑路。』「時，宿毘梨天子嚴四兵——象兵、馬兵、車兵、步兵，與阿修羅戰，摧阿修羅眾，諸天得勝，還歸天宮。」佛告諸比丘：「釋提桓因興四種兵，與阿修羅戰，精勤得勝。諸比丘！釋提桓因於三十三天為自在王，常以精勤方便，亦常讚歎精勤之德。汝等比丘正信非家，出家學道，當勤精進，讚歎精勤。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ.</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Vào thời quá khứ, vua A-tu-la khởi bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh muốn đánh nhau với chư Thiên trời Tam thập tam. Lúc ấy, Thích Đề-hoàn Nhân nghe vua A-tu-la khởi bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, muốn đến gây chiến. Nghe rồi liền bảo Thiên tử Tú-tỳ-lê:</p>
+<p class="viet">“Bố biết không, A-tu-la đem bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, muốn gây chiến với trời Tam thập tam? Bố hãy ra lệnh chư Thiên cõi trời Tam thập tam đem bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, cùng đánh với A-tu-la kia.”</p>
+<p class="viet">Bấy giờ, Thiên tử Tú-tỳ-lê vâng lệnh Đế Thích trở về Thiên cung; biếng nhác, lơi lỏng, không nỗ lực chuẩn bị. Quân A-tu-la đã ở đường lộ. Đế Thích nghe như vậy lại bảo Thiên tử Tú-tỳ-lê:</p>
+<p class="viet">“Này Bố, quân A-tu-la đã ra giữa đường lộ, Bố hãy cấp tốc ra lệnh khởi bốn binh chủng ra đánh với A-tu-la.”</p>
+<p class="viet">Thiên tử Tú-tỳ-lê vâng lệnh Đế Thích trở lại Thiên cung, biếng nhác, lơi lỏng. Khi ấy vua A-tu-la đem quân áp sát. Thích Đề-hoàn Nhân nghe quân A-tu-la đã áp sát, lại bảo với Thiên tử Tú-tỳ-lê:</p>
+<p class="viet">“Bố có biết chăng? Quân A-tu-la đã áp sát. Bố hãy cấp tốc ra lệnh chư Thiên khởi bốn binh chủng.”</p>
+<p class="viet">Khi ấy Thiên tử Tú-tỳ-lê liền nói kệ:</p>
+<p class="viet">Nếu có nơi không khởi</p>
+<p class="viet">Vô vi mà an vui;</p>
+<p class="viet">Người được chỗ như vậy,</p>
+<p class="viet">Không làm, cũng không lo.</p>
+<p class="viet">Hãy cho tôi chỗ ấy,</p>
+<p class="viet">Để tôi được an ổn.</p>
+<p class="viet">Lúc ấy, Đế Thích nói kệ đáp lại:</p>
+<p class="viet">Nếu có chỗ không khởi,</p>
+<p class="viet">Vô vi mà an vui;</p>
+<p class="viet">Nếu người được chỗ ấy,</p>
+<p class="viet">Không làm, cũng không lo.</p>
+<p class="viet">Nếu ông được chỗ ấy,</p>
+<p class="viet">Hãy đưa ta đến đó.</p>
+<p class="viet">Thiên tử Tú-tỳ-lê lại nói kệ:</p>
+<p class="viet">Nếu nơi không phương tiện,</p>
+<p class="viet">Không khởi, mà an vui;</p>
+<p class="viet">Nếu ai được chỗ ấy,</p>
+<p class="viet">Thì không tạo, không lo.</p>
+<p class="viet">Hãy cho tôi chốn này,</p>
+<p class="viet">Để tôi được an ổn.</p>
+<p class="viet">Lúc ấy, Đế Thích lại nói kệ:</p>
+<p class="viet">Nếu nơi không phương tiện,</p>
+<p class="viet">Không khởi, cũng không vui;</p>
+<p class="viet">Nếu ai được chỗ ấy,</p>
+<p class="viet">Thì không tạo, không lo.</p>
+<p class="viet">Nếu ông được chỗ ấy,</p>
+<p class="viet">Hãy đưa ta đến đó.</p>
+<p class="viet">Thiên tử Tú-tỳ-lê lại nói kệ:</p>
+<p class="viet">Nếu nơi không buông lung,</p>
+<p class="viet">Không khởi, mà an vui;</p>
+<p class="viet">Nếu ai được chỗ ấy,</p>
+<p class="viet">Thì không tạo, không lo.</p>
+<p class="viet">Nên cho tôi nơi ấy,</p>
+<p class="viet">Để tôi được an ổn.</p>
+<p class="viet">Lúc ấy, Đế Thích lại nói kệ:</p>
+<p class="viet">Nếu nơi không buông lung,</p>
+<p class="viet">Không khởi, mà an vui;</p>
+<p class="viet">Nếu ai được chỗ ấy,</p>
+<p class="viet">Thì không tạo, không lo.</p>
+<p class="viet">Nếu ông được chỗ ấy,</p>
+<p class="viet">Hãy đưa ta đến đó.</p>
+<p class="viet">Tú-tỳ-lê lại nói kệ:</p>
+<p class="viet">Biếng nhác, không phấn khởi,</p>
+<p class="viet">Không biết làm, đã làm;</p>
+<p class="viet">Nhưng hành dục hội đủ,</p>
+<p class="viet">Nên cho tôi chỗ ấy</p>
+<p class="viet">Lúc ấy, Đế Thích lại nói kệ:</p>
+<p class="viet">Biếng nhác, không phấn khởi,</p>
+<p class="viet">Mà rốt ráo an vui;</p>
+<p class="viet">Nếu ông được chỗ ấy,</p>
+<p class="viet">Hãy đưa ta đến đó.</p>
+<p class="viet">Thiên tử Tú-tỳ-lê lại nói kệ:</p>
+<p class="viet">Không việc vẫn an vui,</p>
+<p class="viet">Không làm, cũng không lo;</p>
+<p class="viet">Nếu cho tôi chỗ ấy,</p>
+<p class="viet">Để tôi được an vui.</p>
+<p class="viet">Lúc ấy, Đế Thích lại nói kệ:</p>
+<p class="viet">Nếu thấy hoặc lại nghe,</p>
+<p class="viet">Chúng sanh không làm gì;</p>
+<p class="viet">Nếu ông được chỗ ấy,</p>
+<p class="viet">Hãy đưa ta đến đó.</p>
+<p class="viet">Ông nếu sợ việc làm,</p>
+<p class="viet">Chẳng nghĩ đến hữu vi;</p>
+<p class="viet">Hãy nhanh chóng trừ sạch,</p>
+<p class="viet">Là đường tắt Niết-bàn.</p>
+<p class="viet">Khi ấy, Thiên tử Tú-tỳ-lê chuẩn bị bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, cùng đánh với A-tu-la, diệt hết quân A-tu-la. Chư Thiên đắc thắng trở về cung trời.</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Thích Đề-hoàn Nhân khởi bốn binh chủng cùng chiến đấu với A-tu-la, nhờ tinh cần nên thắng trận. Này các Tỳ-kheo, Thích Đề-hoàn Nhân là vua Tự tại của trời Tam thập tam, thường nhờ phương tiện tinh cần, cũng thường khen ngợi đức tinh cần. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên tinh cần tinh tấn và khen ngợi tinh cần.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1114 - T99 0294a15–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn kể chuyện thời quá khứ, khi vua A-tu-la khởi bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh muốn đánh với chư Thiên Tam thập tam, và Thích Đề-hoàn Nhân ứng phó. Từ chuyện ấy Ngài khuyên: Tỳ-kheo đã chánh tín, xuất gia, học đạo, sống không nhà, càng nên tinh cần tinh tấn và khen ngợi đức tinh cần.
+
+## 6. SA1115 - Kinh Tiên Nhân (<span class="han">仙人</span>)
 
 <div class="kinh"><div class="kinh-head">Thăm các Tiên nhân - SA 1115 ¶1-20</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時，有一聚落，有諸仙人於聚落邊空閑處住止。「時，有諸天、阿修羅去聚落不遠，對陣戰鬪。「爾時，毘摩質多羅阿修羅王除去五飾，脫去天冠，却傘蓋，除劍刀，屏寶拂，脫革屣，至彼仙人住處，入於門內，周向看視，不顧眄諸仙人，亦不問訊。看已，還出。「時，有一仙人遙見毘摩質多羅阿修羅王除去五飾入園，看已，還出。見已，語諸仙人言：『此何等人？有不調伏色，不似人形，非威儀法，似田舍兒，非長者子，除去五飾，入於園門，高視觀看，亦不顧眄問訊諸仙人。』有一仙人答言：『此是毘摩質多羅阿修羅王，除去五飾，觀看而去。』彼仙人言：『此非賢士，不好不善，非賢非法，除去五飾，來入園門，看已，還去，亦不顧眄問訊諸仙人。以是故，當知天眾增長，阿修羅損減。』「時，釋提桓因除去五飾，入仙人住處，與諸仙人面相問訊慰勞，然後還出。「復有仙人見天帝釋除去五飾，入於園門，周遍問訊。見已，問諸仙人：『此是何人？入於園林，有調伏色，有可適人色，有威儀色，非田舍兒，似族姓子，除去五飾，來入園門，周遍問訊，然後還出。』有仙人答言：『此是天帝釋，除去五飾，來入園門，周遍問訊，然後還去。』彼仙人言：『此是賢士，善好真實威儀法，除去五飾，來入園門，周遍問訊，然後還去，以是當知天眾增長，阿修羅眾損減。』「時，毘摩質多羅阿修羅王聞仙人稱歎諸天，聞已，瞋恚熾盛。「時，彼空處仙人聞阿修羅王瞋恚熾盛，往詣毘摩質多羅阿修羅王所，而說偈言：「『仙人故來此，  求乞施無畏，<br>  汝能施無畏，  賜牟尼恩教。』「毘摩質多羅以偈答言：「『於汝仙人所，  無有施無畏，<br>  違背阿修羅，  習近帝釋故。<br>  於此諸無畏，  當遺以恐怖。』「仙人復說偈言：「『隨行殖種子，  隨類果報生，<br>  來乞於無畏，  遺之以恐怖。<br>  當獲無盡畏，  施畏種子故。』「時，諸仙人於毘摩質多羅阿修羅王面前說呪已，凌虛而逝。「即於是夜，毘摩質多羅阿修羅王心驚三起，眠中聞惡聲言：『釋提桓因興四種兵，與阿修羅戰！』驚覺恐怖，慮戰必敗，退走而還阿修羅宮。「時，天帝釋敵退得勝已，詣彼空閑仙人住處，禮諸仙人足已，退於西面諸仙人前，東向而坐。「時，東風起，有異仙人即說偈言：「『今此諸牟尼，  出家來日久，<br>  腋下流汗臭，  莫順坐風下。<br>  千眼可移坐，  此臭難可堪。』「時，天帝釋說偈答言：「『種種眾香華，  結以為華鬘，<br>  今之所聞香，  其香復過是，<br>  寧久聞斯香，  未曾生厭患。』」佛告諸比丘：「彼天帝釋於三十三天為自在王，恭敬出家人，亦常讚歎出家人，亦常讚歎恭敬之德。汝等比丘正信非家，出家學道，常應恭敬諸梵行者，亦當讚歎恭敬之德。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -189,7 +277,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <span class="kinh-cite">SA 1115 - T99 0294c20–0295b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1115/vi/tue_sy-thang" target="_blank" rel="noopener">sa1115/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA1117 - Kinh Ngày Mồng Tám (<span class="han">月八日</span>)
+## 7. SA1117 - Kinh Ngày Mồng Tám (<span class="han">月八日</span>)
 
 <div class="kinh"><div class="kinh-head">Ngày trai và bốn Đại thiên vương - SA 1117 ¶1-20</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「於月八日，四大天王勅遣大臣，案行世間：『為何等人供養父母、沙門、婆羅門，宗親尊重，作諸福德，見今世惡，畏後世罪，行施作福，受持齋戒，於月八日、十四日、十五日，及神變月，受戒布薩？』至十四日，遣太子下，觀察世間：『為何等人供養父母，乃至受戒布薩？』至十五日，四大天王自下世間，觀察眾生：『為何等人供養父母，乃至受戒布薩？』諸比丘！爾時，世間無有多人供養父母，乃至受戒布薩者。「時，四天王即往詣三十三天集法講堂，白天帝釋：『天王當知，今諸世間，無有多人供養父母，乃至受戒布薩。』時，三十三天眾聞之不喜，轉相告語：『今世間人，不賢不善，不好不類，無真實行，不供養父母，乃至不受戒布薩。緣斯罪故，諸天眾減，阿修羅眾當漸增廣。』「諸比丘！爾時，世間若復多人供養父母，乃至受戒布薩者，四天王至三十三天集法講堂，白天帝釋：『天王當知，今諸世間，多有人民供養父母，乃至受戒布薩。』時，三十三天心皆歡喜，轉相告語：『今諸世間，賢聖真實如法，多有人民供養父母，乃至受戒布薩。緣斯福德，阿修羅眾減，諸天眾增廣。』「時，天帝釋知諸天眾皆歡喜已。即說偈言：「『若人月八日，  十四十五日，<br>  及神變之月，  受持八支齋。<br>  如我所修行，  彼亦如是修。』」爾時，世尊告諸比丘：「彼天帝釋所說偈言：「『若人月八日，  十四十五日，<br>  及神變之月，  受持八支齋。<br>  如我所修行，  彼亦如是修。』「此非善說。所以者何？彼天帝釋自有貪、恚、癡患，不脫生、老、病、死、憂、悲、惱、苦故。「若阿羅漢比丘！諸漏已盡，所作已作，離諸重擔，斷諸有結，心善解脫，說此偈言：「『若人月八日，  十四十五日，<br>  及神變之月，  受持八支齋。<br>  如我所修行，  彼亦如是修。』「如是說者，則為善說。所以者何？阿羅漢比丘離貪、恚、癡，已脫生、老、病、死、憂、悲、惱、苦，是故此偈則為善說。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -221,7 +309,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <span class="kinh-cite">SA 1117 - T99 0295c11–0296a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1117/vi/tue_sy-thang" target="_blank" rel="noopener">sa1117/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA1118 - Kinh Bệnh (<span class="han">病</span>)
+## 8. SA1118 - Kinh Bệnh (<span class="han">病</span>)
 
 <div class="kinh"><div class="kinh-head">A-tu-la bệnh và huyễn pháp - SA 1118 ¶1-11</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時，毘摩質多羅阿修羅王疾病困篤，往詣釋提桓因所，語釋提桓因言：『憍尸迦！當知我今疾病困篤，為我療治，令得安隱！』釋提桓因語毘摩質多羅阿修羅言：『汝當授我幻法，我當療治汝病，令得安隱。』毘摩質多羅阿修羅語帝釋言：『我當還問諸阿修羅眾，聽我者，當授帝釋阿修羅幻法。』「爾時，毘摩質多羅阿修羅即往至諸阿修羅眾中，語諸阿修羅言：『諸人當知，我今疾病困篤，往詣釋提桓因所，求彼治病。彼語我言：「汝能授我阿修羅幻法者，當治汝病，令得安隱。」我今當往為彼說阿修羅幻法。』「時，有一詐偽阿修羅語毘摩質多羅阿修羅：『其彼天帝釋質直好信不虛偽，但語彼言：「天王！此阿修羅幻法，若學者，令人墮地獄，受罪無量百千歲。」彼天帝釋必當息意，不復求學，當言：「汝去！令汝病差，可得安隱！」』「時，毘摩質多羅阿修羅復往帝釋所，說偈白言：「『千眼尊天王，  阿修羅幻術，<br>  皆是虛誑法，  令人墮地獄。<br>  無量百千歲，  受苦無休息。』「時，天帝釋語毘摩質多羅阿修羅言：『止！止！如是幻術，非我所須，汝且還去，令汝身病寂滅休息，得力安隱！』」佛告諸比丘：「釋提桓因於三十三天為自在王，長夜真實，不幻不偽，賢善質直。汝等比丘正信非家，出家學道，亦應如是不幻不偽，賢善質直，當如是學。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -242,7 +330,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <span class="kinh-cite">SA 1118 - T99 0296a25–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1118/vi/tue_sy-thang" target="_blank" rel="noopener">sa1118/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA1119 - Kinh Bà-trĩ (<span class="han">婆稚</span>)
+## 9. SA1119 - Kinh Bà-trĩ (<span class="han">婆稚</span>)
 
 <div class="kinh"><div class="kinh-head">Đế Thích tu hạnh nhẫn - SA 1119 ¶1-13</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「時，有天帝釋及鞞盧闍那子婆稚阿修羅王，有絕妙之容，於晨朝時，俱詣佛所，稽首佛足，退坐一面。時，天帝釋及鞞盧闍那子婆稚阿修羅王，身諸光明，普照祇樹給孤獨園。」爾時，鞞盧闍那阿修羅王說偈白佛：「人當勤方便，  必令利滿足，<br> 是利滿足已，  何須復方便。」時，天帝釋復說偈言：「若人勤方便，  必令利滿足，<br> 是利滿足已，  修忍無過上。」說是偈已，俱白佛言：「世尊！何者善說？」世尊告言：「汝等所說，二說俱善。」然今汝等復聽我說。「一切眾生類，  悉皆求己利，<br> 彼彼諸眾生，  各自求所應。<br> 世間諸和合，  及與第一義，<br> 當知世和合，  則為非常法。<br> 若人勤方便，  必令利滿足，<br> 是利滿足已，  修忍無過上。」爾時，天帝釋及鞞盧闍那子婆稚阿修羅王聞佛所說，歡喜隨喜，作禮而去。爾時，世尊告諸比丘：「釋提桓因於三十三天為自在王，修行於忍，讚歎於忍。汝等比丘正信非家，出家學道，亦應如是修行於忍，讚歎於忍！」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -269,7 +357,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <span class="kinh-cite">SA 1119 - T99 0296b26–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1119/vi/tue_sy-thang" target="_blank" rel="noopener">sa1119/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA1120 - Kinh Thệ Ước (<span class="han">持一戒</span>)
+## 10. SA1120 - Kinh Thệ Ước (<span class="han">持一戒</span>)
 
 <div class="kinh"><div class="kinh-head">Không xúc não người xúc não mình - SA 1120 ¶1-18</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去世時，有天帝釋白佛言：『世尊！我今受如是戒：「乃至佛法住世，盡其形壽，有惱我者，要不反報加惱於彼。」』時，毘摩質多羅阿修羅王聞天帝釋受如是戒：『乃至佛法住世，盡其形壽，有惱我者，我不反報加惱於彼。』聞已，執持利劍，逆道而來。「時，天帝釋遙見毘摩質多羅阿修羅王執持利劍，逆道而來，即遙告言：『阿修羅！住！縛汝勿動！』「毘摩質多羅阿修羅王即不得動，語帝釋言：『汝今豈不受如是戒：「若佛法住世，盡其形壽，有惱我者，必不還報。」耶？』天帝釋答言：『我實受如是戒，但汝息住受縛。』阿修羅言：『今且放我！』帝釋答言：『汝若約誓不作亂者，然後放汝。』阿修羅言：『放我當如法作。』帝釋答言：『先如法作，然後放汝！』「時，毘摩質多羅阿修羅王即說偈言：「『貪欲之所趣，  及瞋恚所趣，<br>  妄語之所趣，  謗毀賢聖趣。<br>  我若嬈亂者，  趣同彼趣趣。』「釋提桓因復告言：『放汝令去，隨汝所安。』「爾時，天帝釋令阿修羅王作約誓已，往詣佛所，稽首佛足，退坐一面，白佛言：『世尊！我於佛前受如是戒：「乃至佛法住世，盡其形壽，有惱我者，我不反報。」毘摩質多羅阿修羅王聞我受戒，手執利劍，隨路而來。我遙見已，語言：「阿修羅！住！住！縛汝勿動！」彼阿修羅言：「汝不受戒耶？」我即答言：「我實受戒，且汝今住，縛汝勿動。」彼即求脫，我告彼言：「若作約誓不作亂者，當令汝脫。」阿修羅言：「且當放我，當說約誓。」我即告言：「先說約誓，然後放汝。」彼即說偈，作約誓言：「『貪欲之所趣，  及瞋恚所趣，<br>  妄語之所趣，  謗毀賢聖趣，<br>  我若作嬈亂，  趣同彼趣趣。』「『如是。世尊！我要彼阿修羅王令說約誓，為是法不？彼阿修羅復為嬈亂不？』「佛告天帝釋：『善哉！善哉！汝要彼約誓，如法不違，彼亦不復敢作嬈亂。』爾時，天帝釋聞佛所說，歡喜隨喜，作禮而去。」爾時，世尊告諸比丘：「彼天帝釋於三十三天為自在王，不為嬈亂，亦常讚歎不嬈亂法。汝等比丘正信非家，出家學道，亦應如是行不嬈亂，亦當讚歎不擾亂法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

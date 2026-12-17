@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa118", "sa119", "sa126", "sa128", "sa129", "sa130", "sa131", "radha", "ngu-uan", "tham-san-si", "giai-thoat", "ma", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 118, 119, 126, 128, 129, 130, 131"
-uids: ["sa118", "sa119", "sa126", "sa128", "sa129", "sa130", "sa131"]
+uids: ["sa118", "sa119", "sa123", "sa126", "sa128", "sa129", "sa130", "sa131"]
 heroImage: "/images/posts/sa118-131-hero-v1.webp"
 heroAlt: "Ngọn đèn dầu nhỏ cháy trên bàn đá cạnh cửa sổ tối, ánh sáng ấm, không có người - Năm uẩn là pháp chết, pháp đoạn tận; muốn đoạn năm uẩn hãy tìm Đại sư, Tạp A-hàm 118-131"
 faq:
@@ -74,7 +74,30 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 119 - T99 0039b07–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa119/vi/tue_sy-thang" target="_blank" rel="noopener">sa119/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA126 - Kinh Tử Pháp (<span class="han">死法</span>)
+## 3. SA123 - La-đà xin pháp yếu tóm lược
+
+<div class="kinh"><div class="kinh-head">La-đà xin pháp yếu tóm lược - SA 123 1-14</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀，往詣佛所，稽首禮足，退坐一面，白佛言：「善哉！世尊！為我略說法要，我聞法已，我當獨一靜處，專心思惟，不放逸住：『所以族姓子剃除鬚髮，身著染衣，正信非家，出家學道，增加精進，修諸梵行，見法自知作證：「我生已盡，梵行已立，所作已作，自知不受後有。」』」爾時，世尊告羅陀曰：「善哉！羅陀！能於佛前問如是義。諦聽，善思，當為汝說。羅陀！當知有身、有身集、有身滅、有身滅道跡。何等為有身？謂五受陰——色受陰，受、想、行、識受陰。云何有身集？謂當來有愛，貪、喜俱，於彼彼愛樂，是名有身集。云何有身滅？謂當有愛，喜、貪俱，彼彼愛樂無餘斷、捨、吐、盡、離欲、寂、沒，是名有身盡。云何有身滅道跡？謂八正道——正見、正志、正語、正業、正命、正方便、正念、正定，是名有身滅道跡。有身當知，有身集當斷，有身滅當證，有身滅道跡當修。羅陀！若多聞聖弟子於有身若知、若斷，有身集若知、若斷，有身滅若知、若證，有身滅道跡若知、若修已，羅陀！名斷愛、離愛、轉結，止慢無間等，究竟苦邊。」羅陀比丘聞佛所說，歡喜奉行。從坐起，作禮而去。世尊如是教授已，羅陀比丘獨一靜處，專精思惟。所以善男子剃除鬚髮，著染色衣，正信非家，出家學道，增益精進，修諸梵行，見法自知作證：「我生已盡，梵行已立，所作已作，自知不受後有。」成阿羅漢，心善解脫。佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la.</p>
+<p class="viet">Bấy giờ có Tỳ-kheo thị giả tên là La-đà đi đến chỗ Phật, đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Lành thay, Thế Tôn! Vì con mà nói tóm lược pháp yếu. Sau khi nghe pháp rồi, con sẽ ở một mình nơi vắng vẻ, sống không buông lung, chuyên tâm suy nghĩ về mục đích mà người con trai của tông tộc cạo bỏ râu tóc, mình mặc nhiễm y, chánh tín xuất gia học đạo, sống không gia đình, nỗ lực siêng năng tu các phạm hạnh, ngay trong đời này, tự tri, tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Bấy giờ, Phật bảo La-đà:</p>
+<p class="viet">“Lành thay! La-đà có thể ở trước Phật hỏi ý nghĩa này! Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
+<p class="viet">“La-đà, nên biết, hữu thân, sự tập khởi của hữu thân, về sự diệt tận của hữu thân, về con đường đưa đến sự diệt tận của hữu thân. Những gì là hữu thân? Đó là cho năm thọ ấm: sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm.</p>
+<p class="viet">“Thế nào là sự tập khởi của hữu thân? Đó là đương lai hữu ái, câu hữu với tham và hỷ, ái lạc nơi này nơi kia. Đó gọi là sự tập khởi của hữu thân.</p>
+<p class="viet">“Thế nào là sự diệt tận của hữu thân? Đương lai hữu ái, câu hữu với tham và hỷ, ái lạc nơi này nơi kia, hoàn toàn bị đoạn trừ, vất bỏ, nhổ sạch, ly dục, tịch diệt, tĩnh chỉ. Đó gọi là sự diệt tận của hữu thân.</p>
+<p class="viet">“Thế nào là con đường đưa đến sự diệt tận của hữu thân? Là chỉ cho Bát chánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là con đường đưa đến sự diệt tận của hữu thân. Hữu thân, nên biết: sự tập khởi của hữu thân nên đoạn; sự diệt tận của hữu thân nên chứng; con đường đưa đến sự diệt tận của hữu thân nên tu.</p>
+<p class="viet">“Này La-đà, nếu đa văn Thánh đệ tử, đối với hữu thân hoặc biết, hoặc đoạn; đối với sự tập khởi của hữu thân hoặc biết, hoặc đoạn; đối với sự diệt tận của hữu thân hoặc biết, hoặc chứng; đối với con đường đưa đến sự diệt tận của hữu thân hoặc biết, hoặc tu rồi, thì này La-đà, đó gọi là đoạn trừ ái, xả ly ái, chuyển đổi kết sử, đình chỉ mạn, chứng đắc vô gián đẳng, cứu cánh biên tế khổ.”</p>
+<p class="viet">Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành, từ chỗ ngồi đứng dậy làm lễ rồi cáo lui.</p>
+<p class="viet">Sau khi Đức Thế Tôn đã dạy như vậy rồi, thì Tỳ-kheo La-đà một mình ở chỗ vắng, chuyên tinh suy nghĩ về mục đích mà thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chánh tín, xuất gia, học đạo, sống không gia đình, nỗ lực siêng năng tu các phạm hạnh, ngay trong đời này, tự tri, tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Thành bậc A-la-hán, tâm khéo giải thoát.</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 123 - T99 0040a20–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thị giả La-đà xin Thế Tôn nói tóm lược pháp yếu để một mình ở nơi vắng vẻ tu tập không buông lung. Sau khi nghe và tinh chuyên tư duy, La-đà biết rõ những gì cần làm đã làm xong, không còn tái sanh đời sau, thành bậc A-la-hán, tâm khéo giải thoát.
+
+## 4. SA126 - Kinh Tử Pháp (<span class="han">死法</span>)
 
 <div class="kinh"><div class="kinh-head">Năm uẩn là pháp chết - SA 126 ¶1-2</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，當觀彼一切皆是死法。受、想、行、識亦復如是。」餘如前說。</p>
@@ -87,7 +110,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 126 - T99 0040c29–0041a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa126/vi/tue_sy-thang" target="_blank" rel="noopener">sa126/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA128 - Kinh Đoạn Pháp (1) (<span class="han">斷法</span>)
+## 5. SA128 - Kinh Đoạn Pháp (1) (<span class="han">斷法</span>)
 
 <div class="kinh"><div class="kinh-head">Quán năm uẩn là pháp đoạn tận - SA 128 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是斷法。觀察已，於色欲貪斷，色貪斷已，我說心善解脫。受、想、行、識亦復如是。」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。如是比十四經，亦如上說。</p>
@@ -101,7 +124,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 128 - T99 0041a22–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa128/vi/tue_sy-thang" target="_blank" rel="noopener">sa128/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA129 - Kinh Đoạn Pháp (2) (<span class="han">斷法</span>)
+## 6. SA129 - Kinh Đoạn Pháp (2) (<span class="han">斷法</span>)
 
 <div class="kinh"><div class="kinh-head">Dục tham đoạn, tâm khéo giải thoát - SA 129 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切當觀皆是斷法。觀察斷法已，於色欲貪斷，我說心善解脫。受、想、行、識亦復如是。」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
@@ -114,7 +137,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 129 - T99 0041b01–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa129/vi/tue_sy-thang" target="_blank" rel="noopener">sa129/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA130 - Kinh Cầu Đại Sư (<span class="han">求大師</span>)
+## 7. SA130 - Kinh Cầu Đại Sư (<span class="han">求大師</span>)
 
 <div class="kinh"><div class="kinh-head">Muốn đoạn năm thọ ấm, hãy cầu Đại sư - SA 130 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「欲斷五受陰者，當求大師。何等為五？謂色受陰，受、想、行、識受陰，欲斷此五受陰，當求大師。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如當斷，如是當知、當吐、當息、當捨，亦復如是。如求大師，如是勝師者、順次師者、教誡者、勝教誡者、順次教誡者、通者、廣通者、圓通者、導者、廣導者、究竟導者、說者、廣說者、順次說者、正者、伴者、真知識者、親者、愍者、悲者、崇義者、安慰者、崇樂者、崇觸者、崇安慰者、欲者、精進者、方便者、勤者、勇猛者、固者、強者、堪能者、專者、心不退者、堅執持者、常習者、不放逸者、和合者、思量者、憶念者、覺者、知者、明者、慧者、受者、思惟者、梵行者、念處者、正勤者、如意足者、根者、力者、覺分者、道分者、止者、觀者、念身者、正憶念者，亦復如是。</p>
@@ -127,7 +150,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 130 - T99 0041b08–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa130/vi/tue_sy-thang" target="_blank" rel="noopener">sa130/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA131 - Kinh Tập Ư Sắc (<span class="han">習於色</span>)
+## 8. SA131 - Kinh Tập Ư Sắc (<span class="han">習於色</span>)
 
 <div class="kinh"><div class="kinh-head">Tập cận sắc là bị ma trói - SA 131 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若沙門、婆羅門習於色者，隨魔自在，入於魔手，隨魔所欲，為魔所縛，不脫魔繫。受、想、行、識亦復如是。若沙門、婆羅門不習色。如是沙門、婆羅門不隨魔自在，不入魔手，不隨魔所欲，解脫魔縛，解脫魔繫。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如是，習近者、習著者、味者、決定著者、止者、使者、往者、撰擇者、不捨者、不吐者，如是等沙門、婆羅門隨魔自在，如上說。</p>

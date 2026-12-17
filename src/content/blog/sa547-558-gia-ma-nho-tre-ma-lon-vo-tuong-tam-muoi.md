@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa547", "sa549", "sa554", "sa555", "sa556", "sa557", "sa558", "tam-muoi", "tu-bat-hoai-tinh", "luc-niem", "ngu-duc", "benh-tat", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 547, 549, 554, 555, 556, 557, 558"
-uids: ["sa547", "sa549", "sa554", "sa555", "sa556", "sa557", "sa558"]
+uids: ["sa547", "sa548", "sa549", "sa551", "sa554", "sa555", "sa556", "sa557", "sa558"]
 heroImage: "/images/posts/sa547-558-hero-v1.webp"
 heroAlt: "Chiếc gậy tre cũ dựa bên bậc cửa tinh xá, nắng chiều vàng nhạt, không có người - Già mà còn nhỏ, trẻ mà đã lớn, và vô tướng tâm tam-muội, Tạp A-hàm 547-558"
 faq:
@@ -61,7 +61,65 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 547 - T99 0141c17–0142a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa547/vi/tue_sy-thang" target="_blank" rel="noopener">sa547/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA549 - Kinh Ca-lê (<span class="han">迦梨</span>)
+## 2. SA548 - Kinh Ma-Thâu-La (<span class="han">摩偷羅</span>)
+
+<div class="kinh"><div class="kinh-head">Ma-thâu-la hỏi về giai cấp - SA 548 1-49</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。尊者摩訶迦旃延在稠林中住。時，摩偷羅國王是西方王子，詣尊者摩訶迦旃延所，禮摩訶迦旃延足，退坐一面，問尊者摩訶迦旃延：「婆羅門自言：『我第一，他人卑劣，我白，餘人黑，婆羅門清淨，非非婆羅門；是婆羅門子從口生，婆羅門所化，是婆羅門所有。』尊者摩訶迦旃延！此義云何？」尊者摩訶迦旃延語摩偷羅王言：「大王！此是世間言說耳。世間言說言：『婆羅門第一，餘人卑劣，婆羅門白，餘人黑，婆羅門清淨，非非婆羅門。婆羅門從婆羅門生，生從口生，婆羅門所化，是婆羅門所有。』大王當知，業真實者，是依業者。」王語尊者摩訶迦旃延：「此則略說，我所不解，願重分別。」尊者摩訶迦旃延言：「今當問汝，隨問答我。」即問言：「大王！汝為婆羅門王，於自國土，諸婆羅門、剎利、居士、長者，此四種人悉皆召來，以財以力使其侍衛，先起後臥，及諸使令，悉如意不？」答言：「如意。」復問：「大王！剎利為王、居士為王、長者為王，於自國土所有四姓悉皆召來，以財以力令其侍衛，先起後臥，及諸使令，皆如意不？」答言：「如意。」復問：「大王！如是四姓悉皆平等，有何差別？當知，大王！四種姓者，皆悉平等，無有勝如差別之異。」摩偷羅王白尊者摩訶迦旃延：「實爾，尊者！四姓皆等，無有種種勝如差別。」「是故，大王！當知四姓，世間言說為差別耳，乃至依業，真實無差別也。復次，大王！此國土中有婆羅門，有偷盜者，當如之何？」王白尊者摩訶迦旃延：「婆羅門中有偷盜者，或鞭、或縛，或驅出國，或罰其金，或截手足耳鼻，罪重則殺，及其盜者。然婆羅門，則名為賊。」復問：「大王！若剎利、居士、長者中有偷盜者，當復如何？」王白尊者摩訶迦旃延：「亦鞭、亦縛，亦驅出國，亦罰其金，亦復斷截手足耳鼻，罪重則殺。」「如是，大王！豈非四姓悉平等耶？為有種種差別異不？」王白尊者摩訶迦旃延：「如是義者，實無種種勝如差別。」尊者摩訶迦旃延復語王言：「當知，大王！四種姓者，世間言說言：『婆羅門第一，餘悉卑劣，婆羅門白，餘人悉黑，婆羅門清淨，非非婆羅門。』當依業真實、業依耶？」復問：「大王！婆羅門殺生、偷盜、邪婬、妄言、惡口、兩舌、綺語、貪、恚、邪見，作十不善業跡已，為生惡趣耶？善趣耶？於阿羅呵所為何所聞？」王白尊者摩訶迦旃延：「婆羅門作十不善業跡，當墮惡趣，阿羅呵所，作如是聞。剎利、居士、長者亦如是說。」復問：「大王！若婆羅門行十善業跡，離殺生，乃至正見，當生何所？為善趣耶？為惡趣耶？於阿羅呵所，為何所聞？」王白尊者摩訶迦旃延：「若婆羅門行十善業跡者，當生善趣，阿羅呵所，作如是、聞如是，剎利、居士、長者亦如是說。」復問：「云何？大王！如是四姓，為平等不？為有種種勝如差別？」王白尊者摩訶迦旃延：「如是義者，則為平等，無有種種勝如差別。」「是故，大王當知，四姓悉平等耳，無有種種勝如差別。世間言說故有：『婆羅門第一，婆羅門白，餘者悉黑，婆羅門清淨，非非婆羅門；婆羅門生，生從口生，婆羅門作，婆羅門化，婆羅門所有。』當知業真實、業依。」王白尊者摩訶迦旃延：「實如所說，皆是世間言說，故有：『婆羅門勝，餘者卑劣，婆羅門白，餘者悉黑，婆羅門清淨，非非婆羅門；婆羅門生，生從口生，婆羅門化，婆羅門所有。』皆是業真實、依於業。」爾時，摩偷羅王聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở trong rừng rậm. Lúc ấy, quốc vương nước Ma-thâu-la là Tây Phương vương tử đi đến chỗ Tôn giả Ma-ha Ca-chiên-diên, đảnh lễ, rồi ngồi lui qua một bên, hỏi Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Người Bà-la-môn tự nói, ta là nhất, kẻ khác là thấp hèn. Ta là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính con Phạm thiên từ miệng sanh ra, được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên, nên chúng là sở hữu của Phạm thiên. Thưa Tôn giả Ma-ha Ca-chiên-diên nghĩa này thế nào?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên nói với vua Ma-thâu-la:</p>
+<p class="viet">“Đại vương, đây chỉ là ngôn thuyết của thế gian. Người thế gian cho rằng Bà-la-môn là nhất, kẻ khác là thấp hèn. Bà-la-môn là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính Bà-la-môn được Phạm thiên sanh, từ miệng sanh ra, được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên. Đại vương nên biết, nghiệp là chân thật; điều đó căn cứ vào nghiệp.</p>
+<p class="viet">Vua nói với Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Đó là những lời nói sơ lược, tôi không hiểu rõ. Xin giải thích phân biệt lại cho.”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên đáp:</p>
+<p class="viet">“Bây giờ, tôi sẽ hỏi Đại vương, tùy theo câu hỏi mà Đại vương trả lời.”</p>
+<p class="viet">Tôn giả liền hỏi:</p>
+<p class="viet">“Thưa Đại vương, ngài là vua Bà-la-môn, nơi đất nước của mình có bốn hạng người này là Bà-la-môn, Sát-đế-lợi, cư sĩ, gia chủ, đều được gọi đến. Ngài dùng tiền của, thế lực khiến họ hầu cận phòng vệ, họ dậy trước ngủ sau và các mệnh lệnh được chấp hành, tất cả đều được như ý mình không?”</p>
+<p class="viet">Vua đáp:</p>
+<p class="viet">“Như ý.”</p>
+<p class="viet">Tôn giả lại hỏi:</p>
+<p class="viet">“Tâu Đại vương, Sát-đế-lợi là vua, cư sĩ là vua, gia chủ là vua. Nếu tại đất nước của mình có bốn chủng tánh, đều được gọi đến. Nhà vua dùng của cải, thế lực, khiến họ hầu cận phòng vệ, họ dậy trước ngủ sau và vua ra lệnh làm các việc, thì có được như ý vua không?”</p>
+<p class="viet">Vua đáp:</p>
+<p class="viet">“Như ý.”</p>
+<p class="viet">“Thưa Đại vương, như vậy bốn chủng tánh này, tất cả đều bình đẳng có sai biệt nào. Đại vương nên biết, bốn chủng tánh này tất cả đều bình đẳng, không có sự sai biệt nào hoặc hơn hay bằng.”</p>
+<p class="viet">Vua Ma-thâu-la bạch Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Thưa Tôn giả đúng như vậy, bốn chủng tánh này đều bình đẳng, không có gì sai biệt dù là hơn hay là bằng.”</p>
+<p class="viet">“Cho nên, Đại vương nên biết, bốn chủng tánh này theo ngôn thuyết của thế gian là có sai khác, cho đến, căn cứ vào nghiệp, chân thật chứ không sai khác.”</p>
+<p class="viet">“Lại nữa, Đại vương trong đất nước này, nếu dòng Bà-la-môn có người trộm cắp thì nên hành xử như thế nào?”</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Trong dòng Bà-la-môn nếu có người nào trộm cắp thì sẽ bị đánh bằng roi, bị trói, hoặc bị đuổi ra khỏi nước, hoặc phạt tiền của, hoặc bị chặt tay chân, xẻo tai mũi; nếu là tội nặng thì sẽ bị giết chết. Kẻ trộm đó dù là dòng Bà-la-môn cũng gọi là giặc.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Thưa Đại vương, nếu trong dòng Sát-đế-lợi, cư sĩ, gia chủ có kẻ trộm cắp, thì phải làm thế nào?”</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Cũng bị phạt đánh roi, bị trói, bị đuổi ra khỏi nước, cũng phạt tiền của, bị chặt tay, chân, xẻo tai, mũi; nếu tội nặng thì bị giết chết.”</p>
+<p class="viet">“Như vậy, thưa Đại vương, há không phải bốn chủng tánh đều bình đẳng sao? Hay có sự sai khác nào chăng?”</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Ý nghĩa của chúng là như vậy. Thật ra không có bất cứ một sai biệt nào dù là hơn hay là bằng.”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên lại nói với vua:</p>
+<p class="viet">“Đại vương nên biết, về bốn chủng tánh này, ngôn thuyết của thế gian nói, Bà-la-môn là nhất, kẻ khác là thấp hèn. Bà-la-môn là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính Bà-la-môn được Phạm thiên sanh, từ miệng sanh ra; được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên. Há không phải là y cứ vào nghiệp, chân thật y cứ vào nghiệp chăng?”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Đại vương, nếu người Bà-la-môn sát sanh, trộm cắp, tà dâm, nói dối, nói lời ác, hai lưỡi, nói thêu dệt, tham, nhuế, tà kiến, tạo mười nghiệp đạo bất thiện thì sẽ sanh vào cõi ác hay cõi lành? Từ nơi vị A-la-hán vua đã nghe được những gì?”</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Bà-la-môn tạo mười nghiệp đạo bất thiện sẽ đọa vào đường ác. Từ nơi A-la-hán tôi nghe như vậy. Sát-đế-lợi, cư sĩ, gia chủ cũng nói như vậy.</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Thưa Đại vương, nếu Bà-la-môn nào làm mười nghiệp đạo lành, xa lìa sát sanh cho đến chánh kiến thì sẽ sanh vào nơi nào? Cõi lành hay cõi ác? Từ nơi vị A-la-hán vua đã nghe được những gì?”</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Nếu Bà-la-môn làm mười nghiệp đạo lành thì sẽ sanh vào cõi lành. Từ nơi A-la-hán tôi nghe như vậy. Sát-đế-lợi, cư sĩ, gia chủ cũng nói như vậy.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Thế nào Đại vương, bốn chủng tánh như vậy, là có bình đẳng không, hay có gì sai biệt dù là hơn hoặc là bằng?”</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Theo nghĩa như vậy thì là bình đẳng, không có gì sai biệt dù là hơn hay là bằng.”</p>
+<p class="viet">“Cho nên Đại vương nên biết, bốn chủng tánh này đều bình đẳng không có gì sai biệt dù là hơn hay là bằng. Theo ngôn thuyết thế gian mà nói, Bà-la-môn là nhất, kẻ khác là thấp hèn. Bà-la-môn là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính Bà-la-môn được Phạm thiên sanh, từ miệng sanh ra; được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên. Nên biết là do nghiệp là chân thật, là y cứ vào nghiệp.</p>
+<p class="viet">Vua thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Thật đúng như những gì đã nói đó, tất cả đều ngôn thuyết của thế gian nên nói Bà-la-môn là nhất, kẻ khác là thấp hèn. Bà-la-môn là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính Bà-la-môn được Phạm thiên sanh, từ miệng sanh ra, được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên. Nhưng đều do nghiệp là chân thật, là y cứ vào nghiệp.”</p>
+<p class="viet">Vua Ma-thâu-la nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ vui mừng làm lễ rồi đi.</p>
+<span class="kinh-cite">SA 548 - T99 0142a19–0143a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Vua nước Ma-thâu-la hỏi Tôn giả Ma-ha Ca-chiên-diên về lời Bà-la-môn tự cho mình là nhất, là trắng, là con Phạm thiên. Tôn giả phân tích nhiều mặt để thấy các giai cấp thật ra bình đẳng; tất cả đều do nghiệp, y cứ vào nghiệp mà thôi.
+
+## 3. SA549 - Kinh Ca-lê (<span class="han">迦梨</span>)
 
 <div class="kinh"><div class="kinh-head">Ưu-bà-di Ca-lê-ca hỏi nghĩa bài kệ - SA 549 ¶1-19</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延住阿槃提國拘羅羅咤精舍。尊者摩訶迦旃延晨朝著衣持鉢，入拘羅羅咤精舍，次第乞食，至迦梨迦優婆夷舍。時，優婆夷見尊者摩訶迦旃延，即敷床坐，請令就坐，前禮尊者摩訶迦旃延足，退住一面，白尊者摩訶迦旃延：「如世尊所說，答僧耆多童女所問，如世尊說僧耆多童女所問偈：「實義存於心，  寂滅而不亂，<br> 降伏諸勇猛，  可愛端正色。<br> 一心獨靜思，  服食妙禪樂，<br> 是則為遠離。  世間之伴黨，<br> 世間諸伴黨，  無習近我者。「尊者摩訶迦旃延！世尊此偈，其義云何？」尊者摩訶迦旃延語優婆夷言：「姊妹！有一沙門婆羅門言：『地一切入處正受，此則無上，為求此果。』姊妹！若沙門婆羅門於地一切入處正受，清淨鮮白者，則見其本，見患、見滅、見滅道跡；以見本、見患、見滅、見滅道跡故，得真實義存於心，寂滅而不亂。姉妹！如是水一切入處、火一切入處、風一切入處、青一切入處、黃一切入處、赤一切入處、白一切入處、空一切入處、識一切入處為無上者，為求此果。「姊妹！若有沙門婆羅門，乃至於識處一切入處正受，清淨鮮白者，見本、見患、見滅、見滅道跡；以見本、見患、見滅、見滅道跡故，是則實義存於心，寂滅而不亂，善見、善入。是故世尊答僧耆多童女所問偈：「實義存於心，  寂滅而不亂，<br> 降伏諸勇猛，  可愛端正色。<br> 一心獨靜思，  服食妙禪樂，<br> 是則為遠離，  世間之伴黨，<br> 世間諸伴黨，  無習近我者。「如是，姊妹！我解世尊以如是義故，說如是偈。」優婆夷言：「善哉！尊者說真實義，唯願尊者受我請食。」時，尊者摩訶迦旃延默然受請。時，迦梨迦優婆夷知尊者摩訶迦旃延受請已，即辦種種淨美飲食，恭敬尊重，自手奉食。時，優婆夷知尊者摩訶迦旃延食已，洗鉢、澡嗽訖，敷一卑坐，於尊者摩訶迦旃延前恭敬聽法。尊者摩訶迦旃延為迦梨迦優婆夷種種說法，示、教、照、喜；示、教、照、喜已，從座起而去。</p>
@@ -90,7 +148,65 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 549 - T99 0143a03–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa549/vi/tue_sy-thang" target="_blank" rel="noopener">sa549/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA554 - Kinh Ha-lê (4) (<span class="han">訶梨</span>)
+## 4. SA551 - Giải nghĩa bài kệ hỏi của Ma-kiền-đề
+
+<div class="kinh"><div class="kinh-head">Giải nghĩa bài kệ hỏi của Ma-kiền-đề - SA 551 1-49</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延住釋氏訶梨聚落精舍。時，訶梨聚落長者詣尊者摩訶迦旃延所，稽首禮足，退坐一面，白尊者摩訶迦旃延：「如世尊義品答摩揵提所問偈：「斷一切諸流，亦塞其流源，聚落相習近，牟尼不稱歎。虛空於五欲，永以不還滿，世間諍言訟，畢竟不復為。「尊者摩訶迦旃延！此偈有何義？」尊者摩訶迦旃延答長者言：「眼流者，眼識起貪，依眼界貪欲流出，故名為流。耳、鼻、舌、身、意流者，謂意識起貪，依意界貪識流出，故名為流。」長者復問尊者摩訶迦旃延：「云何名為不流？」尊者迦旃延語長者言：「謂眼識、眼識所識色依生愛喜，彼若盡、無欲、滅、息、沒，是名不流。耳、鼻、舌、身、意、意識、意識所識法依生貪欲，彼若盡、無欲、滅、息、沒，是名不流。」復問：「云何？」尊者摩訶迦旃延答言：「謂緣眼及色，生眼識，三事和合生觸，緣觸生受，樂受、苦受、不苦不樂受，依此染著流。耳、鼻、舌、身、意、意識、意識法，三事和合生觸，緣觸生受——樂受、苦受、不苦不樂受，依此受生愛喜流，是名流源。云何亦塞其流源？謂眼界取心法境界繫著使，彼若盡、無欲、滅、息、沒，是名塞流源。耳、鼻、舌、身、意取心法境界繫著使，彼若盡、無欲、滅、息、沒，是名亦塞其流源。」復問：「云何名習近相讚歎？」尊者摩訶迦旃延答言：「在家、出家共相習近，同喜、同憂、同樂、同苦，凡所為作，悉皆共同，是名習近相讚歎。」復問：「云何不讚歎？」「在家、出家不相習近，不同喜、不同憂、不同苦、不同樂，凡所為作，悉不相悅可，是名不相讚歎。」「云何不空欲？」「謂五欲功德，眼識色愛樂念長養，愛欲深染著。耳聲、鼻香、舌味、身觸愛樂念長養，愛欲深染著，於此五欲不離貪、不離愛、不離念、不離渴，是名不空欲。」「云何名空欲？」「謂於此五欲功德離貪、離欲、離愛、離念、離渴，是名空欲。說我繫著使，是名心法還復滿。彼阿羅漢比丘諸漏已盡，斷其根本，如截多羅樹頭，於未來世更不復生。云何當復與他諍訟，是故世尊說義品答摩犍提所問偈：「若斷一切流，亦塞其流源，聚落相習近，牟尼不稱歎。虛空於諸欲，永已不還滿，不復與世間，共言語諍訟。「是名如來所說偈義分別也。」爾時，訶梨聚落長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên ở tại tinh xá họ Thích trong thôn Ha-lê.</p>
+<p class="viet">Bấy giờ trưởng giả Ha-lê Tụ lạc đến chỗ Tôn giả Ma-ha Ca-chiên-diên, cúi đầu đảnh lễ, rồi ngồi lui qua một bên, thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Như bài kệ Thế Tôn trả lời những câu hỏi của Ma-kiền-đề trong kinh Nghĩa phẩm:</p>
+<p class="viet">Đoạn tất cả các dòng,</p>
+<p class="viet">Lấp kín nguồn nước chảy;</p>
+<p class="viet">Sống thân cận làng xóm,</p>
+<p class="viet">Mâu ni không khen ngợi.</p>
+<p class="viet">Năm dục đã trống rỗng.</p>
+<p class="viet">Quyết không đầy trở lại;</p>
+<p class="viet">Lời tranh tụng thế gian,</p>
+<p class="viet">Chung cuộc không xảy nữa.</p>
+<p class="viet">Thưa Tôn giả Ma-ha Ca-chiên-diên, kệ này có ý nghĩa gì?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên trả lời gia chủ:</p>
+<p class="viet">“Con mắt là dòng chảy. Tham phát khởi bởi thức con mắt. Nương vào giới con mắt mà tham dục chảy trào ra, nên gọi là dòng chảy. Tai, mũi, lưỡi, thân, ý là dòng chảy tham phát khởi bởi ý thức. Nương vào ý giới mà tham dục chảy trào ra, nên gọi là dòng chảy.”</p>
+<p class="viet">Gia chủ lại hỏi Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Thế nào gọi là không chảy trào ra?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo gia chủ:</p>
+<p class="viet">“Thức của con mắt; ái và hỷ y trên sắc được nhận thức bởi mắt mà phát sanh, nếu chúng dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diêt, thì đó gọi là không chảy trào ra. Tai, mũi, lưỡi, thân, ý; là ý thức; tham dục y trên pháp được nhận thức bởi ý mà phát sanh, nếu chúng dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diẹât, thì đó gọi là không chảy trào ra.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Thế nào là nguồn?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên đáp:</p>
+<p class="viet">“Duyên con mắt và sắc sanh ra thức con mắt. Ba sự hòa hợp sanh ra xúc. Duyên xúc sanh cảm thọ, hoặc thọ lạc, thọ khổ, thọ không khổ không lạc. Từ đó phát xuất dòng nhiễm trước. Tai, mũi, lưỡi, thân, ý; ý thức, ý thức pháp, cả ba hòa hợp sanh ra xúc. Duyên xúc sanh cảm thọ, hoặc thọ lạc, thọ khổ, thọ không khổ không lạc. Dòng ái hỷ y nơi thọ này phát xuất, đó gọi là nguồn của dòng.”</p>
+<p class="viet">“Thế nào là lấp nguồn của dòng này?”</p>
+<p class="viet">“Sự hệ lụy do giới con mắt tiếp nhận cảnh giới tâm pháp; nếu sự hệ lụy này dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diệt, đó gọi là lấp nguồn của dòng. Sự hệ lụy do tai, mũi, lưỡi, thân, ý tiếp nhận cảnh giới tâm pháp; nếu sự hệ lụy này dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diệt, đó gọi là lấp nguồn của dòng.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Thế nào là thân cận, tán thán nhau?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên đáp:</p>
+<p class="viet">“Tại gia, xuất gia thân cận nhau, cùng mừng, cùng lo, cùng vui, cùng khổ, việc gì cũng đều làm chung; đó gọi là thân cận, tán thán nhau.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Thế nào là không khen ngợi?”</p>
+<p class="viet">“Là tại gia, xuất gia không cùng thân cận, không cùng mừng, không cùng lo, không cùng khổ, không cùng vui; phàm làm việc gì cũng đều không cùng nhau vui vẻ tán thành; đó gọi là không khen ngợi.”</p>
+<p class="viet">“Thế nào dục không trống không?”</p>
+<p class="viet">“Có năm phẩm chất của dục; sắc được nhận thức bởi mắt, đáng ưa, đáng thích, đáng nghĩ nhớ, đắm trước sâu, nuôi lớn dục. Tiếng bởi tai, hương bởi mũi đối với hương, vị bởi lưỡi đối với vị, xúc bởi thân đối với xúc, đáng ưa, đáng thích, đáng nghĩ nhớ, đắm trước sâu, nuôi lớn dục. Đối với năm dục này mà không lìa tham, không lìa ái, không lìa nhớ nghĩ, không lìa khao khát, thì đó gọi là dục không trống không.”</p>
+<p class="viet">“Thế nào gọi là dục trống không?”</p>
+<p class="viet">“Là đối với năm dục này mà lìa tham, lìa dục, lìa ái, lìa nhớ nghĩ, lìa khát khao, thì đó gọi là dục trống không.”</p>
+<p class="viet">“Nói bị hệ lụy trói buộc bởi ngã, đó là khi tâm pháp trở lại đầy.</p>
+<p class="viet">“Vị Tỳ-kheo A-la-hán kia, đã đoạn tận các lậu, cắt đứt gốc rễ của chúng, như chặt đứt ngọn cây đa-la, đời vị lai sẽ không sanh trở lại nữa, thì làm sao lại cùng với kẻ khác tranh tụng.</p>
+<p class="viet">“Cho nên, Thế Tôn trả lời câu hỏi của Ma-kiền-đề trong kinh Nghĩa phẩm bằng bài kệ:</p>
+<p class="viet">Đoạn tất cả các dòng,</p>
+<p class="viet">Lấp kín nguồn nước chảy;</p>
+<p class="viet">Sống thân cận làng xóm,</p>
+<p class="viet">Mâu-ni không khen ngợi.</p>
+<p class="viet">Năm dục đã trống rỗng,</p>
+<p class="viet">Quyết không đầy trở lại;</p>
+<p class="viet">Lời tranh tụng thế gian,</p>
+<p class="viet">Chung cuộc không xảy nữa.</p>
+<p class="viet">Đó gọi là sự phân biệt nghĩa lý bài kệ mà Như Lai đã nói.”</p>
+<p class="viet">Bấy giờ, gia chủ Ha-lê Tụ lạc khi nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ hoan hỷ, làm lễ rồi ra về.</p>
+<span class="kinh-cite">SA 551 - T99 0144a29–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Gia chủ Ha-lê Tụ lạc hỏi nghĩa bài kệ Thế Tôn đáp Ma-kiền-đề trong kinh Nghĩa phẩm. Tôn giả Ma-ha Ca-chiên-diên giảng: con mắt là dòng chảy, sắc là chỗ ái nhiễm; đoạn các dòng, lấp nguồn chảy là đoạn tham ái nơi sáu căn. Rồi Tôn giả lần lượt giải các câu về thân cận làng xóm, năm dục trống rỗng và lời tranh tụng thế gian.
+
+## 5. SA554 - Kinh Ha-lê (4) (<span class="han">訶梨</span>)
 
 <div class="kinh"><div class="kinh-head">Thăm gia chủ bệnh ở thôn Ha-lê - SA 554 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延住釋氏訶梨聚落。時，訶梨聚落主長者身遭病苦。尊者摩訶迦旃延聞訶梨聚落主長者身遭病苦，聞已，晨朝著衣持鉢，入訶梨聚落乞食，次第入訶梨聚落主長者舍。訶梨聚落主長者遙見尊者摩訶迦旃延，從座欲起。尊者摩訶迦旃延見長者欲起，即告之言：「長者莫起！幸有餘座，我自可坐於餘座。」語長者言：「云何？長者！病可忍不？身諸苦痛漸差愈不？得無增耶？」長者答言：「尊者！我病難忍，身諸苦痛轉增無損。」即說三種譬，如前叉摩比丘經說。尊者摩訶迦旃延語長者言：「是故，汝當修佛不壞淨、法不壞淨、僧不壞淨、聖戒成就，當如是學。」長者答言：「如佛所說四不壞淨，我悉成就，我今成就佛不壞淨、法不壞淨、僧不壞淨、聖戒成就。」尊者摩訶迦旃延語長者言：「汝當依此四不壞淨修習六念。長者！當念佛功德，此如來、應、等正覺、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛世尊。念法功德，於世尊正法、律現法離諸熱惱，非時通達，緣自覺悟，念僧功德，善向、正向、直向、等向，修隨順行，謂向須陀洹、得須陀洹，向斯陀含、得斯陀含，向阿那含、得阿那含，向阿羅漢、得阿羅漢。如是四雙八士，是名世尊弟子僧，具足戒、定、慧、解脫、解脫知見，供養、恭敬、尊重之處，堪為世間無上福田。念戒功德，自持正戒，不毀不缺，不斷不壞，非盜取戒、究竟戒、可讚歎戒、梵行戒、不憎惡戒。念施功德，自念布施，心自欣慶，捨除慳貪，雖在居家，解脫心施、常施、樂施、具足施、平等施。念天功德，念四王天、三十三天、炎摩天、兜率陀天、化樂天、他化自在天，清淨信戒，於此命終，生彼天中。我亦如是清淨信、戒、施、聞、慧，生彼天中。長者！如是覺依四不壞淨，增六念處。」長者白尊者摩訶迦旃延：「世尊說依四不壞淨，增六念處，我悉成就，我當修習念佛功德，念法、念僧、念戒、念施、念天。」尊者摩訶迦旃延語長者言：「善哉！長者！能自記說，得阿那含。」是時，長者白尊者摩訶迦旃延，願於此食。尊者摩訶迦旃延默然受請。訶梨聚落主長者知尊者摩訶迦旃延受請已，具種種淨美食，自手供養。飯食訖，澡鉢、洗嗽畢，為長者種種說法，示、教、照、喜；示、教、照、喜已，從座起去。</p>
@@ -119,7 +235,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 554 - T99 0145a25–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa554/vi/tue_sy-thang" target="_blank" rel="noopener">sa554/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA555 - Kinh Ha-lê (5) (<span class="han">訶梨</span>)
+## 6. SA555 - Kinh Ha-lê (5) (<span class="han">訶梨</span>)
 
 <div class="kinh"><div class="kinh-head">Lại ở thôn Ha-lê - SA 555 ¶1</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延於釋氏訶梨聚落住。時，有八城長者名曰陀施，身遭病苦。尊者摩訶迦旃延聞陀施長者身遭苦患，晨朝著衣持鉢，入八城乞食，次到陀施長者舍，如訶梨長者經廣說。</p>
@@ -129,7 +245,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 555 - T99 0145c13–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa555/vi/tue_sy-thang" target="_blank" rel="noopener">sa555/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA556 - Kinh Vô Tướng Tâm Tam-muội (<span class="han">無相心三昧</span>)
+## 7. SA556 - Kinh Vô Tướng Tâm Tam-muội (<span class="han">無相心三昧</span>)
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo-ni hỏi vô tướng tâm tam-muội - SA 556 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住娑祇城安禪林中。爾時眾多比丘尼詣佛所，稽首禮足，退住一面。爾時，世尊為眾多比丘尼種種說法，示、教、照、喜；示、教、照、喜已，默然住。時，諸比丘尼白佛言：「世尊！若無相心三昧，不涌、不沒，解脫已住，住已解脫，此無相心三昧，世尊說是何果、何功德？」佛告諸比丘尼：「若無相心三昧，不涌、不沒，解脫已住，住已解脫，此無相心三昧智果、智功德。」時，諸比丘尼聞世尊所說，歡喜隨喜，作禮而去。時，眾多比丘尼往詣尊者阿難所，稽首禮足，退坐一面，白尊者阿難：「若無相心三昧，不涌、不沒，解脫已住，住已解脫，此三昧說，是何果、何功德？」尊者阿難語諸比丘尼：「姊妹！若無相心三昧，不涌、不沒、解脫已住，住已解脫，世尊說是智果、智功德。」諸比丘尼言：「奇哉！尊者阿難！大師及弟子同句、同味、同義，所謂第一句義。今諸比丘尼詣世尊所，以如是句、如是味、如是義問世尊，世尊亦已如是句、如是味、如是義為我等說，如尊者阿難所說不異，是故奇特，大師及弟子同句、同味、同義。」時，諸比丘尼聞尊者阿難所說，歡喜隨喜，作禮而去。</p>
@@ -151,7 +267,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 556 - T99 0145c19–0146a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa556/vi/tue_sy-thang" target="_blank" rel="noopener">sa556/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA557 - Kinh Xà-tri-la (<span class="han">闍知羅</span>)
+## 8. SA557 - Kinh Xà-tri-la (<span class="han">闍知羅</span>)
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo-ni Xà-tri-la hỏi - SA 557 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住拘睒彌國瞿師羅園。爾時，尊者阿難亦在彼住。時，有闍知羅比丘尼詣尊者阿難所，稽首禮足，退坐一面，問尊者阿難：「若無相心三昧，不涌、不沒，解脫已住，住已解脫。尊者阿難！世尊說此何果、何功德？」尊者阿難語闍知羅比丘尼：「若無相心三昧，不涌、不沒，解脫已住，住已解脫，世尊說是智果、智功德。」闍知羅比丘尼言：「奇哉！尊者阿難！大師及弟子同句、同味、同義。尊者阿難！昔於一時，佛在娑祇城安禪林中。時，有眾多比丘尼往詣佛所，問如此義。爾時，世尊以如是句、如是味、如是義為諸比丘尼說，是故當知奇特，大師弟子所說同句、同味、同義，所謂第一句義。」時，闍知羅比丘尼聞尊者阿難所說，歡喜隨喜，作禮而去。如闍知羅比丘尼，迦羅跋比丘尼亦爾。</p>
@@ -169,7 +285,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 557 - T99 0146a14–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa557/vi/tue_sy-thang" target="_blank" rel="noopener">sa557/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA558 - Kinh A-nan (<span class="han">阿難</span>)
+## 9. SA558 - Kinh A-nan (<span class="han">阿難</span>)
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo theo A-nan sáu năm - SA 558 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住俱睒彌國瞿師羅園。爾時，尊者阿難亦住俱睒彌國瞿師羅園。時，有異比丘得無相心三昧，作是念：「我若詣尊者阿難所，問尊者阿難：『若比丘得無相心三昧，不涌、不沒，解脫已住，住已解脫，此無相心三昧何果？世尊說此何功德？』尊者阿難若問我言：『比丘！汝得此無相心三昧耶？』『我未曾有。』實問異答。我當隨逐尊者阿難，脫有餘人問此義者，因而得聞。」彼比丘即隨尊者阿難，經六年中，無有餘人問此義者，即自問尊者阿難：「若比丘問無相心三昧，不涌、不沒，解脫已住，住已解脫，世尊說此是何果、何功德？」尊者阿難問彼比丘言：「比丘！汝得此三昧？」彼比丘默然住，尊者阿難語彼比丘言：「若比丘得無相心三昧，不涌、不沒，解脫已住，住已解脫，世尊說此是智果、智功德。」尊者阿難說此法時，異比丘聞其所說，歡喜奉行。</p>
