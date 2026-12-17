@@ -24,15 +24,15 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Quả Báo Của Phật ? - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">QUẢ BÁO CỦA PHẬT ?</p>
+<p class="viet poem-title">QUẢ BÁO CỦA PHẬT ?</p>
 <p class="viet">Giác ngộ ai bì đức Thích Ca</p>
 <p class="viet">Đời tôn : Giáo chủ cõi Ta bà</p>
 <p class="viet">Kinh truyền độ thế ba trăm hội (1)</p>
 <p class="viet">Mà phải ngồi nghe tụng Pháp Hoa ! (2)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">15 giờ, ngày 05 – 02 – 2008</p>
-<p class="viet">29 – 12 – Đinh Hợi</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">15 giờ, ngày 05 – 02 – 2008</p>
+<p class="viet ky">29 – 12 – Đinh Hợi</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

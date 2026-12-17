@@ -23,25 +23,30 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Đoan Ngọ 2 Ăn Bắp - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">ĐOAN NGỌ 2 ĂN BẮP</p>
+<p class="viet poem-title">ĐOAN NGỌ 2 ĂN BẮP</p>
 <p class="viet">(Sinh nhật Liễu Liễu đường lần thứ 2</p>
-<p class="viet">Mồng 5 tháng 5 năm Kỷ Sửu)</p>
+<p class="viet ky">Mồng 5 tháng 5 năm Kỷ Sửu)</p>
 <p class="viet">Vô thường cảnh cáo chính thân tôi</p>
 <p class="viet">Ăn bắp không ngon rõ lắm rồi!</p>
 <p class="viet">Tai điếc răng long chân lỏng gối</p>
 <p class="viet">Nghìn năm kim cổ chẳng dung ai!</p>
-<p class="viet">Đồi Tà Dương, mùng 5 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">10 giờ, ngày  28/5/2009</p>
-<p class="viet">ĐOAN NGỌ 3 ĂN BÁNH XÈO</p>
+<p class="viet ky">Đồi Tà Dương, mùng 5 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">10 giờ, ngày  28/5/2009</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">ĐOAN NGỌ 3 ĂN BÁNH XÈO - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">ĐOAN NGỌ 3 ĂN BÁNH XÈO</p>
 <p class="viet">(Sinh nhật Liễu Liễu đường lần thứ 2</p>
-<p class="viet">Mồng 5 tháng 5 năm Kỷ Sửu)</p>
+<p class="viet ky">Mồng 5 tháng 5 năm Kỷ Sửu)</p>
 <p class="viet">Bánh xèo vụng khéo chẳng nên chê</p>
 <p class="viet">Bụng đói ăn vào cũng bắt mê</p>
 <p class="viet">Khách sáo kiêu căng thì rỗng ruột!</p>
 <p class="viet">Lỡ mà ngon dở nhớ đừng phê!</p>
-<p class="viet">Đồi Tà Dương, mùng 5 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">15 giờ, ngày  28/5/2009</p>
+<p class="viet ky">Đồi Tà Dương, mùng 5 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">15 giờ, ngày  28/5/2009</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

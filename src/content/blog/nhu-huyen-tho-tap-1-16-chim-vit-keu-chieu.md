@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Chim Vịt Kêu Chiều - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Chim Vịt Kêu Chiều</p>
+<p class="viet poem-title">Chim Vịt Kêu Chiều</p>
 <p class="viet">Hoàng hôn chim vịt kêu chiều,</p>
 <p class="viet">Bâng khuâng nhớ Phật, nhớ điều Phật răn:</p>
 <p class="viet">“Sơn xuyên quốc độ vô thường,</p>
@@ -33,7 +33,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Mấy ai ý hiệp tâm đồng với ai?</p>
 <p class="viet">Thôi thì… mình biết mình hay</p>
 <p class="viet">Mà vui sông núi, mà cười trăng sao./.</p>
-<p class="viet">16 – 03 – 2006</p>
+<p class="viet ky">16 – 03 – 2006</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

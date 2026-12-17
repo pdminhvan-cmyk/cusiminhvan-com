@@ -26,7 +26,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ### Tây Nguyên Hoài Cảm
 
 <div class="kinh"><div class="kinh-head">Tây Nguyên Hoài Cảm - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Tây  Nguyên  Hoài  Cảm</p>
+<p class="viet poem-title">Tây  Nguyên  Hoài  Cảm</p>
 <p class="viet">Vui thú lâm tuyền năm tháng qua !</p>
 <p class="viet">Thân tâm thanh thoát nhẹ thênh ra</p>
 <p class="viet">Gột vơi tục tưởng ly tam độc(1)</p>
@@ -35,8 +35,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Nhơn tình hè nóng lạnh đông về</p>
 <p class="viet">Gìn lòng an trú: Không vô nguyện(3)</p>
 <p class="viet">Vạn vật tùy duyên mặc đổi thay.</p>
-<p class="viet">17 giờ, ngày 12/02/Mậu Tý</p>
-<p class="viet">(19/03/08)</p>
+<p class="viet ky">17 giờ, ngày 12/02/Mậu Tý</p>
+<p class="viet ky">(19/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 #### Chú thích trong tập thơ

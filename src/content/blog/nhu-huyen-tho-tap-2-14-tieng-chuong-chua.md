@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Tiếng Chuông Chùa - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Tặng: Viên Thức Thiền Sư</p>
+<p class="viet poem-title">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">Tiếng  Chuông  Chùa</p>
 <p class="viet">Chuông chùa văng vẳng cánh đồi đông</p>
 <p class="viet">Đồng vọng trong tôi chữ sắc không(1)</p>
@@ -34,8 +34,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Quốc thổ cờ chia vũ trụ đồng</p>
 <p class="viet">Thánh thót âm thanh buông một điệu</p>
 <p class="viet">Mỗi người mỗi cảnh mỗi hoài mong.</p>
-<p class="viet">06 giờ 30, ngày 19/02/Mậu Tý</p>
-<p class="viet">(26/03/08)</p>
+<p class="viet ky">06 giờ 30, ngày 19/02/Mậu Tý</p>
+<p class="viet ky">(26/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

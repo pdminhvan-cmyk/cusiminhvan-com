@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Ly !... - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">LY !...</p>
+<p class="viet poem-title">LY !...</p>
 <p class="viet">Tôi biết hết, giờ đây như chẳng biết</p>
 <p class="viet">Một là mười, mười là vô lượng như nhau!</p>
 <p class="viet">Lắm kẻ cho tôi khéo vẽ chuyện tầm phào...</p>
@@ -37,8 +37,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Một là nhiều, nhiều trong một tự dung nhau</p>
 <p class="viet">Ta đã nghe và thật chứng rõ ràng!</p>
 <p class="viet">Thấy biết hết, mà nói gì đều không trúng.</p>
-<p class="viet">Đồi Tà Dương, 07 giờ, ngày 03/6/2009</p>
-<p class="viet">11 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, 07 giờ, ngày 03/6/2009</p>
+<p class="viet ky">11 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

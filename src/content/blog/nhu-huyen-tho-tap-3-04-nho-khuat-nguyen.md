@@ -23,21 +23,26 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Nhớ Khuất Nguyên - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Nhớ Khuất Nguyên</p>
+<p class="viet poem-title">Nhớ Khuất Nguyên</p>
 <p class="viet">Khinh phường ô lại lũ tham quan</p>
 <p class="viet">Một mất nghìn thu tiếng vẫn còn</p>
 <p class="viet">Ngũ ngoạt Khuất Nguyên sơ ngũ nhựt</p>
 <p class="viet">Mịch La trầm một chấn thương thương!</p>
-<p class="viet">Ngày 05/05/Mậu Tý</p>
-<p class="viet">(08/06/08)</p>
-<p class="viet">Sinh Nhật Liễu Liễu Đường</p>
+<p class="viet ky">Ngày 05/05/Mậu Tý</p>
+<p class="viet ky">(08/06/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Sinh Nhật Liễu Liễu Đường - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Sinh Nhật Liễu Liễu Đường</p>
 <p class="viet">Ngày này năm ngoái đến nơi đây</p>
 <p class="viet">Thắm thoát tròn năm chuyển biến hay</p>
 <p class="viet">Phật tử vô tâm hay hữu ý ?</p>
 <p class="viet">Liễu Đường sinh nhật lại thăm Thầy !</p>
-<p class="viet">Ngày 05/05/Mậu Tý</p>
-<p class="viet">(08/06/08)ư3</p>
+<p class="viet ky">Ngày 05/05/Mậu Tý</p>
+<p class="viet ky">(08/06/08)ư3</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

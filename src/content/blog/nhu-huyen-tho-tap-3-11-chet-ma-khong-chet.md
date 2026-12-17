@@ -23,8 +23,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Chết Mà Không Chết ! - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Chết Mà Không Chết !</p>
+<p class="viet poem-title">Chết Mà Không Chết !</p>
 <p class="viet">Ai kia thiên cổ đã lưu danh</p>
 <p class="viet">Tài đức từ nhơn bản hữu sanh</p>
 <p class="viet">Trực chính liêm minh thường ứng dụng</p>
@@ -33,9 +35,12 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Não bộ tư duy vũ trụ thâm</p>
 <p class="viet">Kích khởi tự nhiên, vô học trí</p>
 <p class="viet">Hòa tan giác hải mất như còn.</p>
-<p class="viet">Trưa mùng 10/06/Mậu Tý</p>
-<p class="viet">(12/07/08)</p>
-<p class="viet">Lửa Đỏ Dưới Trăng Vàng</p>
+<p class="viet ky">Trưa mùng 10/06/Mậu Tý</p>
+<p class="viet ky">(12/07/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Lửa Đỏ Dưới Trăng Vàng - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Lửa Đỏ Dưới Trăng Vàng</p>
 <p class="viet">Tà Dương vừa khuất bóng tà dương*</p>
 <p class="viet">Vằng vặc trăng treo Liễu Liễu Đường</p>
 <p class="viet">Ngọn lữa bập bùng khoa vũ điệu</p>
@@ -44,9 +49,9 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Dơi lượn đêm thanh đón bạn tình ?</p>
 <p class="viet">Trăng lạnh trời trong hơi lửa ấm</p>
 <p class="viet">Lòng ta thanh thoát hạ như xuân.</p>
-<p class="viet">Trọng Hạ năm Bính Tý</p>
-<p class="viet">13 – 06 – ÂL</p>
-<p class="viet">8 giờ sáng, ngày 15 – 7 - 2008</p>
+<p class="viet ky">Trọng Hạ năm Bính Tý</p>
+<p class="viet ky">13 – 06 – ÂL</p>
+<p class="viet ky">8 giờ sáng, ngày 15 – 7 - 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

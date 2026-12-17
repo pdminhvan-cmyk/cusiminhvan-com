@@ -24,15 +24,15 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Lễ Bái - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Lễ    Bái (1)</p>
+<p class="viet poem-title">Lễ    Bái (1)</p>
 <p class="viet">Lễ bái ông(2)gì ? Lễ bái ai ?</p>
 <p class="viet">Bao năm lễ bái bấy năm cầu !</p>
 <p class="viet">Khẩn nguyền không được, hên xui mãi !</p>
 <p class="viet">Bá ngọ(3) quân nào nhận lễ tao !</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">04 giờ, sáng, 05 – 02 – 2008</p>
-<p class="viet">29 – 12 – Đinh Hợi</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">04 giờ, sáng, 05 – 02 – 2008</p>
+<p class="viet ky">29 – 12 – Đinh Hợi</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

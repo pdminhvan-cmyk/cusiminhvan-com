@@ -26,7 +26,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ### 了 了
 
 <div class="kinh"><div class="kinh-head">了 了 - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">了  了</p>
+<p class="viet poem-title">了  了</p>
 <p class="viet">知  達</p>
 <p class="viet">無  人</p>
 <p class="viet">法  空</p>

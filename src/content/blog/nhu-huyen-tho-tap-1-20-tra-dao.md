@@ -24,21 +24,21 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Trà Đạo - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Trà Đạo</p>
+<p class="viet poem-title">Trà Đạo</p>
 <p class="viet">(Đạo lý của Thiền giả uống trà)</p>
 <p class="viet">Đây chén cam lồ nghi ngút hương:</p>
 <p class="viet">Hương trà, hương đạo quyện hương thiền</p>
 <p class="viet">Tinh hoa...hương sắc...vào trong một (1)</p>
 <p class="viet">Vị bát trà thơm vị các phương (2)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">16 giờ, ngày 04 – 02 – 2008</p>
-<p class="viet">28 – 12 – Đinh Hợi</p>
-<p class="viet">(1) - Nhất đa tương dung</p>
-<p class="viet">: Một trong nhiều, nhiều trong một</p>
-<p class="viet">- Đồng thời cụ túc tương ứng  : Thành tựu lẫn nhau</p>
-<p class="viet">- Chư pháp tương tức</p>
-<p class="viet">: Hoa là rác, rác là hoa</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">16 giờ, ngày 04 – 02 – 2008</p>
+<p class="viet ky">28 – 12 – Đinh Hợi</p>
+<p class="viet ky">(1) - Nhất đa tương dung</p>
+<p class="viet chu-thich-tho">: Một trong nhiều, nhiều trong một</p>
+<p class="viet chu-thich-tho">- Đồng thời cụ túc tương ứng  : Thành tựu lẫn nhau</p>
+<p class="viet chu-thich-tho">- Chư pháp tương tức</p>
+<p class="viet chu-thich-tho">: Hoa là rác, rác là hoa</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

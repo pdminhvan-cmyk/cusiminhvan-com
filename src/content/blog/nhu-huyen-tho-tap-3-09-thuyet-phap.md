@@ -23,8 +23,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Thuyết Pháp ? - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Nghe bình giảng bài thơ LỄ AN VỊ THÁNH TƯỢNG</p>
+<p class="viet poem-title">Nghe bình giảng bài thơ LỄ AN VỊ THÁNH TƯỢNG</p>
 <p class="viet">(Độc Nhất Hữu Nhị)</p>
 <p class="viet">Nghìn xưa có một Đơn Hà</p>
 <p class="viet">Đời nay có một thầy là Từ Thông</p>
@@ -32,9 +34,12 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Nghiệm sâu chân lý rặc dòng Thích Ca</p>
 <p class="viet">Lễ An Thánh Tượng xem qua</p>
 <p class="viet">Giựt mình chợt tỉnh... ta là Sư Huynh...!</p>
-<p class="viet">Mùng 04/06/Mậu Tý</p>
-<p class="viet">(06/07/08)</p>
-<p class="viet">Chúng đệ tử nghe pháp trong và ngoài nước</p>
+<p class="viet ky">Mùng 04/06/Mậu Tý</p>
+<p class="viet ky">(06/07/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Chúng đệ tử nghe pháp trong và ngoài nước - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Chúng đệ tử nghe pháp trong và ngoài nước</p>
 <p class="viet">Đồng kính dâng nhị vị Thiền sư :</p>
 <p class="viet">- Như Huyễn Thiền Sư</p>
 <p class="viet">- Viên Thức Thiền Sư</p>
@@ -43,8 +48,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Trời xanh mây trắng đến rồi đi</p>
 <p class="viet">Ai người “bất thủ ư chư tướng”</p>
 <p class="viet">“Bất động như như” Phật nhãn thừa !</p>
-<p class="viet">Chiều mùng 07/06/Mậu Tý</p>
-<p class="viet">(09/07/08)</p>
+<p class="viet ky">Chiều mùng 07/06/Mậu Tý</p>
+<p class="viet ky">(09/07/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

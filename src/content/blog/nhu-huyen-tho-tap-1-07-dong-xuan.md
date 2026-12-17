@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Đông – Xuân - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Đông – Xuân</p>
+<p class="viet poem-title">Đông – Xuân</p>
 <p class="viet">Sống đã không gì chết cũng không !</p>
 <p class="viet">Trăm năm cõi tạm vấn vương lòng !</p>
 <p class="viet">Giang san vũ trụ ai là chủ ?</p>
@@ -34,11 +34,11 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Nước non vô ngã vấn vương lòng !</p>
 <p class="viet">Công danh sự nghiệp trò mây khói</p>
 <p class="viet">Chả trách xuân tàn lại đến đông !</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 15/11/2007 (04-10-âl)</p>
-<p class="viet">  Vũ trụ tuần hoàn, châu nhi phục thỉ .</p>
-<p class="viet">Tùy chúng sanh tâm, ứng sở tri lượng, tuần nghiệp phát hiện...</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 15/11/2007 (04-10-âl)</p>
+<p class="viet chu-thich-tho">  Vũ trụ tuần hoàn, châu nhi phục thỉ .</p>
+<p class="viet chu-thich-tho">Tùy chúng sanh tâm, ứng sở tri lượng, tuần nghiệp phát hiện...</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

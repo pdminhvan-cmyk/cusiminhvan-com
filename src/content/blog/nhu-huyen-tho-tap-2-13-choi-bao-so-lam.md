@@ -24,13 +24,13 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Chơi Bảo Sở Lâm - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Chơi  Bảo  Sở  Lâm</p>
+<p class="viet poem-title">Chơi  Bảo  Sở  Lâm</p>
 <p class="viet">Nửa buổi ta lên Bảo Sở Lâm</p>
 <p class="viet">Rừng thông man mác võng treo nằm</p>
 <p class="viet">Vui cùng Pháp lữ trao thi tứ</p>
 <p class="viet">Bát ngát đồi thông gột rửa tâm.</p>
-<p class="viet">12 giờ trưa, ngày 17/02/Mậu Tý</p>
-<p class="viet">(24/03/08)</p>
+<p class="viet ky">12 giờ trưa, ngày 17/02/Mậu Tý</p>
+<p class="viet ky">(24/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

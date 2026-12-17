@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Tiếng Gà Gáy Trưa - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Tiếng Gà Gáy Trưa</p>
+<p class="viet poem-title">Tiếng Gà Gáy Trưa</p>
 <p class="viet">Tiếng gà eo óc gáy trưa</p>
 <p class="viet">Cúc cu đồng vọng xa đưa điệu buồn</p>
 <p class="viet">Giọng khàn chim vịt héo hon</p>
@@ -33,7 +33,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Ba trăm sáu chục* sánh tày phù du</p>
 <p class="viet">Hèn sang đầu mối hận thù</p>
 <p class="viet">Một đời vay trả nghìn thu khôn cùng.</p>
-<p class="viet">Ngày 16/03/2006</p>
+<p class="viet ky">Ngày 16/03/2006</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

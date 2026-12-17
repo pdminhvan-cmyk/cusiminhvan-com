@@ -24,15 +24,15 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Năm Tháng - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Năm Tháng</p>
+<p class="viet poem-title">Năm Tháng</p>
 <p class="viet">Vạn kỹ trời mây vốn hợp tan</p>
 <p class="viet">Mây trời tan hợp tháng năm tàn</p>
 <p class="viet">Đổi thay sanh diệt nguồn cơn ấy!</p>
 <p class="viet">Hỏi cái ta nào ta của ta?</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">15/11/2007 (04-10-âl)</p>
-<p class="viet"> Thế Tôn ngôn : Nhất thiết pháp vô ngã</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">15/11/2007 (04-10-âl)</p>
+<p class="viet chu-thich-tho"> Thế Tôn ngôn : Nhất thiết pháp vô ngã</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

@@ -23,8 +23,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Tuổi Thọ - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Tuổi Thọ</p>
+<p class="viet poem-title">Tuổi Thọ</p>
 <p class="viet">Tuổi cao dù lắm cở con rùa*</p>
 <p class="viet">Tích lũy vô vàn niệm được thua</p>
 <p class="viet">Phú quí vinh hoa tuồng ảo hóa</p>
@@ -33,9 +35,12 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Thành trụ tiêu không mộng tỉnh mê</p>
 <p class="viet">Một kiếp không tu muôn kiếp khổ</p>
 <p class="viet">Trần gian tạm trú hãy quay về !</p>
-<p class="viet">Ngày 09/05/Mậu Tý</p>
-<p class="viet">(12/06/08)</p>
-<p class="viet">Vịnh cảnh LẠC SƠN THÔN</p>
+<p class="viet ky">Ngày 09/05/Mậu Tý</p>
+<p class="viet ky">(12/06/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Vịnh cảnh LẠC SƠN THÔN - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Vịnh cảnh LẠC SƠN THÔN</p>
 <p class="viet">Sáng sớm sương sa phủ núi rừng</p>
 <p class="viet">Cỏ cây mờ ảo lẫn thiên nhiên</p>
 <p class="viet">Dăm cô thôn nữ chuyên trừ cỏ</p>
@@ -44,8 +49,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Bạc ngàn lâm sản mướt trùng trùng !</p>
 <p class="viet">Cao nguyên khởi sắc đời no ấm</p>
 <p class="viet">Non nước bình yên vạn kỷ xuân.</p>
-<p class="viet">Ngày 27/05/Mậu Tý</p>
-<p class="viet">(30/06/08)</p>
+<p class="viet ky">Ngày 27/05/Mậu Tý</p>
+<p class="viet ky">(30/06/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

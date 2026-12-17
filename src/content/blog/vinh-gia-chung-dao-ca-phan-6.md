@@ -29,7 +29,7 @@ Phần này gồm thi ca 49 đến 56 theo cách chia của bản Việt. Mỗi 
 
 <div class="kinh"><div class="kinh-head">Thi ca 49 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
 <p class="han">饑逢王饍不能飡<br>病遇醫王爭得瘥<br>在欲行禪知見力<br>火中生蓮終不壞<br>勇施犯重悟無生<br>早時成佛于今在</p>
-<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Cơ phùng ngọc thiện bất năng xan<br>Bệnh t? vương chẩm đắc ta !<br>Tại dục hành thiền tri kiến lực<br>Hỏa trung sanh liên chung bất hoại<br>Dũng thí phạm tội ngộ vô sinh<br>Tảo thời thành Phật ư kim tại</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Cơ phùng ngọc thiện bất năng xan<br>Bệnh ngộ y vương chẩm đắc ta !<br>Tại dục hành thiền tri kiến lực<br>Hỏa trung sanh liên chung bất hoại<br>Dũng thí phạm tội ngộ vô sinh<br>Tảo thời thành Phật ư kim tại</p>
 <span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 49 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">

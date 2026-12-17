@@ -23,8 +23,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Dạ Nguyệt Băng Tâm - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">DẠ NGUYỆT BĂNG TÂM</p>
+<p class="viet poem-title">DẠ NGUYỆT BĂNG TÂM</p>
 <p class="viet">夜 月 冰 心</p>
 <p class="viet">Mảnh trăng lơ lửng ấy ai treo?</p>
 <p class="viet">Soi sáng rừng đêm lẫn xóm nghèo</p>
@@ -34,15 +36,18 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Vạn kiếp nhơn tâm diễn biến trôi</p>
 <p class="viet">Thế tục mặc tình phê đẹp xấu</p>
 <p class="viet">Mà trăng vẫn sáng, sáng thiên thu!</p>
-<p class="viet">Đồi Tà Dương, 04 giờ khuya</p>
-<p class="viet">Ngày 17/5/2009  ( 23/4/Kỷ Sửu)</p>
-<p class="viet">TRĂNG MỌC CANH BA</p>
+<p class="viet ky">Đồi Tà Dương, 04 giờ khuya</p>
+<p class="viet ky">Ngày 17/5/2009  ( 23/4/Kỷ Sửu)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">TRĂNG MỌC CANH BA - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">TRĂNG MỌC CANH BA</p>
 <p class="viet">Những tưởng mình ênh ít ngủ thôi</p>
 <p class="viet">Chẳng ngờ ả thức sớm hơn tôi!</p>
 <p class="viet">Gâu gâu chó sủa gà eo óc</p>
 <p class="viet">Rộn rã canh khuya! Đón chị Nga.</p>
-<p class="viet">Đồi Tà Dương, 01 giờ khuya</p>
-<p class="viet">Ngày 20/5/2009  ( 26/4/Kỷ Sửu)</p>
+<p class="viet ky">Đồi Tà Dương, 01 giờ khuya</p>
+<p class="viet ky">Ngày 20/5/2009  ( 26/4/Kỷ Sửu)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

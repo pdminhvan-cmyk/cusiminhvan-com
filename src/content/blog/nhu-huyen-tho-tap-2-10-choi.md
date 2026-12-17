@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Chơi ! - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Chơi !</p>
+<p class="viet poem-title">Chơi !</p>
 <p class="viet">Thưa nếu có :</p>
 <p class="viet">“Pháp lữ hỏi : huynh răng đứng nớ ?</p>
 <p class="viet">Xin đáp : Đời tôi độc có chơi...”</p>
@@ -37,8 +37,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Nhìn trăng trăng sáng nhìn trời trời xanh</p>
 <p class="viet">Chơi chờ Di Lặc hạ sanh</p>
 <p class="viet">Ô kìa ! Di Lặc giáng sanh đã nhiều* !</p>
-<p class="viet">07 giờ, ngày 14/02/Mậu Tý</p>
-<p class="viet">(21/03/08)</p>
+<p class="viet ky">07 giờ, ngày 14/02/Mậu Tý</p>
+<p class="viet ky">(21/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

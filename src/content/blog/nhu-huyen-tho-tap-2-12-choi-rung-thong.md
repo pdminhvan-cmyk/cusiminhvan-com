@@ -24,14 +24,14 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Chơi Rừng Thông - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Chơi  Rừng Thông</p>
+<p class="viet poem-title">Chơi  Rừng Thông</p>
 <p class="viet">Viên Thức Thiền Sư</p>
 <p class="viet">Hắc Lư Lư Hạo Thiên Thiên</p>
 <p class="viet">Hai con chó nhỏ chơi triền đồi thông</p>
 <p class="viet">Véo von chim hót nắng hồng</p>
 <p class="viet">Rừng xanh mây trắng mênh mông đất trời.</p>
-<p class="viet">11 giờ, ngày 17/02/Mậu Tý</p>
-<p class="viet">(24/03/08)</p>
+<p class="viet ky">11 giờ, ngày 17/02/Mậu Tý</p>
+<p class="viet ky">(24/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

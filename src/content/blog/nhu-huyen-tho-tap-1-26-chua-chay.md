@@ -24,16 +24,16 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Chùa Cháy - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Chùa  Cháy (1)</p>
+<p class="viet poem-title">Chùa  Cháy (1)</p>
 <p class="viet">Tặng Viên Thức Thiền Sư</p>
 <p class="viet">Thế Tôn sao chẳng động tâm từ ?</p>
 <p class="viet">Lửa cháy chùa tan Phật hóa tro(2) !</p>
 <p class="viet">Sống chết mặc bây nhìn chẳng cứu !</p>
 <p class="viet">Lòng bi(3)của Phật để nơi mô ?(4)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">05 giờ sáng, ngày 15/02/2008</p>
-<p class="viet">(09-01-Mậu Tý)</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">05 giờ sáng, ngày 15/02/2008</p>
+<p class="viet ky">(09-01-Mậu Tý)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -23,22 +23,27 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Vạn Pháp Thiên Chân - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">VẠN PHÁP THIÊN CHÂN</p>
+<p class="viet poem-title">VẠN PHÁP THIÊN CHÂN</p>
 <p class="viet">(諸法從本來,常自寂滅相)</p>
 <p class="viet">Trăng sáng trời trong mây lại qua</p>
 <p class="viet">Nghìn sao lấp lánh dãi thiên hà</p>
 <p class="viet">Tà Dương* cô tịch thông im phắc!</p>
 <p class="viet">Mờ nhạt canh khuya chiếc bóng ai?</p>
 <p class="viet">Dưới ánh trăng khuya, ngày 10/7/2009</p>
-<p class="viet">18 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">HƠN VÀ THUA</p>
+<p class="viet ky">18 tháng 5 năm Kỷ Sửu</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">HƠN VÀ THUA - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">HƠN VÀ THUA</p>
 <p class="viet">Lý luận hơn người cũng lắm khi!</p>
 <p class="viet">Thua người xảo ngụy đã hề chi?</p>
 <p class="viet">Hơn thua tìm lại không vang bóng...</p>
 <p class="viet">Xuân đến thu đi một tiếng “Rồi”!</p>
-<p class="viet">Trường Phật Học, ngày 03/7/2009</p>
-<p class="viet">Mùng 11 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Trường Phật Học, ngày 03/7/2009</p>
+<p class="viet ky">Mùng 11 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

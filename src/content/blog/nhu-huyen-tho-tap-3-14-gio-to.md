@@ -23,26 +23,31 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Giỗ Tổ ? - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Giỗ Tổ ?</p>
+<p class="viet poem-title">Giỗ Tổ ?</p>
 <p class="viet">Rõ thật ông là tổ hẳn hoi</p>
 <p class="viet">Bất tùng chân lý(1) ở đời chơi</p>
 <p class="viet">Niết bàn, Cực lạc không màng đến</p>
 <p class="viet">Hưởng lộc trần gian giỗ tổ to(2) !</p>
-<p class="viet">Trọng Hạ năm Bính Tý</p>
-<p class="viet">16 - 06 - ÂL</p>
-<p class="viet">Ic2 giờ, ngày 18 - 7 - 2008</p>
-<p class="viet">Sợ Hỏa Táng</p>
+<p class="viet ky">Trọng Hạ năm Bính Tý</p>
+<p class="viet ky">16 - 06 - ÂL</p>
+<p class="viet ky">Ic2 giờ, ngày 18 - 7 - 2008</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Sợ Hỏa Táng - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Sợ Hỏa Táng</p>
 <p class="viet">Lạnh lắm ! Trời ơi ! Sợ lắm rồi !</p>
 <p class="viet">Mồ đơn huyệt chiếc chốn tha ma !</p>
 <p class="viet">Hỏa thiêu sống sợ đòi mai táng</p>
 <p class="viet">Lấp đất vùi chôn có sướng chi ?</p>
-<p class="viet">Trọng Hạ năm Bính Tý</p>
-<p class="viet">16 - 06 - ÂL</p>
-<p class="viet">15 giờ, ngày 18 - 7 - 2008</p>
-<p class="viet">(1)  Bất tòng chân lý : Theo giáo lý đạo Phật, vũ trụ nhân sinh đều bị sự chi phối theo qui luật;</p>
-<p class="viet">thành, trụ, hoại, không. Cưỡng lại chân lý, ở đời chơi để mỗi năm được “ăn giỗ” của môn đồ đệ</p>
-<p class="viet">tử cúng, tức là “bất tòng.</p>
+<p class="viet ky">Trọng Hạ năm Bính Tý</p>
+<p class="viet ky">16 - 06 - ÂL</p>
+<p class="viet ky">15 giờ, ngày 18 - 7 - 2008</p>
+<p class="viet chu-thich-tho">(1)  Bất tòng chân lý : Theo giáo lý đạo Phật, vũ trụ nhân sinh đều bị sự chi phối theo qui luật;</p>
+<p class="viet chu-thich-tho">thành, trụ, hoại, không. Cưỡng lại chân lý, ở đời chơi để mỗi năm được “ăn giỗ” của môn đồ đệ</p>
+<p class="viet chu-thich-tho">tử cúng, tức là “bất tòng.</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

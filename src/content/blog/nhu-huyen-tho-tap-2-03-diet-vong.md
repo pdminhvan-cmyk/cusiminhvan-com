@@ -24,14 +24,14 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Diệt Vọng - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Diệt  Vọng</p>
+<p class="viet poem-title">Diệt  Vọng</p>
 <p class="viet">Vọng chất ra sao đòi diệt vọng ? *</p>
 <p class="viet">Vọng không hình mạo có danh ngôn</p>
 <p class="viet">Tâm ai tỉnh ngộ tìm không có</p>
 <p class="viet">Vọng đến lòng ai có não phiền.</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 19/01/Mậu Tý (25/02/08)</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 19/01/Mậu Tý (25/02/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Hoàng Hôn Trên Đất Cao Nguyên - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Hoàng Hôn</p>
+<p class="viet poem-title">Hoàng Hôn</p>
 <p class="viet">Trên Đất Cao Nguyên</p>
 <p class="viet">(Tự Cảm)</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
@@ -36,12 +36,12 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Sáu chục dư năm trí chửa mờ</p>
 <p class="viet">Ngoạn cảnh sơn khê hình chẳng bóng</p>
 <p class="viet">Bên trời Bát Nhã tỏ ai chừ?! </p>
-<p class="viet">18 giờ 30, 14 – 12 – 2007</p>
-<p class="viet">Mồng 5 tháng 11 năm Đinh Hợi</p>
-<p class="viet">Liễu Liễu Đường - Đồi Tà Dương</p>
-<p class="viet">đối diện Chùa Bửu Sơn, Thôn Lạc Sơn, Xã Phú Sơn, Huyện Lâm Hà, Tỉnh Lâm Đồng</p>
-<p class="viet">  Kim sanh tiệm tu quyết đoán</p>
-<p class="viet">Tưởng liệu bất do biệt nhơn...</p>
+<p class="viet ky">18 giờ 30, 14 – 12 – 2007</p>
+<p class="viet ky">Mồng 5 tháng 11 năm Đinh Hợi</p>
+<p class="viet ky">Liễu Liễu Đường - Đồi Tà Dương</p>
+<p class="viet ky">đối diện Chùa Bửu Sơn, Thôn Lạc Sơn, Xã Phú Sơn, Huyện Lâm Hà, Tỉnh Lâm Đồng</p>
+<p class="viet chu-thich-tho">  Kim sanh tiệm tu quyết đoán</p>
+<p class="viet chu-thich-tho">Tưởng liệu bất do biệt nhơn...</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

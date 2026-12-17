@@ -24,13 +24,13 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Kiếp Nhân Sinh - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">KIẾP NHÂN SINH</p>
+<p class="viet poem-title">KIẾP NHÂN SINH</p>
 <p class="viet">Uy cao hơn Phật để rồi coi!</p>
 <p class="viet">Danh vị giàu sang rốt cũng toi!</p>
 <p class="viet">Suốt kiếp tay sai ăn... ngủ... ở!</p>
 <p class="viet">Ưu bi sầu nộ tợ con thoi!</p>
-<p class="viet">Đồi Tà Dương, 21 giờ, ngày 14/7/2009</p>
-<p class="viet">Mùng 22 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, 21 giờ, ngày 14/7/2009</p>
+<p class="viet ky">Mùng 22 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

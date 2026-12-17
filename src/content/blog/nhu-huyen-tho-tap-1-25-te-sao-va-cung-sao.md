@@ -26,15 +26,15 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ### Tế Sao !
 
 <div class="kinh"><div class="kinh-head">Tế Sao ! - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Tế Sao !</p>
+<p class="viet poem-title">Tế Sao !</p>
 <p class="viet">tặng Viên Thức Thiền Sư</p>
 <p class="viet">Tinh tú trời xanh vốn vạn đời</p>
 <p class="viet">Cớ gì tế cúng chín “ông sao” * ?</p>
 <p class="viet">Bao ông chánh lễ bao ông “ké” ?</p>
 <p class="viet">Ráng cứu gia nhân ! ớ các cha!</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 10/02/2008 (04-01-Mậu Tý)</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 10/02/2008 (04-01-Mậu Tý)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 #### Chú thích trong tập thơ

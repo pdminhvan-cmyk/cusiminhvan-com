@@ -23,23 +23,28 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Tuổi Già - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">TUỔI GIÀ</p>
+<p class="viet poem-title">TUỔI GIÀ</p>
 <p class="viet">觀不淨</p>
 <p class="viet">Thọ cao hơn Phật sướng chi đâu</p>
 <p class="viet">Một mảnh hình khô mấy nỗi sầu</p>
 <p class="viet">Vóc yếu chân xiêu tai mắt loạn</p>
 <p class="viet">Lỡ mà chín chục* khổ càng lâu!</p>
-<p class="viet">Đồi Tà Dương, ngày 13/6/2009</p>
-<p class="viet">Mùng 21 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">TÌNH THƯƠNG RƠI RỚT</p>
+<p class="viet ky">Đồi Tà Dương, ngày 13/6/2009</p>
+<p class="viet ky">Mùng 21 tháng 5 năm Kỷ Sửu</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">TÌNH THƯƠNG RƠI RỚT - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">TÌNH THƯƠNG RƠI RỚT</p>
 <p class="viet">觀無常</p>
 <p class="viet">Xót thay! Phận mỏng tấm thân già!</p>
 <p class="viet">Con trẻ vui gần giận lánh xa</p>
 <p class="viet">Tới bửa: cơm canh rau lổn ngổn</p>
 <p class="viet">Mềm thì nuốt bướng cứng phun phèo!</p>
-<p class="viet">Đồi Tà Dương, ngày 14/6/2009</p>
-<p class="viet">Mùng 22 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, ngày 14/6/2009</p>
+<p class="viet ky">Mùng 22 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

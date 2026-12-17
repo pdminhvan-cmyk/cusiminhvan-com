@@ -337,3 +337,7 @@ img { max-width: 100%; height: auto; }
 .home-term-list p{margin:.35rem 0 0;font-size:.88rem;color:var(--fg-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:1024px){.home-term-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.home-term-list{grid-template-columns:1fr}}
+
+.kinh .ky { font-style: italic; text-align: right; font-size: .88rem; color: var(--muted, #8a7f6a); margin: .1rem 0; }
+.kinh .chu-thich-tho { font-size: .88rem; color: var(--muted, #8a7f6a); }
+.kinh .poem-title { font-weight: 600; }

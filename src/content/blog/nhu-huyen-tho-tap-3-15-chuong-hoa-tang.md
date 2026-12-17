@@ -24,14 +24,14 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Chuộng Hỏa Táng - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Chuộng Hỏa Táng</p>
+<p class="viet poem-title">Chuộng Hỏa Táng</p>
 <p class="viet">Chiếc thân ngũ ấm có rồi không</p>
 <p class="viet">Một tổ vi sinh chứa lẩn trong</p>
 <p class="viet">Lúc sống thua loài vi khuẩn độc</p>
 <p class="viet">Ngày đem hỏa táng thắng... vi... sinh !</p>
-<p class="viet">Trọng Hạ năm Bính Tý</p>
-<p class="viet">16 - 06 - ÂL</p>
-<p class="viet">16 giờ, ngày 18 - 7 - 2008</p>
+<p class="viet ky">Trọng Hạ năm Bính Tý</p>
+<p class="viet ky">16 - 06 - ÂL</p>
+<p class="viet ky">16 giờ, ngày 18 - 7 - 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

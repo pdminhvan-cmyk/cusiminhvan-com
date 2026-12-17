@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Tự Tình - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Tự Tình (Họa vận)</p>
+<p class="viet poem-title">Tự Tình (Họa vận)</p>
 <p class="viet">Hằng Nga dòi dõi nước sông Lô</p>
 <p class="viet">Tám một xuân qua chẳng ý đồ</p>
 <p class="viet">Trí lực có thừa dâng thí thố</p>
@@ -33,10 +33,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Ý tợ trăng thanh ý chửa mờ(2)</p>
 <p class="viet">Vòi vọi sáng trong dường núi tuyết</p>
 <p class="viet">Liêm minh trực chánh(3) tặng ai chừ !</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 27 tháng 11 năm Đinh Hợi</p>
-<p class="viet">05 – 01 – 2008</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 27 tháng 11 năm Đinh Hợi</p>
+<p class="viet ky">05 – 01 – 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Sơn Khê Ngoạn Cảnh - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Sơn Khê Ngoạn Cảnh</p>
+<p class="viet poem-title">Sơn Khê Ngoạn Cảnh</p>
 <p class="viet">Vui thú lâm tuyền đã bấy lâu</p>
 <p class="viet">Không vinh không nhục cũng không sầu</p>
 <p class="viet">Xa bề tửu sắc say mùi đạo</p>
@@ -33,9 +33,9 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Niết Bàn vô xứ chẳng mong cầu</p>
 <p class="viet">Hữu vi vô chủ trò hư ảo</p>
 <p class="viet">Vạn tượng càn khôn một niệm thâu *./.</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 15/10/2007 (05-9-Âl)</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 15/10/2007 (05-9-Âl)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

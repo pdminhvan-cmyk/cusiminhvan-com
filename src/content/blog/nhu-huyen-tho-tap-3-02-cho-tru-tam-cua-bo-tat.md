@@ -23,29 +23,37 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 3 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Chỗ Trụ Tâm của Bồ tát - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Chỗ Trụ Tâm của Bồ tát</p>
+<p class="viet poem-title">Chỗ Trụ Tâm của Bồ tát</p>
 <p class="viet">( Phương cách Bố thí )</p>
 <p class="viet">Lục cảnh(1) phàm phu: chỗ trụ tâm</p>
 <p class="viet">Vì tâm trụ(2) cảnh hóa ra trần(3)</p>
 <p class="viet">Vận tâm bố thí(4) căn trần ấy</p>
 <p class="viet">Vô trụ tâm không cảnh tịch nhiên</p>
-<p class="viet">02 giờ khuya, ngày 11/04/Mậu Tý</p>
-<p class="viet">(15/05/08)</p>
-<p class="viet">Ý Phật</p>
+<p class="viet ky">02 giờ khuya, ngày 11/04/Mậu Tý</p>
+<p class="viet ky">(15/05/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Ý Phật - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Ý Phật</p>
 <p class="viet">Phật pháp vì người rõ chẳng ngoa</p>
 <p class="viet">Nhân sinh an lạc thoả lòng ta</p>
 <p class="viet">Trần gian tịnh độ là tiêu chí</p>
 <p class="viet">Vô ngã vô nhơn... đạo Thích Ca.</p>
-<p class="viet">Ngày 19/04/Mậu Tý</p>
-<p class="viet">(23/05/08)</p>
-<p class="viet">Thành Phật</p>
+<p class="viet ky">Ngày 19/04/Mậu Tý</p>
+<p class="viet ky">(23/05/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Thành Phật - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Thành Phật</p>
 <p class="viet">Phật dạy Văn Thù một chữ tri</p>
 <p class="viet">Vô minh huyễn mộng để lòng ghi</p>
 <p class="viet">Huyễn tâm huyễn cảnh buông huyễn trí</p>
 <p class="viet">Vĩnh đoạn vô minh : Phật vậy thôi* !</p>
-<p class="viet">Ngày 19/04/Mậu Tý</p>
-<p class="viet">(23/05/08)</p>
+<p class="viet ky">Ngày 19/04/Mậu Tý</p>
+<p class="viet ky">(23/05/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

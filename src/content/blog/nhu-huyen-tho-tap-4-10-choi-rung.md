@@ -23,22 +23,27 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Chơi Rừng - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">CHƠI RỪNG</p>
+<p class="viet poem-title">CHƠI RỪNG</p>
 <p class="viet">Đồi thông mây trắng trời xanh ngắt</p>
 <p class="viet">Một mảnh lòng son gởi gió ngàn</p>
 <p class="viet">Lặng lẽ tâm không lồng cảnh tịch</p>
 <p class="viet">Trần gian Tịnh thổ *(độ) khỏi tầm phương!</p>
-<p class="viet">Đồi Tà Dương, 16 giờ, ngày 11/6/2009</p>
-<p class="viet">Mùng 19 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">TÀI THUỘC NGŨ GIA</p>
+<p class="viet ky">Đồi Tà Dương, 16 giờ, ngày 11/6/2009</p>
+<p class="viet ky">Mùng 19 tháng 5 năm Kỷ Sửu</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">TÀI THUỘC NGŨ GIA - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">TÀI THUỘC NGŨ GIA</p>
 <p class="viet">觀受是苦</p>
 <p class="viet">Của thuộc năm nhà ít kẻ tin</p>
 <p class="viet">Những luôn hoài bảo của riêng mình</p>
 <p class="viet">Phong ba bất trắc ai lường trước!?</p>
 <p class="viet">Sớm tụ chiều tan nhất đán không!</p>
-<p class="viet">Đồi Tà Dương, ngày 12/6/2009</p>
-<p class="viet">Mùng 20 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, ngày 12/6/2009</p>
+<p class="viet ky">Mùng 20 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

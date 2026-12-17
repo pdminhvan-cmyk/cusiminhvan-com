@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Sương Mù Tây Nguyên - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Sương Mù Tây Nguyên</p>
+<p class="viet poem-title">Sương Mù Tây Nguyên</p>
 <p class="viet">Sương mù bao phủ am mây</p>
 <p class="viet">Núi đồi mờ ảo cỏ cây ẩn mình</p>
 <p class="viet">Rừng thông lặng lẽ hữu tình</p>
@@ -37,9 +37,9 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Trăm năm bào ảnh hư vinh nhọc nhằn</p>
 <p class="viet">Lợi suy hủy dự lăng xăng (1)</p>
 <p class="viet">Là trò ảo hóa cầm bằng chiêm bao.(2)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">15/10/2007 (05-9-âl)</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">15/10/2007 (05-9-âl)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

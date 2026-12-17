@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Bình Minh Trên Đất Cao Nguyên - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Bình Minh</p>
+<p class="viet poem-title">Bình Minh</p>
 <p class="viet">Trên Đất Cao Nguyên</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">Bình minh lố hiện xứ cao nguyên</p>
@@ -35,10 +35,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Đĩnh đạc Nhàn tăng nhập tĩnh thiền</p>
 <p class="viet">Cảnh tịch tâm không lành lạnh mát !</p>
 <p class="viet">Chạnh lòng lưu luyến, luyến thiên nhiên.</p>
-<p class="viet">10 giờ, ngày 07 tháng 12 năm Đinh Hợi</p>
-<p class="viet">14 – 01 – 2008</p>
-<p class="viet">Liễu Liễu Đường - Đồi Tà Dương</p>
-<p class="viet">đối diện Chùa Bửu Sơn, Thôn Lạc Sơn, Xã Phú Sơn, Huyện Lâm Hà, Tỉnh Lâm Đồng</p>
+<p class="viet ky">10 giờ, ngày 07 tháng 12 năm Đinh Hợi</p>
+<p class="viet ky">14 – 01 – 2008</p>
+<p class="viet ky">Liễu Liễu Đường - Đồi Tà Dương</p>
+<p class="viet ky">đối diện Chùa Bửu Sơn, Thôn Lạc Sơn, Xã Phú Sơn, Huyện Lâm Hà, Tỉnh Lâm Đồng</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

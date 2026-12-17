@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Tự Trào - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Tự  Trào</p>
+<p class="viet poem-title">Tự  Trào</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">Tám mươi tuổi Tây Ta lộn lẹo !</p>
 <p class="viet">Tuổi là gì léo nhéo lo toan !</p>
@@ -34,8 +34,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Bóng ngày đêm có giữ được chăng ?</p>
 <p class="viet">Đêm ngày khôn giữ khó ngăn</p>
 <p class="viet">Thì năm với tuổi cầm bằng hư vô !</p>
-<p class="viet">06 giờ, ngày 17/02/Mậu Tý</p>
-<p class="viet">(24/03/08)</p>
+<p class="viet ky">06 giờ, ngày 17/02/Mậu Tý</p>
+<p class="viet ky">(24/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

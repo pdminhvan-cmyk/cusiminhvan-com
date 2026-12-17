@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Cao Nguyên Tịch Cảnh - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">CAO NGUYÊN TỊCH CẢNH</p>
+<p class="viet poem-title">CAO NGUYÊN TỊCH CẢNH</p>
 <p class="viet">Triêu du sơn thủy mộ hoàn am</p>
 <p class="viet">Đạm bạc thô lương bất vọng phan</p>
 <p class="viet">“Phật sự” tiện nghi tri túc túc(1)</p>
@@ -33,7 +33,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Quí tiện vô can tự ngã tâm</p>
 <p class="viet">Cát đoạn trần duyên ly tứ tướng</p>
 <p class="viet">Vô tâm đối cảnh thị chơn thiền.</p>
-<p class="viet">Đồi Tà Dương, 20/5/2009  ( 26/4/Kỷ Sửu)</p>
+<p class="viet ky">Đồi Tà Dương, 20/5/2009  ( 26/4/Kỷ Sửu)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -24,15 +24,15 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Giao Thừa ? - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Giao Thừa ?</p>
+<p class="viet poem-title">Giao Thừa ?</p>
 <p class="viet">Giao lấy gì giao để kế thừa ?</p>
 <p class="viet">Thừa không kẻ nhận biết hay chưa ?</p>
 <p class="viet">Muôn đời hủ tục truyền nhau mãi !</p>
 <p class="viet">Thương lắm ! thằng đui dắt lũ đui !</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">24 giờ, đêm giao thừa tết Mậu Tý</p>
-<p class="viet">06 – 02 – 2008</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">24 giờ, đêm giao thừa tết Mậu Tý</p>
+<p class="viet ky">06 – 02 – 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

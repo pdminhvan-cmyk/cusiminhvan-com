@@ -23,15 +23,20 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Nếu Được Ước ! - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Nếu Được Ước !</p>
+<p class="viet poem-title">Nếu Được Ước !</p>
 <p class="viet">Tôi ước tôi như sắc với không</p>
 <p class="viet">Ước xa thế sự vấn vương lòng</p>
 <p class="viet">Ước lìa ngũ trược ly tam giới</p>
 <p class="viet">Ước được hòa tan tự pháp thân.</p>
-<p class="viet">Sáng mùng 09/06/Mậu Tý</p>
-<p class="viet">(11/07/08)</p>
-<p class="viet">Sống Mà Không Sống* !</p>
+<p class="viet ky">Sáng mùng 09/06/Mậu Tý</p>
+<p class="viet ky">(11/07/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Sống Mà Không Sống* ! - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Sống Mà Không Sống* !</p>
 <p class="viet">Sống suông như chết đáng thương ai !</p>
 <p class="viet">Dưỡng khí tiêu hao thở suốt ngày</p>
 <p class="viet">Giá áo trăm năm treo mắc áo</p>
@@ -40,8 +45,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Bị thịt ai cam để thịt vơi</p>
 <p class="viet">Lạm phí thiên nhiên thân bảy đại</p>
 <p class="viet">Uổng công cha mẹ phụ ơn thầy.</p>
-<p class="viet">Trưa mùng 09/06/Mậu Tý</p>
-<p class="viet">(11/07/08)</p>
+<p class="viet ky">Trưa mùng 09/06/Mậu Tý</p>
+<p class="viet ky">(11/07/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

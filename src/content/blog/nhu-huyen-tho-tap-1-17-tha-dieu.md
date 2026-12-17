@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Thả Diều - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Thả Diều</p>
+<p class="viet poem-title">Thả Diều</p>
 <p class="viet">Tà dương lảng đãng bóng vàng</p>
 <p class="viet">Con diều năm sắc tung hoành trời xanh</p>
 <p class="viet">Trời xanh mây trắng trong lành</p>
@@ -50,7 +50,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Ai thả diều xin nắm cuộn tơ</p>
 <p class="viet">Gió diều lượng cả bóng dương</p>
 <p class="viet">Tà dương khuất bóng ai thương ai sầu?</p>
-<p class="viet">17 giờ 28 - 03 - 2006</p>
+<p class="viet ky">17 giờ 28 - 03 - 2006</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

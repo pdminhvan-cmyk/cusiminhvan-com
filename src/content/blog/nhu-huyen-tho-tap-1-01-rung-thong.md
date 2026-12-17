@@ -24,14 +24,14 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Rừng Thông - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Rừng Thông</p>
+<p class="viet poem-title">Rừng Thông</p>
 <p class="viet">Rừng thông quý một màu xanh mơn mởn</p>
 <p class="viet">Lão Sơn Tăng an lành trụ chốn thâm u</p>
 <p class="viet">Cảnh sâm lâm tịch mịch tự nhàn du</p>
 <p class="viet">Việc trần thế viễn ly, ly sanh hỷ lạc</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">05 – 05 – Đinh Hợi</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">05 – 05 – Đinh Hợi</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

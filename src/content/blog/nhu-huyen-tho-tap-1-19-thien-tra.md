@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Thiền Trà - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Thiền Trà</p>
+<p class="viet poem-title">Thiền Trà</p>
 <p class="viet">(Uống trà có chánh niệm, chánh tư duy)</p>
 <p class="viet">Uống nước suối đả lòng khi giải khát</p>
 <p class="viet">Nhấp trà ngon quán niệm chuyện nhân tình :</p>
@@ -40,9 +40,9 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Ai ngăn được vô thường đổi thay xoay chuyển ?</p>
 <p class="viet">Lập sanh kế với âm mưu quỷ quyệt !</p>
 <p class="viet">Sự nghiệp cơ đồ : bông bí cánh phù dung !</p>
-<p class="viet">04 giờ, ngày 03 – 02 – 2008</p>
-<p class="viet">27 – 12 – Đinh Hợi</p>
-<p class="viet"> Trời : Thiên giả lý thế chi đương nhiên ; Chơn lý, lẽ đương nhiên của nhơn sanh vũ trụ</p>
+<p class="viet ky">04 giờ, ngày 03 – 02 – 2008</p>
+<p class="viet ky">27 – 12 – Đinh Hợi</p>
+<p class="viet chu-thich-tho"> Trời : Thiên giả lý thế chi đương nhiên ; Chơn lý, lẽ đương nhiên của nhơn sanh vũ trụ</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

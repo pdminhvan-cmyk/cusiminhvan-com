@@ -26,23 +26,23 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ### Thiên Thủ Thiên Nhãn I
 
 <div class="kinh"><div class="kinh-head">Thiên Thủ Thiên Nhãn I - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Thiên Thủ Thiên Nhãn  I  (1)</p>
+<p class="viet poem-title">Thiên Thủ Thiên Nhãn  I  (1)</p>
 <p class="viet">Ông gì ? ông biết ông chăng nhỉ ?</p>
 <p class="viet">Nghìn mắt nghìn tay cả lố đầu ! (2)</p>
 <p class="viet">Dị dạng bẩm sinh trong bụng mẹ</p>
 <p class="viet">Hay là dần lớn nhú thêm ra ?</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 15/01/Mậu Tý (21/02/08)</p>
-<p class="viet">(1)  Thiên Thủ Thiên Nhãn Bồ tát : Chỉ cho Bồ tát Quan Thế Âm.</p>
-<p class="viet">(2)   Thiên Thủ Thiên Nhãn Vô Ngại Đại Bi Tâm : Có nghĩa là Bồ tát Quan Thế Âm có tâm đại bi vô ngại. Bồ tát</p>
-<p class="viet">Ngài tư duy nhiều, quan sát, quán chiếu nhiều, Ngài thật hành tất cả những điều Ngài tư duy quan sát và</p>
-<p class="viet">quán chiếu. Sự thành tựu hiệu quả đó lớn lao ví bằng người có ngàn đầu ngàn tay và ngàn con mắt vậy.</p>
-<p class="viet">Phật là người bình thường thành Phật. Bồ tát tu hành để được thành Phật thì Bồ tát cũng chỉ cần một</p>
-<p class="viet">con người như tất cả mọi người là tu thành Phật được rồi : Dị dạng, quái thai khác người thì không có TÂM</p>
-<p class="viet">NGƯỜI, không thể tu hành thành Phật được.</p>
-<p class="viet">Ai bày ra cái ngẩu tượng quái thai là người không học hiểu về giáo lý Phật, vô tình bôi nhọ nền giáo lý</p>
-<p class="viet">Phật. Người đó phải chịu trách nhiệm về tội lỗi của mình với hậu thế !...</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 15/01/Mậu Tý (21/02/08)</p>
+<p class="viet chu-thich-tho">(1)  Thiên Thủ Thiên Nhãn Bồ tát : Chỉ cho Bồ tát Quan Thế Âm.</p>
+<p class="viet ky">(2)   Thiên Thủ Thiên Nhãn Vô Ngại Đại Bi Tâm : Có nghĩa là Bồ tát Quan Thế Âm có tâm đại bi vô ngại. Bồ tát</p>
+<p class="viet chu-thich-tho">Ngài tư duy nhiều, quan sát, quán chiếu nhiều, Ngài thật hành tất cả những điều Ngài tư duy quan sát và</p>
+<p class="viet chu-thich-tho">quán chiếu. Sự thành tựu hiệu quả đó lớn lao ví bằng người có ngàn đầu ngàn tay và ngàn con mắt vậy.</p>
+<p class="viet chu-thich-tho">Phật là người bình thường thành Phật. Bồ tát tu hành để được thành Phật thì Bồ tát cũng chỉ cần một</p>
+<p class="viet chu-thich-tho">con người như tất cả mọi người là tu thành Phật được rồi : Dị dạng, quái thai khác người thì không có TÂM</p>
+<p class="viet chu-thich-tho">NGƯỜI, không thể tu hành thành Phật được.</p>
+<p class="viet chu-thich-tho">Ai bày ra cái ngẩu tượng quái thai là người không học hiểu về giáo lý Phật, vô tình bôi nhọ nền giáo lý</p>
+<p class="viet chu-thich-tho">Phật. Người đó phải chịu trách nhiệm về tội lỗi của mình với hậu thế !...</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Thiên Thủ Thiên Nhãn II

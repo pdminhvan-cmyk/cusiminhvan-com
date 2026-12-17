@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">"Tôi" và "Ta" - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">“TÔI” và “TA”</p>
+<p class="viet poem-title">“TÔI” và “TA”</p>
 <p class="viet">非空間,非時間,非物體</p>
 <p class="viet">無我觀</p>
 <p class="viet">Tên tôi không có trong tôi</p>
@@ -44,8 +44,8 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Viết chi? Viết để làm gì?</p>
 <p class="viet">Không gian ai nghĩ? Thời gian ai màng?</p>
 <p class="viet">“Tôi” “ta” là cái... chi... chi...?</p>
-<p class="viet">Đồi Tà Dương, ngày 15/6/2009</p>
-<p class="viet">Mùng 23 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, ngày 15/6/2009</p>
+<p class="viet ky">Mùng 23 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

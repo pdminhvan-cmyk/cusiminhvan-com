@@ -23,8 +23,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Mưa Chiều - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">MƯA CHIỀU</p>
+<p class="viet poem-title">MƯA CHIỀU</p>
 <p class="viet">Sương phủ cao nguyên mờ cảnh sắc</p>
 <p class="viet">Mưa chiều ảm đạm khóc mây ngàn</p>
 <p class="viet">Thương người trách nhiệm nơi quan tái</p>
@@ -34,14 +36,17 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Mưa thu nắng hạ duyên trần thế</p>
 <p class="viet">Hiện tượng xoay vần bản thể chân.</p>
 <p class="viet">Chiều, ngày 28/05/Mậu Tý</p>
-<p class="viet">(01/07/08)</p>
-<p class="viet">Âm Vang Cảnh Tỉnh</p>
+<p class="viet ky">(01/07/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Âm Vang Cảnh Tỉnh - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Âm Vang Cảnh Tỉnh</p>
 <p class="viet">Một kiếp phù sinh một kịch trường</p>
 <p class="viet">Đồng sàng dị mộng kịch thê lương !</p>
 <p class="viet">Say sưa mộng cảnh ai người tỉnh ?</p>
 <p class="viet">Tỉnh giấc nồng say mộng kịch tan.</p>
-<p class="viet">Mùng 01/06/Mậu Tý</p>
-<p class="viet">(03/07/08)</p>
+<p class="viet ky">Mùng 01/06/Mậu Tý</p>
+<p class="viet ky">(03/07/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

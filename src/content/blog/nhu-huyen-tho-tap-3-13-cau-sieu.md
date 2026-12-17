@@ -23,24 +23,29 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Cầu Siêu ? - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Cầu Siêu ?</p>
+<p class="viet poem-title">Cầu Siêu ?</p>
 <p class="viet">Cầu siêu xin hỏi lấy gì tiêu* ?</p>
 <p class="viet">Ngũ ấm giai không Phật dạy rồi !</p>
 <p class="viet">Vô ngã, vô nhơn... vô thọ giả !</p>
 <p class="viet">Cái gì ở lại ? Cái gì siêu ?</p>
-<p class="viet">Trọng Hạ năm Bính Tý</p>
-<p class="viet">16 - 06 - ÂL</p>
-<p class="viet">08 giờ, ngày 18 - 7 - 2008</p>
-<p class="viet">Tham vấn</p>
+<p class="viet ky">Trọng Hạ năm Bính Tý</p>
+<p class="viet ky">16 - 06 - ÂL</p>
+<p class="viet ky">08 giờ, ngày 18 - 7 - 2008</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Tham vấn - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Tham vấn</p>
 <p class="viet">Thiền Lão Tiền Bối</p>
 <p class="viet">Vãn bối xin tham vấn mấy dòng :</p>
 <p class="viet">“Thiền tôn “Gia phả” “Phái” “Tông môn”</p>
 <p class="viet">Thân sơ “tứ tướng” làng khang ấy!</p>
 <p class="viet">Tu “chỉ” không xong há có “thiền”!</p>
-<p class="viet">Trọng Hạ năm Bính Tý</p>
-<p class="viet">16 - 06 - ÂL</p>
-<p class="viet">11 giờ, ngày 18 - 7 - 2008</p>
+<p class="viet ky">Trọng Hạ năm Bính Tý</p>
+<p class="viet ky">16 - 06 - ÂL</p>
+<p class="viet ky">11 giờ, ngày 18 - 7 - 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

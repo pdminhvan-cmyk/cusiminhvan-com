@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Trăng Khuya - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Trăng Khuya</p>
+<p class="viet poem-title">Trăng Khuya</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">Trăng lồng lộng phủ vàng đồi dốc</p>
 <p class="viet">Gà gáy sôi eo óc (1) canh khuya</p>
@@ -34,10 +34,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Thanh thoát này nào để riêng ta !</p>
 <p class="viet">Chênh chênh chiếc bóng trăng tà</p>
 <p class="viet">Ai cùng uống nước? ai người ngắm trăng !</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">3 giờ khuya, 28 – 11 – 2007</p>
-<p class="viet">Ngày 19 tháng 10 năm Đinh Hợi</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">3 giờ khuya, 28 – 11 – 2007</p>
+<p class="viet ky">Ngày 19 tháng 10 năm Đinh Hợi</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

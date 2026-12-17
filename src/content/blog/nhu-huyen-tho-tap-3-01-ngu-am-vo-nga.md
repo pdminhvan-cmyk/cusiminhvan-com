@@ -23,22 +23,27 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Ngũ Ấm Vô Ngã - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Ngũ Ấm Vô Ngã</p>
+<p class="viet poem-title">Ngũ Ấm Vô Ngã</p>
 <p class="viet">Ngũ ấm phù hư rỗng hợp tan</p>
 <p class="viet">Sắc là vật chất mớ vi trần(1)</p>
 <p class="viet">Thọ hành tưởng thức rằng TÂM pháp(2)</p>
 <p class="viet">Ngũ ấm gồm trong tiếng SẮC TÂM</p>
-<p class="viet">Ngày 05/04/Mậu Tý</p>
-<p class="viet">(09/05/08)</p>
-<p class="viet">Phương Thức</p>
+<p class="viet ky">Ngày 05/04/Mậu Tý</p>
+<p class="viet ky">(09/05/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Phương Thức - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Phương Thức</p>
 <p class="viet">Hàng Phục Tâm của Bồ Tát</p>
 <p class="viet">Chúng sanh mười loại(1) có xem không</p>
 <p class="viet">Năng sở(2) song vong bặc tích tông</p>
 <p class="viet">Độ tận vô dư không kẻ độ</p>
 <p class="viet">Niết bàn(3) rằng có lại rằng không</p>
-<p class="viet">01 giờ khuya, ngày 11/04/Mậu Tý</p>
-<p class="viet">(15/05/08)</p>
+<p class="viet ky">01 giờ khuya, ngày 11/04/Mậu Tý</p>
+<p class="viet ky">(15/05/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

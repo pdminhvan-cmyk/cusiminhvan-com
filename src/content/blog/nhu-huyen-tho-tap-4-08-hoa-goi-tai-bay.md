@@ -23,23 +23,28 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Họa Gởi Tai Bay ! - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">HỌA GỞI TAI BAY !</p>
+<p class="viet poem-title">HỌA GỞI TAI BAY !</p>
 <p class="viet">Đô la tỷ tỷ có gì hay?</p>
 <p class="viet">Sống ở không an chết tại mày!</p>
 <p class="viet">Nếu biết tài danh là rắn độc</p>
 <p class="viet">Đời ta đâu vướng cảnh như nay!</p>
-<p class="viet">Đồi Tà Dương, 08 giờ, ngày 02/6/2009</p>
-<p class="viet">Mùng 10 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">IM MỒM !</p>
+<p class="viet ky">Đồi Tà Dương, 08 giờ, ngày 02/6/2009</p>
+<p class="viet ky">Mùng 10 tháng 5 năm Kỷ Sửu</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">IM MỒM ! - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">IM MỒM !</p>
 <p class="viet">Con ơi! Đừng khóc nữa chi!</p>
 <p class="viet">Nhìn bầu sữa mẹ thua gì bưởi thanh</p>
 <p class="viet">Con dù tức tối đành hanh</p>
 <p class="viet">Mẹ đem vú cả lấp cành mồm con!</p>
 <p class="viet">Rồi con kiệt sức mỏi mòn!</p>
 <p class="viet">Khi con thức giấc chỉ còn màn đêm!</p>
-<p class="viet">Đồi Tà Dương, 09 giờ, ngày 02/6/2009</p>
-<p class="viet">Mùng 10 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, 09 giờ, ngày 02/6/2009</p>
+<p class="viet ky">Mùng 10 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

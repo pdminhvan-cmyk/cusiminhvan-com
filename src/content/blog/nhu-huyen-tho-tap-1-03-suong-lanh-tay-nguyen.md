@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Sương Lạnh Tây Nguyên - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Sương Lạnh Tây Nguyên</p>
+<p class="viet poem-title">Sương Lạnh Tây Nguyên</p>
 <p class="viet">Sương lạnh ẩn trời xanh hiển hiện</p>
 <p class="viet">Sương đi đâu lạnh chuyển về đâu?</p>
 <p class="viet">Vầng hồng tỏa khắp mặt cầu</p>
@@ -35,9 +35,9 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Lấy gì làm thực, thế nào là hư?</p>
 <p class="viet">Hư và thực danh từ đối đãi</p>
 <p class="viet">Còn vô minh còn cái thị phi...</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">15/10/2007 (05-9-âl)</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">15/10/2007 (05-9-âl)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

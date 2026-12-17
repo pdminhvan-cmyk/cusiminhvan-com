@@ -24,15 +24,15 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Lễ An Vị Thánh Tượng - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Lễ  An  Vị  Thánh  Tượng</p>
+<p class="viet poem-title">Lễ  An  Vị  Thánh  Tượng</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">(Huynh Đệ Chi Tình)</p>
 <p class="viet">Anh đã sanh rồi em chửa sanh</p>
 <p class="viet">Em vì vị ngã nỡ đành hanh !</p>
 <p class="viet">Lẽ thường em kính anh thì phải</p>
 <p class="viet">Ai để quyền huynh lễ bái em !</p>
-<p class="viet">12 giờ trưa, ngày 11/02/Mậu Tý</p>
-<p class="viet">(18/03/08)</p>
+<p class="viet ky">12 giờ trưa, ngày 11/02/Mậu Tý</p>
+<p class="viet ky">(18/03/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

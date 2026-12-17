@@ -24,16 +24,16 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Lạy Vía Di Lặc - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Lạy Vía Di Lặc (1)</p>
+<p class="viet poem-title">Lạy Vía Di Lặc (1)</p>
 <p class="viet">(Di Lặc sẽ thành Phật ở vị lai)</p>
 <p class="viet">Di Lặc là ta mỗi chúng ta</p>
 <p class="viet">U mê chưa “ngộ” lạy, mong chờ !</p>
 <p class="viet">Quên lời thọ ký Như Lai dạy :</p>
 <p class="viet">Hết thảy quần sinh Phật vị lai (2)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">22 giờ, đêm giao thừa tết Mậu Tý</p>
-<p class="viet">06 – 02 – 2008</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">22 giờ, đêm giao thừa tết Mậu Tý</p>
+<p class="viet ky">06 – 02 – 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

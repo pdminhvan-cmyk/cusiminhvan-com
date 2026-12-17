@@ -23,21 +23,26 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Đấng Bề Trên - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Đấng Bề Trên*</p>
+<p class="viet poem-title">Đấng Bề Trên*</p>
 <p class="viet">Tin Ông ? Thật có ông chăng nhỉ ?</p>
 <p class="viet">Khấn nguyện điều chi cũng tuốt lơ !</p>
 <p class="viet">Ngưỡng vọng ơn trên cao ngấn cổ !</p>
 <p class="viet">Đời con sắp hết được chi mô ?</p>
-<p class="viet">Ngày 08/05/Mậu Tý</p>
-<p class="viet">(11/06/08)</p>
-<p class="viet">Đấng Tiếp Dẫn(1)</p>
+<p class="viet ky">Ngày 08/05/Mậu Tý</p>
+<p class="viet ky">(11/06/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Đấng Tiếp Dẫn(1) - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Đấng Tiếp Dẫn(1)</p>
 <p class="viet">Họ bảo tin ông tận cõi lòng(2)</p>
 <p class="viet">Thì ông tiếp dẫn khỏi đền công</p>
 <p class="viet">Khi con tắt thở ông đến rước ?</p>
 <p class="viet">Rước được cùng chăng ? Ai chứng minh ?</p>
-<p class="viet">Ngày 08/05/Mậu Tý</p>
-<p class="viet">(11/06/08)</p>
+<p class="viet ky">Ngày 08/05/Mậu Tý</p>
+<p class="viet ky">(11/06/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

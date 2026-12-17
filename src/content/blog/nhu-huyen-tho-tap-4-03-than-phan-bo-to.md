@@ -23,24 +23,29 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Thân Phận Bò Tơ - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">THÂN PHẬN BÒ TƠ</p>
+<p class="viet poem-title">THÂN PHẬN BÒ TƠ</p>
 <p class="viet">Nhìn em họ bảo: rõ bò tơ</p>
 <p class="viet">Thịt bổ da mềm nhậu bắt mê</p>
 <p class="viet">Nhác thấy, lưu linh tè nước bọt</p>
 <p class="viet">Liếc nhau: “Hãy thịt chú bê này”!</p>
 <p class="viet">TRƯỜNG PHẬT HỌC</p>
-<p class="viet">2 giờ khuya , ngày 25/5/2009</p>
-<p class="viet">( 02/5/Kỷ Sửu)</p>
-<p class="viet">TẾT ĐOAN NGỌ 1</p>
+<p class="viet ky">2 giờ khuya , ngày 25/5/2009</p>
+<p class="viet ky">( 02/5/Kỷ Sửu)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">TẾT ĐOAN NGỌ 1 - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">TẾT ĐOAN NGỌ 1</p>
 <p class="viet">(Sinh nhật Liễu Liễu đường lần thứ 2</p>
-<p class="viet">Mồng 5 tháng 5 năm Kỷ Sửu)</p>
+<p class="viet ky">Mồng 5 tháng 5 năm Kỷ Sửu)</p>
 <p class="viet">Đoan Ngọ lần hai đệ tử thăm</p>
 <p class="viet">Thầy trò năm Phật võng treo nằm</p>
 <p class="viet">Ngâm nga thi tứ ve hòa nhạc</p>
 <p class="viet">Dưới bóng thông rừng tợ cảnh tiên!</p>
-<p class="viet">Đồi Tà Dương, mùng 5 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">9 giờ, ngày  28/5/2009</p>
+<p class="viet ky">Đồi Tà Dương, mùng 5 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">9 giờ, ngày  28/5/2009</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

@@ -23,8 +23,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 3 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Cao Nguyên Tịch Cảnh - Tập Thơ 3</div><div class="kinh-body">
-<p class="viet">Cao Nguyên Tịch Cảnh</p>
+<p class="viet poem-title">Cao Nguyên Tịch Cảnh</p>
 <p class="viet">Sớm chơi đồi núi tối về am</p>
 <p class="viet">Đạm bạc cơm rau khỏi nghĩ toan</p>
 <p class="viet">“Phật sự” tiện nghi tri túc túc(1)</p>
@@ -33,15 +35,18 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Quí tiện vô can tự ngã tâm</p>
 <p class="viet">Cát đoạn trần duyên ly tứ tướng</p>
 <p class="viet">Vô tâm đối cảnh thị chơn thiền.</p>
-<p class="viet">Sáng mùng 03/06/Mậu Tý</p>
-<p class="viet">(05/07/08)</p>
-<p class="viet">Mất Điện</p>
+<p class="viet ky">Sáng mùng 03/06/Mậu Tý</p>
+<p class="viet ky">(05/07/08)</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Mất Điện - Tập Thơ 3</div><div class="kinh-body">
+<p class="viet poem-title">Mất Điện</p>
 <p class="viet">“Mình”* hư không phải điện đường hư</p>
 <p class="viet">Thế nên làng xóm tự như như</p>
 <p class="viet">Âm vang hỉ hạ vui toe toét</p>
 <p class="viet">Riêng một nhà ta bị tối hu !</p>
-<p class="viet">Chiều mùng 03/06/Mậu Tý</p>
-<p class="viet">(05/07/08)</p>
+<p class="viet ky">Chiều mùng 03/06/Mậu Tý</p>
+<p class="viet ky">(05/07/08)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -26,7 +26,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ### Xin Được Cười
 
 <div class="kinh"><div class="kinh-head">Xin Được Cười - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Xin Được Cười</p>
+<p class="viet poem-title">Xin Được Cười</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">Ta van Cao xanh!</p>
 <p class="viet">Và ta van hết thảy mọi người.</p>

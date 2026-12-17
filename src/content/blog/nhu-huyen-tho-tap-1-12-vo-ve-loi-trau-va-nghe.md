@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Vỗ Về: Lời Trâu và Nghé - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">VỖ VỀ</p>
+<p class="viet poem-title">VỖ VỀ</p>
 <p class="viet">Lời Trâu và Nghé</p>
 <p class="viet">Tặng: Viên Thức Thiền Sư</p>
 <p class="viet">Nghé ơi ! con chớ vội sầu</p>
@@ -49,10 +49,10 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Gia nô một kiếp biết ngày nào ra !</p>
 <p class="viet">Luống công tằng tổ mẹ cha</p>
 <p class="viet">Sanh nuôi giáo dưỡng còn là ta chăng... ?(6)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 05 tháng 12 năm Đinh Hợi</p>
-<p class="viet">12 – 01 – 2008</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 05 tháng 12 năm Đinh Hợi</p>
+<p class="viet ky">12 – 01 – 2008</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -24,7 +24,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Một Sớm Tinh Sương - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Một Sớm Tinh Sương</p>
+<p class="viet poem-title">Một Sớm Tinh Sương</p>
 <p class="viet">Bình minh chim vịt kêu vang</p>
 <p class="viet">Cúc cu hòa điệu dế rang nhạc trời</p>
 <p class="viet">Rừng xanh mây trắng thảnh thơi</p>
@@ -35,7 +35,7 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 <p class="viet">Nước non trinh bạch nghìn đời</p>
 <p class="viet">Để chờ đón rước ai người vô tâm!</p>
 <p class="viet">Thao Hối Am</p>
-<p class="viet">11 – 4 – 2006</p>
+<p class="viet ky">11 – 4 – 2006</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

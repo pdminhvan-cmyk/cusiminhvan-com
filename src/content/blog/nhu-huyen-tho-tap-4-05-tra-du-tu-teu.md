@@ -23,21 +23,26 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Trà Dư Tự Tếu - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">TRÀ DƯ TỰ TẾU∗</p>
+<p class="viet poem-title">TRÀ DƯ TỰ TẾU∗</p>
 <p class="viet">Mình chơi theo kiểu của mình đi</p>
 <p class="viet">Tìm bạn tâm giao có dễ gì</p>
 <p class="viet">Mỗi mặt mỗi người riêng mỗi ý</p>
 <p class="viet">Thôi đừng nghĩ ngợi lắm mà chi!</p>
-<p class="viet">Đồi Tà Dương, mùng 6 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">5 giờ, ngày  29/5/2009</p>
-<p class="viet">THUA ...</p>
+<p class="viet ky">Đồi Tà Dương, mùng 6 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">5 giờ, ngày  29/5/2009</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">THUA ... - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">THUA ...</p>
 <p class="viet">Vô minh nó đã thắng ta rồi</p>
 <p class="viet">Vọng tưởng còn nguyên tuổi tác trôi!</p>
 <p class="viet">Sự nghiệp phù vân theo gió bão</p>
 <p class="viet">Tiền trình? Ôi biết phải về đâu?</p>
-<p class="viet">Đồi Tà Dương, 13 giờ ngày  31/5/2009</p>
-<p class="viet">Mùng 8 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, 13 giờ ngày  31/5/2009</p>
+<p class="viet ky">Mùng 8 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

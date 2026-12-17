@@ -24,14 +24,14 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Nắng Đẹp Tây Nguyên - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Nắng Đẹp Tây Nguyên</p>
+<p class="viet poem-title">Nắng Đẹp Tây Nguyên</p>
 <p class="viet">Mây trắng trời xanh đẹp hết lời</p>
 <p class="viet">Trời xanh mây trắng “của ta” ơi!</p>
 <p class="viet">Lòng ta man mác bâng khuâng nhớ:</p>
 <p class="viet">Vạn kiếp phù sinh tựa ráng mây *./.</p>
 <p class="viet">Liễu Liễu Đường,</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 14/11/2007 (03-10-âl)</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 14/11/2007 (03-10-âl)</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

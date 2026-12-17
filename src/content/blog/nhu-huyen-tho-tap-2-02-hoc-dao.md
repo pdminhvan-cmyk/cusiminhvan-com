@@ -24,19 +24,19 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Học Đạo - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Học  Đạo (1)</p>
+<p class="viet poem-title">Học  Đạo (1)</p>
 <p class="viet">Hướng đến vô vi học đạo chân (2)</p>
 <p class="viet">Sâu xa tuyệt học dứt lần khân</p>
 <p class="viet">Vô minh, Phật tánh không hai một (3)</p>
 <p class="viet">Ngũ uẩn phù hư tức pháp thân. (4)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 19/01/Mậu Tý (25/02/08)</p>
-<p class="viet">(1)   Đạo ở đây, chỉ ĐẠO PHẬT. Người muốn tu theo đạo Phật phải học Phật. Học Phật, tu đúng mới đem lại quả</p>
-<p class="viet">giác ngộ giải thoát. Tu sai chánh pháp cực khổ cả đời, luống công mà vô ích.</p>
-<p class="viet">(2)  Học “VÔ VI” hiểu “VÔ VI” là học hiểu bản thể chân như của vạn pháp. Học “HỮU VI” hiểu “HỮU VI” chỉ</p>
-<p class="viet">biết “HIỆN TƯỢNG VỌNG DUYÊN” của vạn pháp mà thôi. Cho nên người HỌC ĐẠO cần hướng đến VÔ VI</p>
-<p class="viet">để tìm học, gọi là “tuyệt học”.</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 19/01/Mậu Tý (25/02/08)</p>
+<p class="viet chu-thich-tho">(1)   Đạo ở đây, chỉ ĐẠO PHẬT. Người muốn tu theo đạo Phật phải học Phật. Học Phật, tu đúng mới đem lại quả</p>
+<p class="viet chu-thich-tho">giác ngộ giải thoát. Tu sai chánh pháp cực khổ cả đời, luống công mà vô ích.</p>
+<p class="viet ky">(2)  Học “VÔ VI” hiểu “VÔ VI” là học hiểu bản thể chân như của vạn pháp. Học “HỮU VI” hiểu “HỮU VI” chỉ</p>
+<p class="viet chu-thich-tho">biết “HIỆN TƯỢNG VỌNG DUYÊN” của vạn pháp mà thôi. Cho nên người HỌC ĐẠO cần hướng đến VÔ VI</p>
+<p class="viet chu-thich-tho">để tìm học, gọi là “tuyệt học”.</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -23,21 +23,26 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">Chơi Rừng Đốn Gậy - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">CHƠI RỪNG ĐỐN GẬY</p>
+<p class="viet poem-title">CHƠI RỪNG ĐỐN GẬY</p>
 <p class="viet">Tuổi đời được đã tám mươi hai</p>
 <p class="viet">Đốn gậy rừng xa thử sức “trai”</p>
 <p class="viet">Thi hứng trào tuôn chân vững bước</p>
 <p class="viet">Già “chơi” cách ấy  khó tìm ai!</p>
-<p class="viet">Đồi Tà Dương, 12 giờ trưa, ngày 01/6/2009</p>
-<p class="viet">Mùng 9 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">TRÔNG XA !</p>
+<p class="viet ky">Đồi Tà Dương, 12 giờ trưa, ngày 01/6/2009</p>
+<p class="viet ky">Mùng 9 tháng 5 năm Kỷ Sửu</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">TRÔNG XA ! - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">TRÔNG XA !</p>
 <p class="viet">Hạt nhân, nguyên tử một mà hai</p>
 <p class="viet">Khoa học văn minh đấu trí tài</p>
 <p class="viet">“Phục vụ hòa bình” nguyên tử lực!</p>
 <p class="viet">Nên cười? Nên khóc? Hởi tương lai?!</p>
-<p class="viet">Đồi Tà Dương, 07 giờ, ngày 02/6/2009</p>
-<p class="viet">Mùng 10 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, 07 giờ, ngày 02/6/2009</p>
+<p class="viet ky">Mùng 10 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp

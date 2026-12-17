@@ -24,33 +24,33 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Tin Tưởng - Tập Thơ 2</div><div class="kinh-body">
-<p class="viet">Tin Tưởng (1)</p>
+<p class="viet poem-title">Tin Tưởng (1)</p>
 <p class="viet">Cầu nguyện cao xanh ngưỡng vọng lên (2)</p>
 <p class="viet">Đinh ninh trên ấy có bề trên (3)</p>
 <p class="viet">Hiểu ra : lồng lộng thênh thang rỗng (4)</p>
 <p class="viet">Bởi thế trần gian mãi lụy phiền. (5)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 24/01/Mậu Tý (01/03/08)</p>
-<p class="viet">(1)  Tin tưởng là đức tin riêng của mọi người, ai cũng có quyền tin theo tánh riêng của mình vốn có. Những người có tôn giáo,</p>
-<p class="viet">người ta gọi đó là TÍN NGƯỠNG, người ngoài các tôn giáo thì gọi là TIN TƯỞNG, hay là ĐỨC TIN. Dù có tôn giáo hay</p>
-<p class="viet">không tôn giáo, thế giới ngày nay đều công nhận “Đức tin” hay “Tín ngưỡng” là ‘quyền” bất khả xâm phạm của một con</p>
-<p class="viet">người.</p>
-<p class="viet">(2)  Cầu nguyện là một kiểu tin chung của người có tôn giáo và không tôn giáo. Trong cuộc sống hình như rất ít ai trong đời</p>
-<p class="viet">không có cầu nguyện. Bởi vì tuyệt đại đa số con người có tánh tự ti, cho nên tự đặt mình là “kẻ dưới” là người yếu hèn</p>
-<p class="viet">và tự đặt ở chỗ “Cao xanh” kia có  đấng “Bề trên” ở trên ấy, mình muốn gì vượt quá khả năng thì “cầu nguyện” nhờ</p>
-<p class="viet">đấng “Bề trên” hay “Ơn trên” phò hộ.</p>
-<p class="viet">(3)  Đạo Khổng tử nói, trên khoảng xanh vô tận kia, người ta tưởng đó là trời, thật ra không có Ông gì hết. Theo Khổng tử đó</p>
-<p class="viet">là : “...tịch... thương thương...”.</p>
-<p class="viet">Khoa học thì dùng viễn vọng kính, phi thuyền không gian đi khá xa, nhìn khá rộng mà chưa gặp đấng Bề trên nào.</p>
-<p class="viet">Còn đạo Phật nói : Mỗi người tự làm “Đấng Bề Trên” cho mình và cũng tự mình làm cho mình thành người tệ hại nhất,</p>
-<p class="viet">đau khổ nhất. Thế cho nên người học hiểu đạo Phật, tu theo đạo Phật người ta không chủ trương cầu nguyện. Bởi vì, nếu</p>
-<p class="viet">cầu nguyện mà “được” thì nhân loại chẳng ai để cho mình nghèo, càng không đểû cho mình ...khổ...</p>
-<p class="viet">(4)  Lồng lộng thênh thang rỗng : chỉ cho vũ trụ - Vũ : là không gian – Trụ là thời gian. Vũ trụ có hai thành phần : 1 là trống</p>
-<p class="viet">rỗng, là khoảng không – 2 là có vật chất. Khoa học tóm lượt đại khái gồm có : Động vật, thực vật và khoáng vật. Dựa</p>
-<p class="viet">vào vật chất mà khái niệm ý nghĩa thời gian, cũng dựa vào vật chất mà người ta khái niệm ra ý nghĩa không gian. Do</p>
-<p class="viet">vậy, Cái gì thuộc bên có thì nằm trong động vật, thực vật và khoáng vật. Cái gì thuộc về bên không thì “lồng lộng thang</p>
-<p class="viet">thênh rỗng” vậy thôi !</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 24/01/Mậu Tý (01/03/08)</p>
+<p class="viet chu-thich-tho">(1)  Tin tưởng là đức tin riêng của mọi người, ai cũng có quyền tin theo tánh riêng của mình vốn có. Những người có tôn giáo,</p>
+<p class="viet chu-thich-tho">người ta gọi đó là TÍN NGƯỠNG, người ngoài các tôn giáo thì gọi là TIN TƯỞNG, hay là ĐỨC TIN. Dù có tôn giáo hay</p>
+<p class="viet chu-thich-tho">không tôn giáo, thế giới ngày nay đều công nhận “Đức tin” hay “Tín ngưỡng” là ‘quyền” bất khả xâm phạm của một con</p>
+<p class="viet chu-thich-tho">người.</p>
+<p class="viet ky">(2)  Cầu nguyện là một kiểu tin chung của người có tôn giáo và không tôn giáo. Trong cuộc sống hình như rất ít ai trong đời</p>
+<p class="viet chu-thich-tho">không có cầu nguyện. Bởi vì tuyệt đại đa số con người có tánh tự ti, cho nên tự đặt mình là “kẻ dưới” là người yếu hèn</p>
+<p class="viet chu-thich-tho">và tự đặt ở chỗ “Cao xanh” kia có  đấng “Bề trên” ở trên ấy, mình muốn gì vượt quá khả năng thì “cầu nguyện” nhờ</p>
+<p class="viet chu-thich-tho">đấng “Bề trên” hay “Ơn trên” phò hộ.</p>
+<p class="viet ky">(3)  Đạo Khổng tử nói, trên khoảng xanh vô tận kia, người ta tưởng đó là trời, thật ra không có Ông gì hết. Theo Khổng tử đó</p>
+<p class="viet chu-thich-tho">là : “...tịch... thương thương...”.</p>
+<p class="viet chu-thich-tho">Khoa học thì dùng viễn vọng kính, phi thuyền không gian đi khá xa, nhìn khá rộng mà chưa gặp đấng Bề trên nào.</p>
+<p class="viet chu-thich-tho">Còn đạo Phật nói : Mỗi người tự làm “Đấng Bề Trên” cho mình và cũng tự mình làm cho mình thành người tệ hại nhất,</p>
+<p class="viet chu-thich-tho">đau khổ nhất. Thế cho nên người học hiểu đạo Phật, tu theo đạo Phật người ta không chủ trương cầu nguyện. Bởi vì, nếu</p>
+<p class="viet chu-thich-tho">cầu nguyện mà “được” thì nhân loại chẳng ai để cho mình nghèo, càng không đểû cho mình ...khổ...</p>
+<p class="viet ky">(4)  Lồng lộng thênh thang rỗng : chỉ cho vũ trụ - Vũ : là không gian – Trụ là thời gian. Vũ trụ có hai thành phần : 1 là trống</p>
+<p class="viet chu-thich-tho">rỗng, là khoảng không – 2 là có vật chất. Khoa học tóm lượt đại khái gồm có : Động vật, thực vật và khoáng vật. Dựa</p>
+<p class="viet chu-thich-tho">vào vật chất mà khái niệm ý nghĩa thời gian, cũng dựa vào vật chất mà người ta khái niệm ra ý nghĩa không gian. Do</p>
+<p class="viet chu-thich-tho">vậy, Cái gì thuộc bên có thì nằm trong động vật, thực vật và khoáng vật. Cái gì thuộc về bên không thì “lồng lộng thang</p>
+<p class="viet chu-thich-tho">thênh rỗng” vậy thôi !</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -24,17 +24,17 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Nhân Quả - Tập Thơ 1</div><div class="kinh-body">
-<p class="viet">Nhân  Quả (1)</p>
+<p class="viet poem-title">Nhân  Quả (1)</p>
 <p class="viet">Rắm hạt xoài thơm có quả ngon</p>
 <p class="viet">Trồng cây mít nghệ được cơm vàng</p>
 <p class="viet">Vàng thơm chua ngọt do ươm giống</p>
 <p class="viet">Ảnh hưởng đời con : liệt tổ tông.(2)</p>
-<p class="viet">Liễu Liễu Đường</p>
-<p class="viet">Đồi Tà Dương</p>
-<p class="viet">Ngày 20/01/Mậu Tý (26/02/08)</p>
-<p class="viet">(1)   Chưa ra khỏi TAM GIỚI phải chịu sự chi phối hoàn toàn theo luật NHƠN QUẢ. Tuy nhiên, hữu vi pháp thì</p>
-<p class="viet">NHƠN QUẢ không có “định luật” cố định. Thế cho nên NHƠN QUẢ có thể “cải tạo” “chuyển hóa” bằng</p>
-<p class="viet">cách: Thay nhơn đổi quả, chuyển nhơn biến quả...</p>
+<p class="viet ky">Liễu Liễu Đường</p>
+<p class="viet ky">Đồi Tà Dương</p>
+<p class="viet ky">Ngày 20/01/Mậu Tý (26/02/08)</p>
+<p class="viet chu-thich-tho">(1)   Chưa ra khỏi TAM GIỚI phải chịu sự chi phối hoàn toàn theo luật NHƠN QUẢ. Tuy nhiên, hữu vi pháp thì</p>
+<p class="viet chu-thich-tho">NHƠN QUẢ không có “định luật” cố định. Thế cho nên NHƠN QUẢ có thể “cải tạo” “chuyển hóa” bằng</p>
+<p class="viet chu-thich-tho">cách: Thay nhơn đổi quả, chuyển nhơn biến quả...</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ### Chú thích trong tập thơ

@@ -23,21 +23,26 @@ Như Huyễn Thiền Sư là bút hiệu thơ của **Hòa thượng Thích Từ
 
 ## Nguyên văn
 
+<p><em>Trang này trong Tập Thơ 4 gồm 2 bài thơ liền nhau; mỗi bài được tách thành khung riêng dưới đây.</em></p>
+
 <div class="kinh"><div class="kinh-head">An Lạc - Tập Thơ 4</div><div class="kinh-body">
-<p class="viet">AN LẠC</p>
+<p class="viet poem-title">AN LẠC</p>
 <p class="viet">Tri túc đi! rồi sẽ được vui!</p>
 <p class="viet">Vui tâm vui cảnh lẫn vui người</p>
 <p class="viet">Trời mây non nước luôn trinh bạch</p>
 <p class="viet">Đón rước ai người thích thảnh thơi!</p>
-<p class="viet">Đồi Tà Dương, 05 giờ ngày 01/6/2009</p>
-<p class="viet">Mùng 9 tháng 5 năm Kỷ Sửu</p>
-<p class="viet">DỤC VỌNG ?</p>
+<p class="viet ky">Đồi Tà Dương, 05 giờ ngày 01/6/2009</p>
+<p class="viet ky">Mùng 9 tháng 5 năm Kỷ Sửu</p>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">DỤC VỌNG ? - Tập Thơ 4</div><div class="kinh-body">
+<p class="viet poem-title">DỤC VỌNG ?</p>
 <p class="viet">Dục vọng là mi? Mi thứ chi?</p>
 <p class="viet">Mi ngừng hủy diệt kiếp người đi!</p>
 <p class="viet">Mi gây tan tác đời trong trắng</p>
 <p class="viet">Người chết còn mi? Mi được gì?</p>
-<p class="viet">Đồi Tà Dương, 06 giờ ngày 01/6/2009</p>
-<p class="viet">Mùng 9 tháng 5 năm Kỷ Sửu</p>
+<p class="viet ky">Đồi Tà Dương, 06 giờ ngày 01/6/2009</p>
+<p class="viet ky">Mùng 9 tháng 5 năm Kỷ Sửu</p>
 <span class="kinh-cite">Như Huyễn Thiền Sư (HT. Thích Từ Thông); nguyên văn trọn trang trong tập thơ</span></div></div>
 
 ## Đọc tiếp
