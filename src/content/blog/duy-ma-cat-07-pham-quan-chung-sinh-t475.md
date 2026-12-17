@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "quán chúng sinh", "tâm 
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 7"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-07-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 7/13 - chữ Hán 觀眾生品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,53 +20,214 @@ index: false
 
 Sau [phẩm 6](/blog/duy-ma-cat-06-pham-bat-tu-nghi-t475/) về giải thoát Bất Khả Tư Nghì, Văn Thù hỏi tiếp về cách Bồ-tát nhìn chúng sanh. Phẩm này cho thấy trí tuệ "không" và lòng từ không mâu thuẫn mà nuôi lẫn nhau.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Thấy như huyễn mà vẫn thương
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Quán chúng sanh và hạnh Từ - T475 phẩm 7</div><div class="kinh-body">
-<p class="han">爾時文殊師利問維摩詰言：菩薩云何觀於眾生？維摩詰言：譬如幻師，見所幻人，菩薩觀眾生為若此。如智者見水中月，如鏡中見其面像，如熱時焰，如呼聲響，如空中雲，如水聚沫，如水上泡，如芭蕉堅，如電久住，如第五大，如第六陰，如第七情，如十三入，如十九界，菩薩觀眾生為若此。如無色界色，如焦穀牙，如須陀洹身見，如阿那含入胎，如阿羅漢三毒，如得忍菩薩貪恚毀禁，如佛煩惱習，如盲者見色，如入滅盡定出入息，如空中鳥跡，如石女兒，如化人起煩惱，如夢所見已寤，如滅度者受身，如無因之火，菩薩觀眾生為若此。文殊師利言：若菩薩作是觀者，云何行慈？維摩詰言：菩薩作是觀已，自念：我當為眾生說如斯法。是即真實慈也。行寂滅慈，無所生故；行不熱慈，無煩惱故；行等之慈，等三世故；行無諍慈，無所起故；</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Văn-thù-sư-lợi vấn duy ma cật ngôn: Bồ-tát vân hà quán ư chúng sinh? Duy ma cật ngôn: Thí như huyễn sư, kiến sở huyễn nhân, Bồ-tát quán chúng sinh vi nhược thử. Như trí giả kiến thủy trung nguyệt, như kính trung kiến kỳ diện tượng, như nhiệt thời diễm, như hô thanh hưởng, như không trung vân, như thủy tụ mạt, như thủy thượng bào, như ba tiêu kiên, như điện cửu trụ, như đệ ngũ đại, như đệ lục ấm, như đệ thất tình, như thập tam nhập, như thập cửu giới, Bồ-tát quán chúng sinh vi nhược thử. Như vô sắc giới sắc, như tiêu cốc nha, như Tu-đà-hoàn thân kiến, như A-na-hàm nhập thai, như A-la-hán tam độc, như đắc nhẫn Bồ-tát tham khuể hủy cấm, như Phật phiền não tập, như manh giả kiến sắc, như nhập diệt tận định xuất nhập tức, như không trung điểu tích, như thạch nữ nhi, như hóa nhân khởi phiền não, như mộng sở kiến dĩ ngụ, như diệt độ giả thọ thân, như vô nhân chi hỏa, Bồ-tát quán chúng sinh vi nhược thử. Văn-thù-sư-lợi ngôn: Nhược Bồ-tát tác thị quán giả, vân hà hành từ? Duy ma cật ngôn: Bồ-tát tác thị quán dĩ, tự niệm: Ngã đương vi chúng sinh thuyết như tư pháp. Thị tức chân thật từ dã. Hành tịch diệt từ, vô sở sinh cố; hành bất nhiệt từ, vô phiền não cố; hành đẳng chi từ, đẳng tam thế cố; hành vô tranh từ, vô sở khởi cố;</p>
-<p class="viet">Bấy giờ, Văn Thù hỏi Duy Ma Cật rằng: -Bồ Tát nên quán chúng sanh như thế nào? Duy Ma Cật nói: -Ví như nhà huyễn thuật thấy người huyễn của mình hóa ra. Bồ Tát nên quán chúng sanh như thế.</p>
-<p class="viet">Như người trí thấy trăng trong nước, thấy hình trong gương, như dương diệm, như tiếng vang, như mây giữa trời. Cho đến những vật chẳng thể tưởng tượng như: lông rùa, sừng thỏ, v.v...</p>
-<p class="viet">Bồ Tát nên quán chúng sanh như thế. Văn Thù nói: -Nếu Bồ Tát quán như thế làm sao hành việc Từ? Duy Ma Cật nói: -Bồ Tát quán như thế rồi tự nghĩ rằng: Ta nên vì chúng sanh thuyết pháp này.</p>
-<p class="viet">Ấy tức là hạnh Từ chơn thật. Hạnh Từ tịch diệt vì vốn vô sanh. Hạnh Từ chẳng nóng nảy vì vô phiền não. Hạnh Từ bình đẳng vì tam thế bình đẳng. Hạnh Từ vô tranh vì vô sở khởi.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 547a29-b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, Từ Ân Thiền Đường 1991)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Văn Thù hỏi đúng chỗ nhiều người vướng: nếu chúng sanh "như huyễn", lòng từ có còn ý nghĩa? Duy-ma-cật nói: chính vì thấy vậy nên mới có "Từ chân thật" - muốn nói cho chúng sanh biết sự thật ấy để họ thoát khổ. Thương mà không chấp vào một "cái tôi" và "người kia" cố định thì không sanh nóng nảy, không đòi đền đáp, không tranh giành. Kinh Pali dạy tâm từ trải đến mọi loài "không hận, không sân" ([MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/)), và kinh Từ Bi (Karaṇīyamettā, Sn 1.8) kết thúc bằng hình ảnh người tu từ tâm "không rơi vào tà kiến, đầy đủ giới hạnh và chánh kiến". Từ và tuệ đi chung một đường.
+### Đoạn 1
 
-## Hoa trời dính áo ai?
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Bồ-tát Văn-thù-sư-lợi hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Bồ-tát quán chúng sanh như thế nào?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Ví như nhà huyễn thuật thấy người huyễn của mình tạo ra, Bồ-tát quán chúng sanh là như thế. Như người trí thấy trăng trong nước, như hình mặt hiện trong gương, như sóng nắng khi trời nóng bức, như âm vang của tiếng hô to, như mây trong hư không, như chùm bọt nước, như bong bóng nước, như sự bền chắc của cây chuối, như sự lâu dài của tia chớp, như đại thứ năm, như ấm thứ sáu, như tình thứ bảy, như nhập thứ mười ba, như giới thứ mười chín, Bồ-tát quán chúng sanh cũng lại như thế.</p>
+<p class="viet">Như sắc trong cõi trời Vô sắc, như mầm của hạt giống rang, như thân kiến Tu-đà-hoàn, như A-na-hàm vào thai, như ba độc của A-la-hán, như tham sân phá cấm giới của Bồ-tát đắc vô sanh nhẫn, như tập khí phiền não của Phật, như người mù thấy sắc, như hơi thở ra vào của người nhập Diệt tận định, như dấu chim bay trong hư không, như con cô gái đá, như người huyễn hóa khởi phiền não, như cảnh thấy trong mộng khi thức, như người diệt độ mà thọ thân, như lửa không khói, Bồ-tát quán chúng sanh cũng lại như thế.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Thiên nữ rải hoa - T475 phẩm 7</div><div class="kinh-body">
-<p class="han">時維摩詰室有一天女，見諸大人聞所說法，便現其身，即以天華散諸菩薩、大弟子上。華至諸菩薩，即皆墮落，至大弟子，便著不墮。一切弟子神力去華，不能令去。爾時天女問舍利弗：何故去華？答曰：此華不如法，是以去之。天曰：勿謂此華為不如法。所以者何？是華無所分別，仁者自生分別想耳！若於佛法出家，有所分別，為不如法；若無所分別，是則如法。觀諸菩薩華不著者，已斷一切分別想故。譬如人畏時，非人得其便；如是弟子畏生死故，色、聲、香、味、觸得其便也。已離畏者，一切五欲無能為也；結習未盡，華著身耳！結習盡者，華不著也。舍利弗言：天止此室，其已久如？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời duy ma cật thất hữu nhất thiên nữ, kiến chư đại nhân văn sở thuyết pháp, tiện hiện kỳ thân, tức dĩ thiên hoa tán chư Bồ-tát, đại đệ tử thượng. Hoa chí chư Bồ-tát, tức giai đọa lạc, chí đại đệ tử, tiện trước bất đọa. Nhất thiết đệ tử thần lực khứ hoa, bất năng lệnh khứ. Nhĩ thời thiên nữ vấn Xá-lợi-phất: Hà cố khứ hoa? Đáp viết: Thử hoa bất như pháp, thị dĩ khứ chi. Thiên viết: Vật vị thử hoa vi bất như pháp. Sở dĩ giả hà? Thị hoa vô sở phân biệt, nhân giả tự sinh phân biệt tưởng nhĩ! Nhược ư Phật pháp xuất gia, hữu sở phân biệt, vi bất như pháp; nhược vô sở phân biệt, thị tắc như pháp. Quán chư Bồ-tát hoa bất trước giả, dĩ đoạn nhất thiết phân biệt tưởng cố. Thí như nhân úy thời, phi nhân đắc kỳ tiện; như thị đệ tử úy sinh tử cố, sắc, thanh, hương, vị, xúc đắc kỳ tiện dã. Dĩ ly úy giả, nhất thiết ngũ dục vô năng vi dã; kết tập vị tận, hoa trước thân nhĩ! Kết tập tận giả, hoa bất trước dã. Xá-lợi-phất ngôn: Thiên chỉ thử thất, kỳ dĩ cửu như?</p>
-<p class="viet">Bấy giờ, trong phòng Duy Ma Cật có một Thiên nữ thấy các vị Trời người đang nghe thuyết pháp, liền hiện hình thiên nữ rãi hoa trên thân các Bồ Tát và đại đệ tử.</p>
-<p class="viet">Hoa đến thân các Bồ Tát liền rơi xuống đất, đến các đại đệ tử thì dính trên thân chẳng rơi xuống. Tất cả đệ tử dùng thần lực phủi hoa cũng chẳng phủi rớt.</p>
-<p class="viet">Lúc ấy, thiên nữ hỏi Xá Lợi Phất rằng: -Tại sao phủi hoa? Đáp: -Hoa nầy chẳng đúng pháp nên phủi. Thiên nữ nói: -Chớ bảo hoa này chẳng đúng pháp. Tại sao? Vì hoa này chẳng có phân biệt, tại nhơn giả tự sanh phân biệt tưởng mà thôi.</p>
-<p class="viet">Người ở nơi Phật pháp xuất gia, có tâm phân biệt là chẳng đúng pháp, nếu chẳng phân biệt tức là đúng pháp. Nay thử xem các vị Bồ Tát chẳng dính hoa là vì đã đoạn diệt phân biệt tưởng vậy.</p>
-<p class="viet">Ví như người đang có khiếp sợ thì phi nhơn mới được dịp mê hoặc. Cũng thế, các vị đệ tử vì đang sợ sanh tử thì sắc, thanh, hương, vị, xúc mới được dịp mê hoặc. Kẻ đã lìa được khiếp sợ thì tất cả ngũ dục đều chẳng thể mê hoặc.</p>
-<p class="viet">Kẻ kiết tập (tập khí trói buộc) chưa sạch, hoa mới dính vào thân. Kẻ kiết tập đã sạch thì hoa chẳng dính vậy. Xá Lợi Phất hỏi: -Thiên nữ ở trong phòng này được bao lâu?</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 547c23-548a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Ngài Văn-thù hỏi Bồ-tát quán chúng sanh thế nào. Duy-ma-cật đáp: như nhà huyễn thuật thấy người huyễn, như trăng trong nước, bóng trong gương, sóng nắng, bọt nước, tia chớp. Kinh còn nêu những thứ vốn không có thật như đại thứ năm, ấm thứ sáu, dấu chim bay trên không, con của cô gái đá, để chỉ rằng chúng sanh không có tướng thật.
 
-Hoa rơi khỏi áo các Bồ-tát nhưng dính trên áo các đệ tử, phủi mãi không rơi. Tôn giả Xá-lợi-phất phủi vì giới luật không cho người xuất gia trang sức hoa. Thiên nữ chỉ ra: hoa không phân biệt gì; chính tâm phân biệt "đúng pháp - không đúng pháp" của người phủi mới làm hoa dính. "Kẻ kiết tập chưa sạch, hoa mới dính." Đây là một hình ảnh đẹp về các tùy miên còn ẩn sâu (*anusaya*): kinh [Đại Kinh Mālunkya (MN 64)](/blog/mn64-dai-kinh-malunkya-mahamalukya/) nói ngay cả đứa trẻ nằm ngửa cũng có tùy miên thân kiến, dù chưa biết nghĩ "thân". Giới luật vẫn quý; điều được nhắc là đừng để việc giữ giới biến thành một cái chấp mới.
+### Đoạn 2
 
-## Tất cả pháp không phải nam, không phải nữ
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Văn-thù-sư-lợi hỏi:</p>
+<p class="viet">- Nếu Bồ-tát khởi quán như thế, làm sao thực hành lòng từ?</p>
+<p class="viet">Ông Duy-ma-cật trả lời:</p>
+<p class="viet">- Bồ-tát khởi quán thế ấy rồi, tự nghĩ: “Ta phải vì chúng sanh nói pháp như thế.” Ấy tức là lòng từ chân thật vậy.</p>
+<p class="viet">Thực hành lòng từ tịch diệt vì không có chỗ sanh. Thực hành lòng từ bất nhiệt vì không có phiền não. Thực hành lòng từ bình đẳng vì ba đời bình đẳng. Thực hành lòng từ vô tránh vì không có chỗ khởi. Thực hành lòng từ không hai vì trong ngoài không hòa hợp. Thực hành lòng từ không hoại vì rốt ráo diệt tận. Thực hành lòng từ kiên cố vì tâm không hủy hoại. Thực hành lòng từ thanh tịnh vì các pháp tánh thanh tịnh. Thực hành lòng từ vô biên vì như hư không. Thực hành lòng từ A-la-hán vì để phá kiết sử và các tặc. Thực hành lòng từ Bồ-tát để an ổn chúng sanh. Thực hành lòng từ Như Lai vì được tướng như. Thực hành lòng từ của Phật vì giác ngộ chúng sanh. Thực hành lòng từ tự nhiên vì không nhân được. Thực hành lòng từ Bồ-đề vì một vị bình đẳng. Thực hành lòng từ vô đẳng vì đoạn các ái. Thực hành lòng từ đại bi vì dẫn dắt đến Đại thừa. Thực hành lòng từ không chán vì quán không, vô ngã. Thực hành lòng từ pháp thí vì không tiếc nuối. Thực hành lòng từ trì giới vì giáo hóa những người phạm giới. Thực hành lòng từ nhẫn nhục vì bảo hộ ta và người. Thực hành lòng từ tinh tấn là để gánh vác chúng sanh. Thực hành lòng từ thiền định vì không thọ vị. Thực hành lòng từ trí tuệ vì đều biết thời. Thực hành lòng từ phương tiện vì tất cả thị hiện. Thực hành lòng từ không ẩn vì trực tâm thanh tịnh. Thực hành lòng từ thâm tâm vì không có những hạnh tạp. Thực hành lòng từ không dối gạt vì không hư giả. Thực hành lòng từ an lạc vì khiến được an vui của Phật. Thực hành lòng từ của Bồ-tát là như thế ấy.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Xá-lợi-phất hóa thân nữ - T475 phẩm 7</div><div class="kinh-body">
-<p class="han">誰有見斯不思議事，而復樂於聲聞法乎？舍利弗言：汝何以不轉女身？天曰：我從十二年來，求女人相了不可得，當何所轉？譬如幻師化作幻女，若有人問：何以不轉女身？是人為正問不？舍利弗言：不也！幻無定相，當何所轉？天曰：一切諸法亦復如是，無有定相，云何乃問不轉女身？即時天女以神通力，變舍利弗令如天女，天自化身如舍利弗，而問言：何以不轉女身？舍利弗以天女像而答言：我今不知何轉而變為女身？天曰：舍利弗！若能轉此女身，則一切女人亦當能轉。如舍利弗非女而現女身，一切女人亦復如是，雖現女身，而非女也。是故佛說一切諸法非男、非女。即時天女還攝神力，舍利弗身還復如故。天問舍利弗：女身色相今何所在？舍利弗言：女身色相，無在無不在。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thùy hữu kiến tư bất tư nghị sự, nhi phục lạc ư Thanh văn pháp hồ? Xá-lợi-phất ngôn: Nhữ hà dĩ bất chuyển nữ thân? Thiên viết: Ngã tùng thập nhị niên lai, cầu nữ nhân tướng liễu bất khả đắc, đương hà sở chuyển? Thí như huyễn sư hóa tác huyễn nữ, nhược hữu nhân vấn: Hà dĩ bất chuyển nữ thân? Thị nhân vi chính vấn phủ? Xá-lợi-phất ngôn: Phất dã! Huyễn vô định tướng, đương hà sở chuyển? Thiên viết: Nhất thiết chư pháp diệc phục như thị, vô hữu định tướng, vân hà nãi vấn bất chuyển nữ thân? Tức thời thiên nữ dĩ thần thông lực, biến Xá-lợi-phất lệnh như thiên nữ, thiên tự hóa thân như Xá-lợi-phất, nhi vấn ngôn: Hà dĩ bất chuyển nữ thân? Xá-lợi-phất dĩ thiên nữ tượng nhi đáp ngôn: Ngã kim bất tri hà chuyển nhi biến vi nữ thân? Thiên viết: Xá-lợi-phất! Nhược năng chuyển thử nữ thân, tắc nhất thiết nữ nhân diệc đương năng chuyển. Như Xá-lợi-phất phi nữ nhi hiện nữ thân, nhất thiết nữ nhân diệc phục như thị, tuy hiện nữ thân, nhi phi nữ dã. Thị cố Phật thuyết nhất thiết chư pháp phi nam, phi nữ. Tức thời thiên nữ hoàn nhiếp thần lực, Xá-lợi-phất thân hoàn phục như cố. Thiên vấn Xá-lợi-phất: Nữ thân sắc tướng kim hà sở tại? Xá-lợi-phất ngôn: Nữ thân sắc tướng, vô tại vô bất tại.</p>
-<p class="viet">Người thấy việc bất khả tư nghì này, đâu còn ưa pháp Thanh Văn nữa! Xá Lợi Phất hỏi: -Nàng sao chẳng chuyển biến thân nữ đi? Thiên nữ đáp: -Tôi từ mười hai năm cầu tướng người nữ trọn bất khả đắc mà chuyển cái gì?</p>
-<p class="viet">Ví như nhà huyễn thuật hóa ra huyễn nữ. Nếu có người hỏi sao chẳng chuyển biến thân nữ đó đi, vậy người hỏi đó có đúng không? Xá Lợi Phất nói: -Không ạ! Huyễn chẳng tướng nhất định, làm sao mà chuyển.</p>
-<p class="viet">Thiên nữ nói: -Tất cả pháp chẳng có tướng nhất định cũng như thế, sao lại hỏi chẳng chuyển biến thân nữ đi! Tức thì thiên nữ dùng sức thần thông biến Xá Lợi Phất thành Thiên nữ, tự mình hóa thân như Xá Lợi Phất mà hỏi rằng: -Sao chẳng chuyển biến thân nữ đi?</p>
-<p class="viet">Xá Lợi Phất mang tướng thân nữ mà đáp rằng: -Nay tôi chẳng biết tại sao chuyển biến làm thân nữ? Thiên nữ nói: -Nếu Xá Lợi Phất chuyển được thân nữ này, thì tất cả thân nữ cũng chuyển được.</p>
-<p class="viet">Như Xá Lợi Phất chẳng phải người nữ mà hiện thân nữ, tất cả người nữ cũng như thế, dù hiện thân nữ mà chẳng phải người nữ. Cho nên phật thuyết: Tất cả pháp phi nam, phi nữ.</p>
-<p class="viet">Tức thì Thiên nữ thu nhiếp thần lực lại, thân Xá Lợi Phất trở lại như cũ. Thiên nữ hỏi Xá Lợi Phất rằng: -Tướng thân nữ của ông nay còn đâu? Xá Lợi Phất nói: -Tướng thân nữ chẳng còn, chẳng không còn.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 548b21-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Quán như thế mà vẫn thực hành lòng từ: Bồ-tát nghĩ phải vì chúng sanh nói pháp ấy, đó là lòng từ chân thật. Kinh kể nhiều thứ từ: từ tịch diệt vì không chỗ sanh, từ bình đẳng vì ba đời bình đẳng, từ vô biên vì như hư không, từ Như Lai vì được tướng như, cho đến từ an lạc vì khiến chúng sanh được vui của Phật.
 
-Tôn giả Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" - một quan niệm thời ấy cho rằng thân nữ là trở ngại. Thiên nữ đáp: mười hai năm tìm "tướng nữ" mà không thấy, thì chuyển cái gì? Rồi bà dùng thần lực đổi thân mình với thân Tôn giả Xá-lợi-phất, cho ông tự thấy: tướng nam nữ không phải bản chất cố định của tâm. Kinh Pali có lời đáp cùng tinh thần của Tỳ-kheo-ni Somā khi Ma vương chê "trí đàn bà hai ngón tay": "Thân nữ có làm gì được, khi tâm khéo định tĩnh, khi trí tuệ hiện tiền, khi thấy rõ Pháp?" (SN 5.2). Giải thoát không thuộc về giới tính nào.
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Văn-thù-sư-lợi lại hỏi: - Sao gọi là bi?</p>
+<p class="viet">Đáp rằng: - Bồ-tát làm ra những công đức đều cho tất cả chúng sanh cùng hưởng.</p>
+<p class="viet">Hỏi: - Sao gọi là hỷ?<br>Đáp: - Có điều lợi ích đều hoan hỷ không hối hận.<br>Hỏi: - Sao gọi là xả?<br>Đáp: - Việc làm phước đức, không có chỗ mong cầu.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bi là công đức mình làm đều cho chúng sanh cùng hưởng. Hỷ là có lợi ích thì hoan hỷ không hối hận. Xả là làm phước đức mà không mong cầu.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Văn-thù-sư-lợi lại hỏi:</p>
+<p class="viet">- Có sợ sanh tử, Bồ-tát phải nương tựa chỗ nào?</p>
+<p class="viet">Ông Duy-ma-cật bảo:</p>
+<p class="viet">- Bồ-tát ở trong sanh tử có sợ, phải nương vào sức công đức của Như Lai.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi lại hỏi:</p>
+<p class="viet">- Bồ-tát muốn nương vào sức công đức của Như Lai thì phải trụ chỗ nào?</p>
+<p class="viet">Đáp: - Bồ-tát muốn nương vào sức công đức của Như Lai, phải trụ độ thoát tất cả chúng sanh.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát sợ sanh tử thì nương vào sức công đức của Như Lai. Muốn nương sức ấy thì phải trụ nơi việc độ thoát tất cả chúng sanh.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Lại hỏi: - Muốn độ chúng sanh phải trừ cái gì?<br>Đáp: - Muốn độ chúng sanh phải trừ phiền não kia.<br>Hỏi: - Muốn trừ phiền não phải làm hạnh gì?<br>Đáp: - Phải hành chánh niệm.</p>
+<p class="viet">Hỏi: - Làm sao để hành chánh niệm?<br>Đáp: - Phải hành chẳng sanh chẳng diệt.<br>Hỏi: - Pháp gì chẳng sanh? Pháp gì chẳng diệt?<br>Đáp: - Pháp bất thiện chẳng sanh, pháp thiện chẳng diệt.</p>
+<p class="viet">Lại hỏi: - Thiện và ác cái gì làm gốc?<br>Đáp: - Thân làm gốc.<br>Lại hỏi: - Thân lấy gì làm gốc?<br>Đáp: - Tham dục làm gốc.</p>
+<p class="viet">Hỏi: - Tham dục lấy gì làm gốc?<br>Đáp: - Hư vọng phân biệt làm gốc.<br>Hỏi: - Hư vọng phân biệt lấy gì làm gốc?<br>Đáp: - Tưởng điên đảo làm gốc.</p>
+<p class="viet">Hỏi: - Tưởng điên đảo lấy gì làm gốc?<br>Đáp: - Vô trụ làm gốc.<br>Lại hỏi: - Vô trụ lấy gì làm gốc?</p>
+<p class="viet">Đáp: - Vô trụ thì không có gốc. Ngài Văn-thù- sư-lợi! Từ gốc vô trụ mà lập ra tất cả pháp.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Muốn độ chúng sanh phải trừ phiền não, muốn trừ phiền não phải hành chánh niệm, tức là pháp bất thiện không sanh, pháp thiện không diệt. Truy gốc thì thiện ác gốc ở thân, thân gốc ở tham dục, tham dục gốc ở hư vọng phân biệt, rồi đến tưởng điên đảo, rồi đến vô trụ. Vô trụ thì không có gốc, và từ gốc vô trụ mà lập tất cả pháp.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy thất ông Duy-ma-cật có một thiên nữ thấy chư đại nhân đang nghe nói pháp, liền hiện ra thân thiên nữ, dùng hoa trời tán trên các vị Bồ-tát và các vị đại đệ tử. Hoa đến các vị Bồ-tát đều rơi xuống đất, đến các vị đại đệ tử, dính lại không rơi. Tất cả đại đệ tử dùng thần lực để phủi hoa mà không thể nào phủi được.</p>
+<p class="viet">Khi ấy Thiên nữ hỏi ngài Xá-lợi-phất:</p>
+<p class="viet">- Vì sao phủi hoa?</p>
+<p class="viet">Đáp: - Hoa này không đúng pháp, do đó phủi đi.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Chớ nói hoa này là không đúng pháp. Vì cớ sao? Hoa ấy không phân biệt, nhân giả tự sanh tưởng phân biệt vậy! Nếu đối với người xuất gia trong Phật pháp, có chỗ phân biệt là không đúng pháp; nếu không có chỗ phân biệt, ấy mới gọi là đúng pháp. Xem các vị Bồ-tát hoa không dính, vì đã đoạn tất cả tưởng phân biệt. Ví như khi người sợ thì phi nhân được cơ hội, như thế các đệ tử Phật sợ sanh tử nên sắc thanh hương vị xúc mới được cơ hội lôi cuốn. Người đã lìa sợ, tất cả ngũ dục đều không làm gì được. Kiết tập chưa hết thì hoa còn dính trên thân! Kiết tập đã hết, hoa không dính được.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Một thiên nữ trong thất rải hoa trời; hoa rơi khỏi các Bồ-tát nhưng dính trên các đại đệ tử, phủi không được. Ngài Xá-lợi-phất nói hoa không đúng pháp; thiên nữ đáp hoa không phân biệt, chính người tự sanh phân biệt. Ai còn sợ sanh tử thì năm dục có cơ hội lôi cuốn; kiết tập chưa hết thì hoa còn dính.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Xá-lợi-phất hỏi:</p>
+<p class="viet">- Thiên nữ ở thất này đã bao lâu?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Tôi ở trong thất này như người già được giải thoát.</p>
+<p class="viet">Ngài Xá-lợi-phất nói: - Ở đây được bao lâu?</p>
+<p class="viet">Thiên nữ hỏi:</p>
+<p class="viet">- Người già giải thoát cũng được bao lâu?</p>
+<p class="viet">Ngài Xá-lợi-phất lặng thinh không đáp.<br>Thiên nữ hỏi: - Như ngài là bậc kỳ cựu đại trí, sao lại làm thinh?</p>
+<p class="viet">Đáp: - Giải thoát không lời để nói, nên tôi đối với chỗ này không biết nói thế nào.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Ngôn thuyết văn tự đều là tướng giải thoát. Vì cớ sao? Giải thoát không ở trong không ở ngoài, không ở khoảng giữa; văn tự cũng vậy, không ở trong không ở ngoài, không ở khoảng giữa. Thế nên, ngài Xá-lợi-phất! Không lìa văn tự mà nói giải thoát. Vì cớ sao? Tất cả pháp là tướng giải thoát.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Hỏi thiên nữ ở thất bao lâu, cô đáp như người già được giải thoát; ngài Xá-lợi-phất lặng thinh vì cho rằng giải thoát không thể nói. Thiên nữ dạy văn tự cũng không ở trong, ngoài hay khoảng giữa như giải thoát, nên không lìa văn tự mà nói giải thoát; tất cả pháp là tướng giải thoát.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Xá-lợi-phất hỏi: - Không do lìa dâm nộ si vẫn giải thoát ư?</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Phật vì những người tăng thượng mạn mà nói lìa dâm nộ si là giải thoát. Nếu người không có tăng thượng mạn thì Phật nói tánh dâm nộ si tức là giải thoát.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Lành thay, lành thay, Thiên nữ! Ngươi đã được cái gì, đã chứng cái gì mới biện tài như thế?</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Tôi không chứng không đắc nên được biện tài như thế. Vì cớ sao? Nếu có đắc có chứng tức ở trong Phật pháp là tăng thượng mạn.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật nói lìa dâm nộ si là giải thoát cho người tăng thượng mạn; với người không tăng thượng mạn thì tánh dâm nộ si tức là giải thoát. Thiên nữ nói mình không chứng không đắc nên có biện tài, vì có đắc có chứng là tăng thượng mạn.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Xá-lợi-phất hỏi Thiên nữ:</p>
+<p class="viet">- Thiên nữ, ngươi đối với tam thừa là chí cầu cái gì?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Dùng pháp Thanh văn để giáo hóa chúng sanh nên tôi làm Thanh văn, dùng pháp Duyên giác để giáo hóa chúng sanh nên tôi làm Bích-chi Phật, dùng pháp đại bi để giáo hóa chúng sanh nên tôi là Đại thừa. Ngài Xá-lợi-phất! Như người vào trong rừng chiêm-bặc, chỉ ngửi được mùi hương chiêm-bặc, không ngửi các mùi hương khác. Như thế, nếu người nào vào thất này thì chỉ có nghe mùi hương công đức Phật, không thích nghe mùi hương công đức của Thanh văn, Bích-chi Phật.</p>
+<p class="viet">Ngài Xá-lợi-phất! Có những vị Đế-thích, Phạm thiên, Tứ thiên vương, chư thiên, long thần, quỷ thần... vào trong thất này nghe thượng nhân đây thuyết giảng chánh pháp, đều ưa thích mùi hương công đức Phật, phát tâm rồi lui ra.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Thiên nữ nói mình tùy pháp giáo hóa mà làm Thanh văn, Bích-chi Phật hay Đại thừa. Như vào rừng chiêm-bặc chỉ ngửi hương chiêm-bặc, vào thất này chỉ nghe hương công đức Phật. Chư thiên, long thần vào thất nghe pháp đều ưa hương công đức Phật và phát tâm.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Xá-lợi-phất, tôi ở thất này mười hai năm. Ban đầu không nghe nói pháp Thanh văn, pháp Bích-chi Phật, chỉ nghe nói pháp Bồ-tát đại từ đại bi, pháp Bất khả tư nghì của chư Phật. Ngài Xá-lợi-phất, thất này thường hiện tám pháp chưa từng có khó được. Những gì là tám?</p>
+<p class="viet">Thất này thường dùng ánh sáng màu vàng chiếu soi ngày đêm không khác, không do mặt trời mặt trăng chiếu soi mới sáng, ấy là pháp chưa từng có khó được thứ nhất.</p>
+<p class="viet">Người vào thất này không bị các cấu nhiễm làm phiền não, ấy là pháp chưa từng có khó được thứ hai.</p>
+<p class="viet">Thất này thường có Đế-thích, Phạm thiên, Tứ thiên vương và các vị Bồ-tát từ những phương khác đến tụ hội không dứt, ấy là pháp chưa từng có khó được thứ ba.</p>
+<p class="viet">Thất này thường nói sáu pháp ba-la-mật bất thối chuyển, ấy là pháp chưa từng có khó được thứ tư.</p>
+<p class="viet">Thất này thường trổi nhạc bậc nhất của trời người, dây đàn phát ra vô lượng pháp âm, ấy là pháp chưa từng có khó được thứ năm.</p>
+<p class="viet">Thất này có bốn kho lớn chứa đầy đồ quý báu, cứu giúp những người cùng khốn, cầu là được không bao giờ hết, ấy là pháp chưa từng có khó được thứ sáu.</p>
+<p class="viet">Thất này đức Phật Thích-ca-mâu-ni, đức Phật A-di-đà, Phật A-súc, Phật Bảo Đức, Phật Bảo Diệm, Phật Bảo Nguyệt, Phật Bảo Nghiêm, Phật Nan Thắng, Phật Sư Tử Hưởng, Phật Nhất Thiết Lợi Thành… mười phương vô lượng chư Phật như thế, khi thượng nhân này nghĩ đến liền đều đến, rộng nói các pháp tạng bí yếu của chư Phật, thuyết xong rồi trở về, ấy là pháp chưa từng có khó được thứ bảy.</p>
+<p class="viet">Thất này tất cả cung điện trang nghiêm của chư thiên, cõi tịnh độ của chư Phật đều hiện trong đó, ấy là pháp chưa từng có khó được thứ tám.</p>
+<p class="viet">Ngài Xá-lợi-phất! Thất này thường hiện tám pháp chưa từng có khó được, ai đã thấy được việc bất tư nghì này mà lại còn ưa pháp Thanh văn ư?</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Mười hai năm ở thất, thiên nữ chỉ nghe pháp Bồ-tát đại từ đại bi và pháp Bất khả tư nghì. Thất có tám pháp chưa từng có: ánh sáng vàng ngày đêm, người vào không bị cấu nhiễm, chư thiên và Bồ-tát tụ hội, thường nói sáu ba-la-mật, nhạc trời phát pháp âm, bốn kho báu cứu người cùng khốn, chư Phật đến khi được nghĩ đến, và cõi tịnh độ đều hiện. Thấy việc như vậy thì ai còn ưa pháp Thanh văn.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Xá-lợi-phất hỏi:</p>
+<p class="viet">- Ngươi vì sao mà không chuyển thân nữ?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Tôi từ mười hai năm nay, tìm tướng thân nữ trọn không thể được, làm sao mà chuyển! Ví như có một huyễn sư hóa làm người nữ huyễn, nếu có người hỏi: “Vì sao không chuyển thân nữ?”, người ấy hỏi là đúng chăng?</p>
+<p class="viet">Xá-lợi-phất nói:</p>
+<p class="viet">- Không vậy, tướng huyễn không nhất định, làm sao mà chuyển?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Tất cả pháp cũng lại như thế, không có tướng nhất định, vì sao lại hỏi chẳng chuyển thân nữ?</p>
+<p class="viet">Liền khi đó Thiên nữ dùng sức thần thông biến Xá-lợi-phất thành Thiên nữ, Thiên nữ tự hóa thân thành Xá-lợi-phất, và hỏi rằng:</p>
+<p class="viet">- Vì sao không chuyển thân nữ?</p>
+<p class="viet">Ngài Xá-lợi-phất mang hình tướng thân nữ mà đáp rằng:</p>
+<p class="viet">- Nay tôi không biết vì sao lại chuyển biến làm thân nữ?</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Ngài Xá-lợi-phất! Nếu có thể chuyển được thân nữ này, thì tất cả người nữ cũng có thể chuyển được. Như ngài Xá-lợi-phất không phải nữ mà hiện thân nữ, tất cả người nữ cũng lại như thế, tuy hiện thân nữ mà không phải nữ. Thế nên Phật nói tất cả các pháp chẳng phải nam chẳng phải nữ.</p>
+<p class="viet">Liền khi đó Thiên nữ thâu nhiếp thần lực lại, thân ngài Xá-lợi-phất trở lại như cũ. Thiên nữ hỏi ngài Xá-lợi-phất:</p>
+<p class="viet">- Sắc tướng thân nữ nay ở chỗ nào?</p>
+<p class="viet">Xá-lợi-phất đáp:</p>
+<p class="viet">- Sắc tướng thân nữ không có cũng không phải không có.</p>
+<p class="viet">Thiên nữ thưa: - Tất cả các pháp cũng lại như thế, không có cũng không phải không có. Phàm không có không phải không có, đó là chỗ Phật nói.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Hỏi vì sao không chuyển thân nữ, thiên nữ nói tìm tướng thân nữ mười hai năm không được, như người nữ do huyễn sư hóa ra thì không có tướng nhất định. Cô biến ngài Xá-lợi-phất thành thân nữ để chỉ rằng người nữ hiện thân nữ mà không phải nữ, các pháp chẳng phải nam chẳng phải nữ. Khi trở lại như cũ, sắc tướng thân nữ không có cũng không phải không có, đó là chỗ Phật nói.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngài Xá-lợi-phất hỏi Thiên nữ:</p>
+<p class="viet">- Ngươi ở đây chết rồi sẽ sanh về đâu?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Chỗ Phật hóa sanh, tôi cũng như kia mà sanh.</p>
+<p class="viet">Xá-lợi-phất nói:</p>
+<p class="viet">- Phật hóa sanh, không phải chết mới sanh.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Chúng sanh cũng như vậy, không chết mà sanh vậy.</p>
+<p class="viet">Xá-lợi-phất hỏi:</p>
+<p class="viet">- Ngươi chừng nào sẽ được thành Phật?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Như ngài Xá-lợi-phất trở lại làm phàm phu, tôi mới có thể thành Phật.</p>
+<p class="viet">Xá-lợi-phất nói:</p>
+<p class="viet">- Tôi làm phàm phu điều đó không thể có.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Tôi được thành Phật cũng không thể có. Vì cớ sao? Bồ-đề là không có chỗ trụ, thế nên không có được.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Thiên nữ nói sẽ sanh như chỗ Phật hóa sanh, không chết mà sanh. Hỏi khi nào thành Phật, cô đáp khi ngài Xá-lợi-phất trở lại làm phàm phu, tức điều không thể có; vì Bồ-đề không có chỗ trụ nên không có được.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Xá-lợi-phất hỏi:</p>
+<p class="viet">- Nay chư Phật được Vô thượng Chánh đẳng Chánh giác, đã được và sẽ được, nhiều như số cát sông Hằng, đều gọi là gì?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Đều do số văn tự thế tục nên nói có ba đời, chứ không phải Bồ-đề có quá khứ vị lai hiện tại.</p>
+<p class="viet">Thiên nữ hỏi:</p>
+<p class="viet">- Xá-lợi-phất, ngài được đạo A-la-hán chăng?</p>
+<p class="viet">Xá-lợi-phất đáp:</p>
+<p class="viet">- Vì không có chỗ được mà được.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Chư Phật Bồ-tát cũng lại như thế, vì không chỗ được mà được.</p>
+<p class="viet">Khi ấy ông Duy-ma-cật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Thiên nữ này đã từng cúng dường chín mươi hai ức chư Phật, đã có thể dùng thần thông của Bồ-tát mà dạo chơi, sở nguyện đều được đầy đủ, được vô sanh nhẫn, trụ bất thối chuyển. Vì do bản nguyện, tùy ý thị hiện giáo hóa chúng sanh.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Nói chư Phật đã được, sẽ được là do văn tự thế tục mà nói ba đời, Bồ-đề không có quá khứ, vị lai, hiện tại. Ngài Xá-lợi-phất được A-la-hán vì không chỗ được mà được, chư Phật Bồ-tát cũng vậy. Duy-ma-cật cho biết thiên nữ đã cúng dường chín mươi hai ức Phật, được vô sanh nhẫn, tùy bản nguyện thị hiện giáo hóa chúng sanh.
 
 ## Ý nghĩa
 
@@ -78,7 +239,122 @@ Tôn giả Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" -
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 7 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 7: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Bồ-tát Văn-thù-sư-lợi hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Bồ-tát quán chúng sanh như thế nào?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Ví như nhà huyễn thuật thấy người huyễn của mình tạo ra, Bồ-tát quán chúng sanh là như thế. Như người trí thấy trăng trong nước, như hình mặt hiện trong gương, như sóng nắng khi trời nóng bức, như âm vang của tiếng hô to, như mây trong hư không, như chùm bọt nước, như bong bóng nước, như sự bền chắc của cây chuối, như sự lâu dài của tia chớp, như đại thứ năm, như ấm thứ sáu, như tình thứ bảy, như nhập thứ mười ba, như giới thứ mười chín, Bồ-tát quán chúng sanh cũng lại như thế.</p>
+<p class="viet">Như sắc trong cõi trời Vô sắc, như mầm của hạt giống rang, như thân kiến Tu-đà-hoàn, như A-na-hàm vào thai, như ba độc của A-la-hán, như tham sân phá cấm giới của Bồ-tát đắc vô sanh nhẫn, như tập khí phiền não của Phật, như người mù thấy sắc, như hơi thở ra vào của người nhập Diệt tận định, như dấu chim bay trong hư không, như con cô gái đá, như người huyễn hóa khởi phiền não, như cảnh thấy trong mộng khi thức, như người diệt độ mà thọ thân, như lửa không khói, Bồ-tát quán chúng sanh cũng lại như thế.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi hỏi:</p>
+<p class="viet">- Nếu Bồ-tát khởi quán như thế, làm sao thực hành lòng từ?</p>
+<p class="viet">Ông Duy-ma-cật trả lời:</p>
+<p class="viet">- Bồ-tát khởi quán thế ấy rồi, tự nghĩ: “Ta phải vì chúng sanh nói pháp như thế.” Ấy tức là lòng từ chân thật vậy.</p>
+<p class="viet">Thực hành lòng từ tịch diệt vì không có chỗ sanh. Thực hành lòng từ bất nhiệt vì không có phiền não. Thực hành lòng từ bình đẳng vì ba đời bình đẳng. Thực hành lòng từ vô tránh vì không có chỗ khởi. Thực hành lòng từ không hai vì trong ngoài không hòa hợp. Thực hành lòng từ không hoại vì rốt ráo diệt tận. Thực hành lòng từ kiên cố vì tâm không hủy hoại. Thực hành lòng từ thanh tịnh vì các pháp tánh thanh tịnh. Thực hành lòng từ vô biên vì như hư không. Thực hành lòng từ A-la-hán vì để phá kiết sử và các tặc. Thực hành lòng từ Bồ-tát để an ổn chúng sanh. Thực hành lòng từ Như Lai vì được tướng như. Thực hành lòng từ của Phật vì giác ngộ chúng sanh. Thực hành lòng từ tự nhiên vì không nhân được. Thực hành lòng từ Bồ-đề vì một vị bình đẳng. Thực hành lòng từ vô đẳng vì đoạn các ái. Thực hành lòng từ đại bi vì dẫn dắt đến Đại thừa. Thực hành lòng từ không chán vì quán không, vô ngã. Thực hành lòng từ pháp thí vì không tiếc nuối. Thực hành lòng từ trì giới vì giáo hóa những người phạm giới. Thực hành lòng từ nhẫn nhục vì bảo hộ ta và người. Thực hành lòng từ tinh tấn là để gánh vác chúng sanh. Thực hành lòng từ thiền định vì không thọ vị. Thực hành lòng từ trí tuệ vì đều biết thời. Thực hành lòng từ phương tiện vì tất cả thị hiện. Thực hành lòng từ không ẩn vì trực tâm thanh tịnh. Thực hành lòng từ thâm tâm vì không có những hạnh tạp. Thực hành lòng từ không dối gạt vì không hư giả. Thực hành lòng từ an lạc vì khiến được an vui của Phật. Thực hành lòng từ của Bồ-tát là như thế ấy.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi lại hỏi: - Sao gọi là bi?</p>
+<p class="viet">Đáp rằng: - Bồ-tát làm ra những công đức đều cho tất cả chúng sanh cùng hưởng.</p>
+<p class="viet">Hỏi: - Sao gọi là hỷ?<br>Đáp: - Có điều lợi ích đều hoan hỷ không hối hận.<br>Hỏi: - Sao gọi là xả?<br>Đáp: - Việc làm phước đức, không có chỗ mong cầu.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi lại hỏi:</p>
+<p class="viet">- Có sợ sanh tử, Bồ-tát phải nương tựa chỗ nào?</p>
+<p class="viet">Ông Duy-ma-cật bảo:</p>
+<p class="viet">- Bồ-tát ở trong sanh tử có sợ, phải nương vào sức công đức của Như Lai.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi lại hỏi:</p>
+<p class="viet">- Bồ-tát muốn nương vào sức công đức của Như Lai thì phải trụ chỗ nào?</p>
+<p class="viet">Đáp: - Bồ-tát muốn nương vào sức công đức của Như Lai, phải trụ độ thoát tất cả chúng sanh.</p>
+<p class="viet">Lại hỏi: - Muốn độ chúng sanh phải trừ cái gì?<br>Đáp: - Muốn độ chúng sanh phải trừ phiền não kia.<br>Hỏi: - Muốn trừ phiền não phải làm hạnh gì?<br>Đáp: - Phải hành chánh niệm.</p>
+<p class="viet">Hỏi: - Làm sao để hành chánh niệm?<br>Đáp: - Phải hành chẳng sanh chẳng diệt.<br>Hỏi: - Pháp gì chẳng sanh? Pháp gì chẳng diệt?<br>Đáp: - Pháp bất thiện chẳng sanh, pháp thiện chẳng diệt.</p>
+<p class="viet">Lại hỏi: - Thiện và ác cái gì làm gốc?<br>Đáp: - Thân làm gốc.<br>Lại hỏi: - Thân lấy gì làm gốc?<br>Đáp: - Tham dục làm gốc.</p>
+<p class="viet">Hỏi: - Tham dục lấy gì làm gốc?<br>Đáp: - Hư vọng phân biệt làm gốc.<br>Hỏi: - Hư vọng phân biệt lấy gì làm gốc?<br>Đáp: - Tưởng điên đảo làm gốc.</p>
+<p class="viet">Hỏi: - Tưởng điên đảo lấy gì làm gốc?<br>Đáp: - Vô trụ làm gốc.<br>Lại hỏi: - Vô trụ lấy gì làm gốc?</p>
+<p class="viet">Đáp: - Vô trụ thì không có gốc. Ngài Văn-thù- sư-lợi! Từ gốc vô trụ mà lập ra tất cả pháp.</p>
+<p class="viet">Khi ấy thất ông Duy-ma-cật có một thiên nữ thấy chư đại nhân đang nghe nói pháp, liền hiện ra thân thiên nữ, dùng hoa trời tán trên các vị Bồ-tát và các vị đại đệ tử. Hoa đến các vị Bồ-tát đều rơi xuống đất, đến các vị đại đệ tử, dính lại không rơi. Tất cả đại đệ tử dùng thần lực để phủi hoa mà không thể nào phủi được.</p>
+<p class="viet">Khi ấy Thiên nữ hỏi ngài Xá-lợi-phất:</p>
+<p class="viet">- Vì sao phủi hoa?</p>
+<p class="viet">Đáp: - Hoa này không đúng pháp, do đó phủi đi.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Chớ nói hoa này là không đúng pháp. Vì cớ sao? Hoa ấy không phân biệt, nhân giả tự sanh tưởng phân biệt vậy! Nếu đối với người xuất gia trong Phật pháp, có chỗ phân biệt là không đúng pháp; nếu không có chỗ phân biệt, ấy mới gọi là đúng pháp. Xem các vị Bồ-tát hoa không dính, vì đã đoạn tất cả tưởng phân biệt. Ví như khi người sợ thì phi nhân được cơ hội, như thế các đệ tử Phật sợ sanh tử nên sắc thanh hương vị xúc mới được cơ hội lôi cuốn. Người đã lìa sợ, tất cả ngũ dục đều không làm gì được. Kiết tập chưa hết thì hoa còn dính trên thân! Kiết tập đã hết, hoa không dính được.</p>
+<p class="viet">Ngài Xá-lợi-phất hỏi:</p>
+<p class="viet">- Thiên nữ ở thất này đã bao lâu?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Tôi ở trong thất này như người già được giải thoát.</p>
+<p class="viet">Ngài Xá-lợi-phất nói: - Ở đây được bao lâu?</p>
+<p class="viet">Thiên nữ hỏi:</p>
+<p class="viet">- Người già giải thoát cũng được bao lâu?</p>
+<p class="viet">Ngài Xá-lợi-phất lặng thinh không đáp.<br>Thiên nữ hỏi: - Như ngài là bậc kỳ cựu đại trí, sao lại làm thinh?</p>
+<p class="viet">Đáp: - Giải thoát không lời để nói, nên tôi đối với chỗ này không biết nói thế nào.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Ngôn thuyết văn tự đều là tướng giải thoát. Vì cớ sao? Giải thoát không ở trong không ở ngoài, không ở khoảng giữa; văn tự cũng vậy, không ở trong không ở ngoài, không ở khoảng giữa. Thế nên, ngài Xá-lợi-phất! Không lìa văn tự mà nói giải thoát. Vì cớ sao? Tất cả pháp là tướng giải thoát.</p>
+<p class="viet">Ngài Xá-lợi-phất hỏi: - Không do lìa dâm nộ si vẫn giải thoát ư?</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Phật vì những người tăng thượng mạn mà nói lìa dâm nộ si là giải thoát. Nếu người không có tăng thượng mạn thì Phật nói tánh dâm nộ si tức là giải thoát.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Lành thay, lành thay, Thiên nữ! Ngươi đã được cái gì, đã chứng cái gì mới biện tài như thế?</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Tôi không chứng không đắc nên được biện tài như thế. Vì cớ sao? Nếu có đắc có chứng tức ở trong Phật pháp là tăng thượng mạn.</p>
+<p class="viet">Xá-lợi-phất hỏi Thiên nữ:</p>
+<p class="viet">- Thiên nữ, ngươi đối với tam thừa là chí cầu cái gì?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Dùng pháp Thanh văn để giáo hóa chúng sanh nên tôi làm Thanh văn, dùng pháp Duyên giác để giáo hóa chúng sanh nên tôi làm Bích-chi Phật, dùng pháp đại bi để giáo hóa chúng sanh nên tôi là Đại thừa. Ngài Xá-lợi-phất! Như người vào trong rừng chiêm-bặc, chỉ ngửi được mùi hương chiêm-bặc, không ngửi các mùi hương khác. Như thế, nếu người nào vào thất này thì chỉ có nghe mùi hương công đức Phật, không thích nghe mùi hương công đức của Thanh văn, Bích-chi Phật.</p>
+<p class="viet">Ngài Xá-lợi-phất! Có những vị Đế-thích, Phạm thiên, Tứ thiên vương, chư thiên, long thần, quỷ thần... vào trong thất này nghe thượng nhân đây thuyết giảng chánh pháp, đều ưa thích mùi hương công đức Phật, phát tâm rồi lui ra.</p>
+<p class="viet">Ngài Xá-lợi-phất, tôi ở thất này mười hai năm. Ban đầu không nghe nói pháp Thanh văn, pháp Bích-chi Phật, chỉ nghe nói pháp Bồ-tát đại từ đại bi, pháp Bất khả tư nghì của chư Phật. Ngài Xá-lợi-phất, thất này thường hiện tám pháp chưa từng có khó được. Những gì là tám?</p>
+<p class="viet">Thất này thường dùng ánh sáng màu vàng chiếu soi ngày đêm không khác, không do mặt trời mặt trăng chiếu soi mới sáng, ấy là pháp chưa từng có khó được thứ nhất.</p>
+<p class="viet">Người vào thất này không bị các cấu nhiễm làm phiền não, ấy là pháp chưa từng có khó được thứ hai.</p>
+<p class="viet">Thất này thường có Đế-thích, Phạm thiên, Tứ thiên vương và các vị Bồ-tát từ những phương khác đến tụ hội không dứt, ấy là pháp chưa từng có khó được thứ ba.</p>
+<p class="viet">Thất này thường nói sáu pháp ba-la-mật bất thối chuyển, ấy là pháp chưa từng có khó được thứ tư.</p>
+<p class="viet">Thất này thường trổi nhạc bậc nhất của trời người, dây đàn phát ra vô lượng pháp âm, ấy là pháp chưa từng có khó được thứ năm.</p>
+<p class="viet">Thất này có bốn kho lớn chứa đầy đồ quý báu, cứu giúp những người cùng khốn, cầu là được không bao giờ hết, ấy là pháp chưa từng có khó được thứ sáu.</p>
+<p class="viet">Thất này đức Phật Thích-ca-mâu-ni, đức Phật A-di-đà, Phật A-súc, Phật Bảo Đức, Phật Bảo Diệm, Phật Bảo Nguyệt, Phật Bảo Nghiêm, Phật Nan Thắng, Phật Sư Tử Hưởng, Phật Nhất Thiết Lợi Thành… mười phương vô lượng chư Phật như thế, khi thượng nhân này nghĩ đến liền đều đến, rộng nói các pháp tạng bí yếu của chư Phật, thuyết xong rồi trở về, ấy là pháp chưa từng có khó được thứ bảy.</p>
+<p class="viet">Thất này tất cả cung điện trang nghiêm của chư thiên, cõi tịnh độ của chư Phật đều hiện trong đó, ấy là pháp chưa từng có khó được thứ tám.</p>
+<p class="viet">Ngài Xá-lợi-phất! Thất này thường hiện tám pháp chưa từng có khó được, ai đã thấy được việc bất tư nghì này mà lại còn ưa pháp Thanh văn ư?</p>
+<p class="viet">Ngài Xá-lợi-phất hỏi:</p>
+<p class="viet">- Ngươi vì sao mà không chuyển thân nữ?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Tôi từ mười hai năm nay, tìm tướng thân nữ trọn không thể được, làm sao mà chuyển! Ví như có một huyễn sư hóa làm người nữ huyễn, nếu có người hỏi: “Vì sao không chuyển thân nữ?”, người ấy hỏi là đúng chăng?</p>
+<p class="viet">Xá-lợi-phất nói:</p>
+<p class="viet">- Không vậy, tướng huyễn không nhất định, làm sao mà chuyển?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Tất cả pháp cũng lại như thế, không có tướng nhất định, vì sao lại hỏi chẳng chuyển thân nữ?</p>
+<p class="viet">Liền khi đó Thiên nữ dùng sức thần thông biến Xá-lợi-phất thành Thiên nữ, Thiên nữ tự hóa thân thành Xá-lợi-phất, và hỏi rằng:</p>
+<p class="viet">- Vì sao không chuyển thân nữ?</p>
+<p class="viet">Ngài Xá-lợi-phất mang hình tướng thân nữ mà đáp rằng:</p>
+<p class="viet">- Nay tôi không biết vì sao lại chuyển biến làm thân nữ?</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Ngài Xá-lợi-phất! Nếu có thể chuyển được thân nữ này, thì tất cả người nữ cũng có thể chuyển được. Như ngài Xá-lợi-phất không phải nữ mà hiện thân nữ, tất cả người nữ cũng lại như thế, tuy hiện thân nữ mà không phải nữ. Thế nên Phật nói tất cả các pháp chẳng phải nam chẳng phải nữ.</p>
+<p class="viet">Liền khi đó Thiên nữ thâu nhiếp thần lực lại, thân ngài Xá-lợi-phất trở lại như cũ. Thiên nữ hỏi ngài Xá-lợi-phất:</p>
+<p class="viet">- Sắc tướng thân nữ nay ở chỗ nào?</p>
+<p class="viet">Xá-lợi-phất đáp:</p>
+<p class="viet">- Sắc tướng thân nữ không có cũng không phải không có.</p>
+<p class="viet">Thiên nữ thưa: - Tất cả các pháp cũng lại như thế, không có cũng không phải không có. Phàm không có không phải không có, đó là chỗ Phật nói.</p>
+<p class="viet">Ngài Xá-lợi-phất hỏi Thiên nữ:</p>
+<p class="viet">- Ngươi ở đây chết rồi sẽ sanh về đâu?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Chỗ Phật hóa sanh, tôi cũng như kia mà sanh.</p>
+<p class="viet">Xá-lợi-phất nói:</p>
+<p class="viet">- Phật hóa sanh, không phải chết mới sanh.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Chúng sanh cũng như vậy, không chết mà sanh vậy.</p>
+<p class="viet">Xá-lợi-phất hỏi:</p>
+<p class="viet">- Ngươi chừng nào sẽ được thành Phật?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Như ngài Xá-lợi-phất trở lại làm phàm phu, tôi mới có thể thành Phật.</p>
+<p class="viet">Xá-lợi-phất nói:</p>
+<p class="viet">- Tôi làm phàm phu điều đó không thể có.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Tôi được thành Phật cũng không thể có. Vì cớ sao? Bồ-đề là không có chỗ trụ, thế nên không có được.</p>
+<p class="viet">Xá-lợi-phất hỏi:</p>
+<p class="viet">- Nay chư Phật được Vô thượng Chánh đẳng Chánh giác, đã được và sẽ được, nhiều như số cát sông Hằng, đều gọi là gì?</p>
+<p class="viet">Thiên nữ đáp:</p>
+<p class="viet">- Đều do số văn tự thế tục nên nói có ba đời, chứ không phải Bồ-đề có quá khứ vị lai hiện tại.</p>
+<p class="viet">Thiên nữ hỏi:</p>
+<p class="viet">- Xá-lợi-phất, ngài được đạo A-la-hán chăng?</p>
+<p class="viet">Xá-lợi-phất đáp:</p>
+<p class="viet">- Vì không có chỗ được mà được.</p>
+<p class="viet">Thiên nữ thưa:</p>
+<p class="viet">- Chư Phật Bồ-tát cũng lại như thế, vì không chỗ được mà được.</p>
+<p class="viet">Khi ấy ông Duy-ma-cật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Thiên nữ này đã từng cúng dường chín mươi hai ức chư Phật, đã có thể dùng thần thông của Bồ-tát mà dạo chơi, sở nguyện đều được đầy đủ, được vô sanh nhẫn, trụ bất thối chuyển. Vì do bản nguyện, tùy ý thị hiện giáo hóa chúng sanh.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 7</div><div class="kinh-body">
 <p class="han">維摩詰所說經觀眾生品第七</p>
 <p class="han">爾時文殊師利問維摩詰言：「菩薩云何觀於眾生？」</p>
@@ -190,5 +466,6 @@ Tôn giả Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" -
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 觀眾生品, quyển 2, phẩm 7 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 7 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 7 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** MN 7 Vatthūpama, Sn 1.8 Karaṇīyamettā, MN 64 Mahāmālukya, SN 5.2 Somā.

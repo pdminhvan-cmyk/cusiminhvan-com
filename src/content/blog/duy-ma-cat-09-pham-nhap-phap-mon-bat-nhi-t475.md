@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "bất nhị", "im lặng",
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 9"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-09-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 9/13 - chữ Hán 入不二法門品, ngọn tháp giữa mây, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,48 +20,148 @@ index: false
 
 Sau [phẩm 8](/blog/duy-ma-cat-08-pham-phat-dao-t475/) về phiền não là hạt giống Như Lai, phẩm 9 là đỉnh triết lý của cả bộ kinh.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Các cặp đối đãi đầu tiên
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Sanh diệt, ngã và ngã sở - T475 phẩm 9</div><div class="kinh-body">
-<p class="han">爾時維摩詰謂眾菩薩言：諸仁者！云何菩薩入不二法門？各隨所樂說之。會中有菩薩名法自在，說言：諸仁者！生滅為二。法本不生，今則無滅，得此無生法忍，是為入不二法門。德守菩薩曰：我、我所為二。因有我故，便有我所；若無有我，則無我所，是為入不二法門。不眴菩薩曰：受、不受為二。若法不受，則不可得；以不可得故，無取無捨、無作無行，是為入不二法門</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời duy ma cật vị chúng Bồ-tát ngôn: Chư nhân giả! Vân hà Bồ-tát nhập bất nhị pháp môn? Các tùy sở lạc thuyết chi. Hội trung hữu Bồ-tát danh pháp tự tại, thuyết ngôn: Chư nhân giả! Sinh diệt vi nhị. Pháp bản bất sinh, kim tắc vô diệt, đắc thử vô sinh pháp nhẫn, thị vi nhập bất nhị pháp môn. Đức thủ Bồ-tát viết: Ngã, ngã sở vi nhị. Nhân hữu ngã cố, tiện hữu ngã sở; nhược vô hữu ngã, tắc vô ngã sở, thị vi nhập bất nhị pháp môn. Bất thuấn Bồ-tát viết: Thọ, bất thọ vi nhị. Nhược pháp bất thọ, tắc bất khả đắc; dĩ bất khả đắc cố, vô thủ vô xả, vô tác vô hành, thị vi nhập bất nhị pháp môn</p>
-<p class="viet">Bấy giờ, Duy Ma Cật bảo các Bồ Tát rằng: -Các nhơn giả! Bồ Tát làm sao nhập pháp môn bất nhị? Hãy tùy sở ngộ của mình mà nói ra. Trong hội có Bồ Tát tên là Pháp Tự Tại nói: -Các nhơn giả!</p>
-<p class="viet">Sanh diệt là nhị. Pháp vốn chẳng sanh, nay cũng chẳng diệt. Đắc Vô Sanh Pháp Nhẫn này, gọi là nhập pháp môn bất nhị. Đức Thủ Bồ Tát rằng: -Ngã với sở là nhị. Vì có ngã mới có sở.</p>
-<p class="viet">Nếu chẳng có ngã thì chẳng ngã sở. Ấy là nhập pháp môn bất nhị. Bất Thuấn Bồ Tát rằng: -Thọ với chẳng thọ là nhị. Nếu pháp chẳng thọ thì bất khả đắc, vì bất khả đắc nên vô thủ xả, vô tác, vô hành.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 550b29-c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Cặp đầu tiên là "sanh và diệt", cặp thứ hai là "ta và của ta". Hai cặp này nằm ngay trong giáo lý căn bản: Duyên khởi cho thấy các pháp không tự sinh ra rồi tự mất đi mà nương nhau khởi; còn "ta - của ta" chính là thân kiến mà kinh Pali luôn gỡ bằng câu "cái này không phải của tôi, không phải là tôi, không phải tự ngã của tôi". Kinh [Pháp môn căn bản (MN 1)](/blog/mn1-kinh-phap-mon-can-ban/) chỉ ra cách người chưa học "tưởng tri" mọi thứ thành "của tôi"; các Bồ-tát ở đây đang nói về chính việc buông cái tưởng ấy.
+### Đoạn 1
 
-## Sắc tức là không
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ông Duy-ma-cật bảo các vị Bồ-tát:</p>
+<p class="viet">- Này các nhân giả! Thế nào là Bồ-tát vào pháp môn không hai? Mỗi vị tùy theo sở thích của mình mà nói.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Ngã, sáng tối và năm uẩn - T475 phẩm 9</div><div class="kinh-body">
-<p class="han">見我實性者，不復起二，是為入不二法門。電天菩薩曰：明、無明為二。無明實性即是明，明亦不可取，離一切數，於其中平等無二者，是為入不二法門。喜見菩薩曰：色、色空為二。色即是空，非色滅空，色性自空；如是，受、想、行、識、識空為二，識即是空，非識滅空，識性自空，於其中而通達者，是為入不二法門。明相菩薩曰：四種異、空種異為二。四種性即是空種性，如前際、後際空故，中際亦空。若能如是知諸種性者，是為入不二法門</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kiến ngã thật tính giả, bất phục khởi nhị, thị vi nhập bất nhị pháp môn. Điện thiên Bồ-tát viết: Minh, vô minh vi nhị. Vô minh thật tính tức thị minh, minh diệc bất khả thủ, ly nhất thiết số, ư kỳ trung bình đẳng vô nhị giả, thị vi nhập bất nhị pháp môn. Hỷ kiến Bồ-tát viết: Sắc, sắc không vi nhị. Sắc tức thị không, phi sắc diệt không, sắc tính tự không; như thị, thọ, tưởng, hành, thức, thức không vi nhị, thức tức thị không, phi thức diệt không, thức tính tự không, ư kỳ trung nhi thông đạt giả, thị vi nhập bất nhị pháp môn. Minh tướng Bồ-tát viết: Tứ chủng dị, không chủng dị vi nhị. Tứ chủng tính tức thị không chủng tính, như tiền tế, hậu tế không cố, trung tế diệc không. Nhược năng như thị tri chư chủng tính giả, thị vi nhập bất nhị pháp môn</p>
-<p class="viet">Kẻ thấy thật tánh của ngã thì chẳng khởi nhị pháp. Ấy là nhập pháp môn bất nhị. Điện Thiên Bồ Tát rằng: -Minh với vô minh là nhị. Thật tánh của vô minh tức là minh.</p>
-<p class="viet">Minh cũng bất khả đắc, lìa tất cả số lượng. Ở trong đó bình đẳng chẳng khác. Ấy là nhập pháp môn bất nhị. Hỷ Kiến Bồ Tát rằng: -Sắc với không là nhị. Sắc tức là không.</p>
-<p class="viet">Chẳng phải sắc diệt rồi mới không. Tánh sắc tự không. Thọ, tưởng, hành, thức cũng thế. Ngũ uẩn với không là nhị. Ngũ uẩn tức là không. Chẳng phải ngũ uẩn diệt rồi mới không.</p>
-<p class="viet">Tánh ngũ uẩn tự không. Thấu đạt lý này là nhập pháp môn bất nhị. Minh Tướng Bồ Tát rằng: -Tứ đại khác với không đại là nhị. Tánh tứ đại tức là tánh không đại. Như quá kứ, vị lai tánh không, thì hiện tại cũng không.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 551a14-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Duy-ma-cật mời các Bồ-tát trong hội, mỗi vị tùy sở thích mà nói thế nào là vào pháp môn không hai. Toàn phẩm là chuỗi câu trả lời, mỗi vị nêu một cặp đối đãi rồi chỉ cách vượt qua nó.
 
-Hỷ Kiến Bồ-tát nói: "Sắc tức là không, chẳng phải sắc diệt rồi mới không, tánh sắc tự không." Câu này rất gần kinh Pali: SN 22.95 ví sắc như đống bọt, thọ như bong bóng nước, tưởng như ảo ảnh, hành như thân cây chuối, thức như trò ảo thuật. Không có gì phải "phá" cho mất mới thấy không; chỉ cần nhìn kỹ thì thấy năm uẩn vốn duyên sinh, không có lõi. Điện Thiên Bồ-tát thêm: "thật tánh của vô minh tức là minh" - tức là sáng suốt không phải món gì đem từ ngoài vào, mà là thấy rõ chính chỗ đang mê.
+### Đoạn 2
 
-## Im lặng như sấm
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Trong hội có vị Bồ-tát tên là Pháp Tự Tại nói rằng:</p>
+<p class="viet">- Này các nhân giả, sanh diệt là hai. Pháp xưa chẳng sanh, nay ắt chẳng diệt, được vô sanh pháp nhẫn này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Đức Thủ nói:</p>
+<p class="viet">- Ngã, ngã sở là hai. Nhân có ngã nên liền có ngã sở. Nếu không có ngã thì không ngã sở, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Bất Thuấn nói:</p>
+<p class="viet">- Thọ, không thọ là hai. Nếu pháp không thọ thì không thể được; do không thể được nên không thủ không xả, không tác không hành, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Đức Đảnh nói:</p>
+<p class="viet">- Nhơ sạch là hai. Thấy thật tánh của nhơ thì không tướng sạch, thuận nơi tướng diệt, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thiện Túc nói:</p>
+<p class="viet">- Có động, có niệm là hai. Không động thì không niệm, không niệm tức là không phân biệt. Người thông đạt chỗ này, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Văn Thù và Duy-ma-cật - T475 phẩm 9</div><div class="kinh-body">
-<p class="han">如是諸菩薩各各說已，問文殊師利：何等是菩薩入不二法門？文殊師利曰：如我意者，於一切法無言無說，無示無識，離諸問答，是為入不二法門。於是文殊師利問維摩詰：我等各自說已，仁者當說何等是菩薩入不二法門？時維摩詰默然無言。文殊師利歎曰：善哉，善哉！乃至無有文字、語言，是真入不二法門。說是入不二法門品時，於此眾中五千菩薩，皆入不二法門，得無生法忍</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị chư Bồ-tát các các thuyết dĩ, vấn Văn-thù-sư-lợi: Hà đẳng thị Bồ-tát nhập bất nhị pháp môn? Văn-thù-sư-lợi viết: Như ngã ý giả, ư nhất thiết pháp vô ngôn vô thuyết, vô thị vô thức, ly chư vấn đáp, thị vi nhập bất nhị pháp môn. Ư thị Văn-thù-sư-lợi vấn duy ma cật: Ngã đẳng các tự thuyết dĩ, nhân giả đương thuyết hà đẳng thị Bồ-tát nhập bất nhị pháp môn? Thời duy ma cật mặc nhiên vô ngôn. Văn-thù-sư-lợi thán viết: Thiện tai, thiện tai! Nãi chí vô hữu văn tự, ngữ ngôn, thị chân nhập bất nhị pháp môn. Thuyết thị nhập bất nhị pháp môn phẩm thời, ư thử chúng trung ngũ thiên Bồ-tát, giai nhập bất nhị pháp môn, đắc vô sinh pháp nhẫn</p>
-<p class="viet">Các Bồ Tát mỗi mỗi đã nói xong như trên, rồi hỏi Văn Thù: Thế nào là nhập pháp môn bất nhị của Bồ Tát? Văn Thù đáp: -Theo ý tôi, nơi tất cả pháp vô ngôn vô thuyết, vô thị vô thức, lìa nơi vấn đáp.</p>
-<p class="viet">Ấy là nhập pháp môn bất nhị.</p>
-<p class="viet">Khi đó Văn Thù hỏi Duy Ma Cật rằng: -Chúng tôi mỗi mỗi đã tự nói xong. Nay đến lượt Nhơn giả nói: "Thế nào là nhập pháp môn bất nhị của Bồ Tát?" Duy Ma Cật im lặng.</p>
-<p class="viet">Văn Thù tán thán rằng: -Lành thay! Lành thay! Cho đến chẳng có văn tự, lời nói mới là chơn nhập pháp môn bất nhị. Khi thuyết phẩm này rồi, ở trong chúng có năm ngàn vị Bồ Tát đều nhập pháp môn bất nhị, đắc Vô Sanh Pháp Nhẫn.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 551c16-c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Bồ-tát Pháp Tự Tại nói sanh diệt là hai; pháp xưa không sanh nay không diệt, được vô sanh pháp nhẫn là vào không hai. Các vị kế tiếp lần lượt nói về ngã và ngã sở, thọ và không thọ, nhơ và sạch, động và niệm: không có ngã thì không có ngã sở, không niệm thì không phân biệt.
 
-Văn Thù nói bất nhị là "không lời, không nói, không chỉ, không biết, lìa mọi hỏi đáp" - nhưng ông vẫn phải dùng lời để nói điều đó. Duy-ma-cật thì im lặng. Truyền thống gọi đây là "một im lặng như sấm". Đức Phật trong kinh Pali cũng có những lần im lặng: với câu hỏi về "ngã có hay không" (SN 44.10), và Ngài giải thích trong [Tiểu kinh Malunkya (MN 63)](/blog/mn63-tieu-kinh-malunkya-culamalukya/) vì sao không trả lời các câu siêu hình. Im lặng ở đây không phải lảng tránh, mà là chỉ thẳng: kinh nghiệm buông chấp không nằm trong lời, như [MN 72](/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/) nói Như Lai "sâu thẳm, khó đo lường như biển lớn". Nhưng phẩm này đứng sau ba mươi mốt câu trả lời bằng lời; lời nói đã dẫn đường trước rồi mới tới im lặng.
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bồ-tát Thiện Nhãn nói:</p>
+<p class="viet">- Một tướng, không tướng là hai. Nếu biết một tướng tức là không tướng, cũng không chấp thủ không tướng, vào chỗ bình đẳng, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Diệu Tý nói:</p>
+<p class="viet">- Tâm Bồ-tát, tâm Thanh văn là hai. Quán tướng tâm không, như huyễn hóa, không tâm Bồ-tát không tâm Thanh văn, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Phất-sa nói:</p>
+<p class="viet">- Thiện ác là hai. Nếu chẳng khởi thiện ác, vào mé vô tướng mà thông đạt điều này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Sư Tử nói:</p>
+<p class="viet">- Tội phước là hai. Nếu thông đạt tánh tội ắt cùng với phước không khác, dùng trí tuệ kim cương quyết trạch rõ ràng tướng này, không trói không mở, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Sư Tử Ý nói:</p>
+<p class="viet">- Hữu lậu vô lậu là hai. Nếu được các pháp bình đẳng thì không khởi tưởng lậu vô lậu, không chấp nơi tướng cũng không trụ vô tướng, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Một tướng và không tướng, tâm Bồ-tát và tâm Thanh văn, thiện và ác, tội và phước, hữu lậu và vô lậu đều là hai. Biết một tướng tức không tướng mà không chấp không tướng, quán tâm như huyễn, thông đạt tánh tội không khác phước, được các pháp bình đẳng thì vào không hai.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bồ-tát Tịnh Giải nói:</p>
+<p class="viet">- Hữu vi vô vi là hai. Nếu lìa tất cả số thì tâm như hư không, do trí tuệ thanh tịnh không chỗ chướng ngại, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Na-la-diên nói:</p>
+<p class="viet">- Thế gian, xuất thế gian là hai. Tánh thế gian là không, tức là xuất thế gian. Ở trong kia không nhập không xuất, không đầy không vơi, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thiện Ý nói:</p>
+<p class="viet">- Sanh tử Niết-bàn là hai. Nếu thấy tánh sanh tử thì không sanh tử, không trói không mở, chẳng sanh chẳng diệt, người hiểu như thế, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Hiện Kiến nói:</p>
+<p class="viet">- Tận bất tận là hai. Pháp hoặc cứu cánh tận hoặc bất tận, đều là tướng vô tận; tướng vô tận tức là không, không thì không có tướng tận và bất tận. Người được như thế, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Hữu vi và vô vi, thế gian và xuất thế gian, sanh tử và Niết-bàn, tận và bất tận là hai. Tánh thế gian là không tức là xuất thế gian; thấy tánh sanh tử thì không có sanh tử, không trói không mở; tướng vô tận tức là không, nên không có tận và bất tận.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bồ-tát Phổ Thủ nói:</p>
+<p class="viet">- Ngã vô ngã là hai. Ngã còn không thể được, vô ngã làm sao có thể được? Thấy thật tánh của ngã đó, không lại khởi hai, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Điện Thiên nói:</p>
+<p class="viet">- Minh vô minh là hai. Thật tánh vô minh tức là minh, minh cũng không thể chấp thủ, lìa tất cả số, ở trong đó được bình đẳng không hai, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Hỷ Kiến nói:</p>
+<p class="viet">- Sắc, sắc không là hai. Sắc tức là không, chẳng phải sắc diệt mới không, tánh sắc tự không. Như thế thọ tưởng hành thức, thức không là hai, thức tức là không, chẳng phải thức diệt mới không, thức tánh tự không, ở trong đó mà thông đạt được, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Minh Tướng nói:</p>
+<p class="viet">- Bốn chủng khác, không chủng khác là hai. Tánh bốn chủng tức là tánh không chủng, như mé trước mé sau không, nên mé giữa cũng không. Nếu hay biết các chủng tánh không như thế, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Diệu Ý nói:</p>
+<p class="viet">- Mắt, sắc là hai. Nếu biết tánh của mắt đối với sắc không tham không sân không si, ấy gọi là tịch diệt. Như thế lỗ tai - tiếng, lỗ mũi - mùi, lưỡi - vị, thân - xúc, ý pháp là hai, nếu biết tánh của ý đối với pháp không tham không sân không si gọi là tịch diệt, an trụ trong đó, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngã và vô ngã, minh và vô minh, sắc và sắc không, mắt và sắc là hai. Thật tánh vô minh tức là minh; sắc tức là không, chẳng phải sắc diệt mới không; biết tánh của các căn đối với trần không tham sân si là tịch diệt, an trụ trong đó là vào không hai.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bồ-tát Vô Tận Ý nói:</p>
+<p class="viet">- Bố thí, hồi hướng Nhất thiết trí là hai. Tánh bố thí tức là tánh hồi hướng Nhất thiết trí, như thế trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ, hồi hướng Nhất thiết trí là hai, tánh trí tuệ tức là tánh hồi hướng Nhất thiết trí, ở trong đó vào một tướng, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thâm Tuệ nói:</p>
+<p class="viet">- Không, vô tướng, vô tác là hai. Không tức vô tướng, vô tướng tức vô tác; nếu không vô tướng vô tác thì không tâm không ý không thức. Đối với một môn giải thoát tức là ba môn giải thoát, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Tịch Căn nói:</p>
+<p class="viet">- Phật, Pháp, Tăng là hai. Phật tức là Pháp, Pháp tức là Tăng, Tam bảo này đều là tướng vô vi, đồng với hư không, tất cả pháp cũng vậy. Người hay tùy thuận hạnh này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Tâm Vô Ngại nói:</p>
+<p class="viet">- Thân, thân diệt là hai. Thân tức là thân diệt. Vì cớ sao? Thấy thật tướng của thân, không khởi thấy thân và thấy thân diệt, thân cùng thân diệt không hai không phân biệt, ở trong kia không kinh không sợ, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thượng Thiện nói:</p>
+<p class="viet">- Thân khẩu ý thiện là hai. Ba nghiệp ấy đều là tướng vô tác, thân tướng vô tác tức là khẩu tướng vô tác, khẩu tướng vô tác tức là ý tướng vô tác, ba nghiệp tướng vô tác ấy tức tất cả pháp tướng vô tác. Hay tùy thuận trí tuệ vô tác như thế, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bố thí và hồi hướng Nhất thiết trí, không, vô tướng và vô tác, Phật, Pháp và Tăng, thân và thân diệt, ba nghiệp thiện là hai. Tánh của sáu độ tức là tánh hồi hướng; một môn giải thoát tức là ba môn; Tam bảo đều là tướng vô vi; thấy thật tướng của thân thì thân và thân diệt không hai.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bồ-tát Phước Điền nói:</p>
+<p class="viet">- Phước hạnh, tội hạnh, bất động hạnh là hai. Thật tánh ba hạnh tức là không, không thì không phước hạnh, không tội hạnh, không bất động hạnh. Ở trong ba hạnh này mà không khởi, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Hoa Nghiêm nói:</p>
+<p class="viet">- Từ ngã khởi hai là hai. Thấy thật tướng của ngã, không khởi hai pháp, nếu không trụ hai pháp thì không có thức, không có sở thức, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Đức Tạng nói:</p>
+<p class="viet">- Có tướng sở đắc là hai. Nếu không sở đắc thì không thủ xả. Không thủ xả ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Nguyệt Thượng nói:</p>
+<p class="viet">- Tối cùng với sáng là hai. Không tối không sáng thì không có hai. Vì cớ sao? Như nhập Diệt thọ tưởng định, không tối không sáng, tất cả pháp tướng cũng lại như thế, ở trong kia bình đẳng mà nhập, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Bảo Ấn Thủ nói:</p>
+<p class="viet">- Ưa Niết-bàn chẳng ưa thế gian là hai. Nếu chẳng ưa Niết-bàn chẳng chán thế gian ắt không có hai. Vì cớ sao? Nếu có trói ắt có mở. Nếu xưa không trói thì cầu mở làm gì? Không trói không mở thì không ưa không chán, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Châu Đảnh Vương nói:</p>
+<p class="viet">- Chánh đạo tà đạo là hai. Người trụ chánh đạo ắt chẳng phân biệt là tà là chánh, lìa hai việc này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Nhạo Thật nói:</p>
+<p class="viet">- Thật không thật là hai. Thật thấy đó còn không thấy thật, huống là chẳng phải thật! Vì cớ sao? Chẳng phải chỗ thấy con mắt thịt, tuệ nhãn mới có thể thấy, mà tuệ nhãn này không thấy không chẳng thấy, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phước hạnh, tội hạnh, bất động hạnh; có sở đắc; tối và sáng; ưa Niết-bàn chán thế gian; chánh đạo và tà đạo; thật và không thật đều là hai. Không sở đắc thì không thủ xả; xưa không trói thì không cần cầu mở; người trụ chánh đạo không phân biệt tà chánh; tuệ nhãn không thấy không chẳng thấy.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Như thế chư vị Bồ-tát mỗi vị đã nói rồi, mới hỏi ngài Văn-thù-sư-lợi:</p>
+<p class="viet">- Thế nào là Bồ-tát vào pháp môn không hai?</p>
+<p class="viet">Ngài Văn-thù nói:</p>
+<p class="viet">- Như ý tôi, đối với tất cả pháp không nói không rằng, không chỉ bày không phân biệt, lìa các hỏi đáp, ấy là vào pháp môn không hai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Bồ-tát nói xong, hỏi ngài Văn-thù. Ngài đáp: đối với tất cả pháp không nói không rằng, không chỉ bày, không phân biệt, lìa các hỏi đáp, ấy là vào pháp môn không hai.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Bồ-tát Văn-thù-sư-lợi hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Chúng tôi mỗi người đã tự nói xong, nhân giả phải nói thế nào là Bồ-tát vào pháp môn không hai?</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật lặng thinh không nói.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi khen:</p>
+<p class="viet">- Lành thay, lành thay! Cho đến không có văn tự ngữ ngôn, đây thật là vào pháp môn không hai.</p>
+<p class="viet">Khi nói phẩm Vào Pháp Môn Không Hai này, ở trong chúng đây, năm ngàn vị Bồ-tát đều vào pháp môn không hai, được vô sanh pháp nhẫn.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Văn-thù hỏi lại Duy-ma-cật thì ông lặng thinh không nói. Ngài Văn-thù khen: cho đến không có văn tự ngữ ngôn, đây thật là vào pháp môn không hai. Khi nói phẩm này, năm ngàn Bồ-tát vào pháp môn không hai, được vô sanh pháp nhẫn.
 
 ## Ý nghĩa
 
@@ -73,7 +173,84 @@ Văn Thù nói bất nhị là "không lời, không nói, không chỉ, không 
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 9 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 9: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ông Duy-ma-cật bảo các vị Bồ-tát:</p>
+<p class="viet">- Này các nhân giả! Thế nào là Bồ-tát vào pháp môn không hai? Mỗi vị tùy theo sở thích của mình mà nói.</p>
+<p class="viet">Trong hội có vị Bồ-tát tên là Pháp Tự Tại nói rằng:</p>
+<p class="viet">- Này các nhân giả, sanh diệt là hai. Pháp xưa chẳng sanh, nay ắt chẳng diệt, được vô sanh pháp nhẫn này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Đức Thủ nói:</p>
+<p class="viet">- Ngã, ngã sở là hai. Nhân có ngã nên liền có ngã sở. Nếu không có ngã thì không ngã sở, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Bất Thuấn nói:</p>
+<p class="viet">- Thọ, không thọ là hai. Nếu pháp không thọ thì không thể được; do không thể được nên không thủ không xả, không tác không hành, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Đức Đảnh nói:</p>
+<p class="viet">- Nhơ sạch là hai. Thấy thật tánh của nhơ thì không tướng sạch, thuận nơi tướng diệt, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thiện Túc nói:</p>
+<p class="viet">- Có động, có niệm là hai. Không động thì không niệm, không niệm tức là không phân biệt. Người thông đạt chỗ này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thiện Nhãn nói:</p>
+<p class="viet">- Một tướng, không tướng là hai. Nếu biết một tướng tức là không tướng, cũng không chấp thủ không tướng, vào chỗ bình đẳng, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Diệu Tý nói:</p>
+<p class="viet">- Tâm Bồ-tát, tâm Thanh văn là hai. Quán tướng tâm không, như huyễn hóa, không tâm Bồ-tát không tâm Thanh văn, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Phất-sa nói:</p>
+<p class="viet">- Thiện ác là hai. Nếu chẳng khởi thiện ác, vào mé vô tướng mà thông đạt điều này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Sư Tử nói:</p>
+<p class="viet">- Tội phước là hai. Nếu thông đạt tánh tội ắt cùng với phước không khác, dùng trí tuệ kim cương quyết trạch rõ ràng tướng này, không trói không mở, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Sư Tử Ý nói:</p>
+<p class="viet">- Hữu lậu vô lậu là hai. Nếu được các pháp bình đẳng thì không khởi tưởng lậu vô lậu, không chấp nơi tướng cũng không trụ vô tướng, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Tịnh Giải nói:</p>
+<p class="viet">- Hữu vi vô vi là hai. Nếu lìa tất cả số thì tâm như hư không, do trí tuệ thanh tịnh không chỗ chướng ngại, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Na-la-diên nói:</p>
+<p class="viet">- Thế gian, xuất thế gian là hai. Tánh thế gian là không, tức là xuất thế gian. Ở trong kia không nhập không xuất, không đầy không vơi, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thiện Ý nói:</p>
+<p class="viet">- Sanh tử Niết-bàn là hai. Nếu thấy tánh sanh tử thì không sanh tử, không trói không mở, chẳng sanh chẳng diệt, người hiểu như thế, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Hiện Kiến nói:</p>
+<p class="viet">- Tận bất tận là hai. Pháp hoặc cứu cánh tận hoặc bất tận, đều là tướng vô tận; tướng vô tận tức là không, không thì không có tướng tận và bất tận. Người được như thế, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Phổ Thủ nói:</p>
+<p class="viet">- Ngã vô ngã là hai. Ngã còn không thể được, vô ngã làm sao có thể được? Thấy thật tánh của ngã đó, không lại khởi hai, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Điện Thiên nói:</p>
+<p class="viet">- Minh vô minh là hai. Thật tánh vô minh tức là minh, minh cũng không thể chấp thủ, lìa tất cả số, ở trong đó được bình đẳng không hai, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Hỷ Kiến nói:</p>
+<p class="viet">- Sắc, sắc không là hai. Sắc tức là không, chẳng phải sắc diệt mới không, tánh sắc tự không. Như thế thọ tưởng hành thức, thức không là hai, thức tức là không, chẳng phải thức diệt mới không, thức tánh tự không, ở trong đó mà thông đạt được, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Minh Tướng nói:</p>
+<p class="viet">- Bốn chủng khác, không chủng khác là hai. Tánh bốn chủng tức là tánh không chủng, như mé trước mé sau không, nên mé giữa cũng không. Nếu hay biết các chủng tánh không như thế, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Diệu Ý nói:</p>
+<p class="viet">- Mắt, sắc là hai. Nếu biết tánh của mắt đối với sắc không tham không sân không si, ấy gọi là tịch diệt. Như thế lỗ tai - tiếng, lỗ mũi - mùi, lưỡi - vị, thân - xúc, ý pháp là hai, nếu biết tánh của ý đối với pháp không tham không sân không si gọi là tịch diệt, an trụ trong đó, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Vô Tận Ý nói:</p>
+<p class="viet">- Bố thí, hồi hướng Nhất thiết trí là hai. Tánh bố thí tức là tánh hồi hướng Nhất thiết trí, như thế trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ, hồi hướng Nhất thiết trí là hai, tánh trí tuệ tức là tánh hồi hướng Nhất thiết trí, ở trong đó vào một tướng, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thâm Tuệ nói:</p>
+<p class="viet">- Không, vô tướng, vô tác là hai. Không tức vô tướng, vô tướng tức vô tác; nếu không vô tướng vô tác thì không tâm không ý không thức. Đối với một môn giải thoát tức là ba môn giải thoát, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Tịch Căn nói:</p>
+<p class="viet">- Phật, Pháp, Tăng là hai. Phật tức là Pháp, Pháp tức là Tăng, Tam bảo này đều là tướng vô vi, đồng với hư không, tất cả pháp cũng vậy. Người hay tùy thuận hạnh này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Tâm Vô Ngại nói:</p>
+<p class="viet">- Thân, thân diệt là hai. Thân tức là thân diệt. Vì cớ sao? Thấy thật tướng của thân, không khởi thấy thân và thấy thân diệt, thân cùng thân diệt không hai không phân biệt, ở trong kia không kinh không sợ, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Thượng Thiện nói:</p>
+<p class="viet">- Thân khẩu ý thiện là hai. Ba nghiệp ấy đều là tướng vô tác, thân tướng vô tác tức là khẩu tướng vô tác, khẩu tướng vô tác tức là ý tướng vô tác, ba nghiệp tướng vô tác ấy tức tất cả pháp tướng vô tác. Hay tùy thuận trí tuệ vô tác như thế, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Phước Điền nói:</p>
+<p class="viet">- Phước hạnh, tội hạnh, bất động hạnh là hai. Thật tánh ba hạnh tức là không, không thì không phước hạnh, không tội hạnh, không bất động hạnh. Ở trong ba hạnh này mà không khởi, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Hoa Nghiêm nói:</p>
+<p class="viet">- Từ ngã khởi hai là hai. Thấy thật tướng của ngã, không khởi hai pháp, nếu không trụ hai pháp thì không có thức, không có sở thức, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Đức Tạng nói:</p>
+<p class="viet">- Có tướng sở đắc là hai. Nếu không sở đắc thì không thủ xả. Không thủ xả ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Nguyệt Thượng nói:</p>
+<p class="viet">- Tối cùng với sáng là hai. Không tối không sáng thì không có hai. Vì cớ sao? Như nhập Diệt thọ tưởng định, không tối không sáng, tất cả pháp tướng cũng lại như thế, ở trong kia bình đẳng mà nhập, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Bảo Ấn Thủ nói:</p>
+<p class="viet">- Ưa Niết-bàn chẳng ưa thế gian là hai. Nếu chẳng ưa Niết-bàn chẳng chán thế gian ắt không có hai. Vì cớ sao? Nếu có trói ắt có mở. Nếu xưa không trói thì cầu mở làm gì? Không trói không mở thì không ưa không chán, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Châu Đảnh Vương nói:</p>
+<p class="viet">- Chánh đạo tà đạo là hai. Người trụ chánh đạo ắt chẳng phân biệt là tà là chánh, lìa hai việc này, ấy là vào pháp môn không hai.</p>
+<p class="viet">Bồ-tát Nhạo Thật nói:</p>
+<p class="viet">- Thật không thật là hai. Thật thấy đó còn không thấy thật, huống là chẳng phải thật! Vì cớ sao? Chẳng phải chỗ thấy con mắt thịt, tuệ nhãn mới có thể thấy, mà tuệ nhãn này không thấy không chẳng thấy, ấy là vào pháp môn không hai.</p>
+<p class="viet">Như thế chư vị Bồ-tát mỗi vị đã nói rồi, mới hỏi ngài Văn-thù-sư-lợi:</p>
+<p class="viet">- Thế nào là Bồ-tát vào pháp môn không hai?</p>
+<p class="viet">Ngài Văn-thù nói:</p>
+<p class="viet">- Như ý tôi, đối với tất cả pháp không nói không rằng, không chỉ bày không phân biệt, lìa các hỏi đáp, ấy là vào pháp môn không hai.</p>
+<p class="viet">Khi ấy Bồ-tát Văn-thù-sư-lợi hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Chúng tôi mỗi người đã tự nói xong, nhân giả phải nói thế nào là Bồ-tát vào pháp môn không hai?</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật lặng thinh không nói.</p>
+<p class="viet">Ngài Văn-thù-sư-lợi khen:</p>
+<p class="viet">- Lành thay, lành thay! Cho đến không có văn tự ngữ ngôn, đây thật là vào pháp môn không hai.</p>
+<p class="viet">Khi nói phẩm Vào Pháp Môn Không Hai này, ở trong chúng đây, năm ngàn vị Bồ-tát đều vào pháp môn không hai, được vô sanh pháp nhẫn.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 9</div><div class="kinh-body">
 <p class="han">維摩詰所說經入不二法門品第九</p>
 <p class="han">爾時維摩詰謂眾菩薩言：「諸仁者！云何菩薩入不二法門？各隨所樂說之。」</p>
@@ -149,5 +326,6 @@ Văn Thù nói bất nhị là "không lời, không nói, không chỉ, không 
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 入不二法門品, quyển 2, phẩm 9 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 9 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 9 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** MN 1 Mūlapariyāya, SN 22.95 Pheṇapiṇḍūpama, SN 44.10 Tôn giả Ānanda, MN 63 Cūḷamālukya, MN 72 Aggivacchagotta.

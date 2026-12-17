@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "phật đạo", "phiền n
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 8"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-08-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 8/13 - chữ Hán 佛道品, trăng soi trong những chum nước, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,62 +20,140 @@ index: false
 
 Sau [phẩm 7](/blog/duy-ma-cat-07-pham-quan-chung-sinh-t475/) về hạnh Từ chân thật, câu chuyện quay về câu hỏi căn bản: con đường giác ngộ thật sự nằm ở đâu.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Đi vào phi đạo mà thông đạt Phật đạo
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Hành nơi phi đạo - T475 phẩm 8</div><div class="kinh-body">
-<p class="han">爾時文殊師利問維摩詰言：菩薩云何通達佛道？維摩詰言：若菩薩行於非道，是為通達佛道。又問：云何菩薩行於非道？答曰：若菩薩行五無間，而無惱恚；至于地獄，無諸罪垢；至于畜生，無有無明、憍慢等過；至于餓鬼，而具足功德；行色、無色界道，不以為勝。示行貪欲，離諸染著；示行瞋恚，於諸眾生無有恚閡；示行愚癡，而以智慧調伏其心；示行慳貪，而捨內外所有，不惜身命；示行毀禁，而安住淨戒，乃至小罪猶懷大懼；示行瞋恚，而常慈忍；示行懈怠，而懃修功德；示行亂意，而常念定；示行愚癡，而通達世間、出世間慧；示行諂偽，而善方便隨諸經義；示行憍慢，而於眾生猶如橋梁；示行諸煩惱，而心常清淨；示入於魔，而順佛智慧，不隨他教；示入聲聞，而為眾生說未聞法；示入辟支佛，而成就大悲，教化眾生；示入貧窮，而有寶手，功德無盡；示入形殘，而具諸相好，以自莊嚴；示入下賤，而生佛種姓中，具諸功德；示入羸劣醜陋，而得那羅延身，一切眾生之所樂見；示入老病，而永斷病根，超越死畏；示有資生，而恒觀無常，實無所貪；示有妻妾采女，而常遠離五欲淤泥；現於訥鈍，而成就辯才，總持無失；示入邪濟，而以正濟度諸眾生；現遍入諸道，而斷其因緣；現於涅槃，而不斷生死。文殊師利！菩薩能如是行於非道，是為通達佛道</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Văn-thù-sư-lợi vấn duy ma cật ngôn: Bồ-tát vân hà thông đạt Phật đạo? Duy ma cật ngôn: Nhược Bồ-tát hành ư phi đạo, thị vi thông đạt Phật đạo. Hựu vấn: Vân hà Bồ-tát hành ư phi đạo? Đáp viết: Nhược Bồ-tát hành ngũ vô gian, nhi vô não khuể; chí vu địa ngục, vô chư tội cấu; chí vu súc sinh, vô hữu vô minh, kiêu mạn đẳng quá; chí vu ngạ quỷ, nhi cụ túc công đức; hành sắc, vô sắc giới đạo, bất dĩ vi thắng. Thị hành tham dục, ly chư nhiễm trước; thị hành sân khuể, ư chư chúng sinh vô hữu khuể ngại; thị hành ngu si, nhi dĩ trí tuệ điều phục kỳ tâm; thị hành xan tham, nhi xả nội ngoại sở hữu, bất tích thân mạng; thị hành hủy cấm, nhi an trụ tịnh giới, nãi chí tiểu tội do hoài đại cụ; thị hành sân khuể, nhi thường từ nhẫn; thị hành giải đãi, nhi cần tu công đức; thị hành loạn ý, nhi thường niệm định; thị hành ngu si, nhi thông đạt thế gian, xuất thế gian tuệ; thị hành siểm ngụy, nhi thiện phương tiện tùy chư kinh nghĩa; thị hành kiêu mạn, nhi ư chúng sinh do như kiều lương; thị hành chư phiền não, nhi tâm thường thanh tịnh; thị nhập ư ma, nhi thuận Phật trí tuệ, bất tùy tha giáo; thị nhập Thanh văn, nhi vị chúng sinh thuyết vị văn pháp; thị nhập Bích-chi Phật, nhi thành tựu đại bi, giáo hóa chúng sinh; thị nhập bần cùng, nhi hữu bảo thủ, công đức vô tận; thị nhập hình tàn, nhi cụ chư tướng hảo, dĩ tự trang nghiêm; thị nhập hạ tiện, nhi sinh Phật chủng tính trung, cụ chư công đức; thị nhập luy liệt xú lậu, nhi đắc na la diên thân, nhất thiết chúng sinh chi sở lạc kiến; thị nhập lão bệnh, nhi vĩnh đoạn bệnh căn, siêu việt tử úy; thị hữu tư sinh, nhi hằng quán vô thường, thật vô sở tham; thị hữu thê thiếp thể nữ, nhi thường viễn ly ngũ dục ứ nê; hiện ư nột độn, nhi thành tựu biện tài, tổng trì vô thất; thị nhập tà tế, nhi dĩ chính tế độ chư chúng sinh; hiện biến nhập chư đạo, nhi đoạn kỳ nhân duyên; hiện ư Niết-bàn, nhi bất đoạn sinh tử. Văn-thù-sư-lợi! Bồ-tát năng như thị hành ư phi đạo, thị vi thông đạt Phật đạo</p>
-<p class="viet">Bấy giờ, Văn Thù hỏi Duy Ma Cật rằng: -Thế nào là Bồ Tát thông đạt Phật đạo? Duy Ma Cật nói: -Nếu Bồ Tát hành nơi phi đạo gọi là thông đạt Phật đạo. Hỏi: -Thế nào là Bồ Tát hành nơi phi đạo?</p>
-<p class="viet">Đáp: -Nếu Bồ Tát gây tội ngũ ngịch mà chẳng có buồn giận, đến nơi địa ngục mà chẳng có tội cấu, đến nơi súc sanh mà chẳng có vô minh kiêu mạn, đến nơi ngạ quỷ mà đầy đủ công đức, đến cõi sắc giới và vô sắc giới mà chẳng cho là thù thắng, thị hiện tham dục mà lìa các nhiễm đắm, thị hiện sân hận mà đối với chúng sanh chẳng có quái ngại, thị hiện ngu si mà dùng trí huệ điều phục tâm mình, thị hiện tham lam bỏn xẻn mà bỏ tất cả của cải, chẳng tiếc thân mạng.</p>
-<p class="viet">Thị hiện phá giới mà an trụ tịnh giới, cho đến có tội nhỏ cũng rất sợ hãi. Thị hiện giận dữ mà thường từ bi nhẫn nhục, thị hiện giãi đãi mà siêng tu công đức, thị hiện tán loạn mà thường niệm chánh định, thị hiện ngu si mà thông đạt trí huệ thế gian và xuất thế gian, thị hiện siểm khúc giả dối mà khéo dùng phương tiện tùy theo nghĩa kinh, thị hiện kiêu mạn mà xem chúng sanh cũng như cầu đò độ người.</p>
-<p class="viet">Thị hiện phiền não mà tâm thường thanh tịnh, thị hiện nhập ma mà tùy thuận trí huệ Phật chẳng theo đạo khác. Thị hiện Thanh Văn mà vì chúng sanh thuyết những pháp chưa từng nghe, thị hiện Duyên Giác mà thành tựu đại bi giáo hóa chúng sanh, thị hiện nghèo nàn mà có công đức vô tận, thị hiện tàn tật mà đầy đủ tướng tốt để tự trang nghiêm, thị hiện hạ tiện mà sanh trong chủng tánh Phật, đầy đủ công đức.</p>
-<p class="viet">Thị hiện ốm yếu xấu xí mà được thân Na La Diên (tướng đoan trang hùng mãnh) tất cả chúng sanh đều ham gặp, thị hiện già bệnh mà dứt hẳn gốc bệnh, siêu việt sanh tử.</p>
-<p class="viet">Thị hiện giàu sang mà quán pháp vô thường thật chẳng lòng tham, thị hiện có thê thiếp tỳ nữ mà thường xa lìa bùn lầy ngũ dục, thị hiện nơi ngu độn mà thành tựu biện tài, chẳng mất Tổng trì, thị hiện vào tà đạo mà dùng tà đạo cứu độ chúng sanh, thị hiện vào khắp các đạo mà đoạn dứt các nhân duyên, thị hiện nơi Niết Bàn mà chẳng dứt sanh tử.</p>
-<p class="viet">Văn Thù! Bồ Tát hành nơi phi đạo như thế gọi là thông đạt Phật đạo.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 548c29-549a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-"Phi đạo" ở đây là những nơi tưởng như xa đạo nhất: tham, sân, si, phá giới, nghèo hèn, bệnh tật. Kinh không khuyên ai đi làm điều ác; mỗi vế đều có nửa sau giữ thăng bằng: "thị hiện tham dục mà lìa nhiễm trước", "thị hiện phá giới mà an trụ tịnh giới, có tội nhỏ cũng rất sợ hãi". Đó là chân dung người đã đủ giới và tuệ, đi vào giữa đời để giúp người mà không bị đời cuốn đi. Tiêu chuẩn vẫn là Giới–Định–Tuệ: chính câu "tội nhỏ cũng sợ" là lời Phật dạy về giới trong kinh Pali, "thấy sợ hãi trong những lỗi nhỏ nhặt". Kinh [Ví dụ con rắn (MN 22)](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) cũng cảnh báo: nắm pháp sai cách như nắm đuôi rắn; câu "hành phi đạo" mà hiểu theo nghĩa đen là tự cắn mình.
+### Đoạn 1
 
-## Sen mọc từ bùn: phiền não là hạt giống Như Lai
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Văn-thù-sư-lợi hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Bồ-tát làm sao thông đạt được Phật đạo?</p>
+<p class="viet">Ông Duy-ma-cật đáp: - Nếu Bồ-tát hành phi đạo, ấy là thông đạt Phật đạo.</p>
+<p class="viet">Ngài Văn-thù lại hỏi: - Thế nào Bồ-tát hành phi đạo?</p>
+<p class="viet">Ông Duy-ma-cật đáp:</p>
+<p class="viet">- Nếu Bồ-tát hành ngũ vô gián mà không có não, nhuế; đến nơi địa ngục, không có tội cấu; đến chỗ súc sanh, không có các lỗi vô minh kiêu mạn; đến trong ngạ quỷ mà đầy đủ công đức; hành ở cõi Sắc giới, Vô sắc giới mà không cho là hơn. Thị hiện hành tham dục, lìa các nhiễm trước; thị hiện hành nóng giận, đối với chúng sanh mà không bị giận ghét làm ngại; thị hiện hành ngu si mà dùng trí tuệ điều phục tâm kia. Thị hiện hành xan tham mà xả hết của cải trong ngoài, không tiếc thân mạng; thị hiện hành phá hủy giới cấm mà an trụ tịnh giới, cho đến một tội nhỏ cũng ôm lòng rất sợ; thị hiện hành sân nhuế mà thường từ bi nhẫn nhục; thị hiện hành lười biếng mà thường siêng tu công đức; thị hiện hành loạn ý mà thường niệm định; thị hiện hành ngu si mà thông đạt trí tuệ của thế gian và xuất thế gian; thị hiện hành dua dối mà khéo phương tiện theo các nghĩa kinh; thị hiện hành kiêu mạn mà đối với chúng sanh vẫn như cầu bè; thị hiện hành các thứ phiền não mà tâm thường thanh tịnh; thị hiện vào chỗ chúng ma mà thuận với trí tuệ Phật, không theo sự giáo hóa của ma; thị hiện vào hàng Thanh văn mà vì chúng sanh nói pháp chưa từng nghe; thị hiện vào Bích-chi Phật mà thành tựu đại bi giáo hóa chúng sanh; thị hiện vào chỗ bần cùng mà có bàn tay báu vô tận công đức; thị hiện vào hàng tật nguyền mà đầy đủ các tướng hảo để tự trang nghiêm; thị hiện vào hàng hạ tiện mà sanh trong dòng họ Phật, được đầy đủ các công đức; thị hiện thân gầy ốm xấu xí mà được thân bền chắc, tất cả chúng sanh đều ưa nhìn; thị hiện già bệnh mà hằng đoạn gốc bệnh, vượt qua nỗi sợ chết; thị hiện có của cải mà hằng quán vô thường, thật không có lòng tham; thị hiện có thê thiếp mà thường xa lìa vũng bùn ngũ dục; thị hiện làm kẻ chậm lụt ngu độn mà thành tựu biện tài, ghi nhớ không sót; thị hiện trong nhóm tà đạo mà dùng chánh đạo để độ chúng sanh; thị hiện khắp trong các đường mà đoạn những nhân duyên kia; thị hiện nơi Niết-bàn mà không đoạn sanh tử. Thưa ngài Văn-thù-sư-lợi, Bồ-tát hay hành phi đạo như thế, ấy là thông đạt Phật đạo.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Hạt giống Như Lai - T475 phẩm 8</div><div class="kinh-body">
-<p class="han">於是維摩詰問文殊師利：何等為如來種？文殊師利言：有身為種，無明有愛為種，貪恚癡為種，四顛倒為種，五蓋為種，六入為種，七識處為種，八邪法為種，九惱處為種，十不善道為種：以要言之，六十二見及一切煩惱，皆是佛種。曰：何謂也？答曰：若見無為入正位者，不能復發阿耨多羅三藐三菩提心。譬如高原陸地不生蓮華，卑濕淤泥乃生此華；如是見無為法入正位者，終不復能生於佛法，煩惱泥中，乃有眾生起佛法耳！又如殖種於空，終不得生，糞壤之地，乃能滋茂；如是入無為正位者，不生佛法，起於我見如須彌山，猶能發于阿耨多羅三藐三菩提心，生佛法矣！是故，當知一切煩惱為如來種。譬如不下巨海，不能得無價寶珠；如是不入煩惱大海，則不能得一切智寶</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị duy ma cật vấn Văn-thù-sư-lợi: Hà đẳng vi Như Lai chủng? Văn-thù-sư-lợi ngôn: Hữu thân vi chủng, vô minh hữu ái vi chủng, tham khuể si vi chủng, tứ điên đảo vi chủng, ngũ cái vi chủng, lục nhập vi chủng, thất thức xứ vi chủng, bát tà pháp vi chủng, cửu não xứ vi chủng, thập bất thiện đạo vi chủng: Dĩ yếu ngôn chi, lục thập nhị kiến cập nhất thiết phiền não, giai thị Phật chủng. Viết: Hà vị dã? Đáp viết: Nhược kiến vô vi nhập chính vị giả, bất năng phục phát A-nậu-đa-la Tam-miệu Tam-bồ-đề tâm. Thí như cao nguyên lục địa bất sinh liên hoa, ti thấp ứ nê nãi sinh thử hoa; như thị kiến vô vi pháp nhập chính vị giả, chung bất phục năng sinh ư Phật pháp, phiền não nê trung, nãi hữu chúng sinh khởi Phật pháp nhĩ! Hựu như thực chủng ư không, chung bất đắc sinh, phẩn nhưỡng chi địa, nãi năng tư mậu; như thị nhập vô vi chính vị giả, bất sinh Phật pháp, khởi ư ngã kiến như Tu-di sơn, do năng phát vu A-nậu-đa-la Tam-miệu Tam-bồ-đề tâm, sinh Phật pháp hĩ! Thị cố, đương tri nhất thiết phiền não vi Như Lai chủng. Thí như bất hạ cự hải, bất năng đắc vô giá bảo châu; như thị bất nhập phiền não đại hải, tắc bất năng đắc nhất thiết trí bảo</p>
-<p class="viet">Bấy giờ, Duy Ma Cật hỏi Văn Thù: -Thế nào là hạt giống Như Lai? Đáp: -Có thân là hạt giống Như Lai. Vô minh có ái là giống, tham sân si là giống, tứ điên đảo là giống, ngũ cái (ngũ dục) là giống, lục nhập là giống, thất thức xứ là giống, bát tà pháp là giống, cửu não là giống, thập bất thiện đạo ...</p>
-<p class="viet">là giống. Nói tóm lại, sáu mươi hai kiến chấp vá tất cả phiến não đều là hạt giống Phật. Hỏi: -Tại sao? Đáp: -Nếu kẻ thấy vô vi vào chánh vị thì chẳng thể còn phát Tâm Vô Thượng Bồ Đề nữa.</p>
-<p class="viet">Ví như chỗ gò cao chẳng thể sanh hoa sen, mà nơi bùn lầy ẩm thấp mới sanh hoa sen. Cũng thế, kẻ thấy pháp vô vi vào chánh vị thì chẳng còn có thể sanh khởi Phật pháp, trong bùn lầy phiền não mới có chúng sanh sanh khởi Phật pháp thôi.</p>
-<p class="viet">Như gieo giống nơi hư không thì chẳng thể sanh khởi, ở đất phân bùn mới tốt tươi được. Cũnh thế, kẻ vào vô vi chánh vị chẳng sanh khởi Phật pháp, kẻ có ngã kiến như núi Tu Di còn có thể phát tâm Vô Thượng Bồ Đề, sanh khởi Phật pháp.</p>
-<p class="viet">Nên biết tất cả phiền não là hạt giống Như Lai, ví như chẳng xuống biển cả thì chẳng được bữu châu vô giá. Cũng thế, chẳng vào biển phiền não thì chẳng thể đắc ngọc báu Nhất Thiết Trí vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 549a28-b15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Ngài Văn-thù hỏi Bồ-tát làm sao thông đạt Phật đạo; Duy-ma-cật đáp: hành phi đạo. Bồ-tát vào địa ngục, súc sanh, ngạ quỷ mà không nhiễm lỗi của các đường ấy; thị hiện tham, sân, si, phá giới, lười biếng mà thật thì lìa nhiễm, nhẫn nhục, giữ tịnh giới, siêng tu. Thị hiện nơi Niết-bàn mà không đoạn sanh tử; hành phi đạo như thế là thông đạt Phật đạo.
 
-Văn Thù kể ra một chuỗi "giống": có thân, vô minh, ái, tham sân si, năm triền cái, sáu mươi hai kiến chấp... Ý không phải ca ngợi phiền não mà chỉ ra nơi tuệ giác sinh ra: ngay chỗ khổ đang hiện. Tứ đế cũng đi theo trật tự ấy: phải thấy Khổ và Tập thì mới có Diệt và Đạo. Đức Phật trong [kinh Thánh cầu (MN 26)](/blog/mn26-kinh-thanh-cau-pasarasi/) nhìn chúng sanh như hồ sen, có hoa còn chìm trong nước, có hoa sắp vươn lên; hình ảnh sen trong bùn của kinh Duy-ma-cật nối thẳng vào đó. Ai ngồi yên trên "gò cao vô vi" cho rằng mình đã xong việc thì không còn động lực thương người; ai còn ở trong bùn mà biết quay lại nhìn bùn thì hạt giống giác ngộ bắt đầu nảy mầm.
+### Đoạn 2
 
-## Trí là mẹ, phương tiện là cha
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ông Duy-ma-cật hỏi ngài Văn-thù:</p>
+<p class="viet">- Những gì là hạt giống Như Lai?</p>
+<p class="viet">Ngài Văn-thù-sư-lợi đáp:</p>
+<p class="viet">- Có thân là có hạt giống Phật, vô minh hữu ái là hạt giống Phật, tham sân si là hạt giống Phật, bốn thứ điên đảo là hạt giống Phật, ngũ cái là hạt giống Phật, lục nhập là hạt giống Phật, thất thức xứ là hạt giống Phật, bát tà pháp là hạt giống Phật, cửu não xứ là hạt giống Phật, thập bất thiện đạo là hạt giống Phật. Nói tóm lại, sáu mươi hai kiến chấp và tất cả phiền não đều là hạt giống Phật.</p>
+<p class="viet">- Vì sao?</p>
+<p class="viet">- Nếu thấy vô vi nhập chánh vị thì không thể phát tâm Vô thượng Chánh đẳng Chánh giác. Thí dụ ở chỗ gò đất cao không thể mọc hoa sen, ở chỗ đất thấp ẩm ướt bùn sình hoa sen mới sanh. Như thế thấy pháp vô vi nhập được chánh vị, trọn chẳng lại hay sanh Phật pháp, ở trong bùn phiền não mới có những chúng sanh khởi tâm cầu Phật pháp vậy. Lại như gieo hạt giống trong hư không trọn không sanh được, nơi đất phân xốp mới có thể nảy mầm tốt tươi. Như thế những vị vào vô vi chánh vị không sanh Phật pháp; người khởi ngã kiến như núi Tu-di vẫn có thể phát tâm Vô thượng Chánh đẳng Chánh giác, sanh Phật pháp vậy. Thế nên phải biết, tất cả phiền não là hạt giống Như Lai. Thí dụ không vào biển cả không thể được bảo châu vô giá. Như thế không vào biển lớn phiền não thì không thể được ngọc báu nhất thiết trí.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Bài kệ gia quyến Bồ-tát - T475 phẩm 8</div><div class="kinh-body">
-<p class="han">摩詰以偈答曰：智度菩薩母，方便以為父，一切眾導師，無不由是生。法喜以為妻，慈悲心為女，善心誠實男，畢竟空寂舍。弟子眾塵勞，隨意之所轉，道品善知識，由是成正覺。諸度法等侶，四攝為伎女，歌詠誦法言，以此為音樂</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma cật dĩ kệ đáp viết: Trí độ Bồ-tát mẫu, phương tiện dĩ vi phụ, nhất thiết chúng đạo sư, vô bất do thị sinh. Pháp hỷ dĩ vi thê, từ bi tâm vi nữ, thiện tâm thành thật nam, tất cánh không tịch xá. Đệ tử chúng trần lao, tùy ý chi sở chuyển, đạo phẩm thiện tri thức, do thị thành chính giác. Chư độ pháp đẳng lữ, tứ nhiếp vi kỹ nữ, ca vịnh tụng pháp ngôn, dĩ thử vi âm lạc</p>
-<p class="viet">Duy Ma Cật dùng bài kệ đáp rằng: TRÍ là mẹ Bồ Tát, PHƯƠNG TIỆN gọi là cha, Đạo sư tất cả chúng, Đều từ đó sinh ra. PHÁP HỈ chính là vợ, TÂM TỪ BI là gái, TÂM THÀNH THẬT là trai, KHÔNG TỊCH là nhà cửa.</p>
-<p class="viet">TRẦN LAO là đệ tử, Tùy ý để giáo hóa, Đạo phẩm thiện tri thức. Do đó thành chánh giác. PHÁP LỤC ĐỘ là bạn, TỨ NHIẾP là ca nữ, Xướng ngâm tụng lời pháp, Lấy đó làm âm nhạc.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 549c01-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Duy-ma-cật hỏi lại hạt giống Như Lai là gì; ngài Văn-thù đáp: thân, vô minh, tham sân si, sáu mươi hai kiến chấp và tất cả phiền não đều là hạt giống Phật. Người thấy vô vi nhập chánh vị thì không phát tâm Bồ-đề được, như hoa sen không mọc trên gò cao mà mọc trong bùn sình. Không vào biển lớn phiền não thì không được ngọc báu nhất thiết trí.
 
-Bồ-tát Phổ Hiện Sắc Thân hỏi Duy-ma-cật: cha mẹ, vợ con, quyến thuộc ông ở đâu? Ông đáp bằng thơ: trí tuệ (Bát-nhã) là mẹ, phương tiện là cha; pháp hỷ là vợ, từ bi là con gái, tâm thành thật là con trai, "rốt ráo không tịch" là nhà. Đây là cách nói rất đẹp rằng đời sống tu tập có "gia đình" riêng của nó: các phẩm trợ đạo là thiện tri thức, sáu độ là bạn. Kinh Pali gọi các pháp ấy là ba mươi bảy phẩm trợ đạo, và kinh [Niệm xứ (MN 10)](/blog/mn10-kinh-niem-xu-satipatthana/) là cửa vào thực tế nhất: biết rõ thân, thọ, tâm, pháp ngay trong đời thường.
+### Đoạn 3
 
-## Trong lửa sanh hoa sen
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Đại Ca-diếp tán thán:</p>
+<p class="viet">- Lành thay, lành thay! Ngài Văn-thù-sư-lợi khéo nói lời này. Thật như lời của ngài nói, những người ở trong trần lao là hạt giống của Như Lai. Chúng tôi ngày nay không thể kham nhận phát tâm Vô thượng Chánh đẳng Chánh giác, nhẫn đến những tội trong ngũ Vô gián vẫn hay phát ý sanh nơi Phật pháp, mà chúng tôi ngày nay hằng không có thể phát tâm. Ví như người các căn bị hư hoại thì đối với ngũ dục họ không thể được lợi ích. Như thế Thanh văn các kiết sử đã đoạn, đối trong Phật pháp không được lợi ích, hằng không có chí nguyện. Thế nên, ngài Văn-thù-sư-lợi! Phàm phu đối với Phật pháp còn có phản phục, mà hàng Thanh văn thì không vậy. Vì cớ sao? Phàm phu nghe Phật pháp có thể khởi tâm vô thượng đạo, không đoạn Tam bảo. Chính như hàng Thanh văn trọn đời nghe Phật pháp, nào là thập lực, tứ vô sở úy... hằng không thể phát ý vô thượng đạo.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Tu thiền giữa ngũ dục - T475 phẩm 8</div><div class="kinh-body">
-<p class="han">示受於五欲，亦復現行禪，令魔心憒亂，不能得其便。火中生蓮華，是可謂希有，在欲而行禪，希有亦如是</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thọ ư ngũ dục, diệc phục hiện hành thiền, lệnh ma tâm hội loạn, bất năng đắc kỳ tiện. Hỏa trung sinh liên hoa, thị khả vị hy hữu, tại dục nhi hành thiền, hy hữu diệc như thị</p>
-<p class="viet">Dù thọ nơi ngũ dục, Mà cũng hiện tu thiền, Khiến tâm ma rối loạn, Chẳng có dịp khuấy phá, Trong lửa sanh hoa sen, Ấy là việc hy hữu. Thọ dục mà thành Thiền, Hy hữu cũng như thế.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 550b02-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Ngài Đại Ca-diếp tán thán và tự than: người phạm tội ngũ vô gián còn phát tâm được, còn Thanh văn đã đoạn kiết sử thì như người hư các căn, không được lợi ích trong Phật pháp. Phàm phu nghe Phật pháp còn khởi tâm vô thượng đạo, không đoạn Tam bảo, còn Thanh văn suốt đời nghe mà không phát ý ấy.
 
-Bốn câu kệ ngắn này tóm cả phẩm: "trong lửa sanh hoa sen" là điều hiếm có, sống giữa dục mà hành thiền cũng hiếm như vậy. Lửa là hình ảnh kinh Pali hay dùng cho tham sân si (kinh Lửa cháy, SN 35.28: "tất cả đều đang bốc cháy"). Bài kệ không bảo dục là tốt; nó nói người tu tại gia vẫn có thể giữ một chỗ mát trong lòng giữa nơi nóng nhất, như Duy-ma-cật vốn là cư sĩ.
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy trong hội có Bồ-tát tên là Phổ Hiện Sắc Thân, hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Cư sĩ! Cha mẹ vợ con, thân thích quyến thuộc, tôi tớ tri thức... thảy đều là ai? Tớ gái tôi trai, xe voi xe ngựa đều ở đâu?</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật dùng kệ đáp:</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát Phổ Hiện Sắc Thân hỏi Duy-ma-cật: cha mẹ, vợ con, quyến thuộc, tôi tớ, xe ngựa của cư sĩ ở đâu. Ông trả lời bằng một bài kệ dài.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Trí độ: mẹ Bồ-tát,<br>Phương tiện ấy là cha,<br>Đạo sư: tất cả chúng,<br>Đều do đây sanh ra.</p>
+<p class="viet">Pháp hỷ ấy là vợ,<br>Tâm từ là con gái,<br>Tâm thành thật là trai,<br>Cứu cánh không tịch: nhà.</p>
+<p class="viet">Đệ tử: các trần lao<br>Tùy ý mà xoay chuyển,<br>Đạo phẩm: thiện tri thức<br>Do đây thành Chánh giác.</p>
+<p class="viet">Các pháp độ: bạn bè,<br>Tứ nhiếp là kỹ nữ,<br>Ca ngâm tụng lời pháp<br>Lấy đó làm âm nhạc.</p>
+<p class="viet">Tổng trì là vườn đẹp,<br>Cây rừng: pháp vô lậu,<br>Giác ý: hoa tịnh diệu,<br>Quả: giải thoát trí tuệ.</p>
+<p class="viet">Bát giải thoát: ao hồ,<br>Nước định lặng trong đầy,<br>Dùng bảy tịnh hoa rải,<br>Để tắm người không nhơ.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Trí độ là mẹ, phương tiện là cha của Bồ-tát; pháp hỷ là vợ, tâm từ là con gái, tâm thành thật là con trai, không tịch là nhà. Các pháp độ là bạn bè, tổng trì là vườn, giác ý là hoa, giải thoát trí tuệ là quả, tám giải thoát là ao tắm.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Voi ngựa chạy: ngũ thông,<br>Đại thừa dùng làm xe,<br>Điều ngự dùng nhất tâm,<br>Dạo chơi đường bát chánh.</p>
+<p class="viet">Tướng đủ trang nghiêm thân,<br>Các đẹp trau dáng kia,<br>Hổ thẹn làm thượng phục,<br>Thâm tâm làm tràng hoa.</p>
+<p class="viet">Giàu có bảy của báu,<br>Dạy bảo để thêm lợi,<br>Như lời nói tu hành,<br>Hồi hướng làm lợi lớn.</p>
+<p class="viet">Tứ thiền làm sàng tòa,<br>Từ nơi tịnh mạng sanh,<br>Đa văn tăng trí tuệ,<br>Dùng làm tiếng tự giác.</p>
+<p class="viet">Thức ăn: pháp cam lồ,<br>Nước uống: vị giải thoát,<br>Tắm gội: dùng tịnh tâm,<br>Hương xoa là giới phẩm.</p>
+<p class="viet">Dẹp bỏ giặc phiền não,<br>Mạnh mẽ không thể qua,<br>Hàng phục bốn thứ ma,<br>Cờ thắng dựng đạo tràng.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngũ thông là voi ngựa, Đại thừa là xe, nhất tâm điều ngự đi trên bát chánh đạo. Hổ thẹn là y phục, tứ thiền là giường, pháp cam lồ là thức ăn, giới phẩm là hương xoa. Hàng phục giặc phiền não và bốn thứ ma rồi dựng cờ thắng nơi đạo tràng.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tuy biết không khởi diệt,<br>Chỉ (bày) kia nên có sanh,<br>Khắp hiện các cõi nước,<br>Như mặt trời đều thấy.</p>
+<p class="viet">Cúng dường khắp mười phương,<br>Vô lượng ức Như Lai,<br>Chư Phật và thân mình,<br>Không có tưởng phân biệt.</p>
+<p class="viet">Tuy biết cõi chư Phật,<br>Cùng chúng sanh đều không,<br>Mà thường tu tịnh độ,<br>Để giáo hóa quần sanh.</p>
+<p class="viet">Loài chúng sanh các cõi,<br>Hình tiếng và oai nghi,<br>Sức vô úy Bồ-tát<br>Đồng thời hay hiện khắp.</p>
+<p class="viet">Rõ biết các việc ma<br>Mà hiện theo hạnh kia,<br>Khéo dùng trí phương tiện<br>Tùy ý đều hay hiện.</p>
+<p class="viet">Hoặc hiện già bệnh chết<br>Thành tựu cho chúng sanh<br>Rõ biết như huyễn hóa<br>Thông đạt không chướng ngại.</p>
+<p class="viet">Hoặc hiện kiếp hỏa thiêu<br>Trời đất đều cháy rực,<br>Những người có tưởng thường,<br>Soi khiến biết vô thường.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết không sanh diệt mà vẫn thị hiện có sanh khắp các cõi; biết cõi Phật và chúng sanh đều không mà vẫn tu tịnh độ để giáo hóa. Bồ-tát hiện khắp hình tiếng của các loài, biết việc ma mà hiện theo, hiện già bệnh chết hay kiếp hỏa thiêu để người chấp thường biết vô thường.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Vô số ức chúng sanh<br>Đều đến thỉnh Bồ-tát<br>Đồng thời đến nhà kia<br>Dạy khiến hướng Phật đạo.</p>
+<p class="viet">Kinh sách, cấm chú thuật,<br>Các nghề nghiệp khéo léo,<br>Đều hiện làm việc này<br>Lợi ích cho quần sanh.</p>
+<p class="viet">Các đạo pháp thế gian<br>Thảy trong đó xuất gia,<br>Nhân đây giải mê người<br>Mà không rơi tà kiến.</p>
+<p class="viet">Hoặc làm Nhật, Nguyệt thiên,<br>Phạm vương, chủ thế giới,<br>Hoặc khi làm đất, nước,<br>Hoặc lại làm gió, lửa.</p>
+<p class="viet">Trong kiếp có bệnh dịch<br>Hiện làm các thảo dược,<br>Nếu có người uống đó (thuốc)<br>Trừ bệnh tiêu các độc.</p>
+<p class="viet">Trong kiếp có nạn đói<br>Hiện thân làm ẩm thực,<br>Trước cứu người đói khát<br>Sau dùng pháp dạy người.</p>
+<p class="viet">Trong kiếp có đao binh<br>Vì họ khởi từ bi<br>Giáo hóa chúng sanh kia<br>Khiến trụ chỗ vô tránh.</p>
+<p class="viet">Nếu có chiến trận lớn,<br>Lập sức ngang bằng họ,<br>Bồ-tát hiện oai thế<br>Hàng phục khiến an hòa.</p>
+<p class="viet">Trong tất cả cõi nước<br>Chỗ nào có địa ngục<br>Liền đi đến nơi ấy<br>Gắng cứu người khổ não.</p>
+<p class="viet">Trong tất cả cõi nước<br>Súc sanh ăn lẫn nhau<br>Đều hiện sanh nơi kia<br>Vì đó làm lợi ích.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát hiện làm mọi nghề, xuất gia trong các đạo thế gian để giải mê mà không rơi tà kiến. Gặp kiếp bệnh dịch thì hiện làm thuốc, kiếp đói thì hiện làm thức ăn, kiếp đao binh thì khởi từ bi khiến chúng sanh trụ chỗ vô tránh. Nơi có địa ngục hay súc sanh ăn nhau, Bồ-tát đều đến sanh để cứu giúp.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Thị hiện thọ ngũ dục<br>Cũng lại hiện hành thiền<br>Khiến tâm ma rối loạn<br>Không thể được cơ hội.</p>
+<p class="viet">Trong lửa sanh hoa sen<br>Thật đáng gọi hy hữu,<br>Cõi Dục mà hành thiền<br>Hy hữu cũng như thế.</p>
+<p class="viet">Hoặc hiện làm dâm nữ<br>Dẫn dắt kẻ háo sắc,<br>Trước dùng dục câu dắt<br>Sau khiến vào trí Phật.</p>
+<p class="viet">Hoặc làm chủ trong ấp,<br>Người dẫn đường buôn bán,<br>Quốc sư và đại thần,<br>Để giúp ích chúng sanh.</p>
+<p class="viet">Tất cả người nghèo khổ,<br>Hiện làm kho vô tận,<br>Nhân đó khuyến dạy họ<br>Khiến phát tâm Bồ-đề.</p>
+<p class="viet">Kẻ kiêu căng ngã mạn,<br>Hiện làm đại lực sĩ,<br>Tiêu phục các cống cao<br>Khiến trụ đạo Vô thượng.</p>
+<p class="viet">Có chúng sanh sợ sệt,<br>Ở trước họ an ủi,<br>Trước bố thí vô úy<br>Sau khiến phát đạo tâm.</p>
+<p class="viet">Hoặc hiện lìa dâm dục<br>Làm tiên nhân ngũ thông<br>Khuyên bảo các quần sanh<br>Khiến trụ giới nhẫn từ.</p>
+<p class="viet">Thấy người cần hầu hạ<br>Hiện làm những tôi tớ<br>Đã vui ý người kia<br>Mới phát khởi đạo tâm.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Thị hiện thọ ngũ dục mà hành thiền, như hoa sen sanh trong lửa, thật là hy hữu. Bồ-tát có khi hiện làm dâm nữ, chủ ấp, đại thần, kho báu cho người nghèo, lực sĩ cho kẻ kiêu mạn, tôi tớ cho người cần hầu hạ; trước làm vui lòng người rồi sau dẫn vào đạo tâm.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tùy người kia cần gì<br>Được vào trong Phật đạo,<br>Khéo dùng sức phương tiện<br>Đều hay cấp đầy đủ.</p>
+<p class="viet">Vô lượng đạo như thế<br>Việc làm không bờ mé,<br>Trí tuệ không giới hạn,<br>Độ thoát vô số chúng.</p>
+<p class="viet">Giả như tất cả Phật<br>Trong vô số ức kiếp<br>Tán thán công đức kia<br>Vẫn còn không thể hết.</p>
+<p class="viet">Ai nghe pháp như thế<br>Không phát tâm Bồ-đề!<br>Trừ kẻ bất tiếu kia,<br>Kẻ ngu tối không trí.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Tùy người cần gì để vào Phật đạo, Bồ-tát dùng phương tiện cấp cho đầy đủ; việc làm không bờ mé, trí tuệ không giới hạn. Dù tất cả chư Phật tán thán trong vô số kiếp cũng không hết công đức ấy. Kệ kết: nghe pháp như vậy mà không phát tâm Bồ-đề thì chỉ là kẻ ngu tối không trí.
 
 ## Ý nghĩa
 
@@ -87,7 +165,69 @@ Bốn câu kệ ngắn này tóm cả phẩm: "trong lửa sanh hoa sen" là đi
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 8 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 8: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Văn-thù-sư-lợi hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Bồ-tát làm sao thông đạt được Phật đạo?</p>
+<p class="viet">Ông Duy-ma-cật đáp: - Nếu Bồ-tát hành phi đạo, ấy là thông đạt Phật đạo.</p>
+<p class="viet">Ngài Văn-thù lại hỏi: - Thế nào Bồ-tát hành phi đạo?</p>
+<p class="viet">Ông Duy-ma-cật đáp:</p>
+<p class="viet">- Nếu Bồ-tát hành ngũ vô gián mà không có não, nhuế; đến nơi địa ngục, không có tội cấu; đến chỗ súc sanh, không có các lỗi vô minh kiêu mạn; đến trong ngạ quỷ mà đầy đủ công đức; hành ở cõi Sắc giới, Vô sắc giới mà không cho là hơn. Thị hiện hành tham dục, lìa các nhiễm trước; thị hiện hành nóng giận, đối với chúng sanh mà không bị giận ghét làm ngại; thị hiện hành ngu si mà dùng trí tuệ điều phục tâm kia. Thị hiện hành xan tham mà xả hết của cải trong ngoài, không tiếc thân mạng; thị hiện hành phá hủy giới cấm mà an trụ tịnh giới, cho đến một tội nhỏ cũng ôm lòng rất sợ; thị hiện hành sân nhuế mà thường từ bi nhẫn nhục; thị hiện hành lười biếng mà thường siêng tu công đức; thị hiện hành loạn ý mà thường niệm định; thị hiện hành ngu si mà thông đạt trí tuệ của thế gian và xuất thế gian; thị hiện hành dua dối mà khéo phương tiện theo các nghĩa kinh; thị hiện hành kiêu mạn mà đối với chúng sanh vẫn như cầu bè; thị hiện hành các thứ phiền não mà tâm thường thanh tịnh; thị hiện vào chỗ chúng ma mà thuận với trí tuệ Phật, không theo sự giáo hóa của ma; thị hiện vào hàng Thanh văn mà vì chúng sanh nói pháp chưa từng nghe; thị hiện vào Bích-chi Phật mà thành tựu đại bi giáo hóa chúng sanh; thị hiện vào chỗ bần cùng mà có bàn tay báu vô tận công đức; thị hiện vào hàng tật nguyền mà đầy đủ các tướng hảo để tự trang nghiêm; thị hiện vào hàng hạ tiện mà sanh trong dòng họ Phật, được đầy đủ các công đức; thị hiện thân gầy ốm xấu xí mà được thân bền chắc, tất cả chúng sanh đều ưa nhìn; thị hiện già bệnh mà hằng đoạn gốc bệnh, vượt qua nỗi sợ chết; thị hiện có của cải mà hằng quán vô thường, thật không có lòng tham; thị hiện có thê thiếp mà thường xa lìa vũng bùn ngũ dục; thị hiện làm kẻ chậm lụt ngu độn mà thành tựu biện tài, ghi nhớ không sót; thị hiện trong nhóm tà đạo mà dùng chánh đạo để độ chúng sanh; thị hiện khắp trong các đường mà đoạn những nhân duyên kia; thị hiện nơi Niết-bàn mà không đoạn sanh tử. Thưa ngài Văn-thù-sư-lợi, Bồ-tát hay hành phi đạo như thế, ấy là thông đạt Phật đạo.</p>
+<p class="viet">Khi ấy ông Duy-ma-cật hỏi ngài Văn-thù:</p>
+<p class="viet">- Những gì là hạt giống Như Lai?</p>
+<p class="viet">Ngài Văn-thù-sư-lợi đáp:</p>
+<p class="viet">- Có thân là có hạt giống Phật, vô minh hữu ái là hạt giống Phật, tham sân si là hạt giống Phật, bốn thứ điên đảo là hạt giống Phật, ngũ cái là hạt giống Phật, lục nhập là hạt giống Phật, thất thức xứ là hạt giống Phật, bát tà pháp là hạt giống Phật, cửu não xứ là hạt giống Phật, thập bất thiện đạo là hạt giống Phật. Nói tóm lại, sáu mươi hai kiến chấp và tất cả phiền não đều là hạt giống Phật.</p>
+<p class="viet">- Vì sao?</p>
+<p class="viet">- Nếu thấy vô vi nhập chánh vị thì không thể phát tâm Vô thượng Chánh đẳng Chánh giác. Thí dụ ở chỗ gò đất cao không thể mọc hoa sen, ở chỗ đất thấp ẩm ướt bùn sình hoa sen mới sanh. Như thế thấy pháp vô vi nhập được chánh vị, trọn chẳng lại hay sanh Phật pháp, ở trong bùn phiền não mới có những chúng sanh khởi tâm cầu Phật pháp vậy. Lại như gieo hạt giống trong hư không trọn không sanh được, nơi đất phân xốp mới có thể nảy mầm tốt tươi. Như thế những vị vào vô vi chánh vị không sanh Phật pháp; người khởi ngã kiến như núi Tu-di vẫn có thể phát tâm Vô thượng Chánh đẳng Chánh giác, sanh Phật pháp vậy. Thế nên phải biết, tất cả phiền não là hạt giống Như Lai. Thí dụ không vào biển cả không thể được bảo châu vô giá. Như thế không vào biển lớn phiền não thì không thể được ngọc báu nhất thiết trí.</p>
+<p class="viet">Khi ấy ngài Đại Ca-diếp tán thán:</p>
+<p class="viet">- Lành thay, lành thay! Ngài Văn-thù-sư-lợi khéo nói lời này. Thật như lời của ngài nói, những người ở trong trần lao là hạt giống của Như Lai. Chúng tôi ngày nay không thể kham nhận phát tâm Vô thượng Chánh đẳng Chánh giác, nhẫn đến những tội trong ngũ Vô gián vẫn hay phát ý sanh nơi Phật pháp, mà chúng tôi ngày nay hằng không có thể phát tâm. Ví như người các căn bị hư hoại thì đối với ngũ dục họ không thể được lợi ích. Như thế Thanh văn các kiết sử đã đoạn, đối trong Phật pháp không được lợi ích, hằng không có chí nguyện. Thế nên, ngài Văn-thù-sư-lợi! Phàm phu đối với Phật pháp còn có phản phục, mà hàng Thanh văn thì không vậy. Vì cớ sao? Phàm phu nghe Phật pháp có thể khởi tâm vô thượng đạo, không đoạn Tam bảo. Chính như hàng Thanh văn trọn đời nghe Phật pháp, nào là thập lực, tứ vô sở úy... hằng không thể phát ý vô thượng đạo.</p>
+<p class="viet">Khi ấy trong hội có Bồ-tát tên là Phổ Hiện Sắc Thân, hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Cư sĩ! Cha mẹ vợ con, thân thích quyến thuộc, tôi tớ tri thức... thảy đều là ai? Tớ gái tôi trai, xe voi xe ngựa đều ở đâu?</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật dùng kệ đáp:</p>
+<p class="viet">Trí độ: mẹ Bồ-tát,<br>Phương tiện ấy là cha,<br>Đạo sư: tất cả chúng,<br>Đều do đây sanh ra.</p>
+<p class="viet">Pháp hỷ ấy là vợ,<br>Tâm từ là con gái,<br>Tâm thành thật là trai,<br>Cứu cánh không tịch: nhà.</p>
+<p class="viet">Đệ tử: các trần lao<br>Tùy ý mà xoay chuyển,<br>Đạo phẩm: thiện tri thức<br>Do đây thành Chánh giác.</p>
+<p class="viet">Các pháp độ: bạn bè,<br>Tứ nhiếp là kỹ nữ,<br>Ca ngâm tụng lời pháp<br>Lấy đó làm âm nhạc.</p>
+<p class="viet">Tổng trì là vườn đẹp,<br>Cây rừng: pháp vô lậu,<br>Giác ý: hoa tịnh diệu,<br>Quả: giải thoát trí tuệ.</p>
+<p class="viet">Bát giải thoát: ao hồ,<br>Nước định lặng trong đầy,<br>Dùng bảy tịnh hoa rải,<br>Để tắm người không nhơ.</p>
+<p class="viet">Voi ngựa chạy: ngũ thông,<br>Đại thừa dùng làm xe,<br>Điều ngự dùng nhất tâm,<br>Dạo chơi đường bát chánh.</p>
+<p class="viet">Tướng đủ trang nghiêm thân,<br>Các đẹp trau dáng kia,<br>Hổ thẹn làm thượng phục,<br>Thâm tâm làm tràng hoa.</p>
+<p class="viet">Giàu có bảy của báu,<br>Dạy bảo để thêm lợi,<br>Như lời nói tu hành,<br>Hồi hướng làm lợi lớn.</p>
+<p class="viet">Tứ thiền làm sàng tòa,<br>Từ nơi tịnh mạng sanh,<br>Đa văn tăng trí tuệ,<br>Dùng làm tiếng tự giác.</p>
+<p class="viet">Thức ăn: pháp cam lồ,<br>Nước uống: vị giải thoát,<br>Tắm gội: dùng tịnh tâm,<br>Hương xoa là giới phẩm.</p>
+<p class="viet">Dẹp bỏ giặc phiền não,<br>Mạnh mẽ không thể qua,<br>Hàng phục bốn thứ ma,<br>Cờ thắng dựng đạo tràng.</p>
+<p class="viet">Tuy biết không khởi diệt,<br>Chỉ (bày) kia nên có sanh,<br>Khắp hiện các cõi nước,<br>Như mặt trời đều thấy.</p>
+<p class="viet">Cúng dường khắp mười phương,<br>Vô lượng ức Như Lai,<br>Chư Phật và thân mình,<br>Không có tưởng phân biệt.</p>
+<p class="viet">Tuy biết cõi chư Phật,<br>Cùng chúng sanh đều không,<br>Mà thường tu tịnh độ,<br>Để giáo hóa quần sanh.</p>
+<p class="viet">Loài chúng sanh các cõi,<br>Hình tiếng và oai nghi,<br>Sức vô úy Bồ-tát<br>Đồng thời hay hiện khắp.</p>
+<p class="viet">Rõ biết các việc ma<br>Mà hiện theo hạnh kia,<br>Khéo dùng trí phương tiện<br>Tùy ý đều hay hiện.</p>
+<p class="viet">Hoặc hiện già bệnh chết<br>Thành tựu cho chúng sanh<br>Rõ biết như huyễn hóa<br>Thông đạt không chướng ngại.</p>
+<p class="viet">Hoặc hiện kiếp hỏa thiêu<br>Trời đất đều cháy rực,<br>Những người có tưởng thường,<br>Soi khiến biết vô thường.</p>
+<p class="viet">Vô số ức chúng sanh<br>Đều đến thỉnh Bồ-tát<br>Đồng thời đến nhà kia<br>Dạy khiến hướng Phật đạo.</p>
+<p class="viet">Kinh sách, cấm chú thuật,<br>Các nghề nghiệp khéo léo,<br>Đều hiện làm việc này<br>Lợi ích cho quần sanh.</p>
+<p class="viet">Các đạo pháp thế gian<br>Thảy trong đó xuất gia,<br>Nhân đây giải mê người<br>Mà không rơi tà kiến.</p>
+<p class="viet">Hoặc làm Nhật, Nguyệt thiên,<br>Phạm vương, chủ thế giới,<br>Hoặc khi làm đất, nước,<br>Hoặc lại làm gió, lửa.</p>
+<p class="viet">Trong kiếp có bệnh dịch<br>Hiện làm các thảo dược,<br>Nếu có người uống đó (thuốc)<br>Trừ bệnh tiêu các độc.</p>
+<p class="viet">Trong kiếp có nạn đói<br>Hiện thân làm ẩm thực,<br>Trước cứu người đói khát<br>Sau dùng pháp dạy người.</p>
+<p class="viet">Trong kiếp có đao binh<br>Vì họ khởi từ bi<br>Giáo hóa chúng sanh kia<br>Khiến trụ chỗ vô tránh.</p>
+<p class="viet">Nếu có chiến trận lớn,<br>Lập sức ngang bằng họ,<br>Bồ-tát hiện oai thế<br>Hàng phục khiến an hòa.</p>
+<p class="viet">Trong tất cả cõi nước<br>Chỗ nào có địa ngục<br>Liền đi đến nơi ấy<br>Gắng cứu người khổ não.</p>
+<p class="viet">Trong tất cả cõi nước<br>Súc sanh ăn lẫn nhau<br>Đều hiện sanh nơi kia<br>Vì đó làm lợi ích.</p>
+<p class="viet">Thị hiện thọ ngũ dục<br>Cũng lại hiện hành thiền<br>Khiến tâm ma rối loạn<br>Không thể được cơ hội.</p>
+<p class="viet">Trong lửa sanh hoa sen<br>Thật đáng gọi hy hữu,<br>Cõi Dục mà hành thiền<br>Hy hữu cũng như thế.</p>
+<p class="viet">Hoặc hiện làm dâm nữ<br>Dẫn dắt kẻ háo sắc,<br>Trước dùng dục câu dắt<br>Sau khiến vào trí Phật.</p>
+<p class="viet">Hoặc làm chủ trong ấp,<br>Người dẫn đường buôn bán,<br>Quốc sư và đại thần,<br>Để giúp ích chúng sanh.</p>
+<p class="viet">Tất cả người nghèo khổ,<br>Hiện làm kho vô tận,<br>Nhân đó khuyến dạy họ<br>Khiến phát tâm Bồ-đề.</p>
+<p class="viet">Kẻ kiêu căng ngã mạn,<br>Hiện làm đại lực sĩ,<br>Tiêu phục các cống cao<br>Khiến trụ đạo Vô thượng.</p>
+<p class="viet">Có chúng sanh sợ sệt,<br>Ở trước họ an ủi,<br>Trước bố thí vô úy<br>Sau khiến phát đạo tâm.</p>
+<p class="viet">Hoặc hiện lìa dâm dục<br>Làm tiên nhân ngũ thông<br>Khuyên bảo các quần sanh<br>Khiến trụ giới nhẫn từ.</p>
+<p class="viet">Thấy người cần hầu hạ<br>Hiện làm những tôi tớ<br>Đã vui ý người kia<br>Mới phát khởi đạo tâm.</p>
+<p class="viet">Tùy người kia cần gì<br>Được vào trong Phật đạo,<br>Khéo dùng sức phương tiện<br>Đều hay cấp đầy đủ.</p>
+<p class="viet">Vô lượng đạo như thế<br>Việc làm không bờ mé,<br>Trí tuệ không giới hạn,<br>Độ thoát vô số chúng.</p>
+<p class="viet">Giả như tất cả Phật<br>Trong vô số ức kiếp<br>Tán thán công đức kia<br>Vẫn còn không thể hết.</p>
+<p class="viet">Ai nghe pháp như thế<br>Không phát tâm Bồ-đề!<br>Trừ kẻ bất tiếu kia,<br>Kẻ ngu tối không trí.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 8</div><div class="kinh-body">
 <p class="han">維摩詰所說經佛道品第八</p>
 <p class="han">爾時文殊師利問維摩詰言：「菩薩云何通達佛道？」</p>
@@ -137,5 +277,6 @@ Bốn câu kệ ngắn này tóm cả phẩm: "trong lửa sanh hoa sen" là đi
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 佛道品, quyển 2, phẩm 8 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 8 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 8 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** MN 22 Alagaddūpama, MN 26 Ariyapariyesanā, MN 10 Satipaṭṭhāna, SN 35.28 Āditta.

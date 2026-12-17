@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "bất tư nghì", "cầu p
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 6"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-06-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 6/13 - chữ Hán 不思議品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,35 +20,104 @@ index: false
 
 Phẩm này nối tiếp cuộc gặp ở [phẩm 5](/blog/duy-ma-cat-05-pham-van-thu-tham-benh-t475/). Duy-ma-cật mượn ba vạn hai nghìn tòa sư tử từ cõi Phật Tu Di Đăng Vương đặt vào căn phòng nhỏ mà phòng không chật. Những hình ảnh thần thông trong phẩm là ngôn ngữ biểu tượng của kinh Đại Thừa, dùng để nói về một cái thấy không bị khuôn trong lớn - nhỏ, trong - ngoài.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Người cầu pháp không cầu gì
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Vì pháp mà đến - T475 phẩm 6</div><div class="kinh-body">
-<p class="han">舍利弗言：我為法來，非為床座。維摩詰言：唯，舍利弗！夫求法者，不貪軀命，何況床座？夫求法者，非有色、受、想、行、識之求，非有界、入之求，非有欲、色、無色之求。唯，舍利弗！夫求法者，不著佛求，不著法求，不著眾求；夫求法者，無見苦求，無斷集求，無造盡證、修道之求。所以者何？法無戲論，若言我當見苦、斷集、證滅、修道，是則戲論，非求法也。唯，舍利弗！法名寂滅，若行生滅，是求生滅，非求法也；法名無染，若染於法乃至涅槃，是則染著，非求法也；法無行處，若行於法，是則行處，非求法也；法無取捨，若取捨法，是則取捨，非求法也；法無處所，若著處所，是則著處，非求法也；法名無相，若隨相識，是則求相，非求法也；法不可住，若住於法，是則住法，非求法也；法不可見、聞、覺、知，若行見、聞、覺、知，是則見、聞、覺、知，非求法也；法名無為，若行有為，是求有為，非求法也：是故，舍利弗！若求法者，於一切法，應無所求。說是語時，五百天子於諸法中得法眼淨。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá-lợi-phất ngôn: Ngã vi pháp lai, phi vi sàng tọa. Duy ma cật ngôn: Duy, Xá-lợi-phất! Phu cầu pháp giả, bất tham khu mạng, hà huống sàng tọa? Phu cầu pháp giả, phi hữu sắc, thọ, tưởng, hành, thức chi cầu, phi hữu giới, nhập chi cầu, phi hữu dục, sắc, vô sắc chi cầu. Duy, Xá-lợi-phất! Phu cầu pháp giả, bất trước Phật cầu, bất trước pháp cầu, bất trước chúng cầu; phu cầu pháp giả, vô kiến khổ cầu, vô đoạn tập cầu, vô tạo tận chứng, tu đạo chi cầu. Sở dĩ giả hà? Pháp vô hí luận, nhược ngôn ngã đương kiến khổ, đoạn tập, chứng diệt, tu đạo, thị tắc hí luận, phi cầu pháp dã. Duy, Xá-lợi-phất! Pháp danh tịch diệt, nhược hành sinh diệt, thị cầu sinh diệt, phi cầu pháp dã; pháp danh vô nhiễm, nhược nhiễm ư pháp nãi chí Niết-bàn, thị tắc nhiễm trước, phi cầu pháp dã; pháp vô hành xứ, nhược hành ư pháp, thị tắc hành xứ, phi cầu pháp dã; pháp vô thủ xả, nhược thủ xả pháp, thị tắc thủ xả, phi cầu pháp dã; pháp vô xứ sở, nhược trước xứ sở, thị tắc trước xứ, phi cầu pháp dã; pháp danh vô tướng, nhược tùy tướng thức, thị tắc cầu tướng, phi cầu pháp dã; pháp bất khả trụ, nhược trụ ư pháp, thị tắc trụ pháp, phi cầu pháp dã; pháp bất khả kiến, văn, giác, tri, nhược hành kiến, văn, giác, tri, thị tắc kiến, văn, giác, tri, phi cầu pháp dã; pháp danh vô vi, nhược hành hữu vi, thị cầu hữu vi, phi cầu pháp dã: Thị cố, Xá-lợi-phất! Nhược cầu pháp giả, ư nhất thiết pháp, ưng vô sở cầu. Thuyết thị ngữ thời, ngũ bách thiên tử ư chư pháp trung đắc pháp nhãn tịnh.</p>
-<p class="viet">Xá lợi Phất đáp: -Tôi vì pháp đến chớ chẳng vì giường ngồi. Duy Ma Cật nói: - Xá Lợi Phất! Kẻ cầu pháp thân mạng còn chẳng tiếc, huống là giường ngồi. Kẻ cầu pháp chẳng cẩu nơi ngũ uẩn, lục nhập, thập bát giới, cũng chẳng cầu nơi dục giới, sắc giới, vô sắc giới.</p>
-<p class="viet">Xá Lợi Phất! Kẻ cầu pháp chẳng chấp cầu Phật, cầu Pháp, cầu Tăng. Kẻ cầu pháp chẳng cầu nơi khổ, tập, diệt, đạo. Tại sao? Pháp chẳng hí luận, nếu ta nói thấy khổ phải đoạn tập, chứng diệt, tu đạo, ấy là hí luận, chẳng phải cầu pháp.</p>
-<p class="viet">Xá Lợi Phất! Pháp gọi Tịch Diệt, nếu hành nơi sanh diệt là cầu sanh diệt, chẳng phải cầu pháp. Pháp gọi là Vô Nhiễm, nếu nhiễm nơi pháp cho đến Niết Bàn, ấy là nhiễm đắm, chẳng phải cầu pháp.</p>
-<p class="viet">Pháp chẳng chỗ hành, nếu hành nơi pháp, ấy là chỗ hành, chẳng phải cầu pháp. Pháp chẳng thủ xả, nếu thủ xả pháp, ấy là thủ xả, chẳng phải cầu pháp. Pháp chẳng xứ sở, nếu chấp xứ sở, ấy là chấp xứ sở, chẳng phải cầu pháp.</p>
-<p class="viet">Pháp gọi Vô Tướng, nếu nhận biết theo tướng, ấy là cầu tướng, chẳng phải cầu pháp. Pháp chẳng thể trụ, nếu trụ nơi pháp, ấy là trụ pháp, chẳng phải cầu pháp. Pháp chẳng thể Kiến Văn Giác Tri, nếu hành Kiến Văn Giác Tri, ấy là Kiến Văn Giác Tri, chẳng phải cầu pháp.</p>
-<p class="viet">Pháp gọi Vô Vi, nếu hành hữu vi, chẳng phải cầu pháp. Như thế, Xá Lợi Phất! Kẻ cầu pháp, đối với tất cả pháp nên Vô sở cầu. Khi Ngài nói lời ấy rồi, năm trăm thiên tử nơi các pháp được Pháp Nhãn Tịnh.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 546a07-a27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, Từ Ân Thiền Đường 1991)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-"Kẻ cầu pháp đối với tất cả pháp nên vô sở cầu" nghe như nghịch lý, nhưng rất gần giáo lý nền tảng. Người tu không cầu nơi năm uẩn, sáu nhập, mười tám giới, vì chính đó là chỗ chấp thủ; không cầu Phật, Pháp, Tăng như một vật để nắm. Kinh [Ví Dụ Con Rắn (MN 22)](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) dạy Pháp như chiếc bè để qua sông, không phải để vác lên vai; ngay cả pháp còn phải buông, huống gì phi pháp. Và "pháp gọi là tịch diệt", "pháp gọi là vô vi" chính là Niết-bàn - nơi mà ái và thủ lắng xuống. Kết quả ghi trong kinh, năm trăm thiên tử "được pháp nhãn tịnh", cũng là lối nói của kinh Pali về người thấy được Pháp lần đầu.
+### Đoạn 1
 
-## Núi Tu-di trong hạt cải
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Xá-lợi-phất thấy trong thất này không có sàng tòa, liền khởi nghĩ: “Những vị Bồ-tát và chúng đại đệ tử của Phật sẽ ngồi ở chỗ nào?”</p>
+<p class="viet">Trưởng giả Duy-ma-cật biết ý đó, nên nói với ngài Xá-lợi-phất rằng:</p>
+<p class="viet">- Thế nào nhân giả, vì pháp mà đến ư? Vì sàng tòa mà đến ư?</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Tôi vì pháp mà đến chứ không phải vì sàng tòa mà đến.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thưa ngài Xá-lợi-phất, phàm người cầu pháp không tiếc thân mạng, huống là sàng tòa? Phàm người cầu pháp chẳng phải có sắc thọ tưởng hành thức mà cầu, chẳng có giới nhập mà cầu, chẳng có Dục, Sắc, Vô sắc mà cầu.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Giải thoát Bất Khả Tư Nghì - T475 phẩm 6</div><div class="kinh-body">
-<p class="han">維摩詰言：唯，舍利弗！諸佛菩薩，有解脫名不可思議。若菩薩住是解脫者，以須彌之高廣內芥子中無所增減，須彌山王本相如故，而四天王、忉利諸天不覺不知己之所入，唯應度者乃見須彌入芥子中，是名住不思議解脫法門。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duy ma cật ngôn: Duy, Xá-lợi-phất! Chư Phật Bồ-tát, hữu giải thoát danh bất khả tư nghị. Nhược Bồ-tát trụ thị giải thoát giả, dĩ Tu-di chi cao quảng nội giới tử trung vô sở tăng giảm, Tu-di sơn vương bản tướng như cố, nhi tứ thiên vương, đao lợi chư thiên bất giác bất tri kỷ chi sở nhập, duy ưng độ giả nãi kiến Tu-di nhập giới tử trung, thị danh trụ bất tư nghị giải thoát pháp môn.</p>
-<p class="viet">Duy Ma Cật nói: -Xá Lợi Phất! Chư Phật Bồ Tát có pháp môn giải thoát gọi là Bất Khả Tư Nghì. Nếu Bồ Tát trụ pháp giải thoát đó, đem núi Tu Di cao rộng để trong hạt cải mà chẳng thêm bớt, tướng chúa núi Tu Di vẫn như cũ.</p>
-<p class="viet">Tứ Thiên Vương và Đao Lợi chư Thiên cũng chẳng hay biết mình đã vào đó, chỉ có người đáng độ mới thấy núi Tu Di vào trong hạt cải thôi, ấy gọi là pháp môn Giải Thoát Bất Khả Tư Nghì.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 546b24-b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Ngài Xá-lợi-phất thấy thất không có chỗ ngồi, khởi nghĩ đại chúng sẽ ngồi đâu. Duy-ma-cật hỏi ngài vì pháp hay vì chỗ ngồi mà đến, rồi dạy: người cầu pháp không tiếc thân mạng, huống là chỗ ngồi. Cầu pháp không phải cầu nơi năm uẩn, các giới nhập hay ba cõi.
 
-Núi Tu-di vào hạt cải mà hạt cải không lớn ra, núi không nhỏ lại; chỉ người "đáng độ" mới thấy. Không cần đọc đây như phép lạ vật lý. Ý chính là: những đo lường lớn - nhỏ, nhiều - ít là sản phẩm của tưởng và phân biệt. Kinh [Mật Hoàn (MN 18)](/blog/mn18-kinh-mat-hoan-madhupindika/) chỉ ra cách thọ dẫn đến tưởng, tưởng đến tầm, tầm đến hý luận, rồi hý luận quay lại "đè nặng" lên người. Khi hý luận lắng, cái thấy không còn bị những khung đó trói buộc. Kinh Pali cũng dùng chữ "không thể nghĩ bàn" (*acinteyya*): có bốn điều không nên cố suy đoán, trong đó có cảnh giới của chư Phật và cảnh giới thiền (AN 4.77). Thần thông không phải trọng tâm; Phật trong kinh Kevaddha (DN 11) xem "giáo hóa thần thông" - sự chuyển hóa nhờ lời dạy - mới là điều đáng quý.
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Thưa ngài Xá-lợi-phất, phàm người cầu pháp không chấp nơi Phật mà cầu, không chấp nơi pháp mà cầu, không chấp nơi chúng tăng mà cầu. Phàm người cầu pháp không thấy khổ để cầu, không có đoạn tập để cầu, không đến chứng diệt và tu đạo để cầu. Vì cớ sao? Pháp không có hý luận, nếu nói tôi sẽ kiến khổ, đoạn tập, chứng diệt, tu đạo, ấy là hý luận, chẳng phải là cầu pháp.</p>
+<p class="viet">Thưa ngài Xá-lợi-phất, pháp gọi là tịch diệt, nếu hành sanh diệt ấy là cầu sanh diệt không phải cầu pháp. Pháp gọi là vô nhiễm, nếu nhiễm nơi pháp cho đến Niết-bàn ắt là nhiễm trước, chẳng phải cầu pháp. Pháp không hành xứ, nếu hành nơi pháp ắt là hành xứ, chẳng phải cầu pháp. Pháp không thủ xả, nếu thủ xả pháp ắt là thủ xả, chẳng phải cầu pháp. Pháp không chỗ nơi, nếu chấp chỗ nơi ắt là chấp chỗ nơi, chẳng phải cầu pháp. Pháp gọi là vô tướng, nếu tùy theo tướng mà biết ắt là cầu tướng chứ không phải cầu pháp. Pháp không thể trụ, nếu trụ nơi pháp ắt là trụ pháp chứ không phải cầu pháp. Pháp không thể thấy nghe hiểu biết, nếu thực hành thấy nghe hiểu biết ắt là thấy nghe hiểu biết chứ không phải cầu pháp. Pháp gọi là vô vi, nếu hành hữu vi ấy là cầu hữu vi chứ không phải cầu pháp. Thế nên, ngài Xá-lợi-phất! Nếu là người cầu pháp, đối với tất cả pháp nên không có chỗ cầu.</p>
+<p class="viet">Khi nói lời ấy rồi, năm trăm vị thiên tử đối trong các pháp được pháp nhãn thanh tịnh.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Người cầu pháp không chấp nơi Phật, Pháp, Tăng mà cầu, cũng không lấy thấy khổ, đoạn tập, chứng diệt, tu đạo làm chỗ cầu, vì như thế là hý luận. Pháp là tịch diệt, vô nhiễm, không thủ xả, vô tướng, vô vi; hễ còn chấp vào đó là cầu cái khác chứ không phải cầu pháp. Kết luận: người cầu pháp đối với tất cả pháp không có chỗ cầu; năm trăm thiên tử được pháp nhãn thanh tịnh.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bấy giờ trưởng giả Duy-ma-cật hỏi ngài Văn-thù-sư-lợi:</p>
+<p class="viet">- Nhân giả dạo đi vô lượng ngàn muôn ức a-tăng-kỳ cõi nước, những cõi Phật nào có tòa sư tử do công đức thành tựu tốt đẹp nhất?</p>
+<p class="viet">Ngài Văn-thù-sư-lợi nói:</p>
+<p class="viet">- Này cư sĩ, ở phương đông qua ba mươi sáu hằng hà sa cõi nước, có thế giới tên là Tu-di Tướng, đức Phật ấy hiệu là Tu-di Đăng Vương, hiện nay vẫn còn. Thân đức Phật kia cao tám muôn bốn ngàn do-tuần, tòa sư tử kia cao tám muôn bốn ngàn do-tuần, trang nghiêm đẹp đẽ bậc nhất.</p>
+<p class="viet">Khi ấy trưởng giả Duy-ma-cật hiện sức thần thông, tức thì đức Phật kia dời ba muôn hai ngàn tòa sư tử cao rộng đẹp đẽ, đem vào trong thất ông Duy-ma-cật, chư Bồ-tát và các vị đại đệ tử, Đế-thích, Phạm thiên, Tứ thiên vương v.v... từ xưa chưa từng thấy. Thất rộng lớn dung chứa hết ba muôn hai ngàn tòa sư tử mà không chướng ngại. Ở trong thành Tỳ-da-ly cho đến tứ thiên hạ cõi Diêm-phù-đề cũng không bị ép ngặt, thảy đều thấy như cũ.</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật mời ngài Văn-thù-sư-lợi lên tòa sư tử, cùng với các vị Bồ-tát thượng nhân đồng ngồi, thân phải đứng cao bằng tòa kia. Những vị Bồ-tát đã được thần thông liền tự biến hình cao bốn muôn hai ngàn do-tuần, lên ngồi trên tòa sư tử. Các vị Bồ-tát mới phát tâm và các vị đại đệ tử của Phật đều không thể lên tòa được.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Duy-ma-cật hỏi cõi Phật nào có tòa sư tử đẹp nhất; ngài Văn-thù chỉ cõi Tu-di Tướng của Phật Tu-di Đăng Vương, tòa cao tám muôn bốn ngàn do-tuần. Ông hiện thần lực, Phật kia đưa ba muôn hai ngàn tòa vào thất mà thất vẫn chứa đủ, thành Tỳ-da-ly và cõi Diêm-phù-đề không bị ép ngặt. Các Bồ-tát có thần thông biến thân lên ngồi, còn người mới phát tâm và các đại đệ tử thì không lên được.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Lúc đó ông Duy-ma-cật nói với ngài Xá-lợi-phất:</p>
+<p class="viet">- Mời Ngài lên ngồi tòa sư tử.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Này cư sĩ! Tòa này cao rộng, tôi không thể lên được.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thưa ngài Xá-lợi-phất, phải đảnh lễ đức Phật Tu-di Đăng Vương mới có thể ngồi được.</p>
+<p class="viet">Khi ấy những vị Bồ-tát mới phát tâm và những vị đại đệ tử Phật bèn đảnh lễ đức Phật Tu-di Đăng Vương, liền lên ngồi được tòa sư tử.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Này cư sĩ, thật là chưa từng có! Thất nhỏ như thế mà có thể dung chứa được tòa cao rộng này, như thành Tỳ-da-ly cũng không bị chướng ngại, lại thêm chợ búa thành ấp trong cõi Diêm-phù-đề, và cung điện của chư thiên, long vương, quỷ thần trong tứ thiên hạ cũng không bị ép ngặt.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Xá-lợi-phất nói tòa cao rộng không lên được; Duy-ma-cật bảo phải đảnh lễ Phật Tu-di Đăng Vương, và sau khi lễ thì mọi người đều ngồi được. Ngài Xá-lợi-phất khen là việc chưa từng có: thất nhỏ chứa được tòa lớn mà thành ấp, cung điện chư thiên đều không bị ép ngặt.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thưa ngài Xá-lợi-phất! Chư Phật Bồ-tát có pháp môn giải thoát tên là Bất khả tư nghì. Nếu Bồ-tát trụ pháp môn giải thoát ấy, lấy núi Tu-di cao rộng mà nhét trong một hạt cải vẫn không có thêm bớt, núi chúa Tu-di tướng xưa vẫn như cũ mà chư thiên của Tứ thiên vương và Đao-lợi không biết không hay mình bị nhét vào trong ấy, chỉ có những người đáng độ mới thấy được núi Tu-di nhét trong hạt cải, ấy gọi là pháp môn giải thoát Bất khả tư nghì. Lại dùng nước trong bốn biển cả dồn vào một lỗ chân lông mà không nhiễu loạn các loài thủy tộc cá, trạnh, giải, đà... mà biển cả kia, tướng xưa vẫn như cũ, các loài rồng, quỷ thần, a-tu-la... không hay không biết mình bị vào trong lỗ chân lông, đối với chúng sanh này cũng không bị nhiễu loạn.</p>
+<p class="viet">Lại nữa Xá-lợi-phất! Bồ-tát trụ pháp môn giải thoát Bất khả tư nghì, nắm lấy tam thiên đại thiên thế giới như ông thợ gốm cầm hòn đất trong bàn tay mặt ném ra xa ngoài thế giới nhiều như cát sông Hằng rồi đặt trở về chỗ cũ, mà chúng sanh ở trong đó không hay không biết mình đã dời đổi, đều khiến những người đó không nghĩ rằng mình có đi qua lại, mà tướng xưa của thế giới này cũng vẫn như cũ.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông giải thích đó là pháp môn giải thoát Bất khả tư nghì của chư Phật Bồ-tát. Trụ pháp môn ấy thì nhét núi Tu-di vào hạt cải, dồn nước bốn biển vào lỗ chân lông mà không thêm bớt, không nhiễu loạn chúng sanh; nắm tam thiên đại thiên thế giới ném đi rồi đặt lại mà người trong đó không hay biết.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Lại nữa Xá-lợi-phất, hoặc có chúng sanh ưa sống lâu ở đời mà có thể độ được, Bồ-tát liền kéo dài bảy ngày ra làm một kiếp, khiến cho những chúng sanh kia cho rằng mình sống một kiếp. Hoặc có chúng sanh không ưa sống lâu ở đời mà có thể độ được, Bồ-tát liền rút ngắn một kiếp làm bảy ngày, khiến chúng sanh kia cho là bảy ngày.</p>
+<p class="viet">Lại nữa ngài Xá-lợi-phất, Bồ-tát trụ trong pháp giải thoát Bất khả tư nghì, đem việc trang nghiêm tất cả các cõi Phật hợp lại thành một nước, để chỉ bày cho chúng sanh. Lại Bồ-tát đem chúng sanh trong các cõi Phật để trên bàn tay phải, bay đến khắp mười phương chỉ bày cho tất cả mà không dời khỏi chỗ cũ. Lại Xá-lợi-phất, những phẩm vật của chúng sanh trong mười phương cúng dường chư Phật, Bồ-tát nơi một lỗ chân lông đều khiến được thấy. Lại nữa mười phương cõi nước tất cả mặt trời, mặt trăng, sao... nơi một lỗ chân lông đều khiến cho thấy hết.</p>
+<p class="viet">Lại Xá-lợi-phất, tất cả các gió ở trong mười phương thế giới, Bồ-tát thảy đều có thể hút hết vào trong miệng mà thân không tổn hại, các cây cối bên ngoài cũng không bị gãy đổ. Lại mười phương thế giới khi kiếp hỏa tận, Bồ-tát đem tất cả lửa để vào trong bụng, lửa vẫn cháy như cũ mà không bị tổn hại. Lại ở phương dưới qua hằng hà sa số thế giới của chư Phật, lấy một cõi Phật đưa lên phương trên qua hằng hà sa số thế giới, giống như là cầm cây kim nhọn ghim vào lá táo mà không bị tổn hại.</p>
+<p class="viet">Lại Xá-lợi-phất, những vị Bồ-tát trụ pháp giải thoát Bất khả tư nghì, hay dùng thần thông hiện làm thân Phật, hoặc hiện thân Bích-chi Phật hoặc hiện thân Thanh văn, hoặc hiện thân Đế-thích hoặc hiện thân Phạm vương, hoặc hiện thân Thế chủ hoặc hiện thân Chuyển luân thánh vương. Lại tất cả các thứ tiếng trong mười phương thế giới, âm thanh bậc trung thượng hạ đều có thể biến thành tiếng của Phật, để diễn nói lý Vô thường, Khổ, Không, Vô ngã. Và mười phương chư Phật đang nói những pháp gì ở trong đó, đều khiến được nghe khắp. Này ngài Xá-lợi-phất, nay tôi lược nói năng lực của pháp môn giải thoát Bất khả tư nghì của Bồ-tát, nếu rộng nói cùng kiếp cũng không thể hết.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát trụ pháp môn ấy có thể kéo bảy ngày thành một kiếp hay rút một kiếp thành bảy ngày, tùy chúng sanh cần độ. Có thể hợp các cõi Phật thành một, hút hết gió mười phương, chứa lửa kiếp tận trong bụng, hiện thân Phật, Thanh văn hay Phạm vương, biến mọi tiếng thành tiếng Phật nói vô thường, khổ, không, vô ngã. Ông nói đây chỉ là lược nói, rộng nói thì cùng kiếp không hết.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Đại Ca-diếp nghe nói pháp môn giải thoát Bất khả tư nghì của Bồ-tát, ngài tán thán việc chưa từng có, mới bảo ngài Xá-lợi-phất rằng:</p>
+<p class="viet">- Ví như có người ở trước người mù hiện bày các thứ hình sắc, người mù kia không thể thấy. Cũng lại như thế, tất cả Thanh văn nghe pháp môn giải thoát Bất khả tư nghì này không thể hiểu rõ. Người trí nghe pháp này, ai mà chẳng phát tâm Vô thượng Chánh đẳng Chánh giác? Chúng ta vì sao mất hẳn cội gốc kia, đối với Đại thừa này mình như hạt giống mục! Tất cả Thanh văn nghe pháp môn giải thoát Bất khả tư nghì này, đều nên phải khóc rống lên, âm thanh chấn động cả tam thiên đại thiên thế giới. Tất cả Bồ-tát nên rất vui mừng, đảnh thọ pháp này. Nếu có Bồ-tát tin hiểu pháp môn giải thoát Bất khả tư nghì, tất cả chúng ma không thể làm gì được.</p>
+<p class="viet">Khi ngài Đại Ca-diếp nói lời ấy rồi, ba muôn hai ngàn thiên tử đều phát tâm Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Đại Ca-diếp tán thán và tự trách: Thanh văn nghe pháp môn này như người mù trước các hình sắc, không thể hiểu, như hạt giống đã mục đối với Đại thừa. Bồ-tát nên vui mừng đảnh thọ, và ai tin hiểu pháp môn này thì ma không thể làm gì được. Ba muôn hai ngàn thiên tử phát tâm Vô thượng Chánh đẳng Chánh giác.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ ông Duy-ma-cật nói với ngài Đại Ca-diếp:</p>
+<p class="viet">- Nhân giả, trong mười phương vô lượng a-tăng-kỳ thế giới, những vị làm ma vương, phần nhiều là Bồ-tát trụ pháp giải thoát Bất khả tư nghì. Các ngài dùng sức phương tiện để giáo hóa chúng sanh nên hiện làm ma vương. Lại nữa ngài Ca-diếp, mười phương vô lượng Bồ-tát, hoặc có người theo mình mà xin tay chân tai mũi, đầu mắt tủy não, máu thịt da xương, xóm làng thành ấp, vợ con tôi tớ, voi ngựa xe cộ, vàng bạc lưu ly, xa cừ mã não, san hô, hổ phách, trân châu kha bối, y phục thức ăn uống, những người xin như thế, phần nhiều là Bồ-tát trụ pháp giải thoát Bất khả tư nghì, dùng sức phương tiện đến thử, khiến người kia được kiên cố. Vì cớ sao? Bồ-tát trụ pháp giải thoát Bất khả tư nghì có sức oai đức, nên thị hiện các hạnh bức bách, chỉ bày cho chúng sanh những việc khó làm như thế. Người phàm phu hạ liệt, không có thế lực, không thể nào bức bách được Bồ-tát. Ví như voi lớn giẫm đạp, con lừa không thể chịu nổi, ấy gọi là cửa phương tiện trí tuệ trụ pháp giải thoát Bất khả tư nghì của Bồ-tát.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Duy-ma-cật nói thêm: nhiều vị làm ma vương ở mười phương là Bồ-tát trụ pháp môn này, dùng phương tiện để giáo hóa. Những người đến xin tay chân, đầu mắt, vợ con, của báu cũng phần nhiều là Bồ-tát đến thử để người kia được kiên cố. Phàm phu không đủ sức bức bách Bồ-tát, như con lừa không chịu nổi voi lớn giẫm đạp; đó là cửa phương tiện trí tuệ của pháp giải thoát Bất khả tư nghì.
 
 ## Ý nghĩa
 
@@ -60,7 +129,47 @@ Núi Tu-di vào hạt cải mà hạt cải không lớn ra, núi không nhỏ l
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 6 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 6: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Xá-lợi-phất thấy trong thất này không có sàng tòa, liền khởi nghĩ: “Những vị Bồ-tát và chúng đại đệ tử của Phật sẽ ngồi ở chỗ nào?”</p>
+<p class="viet">Trưởng giả Duy-ma-cật biết ý đó, nên nói với ngài Xá-lợi-phất rằng:</p>
+<p class="viet">- Thế nào nhân giả, vì pháp mà đến ư? Vì sàng tòa mà đến ư?</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Tôi vì pháp mà đến chứ không phải vì sàng tòa mà đến.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thưa ngài Xá-lợi-phất, phàm người cầu pháp không tiếc thân mạng, huống là sàng tòa? Phàm người cầu pháp chẳng phải có sắc thọ tưởng hành thức mà cầu, chẳng có giới nhập mà cầu, chẳng có Dục, Sắc, Vô sắc mà cầu.</p>
+<p class="viet">Thưa ngài Xá-lợi-phất, phàm người cầu pháp không chấp nơi Phật mà cầu, không chấp nơi pháp mà cầu, không chấp nơi chúng tăng mà cầu. Phàm người cầu pháp không thấy khổ để cầu, không có đoạn tập để cầu, không đến chứng diệt và tu đạo để cầu. Vì cớ sao? Pháp không có hý luận, nếu nói tôi sẽ kiến khổ, đoạn tập, chứng diệt, tu đạo, ấy là hý luận, chẳng phải là cầu pháp.</p>
+<p class="viet">Thưa ngài Xá-lợi-phất, pháp gọi là tịch diệt, nếu hành sanh diệt ấy là cầu sanh diệt không phải cầu pháp. Pháp gọi là vô nhiễm, nếu nhiễm nơi pháp cho đến Niết-bàn ắt là nhiễm trước, chẳng phải cầu pháp. Pháp không hành xứ, nếu hành nơi pháp ắt là hành xứ, chẳng phải cầu pháp. Pháp không thủ xả, nếu thủ xả pháp ắt là thủ xả, chẳng phải cầu pháp. Pháp không chỗ nơi, nếu chấp chỗ nơi ắt là chấp chỗ nơi, chẳng phải cầu pháp. Pháp gọi là vô tướng, nếu tùy theo tướng mà biết ắt là cầu tướng chứ không phải cầu pháp. Pháp không thể trụ, nếu trụ nơi pháp ắt là trụ pháp chứ không phải cầu pháp. Pháp không thể thấy nghe hiểu biết, nếu thực hành thấy nghe hiểu biết ắt là thấy nghe hiểu biết chứ không phải cầu pháp. Pháp gọi là vô vi, nếu hành hữu vi ấy là cầu hữu vi chứ không phải cầu pháp. Thế nên, ngài Xá-lợi-phất! Nếu là người cầu pháp, đối với tất cả pháp nên không có chỗ cầu.</p>
+<p class="viet">Khi nói lời ấy rồi, năm trăm vị thiên tử đối trong các pháp được pháp nhãn thanh tịnh.</p>
+<p class="viet">Bấy giờ trưởng giả Duy-ma-cật hỏi ngài Văn-thù-sư-lợi:</p>
+<p class="viet">- Nhân giả dạo đi vô lượng ngàn muôn ức a-tăng-kỳ cõi nước, những cõi Phật nào có tòa sư tử do công đức thành tựu tốt đẹp nhất?</p>
+<p class="viet">Ngài Văn-thù-sư-lợi nói:</p>
+<p class="viet">- Này cư sĩ, ở phương đông qua ba mươi sáu hằng hà sa cõi nước, có thế giới tên là Tu-di Tướng, đức Phật ấy hiệu là Tu-di Đăng Vương, hiện nay vẫn còn. Thân đức Phật kia cao tám muôn bốn ngàn do-tuần, tòa sư tử kia cao tám muôn bốn ngàn do-tuần, trang nghiêm đẹp đẽ bậc nhất.</p>
+<p class="viet">Khi ấy trưởng giả Duy-ma-cật hiện sức thần thông, tức thì đức Phật kia dời ba muôn hai ngàn tòa sư tử cao rộng đẹp đẽ, đem vào trong thất ông Duy-ma-cật, chư Bồ-tát và các vị đại đệ tử, Đế-thích, Phạm thiên, Tứ thiên vương v.v... từ xưa chưa từng thấy. Thất rộng lớn dung chứa hết ba muôn hai ngàn tòa sư tử mà không chướng ngại. Ở trong thành Tỳ-da-ly cho đến tứ thiên hạ cõi Diêm-phù-đề cũng không bị ép ngặt, thảy đều thấy như cũ.</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật mời ngài Văn-thù-sư-lợi lên tòa sư tử, cùng với các vị Bồ-tát thượng nhân đồng ngồi, thân phải đứng cao bằng tòa kia. Những vị Bồ-tát đã được thần thông liền tự biến hình cao bốn muôn hai ngàn do-tuần, lên ngồi trên tòa sư tử. Các vị Bồ-tát mới phát tâm và các vị đại đệ tử của Phật đều không thể lên tòa được.</p>
+<p class="viet">Lúc đó ông Duy-ma-cật nói với ngài Xá-lợi-phất:</p>
+<p class="viet">- Mời Ngài lên ngồi tòa sư tử.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Này cư sĩ! Tòa này cao rộng, tôi không thể lên được.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thưa ngài Xá-lợi-phất, phải đảnh lễ đức Phật Tu-di Đăng Vương mới có thể ngồi được.</p>
+<p class="viet">Khi ấy những vị Bồ-tát mới phát tâm và những vị đại đệ tử Phật bèn đảnh lễ đức Phật Tu-di Đăng Vương, liền lên ngồi được tòa sư tử.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Này cư sĩ, thật là chưa từng có! Thất nhỏ như thế mà có thể dung chứa được tòa cao rộng này, như thành Tỳ-da-ly cũng không bị chướng ngại, lại thêm chợ búa thành ấp trong cõi Diêm-phù-đề, và cung điện của chư thiên, long vương, quỷ thần trong tứ thiên hạ cũng không bị ép ngặt.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thưa ngài Xá-lợi-phất! Chư Phật Bồ-tát có pháp môn giải thoát tên là Bất khả tư nghì. Nếu Bồ-tát trụ pháp môn giải thoát ấy, lấy núi Tu-di cao rộng mà nhét trong một hạt cải vẫn không có thêm bớt, núi chúa Tu-di tướng xưa vẫn như cũ mà chư thiên của Tứ thiên vương và Đao-lợi không biết không hay mình bị nhét vào trong ấy, chỉ có những người đáng độ mới thấy được núi Tu-di nhét trong hạt cải, ấy gọi là pháp môn giải thoát Bất khả tư nghì. Lại dùng nước trong bốn biển cả dồn vào một lỗ chân lông mà không nhiễu loạn các loài thủy tộc cá, trạnh, giải, đà... mà biển cả kia, tướng xưa vẫn như cũ, các loài rồng, quỷ thần, a-tu-la... không hay không biết mình bị vào trong lỗ chân lông, đối với chúng sanh này cũng không bị nhiễu loạn.</p>
+<p class="viet">Lại nữa Xá-lợi-phất! Bồ-tát trụ pháp môn giải thoát Bất khả tư nghì, nắm lấy tam thiên đại thiên thế giới như ông thợ gốm cầm hòn đất trong bàn tay mặt ném ra xa ngoài thế giới nhiều như cát sông Hằng rồi đặt trở về chỗ cũ, mà chúng sanh ở trong đó không hay không biết mình đã dời đổi, đều khiến những người đó không nghĩ rằng mình có đi qua lại, mà tướng xưa của thế giới này cũng vẫn như cũ.</p>
+<p class="viet">Lại nữa Xá-lợi-phất, hoặc có chúng sanh ưa sống lâu ở đời mà có thể độ được, Bồ-tát liền kéo dài bảy ngày ra làm một kiếp, khiến cho những chúng sanh kia cho rằng mình sống một kiếp. Hoặc có chúng sanh không ưa sống lâu ở đời mà có thể độ được, Bồ-tát liền rút ngắn một kiếp làm bảy ngày, khiến chúng sanh kia cho là bảy ngày.</p>
+<p class="viet">Lại nữa ngài Xá-lợi-phất, Bồ-tát trụ trong pháp giải thoát Bất khả tư nghì, đem việc trang nghiêm tất cả các cõi Phật hợp lại thành một nước, để chỉ bày cho chúng sanh. Lại Bồ-tát đem chúng sanh trong các cõi Phật để trên bàn tay phải, bay đến khắp mười phương chỉ bày cho tất cả mà không dời khỏi chỗ cũ. Lại Xá-lợi-phất, những phẩm vật của chúng sanh trong mười phương cúng dường chư Phật, Bồ-tát nơi một lỗ chân lông đều khiến được thấy. Lại nữa mười phương cõi nước tất cả mặt trời, mặt trăng, sao... nơi một lỗ chân lông đều khiến cho thấy hết.</p>
+<p class="viet">Lại Xá-lợi-phất, tất cả các gió ở trong mười phương thế giới, Bồ-tát thảy đều có thể hút hết vào trong miệng mà thân không tổn hại, các cây cối bên ngoài cũng không bị gãy đổ. Lại mười phương thế giới khi kiếp hỏa tận, Bồ-tát đem tất cả lửa để vào trong bụng, lửa vẫn cháy như cũ mà không bị tổn hại. Lại ở phương dưới qua hằng hà sa số thế giới của chư Phật, lấy một cõi Phật đưa lên phương trên qua hằng hà sa số thế giới, giống như là cầm cây kim nhọn ghim vào lá táo mà không bị tổn hại.</p>
+<p class="viet">Lại Xá-lợi-phất, những vị Bồ-tát trụ pháp giải thoát Bất khả tư nghì, hay dùng thần thông hiện làm thân Phật, hoặc hiện thân Bích-chi Phật hoặc hiện thân Thanh văn, hoặc hiện thân Đế-thích hoặc hiện thân Phạm vương, hoặc hiện thân Thế chủ hoặc hiện thân Chuyển luân thánh vương. Lại tất cả các thứ tiếng trong mười phương thế giới, âm thanh bậc trung thượng hạ đều có thể biến thành tiếng của Phật, để diễn nói lý Vô thường, Khổ, Không, Vô ngã. Và mười phương chư Phật đang nói những pháp gì ở trong đó, đều khiến được nghe khắp. Này ngài Xá-lợi-phất, nay tôi lược nói năng lực của pháp môn giải thoát Bất khả tư nghì của Bồ-tát, nếu rộng nói cùng kiếp cũng không thể hết.</p>
+<p class="viet">Khi ấy ngài Đại Ca-diếp nghe nói pháp môn giải thoát Bất khả tư nghì của Bồ-tát, ngài tán thán việc chưa từng có, mới bảo ngài Xá-lợi-phất rằng:</p>
+<p class="viet">- Ví như có người ở trước người mù hiện bày các thứ hình sắc, người mù kia không thể thấy. Cũng lại như thế, tất cả Thanh văn nghe pháp môn giải thoát Bất khả tư nghì này không thể hiểu rõ. Người trí nghe pháp này, ai mà chẳng phát tâm Vô thượng Chánh đẳng Chánh giác? Chúng ta vì sao mất hẳn cội gốc kia, đối với Đại thừa này mình như hạt giống mục! Tất cả Thanh văn nghe pháp môn giải thoát Bất khả tư nghì này, đều nên phải khóc rống lên, âm thanh chấn động cả tam thiên đại thiên thế giới. Tất cả Bồ-tát nên rất vui mừng, đảnh thọ pháp này. Nếu có Bồ-tát tin hiểu pháp môn giải thoát Bất khả tư nghì, tất cả chúng ma không thể làm gì được.</p>
+<p class="viet">Khi ngài Đại Ca-diếp nói lời ấy rồi, ba muôn hai ngàn thiên tử đều phát tâm Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Lúc bấy giờ ông Duy-ma-cật nói với ngài Đại Ca-diếp:</p>
+<p class="viet">- Nhân giả, trong mười phương vô lượng a-tăng-kỳ thế giới, những vị làm ma vương, phần nhiều là Bồ-tát trụ pháp giải thoát Bất khả tư nghì. Các ngài dùng sức phương tiện để giáo hóa chúng sanh nên hiện làm ma vương. Lại nữa ngài Ca-diếp, mười phương vô lượng Bồ-tát, hoặc có người theo mình mà xin tay chân tai mũi, đầu mắt tủy não, máu thịt da xương, xóm làng thành ấp, vợ con tôi tớ, voi ngựa xe cộ, vàng bạc lưu ly, xa cừ mã não, san hô, hổ phách, trân châu kha bối, y phục thức ăn uống, những người xin như thế, phần nhiều là Bồ-tát trụ pháp giải thoát Bất khả tư nghì, dùng sức phương tiện đến thử, khiến người kia được kiên cố. Vì cớ sao? Bồ-tát trụ pháp giải thoát Bất khả tư nghì có sức oai đức, nên thị hiện các hạnh bức bách, chỉ bày cho chúng sanh những việc khó làm như thế. Người phàm phu hạ liệt, không có thế lực, không thể nào bức bách được Bồ-tát. Ví như voi lớn giẫm đạp, con lừa không thể chịu nổi, ấy gọi là cửa phương tiện trí tuệ trụ pháp giải thoát Bất khả tư nghì của Bồ-tát.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-1-6" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 6</div><div class="kinh-body">
 <p class="han">維摩詰所說經不思議品第六</p>
 <p class="han">爾時舍利弗見此室中無有床座，作是念：「斯諸菩薩、大弟子眾，當於何坐？」</p>
@@ -114,5 +223,6 @@ Núi Tu-di vào hạt cải mà hạt cải không lớn ra, núi không nhỏ l
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 不思議品, quyển 2, phẩm 6 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 6 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-1-6" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 6 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** MN 22 Alagaddūpama, MN 18 Madhupiṇḍika, AN 4.77 Acinteyya, DN 11 Kevaddha.

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "bồ tát hạnh", "hữu 
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 11"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-11-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 11/13 - chữ Hán 菩薩行品, con đường quanh co dẫn về thôn xóm, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,48 +20,143 @@ index: false
 
 Sau bữa cơm thơm ở [phẩm 10](/blog/duy-ma-cat-10-pham-huong-tich-phat-t475/), câu chuyện rời nhà Duy-ma-cật về lại chỗ Phật, vòng tròn của bộ kinh bắt đầu khép lại.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Mọi việc đều có thể là Phật sự
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nhập nhất thiết chư Phật pháp môn - T475 phẩm 11</div><div class="kinh-body">
-<p class="han">佛言：如是，如是！阿難！或有佛土以佛光明而作佛事，有以諸菩薩而作佛事，有以佛所化人而作佛事，有以菩提樹而作佛事，有以佛衣服、臥具而作佛事，有以飯食而作佛事，有以園林臺觀而作佛事，有以三十二相、八十隨形好而作佛事，有以佛身而作佛事，有以虛空而作佛事；眾生應以此緣得入律行。有以夢、幻、影、響、鏡中像、水中月、熱時炎如是等喻，而作佛事；有以音聲、語言、文字而作佛事；或有清淨佛土，寂寞無言、無說、無示、無識、無作、無為，而作佛事。如是，阿難！諸佛威儀進止，諸所施為，無非佛事。阿難！有此四魔、八萬四千諸煩惱門，而諸眾生為之疲勞，諸佛即以此法而作佛事，是名入一切諸佛法門。菩薩入此門者，若見一切淨好佛土，不以為喜，不貪不高；若見一切不淨佛土，不以為憂，不礙不沒</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: Như thị, như thị! A nan! Hoặc hữu Phật thổ dĩ Phật quang minh nhi tác Phật sự, hữu dĩ chư Bồ-tát nhi tác Phật sự, hữu dĩ Phật sở hóa nhân nhi tác Phật sự, hữu dĩ bồ-đề thụ nhi tác Phật sự, hữu dĩ Phật y phục, ngọa cụ nhi tác Phật sự, hữu dĩ phạn thực nhi tác Phật sự, hữu dĩ viên lâm đài quán nhi tác Phật sự, hữu dĩ tam thập nhị tướng, bát thập tùy hình hảo nhi tác Phật sự, hữu dĩ Phật thân nhi tác Phật sự, hữu dĩ hư không nhi tác Phật sự; chúng sinh ưng dĩ thử duyên đắc nhập luật hành. Hữu dĩ mộng, huyễn, ảnh, hưởng, kính trung tượng, thủy trung nguyệt, nhiệt thời viêm như thị đẳng dụ, nhi tác Phật sự; hữu dĩ âm thanh, ngữ ngôn, văn tự nhi tác Phật sự; hoặc hữu thanh tịnh Phật thổ, tịch mịch vô ngôn, vô thuyết, vô thị, vô thức, vô tác, vô vi, nhi tác Phật sự. Như thị, a nan! Chư Phật uy nghi tiến chỉ, chư sở thí vi, vô phi Phật sự. A nan! Hữu thử tứ ma, bát vạn tứ thiên chư phiền não môn, nhi chư chúng sinh vi chi bì lao, chư Phật tức dĩ thử pháp nhi tác Phật sự, thị danh nhập nhất thiết chư Phật pháp môn. Bồ-tát nhập thử môn giả, nhược kiến nhất thiết tịnh hảo Phật thổ, bất dĩ vi hỷ, bất tham bất cao; nhược kiến nhất thiết bất tịnh Phật thổ, bất dĩ vi ưu, bất ngại bất một</p>
-<p class="viet">Phật bảo: -Đúng thế! Đúng thế! Đúng thế! A Nan. Có cõi Phật hoặc dùng ánh sáng của Phật mà làm Phật sự. Hoặc nhờ các Bồ Tát mà làm Phật sự. Hoặc dùng người huyễn của Phật hóa ra mà làm Phật sự.</p>
-<p class="viet">Hoặc dùng quần áo, ngọa cụ của Phật mà làm Phật sự. Hoặc dùng cây Bồ Đề mà làm Phật sự. Hoặc dùng cơm ăn mà làm Phật sự. Hoặc dùng vườn tược, lâu đài mà làm Phật sự.</p>
-<p class="viet">Hoặc dùng ba mươi hai tướng tốt, tám mươi vẽ đẹp mà làm Phật sự. Hoặc nhờ thân Phật mà làm Phật sự. Hoặc dùng hư không mà làm Phật sự. Như thế, tùy sự nhân duyên cảm ứng của mọi chúng sanh đều được vào luật hạnh.</p>
-<p class="viet">Hoặc dùng các thí dụ như mộng huyễn, bóng vang, tượng trong gương, trăng dưới nước, dương diệm v.v... mà làm Phật sự. Hoặc có cõi Phật trong sạch tịch lặng, chẳng nói năng, chẳng khai thị, vô thức vô tác, vô vi mà làm Phật sự.</p>
-<p class="viet">Như thế, A Nan! Oai nghi và cử chỉ của chư Phật, phàm tất cả việc làm đều là Phật sự. A Nan! Vì có bốn loại ma và tám mươi bốn ngàn cửa phiền não khiến chúng sanh bị lao nhọc, nên chư Phật dùng những pháp này mà làm Phật sự.</p>
-<p class="viet">Ấy gọi là pháp môn Nhập Nhất Thiết Chư Phật. Bồ Tát nhập pháp môn này, thấy tất cả cõi Phật nghiêm tịnh chẳng cho là vui mừng, chẳng ham, chẳng khen. Thấy tất cả cõi Phật bất tịnh cũng chẳng lo buồn, chẳng ngại, chẳng chê.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 553c16-554a04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Phật kể nhiều cách "làm Phật sự": bằng ánh sáng, bằng cây Bồ-đề, bằng cơm ăn, bằng các thí dụ như mộng, huyễn, trăng dưới nước, bằng lời nói và bằng cả sự im lặng. Ý chính: bất cứ điều gì giúp chúng sanh thức tỉnh đều là pháp. Ngay cả "tám vạn bốn ngàn phiền não" cũng thành chỗ chư Phật làm Phật sự - nối lại với ý "phiền não là hạt giống Như Lai" ở phẩm 8. Vì vậy người vào pháp môn này thấy cõi đẹp không mừng, thấy cõi xấu không buồn. Trong kinh Pali, Đức Phật cũng dạy pháp qua những việc rất thường: một nắm lá simsapa (SN 56.31), một chiếc bè ([MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/)), một tấm gương soi để xét hành động (MN 61).
+### Đoạn 1
 
-## Không tận hữu vi
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Phật nói pháp ở vườn cây am-la, đất ở đó bỗng nhiên rộng lớn trang nghiêm, tất cả chúng hội đều thành sắc vàng. A-nan bạch Phật rằng:</p>
+<p class="viet">- Bạch Thế Tôn! Do nhân duyên gì mà có điềm lành này? Chỗ này bỗng nhiên rộng lớn trang nghiêm, tất cả chúng hội đều thành sắc vàng.</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">- Ấy là ông Duy-ma-cật và Văn-thù-sư-lợi cùng với đại chúng cung kính vây quanh, phát ý muốn đến, nên trước hiện điểm lành này.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Pháp môn tận, vô tận giải thoát - T475 phẩm 11</div><div class="kinh-body">
-<p class="han">佛告諸菩薩：有盡無盡解脫法門，汝等當學。何謂為盡？謂有為法。何謂無盡？謂無為法。如菩薩者，不盡有為，不住無為。何謂不盡有為？謂不離大慈，不捨大悲；深發一切智心，而不忽忘；教化眾生，終不厭倦</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Bồ-tát: Hữu tận vô tận giải thoát pháp môn, nhữ đẳng đương học. Hà vị vi tận? Vị hữu vi pháp. Hà vị vô tận? Vị vô vi pháp. Như Bồ-tát giả, bất tận hữu vi, bất trụ vô vi. Hà vị bất tận hữu vi? Vị bất ly đại từ, bất xả đại bi; thâm phát nhất thiết trí tâm, nhi bất hốt vong; giáo hóa chúng sinh, chung bất yếm quyện</p>
-<p class="viet">Phật bảo các Bồ Tát: -Có pháp môn Hữu tận, vô tận giải thoát các ngươi nên học. Sao gọi là Hữu tận? Ấy là pháp Hữu vi. Sao gọi là Vô tận? Ấy là pháp Vô vi. Bồ Tát thì chẳng tận hữu vi, chẳng trụ vô vi.</p>
-<p class="viet">Thế nào là chẳng tận hữu vi?Ấy là chẳng lìa đại từ, chẳng bỏ đại bi, thân tâm phát khởi nhất thiết trí mà chẳng tạm quên, giáo hóa chúng sanh mà chẳng nhàm chán.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 554b03-b08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Phật đang nói pháp ở vườn am-la thì đất bỗng rộng lớn trang nghiêm, cả hội thành sắc vàng. Ngài A-nan hỏi nhân duyên, Phật cho biết đó là điềm báo Duy-ma-cật và Văn-thù-sư-lợi cùng đại chúng sắp đến.
 
-"Hữu vi" là những pháp do duyên tạo tác, có sinh có diệt; "vô vi" là Niết-bàn. Bồ-tát "không tận hữu vi" nghĩa là không vội rũ bỏ thế giới của duyên sinh, nơi vẫn còn chúng sanh cần giúp: không rời đại từ, không bỏ đại bi, dạy người không mỏi. Đây không phải chấp vào hữu vi - kinh Pali dạy rõ mọi hành là vô thường, là khổ (Pháp Cú 277-279) - mà là ở lại giữa vô thường với một tâm đã thấy vô thường.
+### Đoạn 2
 
-## Không trụ vô vi
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bấy giờ ông Duy-ma-cật nói với ngài Văn-thù-sư-lợi:</p>
+<p class="viet">- Nên cùng đến gặp Phật, cho các vị Bồ-tát lễ bái cúng dường.</p>
+<p class="viet">Văn-thù-sư-lợi nói:</p>
+<p class="viet">- Lành thay, nên đi! Nay chính phải thời.</p>
+<p class="viet">Ông Duy-ma-cật liền dùng thần lực, nắm các đại chúng cùng với các tòa sư tử để trên lòng bàn tay phải, đem đến chỗ Phật. Đến nơi rồi ông để xuống đất, cúi đầu đảnh lễ dưới chân Phật, đi nhiễu bên phải Phật bảy vòng, một lòng chắp tay, đứng qua một bên. Các vị Bồ-tát liền bước xuống tòa, cúi đầu lễ chân Phật, cũng nhiễu bảy vòng rồi đứng qua một bên. Các vị đại đệ tử, Đế-thích, Phạm thiên, Tứ thiên vương v.v... cũng đều bước xuống tòa, cúi đầu đảnh lễ chân Phật rồi đứng qua một bên.</p>
+<p class="viet">Khi ấy Thế Tôn như pháp an ủi hỏi thăm các Bồ-tát rồi, bảo mỗi người ngồi lại chỗ cũ, các vị đều vâng lời dạy. Chúng đã ngồi yên, Phật bảo tôn giả Xá-lợi-phất:</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Phước và trí đi đôi - T475 phẩm 11</div><div class="kinh-body">
-<p class="han">又具福德故，不住無為；具智慧故，不盡有為。大慈悲故，不住無為；滿本願故，不盡有為。集法藥故，不住無為；隨授藥故，不盡有為。知眾生病故，不住無為；滅眾生病故，不盡有為。諸正士菩薩以修此法，不盡有為、不住無為，是名盡無盡解脫法門，汝等當學</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hựu cụ phúc đức cố, bất trụ vô vi; cụ trí tuệ cố, bất tận hữu vi. Đại từ bi cố, bất trụ vô vi; mãn bản nguyện cố, bất tận hữu vi. Tập pháp dược cố, bất trụ vô vi; tùy thụ dược cố, bất tận hữu vi. Tri chúng sinh bệnh cố, bất trụ vô vi; diệt chúng sinh bệnh cố, bất tận hữu vi. Chư chính sĩ Bồ-tát dĩ tu thử pháp, bất tận hữu vi, bất trụ vô vi, thị danh tận vô tận giải thoát pháp môn, nhữ đẳng đương học</p>
-<p class="viet">Lại nữa, vì sẵn đủ phước đức nên chẳng trụ vô vi, sẵn đủ trí huệ nên chẳng tận hữu vi. Vì đại từ đại bi nên chẳng trụ vô vi, vì thỏa mãn bản nguyện nên chẳng tận hữu vi.</p>
-<p class="viet">Vì thu tập pháp thuốc nên chẳng trụ vô vi, tùy bệnh cho thuốc nên chẳng tận hữu vi. Biết bệnh chúng sanh nên chẳng trụ vô vi, diệt bệnh chúng sanh nên chẳng tận hữu vi.</p>
-<p class="viet">Các Chánh sĩ! Bồ Tát tu theo pháp này thì chẳng tận hữu vi, chẳng trụ vô vi. Ấy gọi là pháp môn Tận, Vô Tận Giải Thoát, các ngươi nên học.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 554c15-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Duy-ma-cật rủ ngài Văn-thù cùng đến gặp Phật để các Bồ-tát lễ bái cúng dường. Ông dùng thần lực đặt cả đại chúng và các tòa sư tử trên bàn tay phải đem đến chỗ Phật. Mọi người đều đảnh lễ, nhiễu Phật bảy vòng, rồi được Thế Tôn hỏi thăm và cho ngồi lại chỗ cũ.
 
-Đoạn kết gom lại bằng những cặp song song: đủ phước đức nên không trụ vô vi, đủ trí tuệ nên không tận hữu vi; vì đại bi nên không trụ vô vi, vì bản nguyện nên không tận hữu vi; gom thuốc pháp nên không trụ vô vi, cho thuốc theo bệnh nên không tận hữu vi. Hình ảnh thầy thuốc rất gần cách Đức Phật trình bày Tứ đế: biết bệnh (Khổ), biết nguyên nhân (Tập), biết có lành bệnh (Diệt), biết thuốc (Đạo). Trước đó trong phẩm, câu "quán vô ngã mà dạy người không mỏi" cũng là một lời nhắc: thấy vô ngã không làm người tu lạnh lùng mà làm họ thôi giữ phần cho mình. Kinh Pali có hình ảnh người tu "tự hộ mình là hộ người" (SN 47.19, người nhào lộn) cùng tinh thần ấy.
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">- Ông thấy sức thần thông tự tại của vị đại sĩ Bồ-tát làm ra chăng?</p>
+<p class="viet">Tôn giả Xá-lợi-phất thưa:</p>
+<p class="viet">- Thưa vâng, con đã thấy!</p>
+<p class="viet">Phật hỏi: - Ý ông nghĩ sao?</p>
+<p class="viet">Tôn giả Xá-lợi-phất thưa:</p>
+<p class="viet">- Bạch Thế Tôn, con thấy việc làm ấy không thể nghĩ bàn, chẳng phải ý mưu tính được, chẳng phải suy đoán đo lường được.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật hỏi ngài Xá-lợi-phất có thấy sức thần thông của vị đại sĩ chăng. Ngài thưa đã thấy, và việc ấy không thể nghĩ bàn, không thể mưu tính hay suy lường được.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Lúc ấy tôn giả A-nan bạch Phật rằng:</p>
+<p class="viet">- Bạch Thế Tôn, mùi hương nay được ngửi, từ trước chưa có, ấy là mùi hương gì?</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">- Ấy là mùi hương từ lỗ chân lông của các vị Bồ-tát kia.</p>
+<p class="viet">Bấy giờ tôn giả Xá-lợi-phất nói với A-nan:</p>
+<p class="viet">- Lỗ chân lông của chúng tôi cũng toát ra mùi hương này.</p>
+<p class="viet">Tôn giả A-nan hỏi:</p>
+<p class="viet">- Mùi hương này từ đâu đến?</p>
+<p class="viet">Tôn giả Xá-lợi-phất nói:</p>
+<p class="viet">- Đó là trưởng giả Duy-ma-cật xin cơm thừa của đức Phật từ nước Chúng Hương, đem về ăn nơi thất của ông, tất cả lỗ chân lông đều phát ra mùi hương như thế.</p>
+<p class="viet">Tôn giả A-nan hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Mùi hương này còn được bao lâu?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Đến khi nào cơm này tiêu.</p>
+<p class="viet">A-nan hỏi:</p>
+<p class="viet">- Cơm này khoảng bao lâu mới tiêu?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thế lực của cơm này đến bảy ngày, sau đó mới tiêu. Lại A-nan, nếu người Thanh văn chưa vào chánh vị, ăn cơm này, được vào chánh vị rồi sau mới tiêu. Còn người được vào chánh vị ăn cơm này, được tâm giải thoát sau đó mới tiêu. Nếu người chưa phát ý Đại thừa ăn cơm này, đến khi phát ý Đại thừa mới tiêu. Người đã phát ý Đại thừa ăn cơm này, đến khi được vô sanh pháp nhẫn sau đó mới tiêu. Người đã được vô sanh pháp nhẫn ăn cơm này, đến nhất sanh bổ xứ sau đó mới tiêu. Ví như có thuốc gọi là thượng vị, có người uống thuốc này, các độc trong thân diệt hết, sau đó mới tiêu. Cơm này cũng thế, diệt trừ tất cả các độc phiền não, sau đó mới tiêu.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài A-nan hỏi về mùi hương lạ; Phật nói đó là hương từ lỗ chân lông các Bồ-tát đã ăn cơm cõi Chúng Hương. Duy-ma-cật cho biết hương còn đến khi cơm tiêu, khoảng bảy ngày; nhưng với từng hạng người, cơm chỉ tiêu khi họ tiến thêm một bậc: Thanh văn vào chánh vị, người phát ý Đại thừa được vô sanh nhẫn. Như thuốc thượng vị, cơm này trừ hết độc phiền não rồi mới tiêu.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan bạch Phật:</p>
+<p class="viet">- Bạch Thế Tôn, thật chưa từng có vậy! Mùi hương của cơm này hay làm được Phật sự.</p>
+<p class="viet">Đức Phật bảo:</p>
+<p class="viet">- Đúng thế, đúng thế A-nan! Hoặc có cõi Phật dùng ánh sáng Phật mà làm Phật sự, có cõi dùng các vị Bồ-tát làm Phật sự, có cõi dùng những người hóa của Phật mà làm Phật sự, có cõi dùng cây bồ-đề mà làm Phật sự, có cõi dùng y phục, ngọa cụ mà làm Phật sự, có cõi dùng cơm mà làm Phật sự, có cõi dùng vườn cây đài quán mà làm Phật sự, có cõi dùng ba mươi hai tướng tốt, tám mươi vẻ đẹp mà làm Phật sự, có cõi dùng thân Phật mà làm Phật sự, có cõi dùng hư không mà làm Phật sự chúng sanh nên dùng duyên này được vào luật hạnh. Có cõi dùng mộng, huyễn, ảnh, tiếng, bóng trong gương, trăng đáy nước, sóng nắng khi trời nóng, những việc như thế mà làm Phật sự. Có cõi dùng âm thanh, ngôn ngữ, văn tự mà làm Phật sự. Hoặc có cõi Phật thanh tịnh lặng lẽ không nói không lời, không chỉ bày, không biết, không tạo tác mà làm Phật sự. Như thế A-nan, các oai nghi tới lui, các cử chỉ của chư Phật, đều là Phật sự.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài A-nan khen hương cơm làm được Phật sự; Phật xác nhận và kể: có cõi dùng ánh sáng, Bồ-tát, cây bồ-đề, y phục, cơm, hư không, hay mộng huyễn, bóng gương, trăng nước mà làm Phật sự. Có cõi dùng ngôn ngữ văn tự, có cõi thanh tịnh không nói không lời mà làm Phật sự. Mọi oai nghi tới lui của chư Phật đều là Phật sự.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Này A-nan, có bốn thứ ma, tám muôn bốn ngàn các thứ phiền não mà chúng sanh cho là nhọc nhằn, chư Phật thì dùng pháp này mà làm Phật sự, ấy gọi là pháp môn Nhập nhất thiết chư phật. Bồ-tát vào được pháp môn này, nếu thấy tất cả cõi Phật đẹp đẽ chẳng cho là mừng, chẳng tham cũng chẳng tự cao. Nếu thấy tất cả cõi Phật nhơ nhớp chẳng lấy làm buồn, chẳng ngại chẳng ẩn. Chỉ đối với chư Phật sanh tâm thanh tịnh, hoan hỷ cung kính chưa từng có vậy! Chư Phật Như Lai công đức bình đẳng, vì giáo hóa chúng sanh mà hiện cõi Phật không đồng. Này A-nan, ông thấy cõi nước chư Phật đất có hạn lượng, hư không thì không có hạn lượng. Như thế thấy sắc thân chư Phật có hạn lượng, mà trí tuệ vô ngại của chư Phật không có hạn lượng.</p>
+<p class="viet">Này A-nan, sắc thân của chư Phật, oai nghi, chủng tánh, giới, định, trí tuệ, giải thoát, giải thoát tri kiến, lực, vô sở úy, pháp bất cộng, đại từ đại bi oai nghi sở hành, và tuổi thọ của các ngài, thuyết pháp giáo hóa, thành tựu chúng sanh, cõi Phật thanh tịnh, đầy đủ pháp của chư Phật, thảy đều đồng nhau, thế nên gọi là Tam-miệu Tam-phật-đà, hay gọi Đa-đà A-già-độ, hay gọi là Phật-đà.</p>
+<p class="viet">Này A-nan, nếu ta nói rộng ba nghĩa cú này, dù trọn một kiếp tuổi thọ của ông cũng không thể nhận hết được. Dù cho chúng sanh khắp trong tam thiên đại thiên thế giới đều đa văn đệ nhất như A-nan, được niệm tổng trì, những người này dùng tuổi thọ một kiếp cũng không thể nào thọ nhận hết được. Như thế A-nan, chư Phật Vô thượng Chánh đẳng Chánh giác không có hạn lượng, trí tuệ biện tài cũng không thể nghĩ bàn.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bốn thứ ma và tám muôn bốn ngàn phiền não mà chúng sanh cho là nhọc nhằn, chư Phật dùng đó làm Phật sự; đó là pháp môn Nhập nhất thiết chư Phật. Bồ-tát vào pháp môn này thấy cõi Phật đẹp không mừng, thấy cõi nhơ không buồn, vì chư Phật công đức bình đẳng, chỉ tùy giáo hóa mà hiện cõi khác nhau. Sắc thân Phật có hạn lượng nhưng trí tuệ không hạn lượng; chư Phật đồng nhau về mọi công đức, nên ba danh hiệu ấy nói rộng một kiếp cũng không hết.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">A-nan bạch Phật:</p>
+<p class="viet">- Con từ nay về sau không dám tự cho mình là đa văn.</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">- Chớ khởi ý thối lui! Vì sao? Ta nói ông đa văn nhất trong hàng Thanh văn, chứ không phải trong hàng Bồ-tát. Hãy thôi, A-nan! Trí của hàng Thanh văn không nên so sánh với chư Bồ-tát. Tất cả biển sâu còn có thể đo lường; thiền định, trí tuệ, tổng trì, biện tài, tất cả công đức của Bồ-tát không thể lường được. A-nan, ông hãy bỏ qua việc làm của Bồ-tát. Ông Duy-ma-cật đây, một lúc hiện sức thần thông, tất cả Thanh văn Bích-chi Phật ở trong trăm ngàn kiếp, tận lực biến hóa đều không thể làm được.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài A-nan nói từ nay không dám tự cho là đa văn. Phật bảo chớ thối lui: ông đa văn nhất trong hàng Thanh văn chứ không phải trong hàng Bồ-tát. Biển sâu còn đo được, công đức Bồ-tát thì không; thần thông Duy-ma-cật hiện một lúc, Thanh văn tận lực trăm ngàn kiếp cũng không làm được.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy các vị Bồ-tát ở thế giới Chúng Hương đến, chắp tay bạch Phật:</p>
+<p class="viet">- Bạch Thế Tôn, chúng con ban đầu thấy cõi nước này, sanh tưởng hạ liệt, nay tự hối trách, buông bỏ tâm ấy. Vì cớ sao? Phương tiện chư Phật không thể nghĩ bàn. Vì độ các chúng sanh, tùy chỗ thích hợp mà có hiện ra cõi nước Phật khác. Cúi mong Thế Tôn, nguyện ban cho chúng con một ít pháp, để trở về cõi kia sẽ nhớ đức Như Lai.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Bồ-tát cõi Chúng Hương tự hối vì ban đầu thấy cõi này là hạ liệt, nay hiểu phương tiện chư Phật tùy chỗ thích hợp mà hiện cõi khác nhau. Họ xin Phật ban cho một ít pháp để mang về.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Phật bảo các vị Bồ-tát:</p>
+<p class="viet">- Có pháp môn Tận vô tận giải thoát, các ông phải học. Sao gọi là tận? Nghĩa là pháp hữu vi. Sao gọi là vô tận? Nghĩa là pháp vô vi. Như Bồ-tát chẳng tận hữu vi cũng không có trụ vô vi.</p>
+<p class="viet">Sao gọi là chẳng tận hữu vi? Nghĩa là chẳng lìa đại từ chẳng bỏ đại bi; sâu phát tâm Nhất thiết trí mà chẳng tạm quên; giáo hóa chúng sanh trọn không chán mỏi, đối với tứ nhiếp pháp thường nhớ thuận hành; hộ trì chánh pháp không tiếc thân mạng; gieo trồng các căn lành không có mỏi mệt nhàm chán. Chí thường an trụ phương tiện hồi hướng; cầu pháp không giải đãi, nói pháp không lẫn tiếc; siêng năng cúng dường chư Phật. Cho nên vào sanh tử mà không sợ sệt; đối với các vinh nhục, tâm không vui buồn; chẳng khinh người chưa học, cung kính người học như Phật; người rơi vào phiền não, khiến họ phát khởi chánh niệm; đối với cái vui xa lìa, không cho là quý; không dính mắc cái vui của mình, mừng với niềm vui của người. Ở trong các thiền định tưởng như địa ngục, ở trong sanh tử tưởng như đang xem vườn, thấy người đến cầu tưởng như bậc thầy lành, bỏ các sở hữu tưởng như đầy đủ nhất thiết trí, thấy người phá giới khởi tưởng cứu hộ, các pháp ba-la-mật tưởng như cha mẹ, pháp đạo phẩm tưởng như quyến thuộc. Phát khởi thiện căn không có ngằn mé, lấy việc nghiêm sức các cõi thanh tịnh thành tựu cõi Phật của mình, thực hành bố thí không giới hạn được đầy đủ tướng tốt, trừ tất cả việc ác được thân khẩu ý thanh tịnh. Sanh tử vô số kiếp ý vẫn mạnh mẽ, nghe công đức vô lượng của Phật chí không mệt mỏi. Dùng kiếm trí tuệ phá giặc phiền não, ra khỏi ấm giới nhập gánh vác chúng sanh, hằng khiến được giải thoát. Dùng hạnh đại tinh tấn phá dẹp các ma quân, thường cầu vô niệm được thật tướng trí tuệ; đối với pháp thế gian ít muốn biết đủ, không chán mỏi với việc cầu xuất thế, mà không bỏ pháp thế gian, không hoại pháp oai nghi mà hay tùy tục. Khởi các thần thông trí tuệ, dẫn đường chúng sanh, được niệm tổng trì, chỗ nghe không quên. Khéo phân biệt các căn, đoạn nghi cho chúng sanh; dùng nhạo thuyết biện tài, diễn nói pháp không ngại. Trong sạch mười điều thiện, thọ phước cõi người cõi trời; tu tứ vô lượng, mở đường cõi Phạm thiên. Khuyến thỉnh nói pháp, tùy hỷ tán thán điều lành, được âm thanh của Phật; thân khẩu ý lành, được oai nghi của Phật. Tu sâu các pháp lành, việc làm càng thù thắng; dùng Đại thừa giáo, thành tựu Tăng Bồ-tát; tâm không buông lung, không mất các việc lành. Hành những pháp này, ấy là Bồ-tát chẳng tận hữu vi.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật dạy pháp môn Tận vô tận giải thoát: tận là hữu vi, vô tận là vô vi; Bồ-tát chẳng tận hữu vi cũng không trụ vô vi. Chẳng tận hữu vi là không lìa đại từ đại bi, giáo hóa không mỏi, hộ pháp không tiếc thân, vào sanh tử không sợ, thấy thiền định như địa ngục, thấy sanh tử như vườn chơi, dùng kiếm trí tuệ phá giặc phiền não và không bỏ pháp thế gian.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Sao gọi là Bồ-tát không trụ vô vi? Nghĩa là tu học Không, chẳng lấy Không làm chỗ chứng; tu học vô tướng vô tác, không lấy vô tướng vô tác làm chỗ chứng; tu học vô khởi, cũng không lấy vô khởi làm chỗ chứng. Quán vô thường mà không chán gốc lành; quán thế gian khổ mà không ghét sanh tử; quán vô ngã mà dạy người không mỏi mệt; quán tịch diệt mà không hằng tịch diệt; quán xa lìa mà thân tâm tu các việc lành; quán không chỗ trở về mà quy hướng về pháp lành; quán vô sanh mà dùng các pháp sanh gánh vác tất cả; quán vô lậu mà không đoạn các hữu lậu; quán vô sở hành mà dùng pháp hành để giáo hóa chúng sanh; quán không rỗng mà không xả đại bi; quán chánh pháp vị mà không theo Tiểu thừa; quán các pháp hư vọng không bền chắc không người, không chủ không tướng, bản nguyện chưa đầy đủ mà không luống qua những phước đức, thiền định, trí tuệ. Tu các pháp như thế, ấy là Bồ-tát không trụ vô vi.</p>
+<p class="viet">Lại vì dù phước đức, không trụ vô vi; vì dù trí tuệ, chẳng tận hữu vi. Vì đại từ bi, không trụ vô vi; vì mãn bản nguyện, chẳng tận hữu vi. Vì nhóm thuốc pháp, không trụ vô vi; vì tùy trao thuốc, chẳng tận hữu vi. Vì biết bệnh chúng sanh, không trụ vô vi; vì diệt bệnh chúng sanh, chẳng tận hữu vi. Các chánh sĩ Bồ-tát dùng pháp này tu, chẳng tận hữu vi, không trụ vô vi, ấy gọi là pháp môn Tận vô tận giải thoát, các ông nên học.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Không trụ vô vi là tu học Không, vô tướng, vô tác, vô khởi mà không lấy đó làm chỗ chứng; quán vô thường mà không chán gốc lành, quán vô ngã mà dạy người không mỏi, quán không rỗng mà không bỏ đại bi. Vì đủ phước đức và đại bi nên không trụ vô vi, vì đủ trí tuệ và mãn bản nguyện nên không tận hữu vi; như biết bệnh mà cũng trao thuốc diệt bệnh chúng sanh.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy các vị Bồ-tát ở nước kia nghe nói pháp này đều rất hoan hỷ, dùng các thứ hoa đẹp đủ loại màu sắc, đủ các mùi hương, rải khắp tam thiên đại thiên thế giới, cúng dường Phật và kinh pháp này cùng với các vị Bồ-tát, rồi cúi đầu đảnh lễ dưới chân Phật, tán thán chưa từng có!</p>
+<p class="viet">- Đức Phật Thích-ca-mâu-ni mới có thể ở nơi đây khéo hành phương tiện.</p>
+<p class="viet">Nói rồi, bỗng dưng biến mất, trở về nước kia.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Các Bồ-tát cõi Chúng Hương hoan hỷ rải hoa hương khắp tam thiên đại thiên thế giới cúng dường Phật, kinh pháp và các Bồ-tát. Họ tán thán Phật Thích-ca-mâu-ni khéo hành phương tiện nơi cõi này, rồi biến mất trở về nước mình.
 
 ## Ý nghĩa
 
@@ -73,7 +168,65 @@ Phật kể nhiều cách "làm Phật sự": bằng ánh sáng, bằng cây B�
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 11 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 11: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Phật nói pháp ở vườn cây am-la, đất ở đó bỗng nhiên rộng lớn trang nghiêm, tất cả chúng hội đều thành sắc vàng. A-nan bạch Phật rằng:</p>
+<p class="viet">- Bạch Thế Tôn! Do nhân duyên gì mà có điềm lành này? Chỗ này bỗng nhiên rộng lớn trang nghiêm, tất cả chúng hội đều thành sắc vàng.</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">- Ấy là ông Duy-ma-cật và Văn-thù-sư-lợi cùng với đại chúng cung kính vây quanh, phát ý muốn đến, nên trước hiện điểm lành này.</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật nói với ngài Văn-thù-sư-lợi:</p>
+<p class="viet">- Nên cùng đến gặp Phật, cho các vị Bồ-tát lễ bái cúng dường.</p>
+<p class="viet">Văn-thù-sư-lợi nói:</p>
+<p class="viet">- Lành thay, nên đi! Nay chính phải thời.</p>
+<p class="viet">Ông Duy-ma-cật liền dùng thần lực, nắm các đại chúng cùng với các tòa sư tử để trên lòng bàn tay phải, đem đến chỗ Phật. Đến nơi rồi ông để xuống đất, cúi đầu đảnh lễ dưới chân Phật, đi nhiễu bên phải Phật bảy vòng, một lòng chắp tay, đứng qua một bên. Các vị Bồ-tát liền bước xuống tòa, cúi đầu lễ chân Phật, cũng nhiễu bảy vòng rồi đứng qua một bên. Các vị đại đệ tử, Đế-thích, Phạm thiên, Tứ thiên vương v.v... cũng đều bước xuống tòa, cúi đầu đảnh lễ chân Phật rồi đứng qua một bên.</p>
+<p class="viet">Khi ấy Thế Tôn như pháp an ủi hỏi thăm các Bồ-tát rồi, bảo mỗi người ngồi lại chỗ cũ, các vị đều vâng lời dạy. Chúng đã ngồi yên, Phật bảo tôn giả Xá-lợi-phất:</p>
+<p class="viet">- Ông thấy sức thần thông tự tại của vị đại sĩ Bồ-tát làm ra chăng?</p>
+<p class="viet">Tôn giả Xá-lợi-phất thưa:</p>
+<p class="viet">- Thưa vâng, con đã thấy!</p>
+<p class="viet">Phật hỏi: - Ý ông nghĩ sao?</p>
+<p class="viet">Tôn giả Xá-lợi-phất thưa:</p>
+<p class="viet">- Bạch Thế Tôn, con thấy việc làm ấy không thể nghĩ bàn, chẳng phải ý mưu tính được, chẳng phải suy đoán đo lường được.</p>
+<p class="viet">Lúc ấy tôn giả A-nan bạch Phật rằng:</p>
+<p class="viet">- Bạch Thế Tôn, mùi hương nay được ngửi, từ trước chưa có, ấy là mùi hương gì?</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">- Ấy là mùi hương từ lỗ chân lông của các vị Bồ-tát kia.</p>
+<p class="viet">Bấy giờ tôn giả Xá-lợi-phất nói với A-nan:</p>
+<p class="viet">- Lỗ chân lông của chúng tôi cũng toát ra mùi hương này.</p>
+<p class="viet">Tôn giả A-nan hỏi:</p>
+<p class="viet">- Mùi hương này từ đâu đến?</p>
+<p class="viet">Tôn giả Xá-lợi-phất nói:</p>
+<p class="viet">- Đó là trưởng giả Duy-ma-cật xin cơm thừa của đức Phật từ nước Chúng Hương, đem về ăn nơi thất của ông, tất cả lỗ chân lông đều phát ra mùi hương như thế.</p>
+<p class="viet">Tôn giả A-nan hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Mùi hương này còn được bao lâu?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Đến khi nào cơm này tiêu.</p>
+<p class="viet">A-nan hỏi:</p>
+<p class="viet">- Cơm này khoảng bao lâu mới tiêu?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Thế lực của cơm này đến bảy ngày, sau đó mới tiêu. Lại A-nan, nếu người Thanh văn chưa vào chánh vị, ăn cơm này, được vào chánh vị rồi sau mới tiêu. Còn người được vào chánh vị ăn cơm này, được tâm giải thoát sau đó mới tiêu. Nếu người chưa phát ý Đại thừa ăn cơm này, đến khi phát ý Đại thừa mới tiêu. Người đã phát ý Đại thừa ăn cơm này, đến khi được vô sanh pháp nhẫn sau đó mới tiêu. Người đã được vô sanh pháp nhẫn ăn cơm này, đến nhất sanh bổ xứ sau đó mới tiêu. Ví như có thuốc gọi là thượng vị, có người uống thuốc này, các độc trong thân diệt hết, sau đó mới tiêu. Cơm này cũng thế, diệt trừ tất cả các độc phiền não, sau đó mới tiêu.</p>
+<p class="viet">Tôn giả A-nan bạch Phật:</p>
+<p class="viet">- Bạch Thế Tôn, thật chưa từng có vậy! Mùi hương của cơm này hay làm được Phật sự.</p>
+<p class="viet">Đức Phật bảo:</p>
+<p class="viet">- Đúng thế, đúng thế A-nan! Hoặc có cõi Phật dùng ánh sáng Phật mà làm Phật sự, có cõi dùng các vị Bồ-tát làm Phật sự, có cõi dùng những người hóa của Phật mà làm Phật sự, có cõi dùng cây bồ-đề mà làm Phật sự, có cõi dùng y phục, ngọa cụ mà làm Phật sự, có cõi dùng cơm mà làm Phật sự, có cõi dùng vườn cây đài quán mà làm Phật sự, có cõi dùng ba mươi hai tướng tốt, tám mươi vẻ đẹp mà làm Phật sự, có cõi dùng thân Phật mà làm Phật sự, có cõi dùng hư không mà làm Phật sự chúng sanh nên dùng duyên này được vào luật hạnh. Có cõi dùng mộng, huyễn, ảnh, tiếng, bóng trong gương, trăng đáy nước, sóng nắng khi trời nóng, những việc như thế mà làm Phật sự. Có cõi dùng âm thanh, ngôn ngữ, văn tự mà làm Phật sự. Hoặc có cõi Phật thanh tịnh lặng lẽ không nói không lời, không chỉ bày, không biết, không tạo tác mà làm Phật sự. Như thế A-nan, các oai nghi tới lui, các cử chỉ của chư Phật, đều là Phật sự.</p>
+<p class="viet">Này A-nan, có bốn thứ ma, tám muôn bốn ngàn các thứ phiền não mà chúng sanh cho là nhọc nhằn, chư Phật thì dùng pháp này mà làm Phật sự, ấy gọi là pháp môn Nhập nhất thiết chư phật. Bồ-tát vào được pháp môn này, nếu thấy tất cả cõi Phật đẹp đẽ chẳng cho là mừng, chẳng tham cũng chẳng tự cao. Nếu thấy tất cả cõi Phật nhơ nhớp chẳng lấy làm buồn, chẳng ngại chẳng ẩn. Chỉ đối với chư Phật sanh tâm thanh tịnh, hoan hỷ cung kính chưa từng có vậy! Chư Phật Như Lai công đức bình đẳng, vì giáo hóa chúng sanh mà hiện cõi Phật không đồng. Này A-nan, ông thấy cõi nước chư Phật đất có hạn lượng, hư không thì không có hạn lượng. Như thế thấy sắc thân chư Phật có hạn lượng, mà trí tuệ vô ngại của chư Phật không có hạn lượng.</p>
+<p class="viet">Này A-nan, sắc thân của chư Phật, oai nghi, chủng tánh, giới, định, trí tuệ, giải thoát, giải thoát tri kiến, lực, vô sở úy, pháp bất cộng, đại từ đại bi oai nghi sở hành, và tuổi thọ của các ngài, thuyết pháp giáo hóa, thành tựu chúng sanh, cõi Phật thanh tịnh, đầy đủ pháp của chư Phật, thảy đều đồng nhau, thế nên gọi là Tam-miệu Tam-phật-đà, hay gọi Đa-đà A-già-độ, hay gọi là Phật-đà.</p>
+<p class="viet">Này A-nan, nếu ta nói rộng ba nghĩa cú này, dù trọn một kiếp tuổi thọ của ông cũng không thể nhận hết được. Dù cho chúng sanh khắp trong tam thiên đại thiên thế giới đều đa văn đệ nhất như A-nan, được niệm tổng trì, những người này dùng tuổi thọ một kiếp cũng không thể nào thọ nhận hết được. Như thế A-nan, chư Phật Vô thượng Chánh đẳng Chánh giác không có hạn lượng, trí tuệ biện tài cũng không thể nghĩ bàn.</p>
+<p class="viet">A-nan bạch Phật:</p>
+<p class="viet">- Con từ nay về sau không dám tự cho mình là đa văn.</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">- Chớ khởi ý thối lui! Vì sao? Ta nói ông đa văn nhất trong hàng Thanh văn, chứ không phải trong hàng Bồ-tát. Hãy thôi, A-nan! Trí của hàng Thanh văn không nên so sánh với chư Bồ-tát. Tất cả biển sâu còn có thể đo lường; thiền định, trí tuệ, tổng trì, biện tài, tất cả công đức của Bồ-tát không thể lường được. A-nan, ông hãy bỏ qua việc làm của Bồ-tát. Ông Duy-ma-cật đây, một lúc hiện sức thần thông, tất cả Thanh văn Bích-chi Phật ở trong trăm ngàn kiếp, tận lực biến hóa đều không thể làm được.</p>
+<p class="viet">Khi ấy các vị Bồ-tát ở thế giới Chúng Hương đến, chắp tay bạch Phật:</p>
+<p class="viet">- Bạch Thế Tôn, chúng con ban đầu thấy cõi nước này, sanh tưởng hạ liệt, nay tự hối trách, buông bỏ tâm ấy. Vì cớ sao? Phương tiện chư Phật không thể nghĩ bàn. Vì độ các chúng sanh, tùy chỗ thích hợp mà có hiện ra cõi nước Phật khác. Cúi mong Thế Tôn, nguyện ban cho chúng con một ít pháp, để trở về cõi kia sẽ nhớ đức Như Lai.</p>
+<p class="viet">Phật bảo các vị Bồ-tát:</p>
+<p class="viet">- Có pháp môn Tận vô tận giải thoát, các ông phải học. Sao gọi là tận? Nghĩa là pháp hữu vi. Sao gọi là vô tận? Nghĩa là pháp vô vi. Như Bồ-tát chẳng tận hữu vi cũng không có trụ vô vi.</p>
+<p class="viet">Sao gọi là chẳng tận hữu vi? Nghĩa là chẳng lìa đại từ chẳng bỏ đại bi; sâu phát tâm Nhất thiết trí mà chẳng tạm quên; giáo hóa chúng sanh trọn không chán mỏi, đối với tứ nhiếp pháp thường nhớ thuận hành; hộ trì chánh pháp không tiếc thân mạng; gieo trồng các căn lành không có mỏi mệt nhàm chán. Chí thường an trụ phương tiện hồi hướng; cầu pháp không giải đãi, nói pháp không lẫn tiếc; siêng năng cúng dường chư Phật. Cho nên vào sanh tử mà không sợ sệt; đối với các vinh nhục, tâm không vui buồn; chẳng khinh người chưa học, cung kính người học như Phật; người rơi vào phiền não, khiến họ phát khởi chánh niệm; đối với cái vui xa lìa, không cho là quý; không dính mắc cái vui của mình, mừng với niềm vui của người. Ở trong các thiền định tưởng như địa ngục, ở trong sanh tử tưởng như đang xem vườn, thấy người đến cầu tưởng như bậc thầy lành, bỏ các sở hữu tưởng như đầy đủ nhất thiết trí, thấy người phá giới khởi tưởng cứu hộ, các pháp ba-la-mật tưởng như cha mẹ, pháp đạo phẩm tưởng như quyến thuộc. Phát khởi thiện căn không có ngằn mé, lấy việc nghiêm sức các cõi thanh tịnh thành tựu cõi Phật của mình, thực hành bố thí không giới hạn được đầy đủ tướng tốt, trừ tất cả việc ác được thân khẩu ý thanh tịnh. Sanh tử vô số kiếp ý vẫn mạnh mẽ, nghe công đức vô lượng của Phật chí không mệt mỏi. Dùng kiếm trí tuệ phá giặc phiền não, ra khỏi ấm giới nhập gánh vác chúng sanh, hằng khiến được giải thoát. Dùng hạnh đại tinh tấn phá dẹp các ma quân, thường cầu vô niệm được thật tướng trí tuệ; đối với pháp thế gian ít muốn biết đủ, không chán mỏi với việc cầu xuất thế, mà không bỏ pháp thế gian, không hoại pháp oai nghi mà hay tùy tục. Khởi các thần thông trí tuệ, dẫn đường chúng sanh, được niệm tổng trì, chỗ nghe không quên. Khéo phân biệt các căn, đoạn nghi cho chúng sanh; dùng nhạo thuyết biện tài, diễn nói pháp không ngại. Trong sạch mười điều thiện, thọ phước cõi người cõi trời; tu tứ vô lượng, mở đường cõi Phạm thiên. Khuyến thỉnh nói pháp, tùy hỷ tán thán điều lành, được âm thanh của Phật; thân khẩu ý lành, được oai nghi của Phật. Tu sâu các pháp lành, việc làm càng thù thắng; dùng Đại thừa giáo, thành tựu Tăng Bồ-tát; tâm không buông lung, không mất các việc lành. Hành những pháp này, ấy là Bồ-tát chẳng tận hữu vi.</p>
+<p class="viet">Sao gọi là Bồ-tát không trụ vô vi? Nghĩa là tu học Không, chẳng lấy Không làm chỗ chứng; tu học vô tướng vô tác, không lấy vô tướng vô tác làm chỗ chứng; tu học vô khởi, cũng không lấy vô khởi làm chỗ chứng. Quán vô thường mà không chán gốc lành; quán thế gian khổ mà không ghét sanh tử; quán vô ngã mà dạy người không mỏi mệt; quán tịch diệt mà không hằng tịch diệt; quán xa lìa mà thân tâm tu các việc lành; quán không chỗ trở về mà quy hướng về pháp lành; quán vô sanh mà dùng các pháp sanh gánh vác tất cả; quán vô lậu mà không đoạn các hữu lậu; quán vô sở hành mà dùng pháp hành để giáo hóa chúng sanh; quán không rỗng mà không xả đại bi; quán chánh pháp vị mà không theo Tiểu thừa; quán các pháp hư vọng không bền chắc không người, không chủ không tướng, bản nguyện chưa đầy đủ mà không luống qua những phước đức, thiền định, trí tuệ. Tu các pháp như thế, ấy là Bồ-tát không trụ vô vi.</p>
+<p class="viet">Lại vì dù phước đức, không trụ vô vi; vì dù trí tuệ, chẳng tận hữu vi. Vì đại từ bi, không trụ vô vi; vì mãn bản nguyện, chẳng tận hữu vi. Vì nhóm thuốc pháp, không trụ vô vi; vì tùy trao thuốc, chẳng tận hữu vi. Vì biết bệnh chúng sanh, không trụ vô vi; vì diệt bệnh chúng sanh, chẳng tận hữu vi. Các chánh sĩ Bồ-tát dùng pháp này tu, chẳng tận hữu vi, không trụ vô vi, ấy gọi là pháp môn Tận vô tận giải thoát, các ông nên học.</p>
+<p class="viet">Khi ấy các vị Bồ-tát ở nước kia nghe nói pháp này đều rất hoan hỷ, dùng các thứ hoa đẹp đủ loại màu sắc, đủ các mùi hương, rải khắp tam thiên đại thiên thế giới, cúng dường Phật và kinh pháp này cùng với các vị Bồ-tát, rồi cúi đầu đảnh lễ dưới chân Phật, tán thán chưa từng có!</p>
+<p class="viet">- Đức Phật Thích-ca-mâu-ni mới có thể ở nơi đây khéo hành phương tiện.</p>
+<p class="viet">Nói rồi, bỗng dưng biến mất, trở về nước kia.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 11</div><div class="kinh-body">
 <p class="han">維摩詰所說經菩薩行品第十一</p>
 <p class="han">是時佛說法於菴羅樹園，其地忽然廣博嚴事，一切眾會皆作金色。阿難白佛言：「世尊！以何因緣，有此瑞應？是處忽然廣博嚴事，一切眾會皆作金色。」</p>
@@ -139,5 +292,6 @@ Phật kể nhiều cách "làm Phật sự": bằng ánh sáng, bằng cây B�
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 菩薩行品, quyển 3, phẩm 11 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 11 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 11 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** SN 56.31 Siṃsapā, MN 22 Alagaddūpama, MN 61 Ambalaṭṭhikārāhulovāda, Pháp Cú 277-279, SN 47.19 Sedaka.

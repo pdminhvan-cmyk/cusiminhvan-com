@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "phật quốc", "tịnh đ
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 1"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-01-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 1/13 - chữ Hán 佛國品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,61 +20,184 @@ index: false
 
 Đức Phật ở vườn Am-la (Ambapālivana) gần thành Tỳ-da-ly (Vesālī), có đông đủ Tỳ-kheo và Bồ-tát. Năm trăm thanh niên con nhà trưởng giả, dẫn đầu là Bảo Tích (Bửu Tích), mang lọng báu đến cúng dường rồi hỏi Phật về hạnh làm cho cõi Phật thanh tịnh. Nhân vật chính của kinh, cư sĩ Duy-ma-cật, chưa xuất hiện trong phẩm này; nhưng phẩm này đặt nền cho cả bộ kinh: tu tập diễn ra ngay giữa chúng sanh và ngay trong tâm.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Chúng sanh là cõi Phật của Bồ-tát
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Cõi Phật không xây giữa hư không - T475 phẩm 1</div><div class="kinh-body">
-<p class="han">寶積！眾生之類是菩薩佛土。所以者何？菩薩隨所化眾生而取佛土，隨所調伏眾生而取佛土，隨諸眾生應以何國入佛智慧而取佛土，隨諸眾生應以何國起菩薩根而取佛土。所以者何？菩薩取於淨國，皆為饒益諸眾生故。譬如有人，欲於空地造立宮室，隨意無礙；若於虛空，終不能成！菩薩如是，為成就眾生故，願取佛國，願取佛國者，非於空也。寶積！當知：直心是菩薩淨土——菩薩成佛時，不諂眾生來生其國；</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bảo tích! Chúng sinh chi loại thị Bồ-tát Phật thổ. Sở dĩ giả hà? Bồ-tát tùy sở hóa chúng sinh nhi thủ Phật thổ, tùy sở điều phục chúng sinh nhi thủ Phật thổ, tùy chư chúng sinh ưng dĩ hà quốc nhập Phật trí tuệ nhi thủ Phật thổ, tùy chư chúng sinh ưng dĩ hà quốc khởi Bồ-tát căn nhi thủ Phật thổ. Sở dĩ giả hà? Bồ-tát thủ ư tịnh quốc, giai vi nhiêu ích chư chúng sinh cố. Thí như hữu nhân, dục ư không địa tạo lập cung thất, tùy ý vô ngại; nhược ư hư không, chung bất năng thành! Bồ-tát như thị, vi thành tựu chúng sinh cố, nguyện thủ Phật quốc, nguyện thủ Phật quốc giả, phi ư không dã. Bảo tích! Đương tri: Trực tâm thị Bồ-tát tịnh thổ: Bồ-tát thành Phật thời, bất siểm chúng sinh lai sinh kỳ quốc;</p>
-<p class="viet">Phật bảo Bửu Tích: Tất cả chúng sanh là cõi Phật của Bồ Tát. Tại sao? Bồ Tát tùy sự giáo hóa chúng sanh mà nhận lấy cõi Phật, tùy sự điều phục chúng sanh mà nhận lấy cõi Phật, tùy chúng sanh nên theo quốc độ nào vào trí huệ của Phật mà nhận lấy cõi Phật, tùy chúng sanh nên theo quốc độ nào phát khởi căn tánh Bồ Tát mà nhận lấy cõi Phật.</p>
-<p class="viet">Tại sao? Bồ Tát nhận lấy cõi Phật trong sạch đều vì muốn xây dựng nhà cửa nơi khoảng đất trống thì tùy ý vô ngại, nếu xây dựng giữa hư không trọn chẳng thể được.</p>
-<p class="viet">Bồ Tát cũng thế, vì thành tựu chúng sanh, nên nguyện nhận lấy cõi Phật nơi hư không vậy. Bửu Tích nên biết: TRỰC TÂM là tịnh độ của Bồ Tát, khi Bồ Tát thành Phật, những chúng sanh chẳng xiểm khúc đến sanh quốc độ đó.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 538a21-b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, Từ Ân Thiền Đường 1991)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Câu đầu tiên rất đáng dừng lại: "Tất cả chúng sanh là cõi Phật của Bồ-tát." Cõi Phật không phải mảnh đất trống chờ người tới ở, mà được "xây" bằng chính việc giáo hóa, điều phục và làm lợi ích cho chúng sanh. Ví dụ của kinh rất rõ: muốn dựng nhà phải dựng trên đất, dựng giữa hư không thì không được. Tịnh độ tách rời con người cụ thể là thứ không có nền. Điều này gần với lời Phật dạy trong kinh Pali: người tu "vì lợi ích cho số đông, vì an lạc cho số đông, vì lòng thương tưởng cho đời" (lời sai các vị Tỳ-kheo đi hoằng pháp, Mahāvagga, Vinaya I.21; SN 4.5).
+### Đoạn 1
 
-## Tâm tịnh thì cõi Phật tịnh
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tôi nghe như vầy: Một hôm Phật ở thành Tỳ-da-ly, vườn cây am-la, cùng với chúng đại Tỳ-kheo tám ngàn người chung hội, Bồ-tát có ba muôn hai ngàn vị là những bậc có tiếng tăm, đại trí bản hạnh thảy đều thành tựu. Do oai thần của chư Phật mà dựng lập nên, là thành để hộ pháp và thọ trì chánh pháp. Các vị Bồ-tát đó hay rống tiếng rống sư tử, danh tiếng đồn đãi khắp mười phương. Các ngài làm bạn không đợi chúng thỉnh, đến để an ủi họ. Và nối tiếp Tam bảo, hay khiến không đoạn dứt. Hàng phục các ma quái và chế ngự chúng ngoại đạo.</p>
+<p class="viet">Các ngài đều đã thanh tịnh, hằng lìa triền cái. Tâm thường an trụ trong vô ngại giải thoát. Nào là niệm, định, tổng trì, biện tài không dứt. Nào là bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ và sức phương tiện thảy đều đầy đủ, đều không sở đắc, không khởi pháp nhẫn.</p>
+<p class="viet">Đã hay tùy thuận chuyển bánh xe bất thối. Khéo hiểu pháp tướng, biết được căn cơ của chúng sanh. Che chở các đại chúng được vô sở úy, dùng công đức trí tuệ để tu tâm, lấy tướng hảo để trang nghiêm sắc thân làm đệ nhất, xả bỏ hết các đồ trang sức ở thế gian.</p>
+<p class="viet">Danh tiếng của các ngài cao xa, vượt cả núi Tu-di. Lòng tin vững chắc như kim cương. Pháp bảo này soi khắp như mưa nước cam lồ. Ở trong chúng nói pháp vi diệu đệ nhất. Các ngài thâm nhập được lý duyên khởi và đoạn các tà kiến, không dính mắc hai bên có không và không còn những tập khí thừa. Diễn pháp không sợ, như sư tử rống, những lời của các ngài giảng nói ra như tiếng sấm vang, không có lượng và đã quá hạn lượng.</p>
+<p class="viet">Nhóm họp các pháp bảo, như hải đạo sư, thấu suốt nghĩa thâm diệu của các pháp. Khéo biết chỗ qua lại và tâm sở hành của chúng sanh. Gần bậc Phật vô đẳng đẳng, tự tại tuệ, thập lực, tứ vô sở úy, thập bát bất cộng. Các vị Bồ-tát này đã đóng cửa tất cả các đường ác mà sanh trong ngũ thú để hiện thân kia.</p>
+<p class="viet">Các ngài là vua thầy thuốc, khéo trị lành bệnh cho chúng sanh, hợp với bệnh cho thuốc, khiến đều được lành bệnh. Các ngài vô lượng công đức thảy đều thành tựu, vô lượng cõi Phật thảy đều trang nghiêm thanh tịnh. Ai thấy hay nghe được các ngài đều có lợi ích. Những việc làm của các ngài đều không luống uổng. Như thế tất cả công đức thảy đều đầy đủ.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Từ trực tâm đến tâm tịnh - T475 phẩm 1</div><div class="kinh-body">
-<p class="han">如是，寶積！菩薩隨其直心，則能發行；隨其發行，則得深心；隨其深心，則意調伏；隨意調伏，則如說行；隨如說行，則能迴向；隨其迴向，則有方便；隨其方便，則成就眾生；隨成就眾生，則佛土淨；隨佛土淨，則說法淨；隨說法淨，則智慧淨；隨智慧淨，則其心淨；隨其心淨，則一切功德淨。是故，寶積！若菩薩欲得淨土，當淨其心；隨其心淨，則佛土淨。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, bảo tích! Bồ-tát tùy kỳ trực tâm, tắc năng phát hành; tùy kỳ phát hành, tắc đắc thâm tâm; tùy kỳ thâm tâm, tắc ý điều phục; tùy ý điều phục, tắc như thuyết hành; tùy như thuyết hành, tắc năng hồi hướng; tùy kỳ hồi hướng, tắc hữu phương tiện; tùy kỳ phương tiện, tắc thành tựu chúng sinh; tùy thành tựu chúng sinh, tắc Phật thổ tịnh; tùy Phật thổ tịnh, tắc thuyết pháp tịnh; tùy thuyết pháp tịnh, tắc trí tuệ tịnh; tùy trí tuệ tịnh, tắc kỳ tâm tịnh; tùy kỳ tâm tịnh, tắc nhất thiết công đức tịnh. Thị cố, bảo tích! Nhược Bồ-tát dục đắc tịnh thổ, đương tịnh kỳ tâm; tùy kỳ tâm tịnh, tắc Phật thổ tịnh.</p>
-<p class="viet">đều đến sanh quốc độ đó. Như thế Bửu Tích! Bồ Tát tùy theo TRỰC TÂM mà khởi hạnh, tùy theo sự khởi hạnh thì được THÂM TÂM, tùy sự thâm tâm thì ý được điều phục, tùy sự điều phục thì được nói và hành như một, tùy sự nói hành như một thì hay hồi hướng, tùy sự hồi hướng thì có phương tiện, tùy sự phương tiện được thành tựu chúng sanh, tùy sự thành tựu chúng sanh thì cõi Phật trong sạch, tùy cõi Phật trong sạch thì thuyết pháp trong sạch, tùy sự thuyết pháp trong sạch thì trí huệ trong sạch, tùy sự trí huệ trong sạch thì tâm họ trong sạch, tùy tâm trong sạch thì tất cả công đức trong sạch.</p>
-<p class="viet">Cho nên Bửu Tích! Nếu Bồ Tát muốn đắc tịnh độ, nên tịnh tâm họ, tùy nơi tâm tịnh thì Phật độ tịnh.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 538b26-c05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Kinh mở đầu: Phật ở vườn am-la thành Tỳ-da-ly cùng tám ngàn Tỳ-kheo và ba muôn hai ngàn Bồ-tát. Các Bồ-tát được tả là bậc hộ trì chánh pháp, làm bạn với chúng sanh không đợi thỉnh, đủ sáu độ và phương tiện, thâm nhập duyên khởi, không kẹt hai bên có không. Các ngài như vua thầy thuốc, tùy bệnh cho thuốc, ai thấy nghe cũng được lợi ích.
 
-Đoạn này là một chuỗi nhân quả, đọc như một lộ trình tu: trực tâm (lòng ngay thẳng, <span class="han">直心</span>) → phát khởi hành động → thâm tâm → ý được điều phục → nói và làm như một → hồi hướng → phương tiện → thành tựu chúng sanh → cõi Phật tịnh → thuyết pháp tịnh → trí tuệ tịnh → tâm tịnh. Cách xâu chuỗi "cái này có thì cái kia có" là lối trình bày duyên khởi quen thuộc trong kinh Pali, giống chuỗi "giới không hối hận → hân hoan → hỷ → khinh an → lạc → định → thấy biết như thật" của AN 10.1-2. Câu kết "tùy nơi tâm tịnh thì Phật độ tịnh" vì vậy không phải lời hứa về một cõi đẹp đẽ sau khi chết, mà là chỗ khởi đầu của mọi thanh tịnh: Kinh Pháp Cú mở đầu bằng "Ý dẫn đầu các pháp" (Dhp 1-2), và [MN 19](/blog/mn19-kinh-song-tam-dvedhavitakka/) dạy rằng điều gì ta thường suy tư thì tâm nghiêng về điều ấy.
+### Đoạn 2
 
-## Mặt trời không lỗi, người mù không thấy
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tên của các ngài là Bồ-tát Đẳng Quán, Bồ-tát Bất Đẳng Quán, Bồ-tát Đẳng Bất Đẳng Quán, Bồ-tát Định Tự Tại Vương, Bồ-tát Pháp Tự Tại Vương, Bồ-tát Pháp Tướng, Bồ-tát Quang Tướng, Bồ-tát Quang Nghiêm, Bồ-tát Đại Nghiêm, Bồ-tát Bảo Tích, Bồ-tát Biện Tích, Bồ-tát Bảo Thủ, Bồ-tát Bảo Ân Thủ, Bồ-tát Thường Cử Thủ, Bồ-tát Thường Hạ Thủ, Bồ-tát Thường Thảm, Bồ-tát Hỷ Căn, Bồ-tát Hỷ Vương, Bồ-tát Biện Âm, Bồ-tát Hư Không Tạng, Bồ-tát Chấp Bảo Cự, Bồ-tát Bảo Dũng, Bồ-tát Bảo Kiến, Bồ-tát Đế Võng, Bồ-tát Minh Võng, Bồ-tát Vô Duyên Quán, Bồ-tát Huệ Tích, Bồ-tát Bảo Thắng, Bồ-tát Thiên Vương, Bồ-tát Hoại Quỷ, Bồ-tát Điện Đức, Bồ-tát Tự Tại Vương, Bồ-tát Công Đức Tướng Nghiêm, Bồ-tát Sư Tử Hống, Bồ-tát Lôi Âm, Bồ-tát Sơn Tướng Kích Âm, Bồ-tát Hương Tượng, Bồ-tát Bạch Hương Tượng, Bồ-tát Thường Tinh Tấn, Bồ-tát Bất Hưu Tức, Bồ-tát Diệu Sanh, Bồ-tát Hoa Nghiêm, Bồ-tát Quán Thế Âm, Bồ-tát Đắc Đại Thế, Bồ-tát Phạm Võng, Bồ-tát Bảo Trượng, Bồ-tát Vô Thắng, Bồ-tát Nghiêm Độ, Bồ-tát Kim Kế, Bồ-tát Châu Kế, Bố-tát Di-lặc, Bồ-tát Văn-thù-sư-lợi Pháp Vương Tử... Như thế ba muôn hai ngàn vị.</p>
+<p class="viet">Lại có muôn vị Phạm thiên, Phạm thiên vương, Thi Khí... từ ở tứ thiên hạ khác đến chỗ Phật để nghe pháp. Lại có một muôn hai ngàn thiên đế cũng từ ở tứ thiên hạ khác đến, ngồi ở trong hội. Cùng những vị chư thiên đại oai lực, long thần, dạ-xoa, càn-thát-bà, a-tu-la, ca-lâu-la, khẩn-na-la, ma-hầu-la-già... thảy đến ngồi trong hội. Những vị Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di đều đến ngồi ở trong hội.</p>
+<p class="viet">Bấy giờ Phật cùng vô lượng trăm ngàn chúng cung kính vây quanh mà vì họ nói pháp, ví như núi chúa Tu-di hiển hiện trong biển cả, ngài ngồi yên trên tòa báu sư tử che trùm khắp cả đại chúng.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Xá-lợi-phất nghi cõi này bất tịnh - T475 phẩm 1</div><div class="kinh-body">
-<p class="han">爾時舍利弗承佛威神作是念：若菩薩心淨，則佛土淨者，我世尊本為菩薩時，意豈不淨，而是佛土不淨若此？佛知其念，即告之言：於意云何？日月豈不淨耶，而盲者不見？對曰：不也，世尊！是盲者過，非日月咎。舍利弗！眾生罪故，不見如來佛土嚴淨，非如來咎；舍利弗！我此土淨，而汝不見。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Xá-lợi-phất thừa Phật uy thần tác thị niệm: Nhược Bồ-tát tâm tịnh, tắc Phật thổ tịnh giả, ngã Thế Tôn bản vi Bồ-tát thời, ý khởi bất tịnh, nhi thị Phật thổ bất tịnh nhược thử? Phật tri kỳ niệm, tức cáo chi ngôn: Ư ý vân hà? Nhật nguyệt khởi bất tịnh da, nhi manh giả bất kiến? Đối viết: Phất dã, Thế Tôn! Thị manh giả quá, phi nhật nguyệt cữu. Xá-lợi-phất! Chúng sinh tội cố, bất kiến Như Lai Phật thổ nghiêm tịnh, phi Như Lai cữu; Xá-lợi-phất! Ngã thử thổ tịnh, nhi nhữ bất kiến.</p>
-<p class="viet">Bấy giờ Xá Lợi Phất thừa oai thần của Phật mà nghĩ rằng: Nếu Bồ Tát tâm tịnh thì Phật độ tịnhế. Vậy Thế Tôn khi còn làm Bồ Tát, tâm ý bất tịnh sao, mà Phật độ bất tịnh như thế!</p>
-<p class="viet">Phật biết Xá Lợi Phất nghĩ vậy liền bảo rằng: Ý ngươi thế nào? Nhật nguyệt bất tịnh ư mà kẻ mù chẳng thấy? Bạch Thế Tôn! Ấy là lỗi của người mù, chẳng phải lỗi của nhật nguyệt.</p>
-<p class="viet">Xá Lợi Phất! Vì chúng sanh có tội chướng nên chẳng thấy quốc độ nghiêm tịnh của Như Lai, chứ chẳng phải lỗi của Như Lai. Xá Lợi Phất! Tịnh độ ta đây mà ngươi chẳng thấy.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 538c06-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Kinh nêu danh hiệu các Bồ-tát, trong đó có Quán Thế Âm, Đắc Đại Thế, Di-lặc và Văn-thù-sư-lợi. Phạm thiên, thiên đế, tám bộ chúng và bốn chúng cũng đến dự hội. Phật ngồi trên tòa sư tử nói pháp, như núi Tu-di hiện giữa biển cả.
 
-Tôn giả Xá-lợi-phất nêu thắc mắc mà ai cũng có thể có: nếu tâm tịnh thì cõi tịnh, sao thế giới của Phật Thích-ca vẫn đầy gò nổng, gai góc? Phật dùng ví dụ mặt trời và người mù: cái thấy bị giới hạn bởi tâm người thấy. Cùng một hoàn cảnh, người tham sân nhìn ra chỗ thiếu thốn và thù địch; người tâm lắng thì thấy cơ hội tu tập. Kinh Pali có cách nói tương tự: thế giới được "đo" ngay trong tấm thân dài một sải có tưởng và tâm này (SN 2.26 Rohitassa), và [MN 18](/blog/mn18-kinh-mat-hoan-madhupindika/) chỉ ra cách tưởng, tầm và hý luận dựng nên thế giới mà ta tưởng là khách quan.
+### Đoạn 3
 
-## Cõi này vẫn thường tịnh
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ở thành Tỳ-da-ly có ông trưởng giả tên là Bảo Tích, cùng với năm trăm trưởng giả đều mang lọng bảy báu đến chỗ Phật, đầu mặt lễ chân Phật, mỗi vị lấy lọng của mình dâng lên cúng dường Phật. Phật dùng oai lực khiến cho các lọng báu hợp lại thành một cái, che khắp cả tam thiên đại thiên thế giới, mà những tướng của thế giới rộng lớn này thảy đều hiện ở trong đó. Lại có các núi Tu-di, núi Vân, núi Tuyết, núi Mục-chân-lân-đà, núi Ma-ha Mục-chân-lân-đà, núi Hương, núi Bảo, núi Kim, núi Hắc, núi Thiết Vi, núi Đại Thiết Vi, biển cả sông ngòi, các dòng suối và mặt trời mặt trăng, tinh tú, thiên cung, long cung, cung của các vị tôn thần ở tam thiên đại thiên thế giới này, thảy đều hiện trong cái lọng báu ấy. Lại chư Phật ở mười phương, chư Phật đang nói pháp, cũng đều hiện ở trong lọng báu ấy.</p>
+<p class="viet">Khi ấy tất cả đại chúng xem thấy thần lực của Phật liền tán thán là điều chưa từng có, đều chắp tay lễ Phật, chiêm ngưỡng dung nhan của Phật, mắt không hề rời. Bấy giờ trưởng giả Bảo Tích liền ở trước Phật làm bài tụng để tán thán:</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Phật nhấn ngón chân xuống đất - T475 phẩm 1</div><div class="kinh-body">
-<p class="han">於是佛以足指按地，即時三千大千世界，若干百千珍寶嚴飾，譬如寶莊嚴佛無量功德寶莊嚴土，一切大眾歎未曾有，而皆自見坐寶蓮華。佛告舍利弗：汝且觀是佛土嚴淨？舍利弗言：唯然，世尊！本所不見，本所不聞，今佛國土嚴淨悉現。佛語舍利弗：我佛國土常淨若此，為欲度斯下劣人故，示是眾惡不淨土耳！譬如諸天，共寶器食，隨其福德，飯色有異。如是，舍利弗！若人心淨，便見此土功德莊嚴。當佛現此國土嚴淨之時，寶積所將五百長者子皆得無生法忍，八萬四千人皆發阿耨多羅三藐三菩提心。佛攝神足，於是世界還復如故；求聲聞乘三萬二千天及人，知有為法皆悉無常，遠塵離垢，得法眼淨；八千比丘，不受諸法，漏盡意解。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị Phật dĩ túc chỉ án địa, tức thời tam thiên đại thiên thế giới, nhược can bách thiên trân bảo nghiêm sức, thí như bảo trang nghiêm Phật vô lượng công đức bảo trang nghiêm thổ, nhất thiết đại chúng thán vị tằng hữu, nhi giai tự kiến tọa bảo liên hoa. Phật cáo Xá-lợi-phất: Nhữ thả quán thị Phật thổ nghiêm tịnh? Xá-lợi-phất ngôn: Duy nhiên, Thế Tôn! Bản sở bất kiến, bản sở bất văn, kim Phật quốc thổ nghiêm tịnh tất hiện. Phật ngữ Xá-lợi-phất: Ngã Phật quốc thổ thường tịnh nhược thử, vi dục độ tư hạ liệt nhân cố, thị thị chúng ác bất tịnh thổ nhĩ! Thí như chư thiên, cộng bảo khí thực, tùy kỳ phúc đức, phạn sắc hữu dị. Như thị, Xá-lợi-phất! Nhược nhân tâm tịnh, tiện kiến thử thổ công đức trang nghiêm. Đương Phật hiện thử quốc thổ nghiêm tịnh chi thời, bảo tích sở tương ngũ bách trường giả tử giai đắc vô sinh pháp nhẫn, bát vạn tứ thiên nhân giai phát A-nậu-đa-la Tam-miệu Tam-bồ-đề tâm. Phật nhiếp thần túc, ư thị thế giới hoàn phục như cố; cầu Thanh văn thừa tam vạn nhị thiên thiên cập nhân, tri hữu vi pháp giai tất vô thường, viễn trần ly cấu, đắc pháp nhãn tịnh; bát thiên Tỳ-kheo, bất thọ chư pháp, lậu tận ý giải.</p>
-<p class="viet">Lúc đó, Phật dùng ngón chân nhấn xuống đất, tức thì Tam Thiên Đại Thiên Thế Giới liền hiện ra vô lượng thất bửu trang nghiêm, cũng như cõi vô lượng công đức bửu trang nghiêm của Phật Bửu Trang Nghiêm.</p>
-<p class="viet">Tất cả đại chúng tán thán việc chưa từng có và đều thấy mình ngồi trên bửu liên hoa.</p>
-<p class="viet">Phật bảo Xá Lợi Phất: Ngươi hãy xem cõi Phật này nghiêm tịnh chăng? Xá Lợi Phất bạch Thế Tôn: Vâng ạ! Con xưa nay vốn chẳng thấy chẳng nghe, nay cõi Phật đều hiện rõ trang nghiêm thanh tịnh.</p>
-<p class="viet">Phật bảo Xá Lợi Phất: Cõi Phật ta thường thanh tịnh như thế! Nhưng vì muốn độ người thấp kém, nên thị hiện cõi đầy nhơ nhớp xấu xa bất tịnh đó thôi. Ví như chư thiên ăn cơm chung trong một bửu bát, mà tùy theo phước đức của họ thấy cơm có khác.</p>
-<p class="viet">Cũng thế, Xá Lợi Phất! Nếu người tâm tịnh bèn thấy cõi này công đức trang nghiêm. Khi Phật hiện ra cõi này nghiêm tịnh, năm trăm vị trưởng giả đều đắc Vô Sanh Pháp Nhẫn, tám mươi bốn ngàn người Đều phát tâm Vô Thượng Chánh Đẳng Chánh Giác.</p>
-<p class="viet">Phật thu nhiếp thần túc, thì thế giới trở lại như cũ, ba mươi hai ngàn chư thiên và người biết pháp hữu vi đều là vô thường, xa lìa trần cấu, được pháp nhãn tịnh, tám ngàn Tỳ kheo chẳng còn chấp thọ các pháp, kiết lậu đã hết, tâm ý được mở mang.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 538c20-539a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Trưởng giả Bảo Tích cùng năm trăm trưởng giả dâng lọng bảy báu. Phật dùng oai lực hợp các lọng thành một, che khắp tam thiên đại thiên thế giới, trong đó hiện đủ núi sông, cung điện và chư Phật mười phương đang nói pháp. Đại chúng khen việc chưa từng có, Bảo Tích liền làm bài tụng tán thán.
 
-Cảnh Phật nhấn ngón chân xuống đất và cả cõi hiện ra trang nghiêm là ngôn ngữ biểu tượng của kinh Đại Thừa, không cần đọc như một màn ảo thuật. Ý chính nằm ở ví dụ chư thiên cùng ăn trong một bát báu mà mỗi vị thấy màu cơm khác nhau "tùy theo phước đức": cùng một thực tại, tâm khác thì thấy khác. Kết quả của pháp hội cũng đáng chú ý: người cầu Thanh văn thì "biết pháp hữu vi đều là vô thường... được pháp nhãn tịnh" - đúng với công thức chứng sơ quả trong kinh Pali, "phàm cái gì sanh khởi đều phải diệt" (SN 56.11). Kinh Đại Thừa không phủ nhận con đường ấy, mà mở rộng thêm chiều kích của hạnh Bồ-tát.
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Mắt Phật đẹp như hoa sen xanh,<br>Tâm tịnh vượt qua các thiền định;<br>Tịnh nghiệp lâu đời chẳng kể xiết,<br>Dùng tịch dẫn chúng nên cúi lạy.</p>
+<p class="viet">Đã thấy Đại thánh dùng thần biến,<br>Khắp hiện mười phương vô lượng cõi;<br>Trong đấy chư Phật diễn nói pháp,<br>Nơi đây tất cả đều thấy nghe.</p>
+<p class="viet">Pháp lực của Phật vượt quần sanh,<br>Thường dùng pháp tài thí tất cả;<br>Hay khéo phân biệt tướng các pháp,<br>Nơi nghĩa đệ nhất mà không động;</p>
+<p class="viet">Đối với các pháp được tự tại,<br>Nên con cúi đầu lễ Pháp vương.<br>Nói pháp chẳng có cũng chẳng không,<br>Do nhân duyên nên các pháp sanh;</p>
+<p class="viet">Vô ngã, vô tạo, vô thọ giả,<br>Mà nghiệp thiện ác cũng không mất.<br>Trước sức hàng ma nơi Phật thọ,<br>Được cam lồ diệt, thành đạo giác;</p>
+<p class="viet">Đã không tâm ý không thọ hành,<br>Mà đều hàng phục các ngoại đạo.<br>Ba phen chuyển pháp cõi đại thiên,<br>Pháp ấy xưa nay thường thanh tịnh;</p>
+<p class="viet">Trời người đắc đạo đó là chứng,<br>Tam bảo bấy giờ hiện thế gian.<br>Dùng pháp mẫu này độ chúng sanh,<br>Thọ rồi không lui, thường vắng lặng;</p>
+<p class="viet">Khỏi già bệnh chết đấng Y vương,<br>Lạy ngôi Pháp hải đức không lường.<br>Khen chê chẳng động như Tu-di,<br>Lòng từ chan rải kẻ lành dữ;</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bài tụng khen mắt Phật như sen xanh, tâm tịnh vượt các thiền định, và thần biến khiến đại chúng thấy chư Phật mười phương. Bảo Tích tán thán pháp Phật nói: chẳng có chẳng không, các pháp do nhân duyên sanh, vô ngã mà nghiệp thiện ác không mất. Phật hàng ma, thành đạo, ba lần chuyển pháp luân, là bậc Y vương cứu khỏi già bệnh chết.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tâm hạnh bình đẳng như hư không,<br>Nghe đấng Nhân bảo, ai chẳng kính.<br>Nay dâng Thế Tôn lọng nhỏ này,<br>Cõi tam thiên con hiện trong đó;</p>
+<p class="viet">Thiên cung, long, thần... đều nương ở,<br>Càn-thát-bà cùng với dạ-xoa;<br>Mọi vật trong đời đều thấy rõ,<br>Phật thương hiện ra biến hóa này;</p>
+<p class="viet">Thấy việc hy hữu chúng khen Phật,<br>Con nay lễ đấng Tam giới tôn.<br>Đại thánh Pháp vương chúng quy ngưỡng,<br>Tâm tịnh quán Phật thảy vui vẻ;</p>
+<p class="viet">Đều thấy Thế Tôn ở trước mình,<br>Đây là thần lực pháp bất cộng.<br>Phật dùng một tiếng diễn nói pháp,<br>Chúng sanh tùy loại, thảy được hiểu;</p>
+<p class="viet">Đều bảo Thế Tôn đồng tiếng mình,<br>Đây là thần lực pháp bất cộng.<br>Phật dùng một tiếng diễn nói pháp,<br>Chúng sanh chỗ hiểu tùy mỗi hạng;</p>
+<p class="viet">Khắp được thọ hành đều lợi ích,<br>Đây là thần lực pháp bất cộng.<br>Phật dùng một tiếng diễn nói pháp,<br>Hoặc có sợ hãi, hoặc vui mừng;</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật khen chê không động như núi Tu-di, tâm bình đẳng như hư không. Bảo Tích nhắc chiếc lọng nhỏ đã hiện cả tam thiên thế giới, rồi tán thán pháp bất cộng: Phật dùng một âm nói pháp mà chúng sanh tùy loại đều hiểu, đều thấy Phật như ở trước mình.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Hoặc sanh nhàm lìa hoặc dứt nghi,<br>Đây là thần lực pháp bất cộng.<br>Kính lễ thập lực đại tinh tấn,<br>Kính lễ bậc được vô sở úy;</p>
+<p class="viet">Kính lễ bậc trụ Pháp bất công,<br>Kính lễ tất cả Đại đạo sư;<br>Kính lễ hay đoạn các kiết phược,<br>Kính lễ bậc đã đến bờ kia;</p>
+<p class="viet">Kính lễ hay độ các thế gian,<br>Kính lễ hằng lìa đường sanh tử.<br>Thảy biết chúng sanh tướng qua lại,<br>Khéo nơi các pháp được giải thoát;</p>
+<p class="viet">Không chấp thế gian như hoa sen,<br>Thường khéo vào nơi hạnh không tịch;<br>Đạt các pháp tướng không quái ngại,<br>Lễ đấng không nương tợ hư không.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Một âm ấy khiến người sợ hãi, người vui mừng, người nhàm lìa, người dứt nghi. Bài tụng kết bằng những lời kính lễ Phật: bậc đủ thập lực, vô sở úy, đoạn kiết phược, đến bờ kia, không chấp thế gian như hoa sen, không nương tựa như hư không.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ông trưởng giả Bảo Tích nói kệ này rồi bạch Phật rằng:</p>
+<p class="viet">- Bạch Thế Tôn! Năm trăm ông trưởng giả này đều đã phát tâm Vô thượng Chánh đẳng Chánh giác, mong được nghe cõi Phật thanh tịnh. Cúi mong Thế Tôn nói hạnh của các vị Bồ-tát ở cõi Phật thanh tịnh.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">- Lành thay! Bảo Tích, mới hay vì chư Bồ-tát mà hỏi hạnh của Như Lai ở cõi tịnh. Lắng nghe, lắng nghe! Hãy khéo suy nghĩ, tôi sẽ vì ông nói.</p>
+<p class="viet">Khi ấy Bảo Tích và năm trăm ông trưởng giả vâng lời Phật dạy lắng nghe. Phật bảo:</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Bảo Tích thưa năm trăm trưởng giả đã phát tâm Vô thượng Chánh đẳng Chánh giác, xin Phật nói hạnh của Bồ-tát ở cõi Phật thanh tịnh. Phật khen và bảo lắng nghe.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">- Bảo Tích, những loài chúng sanh là cõi Phật của Bồ-tát. Vì cớ sao? Bồ-tát tùy chỗ hóa độ chúng sanh mà nhận lấy cõi Phật, tùy chỗ điều phục chúng sanh mà nhận lấy cõi Phật, tùy chúng sanh ưng theo quốc độ nào vào được trí tuệ Phật mà nhận lấy cõi Phật, tùy chúng sanh ưng theo quốc độ nào phát khởi căn tánh Bồ-tát mà nhận lấy cõi Phật. Vì cớ sao? Bồ-tát nhận lấy cõi tịnh độ, đều vì lợi ích cho chúng sanh. Ví như có người muốn nơi chỗ đất trống xây dựng nhà cửa lâu đài, tùy ý không trở ngại. Nếu ở trong hư không thì trọn không thể xây dựng được. Bồ-tát cũng như thế, vì thành tựu chúng sanh nên nguyện nhận lấy cõi Phật, nguyện nhận lấy cõi Phật chẳng phải là nguyện suông.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật dạy: chúng sanh là cõi Phật của Bồ-tát. Bồ-tát tùy chỗ hóa độ, điều phục chúng sanh mà nhận lấy cõi Phật, như xây nhà phải trên đất chứ không xây giữa hư không được. Nguyện nhận cõi Phật là vì thành tựu chúng sanh, không phải nguyện suông.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bảo Tích nên biết! Trực tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh không dua nịnh được sanh về cõi nước kia.</p>
+<p class="viet">Thâm tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nào đầy đủ công đức mới được sanh về cõi nước kia.</p>
+<p class="viet">Bồ-đề tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nào phát tâm Đại thừa sẽ được sanh vào cõi nước đó.</p>
+<p class="viet">Bố thí là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh hay xả bỏ tất cả được sanh về cõi nước kia.</p>
+<p class="viet">Trì giới là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nào thực hành mười điều thiện, hạnh nguyện đầy đủ, sẽ được sanh về cõi nước kia.</p>
+<p class="viet">Nhẫn nhục là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh trang nghiêm ba mươi hai tướng tốt sẽ sanh về cõi nước kia.</p>
+<p class="viet">Tinh tấn là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, tất cả những chúng sanh siêng năng tinh tấn đầy đủ công đức thì sanh về cõi nước kia.</p>
+<p class="viet">Thiền định là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nhiếp tâm không loạn thì được sanh về cõi nước kia.</p>
+<p class="viet">Trí tuệ là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, tất cả những chúng sanh chánh định thì được sanh về cõi nước kia.</p>
+<p class="viet">Tứ vô lượng tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh thành tựu từ bi hỷ xả sẽ được sanh về cõi nước kia.</p>
+<p class="viet">Tứ nhiếp pháp là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, chúng sanh được nhiếp phục giải thoát sẽ sanh về cõi nước kia.</p>
+<p class="viet">Phương tiện là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, chúng sanh đối tất cả pháp khéo phương tiện không ngăn ngại thì được sanh về cõi nước kia.</p>
+<p class="viet">Ba mươi bảy phẩm trợ đạo là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh được niệm xứ, chánh cần, thần túc, căn lực, giác chi, bát chánh đạo, được sanh về cõi kia.</p>
+<p class="viet">Hồi hướng tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật được tất cả công đức đầy đủ ở cõi Phật.</p>
+<p class="viet">Nói trừ tám nạn ấy là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, cõi nước không có ba đường ác và tám nạn.</p>
+<p class="viet">Tự giữ giới hạnh chẳng có chê bai khuyết điểm của người khác, ấy là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật thì cõi nước không có danh từ phạm giới.</p>
+<p class="viet">Thập thiện là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật thì những chúng sanh mạng không bị chết yểu, giàu có, Phạm hạnh, nói ra những lời chân thật, thường nói lời nhỏ nhẹ, quyến thuộc không chia lìa, khéo điều hòa các sự thưa kiện, nói ra đều lợi ích cho người, không tật đố, không nóng giận, được chánh kiến sẽ được sanh về cõi nước kia.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật kể từng hạnh làm thành tịnh độ: trực tâm, thâm tâm, Bồ-đề tâm, sáu ba-la-mật, tứ vô lượng tâm, tứ nhiếp pháp, phương tiện, ba mươi bảy phẩm trợ đạo, hồi hướng, thập thiện. Mỗi hạnh đều tương ứng với chúng sanh sẽ sanh về cõi ấy khi Bồ-tát thành Phật, như tu trực tâm thì chúng sanh không dua nịnh sanh về.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Như thế Bảo Tích, Bồ-tát tùy tâm ngay thẳng kia thì hay phát hạnh. Tùy phát hạnh đó liền được thâm tâm. Tùy thâm tâm kia ắt ý được điều phục. Tùy tâm ý điều phục ắt là được việc làm như lời nói. Khi lời nói việc làm đi đôi, mới hay hồi hướng. Tùy hồi hướng đó mà tiến tới phương tiện. Tùy phương tiện ắt thành tựu chúng sanh. Tùy thành tựu chúng sanh ắt được cõi Phật thanh tịnh. Tùy cõi Phật thanh tịnh ắt nói pháp được thanh tịnh. Tùy nói pháp thanh tịnh đó thì trí tuệ thanh tịnh. Tùy trí tuệ thanh tịnh, tâm được thanh tịnh. Tùy tâm thanh tịnh ắt tất cả công đức được thanh tịnh.</p>
+<p class="viet">Thế nên Bảo Tích, nếu Bồ-tát muốn được cõi tịnh độ phải tịnh tâm kia. Tùy tâm kia tịnh thì cõi Phật tịnh.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Từ tâm ngay thẳng mà phát hạnh, được thâm tâm, ý điều phục, lời nói việc làm đi đôi, hồi hướng, phương tiện, thành tựu chúng sanh, rồi cõi Phật thanh tịnh, nói pháp, trí tuệ và tâm đều thanh tịnh. Kết luận: muốn được tịnh độ phải tịnh tâm mình, tâm tịnh thì cõi Phật tịnh.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Xá-lợi-phất nương nơi oai thần của Phật, khởi nghĩ thế này: “Nếu tâm của Bồ-tát thanh tịnh thì cõi nước thanh tịnh, đức Thế Tôn của ta ngày xưa khi làm Bồ-tát, ý đâu chẳng thanh tịnh, mà cõi Phật này bất tịnh như thế ấy?”</p>
+<p class="viet">Phật biết ý nghĩ của ngài Xá-lợi-phất, liền bảo ngài rằng:</p>
+<p class="viet">- Ý ông nghĩ sao, mặt trời mặt trăng há chẳng sáng ư, mà người mù không thể thấy?</p>
+<p class="viet">Ngài Xá-lợi-phất thưa:</p>
+<p class="viet">- Bạch Thế Tôn, không phải vậy. Lỗi là tại người mù, chứ không phải lỗi tại mặt trời mặt trăng.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">- Xá-lợi-phất! Vì chúng sanh tội chướng không thấy được cõi Phật trang nghiêm thanh tịnh của Như Lai, chẳng phải lỗi của Như Lai. Này Xá-lợi-phất, cõi nước này của ta thanh tịnh mà ông không thấy.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Xá-lợi-phất nghi: nếu tâm tịnh thì cõi tịnh, sao cõi của Thế Tôn lại bất tịnh. Phật hỏi mặt trời mặt trăng có sáng không mà người mù chẳng thấy; lỗi ở người mù. Cũng vậy, chúng sanh vì tội chướng nên không thấy cõi Phật thanh tịnh.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi đó Phạm vương Loa Kế nói với ngài Xá-lợi-phất:</p>
+<p class="viet">- Chớ khởi nghĩ cõi Phật này là không thanh tịnh. Vì cớ sao? Tôi thấy cõi Phật thanh tịnh của đức Thích-ca-mâu-ni ví như là cung của vua trời Tự Tại vậy.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Tôi thấy cõi này gò nổng hầm hố, gai góc cát sỏi, đất đá núi non, nhơ nhớp dẫy đầy.</p>
+<p class="viet">Phạm vương Loa Kế mới nói:</p>
+<p class="viet">- Tâm nhân giả có cao thấp, không nương nơi trí tuệ Phật, cho nên thấy cõi này ô uế như vậy. Thưa ngài Xá-lợi-phất, Bồ-tát đối với tất cả chúng sanh thảy đều bình đẳng, thâm tâm thanh tịnh nương nơi trí tuệ Phật, hay thấy cõi Phật thanh tịnh.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phạm vương Loa Kế nói mình thấy cõi Phật Thích-ca thanh tịnh như cung trời Tự Tại, còn ngài Xá-lợi-phất thấy gò nổng, gai góc, nhơ nhớp. Phạm vương giải thích: vì tâm còn cao thấp, không nương trí tuệ Phật nên thấy ô uế; tâm bình đẳng, thâm tâm thanh tịnh thì thấy cõi Phật thanh tịnh.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Bấy giờ Phật dùng ngón chân ấn xuống đất, liền khi đó tam thiên đại thiên thế giới, bao nhiêu trăm ngàn trân bảo trang sức, ví như là cõi nước Vô Lượng Công Đức Bảo Trang Nghiêm của đức Phật Bảo Trang Nghiêm. Tất cả đại chúng khen ngợi việc chưa từng có và đều tự thấy đang ngồi trên tòa sen báu. Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Ông hãy xem, cõi nước Phật trang nghiêm thanh tịnh chăng?</p>
+<p class="viet">Ngài Xá-lợi phất thưa:</p>
+<p class="viet">- Thưa vâng, Bạch Thế Tôn! Từ trước đến giờ con chưa từng thấy, chưa từng nghe, nay cõi nước Phật đều hiện rõ trang nghiêm thanh tịnh.</p>
+<p class="viet">Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Cõi nước của ta thường thanh tịnh như thế, nhưng vì muốn độ những kẻ căn cơ hạ liệt, nên thị hiện ra cõi đầy nhơ nhớp xấu xa bất tịnh đó thôi. Ví như chư thiên cùng một bát báu đựng thức ăn, tùy phước đức của những người kia mà sắc cơm trong bát có sai khác. Như thế Xá-lợi-phất, nếu người tâm tịnh sẽ thấy cõi này công đức trang nghiêm.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật ấn ngón chân xuống đất, tam thiên đại thiên thế giới hiện trang nghiêm như cõi Phật Bảo Trang Nghiêm, đại chúng tự thấy ngồi trên tòa sen báu. Phật dạy cõi của Ngài thường thanh tịnh như vậy, chỉ thị hiện bất tịnh để độ người căn cơ thấp, như chư thiên cùng ăn một bát mà màu cơm khác nhau tùy phước đức.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Ngay khi đức Phật hiện cõi nước trang nghiêm thanh tịnh này, năm trăm trưởng giả do ngài Bảo Tích dẫn theo đều được Vô sanh pháp nhẫn, tám muôn bốn ngàn người đều phát tâm Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Phật nhiếp thần túc, khi ấy thế giới trở lại như cũ. Ba muôn hai ngàn chư thiên và những người cầu Thanh văn thừa, đều biết pháp hữu vi thảy đều vô thường, xa lìa trần cấu, được pháp nhãn tịnh. Tám ngàn Tỳ-kheo không thọ các pháp, lậu tận ý giải.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi cõi tịnh hiện, năm trăm trưởng giả được Vô sanh pháp nhẫn, tám muôn bốn ngàn người phát tâm Bồ-đề. Phật thu thần lực, thế giới trở lại như cũ; ba muôn hai ngàn chư thiên và người cầu Thanh văn biết pháp hữu vi vô thường, được pháp nhãn tịnh, tám ngàn Tỳ-kheo lậu tận ý giải.
 
 ## Ý nghĩa
 
@@ -87,7 +210,85 @@ Cảnh Phật nhấn ngón chân xuống đất và cả cõi hiện ra trang ng
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 1 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 1: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Tôi nghe như vầy: Một hôm Phật ở thành Tỳ-da-ly, vườn cây am-la, cùng với chúng đại Tỳ-kheo tám ngàn người chung hội, Bồ-tát có ba muôn hai ngàn vị là những bậc có tiếng tăm, đại trí bản hạnh thảy đều thành tựu. Do oai thần của chư Phật mà dựng lập nên, là thành để hộ pháp và thọ trì chánh pháp. Các vị Bồ-tát đó hay rống tiếng rống sư tử, danh tiếng đồn đãi khắp mười phương. Các ngài làm bạn không đợi chúng thỉnh, đến để an ủi họ. Và nối tiếp Tam bảo, hay khiến không đoạn dứt. Hàng phục các ma quái và chế ngự chúng ngoại đạo.</p>
+<p class="viet">Các ngài đều đã thanh tịnh, hằng lìa triền cái. Tâm thường an trụ trong vô ngại giải thoát. Nào là niệm, định, tổng trì, biện tài không dứt. Nào là bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ và sức phương tiện thảy đều đầy đủ, đều không sở đắc, không khởi pháp nhẫn.</p>
+<p class="viet">Đã hay tùy thuận chuyển bánh xe bất thối. Khéo hiểu pháp tướng, biết được căn cơ của chúng sanh. Che chở các đại chúng được vô sở úy, dùng công đức trí tuệ để tu tâm, lấy tướng hảo để trang nghiêm sắc thân làm đệ nhất, xả bỏ hết các đồ trang sức ở thế gian.</p>
+<p class="viet">Danh tiếng của các ngài cao xa, vượt cả núi Tu-di. Lòng tin vững chắc như kim cương. Pháp bảo này soi khắp như mưa nước cam lồ. Ở trong chúng nói pháp vi diệu đệ nhất. Các ngài thâm nhập được lý duyên khởi và đoạn các tà kiến, không dính mắc hai bên có không và không còn những tập khí thừa. Diễn pháp không sợ, như sư tử rống, những lời của các ngài giảng nói ra như tiếng sấm vang, không có lượng và đã quá hạn lượng.</p>
+<p class="viet">Nhóm họp các pháp bảo, như hải đạo sư, thấu suốt nghĩa thâm diệu của các pháp. Khéo biết chỗ qua lại và tâm sở hành của chúng sanh. Gần bậc Phật vô đẳng đẳng, tự tại tuệ, thập lực, tứ vô sở úy, thập bát bất cộng. Các vị Bồ-tát này đã đóng cửa tất cả các đường ác mà sanh trong ngũ thú để hiện thân kia.</p>
+<p class="viet">Các ngài là vua thầy thuốc, khéo trị lành bệnh cho chúng sanh, hợp với bệnh cho thuốc, khiến đều được lành bệnh. Các ngài vô lượng công đức thảy đều thành tựu, vô lượng cõi Phật thảy đều trang nghiêm thanh tịnh. Ai thấy hay nghe được các ngài đều có lợi ích. Những việc làm của các ngài đều không luống uổng. Như thế tất cả công đức thảy đều đầy đủ.</p>
+<p class="viet">Tên của các ngài là Bồ-tát Đẳng Quán, Bồ-tát Bất Đẳng Quán, Bồ-tát Đẳng Bất Đẳng Quán, Bồ-tát Định Tự Tại Vương, Bồ-tát Pháp Tự Tại Vương, Bồ-tát Pháp Tướng, Bồ-tát Quang Tướng, Bồ-tát Quang Nghiêm, Bồ-tát Đại Nghiêm, Bồ-tát Bảo Tích, Bồ-tát Biện Tích, Bồ-tát Bảo Thủ, Bồ-tát Bảo Ân Thủ, Bồ-tát Thường Cử Thủ, Bồ-tát Thường Hạ Thủ, Bồ-tát Thường Thảm, Bồ-tát Hỷ Căn, Bồ-tát Hỷ Vương, Bồ-tát Biện Âm, Bồ-tát Hư Không Tạng, Bồ-tát Chấp Bảo Cự, Bồ-tát Bảo Dũng, Bồ-tát Bảo Kiến, Bồ-tát Đế Võng, Bồ-tát Minh Võng, Bồ-tát Vô Duyên Quán, Bồ-tát Huệ Tích, Bồ-tát Bảo Thắng, Bồ-tát Thiên Vương, Bồ-tát Hoại Quỷ, Bồ-tát Điện Đức, Bồ-tát Tự Tại Vương, Bồ-tát Công Đức Tướng Nghiêm, Bồ-tát Sư Tử Hống, Bồ-tát Lôi Âm, Bồ-tát Sơn Tướng Kích Âm, Bồ-tát Hương Tượng, Bồ-tát Bạch Hương Tượng, Bồ-tát Thường Tinh Tấn, Bồ-tát Bất Hưu Tức, Bồ-tát Diệu Sanh, Bồ-tát Hoa Nghiêm, Bồ-tát Quán Thế Âm, Bồ-tát Đắc Đại Thế, Bồ-tát Phạm Võng, Bồ-tát Bảo Trượng, Bồ-tát Vô Thắng, Bồ-tát Nghiêm Độ, Bồ-tát Kim Kế, Bồ-tát Châu Kế, Bố-tát Di-lặc, Bồ-tát Văn-thù-sư-lợi Pháp Vương Tử... Như thế ba muôn hai ngàn vị.</p>
+<p class="viet">Lại có muôn vị Phạm thiên, Phạm thiên vương, Thi Khí... từ ở tứ thiên hạ khác đến chỗ Phật để nghe pháp. Lại có một muôn hai ngàn thiên đế cũng từ ở tứ thiên hạ khác đến, ngồi ở trong hội. Cùng những vị chư thiên đại oai lực, long thần, dạ-xoa, càn-thát-bà, a-tu-la, ca-lâu-la, khẩn-na-la, ma-hầu-la-già... thảy đến ngồi trong hội. Những vị Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di đều đến ngồi ở trong hội.</p>
+<p class="viet">Bấy giờ Phật cùng vô lượng trăm ngàn chúng cung kính vây quanh mà vì họ nói pháp, ví như núi chúa Tu-di hiển hiện trong biển cả, ngài ngồi yên trên tòa báu sư tử che trùm khắp cả đại chúng.</p>
+<p class="viet">Khi ấy ở thành Tỳ-da-ly có ông trưởng giả tên là Bảo Tích, cùng với năm trăm trưởng giả đều mang lọng bảy báu đến chỗ Phật, đầu mặt lễ chân Phật, mỗi vị lấy lọng của mình dâng lên cúng dường Phật. Phật dùng oai lực khiến cho các lọng báu hợp lại thành một cái, che khắp cả tam thiên đại thiên thế giới, mà những tướng của thế giới rộng lớn này thảy đều hiện ở trong đó. Lại có các núi Tu-di, núi Vân, núi Tuyết, núi Mục-chân-lân-đà, núi Ma-ha Mục-chân-lân-đà, núi Hương, núi Bảo, núi Kim, núi Hắc, núi Thiết Vi, núi Đại Thiết Vi, biển cả sông ngòi, các dòng suối và mặt trời mặt trăng, tinh tú, thiên cung, long cung, cung của các vị tôn thần ở tam thiên đại thiên thế giới này, thảy đều hiện trong cái lọng báu ấy. Lại chư Phật ở mười phương, chư Phật đang nói pháp, cũng đều hiện ở trong lọng báu ấy.</p>
+<p class="viet">Khi ấy tất cả đại chúng xem thấy thần lực của Phật liền tán thán là điều chưa từng có, đều chắp tay lễ Phật, chiêm ngưỡng dung nhan của Phật, mắt không hề rời. Bấy giờ trưởng giả Bảo Tích liền ở trước Phật làm bài tụng để tán thán:</p>
+<p class="viet">Mắt Phật đẹp như hoa sen xanh,<br>Tâm tịnh vượt qua các thiền định;<br>Tịnh nghiệp lâu đời chẳng kể xiết,<br>Dùng tịch dẫn chúng nên cúi lạy.</p>
+<p class="viet">Đã thấy Đại thánh dùng thần biến,<br>Khắp hiện mười phương vô lượng cõi;<br>Trong đấy chư Phật diễn nói pháp,<br>Nơi đây tất cả đều thấy nghe.</p>
+<p class="viet">Pháp lực của Phật vượt quần sanh,<br>Thường dùng pháp tài thí tất cả;<br>Hay khéo phân biệt tướng các pháp,<br>Nơi nghĩa đệ nhất mà không động;</p>
+<p class="viet">Đối với các pháp được tự tại,<br>Nên con cúi đầu lễ Pháp vương.<br>Nói pháp chẳng có cũng chẳng không,<br>Do nhân duyên nên các pháp sanh;</p>
+<p class="viet">Vô ngã, vô tạo, vô thọ giả,<br>Mà nghiệp thiện ác cũng không mất.<br>Trước sức hàng ma nơi Phật thọ,<br>Được cam lồ diệt, thành đạo giác;</p>
+<p class="viet">Đã không tâm ý không thọ hành,<br>Mà đều hàng phục các ngoại đạo.<br>Ba phen chuyển pháp cõi đại thiên,<br>Pháp ấy xưa nay thường thanh tịnh;</p>
+<p class="viet">Trời người đắc đạo đó là chứng,<br>Tam bảo bấy giờ hiện thế gian.<br>Dùng pháp mẫu này độ chúng sanh,<br>Thọ rồi không lui, thường vắng lặng;</p>
+<p class="viet">Khỏi già bệnh chết đấng Y vương,<br>Lạy ngôi Pháp hải đức không lường.<br>Khen chê chẳng động như Tu-di,<br>Lòng từ chan rải kẻ lành dữ;</p>
+<p class="viet">Tâm hạnh bình đẳng như hư không,<br>Nghe đấng Nhân bảo, ai chẳng kính.<br>Nay dâng Thế Tôn lọng nhỏ này,<br>Cõi tam thiên con hiện trong đó;</p>
+<p class="viet">Thiên cung, long, thần... đều nương ở,<br>Càn-thát-bà cùng với dạ-xoa;<br>Mọi vật trong đời đều thấy rõ,<br>Phật thương hiện ra biến hóa này;</p>
+<p class="viet">Thấy việc hy hữu chúng khen Phật,<br>Con nay lễ đấng Tam giới tôn.<br>Đại thánh Pháp vương chúng quy ngưỡng,<br>Tâm tịnh quán Phật thảy vui vẻ;</p>
+<p class="viet">Đều thấy Thế Tôn ở trước mình,<br>Đây là thần lực pháp bất cộng.<br>Phật dùng một tiếng diễn nói pháp,<br>Chúng sanh tùy loại, thảy được hiểu;</p>
+<p class="viet">Đều bảo Thế Tôn đồng tiếng mình,<br>Đây là thần lực pháp bất cộng.<br>Phật dùng một tiếng diễn nói pháp,<br>Chúng sanh chỗ hiểu tùy mỗi hạng;</p>
+<p class="viet">Khắp được thọ hành đều lợi ích,<br>Đây là thần lực pháp bất cộng.<br>Phật dùng một tiếng diễn nói pháp,<br>Hoặc có sợ hãi, hoặc vui mừng;</p>
+<p class="viet">Hoặc sanh nhàm lìa hoặc dứt nghi,<br>Đây là thần lực pháp bất cộng.<br>Kính lễ thập lực đại tinh tấn,<br>Kính lễ bậc được vô sở úy;</p>
+<p class="viet">Kính lễ bậc trụ Pháp bất công,<br>Kính lễ tất cả Đại đạo sư;<br>Kính lễ hay đoạn các kiết phược,<br>Kính lễ bậc đã đến bờ kia;</p>
+<p class="viet">Kính lễ hay độ các thế gian,<br>Kính lễ hằng lìa đường sanh tử.<br>Thảy biết chúng sanh tướng qua lại,<br>Khéo nơi các pháp được giải thoát;</p>
+<p class="viet">Không chấp thế gian như hoa sen,<br>Thường khéo vào nơi hạnh không tịch;<br>Đạt các pháp tướng không quái ngại,<br>Lễ đấng không nương tợ hư không.</p>
+<p class="viet">Khi ấy ông trưởng giả Bảo Tích nói kệ này rồi bạch Phật rằng:</p>
+<p class="viet">- Bạch Thế Tôn! Năm trăm ông trưởng giả này đều đã phát tâm Vô thượng Chánh đẳng Chánh giác, mong được nghe cõi Phật thanh tịnh. Cúi mong Thế Tôn nói hạnh của các vị Bồ-tát ở cõi Phật thanh tịnh.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">- Lành thay! Bảo Tích, mới hay vì chư Bồ-tát mà hỏi hạnh của Như Lai ở cõi tịnh. Lắng nghe, lắng nghe! Hãy khéo suy nghĩ, tôi sẽ vì ông nói.</p>
+<p class="viet">Khi ấy Bảo Tích và năm trăm ông trưởng giả vâng lời Phật dạy lắng nghe. Phật bảo:</p>
+<p class="viet">- Bảo Tích, những loài chúng sanh là cõi Phật của Bồ-tát. Vì cớ sao? Bồ-tát tùy chỗ hóa độ chúng sanh mà nhận lấy cõi Phật, tùy chỗ điều phục chúng sanh mà nhận lấy cõi Phật, tùy chúng sanh ưng theo quốc độ nào vào được trí tuệ Phật mà nhận lấy cõi Phật, tùy chúng sanh ưng theo quốc độ nào phát khởi căn tánh Bồ-tát mà nhận lấy cõi Phật. Vì cớ sao? Bồ-tát nhận lấy cõi tịnh độ, đều vì lợi ích cho chúng sanh. Ví như có người muốn nơi chỗ đất trống xây dựng nhà cửa lâu đài, tùy ý không trở ngại. Nếu ở trong hư không thì trọn không thể xây dựng được. Bồ-tát cũng như thế, vì thành tựu chúng sanh nên nguyện nhận lấy cõi Phật, nguyện nhận lấy cõi Phật chẳng phải là nguyện suông.</p>
+<p class="viet">Bảo Tích nên biết! Trực tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh không dua nịnh được sanh về cõi nước kia.</p>
+<p class="viet">Thâm tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nào đầy đủ công đức mới được sanh về cõi nước kia.</p>
+<p class="viet">Bồ-đề tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nào phát tâm Đại thừa sẽ được sanh vào cõi nước đó.</p>
+<p class="viet">Bố thí là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh hay xả bỏ tất cả được sanh về cõi nước kia.</p>
+<p class="viet">Trì giới là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nào thực hành mười điều thiện, hạnh nguyện đầy đủ, sẽ được sanh về cõi nước kia.</p>
+<p class="viet">Nhẫn nhục là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh trang nghiêm ba mươi hai tướng tốt sẽ sanh về cõi nước kia.</p>
+<p class="viet">Tinh tấn là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, tất cả những chúng sanh siêng năng tinh tấn đầy đủ công đức thì sanh về cõi nước kia.</p>
+<p class="viet">Thiền định là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh nhiếp tâm không loạn thì được sanh về cõi nước kia.</p>
+<p class="viet">Trí tuệ là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, tất cả những chúng sanh chánh định thì được sanh về cõi nước kia.</p>
+<p class="viet">Tứ vô lượng tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh thành tựu từ bi hỷ xả sẽ được sanh về cõi nước kia.</p>
+<p class="viet">Tứ nhiếp pháp là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, chúng sanh được nhiếp phục giải thoát sẽ sanh về cõi nước kia.</p>
+<p class="viet">Phương tiện là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, chúng sanh đối tất cả pháp khéo phương tiện không ngăn ngại thì được sanh về cõi nước kia.</p>
+<p class="viet">Ba mươi bảy phẩm trợ đạo là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, những chúng sanh được niệm xứ, chánh cần, thần túc, căn lực, giác chi, bát chánh đạo, được sanh về cõi kia.</p>
+<p class="viet">Hồi hướng tâm là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật được tất cả công đức đầy đủ ở cõi Phật.</p>
+<p class="viet">Nói trừ tám nạn ấy là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật, cõi nước không có ba đường ác và tám nạn.</p>
+<p class="viet">Tự giữ giới hạnh chẳng có chê bai khuyết điểm của người khác, ấy là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật thì cõi nước không có danh từ phạm giới.</p>
+<p class="viet">Thập thiện là tịnh độ của Bồ-tát, Bồ-tát khi thành Phật thì những chúng sanh mạng không bị chết yểu, giàu có, Phạm hạnh, nói ra những lời chân thật, thường nói lời nhỏ nhẹ, quyến thuộc không chia lìa, khéo điều hòa các sự thưa kiện, nói ra đều lợi ích cho người, không tật đố, không nóng giận, được chánh kiến sẽ được sanh về cõi nước kia.</p>
+<p class="viet">Như thế Bảo Tích, Bồ-tát tùy tâm ngay thẳng kia thì hay phát hạnh. Tùy phát hạnh đó liền được thâm tâm. Tùy thâm tâm kia ắt ý được điều phục. Tùy tâm ý điều phục ắt là được việc làm như lời nói. Khi lời nói việc làm đi đôi, mới hay hồi hướng. Tùy hồi hướng đó mà tiến tới phương tiện. Tùy phương tiện ắt thành tựu chúng sanh. Tùy thành tựu chúng sanh ắt được cõi Phật thanh tịnh. Tùy cõi Phật thanh tịnh ắt nói pháp được thanh tịnh. Tùy nói pháp thanh tịnh đó thì trí tuệ thanh tịnh. Tùy trí tuệ thanh tịnh, tâm được thanh tịnh. Tùy tâm thanh tịnh ắt tất cả công đức được thanh tịnh.</p>
+<p class="viet">Thế nên Bảo Tích, nếu Bồ-tát muốn được cõi tịnh độ phải tịnh tâm kia. Tùy tâm kia tịnh thì cõi Phật tịnh.</p>
+<p class="viet">Khi ấy ngài Xá-lợi-phất nương nơi oai thần của Phật, khởi nghĩ thế này: “Nếu tâm của Bồ-tát thanh tịnh thì cõi nước thanh tịnh, đức Thế Tôn của ta ngày xưa khi làm Bồ-tát, ý đâu chẳng thanh tịnh, mà cõi Phật này bất tịnh như thế ấy?”</p>
+<p class="viet">Phật biết ý nghĩ của ngài Xá-lợi-phất, liền bảo ngài rằng:</p>
+<p class="viet">- Ý ông nghĩ sao, mặt trời mặt trăng há chẳng sáng ư, mà người mù không thể thấy?</p>
+<p class="viet">Ngài Xá-lợi-phất thưa:</p>
+<p class="viet">- Bạch Thế Tôn, không phải vậy. Lỗi là tại người mù, chứ không phải lỗi tại mặt trời mặt trăng.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">- Xá-lợi-phất! Vì chúng sanh tội chướng không thấy được cõi Phật trang nghiêm thanh tịnh của Như Lai, chẳng phải lỗi của Như Lai. Này Xá-lợi-phất, cõi nước này của ta thanh tịnh mà ông không thấy.</p>
+<p class="viet">Khi đó Phạm vương Loa Kế nói với ngài Xá-lợi-phất:</p>
+<p class="viet">- Chớ khởi nghĩ cõi Phật này là không thanh tịnh. Vì cớ sao? Tôi thấy cõi Phật thanh tịnh của đức Thích-ca-mâu-ni ví như là cung của vua trời Tự Tại vậy.</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Tôi thấy cõi này gò nổng hầm hố, gai góc cát sỏi, đất đá núi non, nhơ nhớp dẫy đầy.</p>
+<p class="viet">Phạm vương Loa Kế mới nói:</p>
+<p class="viet">- Tâm nhân giả có cao thấp, không nương nơi trí tuệ Phật, cho nên thấy cõi này ô uế như vậy. Thưa ngài Xá-lợi-phất, Bồ-tát đối với tất cả chúng sanh thảy đều bình đẳng, thâm tâm thanh tịnh nương nơi trí tuệ Phật, hay thấy cõi Phật thanh tịnh.</p>
+<p class="viet">Bấy giờ Phật dùng ngón chân ấn xuống đất, liền khi đó tam thiên đại thiên thế giới, bao nhiêu trăm ngàn trân bảo trang sức, ví như là cõi nước Vô Lượng Công Đức Bảo Trang Nghiêm của đức Phật Bảo Trang Nghiêm. Tất cả đại chúng khen ngợi việc chưa từng có và đều tự thấy đang ngồi trên tòa sen báu. Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Ông hãy xem, cõi nước Phật trang nghiêm thanh tịnh chăng?</p>
+<p class="viet">Ngài Xá-lợi phất thưa:</p>
+<p class="viet">- Thưa vâng, Bạch Thế Tôn! Từ trước đến giờ con chưa từng thấy, chưa từng nghe, nay cõi nước Phật đều hiện rõ trang nghiêm thanh tịnh.</p>
+<p class="viet">Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Cõi nước của ta thường thanh tịnh như thế, nhưng vì muốn độ những kẻ căn cơ hạ liệt, nên thị hiện ra cõi đầy nhơ nhớp xấu xa bất tịnh đó thôi. Ví như chư thiên cùng một bát báu đựng thức ăn, tùy phước đức của những người kia mà sắc cơm trong bát có sai khác. Như thế Xá-lợi-phất, nếu người tâm tịnh sẽ thấy cõi này công đức trang nghiêm.</p>
+<p class="viet">Ngay khi đức Phật hiện cõi nước trang nghiêm thanh tịnh này, năm trăm trưởng giả do ngài Bảo Tích dẫn theo đều được Vô sanh pháp nhẫn, tám muôn bốn ngàn người đều phát tâm Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Phật nhiếp thần túc, khi ấy thế giới trở lại như cũ. Ba muôn hai ngàn chư thiên và những người cầu Thanh văn thừa, đều biết pháp hữu vi thảy đều vô thường, xa lìa trần cấu, được pháp nhãn tịnh. Tám ngàn Tỳ-kheo không thọ các pháp, lậu tận ý giải.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-1-6" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 1</div><div class="kinh-body">
 <p class="han">佛國品第一</p>
 <p class="han">如是我聞：</p>
@@ -145,5 +346,6 @@ Cảnh Phật nhấn ngón chân xuống đất và cả cõi hiện ra trang ng
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 佛國品, quyển 1, phẩm 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 1 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-1-6" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 1 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** Dhp 1-2, MN 18 Madhupiṇḍika, MN 19 Dvedhāvitakka, AN 10.1-2, SN 2.26 Rohitassa, SN 56.11 Dhammacakkappavattana.

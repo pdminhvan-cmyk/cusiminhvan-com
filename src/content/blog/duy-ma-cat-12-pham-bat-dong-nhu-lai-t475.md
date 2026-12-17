@@ -1,7 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 12: Phẩm Thấy Phật A-súc - Quán Như Lai như quán thật tướng thân (T475)"
 seoTitle: "Duy-ma-cật phẩm 12 Thấy Phật A-súc: Quán Như Lai"
-description: "Phẩm Thấy Phật A-súc Kinh Duy-ma-cật: quán Như Lai như quán thật tướng của thân; cõi Diệu Hỷ hiện trong bàn tay. Hán T475, bản HT. Thích Duy Lực."
+description: "Phẩm Thấy Phật A-súc Kinh Duy-ma-cật: quán Như Lai như quán thật tướng của thân; cõi Diệu Hỷ hiện trong bàn tay. Hán T475, bản Việt HT. Thích Thanh Từ."
 pubDate: 2026-11-26T14:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "a-súc", "bất động nh
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 12"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-12-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 12/13 - chữ Hán 見阿閦佛品, mặt trời mọc trên mặt hồ và đàn chim, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
 index: false
 ---
@@ -20,47 +20,101 @@ index: false
 
 Sau pháp môn tận và vô tận ở [phẩm 11](/blog/duy-ma-cat-11-pham-hanh-bo-tat-t475/), phẩm 12 trả lời câu hỏi cuối: thấy Phật là thấy gì.
 
-Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích là của **HT. Thích Thanh Từ** (chánh văn trong Kinh Duy-ma-cật giảng giải); mỗi khối trích ghi rõ xuất xứ.
 
-## Quán Như Lai như quán thân mình
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Chánh quán Như Lai - T475 phẩm 12</div><div class="kinh-body">
-<p class="han">爾時世尊問維摩詰：汝欲見如來，為以何等觀如來乎？維摩詰言：如自觀身實相，觀佛亦然。我觀如來前際不來，後際不去，今則不住；不觀色，不觀色如，不觀色性，不觀受、想、行、識，不觀識如，不觀識性，非四大起，同於虛空；六入無積，眼、耳、鼻、舌、身、心已過；不在三界，三垢已離，順三脫門，具足三明，與無明等；不一相、不異相，不自相、不他相，非無相、非取相；不此岸，不彼岸，不中流而化眾生；觀於寂滅，亦不永滅；不此不彼，不以此，不以彼</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Thế Tôn vấn duy ma cật: Nhữ dục kiến Như Lai, vi dĩ hà đẳng quán Như Lai hồ? Duy ma cật ngôn: Như tự quán thân thật tướng, quán Phật diệc nhiên. Ngã quán Như Lai tiền tế bất lai, hậu tế bất khứ, kim tắc bất trụ; bất quán sắc, bất quán sắc như, bất quán sắc tính, bất quán thọ, tưởng, hành, thức, bất quán thức như, bất quán thức tính, phi tứ đại khởi, đồng ư hư không; lục nhập vô tích, nhãn, nhĩ, tỷ, thiệt, thân, tâm dĩ quá; bất tại tam giới, tam cấu dĩ ly, thuận tam thoát môn, cụ túc tam minh, dữ vô minh đẳng; bất nhất tướng, bất dị tướng, bất tự tướng, bất tha tướng, phi vô tướng, phi thủ tướng; bất thử ngạn, bất bỉ ngạn, bất trung lưu nhi hóa chúng sinh; quán ư tịch diệt, diệc bất vĩnh diệt; bất thử bất bỉ, bất dĩ thử, bất dĩ bỉ</p>
-<p class="viet">Bấy giờ, Thế Tôn hỏi Duy Ma Cật rằng: -Ngươi muốn gặp Như Lai, mà lấy gì để quán Như Lai? Duy Ma Cật nói: -Như quán thật tướng tự thân, quán Phật cũng vậy. Con quán Như Lai, việc trước chẳng đến, việc sau chẳng đi, nay cũng chẳng trụ.</p>
-<p class="viet">Chẳng quán sắc, chẳng quán sắc như (như tự tánh), chẳng quán sắc tánh. Cho đến thọ tưởng hành thức cũng chẳng quán theo như thế. Tứ đại chẳng khởi, đồng như hư không.</p>
-<p class="viet">Lục nhập vô tụ, siêu việt lục căn. Chẳng ở tam giới, tam cấu đã lìa, tùy thuận ba cửa giải thoát. Tam minh đầy đủ bằng với vô minh. Chẳng nhất tướng, chẳng dị tướng, chẳng tự tướng, chẳng tha tướng, phi không tướng, phi chấp tướng.</p>
-<p class="viet">Chẳng bờ bên đây, chẳng bờ bên kia, chẳng giữa giòng mà giáo hóa chúng sanh. Quán nơi tịch diệt mà chẳng diệt hẳn. Chẳng đây chẳng kia, chẳng nương đây mà đồng đây, chẳng nương kia mà đồng kia.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 554c28-555a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-"Như quán thật tướng của thân, quán Phật cũng vậy": không quán sắc, không quán sắc như, không quán sắc tánh; không ở bờ bên này, không ở bờ bên kia, không ở giữa dòng. Nghe như câu đố, nhưng gốc rất Pali: khi Vakkali muốn nhìn mãi thân Phật, Phật nói "thấy cái thân hôi thối này có ích gì? Ai thấy Pháp là thấy Ta" (SN 22.87). Và [MN 72](/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/) nói Như Lai đã thoát khỏi sự đo lường bằng năm uẩn, không thể nói "đi đâu" như ngọn lửa đã tắt không đi về hướng nào. Thấy Phật vì vậy không phải là thấy một hình tướng, mà là thấy duyên khởi, thấy vô thường - vô ngã ngay nơi thân mình.
+### Đoạn 1
 
-## Chết ở đâu mà sanh đến đây?
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Thế Tôn hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Ông muốn thấy Như Lai, dùng những gì để quán Như Lai?</p>
+<p class="viet">Ông Duy-ma-cật thưa:</p>
+<p class="viet">- Như tự quán thật tướng của thân, quán Phật cũng vậy. Con quán Như Lai mé trước không đến, mé sau chẳng đi, hiện tại không trụ. Chẳng quán sắc, chẳng quán sắc như, chẳng quán sắc tánh. Chẳng quán thọ tưởng hành thức, chẳng quán thức như, chẳng quán thức tánh, chẳng phải tứ đại khởi, đồng với hư không. Sáu nhập không tích tụ, mắt tai mũi lưỡi thân tâm đã qua; chẳng ở tam giới, đã lìa ba cấu. Thuận theo ba môn giải thoát, đầy đủ ba minh cùng với vô minh đồng. Chẳng phải tướng một chẳng phải tướng khác, chẳng phải tự tướng chẳng phải tha tướng, chẳng phải không tướng chẳng phải thủ tướng. Chẳng phải bờ này, chẳng phải bờ kia, chẳng phải ở chặng giữa mà giáo hóa chúng sanh. Quán tịch diệt cũng chẳng hằng diệt. Chẳng đây chẳng kia, chẳng phải do đây chẳng phải do kia. Không thể dùng trí biết cũng không thể dùng thức hiểu. Không tối không sáng, không danh không tướng, không mạnh không yếu, chẳng phải sạch chẳng phải nhơ. Không ở phương sở, không lìa phương sở; chẳng phải hữu vi, chẳng phải vô vi. Không chỉ bày không nói năng. Không bố thí không xan tham, không trì giới không phạm giới, không nhẫn nhục không sân nhuế, không tinh tấn không giải đãi, không định không loạn, không trí không ngu, không thật không dối, không đến không đi, không ra không vào, tất cả đường ngôn ngữ đoạn dứt. Chẳng phải phước diễn chẳng phải không phước diễn, chẳng phải nên cúng dường chẳng phải không nên cúng dường, chẳng phải thủ chẳng phải xả. Chẳng phải có tướng chẳng phải không tướng. Đồng với mé chân, bình đẳng pháp tánh. Không thể cân không thể lường, vượt qua các cân lường. Chẳng phải lớn chẳng phải nhỏ, chẳng phải thấy chẳng phải nghe, chẳng phải hiểu chẳng phải biết, lìa các kiết phược. Bình đẳng các trí, đồng với chúng sanh, đối với các pháp không phân biệt. Tất cả không mất, không nhơ nhớp không phiền não, không tạo tác không khởi, không sanh không diệt. Không sợ không lo, không mừng không chán không dính mắc. Không đã có, không sẽ có, không nay có. Không thể dùng tất cả ngôn thuyết phân biệt hiển bày. Bạch Thế Tôn, thân Như Lai là thế đấy, khởi quán như thế. Dùng quán này gọi là chánh quán, nếu quán khác gọi là tà quán.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Duy-ma-cật và Xá-lợi-phất - T475 phẩm 12</div><div class="kinh-body">
-<p class="han">爾時舍利弗問維摩詰：汝於何沒而來生此？維摩詰言：汝所得法有沒生乎？舍利弗言：無沒生也。若諸法無沒生相，云何問言：汝於何沒而來生此？於意云何？譬如幻師，幻作男女，寧沒生耶？舍利弗言：無沒生也。汝豈不聞佛說諸法如幻相乎？答曰：如是！若一切法如幻相者，云何問言：汝於何沒而來生此？舍利弗！沒者為虛誑法，敗壞之相；生者為虛誑法，相續之相。菩薩雖沒，不盡善本；雖生，不長諸惡</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Xá-lợi-phất vấn duy ma cật: Nhữ ư hà một nhi lai sinh thử? Duy ma cật ngôn: Nhữ sở đắc pháp hữu một sinh hồ? Xá-lợi-phất ngôn: Vô một sinh dã. Nhược chư pháp vô một sinh tướng, vân hà vấn ngôn: Nhữ ư hà một nhi lai sinh thử? Ư ý vân hà? Thí như huyễn sư, huyễn tác nam nữ, ninh một sinh da? Xá-lợi-phất ngôn: Vô một sinh dã. Nhữ khởi bất văn Phật thuyết chư pháp như huyễn tướng hồ? Đáp viết: Như thị! Nhược nhất thiết pháp như huyễn tướng giả, vân hà vấn ngôn: Nhữ ư hà một nhi lai sinh thử? Xá-lợi-phất! Một giả vi hư cuống pháp, bại hoại chi tướng; sinh giả vi hư cuống pháp, tương tục chi tướng. Bồ-tát tuy một, bất tận thiện bản; tuy sinh, bất trường chư ác</p>
-<p class="viet">Bấy giờ, Xá Lợi Phất hỏi Duy Ma Cật rằng: -Ông diệt nơi đâu mà đến thọ sanh nơi đây? Duy Ma Cật nói: -Pháp sở đắc của ông có sanh diệt chăng? Xá Lợi Phất đáp: -Chẳng có sanh diệt.</p>
-<p class="viet">-Nếu các pháp chẳng có tướng sanh diệt, thì sao còn hỏi diệt nơi đâu rồi đến sanh nơi đây. Ý ông thế nào? Ví như người nam nữ của nhà huyễn thuật làm ra đó có sanh diệt chăng?</p>
-<p class="viet">-Chẳng có sanh diệt. -Ông há chẳng nghe Phật thuyết các pháp như tướng huyễn sao? -Đúng thế! -Vậy sao còn hỏi về sự sanh diệt chi nữa. Xá Lợi Phất! Diệt là pháp giả dối của tướng hư hoại.</p>
-<p class="viet">Sanh là pháp giả dối của tướng tương tục. Bồ Tát, dù diệt mà thiện nghiệp chẳng hết, dù sanh mà ác nghiệp chẳng sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 555a25-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Thế Tôn hỏi Duy-ma-cật dùng gì để quán Như Lai. Ông đáp: như tự quán thật tướng của thân mình, quán Phật cũng vậy; mé trước không đến, mé sau không đi, hiện tại không trụ. Như Lai không phải năm uẩn, không phải tứ đại, không một không khác, không hữu vi không vô vi, không thể dùng trí biết hay thức hiểu, tất cả đường ngôn ngữ đều dứt. Quán như thế là chánh quán, quán khác là tà quán.
 
-Tôn giả Xá-lợi-phất hỏi một câu rất bình thường: ông từ đâu mất đi mà sinh vào đây? Duy-ma-cật hỏi lại: pháp ông chứng có sanh có mất không? Như người huyễn do nhà ảo thuật làm ra, có ai "chết đi" và "sinh lại" thật đâu. Kinh nói "mất" là tướng tan hoại, "sanh" là tướng tiếp nối - đều là tiến trình chứ không có một cái ta đi qua đi lại. Đây là cách nhìn của Duyên khởi trong kinh Pali: không phải "ai" tái sinh, mà các duyên tiếp nối (SN 12.35 bác cả hai câu hỏi "ai già chết?"). Điều kinh giữ lại rất thực tế: "dù mất mà thiện căn không hết, dù sanh mà ác không tăng".
+### Đoạn 2
 
-## Mặt trời không hợp với bóng tối
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy ngài Xá-lợi-phất hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Ông chết ở đâu mà đến sanh ở đây?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Pháp của Ngài đã được, có chết có sanh chăng?</p>
+<p class="viet">Xá-lợi-phất nói: - Không chết không sanh.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Nếu các pháp không có tướng chết tướng sanh, vì sao Ngài hỏi ở chỗ nào chết mà đến sanh ở đây? Ý Ngài nghĩ sao? Ví như có ông thầy huyễn, hóa ra người nam nữ, lẽ nào có chết có huyễn sanh chăng?</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Không có chết không có sanh. Ông há chẳng nghe Phật nói các pháp như tướng huyễn sao?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Đúng thế, nếu tất cả pháp như tướng huyễn, tại sao Ngài hỏi chết ở chỗ nào mà đến sanh ở đây? Thưa ngài Xá-lợi-phất, chết là pháp hư dối, tướng bại hoại; sanh là pháp hư dối, tướng tương tục. Bồ-tát tuy chết, chẳng dứt gốc lành; tuy sanh, chẳng tăng trưởng các ác.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Ánh sáng giữa cõi bất tịnh - T475 phẩm 12</div><div class="kinh-body">
-<p class="han">維摩詰語舍利弗：於意云何？日光出時與冥合乎？答曰：不也！日光出時，即無眾冥。維摩詰言：夫日何故行閻浮提？答曰：欲以明照，為之除冥。維摩詰言：菩薩如是！雖生不淨佛土，為化眾生故，不與愚闇而共合也，但滅眾生煩惱闇耳</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duy ma cật ngữ Xá-lợi-phất: Ư ý vân hà? Nhật quang xuất thời dữ minh hợp hồ? Đáp viết: Phất dã! Nhật quang xuất thời, tức vô chúng minh. Duy ma cật ngôn: Phu nhật hà cố hành Diêm-phù đề? Đáp viết: Dục dĩ minh chiếu, vi chi trừ minh. Duy ma cật ngôn: Bồ-tát như thị! Tuy sinh bất tịnh Phật thổ, vi hóa chúng sinh cố, bất dữ ngu ám nhi cộng hợp dã, đãn diệt chúng sinh phiền não ám nhĩ</p>
-<p class="viet">Duy Ma Cật bảo Xá Lợi Phất rằng: -Ý ông thế nào, khi mặt trời chiếu, ánh sáng ấy có hợp với tối chăng? -Không ạ! Khi mặt trời ra thì chẳng còn đen tối nữa. Duy Ma Cật hỏi: -Tại sao mặt trời phải đi qua cõi Ta Bà?</p>
-<p class="viet">-Vì muốn dùng ánh sáng chiếu soi để diệt trừ đen tối. Duy Ma Cật nói: -Bồ Tát cũng thế, dù sanh cõi Phật bất tịnh vì giáo hóa chúng sanh mà chẳng hợp với ngu tối, chỉ muốn diệt trừ phiền não đen tối của chúng sanh thôi!</p>
-<span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 555b08-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Ngài Xá-lợi-phất hỏi ông chết ở đâu mà sanh đến đây. Ông hỏi lại: pháp ngài đã chứng có chết có sanh chăng; ngài đáp không. Các pháp như tướng huyễn, như người nam nữ do thầy huyễn hóa ra, thì không có chết sanh thật; chết là tướng bại hoại, sanh là tướng tương tục, đều hư dối. Bồ-tát tuy chết không dứt gốc lành, tuy sanh không tăng các ác.
 
-Được biết Duy-ma-cật đến từ cõi Diệu Hỷ thanh tịnh, Tôn giả Xá-lợi-phất lạ lùng: sao lại bỏ cõi sạch để đến chỗ nhiều sân hận này? Ông hỏi: mặt trời mọc có hòa với bóng tối không? Mặt trời đi qua cõi đời để soi sáng; Bồ-tát sanh vào cõi bất tịnh mà không "hợp" với ngu tối, chỉ để dẹp tối. Kinh Pháp Cú (172-173) có hình ảnh rất gần: người trước buông lung sau tỉnh ngộ "chiếu sáng thế gian như trăng thoát khỏi mây". Phần sau của phẩm kể cõi Diệu Hỷ được đưa vào cõi này như cầm một tràng hoa; Phật nói ai muốn có cõi tịnh như vậy thì "học theo hạnh của Bất Động Như Lai" - tịnh độ là kết quả của hạnh, không phải món quà ban xuống.
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Có nước tên Diệu Hỷ, đức Phật hiệu Vô Động. Ông Duy-ma-cật ở cõi nước kia chết, rồi đến sanh ở cõi này.</p>
+<p class="viet">Ngài Xá-lợi-phất thưa:</p>
+<p class="viet">- Thật là chưa từng có. Bạch đức Thế Tôn! Người này mới hay xả bỏ cõi nước thanh tịnh, mà thích đến chỗ nhiều oán hại này.</p>
+<p class="viet">Ông Duy-ma-cật nói với ngài Xá-lợi-phất:</p>
+<p class="viet">- Ý Ngài nghĩ sao? Khi ánh sáng mặt trời xuất hiện cùng với tối có hợp chăng?</p>
+<p class="viet">Ngài Xá-lợi-phất đáp:</p>
+<p class="viet">- Không vậy! Khi ánh mặt trời xuất hiện tức không có các tối.</p>
+<p class="viet">Ông Duy-ma-cật hỏi:</p>
+<p class="viet">- Mặt trời vì sao xoay quanh cõi Diêm-phù-đề?</p>
+<p class="viet">Đáp: - Vì muốn soi sáng để trừ tối.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Bồ-tát cũng như thế! Tuy sanh ở cõi nhớp nhúa, vì giáo hóa chúng sanh, không cùng ngu tối mà chung hợp vậy, chỉ diệt phiền não ngu tối cho chúng sanh thôi.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật cho biết Duy-ma-cật từ cõi Diệu Hỷ của Phật Vô Động sanh đến đây. Ngài Xá-lợi-phất lấy làm lạ vì ông bỏ cõi thanh tịnh để đến chỗ nhiều oán hại. Ông dùng ví dụ mặt trời: ánh sáng không hợp với bóng tối, mặt trời đi quanh là để trừ tối; Bồ-tát sanh ở cõi nhơ để giáo hóa, không chung hợp với ngu tối mà chỉ diệt ngu tối cho chúng sanh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy cả đại chúng đều khao khát muốn thấy thế giới Diệu Hỷ của đức Vô Động Như Lai, cùng với chúng Bồ-tát, Thanh văn ở cõi ấy. Phật biết suy nghĩ của chúng hội, liền bảo ông Duy-ma-cật:</p>
+<p class="viet">- Này thiện nam tử! Vì chúng hội đây hãy hiện ra cõi Diệu Hỷ của đức Vô Động, và chúng ở đây đều muốn thấy chư Bồ-tát, chúng Thanh văn ở cõi nước kia.</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật thầm nghĩ: “Ta sẽ không rời tòa này, tiếp nhận cõi nước Diệu Hỷ, núi Thiết Vi, núi sông, khe núi sông ngòi, biển cả suối nguồn, các núi Tu-di và mặt trăng mặt trời, các vì sao, cung điện của chư thiên, long vương, quỷ thần, Phạm thiên, cùng với những chúng Bồ-tát, Thanh văn, thành ấp xóm làng, nam nữ lớn nhỏ, cho đến đức Vô Động Như Lai, cùng với cây bồ-đề, các hoa sen đẹp, hay ở nơi mười phương mà làm Phật sự. Ba con đường báu cấp bậc từ cõi Diêm-phù-đề đến cõi trời Đao-lợi, do thềm báu này chư thiên đi xuống, thảy đều lễ kính đức Vô Động Như Lai và nghe nhận kinh pháp. Những người ở cõi Diêm-phù-đề cũng lên thềm báu đó đi đến cung trời Đao-lợi, thấy được các chư thiên kia. Thế giới Diệu Hỷ thành tựu công đức vô lượng như thế, trên đến cõi trời Sắc Cứu Cánh, dưới đến mé thủy. Dùng bàn tay mặt nắm bứt, như bàn quay của ông thợ gốm, để vào thế giới này giống như cầm vòng hoa đẹp, chỉ bày cho tất cả chúng."</p>
+<p class="viet">Khởi nghĩ như thế rồi, nhập chánh định, hiện sức thần thông dùng tay phải kia nắm lấy thế giới Diệu Hỷ để trên cõi này.</p>
+<p class="viet">Các vị Bồ-tát được thần thông và chúng Thanh văn cùng chúng thiên nhân ở cõi kia đều cất tiếng nói rằng:</p>
+<p class="viet">- Cúi xin Thế Tôn, ai nắm đem chúng con đi? Mong Ngài cứu cho.</p>
+<p class="viet">Đức Phật Vô Động nói:</p>
+<p class="viet">- Chẳng phải ta làm, đấy là sức thần thông của cư sĩ Duy-ma-cật làm.</p>
+<p class="viet">Ngoài ra, những vị chưa được thần thông không hay không biết mình bị đem đi. Thế giới Diệu Hỷ tuy vào cõi này mà không tăng giảm, khi ấy trong thế giới này cũng không thấy chật hẹp, vẫn như xưa không khác.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại chúng muốn thấy cõi Diệu Hỷ, Phật bảo Duy-ma-cật hiện ra. Ông không rời chỗ ngồi, nhập định, dùng tay phải nắm cả thế giới Diệu Hỷ, từ núi sông, cung điện chư thiên đến Phật Vô Động, đặt vào cõi này như cầm vòng hoa. Bồ-tát cõi ấy kêu cứu thì Phật Vô Động nói đó là thần lực của cư sĩ; người chưa có thần thông không hay biết, hai cõi đều không tăng giảm hay chật hẹp.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Lúc ấy đức Phật Thích-ca-mâu-ni bảo chư đại chúng:</p>
+<p class="viet">- Các ông hãy xem thế giới Diệu Hỷ của đức Vô Động Như Lai, cõi nước kia trang nghiêm đẹp đẽ, những vị Bồ-tát hạnh thanh tịnh, chúng đệ tử thanh bạch.</p>
+<p class="viet">Cả chúng đều bạch:</p>
+<p class="viet">- Thưa vâng đã thấy.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">- Nếu Bồ-tát muốn được cõi Phật thanh tịnh như thế, phải học đạo của đức Vô Động Như Lai đã hành.</p>
+<p class="viet">Khi hiện cõi nước Diệu Hỷ, mười bốn na-do-tha người ở thế giới Ta-bà phát tâm Vô thượng Chánh đẳng Chánh giác, đều nguyện sanh về cõi Phật Diệu Hỷ. Đức Phật Thích-ca-mâu-ni liền thọ ký cho họ sẽ sanh về nước kia. Khi thế giới Diệu Hỷ đến cõi này làm những việc lợi ích kia rồi, liền trở lại chỗ cũ, cả chúng đều thấy.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật Thích-ca bảo đại chúng xem cõi Diệu Hỷ trang nghiêm, và dạy Bồ-tát muốn được cõi thanh tịnh như thế phải học đạo mà Phật Vô Động đã hành. Mười bốn na-do-tha người phát tâm Bồ-đề và nguyện sanh về cõi ấy, được Phật thọ ký. Xong việc, cõi Diệu Hỷ trở về chỗ cũ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Ông thấy thế giới Diệu Hỷ này và đức Phật Vô Động chăng?</p>
+<p class="viet">Xá-lợi-phất thưa:</p>
+<p class="viet">- Thưa vâng, bạch Thế Tôn, con đã thấy! Mong cho tất cả chúng sanh được cõi thanh tịnh như đức Phật Vô Động, được sức thần thông như ông Duy-ma-cật. Bạch Thế Tôn, chúng con rất thích được thiện lợi, được gặp người này thân cận cúng dường. Các chúng sanh kia, hoặc là hiện tại hoặc là sau khi Phật diệt độ, nghe kinh này cũng được thiện lợi. Huống lại nghe rồi tin hiểu, thọ trì đọc tụng giải nói, như pháp tu hành. Nếu tay được quyển kinh điển này, liền đã được kho pháp báu. Nếu có người đọc tụng giải thích các nghĩa này, như lời nói tu hành, ắt là được chư Phật hộ niệm. Nếu có người cúng dường vị này, nên biết là đang cúng dường Phật. Nếu có người biên chép thọ trì quyển kinh này, nên biết trong thất người đó có Như Lai. Nếu người nghe kinh này hay tùy hỷ, người đó ắt sẽ được Nhất thiết trí. Nếu hay tin hiểu kinh này, cho đến một bài kệ bốn câu, vì người khác nói, nên biết người ấy được thọ ký Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Xá-lợi-phất nguyện chúng sanh đều được cõi thanh tịnh như Phật Vô Động và thần thông như Duy-ma-cật. Ngài nói người nghe kinh này, tin hiểu, thọ trì, đọc tụng, giải nói và tu hành đều được thiện lợi; có kinh trong tay là được kho pháp báu, trong thất có kinh là có Như Lai. Ai tin hiểu và vì người nói dù một bài kệ bốn câu thì được thọ ký Vô thượng Chánh đẳng Chánh giác.
 
 ## Ý nghĩa
 
@@ -72,7 +126,58 @@ Tôn giả Xá-lợi-phất hỏi một câu rất bình thường: ông từ đ
 ## Toàn văn đoạn kinh của bài
 
 <details class="toan-van" open>
-<summary>Toàn văn Hán văn phẩm 12 (CBETA T475, bản dịch Cưu-ma-la-thập) (bấm để thu gọn)</summary>
+<summary>Toàn văn phẩm 12: bản Việt (HT. Thích Thanh Từ dịch) và Hán văn (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Bản Việt - Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch</div><div class="kinh-body">
+<p class="viet">Khi ấy Thế Tôn hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Ông muốn thấy Như Lai, dùng những gì để quán Như Lai?</p>
+<p class="viet">Ông Duy-ma-cật thưa:</p>
+<p class="viet">- Như tự quán thật tướng của thân, quán Phật cũng vậy. Con quán Như Lai mé trước không đến, mé sau chẳng đi, hiện tại không trụ. Chẳng quán sắc, chẳng quán sắc như, chẳng quán sắc tánh. Chẳng quán thọ tưởng hành thức, chẳng quán thức như, chẳng quán thức tánh, chẳng phải tứ đại khởi, đồng với hư không. Sáu nhập không tích tụ, mắt tai mũi lưỡi thân tâm đã qua; chẳng ở tam giới, đã lìa ba cấu. Thuận theo ba môn giải thoát, đầy đủ ba minh cùng với vô minh đồng. Chẳng phải tướng một chẳng phải tướng khác, chẳng phải tự tướng chẳng phải tha tướng, chẳng phải không tướng chẳng phải thủ tướng. Chẳng phải bờ này, chẳng phải bờ kia, chẳng phải ở chặng giữa mà giáo hóa chúng sanh. Quán tịch diệt cũng chẳng hằng diệt. Chẳng đây chẳng kia, chẳng phải do đây chẳng phải do kia. Không thể dùng trí biết cũng không thể dùng thức hiểu. Không tối không sáng, không danh không tướng, không mạnh không yếu, chẳng phải sạch chẳng phải nhơ. Không ở phương sở, không lìa phương sở; chẳng phải hữu vi, chẳng phải vô vi. Không chỉ bày không nói năng. Không bố thí không xan tham, không trì giới không phạm giới, không nhẫn nhục không sân nhuế, không tinh tấn không giải đãi, không định không loạn, không trí không ngu, không thật không dối, không đến không đi, không ra không vào, tất cả đường ngôn ngữ đoạn dứt. Chẳng phải phước diễn chẳng phải không phước diễn, chẳng phải nên cúng dường chẳng phải không nên cúng dường, chẳng phải thủ chẳng phải xả. Chẳng phải có tướng chẳng phải không tướng. Đồng với mé chân, bình đẳng pháp tánh. Không thể cân không thể lường, vượt qua các cân lường. Chẳng phải lớn chẳng phải nhỏ, chẳng phải thấy chẳng phải nghe, chẳng phải hiểu chẳng phải biết, lìa các kiết phược. Bình đẳng các trí, đồng với chúng sanh, đối với các pháp không phân biệt. Tất cả không mất, không nhơ nhớp không phiền não, không tạo tác không khởi, không sanh không diệt. Không sợ không lo, không mừng không chán không dính mắc. Không đã có, không sẽ có, không nay có. Không thể dùng tất cả ngôn thuyết phân biệt hiển bày. Bạch Thế Tôn, thân Như Lai là thế đấy, khởi quán như thế. Dùng quán này gọi là chánh quán, nếu quán khác gọi là tà quán.</p>
+<p class="viet">Khi ấy ngài Xá-lợi-phất hỏi ông Duy-ma-cật:</p>
+<p class="viet">- Ông chết ở đâu mà đến sanh ở đây?</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Pháp của Ngài đã được, có chết có sanh chăng?</p>
+<p class="viet">Xá-lợi-phất nói: - Không chết không sanh.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Nếu các pháp không có tướng chết tướng sanh, vì sao Ngài hỏi ở chỗ nào chết mà đến sanh ở đây? Ý Ngài nghĩ sao? Ví như có ông thầy huyễn, hóa ra người nam nữ, lẽ nào có chết có huyễn sanh chăng?</p>
+<p class="viet">Ngài Xá-lợi-phất nói:</p>
+<p class="viet">- Không có chết không có sanh. Ông há chẳng nghe Phật nói các pháp như tướng huyễn sao?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Đúng thế, nếu tất cả pháp như tướng huyễn, tại sao Ngài hỏi chết ở chỗ nào mà đến sanh ở đây? Thưa ngài Xá-lợi-phất, chết là pháp hư dối, tướng bại hoại; sanh là pháp hư dối, tướng tương tục. Bồ-tát tuy chết, chẳng dứt gốc lành; tuy sanh, chẳng tăng trưởng các ác.</p>
+<p class="viet">Khi ấy Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Có nước tên Diệu Hỷ, đức Phật hiệu Vô Động. Ông Duy-ma-cật ở cõi nước kia chết, rồi đến sanh ở cõi này.</p>
+<p class="viet">Ngài Xá-lợi-phất thưa:</p>
+<p class="viet">- Thật là chưa từng có. Bạch đức Thế Tôn! Người này mới hay xả bỏ cõi nước thanh tịnh, mà thích đến chỗ nhiều oán hại này.</p>
+<p class="viet">Ông Duy-ma-cật nói với ngài Xá-lợi-phất:</p>
+<p class="viet">- Ý Ngài nghĩ sao? Khi ánh sáng mặt trời xuất hiện cùng với tối có hợp chăng?</p>
+<p class="viet">Ngài Xá-lợi-phất đáp:</p>
+<p class="viet">- Không vậy! Khi ánh mặt trời xuất hiện tức không có các tối.</p>
+<p class="viet">Ông Duy-ma-cật hỏi:</p>
+<p class="viet">- Mặt trời vì sao xoay quanh cõi Diêm-phù-đề?</p>
+<p class="viet">Đáp: - Vì muốn soi sáng để trừ tối.</p>
+<p class="viet">Ông Duy-ma-cật nói:</p>
+<p class="viet">- Bồ-tát cũng như thế! Tuy sanh ở cõi nhớp nhúa, vì giáo hóa chúng sanh, không cùng ngu tối mà chung hợp vậy, chỉ diệt phiền não ngu tối cho chúng sanh thôi.</p>
+<p class="viet">Khi ấy cả đại chúng đều khao khát muốn thấy thế giới Diệu Hỷ của đức Vô Động Như Lai, cùng với chúng Bồ-tát, Thanh văn ở cõi ấy. Phật biết suy nghĩ của chúng hội, liền bảo ông Duy-ma-cật:</p>
+<p class="viet">- Này thiện nam tử! Vì chúng hội đây hãy hiện ra cõi Diệu Hỷ của đức Vô Động, và chúng ở đây đều muốn thấy chư Bồ-tát, chúng Thanh văn ở cõi nước kia.</p>
+<p class="viet">Bấy giờ ông Duy-ma-cật thầm nghĩ: “Ta sẽ không rời tòa này, tiếp nhận cõi nước Diệu Hỷ, núi Thiết Vi, núi sông, khe núi sông ngòi, biển cả suối nguồn, các núi Tu-di và mặt trăng mặt trời, các vì sao, cung điện của chư thiên, long vương, quỷ thần, Phạm thiên, cùng với những chúng Bồ-tát, Thanh văn, thành ấp xóm làng, nam nữ lớn nhỏ, cho đến đức Vô Động Như Lai, cùng với cây bồ-đề, các hoa sen đẹp, hay ở nơi mười phương mà làm Phật sự. Ba con đường báu cấp bậc từ cõi Diêm-phù-đề đến cõi trời Đao-lợi, do thềm báu này chư thiên đi xuống, thảy đều lễ kính đức Vô Động Như Lai và nghe nhận kinh pháp. Những người ở cõi Diêm-phù-đề cũng lên thềm báu đó đi đến cung trời Đao-lợi, thấy được các chư thiên kia. Thế giới Diệu Hỷ thành tựu công đức vô lượng như thế, trên đến cõi trời Sắc Cứu Cánh, dưới đến mé thủy. Dùng bàn tay mặt nắm bứt, như bàn quay của ông thợ gốm, để vào thế giới này giống như cầm vòng hoa đẹp, chỉ bày cho tất cả chúng."</p>
+<p class="viet">Khởi nghĩ như thế rồi, nhập chánh định, hiện sức thần thông dùng tay phải kia nắm lấy thế giới Diệu Hỷ để trên cõi này.</p>
+<p class="viet">Các vị Bồ-tát được thần thông và chúng Thanh văn cùng chúng thiên nhân ở cõi kia đều cất tiếng nói rằng:</p>
+<p class="viet">- Cúi xin Thế Tôn, ai nắm đem chúng con đi? Mong Ngài cứu cho.</p>
+<p class="viet">Đức Phật Vô Động nói:</p>
+<p class="viet">- Chẳng phải ta làm, đấy là sức thần thông của cư sĩ Duy-ma-cật làm.</p>
+<p class="viet">Ngoài ra, những vị chưa được thần thông không hay không biết mình bị đem đi. Thế giới Diệu Hỷ tuy vào cõi này mà không tăng giảm, khi ấy trong thế giới này cũng không thấy chật hẹp, vẫn như xưa không khác.</p>
+<p class="viet">Lúc ấy đức Phật Thích-ca-mâu-ni bảo chư đại chúng:</p>
+<p class="viet">- Các ông hãy xem thế giới Diệu Hỷ của đức Vô Động Như Lai, cõi nước kia trang nghiêm đẹp đẽ, những vị Bồ-tát hạnh thanh tịnh, chúng đệ tử thanh bạch.</p>
+<p class="viet">Cả chúng đều bạch:</p>
+<p class="viet">- Thưa vâng đã thấy.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">- Nếu Bồ-tát muốn được cõi Phật thanh tịnh như thế, phải học đạo của đức Vô Động Như Lai đã hành.</p>
+<p class="viet">Khi hiện cõi nước Diệu Hỷ, mười bốn na-do-tha người ở thế giới Ta-bà phát tâm Vô thượng Chánh đẳng Chánh giác, đều nguyện sanh về cõi Phật Diệu Hỷ. Đức Phật Thích-ca-mâu-ni liền thọ ký cho họ sẽ sanh về nước kia. Khi thế giới Diệu Hỷ đến cõi này làm những việc lợi ích kia rồi, liền trở lại chỗ cũ, cả chúng đều thấy.</p>
+<p class="viet">Phật bảo ngài Xá-lợi-phất:</p>
+<p class="viet">- Ông thấy thế giới Diệu Hỷ này và đức Phật Vô Động chăng?</p>
+<p class="viet">Xá-lợi-phất thưa:</p>
+<p class="viet">- Thưa vâng, bạch Thế Tôn, con đã thấy! Mong cho tất cả chúng sanh được cõi thanh tịnh như đức Phật Vô Động, được sức thần thông như ông Duy-ma-cật. Bạch Thế Tôn, chúng con rất thích được thiện lợi, được gặp người này thân cận cúng dường. Các chúng sanh kia, hoặc là hiện tại hoặc là sau khi Phật diệt độ, nghe kinh này cũng được thiện lợi. Huống lại nghe rồi tin hiểu, thọ trì đọc tụng giải nói, như pháp tu hành. Nếu tay được quyển kinh điển này, liền đã được kho pháp báu. Nếu có người đọc tụng giải thích các nghĩa này, như lời nói tu hành, ắt là được chư Phật hộ niệm. Nếu có người cúng dường vị này, nên biết là đang cúng dường Phật. Nếu có người biên chép thọ trì quyển kinh này, nên biết trong thất người đó có Như Lai. Nếu người nghe kinh này hay tùy hỷ, người đó ắt sẽ được Nhất thiết trí. Nếu hay tin hiểu kinh này, cho đến một bài kệ bốn câu, vì người khác nói, nên biết người ấy được thọ ký Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: Kinh Duy-ma-cật, HT. Thích Thanh Từ dịch (<a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn chánh văn, không trích phần giảng</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T14 no. 475, Duy-ma-cật Sở Thuyết Kinh, phẩm 12</div><div class="kinh-body">
 <p class="han">維摩詰所說經見阿閦佛品第十二</p>
 <p class="han">爾時世尊問維摩詰：「汝欲見如來，為以何等觀如來乎？」</p>
@@ -137,5 +242,6 @@ Tôn giả Xá-lợi-phất hỏi một câu rất bình thường: ông từ đ
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 見阿閦佛品, quyển 3, phẩm 12 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 12 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
+- **Bản Việt (toàn văn):** HT. Thích Thanh Từ dịch, Kinh Duy-ma-cật giảng giải (Thanh Từ Toàn Tập 4), chỉ trích chánh văn, không trích phần giảng - <a href="https://thientruclam.info/ht-thich-thanh-tu/thanh-tu-toan-tap-4-kinh-bo-giang-giai-4/1kinh-duy-ma-cat-giang-giai-pham-7-14" target="_blank" rel="noopener">bản gốc</a>.
+- **Bản Việt khác (đối chiếu):** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 12 - xem <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">bản gốc</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">bản gốc</a>.
 - **Đối chiếu:** SN 22.87 Vakkali, MN 72 Aggivacchagotta, SN 12.35 Avijjāpaccayā, Pháp Cú 172-173.
