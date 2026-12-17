@@ -1,18 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 4–5: rời bỏ của cải.** Thánh ni kể đã dứt bỏ của cải "không phải là ít" để xuất gia với niềm tin. Người đã quăng bỏ vàng bạc thì không nên nhận lại, vì "bạc hay vàng không đưa đến sự giác ngộ".
-
-**Kệ 6–8: hiểm họa của tham.** Tham vàng bạc là "lòng tham, là sự say đắm, sự mê muội, sự tăng trưởng nhơ bẩn". Vì nó, loài người đối chọi lẫn nhau; theo sau là giết chóc, giam cầm, mất mát, sầu muộn, than vãn.
-
-**Kệ 10, 15: dục là kẻ thù.** Các lậu hoặc không cạn kiệt nhờ vàng; "các dục là những kẻ thù, những kẻ giết người". Các dục là trở ngại, là nỗi sợ hãi, có gai nhọn.
-
-**Kệ 17–21: đám lầy của các dục.** Người ngu bị gắn vào "đám lầy của các dục" nên không biết chấm dứt sanh tử, và vì dục mà đi con đường dẫn đến cảnh khổ. Các dục sinh ra kẻ thù, là sự thiêu đốt, là mồi nhử, là lưới bẫy, là chất độc mạnh, có ít khoái lạc mà nhiều khổ.
-
-**Kệ 23 và 27: an trú và tự do.** Thánh ni quyết: sau khi vượt sự khuấy rối của các dục, "tôi sẽ an trú" trong trạng thái mát mẻ. Kệ 27 là lời của vị trời Sakka khen ngợi: nàng là người tự do, không còn nợ nần, là vị tỳ khưu ni có các căn đã được tu tập.
- "Thig 13.5 - Kệ Thánh Ni Subhā, con gái người thợ rèn (Trưởng Lão Ni Kệ)"
+title: "Thig 13.5 - Kệ Thánh Ni Subhā, con gái người thợ rèn (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.5 - Thánh ni Subhā: các dục như đống lửa"
 description: "Thig 13.5: Thánh ni Subhā, con gái người thợ rèn, khước từ thân quyến lôi kéo, quán các dục như kẻ thù, đống lửa, đầu rắn; xuất gia tám ngày chứng ba Minh."
 pubDate: 2026-12-02T15:10:00-06:00
@@ -101,6 +88,19 @@ Dưới đây trích kệ 1, 2, 3, 10, 12, 13, 14, 15, 17, 23, 25, 26, 27 và 29
 <p class="viet">Vị chúa tể của các sanh linh Sakka, cùng với hội chúng chư Thiên, bằng thần thông đã đi đến gặp và lễ bái Subhā, con gái người thợ rèn.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 4–5: rời bỏ của cải.** Thánh ni kể đã dứt bỏ của cải "không phải là ít" để xuất gia với niềm tin. Người đã quăng bỏ vàng bạc thì không nên nhận lại, vì "bạc hay vàng không đưa đến sự giác ngộ".
+
+**Kệ 6–8: hiểm họa của tham.** Tham vàng bạc là "lòng tham, là sự say đắm, sự mê muội, sự tăng trưởng nhơ bẩn". Vì nó, loài người đối chọi lẫn nhau; theo sau là giết chóc, giam cầm, mất mát, sầu muộn, than vãn.
+
+**Kệ 10, 15: dục là kẻ thù.** Các lậu hoặc không cạn kiệt nhờ vàng; "các dục là những kẻ thù, những kẻ giết người". Các dục là trở ngại, là nỗi sợ hãi, có gai nhọn.
+
+**Kệ 17–21: đám lầy của các dục.** Người ngu bị gắn vào "đám lầy của các dục" nên không biết chấm dứt sanh tử, và vì dục mà đi con đường dẫn đến cảnh khổ. Các dục sinh ra kẻ thù, là sự thiêu đốt, là mồi nhử, là lưới bẫy, là chất độc mạnh, có ít khoái lạc mà nhiều khổ.
+
+**Kệ 23 và 27: an trú và tự do.** Thánh ni quyết: sau khi vượt sự khuấy rối của các dục, "tôi sẽ an trú" trong trạng thái mát mẻ. Kệ 27 là lời của vị trời Sakka khen ngợi: nàng là người tự do, không còn nợ nần, là vị tỳ khưu ni có các căn đã được tu tập.
 
 ## Toàn văn
 

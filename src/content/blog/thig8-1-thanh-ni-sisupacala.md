@@ -1,10 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 7: thành tựu Ba Minh.** Thánh ni kể: "Sau khi lắng nghe lời nói của đức Phật, được thích thú ở lời chỉ dạy, ta đã an trú." Kết quả là Ba Minh được thành tựu, lời dạy của Đức Phật đã được thực hành. Đây là câu trả lời dứt khoát cho lời dụ dỗ về các cõi trời của Ma vương.
- "Thig 8.1 - Kệ Thánh Ni Sīsūpacālā (Trưởng Lão Ni Kệ)"
+title: "Thig 8.1 - Kệ Thánh Ni Sīsūpacālā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 8.1 - Thánh ni Sīsūpacālā: không cầu cõi trời"
 description: "Thig 8.1, Nhóm Tám: Ma Vương khuyên Thánh ni Sīsūpacālā hướng tâm về các cõi trời; Ngài đáp toàn thế giới đang bốc cháy và chỉ vui thích Giáo Pháp của đức Phật."
 pubDate: 2026-12-02T13:10:00-06:00
@@ -83,6 +78,11 @@ Bài có tám kệ. Dưới đây trích kệ 1, 2, 4, 5, 6 và 8; toàn văn xe
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig8.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 7: thành tựu Ba Minh.** Thánh ni kể: "Sau khi lắng nghe lời nói của đức Phật, được thích thú ở lời chỉ dạy, ta đã an trú." Kết quả là Ba Minh được thành tựu, lời dạy của Đức Phật đã được thực hành. Đây là câu trả lời dứt khoát cho lời dụ dỗ về các cõi trời của Ma vương.
 
 ## Toàn văn
 

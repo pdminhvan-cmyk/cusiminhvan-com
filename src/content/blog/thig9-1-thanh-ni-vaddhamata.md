@@ -1,14 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 2: hãy theo các bậc hiền trí.** Người mẹ khuyên Vaḍḍha thân cận các bậc hiền trí "không còn dục vọng, có các nghi ngờ đã được cắt đứt, có trạng thái mát mẻ". Đó là những người đã đạt đến sự chế ngự, xứng làm chỗ nương tựa.
-
-**Kệ 6: lời chứng của người mẹ.** Bà xác nhận: trong khi tham thiền không xao lãng, "tất cả các lậu hoặc của tôi đã được cạn kiệt", Ba Minh đã thành tựu. Lời khuyên vì thế xuất phát từ chính sự chứng ngộ.
-
-**Kệ 8: Vaḍḍha tỉnh ngộ.** Vaḍḍha kể: sau khi lắng nghe lời nhắc nhở của mẹ, "đấng sanh thành", vị ấy đạt đến sự chấn động trong Giáo Pháp, đưa đến sự an ổn khỏi các trói buộc. Kệ này cho thấy lời dạy của người mẹ chính là duyên giác ngộ của người con.
- "Thig 9.1 - Kệ Thánh Ni Vaḍḍhamātā (Trưởng Lão Ni Kệ)"
+title: "Thig 9.1 - Kệ Thánh Ni Vaḍḍhamātā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 9.1 - Thánh ni Vaḍḍhamātā: mẹ dạy con thành đạo"
 description: "Thig 9.1, Nhóm Chín: Thánh ni Vaḍḍhamātā khuyên con trai Vaḍḍha theo đạo lộ chấm dứt khổ; người con nghe lời mẹ, tinh tấn và chạm đến sự An Tịnh tối thượng."
 pubDate: 2026-12-02T13:20:00-06:00
@@ -87,6 +78,15 @@ Bài có chín kệ. Dưới đây trích kệ 1, 3, 4, 5, 7 và 9; toàn văn x
 <p class="viet">Tôi đây, có sự ra sức, có bản tánh cương quyết, ngày và đêm không biếng nhác, trong khi được người mẹ khích lệ, tôi đã chạm đến sự An Tịnh tối thượng.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig9.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig9.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: hãy theo các bậc hiền trí.** Người mẹ khuyên Vaḍḍha thân cận các bậc hiền trí "không còn dục vọng, có các nghi ngờ đã được cắt đứt, có trạng thái mát mẻ". Đó là những người đã đạt đến sự chế ngự, xứng làm chỗ nương tựa.
+
+**Kệ 6: lời chứng của người mẹ.** Bà xác nhận: trong khi tham thiền không xao lãng, "tất cả các lậu hoặc của tôi đã được cạn kiệt", Ba Minh đã thành tựu. Lời khuyên vì thế xuất phát từ chính sự chứng ngộ.
+
+**Kệ 8: Vaḍḍha tỉnh ngộ.** Vaḍḍha kể: sau khi lắng nghe lời nhắc nhở của mẹ, "đấng sanh thành", vị ấy đạt đến sự chấn động trong Giáo Pháp, đưa đến sự an ổn khỏi các trói buộc. Kệ này cho thấy lời dạy của người mẹ chính là duyên giác ngộ của người con.
 
 ## Toàn văn
 

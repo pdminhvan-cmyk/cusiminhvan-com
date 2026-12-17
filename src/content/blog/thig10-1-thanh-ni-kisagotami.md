@@ -1,14 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 4: khổ của thân phận người nữ.** Kệ mở đầu bằng lời đã được "đấng Điều Ngự Trượng Phu nói đến": bản thể người nữ là khổ, chung chồng cũng là khổ. Đây là phần trải nghiệm riêng mà Thánh ni dùng làm nền cho câu chuyện của mình.
-
-**Kệ 5–6: sinh nở và mất mát.** Kệ 5 kể nỗi khổ của người nữ mang thai nghịch tử. Kệ 6 kể chính Thánh ni: gần lúc sanh, trên đường về nhà mẹ, thấy chồng chết và phải sanh con ngay trên đường.
-
-**Kệ 8: nước mắt vô ngần.** Lời này gọi bà là "người đàn bà khốn khổ có gia tộc đã bị tiêu tán": khổ đau bà đã gánh chịu là vô ngần, nước mắt đã đổ ra qua nhiều đời. Kệ này nối nỗi đau một đời với vòng luân hồi dài.
- "Thig 10.1 - Kệ Thánh Ni Kisāgotamī (Trưởng Lão Ni Kệ)"
+title: "Thig 10.1 - Kệ Thánh Ni Kisāgotamī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 10.1 - Thánh ni Kisāgotamī: bạn lành, Bất Tử"
 description: "Thig 10.1, Nhóm Mười Một: Thánh ni Kisāgotamī ca ngợi bạn lành, nói về khổ đau của người nữ, và tuyên bố đã chứng đắc sự Bất Tử, đặt xuống gánh nặng."
 pubDate: 2026-12-02T13:30:00-06:00
@@ -88,6 +79,15 @@ Dưới đây trích kệ 1, 2, 3, 7, 9, 10 và 11; toàn văn xem ở link ngu�
 <p class="viet">Tôi có mũi tên đã được nhổ lên, có gánh nặng đã được đặt xuống, có việc cần làm đã được làm xong. Trưởng lão ni Kisāgotamī, với tâm đã được giải thoát, đã nói lên điều này.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig10.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig10.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 4: khổ của thân phận người nữ.** Kệ mở đầu bằng lời đã được "đấng Điều Ngự Trượng Phu nói đến": bản thể người nữ là khổ, chung chồng cũng là khổ. Đây là phần trải nghiệm riêng mà Thánh ni dùng làm nền cho câu chuyện của mình.
+
+**Kệ 5–6: sinh nở và mất mát.** Kệ 5 kể nỗi khổ của người nữ mang thai nghịch tử. Kệ 6 kể chính Thánh ni: gần lúc sanh, trên đường về nhà mẹ, thấy chồng chết và phải sanh con ngay trên đường.
+
+**Kệ 8: nước mắt vô ngần.** Lời này gọi bà là "người đàn bà khốn khổ có gia tộc đã bị tiêu tán": khổ đau bà đã gánh chịu là vô ngần, nước mắt đã đổ ra qua nhiều đời. Kệ này nối nỗi đau một đời với vòng luân hồi dài.
 
 ## Toàn văn
 

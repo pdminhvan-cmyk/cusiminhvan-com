@@ -1,20 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 2: người cha thắc mắc.** Người cha hỏi: con dâng cúng cơm nước cho các vị Sa-môn nhiều lắm, vì sao các vị ấy được con quý mến? Ông cho rằng họ lười làm việc, chỉ sống nhờ người khác.
-
-**Kệ 4, 6, 8: Rohiṇī ngợi ca các Sa-môn.** Cô hứa "sẽ ngợi ca với cha về trí tuệ, giới hạnh, và sự nỗ lực" của các vị. Các vị "giũ bỏ ba gốc rễ của việc ác", có các việc làm trong sạch. Các vị "trong trắng như là vỏ sò và ngọc trai", trong sạch cả trong lẫn ngoài.
-
-**Kệ 9–11: học, hành và an tịnh.** Các vị có sự nghe nhiều, ghi nhớ Giáo Pháp, sống theo Giáo Pháp, thuyết giảng mục đích và ý nghĩa. Các vị có tâm định, chánh niệm, ưa nơi xa vắng, lời nói đúng đắn, không tự kiêu, "nhận biết sự chấm dứt khổ đau".
-
-**Kệ 13–14: không cất chứa.** Các vị không cất chứa vật sở hữu trong kho, trong chum, trong giỏ; không giữ vàng khối, vàng ròng, bạc nén. Các vị "duy trì sự sống với vật trong hiện tại", nên được cô quý mến.
-
-**Kệ 16–18: người cha tin nhận.** Người cha thốt lên: "Này con gái quý mến, quả thật là điều tốt đẹp cho chúng ta!", và nhận ra "thửa ruộng phước vô thượng này". Rohiṇī khuyên: nếu cha sợ khổ, hãy nương tựa Đức Phật, Giáo Pháp và Hội Chúng, thọ trì giới.
-
-**Kệ 20: lời chứng của người cha.** Người cha sau này xuất gia, tự nói: trước đây tôi là thân quyến của Phạm Thiên, nay tôi là vị Bà-la-môn đích thực, có ba Minh, đã tắm sạch. Chữ "Bà-la-môn" ở đây được dùng theo nghĩa của Giáo Pháp: người đã dứt ác.
- "Thig 13.2 - Kệ Thánh Ni Rohiṇī (Trưởng Lão Ni Kệ)"
+title: "Thig 13.2 - Kệ Thánh Ni Rohiṇī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.2 - Thánh ni Rohiṇī: vì sao quý các Sa-môn"
 description: "Thig 13.2, Nhóm Hai Mươi: người cha chê các Sa-môn lười biếng; Thánh ni Rohiṇī đáp từng điều vì sao các Sa-môn được quý mến, và người cha quy y Tam Bảo."
 pubDate: 2026-12-02T14:20:00-06:00
@@ -93,6 +78,21 @@ Dưới đây trích kệ 1, 3, 5, 7, 12 và 15; toàn văn xem ở link nguồn
 <p class="viet">Đã được xuất gia từ các gia tộc khác nhau, từ các xứ sở khác nhau, các vị quý mến lẫn nhau; vì thế các vị Sa-môn được con quý mến.’</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: người cha thắc mắc.** Người cha hỏi: con dâng cúng cơm nước cho các vị Sa-môn nhiều lắm, vì sao các vị ấy được con quý mến? Ông cho rằng họ lười làm việc, chỉ sống nhờ người khác.
+
+**Kệ 4, 6, 8: Rohiṇī ngợi ca các Sa-môn.** Cô hứa "sẽ ngợi ca với cha về trí tuệ, giới hạnh, và sự nỗ lực" của các vị. Các vị "giũ bỏ ba gốc rễ của việc ác", có các việc làm trong sạch. Các vị "trong trắng như là vỏ sò và ngọc trai", trong sạch cả trong lẫn ngoài.
+
+**Kệ 9–11: học, hành và an tịnh.** Các vị có sự nghe nhiều, ghi nhớ Giáo Pháp, sống theo Giáo Pháp, thuyết giảng mục đích và ý nghĩa. Các vị có tâm định, chánh niệm, ưa nơi xa vắng, lời nói đúng đắn, không tự kiêu, "nhận biết sự chấm dứt khổ đau".
+
+**Kệ 13–14: không cất chứa.** Các vị không cất chứa vật sở hữu trong kho, trong chum, trong giỏ; không giữ vàng khối, vàng ròng, bạc nén. Các vị "duy trì sự sống với vật trong hiện tại", nên được cô quý mến.
+
+**Kệ 16–18: người cha tin nhận.** Người cha thốt lên: "Này con gái quý mến, quả thật là điều tốt đẹp cho chúng ta!", và nhận ra "thửa ruộng phước vô thượng này". Rohiṇī khuyên: nếu cha sợ khổ, hãy nương tựa Đức Phật, Giáo Pháp và Hội Chúng, thọ trì giới.
+
+**Kệ 20: lời chứng của người cha.** Người cha sau này xuất gia, tự nói: trước đây tôi là thân quyến của Phạm Thiên, nay tôi là vị Bà-la-môn đích thực, có ba Minh, đã tắm sạch. Chữ "Bà-la-môn" ở đây được dùng theo nghĩa của Giáo Pháp: người đã dứt ác.
 
 ## Toàn văn
 

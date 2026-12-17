@@ -1,18 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-Mỗi kệ của Thánh ni Ambapālī đặt hai thời điểm cạnh nhau: vẻ đẹp "trước đây" và sự tàn phai "bởi tuổi già", rồi khép bằng câu "lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác". Phần nguyên văn ở đầu bài trích vài kệ; dưới đây dẫn giải các kệ còn lại theo thứ tự.
-
-**Kệ 2–4: mái tóc.** Mái đầu từng "đầy những bông hoa, được tỏa hương tựa như cái hộp thơm", nay có mùi như lông chó. Tóc từng như khu rừng khéo trồng, được chải bằng lược và kim găm, nay lơ thơ; từng điểm vàng, tết bím xinh, nay thành đầu sói.
-
-**Kệ 5, 7–8: lông mày, mũi, tai.** Cặp lông mày như nét vẽ của người thợ, nay "bị giăng ngang với những nếp nhăn". Lỗ mũi như đỉnh chóp thanh tú, nay như bị quắt lại. Hai dái tai như vòng xuyến khéo gia công, nay cũng chảy xệ, nhăn nheo.
-
-**Kệ 11–14: cổ, tay, ngực.** Cổ "tựa như vỏ sò (có ba ngấn) mềm mại", hai cánh tay tròn như thanh gài cửa, bàn tay đeo nhẫn vàng thanh nhã: tất cả đều bị tuổi già làm cho khác đi. Bộ ngực từng đầy đặn, dựng đứng, nay thõng xuống như túi nước rỗng.
-
-**Kệ 15–18: thân, đùi, chân.** Thân thể từng như lát vàng đánh bóng, nay phủ đầy nếp nhăn. Đùi như vòi voi, ống chân đeo kiềng vàng, bàn chân như phủ bông gòn: tuổi già làm tất cả khô héo, nứt nẻ. Chuỗi kệ dẫn đến kết luận của bài: thân này là nơi trú của nhiều khổ, và lời Đức Phật về vô thường là không sai khác.
- "Thig 13.1 - Kệ Thánh Ni Ambapālī (Trưởng Lão Ni Kệ)"
+title: "Thig 13.1 - Kệ Thánh Ni Ambapālī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.1 - Thánh ni Ambapālī: thân xác và tuổi già"
 description: "Thig 13.1, Nhóm Hai Mươi: Thánh ni Ambapālī đối chiếu từng nét đẹp xưa với dấu tuổi già, mỗi kệ kết bằng câu lời bậc Tuyên Thuyết Sự Thật là không sai khác."
 pubDate: 2026-12-02T14:10:00-06:00
@@ -90,6 +77,19 @@ Dưới đây trích kệ 1, 6, 9, 10 và 19; toàn văn xem ở link nguồn.
 <p class="viet">Thân xác này đã trở nên như thế này, già cỗi, nơi chứa đựng nhiều khổ đau, ngôi nhà cũ kỹ bị rơi xuống các lớp vữa hồ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+Mỗi kệ của Thánh ni Ambapālī đặt hai thời điểm cạnh nhau: vẻ đẹp "trước đây" và sự tàn phai "bởi tuổi già", rồi khép bằng câu "lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác". Phần nguyên văn ở đầu bài trích vài kệ; dưới đây dẫn giải các kệ còn lại theo thứ tự.
+
+**Kệ 2–4: mái tóc.** Mái đầu từng "đầy những bông hoa, được tỏa hương tựa như cái hộp thơm", nay có mùi như lông chó. Tóc từng như khu rừng khéo trồng, được chải bằng lược và kim găm, nay lơ thơ; từng điểm vàng, tết bím xinh, nay thành đầu sói.
+
+**Kệ 5, 7–8: lông mày, mũi, tai.** Cặp lông mày như nét vẽ của người thợ, nay "bị giăng ngang với những nếp nhăn". Lỗ mũi như đỉnh chóp thanh tú, nay như bị quắt lại. Hai dái tai như vòng xuyến khéo gia công, nay cũng chảy xệ, nhăn nheo.
+
+**Kệ 11–14: cổ, tay, ngực.** Cổ "tựa như vỏ sò (có ba ngấn) mềm mại", hai cánh tay tròn như thanh gài cửa, bàn tay đeo nhẫn vàng thanh nhã: tất cả đều bị tuổi già làm cho khác đi. Bộ ngực từng đầy đặn, dựng đứng, nay thõng xuống như túi nước rỗng.
+
+**Kệ 15–18: thân, đùi, chân.** Thân thể từng như lát vàng đánh bóng, nay phủ đầy nếp nhăn. Đùi như vòi voi, ống chân đeo kiềng vàng, bàn chân như phủ bông gòn: tuổi già làm tất cả khô héo, nứt nẻ. Chuỗi kệ dẫn đến kết luận của bài: thân này là nơi trú của nhiều khổ, và lời Đức Phật về vô thường là không sai khác.
 
 ## Toàn văn
 

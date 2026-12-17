@@ -1,16 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 2: dây trói của tình thân.** Cāpā chọc giỡn đứa con trai để níu chân Upaka, người tưởng mình "vô cùng cởi mở". Upaka thấy đó là sự trói buộc và quyết cắt đứt để xuất gia.
-
-**Kệ 4–8: lời níu kéo.** Upaka nói: "Tôi sẽ rời khỏi Nālā", không ở lại nơi sắc đẹp nữ nhân trói buộc người tu. Cāpā van nài: "Chàng Kāḷa ơi, chàng hãy quay về, chàng hãy thọ hưởng các dục lạc giống như trước đây", và tự ví mình như chồi takkārī trổ hoa trên đỉnh núi, tay chân bôi trầm hương vàng, mặc vải Kāsī. Upaka đáp: chỉ một phần tư điều ấy cũng đủ quý với người đang khát dục, nhưng không phải với vị ấy.
-
-**Kệ 10, 12–14: dùng con để giữ chồng.** Cāpā nhắc: đứa con trai này "là do chàng đã tạo ra", rồi dọa làm hại đứa bé. Upaka đáp: dù nàng có đem con cho chó rừng, ta cũng không quay lại vì đứa con. Cāpā đành hỏi: "Này chàng Kāḷa, chàng sẽ đi đâu?"
-
-**Kệ 17–18: gửi lời kính lễ.** Cāpā nhờ Upaka thuật lại với "đấng Bảo Hộ Thế Gian vô thượng" sự kính lễ của nàng. Upaka nhận lời và đi đến bên Đức Phật; về sau Cāpā cũng xuất gia, như phần cuối bài kể.
- "Thig 13.3 - Kệ Thánh Ni Cāpā (Trưởng Lão Ni Kệ)"
+title: "Thig 13.3 - Kệ Thánh Ni Cāpā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.3 - Thánh ni Cāpā: Kāḷa ra đi tìm Đạo Sư"
 description: "Thig 13.3, Nhóm Hai Mươi: Cāpā níu giữ người chồng Kāḷa bằng sắc đẹp và đứa con; Kāḷa vẫn đến sông Nerañjarā gặp đức Phật, xuất gia và thành tựu Ba Minh."
 pubDate: 2026-12-02T14:30:00-06:00
@@ -92,6 +81,17 @@ Dưới đây trích kệ 1, 3, 9, 11, 15, 16, 19, 20 và 21; toàn văn xem ở
 <p class="viet">Sau khi đảnh lễ hai bàn chân của Ngài, sau khi hướng bên phải nhiễu quanh Ngài, sau khi trình lên (vật cúng dường) của Cāpā, vị ấy đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: dây trói của tình thân.** Cāpā chọc giỡn đứa con trai để níu chân Upaka, người tưởng mình "vô cùng cởi mở". Upaka thấy đó là sự trói buộc và quyết cắt đứt để xuất gia.
+
+**Kệ 4–8: lời níu kéo.** Upaka nói: "Tôi sẽ rời khỏi Nālā", không ở lại nơi sắc đẹp nữ nhân trói buộc người tu. Cāpā van nài: "Chàng Kāḷa ơi, chàng hãy quay về, chàng hãy thọ hưởng các dục lạc giống như trước đây", và tự ví mình như chồi takkārī trổ hoa trên đỉnh núi, tay chân bôi trầm hương vàng, mặc vải Kāsī. Upaka đáp: chỉ một phần tư điều ấy cũng đủ quý với người đang khát dục, nhưng không phải với vị ấy.
+
+**Kệ 10, 12–14: dùng con để giữ chồng.** Cāpā nhắc: đứa con trai này "là do chàng đã tạo ra", rồi dọa làm hại đứa bé. Upaka đáp: dù nàng có đem con cho chó rừng, ta cũng không quay lại vì đứa con. Cāpā đành hỏi: "Này chàng Kāḷa, chàng sẽ đi đâu?"
+
+**Kệ 17–18: gửi lời kính lễ.** Cāpā nhờ Upaka thuật lại với "đấng Bảo Hộ Thế Gian vô thượng" sự kính lễ của nàng. Upaka nhận lời và đi đến bên Đức Phật; về sau Cāpā cũng xuất gia, như phần cuối bài kể.
 
 ## Toàn văn
 

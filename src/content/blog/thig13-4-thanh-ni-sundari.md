@@ -1,20 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 5: câu hỏi của vị Bà-la-môn.** Ông Sujāta ngạc nhiên vì bà Vāseṭṭhī đã từng khổ vì mất con mà nay nói lời vững vàng: "Sau khi biết Giáo Pháp của ai mà bà nói lời vững chãi như thế?" Câu hỏi mở đường cho cuộc tìm đến Đức Phật.
-
-**Kệ 8–9: đến thành Mithilā nghe pháp.** Ông quyết đi về thành Mithilā, mong Đức Thế Tôn giúp mình thoát khổ. Đấng Hiền Trí thuyết cho ông về Khổ, nguồn gốc của Khổ, sự diệt Khổ và đạo lộ Thánh tám chi phần.
-
-**Kệ 11–14: cỗ xe và một ngàn đồng tiền.** Vị Bà-la-môn xuất gia, bảo người đánh xe đem cỗ xe về và chúc bà Bà-la-môn mạnh khỏe. Bà vui mừng khi biết ông đã có ba Minh, định thưởng người đánh xe. Người đánh xe từ chối, xin để lại cỗ xe và một ngàn đồng tiền, vì chính anh cũng sẽ xuất gia.
-
-**Kệ 17: Sundarī xin xuất gia.** Người mẹ chúc: mong ý định con ước nguyện được thành tựu. Bà nhắc rằng đời sống tu là khất thực, mặc y phấn tảo, và đó là con đường đưa đến sự vô lậu.
-
-**Kệ 21–22: Sundarī đến trước Đức Phật.** Lời kệ mời Sundarī nhìn bậc Đạo Sư "có sắc màu vàng, có làn da màu vàng". Rồi lời thưa lên Đức Phật: hãy nhìn Sundarī đang đến, đã hoàn toàn giải thoát, không còn mầm mống tái sanh.
-
-**Kệ 25: lời Đức Phật xác nhận.** Đức Phật nói: "Này vị ni hiền thiện, cô đây có việc đã đi đến tốt đẹp". Vị nào đã chế ngự, đã dứt các trói buộc thì đến như vậy là đến đúng chỗ.
- "Thig 13.4 - Kệ Thánh Ni Sundarī (Trưởng Lão Ni Kệ)"
+title: "Thig 13.4 - Kệ Thánh Ni Sundarī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.4 - Thánh ni Sundarī: rống tiếng sư tử"
 description: "Thig 13.4, Nhóm Hai Mươi: Vāseṭṭhī hết sầu nhờ nghe Pháp; ông Sujāta xuất gia, rồi Thánh ni Sundarī cũng xuất gia, chứng ba Minh, đến đảnh lễ đức Phật."
 pubDate: 2026-12-02T15:00:00-06:00
@@ -102,6 +87,21 @@ Dưới đây trích kệ 1-4, 6, 7, 11, 16, 17, 19, 20, 24 và 25; toàn văn x
 <p class="viet">Ngài là đức Phật. Ngài là bậc Đạo Sư. Bạch đấng Bà-la-môn, con là người con gái chính thống của Ngài, đã được sanh ra từ miệng, có phận sự đã làm xong, không còn lậu hoặc.’</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 5: câu hỏi của vị Bà-la-môn.** Ông Sujāta ngạc nhiên vì bà Vāseṭṭhī đã từng khổ vì mất con mà nay nói lời vững vàng: "Sau khi biết Giáo Pháp của ai mà bà nói lời vững chãi như thế?" Câu hỏi mở đường cho cuộc tìm đến Đức Phật.
+
+**Kệ 8–9: đến thành Mithilā nghe pháp.** Ông quyết đi về thành Mithilā, mong Đức Thế Tôn giúp mình thoát khổ. Đấng Hiền Trí thuyết cho ông về Khổ, nguồn gốc của Khổ, sự diệt Khổ và đạo lộ Thánh tám chi phần.
+
+**Kệ 11–14: cỗ xe và một ngàn đồng tiền.** Vị Bà-la-môn xuất gia, bảo người đánh xe đem cỗ xe về và chúc bà Bà-la-môn mạnh khỏe. Bà vui mừng khi biết ông đã có ba Minh, định thưởng người đánh xe. Người đánh xe từ chối, xin để lại cỗ xe và một ngàn đồng tiền, vì chính anh cũng sẽ xuất gia.
+
+**Kệ 17: Sundarī xin xuất gia.** Người mẹ chúc: mong ý định con ước nguyện được thành tựu. Bà nhắc rằng đời sống tu là khất thực, mặc y phấn tảo, và đó là con đường đưa đến sự vô lậu.
+
+**Kệ 21–22: Sundarī đến trước Đức Phật.** Lời kệ mời Sundarī nhìn bậc Đạo Sư "có sắc màu vàng, có làn da màu vàng". Rồi lời thưa lên Đức Phật: hãy nhìn Sundarī đang đến, đã hoàn toàn giải thoát, không còn mầm mống tái sanh.
+
+**Kệ 25: lời Đức Phật xác nhận.** Đức Phật nói: "Này vị ni hiền thiện, cô đây có việc đã đi đến tốt đẹp". Vị nào đã chế ngự, đã dứt các trói buộc thì đến như vậy là đến đúng chỗ.
 
 ## Toàn văn
 

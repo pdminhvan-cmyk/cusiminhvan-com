@@ -1,22 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 3: điều học của bậc Thiện Thệ.** Thánh ni Subhā nói với kẻ chặn đường rằng điều học này đã được bậc Thiện Thệ thuyết giảng, và bà là người hoàn toàn trong sạch, không bợn nhơ. Vì sao kẻ ấy lại cản lối bà?
-
-**Kệ 6–8: cảnh rừng mùa xuân.** Kẻ chặn đường tả cây cối "vươn lên với bụi phấn của những bông hoa", ngọn cây như đang chuyển động khi gió lay. Hắn nhắc: nàng một mình mà muốn vào khu rừng lớn, vắng vẻ, đáng sợ, có thú dữ lai vãng.
-
-**Kệ 9–13: lời dụ dỗ.** Hắn ví bà "như con búp bê làm bằng vàng, tựa như nàng tiên ở vườn hoa Cittaratha", hứa chiều theo mọi sai bảo. Hắn mời bà về ở trong nhà, mặc vải Kāsī tinh tế, đeo tràng hoa, nằm giường quý có màn che sạch.
-
-**Kệ 16–18: say mê đôi mắt.** Hắn khen đôi mắt như mắt nai cái, như chóp đỉnh đóa sen xanh trên khuôn mặt như vàng. Hắn nói dù nàng đi xa, ta vẫn nhớ đến đôi mắt có "lông mi dài" và "cái nhìn trong trắng".
-
-**Kệ 21–22, 24: Thánh ni trả lời.** Bà ví sự luyến ái như tàn lửa văng ra từ chậu than hồng, như bát chất độc. Người nữ chưa quán xét năm uẩn, chưa phụng sự bậc Đạo Sư thì có thể bị lừa; còn bà là "nữ đệ tử của bậc Thiện Thệ", đi trên chiếc xe Đạo Lộ tám chi phần.
-
-**Kệ 28–30: thân như tranh vẽ.** Bà ví thân này như bức tranh vẽ người trên tường, như ảo ảnh, như cây bằng vàng trong giấc mơ. Con mắt chỉ như "viên bi tròn được đặt vào cái hốc", có bong bóng và nước mắt ở giữa.
-
-**Kệ 33: kẻ chặn đường hối lỗi.** Thấy bà móc mắt trao cho, hắn hết tham ái, xin lỗi: xúc phạm người như thế này khác nào "ôm lấy ngọn lửa cháy bùng", cầm lấy rắn độc. Hắn mong bà được an lành và tha thứ.
- "Thig 14.1 - Kệ Thánh Ni Subhā ở vườn xoài Jīvaka (Trưởng Lão Ni Kệ)"
+title: "Thig 14.1 - Kệ Thánh Ni Subhā ở vườn xoài Jīvaka (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 14.1 - Thánh ni Subhā: con mắt trao kẻ vô lại"
 description: "Thig 14.1, Nhóm Ba Mươi: kẻ vô lại chặn Thánh ni Subhā ở vườn xoài Jīvaka, mê đôi mắt Ngài; Ngài giảng thân như con rối, móc mắt trao gã, gã xin thứ lỗi."
 pubDate: 2026-12-02T15:20:00-06:00
@@ -103,6 +86,23 @@ Dưới đây trích kệ 1, 2, 4, 5, 14, 15, 19, 20, 23, 25, 26, 31, 32 và 34;
 <p class="viet">Và đã được tự do lìa khỏi gã ấy, vị tỳ khưu ni ấy đã đi đến gặp đức Phật cao quý. Sau khi nhìn thấy tướng trạng phước báu cao quý, con mắt đã trở nên giống như tình trạng trước đây.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig14.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig14.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 3: điều học của bậc Thiện Thệ.** Thánh ni Subhā nói với kẻ chặn đường rằng điều học này đã được bậc Thiện Thệ thuyết giảng, và bà là người hoàn toàn trong sạch, không bợn nhơ. Vì sao kẻ ấy lại cản lối bà?
+
+**Kệ 6–8: cảnh rừng mùa xuân.** Kẻ chặn đường tả cây cối "vươn lên với bụi phấn của những bông hoa", ngọn cây như đang chuyển động khi gió lay. Hắn nhắc: nàng một mình mà muốn vào khu rừng lớn, vắng vẻ, đáng sợ, có thú dữ lai vãng.
+
+**Kệ 9–13: lời dụ dỗ.** Hắn ví bà "như con búp bê làm bằng vàng, tựa như nàng tiên ở vườn hoa Cittaratha", hứa chiều theo mọi sai bảo. Hắn mời bà về ở trong nhà, mặc vải Kāsī tinh tế, đeo tràng hoa, nằm giường quý có màn che sạch.
+
+**Kệ 16–18: say mê đôi mắt.** Hắn khen đôi mắt như mắt nai cái, như chóp đỉnh đóa sen xanh trên khuôn mặt như vàng. Hắn nói dù nàng đi xa, ta vẫn nhớ đến đôi mắt có "lông mi dài" và "cái nhìn trong trắng".
+
+**Kệ 21–22, 24: Thánh ni trả lời.** Bà ví sự luyến ái như tàn lửa văng ra từ chậu than hồng, như bát chất độc. Người nữ chưa quán xét năm uẩn, chưa phụng sự bậc Đạo Sư thì có thể bị lừa; còn bà là "nữ đệ tử của bậc Thiện Thệ", đi trên chiếc xe Đạo Lộ tám chi phần.
+
+**Kệ 28–30: thân như tranh vẽ.** Bà ví thân này như bức tranh vẽ người trên tường, như ảo ảnh, như cây bằng vàng trong giấc mơ. Con mắt chỉ như "viên bi tròn được đặt vào cái hốc", có bong bóng và nước mắt ở giữa.
+
+**Kệ 33: kẻ chặn đường hối lỗi.** Thấy bà móc mắt trao cho, hắn hết tham ái, xin lỗi: xúc phạm người như thế này khác nào "ôm lấy ngọn lửa cháy bùng", cầm lấy rắn độc. Hắn mong bà được an lành và tha thứ.
 
 ## Toàn văn
 

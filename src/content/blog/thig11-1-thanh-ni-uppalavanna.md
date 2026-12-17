@@ -1,14 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 2: dục là ô uế.** Thánh ni thốt lên: "Thật ghê tởm, các dục là không trong sạch, có mùi khó chịu, có nhiều phiền toái", nhắc lại cảnh mẹ và con gái cùng chung một chồng. Từ đó sinh tâm nhàm chán và xuất gia.
-
-**Kệ 6: thần thông đảnh lễ Đức Phật.** Thánh ni hóa hiện chiếc xe bốn ngựa bằng thần thông rồi đảnh lễ hai bàn chân Đức Phật, "đấng Bảo Hộ Thế Gian". Thần thông ở đây phục vụ việc tôn kính bậc Đạo Sư, không để khoe.
-
-**Kệ 9–10: đáp lời Ma vương.** Thánh ni nói với Ma vương: ta có thể biến mất, đi vào bụng ngươi hoặc đứng giữa hai lông mày ngươi mà ngươi không thấy. Kệ 10 nêu căn cứ: "các nền tảng của thần thông đã khéo được tu tập, sáu Thắng Trí đã được ta chứng ngộ".
- "Thig 11.1 - Kệ Thánh Ni Uppalavaṇṇā (Trưởng Lão Ni Kệ)"
+title: "Thig 11.1 - Kệ Thánh Ni Uppalavaṇṇā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 11.1 - Thánh ni Uppalavaṇṇā: sáu Thắng Trí"
 description: "Thig 11.1, Nhóm Mười Hai: Thánh ni Uppalavaṇṇā thấy điều bất lợi của các dục, xuất gia ở Rājagaha, chứng sáu Thắng Trí và đứng vững không sợ hãi trước Ma Vương."
 pubDate: 2026-12-02T13:40:00-06:00
@@ -88,6 +79,15 @@ Dưới đây trích kệ 1, 3, 5, 7, 8, 11 và 12; toàn văn xem ở link ngu�
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig11.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig11.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: dục là ô uế.** Thánh ni thốt lên: "Thật ghê tởm, các dục là không trong sạch, có mùi khó chịu, có nhiều phiền toái", nhắc lại cảnh mẹ và con gái cùng chung một chồng. Từ đó sinh tâm nhàm chán và xuất gia.
+
+**Kệ 6: thần thông đảnh lễ Đức Phật.** Thánh ni hóa hiện chiếc xe bốn ngựa bằng thần thông rồi đảnh lễ hai bàn chân Đức Phật, "đấng Bảo Hộ Thế Gian". Thần thông ở đây phục vụ việc tôn kính bậc Đạo Sư, không để khoe.
+
+**Kệ 9–10: đáp lời Ma vương.** Thánh ni nói với Ma vương: ta có thể biến mất, đi vào bụng ngươi hoặc đứng giữa hai lông mày ngươi mà ngươi không thấy. Kệ 10 nêu căn cứ: "các nền tảng của thần thông đã khéo được tu tập, sáu Thắng Trí đã được ta chứng ngộ".
 
 ## Toàn văn
 

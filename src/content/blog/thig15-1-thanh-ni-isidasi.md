@@ -1,22 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-**Kệ 6–12: người con dâu mẫu mực.** Isidāsī kể cha là thương buôn ở Ujjenī; bà được gả cho một gia tộc thượng lưu ở Sāketa. Bà sáng tối cúi đầu thể hiện lòng tôn kính cha mẹ chồng, nhường chỗ cho anh chị em và người tùy tùng của chồng, lo đủ cơm nước. Bà thức dậy đúng giờ, rửa tay chân ở ngưỡng cửa, tự tay trang điểm cho chồng như một người nữ tỳ.
-
-**Kệ 15–20: bị chồng ruồng bỏ.** Người chồng vẫn nói với cha mẹ: "Con sẽ không sống với Isidāsī". Cha mẹ chồng bênh bà là sáng suốt, dậy sớm, không biếng nhác, và hỏi bà đã phạm lỗi gì. Bà đáp: con không phạm tội, không gây hại, không nói lời hỗn xược; nhưng họ vẫn đưa bà về nhà cha.
-
-**Kệ 21–26: lần gả thứ hai và thứ ba.** Cha gả bà cho một người giàu thuộc gia tộc thứ nhì; được một tháng, ông ấy cũng đuổi đi. Cha gả tiếp cho một người khất thực; nửa tháng sau, người ấy xin lại mảnh vải và cái bát để ra đi, dù cả nhà hỏi có gì chưa vừa ý.
-
-**Kệ 28–31: gặp ni sư Jinadattā.** Ni sư Jinadattā, vị rành về Luật, nghe nhiều, đầy đủ giới hạnh, đi khất thực ngang nhà. Isidāsī sắp ghế, cúng dường, rồi xin xuất gia. Cha muốn bà tu ngay tại nhà, nhưng bà vẫn khóc xin, và cuối cùng được cho phép.
-
-**Kệ 37–39: quả của tà dâm đời trước.** Bà nhớ lại: đời xưa làm thợ kim hoàn, đã đi lại với vợ người, nên chết đi bị nung nấu ở địa ngục lâu dài. Rồi tái sinh làm khỉ con, bị con khỉ chúa thiến đi.
-
-**Kệ 40–42: làm dê, làm bò.** Bà sanh làm con dê, bị thiến, khổ vì dòi ăn trong mười hai năm. Rồi làm con bê đực của người buôn bò, kéo cày, gánh xe, mù lòa, không còn sức khỏe.
-
-**Kệ 43–47: những kiếp người khổ.** Bà sanh làm con của nữ tỳ ngoài đường phố, không phải nam cũng không phải nữ; ba mươi tuổi thì chết. Rồi làm bé gái nhà người kéo xe nghèo, bị người điều khiển đoàn xe lôi đi vì món nợ. Năm mười sáu tuổi bị gả làm vợ lẽ, và đã gây chia rẽ với người vợ có đức hạnh; quả ấy đến đời này thành việc bị chồng ruồng bỏ.
- "Thig 15.1 - Kệ Thánh Ni Isidāsī (Trưởng Lão Ni Kệ)"
+title: "Thig 15.1 - Kệ Thánh Ni Isidāsī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 15.1 - Thánh ni Isidāsī: bảy kiếp và quả nghiệp"
 description: "Thig 15.1, Nhóm Bốn Mươi: Thánh ni Isidāsī kể với Thánh ni Bodhī ba lần bị chồng ruồng bỏ, xuất gia, chứng ba Minh trong bảy ngày và thấy bảy kiếp quá khứ."
 pubDate: 2026-12-02T16:00:00-06:00
@@ -104,6 +87,23 @@ Bài kệ dài 48 kệ. Dưới đây trích kệ 1-5, 14, 17, 27, 32-36, 38 và
 <p class="viet">Việc ấy là quả của nghiệp của tôi đây, là việc họ đã ruồng rẫy tôi rồi ra đi, trong khi tôi phục vụ tựa như nữ tỳ. Dầu vậy, đối với điều ấy, tôi đã thực hiện sự chấm dứt.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig15.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig15.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 6–12: người con dâu mẫu mực.** Isidāsī kể cha là thương buôn ở Ujjenī; bà được gả cho một gia tộc thượng lưu ở Sāketa. Bà sáng tối cúi đầu thể hiện lòng tôn kính cha mẹ chồng, nhường chỗ cho anh chị em và người tùy tùng của chồng, lo đủ cơm nước. Bà thức dậy đúng giờ, rửa tay chân ở ngưỡng cửa, tự tay trang điểm cho chồng như một người nữ tỳ.
+
+**Kệ 15–20: bị chồng ruồng bỏ.** Người chồng vẫn nói với cha mẹ: "Con sẽ không sống với Isidāsī". Cha mẹ chồng bênh bà là sáng suốt, dậy sớm, không biếng nhác, và hỏi bà đã phạm lỗi gì. Bà đáp: con không phạm tội, không gây hại, không nói lời hỗn xược; nhưng họ vẫn đưa bà về nhà cha.
+
+**Kệ 21–26: lần gả thứ hai và thứ ba.** Cha gả bà cho một người giàu thuộc gia tộc thứ nhì; được một tháng, ông ấy cũng đuổi đi. Cha gả tiếp cho một người khất thực; nửa tháng sau, người ấy xin lại mảnh vải và cái bát để ra đi, dù cả nhà hỏi có gì chưa vừa ý.
+
+**Kệ 28–31: gặp ni sư Jinadattā.** Ni sư Jinadattā, vị rành về Luật, nghe nhiều, đầy đủ giới hạnh, đi khất thực ngang nhà. Isidāsī sắp ghế, cúng dường, rồi xin xuất gia. Cha muốn bà tu ngay tại nhà, nhưng bà vẫn khóc xin, và cuối cùng được cho phép.
+
+**Kệ 37–39: quả của tà dâm đời trước.** Bà nhớ lại: đời xưa làm thợ kim hoàn, đã đi lại với vợ người, nên chết đi bị nung nấu ở địa ngục lâu dài. Rồi tái sinh làm khỉ con, bị con khỉ chúa thiến đi.
+
+**Kệ 40–42: làm dê, làm bò.** Bà sanh làm con dê, bị thiến, khổ vì dòi ăn trong mười hai năm. Rồi làm con bê đực của người buôn bò, kéo cày, gánh xe, mù lòa, không còn sức khỏe.
+
+**Kệ 43–47: những kiếp người khổ.** Bà sanh làm con của nữ tỳ ngoài đường phố, không phải nam cũng không phải nữ; ba mươi tuổi thì chết. Rồi làm bé gái nhà người kéo xe nghèo, bị người điều khiển đoàn xe lôi đi vì món nợ. Năm mười sáu tuổi bị gả làm vợ lẽ, và đã gây chia rẽ với người vợ có đức hạnh; quả ấy đến đời này thành việc bị chồng ruồng bỏ.
 
 ## Toàn văn
 

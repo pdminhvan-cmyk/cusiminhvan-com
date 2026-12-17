@@ -1,32 +1,5 @@
 ---
-title:
-## Dẫn giải các kệ bổ sung
-
-<!-- bu-pali-dangiai -->
-Phần nguyên văn ở đầu bài trích một số kệ; khối toàn văn ở trên đủ 75 kệ. Dưới đây dẫn giải các kệ trước đây chưa trích, gộp theo mạch truyện.
-
-**Kệ 4–9: Sumedhā nói với mẹ về các dục và các hữu.** Nàng nói "các dục là cay đắng, ví như nọc độc của rắn", khiến kẻ ngu mê mẩn rồi bị nung nấu ở địa ngục. Những kẻ có việc làm ác, không thu thúc thân, khẩu, ý thì tự làm hại mình. Ngay cả việc sanh về cõi trời cũng vô thường; bốn đọa xứ và hai cảnh giới người, trời đều nằm trong vòng ấy.
-
-**Kệ 11–12: thời cơ hiếm có.** Có gì với các hữu, với thân xác khổ đau này? Sự xuất hiện của chư Phật là thời cơ hiếm có, nàng không muốn để lỡ; vì vậy nàng xin xuất gia.
-
-**Kệ 14–17: cha mẹ khuyên ngăn.** Mẹ khóc, cha bị tác động toàn diện, cả hai khuyên: con đã được gả về thành Vāraṇavatī, sẽ là hoàng hậu chánh cung của vua Aṇīkadatta. Ở vương quốc có uy lực, tài sản, vương quyền, của cải, sung sướng; con còn trẻ, hãy hưởng các dục.
-
-**Kệ 19–25: quán thân bất tịnh.** Nàng đáp: con không bám víu "như loài dòi" vào thân hôi thối này. Khi tâm thức lìa, thân bị đem ra bãi tha ma, thân quyến cũng tránh xa và tắm rửa sau khi bỏ nó. Nếu mổ thân ra, phần bên trong ra bên ngoài, ngay cả mẹ cũng không chịu nổi mùi; người suy xét đúng về uẩn, giới, xứ thì không còn ưa thích.
-
-**Kệ 26–29: khổ đau của luân hồi.** Dù mỗi ngày ba trăm cây giáo mới rơi xuống thân suốt trăm năm, đổi lấy sự chấm dứt khổ thì cũng đáng. Các sự hành hạ vô số kể thấy ở chư thiên, loài người, loài thú, ngạ quỷ và các địa ngục.
-
-**Kệ 31–37: vua Aṇīkadatta đến cầu hôn.** Nàng nói: "ngay hôm nay con sẽ xuất ly", rồi tự cắt tóc, đóng cửa, nhập thiền. Vua Aṇīkadatta đến, đứng trước nàng mời hưởng vương quốc: hãy thọ hưởng của cải, hãy bố thí.
-
-**Kệ 38–40, 45–46: lời đáp về các dục.** Nàng nói: vua Mandhātā đứng đầu bốn châu mà chết vẫn chưa thỏa dục; dù trời mưa bảy loại châu báu khắp mười phương, dục vẫn không đủ. Các dục là chướng ngại; khi đầu mình đang bị thiêu đốt, người khác làm gì được cho mình?
-
-**Kệ 47–55: "Hãy nhớ".** Nàng mở cửa, thấy cha mẹ và vua đang khóc, nói: luân hồi dài lâu cho kẻ ngu. Rồi nàng nhắc liên tiếp: hãy nhớ nước mắt, sữa, máu sánh với bốn biển; hãy nhớ xương cốt chồng chất; hãy nhớ con rùa mù và lỗ hổng cái ách; hãy nhớ thân như bọt bong bóng.
-
-**Kệ 56–65: Bất Tử và các dục.** Mỗi kệ mở bằng "trong khi Bất Tử đang được biết đến", "trong khi sự Giải Thoát đang được biết đến", và hỏi: chàng được gì với các dục? Các dục như cây đuốc cỏ đốt tay người cầm, như con chó bị trói; chớ bỏ an lạc lớn vì khoái lạc nhỏ. Kệ 65 nói thẳng: "Cái này là không già, cái này là không chết".
-
-**Kệ 67, 70: xuất gia và chứng quả.** Không thích thú các sự tạo tác, Sumedhā ném nắm tóc xuống nền nhà để thuyết phục Aṇīkadatta; vua chắp tay xin cha mẹ nàng cho nàng xuất gia. Còn là vị ni tu tập sự, nàng đã chứng ngộ sáu Thắng Trí và quả vị cao cả. Niết Bàn kỳ diệu ấy thuộc về người con gái của đức vua.
-
-**Kệ 71–74: nhân duyên đời trước.** Vào thời Đức Phật Koṇāgamana, ba người bạn gái đã dâng cúng trú xá cho Tăng. Nhờ đó tái sanh nhiều lần ở cõi trời, có đại thần lực. Chính nhân ấy, cùng sự chăm chỉ trong Giáo Pháp, là căn nguyên của sự giải thoát hôm nay.
- "Thig 16.1 - Kệ Thánh Ni Sumedhā (Trưởng Lão Ni Kệ)"
+title: "Thig 16.1 - Kệ Thánh Ni Sumedhā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 16.1 - Thánh ni Sumedhā: từ hôn để xuất gia"
 description: "Thig 16.1, Nhóm Lớn: công chúa Sumedhā cắt tóc, từ chối hôn lễ với vua Aṇīkadatta, giảng về hiểm họa các dục và luân hồi, rồi xuất gia, chứng sáu Thắng Trí."
 pubDate: 2026-12-02T16:10:00-06:00
@@ -117,6 +90,33 @@ Bài kệ dài 75 kệ. Dưới đây trích kệ 1-3, 10, 13, 18, 33, 41-44, 49
 <p class="viet">Những người nào tin tưởng vào lời nói của bậc Trí Tuệ Cao Thượng thì thực hành như vậy, họ nhàm chán việc đi đến các hữu, sau khi nhàm chán họ lìa khỏi ái luyến.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig16.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig16.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+Phần nguyên văn ở đầu bài trích một số kệ; khối toàn văn ở trên đủ 75 kệ. Dưới đây dẫn giải các kệ trước đây chưa trích, gộp theo mạch truyện.
+
+**Kệ 4–9: Sumedhā nói với mẹ về các dục và các hữu.** Nàng nói "các dục là cay đắng, ví như nọc độc của rắn", khiến kẻ ngu mê mẩn rồi bị nung nấu ở địa ngục. Những kẻ có việc làm ác, không thu thúc thân, khẩu, ý thì tự làm hại mình. Ngay cả việc sanh về cõi trời cũng vô thường; bốn đọa xứ và hai cảnh giới người, trời đều nằm trong vòng ấy.
+
+**Kệ 11–12: thời cơ hiếm có.** Có gì với các hữu, với thân xác khổ đau này? Sự xuất hiện của chư Phật là thời cơ hiếm có, nàng không muốn để lỡ; vì vậy nàng xin xuất gia.
+
+**Kệ 14–17: cha mẹ khuyên ngăn.** Mẹ khóc, cha bị tác động toàn diện, cả hai khuyên: con đã được gả về thành Vāraṇavatī, sẽ là hoàng hậu chánh cung của vua Aṇīkadatta. Ở vương quốc có uy lực, tài sản, vương quyền, của cải, sung sướng; con còn trẻ, hãy hưởng các dục.
+
+**Kệ 19–25: quán thân bất tịnh.** Nàng đáp: con không bám víu "như loài dòi" vào thân hôi thối này. Khi tâm thức lìa, thân bị đem ra bãi tha ma, thân quyến cũng tránh xa và tắm rửa sau khi bỏ nó. Nếu mổ thân ra, phần bên trong ra bên ngoài, ngay cả mẹ cũng không chịu nổi mùi; người suy xét đúng về uẩn, giới, xứ thì không còn ưa thích.
+
+**Kệ 26–29: khổ đau của luân hồi.** Dù mỗi ngày ba trăm cây giáo mới rơi xuống thân suốt trăm năm, đổi lấy sự chấm dứt khổ thì cũng đáng. Các sự hành hạ vô số kể thấy ở chư thiên, loài người, loài thú, ngạ quỷ và các địa ngục.
+
+**Kệ 31–37: vua Aṇīkadatta đến cầu hôn.** Nàng nói: "ngay hôm nay con sẽ xuất ly", rồi tự cắt tóc, đóng cửa, nhập thiền. Vua Aṇīkadatta đến, đứng trước nàng mời hưởng vương quốc: hãy thọ hưởng của cải, hãy bố thí.
+
+**Kệ 38–40, 45–46: lời đáp về các dục.** Nàng nói: vua Mandhātā đứng đầu bốn châu mà chết vẫn chưa thỏa dục; dù trời mưa bảy loại châu báu khắp mười phương, dục vẫn không đủ. Các dục là chướng ngại; khi đầu mình đang bị thiêu đốt, người khác làm gì được cho mình?
+
+**Kệ 47–55: "Hãy nhớ".** Nàng mở cửa, thấy cha mẹ và vua đang khóc, nói: luân hồi dài lâu cho kẻ ngu. Rồi nàng nhắc liên tiếp: hãy nhớ nước mắt, sữa, máu sánh với bốn biển; hãy nhớ xương cốt chồng chất; hãy nhớ con rùa mù và lỗ hổng cái ách; hãy nhớ thân như bọt bong bóng.
+
+**Kệ 56–65: Bất Tử và các dục.** Mỗi kệ mở bằng "trong khi Bất Tử đang được biết đến", "trong khi sự Giải Thoát đang được biết đến", và hỏi: chàng được gì với các dục? Các dục như cây đuốc cỏ đốt tay người cầm, như con chó bị trói; chớ bỏ an lạc lớn vì khoái lạc nhỏ. Kệ 65 nói thẳng: "Cái này là không già, cái này là không chết".
+
+**Kệ 67, 70: xuất gia và chứng quả.** Không thích thú các sự tạo tác, Sumedhā ném nắm tóc xuống nền nhà để thuyết phục Aṇīkadatta; vua chắp tay xin cha mẹ nàng cho nàng xuất gia. Còn là vị ni tu tập sự, nàng đã chứng ngộ sáu Thắng Trí và quả vị cao cả. Niết Bàn kỳ diệu ấy thuộc về người con gái của đức vua.
+
+**Kệ 71–74: nhân duyên đời trước.** Vào thời Đức Phật Koṇāgamana, ba người bạn gái đã dâng cúng trú xá cho Tăng. Nhờ đó tái sanh nhiều lần ở cõi trời, có đại thần lực. Chính nhân ấy, cùng sự chăm chỉ trong Giáo Pháp, là căn nguyên của sự giải thoát hôm nay.
 
 ## Toàn văn
 
