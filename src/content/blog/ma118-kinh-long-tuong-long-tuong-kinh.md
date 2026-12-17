@@ -40,23 +40,68 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 118 - T26 0608b03–0609a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>)</span>
 </div></div>
 
-## Ai mới là rồng
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Không hại bằng thân, miệng, ý - MA 118</div><div class="kinh-body">
-<p class="han">世尊告曰：「如是。烏陀夷！如是。烏陀夷！象受大身，眾人見已，便作是說：『是龍中龍，為大龍王，為是誰耶？』烏陀夷！馬、駱駝、牛、驢、胸行、人、樹，生大形，烏陀夷！眾人見已，便作是說：『是龍中龍，為大龍王，為是誰耶？』烏陀夷！若有世間，天及魔、梵、沙門、梵志，從人至天，不以身、口、意害者，我說彼是龍。烏陀夷！如來於世間，天及魔、梵、沙門、梵志，從人至天，不以身、口、意害，是故我名龍。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Như thị. Ô đà di! Như thị. Ô đà di! Tượng thọ đại thân, chúng nhân kiến (hiện) dĩ, tiện tác thị thuyết (duyệt, thuế): ‘Thị long trung (trúng) long, vi (vy, vị) đại long vương (vượng), vi thị thùy da? ’ô đà di! Mã, lạc đà, ngưu, lư, hung hành (hạnh, hàng, hạng), nhân, thụ, sinh đại hình, ô đà di! Chúng nhân kiến dĩ, tiện tác thị thuyết: ‘Thị long trung long, vi đại long vương, vi thị thùy da? ’ô đà di! Nhược hữu thế gian, thiên cập ma, phạm, Sa-môn, Phạm-chí, tùng (thung, tung, tòng, túng, tụng) nhân chí thiên, bất dĩ thân, khẩu, ý hại giả, ngã thuyết bỉ thị long. Ô đà di! Như Lai ư thế gian, thiên cập ma, phạm, Sa-môn, Phạm-chí, tùng nhân chí thiên, bất dĩ thân, khẩu, ý hại, thị cố ngã danh long. ”</p>
-<p class="viet">Đúng vậy, Ô-đà-di! Đúng vậy, Ô-đà-di, con voi có thân hình to lớn nên dân chúng trông thấy nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, ở tại Đông viên, giảng đường Lộc mẫu.</p>
+<p class="viet">Bấy giờ vào lúc xế trưa, Đức Thế Tôn từ chỗ tĩnh tọa đứng dậy, bước ra khỏi tịnh thất và nói:</p>
+<p class="viet">“Ô-đà-di, Ta và ngươi hãy đi đến Đông hà để tắm.”</p>
+<p class="viet">Tôn giả Ô-đà-di đáp:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Khi ấy, Đức Thế Tôn cùng với Tôn giả Ô-đà-di đi đến Đông hà, cởi bỏ y phục trên bờ sông rồi xuống nước tắm. Tắm xong, lên bờ lau mình và mặc y phục vào.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Đông viên, giảng đường Lộc mẫu, nước Xá-vệ, xế trưa Thế Tôn rủ Tôn giả Ô-đà-di đi tắm ở Đông hà. Tắm xong, hai vị lên bờ lau mình và mặc y.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ vua Ba-tư-nặc có một con voi chúa tên là Niệm, đang lội ngang qua Đông hà với tất cả các loại kỹ nhạc được tấu lên. Dân chúng trông thấy nói rằng:</p>
+<p class="viet">“Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?”</p>
+<p class="viet">Tôn giả Ô-đà-di chắp tay hướng về Đức Phật bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con voi thân hình to lớn cho nên dân chúng trông thấy nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Voi chúa tên Niệm của vua Ba-tư-nặc lội qua sông giữa tiếng kỹ nhạc. Dân chúng thấy thân hình to lớn của nó thì hỏi phải chăng là rồng trong loài rồng, và Tôn giả Ô-đà-di thưa lại với Phật.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Đúng vậy, Ô-đà-di! Đúng vậy, Ô-đà-di, con voi có thân hình to lớn nên dân chúng trông thấy nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
 <p class="viet">“Này Ô-đà-di, ngựa, lạc đà, trâu, lừa, rắn, người, cây cối... nếu có thân hình to lớn, này Ô-đà-di, dân chúng trông thấy cũng nói rằng: ‘Đây phải chăng là rồng trong loài rồng, là Đại long vương hay là con gì vậy?’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn xác nhận dân chúng nói vậy vì thân voi to lớn. Ngựa, lạc đà, trâu, rắn, người, cây cối có thân to lớn cũng đều được gọi như vậy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Ô-đà-di, nếu Trời, Ma, Phạm, Sa-môn, Bà-la-môn (hay bất cứ ai) từ người cho đến trời ở trên đời này mà không làm hại bằng thân, miệng, ý, Ta nói vị ấy chính là rồng.</p>
 <p class="viet">“Ô-đà-di, Như Lai ở trong thế gian này bao gồm Trời, Ma, Phạm, Sa-môn, Bà-la-môn (hay bất cứ ai) từ người cho đến trời đều không dùng thân, miệng, ý để làm hại, cho nên Ta được gọi là Rồng.”</p>
-<span class="kinh-cite">MA 118 - T26 0608b13–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bài tụng của Tôn giả Ô-đà-di
+Nhưng theo Thế Tôn, ai trong thế gian không làm hại bằng thân, miệng, ý thì mới thật là rồng. Như Lai không dùng thân, miệng, ý làm hại ai nên được gọi là Rồng.
 
-<div class="kinh"><div class="kinh-head">Chánh giác sanh nhân gian - MA 118</div><div class="kinh-body">
-<p class="han">正覺生人間，自御得正定，修習行梵跡，息意能自樂。人之所敬重，越超一切法，亦為天所敬，無著至真人。越度一切結，於林離林去，捨欲樂無欲，如石出真金。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chính giác sinh nhân gian, tự ngự đắc chính định, tu tập hành (hạnh, hàng, hạng) phạm tích, tức ý năng tự lạc (nhạc, nhạo). Nhân chi sở kính trọng (trùng), việt siêu nhất thiết pháp, diệc vị (vi, vy) thiên sở kính, vô trước (trứ) chí chân nhân. Việt độ (đạc) nhất thiết kết, ư lâm ly lâm khứ, xả dục lạc vô dục, như thạch xuất chân kim.</p>
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi ấy, Tôn giả Ô-đà-di chắp tay hướng về Đức Phật mà bạch:</p>
+<p class="viet">“Bạch Thế Tôn, mong Đức Thế Tôn gia trì cho con thêm uy lực. Mong Đức Thiện Thệ gia trì cho con thêm uy lực, để con được ở trước Phật, bằng bài tụng liên hệ đến Rồng mà tán thán Đức Thế Tôn.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Tùy ý ngươi muốn.”</p>
+<p class="viet">Khi ấy Tôn giả Ô-đà-di ở trước Đức Phật, dùng bài tụng liên hệ đến rồng tán thán Đức Thế Tôn rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả Ô-đà-di xin được gia trì uy lực để làm bài tụng về Rồng tán thán Thế Tôn. Thế Tôn bảo tùy ý.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Chánh giác sanh nhân gian,</p>
 <p class="viet">Tự chế ngự, đắc định.</p>
 <p class="viet">Phạm hạnh bước vững vàng,</p>
@@ -69,14 +114,32 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Siêu việt toàn kết sử;</p>
 <p class="viet">Xả dục, sống vô dục,</p>
 <p class="viet">Vàng ròng trong khối đá.</p>
-<span class="kinh-cite">MA 118 - T26 0608b27–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Thân thể của rồng
+Bài tụng nói Bậc Chánh giác sanh trong nhân gian, tự chế ngự, đắc định, được nhân loại xưng tôn và chư Thiên kính ngưỡng. Ngài siêu việt kết sử, xả dục, như vàng ròng trong khối đá.
 
-<div class="kinh"><div class="kinh-head">Tín là tay, tuệ là đầu - MA 118</div><div class="kinh-body">
-<p class="han">大龍信為手，二功德為牙，念項智慧頭，思惟分別法。受持諸法腹，樂遠離雙臂，住善息出入，內心至善定。龍行止俱定，坐定臥亦定，龍一切時定，是謂龍常法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại long tín vi (vy, vị) thủ, nhị công đức vi nha, niệm hạng trí tuệ đầu, tư (tai, tứ) duy phân (phận) biệt pháp. Thọ trì chư pháp phúc, lạc (nhạc, nhạo) viễn ly song tý, trụ thiện tức xuất nhập, nội tâm chí thiện định. Long hành (hạnh, hàng, hạng) chỉ câu định, tọa định ngọa diệc định, long nhất thiết thời định, thị vị long thường pháp.</p>
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Mặt trời trên hư không,</p>
+<p class="viet">Tối thượng giữa loài rồng,</p>
+<p class="viet">Vang lừng danh Chánh Giác,</p>
+<p class="viet">Hy-mã điệp muôn trùng.</p>
+<p class="viet">Tuyệt đối không não hại,</p>
+<p class="viet">Đại long, thật Đại long!</p>
+<p class="viet">Chắc thật, đây tối thượng,</p>
+<p class="viet">Rồng thiêng giữa loài rồng!</p>
+<p class="viet">Ôn nhuần và vô hại,</p>
+<p class="viet">Hai chân, Rồng là đây.</p>
+<p class="viet">Khổ hạnh và phạm hạnh,</p>
+<p class="viet">Là bước đi của Rồng.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài như mặt trời giữa hư không, tối thượng giữa loài rồng, tuyệt đối không não hại. Ôn nhuần, vô hại là Rồng hai chân; khổ hạnh và phạm hạnh là bước đi của Rồng.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Rồng thiêng, tay là tín;</p>
 <p class="viet">Hai đức, xả là ngà;</p>
 <p class="viet">Tuệ: đầu, và niệm: cổ;</p>
@@ -89,14 +152,32 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Nằm thiền, ngồi cũng thiền;</p>
 <p class="viet">Định ý, hằng định ý;</p>
 <p class="viet">Là pháp thường của Rồng.</p>
-<span class="kinh-cite">MA 118 - T26 0608c10–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Sen trắng và ngọn lửa
+Tín là tay, xả là ngà, tuệ là đầu, niệm là cổ, độc cư là đôi cánh tay của Rồng. Rồng tu quán hơi thở, nội tâm tĩnh, đi đứng nằm ngồi đều ở trong định.
 
-<div class="kinh"><div class="kinh-head">Như hoa không nhiễm nước - MA 118</div><div class="kinh-body">
-<p class="han">猶如白蓮花，水生水長養，泥水不能著，妙香愛樂色。如是最上覺，世生行世間，不為欲所染，如華水不著。猶如然火熾，不益薪則止，無薪火不傳，此火謂之滅。慧者說此喻，欲令解其義，是龍之所知，龍中龍所說。遠離淫欲恚，斷癡得無漏，龍捨離其身，此龍謂之滅。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như bạch liên hoa, thủy sinh thủy trưởng (trường, trướng) dưỡng (dượng, dường), nê thủy bất năng trước (trứ), diệu hương ái lạc (nhạc, nhạo) sắc. Như thị tối thượng giác, thế sinh hành (hạnh, hàng, hạng) thế gian, bất vi (vy, vị) dục sở nhiễm, như hoa thủy bất trước. Do như nhiên hỏa sí, bất ích tân tắc chỉ, vô tân hỏa bất truyền (truyện, truyến), thử hỏa vị chi diệt. Tuệ giả thuyết (duyệt, thuế) thử dụ, dục lệnh (linh) giải (giới, giái) kỳ nghĩa, thị long chi sở tri, long trung (trúng) long sở thuyết. Viễn ly dâm dục khuể, đoạn si đắc vô lậu, long xả ly kỳ thân, thử long vị chi diệt. ”</p>
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thọ thực nhà thanh tịnh;</p>
+<p class="viet">Nhà bất tịnh không ăn;</p>
+<p class="viet">Ác bất tịnh, không thọ,</p>
+<p class="viet">Quay đi như Sư tử.</p>
+<p class="viet">Sở đắc những cúng dường,</p>
+<p class="viet">Từ tâm nên nạp thọ.</p>
+<p class="viet">Rồng ăn, do tín thí;</p>
+<p class="viet">Vừa đủ, không đắm say.</p>
+<p class="viet">Đoạn trừ mọi kết sử,</p>
+<p class="viet">Giải thoát mọi đường dây.</p>
+<p class="viet">Tâm không, không trói buộc,</p>
+<p class="viet">Vạn nẻo bước du hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Rồng chỉ thọ thực nơi nhà thanh tịnh, từ chối điều ác như sư tử quay đi. Ngài nhận cúng dường bằng tâm từ, ăn vừa đủ không đắm say, đoạn mọi kết sử, tâm không trói buộc.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Chẳng khác loài sen trắng,</p>
 <p class="viet">Nước sanh, nước nuôi lớn;</p>
 <p class="viet">Bùn lầy không nhiễm trước;</p>
@@ -105,6 +186,13 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Sanh thành trong thế gian;</p>
 <p class="viet">Tịnh diệu, dục không vương,</p>
 <p class="viet">Như hoa không nhiễm nước.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như sen trắng sanh trong nước mà không nhiễm bùn, Bậc Tối Thượng Giác sanh trong thế gian mà dục không vương.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Ví như ngọn lửa hừng;</p>
 <p class="viet">Bớt củi, ngọn tắt dần.</p>
 <p class="viet">Củi hết rồi lửa tắt;</p>
@@ -117,17 +205,18 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Trừ si, vô lậu tịnh;</p>
 <p class="viet">Rồng xả bỏ hậu thân,</p>
 <p class="viet">Đó là Rồng diệt tận.</p>
-<span class="kinh-cite">MA 118 - T26 0608c22–0609a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Như lửa hết củi thì tắt, Rồng triệt đoạn dâm dục, sân, si, vô lậu thanh tịnh. Rồng xả bỏ hậu thân, đó là Rồng diệt tận.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 118 ¶16</div><div class="kinh-body">
-<p class="viet">Tôn giả Ô-đà-di sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 118 - T26 0608b03–0609a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma118/vi/tue_sy" target="_blank" rel="noopener">ma118/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 12
 
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Tôn giả Ô-đà-di sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả Ô-đà-di hoan hỷ phụng hành.
 
 ## Giải thích
 

@@ -40,41 +40,82 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 119 - T26 0609a08–0609c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma119/vi/tue_sy" target="_blank" rel="noopener">ma119/vi/tue_sy</a>)</span>
 </div></div>
 
-## Ba thuyết xứ
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Quá khứ, vị lai, hiện tại - MA 119</div><div class="kinh-body">
-<p class="han">此有三說處，無四無五。若比丘見已，因彼故說而說我見、聞、識、知，比丘說而說是我所知。云何為三？比丘，因過去世說，而說如是過去世時有；比丘！因未來世說，而說如是未來世時有；比丘！因現在世說，而說如是現在世時有；是謂三說處，無四無五。若比丘見已，因彼故說而說我見、聞、識、知，比丘說而說是我所知，因所說善習得義，因不說不善習得義。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử hữu tam thuyết (duyệt, thuế) xứ (xử), vô tứ vô ngũ. Nhược Tỳ-kheo kiến (hiện) dĩ, nhân bỉ cố thuyết nhi thuyết ngã kiến, văn, thức (chí), tri, Tỳ-kheo thuyết nhi thuyết thị ngã sở tri. Vân hà vi (vy, vị) tam? Tỳ-kheo, nhân quá khứ thế thuyết, nhi thuyết như thị quá khứ thế thời hữu; Tỳ-kheo! Nhân vị lai thế thuyết, nhi thuyết như thị vị lai thế thời hữu; Tỳ-kheo! Nhân hiện tại thế thuyết, nhi thuyết như thị hiện tại thế thời hữu; thị vị tam thuyết xứ, vô tứ vô ngũ. Nhược Tỳ-kheo kiến dĩ, nhân bỉ cố thuyết nhi thuyết ngã kiến, văn, thức, tri, Tỳ-kheo thuyết nhi thuyết thị ngã sở tri, nhân sở thuyết thiện tập đắc nghĩa, nhân bất thuyết bất thiện tập đắc nghĩa.</p>
-<p class="viet">Ở đây có ba thuyết xứ, chứ không phải bốn hay năm. Nếu Tỳ-kheo sau khi thấy, nhân sự thấy đó mà nói lên một vấn đề rằng: ‘Tôi thấy, nghe, hiểu, biết’, Tỳ-kheo nói mà nói rằng: ‘Đây là điều tôi biết’.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn nói với các Tỳ-kheo:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, Thế Tôn nói với các Tỳ-kheo về các thuyết xứ.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Ở đây có ba thuyết xứ, chứ không phải bốn hay năm. Nếu Tỳ-kheo sau khi thấy, nhân sự thấy đó mà nói lên một vấn đề rằng: ‘Tôi thấy, nghe, hiểu, biết’, Tỳ-kheo nói mà nói rằng: ‘Đây là điều tôi biết’.</p>
 <p class="viet">“Những gì là ba? Tỳ-kheo nhân quá khứ mà nói một vấn đề như vầy: ‘Trong thời quá khứ có’. Tỳ-kheo nhân vị lai mà nói một vấn đề như vầy: ‘Trong thời vị lai có’. Tỳ-kheo nhân hiện tại mà nói một vấn đề như vầy: ‘Trong thời hiện tại có’.</p>
 <p class="viet">“Đó gọi là ba thuyết xứ chứ không phải bốn hay năm. Nếu Tỳ-kheo sau khi thấy, nhân sự thấy đó mà nói một vấn đề rằng: ‘Tôi thấy, nghe, hiểu biết’. Tỳ-kheo nói một vấn đề rằng: ‘Đây là điều tôi biết’. Do điều được thuyết, khéo tập được nghĩa, do không thuyết, không khéo tập được nghĩa.</p>
-<span class="kinh-cite">MA 119 - T26 0609a09–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma119/vi/tue_sy" target="_blank" rel="noopener">ma119/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bốn cách hỏi đáp
+Chỉ có ba thuyết xứ, không phải bốn hay năm: nói về điều có trong quá khứ, trong vị lai và trong hiện tại. Tỳ-kheo nói điều mình thấy, nghe, hiểu, biết; nhờ điều được thuyết mà khéo tập được nghĩa.
 
-<div class="kinh"><div class="kinh-head">Người có thể cùng nói - MA 119</div><div class="kinh-body">
-<p class="han">因其所說有四處，當以觀人，此賢者可共說、不可共說？若使此賢者一向論、不一向答者，分別論、不分別答者，詰論、不詰答者，止論、不止答者，如是此賢者不得共說，亦不得共論。若使此賢者一向論、使一向答者，分別論、分別答者，詰論、詰答者，止論、止答者，如是此賢者得共說，亦得共論。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân kỳ sở thuyết (duyệt, thuế) hữu tứ xứ (xử), đương (đáng) dĩ quán (quan) nhân, thử hiền giả khả cộng thuyết, bất khả cộng thuyết? Nhược sử thử hiền giả nhất hướng luận, bất nhất hướng đáp giả, phân (phận) biệt luận, bất phân biệt đáp giả, cật luận, bất cật đáp giả, chỉ luận, bất chỉ đáp giả, như thị thử hiền giả bất đắc cộng thuyết, diệc bất đắc cộng luận. Nhược sử thử hiền giả nhất hướng luận, sử nhất hướng đáp giả, phân biệt luận, phân biệt đáp giả, cật luận, cật đáp giả, chỉ luận, chỉ đáp giả, như thị thử hiền giả đắc cộng thuyết, diệc đắc cộng luận.</p>
-<p class="viet">Do điều được nói nên có bốn trường hợp để quan sát người, rằng Hiền giả này có thể cùng nói, hoặc không thể cùng nói. Nếu Hiền giả này với câu hỏi khẳng định mà không trả lời khẳng định, với câu hỏi phân biệt mà không trả lời phân biệt, với câu hỏi phản vấn mà không trả lời phản vấn, với câu hỏi xả trí vấn mà không trả lời xả trí. Như vậy, không thể cùng nói, cũng không thể cùng thảo luận với Hiền giả này.</p>
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Hiền Thánh đệ tử với hai tai nhất tâm nghe pháp. Vị ấy sau khi với hai tai nhất tâm nghe pháp, đoạn một pháp, tu một pháp, tự thân tác chứng một pháp. Vị ấy sau khi đã đoạn được một pháp, tu một pháp, tự thân chứng đắc một pháp rồi, liền được chánh định. Hiền Thánh đệ tử sau khi đã được chánh định, liền đoạn trừ hết tất cả dâm, nộ, si. Như vậy là Hiền Thánh đệ tử chứng đắc tâm giải thoát, giải thoát rồi liền biết mình đã giải thoát, biết đúng như thật rằng: ‘Sự sanh của ta đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hiền Thánh đệ tử nhất tâm nghe pháp, đoạn một pháp, tu một pháp, tự thân chứng một pháp, rồi được chánh định. Được chánh định thì đoạn hết dâm, nộ, si, chứng tâm giải thoát và biết như thật rằng sự sanh đã dứt.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Do điều được nói nên có bốn trường hợp để quan sát người, rằng Hiền giả này có thể cùng nói, hoặc không thể cùng nói. Nếu Hiền giả này với câu hỏi khẳng định mà không trả lời khẳng định, với câu hỏi phân biệt mà không trả lời phân biệt, với câu hỏi phản vấn mà không trả lời phản vấn, với câu hỏi xả trí vấn mà không trả lời xả trí. Như vậy, không thể cùng nói, cũng không thể cùng thảo luận với Hiền giả này.</p>
 <p class="viet">“Nếu Hiền giả này với câu hỏi khẳng định mà trả lời khẳng định, với câu hỏi phân biệt mà trả lời phân biệt, với câu hỏi phản vấn mà trả lời phản vấn, với câu hỏi xả trí vấn mà trả lời xả trí. Như vậy, ó thể cùng nói, cũng có thể cùng thảo luận với Hiền giả này.</p>
-<span class="kinh-cite">MA 119 - T26 0609a24–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma119/vi/tue_sy" target="_blank" rel="noopener">ma119/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lối nói của bậc Thánh
+Có bốn trường hợp để xét có thể cùng nói với một người hay không, dựa vào cách trả lời bốn loại câu hỏi: khẳng định, phân biệt, phản vấn và xả trí. Ai trả lời đúng loại câu hỏi thì có thể cùng nói, cùng thảo luận; ai không trả lời đúng thì không thể.
 
-<div class="kinh"><div class="kinh-head">Không háo thắng, không ép người - MA 119</div><div class="kinh-body">
-<p class="han">因所說時止息口行，捨已所見，捨怨結意，捨欲、捨恚、捨癡、捨慢、捨不語、捨慳嫉、不求勝、不伏他，莫取所失，說義說法。說義說法已，教復教止，自歡喜、令彼歡喜，如是說義，如是說事，是聖說義，是聖說事，謂至竟漏盡。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân sở thuyết (duyệt, thuế) thời chỉ tức khẩu hành (hạnh, hàng, hạng), xả dĩ sở kiến (hiện), xả oán kết ý, xả dục, xả khuể, xả si, xả mạn, xả bất ngữ, xả xan tật, bất cầu thắng, bất phục tha, mạc thủ sở thất, thuyết nghĩa thuyết pháp. Thuyết nghĩa thuyết pháp dĩ, giáo phục (phúc) giáo chỉ, tự hoan hỷ, lệnh (linh) bỉ hoan hỷ, như thị thuyết nghĩa, như thị thuyết sự, thị thánh thuyết nghĩa, thị thánh thuyết sự, vị chí cánh lậu tận. ”</p>
-<p class="viet">Do điều được nói, với lời nói trầm tĩnh, xả bỏ sở kiến của mình, xả bỏ ý kết oán, xả bỏ tham dục, xả bỏ sân nhuế, xả bỏ si ám, xả bỏ kiêu mạn, xả bỏ bất ngữ, xả bỏ tật đố, không háo thắng, không ép người, không chấp chặt khuyết điểm, nói nghĩa nói pháp. Sau khi nói nghĩa nói pháp, khuyên dạy, rồi lại khuyên dạy cho bỏ, tự mình hoan hỷ, khiến người kia cùng hoan hỷ. Thuyết nghĩa như vậy, thuyết sự như vậy, là Thánh thuyết nghĩa, là Thánh thuyết sự; nghĩa là đã cứu cánh tận diệt hết lậu.”</p>
-<span class="kinh-cite">MA 119 - T26 0609b08–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma119/vi/tue_sy" target="_blank" rel="noopener">ma119/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+### Đoạn 5
 
-## Bài kệ
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, do điều được nói nên lại có bốn trường hợp để quan sát người, rằng có thể cùng nói, hoặc không thể cùng nói với Hiền giả này. Nếu Hiền giả này không an trụ trên xứ phi xứ, không an trụ trên sở tri, không an trụ trên thuyết dụ, không an trụ trên đạo tích; như vậy thì không thể cùng nói, cũng không thể cùng thảo luận với Hiền giả này.</p>
+<p class="viet">“Nếu Hiền giả này an trụ trên xứ phi xứ, an trụ trên sở tri, an trụ trên thuyết dụ, an trụ trên đạo tích; như vậy thì có thể cùng nói, cũng có thể cùng thảo luận với Hiền giả này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Chư Thánh luận như vậy - MA 119</div><div class="kinh-body">
-<p class="han">若欲得論議，慧者當知時，有法亦有義，諸聖論如是。慧者如是說，無諍無貢高，意無有厭足，無結無有漏。隨順不顛倒，正知而為說，善說則然可，自終不說惡。不以諍論議，亦不受他諍，知處及說處，是彼之所論。如是聖人說，慧者俱得義，為現法得樂，亦為後世安。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược dục đắc luận nghị, tuệ giả đương (đáng) tri thời, hữu pháp diệc hữu nghĩa, chư thánh luận như thị. Tuệ giả như thị thuyết (duyệt, thuế), vô tránh vô cống cao, ý vô hữu yếm túc, vô kết vô hữu lậu. Tùy thuận bất điên đảo, chính tri nhi vị (vi, vy) thuyết, thiện thuyết tắc nhiên khả, tự chung bất thuyết ác (ố, ô). Bất dĩ tránh luận nghị, diệc bất thọ tha tránh, tri xứ (xử) cập thuyết xứ, thị bỉ chi sở luận. Như thị thánh nhân thuyết, tuệ giả câu đắc nghĩa, vi hiện pháp đắc lạc (nhạc, nhạo), diệc vi hậu thế an.</p>
+Lại có bốn trường hợp khác: người an trụ trên xứ phi xứ, trên sở tri, trên thuyết dụ, trên đạo tích thì có thể cùng nói. Người không an trụ trên bốn điều ấy thì không thể cùng thảo luận.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Do điều được nói, với lời nói trầm tĩnh, xả bỏ sở kiến của mình, xả bỏ ý kết oán, xả bỏ tham dục, xả bỏ sân nhuế, xả bỏ si ám, xả bỏ kiêu mạn, xả bỏ bất ngữ, xả bỏ tật đố, không háo thắng, không ép người, không chấp chặt khuyết điểm, nói nghĩa nói pháp. Sau khi nói nghĩa nói pháp, khuyên dạy, rồi lại khuyên dạy cho bỏ, tự mình hoan hỷ, khiến người kia cùng hoan hỷ. Thuyết nghĩa như vậy, thuyết sự như vậy, là Thánh thuyết nghĩa, là Thánh thuyết sự; nghĩa là đã cứu cánh tận diệt hết lậu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lời nói trầm tĩnh, xả bỏ sở kiến riêng, kết oán, tham, sân, si, kiêu mạn, tật đố, không háo thắng, không ép người, chỉ nói nghĩa nói pháp. Nói như vậy khiến mình và người cùng hoan hỷ; đó là Thánh thuyết nghĩa, Thánh thuyết sự, cứu cánh tận diệt hết lậu.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Rồi thì, Đức Thế Tôn nói bài tụng rằng:</p>
+<p class="viet">Luận tranh và luận nghị,</p>
+<p class="viet">Ý tạp, lòng cống cao;</p>
+<p class="viet">Nghịch Thánh, chê Thánh đức,</p>
+<p class="viet">Mong cầu khuyết điểm nhau,</p>
+<p class="viet">Khai thác lỗi bất cẩn,</p>
+<p class="viet">Khăng khăng khuất phục người,</p>
+<p class="viet">Đối địch đều háo thắng;</p>
+<p class="viet">Thánh không nói như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn nói tụng: tranh luận với ý tạp, cống cao, chê Thánh đức, tìm lỗi nhau, khăng khăng khuất phục người, đối địch háo thắng là điều bậc Thánh không nói.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Nếu mong thành luận nghị,</p>
 <p class="viet">Người trí biết tùy thời,</p>
 <p class="viet">Có pháp và có nghĩa,</p>
@@ -85,6 +126,13 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Không kết, không oán thù;</p>
 <p class="viet">Tùy thuận, không điên đảo;</p>
 <p class="viet">Mỗi lời hợp chánh tri.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người trí luận nghị biết tùy thời, có pháp có nghĩa, không cãi, không cống cao, không kết, không oán, tùy thuận, không điên đảo, mỗi lời hợp chánh tri.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Khéo nói thì có thể</p>
 <p class="viet">Trọn không lời xấu xa;</p>
 <p class="viet">Không luận vì luận tranh,</p>
@@ -95,17 +143,20 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Người trí, hai mục đích,</p>
 <p class="viet">Cho đời này bình an,</p>
 <p class="viet">Cho đời sau khoái lạc.</p>
-<span class="kinh-cite">MA 119 - T26 0609b18–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma119/vi/tue_sy" target="_blank" rel="noopener">ma119/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
-## Kết kinh
+<p class="viet">Nên biết người thông đạt,</p>
+<p class="viet">Thuyết phi đảo, phi thường.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Khéo nói thì không lời xấu xa, không luận vì tranh, không theo người thách đố, biết xứ và thuyết xứ. Lời Thánh nhân như vậy đem lại bình an đời này và khoái lạc đời sau.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 119 ¶12</div><div class="kinh-body">
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 119 - T26 0609a08–0609c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma119/vi/tue_sy" target="_blank" rel="noopener">ma119/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

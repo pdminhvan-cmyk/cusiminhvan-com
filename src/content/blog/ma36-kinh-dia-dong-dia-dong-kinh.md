@@ -40,53 +40,94 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 36 - T26 0477b22–0478b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>)</span>
 </div></div>
 
-## Ba nhân duyên khiến đất động
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nhân duyên thứ nhất - MA 36</div><div class="kinh-body">
-<p class="han">此地止水上，水止風上，風依於空。阿難！有時空中大風起，風起則水擾，水擾則地動，是謂第一因緣令地大動</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử địa chỉ thủy thượng, thủy chỉ phong thượng, phong y ư không. A-nan! Hữu thời không trung (trúng) đại phong khởi, phong khởi tắc thủy nhiễu, thủy nhiễu tắc địa động, thị vị đệ nhất nhân duyên lệnh (linh) địa đại động</p>
-<p class="viet">“Này A-nan, cõi đất này y chỉ trên nước; nước y chỉ trên gió; gió y vào hư không. A-nan, có khi trong hư không nổi lên gió lớn. Gió nổi lên thì nước bị khuấy động. Nước bị khuấy động thì xảy ra động đất. Đó là nguyên nhân thứ nhất khiến cõi đất bị chấn động mạnh.</p>
-<span class="kinh-cite">MA 36 - T26 0477c10–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Nhân duyên thứ hai: [Tỳ-kheo](/tra-cuu/ty-kheo/) có đại [như ý túc](/tra-cuu/tu-nhu-y-tuc/), tâm tự tại, quán đất là nhỏ, quán nước là vô lượng, thì đất tùy ý vị ấy mà rung chuyển. Chư thiên hộ trì Tỳ-kheo ấy cũng vậy.
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Nhân duyên thứ ba - MA 36</div><div class="kinh-body">
-<p class="han">若如來不久過三月已當般涅槃，由是之故，令地大動</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Như Lai bất cửu quá tam nguyệt dĩ đương (đáng) bát-niết-bàn, do thị chi cố, lệnh (linh) địa đại động</p>
-<p class="viet">còn không đầy ba tháng nữa, Như Lai sẽ nhập Niết-bàn. Do cớ ấy khiến cõi đất bị chấn động mạnh.</p>
-<span class="kinh-cite">MA 36 - T26 0477c23–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Kim cang, thành Viết-địa.</p>
+<p class="viet">Bấy giờ cõi đất kia bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>
+<p class="viet">Lúc đó, Tôn giả A-nan thấy cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ. A-nan thấy rồi sợ hãi, toàn thân lông dựng đứng; đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, đứng sang một bên, rồi thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## A-nan khóc
+Tại thành Viết-địa, nước Kim cang, cõi đất chấn động mạnh, gió lớn nổi bốn phương, sao chổi mọc, nhà cửa sụp đổ. Tôn giả A-nan sợ hãi, lông dựng đứng, đến lễ Phật và thưa lại sự việc.
 
-<div class="kinh"><div class="kinh-head">A-nan tán thán - MA 36</div><div class="kinh-body">
-<p class="han">尊者阿難聞是語已，悲泣涕零，叉手向佛，白曰：「世尊！甚奇！甚特！如來、無所著、等正覺成就功德，得未曾有法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan văn thị ngữ dĩ, bi khấp thế linh, xoa thủ hướng Phật, bạch viết: “Thế Tôn! Thậm kỳ! Thậm đặc! Như Lai, vô sở trước (trứ), đẳng chính giác (giáo) thành tựu công đức, đắc vị tằng hữu pháp.</p>
-<p class="viet">Tôn giả A-nan buồn rầu khóc lóc, nước mắt đầm đìa, chắp tay hướng về Phật mà bạch rằng:</p>
-<p class="viet">“Bạch Thế Tôn, thật là kỳ diệu, thật là hy hữu! Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có nhiều pháp vị tằng hữu.</p>
-<span class="kinh-cite">MA 36 - T26 0477c28–0478a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+### Đoạn 2
 
-## Như Lai giữa các hội chúng
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Thế Tôn bảo A-nan rằng:</p>
+<p class="viet">“Thật vậy, A-nan, nay đất bị chấn động mạnh. Thật vậy, A-nan, khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">A-nan bạch rằng:</p>
+<p class="viet">“Thế Tôn, có mấy nguyên nhân cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ?”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Này A-nan, có ba nguyên nhân khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ. Những gì là ba?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Đến chúng Sát-lị - MA 36</div><div class="kinh-body">
-<p class="han">我往詣無量百千剎利眾，共坐談論，令可彼意，共坐定已，如彼色像，我色像亦然；如彼音聲，我音聲亦然；如彼威儀禮節，我威儀禮節亦然；若彼問義，我答彼義。復次，我為彼說法，勸發渴仰，成就歡喜，無量方便為彼說法，勸發渴仰，成就歡喜已，即彼處沒，我既沒已，彼不知誰，為人，為非人？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã vãng nghệ vô lượng (lương) bách thiên Sát-lị chúng, cộng tọa đàm luận, lệnh (linh) khả bỉ ý, cộng tọa định dĩ, như bỉ sắc tượng, ngã sắc tượng diệc nhiên; như bỉ âm thanh, ngã âm thanh diệc nhiên; như bỉ uy nghi lễ tiết, ngã uy nghi lễ tiết diệc nhiên; nhược bỉ vấn nghĩa, ngã đáp bỉ nghĩa. Phục (phúc) thứ, ngã vị (vi, vy) bỉ thuyết (duyệt, thuế) pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị bỉ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, tức bỉ xứ (xử) một, ngã ký một dĩ, bỉ bất tri thùy, vị nhân, vi phi nhân?</p>
-<p class="viet">Ta đi đến vô lượng trăm ngàn chúng Sát-lị, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân.</p>
-<span class="kinh-cite">MA 36 - T26 0478a09–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+Thế Tôn xác nhận đất đang chấn động mạnh. A-nan hỏi có mấy nguyên nhân, và Thế Tôn đáp có ba.
 
-Đoạn này lặp lại cho chúng Bà-la-môn, cư sĩ, [Sa-môn](/tra-cuu/sa-mon/), rồi lần lượt các tầng trời từ Tứ vương thiên đến Sắc cứu cánh thiên. Ở các cõi trời, bản Hán đổi câu hỏi thành <span class="han">為天，為異天</span> <span class="hanviet-inline">(vị (vi, vy) thiên, vi dị thiên)</span> (là trời hay trời khác).
-## Kết kinh
+### Đoạn 3
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, cõi đất này y chỉ trên nước; nước y chỉ trên gió; gió y vào hư không. A-nan, có khi trong hư không nổi lên gió lớn. Gió nổi lên thì nước bị khuấy động. Nước bị khuấy động thì xảy ra động đất. Đó là nguyên nhân thứ nhất khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 36 ¶17</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 36 - T26 0477b22–0478b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma36/vi/tue_sy" target="_blank" rel="noopener">ma36/vi/tue_sy</a>)</span>
-</div></div>
+Nguyên nhân thứ nhất: đất y trên nước, nước y trên gió, gió y vào hư không. Khi gió lớn nổi lên trong hư không thì nước bị khuấy động và đất chấn động.
 
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, A-nan, Tỳ-kheo có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, tâm tự tại như ý túc. Vị ấy khởi lên ý tưởng nhỏ đối với đất, khởi ý tưởng vô lượng tưởng đối với nước. Do nguyên nhân ấy nên đất tùy theo sở dục, tùy theo ý tưởng của vị ấy mà bị xoáy rồi lại xoáy, chấn động rồi lại chấn động. Vị trời theo hộ vệ vị Tỳ-kheo ấy cũng lại như vậy, có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, tâm tự tại như ý túc. Vị ấy khởi lên ý tưởng nhỏ đối với đất, khởi ý tưởng vô lượng tưởng đối với nước. Do nguyên nhân ấy nên đất tùy theo sở dục, tùy theo ý tưởng của vị ấy mà bị xoáy rồi lại xoáy, chấn động rồi lại chấn động. Đó là nguyên nhân thứ hai, khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nguyên nhân thứ hai: Tỳ-kheo có đại như ý túc, tâm tự tại, khởi ý tưởng nhỏ đối với đất và vô lượng tưởng đối với nước. Đất theo ý vị ấy mà chấn động; vị trời hộ vệ vị ấy cũng có năng lực như vậy.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, A-nan, còn không đầy ba tháng nữa, Như Lai sẽ nhập Niết-bàn. Do cớ ấy khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ. Đó là nguyên nhân thứ ba khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nguyên nhân thứ ba: không đầy ba tháng nữa Như Lai sẽ nhập Niết-bàn, do đó cõi đất chấn động mạnh.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, sau khi nghe xong, Tôn giả A-nan buồn rầu khóc lóc, nước mắt đầm đìa, chắp tay hướng về Phật mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, thật là kỳ diệu, thật là hy hữu! Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có nhiều pháp vị tằng hữu. Vì sao thế? Vì không bao lâu nữa, sau ba tháng, Như Lai sẽ nhập Niết-bàn; bấy giờ khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<p class="viet">Thế Tôn nói với Tôn giả A-nan rằng:</p>
+<p class="viet">“Thật vậy, A-nan! Thật vậy, A-nan! Thật là kỳ diệu, thật là hy hữu, Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có nhiều pháp vị tằng hữu. Vì sao thế? Vì không bao lâu nữa, sau ba tháng, Như Lai sẽ nhập Niết-bàn; bấy giờ khiến cõi đất bị chấn động mạnh. Khi cõi đất bị chấn động mạnh, bốn mặt gió lớn nổi lên, bốn phương sao chổi mọc; nhà cửa, tường vách, tất cả đều sụp đổ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan nghe xong buồn rầu khóc lóc, rồi tán thán Như Lai thật kỳ diệu, hy hữu, có nhiều pháp vị tằng hữu. Thế Tôn xác nhận lời ấy.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này A-nan, Ta đi đến vô lượng trăm ngàn chúng Sát-lị, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân. Này A-nan, như vậy thật là kỳ diệu, thật là hy hữu, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có được pháp vị tằng hữu. Cũng như vậy, đối với các chúng Bà-la-môn, Sa-môn và cư sĩ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn kể thêm: Ngài đến giữa vô lượng chúng Sát-lị, Bà-la-môn, Sa-môn, cư sĩ, sắc tướng, âm thanh, oai nghi giống như họ. Ngài trả lời câu hỏi, thuyết pháp khiến họ hoan hỷ rồi biến mất, họ không biết Ngài là người hay phi nhân.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, Ta đi đến vô lượng trăm ngàn thiên chúng trời Tứ vương, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân. Này A-nan, như vậy thật là kỳ diệu, thật là hy hữu, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có được pháp vị tằng hữu. Cũng vậy, đối với thiên chúng Tam Thập Tam Thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa lạc thiên, Phạm thân thiên, Phạm-phú-lâu thiên, Thiểu quang thiên, Vô lượng quang thiên, Hoảng dục thiên, Thiểu tịnh thiên, Vô lượng tịnh thiên, Biến tịnh thiên, Vô quái ngại thiên, Thọ phước thiên, Quả thật thiên, Vô phiền thiên, Vô nhiệt thiên, Thiện kiến thiên, và Thiện hiện thiên.</p>
+<p class="viet">“Này A-nan, Ta đến ngồi giữa vô lượng trăm ngàn thiên chúng trời Sắc cứu cánh, cùng đàm luận khiến cho họ hài lòng. Sau khi cùng ngồi xuống ổn định, giống như sắc tướng của họ, sắc tướng Ta cũng vậy; giống như âm thanh của họ, âm thanh của Ta cũng như vậy; giống như oai nghi lễ tiết của họ, oai nghi lễ tiết của Ta cũng như vậy. Nếu họ có hỏi về ý nghĩa gì, Ta sẽ trả lời họ về ý nghĩa ấy. Lại nữa, Ta thuyết pháp cho họ, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện, khuyến phát, khát ngưỡng, thành tựu hoan hỷ cho họ rồi, Ta biến mất khỏi nơi ấy. Khi Ta biến mất rồi, họ không biết Ta là ai, là người hay phi nhân. Này A-nan, như vậy thật là kỳ diệu, thật là hy hữu, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, thành tựu công đức, có được pháp vị tằng hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài cũng làm như vậy giữa thiên chúng trời Tứ vương, Tam Thập Tam Thiên và các tầng trời cho đến trời Sắc cứu cánh. Đó cũng là pháp vị tằng hữu của Như Lai.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

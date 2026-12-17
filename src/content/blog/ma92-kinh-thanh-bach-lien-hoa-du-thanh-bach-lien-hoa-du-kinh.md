@@ -40,48 +40,82 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 92 - T26 0574c03–0575a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>)</span>
 </div></div>
 
-## Ba loại pháp
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Ba cách diệt - MA 92</div><div class="kinh-body">
-<p class="han">爾時，世尊告諸比丘：「或有法從身滅，不從口滅；或有法從口滅，不從身滅；或有法不從身口滅，但以慧見滅。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hoặc hữu pháp tùng (thung, tung, tòng, túng, tụng) thân diệt, bất tùng khẩu diệt; hoặc hữu pháp tùng khẩu diệt, bất tùng thân diệt; hoặc hữu pháp bất tùng thân khẩu diệt, đãn dĩ tuệ kiến (hiện) diệt.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cáp Cô Độc.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các thầy Tỳ-kheo:</p>
 <p class="viet">“Hoặc có pháp do nơi thân mà diệt trừ, không do nơi miệng mà diệt trừ. Hoặc có pháp do nơi miệng mà diệt trừ, không do nơi thân mà diệt trừ. Hoặc có pháp không do nơi thân và miệng diệt trừ nhưng do tuệ kiến để diệt trừ.</p>
-<span class="kinh-cite">MA 92 - T26 0574c04–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-| Loại | Cách diệt | Ví dụ trong kinh | Chữ Hán |
-|---|---|---|---|
-| 1 | Bằng thân | Thân hành bất thiện, được bạn tu khiển trách rồi sửa | <span class="han">從身滅</span> <span class="hanviet-inline">(tùng (thung, tung, tòng, túng, tụng) thân diệt)</span> |
-| 2 | Bằng miệng | Khẩu hành bất thiện, được khiển trách rồi sửa | <span class="han">從口滅</span> <span class="hanviet-inline">(tùng (thung, tung, tòng, túng, tụng) khẩu diệt)</span> |
-| 3 | Chỉ bằng tuệ kiến | Tham, tranh tụng, sân, ganh, dối, ác dục, ác kiến | <span class="han">慧見滅</span> <span class="hanviet-inline">(tuệ kiến (hiện) diệt)</span> |
+Tại nước Xá-vệ, Thế Tôn dạy có ba loại pháp diệt trừ khác nhau: có pháp diệt nơi thân, có pháp diệt nơi miệng, và có pháp chỉ diệt được bằng tuệ kiến.
 
-## Loại chỉ diệt bằng tuệ kiến
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Tuệ kiến - MA 92</div><div class="kinh-body">
-<p class="han">云何法不從身口滅，但以慧見滅？增伺不從身口滅，但以慧見滅，如是諍訟、恚恨、瞋纏、不語結、慳、嫉、欺誑、諛諂、無慙、無愧，惡欲、惡見，不從身口滅，但以慧見滅。是謂法不從身口滅，但以慧見滅。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà pháp bất tùng (thung, tung, tòng, túng, tụng) thân khẩu diệt, đãn dĩ tuệ kiến (hiện) diệt? Tăng tứ bất tùng thân khẩu diệt, đãn dĩ tuệ kiến diệt, như thị tránh tụng, khuể hận, sân triền, bất ngữ kết, xan, tật, khi cuống, du siểm, vô tàm, vô quý, ác (ố, ô) dục, ác kiến, bất tùng thân khẩu diệt, đãn dĩ tuệ kiến diệt. Thị vị pháp bất tùng thân khẩu diệt, đãn dĩ tuệ kiến diệt.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Thế nào là pháp do nơi thân mà diệt trừ, không do nơi miệng diệt trừ? Tỳ-kheo có thân hành bất thiện sung mãn, thọ trì đầy đủ, dễ dính trước nơi thân, các Tỳ-kheo thấy vậy khiển trách Tỳ-kheo ấy rằng: ‘Hiền giả, thân hành bất thiện sung mãn, thọ trì đầy đủ, sao lại dính trước nơi thân? Hiền giả, nên bỏ thân hành bất thiện, tu tập thân hành thiện’. Thời gian sau, vị Tỳ-kheo ấy bỏ thân hành bất thiện, tu tập thân hành thiện. Đó gọi là pháp do nơi thân mà diệt trừ, không do nơi miệng mà diệt trừ.</p>
+<p class="viet">“Thế nào là pháp do nơi miệng mà diệt trừ, không do nơi thân diệt trừ? Tỳ-kheo khẩu hành bất thiện sung mãn, thọ trì đầy đủ và dính trước nơi miệng. Các Tỳ-kheo thấy vậy quở trách Tỳ-kheo ấy rằng: ‘Hiền giả, khẩu hành bất thiện sung mãn, thọ trì đầy đủ, sao lại dính trước nơi miệng? Hiền giả, nên bỏ khẩu hành bất thiện, tu tập khẩu hành thiện’. Thời gian sau, vị Tỳ-kheo ấy bỏ khẩu hành bất thiện, tu tập khẩu hành thiện. Đó gọi là pháp do nơi miệng mà diệt trừ, không do nơi thân diệt trừ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tỳ-kheo có thân hành bất thiện, được các Tỳ-kheo khác khiển trách, rồi bỏ thân hành bất thiện, tu thân hành thiện; đó là pháp diệt nơi thân. Với khẩu hành bất thiện cũng vậy; đó là pháp diệt nơi miệng.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Thế nào là pháp không do nơi thân, miệng mà diệt trừ, nhưng chỉ do tuệ kiến để diệt trừ? Tham lam không do thân, miệng diệt trừ, chỉ do tuệ kiến mà diệt trừ. Cũng như thế, tranh tụng, nhuế, hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua siểm, vô tàm, vô quý, ác dục, ác kiến không do nơi thân, miệng diệt trừ, chỉ do tuệ kiến mà diệt trừ. Đó gọi là pháp không do nơi thân, miệng mà diệt trừ, chỉ do tuệ kiến mà diệt trừ.</p>
-<span class="kinh-cite">MA 92 - T26 0574c17–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ví dụ hoa sen
+Tham lam, tranh tụng, nhuế hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua siểm, vô tàm, vô quý, ác dục, ác kiến không diệt nơi thân hay miệng. Các pháp ấy chỉ do tuệ kiến mà diệt trừ.
 
-<div class="kinh"><div class="kinh-head">Hoa sen không dính nước - MA 92</div><div class="kinh-body">
-<p class="han">猶如青蓮華，紅、赤、白蓮花，水生水長，出水上，不著水。如是，如來世間生、世間長，出世間行，不著世間法。所以者何？如來、無所著、等正覺，出一切世間。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như thanh liên hoa, hồng, xích, bạch liên hoa, thủy sinh thủy trường (trưởng, trướng), xuất thủy thượng, bất trước (trứ) thủy. Như thị, Như Lai thế gian sinh, thế gian trường, xuất thế gian hành (hạnh, hàng, hạng), bất trước thế gian pháp. Sở dĩ giả hà? Như Lai, vô sở trước, đẳng chính giác, xuất nhất thiết thế gian.</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Như Lai có khi quán sát; quán sát tâm của người khác, biết người này không tu thân, tu giới, tu tâm, tu tuệ như vậy. Nếu như người này tu thân, tu giới, tu tâm, tu tuệ thì diệt trừ được tham lam. Vì sao? Vì người này sanh tâm ác tham mà trụ. Cũng như vậy, tranh tụng, nhuế, hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua nịnh, vô tàm, vô quý, ác dục, ác kiến; nếu người ấy tu tập thì diệt trừ được ác dục, ác kiến. Vì sao? Vì người này sanh tâm ác dục, ác kiến mà trụ.</p>
+<p class="viet">“Như Lai cũng biết người này tu thân, tu giới, tu tâm, tu tuệ như vậy. Nếu như người này tu thân, tu giới, tu tâm, tu tuệ thì diệt trừ được tham lam. Lý do vì sao? Vì nơi người này tâm không sanh nơi ác tham mà trụ. Cũng như vậy, tranh tụng, nhuế hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua nịnh, vô tàm, vô quý, diệt được ác dục, ác kiến. Vì sao? Vì nơi người này tâm không sanh ác dục, ác kiến mà trụ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như Lai quán tâm người khác, biết người chưa tu thân, giới, tâm, tuệ thì sanh tâm ác tham, ác dục, ác kiến mà trụ. Ngài cũng biết người đã tu thân, giới, tâm, tuệ thì tâm không sanh các pháp ấy mà trụ, nên diệt trừ được chúng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Giống như hoa sen xanh, hồng, đỏ, trắng sanh từ trong nước, lớn lên trong nước, vượt lên khỏi mặt nước, không bị dính nước. Cũng như thế, Như Lai sanh từ trong thế gian, lớn lên trong thế gian, tu hành vượt trên thế gian, không đắm trước pháp thế gian. Vì sao? Vì Như Lai, Vô Sở Trước, Đẳng Chánh Giác, vượt khỏi tất cả thế gian”.</p>
-<span class="kinh-cite">MA 92 - T26 0575a04–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Như hoa sen xanh, hồng, đỏ, trắng sanh trong nước, vượt lên khỏi nước mà không dính nước. Như Lai cũng sanh và lớn lên trong thế gian, tu hành vượt trên thế gian, không đắm trước pháp thế gian.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 92 ¶14</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 92 - T26 0574c03–0575a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 6
 
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Tôn giả A-nan đứng cầm quạt hầu Phật, chắp tay hướng về Phật bạch rằng:</p>
+<p class="viet">“Bạch Đức Thế Tôn, kinh này tên là gì, và thọ trì như thế nào?”</p>
+<p class="viet">Lúc ấy Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“A-nan, kinh này tên là ‘Thanh Bạch Liên Hoa Dụ’. Ngươi hãy như vậy thọ trì đọc tụng”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan đang cầm quạt hầu Phật hỏi tên kinh và cách thọ trì. Thế Tôn đặt tên là Thanh Bạch Liên Hoa Dụ và dạy thọ trì đọc tụng.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Các ngươi hãy cùng nhau thọ trì đọc tụng, gìn giữ kinh Thanh Bạch Liên Hoa Dụ này. Lý do vì sao?—Vì kinh ‘Thanh Bạch Liên Hoa Dụ’ này là như pháp, có nghĩa, là căn bản phạm hạnh, đưa đến trí thông, đưa đến giác ngộ và cũng đưa đến Niết-bàn. Nếu thiện nam tử cạo bỏ râu tóc, mặc áo ca-sa, chí tín xuất gia, từ bỏ gia đình, sống không gia đình, xuất gia học đạo thì nên hãy khéo thọ trì, đáng tụng đọc kinh ‘Thanh Bạch Liên Hoa Dụ’ này”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn bảo các Tỳ-kheo cùng thọ trì kinh này, vì kinh như pháp, có nghĩa, là căn bản phạm hạnh, đưa đến trí thông, giác ngộ và Niết-bàn. Thiện nam tử xuất gia học đạo nên khéo thọ trì, tụng đọc.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

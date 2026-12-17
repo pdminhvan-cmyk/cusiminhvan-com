@@ -40,73 +40,78 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 110 - T26 0598c23–0599b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>)</span>
 </div></div>
 
-## Không thấu tâm người thì soi tâm mình
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Khéo tự quán tâm - MA 110</div><div class="kinh-body">
-<p class="han">若有比丘不能善觀於他心者，當自善觀察於己心，應學如是。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo bất năng thiện quán (quan) ư tha tâm giả, đương (đáng) tự thiện quán sát ư kỷ tâm, ưng (ứng) học như thị.</p>
-<p class="viet">Nếu Tỳ-kheo không thiện xảo quán tâm người khác, hãy thiện xảo tự quán sát tâm của chính mình. Nên học như vậy.</p>
-<span class="kinh-cite">MA 110 - T26 0598c24–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-## Như cứu lửa cháy đầu
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Cứu đầu, cứu áo - MA 110</div><div class="kinh-body">
-<p class="han">猶人為火燒頭、燒衣、急求方便救頭、救衣。如是，比丘欲滅此惡不善法故，便以速求方便，學極精勤，正念正智，忍不令退。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhân vi (vy, vị) hỏa thiêu đầu, thiêu y, cấp cầu phương tiện cứu đầu, cứu y. Như thị, Tỳ-kheo dục diệt thử ác (ố, ô) bất thiện pháp cố, tiện dĩ tốc cầu phương tiện, học cực tinh cần, chính niệm chính trí, nhẫn bất lệnh (linh) thoái.</p>
-<p class="viet">Ví như bị lửa đốt cháy đầu, cháy áo, nhanh chóng tìm cầu phương tiện cứu đầu, cứu áo. Cũng vậy, Tỳ-kheo muốn diệt trừ pháp ác bất thiện này phải nhanh chóng tìm cầu phương tiện, học tập, tinh cần, chánh niệm, chánh trí, kham nhẫn, đừng để bị thoái chuyển.</p>
-<span class="kinh-cite">MA 110 - T26 0599a11–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu Tỳ-kheo không thiện xảo quán tâm người khác, hãy thiện xảo tự quán sát tâm của chính mình. Nên học như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Được cất chứa và không được cất chứa
+Tại nước Xá-vệ, Thế Tôn dạy các Tỳ-kheo: nếu không thiện xảo quán tâm người khác thì hãy thiện xảo tự quán tâm mình.
 
-<div class="kinh"><div class="kinh-head">Lấy pháp thiện làm chuẩn - MA 110</div><div class="kinh-body">
-<p class="han">我說不得畜一切衣，亦說得畜一切衣。云何衣我說不得畜？若畜衣便增長惡不善法、衰退善法者，如是衣我說不得畜。云何衣我說得畜？若畜衣便增長善法、衰退惡不善法者，如是衣我說得畜。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thuyết (duyệt, thuế) bất đắc súc nhất thiết y, diệc thuyết đắc súc nhất thiết y. Vân hà y ngã thuyết bất đắc súc? Nhược súc y tiện tăng trưởng (trường, trướng) ác (ố, ô) bất thiện pháp, suy thoái thiện pháp giả, như thị y ngã thuyết bất đắc súc. Vân hà y ngã thuyết đắc súc? Nhược súc y tiện tăng trưởng thiện pháp, suy thoái ác bất thiện pháp giả, như thị y ngã thuyết đắc súc.</p>
-<p class="viet">Ta nói, không được cất chứa tất cả y nhưng cũng nói được quyền cất chứa tất cả y áo. Loại y nào Ta nói không được cất chứa? Nếu cất chứa y áo mà tâm tăng trưởng pháp ác bất thiện, suy thoái pháp thiện, y áo như vậy Ta nói không được cất chứa. Loại y nào Ta nói được quyền cất chứa? Nếu cất chứa y áo mà tăng trưởng pháp thiện, suy thoái pháp ác bất thiện, y áo như vậy Ta nói được quyền cất chứa</p>
-<span class="kinh-cite">MA 110 - T26 0599a19–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
-</div></div>
+### Đoạn 2
 
-## Khéo lấy, khéo bỏ
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Thế nào gọi là Tỳ-kheo thiện xảo quán tự tâm? Tỳ-kheo nếu có quán này, chắc chắn được nhiều lợi ích.‘Ta thường hành tham lam hay thường hành không tham lam? Ta thường hành tâm sân nhuế hay thường hành tâm không sân nhuế? Ta thường hành thùy miên triền hay thường hành không thùy miên triền? Ta thường hành trạo hối, cống cao hay thường hành không trạo hối, cống cao? Ta thường hành nghi hoặc hay thường hành không nghi hoặc? Ta thường hành thân tránh hay thường hành không thân tránh? Ta thường hành tâm ô uế hay thường hành tâm không ô uế? Ta thường hành tín hay thường hành bất tín? Ta thường hành tinh tấn hay thường hành giải đãi? Ta thường hành suy niệm hay thường hành không suy niệm? Ta thường hành tâm định hay thường hành tâm không định? Ta thường hành ác tuệ hay thường hành không ác tuệ?’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Khéo thủ, khéo xả - MA 110</div><div class="kinh-body">
-<p class="han">是謂比丘善自觀心，善自知心，善取善捨。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vị Tỳ-kheo thiện tự quán (quan) tâm, thiện tự tri tâm, thiện thủ thiện xả.</p>
-<p class="viet">Như vậy gọi là Tỳ-kheo khéo tự quán tâm, khéo tự biết tâm, khéo thủ, khéo xả</p>
-<span class="kinh-cite">MA 110 - T26 0599b04–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
-</div></div>
+Tự quán tâm là xét xem mình thường hành tham hay không tham, sân hay không sân, thùy miên, trạo hối cống cao, nghi hoặc, thân tránh, tâm ô uế hay không. Đồng thời xét mình có tín, tinh tấn, suy niệm, tâm định hay không, có ác tuệ hay không.
 
-## Mười hai điều tự xét
+### Đoạn 3
 
-| Bản Việt | Chữ Hán | Thấy mặt xấu thì |
-|---|---|---|
-| Tham lam | <span class="han">增伺</span> <span class="hanviet-inline">(tăng tứ)</span> | Gấp rút trừ |
-| Sân nhuế | <span class="han">瞋恚心</span> <span class="hanviet-inline">(sân khuể tâm)</span> | Gấp rút trừ |
-| Thùy miên triền | <span class="han">睡眠纏</span> <span class="hanviet-inline">(thụy miên triền)</span> | Gấp rút trừ |
-| Trạo hối, cống cao | <span class="han">調貢高</span> <span class="hanviet-inline">(điều (điệu) cống cao)</span> | Gấp rút trừ |
-| Nghi hoặc | <span class="han">疑惑</span> <span class="hanviet-inline">(nghi hoặc)</span> | Gấp rút trừ |
-| Thân tránh | <span class="han">身諍</span> <span class="hanviet-inline">(thân tránh)</span> | Gấp rút trừ |
-| Tâm ô uế | <span class="han">穢污心</span> <span class="hanviet-inline">(uế ô tâm)</span> | Gấp rút trừ |
-| Tín / bất tín | <span class="han">信</span> <span class="hanviet-inline">(tín)</span> | Gấp rút trừ bất tín |
-| Tinh tấn / giải đãi | <span class="han">精進</span> <span class="hanviet-inline">(tinh tiến)</span> | Gấp rút trừ giải đãi |
-| Suy niệm | <span class="han">念</span> <span class="hanviet-inline">(niệm)</span> | Gấp rút trừ vô niệm |
-| Định | <span class="han">定</span> <span class="hanviet-inline">(định)</span> | Gấp rút trừ vô định |
-| Ác tuệ | <span class="han">惡慧</span> <span class="hanviet-inline">(ác (ố, ô) tuệ)</span> | Gấp rút trừ |
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Nếu Tỳ-kheo khi quán liền biết, ‘Ta thường hành tham lam, tâm sân nhuế, thùy miên triền, trạo hối, cống cao, nghi hoặc, thân tránh, tâm ô uế, bất tín, giải đãi, không suy niệm, không tâm định, thường hành ác tuệ’. Tỳ-kheo ấy muốn diệt trừ pháp ác bất thiện này phải nhanh chóng tìm cầu phương tiện, học tập, tinh cần, chánh niệm, chánh trí, kham nhẫn, đừng để bị thoái chuyển.</p>
+<p class="viet">“Ví như bị lửa đốt cháy đầu, cháy áo, nhanh chóng tìm cầu phương tiện cứu đầu, cứu áo. Cũng vậy, Tỳ-kheo muốn diệt trừ pháp ác bất thiện này phải nhanh chóng tìm cầu phương tiện, học tập, tinh cần, chánh niệm, chánh trí, kham nhẫn, đừng để bị thoái chuyển.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mười hai điều tự xét - MA 110 ¶6</div><div class="kinh-body">
-<p class="viet">“Nếu Tỳ-kheo khi quán liền biết, ‘Ta thường hành không tham lam, tâm không sân nhuế, không thùy miên triền, không trạo hối cống cao, không nghi hoặc, không thân tránh, tâm không ô uế, tín, tinh tấn, suy niệm, định, thường hành không ác tuệ’.</p>
-<span class="kinh-cite">MA 110 - T26 0598c23–0599b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>)</span>
-</div></div>
+Nếu thấy mình còn các pháp ác bất thiện ấy, Tỳ-kheo phải nhanh chóng tìm phương tiện, tinh cần, chánh niệm, chánh trí, kham nhẫn để diệt trừ, không thoái chuyển. Kinh ví như người bị lửa cháy đầu, cháy áo, phải gấp rút cứu đầu, cứu áo.
 
-## Kết kinh
+### Đoạn 4
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Nếu Tỳ-kheo khi quán liền biết, ‘Ta thường hành không tham lam, tâm không sân nhuế, không thùy miên triền, không trạo hối cống cao, không nghi hoặc, không thân tránh, tâm không ô uế, tín, tinh tấn, suy niệm, định, thường hành không ác tuệ’. Tỳ-kheo ấy trụ nơi pháp thiện này rồi, hãy nên mong cầu tự thân chứng ngộ lậu tận trí thông.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 110 ¶11</div><div class="kinh-body">
+Nếu thấy mình không còn các pháp ấy mà có tín, tinh tấn, suy niệm, định, thì trụ nơi pháp thiện đó và mong cầu tự thân chứng ngộ lậu tận trí thông.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vì sao vậy? Ta nói, không được cất chứa tất cả y nhưng cũng nói được quyền cất chứa tất cả y áo. Loại y nào Ta nói không được cất chứa? Nếu cất chứa y áo mà tâm tăng trưởng pháp ác bất thiện, suy thoái pháp thiện, y áo như vậy Ta nói không được cất chứa. Loại y nào Ta nói được quyền cất chứa? Nếu cất chứa y áo mà tăng trưởng pháp thiện, suy thoái pháp ác bất thiện, y áo như vậy Ta nói được quyền cất chứa”. Cũng như y áo, về uống ăn, giường chõng, thôn ấp cũng giống như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn dạy về việc cất chứa y áo: y nào khiến pháp ác tăng, pháp thiện suy thì không được cất chứa; y nào khiến pháp thiện tăng thì được cất chứa. Uống ăn, giường chõng, thôn ấp cũng theo tiêu chuẩn ấy.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Ta nói không được quen thân tất cả mọi người, nhưng cũng nói được quen thân tất cả mọi người. Người thế nào mà Ta nói không được quen thân? Nếu quen thân người mà tăng trưởng pháp ác bất thiện, suy thoái pháp thiện, người như vậy Ta nói không được quen thân. Người thế nào mà Ta nói được quyền quen thân? Nếu quen thân người, liền tăng trưởng pháp thiện, suy thoái pháp ác bất thiện, người như vậy Ta nói được quyền quen thân.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Việc quen thân người cũng vậy: quen thân mà pháp ác tăng thì không nên; quen thân mà pháp thiện tăng thì nên.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vị ấy biết đúng như thật pháp nên tập hành, cũng biết đúng như thật pháp không nên tập hành. Vị ấy biết đúng như thật pháp nên tập hành và pháp không nên tập hành rồi, pháp không nên tập hành thì không tập hành, pháp nên tập hành liền tập hành. Vị ấy không tập hành pháp không nên tập hành, tập hành pháp nên tập hành rồi, liền tăng trưởng pháp thiện, suy thoái pháp ác bất thiện.</p>
+<p class="viet">“Như vậy gọi là Tỳ-kheo khéo tự quán tâm, khéo tự biết tâm, khéo thủ, khéo xả”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị ấy biết như thật pháp nên tập hành và không nên tập hành, chỉ tập hành pháp nên tập hành, nên pháp thiện tăng trưởng. Như vậy gọi là Tỳ-kheo khéo tự quán tâm, khéo tự biết tâm, khéo thủ, khéo xả.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 110 - T26 0598c23–0599b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

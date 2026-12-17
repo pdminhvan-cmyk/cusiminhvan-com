@@ -40,56 +40,100 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 137 - T26 0645b11–0645c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>)</span>
 </div></div>
 
-## Bốn điều Như Lai giác ngộ về thế gian
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Như Lai biết thế gian - MA 137</div><div class="kinh-body">
-<p class="han">如來自覺世間，亦為他說，如來知世間。如來自覺世間習，亦為他說，如來斷世間習。如來自覺世間滅，亦為他說，如來世間滅作證。如來自覺世間道跡，亦為他說，如來修世間道跡。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai tự giác thế gian, diệc vị (vi, vy) tha thuyết (duyệt, thuế), Như Lai tri thế gian. Như Lai tự giác thế gian tập, diệc vị tha thuyết, Như Lai đoạn thế gian tập. Như Lai tự giác thế gian diệt, diệc vị tha thuyết, Như Lai thế gian diệt tác chứng. Như Lai tự giác thế gian đạo tích, diệc vị tha thuyết, Như Lai tu thế gian đạo tích.</p>
-<p class="viet">Như Lai đã tự mình giác ngộ về thế gian và cũng nói lại cho người khác. Như Lai biết thế gian. Như Lai tự giác ngộ về sự tập khởi của thế gian và cũng nói lại cho người khác. Như Lai đoạn trừ thế gian tập. Như Lai tự giác ngộ sự diệt tận của thế gian và cũng nói cho người khác. Như Lai chứng ngộ thế gian diệt. Như Lai tự giác ngộ đạo tích của thế gian và cũng nói cho người khác. Như Lai tu thế gian đạo tích.</p>
-<span class="kinh-cite">MA 137 - T26 0645b13–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-## Lời Như Lai đều chân thật
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Từ đêm thành đạo đến đêm Niết-bàn - MA 137</div><div class="kinh-body">
-<p class="han">如來從昔夜覺無上正盡之覺，至于今日夜，於無餘涅槃界，當取滅訖。於其中間，若如來口有所言說，有所應對者，彼一切是真諦，不虛不離於如，亦非顛倒，真諦審實</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai tùng (thung, tung, tòng, túng, tụng) tích dạ giác vô thượng chính tận chi giác, chí vu kim nhật dạ, ư vô dư Niết-bàn giới, đương (đáng) thủ diệt ngật. Ư kỳ trung (trúng) gian, nhược Như Lai khẩu hữu sở ngôn thuyết (duyệt, thuế), hữu sở ưng (ứng) đối giả, bỉ nhất thiết thị chân đế, bất hư bất ly ư như, diệc phi điên đảo, chân đế thẩm thật</p>
-<p class="viet">Như Lai từ đêm chứng ngộ Vô thượng Chánh đẳng Chánh giác cho đến ngày hôm nay vào lúc ban đêm sẽ đi vào tịch diệt trong Vô dư Niết-bàn giới; trong khoảng thời gian giữa đó, nếu những gì được nói ra, được ứng đối từ chính miệng của Như Lai, tất cả những điều ấy đều là chắc thật, không hư vọng, không ra ngoài sự Như, cũng không phải là điên đảo. Đó là sự chắc thật, là sự chân thật.</p>
-<span class="kinh-cite">MA 137 - T26 0645b18–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bài tụng: biết tất cả thế gian
+Kinh mở đầu tại nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Thế Tôn gọi các Tỳ-kheo để nói về thế gian.
 
-<div class="kinh"><div class="kinh-head">Biết tất cả thế gian - MA 137</div><div class="kinh-body">
-<p class="han">知一切世間，出一切世間，說一切世間，一切世如真。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tri nhất thiết thế gian, xuất nhất thiết thế gian, thuyết (duyệt, thuế) nhất thiết thế gian, nhất thiết thế như chân.</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Như Lai đã tự mình giác ngộ về thế gian và cũng nói lại cho người khác. Như Lai biết thế gian. Như Lai tự giác ngộ về sự tập khởi của thế gian và cũng nói lại cho người khác. Như Lai đoạn trừ thế gian tập. Như Lai tự giác ngộ sự diệt tận của thế gian và cũng nói cho người khác. Như Lai chứng ngộ thế gian diệt. Như Lai tự giác ngộ đạo tích của thế gian và cũng nói cho người khác. Như Lai tu thế gian đạo tích.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như Lai tự giác ngộ và nói cho người khác bốn điều: thế gian, thế gian tập, thế gian diệt và thế gian đạo tích. Ngài biết thế gian, đoạn trừ thế gian tập, chứng ngộ thế gian diệt và tu thế gian đạo tích.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Nếu có tất cả những gì cần đuợc hiểu biết một cách toàn diện, tất cả những gì điều đó Như Lai đã biết, thấy, giác, ngộ, chứng đắc. Vì sao vậy? Như Lai từ đêm chứng ngộ Vô thượng Chánh đẳng Chánh giác cho đến ngày hôm nay vào lúc ban đêm sẽ đi vào tịch diệt trong Vô dư Niết-bàn giới; trong khoảng thời gian giữa đó, nếu những gì được nói ra, được ứng đối từ chính miệng của Như Lai, tất cả những điều ấy đều là chắc thật, không hư vọng, không ra ngoài sự Như, cũng không phải là điên đảo. Đó là sự chắc thật, là sự chân thật.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tất cả những gì cần được hiểu biết toàn diện, Như Lai đều đã biết, thấy, giác, ngộ, chứng đắc. Từ đêm thành Chánh giác cho đến đêm nhập Vô dư Niết-bàn, mọi lời Như Lai nói ra đều chắc thật, không hư vọng, không điên đảo.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Nếu nói về sư tử như thế nào, thì hãy nói về Như Lai cũng như vậy. Vì sao vậy? Như Lai ở giữa đại chúng nếu có giảng thuyết thì đó chính là tiếng rống của Sư tử.</p>
+<p class="viet">“Đối với tất cả thế gian, Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ trời đến người, Như Lai là Phạm Hữu. Như Lai là Bậc Chí Lãnh vì không phiền cũng không nhiệt. Như Lai là Bậc Chân Thật không hư vọng.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lời giảng của Như Lai giữa đại chúng được ví như tiếng rống của sư tử. Đối với tất cả thế gian, Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Như Lai là Phạm Hữu, là Bậc Chí Lãnh, là Bậc Chân Thật.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Thế Tôn liền nói bài kệ:</p>
 <p class="viet">Biết tất cả thế gian;</p>
 <p class="viet">Ra khỏi mọi thế gian;</p>
 <p class="viet">Thuyết tất cả thế gian;</p>
 <p class="viet">Trọn thế gian như thật</p>
-<span class="kinh-cite">MA 137 - T26 0645b27–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
+<p class="viet">Đấng Tối Tôn Đại Hùng</p>
+<p class="viet">Giải thoát mọi triền phược,</p>
+<p class="viet">Diệt tận hết thảy nghiệp,</p>
+<p class="viet">Sanh tử đều giải thoát.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Hãy tự đốt đèn - MA 137</div><div class="kinh-body">
-<p class="han">是故當樂禪，住遠離極定，當自作燈明，無我必失時。失時有憂慼，謂墮地獄中。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố đương (đáng) lạc (nhạc, nhạo) thiền, trụ viễn ly cực định, đương tự tác đăng minh, vô ngã tất thất thời. Thất thời hữu ưu thích, vị đọa địa ngục trung (trúng).</p>
+Thế Tôn nói kệ: Ngài biết, ra khỏi và thuyết tất cả thế gian đúng như thật. Đấng Đại Hùng giải thoát mọi triền phược, diệt tận các nghiệp, giải thoát sanh tử.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Là trời cũng là người,</p>
+<p class="viet">Thảy đều quy mạng Phật.</p>
+<p class="viet">Cúi đầu lễ Như Lai,</p>
+<p class="viet">Đại dương sâu vô cực.</p>
+<p class="viet">Chư Thiên, thần Hương âm,</p>
+<p class="viet">Kính lạy Đấng Đã Biết.</p>
+<p class="viet">Chúng sanh trong tử sanh,</p>
+<p class="viet">Đều cúi đầu quy phục,</p>
+<p class="viet">Cúi đầu lễ Trí sĩ;</p>
+<p class="viet">Quy mạng Đấng Thượng Nhân;</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trời và người đều quy mạng, cúi đầu lễ Như Lai sâu như đại dương. Chư Thiên, thần Hương âm và chúng sanh trong sanh tử đều kính lạy Đấng Đã Biết, Bậc Trí sĩ, Đấng Thượng Nhân.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Không trần lụy, vô ưu,</p>
+<p class="viet">Vô ngại, các giải thoát;</p>
 <p class="viet">Vì vậy, thường vui thiền,</p>
 <p class="viet">Sống viễn ly tịch tịnh.</p>
 <p class="viet">Hãy tự mình đốt đèn,</p>
 <p class="viet">Vì Như Lai khó gặp.</p>
 <p class="viet">Không gặp thời Như Lai,</p>
 <p class="viet">Đời sống trong địa ngục.</p>
-<span class="kinh-cite">MA 137 - T26 0645c08–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Ngài không trần lụy, không ưu, vô ngại, giải thoát, nên thường vui thiền và sống viễn ly tịch tịnh. Kệ khuyên hãy tự mình đốt đèn, vì Như Lai khó gặp; không gặp thời Như Lai thì đời sống như trong địa ngục.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 137 ¶6</div><div class="kinh-body">
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 137 - T26 0645b11–0645c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma137/vi/tue_sy" target="_blank" rel="noopener">ma137/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

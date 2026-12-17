@@ -40,47 +40,91 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 21 - T26 0448c20–0449c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>)</span>
 </div></div>
 
-## Hai hạng người
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Xá-lợi-phất nêu hai hạng người - MA 21</div><div class="kinh-body">
-<p class="han">爾時，尊者舍梨子與比丘眾夜集講堂，因內結、外結，為諸比丘分別其義：「諸賢！世實有二種人。云何為二？有內結人阿那含，不還此間，有外結人非阿那含，還來此間。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả xá lê tử dữ Tỳ-kheo chúng dạ tập giảng đường, nhân nội kết, ngoại kết, vị (vi, vy) chư Tỳ-kheo phân (phận) biệt kỳ nghĩa: “Chư hiền! Thế thật hữu nhị chủng (chúng) nhân. Vân hà vi nhị? Hữu nội kết nhân A-na-hàm, bất hoàn thử gian, hữu ngoại kết nhân phi A-na-hàm, hoàn lai thử gian.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, ở trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Tôn giả Xá-lợi-phất cùng chúng Tỳ-kheo vân tập tại giảng đường vào ban đêm, nhân đó đem các nội kết sử và ngoại kết sử mà phân biệt nghĩa lý cho các Tỳ-kheo.</p>
 <p class="viet">“Này Chư Hiền, trên đời quả thật có hai hạng người. Những gì là hai? Đó là người có nội kết sử, bậc A-na-hàm, không trở lại thế gian này, và người có ngoại kiết sử, không phải là bậc A-na-hàm, sẽ còn trở lại thế gian này.</p>
-<span class="kinh-cite">MA 21 - T26 0448c21–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Người nội kết được tả hai lần, theo hai lối tu: lối thứ nhất học nhàm dục, không dục, đoạn dục; lối thứ hai học đoạn sắc hữu, đoạn tham. Cả hai đều chứng tâm giải thoát tịch tịnh, nhưng còn mến tiếc niềm vui ấy nên chưa được cứu cánh trí, chết rồi vượt qua trời Đoàn thực, sinh vào cõi trời Ý sanh. Người ngoại kết thì chỉ được tả bằng giới:
+Tại nước Xá-vệ, Tôn giả Xá-lợi-phất họp chúng Tỳ-kheo ban đêm ở giảng đường để phân biệt nội kết sử và ngoại kết sử. Tôn giả nói đời có hai hạng người: người có nội kết sử là bậc A-na-hàm không trở lại thế gian, và người có ngoại kết sử còn trở lại.
 
-<div class="kinh"><div class="kinh-head">Người ngoại kết - MA 21</div><div class="kinh-body">
-<p class="han">云何外結人非阿那含，來還此間？若有一人修習禁戒，守護從解脫，又復善攝威儀禮節，見纖芥罪，常懷畏怖，受持學戒。諸賢！是謂外結人非阿那含，還來此間。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà ngoại kết nhân phi A-na-hàm, lai hoàn thử gian? Nhược hữu nhất nhân tu tập cấm giới, thủ hộ tùng (thung, tung, tòng, túng, tụng) giải (giới, giái) thoát, hựu phục (phúc) thiện nhiếp uy nghi lễ tiết, kiến (hiện) tiêm giới tội, thường hoài úy bố, thọ trì học giới. Chư hiền! Thị vị ngoại kết nhân phi A-na-hàm, hoàn lai thử gian. ”</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Chư Hiền, thế nào là người có nội kết sử, bậc A-na-hàm, không còn trở lại thế gian này?</p>
+<p class="viet">“Nếu có người tu tập các giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ. Vị ấy nhân tu tập giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ, nên lại học nhàm tởm dục, không dục và đoạn dục. Nhân bởi học nhàm tởm dục, ly dục và đoạn dục mà chứng được tịch tịnh tâm giải thoát. Sau khi chứng đắc như vậy, trong cảm thọ lạc mà mến tiếc, không chịu xả ly, trong đời hiện tại không được cứu cánh trí, khi thân hoại mạng chung vượt qua các cõi trời Đoàn thực sanh về các cõi ý sanh khác. Khi sanh về các nơi ấy rồi, vị ấy suy nghĩ thế này: ‘Ta trước kia còn làm người, lúc ấy tu tập các giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ. Nhân tu tập giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ, nên lại học nhàm tởm dục, không dục và đoạn dục. Nhân học nhàm tởm dục, không dục và đoạn dục mà chứng được tịch tịnh tâm giải thoát. Sau khi chứng đắc như vậy, trong cảm thọ lạc mà mến tiếc, không chịu xa lìa, trong đời hiện tại không được cứu cánh trí, khi thân hoại mạng chung vượt qua các cõi trời Đoàn thực, sanh về các cõi ý sanh khác, và đang ở nơi đây.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hạng thứ nhất giữ giới không thủng, không sứt mẻ, được bậc Thánh khen, rồi học nhàm tởm dục, đoạn dục và chứng tịch tịnh tâm giải thoát. Vì còn mến tiếc cảm thọ lạc nên đời này chưa được cứu cánh trí; khi chết vượt cõi trời Đoàn thực, sanh về cõi ý sanh và tự nhớ lại nhân duyên ấy.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Chư Hiền, lại có một hạng người tu tập giới cấm không rách nát, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ. Vị ấy nhân tu tập giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ, nên lại học tập nghiệp đoạn trừ sắc hữu, đoạn trừ tham, học xả ly dục. Nhân học tập nghiệp đoạn trừ sắc hữu, đoạn trừ tham, học xả ly dục, mà chứng được tịch tịnh tâm giải thoát. Sau khi chứng đắc như vậy, trong cảm thọ lạc mà mến tiếc, không chịu xa lìa, trong đời hiện tại không được cứu cánh trí, khi thân hoại mạng chung vượt qua các cõi trời Đoàn thực, sanh về các cõi ý sanh khác. Khi sanh về các nơi ấy rồi, vị ấy suy nghĩ thế này: ‘Ta trước kia còn làm người, lúc ấy tu tập các giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ. Nhân tu tập giới cấm, không bị thủng, không sứt mẻ, không cấu uế, không vẩn đục, hoàn toàn không thể chỉ trích, được bậc Thánh khen ngợi, khéo tu, khéo đầy đủ, nên lại học tập nghiệp đoạn trừ sắc hữu, đoạn trừ tham; học tập xả ly dục. Nhân học tập nghiệp đoạn trừ sắc hữu, đoạn trừ tham, học xả ly dục, mà chứng được tịch tịnh tâm giải thoát. Sau khi chứng đắc như vậy, trong cảm thọ lạc mà mến tiếc, không chịu xa lìa, trong đời hiện tại không được cứu cánh trí, khi thân hoại mạng chung vượt qua các cõi trời Đoàn thực, sanh về các cõi ý sanh khác, và đang ở nơi đây.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Một hạng khác cũng giữ giới như vậy, rồi học đoạn trừ sắc hữu, đoạn tham, xả ly dục, chứng tịch tịnh tâm giải thoát. Vị ấy cũng vì mến tiếc cảm thọ lạc mà sanh về cõi ý sanh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này Chư Hiền, thế nào là người có ngoại kết sử, không phải A-na-hàm, còn trở lại thế gian này? Nếu có người tu tập các giới cấm, thủ hộ biệt giải thoát luật nghi, lại còn khéo thâu nhiếp các oai nghi lễ tiết, thấy những tội lỗi nhỏ nhặt cũng thường sanh tâm lo sợ, thọ trì học giới. Này Chư Hiền, đó là người có ngoại kết sử, không phải A-na-hàm, sẽ còn trở lại thế gian này”.</p>
-<span class="kinh-cite">MA 21 - T26 0449a27–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Chư thiên Đẳng tâm
+Người có ngoại kết sử giữ giới, thủ hộ biệt giải thoát luật nghi, khéo giữ oai nghi, thấy lỗi nhỏ cũng lo sợ. Người ấy không phải A-na-hàm, còn trở lại thế gian này.
 
-Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，光輝暐曄</span> <span class="hanviet-inline">(sắc tượng nguy nguy, quang huy vĩ diệp)</span>, đến thưa Phật rằng đại chúng đã hoan hỷ và thỉnh Ngài đến giảng đường. Đức Phật im lặng nhận lời, rồi đến khen Xá-lợi-phất và kể lại việc ấy cho chúng Tỳ-kheo.
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Đứng chung trên đầu mũi dùi - MA 21</div><div class="kinh-body">
-<p class="han">舍梨子！諸等心天本為人時，已修善心，極廣甚大，因是故，令諸等心天或十、二十，或三十、四十，或五十、六十，共住錐頭處，各不相妨。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá lê tử! Chư đẳng tâm thiên bản vị (vi, vy) nhân thời, dĩ tu thiện tâm, cực quảng thậm đại, nhân thị cố, lệnh (linh) chư đẳng tâm thiên hoặc thập, nhị thập, hoặc tam thập, tứ thập, hoặc ngũ thập, lục thập, cộng trụ chuỳ (truỳ) đầu xứ (xử), các bất tương (tướng) phương (phướng).</p>
-<p class="viet">Này Xá-lợi-phất, Chư Thiên Đẳng tâm trước kia khi còn là loài người đã tu tập thiện tâm rất rộng, rất lớn, do đó nên khiến Chư Thiên Đẳng tâm hoặc có mười hay hai mươi vị, hoặc ba mươi hay bốn mươi vị, hoặc năm mươi hay sáu mươi vị, cùng đứng trên đầu mũi dùi vẫn chẳng chướng ngại lẫn nhau.</p>
-<span class="kinh-cite">MA 21 - T26 0449b27–c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, một số đông thiên chúng Đẳng tâm, sắc tượng vời vợi, ánh sáng rực rỡ, lúc đêm gần tàn, đi đến chỗ Phật, cúi đầu làm lễ rồi đứng sang một bên, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, Tôn giả Xá-lợi-phất, đêm qua cùng chúng Tỳ-kheo vân tập tại giảng đường, nhân đem nội kết sử và ngoại kết sử mà phân biệt nghĩa lý cho các Tỳ-kheo nghe như vầy: ‘Này Chư Hiền, trên đời quả thật có hai hạng người: người có nội kết sử và người có ngoại kết sử.’ Bạch Thế Tôn, Đại chúng đã hoan hỷ, cúi mong Thế Tôn từ bi thương xót mà đến nơi giảng đường.”</p>
+<p class="viet">Lúc đó Thế Tôn im lặng nhận lời Chư Thiên Đẳng tâm. Chư Thiên Đẳng tâm biết Thế Tôn đã im lặng nhận lời, cúi đầu đảnh lễ sát chân Phật, nhiễu quanh ba vòng rồi biến mất khỏi chỗ đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh
+Gần sáng, đông đảo chư Thiên Đẳng tâm đến lễ Phật, thuật lại bài giảng đêm qua và thỉnh Ngài đến giảng đường. Thế Tôn im lặng nhận lời; chư Thiên đảnh lễ, nhiễu ba vòng rồi biến mất.
 
-<div class="kinh"><div class="kinh-head">Học pháp tịch tĩnh - MA 21 ¶cuối</div><div class="kinh-body">
-<p class="han">當學寂靜，諸根寂靜，心意寂靜，身、口、意業寂靜，向於世尊及諸智梵行。舍梨子！虛偽異學，長衰永失。所以者何？謂不得聞如此妙法。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương (đáng) học tịch tĩnh, chư căn tịch tĩnh, tâm ý tịch tĩnh, thân, khẩu, ý nghiệp tịch tĩnh, hướng ư Thế Tôn cập chư trí phạm hạnh (hành, hàng, hạng). Xá lê tử! Hư ngụy dị học, trường (trưởng, trướng) suy vĩnh thất. Sở dĩ giả hà? Vị bất đắc văn như thử diệu pháp. ”</p>
-<p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Không bao lâu, sau khi Chư Thiên Đẳng tâm đi khỏi, Đức Thế Tôn đi đến giảng đường, trải chỗ ngồi mà ngồi trước chúng Tỳ-kheo. Sau khi ngồi xong, Đức Thế Tôn khen rằng:</p>
+<p class="viet">“Lành thay, lành thay! Xá-lợi-phất, thầy thật rất khéo léo. Vì sao thế? Vì đêm qua, thầy và chúng Tỳ-kheo vân tập tại giảng đường, nhân đem nội kết sử và ngoại kết sử mà phân biệt nghĩa lý cho các Tỳ-kheo nghe như vầy: ‘Này Chư Hiền, trên đời quả thật có hai hạng người, người có nội kết sử và người có ngoại kết sử’.</p>
+<p class="viet">“Xá-lợi-phất, lúc đêm gần tàn, Chư Thiên Đẳng tâm đi đến chỗ Ta, cúi đầu làm lễ rồi đứng sang một bên, bạch rằng:</p>
+<p class="viet">“—Bạch Thế Tôn, Tôn giả Xá-lợi-phất, đêm qua cùng chúng Tỳ-kheo vân tập tại giảng đường, nhân đem nội kết sử và ngoại kết sử mà phân biệt nghĩa lý cho các Tỳ-kheo nghe như vầy: ‘Này Chư Hiền, trên đời quả thật có hai hạng người: người có nội kết sử và người có ngoại kết sử’. Bạch Thế Tôn, Đại chúng đã hoan hỷ, cúi mong Thế Tôn từ bi thương xót mà đến nơi giảng đường.</p>
+<p class="viet">“Xá-lợi-phất, Ta im lặng nhận lời Chư Thiên Đẳng tâm. Chư Thiên Đẳng tâm biết Ta đã im lặng nhận lời, cúi đầu đảnh lễ sát chân Ta, nhiễu quanh ba vòng rồi biến mất khỏi chỗ đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn đến giảng đường, khen Tôn giả Xá-lợi-phất giảng rất khéo, và kể lại việc chư Thiên Đẳng tâm đến thỉnh Ngài.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Xá-lợi-phất, Chư Thiên Đẳng tâm kia hoặc có mười hay hai mươi vị, hoặc ba mươi hay bốn mươi vị, hoặc năm mươi hay sáu mươi vị, cùng đứng trên đầu mũi dùi vẫn chẳng ngại chướng ngại lẫn nhau. Này Xá-lợi-phất, Chư Thiên Đẳng tâm chẳng phải sanh ra trong cõi ấy, nhưng do tụ tập thiện tâm rất rộng rất lớn cho nên Chư Thiên Đẳng tâm hoặc có mười hay hai mươi vị hoặc ba mưoi hay bốn mươi vị, hoặc năm mươi hay sáu mươi vị, cùng đứng trên đầu mũi dùi vẫn chẳng ngại lẫn nhau. Này Xá-lợi-phất, Chư Thiên Đẳng tâm không phải sanh trong cõi trời này rồi mới bắt đầu tu thiện tâm, với tâm cực kỳ rộng lớn, khiến cho chư thiên Đẳng tâm cùng đứng trên đầu mũi dùi vẫn chẳng ngại lẫn nhau. Này Xá-lợi-phất, Chư Thiên Đẳng tâm trước kia khi còn là loài người đã tu tập thiện tâm rất rộng, rất lớn, do đó nên khiến Chư Thiên Đẳng tâm hoặc có mười hay hai mươi vị, hoặc ba mươi hay bốn mươi vị, hoặc năm mươi hay sáu mươi vị, cùng đứng trên đầu mũi dùi vẫn chẳng chướng ngại lẫn nhau.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Chư Thiên Đẳng tâm từ mười đến sáu mươi vị có thể cùng đứng trên đầu mũi dùi mà không chướng ngại nhau. Điều ấy không do sanh vào cõi trời ấy mà có, mà do khi còn làm người đã tu thiện tâm rất rộng, rất lớn.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Do đó, này Xá-lợi-phất, nên học pháp tịch tĩnh, các căn tịch tĩnh, tâm ý tịch tĩnh, ba nghiệp thân, khẩu ý tịch tĩnh, hướng về Đấng Thế Tôn và các đồng phạm hạnh có trí. Này Xá-lợi-phất, các hàng dị học dối trá, luôn luôn suy tổn, vĩnh viễn lầm lạc. Vì sao vậy? Vì không được nghe diệu pháp như thế này”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vì vậy nên học pháp tịch tĩnh: các căn, tâm ý và ba nghiệp thân, khẩu, ý tịch tĩnh, hướng về Thế Tôn và các đồng phạm hạnh có trí. Các hàng dị học vì không được nghe diệu pháp này nên mãi lầm lạc.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 21 - T26 0449c01–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

@@ -37,11 +37,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Ba thuyết - MA 13 ¶1-6</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị:</p>
 <p class="han">一時，佛遊舍衛國，在勝林給孤獨園。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="han">爾時，世尊告諸比丘：「有三度處，異姓、異名、異宗、異說，謂有慧者善受、極持而為他說，然不獲利。云何為三？或有沙門、梵志如是見、如是說，謂人所為一切皆因宿命造；復有沙門、梵志如是見、如是說，謂人所為一切皆因尊祐造；復有沙門、梵志如是見、如是說，謂人所為一切皆無因無緣。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tam độ (đạc) xứ (xử), dị tính, dị danh, dị tông, dị thuyết (duyệt, thuế), vị hữu tuệ giả thiện thọ, cực trì nhi vị (vi, vy) tha thuyết, nhiên bất hoạch lợi. Vân hà vi tam? Hoặc hữu Sa-môn, Phạm-chí như thị kiến (hiện), như thị thuyết, vị nhân sở vi nhất thiết giai nhân túc (tú) mạng tạo; phục (phúc) hữu Sa-môn, Phạm-chí như thị kiến, như thị thuyết, vị nhân sở vi nhất thiết giai nhân tôn hựu tạo; phục hữu Sa-môn, Phạm-chí như thị kiến, như thị thuyết, vị nhân sở vi nhất thiết giai vô nhân vô duyên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, ở tại Thắng Lâm lâm trong vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
@@ -52,45 +49,114 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 13 - T26 0435a25–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
-## Lời bác bỏ
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Ba lời bác dùng chung một khung, chỉ đổi tên thuyết. Bài trích lời bác thuyết túc mạng:
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">Bác thuyết túc mạng - MA 13 ¶7</div><div class="kinh-body">
-<p class="han">我復語彼：『若如是者，諸賢等皆是殺生。所以者何？以其一切皆因宿命造故。如是，諸賢皆是不與取、邪婬、妄言，乃至邪見。所以者何？以其一切皆因宿命造故。諸賢！若一切皆因宿命造，見如真者，於內因內，作以不作，都無欲、無方便。諸賢！若於作以不作，不知如真者，便失正念、無正智，則無可以教，如沙門法如是說者，乃可以理伏彼沙門、梵志。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã phục (phúc) ngữ bỉ: ‘Nhược như thị giả, chư hiền đẳng giai thị sát sinh. Sở dĩ giả hà? Dĩ kỳ nhất thiết giai nhân túc (tú) mạng tạo cố. Như thị, chư hiền giai thị bất dữ thủ, tà dâm, vọng ngôn, nãi chí tà kiến (hiện). Sở dĩ giả hà? Dĩ kỳ nhất thiết giai nhân túc mạng tạo cố. Chư hiền! Nhược nhất thiết giai nhân túc mạng tạo, kiến như chân giả, ư nội nhân nội, tác dĩ bất tác, đô vô dục, vô phương tiện. Chư hiền! Nhược ư tác dĩ bất tác, bất tri như chân giả, tiện thất chính niệm, vô chính trí, tắc vô khả dĩ giáo, như Sa-môn pháp như thị thuyết (duyệt, thuế) giả, nãi khả dĩ lý phục bỉ Sa-môn, Phạm-chí. ’</p>
-<p class="viet">Ta lại nói với người kia rằng: ‘Nếu quả thật như vậy, các Hiền giả đều là những kẻ sát sanh cả. Vì sao thế? Bởi vì tất cả đều nhân túc mạng định đoạt sẵn. Cũng vậy, Chư Hiền là những kẻ trộm cắp, tà dâm, nói láo cho đến tà kiến. Tại sao thế? Bởi vì tất cả đều nhân túc mạng định đoạt sẵn. Này Chư Hiền, đối với kiến chấp rằng: Tất cả đều nhân túc mạng định đoạt sẵn, mà cho là như thật, như là lõi chắc bên trong, những điều nên hay không nên làm, hoàn toàn không có ý dục, không có phương tiện. Này Chư Hiền, nếu đối với điều nên làm và không nên làm mà không biết đúng như thật thì sẽ mất chánh niệm, không có chánh trí, thì không có cách nào giáo hóa đúng theo pháp của Sa-môn được ’. Nói như vậy mới có thể dùng lý để khuất phục các Sa-môn, Bà-la-môn kia.</p>
-<span class="kinh-cite">MA 13 - T26 0435b07–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+### Đoạn 1
 
-| Thuyết | Chữ Hán | Hệ quả Đức Phật chỉ ra |
-|---|---|---|
-| Mọi việc do túc mạng định sẵn | <span class="han">宿命造</span> <span class="hanviet-inline">(túc (tú) mạng tạo)</span> | kẻ sát sinh, trộm cắp, tà dâm, nói dối đều do định sẵn; không còn ý muốn, không còn phương tiện tu |
-| Mọi việc do đấng tôn hựu định sẵn | <span class="han">尊祐造</span> <span class="hanviet-inline">(tôn hựu tạo)</span> | như trên |
-| Mọi việc không nhân không duyên | <span class="han">無因無緣</span> <span class="hanviet-inline">(vô nhân vô duyên)</span> | như trên |
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, ở tại Thắng Lâm lâm trong vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Pháp tự mình chứng biết
+Kinh được Thế Tôn nói tại nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, cho các Tỳ-kheo nghe.
 
-<div class="kinh"><div class="kinh-head">Từ sáu giới đến thọ - MA 13 ¶12</div><div class="kinh-body">
-<p class="han">以六界合故，便生母胎，因六界便有六處，因六處便有更樂，因更樂便有覺。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ lục giới hợp cố, tiện sinh mẫu thai, nhân lục giới tiện hữu lục xứ (xử), nhân lục xứ tiện hữu cánh (canh) lạc (nhạc, nhạo), nhân cánh lạc tiện hữu giác (giáo).</p>
-<p class="viet">“Do hòa hiệp của sáu giới nên sanh thai mẹ. Nhân sáu giới mà có sáu xứ; nhân sáu xứ có xúc, nhân xúc mà có thọ.</p>
-<span class="kinh-cite">MA 13 - T26 0435c23–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+### Đoạn 2
 
-Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biết khổ, biết khổ tập, biết khổ diệt, biết con đường diệt khổ là [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(i) “Có ba độ xứ, khác chủng tánh, khác danh xưng, khác tông chỉ, khác học thuyết, mà dù cho người có trí tuệ khéo nhận lãnh, khéo ghi nhớ để nói cho người khác, nhưng cũng không thu hoạch được lợi ích.</p>
+<p class="viet">“Những gì là ba? Hoặc có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: Tất cả hành vi của con người đều nhân túc mạng định sẵn.</p>
+<p class="viet">“Lại có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: Tất cả hành vi của con người đều do Đấng Tôn Hựu định sẵn.</p>
+<p class="viet">“Lại có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: Tất cả hành vi của con người đều vô nhân, vô duyên.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh
+Thế Tôn nêu ba độ xứ của ngoại đạo mà người trí dù khéo nhận lãnh cũng không thu được lợi ích. Một chủ trương mọi hành vi đều do túc mạng định sẵn; một cho rằng do Đấng Tôn Hựu định sẵn; một cho rằng vô nhân, vô duyên.
 
-<div class="kinh"><div class="kinh-head">Bốn việc cần làm - MA 13 ¶cuối</div><div class="kinh-body">
-<p class="han">比丘！當知苦如真，當斷苦習，當苦滅作證，當修苦滅道。若比丘知苦如真，斷苦習，苦滅作證，修苦滅道者，是謂比丘一切漏盡，諸結已解，能以正智而得苦際。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Đương (đáng) tri khổ như chân, đương đoạn khổ tập, đương khổ diệt tác chứng, đương tu khổ diệt đạo. Nhược Tỳ-kheo tri khổ như chân, đoạn khổ tập, khổ diệt tác chứng, tu khổ diệt đạo giả, thị vị Tỳ-kheo nhất thiết lậu tận, chư kết dĩ giải (giới, giái), năng dĩ chính trí nhi đắc khổ tế. ”</p>
-<p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(i. ) “Ở trong đây, nếu có Sa-môn, Bà-la-môn nào thấy như vầy, nói như vầy: ‘Tất cả hành vi của con người đều nhân túc mạng định đoạt’, Ta liền đến nơi người kia và hỏi: ‘Này Hiền giả, có thật Hiền giả thấy như vầy, nói như vầy: Tất cả hành vi của con người đều nhân túc mạng định đoạt chăng? Người kia trả lời rằng: ‘Thật vậy’. Ta lại nói với người kia rằng: ‘Nếu quả thật như vậy, các Hiền giả đều là những kẻ sát sanh cả. Vì sao thế? Bởi vì tất cả đều nhân túc mạng định đoạt sẵn. Cũng vậy, Chư Hiền là những kẻ trộm cắp, tà dâm, nói láo cho đến tà kiến. Tại sao thế? Bởi vì tất cả đều nhân túc mạng định đoạt sẵn. Này Chư Hiền, đối với kiến chấp rằng: Tất cả đều nhân túc mạng định đoạt sẵn, mà cho là như thật, như là lõi chắc bên trong, những điều nên hay không nên làm, hoàn toàn không có ý dục, không có phương tiện. Này Chư Hiền, nếu đối với điều nên làm và không nên làm mà không biết đúng như thật thì sẽ mất chánh niệm, không có chánh trí, thì không có cách nào giáo hóa đúng theo pháp của Sa-môn được ’. Nói như vậy mới có thể dùng lý để khuất phục các Sa-môn, Bà-la-môn kia.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Với thuyết túc mạng, Thế Tôn hỏi lại người chủ trương rồi chỉ ra hệ quả: nếu thế thì sát sanh, trộm cắp, tà dâm, nói láo cho đến tà kiến đều do túc mạng. Khi ấy không còn ý dục và phương tiện đối với điều nên làm và không nên làm, mất chánh niệm, không có chánh trí, không thể giáo hóa đúng pháp Sa-môn.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(i.2) “Ở đây, nếu có Sa-môn, Bà-la-môn nào, thấy như vầy, nói như vầy: ‘Tất cả hành vi đều nhân Đấng Thiên Hựu định đoạt’. Ta liền đi đến chỗ người kia, và hỏi: ‘Này Hiền giả, có thật Hiền giả thấy như vầy, nói như vầy: Tất cả hành vi của con người đều nhân Thiên Hựu định đoạt chăng? Người kia trả lời rằng: ‘Thật vậy’. Ta lại nói với người kia rằng: ‘Nếu quả thật như vậy, các Hiền giả đều là những kẻ sát sanh cả. Vì sao thế? Bởi vì tất cả đều nhân Thiên Hựu định đoạt sẵn. Cũng vậy, Chư Hiền là những kẻ trộm cắp, tà dâm, nói láo cho đến tà kiến. Tại sao thế? Bởi vì tất cả đều nhân Thiên Hựu định đoạt sẵn. Này Chư Hiền, đối với kiến chấp rằng: Tất cả đều nhân Thiên Hựu định đoạt sẵn, mà cho là như thật, như là lõi chắc bên trong, những điều nên hay không nên làm, hoàn toàn không có ý dục, không có phương tiện. Này Chư Hiền, nếu đối với điều nên làm và không nên làm mà không biết đúng như thật thì sẽ mất chánh niệm, không có chánh trí, không có cách nào giáo hóa đúng theo pháp của Sa-môn được’. Nói như vậy mới có thể dùng lý để khuất phục các Sa-môn, Bà-la-môn kia.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thuyết do Đấng Thiên Hựu định đoạt cũng bị bác theo cùng lối lý luận: mọi điều ác đều thành ra do Thiên Hựu định sẵn. Như thế con người không còn biết như thật điều nên làm và không nên làm.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(i.3) “Ở đây, nếu có Sa-môn, Bà-la-môn nào thấy như vầy, nói như vầy: ‘Tất cả hành vi của con người đều vô nhân vô duyên’. Ta liền đi đến chỗ người kia, đến rồi liền hỏi: ‘Này Hiền giả, có thật Hiền giả thấy như vầy, nói như vầy: Tất cả hành vi của con người đều vô nhân vô duyên? Người kia trả lời rằng: ‘Thật vậy’. Ta lại nói với người kia rằng: ‘Nếu quả thật như vậy, các Hiền giả đều là những kẻ sát sanh cả. Vì sao thế? Bởi vì tất cả đều vô nhân vô duyên. Cũng vậy, Chư Hiền là những kẻ trộm cắp, tà dâm, nói láo cho đến tà kiến. Tại sao thế? Bởi vì tất cả đều vô nhân vô duyên. Này Chư Hiền, đối với kiến chấp rằng: Tất cả đều vô nhân vô duyên, mà cho là như thật, như là lõi chắc bên trong, những điều nên hay không nên làm, hoàn toàn không có ý dục, không có phương tiện. Này Chư Hiền, nếu đối với điều nên làm và không nên làm mà không biết đúng như thật thì sẽ mất chánh niệm, không có chánh trí, thì không có cách nào giáo hóa đúng theo pháp của Sa-môn được’. Nói như vậy mới có thể dùng lý để khuất phục các Sa-môn, Bà-la-môn kia.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thuyết vô nhân vô duyên cũng vậy: nếu mọi hành vi đều không có nhân duyên thì không còn ý dục, không còn phương tiện tu tập. Bằng lý ấy, Thế Tôn khuất phục cả ba hạng Sa-môn, Bà-la-môn.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(ii.) “Những pháp mà ta tự mình biết, tự mình giác ngộ, rồi thuyết giảng cho các ngươi; dù là Sa-môn, Bà-la-môn, Thiên, Ma, Phạm và các loài thế gian khác đều không thể khuất phục được, không thể làm cho cấu uế được, không thể chế phục được. Thế nào là những pháp mà ta tự mình biết, tự mình giác ngộ, rồi thuyết giảng cho các ngươi; dù là Sa-môn, Bà-la-môn, Thiên, Ma, Phạm và các loài thế gian khác đều không thể khuất phục được, không thể làm cho cấu uế được, không thể chế phục? Đó là pháp sáu xứ mà ta tự mình biết, tự mình giác ngộ, thuyết giảng cho các ngươi; dù là Sa-môn, Bà-la-môn, Thiên, Ma, Phạm và các loài thế gian khác đều không thể khuất phục được, không thể làm cho cấu uế được, không thể chế phục.</p>
+<p class="viet">“Lại có pháp sáu giới mà ta tự mình biết, tự mình giác ngộ, thuyết giảng cho các ngươi; dù là Sa-môn, Bà-la-môn, Thiên, Ma, Phạm và các loài thế gian khác đều không thể khuất phục được, không thể làm cho cấu uế được, không thể chế phục.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đối lại, Thế Tôn nêu những pháp Ngài tự biết, tự giác ngộ mà không ai trong thế gian khuất phục, làm cấu uế hay chế phục được. Đó là pháp sáu xứ và pháp sáu giới.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(ii.1) “Thế nào là pháp sáu xứ mà ta tự mình biết, tự mình giác ngộ, thuyết giảng cho các ngươi? Đó là nhãn xứ, nhĩ, tỷ, thiệt, thân, ý xứ. Đó là pháp sáu xứ ta đã tự tri, tự giác, ta nói cho các ngươi biết.</p>
+<p class="viet">(ii.2) “Thế nào là pháp sáu giới mà ta tự mình biết, tự mình giác ngộ, thuyết giảng cho các ngươi? Đó là địa giới, thủy, hỏa, phong, không và thức giới. Đó là pháp sáu giới mà ta đã tự tri tự giác, đã nói cho các ngươi biết.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sáu xứ là nhãn, nhĩ, tỷ, thiệt, thân, ý xứ. Sáu giới là địa, thủy, hỏa, phong, không và thức giới.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">(ii.3) “Do hòa hiệp của sáu giới nên sanh thai mẹ. Nhân sáu giới mà có sáu xứ; nhân sáu xứ có xúc, nhân xúc mà có thọ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Do sáu giới hòa hiệp mà sanh vào thai mẹ. Nhân sáu giới có sáu xứ, nhân sáu xứ có xúc, nhân xúc có thọ.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các Tỳ-kheo, nếu ai có cảm thọ liền biết như thật về Khổ, biết về Khổ tập, biết về Khổ diệt, biết như thật về Khổ diệt đạo. Thế nào là biết như thật về khổ? Là sanh khổ, già khổ, bệnh khổ, chết khổ, thù nghịch gặp nhau là khổ, yêu thương mà chia ly là khổ, mong muốn mà không được là khổ. Tóm lại, năm thủ uẩn là khổ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ai có cảm thọ thì cần biết như thật bốn đế. Khổ là sanh, già, bệnh, chết, oán gặp nhau, thương phải lìa, cầu không được; tóm lại năm thủ uẩn là khổ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Thế nào là biết như thật về Khổ tập? Đó là ái, dẫn đến hữu đương lai, câu hữu với hỷ tham, mong cầu hoan lạc nơi này nơi kia. Đó là biết như thật về Khổ tập.</p>
+<p class="viet">“Thế nào là biết như thật về Khổ diệt? Đó là ái, dẫn đến hữu đương lai, câu hữu với hỷ tham, mong cầu hoan lạc nơi này nơi kia; tất cả như vậy đã đoạn trừ không còn dư tàn, đã xả ly, diệt tận, vô dục, tịch tĩnh, tịch diệt. Đó gọi là biết như thật về Khổ diệt.</p>
+<p class="viet">“Thế nào là biết như thật về Khổ diệt đạo? Đó là Thánh đạo tám chi, từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về Khổ diệt đạo.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Khổ tập là ái dẫn đến hữu đương lai, câu hữu với hỷ tham. Khổ diệt là ái ấy được đoạn trừ, xả ly, diệt tận không còn dư tàn. Khổ diệt đạo là Thánh đạo tám chi, từ chánh kiến đến chánh định.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Tỳ-kheo nên biết như thật về Khổ, nên đoạn Khổ tập, nên thực chứng Khổ diệt, nên tu Khổ diệt đạo. Tỳ-kheo nào biết như thật về Khổ, đoạn Khổ tập, thực chứng Khổ diệt, tu Khổ diệt đạo, Tỳ-kheo đó đã tận trừ tất cả lậu, đã giải trừ các kết, có thể bằng chánh trí mà đoạn tận khổ biên”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tỳ-kheo cần biết Khổ, đoạn Khổ tập, chứng Khổ diệt, tu Khổ diệt đạo. Làm được như vậy thì tận trừ các lậu, giải trừ các kết và bằng chánh trí đoạn tận khổ biên.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 13 - T26 0436a06–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

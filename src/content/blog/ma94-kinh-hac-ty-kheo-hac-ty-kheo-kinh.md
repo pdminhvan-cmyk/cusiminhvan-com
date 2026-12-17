@@ -40,61 +40,86 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 94 - T26 0576a18–0577b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>)</span>
 </div></div>
 
-## Hắc Tỳ-kheo đi đến
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Người ưa tranh cãi - MA 94</div><div class="kinh-body">
-<p class="han">是時，黑比丘鹿母子常憙鬪諍，往詣佛所。世尊遙見黑比丘來，因黑比丘故，告諸比丘：「或有一人常喜鬪諍，不稱止諍。若有一人常喜鬪諍，不稱止諍者，此法不可樂，不可愛喜，不能令愛念，不能令敬重，不能令修習，不能令攝持，不能令得沙門，不能令得一意，不能令得涅槃。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, hắc Tỳ-kheo lộc mẫu tử thường hí đấu tránh, vãng nghệ Phật sở. Thế Tôn dao kiến (hiện) hắc Tỳ-kheo lai, nhân hắc Tỳ-kheo cố, cáo chư Tỳ-kheo: “Hoặc hữu nhất nhân thường hỷ đấu tránh, bất xưng (xứng) chỉ tránh. Nhược hữu nhất nhân thường hỷ đấu tránh, bất xưng chỉ tránh giả, thử pháp bất khả lạc (nhạc, nhạo), bất khả ái hỷ, bất năng lệnh (linh) ái niệm, bất năng lệnh kính trọng (trùng), bất năng lệnh tu tập, bất năng lệnh nhiếp trì, bất năng lệnh đắc Sa-môn, bất năng lệnh đắc nhất ý, bất năng lệnh đắc Niết-bàn.</p>
-<p class="viet">Hắc Tỳ-kheo, con bà Lộc Mẫu, thường ưa tranh cãi, đi đến chỗ Phật. Thế Tôn thấy Hắc Tỳ-kheo từ xa đi lại, nhân vì có Hắc Tỳ-kheo nên Ngài nói với các Tỳ-kheo:</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại tại nước Xá-vệ, trong Đông viên, giảng đường Lộc mẫu. Hắc Tỳ-kheo, con bà Lộc Mẫu, thường ưa tranh cãi, đi đến chỗ Phật. Thế Tôn thấy Hắc Tỳ-kheo từ xa đi lại, nhân vì có Hắc Tỳ-kheo nên Ngài nói với các Tỳ-kheo:</p>
 <p class="viet">“Hoặc có người thường ưa tranh cãi, không khen việc đình chỉ tranh cãi. Nếu có người thường ưa tranh cãi, không khen việc đình chỉ tranh cãi, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
-<span class="kinh-cite">MA 94 - T26 0576a19–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bảy điều
+Tại Đông viên, giảng đường Lộc mẫu, Thế Tôn thấy Hắc Tỳ-kheo, con bà Lộc Mẫu, vốn ưa tranh cãi, đang đi đến. Nhân đó Ngài dạy: người ưa tranh cãi, không khen việc dứt tranh cãi thì không được ái lạc, kính trọng, không xứng là Sa-môn, không chứng Niết-bàn.
 
-| # | Điều xấu (và không khen mặt ngược) | Chữ Hán |
-|---|---|---|
-| 1 | Ưa tranh cãi | <span class="han">鬪諍</span> <span class="hanviet-inline">(đấu tránh)</span> |
-| 2 | Ác dục | <span class="han">惡欲</span> <span class="hanviet-inline">(ác (ố, ô) dục)</span> |
-| 3 | Phạm giới, vượt giới, sứt giới, rách giới, nhơ giới | <span class="han">犯戒</span> <span class="hanviet-inline">(phạm giới)</span> |
-| 4 | Sân triền, phú kết, bỏn sẻn, ganh tị, dua siểm, dối trá, vô tàm vô quý | <span class="han">無慙無愧</span> <span class="hanviet-inline">(vô tàm vô quý)</span> |
-| 5 | Không tiếp đãi bạn đồng phạm hạnh | <span class="han">經勞諸梵行</span> <span class="hanviet-inline">(kinh lao chư phạm hạnh (hành, hàng, hạng))</span> |
-| 6 | Không quán các pháp | <span class="han">觀諸法</span> <span class="hanviet-inline">(quán (quan) chư pháp)</span> |
-| 7 | Không tĩnh tọa | <span class="han">宴坐</span> <span class="hanviet-inline">(yến tọa)</span> |
+### Đoạn 2
 
-Mỗi điều đều dẫn đến cùng một kết quả: không được quý mến, kính trọng, không đưa đến nhất ý và [Niết-bàn](/tra-cuu/niet-ban/).
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Hoặc có người ác dục, không khen việc đình chỉ ác dục. Nếu có người ác dục, không khen việc đình chỉ ác dục, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người phạm giới, vượt giới, sứt mẻ giới, làm rách giới, cấu uế giới và không khen việc trì giới. Nếu có người phạm giới, vượt giới, sứt mẻ giới, làm rách giới, cấu uế giới, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người có sân triền, có phú kết, có bỏn sẻn, tật đố, có dua siểm, dối trá, có vô tàm, vô quý, không khen tàm quý. Nếu có người có sân triền, có phú kết, bỏn sẻn, tật đố, có dua siểm, dối trá, có vô tàm, vô quý, không khen tàm quý, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Bảy điều - MA 94 ¶5</div><div class="kinh-body">
-<p class="viet">“Hoặc có người có sân triền, có phú kết, có bỏn sẻn, tật đố, có dua siểm, dối trá, có vô tàm, vô quý, không khen tàm quý.</p>
-<span class="kinh-cite">MA 94 - T26 0576a18–0577b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>)</span>
-</div></div>
+Cũng vậy với người ác dục; người phạm giới, làm sứt mẻ, cấu uế giới; người có sân triền, phú kết, bỏn sẻn, tật đố, dua siểm, dối trá, vô tàm, vô quý. Những pháp ấy không khiến được ái lạc, kính trọng, nhất ý hay Niết-bàn.
 
-## Ví dụ ngựa dữ
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Ngựa dữ - MA 94</div><div class="kinh-body">
-<p class="han">猶如惡馬繫在櫪養，雖作是念：『令人繫我著安隱處，與我好飲食、好看視我。』然人不繫著安隱處，不與好飲食、不好看視。所以者何？彼馬有惡法，謂極麁弊、不溫良故，令人不繫著安隱處，不與好飲食、不好看視。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như ác (ố, ô) mã hệ tại lịch dưỡng (dượng, dường), tuy tác thị niệm: ‘Lệnh (linh) nhân hệ ngã trước (trứ) an ổn xứ (xử), dữ ngã hảo (hiếu) ẩm thực (tự), hảo khán thị ngã. ’nhiên nhân bất hệ trước an ổn xứ, bất dữ hảo ẩm thực, bất hảo khán thị. Sở dĩ giả hà? Bỉ mã hữu ác pháp, vị cực thô tệ, bất ôn lương cố, lệnh nhân bất hệ trước an ổn xứ, bất dữ hảo ẩm thực, bất hảo khán thị.</p>
-<p class="viet">“Cũng như con ngựa dữ bị nhốt vào trong chuồng, tuy nó nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức uống tươi tốt và thích ngắm nghía tôi’, nhưng người ta không nhốt nó ở chỗ an ổn, không cho nó đồ ăn thức uống tốt tươi và không thích ngắm nghía nó. Vì sao? Vì con ngựa ấy có sự dữ, nghĩa là vì nó hết sức thô tệ, không hiền lành, nên khiến cho người ta không nhốt nó ở chỗ an ổn, không cho đồ ăn thức uống tốt tươi và không thích ngắm nghía nó.</p>
-<span class="kinh-cite">MA 94 - T26 0576c04–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Hoặc có người không tiếp đãi các vị đồng phạm hạnh, không khen sự tiếp đãi các vị đồng phạm hạnh. Nếu có người không tiếp đãi các vị đồng phạm hạnh, không khen sự tiếp đãi các vị đồng phạm hạnh, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người không quán các pháp, không khen việc quán các pháp. Nếu có người không quán các pháp, không khen việc quán các pháp, thì đó là pháp không thể ái lạc, không thể ái hỷ, không thể khiến ái niệm, không thể khiến cho có kính trọng, không thể khiến tu tập, không thể khiến nhiếp trì, không thể khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không thể khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người không tĩnh tọa, không khen tĩnh tọa. Nếu có người không tĩnh tọa, không khen tĩnh tọa, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ví dụ ngựa lành
+Người không tiếp đãi đồng phạm hạnh, không quán các pháp, không tĩnh tọa và không khen các việc ấy cũng như vậy.
 
-<div class="kinh"><div class="kinh-head">Ngựa lành - MA 94</div><div class="kinh-body">
-<p class="han">猶如良馬繫在櫪養，雖不作是念：『令人繫我著安隱處，與我好飲食、好看視我。』然人繫彼著安隱處，與好飲食、好看視之。所以者何？彼馬有善法，謂軟調好、極溫良故，令人繫著於安隱處，與好飲食、好看視之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như lương mã hệ tại lịch dưỡng (dượng, dường), tuy bất tác thị niệm: ‘Lệnh (linh) nhân hệ ngã trước (trứ) an ổn xứ (xử), dữ ngã hảo (hiếu) ẩm thực (tự), hảo khán thị ngã. ’nhiên nhân hệ bỉ trước an ổn xứ, dữ hảo ẩm thực, hảo khán thị chi. Sở dĩ giả hà? Bỉ mã hữu thiện pháp, vị nhuyễn điều (điệu) hảo, cực ôn lương cố, lệnh nhân hệ trước ư an ổn xứ, dữ hảo ẩm thực, hảo khán thị chi.</p>
-<p class="viet">“Giống như con ngựa hiền nhốt trong chuồng, tuy nó không nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức ống tốt tươi và thích ngắm nghía tôi’, nhưng người ta vẫn nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và vẫn thích ngắm nghía nó. Vì sao? Bởi vì đó là con ngựa lành, nghĩa là nó rất thuần thục, rất hiền lành, nên người ta nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và thích ngắm nghía nó.</p>
-<span class="kinh-cite">MA 94 - T26 0577a21–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
-</div></div>
-## Kết kinh
+### Đoạn 4
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Những người như thế tuy nghĩ rằng: ‘Mong các vị đồng phạm hạnh cúng dường, cung kính, lễ sự ta’, nhưng các vị đồng phạm hạnh không cúng dường, cung kính, lễ sự người ấy. Vì sao? Vì người ấy có vô lượng điều ác này. Nhân vì người ấy có vô lượng điều ác này nên khiến cho các vị đồng phạm hạnh không cúng dường, cung kính, lễ sự người ấy.</p>
+<p class="viet">“Cũng như con ngựa dữ bị nhốt vào trong chuồng, tuy nó nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức uống tươi tốt và thích ngắm nghía tôi’, nhưng người ta không nhốt nó ở chỗ an ổn, không cho nó đồ ăn thức uống tốt tươi và không thích ngắm nghía nó. Vì sao? Vì con ngựa ấy có sự dữ, nghĩa là vì nó hết sức thô tệ, không hiền lành, nên khiến cho người ta không nhốt nó ở chỗ an ổn, không cho đồ ăn thức uống tốt tươi và không thích ngắm nghía nó. Cũng như vậy, người này dù nghĩ rằng ‘Mong các vị đồng phạm hạnh cúng dường, cunh kính, lễ sự ta’, nhưng các vị đồng phạm hạnh không cúng dường, cung kính, lễ sự người ấy. Vì sao? Vì người ấy có vô lượng điều ác này. Nhân vì người ấy có vô lượng điều ác này nên khiến cho các vị đồng phạm hạnh không cúng dường, cung kính, lễ sự người ấy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 94 ¶20</div><div class="kinh-body">
-<p class="viet">Các vị Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 94 - T26 0576a18–0577b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>)</span>
-</div></div>
+Người như thế dù mong được đồng phạm hạnh cúng dường, cung kính vẫn không được, vì có vô lượng điều ác. Như con ngựa dữ trong chuồng mong được chỗ tốt, đồ ăn ngon, nhưng người ta không cho vì nó thô tệ.
 
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Ở đây có người không thích tranh cãi, khen ngợi việc đình chỉ tranh cãi. Nếu có người không thích tranh cãi, khen ngợi việc đình chỉ tranh cãi, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người không ác dục, khen ngợi việc đình chỉ ác dục. Nếu có người không ác dục, khen ngợi việc đình chỉ ác dục, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người không phạm giới, vượt giới, sứt mẻ giới; không làm rách giới, cấu uế giới; và khen ngợi việc trì giới. Nếu có người không phạm giới, vượt giới, sứt mẻ giới; không làm rách giới, cấu uế giới; và khen ngợi việc trì giới, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngược lại, người không ưa tranh cãi và khen việc dứt tranh cãi, không ác dục, giữ giới trọn vẹn và khen trì giới. Đó là pháp khả lạc, khả ái, khiến được kính trọng, xứng là Sa-môn và chứng Niết-bàn.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Hoặc có người không có sân triền, không phú kết, không bỏn sẻn, tật đố, không dua siểm, dối trá, không vô tàm, không vô quý và khen ngợi tàm quý. Nếu có người không có sân triền, không phú kết, không bỏn sẻn, tật đố, không dua diểm, dối trá, không vô tàm, không vô quý và khen ngợi tàm quý, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người có tiếp đãi các vị đồng phạm hạnh, khen ngợi việc tiếp đãi các vị đồng phạm hạnh. Nếu có người tiếp đãi các vị đồng phạm hạnh, khen ngợi việc tiếp đãi các vị đồng phạm hạnh, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người quán các pháp, khen ngợi việc quán các pháp. Nếu có người quán các pháp, khen ngợi việc quán các pháp, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<p class="viet">“Hoặc có người tĩnh tọa, khen ngợi tĩnh tọa. Nếu có người tĩnh tọa, khen ngợi tĩnh tọa, thì đây là pháp khả lạc, khả ái, khả hỷ, có thể khiến ái niệm, có thể khiến kính trọng, có thể khiến tu tập, có thể khiến nhiếp trì, có thể khiến xứng đáng là Sa-môn, có thể khiến được nhất ý, có thể khiến chứng đắc Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người không sân triền, phú kết, bỏn sẻn, tật đố, dua siểm, khen tàm quý; người tiếp đãi đồng phạm hạnh, quán các pháp, tĩnh tọa và khen các việc ấy. Tất cả đều là pháp khiến chứng đắc Niết-bàn.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Người này tuy không nghĩ rằng: ‘Mong các vị đồng phạm hạnh cúng dường, cung kính, lễ sự nơi ta’, nhưng các vị đồng phạm hạnh vẫn cúng dường, cung kính, lễ sự người ấy. Vì sao? Vì người ấy có vô lượng điều lành này. Nhân người ấy có vô lượng điều lành này khiến cho các vị đồng phạm hạnh cúng dường, cung kính, lễ sự người ấy.</p>
+<p class="viet">“Giống như con ngựa hiền nhốt trong chuồng, tuy nó không nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức ống tốt tươi và thích ngắm nghía tôi’, nhưng người ta vẫn nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và vẫn thích ngắm nghía nó. Vì sao? Bởi vì đó là con ngựa lành, nghĩa là nó rất thuần thục, rất hiền lành, nên người ta nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và thích ngắm nghía nó. Cũng như vậy, người này tuy không nghĩ rằng ‘Mong các vị đồng phạm hạnh cúng dường, cung kính, lễ sự nơi ta’, nhưng các vị đồng phạm hạnh vẫn cúng dường, cung kính, lễ sự người ấy”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người ấy dù không mong mà vẫn được đồng phạm hạnh cúng dường, cung kính, vì có vô lượng điều lành. Như con ngựa hiền thuần thục được người ta cho ở chỗ an ổn, cho ăn ngon và thích ngắm nghía.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các vị Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

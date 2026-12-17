@@ -40,79 +40,94 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 76 - T26 0543c03–0544b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>)</span>
 </div></div>
 
-## Lời xin
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Xin pháp ngắn gọn - MA 76</div><div class="kinh-body">
-<p class="han">世尊！唯願為我善略說法。從法世尊聞已，在遠離獨住，心無放逸，修行精勤。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Duy nguyện vị (vi, vy) ngã thiện lược thuyết (duyệt, thuế) pháp. Tùng (thung, tung, tòng, túng, tụng) pháp Thế Tôn văn dĩ, tại viễn ly độc trụ, tâm vô phóng dật, tu hành (hạnh, hàng, hạng) tinh cần.</p>
-<p class="viet">Bạch Thế Tôn, mong Thế Tôn khéo léo thuyết pháp ngắn gọn cho con. Được nghe pháp Đức Thế Tôn dạy, con sẽ sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần.</p>
-<span class="kinh-cite">MA 76 - T26 0543c05–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-## Quán thân
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Quán thân trong, ngoài - MA 76</div><div class="kinh-body">
-<p class="han">比丘！當如是學，令心得住，在內不動無量善修，復觀內身如身，行極精勤，立正念、正智，善自御心，令離慳貪，意無憂慼。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Đương (đáng) như thị học, lệnh (linh) tâm đắc trụ, tại nội bất động vô lượng (lương) thiện tu, phục (phúc) quán (quan) nội thân như thân, hành (hạnh, hàng, hạng) cực tinh cần, lập chính niệm, chính trí, thiện tự ngự tâm, lệnh ly xan tham, ý vô ưu thích.</p>
-<p class="viet">Tỳ-kheo hãy tu học như vậy, để khiến được an trú bên trong, bất động, vô lượng, khéo tu tập. Lại quán thân nơi nội thân, thực hành hết sức tinh cần, vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến lìa bỏn sẻn tham lam, ý không sầu não.</p>
-<span class="kinh-cite">MA 76 - T26 0543c12–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Úc-già-chi-la, ở bên bờ hồ Hằng thủy. Bấy giờ, một Tỳ-kheo vào lúc xế, từ chỗ tĩnh tọa đứng dậy, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi qua một bên, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, mong Thế Tôn khéo léo thuyết pháp ngắn gọn cho con. Được nghe pháp Đức Thế Tôn dạy, con sẽ sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần. Nhân sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần để đạt đến cứu cánh mà một thiện nam tử đã cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo là để đạt được vô thượng phạm hạnh, ngay trong đời này tự tri tự giác, tự thân tác chứng, thành tựu an trú, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Rồi quán thân ở ngoài, quán thân cả trong lẫn ngoài, cùng một công thức.
+Tại Úc-già-chi-la bên bờ hồ Hằng thủy, một Tỳ-kheo đến xin Thế Tôn thuyết pháp ngắn gọn. Vị ấy nguyện sẽ sống cô độc nơi xa vắng, không phóng dật, tinh cần cho đến khi tự chứng vô thượng phạm hạnh.
 
-## Tu định trong mọi oai nghi
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Định ấy khi đi, khi đến - MA 76</div><div class="kinh-body">
-<p class="han">比丘！如此之定，去時、來時當善修習，住時、坐時、臥時、眠時、寤時、眠寤時亦當修習。復次，亦當修習有覺有觀定、無覺少觀定，修習無覺無觀定，亦當修習喜共俱定、樂共俱定、定共俱定，修習捨共俱定。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Như thử chi định, khứ thời, lai thời đương (đáng) thiện tu tập, trụ thời, tọa thời, ngọa thời, miên thời, ngụ thời, miên ngụ thời diệc đương tu tập. Phục (phúc) thứ, diệc đương tu tập hữu giác hữu quán (quan) định, vô giác thiểu (thiếu) quán định, tu tập vô giác vô quán định, diệc đương tu tập hỷ cộng câu định, lạc (nhạc, nhạo) cộng câu định, định cộng câu định, tu tập xả cộng câu định.</p>
-<p class="viet">Này Tỳ-kheo, với định như vậy, khi tới, khi lui, hãy khéo tu tập; lúc đứng, lúc ngồi, lúc nằm, lúc ngủ, lúc thức, lúc tỉnh dậy, cũng đều tu tập như vậy.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Tỳ-kheo hãy tu học như vậy, để khiến được an trú bên trong, bất động, vô lượng, khéo tu tập. Lại quán thân nơi nội thân, thực hành hết sức tinh cần, vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến lìa bỏn sẻn tham lam, ý không sầu não. Lại quán thân nơi ngoại thân, thực hành hết sức tinh cần, vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Lại quán thân nơi nội ngoại thân, thực hành hết sức tinh cần, vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến cho xa lìa bỏn sẻn tham lam, ý không sầu não. Này Tỳ-kheo, với định như vậy, khi tới, khi lui, hãy khéo tu tập; lúc đứng, lúc ngồi, lúc nằm, lúc ngủ, lúc thức, lúc tỉnh dậy, cũng đều tu tập như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn dạy hãy tu cho tâm an trú bên trong, bất động, vô lượng. Rồi quán thân nơi nội thân, ngoại thân, nội ngoại thân, tinh cần, chánh niệm chánh trí, lìa tham ưu; định ấy được tu trong mọi oai nghi đi, đứng, ngồi, nằm, ngủ, thức.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Lại nữa, cũng nên tu tập định có tầm có tứ, định không tầm chỉ tứ, tu tập định không tầm không tứ; cũng nên tu tập về định câu hữu với hỷ, định câu hữu với lạc, định câu hữu với định, định câu hữu với xả.</p>
-<span class="kinh-cite">MA 76 - T26 0543c18–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bốn tầng, rồi tâm từ
+Lại tu định có tầm có tứ, không tầm chỉ tứ, không tầm không tứ. Cũng tu định câu hữu với hỷ, với lạc, với định và với xả.
 
-| Tầng | Đối tượng quán | Câu Hán |
-|---|---|---|
-| 1 | Thân | <span class="han">觀內身如身</span> <span class="hanviet-inline">(quán (quan) nội thân như thân)</span> |
-| 2 | Thọ | <span class="han">觀內覺如覺</span> <span class="hanviet-inline">(quán (quan) nội giác như giác)</span> |
-| 3 | Tâm | <span class="han">觀內心如心</span> <span class="hanviet-inline">(quán (quan) nội tâm như tâm)</span> |
-| 4 | Pháp | <span class="han">觀內法如法</span> <span class="hanviet-inline">(quán (quan) nội pháp như pháp)</span> |
-| 5 | Tâm từ biến mãn mười phương | <span class="han">心當與慈俱</span> <span class="hanviet-inline">(tâm đương (đáng) dữ từ câu)</span> |
+### Đoạn 4
 
-Mỗi tầng chỉ bắt đầu khi tầng trước đã <span class="han">極善修</span> <span class="hanviet-inline">(cực thiện tu)</span>; sau mỗi tầng, Phật lặp lại lời dặn tu định trong mọi oai nghi.
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, nếu tu tập các định này, tu một cách khéo léo, này Tỳ-kheo, phải tu thêm quán thọ nơi nội thọ, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Lại quán thọ nơi ngoại thọ, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến lìa bỏn sẻn tham lam, ý không sầu não. Lại quán thọ nơi nội ngoại thọ, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Này Tỳ-kheo, với định như thế, lúc đi, lúc đến, hãy khéo tu tập. Lúc đứng, lúc ngồi, lúc nằm, lúc ngủ, lúc thức, lúc tỉnh dậy, cũng đều tu tập như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Bốn tầng, rồi tâm từ - MA 76 ¶8</div><div class="kinh-body">
-<p class="viet">“Này Tỳ-kheo, nếu tu tập các định này, tu một cách khéo léo thì nên tu thêm quán pháp nơi nội pháp, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não.</p>
-<span class="kinh-cite">MA 76 - T26 0543c03–0544b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>)</span>
-</div></div>
+Khéo tu các định ấy rồi thì tu thêm quán thọ nơi nội thọ, ngoại thọ, nội ngoại thọ. Định này cũng được tu trong mọi oai nghi.
 
-## Hai quả, được một
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Hai quả - MA 76</div><div class="kinh-body">
-<p class="han">汝於二果必得其一，或於現世得究竟智，或復有餘得阿那含。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ ư nhị quả tất đắc kỳ nhất, hoặc ư hiện thế đắc cứu cánh trí, hoặc phục (phúc) hữu dư đắc A-na-hàm. ”</p>
-<p class="viet">thì trong hai quả, chắc chắn sẽ đắc một, hoặc ngay trong đời này đắc cứu cánh trí. Hoặc nếu còn hữu dư thì chứng đắc A-na-hàm”.</p>
-<span class="kinh-cite">MA 76 - T26 0544b09–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, cũng nên tu tập định câu hữu với hỷ, định câu hữu với lạc, định câu hữu với định, định câu hữu với xả. Này Tỳ-kheo, nếu tu tập các định này, tu tập một cách khéo léo thì nên tu thêm quán tân nơi nội tâm, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Lại nên quán tam nơi ngoại tâm, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Lại nên quán tâm nơi nội ngoại tâm, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Này Tỳ-kheo, với định như thế, lúc đi, lúc đến hãy khéo tu tập. Lúc đứng, lúc ngồi, lúc nằm, lúc ngủ, lúc thức, lúc tỉnh dậy, cũng đều tu tập như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Vị tỳ-kheo thọ trì, về sống một mình, tinh cần, và:
+Tiếp đó, sau các định câu hữu với hỷ, lạc, định, xả, Tỳ-kheo tu quán tâm nơi nội tâm, ngoại tâm, nội ngoại tâm, cũng với tinh cần và chánh niệm chánh trí trong mọi oai nghi.
 
-<div class="kinh"><div class="kinh-head">Đắc A-la-hán - MA 76</div><div class="kinh-body">
-<p class="han">彼尊者知法已至，得阿羅訶。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tôn giả tri pháp dĩ chí, đắc A-la-ha.</p>
-<p class="viet">Tôn giả đã biết pháp, đắc A-la-hán.</p>
-<span class="kinh-cite">MA 76 - T26 0544b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
-</div></div>
-## Kết kinh
+### Đoạn 6
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, cũng nên tu tập định có tầm có tứ, định không tầm chỉ tứ, định không tầm không tứ. Cũng nên tu tập định câu hữu với hỷ, định câu hữu với lạc, định câu hữu với xả.</p>
+<p class="viet">“Này Tỳ-kheo, nếu tu tập các định này, tu một cách khéo léo thì nên tu thêm quán pháp nơi nội pháp, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Lại quán pháp nơi ngoại pháp, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Lại quán pháp nơi nội ngoại pháp, thực hành hết sức tinh cần, giữ vững chánh niệm chánh trí, khéo chế ngự tâm, khiến xa lìa bỏn sẻn tham lam, ý không sầu não. Này Tỳ-kheo, với định như thế, lúc đi lúc đến, hãy khéo tu tập. Lúc đứng, lúc ngồi, lúc nằm, lúc ngủ, lúc thức, lúc tỉnh dậy, cũng đều tu tập như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 76 ¶13</div><div class="kinh-body">
+Lại tu các định có tầm có tứ cho đến định câu hữu với xả. Rồi tu quán pháp nơi nội pháp, ngoại pháp, nội ngoại pháp, trong mọi oai nghi.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, nên tu tập định có tầm có tứ, định không tầm chỉ tứ, định không tầm không tứ, cũng nên tu tập định câu hữu với hỷ, định câu hữu với lạc, định câu hữu với định, định câu hữu với xả. Này Tỳ-kheo, nếu tu tập các định này, tu tập một cách khéo léo, này Tỳ-kheo, tâm hãy cùng với từ tương ưng, biến mãn một phương, thành tựu và an trú. Cũng như vậy, hai, ba bốn phương, phương trên, phương dưới, châu biến cùng khắp, tâm cùng với từ tương ưng, không kết, không oán, không nhuế, không tranh, rộng rãi bao la, vô lượng, khéo tu tập, biến mãn cùng khắp thế gian, thành tựu và an trú. Này Tỳ-kheo, nếu ngươi tu tập các định này, tu một cách khéo léo, khi sống phương Đông, chắc chắn ở đó được an lạc, không có các tai hoạn đau khổ. Khi sống phương Nam, phương Tây và phương Bắc, chắc chắn ở đó an lạc, không có các tai hoạn đau khổ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Khéo tu các định ấy rồi thì tâm tương ưng với từ biến mãn khắp các phương, không kết, không oán, rộng lớn vô lượng. Tu như vậy thì sống ở phương nào cũng an lạc, không tai hoạn khổ đau.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, nếu ngươi tu tập các định này một cách khéo léo, đối với các pháp thiện mà ngươi đã an trú, Ta không còn nói đến, huống là sự suy thoái. Các pháp thiện cứ ngày đêm tăng trưởng, chứ bất thối.</p>
+<p class="viet">“Này Tỳ-kheo, nếu ngươi tu tập các định này, tu một cách khéo léo thì trong hai quả, chắc chắn sẽ đắc một, hoặc ngay trong đời này đắc cứu cánh trí. Hoặc nếu còn hữu dư thì chứng đắc A-na-hàm”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Các pháp thiện đã an trú thì ngày đêm tăng trưởng, không suy thoái. Người khéo tu các định này chắc chắn đắc một trong hai quả: cứu cánh trí ngay đời này, hoặc nếu còn hữu dư thì chứng A-na-hàm.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ vị Tỳ-kheo ấy nghe những lời Đức Phật dạy, khéo léo thọ trì, liền từ chỗ ngồi đứng dậy cúi đầu đảnh lễ dưới chân Đức Phật, đi quanh ba vòng rồi lui ra. Vị ấy thọ trì pháp của Phật, sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần. Nhân sống tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần, đạt đến cứu cánh mà một thiện nam tử đã cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo là duy chỉ cầu đắc vô thượng phạm hạnh, ngay trong đời hiện tại tự tri, tự giác, tự thân chứng đắc, thành tựu an trú, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã lập, việc cần làm đã làm xong, không còn tái sanh nữa’. Tôn giả đã biết pháp, đắc A-la-hán.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị Tỳ-kheo thọ trì lời Phật, đảnh lễ rồi lui ra, sống cô độc tinh cần nơi xa vắng. Rồi Tôn giả chứng biết sự sanh đã dứt và đắc A-la-hán.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 76 - T26 0543c03–0544b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

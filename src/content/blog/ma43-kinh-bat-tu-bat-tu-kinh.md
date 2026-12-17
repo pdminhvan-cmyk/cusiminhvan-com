@@ -40,44 +40,75 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 43 - T26 0485b21–0485c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>)</span>
 </div></div>
 
-## Không cần mong, pháp tự nhiên
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Hai bậc đầu - MA 43</div><div class="kinh-body">
-<p class="han">持戒者不應思，令我不悔。阿難！但法自然，持戒者便得不悔。阿難！有不悔者不應思，令我歡悅。阿難！但法自然，有不悔者便得歡悅</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trì giới giả bất ưng (ứng) tư (tai, tứ), lệnh (linh) ngã bất hối. A-nan! Đãn pháp tự nhiên, trì giới giả tiện đắc bất hối. A-nan! Hữu bất hối giả bất ưng tư, lệnh ngã hoan duyệt. A-nan! Đãn pháp tự nhiên, hữu bất hối giả tiện đắc hoan duyệt</p>
-<p class="viet">Này A-nan, người giữ giới không nên nghĩ rằng: ‘Mong sao tôi không có sự hối hận’. Này A-nan, bởi vì pháp tánh vốn vậy: ai giữ giới, người ấy được sự không hối hận.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn nói rằng:</p>
+<p class="viet">“Này A-nan, người giữ giới không nên nghĩ rằng: ‘Mong sao tôi không có sự hối hận’. Này A-nan, bởi vì pháp tánh vốn vậy: ai giữ giới, người ấy được sự không hối hận.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại nước Xá-vệ, Thế Tôn dạy Tôn giả A-nan: người giữ giới không cần mong cầu không hối hận. Vì pháp tánh vốn vậy, ai giữ giới thì được không hối hận.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này A-nan, người đã được sự không hối hận, không nên nghĩ rằng: ‘Mong sao tôi được hân hoan. Này A-nan, bởi vì pháp tánh vốn như vậy, ai không hối hận người ấy được hân hoan.</p>
-<span class="kinh-cite">MA 43 - T26 0485b22–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<p class="viet">“Này A-nan, người đã được sự hân hoan không nên nghĩ rằng: ‘Mong sao tôi được hỷ’. Này A-nan, bởi vì pháp tánh vốn vậy, ai có hân hoan, người ấy được hỷ.</p>
+<p class="viet">“Này A-nan, người đã có hỷ không nên nghĩ rằng: ‘Mong sao tôi được an chỉ’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai có hỷ, người ấy được an chỉ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy như thật, yếm ly.
+Cũng theo pháp tánh ấy, không hối hận thì tự được hân hoan, hân hoan thì được hỷ, có hỷ thì được an chỉ. Ở mỗi bước, người tu không cần mong cầu bước kế tiếp.
 
-## Bậc cuối: giải thoát
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Giải thoát - MA 43</div><div class="kinh-body">
-<p class="han">有無欲者不應思，令我解脫。阿難！但法自然，有無欲者便得解脫一切婬、怒、癡</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu vô dục giả bất ưng (ứng) tư (tai, tứ), lệnh (linh) ngã giải (giới, giái) thoát. A-nan! Đãn pháp tự nhiên, hữu vô dục giả tiện đắc giải thoát nhất thiết dâm, nộ, si</p>
-<p class="viet">người đã vô dục không nên nghĩ rằng: ‘Mong sao tôi được giải thoát’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai đã vô dục người ấy được giải thoát hết thảy dâm, nộ, si.</p>
-<span class="kinh-cite">MA 43 - T26 0485c08–c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, người đã được an chỉ không nên nghĩ rằng: ‘Mong sao tôi có lạc’. Này A-nan, bởi vì pháp tánh vốn vậy, ai đã có an chỉ, người ấy được cảm thọ lạc.</p>
+<p class="viet">“Này A-nan, người đã có lạc không nên nghĩ rằng: ‘Mong sao tôi có định’. Này A-nan, bởi vì pháp tánh vốn vậy, ai có lạc, người ấy có định.</p>
+<p class="viet">“Này A-nan, người đã có định không nên nghĩ rằng: ‘Mong sao tôi thấy như thật, biết như chân’. Này A-nan, bởi vì pháp tánh vốn vậy, ai có định, người ấy thấy như thật, biết như chân.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Pháp làm nhân cho nhau
+An chỉ thì được cảm thọ lạc, có lạc thì có định. Có định thì thấy như thật, biết như chân.
 
-<div class="kinh"><div class="kinh-head">Câu kết - MA 43</div><div class="kinh-body">
-<p class="han">是為法法相益，法法相因，如是此戒趣至第一，謂度此岸，得至彼岸</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi (vy, vị) pháp pháp tương (tướng) ích, pháp pháp tương nhân, như thị thử giới thú chí đệ nhất, vị độ (đạc) thử ngạn, đắc chí bỉ ngạn</p>
-<p class="viet">đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
-<span class="kinh-cite">MA 43 - T26 0485c17–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
-## Kết kinh
+### Đoạn 4
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, người thấy như thật, biết như chân không nên nghĩ rằng: ‘Mong sao tôi có sự yếm ly’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai thấy như thật, biết như chân, người ấy có sự yếm ly.</p>
+<p class="viet">“Này A-nan, người đã có sự yếm ly không nên nghĩ rằng: ‘Mong sao tôi được vô dục’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai có sự yếm ly người ấy được vô dục.</p>
+<p class="viet">“Này A-nan, người đã vô dục không nên nghĩ rằng: ‘Mong sao tôi được giải thoát’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai đã vô dục người ấy được giải thoát hết thảy dâm, nộ, si.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 43 ¶15</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 43 - T26 0485b21–0485c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>)</span>
-</div></div>
+Thấy biết như thật thì có yếm ly, yếm ly thì được vô dục. Vô dục thì được giải thoát hết thảy dâm, nộ, si.
 
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, đấy là nhân trì giới mà được không hối hận, nhân không hối hận mà được hân hoan, nhân hân hoan mà được hỷ, nhân hỷ mà được chỉ, nhân chỉ mà được lạc, nhân lạc mà được định.</p>
+<p class="viet">“Này A-nan, Đa văn Thánh đệ tử nhân định mà có tri kiến như thật, nhân có tri kiến như thật mà có yếm ly, nhân có yếm ly mà được vô dục, nhân vô dục mà được giải thoát, nhân giải thoát mà có giải thoát tri kiến, biết đúng như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn tóm lại chuỗi nhân: trì giới, không hối hận, hân hoan, hỷ, chỉ, lạc, định. Đa văn Thánh đệ tử nhân định có tri kiến như thật, yếm ly, vô dục, giải thoát và giải thoát tri kiến, biết rằng sự sanh đã dứt.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Các pháp này hỗ trợ và làm nhân cho nhau. Như vậy giới đưa đến chỗ cao tột, từ bờ này đến tận bờ kia.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

@@ -40,48 +40,72 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 117 - T26 0607b25–0608b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma117/vi/tue_sy" target="_blank" rel="noopener">ma117/vi/tue_sy</a>)</span>
 </div></div>
 
-## Đời sống êm dịu
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Cung điện ba mùa - MA 117</div><div class="kinh-body">
-<p class="han">自我昔日出家學道，為從優遊、從容閑樂、極柔輭來，我在父王悅頭檀家時，為我造作種種宮殿，春殿、夏殿及以冬殿，為我好遊戲故。去殿不遠，復造種種若干華池，青蓮華池、紅蓮華池、赤蓮華池、白蓮華池。於彼池中殖種種水華、青蓮華、紅蓮華、赤蓮華、白蓮華，常水常華，使人守護，不通一切，為我好遊戲故。於其池岸殖種種陸華，修摩那華、婆師華、瞻蔔華、修揵提華、摩頭揵提華、阿提牟多華、波羅頭華，為我好遊戲故。而使四人沐浴於我，沐浴我已，赤旃檀香用塗我身，香塗身已，著新繒衣，上下、內外、表裏皆新，晝夜常以繖蓋覆我，莫令太子夜為露所沾，晝為日所炙。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tự ngã tích nhật xuất gia học đạo, vi (vy, vị) tùng (thung, tung, tòng, túng, tụng) ưu du, tùng dung nhàn lạc (nhạc, nhạo), cực nhu nhuyến (nhuyễn) lai, ngã tại phụ vương (vượng) duyệt đầu đàn gia thời, vị ngã tạo tác chủng (chúng) chủng cung điện, xuân điện, hạ điện cập dĩ đông điện, vị ngã hảo (hiếu) du hí cố. Khứ điện bất viễn, phục (phúc) tạo chủng chủng nhược can hoa trì, thanh liên hoa trì, hồng liên hoa trì, xích liên hoa trì, bạch liên hoa trì. Ư bỉ trì trung (trúng) sự (thực) chủng chủng thủy hoa, thanh liên hoa, hồng liên hoa, xích liên hoa, bạch liên hoa, thường thủy thường hoa, sử nhân thủ hộ, bất thông nhất thiết, vị ngã hảo du hí cố. Ư kỳ trì ngạn sự chủng chủng lục hoa, tu ma na (nả) hoa, bà sư hoa, chiêm bặc hoa, tu kiền đề (thì, để) hoa, ma đầu kiền đề hoa, a đề mâu đa hoa, ba la đầu hoa, vị ngã hảo du hí cố. Nhi sử tứ nhân mộc dục ư ngã, mộc dục ngã dĩ, xích chiên đàn hương dụng đồ ngã thân, hương đồ thân dĩ, trước (trứ) tân tăng y, thượng hạ, nội ngoại, biểu lí (lý) giai tân, trú dạ thường dĩ tản cái phú (phúc) ngã, mạc lệnh (linh) thái tử dạ vi lộ sở thiêm (tiêm, triêm, điếp), trú vi nhật sở chích.</p>
-<p class="viet">Chính Ta ngày trước ra đi xuất gia học đạo là ra đi từ chỗ ưu du, từ chỗ thong dong nhàn nhã, từ đời sống cực kỳ êm dịu. Khi Ta còn ở nhà, Phụ vương Duyệt-đầu-đàn tạo cho Ta đủ thứ cung điện; cung điện để ở vào mùa Xuân, cung điện để ở vào mùa Hạ, cung điện để ở vào mùa Đông.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Chính Ta ngày trước ra đi xuất gia học đạo là ra đi từ chỗ ưu du, từ chỗ thong dong nhàn nhã, từ đời sống cực kỳ êm dịu. Khi Ta còn ở nhà, Phụ vương Duyệt-đầu-đàn tạo cho Ta đủ thứ cung điện; cung điện để ở vào mùa Xuân, cung điện để ở vào mùa Hạ, cung điện để ở vào mùa Đông.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại nước Xá-vệ, Thế Tôn kể với các Tỳ-kheo rằng Ngài xuất gia từ đời sống cực kỳ êm dịu. Phụ vương Duyệt-đầu-đàn đã dựng cho Ngài cung điện riêng cho mùa Xuân, mùa Hạ và mùa Đông.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Bởi Ta thích du ngoạn nên cách điện không xa, người lại tạo không biết bao nhiêu là ao sen: ao hoa sen xanh, ao hoa sen hồng, ao hoa sen đỏ, ao hoa sen trắng. Trong các ao đó trồng đủ các loại hoa dưới nước: hoa sen xanh, hoa sen hồng, hoa sen đỏ và hoa sen trắng. Nước luôn luôn đầy, hoa luôn luôn trổ, mà những người sai dịch chăm sóc không thông suốt được hết.</p>
 <p class="viet">“Bởi Ta thích du ngoạn nên trên bờ ao trồng các loại hoa: hoa tu-ma-na, hoa bà-sư, hoa chiêm-bặc, hoa tu-kiền-đề, hoa ma-đầu-kiền-đề, hoa a-đề-mưu-đa, hoa ba-la-đầu.</p>
 <p class="viet">“Bởi Ta thích du ngoạn nên người sai bốn người tắm rửa cho Ta. Tắm rửa cho Ta rồi lại xoa hương chiên-đàn đỏ vào khắp thân Ta. Xoa hương vào thân Ta rồi lại khoác vào mình Ta chiếc áo lụa thật mới. Trên, dưới, trong, ngoài đều mới mẻ. Suốt ngày đêm luôn luôn cầm lọng che cho Ta, không để cho Thái tử đêm phải nhiễm sương, ngày bị nắng háp.</p>
-<span class="kinh-cite">MA 117 - T26 0607c06–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma117/vi/tue_sy" target="_blank" rel="noopener">ma117/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Dưới cây Diêm-phù
+Gần cung điện có các ao sen xanh, hồng, đỏ, trắng, nước luôn đầy, hoa luôn trổ, trên bờ trồng đủ loại hoa. Ngài được bốn người tắm rửa, xoa hương chiên-đàn đỏ, mặc áo lụa mới, ngày đêm có lọng che sương nắng.
 
-<div class="kinh"><div class="kinh-head">Quán bệnh, quán già - MA 117</div><div class="kinh-body">
-<p class="han">我復憶昔時看田作人止息田上，往詣閻浮樹下，結跏趺坐，離欲、離惡不善之法，有覺、有觀，離生喜、樂，得初禪成就遊。我作是念：『不多聞愚癡凡夫自有病法，不離於病，見他人病，憎惡薄賤、不愛不喜，不自觀己。』我復作是念：『我自有病法，不離於病，若我見他病而憎惡薄賤，不愛不喜者，我不宜然，我亦有是法故。』如是觀已，因不病起貢高者，即便自滅。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã phục (phúc) ức tích thời khán điền tác nhân chỉ tức điền thượng, vãng nghệ Diêm-phù thụ hạ, kết già phu tọa, ly dục, ly ác (ố, ô) bất thiện chi pháp, hữu giác, hữu quán (quan), ly sinh hỷ, lạc (nhạc, nhạo), đắc sơ thiền thành tựu du. Ngã tác thị niệm: ‘Bất đa văn ngu si phàm phu tự hữu bệnh pháp, bất ly ư bệnh, kiến (hiện) tha nhân bệnh, tăng ố bạc tiện, bất ái bất hỷ, bất tự quán kỷ. ’ngã phục tác thị niệm: ‘Ngã tự hữu bệnh pháp, bất ly ư bệnh, nhược ngã kiến tha bệnh nhi tăng ố bạc tiện, bất ái bất hỷ giả, ngã bất nghi nhiên, ngã diệc hữu thị pháp cố. ’như thị quán dĩ, nhân bất bệnh khởi cống cao giả, tức tiện tự diệt.</p>
-<p class="viet">Ta còn nhớ thủa xưa, lúc Ta thăm ruộng, khi người làm ruộng nghỉ ngơi trên đám ruộng, Ta đi đến dưới gốc cây Diêm-phù ngồi kiết già, ly dục, ly pháp ác bất thiện, có tầm, có tứ, hỷ lạc do viễn ly sanh, chứng đắc được Sơ thiền, thành tựu và an trụ. Ta nghĩ rằng: ‘Phàm phu ngu si không đa văn, tự có sẵn tật bệnh, không thoát khỏi tật bệnh, nhưng thấy người tật bệnh thì ghê tởm, khinh bỉ, không yêu, không thích, mà không tự quán sát mình’.</p>
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Như nhà dân thường được ăn đại mạch thô, cơm gạo tẻ, cháo đậu, gừng, cho đó là đồ ăn bậc nhất, nhưng người sai dịch thấp nhất của Phụ vương Duyệt-đầu-đàn của Ta lại cho như vậy là rất dở, chỉ ăn nếp trắng và hào soạn mới cho là đồ ăn bậc nhất.</p>
+<p class="viet">“Lại nữa, nếu có cầm thú nơi đồng ruộng, loại cầm thú ngon nhất như đề-đế-la-hòa-tra, kiếp-tân-xà-la, hề-mễ-hà, lê-nê-xa, thi-la-mễ. Các loại cầm thú nơi đồng ruộng, loại cầm thú ngon nhất như vậy Ta thường được ăn.</p>
+<p class="viet">“Ta nhớ khi xưa, lúc còn ở với Phụ vương Duyệt-đầu-đàn, suốt bốn tháng hạ, mỗi khi lên trên chánh điện đều không có người nam; chỉ toàn là kỹ nữ để cùng vui chơi, không hề trở xuống.</p>
+<p class="viet">“Rồi khi Ta muốn đến công viên, tức thì có ba mươi danh kỵ thượng thặng được tuyển chọn với những hàng đại thuẫn đi dẫn đường hộ tống trước sau, không kể những tiểu tiết khác.</p>
+<p class="viet">“Ta có như ý túc đó và sự êm dịu cực kỳ này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người sai dịch thấp nhất trong cung cũng chỉ ăn nếp trắng và hào soạn, còn Ngài thường được ăn các loại cầm thú ngon nhất. Suốt bốn tháng hạ Ngài ở chánh điện với kỹ nữ, ra công viên thì có ba mươi kỵ binh hộ tống; đó là sự êm dịu cực kỳ của Ngài.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Ta còn nhớ thủa xưa, lúc Ta thăm ruộng, khi người làm ruộng nghỉ ngơi trên đám ruộng, Ta đi đến dưới gốc cây Diêm-phù ngồi kiết già, ly dục, ly pháp ác bất thiện, có tầm, có tứ, hỷ lạc do viễn ly sanh, chứng đắc được Sơ thiền, thành tựu và an trụ. Ta nghĩ rằng: ‘Phàm phu ngu si không đa văn, tự có sẵn tật bệnh, không thoát khỏi tật bệnh, nhưng thấy người tật bệnh thì ghê tởm, khinh bỉ, không yêu, không thích, mà không tự quán sát mình’.</p>
 <p class="viet">“Rồi Ta lại nghĩ: ‘Ta tự có sẵn tật bệnh, không thoát khỏi tật bệnh. Nếu Ta thấy người tật bệnh mà ghê tởm, khinh bỉ, không yêu, không thích, Ta không nên như vậy, vì Ta cũng có trường hợp này’. Quán sát như vậy rồi, tâm cống cao phát khởi do không có tật bệnh liền tự tiêu diệt.</p>
-<span class="kinh-cite">MA 117 - T26 0607c29–0608a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma117/vi/tue_sy" target="_blank" rel="noopener">ma117/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ba thứ cống cao
+Thuở xưa, khi đi thăm ruộng, Ngài ngồi kiết già dưới gốc cây Diêm-phù và chứng Sơ thiền. Ngài suy nghĩ: phàm phu tự có sẵn tật bệnh mà thấy người bệnh lại ghê tởm, không tự quán sát mình. Quán như vậy, tâm cống cao vì không bệnh của Ngài tự tiêu diệt.
 
-<div class="kinh"><div class="kinh-head">Không bệnh, trẻ, thọ mạng - MA 117</div><div class="kinh-body">
-<p class="han">不多聞愚癡凡夫為不病貢高豪貴放逸，因欲生癡，不行梵行。不多聞愚癡凡夫為少壯貢高豪貴放逸，因欲生癡，不行梵行。不多聞愚癡凡夫為壽貢高豪貴放逸，因欲生癡，不行梵行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất đa văn ngu si phàm phu vi (vy, vị) bất bệnh cống cao hào quý phóng dật, nhân dục sinh si, bất hành (hạnh, hàng, hạng) phạm hạnh. Bất đa văn ngu si phàm phu vi thiếu (thiểu) tráng cống cao hào quý phóng dật, nhân dục sinh si, bất hành phạm hạnh. Bất đa văn ngu si phàm phu vi thọ cống cao hào quý phóng dật, nhân dục sinh si, bất hành phạm hạnh.</p>
-<p class="viet">Phàm phu ngu si không đa văn, vì chưa bị tật bệnh nên tâm tự cao, tự phụ, rồi do tham dục mà sanh si ám, không tu tập phạm hạnh. Phàm phu ngu si không đa văn vì còn trẻ trung nên tự cao tự phụ, không tu tập phạm hạnh, rồi tham dục mà sanh si ám. Phàm phu ngu si không đa văn vì còn thọ mạng nên tự cao tự phụ, phóng dật, rồi do tham dục mà sanh si ám, không tu tập phạm hạnh.”</p>
-<span class="kinh-cite">MA 117 - T26 0608a14–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma117/vi/tue_sy" target="_blank" rel="noopener">ma117/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+### Đoạn 5
 
-| Cống cao vì | Chữ Hán | Kinh nói |
-|---|---|---|
-| Không bệnh | <span class="han">不病貢高</span> <span class="hanviet-inline">(bất bệnh cống cao)</span> | phóng dật, do dục sinh si |
-| Còn trẻ | <span class="han">少壯貢高</span> <span class="hanviet-inline">(thiếu (thiểu) tráng cống cao)</span> | không tu phạm hạnh |
-| Còn thọ mạng | <span class="han">為壽貢高</span> <span class="hanviet-inline">(vi (vy, vị) thọ cống cao)</span> | không tu phạm hạnh |
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Ta lại nghĩ rằng: ‘Phàm phu ngu si không đa văn, tự có sẵn sự già, không thoát khỏi sự già, nhưng thấy người già cả thì ghê tởm, khinh bỉ, không yêu, không thích, mà không tự quán sát mình’.</p>
+<p class="viet">“Rồi Ta lại nghĩ: ‘Ta tự có sẵn sự già, không thoát khỏi sự già. Nếu Ta thấy người già cả mà ghê tởm, khinh bỉ, không yêu, không thích, Ta không nên như vậy, vì Ta cũng có trường hợp này’. Quán sát như vậy rồi, tâm cống cao phát khởi do chưa đến tuổi già liền tự tiêu diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bài kệ
+Ngài cũng quán như vậy về sự già: mình cũng không thoát khỏi già, nên không được khinh bỉ người già. Quán xong, tâm cống cao vì chưa già liền tự tiêu diệt.
 
-<div class="kinh"><div class="kinh-head">Kệ của Thế Tôn - MA 117</div><div class="kinh-body">
-<p class="han">病法老法，及死亡法，如法自有，凡夫見惡。若我憎惡，不度此法，我不宜然，亦有是法。彼如是行，知法離生，無病少壯，為壽貢高。斷諸貢高，見無欲安，彼如是覺，無怖於欲，得無有想，行淨梵行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bệnh pháp lão pháp, cập tử vong pháp, như pháp tự hữu, phàm phu kiến (hiện) ác (ố, ô). Nhược ngã tăng ố, bất độ (đạc) thử pháp, ngã bất nghi nhiên, diệc hữu thị pháp. Bỉ như thị hành (hạnh, hàng, hạng), tri pháp ly sinh, vô bệnh thiếu (thiểu) tráng, vi (vy, vị) thọ cống cao. Đoạn chư cống cao, kiến vô dục an, bỉ như thị giác, vô bố ư dục, đắc vô hữu tưởng, hành tịnh phạm hạnh.</p>
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Phàm phu ngu si không đa văn, vì chưa bị tật bệnh nên tâm tự cao, tự phụ, rồi do tham dục mà sanh si ám, không tu tập phạm hạnh. Phàm phu ngu si không đa văn vì còn trẻ trung nên tự cao tự phụ, không tu tập phạm hạnh, rồi tham dục mà sanh si ám. Phàm phu ngu si không đa văn vì còn thọ mạng nên tự cao tự phụ, phóng dật, rồi do tham dục mà sanh si ám, không tu tập phạm hạnh.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phàm phu vì không bệnh, vì còn trẻ, vì còn thọ mạng mà tự cao tự phụ, phóng dật. Do tham dục mà sanh si ám, không tu tập phạm hạnh.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đức Thế Tôn liền nói bài kệ:</p>
 <p class="viet">Tuổi già, tật bệnh,</p>
 <p class="viet">Và sự tử vong,</p>
 <p class="viet">Là pháp có sẵn,</p>
@@ -90,6 +114,13 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Tưởng mình không vướng;</p>
 <p class="viet">Thật chẳng hợp lý;</p>
 <p class="viet">Vì đó sự thường.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn nói kệ: già, bệnh, chết là pháp có sẵn mà người ngu khinh nhờn. Miệt thị người khác như thể mình không vướng là không hợp lý, vì đó là sự thường.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Ai hành như thế,</p>
 <p class="viet">Biết pháp ly sanh.</p>
 <p class="viet">Không bệnh, còn trẻ,</p>
@@ -100,17 +131,18 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">Nơi dục sợ gì!</p>
 <p class="viet">Được vô hữu tưởng</p>
 <p class="viet">Tịnh tu phạm hạnh.</p>
-<span class="kinh-cite">MA 117 - T26 0608a20–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma117/vi/tue_sy" target="_blank" rel="noopener">ma117/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Ai hành như thế thì biết pháp ly sanh, đoạn trừ kiêu căng vì không bệnh, còn trẻ, còn thọ, được vô dục bình an. Người hiểu như vậy không sợ gì nơi dục, được vô hữu tưởng và tịnh tu phạm hạnh.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 117 ¶16</div><div class="kinh-body">
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 117 - T26 0607b25–0608b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma117/vi/tue_sy" target="_blank" rel="noopener">ma117/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

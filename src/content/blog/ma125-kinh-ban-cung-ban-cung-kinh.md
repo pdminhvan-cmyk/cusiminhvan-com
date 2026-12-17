@@ -40,63 +40,187 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 125 - T26 0614a15–0615a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>)</span>
 </div></div>
 
-## Sáu nỗi khổ ở đời
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nghèo, nợ, bị đòi, bị trói - MA 125</div><div class="kinh-body">
-<p class="han">是為世中有欲人貧窮是大苦，世中有欲人舉貸財物是大苦，世中有欲人舉貸長息是大苦，世中有欲人財主責索是大苦，世中有欲人財主數往至彼求索是大苦，世中有欲人為財主收縛是大苦。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi (vy, vị) thế trung (trúng) hữu dục nhân bần cùng thị đại khổ, thế trung hữu dục nhân cử thải (thắc) tài vật thị đại khổ, thế trung hữu dục nhân cử thải trường (trưởng, trướng) tức thị đại khổ, thế trung hữu dục nhân tài chủ trách sách thị đại khổ, thế trung hữu dục nhân tài chủ sác (số, sổ, xúc) vãng chí bỉ cầu sách thị đại khổ, thế trung hữu dục nhân vi tài chủ thu phược thị đại khổ.</p>
-<p class="viet">Đó là, ở đời, người có tham dục lại bần cùng là đại bất hạnh. Ở đời, người có tham dục vay nợ tài vật của người khác là đại bất hạnh. Ở đời, người có tham dục vay nợ tài vật của người khác mà khất mãi là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ đòi nợ là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ đòi mãi là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ bắt trói là đại bất hạnh.</p>
-<span class="kinh-cite">MA 125 - T26 0614b02–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-## Nghèo trong Thánh pháp
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Nhiều châu báu vẫn là nghèo - MA 125</div><div class="kinh-body">
-<p class="han">如是若有於此聖法之中，無信於善法，無禁戒、無博聞、無布施、無智慧於善法，彼雖多有金、銀、琉璃、水精、摩尼、白珂、螺璧、珊瑚、琥珀、碼碯、瑇瑁、硨渠、碧玉、赤石、琁珠，然彼故貧窮，無有力勢，是我聖法中說不善貧窮也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị nhược hữu ư thử thánh pháp chi trung (trúng), vô tín ư thiện pháp, vô cấm giới, vô bác văn, vô bố thí (thi, dị, thỉ), vô trí tuệ ư thiện pháp, bỉ tuy đa hữu kim, ngân, lưu ly, thủy tinh, ma ni, bạch kha, loa bích, san hô (hồ), hổ phách, mã não, đại (chưa rõ âm Hán Việt), xa cừ (cự), bích ngọc, xích thạch, quỳnh (toàn, tuyền) châu, nhiên bỉ cố bần cùng, vô hữu lực thế, thị ngã thánh pháp trung thuyết (duyệt, thuế) bất thiện bần cùng dã.</p>
-<p class="viet">Cũng vậy, nếu ai đối với Thánh pháp mà không tin ở thiện pháp, không giữ cấm giới, không nghe nhiều, không bố thí, không trí tuệ; đối với thiện pháp, dù có nhiều kim ngân, lưu ly, thủy tinh, ma ni, bạch kha, loa bích, san hô, hổ phách, mã não, đại môi xa cừ, bích ngọc, xích thạch, tuyền châu, nhưng người ấy vẫn là kẻ nghèo nàn cô thế. Như vậy, trong Thánh pháp của Ta, gọi đó là sự bần cùng, bất thiện.</p>
-<span class="kinh-cite">MA 125 - T26 0614b07–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Ở đời, người có tham dục mà lại bần cùng, phải chăng là sự bất hạnh lớn?”</p>
+<p class="viet">Các Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Vay nợ và khất nợ
+Tại nước Xá-vệ, Thế Tôn hỏi các Tỳ-kheo: người có tham dục mà lại bần cùng có phải là bất hạnh lớn không. Các Tỳ-kheo đáp đúng vậy.
 
-<div class="kinh"><div class="kinh-head">Làm ác và che giấu - MA 125</div><div class="kinh-body">
-<p class="han">彼身惡行，口、意惡行，是我聖法中說不善舉貸也。彼欲覆藏身之惡行，不自發露，不欲道說，不欲令人訶責，不順求，欲覆藏口、意惡行，不自發露，不欲道說，不欲令人訶責，不順求，是我聖法中說不善長息也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thân ác (ố, ô) hành (hạnh, hàng, hạng), khẩu, ý ác hành, thị ngã thánh pháp trung (trúng) thuyết (duyệt, thuế) bất thiện cử thải (thắc) dã. Bỉ dục phú (phúc) tàng (tạng) thân chi ác hành, bất tự phát lộ, bất dục đạo thuyết, bất dục lệnh (linh) nhân ha trách, bất thuận cầu, dục phú tàng khẩu, ý ác hành, bất tự phát lộ, bất dục đạo thuyết, bất dục lệnh nhân ha trách, bất thuận cầu, thị ngã thánh pháp trung thuyết bất thiện trường (trưởng, trướng) tức dã.</p>
-<p class="viet">Kẻ ấy thân làm việc ác, miệng nói ác và ý nghĩ ác, như thế trong Thánh pháp của Ta gọi là sự vay nợ bất thiện.</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu một người có tham dục, lại bần cùng, lại mang nợ tài vật của người khác. Ở đời, người mang nợ tài vật của người khác, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Nếu một người có tham dục, mang nợ tài vật của người khác mà không trả đúng hạn được, cứ hẹn rày, hẹn mai. Ở đời, cứ khất nợ mãi, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn hỏi tiếp từng bậc: người ấy mang nợ tài vật của người khác, rồi không trả đúng hạn mà cứ khất nợ mãi. Mỗi bậc đều là đại bất hạnh, và các Tỳ-kheo đều xác nhận.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu một người có tham dục, cứ khất nợ mãi không trả được, chủ nợ đến đòi, Ở đời bị chủ nợ đòi, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Nếu chủ nợ đến đòi, mà người có tham dục kia không thể trả được, chủ nợ cứ đến đòi mãi. Ở đời bị chủ nợ đòi mãi, phải chăng là đại bất hạnh?”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các thầy Tỳ-kheo:</p>
+<p class="viet">“Nếu chủ nợ cứ đòi mãi, nhưng kẻ tham dục kia vẫn không thể trả được, liền bị chủ nợ bắt trói lại. Ở đời bị chủ nợ bắt trói lại, phải chăng là đại bất hạnh”</p>
+<p class="viet">Các thầy Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Chủ nợ đến đòi, đòi mãi không được, rồi bắt trói người mắc nợ. Mỗi lần Thế Tôn hỏi, các Tỳ-kheo đều thưa đó là đại bất hạnh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Đó là, ở đời, người có tham dục lại bần cùng là đại bất hạnh. Ở đời, người có tham dục vay nợ tài vật của người khác là đại bất hạnh. Ở đời, người có tham dục vay nợ tài vật của người khác mà khất mãi là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ đòi nợ là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ đòi mãi là đại bất hạnh. Ở đời, người có tham dục bị chủ nợ bắt trói là đại bất hạnh. Cũng vậy, nếu ai đối với Thánh pháp mà không tin ở thiện pháp, không giữ cấm giới, không nghe nhiều, không bố thí, không trí tuệ; đối với thiện pháp, dù có nhiều kim ngân, lưu ly, thủy tinh, ma ni, bạch kha, loa bích, san hô, hổ phách, mã não, đại môi xa cừ, bích ngọc, xích thạch, tuyền châu, nhưng người ấy vẫn là kẻ nghèo nàn cô thế. Như vậy, trong Thánh pháp của Ta, gọi đó là sự bần cùng, bất thiện.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn tóm lại sáu bậc bất hạnh ở đời, rồi áp vào Thánh pháp. Ai không tin thiện pháp, không giữ giới, không nghe nhiều, không bố thí, không trí tuệ thì dù có nhiều châu báu vẫn là kẻ bần cùng trong Thánh pháp.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Kẻ ấy thân làm việc ác, miệng nói ác và ý nghĩ ác, như thế trong Thánh pháp của Ta gọi là sự vay nợ bất thiện.</p>
 <p class="viet">“Kẻ ấy muốn che giấu việc làm ác của thân, không tự tỏ bày, không muốn nói ra, không thích bị quở trách, không ưa theo điều phải. Muốn che giấu lời nói ác, ý nghĩ ác, không tự tỏ bày, không muốn nói ra, không thích bị khiển trách, không ưa theo điều phải, như thế trong Thánh pháp của Ta gọi là sự khất nợ bất thiện.</p>
-<span class="kinh-cite">MA 125 - T26 0614b12–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Sự trói buộc nặng nhất
+Thân, miệng, ý làm ác là vay nợ bất thiện. Che giấu điều ác, không tỏ bày, không ưa bị quở trách là khất nợ bất thiện.
 
-<div class="kinh"><div class="kinh-head">Địa ngục, súc sanh, ngạ quỷ - MA 125</div><div class="kinh-body">
-<p class="han">我不見縛更有如是苦、如是重、如是麤、如是不可樂，如地獄、畜生、餓鬼縛也。此三苦縛，漏盡阿羅訶比丘已知滅盡，拔其根本，永無來生。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất kiến (hiện) phược cánh (canh) hữu như thị khổ, như thị trọng (trùng), như thị thô, như thị bất khả lạc (nhạc, nhạo), như địa ngục, súc sinh, ngạ quỷ phược dã. Thử tam khổ phược, lậu tận A-la-ha Tỳ-kheo dĩ tri diệt tận, bạt kỳ căn bản, vĩnh vô lai sinh. ”</p>
-<p class="viet">Ta không thấy có sự trói buộc nào đau khổ bằng, nặng nề bằng, tàn khốc bằng, khó yêu nổi bằng sự trói buộc trong địa ngục, ngạ quỷ, súc sanh. Ba sự trói buộc đau khổ này chỉ có bậc Tỳ-kheo A-la-hán lậu tận mới biến tri và diệt tận, nhổ phăng cội rễ, vĩnh viễn không còn tái sanh.”</p>
-<span class="kinh-cite">MA 125 - T26 0614b27–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
+### Đoạn 6
 
-## Kết bài tụng
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Kẻ ấy hoặc sống trong thôn ấp hay ở ngoài thôn ấp, các đồng phạm hạnh thấy được bèn nói như thế này: ‘Này Chư Hiền, người này làm như thế, hành vi như thế, ác như thế, bất tịnh như thế. Đó là cái gai của thôn ấp’. Kẻ ấy liền bào chữa, ‘Này Chư Hiền, tôi không làm như vậy, không có hành vi như vậy, không ác như vậy, không bất tịnh như vậy, cũng không phải là cái gai của thôn ấp’. Như thế, trong Thánh pháp của Ta gọi là sự đòi nợ bất thiện.</p>
+<p class="viet">“Kẻ ấy hoặc ở rừng vắng, hoặc ở núi non, dưới gốc cây, hoặc ở chỗ vắng vẻ, nhưng vẫn niệm tưởng ba việc bất thiện: dục, nhuế, hại. Như thế trong Thánh pháp của Ta gọi là sự không ngớt đòi nợ bất thiện.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Không bệnh là Niết-bàn - MA 125</div><div class="kinh-body">
-<p class="han">無病為涅槃，謂之無上燈，無憂無塵安，是說不移動。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô bệnh vi (vy, vị) Niết-bàn, vị chi vô thượng đăng, vô ưu vô trần an, thị thuyết (duyệt, thuế) bất di động. ”</p>
+Bị đồng phạm hạnh chỉ ra là cái gai của thôn ấp mà còn bào chữa là bị đòi nợ. Ở nơi vắng vẻ mà vẫn niệm tưởng dục, nhuế, hại là bị đòi nợ không ngớt.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Kẻ ấy thân đã làm việc ác, miệng đã nói lời ác và ý đã nghĩ điều ác. Do đó, kẻ ấy khi thân hoại mạng chung nhất định sanh vào chỗ ác, sanh trong địa ngục. Như thế, trong Thánh pháp của Ta gọi là sự trói buộc của bất thiện.</p>
+<p class="viet">“Ta không thấy có sự trói buộc nào đau khổ bằng, nặng nề bằng, tàn khốc bằng, khó yêu nổi bằng sự trói buộc trong địa ngục, ngạ quỷ, súc sanh. Ba sự trói buộc đau khổ này chỉ có bậc Tỳ-kheo A-la-hán lậu tận mới biến tri và diệt tận, nhổ phăng cội rễ, vĩnh viễn không còn tái sanh.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Làm ác nơi thân, miệng, ý thì khi mạng chung sanh vào địa ngục; đó là sự trói buộc của bất thiện. Không có sự trói buộc nào khổ bằng trói buộc của địa ngục, ngạ quỷ, súc sanh; chỉ bậc A-la-hán lậu tận mới diệt tận và nhổ được cội rễ của chúng.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Rồi Đức Thế Tôn nói tụng rằng:</p>
+<p class="viet">Kẻ nghèo khổ ở đời</p>
+<p class="viet">Vay nợ của người khác;</p>
+<p class="viet">Đã vay tiền của rồi,</p>
+<p class="viet">Mắc nợ người là khổ.</p>
+<p class="viet">Chủ nợ đến đòi nợ,</p>
+<p class="viet">Nhân đấy bắt trói lại;</p>
+<p class="viet">Bị trói thật khổ thay,</p>
+<p class="viet">Thế gian vẫn lạc dục.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn nói tụng: kẻ nghèo vay nợ, bị đòi rồi bị trói là khổ, vậy mà thế gian vẫn lạc dục.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Trong Thánh pháp cũng vậy;</p>
+<p class="viet">Nếu không có chánh tín,</p>
+<p class="viet">Không tàm và không quý,</p>
+<p class="viet">Làm ác, không thiện hành.</p>
+<p class="viet">Thân làm điều bất thiện,</p>
+<p class="viet">Miệng ý chẳng kém gì,</p>
+<p class="viet">Che giấu không nói ra,</p>
+<p class="viet">Không ưa lời dạy phải,</p>
+<p class="viet">Giả sử có tu hành,</p>
+<p class="viet">Tâm niệm cho là khổ,</p>
+<p class="viet">Hoặc thôn hay chỗ vắng,</p>
+<p class="viet">Nhân đó sanh hối hận.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trong Thánh pháp, người không chánh tín, không tàm quý, làm ác nơi thân, miệng, ý rồi che giấu, không ưa lời dạy phải. Dù có tu hành thì tâm cũng thấy khổ, ở thôn hay chỗ vắng đều sanh hối hận.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Các việc thân, miệng gây,</p>
+<p class="viet">Và những điều ý nghĩ,</p>
+<p class="viet">Ác nghiệp cứ tăng dần,</p>
+<p class="viet">Quen làm lại làm nữa,</p>
+<p class="viet">Tạo ác mãi không thôi.</p>
+<p class="viet">Làm nhiều bất thiện rồi,</p>
+<p class="viet">Thọ sanh đã đến lúc,</p>
+<p class="viet">Tất bị trói địa ngục.</p>
+<p class="viet">Buộc ràng quá khổ này,</p>
+<p class="viet">Bậc Đại Hùng đã thoát.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ác nghiệp tăng dần, quen làm lại làm nữa, đến lúc thọ sanh thì bị trói trong địa ngục. Bậc Đại Hùng đã thoát khỏi sự buộc ràng khổ này.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đúng pháp thu tiền tài,</p>
+<p class="viet">Không nợ nần, an ổn.</p>
+<p class="viet">Bố thí được hoan hỷ</p>
+<p class="viet">Cả hai đều có lợi;</p>
+<p class="viet">Các Cư sĩ theo đây,</p>
+<p class="viet">Do trí, phước tăng mãi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người cư sĩ thu tiền tài đúng pháp, không nợ nần nên an ổn; bố thí được hoan hỷ, cả hai đều có lợi, trí và phước tăng mãi.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Trong Thánh pháp cũng vậy,</p>
+<p class="viet">Nếu có thành tín vững,</p>
+<p class="viet">Đầy đủ đức tàm quý,</p>
+<p class="viet">Rộng rãi không keo kiệt,</p>
+<p class="viet">Dứt lìa năm triền cái,</p>
+<p class="viet">Thường ưa hành tinh tấn,</p>
+<p class="viet">Thành tựu các thiền định,</p>
+<p class="viet">Chuyên nhất, tâm tĩnh lạc.</p>
+<p class="viet">Niềm vui phi vật chất,</p>
+<p class="viet">Cũng như nước tắm trong;</p>
+<p class="viet">Bất động tâm giải thoát,</p>
+<p class="viet">Trừ sạch các hữu kết.</p>
 <p class="viet">Không bệnh là Niết-bàn;</p>
 <p class="viet">Đó là đèn vô thượng,</p>
 <p class="viet">Vô ưu, vô nhiễm lạc,</p>
 <p class="viet">Gọi là không di động.</p>
-<span class="kinh-cite">MA 125 - T26 0614c27–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Người có thành tín, tàm quý, không keo kiệt, dứt năm triền cái, tinh tấn và thành tựu thiền định thì tâm chuyên nhất, tĩnh lạc. Tâm giải thoát bất động, trừ sạch hữu kết, đạt Niết-bàn không bệnh, là đèn vô thượng, vô ưu, không di động.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 125 ¶15</div><div class="kinh-body">
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 125 - T26 0614a15–0615a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma125/vi/tue_sy" target="_blank" rel="noopener">ma125/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

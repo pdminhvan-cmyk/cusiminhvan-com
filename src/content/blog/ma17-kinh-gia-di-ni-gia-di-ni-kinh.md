@@ -35,7 +35,6 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh của Già-di-ni - MA 17</div><div class="kinh-body">
 <p class="han">阿私羅天子伽彌尼白曰：「世尊！梵志自高，事若干天，若眾生命終者，彼能令自在往來善處，生於天上，世尊為法主，唯願世尊使眾生命終得至善處，生於天中。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A tư la thiên tử già di ni bạch viết: “Thế Tôn! Phạm-chí tự cao, sự nhược can thiên, nhược chúng sinh mạng chung giả, bỉ năng lệnh (linh) tự tại vãng lai thiện xứ (xử), sinh ư thiên thượng, Thế Tôn vi (vy, vị) pháp chủ, duy nguyện Thế Tôn sử chúng sinh mạng chung đắc chí thiện xứ, sinh ư thiên trung (trúng). ”</p>
 <p class="viet">Già-di-ni, con trời A-tư-la bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, các người Bà-la-môn tự cao, thờ chừng ấy trời. Họ cho rằng, nếu có chúng sanh nào mạng chung, họ có thể làm cho tự do qua lại các thiện xứ, sanh lên cõi trời. Thế Tôn là Pháp chủ, mong Thế Tôn làm cho chúng sanh khi mạng chung đi đến thiện xứ, sanh lên cõi trời”.</p>
 <span class="kinh-cite">MA 17 - T26 0439c28–0440a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
@@ -48,55 +47,105 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 17 - T26 0439c25–0440c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>)</span>
 </div></div>
 
-## Tảng đá dưới vực
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật không trả lời ngay mà hỏi lại: người làm [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) bất thiện, lúc chết được đông người chắp tay cầu khấn, có lên trời không? Già-di-ni đáp không. Rồi Ngài đưa ví dụ:
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">Ví dụ tảng đá - MA 17</div><div class="kinh-body">
-<p class="han">猶去村不遠有深水淵，於彼有人以大重石擲著水中，若眾人來，各叉手向稱歎求索，作如是語：『願石浮出。』伽彌尼！於意云何？此大重石寧為眾人各叉手向稱歎求索，因此緣此，而當出耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do khứ thôn bất viễn hữu thâm thủy uyên, ư bỉ hữu nhân dĩ đại trọng (trùng) thạch trịch trước (trứ) thủy trung (trúng), nhược chúng nhân lai, các xoa thủ hướng xưng (xứng) thán cầu sách, tác như thị ngữ: ‘Nguyện thạch phù xuất. ’già di ni! Ư ý vân hà? Thử đại trọng thạch ninh vi (vy, vị) chúng nhân các xoa thủ hướng xưng thán cầu sách, nhân thử duyên thử, nhi đương (đáng) xuất da? ”</p>
-<p class="viet">Này Già-di-ni, cũng như cách thôn không bao xa, có vực nước sâu, nơi đó có một người ôm tảng đá lớn và nặng ném vào trong nước. Nếu có số đông người đến đều chắp tay hướng về tảng đá mà kêu gọi van lơn, nói như thế này: ‘Mong tảng đá nổi lên, mong tảng đá nổi lên’. Này Già-di-ni, ông nghĩ thế nào? Tảng đá lớn nặng ấy có thể nào vì được số đông người đến đều chắp tay hướng về nó và kêu gọi van lơn, nhân việc đó, duyên việc đó mà sẽ nổi lên không?”</p>
-<span class="kinh-cite">MA 17 - T26 0440a20–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Đen có quả đen - MA 17</div><div class="kinh-body">
-<p class="han">謂此十種不善業道，黑有黑報，自然趣下，必至惡處。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị thử thập chủng (chúng) bất thiện nghiệp đạo, hắc hữu hắc báo, tự nhiên thú hạ, tất chí ác (ố, ô) xứ (xử).</p>
-<p class="viet">Bởi vì mười loại nghiệp đạo bất thiện này vốn đen, có quả báo đen, tự nhiên đi thẳng xuống, chắc chắn đi đến ác xứ.</p>
-<span class="kinh-cite">MA 17 - T26 0440b01–b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Na-lan-đà, ở xóm Tường, rừng Nại.</p>
+<p class="viet">Bấy giờ A-tư-la thiên có người con là Già-di-ni, sắc tướng uy nghi, chói sáng rực rỡ, lúc đêm gần về sáng, đi đến nơi Đức Phật, cúi lạy dưới chân Phật rồi ngồi sang một bên.</p>
+<p class="viet">Già-di-ni, con trời A-tư-la bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, các người Bà-la-môn tự cao, thờ chừng ấy trời. Họ cho rằng, nếu có chúng sanh nào mạng chung, họ có thể làm cho tự do qua lại các thiện xứ, sanh lên cõi trời. Thế Tôn là Pháp chủ, mong Thế Tôn làm cho chúng sanh khi mạng chung đi đến thiện xứ, sanh lên cõi trời”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Bình bơ vỡ
+Tại Na-lan-đà, Già-di-ni, con của A-tư-la thiên, đến lễ Phật lúc gần sáng. Người thưa rằng các Bà-la-môn cho mình có thể đưa người chết sanh lên cõi trời, và xin Thế Tôn là Pháp chủ cũng làm như vậy.
 
-Chiều ngược lại cũng vậy: người làm mười điều thiện, dù đông người cầu cho đọa [địa ngục](/tra-cuu/dia-nguc/), cũng không đọa.
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Ví dụ bình bơ - MA 17</div><div class="kinh-body">
-<p class="han">以酥油瓶投水而破，滓瓦沈下，酥油浮上。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ tô du bình đầu thủy nhi phá, chỉ ngõa trầm hạ, tô du phù thượng.</p>
-<p class="viet">Này Già-di-ni, cũng như cách thôn không xa có vực nước sâu, nơi đó có người đem hủ dầu ném vào nước; hủ bị vỡ, sành cặn chìm xuống, dầu bơ nổi lên trên.</p>
-<span class="kinh-cite">MA 17 - T26 0440b23–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thế Tôn bảo rằng:</p>
+<p class="viet">“Này Già-di-ni, nay Ta hỏi ông, tùy theo sự hiểu biết mà trả lời. Này Già-di-ni, ý ông nghĩ thế nào? Nếu ở trong thôn ấp, hoặc có kẻ nam, người nữ biếng nhác, không tinh tấn, lại hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện, là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến. Người ấy khi mạng chung, nếu có số đông người đến, thảy đều chắp tay hướng về người đó kêu gọi, van lơn, nói như thế này: ‘Các người, nam hoặc nữ, biếng nhác, không siêng năng, lại hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm nói dối, cho đến tà kiến. Mong các người nhân việc này, duyên việc này, khi thân hoại mạng chung tất đi đến thiện xứ, sanh lên cõi trời’. Như vậy, này Già-di-ni, những người nam hay nữ biếng nhác kia, không siêng năng, lại hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến; có thể nào vì được số đông người đều đến chắp tay hướng về chúng mà kêu gọi, van lơn, nhân việc ấy, duyên việc ấy mà lúc thân hoại mạng chung lại được đi đến thiện xứ, sanh lên cõi trời không?”</p>
+<p class="viet">Già-di-ni thưa rằng:</p>
+<p class="viet">“Không thể được, bạch Thế Tôn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Kinh nói rõ cái gì chìm, cái gì nổi. Thân bốn đại tan rã, quạ ăn hay bị đốt, chôn. Còn tâm thì:
+Thế Tôn hỏi lại: người biếng nhác, làm mười nghiệp bất thiện, khi chết được đông người chắp tay van lơn cho sanh lên trời thì có được sanh lên trời không. Già-di-ni đáp không thể.
 
-<div class="kinh"><div class="kinh-head">Tâm được huân tập - MA 17</div><div class="kinh-body">
-<p class="han">彼心、意、識常為信所熏，為精進、多聞、布施、智慧所熏，彼因此緣此，自然昇上，生於善處。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tâm, ý, thức (chí) thường vi (vy, vị) tín sở huân, vi tinh tiến, đa văn, bố thí (thi, dị, thỉ), trí tuệ sở huân, bỉ nhân thử duyên thử, tự nhiên thăng thượng, sinh ư thiện xứ (xử).</p>
-<p class="viet">Tâm ý thức của người ấy thường được huân tập bởi tín, tinh tấn, đa văn, bố thí, trí tuệ. Người ấy, nhân việc ấy, duyên việc ấy mà tự nhiên thăng lên cao, sanh đến thiện xứ.</p>
-<span class="kinh-cite">MA 17 - T26 0440c01–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+### Đoạn 3
 
-## Kết kinh
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật khen rằng:</p>
+<p class="viet">“Lành thay, Già-di-ni, vì sao thế? Những người nam hay nữ kia, biếng nhác, không siêng năng, lại thực hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến. Nếu được số đông người đến chắp tay hướng về chúng, mà kêu gọi, van lơn, nhân việc ấy, duyên việc ấy khi thân hoại mạng chung lại được đi đến thiện xứ sanh lên cõi trời. Việc đó không thể có.</p>
+<p class="viet">“Này Già-di-ni, cũng như cách thôn không bao xa, có vực nước sâu, nơi đó có một người ôm tảng đá lớn và nặng ném vào trong nước. Nếu có số đông người đến đều chắp tay hướng về tảng đá mà kêu gọi van lơn, nói như thế này: ‘Mong tảng đá nổi lên, mong tảng đá nổi lên’. Này Già-di-ni, ông nghĩ thế nào? Tảng đá lớn nặng ấy có thể nào vì được số đông người đến đều chắp tay hướng về nó và kêu gọi van lơn, nhân việc đó, duyên việc đó mà sẽ nổi lên không?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Không thể được, bạch Thế Tôn!”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Con đường vườn hoa - MA 17 ¶cuối</div><div class="kinh-body">
-<p class="han">伽彌尼！云何復有園觀之道、昇進之道、善處之道？謂八支聖道，正見乃至正定，是為八。伽彌尼！是謂復有園觀之道、昇進之道、善處之道。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Già di ni! Vân hà phục (phúc) hữu viên quán (quan) chi đạo, thăng tiến chi đạo, thiện xứ (xử) chi đạo? Vị bát chi thánh đạo, chính kiến (hiện) nãi chí chính định, thị vi (vy, vị) bát. Già di ni! Thị vị phục hữu viên quán chi đạo, thăng tiến chi đạo, thiện xứ chi đạo. ”</p>
-<p class="han">佛說如是。伽彌尼及諸比丘，聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Già di ni cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
-<p class="viet">Thế nào là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ? Đó là Thánh đạo tám chi. Từ chánh kiến cho đến chánh định; đó là tám. Này Già-di-ni, đó là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ”.</p>
+Thế Tôn khen lành thay và đưa ví dụ tảng đá nặng ném xuống vực nước sâu. Dù đông người chắp tay van lơn mong đá nổi lên, đá cũng không nổi; Già-di-ni xác nhận không thể.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Cũng vậy, này Già-di-ni, những người nam hay nữ kia biếng nhác, không tinh tấn, lại thực hành ác pháp, thành tựu mười loại nghiệp đạo bất thiện là sát sanh, lấy của không cho, tà dâm, nói dối, cho đến tà kiến, nếu được số đông người đều đến chắp tay hướng về chúng mà kêu gọi, van lơn, nhân việc đó, duyên việc đó mà lúc thân hoại mạng chung, được đi đến thiện xứ, sanh lên cõi trời; điều đó không thể có được.</p>
+<p class="viet">“Vì sao thế? Bởi vì mười loại nghiệp đạo bất thiện này vốn đen, có quả báo đen, tự nhiên đi thẳng xuống, chắc chắn đi đến ác xứ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Cũng vậy, người làm mười nghiệp bất thiện không thể nhờ van lơn mà sanh lên trời. Vì mười nghiệp ấy vốn đen, có quả báo đen, tự nhiên đi xuống ác xứ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Già-di-ni, ông nghĩ thế nào? Nếu như trong thôn ấp hoặc có người nam hay nữ, tinh tấn siêng tu, lại thực hành diệu pháp thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, xa lìa lấy của không cho, tà dâm, nói dối, cho đến xa lìa tà kiến, được chánh kiến. Người ấy khi mạng chung nếu có số đông người đến đều chắp tay hướng về người đó mà kêu gọi van lơn, nói như thế này: ‘Này các người, nam hoặc nữ, các người đã tinh tấn siêng tu, lại thực hành diệu pháp, thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến tà kiến cũng đều xa lìa, đoạn trừ tà kiến, được chánh kiến. Các người nhân việc đó, duyên việc đó mà khi thân hoại mạng chung, hãy đi đến ác xứ, sanh vào địa ngục’. Này Già-di-ni, ông nghĩ thế nào? Các người nam nữ kia, tinh tấn siêng tu lại thực hành diệu pháp, thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến tà kiến, đoạn trừ tà kiến, được chánh kiến. Có thể nào vì bị số đông người đến chắp tay hướng về người đó mà ca ngợi cầu xin, nhân việc đó, duyên việc đó, mà khi thân hoại mạng chung sẽ đi đến ác xứ, sanh vào địa ngục không?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Không thể được, bạch Thế Tôn!”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn hỏi ngược lại: người tinh tấn, thành tựu mười nghiệp thiện, có thể vì đông người van lơn mà phải đọa địa ngục không. Già-di-ni đáp không thể.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thế Tôn khen rằng.</p>
+<p class="viet">“Lành thay, Già-di-ni! Vì sao vậy? Này Già-di-ni, những người nam hay nữ kia siêng năng tinh tấn, lại thực hành diệu pháp, thành tựu mười nghiệp thiện đạo là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến tà kiến đều xa lìa, được chánh kiến. Nếu được số đông người đến chắp tay hướng về người đó mà kêu gọi van lơn, nhân việc đó, duyên việc đó mà khi thân hoại mạng chung sẽ đi đến ác xứ, sanh vào địa ngục. Điều này không thể có. Vì sao vậy? Này Già-di-ni, bởi vì mười nghiệp đạo thiện là trắng, có quả báo trắng, tự nhiên thăng lên, chắc chắn đến thiện xứ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn khen lành thay: mười nghiệp đạo thiện là trắng, có quả báo trắng, tự nhiên thăng lên và chắc chắn đến thiện xứ.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Già-di-ni, cũng như cách thôn không xa có vực nước sâu, nơi đó có người đem hủ dầu ném vào nước; hủ bị vỡ, sành cặn chìm xuống, dầu bơ nổi lên trên. Cũng vậy, này Già-di-ni, những người nam hay nữ kia tinh tấn siêng tu, lại thực hành diệu pháp, thành tựu mười nghiệp đạo thiện là xa lìa việc giết, đoạn trừ việc giết, lấy của không cho, tà dâm, nói dối, cho đến xa lìa tà kiến, đoạn trừ tà kiến, được chánh kiến. Người ấy khi mạng chung, thân thể là sắc thô nặng, thuộc về bốn đại, do cha mẹ sanh, nuôi lớn bằng cơm áo, chống dựa khi ngồi nằm, chăm sóc bằng tắm gội, là pháp phá hoại, là pháp diệt tận, là pháp ly tán. Sau khi mạng chung, hoặc chim quạ rỉa mổ, hoặc hùm sói ăn, hoặc bị đốt, hoặc bị chôn. Tất cả trở thành cát bụi. Tâm ý thức của người ấy thường được huân tập bởi tín, tinh tấn, đa văn, bố thí, trí tuệ. Người ấy, nhân việc ấy, duyên việc ấy mà tự nhiên thăng lên cao, sanh đến thiện xứ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như hủ dầu ném xuống nước, hủ vỡ thì sành chìm, dầu nổi lên. Thân người là sắc thô do bốn đại, sau khi chết thì tan rã, nhưng tâm ý thức đã huân tập tín, tinh tấn, đa văn, bố thí, trí tuệ thì tự nhiên thăng lên thiện xứ.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Già-di-ni, người ấy đối với việc sát sanh, đã xa lìa việc giết, đoạn trừ việc giết. Đó là con đường vườn hoa, con đường thăng tấn, con đường thiện xứ.</p>
+<p class="viet">“Này Già-di-ni, cũng vậy đối với sự lấy của không cho, tà dâm, nói dối, cho đến tà kiến, xa lìa tà kiến, được chánh kiến. Đó là con đường vườn hoa, con đường thăng tấn, con đường thiện xứ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Xa lìa sát sanh, trộm cắp, tà dâm, nói dối cho đến tà kiến là con đường vườn hoa, con đường thăng tấn, con đường thiện xứ.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Già-di-ni, lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ. Thế nào là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ? Đó là Thánh đạo tám chi. Từ chánh kiến cho đến chánh định; đó là tám. Này Già-di-ni, đó là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lại có một con đường vườn hoa, thăng tấn, thiện xứ nữa, đó là Thánh đạo tám chi từ chánh kiến đến chánh định.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy. Già-di-ni và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 17 - T26 0440c08–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Già-di-ni và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 
