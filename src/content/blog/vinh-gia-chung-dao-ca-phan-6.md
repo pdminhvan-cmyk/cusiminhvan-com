@@ -1,62 +1,128 @@
 ---
 title: "Chứng Đạo Ca phần 6: Chẳng thấy một pháp tức Như Lai"
-description: "Vĩnh Gia Chứng Đạo Ca phần 6 (câu 226–267): nguyên văn Hán T2014, phiên âm và bản dịch thơ Trúc Thiên, kèm đọc hiểu ngắn."
+description: "Vĩnh Gia Chứng Đạo Ca phần 6 (câu 226–267): nguyên văn Hán T2014, phiên âm và bản Việt của Hòa thượng Thích Từ Thông (thi ca 49–56), kèm dẫn giải từng thi ca."
 pubDate: 2026-12-14T03:55:40+07:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["chứng đạo ca", "vĩnh gia huyền giác", "thiền tông", "trúc thiên", "tác phẩm"]
+tags: ["chứng đạo ca", "vĩnh gia huyền giác", "thiền tông", "thích từ thông", "tác phẩm"]
 work: "Vĩnh Gia Chứng Đạo Ca (永嘉證道歌, T2014) — câu 226–267"
 heroImage: "/images/posts/vinh-gia-chung-dao-ca-phan-6-hero-v1.webp"
 heroAlt: "Minh họa Chứng Đạo Ca phần 6"
 faq:
   - { q: "Phần 6 gồm những câu nào?", a: "Các câu 226 đến 267 theo dòng bản CBETA T2014." }
-  - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
+  - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản Việt của Hòa thượng Thích Từ Thông." }
+source: "CBETA T2014 (Hán) · Hòa thượng Thích Từ Thông dịch"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Phần 6 của Chứng Đạo Ca gồm các câu 226 đến 267 (theo dòng bản CBETA). Bài trích nguyên văn Hán đầu và cuối phần, đặt cạnh bản dịch thơ của Trúc Thiên để người đọc đối chiếu.
+> **Tóm tắt nhanh:** Phần 6 của Chứng Đạo Ca tương ứng thi ca 49 đến 56 trong bản Việt của Hòa thượng Thích Từ Thông. Bài trích trọn từng thi ca theo thứ tự, kèm dẫn giải ngắn, và để toàn văn Hán, Việt ở cuối bài.
 
 ## Bối cảnh
 
 Chứng Đạo Ca của Thiền sư Vĩnh Gia Huyền Giác (665–713) là bài ca dài khoảng 1.800 chữ, phần lớn câu bảy chữ. Loạt bài chia bài ca thành sáu phần theo số dòng; phần này là phần 6. Xem [tổng quan Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/).
 
-## Mở đầu phần
+## Đi theo bài ca: từng thi ca, đủ thứ tự
 
-<div class="kinh"><div class="kinh-head">Câu 226–231 - Vĩnh Gia Chứng Đạo Ca (T2014)</div><div class="kinh-body">
-<p class="han">不見一法即如來，方得名為觀自在。了即業障本來空，未了應須還夙債；饑逢王饍不能飡，病遇醫王爭得瘥？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất kiến nhất pháp tức Như Lai, phương đắc danh vi quán tự tại. Liễu tức nghiệp chướng bản lai không, vị liễu ưng tu hoàn túc trái; cơ phùng vương thiện bất năng xan, bệnh ngộ y vương tranh đắc sái?</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396c11-c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
+Phần này gồm thi ca 49 đến 56 theo cách chia của bản Việt. Mỗi thi ca trích nguyên văn bản dịch của Hòa thượng Thích Từ Thông, kèm vài câu dẫn giải bám sát lời kệ.
 
-<div class="kinh"><div class="kinh-head">Câu 226–231 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
-<p class="viet">Chẳng thấy một pháp tức Như Lai,</p>
-<p class="viet">Nên cũng kêu là Quán Tự Tại.</p>
-<p class="viet">Tỏ rồi, nghiệp chướng hóa thành không,</p>
-<p class="viet">Chưa tỏ, nợ xưa đành trang trải.</p>
-<p class="viet">Ðói gặp tiệc vua không thể ăn,</p>
-<p class="viet">Bệnh tránh Y vương sao mạnh được?</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Thi ca 49
 
-## Kết phần
+<div class="kinh"><div class="kinh-head">Thi ca 49 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Đói gặp cỗ không ăn sao no được !</p>
+<p class="viet">Bệnh trốn thầy (lương y) mong được lành sao</p>
+<p class="viet">Sức thiền sâu, ở cõi dục vẫn hành</p>
+<p class="viet">Sen trong lửa, tốt tươi mới là mầu nhiệm !</p>
+<p class="viet">Thầy Dũng Thí, lỡ phạm vào tội trọng</p>
+<p class="viet">Giác ngộ rồi, thành Phật có sao đâu !</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 264–267 - Vĩnh Gia Chứng Đạo Ca (T2014)</div><div class="kinh-body">
-<p class="han">大象不遊於兔徑，大悟不拘於小節；莫將管見謗蒼蒼，未了吾今為君訣。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại tượng bất du ư thỏ kính, đại ngộ bất câu ư tiểu tiết; mạc tương quản kiến báng thương thương, vị liễu ngô kim vi quân quyết.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396c27-c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
+Đói gặp cỗ mà không ăn, bệnh trốn thầy thuốc thì không thể no, không thể lành. Sức thiền sâu thì ở cõi dục vẫn hành, như sen trong lửa vẫn tươi; thầy Dũng Thí phạm tội trọng mà giác ngộ rồi vẫn thành Phật.
 
-<div class="kinh"><div class="kinh-head">Câu 264–267 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
-<p class="viet">Voi lớn đâu thèm đi dấu thỏ,</p>
-<p class="viet">Ngộ lớn sá gì chút tiết nhỏ.</p>
-<p class="viet">Ðừng dòm trong ống biếm trời xanh,</p>
-<p class="viet">Chưa tỏ, vì anh ta mở rõ.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Thi ca 50
 
-## Đọc phần này thế nào
+<div class="kinh"><div class="kinh-head">Thi ca 50 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Phật thuyết pháp vạch ra đường vô úy</p>
+<p class="viet">Thật đáng thương cho người tim yếu, óc già suy</p>
+<p class="viet">Chỉ biết run ! Sợ phạm tội, chướng Bồ đề !</p>
+<p class="viet">Mà không biết, bí quyết Như Lai đã mở… ?</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
-Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng ngộ theo tinh thần Thiền tông Tào Khê: tự tánh vốn thanh tịnh, không cần trừ vọng cầu chân. Bản dịch thơ Trúc Thiên giữ nhịp bảy chữ nên có chỗ diễn ý; khi cần độ chính xác, hãy đối chiếu từng chữ với nguyên văn Hán.
+Phật thuyết pháp mở đường vô úy, nhưng người tim yếu chỉ biết run sợ phạm tội, sợ chướng Bồ-đề. Họ không biết rằng bí quyết Như Lai đã được mở ra.
+
+### Thi ca 51
+
+<div class="kinh"><div class="kinh-head">Thi ca 51 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Giới dâm sát có hai thầy phạm phải</p>
+<p class="viet">Ưu Ba Ly, khủng bố xử "đoạn đầu" !</p>
+<p class="viet">Lòng hoang mang, tăng sợ hãi của hai sư</p>
+<p class="viet">Duy Ma Đại sĩ, trừ nghi sạch như sương tan trong nắng sớm.</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Có hai thầy tỳ-kheo phạm giới dâm và sát, Tôn giả Ưu-ba-ly xử theo luật khiến hai thầy càng hoang mang. Duy-ma Đại sĩ trừ sạch mối nghi ấy như sương tan trong nắng sớm.
+
+### Thi ca 52
+
+<div class="kinh"><div class="kinh-head">Thi ca 52 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Lực giải thoát nghĩ bàn sao cho hết</p>
+<p class="viet">Cát sông Hằng sánh diệu dụng chưa tày</p>
+<p class="viet">Thọ cúng dường khỏi sợ, khỏi từ nan</p>
+<p class="viet">Vàng vạn lượng, còn chưa cân xứng!</p>
+<p class="viet">Thân dù nát, xương tan như bột</p>
+<p class="viet">Dâng cúng dường, chưa đủ để đền ơn</p>
+<p class="viet">Huống hồ chi tứ sự bình thường</p>
+<p class="viet">Nghe chánh pháp dứt sạch vô vàn nghiệp chướng</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Lực giải thoát bất tư nghì, diệu dụng hơn cả cát sông Hằng, người đạt được thì thọ cúng dường không cần sợ, vạn lượng vàng còn chưa xứng. Thân nát xương tan cúng dường cũng chưa đủ đền ơn, huống chi tứ sự thường ngày; nghe chánh pháp là dứt sạch vô vàn nghiệp chướng.
+
+### Thi ca 53
+
+<div class="kinh"><div class="kinh-head">Thi ca 53 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Vua các Pháp bậc tối tôn tối thắng</p>
+<p class="viet">Chư Như Lai đồng chứng địa vị nầy</p>
+<p class="viet">Như ý châu tôi vừa phát hiện hôm nay</p>
+<p class="viet">Ai tin nhận, cùng nhau chung thọ dụng</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Vua các pháp là bậc tối tôn tối thắng, chư Như Lai đồng chứng địa vị này. Người nói vừa phát hiện ngọc Như Ý, và mời ai tin nhận cùng nhau thọ dụng.
+
+### Thi ca 54
+
+<div class="kinh"><div class="kinh-head">Thi ca 54 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Thấy rất rõ không hề có thật vật</p>
+<p class="viet">Cũng không người, không có Phật Trời chi !</p>
+<p class="viet">Cõi đại thiên như bọt biển nổi chìm…</p>
+<p class="viet">Hiền vói Thánh ! Như những tia điện nhoáng</p>
+<p class="viet">Dù vành sắt, niềng đầu mà xoay xác</p>
+<p class="viet">Trong mọi thời, định tuệ tôi vẫn sáng tròn</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Thấy rõ không có một vật thật, không người, không Phật, không trời. Cõi đại thiên như bọt biển, hiền thánh như điện chớp; dù vành sắt nóng xoay trên đầu, định tuệ vẫn sáng tròn trong mọi thời.
+
+### Thi ca 55
+
+<div class="kinh"><div class="kinh-head">Thi ca 55 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Trăng có nóng ! Mặt trời dù có lạnh !</p>
+<p class="viet">Lũ ma quân khôn xuyên tạc chân lý nầy</p>
+<p class="viet">Thớt xe voi, đổ dốc tiến lừ lừ</p>
+<p class="viet">Bầy bọ ngựa, chống xe sao cho nổi</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Dù mặt trăng có nóng, mặt trời có lạnh, ma quân cũng không xuyên tạc được chân lý này. Như xe voi đổ dốc tiến tới, bầy bọ ngựa không sao chống nổi.
+
+### Thi ca 56
+
+<div class="kinh"><div class="kinh-head">Thi ca 56 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Voi vĩ đại, không đi đường ngoằn ngoèo của thỏ</p>
+<p class="viet">Đại ngộ rồi, không câu chấp những nhỏ nhen</p>
+<p class="viet">Nhìn trời xanh, qua ống, thấy được bao nhiêu trời?</p>
+<p class="viet">Chưa hiễu rõ, tôi sẽ vì chư quân mà chỉ rõ.</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Voi lớn không đi đường ngoằn ngoèo của thỏ, người đại ngộ không câu chấp điều nhỏ nhen. Nhìn trời qua ống thì thấy được bao nhiêu; ai chưa hiểu rõ, người nói sẽ vì mà chỉ rõ.
 
 <!-- TOANVAN:START -->
-## Toàn văn đoạn kinh của bài
+## Toàn văn đoạn kinh của bài (Hán và Việt)
 
 <details class="toan-van" open>
 <summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
@@ -75,6 +141,65 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <p class="han">溫州永嘉玄覺禪師者，<br>永嘉人也，<br>姓戴氏。<br>丱歲出家，<br>遍探三藏、精天台旨觀圓妙法門，<br>於四威儀中常冥禪觀。<br>後因左谿朗禪師激勵，<br>與東陽策禪師同詣曹谿。<br>初到振錫携瓶，<br>繞祖三匝。<br>祖曰：「夫沙門者，<br>具三千威儀八萬細行。<br>大德自何方而來，<br>生大我慢？<br>」師曰：「生死事大，<br>無常迅速。<br>」祖曰：「何以體取無生，<br>了無速乎！<br>」曰：「體即無生，<br>了本無速。<br>」祖云：「如是如是！<br>」于時大眾，<br>無不愕然。<br>師方具威儀參禮，<br>須臾告辭。<br>祖曰：「返太速乎？<br>」師曰：「本自非動，<br>豈有速耶！<br>」祖曰：「誰知非動？<br>」曰：「仁者自生分別。<br>」祖曰：「汝甚得無生之意。<br>」曰：「無生豈有意耶？<br>」祖曰：「無意誰當分別？<br>」曰：「分別亦非意。<br>」祖歎曰：「善哉善哉！<br>少留一宿。<br>」時謂一宿覺矣。<br>策公乃留，<br>師翌日下山迴溫江，<br>學者輻湊，<br>號真覺大師。<br>著禪宗悟修圓旨，<br>自淺之深。<br>慶州刺史魏靜，<br>緝而成十篇，<br>目為《永嘉集》，<br>及《證道歌》一首，<br>並盛行於世云爾。</p>
 </div></div>
 </details>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt, Hòa thượng Thích Từ Thông dịch (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Thi ca 49 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Đói gặp cỗ không ăn sao no được !</p>
+<p class="viet">Bệnh trốn thầy (lương y) mong được lành sao</p>
+<p class="viet">Sức thiền sâu, ở cõi dục vẫn hành</p>
+<p class="viet">Sen trong lửa, tốt tươi mới là mầu nhiệm !</p>
+<p class="viet">Thầy Dũng Thí, lỡ phạm vào tội trọng</p>
+<p class="viet">Giác ngộ rồi, thành Phật có sao đâu !</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 50 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Phật thuyết pháp vạch ra đường vô úy</p>
+<p class="viet">Thật đáng thương cho người tim yếu, óc già suy</p>
+<p class="viet">Chỉ biết run ! Sợ phạm tội, chướng Bồ đề !</p>
+<p class="viet">Mà không biết, bí quyết Như Lai đã mở… ?</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 51 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Giới dâm sát có hai thầy phạm phải</p>
+<p class="viet">Ưu Ba Ly, khủng bố xử "đoạn đầu" !</p>
+<p class="viet">Lòng hoang mang, tăng sợ hãi của hai sư</p>
+<p class="viet">Duy Ma Đại sĩ, trừ nghi sạch như sương tan trong nắng sớm.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 52 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Lực giải thoát nghĩ bàn sao cho hết</p>
+<p class="viet">Cát sông Hằng sánh diệu dụng chưa tày</p>
+<p class="viet">Thọ cúng dường khỏi sợ, khỏi từ nan</p>
+<p class="viet">Vàng vạn lượng, còn chưa cân xứng!</p>
+<p class="viet">Thân dù nát, xương tan như bột</p>
+<p class="viet">Dâng cúng dường, chưa đủ để đền ơn</p>
+<p class="viet">Huống hồ chi tứ sự bình thường</p>
+<p class="viet">Nghe chánh pháp dứt sạch vô vàn nghiệp chướng</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 53 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Vua các Pháp bậc tối tôn tối thắng</p>
+<p class="viet">Chư Như Lai đồng chứng địa vị nầy</p>
+<p class="viet">Như ý châu tôi vừa phát hiện hôm nay</p>
+<p class="viet">Ai tin nhận, cùng nhau chung thọ dụng</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 54 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Thấy rất rõ không hề có thật vật</p>
+<p class="viet">Cũng không người, không có Phật Trời chi !</p>
+<p class="viet">Cõi đại thiên như bọt biển nổi chìm…</p>
+<p class="viet">Hiền vói Thánh ! Như những tia điện nhoáng</p>
+<p class="viet">Dù vành sắt, niềng đầu mà xoay xác</p>
+<p class="viet">Trong mọi thời, định tuệ tôi vẫn sáng tròn</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 55 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Trăng có nóng ! Mặt trời dù có lạnh !</p>
+<p class="viet">Lũ ma quân khôn xuyên tạc chân lý nầy</p>
+<p class="viet">Thớt xe voi, đổ dốc tiến lừ lừ</p>
+<p class="viet">Bầy bọ ngựa, chống xe sao cho nổi</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 56 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Voi vĩ đại, không đi đường ngoằn ngoèo của thỏ</p>
+<p class="viet">Đại ngộ rồi, không câu chấp những nhỏ nhen</p>
+<p class="viet">Nhìn trời xanh, qua ống, thấy được bao nhiêu trời?</p>
+<p class="viet">Chưa hiễu rõ, tôi sẽ vì chư quân mà chỉ rõ.</p>
+</div></div>
+</details>
 <!-- TOANVAN:END -->
 
 ## Tra cứu trong bài
@@ -91,5 +216,4 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch (thi ca 49–56).

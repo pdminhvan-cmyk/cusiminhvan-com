@@ -24,4 +24,4 @@ related:
 updated: 2026-12-15
 ---
 
-**Chứng Đạo Ca** (證道歌) là tác phẩm của [Vĩnh Gia Huyền Giác](/tra-cuu/vinh-gia-huyen-giac/). Loạt bài trên site chia bài ca thành sáu phần theo thứ tự nguyên văn; mục lục dưới đây xếp đúng thứ tự đọc.
+**Chứng Đạo Ca** (證道歌) là tác phẩm của [Vĩnh Gia Huyền Giác](/tra-cuu/vinh-gia-huyen-giac/). Loạt bài trên site chia bài ca thành sáu phần theo thứ tự nguyên văn; mục lục dưới đây xếp đúng thứ tự đọc. Các bài phần 1 đến 6 trích trọn bản Việt của Hòa thượng Thích Từ Thông (56 thi ca), đặt cạnh nguyên văn Hán.

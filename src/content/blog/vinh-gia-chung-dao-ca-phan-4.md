@@ -1,62 +1,140 @@
 ---
 title: "Chứng Đạo Ca phần 4: Nổi pháp lôi, đánh pháp cổ"
-description: "Vĩnh Gia Chứng Đạo Ca phần 4 (câu 136–179): nguyên văn Hán T2014, phiên âm và bản dịch thơ Trúc Thiên, kèm đọc hiểu ngắn."
+description: "Vĩnh Gia Chứng Đạo Ca phần 4 (câu 136–179): nguyên văn Hán T2014, phiên âm và bản Việt của Hòa thượng Thích Từ Thông (thi ca 31–38), kèm dẫn giải từng thi ca."
 pubDate: 2026-12-14T03:55:20+07:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["chứng đạo ca", "vĩnh gia huyền giác", "thiền tông", "trúc thiên", "tác phẩm"]
+tags: ["chứng đạo ca", "vĩnh gia huyền giác", "thiền tông", "thích từ thông", "tác phẩm"]
 work: "Vĩnh Gia Chứng Đạo Ca (永嘉證道歌, T2014) — câu 136–179"
 heroImage: "/images/posts/vinh-gia-chung-dao-ca-phan-4-hero-v1.webp"
 heroAlt: "Minh họa Chứng Đạo Ca phần 4"
 faq:
   - { q: "Phần 4 gồm những câu nào?", a: "Các câu 136 đến 179 theo dòng bản CBETA T2014." }
-  - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản dịch thơ của Trúc Thiên." }
-source: "CBETA T2014 (Hán) · Trúc Thiên dịch"
+  - { q: "Ai dịch bản Việt trích trong bài?", a: "Bản Việt của Hòa thượng Thích Từ Thông." }
+source: "CBETA T2014 (Hán) · Hòa thượng Thích Từ Thông dịch"
 index: false
 ---
 
-> **Tóm tắt nhanh:** Phần 4 của Chứng Đạo Ca gồm các câu 136 đến 179 (theo dòng bản CBETA). Bài trích nguyên văn Hán đầu và cuối phần, đặt cạnh bản dịch thơ của Trúc Thiên để người đọc đối chiếu.
+> **Tóm tắt nhanh:** Phần 4 của Chứng Đạo Ca tương ứng thi ca 31 đến 38 trong bản Việt của Hòa thượng Thích Từ Thông. Bài trích trọn từng thi ca theo thứ tự, kèm dẫn giải ngắn, và để toàn văn Hán, Việt ở cuối bài.
 
 ## Bối cảnh
 
 Chứng Đạo Ca của Thiền sư Vĩnh Gia Huyền Giác (665–713) là bài ca dài khoảng 1.800 chữ, phần lớn câu bảy chữ. Loạt bài chia bài ca thành sáu phần theo số dòng; phần này là phần 4. Xem [tổng quan Chứng Đạo Ca](/blog/vinh-gia-chung-dao-ca-tong-quan/).
 
-## Mở đầu phần
+## Đi theo bài ca: từng thi ca, đủ thứ tự
 
-<div class="kinh"><div class="kinh-head">Câu 136–141 - Vĩnh Gia Chứng Đạo Ca (T2014)</div><div class="kinh-body">
-<p class="han">震法靁、擊法鼓，布慈雲兮灑甘露；龍象蹴踏潤無邊，三乘五性皆醒悟。雪山肥膩更無雜，純出醍醐我常納。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chấn pháp lôi, kích pháp cổ, bố từ vân hề sái cam lộ; long tượng xúc đạp nhuận vô biên, tam thừa ngũ tính giai tỉnh ngộ. Tuyết sơn phì nhị canh vô tạp, thuần xuất đề hồ ngã thường nạp.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396b04-b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
+Phần này gồm thi ca 31 đến 38 theo cách chia của bản Việt. Mỗi thi ca trích nguyên văn bản dịch của Hòa thượng Thích Từ Thông, kèm vài câu dẫn giải bám sát lời kệ.
 
-<div class="kinh"><div class="kinh-head">Câu 136–141 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
-<p class="viet">Nổi pháp lôi, đánh pháp cổ,</p>
-<p class="viet">Bủa mây từ hề rưới cam lồ.</p>
-<p class="viet">Voi rồng dẫm bước nhuận ân sâu,</p>
-<p class="viet">Năm tánh ba thừa đều tỉnh ngộ.</p>
-<p class="viet">Cỏ phì-nhị đơm ròng đỉnh Tuyết,</p>
-<p class="viet">Vị đề-hồ ta từng nếm biết.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Thi ca 31
 
-## Kết phần
+<div class="kinh"><div class="kinh-head">Thi ca 31 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Vang sấm pháp, gióng lên hồi trống pháp</p>
+<p class="viet">Bủa mây từ, mưa sương ngọt nơi nơi</p>
+<p class="viet">Nhuận vô biên, làm "Long tượng" cho trời người</p>
+<p class="viet">Hạng ngũ tánh, tam thừa đều nhờ và tỉnh ngộ</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu 176–179 - Vĩnh Gia Chứng Đạo Ca (T2014)</div><div class="kinh-body">
-<p class="han">真不立、妄本空，有無俱遣不空空；二十空門元不著，一性如來體自同。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chân bất lập, vọng bản không, hữu vô câu khiển bất không không; nhị thập không môn nguyên bất trước, nhất tính Như Lai thể tự đồng.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2014, p. 396b20-b22 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>; trích một phần đoạn)</span></div></div>
+Sấm pháp vang, trống pháp gióng, mây từ bủa mưa ngọt khắp nơi. Sự thấm nhuần ấy làm long tượng cho trời người, khiến các hạng ngũ tánh, tam thừa đều tỉnh ngộ.
 
-<div class="kinh"><div class="kinh-head">Câu 176–179 - Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch</div><div class="kinh-body">
-<p class="viet">Chân chẳng lập, vọng vốn không,</p>
-<p class="viet">Hữu vô dứt trọn chẳng không không.</p>
-<p class="viet">Hai chục cửa không nguyên chẳng chấp,</p>
-<p class="viet">Một tánh Như Lai vốn thể đồng.</p>
-<span class="kinh-cite">Việt: Vĩnh Gia Chứng Đạo Ca, Trúc Thiên dịch (<a href="https://phatphapungdung.com/phap-bao/vinh-gia-chung-dao-ca-164067.html" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+### Thi ca 32
 
-## Đọc phần này thế nào
+<div class="kinh"><div class="kinh-head">Thi ca 32 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Vùng núi tuyết cỏ phì tươi tốt,</p>
+<p class="viet">Sữa bò thơm sản xuất vị đề hồ</p>
+<p class="viet">Rất hữu duyên với Phật pháp trên đời</p>
+<p class="viet">Được thọ dụng, vị đề hồ: chánh pháp</p>
+<p class="viet">Trong một tánh, bao hàm hết thảy tánh</p>
+<p class="viet">Một pháp nầy, chứa cả chất pháp kia</p>
+<p class="viet">Một vầng trăng, in bóng khắp sông hồ</p>
+<p class="viet">Trăng vô số, kỳ thực, một trăng duy nhất</p>
+<p class="viet">Pháp thân Phật tánh ta không khác</p>
+<p class="viet">Tánh của ta là Phật tánh, Như Lai.</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
-Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng ngộ theo tinh thần Thiền tông Tào Khê: tự tánh vốn thanh tịnh, không cần trừ vọng cầu chân. Bản dịch thơ Trúc Thiên giữ nhịp bảy chữ nên có chỗ diễn ý; khi cần độ chính xác, hãy đối chiếu từng chữ với nguyên văn Hán.
+Cỏ phì trên núi tuyết cho sữa thơm làm thành vị đề hồ, ví với chánh pháp được thọ dụng. Một tánh bao hàm tất cả tánh, như một vầng trăng in bóng khắp sông hồ; Pháp thân Phật và tánh của ta không khác.
+
+### Thi ca 33
+
+<div class="kinh"><div class="kinh-head">Thi ca 33 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Đất một cõi cùng với đất hằng hà sa cõi</p>
+<p class="viet">Cõi nhất chân, không sắc cũng không tâm</p>
+<p class="viet">Cõi như nhau, không CỰU LẠC, TA BÀ</p>
+<p class="viet">Đất một cõi là đất hằng hà sa cõi</p>
+<p class="viet">Danh văn cú… vốn là danh ngôn giả đặt</p>
+<p class="viet">Linh giác ta nào có dính dáng chi!</p>
+<p class="viet">Khảy móng tay, tròn đủ tám vạn pháp môn tu</p>
+<p class="viet">Trong nháy mắt, dứt sạch A tăng kỳ nghiệp chướng</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Đất một cõi tức đất hằng sa cõi, cõi nhất chân không sắc không tâm, không phân Cực Lạc hay Ta-bà. Danh, văn, cú chỉ là danh ngôn giả đặt, không dính đến linh giác; khảy móng tay đủ tám vạn pháp môn, nháy mắt dứt sạch nghiệp chướng a-tăng-kỳ.
+
+### Thi ca 34
+
+<div class="kinh"><div class="kinh-head">Thi ca 34 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Tâm TĨNH ĐỊNH, có an lành ngay tại chỗ</p>
+<p class="viet">Chê hay khen, không giận cũng không mừng</p>
+<p class="viet">Rỗng như hư không lồng lộng sáng trong</p>
+<p class="viet">Tìm rồi tự hiểu, không chỉ cho ai thấy được</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Tâm tĩnh định thì an lành ngay tại chỗ, khen chê không làm mừng giận. Tâm ấy rỗng sáng như hư không, phải tự tìm mới hiểu, không thể chỉ cho ai thấy.
+
+### Thi ca 35
+
+<div class="kinh"><div class="kinh-head">Thi ca 35 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Bỏ không được, lấy lại càng không được,</p>
+<p class="viet">KHÔNG ĐƯỢC gì, là cái ĐƯỢC của kẻ chân tu</p>
+<p class="viet">Từ xa xưa, đã nhiều kiếp tôi thực hành</p>
+<p class="viet">Không ăn xổi, ở suông, nói ra lời dối mị !</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Bỏ không được, lấy cũng không được; không được gì chính là cái được của người chân tu. Người nói xác nhận đã thực hành từ nhiều kiếp, không phải ăn xổi ở thì hay nói lời dối mị.
+
+### Thi ca 36
+
+<div class="kinh"><div class="kinh-head">Thi ca 36 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Khi im lặng, mấy kẻ biết: đó là đang nói</p>
+<p class="viet">Lúc nói nhiều, có ai hiểu: Chẳng nói gì !</p>
+<p class="viet">Đúng khi cần, sẽ nói mãi, nói tuôn thao</p>
+<p class="viet">Không trở ngại, không hề vơi cạn ý</p>
+<p class="viet">Có người hỏi: cho biết pháp môn tu chứng</p>
+<p class="viet">Xin thưa rằng: Ma ha bát nhã là Tông</p>
+<p class="viet">Việc làm ra, lúc như Thị lúc như Phi</p>
+<p class="viet">Khi như thuận, lúc như nghịch, trời còn khó biết !</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Im lặng có khi là đang nói, nói nhiều có khi chẳng nói gì; khi cần thì nói mãi không cạn ý. Hỏi pháp môn thì đáp Ma-ha Bát-nhã là Tông, còn việc làm lúc thị lúc phi, lúc thuận lúc nghịch, trời cũng khó lường.
+
+### Thi ca 37
+
+<div class="kinh"><div class="kinh-head">Thi ca 37 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Dựng cờ pháp, lập ra tông chỉ</p>
+<p class="viet">Ý của Tào Khê, y lời Phật bảo ban</p>
+<p class="viet">Sự truyền đăng, ngài Ca Diếp đứng đầu</p>
+<p class="viet">Xét lịch đại, hai tám đời sử Tây Thiên ghi rõ</p>
+<p class="viet">Khi chánh Pháp truyền sang Đông Độ</p>
+<p class="viet">Bồ đề Đạt Ma sơ tổ tông Thiền</p>
+<p class="viet">Truyền sáu đời y bát để làm tin</p>
+<p class="viet">Người đắc đạo đời sau không đếm hết</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Dựng cờ pháp, lập tông chỉ theo ý Tào Khê và lời Phật dạy. Kệ kể dòng truyền đăng từ Tôn giả Ca-diếp qua hai mươi tám đời Tây Thiên, rồi Tổ Bồ-đề-đạt-ma truyền sang Đông Độ, sáu đời trao y bát, người đắc đạo về sau không đếm hết.
+
+### Thi ca 38
+
+<div class="kinh"><div class="kinh-head">Thi ca 38 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Chân không thực, lấy chân đâu để lập?</p>
+<p class="viet">Vọng không CHÂN, tìm vọng ở nơi nao?</p>
+<p class="viet">Có và KHÔNG, xóa sạch chớ để lòng</p>
+<p class="viet">Có không thật, KHÔNG không hoàn toàn rỗng</p>
+<p class="viet">Mười sáu món, gọi là KHÔNG, không dính dáng</p>
+<p class="viet">Chư Như Lai cùng chứng thể tịch nhiên nầy</p>
+<span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
+
+Chân không thực thì lấy gì để lập, vọng không có thật thì tìm ở đâu. Có và không đều xóa sạch: có không thật, không cũng không phải rỗng hoàn toàn; mười sáu món không chẳng dính dáng, chư Như Lai cùng chứng thể tịch nhiên này.
 
 <!-- TOANVAN:START -->
-## Toàn văn đoạn kinh của bài
+## Toàn văn đoạn kinh của bài (Hán và Việt)
 
 <details class="toan-van" open>
 <summary>Toàn văn Hán văn (CBETA) (bấm để thu gọn)</summary>
@@ -72,6 +150,77 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 <p class="han">建法幢、立宗旨，<br>明明佛勅曹溪是；<br>第一迦葉首傳燈，<br>二十八代西天記。</p>
 <p class="han">法東流、入此土，<br>菩提達磨為初祖；<br>六代傳衣天下聞，<br>後人得道何窮數。</p>
 <p class="han">真不立、妄本空，<br>有無俱遣不空空；<br>二十空門元不著，<br>一性如來體自同。</p>
+</div></div>
+</details>
+<details class="toan-van" open>
+<summary>Toàn văn bản Việt, Hòa thượng Thích Từ Thông dịch (bấm để thu gọn)</summary>
+<div class="kinh"><div class="kinh-head">Thi ca 31 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Vang sấm pháp, gióng lên hồi trống pháp</p>
+<p class="viet">Bủa mây từ, mưa sương ngọt nơi nơi</p>
+<p class="viet">Nhuận vô biên, làm "Long tượng" cho trời người</p>
+<p class="viet">Hạng ngũ tánh, tam thừa đều nhờ và tỉnh ngộ</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 32 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Vùng núi tuyết cỏ phì tươi tốt,</p>
+<p class="viet">Sữa bò thơm sản xuất vị đề hồ</p>
+<p class="viet">Rất hữu duyên với Phật pháp trên đời</p>
+<p class="viet">Được thọ dụng, vị đề hồ: chánh pháp</p>
+<p class="viet">Trong một tánh, bao hàm hết thảy tánh</p>
+<p class="viet">Một pháp nầy, chứa cả chất pháp kia</p>
+<p class="viet">Một vầng trăng, in bóng khắp sông hồ</p>
+<p class="viet">Trăng vô số, kỳ thực, một trăng duy nhất</p>
+<p class="viet">Pháp thân Phật tánh ta không khác</p>
+<p class="viet">Tánh của ta là Phật tánh, Như Lai.</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 33 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Đất một cõi cùng với đất hằng hà sa cõi</p>
+<p class="viet">Cõi nhất chân, không sắc cũng không tâm</p>
+<p class="viet">Cõi như nhau, không CỰU LẠC, TA BÀ</p>
+<p class="viet">Đất một cõi là đất hằng hà sa cõi</p>
+<p class="viet">Danh văn cú… vốn là danh ngôn giả đặt</p>
+<p class="viet">Linh giác ta nào có dính dáng chi!</p>
+<p class="viet">Khảy móng tay, tròn đủ tám vạn pháp môn tu</p>
+<p class="viet">Trong nháy mắt, dứt sạch A tăng kỳ nghiệp chướng</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 34 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Tâm TĨNH ĐỊNH, có an lành ngay tại chỗ</p>
+<p class="viet">Chê hay khen, không giận cũng không mừng</p>
+<p class="viet">Rỗng như hư không lồng lộng sáng trong</p>
+<p class="viet">Tìm rồi tự hiểu, không chỉ cho ai thấy được</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 35 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Bỏ không được, lấy lại càng không được,</p>
+<p class="viet">KHÔNG ĐƯỢC gì, là cái ĐƯỢC của kẻ chân tu</p>
+<p class="viet">Từ xa xưa, đã nhiều kiếp tôi thực hành</p>
+<p class="viet">Không ăn xổi, ở suông, nói ra lời dối mị !</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 36 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Khi im lặng, mấy kẻ biết: đó là đang nói</p>
+<p class="viet">Lúc nói nhiều, có ai hiểu: Chẳng nói gì !</p>
+<p class="viet">Đúng khi cần, sẽ nói mãi, nói tuôn thao</p>
+<p class="viet">Không trở ngại, không hề vơi cạn ý</p>
+<p class="viet">Có người hỏi: cho biết pháp môn tu chứng</p>
+<p class="viet">Xin thưa rằng: Ma ha bát nhã là Tông</p>
+<p class="viet">Việc làm ra, lúc như Thị lúc như Phi</p>
+<p class="viet">Khi như thuận, lúc như nghịch, trời còn khó biết !</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 37 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Dựng cờ pháp, lập ra tông chỉ</p>
+<p class="viet">Ý của Tào Khê, y lời Phật bảo ban</p>
+<p class="viet">Sự truyền đăng, ngài Ca Diếp đứng đầu</p>
+<p class="viet">Xét lịch đại, hai tám đời sử Tây Thiên ghi rõ</p>
+<p class="viet">Khi chánh Pháp truyền sang Đông Độ</p>
+<p class="viet">Bồ đề Đạt Ma sơ tổ tông Thiền</p>
+<p class="viet">Truyền sáu đời y bát để làm tin</p>
+<p class="viet">Người đắc đạo đời sau không đếm hết</p>
+</div></div>
+<div class="kinh"><div class="kinh-head">Thi ca 38 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
+<p class="viet">Chân không thực, lấy chân đâu để lập?</p>
+<p class="viet">Vọng không CHÂN, tìm vọng ở nơi nao?</p>
+<p class="viet">Có và KHÔNG, xóa sạch chớ để lòng</p>
+<p class="viet">Có không thật, KHÔNG không hoàn toàn rỗng</p>
+<p class="viet">Mười sáu món, gọi là KHÔNG, không dính dáng</p>
+<p class="viet">Chư Như Lai cùng chứng thể tịch nhiên nầy</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->
@@ -91,5 +240,4 @@ Chứng Đạo Ca dùng ngôn ngữ thơ để diễn tả kinh nghiệm chứng
 ## Nguồn tham khảo
 
 - Hán: Vĩnh Gia Chứng Đạo Ca (永嘉證道歌), T48 no. 2014, bản CBETA.
-- Việt: Vĩnh Gia Chứng Đạo Ca. (trích một phần).
-- Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+- Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch (thi ca 31–38).
