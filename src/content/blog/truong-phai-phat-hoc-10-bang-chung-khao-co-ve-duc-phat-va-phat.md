@@ -100,6 +100,10 @@ Gộp lại, các hiện vật này vẽ nên một bức tranh khá chắc ở 
 
 Và vài điểm vẫn chưa ngã ngũ: vị trí Ca-tì-la-vệ, cách đọc chính xác văn khắc Piprahwa, và tính chất Phật giáo của lớp gỗ dưới đền Maya Devi.
 
+![Đền và tháp Đại Niết Bàn ở Câu-thi-na (Kushinagar).](/images/posts/truong-phai/bs-c/minhvan-kushinagar.jpg)
+
+*Hình 6: Đền và tháp Đại Niết Bàn ở Câu-thi-na (Kushinagar), nơi đức Phật thuyết pháp lần cuối và nhập Niết Bàn. Ảnh: Cư sĩ Minh Vân, 27/9/2022.*
+
 Gregory Schopen từng nhắc giới Phật học rằng bia ký và hiện vật đôi khi nói về đời sống Phật giáo thật hơn là kinh điển [15]. Nhưng điều ngược lại cũng đúng. Đá không biết nói; người đọc đá thì có định kiến. Ba lần phát hiện lớn ở Lumbini và Piprahwa đều kèm theo tranh cãi, và mỗi tranh cãi đều xoay quanh cùng một câu hỏi: ta đang thấy bằng chứng, hay đang thấy điều mình muốn thấy?
 
 ## Kỳ sau

@@ -109,9 +109,9 @@ Ba câu, ba loại khẳng định. Câu đầu là đánh giá của số đôn
 
 Và có lẽ bài học lớn nhất từ chuyện niên đại là thế này: những con số trông chắc chắn nhất trong sách giáo khoa, như 563-483 TCN, đôi khi chỉ là "giả thuyết làm việc" mà ai đó đã quên ghi chú.
 
-## Khép lại loạt bài
+## Kỳ sau
 
-Đây là kỳ cuối của loạt bài "Các trường phái nghiên cứu Phật học". Từ sơ đồ ba trường phái của Conze đến những cuộn thủ bản Gandhāra và cuộc tranh luận niên đại, điều đọng lại có lẽ là một thói quen: hỏi ai đã nói, dựa trên nguồn nào, và còn điều gì chưa biết.
+Từ sơ đồ ba trường phái của Conze đến những cuộn thủ bản Gandhāra và cuộc tranh luận niên đại, điều đọng lại có lẽ là một thói quen: hỏi ai đã nói, dựa trên nguồn nào, và còn điều gì chưa biết. Loạt bài "Các trường phái nghiên cứu Phật học" chưa dừng ở đây. Mọi phép tính niên đại trong kỳ này đều neo vào vua A-dục, nên kỳ tiếp theo sẽ đi thẳng vào nguồn: [Kỳ 13, "Hệ thống bia ký của vua A-dục: các sắc dụ khắc trên đá và trên trụ"](/blog/truong-phai-phat-hoc-13-he-thong-bia-ky-cua-vua-a-duc/), mở đầu nhóm bài về khảo cổ học Phật giáo.
 
 ## Tài liệu tham khảo
 

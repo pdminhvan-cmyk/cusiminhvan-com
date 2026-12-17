@@ -32,19 +32,19 @@ Stefan Karpik, người bênh vực khả năng đức Phật thật sự dạy 
 
 ## Bằng chứng từ bia ký A-dục
 
-Công cụ quan trọng nhất là bia ký vua A-dục (thế kỷ III TCN). Cùng một bộ chỉ dụ được khắc ở nhiều nơi trên đế quốc, mỗi nơi lại dùng phương ngữ địa phương ít nhiều. Nhờ đó, các nhà ngôn ngữ học có một bản đồ phương ngữ Trung Ấn sớm, hiếm có trong lịch sử ngôn ngữ cổ [4].
+Công cụ quan trọng nhất là bia ký vua A-dục (thế kỷ III TCN). Cùng một bộ chỉ dụ được khắc ở nhiều nơi trên đế quốc, mỗi nơi lại dùng phương ngữ địa phương ít nhiều. Nhờ đó, các nhà ngôn ngữ học có một bản đồ phương ngữ Trung Ấn sớm, hiếm có trong lịch sử ngôn ngữ cổ [3].
 
-Tiếng miền đông (gọi chung là Māgadhī), như trong các bia ở vùng sông Hằng, có ba nét nổi bật: dùng *l* thay cho *r* (*lājā* thay vì *rājā*, "vua"), dùng *ś* thay *s*, và danh từ giống đực số ít chủ cách tận cùng bằng *-e* thay vì *-o*. Pāli thì giữ *r*, dùng *s*, và chủ cách tận cùng *-o*: *rājā*, *dhammo* [5][7][8]. Về những điểm cơ bản này, Pāli gần với bia ký Girnar ở Gujarat, miền tây Ấn Độ, hơn là với Māgadhī.
+Tiếng miền đông (gọi chung là Māgadhī), như trong các bia ở vùng sông Hằng, có ba nét nổi bật: dùng *l* thay cho *r* (*lājā* thay vì *rājā*, "vua"), dùng *ś* thay *s*, và danh từ giống đực số ít chủ cách tận cùng bằng *-e* thay vì *-o*. Pāli thì giữ *r*, dùng *s*, và chủ cách tận cùng *-o*: *rājā*, *dhammo* [4][6][7]. Về những điểm cơ bản này, Pāli gần với bia ký Girnar ở Gujarat, miền tây Ấn Độ, hơn là với Māgadhī.
 
 ![Bia ký A-dục trên tảng đá dưới chân đồi Girnar, gần Junagadh, Gujarat, ảnh của D. H. Sykes năm 1869.](/images/posts/truong-phai/bs-b/02-girnar-sykes-1869.jpg)
 
 *Hình 2: Bia ký A-dục trên tảng đá dưới chân đồi Girnar, gần Junagadh, Gujarat, ảnh của D. H. Sykes năm 1869. Ngôn ngữ của bia này thường được so sánh với Pāli. Nguồn: D. H. Sykes, phạm vi công cộng (Wikimedia Commons), https://commons.wikimedia.org/wiki/File:Ashoka_Inscription_on_rock_at_the_foot_of_Girnar_Hill,_near_Junagadh,_photo_by_D._H._Sykes,1869.jpg*
 
-Phát hiện này dẫn đến hàng loạt giả thuyết từ thế kỷ XIX. Westergaard và E. Kuhn đặt quê của Pāli ở Ujjayinī (Ujjain) miền tây; Hermann Oldenberg từng nghĩ đến Kalinga; R. O. Franke, sau khi so sánh với bia ký, cũng nghiêng về một vùng phía tây. Wilhelm Geiger đã điểm lại các giả thuyết này trong phần mở đầu cuốn *Pāli Literatur und Sprache* [8][6]. Theo Thomas Oberlies, Pāli khác Sanskrit không phải chủ yếu ở thời điểm ra đời mà ở nền phương ngữ, và nó không phải là hậu duệ trực tiếp của Sanskrit Vệ-đà [7].
+Phát hiện này dẫn đến hàng loạt giả thuyết từ thế kỷ XIX. Westergaard và E. Kuhn đặt quê của Pāli ở Ujjayinī (Ujjain) miền tây; Hermann Oldenberg từng nghĩ đến Kalinga; R. O. Franke, sau khi so sánh với bia ký, cũng nghiêng về một vùng phía tây. Wilhelm Geiger đã điểm lại các giả thuyết này trong phần mở đầu cuốn *Pāli Literatur und Sprache* [7][5]. Theo Thomas Oberlies, Pāli khác Sanskrit không phải chủ yếu ở thời điểm ra đời mà ở nền phương ngữ, và nó không phải là hậu duệ trực tiếp của Sanskrit Vệ-đà [6].
 
 ## Wilhelm Geiger: bênh vực truyền thống
 
-Năm 1916, Wilhelm Geiger (1856-1943) xuất bản *Pāli Literatur und Sprache*, cuốn ngữ pháp tham khảo kinh điển trong nhiều thập niên. Geiger thừa nhận Pāli không phải Māgadhī thuần túy như ta thấy trong bia ký. Nhưng ông vẫn bảo vệ cốt lõi của truyền thống: Pāli là một dạng *lingua franca* (ngôn ngữ giao tiếp chung) dựa trên Māgadhī, thứ tiếng mà đức Phật đã dùng để thuyết giảng; nó mang thêm yếu tố của các phương ngữ khác vì cộng đồng tăng già lan rộng [8].
+Năm 1916, Wilhelm Geiger (1856-1943) xuất bản *Pāli Literatur und Sprache*, cuốn ngữ pháp tham khảo kinh điển trong nhiều thập niên. Geiger thừa nhận Pāli không phải Māgadhī thuần túy như ta thấy trong bia ký. Nhưng ông vẫn bảo vệ cốt lõi của truyền thống: Pāli là một dạng *lingua franca* (ngôn ngữ giao tiếp chung) dựa trên Māgadhī, thứ tiếng mà đức Phật đã dùng để thuyết giảng; nó mang thêm yếu tố của các phương ngữ khác vì cộng đồng tăng già lan rộng [7].
 
 ![Mộ của Wilhelm Geiger tại nghĩa trang Feuerbach, Stuttgart.](/images/posts/truong-phai/bs-b/04-mo-geiger.jpg)
 
@@ -54,23 +54,23 @@ Lập trường của Geiger có thể xem là một thỏa hiệp khôn ngoan. 
 
 ## Heinrich Lüders: "Nguyên điển" miền đông
 
-Heinrich Lüders (1869-1943) đi theo hướng khác. Công trình chính của ông về vấn đề này chỉ được xuất bản sau khi ông mất, do Ernst Waldschmidt biên tập: *Beobachtungen über die Sprache des buddhistischen Urkanons* (Nhận xét về ngôn ngữ của nguyên điển Phật giáo, 1954) [9].
+Heinrich Lüders (1869-1943) đi theo hướng khác. Công trình chính của ông về vấn đề này chỉ được xuất bản sau khi ông mất, do Ernst Waldschmidt biên tập: *Beobachtungen über die Sprache des buddhistischen Urkanons* (Nhận xét về ngôn ngữ của nguyên điển Phật giáo, 1954) [8].
 
-Lüders đi tìm những "vết nứt" trong văn bản Pāli: những chỗ một từ bị hiểu sai, một hình thái ngữ pháp lạ, chỉ có thể giải thích được nếu giả định rằng câu ấy ban đầu được viết hay đọc bằng một phương ngữ miền đông. Ví dụ, những chủ cách tận cùng bằng *-e* thỉnh thoảng còn sót trong Pāli, những "Māgadhism" như giới nghiên cứu gọi. Từ đó, ông giả định có một "nguyên điển" (*Urkanon*) bằng một dạng tiếng Ardhamāgadhī cổ, sau đó được chuyển sang các phương ngữ khác, trong đó có Pāli [9][10].
+Lüders đi tìm những "vết nứt" trong văn bản Pāli: những chỗ một từ bị hiểu sai, một hình thái ngữ pháp lạ, chỉ có thể giải thích được nếu giả định rằng câu ấy ban đầu được viết hay đọc bằng một phương ngữ miền đông. Ví dụ, những chủ cách tận cùng bằng *-e* thỉnh thoảng còn sót trong Pāli, những "Māgadhism" như giới nghiên cứu gọi. Từ đó, ông giả định có một "nguyên điển" (*Urkanon*) bằng một dạng tiếng Ardhamāgadhī cổ, sau đó được chuyển sang các phương ngữ khác, trong đó có Pāli [8][9].
 
-Giả thuyết Urkanon của Lüders có ảnh hưởng lớn nhưng **không được chấp nhận trọn vẹn**. Nhiều người đồng ý với nhận xét về các dấu vết miền đông, nhưng nghi ngờ việc từng có một bộ kinh điển thống nhất, cố định bằng một ngôn ngữ duy nhất [10][11].
+Giả thuyết Urkanon của Lüders có ảnh hưởng lớn nhưng **không được chấp nhận trọn vẹn**. Nhiều người đồng ý với nhận xét về các dấu vết miền đông, nhưng nghi ngờ việc từng có một bộ kinh điển thống nhất, cố định bằng một ngôn ngữ duy nhất [9][10].
 
 ## K. R. Norman: Pāli là một "bản dịch"
 
-K. R. Norman (1925-2020), giảng dạy tại Cambridge và nhiều năm là chủ tịch Hội Văn bản Pāli, đã dành phần lớn sự nghiệp cho ngữ văn học Trung Ấn. Trong nhiều bài viết, ông lập luận rằng tạng Pāli mang dấu vết của nhiều tầng phương ngữ chồng lên nhau. Các bài kinh có lẽ đã được truyền miệng bằng nhiều phương ngữ, rồi dần được "chuyển dịch" sang một dạng ngôn ngữ thống nhất hơn, và các Māgadhism là dấu vết của giai đoạn trước [10][11].
+K. R. Norman (1925-2020), giảng dạy tại Cambridge và nhiều năm là chủ tịch Hội Văn bản Pāli, đã dành phần lớn sự nghiệp cho ngữ văn học Trung Ấn. Trong nhiều bài viết, ông lập luận rằng tạng Pāli mang dấu vết của nhiều tầng phương ngữ chồng lên nhau. Các bài kinh có lẽ đã được truyền miệng bằng nhiều phương ngữ, rồi dần được "chuyển dịch" sang một dạng ngôn ngữ thống nhất hơn, và các Māgadhism là dấu vết của giai đoạn trước [9][10].
 
-Với Norman, câu hỏi "đức Phật nói tiếng gì" có lẽ không có câu trả lời đơn giản. Một người du hành thuyết giảng khắp lưu vực sông Hằng có thể đã điều chỉnh cách nói của mình theo người nghe [11]. Cách nhìn này gắn với một đoạn nổi tiếng trong Luật tạng (Cullavagga V.33), nơi đức Phật cho phép học lời dạy *sakāya niruttiyā*. Cụm từ này được hiểu theo hai cách: "bằng ngôn ngữ của chính [đức Phật]" (cách hiểu của Buddhaghosa) hoặc "bằng phương ngữ của chính mỗi người" (cách hiểu của nhiều học giả phương Tây). John Brough đã viết hẳn một bài về cụm từ này, và tranh luận chưa ngã ngũ [12].
+Với Norman, câu hỏi "đức Phật nói tiếng gì" có lẽ không có câu trả lời đơn giản. Một người du hành thuyết giảng khắp lưu vực sông Hằng có thể đã điều chỉnh cách nói của mình theo người nghe [10]. Cách nhìn này gắn với một đoạn nổi tiếng trong Luật tạng (Cullavagga V.33), nơi đức Phật cho phép học lời dạy *sakāya niruttiyā*. Cụm từ này được hiểu theo hai cách: "bằng ngôn ngữ của chính [đức Phật]" (cách hiểu của Buddhaghosa) hoặc "bằng phương ngữ của chính mỗi người" (cách hiểu của nhiều học giả phương Tây). John Brough đã viết hẳn một bài về cụm từ này, và tranh luận chưa ngã ngũ [11].
 
-Một nhánh khác của câu chuyện nằm ở phía Sanskrit. Nhiều kinh văn Bắc truyền được viết bằng thứ tiếng mà Franklin Edgerton gọi là "Sanskrit Hỗn chủng Phật giáo" (*Buddhist Hybrid Sanskrit*): một dạng Trung Ấn được Sanskrit hóa dần, còn giữ nhiều hình thái phương ngữ [17]. Hiện tượng này cho thấy quá trình "chuyển ngữ" mà Norman mô tả không chỉ xảy ra với Pāli. Ở nhiều nơi, theo nhiều cách, lời dạy đã đi từ phương ngữ truyền khẩu sang một ngôn ngữ văn học có uy tín hơn.
+Một nhánh khác của câu chuyện nằm ở phía Sanskrit. Nhiều kinh văn Bắc truyền được viết bằng thứ tiếng mà Franklin Edgerton gọi là "Sanskrit Hỗn chủng Phật giáo" (*Buddhist Hybrid Sanskrit*): một dạng Trung Ấn được Sanskrit hóa dần, còn giữ nhiều hình thái phương ngữ [16]. Hiện tượng này cho thấy quá trình "chuyển ngữ" mà Norman mô tả không chỉ xảy ra với Pāli. Ở nhiều nơi, theo nhiều cách, lời dạy đã đi từ phương ngữ truyền khẩu sang một ngôn ngữ văn học có uy tín hơn.
 
 ## Oskar von Hinüber: một ngôn ngữ được chuẩn hóa
 
-Oskar von Hinüber (Đại học Freiburg) đưa ra cách nhìn được nhiều người theo hiện nay. Pāli, theo ông, là một ngôn ngữ văn học mang tính "nhân tạo" (*Kunstsprache*): nó không phải tiếng mẹ đẻ của bất kỳ cộng đồng nào, mà là kết quả của quá trình biên tập và chuẩn hóa kéo dài, với nền tảng nghiêng về phía tây và những lớp pha trộn từ nhiều nguồn [13][14]. Cuốn *A Handbook of Pāli Literature* (1996) của ông là tài liệu tham khảo chuẩn cho lịch sử văn bản Pāli [14].
+Oskar von Hinüber (Đại học Freiburg) đưa ra cách nhìn được nhiều người theo hiện nay. Pāli, theo ông, là một ngôn ngữ văn học mang tính "nhân tạo" (*Kunstsprache*): nó không phải tiếng mẹ đẻ của bất kỳ cộng đồng nào, mà là kết quả của quá trình biên tập và chuẩn hóa kéo dài, với nền tảng nghiêng về phía tây và những lớp pha trộn từ nhiều nguồn [12][13]. Cuốn *A Handbook of Pāli Literature* (1996) của ông là tài liệu tham khảo chuẩn cho lịch sử văn bản Pāli [13].
 
 Nếu đúng như vậy, câu hỏi "Pāli có phải tiếng của đức Phật không" trở nên lệch hướng. Pāli là ngôn ngữ của một truyền thống văn bản, không phải tiếng nói thường ngày của một vùng đất.
 
@@ -78,21 +78,21 @@ Nếu đúng như vậy, câu hỏi "Pāli có phải tiếng của đức Phậ
 
 Trong khi tranh luận Māgadhī và miền tây chủ yếu dựa trên bia ký và chính văn bản Pāli, ba thập niên qua đã thêm một nguồn chứng cứ mới: thủ bản Phật giáo bằng tiếng Gāndhārī, phương ngữ miền tây bắc.
 
-Trước đó, chỉ có bản *Dharmapada* Gāndhārī tìm thấy gần Khotan cuối thế kỷ XIX, được John Brough biên tập năm 1962 [15]. Từ năm 1994, các bộ sưu tập ở Thư viện Anh và nhiều nơi khác đã mang lại hàng chục văn bản mới, phần lớn có niên đại thế kỷ I-II CN [16].
+Trước đó, chỉ có bản *Dharmapada* Gāndhārī tìm thấy gần Khotan cuối thế kỷ XIX, được John Brough biên tập năm 1962 [14]. Từ năm 1994, các bộ sưu tập ở Thư viện Anh và nhiều nơi khác đã mang lại hàng chục văn bản mới, phần lớn có niên đại thế kỷ I-II CN [15].
 
 ![Một mảnh trong bộ cuộn vỏ bạch dương Gandhāra (thế kỷ I), Thư viện Anh, Or. 14915.](/images/posts/truong-phai/bs-b/03-cuon-gandhara-bl.jpg)
 
 *Hình 4: Một mảnh trong bộ cuộn vỏ bạch dương Gandhāra (thế kỷ I), Thư viện Anh, ký hiệu Or. 14915. Nguồn: British Library, CC0 (Wikimedia Commons), https://commons.wikimedia.org/wiki/File:Fragmentary_Buddhist_text_-_Gandhara_birchbark_scrolls_(1st_C),_part_31_-_BL_Or._14915.jpg*
 
-So sánh Gāndhārī với Pāli cho thấy hai điều. Thứ nhất, cùng một bài kinh, bài kệ đã được truyền song song bằng những phương ngữ rất khác nhau, mỗi bản điều chỉnh âm và hình thái theo địa phương [16]. Thứ hai, chưa thấy dấu hiệu nào cho thấy có một ngôn ngữ kinh điển "chuẩn" duy nhất được mọi cộng đồng Phật giáo sơ kỳ cùng dùng. Điều này có vẻ ủng hộ hình dung của Norman và von Hinüber hơn là một "nguyên điển" cố định kiểu Lüders, dù chưa thể coi là bác bỏ hoàn toàn Lüders.
+So sánh Gāndhārī với Pāli cho thấy hai điều. Thứ nhất, cùng một bài kinh, bài kệ đã được truyền song song bằng những phương ngữ rất khác nhau, mỗi bản điều chỉnh âm và hình thái theo địa phương [15]. Thứ hai, chưa thấy dấu hiệu nào cho thấy có một ngôn ngữ kinh điển "chuẩn" duy nhất được mọi cộng đồng Phật giáo sơ kỳ cùng dùng. Điều này có vẻ ủng hộ hình dung của Norman và von Hinüber hơn là một "nguyên điển" cố định kiểu Lüders, dù chưa thể coi là bác bỏ hoàn toàn Lüders.
 
 ## Vậy ta nên nghĩ thế nào?
 
 Tôi tóm tắt như sau, phân biệt rõ đâu là đồng thuận và đâu là tranh luận:
 
-- **Khá chắc chắn:** Pāli không đồng nhất với tiếng Māgadhī miền đông mà ta biết qua bia ký; về những đặc điểm cơ bản, nó gần các phương ngữ miền tây hơn [5][7][8].
-- **Được nhiều người chấp nhận:** Pāli có dấu vết của một giai đoạn truyền thừa bằng phương ngữ miền đông (các Māgadhism) [9][10].
-- **Còn tranh luận:** Đã từng có một "nguyên điển" bằng một ngôn ngữ duy nhất hay không; đức Phật nói một phương ngữ hay nhiều; Pāli "nhân tạo" đến đâu [9][11][13].
+- **Khá chắc chắn:** Pāli không đồng nhất với tiếng Māgadhī miền đông mà ta biết qua bia ký; về những đặc điểm cơ bản, nó gần các phương ngữ miền tây hơn [4][6][7].
+- **Được nhiều người chấp nhận:** Pāli có dấu vết của một giai đoạn truyền thừa bằng phương ngữ miền đông (các Māgadhism) [8][9].
+- **Còn tranh luận:** Đã từng có một "nguyên điển" bằng một ngôn ngữ duy nhất hay không; đức Phật nói một phương ngữ hay nhiều; Pāli "nhân tạo" đến đâu [8][10][12].
 
 Điều đó có làm giảm giá trị của tạng Pāli không? Tôi nghĩ là không. Tạng Pāli vẫn là bộ kinh điển Phật giáo hoàn chỉnh nhất còn tồn tại bằng một ngôn ngữ Ấn Độ. Chỉ là ta nên đọc nó như một dòng sông đã chảy qua nhiều vùng đất, thay vì một chiếc bình kín chứa nguyên văn lời Phật.
 
@@ -104,18 +104,17 @@ Bia ký A-dục là chứng cứ then chốt cho câu chuyện ngôn ngữ, như
 
 1. Stefan Karpik, "The Buddha Taught in Pali: A Working Hypothesis", *Journal of the Oxford Centre for Buddhist Studies* 16 (2019). http://jocbs.org/index.php/jocbs/article/view/191
 2. K. R. Norman, *Pāli Literature, Including the Canonical Literature in Prakrit and Sanskrit of All the Hīnayāna Schools of Buddhism*, Wiesbaden: Otto Harrassowitz, 1983 (A History of Indian Literature VII.2).
-3. (Không dùng: nguồn Wikipedia ở bản nháp đã được thay bằng Geiger [8].)
-4. E. Hultzsch, *Inscriptions of Asoka* (Corpus Inscriptionum Indicarum, vol. I), Oxford: Clarendon Press, 1925. https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch
-5. Rupert Gethin, *Sayings of the Buddha: New Translations from the Pali Nikāyas*, Oxford: Oxford University Press, 2008, tr. xxiv. https://books.google.com/books?id=AvogpRk9-5wC
-6. Akira Hirakawa, *A History of Indian Buddhism: From Śākyamuni to Early Mahāyāna*, dịch Paul Groner, Honolulu: University of Hawaiʻi Press, 1990, tr. 119.
-7. Thomas Oberlies, *Pāli: A Grammar of the Language of the Theravāda Tipiṭaka*, Berlin: Walter de Gruyter, 2001, tr. 6.
-8. Wilhelm Geiger, *Pāli Literatur und Sprache*, Strassburg: Trübner, 1916; bản Anh *Pāli Literature and Language*, dịch Batakrishna Ghosh, Calcutta: University of Calcutta, 1943. https://archive.org/details/in.ernet.dli.2015.183727
-9. Heinrich Lüders, *Beobachtungen über die Sprache des buddhistischen Urkanons*, Ernst Waldschmidt biên tập, Berlin: Akademie-Verlag, 1954. https://archive.org/details/luders-1954-beobachtungen-uber-die-sprache-des-buddhistischen-urkanons
-10. K. R. Norman, "The Language in which the Buddha Taught", trong H. Bechert (chủ biên), *The Language of the Earliest Buddhist Tradition*, Göttingen: Vandenhoeck & Ruprecht, 1980; in lại trong *Collected Papers* II, Oxford: Pali Text Society, 1991.
-11. K. R. Norman, *A Philological Approach to Buddhism* (Bukkyō Dendō Kyōkai Lectures 1994), London: SOAS, 1997; bản sửa, Lancaster: Pali Text Society, 2006.
-12. John Brough, "Sakāya Niruttiyā: Cauld kale het", trong H. Bechert (chủ biên), *The Language of the Earliest Buddhist Tradition*, Göttingen: Vandenhoeck & Ruprecht, 1980.
-13. Oskar von Hinüber, *Das ältere Mittelindisch im Überblick*, Wien: Österreichische Akademie der Wissenschaften, 1986 (bản 2, 2001).
-14. Oskar von Hinüber, *A Handbook of Pāli Literature*, Berlin: Walter de Gruyter, 1996.
-15. John Brough, *The Gāndhārī Dharmapada*, London: Oxford University Press, 1962.
-16. University of Washington, "The Early Buddhist Manuscripts Project". https://asian.washington.edu/early-buddhist-manuscripts-project
-17. Franklin Edgerton, *Buddhist Hybrid Sanskrit Grammar and Dictionary*, 2 tập, New Haven: Yale University Press, 1953.
+3. E. Hultzsch, *Inscriptions of Asoka* (Corpus Inscriptionum Indicarum, vol. I), Oxford: Clarendon Press, 1925. https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch
+4. Rupert Gethin, *Sayings of the Buddha: New Translations from the Pali Nikāyas*, Oxford: Oxford University Press, 2008, tr. xxiv. https://books.google.com/books?id=AvogpRk9-5wC
+5. Akira Hirakawa, *A History of Indian Buddhism: From Śākyamuni to Early Mahāyāna*, dịch Paul Groner, Honolulu: University of Hawaiʻi Press, 1990, tr. 119.
+6. Thomas Oberlies, *Pāli: A Grammar of the Language of the Theravāda Tipiṭaka*, Berlin: Walter de Gruyter, 2001, tr. 6.
+7. Wilhelm Geiger, *Pāli Literatur und Sprache*, Strassburg: Trübner, 1916; bản Anh *Pāli Literature and Language*, dịch Batakrishna Ghosh, Calcutta: University of Calcutta, 1943. https://archive.org/details/in.ernet.dli.2015.183727
+8. Heinrich Lüders, *Beobachtungen über die Sprache des buddhistischen Urkanons*, Ernst Waldschmidt biên tập, Berlin: Akademie-Verlag, 1954. https://archive.org/details/luders-1954-beobachtungen-uber-die-sprache-des-buddhistischen-urkanons
+9. K. R. Norman, "The Language in which the Buddha Taught", trong H. Bechert (chủ biên), *The Language of the Earliest Buddhist Tradition*, Göttingen: Vandenhoeck & Ruprecht, 1980; in lại trong *Collected Papers* II, Oxford: Pali Text Society, 1991.
+10. K. R. Norman, *A Philological Approach to Buddhism* (Bukkyō Dendō Kyōkai Lectures 1994), London: SOAS, 1997; bản sửa, Lancaster: Pali Text Society, 2006.
+11. John Brough, "Sakāya Niruttiyā: Cauld kale het", trong H. Bechert (chủ biên), *The Language of the Earliest Buddhist Tradition*, Göttingen: Vandenhoeck & Ruprecht, 1980.
+12. Oskar von Hinüber, *Das ältere Mittelindisch im Überblick*, Wien: Österreichische Akademie der Wissenschaften, 1986 (bản 2, 2001).
+13. Oskar von Hinüber, *A Handbook of Pāli Literature*, Berlin: Walter de Gruyter, 1996.
+14. John Brough, *The Gāndhārī Dharmapada*, London: Oxford University Press, 1962.
+15. University of Washington, "The Early Buddhist Manuscripts Project". https://asian.washington.edu/early-buddhist-manuscripts-project
+16. Franklin Edgerton, *Buddhist Hybrid Sanskrit Grammar and Dictionary*, 2 tập, New Haven: Yale University Press, 1953.

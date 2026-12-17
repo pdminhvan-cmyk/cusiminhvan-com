@@ -96,7 +96,7 @@ Ba mươi năm qua, các bộ sưu tập Gandhāra đã dời mốc "bản kinh 
 
 ## Kỳ sau
 
-Mọi khoảng cách thời gian nhắc đến trong các kỳ vừa qua đều phụ thuộc vào một con số chưa ngã ngũ. Kỳ 12, cũng là kỳ cuối của loạt bài, "Đức Phật sống vào thời nào? Các quan điểm về niên đại đức Phật", sẽ giải thích các hệ niên đại dài, dài hiệu chỉnh, ngắn, và nơi học giới đang đứng hiện nay.
+Mọi khoảng cách thời gian nhắc đến trong các kỳ vừa qua đều phụ thuộc vào một con số chưa ngã ngũ. Kỳ 12, "Đức Phật sống vào thời nào? Các quan điểm về niên đại đức Phật", sẽ giải thích các hệ niên đại dài, dài hiệu chỉnh, ngắn, và nơi học giới đang đứng hiện nay.
 
 ## Tài liệu tham khảo
 
