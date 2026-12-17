@@ -22,84 +22,410 @@ index: false
 
 Bản Việt trích là của **Hòa thượng Thích Trí Quang**; dịch giả dùng chữ "tánh" cho chữ <span class="han">相</span> của bản Hán (biến kế chấp tánh, y tha khởi tánh...). Bài chỉ trích phần Chính Văn, không trích phần Lược Giải của dịch giả.
 
-## Ba tự tánh
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Ba tánh: biến kế chấp, y tha khởi, viên thành thật - T0676</div><div class="kinh-body">
-<p class="han">「謂諸法相略有三種，何等為三？一者、遍計所執相；二者、依他起相；三者、圓成實相。云何諸法遍計所執相？謂一切法名假安立自性差別，乃至為令隨起言說。云何諸法依他起相？謂一切法緣生自性，則此有故彼有，此生故彼生，謂無明緣行，乃至招集純大苦蘊。云何諸法圓成實相？謂一切法平等真如。於此真如，諸菩薩眾勇猛精進為因緣故，如理作意，無倒思惟為因緣故，乃能通達。於此通達，漸漸修集，乃至無上正等菩提方證圓滿。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vị chư pháp tương lược hữu tam chủng, hà đẳng vi tam? Nhất giả, biến kế sở chấp tương; nhị giả, y tha khởi tương; tam giả, viên thành thực tương. Vân hà chư pháp biến kế sở chấp tương? Vị nhất thiết pháp danh giả an lập tự tính sai biệt, nãi chí vi lệnh tùy khởi ngôn thuyết. Vân hà chư pháp y tha khởi tương? Vị nhất thiết pháp duyên sanh tự tính, tắc thử hữu cố bỉ hữu, thử sanh cố bỉ sanh, vị vô minh duyên hành, nãi chí chiêu tập thuần đại khổ uẩn. Vân hà chư pháp viên thành thực tương? Vị nhất thiết pháp bình đẳng chân như. Ư thử chân như, chư Bồ-tát chúng dũng mãnh tinh tiến vi nhân duyên cố, như lý tác ý, vô đảo tư duy vi nhân duyên cố, nãi năng thông đạt. Ư thử thông đạt, tiêm tiêm tu tập, nãi chí vô thướng chánh đẳng bồ-đề phương chứng viên mãn.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Quang), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Quang</div><div class="kinh-body">
 <p class="viet">Đức bản, tánh của các pháp đại lược có ba mặt: một là biến kế chấp tánh, hai là y tha khởi tánh, ba là viên thành thật tánh. Biến kế chấp tánh là thế nào, là tự tánh và sai biệt (60B) của các pháp, được giả thiết bởi danh từ, cho đến làm cho theo đó mà phát sinh ngôn ngữ. Y tha khởi tánh là thế nào, là đặc tính duyên sinh của các pháp, cái này có thì cái kia có, cái này sinh thì cái kia sinh, vô minh duyên sinh hành, cho đến tập hợp cả đống đau khổ thuần nhất và lớn lao. Viên thành thật tánh là thế nào, là chân như nhất quán của các pháp, chân như mà Bồ tát phải do các duyên tố tinh tiến dũng mãnh, tác ý đúng lý và tư duy không ngược mới thông đạt, bằng vào sự thông đạt này mà tuần tự tu tập, cho đến vô thượng chánh biến giác mới chứng ngộ viên mãn.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 693a15–a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_002" target="_blank" rel="noopener">CBETA T0676_002</a>) · Bản dịch HT. Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmmglc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đoạn này lược giải 3 tự tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
 
-Có thể hiểu gọn như sau:
+Đức Thế Tôn dạy Đức Bản: tánh của các pháp có ba mặt. Biến kế chấp tánh là tự tánh và sai biệt của các pháp do danh từ giả thiết; y tha khởi tánh là tính duyên sinh, cái này có thì cái kia có; viên thành thật tánh là chân như nhất quán của các pháp, Bồ-tát do tinh tiến, tác ý đúng lý mà thông đạt. Lược giải ghi đoạn này lược giải ba tự tánh.
 
-- **Biến kế chấp:** tên gọi và khái niệm ta gán lên sự vật rồi tin là có thật như vậy. Ví dụ: tin rằng có một "cái tôi" cố định đứng sau mọi cảm xúc.
-- **Y tha khởi:** các pháp sinh do duyên, "cái này có thì cái kia có", như mười hai nhân duyên. Đây là dòng biến đổi thật sự đang diễn ra.
-- **Viên thành thật:** chân như bình đẳng của các pháp, chỉ được thấy khi Bồ-tát tinh tấn, tác ý đúng, suy nghĩ không điên đảo.
+### Đoạn 2
 
-## Ví dụ người mắt có màng
-
-<div class="kinh"><div class="kinh-head">Ví dụ bịnh màng mắt - T0676</div><div class="kinh-body">
-<p class="han">「善男子！如眩瞖人眼中所有眩瞖過患，遍計所執相當知亦爾。如眩瞖人眩瞖眾相：或髮毛、輪、蜂蠅、巨勝，或復青、黃、赤、白等相差別現前；依他起相當知亦爾。如淨眼人遠離眼中眩瞖過患，即此淨眼本性所行無亂境界；圓成實相當知亦爾。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thiện nam tử! Như huyễn ế nhân nhãn trung sở hữu huyễn ế quá hoạn, biến kế sở chấp tương đương tri diệc nhĩ. Như huyễn ế nhân huyễn ế chúng tương: hoặc phát mao, luân, phong dăng, cự thắng, hoặc phục thanh, hoàng, xích, bạch đẳng tương sai biệt hiện tiền; y tha khởi tương đương tri diệc nhĩ. Như tịnh nhãn nhân viễn ly nhãn trung huyễn ế quá hoạn, tức thử tịnh nhãn bản tính sở hành vô loạn cảnh giới; viên thành thực tương đương tri diệc nhĩ.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
 <p class="viet">Đức bản, như người bị bịnh màng mắt, cái màng mắt ấy biến kế chấp tánh cũng vậy. Như người bị bịnh màng mắt thấy những ảo ảnh tóc lông ong ruồi lá diếp giây sắn hay xanh vàng đỏ trắng, những ảo tượng ấy y tha khởi tánh cũng vậy. Như người mắt đã trong sáng, hết hẳn màng mắt, bản tính con mắt trong sáng nhìn thấy cảnh vật không thác loạn, cảnh vật không thác loạn ấy viên thành thật tánh cũng vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 693a25–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_002" target="_blank" rel="noopener">CBETA T0676_002</a>) · Bản dịch HT. Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmmglc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-Màng mắt là cái chấp (biến kế); những đốm, sợi tóc, màu sắc hiện ra là các hiện tượng duyên sinh (y tha); con mắt sáng, hết màng, thấy cảnh không thác loạn là viên thành thật. Điểm hay của ví dụ: vấn đề không nằm ở thế giới mà ở **cách nhìn**.
-
-## Ví dụ viên ngọc nhuộm màu
-
-<div class="kinh"><div class="kinh-head">Ngọc trong suốt nhuộm màu, người lầm là ngọc quý khác - T0676</div><div class="kinh-body">
-<p class="han">「善男子！譬如清淨頗胝迦寶，若與青染色合，則似帝青、大青、末尼寶像；由邪執取帝青、大青、末尼寶故，惑亂有情。若與赤染色合，則似琥珀末尼寶像；由邪執取琥珀末尼寶故，惑亂有情。若與綠染色合，則似末羅羯多末尼寶像；由邪執取末羅羯多末尼寶故，惑亂有情。若與黃染色合，則似金像；由邪執取真金像故，惑亂有情。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thiện nam tử! Thí như thanh tịnh pha chi ca bảo, nhược dữ thanh nhiễm sắc cáp, tắc tự đế thanh, đại thanh, mạt ni bảo tượng; do tà chấp thủ đế thanh, đại thanh, mạt ni bảo cố, hoặc loạn hữu tình. Nhược dữ xích nhiễm sắc cáp, tắc tự hổ phách mạt ni bảo tượng; do tà chấp thủ hổ phách mạt ni bảo cố, hoặc loạn hữu tình. Nhược dữ lục nhiễm sắc cáp, tắc tự mạt la yết đa mạt ni bảo tượng; do tà chấp thủ mạt la yết đa mạt ni bảo cố, hoặc loạn hữu tình. Nhược dữ hoàng nhiễm sắc cáp, tắc tự kim tượng; do tà chấp thủ chân kim tượng cố, hoặc loạn hữu tình.</p>
-<p class="han">「如是，德本！如彼清淨頗胝迦上，所有染色相應；依他起相上，遍計所執相言說習氣，當知亦爾。如彼清淨頗胝迦上，所有帝青、大青、琥珀、末羅羯多、金等邪執；依他起相上遍計所執相執，當知亦爾。如彼清淨頗胝迦寶；依他起相，當知亦爾。如彼清淨頗胝迦上，所有帝青、大青、琥珀、末羅羯多、真金等相，於常常時，於恒恒時，無有真實、無自性性，即依他起相上，由遍計所執相，於常常時、於恒恒時，無有真實、無自性性；圓成實相，當知亦爾。</p>
 <p class="viet">Lại tựa như ngọc bạch châu trong suốt, nếu nhuộm màu xanh (61) thì thấy như ngọc đế thanh, do ngộ nhận là ngọc đế thanh mà làm cho người lầm lẫn thác loạn; nếu nhuộm màu đỏ thì thấy như ngọc hổ phách, do ngộ nhận là ngọc hổ phách mà làm cho người lầm lẫn thác loạn; nếu nhuộm màu lục thì thấy như ngọc sát sắc, do ngộ nhận là ngọc sát sắc mà làm cho người lầm lẫn thác loạn; nếu nhuộm màu vàng thì thấy như hoàng kim, do ngộ nhận là hoàng kim mà làm cho người lầm lẫn thác loạn. Tương tự nơi ngọc bạch châu trong suốt mà có màu sắc, nơi y tha khởi tánh mà có tập khí ngôn từ của biến kế chấp tánh thì cũng như vậy; tương tự nơi ngọc bạch châu trong suốt mà có những ngộ nhận đế thanh hổ phách sát sắc hoàng kim, nơi y tha khởi tánh mà có biến kế chấp tánh thì cũng như vậy; tương tự ngọc bạch châu trong suốt, y tha khởi tánh thì cũng như vậy; tương tự nơi ngọc bạch châu trong suốt, đế thanh hổ phách sát sắc hoàng kim luôn luôn và vĩnh viễn không thật có và không đặc tính, nơi y tha khởi tánh, cái viên thành thật tánh mà biến kế chấp tánh luôn luôn và vĩnh viễn không thật có và không đặc tính thì cũng như vậy (61B) .</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 693b02–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_002" target="_blank" rel="noopener">CBETA T0676_002</a>) · Bản dịch HT. Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmmglc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đoạn này nói về 3 tánh bằng 2 ví dụ. Tổng quan nghĩa lý ở kinh này cũng như ở các kinh luận khác, có thể nói 3 tánh như sau. A lại da mặt ẩn là chủng tử của các pháp, mặt hiện là hiện hành của các pháp, các pháp ấy là y tha khởi tánh. Ngộ nhận các pháp như vậy là ngã pháp, ngã pháp ấy là biến kế chấp tánh. Giác ngộ a lại da như vậy vẫn chân như, chân như ấy là viên thành thật tánh. Như ngọc trong hiện ra đủ màu là y tha, lầm màu ấy là thật là biến kế, biết ngọc vẫn trong là viên thành (nói cách khác theo chính văn, biết màu ấy không thật là viên thành).</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
 
-Viên ngọc trong là y tha khởi; màu nhuộm là thói quen ngôn ngữ, khái niệm; việc lầm tưởng đó là ngọc đế thanh, hổ phách, vàng thật là biến kế chấp. Khi thấy rõ những "ngọc quý" ấy chưa từng thật có, đó là viên thành thật.
+Đức Thế Tôn dùng hai ví dụ. Như người bệnh màng mắt: màng mắt là biến kế chấp, các ảo ảnh tóc lông, màu sắc là y tha khởi, mắt đã trong sáng thấy cảnh không thác loạn là viên thành thật. Như ngọc bạch châu trong suốt nhuộm màu thì bị lầm là ngọc xanh, hổ phách, hoàng kim; nơi y tha khởi có tập khí ngôn từ của biến kế chấp cũng như vậy. Lược giải nói về ba tánh qua hai ví dụ ấy.
 
-## Ba vô tự tánh
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Ba vô tánh: tướng vô tánh, sinh vô tánh, thắng nghĩa vô tánh - T0676</div><div class="kinh-body">
-<p class="han">「勝義生！當知我依三種無自性性密意，說言一切諸法皆無自性，所謂相無自性性、生無自性性、勝義無自性性。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thắng nghĩa sanh! Đương tri ngã y tam chủng vô tự tính tính mật ý, thuyết ngôn nhất thiết chư pháp giai vô tự tính, sở vị tương vô tự tính tính, sanh vô tự tính tính, thắng nghĩa vô tự tính tính.</p>
-<p class="han">「善男子！云何諸法相無自性性？謂諸法遍計所執相。何以故？此由假名安立為相，非由自相安立為相，是故說名相無自性性。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thiện nam tử! Vân hà chư pháp tương vô tự tính tính? Vị chư pháp biến kế sở chấp tương. Hà dĩ cố? Thử do giả danh an lập vi tương, phi do tự tương an lập vi tương, thị cố thuyết danh tương vô tự tính tính.</p>
-<p class="han">「云何諸法生無自性性？謂諸法依他起相。何以故？此由依他緣力故有，非自然有，是故說名生無自性性。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà chư pháp sanh vô tự tính tính? Vị chư pháp y tha khởi tương. Hà dĩ cố? Thử do y tha duyên lực cố hữu, phi tự nhiên hữu, thị cố thuyết danh sanh vô tự tính tính.</p>
-<p class="han">「云何諸法勝義無自性性？謂諸法由生無自性性故，說名無自性性；即緣生法，亦名勝義無自性性。何以故？於諸法中，若是清淨所緣境界，我顯示彼以為勝義無自性性，依他起相非是清淨所緣境界，是故亦說名為勝義無自性性。復有諸法圓成實相，亦名勝義無自性性。何以故？一切諸法法無我性名為勝義，亦得名為無自性性，是一切法勝義諦故，無自性性之所顯故。由此因緣，名為勝義無自性性。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà chư pháp thắng nghĩa vô tự tính tính? Vị chư pháp do sanh vô tự tính tính cố, thuyết danh vô tự tính tính; tức duyên sanh pháp, diệc danh thắng nghĩa vô tự tính tính. Hà dĩ cố? Ư chư pháp trung, nhược thị thanh tịnh sở duyên cảnh giới, ngã hiển thị bỉ dĩ vi thắng nghĩa vô tự tính tính, y tha khởi tương phi thị thanh tịnh sở duyên cảnh giới, thị cố diệc thuyết danh vi thắng nghĩa vô tự tính tính. Phục hữu chư pháp viên thành thực tương, diệc danh thắng nghĩa vô tự tính tính. Hà dĩ cố? Nhất thiết chư pháp pháp vô ngã tính danh vi thắng nghĩa, diệc đắc danh vi vô tự tính tính, thị nhất thiết pháp thắng nghĩa đế cố, vô tự tính tính chi sở hiển cố. Do thử nhân duyên, danh vi thắng nghĩa vô tự tính tính.</p>
-<p class="han">「善男子！譬如空花，相無自性性，當知亦爾。譬如幻像，生無自性性，當知亦爾；一分勝義無自性性，當知亦爾。譬如虛空，惟是眾色無性所顯，遍一切處；一分勝義無自性性，當知亦爾，法無我性之所顯故，遍一切故。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thiện nam tử! Thí như không hoa, tương vô tự tính tính, đương tri diệc nhĩ. Thí như huyễn tượng, sanh vô tự tính tính, đương tri diệc nhĩ; nhất phân thắng nghĩa vô tự tính tính, đương tri diệc nhĩ. Thí như hư không, duy thị chúng sắc vô tính sở hiển, biến nhất thiết xử; nhất phân thắng nghĩa vô tự tính tính, đương tri diệc nhĩ, pháp vô ngã tính chi sở hiển cố, biến nhất thiết cố.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Đức bản, biết do tướng và danh tương ứng làm duyên tố thì biết được biến kế chấp tánh; nơi y tha khởi tánh, biết cái chấp của biến kế chấp tánh làm duyên tố thì biết y tha khởi tánh; nơi y tha khởi tánh, biết không có cái chấp của biến kế chấp tánh làm duyên tố thì biết viên thành thật tánh.</p>
+<p class="viet">Lại nữa, nếu Bồ tát có thể nơi y tha khởi tánh của các pháp mà đúng như sự thật biết biến kế chấp tánh, thì thế là đúng như sự thật biết sự vô tướng của các pháp; nếu Bồ tát đúng như sự thật biết y tha khởi tánh, thì thế là đúng như sự thật biết sự tạp nhiễm của các pháp; nếu Bồ tát đúng như sự thật biết viên thành thật tánh, thì thế là đúng như sự thật biết sự thanh tịnh của các pháp. Bồ tát nếu nơi y tha khởi tánh mà đúng như sự thật nhận biết sự vô tướng thì có thể hủy diệt sự tạp nhiễm, nếu có thể hủy diệt sự tạp nhiễm thì có thể chứng đắc sự thanh tịnh.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đoạn này nói sự tu quán về 3 tự tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết tướng và danh tương ứng là biết biến kế chấp; nơi y tha khởi biết cái chấp ấy là biết y tha khởi, biết không có cái chấp ấy là biết viên thành thật. Biết đúng biến kế chấp là biết sự vô tướng, biết đúng y tha khởi là biết sự tạp nhiễm, biết đúng viên thành thật là biết sự thanh tịnh; biết vô tướng thì hủy diệt tạp nhiễm và chứng đắc thanh tịnh. Lược giải ghi đây là sự tu quán ba tự tánh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Đức bản, Bồ tát do đúng như sự thật mà biết biến kế chấp tánh, y tha khởi tánh và viên thành thật tánh, nên cũng đúng như sự thật mà nhận biết sự vô tướng, sự tạp nhiễm và sự thanh tịnh. Đúng như sự thật mà nhận biết sự vô tướng nên hủy diệt sự tạp nhiễm, hủy diệt sự tạp nhiễm nên chứng đắc sự thanh tịnh: ngang đây gọi là vị Bồ tát khéo biết tánh của các pháp, và cũng ngang đây Như lai qui định vị Bồ tát ấy là Bồ tát khéo biết tánh của các pháp.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đoạn này kết thúc bằng cách đáp 2 câu hỏi.</p>
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Lúc bấy giờ đức Thế tôn muốn nói lại ý nghĩa đã nói nên nói những lời chỉnh cú sau đây.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát biết đúng như thật ba tánh, nên biết vô tướng, tạp nhiễm, thanh tịnh, hủy tạp nhiễm mà chứng thanh tịnh; đến đây gọi là khéo biết tánh các pháp. Lược giải ghi đoạn này đáp hai câu hỏi ban đầu. Kế đó đức Thế Tôn nói lại bằng chỉnh cú.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Nếu không biết rõ</p>
+<p class="viet">về sự vô tướng</p>
+<p class="viet">thì sự tạp nhiễm</p>
+<p class="viet">không thể hủy diệt,</p>
+<p class="viet">nếu sự tạp nhiễm</p>
+<p class="viet">không thể hủy diệt</p>
+<p class="viet">thì sự thanh tịnh</p>
+<p class="viet">không thể chứng đắc (62) .</p>
+<p class="viet">Không hề quán sát</p>
+<p class="viet">lỗi lầm các hành,</p>
+<p class="viet">sự phóng dật này</p>
+<p class="viet">làm hại chúng sinh.</p>
+<p class="viet">Nên trong hai mặt</p>
+<p class="viet">trú pháp động pháp (62B)</p>
+<p class="viet">sự nhác làm cho</p>
+<p class="viet">đã không lại có (63) :</p>
+<p class="viet">mất hỏng đến thế</p>
+<p class="viet">thật đáng xót thương.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Kết thúc Đ1 nói tính cách có của các pháp.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Chỉnh cú dạy: không biết sự vô tướng thì không hủy được tạp nhiễm, không hủy tạp nhiễm thì không chứng thanh tịnh. Không quán lỗi lầm các hành là sự phóng dật làm hại chúng sinh; giữa niết-bàn thường trú và sinh tử biến động, sự lười biếng khiến mất niết-bàn mà lại có sinh tử, thật đáng xót thương. Lược giải ghi đây là kết thúc phần nói tính cách có của các pháp.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Mở Đầu Nói 3 Vô Tánh</p>
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Phẩm năm: Vô tánh (64)</p>
+<p class="viet">Lúc ấy đại bồ tát Thắng nghĩa sinh thưa Phật: Bạch đức Thế tôn, con từng một mình ở chỗ thanh vắng, tâm trí tầm tư như vầy, bằng nhiều mặt, đức Thế tôn đã nói đặc tính, phát sinh, tận diệt, vĩnh đoạn và biến tri của năm uẩn; như Ngài đã nói năm uẩn, thì Ngài đã nói mười hai xứ, mười hai duyên khởi và bốn thực cũng như vậy; bằng nhiều mặt, Ngài đã nói đặc tính, biến tri, vĩnh đoạn, tác chứng và tu tập của bốn đế; bằng nhiều mặt, Ngài đã nói đặc tính, chủng loại, đa dạng, vĩnh đoạn và biến tri của mười tám giới; bằng nhiều mặt, Ngài đã nói đặc tính, năng trị, sở trị, tu tập chưa sinh thì phát sinh, đã sinh thì kiên cố, bội phần tu tập cao lên và rộng ra của bốn niệm trú; như Ngài đã nói bốn niệm trú, thì Ngài đã nói bốn chính đoạn, bốn thần túc, năm căn, năm lực, bảy giác chi và tám thánh đạo cũng như vậy. Nhưng đức Thế tôn lại nói các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn. Bạch đức Thế tôn, con chưa hiểu rõ do mật ý nào mà Ngài nói như vậy? Con xin thỉnh vấn Ngài về nghĩa ấy; xin Ngài thương mà giải thích cho chúng con về mật ý mà Ngài nói các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn. Bấy giờ đức Thế tôn bảo đại bồ tát Thắng nghĩa sinh: Tốt lắm, Thắng nghĩa sinh, sự tầm tư của ông rất là đúng lý. Tốt lắm, Thắng nghĩa sinh, ông có thể hỏi Như lai cái thâm nghĩa như vậy. Vậy là ông muốn lợi ích yên vui cho vô lượng chúng sinh. Ông thương tưởng cả thế giới loài người, và tám bộ loại khác, muốn làm cho họ được lợi thật, được yên vui, nên phát ra câu hỏi vừa rồi. Ông hãy nghe kỹ. Như lai sẽ giải thích cho ông về mật ý mà Như lai đã nói rằng các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đổi từ ngữ mà nói thì chính 3 tự tánh được nói là 3 vô tánh, cho thấy Phật nói không thì cái không ấy là thế nào.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Mở sang Phẩm năm: Vô tánh. Đại Bồ-tát Thắng Nghĩa Sinh thưa đã từng tư duy: Thế Tôn đã nói nhiều mặt về năm uẩn, mười hai xứ, duyên khởi, bốn đế, mười tám giới, ba mươi bảy giác phần, nhưng cũng nói các pháp toàn không, không sinh không diệt, tự tánh niết-bàn, vậy mật ý là gì. Lược giải cho biết ba tự tánh nay được nói là ba vô tánh, cho thấy khi Phật nói không thì cái không ấy là thế nào.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Giải Thích 3 Vô Tánh</p>
+<p class="viet">Chính Văn.-</p>
 <p class="viet">Thắng nghĩa sinh, hãy nhận thức rằng Như lai căn cứ ba vô tánh sau đây mà mật ý nói các pháp toàn không, ấy là tướng vô tánh, sinh vô tánh, thắng nghĩa vô tánh. Tướng vô tánh là thế nào, là chính biến kế chấp tánh của các pháp, tại sao, vì tánh ấy do giả danh thiết lập chứ không phải do tự tướng thiết lập, nên gọi là tướng vô tánh. Sinh vô tánh là thế nào, là chính y tha khởi tánh của các pháp, tại sao, vì do cái khác là duyên tố mà có chứ không phải tự nhiên mà có, nên gọi là sinh vô tánh. Thắng nghĩa vô tánh là thế nào, là (một mặt), các pháp do sinh vô tánh mà nói là vô tánh, có nghĩa chính các pháp duyên sinh cũng gọi là thắng nghĩa vô tánh, tại sao, vì nơi các pháp, nếu là thanh tịnh sở duyên thì Như lai nói là thắng nghĩa vô tánh, mà y tha khởi tánh không phải thanh tịnh sở duyên nên cũng gọi là thắng nghĩa vô tánh. Thêm nữa, (mặt khác), viên thành thật tánh của các pháp cũng gọi là thắng nghĩa vô tánh, tại sao, tại pháp vô ngã của tất cả các pháp thì gọi là thắng nghĩa, thắng nghĩa này cũng gọi là vô tánh, vì nó mới là thắng nghĩa của các pháp và do vô tánh hiển lộ, nên (viên thành thật tánh) gọi là thắng nghĩa vô tánh (65) . Tương tự không hoa, tướng vô tánh cũng vậy. Tương tự ảo tượng (của ảo thuật), sinh vô tánh cũng vậy, thắng nghĩa vô tánh mặt thứ nhất cũng vậy. Tương tự hư không do sắc tướng vô tánh hiển lộ và phổ biến tất cả (66) , thắng nghĩa vô tánh mặt thứ hai cũng vậy, vì do pháp vô ngã hiển lộ và phổ biến tất cả. Như lai căn cứ ba vô tánh như vậy mà mật ý nói rằng các pháp toàn không.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 676, p. 694a13–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0676_002" target="_blank" rel="noopener">CBETA T0676_002</a>) · Bản dịch HT. Thích Trí Quang (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmmglc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Trọn đoạn E2 giải thích 3 vô tánh có đến 7 đoạn nhỏ. Trên đây là đoạn nhỏ thứ nhất, giải thích 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
 
-Phẩm năm đặt chữ "không" vào đúng chỗ:
+Như Lai căn cứ ba vô tánh mà mật ý nói các pháp toàn không. Tướng vô tánh là biến kế chấp, vì do giả danh thiết lập chứ không do tự tướng; sinh vô tánh là y tha khởi, vì do duyên khác mà có chứ không tự nhiên có; thắng nghĩa vô tánh là viên thành thật, chân như được hiển lộ bởi pháp vô ngã. Lược giải ghi đây là đoạn nhỏ thứ nhất trong bảy đoạn giải thích ba vô tánh.
 
-- **Tướng vô tánh** (ứng với biến kế chấp): không có tự tánh vì chỉ là giả danh, như hoa đốm giữa hư không.
-- **Sinh vô tánh** (ứng với y tha khởi): không có tự tánh vì do duyên mà có, không tự nhiên có, như ảo ảnh.
-- **Thắng nghĩa vô tánh** (ứng với viên thành thật): là tánh pháp vô ngã, như hư không, hiện ra nhờ không có các sắc, có mặt khắp nơi.
+### Đoạn 8
 
-Như vậy "không" không phải là "chẳng có gì". Kinh vẫn nói các pháp duyên sinh đang vận hành; cái bị phủ nhận là **tự tánh cố định** mà ta gán lên chúng.
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Thắng nghĩa sinh, ông nên biết Như lai căn cứ tướng vô tánh mà mật ý nói các pháp không sinh không diệt, bản lai vắng bặc, tự tánh niết bàn, vì sao, vì nếu tự tướng các pháp toàn không thì không sinh, không sinh thì không diệt, không sinh diệt thì bản lai vắng bặt, bản lai vắng bặt thì tự tánh niết bàn, trong đó không có chút gì gọi là có để còn phải làm cho nhập vào niết bàn, nên Như lai căn cứ tướng vô tánh mà mật ý nói các pháp không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn. Thế nhưng Như lai cũng căn cứ thắng nghĩa vô tánh được hiển lộ bởi pháp vô ngã mà mật ý nói các pháp không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn, vì sao, vì thắng nghĩa vô tánh do pháp vô ngã hiển lộ thì, luôn luôn và vĩnh viễn, pháp tánh các pháp là an trú, vô vi, không thích ứng với tất cả tạp nhiễm: luôn luôn và vĩnh viễn, pháp tánh các pháp là an trú nên vô vi, là vô vi nên không sinh diệt, là không thích ứng với tất cả tạp nhiễm nên bản lai vắng bặt, tự tánh niết bàn, thế nên Như lai căn cứ thắng nghĩa vô tánh do pháp vô ngã hiển lộ mà mật ý nói các pháp không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ hai, căn cứ 3 vô tánh mà giải thích câu nói các pháp toàn không, không sinh diệt, bản lai niết bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đặt cạnh SN 22.95: trò ảo thuật ở ngã tư
+Căn cứ tướng vô tánh mà nói các pháp không sinh không diệt: tự tướng đã không thì không sinh, không sinh thì không diệt, nên bản lai vắng bặt, tự tánh niết-bàn. Căn cứ thắng nghĩa vô tánh do pháp vô ngã hiển lộ cũng nói như vậy, vì chân như thường trú, vô vi. Lược giải ghi đây là đoạn nhỏ thứ hai.
 
-Hình ảnh ảo thuật và sự trống rỗng cũng có trong Tương Ưng Nikāya, ở bài kinh Bọt Nước:
+### Đoạn 9
 
-<div class="kinh"><div class="kinh-head">Thức như trò ảo thuật, quán kỹ thì trống rỗng - SN22.95 6.1–6.1</div><div class="kinh-body">
-<p class="pali">Seyyathāpi, bhikkhave, māyākāro vā māyākārantevāsī vā catumahāpathe māyaṁ vidaṁseyya. Tamenaṁ cakkhumā puriso passeyya nijjhāyeyya yoniso upaparikkheyya. Tassa taṁ passato nijjhāyato yoniso upaparikkhato rittakaññeva khāyeyya, tucchakaññeva khāyeyya, asārakaññeva khāyeyya. Kiñhi siyā, bhikkhave, māyāya sāro?</p>
-<p class="viet">Ví như, này các Tỷ-kheo, một ảo thuật sư hay đệ tử một ảo thuật sư, tại ngã tư đường bày trò ảo thuật. Một người có mắt nhìn chuyên chú, như lý quán sát trò ảo thuật ấy. Do người ấy nhìn chuyên chú, như lý quán sát, ảo thuật ấy hiện rõ ra là trống không, hiện rõ ra là trống rỗng, hiện rõ ra là không có lõi cứng. Làm sao, này các Tỷ-kheo, lại có lõi cứng trong ảo thuật được?</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.95/pli/ms" target="_blank" rel="noopener">sn22.95:6.1–6.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.95/vi/minh_chau" target="_blank" rel="noopener">sn22.95/vi/minh_chau</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Thắng nghĩa sinh, nhưng không phải vì trong chúng sinh giới có những kẻ nhìn riêng biến kế chấp cho là tự tánh, cũng không phải vì những kẻ ấy nhìn riêng y tha khởi hay viên thành thật cho là tự tánh cả, mà Như lai thiết lập ba vô tánh. Như lai thiết lập ba vô tánh là vì những kẻ nơi y tha khởi tánh và viên thành thật tánh mà tăng thêm biến kế chấp tánh. Những kẻ ấy, do biến kế chấp tánh (quá khứ) nên (hiện tại) nơi y tha khởi tánh và viên thành thật tánh mà nổi lên ngôn ngữ; như ngôn ngữ nổi lên thế nào thì cũng như thế ấy (67) mà ngôn ngữ huân tập vào tâm, ngôn ngữ phát sinh ra biết, ngôn ngữ liên tục trong tâm (67B) , nên nơi y tha khởi tánh và viên thành thật tánh mà tăng thêm biến kế chấp tánh (68) . Vì, như biến kế chấp tánh thế nào thì cũng như thế ấy (68B) , nơi y tha khởi tánh và viên thành thật tánh mà tăng thêm biến kế chấp tánh, nên phát sinh y tha khởi tánh trong tương lai, nghĩa là bị hoặc tạp nhiễm, bị nghiệp tạp nhiễm, bị sinh tạp nhiễm, nên trong phạm vi sinh tử, (những kẻ ấy) mãi hoài dong ruổi, trôi lăn, không hề ngừng nghỉ, chịu mọi khổ não trong nại lạc ca (69) , trong bàng sinh, trong ngạ quỉ, trong chư thiên, trong tu la, trong nhân loại.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ ba, nói tại sao lập ra 3 vô tánh (hay nói vì người nào mà lập ra 3 vô tánh).</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
 
-So sánh:
+Như Lai lập ba vô tánh không phải vì có người coi riêng một tánh là tự tánh, mà vì người nơi y tha khởi và viên thành thật lại tăng thêm biến kế chấp. Do ngôn ngữ huân tập vào tâm, họ chấp trước, tạo nghiệp phiền não, trôi lăn sinh tử trong các đường. Lược giải ghi đây là đoạn nhỏ thứ ba, nói vì sao lập ba vô tánh.
 
-- **Điểm chung:** cả hai đều nói vấn đề là **nhìn cho kỹ, như lý quán sát**. Người có mắt trong SN 22.95 và người mắt sáng hết màng trong T676 đều thấy cái trước kia tưởng là chắc thật thật ra không có lõi.
-- **Điểm khác:** SN 22.95 quán thẳng năm uẩn (sắc như bọt, thức như ảo thuật); Giải Thâm Mật phân tích thêm thành ba tầng (cái gán lên, cái duyên sinh, chân như) để giải thích vì sao vừa nói "có" vừa nói "không".
-- Cả hai đều dẫn đến cùng một hướng: thấy như vậy thì nhàm chán, buông bỏ chấp thủ, không phải để rơi vào hư vô.
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Thắng nghĩa sinh, với những người từ hồi nào đến giờ chưa gieo trồng thiện căn, chưa làm sạch chướng ngại (70) , chưa thành thục liên tục (71) , chưa tu nhiều thắng giải, chưa thể dồn chứa hai thứ tư lương phước đức trí tuệ, thì Như lai vì họ, căn cứ sinh vô tánh mà tuyên thuyết pháp yếu; nghe pháp yếu này rồi, họ có thể tùy sức mà lý giải các hành duyên sinh là không thường hằng, không yên ổn, biến động, hư rã; lý giải như vậy rồi, đối với các hành, họ e sợ, chán ghét sâu xa; e sợ chán ghét như vậy nên họ kềm chế điều ác, với điều ác thì có khả năng đình chỉ, với điều thiện thì có khả năng tu tập; tu tập điều thiện nên chưa gieo trồng thiện căn thì có thể gieo trồng, chưa làm sạch chướng ngại thì có thể làm sạch, chưa thành thục liên tục thì có thể thành thục, và do vậy mà tu nhiều thắng giải, dồn nhiều hai thứ tư lương phước đức trí tuệ. Tuy gieo trồng thiện căn cho đến dồn nhiều hai thứ tư lương phước đức trí tuệ, nhưng đối với sinh vô tánh, họ vẫn chưa như thật thấu triệt tướng vô tánh và hai thắng nghĩa vô tánh, nghĩa là đối với các hành, họ vẫn chưa chán ghét chính xác, chưa ly dục chính xác, chưa giải thoát chính xác, chưa giải thoát toàn thể hoặc tạp nhiễm, chưa giải thoát toàn thể nghiệp tạp nhiễm, chưa giải thoát toàn thể sinh tạp nhiễm, nên Như lai nói thêm pháp yếu cho họ về tướng vô tánh và thắng nghĩa vô tánh, vì muốn làm cho họ đối với các hành có thể chán ghét chính xác, ly dục chính xác, giải thoát chính xác, vượt qua toàn thể hoặc tạp nhiễm, vượt qua toàn thể nghiệp tạp nhiễm, vượt qua toàn thể sinh tạp nhiễm; được nghe pháp yếu Như lai nói thêm cho như vậy, nên, đối với sinh vô tánh, họ có thể tin hiểu chính xác về tướng vô tánh và thắng nghĩa vô tánh, lựa lọc suy xét, thấu suốt chính xác, nghĩa là nơi y tha khởi tánh họ không còn chấp biến kế chấp tánh, cái trí không còn huân tập theo ngôn ngữ, không còn nhận thức theo ngôn ngữ, không còn liên tục theo ngôn ngữ, nên họ có thể hủy diệt y tha khởi tánh, ngay trong hiện tại họ được nắm giữ bởi sức mạnh của cái trí như trên nên vĩnh viễn diệt được cái nhân đời sau, tức là đối với các hành họ chán ghét chính xác, ly dục chính xác, giải thoát chính xác, giải thoát toàn thể hoặc, nghiệp, sinh, ba loại tạp nhiễm.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ tư, nói về tu chứng 3 vô tánh. Tựu trung có 2 giai đoạn tu chứng được nói đến là Tư lương vị và Da hành vị.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Với người chưa gieo thiện căn, chưa sạch chướng, chưa đủ tư lương, Như Lai căn cứ sinh vô tánh mà nói pháp; họ hiểu các hành duyên sinh là vô thường, biến động, nên chán sợ, dừng ác tu thiện, dần đủ tư lương. Rồi Như Lai căn cứ tướng vô tánh và thắng nghĩa vô tánh mà nói tiếp để họ lìa chấp, chứng giải thoát. Lược giải ghi đây là đoạn nhỏ thứ tư, về hai giai đoạn tu chứng.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Thắng nghĩa sinh, những người có chủng tánh đi theo Thanh văn thừa cũng do con đường và dấu đi này mà được niết bàn yên ổn tối thượng, những người có chủng tánh đi theo Độc giác thừa, những người có chủng tánh đi theo Như lai thừa, cũng do con đường và dấu đi này mà được niết bàn yên ổn tối thượng; tất cả các vị Thanh văn Độc giác Bồ tát cùng đi con đường sạch sẽ tinh tế và duy nhất này, cùng được sự thanh tịnh toàn hảo và duy nhất này, chứ không có con đường và sự thanh tịnh thứ hai, nên Như lai căn cứ sự thể ấy mà mật ý nói chỉ có Nhất thừa. Chứ không phải trong chúng sinh giới không có những chủng tánh khác nhau, hoặc độn căn, hoặc trung căn, hoặc lợi căn. Do vậy, nếu người có chủng tánh Thanh văn một chiều đi đến niết bàn, thì dầu được ơn Phật thiết lập đủ cách cải hoán hướng dẫn cho họ tu hành dũng mãnh đi nữa, cũng không bao giờ có thể làm cho họ sẽ ngồi nơi bồ đề tràng mà được vô thượng giác, tại sao, vì họ vốn chỉ có chủng tánh thấp kém, một chiều từ bi bạc nhược, một chiều khiếp sợ khổ sở; vì một chiều từ bi bạc nhược nên họ một chiều trái bỏ những công hạnh ích lợi chúng sinh, vì một chiều khiếp sợ khổ sở nên họ một chiều trái bỏ những thệ nguyện phát khởi công hạnh, và Như lai không bao giờ nói những người một chiều trái bỏ công hạnh ích lợi chúng sinh và một chiều trái bỏ thệ nguyện phát khởi công hạnh sẽ được ngồi nơi bồ đề tràng và thành tựu vô thượng giác, nên Như lai gọi những người này là Thanh văn một chiều đi đến niết bàn. Nếu người có chủng tánh Thanh văn xoay lại hướng về bồ đề, thì Như lai cũng dùng cách nói khác mà nói họ là Bồ tát, tại sao, vì họ giải thoát phiền não chướng rồi, khi được ơn Phật thức tỉnh cho, thì đối với sở tri chướng họ cũng sẽ được giải thoát; chỉ bởi nguyên thỉ họ vì tự lợi mà tu hành những cách giải thoát phiền não chướng, nên Như lai nói họ là chủng tánh Thanh văn.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ năm, nói khuynh hướng khác nhau của những người tu chứng 3 vô tánh. Chính khuynh hướng này hình thành Thanh văn Bồ tát, tiểu thừa đại thừa, La hán Phật đà, dầu 3 vô tánh chính là nhất thừa.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Người chủng tánh Thanh-văn, Độc giác hay Như Lai đều đi con đường duy nhất này mà được niết-bàn, nên Như Lai mật ý nói chỉ có Nhất thừa. Nhưng chúng sinh vẫn có chủng tánh độn, trung, lợi khác nhau; người chủng tánh Thanh-văn một chiều đi đến niết-bàn, vì từ bi bạc nhược và khiếp sợ khổ, thì dù được Phật hướng dẫn cũng không ngồi nơi bồ-đề tràng thành vô thượng giác. Còn Thanh-văn xoay lại hướng về bồ-đề thì Như Lai cũng gọi là Bồ-tát, vì đã thoát phiền não chướng thì cũng sẽ thoát sở tri chướng. Lược giải ghi đây là đoạn nhỏ thứ năm.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Thắng nghĩa sinh, như thế đó, trong chánh pháp mà Như lai khéo tuyên thuyết, khéo qui định, và được nói ra bởi ý muốn cực kỳ trong sạch, vẫn có những nhận thức khác nhau của nhiều hạng người. Như lai vốn căn cứ ba vô tánh như trên, nhưng do mật ý sâu xa, nên trong những kinh nghĩa lý chưa hoàn hảo mà Như lai đã nói, Như lai nói pháp yếu theo cách nói kín đáo, rằng các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn. (Một), đối với kinh pháp như vậy (72) , người đã gieo trồng thiện căn thượng phẩm, đã làm sạch chướng ngại, đã thành thục liên tục, đã tu nhiều thắng giải, đã dồn chứa được hai thứ tư lương phước đức trí tuệ thượng phẩm, thì nghe kinh pháp như vậy rồi, người ấy thấu hiểu đúng như sự thật lời nói mật ý sâu xa của Như lai: người ấy tin hiểu sâu xa kinh pháp như vậy, đối với nghĩa lý của kinh pháp như vậy người ấy dùng cái trí tuệ không đảo ngược mà thông suốt đúng như sự thật, rồi dựa vào sự thông suốt này mà khéo léo tu tập, nên mau chóng đạt đến sự cứu cánh cùng cực ; và đối với Như lai, người ấy phát sinh một cách sâu xa đức tin trong sáng, nhận thức Như lai là bậc ứng cúng, chánh biến giác, đã chánh biến giác tất cả các pháp. (Hai), người đã gieo trồng thiện căn thượng phẩm, đã làm sạch chướng ngại, đã thành thục liên tục, đã tu nhiều thắng giải, nhưng chưa dồn chứa được hai thứ tư lương phước đức trí tuệ thượng phẩm, mà tính họ chất trực, họ thuộc loại chất trực, dầu bất lực trong việc suy nghĩ chọn lựa những sự phế bỏ và thiết lập, họ vẫn không đứng yên trong sự cố thủ ý kiến của mình; do đó, họ nghe kinh pháp như vậy rồi, dầu bất lực trong sự thấu hiểu đúng như sự thật lời nói mật ý sâu xa của Như lai, nhưng đối với kinh pháp như vậy họ vẫn có thắng giải, vẫn sinh đức tin trong sáng: tin rằng kinh pháp như vậy là do Như lai nói, là rất sâu xa, biểu lộ sự sâu xa, thích hợp đạo lý Không, khó thấy khó hiểu, không thể tầm tư, không phải lĩnh vực tầm tư biết thấu, mà là nhỏ nhiệm, xác thực, những người tuệ giác sáng suốt biết thấu; đối với nghĩa lý được nói trong kinh pháp như vậy thì họ khiêm tốn mà tự nói rằng tuệ giác đức Thế tôn cực kỳ sâu xa, pháp tánh các pháp cũng cực kỳ sâu xa, chỉ đức Thế tôn mới thấu triệt một cách khéo léo chứ không phải là cái mình hiểu nổi; đức Thế tôn thuyết pháp cho những người thắng giải khác nhau, thấy và biết của đức Thế tôn không có giới hạn, thấy và biết của mình chỉ bằng lỗ chân trâu bò; đối với kinh pháp như vậy họ tôn kính như thế, và đem nói cho người, sao chép, bảo tồn, mở đọc, truyền bá, thiết tha, hiến cúng, học hỏi, tụng thuộc, ôn tập, nhưng chưa thể đem cái tu của mình mà làm theo; do vậy, họ chưa thể thông suốt lời chữ của Như lai mật ý sâu xa nói ra, nhưng cũng do vậy mà họ vẫn tăng trưởng được hai thứ tư lương phước đức trí tuệ, và đời sau thì thành thục được cái chưa thành thục. (Ba), người chưa gieo trồng thiện căn thượng phẩm, cho đến chưa dồn chứa được hai thứ tư lương phước đức trí tuệ thượng phẩm, tính không chất trực, không thuộc loại chất trực, dầu có sức lực trong việc suy nghĩ chọn lựa những sự phế bỏ và thiết lập, nhưng vẫn đứng yên trong sự cố thủ ý kiến của mình, thì họ nghe kinh pháp như vậy không thể thấu hiểu đúng như sự thật lời nói mật ý sâu xa của Như lai, dầu tin hiểu kinh pháp như vậy nhưng đối với nghĩa lý kinh pháp như vậy thì chấp trước theo ngôn ngữ, cho các pháp quyết định toàn không, quyết định không sinh không diệt, quyết định bản lai vắng bặt, quyết định tự tánh niết bàn; do vậy, đối với các pháp, họ thấy không, thấy không tánh (72B) , vì thấy không và thấy không tánh nên phủ nhận rằng các tánh đều không tánh, nghĩa là họ bài bác tất cả biến kế chấp tánh, y tha khởi tánh và viên thành thật tánh của các pháp -- tại sao biết họ bài bác tất cả, vì có y tha khởi tánh và viên thành thật tánh mới thiết lập biến kế chấp tánh, nếu y tha khởi tánh và viên thành thật tánh mà thấy là không tánh cả thì thế là bài bác cả biến kế chấp tánh, thế nên Như lai nói họ bài bác tất cả ba tánh -- và như thế thì dẫu đối với kinh pháp của Như lai họ thấy là kinh pháp, nhưng đối với phi nghĩa lý họ thấy là nghĩa lý, vì kinh pháp thấy là kinh pháp nhưng phi nghĩa lý thấy là nghĩa lý, nên họ nắm lấy kinh pháp làm kinh pháp và nắm lấy phi nghĩa lý làm nghĩa lý: họ tin hiểu kinh pháp nên phước đức tăng trưởng, nhưng chấp trước phi nghĩa lý nên trí tuệ lui mất, trí tuệ lui mất nên lui mất vô số thiện pháp quảng đại. Người nào nghe họ nói một cách cho kinh pháp là kinh pháp nhưng cho phi nghĩa lý là nghĩa lý, rồi chấp thuận kiến thức của họ thì cũng cho kinh pháp là kinh pháp nhưng cho phi nghĩa lý là nghĩa lý, vì cho kinh pháp là kinh pháp nhưng cho phi nghĩa lý là nghĩa lý nên, cũng như họ, người này lui mất thiện pháp. Còn người nào không chấp thuận kiến thức của họ, nhưng đột nhiên nghe họ nói các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn, thì sinh ra sợ hãi, sợ hãi như thế nên nói kinh pháp như vậy không phải Phật nói mà là ma nói; do nhận định này mà phỉ báng thóa mạ kinh pháp như vậy, do phỉ báng thóa mạ kinh pháp như vậy mà bị đại suy tổn, chạm đại nghiệp chướng, vì thế, Như lai nói ai cho các tánh toàn là không tánh, nghĩa là lấy phi nghĩa lý làm nghĩa lý, thì đó là phương cách tiện lợi nổi đại nghiệp chướng, vì họ làm cho vô số chúng sinh phải bị sa đọa mà tạo đại nghiệp chướng. (Bốn), người chưa gieo trồng thiện căn, chưa làm sạch nghiệp chướng, chưa thành thục liên tục, không tu nhiều thắng giải, chưa dồn chứa hai thứ tư lương phước đức trí tuệ, tính không chất trực, không phải loại chất trực, dẫu có sức lực trong việc suy nghĩ chọn lựa những sự phế bỏ và thiết lập, nhưng thường đứng yên trong sự cố thủ kiến thức của mình, thì nghe kinh pháp như vậy họ không thể thấu hiểu đúng như sự thật về lời nói mật ý sâu xa của Như lai, cũng không tin hiểu kinh pháp như vậy, nên kinh pháp cho là phi kinh pháp, nghĩa lý cho là phi nghĩa lý; kinh pháp cho là phi kinh pháp và nghĩa lý cho là phi nghĩa lý, nên nói rằng kinh pháp như vậy không phải Phật nói mà là ma nói, và nhận định này làm cho họ phỉ báng thóa mạ kinh pháp như vậy là hư ngụy, bằng lắm cách, họ hủy diệt xô đổ kinh pháp như vậy, những ai tin hiểu kinh pháp như vậy thì bị họ coi là kẻ thù; họ, trước kia bị nghiệp chướng làm cho chướng ngại, nay do lý do trên mà bị nghiệp chướng tiếp tục chướng ngại, và nghiệp chướng này mở đầu (có vẻ) giản dị, nhưng rồi (chịu khổ) trong thời kỳ bằng trăm ngàn câu chi na dữu đa (72C) , khó có lúc thoát khỏi. Thắng nghĩa sinh, như thế đó, trong chánh pháp mà Như lai khéo tuyên thuyết, khéo qui định, và được nói ra bởi ý muốn cực kỳ trong sạch, vẫn có những nhận thức khác nhau của nhiều hạng người như vậy.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ sáu, nói những sự nhận thức đúng và sai về 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Trong chánh pháp Như Lai khéo nói vẫn có những nhận thức khác nhau. Với kinh nghĩa lý chưa hoàn hảo nói các pháp toàn không, có bốn hạng người. Người đủ thiện căn và tư lương thượng phẩm hiểu đúng mật ý, khéo tu mà đạt cứu cánh; người tính chất trực tuy chưa hiểu nổi nhưng vẫn tin kính, thọ trì nên tăng trưởng tư lương. Người cố thủ ý mình thì chấp theo lời, cho các pháp quyết định là không, bài bác cả ba tánh, khiến trí tuệ lui mất và làm người khác sợ hãi phỉ báng kinh; người chưa có thiện căn thì không tin, cho kinh là ma nói, phỉ báng kinh mà chịu nghiệp chướng lâu dài. Lược giải ghi đây là đoạn nhỏ thứ sáu.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Bấy giờ đức Thế tôn muốn nói lại ý nghĩa đã nói nên nói những lời chỉnh cú sau đây.</p>
+<p class="viet">"Tất cả các pháp</p>
+<p class="viet">toàn là không cả,</p>
+<p class="viet">không sinh không diệt,</p>
+<p class="viet">bản lai vắng bặt,</p>
+<p class="viet">tự tánh các pháp</p>
+<p class="viet">vốn thường niết bàn",</p>
+<p class="viet">lời có trí này</p>
+<p class="viet">sao không mật ý (73) ?</p>
+<p class="viet">Tướng vô tự tánh,</p>
+<p class="viet">sinh vô tự tánh,</p>
+<p class="viet">nghĩa vô tự tánh,</p>
+<p class="viet">ba thứ như vậy</p>
+<p class="viet">Như lai căn cứ</p>
+<p class="viet">mà nói lời trên (73B) ;</p>
+<p class="viet">nếu không biết được</p>
+<p class="viet">mật ý Như lai,</p>
+<p class="viet">thì mất đường chính,</p>
+<p class="viet">không đi đến đâu.</p>
+<p class="viet">Các vị trong sạch</p>
+<p class="viet">toàn do đường ấy;</p>
+<p class="viet">đường ấy duy nhất,</p>
+<p class="viet">không đường thứ hai,</p>
+<p class="viet">do sự thể này</p>
+<p class="viet">lập ra nhất thừa,</p>
+<p class="viet">không phải chúng sinh</p>
+<p class="viet">chủng tánh đồng nhất.</p>
+<p class="viet">Nên trong chúng sinh</p>
+<p class="viet">có vô số người</p>
+<p class="viet">chỉ đưa bản thân</p>
+<p class="viet">đi đến niết bàn,</p>
+<p class="viet">và thật hiếm có</p>
+<p class="viet">những ai đại bi</p>
+<p class="viet">tinh tiến dũng mãnh</p>
+<p class="viet">chứng đại niết bàn</p>
+<p class="viet">không hề bỏ rơi</p>
+<p class="viet">hết thảy chúng sinh.</p>
+<p class="viet">Trong vô lậu giới</p>
+<p class="viet">nhiệm mầu nan tư,</p>
+<p class="viet">thì sự giải thoát</p>
+<p class="viet">thật là đồng đẳng,</p>
+<p class="viet">hoàn thành chân thật,</p>
+<p class="viet">thoát ly khổ não,</p>
+<p class="viet">nên còn được gọi</p>
+<p class="viet">hai cách gọi khác,</p>
+<p class="viet">hoặc gọi là thường,</p>
+<p class="viet">hoặc gọi là lạc.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ bảy, kết thúc sự giải thích về 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Chỉnh cú kết: lời "các pháp toàn không, không sinh không diệt, tự tánh niết-bàn" là có mật ý, căn cứ ba vô tự tánh; không biết mật ý ấy thì mất đường chính. Các vị thanh tịnh đều do một đường ấy nên lập Nhất thừa, nhưng chủng tánh chúng sinh không đồng; nhiều người chỉ tự đưa mình đến niết-bàn, hiếm người đại bi không bỏ chúng sinh. Trong vô lậu giới, giải thoát đồng đẳng, nên còn gọi là thường, là lạc. Lược giải ghi đây là đoạn nhỏ thứ bảy.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Tiếp Nhận Lý Giải</p>
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Lúc ấy đại bồ tát Thắng nghĩa sinh thưa Phật: bạch đức Thế tôn, ngôn ngữ mật ý của đức Thế tôn thật rất kỳ lạ, rất hiếm có, cho đến tinh tế và rất tinh tế, sâu xa và rất sâu xa, khó thấu triệt và rất khó thấu triệt. Nay, theo ý nghĩa của đức Thế tôn nói mà con tiếp nhận lý giải, thì nơi các hành của phân biệt biết đến và biến kế dựa vào (74) mà giả danh thiết lập làm tự tánh và sai biệt của sắc uẩn, giả danh thiết lập làm tự tánh và sai biệt của sắc uẩn phát sinh, của sắc uẩn diệt tận, của vĩnh đoạn sắc uẩn, của biến tri sắc uẩn, (sự giả danh thiết lập ấy) gọi là biến kế chấp tánh, và đức Thế tôn căn cứ biến kế chấp tánh như vậy mà thiết lập tướng vô tánh; còn chính các hành của phân biệt biết đến và biến kế dựa vào thì gọi là y tha khởi tánh, và đức Thế tôn căn cứ y tha khởi tánh như vậy mà thiết lập sinh vô tánh và một phần của thắng nghĩa vô tánh; và cứ như thế, theo ý nghĩa của đức Thế tôn nói mà con tiếp nhận lý giải, thì chính nơi các hành của phân biệt biết đến và biến kế dựa vào mà (thấy) biến kế chấp tánh không thật có: cái tánh không thật có biến kế chấp tánh này, tức chân như do pháp vô ngã hiển lộ và là thanh tịnh sở duyên này, gọi là viên thành thật tánh, và đức Thế tôn căn cứ viên thành thật tánh như vậy mà thiết lập một phần nữa của thắng nghĩa vô tánh. Như đối với sắc uẩn (được nói như vậy) thì đối với các uẩn khác cũng nên nói rõ như vậy; như đối với năm uẩn (được nói như vậy) thì đối với mười hai xứ mỗi xứ cũng nên nói rõ như vậy, đối với mười hai hữu chi mỗi hữu chi cũng nên nói rõ như vậy, đối với bốn thực mỗi thực cũng nên nói rõ như vậy, đối với (ba lần) sáu giới tức mười tám giới mỗi giới cũng nên nói rõ như vậy.</p>
+<p class="viet">Nay, theo ý nghĩa của đức Thế tôn nói mà con tiếp nhận lý giải, thì nơi các hành của phân biệt biết đến và biến kế dựa vào mà giả danh thiết lập làm tự tánh và sai biệt của khổ đế và của biến tri khổ đế, (sự giả danh thiết lập ấy) gọi là biến kế chấp tánh, và đức Thế tôn căn cứ biến kế chấp tánh như vậy mà thiết lập tướng vô tánh; còn chính các hành của phân biệt biết đến và biến kế dựa vào thì gọi là y tha khởi tánh, và đức Thế tôn căn cứ y tha khởi tánh như vậy mà thiết lập sinh vô tánh và một phần của thắng nghĩa vô tánh; và cứ như thế, theo ý nghĩa của đức Thế tôn nói mà con tiếp nhận lý giải, thì chính nơi các hành của phân biệt biết đến và biến kế dựa vào mà (thấy) biến kế chấp tánh không thật có: cái tánh không thật có biến kế chấp tánh này, tức chân như do pháp vô ngã hiển lộ và là thanh tịnh sở duyên này, gọi là viên thành thật tánh, và đức Thế tôn căn cứ viên thành thật tánh như vậy mà thiết lập một phần nữa của thắng nghĩa vô tánh. Như đối với khổ đế (được nói như vậy) thì đối với các đế khác cũng nên nói rõ như vậy; như đối với bốn đế (được nói như vậy) thì đối với bốn niệm trú, bốn chánh đoạn, bốn thần túc, năm căn, năm lực, bảy giác chi và tám đạo chi, mỗi thứ cũng nên nói rõ như vậy.</p>
+<p class="viet">Nay, theo ý nghĩa của đức Thế tôn nói mà con tiếp nhận lý giải, thì nơi các hành của phân biệt biết đến và biến kế dựa vào mà giả danh thiết lập làm tự tánh và sai biệt của chánh định, của các sự của chánh định là năng trị, sở trị, chính tu chưa sinh thì phát sinh, đã sinh thì kiên cố, bội tu thì cao lên và rộng ra, (sự giả danh thiết lập ấy) gọi là biến kế chấp tánh, và đức Thế tôn căn cứ biến kế chấp tánh như vậy mà thiết lập tướng vô tánh; còn chính các hành của phân biệt biết đến và biến kế dựa vào thì gọi là y tha khởi tánh, và đức Thế tôn căn cứ y tha khởi tánh như vậy mà thiết lập sinh vô tánh và một phần của thắng nghĩa vô tánh; và cứ như thế, theo ý nghĩa của đức Thế tôn nói mà con tiếp nhận lý giải, thì chính nơi các hành của phân biệt biết đến và biến kế dựa vào mà (thấy) biến kế chấp tánh không thật có: cái tánh không thật có biến kế chấp tánh này, tức chân như do pháp vô ngã hiển lộ và là thanh tịnh sở duyên này, gọi là viên thành thật tánh, và đức Thế tôn căn cứ viên thành thật tánh như vậy mà thiết lập một phần nữa của thắng nghĩa vô tánh.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Sự tiếp nhận lý giải của đại bồ tát Thắng nghĩa sinh có 3 đoạn nhỏ. Trên đây là đoạn nhỏ thứ nhất, nói sự tiếp nhận lý giải về 3 tự tánh và 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Thắng Nghĩa Sinh khen mật ngữ của Thế Tôn rất sâu, rồi trình sự lý giải: nơi các hành do phân biệt biết đến mà giả danh lập tự tánh và sai biệt của năm uẩn, bốn đế, giới, chánh định, đó là biến kế chấp, căn cứ để lập tướng vô tánh. Chính các hành ấy là y tha khởi, căn cứ để lập sinh vô tánh và một phần thắng nghĩa vô tánh; còn nơi đó không có biến kế chấp, là pháp vô ngã chân như, tức viên thành thật, căn cứ để lập phần kia của thắng nghĩa vô tánh. Lược giải ghi đây là đoạn nhỏ thứ nhất của phần tiếp nhận lý giải.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Bạch đức Thế tôn, như thuốc tỳ thấp phược (75) thì nên để khắp trong các phương thuốc tán và thuốc tiên; tương tự như vậy, "do ba vô tánh nên các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn", pháp thoại mà nghĩa lý đã hoàn hảo này nên để vào khắp trong các kinh nghĩa lý chưa hoàn hảo. Như bột vẽ màu (76) thì có khắp trong tất cả nét vẽ, làm cho những nét vẽ ấy đều cùng một màu hoặc xanh hoặc vàng hoặc đỏ hoặc trắng, lại làm cho rõ ra những nét vẽ ấy ; tương tự như vậy, "do ba vô tánh nên các pháp toàn không cho đến tự tánh niết bànở, pháp thoại mà nghĩa lý đã hoàn hảo này có khắp trong tất cả các kinh nghĩa lý chưa hoàn hảo, làm cho các kinh ấy cùng một ý vị, lại làm cho rõ ra nghĩa lý chưa hoàn hảo trong các kinh ấy (77) . Như những thực phẩm bánh trái đã chín và quí mà bỏ sữa chín vào thì càng thêm mùi vị đặc biệt; tương tự như vậy, "do ba vô tánh nên các pháp toàn không cho đến tự tánh niết bàn", pháp thoại mà nghĩa lý đã hoàn hảo này đặt vào các kinh nghĩa lý chưa hoàn hảo thì càng làm sinh ra nỗi thích thú siêu việt. Như hư không thì khắp nơi đều cùng mọẤt đặc tính, ấy là không trở ngại mọi sự việc; tương tự như vậy, "do ba tự tánh nên các pháp toàn không cho đến tự tánh niết bàn", pháp thoại mà nghĩa lý đã hoàn hảo này thì khắp trong các kinh nghĩa lý chưa hoàn hảo đều cùng một đặc tính, ấy là không trở ngại việc tu của Thanh văn Độc giác và Đại thừa.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ hai, nói tiếp nhận và lý giải về giá trị của 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài ví giáo lý ba vô tánh như thuốc tỳ-thấp-phược để vào mọi phương thuốc, như bột màu có khắp nét vẽ, như sữa chín, như hư không: pháp thoại nghĩa lý hoàn hảo này có mặt khắp các kinh nghĩa lý chưa hoàn hảo, làm rõ mật ý của các kinh ấy. Lược giải ghi đây là đoạn nhỏ thứ hai.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Đại bồ tát Thắng nghĩa sinh thưa như vậy rồi, đức Thế tôn bảo ngài: Tốt lắm, Thắng nghĩa sinh, ông khéo lý giải về ý nghĩa của lời nói mật ý rất sâu xa mà Như lai đã nói. Ông lại khéo ví dụ về ý nghĩa ấy, ví như thuốc tỳ thấp phược, như bột vẽ màu, như sữa chín, như hư không. Thắng nghĩa sinh, đúng như vậy, đúng như ông nói chứ không có gì khác hơn nữa. Ông hãy tiếp nhận và lý giải đúng như vậy.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ ba, đức Thế tôn chuẩn nhận.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn khen Thắng Nghĩa Sinh khéo lý giải và khéo ví dụ như thuốc tỳ-thấp-phược, bột vẽ màu, sữa chín, hư không; đúng như vậy, không gì khác. Lược giải ghi đây là sự chuẩn nhận của đức Thế Tôn.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Đối Chiếu Đề Cao</p>
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Bấy giờ đại bồ tát Thắng nghĩa sinh lại thưa Phật: bạch đức Thế tôn, xưa kia, trong thời kỳ đầu tiên, khi ở trong rừng Ban cho loài nai, chỗ tiên nhân Ba la niệt tư sa xuống (78) , đức Thế tôn chỉ vì những vị xu hướng Thanh văn thừa, căn cứ đạo lý tứ đế mà chuyển pháp luân, tuy rất lạ, rất hiếm, bao nhiêu người trời trong thế giới không ai chuyển được đúng cách, nhưng pháp luân được chuyển trong thời kỳ này vẫn có cái trên nữa, vẫn chịu đựng đả phá, là nghĩa lý chưa hoàn hảo, là nơi đặt chân của sự tranh luận. Kế đó, trong thời kỳ thứ hai, đức Thế tôn chỉ vì những vị xu hướng Đại thừa, căn cứ đạo lý "các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn", dùng sự ẩn mật mà chuyển pháp luân, tuy càng rất lạ, càng rất hiếm, nhưng pháp luân được chuyển trong thời kỳ này vẫn còn có cái trên nữa, vẫn còn chịu đựng đả phá, vẫn là nghĩa lý chưa hoàn hảo, vẫn là nơi đặt chân của sự tranh luận. Còn nay, trong thời kỳ thứ ba, đức Thế tôn khắp vì các vị xu hướng Nhất thế thừa (79) , căn cứ đạo lý "do ba vô tánh nên các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn", dùng sự minh bạch mà chuyển pháp luân, càng rất lạ nhất, càng rất hiếm nhất, và pháp luân được chuyển hiện nay không còn có cái gì trên nữa, không còn chịu đựng sự đả phá nào nữa, nghĩa lý đích thực hoàn hảo, không còn là nơi đặt chân của sự tranh luận.</p>
+<p class="viet">Bạch đức Thế tôn, đối với pháp thoại rất sâu xa và rất hoàn hảo của đức Thế tôn căn cứ đạo lý "do ba vô tánh nên các pháp toàn không, không sinh không diệt, bản lai vắng bặt, tự tánh niết bàn" mà nói ra đây, nếu thiện nam hay thiện nữ nào nghe rồi tin hiểu, sao chép, bảo tồn, hiến cúng, truyền bá, học hỏi, tụng thuộc, tu tập, tư duy đúng lý, và đem sự tu của mình mà nỗ lực tu tập, thì phát sinh được bao nhiêu phước đức?</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Sự đối chiếu đề cao có 2 đoạn nhỏ. Trên đây là đoạn nhỏ thứ nhất, đại bồ tát Thắng nghĩa sinh đề cao 3 vô tánh bằng cách hệ thống hóa toàn bộ Phật pháp thành 3 thời kỳ (mà thường gọi là hữu, không và trung), lại hỏi cái phước tín giải và tu học 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Thắng Nghĩa Sinh trình bày ba thời pháp luân: thời đầu ở Lộc Uyển nói bốn đế cho người hướng Thanh-văn; thời thứ hai nói các pháp toàn không cho người hướng Đại thừa bằng cách nói kín đáo; cả hai còn chưa hoàn hảo, còn chỗ tranh luận. Thời thứ ba nói cho người hướng mọi thừa, phân biệt rõ ràng nên là nghĩa lý hoàn hảo. Ngài hỏi người tin hiểu, thọ trì, tu tập pháp thoại này được bao nhiêu phước.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Đại bồ tát Thắng nghĩa sinh thưa như vậy rồi, đức Thế tôn dạy ngài: Thắng nghĩa sinh, thiện nam hay thiện nữ như vậy được phước vô số vô lượng, khó thể đối chiếu và nhận thức. Như lai nay chỉ nói cho ông một phần nhỏ. Đất nơi móng tay mà so sánh với đất cả đại địa thì không bằng một phần trăm, không bằng một phần ngàn, không bằng một phần trăm ngàn, không bằng một phần sổ, toán, kế, dụ, ô ba ni sát đàm (80) . Nước trong lỗ chân trâu bò mà so sánh với nước cả bốn đại dương thì không bằng một phần trăm, cho đến không bằng một phần ô ba ni sát đàm. Tương tự như vậy, đối với các kinh nghĩa lý chưa hoàn hảo mà nghe rồi tin hiểu, cho đến đem sự tu của mình mà nỗ lực tu tập, cái phước như vậy đem so sánh với cái phước nghe rồi tin hiểu, cho đến đem cái tu của mình mà nỗ lực tu tập đối với pháp thoại nghĩa lý đã hoàn hảo này, thì không bằng một phần trăm, cho đến không bằng một phần ô ba ni sát đàm.</p>
+<p class="viet">Lược Giải.-</p>
+<p class="viet">Đây là đoạn nhỏ thứ hai, đức Thế tôn đề cao cái phước tín ngưỡng và tu học 3 vô tánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn dạy phước ấy vô lượng; so với phước tu theo các kinh nghĩa lý chưa hoàn hảo thì như đất trên móng tay so với đất đại địa, như nước lỗ chân trâu so với bốn biển. Lược giải ghi Thế Tôn đề cao phước tín ngưỡng và tu học ba vô tánh.
+
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Danh Hiệu Và Lợi Ích Của Pháp Thoại</p>
+<p class="viet">Chính Văn.-</p>
+<p class="viet">Khi đức Thế tôn dạy như vậy rồi, đại bồ tát Thắng nghĩa sinh lại thưa Ngài: bạch đức Thế tôn, trong toàn bộ pháp thoại Giải thâm mật, pháp thoại này nên mệnh danh là gì? chúng con phải kính cẩn ghi nhớ như thế nào? Đức Thế tôn dạy: Thắng nghĩa sinh, pháp thoại này tên là Nghĩa lý hoàn hảo về thắng nghĩa. Ông hãy kính cẩn ghi nhớ theo cái tên như vậy.</p>
+<p class="viet">Khi đức Thế tôn nói pháp thoại Nghĩa lý hoàn hảo về thắng nghĩa này thì trong đại hội có sáu trăm ngàn chúng sinh phát tâm vô thượng bồ đề; ba trăm ngàn Thanh văn lánh xa bụi bặm, tách rời dơ bẩn, đối với các pháp thì được mắt pháp trong sáng; một trăm năm mươi ngàn Thanh văn hết hẳn mọi sự sơ hở (81) , tâm được giải thoát; bảy mươi lăm ngàn Bồ tát được vô sinh pháp nhẫn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Thắng Nghĩa Sinh hỏi tên pháp thoại; Thế Tôn dạy tên là Nghĩa lý hoàn hảo về thắng nghĩa. Khi nói pháp thoại này, sáu trăm ngàn chúng sinh phát tâm vô thượng bồ-đề, ba trăm ngàn Thanh-văn được pháp nhãn trong sạch, một trăm năm mươi ngàn Thanh-văn lậu tận giải thoát, bảy mươi lăm ngàn Bồ-tát được vô sinh pháp nhẫn.
+
+### Đoạn 20
+
+<div class="kinh"><div class="kinh-head">Đoạn 20 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Nói Tâm Ấy Là Hạnh Năng Quán</p>
+<p class="viet">D1. Nói Chỉ Quán (Phẩm 6)</p>
+<p class="viet">Đ1. Nói Y Trú Của Chỉ Quán</p>
+<p class="viet">Đ2. Nói Sở Duyên Của Chỉ Quán</p>
+<p class="viet">Đ3. Nói Sự Cầu Và Sự Khéo Về Chỉ Quán</p>
+<p class="viet">Đ4. Nói Tác Ý Tùy Thuận Của Chỉ Quán</p>
+<p class="viet">Đ5. Nói Đồng Dị Của Chỉ Quán</p>
+<p class="viet">Đ6. Nói Duy Thức Của Chỉ Quán</p>
+<p class="viet">Đ7. Nói Đơn Tu Và Song Tu Của Chỉ Quán</p>
+<p class="viet">Đ8. Nói Chủng Số Của Chỉ Quán</p>
+<p class="viet">Đ9. Nói Y Và Bất Y Pháp Của Chỉ Quán</p>
+<p class="viet">Đ10. Nói Có Và Không Tầm Tư Của Chỉ Quán</p>
+<p class="viet">Đ11. Nói Chỉ, Cử Và Xả Của Chỉ Quán</p>
+<p class="viet">Đ12. Nói Sự Biết Pháp Và Biết Nghĩa Của Chỉ Quán</p>
+<p class="viet">Đ13. Nói Sự Bao Quát Các Định Của Chỉ Quán</p>
+<p class="viet">Đ14. Nói Nhân Quả Tác Dụng Của Chỉ Quán</p>
+<p class="viet">Đ15. Nói Chướng Ngại của Chỉ Quán</p>
+<p class="viet">Đ16. Nói Sự Chứng Đắc Bồ Đề Của Chỉ Quán</p>
+<p class="viet">Đ17. Nói Sự Dẫn Ra Uy Đức Quảng Đại Của Chỉ Quán</p>
+<p class="viet">Đ18. Nói Sự Nhập Vô Dư Y Diệt Các Thọ Của Chỉ Quán</p>
+<p class="viet">Đ19. Kết Thúc Pháp Thoại Chỉ Quán</p>
+<p class="viet">D2. Nói Địa Độ (Phẩm 7)</p>
+<p class="viet">Đ1. Nói Về Các Địa</p>
+<p class="viet">Đ2. Nói Về Các Độ</p>
+<p class="viet">Đ3. Nói Về Chướng Ngại</p>
+<p class="viet">Đ4. Nói Về Nhất Thừa</p>
+<p class="viet">Đ5. Kết Thúc Pháp Thoại</p>
+<p class="viet">Nói Y Trú Của Chỉ Quán</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Tiếp theo là dàn ý của dịch giả cho phần nói Tâm là hạnh năng quán: Phẩm 6 nói chỉ quán gồm mười chín đoạn, từ y trú, sở duyên, đơn tu song tu, đến chướng ngại, chứng bồ-đề và kết thúc. Phẩm 7 nói địa độ gồm các địa, các độ, chướng ngại, nhất thừa và kết thúc.
+
+### Đoạn 21
+
+<div class="kinh"><div class="kinh-head">Đoạn 21 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Ghi chú:</p>
+<p class="viet">Ghi Chú (60)</p>
+<p class="viet">Tự tánh: Chính văn là nhất thế pháp tướng (sắc thái của các pháp), tức nói về 3 tự tánh. Ba tự tánh là quan sát mọi mặt của mỗi pháp hữu vi mà nói, chứ không phải có riêng ngoài mỗi pháp ấy. Ba tự tánh có thể nói và ví dụ vắn tắt như vầy, theo Phật học đại từ điển (trang 307). Một, biến kế là ảo trạng của phàm phu ngộ nhận, như ngộ nhận sợi giây là con rắn; biến kế này chính là ngã pháp do phàm phu vọng chấp mà có. Hai, y tha là do yếu tố mà có, như sợi giây do chỉ gai và mọi sự hỗ trợ mà thành; y tha này chính là các pháp hữu vi, do chủng tử nơi a lại da nhờ các trợ duyên mà hiện hành. Ba, viên thành là thực thể của các pháp hữu vi, như thực chất của sợi giây là chất chỉ gai; viên thành này chính là pháp tánh chân như, do tuệ giác chứng ngộ. Cũng nên ghi chú rằng, nói pháp tánh tùy duyên mà thành các pháp y tha thì được coi là nghĩa thật, nói pháp tánh làm bản thể mà có các pháp y tha thì được gọi là nghĩa tạm. Ba tự tánh như vậy, tánh có nghĩa là có, nhưng mỗi tánh có mỗi cách: biến kế là vọng hữu (có một cách sai lầm) y tha là giả hữu (có một cách tương đối) viên thành là thật hữu (có một cách đích thực).</p>
+<p class="viet">Ghi Chú (60B)</p>
+<p class="viet">Tự tướng và sai biệt: Ở đây có nghĩa là đặc tính (hay bản thân) và chi tiết. Riêng chi tiết thì chính là trừu tượng nơi các hiện tượng, vì chúng giống nhau (nên cũng gọi là cọng tướng).</p>
+<p class="viet">Ghi Chú (61)</p>
+<p class="viet">Nhuộm màu xanh: Cũng có thể dịch hiêểp với màu xanh, để trong màu xanh. Để trong màu xanh là lời Ngụy dịch. Những chữ nhuộm ở dưới cũng vậy.</p>
+<p class="viet">Ghi Chú (61B)</p>
+<p class="viet">Có thể dịch như vầy cho dễ hiểu: cái viên thành thật tánh cũng như vầy -- cái viên thành thật tánh mà biến kế chấp tánh luôn luôn và vĩnh viễn không thật có và không đặc tính.</p>
+<p class="viet">Ghi Chú (62)</p>
+<p class="viet">Dịch sát là "thì hủy diệt chứng đắc sự thanh tịnh"</p>
+<p class="viet">Ghi Chú (62B)</p>
+<p class="viet">Trú pháp động pháp: niết bàn thường trú, sinh tử biến động.</p>
+<p class="viet">Ghi Chú (63)</p>
+<p class="viet">Đã không lại có: đã không niết bàn, lại có sinh tử.</p>
+<p class="viet">Ghi Chú (64)</p>
+<p class="viet">Vô tánh: Chính văn là vô tự tánh tướng (sắc thái vô tánh của các pháp), tức nói 3 vô tánh, cũng gọi là 3 vô tự tánh tánh.</p>
+<p class="viet">Ghi Chú (65)</p>
+<p class="viet">Thắng nghĩa vô tánh là thế nào ... gọi là thắng nghĩa vô tánh: Ghi chú câu này có 3 chi tiết. Chi tiết một, thắng nghĩa vô tánh có 2: thứ nhất, y tha không phải thắng nghĩa nên cũng gọi là thắng nghĩa vô tánh; thứ hai, viên thành do pháp không hiển lộ nên gọi là thắng nghĩa vô tánh. Nói cách khác cho dễ hiểu, thắng nghĩa không phải như y tha (vì y tha không phải thắng nghĩa) thắng nghĩa càng không phải là biến kế (vì biến kế là ngã pháp, ngã pháp không đi mới hiển lộ thắng nghĩa). Chi tiết hai, chữ pháp vô ngã trong câu này chính văn là nhất thế chư pháp pháp vô ngã tánh (sau đây chính văn chỉ nói pháp vô ngã tánh). Chính văn như vậy phải dịch pháp vô ngã chứ không thể dịch sự vô ngã của các pháp. Nhưng pháp vô ngã (= pháp không) thì đã bao gồm nhân vô ngã (đúng ra nên nói ngã vô ngã = ngã không), vì được pháp vô ngã thì đã được nhân vô ngã rồi. Thắng nghĩa vô tánh là thắng nghĩa do nhân vô ngã và pháp vô ngã hiển lộ, nên Duy thức luận, tụng thứ 24, nói hậu do viễn ly tiền sở chấp ngã pháp tánh. Chi tiết ba, cái được 2 vô ngã hiển lộ là thắng nghĩa (chân như), được gọi là thanh tịnh sở duyên. Thanh tịnh sở duyên: coi lại ghi chú 47 .</p>
+<p class="viet">Ghi Chú (66)</p>
+<p class="viet">Ví dụ này là nói mặt vô tánh, mặt không. Chứ thắng nghĩa vô tánh (tức viên thành thật tánh) nên như phẩm bốn đã ví dụ như cảnh vật không thác loạn mà mắt sáng nhìn thấy.</p>
+<p class="viet">Ghi Chú (67)</p>
+<p class="viet">Như ngôn ngữ nổi lên thế nào thì cũng như thế ấy: dịch rõ là như ngôn ngữ nổi lên thế này hay nổi lên thế khác thì cũng như thế này hay thế khác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Ghi chú của dịch giả: ba tự tánh và tự tướng sai biệt; ví dụ nhuộm màu; dịch sát các câu chỉnh cú; trú pháp là niết-bàn thường trú, động pháp là sinh tử biến động; đã không niết-bàn lại có sinh tử. Ghi chú về ba vô tánh và thắng nghĩa vô tánh, ví dụ hư không chỉ nói mặt không, cách hiểu ngôn ngữ huân tập, tùy miên, và chữ tăng thêm biến kế chấp.
+
+### Đoạn 22
+
+<div class="kinh"><div class="kinh-head">Đoạn 22 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Ghi Chú (67B)</p>
+<p class="viet">Liên tục trong tâm: chính văn là tùy miên, chữ này ở đây chỉ có nghĩa như đã dịch.</p>
+<p class="viet">Ghi Chú (68)</p>
+<p class="viet">Tăng thêm biến kế chấp tánh: câu này, ở đây cũng như ở dưới, đúng chính văn thì phải dịch chấp trước biến kế chấp tánh. Nhưng dịch như vậy không ăn với chữ tăng thêm (tăng ích) đã nói ở trên. Mà tăng thêm thì đúng hơn.</p>
+<p class="viet">Ghi Chú (68B)</p>
+<p class="viet">Như biến kế chấp tánh thế nào thì cũng như thế ấy: dịch rõ là như biến kế chấp tánh thế này hay thế khác thì cũng như thế này hay thế khác.</p>
+<p class="viet">Ghi Chú (69)</p>
+<p class="viet">Nại lạc ca: Dịch là địa ngục thì chỉ vì mượn ý niệm địa ngục của Tàu. Dịch đúng là vô lạc (thế giới không vui) hay bất khả cứu tế (thế giới khó cứu vớt).</p>
+<p class="viet">Ghi Chú (70)</p>
+<p class="viet">Chướng ngại: Ở đây là những sự chướng ngại cho thiện căn, trong đó có nghiệp chướng và báo chướng.</p>
+<p class="viet">Ghi Chú (71)</p>
+<p class="viet">Chưa thành thục liên tục: chưa thành thục thiện căn một cách liên tục sau khi gieo trồng.</p>
+<p class="viet">Ghi Chú (72)</p>
+<p class="viet">Kinh pháp như vậy: ở đây, và trọn đoạn nhỏ này, từ ngữ này chỉ cho kinh nghĩa lý chưa hoàn hảo (vị liễu nghĩa kinh). Kinh là kinh ấy, pháp là "các pháp toàn không" trong kinh ấy. Hiểu là kinh Giải thâm mật thì không xuôi văn ý.</p>
+<p class="viet">Ghi Chú (72B)</p>
+<p class="viet">Thấy không, thấy không tánh: Không tánh, đúng chính văn là không tướng. Nhưng tướng ở đây là dị danh của chữ tánh trong 3 tự tánh và 3 vô tánh. Chính 3 tự tánh và 3 vô tánh, chính văn cũng có chỗ, như trong đoạn nhỏ này, gọi là tướng cả. Thấy 3 tự tánh và 3 vô tánh đều không cả thì đó là ác thủ không (hiểu Không một cách sai lầm, tai hại).</p>
+<p class="viet">Ghi Chú (72C)</p>
+<p class="viet">10 lần một là mười, cho đến 10 lần vạn là ức (lạc xoa), 10 lần ức là triệu (độ lạc xoa), 10 lần triệu là mười triệu (câu chi), 10 lần mười triệu là trăm triệu (mạt đà), 10 lần trăm triệu là tỉ (a dữu đa), 10 lần tỉ là mười tỉ (đại a dữu đa), 10 lần mười tỉ là trăm tỉ (na dữu đa). Trăm ngàn câu chi na dữu đa là số 1 với 23 số 0 tiếp theo.</p>
+<p class="viet">Ghi Chú (73)</p>
+<p class="viet">Lời có trí này sao không mật ý: sát chính văn thì là ai có trí bảo không mật ý. Dịch như vậy không bằng dịch như đã dịch.</p>
+<p class="viet">Ghi Chú (73B)</p>
+<p class="viet">Ba thứ như vậy, Như lai căn cứ mà nói lời trên: sát chính văn là 3 thứ như vậy Như lai đã nói rõ. Dịch như vậy cũng không bằng như đã dịch.</p>
+<p class="viet">Ghi Chú (74)</p>
+<p class="viet">Các hành của phân biệt biết đến và biến kế dựa vào: Đây là một danh từ, có nghĩa là các hành mà cái biết biết đến và cái chấp dựa vào. Như vậy có thể chỉ cần nói các hành cũng đủ. Các hành: coi lại ghi chú 38.</p>
+<p class="viet">Ghi Chú (75)</p>
+<p class="viet">Tỳ thấp phược: 1 loại thần dược làm cho thuốc khác được thần hiệu.</p>
+<p class="viet">Ghi Chú (76)</p>
+<p class="viet">Bột vẽ màu: sát chính văn là đất vẽ màu (thể họa địa).</p>
+<p class="viet">Ghi Chú (77)</p>
+<p class="viet">Lại làm ... các kinh ấy: làm cho mật ý trong các kinh bất liễu nghĩa được rõ ra.</p>
+<p class="viet">Ghi Chú (78)</p>
+<p class="viet">Rừng Ban cho ... sa xuống: tức Lộc uyển thường nói.</p>
+<p class="viet">Ghi Chú (79)</p>
+<p class="viet">Nhất thế thừa: cỗ xe đủ cả. Nhất thừa bao gồm cả 3 thừa nên có tên như vậy.</p>
+<p class="viet">Ghi Chú (80)</p>
+<p class="viet">Sổ, toán, kế, dụ, ô ba ni sát đàm: sổ toán kế dụ thì hãy tham khảo Vạn 34/416. Còn ô ba ni sát đàm thì Ấn có 60 cấp về số (Tàu có 15), cấp cuối cùng là ô ba ni sát đàm.</p>
+<p class="viet">Ghi Chú (81)</p>
+<p class="viet">Sự sơ hở: là các lậu, dị danh của phiền não. Dịch thật sát là sự rỉ lọt.</p>
+<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 5 quyển » » Xem quyển tiếp theo »</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Các ghi chú cuối giải nại-lạc-ca là thế giới không vui, các loại chướng ngại, kinh chưa hoàn hảo, thấy không tánh, đơn vị số, các câu chỉnh cú, thuốc tỳ-thấp-phược, bột vẽ màu, Lộc Uyển, nhất thế thừa bao gồm ba thừa, các đơn vị so sánh, và sự sơ hở là các lậu. Dòng cuối ghi kinh gồm năm quyển.
+
+### Đoạn 23
+
+<div class="kinh"><div class="kinh-head">Đoạn 23 - HT. Thích Trí Quang</div><div class="kinh-body">
+<p class="viet">Phẩm sáu: Du Dà (82)</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Quang; trích nguyên văn trọn đoạn</span></div></div>
+
+Cuối bài chuyển sang tiêu đề Phẩm sáu: Du-già, nói về chỉ quán.
 
 ## Ý nghĩa
 
@@ -360,7 +686,6 @@ So sánh:
 <p class="viet">Ghi Chú (81)</p>
 <p class="viet">Sự sơ hở: là các lậu, dị danh của phiền não. Dịch thật sát là sự rỉ lọt.</p>
 <p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 5 quyển » » Xem quyển tiếp theo »</p>
-<p class="viet">Tải về dạng file RTF</p>
 <p class="viet">Phẩm sáu: Du Dà (82)</p>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T16 no. 676</div><div class="kinh-body">
@@ -437,4 +762,3 @@ So sánh:
 - **Hán văn T676:** CBETA, T16, no. 676, 解深密經, 唐 玄奘譯, quyển 2 — <a href="https://cbetaonline.dila.edu.tw/zh/T0676_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Bản Việt T676:** HT. Thích Trí Quang dịch, "Kinh Giải Thâm Mật" — <a href="https://rongmotamhon.net/xem-kinh_kinh-giai-tham-mat_cmmmmglc_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chỉ trích phần Chính Văn; không trích phần Lược Giải của dịch giả.
 - **Pāli SN 22.95:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/sn22.95/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
-- Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.

@@ -288,8 +288,6 @@ So hai kinh:
 <p class="viet">[6] Trí nhân, tức là Bồ đề tâm, v.v.., trí quả, tức là Phật quả.</p>
 <p class="viet">[7] Nhân trí là trí biết rõ tâm hành của chúng sinh, thời trí là trí biết rõ thời gian, tướng trí là trí biết rõ tất cả tướng nhân, tướng quả, tướng sai biệt, v.v...</p>
 <p class="viet">[8] Tám pháp thế gian, còn gọi là bát phong, tức là lợi, suy, hủy, dự, xưng, ky, khổ, lạc.</p>
-<p class="viet">« Kinh này có tổng cộng 7 quyển » » Xem quyển tiếp theo »</p>
-<p class="viet">Tải về dạng file RTF</p>
 <p class="viet">Phẩm Bảy</p>
 <p class="viet">Phát Nguyện</p>
 <p class="viet">Thiện Sinh bạch Phật: “Kính bạch Đức Thế Tôn! Ai là người có thể tu nghiệp ba mươi hai tướng?”</p>
@@ -405,7 +403,6 @@ So hai kinh:
 <p class="viet">[14] Đoạn trừ văn căn: từ trình độ “văn sở thành tuệ”, tiến lên trình độ “tư sở thành tuệ”, mà chứng đắc căn bổn trí, tức là đoạn trừ “những lời đã được nghe” nghĩa là không còn chấp trước và ngữ ngôn văn tự.</p>
 <p class="viet">[15] Tám điều tà ngụy: là tám điều tương phản với bát chánh, tức là tà ngữ, tà kiến, tà nghiệp, tà tinh tiến, tà định, tà mệnh, tà niệm và tà tư duy.</p>
 <p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 7 quyển » » Xem quyển tiếp theo »</p>
-<p class="viet">Tải về dạng file RTF</p>
 <p class="viet">Phẩm Mười Ba</p>
 <p class="viet">Thâu Phục Đệ Tử</p>
 <p class="viet">Thiện Sinh bạch Phật: “Kính bạch Đức Thế Tôn! Bồ tát sau khi đầy đủ hai pháp trang nghiêm, làm sao thâu phục đệ tử của mình?”</p>

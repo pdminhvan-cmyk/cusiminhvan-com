@@ -657,7 +657,6 @@ So hai kinh:
 <p class="viet">Cuối cùng vẫn thành Phật.</p>
 <p class="viet">QUYỂN NHÌ HẾT</p>
 <p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 4 quyển » » Xem quyển tiếp theo »</p>
-<p class="viet">Tải về dạng file RTF</p>
 <p class="viet">Khi ấy, Thế Tôn bảo Đại Huệ bồ tát rằng:</p>
 <p class="viet">- Nay ta sẽ thuyết tướng thông phân biệt của ý sanh thân, ngươi hãy lắng nghe và khéo ghi nhớ.</p>
 <p class="viet">Đại Huệ bồ tát bạch Phật rằng:</p>

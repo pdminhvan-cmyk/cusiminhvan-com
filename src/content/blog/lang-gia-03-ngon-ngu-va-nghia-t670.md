@@ -524,7 +524,6 @@ So hai kinh:
 <p class="viet">Nếu lìa nơi ngôn thuyết,</p>
 <p class="viet">Phật nói Vô Sở thuyết.</p>
 <p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 4 quyển » » Xem quyển tiếp theo »</p>
-<p class="viet">Tải về dạng file RTF</p>
 <p class="viet">Khi ấy, Đại Huệ Bồ Tát bạch Phật rằng :</p>
 <p class="viet">- Thế Tôn! Cúi xin vì chúng sanh thuyết Tam Miệu Tam Phật Đà, khiến con và các Đại Bồ Tát đối với tự tánh của Như Lai, khéo tự giác và giác tha.</p>
 <p class="viet">Phật bảo Đại Huệ :</p>
