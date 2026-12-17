@@ -62,7 +62,7 @@ Cùng với bài tựa An Ban, bài tựa này cho thấy Khương Tăng Hội n
 
 ## Đọc tiếp
 
-- [Bài tựa An Ban Thủ Ý Kinh](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
+- [Bài tựa An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-01-bai-tua-khuong-tang-hoi/)
 - [Tiểu sử Khương Tăng Hội](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/)
 - [Lục Độ Tập Kinh: tổng quan](/blog/luc-do-tap-kinh-tong-quan/)
 - [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)

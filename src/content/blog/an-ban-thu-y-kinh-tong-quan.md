@@ -32,7 +32,7 @@ Kinh tóm phép tu thành "mười trí" (thập hiệt), trong đó sáu bậc 
 
 <div class="kinh"><div class="kinh-head">Mười trí của An Ban - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">An ban Thủ ý có mười thông tuệ là Sổ tức, Tương tùy, Chỉ, Quán, Hoàn, Tịnh, Tứ đế. Đó là mười trí thành tựu; nếu hợp với kinh ba mươi bảy phẩm thì hạnh thành tựu.</p>
-<span class="kinh-cite">Việt: Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+<span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="http://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
 Chi tiết từng phép xem [Sáu phép trong An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-sau-phep-so-tuc-tuong-tuy-chi-quan-hoan-tinh/).
 
@@ -55,7 +55,6 @@ Vì Khương Tăng Hội sinh trưởng ở Giao Chỉ, giới nghiên cứu Vi�
 
 ## Đọc tiếp
 
-- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
 - [Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/)
 - [Lục Độ Tập Kinh: tổng quan](/blog/luc-do-tap-kinh-tong-quan/)
 - [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
@@ -77,3 +76,5 @@ Toàn văn Phật Thuyết Đại An Ban Thủ Ý Kinh (T602) được đăng tr
 - Hán: Phật Thuyết Đại An Ban Thủ Ý Kinh (佛說大安般守意經), T15 no. 602, bản CBETA.
 - Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh.
 - Phiên âm Hán-Việt trong các khối trích là phiên âm máy (bảng âm Hán-Việt), chỉ để tham khảo cách đọc, có thể sai ở chữ đa âm.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=muoi tri = sau phep + bon de, kinh gop; da trich nguyen van -->

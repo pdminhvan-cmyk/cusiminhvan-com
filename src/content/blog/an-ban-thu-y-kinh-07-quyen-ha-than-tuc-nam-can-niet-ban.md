@@ -43,42 +43,42 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 172a03–172b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_002" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn thần túc, ý bay, năm căn - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Bốn Thần t�c:</p>
-<p class="viet">1. Thần t�c th�n.</p>
-<p class="viet">2. Thần t�c miệng.</p>
-<p class="viet">3. Thần t�c �.</p>
-<p class="viet">4. Thần t�c đạo.</p>
-<p class="viet">Nghĩ bay m� niệm chẳng muốn diệt l� chẳng theo đạo vậy.</p>
-<p class="viet">Bốn Y-đề-b�t: Bốn l� số lượng, Y-đề l� dừng, B�t I� thần t�c. Muốn bay liền bay được, c� khi tinh tấn ngồi bảy ng�y liền được, hoặc c� khi đến bảy th�ng hay bảy năm. Được thần t�c c� thể ở tại thế gian l�u chẳng chết nhờ c� thuốc:</p>
-<p class="viet">1. � chẳng chuyển.</p>
-<p class="viet">2. T�n.</p>
+<p class="viet">Bốn Thần túc:</p>
+<p class="viet">1. Thần túc thân.</p>
+<p class="viet">2. Thần túc miệng.</p>
+<p class="viet">3. Thần túc ý.</p>
+<p class="viet">4. Thần túc đạo.</p>
+<p class="viet">Nghĩ bay mà niệm chẳng muốn diệt là chẳng theo đạo vậy.</p>
+<p class="viet">Bốn Y-đề-bát: Bốn là số lượng, Y-đề là dừng, Bát Ià thần túc. Muốn bay liền bay được, có khi tinh tấn ngồi bảy ngày liền được, hoặc có khi đến bảy tháng hay bảy năm. Được thần túc có thể ở tại thế gian lâu chẳng chết nhờ có thuốc:</p>
+<p class="viet">1. Ý chẳng chuyển.</p>
+<p class="viet">2. Tin.</p>
 <p class="viet">3. Niệm.</p>
-<p class="viet">4. C� đế.</p>
-<p class="viet">5. C� tuệ.</p>
-<p class="viet">Đ� l� thuốc thần t�c.</p>
-<p class="viet">Được bốn Thần t�c chẳng ở tại thế gian l�u l� do c� ba nh�n duy�n:</p>
-<p class="viet">1. Tự ch�n th�n xấu x� ấy n�n bỏ.</p>
-<p class="viet">2. Kh�ng c� người c� thể theo th�nh thọ kinh đạo n�n bỏ.</p>
-<p class="viet">3. Sợ kẻ o�n �c b�i b�ng bị tội n�n bỏ.</p>
-<p class="viet">Thần t�c c� ch�n nh�m l�: Cỡi xe, ngựa, đi nhanh, chạy cũng l� thần t�c. Cấm giới b�n ngo�i ki�n cố cũng l� thần t�c. Ch� th�nh cũng l� thần t�c. Nhẫn nhục cũng l� thần t�c. H�nh thần t�c th� � sẽ bay.</p>
+<p class="viet">4. Có đế.</p>
+<p class="viet">5. Có tuệ.</p>
+<p class="viet">Đó là thuốc thần túc.</p>
+<p class="viet">Được bốn Thần túc chẳng ở tại thế gian lâu là do có ba nhân duyên:</p>
+<p class="viet">1. Tự chán thân xấu xí ấy nên bỏ.</p>
+<p class="viet">2. Không có người có thể theo thính thọ kinh đạo nên bỏ.</p>
+<p class="viet">3. Sợ kẻ oán ác bài báng bị tội nên bỏ.</p>
+<p class="viet">Thần túc có chín nhóm là: Cỡi xe, ngựa, đi nhanh, chạy cũng là thần túc. Cấm giới bên ngoài kiên cố cũng là thần túc. Chí thành cũng là thần túc. Nhẫn nhục cũng là thần túc. Hành thần túc thì ý sẽ bay.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Sao gọi l� � bay?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- C� bốn nh�n duy�n:</p>
-<p class="viet">1. T�n.</p>
+<p class="viet">- Sao gọi là ý bay?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Có bốn nhân duyên:</p>
+<p class="viet">1. Tín.</p>
 <p class="viet">2. Tinh tấn.</p>
 <p class="viet">3. Định.</p>
-<p class="viet">4. Chẳng chuyển �.</p>
-<p class="viet">T�n g�? T�n phi h�nh.</p>
-<p class="viet">Tinh tấn g�? Phi h�nh.</p>
-<p class="viet">Định g�? Phi h�nh.</p>
-<p class="viet">Thế n�o l� chẳng chuyển �? Nghĩa l� chấp trước phi h�nh chẳng chuyển �. Th�n chẳng muốn đi m� � muốn đi liền đi. Thần t�c như vậy l� � muốn bay th� liền c� thể bay.</p>
-<p class="viet">Năm Căn v� như trồng vật bền vững mới sinh ra gốc, chẳng bền th� kh�ng c� gốc rễ. T�n l� nước mưa, chẳng chuyển � l� lực. Mu�n vật được thấy l� căn, chế ngự � l� lực. Trong T�n căn c� ba ấm: Một l� thống dương, hai l� tư tưởng, ba l� thức ấm. Trong Định căn c� một ấm l� thức ấm.</p>
-<p class="viet">Năm Căn, năm Lực, bảy Gi�c � cho d� ở trong c� một ấm, trong c� hai ấm, trong c� ba ấm, trong c� bốn ấm th� cũng đều c� ấm.</p>
+<p class="viet">4. Chẳng chuyển ý.</p>
+<p class="viet">Tín gì? Tín phi hành.</p>
+<p class="viet">Tinh tấn gì? Phi hành.</p>
+<p class="viet">Định gì? Phi hành.</p>
+<p class="viet">Thế nào là chẳng chuyển ý? Nghĩa là chấp trước phi hành chẳng chuyển ý. Thân chẳng muốn đi mà ý muốn đi liền đi. Thần túc như vậy là ý muốn bay thì liền có thể bay.</p>
+<p class="viet">Năm Căn ví như trồng vật bền vững mới sinh ra gốc, chẳng bền thì không có gốc rễ. Tín là nước mưa, chẳng chuyển ý là lực. Muôn vật được thấy là căn, chế ngự ý là lực. Trong Tín căn có ba ấm: Một là thống dương, hai là tư tưởng, ba là thức ấm. Trong Định căn có một ấm là thức ấm.</p>
+<p class="viet">Năm Căn, năm Lực, bảy Giác ý cho dù ở trong có một ấm, trong có hai ấm, trong có ba ấm, trong có bốn ấm thì cũng đều có ấm.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Đạo hạnh n�y v� duy�n g� m� c� ấm?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Do N�-ho�n kh�ng c� ấm n�n c�n lại đều c� ấm. Trong bảy Gi�c �, ba gi�c tr�n thuộc về miệng, ba gi�c giữa thuộc về th�n, một gi�c cuối thuộc về �. Thế n�o l� gi�c? �Niệm niệm l� gi�c, niệm niệm l� được. Hiểu được � n�y th� liền theo đạo. Bảy Gi�c � ngo�i l� theo sinh tử. Bảy Gi�c � trong l� theo đạo. Bảy Gi�c � trong l� kinh Ba mươi bảy phẩm. Bảy Gi�c � ngo�i l� mu�n vật. Gi�c l� nhận biết sự việc, liền theo gi�c �. C� gi�c � liền theo đạo. C� gi�c � rơi v�o tội. Gi�c kinh Ba mươi bảy phẩm liền ch�nh �, đ� l� theo đạo. Gi�c thiện �c, đ� l� rơi v�o tội.</p>
+<p class="viet">- Đạo hạnh này vì duyên gì mà có ấm?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Do Nê-hoàn không có ấm nên còn lại đều có ấm. Trong bảy Giác ý, ba giác trên thuộc về miệng, ba giác giữa thuộc về thân, một giác cuối thuộc về ý. Thế nào là giác? Niệm niệm là giác, niệm niệm là được. Hiểu được ý này thì liền theo đạo. Bảy Giác ý ngoài là theo sinh tử. Bảy Giác ý trong là theo đạo. Bảy Giác ý trong là kinh Ba mươi bảy phẩm. Bảy Giác ý ngoài là muôn vật. Giác là nhận biết sự việc, liền theo giác ý. Có giác ý liền theo đạo. Có giác ý rơi vào tội. Giác kinh Ba mươi bảy phẩm liền chánh ý, đó là theo đạo. Giác thiện ác, đó là rơi vào tội.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -98,30 +98,30 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 <div class="kinh"><div class="kinh-head">Thân ý giữ giới, tám hạnh và đạo nhân - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Hỏi:</p>
-<p class="viet">- Từ Đế th�n � giữ g�?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Th�n giữ bảy giới, � giữ ba giới. Đ� l� th�n, � giữ. Từ Đế � được dừng nghĩ l� từ bốn Đế nh�n duy�n của � dừng nghỉ. Hưu l� dừng, tức l� suy nghĩ, đắc đạo l� nhận suy nghĩ. Ham th�ch đạo ph�p sẽ h�nh đạo l� �i gi�c �. Giữ đạo chẳng mất l� Lực gi�c �. Đ� được mười hơi thở, th�n y�n ổn l� Tức gi�c �. Tự biết đ� an l� Định gi�c �. Th�n giữ �, � chẳng tẩu t�n l� tr�. Từ Đế tự tại, � ở tại sở h�nh, nghĩa l� được bốn Đế, cũng c� thể niệm bốn � chỉ, cũng c� thể niệm bốn � đoạn, cũng c� thể niệm bốn Thần t�c, cũng c� thể niệm năm Căn, năm Lực, bảy Gi�c �, t�m Hạnh. Đ� l� � tự tại.</p>
-<p class="viet">Tại sở h�nh theo Đế qu�n tức l� qu�n cốt yếu của kinh Ba mươi bảy phẩm. Đ� l� Thủ �. Gi�c nghĩa l� Gi�c đế, chẳng thọ tội nữa. T�m hạnh c� trong c� ngo�i. Th�n l� giết, trộm, d�m. Miệng l� hai lưỡi, �c khẩu, n�i dối, n�i th�u dệt. � l� ganh gh�t, s�n nhuế, ngu si. Ba ph�p đầu tr�n đ�y l� mười việc ở ngo�i, c�n năm đạo ở tại b�n trong. Từ Đế Thủ Đế: Từ l� thần, thủ l� hộ, nghĩa l� hộ ph�p chẳng phạm tội, Đế l� Đạo. Biết phi thường, khổ, kh�ng, phi th�n, bất tịnh l� thấy đ�ng. Người chẳng phải thường cho l� thường, nghĩ khổ l� vui, kh�ng cho l� c�, chẳng phải th�n lấy l�m th�n, bất tịnh cho l� tịnh đ� l� chẳng thấy đ�ng.</p>
-<p class="viet">Thế n�o thấy đ�ng?</p>
-<p class="viet">- Tin nh�n duy�n xưa, biết từ đời trước m� c�, đ� l� thấy đ�ng.</p>
-<p class="viet">Thế n�o l� xử l� đ�ng?</p>
-<p class="viet">- Suy nghĩ ph�n biệt m� c� thể đến thiện �, đ� l� xử l� đ�ng.</p>
-<p class="viet">Thế n�o l� n�i đ�ng?</p>
-<p class="viet">- Giữ lời n�i thiện, chẳng phạm ph�p, n�i lời th�ch hợp đ� gọi l� n�i đ�ng.</p>
-<p class="viet">Thế n�o l� l�m đ�ng?</p>
-<p class="viet">- Th�n l�m việc th�ch hợp kh�ng sai phạm, đ� l� l�m đ�ng.</p>
-<p class="viet">Thế n�o l� sống đ�ng?</p>
-<p class="viet">- Theo giới hạnh m� người đắc đạo, đ� l� sống đ�ng.</p>
-<p class="viet">Thế n�o l� tinh tấn đ�ng?</p>
-<p class="viet">- Tu h�nh hạnh v� vi, ng�y đ�m chẳng dừng giữa chừng, chẳng bỏ phương tiện, đ� gọi l� tinh tấn phương tiện đ�ng.</p>
-<p class="viet">Thế n�o l� niệm đ�ng?</p>
-<p class="viet">- Lu�n hướng về kinh giới, đ� gọi l� niệm đ�ng.</p>
-<p class="viet">Thế n�o l� định đ�ng?</p>
-<p class="viet">- � chẳng m� hoặc, cũng chẳng bỏ hạnh, đ� l� định đ�ng.</p>
-<p class="viet">Tu h�nh như vậy khiến cho t�m nghiệp hạnh của bậc Hiền giả đầy đủ.</p>
-<p class="viet">Đ� tu h�nh đầy đủ th� liền h�nh Đạo. T�m đ�ng, c� sống, c� l�m, m� h�nh t�m đ�ng th� mới được giải tho�t th�n chẳng phạm giới, đ� l� sống đ�ng. Tuệ, t�n, nhẫn nhục l� hạnh của th�n; � giữ g�n l� sống đ�ng Nghĩa l� kh�ng sở niệm l� đ�ng, c� sở niệm l� chẳng đ�ng. Mười hai bộ loại kinh đều nằm trong kinh Ba mươi bảy phẩm. V� như mu�n s�ng, bốn d�ng chảy đều về với biển cả.</p>
-<p class="viet">Kinh Ba mươi bảy phẩm l� ngo�i, tư duy I� trong. Tư duy ph�t sinh Đạo n�n l� trong. Đạo nh�n h�nh đạo ph�n biệt kinh Ba mươi bảy phẩm, đ� l� lạy Phật. Kinh Ba mươi bảy phẩm cũng thuộc về thế gian, cũng thuộc về đạo. Khi tụng kinh, miệng n�i, đ� l� thế gian, � nghĩ về kinh, đ� l� hợp với đạo. Tr� giới l� chế ngự th�n, Thiền l� l�m tan �. Hạnh từ nguyện, nguyện cũng từ hạnh, sở hướng của việc h�nh đạo l� chẳng rời �, � đến Phật, � chẳng trở lạỉ. Cũng c� người theo thứ lớp tu h�nh được đạo. cũng c� người chứng theo thứ lớp tu h�nh được đạo. Nghĩa l� h�nh bốn � chỉ, bốn � đoạn, bốn Thần t�c, năm Căn, năm Lực, bảy Gi�c �, t�m Hạnh, đ� l� theo thứ lớp. Sợ thế gian, gh�t th�n mạng, liền từ một niệm m� đắc đạo th� gọi l� chẳng theo thứ lớp.</p>
-<p class="viet">Đạo nh�n c� thể được ba mươi bảy phẩm m� h�nh �, c� thể chẳng thuận theo sổ tức, tương t�y, chỉ vậy. Th�n, miệng c� bảy việc; t�m, �, thức mỗi thứ c� mười việc n�n trong ba mươi bảy phẩm, bốn � chỉ, bốn � đoạn, bốn Thần t�c thuộc về ngo�i; năm Căn, năm Lực thuộc về nội. Bảy Gi�c �, t�m Hạnh được Đạo. N�-ho�n c� bốn mươi việc l� kinh Ba mươi bảy phẩm c�ng với ba kh�ng. Ph�m bốn mươi việc đều l� N�-ho�n.</p>
+<p class="viet">- Từ Đế thân ý giữ gì?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Thân giữ bảy giới, ý giữ ba giới. Đó là thân, ý giữ. Từ Đế ý được dừng nghĩ là từ bốn Đế nhân duyên của ý dừng nghỉ. Hưu là dừng, tức là suy nghĩ, đắc đạo là nhận suy nghĩ. Ham thích đạo pháp sẽ hành đạo là Ái giác ý. Giữ đạo chẳng mất là Lực giác ý. Đã được mười hơi thở, thân yên ổn là Tức giác ý. Tự biết đã an là Định giác ý. Thân giữ ý, ý chẳng tẩu tán là trì. Từ Đế tự tại, ý ở tại sở hành, nghĩa là được bốn Đế, cũng có thể niệm bốn Ý chỉ, cũng có thể niệm bốn Ý đoạn, cũng có thể niệm bốn Thần túc, cũng có thể niệm năm Căn, năm Lực, bảy Giác ý, tám Hạnh. Đó là ý tự tại.</p>
+<p class="viet">Tại sở hành theo Đế quán tức là quán cốt yếu của kinh Ba mươi bảy phẩm. Đó là Thủ ý. Giác nghĩa là Giác đế, chẳng thọ tội nữa. Tám hạnh có trong có ngoài. Thân là giết, trộm, dâm. Miệng là hai lưỡi, ác khẩu, nói dối, nói thêu dệt. Ý là ganh ghét, sân nhuế, ngu si. Ba pháp đầu trên đây là mười việc ở ngoài, còn năm đạo ở tại bên trong. Từ Đế Thủ Đế: Từ là thần, thủ là hộ, nghĩa là hộ pháp chẳng phạm tội, Đế là Đạo. Biết phi thường, khổ, không, phi thân, bất tịnh là thấy đúng. Người chẳng phải thường cho là thường, nghĩ khổ là vui, không cho là có, chẳng phải thân lấy làm thân, bất tịnh cho là tịnh đó là chẳng thấy đúng.</p>
+<p class="viet">Thế nào thấy đúng?</p>
+<p class="viet">- Tin nhân duyên xưa, biết từ đời trước mà có, đó là thấy đúng.</p>
+<p class="viet">Thế nào là xử lý đúng?</p>
+<p class="viet">- Suy nghĩ phân biệt mà có thể đến thiện ý, đó là xử lý đúng.</p>
+<p class="viet">Thế nào là nói đúng?</p>
+<p class="viet">- Giữ lời nói thiện, chẳng phạm pháp, nói lời thích hợp đó gọi là nói đúng.</p>
+<p class="viet">Thế nào là làm đúng?</p>
+<p class="viet">- Thân làm việc thích hợp không sai phạm, đó là làm đúng.</p>
+<p class="viet">Thế nào là sống đúng?</p>
+<p class="viet">- Theo giới hạnh mà người đắc đạo, đó là sống đúng.</p>
+<p class="viet">Thế nào là tinh tấn đúng?</p>
+<p class="viet">- Tu hành hạnh vô vi, ngày đêm chẳng dừng giữa chừng, chẳng bỏ phương tiện, đó gọi là tinh tấn phương tiện đúng.</p>
+<p class="viet">Thế nào là niệm đúng?</p>
+<p class="viet">- Luôn hướng về kinh giới, đó gọi là niệm đúng.</p>
+<p class="viet">Thế nào là định đúng?</p>
+<p class="viet">- Ý chẳng mê hoặc, cũng chẳng bỏ hạnh, đó là định đúng.</p>
+<p class="viet">Tu hành như vậy khiến cho tám nghiệp hạnh của bậc Hiền giả đầy đủ.</p>
+<p class="viet">Đã tu hành đầy đủ thì liền hành Đạo. Tám đúng, có sống, có làm, mà hành tám đúng thì mới được giải thoát thân chẳng phạm giới, đó là sống đúng. Tuệ, tín, nhẫn nhục là hạnh của thân; ý giữ gìn là sống đúng Nghĩa là không sở niệm là đúng, có sở niệm là chẳng đúng. Mười hai bộ loại kinh đều nằm trong kinh Ba mươi bảy phẩm. Ví như muôn sông, bốn dòng chảy đều về với biển cả.</p>
+<p class="viet">Kinh Ba mươi bảy phẩm là ngoài, tư duy Ià trong. Tư duy phát sinh Đạo nên là trong. Đạo nhân hành đạo phân biệt kinh Ba mươi bảy phẩm, đó là lạy Phật. Kinh Ba mươi bảy phẩm cũng thuộc về thế gian, cũng thuộc về đạo. Khi tụng kinh, miệng nói, đó là thế gian, ý nghĩ về kinh, đó là hợp với đạo. Trì giới là chế ngự thân, Thiền là làm tan ý. Hạnh từ nguyện, nguyện cũng từ hạnh, sở hướng của việc hành đạo là chẳng rời ý, ý đến Phật, ý chẳng trở lạỉ. Cũng có người theo thứ lớp tu hành được đạo. cũng có người chứng theo thứ lớp tu hành được đạo. Nghĩa là hành bốn Ý chỉ, bốn Ý đoạn, bốn Thần túc, năm Căn, năm Lực, bảy Giác ý, tám Hạnh, đó là theo thứ lớp. Sợ thế gian, ghét thân mạng, liền từ một niệm mà đắc đạo thì gọi là chẳng theo thứ lớp.</p>
+<p class="viet">Đạo nhân có thể được ba mươi bảy phẩm mà hành ý, có thể chẳng thuận theo sổ tức, tương tùy, chỉ vậy. Thân, miệng có bảy việc; tâm, ý, thức mỗi thứ có mười việc nên trong ba mươi bảy phẩm, bốn Ý chỉ, bốn Ý đoạn, bốn Thần túc thuộc về ngoài; năm Căn, năm Lực thuộc về nội. Bảy Giác ý, tám Hạnh được Đạo. Nê-hoàn có bốn mươi việc là kinh Ba mươi bảy phẩm cùng với ba không. Phàm bốn mươi việc đều là Nê-hoàn.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -141,24 +141,24 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 <div class="kinh"><div class="kinh-head">Sổ tức có phải Nê-hoàn, vì sao có năm căn - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Hỏi:</p>
-<p class="viet">- Sổ tức l� N�-ho�n hay chẳng phải?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Sổ tức, tương t�y, đầu mũi dừng � m� c� sở trước th� chẳng l� N�-ho�n.</p>
+<p class="viet">- Sổ tức là Nê-hoàn hay chẳng phải?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Sổ tức, tương tùy, đầu mũi dừng ý mà có sở trước thì chẳng là Nê-hoàn.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- N�-ho�n l� c� chăng?</p>
+<p class="viet">- Nê-hoàn là có chăng?</p>
 <p class="viet">Đấp:</p>
-<p class="viet">- N�-ho�n l� kh�ng c� m� chỉ l� khổ diệt, một t�n l� � tận.</p>
+<p class="viet">- Nê-hoàn là không có mà chỉ là khổ diệt, một tên là Ý tận.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Niết-b�n l� Diệt?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Chỉ l� thiện, �c diệt! Tri h�nh l� c� l�c c� thể h�nh bốn � chỉ, c� l�c c� thể h�nh bốn � đoạn, c� l�c c� thể h�nh bốn Thần t�c, c� l�c c� thể h�nh năm Căn, năm Lực, bảy Gi�c �, t�m Hạnh. Đế tức l� biết định loạn. Định l� biết h�nh, loạn l� chẳng biết h�nh.</p>
+<p class="viet">- Niết-bàn là Diệt?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Chỉ là thiện, ác diệt! Tri hành là có lúc có thể hành bốn Ý chỉ, có lúc có thể hành bốn Ý đoạn, có lúc có thể hành bốn Thần túc, có lúc có thể hành năm Căn, năm Lực, bảy Giác ý, tám Hạnh. Đế tức là biết định loạn. Định là biết hành, loạn là chẳng biết hành.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- V� sao c� năm Căn, năm Lực, bảy Gi�c �, t�m Hạnh?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Người c� năm Căn n�n đạo c� năm Căn, người c� năm Lực n�n đạo c� năm Lực, người c� bảy kết sử n�n đạo c� bảy Gi�c �, h�nh c� t�m đ�ng n�n đạo c� t�m thứ. T�y bệnh cho thuốc nh�n duy�n tương ửng.</p>
-<p class="viet">Mắt thọ sắc, tai nghe tiếng, mũi ngửi hương, miệng nếm vị, th�n tham mịn l�ng, đ� l� năm Căn.</p>
-<p class="viet">V� sao gọi l� căn? Đ� thọ sẽ lại sinh n�n gọi l� căn. Chẳng thọ sắc, thanh, hương, vị, trơn mịn, đ� l� lực. Chẳng rơi v�o bảy sử l� gi�c �. Đ� l� t�m đ�ng l� th�ch hợp đạo hạnh.</p>
-<p class="viet">Năm Căn l� bền �, năm Lực l�m chẳng chuyển �. Bảy gi�c l� � ch�nh. T�m Hạnh l� � đ�ng.</p>
+<p class="viet">- Vì sao có năm Căn, năm Lực, bảy Giác ý, tám Hạnh?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Người có năm Căn nên đạo có năm Căn, người có năm Lực nên đạo có năm Lực, người có bảy kết sử nên đạo có bảy Giác ý, hành có tám đúng nên đạo có tám thứ. Tùy bệnh cho thuốc nhân duyên tương ửng.</p>
+<p class="viet">Mắt thọ sắc, tai nghe tiếng, mũi ngửi hương, miệng nếm vị, thân tham mịn láng, đó là năm Căn.</p>
+<p class="viet">Vì sao gọi là căn? Đã thọ sẽ lại sinh nên gọi là căn. Chẳng thọ sắc, thanh, hương, vị, trơn mịn, đó là lực. Chẳng rơi vào bảy sử là giác ý. Đã là tám đúng là thích hợp đạo hạnh.</p>
+<p class="viet">Năm Căn là bền ý, năm Lực làm chẳng chuyển ý. Bảy giác là ý chánh. Tám Hạnh là ý đúng.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -177,11 +177,11 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 <div class="kinh"><div class="kinh-head">Ý thiện, ý đạo, ba trí, sáu thông và lời ghi cuối - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Hỏi:</p>
-<p class="viet">- Những g� l� � thiện? Những g� l� � đạo?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Bốn � chỉ, bốn � đoạn, bốn Thần t�c, năm Căn, năm Lực, đ� l� � thiện. Bảy Gi�c �, t�m Hạnh, đ� l� � đạo. C� thiện đạo, c� thiện thế gian: Từ bốn � chỉ đến năm Căn, năm Lực, đ� l� đạo thiện. Chẳng d�m, hai lưỡi, �c khẩu, n�i dối, th�u dệt, tham, s�n, si, đ� l� thế gian thiện. Thấy Đế l� biết mu�n vật đều phải diệt, đ� l� thấy Đế. Mu�n vật hư r�, th�n phải chết, n�n chẳng lấy l�m lo, đ� l� qu�n Đế. � ngang, � chạy, liền quở tr�ch chế ngự được, đ� l� trừ tội. C�c �c đến chẳng thọ l� Thiền. Nhất t�m nội �, mười hai việc l� tr� tuệ.</p>
-<p class="viet">Bảy l� sổ tức, t�m l� tương t�y, ch�n l� chỉ, mười l� qu�n, mười một l� ho�n, mười hai l� tịnh. Đ� l� mười hai việc b�n trong.</p>
-<p class="viet">Mười hai việc ở ngo�i nữa l�:</p>
+<p class="viet">- Những gì là ý thiện? Những gì là ý đạo?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Bốn Ý chỉ, bốn Ý đoạn, bốn Thần túc, năm Căn, năm Lực, đó là ý thiện. Bảy Giác ý, tám Hạnh, đó là ý đạo. Có thiện đạo, có thiện thế gian: Từ bốn Ý chỉ đến năm Căn, năm Lực, đó là đạo thiện. Chẳng dâm, hai lưỡi, ác khẩu, nói dối, thêu dệt, tham, sân, si, đó là thế gian thiện. Thấy Đế là biết muôn vật đều phải diệt, đó là thấy Đế. Muôn vật hư rã, thân phải chết, nên chẳng lấy làm lo, đó là quán Đế. Ý ngang, ý chạy, liền quở trách chế ngự được, đó là trừ tội. Các ác đến chẳng thọ là Thiền. Nhất tâm nội ý, mười hai việc là trí tuệ.</p>
+<p class="viet">Bảy là sổ tức, tám là tương tùy, chín là chỉ, mười là quán, mười một là hoàn, mười hai là tịnh. Đó là mười hai việc bên trong.</p>
+<p class="viet">Mười hai việc ở ngoài nữa là:</p>
 <p class="viet">1. Mắt.</p>
 <p class="viet">2. Sắc.</p>
 <p class="viet">3. Tai.</p>
@@ -190,25 +190,25 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <p class="viet">6. Hương.</p>
 <p class="viet">7. Miệng.</p>
 <p class="viet">8. Vị.</p>
-<p class="viet">9. Th�n.</p>
+<p class="viet">9. Thân.</p>
 <p class="viet">10. Trơn mịn.</p>
-<p class="viet">11. �.</p>
+<p class="viet">11. Ý.</p>
 <p class="viet">12. Thọ dục.</p>
-<p class="viet">Đ� l� mười hai việc b�n ngo�i.</p>
-<p class="viet">Thuật-x� tức l� tr�. Gồm c� ba tr�:</p>
-<p class="viet">1. Tr� biết cha mẹ, anh em, vợ con của v� số đời.</p>
-<p class="viet">2. Tr� biết trắng đen, d�i ngắn của v� số đời, biết điều suy nghĩ trong l�ng của người kh�c.</p>
-<p class="viet">3. Tr� độc hại đ� cắt đứt.</p>
-<p class="viet">Đ� l� ba vậy.</p>
-<p class="viet">Sa-la-nọa-đ�i l� s�u th�ng tr�:</p>
-<p class="viet">1. Thần t�c.</p>
-<p class="viet">2. Nghe th�ng suốt.</p>
-<p class="viet">3. Biết � người kh�c.</p>
-<p class="viet">4. Biết vốn từ đ�u đến.</p>
-<p class="viet">5. Biết v�ng sinh về chỗ n�o.</p>
+<p class="viet">Đó là mười hai việc bên ngoài.</p>
+<p class="viet">Thuật-xà tức là trí. Gồm có ba trí:</p>
+<p class="viet">1. Trí biết cha mẹ, anh em, vợ con của vô số đời.</p>
+<p class="viet">2. Trí biết trắng đen, dài ngắn của vô số đời, biết điều suy nghĩ trong lòng của người khác.</p>
+<p class="viet">3. Trí độc hại đã cắt đứt.</p>
+<p class="viet">Đó là ba vậy.</p>
+<p class="viet">Sa-la-nọa-đãi là sáu thông trí:</p>
+<p class="viet">1. Thần túc.</p>
+<p class="viet">2. Nghe thông suốt.</p>
+<p class="viet">3. Biết ý người khác.</p>
+<p class="viet">4. Biết vốn từ đâu đến.</p>
+<p class="viet">5. Biết vãng sinh về chỗ nào.</p>
 <p class="viet">6. Biết lậu tận.</p>
-<p class="viet">Đ� l� s�u vậy.</p>
-<p class="viet">Ghi ch�: Kinh n�y căn cứ v�o b�i tựa đầu quyển k�nh v� xem kinh văn, tựa như người ch�p. Lẫn lộn giữa kinh v� ch� th�ch chẳng ph�n biệt m� ch�p liền với nhau. Đ�ng lẽ phả� ph�n ra m� ch� giải. Nhưng thường thường c� nhiều chỗ chẳng thể ph�n ra được, n�n chẳng d�m tự chuy�n ph�n tiết m� để lại cho bậc hậu hiền vậy.</p>
+<p class="viet">Đó là sáu vậy.</p>
+<p class="viet">Ghi chú: Kinh này căn cứ vào bài tựa đầu quyển kính và xem kinh văn, tựa như người chép. Lẫn lộn giữa kinh và chú thích chẳng phân biệt mà chép liền với nhau. Đáng lẽ phảí phân ra mà chú giải. Nhưng thường thường có nhiều chỗ chẳng thể phân ra được, nên chẳng dám tự chuyên phân tiết mà để lại cho bậc hậu hiền vậy.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -223,7 +223,6 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 - [An Ban Thủ Ý Kinh: tổng quan](/blog/an-ban-thu-y-kinh-tong-quan/)
 - [Sáu phép trong An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-sau-phep-so-tuc-tuong-tuy-chi-quan-hoan-tinh/)
-- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
 - Tra cứu: [An Ban Thủ Ý Kinh](/tra-cuu/an-ban-thu-y-kinh/)
 
 ## Nguồn tham khảo

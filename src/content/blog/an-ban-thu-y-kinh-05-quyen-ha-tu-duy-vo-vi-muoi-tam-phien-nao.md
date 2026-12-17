@@ -41,13 +41,13 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 168b08–168c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_002" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Tự giác, tự tri và tư duy đạo vô vi - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">PHẬT THUYẾT ĐẠI AN BAN THỦ � KINH</p>
-<p class="viet">�QUYỂN HẠ</p>
-<p class="viet">Hơi thở ra, hơi thở v�o tự hiểu, hơi thở ra, hơi thở v�o tự biết. Đang l�c ấy l� hiểu, về sau l� biết. Hiểu l� hiểu hơi thở d�i, ngắn. Biết l� biết hơi thở sinh, diệt, th�, tế, chậm, mau. Hơi thở ra, hơi thở v�o hiểu hết t�m l� hay biết hơi thở ra v�o, l�c muốn b�o l� hết, cũng cho l� th�n, mu�n vật sinh lại diệt. T�m l� t�m �. Thấy qu�n rỗng kh�n l�, h�nh đạo được qu�n, chẳng c�n thấy th�n th� liền rơi v�o trống rỗng. Kh�ng sở hữu l� � kh�ng c� chỗ b�m. � c� chỗ b�m l� do c� chỗ. Cắt đứt s�u nhập liền được hiền minh. Hiền gọi l� th�n, minh gọi l� đạo vậy. Biết chỗ n�o ra, chỗ n�o diệt l� v� như nghĩ về đ�, đ� ra, gỗ v�o th� đ� liền diệt. Năm ấm cũng vậy, sắc ra thống dương v�o, thống dương ra tư tưởng v�o, tư tưởng ra sinh tử v�o, sinh tử ra thức v�o. Đ� ph�n biệt thế mới theo kinh Ba mươi bảy phẩm.</p>
+<p class="viet">PHẬT THUYẾT ĐẠI AN BAN THỦ Ý KINH</p>
+<p class="viet"> QUYỂN HẠ</p>
+<p class="viet">Hơi thở ra, hơi thở vào tự hiểu, hơi thở ra, hơi thở vào tự biết. Đang lúc ấy là hiểu, về sau là biết. Hiểu là hiểu hơi thở dài, ngắn. Biết là biết hơi thở sinh, diệt, thô, tế, chậm, mau. Hơi thở ra, hơi thở vào hiểu hết tâm là hay biết hơi thở ra vào, lúc muốn báo là hết, cũng cho là thân, muôn vật sinh lại diệt. Tâm là tâm Ý. Thấy quán rỗng khôn là, hành đạo được quán, chẳng còn thấy thân thì liền rơi vào trống rỗng. Không sở hữu là ý không có chỗ bám. Ý có chỗ bám là do có chỗ. Cắt đứt sáu nhập liền được hiền minh. Hiền gọi là thân, minh gọi là đạo vậy. Biết chỗ nào ra, chỗ nào diệt là ví như nghĩ về đá, đá ra, gỗ vào thì đá liền diệt. Năm ấm cũng vậy, sắc ra thống dương vào, thống dương ra tư tưởng vào, tư tưởng ra sinh tử vào, sinh tử ra thức vào. Đã phân biệt thế mới theo kinh Ba mươi bảy phẩm.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Thế n�o l� tư duy đạo v� v�?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Tư l� t�nh to�n, duy l� nghe. V� l� chẳng nghĩ đến mu�n vật, vi l� đ�ng như lời n�i l�m, đạo l� được, n�n n�i rằng, tư duy đạo v� vi vậy. Tư l� nghĩ, Duy l� ph�n biệt trắng đen. Đen l� sinh tử, trắng l� đạo. Đạo kh�ng sở hữu m� đ� ph�n biệt kh�ng sở hữu th� kh�ng l�m g�, n�n n�i rằng tư duy đạo v� vi. Nếu chấp c� việc l�m, chỗ b�m v�u l� chẳng phải tư duy. Tư cũng l� vật, duy l� hiểu �; hiểu � th� liền biết mười hai việc nh�n duy�n. Cũng gọi tư l� nghĩ, duy l� suy x�t vậy. Cắt đứt sinh tử được thần t�c, nghĩa l� � c� nghĩ l� sinh, kh�ng nghĩ l� chết. Được thần t�c th� c� thể bay đi n�n n�i rằng sinh tử phải cắt đứt.</p>
+<p class="viet">- Thế nào là tư duy đạo vô ví?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Tư là tính toán, duy là nghe. Vô là chẳng nghĩ đến muôn vật, vi là đúng như lời nói làm, đạo là được, nên nói rằng, tư duy đạo vô vi vậy. Tư là nghĩ, Duy là phân biệt trắng đen. Đen là sinh tử, trắng là đạo. Đạo không sở hữu mà đã phân biệt không sở hữu thì không làm gì, nên nói rằng tư duy đạo vô vi. Nếu chấp có việc làm, chỗ bám víu là chẳng phải tư duy. Tư cũng là vật, duy là hiểu ý; hiểu ý thì liền biết mười hai việc nhân duyên. Cũng gọi tư là nghĩ, duy là suy xét vậy. Cắt đứt sinh tử được thần túc, nghĩa là ý có nghĩ là sinh, không nghĩ là chết. Được thần túc thì có thể bay đi nên nói rằng sinh tử phải cắt đứt.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -66,30 +66,30 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 168c05–169b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_002" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Năm ý của thần túc, quán và chứng tận - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Được thần t�c c� năm �:</p>
+<p class="viet">Được thần túc có năm ý:</p>
 <p class="viet">1. Hỷ.</p>
 <p class="viet">2. Tin.</p>
 <p class="viet">3. Tinh tấn.</p>
 <p class="viet">4. Định.</p>
-<p class="viet">5. Th�ng.</p>
-<p class="viet">Niệm bốn Thần t�c chẳng tận lực th� được năm th�ng, niệm tận lực th� tự tại hướng đến s�u th�ng. L�m đạo nh�n bốn Thần t�c được năm th�ng, nếu tận � c� thể được s�u th�ng. Tận � nghĩa l� � mu�n vật chẳng muốn vậy.</p>
-<p class="viet">1. T�n.</p>
+<p class="viet">5. Thông.</p>
+<p class="viet">Niệm bốn Thần túc chẳng tận lực thì được năm thông, niệm tận lực thì tự tại hướng đến sáu thông. Làm đạo nhân bốn Thần túc được năm thông, nếu tận ý có thể được sáu thông. Tận ý nghĩa là ý muôn vật chẳng muốn vậy.</p>
+<p class="viet">1. Tín.</p>
 <p class="viet">2. Tinh tấn.</p>
-<p class="viet">3. �.</p>
+<p class="viet">3. Ý.</p>
 <p class="viet">4. Định.</p>
-<p class="viet">5. Th�ng tuệ.</p>
-<p class="viet">Năm việc n�y l� bốn Thần t�c. Niệm l� lực gồm c� s�u việc. Theo T�n l� thuộc về niệm bốn Thần t�c. Theo Hỷ, theo N�ệm, theo Tinh tấn, theo Định, theo Tuệ th� thuộc năm căn vậy. Theo Hỷ định gọi l� T�n đạo, theo Lực định gọi l� Tinh tấn, theo � định gọi l� � niệm định, theo Th� định gọi l� h�nh đạo vậy. V� gieo trồng n�n c� gốc, việc hữu vi đều l� �c, sinh ra tư tưởng chẳng thể thắng được, nghĩa l� đắc thiền th� nhận ch�nh l� lực, cũng nghĩa l� �c chẳng thể thắng thiện. V� diệt lại khởi l�n n�n l� lực. Lực định th� �c � muốn đến chẳng thể hoại được thiện � n�n l� lực định vậy.</p>
-<p class="viet">Đạo nh�n h�nh đạo chưa đắc Qu�n th� phải nỗ lực đắc qu�n. Đối với đối tượng qu�n, m� � chẳng chuyển l� đắc qu�n. Dừng �c l� một ph�p, ngồi thiền qu�n hai ph�p, c� khi qu�n th�n, c� khi qu�n �, c� khi qu�n hơi thở, c� khi qu�n c�, c� khi qu�n kh�ng� tại nơi nh�n duy�n n�n ph�n biệt qu�n. Dừng một ph�p �c, qu�n hai ph�p �c cho đến hết - Chỉ qu�n l� qu�n đạo. �c chưa hết chẳng thấy đạo, �c đ� hết rồi mới được nh�n thấy đạo vậy. Dừng một ph�p �c l� biết c� thể ngăn chận tất cả �c; chẳng chấp trước � l� Chỉ, cũng l� được sổ tức, tương t�y, chỉ. Được sổ tức, tương t�y, chỉ tức l� dừng một ph�p �c, m� �c đ� dừng th� liền được qu�n, l� qu�n hai ph�p, l� được bốn Đế, l� h�nh tịnh. Sẽ lại t�c tịnh l� biết khổ th� bỏ tập, biết tận th� h�nh đạo, như khi mặt trời mọc th� tịnh chuyển ra mười hai cửa.</p>
-<p class="viet">Kinh n�i rằng, theo đạo th� được giải tho�t, trừ tối thấy s�ng như khỉ mặt trời mọc. V� như mặt trời mọc thấy được nhiều nơi v� loại bỏ b�ng tối, m� tối l� khổ. V� sao biết n� l� khổ? V� c� nhiều sự ngăn ngại n�n biết l� khổ.</p>
-<p class="viet">Thế n�o l� bỏ tập? Đ� l� chẳng tạo t�c sự việc.</p>
-<p class="viet">Thế n�o l� chứng tận? Đ� l� kh�ng sở hữu. Đạo l� nhận thức r� Khổ, cắt đứt Tập, chứng Tận v� niệm Đạo. Bất từ khổ sinh, chẳng bị khổ th� cũng kh�ng c� thức. Đ� l� Khổ. Chứng tận l� biết người đều phải gi�, bệnh, chết. Chứng l� biết vạn vật đều phải diệt. Đ� l� chứng tận. V� như mặt trời mọc l�m bốn việc:</p>
-<p class="viet">1. Trừ tối như l� tr� tuệ c� thể hoại ngu si.</p>
-<p class="viet">2. Chiếu s�ng, nghĩa l� ngu si trừ rồỉ chỉ c�n tr� tuệ.</p>
-<p class="viet">3. Thấy sắc mu�n vật l� thấy những chất dơ bẩn của th�n.</p>
-<p class="viet">4. Th�nh thục mu�n vật.</p>
-<p class="viet">Giả sử kh�ng c� mặt trời, mặt trăng th� vạn vật chẳng th�nh thục. Con người kh�ng c� tr� tuệ th� � ngu si chẳng bị nấu ch�n. Phần l�m đầu ti�n tr�n đều l�m l�, việc l�m khi đ� l�m th� chẳng ph�n biệt n�i. Nghĩa l� h�nh năm điều đ�ng. Niệm, th�n, t�m đều l�m. Theo Đế niệm ph�p, � b�m v�o trong ph�p, theo Đế niệm ph�p m� � b�m v�o sở niệm ph�t sinh th� cầu sinh tử, được sinh tử, cầu Đạo được đạo, trong ngo�i t�y theo sự sinh khởi của �. Đ� l� Niệm ph�p.</p>
-<p class="viet">� b�m v�o ph�p l�, từ bốn Đế tự biết � sinh ra l� sẽ được, chẳng sinh l� chẳng được, liền khước từ �, sợ chẳng d�m phạm. Sở h�nh, sở niệm lu�n ở tại đạo. Đ� l� � b�m trong ph�p vậy. Đ� gọi l� ph�p ch�nh từ đế khởi l�n, vốn b�m v�o �. Ph�p ch�nh th� gọi l� Đạo ph�p. Từ đế tức l� bốn Đế. Vốn khởi b�m v�o �, nghĩa l� vạn sự hướng về sinh tử đều vốn từ � khởi l�n, liền b�m v�o �, liền c� � do năm ấm khởi l�n cần phải cắt đứt m� gốc cắt đứt th� năm ấm liền cắt đứt. C� l�c tự cắt đứt chẳng niệm, � tự khởi l�n l� tội lỗi.</p>
-<p class="viet">Lại nữa, chẳng định tại đạo l� tội chưa hết vậy. � b�m v�o ph�p nghĩa l� sự thật � niệm mu�n vật l� nằm ngo�i ph�p, trong � chẳng niệm mu�n vật l� đưa đến đạo ph�p. Năm ấm l� ph�p sinh tử, kinh Ba mươi bảy phẩm l� đạo ph�p. � b�m v�o trong ph�p nghĩa l� chế ngự năm ấm chẳng phạm, cũng nghĩa l� thường niệm đạo chẳng rời. Đ� l� � b�m v�o trong ph�p. C�i gốc ch�nh l�, c�i ở b�n ngo�i l� vật, gốc l� phước ở b�n trong, gồm lại l� kinh Ba mươi bảy phẩm. H�nh đạo chẳng phải l� đầu mối nhất thời n�n n�i đến c�i gốc, nghĩa l� tu h�nh kinh ph�p Ba mươi bảy phẩm. Như theo thứ lớp m� h�nh, � chẳng v�o t� l� ch�nh n�n gọi l� c�i gốc ch�nh. C�i gốc ch�nh đều tự h�nh kh�c, d�ng v� vi đối với gốc, d�ng chẳng cầu l� đối với ch�nh, d�ng v� vi l� đối với v� vi, d�ng chẳng thường l� đối với đạo, d�ng kh�ng c� l� đối với c�i kh�ng c�, cũng kh�ng c� gốc, cũng kh�ng c� ch�nh, l� kh�ng sở hữu. Định Gi�c thọ th�n! Như vậy ph�p n�i đạo nghĩa l� ph�p định. N�i đạo nghĩa l� n�i từ nh�n duy�n được đạo. Thấy ấm thọ tức l� thọ năm ấm. C� v�o tức l� v�o trong năm ấm. Nh�n c� s�nh tử ấm tức l� thọ ch�nh. Ch�nh l� đạo tự ch�nh, chỉ phải tự ch�nh t�m vậy. Người h�nh An ban Thủ � được sổ tức, được tương t�y, được chỉ th� liền hoan hỷ. Bốn thứ n�y v� như d�i lửa thấy kh�i th� chẳng thể l�m ch�n được vật. Được những vui g� cho l� chưa được xuất yếu?</p>
+<p class="viet">5. Thông tuệ.</p>
+<p class="viet">Năm việc này là bốn Thần túc. Niệm là lực gồm có sáu việc. Theo Tín là thuộc về niệm bốn Thần túc. Theo Hỷ, theo Níệm, theo Tinh tấn, theo Định, theo Tuệ thì thuộc năm căn vậy. Theo Hỷ định gọi là Tín đạo, theo Lực định gọi là Tinh tấn, theo Ý định gọi là Ý niệm định, theo Thí định gọi là hành đạo vậy. Vì gieo trồng nên có gốc, việc hữu vi đều là ác, sinh ra tư tưởng chẳng thể thắng được, nghĩa là đắc thiền thì nhận chính là lực, cũng nghĩa là ác chẳng thể thắng thiện. Vì diệt lại khởi lên nên là lực. Lực định thì ác ý muốn đến chẳng thể hoại được thiện ý nên là lực định vậy.</p>
+<p class="viet">Đạo nhân hành đạo chưa đắc Quán thì phải nỗ lực đắc quán. Đối với đối tượng quán, mà ý chẳng chuyển là đắc quán. Dừng ác là một pháp, ngồi thiền quán hai pháp, có khi quán thân, có khi quán ý, có khi quán hơi thở, có khi quán có, có khi quán không tại nơi nhân duyên nên phân biệt quán. Dừng một pháp ác, quán hai pháp ác cho đến hết - Chỉ quán là quán đạo. Ác chưa hết chẳng thấy đạo, ác đã hết rồi mới được nhìn thấy đạo vậy. Dừng một pháp ác là biết có thể ngăn chận tất cả ác; chẳng chấp trước ý là Chỉ, cũng là được sổ tức, tương tùy, chỉ. Được sổ tức, tương tùy, chỉ tức là dừng một pháp ác, mà ác đã dừng thì liền được quán, là quán hai pháp, là được bốn Đế, là hành tịnh. Sẽ lại tác tịnh là biết khổ thì bỏ tập, biết tận thì hành đạo, như khi mặt trời mọc thì tịnh chuyển ra mười hai cửa.</p>
+<p class="viet">Kinh nói rằng, theo đạo thì được giải thoát, trừ tối thấy sáng như khỉ mặt trời mọc. Ví như mặt trời mọc thấy được nhiều nơi vì loại bỏ bóng tối, mà tối là khổ. Vì sao biết nó là khổ? Vì có nhiều sự ngăn ngại nên biết là khổ.</p>
+<p class="viet">Thế nào là bỏ tập? Đó là chẳng tạo tác sự việc.</p>
+<p class="viet">Thế nào là chứng tận? Đó là không sở hữu. Đạo là nhận thức rõ Khổ, cắt đứt Tập, chứng Tận và niệm Đạo. Bất từ khổ sinh, chẳng bị khổ thì cũng không có thức. Đó là Khổ. Chứng tận là biết người đều phải già, bệnh, chết. Chứng là biết vạn vật đều phải diệt. Đó là chứng tận. Ví như mặt trời mọc làm bốn việc:</p>
+<p class="viet">1. Trừ tối như là trí tuệ có thể hoại ngu si.</p>
+<p class="viet">2. Chiếu sáng, nghĩa là ngu si trừ rồỉ chỉ còn trí tuệ.</p>
+<p class="viet">3. Thấy sắc muôn vật là thấy những chất dơ bẩn của thân.</p>
+<p class="viet">4. Thành thục muôn vật.</p>
+<p class="viet">Giả sử không có mặt trời, mặt trăng thì vạn vật chẳng thành thục. Con người không có trí tuệ thì ý ngu si chẳng bị nấu chín. Phần làm đầu tiên trên đều làm là, việc làm khi đã làm thì chẳng phân biệt nói. Nghĩa là hành năm điều đúng. Niệm, thân, tâm đều làm. Theo Đế niệm pháp, ý bám vào trong pháp, theo Đế niệm pháp mà ý bám vào sở niệm phát sinh thì cầu sinh tử, được sinh tử, cầu Đạo được đạo, trong ngoài tùy theo sự sinh khởi của ý. Đó là Niệm pháp.</p>
+<p class="viet">Ý bám vào pháp là, từ bốn Đế tự biết ý sinh ra là sẽ được, chẳng sinh là chẳng được, liền khước từ ý, sợ chẳng dám phạm. Sở hành, sở niệm luôn ở tại đạo. Đó là ý bám trong pháp vậy. Đó gọi là pháp chính từ đế khởi lên, vốn bám vào ý. Pháp chính thì gọi là Đạo pháp. Từ đế tức là bốn Đế. Vốn khởi bám vào ý, nghĩa là vạn sự hướng về sinh tử đều vốn từ ý khởi lên, liền bám vào ý, liền có ý do năm ấm khởi lên cần phải cắt đứt mà gốc cắt đứt thì năm ấm liền cắt đứt. Có lúc tự cắt đứt chẳng niệm, ý tự khởi lên là tội lỗi.</p>
+<p class="viet">Lại nữa, chẳng định tại đạo là tội chưa hết vậy. Ý bám vào pháp nghĩa là sự thật ý niệm muôn vật là nằm ngoài pháp, trong ý chẳng niệm muôn vật là đưa đến đạo pháp. Năm ấm là pháp sinh tử, kinh Ba mươi bảy phẩm là đạo pháp. Ý bám vào trong pháp nghĩa là chế ngự năm ấm chẳng phạm, cũng nghĩa là thường niệm đạo chẳng rời. Đó là ý bám vào trong pháp. Cái gốc chính là, cái ở bên ngoài là vật, gốc là phước ở bên trong, gồm lại là kinh Ba mươi bảy phẩm. Hành đạo chẳng phải là đầu mối nhất thời nên nói đến cái gốc, nghĩa là tu hành kinh pháp Ba mươi bảy phẩm. Như theo thứ lớp mà hành, ý chẳng vào tà là chính nên gọi là cái gốc chính. Cái gốc chính đều tự hành khác, dùng vô vi đối với gốc, dùng chẳng cầu là đối với chính, dùng vô vi là đối với vô vi, dùng chẳng thường là đối với đạo, dùng không có là đối với cái không có, cũng không có gốc, cũng không có chính, là không sở hữu. Định Giác thọ thân! Như vậy pháp nói đạo nghĩa là pháp định. Nói đạo nghĩa là nói từ nhân duyên được đạo. Thấy ấm thọ tức là thọ năm ấm. Có vào tức là vào trong năm ấm. Nhân có sính tử ấm tức là thọ chính. Chính là đạo tự chính, chỉ phải tự chính tâm vậy. Người hành An ban Thủ ý được sổ tức, được tương tùy, được chỉ thì liền hoan hỷ. Bốn thứ này ví như dùi lửa thấy khói thì chẳng thể làm chín được vật. Được những vui gì cho là chưa được xuất yếu?</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -106,49 +106,49 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 169b07–169c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_002" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Mười tám phiền não, ba việc để chỉ ý - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">An ban Thủ � c� mười t�m phiền n�o khiến cho người chẳng theo đạo:</p>
-<p class="viet">1. �i dục.</p>
-<p class="viet">2. S�n nhuế.</p>
+<p class="viet">An ban Thủ ý có mười tám phiền não khiến cho người chẳng theo đạo:</p>
+<p class="viet">1. Ái dục.</p>
+<p class="viet">2. Sân nhuế.</p>
 <p class="viet">3. Si.</p>
-<p class="viet">4. H� lạc.</p>
+<p class="viet">4. Hý lạc.</p>
 <p class="viet">5. Mạn.</p>
 <p class="viet">6. Nghi.</p>
-<p class="viet">7. Chẳng thọ h�nh tướng.</p>
-<p class="viet">8. Thọ tướng người kh�c.</p>
+<p class="viet">7. Chẳng thọ hành tướng.</p>
+<p class="viet">8. Thọ tướng người khác.</p>
 <p class="viet">9. Chẳng niệm.</p>
-<p class="viet">10. Niệm kh�c.</p>
+<p class="viet">10. Niệm khác.</p>
 <p class="viet">11. Niệm chẳng đầy.</p>
-<p class="viet">12. Qu� tinh tấn.</p>
+<p class="viet">12. Quá tinh tấn.</p>
 <p class="viet">13. Tinh tấn bất cập.</p>
 <p class="viet">14. Kinh sợ.</p>
-<p class="viet">15. � cưỡng chế.</p>
+<p class="viet">15. Ý cưỡng chế.</p>
 <p class="viet">16. Lo.</p>
-<p class="viet">17. Vội v�ng.</p>
-<p class="viet">18. � h�nh �i chẳng điều độ.</p>
-<p class="viet">Đ� l� mười t�m phiền n�o. Chẳng hộ mười t�m nh�n duy�n n�y th� chẳng được đạo, nếu hộ th� liền được đạo vậy.</p>
-<p class="viet">Chẳng thọ h�nh tướng nghĩa l� chẳng quan s�t ba mươi s�u vật, chẳng niệm ba mươi bảy phẩm. Đ� l� chẳng thọ h�nh tướng. Thọ tướng người kh�c nghĩa l� chưa được mười hơi thở liền h�nh tương t�y. Đ� l� thọ tướng người kh�c. Niệm kh�c l� khi hơi thở v�o nghĩ hơi thở ra, khi hơi thở ra nghĩ hơi thở v�o. Đ� l� niệm kh�c. Niệm chẳng đầy nghĩa l� chưa được nhất thiền liền nghĩ nhị thiền. Đ� l� niệm chẳng đầy. � cưỡng chế nghĩa l� ngồi m� loạn � chẳng được hơi thở th� phải kinh h�nh, đọc kinh để loạn chẳng khởi. Đ� l� cưỡng chế �. Tinh tấn l� v� tr� tuệ m� theo s�u việc n�y, đ� l� sổ tức, tương t�y, chỉ, qu�n, ho�n, tịnh. Đ� l� s�u vậy.</p>
-<p class="viet">C�i g� l� thở? C�i g� l� hơi thở? C�i g� l� hơi? C�i g� l� lực? C�i g� l� gi�?</p>
-<p class="viet">Chế tức l� �, hơi thở l� mạng, thủ l� hơi, l� thấy nghe gi�, l� lực c� thể n�i năng co duỗi theo đạo, l� c� thể cử động s�n nhuế nặng. Cốt yếu l� từ thủ � được đạo.</p>
-<p class="viet">Do duy�n g� được thủ �? Do từ đếm, chuyển được hơi thở; hơi thở chuyển th� tương t�y. Chỉ, qu�n, ho�n, tịnh cũng lại như vậy.</p>
-<p class="viet">H�nh đạo muốn được chỉ � phải biết ba việc:</p>
-<p class="viet">1. Trước qu�n niệm th�n vốn từ đ�u lại? Nếu n� chỉ từ năm h�nh ấm m� c� th� chặt đứt năm ấm, n� chẳng sinh lại. V� như k� th�c gi�y l�t vậy. � chẳng hiểu th� niệm ch�n đường để tự chứng.</p>
-<p class="viet">2. Tự phải nh�n thấy b�n trong t�m theo hơi thở ra v�o trong t�m.</p>
-<p class="viet">3. Khi hơi thở ra, hơi thở v�o m� niệm diệt th� hơi thở ra nhỏ v� nhẹ. Khi niệm diệt th� những g� l� biết kh�ng sở hữu? � định tức thời biết rỗng kh�ng, m� biết rỗng kh�ng th� liền biết kh�ng sở hữu. V� sao? V� hơi thở chẳng đ�p lại l� liền chết. Biết th�n chỉ l� sở t�c của kh� hơi, m� kh� hơi diệt l� rỗng kh�ng. Biết rỗng kh�ng l� đưa v�o đạo. Vậy n�n h�nh đạo c� ba việc:</p>
-<p class="viet">1. Qu�n th�n.</p>
-<p class="viet">2. Niệm nhất t�m.</p>
-<p class="viet">3. Niệm hơi thở ra v�o.</p>
-<p class="viet">Lại c� ba việc nữa:</p>
-<p class="viet">1. Ngưng thống dương của th�n.</p>
-<p class="viet">2. Ngưng �m thanh của miệng.</p>
-<p class="viet">3. Ngưng niệm h�nh của �.</p>
-<p class="viet">S�u việc n�y mau ch�ng được hơi thở vậy.</p>
-<p class="viet">Kinh cốt yếu n�i nhất niệm nghĩa l� nhất t�m, căn niệm nghĩa l� x�t th�n, đa niệm nghĩa l� nhất t�m, chẳng l�a niệm nghĩa l� chẳng l�a niệm. Th�n l�m bốn việc n�y liền �mau ch�ng được hơi thở vậy.</p>
-<p class="viet">Ngồi thiền đếm hơi thở tức thời định �, đ� l� phước hiện nay; y�n ổn chẳng loạn, đ� l� phước vị lai; c�ng l�u c�ng th�m an định, đ� l� phước qu� khứ.</p>
-<p class="viet">Ngồi thiền đếm hơi thở m� chẳng được định �, đ� l� tội hiện nay; chẳng y�n ổn, � loạn đang khởi l�n, đ� l� tội đương lai.</p>
-<p class="viet">Ngồi thiền c�ng l�u m� chẳng an định th� đ� l� tội qu� khử vậy. Đ� cũng c� lỗi của th�n, c� lỗi của �.</p>
-<p class="viet">Th�n đếm hơi thở đ�ng m� chẳng được th� đ� l� lỗi của �.</p>
-<p class="viet">Th�n đếm hơi thở quanh co chẳng được th� đ� l� lỗi của th�n. Tọa thiền tự gi�c được đỉnh �, � vui mừng l� � loạn, chẳng vui mừng l� � đạo.</p>
-<p class="viet">Ngồi thiền niệm hơi thở đ� dừng liền qu�n, qu�n dừng lại h�nh hơi thở. Người h�nh đạo phải lấy đ� l�m thường ph�p vậy.</p>
+<p class="viet">17. Vội vàng.</p>
+<p class="viet">18. Ý hành ái chẳng điều độ.</p>
+<p class="viet">Đó là mười tám phiền não. Chẳng hộ mười tám nhân duyên này thì chẳng được đạo, nếu hộ thì liền được đạo vậy.</p>
+<p class="viet">Chẳng thọ hành tướng nghĩa là chẳng quan sát ba mươi sáu vật, chẳng niệm ba mươi bảy phẩm. Đó là chẳng thọ hành tướng. Thọ tướng người khác nghĩa là chưa được mười hơi thở liền hành tương tùy. Đó là thọ tướng người khác. Niệm khác là khi hơi thở vào nghĩ hơi thở ra, khi hơi thở ra nghĩ hơi thở vào. Đó là niệm khác. Niệm chẳng đầy nghĩa là chưa được nhất thiền liền nghĩ nhị thiền. Đó là niệm chẳng đầy. Ý cưỡng chế nghĩa là ngồi mà loạn ý chẳng được hơi thở thì phải kinh hành, đọc kinh để loạn chẳng khởi. Đó là cưỡng chế ý. Tinh tấn là vì trí tuệ mà theo sáu việc này, đó là sổ tức, tương tùy, chỉ, quán, hoàn, tịnh. Đó là sáu vậy.</p>
+<p class="viet">Cái gì là thở? Cái gì là hơi thở? Cái gì là hơi? Cái gì là lực? Cái gì là gió?</p>
+<p class="viet">Chế tức là ý, hơi thở là mạng, thủ là hơi, là thấy nghe gió, là lực có thể nói năng co duỗi theo đạo, là có thể cử động sân nhuế nặng. Cốt yếu là từ thủ ý được đạo.</p>
+<p class="viet">Do duyên gì được thủ ý? Do từ đếm, chuyển được hơi thở; hơi thở chuyển thì tương tùy. Chỉ, quán, hoàn, tịnh cũng lại như vậy.</p>
+<p class="viet">Hành đạo muốn được chỉ ý phải biết ba việc:</p>
+<p class="viet">1. Trước quán niệm thân vốn từ đâu lại? Nếu nó chỉ từ năm hành ấm mà có thì chặt đứt năm ấm, nó chẳng sinh lại. Ví như ký thác giây lát vậy. Ý chẳng hiểu thì niệm chín đường để tự chứng.</p>
+<p class="viet">2. Tự phải nhìn thấy bên trong tâm theo hơi thở ra vào trong tâm.</p>
+<p class="viet">3. Khi hơi thở ra, hơi thở vào mà niệm diệt thì hơi thở ra nhỏ và nhẹ. Khi niệm diệt thì những gì là biết không sở hữu? Ý định tức thời biết rỗng không, mà biết rỗng không thì liền biết không sở hữu. Vì sao? Vì hơi thở chẳng đáp lại là liền chết. Biết thân chỉ là sở tác của khí hơi, mà khí hơi diệt là rỗng không. Biết rỗng không là đưa vào đạo. Vậy nên hành đạo có ba việc:</p>
+<p class="viet">1. Quán thân.</p>
+<p class="viet">2. Niệm nhất tâm.</p>
+<p class="viet">3. Niệm hơi thở ra vào.</p>
+<p class="viet">Lại có ba việc nữa:</p>
+<p class="viet">1. Ngưng thống dương của thân.</p>
+<p class="viet">2. Ngưng âm thanh của miệng.</p>
+<p class="viet">3. Ngưng niệm hành của ý.</p>
+<p class="viet">Sáu việc này mau chóng được hơi thở vậy.</p>
+<p class="viet">Kinh cốt yếu nói nhất niệm nghĩa là nhất tâm, căn niệm nghĩa là xét thân, đa niệm nghĩa là nhất tâm, chẳng lìa niệm nghĩa là chẳng lìa niệm. Thân làm bốn việc này liền mau chóng được hơi thở vậy.</p>
+<p class="viet">Ngồi thiền đếm hơi thở tức thời định ý, đó là phước hiện nay; yên ổn chẳng loạn, đó là phước vị lai; càng lâu càng thêm an định, đó là phước quá khứ.</p>
+<p class="viet">Ngồi thiền đếm hơi thở mà chẳng được định ý, đó là tội hiện nay; chẳng yên ổn, ý loạn đang khởi lên, đó là tội đương lai.</p>
+<p class="viet">Ngồi thiền càng lâu mà chẳng an định thì đó là tội quá khử vậy. Đó cũng có lỗi của thân, có lỗi của ý.</p>
+<p class="viet">Thân đếm hơi thở đúng mà chẳng được thì đó là lỗi của ý.</p>
+<p class="viet">Thân đếm hơi thở quanh co chẳng được thì đó là lỗi của thân. Tọa thiền tự giác được đỉnh ý, ý vui mừng là ý loạn, chẳng vui mừng là ý đạo.</p>
+<p class="viet">Ngồi thiền niệm hơi thở đã dừng liền quán, quán dừng lại hành hơi thở. Người hành đạo phải lấy đó làm thường pháp vậy.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -171,43 +171,43 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 169c18–170a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_002" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Năm niềm tin, tự biết, tự chứng và vô vi - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đức Phật n�i c� năm niềm tin:</p>
-<p class="viet">1. Tin c� Phật c� kinh.</p>
-<p class="viet">2. Bỏ nh�, xuống t�c cầu đạo.</p>
-<p class="viet">3. Ngồi h�nh đạo.</p>
+<p class="viet">Đức Phật nói có năm niềm tin:</p>
+<p class="viet">1. Tin có Phật có kinh.</p>
+<p class="viet">2. Bỏ nhà, xuống tóc cầu đạo.</p>
+<p class="viet">3. Ngồi hành đạo.</p>
 <p class="viet">4. Được hơi thở.</p>
-<p class="viet">5. Định �.</p>
-<p class="viet">C�i niệm chẳng niệm l� kh�ng, kh� chẳng niệm l� kh�ng th� v� sao niệm hơi thở?</p>
-<p class="viet">Đ�p rằng:</p>
-<p class="viet">- V� trong hơi thở kh�ng c� năm sắc: Tham, d�m, s�n nhuế, ngu si, �i dục. Đ� cũng l� rỗng kh�ng. C� thể thủ � trong th�n nghĩa l� quan s�t � tại th�n. Đ� l� � trong th�n. Người chẳng thể chế ngự � n�n phải đếm hơi thở. Do th�ng tuệ c� thể chế ngự � th� chẳng đếm hơi thở.</p>
+<p class="viet">5. Định ý.</p>
+<p class="viet">Cái niệm chẳng niệm là không, khó chẳng niệm là không thì vì sao niệm hơi thở?</p>
+<p class="viet">Đáp rằng:</p>
+<p class="viet">- Vì trong hơi thở không có năm sắc: Tham, dâm, sân nhuế, ngu si, ái dục. Đó cũng là rỗng không. Có thể thủ ý trong thân nghĩa là quan sát ý tại thân. Đó là ý trong thân. Người chẳng thể chế ngự ý nên phải đếm hơi thở. Do thông tuệ có thể chế ngự ý thì chẳng đếm hơi thở.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Thế n�o l� tự biết? Thế n�o l� tự chứng?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- C� thể ph�n biệt năm ấm th� đ� l� tự biết. Chẳng nghi ngờ đạo, đ� l� tự chứng.</p>
+<p class="viet">- Thế nào là tự biết? Thế nào là tự chứng?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Có thể phân biệt năm ấm thì đó là tự biết. Chẳng nghi ngờ đạo, đó là tự chứng.</p>
 <p class="viet">Hỏi rằng:</p>
-<p class="viet">- Những g� l� v� vi?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- V� vi c� hai nh�m, c� ngoại v� vi, c� nội v� vi. Mắt chẳng xem sắc, tai chẳng nghe tiếng, mũi chẳng thọ hương, miệng chẳng nếm vị, th�n chẳng tham trơn mịn, � chẳng vọng niệm, đ� l� ngoại v� vi. Đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh đ� l� nội v� vi.</p>
+<p class="viet">- Những gì là vô vi?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Vô vi có hai nhóm, có ngoại vô vi, có nội vô vi. Mắt chẳng xem sắc, tai chẳng nghe tiếng, mũi chẳng thọ hương, miệng chẳng nếm vị, thân chẳng tham trơn mịn, ý chẳng vọng niệm, đó là ngoại vô vi. Đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh đó là nội vô vi.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Hiện c� sở niệm th� v� sao l� v� vi?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Th�n, miệng l� giới, � hướng về đạo. Tuy c� sở niệm nhưng vốn hướng đến v� vi.</p>
+<p class="viet">- Hiện có sở niệm thì vì sao là vô vi?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Thân, miệng là giới, ý hướng về đạo. Tuy có sở niệm nhưng vốn hướng đến vô vi.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Những g� l� v�? Những g� l� vi?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- V�, nghĩa l� chẳng niệm mu�n vật, vi l� theo sự h�nh chỉ của kinh m� xưng danh n�n gọi l� V� vi vậy.</p>
+<p class="viet">- Những gì là vô? Những gì là vi?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Vô, nghĩa là chẳng niệm muôn vật, vi là theo sự hành chỉ của kinh mà xưng danh nên gọi là Vô vi vậy.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Giả sử quả b�o đời trước đến phải lấy g� trừ?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- H�nh đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh hay niệm kinh Ba mươi bảy phẩm th� c� thể trừ nạn.</p>
+<p class="viet">- Giả sử quả báo đời trước đến phải lấy gì trừ?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Hành đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh hay niệm kinh Ba mươi bảy phẩm thì có thể trừ nạn.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Quả b�o đời trước chẳng thể trừ bằng c�ch đếm hơi thở, h�nh kinh Ba mươi bảy phẩm th� lấy g� c� thể trừ?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- D�ng niệm đạo n�n ti�u �c. Giả sử đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh chẳng thể diệt �c th� người thế gian chẳng đắc đạo. Do ti�u �c n�n đắc đạo. Đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh, h�nh kinh Ba mươi bảy phẩm c�n được th�nh Phật huống g� l� quả b�o của tội. Cho d� tại mười phương chứa tội như n�i m� tinh tấn h�nh đạo th� chẳng bị tội nữa.</p>
+<p class="viet">- Quả báo đời trước chẳng thể trừ bằng cách đếm hơi thở, hành kinh Ba mươi bảy phẩm thì lấy gì có thể trừ?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Dùng niệm đạo nên tiêu ác. Giả sử đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh chẳng thể diệt ác thì người thế gian chẳng đắc đạo. Do tiêu ác nên đắc đạo. Đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh, hành kinh Ba mươi bảy phẩm còn được thành Phật huống gì là quả báo của tội. Cho dù tại mười phương chứa tội như núi mà tinh tấn hành đạo thì chẳng bị tội nữa.</p>
 <p class="viet">Hỏi rằng:</p>
-<p class="viet">- Kinh n�i rằng, l�m thế th� v� sao chẳng bị tội?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Do l�m như thế n�n Sổ tức rơi v�o mười hai phẩm. Những g� l� mười hai phẩm? Khi sổ tức th� đạt đến bốn � chỉ. Khi hơi thở chẳng loạn th� đạt đến bốn � đoạn, c� khi được mười hơi thở th� đạt được bốn Thần t�c. Đ� l� đạt đến mười hai phẩm.</p>
+<p class="viet">- Kinh nói rằng, làm thế thì vì sao chẳng bị tội?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Do làm như thế nên Sổ tức rơi vào mười hai phẩm. Những gì là mười hai phẩm? Khi sổ tức thì đạt đến bốn Ý chỉ. Khi hơi thở chẳng loạn thì đạt đến bốn Ý đoạn, có khi được mười hơi thở thì đạt được bốn Thần túc. Đó là đạt đến mười hai phẩm.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -223,10 +223,11 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 - [An Ban Thủ Ý Kinh: tổng quan](/blog/an-ban-thu-y-kinh-tong-quan/)
 - [Sáu phép trong An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-sau-phep-so-tuc-tuong-tuy-chi-quan-hoan-tinh/)
-- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
 - Tra cứu: [An Ban Thủ Ý Kinh](/tra-cuu/an-ban-thu-y-kinh/)
 
 ## Nguồn tham khảo
 
 - Hán: Phật Thuyết Đại An Ban Thủ Ý Kinh, T15 no. 602, bản CBETA (cbeta-org/xml-p5).
 - Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh, Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh, buddhamountain.ca.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=18 phien nao nam trong doan kinh nguyen van Han-Viet dang tron, kinh liet ke theo cau van khong danh so -->

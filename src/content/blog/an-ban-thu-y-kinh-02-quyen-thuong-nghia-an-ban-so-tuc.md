@@ -40,11 +40,11 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 163c09–163c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Duyên khởi: Phật hành An ban chín mươi ngày - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">PHẬT THUYẾT ĐẠI AN BAN THỦ � KINH</p>
-<p class="viet">�QUYỂN THƯỢNG�</p>
-<p class="viet">Đức Phật ở tại nước Việt kỳ, l� nước X�-kỳ-sấu cũng c�n một t�n l� nước Gi�-nặc-ca-la.</p>
-<p class="viet">Bấy giờ, Ng�i ngồi thực h�nh An ban Thủ � ch�n mươi ng�y. Ngồi một m�nh ch�n mươi ng�y l� để suy nghĩ t�nh to�n, muốn độ tho�t con người v� những lo�i biết cử động khắp mười phương. Ng�i lại n�i rằng:</p>
-<p class="viet">- Ta h�nh An ban Thủ � ch�n mươi ng�y th� An ban Thủ � được � từ niệm tự tại. Rồi trở lại thực h�nh An ban Thủ �, lạ� thu �, thực h�nh niệm.</p>
+<p class="viet">PHẬT THUYẾT ĐẠI AN BAN THỦ Ý KINH</p>
+<p class="viet"> QUYỂN THƯỢNG </p>
+<p class="viet">Đức Phật ở tại nước Việt kỳ, là nước Xá-kỳ-sấu cũng còn một tên là nước Già-nặc-ca-la.</p>
+<p class="viet">Bấy giờ, Ngài ngồi thực hành An ban Thủ ý chín mươi ngày. Ngồi một mình chín mươi ngày là để suy nghĩ tính toán, muốn độ thoát con người và những loài biết cử động khắp mười phương. Ngài lại nói rằng:</p>
+<p class="viet">- Ta hành An ban Thủ ý chín mươi ngày thì An ban Thủ ý được ý từ niệm tự tại. Rồi trở lại thực hành An ban Thủ ý, lạí thu ý, thực hành niệm.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -64,19 +64,19 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 163c21–164a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Các nghĩa của "An ban thủ ý" và mười trí - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">An l� th�n, Ban l� hơi thở, Thủ � l� đạo. Thủ tức l� cấm, cũng gọi l� chẳng phạm giới. Cấm cũng l� giữ, giữ l� giữ khắp tất cả, kh�ng phạm điều g�. � l� hơi thở, � cũng l� đạo vậy.</p>
-<p class="viet">An l� sinh, Ban l� diệt, � l� nh�n duy�n, Thủ tức l� đạo vậy.</p>
-<p class="viet">An l� đếm, Ban l� theo d�i, Thủ � l� dừng vậy.</p>
-<p class="viet">An l� niệm đạo, Ban l� giải kết, Thủ � l� chẳng rơi v�o tội lỗi.</p>
-<p class="viet">An l� tr�nh tội, Ban l� chẳng mắc tội, Thủ � l� đạo.</p>
-<p class="viet">An l� định, Ban l� kh�ng l�m cho lay động, Thủ � l� kh�ng loạn �.</p>
-<p class="viet">An ban Thủ � gọi l� chế ngự �, đến được v� vi.</p>
-<p class="viet">An l� c�, Ban I� kh�ng. � niệm c� chẳng được đạo, � niệm kh�ng th� chẳng được đạo, cũng chẳng nghĩ c�, cũng chẳng nghĩ kh�ng, ch�nh l� ứng với định kh�ng, � theo đạo m� l�m. C� th� gọi l� mu�n vật, kh�ng th� gọi l� nghi, cũng gọi l� trống rỗng vậy.</p>
-<p class="viet">An l� nh�n duy�n gốc, Ban l� kh�ng xử sở. Đạo nh�n biết vốn kh�ng từ đ�u đến, cũng biết diệt kh�ng đi về đ�u. Đ� I� Thủ � vậy.</p>
-<p class="viet">An l� thanh, Ban l� tịnh, Thủ l� v�, � l� vi. Đ� l� thanh tịnh v� vi. V� l� sống, vi l� sinh, chẳng bị khổ nữa n�n gọi l� sống vậy.</p>
-<p class="viet">An l� chưa, Ban l� khởi, do chưa khởi n�n liền thủ �. Nếu đ� khởi � th� thủ �. Nếu � đ� khởi th� chạy đi, v� chẳng thủ n�n phải l�m cho n� trở lại. Vậy n�n Đức Phật n�i An ban Thủ � vậy.</p>
-<p class="viet">An l� thọ năm ấm, Ban l� trừ năm ấm, Thủ � l� hiểu biết nh�n duy�n, chẳng theo th�n, miệng, �. Thủ � th� kh�ng vướng mắc v�o đ�u l� thủ �, c� chỗ vướng mắc l� chẳng thủ �. V� sao? V� � khởi rồi lại diệt. � chẳng khởi l�n lại l� đạo. Đ� l� thủ �. Thủ � 1� kh�ng khiến cho � sinh. L�m ph�t sinh nh�n c� chết l� chẳng thủ �, kh�ng khiến cho � chết; c� chết nh�n c� sinh, � cũng chẳng chết th� đ� gọi l� đạo.</p>
-<p class="viet">An ban Thủ � c� mười th�ng tuệ l� Sổ tức, Tương t�y, Chỉ, Qu�n, Ho�n, Tịnh, Tứ đế. Đ� l� mười tr� th�nh tựu; nếu hợp với kinh ba mươi bảy phẩm th� hạnh th�nh tựu.</p>
+<p class="viet">An là thân, Ban là hơi thở, Thủ ý là đạo. Thủ tức là cấm, cũng gọi là chẳng phạm giới. Cấm cũng là giữ, giữ là giữ khắp tất cả, không phạm điều gì. Ý là hơi thở, ý cũng là đạo vậy.</p>
+<p class="viet">An là sinh, Ban là diệt, ý là nhân duyên, Thủ tức là đạo vậy.</p>
+<p class="viet">An là đếm, Ban là theo dõi, Thủ ý là dừng vậy.</p>
+<p class="viet">An là niệm đạo, Ban là giải kết, Thủ ý là chẳng rơi vào tội lỗi.</p>
+<p class="viet">An là tránh tội, Ban là chẳng mắc tội, Thủ ý là đạo.</p>
+<p class="viet">An là định, Ban là không làm cho lay động, Thủ ý là không loạn ý.</p>
+<p class="viet">An ban Thủ ý gọi là chế ngự ý, đến được vô vi.</p>
+<p class="viet">An là có, Ban Ià không. Ý niệm có chẳng được đạo, ý niệm không thì chẳng được đạo, cũng chẳng nghĩ có, cũng chẳng nghĩ không, chính là ứng với định không, ý theo đạo mà làm. Có thì gọi là muôn vật, không thì gọi là nghi, cũng gọi là trống rỗng vậy.</p>
+<p class="viet">An là nhân duyên gốc, Ban là không xử sở. Đạo nhân biết vốn không từ đâu đến, cũng biết diệt không đi về đâu. Đó Ià Thủ ý vậy.</p>
+<p class="viet">An là thanh, Ban là tịnh, Thủ là vô, Ý là vi. Đó là thanh tịnh vô vi. Vô là sống, vi là sinh, chẳng bị khổ nữa nên gọi là sống vậy.</p>
+<p class="viet">An là chưa, Ban là khởi, do chưa khởi nên liền thủ ý. Nếu đã khởi ý thì thủ ý. Nếu ý đã khởi thì chạy đi, vì chẳng thủ nên phải làm cho nó trở lại. Vậy nên Đức Phật nói An ban Thủ ý vậy.</p>
+<p class="viet">An là thọ năm ấm, Ban là trừ năm ấm, Thủ ý là hiểu biết nhân duyên, chẳng theo thân, miệng, ý. Thủ ý thì không vướng mắc vào đâu là thủ ý, có chỗ vướng mắc là chẳng thủ ý. Vì sao? Vì ý khởi rồi lại diệt. Ý chẳng khởi lên lại là đạo. Đó là thủ ý. Thủ ý 1à không khiến cho ý sinh. Làm phát sinh nhân có chết là chẳng thủ ý, không khiến cho ý chết; có chết nhân có sinh, ý cũng chẳng chết thì đó gọi là đạo.</p>
+<p class="viet">An ban Thủ ý có mười thông tuệ là Sổ tức, Tương tùy, Chỉ, Quán, Hoàn, Tịnh, Tứ đế. Đó là mười trí thành tựu; nếu hợp với kinh ba mươi bảy phẩm thì hạnh thành tựu.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -96,20 +96,20 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 164a16–164b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thủ ý như đèn, bốn lạc và sáu phép đối trị - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Thủ � v� như lửa đ�n c� hai c�ng dụng: Một l� ph� trừ tối, hai l� chiếu s�ng, c�n Thủ � th� một l� ph� hoại si, hai l� thấy tuệ.</p>
-<p class="viet">Thủ � th� � từ nh�n duy�n sinh, sẽ duy�n theo nh�n duy�n kh�ng chấp trước. Đ� l� Thủ �.</p>
-<p class="viet">Thủ � c� ba nh�m:</p>
+<p class="viet">Thủ ý ví như lửa đèn có hai công dụng: Một là phá trừ tối, hai là chiếu sáng, còn Thủ ý thì một là phá hoại si, hai là thấy tuệ.</p>
+<p class="viet">Thủ ý thì ý từ nhân duyên sinh, sẽ duyên theo nhân duyên không chấp trước. Đó là Thủ ý.</p>
+<p class="viet">Thủ ý có ba nhóm:</p>
 <p class="viet">1. Giữ khiến cho chẳng được sinh.</p>
-<p class="viet">2. Đ� sinh th� phải mau ch�ng diệt.</p>
-<p class="viet">3- Việc đ� l�m th� phải từ đ�y về sau kể h�ng ức vạn kiếp, hối hận chẳng l�m lại nữa.</p>
-<p class="viet">Thủ c�ng � đều kh�c nhau, giữ cho tất cả mười phương, biết đối ph�p chẳng phạm th� đ� l� Thủ; biết đ� l� v� vi th� đ� l� �. Đ� l� sự kh�c nhau của Thủ v� �. Trong Thủ � c� bốn niềm vui:</p>
-<p class="viet">1. Biết c�i vui cần thiết.</p>
-<p class="viet">2. Biết c�i vui ph�p.</p>
-<p class="viet">3. Biết c�i vui cao thượng.</p>
-<p class="viet">4. Biết c� vui th�ch đ�ng.</p>
-<p class="viet">Ph�p l� hạnh, đắc l� đạo. S�u việc Thủ � c� trong, c� ngo�i. Sổ, T�y, Chỉ đ� l� ngo�i? Qu�n, Ho�n, Tịnh đ� l� trong l� t�y theo đạo vậy. V� sao? V� niệm tức, tương t�y, chỉ, qu�n, ho�n, tịnh l� muốn tu tập � gần đạo. L�a khỏ� s�u việc n�y l� theo thế gian. Sổ tức l� ngăn chận �, tương t�y l� th�u �, chỉ l� định �, qu�n l� l�a �, ho�n l� nhất �, tịnh l� giữ �. Do con người chẳng thể chế ngự � n�n h�nh s�u việc n�y. V� sao sổ tức? Do loạn � vậy. V� sao chẳng được? Do chẳng biết. V� sao chẳng được thiền? Do chẳng bỏ tập để chứng diệt, thực h�nh đạo vậy!</p>
-<p class="viet">Sổ tức l� đất, tương t�y l� c�y, chỉ l� c�i �ch, qu�n l� hạt giống, ho�n l� mưa, tịnh l� l�m việc. S�u việc như vậy mới theo đạo được. Sổ tức cắt đứt b�n ngo�i, tương t�y cắt đứt b�n trong, chỉ l� dừng tội, h�nh qu�n từ bỏ �, chẳng thọ thế gian l� ho�n, niệm đứt l� tịnh. � loạn phải sổ tức, � định phải tương t�y, � dứt phải h�nh chỉ, muốn đắc đạo phải qu�n, chẳng hướng ngũ ấm n�n ho�n, kh�ng c� sở hữu l� tịnh. Nhiều việc phải sổ tức, �t việc phải tương t�y, � b�n trong hết phải h�nh chỉ, sợ thế gian phải qu�n, chẳng muốn thế gian l� ho�n, niệm dứt l� tịnh vậy. V� sao sổ tức? V� chẳng muốn theo năm ấm. V� sao tương t�y? V� muốn biết năm ấm. V� sao Chỉ? V� muốn qu�n s�t năm ấm. V� sao qu�n ấm? V� muốn biết gốc của th�n. V� sao muốn biết gốc của th�n? V� muốn bỏ khổ. V� sao ho�n? V� ch�n sinh tử. V� sao tịnh? V� ph�n biệt năm ấm chẳng thọ nhận, rồi theo t�m con đường tr� tuệ m� để được hiểu biết, m� đạt sở nguyện. Khi h�nh tức l� t�y theo đếm, kh� tương t�y l� theo niệm, khi Chỉ l� theo định, khi qu�n l� theo tịnh, khi ho�n l� theo �, khi tịnh l� theo đạo, cũng 1� theo h�nh vậy.</p>
-<p class="viet">Sổ tức l� bốn � chỉ, Tương t�y l� bốn � đoạn, Chỉ l� niệm bốn Thần t�c, Qu�n l� năm căn v� năm Lực, Ho�n l� bảy Gi�c �, Tịnh l� t�m Ch�nh đạo vậy. Được Tức m� chẳng Tương t�y th� chẳng phải l� Thủ �. Được Tương t�y m� chẳng Chỉ th� chẳng phải l� Thủ �. Được Chỉ m� chẳng qu�n th� chẳng phải l� Thủ �. Được Qu�n m� chẳng Ho�n th� chẳng phải l� Thủ �. Được Ho�n m� chẳng Tịnh th� chẳng phải l� Thủ �. Được Tịnh m� lại Tịnh mới l� Thủ �. Đ� niệm Tức th� �c chẳng sinh. Lại th�m sổ l� c�ng ngăn chận �, chẳng theo s�u suy. H�nh Tương t�y l� muốn l�a s�u suy; h�nh Chỉ l� muốn khước trừ s�u suy; h�nh Qu�n l� muốn đoạn trừ s�u suy; h�nh Ho�n l� muốn chẳng thọ s�u suy; h�nh Tịnh l� muốn diệt s�u suy; đ� diệt hết th� theo đạo.</p>
+<p class="viet">2. Đã sinh thì phải mau chóng diệt.</p>
+<p class="viet">3- Việc đã làm thì phải từ đây về sau kể hàng ức vạn kiếp, hối hận chẳng làm lại nữa.</p>
+<p class="viet">Thủ cùng ý đều khác nhau, giữ cho tất cả mười phương, biết đối pháp chẳng phạm thì đó là Thủ; biết đó là vô vi thì đó là ý. Đó là sự khác nhau của Thủ và Ý. Trong Thủ ý có bốn niềm vui:</p>
+<p class="viet">1. Biết cái vui cần thiết.</p>
+<p class="viet">2. Biết cái vui pháp.</p>
+<p class="viet">3. Biết cái vui cao thượng.</p>
+<p class="viet">4. Biết có vui thích đúng.</p>
+<p class="viet">Pháp là hạnh, đắc là đạo. Sáu việc Thủ ý có trong, có ngoài. Sổ, Tùy, Chỉ đó là ngoài? Quán, Hoàn, Tịnh đó là trong là tùy theo đạo vậy. Vì sao? Vì niệm tức, tương tùy, chỉ, quán, hoàn, tịnh là muốn tu tập ý gần đạo. Lìa khỏí sáu việc này là theo thế gian. Sổ tức là ngăn chận ý, tương tùy là thâu ý, chỉ là định ý, quán là lìa ý, hoàn là nhất ý, tịnh là giữ ý. Do con người chẳng thể chế ngự ý nên hành sáu việc này. Vì sao sổ tức? Do loạn ý vậy. Vì sao chẳng được? Do chẳng biết. Vì sao chẳng được thiền? Do chẳng bỏ tập để chứng diệt, thực hành đạo vậy!</p>
+<p class="viet">Sổ tức là đất, tương tùy là cày, chỉ là cái ách, quán là hạt giống, hoàn là mưa, tịnh là làm việc. Sáu việc như vậy mới theo đạo được. Sổ tức cắt đứt bên ngoài, tương tùy cắt đứt bên trong, chỉ là dừng tội, hành quán từ bỏ ý, chẳng thọ thế gian là hoàn, niệm đứt là tịnh. Ý loạn phải sổ tức, ý định phải tương tùy, ý dứt phải hành chỉ, muốn đắc đạo phải quán, chẳng hướng ngũ ấm nên hoàn, không có sở hữu là tịnh. Nhiều việc phải sổ tức, ít việc phải tương tùy, ý bên trong hết phải hành chỉ, sợ thế gian phải quán, chẳng muốn thế gian là hoàn, niệm dứt là tịnh vậy. Vì sao sổ tức? Vì chẳng muốn theo năm ấm. Vì sao tương tùy? Vì muốn biết năm ấm. Vì sao Chỉ? Vì muốn quán sát năm ấm. Vì sao quán ấm? Vì muốn biết gốc của thân. Vì sao muốn biết gốc của thân? Vì muốn bỏ khổ. Vì sao hoàn? Vì chán sinh tử. Vì sao tịnh? Vì phân biệt năm ấm chẳng thọ nhận, rồi theo tám con đường trí tuệ mà để được hiểu biết, mà đạt sở nguyện. Khi hành tức là tùy theo đếm, khí tương tùy là theo niệm, khi Chỉ là theo định, khi quán là theo tịnh, khi hoàn là theo ý, khi tịnh là theo đạo, cũng 1à theo hành vậy.</p>
+<p class="viet">Sổ tức là bốn Ý chỉ, Tương tùy là bốn Ý đoạn, Chỉ là niệm bốn Thần túc, Quán là năm căn và năm Lực, Hoàn là bảy Giác ý, Tịnh là tám Chánh đạo vậy. Được Tức mà chẳng Tương tùy thì chẳng phải là Thủ ý. Được Tương tùy mà chẳng Chỉ thì chẳng phải là Thủ ý. Được Chỉ mà chẳng quán thì chẳng phải là Thủ ý. Được Quán mà chẳng Hoàn thì chẳng phải là Thủ ý. Được Hoàn mà chẳng Tịnh thì chẳng phải là Thủ ý. Được Tịnh mà lại Tịnh mới là Thủ ý. Đã niệm Tức thì ác chẳng sinh. Lại thêm sổ là cùng ngăn chận ý, chẳng theo sáu suy. Hành Tương tùy là muốn lìa sáu suy; hành Chỉ là muốn khước trừ sáu suy; hành Quán là muốn đoạn trừ sáu suy; hành Hoàn là muốn chẳng thọ sáu suy; hành Tịnh là muốn diệt sáu suy; đã diệt hết thì theo đạo.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -126,26 +126,26 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 164b27–165a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Đếm hơi thở: loạn ở đâu, hơi vào và hơi ra - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Sổ tức l� muốn ngăn chận �. Hơi thở c� d�� c� ngắn n�n phải lại ngăn chận � d�i � ngắn. V� sao Thủ �? V� muốn dừng �c. �c cũng c� thể giữ, cũng chẳng thể giữ. V� sao? V� �c đ� hết th� chẳng phải giữ vậy.</p>
-<p class="viet">Sổ tức c� ba việc:</p>
-<p class="viet">1. Phải ngồi m� thực h�nh.</p>
-<p class="viet">2. Thấy sắc phải nghĩ l� v� thường bất tịnh.</p>
-<p class="viet">3. Phải hiểu s�n nhuế, ngu si, tật đố khiến cho qua đi.</p>
-<p class="viet">Sổ tức loạn th� phải biết nh�n duy�n ph�t khởi, phải biết ch�nh l� nội �.</p>
-<p class="viet">Hơi thở thứ nhất loạn th� ch�nh l� lỗi của ngoại �. V� hơi thở từ b�n ngo�i v�o.</p>
-<p class="viet">Hơi thở thứ hai loạn th� ch�nh l� lỗi của nội � v� hơi thở từ trong ra.</p>
-<p class="viet">Hơi thở ba, năm, bảy, ch�n... thuộc về ngoại �.</p>
-<p class="viet">Hơi thở bốn, s�u, t�m, mười... thuộc về nội �.</p>
-<p class="viet">Tật đố, s�n nhuế, ngu si l� ba � ở b�n trong. S�t, đạo, d�m, hai lưỡi �c khẩu, n�i dối, th�u dệt l� bảy � v� c�c việc c�n lại thuộc về b�n ngo�i. Được hơi thở l� ngo�i, chẳng được hơi thở l� trong.</p>
-<p class="viet">Hơi thở từ � sinh ra, � niệm, hơi thở hợp l�m một lần đếm. Hơi thở hết th� đếm l� một cũng chẳng phải l� một v� � ở ngo�i, hơi thở chưa hết vậy. V� như đếm tiền, � ở số năm đếm l� một. Sổ tức sở dĩ trước đếm hơi thở v�o l� v� b�n ngo�i c� bảy �c, b�n trong c� ba �c. Do �t chẳng thể thắng nhiều n�n trước đếm hơi thở v�o. Sổ tức chẳng được th� mất � căn bản. � căn bản gọi l� phi thường, khổ, kh�ng, phi th�n. Mất � n�y th� rơi v�o đi�n đảo cũng l� mất thầy. Thầy l� khi bắt đầu ngồi, hơi thở h�t v�o thứ nhất m� được th�n an th� liền theo thứ lớp tiến h�nh. V� mất � căn bản ấy n�n chẳng được hơi thở. Khi Sổ tức, � thường phải nghĩ về phi thường, khổ, kh�ng, phi th�n, đếm l� hơi thở ra cũng diệt, h�t v�o cũng diệt. Biết được thế rồi th� được đạo mau ch�ng, phải giữ g�n � sợ phi thường. Được � n�y tức l� được hơi thở vậy.</p>
-<p class="viet">Hơi thở v�o, hơi thở ra sở dĩ kh�c l� v� hơi thở ra l� sinh tử ấm, hơi thở v�o l� tưởng ấm. C� l�c hơi thở ra l� thống dương ấm, hơi thở v�o l� thức ấm. Do đ� n�n l� kh�c. Đạo nh�n phải ph�n biệt � n�y.</p>
-<p class="viet">Hơi thở v�o l� chẳng thọ tội, hơi thở ra l� trừ tội, thủ � l� l�a khỏi tội.</p>
-<p class="viet">Hơi thở v�o l� thọ nh�n duy�n, hơi thở ra l� đến với nh�n duy�n, thủ � l� chẳng l�a khỏi nh�n duy�n.</p>
-<p class="viet">Sổ tức chẳng được c� ba l� do:</p>
+<p class="viet">Sổ tức là muốn ngăn chận ý. Hơi thở có dàí có ngắn nên phải lại ngăn chận ý dài ý ngắn. Vì sao Thủ ý? Vì muốn dừng ác. Ác cũng có thể giữ, cũng chẳng thể giữ. Vì sao? Vì ác đã hết thì chẳng phải giữ vậy.</p>
+<p class="viet">Sổ tức có ba việc:</p>
+<p class="viet">1. Phải ngồi mà thực hành.</p>
+<p class="viet">2. Thấy sắc phải nghĩ là vô thường bất tịnh.</p>
+<p class="viet">3. Phải hiểu sân nhuế, ngu si, tật đố khiến cho qua đi.</p>
+<p class="viet">Sổ tức loạn thì phải biết nhân duyên phát khởi, phải biết chính là nội ý.</p>
+<p class="viet">Hơi thở thứ nhất loạn thì chính là lỗi của ngoại ý. Vì hơi thở từ bên ngoài vào.</p>
+<p class="viet">Hơi thở thứ hai loạn thì chính là lỗi của nội ý vì hơi thở từ trong ra.</p>
+<p class="viet">Hơi thở ba, năm, bảy, chín... thuộc về ngoại ý.</p>
+<p class="viet">Hơi thở bốn, sáu, tám, mười... thuộc về nội ý.</p>
+<p class="viet">Tật đố, sân nhuế, ngu si là ba ý ở bên trong. Sát, đạo, dâm, hai lưỡi ác khẩu, nói dối, thêu dệt là bảy ý và các việc còn lại thuộc về bên ngoài. Được hơi thở là ngoài, chẳng được hơi thở là trong.</p>
+<p class="viet">Hơi thở từ ý sinh ra, ý niệm, hơi thở hợp làm một lần đếm. Hơi thở hết thì đếm là một cũng chẳng phải là một vì ý ở ngoài, hơi thở chưa hết vậy. Ví như đếm tiền, ý ở số năm đếm là một. Sổ tức sở dĩ trước đếm hơi thở vào là vì bên ngoài có bảy ác, bên trong có ba ác. Do ít chẳng thể thắng nhiều nên trước đếm hơi thở vào. Sổ tức chẳng được thì mất ý căn bản. Ý căn bản gọi là phi thường, khổ, không, phi thân. Mất ý này thì rơi vào điên đảo cũng là mất thầy. Thầy là khi bắt đầu ngồi, hơi thở hít vào thứ nhất mà được thân an thì liền theo thứ lớp tiến hành. Vì mất ý căn bản ấy nên chẳng được hơi thở. Khi Sổ tức, ý thường phải nghĩ về phi thường, khổ, không, phi thân, đếm là hơi thở ra cũng diệt, hít vào cũng diệt. Biết được thế rồi thì được đạo mau chóng, phải giữ gìn ý sợ phi thường. Được ý này tức là được hơi thở vậy.</p>
+<p class="viet">Hơi thở vào, hơi thở ra sở dĩ khác là vì hơi thở ra là sinh tử ấm, hơi thở vào là tưởng ấm. Có lúc hơi thở ra là thống dương ấm, hơi thở vào là thức ấm. Do đó nên là khác. Đạo nhân phải phân biệt ý này.</p>
+<p class="viet">Hơi thở vào là chẳng thọ tội, hơi thở ra là trừ tội, thủ ý là lìa khỏi tội.</p>
+<p class="viet">Hơi thở vào là thọ nhân duyên, hơi thở ra là đến với nhân duyên, thủ ý là chẳng lìa khỏi nhân duyên.</p>
+<p class="viet">Sổ tức chẳng được có ba lý do:</p>
 <p class="viet">1. Tội đến.</p>
-<p class="viet">2. H�nh chẳng đắp đổi nhau.</p>
+<p class="viet">2. Hành chẳng đắp đổi nhau.</p>
 <p class="viet">3. Chẳng tinh tấn.</p>
-<p class="viet">Hơi thở v�o ngắn, hơi thở ra d�i, kh�ng c� c�i để nghĩ đến l� � đạo. C� c�i để nghĩ l� tộ�. Tội cốt ở ngo�i chẳng ở trong. Khi sổ tức, c� l�a khỏi � l� hơi thở nhanh d�i, đạt được thở l� hơi thở nhanh ngắn. Chẳng an m� thở l� d�i, an định m� thở l� ngắn. Nghĩ đến mu�n vật th� thở d�i, kh�ng nghĩ g� l� thở ngắn. Chưa đến mười hơi thở m� qu�n đi rồi đếm lại th� hơi thở d�i, được mười hơi thở th� hơi thở ngắn. Đạt được hơi thở l� ngắn. V� sao? V� dừng chẳng đếm lại. Đạt được hơi thở cũng l� d�i. V� sao? V� hơi thở chẳng ngưng n�n l� d�i. Thở nhanh d�i tự biết, thở nhanh ngắn tự biết th� đ� gọi l� � c� mặt tự biết d�i ngắn. � biết d�i ngắn l� tự biết. � chẳng biết d�i ngắn l� ch�ng tự biết vậy.</p>
+<p class="viet">Hơi thở vào ngắn, hơi thở ra dài, không có cái để nghĩ đến là ý đạo. Có cái để nghĩ là tộí. Tội cốt ở ngoài chẳng ở trong. Khi sổ tức, có lìa khỏi ý là hơi thở nhanh dài, đạt được thở là hơi thở nhanh ngắn. Chẳng an mà thở là dài, an định mà thở là ngắn. Nghĩ đến muôn vật thì thở dài, không nghĩ gì là thở ngắn. Chưa đến mười hơi thở mà quên đi rồi đếm lại thì hơi thở dài, được mười hơi thở thì hơi thở ngắn. Đạt được hơi thở là ngắn. Vì sao? Vì dừng chẳng đếm lại. Đạt được hơi thở cũng là dài. Vì sao? Vì hơi thở chẳng ngưng nên là dài. Thở nhanh dài tự biết, thở nhanh ngắn tự biết thì đó gọi là ý có mặt tự biết dài ngắn. Ý biết dài ngắn là tự biết. Ý chẳng biết dài ngắn là chúng tự biết vậy.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -162,30 +162,30 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 165a04–165b13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn việc, hai lỗi, mười sáu thắng - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đạo nh�n h�nh An ban Thủ � muốn dừng � th� phải c� nh�n duy�n g� mới được dừng �? Phải nghe n�� về An ban Thủ �!</p>
-<p class="viet">Thế n�o l� An? Thế n�o l� Ban? An l� hơi thở v�o, Ban l� hơi thở ra. Niệm hơi thở chẳng l�a th� gọi l� An ban. Thủ � l� muốn được dừng �. Đối với người tu h�nh mới học th� c� bốn thứ h�nh An ban Thủ �; diệt trừ hai �c, mười s�u thắng, tức thời tự biết đến hạnh An ban Thủ �, khiến cho họ được dừng �.</p>
-<p class="viet">Những g� l� bốn thứ?</p>
+<p class="viet">Đạo nhân hành An ban Thủ ý muốn dừng ý thì phải có nhân duyên gì mới được dừng ý? Phải nghe nóí về An ban Thủ ý!</p>
+<p class="viet">Thế nào là An? Thế nào là Ban? An là hơi thở vào, Ban là hơi thở ra. Niệm hơi thở chẳng lìa thì gọi là An ban. Thủ ý là muốn được dừng ý. Đối với người tu hành mới học thì có bốn thứ hành An ban Thủ ý; diệt trừ hai ác, mười sáu thắng, tức thời tự biết đến hạnh An ban Thủ ý, khiến cho họ được dừng ý.</p>
+<p class="viet">Những gì là bốn thứ?</p>
 <p class="viet">1. Đếm.</p>
-<p class="viet">2. Tương t�y.</p>
+<p class="viet">2. Tương tùy.</p>
 <p class="viet">3. Dừng.</p>
-<p class="viet">4. Qu�n.</p>
-<p class="viet">Những g� l� hai �c?</p>
-<p class="viet">1. Kh�ng qu� mười hơi thở.</p>
-<p class="viet">2. Kh�ng giảm mười số.</p>
-<p class="viet">Những g� mười s�u thắng?</p>
-<p class="viet">Tức thời tự biết thở nhanh d�i, tức tự biết thở nhanh ngắn, tức tự biết thở nhanh động th�n, tức tự biết thở nhanh yếu, tức tự biết thở nhanh an ổn, tức tự biết thở nhanh chẳng an ổn, tức tự biết thở nhanh dừng, tức tự biết thở nhanh chẳng dừng, tức tự biết thở nhanh l�ng hoan lạc, tức tự biết thở nhanh l�ng chẳng hoan lạc, tức tự biết nội t�m nghĩ vạn vật đ� qua đi chẳng thể trở lại, tự biết đạt được hơi thở nhanh, tự biết b�n trong kh�ng nghĩ g�, tự biết nghĩ hơi thở nhanh, tự biết n�m bỏ việc suy nghĩ hơi thở nhanh, tự biết chẳng n�m bỏ sự suy nghĩ hơi thở nhanh, tự biết bu�ng bỏ th�n mạng hơi thở nhanh, tự biết chẳng bu�ng bỏ th�n mạng hơi thở nhanh tự biết. Đ� l� mười s�u thứ tức thời tự biết.</p>
+<p class="viet">4. Quán.</p>
+<p class="viet">Những gì là hai ác?</p>
+<p class="viet">1. Không quá mười hơi thở.</p>
+<p class="viet">2. Không giảm mười số.</p>
+<p class="viet">Những gì mười sáu thắng?</p>
+<p class="viet">Tức thời tự biết thở nhanh dài, tức tự biết thở nhanh ngắn, tức tự biết thở nhanh động thân, tức tự biết thở nhanh yếu, tức tự biết thở nhanh an ổn, tức tự biết thở nhanh chẳng an ổn, tức tự biết thở nhanh dừng, tức tự biết thở nhanh chẳng dừng, tức tự biết thở nhanh lòng hoan lạc, tức tự biết thở nhanh lòng chẳng hoan lạc, tức tự biết nội tâm nghĩ vạn vật đã qua đi chẳng thể trở lại, tự biết đạt được hơi thở nhanh, tự biết bên trong không nghĩ gì, tự biết nghĩ hơi thở nhanh, tự biết ném bỏ việc suy nghĩ hơi thở nhanh, tự biết chẳng ném bỏ sự suy nghĩ hơi thở nhanh, tự biết buông bỏ thân mạng hơi thở nhanh, tự biết chẳng buông bỏ thân mạng hơi thở nhanh tự biết. Đó là mười sáu thứ tức thời tự biết.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Những g� l� Kh�ng qu� mười số? Kh�ng dưới mười số?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Hơi thở đ� hết m� chưa đếm th� đ� l� qu�. Hơi thở chưa hết m� đếm th� đ� l� dưới. Mất đếm cũng xấu, chẳng đếm kịp cũng xấu. Đ� l� hai thứ �c. Đến hơi thở thứ hai m� loạn l� hơi thở ngắn. Đến hơi thở thứ ch�n m� loạn l� hơi thở d�i. Được mười hơi thở l� hơi thở an ổn. Tương t�y l� nhỏ. � tại hơi thở d�i liền chuyển �: v� sao ta nghĩ d�i? � tại hơi thở ngắn th� tức thời hiểu chẳng được khiến cho � dừng. Dừng l� chấp trước. Bu�ng bỏ th�n mạng th� gọi l� h�nh tức. Được � đạo liền bu�ng bỏ th�n mạng, chưa được � đạo thường y�u th�ch th�n n�n chẳng bu�ng bỏ th�n mạng.</p>
-<p class="viet">Hơi thở v� tế l� đạo, hơi thở d�i l� sinh tử. Hơi thở ngắn động l� sinh tử. D�i đối với đạo l� ngắn. V� sao? V� chẳng được � đạo, kh�ng tri kiến n�n l� ngắn vậy. Sổ tức l� đơn, tương t�y l� k�p, chỉ l� một �, qu�n l� biết �, ho�n l� l�m đạo, tịnh l� v�o đạo.</p>
-<p class="viet">Khi đếm l� niệm đến hơi thở thứ mười l� giữ lại. Đ� l� thiền b�n ngo�i.</p>
-<p class="viet">Nghĩ th�n bất tịnh, theo sự trống rỗng th� đ� l� thiền b�n trong.</p>
-<p class="viet">Khi thiền m� �c ph�p đến chẳng thọ th� đ� gọi l� bỏ. Ngậm miệng đếm hơi thở, theo luồng hơi ra v�o, biết hơi ph�t ra ở đ�u, diệt đi ở chỗ n�o, � c� điều nghĩ nhớ th� chẳng đếm hơi thở được. � c� chậm nhanh, lớn nhỏ cũng chẳng đếm hơi thở được. Tai nghe thanh �m hỗn loạn cũng chẳng đếm hơi thở được vậy. Đếm hơi thở m� � ở tại số hơi thở l� chẳng kh�o. H�nh � ở tại � th� l� dừng, đếm hơi thở m� � chỉ ở tại hơi thở th� đ� l� chẳng kh�o. Phải biết rằng, � từ đ�u khởi th� hơi theo đ� diệt. Đ� mới ứng hợp với nh�n duy�n đếm hết th� liền được định �.</p>
-<p class="viet">Thủ � l� nghĩ hơi thở ra, v�o. Đ� nghĩ đến hơi thở th� chẳng sinh ra �c n�n gọi l� thủ �.</p>
-<p class="viet">Hơi thở thấy nh�n duy�n sinh, kh�ng nh�n duy�n diệt nh�n duy�n đoạn th� hơi thở dừng vậy.</p>
-<p class="viet">Đếm hơi thở l� ch� th�nh, hơi thở chẳng loạn l� nhẫn nhục. Đếm hơi thở vi tế, lại chẳng biết ra hay v�o th� như vậy phải giữ một niệm l� Chỉ vậy.</p>
-<p class="viet">Hơi thở ở tại th�n cũng ở b�n ngo�i. Được nh�n duy�n th� hơi thở s�nh ra. Tội chưa hết n�n c� hơi thở. Đoạn dứt nh�n duy�n th� hơi thở chẳng sinh ra nữa.</p>
+<p class="viet">- Những gì là Không quá mười số? Không dưới mười số?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Hơi thở đã hết mà chưa đếm thì đó là quá. Hơi thở chưa hết mà đếm thì đó là dưới. Mất đếm cũng xấu, chẳng đếm kịp cũng xấu. Đó là hai thứ ác. Đến hơi thở thứ hai mà loạn là hơi thở ngắn. Đến hơi thở thứ chín mà loạn là hơi thở dài. Được mười hơi thở là hơi thở an ổn. Tương tùy là nhỏ. Ý tại hơi thở dài liền chuyển ý: vì sao ta nghĩ dài? Ý tại hơi thở ngắn thì tức thời hiểu chẳng được khiến cho ý dừng. Dừng là chấp trước. Buông bỏ thân mạng thì gọi là hành tức. Được ý đạo liền buông bỏ thân mạng, chưa được ý đạo thường yêu thích thân nên chẳng buông bỏ thân mạng.</p>
+<p class="viet">Hơi thở ví tế là đạo, hơi thở dài là sinh tử. Hơi thở ngắn động là sinh tử. Dài đối với đạo là ngắn. Vì sao? Vì chẳng được ý đạo, không tri kiến nên là ngắn vậy. Sổ tức là đơn, tương tùy là kép, chỉ là một ý, quán là biết ý, hoàn là làm đạo, tịnh là vào đạo.</p>
+<p class="viet">Khi đếm là niệm đến hơi thở thứ mười là giữ lại. Đó là thiền bên ngoài.</p>
+<p class="viet">Nghĩ thân bất tịnh, theo sự trống rỗng thì đó là thiền bên trong.</p>
+<p class="viet">Khi thiền mà ác pháp đến chẳng thọ thì đó gọi là bỏ. Ngậm miệng đếm hơi thở, theo luồng hơi ra vào, biết hơi phát ra ở đâu, diệt đi ở chỗ nào, Ý có điều nghĩ nhớ thì chẳng đếm hơi thở được. Ý có chậm nhanh, lớn nhỏ cũng chẳng đếm hơi thở được. Tai nghe thanh âm hỗn loạn cũng chẳng đếm hơi thở được vậy. Đếm hơi thở mà ý ở tại số hơi thở là chẳng khéo. Hành ý ở tại ý thì là dừng, đếm hơi thở mà ý chỉ ở tại hơi thở thì đó là chẳng khéo. Phải biết rằng, ý từ đâu khởi thì hơi theo đó diệt. Đó mới ứng hợp với nhân duyên đếm hết thì liền được định ý.</p>
+<p class="viet">Thủ ý là nghĩ hơi thở ra, vào. Đã nghĩ đến hơi thở thì chẳng sinh ra ác nên gọi là thủ ý.</p>
+<p class="viet">Hơi thở thấy nhân duyên sinh, không nhân duyên diệt nhân duyên đoạn thì hơi thở dừng vậy.</p>
+<p class="viet">Đếm hơi thở là chí thành, hơi thở chẳng loạn là nhẫn nhục. Đếm hơi thở vi tế, lại chẳng biết ra hay vào thì như vậy phải giữ một niệm là Chỉ vậy.</p>
+<p class="viet">Hơi thở ở tại thân cũng ở bên ngoài. Được nhân duyên thì hơi thở sính ra. Tội chưa hết nên có hơi thở. Đoạn dứt nhân duyên thì hơi thở chẳng sinh ra nữa.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -201,10 +201,11 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 - [An Ban Thủ Ý Kinh: tổng quan](/blog/an-ban-thu-y-kinh-tong-quan/)
 - [Sáu phép trong An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-sau-phep-so-tuc-tuong-tuy-chi-quan-hoan-tinh/)
-- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
 - Tra cứu: [An Ban Thủ Ý Kinh](/tra-cuu/an-ban-thu-y-kinh/)
 
 ## Nguồn tham khảo
 
 - Hán: Phật Thuyết Đại An Ban Thủ Ý Kinh, T15 no. 602, bản CBETA (cbeta-org/xml-p5).
 - Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh, Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh, buddhamountain.ca.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=muoi tri trong kinh = sau phep + bon de (kinh gop), da trich nguyen van va dan giai -->

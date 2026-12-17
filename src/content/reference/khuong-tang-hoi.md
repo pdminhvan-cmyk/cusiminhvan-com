@@ -26,7 +26,7 @@ Tác phẩm gắn với ông còn lại gồm *Lục độ tập kinh*, bài t�
 ## Tác phẩm trên site
 
 - [Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/)
-- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
+- [An Ban Thủ Ý Kinh 1/7: Bài tựa của Khương Tăng Hội](/blog/an-ban-thu-y-kinh-01-bai-tua-khuong-tang-hoi/)
 - [Bài tựa Pháp Kính Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-phap-kinh-kinh/)
 - [Luận điểm: Khương Tăng Hội, thiền sư người Việt](/blog/luan-diem-khuong-tang-hoi-thien-su-nguoi-viet/)
 - [Khương Tăng Hội toàn tập (Lê Mạnh Thát, 1975)](/blog/khuong-tang-hoi-toan-tap-le-manh-that/)

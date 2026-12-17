@@ -29,7 +29,7 @@ Theo Tổng tập tập 1, phần Khương Tăng Hội gồm lời dẫn (cuộc
 
 ## Đọc trên cusiminhvan.com
 
-Xem [Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/), [Bài tựa An Ban Thủ Ý Kinh](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/) và [Bài tựa Pháp Kính Kinh](/blog/khuong-tang-hoi-tua-phap-kinh-kinh/).
+Xem [Tiểu sử Khương Tăng Hội theo Cao Tăng Truyện](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/), [Bài tựa An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-01-bai-tua-khuong-tang-hoi/) và [Bài tựa Pháp Kính Kinh](/blog/khuong-tang-hoi-tua-phap-kinh-kinh/).
 
 ## Tra cứu trong bài
 

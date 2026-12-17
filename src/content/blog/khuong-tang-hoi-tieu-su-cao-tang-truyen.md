@@ -67,7 +67,7 @@ Truyện ghi ông dịch Lục Độ Tập, Tạp Thí Dụ, chú An Ban Thủ �
 ## Đọc tiếp
 
 - [Lục Độ Tập Kinh: tổng quan](/blog/luc-do-tap-kinh-tong-quan/)
-- [Bài tựa An Ban Thủ Ý Kinh](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
+- [Bài tựa An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-01-bai-tua-khuong-tang-hoi/)
 - [Bài tựa Pháp Kính Kinh](/blog/khuong-tang-hoi-tua-phap-kinh-kinh/)
 - [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
 

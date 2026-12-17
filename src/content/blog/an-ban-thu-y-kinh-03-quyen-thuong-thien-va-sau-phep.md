@@ -42,31 +42,31 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 165b14–165c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Sổ tức và nhị thiền, bốn tướng hơi thở - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đếm hơi thở d�ng l�m thiền thứ hai. V� sao? V� do chẳng đợi niệm n�n l�m theo thiền thứ hai. Đếm hơi thở l� chẳng thủ �, niệm hơi thở mới l� thủ �. Hơi thở từ ngo�i v�o m� hơi thở chưa hết th� hơi thở ở tại nhập, � ở tại tận, thức ở tại số vậy. Mười hơi thở c� mười � l� mười b� buộc. Tương t�y c� hai � l� hai b� buộc. Chỉ l� một � l� một b� buộc, chẳng đếm được hơi thở l� �c, v� � chẳng thể b� buộc. �c � dừng th� mới đếm được. Đ� l� điều h�a c� thể buộc � được. Đ� được hơi thở, bỏ hơi thở; đ� được tương t�y, bỏ tương t�y; đ� được chỉ, bỏ chỉ; đ� được qu�n, bỏ qu�n, kh�ng trở lại. Kh�ng trở lại l� kh�ng đếm hơi thở.</p>
-<p class="viet">Hơi thở cũng sai khiến �, � cũng sai khiến hơi thở. Hơi thở c� sở niệm l� hơi thở sai khiến �, kh�ng sở niệm l� � sai khiến hơi thở vậy. Hơi thở c� bốn việc:</p>
-<p class="viet">1. Gi�.</p>
+<p class="viet">Đếm hơi thở dùng làm thiền thứ hai. Vì sao? Vì do chẳng đợi niệm nên làm theo thiền thứ hai. Đếm hơi thở là chẳng thủ ý, niệm hơi thở mới là thủ ý. Hơi thở từ ngoài vào mà hơi thở chưa hết thì hơi thở ở tại nhập, ý ở tại tận, thức ở tại số vậy. Mười hơi thở có mười ý là mười bó buộc. Tương tùy có hai ý là hai bó buộc. Chỉ là một ý là một bó buộc, chẳng đếm được hơi thở là ác, vì ý chẳng thể bó buộc. Ác ý dừng thì mới đếm được. Đó là điều hòa có thể buộc ý được. Đã được hơi thở, bỏ hơi thở; đã được tương tùy, bỏ tương tùy; đã được chỉ, bỏ chỉ; đã được quán, bỏ quán, không trở lại. Không trở lại là không đếm hơi thở.</p>
+<p class="viet">Hơi thở cũng sai khiến ý, ý cũng sai khiến hơi thở. Hơi thở có sở niệm là hơi thở sai khiến ý, không sở niệm là ý sai khiến hơi thở vậy. Hơi thở có bốn việc:</p>
+<p class="viet">1. Gió.</p>
 <p class="viet">2. Hơi.</p>
 <p class="viet">3. Tức.</p>
 <p class="viet">4. Suyển.</p>
-<p class="viet">C� tiếng l� gi�, kh�ng tiếng l� kh�, ra v�o l� tức, hơi ra v�o bất tận l� suyển vậy. Sổ tức cắt đứt b�n ngo�i, tương t�y cắt đứt b�n trong.</p>
-<p class="viet">Đếm từ ngo�i v�o l� cắt đứt b�n ngo�i, cũng muốn l�a nh�n duy�n b�n ngo�i. Đếm từ trong ra l� muốn l�a nh�n duy�n b�n trong. Ngo�i l� ly th�n, trong l� ly �. Ly th�n, ly � đ� l� tương t�y; hơi thở ra v�o đ� l� hai việc vậy. Sổ tức l� muốn cắt đứt nh�n duy�n trong ngo�i.</p>
-<p class="viet">Những g� l� trong ngo�i?</p>
-<p class="viet">Đ� l� nh�n, nhĩ, tỹ khẩu, th�n, � l� b�n trong. Sắc, thanh, hương, vị, tế hoạt niệm l� b�n ngo��. H�nh hơi thở l� khiến cho � hướng về kh�ng, chỉ muốn dừng những � c�n lại.</p>
-<p class="viet">Thế n�o l� hướng về kh�ng?</p>
-<p class="viet">Trong hơi thở kh�ng g� vậy!</p>
-<p class="viet">Đếm hơi thở � c� rong ruổi kh�ng?</p>
-<p class="viet">Tức thời biết l� tội nặng, � nhẹ, tội dẫn � đi nhanh ch�ng n�n chẳng biết vậy. H�nh đạo rồi được hơi thở, tự ch�n hơi thở th� � muốn chuyển chẳng muốn đếm. Như vậy m� được hơi thở. Tương t�y, chỉ, qu�n cũng vậy. Biết hơi thở ra v�o diệt m� diệt l� được tướng của hơi thở v� biết sinh tử, chẳng cho l� được tướng sinh tử, rồi được Tứ Thiền m� chỉ niệm �kh�ng� l� trồng c�y đạo.</p>
-<p class="viet">H�nh hơi thở rồỉ được định, lại chẳng lạ� hay biết hơi ra v�o th� liền c� thể qu�n.</p>
-<p class="viet">1. Phải quan s�t năm mươi lăm việc.</p>
-<p class="viet">2. Phải quan s�t mười hai nh�n duy�n trong th�n.</p>
+<p class="viet">Có tiếng là gió, không tiếng là khí, ra vào là tức, hơi ra vào bất tận là suyển vậy. Sổ tức cắt đứt bên ngoài, tương tùy cắt đứt bên trong.</p>
+<p class="viet">Đếm từ ngoài vào là cắt đứt bên ngoài, cũng muốn lìa nhân duyên bên ngoài. Đếm từ trong ra là muốn lìa nhân duyên bên trong. Ngoài là ly thân, trong là ly ý. Ly thân, ly ý đó là tương tùy; hơi thở ra vào đó là hai việc vậy. Sổ tức là muốn cắt đứt nhân duyên trong ngoài.</p>
+<p class="viet">Những gì là trong ngoài?</p>
+<p class="viet">Đó là nhãn, nhĩ, tỹ khẩu, thân, ý là bên trong. Sắc, thanh, hương, vị, tế hoạt niệm là bên ngoàí. Hành hơi thở là khiến cho ý hướng về không, chỉ muốn dừng những ý còn lại.</p>
+<p class="viet">Thế nào là hướng về không?</p>
+<p class="viet">Trong hơi thở không gì vậy!</p>
+<p class="viet">Đếm hơi thở ý có rong ruổi không?</p>
+<p class="viet">Tức thời biết là tội nặng, ý nhẹ, tội dẫn ý đi nhanh chóng nên chẳng biết vậy. Hành đạo rồi được hơi thở, tự chán hơi thở thì ý muốn chuyển chẳng muốn đếm. Như vậy mà được hơi thở. Tương tùy, chỉ, quán cũng vậy. Biết hơi thở ra vào diệt mà diệt là được tướng của hơi thở và biết sinh tử, chẳng cho là được tướng sinh tử, rồi được Tứ Thiền mà chỉ niệm không là trồng cây đạo.</p>
+<p class="viet">Hành hơi thở rồỉ được định, lại chẳng lạí hay biết hơi ra vào thì liền có thể quán.</p>
+<p class="viet">1. Phải quan sát năm mươi lăm việc.</p>
+<p class="viet">2. Phải quan sát mười hai nhân duyên trong thân.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Hơi thở ra v�o chắc c� chỗ kh�ng?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Khi hơi thở v�o ch�nh l� chỗ ấy, khi hơi thở ra ch�nh l� chỗ ấy! Khi sổ tức, th�n ngồi, thống dương, tư tường, sinh tử thức dừng lại chẳng h�nh. Đ� l� ngồi. Niệm hơi thở được đạo, lại t�nh to�n th� hơi thở kh�ng biết g�.</p>
+<p class="viet">- Hơi thở ra vào chắc có chỗ không?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Khi hơi thở vào chính là chỗ ấy, khi hơi thở ra chính là chỗ ấy! Khi sổ tức, thân ngồi, thống dương, tư tường, sinh tử thức dừng lại chẳng hành. Đó là ngồi. Niệm hơi thở được đạo, lại tính toán thì hơi thở không biết gì.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Niệm tức được đạo v� sao l� kh�ng biết g�?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- � biết hơi thở, hơi thở kh�ng biết �. Đ� l� kh�ng biết g�! Con người chẳng thể t�nh to�n được �, liền điều khiển đếm hơi thở l� muốn khiến cho � định. Tuy đếm hơi thở chỉ chẳng sinh ra �c nhưng kh�ng c� th�ng tuệ. Phải h�nh những g� th� được th�ng tuệ? Phảỉ đếm hơi thở từ một đến mười, ph�n biệt định loạn, hiểu biết phương c�ch đối trị. Đ� được định � th� liền theo th�ng tuệ. Nếu được t�nh to�n l� rơi v�o qu�n vậy.</p>
+<p class="viet">- Niệm tức được đạo vì sao là không biết gì?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Ý biết hơi thở, hơi thở không biết ý. Đó là không biết gì! Con người chẳng thể tính toán được ý, liền điều khiển đếm hơi thở là muốn khiến cho ý định. Tuy đếm hơi thở chỉ chẳng sinh ra ác nhưng không có thông tuệ. Phải hành những gì thì được thông tuệ? Phảỉ đếm hơi thở từ một đến mười, phân biệt định loạn, hiểu biết phương cách đối trị. Đã được định ý thì liền theo thông tuệ. Nếu được tính toán là rơi vào quán vậy.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -88,36 +88,36 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 <div class="kinh"><div class="kinh-head">Đếm là gì, mười sáu việc, ba cách ngồi - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Hỏi:</p>
-<p class="viet">- Những g� l� đếm?</p>
-<p class="viet">- Đếm th� gọi l� sự việc. V� như người c� việc lại c�n cầu t�m. Đ� l� t�nh tội, c�n đạo nh�n th� t�nh phước. V� sao ch�nh l� số mười. Một � khởi l�n t�nh l� một, hai � khởi l�n t�nh l� hai... cuối c�ng t�nh đến mười m� đến mười l� hết n�n n�i rằng số mười l� phước. Lại người c� tội th� do chẳng thể hủy hoại hơi thở n�n l� tội, cũng gọi l� sinh tử của � chẳng diệt. Rơi v�o thế gian rồ� chẳng cắt đứt việc thế gian l� tội vậy. S�u t�nh l� s�u việc c�ng thống dương, tư tưởng, sinh tử, thức hợp l�m mười việc để ứng với mười hơi thở b�n trong. S�t sinh, trộm cắp, d�m dật, lưỡng thiệt, �c khẩu, vọng ng�n, ỷ ngữ, tật đố, s�n nhuế, ngu si ứng với mười hơi thở b�n ngo�i. Đ� gọi l� dừng chẳng h�nh vậy.</p>
+<p class="viet">- Những gì là đếm?</p>
+<p class="viet">- Đếm thì gọi là sự việc. Ví như người có việc lại còn cầu tìm. Đó là tánh tội, còn đạo nhân thì tính phước. Vì sao chính là số mười. Một ý khởi lên tính là một, hai ý khởi lên tính là hai... cuối cùng tính đến mười mà đến mười là hết nên nói rằng số mười là phước. Lại người có tội thì do chẳng thể hủy hoại hơi thở nên là tội, cũng gọi là sinh tử của ý chẳng diệt. Rơi vào thế gian rồí chẳng cắt đứt việc thế gian là tội vậy. Sáu tình là sáu việc cùng thống dương, tư tưởng, sinh tử, thức hợp làm mười việc để ứng với mười hơi thở bên trong. Sát sinh, trộm cắp, dâm dật, lưỡng thiệt, ác khẩu, vọng ngôn, ỷ ngữ, tật đố, sân nhuế, ngu si ứng với mười hơi thở bên ngoài. Đó gọi là dừng chẳng hành vậy.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Những g� l� mười s�u việc?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Mười s�u việc l� đếm đến mười s�u th� gọi l� sổ tức, tương t�y, chỉ, qu�n, ho�n, tịnh. Đ� l� mười s�u việc, l� h�nh động chẳng rời khỏi, l� theo đạo vậy.</p>
+<p class="viet">- Những gì là mười sáu việc?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Mười sáu việc là đếm đến mười sáu thì gọi là sổ tức, tương tùy, chỉ, quán, hoàn, tịnh. Đó là mười sáu việc, là hành động chẳng rời khỏi, là theo đạo vậy.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Sổ tức nghĩ đến gi� l� theo sắc, th� v� sao ứng với đạo?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">H�nh � tại đạo, đếm chẳng nghĩ đến sắc, hơi hết liền diệt. Rơ� v�o v� thường m� biết v� thường l� đạo vậy. Đạo nh�n muốn đạt đạo th� cần phải biết hai việc ngồi, h�nh: một l� ngồi, hai l� h�nh.</p>
+<p class="viet">- Sổ tức nghĩ đến gió là theo sắc, thì vì sao ứng với đạo?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">Hành ý tại đạo, đếm chẳng nghĩ đến sắc, hơi hết liền diệt. Rơí vào vô thường mà biết vô thường là đạo vậy. Đạo nhân muốn đạt đạo thì cần phải biết hai việc ngồi, hành: một là ngồi, hai là hành.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Ngồi c�ng h�nh l� đồng hay chẳng đồng?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- C� l�c đồng c� l�c chẳng đồng. Sổ tức, tương t�y, chỉ, qu�n, ho�n, tịnh, s�u việc n�y c� khi l� ngồi, c� khi l� h�nh. V� sao? V� sổ tức định � đ� l� ngồi, � theo ph�p đ� l� h�nh. Đ� khởi l�n � chẳng rời khỏi l� h�nh, cũng l� ngồi vậy. Ph�p tọa thiền th� một chẳng t�nh hai, hai chẳng t�nh một. Một m� t�nh hai l� đếm một hơi thở chưa hết liền n�i rằng hai th� đ� l� một t�nh ra hai. Như vậy l� vượt qua. Hai t�nh một l� hơi thở đ� v�o l� hai. M� n�i I� một. Đ� l� hai t�nh một. Như vậy l� đếm chẳng kịp. Từ ba đến bốn, năm đến s�u, bảy đến t�m, ch�n đến mười đều tự c� ph�n biệt sắp xếp, phải ph�n biệt sự t�y thuộc, ở một t�nh một, ở hai t�nh hai. Đ� ph�p thực h�nh theo tr�nh tự đi l�n. C� ba c�ch ngồi t�y theo đạo:</p>
+<p class="viet">- Ngồi cùng hành là đồng hay chẳng đồng?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Có lúc đồng có lúc chẳng đồng. Sổ tức, tương tùy, chỉ, quán, hoàn, tịnh, sáu việc này có khi là ngồi, có khi là hành. Vì sao? Vì sổ tức định ý đó là ngồi, ý theo pháp đó là hành. Đã khởi lên ý chẳng rời khỏi là hành, cũng là ngồi vậy. Pháp tọa thiền thì một chẳng tính hai, hai chẳng tính một. Một mà tính hai là đếm một hơi thở chưa hết liền nói rằng hai thì đó là một tính ra hai. Như vậy là vượt qua. Hai tính một là hơi thở đã vào là hai. Mà nói Ià một. Đó là hai tính một. Như vậy là đếm chẳng kịp. Từ ba đến bốn, năm đến sáu, bảy đến tám, chín đến mười đều tự có phân biệt sắp xếp, phải phân biệt sự tùy thuộc, ở một tính một, ở hai tính hai. Đó pháp thực hành theo trình tự đi lên. Có ba cách ngồi tùy theo đạo:</p>
 <p class="viet">1. Ngồi đếm hơi thở.</p>
 <p class="viet">2. Ngồi tụng kinh.</p>
 <p class="viet">3. Ngồi hoan hỷ nghe kinh.</p>
-<p class="viet">Đ� l� ba vậy.</p>
-<p class="viet">Ngồi c� ba thứ:</p>
+<p class="viet">Đó là ba vậy.</p>
+<p class="viet">Ngồi có ba thứ:</p>
 <p class="viet">1. Ngồi vị hợp.</p>
 <p class="viet">2. Ngồi tịnh.</p>
-<p class="viet">3. Ngồi kh�ng c� kết.</p>
-<p class="viet">Thế n�o l� ngồi vị hợp? Đ� l� � đặt v�o h�nh động chẳng rời, gọi l� ngồi vị hợp.</p>
-<p class="viet">Sao gọi l� ngồi tịnh? Gọi ngồi chẳng niệm l� ngồi tịnh.</p>
-<p class="viet">Sao gọi l� ngồi kh�ng c� kết? Đ� l� kết sử đ� hết, gọi l� ngồi kh�ng c� kết vậy.</p>
-<p class="viet">Hơi thở c� ba nh�m:</p>
+<p class="viet">3. Ngồi không có kết.</p>
+<p class="viet">Thế nào là ngồi vị hợp? Đó là ý đặt vào hành động chẳng rời, gọi là ngồi vị hợp.</p>
+<p class="viet">Sao gọi là ngồi tịnh? Gọi ngồi chẳng niệm là ngồi tịnh.</p>
+<p class="viet">Sao gọi là ngồi không có kết? Đó là kết sử đã hết, gọi là ngồi không có kết vậy.</p>
+<p class="viet">Hơi thở có ba nhóm:</p>
 <p class="viet">1. Hơi thở tạp.</p>
 <p class="viet">2. Hơi thở tịnh.</p>
 <p class="viet">3. Hơi thở đạo.</p>
-<p class="viet">Chẳng l�m đạo đ� l� hơi thở tạp. Đếm đến mười hơi thở chẳng loạn th� đ� l� hơi thở tịnh. Đ� được đạo th� đ� l� hơi thở đạo vậy. Hơi thở lại c� ba nh�m, c� hơi thở lớn, c� hơi thở trung, c� hơi thở vi tế. Miệng c� n�i gọi l� hơi thở lớn dừng, niệm đạo l� hơi thở trung dừng, được Tứ thiền l� hơi thở vi tế dừng vậy.</p>
+<p class="viet">Chẳng làm đạo đó là hơi thở tạp. Đếm đến mười hơi thở chẳng loạn thì đó là hơi thở tịnh. Đã được đạo thì đó là hơi thở đạo vậy. Hơi thở lại có ba nhóm, có hơi thở lớn, có hơi thở trung, có hơi thở vi tế. Miệng có nói gọi là hơi thở lớn dừng, niệm đạo là hơi thở trung dừng, được Tứ thiền là hơi thở vi tế dừng vậy.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -136,30 +136,30 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 <div class="kinh"><div class="kinh-head">Bốn nhân duyên dạy đếm hơi thở, ba độc - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
 <p class="viet">Hỏi:</p>
-<p class="viet">- V� sao Đức Phật dạy người đếm hơi thở để Thủ �?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- C� bốn nh�n duy�n:</p>
+<p class="viet">- Vì sao Đức Phật dạy người đếm hơi thở để Thủ ý?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Có bốn nhân duyên:</p>
 <p class="viet">1. Do chẳng muốn đau.</p>
-<p class="viet">2. Do tr�nh loạn �.</p>
-<p class="viet">3. Do đ�ng lại, chẳng muốn gặp gỡ sinh tử.</p>
-<p class="viet">4. Muốn được đạo N�-ho�n.</p>
-<p class="viet">V� như n�i mặt trời kh�ng �nh s�ng th� c� bốn nh�n duy�n:</p>
-<p class="viet">1. Do c� m�y.</p>
-<p class="viet">2. Do c� bụi.</p>
-<p class="viet">3. Do c� gi� lớn.</p>
-<p class="viet">4. Do c� kh��.</p>
-<p class="viet">Đếm hơi thở chẳng được cũng c� bốn nh�n duy�n:</p>
-<p class="viet">1. Do niệm sinh tử t�nh to�n.</p>
+<p class="viet">2. Do tránh loạn ý.</p>
+<p class="viet">3. Do đóng lại, chẳng muốn gặp gỡ sinh tử.</p>
+<p class="viet">4. Muốn được đạo Nê-hoàn.</p>
+<p class="viet">Ví như nói mặt trời không ánh sáng thì có bốn nhân duyên:</p>
+<p class="viet">1. Do có mây.</p>
+<p class="viet">2. Do có bụi.</p>
+<p class="viet">3. Do có gió lớn.</p>
+<p class="viet">4. Do có khóí.</p>
+<p class="viet">Đếm hơi thở chẳng được cũng có bốn nhân duyên:</p>
+<p class="viet">1. Do niệm sinh tử tính toán.</p>
 <p class="viet">2. Do ăn uống nhiều.</p>
 <p class="viet">3. Do mệt mỏi cực nhọc.</p>
-<p class="viet">4. Do ngồi chẳng được lại th�m gốc tội lỗi.</p>
-<p class="viet">Bốn việc n�y đến đều c� tướng. Ngồi đếm hơi thở m� bỗng nhi�n nghĩ đến việc kh�c th� l�m mất đi � của hơi thở, đ� l� tướng của niệm t�nh to�n. Xương cốt đau hết chẳng thể ngồi l�u. Đ� l� tướng của ăn nhiều. Th�n nặng nề, � mơ m�ng chỉ muốn ngủ nghỉ, đ� l� tướng mệt mỏi. Ngồi m�i m� chẳng đếm được một hơi thở th� đ� l� tướng của gốc tội lỗi. Do biết tội phải kinh h�nh. Hoặc ngồi đọc kinh văn, � chẳng tập quen tội th� họa cũng ti�u tan vậy. Đạo nh�n h�nh đạo phải nghĩ đến gốc. Những g� l� gốc? T�m, �, thức, ch�nh l� gốc. Ba c�i n�y đều chẳng thấy, sinh ra rồi liền diệt, � gốc chẳng sinh ra lại, được � n�y l� đạo. � gốc của � đ� diệt th� kh�ng c� đau, lại th�m nh�n duy�n sinh liền cắt đứt vậy. Định � c�ng ng�y c�ng tiến bộ hơn. V� định � c� l�c từ đếm hơi thở được, c� l�c từ tương t�y được, c� l�c từ chỉ được, c� l�c từ qu�n được. T�y theo nh�n duy�n được định � m� trực tiếp tu h�nh. H�nh hơi thở cũng rơi v�o tham. V� sao? V� � đ� định th� liền vui mừng n�n liền chấp hơi thở ra, hơi thở v�o. Khi niệm diệt, hơi thở sinh ra th� th�n sinh ra, hơi thở diệt th� th�n diệt, c�n chưa tho�t khỏi khổ sinh tử. V� sao? V� vui mừng rồi th� cho l� như vậy n�n liền tham m� dừng lại vậy.</p>
-<p class="viet">Đếm hơi thở muốn mau, tương t�y muốn chậm, c� l�c đếm hơi thở phải chậm r�i, c� l�c tương t�y phải nhanh ch�ng. V� sao? V� đếm hơi thở m� � chẳng loạn th� phải chậm r�i, đếm hơi thở m� � loạn th� phải l� nhanh ch�ng. Tương t�y cũng đồng như vậy.</p>
-<p class="viet">Đếm lần thứ nhất cũng kh�c với sở niệm của tương t�y! Tuy đếm hơi thở phải biết hơi ra v�o, nhưng � đặt ở tại số vậy.</p>
-<p class="viet">Đếm hơi thở lại đi với tương t�y. Chỉ, qu�n l� chẳng đếm được hơi thở v� đời trước c� tập quen tương t�y. Chỉ, qu�n tuy được tương t�y nhưng chỉ, qu�n phải trở lại từ việc đếm hơi thở m� khởi l�n vậy.</p>
-<p class="viet">Đếm hơi thở m� � chẳng l�a th� đ� l� l�a ph�p, chẳng phải ph�p. Đếm hơi thở th� � chẳng t�y theo tội. � ở tại thế gian th� liền rơi v�o tội lỗi vậy.</p>
-<p class="viet">Đếm hơi thở l� chẳng muốn � loạn. � do chẳng loạn lại h�nh tương t�y th� chứng tiếp � cao hơn v� biết l� chỉ. Chỉ c�ng qu�n đồng, ho�n c�ng tịnh đồng vậy. H�nh đạo được � vi tế th� phải đảo � l� phải trở lại đếm hơi thở.</p>
-<p class="viet">Nếu đọc kinh rồi mới lại h�nh thiền m� � vi tế th� chẳng đếm hơi thở v� h�nh tương t�y vậy.</p>
+<p class="viet">4. Do ngồi chẳng được lại thêm gốc tội lỗi.</p>
+<p class="viet">Bốn việc này đến đều có tướng. Ngồi đếm hơi thở mà bỗng nhiên nghĩ đến việc khác thì làm mất đi ý của hơi thở, đó là tướng của niệm tính toán. Xương cốt đau hết chẳng thể ngồi lâu. Đó là tướng của ăn nhiều. Thân nặng nề, ý mơ màng chỉ muốn ngủ nghỉ, đó là tướng mệt mỏi. Ngồi mãi mà chẳng đếm được một hơi thở thì đó là tướng của gốc tội lỗi. Do biết tội phải kinh hành. Hoặc ngồi đọc kinh văn, ý chẳng tập quen tội thì họa cũng tiêu tan vậy. Đạo nhân hành đạo phải nghĩ đến gốc. Những gì là gốc? Tâm, ý, thức, chính là gốc. Ba cái này đều chẳng thấy, sinh ra rồi liền diệt, ý gốc chẳng sinh ra lại, được ý này là đạo. Ý gốc của ý đã diệt thì không có đau, lại thêm nhân duyên sinh liền cắt đứt vậy. Định ý càng ngày càng tiến bộ hơn. Vì định ý có lúc từ đếm hơi thở được, có lúc từ tương tùy được, có lúc từ chỉ được, có lúc từ quán được. Tùy theo nhân duyên được định ý mà trực tiếp tu hành. Hành hơi thở cũng rơi vào tham. Vì sao? Vì ý đã định thì liền vui mừng nên liền chấp hơi thở ra, hơi thở vào. Khi niệm diệt, hơi thở sinh ra thì thân sinh ra, hơi thở diệt thì thân diệt, còn chưa thoát khỏi khổ sinh tử. Vì sao? Vì vui mừng rồi thì cho là như vậy nên liền tham mà dừng lại vậy.</p>
+<p class="viet">Đếm hơi thở muốn mau, tương tùy muốn chậm, có lúc đếm hơi thở phải chậm rãi, có lúc tương tùy phải nhanh chóng. Vì sao? Vì đếm hơi thở mà ý chẳng loạn thì phải chậm rãi, đếm hơi thở mà ý loạn thì phải là nhanh chóng. Tương tùy cũng đồng như vậy.</p>
+<p class="viet">Đếm lần thứ nhất cũng khác với sở niệm của tương tùy! Tuy đếm hơi thở phải biết hơi ra vào, nhưng ý đặt ở tại số vậy.</p>
+<p class="viet">Đếm hơi thở lại đi với tương tùy. Chỉ, quán là chẳng đếm được hơi thở vì đời trước có tập quen tương tùy. Chỉ, quán tuy được tương tùy nhưng chỉ, quán phải trở lại từ việc đếm hơi thở mà khởi lên vậy.</p>
+<p class="viet">Đếm hơi thở mà ý chẳng lìa thì đó là lìa pháp, chẳng phải pháp. Đếm hơi thở thì ý chẳng tùy theo tội. Ý ở tại thế gian thì liền rơi vào tội lỗi vậy.</p>
+<p class="viet">Đếm hơi thở là chẳng muốn ý loạn. Ý do chẳng loạn lại hành tương tùy thì chứng tiếp ý cao hơn và biết là chỉ. Chỉ cùng quán đồng, hoàn cùng tịnh đồng vậy. Hành đạo được ý vi tế thì phải đảo ý là phải trở lại đếm hơi thở.</p>
+<p class="viet">Nếu đọc kinh rồi mới lại hành thiền mà ý vi tế thì chẳng đếm hơi thở và hành tương tùy vậy.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -179,30 +179,30 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 <span class="kinh-cite">Hán: CBETA, T15, no. 602, p. 166b26–167a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0602_001" target="_blank" rel="noopener">CBETA T0602</a>; trọn đoạn)</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu ý thanh khiết và chỉ ở đầu mũi - Linh Sơn Pháp Bảo Đại Tạng Kinh</div><div class="kinh-body">
-<p class="viet">Đức Phật c� s�u � thanh khiết l�: Đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh. Đ� l� s�u việc c� thể chế ngự v� h�nh vậy. Hơi thở cũng l� �, cũng chẳng phải l� �. V� sao? V� khi đếm � ở ngay tại hơi thở. Khi chẳng đếm th� � v� hơi thở đều tự hoạt động. Đ� l� chẳng phải � từ hơi thở sinh ra. Chỉ th� kh�ng c� � vậy.</p>
-<p class="viet">C� người chẳng sai khiến � m� � sai khiến con người. Người sai khiến � l� đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh, niệm kinh ba mươi bảy phẩm, đ� l� sai khiến �. C� người chẳng h�nh đạo, tham cầu theo dục th� đ� l� � sai khiến con người vậy. Hơi thở c� hơi thở bẩn m� bẩn chẳng khử trừ th� chẳng được hơi thở.</p>
-<p class="viet">Những g� l� dơ bẩn của hơi thở? Đ� l� ba thứ tối kịch liệt trong c�c tối, l� cấu bẩn của hơi thở.</p>
-<p class="viet">Những g� l� ba tối? Đ� ch�nh l� sự tối tăm trong th�n kh� ba độc khởi l�n n�n n�i ba tối. Ba độc:</p>
-<p class="viet">1. Tham d�m.</p>
-<p class="viet">2. S�n nhuế.</p>
+<p class="viet">Đức Phật có sáu ý thanh khiết là: Đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh. Đó là sáu việc có thể chế ngự vô hình vậy. Hơi thở cũng là ý, cũng chẳng phải là ý. Vì sao? Vì khi đếm ý ở ngay tại hơi thở. Khi chẳng đếm thì ý và hơi thở đều tự hoạt động. Đó là chẳng phải ý từ hơi thở sinh ra. Chỉ thì không có ý vậy.</p>
+<p class="viet">Có người chẳng sai khiến ý mà ý sai khiến con người. Người sai khiến ý là đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh, niệm kinh ba mươi bảy phẩm, đó là sai khiến ý. Có người chẳng hành đạo, tham cầu theo dục thì đó là ý sai khiến con người vậy. Hơi thở có hơi thở bẩn mà bẩn chẳng khử trừ thì chẳng được hơi thở.</p>
+<p class="viet">Những gì là dơ bẩn của hơi thở? Đó là ba thứ tối kịch liệt trong các tối, là cấu bẩn của hơi thở.</p>
+<p class="viet">Những gì là ba tối? Đó chính là sự tối tăm trong thân khí ba độc khởi lên nên nói ba tối. Ba độc:</p>
+<p class="viet">1. Tham dâm.</p>
+<p class="viet">2. Sân nhuế.</p>
 <p class="viet">3. Ngu si.</p>
-<p class="viet">Con người đều v� ba việc n�y m� chết n�n n�i l� độc vậy.</p>
-<p class="viet">Khi đếm hơi thở, � ở tại đếm; khi hơi thở chưa đếm th� c� ba �: C� � thiện, c� � �c, c� � chẳng thiện chẳng �c. Người muốn biết đắc tướng hơi thở th� phải quan s�t mu�n vật v� những sắc đẹp, � chẳng lại chấp trước th� đ� l� đắc tướng hơi thở, c�n � lại chấp trước th� đ� l� chưa đắc, phải lại tinh tấn.</p>
-<p class="viet">H�nh giả muốn trừ hết � th� phải biết l� gọi s�u t�nh l� nh� của �, tham �i mu�n vật đều l� nh� của � vậy. Tương t�y l� gọi việc l�m ph�p thiện m� từ đ� được giải tho�t. Phải c�ng với tương t�y, cũng gọi l� chẳng theo năm ấm, s�u nhập. Hơi thở c�ng � theo nhau vậy.</p>
+<p class="viet">Con người đều vì ba việc này mà chết nên nói là độc vậy.</p>
+<p class="viet">Khi đếm hơi thở, ý ở tại đếm; khi hơi thở chưa đếm thì có ba ý: Có ý thiện, có ý ác, có ý chẳng thiện chẳng ác. Người muốn biết đắc tướng hơi thở thì phải quan sát muôn vật và những sắc đẹp, ý chẳng lại chấp trước thì đó là đắc tướng hơi thở, còn ý lại chấp trước thì đó là chưa đắc, phải lại tinh tấn.</p>
+<p class="viet">Hành giả muốn trừ hết ý thì phải biết là gọi sáu tình là nhà của ý, tham ái muôn vật đều là nhà của ý vậy. Tương tùy là gọi việc làm pháp thiện mà từ đó được giải thoát. Phải cùng với tương tùy, cũng gọi là chẳng theo năm ấm, sáu nhập. Hơi thở cùng ý theo nhau vậy.</p>
 <p class="viet">Hỏi:</p>
-<p class="viet">- Thứ ba l� Chỉ v� sao dừng ở đầu mũi?</p>
-<p class="viet">Đ�p:</p>
-<p class="viet">- Do đếm hơi thở, tương t�y, chỉ, qu�n, ho�n, tịnh đều từ mũi ra v�o. � quen chỗ cũ, cũng l� dễ nhận biết. Do đ� n�n đặt ở đầu mũi vậy. �c � đến th� cắt đứt l� Thiền. C� l�c dừng lại ở đầu mũi, c� l�c dừng lại ở trong t�m. Ở tại chỗ dừng lại l� chỉ. Khi t� đến l�m loạn � người th� Qu�n thẳng v�o một việc, c�c �c đến t�m sẽ kh�ng động, v� t�m chẳng sợ! Chỉ c� bốn:</p>
+<p class="viet">- Thứ ba là Chỉ vì sao dừng ở đầu mũi?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">- Do đếm hơi thở, tương tùy, chỉ, quán, hoàn, tịnh đều từ mũi ra vào. Ý quen chỗ cũ, cũng là dễ nhận biết. Do đó nên đặt ở đầu mũi vậy. Ác ý đến thì cắt đứt là Thiền. Có lúc dừng lại ở đầu mũi, có lúc dừng lại ở trong tâm. Ở tại chỗ dừng lại là chỉ. Khi tà đến làm loạn ý người thì Quán thẳng vào một việc, các ác đến tâm sẽ không động, vì tâm chẳng sợ! Chỉ có bốn:</p>
 <p class="viet">1. Số đếm.</p>
-<p class="viet">2. Chỉ tương t�y.</p>
+<p class="viet">2. Chỉ tương tùy.</p>
 <p class="viet">2. Chỉ đầu mũi.</p>
-<p class="viet">4. Chỉ dứt t�m.</p>
-<p class="viet">Chỉ nghĩa l� phải chế ngự l�m dừng lại năm lạc, s�u nhập vậy.</p>
-<p class="viet">Hơi thở v�o đến hết, dừng ở đầu mũi, nghĩa l� �c chẳng v�o nữa, đến đầu mũi dừng lại.</p>
-<p class="viet">Hơi thở ra đến hết th� đặt ở đầu mũi, nghĩa l� � chẳng l�a khỏi th�n h�nh hướng theo �c n�n đặt ở đầu mũi. Cũng c� nghĩa l� hơi thở kh� mới v�o, liền nhất niệm hướng về chẳng chuyển đổi, hơi thở ra v�o cũng chẳng biết th� đ� l� Chỉ vậy.</p>
-<p class="viet">Chỉ l� như hơi thở ra, hơi thở v�o � biết trước khi ra, chẳng biết sau khi ra. Hay biết trước l� � quan s�t lẫn nhau, tức l� xem x�t hơi thở ra v�o thấy suy bại, tức l� thọ tướng sợ sinh tử, tức l� khước từ �, theo tướng đạo � vậy.</p>
-<p class="viet">Kh�ng tương t�y l� chỉ đặt niệm ở đầu mũi, chẳng nghĩ đến nh�n duy�n năm ấm. Tội đoạn, � diệt cũng chẳng thở mau. Đ� l� Chỉ vậy.</p>
-<p class="viet">Kh�ng tương t�y nghĩa l� kh�ng c� � niệm ra v�o nữa, theo nh�n duy�n năm ấm, lại chẳng thở mau.</p>
+<p class="viet">4. Chỉ dứt tâm.</p>
+<p class="viet">Chỉ nghĩa là phải chế ngự làm dừng lại năm lạc, sáu nhập vậy.</p>
+<p class="viet">Hơi thở vào đến hết, dừng ở đầu mũi, nghĩa là ác chẳng vào nữa, đến đầu mũi dừng lại.</p>
+<p class="viet">Hơi thở ra đến hết thì đặt ở đầu mũi, nghĩa là ý chẳng lìa khỏi thân hành hướng theo ác nên đặt ở đầu mũi. Cũng có nghĩa là hơi thở khí mới vào, liền nhất niệm hướng về chẳng chuyển đổi, hơi thở ra vào cũng chẳng biết thì đó là Chỉ vậy.</p>
+<p class="viet">Chỉ là như hơi thở ra, hơi thở vào ý biết trước khi ra, chẳng biết sau khi ra. Hay biết trước là ý quan sát lẫn nhau, tức là xem xét hơi thở ra vào thấy suy bại, tức là thọ tướng sợ sinh tử, tức là khước từ ý, theo tướng đạo ý vậy.</p>
+<p class="viet">Không tương tùy là chỉ đặt niệm ở đầu mũi, chẳng nghĩ đến nhân duyên năm ấm. Tội đoạn, ý diệt cũng chẳng thở mau. Đó là Chỉ vậy.</p>
+<p class="viet">Không tương tùy nghĩa là không có ý niệm ra vào nữa, theo nhân duyên năm ấm, lại chẳng thở mau.</p>
 <span class="kinh-cite">Việt: Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (<a href="https://www.buddhamountain.ca/VT0602-2Q.php" target="_blank" rel="noopener">bản gốc</a>); nguyên văn trọn đoạn</span></div></div>
 
 </details>
@@ -218,10 +218,11 @@ Loạt bài này đăng **trọn văn** Phật Thuyết Đại An Ban Thủ Ý K
 
 - [An Ban Thủ Ý Kinh: tổng quan](/blog/an-ban-thu-y-kinh-tong-quan/)
 - [Sáu phép trong An Ban Thủ Ý Kinh](/blog/an-ban-thu-y-kinh-sau-phep-so-tuc-tuong-tuy-chi-quan-hoan-tinh/)
-- [Bài tựa An Ban Thủ Ý Kinh của Khương Tăng Hội](/blog/khuong-tang-hoi-tua-an-ban-thu-y-kinh/)
 - Tra cứu: [An Ban Thủ Ý Kinh](/tra-cuu/an-ban-thu-y-kinh/)
 
 ## Nguồn tham khảo
 
 - Hán: Phật Thuyết Đại An Ban Thủ Ý Kinh, T15 no. 602, bản CBETA (cbeta-org/xml-p5).
 - Việt: Phật Thuyết Đại An Ban Thủ Ý Kinh, Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh, buddhamountain.ca.
+
+<!-- da-soat: DANH-SACH-HUA-THIEU=16 viec da dang tron trong bai 02 (muoi sau thang, nguyen van Han-Viet); bai 03 chi nhac lai -->
