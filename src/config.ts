@@ -54,6 +54,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'lich-su-phat-giao-an-do', name: 'Lịch sử Phật giáo Ấn Độ', desc: 'Phật giáo Ấn Độ: thời Đức Phật, các kỳ kết tập, bộ phái, Đại thừa và sự suy tàn.' },
     { slug: 'lich-su-phat-giao-trung-quoc', name: 'Lịch sử Phật giáo Trung Quốc', desc: 'Phật giáo Trung Quốc: truyền dịch kinh điển, các tông phái và ảnh hưởng đến Đông Á.' },
     { slug: 'khai-luan-phat-hoc', name: 'Khái luận Phật học', desc: 'Những khái niệm và giáo lý nền tảng của Phật học, trình bày có hệ thống.' },
+    { slug: 'truong-phai-nghien-cuu-phat-hoc', name: 'Các trường phái nghiên cứu Phật học', desc: 'Lịch sử ngành Phật học hiện đại: các trường phái Anh-Đức, Pháp-Bỉ, Nga/Leningrad, Phật học Nhật Bản và những phát hiện mới về Pāli, khảo cổ, thủ bản Gandhāra, niên đại Đức Phật.' },
     { slug: 'tieng-han-co', name: 'Tiếng Hán cổ', desc: 'Tiếng Hán cổ (文言) để đọc kinh điển Hán tạng: chữ, ngữ pháp, thuật ngữ.' },
     { slug: 'tieng-pali', name: 'Tiếng Pāḷi', desc: 'Tiếng Pāḷi để đọc kinh điển Nam truyền: chữ viết, ngữ pháp, từ vựng.' },
     { slug: 'lich-su-ton-giao-the-gioi', name: 'Lịch sử Tôn giáo Thế giới', desc: 'Nghiên cứu về các tôn giáo trên thế giới' },
