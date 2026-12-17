@@ -162,7 +162,7 @@ Nói thị hay phi đều không có tướng mạo để làm chuẩn, mà nhâ
 <p class="viet">Vào kho bạc, đếm không công vô ích</p>
 <p class="viet">Cát biển mênh mong, tính số để mà chi !</p>
 <p class="viet">Hiểu biết suông, lắm học vị có ra gì !</p>
-<p class="viet">Lặng nhặng mãi, chỉ là khách phong trần nổi trôi Theo dòng năm tháng.</p>
+<p class="viet">Lặng nhặng mãi, chỉ là khách phong trần nổi trôi theo dòng năm tháng.</p>
 <span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
 Người nói tự kể thuở trước nổi tiếng học rộng, dịch kinh giải luận, phân biệt danh ngôn tinh tường, nhưng bị Như Lai quở là người đếm bạc. Đếm tiền của người hay đếm cát biển đều vô ích; hiểu biết suông chỉ làm khách phong trần trôi nổi theo năm tháng.
@@ -289,7 +289,7 @@ Bằng Phật nhãn thì căn cảnh là huyễn, đã huyễn thì không thể
 <p class="viet">Vào kho bạc, đếm không công vô ích</p>
 <p class="viet">Cát biển mênh mong, tính số để mà chi !</p>
 <p class="viet">Hiểu biết suông, lắm học vị có ra gì !</p>
-<p class="viet">Lặng nhặng mãi, chỉ là khách phong trần nổi trôi Theo dòng năm tháng.</p>
+<p class="viet">Lặng nhặng mãi, chỉ là khách phong trần nổi trôi theo dòng năm tháng.</p>
 </div></div>
 <div class="kinh"><div class="kinh-head">Thi ca 47 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tà chủng tánh, thường hiểu sai chánh giáo</p>
