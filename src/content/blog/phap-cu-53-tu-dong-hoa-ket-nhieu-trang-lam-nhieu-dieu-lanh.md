@@ -47,6 +47,17 @@ Ngày khánh thành, bóng chiều ngả dài, Visākhā dẫn con cháu đi qua
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà diễn ý câu Pāḷi: <em>"Kết thật nhiều tràng hoa quý, thành chuỗi ngọc lụa là rực rỡ; người tích chứa rộng phước đức, đời đời tái sanh càng thêm tốt đẹp."</em> Hình ảnh "đống hoa → tràng hoa" được giữ nguyên, nhấn thêm vào quả lành của việc góp nhặt công đức.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 53: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Visākhāvatthu<br/>Yathāpi puppharāsimhā,<br/>kayirā mālāguṇe bahū;<br/>Evaṁ jātena maccena,<br/>kattabbaṁ kusalaṁ bahuṁ.</p>
+<p class="viet">Như từ một đống hoa,<br/>Nhiều tràng hoa được làm.<br/>Cũng vậy, thân sanh tử,<br/>Làm được nhiều thiện sự.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp53/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một hình ảnh rất đời: một người thợ kết hoa ngồi trước <span class="pali">puppharāsi</span> — một **đống hoa** đủ loại. Đống hoa ấy, nếu cứ để đó, rồi cũng héo. Nhưng qua bàn tay khéo, nó thành <span class="pali">mālāguṇe bahū</span> — **nhiều tràng hoa**, mỗi tràng một kiểu, đẹp và có ích. Nguyên liệu thì chung một đống; cái làm nên khác biệt là chịu ngồi xuống mà kết.

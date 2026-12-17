@@ -45,6 +45,17 @@ Về đến tu viện, các Tỳ-kheo thấy thân Ngài đầy vết roi, hỏi
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khí phóng hoạt sanh, vô tặc hại tâm, vô sở nhiễu não, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 棄放 <em>khí phóng</em> = buông tha · 活生 <em>hoạt sanh</em> = sinh mạng, loài sống · 無 <em>vô</em> = không có · 賊害心 <em>tặc hại tâm</em> = tâm làm hại · 嬈惱 <em>nhiễu não</em> = quấy nhiễu, làm khổ · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 405: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabhikkhuvatthu<br/>Nidhāya daṇḍaṁ bhūtesu,<br/>tasesu thāvaresu ca;<br/>Yo na hanti na ghāteti,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Bỏ trượng, đối chúng sanh,<br/>Yếu kém hay kiên cường,<br/>Không giết, không bảo giết,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp405/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh mở đầu là buông cây gậy (<span class="pali">nidhāya daṇḍaṁ</span>) đối với mọi loài (<span class="pali">bhūtesu</span>), dù là loài còn run sợ (<span class="pali">tasesu</span>) hay loài vững vàng (<span class="pali">thāvaresu</span>). Câu cuối nói rõ hơn: không tự mình giết (<span class="pali">na hanti</span>) và không khiến người khác giết (<span class="pali">na ghāteti</span>).

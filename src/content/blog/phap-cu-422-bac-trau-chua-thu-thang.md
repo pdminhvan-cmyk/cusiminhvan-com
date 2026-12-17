@@ -41,6 +41,17 @@ Các Tỳ-kheo hỏi Aṅgulimāla khi thấy con voi dữ đứng trước mặ
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tối hùng, tối dũng, năng tự giải độ, giác ý bất động, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 最雄 <em>tối hùng</em> = hùng mạnh bậc nhất · 最勇 <em>tối dũng</em> = dũng mãnh bậc nhất · 自解度 <em>tự giải độ</em> = tự giải thoát, tự vượt qua · 覺意 <em>giác ý</em> = tâm giác ngộ · 不動 <em>bất động</em> = không lay động</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 422: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aṅgulimālattheravatthu<br/>Usabhaṁ pavaraṁ vīraṁ,<br/>mahesiṁ vijitāvinaṁ;<br/>Anejaṁ nhātakaṁ buddhaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Bậc trâu chúa, thù thắng<br/>Bậc anh hùng, đại sĩ,<br/>Bậc chiến thắng, không nhiễm,<br/>Bậc tẩy sạch, giác ngộ,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp422/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ là một chuỗi danh hiệu nối nhau. Con bò chúa (<span class="pali">usabha</span>), bậc ưu tú (<span class="pali">pavara</span>), người dũng mãnh (<span class="pali">vīra</span>), bậc đại ẩn sĩ (<span class="pali">mahesi</span>), người đã chiến thắng (<span class="pali">vijitāvī</span>), không còn dao động (<span class="pali">aneja</span>), người đã tắm sạch (<span class="pali">nhātaka</span>), bậc giác ngộ (<span class="pali">buddha</span>). Đây là những chữ thường dùng để tán thán chính Đức Phật.

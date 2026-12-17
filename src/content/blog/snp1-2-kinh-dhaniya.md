@@ -1,7 +1,7 @@
 ---
 title: "Snp 1.2 - Kinh Dhaniya (Kinh Tập, Dhaniyasutta)"
 seoTitle: "Snp 1.2 - Kinh Dhaniya: cái chòi đã mở, lửa đã tắt"
-description: "Kinh Dhaniya (Snp 1.2): người chăn bò Dhaniya khoe nhà kín, đàn bò đủ; đức Phật đáp từng câu bằng sự tự do của bậc giải thoát. Pāḷi, bản Việt Indacanda."
+description: "Kinh Dhaniya (Snp 1.2): người chăn bò Dhaniya khoe nhà kín, đàn bò đủ; đức Phật đáp từng câu bằng sự tự do của bậc giải thoát. Pāḷi, bản Việt Tỳ khưu Indacanda."
 pubDate: 2026-12-02T09:41:00-06:00
 category: "kinh-dien"
 subcategory: "tieu-bo"
@@ -66,6 +66,77 @@ Kinh không có văn xuôi mở đầu. Người chăn bò Dhaniya sống bên b
 <p class="viet">Dứt Kinh Dhaniya.</p>
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.2 - Kinh Dhaniya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">2. DHANIYASUTTAṂ</p>
+<p class="viet">2. KINH DHANIYA</p>
+<p class="pali">18. Pakkodano duddhakhīro hamasmi (iti dhaniyo gopo)<br/>anutīre mahiyā samānavāso,<br/>channā kuṭi āhito gini<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">18. (Người chăn nuôi bò Dhaniya nói) Tôi có cơm đã nấu chín, có sữa đã vắt xong, cư ngụ cùng gia đình bên bờ sông Mahī, cái chòi đã được lợp kín, lửa đã được nhóm lên. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">19. Akkodhano vigatakhīlo hamasmi (iti bhagavā)<br/>anutīre mahiyekarattivāso,<br/>vivaṭā kuṭi nibbuto gini<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">19. (Đức Thế Tôn nói) Ta không có giận dữ, sự bướng bỉnh đã xa lìa, cư ngụ một đêm bên bờ sông Mahī, cái chòi (bản ngã) đã được mở ra, lửa đã được diệt tắt. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">20. Andhakamakasā na vijjare (iti dhaniyo gopo)<br/>kacche rūḷhatiṇe caranti gāvo,<br/>vuṭṭhimpi saheyyumāgataṃ<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">20. (Người chăn nuôi bò Dhaniya nói) Ruồi và muỗi không tìm thấy, bầy bò bước đi ở đầm lầy có cỏ đã mọc, thậm chí cơn mưa đến, chúng cũng có thể chịu đựng. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">21. Baddhā hi bhisi susaṅkhatā (iti bhagavā)<br/>tiṇṇo pāragato vineyya oghaṃ,<br/>attho bhisiyā na vijjati<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">21. (Đức Thế Tôn nói) Chiếc bè quả đã được buộc lại, đã khéo được tạo ra. Ta đã vượt qua, đã đi đến bờ kia, sau khi đã chế ngự dòng lũ; nhu cầu với chiếc bè không tìm thấy. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">22. Gopī mama assavā alolā (iti dhaniyo gopo)<br/>dīgharattaṃ saṃvāsiyā manāpā,<br/>tassā na suṇāmi kiñci pāpaṃ<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">22. (Người chăn nuôi bò Dhaniya nói) Người vợ của tôi nhu thuận, không tham lam, hợp ý, cùng chung sống thời gian dài, tôi không được nghe bất cứ điều gì xấu xa của nàng. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">23. Cittaṃ mama assavaṃ vimuttaṃ (iti bhagavā)<br/>dīgharattaṃ paribhāvitaṃ sudantaṃ,<br/>pāpaṃ pana me na vijjati<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">23. (Đức Thế Tôn nói) Tâm của Ta nhu thuận, đã được giải thoát, được phát triển toàn diện, khéo được huấn luyện thời gian dài, hơn nữa điều xấu xa của Ta không tìm thấy. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">24. Attavetanabhato hamasmi (iti dhaniyo gopo)<br/>puttā ca me samāniyā arogā,<br/>tesaṃ na suṇāmi kiñci pāpaṃ<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">24. (Người chăn nuôi bò Dhaniya nói) Tôi sinh sống bằng lợi tức của bản thân, và những người con trai của tôi cùng sống chung, không bệnh tật, tôi không nghe bất cứ điều gì xấu xa của chúng. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">25. Nāhaṃ bhatako smi kassaci (iti bhagavā)<br/>nibbiṭṭhena carāmi sabbaloke,<br/>attho bhatiyā na vijjati<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">25. (Đức Thế Tôn nói) Ta không là người làm thuê cho bất cứ ai, với sự thành tựu (phẩm vị Toàn Tri) Ta du hành ở khắp thế gian, nhu cầu về lương bổng không tìm thấy, Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">26. Atthi vasā atthi dhenupā (iti dhaniyo gopo)<br/>godharaṇiyo paveṇiyopi atthi,<br/>usabhopi gavampatīdha atthi<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">26. (Người chăn nuôi bò Dhaniya nói) (Tôi) có các bò con mới lớn, có các bò cái cho con bú, có các bò cái mang thai, luôn cả các bò cái vừa trưởng thành, ở đây cũng có con bò đực, chúa đàn. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">27. Natthi vasā natthi dhenupā (iti bhagavā)<br/>godharaṇiyo paveṇiyopi natthi,<br/>usabhopi gavampatīdha natthi<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">27. (Đức Thế Tôn nói) (Ta) không có các bò con mới lớn, không có các bò cái cho con bú, không có các bò cái mang thai, luôn cả các bò cái vừa trưởng thành, ở đây cũng không có con bò đực, chúa đàn. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">28. Khīḷā nikhātā asampavedhī (iti dhaniyo gopo)<br/>dāmā muñjamayā navā susaṇṭhānā,<br/>na hi sakkhinti dhenupāpi chettuṃ<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">28. (Người chăn nuôi bò Dhaniya nói) Các cây cọc đã được chôn xuống, không bị lay động. Các dây buộc mới, làm bằng cỏ muñja, có phẩm chất tốt, ngay cả các con bò cái cho con bú cũng không thể giật đứt. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">29. Usabhoriva chetva bandhanāni (iti bhagavā)<br/>nāgo pūtilataṃ va dāḷayitvā,<br/>nāhaṃ puna upessaṃ gabbhaseyyaṃ<br/>atha ce patthayasi pavassa deva.</p>
+<p class="viet">29. (Đức Thế Tôn nói) Tựa như con bò đực đã cắt đứt các sự trói buộc, tựa như con voi đã bứt lìa sợi dây rừng thối tha, Ta sẽ không đi đến việc nằm ở bào thai lần nữa. Này vị Trời, giờ đây nếu ngài muốn, ngài hãy đổ mưa đi.</p>
+<p class="pali">30. Ninnañca thalañca pūrayanto<br/>mahāmegho pāvassi tāvadeva,<br/>sutvā devassa vassato<br/>imamatthaṃ dhaniyo abhāsatha.</p>
+<p class="viet">30. Ngay khi ấy, có đám mây lớn đã đổ mưa làm tràn ngập vùng đất trũng và đất cao. Sau khi nghe được Trời đang mưa, Dhaniya đã nói lên ý nghĩa này:</p>
+<p class="pali">31. Lābho vata no anappako<br/>ye mayaṃ bhagavantaṃ addasāma,<br/>saraṇaṃ taṃ upema cakkhuma<br/>satthā no hohi tuvaṃ mahāmuni.</p>
+<p class="viet">31. (Người chăn nuôi bò Dhaniya nói) Quả thật lợi ích của chúng tôi là không ít, chúng tôi đã được gặp đức Thế Tôn. Thưa đấng Hữu Nhãn, chúng con đi đến nương tựa Ngài. Thưa bậc Đại Hiền Trí, xin Ngài hãy là bậc Đạo Sư của chúng con.</p>
+<p class="pali">32. Gopī ca ahañca assavā<br/>brahmacariyaṃ sugate carāmase,<br/>jātimaraṇassa pāragā<br/>dukkhassantakarā bhavāmase.</p>
+<p class="viet">32. Vợ và con là những người nhu thuận, hãy cho chúng con thực hành Phạm hạnh ở nơi đấng Thiện Thệ, hãy cho chúng con trở thành những người đi đến bờ kia của sanh tử, những người thực hiện sự chấm dứt khổ đau.</p>
+<p class="pali">33. Nandati puttehi puttimā (iti māro pāpimā)<br/>gomiko gohi tatheva nandati,<br/>upadhī hi narassa nandanā<br/>na hi so nandati yo nirūpadhī.</p>
+<p class="viet">33. (Ma Vương ác độc nói) Người có con trai vui vẻ với các con trai, tương tự y như thế, người chủ bầy bò vui vẻ với bầy bò. Bởi vì mầm tái sanh là niềm vui vẻ của con người, bởi vì người nào không có mầm tái sanh, người ấy không vui vẻ.</p>
+<p class="pali">34. Socati puttehi puttimā (iti bhagavā)<br/>gomiko gohi tatheva socati,<br/>upadhī hi narassa socanā<br/>na hi so socati yo nirūpadhī ti.</p>
+<p class="viet">34. (Đức Thế Tôn nói) Người có con trai sầu muộn với các con trai, tương tự y như thế, người chủ bầy bò sầu muộn với bầy bò. Bởi vì mầm tái sanh là nỗi sầu muộn của con người, bởi vì người nào không có mầm tái sanh, người ấy không sầu muộn.</p>
+<p class="pali">Dhaniyasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Dhaniya.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#02" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.2) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.2 Dhaniyasutta</p>
+<p class="pali">“Pakkodano duddhakhīrohamasmi, (iti dhaniyo gopo) Anutīre mahiyā samānavāso; Channā kuṭi āhito gini, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Akkodhano vigatakhilohamasmi, (iti bhagavā) Anutīre mahiyekarattivāso; Vivaṭā kuṭi nibbuto gini, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Andhakamakasā na vijjare, (iti dhaniyo gopo) Kacche rūḷhatiṇe caranti gāvo; Vuṭṭhimpi saheyyumāgataṁ, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Baddhāsi bhisī susaṅkhatā, (iti bhagavā) Tiṇṇo pāragato vineyya oghaṁ; Attho bhisiyā na vijjati, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Gopī mama assavā alolā, (iti dhaniyo gopo) Dīgharattaṁ saṁvāsiyā manāpā; Tassā na suṇāmi kiñci pāpaṁ, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Cittaṁ mama assavaṁ vimuttaṁ, (iti bhagavā) Dīgharattaṁ paribhāvitaṁ sudantaṁ; Pāpaṁ pana me na vijjati, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Attavetanabhatohamasmi, (iti dhaniyo gopo) Puttā ca me samāniyā arogā; Tesaṁ na suṇāmi kiñci pāpaṁ, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Nāhaṁ bhatakosmi kassaci, (iti bhagavā) Nibbiṭṭhena carāmi sabbaloke; Attho bhatiyā na vijjati, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Atthi vasā atthi dhenupā, (iti dhaniyo gopo) Godharaṇiyo paveṇiyopi atthi; Usabhopi gavampatīdha atthi, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Natthi vasā natthi dhenupā, (iti bhagavā) Godharaṇiyo paveṇiyopi natthi; Usabhopi gavampatīdha natthi, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Khilā nikhātā asampavedhī, (iti dhaniyo gopo) Dāmā muñjamayā navā susaṇṭhānā; Na hi sakkhinti dhenupāpi chettuṁ, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">“Usabhoriva chetva bandhanāni, (iti bhagavā) Nāgo pūtilataṁva dālayitvā; Nāhaṁ punupessaṁ gabbhaseyyaṁ, Atha ce patthayasī pavassa deva”.</p>
+<p class="pali">Ninnañca thalañca pūrayanto, Mahāmegho pavassi tāvadeva; Sutvā devassa vassato, Imamatthaṁ dhaniyo abhāsatha.</p>
+<p class="pali">“Lābhā vata no anappakā, Ye mayaṁ bhagavantaṁ addasāma; Saraṇaṁ taṁ upema cakkhuma, Satthā no hohi tuvaṁ mahāmuni.</p>
+<p class="pali">Gopī ca ahañca assavā, Brahmacariyaṁ sugate carāmase; Jātimaraṇassa pāragū, Dukkhassantakarā bhavāmase”.</p>
+<p class="pali">“Nandati puttehi puttimā, (iti māro pāpimā) Gomā gohi tatheva nandati; Upadhī hi narassa nandanā, Na hi so nandati yo nirūpadhi”.</p>
+<p class="pali">“Socati puttehi puttimā, (iti bhagavā) Gomā gohi tatheva socati; Upadhī hi narassa socanā, Na hi so socati yo nirūpadhī”ti. Dhaniyasuttaṁ dutiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.2/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.2</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

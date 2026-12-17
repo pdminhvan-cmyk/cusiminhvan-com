@@ -45,6 +45,22 @@ Chú giải kể thêm: sau kiếp ấy, con heo tái sinh qua nhiều nơi, l�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như thụ căn thâm cố, tuy tiệt do phục sinh, ái ý bất tận trừ, triếp đương hoàn thụ khổ. / Tham ý vi thường lưu, tập dữ kiêu mạn tinh, tư tưởng y dâm dục, tự phú vô sở kiến. / Nhất thiết ý lưu diễn, ái kết như cát đằng, duy tuệ phân biệt kiến, năng đoạn ý căn nguyên. / Phù tùng ái nhuận trạch, tư tưởng vi tư mạn, ái dục thâm vô để, lão tử thị dụng tăng.</em><br/>
 <strong>Nghĩa từ:</strong> 根深固 <em>căn thâm cố</em> = rễ sâu chắc · 截 <em>tiệt</em> = chặt đứt · 復生 <em>phục sinh</em> = mọc lại · 常流 <em>thường lưu</em> = dòng chảy mãi · 憍慢 <em>kiêu mạn</em> = kiêu ngạo · 葛藤 <em>cát đằng</em> = dây sắn dây leo · 根原 <em>căn nguyên</em> = gốc rễ · 老死 <em>lão tử</em> = già chết</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 338–343: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sūkarapotikāvatthu<br/>Yathāpi mūle anupaddave daḷhe,<br/>Chinnopi rukkho punareva rūhati;<br/>Evampi taṇhānusaye anūhate,<br/>Nibbattatī dukkhamidaṁ punappunaṁ.</p>
+<p class="pali">Yassa chattiṁsati sotā,<br/>manāpasavanā bhusā;<br/>Mahāvahanti duddiṭṭhiṁ,<br/>saṅkappā rāganissitā.</p>
+<p class="pali">Savanti sabbadhi sotā,<br/>latā uppajja tiṭṭhati;<br/>Tañca disvā lataṁ jātaṁ,<br/>mūlaṁ paññāya chindatha.</p>
+<p class="pali">Saritāni sinehitāni ca,<br/>Somanassāni bhavanti jantuno;<br/>Te sātasitā sukhesino,<br/>Te ve jātijarūpagā narā.</p>
+<p class="pali">Tasiṇāya purakkhatā pajā,<br/>Parisappanti sasova bandhito;<br/>Saṁyojanasaṅgasattakā,<br/>Dukkhamupenti punappunaṁ cirāya.</p>
+<p class="pali">Tasiṇāya purakkhatā pajā,<br/>Parisappanti sasova bandhito;<br/>Tasmā tasiṇaṁ vinodaye,<br/>Ākaṅkhanta virāgamattano.</p>
+<p class="viet">Như cây bị chặt đốn,<br/>Gốc chưa hại vẫn bền<br/>Ái tùy miên chưa nhổ,<br/>Khổ này vẫn sanh hoài.<br/><br/>Ba mươi sáu dòng ái,<br/>Trôi người đến khả ái.<br/>Các tư tưởng tham ái.<br/>Cuốn trôi người tà kiến.<br/><br/>Dòng ái dục chảy khắp,<br/>Như giây leo mọc tràn,<br/>Thấy giây leo vừa sanh,<br/>Với tuệ, hãy đoạn gốc.<br/><br/>Người đời nhớ ái dục,<br/>Ưa thích các hỷ lạc.<br/>Tuy mong cầu an lạc,<br/>Chúng vẫn phải sanh già.<br/><br/>Người bị ái buộc ràng,<br/>Vùng vẫy và hoảng sợ,<br/>Như thỏ bị sa lưới.<br/>Chúng sanh ái trói buộc,<br/>Chịu khổ đau dài dài.<br/><br/>Người bị ái buộc ràng,<br/>Vùng vẫy và hoảng sợ,<br/>Như thỏ bị sa lưới.<br/>Do vậy vị tỷ kheo,<br/>Mong cầu mình ly tham<br/>Nên nhiếp phục ái dục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp338/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài đầu là hình ảnh trung tâm của cả nhóm: cây bị đốn mà rễ còn vững (<span class="pali">mūle anupaddave daḷhe</span>) thì lại mọc lên. Ái cũng vậy: khi khuynh hướng ngủ ngầm của ái (<span class="pali">taṇhānusaye</span>) chưa bị nhổ, khổ cứ sinh ra mãi (<span class="pali">nibbattatī dukkhamidaṁ punappunaṁ</span>). Con heo trong chuyện từng lên đến sơ thiền, từng làm công chúa; nhưng gốc chưa nhổ, nên lại xuống.

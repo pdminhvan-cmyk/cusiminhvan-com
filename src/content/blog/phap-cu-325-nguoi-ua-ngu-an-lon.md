@@ -41,6 +41,17 @@ Muốn giúp vua, Ngài dạy thêm hai câu về người khôn ăn uống vừ
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 325: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pasenadikosalavatthu<br/>Middhī yadā hoti mahagghaso ca,<br/>Niddāyitā samparivattasāyī;<br/>Mahāvarāhova nivāpapuṭṭho,<br/>Punappunaṁ gabbhamupeti mando.</p>
+<p class="viet">Người ưa ngủ, ăn lớn<br/>Nằm lăn lóc qua lại,<br/>Chẳng khác heo no bụng,<br/>Kẻ ngu nhập thai mãi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp325/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ vẽ ba nét: buồn ngủ (<span class="pali">middhī</span>), ăn nhiều (<span class="pali">mahagghaso</span>), nằm lăn qua lăn lại (<span class="pali">samparivattasāyī</span>). Rồi một so sánh không nể nang: như con heo lớn được nuôi bằng cám (<span class="pali">mahāvarāhova nivāpapuṭṭho</span>). Kẻ ngu như thế cứ vào thai hết lần này đến lần khác (<span class="pali">punappunaṁ gabbhamupeti</span>).

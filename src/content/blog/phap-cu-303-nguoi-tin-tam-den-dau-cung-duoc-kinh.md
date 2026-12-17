@@ -39,6 +39,17 @@ Citta là một nam cư sĩ giàu tâm đạo, mỗi lần đến hầu Phật �
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 303: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cittagahapativatthu<br/>Saddho sīlena sampanno,<br/>yasobhogasamappito;<br/>Yaṁ yaṁ padesaṁ bhajati,<br/>tattha tattheva pūjito.</p>
+<p class="viet">Tín tâm, sống giới hạnh<br/>Đủ danh xưng tài sản,<br/>Chỗ nào người ấy đến,<br/>Chỗ ấy được cung kính.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp303/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ này kể ra bốn điều đi cùng nhau: niềm tin (<span class="pali">saddho</span>), giới hạnh đầy đủ (<span class="pali">sīlena sampanno</span>), rồi danh tiếng và tài sản (<span class="pali">yasobhoga</span>). Thứ tự ấy đáng để ý. Tín và giới đứng trước; danh và của đến sau, như hệ quả tự nhiên chứ không phải điều đi tìm.

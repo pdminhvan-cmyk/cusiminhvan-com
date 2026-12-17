@@ -48,6 +48,17 @@ Một ngày vua đến kể với Phật: giờ con đã đủ sức đi săn; m
 
 <p class="kinh-note">Bản Hán đổi "bà con" (<span class="pali">ñāti</span>) thành "bạn" (友), và dùng 厚 "thâm hậu" cho chữ <span class="pali">vissāsa</span> (lòng tin cậy); ý vẫn là: người đáng tin mới thật là thân.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 204: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pasenadikosalavatthu<br/>Ārogyaparamā lābhā,<br/>Santuṭṭhiparamaṁ dhanaṁ;<br/>Vissāsaparamā ñāti,<br/>Nibbānaṁ paramaṁ sukhaṁ.</p>
+<p class="viet">Không bệnh, lợi tối thượng,<br/>Biết đủ, tiền tối thượng,<br/>Thành tín đối với nhau,<br/>Là bà con tối thượng.<br/>Niết Bàn, lạc tối thượng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp204/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn chữ <span class="pali">parama</span>, "tối thượng", xếp thành một bậc thang. Ba bậc đầu là của đời thường: <span class="pali">ārogya</span> — thân không bệnh; <span class="pali">santuṭṭhi</span> — lòng biết đủ, thứ của cải không ai cướp được; <span class="pali">vissāsa</span> — sự tin cậy, khiến người dưng thành ruột thịt. Bậc cuối vượt ra ngoài cả ba: [Niết-bàn](/tra-cuu/niet-ban/), an lạc không cần điều kiện.

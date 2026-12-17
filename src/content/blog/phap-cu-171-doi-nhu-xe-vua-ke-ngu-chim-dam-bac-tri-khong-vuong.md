@@ -46,6 +46,17 @@ Hoàng tử chết lặng trong nỗi buồn. Giữa lúc ấy, một ý nghĩ l
 <p class="kinh-note"><strong>Nghĩa từ (Pāḷi):</strong> <em>etha</em> = hãy đến · <em>passatha</em> = hãy nhìn · <em>imaṁ lokaṁ</em> = thế gian này · <em>cittaṁ</em> = được tô vẽ, trang hoàng lộng lẫy · <em>rājaratha-ūpamaṁ</em> = ví như (<em>upama</em>) cỗ xe (<em>ratha</em>) của vua (<em>rāja</em>) · <em>yattha bālā visīdanti</em> = nơi những kẻ ngu (<em>bālā</em>) chìm đắm, lún xuống (<em>visīdanti</em>) · <em>natthi saṅgo vijānataṁ</em> = với người thấu hiểu (<em>vijānataṁ</em>) thì không (<em>natthi</em>) có sự vướng mắc, ràng buộc (<em>saṅga</em>).<br/>
 <em>(Ghi chú: bản Hán 法句經 T210 phẩm Thế Tục không có câu đối ứng được SuttaCentral xác lập cho kệ này, nên phần đối chiếu Hán tạm để trống chờ bổ sung — tránh gán sai một câu Hán khác chủ đề.)</em></p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 171: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Abhayarājakumāravatthu<br/>Etha passathimaṁ lokaṁ,<br/>cittaṁ rājarathūpamaṁ;<br/>Yattha bālā visīdanti,<br/>natthi saṅgo vijānataṁ.</p>
+<p class="viet">Hãy đến nhìn đời này,<br/>Như xe vua lộng lẫy,<br/>Người ngu mới tham đắm,<br/>Kẻ trí nào đắm say.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp171/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Trọng tâm của bài kệ nằm ở hình ảnh cỗ xe vua. <span class="pali">Rājaratha</span> — xe của bậc quân vương — vốn là thứ được sơn son, nạm vàng, chạm khắc công phu để gây choáng ngợp. Nhìn từ xa, nó rực rỡ và đáng khao khát. Đức Phật bảo: thế gian (<span class="pali">loka</span>) này cũng y như vậy — <span class="pali">cittaṁ</span>, được "tô vẽ" cho thật lộng lẫy. Cái bẫy không nằm ở chỗ nó xấu, mà ở chỗ nó **đẹp** đến mức người ta quên mất nó chỉ là lớp sơn.

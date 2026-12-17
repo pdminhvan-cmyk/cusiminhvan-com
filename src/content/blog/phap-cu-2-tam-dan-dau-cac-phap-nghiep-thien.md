@@ -50,6 +50,17 @@ Về sau, chính vị thiên tử ấy hiện xuống khai ngộ cho người ch
 
 <p class="kinh-note">So với Pháp Cú 1, hai câu đầu giữ nguyên từng chữ — <span class="pali">Manopubbaṅgamā dhammā, manoseṭṭhā manomayā</span> — chỉ đổi một chữ ở vế sau: <span class="pali">paduṭṭhena</span> ("ý ô nhiễm") thành <span class="pali">pasannena</span> ("ý thanh tịnh"), và <span class="pali">dukkham</span> ("khổ") thành <span class="pali">sukham</span> ("lạc"). Hình ảnh cũng lật từ bánh xe nghiến theo chân con vật kéo sang <span class="pali">chāyāva anapāyinī</span> — "như bóng chẳng hề rời". Bản Hán 法句經 đối lại song song: câu nghiệp ác (SC Verse 147) đổi <span class="han">念惡</span>/<span class="han">罪苦</span> thành câu nghiệp thiện (SC Verse 148) <span class="han">念善</span>/<span class="han">福樂</span>.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 2: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Maṭṭhakuṇḍalīvatthu<br/>Manopubbaṅgamā dhammā,<br/>manoseṭṭhā manomayā;<br/>Manasā ce pasannena,<br/>bhāsati vā karoti vā;<br/>Tato naṁ sukhamanveti,<br/>chāyāva anapāyinī.</p>
+<p class="viet">Ý dẫn đầu các pháp,<br/>Ý làm chủ, ý tạo.<br/>Nếu với ý thanh tịnh,<br/>Nói lên hay hành động,<br/>An lạc bước theo sau,<br/>Như bóng không rời hình.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp2/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Pháp Cú 1 và Pháp Cú 2 là một cặp — chữ "Song Yếu" (<span class="pali">Yamaka</span>, "thành đôi") của phẩm này là vậy. Cùng một khẳng định: <span class="pali">mano</span> — ý, tâm — đi trước, đứng đầu, làm ra tất cả; lời và thân chỉ là chỗ ý ấy hiện thành. Nhưng một câu đi theo nhánh tối, một câu đi theo nhánh sáng. Ở đây là nhánh sáng: *nếu* với ý thanh tịnh (<span class="pali">manasā pasannena</span>) mà nói hay làm, thì an lạc theo sau — và theo bền tới mức Đức Phật ví như cái bóng không bao giờ tách khỏi hình.

@@ -47,6 +47,18 @@ Thứ hương ấy không mọc trên cây. Ở bất cứ làng mạc hay phố
 
 <p class="kinh-note">Bản Hán 法句經 tách ý thành hai câu song song: câu trên (SC Verse 212) ứng với Pāḷi kệ 54 — hoa cỏ không tỏa ngược gió, nhưng "đức nhân" thì hương lan khắp; câu dưới (SC Verse 213) ứng với kệ 55 — chiên đàn, sen xanh dù thật là thơm, vẫn "không bằng hương giới" (<em>bất như giới hương</em>). Ý khớp với nguyên văn Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 54–55: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ānandattherapañhavatthu<br/>Na pupphagandho paṭivātameti,<br/>Na candanaṁ tagaramallikā vā;<br/>Satañca gandho paṭivātameti,<br/>Sabbā disā sappuriso pavāyati.</p>
+<p class="pali">Candanaṁ tagaraṁ vāpi,<br/>uppalaṁ atha vassikī;<br/>Etesaṁ gandhajātānaṁ,<br/>sīlagandho anuttaro.</p>
+<p class="viet">Hương các loại hoa thơm<br/>Không ngược bay chiều gió<br/>Nhưng hương người đức hạnh<br/>Ngược gió khắp tung bay<br/>Chỉ có bậc chân nhân<br/>Tỏa khắp mọi phương trời.<br/><br/>Hoa chiên đàn, già la,<br/>Hoa sen, hoa vũ quý,<br/>Giữa những hương hoa ấy,<br/>Giới hương là vô thượng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp54/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ dựng lên một phép so sánh rất cụ thể. Hương hoa — dù là chiên đàn (<span class="pali">candana</span>), già-la (<span class="pali">tagara</span>), sen (<span class="pali">uppala</span>) hay lài (<span class="pali">vassikī</span>) — đều có thật và đều quý, nhưng tất cả đều lệ thuộc vào gió. Chúng không tự quyết định được mình bay về đâu. Đó là hình ảnh cho mọi thứ "thơm" thuộc về vật chất và danh tiếng bên ngoài: nó có đó, nhưng bị hoàn cảnh đưa đẩy, và thường chỉ tới được những ai thuận chiều.

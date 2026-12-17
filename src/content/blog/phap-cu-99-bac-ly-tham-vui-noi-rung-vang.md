@@ -47,6 +47,17 @@ Từ hương thất ở [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật quán sá
 
 <p class="kinh-note">Câu Hán chọn góc nhìn từ bậc La-hán ("người ấy vui nơi vắng vẻ, điều mà người đời không kham"), còn câu Pāḷi khởi từ chính khu rừng ("khả ái thay những khu rừng mà người đời không ưa"). Hai cách nói, một ý: nơi người đời chán bỏ lại là nơi bậc dứt ái an vui.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 99: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññataraitthivatthu<br/>Ramaṇīyāni araññāni,<br/>yattha na ramatī jano;<br/>Vītarāgā ramissanti,<br/>na te kāmagavesino.<br/>Arahantavaggo sattamo.</p>
+<p class="viet">Khả ái thay núi rừng,<br/>Chỗ người phàm không ưa,<br/>Vị ly tham ưa thích,<br/>Vì không tìm dục lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp99/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh một chữ: <span class="pali">ramati</span> — vui thích, ưa ở. Cùng một khu rừng vắng, cùng một mảnh vườn hoang, mà người đời (<span class="pali">jano</span>) thấy buồn tẻ, đáng chán, "không ưa"; còn bậc <span class="pali">vītarāga</span> — người đã **lìa tham** — lại thấy khả ái. Chỗ khác nhau không nằm ở khu rừng, mà nằm ở tâm người đứng trong khu rừng ấy.

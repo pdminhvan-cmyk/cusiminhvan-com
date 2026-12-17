@@ -41,6 +41,17 @@ Cùng lúc ấy ông Cấp Cô Độc cũng thỉnh Phật, nhưng Ngài nói đ
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 304: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cūḷasubhaddāvatthu<br/>Dūre santo pakāsenti,<br/>himavantova pabbato;<br/>Asantettha na dissanti,<br/>rattiṁ khittā yathā sarā.</p>
+<p class="viet">Người lành dầu ở xa<br/>Sáng tỏ như núi tuyết,<br/>Người ác dầu ở gần<br/>Như tên bắn đêm đen.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp304/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ dựng hai hình ảnh đối nhau. Người lành (<span class="pali">santo</span>) như dãy Hy-mã-lạp (<span class="pali">himavantova pabbato</span>): đứng xa bao nhiêu vẫn thấy, vì tự nó sáng. Người không lành (<span class="pali">asanto</span>) thì như mũi tên bắn ra trong đêm (<span class="pali">rattiṁ khittā yathā sarā</span>): ở ngay đây mà không ai thấy, bay đi rồi mất hút.

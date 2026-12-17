@@ -55,6 +55,41 @@ Câu hỏi thứ mười một của các học trò Bà-la-môn Bāvarī (xem [
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.12 - Kinh Jatukaṇṇi: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">11. JATUKAṆṆISUTTAṂ</p>
+<p class="viet">11. KINH JATUKAṆṆI</p>
+<p class="pali">1101. Sutvān ahaṃ vīraṃ akāmakāmiṃ (iccāyasmā jatukaṇṇi )<br/>oghātigaṃ puṭṭhumakāmamāgamaṃ,<br/>santipadaṃ brūhi sahājanetta<br/>yathātacchaṃ bhagavā brūhi metaṃ.</p>
+<p class="viet">1101. (Tôn giả Jatukaṇṇi nói:) Sau khi nghe về bậc anh hùng, vị không có lòng ham muốn các dục, tôi đã đi đến để hỏi bậc đã vượt qua dòng lũ, không có lòng ham muốn. Thưa bậc có nhãn quan (Toàn Giác) đã được đồng sanh, xin ngài hãy nói về vị thế an tịnh. Thưa đức Thế Tôn, xin ngài hãy nói cho tôi về điều này đúng theo sự thật.</p>
+<p class="pali">1102. Bhagavā hi kāme abhibhuyya iriyati<br/>ādiccova paṭhaviṃ teji tejasā,<br/>parittapaññassa me bhūripañña,<br/>ācikkha dhammaṃ yamahaṃ vijaññaṃ<br/>jātijarāya idha vippahānaṃ.</p>
+<p class="viet">1102. Bởi vì sau khi đã chế ngự các dục, đức Thế Tôn hành sử (các oai nghi) ví như mặt trời có sức nóng (chế ngự) trái đất bằng sức nóng. Thưa bậc có tuệ bao la, đối với tôi là người có tuệ nhỏ nhoi, xin ngài hãy chỉ bảo về Giáo Pháp để tôi có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây.</p>
+<p class="pali">1103. Kāmesu vinaya gedhaṃ (jatukaṇṇīti bhagavā)<br/>nekkhammaṃ daṭṭhu khemato,<br/>uggahītaṃ nirattaṃ vā mā te vijjittha kiñcanaṃ.</p>
+<p class="viet">1103. (Đức Thế Tôn nói: Này Jatukaṇṇi,) ngươi hãy xua đi sự thèm khát ở các dục để nhìn thấy sự xuất ly là an toàn. Đối với ngươi, chớ có bất cứ điều gì được nắm bắt hay bị rời bỏ.</p>
+<p class="pali">1104. Yaṃ pubbe taṃ visosehi pacchā te māhu kiñcanaṃ,<br/>majjhe ce no gahessasi upasanto carissasi.</p>
+<p class="viet">1104. Điều (ô nhiễm) nào trước đây (quá khứ), ngươi hãy làm cho nó khô héo. Chớ có bất cứ (ô nhiễm) gì ở nơi ngươi sau này (vị lai). Nếu ngươi sẽ không nắm lấy (điều gì) ở khoảng giữa (hiện tại), ngươi sẽ sống an tịnh.</p>
+<p class="pali">1105. Sabbaso nāmarūpasmiṃ vītagedhassa brāhmaṇa,<br/>āsavāssa na vijjanti yehi maccuvasaṃ vajeti.</p>
+<p class="viet">1105. Này ông Bà-la-môn, đối với vị đã xa lìa sự thèm khát ở danh và sắc về mọi phương diện, đối với vị ấy các lậu hoặc không hiện hữu, bởi vì chúng con người rơi vào sự thống trị của Tử thần.</p>
+<p class="pali">Jatukaṇṇisuttaṃ ekādasamaṃ.</p>
+<p class="viet">Kinh Jatukaṇṇi là thứ mười một.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#11" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.12) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.12 Jatukaṇṇimāṇavapucchā</p>
+<p class="pali">“Sutvānahaṁ vīramakāmakāmiṁ, (iccāyasmā jatukaṇṇi) Oghātigaṁ puṭṭhumakāmamāgamaṁ; Santipadaṁ brūhi sahajanetta, Yathātacchaṁ bhagavā brūhi metaṁ.</p>
+<p class="pali">Bhagavā hi kāme abhibhuyya iriyati, Ādiccova pathaviṁ tejī tejasā; Parittapaññassa me bhūripañña, Ācikkha dhammaṁ yamahaṁ vijaññaṁ; Jātijarāya idha vippahānaṁ”.</p>
+<p class="pali">“Kāmesu vinaya gedhaṁ, (jatukaṇṇīti bhagavā) Nekkhammaṁ daṭṭhu khemato; Uggahītaṁ nirattaṁ vā, Mā te vijjittha kiñcanaṁ.</p>
+<p class="pali">Yaṁ pubbe taṁ visosehi, pacchā te māhu kiñcanaṁ; Majjhe ce no gahessasi, upasanto carissasi.</p>
+<p class="pali">Sabbaso nāmarūpasmiṁ, Vītagedhassa brāhmaṇa; Āsavāssa na vijjanti, Yehi maccuvasaṁ vaje”ti. Jatukaṇṇimāṇavapucchā ekādasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.12/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.12</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Như mặt trời (1101-1102).** Tôn giả tán thán: Đức Thế Tôn hành sử "ví như mặt trời có sức nóng (chế ngự) trái đất bằng sức nóng."

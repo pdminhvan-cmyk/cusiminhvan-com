@@ -41,6 +41,17 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Xá-vệ](/tra-cu
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 324: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Parijiṇṇabrāhmaṇaputtavatthu<br/>Dhanapālo nāma kuñjaro,<br/>Kaṭukabhedano dunnivārayo;<br/>Baddho kabaḷaṁ na bhuñjati,<br/>Sumarati nāgavanassa kuñjaro.</p>
+<p class="viet">Con voi tên Tài Hộ,<br/>Phát dục, khó điều phục,<br/>Trói buộc, không ăn uống.<br/>Voi nhớ đến rừng voi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp324/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ ngắn mà buồn. Con voi Tài Hộ (<span class="pali">Dhanapālo nāma kuñjaro</span>) đang kỳ phát dục, hung hãn, khó chế ngự (<span class="pali">dunnivārayo</span>). Vậy mà bị trói lại (<span class="pali">baddho</span>), nó không ăn một miếng nào. Nó chỉ nhớ rừng voi (<span class="pali">sumarati nāgavanassa</span>), nơi theo chuyện kể là có mẹ nó.

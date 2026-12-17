@@ -41,6 +41,18 @@ Ngài dạy rằng vì thế, dù những người thân ấy đang sống, cũn
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 288–289: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Paṭācārāvatthu<br/>Na santi puttā tāṇāya,<br/>na pitā nāpi bandhavā;<br/>Antakenādhipannassa,<br/>natthi ñātīsu tāṇatā.</p>
+<p class="pali">Etamatthavasaṁ ñatvā,<br/>paṇḍito sīlasaṁvuto;<br/>Nibbānagamanaṁ maggaṁ,<br/>khippameva visodhaye.<br/>Maggavaggo vīsatimo.</p>
+<p class="viet">Một khi tử thần đến,<br/>Không có con che chở,<br/>Không cha, không bà con,<br/>Không thân thích che chở.<br/><br/>Biết rõ ý nghĩa này,<br/>Bậc trí lo trì giới,<br/>Mau lẹ làm thanh tịnh,<br/>Con đường đến Niết bàn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp288/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 288 liệt kê từng chỗ nương mà người đời quen trông cậy: con cái, cha, bà con, quyến thuộc. Rồi tất cả đều bị phủ định bằng một chữ lặp lại: <span class="pali">tāṇa</span>, sự che chở. Khi bị Đấng Kết Thúc (<span class="pali">antaka</span>) chụp lấy, không ai che được cho ai.

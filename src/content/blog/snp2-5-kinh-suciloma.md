@@ -62,6 +62,58 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.5 - Kinh Sūciloma: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">5. SŪCILOMASUTTAṂ</p>
+<p class="viet">5. KINH SŪCILOMA</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā gayāyaṃ viharati ṭaṃkitamañce sūcilomassa yakkhassa bhavane. Tena kho pana samayena kharo ca yakkho sūcilomo ca yakkho bhagavato avidūre atikkamanti.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại làng Gayā, ở tảng đá Ṭaṃkitamañca, nơi trú ngụ của Dạ-xoa Sūciloma. Vào lúc bấy giờ, Dạ-xoa Khara và Dạ-xoa Sūciloma đi ngang qua ở nơi không xa đức Thế Tôn.</p>
+<p class="pali">Atha kho kharo yakkho sūcilomaṃ yakkhaṃ etadavoca: Eso samaṇoti. Neso samaṇo samaṇako eso. Yāva jānāmi yadi vā so samaṇo yadi vā samaṇakoti.</p>
+<p class="viet">Khi ấy, Dạ-xoa Khara đã nói với Dạ-xoa Sūciloma điều này: Người này là Sa-môn. Người này không phải là Sa-môn. Người này là Sa-môn giả. Lát nữa thì ta sẽ biết người ấy là Sa-môn hay Sa-môn giả.</p>
+<p class="pali">Atha kho sūcilomo yakkho yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavato kāyaṃ upanāmesi.</p>
+<p class="viet">Sau đó, Dạ-xoa Sūciloma đã đi đến gần đức Thế Tôn, sau khi đến gần đã nghiêng người về phía thân của đức Thế Tôn.</p>
+<p class="pali">Atha kho bhagavā kāyaṃ apanāmesi.<br/>Atha kho sūcilomo yakkho bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi ấy, đức Thế Tôn đã nghiêng thân ra xa. Sau đó, Dạ-xoa Sūciloma đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Bhāyasi maṃ samaṇāti.<br/>Na khvāhantaṃ āvuso bhāyāmi, api ca te samphasso pāpakoti.</p>
+<p class="viet">Này Sa-môn, ông sợ ta sao? Này đạo hữu, Ta quả không sợ ngươi. Tuy nhiên, sự xúc chạm của ngươi là xấu xa.</p>
+<p class="pali">Pañhaṃ taṃ samaṇa pucchissāmi sace me na vyākarissasi cittaṃ vā te khipissāmi hadayaṃ vā te phālessāmi pādesu vā gahetvā pāragaṅgāya khipissāmīti.</p>
+<p class="viet">Này Sa-môn, ta sẽ hỏi ông câu hỏi. Nếu ông không trả lời ta, thì ta sẽ khuấy động tâm của ông, hoặc ta sẽ chẻ đôi trái tim của ông, hoặc ta sẽ nắm ở hai bàn chân rồi ném qua bên kia sông Gaṅgā.</p>
+<p class="pali">Na khvāhaṃ taṃ āvuso passāmi, sadevāke loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo me cittaṃ vā khipeyya hadayaṃ vā phāleyya pādesu vā gahetvā pāragaṅgāya khipeyya, api ca tvaṃ āvuso puccha yadākaṅkhasīti.</p>
+<p class="viet">Này đạo hữu, Ta quả không nhìn thấy người nào trong thế gian tính luôn cõi của chư Thiên, cõi Ma Vương, cõi Phạm Thiên, cho đến dòng dõi Sa-môn, Bà-la-môn, các hạng chư Thiên và loài người, có thể khuấy động tâm của Ta, hoặc có thể chẻ đôi trái tim của Ta, hoặc có thể nắm ở hai bàn chân rồi ném qua bên kia sông Gaṅgā. Này đạo hữu, tuy vậy ngươi hãy hỏi điều mà ngươi muốn.</p>
+<p class="pali">Atha kho sūciloma yakkho bhagavantaṃ gāthāya ajjhabhāsi:</p>
+<p class="viet">Khi ấy, Dạ-xoa Sūciloma đã nói với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="pali">272. Rāgo ca doso ca kutonidānā<br/>aratī ratī lomahaṃso kutojā,<br/>kuto samuṭṭhāya mano vitakkā<br/>kumārakā dhaṅkam ivossajanti.</p>
+<p class="viet">272. Luyến ái và sân hận có căn nguyên từ đâu? Ghét, thương, sự rởn lông (vì sợ hãi) sanh ra từ đâu? Phát khởi từ nơi nào, các suy tầm (về dục) khuấy rối tâm, tựa như những bé trai tung lên con quạ (đã bị cột chân bởi sợi chỉ dài)?</p>
+<p class="pali">273. Rāgo ca doso ca itonidānā<br/>aratī ratī lomahaṃso itojā,<br/>ito samuṭṭhāya mano vitakkā<br/>kumārakā dhaṅkam1ivossajanti.</p>
+<p class="viet">273. Luyến ái và sân hận có căn nguyên từ nơi (bản ngã) này. Ghét, thương, sự rởn lông (vì sợ hãi) sanh ra từ nơi (bản ngã) này. Phát khởi từ nơi (bản ngã) này, các suy tầm (về dục) khuấy rối tâm, tựa như những bé trai thả lỏng con quạ (đã bị cột chân bởi sợi chỉ dài).</p>
+<p class="pali">274. Snehajā attasambhūtā nigrodhasseva khandhajā,<br/>puthu visattā kāmesu māluvā va vitatā vane.</p>
+<p class="viet">274. Chúng sanh ra từ sự thương yêu, được hình thành ở bản ngã, tựa như việc sanh ra từ thân của giống cây nigrodha. Chúng nhiều vô số, bị vướng mắc vào các dục, tựa như loài dây leo lan rộng ở khu rừng.</p>
+<p class="pali">275. Ye naṃ pajānanti yato nidānaṃ<br/>te naṃ vinodenti suṇohi yakkha,<br/>te duttaraṃ oghamimaṃ taranti<br/>atiṇṇapubbaṃ apunabbhavāyāti.</p>
+<p class="viet">275. Những ai nhận biết điều ấy có căn nguyên từ đâu, những vị ấy xua đuổi nó, này Dạ-xoa, ngươi hãy lắng nghe, những vị ấy vượt qua dòng lũ này, (dòng lũ) khó vượt qua được, chưa được vượt qua trước đây, để không còn hiện hữu lại nữa.</p>
+<p class="pali">Sūcilomasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Sūciloma.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#05" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.5) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.5 Sūcilomasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā gayāyaṁ viharati ṭaṅkitamañce sūcilomassa yakkhassa bhavane. Tena kho pana samayena kharo ca yakkho sūcilomo ca yakkho bhagavato avidūre atikkamanti. Atha kho kharo yakkho sūcilomaṁ yakkhaṁ etadavoca: “eso samaṇo”ti. “Neso samaṇo, samaṇako eso. Yāvāhaṁ jānāmi yadi vā so samaṇo, yadi vā so samaṇako”ti.</p>
+<p class="pali">Atha kho sūcilomo yakkho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato kāyaṁ upanāmesi. Atha kho bhagavā kāyaṁ apanāmesi. Atha kho sūcilomo yakkho bhagavantaṁ etadavoca: “bhāyasi maṁ, samaṇā”ti? “Na khvāhaṁ taṁ, āvuso, bhāyāmi; api ca te samphasso pāpako”ti.</p>
+<p class="pali">“Pañhaṁ taṁ, samaṇa, pucchissāmi. Sace me na byākarissasi, cittaṁ vā te khipissāmi, hadayaṁ vā te phālessāmi, pādesu vā gahetvā pāragaṅgāya khipissāmī”ti.</p>
+<p class="pali">“Na khvāhaṁ taṁ, āvuso, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo me cittaṁ vā khipeyya hadayaṁ vā phāleyya pādesu vā gahetvā pāragaṅgāya khipeyya. Api ca tvaṁ, āvuso, puccha yadākaṅkhasī”ti. Atha kho sūcilomo yakkho bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="pali">“Rāgo ca doso ca kutonidānā, Aratī ratī lomahaṁso kutojā; Kuto samuṭṭhāya manovitakkā, Kumārakā dhaṅkamivossajanti”.</p>
+<p class="pali">“Rāgo ca doso ca itonidānā, Aratī ratī lomahaṁso itojā; Ito samuṭṭhāya manovitakkā, Kumārakā dhaṅkamivossajanti.</p>
+<p class="pali">Snehajā attasambhūtā, Nigrodhasseva khandhajā; Puthū visattā kāmesu, Māluvāva vitatāvane.</p>
+<p class="pali">Ye naṁ pajānanti yatonidānaṁ, Te naṁ vinodenti suṇohi yakkha; Te duttaraṁ oghamimaṁ taranti, Atiṇṇapubbaṁ apunabbhavāyā”ti. Sūcilomasuttaṁ pañcamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.5/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.5</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Sa-môn thật hay giả.** Dạ-xoa Khara nói "Người này là Sa-môn." Sūciloma cãi lại: "Người này không phải là Sa-môn. Người này là Sa-môn giả." Để thử, hắn "đã nghiêng người về phía thân của đức Thế Tôn", và "đức Thế Tôn đã nghiêng thân ra xa."

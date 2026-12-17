@@ -49,6 +49,17 @@ Chính nếp sống ấy — phụng dưỡng cha mẹ, kính bậc trưởng th
 <strong>Phiên âm Hán-Việt:</strong> <em>Tuệ trí thủ đạo thắng, chung bất vi phóng dật; bất tham trí hoan hỷ, tòng thị đắc đạo lạc.</em><br/>
 <strong>Nghĩa từ:</strong> 慧智 <em>tuệ trí</em> = trí tuệ · 守 <em>thủ</em> = giữ, hộ trì · 道 <em>đạo</em> = đạo, đường tu · 勝 <em>thắng</em> = thù thắng, hơn hết (ứng với <span class="pali">seṭṭha</span> — tối thắng) · 終不 <em>chung bất</em> = trọn chẳng · 放逸 <em>phóng dật</em> = buông lung, lười trễ (<span class="pali">pamāda</span>) · 不貪 <em>bất tham</em> = không tham · 歡喜 <em>hoan hỷ</em> = vui mừng · 道樂 <em>đạo lạc</em> = niềm an lạc của đạo.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 30: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Maghavatthu<br/>Appamādena maghavā,<br/>devānaṁ seṭṭhataṁ gato;<br/>Appamādaṁ pasaṁsanti,<br/>pamādo garahito sadā.</p>
+<p class="viet">Đế Thích không phóng dật,<br/>Đạt ngôi vị Thiên chủ.<br/>Không phóng dật, được khen;<br/>Phóng dật, thường bị trách.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp30/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên hai hình ảnh đối nhau trong vỏn vẹn bốn dòng. Một bên là **không phóng dật** — <span class="pali">appamāda</span>, nếp sống tỉnh thức, siêng cần, không buông mình trôi theo thói lười và dục lạc. Bên kia là **phóng dật** — <span class="pali">pamāda</span>, sự lơi lỏng, bỏ bê, sống cho qua ngày. Đức Phật không nói suông rằng cái trước tốt hơn; Ngài chỉ thẳng vào một bằng chứng cụ thể: chính nhờ <span class="pali">appamāda</span> mà <span class="pali">maghavā</span> — chàng Magha thuở xưa — đã **đi tới địa vị tối thắng giữa chư thiên** (<span class="pali">devānaṁ seṭṭhataṁ gato</span>).

@@ -47,6 +47,17 @@ Ngay khi lòng bố thí vừa nhen, Tôn giả thuyết pháp cho hai ông bà,
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như phong tập hoa, bất nhiêu sắc hương; đãn thủ vị khứ, nhân nhập tụ nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 蜂 <em>phong</em> = con ong · 集 <em>tập</em> = tụ đến, đậu vào · 華 <em>hoa</em> = bông hoa · 嬈 <em>nhiêu</em> = quấy nhiễu, làm tổn hại · 色香 <em>sắc hương</em> = màu sắc và mùi hương · 但 <em>đãn</em> = chỉ · 取味 <em>thủ vị</em> = lấy vị (mật) · 去 <em>khứ</em> = rời đi · 仁 <em>nhân</em> = bậc nhân (ở đây chỉ bậc hiền, bậc tu) · 聚 <em>tụ</em> = tụ lạc, làng xóm.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 49: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Macchariyakosiyaseṭṭhivatthu<br/>Yathāpi bhamaro pupphaṁ,<br/>vaṇṇagandhamaheṭhayaṁ;<br/>Paleti rasamādāya,<br/>evaṁ gāme munī care.</p>
+<p class="viet">Như ong đến với hoa,<br/>Không hại sắc và hương,<br/>Che chở hoa, lấy nhụy,<br/>Bậc Thánh đi vào làng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp49/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trung tâm của bài kệ rất đẹp và rất chính xác: con ong đậu xuống hoa, hút lấy mật (<span class="pali">rasa</span>) rồi bay đi, mà sắc và hương của hoa vẫn y nguyên — <span class="pali">aheṭhayaṁ</span> nghĩa là "không làm tổn hại". Đức Phật lấy đó làm khuôn cho cách một bậc mâu-ni (<span class="pali">muni</span>) đi vào làng khất thực: nhận vừa đủ nuôi thân, không vét cạn, không gây phiền, không để lại gánh nặng cho người cúng.

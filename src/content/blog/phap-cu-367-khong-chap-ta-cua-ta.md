@@ -43,6 +43,17 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhất thiết danh sắc, phi hữu mạc hoặc, bất cận bất ưu, nãi vi tỳ-kheo.</em><br/>
 <strong>Nghĩa từ:</strong> 一切 <em>nhất thiết</em> = tất cả · 名色 <em>danh sắc</em> = tâm và thân · 非有 <em>phi hữu</em> = không phải là có (của mình) · 莫惑 <em>mạc hoặc</em> = chớ mê lầm · 不近 <em>bất cận</em> = không gần, không bám · 不憂 <em>bất ưu</em> = không lo buồn · 乃為 <em>nãi vi</em> = mới là</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 367: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcaggadāyakabrāhmaṇavatthu<br/>Sabbaso nāmarūpasmiṁ,<br/>yassa natthi mamāyitaṁ;<br/>Asatā ca na socati,<br/>sa ve “bhikkhū”ti vuccati.</p>
+<p class="viet">Hoàn toàn, đối danh sắc,<br/>Không chấp Ta, của Ta.<br/>Không chấp, không sầu não.<br/>Thật xứng danh Tỳ-kheo.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp367/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu đầu đặt phạm vi rộng nhất có thể: hoàn toàn (<span class="pali">sabbaso</span>), đối với tất cả danh sắc (<span class="pali">nāmarūpasmiṁ</span>), tức cả tâm lẫn thân. Câu hai nói điều cần buông: cái ý "của ta" (<span class="pali">mamāyitaṁ</span>).

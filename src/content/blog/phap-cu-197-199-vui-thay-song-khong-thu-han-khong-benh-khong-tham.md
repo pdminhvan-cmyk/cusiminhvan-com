@@ -50,6 +50,19 @@ Sáng hôm ấy, theo lệ thường, Đức Phật quán xét thế gian và th
 
 <p class="kinh-note">Vế thứ ba có một chỗ lệch nhẹ giữa các bản: Pāḷi dùng <span class="pali">ussuka</span> (bận rộn, hối hả tìm cầu ngũ dục — nên bản Việt HT. Thích Minh Châu dịch "rộn ràng"), còn bản Hán 法句經 lại chuyển thành 憂 <em>ưu</em> (lo âu, sầu muộn). Hai truyền bản nhấn vào hai sắc thái của cùng một cái tâm không yên; ý cốt lõi — sống giữa đám náo động mà lòng mình lặng — vẫn là một.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 197–199: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Susukhaṁ vata jīvāma,<br/>verinesu averino;<br/>Verinesu manussesu,<br/>viharāma averino.</p>
+<p class="pali">Susukhaṁ vata jīvāma,<br/>āturesu anāturā;<br/>Āturesu manussesu,<br/>viharāma anāturā.</p>
+<p class="pali">Susukhaṁ vata jīvāma,<br/>ussukesu anussukā;<br/>Ussukesu manussesu,<br/>viharāma anussukā.</p>
+<p class="viet">Vui thay, chúng ta sống,<br/>Không hận, giữa hận thù!<br/>Giữa những người thù hận,<br/>Ta sống, không hận thù!<br/><br/>Vui thay, chúng ta sống,<br/>Không bệnh, giữa ốm đau!<br/>Giữa những người bệnh hoạn,<br/>Ta sống, không ốm đau.<br/><br/>Vui thay, chúng ta sống,<br/>Không rộn giữa rộn ràng;<br/>Giữa những người rộn ràng,<br/>Ta sống, không rộn ràng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp197/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ba bài kệ cùng một khuôn: *vui thay, giữa đám X mà ta sống không-X.* X lần lượt là thù hận (<span class="pali">vera</span>), bệnh hoạn (<span class="pali">ātura</span>), và tìm cầu rối rít (<span class="pali">ussuka</span>). Điều đáng chú ý là cả ba lần, Đức Phật không bảo người ta *dời đi* khỏi đám đông kia. Ngài nói sống **ngay giữa** (manussesu — giữa những con người ấy) mà tâm không nhiễm. Cái "vui" ở đây không phải là chạy trốn hoàn cảnh, mà là một nội tâm không bị hoàn cảnh kéo theo.

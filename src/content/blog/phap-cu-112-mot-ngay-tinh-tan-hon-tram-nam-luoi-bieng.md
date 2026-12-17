@@ -45,6 +45,17 @@ Buông cái hỷ lạc ấy xuống, thầy nương đó phát triển tuệ min
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, giải đãi bất tinh tấn; bất như sinh nhất nhật, miễn lực hành tinh tấn.</em><br/>
 <strong>Nghĩa từ:</strong> 壽百歲 <em>thọ bách tuế</em> = sống đến trăm tuổi · 懈怠 <em>giải đãi</em> = lười biếng, trễ nải · 精進 <em>tinh tấn</em> = siêng năng nỗ lực không ngừng · 不如 <em>bất như</em> = chẳng bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 勉力 <em>miễn lực</em> = gắng hết sức · 行 <em>hành</em> = thực hành, làm.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 112: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sabbadāsattheravatthu<br/>Yo ca vassasataṁ jīve,<br/>kusīto hīnavīriyo;<br/>Ekāhaṁ jīvitaṁ seyyo,<br/>vīriyamārabhato daḷhaṁ.</p>
+<p class="viet">Ai sống một trăm năm,<br/>Lười nhác không tinh tấn,<br/>Tốt hơn sống một ngày<br/>Tinh tấn tận sức mình.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp112/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt hai đời sống lên cùng một bàn cân, rồi lật ngược trực giác thông thường về "sống lâu". Một bên là trăm năm trong trạng thái <span class="pali">kusīta</span> (lười nhác, giải đãi) và <span class="pali">hīnavīriya</span> (kém cỏi về tinh tấn); một bên là vỏn vẹn một ngày của người <span class="pali">vīriyamārabhato daḷhaṁ</span> — khởi phát tinh tấn một cách kiên cố, dõng mãnh. Thước đo không phải là độ dài của thời gian, mà là mật độ của sự tỉnh thức và nỗ lực chứa trong đó.

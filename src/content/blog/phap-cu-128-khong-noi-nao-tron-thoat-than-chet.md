@@ -49,6 +49,17 @@ Nghe xong, vua không sợ mà sinh ý thách thức: cháu ta chưa từng nói
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ câu Pāḷi. Vế đầu <span class="han">眾生有苦惱，不得免老死</span> ("chúng sanh ôm khổ não, chẳng thoát khỏi già-chết") trùng đúng cái lõi của Dhp 128 — <span class="pali">maccu</span> (Thần Chết) không nơi nào tránh được. Vế sau <span class="han">唯有仁智者，不念人非惡</span> ("chỉ bậc nhân trí mới không chấp lỗi người") là lời khuyên riêng của bản Hán, không có trong câu Pāḷi. Hai bản gặp nhau ở ý "không ai thoát được cái chết".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 128: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Suppabuddhasakyavatthu<br/>Na antalikkhe na samuddamajjhe,<br/>Na pabbatānaṁ vivaraṁ pavissa;<br/>Na vijjatī so jagatippadeso,<br/>Yatthaṭṭhitaṁ nappasaheyya maccu.<br/>Pāpavaggo navamo.</p>
+<p class="viet">Không trên trời, giữa biển,<br/>Không lánh vào động núi,<br/>Không chỗ nào trên đời,<br/>Trốn khỏi tay thần chết.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp128/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn câu kệ dựng lên ba chỗ ẩn náu mà con người thường tưởng là an toàn tuyệt đối: giữa hư không (<span class="pali">antalikkha</span>), giữa lòng biển (<span class="pali">samuddamajjha</span>), và trong kẽ hở của núi non (<span class="pali">pabbatānaṁ vivaraṁ</span>). Rồi gom lại bằng một câu phủ định dứt khoát: **không một chỗ đứng nào trên mặt đất này** (<span class="pali">na vijjatī so jagatippadeso</span>) mà đứng ở đó lại không bị Thần Chết (<span class="pali">maccu</span>) đè bẹp.

@@ -51,6 +51,17 @@ Về nhà, người vợ nghe chuyện thì hoảng sợ, mắng chồng đã r�
 
 <p class="kinh-note">Bản Hán 法句經 xếp kệ này thành một cặp với câu trước (ứng Dhp 67): câu trước nói việc <em>bất thiện</em> làm xong thì "hối tiếc, nước mắt đầy mặt"; câu này nói việc <em>đức thiện</em> làm xong thì "về sau trông thấy hoan hỷ, đáng hưởng phước". Ý vẫn khớp với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 68: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sumanamālākāravatthu<br/>Tañca kammaṁ kataṁ sādhu,<br/>yaṁ katvā nānutappati;<br/>Yassa patīto sumano,<br/>vipākaṁ paṭisevati.</p>
+<p class="viet">Và nghiệp làm chính thiện,<br/>Làm rồi không ăn năn,<br/>Hoan hỷ, ý đẹp lòng,<br/>Hưởng thọ quả dị thục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp68/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ không đo một nghiệp bằng vẻ ngoài lớn nhỏ, mà bằng **dư vị nó để lại trong tâm người làm.** Một việc được gọi là làm tốt — tiếng Pāḷi là <span class="pali">sādhu</span> — khi làm xong rồi ta không phải <span class="pali">anutappati</span>, không bị nó quay lại giày vò, cắn rứt. Trái lại, mỗi lần nhớ tới, tâm còn <span class="pali">patīto sumano</span> — hân hoan, vui lòng — và chính niềm vui ấy là một phần của <span class="pali">vipāka</span>, quả mà ta "hưởng" (<span class="pali">paṭisevati</span>) ngay trong hiện tại, chưa cần đợi đời sau.

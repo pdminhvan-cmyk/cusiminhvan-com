@@ -56,6 +56,44 @@ Câu hỏi thứ ba của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](/b
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.4 - Kinh Puṇṇaka: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">3. PUṆṆAKASUTTAṂ</p>
+<p class="viet">3. KINH PUṆṆAKA</p>
+<p class="pali">1047. Anejaṃ mūladassāviṃ (iccāyasmā puṇṇako)<br/>atthi pañhena āgamaṃ<br/>kiṃ nissitā isayo manujā khattiyā brāhmaṇā devatānaṃ,<br/>yaññamakappayiṃsu puthū idha loke pucchāmi taṃ bhagavā brūhi me taṃ.</p>
+<p class="viet">1047. (Tôn giả Puṇṇaka nói:) Với ý định hỏi câu hỏi, tôi đã đi đến với bậc không dục vọng, bậc có sự nhìn thấy gốc rễ (của các pháp): Nương tựa vào điều gì, các vị ẩn sĩ, loài người, các Sát-đế-lỵ, các Bà-la-môn đã chuẩn bị lễ hiến tế đến chư Thiên, đông đảo tại nơi này, ở thế gian. Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này.</p>
+<p class="pali">1048. Ye kecime isayo manujā (puṇṇakāti bhagavā)<br/>khattiyā brāhmaṇā devatānaṃ<br/>yaññamakappayiṃsu puthū idha loke,<br/>āsiṃsamānā puṇṇaka itthabhāvaṃ<br/>jaraṃ sitā yaññamakappayiṃsu.</p>
+<p class="viet">1048. (Đức Thế Tôn nói: Này Puṇṇaka,) bất cứ những ai, các vị ẩn sĩ, loài người, các Sát-đế-lỵ, các Bà-la-môn đã chuẩn bị lễ hiến tế đến chư Thiên, đông đảo tại nơi này, ở thế gian, này Puṇṇaka, trong khi mong ước bản thể này, bị phụ thuộc vào tuổi già, họ đã chuẩn bị lễ hiến tế.</p>
+<p class="pali">1049. Ye kecime isayo manujā (iccāyasmā puṇṇako)<br/>khattiyā brāhmaṇā devatānaṃ<br/>yaññamakappayiṃsu puthū idha loke,<br/>kaccissu te bhagavā yaññapathe appamattā<br/>ātāru jātiñca jarañca mārisa<br/>pucchāmi taṃ bhagavā brūhi metaṃ.</p>
+<p class="viet">1049. (Tôn giả Puṇṇaka nói:) Bất cứ những ai, các bậc ẩn sĩ, loài người, các Sát-đế-lỵ, các Bà-la-môn đã chuẩn bị lễ hiến tế đến chư Thiên, đông đảo tại nơi này, ở thế gian, thưa đức Thế Tôn, những người ấy, không xao lãng ở đường lối tế lễ, thưa ngài, có phải họ đã vượt qua sanh và già? Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này.</p>
+<p class="pali">1050. Āsiṃsanti thomayanti<br/>abhijappanti juhanti (puṇṇakāti bhagavā)<br/>kāmābhijappanti paṭicca lābhaṃ,<br/>te yājayogā bhavarāgarattā<br/>nātariṃsu jātijaranti brūmi.</p>
+<p class="viet">1050. (Đức Thế Tôn nói: Này Puṇṇaka,) những kẻ mong ước, tán dương, cầu khấn, cúng tế, cầu khấn các dục bởi vì lợi lộc, Ta nói rằng: Những kẻ ấy, do sự gắn bó vào tế lễ, bị luyến ái với sự ái luyến vào hiện hữu, đã không vượt qua sanh và già.</p>
+<p class="pali">1051. Te ve nātariṃsu yājayogā (iccāyasmā puṇṇako)<br/>yaññehi jātiñca jarañca mārisa,<br/>atha ko carahi devamanussaloke<br/>atāri jātiñca jarañca mārisa<br/>pucchāmi taṃ bhagavā brūhi metaṃ.</p>
+<p class="viet">1051. (Tôn giả Puṇṇaka nói:) Thưa ngài, quả thật những kẻ ấy do sự gắn bó vào tế lễ đã không vượt qua sanh và già nhờ vào những lễ hiến tế, thưa ngài. Thưa ngài, vậy giờ đây người nào ở thế giới chư Thiên và nhân loại đã vượt qua sanh và già? Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này.</p>
+<p class="pali">1052. Saṅkhāya lokasmiṃ parovarāni (puṇṇakāti bhagavā)<br/>yassiñjitaṃ natthi kuhiñci loke,<br/>santo vidhūmo anīgho nirāso<br/>atāri so jātijaranti brūmīti.</p>
+<p class="viet">1052. (Đức Thế Tôn nói: Này Puṇṇaka,) sau khi đã suy xét nơi này và nơi khác ở thế gian, đối với vị nào sự dao động là không có bất cứ đâu ở thế gian, có sự an tịnh, không còn sân hận, không phiền muộn, không mong cầu, Ta nói rằng: Vị ấy đã vượt qua sanh và già.</p>
+<p class="pali">Puṇṇakasuttaṃ tatiyaṃ.</p>
+<p class="viet">Kinh Puṇṇaka là thứ ba.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#03" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.4) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.4 Puṇṇakamāṇavapucchā</p>
+<p class="pali">“Anejaṁ mūladassāviṁ, (iccāyasmā puṇṇako) Atthi pañhena āgamaṁ; Kiṁ nissitā isayo manujā, Khattiyā brāhmaṇā devatānaṁ; Yaññamakappayiṁsu puthūdha loke, Pucchāmi taṁ bhagavā brūhi me taṁ”.</p>
+<p class="pali">“Ye kecime isayo manujā, (puṇṇakāti bhagavā) Khattiyā brāhmaṇā devatānaṁ; Yaññamakappayiṁsu puthūdha loke, Āsīsamānā puṇṇaka itthattaṁ; Jaraṁ sitā yaññamakappayiṁsu”.</p>
+<p class="pali">“Ye kecime isayo manujā, (iccāyasmā puṇṇako) Khattiyā brāhmaṇā devatānaṁ; Yaññamakappayiṁsu puthūdha loke, Kaccissu te bhagavā yaññapathe appamattā; Atāruṁ jātiñca jarañca mārisa, Pucchāmi taṁ bhagavā brūhi me taṁ”.</p>
+<p class="pali">“Āsīsanti thomayanti abhijappanti juhanti, (puṇṇakāti bhagavā) Kāmābhijappanti paṭicca lābhaṁ; Te yājayogā bhavarāgarattā, Nātariṁsu jātijaranti brūmi”.</p>
+<p class="pali">“Te ce nātariṁsu yājayogā, (iccāyasmā puṇṇako) Yaññehi jātiñca jarañca mārisa; Atha ko carahi devamanussaloke, Atāri jātiñca jarañca mārisa; Pucchāmi taṁ bhagavā brūhi me taṁ”.</p>
+<p class="pali">“Saṅkhāya lokasmi paroparāni, (puṇṇakāti bhagavā) Yassiñjitaṁ natthi kuhiñci loke; Santo vidhūmo anīgho nirāso, Atāri so jātijaranti brūmī”ti. Puṇṇakamāṇavapucchā tatiyā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.4/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.4</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Vì sao tế lễ (1047-1048).** Đức Thế Tôn chỉ ra động cơ: "trong khi mong ước bản thể này, bị phụ thuộc vào tuổi già, họ đã chuẩn bị lễ hiến tế."

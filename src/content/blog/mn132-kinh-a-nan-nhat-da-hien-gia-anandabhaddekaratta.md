@@ -156,6 +156,120 @@ Theo Chú giải, lời "Lành thay, ông đã làm sáng tỏ cho chư Tỷ-khe
 
 **Một bài kinh do đệ tử giảng.** Trong bốn bài cùng chủ đề (xem phần Đối chiếu), đây là bản do Tôn giả A-nan đứng giảng và được Phật ấn khả. Theo Chú giải, khi Phật hỏi "ai vậy?", ngài biết rõ nhưng vẫn hỏi "nhằm mục đích đặt ra vấn đề"; và cụm "ngài xuất khỏi chỗ thiền tịnh" được giải là xuất khỏi sự thể nhập thánh quả (<span class="deva" lang="pi-Deva">फलसमापत्ति</span> *phalasamāpatti*).
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn MN 132: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-head">Toàn văn - MN132 1-26</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.</p>
+<p class="viet">Như vầy tôi nghe.</p>
+<p class="viet">Một thời, Thế Tôn ở Sāvatthi (Xá-vệ), Jetavana (Kỳ-đà lâm), tại tinh xá ông Anāthapiṇḍika (Cấp Cô Ðộc).</p>
+<p class="pali">Tena kho pana samayena āyasmā ānando upaṭṭhānasālāyaṁ bhikkhūnaṁ dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti, bhaddekarattassa uddesañca vibhaṅgañca bhāsati. Atha kho bhagavā sāyanhasamayaṁ paṭisallānā vuṭṭhito yenupaṭṭhānasālā tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā bhikkhū āmantesi: “ko nu kho, bhikkhave, upaṭṭhānasālāyaṁ bhikkhūnaṁ dhammiyā kathāya sandassesi samādapesi samuttejesi sampahaṁsesi, bhaddekarattassa uddesañca vibhaṅgañca abhāsī”ti? “Āyasmā, bhante, ānando upaṭṭhānasālāyaṁ bhikkhūnaṁ dhammiyā kathāya sandassesi samādapesi samuttejesi sampahaṁsesi, bhaddekarattassa uddesañca vibhaṅgañca abhāsī”ti. Atha kho bhagavā āyasmantaṁ ānandaṁ āmantesi: “yathā kathaṁ pana tvaṁ, ānanda, bhikkhūnaṁ dhammiyā kathāya sandassesi samādapesi samuttejesi sampahaṁsesi, bhaddekarattassa uddesañca vibhaṅgañca abhāsī”ti?</p>
+<p class="viet">Lúc bấy giờ, Tôn giả Ānanda (A-nan) tại hội trường thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp. Tôn giả giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết. Rồi Thế Tôn vào buổi chiều, từ Thiền tịnh độc cư đứng dậy đi đến hội trường, sau khi đến, ngồi trên chỗ đã soạn sẵn. Sau khi ngồi, Thế Tôn gọi các Tỷ-kheo</p>
+<p class="pali">“Evaṁ kho ahaṁ, bhante, bhikkhūnaṁ dhammiyā kathāya sandassesiṁ samādapesiṁ samuttejesiṁ sampahaṁsesiṁ, bhaddekarattassa uddesañca vibhaṅgañca abhāsiṁ— Atītaṁ nānvāgameyya, nappaṭikaṅkhe anāgataṁ; Yadatītaṁ pahīnaṁ taṁ, appattañca anāgataṁ. Paccuppannañca yo dhammaṁ, tattha tattha vipassati; Asaṁhīraṁ asaṅkuppaṁ, taṁ vidvā manubrūhaye. Ajjeva kiccamātappaṁ, ko jaññā maraṇaṁ suve; Na hi no saṅgaraṁ tena, mahāsenena maccunā. Evaṁvihāriṁ ātāpiṁ, ahorattamatanditaṁ; Taṁ ve bhaddekarattoti, santo ācikkhate muni.</p>
+<p class="viet">—Này các Tỷ-kheo, ai tại hội trường đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp. Ai đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết?</p>
+<p class="pali">‘Kathañca, āvuso, atītaṁ anvāgameti? Evaṁrūpo ahosiṁ atītamaddhānanti tattha nandiṁ samanvāneti, evaṁvedano ahosiṁ atītamaddhānanti tattha nandiṁ samanvāneti, evaṁsañño ahosiṁ atītamaddhānanti tattha nandiṁ samanvāneti, evaṁsaṅkhāro ahosiṁ atītamaddhānanti tattha nandiṁ samanvāneti, evaṁviññāṇo ahosiṁ atītamaddhānanti tattha nandiṁ samanvāneti— evaṁ kho, āvuso, atītaṁ anvāgameti.</p>
+<p class="viet">—Bạch Thế Tôn, Tôn giả Ānanda tại hội trường đã thuyết thị, khích lệ, làm cho thích thú, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp. Tôn giả đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết.</p>
+<p class="pali">Kathañca, āvuso, atītaṁ nānvāgameti? Evaṁrūpo ahosiṁ atītamaddhānanti tattha nandiṁ na samanvāneti, evaṁvedano ahosiṁ atītamaddhānanti tattha nandiṁ na samanvāneti, evaṁsañño ahosiṁ atītamaddhānanti tattha nandiṁ na samanvāneti, evaṁsaṅkhāro ahosiṁ atītamaddhānanti tattha nandiṁ na samanvāneti, evaṁviññāṇo ahosiṁ atītamaddhānanti tattha nandiṁ na samanvāneti— evaṁ kho, āvuso, atītaṁ nānvāgameti.</p>
+<p class="viet">Rồi Thế Tôn bảo Tôn giả Ānanda</p>
+<p class="pali">Kathañca, āvuso, anāgataṁ paṭikaṅkhati? Evaṁrūpo siyaṁ anāgatamaddhānanti tattha nandiṁ samanvāneti, evaṁvedano siyaṁ …pe… evaṁsañño siyaṁ … evaṁsaṅkhāro siyaṁ … evaṁviññāṇo siyaṁ anāgatamaddhānanti tattha nandiṁ samanvāneti— evaṁ kho, āvuso, anāgataṁ paṭikaṅkhati.</p>
+<p class="viet">—Nhưng như thế nào, này Ānanda , Ông đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp? Ông có phải đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết?</p>
+<p class="pali">Kathañca, āvuso, anāgataṁ nappaṭikaṅkhati? Evaṁrūpo siyaṁ anāgatamaddhānanti tattha nandiṁ na samanvāneti, evaṁvedano siyaṁ …pe… evaṁsañño siyaṁ … evaṁsaṅkhāro siyaṁ … evaṁviññāṇo siyaṁ anāgatamaddhānanti tattha nandiṁ na samanvāneti— evaṁ kho, āvuso, anāgataṁ nappaṭikaṅkhati.</p>
+<p class="viet">—Ðúng vậy, bạch Thế Tôn, con đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp. Con đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết:</p>
+<p class="pali">Kathañca, āvuso, paccuppannesu dhammesu saṁhīrati? Idha, āvuso, assutavā puthujjano ariyānaṁ adassāvī ariyadhammassa akovido ariyadhamme avinīto sappurisānaṁ adassāvī sappurisadhammassa akovido sappurisadhamme avinīto rūpaṁ attato samanupassati, rūpavantaṁ vā attānaṁ, attani vā rūpaṁ, rūpasmiṁ vā attānaṁ; vedanaṁ … saññaṁ … saṅkhāre … viññāṇaṁ attato samanupassati, viññāṇavantaṁ vā attānaṁ, attani vā viññāṇaṁ, viññāṇasmiṁ vā attānaṁ— evaṁ kho, āvuso, paccuppannesu dhammesu saṁhīrati.</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng.</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển</p>
+<p class="viet">Biết vậy, nên tu tập,</p>
+<p class="viet">Hôm nay nhiệt tâm làm,</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được,</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm,</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="pali">Kathañca, āvuso, paccuppannesu dhammesu na saṁhīrati? Idha, āvuso, sutavā ariyasāvako ariyānaṁ dassāvī ariyadhammassa kovido ariyadhamme suvinīto sappurisānaṁ dassāvī sappurisadhammassa kovido sappurisadhamme suvinīto na rūpaṁ attato samanupassati, na rūpavantaṁ vā attānaṁ, na attani vā rūpaṁ, na rūpasmiṁ vā attānaṁ; na vedanaṁ … na saññaṁ … na saṅkhāre … na viññāṇaṁ attato samanupassati, na viññāṇavantaṁ vā attānaṁ, na attani vā viññāṇaṁ, na viññāṇasmiṁ vā attānaṁ— evaṁ kho, āvuso, paccuppannesu dhammesu na saṁhīrati.</p>
+<p class="viet">Và này các Hiền giả, thế nào là truy tìm quá khứ? Vị ấy nghĩ: “Như vậy là sắc của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là thọ của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là tưởng của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là hành của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy, “Như vậy, là thức của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy. Như vậy, này các Hiền giả, là truy tìm quá khứ.</p>
+<p class="pali">Atītaṁ nānvāgameyya, nappaṭikaṅkhe anāgataṁ; Yadatītaṁ pahīnaṁ taṁ, appattañca anāgataṁ. Paccuppannañca yo dhammaṁ, tattha tattha vipassati; Asaṁhīraṁ asaṅkuppaṁ, taṁ vidvā manubrūhaye. Ajjeva kiccamātappaṁ, ko jaññā maraṇaṁ suve; Na hi no saṅgaraṁ tena, mahāsenena maccunā. Evaṁvihāriṁ ātāpiṁ, ahorattamatanditaṁ; Taṁ ve bhaddekarattoti, santo ācikkhate munī’ti.</p>
+<p class="viet">Và này các Hiền giả, thế nào là không truy tìm quá khứ? Vị ấy nghĩ: “Như vậy là sắc của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy; “Như vậy là thọ của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy; “Như vậy là tưởng của tôi … Như vậy là hành của tôi … Như vậy là thức của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy. Như vậy, này các Hiền giả, là không truy tìm quá khứ.</p>
+<p class="pali">Evaṁ kho ahaṁ, bhante, bhikkhūnaṁ dhammiyā kathāya sandassesiṁ samādapesiṁ samuttejesiṁ sampahaṁsesiṁ, bhaddekarattassa uddesañca vibhaṅgañca abhāsin”ti. “Sādhu sādhu, ānanda. Sādhu kho tvaṁ, ānanda, bhikkhūnaṁ dhammiyā kathāya sandassesi samādapesi samuttejesi sampahaṁsesi, bhaddekarattassa uddesañca vibhaṅgañca abhāsi:</p>
+<p class="viet">Và này các Hiền giả, thế nào ước vọng trong tương lai? Vị ấy nghĩ: “Mong rằng như vậy sẽ là sắc của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là thọ của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy; “Mong rằng như vậy là tưởng của tôi … là hành của tôi … là thức của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy. Như vậy, này các Hiền giả, là ước vọng trong tương lai.</p>
+<p class="pali">‘Atītaṁ nānvāgameyya, …pe… Taṁ ve bhaddekarattoti, santo ācikkhate munī’ti.</p>
+<p class="viet">Và này các Hiền giả, thế nào là không ước vọng trong tương lai? Vị ấy nghĩ: “Mong rằng như vậy sẽ là sắc của tôi trong tương lai”, và không truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là thọ của tôi trong tương lai”, và không truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là tưởng … sẽ là hành … sẽ là thức của tôi trong tương lai, “và không truy tìm sự hân hoan trong ấy. Như vậy, này các Hiền giả, là không ước vọng trong tương lai.</p>
+<p class="pali">Kathañca, ānanda, atītaṁ anvāgameti …pe… evaṁ kho, ānanda, atītaṁ anvāgameti. Kathañca, ānanda, atītaṁ nānvāgameti …pe… evaṁ kho, ānanda, atītaṁ nānvāgameti. Kathañca, ānanda, anāgataṁ paṭikaṅkhati …pe… evaṁ kho, ānanda, anāgataṁ paṭikaṅkhati. Kathañca, ānanda, anāgataṁ nappaṭikaṅkhati …pe… evaṁ kho, ānanda, anāgataṁ nappaṭikaṅkhati. Kathañca, ānanda, paccuppannesu dhammesu saṁhīrati …pe… evaṁ kho, ānanda, paccuppannesu dhammesu saṁhīrati. Kathañca, ānanda, paccuppannesu dhammesu na saṁhīrati …pe… evaṁ kho, ānanda, paccuppannesu dhammesu na saṁhīrati. ‘Atītaṁ nānvāgameyya, …pe… Taṁ ve bhaddekarattoti, santo ācikkhate munī’”ti. Idamavoca bhagavā. Attamano āyasmā ānando bhagavato bhāsitaṁ abhinandīti. Ānandabhaddekarattasuttaṁ niṭṭhitaṁ dutiyaṁ.</p>
+<p class="viet">Và này các Hiền giả, như thế nào là bị lôi cuốn trong các pháp hiện tại? Ở đây, này các Hiền giả, có kẻ vô văn phàm phu không đi đến các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh; không đi đến các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân; quán sắc là tự ngã, hay quán tự ngã là có sắc, hay quán sắc là trong tự ngã, hay quán tự ngã là trong sắc, hay vị ấy quán thọ là tự ngã, hay quán tự ngã là có thọ; hay quán thọ là trong tự ngã, hay quán tự ngã là trong thọ, hay vị ấy quán tưởng là trong tự ngã, hay quán tự ngã là có tưởng, hay vị ấy quán tưởng là tự ngã, hay quán tự ngã là có tưởng, hay vị ấy quán hành là tự ngã, hay vị ấy quán tự ngã là có hành, hay vị ấy quán hành là trong tự ngã, hay vị ấy quán tự ngã là trong hành; hay vị ấy quán thức là tự ngã, hay quán tự ngã là có thức, hay quán thức là trong tự ngã, hay quán tự ngã là trong thức. Như vậy, này các Hiền giả, là bị lôi cuốn trong các pháp hiện tại.</p>
+<p class="viet">Và này các Hiền giả, thế nào là không bị lôi cuốn trong các pháp hiện tại? Ở đây, này các Hiền giả, có vị Ða văn Thánh đệ tử đi đến các bậc Thánh, thuần thục pháp các bậc Thánh, tu tập pháp các bậc Thánh, đi đến các bậc Chân nhân, thuần thục pháp các bậc Chân nhân, tu tập pháp các bậc Chân nhân. Vị này không quán sắc là tự ngã, không quán tự ngã là có sắc, không quán sắc là trong tự ngã, không quán tự ngã trong sắc; không quán thọ … không quán tưởng … không quán hành … không quán thức là tự ngã, không quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy, này các Hiền giả, là không bị lôi cuốn trong các pháp hiện tại.</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng.</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển</p>
+<p class="viet">Biết vậy, nên tu tập,</p>
+<p class="viet">Hôm nay nhiệt tâm làm,</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được,</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm,</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="viet">Như vậy, bạch Thế Tôn, con đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo. Con đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết.</p>
+<p class="viet">—Lành thay, lành thay, này Ānanda ! Lành thay, này Ānanda ! Ông đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp. Ông đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết.</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng.</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển</p>
+<p class="viet">Biết vậy, nên tu tập,</p>
+<p class="viet">Hôm nay nhiệt tâm làm,</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được,</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm,</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="viet">—Và này Ānanda , thế nào là truy tìm quá khứ? Vị ấy nghĩ: “Như vậy là sắc của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là thọ của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là tưởng của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là hành của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy, “Như vậy là thức của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy. Như vậy, này Ānanda , là truy tìm quá khứ.</p>
+<p class="viet">Và này Ānanda , thế nào là không truy tìm quá khứ? Vị ấy nghĩ: “Như vậy là sắc của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy; “Như vậy là thọ của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy; “Như vậy là tưởng của tôi … Như vậy là hành của tôi … Như vậy là thức của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy. Như vậy, này Ānanda , là không truy tìm quá khứ.</p>
+<p class="viet">Và này Ānanda , thế nào ước vọng trong tương lai? Vị ấy nghĩ: “Mong rằng như vậy sẽ là sắc của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là thọ của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy; “Mong rằng như vậy là tưởng của tôi … là hành của tôi … là thức của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy. Như vậy, này Ānanda , là ước vọng trong tương lai.</p>
+<p class="viet">Và này Ānanda , thế nào là không ước vọng trong tương lai? Vị ấy nghĩ: “Mong rằng như vậy sẽ là sắc của tôi trong tương lai”, và không truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là thọ của tôi trong tương lai”, và không truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là tưởng … sẽ là hành … sẽ là thức của tôi trong tương lai, “và không truy tìm sự hân hoan trong ấy. Như vậy, này Ānanda , là không ước vọng trong tương lai.</p>
+<p class="viet">Và này Ānanda , như thế nào là bị lôi cuốn trong các pháp hiện tại? Ở đây, này Ānanda , có kẻ vô văn phàm phu không đi đến các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh; không đi đến các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân; quán sắc là tự ngã, hay quán tự ngã là có sắc, hay quán sắc là trong tự ngã, hay quán tự ngã là trong sắc; hay vị ấy quán thọ là tự ngã, hay quán tự ngã là có thọ, hay quán thọ là trong tự ngã, hay quán tự ngã là trong thọ; hay vị ấy quán tưởng là trong tự ngã, hay quán tự ngã là có tưởng, hay vị ấy quán tưởng là tự ngã, hay quán tự ngã là có tưởng; hay vị ấy quán hành là tự ngã, hay vị ấy quán tự ngã là có hành, hay vị ấy quán hành là trong tự ngã, hay vị ấy quán tự ngã là trong hành; hay vị ấy quán thức là tự ngã, hay quán tự ngã là có thức, hay quán thức là trong tự ngã, hay quán tự ngã là trong thức. Như vậy, này Ānanda , là bị lôi cuốn trong các pháp hiện tại.</p>
+<p class="viet">Và này Ānanda , thế nào là không bị lôi cuốn trong các pháp hiện tại? Ở đây, này Ānanda , có vị Ða văn Thánh đệ tử đi đến các bậc Thánh, thuần thục pháp các bậc Thánh, tu tập pháp các bậc Thánh, đi đến các bậc Chân nhân, thuần thục pháp các bậc Chân nhân, tu tập pháp các bậc Chân nhân. Vị này không quán sắc là tự ngã, không quán tự ngã là có sắc, không quán sắc là trong tự ngã, không quán tự ngã trong sắc; không quán thọ … không quán tưởng … không quán hành … không quán thức là tự ngã, không quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy, này Ānanda , là không bị lôi cuốn trong các pháp hiện tại.</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng.</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển</p>
+<p class="viet">Biết vậy, nên tu tập,</p>
+<p class="viet">Hôm nay nhiệt tâm làm,</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được,</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm,</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="viet">Thế Tôn thuyết giảng như vậy. Tôn giả Ānanda hoan hỷ tín thọ lời Thế Tôn dạy.</p>
+<p class="viet">Hòa thượng Thích Minh Châu dịch Việt</p>
+<p class="viet">Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử.</p>
+<p class="viet">(Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995).</p>
+<p class="viet">15-07-2004</p>
+<p class="viet">Prepared for SuttaCentral by Blake Walsh .</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn132/pli/ms" target="_blank" rel="noopener">mn132:1.1–13-19.19</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn132/vi/minh_chau" target="_blank" rel="noopener">mn132/vi/minh_chau</a>)</span>
+</div></div>
+</details>
+
 ## Đối chiếu các tạng
 
 Bài kệ "Nhất Dạ Hiền Giả" là cái lõi chung của cả một nhóm kinh trong Trung Bộ, mỗi bản gắn với một người thuyết khác nhau:
@@ -167,7 +281,7 @@ Bài kệ "Nhất Dạ Hiền Giả" là cái lõi chung của cả một nhóm 
 
 Về Hán tạng, bản tương đương của kinh này là **[MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/)** (<span class="han">阿難說經</span>) trong Trung A-hàm — nay đã có trên trang này, với bảng đối chiếu Pāḷi–Hán đầy đủ. Khác biệt lớn nhất: bản Hán để Phật vắng mặt lúc A-nan giảng (nghe kể lại lúc hừng sáng rồi cho triệu A-nan) và sau khi ấn khả thì không lặp lại bài kệ; vế hiện tại bên Hán cũng không chuyển sang hai mươi thân kiến mà giữ nguyên công thức buông như hai thời kia. Ba bài MN131/133/134 kể trên chúng tôi **chưa đối chiếu** toàn văn.
 
-- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Tỳ khưu Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
 
 ## Tra cứu trong bài
 

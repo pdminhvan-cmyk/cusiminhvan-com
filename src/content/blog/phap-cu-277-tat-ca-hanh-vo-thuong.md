@@ -39,6 +39,17 @@ Năm trăm vị nhận đề mục thiền từ Đức Phật, vào rừng nỗ 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 277: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aniccalakkhaṇavatthu<br/>“Sabbe saṅkhārā aniccā”ti,<br/>yadā paññāya passati;<br/>Atha nibbindati dukkhe,<br/>esa maggo visuddhiyā.</p>
+<p class="viet">Tất cả hành vô thường<br/>Với Tuệ, quán thấy vậy<br/>Đau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp277/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Đây là bài đầu trong ba bài kệ song song của phẩm Đạo (277-279): vô thường, khổ, vô ngã. Cả ba giữ nguyên khung câu, chỉ đổi một chữ ở dòng đầu. Bài này là <span class="pali">sabbe saṅkhārā aniccā</span> - tất cả các hành đều vô thường.

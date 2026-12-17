@@ -99,6 +99,154 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.10 - Kinh Kokālika: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">10. KOKĀLIKASUTTAṂ</p>
+<p class="viet">10. KINH KOKĀLIKA</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍakassa ārāme.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika.</p>
+<p class="pali">Atha kho kokāliko bhikkhu yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho kokāliko bhikkhu bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi ấy, tỳ khưu Kokālika đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, tỳ khưu Kokālika đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Pāpicchā bhante sāriputtamoggallānā pāpikānaṃ icchānaṃ vasaṃ gatāti.</p>
+<p class="viet">Bạch Ngài, Sāriputta và Moggallāna có lòng tham muốn sái quấy, bị chi phối bởi lòng tham muốn sái quấy.</p>
+<p class="pali">Evaṃ vutte bhagavā kokakālikaṃ bhikkhuṃ etadavoca:</p>
+<p class="viet">Được nói như vậy, đức Thế Tôn đã nói với tỳ khưu Kokālika điều này:</p>
+<p class="pali">Mā hevaṃ kokālika mā hevaṃ kokālika, pasādehi kokālika sāriputtamoggallānesu cittaṃ, pesalā sāriputtamoggallānāti.</p>
+<p class="viet">Này Kokālika, chớ (nói) như vậy. Này Kokālika, chớ (nói) như vậy. Này Kokālika, hãy tín tâm với Sāriputta và Moggallāna. Sāriputta và Moggallāna là hiền thiện.</p>
+<p class="pali">Dutiyampi kho kokāliko bhikkhu bhagavantaṃ etadavoca:</p>
+<p class="viet">Đến lần thứ nhì, tỳ khưu Kokālika đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Kiñcāpi me bhante bhagavā saddhāyiko paccayiko, atha kho pāpicchāva sāriputtamoggallānā pāpikānaṃ icchānaṃ vasaṃ gatāti.</p>
+<p class="viet">Bạch Ngài, mặc dầu đối với con đức Thế Tôn là đáng tin tưởng và đáng tin cậy, nhưng Sāriputta và Moggallāna quả thật có lòng tham muốn sái quấy, bị chi phối bởi lòng tham muốn sái quấy.</p>
+<p class="pali">Dutiyampi kho bhagavā kokālikaṃ bhikkhuṃ etadavoca: Mā hevaṃ kokālika mā hevaṃ kokālika pasādehi kokālika sāriputtamoggallānesu cittaṃ, pesalā sāriputtamoggallānāti.</p>
+<p class="viet">Đến lần thứ nhì, đức Thế Tôn đã nói với tỳ khưu Kokālika điều này: Này Kokālika, chớ (nói) như vậy. Này Kokālika, chớ (nói) như vậy. Này Kokālika, hãy tín tâm với Sāriputta và Moggallāna. Sāriputta và Moggallāna là hiền thiện.</p>
+<p class="pali">Tatiyampi kho kokāliko bhikkhu bhagavantaṃ etadavoca:</p>
+<p class="viet">Đến lần thứ ba, tỳ khưu Kokālika đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Kiñcāpi me bhante bhagavā saddhāyiko paccayiko, atha kho pāpicchāva sāriputtamoggallānā pāpikānaṃ icchānaṃ vasaṃ gatāti.</p>
+<p class="viet">Bạch Ngài, mặc dầu đối với con đức Thế Tôn là đáng tin tưởng và đáng tin cậy, nhưng Sāriputta và Moggallāna quả thật có lòng tham muốn sái quấy, bị chi phối bởi lòng tham muốn sái quấy.</p>
+<p class="pali">Tatiyampi kho bhagavā kokālikaṃ bhikkhuṃ etadavoca: Mā hevaṃ kokālika mā hevaṃ kokālika pasādehi kokālika sāriputtamoggallānesu cittaṃ, pesalā sāriputtamoggallānāti.</p>
+<p class="viet">Đến lần thứ ba, đức Thế Tôn đã nói với tỳ khưu Kokālika điều này: Này Kokālika, chớ (nói) như vậy. Này Kokālika, chớ (nói) như vậy. Này Kokālika, hãy tín tâm với Sāriputta và Moggallāna. Sāriputta và Moggallāna là hiền thiện.</p>
+<p class="pali">Atha kho kokāliko bhikkhu uṭṭhāyāsanā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā pakkāmi. Acirapakkantassa ca kokālikassa bhikkhuno sāsapamattīhi piḷakāhi sabbo kāyo phuṭho ahosi. Sāsapamattiyo hutvā muggamattiyo ahesuṃ. Muggamattiyo hutvā kaḷāyamattiyo ahesuṃ. Kaḷāyamattiyo hutvā kolaṭṭhimattiyo ahesuṃ. Kolaṭṭhimattiyo hutvā kolamattiyo ahesuṃ. Kolamattiyo hutvā āmalakamattiyo ahesuṃ. Āmalakamattiyo hutvā beluva salāṭukamattiyo ahesuṃ. Beluvasalāṭukamattiyo hutvā billamattiyo ahesuṃ. Billamattiyo hutvā pabhijjiṃsu, pubbañca lohitañca pagghariṃsu.</p>
+<p class="viet">Khi ấy, tỳ khưu Kokālika đã từ chỗ ngồi đứng dậy, đảnh lễ đức Thế Tôn, hướng vai phải nhiễu quanh, rồi ra đi. Và trong khi tỳ khưu Kokālika ra đi không bao lâu, toàn thân của vị ấy đã bị lan tràn bởi những mụt nhọt kích cỡ hạt cải. Sau khi trở thành kích cỡ hạt cải, chúng trở thành kích cỡ hạt đậu xanh. Sau khi trở thành kích cỡ hạt đậu xanh, chúng trở thành kích cỡ hạt đậu lớn. Sau khi trở thành kích cỡ hạt đậu lớn, chúng trở thành kích cỡ hột táo. Sau khi trở thành kích cỡ hột táo, chúng trở thành kích cỡ trái táo. Sau khi trở thành kích cỡ trái táo, chúng trở thành kích cỡ trái āmalaka. Sau khi trở thành kích cỡ trái āmalaka, chúng trở thành kích cỡ trái beluva. Sau khi trở thành kích cỡ trái beluva, chúng trở thành kích cỡ trái billa. Sau khi trở thành kích cỡ trái billa, chúng vỡ tung, tiết ra mủ và máu.</p>
+<p class="pali">Atha kho kokāliko bhikkhu teneva ābādhena kālamakāsi, kālakato ca kho kokāliko bhikkhu padumanirayaṃ upapajji sāriputtamoggallānesu cittaṃ āghātetvā.</p>
+<p class="viet">Khi ấy, tỳ khưu Kokālika đã qua đời bởi chính bệnh ấy. Và khi bị qua đời, tỳ khưu Kokālika đã sanh vào địa ngục Paduma sau khi khởi tâm thù hằn với Sāriputta và Moggallāna.</p>
+<p class="pali">Atha kho brahmā sahampati abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhito kho brahmā sahampati bhagavantaṃ etadavoca:</p>
+<p class="viet">Sau đó, vị Phạm Thiên Sahampati, lúc đêm đã khuya, với màu sắc vượt trội đã làm cho toàn bộ Jetavana rực sáng, rồi đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi đứng ở một bên. Đứng ở một bên, Phạm Thiên Sahampati đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Kokāliko bhante bhikkhu kālakato. Kālakato ca bhante kokāliko bhikkhu padumanirayaṃ upapanno sāriputtamoggallānesu cittaṃ āghātetvāti.</p>
+<p class="viet">Bạch Ngài, tỳ khưu Kokālika đã qua đời. Và bạch Ngài, khi bị qua đời, tỳ khưu Kokālika đã sanh vào địa ngục Paduma sau khi khởi tâm thù hằn với Sāriputta và Moggallāna.</p>
+<p class="pali">Idamavoca brahmā sahampati, idaṃ vatvā bhagavantaṃ abhivādetvā padakkhiṇaṃ katvā tatthevantaradhāyi.</p>
+<p class="viet">Phạm Thiên Sahampati đã nói điều này, sau khi đã nói điều này, đã đảnh lễ đức Thế Tôn, hướng vai phải nhiễu quanh, rồi biết mất ở ngay tại chỗ ấy.</p>
+<p class="pali">Atha kho bhagavā tassā rattiyā accayena bhikkhū āmantesi:</p>
+<p class="viet">Sau đó, vào cuối đêm ấy đức Thế tôn đã bảo các vị tỳ khưu rằng:</p>
+<p class="pali">Idaṃ bhikkhave rattiṃ brahmā sahampati abhikkantāya rattiyā pe</p>
+<p class="viet">Này các tỳ khưu, đêm nay vị Phạm Thiên Sahampati, lúc đêm đã khuya, như trên</p>
+<p class="pali">Idamavoca brahmā sahampati, idaṃ vatvā maṃ abhivādetvā padakkhiṇaṃ katvā tatthevantaradhāyi.</p>
+<p class="viet">Phạm Thiên Sahampati đã nói điều này, sau khi đã nói điều này, đã đảnh lễ Ta, hướng vai phải nhiễu quanh, rồi biết mất ở ngay tại chỗ ấy.</p>
+<p class="pali">Evaṃ vutte aññataro bhikkhu bhagavantaṃ etadavoca:</p>
+<p class="viet">Được nói như vậy, một vị tỳ khưu nọ đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Kīvadīghaṃ nu kho bhante padume niraye āyuppamāṇanti?</p>
+<p class="viet">Bạch Ngài, ước lượng tuổi thọ ở địa ngục Paduma dài đến chừng nào?</p>
+<p class="pali">Dīghaṃ kho bhikkhu padume niraye āyuppamāṇaṃ, taṃ na sukaraṃ saṅkhātuṃ ettakāni vassāni iti vā ettakāni vassasatāni iti vā ettakāni vassasahassāni iti vā ettakāni vassasatasahassāni iti vāti.</p>
+<p class="viet">Này tỳ khưu, ước lượng tuổi thọ ở địa ngục Paduma quả là dài, việc ấy không phải là việc dễ làm để tính toán là chừng này năm, hay chừng này trăm năm, hay chừng này ngàn năm, hay chừng này trăm ngàn năm.</p>
+<p class="pali">Sakkā pana bhante upamaṃ kātunti.</p>
+<p class="viet">Bạch Ngài, có thể làm một ví dụ không?</p>
+<p class="pali">Sakkā bhikkhūti bhagavā avoca: Seyyathāpi bhikkhu vīsati khāriko kosalako tilavāho tato puriso vassasatassa vassasahassassa accayena ekamekaṃ tilaṃ uddhareyya khippataraṃ kho so bhikkhu vīsati khāriko kosalako tilavāho iminā upakkamena parikkhayaṃ pariyādānaṃ gaccheyya, nattheva eko abbudo nirayo, seyyathāpi bhikkhu vīsati abbudā nirayā evameko nirabbudo nirayo, seyyathāpi bhikkhu vīsati nirabbudā nirayā evameko ababo nirayo, seyyathāpi bhikkhu vīsati ababā nirayā evameko ahaho nirayo.</p>
+<p class="viet">Này tỳ khưu, có thể. Đức Thế Tôn đã nói rằng: Này tỳ khưu, cũng giống như một cỗ xe chở hạt mè ở xứ Kosala có dung tích hai mươi khārika, rồi từ cỗ xe đó vào cuối thời hạn của một trăm năm, của một ngàn năm, người ta lấy bớt ra một hạt mè, này tỳ khưu, theo cách thức này một cỗ xe chở hạt mè ở xứ Kosala có dung tích hai mươi khārika ấy đi đến sự hoàn toàn cạn kiệt, hoàn toàn hết sạch là còn nhanh hơn (số lượng tuổi thọ ở địa ngục Paduma). Không phải chỉ có một địa ngục Abbuda. Này tỳ khưu, cũng giống như hai mươi địa ngục Abbuda là một địa ngục Nirabbuda. Này tỳ khưu, cũng giống như hai mươi địa ngục Nirabbuda là một địa ngục Ababa. Này tỳ khưu, cũng giống như hai mươi địa ngục Ababa là một địa ngục Ahaha.</p>
+<p class="pali">Seyyathāpi bhikkhu vīsati ahahā nirayā evameko aṭaṭo nirayo, seyyathāpi bhikkhu vīsati aṭaṭā nirayā evameko kumudo nirayo, seyyathāpi bhikkhu vīsati kumudā nirayā evameko sogandhiko nirayo, seyyathāpi bhikkhu vīsati sogandhikā nirayā evameko uppalako nirayo, seyyathāpi bhikkhu vīsati uppalakā nirayā evameko puṇḍarīko nirayo, seyyathāpi bhikkhu vīsati puṇḍarīkā nirayā evameko padumo nirayo. Padumaṃ kho pana bhikkhu nirayaṃ kokāliko bhikkhu upapanno sāriputtamoggallānesu cittaṃ āghātetvāti.</p>
+<p class="viet">Này tỳ khưu, cũng giống như hai mươi địa ngục Ahaha là một địa ngục Aṭata. Này tỳ khưu, cũng giống như hai mươi địa ngục Aṭata là một địa ngục Kumuda. Này tỳ khưu, cũng giống như hai mươi địa ngục Kumuda là một địa ngục Sogandhika. Này tỳ khưu, cũng giống như hai mươi địa ngục Sogandhika là một địa ngục Uppalaka. Này tỳ khưu, cũng giống như hai mươi địa ngục Uppalaka là một địa ngục Puṇḍarīka. Này tỳ khưu, cũng giống như hai mươi địa ngục Puṇḍarīka là một địa ngục Paduma. Này tỳ khưu, tỳ khưu Kokālika đã sanh vào địa ngục Paduma sau khi khởi tâm thù hằn với Sāriputta và Moggallāna.</p>
+<p class="pali">Idamavoca bhagavā, idaṃ vatvā sugato athāparaṃ etadavoca satthā:</p>
+<p class="viet">Đức Thế Tôn đã nói điều này. Sau khi nói điều này, đấng Thiện Thệ, bậc Đạo Sư còn nói thêm điều này nữa:</p>
+<p class="pali">660. Purisassa hi jātassa kuṭhārī jāyate mukhe,<br/>yāya chindati attānaṃ bālo dubbhāsitaṃ bhaṇaṃ.</p>
+<p class="viet">660. Bởi vì đối với người đã được sanh ra, có lưỡi rìu được sanh ra cho người ấy, kẻ ngu tự cắt đứt bản thân với nó, trong khi nói lời nói xấu xa.</p>
+<p class="pali">661. Yo nindiyaṃ pasaṃsati taṃ vā nindati yo pasaṃsiyo,<br/>vicināti mukhena so kaliṃ kalinā tena sukhaṃ na vindati.</p>
+<p class="viet">661. Kẻ nào khen ngợi người đáng bị chê bai, hoặc chê bai người đáng được khen ngợi, kẻ ấy tích lũy lầm lỗi bởi cái miệng, do lầm lỗi ấy không tìm thấy sự an lạc.</p>
+<p class="pali">662. Appamatto ayaṃ kali yo akkhesu dhanaparājayo,<br/>sabbassāpi sahāpi attanā ayameva mahantataro kali,<br/>yo sugatesu manaṃ padosaye.</p>
+<p class="viet">662. Lầm lỗi này, việc thất thoát tài sản thậm chí toàn bộ (của cải) cùng với bản thân ở các con súc sắc, là có tầm cỡ nhỏ nhoi. Kẻ nào khởi tâm ý xấu xa dối với các bậc đã đi đến trạng thái tốt lành, chính lầm lỗi này là lớn lao hơn.</p>
+<p class="pali">663. Sataṃ sahassānaṃ nirabbudānaṃ<br/>chattiṃsati pañca ca abbudāni,<br/>yamariyagarahī nirayaṃ upeti<br/>vācaṃ manañca paṇidhāya pāpakaṃ.</p>
+<p class="viet">663. Sau khi buông xuống lời nói và ý nghĩ ác xấu, kẻ quở trách các bậc Thánh nhân đi đến địa ngục là ba triệu sáu trăm ngàn (địa ngục) Nirabbuda và năm (địa ngục) Abbuda.</p>
+<p class="pali">664. Abhūtavādī nirayaṃ upeti<br/>yo vāpi katvā na karomīti cāha,<br/>ubhopi te pecca samā bhavanti<br/>nihīnakammā manujā parattha.</p>
+<p class="viet">664. Người có lời nói không thật đi địa ngục, hoặc luôn cả người nào sau khi làm đã nói rằng: Tôi không làm; cả hai người ấy, có hành động thấp kém, sau khi chết (đọa) vào cảnh giới khác là giống như nhau.</p>
+<p class="pali">665. Yo appaduṭṭhassa narassa dussati<br/>suddhassa posassa anaṅgaṇassa,<br/>tameva bālaṃ pacceti pāpaṃ<br/>sukhumo rajo paṭivātaṃva khitto.</p>
+<p class="viet">665. Kẻ nào bôi nhọ người không bị ô nhiễm, người trong sạch, không vết nhơ, điều xấu xa quay về chính kẻ ngu ấy, ví như bụi bặm li ti được tung ra ngược chiều gió.</p>
+<p class="pali">666. Yo lobhaguṇe anuyutto<br/>so vacasā paribhāsati aññe,<br/>assaddho kadariyo avadaññū<br/>maccharī pesuniyasmiṃ anuyutto.</p>
+<p class="viet">666. Kẻ nào đeo bám các bản chất của tham, kẻ ấy chê bai những người khác bàng lời nói, là kẻ không có niềm tin, keo kiệt, là kẻ không biết đến lời giảng huấn, bỏn xẻn, là kẻ đeo đuổi việc nói đâm thọc.</p>
+<p class="pali">667. Mukhadugga vibhūta anariya<br/>bhūnahu pāpaka dukkatakārī,<br/>purisanta kali avajāta<br/>mā bahu bhāṇidha nerayikosi.</p>
+<p class="viet">667. Này kẻ ăn nói thô lỗ, thiếu chân thật, không thánh thiện, kẻ đồi trụy, ác độc, kẻ làm hành động xấu xa, kẻ khốn cùng, xúi quẩy, kẻ hạ căn, ngươi chớ nói nhiều ở nơi đây; ngươi là hạng người ở địa ngục.</p>
+<p class="pali">668. Rajamākirasi ahitāya<br/>sante garahasi kibbisakārī,<br/>bahūni ca duccaritāni caritvā<br/>gañchisi kho papataṃ cirarattaṃ.</p>
+<p class="viet">668. Ngươi gieo rắc bụi bặm (phiền não) vào sự bất hạnh (của chinh ngươi), ngươi quở trách những bậc đức độ, ngươi là kẻ làm điều sái quấy. Và sau khi thực hành nhiều uế hạnh, ngươi đương nhiên sẽ đi đến đọa xứ trong thời gian lâu dài.</p>
+<p class="pali">669. Na hi nassati kassaci kammaṃ<br/>iti ha taṃ labhate va suvāmī,<br/>dukkhaṃ mando paraloke<br/>attani passati kibbisakārī.</p>
+<p class="viet">669. Bởi vì nghiệp của bất cứ một ai đều không bị tiêu hoại, chủ nhân (của việc đã làm) đương nhiên gánh chịu nghiệp ấy. Kẻ ngu muội, kẻ làm điều sái quấy, nhìn thấy khổ đau ở bản thân mình vào đời sau.</p>
+<p class="pali">670. Ayosaṃkusamāhataṭṭhānaṃ<br/>tiṇhadhāraṃ ayasūlamupeti,<br/>atha tatta-ayoguḷasannibhaṃ<br/>bhojanamatthi tathā patirūpaṃ.</p>
+<p class="viet">670. Kẻ ấy đi đến cọc sắt có cạnh sắc bén, nơi chốn (có hình phạt) bị đâm xuyên bằng giáo sắt, rồi có vật thực giống như hòn sắt bị nung cháy đỏ, tương xứng (với nghiệp đã làm) như thế ấy.</p>
+<p class="pali">671. Na hi vaggu vadanti vadantā<br/>nābhijavanti na tāṇamupenti,<br/>aṅgāre santhate senti<br/>agginisamaṃ jalitaṃ pavisanti.</p>
+<p class="viet">671. Trong khi nói, đương nhiên họ (những cai ngục) không nói ngọt ngào, họ không vồn vã (tiếp đón). Chúng (những kẻ đọa địa ngục) đi đến nơi không phải là chốn nương thân. Chúng nằm ở nơi đã được lót trải than hừng, chúng đi vào đám lửa đã được bốc cháy.</p>
+<p class="pali">672. Jālena ca onahiyānā<br/>tattha hananti ayomayakūṭehi,<br/>andhaṃva timisamāyanti<br/>taṃ vitataṃ hi yathā mahikāyo.</p>
+<p class="viet">672. Và sau khi chụp xuống bằng tấm lưới (sắt), tại nơi ấy họ (những cai ngục) đánh đập (chúng) với những chiếc búa làm bằng sắt. Chúng (những kẻ đọa địa ngục) đi đến bóng tối vô cùng mờ mịt, bóng tối ấy trải rộng khắp giống như sương mù.</p>
+<p class="pali">673. Atha lohamayaṃ pana kumbhiṃ<br/>agginisamaṃ jalitaṃ pavisanti,<br/>paccanti hi tāsu cirarattaṃ<br/>agginisamāsu samuppilavāso.</p>
+<p class="viet">673. Rồi chúng còn đi vào cái lu làm bằng đồng có đám lửa đã được bốc cháy. Thật vậy, chúng bị nung nấu trong những cái lu ấy một thời gian dài, trồi lên hụp xuống trong những đám lửa.</p>
+<p class="pali">674. Atha pubbalohitamisse<br/>tattha kiṃ paccati kibbisakārī,<br/>yaṃ yaṃ disataṃ adhiseti<br/>tattha kilissati samphusamāno.</p>
+<p class="viet">674. Rồi trong đám máu mủ bị trộn lẫn, kẻ làm điều sái quấy bị nung nấu ở tại nơi ấy. Bất kỳ phương hướng nào gã nương tựa vào, tại nơi ấy gã đều bị lem luốc trong khi xúc chạm (với mủ và máu).</p>
+<p class="pali">675. Puḷavāvasathe salilasmiṃ<br/>tattha kiṃ paccati kibbisakāri,<br/>gantuṃ na hi tīramapatthi<br/>sabbasamā hi samantakapallā.</p>
+<p class="viet">675. Ở trong nước, chỗ trú ngụ của các loài giòi bọ, kẻ làm điều sái quấy bị nung nấu ở tại nơi ấy. Cũng chẳng có bến bờ để đi ra, bởi vì xung quanh cái chảo nấu tất cả đều bằng phẳng.</p>
+<p class="pali">676. Asipattavanaṃ pana tiṇhaṃ<br/>taṃ pavisanti samacchidagattā,<br/>jivhaṃ baḷisena gahetvā<br/>ārajayārajayā vihananti.</p>
+<p class="viet">676. Hơn nữa, chúng (những kẻ đọa địa ngục) còn đi vào khu rừng Asipatta (Gươm Lá) sắc bén, (và) có thân thể bị băm nát. Họ (những cai ngục) nắm lấy cái lưỡi với các móc câu, kéo tới kéo lui, rồi đánh đập (chúng).</p>
+<p class="pali">677. Atha vetaraṇiṃ pana duggaṃ<br/>tiṇhadhāra khuradhāramupenti,<br/>tattha mandā papatanti<br/>pāpakarā pāpāni karitvā.</p>
+<p class="viet">677. Rồi chúng còn đi đến (dòng sông) Vetaraṇī, có cạnh sắc bén, có lưỡi dao cạo, khó lội qua. Kẻ ngu muội, kẻ làm điều ác đọa vào nơi ấy sau khi đã làm các điều ác.</p>
+<p class="pali">678. Khādanti hi tattha rudante<br/>sāmā sabalā kākolagaṇā ca,<br/>soṇā sigālā paṭigijjhā<br/>kulalā vāyasā ca vitudanti.</p>
+<p class="viet">678. Bởi vì trong khi chúng đang khóc lóc ở tại nơi ấy, những con chó màu đen, có đốm, và những bầy quạ đen gặm nhấm chúng, những con chó rừng thèm khát, những con diều hâu và những con chim quạ rỉa rói chúng.</p>
+<p class="pali">679. Kicchā vatāyaṃ idha vutti<br/>yaṃ jano passati kibbisakārī,<br/>tasmā idha jīvitasese<br/>kiccakaro siyā naro na pamajje.</p>
+<p class="viet">679. Lối hành xử này ở nơi đây quả là khó khăn, hạng người làm điều sái quấy nhìn thấy điều này. Vì thế, trong quãng đời còn lại ở thế gian này, nên là người thực hành phận sự, không nên xao lãng.</p>
+<p class="pali">680. Te gaṇitā vidūhi tilavāhā<br/>ye padume niraye upanītā,<br/>nahutāni hi koṭiyo pañca bhavanti<br/>dvādasa koṭisatāni punaññā.</p>
+<p class="viet">680. Những cỗ xe chở hạt mè so sánh với (thời gian ở) địa ngục Paduma đã được các bậc hiểu biết tính đếm là năm mươi nghìn koṭi (5 x 10.000 x 10 triệu = 500 tỷ) thêm vào một ngàn hai trăm koṭi (12 x 100 x 10 triệu = 12 tỷ) nữa.</p>
+<p class="pali">681. Yāva dukkhā nirayā idha vuttā<br/>tatthāpi tāva ciraṃ vasitabbaṃ,<br/>tasmā sucipesalasādhuguṇesu<br/>vācaṃ manaṃ satataṃ parirakkheti.</p>
+<p class="viet">681. Các địa ngục khổ đau đến chừng nào, thậm chí còn phải sống lâu ở nơi ấy đến chừng ấy, đã được nói đến ở đây; vì thế, nên thận trọng giữ gìn lời nói và ý nghĩ đối với những bậc có đức hạnh trong sạch, hiền thiện, và tốt lành.</p>
+<p class="pali">Kokālikasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Kokālika.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#10" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.10) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.10 Kokālikasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho kokāliko bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho kokāliko bhikkhu bhagavantaṁ etadavoca: “pāpicchā, bhante, sāriputtamoggallānā, pāpikānaṁ icchānaṁ vasaṁ gatā”ti.</p>
+<p class="pali">Evaṁ vutte, bhagavā kokālikaṁ bhikkhuṁ etadavoca: “mā hevaṁ, kokālika, mā hevaṁ, kokālika. Pasādehi, kokālika, sāriputtamoggallānesu cittaṁ. Pesalā sāriputtamoggallānā”ti.</p>
+<p class="pali">Dutiyampi kho …pe… tatiyampi kho kokāliko bhikkhu bhagavantaṁ etadavoca: “kiñcāpi me, bhante, bhagavā saddhāyiko paccayiko, atha kho pāpicchāva sāriputtamoggallānā, pāpikānaṁ icchānaṁ vasaṁ gatā”ti. Tatiyampi kho bhagavā kokālikaṁ bhikkhuṁ etadavoca: “mā hevaṁ, kokālika, mā hevaṁ, kokālika. Pasādehi, kokālika, sāriputtamoggallānesu cittaṁ. Pesalā sāriputtamoggallānā”ti.</p>
+<p class="pali">Atha kho kokāliko bhikkhu uṭṭhāyāsanā bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā pakkāmi. Acirappakkantassa ca kokālikassa bhikkhuno sāsapamattīhi piḷakāhi sabbo kāyo phuṭo ahosi; sāsapamattiyo hutvā muggamattiyo ahesuṁ; muggamattiyo hutvā kaḷāyamattiyo ahesuṁ; kaḷāyamattiyo hutvā kolaṭṭhimattiyo ahesuṁ; kolaṭṭhimattiyo hutvā kolamattiyo ahesuṁ; kolamattiyo hutvā āmalakamattiyo ahesuṁ; āmalakamattiyo hutvā beḷuvasalāṭukamattiyo ahesuṁ; beḷuvasalāṭukamattiyo hutvā billamattiyo ahesuṁ; billamattiyo hutvā pabhijjiṁsu; pubbañca lohitañca pagghariṁsu. Atha kho kokāliko bhikkhu tenevābādhena kālamakāsi. Kālaṅkato ca kokāliko bhikkhu padumaṁ nirayaṁ upapajji sāriputtamoggallānesu cittaṁ āghātetvā.</p>
+<p class="pali">Atha kho brahmā sahampati abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho brahmā sahampati bhagavantaṁ etadavoca: “kokāliko, bhante, bhikkhu kālaṅkato; kālaṅkato ca, bhante, kokāliko bhikkhu padumaṁ nirayaṁ upapanno sāriputtamoggallānesu cittaṁ āghātetvā”ti. Idamavoca brahmā sahampati; idaṁ vatvā bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyi.</p>
+<p class="pali">Atha kho bhagavā tassā rattiyā accayena bhikkhū āmantesi: “imaṁ, bhikkhave, rattiṁ brahmā sahampati abhikkantāya rattiyā …pe… idamavoca, bhikkhave, brahmā sahampati, idaṁ vatvā maṁ padakkhiṇaṁ katvā tatthevantaradhāyī”ti.</p>
+<p class="pali">Evaṁ vutte, aññataro bhikkhu bhagavantaṁ etadavoca: “kīvadīghaṁ nu kho, bhante, padume niraye āyuppamāṇan”ti? “Dīghaṁ kho, bhikkhu, padume niraye āyuppamāṇaṁ; taṁ na sukaraṁ saṅkhātuṁ ettakāni vassāni iti vā ettakāni vassasatāni iti vā ettakāni vassasahassāni iti vā ettakāni vassasatasahassāni iti vā”ti. “Sakkā pana, bhante, upamā kātun”ti? “Sakkā, bhikkhū”ti bhagavā avoca:</p>
+<p class="pali">“Seyyathāpi, bhikkhu, vīsatikhāriko kosalako tilavāho; tato puriso vassasatassa vassasatassa accayena ekamekaṁ tilaṁ uddhareyya. Khippataraṁ kho so bhikkhu vīsatikhāriko kosalako tilavāho iminā upakkamena parikkhayaṁ pariyādānaṁ gaccheyya, na tveva eko abbudo nirayo. Seyyathāpi, bhikkhu, vīsati abbudā nirayā evameko nirabbudo nirayo. Seyyathāpi, bhikkhu, vīsati nirabbudā nirayā evameko ababo nirayo. Seyyathāpi, bhikkhu, vīsati ababā nirayā evameko aṭaṭo nirayo. Seyyathāpi, bhikkhu, vīsati aṭaṭā nirayā evameko ahaho nirayo. Seyyathāpi, bhikkhu, vīsati ahahā nirayā evameko kumudo nirayo. Seyyathāpi, bhikkhu, vīsati kumudā nirayā evameko sogandhiko nirayo. Seyyathāpi, bhikkhu, vīsati sogandhikā nirayā evameko uppalako nirayo. Seyyathāpi, bhikkhu, vīsati uppalakā nirayā evameko puṇḍarīko nirayo. Seyyathāpi, bhikkhu, vīsati puṇḍarīkā nirayā evameko padumo nirayo. Padumaṁ kho pana bhikkhu nirayaṁ kokāliko bhikkhu upapanno sāriputtamoggallānesu cittaṁ āghātetvā”ti. Idamavoca bhagavā. Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:</p>
+<p class="pali">“Purisassa hi jātassa, kuṭhārī jāyate mukhe; Yāya chindati attānaṁ, bālo dubbhāsitaṁ bhaṇaṁ.</p>
+<p class="pali">Yo nindiyaṁ pasaṁsati, Taṁ vā nindati yo pasaṁsiyo; Vicināti mukhena so kaliṁ, Kalinā tena sukhaṁ na vindati.</p>
+<p class="pali">Appamatto ayaṁ kali, Yo akkhesu dhanaparājayo; Sabbassāpi sahāpi attanā, Ayameva mahattaro kali; Yo sugatesu manaṁ padosaye.</p>
+<p class="pali">Sataṁ sahassānaṁ nirabbudānaṁ, Chattiṁsati pañca ca abbudāni; Yamariyagarahī nirayaṁ upeti, Vācaṁ manañca paṇidhāya pāpakaṁ.</p>
+<p class="pali">Abhūtavādī nirayaṁ upeti, Yo vāpi katvā na karomicāha; Ubhopi te pecca samā bhavanti, Nihīnakammā manujā parattha.</p>
+<p class="pali">Yo appaduṭṭhassa narassa dussati, Suddhassa posassa anaṅgaṇassa; Tameva bālaṁ pacceti pāpaṁ, Sukhumo rajo paṭivātaṁva khitto.</p>
+<p class="pali">Yo lobhaguṇe anuyutto, So vacasā paribhāsati aññe; Asaddho kadariyo avadaññū, Macchari pesuṇiyaṁ anuyutto.</p>
+<p class="pali">Mukhadugga vibhūta anariya, Bhūnahu pāpaka dukkaṭakāri; Purisanta kalī avajāta, Mā bahubhāṇidha nerayikosi.</p>
+<p class="pali">Rajamākirasī ahitāya, Sante garahasi kibbisakārī; Bahūni duccaritāni caritvā, Gacchasi kho papataṁ cirarattaṁ.</p>
+<p class="pali">Na hi nassati kassaci kammaṁ, Eti hataṁ labhateva suvāmi; Dukkhaṁ mando paraloke, Attani passati kibbisakārī.</p>
+<p class="pali">Ayosaṅkusamāhataṭṭhānaṁ, Tiṇhadhāramayasūlamupeti; Atha tattaayoguḷasannibhaṁ, Bhojanamatthi tathā patirūpaṁ.</p>
+<p class="pali">Na hi vaggu vadanti vadantā, Nābhijavanti na tāṇamupenti; Aṅgāre santhate sayanti, Ginisampajjalitaṁ pavisanti.</p>
+<p class="pali">Jālena ca onahiyāna, Tattha hananti ayomayakuṭebhi; Andhaṁva timisamāyanti, Taṁ vitatañhi yathā mahikāyo.</p>
+<p class="pali">Atha lohamayaṁ pana kumbhiṁ, Ginisampajjalitaṁ pavisanti; Paccanti hi tāsu cirarattaṁ, Agginisamāsu samuppilavāte.</p>
+<p class="pali">Atha pubbalohitamisse, Tattha kiṁ paccati kibbisakārī; Yaṁ yaṁ disakaṁ adhiseti, Tattha kilissati samphusamāno.</p>
+<p class="pali">Puḷavāvasathe salilasmiṁ, Tattha kiṁ paccati kibbisakārī; Gantuṁ na hi tīramapatthi, Sabbasamā hi samantakapallā.</p>
+<p class="pali">Asipattavanaṁ pana tiṇhaṁ, Taṁ pavisanti samucchidagattā; Jivhaṁ balisena gahetvā, Ārajayārajayā vihananti.</p>
+<p class="pali">Atha vetaraṇiṁ pana duggaṁ, Tiṇhadhārakhuradhāramupenti; Tattha mandā papatanti, Pāpakarā pāpāni karitvā.</p>
+<p class="pali">Khādanti hi tattha rudante, Sāmā sabalā kākolagaṇā ca; Soṇā siṅgālā paṭigiddhā, Kulalā vāyasā ca vitudanti.</p>
+<p class="pali">Kicchā vatayaṁ idha vutti, Yaṁ jano phusati kibbisakārī; Tasmā idha jīvitasese, Kiccakaro siyā naro na cappamajje.</p>
+<p class="pali">Te gaṇitā vidūhi tilavāhā, Ye padume niraye upanītā; Nahutāni hi koṭiyo pañca bhavanti, Dvādasa koṭisatāni punaññā.</p>
+<p class="pali">Yāva dukhā nirayā idha vuttā, Tatthapi tāva ciraṁ vasitabbaṁ; Tasmā sucipesalasādhuguṇesu, Vācaṁ manaṁ satataṁ parirakkhe”ti. Kokālikasuttaṁ dasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.10/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.10</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Ba lần can ngăn (văn xuôi).** Đức Phật nói: "Này Kokālika, chớ (nói) như vậy." Kokālika vẫn lặp lại lần thứ hai, thứ ba.

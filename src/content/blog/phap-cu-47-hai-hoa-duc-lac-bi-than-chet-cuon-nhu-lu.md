@@ -47,6 +47,17 @@ Tàn sát xong, đoàn quân kéo về, đến đêm thì dừng nghỉ, cắm t
 
 <p class="kinh-note">Bản Hán 法句經 trong phẩm Hoa Hương không dịch sát từng hình ảnh của câu Pāḷi (hái hoa · làng đang ngủ · lũ lớn), mà cô đọng lại cùng một ý vô thường: <em>"Thân bệnh thì héo như hoa rụng; cái chết ập tới như dòng nước xiết."</em> Hình ảnh cốt lõi — <strong>cái chết đến bất ngờ như nước lũ</strong> — vẫn trùng với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 47: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Viṭaṭūbhavatthu<br/>Pupphāni heva pacinantaṁ,<br/>byāsattamanasaṁ naraṁ;<br/>Suttaṁ gāmaṁ mahoghova,<br/>maccu ādāya gacchati.</p>
+<p class="viet">Người nhặt các loại hoa,<br/>Ý đắm say, tham nhiễm,<br/>Bị thần chết mang đi,<br/>Như lụt trôi làng ngủ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp47/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ dựng lên hai hình ảnh áp vào nhau. Một bên là người đang **hái hoa** — <span class="pali">pupphāni pacinantaṁ</span> — tâm **dính mắc, say đắm** (<span class="pali">byāsattamanasaṁ</span>) vào thứ mình đang nhặt. "Hoa" ở đây là ẩn dụ cho các dục lạc: cái đẹp, cái vui, những thứ đáng thèm của giác quan, nhặt mãi không thấy đủ. Bên kia là **cơn lũ lớn** (<span class="pali">mahogha</span>) tràn vào một **ngôi làng đang ngủ** (<span class="pali">suttaṁ gāmaṁ</span>) và cuốn phăng tất cả. Thần chết (<span class="pali">maccu</span>) đến với con người y như vậy: không báo trước, không đợi người ta hái xong, không chừa ai đang dở tay.

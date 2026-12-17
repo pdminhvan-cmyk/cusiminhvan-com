@@ -49,6 +49,17 @@ Thấy lạ, trưởng giả bạch Phật rằng hôm nay con mình khác hẳn
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng vế như Pāḷi (bá chủ cõi đất · sinh thiên · thống lãnh muôn cõi) mà diễn cùng một ý bằng hình ảnh khác: <em>"châu báu chất cao đến tận trời, đầy cả thế gian cũng không bằng thấy được dấu đạo."</em> Hai bản khác câu chữ, một ý: cái được của Thánh quả vượt trên mọi giá trị thế gian.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 178: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Anāthapiṇḍikaputtakālavatthu<br/>Pathabyā ekarajjena,<br/>saggassa gamanena vā;<br/>Sabbalokādhipaccena,<br/>sotāpattiphalaṁ varaṁ.<br/>Lokavaggo terasamo.</p>
+<p class="viet">Hơn thống lãnh cõi đất,<br/>Hơn được sanh cõi trời,<br/>Hơn chủ trì vũ trụ,<br/>Quả Dự Lưu tối thắng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp178/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 178 đặt lên bàn cân hai thứ tưởng không cùng loại: một bên là những đỉnh cao nhất của phước thế gian — làm vua một cõi đất (<span class="pali">pathabyā ekarajja</span>), được sinh lên thiên giới (<span class="pali">saggassa gamana</span>), thống lãnh toàn thể muôn cõi (<span class="pali">sabbalokādhipacca</span>); một bên là <span class="pali">sotāpattiphala</span> — **quả Dự lưu**, bước chân đầu tiên vào dòng Thánh. Và Đức Phật nói vế sau *tối thắng* (<span class="pali">varaṁ</span>): quý hơn tất cả.

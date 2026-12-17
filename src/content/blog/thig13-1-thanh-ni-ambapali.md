@@ -1,5 +1,18 @@
 ---
-title: "Thig 13.1 - Kệ Thánh Ni Ambapālī (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+Mỗi kệ của Thánh ni Ambapālī đặt hai thời điểm cạnh nhau: vẻ đẹp "trước đây" và sự tàn phai "bởi tuổi già", rồi khép bằng câu "lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác". Phần nguyên văn ở đầu bài trích vài kệ; dưới đây dẫn giải các kệ còn lại theo thứ tự.
+
+**Kệ 2–4: mái tóc.** Mái đầu từng "đầy những bông hoa, được tỏa hương tựa như cái hộp thơm", nay có mùi như lông chó. Tóc từng như khu rừng khéo trồng, được chải bằng lược và kim găm, nay lơ thơ; từng điểm vàng, tết bím xinh, nay thành đầu sói.
+
+**Kệ 5, 7–8: lông mày, mũi, tai.** Cặp lông mày như nét vẽ của người thợ, nay "bị giăng ngang với những nếp nhăn". Lỗ mũi như đỉnh chóp thanh tú, nay như bị quắt lại. Hai dái tai như vòng xuyến khéo gia công, nay cũng chảy xệ, nhăn nheo.
+
+**Kệ 11–14: cổ, tay, ngực.** Cổ "tựa như vỏ sò (có ba ngấn) mềm mại", hai cánh tay tròn như thanh gài cửa, bàn tay đeo nhẫn vàng thanh nhã: tất cả đều bị tuổi già làm cho khác đi. Bộ ngực từng đầy đặn, dựng đứng, nay thõng xuống như túi nước rỗng.
+
+**Kệ 15–18: thân, đùi, chân.** Thân thể từng như lát vàng đánh bóng, nay phủ đầy nếp nhăn. Đùi như vòi voi, ống chân đeo kiềng vàng, bàn chân như phủ bông gòn: tuổi già làm tất cả khô héo, nứt nẻ. Chuỗi kệ dẫn đến kết luận của bài: thân này là nơi trú của nhiều khổ, và lời Đức Phật về vô thường là không sai khác.
+ "Thig 13.1 - Kệ Thánh Ni Ambapālī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.1 - Thánh ni Ambapālī: thân xác và tuổi già"
 description: "Thig 13.1, Nhóm Hai Mươi: Thánh ni Ambapālī đối chiếu từng nét đẹp xưa với dấu tuổi già, mỗi kệ kết bằng câu lời bậc Tuyên Thuyết Sự Thật là không sai khác."
 pubDate: 2026-12-02T14:10:00-06:00
@@ -77,6 +90,56 @@ Dưới đây trích kệ 1, 6, 9, 10 và 19; toàn văn xem ở link nguồn.
 <p class="viet">Thân xác này đã trở nên như thế này, già cỗi, nơi chứa đựng nhiều khổ đau, ngôi nhà cũ kỹ bị rơi xuống các lớp vữa hồ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 13.1 - Kệ Thánh Ni Ambapālī: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Kāḷakā bhamaravaṇṇasādisā,<br/>Vellitaggā mama muddhajā ahuṁ;<br/>Te jarāya sāṇavākasādisā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Vāsitova surabhī karaṇḍako,<br/>Pupphapūra mama uttamaṅgajo;<br/>Taṁ jarāyatha salomagandhikaṁ,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Kānanaṁva sahitaṁ suropitaṁ,<br/>Kocchasūcivicitaggasobhitaṁ;<br/>Taṁ jarāya viralaṁ tahiṁ tahiṁ,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Kaṇhakhandhakasuvaṇṇamaṇḍitaṁ,<br/>Sobhate suveṇīhilaṅkataṁ;<br/>Taṁ jarāya khalitaṁ siraṁ kataṁ,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Cittakārasukatāva lekhikā,<br/>Sobhare su bhamukā pure mama;<br/>Tā jarāya valibhippalambitā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Bhassarā surucirā yathā maṇī,<br/>Nettahesumabhinīlamāyatā;<br/>Te jarāyabhihatā na sobhare,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Saṇhatuṅgasadisī ca nāsikā,<br/>Sobhate su abhiyobbanaṁ pati;<br/>Sā jarāya upakūlitā viya,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Kaṅkaṇaṁva sukataṁ suniṭṭhitaṁ,<br/>Sobhare su mama kaṇṇapāḷiyo;<br/>Tā jarāya valibhippalambitā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Pattalīmakulavaṇṇasādisā,<br/>Sobhare su dantā pure mama;<br/>Te jarāya khaṇḍitā cāsitā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Kānanamhi vanasaṇḍacārinī,<br/>Kokilāva madhuraṁ nikūjihaṁ;<br/>Taṁ jarāya khalitaṁ tahiṁ tahiṁ,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Saṇhakamburiva suppamajjitā,<br/>Sobhate su gīvā pure mama;<br/>Sā jarāya bhaggā vināmitā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Vaṭṭapalighasadisopamā ubho,<br/>Sobhare su bāhā pure mama;<br/>Tā jarāya yatha pāṭalibbalitā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Saṇhamuddikasuvaṇṇamaṇḍitā,<br/>Sobhare su hatthā pure mama;<br/>Te jarāya yathā mūlamūlikā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Pīnavaṭṭasahituggatā ubho,<br/>Sobhare su thanakā pure mama;<br/>Thevikīva lambanti nodakā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Kañcanassa phalakaṁva sammaṭṭhaṁ,<br/>Sobhate su kāyo pure mama;<br/>So valīhi sukhumāhi otato,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Nāgabhogasadisopamā ubho,<br/>Sobhare su ūrū pure mama;<br/>Te jarāya yathā veḷunāḷiyo,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Saṇhanūpurasuvaṇṇamaṇḍitā,<br/>Sobhare su jaṅghā pure mama;<br/>Tā jarāya tiladaṇḍakāriva,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Tūlapuṇṇasadisopamā ubho,<br/>Sobhare su pādā pure mama;<br/>Te jarāya phuṭitā valīmatā,<br/>Saccavādivacanaṁ anaññathā.</p>
+<p class="pali">Ediso ahu ayaṁ samussayo,<br/>Jajjaro bahudukkhānamālayo;<br/>Sopalepapatito jarāgharo,<br/>Saccavādivacanaṁ anaññathā”.</p>
+<p class="pali">… Ambapālī therī ….</p>
+<p class="viet">“Các sợi tóc của tôi đã là màu đen giống như màu của loài ong, có đầu ngọn bị xoắn lại. Bởi tuổi già, chúng trở thành tương tự như những thớ sợi của vỏ cây gai; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Cái đầu của tôi, đầy những bông hoa, được tỏa hương tựa như cái hộp thơm. Bởi tuổi già, nó trở nên có mùi tương tự như lông của loài chó; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Tựa như khu rừng rậm khéo được trồng trọt, (đầu tóc) được trông tuyệt đẹp với những đầu ngọn tóc được tách rời ra nhờ vào lược và kim găm. Bởi tuổi già, nó trở nên lơ thơ chỗ này chỗ nọ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Được điểm tô với vàng ở chùm tóc đen, được trang điểm với những bím tóc xinh, (đầu tóc) trông tuyệt đẹp. Bởi tuổi già, nó bị làm trở thành cái đầu bị sói; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Tựa như đường nét được khéo tạo ra bởi người thợ vẽ, cặp lông mày xinh của tôi trước đây trông tuyệt đẹp. Bởi tuổi già, chúng bị giăng ngang với những nếp nhăn; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Đôi mắt dài, có màu đen tuyền, đã là rực rỡ, vô cùng xinh xắn giống như ngọc ma-ni. Bởi tuổi già, chúng bị tàn phá, không còn tuyệt đẹp; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Và lỗ mũi tựa như đỉnh chóp thanh tú, trông tuyệt đẹp vào thời điểm còn rất trẻ. Bởi tuổi già, nó tựa như bị quắt lại; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Hai dái tai của tôi trông tuyệt đẹp, tựa như vòng xuyến khéo được gia công, khéo được hoàn thành. Bởi tuổi già, chúng bị giăng ngang với những nếp nhăn; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Những cái răng xinh xắn của tôi trước đây trông tuyệt đẹp, tựa như nụ hoa chuối. Bởi tuổi già, chúng bị sứt mẻ và ngả màu vàng; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Tôi đã thỏ thẻ giọng ngọt ngào tựa như con chim cu cu có sự di chuyển ở trong khu rừng lớn và rừng thưa. Bởi tuổi già, giọng ấy đã bị ngập ngừng chỗ này chỗ nọ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Cái cổ xinh của tôi trông vô cùng xinh đẹp, tựa như vỏ sò (có ba ngấn) mềm mại, khéo được chùi bóng. Bởi tuổi già, nó trở nên bị đứt đoạn và võng xuống; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Hai cánh tay xinh của tôi trông vô cùng xinh đẹp, cả hai giống y như thanh gài cửa tròn trịa. Bởi tuổi già, chúng trở thành giống như (những cành) cây hoa kèn bị khô héo; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Hai bàn tay xinh của tôi trước đây trông tuyệt đẹp, được tô điểm với chiếc nhẫn thanh nhã làm bằng vàng. Bởi tuổi già, chúng trở thành giống như rễ củ (cà rốt); lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Bộ ngực nhỏ xinh của tôi trước đây trông tuyệt đẹp, cả hai đều đầy đặn, tròn trịa, liền nhau, dựng đứng. Bởi tuổi già, chúng trở thành lủng lẳng giống như hai túi da hết nước; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Thân thể xinh của tôi trước đây trông tuyệt đẹp, tựa như lát vàng khéo được đánh bóng. Bởi tuổi già, nó bị tràn lan với các nếp nhăn li ti; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Cặp đùi xinh của tôi trước đây trông tuyệt đẹp, cả hai tương tự như cái vòi của loài voi. Bởi tuổi già, chúng trở thành giống như các ống tre; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Hai ống chân xinh của tôi trước đây trông tuyệt đẹp, được điểm tô với các vòng kiềng thanh nhã làm bằng vàng. Bởi tuổi già, chúng trở thành tựa như các cọng thân của cây mè; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Hai bàn chân xinh của tôi trước đây trông tuyệt đẹp, cả hai tương tự như được phủ đầy bông gòn. Bởi tuổi già, chúng bị nứt nẻ, có nếp nhăn; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.</p>
+<p class="viet">Thân xác này đã trở nên như thế này, già cỗi, nơi chứa đựng nhiều khổ đau, ngôi nhà cũ kỹ bị rơi xuống các lớp vữa hồ; lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác.”</p>
+<p class="viet">Trưởng lão ni Ambapālī đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Ambapālī.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig13.1/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig13.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

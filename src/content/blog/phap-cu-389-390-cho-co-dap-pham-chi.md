@@ -43,6 +43,18 @@ Các tỳ-kheo bất bình vì Tôn giả lại đến thọ thực tại nhà n
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 389–390: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Na brāhmaṇassa pahareyya,<br/>nāssa muñcetha brāhmaṇo;<br/>Dhī brāhmaṇassa hantāraṁ,<br/>tato dhī yassa muñcati.</p>
+<p class="pali">Na brāhmaṇassetadakiñci seyyo,<br/>Yadā nisedho manaso piyehi;<br/>Yato yato hiṁsamano nivattati,<br/>Tato tato sammatimeva dukkhaṁ.</p>
+<p class="viet">Chớ có đập Phạm chí!<br/>Phạm chí chớ đập lại!<br/>Xấu thay đập Phạm chí<br/>Đập trả lại xấu hơn!<br/><br/>Đối vị Bà-la-môn,<br/>Đây không lợi ích nhỏ.<br/>Khi ý không ái luyến,<br/>Tâm hại được chận đứng,<br/>Chỉ khi ấy khổ diệt,</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp389/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ nhìn một cú đánh từ cả hai phía. Bài 389 nói với người đánh và người bị đánh cùng một lúc: chớ đánh bậc Phạm chí (<span class="pali">na brāhmaṇassa pahareyya</span>), và bậc Phạm chí cũng chớ trút giận lại (<span class="pali">nāssa muñcetha</span>). Đánh người hiền đã là xấu, mà đánh trả còn xấu hơn.

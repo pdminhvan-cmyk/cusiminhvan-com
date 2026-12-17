@@ -50,6 +50,17 @@ Lễ cúng dường xong, vị thí chủ bạch Phật, xin hồi hướng qu�
 
 <p class="kinh-note">Bản Pāḷi Mahāsaṅgīti (SuttaCentral) chép vế hai là <em>na mandaṁ āgamissati</em>; một số bản khác và truyền thống chú giải Việt đọc là <em>na mantaṁ āgamissati</em> ("nó sẽ chẳng đến với ta"). Nghĩa chung không đổi: chớ nghĩ điều lành nhỏ sẽ không đem lại quả gì cho mình.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 122: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Biḷālapādakaseṭṭhivatthu<br/>Māvamaññetha puññassa,<br/>na mandaṁ āgamissati;<br/>Udabindunipātena,<br/>udakumbhopi pūrati;<br/>Dhīro pūrati puññassa,<br/>thokaṁ thokampi ācinaṁ.</p>
+<p class="viet">Chớ chê khinh điều thiện,<br/>Cho rằng "chưa đến mình",<br/>Như nước nhỏ từng giọt,<br/>Rồi bình cũng đầy tràn.<br/>Người trí chứa đầy thiện,<br/>Do chất chứa dần dần.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp122/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 122 là cặp song sinh "ngược sáng" của kệ 121 ngay trước nó. Kệ 121 cảnh báo về điều ác: đừng coi thường cái ác nhỏ, vì "giọt nước nhỏ mãi cũng đầy chum", kẻ ngu cứ góp từng chút ác mà thành đầy. Kệ 122 lật sang mặt kia của cùng một định luật: điều **lành** nhỏ cũng vậy — đừng khinh, đừng gạt đi với ý nghĩ "chút xíu thế này thì phước đâu mà đến mình". Hình ảnh trung tâm là chiếc <span class="pali">udakumbha</span> (chum, bình nước) hứng từng <span class="pali">udabindu</span> (giọt nước): không giọt nào "đáng kể", nhưng đủ nhiều giọt thì bình đầy.

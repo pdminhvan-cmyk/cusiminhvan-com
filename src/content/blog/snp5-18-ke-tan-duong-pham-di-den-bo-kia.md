@@ -58,6 +58,50 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.18/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.18 - Kệ Tán Dương Phẩm Đi Đến Bờ Kia: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">16. PIṄGIYASUTTAṂ</p>
+<p class="viet">16. KINH PIṄGIYA</p>
+<p class="pali">Piṅgiyasuttaṃ soḷasamaṃ.</p>
+<p class="viet">Kinh Piṅgiya là thứ mười sáu.</p>
+<p class="pali">Idamavoca bhagavā magadhesu viharanto pāsāṇake cetiye paricārikasoḷasānaṃ brāhmaṇānaṃ ajjhiṭṭho puṭṭho puṭṭho pañhe vyākāsi, ekamekassa cepi pañhassa atthamaññāya dhammamaññāya dhammānudhammaṃ paṭipajjeyya gaccheyyeva jarāmaraṇassa pāraṃ pāraṅgamanīyā ime dhammāti. Tasmā imassa dhammapariyāyassa pārāyananteva adhivacanaṃ:</p>
+<p class="viet">Đức Thế Tôn đã nói điều này trong lúc cư ngụ ở xứ sở Magadha tại bảo điện Pāsāṇaka. Được yêu cầu bởi mười sáu vị Bà-la-môn tùy tùng (của Bà-la-môn Bāvarī), Ngài đã giải thích các câu hỏi mỗi khi được hỏi. Nếu sau khi hiểu thông ý nghĩa của từng câu hỏi một, sau khi hiểu thông Giáo Pháp, thì có thể thực hành đúng pháp và thuận pháp, và còn có thể đi đến bờ kia của sự già và sự chết. Các pháp này là sẽ đi đến bờ kia, vì thế, tên gọi của bài giảng pháp này là Đi Đến Bờ Kia.</p>
+<p class="pali">1129. Ajito tissa metteyyo puṇṇako atha mettagū,<br/>dhotako upasīvo ca nando ca atha hemako.</p>
+<p class="viet">1129. Ajita, Tissametteyya, Puṇṇaka, rồi Mettagū, Dhotaka, và Upasīva, Nanda, rồi Hemaka.</p>
+<p class="pali">1130. Todeyyakappā dubhayo jatukaṇṇī ca paṇḍito,<br/>bhadrāvudho udayo ca posālo cāpi brāhmaṇo,<br/>mogharājā ca medhāvī piṅgiyo ca mahā isi.</p>
+<p class="viet">1130. Hai vị Todeyya, và Kappa, và vị sáng suốt Jatukaṇṇī, Bhadrāvudha, và Udaya, luôn cả Bà-la-môn Posāla, vị thông minh Mogharājā, và vị đại ẩn sĩ Piṅgiya.</p>
+<p class="pali">1131. Ete buddhaṃ upāgacchuṃ sampannacaraṇaṃ isiṃ,<br/>pucchantā nipuṇe pañhe buddhaseṭṭhaṃ upāgamuṃ.</p>
+<p class="viet">1131. Những vị này đã đi đến gặp đức Phật, bậc ẩn sĩ có đức hạnh đầy đủ. Trong khi hỏi các câu hỏi vi tế, họ đã đến gần đức Phật tối thượng.</p>
+<p class="pali">1132. Tesaṃ buddho vyākāsi pañhe puṭṭho yathātathaṃ,<br/>pañhānaṃ veyyākaraṇena tosesi brāhmaṇe muni.</p>
+<p class="viet">1132. Được hỏi những câu hỏi, đức Phật đã giải thích cho các vị ấy đúng theo bản thể (câu hỏi). Với việc giải thích các câu hỏi, bậc Hiền Trí đã làm hài lòng các vị Bà-la-môn.</p>
+<p class="pali">1133. Te tositā cakkhumatā buddhenādiccabandhunā,<br/>brahmacariyamacariṃsu varapaññassa santike.</p>
+<p class="viet">1133. Được hài lòng với đức Phật, bậc Hữu Nhãn, thân quyến của mặt trời, các vị ấy đã thực hành Phạm hạnh ở sự hiện diện của bậc có tuệ cao quý.</p>
+<p class="pali">1134. Ekamekassa pañhassa yathā buddhena desitaṃ,<br/>tathā yo paṭipajjeyya gacche pāraṃ apārato.</p>
+<p class="viet">1134. Theo như điều đã được thuyết giảng bởi đức Phật đối với từng câu hỏi một, người nào thực hành theo như thế có thể từ bờ bên này đi đến bờ kia.</p>
+<p class="pali">1135. Apārā pāraṃ gaccheyya bhāvento maggamuttamaṃ,<br/>maggo so pāraṃ gamanāya tasmā parāyanaṃ iti.</p>
+<p class="viet">1135. Người tu tập đạo lộ tối thượng có thể từ bờ bên này đi đến bờ kia. Đạo lộ ấy đưa đến việc đi đến bờ kia, vì thế gọi là Đi Đến Bờ Kia.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.18) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.18 Pārāyanatthutigāthā</p>
+<p class="pali">Idamavoca bhagavā magadhesu viharanto pāsāṇake cetiye, paricārakasoḷasānaṁ brāhmaṇānaṁ ajjhiṭṭho puṭṭho puṭṭho pañhaṁ byākāsi. Ekamekassa cepi pañhassa atthamaññāya dhammamaññāya dhammānudhammaṁ paṭipajjeyya, gaccheyyeva jarāmaraṇassa pāraṁ. Pāraṅgamanīyā ime dhammāti, tasmā imassa dhammapariyāyassa pārāyananteva adhivacanaṁ.</p>
+<p class="pali">Ajito tissametteyyo, puṇṇako atha mettagū; Dhotako upasīvo ca, nando ca atha hemako.</p>
+<p class="pali">Todeyya-kappā dubhayo, jatukaṇṇī ca paṇḍito; Bhadrāvudho udayo ca, posālo cāpi brāhmaṇo; Mogharājā ca medhāvī, piṅgiyo ca mahāisi.</p>
+<p class="pali">Ete buddhaṁ upāgacchuṁ, sampannacaraṇaṁ isiṁ; Pucchantā nipuṇe pañhe, buddhaseṭṭhaṁ upāgamuṁ.</p>
+<p class="pali">Tesaṁ buddho pabyākāsi, pañhe puṭṭho yathātathaṁ; Pañhānaṁ veyyākaraṇena, tosesi brāhmaṇe muni.</p>
+<p class="pali">Te tositā cakkhumatā, buddhenādiccabandhunā; Brahmacariyamacariṁsu, varapaññassa santike.</p>
+<p class="pali">Ekamekassa pañhassa, yathā buddhena desitaṁ; Tathā yo paṭipajjeyya, gacche pāraṁ apārato.</p>
+<p class="pali">Apārā pāraṁ gaccheyya, bhāvento maggamuttamaṁ; Maggo so pāraṁ gamanāya, tasmā pārāyanaṁ iti.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.18/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.18</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Văn xuôi kết phẩm.** Đức Thế Tôn giảng tại bảo điện Pāsāṇaka; nếu hiểu thông ý nghĩa và Giáo Pháp của từng câu hỏi "thì có thể thực hành đúng pháp và thuận pháp, và còn có thể đi đến bờ kia của sự già và sự chết".

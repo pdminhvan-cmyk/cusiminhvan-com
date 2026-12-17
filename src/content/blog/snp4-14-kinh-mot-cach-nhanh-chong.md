@@ -71,6 +71,86 @@ Kinh không có văn xuôi; gồm kệ 919-938 theo TTPV (số SuttaCentral 915-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#14" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.14 - Kinh Một Cách Nhanh Chóng: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">14. TUVAṬAKASUTTAṂ</p>
+<p class="viet">14. KINH MỘT CÁCH NHANH CHÓNG</p>
+<p class="pali">919. Pucchāmi taṃ ādiccabandhuṃ<br/>vivekaṃ santipadañca mahesiṃ,<br/>kathaṃ disvā nibbāti bhikkhu<br/>anupādiyāno lokasmiṃ kiñci.</p>
+<p class="viet">919. Tôi hỏi ngài, đấng quyến thuộc của mặt trời,<br/>bậc đại ẩn sĩ, về sự viễn ly và vị thế an tịnh.<br/>Sau khi nhìn thấy như thế nào, vị tỳ khưu được tịch diệt,<br/>không còn chấp thủ bất cứ cái gì ở trên đời?</p>
+<p class="pali">920. Mūlaṃ papañcasaṅkhāya (iti bhagavā)<br/>mantā asmīti sabbamuparundhe,<br/>yā kāci taṇhā ajjhattaṃ<br/>tāsaṃ vinayā sadā sato sikkhe.</p>
+<p class="viet">920. (Đức Thế Tôn nói)<br/>Nên chận đứng tất cả gốc rễ của cái được gọi là vọng tưởng: Tôi là nhờ vào trí tuệ. Bất cứ những tham ái nào ở nội phần, sau khi dẹp bỏ chúng, nên học tập, luôn luôn có niệm.</p>
+<p class="pali">921. Yaṃ kiñci dhammamabhijaññā<br/>ajjhattaṃ athavāpi bahiddhā,<br/>na tena mānaṃ kubbetha<br/>na hi sā nibbuti sataṃ vuttā.</p>
+<p class="viet">921. Bất cứ pháp (đức tính tốt) nào có thể biết rõ<br/>ở nội phần (nơi bản thân) hay là ở ngoại phần (nơi người khác),<br/>không vì điều ấy mà tạo ra sự ngã mạn,<br/>bởi vì điều ấy không được các bậc thiện nhân gọi là sự tịch diệt.</p>
+<p class="pali">922. Seyyo na tena maññeyya<br/>nīceyyo atha vāpi sarikkho,<br/>phuṭṭho anekarūpehi<br/>nātumānaṃ vikappayaṃ tiṭṭhe.</p>
+<p class="viet">922. Không nên vì việc (ngã mạn) ấy mà nghĩ rằng (bản thân) là tốt hơn,<br/>kém thua, hoặc thậm chí là tương đương.<br/>Bị tác động bởi nhiều hình thức,<br/>trong khi sắp đặt về bản thân, không nên dừng lại ở điều ấy.</p>
+<p class="pali">923. Ajjhattameva upasame<br/>na aññato bhikkhu santimeseyya,<br/>ajjhattaṃ upasantassa<br/>natthi attā kuto nirattā vā.</p>
+<p class="viet">923. Nên an tịnh ngay ở nội tâm,<br/>vị tỳ khưu không nên tìm kiếm sự an tịnh từ nơi khác.<br/>Đối với vị đã được an tịnh ở nội tâm,<br/>điều được nắm bắt là không có, từ đâu có điều được buông lơi?</p>
+<p class="pali">924. Majjhe yathā samuddassa hoti<br/>ūmi no jāyatī ṭhito hoti,<br/>evaṃ ṭhito anejassa<br/>ussadaṃ bhikkhu na kareyya kuhiñci.</p>
+<p class="viet">924. Giống như ở giữa biển cả,<br/>là đứng yên, sóng biển không sanh ra,<br/>tương tự như vậy, nên trầm tĩnh, không dục vọng<br/>vị tỳ khưu không nên tạo ra (thái độ) kiêu ngạo ở bất cứ đâu.</p>
+<p class="pali">925. Akittayi vivaṭacakkhu<br/>sakkhidhammaṃ parissayavinayaṃ,<br/>paṭipadaṃ vadehi bhaddante<br/>pātimokkhaṃ athavāpi samādhiṃ.</p>
+<p class="viet">925. Bậc có mắt được mở ra đã nói về<br/>pháp thực chứng, có sự xua đi các hiểm họa.<br/>Thưa ngài đại đức, xin ngài hãy nói về đường lối thực hành,<br/>về giới giải thoát, và luôn cả định nữa.</p>
+<p class="pali">926. Cakkhūhi neva lolassa<br/>gāmakathāya āvareyya sotaṃ,<br/>rase ca nānugijjheyya<br/>na ca mamāyetha kiñci lokasmiṃ.</p>
+<p class="viet">926. Không nên buông thả với đôi mắt,<br/>nên che đậy lỗ tai đối với chuyện làng xóm,<br/>và không nên thèm muốn ở các vị nếm,<br/>và không nên chấp là của ta về bất cứ cái gì ở thế gian.</p>
+<p class="pali">927. Phassena yadā phuṭṭhassa<br/>paridevaṃ bhikkhu na kareyya kuhiñca,<br/>bhavaṃ ca nābhijappeyya<br/>bheravesu ca na sampavedheyya.</p>
+<p class="viet">927. Khi nào bị xúc chạm bởi xúc (bất hạnh),<br/>vị tỳ khưu không nên thể hiện sự than vãn về bất cứ điều gì,<br/>và không nên tham đắm sự hiện hữu,<br/>và không bị lay động ở các sự khiếp đảm.</p>
+<p class="pali">928. Annānamatho pānānaṃ<br/>khādanīyānaṃ athopi vatthānaṃ,<br/>laddhā na sannidhiṃ kayirā<br/>na ca parittase tāni alabhamāno.</p>
+<p class="viet">928. Đối với các thức ăn, rồi đối với các thức uống,<br/>đối với các vật thực cứng, rồi đối với các loại vải vóc,<br/>sau khi nhận được, không nên tạo ra sự cất giữ,<br/>và không nên băn khoăn trong khi không nhận được chúng.</p>
+<p class="pali">929. Jhāyī na pādalol assa<br/>virame kukkuccā nappamajjeyya,<br/>atha āsanesu sayanesu<br/>appasaddesu bhikkhu vihareyya.</p>
+<p class="viet">929. Nên là vị có thiền, không nên buông thả bàn chân (đi đó đây),<br/>nên xa lánh trạng thái hối hận, không nên xao lãng,<br/>và ở những chỗ ngồi, ở những chỗ nằm,<br/>ở những nơi có ít tiếng động, vị tỳ khưu nên cư trú.</p>
+<p class="pali">930. Niddaṃ na bahulīkareyya<br/>jāgariyaṃ bhajeyya ātāpī,<br/>tandiṃ māyaṃ hassaṃ khiḍḍaṃ<br/>methunaṃ vippajahe savibhūsaṃ.</p>
+<p class="viet">930. Không nên thực hiện nhiều việc ngủ nghỉ. Nên thân cận sự tỉnh thức, có sự tinh cần. Nên dứt bỏ hẳn sự uể oải, xảo quyệt, cười cợt, đùa giỡn, việc đôi lứa, cùng với việc trang điểm.</p>
+<p class="pali">931. Āthabbaṇaṃ supinaṃ lakkhaṇaṃ<br/>no vidahe athopi nakkhattaṃ,<br/>virutañca gabbhakaraṇaṃ<br/>tikicchaṃ māmako na seveyya.</p>
+<p class="viet">931. Không nên thực hành việc bùa chú, giải mộng, bói tướng, và luôn cả chiêm tinh. Người đệ tử thành tín không nên chuyên chú về việc giải đoán tiếng thú kêu, việc thụ thai, và việc chữa bệnh.</p>
+<p class="pali">932. Nindāya nappavedheyya<br/>na unnameyya pasaṃsito bhikkhu,<br/>lobhaṃ saha macchariyena<br/>kodhaṃ pesuniyañca panudeyya.</p>
+<p class="viet">932. Không nên run sợ vì sự chê bai, vị tỳ khưu khi được ca ngợi không nên kiêu hãnh, nên xua đi sự tham lam cùng với sự bỏn xẻn, sự giận dữ và việc nói đâm thọc.</p>
+<p class="pali">933. Kayavikkaye na tiṭṭheyya<br/>upavādaṃ bhikkhu na kareyya kuhiñci,<br/>gāme ca nābhisajjeyya<br/>lābhakamyā janaṃ na lapayeyya.</p>
+<p class="viet">933. Không nên duy trì việc mua bán,<br/>vị tỳ khưu không nên tạo sự chê trách ở bất cứ nơi nào,<br/>và không nên ràng buộc vào làng xóm,<br/>không nên tỉ tê với người thế vì mong muốn lợi lộc.</p>
+<p class="pali">934. Na ca katthiko siyā bhikkhu<br/>na ca vācaṃ payutaṃ bhāseyya,<br/>pāgabbhiyaṃ na sikkheyya<br/>kathaṃ viggāhikaṃ na kathayeyya.</p>
+<p class="viet">934. Và vị tỳ khưu không nên là kẻ nói khoe khoang,<br/>và không nên nói lời nói ướm (liên quan bốn món vật dụng),<br/>không nên học tập lối cư xử xấc xược,<br/>không nên nói ra ngôn từ đưa đến sự cãi vã.</p>
+<p class="pali">935. Mosavajje na niyyetha<br/>sampajāno saṭhāni na kayirā,<br/>atha jīvitena paññāya<br/>sīlabbatena nāññamatimaññe.</p>
+<p class="viet">935. Không nên bị xui khiến trong việc nói lời dối trá, không nên cố tình thực hiện các điều xảo trá, và không nên khinh khi người khác về sự sinh sống, về sự nhận thức, về giới và phận sự.</p>
+<p class="pali">936. Sutvā rusito bahuṃ vācaṃ<br/>samaṇānaṃ puthuvacanānaṃ,<br/>pharusena ne na paṭivajjā<br/>na hi santo paṭiseniṃ karonti.</p>
+<p class="viet">936. Bị xúc phạm sau khi nghe nhiều lời nói<br/>của các vị Sa-môn, của những kẻ phàm phu,<br/>không nên đáp trả lại những kẻ ấy một cách thô lỗ,<br/>bởi vì các bậc thiện nhân không thể hiện sự phản kháng.</p>
+<p class="pali">937. Etañca dhammamaññāya<br/>vicinaṃ bhikkhu sadā sato sikkhe,<br/>santīti nibbutiṃ ñatvā<br/>sāsane gotamassa nappamajjeyya.</p>
+<p class="viet">937. Và sau khi hiểu thông Giáo Pháp này,<br/>trong khi chọn lựa, vị tỳ khưu nên học tập, luôn luôn có niệm,<br/>sau khi biết được sự diệt tắt là an tịnh,<br/>không nên xao lãng về lời giáo huấn của đức Gotama.</p>
+<p class="pali">938. Abhibhū hi so anabhibhūto<br/>sakkhidhammaṃ anītihamadassī,<br/>tasmā hi tassa bhagavato sāsane<br/>appamatto sadā namassamanusikkhe ti.</p>
+<p class="viet">938. Bởi vì, vị ấy là đấng Chiến Thắng, bậc không bị chế ngự, vị đã nhìn thấy pháp thực chứng, không do nghe nói lại theo truyền thống. Chính vì thế, luôn luôn không xao lãng, trong lúc kính lễ, nên học tập theo lời giáo huấn của đức Thế Tôn ấy.</p>
+<p class="pali">Tuvaṭakasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Một Cách Nhanh Chóng.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#14" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.14) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.14 Tuvaṭakasutta</p>
+<p class="pali">“Pucchāmi taṁ ādiccabandhu, Vivekaṁ santipadañca mahesi; Kathaṁ disvā nibbāti bhikkhu, Anupādiyāno lokasmiṁ kiñci”.</p>
+<p class="pali">“Mūlaṁ papañcasaṅkhāya, (iti bhagavā) Mantā asmīti sabbamuparundhe; Yā kāci taṇhā ajjhattaṁ, Tāsaṁ vinayā sadā sato sikkhe.</p>
+<p class="pali">Yaṁ kiñci dhammamabhijaññā, Ajjhattaṁ atha vāpi bahiddhā; Na tena thāmaṁ kubbetha, Na hi sā nibbuti sataṁ vuttā.</p>
+<p class="pali">Seyyo na tena maññeyya, Nīceyyo atha vāpi sarikkho; Phuṭṭho anekarūpehi, Nātumānaṁ vikappayaṁ tiṭṭhe.</p>
+<p class="pali">Ajjhattamevupasame, Na aññato bhikkhu santimeseyya; Ajjhattaṁ upasantassa, Natthi attā kuto nirattā vā.</p>
+<p class="pali">Majjhe yathā samuddassa, Ūmi no jāyatī ṭhito hoti; Evaṁ ṭhito anejassa, Ussadaṁ bhikkhu na kareyya kuhiñci”.</p>
+<p class="pali">“Akittayī vivaṭacakkhu, Sakkhidhammaṁ parissayavinayaṁ; Paṭipadaṁ vadehi bhaddante, Pātimokkhaṁ atha vāpi samādhiṁ”.</p>
+<p class="pali">“Cakkhūhi neva lolassa, Gāmakathāya āvaraye sotaṁ; Rase ca nānugijjheyya, Na ca mamāyetha kiñci lokasmiṁ.</p>
+<p class="pali">Phassena yadā phuṭṭhassa, Paridevaṁ bhikkhu na kareyya kuhiñci; Bhavañca nābhijappeyya, Bheravesu ca na sampavedheyya.</p>
+<p class="pali">Annānamatho pānānaṁ, Khādanīyānaṁ athopi vatthānaṁ; Laddhā na sannidhiṁ kayirā, Na ca parittase tāni alabhamāno.</p>
+<p class="pali">Jhāyī na pādalolassa, Virame kukkuccā nappamajjeyya; Athāsanesu sayanesu, Appasaddesu bhikkhu vihareyya.</p>
+<p class="pali">Niddaṁ na bahulīkareyya, Jāgariyaṁ bhajeyya ātāpī; Tandiṁ māyaṁ hassaṁ khiḍḍaṁ, Methunaṁ vippajahe savibhūsaṁ.</p>
+<p class="pali">Āthabbaṇaṁ supinaṁ lakkhaṇaṁ, No vidahe athopi nakkhattaṁ; Virutañca gabbhakaraṇaṁ, Tikicchaṁ māmako na seveyya.</p>
+<p class="pali">Nindāya nappavedheyya, Na uṇṇameyya pasaṁsito bhikkhu; Lobhaṁ saha macchariyena, Kodhaṁ pesuṇiyañca panudeyya.</p>
+<p class="pali">Kayavikkaye na tiṭṭheyya, Upavādaṁ bhikkhu na kareyya kuhiñci; Gāme ca nābhisajjeyya, Lābhakamyā janaṁ na lapayeyya.</p>
+<p class="pali">Na ca katthitā siyā bhikkhu, Na ca vācaṁ payuttaṁ bhāseyya; Pāgabbhiyaṁ na sikkheyya, Kathaṁ viggāhikaṁ na kathayeyya.</p>
+<p class="pali">Mosavajje na nīyetha, Sampajāno saṭhāni na kayirā; Atha jīvitena paññāya, Sīlabbatena nāññamatimaññe.</p>
+<p class="pali">Sutvā rusito bahuṁ vācaṁ, Samaṇānaṁ vā puthujanānaṁ; Pharusena ne na paṭivajjā, Na hi santo paṭisenikaronti.</p>
+<p class="pali">Etañca dhammamaññāya, Vicinaṁ bhikkhu sadā sato sikkhe; Santīti nibbutiṁ ñatvā, Sāsane gotamassa na pamajjeyya.</p>
+<p class="pali">Abhibhū hi so anabhibhūto, Sakkhidhammamanītihamadassī; Tasmā hi tassa bhagavato sāsane, Appamatto sadā namassamanusikkhe”ti. Tuvaṭakasuttaṁ cuddasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.14/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.14</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Gốc của vọng tưởng (919-922).** "Nên chận đứng tất cả gốc rễ của cái được gọi là vọng tưởng: ‘Tôi là’ nhờ vào trí tuệ." Không nghĩ mình "là tốt hơn, kém thua, hoặc thậm chí là tương đương."

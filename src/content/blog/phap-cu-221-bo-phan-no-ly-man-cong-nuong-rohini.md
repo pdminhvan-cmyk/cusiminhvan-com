@@ -47,6 +47,17 @@ Ngài dạy: giận hờn hay ganh ghét, dù ít bao nhiêu, cũng không phả
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Xả nhuế ly mạn, tị chư ái hội, bất trước danh sắc, vô vi diệt khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 捨恚 <em>xả nhuế</em> = buông bỏ sân hận · 離慢 <em>ly mạn</em> = lìa kiêu mạn · 避 <em>tị</em> = tránh xa · 愛會 <em>ái hội</em> = những ràng buộc của ái · 不著 <em>bất trước</em> = không dính mắc · 名色 <em>danh sắc</em> = tâm và thân · 無為 <em>vô vi</em> = không tạo tác (cũng chỉ Niết-bàn) · 滅苦 <em>diệt khổ</em> = dứt khổ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 221: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kodhaṁ jahe vippajaheyya mānaṁ,<br/>Saṁyojanaṁ sabbamatikkameyya;<br/>Taṁ nāmarūpasmimasajjamānaṁ,<br/>Akiñcanaṁ nānupatanti dukkhā.</p>
+<p class="viet">Bỏ phẫn nộ, ly mạn,<br/>Vượt qua mọi kiết sử,<br/>Không chấp trước danh sắc.<br/>Khổ không theo vô sản.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp221/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở phẩm Phẫn Nộ bằng hai việc phải buông: <span class="pali">kodha</span> (phẫn nộ) và <span class="pali">māna</span> ([kiêu mạn](/tra-cuu/kieu-man/)). Tiếp đó là vượt qua mọi <span class="pali">saṁyojana</span> - [kiết sử](/tra-cuu/kiet-su/), những sợi dây trói chúng sinh vào vòng sinh tử - và không bám vào <span class="pali">nāmarūpa</span>, danh sắc. Người như thế là <span class="pali">akiñcana</span>, "vô sản": không sở hữu gì trong lòng, nên khổ không có chỗ bám theo.

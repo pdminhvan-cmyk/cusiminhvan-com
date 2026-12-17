@@ -49,6 +49,17 @@ Chuyện tới tai chư tăng. Trong giảng đường, có vị nhắc lại r�
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý bằng lối cô đọng: bậc đại hiền không bận lòng chuyện thế sự, chẳng mong con cái — tài sản — vương quốc, chỉ gìn giữ giới, tuệ và đạo, không tham cầu giàu sang bằng đường tà. Ý khớp với bốn vế Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 84: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dhammikattheravatthu<br/>Na attahetu na parassa hetu,<br/>Na puttamicche na dhanaṁ na raṭṭhaṁ;<br/>Na iccheyya adhammena samiddhimattano,<br/>Sa sīlavā paññavā dhammiko siyā.</p>
+<p class="viet">Không vì mình, vì người,<br/>Không cầu được con cái,<br/>Không tài sản quốc độ,<br/>Không cầu mình thành tựu,<br/>Với việc làm phi pháp.<br/>Vị ấy thật trì giới,<br/>Có trí tuệ, đúng pháp.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp84/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ ra chân dung một người biết đặt giới hạn cho chính lòng ham muốn của mình. Vế đầu — <span class="pali">na attahetu na parassa hetu</span> — nói rõ cả hai hướng: không vì bản thân, cũng không vì người thân mà làm bừa. Người ta thường bào chữa cho việc phi pháp bằng chữ "vì gia đình", "vì con", như thể mục đích tốt thì rửa sạch được phương tiện xấu. Đức Phật gạt lối nghĩ đó sang một bên: dù vì ai đi nữa, con cái (<span class="pali">putta</span>), tài sản (<span class="pali">dhana</span>) hay cả một vương quốc (<span class="pali">raṭṭha</span>) cũng không đáng để đánh đổi bằng <span class="pali">adhamma</span> — điều trái pháp.

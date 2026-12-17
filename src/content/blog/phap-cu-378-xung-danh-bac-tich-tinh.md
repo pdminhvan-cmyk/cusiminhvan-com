@@ -41,6 +41,17 @@ Tư cách ấy khiến các tỳ-kheo chú ý, đến bạch Phật rằng chưa
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chỉ thân, chỉ ngôn, tâm thủ huyền mặc, tỳ-kheo khí thế, thị vi thọ tịch.</em><br/>
 <strong>Nghĩa từ:</strong> 止身 <em>chỉ thân</em> = thân lắng dừng · 止言 <em>chỉ ngôn</em> = lời lắng dừng · 守 <em>thủ</em> = giữ · 玄默 <em>huyền mặc</em> = lặng sâu · 棄世 <em>khí thế</em> = bỏ thế gian · 受寂 <em>thọ tịch</em> = được sự tịch tĩnh</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 378: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Santakāyattheravatthu<br/>Santakāyo santavāco,<br/>santavā susamāhito;<br/>Vantalokāmiso bhikkhu,<br/>“upasanto”ti vuccati.</p>
+<p class="viet">Thân tịnh, lời an tịnh,<br/>An tịnh, khéo thiền tịnh.<br/>Tỳ-kheo bỏ thế vật,<br/>Xứng danh bậc tịch tịnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp378/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ <span class="pali">santa</span> (an tịnh) xuất hiện dày đặc: thân tịnh (<span class="pali">santakāyo</span>), lời tịnh (<span class="pali">santavāco</span>), rồi người an tịnh (<span class="pali">santavā</span>), khéo định (<span class="pali">susamāhito</span>). Đó cũng chính là tên vị trưởng lão: Santakāya, "thân an tịnh".

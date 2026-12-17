@@ -116,6 +116,52 @@ So hai kinh:
 - **Khác nhau:** AN 3.70 nhấn mạnh việc "làm thanh tịnh tâm uế nhiễm" và bắt chước bậc A-la-hán ngay trong ngày ấy. Kinh Quán Vô Lượng Thọ đặt cùng việc giữ giới vào khung hồi hướng sanh Cực Lạc.
 - Đọc cạnh nhau: **giữ giới là gốc**, hồi hướng là hướng tâm đi; không có gốc thì không có gì để hồi hướng.
 
+## Toàn văn hạ phẩm và phần kết kinh
+
+### Hạ phẩm thượng sinh, trung sinh, hạ sinh
+
+<div class="kinh"><div class="kinh-head">Hạ phẩm thượng sinh, trung sinh, hạ sinh - chữ Hán</div><div class="kinh-body">
+<p class="han">佛告阿難及韋提希：「下品上生者，或有眾生作眾惡業，雖不誹謗方等經典，如此愚人，多造惡法，無有慚愧，命欲終時遇善知識，為讚大乘十二部經首題名字。以聞如是諸經名故，除却千劫極重惡業。智者復教合掌叉手，稱南無阿彌陀佛。稱佛名故，除五十億劫生死之罪。爾時彼佛，即遣化佛，化觀世音，化大勢至，至行者前，讚言：『善哉！善男子！汝稱佛名故諸罪消滅，我來迎汝。』作是語已，行者即見化佛光明，遍滿其室，見已歡喜，即便命終。乘寶蓮花，隨化佛後，生寶池中，經七七日蓮花乃敷。當花敷時，大悲觀世音菩薩，及大勢至菩薩，放大光明，住其人前，為說甚深十二部經。聞已信解，發無上道心。經十小劫，具百法明門，得入初地；是名下品上生者；得聞佛名、法名及聞僧名，聞三寶名即得往生。」</p>
+<p class="han">佛告阿難及韋提希：「下品中生者，或有眾生，毀犯五戒、八戒及具足戒，如此愚人，偷僧祇物，盜現前僧物，不淨說法，無有慚愧，以諸惡法而自莊嚴。如此罪人，以惡業故應墮地獄。命欲終時，地獄眾火一時俱至，遇善知識以大慈悲，即為讚說阿彌陀佛十力威德，廣讚彼佛光明神力，亦讚戒、定、慧、解脫、解脫知見。此人聞已，除八十億劫生死之罪。地獄猛火化為涼風，吹諸天華。華上皆有化佛菩薩，迎接此人。如一念頃，即得往生七寶池中蓮花之內，經於六劫，蓮花乃敷。當華敷時，觀世音、大勢至，以梵音聲安慰彼人，為說大乘甚深經典。聞此法已，應時即發無上道心。是名下品中生者。」</p>
+<p class="han">佛告阿難及韋提希：「下品下生者，或有眾生作不善業，五逆、十惡，具諸不善。如此愚人以惡業故，應墮惡道，經歷多劫，受苦無窮。如此愚人臨命終時，遇善知識，種種安慰，為說妙法，教令念佛，彼人苦逼不遑念佛。善友告言：『汝若不能念彼佛者，應稱歸命無量壽佛。』如是至心令聲不絕，具足十念，稱南無阿彌陀佛。稱佛名故，於念念中，除八十億劫生死之罪。命終之時見金蓮花，猶如日輪，住其人前，如一念頃，即得往生極樂世界。於蓮花中滿十二大劫，蓮花方開。當花敷時，觀世音、大勢至以大悲音聲，即為其人廣說實相，除滅罪法。聞已歡喜，應時即發菩提之心；是名下品下生者。是名下輩生想，名第十六觀。」</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>), 0345c10</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Hạ phẩm thượng sinh, trung sinh, hạ sinh - bản Việt</div><div class="kinh-body">
+<p class="viet">Ðức Phật bảo A Nan và Vi Ðề Hi: " Người Hạ Phẩm Thượng Sanh ấy.</p>
+<p class="viet">Hoặc có chúng sanh tạo những nghiệp ác. Người ngu như vậy, dầu chẳng hủy báng Kinh điển Phương Ðẳng Ðại Thừa, mà tạo nhiều việc ác, không có tàm quí. Người này lúc lâm chung, gặp thiện tri thức vì họ mà nói mười hai bộ Kinh Ðại Thừa danh tự đầu đề. Do nghe tên các Kinh như vậy, dứt trừ ngàn kiếp ác nghiệp cực trọng. Trí giả lại bảo chắp tay xếp cánh, xưng Nam Mô A Di Ðà Phật. Do xưng danh hiệu Phật nên trừ năm mươi ức kiếp tội sanh tử. Lúc ấy Phật A Di Ðà liền sai Hóa Phật, hóa Quán Thế Âm, hóa Ðại Thế Chí đến trước hành giả, khen rằng: Nầy thiện nam tử ! Vì ngươi xưng danh hiệu Phật, các tội tiêu diệt, ta đến rước ngươi. Nghe lời nói ấy rồi, hành giả liền thấy quang minh của Hóa Phật chiếu sáng cả nhà. Thấy rồi hoan hỉ mạng chung, ngồi bửu liên hoa theo sau Hóa Phật, sanh trong ao báu Cực Lạc thế giới . Qua bốn mươi chín ngày hoa sen mới nờ. Ðương lúc hoa nở, Ðại bi Quán Thế AÂm Bồ Tát và Ðại Thế Chí Bồ Tát phóng đại quang minh đứng trước người ấy, vì người ấy nói thậm thâm nhị bộ Kinh. Người ấy nghe rồi tin hiểu phát Vô Thượng đạo tâm. Qua mười tiểu kiếp, đủ bá pháp minh môn, được nhập bậc Sơ Ðịa. Ðây gọi là người Hạ Phẩm Thượng Sanh vậy".</p>
+<p class="viet">Ðức Phật bảo A Nan và Vi Ðề Hi: " Người Hạ Phẩm Trung Sanh ấy. Hoặc có chúng sanh hủy phạm ngũ giới, bát giới và cụ túc giới. Người ngu này trộm của vật Tăng kỳ, trộm của vật hiện tiền Tăng, bất tịnh thuyết pháp, không có tàm quí, dùng các ác nghiệp để tự trang nghiêm. Người tội như đây do nghiệp ác phải đọa địa ngục đồng thời hiện đến. Gặp thiện tri thức, vì lòng đại từ bi, vì người ấy mà khen nói Thập Lực oai đức của đức Phật A Di Ðà, rộng khen quang minh thần lực của đức Phật A Di Ðà, cũng tán dương Giới, Ðịnh, Huệ, Giải thoát, Giải thoát tri kiến. Người ấy nghe rồi trừ tám mươi ức kiếp tội sanh tử. Lửa mạnh địa ngục biến thành gió mát, thổi các thiên hoa bay đến. Trên hoa đều có Hóa Phật, Hóa Bồ Tát tiếp rước người ấy. Trong khoảng một niệm liền sanh trong hoa sen nơi ao báu Cực Lạc thế giới. Qua sáu kiếp hoa sen mới nở. Quán Thế Âm Bồ Tát và Ðại Thế Chí Bồ Tát dùng phạm âm thanh an úy người ấy, vì người ấy mà nói Kinh điển Ðại Thừa thậm thâm. Nghe pháp rồi, người ấy liền phát tâm Vô Thượng Ðạo. Ðây gọi là người Hạ Phẩm Trung Sanh vậy".</p>
+<p class="viet">Ðức Phật bảo A Nan và Vi Ðề Hi: " Người Hạ Phẩm Hạ Sanh ấy.</p>
+<p class="viet">Hoặc có chúng sanh tạo nghiệp bất thiện ngũ nghịch, thập ác, đủ các bất thiện. Người ngu như vậy, do các ác nghiệp phải đọa ác đạo, trải qua nhiều kiếp thọ khổ vô cùng. Người ngu ấy, lúc lâm chung, gặp thiện tri thức dùng nhiều lời an ủi, vì nói diệu pháp dạy bảo niệm Phật. Người ấy bị khổ bức không rảnh niệm được. Thiện hữu bảo rằng nếu người chẳng phải niệm Phật kia được, thì ngươi xưng danh hiệu Phật A Di Ðà, như vậy chí tâm khiến tiếng xưng danh chẳng dứt đủ mười niệm. Nên xưng như vầy: Nam Mô A Di Ðà Phật. Do xưng danh hiệu Phật, nên trong mỗi niệm trừ tám mươi ức kiếp tội sanh tử. Lúc mạng chung, thấy kim liên hoa dường như mặt nhựt trụ trước người ấy. Như khoảng một niệm, liền được vãng sanh Cực Lạc thế giới, ở trong hoa sen mãn mười hai đại kiếp hoa sen ấy mới nở. Quán Thế Âm Bồ Tát và Ðại Thế Chí Bồ Tát dùng âm thanh đại bi vì người ấy diễn nói thiệt tướng các pháp, nói pháp trừ diệt tội. Người ấy nghe pháp rồi, rất vui mừng liền phát tâm Vô Thượng Bồ Ðề. Ðây gọi là người Hạ Phẩm Hạ Sanh vậy".</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch</span></div></div>
+
+**Dẫn giải:** Ba bậc hạ phẩm là người tạo nhiều ác nghiệp, phạm giới, thậm chí phạm năm tội nghịch, mười điều ác. Lúc lâm chung gặp thiện tri thức dạy niệm danh hiệu Phật A Di Đà, chí tâm xưng niệm thì tiêu trừ tội nặng nhiều kiếp và được vãng sinh, rồi ở trong hoa sen lâu dài mới được nghe pháp. Đoạn này cho thấy bi nguyện nhiếp thọ cả người tội nặng nhất.
+
+### Bà Vi Đề Hi đắc ngộ, tên kinh và phần lưu thông
+
+<div class="kinh"><div class="kinh-head">Bà Vi Đề Hi đắc ngộ, tên kinh và phần lưu thông - chữ Hán</div><div class="kinh-body">
+<p class="han">爾時世尊說是語時，韋提希與五百侍女，聞佛所說，應時即見極樂世界廣長之相，得見佛身及二菩薩。心生歡喜，歎未曾有，豁然大悟，得無生忍。五百侍女發阿耨多羅三藐三菩提心，願生彼國。世尊悉記，皆當往生，生彼國已，獲得諸佛現前三昧。無量諸天，發無上道心。</p>
+<p class="han">爾時阿難，即從座起，前白佛言：「世尊！當何名此經？此法之要，當云何受持？」佛告阿難：「此經名『觀極樂國土無量壽佛觀世音菩薩大勢至菩薩』，亦名『淨除業障生諸佛前』。汝當受持，無令忘失！行此三昧者，現身得見無量壽佛及二大士。若善男子及善女人，但聞佛名、二菩薩名，除無量劫生死之罪，何況憶念！若念佛者，當知此人即是人中芬陀利花，觀世音菩薩、大勢至菩薩為其勝友，當坐道場，生諸佛家。」</p>
+<p class="han">佛告阿難：「汝好持是語。持是語者，即是持無量壽佛名。」</p>
+<p class="han">佛說此語時，尊者目連、尊者阿難及韋提希等，聞佛所說，皆大歡喜。</p>
+<p class="han">爾時世尊，足步虛空，還耆闍崛山。爾時，阿難廣為大眾說如上事。無量人、天、龍、神、夜叉，聞佛所說，皆大歡喜，禮佛而退。</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 365 (<a href="https://cbetaonline.dila.edu.tw/zh/T0365_001" target="_blank" rel="noopener">CBETA T0365_001</a>), 0346a27</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Bà Vi Đề Hi đắc ngộ, tên kinh và phần lưu thông - bản Việt</div><div class="kinh-body">
+<p class="viet">Quốc Thái phu nhơn Vi Ðề Hi cùng năm trăm thị nữ nghe lời đức Phật nói về mười sáu pháp quán ấy, liền lúc đó thấy tướng rộng lớn Cực Lạc thế giới. Ðược thấy sắc thân Phật A Di Ðà và hai Bồ Tát Quán Thế Âm, Ðại Thế Chí, lòng rất hoan hỷ khen chưa từng có. Vi Ðề Hi hoát nhiên đại ngộ được Vô Sanh Nhẫn. Năm trăm thị nữ phát tâm Vô Thượng Bồ Ðề nguyện sanh Cực Lạc thế giới. Ðức Thế Tôn thọ ký đều sẽ vãng sanh. Sanh nước Cực Lạc rồi được chư Phật hiện tiền tam muội. Còn có vô lượng chư Thiên phát tâm Vô Thượng Ðạo.</p>
+<p class="viet">Lúc bấy giờ Tôn giả A Nan từ chỗ ngồi đứng dậy bạch Phật rằng: “ Bạch Ðức Thế Tôn ! Kinh này sẽ gọi là tên gì? Pháp yếu này sẽ thọ trì như thế nào?".</p>
+<p class="viet">Ðức Phật nói: " Này A Nan ! Kinh này tên là Quán Cực Lạc Quốc Ðộ Vô Lượng Thọ Phật, Quán Thế Âm Bồ Tát, Ðại Thế Chí Bồ Tát.</p>
+<p class="viet">Cũng có tên là Tịnh Trừ Nghiệp Chướng Sanh Chư Phật Tiền.</p>
+<p class="viet">Ông nên thọ trì như vậy chớ để quên mất. Người hành tam muội này thì thân hiện đời được thấy Vô Lượng Thọ Phật, Quán Thế Âm Bồ Tát và Ðại Thế Chí Bồ Tát.</p>
+<p class="viet">Nếu thiện nam, thiện nữ chỉ nghe danh hiệu Quán Thế Âm Bồ Tát và Ðại Thế Chí</p>
+<p class="viet">Bồ Tát thì trừ vô lượng kiếp tội sanh tử, huống là nhớ niệm.</p>
+<p class="viet">Nếu là người niệm Phật, nên biết người ấy là hoa phân đà lợi trong loài người. Quán Thế Âm và Ðại Thế Chí Bồ Tát là thắng hữu của người ấy. Người ấy sẽ ngồi đạo tràng sanh vào nhà chư Phật".</p>
+<p class="viet">Ðức Phật bảo Tôn giả A Nan: " Này A Nan ! Ngươi phải trì lời này cho tốt. Người trì lời này tức là trì danh hiệu Vô Lượng Thọ Phật".</p>
+<p class="viet">Phật nói Kinh này rồi, Tôn giả Mục Kiền Liên, Tôn giả A Nan và Vi Ðề Hi, cùng thị nữ quyến thuộc, nghe lời đức Phật dạy tất cả đều rất vui mừng.</p>
+<p class="viet">Bấy giờ đức Thế Tôn chân đi trên hư không trở về núi Kỳ Xà Quật. Tôn giả A Nan vì đại chúng nói rộng sự ấy. Vô Lượng chư Thiên Long Bát Bộ, nghe lời Phật nói đều rất vui mừng lạy Phật lui ra.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch</span></div></div>
+
+**Dẫn giải:** Nghe xong, bà Vi Đề Hi cùng năm trăm thị nữ thấy cõi Cực Lạc, được vô sinh pháp nhẫn, các thị nữ phát tâm Bồ Đề. Đức Phật đặt tên kinh, khen người niệm Phật là hoa phân-đà-lợi trong loài người, có hai Bồ Tát làm bạn lành, rồi dặn Tôn giả A Nan giữ gìn danh hiệu Đức Phật Vô Lượng Thọ. Sau đó Ngài trở về núi Kỳ Xà Quật, Tôn giả A Nan thuật lại cho đại chúng.
+
 ## Ý nghĩa
 
 - **Chín phẩm là chín mức tu, không phải chín hạng người.** Không ai bị loại, nhưng cũng không ai được miễn tu.

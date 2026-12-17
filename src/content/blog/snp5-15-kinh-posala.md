@@ -54,6 +54,38 @@ Câu hỏi thứ mười bốn của các học trò Bà-la-môn Bāvarī (xem [
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#14" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.15 - Kinh Posāla: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">14. POSĀLASUTTAṂ</p>
+<p class="viet">14. KINH POSĀLA</p>
+<p class="pali">1117. Yo atītaṃ ādiyati (iccāyasmā posālo)<br/>anejo chinnasaṃsayo,<br/>pāraguṃ sabbadhammānaṃ atthi pañhena āgamaṃ.</p>
+<p class="viet">1117. (Tôn giả Posāla nói:) Với ý định (hỏi) câu hỏi, tôi đã đi đến bậc đã đi đến bờ kia của tất cả các pháp, vị chỉ ra thời quá khứ, không còn dục vọng, đã cắt đứt sự nghi ngờ.</p>
+<p class="pali">1118. Vibhūtarūpasaññissa sabbakāyappahāyino,<br/>ajjhattañca bahiddhā ca natthi kiñcīti passato,<br/>ñāṇaṃ sakkānupucchāmi kathaṃ neyyo tathāvidho.</p>
+<p class="viet">1118. Đối với vị có sắc tưởng đã không còn, có sự dứt bỏ toàn bộ về thân, đang nhìn thấy nội phần và ngoại phần là không có gì, thưa vị dòng Sakya, tôi hỏi thêm về trí (của vị ấy). Vị thuộc hạng như thế ấy nên được hướng dẫn như thế nào?</p>
+<p class="pali">1119. Viññāṇaṭṭhitiyo sabbā (posālāti bhagavā)<br/>abhijānaṃ tathāgato,<br/>tiṭṭhantamenaṃ jānāti vimuttaṃ tapparāyaṇaṃ.</p>
+<p class="viet">1119. (Đức Thế Tôn nói: Này Posāla,) trong khi biết rõ tất cả các chỗ trú của thức, đức Như Lai biết vị ấy đang trú (ở đâu), được tự do, có nơi ấy là mục tiêu chính yếu.</p>
+<p class="pali">1120. Ākiñcaññāsambhavaṃ ñatvā nandi saṃyojanaṃ iti,<br/>evametaṃ abhiññāya tato tattha vipassati,<br/>etaṃ ñāṇaṃ tathaṃ tassa brāhmaṇassa vusīmato ti.</p>
+<p class="viet">1120. Sau khi biết được nguồn sanh khởi của Vô sở hữu xứ, (biết được) vui thích là sự ràng buộc, sau khi biết rõ điều ấy như vậy, từ đó nhìn thấy rõ nơi ấy; đây là trí như thật của vị Bà-la-môn đã sống hoàn hảo ấy.</p>
+<p class="pali">Posālasuttaṃ cuddasamaṃ.</p>
+<p class="viet">Kinh Posāla là thứ mười bốn.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#14" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.15) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.15 Posālamāṇavapucchā</p>
+<p class="pali">“Yo atītaṁ ādisati, (iccāyasmā posālo) Anejo chinnasaṁsayo; Pāraguṁ sabbadhammānaṁ, Atthi pañhena āgamaṁ.</p>
+<p class="pali">Vibhūtarūpasaññissa, sabbakāyappahāyino; Ajjhattañca bahiddhā ca, natthi kiñcīti passato; Ñāṇaṁ sakkānupucchāmi, kathaṁ neyyo tathāvidho”.</p>
+<p class="pali">“Viññāṇaṭṭhitiyo sabbā, (posālāti bhagavā) Abhijānaṁ tathāgato; Tiṭṭhantamenaṁ jānāti, Vimuttaṁ tapparāyaṇaṁ.</p>
+<p class="pali">Ākiñcaññasambhavaṁ ñatvā, Nandī saṁyojanaṁ iti; Evametaṁ abhiññāya, Tato tattha vipassati; Etaṁ ñāṇaṁ tathaṁ tassa, Brāhmaṇassa vusīmato”ti. Posālamāṇavapucchā cuddasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.15/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.15</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Tán thán bậc đã đến bờ kia (1117).** Tôn giả Posāla tìm đến "bậc đã đi đến bờ kia của tất cả các pháp, vị chỉ ra thời quá khứ, không còn dục vọng, đã cắt đứt sự nghi ngờ".

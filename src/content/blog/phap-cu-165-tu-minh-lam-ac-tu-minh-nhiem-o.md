@@ -49,6 +49,17 @@ Chư tỳ-kheo đem chuyện bạch lên Đức Phật. Ngài dạy rằng Cū�
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà diễn ý cùng một mạch: <em>"Làm ác gặt ác, như gieo giống đắng; ác thì tự mình chịu tội, thiện thì tự mình hưởng phước, mỗi bên đều phải chờ chín, kẻ khác không thay thế được."</em> Câu <span class="han">彼不自代</span> ("kẻ khác không thay thế được") trùng khít với vế Pāḷi <span class="pali">nāñño aññaṁ visodhaye</span> — "không ai thanh tịnh ai".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 165: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cūḷakālaupāsakavatthu<br/>Attanā hi kataṁ pāpaṁ,<br/>attanā saṅkilissati;<br/>Attanā akataṁ pāpaṁ,<br/>attanāva visujjhati;<br/>Suddhī asuddhi paccattaṁ,<br/>nāñño aññaṁ visodhaye.</p>
+<p class="viet">Tự mình, làm điều ác,<br/>Tự mình làm nhiễm ô,<br/>Tự mình không làm ác,<br/>Tự mình làm thanh tịnh.<br/>Tịnh, không tịnh tự mình,<br/>Không ai thanh tịnh ai!</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp165/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh một chữ lặp đi lặp lại: <span class="pali">attanā</span> — "bởi tự mình". Cái ác được làm ra bởi chính mình (<span class="pali">attanā hi kataṁ pāpaṁ</span>), và cũng chính mình nhiễm ô vì nó (<span class="pali">attanā saṅkilissati</span>). Ngược lại, cái ác không làm cũng là do mình, và mình tự thanh tịnh (<span class="pali">attanāva visujjhati</span>). Đức Phật không nói tới một quyền lực bên ngoài ban phát sạch hay nhơ; Ngài trỏ thẳng vào nơi khởi ra hành động — tức là cái tâm và việc làm của mỗi người.

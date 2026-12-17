@@ -51,6 +51,23 @@ Các con muốn làm phước cho cha, thỉnh Đức Phật và chư Tăng về
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sinh vô thiện hạnh, tử đọa ác đạo, trú tật vô gián, đáo vô tư dụng. Đương cầu trí tuệ, dĩ nhiên ý định, khứ cấu vật ô, khả ly khổ hình.</em><br/>
 <strong>Nghĩa từ:</strong> 善行 <em>thiện hạnh</em> = việc lành · 惡道 <em>ác đạo</em> = đường ác · 無間 <em>vô gián</em> = không chỗ dừng giữa chừng · 資用 <em>tư dụng</em> = hành trang, tư lương · 智慧 <em>trí tuệ</em> = hiểu biết sáng suốt · 意定 <em>ý định</em> = tâm an định · 去垢 <em>khứ cấu</em> = gột bỏ cấu uế · 苦形 <em>khổ hình</em> = thân khổ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 235–238: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Paṇḍupalāsova dānisi,<br/>Yamapurisāpi ca te upaṭṭhitā;<br/>Uyyogamukhe ca tiṭṭhasi,<br/>Pātheyyampi ca te na vijjati.</p>
+<p class="pali">So karohi dīpamattano,<br/>Khippaṁ vāyama paṇḍito bhava;<br/>Niddhantamalo anaṅgaṇo,<br/>Dibbaṁ ariyabhūmiṁ upehisi.</p>
+<p class="pali">Upanītavayo ca dānisi,<br/>Sampayātosi yamassa santikaṁ;<br/>Vāso te natthi antarā,<br/>Pātheyyampi ca te na vijjati.</p>
+<p class="pali">So karohi dīpamattano,<br/>Khippaṁ vāyama paṇḍito bhava;<br/>Niddhantamalo anaṅgaṇo,<br/>Na punaṁ jātijaraṁ upehisi.</p>
+<p class="viet">Ngươi nay giống lá héo,<br/>Diêm sứ đang chờ ngươi,<br/>Ngươi đứng trước cửa chết,<br/>Đường trường thiếu tư lương.</p>
+<p class="viet">Hãy tự làm hòn đảo,<br/>Tinh cần, gấp sáng suốt,<br/>Trừ cấu uế, thanh tịnh,<br/>Đến Thánh địa chư thiên.</p>
+<p class="viet">Đời ngươi nay sắp tàn,<br/>Tiến gần đến Diêm vương,<br/>Giữa đường không nơi nghỉ,<br/>Đường trường thiếu tư lương.</p>
+<p class="viet">Hãy tự làm hòn đảo,<br/>Tinh cần, gấp sáng suốt,<br/>Trừ cấu uế, thanh tịnh,<br/>Chẳng trở lại sanh già.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp235/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn bài kệ là hai cặp song song. Bài 235 và 237 vẽ cùng một cảnh: người già đứng ở <span class="pali">uyyogamukhe</span> - cửa ra đi - mà <span class="pali">pātheyya</span>, lương thực đi đường, thì không có. Hình ảnh lá vàng úa (<span class="pali">paṇḍupalāsa</span>) rất cụ thể: không cần gió lớn, lá cũng sắp rơi.

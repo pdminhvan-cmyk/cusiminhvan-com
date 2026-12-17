@@ -1,5 +1,20 @@
 ---
-title: "Thig 13.4 - Kệ Thánh Ni Sundarī (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 5: câu hỏi của vị Bà-la-môn.** Ông Sujāta ngạc nhiên vì bà Vāseṭṭhī đã từng khổ vì mất con mà nay nói lời vững vàng: "Sau khi biết Giáo Pháp của ai mà bà nói lời vững chãi như thế?" Câu hỏi mở đường cho cuộc tìm đến Đức Phật.
+
+**Kệ 8–9: đến thành Mithilā nghe pháp.** Ông quyết đi về thành Mithilā, mong Đức Thế Tôn giúp mình thoát khổ. Đấng Hiền Trí thuyết cho ông về Khổ, nguồn gốc của Khổ, sự diệt Khổ và đạo lộ Thánh tám chi phần.
+
+**Kệ 11–14: cỗ xe và một ngàn đồng tiền.** Vị Bà-la-môn xuất gia, bảo người đánh xe đem cỗ xe về và chúc bà Bà-la-môn mạnh khỏe. Bà vui mừng khi biết ông đã có ba Minh, định thưởng người đánh xe. Người đánh xe từ chối, xin để lại cỗ xe và một ngàn đồng tiền, vì chính anh cũng sẽ xuất gia.
+
+**Kệ 17: Sundarī xin xuất gia.** Người mẹ chúc: mong ý định con ước nguyện được thành tựu. Bà nhắc rằng đời sống tu là khất thực, mặc y phấn tảo, và đó là con đường đưa đến sự vô lậu.
+
+**Kệ 21–22: Sundarī đến trước Đức Phật.** Lời kệ mời Sundarī nhìn bậc Đạo Sư "có sắc màu vàng, có làn da màu vàng". Rồi lời thưa lên Đức Phật: hãy nhìn Sundarī đang đến, đã hoàn toàn giải thoát, không còn mầm mống tái sanh.
+
+**Kệ 25: lời Đức Phật xác nhận.** Đức Phật nói: "Này vị ni hiền thiện, cô đây có việc đã đi đến tốt đẹp". Vị nào đã chế ngự, đã dứt các trói buộc thì đến như vậy là đến đúng chỗ.
+ "Thig 13.4 - Kệ Thánh Ni Sundarī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.4 - Thánh ni Sundarī: rống tiếng sư tử"
 description: "Thig 13.4, Nhóm Hai Mươi: Vāseṭṭhī hết sầu nhờ nghe Pháp; ông Sujāta xuất gia, rồi Thánh ni Sundarī cũng xuất gia, chứng ba Minh, đến đảnh lễ đức Phật."
 pubDate: 2026-12-02T15:00:00-06:00
@@ -87,6 +102,69 @@ Dưới đây trích kệ 1-4, 6, 7, 11, 16, 17, 19, 20, 24 và 25; toàn văn x
 <p class="viet">Ngài là đức Phật. Ngài là bậc Đạo Sư. Bạch đấng Bà-la-môn, con là người con gái chính thống của Ngài, đã được sanh ra từ miệng, có phận sự đã làm xong, không còn lậu hoặc.’</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.4/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.4/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 13.4 - Kệ Thánh Ni Sundarī: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Petāni bhoti puttāni,<br/>khādamānā tuvaṁ pure;<br/>Tuvaṁ divā ca ratto ca,<br/>atīva paritappasi.</p>
+<p class="pali">Sājja sabbāni khāditvā,<br/>sataputtāni brāhmaṇī;<br/>Vāseṭṭhi kena vaṇṇena,<br/>na bāḷhaṁ paritappasi”.</p>
+<p class="pali">“Bahūni puttasatāni,<br/>ñātisaṅghasatāni ca;<br/>Khāditāni atītaṁse,<br/>mama tuyhañca brāhmaṇa.</p>
+<p class="pali">Sāhaṁ nissaraṇaṁ ñatvā,<br/>jātiyā maraṇassa ca;<br/>Na socāmi na rodāmi,<br/>na cāpi paritappayiṁ”.</p>
+<p class="pali">“Abbhutaṁ vata vāseṭṭhi,<br/>vācaṁ bhāsasi edisiṁ;<br/>Kassa tvaṁ dhammamaññāya,<br/>giraṁ bhāsasi edisiṁ”.</p>
+<p class="pali">“Esa brāhmaṇa sambuddho,<br/>nagaraṁ mithilaṁ pati;<br/>Sabbadukkhappahānāya,<br/>dhammaṁ desesi pāṇinaṁ.</p>
+<p class="pali">Tassa brahme arahato,<br/>dhammaṁ sutvā nirūpadhiṁ;<br/>Tattha viññātasaddhammā,<br/>puttasokaṁ byapānudiṁ”.</p>
+<p class="pali">“So ahampi gamissāmi,<br/>nagaraṁ mithilaṁ pati;<br/>Appeva maṁ so bhagavā,<br/>sabbadukkhā pamocaye”.</p>
+<p class="pali">Addasa brāhmaṇo buddhaṁ,<br/>vippamuttaṁ nirūpadhiṁ;<br/>Svassa dhammamadesesi,<br/>muni dukkhassa pāragū.</p>
+<p class="pali">Dukkhaṁ dukkhasamuppādaṁ,<br/>dukkhassa ca atikkamaṁ;<br/>Ariyaṁ caṭṭhaṅgikaṁ maggaṁ,<br/>dukkhūpasamagāminaṁ.</p>
+<p class="pali">Tattha viññātasaddhammo,<br/>pabbajjaṁ samarocayi;<br/>Sujāto tīhi rattīhi,<br/>tisso vijjā aphassayi.</p>
+<p class="pali">“Ehi sārathi gacchāhi,<br/>rathaṁ niyyādayāhimaṁ;<br/>Ārogyaṁ brāhmaṇiṁ vajja,<br/>‘pabbaji dāni brāhmaṇo;<br/>Sujāto tīhi rattīhi,<br/>tisso vijjā aphassayi’”.</p>
+<p class="pali">Tato ca rathamādāya,<br/>sahassañcāpi sārathi;<br/>Ārogyaṁ brāhmaṇiṁvoca,<br/>“pabbaji dāni brāhmaṇo;<br/>Sujāto tīhi rattīhi,<br/>tisso vijjā aphassayi”.</p>
+<p class="pali">“Etañcāhaṁ assarathaṁ,<br/>sahassañcāpi sārathi;<br/>Tevijjaṁ brāhmaṇaṁ sutvā,<br/>puṇṇapattaṁ dadāmi te”.</p>
+<p class="pali">“Tuyheva hotvassaratho,<br/>sahassañcāpi brāhmaṇi;<br/>Ahampi pabbajissāmi,<br/>varapaññassa santike”.</p>
+<p class="pali">“Hatthī gavassaṁ maṇikuṇḍalañca,<br/>Phītañcimaṁ gahavibhavaṁ pahāya;<br/>Pitā pabbajito tuyhaṁ,<br/>Bhuñja bhogāni sundarī;<br/>Tuvaṁ dāyādikā kule”.</p>
+<p class="pali">“Hatthī gavassaṁ maṇikuṇḍalañca,<br/>Rammaṁ cimaṁ gahavibhavaṁ pahāya;<br/>Pitā pabbajito mayhaṁ,<br/>Puttasokena aṭṭito;<br/>Ahampi pabbajissāmi,<br/>Bhātusokena aṭṭitā”.</p>
+<p class="pali">“So te ijjhatu saṅkappo,<br/>yaṁ tvaṁ patthesi sundarī;<br/>Uttiṭṭhapiṇḍo uñcho ca,<br/>paṁsukūlañca cīvaraṁ;<br/>Etāni abhisambhontī,<br/>paraloke anāsavā”.</p>
+<p class="pali">“Sikkhamānāya me ayye,<br/>dibbacakkhu visodhitaṁ;<br/>Pubbenivāsaṁ jānāmi,<br/>yattha me vusitaṁ pure.</p>
+<p class="pali">Tuvaṁ nissāya kalyāṇi,<br/>theri saṅghassa sobhane;<br/>Tisso vijjā anuppattā,<br/>kataṁ buddhassa sāsanaṁ.</p>
+<p class="pali">Anujānāhi me ayye,<br/>icche sāvatthi gantave;<br/>Sīhanādaṁ nadissāmi,<br/>buddhaseṭṭhassa santike”.</p>
+<p class="pali">“Passa sundari satthāraṁ,<br/>hemavaṇṇaṁ harittacaṁ;<br/>Adantānaṁ dametāraṁ,<br/>sambuddhamakutobhayaṁ”.</p>
+<p class="pali">“Passa sundarimāyantiṁ,<br/>vippamuttaṁ nirūpadhiṁ;<br/>Vītarāgaṁ visaṁyuttaṁ,<br/>katakiccamanāsavaṁ.</p>
+<p class="pali">Bārāṇasito nikkhamma,<br/>tava santikamāgatā;<br/>Sāvikā te mahāvīra,<br/>pāde vandati sundarī.</p>
+<p class="pali">Tuvaṁ buddho tuvaṁ satthā,<br/>tuyhaṁ dhītāmhi brāhmaṇa;<br/>Orasā mukhato jātā,<br/>katakiccā anāsavā”.</p>
+<p class="pali">“Tassā te svāgataṁ bhadde,<br/>tato te adurāgataṁ;<br/>Evañhi dantā āyanti,<br/>satthu pādāni vandikā;<br/>Vītarāgā visaṁyuttā,<br/>katakiccā anāsavā”.</p>
+<p class="pali">… Sundarī therī ….</p>
+<p class="viet">“‘Này bà quý mến, trước đây trong khi để cho các người con trai đã chết bị nhai ngấu nghiến (bởi loài thú), bà quả thật vô cùng buồn bực ban ngày lẫn ban đêm.</p>
+<p class="viet">Này nữ Bà-la-môn Vāseṭṭhī, hôm nay sau khi đã để cho tất cả một trăm người con trai bị nhai ngấu nghiến, vì lý do gì mà bà đây không buồn bực nhiều?’</p>
+<p class="viet">‘Này ông Bà-la-môn, nhiều trăm đứa con trai và nhiều trăm tập thể thân quyến của tôi và của ông trong thời quá khứ đã bị để cho nhai ngấu nghiến (bởi loài thú).</p>
+<p class="viet">Sau khi biết được lối thoát ra khỏi sự sống và sự chết, tôi đây không sầu muộn, không khóc lóc, và cũng đã không còn buồn bực nữa.’</p>
+<p class="viet">‘Này Vāseṭṭhī, bà nói lời như thế quả thật là phi thường! Sau khi biết Giáo Pháp của ai mà bà nói lời vững chãi như thế?’</p>
+<p class="viet">‘Này ông Bà-la-môn, đấng Toàn Giác ấy, ở cạnh thành phố Mithilā, đã thuyết giảng Giáo Pháp nhằm việc dứt bỏ tất cả khổ đau cho các sanh linh.</p>
+<p class="viet">Này ông Bà-la-môn, sau khi lắng nghe Giáo Pháp không có mầm mống tái sanh của vị A-la-hán ấy, tại nơi ấy, với Chánh Pháp đã được nhận thức, tôi đã xua tan nỗi sầu muộn về những đứa con trai.’</p>
+<p class="viet">‘Tôi đây cũng sẽ đi về phía thành phố Mithilā. Có lẽ đức Thế Tôn ấy có thể giúp cho tôi giải thoát khỏi tất cả khổ đau.’ Vị Bà-la-môn đã nhìn thấy đức Phật, bậc đã được hoàn toàn giải thoát, không còn mầm mống tái sanh.</p>
+<p class="viet">Đấng Hiền Trí, bậc đã đi đến bờ kia của khổ đau, đã thuyết giảng Giáo Pháp cho vị (Bà-la-môn) ấy về Khổ, về sự sanh lên của Khổ, về sự vượt qua Khổ, và về Thánh Đạo tám chi phần đưa đến sự yên lặng của Khổ.</p>
+<p class="viet">Tại nơi ấy, với Chánh Pháp đã được nhận thức, vị ấy đã tự mình thích thú với việc xuất gia. Sau ba đêm, Sujāta đã chạm đến ba Minh.</p>
+<p class="viet">‘Này người đánh xe, hãy đến. Ngươi hãy đi, hãy đưa cỗ xe này về. Hãy chúc bà Bà-la-môn được mạnh khỏe (và nói rằng): Giờ đây, ông Bà-la-môn đã xuất gia. Sau ba đêm, Sujāta đã chạm đến ba Minh.’</p>
+<p class="viet">Và sau đó, người đánh xe đã nhận lấy cỗ xe và một ngàn (đồng tiền) rồi đã chúc bà Bà-la-môn được mạnh khỏe (và nói rằng): ‘Giờ đây, ông Bà-la-môn đã xuất gia. Sau ba đêm, Sujāta đã chạm đến ba Minh.’</p>
+<p class="viet">‘Này người đánh xe, sau khi biết được ông Bà-la-môn có được ba Minh, tôi cho ông một bình bát đầy với cỗ xe đã thắng ngựa này, và luôn cả một ngàn (đồng tiền).’</p>
+<p class="viet">‘Thưa bà Bà-la-môn, hãy để cỗ xe đã thắng ngựa này và luôn cả một ngàn (đồng tiền) lại cho chính bà. Tôi cũng sẽ xuất gia trong sự chứng minh của bậc có trí tuệ cao quý.’</p>
+<p class="viet">‘Sau khi từ bỏ voi, bò, ngựa, ngọc ma-ni, nhẫn, và tài sản gia đình dồi dào này, cha của con đã xuất gia. Này Sundarī, là người nữ thừa tự của gia đình, con hãy thọ hưởng các của cải.’</p>
+<p class="viet">‘Sau khi từ bỏ voi, bò, ngựa, ngọc ma-ni, nhẫn, và tài sản gia đình đáng yêu này, cha của con đã xuất gia, bị khổ sở vì nỗi sầu muộn về đứa con trai. Con cũng sẽ xuất gia, bị khổ sở vì nỗi sầu muộn về người em trai.’</p>
+<p class="viet">‘Này Sundarī, mong rằng ý định ấy của con, điều mà con ước nguyện, được thành tựu. Đồ ăn do đã đứng (chờ đợi), sự khất thực, và y may bằng vải quăng bỏ, trong khi chịu đựng những điều ấy, con sẽ không còn lậu hoặc ở đời kế tiếp.’</p>
+<p class="viet">‘Thưa ni sư, trong khi con là cô ni tu tập sự, Thiên nhãn (của con) được trong sạch, con biết đời sống trước đây, nơi con đã sống trước đây.</p>
+<p class="viet">Thưa đấng tốt lành, thưa bậc chói sáng của hội chúng trưởng lão ni, ba Minh đã được (con) thành tựu, lời dạy của đức Phật đã được thực hành.</p>
+<p class="viet">Thưa ni sư, hãy cho phép con; con muốn đi đến Sāvatthi. Con sẽ rống tiếng rống của sư tử trong sự chứng minh của đức Phật tối cao.’</p>
+<p class="viet">‘Này Sundarī, ngươi hãy nhìn xem bậc Đạo Sư có sắc màu vàng, có làn da màu vàng, bậc thuần phục những kẻ chưa được thuần phục, đấng Toàn Giác, không có sự sợ hãi từ bất cứ đâu.</p>
+<p class="viet">Ngài hãy nhìn Sundarī đang đi đến, đã được hoàn toàn giải thoát, không còn mầm mống tái sanh, có sự luyến ái đã được xa lìa, không còn bị ràng buộc, có phận sự đã làm xong, không còn lậu hoặc.’</p>
+<p class="viet">‘Bạch đấng Đại Hùng, sau khi rời khỏi Bārāṇasī, con đã đi đến để gặp Ngài. Nữ đệ tử Sundarī xin đảnh lễ hai bàn chân của Ngài.</p>
+<p class="viet">Ngài là đức Phật. Ngài là bậc Đạo Sư. Bạch đấng Bà-la-môn, con là người con gái chính thống của Ngài, đã được sanh ra từ miệng, có phận sự đã làm xong, không còn lậu hoặc.’</p>
+<p class="viet">‘Này vị ni hiền thiện, cô đây có việc đã đi đến tốt đẹp, do đó cô có việc đã đi đến không xấu xa. Bởi vì những người đã được thuần phục đi đến như vậy, đã được đảnh lễ hai bàn chân của bậc Đạo Sư, có luyến ái đã được xa lìa, không bị ràng buộc, có phận sự đã làm xong, không còn lậu hoặc.’”</p>
+<p class="viet">Trưởng lão ni Sundarī đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Sundarī.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig13.4/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig13.4</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

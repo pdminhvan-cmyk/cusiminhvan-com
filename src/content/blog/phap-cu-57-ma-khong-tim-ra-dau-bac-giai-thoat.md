@@ -49,6 +49,17 @@ Tìm mãi không ra, Ma vương hiện hình một thanh niên ôm cây đàn, �
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà diễn ý: "Giới đức đã viên mãn, nếp sống không buông lung, tâm định mà vượt thoát, thì lìa hẳn đường Ma." Ý vẫn trùng với câu Pāḷi — chỗ "lìa hẳn đường Ma" chính là vế "Ác ma không thấy đường".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 57: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Godhikattheraparinibbānavatthu<br/>Tesaṁ sampannasīlānaṁ,<br/>appamādavihārinaṁ;<br/>Sammadaññāvimuttānaṁ,<br/>māro maggaṁ na vindati.</p>
+<p class="viet">Giữa ai có giới hạnh,<br/>An trú không phóng dật,<br/>Chánh trí, chân giải thoát,<br/>Ác ma không thấy đường.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp57/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xâu bốn điều kiện thành một sợi dây: giới đức viên mãn (<span class="pali">sampannasīla</span>), sống không phóng dật (<span class="pali">appamādavihārī</span>), rồi nhờ **chánh trí** mà được **giải thoát** (<span class="pali">sammadaññā vimutta</span>). Kết quả: <span class="pali">māro maggaṁ na vindati</span> — Ma vương *không tìm ra đường*. Chữ "đường" ở đây rất gợi: Ma đi tìm một lối, một dấu vết, một chỗ để lần theo — và không có.

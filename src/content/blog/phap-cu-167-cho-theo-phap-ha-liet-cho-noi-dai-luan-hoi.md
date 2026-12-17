@@ -44,6 +44,17 @@ Sau cùng, chính Bậc Đạo Sư ngự đến nhà bà Visākhā. Nghe lại �
 
 <p class="kinh-note">Bản Hán <em>Pháp Cú kinh</em> 法句經 có phẩm <strong>Thế Tục</strong> 世俗品 tương ứng phẩm Thế Gian (Lokavagga) của Pāḷi, nhưng thứ tự và cách gộp kệ của bản Hán khác bản Pāḷi, nên câu Hán đối ứng chính xác với kệ 167 còn đang được tra cứu, đối chiếu. Phần phiên âm Hán-Việt sẽ bổ sung khi xác định đúng câu Hán — ở đây tạm để trống thay vì ghép một câu chưa chắc chắn.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 167: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Hīnaṁ dhammaṁ na seveyya,<br/>pamādena na saṁvase;<br/>Micchādiṭṭhiṁ na seveyya,<br/>na siyā lokavaḍḍhano.</p>
+<p class="viet">Chớ theo pháp hạ liệt,<br/>Chớ sống mặc, buông lung,<br/>Chớ tin theo tà kiến,<br/>Chớ tăng trưởng tục trần.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp167/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Điều đáng chú ý ở bài kệ này là điểm khởi phát của nó: không phải một tội lớn, mà **một nụ cười**. Vị tỳ-kheo trẻ không trộm cắp, không hại ai; thầy chỉ mỉm cười đáp lại một cô gái — rồi để nụ cười ấy kéo theo tự ái, giận dữ, lời qua tiếng lại. Đức Phật gọi tên cái gốc ẩn dưới nụ cười đó: nó *hướng về dục lạc*, và vì vậy nó là <span class="pali">hīna dhamma</span> — **pháp hạ liệt, pháp thấp kém**. Bài học không nằm ở chỗ "cấm cười", mà ở chỗ thấy rõ một tâm hành nhỏ đang nghiêng về đâu.

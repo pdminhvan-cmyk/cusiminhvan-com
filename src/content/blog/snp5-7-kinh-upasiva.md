@@ -58,6 +58,50 @@ Câu hỏi thứ sáu của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.7 - Kinh Upasīva: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">6. UPASĪVASUTTAṂ</p>
+<p class="viet">6. KINH UPASĪVA</p>
+<p class="pali">1073. Eko ahaṃ sakka mahantamoghaṃ (iccāyasmā upasīvo)<br/>anissito no visahāmi tārituṃ,<br/>ārammaṇaṃ brūhi samantacakkhu<br/>yaṃ nissito oghamimaṃ tareyyaṃ.</p>
+<p class="viet">1073. (Tôn giả Upasīva nói:) Thưa vị dòng Sakya, con, đơn độc, không nương tựa (nơi nào), không có khả năng vượt qua dòng lũ lớn. Thưa bậc Toàn Nhãn, xin ngài hãy nói về đối tượng; được nương tựa nơi ấy, con có thể vượt qua dòng lũ này.</p>
+<p class="pali">1074. Ākiñcaññaṃ pekkhamāno satīmā (upasīvāti bhagavā)<br/>natthīti nissāya tarassu oghaṃ,<br/>kāme pahāya virato kathāhi<br/>taṇhakkhayaṃ nattamahābhipassa.</p>
+<p class="viet">1074. (Đức Thế Tôn nói: Này Upasīva,) vị không trông mong vô sở hữu xứ, có niệm, sau khi nương tựa vào (ý niệm) không có gì, có thể vượt qua dòng lũ. Sau khi dứt bỏ các dục, đã xa lánh hẳn các điều nghi ngờ, ngươi hãy quán sát sự cạn kiệt của tham ái đêm và ngày.</p>
+<p class="pali">1075. Sabbesu kāmesu yo vītarāgo (iccāyasmā upasīvo)<br/>ākiñcaññaṃ nissito hitva yaññaṃ,<br/>saññāvimokkhe parame vimutto<br/>tiṭṭhe nu so tattha anānuyāyī.</p>
+<p class="viet">1075. (Tôn giả Upasīva nói:): Vị nào đã xa lìa sự luyến ái ở tất cả các dục, sau khi từ bỏ pháp (chứng đắc thấp thỏi) khác, không nương tựa vào vô sở hữu xứ, đã được giải thoát ở sự giải thoát tối thượng đối với tưởng, phải chăng vị ấy nên trụ lại ở nơi ấy, không đi theo nữa?</p>
+<p class="pali">1076. Sabbesu kāmesu yo vītarāgo (upasīvāti bhagavā)<br/>ākiñcaññaṃ nissito hitvā maññaṃ,<br/>saññāvimokkhe parame vimutto<br/>tiṭṭheyya so tattha anānuyāyī.</p>
+<p class="viet">1076. (Đức Thế Tôn nói: Này Upasīva,) vị nào đã xa lìa sự luyến ái ở tất cả các dục, sau khi từ bỏ pháp (chứng đắc thấp thỏi) khác, không nương tựa vào vô sở hữu xứ, đã được giải thoát ở sự giải thoát tối thượng đối với tưởng, vị ấy nên trụ lại ở nơi ấy, không đi theo nữa.</p>
+<p class="pali">1077. Tiṭṭhe ce so tattha anānuyāyī (iccāyasmā upasīvo)<br/>yugampi vassānaṃ samantacakkhu,<br/>tattheva so sīti siyā vimutto<br/>cavetha viññāṇaṃ tathāvidhassa.</p>
+<p class="viet">1077. (Tôn giả Upasīva nói:) Thưa bậc Toàn Nhãn, nếu vị ấy trụ lại ở nơi ấy, không đi theo nữa, thậm chí một số năm, có phải ngay tại chỗ ấy vị ấy có thể có sự mát mẻ, được giải thoát, và thức (tái sanh) của vị thuộc hạng như thế ấy có thể diệt tắt?</p>
+<p class="pali">1078. Acci yathā vātavegena khittā (upasīvāti bhagavā)<br/>atthaṃ paleti na upeti saṅkhaṃ,<br/>evaṃ munī nāmakāyā vimutto<br/>atthaṃ paleti na upeti saṅkhaṃ.</p>
+<p class="viet">1078. (Đức Thế Tôn nói: Này Upasīva,) giống như ngọn lửa đã bị dập tắt bởi lực đẩy của ngọn gió thời đi đến sự chấm dứt, không đạt đến danh xưng; tương tự như vậy, vị hiền trí đã được giải thoát khỏi danh thân (tập hợp các yếu tố thuộc về tâm) thời đi đến sự chấm dứt, không đạt đến danh xưng.</p>
+<p class="pali">1079. Atthaṃgato so uda vā so natthi (iccāyasmā upasīvo)<br/>udāhu ve sassatiyā arogo,<br/>taṃ me munī sādhu viyākarohi<br/>tathā hi te vidito esa dhammo.</p>
+<p class="viet">1079. (Tôn giả Upasīva nói:) Có phải vị ấy đi đến sự chấm dứt hay vị ấy không có (hiện hữu), hay là vị ấy thật sự ở vào trạng thái trường tồn, vô bệnh? Thưa bậc hiền trí, xin ngài hãy khéo léo giảng rõ điều ấy cho con, bởi vì pháp này đã được ngài biết đúng theo bản thể.</p>
+<p class="pali">1080. Atthaṃgatassa na pamāṇamatthi (upasīvāti bhagavā)<br/>yena naṃ vajjuṃ taṃ tassa natthi,<br/>sabbesu dhammesu samūhatesu<br/>samūhatā vādapathāpi sabbeti.</p>
+<p class="viet">1080. (Đức Thế Tôn nói: Này Upasīva,) đối với vị đã đi đến sự chấm dứt, thì không có sự ước lượng (phỏng đoán). Với điều nào người ta có thể nói về vị ấy, thì điều ấy không còn có đối với vị ấy. Khi tất cả các pháp đã được bứng lên, các nền tảng cho việc nói đến cũng được bứng lên.</p>
+<p class="pali">Upasīvasuttaṃ chaṭṭhaṃ.</p>
+<p class="viet">Kinh Upasīva là thứ sáu.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#06" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.7) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.7 Upasīvamāṇavapucchā</p>
+<p class="pali">“Eko ahaṁ sakka mahantamoghaṁ, (iccāyasmā upasīvo) Anissito no visahāmi tārituṁ; Ārammaṇaṁ brūhi samantacakkhu, Yaṁ nissito oghamimaṁ tareyyaṁ”.</p>
+<p class="pali">“Ākiñcaññaṁ pekkhamāno satimā, (upasīvāti bhagavā) Natthīti nissāya tarassu oghaṁ; Kāme pahāya virato kathāhi, Taṇhakkhayaṁ nattamahābhipassa”.</p>
+<p class="pali">“Sabbesu kāmesu yo vītarāgo, (iccāyasmā upasīvo) Ākiñcaññaṁ nissito hitvā maññaṁ; Saññāvimokkhe parame vimutto, Tiṭṭhe nu so tattha anānuyāyī”.</p>
+<p class="pali">“Sabbesu kāmesu yo vītarāgo, (upasīvāti bhagavā) Ākiñcaññaṁ nissito hitvā maññaṁ; Saññāvimokkhe parame vimutto, Tiṭṭheyya so tattha anānuyāyī”.</p>
+<p class="pali">“Tiṭṭhe ce so tattha anānuyāyī, Pūgampi vassānaṁ samantacakkhu; Tattheva so sītisiyā vimutto, Cavetha viññāṇaṁ tathāvidhassa”.</p>
+<p class="pali">“Accī yathā vātavegena khittā, (upasīvāti bhagavā) Atthaṁ paleti na upeti saṅkhaṁ; Evaṁ munī nāmakāyā vimutto, Atthaṁ paleti na upeti saṅkhaṁ”.</p>
+<p class="pali">“Atthaṅgato so uda vā so natthi, Udāhu ve sassatiyā arogo; Taṁ me munī sādhu viyākarohi, Tathā hi te vidito esa dhammo”.</p>
+<p class="pali">“Atthaṅgatassa na pamāṇamatthi, (upasīvāti bhagavā) Yena naṁ vajjuṁ taṁ tassa natthi; Sabbesu dhammesu samohatesu, Samūhatā vādapathāpi sabbe”ti. Upasīvamāṇavapucchā chaṭṭhī.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.7/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.7</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Xin một chỗ nương (1073-1074).** Lời đáp: "ngươi hãy quán sát sự cạn kiệt của tham ái đêm và ngày."

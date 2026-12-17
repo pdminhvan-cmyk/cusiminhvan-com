@@ -57,6 +57,47 @@ Kinh gồm bảy kệ (326-332), không có văn xuôi dẫn truyện. Kệ đ�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.9 - Kinh Với Giới Gì: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">9. KIṂSĪLASUTTAṂ</p>
+<p class="viet">9. KINH VỚI GIỚI GÌ</p>
+<p class="pali">326. Kiṃsīlo kiṃsamācāro kāni kammāni brūhayaṃ,<br/>naro sammā niviṭṭhassa uttamatthañca pāpuṇe.</p>
+<p class="viet">326. Với giới gì, với sở hành gì, trong lúc làm tăng trưởng các nghiệp gì, một người có thể được tiến vào một cách đúng đắn và có thể đạt được mục đích tối thượng?</p>
+<p class="pali">327. Vuddhāpacāyī anusuyyako siyā<br/>kālaññū cassa garunaṃ dassanāya,<br/>dhammiṃ kathaṃ erayitaṃ khaṇaññū<br/>suṇeyya sakkacca subhāsitāni.</p>
+<p class="viet">327. Nên có sự tôn kính các bậc trưởng thượng, không nên ganh tỵ, và nên biết thời điểm để yết kiến các vị thầy, nên biết thời khắc buổi thuyết giảng Pháp được bắt đầu, nên nghiêm chỉnh lắng nghe các lời đã được khéo nói.</p>
+<p class="pali">328. Kālena gacche garunaṃ sakāsaṃ<br/>thambhaṃ niraṃkatvā nivātavutti,<br/>atthaṃ dhammaṃ saṃyamaṃ brahmacariyaṃ<br/>anussare ceva samācare ca.</p>
+<p class="viet">328. Nên đi đến trình diện các vị thầy đúng thời điểm, nên dẹp bỏ sự bướng bỉnh, có lối cư xử khiêm nhường, về ý nghĩa (lời giảng), Giáo Pháp, sự tự kiềm chế, và Phạm hạnh, chẳng những nên ghi nhớ mà còn nên hành trì.</p>
+<p class="pali">329. Dhammārāmo dhammarato<br/>dhamme ṭhito dhammavinicchayaññū,<br/>no vācare dhammasandosavādaṃ<br/>nīyetha tacchehi subhāsitehi.</p>
+<p class="viet">329. Có sự vui thích ở Giáo Pháp, ưa thích Giáo Pháp, đứng vững ở Giáo Pháp, biết xét đoán về Giáo Pháp, không nên tạo ra lời nói gây hại cho Giáo Pháp, nên được dẫn dắt bởi những sự thật đã được khéo nói.</p>
+<p class="pali">330. Hassaṃ jappaṃ paridevaṃ padosaṃ<br/>māyākataṃ kuhakaṃ giddhimānaṃ,<br/>sārambhakakkasakasāva mucchaṃ<br/>hitvā care vītamado ṭhitatto.</p>
+<p class="viet">330. Nên từ bỏ sự cười giỡn, việc nói vô bổ, sự than vãn, sự nổi sân, việc làm xảo trá, sự giả dối, sự thèm khát, và ngã mạn, sự hung hăng, sự thô lỗ, các uế trược, sự mê mẩn, và nên sống xa lìa sự đam mê, với bản thân đã được ổn định.</p>
+<p class="pali">331. Viññātasārāni subhāsitāni<br/>sutañca viññātasamādhisāraṃ,<br/>na tassa paññā ca sutañca vaḍḍhati<br/>yo sāhaso hoti naro pamatto.</p>
+<p class="viet">331. Các cốt lõi đã được nhận thức là các lời đã được khéo nói. Điều đã được nghe và điều đã được nhận thức là cốt lõi của định. Người nam nào nóng nảy và xao lãng, tuệ và điều đã được nghe của người ấy không tăng trưởng.</p>
+<p class="pali">332. Dhamme ca ye ariyapavedite ratā<br/>anuttarā te vacasā manasā kammanā ca,<br/>te santisoraccasamādhisaṇṭhitā<br/>sutassa paññāya ca sāramajjhagūti.</p>
+<p class="viet">332. Những người nào thích thú ở Giáo Pháp đã được tuyên thuyết bởi bậc Thánh nhân, những người ấy là không vượt hơn được về lời nói, về ý, và về hành động, những người ấy đã đứng vững ở sự an tịnh, ở sự hiền hòa, và ở định, họ đã đạt đến cốt lõi của điều đã được nghe và của tuệ.</p>
+<p class="pali">Kiṃsīlasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Với Giới Gì.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.9) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.9 Kiṁsīlasutta</p>
+<p class="pali">“Kiṁsīlo kiṁsamācāro, kāni kammāni brūhayaṁ; Naro sammā niviṭṭhassa, uttamatthañca pāpuṇe”.</p>
+<p class="pali">“Vuḍḍhāpacāyī anusūyako siyā, Kālaññū cassa garūnaṁ dassanāya; Dhammiṁ kathaṁ erayitaṁ khaṇaññū, Suṇeyya sakkacca subhāsitāni.</p>
+<p class="pali">Kālena gacche garūnaṁ sakāsaṁ, Thambhaṁ niraṅkatvā nivātavutti; Atthaṁ dhammaṁ saṁyamaṁ brahmacariyaṁ, Anussare ceva samācare ca.</p>
+<p class="pali">Dhammārāmo dhammarato, Dhamme ṭhito dhammavinicchayaññū; Nevācare dhammasandosavādaṁ, Tacchehi nīyetha subhāsitehi.</p>
+<p class="pali">Hassaṁ jappaṁ paridevaṁ padosaṁ, Māyākataṁ kuhanaṁ giddhi mānaṁ; Sārambhaṁ kakkasaṁ kasāvañca mucchaṁ, Hitvā care vītamado ṭhitatto.</p>
+<p class="pali">Viññātasārāni subhāsitāni, Sutañca viññātasamādhisāraṁ; Na tassa paññā ca sutañca vaḍḍhati, Yo sāhaso hoti naro pamatto.</p>
+<p class="pali">Dhamme ca ye ariyapavedite ratā, Anuttarā te vacasā manasā kammunā ca; Te santisoraccasamādhisaṇṭhitā, Sutassa paññāya ca sāramajjhagū”ti. Kiṁsīlasuttaṁ navamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.9/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.9</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Câu hỏi (kệ 326).** "Với giới gì, với sở hành gì, trong lúc làm tăng trưởng các nghiệp gì, một người có thể được tiến vào một cách đúng đắn và có thể đạt được mục đích tối thượng?"

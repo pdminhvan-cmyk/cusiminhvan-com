@@ -48,6 +48,17 @@ Rồi Ngài kết lại bằng một hình ảnh của núi rừng: *"Này các 
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý qua hình ảnh song song: người <em>không giữ giới</em> thì ác hạnh cứ "lan bò quấn siết như dây leo" (<span class="han">滋蔓如藤</span>) — trùng với chữ Pāḷi <span class="pali">māluvā</span> (dây leo) quấn chết cây <span class="pali">sāla</span> (sa-la) trong câu gốc.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 162: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Devadattavatthu<br/>Yassa accantadussilyaṁ,<br/>māluvā sālamivotthataṁ;<br/>Karoti so tathattānaṁ,<br/>yathā naṁ icchatī diso.</p>
+<p class="viet">Phá giới quá trầm trọng,<br/>Như dây leo bám cây,<br/>Gieo hại cho tự thân,<br/>Như kẻ thù mong ước.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp162/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ dựng lên một hình ảnh rất cụ thể của rừng già. Cây sa-la (<span class="pali">sāla</span>) đứng thẳng, vững chãi; dây leo māluvā (<span class="pali">māluvā</span>) mọc dưới gốc, ban đầu mảnh mai vô hại. Nhưng nó cứ bò lên, quấn quanh, siết dần — và đến một ngày chính cái cây to khoẻ ấy khô héo mà chết, không phải vì ai chặt, mà vì vật nó dung chứa ngay trên thân mình. Sự phá giới, theo Đức Phật, hoạt động y hệt: nó không đến từ bên ngoài, nó mọc lên **từ chính người ấy** rồi quay lại bóp nghẹt người ấy.

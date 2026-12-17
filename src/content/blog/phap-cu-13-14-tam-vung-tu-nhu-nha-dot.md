@@ -46,6 +46,18 @@ Chuyện lan ra, các tỳ-kheo huynh đệ gọi thẳng Nan-đà là "người
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>"Cái ốc bất mật, thiên vũ tắc lậu; ý bất duy hành, dâm dật vi xuyên. Cái ốc thiện mật, vũ tắc bất lậu; nhiếp ý duy hành, dâm dật bất sinh."</em><br/>
 <strong>Nghĩa từ:</strong> 蓋屋 <em>cái ốc</em> = lợp nhà, mái nhà · 不密 <em>bất mật</em> = (lợp) không kín · 天雨 <em>thiên vũ</em> = mưa trời · 則漏 <em>tắc lậu</em> = thì dột · 意 <em>ý</em> = tâm ý · 惟行 <em>duy hành</em> = chuyên tu tập, chuyên chú hành trì · 淫泆 <em>dâm dật</em> = tham dục buông lung · 為穿 <em>vi xuyên</em> = bị xuyên thủng (thấm vào) · 攝意 <em>nhiếp ý</em> = thu nhiếp tâm ý · 善密 <em>thiện mật</em> = lợp khéo, kín khít · 不生 <em>bất sinh</em> = không sinh khởi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 13–14: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Nandattheravatthu<br/>Yathā agāraṁ ducchannaṁ,<br/>vuṭṭhī samativijjhati;<br/>Evaṁ abhāvitaṁ cittaṁ,<br/>rāgo samativijjhati.</p>
+<p class="pali">Yathā agāraṁ suchannaṁ,<br/>vuṭṭhī na samativijjhati;<br/>Evaṁ subhāvitaṁ cittaṁ,<br/>rāgo na samativijjhati.</p>
+<p class="viet">Như ngôi nhà vụng lợp,<br/>Mưa liền xâm nhập vào.<br/>Cũng vậy tâm không tu,<br/>Tham dục liền xâm nhập.<br/><br/>Như ngôi nhà khéo lợp,<br/>Mưa không xâm nhập vào.<br/>Cũng vậy tâm khéo tu,<br/>Tham dục không xâm nhập.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp13/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ là một cặp sinh đôi — đúng tinh thần phẩm Song Yếu — chỉ khác nhau một chữ mà xoay hẳn hai chiều. Hình ảnh trung tâm rất đời: một **mái nhà**. Nhà lợp vụng, lợp hở thì mưa cứ thế rỉ vào, thấm dột; nhà lợp kín thì bao nhiêu mưa cũng không lọt. Đức Phật mượn đúng cái ai cũng từng thấy đó để nói về tâm: "mưa" chính là <span class="pali">rāga</span> — tham dục, lòng ái nhiễm; còn "mái nhà" là tâm ta.

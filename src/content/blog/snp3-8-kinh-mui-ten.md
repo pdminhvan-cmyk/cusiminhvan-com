@@ -71,6 +71,86 @@ Bản TTPV không có văn xuôi duyên khởi; kinh mở thẳng bằng kệ 57
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#08" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.8 - Kinh Mũi Tên: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">8. SALLASUTTAṂ</p>
+<p class="viet">8. KINH MŨI TÊN</p>
+<p class="pali">577. Animittamanaññātaṃ maccānaṃ idha jīvitaṃ,<br/>kasirañca parittañca tañca dukkhena saññutaṃ.</p>
+<p class="viet">577. Mạng sống của loài người ở đây là không có sự báo hiệu, không được biết chắc, khó khăn, ngắn ngủi, và nó bị gắn liền với khổ đau.</p>
+<p class="pali">578. Na hi so upakkamo atthi yena jātā na mīyare,<br/>jarampi patvā maraṇaṃ evaṃdhammā hi pāṇino.</p>
+<p class="viet">578. Thật sự không có phương thức nào khiến cho những kẻ đã được sanh ra (sẽ) không chết; sau khi đạt đến tuổi già (hay chưa đạt đến) cũng sẽ có cái chết, bởi vì các sinh mạng có quy luật là như vậy.</p>
+<p class="pali">579. Phalānamiva pakkānaṃ pāto patanato bhayaṃ,<br/>evaṃ jātānamaccānaṃ niccaṃ maraṇato bhayaṃ.</p>
+<p class="viet">579. Tựa như nỗi sợ hãi về sự rơi rụng vào buổi sáng của những trái cây đã chín, nỗi sợ hãi thường xuyên về sự chết của những con người đã được sanh ra là như vậy.</p>
+<p class="pali">580. Yathāpi kumbhakārassa katā mattikabhājanā,<br/>sabbe bhedanapariyantā evaṃ maccāna jīvitaṃ.</p>
+<p class="viet">580. Cũng giống như bát đĩa bằng đất sét đã được làm ra bởi người thợ gốm, tất cả có sự bể vỡ là chặng cuối, mạng sống của loài người là như vậy.</p>
+<p class="pali">581. Daharā ca mahantā ca ye bālā ye ca paṇḍitā,<br/>sabbe maccuvasaṃ yanti sabbe maccuparāyanā.</p>
+<p class="viet">581. Những ai ngu si và những ai sáng suốt, các trẻ con và những người lớn, tất cả đều sa vào quyền lực của thần chết, tất cả đều có sự chết là nơi cuối cùng.</p>
+<p class="pali">582. Tesaṃ maccuparetānaṃ gacchataṃ paralokato,<br/>na pitā tāyate puttaṃ ñātī vā pana ñātake.</p>
+<p class="viet">582. Khi những người ấy đã bị chế ngự bởi thần chết và đang đi đến thế giới khác, người cha không thể bảo vệ con trai, hoặc ngay cả thân nhân không thể bảo vệ các quyến thuộc.</p>
+<p class="pali">583. Pekkhataṃ yeva ñātīnaṃ passa lālapataṃ puthu,<br/>ekameko ca maccānaṃ govajjho viya nīyati.</p>
+<p class="viet">583. Ngươi hãy nhìn xem, trong số các thân quyến thật sự đang xem xét, đang than khóc thê thảm, từng người một trong số loài người bị đưa đi, ví như loài bò là để giết thịt.  Theo Chú Giải, đức Phật có nam cư sĩ là người hộ độ. Người này có đứa con trai vừa mới mất, và vì sầu muộn nên không dùng vật thực đã bảy ngày. Thương tình, đức Phật đã ngự đến nhà nam cư sĩ ấy để giáo hóa (SnA. ii, 457).</p>
+<p class="pali">584. Evamabbhāhato loko maccunā ca jarāya ca,<br/>tasmā dhīrā na socanti viditvā lokapariyāyaṃ.</p>
+<p class="viet">584. Thế gian bị hành hạ như vậy bởi cái chết và sự già; vì thế sau khi biết được bản thể của thế gian các bậc sáng trí không sầu muộn.</p>
+<p class="pali">585. Yassa maggaṃ na jānāsi āgatassa gatassa vā,<br/>ubho ante asampassaṃ niratthaṃ paridevasi.</p>
+<p class="viet">585. Ngươi không biết lộ trình đi đến (sanh) hoặc ra đi (chết) của kẻ ấy, trong khi không nhìn thấy cả hai chặng, ngươi than vãn một cách vô ích.</p>
+<p class="pali">586. Paridevayamāno ce kañci atthaṃ udabbahe,<br/>sammūḷho hiṃsamattānaṃ kayirā cenaṃ vicakkhaṇo.</p>
+<p class="viet">586. Nếu trong lúc than vãn, trong lúc hành hạ bản thân, kẻ bị mê muội có thể tạo nên lợi ích nào đó, thì người khôn khéo cũng nên làm điều ấy.</p>
+<p class="pali">587. Na hi runtena sokena santiṃ pappoti cetaso,<br/>bhīyassuppajjate dukkhaṃ sarīraṃ upahaññati.</p>
+<p class="viet">587. Hiển nhiên với việc khóc lóc, với sự sầu muộn, thì không đạt được sự an tịnh của tâm, khổ đau sanh lên cho người này còn nhiều hơn; cơ thể của người này bị tổn hại.</p>
+<p class="pali">588. Kiso vivaṇṇo bhavati hiṃsamattānamattanā,<br/>na tena petā pālenti niratthā paridevanā.</p>
+<p class="viet">588. Trong khi tự mình hãm hại mình, (người này) trở nên gầy ốm, xuống sắc, những người đã quá vãng không được trợ giúp do việc ấy; sự than vãn là không có lợi ích.</p>
+<p class="pali">589. Sokamappajahaṃ jantu bhiyyo dukkhaṃ nigacchati,<br/>anutthunanto kālakataṃ sokassa vasamanvagū.</p>
+<p class="viet">589. Trong khi không dứt bỏ sầu muộn, con người đọa vào khổ đau nhiều hơn nữa; trong khi khóc lóc kẻ đã quá vãng, con người chịu sự tác động của sầu muộn.</p>
+<p class="pali">590. Aññepi passa gamine yathākammūpage nare,<br/>maccuno vasamāgamma phandantevidha pāṇino.</p>
+<p class="viet">590. Hãy nhìn xem những kẻ khác cũng có sự ra đi, những con người đi theo nghiệp lực, các sinh mạng ở nơi này quả nhiên run rẩy sau khi rơi vào quyền lực của thần chết.</p>
+<p class="pali">591. Yena yena hi maññanti tato taṃ hoti aññathā,<br/>etādiso vinābhāvo passa lokassa pariyāyaṃ.</p>
+<p class="viet">591. Dầu họ suy nghĩ thế này thế khác, kết quả từ đó trở nên khác hẳn. Việc chia cách là như thế ấy; ngươi hãy nhìn xem bản thể của thế gian.</p>
+<p class="pali">592. Api ce vassasataṃ jīve bhīyo vā pana mānavo,<br/>ñātisaṅghā vinā hoti jānāti idha jīvitaṃ.</p>
+<p class="viet">592. Thậm chí nếu người trai trẻ có thể sống một trăm năm, hoặc hơn thế nữa, rồi cũng (sẽ) tách rời khỏi tập thể thân quyến, cũng (sẽ) từ bỏ mạng sống ở nơi này.</p>
+<p class="pali">593. Tasmā arahato sutvā vineyya paridevitaṃ,<br/>petaṃ kālakataṃ disvā na so labbhā mayā iti.</p>
+<p class="viet">593. Bởi thế, sau khi lắng nghe (lời giảng dạy của) bậc A-la-hán, nên chừa bỏ việc than vãn. Sau khi nhìn thấy người quá vãng đã lìa đời, (nên biết rằng) Người ấy không thể nào (trở lại) với ta.</p>
+<p class="pali">594. Yathā saraṇamādittaṃ vārinā parinibbuto,<br/>evampi dhīro sappañño paṇḍito kusalo naro,<br/>khippamuppatitaṃ sokaṃ vāto tūlaṃva dhaṃsaye.</p>
+<p class="viet">594. Giống như người có thể dùng nước dập tắt chỗ ở bị đốt cháy, cũng tương tự như thế, người can đảm, có trí tuệ, sáng suốt, thiện xảo có thể mau chóng xua tan sự sầu muộn đã được sanh khởi, tựa như làn gió thổi bay sợi bông gòn.</p>
+<p class="pali">595. Paridevaṃ pajappañca domanassañca attano,<br/>attano sukhamesāno abbahe sallamattano.</p>
+<p class="viet">595. Người tầm cầu sự an lạc cho bản thân nên nhổ lên mũi tên của mình, sự than vãn, sự khởi tham muốn, và nỗi ưu phiền của bản thân.</p>
+<p class="pali">596. Abbūḷhasallo asito santiṃ pappuyya cetaso,<br/>sabbasokaṃ atikkanto asoko hoti nibbutoti.</p>
+<p class="viet">596. Người có mũi tên đã được nhổ lên, không còn lệ thuộc, sau khi đã đạt được sự an tịnh của tâm, trong khi vượt qua mọi sầu muộn, trở thành không còn sầu muộn, được tịch tịnh.</p>
+<p class="pali">Sallasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Mũi Tên.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-08.htm#08" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.8) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.8 Sallasutta</p>
+<p class="pali">Animittamanaññātaṁ, maccānaṁ idha jīvitaṁ; Kasirañca parittañca, tañca dukkhena saṁyutaṁ.</p>
+<p class="pali">Na hi so upakkamo atthi, yena jātā na miyyare; Jarampi patvā maraṇaṁ, evaṁdhammā hi pāṇino.</p>
+<p class="pali">Phalānamiva pakkānaṁ, pāto patanato bhayaṁ; Evaṁ jātāna maccānaṁ, niccaṁ maraṇato bhayaṁ.</p>
+<p class="pali">Yathāpi kumbhakārassa, katā mattikabhājanā; Sabbe bhedanapariyantā, evaṁ maccāna jīvitaṁ.</p>
+<p class="pali">Daharā ca mahantā ca, ye bālā ye ca paṇḍitā; Sabbe maccuvasaṁ yanti, sabbe maccuparāyaṇā.</p>
+<p class="pali">Tesaṁ maccuparetānaṁ, gacchataṁ paralokato; Na pitā tāyate puttaṁ, ñātī vā pana ñātake.</p>
+<p class="pali">Pekkhataṁyeva ñātīnaṁ, passa lālapataṁ puthu; Ekamekova maccānaṁ, govajjho viya nīyati.</p>
+<p class="pali">Evamabbhāhato loko, Maccunā ca jarāya ca; Tasmā dhīrā na socanti, Viditvā lokapariyāyaṁ.</p>
+<p class="pali">Yassa maggaṁ na jānāsi, āgatassa gatassa vā; Ubho ante asampassaṁ, niratthaṁ paridevasi.</p>
+<p class="pali">Paridevayamāno ce, Kiñcidatthaṁ udabbahe; Sammūḷho hiṁsamattānaṁ, Kayirā ce naṁ vicakkhaṇo.</p>
+<p class="pali">Na hi ruṇṇena sokena, Santiṁ pappoti cetaso; Bhiyyassuppajjate dukkhaṁ, Sarīraṁ cupahaññati.</p>
+<p class="pali">Kiso vivaṇṇo bhavati, Hiṁsamattānamattanā; Na tena petā pālenti, Niratthā paridevanā.</p>
+<p class="pali">Sokamappajahaṁ jantu, Bhiyyo dukkhaṁ nigacchati; Anutthunanto kālaṅkataṁ, Sokassa vasamanvagū.</p>
+<p class="pali">Aññepi passa gamine, Yathākammupage nare; Maccuno vasamāgamma, Phandantevidha pāṇino.</p>
+<p class="pali">Yena yena hi maññanti, Tato taṁ hoti aññathā; Etādiso vinābhāvo, Passa lokassa pariyāyaṁ.</p>
+<p class="pali">Api vassasataṁ jīve, Bhiyyo vā pana māṇavo; Ñātisaṅghā vinā hoti, Jahāti idha jīvitaṁ.</p>
+<p class="pali">Tasmā arahato sutvā, Vineyya paridevitaṁ; Petaṁ kālaṅkataṁ disvā, Neso labbhā mayā iti.</p>
+<p class="pali">Yathā saraṇamādittaṁ, Vārinā parinibbaye; Evampi dhīro sapañño, Paṇḍito kusalo naro; Khippamuppatitaṁ sokaṁ, Vāto tūlaṁva dhaṁsaye.</p>
+<p class="pali">Paridevaṁ pajappañca, Domanassañca attano; Attano sukhamesāno, Abbahe sallamattano.</p>
+<p class="pali">Abbūḷhasallo asito, santiṁ pappuyya cetaso; Sabbasokaṁ atikkanto, asoko hoti nibbutoti. Sallasuttaṁ aṭṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.8/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.8</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Mạng sống mong manh (577-581).** Mạng sống "không có sự báo hiệu, không được biết chắc". Ví dụ cái bát: "Cũng giống như bát đĩa bằng đất sét đã được làm ra bởi người thợ gốm, tất cả có sự bể vỡ là chặng cuối".

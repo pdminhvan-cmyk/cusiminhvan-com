@@ -49,6 +49,18 @@ Làm xong, nữ thần đứng giữa không trung, chiếu hào quang vào phò
 
 <p class="kinh-note">Bản Hán 法句經 phẩm Ác Hạnh đặt hai câu đối nhau: <em>"Kẻ ác thấy phúc khi ác chưa chín, đến khi ác chín thì tự chịu tội; người lành gặp họa khi thiện chưa chín, đến khi thiện chín ắt hưởng phúc."</em> Ý trùng khít với cặp kệ Pāḷi — SuttaCentral xếp là Verse 17.5 và 17.6. (Chữ đầu <span class="han">𦾨</span> là tự dạng dị thể trong Đại Tạng, thường đọc <em>nghiệt</em>; chép đúng theo nguyên bản Taishō trên SuttaCentral.)</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 119–120: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Anāthapiṇḍikaseṭṭhivatthu<br/>Pāpopi passati bhadraṁ,<br/>Yāva pāpaṁ na paccati;<br/>Yadā ca paccati pāpaṁ,<br/>Atha pāpo pāpāni passati.</p>
+<p class="pali">Bhadropi passati pāpaṁ,<br/>Yāva bhadraṁ na paccati;<br/>Yadā ca paccati bhadraṁ,<br/>Atha bhadro bhadrāni passati.</p>
+<p class="viet">Người ác thấy là hiền,<br/>Khi ác chưa chín muồi.<br/>Khi ác nghiệp chín muồi,<br/>Người ác mới thấy ác.<br/><br/>Người hiền thấy là ác,<br/>Khi thiện chưa chín muồi.<br/>Khi thiện nghiệp chín muồi,<br/>Người hiền thấy là thiện.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp119/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ là một cặp sinh đôi, soi nhau qua một chữ then chốt: <span class="pali">paccati</span> — "chín", "muồi". Kệ 119 nói về kẻ ác; kệ 120 nói về người lành; nhưng cả hai chạy trên cùng một định luật: **quả chưa chín thì chưa hiện, và cái ta đang thấy trước mắt chưa chắc là quả của việc ta vừa làm.** Kẻ ác (<span class="pali">pāpo</span>) vẫn gặp điều tốt (<span class="pali">bhadraṁ</span>) — nhưng đó là quả lành gieo từ trước đang trổ, không phải phần thưởng cho cái ác hiện tại. Người lành (<span class="pali">bhadro</span>) có khi gặp điều dữ (<span class="pali">pāpaṁ</span>) — nhưng đó là dư báo cũ, không phải hình phạt cho việc thiện đang làm.

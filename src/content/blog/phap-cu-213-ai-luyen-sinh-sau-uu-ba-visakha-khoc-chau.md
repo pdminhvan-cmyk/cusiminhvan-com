@@ -42,6 +42,17 @@ Phật hỏi chuyện. Bà thưa: đứa cháu thân yêu, thật thà, trung t�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung - Phẩm Hảo Hỷ 好喜品 của T 210 chỉ có ba bài cùng khuôn (愛喜 / 好樂 / 貪欲) cho năm bài Pāli 212-216, nên chưa xác định chắc câu Hán tương ứng Dhp 213; tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 愛戀 <em>ái luyến</em> = thương mến, quyến luyến · 憂 <em>ưu</em> = sầu lo · 畏 <em>úy</em> = sợ hãi · 解脫 <em>giải thoát</em> = thoát ra khỏi</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 213: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Visākhāvatthu<br/>Pemato jāyatī soko,<br/>pemato jāyatī bhayaṁ;<br/>Pemato vippamuttassa,<br/>natthi soko kuto bhayaṁ.</p>
+<p class="viet">Ái luyến sinh sầu ưu,<br/>Ái luyến sinh sợ hãi.<br/>Ai giải thoát ái luyến<br/>Không sầu, đâu sợ hãi?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp213/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Từ khóa của bài kệ là <span class="pali">pema</span> - tình thương mến, sự quyến luyến. Khác với <span class="pali">piya</span> ở bài trước (cái mình quý), <span class="pali">pema</span> nghiêng về sợi dây tình cảm gắn mình với người khác.

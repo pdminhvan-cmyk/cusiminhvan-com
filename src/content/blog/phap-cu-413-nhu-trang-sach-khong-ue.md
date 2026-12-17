@@ -45,6 +45,17 @@ Nguyệt Quang xin Phật truyền "chú thuật", được dạy rằng chú th
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm hỷ vô cấu, như nguyệt thịnh mãn, báng hủy dĩ trừ, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 心喜 <em>tâm hỷ</em> = tâm hoan hỷ · 無垢 <em>vô cấu</em> = không nhơ · 如月 <em>như nguyệt</em> = như mặt trăng · 盛滿 <em>thịnh mãn</em> = tròn đầy · 謗毀 <em>báng hủy</em> = chê bai, hủy báng · 已除 <em>dĩ trừ</em> = đã dứt · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 413: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Candābhattheravatthu<br/>Candaṁva vimalaṁ suddhaṁ,<br/>vippasannamanāvilaṁ;<br/>Nandībhavaparikkhīṇaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Như trăng, sạch không uế<br/>Sáng trong và tịnh lặng,<br/>Hữu ái, được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp413/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chơi chữ với chính tên nhân vật. Người tên "ánh trăng" (<span class="pali">Candābha</span>) vốn có một thứ ánh sáng để người ta trả tiền sờ vào. Đức Phật chỉ cho một thứ trăng khác: trong sạch không vết (<span class="pali">vimalaṁ suddhaṁ</span>), trong suốt và không vẩn đục (<span class="pali">vippasannamanāvilaṁ</span>), và đã cạn hết sự ưa thích tái sinh (<span class="pali">nandībhavaparikkhīṇaṁ</span>).

@@ -47,6 +47,17 @@ Cũng ngay giờ phút đó, nơi Kỳ Viên, [Đức Phật](/tra-cuu/duc-phat/
 
 <p class="kinh-note">Bản Hán 法句經 tách câu kệ Pāḷi (một gāthā) thành <strong>hai bài</strong>: bài trước (SC Verse 176) cho vế "lên lầu trí tuệ, bỏ nguy được yên" <span class="han">已昇智慧閣，去危為即安</span>; bài sau (SC Verse 177) cho vế "bậc minh trí nhìn kẻ ngu, như núi với đất" <span class="han">明智觀於愚，譬如山與地</span>. Ghép lại, ý vẫn trùng khít với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 28: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākassapattheravatthu<br/>Pamādaṁ appamādena,<br/>yadā nudati paṇḍito;<br/>Paññāpāsādamāruyha,<br/>asoko sokiniṁ pajaṁ;<br/>Pabbataṭṭhova bhūmaṭṭhe,<br/>dhīro bāle avekkhati.</p>
+<p class="viet">Người trí dẹp phóng dật,<br/>Với hạnh không phóng dật,<br/>Leo lầu cao trí tuệ,<br/>Không sầu, nhìn khổ sầu,<br/>Bậc trí đứng núi cao,<br/>Nhìn kẻ ngu, đất bằng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp28/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở bằng một cặp từ đối nhau sát sạt: <span class="pali">pamādaṁ</span> (phóng dật, buông lung) và <span class="pali">appamādena</span> (bằng không-phóng-dật). Người trí không dẹp buông lung bằng cách gồng mình chịu đựng, mà bằng chính **hạnh tỉnh giác thường trực** — lấy cái ngược lại mà xoá cái kia, như lấy ánh sáng xoá bóng tối. Chữ <span class="pali">nudati</span> nghĩa là đẩy đi, hất đi: phóng dật bị đẩy khỏi tâm, không còn chỗ bám.

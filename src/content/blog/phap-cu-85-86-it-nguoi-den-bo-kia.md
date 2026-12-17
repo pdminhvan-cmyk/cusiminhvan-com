@@ -45,6 +45,18 @@ Hôm sau, các Tỳ-kheo đem chuyện ấy ra bàn trong giảng đường: ng�
 
 <p class="kinh-note">Bản Hán 法句經 dùng ảnh "vực sâu" (<span class="han">淵</span>) thay cho "bờ gần": cả thế gian chìm trong vực, hiếm người lội qua được bờ; ai thật lòng thiết tha với đạo, lãnh thọ giáo pháp chân chánh thì tới gần bờ kia, thoát chết là trên hết. Ý vẫn khớp với hai câu Pāḷi: <em>pāragāmī</em> (người qua bờ kia) và <em>maccudheyya</em> (cõi của Thần Chết).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 85–86: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dhammassavanattheravatthu<br/>Appakā te manussesu,<br/>ye janā pāragāmino;<br/>Athāyaṁ itarā pajā,<br/>tīramevānudhāvati.</p>
+<p class="pali">Ye ca kho sammadakkhāte,<br/>dhamme dhammānuvattino;<br/>Te janā pāramessanti,<br/>maccudheyyaṁ suduttaraṁ.</p>
+<p class="viet">Ít người giữa nhân loại,<br/>Đến được bờ bên kia,<br/>Còn số người còn lại,<br/>Xuôi ngược chạy bờ này.<br/><br/>Những ai hành trì pháp,<br/>Theo Chánh pháp khéo dạy,<br/>Sẽ đến bờ bên kia,<br/>Vượt ma lực khó thoát.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp85/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ vẽ ra một dòng sông. Một bên là <span class="pali">tīra</span> — **bờ này**, bờ của sinh tử, của tham-sân-si; bên kia là <span class="pali">pāra</span> — **bờ kia**, Niết-bàn. Câu 85 nói một sự thật không dễ nghe: giữa nhân loại, người thật sự qua được bờ kia (<span class="pali">pāragāmī</span>) chỉ là thiểu số; phần đông còn lại cứ <span class="pali">anudhāvati</span> — **chạy ngược chạy xuôi dọc bờ này**, loay hoay mà không rời bến. Chính cái đêm nghe pháp dở dang là hình ảnh sống động của câu ấy: ai cũng khởi hành, nhưng mấy ai đi tới.

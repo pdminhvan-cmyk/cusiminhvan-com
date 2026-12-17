@@ -43,6 +43,17 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phi thốc kết phát, danh vi Phạm chí; thành hành pháp hành, thanh bạch tắc hiền.</em><br/>
 <strong>Nghĩa từ:</strong> 非 <em>phi</em> = không phải · 結髮 <em>kết phát</em> = bện tóc · 名為梵志 <em>danh vi Phạm chí</em> = gọi là Phạm chí · 誠行 <em>thành hành</em> = sống chân thật · 法行 <em>pháp hành</em> = sống theo pháp · 清白 <em>thanh bạch</em> = trong sạch · 賢 <em>hiền</em> = bậc hiền</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 393: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Jaṭilabrāhmaṇavatthu<br/>Na jaṭāhi na gottena,<br/>na jaccā hoti brāhmaṇo;<br/>Yamhi saccañca dhammo ca,<br/>so sucī so ca brāhmaṇo.</p>
+<p class="viet">Được gọi Bà-la-môn,<br/>Không vì đầu bện tóc,<br/>Không chủng tộc, thọ sanh,<br/>Ai thật chân, chánh, tịnh,<br/>Mới gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp393/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gạt sang một bên ba thứ người ta hay dựa vào: mái tóc bện (<span class="pali">jaṭāhi</span>), dòng họ (<span class="pali">gottena</span>), sự sinh ra (<span class="pali">jaccā</span>). Thay vào đó là hai điều: chân thật (<span class="pali">sacca</span>) và pháp (<span class="pali">dhamma</span>), cùng với sự trong sạch (<span class="pali">sucī</span>).

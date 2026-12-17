@@ -58,6 +58,49 @@ Câu hỏi thứ bảy của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1]
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#07" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.8 - Kinh Nanda: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">7. NANDASUTTAṂ</p>
+<p class="viet">7. KINH NANDA</p>
+<p class="pali">1081. Santi loke munayo (iccāyasmā nando)<br/>janā vadanti tayidaṃ kathaṃsu,<br/>ñāṇūpapannaṃ no muniṃ vadanti<br/>udāhu ce jīvitenūpapannaṃ.</p>
+<p class="viet">1081. (Tôn giả Nanda nói:) Dân chúng nói rẳng: Có các vị ẩn sĩ ở thế gian, theo ngài điều này (có ý nghĩa) thế nào? Họ nói người đã thành tựu về trí là vị ẩn sĩ, hay là người đã thành tựu về lối sống?</p>
+<p class="pali">1082. Na diṭṭhiyā na sutiyā na ñāṇena (nandāti bhagavā)<br/>munīdha nanda kusalā vadanti,<br/>visenikatvā anīghā nirāsā<br/>caranti ye te munayoti brūmi.</p>
+<p class="viet">1082. (Đức Thế Tôn nói: Này Nanda,) không phải do quan điểm, không phải do học thức, không phải do trí, mà các bậc thiện đức ở nơi đây gọi là vị ẩn sĩ. Những người nào đã tiêu diệt đạo binh (ô nhiễm), sống không phiền muộn, không mong cầu, Ta nói rằng những người ấy là các vị ẩn sĩ.</p>
+<p class="pali">1083. Ye kecime samaṇabrāhmaṇā se (iccāyasmā nando)<br/>diṭṭhena sutenāpi vadanti suddhiṃ,<br/>sīlabbatenāpi vadanti suddhiṃ<br/>anekarūpena vadanti suddhiṃ<br/>kaccissu te bhagavā tattha yathā carantā<br/>atāru jātiñca jarañca mārisa<br/>pucchāmi taṃ bhagavā brūhi metaṃ.</p>
+<p class="viet">1083. (Tôn giả Nanda nói:) Bất cứ những Sa-môn và Bà-la-môn nào nói rằng sự trong sạch là do quan điểm và do học thức, nói rằng sự trong sạch là do giới và phận sự, nói rằng sự trong sạch là do nhiều hình thức, thưa đức Thế Tôn, có phải những vị ấy, trong lúc sống như thế ở nơi ấy, họ đã vượt qua sanh và già, thưa ngài? Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này.</p>
+<p class="pali">1084. Ye kecime samaṇabrāhmaṇā se (nandāti bhagavā)<br/>diṭṭhena sutenāpi vadanti suddhiṃ,<br/>sīlabbatenāpi vadanti suddhiṃ<br/>anekarūpena vadanti suddhiṃ<br/>kiñcāpi te tattha yathā caranti<br/>nātariṃsu jātijaranti brūmi.</p>
+<p class="viet">1084. (Đức Thế Tôn nói: Này Nanda,) bất cứ những vị Sa-môn và Bà-la-môn nào nói rằng sự trong sạch là do quan điểm và do học thức, nói rằng sự trong sạch là do giới và phận sự, nói rằng sự trong sạch là do nhiều hình thức, mặc dầu những vị ấy, trong lúc sống như thế ở nơi ấy, Ta nói rằng: Họ đã không vượt qua sanh và già.</p>
+<p class="pali">1085. Ye kecime samaṇabrāhmaṇā se (iccāyasmā nando)<br/>diṭṭhena sutenāpi1 vadanti suddhiṃ,<br/>sīlabbatenāpi vadanti suddhiṃ<br/>anekarūpena vadanti suddhiṃ.</p>
+<p class="viet">1085. (Tôn giả Nanda nói:) Bất cứ những vị Sa-môn và Bà-la-môn nào nói rằng sự trong sạch là do quan điểm và do học thức, nói rằng sự trong sạch là do giới và phận sự, nói rằng sự trong sạch là do nhiều hình thức.</p>
+<p class="pali">1086. Te ce muni brūsi anoghatiṇṇo<br/>atha ko carahi devamanussaloke,<br/>atāri jātiñca jarañca mārisa<br/>pucchāmi taṃ bhagavā brūhi metaṃ.</p>
+<p class="viet">1086. Thưa bậc hiền trí, nếu ngài nói rằng những vị ấy là không vượt qua dòng lũ, vậy giờ đây người nào ở thế giới chư Thiên và nhân loại đã vượt qua sanh và già, thưa ngài? Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này.</p>
+<p class="pali">1087. Nāhaṃ sabbe samaṇabrāhmaṇā se (nandā ti bhagavā)<br/>jātijarāya nivutāti brūmi:<br/>Ye sūdha diṭṭhaṃ va sutaṃ mutaṃ vā<br/>sīlabbataṃ vāpi pahāya sabbaṃ<br/>anekarūpampi pahāya sabbaṃ,<br/>taṇhaṃ pariññāya anāsavā se<br/>te ve narā oghatiṇṇāti brūmi.</p>
+<p class="viet">1087. (Đức Thế Tôn nói: Này Nanda,) Ta không nói rằng tất cả các vị Sa-môn và Bà-la-môn đều bị bao trùm bởi sanh và già. Ở đây, những vị nào đã dứt bỏ điều đã được thấy, hoặc đã được nghe, hoặc đã được cảm giác, hoặc tất cả giới và phận sự, hoặc đã dứt bỏ mọi hình thức nhiều loại, đã hiểu toàn diện về tham ái, không còn lậu hoặc, Ta nói rằng những con người ấy thật sự đã vượt qua dòng lũ.</p>
+<p class="pali">1088. Etābhinandāmi vaco mahesino (iccāyasmā nando)<br/>sukittitaṃ gotamanūpadhīkaṃ<br/>ye sūdha4 diṭṭhaṃ va sutaṃ mutaṃ vā<br/>sīlabbataṃ vāpi pahāya sabbaṃ<br/>anekarūpampi pahāya sabbaṃ,<br/>taṇhaṃ pariññāya anāsavā se<br/>ahampi te oghatiṇṇāti brūmīti.</p>
+<p class="viet">1088. (Tôn giả Nanda nói:) Thưa ngài Gotama, tôi thích thú lời nói này của bậc đại ẩn sĩ, đã khéo được giải bày, không liên quan đến mầm tái sanh. Ở đây, những vị nào đã dứt bỏ điều đã được thấy, hoặc đã được nghe, hoặc đã được cảm giác, hoặc tất cả giới và phận sự, hoặc đã dứt bỏ mọi hình thức nhiều loại, đã hiểu toàn diện về tham ái, không còn lậu hoặc, tôi cũng nói rằng những con người ấy thật sự đã vượt qua dòng lũ.</p>
+<p class="pali">Nandasuttaṃ sattamaṃ.</p>
+<p class="viet">Kinh Nanda là thứ bảy.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#07" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.8) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.8 Nandamāṇavapucchā</p>
+<p class="pali">“Santi loke munayo, (iccāyasmā nando) Janā vadanti tayidaṁ kathaṁsu; Ñāṇūpapannaṁ no muniṁ vadanti, Udāhu ve jīvitenūpapannaṁ”.</p>
+<p class="pali">“Na diṭṭhiyā na sutiyā na ñāṇena, (…) Munīdha nanda kusalā vadanti; Visenikatvā anīghā nirāsā, Caranti ye te munayoti brūmi”.</p>
+<p class="pali">“Ye kecime samaṇabrāhmaṇāse, (iccāyasmā nando) Diṭṭhassutenāpi vadanti suddhiṁ; Sīlabbatenāpi vadanti suddhiṁ, Anekarūpena vadanti suddhiṁ. Kaccissu te bhagavā tattha yatā carantā, Atāru jātiñca jarañca mārisa; Pucchāmi taṁ bhagavā brūhi me taṁ”.</p>
+<p class="pali">“Ye kecime samaṇabrāhmaṇāse, (nandāti bhagavā) Diṭṭhassutenāpi vadanti suddhiṁ; Sīlabbatenāpi vadanti suddhiṁ, Anekarūpena vadanti suddhiṁ; Kiñcāpi te tattha yatā caranti, Nātariṁsu jātijaranti brūmi”.</p>
+<p class="pali">“Ye kecime samaṇabrāhmaṇāse, (iccāyasmā nando) Diṭṭhassutenāpi vadanti suddhiṁ; Sīlabbatenāpi vadanti suddhiṁ, Anekarūpena vadanti suddhiṁ. Te ce muni brūsi anoghatiṇṇe, Atha ko carahi devamanussaloke; Atāri jātiñca jarañca mārisa, Pucchāmi taṁ bhagavā brūhi me taṁ”.</p>
+<p class="pali">“Nāhaṁ sabbe samaṇabrāhmaṇāse, (nandāti bhagavā) Jātijarāya nivutāti brūmi; Ye sīdha diṭṭhaṁ va sutaṁ mutaṁ vā, Sīlabbataṁ vāpi pahāya sabbaṁ. Anekarūpampi pahāya sabbaṁ, Taṇhaṁ pariññāya anāsavāse; Te ve narā oghatiṇṇāti brūmi”.</p>
+<p class="pali">“Etābhinandāmi vaco mahesino, Sukittitaṁ gotamanūpadhīkaṁ; Ye sīdha diṭṭhaṁ va sutaṁ mutaṁ vā, Sīlabbataṁ vāpi pahāya sabbaṁ. Anekarūpampi pahāya sabbaṁ, Taṇhaṁ pariññāya anāsavāse; Ahampi te oghatiṇṇāti brūmī”ti. Nandamāṇavapucchā sattamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.8/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.8</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Ai là ẩn sĩ (1081-1082).** "Những người nào đã tiêu diệt đạo binh (ô nhiễm), sống không phiền muộn, không mong cầu, Ta nói rằng những người ấy là ‘các vị ẩn sĩ.’"

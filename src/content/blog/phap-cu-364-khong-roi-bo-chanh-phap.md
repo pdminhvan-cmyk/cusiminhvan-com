@@ -43,6 +43,17 @@ Các tỳ-kheo đến thưa rằng Dhammārāma không có lòng kính Thế Tô
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lạc pháp dục pháp, tư duy an pháp, tỳ-kheo y pháp, chánh nhi bất phí.</em><br/>
 <strong>Nghĩa từ:</strong> 樂法 <em>lạc pháp</em> = vui với pháp · 欲法 <em>dục pháp</em> = ưa muốn pháp · 思惟 <em>tư duy</em> = suy nghĩ · 安法 <em>an pháp</em> = an trú nơi pháp · 依法 <em>y pháp</em> = nương theo pháp · 正 <em>chánh</em> = ngay thẳng · 不費 <em>bất phí</em> = không hao mất</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 364: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dhammārāmattheravatthu<br/>Dhammārāmo dhammarato,<br/>dhammaṁ anuvicintayaṁ;<br/>Dhammaṁ anussaraṁ bhikkhu,<br/>saddhammā na parihāyati.</p>
+<p class="viet">Vị tỳ-kheo thích Pháp,<br/>Mến pháp, suy tư Pháp.<br/>Tâm tư niệm chánh Pháp,<br/>Không rời bỏ chánh Pháp.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp364/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ <span class="pali">dhamma</span> xuất hiện ở cả bốn câu: thích pháp (<span class="pali">dhammārāmo</span>), mến pháp (<span class="pali">dhammarato</span>), suy tư pháp (<span class="pali">dhammaṁ anuvicintayaṁ</span>), nhớ nghĩ pháp (<span class="pali">dhammaṁ anussaraṁ</span>). Tên của vị Trưởng lão cũng chính là chữ đầu bài kệ.

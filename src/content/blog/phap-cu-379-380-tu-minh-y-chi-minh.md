@@ -45,6 +45,18 @@ Vài hôm sau thầy chứng [A-la-hán](/tra-cuu/a-la-han/) và thôi không ra
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đương tự sắc thân, nội dữ tâm tranh, hộ thân niệm đế, tỳ-kheo duy an. / Ngã tự vi ngã, kế vô hữu ngã, cố đương tổn ngã, điều nãi vi hiền.</em><br/>
 <strong>Nghĩa từ:</strong> 自勅 <em>tự sắc</em> = tự răn mình · 與心爭 <em>dữ tâm tranh</em> = tranh đấu với chính tâm · 護身 <em>hộ thân</em> = phòng hộ thân · 念諦 <em>niệm đế</em> = giữ chánh niệm · 惟安 <em>duy an</em> = chỉ có an lạc · 我自為我 <em>ngã tự vi ngã</em> = mình là chỗ nương của mình · 損我 <em>tổn ngã</em> = bớt cái tôi, tự chế · 調 <em>điều</em> = điều phục</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 379–380: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Naṅgalakulattheravatthu<br/>Attanā codayattānaṁ,<br/>paṭimaṁsetha attanā;<br/>So attagutto satimā,<br/>sukhaṁ bhikkhu vihāhisi.</p>
+<p class="pali">Attā hi attano nātho,<br/>ko hi nātho paro siyā;<br/>Attā hi attano gati,<br/>tasmā saṁyamamattānaṁ;<br/>Assaṁ bhadraṁva vāṇijo.</p>
+<p class="viet">Tự mình chỉ trích mình,<br/>Tự mình dò xét mình,<br/>Tỳ-kheo tự phòng hộ,<br/>Chánh niệm trú an lạc.<br/><br/>Tự mình y chỉ mình,<br/>Tự mình đi đến mình,<br/>Vậy hãy tự điều phục,<br/>Như khách buôn ngựa hiền.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp379/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đặt toàn bộ việc tu vào chữ "tự" (<span class="pali">attanā</span>): tự mình chỉ trích mình (<span class="pali">codayattānaṁ</span>), tự mình dò xét mình, rồi kết lại ở chỗ mình là chỗ nương của mình (<span class="pali">attā hi attano nātho</span>).

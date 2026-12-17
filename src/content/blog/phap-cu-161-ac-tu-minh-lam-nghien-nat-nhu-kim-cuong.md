@@ -49,6 +49,17 @@ Rồi Ngài kể lại chuyện xưa. Thuở ấy ở một làng biên địa t
 
 <p class="kinh-note">Bản Hán 法句經 diễn cô đọng thành bốn câu: <em>"Vốn do ta tạo, sau ta tự nhận; làm ác tự chuốc lấy, như kim cương khoan ngọc."</em> Đây là lối chuyển ý (không dịch sát từng chữ Pāḷi), nhưng mạch nghĩa — nghiệp do chính mình tạo rồi tự mình gánh, và hình ảnh kim cương nghiền ngọc — thì trùng khít với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 161: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākālaupāsakavatthu<br/>Attanā hi kataṁ pāpaṁ,<br/>Attajaṁ attasambhavaṁ;<br/>Abhimatthati dummedhaṁ,<br/>Vajiraṁvasmamayaṁ maṇiṁ.</p>
+<p class="viet">Điều ác tự mình làm,<br/>Tự mình sanh, mình tạo.<br/>Nghiền nát kẻ ngu si,<br/>Như kim cương, ngọc báu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp161/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Sức nặng của bài kệ dồn cả vào một chữ: <span class="pali">attanā</span> — *bởi chính mình*. Điều ác không từ đâu rơi xuống, không do ai gán cho: nó *do mình làm* (<span class="pali">attanā kataṁ</span>), *từ mình sinh* (<span class="pali">attajaṁ</span>), *do mình mà có* (<span class="pali">attasambhavaṁ</span>). Ba lần lặp lại cái "mình" ấy đóng chặt một sự thật: tác giả của nghiệp ác và người lãnh quả của nó là cùng một người.

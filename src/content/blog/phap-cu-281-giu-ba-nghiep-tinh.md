@@ -45,6 +45,17 @@ Trải qua một trăm năm bất an, hai vị tình cờ gặp lại trong mộ
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thận ngôn thủ ý niệm, thân bất thiện bất hành, như thị tam hành trừ, Phật thuyết thị đắc đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 慎言 <em>thận ngôn</em> = thận trọng lời nói · 守意 <em>thủ ý</em> = giữ gìn tâm ý · 身不善 <em>thân bất thiện</em> = việc ác nơi thân · 不行 <em>bất hành</em> = không làm · 三行 <em>tam hành</em> = ba hành (thân, khẩu, ý) · 得道 <em>đắc đạo</em> = chứng đạo</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 281: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sūkarapetavatthu<br/>Vācānurakkhī manasā susaṁvuto,<br/>Kāyena ca nākusalaṁ kayirā;<br/>Ete tayo kammapathe visodhaye,<br/>Ārādhaye maggamisippaveditaṁ.</p>
+<p class="viet">Lời nói được thận trọng,<br/>Tâm tư khéo hộ phòng,<br/>Thân chớ làm điều ác<br/>Hãy giữ ba nghiệp tịnh,<br/>Chứng đạo thánh nhân dạy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp281/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gọn gàng như một bảng tự kiểm: lời nói (<span class="pali">vācānurakkhī</span>), tâm ý (<span class="pali">manasā susaṁvuto</span>), thân (<span class="pali">kāyena ca nākusalaṁ kayirā</span>). Ba cửa ấy giữ được trong sạch - <span class="pali">ete tayo kammapathe visodhaye</span> - thì đạt đến con đường các bậc thánh đã dạy.

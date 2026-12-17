@@ -79,6 +79,116 @@ Kinh toàn bằng kệ (153-182), không có văn xuôi dẫn truyện. Hai nhâ
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.9 - Kinh Hemavata: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">9. HEMAVATASUTTAṂ</p>
+<p class="viet">9. KINH HEMAVATA</p>
+<p class="pali">153. Ajja paṇṇaraso uposatho (iti sātāgiro yakkho)<br/>divyā ratti upaṭṭhitā,<br/>anomanāmaṃ sāttharaṃ<br/>handa passāma gotamaṃ.</p>
+<p class="viet">153. (Dạ-xoa Sātāgira nói) Hôm nay là ngày mười lăm, ngày Uposatha, đêm rực rỡ đã đến rồi. Nào, chúng ta hãy diện kiến bậc Đạo Sư Gotama có danh xưng cao tột.</p>
+<p class="pali">154. Kacci mano supaṇihito (iti hemavato yakkho)<br/>sabbabhūtesu tādino,<br/>kacci iṭṭhe aniṭṭhe ca<br/>saṅkappassa vasīkatā.</p>
+<p class="viet">154. (Dạ-xoa Hemavata nói) Phải chăng tâm của bậc như thế ấy là đã được phát nguyện vững chắc hướng đến tất cả chúng sanh? Phải chăng tâm tư của vị này đã đạt đến quyền làm chủ ở đối tượng được ưa thích và không được ưa thích?</p>
+<p class="pali">155. Mano cassa supaṇihito (iti sātāgiro yakkho)<br/>sabbabhūtesu tādino,<br/>atho iṭṭhe aniṭṭhe ca<br/>saṅkappassa vasīkatā.</p>
+<p class="viet">155. (Dạ-xoa Sātāgira nói) Tâm của vị này, của bậc như thế ấy là đã được phát nguyện vững chắc hướng đến tất cả chúng sanh. Và tâm tư của vị này đã đạt đến quyền làm chủ ở đối tượng được ưa thích và không được ưa thích.</p>
+<p class="pali">156. Kacci adinnaṃ nādiyati (iti hemavato yakkho)<br/>kacci pāṇesu saññato,<br/>kacci ārā pamādamhā<br/>kacci jhānaṃ na riñcati.</p>
+<p class="viet">156. (Dạ-xoa Hemavata nói) Phải chăng vị ấy không lấy vật không được cho? Phải chăng vị ấy tự kiềm chế về các sanh mạng? Phải chăng vị ấy xa lìa sự xao lãng? Phải chăng vị ấy không bỏ phế việc tham thiền?</p>
+<p class="pali">157. Na so adinnaṃ ādiyati (iti sātāgiro yakkho)<br/>atho pāṇesu saññato,<br/>atho ārā pamādamhā<br/>buddho jhānaṃ na riñcati</p>
+<p class="viet">157. (Dạ-xoa Sātāgira nói) Ngài không lấy vật không được cho, đã tự kiềm chế về các sanh mạng, đã xa lìa sự xao lãng, đức Phật không bỏ phế việc tham thiền.</p>
+<p class="pali">158. Kacci musā na bhaṇati (iti hemavato yakkho)<br/>kacci na khīṇavyappatho,<br/>kacci vebhūtiyaṃ nāha<br/>kacci samphaṃ na bhāsati.</p>
+<p class="viet">158. (Dạ-xoa Hemavata nói) Phải chăng vị ấy không nói lời dối trá? Phải chăng vị ấy không có lời nói thô lỗ? Phải chăng vị ấy đã không nói lời phá hoại (đâm thọc)? Phải chăng vị ấy không nói nhảm nhí?</p>
+<p class="pali">159. Musā ca so na bhaṇati (iti sātāgiro yakkho)<br/>atho na khīṇavyappatho,<br/>atho vebhūtiyaṃ nāha<br/>mantā atthaṃ so bhāsati.</p>
+<p class="viet">159. (Dạ-xoa Sātāgira nói) Và vị ấy không nói lời dối trá, cũng không có lời nói thô lỗ, cũng đã không nói lời phá hoại (đâm thọc), là bậc trí, vị ấy nói điều có lợi ích.</p>
+<p class="pali">160. Kacci na rajjati kāmesu (iti hemavato yakkho)<br/>kacci cittaṃ anāvilaṃ,<br/>kacci mohaṃ atikkanto<br/>kacci dhammesu cakkhumā.</p>
+<p class="viet">160. (Dạ-xoa Hemavata nói) Phải chăng vị ấy không luyến ái ở các dục? Phải chăng tâm không bị vẩn đục? Phải chăng vị ấy vượt qua si mê? Phải chăng là bậc hữu nhãn về các pháp?</p>
+<p class="pali">161. Na so rajjati kāmesu (iti sātāgiro yakkho)<br/>atho cittaṃ anāvilaṃ,<br/>sabbamohaṃ atikkanto<br/>buddho dhammesu cakkhumā.</p>
+<p class="viet">161. (Dạ-xoa Sātāgira nói) Vị ấy không luyến ái ở các dục, và tâm không bị vẩn đục, Ngài vượt qua mọi si mê, đức Phật là bậc hữu nhãn về các pháp.</p>
+<p class="pali">162. Kacci vijjāya sampanno (iti hemavato yakkho)<br/>kacci saṃsuddhacāraṇo,<br/>kaccissa āsavā khīṇā<br/>kacci natthi punabbhavo.</p>
+<p class="viet">162. (Dạ-xoa Hemavata nói) Phải chăng vị ấy đã thành tựu về minh? Phải chăng vị ấy có sở hành hoàn toàn trong sạch? Phải chăng các lậu hoặc của vị này đã cạn kiệt? Phải chăng không có sự tái sanh lại nữa?</p>
+<p class="pali">163. Vijjāya ceva sampanno (iti sātāgiro yakkho)<br/>atho saṃsuddhacāraṇo,<br/>sabbassa āsavā khīṇā<br/>natthi tassa punabbhavo.</p>
+<p class="viet">163. (Dạ-xoa Sātāgira nói) Vị ấy hẳn nhiên đã thành tựu về minh, còn có sở hành hoàn toàn trong sạch, các lậu hoặc của vị này đã cạn kiệt, đối với vị ấy không có sự tái sanh lại nữa.</p>
+<p class="pali">164. Sampannaṃ munino cittaṃ kammanā vyappathena ca,<br/>vijjācaraṇasampannaṃ dhammato naṃ pasaṃsasi.</p>
+<p class="viet">164. Tâm của bậc hiền trí là được trọn vẹn với hành động và lời nói. Ngươi hãy thật lòng ca ngợi vị ấy, bậc đã thành tựu minh và hạnh.</p>
+<p class="pali">165. Sampannaṃ munino cittaṃ kammanā vyappathena ca,<br/>vijjācaraṇasampannaṃ dhammato anumodasi.</p>
+<p class="viet">165. Tâm của bậc hiền trí là được trọn vẹn với hành động và lời nói. Ngươi hãy thật lòng tùy hỷ với bậc đã thành tựu minh và hạnh.</p>
+<p class="pali">166. Sampannaṃ munino cittaṃ kammanā vyappathena ca,<br/>vijjācaraṇasampannaṃ handa passāma gotamaṃ.</p>
+<p class="viet">166. Tâm của bậc hiền trí là được trọn vẹn với hành động và lời nói. Nào, chúng ta hãy diện kiến vị Gotama, bậc đã thành tựu minh và hạnh.</p>
+<p class="pali">167. Eṇijaṅghaṃ kisaṃ vīraṃ appāhāraṃ alolupaṃ,<br/>muniṃ vanasmiṃ jhāyantaṃ ehi passāma gotamaṃ.</p>
+<p class="viet">167. Ngươi hãy đến, chúng ta hãy diện kiến vị Gotama, bậc hiền trí có bắp chân như của loài nai, gầy ốm, dũng cảm, ít vật thực, không tham đắm, đang tham thiền ở khu rừng.</p>
+<p class="pali">168. Sīhaṃvekacaraṃ nāgaṃ kāmesu anapekkhinaṃ,<br/>upasaṃkamma pucchāma maccupāsā pamocanaṃ.</p>
+<p class="viet">168. Sau khi đến gần bậc Long Tượng đang sống một mình tựa như loài sư tử, không mong mỏi về các dục, chúng ta hãy hỏi Ngài về sự thoát ra khỏi bẫy sập của tử thần.</p>
+<p class="pali">169. Akkhātāraṃ pavattāraṃ sabbadhammāna pāraguṃ,<br/>buddhaṃ verabhayātītaṃ mayaṃ pucchāma gotamaṃ.</p>
+<p class="viet">169. Chúng ta hãy hỏi vị Gotama, bậc tuyên thuyết, bậc tuyên bố, bậc đã đi đến bờ kia của tất cả các pháp, bậc đã giác ngộ, bậc đã vượt qua thù hận và sợ hãi.</p>
+<p class="pali">170. Kismiṃ loko samuppanno (iti hemavato yakkho)<br/>kismiṃ kubbati santhavaṃ,<br/>kissa loko upādāya<br/>kismiṃ loko vihaññati.</p>
+<p class="viet">170. (Dạ-xoa Hemavata nói) Khi cái gì (sanh khởi) thế giới được sanh khởi? liên quan đến cái gì tạo nên sự gắn bó? chấp thủ vào cái gì mà thế giới (hiện hữu)? do cái gì mà thế giới bị sầu khổ?</p>
+<p class="pali">171. Chassu loko samuppanno (hemavatāti bhagavā)<br/>chassu kubbati santhavaṃ,<br/>channameva upādāya<br/>chassu loko vihaññati.</p>
+<p class="viet">171. (Đức Thế Tôn nói với Dạ-xoa Hemavata) Khi sáu (sanh khởi) thế giới được sanh khởi, liên quan đến sáu tạo nên sự gắn bó, chấp thủ vào sáu mà thế giới (hiện hữu), do sáu mà thế giới bị sầu khổ.</p>
+<p class="pali">172. Katamaṃ taṃ upādānaṃ yattha loko vihaññati,<br/>niyyānaṃ pucchito brūhi kathaṃ dukkhā pamuccati.</p>
+<p class="viet">172. Sự chấp thủ ấy là cái gì mà tại nơi ấy thế giới bị sầu khổ? Được hỏi về lối dẫn dắt ra khỏi xin Ngài hãy nói, làm thế nào được thoát khỏi khổ đau?</p>
+<p class="pali">173. Pañca kāmaguṇā loke mano chaṭṭhā pamoditā,<br/>ettha chandaṃ virājetvā evaṃ dukkhā pamuccati.</p>
+<p class="viet">173. Năm loại dục được vui thích ở thế gian, với ý là thứ sáu. Sau khi lìa khỏi sự mong muốn ở nơi này, như vậy thì được thoát khỏi khổ đau.</p>
+<p class="pali">174. Etaṃ lokakassa niyyānaṃ akkhātaṃ vo yathā tathaṃ,<br/>etaṃ vo ahamakkhāmi evaṃ dukkhā pamuccati.</p>
+<p class="viet">174. Điều này là lối dẫn dắt ra khỏi thế giới, đã được nói cho các ngươi đúng theo thực thể. Ta nói ra điều này cho các ngươi, như vậy thì được thoát khỏi khổ đau.</p>
+<p class="pali">175. Ko sūdha taratī oghaṃ ko sūdha tarati aṇṇavaṃ,<br/>appatiṭṭhe anālambe ko gambhīre na sīdati.</p>
+<p class="viet">175. Vậy ở đây ai vượt qua cơn lũ, ở đây ai vượt qua biển cả, ai không chìm xuống nơi sâu thẳm không có chỗ nâng đỡ, không có vật để nắm vào?</p>
+<p class="pali">176. Sabbadā sīlasampanno paññavā susamāhito,<br/>ajjhattacintī satimā oghaṃ tarati duttaraṃ.</p>
+<p class="viet">176. Vị luôn luôn thành tựu giới, có tuệ, khéo định tĩnh, có tâm tư hướng nội, có niệm, vượt qua cơn lũ khó vượt qua được.</p>
+<p class="pali">177. Virato kāmasaññāya sabbasaṃyojanātigo,<br/>nandībhavaparikkhīṇo so gamabhīre na sīdati.</p>
+<p class="viet">177. Vị không còn vui thích ở dục tưởng, đã vượt lên khỏi mọi sự ràng buộc, đã hoàn toàn cạn kiệt sự vui thích và hiện hữu, vị ấy không chìm xuống nơi sâu thẳm.</p>
+<p class="pali">178. Gambhīrapaññaṃ nipuṇatthadassiṃ<br/>akiñcanaṃ kāmabhave asattaṃ,<br/>taṃ passatha sabbadhi vippamuttaṃ<br/>dibbe pathe kamamānaṃ mahesiṃ.</p>
+<p class="viet">178. Chúng ta hãy chiêm ngưỡng bậc Đại Ẩn Sĩ ấy, bậc có tuệ thâm sâu, bậc nhìn thấy ý nghĩa vi tế, không sở hữu gì, không dính mắc ở dục và hữu, đã được giải thoát về mọi phương diện, đang bước đi ở con đường thiên giới.</p>
+<p class="pali">179. Anomanāmaṃ nipuṇatthadassiṃ<br/>paññādadaṃ kāmālaye asattaṃ,<br/>taṃ passatha sabbaviduṃ sumedhaṃ<br/>ariye pathe kamamānaṃ mahesiṃ.</p>
+<p class="viet">179. Chúng ta hãy chiêm ngưỡng bậc Đại Ẩn Sĩ ấy, bậc có danh xưng cao tột, bậc nhìn thấy ý nghĩa vi tế, bậc ban bố trí tuệ, không dính mắc ở trạng thái tiềm ẩn của các dục, bậc biết tất cả, bậc khôn ngoan, đang bước đi ở con đường thánh thiện.</p>
+<p class="pali">180. Sudiṭṭhaṃ vata no ajja suppabhātaṃ suvuṭṭhitaṃ,<br/>yaṃ addasāma sambuddhaṃ oghatiṇṇamanāsavaṃ.</p>
+<p class="viet">180. Quả thật hôm nay chúng ta đã nhìn thấy rõ ràng, bình minh rạng rỡ đã mọc lên tốt đẹp, nhờ thế chúng ta đã nhìn thấy đấng Toàn Giác, bậc đã vượt qua (bốn) dòng nước lũ, không còn lậu hoặc.</p>
+<p class="pali">181. Ime dasasatā yakkhā iddhimanto yasassino,<br/>sabbe taṃ saraṇaṃ yanti tvaṃ no satthā anuttaro.</p>
+<p class="viet">181. Một ngàn Dạ-xoa này, có thần thông, có danh tiếng, tất cả đi đến nương nhờ Ngài. Ngài là bậc Đạo Sư vô thượng của chúng tôi.</p>
+<p class="pali">182. Te mayaṃ vicarissāma gāmā gāmaṃ nagā nagaṃ,<br/>namassamānā sambuddhaṃ dhammassa ca sudhammatanti.</p>
+<p class="viet">182. Chúng tôi đây sẽ du hành từ làng này đến làng nọ, từ núi này đến núi khác, kính lễ đấng Toàn Giác và tính chất thánh thiện của Giáo Pháp.</p>
+<p class="pali">Hemavatasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Hemavata.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#09" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.9) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.9 Hemavatasutta</p>
+<p class="pali">“Ajja pannaraso uposatho, (iti sātāgiro yakkho) Dibbā ratti upaṭṭhitā; Anomanāmaṁ satthāraṁ, Handa passāma gotamaṁ”.</p>
+<p class="pali">“Kacci mano supaṇihito, (iti hemavato yakkho) Sabbabhūtesu tādino; Kacci iṭṭhe aniṭṭhe ca, Saṅkappassa vasīkatā”.</p>
+<p class="pali">“Mano cassa supaṇihito, (iti sātāgiro yakkho) Sabbabhūtesu tādino; Atho iṭṭhe aniṭṭhe ca, Saṅkappassa vasīkatā”.</p>
+<p class="pali">“Kacci adinnaṁ nādiyati, (iti hemavato yakkho) Kacci pāṇesu saññato; Kacci ārā pamādamhā, Kacci jhānaṁ na riñcati”.</p>
+<p class="pali">“Na so adinnaṁ ādiyati, (iti sātāgiro yakkho) Atho pāṇesu saññato; Atho ārā pamādamhā, Buddho jhānaṁ na riñcati”.</p>
+<p class="pali">“Kacci musā na bhaṇati, (iti hemavato yakkho) Kacci na khīṇabyappatho; Kacci vebhūtiyaṁ nāha, Kacci samphaṁ na bhāsati”.</p>
+<p class="pali">“Musā ca so na bhaṇati, (iti sātāgiro yakkho) Atho na khīṇabyappatho; Atho vebhūtiyaṁ nāha, Mantā atthañca bhāsati”.</p>
+<p class="pali">“Kacci na rajjati kāmesu, (iti hemavato yakkho) Kacci cittaṁ anāvilaṁ; Kacci mohaṁ atikkanto, Kacci dhammesu cakkhumā”.</p>
+<p class="pali">“Na so rajjati kāmesu, (iti sātāgiro yakkho) Atho cittaṁ anāvilaṁ; Sabbamohaṁ atikkanto, Buddho dhammesu cakkhumā”.</p>
+<p class="pali">“Kacci vijjāya sampanno, (iti hemavato yakkho) Kacci saṁsuddhacāraṇo; Kaccissa āsavā khīṇā, Kacci natthi punabbhavo”.</p>
+<p class="pali">“Vijjāya ceva sampanno, (iti sātāgiro yakkho) Atho saṁsuddhacāraṇo; Sabbassa āsavā khīṇā, Natthi tassa punabbhavo”.</p>
+<p class="pali">“Sampannaṁ munino cittaṁ, Kammunā byappathena ca; Vijjācaraṇasampannaṁ, Dhammato naṁ pasaṁsati”.</p>
+<p class="pali">“Sampannaṁ munino cittaṁ, Kammunā byappathena ca; Vijjācaraṇasampannaṁ, Dhammato anumodasi.</p>
+<p class="pali">Sampannaṁ munino cittaṁ, Kammunā byappathena ca; Vijjācaraṇasampannaṁ, Handa passāma gotamaṁ”.</p>
+<p class="pali">“Eṇijaṅghaṁ kisaṁ vīraṁ, Appāhāraṁ alolupaṁ; Muniṁ vanasmiṁ jhāyantaṁ, Ehi passāma gotamaṁ.</p>
+<p class="pali">Sīhaṁvekacaraṁ nāgaṁ, Kāmesu anapekkhinaṁ; Upasaṅkamma pucchāma, Maccupāsappamocanaṁ.</p>
+<p class="pali">Akkhātāraṁ pavattāraṁ, Sabbadhammāna pāraguṁ; Buddhaṁ verabhayātītaṁ, Mayaṁ pucchāma gotamaṁ”.</p>
+<p class="pali">“Kismiṁ loko samuppanno, (iti hemavato yakkho) Kismiṁ kubbati santhavaṁ; Kissa loko upādāya, Kismiṁ loko vihaññati”.</p>
+<p class="pali">“Chasu loko samuppanno, (hemavatāti bhagavā) Chasu kubbati santhavaṁ; Channameva upādāya, Chasu loko vihaññati”.</p>
+<p class="pali">“Katamaṁ taṁ upādānaṁ, Yattha loko vihaññati; Niyyānaṁ pucchito brūhi, Kathaṁ dukkhā pamuccati”.</p>
+<p class="pali">“Pañca kāmaguṇā loke, Manochaṭṭhā paveditā; Ettha chandaṁ virājetvā, Evaṁ dukkhā pamuccati.</p>
+<p class="pali">Etaṁ lokassa niyyānaṁ, Akkhātaṁ vo yathātathaṁ; Etaṁ vo ahamakkhāmi, Evaṁ dukkhā pamuccati”.</p>
+<p class="pali">“Ko sūdha tarati oghaṁ, Kodha tarati aṇṇavaṁ; Appatiṭṭhe anālambe, Ko gambhīre na sīdati”.</p>
+<p class="pali">“Sabbadā sīlasampanno, Paññavā susamāhito; Ajjhattacintī satimā, Oghaṁ tarati duttaraṁ.</p>
+<p class="pali">Virato kāmasaññāya, Sabbasaṁyojanātigo; Nandībhavaparikkhīṇo, So gambhīre na sīdati”.</p>
+<p class="pali">“Gambhīrapaññaṁ nipuṇatthadassiṁ, Akiñcanaṁ kāmabhave asattaṁ; Taṁ passatha sabbadhi vippamuttaṁ, Dibbe pathe kamamānaṁ mahesiṁ.</p>
+<p class="pali">Anomanāmaṁ nipuṇatthadassiṁ, Paññādadaṁ kāmālaye asattaṁ; Taṁ passatha sabbaviduṁ sumedhaṁ, Ariye pathe kamamānaṁ mahesiṁ.</p>
+<p class="pali">Sudiṭṭhaṁ vata no ajja, Suppabhātaṁ suhuṭṭhitaṁ; Yaṁ addasāma sambuddhaṁ, Oghatiṇṇamanāsavaṁ.</p>
+<p class="pali">Ime dasasatā yakkhā, Iddhimanto yasassino; Sabbe taṁ saraṇaṁ yanti, Tvaṁ no satthā anuttaro.</p>
+<p class="pali">Te mayaṁ vicarissāma, Gāmā gāmaṁ nagā nagaṁ; Namassamānā sambuddhaṁ, Dhammassa ca sudhammatan”ti. Hemavatasuttaṁ navamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.9/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.9</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời rủ đi diện kiến (kệ 153).** Đêm rằm là ngày Uposatha. Sātāgira gọi bạn: "Nào, chúng ta hãy diện kiến bậc Đạo Sư Gotama có danh xưng cao tột."

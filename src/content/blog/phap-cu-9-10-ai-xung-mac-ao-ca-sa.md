@@ -47,6 +47,18 @@ Thuở xa xưa, Devadatta là một người thợ săn voi. Trong một khu r�
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý bằng hình ảnh khác: <span class="han">不吐毒態</span> ("chưa nhả bỏ dáng độc hại") tương ứng với <span class="pali">anikkasāva</span> (chưa trừ uế trược), <span class="han">未能自調 / 降心已調</span> ("chưa / đã điều phục được tâm") ứng với <span class="pali">dama</span> (tự chế), và <span class="han">法衣</span> (pháp y) chính là tấm cà-sa. SuttaCentral xếp hai câu Hán này là Verse 155-156, đối ứng từng kệ với Pāḷi 9 và 10.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 9–10: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Devadattavatthu<br/>Anikkasāvo kāsāvaṁ,<br/>yo vatthaṁ paridahissati;<br/>Apeto damasaccena,<br/>na so kāsāvamarahati.</p>
+<p class="pali">Yo ca vantakasāvassa,<br/>sīlesu susamāhito;<br/>Upeto damasaccena,<br/>sa ve kāsāvamarahati.</p>
+<p class="viet">Ai mặc áo cà-sa,<br/>Tâm chưa rời uế trược,<br/>Không tự chế, không thực,<br/>Không xứng áo cà-sa.<br/><br/>Ai rời bỏ uế trược,<br/>Giới luật khéo nghiêm trì,<br/>Tự chế, sống chơn thực,<br/>Thật xứng áo cà-sa.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp9/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ bản lề của cả hai kệ là <span class="pali">kasāva</span> — vừa có nghĩa "màu vàng sẫm" của tấm y nhuộm, vừa có nghĩa "cặn bẩn, uế trược" trong tâm. Lời kệ chơi ngay trên hai nghĩa ấy: người <span class="pali">anikkasāva</span> (chưa gột cặn bẩn nội tâm) mà khoác tấm <span class="pali">kāsāva</span> (y nhuộm vàng) thì cái màu áo bên ngoài và cái cặn bẩn bên trong nghịch nhau — nên "không xứng". Áo không làm nên người tu; cái làm nên người tu là chỗ tâm đã sạch hay chưa.

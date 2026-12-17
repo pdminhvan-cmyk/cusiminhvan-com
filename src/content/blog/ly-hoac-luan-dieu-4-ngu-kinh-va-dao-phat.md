@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Không nên xem trọng những gì mình đã quen, xem nhẹ những gì mình hiếm thấy. Hoặc bị lầm lẫn bởi vẻ bề ngoài mà đánh mất cái thực chất bên trong. Lập sự không rời đạo đức, giống như điều chỉnh dây đàn không sai cung thương. Thiên đạo phỏng theo bốn mùa, nhân đạo phỏng theo ngũ thường. Lão Tử nói: ‘Có vật hỗn thành, sinh trước cả trời đất, có thể làm mẹ thiên hạ.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 4
+
+<div class="kinh"><div class="kinh-head">Điều 4 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。孔子以五經為道教。可拱而誦履而行。今子說道虛無恍惚。不見其意。不指其事。何與聖人言異乎。牟子曰。不可以所習為重所希為輕。或於外類失於中情。立事不失道德。猶調絃不失宮商。天道法四時。人道法五常。老子曰。有物混成先天地生。可以為天下母。吾不知其名。強字之曰道。道之為物。居家可以事親。宰國可以治民。獨立可以治身。履而行之充乎天地。廢而不用消而不離。子不解之。何異之有乎。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2a19-a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 4 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Khổng Tử dùng Ngũ Kinh làm đạo giáo, có thể chắp tay mà tụng, dốc lòng mà hành. Nay ông nói Đạo hư vô thấp thoáng, không thấy ý tứ, không chỉ rõ sự việc, sao lại khác biệt với lời Thánh nhân như vậy?”</p>
+<p class="viet">Mâu Tử đáp: “Không nên xem trọng những gì mình đã quen, xem nhẹ những gì mình hiếm thấy. Hoặc bị lầm lẫn bởi vẻ bề ngoài mà đánh mất cái thực chất bên trong. Lập sự không rời đạo đức, giống như điều chỉnh dây đàn không sai cung thương. Thiên đạo phỏng theo bốn mùa, nhân đạo phỏng theo ngũ thường. Lão Tử nói: ‘Có vật hỗn thành, sinh trước cả trời đất, có thể làm mẹ thiên hạ. Ta không biết tên nó, gượng đặt chữ là Đạo’. Đạo là một vật, ở nhà có thể phụng thờ cha mẹ, trị quốc có thể quản lý người dân, độc lập có thể tu sửa bản thân; áp dụng hành trì thì tràn đầy khắp trời đất, bỏ đi không dùng thì tiêu biến nhưng không rời xa. Ông không hiểu điều đó, chứ có gì là khác biệt đâu?”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi cho rằng Ngũ Kinh của Khổng Tử mới thực dụng, còn đạo Phật hư vô. Mâu Tử đáp không nên chỉ trọng điều quen thuộc mà khinh điều lạ, và dẫn nhiều ví dụ để nói kinh sách Trung Hoa chưa bao quát hết mọi lẽ.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

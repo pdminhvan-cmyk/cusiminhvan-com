@@ -45,6 +45,17 @@ Một lần cũng vào ngày Bố-tát, hai vị Tỳ-kheo thông Tam tạng d�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Phụng trì pháp giả, bất dĩ đa ngôn, tuy tố thiểu văn, thân y pháp hành, thủ đạo bất vong, khả vị phụng pháp.</em><br/>
 <strong>Nghĩa từ:</strong> 奉持 <em>phụng trì</em> = vâng giữ · 多言 <em>đa ngôn</em> = nói nhiều · 少聞 <em>thiểu văn</em> = nghe ít · 身依法行 <em>thân y pháp hành</em> = thân làm theo pháp · 守道 <em>thủ đạo</em> = giữ đạo · 不忘 <em>bất vong</em> = không quên · 奉法 <em>phụng pháp</em> = người vâng giữ pháp</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 259: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ekudānakhīṇāsavavatthu<br/>Na tāvatā dhammadharo,<br/>yāvatā bahu bhāsati;<br/>Yo ca appampi sutvāna,<br/>dhammaṁ kāyena passati;<br/>Sa ve dhammadharo hoti,<br/>yo dhammaṁ nappamajjati.</p>
+<p class="viet">Không phải vì nói nhiều,<br/>Mới xứng danh trì pháp,<br/>Những ai tuy nghe ít,<br/>Nhưng thân hành đúng pháp,<br/>Không phóng túng chánh pháp,<br/>Mới xứng danh trì pháp.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp259/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ này đi liền sau kệ 258 và dùng lại đúng câu mở đầu "Không phải vì nói nhiều". Ở 258 là chuyện bậc trí, ở đây là chuyện người "trì pháp" - <span class="pali">dhammadharo</span>, người gìn giữ giáo pháp.

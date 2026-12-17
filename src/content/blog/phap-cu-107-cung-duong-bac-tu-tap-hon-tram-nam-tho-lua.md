@@ -46,6 +46,17 @@ Tôn giả không tranh luận ngay. Ngài chỉ hỏi lại một câu giản d
 
 <p class="kinh-note">Một chỗ đáng lưu ý: ở vế đối tượng cúng dường, câu Hán 法句經 dùng <span class="han">供養三尊</span> (<em>cúng dường Tam Tôn</em> — tức Tam Bảo), còn Pāḷi là <span class="pali">bhāvitattānaṁ</span> — "bậc đã tu tập tự thân". Bản Hán diễn rộng theo hướng Tam Bảo; ý vẫn cùng một mạch: đối tượng xứng đáng được cúng dường là bậc đã thật sự tu luyện nội tâm, chứ không phải ngọn lửa vô tri.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 107: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattherassa bhāgineyyavatthu<br/>Yo ca vassasataṁ jantu,<br/>aggiṁ paricare vane;<br/>Ekañca bhāvitattānaṁ,<br/>muhuttamapi pūjaye;<br/>Sāyeva pūjanā seyyo,<br/>yañce vassasataṁ hutaṁ.</p>
+<p class="viet">Dầu trải một trăm năm,<br/>Thờ lửa tại rừng sâu,<br/>Chẳng bằng trong giây lát,<br/>Cúng dường bậc tự tu.<br/>Cúng dường vậy tốt hơn,<br/>Hơn trăm năm tế tự.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp107/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt hai hình ảnh cạnh nhau để cân đo. Một bên là <span class="pali">vassasataṁ</span> — trăm năm — cộng với tất cả công sức thờ lửa (<span class="pali">aggiṁ paricare</span>) giữa rừng sâu; bên kia chỉ là <span class="pali">muhutta</span>, một khoảnh khắc, cúng dường một bậc <span class="pali">bhāvitatta</span> (người "đã được tu tập về tự thân", làm chủ tâm mình). Nghịch lý nằm ở chỗ: cái ít ỏi về thời gian lại nặng hơn hẳn cái đồ sộ về số lượng.

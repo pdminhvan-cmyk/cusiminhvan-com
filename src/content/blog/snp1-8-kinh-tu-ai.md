@@ -60,6 +60,56 @@ Kinh không có văn xuôi dẫn truyện trong bản Pāḷi, chỉ gồm mư�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.8 - Kinh Từ Ái: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">8. METTASUTTAṂ</p>
+<p class="viet">8. KINH TỪ ÁI</p>
+<p class="pali">143. Karaṇīyamatthakusalena yaṃ taṃ santaṃ padaṃ abhisamecca,<br/>sakko ujū ca sūjū ca suvaco cassa mudu anatimāni.</p>
+<p class="viet">143. Việc cần làm bởi vị thiện xảo trong việc thực hành, sau khi đã thấu hiểu về vị thế (Niết Bàn) an tịnh ấy là: có khả năng, ngay thẳng, chánh trực, dễ dạy, hòa nhã, và không ngã mạn thái quá.</p>
+<p class="pali">144. Santussako ca subharo ca appakicco ca sallahukavutti,<br/>santindriyo ca nipako ca appagabbho kulesu ananugiddho.</p>
+<p class="viet">144. Là người tự biết đủ, dễ cấp dưỡng, ít bận rộn công việc, và có lối sống nhẹ nhàng, có giác quan an tịnh, và chín chắn, không hỗn xược, không tham đắm theo các gia tộc.</p>
+<p class="pali">145. Na ca khuddaṃ samācare kiñci yena viññū pare upavadeyyuṃ,<br/>sukhino vā khemino hontu sabbe sattā bhavantu sukhitattā.</p>
+<p class="viet">145. Và không nên thực hành bất cứ điều gì nhỏ nhặt mà các bậc hiểu biết khác đã khiển trách. Mong rằng tất cả chúng sanh có được sự an lạc, có được sự an toàn. Mong rằng tất cả chúng sanh có bản thân được an lạc.</p>
+<p class="pali">146. Ye keci pāṇa bhūtatthi tasā vā thāvarā vā anavasesā,<br/>dīghā vā ye mahantā vā majjhamā rassakāṇukathūlā.</p>
+<p class="viet">146. Bất cứ những chúng sanh nào dầu là: yếu hoặc mạnh (tất cả) không bỏ sót, (có thân hình) dài hoặc to lớn, trung bình hoặc ngắn, nhỏ bé hay mập.</p>
+<p class="pali">147. Diṭṭhā vā ye va addiṭṭhā ye ca dūre vasanti avidūre,<br/>bhūtā vā sambhavesī vā sabbe sattā bhavantu sukhitattā.</p>
+<p class="viet">147. Được nhìn thấy, hoặc không được nhìn thấy, cư ngụ ở nơi xa và không xa, đã được hiện hữu hoặc đang tầm cầu sự thành hình, mong rằng tất cả chúng sanh có bản thân được an lạc.</p>
+<p class="pali">148. Na paro paraṃ nikubbetha nātimaññetha katthaci naṃ kañci,<br/>byārosanā paṭighasaññā nāññamaññassa dukkhamiccheyya.</p>
+<p class="viet">148. Người này không nên lường gạt kẻ khác, không nên khi dễ bất cứ người nào ở bất cứ nơi đâu. Do sự giận dữ, do ý tưởng bất bình, không nên mong mỏi sự khổ đau cho lẫn nhau.</p>
+<p class="pali">149. Mātā yathā niyaṃ puttaṃ āyusā ekaputtamanurakkhe,<br/>evampi sabbabhūtesu mānasaṃ bhāvaye aparimānaṃ.</p>
+<p class="viet">149. Giống như người mẹ bảo vệ đứa con trai của mình, đứa con trai độc nhất, đến trọn đời, cũng như vậy, đối với tất cả các sanh linh, nên phát triển tâm ý vô hạn lượng.</p>
+<p class="pali">150. Mettañca sabbalokasmiṃ mānasaṃ bhāvaye aparimāṇaṃ,<br/>uddhaṃ adho ca tiriyañca asambādhaṃ averaṃ asapattaṃ.</p>
+<p class="viet">150. Và tâm từ ái ở tất cả thế giới, nên phát triển tâm ý vô hạn lượng, bên trên, bên dưới, và chiều ngang, không bị ngăn trở, không thù oán, không đối nghịch.</p>
+<p class="pali">151. Tiṭṭhaṃ caraṃ nisinno vā sayāno vā yāvatassa vigatamiddho,<br/>etaṃ satiṃ adhiṭṭheyya brahmametaṃ vihāraṃ idhamāhu.</p>
+<p class="viet">151. Trong khi đứng, trong khi đi, hoặc khi đã ngồi xuống, hoặc trong khi nằm, cho đến khi nào sự buồn ngủ được xa lìa, nên chuyên chú vào niệm này, ở đây việc này được gọi là sự an trú cao thượng.</p>
+<p class="pali">152. Diṭṭhiñca anupagamma sīlavā dassanena sampanno,<br/>kāmesu vineyya gedhaṃ na hi jātu gabbhaseyyaṃ punaretīti.</p>
+<p class="viet">152. Và sau khi không đeo đuổi tà kiến, là người có giới, được thành tựu về nhận thức, sau khi xua đi sự thèm khát ở các dục, thì chắc chắn không đi đến thai bào lần nữa.</p>
+<p class="pali">Mettasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Từ Ái.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.8) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.8 Mettasutta</p>
+<p class="pali">“Karaṇīyamatthakusalena, Yanta santaṁ padaṁ abhisamecca; Sakko ujū ca suhujū ca, Sūvaco cassa mudu anatimānī.</p>
+<p class="pali">Santussako ca subharo ca, Appakicco ca sallahukavutti; Santindriyo ca nipako ca, Appagabbho kulesvananugiddho.</p>
+<p class="pali">Na ca khuddamācare kiñci, Yena viññū pare upavadeyyuṁ; Sukhino va khemino hontu, Sabbasattā bhavantu sukhitattā.</p>
+<p class="pali">Ye keci pāṇabhūtatthi, Tasā vā thāvarā vanavasesā; Dīghā vā ye va mahantā, Majjhimā rassakā aṇukathūlā.</p>
+<p class="pali">Diṭṭhā vā ye va adiṭṭhā, Ye va dūre vasanti avidūre; Bhūtā va sambhavesī va, Sabbasattā bhavantu sukhitattā.</p>
+<p class="pali">Na paro paraṁ nikubbetha, Nātimaññetha katthaci na kañci; Byārosanā paṭighasañña, Nāññamaññassa dukkhamiccheyya.</p>
+<p class="pali">Mātā yathā niyaṁ puttam Āyusā ekaputtamanurakkhe; Evampi sabbabhūtesu, Mānasaṁ bhāvaye aparimāṇaṁ.</p>
+<p class="pali">Mettañca sabbalokasmi, Mānasaṁ bhāvaye aparimāṇaṁ; Uddhaṁ adho ca tiriyañca, Asambādhaṁ averamasapattaṁ.</p>
+<p class="pali">Tiṭṭhaṁ caraṁ nisinno va, Sayāno yāvatāssa vitamiddho; Etaṁ satiṁ adhiṭṭheyya, Brahmametaṁ vihāramidhamāhu.</p>
+<p class="pali">Diṭṭhiñca anupaggamma, Sīlavā dassanena sampanno; Kāmesu vinaya gedhaṁ, Na hi jātuggabbhaseyya punaretī”ti. Mettasuttaṁ aṭṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.8/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.8</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Nền tảng (kệ 143-145).** Trước khi nói đến lòng từ, kinh nói đến con người: "có khả năng, ngay thẳng, chánh trực, dễ dạy, hòa nhã, và không ngã mạn thái quá", "tự biết đủ, dễ cấp dưỡng, ít bận rộn công việc". Rồi mới đến lời nguyện: "Mong rằng tất cả chúng sanh có bản thân được an lạc."

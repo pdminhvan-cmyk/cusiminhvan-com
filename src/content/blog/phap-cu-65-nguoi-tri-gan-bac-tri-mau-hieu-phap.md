@@ -47,6 +47,17 @@ Rồi Thế Tôn nói lên bài kệ — không phải để khen sự nhanh nh�
 
 <p class="kinh-note">Bản Hán 法句經 đặt kệ này sát ngay câu trước nói về kẻ ngu như <em>cái muỗng</em> múc canh suốt đời mà chẳng biết vị (Dhp 64: <span class="han">如瓢斟味</span>); đến kệ 65 thì đổi thành <em>cái lưỡi</em> <span class="han">如舌甞味</span> — chỉ chạm là biết. Một cặp hình ảnh đối nhau: muỗng và lưỡi, kẻ ngu và người trí.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 65: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tiṁsapāveyyakabhikkhuvatthu<br/>Muhuttamapi ce viññū,<br/>paṇḍitaṁ payirupāsati;<br/>Khippaṁ dhammaṁ vijānāti,<br/>jivhā sūparasaṁ yathā.</p>
+<p class="viet">Người trí, dầu một khắc,<br/>Thân cận người có trí,<br/>Biết ngay chân diệu pháp,<br/>Như lưỡi với vị canh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp65/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh một chữ: <span class="pali">viññū</span> — người có hiểu biết, người sáng. Khác với kẻ ngu ở kệ ngay trước đó, người trí khi "thân cận bậc hiền" (<span class="pali">paṇḍitaṁ payirupāsati</span>) thì **mau** (<span class="pali">khippaṁ</span>) thấu hiểu Chánh pháp. Chỗ then chốt không nằm ở thời gian ngồi nghe dài hay ngắn, mà ở cái tâm mang theo khi đến nghe. Một khoảnh khắc (<span class="pali">muhutta</span>) là đủ, nếu bên trong đã sẵn trí.

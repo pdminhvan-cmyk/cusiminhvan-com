@@ -47,6 +47,17 @@ Khi ấy Đức Thế Tôn mới dạy: việc bố thí hào phóng kia, dù ô
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý hơi khác câu Pāḷi: chỗ Pāḷi nói "cúng dường một bậc đã tu tập tự thân" (<span class="pali">bhāvitattānaṁ</span>) thì bản Hán nhấn vào <span class="han">一心念法</span> — "một lòng niệm Pháp". Khung đối lập vẫn trùng khít: tháng tháng tế tự suốt đời không bằng một khoảnh khắc hướng về điều chân chánh.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 106: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattherassa mātulabrāhmaṇavatthu<br/>Māse māse sahassena,<br/>yo yajetha sataṁ samaṁ;<br/>Ekañca bhāvitattānaṁ,<br/>muhuttamapi pūjaye;<br/>Sāyeva pūjanā seyyo,<br/>yañce vassasataṁ hutaṁ.</p>
+<p class="viet">Tháng tháng bỏ ngàn vàng,<br/>Tế tự cả trăm năm,<br/>Chẳng bằng trong giây lát,<br/>Cúng dường bậc tự tu,<br/>Cúng dường vậy tốt hơn,<br/>Hơn trăm năm tế tự.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp106/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một phép so sánh cố ý mất cân xứng. Một bên là **lượng**: tháng này qua tháng khác, suốt một trăm năm, mỗi lần hàng ngàn đồng vàng đổ vào tế đàn — một con số gần như không ai làm nổi. Bên kia chỉ là **một khoảnh khắc** (<span class="pali">muhutta</span>) cúng dường một người đã tu tập tự thân (<span class="pali">bhāvitattā</span>). Vậy mà Đức Phật nói khoảnh khắc ấy quý hơn. Điều Ngài muốn lật ngược chính là lối nghĩ "nhiều ắt hơn ít, lâu ắt hơn mau".

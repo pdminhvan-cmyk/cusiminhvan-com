@@ -39,6 +39,17 @@ Các tỳ-kheo bàn tán về sự tôn kính phi thường ấy. Đức Phật 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 290: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mattāsukhapariccāgā,<br/>passe ce vipulaṁ sukhaṁ;<br/>Caje mattāsukhaṁ dhīro,<br/>sampassaṁ vipulaṁ sukhaṁ.</p>
+<p class="viet">Nhờ từ bỏ lạc nhỏ,<br/>Thấy được lạc lớn hơn,<br/>Bậc trí bỏ lạc nhỏ,<br/>Thấy được lạc lớn hơn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp290/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chỉ có hai ý, nói đi nói lại: lạc nhỏ (<span class="pali">mattāsukha</span>) và lạc lớn (<span class="pali">vipulaṁ sukhaṁ</span>). Người trí khi thấy được lạc lớn hơn thì sẵn lòng buông lạc nhỏ. Cái khó không nằm ở việc buông, mà ở chỗ có thấy hay không (<span class="pali">sampassaṁ</span>). Chưa thấy thì cái nhỏ trước mắt vẫn có vẻ là tất cả.

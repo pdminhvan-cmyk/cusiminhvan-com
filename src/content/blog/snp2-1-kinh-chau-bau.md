@@ -1,7 +1,7 @@
 ---
 title: "Snp 2.1 - Kinh Châu Báu (Kinh Tập, Ratanasutta)"
 seoTitle: "Snp 2.1 - Kinh Châu Báu: lời chân thật về Tam Bảo"
-description: "Kinh Châu Báu (Snp 2.1), kinh mở đầu Tiểu Phẩm Kinh Tập: lời chân thật về Phật, Pháp, Tăng cầu hưng thịnh cho mọi sanh linh. Pāḷi và bản Việt Ngài Indacanda."
+description: "Kinh Châu Báu (Snp 2.1), kinh mở đầu Tiểu Phẩm Kinh Tập: lời chân thật về Phật, Pháp, Tăng cầu hưng thịnh cho mọi sanh linh. Pāḷi và bản Việt Ngài Tỳ khưu Indacanda."
 pubDate: 2026-12-02T12:00:00-06:00
 category: "kinh-dien"
 subcategory: "tieu-bo"
@@ -65,6 +65,78 @@ Kinh toàn bằng kệ (224-240), không có văn xuôi dẫn truyện. Truyền
 <p class="viet">240. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Tăng Chúng đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.1 - Kinh Châu Báu: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">1. RATANASUTTAṂ</p>
+<p class="viet">1. KINH CHÂU BÁU</p>
+<p class="pali">224. Yānīdha bhūtāni samāgatāni<br/>bhummāni vā yāni va antalikkhe,<br/>sabbeva bhūtā sumanā bhavantu<br/>athopi sakkacca suṇantu bhāsitaṃ.</p>
+<p class="viet">224. Các hạng sanh linh [*] nào đã tụ hội nơi đây, là các hạng ở địa cầu, hoặc các hạng nào ở hư không, mong rằng toàn thể tất cả sanh linh đều được hoan hỷ, rồi xin hãy nghiêm trang lắng nghe lời nói này.</p>
+<p class="pali">225. Tasmā hi bhūtā nisāmetha sabbe<br/>mettaṃ karotha mānusiyā pajāya,<br/>divā ca ratto ca haranti ye baliṃ<br/>tasmā hi ne rakkhatha appamattā.</p>
+<p class="viet">225. Chính vì thế, hỡi các sanh linh, mong rằng tất cả hãy lắng tai, xin các vị hãy thể hiện lòng từ ái đến dòng dõi nhân loại, là những người ngày và đêm mang lại vật phẩm cúng tế, chính vì thế, xin các vị hãy hộ trì những người ấy, không xao lãng.</p>
+<p class="pali">226. Yaṃ kiñci vittaṃ idha vā huraṃ vā<br/>saggesu vā yaṃ ratanaṃ paṇītaṃ,<br/>na no samaṃ atthi tathāgatena<br/>idampi buddhe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">226. Bất cứ của cải nào ở đời này hoặc đời sau, hoặc loại châu báu hảo hạng nào ở các cõi Trời, thật vậy, không có gì sánh bằng đức Như Lai. Châu báu hảo hạng này cũng có ở đức Phật; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">227. Khayaṃ virāgaṃ amataṃ paṇītaṃ<br/>yadajjhagā sakyamunī samāhito,<br/>na tena dhammena samatthi kiñci<br/>idampi dhamme ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">227. Sự diệt trừ, sự xa lìa tham ái, sự Bất Tử hảo hạng, bậc Hiền Trí dòng Sakya, (với tâm) định tĩnh, đã chứng đắc điều ấy, không có bất cứ cái gì sánh bằng Pháp ấy. Châu báu hảo hạng này cũng có ở Giáo Pháp; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">228. Yaṃ buddhaseṭṭho parivaṇṇayī suciṃ<br/>samādhimānantarikaññamāhu,<br/>samādhinā tena samo na vijjati<br/>idampi dhamme ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">228. Điều mà đức Phật tối thắng đã ca ngợi là trong sạch, Ngài đã nói điều ấy là định cho quả không bị gián đoạn, pháp sánh bằng định ấy không được biết đến. Châu báu hảo hạng này cũng có ở Giáo Pháp; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">229. Ye puggalā aṭṭha sataṃ pasatthā<br/>cattāri etāni yugāni honti,<br/>te dakkhiṇeyyā sugatassa sāvakā<br/>etesu dinnāni mahapphalāni,<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">229. Tám hạng người nào đã được các bậc thiện nhân ca tụng, các vị này là bốn cặp;[*] họ là các đệ tử của đấng Thiện Thệ, xứng đáng cúng dường, các sự bố thí ở các vị này có quả báu lớn lao. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">230. Ye suppayuttā manasā daḷhena<br/>nikkāmino gotamasāsanamhi,<br/>te pattipattā amataṃ vigayha<br/>laddhā mudhā nibbutiṃ bhuñjamānā,<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">230. Các vị nào đã khéo gắn bó với tâm ý vững chãi, không còn dục vọng, theo lời dạy của đức Gotama, các vị ấy đã đạt được sự chứng đạt, sau khi đã thể nhập Bất Tử, các vị đã đạt được không nhọc sức, đang thọ hưởng trạng thái Tịch Diệt. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">231. Yathindakhīlo paṭhaviṃsito siyā<br/>catubbhi vātehi asampakampiyo,<br/>tathūpamaṃ sappurisaṃ vadāmi<br/>yo ariyasaccāni avecca passati,<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">231. Giống như cột trụ đá được nương vào lòng đất, sẽ không bị lay động bởi các cơn gió từ bốn phương, với sự so sánh như thế Ta nói về bậc chân nhân, là vị nào nhìn thấy rõ ràng bốn Chân Lý Cao Thượng. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">232. Ye ariyasaccāni vibhāvayanti<br/>gambhīrapaññena sudesitāni,<br/>kiñcāpi te honti bhusappamattā<br/>na te bhavaṃ aṭṭhamaṃ ādiyanti,<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">232. Các vị nào hiểu rõ về bốn Chân Lý Cao Thượng đã khéo được thuyết giảng bởi tuệ thâm sâu, dầu cho các vị ấy thường xuyên bị xao lãng, các vị ấy cũng không nhận lấy kiếp sống thứ tám. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">233. Sahāvassa dassanasampadāya<br/>tayassu dhammā jahitā bhavanti<br/>sakkāyadiṭṭhi vicikicchitañca<br/>sīlabbataṃ vāpi yadatthi kiñci,<br/>catūhapāyehi ca vippamutto<br/>cha cābhiṭhānāni abhabbo kātuṃ<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">233. Đối với vị này, nhờ thành tựu về nhận thức, có ba pháp được từ bỏ: sự nhận thức sai trái về thân, sự hoài nghi, giới và phận sự, hoặc thậm chí bất cứ điều gì có liên quan, và (vị này) được thoát khỏi bốn khổ cảnh,[*] không thể nào gây nên sáu tội nghiêm trọng.[*] Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">234. Kiñcāpi so kammaṃ karoti pāpakaṃ<br/>kāyena vācā uda cetasā vā,<br/>abhabbo so tassa paṭicchādāya<br/>abhabbatā diṭṭhapadassa vuttā,<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">234. Ngay cả khi vị ấy tạo nên bất cứ nghiệp gì ác xấu, bằng thân, bằng khẩu, hoặc bằng ý, vị ấy không thể nào che giấu điều ấy, tính chất không thể của vị chứng đạt Niết Bàn đã được nói đến. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">235. Vanappagumbe yathā phussitagge<br/>gimhānamāse paṭhamasmiṃ gimhe,<br/>tathūpamaṃ dhammavaraṃ adesayi<br/>nibbānagāmiṃ paramaṃ hitāya,<br/>idampi buddhe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">235. Giống như cây cối ở trong rừng đã được trổ hoa ở ngọn trong cái nóng ở tháng đầu tiên của mùa hạ, với sự so sánh như thế, Ngài đã thuyết giảng về Giáo Pháp cao quý, có khả năng dẫn đến Niết Bàn, tối thắng về lợi ích. Châu báu hảo hạng này cũng có ở đức Phật; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">236. Varo varaññū varado varāharo<br/>anuttaro dhammavaraṃ adesayi,<br/>idampi buddhe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">236. Bậc cao quý, biết pháp cao quý, thí pháp cao quý, đem lại pháp cao quý, đấng Vô Thượng đã thuyết giảng về Giáo Pháp cao quý. Châu báu hảo hạng này cũng có ở đức Phật; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">237. Khīṇaṃ purāṇaṃ navaṃ natthi sambhavaṃ<br/>virattacittā āyatike bhavasmiṃ,<br/>te khīṇabījā avirūḷhicchandā<br/>nibbanti dhīrā yathāyam padīpo,<br/>idampi saṅghe ratanaṃ paṇītaṃ<br/>etena saccena suvatthi hotu.</p>
+<p class="viet">237. Nghiệp cũ đã được cạn kiệt, nguồn sanh khởi mới không có, với tâm không còn luyến ái vào sự hiện hữu ở tương lai, các vị ấy có mầm giống đã cạn kiệt, mong muốn tăng trưởng không còn, các bậc sáng trí tịch diệt, giống như ngọn đèn này vậy. Châu báu hảo hạng này cũng có ở Tăng Chúng; do sự chân thật này mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">238. Yānīdha bhūtāni samāgatāni<br/>bhummāni vā yāni va antalikkhe,<br/>tathāgataṃ devamanussapūjitaṃ<br/>buddhaṃ namassāma suvatthi hotu.</p>
+<p class="viet">238. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái đức Phật đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">239. Yānīdha bhūtāni samāgatāni<br/>bhummāni vā yāni va antajikkhe,<br/>tathāgataṃ devamanussapūjitaṃ<br/>dhammaṃ namassāma suvatthi hotu.</p>
+<p class="viet">239. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Giáo Pháp đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">240. Yānīdha bhūtāni samāgatāni<br/>bhummāni vā yāni va antajikkhe,<br/>tathāgataṃ devamanussapūjitaṃ<br/>saṅghaṃ namassāma suvatthi hotu.</p>
+<p class="viet">240. Các hạng sanh linh nào đã tụ hội nơi đây, là các hạng ở địa cầu hoặc các hạng nào ở hư không, chúng ta hãy lễ bái Tăng Chúng đã ngự đến như thế, được chư Thiên và nhân loại cúng dường, mong rằng hãy có sự hưng thịnh.</p>
+<p class="pali">Ratatanasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Châu Báu.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#01" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.1) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.1 Ratanasutta</p>
+<p class="pali">Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Sabbeva bhūtā sumanā bhavantu, Athopi sakkacca suṇantu bhāsitaṁ.</p>
+<p class="pali">Tasmā hi bhūtā nisāmetha sabbe, Mettaṁ karotha mānusiyā pajāya; Divā ca ratto ca haranti ye baliṁ, Tasmā hi ne rakkhatha appamattā.</p>
+<p class="pali">Yaṁ kiñci vittaṁ idha vā huraṁ vā, Saggesu vā yaṁ ratanaṁ paṇītaṁ; Na no samaṁ atthi tathāgatena, Idampi buddhe ratanaṁ paṇītaṁ; Etena saccena suvatthi hotu.</p>
+<p class="pali">Khayaṁ virāgaṁ amataṁ paṇītaṁ, Yadajjhagā sakyamunī samāhito; Na tena dhammena samatthi kiñci, Idampi dhamme ratanaṁ paṇītaṁ; Etena saccena suvatthi hotu.</p>
+<p class="pali">Yaṁ buddhaseṭṭho parivaṇṇayī suciṁ, Samādhimānantarikaññamāhu; Samādhinā tena samo na vijjati, Idampi dhamme ratanaṁ paṇītaṁ; Etena saccena suvatthi hotu.</p>
+<p class="pali">Ye puggalā aṭṭha sataṁ pasatthā, Cattāri etāni yugāni honti; Te dakkhiṇeyyā sugatassa sāvakā, Etesu dinnāni mahapphalāni; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Ye suppayuttā manasā daḷhena, Nikkāmino gotamasāsanamhi; Te pattipattā amataṁ vigayha, Laddhā mudhā nibbutiṁ bhuñjamānā; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Yathindakhīlo pathavissito siyā, Catubbhi vātehi asampakampiyo; Tathūpamaṁ sappurisaṁ vadāmi, Yo ariyasaccāni avecca passati; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Ye ariyasaccāni vibhāvayanti, Gambhīrapaññena sudesitāni; Kiñcāpi te honti bhusaṁ pamattā, Na te bhavaṁ aṭṭhamamādiyanti; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Sahāvassa dassanasampadāya, Tayassu dhammā jahitā bhavanti; Sakkāyadiṭṭhī vicikicchitañca, Sīlabbataṁ vāpi yadatthi kiñci.</p>
+<p class="pali">Catūhapāyehi ca vippamutto, Chaccābhiṭhānāni abhabba kātuṁ; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Kiñcāpi so kamma karoti pāpakaṁ, Kāyena vācā uda cetasā vā; Abhabba so tassa paṭicchadāya, Abhabbatā diṭṭhapadassa vuttā; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Vanappagumbe yatha phussitagge, Gimhānamāse paṭhamasmiṁ gimhe; Tathūpamaṁ dhammavaraṁ adesayi, Nibbānagāmiṁ paramaṁ hitāya; Idampi buddhe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Varo varaññū varado varāharo, Anuttaro dhammavaraṁ adesayi; Idampi buddhe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Khīṇaṁ purāṇaṁ nava natthi sambhavaṁ, Virattacittāyatike bhavasmiṁ; Te khīṇabījā avirūḷhichandā, Nibbanti dhīrā yathāyaṁ padīpo; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu.</p>
+<p class="pali">Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Tathāgataṁ devamanussapūjitaṁ, Buddhaṁ namassāma suvatthi hotu.</p>
+<p class="pali">Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Tathāgataṁ devamanussapūjitaṁ, Dhammaṁ namassāma suvatthi hotu.</p>
+<p class="pali">Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Tathāgataṁ devamanussapūjitaṁ, Saṅghaṁ namassāma suvatthi hotūti. Ratanasuttaṁ paṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.1/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

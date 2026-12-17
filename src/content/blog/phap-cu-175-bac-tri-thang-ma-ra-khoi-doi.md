@@ -47,6 +47,17 @@ Vừa lúc ấy, một con hạc bay ngang trên không. Nhân hình ảnh đó,
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ câu Pāḷi mà giữ cùng hình ảnh: thiên nga dẫn đàn tránh lưới mà bay cao — bậc trí dẫn người đời, đưa đám lạc nẻo vượt thoát. Cùng một ý với câu Pāḷi: bậc trí bay giữa hư không, thắng Ma mà ra khỏi thế gian.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 175: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tiṁsabhikkhuvatthu<br/>Haṁsādiccapathe yanti,<br/>ākāse yanti iddhiyā;<br/>Nīyanti dhīrā lokamhā,<br/>jetvā māraṁ savāhiniṁ.</p>
+<p class="viet">Như chim thiên nga bay,<br/>Thần thông liệng giữa trời;<br/>Chiến thắng Ma, Ma quân,<br/>Kẻ trí thoát đời này.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp175/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên ba tầng bay. Thiên nga bay theo lối mặt trời (<span class="pali">haṁsa-ādicca-pathe</span>) — đường của loài chim trời. Bậc có thần thông bay giữa hư không bằng năng lực tu tập (<span class="pali">iddhi</span>) — cao hơn một bậc. Nhưng tầng thứ ba mới là cốt lõi: bậc trí (<span class="pali">dhīra</span>) "được dẫn ra khỏi thế gian" (<span class="pali">nīyanti lokamhā</span>) — không phải bay trong không gian, mà vượt khỏi vòng sinh tử của thế gian. Thần thông chỉ là chuyện bên lề; điều khiến ba mươi vị tỳ-kheo thật sự "đi" là họ đã hết lậu hoặc.

@@ -50,6 +50,17 @@ Long vương theo Uttara đến chỗ Phật, đảnh lễ, lui ra một bên m�
 
 <p class="kinh-note">Bản Hán đảo trật tự hai vế cuối so với Pāḷi: Pāḷi nói "nghe Chánh pháp" rồi mới "Phật ra đời", còn Hán nêu "có Phật ở đời" (<span class="han">世間有佛難</span>) trước, "nghe được Phật pháp" (<span class="han">佛法難得聞</span>) sau. Ý bốn điều khó vẫn trọn vẹn như nhau.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 182: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Erakapattanāgarājavatthu<br/>Kiccho manussapaṭilābho,<br/>kicchaṁ maccāna jīvitaṁ;<br/>Kicchaṁ saddhammassavanaṁ,<br/>kiccho buddhānamuppādo.</p>
+<p class="viet">Khó thay, được làm người,<br/>Khó thay, được sống còn,<br/>Khó thay, nghe diệu pháp,<br/>Khó thay, Phật ra đời.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp182/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp bốn cái khó theo thang bậc tăng dần, và chữ mở đầu mỗi vế đều là <span class="pali">kiccho / kicchaṁ</span> — "khó thay". Khó thứ nhất: được <span class="pali">manussapaṭilābho</span>, tức *được thân người* — trong vô vàn loài, sinh làm người là cơ hội hiếm. Khó thứ hai: <span class="pali">maccāna jīvitaṁ</span>, *mạng sống của kẻ phải chết* — thân người đã được rồi, giữ cho nó sống còn, đủ duyên tu tập, cũng mong manh. Khó thứ ba: <span class="pali">saddhammassavanaṁ</span>, *nghe được Chánh pháp* — có thân người, còn sống, nhưng sinh nhằm nơi không có giáo pháp thì vẫn chẳng nghe được. Và khó hơn hết: <span class="pali">buddhānamuppādo</span>, *một vị Phật ra đời* — chuyện ấy cách nhau có khi nhiều a-tăng-kỳ kiếp.

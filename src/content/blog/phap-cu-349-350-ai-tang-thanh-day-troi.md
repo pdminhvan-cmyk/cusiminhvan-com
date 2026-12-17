@@ -45,6 +45,18 @@ Một hôm, thầy mang cháo về trai đường thì hết nước uống, bè
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm niệm phóng dật giả, kiến dâm dĩ vi tịnh, ân ái ý thịnh tăng, tùng thị tạo ngục lao. / Giác ý diệt dâm giả, thường niệm dục bất tịnh, tùng thị xuất tà ngục, năng đoạn lão tử hoạn.</em><br/>
 <strong>Nghĩa từ:</strong> 放逸 <em>phóng dật</em> = buông lung · 以為淨 <em>dĩ vi tịnh</em> = cho là đẹp sạch · 盛增 <em>thịnh tăng</em> = tăng mạnh · 獄牢 <em>ngục lao</em> = nhà tù · 覺意 <em>giác ý</em> = ý tỉnh giác · 不淨 <em>bất tịnh</em> = không sạch · 邪獄 <em>tà ngục</em> = ngục tà vạy · 老死 <em>lão tử</em> = già chết</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 349–350: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cūḷadhanuggahapaṇḍitavatthu<br/>Vitakkamathitassa jantuno,<br/>Tibbarāgassa subhānupassino;<br/>Bhiyyo taṇhā pavaḍḍhati,<br/>Esa kho daḷhaṁ karoti bandhanaṁ.</p>
+<p class="pali">Vitakkūpasame ca yo rato,<br/>Asubhaṁ bhāvayate sadā sato;<br/>Esa kho byanti kāhiti,<br/>Esa checchati mārabandhanaṁ.</p>
+<p class="viet">Người tà ý nhiếp phục,<br/>Tham sắc bén nhìn tịnh,<br/>Người ấy ái tăng trưởng,<br/>Làm giây trói mình chặt.<br/><br/>Ai vui, an tịnh ý,<br/>Quán bất tịnh, thường niệm,<br/>Người ấy sẽ diệt ái,<br/>Cắt đứt Ma trói buộc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp349/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài đầu tả cách ái lớn lên. Người bị suy nghĩ khuấy đảo (<span class="pali">vitakkamathitassa</span>), tham mạnh, cứ nhìn thấy chỗ đẹp (<span class="pali">subhānupassino</span>), thì ái càng tăng, tự làm dây trói mình chặt. Không có biến cố nào lớn: chỉ là một bát nước, một bữa cơm, vài câu chuyện. Ái lớn từ những lần nhìn lặp lại ấy.

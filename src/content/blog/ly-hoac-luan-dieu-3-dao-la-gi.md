@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Chữ Đạo nghĩa là dẫn dắt. Dẫn dắt con người đạt đến vô vi. Kéo đi thì không thấy phía trước, dắt đi thì không thấy phía sau; nâng lên thì không thấy phía trên, ấn xuống thì không thấy phía dưới; nhìn thì không thấy hình, nghe thì không thấy tiếng; bao la ngoài bốn cõi là lớn, len lỏi trong mảy may là nhỏ.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 3
+
+<div class="kinh"><div class="kinh-head">Điều 3 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。何謂之為道。道何類也。牟子曰。道之言導也。導人致於無為。牽之無前。引之無後。舉之無上。抑之無下。視之無形。聽之無聲。四表為大蜿蜒其外。毫釐為細間關其內。故謂之道。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2a14-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 3 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Thế nào gọi là Đạo? Đạo thuộc loại nào?”</p>
+<p class="viet">Mâu Tử đáp: “Chữ Đạo nghĩa là dẫn dắt. Dẫn dắt con người đạt đến vô vi. Kéo đi thì không thấy phía trước, dắt đi thì không thấy phía sau; nâng lên thì không thấy phía trên, ấn xuống thì không thấy phía dưới; nhìn thì không thấy hình, nghe thì không thấy tiếng; bao la ngoài bốn cõi là lớn, len lỏi trong mảy may là nhỏ. Cho nên gọi là Đạo.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Đạo được giải là "dẫn dắt", đưa người đến vô vi; Mâu Tử mượn lời lẽ của Lão Tử để tả Đạo không có hình tướng mà bao trùm tất cả. Ở nhà dùng để thờ cha mẹ, ở nước dùng để trị dân, một mình dùng để tu thân.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

@@ -43,6 +43,18 @@ Chú giải kể rằng xưa kia, khi người em của Subhadda cúng dường 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hư không vô triệt tích, sa-môn vô ngoại ý, chúng nhân tận lạc ác, duy Phật tịnh vô uế; / hư không vô triệt tích, sa-môn vô ngoại ý, thế gian giai vô thường, Phật vô ngã sở hữu.</em><br/>
 <strong>Nghĩa từ:</strong> 虛空 <em>hư không</em> = bầu trời, khoảng không · 轍迹 <em>triệt tích</em> = vết bánh xe, dấu vết · 外意 <em>ngoại ý</em> = ý hướng ra ngoài · 樂惡 <em>lạc ác</em> = ưa điều ác · 無穢 <em>vô uế</em> = không nhơ · 無常 <em>vô thường</em> = không thường còn · 我所有 <em>ngã sở hữu</em> = cái "của ta"</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 254–255: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Subhaddaparibbājakavatthu<br/>Ākāseva padaṁ natthi,<br/>samaṇo natthi bāhire;<br/>Papañcābhiratā pajā,<br/>nippapañcā tathāgatā.</p>
+<p class="pali">Ākāseva padaṁ natthi,<br/>samaṇo natthi bāhire;<br/>Saṅkhārā sassatā natthi,<br/>natthi buddhānamiñjitaṁ.<br/>Malavaggo aṭṭhārasamo.</p>
+<p class="viet">Hư không, không dấu chân,<br/>Ngoài đây, không sa môn,<br/>Chúng sanh thích hý luận,<br/>Như Lai, hý luận trừ.<br/><br/>Hư không, không dấu chân,<br/>Ngoài đây, không sa môn.<br/>Các hành không thường trú,<br/>Chư Phật không dao động.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp254/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ trả lời ba câu hỏi bằng ba hình ảnh ngắn. "Hư không, không dấu chân" (<span class="pali">ākāseva padaṁ natthi</span>): trên trời không có lối mòn để lần theo. Câu này thường được hiểu như một ẩn dụ - con đường giải thoát không phải thứ tìm được bằng cách đi theo vết của người khác ngoài kia.

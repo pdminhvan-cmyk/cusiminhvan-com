@@ -50,6 +50,17 @@ Khi cả gia tài được chở tới chất đống trước hoàng cung, vua 
 
 <p class="kinh-note">Câu Hán 法句經 trùng khít với Pāḷi ở cả năm ý: <span class="han">正念</span> (chánh niệm) ↔ <span class="pali">satīmato</span>, <span class="han">行淨</span> (hạnh tịnh) ↔ <span class="pali">sucikamma</span>, <span class="han">自制</span> (tự chế) ↔ <span class="pali">saññata</span>, <span class="han">以法壽</span> (sống theo pháp) ↔ <span class="pali">dhammajīvino</span>, và đặc biệt <span class="han">善名增</span> (tiếng lành tăng) ↔ <span class="pali">yasobhivaḍḍhati</span> — gần như dịch sát từng chữ.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 24: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kumbaghosakaseṭṭhivatthu<br/>Uṭṭhānavato satīmato,<br/>Sucikammassa nisammakārino;<br/>Saññatassa dhammajīvino,<br/>Appamattassa yasobhivaḍḍhati.</p>
+<p class="viet">Nỗ lực, giữ chánh niệm,<br/>Tịnh hạnh, hành thận trọng,<br/>Tự điều, sống theo pháp,<br/>Ai sống không phóng dật,<br/>Tiếng lành ngày tăng trưởng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp24/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gom năm phẩm chất vào một hơi thở rồi kết lại bằng một quả: tiếng lành. Vế đầu là <span class="pali">uṭṭhānavato</span> — người có **nỗ lực**, biết đứng dậy mà làm, không ì ra chờ vận may; kế đó là <span class="pali">satīmato</span> — người **chánh niệm**, làm gì cũng tỉnh, biết mình đang làm gì. Rồi <span class="pali">sucikamma</span> — nghiệp **trong sạch**; <span class="pali">nisammakārī</span> — làm việc gì cũng **cân nhắc**, không hấp tấp; <span class="pali">saññata</span> — **tự chế**, giữ được mình; <span class="pali">dhammajīvī</span> — **sống đúng pháp**, nuôi thân bằng đường ngay. Người hội đủ chừng ấy mà lại <span class="pali">appamatta</span> — **không phóng dật** — thì danh thơm (<span class="pali">yaso</span>) của họ cứ lớn dần (<span class="pali">abhivaḍḍhati</span>), không cần tìm mà tự tới.

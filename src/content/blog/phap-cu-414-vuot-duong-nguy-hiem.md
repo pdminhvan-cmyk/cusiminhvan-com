@@ -45,6 +45,17 @@ Một hôm các Tỳ-kheo bàn trong pháp đường: một vị Sa-môn cao qu�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến si vãng lai, đọa tiệm thọ khổ, dục đơn độ ngạn, bất hiếu tha ngữ, duy diệt bất khởi, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 見癡往來 <em>kiến si vãng lai</em> = thấy vòng si mê qua lại (luân hồi) · 墮塹 <em>đọa tiệm</em> = rơi xuống hào sâu · 受苦 <em>thọ khổ</em> = chịu khổ · 渡岸 <em>độ ngạn</em> = sang bờ · 不好他語 <em>bất hiếu tha ngữ</em> = không ưa lời khác (không nghi ngờ, không theo thuyết khác) · 唯滅不起 <em>duy diệt bất khởi</em> = chỉ tịch diệt, không khởi lại · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 414: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sīvalittheravatthu<br/>Yomaṁ palipathaṁ duggaṁ,<br/>saṁsāraṁ mohamaccagā;<br/>Tiṇṇo pāraṅgato jhāyī,<br/>anejo akathaṅkathī;<br/>Anupādāya nibbuto,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Vượt đường nguy hiểm này,<br/>Nhiếp phục luân hồi, si,<br/>Đến bờ kia thiền định<br/>Không dục ái, không nghi,<br/>Không chấp trước, tịch tịnh,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp414/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trong bài kệ là một con đường lầy lội, hiểm trở (<span class="pali">palipathaṁ duggaṁ</span>), tức là luân hồi và si mê (<span class="pali">saṁsāraṁ moha</span>). Người được gọi là Bà-la-môn đã vượt qua, đã đến bờ kia (<span class="pali">tiṇṇo pāraṅgato</span>), thiền định, không dao động, không nghi ngờ, an tịnh vì không chấp thủ.

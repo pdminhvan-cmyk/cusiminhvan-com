@@ -45,6 +45,17 @@ Từ đó anh bất mãn, bỏ cả việc quán ba mươi hai thể trược, c
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ý vi nan kiến, tùy dục nhi hành; tuệ thường tự hộ, năng thủ tức an.</em><br/>
 <strong>Nghĩa từ:</strong> 意 <em>ý</em> = tâm, ý · 微 <em>vi</em> = nhỏ nhiệm, tế vi · 難見 <em>nan kiến</em> = khó thấy · 隨欲 <em>tùy dục</em> = chạy theo dục · 而行 <em>nhi hành</em> = mà vận hành, mà chạy · 慧 <em>tuệ</em> = trí tuệ · 自護 <em>tự hộ</em> = tự phòng hộ, giữ gìn · 能守 <em>năng thủ</em> = khéo gìn giữ được · 即安 <em>tức an</em> = liền được an.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 36: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññataraukkaṇṭhitabhikkhuvatthu<br/>Sududdasaṁ sunipuṇaṁ,<br/>yatthakāmanipātinaṁ;<br/>Cittaṁ rakkhetha medhāvī,<br/>cittaṁ guttaṁ sukhāvahaṁ.</p>
+<p class="viet">Tâm khó thấy, tế nhị,<br/>Theo các dục quay cuồng.<br/>Người trí phòng hộ tâm,<br/>Tâm hộ, an lạc đến.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp36/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở ra bằng hai tính từ nói về tâm: <span class="pali">sududdasaṁ</span> — *rất khó thấy*, và <span class="pali">sunipuṇaṁ</span> — *rất tế nhị, vi tế*. Tâm không phải vật để trưng ra trước mắt; nó mảnh và nhanh đến mức ta thường chỉ nhận ra một niệm sau khi nó đã khởi, đã kéo ta đi một đoạn. Vế thứ hai, <span class="pali">yatthakāmanipātinaṁ</span>, tả đúng cái thói của nó: *rơi xuống bất cứ nơi nào nó thích* — bản Việt dịch thoát là "theo các dục quay cuồng". Tâm chạy theo cái nó thèm, chứ không theo cái ta định.

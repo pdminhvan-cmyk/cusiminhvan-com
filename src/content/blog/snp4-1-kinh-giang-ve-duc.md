@@ -57,6 +57,44 @@ Phẩm Nhóm Tám (Aṭṭhakavagga) được xem là một trong những lớp 
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.1 - Kinh Giảng về Dục: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">1. KĀMASUTTAṂ</p>
+<p class="viet">1. KINH GIẢNG VỀ DỤC</p>
+<p class="pali">770. Kāmaṃ kāmayamānassa tassa ce taṃ samijjhati,<br/>addhā pītimano hoti laddhā macco yadicchati.</p>
+<p class="viet">770. Đối với người ham muốn về dục, nếu điều ấy thành tựu đến người ấy, đương nhiên (người ấy) có ý vui mừng sau khi đã đạt được điều con người ước muốn.</p>
+<p class="pali">771. Tassa ce kāmayānassa chandajātassa jantuno,<br/>te kāmā parihāyanti sallaviddhova ruppati.</p>
+<p class="viet">771. Nếu đối với người ấy, --(tức là) đối với người đang ham muốn, đối với con người có sự mong muốn đã sanh khởi,-- các dục ấy bị suy giảm, thì (người ấy) bị khổ sở như là bị đâm xuyên bởi mũi tên.</p>
+<p class="pali">772. Yo kāme parivajjeti sappasseva padā siro,<br/>so maṃ visattikaṃ loke sato samativattati.</p>
+<p class="viet">772. Người nào xa lánh các dục tựa như các bàn chân (xa lánh) đầu của con rắn, người ấy, có niệm, vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">773. Khettaṃ vatthuṃ hiraññaṃ vā gavāssaṃ dāsaporisaṃ,<br/>thiyo bandhū puthukāme yo naro anugijjhati.</p>
+<p class="viet">773. Người nam nào thèm muốn ruộng, đất, hoặc vàng, gia súc, ngựa, tôi tớ, người hầu, người nữ, thân quyến, vô số các dục, ...</p>
+<p class="pali">774. Abalā naṃ balīyanti maddante naṃ parissayā,<br/>tato naṃ dukkhamanveti nāvaṃ bhinnamivodakaṃ.</p>
+<p class="viet">774. ... các (ô nhiễm) yếu ớt thống trị người ấy, các hiểm họa chà đạp người ấy; do việc ấy khổ đau đi theo người ấy tựa như nước (tràn vào) chiếc thuyền đã bị vỡ.</p>
+<p class="pali">775. Tasmā jantu sadā sato kāmāni parivajjaye,<br/>te pahāya tare oghaṃ nāvaṃ sitvāva pāragūti.</p>
+<p class="viet">775. Do đó, người luôn luôn có niệm có thể xa lánh các dục, sau khi dứt bỏ chúng thì có thể vượt dòng nước lũ, tựa như sau khi tát cạn chiếc thuyền, là người đi đến bờ kia.</p>
+<p class="pali">Kāmasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Giảng về Dục.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#01" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.1) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.1 Kāmasutta</p>
+<p class="pali">Kāmaṁ kāmayamānassa, tassa ce taṁ samijjhati; Addhā pītimano hoti, laddhā macco yadicchati.</p>
+<p class="pali">Tassa ce kāmayānassa, chandajātassa jantuno; Te kāmā parihāyanti, sallaviddhova ruppati.</p>
+<p class="pali">Yo kāme parivajjeti, sappasseva padā siro; Somaṁ visattikaṁ loke, sato samativattati.</p>
+<p class="pali">Khettaṁ vatthuṁ hiraññaṁ vā, gavāssaṁ dāsaporisaṁ; Thiyo bandhū puthu kāme, yo naro anugijjhati.</p>
+<p class="pali">Abalā naṁ balīyanti, maddantenaṁ parissayā; Tato naṁ dukkhamanveti, nāvaṁ bhinnamivodakaṁ.</p>
+<p class="pali">Tasmā jantu sadā sato, Kāmāni parivajjaye; Te pahāya tare oghaṁ, Nāvaṁ sitvāva pāragūti. Kāmasuttaṁ paṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.1/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.1</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Được và mất (770-771).** Khi được: "có ý vui mừng sau khi đã đạt được điều con người ước muốn." Khi dục suy giảm: khổ như trúng tên.

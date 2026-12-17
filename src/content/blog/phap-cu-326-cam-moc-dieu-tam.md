@@ -41,6 +41,17 @@ Tỉnh lại, Sānu không biết chuyện gì vừa xảy ra. Bà mẹ nói v�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 326: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sānusāmaṇeravatthu<br/>Idaṁ pure cittamacāri cārikaṁ,<br/>Yenicchakaṁ yatthakāmaṁ yathāsukhaṁ;<br/>Tadajjahaṁ niggahessāmi yoniso,<br/>Hatthippabhinnaṁ viya aṅkusaggaho.</p>
+<p class="viet">Trước tâm này buông lung,<br/>Chạy theo ái, dục, lạc.<br/>Nay Ta chánh chế ngự,<br/>Như cầm móc điều voi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp326/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ có hai thời: trước kia và bây giờ. Trước kia (<span class="pali">idaṁ pure</span>) tâm này rong ruổi tùy thích, đi đâu muốn đi, theo cái gì thấy dễ chịu (<span class="pali">yenicchakaṁ yatthakāmaṁ yathāsukhaṁ</span>). Bây giờ ta sẽ chế ngự nó một cách khéo léo (<span class="pali">niggahessāmi yoniso</span>), như người nài cầm móc (<span class="pali">aṅkusaggaho</span>) giữ con voi đang phát dục.

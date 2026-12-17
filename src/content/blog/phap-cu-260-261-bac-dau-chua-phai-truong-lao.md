@@ -43,6 +43,18 @@ Ngài dạy: Ta không gọi ai là Trưởng lão chỉ vì người ấy già,
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị lão giả, bất tất niên kỳ, hình thục phát bạch, xuẩn ngu nhi dĩ; vị hoài đế pháp, thuận điều từ nhân, minh viễn thanh khiết, thị vi trưởng lão.</em><br/>
 <strong>Nghĩa từ:</strong> 年耆 <em>niên kỳ</em> = tuổi già · 髮白 <em>phát bạch</em> = tóc bạc · 憃愚 <em>xuẩn ngu</em> = ngu tối · 諦法 <em>đế pháp</em> = chân lý và pháp · 慈仁 <em>từ nhân</em> = hiền từ · 清潔 <em>thanh khiết</em> = trong sạch · 長老 <em>trưởng lão</em> = bậc lão thành</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 260–261: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Lakuṇḍakabhaddiyattheravatthu<br/>Na tena thero so hoti,<br/>yenassa palitaṁ siro;<br/>Paripakko vayo tassa,<br/>“moghajiṇṇo”ti vuccati.</p>
+<p class="pali">Yamhi saccañca dhammo ca,<br/>ahiṁsā saṁyamo damo;<br/>Sa ve vantamalo dhīro,<br/>“thero” iti pavuccati.</p>
+<p class="viet">Không phải là trưởng lão,<br/>Nếu cho có bạc đầu.<br/>Người chỉ tuổi tác cao,<br/>Được gọi là “Lão ngu”.<br/><br/>Ai chân thật, đúng pháp,<br/>Không hại, biết chế phục,<br/>Bậc trí không cấu uế,<br/>Mới xứng danh “Trưởng Lão”.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp260/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đi thành một cặp: bài đầu nói cái không làm nên trưởng lão, bài sau nói cái làm nên. Chữ Pāḷi <span class="pali">thera</span> vốn có nghĩa "vững vàng", và về sau dùng chỉ vị tỳ-kheo nhiều hạ. Kệ 260 cắt đứt sự đồng nhất ấy: tóc bạc (<span class="pali">palitaṁ siro</span>) chỉ là tuổi chín (<span class="pali">paripakko vayo</span>); người chỉ có thế thì bị gọi là <span class="pali">moghajiṇṇo</span> - già vô ích, bản HT. Thích Minh Châu dịch thẳng là "Lão ngu".

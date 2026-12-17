@@ -62,6 +62,173 @@ Kinh không có duyên khởi. Bản Pāḷi đánh số kệ 35 đến 75 (đá
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.3 - Kinh Sừng Tê Giác: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">3. KHAGGAVISĀṆASUTTAṂ</p>
+<p class="viet">3. KINH SỪNG TÊ GIÁC</p>
+<p class="pali">35. Sabbesu bhūtesu nidhāya daṇḍaṃ<br/>aviheṭhayaṃ aññatarampi tesaṃ,<br/>na puttamiccheyya kuto sahāyaṃ<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">35. Buông bỏ sự trừng phạt đối với tất cả chúng sanh, không hãm hại bất cứ ai trong số họ, không nên mong mỏi đứa con trai, sao lại (mong mỏi) bạn bè? Nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">36. Saṃsaggajātassa bhavanti snehā<br/>snehanvayaṃ dukkhamidaṃ pahoti,<br/>ādīnavaṃ snehajaṃ pekkhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">36. Các sự thương yêu hiện hữu đối với người đã có sự giao tiếp, theo sau sự thương yêu là khổ đau này được thành lập. Trong khi xét thấy điều bất lợi sanh lên từ sự thương yêu, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">37. Mitte suhajje anukampamāno<br/>hāpeti atthaṃ paṭibaddhacitto,<br/>etaṃ bhayaṃ santhave pekkhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">37. Trong khi thương tưởng đến các bạn bè thân hữu, (thời) buông rơi mục đích, có tâm bị ràng buộc. Trong khi xét thấy mối nguy hiểm này ở sự giao du, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">38. Vaṃso visālo va yathā visatto<br/>puttesu dāresu ca yā apekhā,<br/>vaṃsakaḷīro va asajjamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">38. Giống như lùm tre rậm rạp bị vướng víu sự mong mỏi (yêu thương) các con và những người vợ (là tương tự). Trong khi không bị vướng víu như là mụt măng tre, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">39. Migo araññamhi yathā abaddho<br/>yenicchakaṃ gacchati gocarāya,<br/>viññū naro seritaṃ pekkhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">39. Giống như con nai ở trong rừng không bị trói buộc đi đến nơi kiếm ăn tùy theo ý thích, người hiểu biết trong khi xem xét về sự tự do, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">40. Āmantanā hoti sahāyamajjhe<br/>vāse ṭhāne gamane cārikāya,<br/>anabhijjhitaṃ seritaṃ pekkhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">40. Có sự mời gọi giữa bạn bè về chuyện nghỉ ngơi, về việc đứng gần, về sự ra đi, về cuộc du hành, trong khi xem xét về sự tự do không được (kẻ khác) ham thích, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">41. Khiḍḍā ratī hoti sahāyamajjhe<br/>puttesu ca vipulaṃ hoti pemaṃ,<br/>piyavippayogañca jigucchamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">41. Sự vui đùa thích thú ở giữa đám bạn bè và lòng thương yêu đối với con cái là bao la, trong khi chán ghét sự tách lìa khỏi những người yêu dấu, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">42. Cātuddiso appaṭigho ca hoti<br/>santussamāno itarītarena,<br/>parissayānaṃ sahitā achambhī<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">42. Người không lòng bất bình trải khắp bốn phương, tự hài lòng với vật dụng dầu tốt hay xấu, chịu đựng mọi hiểm nghèo không lòng hoảng sợ, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">43. Dussaṅgahā pabbajitāpi eke<br/>atho gahaṭṭhā gharamāvasantā,<br/>appossukko paraputtesu hutvā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">43. Ngay cả một số các vị đã xuất gia cũng khó đồng thuận, những kẻ tại gia đang sống dưới mái gia đình cũng vậy, đã là người ít bị bận tâm về con cái của những kẻ khác, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">44. Oropayitvā gihī vyañjanāni<br/>saṃsīnapatto yathā koviḷāro,<br/>chetvāna vīro gihibandhanāni<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">44. Hãy cởi bỏ các hình tướng tại gia như loài cây koviḷāro có lá được rũ bỏ, là người anh hùng, sau khi cắt đứt mọi sự ràng buộc của gia đình, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">45. Sace labhetha nipakaṃ sahāyaṃ<br/>saddhiṃ caraṃ sādhuvihāri dhīraṃ,<br/>abhibhuyya sabbāni parissayāni<br/>careyya tenattamano satīmā.</p>
+<p class="viet">45. Nếu có thể đạt được người bạn chín chắn, kẻ đồng hành sáng suốt, sống ngay thẳng, sau khi khắc phục mọi sự hiểm nghèo, nên du hành với vị ấy, có sự hoan hỷ, có niệm.</p>
+<p class="pali">46. No ce labhetha nipakaṃ sahāyaṃ<br/>saddhiṃ caraṃ sādhuvihāri dhīraṃ,<br/>rājā va raṭṭhaṃ vijitaṃ pahāya<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">46. Nếu không thể đạt được người bạn chín chắn, kẻ đồng hành sáng suốt, sống ngay thẳng, tương tự như vị vua từ bỏ lãnh địa đã xâm chiếm được, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">47. Addhā pasaṃsāma sahāyasampadaṃ<br/>seṭṭhā samāsevitabbā sahāyā,<br/>ete aladdhā anavajjabhojī<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">47. Quả vậy, chúng ta ca ngợi sự thành tựu về bạn bè. Những bạn bè vượt trội (hoặc) tương đương là nên giao thiệp. (Nếu) những người này là không đạt được, (nên) thọ hưởng những gì không bị chê trách, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">48. Disvā suvaṇṇassa pabhassarāni<br/>kammāraputtena suniṭṭhitāni,<br/>saṅghaṭṭamānāni duve bhujasmiṃ<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">48. Sau khi nhìn thấy những (vòng) vàng sáng chói khéo được hoàn thành bởi con trai người thợ kim hoàn, (chúng) đang va chạm vào nhau khi hai vòng ở trên cùng cánh tay, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">49. Evaṃ dutiyena sahā mamassa<br/>vācābhilāpo abhisajjanā vā,<br/>etaṃ bhayaṃ āyatiṃ pekkhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">49. Tương tự như thế, cùng với người thứ hai, có thể xảy đến cho tôi sự chuyện vãn bằng lời nói hoặc sự quyến luyến sâu đậm. Trong khi xem xét thấy mối nguy hiểm này trong tương lai, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">50. Kāmā hi citrā madhurā manoramā<br/>virūparūpena mathenti cittaṃ,<br/>ādīnavaṃ kāmaguṇesu disvā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">50. Bởi vì các dục là đa dạng, ngọt ngào, làm thích ý, chúng khuấy động tâm bằng nhiều hình thức khác nhau. Sau khi nhìn thấy điều bất lợi ở các loại dục, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">51. Ītī ca gaṇḍo ca upaddavo ca<br/>rogo ca sallañca bhayañca metaṃ,<br/>etaṃ bhayaṃ kāmaguṇesu disvā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">51. Điều này là tai họa, là mụt nhọt, là bất hạnh, là tật bệnh, là mũi tên, và là sự nguy hiểm cho tôi. Sau khi nhìn thấy mối nguy hiểm này ở các loại dục, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">52. Sītañca uṇhañca khudaṃ pipāsaṃ<br/>vātātape ḍaṃsasiriṃsape ca,<br/>sabbāni petāni abhisambhavitvā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">52. Lạnh, nóng, đói, khát, gió và sức nóng, muỗi mòng và rắn rết, sau khi đã khắc phục tất cả những điều này, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">53. Nāgo va yūthāni vivajjayitvā<br/>sañjātakhandho padumī uḷāro,<br/>yathābhirantaṃ vihare araññe<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">53. Tựa như con long tượng có thân hình khổng lồ, có đốm hoa sen, cao thượng, đã lìa bỏ các bầy đàn sống trong rừng theo như ý thích, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">54. Aṭṭhānataṃ saṅgaṇikāratassa<br/>yaṃ phassaye sāmayikaṃ vimuttiṃ,<br/>ādiccabandhussa vaco nisamma<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">54. Người ưa thích sự tụ hội có thể chạm đến sự giải thoát tạm thời là điều không có cơ sở. Sau khi cân nhắc lời nói của đấng quyến thuộc của mặt trời, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">55. Diṭṭhīvisūkāni upātivatto<br/>patto niyāmaṃ paṭiladdhamaggo,<br/>uppannañāṇo mhi anaññaneyyo<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">55. (Nghĩ rằng): Tôi đã vượt lên trên các sự trái khuấy của tà kiến, đã đạt đến pháp không thối đọa, có đạo lộ đã được tiếp thâu, có trí đã được sanh khởi, không cần người khác dẫn dắt, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">56. Nillolupo nikkuho nippipāso<br/>nimmakkho niddhantakasāvamoho,<br/>nirāsayo sabbaloke bhavitvā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">56. Sau khi đã trở nên không còn tham muốn, không giả dối, không khao khát, không gièm pha, có các tật xấu và sự mê muội đã được loại trừ, không còn ước ao (tham vọng) về toàn thể thế giới, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">57. Pāpasahāyaṃ parivajjayetha<br/>anatthadassiṃ visame niviṭṭhaṃ,<br/>sayaṃ na seve pasutaṃ pamattaṃ<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">57. Nên lánh xa hẳn bạn bè ác xấu, kẻ không nhìn thấy mục đích, bị dấn sâu vào sở hành sai trái. Không nên chính mình giao thiệp với kẻ cố chấp (tà kiến), bị xao lãng, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">58. Bahussutaṃ dhammadharaṃ bhajetha<br/>mittaṃ uḷāraṃ paṭibhānavantaṃ,<br/>aññāya atthāni vineyya kaṅkhaṃ<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">58. Nên thân cận với vị nghe nhiều (học rộng), nắm giữ Giáo Pháp, người bạn cao thượng, có biện tài. Sau khi nhận biết các sự lợi ích, sau khi loại trừ điều nghi hoặc, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">59. Khiḍḍaṃ ratiṃ kāmasukhañca loke<br/>analaṃkaritvā anapekkhamāno,<br/>vibhūsanaṭṭhānā virato saccavādī<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">59. Người không chú trọng và không mong mỏi sự vui đùa, sự thích thú, và khoái lạc ngũ dục ở trên đời, đã xa lánh hẳn việc trang sức, có lời nói chân thật, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">60. Puttañca dāraṃ pitarañca mātaraṃ<br/>dhanāni dhaññāni ca bandhavāni,<br/>hitvāna kāmāni yathodhikāni<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">60. Sau khi từ bỏ con và vợ, cha và mẹ, các tài sản và lúa gạo, các quyến thuộc, và các dục theo như mức giới hạn (của chúng), nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">61. Saṅgo eso parittamettha sokhyaṃ<br/>appassādo dukkhamettha bhiyyo,<br/>gaḷo eso iti ñatvā mutīmā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">61. Điều này (ngũ dục) là sự dính líu, hạnh phúc ở đây là nhỏ nhoi, ít khoái lạc, sự khổ đau ở đây là nhiều hơn. Người có sự sáng suốt, sau khi biết được điều này là móc câu, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">62. Sandāḷayitvāna saṃyojanāni<br/>jālambhetvā salilambucārī,<br/>aggīva daḍḍhaṃ anivattamano<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">62. Sau khi đã tự phá tan các mối ràng buộc, tựa như loài thủy tộc đã phá tan chiếc lưới ở trong nước, tựa như ngọn lửa không quay lại nơi đã bị đốt cháy, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">63. Okkhittacakkhu na ca pādalolo<br/>guttindriyo rakkhitamānasāno,<br/>anavassuto apariḍayhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">63. Có mắt nhìn xuống và không buông thả ở bước chân đi, có các căn được canh phòng, có tâm ý được gìn giữ, không bị ngập tràn (dục vọng), không bị thiêu đốt (bởi phiền não), nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">64. Ohārayitvā gihīvyañjanāni<br/>sañchannapatto yathāpārichatto,<br/>kāsāyavattho abhinikkhamitvā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">64. Sau khi trút bỏ các hình tướng tại gia, giống như cây san hô có lá được rũ bỏ, sau khi đã ra đi, mặc y ca-sa, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">65. Rasesu gedhaṃ akaraṃ alolo<br/>anaññaposī sapadānacārī,<br/>kule kule appaṭibaddhacitto<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">65. Không tạo sự tham đắm ở các vị nếm, không buông thả, không nuôi dưỡng kẻ khác, đi khất thực theo tuần tự từng nhà, có tâm không bị ràng buộc ở nhà này nhà nọ, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">66. Pahāya pañcāvaraṇāni cetaso<br/>upakkilese vyapanujja sabbe,<br/>anissito chetvā snehadosaṃ<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">66. Sau khi dứt bỏ năm pháp che lấp của tâm, sau khi xua đuổi hẳn tất cả các tùy phiền não, không bị lệ thuộc (tà kiến), sau khi cắt đứt thương yêu và sân hận, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">67. Vipiṭṭhikatvāna sukhaṃ dukhañca<br/>pubbeva ca somanassadomanassaṃ,<br/>laddhānupekkhaṃ samathaṃ visuddhaṃ<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">67. Sau khi đã bỏ lại sau lưng lạc và khổ, cùng với hỷ và ưu ngay trước đây, sau khi đạt được xả, sự vắng lặng (tứ thiền), và sự thanh tịnh (giải thoát), nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">68. Āraddhaviriyo paramatthapattiyā<br/>alīnacitto akusītavutti,<br/>daḷhanikkamo thāmakhalūpapanno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">68. Có sự nỗ lực tinh tấn để đạt đến chân lý tuyệt đối, có tâm không thụ động, có sự thực hành không biếng nhác, có sự cố gắng bền bỉ, có được sức mạnh và năng lực, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">69. Paṭisallānaṃ jhānamariñcamāno<br/>dhammesu niccaṃ anudhammacārī,<br/>ādīnavaṃ sammasitā bhavesu<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">69. Trong khi không bỏ phế việc ẩn cư tham thiền, là người thường xuyên thực hành thuận pháp đối với các pháp, là người nhận chân được sự bất lợi trong các hữu, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">70. Taṇhakkhayaṃ patthayaṃ appamatto<br/>ānelamūgo sutavā satīmā,<br/>saṅkhātadhammo niyato padhānavā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">70. Trong khi ước nguyện sự đoạn diệt tham ái, không xao lãng, không ngây ngô khờ khạo, có sự nghe nhiều, có niệm, đã hiểu rõ Giáo Pháp, được quả quyết, có sự nỗ lực, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">71. Sīho va saddesu asantasanto<br/>vāto va jālamhi asajjamāno,<br/>padumaṃca toyena alippamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">71. Tựa như con sư tử không kinh hãi đối với các tiếng động, tựa như làn gió không bị dính mắc ở tấm lưới, tựa như đóa sen không bị vấy bẩn bởi nước, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">72. Sīho yathā dāṭhabalī pasayha<br/>rājā migānaṃ abhibhuyyacārī,<br/>sevetha pantāni senāsanāni<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">72. Tựa như con sư tử, có sức mạnh của các răng nanh, vua của các loài thú, có cuộc sống khuất phục và chế ngự (các con thú), nên lai vãng các trú xứ xa vắng, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">73. Mettaṃ upekkhaṃ karuṇaṃ vimuttiṃ<br/>āsevamāno muditañca kāle,<br/>sabbena lokena avirujjhamāno<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">73. Vào thời điểm đang rèn luyện từ, bi, hỷ, xả, và giải thoát, trong khi không bị tất cả thế gian gây trở ngại, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">74. Rāgañca dosañca pahāya mohaṃ<br/>sandāḷayitvāna saṃyojanāni,<br/>asantasaṃ jīvitasaṅkhayamhi<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">74. Sau khi từ bỏ tham ái sân hận và si mê, sau khi tự phá tan các mối ràng buộc, người không kinh hãi về chặng cuối cùng của mạng sống, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">75. Bhajanti sevanti ca kāraṇatthā<br/>nikkāraṇā dullabhā ajja mittā,<br/>attaṭṭhapaññā asuci manussā<br/>eko care khaggavisāṇakappo.</p>
+<p class="viet">75. Người ta thân cận và phục vụ có động cơ và chủ đích (lợi lộc), ngày nay những người bạn không có động cơ (lợi lộc) là khó đạt được, những người (chỉ) biết đến lợi ích của bản thân là người không trong sạch, nên sống một mình tựa như sừng của loài tê giác (chỉ có một).</p>
+<p class="pali">Khagaggavisāṇasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Sừng Tê Giác.</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm#03" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.3) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.3 Khaggavisāṇasutta</p>
+<p class="pali">“Sabbesu bhūtesu nidhāya daṇḍaṁ, Aviheṭhayaṁ aññatarampi tesaṁ; Na puttamiccheyya kuto sahāyaṁ, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Saṁsaggajātassa bhavanti snehā, Snehanvayaṁ dukkhamidaṁ pahoti; Ādīnavaṁ snehajaṁ pekkhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Mitte suhajje anukampamāno, Hāpeti atthaṁ paṭibaddhacitto; Etaṁ bhayaṁ santhave pekkhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Vaṁso visālova yathā visatto, Puttesu dāresu ca yā apekkhā; Vaṁsakkaḷīrova asajjamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Migo araññamhi yathā abaddho, Yenicchakaṁ gacchati gocarāya; Viññū naro seritaṁ pekkhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Āmantanā hoti sahāyamajjhe, Vāse ṭhāne gamane cārikāya; Anabhijjhitaṁ seritaṁ pekkhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Khiḍḍā ratī hoti sahāyamajjhe, Puttesu ca vipulaṁ hoti pemaṁ; Piyavippayogaṁ vijigucchamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Cātuddiso appaṭigho ca hoti, Santussamāno itarītarena; Parissayānaṁ sahitā achambhī, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Dussaṅgahā pabbajitāpi eke, Atho gahaṭṭhā gharamāvasantā; Appossukko paraputtesu hutvā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Oropayitvā gihibyañjanāni, Sañchinnapatto yathā koviḷāro; Chetvāna vīro gihibandhanāni, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Sace labhetha nipakaṁ sahāyaṁ, Saddhiṁ caraṁ sādhuvihāridhīraṁ; Abhibhuyya sabbāni parissayāni, Careyya tenattamano satīmā”.</p>
+<p class="pali">“No ce labhetha nipakaṁ sahāyaṁ, Saddhiṁ caraṁ sādhuvihāridhīraṁ; Rājāva raṭṭhaṁ vijitaṁ pahāya, Eko care mātaṅgaraññeva nāgo”.</p>
+<p class="pali">“Addhā pasaṁsāma sahāyasampadaṁ, Seṭṭhā samā sevitabbā sahāyā; Ete aladdhā anavajjabhojī, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Disvā suvaṇṇassa pabhassarāni, Kammāraputtena suniṭṭhitāni; Saṅghaṭṭamānāni duve bhujasmiṁ, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Evaṁ dutīyena sahā mamassa, Vācābhilāpo abhisajjanā vā; Etaṁ bhayaṁ āyatiṁ pekkhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Kāmā hi citrā madhurā manoramā, Virūparūpena mathenti cittaṁ; Ādīnavaṁ kāmaguṇesu disvā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Ītī ca gaṇḍo ca upaddavo ca, Rogo ca sallañca bhayañca metaṁ; Etaṁ bhayaṁ kāmaguṇesu disvā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Sītañca uṇhañca khudaṁ pipāsaṁ, Vātātape ḍaṁsasarīsape ca; Sabbānipetāni abhisambhavitvā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Nāgova yūthāni vivajjayitvā, Sañjātakhandho padumī uḷāro; Yathābhirantaṁ viharaṁ araññe, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Aṭṭhānataṁ saṅgaṇikāratassa, Yaṁ phassaye sāmayikaṁ vimuttiṁ; Ādiccabandhussa vaco nisamma, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Diṭṭhīvisūkāni upātivatto, Patto niyāmaṁ paṭiladdhamaggo; Uppannañāṇomhi anaññaneyyo, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Nillolupo nikkuho nippipāso, Nimmakkho niddhantakasāvamoho; Nirāsayo sabbaloke bhavitvā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Pāpaṁ sahāyaṁ parivajjayetha, Anatthadassiṁ visame niviṭṭhaṁ; Sayaṁ na seve pasutaṁ pamattaṁ, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Bahussutaṁ dhammadharaṁ bhajetha, Mittaṁ uḷāraṁ paṭibhānavantaṁ; Aññāya atthāni vineyya kaṅkhaṁ, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Khiḍḍaṁ ratiṁ kāmasukhañca loke, Analaṅkaritvā anapekkhamāno; Vibhūsanaṭṭhānā virato saccavādī, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Puttañca dāraṁ pitarañca mātaraṁ, Dhanāni dhaññāni ca bandhavāni; Hitvāna kāmāni yathodhikāni, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Saṅgo eso parittamettha sokhyaṁ, Appassādo dukkhamettha bhiyyo; Gaḷo eso iti ñatvā matīmā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Sandālayitvāna saṁyojanāni, Jālaṁva bhetvā salilambucārī; Aggīva daḍḍhaṁ anivattamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Okkhittacakkhu na ca pādalolo, Guttindriyo rakkhitamānasāno; Anavassuto apariḍayhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Ohārayitvā gihibyañjanāni, Sañchannapatto yathā pārichatto; Kāsāyavattho abhinikkhamitvā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Rasesu gedhaṁ akaraṁ alolo, Anaññaposī sapadānacārī; Kule kule appaṭibaddhacitto, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Pahāya pañcāvaraṇāni cetaso, Upakkilese byapanujja sabbe; Anissito chetva sinehadosaṁ, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Vipiṭṭhikatvāna sukhaṁ dukhañca, Pubbeva ca somanassadomanassaṁ; Laddhānupekkhaṁ samathaṁ visuddhaṁ, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Āraddhaviriyo paramatthapattiyā, Alīnacitto akusītavutti; Daḷhanikkamo thāmabalūpapanno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Paṭisallānaṁ jhānamariñcamāno, Dhammesu niccaṁ anudhammacārī; Ādīnavaṁ sammasitā bhavesu, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Taṇhakkhayaṁ patthayamappamatto, Aneḷamūgo sutavā satīmā; Saṅkhātadhammo niyato padhānavā, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Sīhova saddesu asantasanto, Vātova jālamhi asajjamāno; Padumaṁva toyena alippamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Sīho yathā dāṭhabalī pasayha, Rājā migānaṁ abhibhuyya cārī; Sevetha pantāni senāsanāni, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Mettaṁ upekkhaṁ karuṇaṁ vimuttiṁ, Āsevamāno muditañca kāle; Sabbena lokena avirujjhamāno, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Rāgañca dosañca pahāya mohaṁ, Sandālayitvāna saṁyojanāni; Asantasaṁ jīvitasaṅkhayamhi, Eko care khaggavisāṇakappo”.</p>
+<p class="pali">“Bhajanti sevanti ca kāraṇatthā, Nikkāraṇā dullabhā ajja mittā; Attaṭṭhapaññā asucī manussā, Eko care khaggavisāṇakappo”. Khaggavisāṇasuttaṁ tatiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.3/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.3</a></span>
+</div></div>
+</details>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+Phần nguyên văn ở đầu bài trích một số kệ; khối toàn văn ở trên đủ 41 kệ (35–75). Dưới đây dẫn giải các kệ trước đây chưa trích.
+
+**Kệ 38–41: những sợi dây của tình thân.** Kệ 38 ví sự mong mỏi đối với con cái và vợ như "lùm tre rậm rạp bị vướng víu", còn người không vướng thì như mụt măng tre vươn thẳng. Kệ 39 lấy hình ảnh "con nai ở trong rừng không bị trói buộc đi đến nơi kiếm ăn tùy theo ý thích". Kệ 40–41 chỉ ra rằng ở giữa bạn bè luôn có "sự mời gọi" và "sự vui đùa thích thú", nên người thấy rõ sự tự do chọn sống một mình.
+
+**Kệ 42–44: tri túc và rời bỏ hình tướng tại gia.** Kệ 42 tả người "không lòng bất bình trải khắp bốn phương, tự hài lòng với vật dụng dầu tốt hay xấu". Kệ 43 thừa nhận cả người xuất gia lẫn tại gia đều "khó đồng thuận", nên chớ bận tâm vì con cái người khác. Kệ 44 khuyên "hãy cởi bỏ các hình tướng tại gia" như cây koviḷāra rũ lá.
+
+**Kệ 48–49: hai chiếc vòng va nhau.** Hai chiếc vòng vàng đeo chung một cánh tay thì "va chạm vào nhau"; cũng vậy, sống với người thứ hai dễ sinh chuyện vãn và quyến luyến. Thấy trước mối nguy ấy, hành giả chọn đi một mình.
+
+**Kệ 51–53: dục là mụt nhọt; chịu đựng như voi chúa.** Kệ 51 gọi các dục là "tai họa, mụt nhọt, bất hạnh, tật bệnh, mũi tên". Kệ 52 liệt kê lạnh, nóng, đói, khát, muỗi mòng, rắn rết cần khắc phục. Kệ 53 lấy hình ảnh long tượng lìa bầy, sống trong rừng theo ý thích.
+
+**Kệ 54–56: tự thân chứng nghiệm.** Kệ 54 nói người ưa tụ hội khó chạm đến "sự giải thoát tạm thời". Kệ 55 là lời tự xác nhận "đã vượt lên trên các sự trái khuấy của tà kiến, đã đạt đến pháp không thối đọa". Kệ 56 kể các phẩm chất: không tham muốn, không giả dối, không khao khát, không gièm pha.
+
+**Kệ 59–62: buông dục, phá lưới.** Kệ 59–60 khuyên xa lánh khoái lạc ngũ dục và từ bỏ "con và vợ, cha và mẹ, các tài sản và lúa gạo". Kệ 61 đánh giá: "hạnh phúc ở đây là nhỏ nhoi... sự khổ đau ở đây là nhiều hơn". Kệ 62 ví người tự phá các mối ràng buộc như loài thủy tộc phá lưới, như lửa không quay lại chỗ đã cháy.
+
+**Kệ 63–66: giữ căn, khất thực, dứt triền cái.** Kệ 63 tả người "có mắt nhìn xuống", có các căn được canh phòng. Kệ 64 lặp hình ảnh rũ bỏ hình tướng tại gia, lần này kèm việc mặc y ca-sa. Kệ 65 nói khất thực "theo tuần tự từng nhà", không tham đắm vị nếm. Kệ 66 nói dứt bỏ năm pháp che lấp của tâm.
+
+**Kệ 67–70: thiền định và tinh tấn.** Kệ 67 tả việc bỏ lạc, khổ, hỷ, ưu để đạt xả và sự thanh tịnh của tứ thiền. Kệ 68 nhấn mạnh "sự nỗ lực tinh tấn để đạt đến chân lý tuyệt đối". Kệ 69–70 nói về việc không bỏ ẩn cư tham thiền, sống thuận pháp, ước nguyện "sự đoạn diệt tham ái".
+
+**Kệ 72 và 74: sư tử và chặng cuối.** Kệ 72 ví hành giả như con sư tử, vua các loài thú, lai vãng các trú xứ xa vắng. Kệ 74 khép lại bằng việc từ bỏ tham, sân, si và "không kinh hãi về chặng cuối cùng của mạng sống".
+
 ## Đọc từng đoạn
 
 **Không gây hại.** Kệ đầu: "Buông bỏ sự trừng phạt đối với tất cả chúng sanh, không hãm hại bất cứ ai trong số họ". Sống một mình bắt đầu từ việc không làm hại ai, không phải từ sự xa lánh.

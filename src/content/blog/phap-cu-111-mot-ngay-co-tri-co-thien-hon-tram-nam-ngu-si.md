@@ -45,6 +45,17 @@ Cảm phục trước sự bất động ấy, tên chúa đảng xin xuất gia
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, tà ngụy vô hữu trí; bất như sinh nhất nhật, nhất tâm học chánh trí.</em><br/>
 <strong>Nghĩa từ:</strong> 壽百歲 <em>thọ bách tuế</em> = sống trăm tuổi · 邪偽 <em>tà ngụy</em> = tà vạy, giả dối (ngu si) · 無有智 <em>vô hữu trí</em> = không có trí tuệ · 不如 <em>bất như</em> = chẳng bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 一心 <em>nhất tâm</em> = một lòng chuyên nhất, tâm định · 正智 <em>chánh trí</em> = trí tuệ chân chánh.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 111: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Khāṇukoṇḍaññattheravatthu<br/>Yo ca vassasataṁ jīve,<br/>duppañño asamāhito;<br/>Ekāhaṁ jīvitaṁ seyyo,<br/>paññavantassa jhāyino.</p>
+<p class="viet">Ai sống một trăm năm,<br/>Ác tuệ, không thiền định,<br/>Tốt hơn sống một ngày,<br/>Có tuệ, tu thiền định.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp111/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai đời người. Một bên là trăm năm dài dằng dặc nhưng <span class="pali">duppañño</span> — kém trí, thiếu tuệ — và <span class="pali">asamāhito</span> — tâm không an định, tán loạn buông lung. Bên kia chỉ vỏn vẹn một ngày, nhưng là một ngày của người <span class="pali">paññavantassa</span> (có trí tuệ) và <span class="pali">jhāyino</span> (có thiền định). Đức Phật nói thẳng: một ngày như thế quý hơn.

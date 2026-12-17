@@ -169,6 +169,116 @@ Bản Pāḷi kết thúc bằng dòng <span class="deva" lang="pi-Deva">इस�
 
 **Vì sao có một bài kinh chỉ để xướng danh?** Toàn bộ kinh không bàn một điểm giáo lý trừu tượng nào; nó bảo tồn ký ức về những bậc đã giác ngộ âm thầm và dạy người sau một thái độ: tôn kính, đảnh lễ các bậc "đã thắng mọi chiến trận, đã đạt bát Niết-bàn", dù các ngài không để lại giáo đoàn hay môn đồ.
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn MN 116: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-head">Toàn văn - MN116 1-29</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati isigilismiṁ pabbate. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
+<p class="viet">Như vầy tôi nghe.</p>
+<p class="viet">Một thời Thế Tôn trú tại Rājagaha (Vương Xá), trên núi Isigili (Thôn tiên). Ở đấy Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”:: “Bạch Thế Tôn”. Các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn nói như sau</p>
+<p class="pali">“Passatha no tumhe, bhikkhave, etaṁ vebhāraṁ pabbatan”ti? “Evaṁ, bhante”. “Etassapi kho, bhikkhave, vebhārassa pabbatassa aññāva samaññā ahosi aññā paññatti. Passatha no tumhe, bhikkhave, etaṁ paṇḍavaṁ pabbatan”ti? “Evaṁ, bhante”. “Etassapi kho, bhikkhave, paṇḍavassa pabbatassa aññāva samaññā ahosi aññā paññatti. Passatha no tumhe, bhikkhave, etaṁ vepullaṁ pabbatan”ti? “Evaṁ, bhante”. “Etassapi kho, bhikkhave, vepullassa pabbatassa aññāva samaññā ahosi aññā paññatti. Passatha no tumhe, bhikkhave, etaṁ gijjhakūṭaṁ pabbatan”ti? “Evaṁ, bhante”. “Etassapi kho, bhikkhave, gijjhakūṭassa pabbatassa aññāva samaññā ahosi aññā paññatti. Passatha no tumhe, bhikkhave, imaṁ isigiliṁ pabbatan”ti? “Evaṁ, bhante”.</p>
+<p class="viet">—Này các Tỷ-kheo, các Ông có thấy núi Vebhāra (Phụ Trọng) này không?</p>
+<p class="pali">“Imassa kho pana, bhikkhave, isigilissa pabbatassa esāva samaññā ahosi esā paññatti. Bhūtapubbaṁ, bhikkhave, pañca paccekabuddhasatāni imasmiṁ isigilismiṁ pabbate ciranivāsino ahesuṁ. Te imaṁ pabbataṁ pavisantā dissanti, paviṭṭhā na dissanti. Tamenaṁ manussā disvā evamāhaṁsu: ‘ayaṁ pabbato ime isī gilatī’ti; ‘isigili isigili’ tveva samaññā udapādi. Ācikkhissāmi, bhikkhave, paccekabuddhānaṁ nāmāni; kittayissāmi, bhikkhave, paccekabuddhānaṁ nāmāni; desessāmi, bhikkhave, paccekabuddhānaṁ nāmāni. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
+<p class="viet">—Thưa có thấy, bạch Thế Tôn.</p>
+<p class="pali">“Ariṭṭho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; upariṭṭho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; tagarasikhī nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; yasassī nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; sudassano nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; piyadassī nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; gandhāro nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; piṇḍolo nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; upāsabho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; nīto nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; tatho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi, sutavā nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; bhāvitatto nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi.</p>
+<p class="viet">—Này các Tỷ-kheo, đây chỉ là một danh xưng khác cho núi Vebhāra này, một tên gọi khác. Này các Tỷ-kheo, các Ông có thấy núi Paṇḍava (Bạch Thiện) này không?</p>
+<p class="pali">Ye sattasārā anīghā nirāsā, Paccekamevajjhagamaṁsu bodhiṁ; Tesaṁ visallāna naruttamānaṁ, Nāmāni me kittayato suṇātha. Ariṭṭho upariṭṭho tagarasikhī yasassī, Sudassano piyadassī ca susambuddho; Gandhāro piṇḍolo upāsabho ca, Nīto tatho sutavā bhāvitatto.</p>
+<p class="viet">—Thưa có thấy, bạch Thế Tôn.</p>
+<p class="pali">Sumbho subho matulo aṭṭhamo ca, Athassumegho anīgho sudāṭho; Paccekabuddhā bhavanettikhīṇā, Hiṅgū ca hiṅgo ca mahānubhāvā. Dve jālino munino aṭṭhako ca, Atha kosallo buddho atho subāhu; Upanemiso nemiso santacitto, Sacco tatho virajo paṇḍito ca. Kāḷūpakāḷā vijito jito ca, Aṅgo ca paṅgo ca guttijito ca; Passi jahi upadhidukkhamūlaṁ, Aparājito mārabalaṁ ajesi. Satthā pavattā sarabhaṅgo lomahaṁso, Uccaṅgamāyo asito anāsavo; Manomayo mānacchido ca bandhumā, Tadādhimutto vimalo ca ketumā. Ketumbharāgo ca mātaṅgo ariyo, Athaccuto accutagāmabyāmako; Sumaṅgalo dabbilo supatiṭṭhito, Asayho khemābhirato ca sorato. Durannayo saṅgho athopi ujjayo, Aparo muni sayho anomanikkamo; Ānando nando upanando dvādasa, Bhāradvājo antimadehadhārī. Bodhi mahānāmo athopi uttaro, Kesī sikhī sundaro dvārabhājo; Tissūpatissā bhavabandhanacchidā, Upasikhi taṇhacchido ca sikhari. Buddho ahu maṅgalo vītarāgo, Usabhacchidā jāliniṁ dukkhamūlaṁ; Santaṁ padaṁ ajjhagamopanīto, Uposatho sundaro saccanāmo. Jeto jayanto padumo uppalo ca, Padumuttaro rakkhito pabbato ca; Mānatthaddho sobhito vītarāgo, Kaṇho ca buddho suvimuttacitto.</p>
+<p class="viet">—Này các Tỷ-kheo, đây chỉ là một danh xưng khác cho núi Paṇḍava này, một tên gọi khác. Này các Tỷ-kheo, các Ông có thấy núi Vepulla (Quảng Phổ) này không?</p>
+<p class="pali">Ete ca aññe ca mahānubhāvā, Paccekabuddhā bhavanettikhīṇā; Te sabbasaṅgātigate mahesī, Parinibbute vandatha appameyye”ti. Isigilisuttaṁ niṭṭhitaṁ chaṭṭhaṁ.</p>
+<p class="viet">—Thưa có thấy, bạch Thế Tôn.</p>
+<p class="viet">—Này các Tỷ-kheo, đây chỉ là một danh xưng khác cho núi Vepulla này, một tên gọi khác. Này các Tỷ-kheo, các Ông có thấy núi Gijjhakūta (Linh Thứu) này không?</p>
+<p class="viet">—Thưa có thấy, bạch Thế Tôn.</p>
+<p class="viet">—Này các Tỷ-kheo, đây chỉ là một danh xưng khác cho núi Gijjhakūta này, một tên gọi khác. Này các Tỷ-kheo, các Ông có thấy núi Isigili (Thôn tiên) này không?</p>
+<p class="viet">—Thưa có thấy, bạch Thế Tôn.</p>
+<p class="viet">—Này các Tỷ-kheo, đây chỉ là một danh xưng của núi Isigili, một tên gọi khác.</p>
+<p class="viet">Thuở xưa, này các Tỷ-kheo, có năm trăm vị Ðộc Giác Phật sống trong một thời gian khá dài, trong núi Isigili này. Những vị ấy được thấy đi vào trong ngọn núi này, nhưng khi đi vào rồi thời không được thấy nữa. Quần chúng thấy vậy nói như sau: “Ngọn núi này nuốt những ẩn sĩ ấy (Ime Isi gilatiti) nên được danh xưng là Isigili. Này các Tỷ-kheo, Ta sẽ kể tên các vị Ðộc Giác Phật; này các Tỷ-kheo, Ta sẽ thuyết giảng tên các vị Ðộc Giác Phật. Hãy lắng nghe và suy nghiệm kỹ, Ta sẽ nói.</p>
+<p class="viet">—Thưa vâng, bạch Thế Tôn.</p>
+<p class="viet">—Các vị Tỷ-kheo ấy vâng đáp Thế Tôn, Thế Tôn nói như sau</p>
+<p class="viet">— Ariṭṭha (A-lợi-sá), này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Upariṭṭha (Bà-lợi-sá), này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Tagarasikhī , này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Yasassi, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Sudassana (Thiện Kiến), này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Piyadassī , này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Gandhara, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Piṇḍola , này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Upasabha, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Nitha, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Tatha, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Sutava, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Bhavitatta, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này.</p>
+<p class="viet">Chư hữu tình tinh hoa,</p>
+<p class="viet">Không khổ, không tham ái,</p>
+<p class="viet">Riêng tự mình chứng đắc,</p>
+<p class="viet">Chánh Ðẳng Giác (vô thượng).</p>
+<p class="viet">Chư vị thượng thắng nhân,</p>
+<p class="viet">Vượt ngoài mũi tên bắn,</p>
+<p class="viet">Hãy lóng tai nghe kỹ,</p>
+<p class="viet">Ta sẽ xướng danh hiệu:</p>
+<p class="viet">Ariṭṭha , Upariṭṭha , Tagarasikhī , Yasassi</p>
+<p class="viet">Sudassan, Phật Piyadassī</p>
+<p class="viet">Gandhara, Piṇḍola ,</p>
+<p class="viet">Upasabha, Nitha, Tatha, Sutava, Bhavitatta.</p>
+<p class="viet">Sumbha, Subha, Methula,</p>
+<p class="viet">Atthama, Athassumegha,</p>
+<p class="viet">Anigha, Sudatha</p>
+<p class="viet">Chư vị Ðộc Giác Phật,</p>
+<p class="viet">Ðoạn trừ nguồn tái sanh.</p>
+<p class="viet">Hingu và Hinga</p>
+<p class="viet">Chư vị Ðại Uy lực,</p>
+<p class="viet">Hai ẩn sĩ Jali</p>
+<p class="viet">Rồi đến Aṭṭhaka ,</p>
+<p class="viet">Ðức Phật Kosala ,</p>
+<p class="viet">Tiếp đến Subahu.</p>
+<p class="viet">Ngài Upanemi, cả Ngài Nemi này,</p>
+<p class="viet">Ngài Santacitta, các Ngài bậc Chân thực,</p>
+<p class="viet">Sống như chân, ly trần,</p>
+<p class="viet">Cũng là bậc Hiền triết.</p>
+<p class="viet">Kāla , Upakala, Vijita, Jita</p>
+<p class="viet">Anga, Panga và Gutijjita</p>
+<p class="viet">Passi bỏ chấp thủ</p>
+<p class="viet">Căn rễ của khổ đau.</p>
+<p class="viet">Aparajita, đánh bại ma quân lực,</p>
+<p class="viet">Satthà, Pavatta, Sarabhanga, Lomahansa,</p>
+<p class="viet">Uccangamaya, Asita, Anasava,</p>
+<p class="viet">Manomaya đoạn trừ được nạn,</p>
+<p class="viet">Và Bandhuma,</p>
+<p class="viet">Tadadhimutta vô cấu uế,</p>
+<p class="viet">Và Ketuma.</p>
+<p class="viet">Ketumbaraga và Matanga Ariya,</p>
+<p class="viet">Accuta, Accutagama, Byamaka,</p>
+<p class="viet">Sumangala, Dabbila, Supatitthita</p>
+<p class="viet">Asayha, Khemabhirata và Sorata,</p>
+<p class="viet">Durannaya, Sangha, rồi đến Ujjaya,</p>
+<p class="viet">Rồi đến ẩn sĩ Sayha,</p>
+<p class="viet">Với can đảm phi thường</p>
+<p class="viet">Ānanda , Nanda, Upananda,</p>
+<p class="viet">Tất cả là mười hai.</p>
+<p class="viet">Bhāradvāja thọ trì thân cuối cùng,</p>
+<p class="viet">Bodhi, Mahānāma , kể cả Bhāradvāja</p>
+<p class="viet">Thượng thắng, có chóp tóc và đẹp trai,</p>
+<p class="viet">Tissa, Upatissa, Upasidari</p>
+<p class="viet">Ðã đoạn hữu kiết sữ,</p>
+<p class="viet">Và Sidari, đã đoạn trừ tham ái.</p>
+<p class="viet">Ðức Phật tên Mangala,</p>
+<p class="viet">Với tham được đoạn trừ,</p>
+<p class="viet">Usabha đã cắt lưới khổ căn</p>
+<p class="viet">Upanita, vị chứng an tịnh đạo.</p>
+<p class="viet">Uposatha, Sundara, Saccanama,</p>
+<p class="viet">Jeta, Jayanta, Paduma, Uppala và</p>
+<p class="viet">Padumuttara,</p>
+<p class="viet">Rakkhita và Pabbata,</p>
+<p class="viet">Manatthaddha, Sobhita, Vitaraga,</p>
+<p class="viet">Và Ðức Phật Kaṇha</p>
+<p class="viet">Với tâm được giải thoát.</p>
+<p class="viet">Những vị này, vị khác</p>
+<p class="viet">Là những bậc Ðộc Giác,</p>
+<p class="viet">Những bậc Ðại Uy Lực,</p>
+<p class="viet">Ðã đoạn nguồn tái sanh.</p>
+<p class="viet">Hãy đảnh lễ chư vị,</p>
+<p class="viet">Ðại Ẩn sĩ vô lượng,</p>
+<p class="viet">Ðã thắng mọi chiến trận,</p>
+<p class="viet">Ðã đạt bát Niết-bàn.</p>
+<p class="viet">Hòa thượng Thích Minh Châu dịch Việt</p>
+<p class="viet">Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử.</p>
+<p class="viet">(Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995).</p>
+<p class="viet">14-07-2004</p>
+<p class="viet">Prepared for SuttaCentral by Blake Walsh .</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn116/pli/ms" target="_blank" rel="noopener">mn116:1.1–7.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn116/vi/minh_chau" target="_blank" rel="noopener">mn116/vi/minh_chau</a>)</span>
+</div></div>
+</details>
+
 ## Đối chiếu các tạng
 
 Theo dữ liệu các bản song hành (SuttaCentral), **Kinh Isigili không có bản tương đương trong các A-hàm Hán dịch** — không có bài tương ứng trong Trung A-hàm. Vì vậy bài này chỉ trình bày bản Pāḷi (Trung Bộ), không đặt callout song tạng.

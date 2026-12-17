@@ -46,6 +46,17 @@ Tôn giả trở về bạch Phật: có phải người ta được sanh thiên
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất khi, bất nộ, ý bất đa cầu, như thị tam sự, tử tắc thượng thiên.</em><br/>
 <strong>Nghĩa từ:</strong> 不欺 <em>bất khi</em> = không dối gạt · 不怒 <em>bất nộ</em> = không giận · 多求 <em>đa cầu</em> = mong cầu nhiều · 如是 <em>như thị</em> = như vậy · 三事 <em>tam sự</em> = ba việc · 死則 <em>tử tắc</em> = khi chết thì · 上天 <em>thượng thiên</em> = sanh lên cõi trời</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 224: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahāmoggallānapañhavatthu<br/>Saccaṁ bhaṇe na kujjheyya,<br/>dajjā appampi yācito;<br/>Etehi tīhi ṭhānehi,<br/>gacche devāna santike.</p>
+<p class="viet">Nói thật, không phẫn nộ,<br/>Của ít, thí người xin,<br/>Nhờ ba việc lành này,<br/>Người đến gần thiên giới.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp224/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt ba việc cạnh nhau: <span class="pali">saccaṁ bhaṇe</span> - nói lời thật; <span class="pali">na kujjheyya</span> - không giận; <span class="pali">dajjā appampi yācito</span> - được xin thì cho, dù chỉ một ít. Không có việc nào đòi hỏi của cải, học vấn hay địa vị.

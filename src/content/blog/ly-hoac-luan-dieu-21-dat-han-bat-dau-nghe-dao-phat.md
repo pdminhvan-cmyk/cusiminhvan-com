@@ -40,6 +40,19 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời ư lạc dương thành tây ung môn ngoại khởi Phật tự. Ư kỳ bích hoạ thiên thừa vạn kỵ nhiễu tháp tam táp. Hựu ư nam cung thanh lương đài. Cập khai dương thành môn thướng tác Phật tượng. Minh đế thời dự tu tạo thọ lăng viết. Hiển tiết diệc ư kỳ thướng tác Phật đồ tượng. Thời quốc phong dân ninh viễn di mộ nghĩa. Học giả do thử nhi tư.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4c26-5a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
+## Toàn văn điều 21
+
+<div class="kinh"><div class="kinh-head">Điều 21 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。漢地始聞佛道。其所從出耶。牟子曰。昔孝明皇帝。夢見神人。身有日光飛在殿前。欣然悅之。明日博問群臣。此為何神。有通人傅毅曰。臣聞天竺有得道者號曰佛。飛行虛空。身有日光。殆將其神也。於是上寤。遣中郎蔡愔羽林郎中秦景博士弟子王遵等十八人。於大月支。寫佛經四十二章。藏在蘭臺石室第十四間。時於洛陽城西雍門外起佛寺。於其壁畫千乘萬騎繞塔三匝。又於南宮清涼臺。及開陽城門上作佛像。明帝時豫修造壽陵曰。顯節亦於其上作佛圖像。時國豐民寧遠夷慕義。學者由此而滋。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 4c26-a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 21 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: "Đất Hán bắt đầu nghe đạo Phật từ đâu mà ra?"</p>
+<p class="viet">Mâu Tử đáp: "Xưa Hiếu Minh Hoàng đế mộng thấy thần nhân, thân có ánh sáng mặt trời, bay trước điện. Vua hớn hở vui mừng. Hôm sau hỏi khắp quần thần: Đây là vị thần nào? Có người uyên bác là Phó Nghị thưa: 'Thần nghe ở Thiên Trúc có người đắc đạo hiệu là Phật, bay đi trên hư không, thân có ánh sáng mặt trời, hẳn là vị thần ấy vậy'. Thế là vua tỉnh ngộ, sai Trung lang Thái Âm, Vũ lâm lang trung Tần Cảnh, bác sĩ đệ tử Vương Tuân cùng mười tám người đến nước Đại Nguyệt Chi, chép kinh Phật bốn mươi hai chương, cất ở gian thứ mười bốn trong thạch thất Lan Đài. Bấy giờ ở ngoài cửa Ung môn phía tây thành Lạc Dương xây chùa Phật, trên vách vẽ nghìn xe muôn ngựa nhiễu tháp ba vòng. Lại ở đài Thanh Lương trong Nam Cung và trên cửa thành Khai Dương làm tượng Phật. Minh Đế khi còn sống tự xây sẵn thọ lăng, gọi là Hiển Tiết, cũng ở trên đó làm hình vẽ Phật. Bấy giờ nước giàu dân an, di địch phương xa mến nghĩa. Người học từ đó mà thêm đông."</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Câu hỏi về lịch sử: đạo Phật vào đất Hán từ đâu. Mâu Tử kể chuyện Hán Minh Đế mộng thấy người vàng, sai sứ sang Thiên Trúc chép kinh Bốn mươi hai chương, dựng chùa ở Lạc Dương; đây là một trong những ghi chép sớm về truyền thuyết này.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

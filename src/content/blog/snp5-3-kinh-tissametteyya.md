@@ -53,6 +53,35 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.3 - Kinh Tissametteyya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">2. TISSAMETTEYYASUTTAṂ</p>
+<p class="viet">2. KINH TISSAMETTEYYA</p>
+<p class="pali">1044. Kodha saṃtusito loke (iccāyasmā tissa metatayyo)<br/>kassa no santi iñjitā,<br/>ko ubhantamabhiññāya majjhe mantā na lippati,<br/>kaṃ brūsi mahāpurisoti ko idha sibbanim accagā?</p>
+<p class="viet">1044. (Tôn giả Tissametteyya hỏi:) Ở đây, người nào được hài lòng ở thế gian? Đối với người nào các sự dao động không hiện hữu? Người nào, sau khi biết rõ cả hai đầu, nhờ vào trí tuệ không bị nhiễm bẩn ở khoảng giữa? Ngài nói ai là bậc đại nhân? Ở đây, người nào vượt qua thợ may (tham ái)?</p>
+<p class="pali">1045. Kāmesu brahmacariyavā (metteyyāti bhagavā)<br/>vītataṇho sadā sato,<br/>saṅkhāya nibbuto bhikkhu<br/>tassa no santi iñjitā.</p>
+<p class="viet">1045. (Đức Thế Tôn nói: Này Metteyya,) vị có Phạm hạnh về các dục, đã xa lìa tham ái, luôn luôn có niệm, sau khi đã suy xét, vị tỳ khưu được tịch tịnh. Đối với vị ấy các sự dao động không hiện hữu.</p>
+<p class="pali">1046. So ubhantamabhiññāya majjhe mantā na lippati,<br/>taṃ brūmi mahāpurisoti sodha sibbanimaccagāti.</p>
+<p class="viet">1046. Vị ấy, sau khi biết rõ cả hai đầu, nhờ vào trí tuệ không bị nhiễm bẩn ở khoảng giữa. Ta nói vị ấy là bậc đại nhân. Ở đây, vị ấy vượt qua thợ may (tham ái).</p>
+<p class="pali">Tissametteyyasuttaṃ dutiyaṃ.</p>
+<p class="viet">Kinh Tissametteyya là thứ nhì.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#02" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.3) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.3 Tissametteyyamāṇavapucchā</p>
+<p class="pali">“Kodha santusito loke, (iccāyasmā tissametteyyo) Kassa no santi iñjitā; Ko ubhantamabhiññāya, Majjhe mantā na lippati; Kaṁ brūsi mahāpurisoti, Ko idha sibbinimaccagā”.</p>
+<p class="pali">“Kāmesu brahmacariyavā, (metteyyāti bhagavā) Vītataṇho sadā sato; Saṅkhāya nibbuto bhikkhu, Tassa no santi iñjitā.</p>
+<p class="pali">So ubhantamabhiññāya, Majjhe mantā na lippati; Taṁ brūmi mahāpurisoti, So idha sibbinimaccagā”ti. Tissametteyyamāṇavapucchā dutiyā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.3/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.3</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Năm câu hỏi (1044).** Tôn giả hỏi một loạt: "Ở đây, người nào được hài lòng ở thế gian? Đối với người nào các sự dao động không hiện hữu?"

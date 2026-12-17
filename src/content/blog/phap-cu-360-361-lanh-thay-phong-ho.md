@@ -43,6 +43,18 @@ Ngài kết lại rằng tỳ-kheo cần phòng hộ tất cả các căn mới 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đoan mục, nhĩ, tỵ, khẩu, thân ý thường thủ chánh, tỳ-kheo hành như thị, khả dĩ miễn chúng khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 端 <em>đoan</em> = giữ ngay ngắn · 目耳鼻口 <em>mục nhĩ tỵ khẩu</em> = mắt, tai, mũi, miệng · 身意 <em>thân ý</em> = thân và ý · 守正 <em>thủ chánh</em> = giữ cho chân chánh · 比丘 <em>tỳ-kheo</em> = vị tu sĩ · 如是 <em>như thị</em> = như vậy · 免 <em>miễn</em> = thoát khỏi · 眾苦 <em>chúng khổ</em> = mọi khổ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 360–361: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cakkhunā saṁvaro sādhu,<br/>sādhu sotena saṁvaro;<br/>Ghānena saṁvaro sādhu,<br/>sādhu jivhāya saṁvaro.</p>
+<p class="pali">Kāyena saṁvaro sādhu,<br/>sādhu vācāya saṁvaro;<br/>Manasā saṁvaro sādhu,<br/>sādhu sabbattha saṁvaro;<br/>Sabbattha saṁvuto bhikkhu,<br/>sabbadukkhā pamuccati.</p>
+<p class="viet">Lành thay, phòng hộ mắt!<br/>Lành thay, phòng hộ tai!<br/>Lành thay, phòng hộ mũi!<br/>Lành thay, phòng hộ lưỡi.<br/><br/>Lành thay phòng hộ thân!<br/>Lành thay, phòng hộ lời,<br/>Lành thay, phòng hộ ý.<br/>Lành thay, phòng tất cả.<br/>Tỳ-kheo phòng tất cả,<br/>Thoát được mọi khổ đau.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp360/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đi từng bước: mắt, tai, mũi, lưỡi, rồi thân, lời, ý. Chữ được lặp là <span class="pali">saṁvaro sādhu</span>: phòng hộ là lành. Cuối cùng gom lại một câu: phòng hộ khắp nơi (<span class="pali">sabbattha saṁvaro</span>).

@@ -70,6 +70,82 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.4 - Kinh Kasībhāradvāja: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">4. KASĪBHĀRADVĀJASUTTAṂ</p>
+<p class="viet">4. KINH KASĪBHĀRADVĀJA</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā magadhesu viharati dakkhiṇāgirismiṃ ekanāḷāyaṃ brāhmaṇagāme, tena kho pana samayena kasībhāradvājassa brāhmaṇassa pañcamattāni naṅgalasatāni payuttāni honti vappakāle.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự ở xứ sở Magadha, tại vùng Dakkhiṇāgiri, trong ngôi làng của những người Bà-la-môn có tên là Ekanāḷā. Vào lúc bấy giờ, ở thời điểm gieo trồng, các lưỡi cày của Bà-la-môn Kasībhāradvāja với số lượng năm trăm đã được buộc sẵn (vào ách).</p>
+<p class="pali">Atha kho bhagavā pubbanhasamayaṃ nivāsetvā pattacīvaramādāya yena kasībhāradvājassa brāhmaṇassa kammanto tenupasaṅkami. Tena kho pana samayena kasībhāradvājassa brāhmaṇassa parivesanā vattati. Atha kho bhagavā yena parivesanā tenupasaṅkami, upasaṅkamitvā ekamantaṃ aṭṭhāsi. Addasā kho kasībhāradvājo brāhmaṇo bhagavantaṃ piṇḍāya ṭhitaṃ. Disvāna bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi ấy, vào buổi sáng đức Thế Tôn đã quấn y (nội) rồi cầm bình bát và y đi đến nơi làm việc của Bà-la-môn Kasībhāradvāja. Vào lúc bấy giờ, việc phân phát thức ăn của Bà-la-môn Kasībhāradvāja đang được tiến hành. Khi ấy, đức Thế Tôn đã đi đến nơi phân phát thức ăn, sau khi đến đã đứng ở một bên. Bà-la-môn Kasībhāradvāja đã nhìn thấy đức Thế Tôn đang đứng khất thực, sau khi nhìn thấy đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Ahaṃ kho samaṇa kasāmi ca vapāmi ca kasitvā ca vapitvā ca bhuñjāmi. Tvampi samaṇa kasassu ca vapassu ca kasitvā ca vapitvā ca bhuñjassūti.</p>
+<p class="viet">"Này Sa-môn, tôi cày và tôi gieo hạt. Sau khi cày và sau khi gieo hạt, tôi ăn. Này Sa-môn, ông cũng hãy cày và hãy gieo hạt. Sau khi cày và sau khi gieo hạt, ông hãy ăn."</p>
+<p class="pali">Ahampi kho brāhmaṇa kasāmi ca vapāmi ca kasitvā ca vapitvā ca bhuñjāmīti.</p>
+<p class="viet">"Này Bà-la-môn, Ta cũng cày và Ta cũng gieo hạt. Sau khi cày và sau khi gieo hạt, Ta ăn."</p>
+<p class="pali">Na kho pana mayaṃ passāma gotamassa yugaṃ vā naṅgalaṃ vā phālaṃ vā pācanaṃ vā balivadde vā, atha ca pana bhavaṃ gotamo evamāha: Ahampi kho brāhmaṇa kasāmi ca vapāmi ca kasitvā ca vapitvā ca bhuñjāmīti.</p>
+<p class="viet">"Nhưng chúng tôi không nhìn thấy cái ách, hoặc thân cày, hoặc lưỡi cày, hoặc gậy thúc hoặc các con bò đực của ngài Gotama. Và hơn nữa, ngài Gotama đã nói như vầy: Này Bà-la-môn, Ta cũng cày và Ta cũng gieo hạt. Sau khi cày và sau khi gieo hạt, Ta ăn."</p>
+<p class="pali">Atha kho kasībhāradvājo brāhmaṇo bhagavantaṃ gāthāya ajjhabhāsi:</p>
+<p class="viet">Khi ấy, Bà-la-môn Kasībhāradvāja đã nói với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="pali">76. Kassako paṭijānāsi na ca passāma te kasiṃ,<br/>kasiṃ no pucchito brūhi yathā jānemu te kasiṃ.</p>
+<p class="viet">76. "Ông tự nhận là người đi cày, nhưng chúng tôi không nhìn thấy việc cày của ông. Được chúng tôi hỏi, ông hãy nói về việc cày sao cho chúng tôi có thế biết về việc cày của ông."</p>
+<p class="pali">77. Saddhā bījaṃ tapo vuṭṭhi paññā me yuganaṅgalaṃ,<br/>hiri īsā mano yottaṃ sati me phālapācanaṃ.</p>
+<p class="viet">77. "Đức tin là hạt giống, khắc khổ là cơn mưa, tuệ của Ta là ách và thân cày, liêm sỉ là cán cày, trí là sự buộc lại, niệm của Ta là lưỡi cày và gậy thúc.</p>
+<p class="pali">78. Kāyagutto vacīgutto āhāre udare yato,<br/>saccaṃ karomi niddānaṃ soraccaṃ me pamocanaṃ.</p>
+<p class="viet">78. Được gìn giữ ở thân, được gìn giữ ở khẩu, được tiết chế vật thực ở bao tử, Ta lấy sự chân thật làm vật bứng gốc (cỏ dại đối với thiện pháp); trạng thái hân hoan là sự giải thoát của Ta.</p>
+<p class="pali">79. Viriyaṃ me dhuradhorayhaṃ yogakkhemādhivāhanaṃ,<br/>gacchati anivattantaṃ yattha gantvā na socati.</p>
+<p class="viet">79. Tinh tấn là (các con) thú mang gánh nặng, đưa đến nơi an toàn khỏi các (ách) trói buộc. Trong khi không quay trở lại, nó đi đến nơi nào mà người không sầu muộn sau khi đi đến.</p>
+<p class="pali">80. Evamesā kasīkaṭṭhā sā hoti amatapphalā,<br/>etaṃ kasiṃ kayītvāna sabbadukkhā pamuccatīti.</p>
+<p class="viet">Việc cày ấy đã được cày như vậy. Nó có kết quả là sự Bất Tử. Sau khi đã cày việc cày ấy, được thoát khỏi tất cả khổ đau."</p>
+<p class="pali">Atha kho kasībhāradvājo brāhmaṇo mahatiyā kaṃsapātiyā pāyāsaṃ vaḍḍhetvā bhagavato upanāmesi: Bhuñjatu bhavaṃ gotamo pāyāsaṃ; kassako bhavaṃ yaṃ hi bhavaṃ gotamo amataphalaṃ kasiṃ kasatīti.</p>
+<p class="viet">Khi ấy, Bà-la-môn Kasībhāradvāja đã đặt đầy cơm sữa vào cái đĩa lớn bằng vàng rồi dâng đến đức Thế Tôn (nói rằng): Ngài Gotama hãy ăn món cháo sữa. Ngài là người cày, bởi vì Ngài Gotama cày việc cày có kết quả là sự Bất Tử.</p>
+<p class="pali">81. Gāthābhigītaṃ me abhojaneyyaṃ<br/>sampassataṃ brāhmaṇa nesadhammo,<br/>gāthābhigītaṃ panudanti buddhā<br/>dhamme satī brāhmaṇa vuttiresā.</p>
+<p class="viet">81. "Vật nhận được sau khi ngâm nga kệ ngôn là không được thọ dụng bởi Ta. Này Bà-la-môn, điều ấy không phải là pháp của những bậc có nhận thức đúng đắn. Chư Phật khước từ vật nhận được sau khi ngâm nga kệ ngôn. Này Bà-la-môn, khi Giáo Pháp hiện hữu, điều ấy là cung cách thực hành.</p>
+<p class="pali">82. Aññena ca kevalinaṃ mahesiṃ<br/>khīṇāsavaṃ kukkucca vūpasantaṃ,<br/>annena pānena upaṭṭhahassu<br/>khettaṃ hi taṃ puññapekhassa hotīti.</p>
+<p class="viet">82. Ngươi hãy cung ứng đến vị toàn hảo (đức hạnh), bậc đại ẩn sĩ có các lậu hoặc đã được cạn kiệt, có các trạng thái hối hận đã được lắng dịu, với cơm ăn nước uống khác, bởi vì đó chính là thửa ruộng của người mong mỏi phước báu.</p>
+<p class="pali">Atha kassa cāhaṃ bho gotama imaṃ pāyāsaṃ dammīti,</p>
+<p class="viet">"Thưa Ngài Gotama, vậy tôi nên cho món cơm sữa này đến ai?"</p>
+<p class="pali">Na khvāhaṃ taṃ brāhmaṇa passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇīyā pajāya sadevamanussāya yassa so pāyāso bhutto sammā pariṇāmaṃ gaccheyya aññatra tathāgatassa vā tathāgatasāvakassa vā, tena hi tvaṃ brāhmamaṇa taṃ pāyāsaṃ appaharite vā chaḍḍehi, appāṇake vā udake opilāpehīti,</p>
+<p class="viet">Này Bà-la-môn, ta không thấy người nào trong thế gian tính luôn cõi của chư Thiên, cõi Ma Vương, cõi Phạm Thiên, cho đến dòng dõi Sa-môn, Bà-la-môn, các hạng chư Thiên và loài người mà cơm sữa ấy khi được người ấy ăn vào có thể đem lại sự tiêu hóa tốt đẹp, ngoại trừ đức Như Lai hay đệ tử của đức Như Lai. Này Bà-la-môn, chính vì điều ấy ngươi hãy đổ bỏ cơm sữa ấy ở nơi không có cỏ xanh hoặc đổ xuống nước không có sinh vật.</p>
+<p class="pali">Atha kho kasībhāradvājo brāhmaṇo taṃ pāyāsaṃ appāṇake udake opilāpesī. Atha kho so pāyāso udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati, seyyathāpi nāma phālo divasasantatto udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhupāyati sampadhūpāyati, evameva so pāyāso udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati.</p>
+<p class="viet">Rồi Bà-la-môn Kasībhāradvāja đã đổ cơm sữa ấy xuống nước không có sinh vật. Khi ấy, cơm sữa ấy khi được đổ vào trong nước liền sủi bọt xì xèo, bốc hơi, và tỏa khói. Cũng giống như lưỡi cày đã được nung đỏ trọn ngày khi được bỏ vào trong nước liền sủi bọt xì xèo, bốc hơi, và tỏa khói; tương tợ y như thế, cơm sữa ấy khi được đổ vào trong nước liền sủi bọt xì xèo, bốc hơi, và tỏa khói.</p>
+<p class="pali">Atha kho kasībhāradvājo brāhmaṇo saṃviggo lomahaṭṭhajāto<br/>yena bhagavā tenupasaṅkami upasaṅkamitvā bhagavato pādesu sirasā nipatitvā bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi ấy, Bà-la-môn Kasībhāradvāja trở nên hoảng hốt, lông dựng đứng lên, rồi đã đi đến gặp đức Thế Tôn, sau khi đến đã quỳ xuống đê đầu đảnh lễ hai bàn chân của đức Thế Tôn rồi đã nói điều này:</p>
+<p class="pali">Abhikkantaṃ bho gotama abhikkantaṃ bho gotama seyyathāpi bho gotama nikkujjitaṃ vā ukkujjeyya paṭicchannaṃ vā vivareyya mūḷhassa vā maggaṃ ācikkheyya andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhintīti, evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito esāhaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅghañca, labheyyāhaṃ bhoto gotamassa santike pabbajjaṃ, labheyyaṃ upasampadanti.</p>
+<p class="viet">Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, giống như người có thể lật ngửa vật đã được úp lại, hoặc mở ra vật đã bị che kín, hoặc chỉ đường cho kẻ lạc lối, hoặc đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): Những người có mắt sẽ nhìn thấy được các hình dáng; tương tự như thế Pháp đã được Ngài Gotama giảng rõ bằng nhiều phương tiện. Con đây xin đi đến nương nhờ Ngài Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Con có thể xuất gia trong sự hiện diện của Ngài Gotama không? Con có thể tu lên bậc trên không?</p>
+<p class="pali">Alattha kho kasībhāradvājo brāhmaṇo bhagavato santike pabbajjaṃ alattha upasampadaṃ, acirūpasampanno kho panāyasmā bhāradvājo eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto na cirasseva yassatthāya kulaputtā sammadeva agārasmā anagāriyaṃ pabbajanti tadanuttaraṃ brahmacariyapariyosānaṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja vihāsi. Khīṇā jāti vusitaṃ brahmacariyaṃ kataṃ karaṇīyaṃ nāparaṃ itthattāyāti abbhaññāsi aññataro ca kho panāyasmā bhāradvājo arahataṃ ahosīti.</p>
+<p class="viet">Sau đó, Bà-la-môn Kasībhāradvāja đã đạt được sự xuất gia trong sự hiện diện của đức Thế Tôn, đã đạt được sự tu lên bậc trên. Và khi đã được tu lên bậc trên không bao lâu, đại đức Bhāradvāja một mình đã tách riêng, rồi trong khi sống không bị xao lãng, có nhiệt tâm, có bản tánh cương quyết nên chẳng bao lâu sau, ngay trong kiếp hiện tại, nhờ vào thắng trí của mình, đã chứng ngộ, đã đạt đến, và an trú vào mục đích tối thượng ấy của Phạm hạnh, vì mục đích này mà những người con trai của các gia đình cao quý rời nhà xuất gia một cách chân chánh sống không nhà. Vị ấy đã biết rõ rằng: Sự tái sanh đã cạn kiệt, Phạm hạnh đã sống, việc cần làm đã làm, không còn gì khác (phải làm) đối với bản thể (A-la-hán) này nữa. Và thêm một vị nữa là đại đức Bhāradvāja đã trở thành vị A-la-hán.</p>
+<p class="pali">Kasībhāradvājasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Kasībhāradvāja.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.4) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.4 Kasibhāradvājasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā magadhesu viharati dakkhiṇāgirismiṁ ekanāḷāyaṁ brāhmaṇagāme. Tena kho pana samayena kasibhāradvājassa brāhmaṇassa pañcamattāni naṅgalasatāni payuttāni honti vappakāle. Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya yena kasibhāradvājassa brāhmaṇassa kammanto tenupasaṅkami. Tena kho pana samayena kasibhāradvājassa brāhmaṇassa parivesanā vattati. Atha kho bhagavā yena parivesanā tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi.</p>
+<p class="pali">Addasā kho kasibhāradvājo brāhmaṇo bhagavantaṁ piṇḍāya ṭhitaṁ. Disvāna bhagavantaṁ etadavoca: “ahaṁ kho, samaṇa, kasāmi ca vapāmi ca; kasitvā ca vapitvā ca bhuñjāmi. Tvampi, samaṇa, kasassu ca vapassu ca; kasitvā ca vapitvā ca bhuñjassū”ti.</p>
+<p class="pali">“Ahampi kho, brāhmaṇa, kasāmi ca vapāmi ca; kasitvā ca vapitvā ca bhuñjāmī”ti. “Na kho pana mayaṁ passāma bhoto gotamassa yugaṁ vā naṅgalaṁ vā phālaṁ vā pācanaṁ vā balībadde vā. Atha ca pana bhavaṁ gotamo evamāha: ‘ahampi kho, brāhmaṇa, kasāmi ca vapāmi ca; kasitvā ca vapitvā ca bhuñjāmī’”ti.</p>
+<p class="pali">Atha kho kasibhāradvājo brāhmaṇo bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="pali">“Kassako paṭijānāsi, na ca passāma te kasiṁ; Kasiṁ no pucchito brūhi, yathā jānemu te kasiṁ”.</p>
+<p class="pali">“Saddhā bījaṁ tapo vuṭṭhi, paññā me yuganaṅgalaṁ; Hirī īsā mano yottaṁ, sati me phālapācanaṁ.</p>
+<p class="pali">Kāyagutto vacīgutto, āhāre udare yato; Saccaṁ karomi niddānaṁ, soraccaṁ me pamocanaṁ.</p>
+<p class="pali">Vīriyaṁ me dhuradhorayhaṁ, yogakkhemādhivāhanaṁ; Gacchati anivattantaṁ, yattha gantvā na socati.</p>
+<p class="pali">Evamesā kasī kaṭṭhā, Sā hoti amatapphalā; Etaṁ kasiṁ kasitvāna, Sabbadukkhā pamuccatī”ti.</p>
+<p class="pali">Atha kho kasibhāradvājo brāhmaṇo mahatiyā kaṁsapātiyā pāyasaṁ vaḍḍhetvā bhagavato upanāmesi: “bhuñjatu bhavaṁ gotamo pāyasaṁ. Kassako bhavaṁ; yañhi bhavaṁ gotamo amatapphalaṁ kasiṁ kasatī”ti.</p>
+<p class="pali">“Gāthābhigītaṁ me abhojaneyyaṁ, Sampassataṁ brāhmaṇa nesa dhammo; Gāthābhigītaṁ panudanti buddhā, Dhamme satī brāhmaṇa vuttiresā.</p>
+<p class="pali">Aññena ca kevalinaṁ mahesiṁ, Khīṇāsavaṁ kukkuccavūpasantaṁ; Annena pānena upaṭṭhahassu, Khettaṁ hi taṁ puññapekkhassa hotī”ti.</p>
+<p class="pali">“Atha kassa cāhaṁ, bho gotama, imaṁ pāyasaṁ dammī”ti? “Na khvāhaṁ taṁ, brāhmaṇa, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya, yassa so pāyaso bhutto sammā pariṇāmaṁ gaccheyya, aññatra tathāgatassa vā tathāgatasāvakassa vā. Tena hi tvaṁ, brāhmaṇa, taṁ pāyasaṁ appaharite vā chaḍḍehi appāṇake vā udake opilāpehī”ti.</p>
+<p class="pali">Atha kho kasibhāradvājo brāhmaṇo taṁ pāyasaṁ appāṇake udake opilāpesi. Atha kho so pāyaso udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati. Seyyathāpi nāma phālo divasaṁ santatto udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati; evamevaṁ so pāyaso udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati.</p>
+<p class="pali">Atha kho kasibhāradvājo brāhmaṇo saṁviggo lomahaṭṭhajāto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato pādesu sirasā nipatitvā bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama, abhikkantaṁ, bho gotama. Seyyathāpi, bho gotama, nikkujjitaṁ vā ukkujjeyya, paṭicchannaṁ vā vivareyya, mūḷhassa vā maggaṁ ācikkheyya, andhakāre vā telapajjotaṁ dhāreyya, ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṁ bhotā gotamena anekapariyāyena dhammo pakāsito. Esāhaṁ bhavantaṁ gotamaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca, labheyyāhaṁ bhoto gotamassa santike pabbajjaṁ, labheyyaṁ upasampadan”ti.</p>
+<p class="pali">Alattha kho kasibhāradvājo brāhmaṇo bhagavato santike pabbajjaṁ, alattha upasampadaṁ. Acirūpasampanno kho panāyasmā bhāradvājo eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto nacirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti, tadanuttaraṁ—brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja vihāsi. “Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā”ti abbhaññāsi. Aññataro ca panāyasmā bhāradvājo arahataṁ ahosīti. Kasibhāradvājasuttaṁ catutthaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.4/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.4</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời thách.** Vị Bà-la-môn nói: "Này Sa-môn, tôi cày và tôi gieo hạt. Sau khi cày và sau khi gieo hạt, tôi ăn", và khuyên vị [Sa-môn](/tra-cuu/sa-mon/) cũng làm như vậy. Ngài đáp: "Này Bà-la-môn, Ta cũng cày và Ta cũng gieo hạt". Ông không thấy ách, cày, bò của Ngài, nên hỏi bằng kệ.

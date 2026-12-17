@@ -53,6 +53,23 @@ Họ đến [Tôn giả A-nan](/tra-cuu/ananda/), kể lại hai lần trước,
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhân tương báng hủy, tự cổ chí kim, ký hủy đa ngôn, hựu hủy nột nhẫn, diệc hủy trung hòa, thế vô bất hủy. Dục ý phi thánh, bất năng chế trung. Nhất hủy nhất dự, đãn vị lợi danh. Minh trí sở dự, duy xưng thị hiền. Tuệ nhân thủ giới, vô sở cơ báng. Như La-hán tịnh, mạc nhi vu báng, chư nhân tư ta, Phạm Thích sở xưng.</em><br/>
 <strong>Nghĩa từ:</strong> 謗毀 <em>báng hủy</em> = chê bai, nói xấu · 自古至今 <em>tự cổ chí kim</em> = từ xưa đến nay · 多言 <em>đa ngôn</em> = nói nhiều · 訥忍 <em>nột nhẫn</em> = ít nói, nhịn lời · 中和 <em>trung hòa</em> = vừa phải · 譽 <em>dự</em> = khen · 明智 <em>minh trí</em> = người sáng suốt · 咨嗟 <em>tư ta</em> = tấm tắc khen · 梵釋 <em>Phạm Thích</em> = Phạm Thiên và Đế Thích</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 227–230: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Atulaupāsakavatthu<br/>Porāṇametaṁ atula,<br/>netaṁ ajjatanāmiva;<br/>Nindanti tuṇhimāsīnaṁ,<br/>nindanti bahubhāṇinaṁ;<br/>Mitabhāṇimpi nindanti,<br/>natthi loke anindito.</p>
+<p class="pali">Na cāhu na ca bhavissati,<br/>na cetarahi vijjati;<br/>Ekantaṁ nindito poso,<br/>ekantaṁ vā pasaṁsito.</p>
+<p class="pali">Yañce viññū pasaṁsanti,<br/>anuvicca suve suve;<br/>Acchiddavuttiṁ medhāviṁ,<br/>paññāsīlasamāhitaṁ.</p>
+<p class="pali">Nikkhaṁ jambonadasseva,<br/>ko taṁ ninditumarahati;<br/>Devāpi naṁ pasaṁsanti,<br/>brahmunāpi pasaṁsito.</p>
+<p class="viet">A-tu-la, nên biết,<br/>Xưa vậy, nay cũng vậy,<br/>Ngồi im, bị người chê,<br/>Nói nhiều bị người chê.<br/>Nói vừa phải, bị chê.<br/>Làm người không bị chê,<br/>Thật khó tìm ở đời.</p>
+<p class="viet">Xưa, vị lai, và nay,<br/>Đâu có sự kiện này,<br/>Người hoàn toàn bị chê,<br/>Người trọn vẹn được khen.</p>
+<p class="viet">Sáng sáng, thẩm xét kỹ.<br/>Bậc có trí tán thán.<br/>Bậc trí không tỳ vết,<br/>Đầy đủ giới định tuệ.</p>
+<p class="viet">Hạnh sáng như vàng ròng,<br/>Ai dám chê vị ấy?<br/>Chư thiên phải khen thưởng,<br/>Phạm Thiên cũng tán dương.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp227/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn bài kệ đi theo hai bước. Hai bài đầu là một nhận xét về đời: <span class="pali">natthi loke anindito</span> - trên đời không có ai không bị chê, và cũng chưa từng có ai <span class="pali">ekantaṁ</span>, hoàn toàn, chỉ bị chê hay chỉ được khen. Hai bài sau chỉ ra lời khen nào đáng kể: lời của <span class="pali">viññū</span>, người hiểu biết, khen sau khi <span class="pali">anuvicca suve suve</span> - quan sát ngày này qua ngày khác. Người được khen như vậy giống món trang sức bằng vàng sông Jambu: không ai có lý do để chê.

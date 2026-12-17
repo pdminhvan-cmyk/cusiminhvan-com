@@ -43,6 +43,17 @@ Nghĩ vậy, ông đến chỗ Đức Phật và nêu điều ấy. Ngài dạy:
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tư duy vô cấu, sở hành bất lậu, thượng cầu bất khởi, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 思惟 <em>tư duy</em> = thiền tư, quán niệm · 無垢 <em>vô cấu</em> = không nhơ bẩn · 所行 <em>sở hành</em> = việc làm · 不漏 <em>bất lậu</em> = không rỉ chảy, vô lậu · 上求 <em>thượng cầu</em> = sự cầu mong cao hơn · 不起 <em>bất khởi</em> = không còn khởi lên · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 386: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabrāhmaṇavatthu<br/>Jhāyiṁ virajamāsīnaṁ,<br/>katakiccamanāsavaṁ;<br/>Uttamatthamanuppattaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Tu thiền, trú ly trần<br/>Phận sự xong, vô lậu,<br/>Đạt được đích tối thượng,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp386/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ là một bản liệt kê ngắn gọn những phẩm chất thay cho dòng dõi: tu thiền (<span class="pali">jhāyiṁ</span>), sạch bụi trần (<span class="pali">virajam</span>), việc cần làm đã làm xong (<span class="pali">katakiccam</span>), không còn lậu hoặc (<span class="pali">anāsavaṁ</span>), đã đạt mục đích cao nhất (<span class="pali">uttamatthamanuppattaṁ</span>).

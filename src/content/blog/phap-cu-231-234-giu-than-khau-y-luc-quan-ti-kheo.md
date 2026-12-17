@@ -52,6 +52,23 @@ Câu chuyện ngắn, không có ai bị phạt nặng nề. Chỉ một tiếng
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thường thủ thận thân, dĩ hộ sân khuể; trừ thân ác hành, tiến tu đức hạnh. Thường thủ thận ngôn, dĩ hộ sân khuể; trừ khẩu ác ngôn, tụng tập pháp ngôn. Thường thủ thận tâm, dĩ hộ sân khuể; trừ tâm ác niệm, tư duy niệm đạo. Tiết thân thận ngôn, thủ nhiếp kỳ tâm, xả khuể hành đạo, nhẫn nhục tối cường.</em><br/>
 <strong>Nghĩa từ:</strong> 慎身 <em>thận thân</em> = cẩn trọng nơi thân · 瞋恚 <em>sân khuể</em> = giận dữ · 惡行 <em>ác hành</em> = việc làm xấu · 德行 <em>đức hạnh</em> = hạnh lành · 法言 <em>pháp ngôn</em> = lời đúng pháp · 惡念 <em>ác niệm</em> = ý nghĩ xấu · 守攝 <em>thủ nhiếp</em> = giữ gìn, thu nhiếp · 忍辱 <em>nhẫn nhục</em> = nhẫn chịu</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 231–234: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Chabbaggiyavatthu<br/>Kāyappakopaṁ rakkheyya,<br/>kāyena saṁvuto siyā;<br/>Kāyaduccaritaṁ hitvā,<br/>kāyena sucaritaṁ care.</p>
+<p class="pali">Vacīpakopaṁ rakkheyya,<br/>vācāya saṁvuto siyā;<br/>Vacīduccaritaṁ hitvā,<br/>vācāya sucaritaṁ care.</p>
+<p class="pali">Manopakopaṁ rakkheyya,<br/>manasā saṁvuto siyā;<br/>Manoduccaritaṁ hitvā,<br/>manasā sucaritaṁ care.</p>
+<p class="pali">Kāyena saṁvutā dhīrā,<br/>atho vācāya saṁvutā;<br/>Manasā saṁvutā dhīrā,<br/>te ve suparisaṁvutā.<br/>Kodhavaggo sattarasamo.</p>
+<p class="viet">Giữ thân, đừng phẫn nộ,<br/>Phòng thân, khéo bảo vệ,<br/>Từ bỏ thân làm ác,<br/>Với thân, làm hạnh lành.</p>
+<p class="viet">Giữ lời, đừng phẫn nộ,<br/>Phòng lời, khéo bảo vệ,<br/>Từ bỏ lời thô ác,<br/>Với lời, nói điều lành.</p>
+<p class="viet">Giữ ý đừng phẫn nộ,<br/>Phòng ý, khéo bảo vệ,<br/>Từ bỏ ý nghĩ ác,<br/>Với ý, nghĩ hạnh lành.</p>
+<p class="viet">Bậc trí bảo vệ thân,<br/>Bảo vệ luôn lời nói,<br/>Bảo vệ cả tâm tư,<br/>Ba nghiệp khéo bảo vệ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp231/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn bài kệ đi theo một khuôn rất đều. Ba bài đầu lặp lại cùng một cấu trúc cho ba cửa: thân, lời, ý. Mỗi bài có bốn bước - <span class="pali">rakkheyya</span> (giữ gìn, đừng để cơn giận bùng ra), <span class="pali">saṃvuto siyā</span> (hãy phòng hộ), <span class="pali">duccaritaṃ hitvā</span> (bỏ điều ác), <span class="pali">sucaritaṃ care</span> (làm điều lành). Không chỉ là cấm đoán; vế cuối luôn là một việc tích cực phải làm.

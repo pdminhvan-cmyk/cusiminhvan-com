@@ -43,6 +43,17 @@ Các tỳ-kheo khác thấy vậy, đưa hai vị đến gặp Phật. Ngài h�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thủ túc mạc vọng phạm, tiết ngôn thuận sở hành, thường nội lạc định ý, thủ nhất hành tịch nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 手足 <em>thủ túc</em> = tay chân · 莫妄犯 <em>mạc vọng phạm</em> = chớ làm càn · 節言 <em>tiết ngôn</em> = tiết chế lời nói · 內樂 <em>nội lạc</em> = vui ở bên trong · 定意 <em>định ý</em> = tâm định · 守一 <em>thủ nhất</em> = giữ một mình, chuyên nhất · 寂然 <em>tịch nhiên</em> = lặng lẽ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 362: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Haṁsaghātakabhikkhuvatthu<br/>Hatthasaṁyato pādasaṁyato,<br/>Vācāsaṁyato saṁyatuttamo;<br/>Ajjhattarato samāhito,<br/>Eko santusito tamāhu bhikkhuṁ.</p>
+<p class="viet">Người chế ngự tay chân,<br/>Chế ngự lời và đầu,<br/>Vui thích nội thiền định,<br/>Độc thân, biết vừa đủ,<br/>Thật xứng gọi tỳ-kheo.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp362/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đi từ ngoài vào trong. Trước là tay (<span class="pali">hatthasaṁyato</span>), chân (<span class="pali">pādasaṁyato</span>), lời nói (<span class="pali">vācāsaṁyato</span>); rồi đến cái đầu, tức toàn thân. Sau đó là phần bên trong: vui thích nội tâm (<span class="pali">ajjhattarato</span>), định tĩnh (<span class="pali">samāhito</span>).

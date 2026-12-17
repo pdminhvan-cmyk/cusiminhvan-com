@@ -49,6 +49,17 @@ Giải rõ gốc rễ ấy xong, Đức Phật dạy: *"Này các Tỳ-khưu, h�
 
 <p class="kinh-note">Bản Hán 法句經 (T210) là một bản biên tập khác với tạng Pāḷi, chia phẩm và số kệ không trùng khít. Phẩm tương ứng Daṇḍavagga là <span class="han">刀杖品</span> (Hình Phạt / Đao Trượng) <strong>không có câu đối ứng 1:1</strong> cho kệ 136; câu gần nghĩa nhất là ở phẩm <span class="han">惡行品</span> (Ác Hạnh), kệ 17.2: <em>"người thường làm ác mà không tự biết; kẻ ngu si hả hê theo ý, để về sau bị nỗi khổ độc hun đốt"</em> — trùng ý với câu Pāḷi (kẻ ngu làm ác không hay biết, rồi bị chính nghiệp thiêu đốt). Đối chiếu đúng phẩm Đao Trượng xin ghi: (đang bổ sung).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 136: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ajagarapetavatthu<br/>Atha pāpāni kammāni,<br/>karaṁ bālo na bujjhati;<br/>Sehi kammehi dummedho,<br/>aggidaḍḍhova tappati.</p>
+<p class="viet">Người ngu làm điều ác,<br/>Không ý thức việc làm.<br/>Do tự nghiệp, người ngu<br/>Bị nung nấu, như lửa.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp136/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở ra bằng hình ảnh một người đang **làm ác mà không hề hay biết mình đang làm ác**. Chữ <span class="pali">bālo</span> (kẻ ngu) ở đây không chỉ người kém trí, mà chỉ cái tâm mê mờ không thấy được mối liên hệ giữa hành vi hôm nay và quả báo ngày mai. Lúc gieo nhân, kẻ ngu thấy "đã làm xong", tưởng chuyện khép lại; thực ra cái nghiệp vừa tạo chỉ đang nằm chờ. Đó là lý do câu kệ dùng chữ <span class="pali">na bujjhati</span> — "không tỉnh ra", không bừng hiểu.

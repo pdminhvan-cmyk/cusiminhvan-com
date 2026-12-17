@@ -48,6 +48,18 @@ Trở về, Tôn giả hỏi Phật có phải người tạo nhiều phước �
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí nhân cửu hành, tùng viễn cát hoàn, thân hậu phổ an, quy lai hỷ hoan. Hảo hành phước giả, tùng thử đáo bỉ, tự thọ phước tộ, như thân lai hỷ.</em><br/>
 <strong>Nghĩa từ:</strong> 久行 <em>cửu hành</em> = đi xa lâu ngày · 吉還 <em>cát hoàn</em> = trở về bình an · 親厚 <em>thân hậu</em> = người thân, bạn thân · 歸來 <em>quy lai</em> = trở về · 好行福 <em>hảo hành phước</em> = ưa làm việc phước · 從此到彼 <em>tùng thử đáo bỉ</em> = từ đời này sang đời kia · 福祚 <em>phước tộ</em> = phước báu · 如親來喜 <em>như thân lai hỷ</em> = như người thân đến mừng</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 219–220: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Nandiyavatthu<br/>Cirappavāsiṁ purisaṁ,<br/>dūrato sotthimāgataṁ;<br/>Ñātimittā suhajjā ca,<br/>abhinandanti āgataṁ.</p>
+<p class="pali">Tatheva katapuññampi,<br/>asmā lokā paraṁ gataṁ;<br/>Puññāni paṭigaṇhanti,<br/>piyaṁ ñātīva āgataṁ.<br/>Piyavaggo soḷasamo.</p>
+<p class="viet">Khách lâu ngày ly hương,<br/>An toàn từ xa về,<br/>Bà con cùng thân hữu,<br/>Hân hoan đón chào mừng.<br/><br/>Cũng vậy các phước nghiệp,<br/>Đón chào người làm lành,<br/>Đời này đến đời kia.<br/>Như thân nhân, đón chào.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp219/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ là một phép so sánh trọn vẹn. Vế đầu là cảnh rất đời: một người đi xa lâu ngày (<span class="pali">cirappavāsī</span>) về đến nơi bình an, họ hàng bạn bè mừng rỡ đón. Vế sau đặt người đã làm phước (<span class="pali">katapuñña</span>) vào đúng vị trí ấy: rời đời này sang đời khác, và chính các phước nghiệp (<span class="pali">puññāni</span>) ra "đón" người ấy như thân quyến.

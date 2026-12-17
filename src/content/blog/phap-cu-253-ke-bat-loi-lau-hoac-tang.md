@@ -43,6 +43,17 @@ Các Tỳ-kheo đem chuyện bạch Phật. Ngài dạy: người làm tròn b�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến bỉ tự xâm, thường nội tự tỉnh, hành lậu tự khi, lậu tận vô cấu.</em><br/>
 <strong>Nghĩa từ:</strong> 見彼 <em>kiến bỉ</em> = thấy người kia · 自侵 <em>tự xâm</em> = tự làm hại mình · 內自省 <em>nội tự tỉnh</em> = tự xét bên trong · 漏 <em>lậu</em> = lậu hoặc, rỉ chảy phiền não · 自欺 <em>tự khi</em> = tự dối mình · 漏盡 <em>lậu tận</em> = lậu hoặc đã hết · 無垢 <em>vô cấu</em> = không nhơ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 253: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ujjhānasaññittheravatthu<br/>Paravajjānupassissa,<br/>niccaṁ ujjhānasaññino;<br/>Āsavā tassa vaḍḍhanti,<br/>ārā so āsavakkhayā.</p>
+<p class="viet">Ai thấy lỗi của người,<br/>Thường sanh lòng chỉ trích,<br/>Người ấy lậu hoặc tăng,<br/>Rất xa lậu hoặc diệt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp253/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nối tiếp ý của kệ 252, nhưng đi xa hơn một bước: không chỉ nói thấy lỗi người là dễ, mà còn nói hậu quả của thói quen ấy. Người "thường sanh lòng chỉ trích" - <span class="pali">niccaṁ ujjhānasaññino</span>, luôn mang tưởng chê bai - thì <span class="pali">āsavā tassa vaḍḍhanti</span>, [lậu hoặc](/tra-cuu/lau-hoac/) của người ấy tăng thêm.

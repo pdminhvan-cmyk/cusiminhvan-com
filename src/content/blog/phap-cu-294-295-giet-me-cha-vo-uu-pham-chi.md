@@ -41,6 +41,18 @@ Theo Chú giải: mẹ là ẩn dụ cho tham ái, cha là ngã mạn; hai vị 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 294–295: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Lakuṇḍakabhaddiyavatthu<br/>Mātaraṁ pitaraṁ hantvā,<br/>rājāno dve ca khattiye;<br/>Raṭṭhaṁ sānucaraṁ hantvā,<br/>anīgho yāti brāhmaṇo.</p>
+<p class="pali">Mātaraṁ pitaraṁ hantvā,<br/>rājāno dve ca sotthiye;<br/>Veyagghapañcamaṁ hantvā,<br/>anīgho yāti brāhmaṇo.</p>
+<p class="viet">Sau khi giết mẹ cha<br/>Giết hai vua Sát-lỵ<br/>Giết vương quốc, quần thần<br/>Vô ưu, Phạm chí sống.<br/><br/>Sau khi giết mẹ cha,<br/>Hai vua Bà-la-môn<br/>Giết hổ tướng thứ năm<br/>Vô ưu, Phạm chí sống.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp294/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Đây là hai bài kệ cố ý gây sốc. Nghe "giết mẹ cha" mà không giật mình thì mới lạ, và chính sự giật mình ấy buộc người nghe phải hỏi: giết cái gì? Đức Phật dùng ngôn ngữ của tội nặng nhất để nói về sự giải thoát triệt để nhất.

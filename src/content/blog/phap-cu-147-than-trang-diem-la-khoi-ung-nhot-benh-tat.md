@@ -47,6 +47,17 @@ Giữa đám đông, Đức Phật bảo nhà vua cho rao: *"Hãy trả một ng
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ: câu Pāḷi tả thân là <em>arukāya</em> — "khối vết thương, ổ ung nhọt", còn câu Hán nhấn ở chỗ người ta <em>nương vào cái dáng thân mà tưởng là an ổn, lắm tưởng sinh bệnh, nào hay nó chẳng bền thật</em>. Hai bên gặp nhau ở cùng một ý: thân này vô thường, bất tịnh, không đáng để bám.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 147: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sirimāvatthu<br/>Passa cittakataṁ bimbaṁ,<br/>arukāyaṁ samussitaṁ;<br/>Āturaṁ bahusaṅkappaṁ,<br/>yassa natthi dhuvaṁ ṭhiti.</p>
+<p class="viet">Hãy xem bong bóng đẹp,<br/>Chỗ chất chứa vết thương,<br/>Bệnh hoạn nhiều suy tư,<br/>Thật không gì trường cửu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp147/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ là một lời mời nhìn thẳng. <span class="pali">Bimba</span> là pho tượng, hình nộm; <span class="pali">cittakata</span> nghĩa là "được tô vẽ, trang điểm". Đức Phật gọi tấm thân Sirimā — thân mà cả thành từng trả ngàn vàng để tới gần — là một **hình nộm sơn phết**: đẹp ở lớp ngoài, còn bên trong chỉ là <span class="pali">arukāya</span>, một "khối vết thương" dựng đứng, chín lỗ rịn chảy, bệnh tật chực chờ. <span class="pali">Āturaṁ</span> là bệnh hoạn; <span class="pali">bahusaṅkappaṁ</span> là cái được người đời mơ tưởng, toan tính, khao khát đủ điều. Và kết lại: <span class="pali">yassa natthi dhuvaṁ ṭhiti</span> — nơi đó **không có gì đứng yên bền vững**.

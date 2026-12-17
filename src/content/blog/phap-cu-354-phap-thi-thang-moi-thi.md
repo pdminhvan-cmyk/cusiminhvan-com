@@ -47,6 +47,17 @@ Thế là cả đoàn kéo lên [Đao Lợi](/tra-cuu/tavatimsa/) hỏi [Đế-t
 
 <p class="kinh-note">Bản Hán 法句經 dịch <span class="pali">dhammadāna</span> (pháp thí) bằng cụm <span class="han">經施</span> — "thí kinh", bố thí lời kinh, pháp — và <span class="pali">dhammarasa</span> bằng <span class="han">道味</span> (vị của Đạo). Cấu trúc bốn vế "X nào cũng có một thứ thắng tất cả" trùng khít với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 354: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sakkapañhavatthu<br/>Sabbadānaṁ dhammadānaṁ jināti,<br/>Sabbarasaṁ dhammaraso jināti;<br/>Sabbaratiṁ dhammarati jināti,<br/>Taṇhakkhayo sabbadukkhaṁ jināti.</p>
+<p class="viet">Pháp thí, thắng mọi thí,<br/>Pháp vị, thắng mọi vị,<br/>Pháp hỷ, thắng mọi hỷ,<br/>Ái diệt, dứt mọi khổ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp354/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên bốn phép so sánh, và cả bốn đều quy về một chữ: <span class="pali">dhamma</span> — Pháp, lời dạy đưa tới giải thoát. Người ta vẫn bố thí cơm áo, thuốc men, tiền của; nhưng những thứ ấy nuôi được cái thân một đời. **Pháp thí** (<span class="pali">dhammadāna</span>) — trao cho người khác con đường thoát khổ — thì nuôi được tuệ mạng qua nhiều đời, nên nó "thắng" (<span class="pali">jināti</span>, vượt hơn) mọi thí khác. Cùng một lẽ, mọi mùi vị trên đời rồi cũng nhạt, chỉ có **pháp vị** không chán; mọi niềm vui đều kèm nỗi lo mất, chỉ có **pháp hỷ** không để lại dư vị đắng.

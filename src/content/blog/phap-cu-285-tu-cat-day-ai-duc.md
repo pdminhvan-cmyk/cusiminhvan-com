@@ -39,6 +39,17 @@ Một thanh niên khôi ngô, con nhà thợ bạc, xuất gia theo Tôn giả X
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 285: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Suvaṇṇakārattheravatthu<br/>Ucchinda sinehamattano,<br/>Kumudaṁ sāradikaṁva pāṇinā;<br/>Santimaggameva brūhaya,<br/>Nibbānaṁ sugatena desitaṁ.</p>
+<p class="viet">Tự cắt dây ái dục,<br/>Như tay bẻ sen thu,<br/>Hãy tu đạo tịch tịnh,<br/>Niết-bàn, Thiện Thệ dạy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp285/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trong kệ rất gần gũi: bẻ một bông sen mùa thu (<span class="pali">kumudaṁ sāradikaṁ</span>) bằng tay - dứt khoát, không do dự. Sen mùa thu đã già, cuống mềm, chỉ cần một động tác là đứt. Cắt ái với chính mình (<span class="pali">sinehamattano</span>) cũng nên như vậy.

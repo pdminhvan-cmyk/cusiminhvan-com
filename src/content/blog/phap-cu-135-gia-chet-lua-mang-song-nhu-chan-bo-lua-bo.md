@@ -48,6 +48,17 @@ Ngài dạy: chúng sinh trong thế gian đều bị sinh, già, bệnh, chết
 
 <p class="kinh-note">Bản Hán 法句經 xếp câu này vào phẩm <span class="han">無常品</span> (Vô Thường) chứ không vào phẩm Hình Phạt như thứ tự Pāḷi, vì người dịch Hán nhấn vào chủ đề vô thường của hình ảnh "người chăn bò lùa bò". Ý nghĩa thì trùng khít với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 135: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Uposathikaitthīnaṁvatthu<br/>Yathā daṇḍena gopālo,<br/>gāvo pājeti gocaraṁ;<br/>Evaṁ jarā ca maccu ca,<br/>āyuṁ pājenti pāṇinaṁ.</p>
+<p class="viet">Với gậy, người chăn bò,<br/>Lùa bò ra bãi cỏ;<br/>Cũng vậy, già và chết,<br/>Lùa người đến mạng chung.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp135/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một hình ảnh rất quen với đời sống nông thôn Ấn Độ: buổi sáng, người chăn bò cầm cây gậy (<span class="pali">daṇḍa</span>) lùa đàn bò (<span class="pali">gāvo</span>) ra bãi cỏ (<span class="pali">gocara</span>). Đàn bò không tự chọn đi hay ở; chúng bị cây gậy sau lưng dồn tới. Vế sau lật hình ảnh ấy sang chính chúng ta: **già (<span class="pali">jarā</span>) và chết (<span class="pali">maccu</span>) mới là người chăn bò thật sự**, còn "đàn bò" bị lùa đi là mạng sống (<span class="pali">āyu</span>) của mọi loài hữu tình (<span class="pali">pāṇina</span>).

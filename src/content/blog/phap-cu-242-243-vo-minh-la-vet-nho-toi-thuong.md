@@ -43,6 +43,18 @@ Ngài nhắc rằng trong một đời quá khứ Ngài đã từng dạy chàng
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Xan vi huệ thí cấu, bất thiện vi hành cấu, kim thế diệc hậu thế, ác pháp vi thường cấu. / Cấu trung chi cấu, mạc thậm ư si, học đương xả ác, tỳ-kheo vô cấu.</em><br/>
 <strong>Nghĩa từ:</strong> 慳 <em>xan</em> = keo kiệt · 惠施 <em>huệ thí</em> = bố thí · 垢 <em>cấu</em> = vết nhơ · 惡法 <em>ác pháp</em> = pháp ác · 癡 <em>si</em> = si mê, vô minh · 莫甚 <em>mạc thậm</em> = không gì hơn · 無垢 <em>vô cấu</em> = không còn nhơ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 242–243: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarakulaputtavatthu<br/>Malitthiyā duccaritaṁ,<br/>maccheraṁ dadato malaṁ;<br/>Malā ve pāpakā dhammā,<br/>asmiṁ loke paramhi ca.</p>
+<p class="pali">Tato malā malataraṁ,<br/>avijjā paramaṁ malaṁ;<br/>Etaṁ malaṁ pahantvāna,<br/>nimmalā hotha bhikkhavo.</p>
+<p class="viet">Tà hạnh nhơ đàn bà,<br/>Xan tham nhớp kẻ thí,<br/>Ác pháp là vết nhơ,<br/>Đời này và đời sau.<br/><br/>Trong hàng cấu uế ấy,<br/>Vô minh, nhơ tối thượng,<br/>Đoạn nhơ ấy, Tỳ-kheo,<br/>Thành bậc không uế nhiễm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp242/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài 242 kể ba loại vết nhơ (<span class="pali">mala</span>) theo từng người: với người nữ là tà hạnh, với người cho là lòng keo kiệt (<span class="pali">maccheraṁ dadato malaṁ</span>), và với mọi người là các pháp ác (<span class="pali">pāpakā dhammā</span>), đời này lẫn đời sau. Câu "kẻ thí" ở đây là người bố thí, đúng với chữ <span class="pali">dadato</span> (của người cho).

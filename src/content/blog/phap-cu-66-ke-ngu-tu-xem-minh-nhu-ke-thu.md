@@ -47,6 +47,17 @@ Các tỳ-kheo đem chuyện bạch Phật và hỏi: ông sinh về đâu, vì 
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát chữ "amitta" (kẻ thù) như Pāḷi, mà chuyển thành ý <em>"vị thân chiêu hoạn — tự trí trọng ương"</em>: kẻ ngu buông mình làm ác là tự rước hoạ vào thân, tự chuốc tai ương nặng cho chính mình. Ý vẫn trùng với câu Pāḷi: làm hại mình còn hơn kẻ thù làm hại.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 66: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Suppabuddhakuṭṭhivatthu<br/>Caranti bālā dummedhā,<br/>amitteneva attanā;<br/>Karontā pāpakaṁ kammaṁ,<br/>yaṁ hoti kaṭukapphalaṁ.</p>
+<p class="viet">Người ngu si thiếu trí,<br/>Tự ngã thành kẻ thù.<br/>Làm các nghiệp không thiện,<br/>Phải chịu quả đắng cay.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp66/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ xoáy vào một nghịch lý: không ai hại ta bằng chính ta khi ta thiếu trí. Chữ Pāḷi <span class="pali">amitta</span> nghĩa là "kẻ thù, kẻ không phải bạn"; và Đức Phật nói kẻ ngu "đi" (<span class="pali">caranti</span>) trong đời <span class="pali">amitteneva attanā</span> — *như thể chính mình là kẻ thù của mình*. Kẻ thù bên ngoài, giỏi lắm cũng chỉ hại được thân mạng hay tài sản một đời; còn cái tâm ngu si (<span class="pali">dummedha</span>) thì gieo nghiệp ác kéo khổ qua nhiều kiếp. Vế sau nói rõ cơ chế ấy: <span class="pali">karontā pāpakaṁ kammaṁ</span> — gây nghiệp ác — thì tất <span class="pali">kaṭukapphalaṁ</span>, kết thành quả đắng cay, như hạt đắng ắt cho trái đắng.

@@ -48,6 +48,17 @@ Kết cục chia làm ba ngả: một số nghe lời mà bỏ được tật x�
 <p class="kinh-note"><strong>Chú thích từ Pāḷi</strong> (vì bản Hán 法句經 không có kệ đối ứng trực tiếp, xin giải nghĩa thẳng từ nguyên văn Pāḷi):<br/>
 <span class="pali">ovadeyya</span> <em>(ô-va-đê-dà)</em> = khuyên bảo, giáo giới · <span class="pali">anusāseyya</span> <em>(a-nu-sa-sê-dà)</em> = dạy dỗ, nhắc đi nhắc lại · <span class="pali">asabbhā</span> <em>(a-sáp-bha)</em> = điều thô ác, bất thiện · <span class="pali">nivāraye</span> <em>(ni-va-ra-dê)</em> = ngăn lại, cản ngừa · <span class="pali">sataṁ</span> <em>(sa-tăng)</em> = của những bậc chân chính (người lành) · <span class="pali">piyo</span> <em>(pi-dô)</em> = thương mến, khả ái · <span class="pali">asataṁ</span> <em>(a-sa-tăng)</em> = của những kẻ bất chính · <span class="pali">appiyo</span> <em>(áp-pi-dô)</em> = không được thương, bị ghét.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 77: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Assajipunabbasukavatthu<br/>Ovadeyyānusāseyya,<br/>asabbhā ca nivāraye;<br/>Satañhi so piyo hoti,<br/>asataṁ hoti appiyo.</p>
+<p class="viet">Những người hay khuyên dạy,<br/>Ngăn người khác làm ác,<br/>Được người hiền kính yêu,<br/>Bị người ác không thích.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp77/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gói trọn một nghịch lý mà ai từng dám nói thẳng đều nếm qua: **làm điều đúng không bảo đảm được lòng tất cả mọi người.** Hai vế đầu nói việc nên làm — <span class="pali">ovāda</span> (khuyên bảo) và <span class="pali">anusāsana</span> (dạy dỗ), cùng với <span class="pali">nivāraṇa</span>, tức ngăn người khác khỏi <span class="pali">asabbha</span> — những điều thô ác, bất thiện. Đây không phải chuyện xen vào việc người, mà là trách nhiệm của một người có lòng với người khác: thấy bạn đi vào đường hại mình mà lặng thinh thì không phải là tử tế.

@@ -62,6 +62,62 @@ Câu hỏi thứ tư của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](/
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.5 - Kinh Mettagū: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">4. METTAGŪSUTTAṂ</p>
+<p class="viet">4. KINH METTAGŪ</p>
+<p class="pali">1053. Pucchāmi taṃ bhagavā brūhi metaṃ (iccāyasmā mettagū)<br/>maññāmi taṃ vedaguṃ bhāvitattaṃ,<br/>kuto nu dukkhā samudāgatā ime<br/>ye keci lokasmiṃ anekarūpā.</p>
+<p class="viet">1053. (Tôn giả Mettagū nói:) Thưa đức Thế Tôn, tôi hỏi ngài. Xin ngài hãy trả lời tôi về điều này. Tôi nghĩ rằng ngài là người hiểu biết sâu sắc, có bản thân đã được tu tập. Từ đâu mà các khổ này đã được khởi lên, bất kể loại nào ở thế gian, với nhiều hình thức?</p>
+<p class="pali">1054. Dukkhassa ve maṃ pabhavaṃ apucchasi (mettagūti bhagavā)<br/>taṃ te pavakkhāmi yathā pajānaṃ,<br/>upadhinidānā pabhavanti dukkhā<br/>ye keci lokasmiṃ anekarūpā.</p>
+<p class="viet">1054. (Đức Thế Tôn nói: Này Mettagū,) quả thật ngươi (đã) hỏi ta về sự phát khởi của khổ. Ta sẽ tuyên thuyết về điều ấy cho ngươi theo như điều Ta nhận biết. Các khổ phát khởi đều có căn nguyên là mầm tái sanh, bất kể loại nào ở thế gian, với nhiều hình thức.</p>
+<p class="pali">1055. Yo ve avidvā upadhiṃ karoti<br/>punappunaṃ dukkhamupeti mando,<br/>tasmā hi jānaṃ upadhiṃ na kayirā<br/>dukkhassa jātippabhavānupassī.</p>
+<p class="viet">1055. Thật vậy, kẻ nào, (do) không biết, tạo ra mầm tái sanh, là kẻ ngu (sẽ) đi đến khổ lần này lần khác. Chính vì thế, người có sự quán xét về sự sanh ra và sự phát khởi của khổ, trong khi biết, không nên tạo ra mầm tái sanh.</p>
+<p class="pali">1056. Yantaṃ apucchimha akittayī no (iccāyasmā mettagū)<br/>aññaṃ taṃ pucchāmi tadiṅgha brūhi:<br/>Kathannu dhīrā vitaranti oghaṃ<br/>jātijaraṃ sokapariddavañca,<br/>taṃ me munī sādhu viyākarohi<br/>tathā hi te vidito esa dhammo.</p>
+<p class="viet">1056. (Tôn giả Mettagū nói:) Điều nào chúng tôi đã hỏi ngài, ngài đã giải bày cho chúng tôi. Tôi hỏi ngài điều khác, vậy xin ngài hãy trả lời điều ấy: Làm thế nào các bậc sáng trí vượt qua dòng lũ, sanh và già, sầu muộn và than vãn? Thưa bậc hiền trí, xin ngài hãy khéo léo giảng rõ điều ấy cho tôi, bởi vì pháp này đã được ngài biết đúng theo bản thể.</p>
+<p class="pali">1057. Kittayissāmi te dhammaṃ (mettagūti bhagavā)<br/>diṭṭhe dhamme anītihaṃ,<br/>yaṃ viditvā sato caraṃ tare loke visattikaṃ.</p>
+<p class="viet">1057. (Đức Thế Tôn nói: Này Mettagū,) Ta sẽ giải bày cho ngươi Giáo Pháp tự mình chứng ngộ, không phải do nghe nói lại. Sau khi hiểu pháp ấy, vị có niệm, trong khi sống, có thể vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">1058. Tañcāhaṃ abhinandāmi mahesi dhammamuttamaṃ,<br/>yaṃ viditvā sato caraṃ tare loke visattikaṃ.</p>
+<p class="viet">1058. Thưa bậc đại ẩn sĩ, tôi thích thú Giáo Pháp tối thượng ấy. Sau khi hiểu pháp ấy, có niệm, trong khi sống, tôi có thể vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">1059. Yaṃ kiñci sampajānāsi (mettagūti bhagavā)<br/>uddhaṃ adho tiriyañcāpi majjhe,<br/>etesu nandiñca nivesanañca<br/>panujja viññāṇaṃ bhave na tiṭṭhe.</p>
+<p class="viet">1059. (Đức Thế Tôn nói: Này Mettagū,) bất cứ điều gì mà ngươi tự mình nhận biết, bên trên, bên dưới, luôn cả chiều ngang và khoảng giữa, ngươi hãy xua đi sự vui thích, sự chấp chặt, và sự nhận thức ở các điều này; không nên trụ lại ở hữu.</p>
+<p class="pali">1060. Evaṃvihārī sato appamatto<br/>bhikkhu caraṃ hitvā mamāyitāni,<br/>jātiṃ jaraṃ sokapariddavañca<br/>idheva vidvā pajaheyya dukkhaṃ.</p>
+<p class="viet">1060. An trú như vậy, có niệm, không xao lãng, vị tỳ khưu, trong khi sống, sau khi từ bỏ các vật đã được chấp là của tôi, là vị hiểu biết, ngay tại nơi này, có thể dứt bỏ khổ đau, sanh, già, sầu muộn và than vãn.</p>
+<p class="pali">1061. Etābhinandāmi vaco mahesino, (iccāyasmā mettagū)<br/>sukittitaṃ gotamanūpadhīkaṃ,<br/>addhā hi bhagavā pahāsi dukkhaṃ<br/>tathā hi te vidito esa dhammo.</p>
+<p class="viet">1061. (Tôn giả Mettagū nói:) Thưa ngài Gotama, tôi thích thú lời nói này của bậc đại ẩn sĩ, đã khéo được giải bày, không liên quan đến mầm tái sanh, bởi vì đức Thế Tôn đương nhiên đã dứt bỏ khổ, bởi vì pháp này đã được ngài biết đúng theo bản thể.</p>
+<p class="pali">1062. Te cāpi nūna pajaheyyu dukkhaṃ<br/>ye tvaṃ muni aṭṭhitaṃ ovadeyya,<br/>taṃ taṃ namassāmi samecca nāga<br/>appeva maṃ bhagavā aṭṭhitaṃ ovadeyya.</p>
+<p class="viet">1062. Và thưa bậc hiền trí, những người nào được ngài giáo huấn không ngừng nghỉ, những người ấy chắc chắn có thể dứt bỏ khổ đau. Vì thế, thưa bậc long tượng, sau khi gặp ngài, con xin kính lễ ngài. Mong sao đức Thế Tôn sẽ giáo huấn con không ngừng nghỉ.</p>
+<p class="pali">1063. Yaṃ brāhmaṇaṃ vedaguṃ ābhijaññā (mettagūti bhagavā)<br/>akiñcanaṃ kāmabhave asattaṃ,<br/>addhā hi so oghamimaṃ atāri<br/>tiṇṇo ca pāraṃ akhilo akaṅkho.</p>
+<p class="viet">1063. (Đức Thế Tôn nói: Này Mettagū,) vị Bà-la-môn nào mà ngươi có thể biết rõ là người hiểu biết sâu sắc, không sở hữu gì, không dính mắc ở dục và hữu, vị ấy đương nhiên đã băng qua dòng lũ này, và đã được vượt đến bờ kia, không còn cọc nhọn (ô nhiễm), không còn hoài nghi.</p>
+<p class="pali">1064. Vidvā ca so vedagū naro idha<br/>bhavābhave saṅgamimaṃ visajja,<br/>so vītataṇho anīgho nirāso<br/>atāri so jātijaranti brūmīti.</p>
+<p class="viet">1064. Và sau khi đã hiểu, vị ấy trở thành người hiểu biết sâu sắc ở nơi đây. Sau khi tháo gỡ sự quyến luyến này ở hữu và phi hữu, vị ấy có tham ái đã được xa lìa, không còn phiền muộn, không có mong cầu, Ta nói rằng: Vị ấy đã vượt qua sanh và già.</p>
+<p class="pali">Mettagūsuttaṃ catutthaṃ.</p>
+<p class="viet">Kinh Mettagū là thứ tư.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#04" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.5) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.5 Mettagūmāṇavapucchā</p>
+<p class="pali">“Pucchāmi taṁ bhagavā brūhi me taṁ, (iccāyasmā mettagū) Maññāmi taṁ vedaguṁ bhāvitattaṁ; Kuto nu dukkhā samudāgatā ime, Ye keci lokasmimanekarūpā”.</p>
+<p class="pali">“Dukkhassa ve maṁ pabhavaṁ apucchasi, (mettagūti bhagavā) Taṁ te pavakkhāmi yathā pajānaṁ; Upadhinidānā pabhavanti dukkhā, Ye keci lokasmimanekarūpā.</p>
+<p class="pali">Yo ve avidvā upadhiṁ karoti, Punappunaṁ dukkhamupeti mando; Tasmā pajānaṁ upadhiṁ na kayirā, Dukkhassa jātippabhavānupassī”.</p>
+<p class="pali">“Yaṁ taṁ apucchimha akittayī no, Aññaṁ taṁ pucchāma tadiṅgha brūhi; Kathaṁ nu dhīrā vitaranti oghaṁ, Jātiṁ jaraṁ sokapariddavañca; Taṁ me muni sādhu viyākarohi, Tathā hi te vidito esa dhammo”.</p>
+<p class="pali">“Kittayissāmi te dhammaṁ, (mettagūti bhagavā) Diṭṭhe dhamme anītihaṁ; Yaṁ viditvā sato caraṁ, Tare loke visattikaṁ”.</p>
+<p class="pali">“Tañcāhaṁ abhinandāmi, mahesi dhammamuttamaṁ; Yaṁ viditvā sato caraṁ, tare loke visattikaṁ”.</p>
+<p class="pali">“Yaṁ kiñci sampajānāsi, (mettagūti bhagavā) Uddhaṁ adho tiriyañcāpi majjhe; Etesu nandiñca nivesanañca, Panujja viññāṇaṁ bhave na tiṭṭhe.</p>
+<p class="pali">Evaṁvihārī sato appamatto, Bhikkhu caraṁ hitvā mamāyitāni; Jātiṁ jaraṁ sokapariddavañca, Idheva vidvā pajaheyya dukkhaṁ”.</p>
+<p class="pali">“Etābhinandāmi vaco mahesino, Sukittitaṁ gotamanūpadhīkaṁ; Addhā hi bhagavā pahāsi dukkhaṁ, Tathā hi te vidito esa dhammo.</p>
+<p class="pali">Te cāpi nūnappajaheyyu dukkhaṁ, Ye tvaṁ muni aṭṭhitaṁ ovadeyya; Taṁ taṁ namassāmi samecca nāga, Appeva maṁ bhagavā aṭṭhitaṁ ovadeyya”.</p>
+<p class="pali">“Yaṁ brāhmaṇaṁ vedagumābhijaññā, Akiñcanaṁ kāmabhave asattaṁ; Addhā hi so oghamimaṁ atāri, Tiṇṇo ca pāraṁ akhilo akaṅkho.</p>
+<p class="pali">Vidvā ca yo vedagū naro idha, Bhavābhave saṅgamimaṁ visajja; So vītataṇho anīgho nirāso, Atāri so jātijaranti brūmī”ti. Mettagūmāṇavapucchā catutthī.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.5/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.5</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Căn nguyên của khổ (1053-1055).** "Kẻ nào, (do) không biết, tạo ra mầm tái sanh, là kẻ ngu (sẽ) đi đến khổ lần này lần khác."

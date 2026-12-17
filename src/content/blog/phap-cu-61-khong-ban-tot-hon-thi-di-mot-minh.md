@@ -49,6 +49,17 @@ Sau đó, một vị Tỳ-kheo từ Rājagaha về tịnh xá Kỳ Viên gần S
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý hơi khác lớp Pāḷi: nhấn vào cái hại của tâm ngu tối (cứ trôi lăn như dòng nước), rồi khuyên <em>"thà vững một mình mà đi, một mình không bạn lứa"</em>. Ý quy về cùng một chỗ với câu Pāḷi: không có bạn hơn hay bằng mình thì nên kiên quyết độc hành.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 61: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākassapasaddhivihārikavatthu<br/>Carañce nādhigaccheyya,<br/>Seyyaṁ sadisamattano;<br/>Ekacariyaṁ daḷhaṁ kayirā,<br/>Natthi bāle sahāyatā.</p>
+<p class="viet">Tìm không được bạn đường,<br/>Hơn mình hay bằng mình,<br/>Thà quyết sống một mình,<br/>Không bè bạn kẻ ngu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp61/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dễ bị đọc nhầm thành lời cổ vũ sống khép kín. Thật ra nó rất cụ thể và có điều kiện. Vế đầu — <span class="pali">carañ ce nādhigaccheyya seyyaṁ sadisam attano</span> — nói: *nếu trên đường đi mà không tìm được người bạn đồng hành hơn mình hoặc ít nhất ngang mình*. Chữ "bạn" ở đây không phải bạn vui chơi, mà là bạn trên đường tu: người có giới, có tuệ đủ để nâng mình lên hoặc cùng mình giữ vững. Đức Phật không khuyên lánh người; Ngài đặt ra một tiêu chuẩn cho việc **chọn người đồng hành**.

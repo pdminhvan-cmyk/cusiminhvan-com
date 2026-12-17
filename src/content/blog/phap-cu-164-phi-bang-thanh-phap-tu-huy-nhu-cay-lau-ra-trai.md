@@ -50,6 +50,17 @@ Với Phật tuệ, Đức Thế Tôn thấu suốt động cơ giấu sau lời
 
 <p class="kinh-note">Câu Hán 法句經 ở đây là một đối ứng gần về ý — "bậc chân nhân (A-la-hán) đem đạo làm thân mà dạy, kẻ ngu lại ghét bỏ, thấy rồi còn làm ác" — nhưng không giữ ví dụ "cây lau ra trái tự hủy" của bản Pāḷi. Hình ảnh ấy chỉ có trong câu Pāḷi và bản Việt.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 164: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kālattheravatthu<br/>Yo sāsanaṁ arahataṁ,<br/>ariyānaṁ dhammajīvinaṁ;<br/>Paṭikkosati dummedho,<br/>diṭṭhiṁ nissāya pāpikaṁ;<br/>Phalāni kaṭṭhakasseva,<br/>attaghātāya phallati.</p>
+<p class="viet">Kẻ ngu si miệt thị,<br/>Giáo pháp bậc La hán,<br/>Bậc Thánh, bậc chánh mạng.<br/>Chính do ác kiến này,<br/>Như quả loại cây lau<br/>Mang quả tự hoại diệt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp164/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chĩa thẳng vào một thứ nguy hiểm hơn cả hành vi ác thường: <span class="pali">diṭṭhi pāpikā</span> — **ác kiến**, cái thấy sai lệch làm nền cho mọi hành động. Trưởng lão Kāla không trộm cắp, không hại ai; cái "ác" của ông nằm ở chỗ ông để nỗi sợ mất lợi dưỡng bẻ cong cả cái nhìn, đến mức dám nói rằng giáo pháp thâm sâu của Đức Phật không đáng giảng cho người này. Phỉ báng <span class="pali">sāsana</span> (giáo pháp) của bậc A-la-hán, của những vị <span class="pali">ariya</span> (bậc Thánh) <span class="pali">dhammajīvī</span> (sống đúng pháp, nuôi mạng bằng chánh mạng) — đó là chỗ kẻ ngu tự đặt mình vào.

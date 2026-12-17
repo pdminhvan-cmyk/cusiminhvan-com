@@ -47,6 +47,17 @@ Nàng về, đóng cửa, lên giường ngồi; vừa từ chỗ sáng vào nê
 
 <p class="kinh-note">Bản Hán 法句經 nói cùng một ý với câu Pāḷi: lỗi ác lúc "chưa chín" (<span class="han">未熟</span>) thì kẻ ngu <span class="han">恬惔</span> — dửng dưng, tưởng không hề gì; đến khi nghiệp "chín tới" (<span class="han">熟處</span>) thì tự mình gánh lấy quả lớn. SuttaCentral xếp câu Hán này là Verse 229.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 69: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Uppalavaṇṇattherīvatthu<br/>Madhuṁvā maññati bālo,<br/>yāva pāpaṁ na paccati;<br/>Yadā ca paccati pāpaṁ,<br/>atha dukkhaṁ nigacchati.</p>
+<p class="viet">Người ngu nghĩ là ngọt,<br/>Khi ác chưa chín muồi;<br/>Ác nghiệp chín muồi rồi,<br/>Người ngu chịu khổ đau.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp69/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ xoay quanh một chữ rất đời: <span class="pali">madhu</span> — mật ong, vị ngọt. Kẻ ngu (<span class="pali">bāla</span>) "tưởng ngọt như mật" (<span class="pali">madhuvā maññati</span>) không phải vì điều ác thật sự ngọt, mà vì cái quả của nó **chưa chín** (<span class="pali">yāva pāpaṁ na paccati</span>). Động từ <span class="pali">paccati</span> nghĩa đen là "được nấu chín, chín tới" — Đức Phật mượn hình ảnh trái cây và thức ăn để nói về nghiệp: gieo xuống rồi, quả vẫn cần thời gian mới trổ. Khoảng lặng giữa nhân và quả ấy chính là chỗ kẻ ngu lầm, tưởng mình đã "thoát".

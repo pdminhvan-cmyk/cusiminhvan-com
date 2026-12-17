@@ -48,6 +48,17 @@ Thấy vậy, có vị xầm xì: *"Tăng chúng có bao nhiêu đâu mà thức
 
 <p class="kinh-note">Phẩm A-la-hán trong bản Hán 法句經 sắp xếp hơi khác bản Pāḷi: câu Hán trên (SC Verse 259, phẩm thứ 15) ứng với kệ Pāḷi 93 — "tập tận" ứng với "lậu hoặc đã đoạn", "bất phục ngưỡng thực" ứng với "không tham đắm ăn uống", và hình ảnh "chim tạm đáp xuống rồi bay đi" cùng một ý với "dấu chim giữa trời khó dò". Câu liền trước (Verse 258: <span class="han">心空無想…如空中鳥，遠逝無礙</span>) thì ứng với kệ 92.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 93: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Anuruddhattheravatthu<br/>Yassāsavā parikkhīṇā,<br/>āhāre ca anissito;<br/>Suññato animitto ca,<br/>vimokkho yassa gocaro;<br/>Ākāseva sakuntānaṁ,<br/>padaṁ tassa durannayaṁ.</p>
+<p class="viet">Ai lậu hoặc đoạn sạch,<br/>Ăn uống không tham đắm,<br/>Tự tại trong hành xứ,<br/>Không, vô tướng, giải thoát,<br/>Như chim giữa hư không,<br/>Dấu chân thật khó tìm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp93/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung một bậc đã hoàn tất việc tu. Vế đầu nói về cái đã dứt: <span class="pali">āsavā parikkhīṇā</span> — các **lậu hoặc đã cạn kiệt**, không còn những dòng rỉ ngầm của tham, của hữu, của vô minh nuôi dưỡng vòng sinh tử. Vế thứ hai nói về cách sống: <span class="pali">āhāre ca anissito</span> — **không nương tựa, không dính mắc vào miếng ăn**. Ðây chính là điểm câu chuyện làm phép thử: giữa mâm cúng đầy ắp do thần lực dựng lên, Anuruddha vẫn dửng dưng, vì với Ngài thức ăn chỉ còn là phương tiện nuôi thân, không phải chỗ để tâm bám vào.

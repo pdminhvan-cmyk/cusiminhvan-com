@@ -39,6 +39,17 @@ Con gà mái thấy trứng mình đẻ ra lần nào cũng bị cô mang đi, s
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 291: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kukkuṭaṇḍakhādikāvatthu<br/>Paradukkhūpadhānena,<br/>attano sukhamicchati;<br/>Verasaṁsaggasaṁsaṭṭho,<br/>verā so na parimuccati.</p>
+<p class="viet">Gieo khổ đau cho người,<br/>Mong cầu lạc cho mình,<br/>Bị hận thù buộc ràng<br/>Không sao thoát hận thù.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp291/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ này đặt hai vế cạnh nhau một cách thẳng thắn: gieo khổ cho người (<span class="pali">paradukkhūpadhānena</span>) và mong vui cho mình (<span class="pali">attano sukhamicchati</span>). Ai cũng mong vui, điều đó không sai. Cái sai là tìm vui bằng cách đặt gánh khổ lên vai người khác.

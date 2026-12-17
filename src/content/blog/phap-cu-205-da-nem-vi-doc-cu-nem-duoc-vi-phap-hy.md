@@ -44,6 +44,17 @@ Các Tỳ-kheo hỏi: *"Huynh Tissa, sao huynh làm vậy?"* Ông không để t
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung — phẩm An Ninh 安寧品 của Pháp Cú kinh T 210 không có câu tương ứng rõ ràng với Dhp 205; chưa xác định được câu Hán nên tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 獨居 <em>độc cư</em> = sống một mình · 閑靜 <em>nhàn tịnh</em> = thanh nhàn, an tịnh · 法喜 <em>pháp hỷ</em> = niềm vui do Pháp · 無畏 <em>vô úy</em> = không sợ hãi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 205: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tissattheravatthu<br/>Pavivekarasaṁ pitvā,<br/>rasaṁ upasamassa ca;<br/>Niddaro hoti nippāpo,<br/>dhammapītirasaṁ pivaṁ.</p>
+<p class="viet">Đã nếm vị độc cư,<br/>Được hưởng vị nhàn tịnh,<br/>Không sợ hãi, không ác,<br/>Nếm được vị pháp hỷ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp205/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nói bằng ngôn ngữ của vị giác. <span class="pali">Pavivekarasa</span> là vị của sự viễn ly — tách khỏi đám đông, tách khỏi những bận tâm; <span class="pali">upasama</span> là vị của sự lắng dịu. Người đã "uống" (<span class="pali">pitvā</span>) hai vị ấy thì trở nên <span class="pali">niddaro</span> — không còn nóng nảy sợ hãi — và <span class="pali">nippāpo</span>, không còn ác, trong khi vẫn đang uống (<span class="pali">pivaṁ</span>) vị <span class="pali">dhammapīti</span>, hỷ lạc của Pháp.

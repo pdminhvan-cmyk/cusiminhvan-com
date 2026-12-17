@@ -46,6 +46,17 @@ Khi hai thầy trò về lại tinh xá, Đức Phật hỏi Trưởng lão rằ
 
 <p class="kinh-note">Phẩm song hành trong Hán tạng là <span class="han">明哲品</span> (Minh Triết / Bậc Trí) của <span class="han">法句經</span> T210. Tuy nhiên SuttaCentral <strong>không liệt kê câu Hán nào đối ứng với Dhp 76</strong> — hình ảnh "chỉ cho kho báu" không có bản dịch sát trong T210 — nên phần phiên âm Hán-Việt của riêng kệ này đang bổ sung, không mượn câu khác thế vào để tránh gây hiểu nhầm.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 76: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Nidhīnaṁva pavattāraṁ,<br/>yaṁ passe vajjadassinaṁ;<br/>Niggayhavādiṁ medhāviṁ,<br/>tādisaṁ paṇḍitaṁ bhaje;<br/>Tādisaṁ bhajamānassa,<br/>seyyo hoti na pāpiyo.</p>
+<p class="viet">Nếu thấy bậc hiền trí,<br/>Chỉ lỗi và khiển trách,<br/>Như chỉ chỗ chôn vàng,<br/>Hãy thân cận người trí!<br/>Thân cận người như vậy,<br/>Chỉ tốt hơn, không xấu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp76/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở ra bằng một phép so sánh rất đời: người chỉ ra lỗi cho ta được ví với người chỉ cho ta <span class="pali">nidhi</span> — một kho của chôn giấu. Trực giác thường tình thì ngược lại: ai vạch lỗi mình, ta dễ thấy khó chịu, như bị mất mặt chứ không phải được cho thêm. Đức Phật lật ngược phản ứng ấy. Lỗi lầm là chỗ ta đang nghèo đi về đức hạnh; người dám nói thẳng nó ra chính là người đang chỉ cho ta chỗ để làm giàu trở lại. Thấy được điều đó thì lời khiển trách không còn là đòn đánh, mà là tấm bản đồ.

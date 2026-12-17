@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Người khát không nhất thiết phải đợi sông biển mới uống, người đói không nhất thiết phải đợi kho vựa mới no. Đạo mở cho người trí, biện thông cho người đạt, sách truyền cho người hiểu, việc sáng cho người thấy. Tôi vì biết ông hiểu ý đó nên dẫn việc đó. Nếu nói lời kinh Phật, bàn điều cốt yếu của vô vi, thì ví như đối với người mù mà nói năm màu, vì người điếc mà gảy năm âm vậy.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 26
+
+<div class="kinh"><div class="kinh-head">Điều 26 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。子云經如江海其文如錦繡。何不以佛經答吾問。而復引詩書。合異為同乎。牟子曰。渴者不必須江海而飲。飢者不必待敖倉而飽。道為智者設。辯為達者通。書為曉者傳。事為見者明。吾以子知其意故引其事。若說佛經之語。談無為之要。譬對盲者說五色。為聾者奏五音也。師曠雖巧不能彈無絃之琴。狐狢雖熅不能熱無氣之人。公明義為牛彈清角之操伏食如故非牛不聞不合其耳矣。轉為蚊虻之聲孤犢之鳴。即掉尾奮耳蹀躞而聽是以詩書理子耳。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b29-c10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 26 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Ông nói kinh như sông biển, văn như gấm vóc, sao không dùng kinh Phật để đáp lời tôi hỏi, mà lại dẫn Kinh Thi, Kinh Thư, gộp cái khác làm cái giống nhau?”</p>
+<p class="viet">Mâu Tử đáp: “Người khát không nhất thiết phải đợi sông biển mới uống, người đói không nhất thiết phải đợi kho vựa mới no. Đạo mở cho người trí, biện thông cho người đạt, sách truyền cho người hiểu, việc sáng cho người thấy. Tôi vì biết ông hiểu ý đó nên dẫn việc đó. Nếu nói lời kinh Phật, bàn điều cốt yếu của vô vi, thì ví như đối với người mù mà nói năm màu, vì người điếc mà gảy năm âm vậy. Sư Khoáng dù khéo không thể gảy cây đàn không dây, lông cáo dù ấm không thể làm nóng người không còn khí. Công Minh Nghi vì trâu gảy khúc Thanh giác, trâu vẫn cúi đầu ăn cỏ như cũ, không phải trâu không nghe thấy, mà vì không hợp tai nó vậy. Chuyển sang làm tiếng muỗi mòng, tiếng nghé con độc nhất, trâu liền vẫy đuôi vểnh tai, đi thong thả mà nghe. Thế nên tôi dùng Kinh Thi, Kinh Thư để lý giải với ông vậy.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi sao không dùng kinh Phật để đáp mà lại dẫn sách Nho. Mâu Tử đáp người khát không đợi đến sông biển mới uống; người hỏi quen sách Nho nên ông dùng điều quen để dẫn đến điều chưa biết.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

@@ -73,6 +73,144 @@ Trích văn xuôi mở đầu, các kệ định nghĩa tiêu biểu, đoạn k�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#07" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.7 - Kinh Người Hạ Tiện: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">7. VASALASUTTAṂ</p>
+<p class="viet">7. KINH NGƯỜI HẠ TIỆN</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme, atha kho bhagavā pubbanhasamayaṃ nivāsetvā pattacīvaraṃ ādāya sāvatthiyaṃ piṇḍāya pāvisi. Tena kho pana samayena aggikabhāradvājassa brāhmaṇassa nivesane aggi pajjalito hoti āhuti paggahitā. Atha kho bhagavā sāvatthiyaṃ sapadānaṃ piṇḍāya caramāno yena aggikabhāradvājassa brāhmaṇassa nivesanaṃ tenupasaṅkami. Addasā kho aggikabhāradvājo brāhmaṇo bhagavantaṃ dūratova āgacchantaṃ, disvāna bhagavantaṃ etadavoca:</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Khi ấy vào buổi sáng, đức Thế Tôn đã quấn y (nội) rồi cầm bình bát và y đi vào thành Sāvatthi để khất thực. Vào lúc bấy giờ, ở chỗ ngụ của Bà-la-môn Aggikabhāradvāja lửa đã được đốt lên, vật cúng tế đã được đưa lên. Khi ấy, đức Thế Tôn trong khi đi khất thực tuần tự theo từng nhà ở thành Sāvatthi đã đi đến gần chỗ ngụ của Bà-la-môn Aggika-bhāradvāja. Bà-la-môn Aggikabhāradvāja đã nhìn thấy đức Thế Tôn từ đằng xa đang đi đến, sau khi thấy đã nói đức Thế Tôn điều này:</p>
+<p class="pali">Tatreva muṇḍaka tatreva samaṇaka tatreva vasalaka tiṭṭhāhīti.</p>
+<p class="viet">Này gã trọc đầu, ngay tại chỗ đó. Này gã Sa-môn, ngay tại chỗ đó. Này người hạ tiện, hãy đứng ngay tại chỗ đó.</p>
+<p class="pali">Evaṃ vutte bhagavā aggikabhāradvājaṃ brāhmaṇaṃ etadavoca: Jānāsi pana tvaṃ brāhmaṇa vasalaṃ vā vasalakaraṇe vā dhammeti.</p>
+<p class="viet">Khi được nói như vậy, đức Thế Tôn đã nói với Bà-la-môn Aggika-bhāradvāja điều này: Này Bà-la-môn, phải chăng ngươi biết về người hạ tiện hoặc các pháp tạo thành người hạ tiện?</p>
+<p class="pali">Na khvāhaṃ bho gotama jānāmi vasalaṃ vā vasalakaraṇe vā dhamme. Sādhu me bhavaṃ gotamo tathā dhammaṃ desetu yathāhaṃ jāneyyaṃ vasalaṃ vā vasalakaraṇe vā dhammeti.</p>
+<p class="viet">Thưa Ngài Gotama, tôi quả không biết về người hạ tiện hoặc các pháp tạo thành người hạ tiện. Thật tốt lành thay, xin Ngài Gotama hãy thuyết giảng Giáo Pháp cho tôi, theo đó tôi có thể biết về người hạ tiện hoặc các pháp tạo thành người hạ tiện.</p>
+<p class="pali">Tena hi brāhmaṇa suṇāhi sādhukaṃ manasi karohi bhāsissāmīti.</p>
+<p class="viet">Này Bà-la-môn, chính vì điều ấy ngươi hãy lắng nghe, ngươi hãy khéo chú ý, Ta sẽ giảng.</p>
+<p class="pali">Evaṃ bhoti kho aggikabhāradvājo brāhmaṇo bhagavato paccassosī, bhagavā etadavoca:</p>
+<p class="viet">Thưa Ngài, xin vâng, Bà-la-môn Aggikabhāradvāja đã đáp lại đức Thế Tôn. Đức Thế Tôn đã nói điều này:</p>
+<p class="pali">116. Kodhano upanāhī ca pāpamakkhī ca yo naro,<br/>vipannadiṭṭhi māyāvī taṃ jaññā vasalo iti.</p>
+<p class="viet">116. Kẻ nào giận dữ, có sự thù hằn, ác độc và có sự gièm pha, có kiến thức bị hư hỏng, có sự xảo trá, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">117. Ekajaṃ va dvijaṃ vāpi yodha pāṇāni hiṃsati,<br/>yassa pāṇe dayā natthi taṃ jaññā vasalo iti.</p>
+<p class="viet">117. Ở đây, kẻ nào hãm hại các sanh mạng, đơn sanh hoặc lưỡng sanh, kẻ nào không có lòng trắc ẩn đối với sanh mạng, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">118. Yo hanti parirundhati gāmāni nigamāni ca,<br/>niggāhako samaññāto taṃ jaññā vasalo iti.</p>
+<p class="viet">118. Kẻ nào hủy diệt, vây hãm các làng mạc và các thị trấn, được biết tiếng là kẻ áp bức, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">119. Gāme vā yadi vā raññe yaṃ paresaṃ mamāyitaṃ,<br/>theyyā adinnaṃ ādiyati taṃ jaññā vasalo iti.</p>
+<p class="viet">119. Nếu ở làng hay ở rừng, kẻ lấy vật thuộc sở hữu của những người khác, vật không được cho theo lối trộm cắp, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">120. Yo have iṇamādāya cujjamāno palāyati,<br/>na hi te iṇamatthīti taṃ jaññā vasalo iti.</p>
+<p class="viet">120. Kẻ nào, thật sự sau khi vay nợ, trong khi bị quở trách liền trốn chạy (bảo rằng) Tôi không có nợ nần gì với ngươi, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">121. Yo ve kiñcikkhakamyatā panthasmiṃ vajataṃ janaṃ,<br/>hantvā kiñcikkhamādeti taṃ jaññā vasalo iti.</p>
+<p class="viet">121. Kẻ nào quả thật vì lòng ham muốn đồ lặt vặt, đã giết hại người đang đi trên đường rồi đoạt lấy đồ lặt vặt, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">122. Yo attahetu parahetu dhanahetu ca yo naro,<br/>sakkhīpuṭṭho musā brūti taṃ jaññā vasalo iti.</p>
+<p class="viet">122. Kẻ nào vì nguyên nhân bản thân, vì nguyên nhân người khác, vì nguyên nhân tài sản, và kẻ nào khi được hỏi trực diện mà nói lời dối trá, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">123. Yo ñātinaṃ sakhānaṃ vā dāresu patidissati,<br/>sahasā sampiyena vā taṃ jaññā vasalo iti.</p>
+<p class="viet">123. Kẻ nào bị bắt gặp ở nơi những người vợ của thân quyến hoặc của bạn bè, bằng vũ lực hoặc do thương yêu nhau, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">124. Yo mātaraṃ vā pitaraṃ vā jiṇṇakaṃ gatayobbanaṃ,<br/>pahū santo na bharati taṃ jaññā vasalo iti.</p>
+<p class="viet">124. Kẻ nào trong khi có khả năng mà không phụng dưỡng mẹ hoặc cha già nua, đã qua thời tuổi trẻ, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">125. Yo mātaraṃ vā pitaraṃ vā bhātaraṃ bhaginiṃ sasuṃ,<br/>hanti roseti vācāya taṃ jaññā vasalo iti.</p>
+<p class="viet">125. Kẻ nào hành hạ, chọc giận bằng lời nói đến mẹ hoặc cha, hoặc anh em trai, chị em gái, và mẹ vợ, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">126. Yo atthaṃ pucchito santo anatthamanusāsati,<br/>paṭicchannena manteti taṃ jaññā vasalo iti.</p>
+<p class="viet">126. Kẻ nào trong khi được hỏi về điều lợi ích lại chỉ dạy điều không lợi ích, và chỉ bảo theo lối giấu diếm, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">127. Yo katvā pāpakaṃ kammaṃ mā maṃ jaññāti icchati,<br/>yo paṭicchannakammanto taṃ jaññā vasalo iti.</p>
+<p class="viet">127. Kẻ nào sau khi làm việc ác lại ước muốn rằng: Chớ ai biết ta (làm), kẻ có hành động được giấu diếm, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">128. Yo ve parakulaṃ gantvā bhutvāna sucibhojanaṃ,<br/>āgataṃ na paṭipūjeti taṃ jaññā vasalo iti.</p>
+<p class="viet">128. Kẻ nào quả thật đã đi đến nhà người khác và đã thọ dụng vật thực tinh khiết, (nhưng) không khoản đãi lại khi người ấy đi đến (nhà mình), có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">129. Yo brāhmaṇaṃ vā samaṇaṃ vā aññaṃ vāpi vaṇibbakaṃ,<br/>musāvādena vañceti taṃ jaññā vasalo iti.</p>
+<p class="viet">129. Kẻ nào lừa gạt vị Bà-la-môn hoặc vị Sa-môn, hoặc luôn cả người nghèo khổ bằng lời dối trá, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">130. Yo brāhmaṇaṃ vā samaṇaṃ vā bhattakāle upaṭṭhite,<br/>roseti vācā na ca deti taṃ jaññā vasalo iti.</p>
+<p class="viet">130. Kẻ nào chọc giận bằng lời nói và không bố thí đến vị Bà-la-môn hoặc vị Sa-môn vào thời điểm của bữa ăn đến gần, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">131. Asataṃ yodha pabrūti mohena paḷiguṇṭhito,<br/>kiñcikkhaṃ nijigiṃsāno taṃ jaññā vasalo iti.</p>
+<p class="viet">131. Ở đây, kẻ nào nói về diều không có thật, bị si mê bao trùm, ham muốn đạt được đồ vật nhỏ nhặt, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">132. Yo cattānaṃ samukkaṃse parañcamavajānati,<br/>nihīno sena mānena taṃ jaññā vasalo iti.</p>
+<p class="viet">132. Kẻ nào đề cao bản thân và khi dễ người khác, là hạ liệt do sự ngã mạn của mình, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">133. Rosako kadariyo ca pāpiccho maccharī saṭho,<br/>ahiriko anottāpī taṃ jaññā vasalo iti.</p>
+<p class="viet">133. Kẻ chọc giận (người khác) và keo kiệt, có ước muốn xấu xa, bỏn xẻn, xảo trá, không hổ thẹn (tội lỗi), không ghê sợ (tội lỗi), có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">134. Yo buddhaṃ paribhāsati atha vā tassa sāvakaṃ,<br/>paribbājaṃ gahaṭṭhaṃ vā taṃ jaññā vasalo iti.</p>
+<p class="viet">134. Kẻ nào chê bai đức Phật, hay đệ tử của Ngài, vị xuất gia hoặc người tại gia, có thể biết kẻ ấy là người hạ tiện.</p>
+<p class="pali">135. Yo ve anarahā santo arahaṃ paṭijānati,<br/>coro sabrahmake loke esa kho vasalādhamo,<br/>ete kho vasalā vutthā mayā vo ye pakāsitā.</p>
+<p class="viet">135. Kẻ nào thật sự chưa trở thành bậc A-la-hán mà tự nhận bậc A-la-hán, là kẻ cướp ở thế gian tính luôn cõi Phạm Thiên, kẻ ấy quả là tệ nhất trong số người hạ tiện. Những kẻ này quả đã được gọi là những người hạ tiện, chúng đã được Ta giảng giải cho ngươi.</p>
+<p class="pali">136. Na jaccā vasalo hoti na jaccā hoti brāhmaṇo,<br/>kammanā vasalo hoti kammanā hoti brāhmaṇo.</p>
+<p class="viet">136. Không phải do dòng dõi mà trở thành hạ tiện, không phải do dòng dõi mà trở thành Bà-la-môn, do hành động mà trở thành hạ tiện, do hành động mà trở thành Bà-la-môn.</p>
+<p class="pali">137. Tadamināpi jānātha yathā medaṃ nidassanaṃ,<br/>caṇḍālaputto sopāko mātaṅgo iti vissuto.</p>
+<p class="viet">137. Ngươi hãy biết việc ấy với điều này nữa, giống như ví dụ này của Ta: Có gã nấu thịt chó để ăn, con trai của một kẻ thuộc giai cấp nô lệ, được biết tiếng là Mātaṅga.</p>
+<p class="pali">138. So yasaṃ paramaṃ patto mātaṅgo yaṃ sudullabhaṃ,<br/>āgañchuṃ tassupaṭṭhānaṃ khattiyā brāhmaṇā bahū.</p>
+<p class="viet">138. Vị Mātaṅga ấy đã đạt đến danh vọng tối cao, là điều khó đạt được. Nhiều Sát- đế- lỵ và Bà-la-môn đã đi đến phục vụ cho người ấy.</p>
+<p class="pali">139. So devayānamāruyha virajaṃ so mahāpathaṃ,<br/>kāmarāgaṃ virājetvā brahmalokūpago ahū.</p>
+<p class="viet">139. Vị ấy đã leo lên Thiên xa, con đường lớn không bụi bặm, đã lìa khỏi sự luyến ái ở các dục, và đã đi đến thế giới Phạm Thiên.</p>
+<p class="pali">140. Na naṃ jāti nivāresi brahmalokūpapattiyā,<br/>ajjhāyakakule jātā brāhmaṇā mattabandhuno.</p>
+<p class="viet">140. Dòng dõi sanh ra đã không cản ngăn được vị ấy trong việc sanh ra ở thế giới Phạm Thiên. Đã được sanh ra ở gia tộc các vị thầy trì tụng (Vệ Đà), những người Bà-la-môn là thân quyến của chú thuật.</p>
+<p class="pali">141. Te va pāpesu kammesu abhiṇhamupadissare,<br/>diṭṭheva dhamme gārayhā samparāye ca duggatiṃ,<br/>na ne jāti nivāreti duggaccā garahāya vā.</p>
+<p class="viet">141. Chính họ thường xuyên được nhìn thấy ở các hành động ác xấu. Họ bị chê trách ngay trong thời hiện tại và (đi đến) khổ cảnh trong thời vị lai. Dòng dõi sanh ra không ngăn chặn họ thoát khỏi khổ cảnh hoặc khỏi sự chê trách.</p>
+<p class="pali">142. Na jaccā vasalo hoti na jaccā hoti brāhmaṇo,<br/>kammanā vasalo hoti kammanā hoti brāhmaṇo.</p>
+<p class="viet">142. Không phải do dòng dõi mà trở thành hạ tiện, không phải do dòng dõi mà trở thành Bà-la-môn, do hành động mà trở thành hạ tiện, do hành động mà trở thành Bà-la-môn.</p>
+<p class="pali">Evaṃ vutte aggikabhāradvājo brāhmaṇo bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi được nói như vậy, Bà-la-môn Aggikabhāradvāja đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Abhikkantaṃ bho gotama abhikkantaṃ bho gotama. Seyyathāpi bho gotama nikkujjitaṃ vā ukkujjeyya paṭicchannaṃ vā vivareyya mūḷhassa vā maggaṃ ācikkheyya andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhintīti, evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito. Esāhaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatanti.</p>
+<p class="viet">Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, cũng giống như người có thể lật ngửa vật đã được úp lại, hoặc mở ra vật đã bị che kín, hoặc chỉ đường cho kẻ lạc lối, hoặc đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): Những người có mắt sẽ nhìn thấy được các hình dáng; tương tự như thế Pháp đã được Ngài Gotama giảng rõ bằng nhiều phương tiện. Con đây xin đi đến nương nhờ Ngài Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Xin Ngài Gotama hãy ghi nhận con là người cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.</p>
+<p class="pali">Vasalasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Người Hạ Tiện.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Đầu Trang&gt;&lt;Mục Lục&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#07" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.7) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.7 Vasalasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiṁ piṇḍāya pāvisi. Tena kho pana samayena aggikabhāradvājassa brāhmaṇassa nivesane aggi pajjalito hoti āhuti paggahitā. Atha kho bhagavā sāvatthiyaṁ sapadānaṁ piṇḍāya caramāno yena aggikabhāradvājassa brāhmaṇassa nivesanaṁ tenupasaṅkami.</p>
+<p class="pali">Addasā kho aggikabhāradvājo brāhmaṇo bhagavantaṁ dūratova āgacchantaṁ. Disvāna bhagavantaṁ etadavoca: “tatreva, muṇḍaka; tatreva, samaṇaka; tatreva, vasalaka, tiṭṭhāhī”ti.</p>
+<p class="pali">Evaṁ vutte, bhagavā aggikabhāradvājaṁ brāhmaṇaṁ etadavoca: “jānāsi pana tvaṁ, brāhmaṇa, vasalaṁ vā vasalakaraṇe vā dhamme”ti? “Na khvāhaṁ, bho gotama, jānāmi vasalaṁ vā vasalakaraṇe vā dhamme; sādhu me bhavaṁ gotamo tathā dhammaṁ desetu, yathāhaṁ jāneyyaṁ vasalaṁ vā vasalakaraṇe vā dhamme”ti. “Tena hi, brāhmaṇa, suṇāhi, sādhukaṁ manasi karohi; bhāsissāmī”ti. “Evaṁ, bho”ti kho aggikabhāradvājo brāhmaṇo bhagavato paccassosi. Bhagavā etadavoca:</p>
+<p class="pali">“Kodhano upanāhī ca, pāpamakkhī ca yo naro; Vipannadiṭṭhi māyāvī, taṁ jaññā vasalo iti.</p>
+<p class="pali">Ekajaṁ vā dvijaṁ vāpi, yodha pāṇaṁ vihiṁsati; Yassa pāṇe dayā natthi, taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo hanti parirundhati, gāmāni nigamāni ca; Niggāhako samaññāto, taṁ jaññā vasalo iti.</p>
+<p class="pali">Gāme vā yadi vā raññe, yaṁ paresaṁ mamāyitaṁ; Theyyā adinnamādeti, taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo have iṇamādāya, cujjamāno palāyati; Na hi te iṇamatthīti, taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo ve kiñcikkhakamyatā, panthasmiṁ vajantaṁ janaṁ; Hantvā kiñcikkhamādeti, taṁ jaññā vasalo iti.</p>
+<p class="pali">Attahetu parahetu, dhanahetu ca yo naro; Sakkhipuṭṭho musā brūti, taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo ñātīnaṁ sakhīnaṁ vā, dāresu paṭidissati; Sāhasā sampiyena vā, taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo mātaraṁ pitaraṁ vā, jiṇṇakaṁ gatayobbanaṁ; Pahu santo na bharati, taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo mātaraṁ pitaraṁ vā, Bhātaraṁ bhaginiṁ sasuṁ; Hanti roseti vācāya, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo atthaṁ pucchito santo, Anatthamanusāsati; Paṭicchannena manteti, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo katvā pāpakaṁ kammaṁ, Mā maṁ jaññāti icchati; Yo paṭicchannakammanto, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo ve parakulaṁ gantvā, Bhutvāna sucibhojanaṁ; Āgataṁ nappaṭipūjeti, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo brāhmaṇaṁ samaṇaṁ vā, Aññaṁ vāpi vanibbakaṁ; Musāvādena vañceti, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo brāhmaṇaṁ samaṇaṁ vā, Bhattakāle upaṭṭhite; Roseti vācā na ca deti, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Asataṁ yodha pabrūti, Mohena paliguṇṭhito; Kiñcikkhaṁ nijigīsāno, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo cattānaṁ samukkaṁse, Pare ca mavajānāti; Nihīno sena mānena, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Rosako kadariyo ca, Pāpiccho maccharī saṭho; Ahiriko anottappī, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo buddhaṁ paribhāsati, Atha vā tassa sāvakaṁ; Paribbājaṁ gahaṭṭhaṁ vā, Taṁ jaññā vasalo iti.</p>
+<p class="pali">Yo ve anarahaṁ santo, Arahaṁ paṭijānāti; Coro sabrahmake loke, Eso kho vasalādhamo; Ete kho vasalā vuttā, Mayā yete pakāsitā.</p>
+<p class="pali">Na jaccā vasalo hoti, Na jaccā hoti brāhmaṇo; Kammunā vasalo hoti, Kammunā hoti brāhmaṇo.</p>
+<p class="pali">Tadamināpi jānātha, Yathāmedaṁ nidassanaṁ; Caṇḍālaputto sopāko, Mātaṅgo iti vissuto.</p>
+<p class="pali">So yasaṁ paramaṁ patto, Mātaṅgo yaṁ sudullabhaṁ; Āgacchuṁ tassupaṭṭhānaṁ, Khattiyā brāhmaṇā bahū.</p>
+<p class="pali">Devayānaṁ abhiruyha, Virajaṁ so mahāpathaṁ; Kāmarāgaṁ virājetvā, Brahmalokūpago ahu; Na naṁ jāti nivāresi, Brahmalokūpapattiyā.</p>
+<p class="pali">Ajjhāyakakule jātā, Brāhmaṇā mantabandhavā; Te ca pāpesu kammesu, Abhiṇhamupadissare.</p>
+<p class="pali">Diṭṭheva dhamme gārayhā, Samparāye ca duggati; Na ne jāti nivāreti, Duggatyā garahāya vā.</p>
+<p class="pali">Na jaccā vasalo hoti, Na jaccā hoti brāhmaṇo; Kammunā vasalo hoti, Kammunā hoti brāhmaṇo”ti.</p>
+<p class="pali">Evaṁ vutte, aggikabhāradvājo brāhmaṇo bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama …pe… upāsakaṁ maṁ bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti. Vasalasuttaṁ sattamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.7/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.7</a></span>
+</div></div>
+</details>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+Phần nguyên văn ở đầu bài trích một số kệ; khối toàn văn ở trên đủ các kệ 116–142. Dưới đây dẫn giải các kệ trước đây chưa trích.
+
+**Kệ 118, 120, 121: áp bức, quỵt nợ, cướp của.** Kệ 118 nói kẻ "hủy diệt, vây hãm các làng mạc và các thị trấn, được biết tiếng là kẻ áp bức". Kệ 120 nói kẻ vay nợ rồi chối "Tôi không có nợ nần gì với ngươi". Kệ 121 nói kẻ vì ham đồ lặt vặt mà giết người đi đường để đoạt lấy; cả ba đều được gọi là người hạ tiện.
+
+**Kệ 123, 125, 126: tà dâm, bất hiếu, chỉ dẫn sai.** Kệ 123 nói kẻ bị bắt gặp nơi vợ của thân quyến hoặc bạn bè. Kệ 125 nói kẻ hành hạ, chọc giận bằng lời nói đến mẹ cha, anh chị em. Kệ 126 nói kẻ được hỏi về điều lợi ích "lại chỉ dạy điều không lợi ích, và chỉ bảo theo lối giấu diếm".
+
+**Kệ 128–131: vô ơn và dối trá với người tu.** Kệ 128 nói kẻ đã đến nhà người khác thọ dụng vật thực tinh khiết mà "không khoản đãi lại" khi người ấy đến nhà mình. Kệ 129–130 nói kẻ lừa gạt hoặc chọc giận, không bố thí cho Sa-môn, Bà-la-môn lúc bữa ăn đến gần. Kệ 131 nói kẻ bị si mê bao trùm, nói điều không có thật vì ham vật nhỏ nhặt.
+
+**Kệ 133: tâm xấu ác.** Kệ này gom nhiều tính xấu vào một người: chọc giận người khác, keo kiệt, có ước muốn xấu xa, bỏn xẻn, xảo trá, "không hổ thẹn (tội lỗi), không ghê sợ (tội lỗi)". Đó cũng là dấu hiệu của người hạ tiện.
+
+**Kệ 140–141: dòng dõi không cứu được ai.** Kệ 140 kể chuyện người hạ tiện mà nhờ hạnh lành vẫn sanh lên thế giới Phạm Thiên: "dòng dõi sanh ra đã không cản ngăn được vị ấy". Kệ 141 nói ngược lại: người sinh trong gia tộc các vị thầy trì tụng mà làm ác thì "bị chê trách ngay trong thời hiện tại và (đi đến) khổ cảnh". Ý chính của bài kinh nằm ở đây: hạng người được định bởi hành động, không phải do sinh ra.
+
 ## Đọc từng đoạn
 
 **Câu hỏi ngược lại.** Đức Phật hỏi: "Này Bà-la-môn, phải chăng ngươi biết về người hạ tiện hoặc các pháp tạo thành người hạ tiện?" Ông thừa nhận: "tôi quả không biết", và xin được nghe.

@@ -47,6 +47,17 @@ Ngay trong đêm, lòng rực lên một nỗi khẩn thiết, Bāhiya lên đư
 
 <p class="kinh-note">Bản Hán 法句經 xếp ba kệ liền nhau của phẩm Ngàn (Dhp 100–102) thành ba câu 266–268, trong đó câu này (Verse 267) ứng với Dhp 101. Chữ Hán dùng chung "<span class="han">千言</span>" (ngàn lời) cho cả hai câu đầu, không tách <em>lời</em> (vācā) với <em>câu kệ</em> (gāthā) như bản Pāḷi; chỗ "nghe xong tâm an tịnh" được dịch thoát thành "<span class="han">聞行可度</span>" — nghe rồi hành trì thì có thể vượt qua.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 101: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bāhiyadārucīriyattheravatthu<br/>Sahassamapi ce gāthā,<br/>anatthapadasaṁhitā;<br/>Ekaṁ gāthāpadaṁ seyyo,<br/>yaṁ sutvā upasammati.</p>
+<p class="viet">Dầu nói ngàn câu kệ<br/>Nhưng không gì lợi ích,<br/>Tốt hơn nói một câu,<br/>Nghe xong, được tịnh lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp101/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai thứ tưởng như không so được: **số lượng** và **tác dụng**. Một ngàn câu kệ, nếu chỉ là chữ nghĩa không dẫn tới đâu — <span class="pali">anatthapadasaṁhita</span>, "những câu không có lợi ích" — thì vẫn thua một câu duy nhất mà nghe xong tâm liền lắng xuống. Điểm then chốt nằm ở động từ cuối: <span class="pali">upasammati</span> — "được an tịnh, được lắng dịu". Giá trị của lời dạy không đo bằng độ dài hay độ uyên bác, mà bằng chỗ nó có đưa người nghe tới sự tịch tịnh hay không.

@@ -45,6 +45,19 @@ Nhưng dù đã rời nhà, ba người vẫn không thể xa nhau: ở tăng x�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> Vi đạo tắc tự thuận, thuận đạo tắc tự vi, / xả nghĩa thủ sở hảo, thị vi thuận ái dục. / Bất đương thú sở ái, diệc mạc hữu bất ái, / ái chi bất kiến ưu, bất ái kiến diệc ưu; / thị dĩ mạc tạo ái, ái tăng ác sở do, / dĩ trừ phược kết giả, vô ái vô sở tăng.<br/>
 <strong>Nghĩa từ:</strong> 違道 <em>vi đạo</em> = trái đạo · 捨義 <em>xả nghĩa</em> = bỏ mục đích chân thật · 所愛 <em>sở ái</em> = người/điều mình yêu · 不見憂 <em>bất kiến ưu</em> = không gặp thì khổ · 愛憎 <em>ái tăng</em> = yêu và ghét · 縛結 <em>phược kết</em> = trói buộc, kiết sử</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 209–211: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ayoge yuñjamattānaṁ,<br/>yogasmiñca ayojayaṁ;<br/>Atthaṁ hitvā piyaggāhī,<br/>pihetattānuyoginaṁ.</p>
+<p class="pali">Mā piyehi samāgañchi,<br/>appiyehi kudācanaṁ;<br/>Piyānaṁ adassanaṁ dukkhaṁ,<br/>appiyānañca dassanaṁ.</p>
+<p class="pali">Tasmā piyaṁ na kayirātha,<br/>piyāpāyo hi pāpako;<br/>Ganthā tesaṁ na vijjanti,<br/>yesaṁ natthi piyāppiyaṁ.</p>
+<p class="viet">Tự chuyên, không đáng chuyên<br/>Không chuyên, việc đáng chuyên.<br/>Bỏ đích, theo hỷ ái,<br/>Ganh tị bậc tự chuyên.<br/><br/>Chớ gần gũi người yêu,<br/>Trọn đời xa kẻ ghét.<br/>Yêu không gặp là khổ,<br/>Oán phải gặp cũng đau.<br/><br/>Do vậy chớ yêu ai,<br/>Ái biệt ly là ác;<br/>Những ai không yêu ghét,<br/>Không thể có buộc ràng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp209/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ 209 mở bằng một nghịch lý: người tu lại *chuyên* vào việc không đáng chuyên (<span class="pali">ayoge yuñjam</span>), và *bỏ* việc đáng chuyên (<span class="pali">yogasmiñca ayojayaṃ</span>). Họ bỏ mục đích (<span class="pali">atthaṃ hitvā</span>) để nắm lấy cái mình ưa (<span class="pali">piyaggāhī</span>). Ba cha mẹ con trong chuyện đúng là như vậy: đã khoác y, nhưng thời giờ lại dành cho nhau, không dành cho việc tu.

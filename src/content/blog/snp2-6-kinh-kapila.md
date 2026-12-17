@@ -60,6 +60,56 @@ Kinh toàn bằng kệ (276-285), không có văn xuôi dẫn truyện. Tên Kap
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.6 - Kinh Kapila: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">6. KAPILASUTTAṂ (Dhammacariyasuttaṃ )</p>
+<p class="viet">6. KINH KAPILA</p>
+<p class="pali">276. Dhammacariyaṃ brahmacariyaṃ etadāhu vasuttamaṃ,<br/>pabbajitopi ce hoti agārasmā anagāriyaṃ.</p>
+<p class="viet">276. Việc hành Pháp, việc hành Phạm hạnh, các vị (Thánh nhân) đã nói việc này là tài sản tối thượng, nếu là bậc xuất gia, rời nhà sống không nhà.</p>
+<p class="pali">277. So ce mukharajātiko vihesābhirato mago,<br/>jīvitaṃ tassa pāpiyo rajaṃ vaḍḍheti attano.</p>
+<p class="viet">277. Nếu kẻ ấy có bản tánh nói nhiều, thích thú việc hãm hại (như là) loài thú, cuộc sống của kẻ ấy là xấu xa, làm gia tăng ô nhiễm cho chính mình.</p>
+<p class="pali">278. Kalahābhirato bhikkhu mohadhammena āvaṭo,<br/>akkhātampi na jānāti dhammaṃ buddhena desitaṃ.</p>
+<p class="viet">278. Vị tỳ khưu thích thú việc cãi cọ, bị ngăn che bởi pháp si mê, thậm chí không biết đến Giáo Pháp đã được công bố, đã được thuyết giảng bởi đức Phật.</p>
+<p class="pali">279. Vihesaṃ bhāvitattānaṃ avijjāya purakkhato,<br/>saṃkilesaṃ na jānāti maggaṃ nirayagāminaṃ.</p>
+<p class="viet">279. Trong khi hãm hại vị có bản thân đã được tu tập, (kẻ ấy) bị thúc đẩy bởi vô minh, không biết về phiền não, về con đường đưa đến địa ngục.</p>
+<p class="pali">280. Vinipātaṃ samāpanno gabbhā gabbhaṃ tamā tamaṃ,<br/>sa ve tādisako bhikkhu pecca dukkhaṃ nigacchati.</p>
+<p class="viet">280. (Kẻ ấy) bị đưa đến đọa xứ, từ thai bào (này) đến thai bào (khác), từ tăm tối (này) đến tăm tối (khác). Thật vậy vị tỳ khưu thuộc loại như thế ấy sau khi chết bị đọa vào khổ đau.</p>
+<p class="pali">281. Gūthakūpo yathā assa sampuṇṇo gaṇavassiko,<br/>yo ca evarūpo assa dubbisodho hi sāṅgaṇo.</p>
+<p class="viet">281. Giống như hố phân đã sử dụng nhiều năm có thể bị đầy tràn, kẻ nào thuộc loại như vậy, có sự ô uế, quả khó làm cho trong sạch.</p>
+<p class="pali">282. Yaṃ evarūpaṃ jānātha bhikkhavo gehanissitaṃ,<br/>pāpicchaṃ pāpasaṅkappaṃ pāpa-ācāragocaraṃ.</p>
+<p class="viet">282. Này các tỳ khưu, các ngươi hãy biết kẻ nào thuộc loại như vậy, thiên về cuộc sống gia đình, có ước muốn xấu xa, có suy tư xấu xa, có hành vi và nơi lai vãng xấu xa.</p>
+<p class="pali">283. Sabbe samaggā hutvāna abhinibbijjayātha naṃ,<br/>kāraṇḍavaṃ niddhamatha kasambuṃ cāpakassatha.</p>
+<p class="viet">283. Tất cả các ngươi hãy hợp nhất lại, hãy xa lánh kẻ ấy, hãy tống đi bụi bặm, và hãy lùa bỏ rác rưởi.</p>
+<p class="pali">284. Tato palāpe vāhetha assamaṇe samaṇamānine,<br/>niddhamitvāna pāpicche pāpa-ācāragocare.</p>
+<p class="viet">284. Sau đó, các ngươi hãy loại bỏ các cặn bã, những kẻ không phải Sa-môn giả mạo như là Sa-môn, hãy tống đi những kẻ có ước muốn ác xấu, có hành vi và nơi lai vãng xấu xa.</p>
+<p class="pali">285. Suddhā suddhehi saṃvāsaṃ kappayavho patissatā,<br/>tato samaggā nipakā dukkhassantaṃ karissathāti.</p>
+<p class="viet">285. Là những người trong sạch các ngươi hãy sắp xếp việc cộng trú với những vị trong sạch, có sự tôn trọng lẫn nhau. Từ đó, có sự hợp nhất, chín chắn, các ngươi sẽ thực hiện việc chấm dứt khổ đau.</p>
+<p class="pali">Kapilasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Kapila.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.6) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.6 Kapilasutta (dhammacariyasutta)</p>
+<p class="pali">Dhammacariyaṁ brahmacariyaṁ, Etadāhu vasuttamaṁ; Pabbajitopi ce hoti, Agārā anagāriyaṁ.</p>
+<p class="pali">So ce mukharajātiko, vihesābhirato mago; Jīvitaṁ tassa pāpiyo, rajaṁ vaḍḍheti attano.</p>
+<p class="pali">Kalahābhirato bhikkhu, Mohadhammena āvuto; Akkhātampi na jānāti, Dhammaṁ buddhena desitaṁ.</p>
+<p class="pali">Vihesaṁ bhāvitattānaṁ, avijjāya purakkhato; Saṅkilesaṁ na jānāti, maggaṁ nirayagāminaṁ.</p>
+<p class="pali">Vinipātaṁ samāpanno, gabbhā gabbhaṁ tamā tamaṁ; Sa ve tādisako bhikkhu, pecca dukkhaṁ nigacchati.</p>
+<p class="pali">Gūthakūpo yathā assa, sampuṇṇo gaṇavassiko; Yo ca evarūpo assa, dubbisodho hi sāṅgaṇo.</p>
+<p class="pali">Yaṁ evarūpaṁ jānātha, bhikkhavo gehanissitaṁ; Pāpicchaṁ pāpasaṅkappaṁ, pāpaācāragocaraṁ.</p>
+<p class="pali">Sabbe samaggā hutvāna, abhinibbajjiyātha naṁ; Kāraṇḍavaṁ niddhamatha, kasambuṁ apakassatha.</p>
+<p class="pali">Tato palāpe vāhetha, Assamaṇe samaṇamānine; Niddhamitvāna pāpicche, Pāpaācāragocare.</p>
+<p class="pali">Suddhā suddhehi saṁvāsaṁ, Kappayavho patissatā; Tato samaggā nipakā, Dukkhassantaṁ karissathāti. Dhammacariyasuttaṁ chaṭṭhaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.6/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.6</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Tài sản tối thượng (kệ 276).** Các bậc Thánh nói "việc này là tài sản tối thượng, nếu là bậc xuất gia, rời nhà sống không nhà."

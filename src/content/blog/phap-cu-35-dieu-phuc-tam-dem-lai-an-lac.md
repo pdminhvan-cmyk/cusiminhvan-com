@@ -49,6 +49,17 @@ Thầy thuật lại đầu đuôi, xin đừng trở lại đó nữa. Đức P
 
 <p class="kinh-note">Bản Hán 法句經 khớp từng vế với Pāḷi: <span class="han">輕躁難持</span> (nhẹ dạ, chao động, khó nắm giữ) ứng với <span class="pali">dunniggahassa lahuno</span>; <span class="han">唯欲是從</span> (chỉ chạy theo dục) ứng với <span class="pali">yatthakāmanipātino</span>; <span class="han">制意為善</span> (chế ngự tâm là điều lành) ứng với <span class="pali">cittassa damatho sādhu</span>; <span class="han">自調則寧</span> (tự điều phục thì yên) ứng với <span class="pali">cittaṁ dantaṁ sukhāvahaṁ</span>. SuttaCentral xếp câu Hán này là Verse 190.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 35: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabhikkhuvatthu<br/>Dunniggahassa lahuno,<br/>yatthakāmanipātino;<br/>Cittassa damatho sādhu,<br/>cittaṁ dantaṁ sukhāvahaṁ.</p>
+<p class="viet">Khó nắm giữ, khinh động,<br/>Theo các dục quay cuồng.<br/>Lành thay, điều phục tâm;<br/>Tâm điều, an lạc đến.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp35/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai vế đầu của kệ là một bức chân dung rất thật về cái tâm chưa tu. Nó <span class="pali">dunniggaha</span> — khó chế phục, khó nắm giữ; nó <span class="pali">lahu</span> — nhẹ, dễ lay; và nó <span class="pali">yatthakāmanipātī</span> — hễ thích đâu là sà xuống đó, chạy theo bất cứ đối tượng dục lạc nào vừa hiện ra. Đây không phải lời trách móc, mà là một quan sát: tâm phàm phu vận hành đúng như thế, lao đi trước khi ta kịp hay biết. Vị tỳ-kheo trong chuyện hoảng sợ cũng chính vì điều này — thầy biết rõ ý mình "lúc cao quý lúc đê tiện", biết mình không làm chủ nổi dòng niệm thầm kín ấy.

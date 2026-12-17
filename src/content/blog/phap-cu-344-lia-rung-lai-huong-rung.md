@@ -45,6 +45,17 @@ Chuyện được bạch lên Đức Phật. Ngài phóng hào quang đến nơi
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Viên hầu đắc ly thụ, đắc thoát phục thú thụ, chúng nhân diệc như thị, xuất ngục phục nhập ngục.</em><br/>
 <strong>Nghĩa từ:</strong> 猨猴 <em>viên hầu</em> = con vượn, con khỉ · 離樹 <em>ly thụ</em> = rời cây · 得脫 <em>đắc thoát</em> = được thoát · 復趣 <em>phục thú</em> = lại hướng về · 眾人 <em>chúng nhân</em> = mọi người · 出獄 <em>xuất ngục</em> = ra khỏi ngục · 入獄 <em>nhập ngục</em> = vào ngục</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 344: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vibbhantabhikkhuvatthu<br/>Yo nibbanatho vanādhimutto,<br/>Vanamutto vanameva dhāvati;<br/>Taṁ puggalametha passatha,<br/>Mutto bandhanameva dhāvati.</p>
+<p class="viet">Lìa rừng lại hướng rừng<br/>Thoát rừng chạy theo rừng.<br/>Nên xem người như vậy,<br/>Được thoát khỏi buộc ràng.<br/>Lại chạy theo ràng buộc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp344/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chơi chữ trên từ <span class="pali">vana</span>: vừa là khu rừng, vừa là rừng ái dục. Người đã ra khỏi rừng rậm (<span class="pali">nibbanatho</span>) để hướng về rừng tu (<span class="pali">vanādhimutto</span>), thoát khỏi rừng rồi lại chạy về rừng (<span class="pali">vanamutto vanameva dhāvati</span>). Hãy nhìn người ấy (<span class="pali">taṁ puggalametha passatha</span>): đã được thả mà lại chạy vào trói buộc (<span class="pali">mutto bandhanameva dhāvati</span>).

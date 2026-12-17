@@ -41,6 +41,18 @@ Chú giải còn kể nhân xưa: vào thời [Phật Ca-diếp](/tra-cuu/kassap
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 309–310: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Khemakaseṭṭhiputtavatthu<br/>Cattāri ṭhānāni naro pamatto,<br/>Āpajjati paradārūpasevī;<br/>Apuññalābhaṁ na nikāmaseyyaṁ,<br/>Nindaṁ tatīyaṁ nirayaṁ catutthaṁ.</p>
+<p class="pali">Apuññalābho ca gatī ca pāpikā,<br/>Bhītassa bhītāya ratī ca thokikā;<br/>Rājā ca daṇḍaṁ garukaṁ paṇeti,<br/>Tasmā naro paradāraṁ na seve.</p>
+<p class="viet">Bốn nạn chờ đợi người,<br/>Phóng dật theo vợ người;<br/>Mắc họa, ngủ không yên,<br/>Bị chê là thứ ba,<br/>Đọa địa ngục, thứ bốn.<br/><br/>Mắc họa, đọa ác thú,<br/>Bị hoảng sợ, ít vui.<br/>Quốc vương phạt trọng hình.<br/>Vậy chớ theo vợ người.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp309/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đếm rất rõ. Người buông lung, đi theo vợ người (<span class="pali">paradārūpasevī</span>), gặp bốn điều (<span class="pali">cattāri ṭhānāni</span>): mắc tội lỗi, không ngủ yên, bị chê bai, và đọa [địa ngục](/tra-cuu/dia-nguc/). Kệ sau nói thêm phía đời này: hai người cùng sợ hãi thì niềm vui ấy rất mỏng (<span class="pali">bhītassa bhītāya ratī ca thokikā</span>), còn nhà vua thì xử phạt nặng.

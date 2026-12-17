@@ -49,6 +49,17 @@ Hết tiếng ma quái, tâm các thầy lắng lại. Ngày đêm tọa thiền
 
 <p class="kinh-note">Bản Hán 法句經 mở đầu bằng một ví dụ khác với Pāḷi: thay vì "biết thân như đồ gốm", câu Hán nói <em>"giấu sáu căn như rùa thu mình"</em> (藏六如龜) — tức hộ trì sáu giác quan. Hai vế sau thì trùng khớp: <em>phòng giữ tâm ý như thành trì, lấy trí tuệ giao chiến với Ma, thắng rồi thì không còn tai họa.</em></p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 40: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcasatabhikkhuvatthu<br/>Kumbhūpamaṁ kāyamimaṁ viditvā,<br/>Nagarūpamaṁ cittamidaṁ ṭhapetvā;<br/>Yodhetha māraṁ paññāvudhena,<br/>Jitañca rakkhe anivesano siyā.</p>
+<p class="viet">Biết thân như đồ gốm,<br/>Trú tâm như thành trì,<br/>Chống Ma với gươm trí;<br/>Giữ chiến thắng không tham.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp40/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên ba hình ảnh nối nhau thành một thế trận. Trước hết là **thân như đồ gốm** — <span class="pali">kumbhūpamaṁ kāyaṁ</span>: cái bình đất nung đẹp đến mấy cũng chỉ một va chạm là vỡ. Thấy rõ điều đó không phải để chán ghét thân, mà để hết ảo tưởng rằng nó bền chắc, đáng bám. Chính các tỳ-kheo trong truyện đã lấy sự mong manh của thân làm đề mục quán, và nhờ đó Minh sát tuệ bừng mở.

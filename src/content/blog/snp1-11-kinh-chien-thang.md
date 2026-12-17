@@ -63,6 +63,68 @@ Kinh toàn bằng kệ (195-208), không có văn xuôi dẫn truyện, không n
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.11 - Kinh Chiến Thắng: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">11. VIJAYASUTTAṂ</p>
+<p class="viet">11. KINH CHIẾN THẮNG</p>
+<p class="pali">195. Caraṃ vā yadi vā tiṭṭhaṃ nisinno uda vā sayaṃ,<br/>sammiñjeti pasāreti esā kāyassa iñjanā.</p>
+<p class="viet">195. Trong lúc đang bước đi, hoặc đang đứng, đã ngồi xuống, hoặc đang nằm, người ta co lại, duỗi ra (các khớp nối); việc ấy là cử động của thân.</p>
+<p class="pali">196. Aṭṭhinahārusaṃyutto tacamaṃsāvalepano,<br/>chaviyā kāyo paṭicchanno yathābhūtaṃ na dissati.</p>
+<p class="viet">196. Được nối liền bởi xương và gân, được bôi trét bởi da và thịt, thân được che phủ bởi lớp da, không nhìn thấy đúng theo bản thể thật.</p>
+<p class="pali">197. Antapūrodarapūro yakapeḷassa vatthino,<br/>hadayassa papphāsassa vakkassa pihakassa ca.</p>
+<p class="viet">197. (Thân xác) được chất đầy bởi ruột, được chất đầy bởi bao tử, bởi túi gan, bởi bàng quang, bởi tim, bởi phổi, bởi thận, và bởi lá lách.</p>
+<p class="pali">198. Siṅghāṇikāya kheḷassa sedassa medassa ca,<br/>lohitassa lasikāya pittassa ca vasāya ca.</p>
+<p class="viet">198. Bởi nước mũi, bởi nước miếng, bởi mồ hôi, và bởi mỡ, bởi máu, bởi nước ở khớp xương, bởi mật, và bởi huyết tương.</p>
+<p class="pali">199. Athassa navahi sotehi asucī savati sabbadā,<br/>akkhimhā akkhigūthako kaṇṇamhā kaṇṇagūthako.</p>
+<p class="viet">199. Rồi chất dơ luôn luôn trào ra từ chín dòng chảy của thân xác này: chất dơ của mắt từ mắt, chất dơ của tai từ tai.</p>
+<p class="pali">200. Siṅghāṇikā ca nāsāto mukhena vamat ekadā,<br/>pittaṃ semhañca vamati kāyamhā sedajallikā.</p>
+<p class="viet">200. Và nước mũi từ mũi, có lúc mật và đàm ói ra từ miệng, mồ hôi và cáu bẩn tiết ra từ thân.</p>
+<p class="pali">201. Athassa susiraṃ sīsaṃ matthaluṅgassa pūritaṃ,<br/>subhato naṃ maññatī bālo avijjāya purakkhato.</p>
+<p class="viet">201. Rồi cái đầu trống rỗng của thân xác này được chứa đầy bởi não bộ. Bị lèo lái bởi vô minh, kẻ ngu nghĩ rằng nó là đẹp đẽ.</p>
+<p class="pali">202. Yadā ca so mato seti uddhumāto vinīlako,<br/>apaviddho susānasmiṃ anapekkhā honti ñātayo.</p>
+<p class="viet">202. Và khi nào kẻ ấy đã chết, nằm xuống, trương lên, đổi màu xanh tím, bị liệng bỏ ở bãi tha ma, các thân nhân còn không trông ngóng.</p>
+<p class="pali">203. Khādanti naṃ supāṇā ca sigālā ca vakā kimī,<br/>kākā gijjhā ca khādanti ye caññe santi pāṇino.</p>
+<p class="viet">203. Các con chó, dã can, chó sói, và giòi bọ ngấu nghiến, các con quạ và diều hâu rỉa rói, và có các loài sinh vật khác nữa.</p>
+<p class="pali">204. Sutvāna buddhavacanaṃ bhikkhu paññāṇavā idha,<br/>so kho naṃ parijānāti yathābhūtaṃ hi passati.</p>
+<p class="viet">204. Ở đây, sau khi lắng nghe lời dạy của đức Phật, vị tỳ khưu có tuệ. Thật vậy, vị ấy biết toàn diện về thân xác này, bời vì vị ấy nhìn thấy đúng theo bản thể thật.</p>
+<p class="pali">205. Yathā idaṃ tathā etaṃ yathā etaṃ tathā idaṃ,<br/>ajjhattañca bahiddhā ca kāye chandaṃ virājaye.</p>
+<p class="viet">205. Cái này như thế nào, cái kia như thế ấy; cái kia như thế nào, cái này như thế ấy. Nên lìa khỏi sự mong muốn ở thân xác, bên trong và bên ngoài.</p>
+<p class="pali">206. Chandarāgaviratto so bhikkhu paññāṇavā idha,<br/>ajjhagā amataṃ santiṃ nibbāna padamaccutaṃ.</p>
+<p class="viet">206. Đã lìa khỏi lòng mong muốn và luyến ái, ở đây vị tỳ khưu ấy, thành tựu tuệ, đã đạt đến Bất Tử, An Tịnh, vị thế Niết Bàn, Bất Hoại.</p>
+<p class="pali">207. Dipādako yaṃ asuci duggandho parihīrati,<br/>nānākuṇapaparipūro vissavanto tato tato.</p>
+<p class="viet">207. Thân xác có hai chân này, không sạch sẽ, có mùi hôi, lại được săn sóc; nó tràn đầy chất thối rửa, đang rỉ nước từ nơi kia nơi nọ.</p>
+<p class="pali">208. Etādisena kāyena yo maññe uṇṇametave,<br/>paraṃ vā avajāneyya kimaññatra adassanāti.</p>
+<p class="viet">208. Với thân xác như thế này, kẻ nào nghĩ đến kiêu hãnh, hoặc khi dễ người khác, còn có điều gì khác ngoài việc không nhìn thấy?</p>
+<p class="pali">Vijayasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Chiến Thắng.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#11" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.11) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.11 Vijayasutta</p>
+<p class="pali">Caraṁ vā yadi vā tiṭṭhaṁ, nisinno uda vā sayaṁ; Samiñjeti pasāreti, esā kāyassa iñjanā.</p>
+<p class="pali">Aṭṭhinahārusaṁyutto, tacamaṁsāvalepano; Chaviyā kāyo paṭicchanno, yathābhūtaṁ na dissati.</p>
+<p class="pali">Antapūro udarapūro, yakanapeḷassa vatthino; Hadayassa papphāsassa, vakkassa pihakassa ca.</p>
+<p class="pali">Siṅghāṇikāya kheḷassa, sedassa ca medassa ca; Lohitassa lasikāya, pittassa ca vasāya ca.</p>
+<p class="pali">Athassa navahi sotehi, asucī savati sabbadā; Akkhimhā akkhigūthako, kaṇṇamhā kaṇṇagūthako.</p>
+<p class="pali">Siṅghāṇikā ca nāsato, mukhena vamatekadā; Pittaṁ semhañca vamati, kāyamhā sedajallikā.</p>
+<p class="pali">Athassa susiraṁ sīsaṁ, matthaluṅgassa pūritaṁ; Subhato naṁ maññati bālo, avijjāya purakkhato.</p>
+<p class="pali">Yadā ca so mato seti, Uddhumāto vinīlako; Apaviddho susānasmiṁ, Anapekkhā honti ñātayo.</p>
+<p class="pali">Khādanti naṁ suvānā ca, siṅgālā ca vakā kimī; Kākā gijjhā ca khādanti, ye caññe santi pāṇino.</p>
+<p class="pali">Sutvāna buddhavacanaṁ, Bhikkhu paññāṇavā idha; So kho naṁ parijānāti, Yathābhūtañhi passati.</p>
+<p class="pali">Yathā idaṁ tathā etaṁ, Yathā etaṁ tathā idaṁ; Ajjhattañca bahiddhā ca, Kāye chandaṁ virājaye.</p>
+<p class="pali">Chandarāgaviratto so, Bhikkhu paññāṇavā idha; Ajjhagā amataṁ santiṁ, Nibbānaṁ padamaccutaṁ.</p>
+<p class="pali">Dvipādakoyaṁ asuci, Duggandho parihīrati; Nānākuṇapaparipūro, Vissavanto tato tato.</p>
+<p class="pali">Etādisena kāyena, Yo maññe uṇṇametave; Paraṁ vā avajāneyya, Kimaññatra adassanāti. Vijayasuttaṁ ekādasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.11/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.11</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Thân cử động (kệ 195).** Mở đầu bằng bốn oai nghi: "Trong lúc đang bước đi, hoặc đang đứng, đã ngồi xuống, hoặc đang nằm", co lại, duỗi ra, "việc ấy là cử động của thân."

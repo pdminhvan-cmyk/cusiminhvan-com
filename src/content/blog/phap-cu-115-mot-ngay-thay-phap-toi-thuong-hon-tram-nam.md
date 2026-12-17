@@ -50,6 +50,17 @@ Từ hương thất [Kỳ Viên](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/du
 
 <p class="kinh-note">Bản Hán 法句經 diễn chữ <span class="pali">dhammamuttamaṁ</span> (pháp tối thượng) của Pāḷi thành <span class="han">大道義</span> (nghĩa lý đại đạo) và <span class="han">佛法要</span> (yếu nghĩa Phật pháp) — cùng chỉ một điều: Chánh pháp cao tột mà người trí phải tự mình thấy ra.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 115: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bahuputtikattherīvatthu<br/>Yo ca vassasataṁ jīve,<br/>apassaṁ dhammamuttamaṁ;<br/>Ekāhaṁ jīvitaṁ seyyo,<br/>passato dhammamuttamaṁ.<br/>Sahassavaggo aṭṭhamo.</p>
+<p class="viet">Ai sống một trăm năm,<br/>Không thấy pháp tối thượng,<br/>Tốt hơn sống một ngày,<br/>Thấy được pháp tối thượng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp115/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên một bàn cân rất thẳng: một bên là **trăm năm tuổi thọ**, bên kia là **một ngày thấy pháp** — và nghiêng hẳn về bên sau. Thước đo một đời người, Đức Phật không tính bằng số năm sống, mà bằng việc có thấy được <span class="pali">dhammamuttamaṁ</span> hay không. Chữ ấy — "pháp tối thượng" — theo Chú giải chỉ chín pháp siêu thế: bốn Đạo, bốn Quả và [Niết-bàn](/tra-cuu/niet-ban/). Không chạm tới đó thì dù thọ đến trăm tuổi, đời sống vẫn là một khoảng trống dài.

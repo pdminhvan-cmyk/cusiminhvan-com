@@ -71,6 +71,86 @@ Kinh gồm hai mươi kệ (407-426). Chú thích trong bản Việt ghi ngườ
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.1 - Kinh Xuất Gia: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">1. PABBAJJĀSUTTAṂ</p>
+<p class="viet">1. KINH XUẤT GIA</p>
+<p class="pali">407. Pabbajjaṃ kittayissāmi yathā pabbaji cakkhumā,<br/>yathā vīmaṃsamāno so pabbajjaṃ samarocayi.</p>
+<p class="viet">407. Tôi sẽ thuật lại việc xuất gia: Bậc Hữu Nhãn đã xuất gia ra sao, trong khi suy xét thế nào mà Ngài đã tỏ ra thích thú việc xuất gia.  Lời của Ngài Ānanda (SnA. 2, 381).</p>
+<p class="pali">408. Sambādho yaṃ gharāvāso rajassāyatanaṃ iti,<br/>abbhokāso va pabbajjā iti disvāna pabbaji.</p>
+<p class="viet">408. Ngài đã xuất gia sau khi nhìn thấy rằng: Cuộc sống tại gia này có sự chướng ngại, là địa bàn của ô nhiễm; việc xuất gia quả là bầu trời mở rộng.</p>
+<p class="pali">409. Pabbajitvāna kāyena pāpaṃ kammaṃ vivajjayi,<br/>vacīduccaritaṃ hitvā ājīvaṃ parisodhayi.</p>
+<p class="viet">409. Sau khi xuất gia, Ngài đã lánh xa nghiệp ác do thân. Sau khi từ bỏ uế hạnh về khẩu, Ngài đã làm trong sạch việc nuôi mạng.</p>
+<p class="pali">410. Agamā rājagahaṃ buddho magadhānaṃ giribbajaṃ,<br/>piṇḍāya abhihāresi ākiṇṇavaralakkhaṇo.</p>
+<p class="viet">410. Đức Phật đã đi đến thành Rājagaha, vùng đất ở giữa các ngọn núi của xứ Magadha. Ngài đã dấn thân vào việc khất thực, với tướng mạo cao quý nổi bật.</p>
+<p class="pali">411. Tamaddasā bimbisāro pāsādasmiṃ patiṭṭhito,<br/>disvā lakkhaṇasampannaṃ imamatthaṃ abhāsatha.</p>
+<p class="viet">411. Đứng ở tòa lâu đài, đức vua Bimbisāra đã nhìn thấy Ngài. Sau khi nhìn thấy bậc có đầy đủ tướng mạo, đức vua đã nói lên ý nghĩa này:</p>
+<p class="pali">412. Imaṃ bhonto nisāmetha abhirūpo brahā suci,<br/>caraṇena ceva sampanno yugamattaṃ ca pekkhati.</p>
+<p class="viet">412. Này các khanh, hãy nhìn xem người này, vị có vóc dáng đẹp, cao cả, (làn da) trong sáng, và còn thành tựu về cử chỉ nữa; và vị này nhìn chỉ trong tầm của một cán cày.</p>
+<p class="pali">413. Okkhittacakkhu satimā nāyaṃ nīcā kulāmiva,<br/>rājadūtā vidhāvantu kuhiṃ bhikkhu gamissati.</p>
+<p class="viet">413. Với mắt nhìn xuống, có niệm, vị này dường như không thuộc gia tộc hạ liệt. Hãy cho các sứ giả của vua chạy đến (hỏi xem) vị tỳ khưu (ấy) sẽ đi đến nơi nào?'</p>
+<p class="pali">414. Te pesitā rājadūtā piṭṭhito anubandhisuṃ,<br/>kuhiṃ gamissati bhikkhu kattha vāso bhavissati.</p>
+<p class="viet">414. Được phái đi, các sứ giả ấy của vua đã đi theo sát ở phía sau (nghĩ rằng): Vị tỳ khưu sẽ đi đến nơi nào? Chỗ trú ngụ sẽ là nơi đâu?</p>
+<p class="pali">415. Sapadānaṃ caramāno guttadvāro susaṃvuto,<br/>khippaṃ pattaṃ apūresi sampajāno patissato.</p>
+<p class="viet">415. Trong khi bước đi (khất thực) tuần tự theo từng nhà, vị ấy có các căn đã được canh phòng, khéo thu thúc ở các giác quan, đã nhận đầy bình bát một cách nhanh chóng, có sự nhận biết rõ, có niệm.</p>
+<p class="pali">416. Piṇḍacāraṃ caritvāna nikkhamma nagarā muni,<br/>paṇḍavaṃ abhihāresi ettha vāso bhavissati.</p>
+<p class="viet">416. Sau khi đi khất thực, vị hiền trí đã rời khỏi thành phố rồi đã leo lên núi Paṇḍava (nghĩ rằng): Nơi này sẽ là chỗ trú ngụ.</p>
+<p class="pali">417. Disvāna vāsūpagataṃ tato dūtā upāvisuṃ,<br/>ekova dūto āgantvā rājino paṭivedayi.</p>
+<p class="viet">417. Sau khi nhìn thấy vị ấy đi đến gần chỗ trú ngụ, do đó các sứ giả đã dừng lại. Và chỉ một vị sứ giả đã trở về thông báo cho đức vua rằng:</p>
+<p class="pali">418. Esa bhikkhu māhārāja paṇḍavassa purakkhato,<br/>nisinno vyagghusabhova sīhova girigabbhare.</p>
+<p class="viet">418. Tâu đại vương, vị tỳ khưu ấy ngồi tựa như con hổ hay con bò mộng ở phía trước núi Paṇḍava, tựa như con sư tử ở trong hang núi.</p>
+<p class="pali">419. Sutvāna dūtavacanaṃ bhaddayānena khattiyo,<br/>taramānarūpo niyyāsi yena paṇḍavapabbato.</p>
+<p class="viet">419. Sau khi đã nghe lời nói của viên sứ giả, vị Sát-đế-lỵ với dáng vẻ vội vã đã ra đi về phía núi Paṇḍava bằng cỗ xe xinh đẹp.</p>
+<p class="pali">420. Sa yānabhūmiṃ yāyitvā yānā oruyha khattiyo,<br/>pattiko upasaṅkamma āsajja taṃ upāvisi.</p>
+<p class="viet">420. Sau khi đã đi hết vùng đất có thể đi bằng cỗ xe, đức vua ấy đã leo xuống cỗ xe rồi đã đi bộ đến gần, sau khi đến nơi đã ngồi kế cận vị tỳ khưu ấy.</p>
+<p class="pali">421. Nisajja rājā sammodi kathaṃ sārāṇīyaṃ tato,<br/>kathaṃ so vītisāretvā imamatthaṃ abhāsatha.</p>
+<p class="viet">421. Sau khi ngồi xuống, đức vua đã nói lời xã giao thân thiện. Kế đó, sau khi trao đổi lời chào hỏi, đức vua ấy đã nói ý nghĩa này:</p>
+<p class="pali">422. Yuvā ca daharo cāsi paṭhamuppatito susu,<br/>vaṇṇārohena sampanno jātimā viya khattiyo.</p>
+<p class="viet">422. Ngươi là thanh niên và trẻ trung, vừa mới lớn, còn non trẻ, đươc thành tựu màu da và dáng vóc, có dòng dõi tựa như là Sát đế-lỵ.</p>
+<p class="pali">423. Sobhayanto aṇikaggaṃ nāgasaṃghapurakkhato,<br/>dadāmi bhoge bhuñjassu jātiṃ vakkhāhi pucchito.</p>
+<p class="viet">423. Dẫn đầu đoàn voi trận, ngươi làm rạng rỡ đội binh tiên phong. Trẫm ban cho các của cải, ngươi hãy hưởng thụ. Đã được hỏi, ngươi hãy nói về dòng dõi.</p>
+<p class="pali">424. Ujuṃ jānapado rājā himavantassa passato,<br/>dhanaviriyena sampanno kosalesu niketino.</p>
+<p class="viet">424. Tâu đức vua, thẳng ngay hướng này có một chủng tộc (sống) ở sườn núi Hi-mã-lạp, có đầy đủ tài sản và nghị lực, thuộc dân bản địa của xứ sở Kosala.</p>
+<p class="pali">425. Ādiccā nāma gottena sākiyā nāma jātiyā,<br/>tamhā kulā pabbajitomhi rāja na kāme abhipatthayaṃ.</p>
+<p class="viet">425. Với dòng họ có tên là Mặt Trời, với dòng dõi có tên là Sākiya (Thích Ca), tâu đức vua, trong khi không mong mỏi các dục, từ gia tộc ấy tôi đã xuất gia.</p>
+<p class="pali">426. Kāmesvādīnavaṃ disvā nekkhammaṃ daṭṭhu khemato,<br/>padhānāya gamissāmi ettha me rajjatī manoti.</p>
+<p class="viet">426. Sau khi nhìn thấy sự tai hại ở các dục, sau khi nhìn thấy sự xuất ly là an toàn, tôi sẽ ra đi nhằm (mục đích) ra sức nỗ lực, trong việc này tâm ý của tôi được vui thích.</p>
+<p class="pali">Pabbajjāsuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Xuất Gia.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#01" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.1) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.1 Pabbajjāsutta</p>
+<p class="pali">“Pabbajjaṁ kittayissāmi, yathā pabbaji cakkhumā; Yathā vīmaṁsamāno so, pabbajjaṁ samarocayi.</p>
+<p class="pali">Sambādhoyaṁ gharāvāso, rajassāyatanaṁ iti; Abbhokāsova pabbajjā, iti disvāna pabbaji.</p>
+<p class="pali">Pabbajitvāna kāyena, pāpakammaṁ vivajjayi; Vacīduccaritaṁ hitvā, ājīvaṁ parisodhayi.</p>
+<p class="pali">Agamā rājagahaṁ buddho, magadhānaṁ giribbajaṁ; Piṇḍāya abhihāresi, ākiṇṇavaralakkhaṇo”.</p>
+<p class="pali">Tamaddasā bimbisāro, pāsādasmiṁ patiṭṭhito; Disvā lakkhaṇasampannaṁ, imamatthaṁ abhāsatha.</p>
+<p class="pali">“Imaṁ bhonto nisāmetha, abhirūpo brahā suci; Caraṇena ca sampanno, yugamattañca pekkhati.</p>
+<p class="pali">Okkhittacakkhu satimā, nāyaṁ nīcakulāmiva; Rājadūtābhidhāvantu, kuhiṁ bhikkhu gamissati”.</p>
+<p class="pali">Te pesitā rājadūtā, piṭṭhito anubandhisuṁ; Kuhiṁ gamissati bhikkhu, kattha vāso bhavissati.</p>
+<p class="pali">Sapadānaṁ caramāno, guttadvāro susaṁvuto; Khippaṁ pattaṁ apūresi, sampajāno paṭissato.</p>
+<p class="pali">Piṇḍacāraṁ caritvāna, Nikkhamma nagarā muni; Paṇḍavaṁ abhihāresi, Ettha vāso bhavissati.</p>
+<p class="pali">Disvāna vāsūpagataṁ, Tayo dūtā upāvisuṁ; Tesu ekova āgantvā, Rājino paṭivedayi.</p>
+<p class="pali">“Esa bhikkhu mahārāja, Paṇḍavassa puratthato; Nisinno byagghusabhova, Sīhova girigabbhare”.</p>
+<p class="pali">Sutvāna dūtavacanaṁ, Bhaddayānena khattiyo; Taramānarūpo niyyāsi, Yena paṇḍavapabbato.</p>
+<p class="pali">Sa yānabhūmiṁ yāyitvā, Yānā oruyha khattiyo; Pattiko upasaṅkamma, Āsajja naṁ upāvisi.</p>
+<p class="pali">Nisajja rājā sammodi, Kathaṁ sāraṇīyaṁ tato; Kathaṁ so vītisāretvā, Imamatthaṁ abhāsatha.</p>
+<p class="pali">“Yuvā ca daharo cāsi, Paṭhamuppattiko susu; Vaṇṇārohena sampanno, Jātimā viya khattiyo.</p>
+<p class="pali">Sobhayanto anīkaggaṁ, Nāgasaṅghapurakkhato; Dadāmi bhoge bhuñjassu, Jātiṁ akkhāhi pucchito”.</p>
+<p class="pali">“Ujuṁ janapado rāja, Himavantassa passato; Dhanaviriyena sampanno, Kosalesu niketino.</p>
+<p class="pali">Ādiccā nāma gottena, Sākiyā nāma jātiyā; Tamhā kulā pabbajitomhi, Na kāme abhipatthayaṁ.</p>
+<p class="pali">Kāmesvādīnavaṁ disvā, Nekkhammaṁ daṭṭhu khemato; Padhānāya gamissāmi, Ettha me rañjatī mano”ti. Pabbajjāsuttaṁ paṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.1/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.1</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Vì sao xuất gia (kệ 407-409).** Kinh mở bằng lời hứa thuật lại "Bậc Hữu Nhãn đã xuất gia ra sao". Sau khi xuất gia, "Ngài đã lánh xa nghiệp ác do thân. Sau khi từ bỏ uế hạnh về khẩu, Ngài đã làm trong sạch việc nuôi mạng."

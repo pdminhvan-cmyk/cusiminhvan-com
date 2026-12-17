@@ -43,6 +43,18 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ độ ngũ đạo, mạc tri sở đọa, tập tận vô dư, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 已度 <em>dĩ độ</em> = đã vượt qua · 五道 <em>ngũ đạo</em> = năm đường tái sinh · 莫知 <em>mạc tri</em> = không ai biết · 所墮 <em>sở đọa</em> = chỗ rơi vào (nơi tái sinh) · 習盡 <em>tập tận</em> = tập khí, lậu hoặc đã hết · 無餘 <em>vô dư</em> = không còn sót</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 419–420: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vaṅgīsattheravatthu<br/>Cutiṁ yo vedi sattānaṁ,<br/>upapattiñca sabbaso;<br/>Asattaṁ sugataṁ buddhaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="pali">Yassa gatiṁ na jānanti,<br/>devā gandhabbamānusā;<br/>Khīṇāsavaṁ arahantaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ai hiểu rõ hoàn toàn<br/>Sanh tử các chúng sanh,<br/>Không nhiễm, khéo vượt qua,<br/>Sáng suốt chân giác ngộ,<br/>Ta gọi Bà-la-môn.<br/><br/>Với ai, loài trời, người<br/>Cùng với Càn thát bà,<br/>Không biết chỗ thọ sanh<br/>Lậu tận bậc La hán.<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp419/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đặt hai loại "biết" cạnh nhau. Kệ 419 nói về người biết rõ cái chết và sự tái sinh của chúng sanh (<span class="pali">cutiṁ yo vedi sattānaṁ, upapattiñca sabbaso</span>), nhưng không dính mắc vào cái biết ấy (<span class="pali">asattaṁ</span>), khéo đi (<span class="pali">sugataṁ</span>), giác ngộ (<span class="pali">buddhaṁ</span>). Kệ 420 nói về chiều ngược lại: có một hạng người mà chư thiên, Càn-thát-bà và loài người đều không biết đi đâu (<span class="pali">yassa gatiṁ na jānanti</span>) - bậc lậu tận, A-la-hán.

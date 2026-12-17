@@ -46,6 +46,17 @@ Có vị đem chuyện bạch lên [Đức Phật](/tra-cuu/duc-phat/). Hai lầ
 
 <p class="kinh-note">Bản Hán 法句經 (T210) là một bản dịch/truyền thừa khác, sắp xếp và gộp kệ không trùng khít với bản Pāḷi, nên câu Hán đối ứng chính xác cho kệ này còn đang được đối chiếu và sẽ bổ sung sau.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 6: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kosambakavatthu<br/>Pare ca na vijānanti,<br/>mayamettha yamāmase;<br/>Ye ca tattha vijānanti,<br/>tato sammanti medhagā.</p>
+<p class="viet">Và người khác không biết,<br/>Chúng ta đây bị hại.<br/>Chỗ ấy, ai hiểu được<br/>Tranh luận được lắng êm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp6/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Vì sao câu kệ nghe như lạc đề so với chuyện cãi nhau? Mấu chốt nằm ở một chữ Pāli khó: <span class="pali">yamāmase</span> ở câu thứ hai. Chữ này được hiểu theo hai cách, và mỗi bản dịch chọn một cách:
@@ -62,7 +73,7 @@ Hai cách hiểu không chống nhau mà bổ sung nhau. Đặt vào chuyện Ko
 ## Đối chiếu các tạng
 
 
-- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1256 bản Việt Indacanda ("Và những kẻ khác không nhận thức được, ở đây chúng ta nên tự kiềm chế"), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1256 bản Việt Tỳ khưu Indacanda ("Và những kẻ khác không nhận thức được, ở đây chúng ta nên tự kiềm chế"), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span> — bản Hán thuộc truyền thừa khác, gộp/sắp xếp kệ không trùng khít Pāḷi nên câu đối ứng chính xác cho Dhp 6 đang được đối chiếu, sẽ bổ sung sau.
 - **English:** *Dhammapada* 6, bản dịch Bhikkhu Sujato: *"When others do not understand, let us, who do understand this, restrain ourselves in this regard; for that is how conflicts are laid to rest."*
 - **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): câu kệ thứ năm của Tôn giả trùng với câu Pháp Cú này (người khác không biết rằng ta sắp chết ở đây).

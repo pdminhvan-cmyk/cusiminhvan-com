@@ -47,6 +47,17 @@ Dân chúng không thấy Ngài đi khất thực, tìm đến thì thấy Ngài
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ Pāḷi mà diễn ý: <em>"Kẻ ngu sinh mưu tính, rốt cuộc chẳng được lợi gì; tự rước lấy dao gậy vào thân, quả báo in hằn như một con dấu."</em> Hình ảnh "sáu vạn búa đập đầu" trong tích truyện chính là cái "dao gậy tự rước" ấy hiện thành quả báo.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 72: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Saṭṭhikūṭapetavatthu<br/>Yāvadeva anatthāya,<br/>ñattaṁ bālassa jāyati;<br/>Hanti bālassa sukkaṁsaṁ,<br/>muddhamassa vipātayaṁ.</p>
+<p class="viet">Tự nó chịu bất hạnh,<br/>Khi danh đến kẻ ngu.<br/>Vận may bị tổn hại,<br/>Đầu nó bị nát tan.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp72/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ Pāḷi xoay quanh một chữ nhỏ mà sắc: <span class="pali">ñatta</span> — cái "được biết đến", tức danh tiếng, tài khéo, tiếng tăm nghề nghiệp. Với người có trí, những thứ đó là phương tiện. Với kẻ ngu, Đức Phật nói thẳng, chúng sinh ra <span class="pali">yāvadeva anatthāya</span> — **chỉ cốt để làm hại**, không nhằm mục đích nào khác. Cái tài bắn sạn trong truyện minh họa gọn ghẽ: cùng một kỹ năng, ở anh thợ già nó thành kế mưu sinh vô hại, còn ở gã thanh niên vô minh nó lập tức biến thành khí cụ giết một vị Phật Độc Giác.

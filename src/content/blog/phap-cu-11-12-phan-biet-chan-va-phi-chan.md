@@ -49,6 +49,18 @@ Hai người ra đi, và phân nửa môn đồ của Sañjaya cũng bỏ đi th
 
 <p class="kinh-note">Hai kệ Pāḷi đi thành một cặp đối: kệ 11 nói về <span class="pali">micchāsaṅkappa</span> (tà tư duy), kệ 12 nói về <span class="pali">sammāsaṅkappa</span> (chánh tư duy). Bản Hán 法句經 cũng giữ đúng cặp đối ấy bằng chữ <span class="han">真</span> (chân) và <span class="han">偽</span> (nguỵ): "lấy chân làm nguỵ, lấy nguỵ làm chân — đó là tà kế, không được lợi chân thật; biết chân là chân, thấy nguỵ rõ nguỵ — đó là chánh kế, ắt được lợi chân thật." SuttaCentral xếp hai câu Hán này là Verse 157–158.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 11–12: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Asāre sāramatino,<br/>sāre cāsāradassino;<br/>Te sāraṁ nādhigacchanti,<br/>micchāsaṅkappagocarā.</p>
+<p class="pali">Sārañca sārato ñatvā,<br/>asārañca asārato;<br/>Te sāraṁ adhigacchanti,<br/>sammāsaṅkappagocarā.</p>
+<p class="viet">Không chân, tưởng chân thật,<br/>Chân thật, thấy không chân:<br/>Chúng không đạt chân thật,<br/>Do tà tư, tà hạnh.<br/><br/>Chân thật, biết chân thật,<br/>Không chân, biết không chân:<br/>Chúng đạt được chân thật,<br/>Do chánh tư, chánh hạnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp11/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Cốt lõi của hai kệ nằm ở một cặp chữ: <span class="pali">sāra</span> — cái lõi, cái tinh túy, điều cốt yếu — và <span class="pali">asāra</span> — cái rỗng ruột, không lõi, điều không cốt yếu. Kệ 11 vẽ ra một con người lộn ngược hai thứ ấy: cái phi-chân thì tưởng là chân (<span class="pali">asāre sāramatino</span>), cái chân thì thấy là phi-chân (<span class="pali">sāre cāsāradassino</span>). Và kết quả tất yếu: họ **không đạt tới cái lõi** — không phải vì thiếu nỗ lực, mà vì đi sai hướng ngay từ cái thấy.

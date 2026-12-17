@@ -107,6 +107,194 @@ Phần kệ dài nhất của Kinh Tập: kệ 980-1035 theo TTPV (số SuttaCen
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#00" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.1 - Kệ Ngôn Giới Thiệu: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">VATTHUGĀTHĀ</p>
+<p class="viet">KỆ NGÔN GIỚI THIỆU</p>
+<p class="pali">980. Kosalānaṃ purā rammā āgamā dakkhiṇāpathaṃ,<br/>ākiñcaññaṃ patthayāno brāhmaṇo mantapāragū.</p>
+<p class="viet">980. Có vị Bà-la-môn tinh thông chú thuật, trong khi ước nguyện về trạng thái vô sở hữu, từ thành phố đáng yêu của xứ Kosala đã đi đến khu vực phía Nam.</p>
+<p class="pali">981. So assakassa visaye aḷakassa samāsane,<br/>vasī godhāvarīkule uñchena ca phalena ca.</p>
+<p class="viet">981. Vị ấy đã trú ngụ ở địa phận Assaka, kế bên vùng Aḷakassa, bên bờ sông Godhāvarī (sống) bằng vật lượm lặt và trái cây.</p>
+<p class="pali">982. Tasse va upanissāya gāmo ca vipulo ahū,<br/>tato jātena āyena mahāyaññamakappayi.</p>
+<p class="viet">982. Và đã có một ngôi làng rộng lớn kề cận với bờ sông ấy. Với thu nhập phát sanh từ nơi ấy, vị Bà-la-môn đã sắp đặt một cuộc tế lễ vĩ đại.</p>
+<p class="pali">983. Mahāyaññaṃ yajitvāna puna pāvisi assamaṃ,<br/>tasmiṃ patipaviṭṭhamhi añño āgañchi brāhmaṇo.</p>
+<p class="viet">983. Sau khi đã cống hiến cuộc tế lễ vĩ đại, vị Bà-la-môn đã đi vào lại nơi ẩn cư. Khi vị ấy đã đi vào trong, một người Bà-la-môn khác đã đi đến.</p>
+<p class="pali">984. Ugghaṭṭapādo tasito paṅkadanto rajassiro,<br/>so ca naṃ upasaṅkamma satāni pañca yācati.</p>
+<p class="viet">984. Và người ấy, với bàn chân bị sưng vù, run lập cập, có răng đóng bợn, với đầu lấm bụi, đã đi đến gần vị Bà-la-môn và cầu xin năm trăm (tiền).</p>
+<p class="pali">985. Tamenaṃ bāvarī disvā āsanena nimantayī,<br/>sukhañca kusalaṃ pucchi idaṃ vacanamabravi.</p>
+<p class="viet">985. Sau khi nhìn thấy kẻ ấy đấy, (Bà-la-môn) Bāvarī đã mời chỗ ngồi, đã hỏi về sự an lạc và tốt lành, rồi đã nói lời này:</p>
+<p class="pali">986. Yaṃ kho mamaṃ deyyadhammaṃ sabbaṃ vissajjitaṃ mayā,<br/>anujānāhi me brahme natthi pañca satāni me.</p>
+<p class="viet">986. Quả thật, cái gì thuộc về tôi mà là vật có thể bố thí, thì tôi đã ban phát tất cả rồi. Này ông Bà-la-môn, xin hãy hiểu cho tôi, tôi không có năm trăm.</p>
+<p class="pali">987. Sace me yācamānassa bhavaṃ nānupadassati,<br/>sattame divase tuyhaṃ muddhā phalatu sattadhā.</p>
+<p class="viet">987. Nếu trong khi được tôi cầu xin, mà ngài không ban cho, thì vào ngày thứ bảy, cái đầu của ngài hãy bể tan thành bảy mảnh.</p>
+<p class="pali">988. Abhisaṅkharitvā kuhako bheravaṃ so akittayi,<br/>tassa taṃ vacanaṃ sutvā bāvarī dukkhito ahū.</p>
+<p class="viet">988. Sau khi làm thủ thuật, kẻ dối trá ấy đã thốt lời hăm dọa. Sau khi nghe được lời nói ấy của kẻ ấy, Bāvarī đã trở nên sầu khổ.</p>
+<p class="pali">989. Ussussati anāhāro sokasallasamappito,<br/>athopi evaṃ cittassa jhāne na ramatī mano.</p>
+<p class="viet">989. (Vị ấy) trở nên héo mòn, không thức ăn, đã bị đâm trúng bởi mũi tên sầu muộn, Rồi cũng thế, đối với người có tâm như vậy, ý không vui thích trong việc tham thiền.</p>
+<p class="pali">990. Utrastaṃ dukkhitaṃ disvā devatā atthakāminī,<br/>bāvariṃ upasaṅkamma idaṃ vacanamabravī.</p>
+<p class="viet">990. Sau khi nhìn thấy Bāvarī bị run sợ, bị sầu khổ, vị Thiên nhân có lòng mong mỏi điều tốt đẹp, đã đi đến gặp Bāvarī và đã nói lời này:</p>
+<p class="pali">991. Na so muddhaṃ pajānāti kuhako so dhanatthiko,<br/>muddhani muddhapāte vā ñāṇaṃ tassa na vijjati.</p>
+<p class="viet">991. Gã ấy không nhận biết về cái đầu. Gã dối trá ấy là kẻ tầm cầu tài sản. Sự hiểu biết của gã ấy về cái đầu hay về việc làm vỡ cái đầu không hiện hữu.</p>
+<p class="pali">992. Bhotī carahi jānāti taṃ me akkhāhi pucchitā,<br/>muddhaṃ muddhādhipātañca taṃ suṇoma vaco tava.</p>
+<p class="viet">992. Thưa tiên nữ, nếu nàng biết, khi được tôi hỏi, xin nàng hãy nói với tôi về điều ấy, về cái đầu và về việc làm vỡ cái đầu. Chúng tôi xin lắng nghe lời nói của nàng về điều ấy.</p>
+<p class="pali">993. Ahaṃ petaṃ na jānāmi ñāṇaṃ ettha na vijjati,<br/>muddhaṃ muddhādhipāte vā jinānaṃ hettha dassanaṃ.</p>
+<p class="viet">993. Ngay cả tôi cũng không biết về điều này; sự hiểu biết của tôi về lĩnh vực này không hiện hữu. Kiến thức ở lĩnh vực này, cái đầu và việc làm vỡ cái đầu, chỉ riêng thuộc về các đấng Chiến Thắng.</p>
+<p class="pali">994. Atha kho carahi jānāti asmiṃ puthuvi maṇḍale,<br/>muddhaṃ muddhādhipātañca taṃ me akkhāhi devate.</p>
+<p class="viet">994. Vậy thì hiện nay, ở trái đất hình cầu này, người nào biết về cái đầu và về việc làm vỡ cái đầu? Thưa tiên nữ, xin nàng hãy nói điều ấy cho tôi.</p>
+<p class="pali">995. Purā kapilavatthumhā nikkhanto lokanāyako,<br/>apacco okkākarājassa sakyaputto pabhaṅkaro.</p>
+<p class="viet">995. Bậc Lãnh Đạo Thế Gian, hậu duệ của đức vua Okkāka, con trai dòng Sakya, đấng Mặt Trời, trước đây đã ra đi từ thành Kapilavatthu.</p>
+<p class="pali">996. So hi brāhmaṇa sambuddho sabbadhammānapāragū,<br/>sabbābhiññābalappatto sabbadhammesu cakkhumā,<br/>sabbakammakkhayaṃ patto vimutto upadhikkhayā.</p>
+<p class="viet">996. Này Bà-la-môn, vị ấy chính là đấng Toàn Giác, bậc đã đi đến bờ kia đối với tất cả các pháp, đã đạt được năng lực của tất cả các thắng trí, bậc Hữu Nhãn về tất cả các pháp, đã đạt đến sự cạn kiệt đối với tất cả các nghiệp, đã được giải thoát bởi sự cạn kiệt các mầm tái sanh.</p>
+<p class="pali">997. Buddho so bhagavā loke dhammaṃ deseti cakkhumā,<br/>taṃ tvaṃ gantvāna pucchassu so te taṃ vyākarissati.</p>
+<p class="viet">997. Vị ấy là đức Phật, đấng Thế Tôn ở thế gian, bậc Hữu Nhãn thuyết giảng Giáo Pháp. Ông hãy đi đến và hỏi vị ấy. Vị ấy sẽ giải thích điều ấy cho ông.</p>
+<p class="pali">998. Sambuddhoti vaco sutvā udaggo bāvarī ahū,<br/>sokassa tanuko āsi pītiñca vipulaṃ labhi.</p>
+<p class="viet">998. Sau khi nghe được câu nói Đấng Toàn Giác, Bāvarī đã trở nên phấn khởi. Nỗi sầu muộn của vị này đã trở thành nhỏ nhoi, và ông ta đã đạt được niềm vui bao la.</p>
+<p class="pali">999. So bāvarī attamano udaggo<br/>taṃ devataṃ pucchati vedajāto:<br/>Katamamhi gāme nigamamhi vā pana<br/>katamamhi vā janapade lokanātho<br/>yattha gantvā namassemu sambuddhaṃ dipaduttamaṃ.</p>
+<p class="viet">999. Vị Bāvarī ấy, có ý hài lòng, phấn khởi, sanh nỗi hân hoan, hỏi người tiên nữ ấy rằng: Đấng Bảo Hộ Thế Gian ở ngôi làng hoặc ở phố thị nào, hay ở xứ sở nào? Chúng tôi sẽ đi đến nơi ấy và lễ bái đấng Toàn Giác, bậc tối thượng của loài người.</p>
+<p class="pali">1000. Sāvatthiyaṃ kosalamandire jino<br/>pahūtapañño varabhūrimedhaso,<br/>so sakyaputto vidhuro anāsavo<br/>muddhādhipātassa vidū narāsabho.</p>
+<p class="viet">1000. Đấng Chiến Thắng ở Sāvatthi, cung điện của xứ Kosala, có tuệ rộng lớn, có sự sáng suốt quảng đại cao quý. Người con trai dòng Sakya ấy không kẻ sánh bằng, không còn lậu hoặc, là bậc Nhân Ngưu, vị hiểu biết về việc làm vỡ cái đầu.</p>
+<p class="pali">1001. Tato āmantayī sisse brāhmaṇe mantapārage,<br/>etha māṇavā akkhissaṃ suṇātha vacanaṃ mama.</p>
+<p class="viet">1001. Sau đó, vị Bà-la-môn đã bảo những người học trò tinh thông về chú thuật rằng: Này các cậu thanh niên hãy đi đến, ta sẽ nói. Các ngươi hãy lắng nghe lời nói của ta.</p>
+<p class="pali">1002. Yasseso dullabho loke pātubhāvo abhiṇhaso,<br/>svājja lokamhi uppanno sambuddho iti vissuto,<br/>khippaṃ gantvāna sāvatthiṃ passavho dipaduttamaṃ.</p>
+<p class="viet">1002. Sự xuất hiện thường xuyên ấy của vị nào là điều khó đạt được ở thế gian, vị ấy hôm nay đã hiện khởi ở thế gian, được biết tiếng là Đấng Toàn Giác. Chúng ta hãy nhanh chóng đi đến Sāvatthi và diện kiến bậc tối thượng của loài người.</p>
+<p class="pali">1003. Kathaṃ carahi jānemu disvā buddhoti brāhmaṇa,<br/>ajānataṃ no pabrūhi yathā jānemu taṃ mayaṃ.</p>
+<p class="viet">1003. Thưa Bà-la-môn, vậy làm thế nào chúng con có thể biết là Đức Phật sau khi nhìn thấy? Xin thầy hãy nói ra cho những người không biết chúng con để chúng con có thể nhận biết vị ấy.</p>
+<p class="pali">1004. Āgatāni hi mantesu mahāpurisalakkhaṇā,<br/>dvattiṃsāni ca vyākhyātā samantā anupubbaso.</p>
+<p class="viet">1004. Các tướng trạng của bậc đại nhân quả đã được lưu truyền ở các chú thuật, và ba mươi hai điều đã được thuật lại đầy đủ theo thứ tự.</p>
+<p class="pali">1005. Yassete honti gattesu mahāpurisalakkhaṇā,<br/>duveva tassa gatiyo tatiyā hi na vijjati.</p>
+<p class="viet">1005. Vị nào có những tướng trạng của bậc đại nhân này ở các phần thân thể, đối với vị ấy chỉ có hai lối đi, bởi vì lối đi thứ ba không có.</p>
+<p class="pali">1006. Sace agāraṃ ajjhāvasati vijeyya paṭhaviṃ imaṃ,<br/>adaṇḍena asatthena dhammenamanusāsati.</p>
+<p class="viet">1006. Nếu sống tại gia, vị ấy sẽ chinh phục trái đất này và cai quản đúng pháp, không nhờ vào gậy gộc, không nhờ vào gươm đao.</p>
+<p class="pali">1007. Sace ca so pabbajati agārā anagāriyaṃ,<br/>vivattacchaddo sambuddho arahā bhavati anuttaro.</p>
+<p class="viet">1007. Và nếu vị ấy xuất gia, rời nhà sống không nhà, thì (sẽ) trở thành đấng Toàn Giác, bậc A-la-hán, đấng Vô Thượng, có màn che (vô minh) đã được xua tan.</p>
+<p class="pali">1008. Jātiṃ gottañca lakkhaṇaṃ mante sisse punāpare,<br/>muddhaṃ muddhādhipātañca manasāyeva pucchatha.</p>
+<p class="viet">1008. Các ngươi hãy hỏi, chỉ bằng ý mà thôi, về việc sanh ra và về dòng họ, về tướng trạng, về các chú thuật, về các học trò, về những điều khác nữa (liên quan đến ta), về cái đầu và về việc làm vỡ cái đầu.</p>
+<p class="pali">1009. Anāvaraṇadassāvī yadi buddho bhavissati,<br/>manasā pucchite pañhe vācāya vissajessati.</p>
+<p class="viet">1009. Nếu là đức Phật, bậc có sự nhìn thấy không bị chướng ngại, thì khi câu hỏi được hỏi bằng ý, (vị ấy) sẽ đáp lại bằng lời nói.</p>
+<p class="pali">1010. Bāvarissa vaco sutvā sissā soḷasa brāhmaṇā,<br/>ajito tissametteyyo puṇṇako atha mettagū.</p>
+<p class="viet">1010. Sau khi lắng nghe lời nói của Bāvarī, mười sáu vị Bà-la-môn học trò là: Ajita, Tissametteyya, Puṇṇaka, rồi Mettagū, ...</p>
+<p class="pali">1011. Dhotako upasīvo ca nando ca atha hemako,<br/>todeyya-kappā dubhayo jatukaṇṇī ca paṇḍito,</p>
+<p class="viet">1011. Dhotaka, và Upasīva, Nanda, rồi Hemaka, hai vị Todeyya, và Kappa, và vị sáng suốt Jatukaṇṇī, ...</p>
+<p class="pali">1012. Bhadrāvudho udayo ca posālo cāpi brāhmaṇo,<br/>mogharājā ca medhāvī piṅgiyo ca mahā isi.</p>
+<p class="viet">1012. Bhadrāvudha, và Udaya, luôn cả Bà-la-môn Posāla, và vị thông minh Mogharājā, và vị đại ẩn sĩ Piṅgiya.</p>
+<p class="pali">1013. Paccekagaṇino sabbe sabbalokassa vissutā,<br/>jhāyī jhānaratā dhīrā pubbavāsanavāsitā.</p>
+<p class="viet">1013. Tất cả là những vị có đồ chúng riêng, được nổi tiếng khắp cả thế gian, có thiền chứng, thích thú với thiền, sáng trí, đã được huân tập thành thói quen trong quá khứ.</p>
+<p class="pali">1014. Bāvariṃ abhivādetvā katvā ca naṃ padakkhiṇaṃ,<br/>jaṭājinadharā sabbe pakkāmuṃ uttarāmukhā.</p>
+<p class="viet">1014. Sau khi đã đảnh lễ Bāvarī, và thực hiện việc nhiễu quanh vị ấy, tất cả có tóc bện, mặc y da dê, đã ra đi hướng về phía bắc.</p>
+<p class="pali">1015. Mūlakassa patiṭṭhānaṃ purimaṃ māhissatiṃ tadā,<br/>ujjeniñcāpi gonaddhaṃ vedisaṃ vanasavhayaṃ.</p>
+<p class="viet">1015. (Họ đã đi) đến Patiṭṭhāna của xứ sở Mūlaka trước tiên, rồi đến Māhissatī, luôn cả Ujjenī, Gonaddhā, Vedisā, và (thành phố) có tên Vana.</p>
+<p class="pali">1016. Kosambiṃ cāpi sāketaṃ sāvatthiñca puruttamaṃ,<br/>setavyaṃ kapilaṃ vatthuṃ kusinārañca mandiraṃ.</p>
+<p class="viet">1016. Rồi đến Kosambī, luôn cả sāketa, và thành phố hạng nhất Sāvatthi, Setavya, vùng đất Kapila, và cung điện Kusinārā.</p>
+<p class="pali">1017. Pāvañca bhoganagaraṃ vesāliṃ māgadhaṃ puraṃ,<br/>pāsāṇakaṃ cetiyañca ramaṇīyaṃ manoramaṃ.</p>
+<p class="viet">1017. Pāvā, và thành phố Bhogā, Vesālī, thành phố xứ Magadha, và điện thờ Pāsāṇakaṃ đáng yêu, thich ý.</p>
+<p class="pali">1018. Tasito vudakaṃ sītaṃ mahālābhaṃva vāṇijo,<br/>chāyaṃ ghammābhitattova turitā pabbatamāruhuṃ.</p>
+<p class="viet">1018. Tựa như người bị khát nước được nước mát, tựa như thương buôn được lợi lớn, tựa như người bị thiêu đốt bởi sức nóng được bóng râm, họ đã vui mừng trèo lên ngọn núi.</p>
+<p class="pali">1019. Bhagavā tamhi samaye bhikkhusaṅghapurakkhato,<br/>bhikkhūnaṃ dhammaṃ deseti sīhova nadatī vane.</p>
+<p class="viet">1019. Và vào thời điểm ấy, đức Thế Tôn, được hội chúng tỳ khưu tôn vinh, thuyết giảng Giáo Pháp cho các vị tỳ khưu, tựa như con sư tử gầm thét ở khu rừng.</p>
+<p class="pali">1020. Ajito addasa sambuddhaṃ sataraṃsiva bhānumaṃ,<br/>candaṃ yathā paṇṇarase paripūriṃ upāgataṃ.</p>
+<p class="viet">1020. Ajita đã nhìn thấy đấng Toàn Giác tựa như mặt trời có trăm ánh hào quang, giống như mặt trăng đã tiến gần đến sự tròn đầy vào ngày mười lăm.</p>
+<p class="pali">1021. Athassa gatte disvāna paripūrañca vyañjanaṃ,<br/>ekamantaṃ ṭhito haṭṭho manopañhe apucchatha.</p>
+<p class="viet">1021. Rồi sau khi nhìn thấy các phần thân thể của vị này và dấu hiệu được đầy đủ, Ajita, đứng ở một bên, mừng rỡ, đã hỏi bằng ý các câu hỏi rằng:</p>
+<p class="pali">1022. Ādissa jammanaṃ brūhi gottaṃ brūhi salakkhaṇaṃ,<br/>mantesu pāramiṃ brūhi kati vāceti brāhmaṇo.</p>
+<p class="viet">1022. Xin Ngài hãy xác định và nói về việc sanh ra (của vị Bāvarī). Xin Ngài hãy nói về dòng họ cùng với tướng trạng. Xin Ngài hãy nói về sự toàn hảo ở các chú thuật. Vị Bà-la-môn (Bāvarī) dạy bảo được bao nhiêu?</p>
+<p class="pali">1023. Vīsaṃvassasataṃ āyu so ca gottena bāvari,<br/>tīṇassa lakkhaṇā gatte tiṇṇaṃ vedāna pāragū.</p>
+<p class="viet">1023. Tuổi thọ là một trăm hai mươi. Và theo dòng họ vị ấy là Bāvarī. Ở thân thể vị này có ba tướng trạng. Là vị tinh thông về ba bộ Vệ Đà.</p>
+<p class="pali">1024. Lakkhaṇe itihāseva sanighaṇḍusakeṭubhe,<br/>pañca satāni vāceti sadhamme pāramiṃ gato.</p>
+<p class="viet">1024. Là người đã đạt đến sự toàn hảo về pháp (Bà-la-môn) của mình, về tướng trạng và về lịch sử, về từ vựng và về nghi lễ, (Bāvarī) dạy bảo năm trăm (học trò).</p>
+<p class="pali">1025. Lakkhaṇānaṃ pavicayaṃ bāvarissa naruttama,<br/>taṇhacchida pakāsehi mā no kaṃkhāyitaṃ ahū.</p>
+<p class="viet">1025. Thưa bậc Tối Thượng Nhân, thưa bậc đã cắt đứt tham ái, xin Ngài hãy giải thích chi tiết về các tướng trạng của Bāvarī, xin chớ để chúng tôi bị hoài nghi.</p>
+<p class="pali">1026. Mukhaṃ jivhāya chādeti uṇṇ assa bhamukantare,<br/>kosohitaṃ vatthaguyhaṃ evaṃ jānāhi māṇava.</p>
+<p class="viet">1026. (Người ấy) che khuất khuôn mặt bằng cái lưỡi, có sợi lông ở khoảng giữa chân mày của người này, vật được che giấu sau lớp vải (vật kín) được bọc lại; này người thanh niên, hãy biết như thế.</p>
+<p class="pali">1027. Pucchaṃ hi kiñci asuṇanto sutvā pañhe viyākate,<br/>vicinteti jano sabbo vedajāto katañajali.</p>
+<p class="viet">1027. Trong khi không nghe bất kỳ câu hỏi nào, mà đã nghe các câu hỏi được trả lời, tất cả mọi người sanh nỗi hân hoan, tay chắp lại, suy nghĩ rằng:</p>
+<p class="pali">1028. Ko nu devo va brahmā vā indo vāpi sujampati,<br/>manasā pucchite pañhe tamenaṃ paṭibhāsati.</p>
+<p class="viet">1028. Vậy thì vị Trời nào, hay đấng Đại Phạm, hoặc (Thiên vương) Inda chồng của Sujā, đã hỏi bằng ý những câu hỏi ấy? (Đức Phật) đáp lại điều này cho ai?</p>
+<p class="pali">1029. Muddhaṃ muddhādhipātañca bāvarī paripucchati,<br/>taṃ vyākarohi bhagavā kaṅkhaṃ vinaya no ise.</p>
+<p class="viet">1029. Vị Bāvarī hỏi về cái đầu và về việc làm vỡ cái đầu. Thưa đức Thế Tôn, xin Ngài hãy trả lời điều ấy. Thưa bậc ẩn sĩ, xin Ngài hãy xua đi nỗi nghi ngờ của chúng tôi.</p>
+<p class="pali">1030. Avijjā muddhāti jānāhi vijjā muddhādhipātinī,<br/>saddhāsatisamādhīhi chandaviriyena saṃyutā.</p>
+<p class="viet">1030. Người hãy biết vô minh là cái đầu, minh với việc đập vỡ cái đầu, được liên kết với tín, niệm, định, ... với ước muốn và tinh tấn.</p>
+<p class="pali">1031. Tato vedena mahatā santhambhitvāna māṇavo,<br/>ekaṃsaṃ ajinaṃ katvā pādesu sirasā pati.</p>
+<p class="viet">1031. Do đó, với nỗi hân hoan lớn lao, sau khi trấn tĩnh lại người thanh niên Bà-la-môn đã khoác tấm da dê một bên vai, quỳ xuống đê đầu ở hai bàn chân (đức Phật và nói rằng):</p>
+<p class="pali">1032. Bāvarī brāhmaṇo bhoto sahasissehi mārisa,<br/>udaggacitto sumano pāde vandati cakkhuma.</p>
+<p class="viet">1032. Thưa Ngài, Bà-la-môn Bāvarī, có tâm phấn khởi, có ý tốt lành, cùng với các học trò đảnh lễ hai bàn chân của Ngài, thưa bậc Hữu Nhãn.</p>
+<p class="pali">1033. Sukhito bāvarī hotu sahasissehi brāhmaṇo,<br/>tvañcāpi sukhino hohi ciraṃ jīvāhi māṇava.</p>
+<p class="viet">1033. Mong sao Bà-la-môn Bāvarī cùng với các học trò được an lạc. Và luôn cả ngươi nữa hãy được an lạc. Này người thanh niên, chúc người sống thọ.</p>
+<p class="pali">1034. Bāvarissa va tuyhaṃ vā sabbesaṃ sabbasaṃsayaṃ,<br/>katāvakāsā pucchavho yaṃ kiñci manasicchatha.</p>
+<p class="viet">1034. Từ cơ hội đã được tạo ra, ngươi hãy hỏi mọi điều hoài nghi của tất cả, của Bāvarī, hoặc của ngươi, bất cứ điều gì ngươi mong muốn ở trong tâm.</p>
+<p class="pali">1035. Sambuddhena katokāso nisīditvāna pañjalī,<br/>ajito paṭhamaṃ pañhaṃ tattha pucchi tathāgataṃ.</p>
+<p class="viet">1035. Với cơ hội đã được tạo ra bởi đấng Toàn Giác, Ajita đã ngồi xuống, chắp tay lại, tại nơi ấy đã hỏi đức Như Lai câu hỏi thứ nhất.</p>
+<p class="pali">Vatthugāthā niṭṭhitā.</p>
+<p class="viet">Dứt Kệ Ngôn Giới Thiệu.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#00" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.1) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.1 Vatthugāthā</p>
+<p class="pali">Kosalānaṁ purā rammā, agamā dakkhiṇāpathaṁ; Ākiñcaññaṁ patthayāno, brāhmaṇo mantapāragū.</p>
+<p class="pali">So assakassa visaye, aḷakassa samāsane; Vasi godhāvarīkūle, uñchena ca phalena ca.</p>
+<p class="pali">Tasseva upanissāya, gāmo ca vipulo ahu; Tato jātena āyena, mahāyaññamakappayi.</p>
+<p class="pali">Mahāyaññaṁ yajitvāna, puna pāvisi assamaṁ; Tasmiṁ paṭipaviṭṭhamhi, añño āgañchi brāhmaṇo.</p>
+<p class="pali">Ugghaṭṭapādo tasito, paṅkadanto rajassiro; So ca naṁ upasaṅkamma, satāni pañca yācati.</p>
+<p class="pali">Tamenaṁ bāvarī disvā, āsanena nimantayi; Sukhañca kusalaṁ pucchi, idaṁ vacanamabravi.</p>
+<p class="pali">“Yaṁ kho mama deyyadhammaṁ, Sabbaṁ visajjitaṁ mayā; Anujānāhi me brahme, Natthi pañcasatāni me”.</p>
+<p class="pali">“Sace me yācamānassa, bhavaṁ nānupadassati; Sattame divase tuyhaṁ, muddhā phalatu sattadhā”.</p>
+<p class="pali">Abhisaṅkharitvā kuhako, bheravaṁ so akittayi; Tassa taṁ vacanaṁ sutvā, bāvarī dukkhito ahu.</p>
+<p class="pali">Ussussati anāhāro, Sokasallasamappito; Athopi evaṁ cittassa, Jhāne na ramatī mano.</p>
+<p class="pali">Utrastaṁ dukkhitaṁ disvā, Devatā atthakāminī; Bāvariṁ upasaṅkamma, Idaṁ vacanamabravi.</p>
+<p class="pali">“Na so muddhaṁ pajānāti, Kuhako so dhanatthiko; Muddhani muddhapāte vā, Ñāṇaṁ tassa na vijjati”.</p>
+<p class="pali">“Bhotī carahi jānāsi, Taṁ me akkhāhi pucchitā; Muddhaṁ muddhādhipātañca, Taṁ suṇoma vaco tava”.</p>
+<p class="pali">“Ahampetaṁ na jānāmi, Ñāṇamettha na vijjati; Muddhani muddhādhipāte ca, Jinānaṁ hettha dassanaṁ”.</p>
+<p class="pali">“Atha ko carahi jānāti, Asmiṁ pathavimaṇḍale; Muddhaṁ muddhādhipātañca, Taṁ me akkhāhi devate”.</p>
+<p class="pali">“Purā kapilavatthumhā, Nikkhanto lokanāyako; Apacco okkākarājassa, Sakyaputto pabhaṅkaro.</p>
+<p class="pali">So hi brāhmaṇa sambuddho, Sabbadhammāna pāragū; Sabbābhiññābalappatto, Sabbadhammesu cakkhumā; Sabbakammakkhayaṁ patto, Vimutto upadhikkhaye.</p>
+<p class="pali">Buddho so bhagavā loke, Dhammaṁ deseti cakkhumā; Taṁ tvaṁ gantvāna pucchassu, So te taṁ byākarissati”.</p>
+<p class="pali">Sambuddhoti vaco sutvā, Udaggo bāvarī ahu; Sokassa tanuko āsi, Pītiñca vipulaṁ labhi.</p>
+<p class="pali">So bāvarī attamano udaggo, Taṁ devataṁ pucchati vedajāto; “Katamamhi gāme nigamamhi vā pana, Katamamhi vā janapade lokanātho; Yattha gantvāna passemu, Sambuddhaṁ dvipaduttamaṁ”.</p>
+<p class="pali">“Sāvatthiyaṁ kosalamandire jino, Pahūtapañño varabhūrimedhaso; So sakyaputto vidhuro anāsavo, Muddhādhipātassa vidū narāsabho”.</p>
+<p class="pali">Tato āmantayī sisse, Brāhmaṇe mantapārage; “Etha māṇavā akkhissaṁ, Suṇātha vacanaṁ mama.</p>
+<p class="pali">Yasseso dullabho loke, Pātubhāvo abhiṇhaso; Svājja lokamhi uppanno, Sambuddho iti vissuto; Khippaṁ gantvāna sāvatthiṁ, Passavho dvipaduttamaṁ”.</p>
+<p class="pali">“Kathaṁ carahi jānemu, Disvā buddhoti brāhmaṇa; Ajānataṁ no pabrūhi, Yathā jānemu taṁ mayaṁ”.</p>
+<p class="pali">“Āgatāni hi mantesu, Mahāpurisalakkhaṇā; Dvattiṁsāni ca byākkhātā, Samattā anupubbaso.</p>
+<p class="pali">Yassete honti gattesu, Mahāpurisalakkhaṇā; Dveyeva tassa gatiyo, Tatiyā hi na vijjati.</p>
+<p class="pali">Sace agāraṁ āvasati, Vijeyya pathaviṁ imaṁ; Adaṇḍena asatthena, Dhammena manusāsati.</p>
+<p class="pali">Sace ca so pabbajati, Agārā anagāriyaṁ; Vivaṭṭacchado sambuddho, Arahā bhavati anuttaro.</p>
+<p class="pali">Jātiṁ gottañca lakkhaṇaṁ, Mante sisse punāpare; Muddhaṁ muddhādhipātañca, Manasāyeva pucchatha.</p>
+<p class="pali">Anāvaraṇadassāvī, Yadi buddho bhavissati; Manasā pucchite pañhe, Vācāya vissajessati”.</p>
+<p class="pali">Bāvarissa vaco sutvā, Sissā soḷasa brāhmaṇā; Ajito tissametteyyo, Puṇṇako atha mettagū.</p>
+<p class="pali">Dhotako upasīvo ca, Nando ca atha hemako; Todeyya-kappā dubhayo, Jatukaṇṇī ca paṇḍito.</p>
+<p class="pali">Bhadrāvudho udayo ca, Posālo cāpi brāhmaṇo; Mogharājā ca medhāvī, Piṅgiyo ca mahāisi.</p>
+<p class="pali">Paccekagaṇino sabbe, Sabbalokassa vissutā; Jhāyī jhānaratā dhīrā, Pubbavāsanavāsitā.</p>
+<p class="pali">Bāvariṁ abhivādetvā, Katvā ca naṁ padakkhiṇaṁ; Jaṭājinadharā sabbe, Pakkāmuṁ uttarāmukhā.</p>
+<p class="pali">Aḷakassa patiṭṭhānaṁ, Purimāhissatiṁ tadā; Ujjeniñcāpi gonaddhaṁ, Vedisaṁ vanasavhayaṁ.</p>
+<p class="pali">Kosambiñcāpi sāketaṁ, Sāvatthiñca puruttamaṁ; Setabyaṁ kapilavatthuṁ, Kusinārañca mandiraṁ.</p>
+<p class="pali">Pāvañca bhoganagaraṁ, Vesāliṁ māgadhaṁ puraṁ; Pāsāṇakaṁ cetiyañca, Ramaṇīyaṁ manoramaṁ.</p>
+<p class="pali">Tasitovudakaṁ sītaṁ, Mahālābhaṁva vāṇijo; Chāyaṁ ghammābhitattova, Turitā pabbatamāruhuṁ.</p>
+<p class="pali">Bhagavā tamhi samaye, Bhikkhusaṅghapurakkhato; Bhikkhūnaṁ dhammaṁ deseti, Sīhova nadatī vane.</p>
+<p class="pali">Ajito addasa buddhaṁ, Sataraṁsiṁva bhāṇumaṁ; Candaṁ yathā pannarase, Pāripūriṁ upāgataṁ.</p>
+<p class="pali">Athassa gatte disvāna, Paripūrañca byañjanaṁ; Ekamantaṁ ṭhito haṭṭho, Manopañhe apucchatha.</p>
+<p class="pali">“Ādissa jammanaṁ brūhi, Gottaṁ brūhi salakkhaṇaṁ; Mantesu pāramiṁ brūhi, Kati vāceti brāhmaṇo”.</p>
+<p class="pali">“Vīsaṁ vassasataṁ āyu, So ca gottena bāvarī; Tīṇissa lakkhaṇā gatte, Tiṇṇaṁ vedāna pāragū.</p>
+<p class="pali">Lakkhaṇe itihāse ca, Sanighaṇḍusakeṭubhe; Pañcasatāni vāceti, Sadhamme pāramiṁ gato”.</p>
+<p class="pali">“Lakkhaṇānaṁ pavicayaṁ, Bāvarissa naruttama; Kaṅkhacchida pakāsehi, Mā no kaṅkhāyitaṁ ahu”.</p>
+<p class="pali">“Mukhaṁ jivhāya chādeti, Uṇṇassa bhamukantare; Kosohitaṁ vatthaguyhaṁ, Evaṁ jānāhi māṇava”.</p>
+<p class="pali">Pucchañhi kiñci asuṇanto, Sutvā pañhe viyākate; Vicinteti jano sabbo, Vedajāto katañjalī.</p>
+<p class="pali">“Ko nu devo vā brahmā vā, Indo vāpi sujampati; Manasā pucchite pañhe, Kametaṁ paṭibhāsati”.</p>
+<p class="pali">“Muddhaṁ muddhādhipātañca, Bāvarī paripucchati; Taṁ byākarohi bhagavā, Kaṅkhaṁ vinaya no ise”.</p>
+<p class="pali">“Avijjā muddhāti jānāhi, Vijjā muddhādhipātinī; Saddhāsatisamādhīhi, Chandaviriyena saṁyutā”.</p>
+<p class="pali">Tato vedena mahatā, Santhambhitvāna māṇavo; Ekaṁsaṁ ajinaṁ katvā, Pādesu sirasā pati.</p>
+<p class="pali">“Bāvarī brāhmaṇo bhoto, Saha sissehi mārisa; Udaggacitto sumano, Pāde vandati cakkhuma”.</p>
+<p class="pali">“Sukhito bāvarī hotu, Saha sissehi brāhmaṇo; Tvañcāpi sukhito hohi, Ciraṁ jīvāhi māṇava.</p>
+<p class="pali">Bāvarissa ca tuyhaṁ vā, Sabbesaṁ sabbasaṁsayaṁ; Katāvakāsā pucchavho, Yaṁ kiñci manasicchatha”.</p>
+<p class="pali">Sambuddhena katokāso, Nisīditvāna pañjalī; Ajito paṭhamaṁ pañhaṁ, Tattha pucchi tathāgataṁ. Vatthugāthā niṭṭhitā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.1/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.1</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Bāvarī và lời hăm dọa (980-989).** Vị Bà-la-môn "trong khi ước nguyện về trạng thái vô sở hữu" sống bên bờ sông Godhāvarī. Kẻ dối trá dọa "cái đầu của ngài hãy bể tan thành bảy mảnh."

@@ -48,6 +48,17 @@ Ba tháng Đức Phật ở Sāketa, hai vợ chồng chứng quả A-la-hán r�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thường tự nhiếp thân, từ tâm bất sát, thị sanh thiên thượng, đáo bỉ vô ưu.</em><br/>
 <strong>Nghĩa từ:</strong> 常 <em>thường</em> = luôn luôn · 攝身 <em>nhiếp thân</em> = thu giữ thân · 慈心 <em>từ tâm</em> = lòng thương · 不殺 <em>bất sát</em> = không giết hại · 生天上 <em>sanh thiên thượng</em> = sanh lên cõi trời · 到彼 <em>đáo bỉ</em> = đến nơi ấy · 無憂 <em>vô ưu</em> = không lo buồn</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 225: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Buddhapitubrāhmaṇavatthu<br/>Ahiṁsakā ye munayo,<br/>niccaṁ kāyena saṁvutā;<br/>Te yanti accutaṁ ṭhānaṁ,<br/>yattha gantvā na socare.</p>
+<p class="viet">Bậc hiền không hại ai,<br/>Thân thường được chế ngự,<br/>Đạt được cảnh bất tử,<br/>Đến đây, không ưu sầu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp225/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ nói về <span class="pali">munayo</span> - các bậc hiền, bậc tịch mặc - với hai đức tính: <span class="pali">ahiṁsakā</span>, không làm hại, và <span class="pali">kāyena saṁvutā</span>, thân được giữ gìn. Đích đến là <span class="pali">accutaṁ ṭhānaṁ</span>, "chỗ không còn rơi rụng", tức [Niết-bàn](/tra-cuu/niet-ban/); đến đó rồi thì không còn sầu.

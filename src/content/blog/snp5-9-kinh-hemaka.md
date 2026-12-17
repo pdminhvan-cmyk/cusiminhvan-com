@@ -54,6 +54,40 @@ Câu hỏi thứ tám của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#08" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.9 - Kinh Hemaka: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">8. HEMAKASUTTAṂ</p>
+<p class="viet">8. KINH HEMAKA</p>
+<p class="pali">1089. Ye me pubbe viyākaṃsu (iccāyasmā hemako)<br/>huraṃ gotamasāsanaṃ,<br/>iccāsi iti bhavissati<br/>sabbaṃ taṃ itihītihaṃ<br/>sabbaṃ taṃ takkavaḍḍhanaṃ<br/>nāhaṃ tattha abhiramiṃ.</p>
+<p class="viet">1089. (Tôn giả Hemaka nói:) Những người nào trước đây đã giảng giải cho tôi khác với lời dạy của Gotama (nói rằng): Đã là như vầy, sẽ là như vầy, mọi điều ấy đều do nghe nói lại theo truyền thống, mọi điều ấy đều là sự tăng trưởng suy tầm (về dục), tôi không thích thú ở nơi ấy.</p>
+<p class="pali">1090. Tvañca me dhammamakkhāhi taṇhā nigghātanaṃ muni,<br/>yaṃ viditvā sato caraṃ tare loke visattikaṃ.</p>
+<p class="viet">1090. Và thưa bậc hiền trí, xin ngài hãy nói cho tôi về pháp diệt trừ tham ái; sau khi hiểu pháp ấy, tôi có niệm, trong khi sống, có thể vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">1091. Idha diṭṭhasutamuta viññātesu piyarūpesu hemaka,<br/>chandarāgavinodanaṃ nibbāṇapadamaccutaṃ.</p>
+<p class="viet">1091. Này Hemaka, ở đây, về các hình thức đáng yêu đã được thấy-đã được nghe-đã được cảm giác-đã được nhận thức là sự xua đi mong muốn và luyến ái (ở chúng), là vị thế Niết Bàn, Bất Hoại.</p>
+<p class="pali">1092. Etadaññāya ye satā diṭṭhadhammābhinibbutā,<br/>upasantā ca te sadā tiṇṇā loke visattikanti.</p>
+<p class="viet">1092. Sau khi nhận biết điều này, những vị nào có niệm, đã nhận thức được Giáo Pháp, đã được diệt tắt, và luôn luôn an tịnh, những vị ấy đã vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">Hemakasuttaṃ aṭṭhamaṃ.</p>
+<p class="viet">Kinh Hemaka là thứ tám.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#08" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.9) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.9 Hemakamāṇavapucchā</p>
+<p class="pali">“Ye me pubbe viyākaṁsu, (iccāyasmā hemako) Huraṁ gotamasāsanā; Iccāsi iti bhavissati, Sabbaṁ taṁ itihītihaṁ; Sabbaṁ taṁ takkavaḍḍhanaṁ, Nāhaṁ tattha abhiramiṁ.</p>
+<p class="pali">Tvañca me dhammamakkhāhi, taṇhānigghātanaṁ muni; Yaṁ viditvā sato caraṁ, tare loke visattikaṁ”.</p>
+<p class="pali">“Idha diṭṭhasutamutaviññātesu, Piyarūpesu hemaka; Chandarāgavinodanaṁ, Nibbānapadamaccutaṁ.</p>
+<p class="pali">Etadaññāya ye satā, Diṭṭhadhammābhinibbutā; Upasantā ca te sadā, Tiṇṇā loke visattikan”ti. Hemakamāṇavapucchā aṭṭhamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.9/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.9</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Bỏ lời nghe nói lại (1089-1090).** "Mọi điều ấy đều do nghe nói lại theo truyền thống, mọi điều ấy đều là sự tăng trưởng suy tầm (về dục), tôi không thích thú ở nơi ấy."

@@ -43,6 +43,17 @@ Phật hỏi vì sao ông buồn. Ông thưa: con trai mới mất. Ngài dạy:
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> Ái hỷ sinh ưu, ái hỷ sinh úy; / vô sở ái hỷ, hà ưu hà úy?<br/>
 <strong>Nghĩa từ:</strong> 愛喜 <em>ái hỷ</em> = yêu thích, thương mến · 生憂 <em>sinh ưu</em> = sinh sầu lo · 生畏 <em>sinh úy</em> = sinh sợ hãi · 無所 <em>vô sở</em> = không còn điều gì · 何憂何畏 <em>hà ưu hà úy</em> = lo gì, sợ gì</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 212: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarakuṭumbikavatthu<br/>Piyato jāyatī soko,<br/>piyato jāyatī bhayaṁ;<br/>Piyato vippamuttassa,<br/>natthi soko kuto bhayaṁ.</p>
+<p class="viet">Do ái sinh sầu ưu,<br/>Do ái sinh sợ hãi,<br/>Ai thoát khỏi tham ái,<br/>Không sầu, đâu sợ hãi?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp212/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở ra một chuỗi năm bài liền nhau (212-216) có cùng khuôn: *từ X sinh sầu, từ X sinh sợ; ai thoát khỏi X thì không sầu, huống gì sợ.* Ở bài đầu này, X là <span class="pali">piya</span> - cái thân yêu, cái mình quý.

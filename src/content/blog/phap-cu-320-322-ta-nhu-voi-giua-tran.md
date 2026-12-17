@@ -39,6 +39,19 @@ Khi Đức Phật và Tôn giả [A-nan](/tra-cuu/ananda/) vào thành, những 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 320–322: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ahaṁ nāgova saṅgāme,<br/>cāpato patitaṁ saraṁ;<br/>Ativākyaṁ titikkhissaṁ,<br/>dussīlo hi bahujjano.</p>
+<p class="pali">Dantaṁ nayanti samitiṁ,<br/>dantaṁ rājābhirūhati;<br/>Danto seṭṭho manussesu,<br/>yotivākyaṁ titikkhati.</p>
+<p class="pali">Varamassatarā dantā,<br/>ājānīyā ca sindhavā;<br/>Kuñjarā ca mahānāgā,<br/>attadanto tato varaṁ.</p>
+<p class="viet">Ta như voi giữa trận<br/>Hứng chịu cung tên rơi,<br/>Chịu đựng mọi phỉ báng.<br/>Ác giới rất nhiều người.<br/><br/>Voi luyện, đưa dự hội,<br/>Ngựa luyện, được vua cưỡi,<br/>Người luyện, bậc tối thượng<br/>Chịu đựng mọi phỉ báng.<br/><br/>Tốt thay, con la thuần,<br/>Thuần chủng loài ngựa xinh.<br/>Đại tượng, voi có ngà.<br/>Tự điều mới tối thượng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp320/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đầu dùng hình ảnh con voi chiến (<span class="pali">nāgo saṅgāme</span>) hứng mũi tên bắn từ cung ra. Con voi không quay đầu chạy; nó đứng vững. Đức Phật nói Ngài sẽ chịu đựng lời quá đáng (<span class="pali">ativākyaṁ titikkhissaṁ</span>) như thế, vì người ác giới thì nhiều.

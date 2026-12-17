@@ -43,6 +43,19 @@ Trong năm trăm người ấy, người thì chỉ giữ giới không sát sin
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu nhân hiếu sát, ngôn vô thành thật, bất dữ nhi thủ, hiếu phạm nhân phụ; / sính tâm phạm giới, mê hoặc ư tửu, tư nhân thế thế, tự quật thân bản. / Nhân như giác thị, bất đương niệm ác, ngu cận phi pháp, cửu tự thiêu một.</em><br/>
 <strong>Nghĩa từ:</strong> 好殺 <em>hiếu sát</em> = ưa giết hại · 不與而取 <em>bất dữ nhi thủ</em> = không cho mà lấy · 人婦 <em>nhân phụ</em> = vợ người · 迷惑於酒 <em>mê hoặc ư tửu</em> = say mê rượu · 自掘身本 <em>tự quật thân bản</em> = tự đào gốc của mình · 非法 <em>phi pháp</em> = trái pháp · 燒沒 <em>thiêu một</em> = thiêu đốt, chìm mất</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 246–248: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcaupāsakavatthu<br/>Yo pāṇamatipāteti,<br/>musāvādañca bhāsati;<br/>Loke adinnamādiyati,<br/>paradārañca gacchati.</p>
+<p class="pali">Surāmerayapānañca,<br/>yo naro anuyuñjati;<br/>Idheva meso lokasmiṁ,<br/>mūlaṁ khaṇati attano.</p>
+<p class="pali">Evaṁ bho purisa jānāhi,<br/>pāpadhammā asaññatā;<br/>Mā taṁ lobho adhammo ca,<br/>ciraṁ dukkhāya randhayuṁ.</p>
+<p class="viet">Ai ở đời sát sinh,<br/>Nói láo không chân thật,<br/>Ở đời lấy không cho,<br/>Qua lại với vợ người.<br/><br/>Uống rượu men, rượu nấu,<br/>Người sống đam mê vậy,<br/>Chính ngay tại đời này,<br/>Tự đào bới gốc mình.<br/><br/>Vậy người, hãy nên biết,<br/>Không chế ngự là ác,<br/>Chớ để tham phi pháp,<br/>Làm người đau khổ dài.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp246/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ba bài kệ đọc lên như bản liệt kê năm giới, nhưng theo chiều ngược lại: sát sinh, nói dối, lấy của không cho, tà dâm với vợ người, và đắm say rượu men, rượu nấu (<span class="pali">surāmeraya</span>). Người sống như thế, kệ nói, *ngay ở đời này* (<span class="pali">idheva</span>) tự đào bới gốc rễ của chính mình (<span class="pali">mūlaṁ khaṇati attano</span>). Hình ảnh rất thực: không cần chờ quả báo đời sau, cái cây đã bị chính chủ nó xới gốc.

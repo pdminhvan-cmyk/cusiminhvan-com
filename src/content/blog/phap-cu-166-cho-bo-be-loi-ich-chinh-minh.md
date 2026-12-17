@@ -44,6 +44,17 @@ Các vị khác thấy thế lại sinh nghi. Giữa lúc ai nấy đều quây 
 
 <p class="kinh-note">Bản Hán 法句經 không có câu dịch tương ứng từng dòng với Dhp 166, nên lớp Hán tạm để trống; câu <strong>gần nghĩa nhất</strong> trong cùng phẩm Ái Thân được nêu ở mục "Đối chiếu các tạng" bên dưới, kèm ghi chú rõ đây chỉ là tương đồng chủ đề.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 166: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Attadatthattheravatthu<br/>Attadatthaṁ paratthena,<br/>bahunāpi na hāpaye;<br/>Attadatthamabhiññāya,<br/>sadatthapasuto siyā.<br/>Attavaggo dvādasamo.</p>
+<p class="viet">Dầu lợi người bao nhiêu,<br/>Chớ quên phần tư lợi,<br/>Nhờ thắng trí tư lợi,<br/>Hãy chuyên tâm lợi mình.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp166/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh hai chữ Pāḷi then chốt: <span class="pali">attadattha</span> — lợi ích của chính mình, và <span class="pali">parattha</span> — lợi ích của người khác. Đức Phật không bảo hãy ích kỷ, bỏ mặc người đời. Ngài nói một điều tinh tế hơn: **dù việc lợi tha có lớn đến đâu (<span class="pali">bahunāpi</span>), cũng đừng vì nó mà đánh mất (<span class="pali">na hāpaye</span>) cái lợi ích chân thật của bản thân.** Ở đây "lợi mình" không phải tiền tài danh vọng, mà là <span class="pali">sadattha</span> — mục đích tối hậu, sự giải thoát.

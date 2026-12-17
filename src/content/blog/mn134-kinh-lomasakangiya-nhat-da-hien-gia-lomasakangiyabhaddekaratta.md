@@ -236,6 +236,101 @@ Kinh khép lại bằng câu Tôn giả Lomasakaṅgiya hoan hỷ, tín thọ l�
 
 **4. Tổng thuyết và biệt thuyết.** Cả bài kinh là một cặp *uddesa–vibhaṅga*: một bài kệ ngắn (mẫu đề), rồi lời giải nghĩa bài kệ ấy. Candana chỉ nắm được nửa đầu (bài kệ); Phật bổ túc nửa sau (phần phân tích sáu đoạn) để Tôn giả thọ trì trọn vẹn — đúng như Candana đã nhắc: tổng thuyết và biệt thuyết mới "liên hệ đến mục đích, là căn bản của Phạm hạnh".
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn MN 134: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-head">Toàn văn - MN134 1-26</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā lomasakaṅgiyo sakkesu viharati kapilavatthusmiṁ nigrodhārāme.</p>
+<p class="viet">Như vầy tôi nghe.</p>
+<p class="viet">Một thời, Thế Tôn trú ở Sāvatthi (Xá-vệ), Jetavana (Kỳ-đà Lâm), tại tinh xá ông Anāthapiṇḍika (Cấp Cô Ðộc).</p>
+<p class="pali">Atha kho candano devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ nigrodhārāmaṁ obhāsetvā yenāyasmā lomasakaṅgiyo tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho candano devaputto āyasmantaṁ lomasakaṅgiyaṁ etadavoca: “dhāresi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañcā”ti? “Na kho ahaṁ, āvuso, dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Tvaṁ panāvuso, dhāresi bhaddekarattassa uddesañca vibhaṅgañcā”ti? “Ahampi kho, bhikkhu, na dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Dhāresi pana tvaṁ, bhikkhu, bhaddekarattiyo gāthā”ti? “Na kho ahaṁ, āvuso, dhāremi bhaddekarattiyo gāthā. Tvaṁ panāvuso, dhāresi bhaddekarattiyo gāthā”ti? “Dhāremi kho ahaṁ, bhikkhu, bhaddekarattiyo gāthā”ti. “Yathā kathaṁ pana tvaṁ, āvuso, dhāresi bhaddekarattiyo gāthā”ti? “Ekamidaṁ, bhikkhu, samayaṁ bhagavā devesu tāvatiṁsesu viharati pāricchattakamūle paṇḍukambalasilāyaṁ. Tatra bhagavā devānaṁ tāvatiṁsānaṁ bhaddekarattassa uddesañca vibhaṅgañca abhāsi:</p>
+<p class="viet">Lúc bấy giờ, Tôn giả Lomasakangiya trú ở giữa dòng họ Sakya (Thích-ca), tại Kapilavatthu (Ca-tỳ-la-vệ), ở tinh xá Nigrodha (Ni Câu Luật). Rồi Thiên tử Candana sau khi đêm vừa mãn, với dung sắc thù thắng chói sáng cả vùng tinh xá Nigrodha, đi đến Tôn giả Lomasakangiya, sau khi đến liền đứng một bên. Ðứng một bên, Thiên tử Candana thưa với Tôn giả Lomasakangiya</p>
+<p class="pali">‘Atītaṁ nānvāgameyya, nappaṭikaṅkhe anāgataṁ; Yadatītaṁ pahīnaṁ taṁ, appattañca anāgataṁ. Paccuppannañca yo dhammaṁ, tattha tattha vipassati; Asaṁhīraṁ asaṅkuppaṁ, taṁ vidvā manubrūhaye. Ajjeva kiccamātappaṁ, ko jaññā maraṇaṁ suve; Na hi no saṅgaraṁ tena, mahāsenena maccunā. Evaṁvihāriṁ ātāpiṁ, ahorattamatanditaṁ; Taṁ ve bhaddekarattoti, santo ācikkhate munī’ti.</p>
+<p class="viet">—Này Tỷ-kheo, Ngài có thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả không?</p>
+<p class="pali">Evaṁ kho ahaṁ, bhikkhu, dhāremi bhaddekarattiyo gāthā. Uggaṇhāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; pariyāpuṇāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; dhārehi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca. Atthasaṁhito, bhikkhu, bhaddekarattassa uddeso ca vibhaṅgo ca ādibrahmacariyako”ti. Idamavoca candano devaputto. Idaṁ vatvā tatthevantaradhāyi.</p>
+<p class="viet">—Này Hiền giả, tôi không thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Này Hiền giả, Hiền giả có thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả không?</p>
+<p class="pali">Atha kho āyasmā lomasakaṅgiyo tassā rattiyā accayena senāsanaṁ saṁsāmetvā pattacīvaramādāya yena sāvatthi tena cārikaṁ pakkāmi. Anupubbena cārikaṁ caramāno yena sāvatthi jetavanaṁ anāthapiṇḍikassa ārāmo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā lomasakaṅgiyo bhagavantaṁ etadavoca: “Ekamidāhaṁ, bhante, samayaṁ sakkesu viharāmi kapilavatthusmiṁ nigrodhārāme. Atha kho, bhante, aññataro devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ nigrodhārāmaṁ obhāsetvā yenāhaṁ tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho, bhante, so devaputto maṁ etadavoca: ‘dhāresi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañcā’ti? Evaṁ vutte, ahaṁ, bhante, taṁ devaputtaṁ etadavocaṁ: ‘na kho ahaṁ, āvuso, dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Tvaṁ panāvuso, dhāresi bhaddekarattassa uddesañca vibhaṅgañcā’ti? ‘Ahampi kho, bhikkhu, na dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Dhāresi pana tvaṁ, bhikkhu, bhaddekarattiyo gāthā’ti? ‘Na kho ahaṁ, āvuso, dhāremi bhaddekarattiyo gāthā. Tvaṁ panāvuso, dhāresi bhaddekarattiyo gāthā’ti? ‘Dhāremi kho ahaṁ, bhikkhu, bhaddekarattiyo gāthā’ti. ‘Yathā kathaṁ pana tvaṁ, āvuso, dhāresi bhaddekarattiyo gāthā’ti? ‘Ekamidaṁ, bhikkhu, samayaṁ bhagavā devesu tāvatiṁsesu viharati pāricchattakamūle paṇḍukambalasilāyaṁ. Tatra kho bhagavā devānaṁ tāvatiṁsānaṁ bhaddekarattassa uddesañca vibhaṅgañca abhāsi: “Atītaṁ nānvāgameyya, …pe… Taṁ ve bhaddekarattoti, santo ācikkhate munī”ti. Evaṁ kho ahaṁ, bhikkhu, dhāremi bhaddekarattiyo gāthā. Uggaṇhāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; pariyāpuṇāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; dhārehi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca. Atthasaṁhito, bhikkhu, bhaddekarattassa uddeso ca vibhaṅgo ca ādibrahmacariyako’ti. Idamavoca, bhante, so devaputto. Idaṁ vatvā tatthevantaradhāyi. Sādhu me, bhante, bhagavā bhaddekarattassa uddesañca vibhaṅgañca desetū”ti.</p>
+<p class="viet">—Này Tỷ-kheo, tôi cũng không thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Nhưng này Tỷ-kheo, Ngài có thọ trì bài kệ về Nhứt Dạ Hiền Giả không?</p>
+<p class="pali">“Jānāsi pana tvaṁ, bhikkhu, taṁ devaputtan”ti? “Na kho ahaṁ, bhante, jānāmi taṁ devaputtan”ti. “Candano nāma so, bhikkhu, devaputto. Candano, bhikkhu, devaputto aṭṭhiṁ katvā manasikatvā sabbacetasā samannāharitvā ohitasoto dhammaṁ suṇāti. Tena hi, bhikkhu, suṇāhi, sādhukaṁ manasi karohi; bhāsissāmī”ti. “Evaṁ, bhante”ti kho āyasmā lomasakaṅgiyo bhagavato paccassosi. Bhagavā etadavoca:</p>
+<p class="viet">—Này Hiền giả, tôi không thọ trì bài kệ về Nhứt Dạ Hiền Giả. Này Hiền giả, Hiền giả có thọ trì bài kệ về Nhứt Dạ Hiền Giả không?</p>
+<p class="pali">“Atītaṁ nānvāgameyya, nappaṭikaṅkhe anāgataṁ; Yadatītaṁ pahīnaṁ taṁ, appattañca anāgataṁ. Paccuppannañca yo dhammaṁ, tattha tattha vipassati; Asaṁhīraṁ asaṅkuppaṁ, taṁ vidvā manubrūhaye. Ajjeva kiccamātappaṁ, ko jaññā maraṇaṁ suve; Na hi no saṅgaraṁ tena, mahāsenena maccunā. Evaṁvihāriṁ ātāpiṁ, ahorattamatanditaṁ; Taṁ ve bhaddekarattoti, santo ācikkhate muni.</p>
+<p class="viet">—Này Tỷ-kheo, tôi có thọ trì bài kệ về Nhứt Dạ Hiền Giả.</p>
+<p class="pali">Kathañca, bhikkhu, atītaṁ anvāgameti …pe… evaṁ kho, bhikkhu, atītaṁ anvāgameti. Kathañca, bhikkhu, atītaṁ nānvāgameti …pe… evaṁ kho, bhikkhu, atītaṁ nānvāgameti. Kathañca, bhikkhu, anāgataṁ paṭikaṅkhati …pe… evaṁ kho, bhikkhu, anāgataṁ paṭikaṅkhati. Kathañca, bhikkhu, anāgataṁ nappaṭikaṅkhati …pe… evaṁ kho, bhikkhu, anāgataṁ nappaṭikaṅkhati. Kathañca, bhikkhu, paccuppannesu dhammesu saṁhīrati …pe… evaṁ kho, bhikkhu, paccuppannesu dhammesu saṁhīrati. Kathañca, bhikkhu, paccuppannesu dhammesu na saṁhīrati …pe… evaṁ kho, bhikkhu, paccuppannesu dhammesu na saṁhīrati.</p>
+<p class="viet">—Này Hiền giả, Hiền giả thọ trì như thế nào bài kệ về Nhứt Dạ Hiền Giả?</p>
+<p class="viet">—Một thời, này Tỷ-kheo, Thế Tôn trú giữa chư Thiên Tam thập tam thiên, dưới cây Pārichattaka (Trú độ thọ), trên hòn đá Paṇḍukambala (Vô cấu bạch thạch). Tại đấy, Thế Tôn đọc lên tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả cho chư Thiên ở Tam thập tam thiên:</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng,</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại,</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển,</p>
+<p class="viet">Biết vậy nên tu tập</p>
+<p class="viet">Hôm nay nhiệt tâm làm</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="viet">Này Tỷ-kheo, tôi thọ trì về bài kệ Nhứt Dạ Hiền Giả như vậy. Này Tỷ-kheo, hãy học tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Này Tỷ-kheo, hãy học cho thuần thục tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Này Tỷ-kheo, hãy thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Vì rằng này Tỷ-kheo, tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả liên hệ đến mục đích, là căn bản của Phạm hạnh.</p>
+<p class="viet">Rồi Tôn giả Lomasakangiya, sau khi đêm ấy đã mãn, dọn dẹp sàng tọa, lấy y áo và lên đường đi đến Sāvatthi . Tuần tự du hành, Tôn giả đi đến Sāvatthi , Jetavana , tinh xá ông Anāthapiṇḍika , đi đến Thế Tôn, sau khi đến đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Lomasakangiya bạch Thế Tôn:</p>
+<p class="viet">—Bạch Thế Tôn, một thời con trú giữa dòng họ Sakya, tại Kapilavatthu , tinh xá ông Anāthapiṇḍika . Rồi bạch Thế Tôn, một Thiên tử, sau khi đêm vừa mãn, với dung sắc thù thắng chói sáng cả vùng tinh xá Nigrodha, đến con và đứng một bên. Ðứng một bên, bạch Thế Tôn, Thiên tử ấy thưa với con: “Này Tỷ-kheo, Ngài có thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả không?” Ðược hỏi vậy, bạch Thế Tôn, con nói với Thiên tử ấy: “Này Hiền giả, tôi không thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả”. ” —Này Hiền giả, Hiền giả có thọ trì … là căn bản của Phạm hạnh.</p>
+<p class="pali">Atītaṁ nānvāgameyya, nappaṭikaṅkhe anāgataṁ; Yadatītaṁ pahīnaṁ taṁ, appattañca anāgataṁ. Paccuppannañca yo dhammaṁ, tattha tattha vipassati; Asaṁhīraṁ asaṅkuppaṁ, taṁ vidvā manubrūhaye. Ajjeva kiccamātappaṁ, ko jaññā maraṇaṁ suve; Na hi no saṅgaraṁ tena, mahāsenena maccunā. Evaṁvihāriṁ ātāpiṁ, ahorattamatanditaṁ; Taṁ ve bhaddekarattoti, santo ācikkhate munī”ti. Idamavoca bhagavā. Attamano āyasmā lomasakaṅgiyo bhagavato bhāsitaṁ abhinandīti. Lomasakaṅgiyabhaddekarattasuttaṁ niṭṭhitaṁ catutthaṁ.</p>
+<p class="viet">Bạch Thế Tôn, Thiên tử ấy nói như vậy. Nói như vậy xong, vị ấy biến mất tại đấy. Lành thay, bạch Thế Tôn, nếu Thế Tôn giảng cho con tổng thuyết và biệt thuyết về bài kệ Nhứt Dạ Hiền Giả.</p>
+<p class="viet">—Này Tỷ-kheo, Ông có biết Thiên tử ấy không? Bạch Thế Tôn, con không biết Thiên tử ấy.</p>
+<p class="viet">—Này Tỷ-kheo, Thiên tử ấy tên là Candana. Này Tỷ-kheo, Candana là Thiên tử, sau khi chú tâm, sau khi tác ý, sau khi tập trung nội tâm, lóng tai nghe pháp. Vậy này Tỷ-kheo, hãy nghe và suy nghiệm kỹ, Ta sẽ nói.</p>
+<p class="viet">—Thưa vâng, bạch Thế Tôn, Tôn giả Lomasakangiya vâng đáp Thế Tôn. Thế Tôn nói như sau:</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng,</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại,</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển,</p>
+<p class="viet">Biết vậy nên tu tập</p>
+<p class="viet">Hôm nay nhiệt tâm làm</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="viet">Và này Tỷ-kheo, thế nào là truy tìm quá khứ? Vị ấy nghĩ: “Như vậy là sắc của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là thọ của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là tưởng của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy; “Như vậy là hành của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy, “Như vậy, là thức của tôi trong quá khứ”, và truy tìm sự hân hoan trong ấy. Như vậy, này Tỷ-kheo, là truy tìm quá khứ.</p>
+<p class="viet">Và này Tỷ-kheo, thế nào là không truy tìm quá khứ? Vị ấy nghĩ: “Như vậy là sắc của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy; “Như vậy là thọ của tôi trong quá khứ”, và không truy tìm sự hân hoan trong ấy; “Như vậy là tưởng của tôi … Như vậy là hành của tôi … Như vậy là thức của tôi trong quá khứ”; và không truy tìm sự hân hoan trong ấy. Như vậy, này Tỷ-kheo, là không truy tìm quá khứ.</p>
+<p class="viet">Và này Tỷ-kheo, thế nào ước vọng trong tương lai? Vị ấy nghĩ: “Mong rằng như vậy sẽ là sắc của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là thọ của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy; “Mong rằng như vậy là tưởng của tôi … là hành của tôi … là thức của tôi trong tương lai”, và truy tìm sự hân hoan trong ấy. Như vậy, này Tỷ-kheo, là ước vọng trong tương lai.</p>
+<p class="viet">Và này Tỷ-kheo, thế nào là không ước vọng trong tương lai? Vị ấy nghĩ: “Mong rằng như vậy sẽ là sắc của tôi trong tương lai”, và không truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là thọ của tôi trong tương lai”, và không truy tìm sự hân hoan trong ấy; “Mong rằng như vậy sẽ là tưởng … sẽ là hành … sẽ là thức của tôi trong tương lai, “và không truy tìm sự hân hoan trong ấy. Như vậy, này Tỷ-kheo, là không ước vọng trong tương lai.</p>
+<p class="viet">Và này Tỷ-kheo, như thế nào là bị lôi cuốn trong các pháp hiện tại? Ở đây, này Tỷ-kheo, có kẻ vô văn phàm phu không đi đến các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh; không đi đến các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân; quán sắc là tự ngã, hay quán tự ngã là có sắc, hay quán sắc là trong tự ngã, hay quán tự ngã là trong sắc; hay vị ấy quán thọ là tự ngã, hay quán tự ngã là có thọ, hay quán thọ là trong tự ngã, hay quán tự ngã là trong thọ; hay vị ấy quán tưởng là tự ngã, hay quán tự ngã là có tưởng, hay vị ấy quán tưởng là trong tự ngã, hay quán tự ngã là trong tưởng; hay vị ấy quán hành là tự ngã, hay vị ấy quán tự ngã là có hành, hay vị ấy quán hành là trong tự ngã, hay vị ấy quán tự ngã là trong hành; hay vị ấy quán thức là tự ngã, hay quán tự ngã là có thức, hay quán thức là trong tự ngã, hay quán tự ngã là trong thức. Như vậy, này Tỷ-kheo, là bị lôi cuốn trong các pháp hiện tại.</p>
+<p class="viet">Và này Tỷ-kheo, thế nào là không bị lôi cuốn trong các pháp hiện tại? Ở đây, này Tỷ-kheo, có vị Ða văn Thánh đệ tử đi đến các bậc Thánh, thuần thục pháp các bậc Thánh, tu tập pháp các bậc Thánh, đi đến các bậc Chân nhân, thuần thục pháp các bậc Chân nhân, tu tập pháp các bậc Chân nhân. Vị này không quán sắc là tự ngã, không quán tự ngã là có sắc, không quán sắc là trong tự ngã, không quán tự ngã trong sắc; không quán thọ … không quán tưởng … không quán hành … không quán thức là tự ngã, không quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy, này Tỷ-kheo, là không bị lôi cuốn trong các pháp hiện tại.</p>
+<p class="viet">Quá khứ không truy tìm</p>
+<p class="viet">Tương lai không ước vọng,</p>
+<p class="viet">Quá khứ đã đoạn tận,</p>
+<p class="viet">Tương lai lại chưa đến,</p>
+<p class="viet">Chỉ có pháp hiện tại,</p>
+<p class="viet">Tuệ quán chính ở đây.</p>
+<p class="viet">Không động, không rung chuyển,</p>
+<p class="viet">Biết vậy nên tu tập</p>
+<p class="viet">Hôm nay nhiệt tâm làm</p>
+<p class="viet">Ai biết chết ngày mai?</p>
+<p class="viet">Không ai điều đình được</p>
+<p class="viet">Với đại quân thần chết,</p>
+<p class="viet">Trú như vậy nhiệt tâm</p>
+<p class="viet">Ðêm ngày không mệt mỏi,</p>
+<p class="viet">Xứng gọi Nhứt dạ Hiền,</p>
+<p class="viet">Bậc an tịnh, trầm lặng.</p>
+<p class="viet">Thế Tôn thuyết giảng như vậy. Tôn giả Lomasakangiya hoan hỷ tín thọ lời Thế Tôn dạy.</p>
+<p class="viet">Hòa thượng Thích Minh Châu dịch Việt</p>
+<p class="viet">Chân thành cám ơn anh HDC và nhóm Phật tử VH đã có thiện tâm gửi tặng ấn bản điện tử.</p>
+<p class="viet">(Bình Anson hiệu đính, dựa theo bản Anh ngữ “The Middle Length Discourses of the Buddha”, Tỳ kheo Nanamoli và Tỳ kheo Bodhi dịch, 1995).</p>
+<p class="viet">15–07–2004</p>
+<p class="viet">Prepared for SuttaCentral by Blake Walsh .</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:1.1–14.19</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
+</div></div>
+</details>
+
 ## Đối chiếu các tạng
 
 Bài kệ "Nhất Dạ Hiền Giả" (các đoạn §3, §7, §14) được chia sẻ với **ba kinh cùng nhóm** trong Trung Bộ — nhóm bốn kinh *Bhaddekaratta*, khác nhau ở người tuyên và cách triển khai:
@@ -257,7 +352,7 @@ Theo cước chú của HT. Thích Tuệ Sỹ ở bản Hán, Ban-na được đ
 
 - **Trưởng Lão Tăng Kệ:** [Thag 1.21-1.30 - Phẩm Thứ Ba](/blog/thag1-21-30-nhom-mot-pham-thu-ba/), câu kệ của Tôn giả Lomasakaṅgiya (Thag 1.27): ý muốn sống ẩn cư, rẽ cỏ mà đi.
 
-- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Tỳ khưu Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
 
 ## Tra cứu trong bài
 

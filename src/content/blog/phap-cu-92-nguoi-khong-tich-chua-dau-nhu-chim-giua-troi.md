@@ -45,6 +45,17 @@ Có một chi tiết đáng dừng lại: Tôn giả Belaṭṭhasīsa làm vi�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Lượng phúc nhi thực, vô sở tàng tích; tâm không vô tưởng, độ chúng hành địa; như không trung điểu, viễn thệ vô ngại.</em><br/>
 <strong>Nghĩa từ:</strong> 量腹 <em>lượng phúc</em> = liệu theo cái bụng (ăn vừa đủ) · 食 <em>thực</em> = ăn · 藏積 <em>tàng tích</em> = cất chứa, tích trữ · 心空 <em>tâm không</em> = tâm rỗng rang (Không) · 無想 <em>vô tưởng</em> = không nắm tướng, vô tướng · 度 <em>độ</em> = vượt qua · 行地 <em>hành địa</em> = chỗ đi lại, cảnh giới (hành xứ) · 空中鳥 <em>không trung điểu</em> = chim giữa hư không · 遠逝 <em>viễn thệ</em> = bay xa · 無礙 <em>vô ngại</em> = không vướng mắc.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 92: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Belaṭṭhasīsattheravatthu<br/>Yesaṁ sannicayo natthi,<br/>ye pariññātabhojanā;<br/>Suññato animitto ca,<br/>vimokkho yesaṁ gocaro;<br/>Ākāseva sakuntānaṁ,<br/>gati tesaṁ durannayā.</p>
+<p class="viet">Tài sản không chất chứa,<br/>Ăn uống biết liễu tri,<br/>Tự tại trong hành xứ,<br/>"Không, vô tướng, giải thoát,<br/>Như chim giữa hư không,<br/>Hướng chúng đi khó tìm".</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp92/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung một con người bằng ba nét. Nét thứ nhất: **không chất chứa** — chữ Pāḷi là <span class="pali">sannicayo natthi</span>. Chữ "chất chứa" ở đây có hai tầng. Bề mặt là của cải, vật thực, như nắm cơm khô trong câu chuyện. Nhưng tầng sâu hơn, theo Chú giải, là sự chất chứa của nghiệp — người đã dứt lậu hoặc thì không còn gom góp thiện nghiệp hay ác nghiệp để tái sanh nữa. Việc cất cơm chỉ là cái cớ nhỏ để chỉ vào cái lớn: một tâm đã thôi tích lũy.

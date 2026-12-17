@@ -47,6 +47,17 @@ Ngay lúc tâm đã lắng lại, Đức Phật tuần tự thuyết pháp cho n
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí như thâm uyên, trừng tĩnh thanh minh; tuệ nhân văn đạo, tâm tịnh hoan nhiên.</em><br/>
 <strong>Nghĩa từ:</strong> 譬如 <em>thí như</em> = ví như · 深淵 <em>thâm uyên</em> = vực/hồ sâu · 澄 <em>trừng</em> = lắng trong · 靜 <em>tĩnh</em> = yên lặng · 清明 <em>thanh minh</em> = trong trẻo sáng rõ · 慧人 <em>tuệ nhân</em> = người có trí · 聞道 <em>văn đạo</em> = nghe đạo (chánh pháp) · 心淨 <em>tâm tịnh</em> = tâm thanh tịnh · 歡然 <em>hoan nhiên</em> = an vui thư thái.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 82: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kāṇamātāvatthu<br/>Yathāpi rahado gambhīro,<br/>vippasanno anāvilo;<br/>Evaṁ dhammāni sutvāna,<br/>vippasīdanti paṇḍitā.</p>
+<p class="viet">Như hồ nước sâu thẳm,<br/>Trong sáng, không khuấy đục,<br/>Cũng vậy, nghe chánh pháp,<br/>Người trí hưởng tịnh lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp82/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một hình ảnh rồi để nó tự nói: một cái hồ <span class="pali">gambhīra</span> (sâu), <span class="pali">vippasanna</span> (trong vắt), <span class="pali">anāvila</span> (không bị khuấy đục). Hồ sâu thì không dễ dậy sóng; nước trong thì nhìn thấu tận đáy. Đức Phật lấy đúng cái hồ ấy để ví tâm bậc trí khi nghe chánh pháp: nghe xong thì <span class="pali">vippasīdati</span> — lắng trong, sáng ra, yên lại.

@@ -39,6 +39,19 @@ Các tỳ-kheo đến bạch Phật. Đức Phật quở trách nặng vị tỳ
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 311–313: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dubbacabhikkhuvatthu<br/>Kuso yathā duggahito,<br/>hatthamevānukantati;<br/>Sāmaññaṁ dupparāmaṭṭhaṁ,<br/>nirayāyupakaḍḍhati.</p>
+<p class="pali">Yaṁ kiñci sithilaṁ kammaṁ,<br/>saṅkiliṭṭhañca yaṁ vataṁ;<br/>Saṅkassaraṁ brahmacariyaṁ,<br/>na taṁ hoti mahapphalaṁ.</p>
+<p class="pali">Kayirā ce kayirāthenaṁ,<br/>daḷhamenaṁ parakkame;<br/>Sithilo hi paribbājo,<br/>bhiyyo ākirate rajaṁ.</p>
+<p class="viet">Như cỏ sa vụng nắm,<br/>Tất bị họa đứt tay.<br/>Hạnh sa môn tà vạy,<br/>Tất bị đọa địa ngục.<br/><br/>Sống phóng đãng buông lung,<br/>Theo giới cấm ô nhiễm,<br/>Sống phạm hạnh đáng nghi<br/>Sao chứng được quả lớn.<br/><br/>Cần phải làm, nên làm<br/>Làm cùng tận khả năng<br/>Xuất gia sống phóng đãng,<br/>Chỉ tăng loạn bụi đời.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp311/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ đầu dùng một hình ảnh ai làm ruộng cũng biết: cỏ kusa lá sắc, nắm sai cách thì chỉ cứa vào tay mình (<span class="pali">hatthamevānukantati</span>). Đời sa-môn cũng vậy: nắm giữ sai (<span class="pali">sāmaññaṁ dupparāmaṭṭhaṁ</span>) thì nó không đưa lên mà kéo xuống [địa ngục](/tra-cuu/dia-nguc/).

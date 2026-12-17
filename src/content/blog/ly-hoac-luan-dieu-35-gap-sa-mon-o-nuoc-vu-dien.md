@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: "Lông nhẹ ở trên cao gặp gió liền bay; đá nhỏ dưới khe gặp dòng liền chuyển. Chỉ có núi Thái Sơn không vì gió lốc mà lay động, đá tảng không vì dòng nước xiết mà dời đi. Cây mai cây lý gặp sương thì rụng lá, chỉ có tùng bách là khó héo úa vậy. Những đạo nhân ông gặp hẳn là học chưa thấu, thấy chưa rộng, nên mới chịu khuất mà lui thôi.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 35
+
+<div class="kinh"><div class="kinh-head">Điều 35 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。僕甞遊于填之國。數與沙門道人相見。以吾事難之。皆莫對而辭退。多改志而移意。子獨難改革乎。牟子曰。輕羽在高遇風則飛。細石在磎得流則轉。唯泰山不為飄風動。磐石不為疾流移。梅李遇霜而落葉。唯松栢之難凋矣。子所見道人。必學未洽見未博。故有屈退耳。以吾之頑且不可窮。況明道者乎。子不自改而欲改人。吾未聞仲尼追盜跖。湯武法桀紂者矣。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6c09-c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 35 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: "Tôi từng đi chơi nước Vu Điền, nhiều lần gặp các Sa-môn đạo nhân, lấy việc của tôi để chất vấn họ, họ đều không đối đáp được mà cáo lui. Nhiều người đổi chí dời ý, sao một mình ông khó cải cách vậy?"</p>
+<p class="viet">Mâu Tử đáp: "Lông nhẹ ở trên cao gặp gió liền bay; đá nhỏ dưới khe gặp dòng liền chuyển. Chỉ có núi Thái Sơn không vì gió lốc mà lay động, đá tảng không vì dòng nước xiết mà dời đi. Cây mai cây lý gặp sương thì rụng lá, chỉ có tùng bách là khó héo úa vậy. Những đạo nhân ông gặp hẳn là học chưa thấu, thấy chưa rộng, nên mới chịu khuất mà lui thôi. Với cái ngu muội của tôi còn không thể bẻ bẻ được, huống chi là người sáng đạo? Ông không tự sửa mình mà muốn sửa người; tôi chưa từng nghe Trọng Ni đuổi theo Đạo Chích, Thang Vũ bắt chước Kiệt Trụ bao giờ."</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi từng ở nước Vu Điền gặp sa môn tranh luận mà họ không trả lời được. Mâu Tử đáp vật nhẹ gặp gió thì bay, vật nặng thì không; người hiểu đạo sâu không vội tranh cãi với kẻ chỉ muốn bắt bẻ.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

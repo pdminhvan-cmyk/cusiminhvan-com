@@ -47,6 +47,17 @@ Chuyện xảy ra ở [Kỳ Viên](/tra-cuu/ky-vien/). Trưởng lão ni Uttarā
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý vô thường của thân, nhưng theo lối tả cảnh già suy (già thì sắc tàn, bệnh thì hết tươi nhuận, da nhão thịt teo, cái chết gần kề) hơn là theo sát từng chữ Pāḷi. Hai cụm riêng của câu Pāḷi — <em>roganīḷaṁ</em> "ổ tật bệnh" và <em>pūtisandeho</em> "khối bất tịnh/thối tha" — không có mặt nguyên chữ trong câu Hán, nên đây là câu đối ứng về nghĩa, không phải dịch sát.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 148: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Uttarātherīvatthu<br/>Parijiṇṇamidaṁ rūpaṁ,<br/>roganīḷaṁ pabhaṅguraṁ;<br/>Bhijjati pūtisandeho,<br/>maraṇantañhi jīvitaṁ.</p>
+<p class="viet">Sắc này bị suy già,<br/>Ổ tật bệnh, mỏng manh,<br/>Nhóm bất tịnh, đổ vỡ,<br/>Chết chấm dứt mạng sống.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp148/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt tên cho thân bằng những chữ không hề nhẹ. Trong tiếng Pāḷi, thân được gọi là <span class="pali">parijiṇṇa</span> — đã **già cỗi, hao mòn đến cùng**; là <span class="pali">roganīḷa</span> — một **cái ổ của bệnh tật**, nơi bệnh làm tổ; và <span class="pali">pabhaṅgura</span> — thứ **giòn, dễ vỡ**, chỉ chờ dịp là rã. Đây không phải lời bi quan, mà là cách gọi đúng tên sự thật: cái mà ta chăm chút, nương tựa và nhận làm "tôi", tự bản chất vốn mong manh.

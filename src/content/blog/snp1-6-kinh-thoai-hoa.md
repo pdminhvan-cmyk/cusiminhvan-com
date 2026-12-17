@@ -66,6 +66,113 @@ Trích văn xuôi mở đầu, câu hỏi đầu tiên, rồi các câu trả l�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.6 - Kinh Thoái Hóa: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">6. PARĀBHAVASUTTAṂ</p>
+<p class="viet">6. KINH THOÁI HÓA</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā savatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Khi ấy, lúc đêm đã khuya, một vị Thiên nhân nọ với màu sắc vượt trội đã làm cho toàn bộ Jetavana rực sáng rồi đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi đứng ở một bên. Đứng ở một bên, vị Thiên nhân ấy đã bạch với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="pali">91. Parābhavantaṃ purisaṃ mayaṃ pucchāma gotamaṃ,<br/>bhagavantaṃ puṭṭhumāgamma kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">91. Chúng tôi đi đến để hỏi đức Thế Tôn, chúng tôi hỏi Gotama về hạng người thoái hóa: Tiền đề của hạng người thoái hóa là gì?</p>
+<p class="pali">92. Suvijāno bhavaṃ hoti suvijāno parābhavo,<br/>dhammakāmo bhavaṃ hoti dhammadessī parābhavo.</p>
+<p class="viet">92. Thật dễ nhận biết (thế nào) là người tiến hóa, thật dễ nhận biết (thế nào) là người thoái hóa. Người có sự mong muốn Giáo Pháp là người tiến hóa, người có sự ghét bỏ Giáo Pháp là người thoái hóa.</p>
+<p class="pali">93. Iti hetaṃ vijānāma paṭhamo so parābhavo,<br/>dutiyaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">93. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ nhất. Xin đức Thế Tôn hãy nói về tiền đề thứ nhì của hạng người thoái hóa là gì?</p>
+<p class="pali">94. Asantassa piyā honti sante na kurute piyaṃ,<br/>asataṃ dhammaṃ roceti taṃ parābhavato mukhaṃ.</p>
+<p class="viet">94. Người này yêu mến những kẻ không tốt, không tỏ sự yêu mến những bậc tốt lành, thích thú pháp của những kẻ không tốt, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">95. Iti hetaṃ vijānāma dutiyo so parābhavo,<br/>tatiyaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">95. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ nhì. Xin đức Thế Tôn hãy nói về tiền đề thứ ba của hạng người thoái hóa là gì?</p>
+<p class="pali">96. Niddāsīlī sabhāsīlī anuṭṭhātā ca yo naro,<br/>alaso kodhapaññāṇo taṃ parābhavato mukhaṃ.</p>
+<p class="viet">96. "Người có bản tánh ưa ngủ, có bản tánh ưa tụ hội, không năng động, lười biếng, có biểu hiện giận dữ, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">97. Iti hetaṃ vijānāma tatiyo so parābhavo,<br/>catutthaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">97. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ ba. Xin đức Thế Tôn hãy nói về tiền đề thứ tư của hạng người thoái hóa là gì?</p>
+<p class="pali">98. Yo mātaraṃ vā pitaraṃ vā jiṇṇakaṃ gatayobbanaṃ,<br/>pahū santo na bharati taṃ parābhavato mukhaṃ.</p>
+<p class="viet">98. Người trong khi có khả năng mà không phụng dưỡng mẹ hoặc cha già nua, đã qua thời tuổi trẻ, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">99. Iti hetaṃ vijānāma catuttho so parābhavo,<br/>pañcamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">99. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ tư. Xin đức Thế Tôn hãy nói về tiền đề thứ năm của hạng người thoái hóa là gì?</p>
+<p class="pali">100. Yo brāhmaṇaṃ vā samaṇaṃ vā aññaṃ vāpi vaṇibbakaṃ,<br/>musāvādena vañceti taṃ parābhavato mukhaṃ.</p>
+<p class="viet">100. Người lừa gạt vị Bà-la-môn hoặc vị Sa-môn, hoặc luôn cả người nghèo khổ bằng lời dối trá, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">101. Iti hetaṃ vijānāma pañcamo so parābhavo,<br/>chaṭṭhamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">101. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ năm. Xin đức Thế Tôn hãy nói về tiền đề thứ sáu của hạng người thoái hóa là gì?</p>
+<p class="pali">102. Pahūtavitto puriso sahirañño sabhojano,<br/>eko bhuñjati sādūni taṃ parābhavato mukhaṃ.</p>
+<p class="viet">102. Người có nhiều của cải, có vàng, có thức ăn, mà thọ dụng các vật ngon ngọt một mình, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">103. Iti hetaṃ vijānāma chaṭaṭṭhamo so parābhavo,<br/>sattamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">103. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ sáu. Xin đức Thế Tôn hãy nói về tiền đề thứ bảy của hạng người thoái hóa là gì?</p>
+<p class="pali">104. Jātitthaddho dhanatthaddho gottatthaddho ca yo naro,<br/>saññātiṃ atimaññeti taṃ parābhavato mukhaṃ.</p>
+<p class="viet">104. Người kiêu hãnh về chủng tộc, kiêu hãnh về tài sản, kiêu hãnh về dòng họ rồi khinh khi thân quyến của mình, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">105. Iti hetaṃ vijānāma sattamo so parābhavo,<br/>aṭṭhamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">105. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ bảy. Xin đức Thế Tôn hãy nói về tiền đề thứ tám của hạng người thoái hóa là gì?</p>
+<p class="pali">106. Itthidhutto surādhutto akkhadhutto ca yo naro,<br/>laddhaṃ laddhaṃ vināseti taṃ parābhavato mukhaṃ.</p>
+<p class="viet">106. Người đắm say đàn bà, đắm say rượu chè, đắm say cờ bạc, tiêu phí mọi thứ thu nhập, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">107. Iti hetaṃ vijānāma aṭṭhamo so parābhavo,<br/>navamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">107. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ tám. Xin đức Thế Tôn hãy nói về tiền đề thứ chín của hạng người thoái hóa là gì?</p>
+<p class="pali">108. Sehi dārehasantuṭṭho vesiyāsu padissati,<br/>dissati paradāresu taṃ parābhavato mukhaṃ.</p>
+<p class="viet">Không vui thích với những người vợ của mình, xuất hiện nơi những gái điếm, được thấy ở những người vợ kẻ khác, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">109. Iti hetaṃ vijānāma navamo so parābhavo,<br/>dasamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">109. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ chín. Xin đức Thế Tôn hãy nói về tiền đề thứ mười của hạng người thoái hóa là gì?</p>
+<p class="pali">110. Atītayobbano poso āneti timbarutthaniṃ,<br/>tassā issā na supati taṃ parābhavato mukhaṃ.</p>
+<p class="viet">110. Người nam đã qua thời tuổi trẻ cưới về cô gái có ngực như trái cây timbaru. Gã không ngủ được do ghen tỵ với nàng, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">111. Iti hetaṃ vijānāma dasamo so parābhavo,<br/>ekādasamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">111. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), kẻ thoái hóa ấy là hạng thứ mười. Xin đức Thế Tôn hãy nói về tiền đề thứ mười một của hạng người thoái hóa là gì?</p>
+<p class="pali">112. Itthisoṇḍiṃ vikiraṇiṃ purisaṃ vāpi tādisaṃ,<br/>issariyasmiṃ ṭhāpeti taṃ parābhavato mukhaṃ.</p>
+<p class="viet">112. Kẻ thiết lập nữ nhân tham đắm, hoang phí, hoặc ngay cả nam nhân có cùng cá tánh vào vị thế uy quyền, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">113. Iti hetaṃ vijānāma ekādasamo so parābhavo,<br/>dvādasamaṃ bhagavā brūhi kiṃ parābhavato mukhaṃ.</p>
+<p class="viet">113. Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), kẻ thoái hóa ấy là hạng thứ mười một. Xin đức Thế Tôn hãy nói về tiền đề thứ mười hai của hạng người thoái hóa là gì?</p>
+<p class="pali">114. Appabhogo mahātaṇho khattiye jāyate kule,<br/>sodha rajjaṃ patthayati taṃ parābhavato mukhaṃ.</p>
+<p class="viet">114. Sanh ra ở gia tộc Sát-đế-lỵ, có ít của cải, có tham vọng lớn, kẻ ấy ước muốn quyền cai trị ở nơi này, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="pali">115. Ete parābhave loke paṇḍito samavekkhiya,<br/>ariyo dassanasampanno sa lokaṃ bhajate sivanti.</p>
+<p class="viet">115. Bậc sáng trí, sau khi xem xét kỹ lưỡng các hạng người thoái hóa này ở thế gian, bậc thánh thiện ấy, đầy đủ nhận thức, thân cận với thế giới hạnh phúc (cõi trời).</p>
+<p class="pali">Parābhavasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Thoái Hóa.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.6) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.6 Parābhavasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="pali">“Parābhavantaṁ purisaṁ, mayaṁ pucchāma gotama; Bhavantaṁ puṭṭhumāgamma, kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Suvijāno bhavaṁ hoti, suvijāno parābhavo; Dhammakāmo bhavaṁ hoti, dhammadessī parābhavo”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, paṭhamo so parābhavo; Dutiyaṁ bhagavā brūhi, kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Asantassa piyā honti, sante na kurute piyaṁ; Asataṁ dhammaṁ roceti, taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, dutiyo so parābhavo; Tatiyaṁ bhagavā brūhi, kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Niddāsīlī sabhāsīlī, anuṭṭhātā ca yo naro; Alaso kodhapaññāṇo, taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, tatiyo so parābhavo; Catutthaṁ bhagavā brūhi, kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Yo mātaraṁ pitaraṁ vā, jiṇṇakaṁ gatayobbanaṁ; Pahu santo na bharati, taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, catuttho so parābhavo; Pañcamaṁ bhagavā brūhi, kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Yo brāhmaṇaṁ samaṇaṁ vā, Aññaṁ vāpi vanibbakaṁ; Musāvādena vañceti, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Pañcamo so parābhavo; Chaṭṭhamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Pahūtavitto puriso, Sahirañño sabhojano; Eko bhuñjati sādūni, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Chaṭṭhamo so parābhavo; Sattamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Jātitthaddho dhanatthaddho, Gottatthaddho ca yo naro; Saññātiṁ atimaññeti, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Sattamo so parābhavo; Aṭṭhamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Itthidhutto surādhutto, Akkhadhutto ca yo naro; Laddhaṁ laddhaṁ vināseti, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Aṭṭhamo so parābhavo; Navamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Sehi dārehi asantuṭṭho, Vesiyāsu padussati; Dussati paradāresu, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Navamo so parābhavo; Dasamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Atītayobbano poso, Āneti timbarutthaniṁ; Tassā issā na supati, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Dasamo so parābhavo; Ekādasamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Itthiṁ soṇḍiṁ vikiraṇiṁ, Purisaṁ vāpi tādisaṁ; Issariyasmiṁ ṭhapeti, Taṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Iti hetaṁ vijānāma, Ekādasamo so parābhavo; Dvādasamaṁ bhagavā brūhi, Kiṁ parābhavato mukhaṁ”.</p>
+<p class="pali">“Appabhogo mahātaṇho, Khattiye jāyate kule; So ca rajjaṁ patthayati, Taṁ parābhavato mukhaṁ.</p>
+<p class="pali">Ete parābhave loke, Paṇḍito samavekkhiya; Ariyo dassanasampanno, Sa lokaṁ bhajate sivan”ti. Parābhavasuttaṁ chaṭṭhaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.6/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.6</a></span>
+</div></div>
+</details>
+
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+Phần nguyên văn ở đầu bài lược bớt các kệ hỏi; khối toàn văn ở trên đủ 26 kệ (91–115). Dưới đây dẫn giải các kệ hỏi trước đây chưa trích.
+
+**Kệ 93, 95, 97, 99, 101, 103: lời hỏi lặp lại của vị thiên nhân.** Sau mỗi câu trả lời của Đức Phật, vị thiên nhân xác nhận: "Chúng tôi nhận biết điều này y như vậy (theo lời Ngài dạy), người thoái hóa ấy là hạng thứ nhất", rồi thỉnh hỏi "tiền đề thứ nhì". Công thức này đánh dấu ranh giới giữa các hạng người thoái hóa, từ hạng thứ nhất đến hạng thứ sáu. Nhờ đó, mười hai nguyên nhân thoái hóa được kể theo đúng thứ tự hỏi và đáp.
+
+**Kệ 105, 107, 109, 111, 113: từ hạng thứ bảy đến hạng thứ mười một.** Cùng công thức ấy tiếp tục với "hạng thứ bảy", "thứ tám", "thứ chín"; đến kệ 111 và 113 bản Việt đổi thành "kẻ thoái hóa ấy là hạng thứ mười", "hạng thứ mười một". Mỗi lời hỏi mở đường cho một nguyên nhân kế tiếp, cho đến nguyên nhân thứ mười hai ở kệ 114. Kệ 115 khép lại: bậc trí quán xét các nguyên nhân thoái hóa ấy sẽ đạt đến thế giới an lành.
+
 ## Đọc từng đoạn
 
 **Thước đo đầu tiên (kệ 92).** "Thật dễ nhận biết (thế nào) là người tiến hóa, thật dễ nhận biết (thế nào) là người thoái hóa." Gốc của mọi điều phía sau nằm ở thái độ với Giáo Pháp: mong muốn hay ghét bỏ.

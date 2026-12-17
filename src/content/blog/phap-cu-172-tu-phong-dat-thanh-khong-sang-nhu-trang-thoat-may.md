@@ -50,6 +50,17 @@ Nghe vậy, vài vị cho là ông nói một đàng làm một nẻo, bèn thu�
 
 <p class="kinh-note">Bản Hán 法句經 không đặt kệ này trong phẩm Thế Tục 世俗品 (vốn tương ứng Lokavagga) mà trong phẩm <strong>Phóng Dật</strong> 放逸品, và tách ý "trước phóng dật — sau tự chế — chiếu sáng thế gian" (câu trên) với hình ảnh "như trăng mây tan" ở câu kề bên: <em>人前為惡，後止不犯，是炤世間，<strong>如月雲消</strong></em> ("người trước làm ác, sau dừng không phạm, ấy chiếu sáng thế gian, như trăng mây tan" — SC Verse 186, đối ứng Dhp 173). Hai câu Hán này cùng diễn một cụm kệ Pāḷi về sự hồi đầu.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 172: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sammajjanattheravatthu<br/>Yo ca pubbe pamajjitvā,<br/>pacchā so nappamajjati;<br/>Somaṁ lokaṁ pabhāseti,<br/>abbhā muttova candimā.</p>
+<p class="viet">Ai sống trước buông lung,<br/>Sau sống không phóng dật,<br/>Chói sáng rực đời này,<br/>Như trăng thoát mây che.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp172/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ một đường cong, không phải một điểm. Nó không khen người "vốn đã tốt"; nó nói về người <span class="pali">pubbe pamajjitvā</span> — *trước kia từng buông lung* — mà <span class="pali">pacchā nappamajjati</span> — *về sau không còn phóng dật nữa*. Cái quý nằm ở khúc quay. Quá khứ lỡ dở không khóa chặt một đời; điều quyết định là từ hôm nay người ấy có còn để tâm trôi tuột hay không.

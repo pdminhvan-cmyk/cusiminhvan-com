@@ -45,6 +45,17 @@ Về tinh xá, các Sa-di kể lại và nói mình không giận. Các Tỳ-khe
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tị tranh bất tranh, phạm nhi bất uấn, ác lai thiện đãi, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 避爭 <em>tị tranh</em> = tránh chỗ tranh giành · 不爭 <em>bất tranh</em> = không tranh · 犯 <em>phạm</em> = bị xúc phạm · 不慍 <em>bất uấn</em> = không giận · 惡來 <em>ác lai</em> = điều ác đến · 善待 <em>thiện đãi</em> = đối lại bằng điều lành · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 406: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāmaṇerānaṁvatthu<br/>Aviruddhaṁ viruddhesu,<br/>attadaṇḍesu nibbutaṁ;<br/>Sādānesu anādānaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Thân thiện giữa thù địch<br/>Ôn hòa giữa hung hăng.<br/>Không nhiễm, giữa nhiễm trước,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp406/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng ba cặp đối lập: không chống giữa những người chống đối (<span class="pali">aviruddhaṁ viruddhesu</span>), an tịnh giữa những kẻ cầm gậy (<span class="pali">attadaṇḍesu nibbutaṁ</span>), không chấp thủ giữa những người chấp thủ (<span class="pali">sādānesu anādānaṁ</span>). Người được gọi là Bà-la-môn không sống ở một nơi yên ổn khác; họ sống ngay giữa những người ấy.

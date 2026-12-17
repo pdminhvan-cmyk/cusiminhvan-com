@@ -47,6 +47,17 @@ Chính từ chỗ "cũng như ta" đó, Ngài đọc lên bài kệ: mọi loài
 
 <p class="kinh-note">Bản Hán 法句經 gộp cặp kệ Pāḷi về gậy gộc (Dhp 129–130) thành một câu: vế đầu <em>"hết thảy đều sợ chết, không ai không sợ đòn đau"</em> ứng với Dhp 129, còn hai vế sau <em>"lấy mình làm ví dụ, chớ giết chớ ra tay đánh"</em> là điệp khúc chung cho cả hai kệ. Ý của Dhp 130 — "mọi loài đều quý mạng sống" (<span class="pali">sabbesaṁ jīvitaṁ piyaṁ</span>) — được bản Hán diễn gọn trong mạch "sợ chết" ấy.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 130: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Chabbaggiyavatthu<br/>Sabbe tasanti daṇḍassa,<br/>sabbesaṁ jīvitaṁ piyaṁ;<br/>Attānaṁ upamaṁ katvā,<br/>na haneyya na ghātaye.</p>
+<p class="viet">Mọi người sợ hình phạt,<br/>Mọi người ưa sống còn.<br/>Lấy mình làm ví dụ,<br/>Không giết, không bảo giết.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp130/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai kệ 129 và 130 đi liền nhau như hai mặt của một tấm gương. Kệ trước soi vào nỗi **sợ**: mọi loài đều run trước gậy, đều khiếp trước cái chết. Kệ này soi vào lòng **yêu**: <span class="pali">sabbesaṁ jīvitaṁ piyaṁ</span> — với bất cứ ai, mạng sống của mình đều đáng quý. Hai cách nói, một sự thật: không một chúng sinh nào muốn bị hại.

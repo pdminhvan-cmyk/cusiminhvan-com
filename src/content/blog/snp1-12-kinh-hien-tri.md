@@ -63,6 +63,79 @@ Kinh toàn bằng kệ (209-223), không có văn xuôi dẫn truyện. Chủ đ
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.12 - Kinh Hiền Trí: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">12. MUNISUTTAṂ</p>
+<p class="viet">12. KINH HIỀN TRÍ</p>
+<p class="pali">209. Santhavāto bhayaṃ jātaṃ niketā jāyate rajo,<br/>aniketamasanthavaṃ etaṃ ve munidassanaṃ.</p>
+<p class="viet">209. Sợ hãi sanh ra từ sự thân thiết, bụi bặm sanh ra từ nhà ở. Không nhà ở, không thân thiết, quả thật điều ấy là quan điểm của bậc hiền trí.</p>
+<p class="pali">210. Yo jātamucchijja na ropayeyya<br/>jāyantamassa nānuppavecche,<br/>tamāhu ekaṃ muninaṃ carantaṃ<br/>addakkhi so santipadaṃ mahesi.</p>
+<p class="viet">210. Người nào, sau khi cắt đứt (ô nhiễm) đã được sanh ra, không nên vun trồng (ô nhiễm) đang được sanh ra, không nên tham gia cùng với nó (ô nhiễm). Người ta đã nói bậc hiền trí ấy đang du hành một mình. Bậc đại ẩn sĩ ấy đã nhìn thấy vị thế an tịnh.</p>
+<p class="pali">211. Saṅkhāya vatthūni pahāya bījaṃ<br/>sinehamassa nānuppavecche,<br/>sa ve muni jātikhayantadassī<br/>takkaṃ pahāya na upeti saṃkhaṃ.</p>
+<p class="viet">211. Sau khi đã xem xét các nền tảng, sau khi đã dứt bỏ hạt giống yêu thương, không nên tham gia cùng với nó. Quả thật, với việc nhìn thấy sự chấm dứt của việc sanh ra và hoại diệt, bậc hiền trí ấy dứt bỏ các suy tầm (bất thiện) và không còn đi đến sự định đặt (khái niệm).</p>
+<p class="pali">212. Aññāya sabbāni nivesanāni<br/>anikāmayaṃ aññatarampi tesaṃ,<br/>sa ve muni vītagedho agiddho<br/>nāyūhatī pāragato hi hoti.</p>
+<p class="viet">212. Sau khi hiểu biết về tất cả các nơi trú ngụ (các cảnh giới tái sanh), không còn dục vọng với bất cứ nơi trú ngụ nào trong số chúng. Quả thật, bậc hiền trí ấy, đã xa lìa sự thèm khát, không bị thèm khát, không còn tích lũy (nghiệp) bởi vì đã đi đến bờ kia.</p>
+<p class="pali">213. Sabbābhibhuṃ sabbaviduṃ sumedhaṃ<br/>sabbesu dhammesu anūpalittaṃ,<br/>sabbañjahaṃ taṇhakkhaye vimuttaṃ<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">213. Là vị khuất phục tất cả, biết rõ tất cả, có trí tuệ, không bị nhiễm ô trong tất cả các pháp, từ bỏ tất cả, được giải thoát trong sự diệt tận về tham ái, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">214. Paññābalaṃ sīlavatūpapannaṃ<br/>samāhitaṃ jhānarataṃ satīmaṃ,<br/>saṅgāpamuttaṃ akhilaṃ anāsavaṃ<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">214. Là vị có tuệ lực, đã thành tựu về giới và phận sự, được định tĩnh, thích thú việc tham thiền, có niệm, đã thoát khỏi sự quyến luyến, không chướng ngại, không còn lậu hoặc, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">215. Ekaṃ carantaṃ muniṃ appamattaṃ<br/>nindāpasaṃsāsu avedhamānaṃ,<br/>sīhaṃva saddesu asantasantaṃ<br/>vātaṃva jālamhi asajjamānaṃ,<br/>padumaṃ va toyena alippamānaṃ<br/>netāramaññesamanaññaneyyaṃ<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">215. Vị hiền trí, du hành một mình, không xao lãng, không rung động ở các lời khen ngợi hay chê bai, tựa như loài sư tử không kinh sợ ở các tiếng động, tựa như làn gió không bị dính mắc ở tấm lưới, tựa như đóa hoa sen không nhiễm bẩn bởi nước, người dẫn dắt những kẻ khác, không bị dẫn dắt bởi kẻ khác, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">216. Yo gāhaṇe thambhorivābhijāyatī<br/>yasmiṃ pare vācāpariyantaṃ vadanti,<br/>taṃ vītarāgaṃ susamāhitindriyaṃ<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">216. Vị nào hành xử tựa như cây cột trụ ở bãi tắm, khi những kẻ khác nói lời nói quá mức, vị ấy đã xa lìa luyến ái, có giác quan khéo được định tĩnh, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">217. Yo ve ṭhitatto tasaraṃva ujjuṃ<br/>jigucchati kammehi pāpakehi,<br/>vīmaṃsamāno visamaṃ samañca<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">217. Thật vậy, vị nào với tánh kiên định, ngay thẳng tựa như con thoi, nhờm gớm đối với các nghiệp ác, cân nhắc việc không đúng đắn và việc đúng đắn, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">218. Yo saññatatto na karoti pāpaṃ<br/>daharo ca majjhimo ca munī yatatto,<br/>arosaneyyo so na roseti kañci<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">218. Vị có bản thân đã tự chế ngự không làm việc ác, còn trẻ hoặc trung niên, vị hiền trí có bản thân đã được chế ngự. Không nổi giận, vị ấy không làm bất cứ ai nổi giận, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">219. Yadaggato majjhato sesato vā<br/>piṇḍaṃ labhetha paradattūpajīvi,<br/>nālaṃ thutuṃ nopi nipaccavādī<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">219. Vị có mạng sống nhờ vào sự bố thí của những người khác nên thọ nhận đồ ăn khất thực dầu là từ phần bên trên, hay từ phần ở giữa, hoặc từ phần còn thừa lại, không đáng để ca ngợi cũng không có lời nói miệt thị, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">220. Muniṃ carantaṃ virataṃ methunasmā<br/>yo yobbane na upanibajjhate kvaci,<br/>madappamādā virataṃ vippamuttaṃ<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">220. Bậc hiền trí du hành, lánh xa việc đôi lứa, vào thời tuổi trẻ, không nên gắn bó với bất cứ nơi đâu, đã lánh xa sự say sưa và xao lãng, đã được giải thoát, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">221. Aññāya lokaṃ paramatthadassiṃ<br/>oghaṃ samuddaṃ atitariya tādiṃ,<br/>taṃ chinnaganthaṃ asitaṃ anāsavaṃ<br/>taṃ vāpi dhīrā muniṃ vedayanti.</p>
+<p class="viet">221. Sau khi đã hiểu biết thế gian, có sự nhìn thấy chân lý tuyệt đối, sau khi đã vượt qua dòng nước lũ và biển cả, là bậc tự tại, vị ấy đã cắt đứt sự trói buộc, không còn lệ thuộc, không còn lậu hoặc, chính vị ấy, các bậc sáng trí nhận biết là bậc hiền trí.</p>
+<p class="pali">222. Asamā cubho dūravihāravuttino<br/>gihī dāraposī amamo ca subbato,<br/>parapāṇarodhāya gihī asaññato<br/>niccaṃ munī rakkhati pāṇino yato.</p>
+<p class="viet">222. Và cả hai không tương tự nhau, với chỗ trú ngụ và cách sinh sống khác xa nhau. Kẻ tại gia nuôi vợ, còn vị vô sở hữu có sự hành trì tốt đẹp. Kẻ tại gia không tự chế ngự ở việc chận đứng sanh mạng của kẻ khác, còn vị hiền trí, đã được chế ngự, thường xuyên bảo vệ các sanh mạng.</p>
+<p class="pali">223. Sikhī yathā nīlagīvo vihaṅgamo<br/>haṃsassa nopeti javaṃ kudācanaṃ,<br/>evaṃ gihī nānukaroti bhikkhuno<br/>munino vicittassa vanamhi jhāyatoti.</p>
+<p class="viet">Rắn, và vị Dhaniya nữa, sừng (tê giác), và vị Kasī như thế ấy, vị Cunda, và sự thoái hóa nữa, người hạ tiện, sự tu tập tâm từ ái, (Dạ-xoa) Sātāgira, Āḷavaka, chiến thắng, và vị hiền trí như thế ấy, mười hai bài kinh này được gọi là Phẩm Rắn.</p>
+<p class="pali">Munisuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Hiền Trí.</p>
+<p class="pali">Uragavaggo paṭhamo.</p>
+<p class="viet">Phẩm Rắn là thứ nhất.</p>
+<p class="pali">TASSUDDĀNAṂ<br/>Urago dhaniyo ceva visāṇañca tathā kasī, cundo parābhavo ceva vasalo mettabhāvanā. Sātāgiro āḷavako vijayo ca tathā muni, dvādasetāni suttāni uragavaggoti vuccati.</p>
+<p class="viet">TÓM LƯỢC PHẨM NÀY Rắn, và vị Dhaniya nữa, sừng (tê giác), và vị Kasī như thế ấy, vị Cunda, và sự thoái hóa nữa, người hạ tiện, sự tu tập tâm từ ái, (Dạ-xoa) Sātāgira, Āḷavaka, chiến thắng, và vị hiền trí như thế ấy, mười hai bài kinh này được gọi là Phẩm Rắn.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Đầu Trang&gt;&lt;Mục Lục&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#12" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.12) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.12 Munisutta</p>
+<p class="pali">Santhavāto bhayaṁ jātaṁ, niketā jāyate rajo; Aniketamasanthavaṁ, etaṁ ve munidassanaṁ.</p>
+<p class="pali">Yo jātamucchijja na ropayeyya, Jāyantamassa nānuppavecche; Tamāhu ekaṁ muninaṁ carantaṁ, Addakkhi so santipadaṁ mahesi.</p>
+<p class="pali">Saṅkhāya vatthūni pamāya bījaṁ, Sinehamassa nānuppavecche; Sa ve munī jātikhayantadassī, Takkaṁ pahāya na upeti saṅkhaṁ.</p>
+<p class="pali">Aññāya sabbāni nivesanāni, Anikāmayaṁ aññatarampi tesaṁ; Sa ve munī vītagedho agiddho, Nāyūhatī pāragato hi hoti.</p>
+<p class="pali">Sabbābhibhuṁ sabbaviduṁ sumedhaṁ, Sabbesu dhammesu anūpalittaṁ; Sabbañjahaṁ taṇhakkhaye vimuttaṁ, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Paññābalaṁ sīlavatūpapannaṁ, Samāhitaṁ jhānarataṁ satīmaṁ; Saṅgā pamuttaṁ akhilaṁ anāsavaṁ, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Ekaṁ carantaṁ munimappamattaṁ, Nindāpasaṁsāsu avedhamānaṁ; Sīhaṁva saddesu asantasantaṁ, Vātaṁva jālamhi asajjamānaṁ; Padmaṁva toyena alippamānaṁ, Netāramaññesamanaññaneyyaṁ; Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Yo ogahaṇe thambhorivābhijāyati, Yasmiṁ pare vācāpariyantaṁ vadanti; Taṁ vītarāgaṁ susamāhitindriyaṁ, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Yo ve ṭhitatto tasaraṁva ujju, Jigucchati kammehi pāpakehi; Vīmaṁsamāno visamaṁ samañca, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Yo saññatatto na karoti pāpaṁ, Daharo majjhimo ca muni yatatto; Arosaneyyo na so roseti kañci, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Yadaggato majjhato sesato vā, Piṇḍaṁ labhetha paradattūpajīvī; Nālaṁ thutuṁ nopi nipaccavādī, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Muniṁ carantaṁ virataṁ methunasmā, Yo yobbane nopanibajjhate kvaci; Madappamādā virataṁ vippamuttaṁ, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Aññāya lokaṁ paramatthadassiṁ, Oghaṁ samuddaṁ atitariya tādiṁ; Taṁ chinnaganthaṁ asitaṁ anāsavaṁ, Taṁ vāpi dhīrā muni vedayanti.</p>
+<p class="pali">Asamā ubho dūravihāravuttino, Gihī dāraposī amamo ca subbato; Parapāṇarodhāya gihī asaññato, Niccaṁ munī rakkhati pāṇine yato.</p>
+<p class="pali">Sikhī yathā nīlagīvo vihaṅgamo, Haṁsassa nopeti javaṁ kudācanaṁ; Evaṁ gihī nānukaroti bhikkhuno, Munino vivittassa vanamhi jhāyatoti. Munisuttaṁ dvādasamaṁ. Uragavaggo paṭhamo.</p>
+<p class="pali">Tassuddānaṁ Urago dhaniyo ceva, visāṇañca tathā kasi; Cundo parābhavo ceva, vasalo mettabhāvanā.</p>
+<p class="pali">Sātāgiro āḷavako, Vijayo ca tathā muni; Dvādasetāni suttāni, Uragavaggoti vuccatīti.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.12/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.12</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Không nhà, không thân (kệ 209-212).** Từ "Sợ hãi sanh ra từ sự thân thiết", bậc hiền trí không vun trồng ô nhiễm, "đang du hành một mình", và "không còn tích lũy (nghiệp) bởi vì đã đi đến bờ kia."

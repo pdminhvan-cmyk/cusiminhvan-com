@@ -45,6 +45,18 @@ Nhiều người nghe xong chứng các quả thánh. Ma vương biết Đức P
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ly dục diệt ái tích, xuất võng vô sở tệ. Tận đạo trừ ngục phược, nhất thiết thử bỉ giải, dĩ đắc độ biên hành, thị vi đại trí sĩ.</em><br/>
 <strong>Nghĩa từ:</strong> 離欲 <em>ly dục</em> = lìa dục · 愛迹 <em>ái tích</em> = dấu vết của ái · 出網 <em>xuất võng</em> = ra khỏi lưới · 獄縛 <em>ngục phược</em> = trói buộc như ngục · 此彼 <em>thử bỉ</em> = bờ này bờ kia · 邊行 <em>biên hành</em> = hành ở bờ mé · 大智士 <em>đại trí sĩ</em> = bậc đại trí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 351–352: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Māravatthu<br/>Niṭṭhaṅgato asantāsī,<br/>vītataṇho anaṅgaṇo;<br/>Acchindi bhavasallāni,<br/>antimoyaṁ samussayo.</p>
+<p class="pali">Vītataṇho anādāno,<br/>Niruttipadakovido;<br/>Akkharānaṁ sannipātaṁ,<br/>Jaññā pubbāparāni ca;<br/>Sa ve “antimasārīro,<br/>Mahāpañño mahāpuriso”ti vuccati.</p>
+<p class="viet">Ai tới đích không sợ,<br/>Ly ái, không nhiễm ô<br/>Nhổ mũi tên sanh tử,<br/>Thân này thân cuối cùng.<br/><br/>Ái lìa, không chấp thủ<br/>Cú pháp khéo biện tài<br/>Thấu suốt từ vô ngại,<br/>Hiểu thứ lớp trước sau.<br/>Thân này thân cuối cùng<br/>Vị như vậy được gọi,<br/>Bậc Đại trí, đại nhân.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp351/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài đầu kể bốn nét của người đã tới đích (<span class="pali">niṭṭhaṅgato</span>): không sợ hãi (<span class="pali">asantāsī</span>), lìa ái, không vết nhơ, đã nhổ những mũi tên dẫn tới đời sau (<span class="pali">acchindi bhavasallāni</span>). Câu kết rất bình thản: thân này là thân cuối (<span class="pali">antimoyaṃ samussayo</span>).

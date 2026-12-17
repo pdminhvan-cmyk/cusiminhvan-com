@@ -43,6 +43,17 @@ Vào đầu hôm, trời Đế Thích ([Sakka](/tra-cuu/sakka/)) cùng chư thi�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bị phục tệ ác, cung thừa pháp hành, nhàn cư tư duy, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 被服 <em>bị phục</em> = mặc áo · 弊惡 <em>tệ ác</em> = rách xấu · 躬承 <em>cung thừa</em> = tự thân vâng làm · 法行 <em>pháp hành</em> = hạnh đúng pháp · 閑居 <em>nhàn cư</em> = ở chỗ vắng · 思惟 <em>tư duy</em> = thiền tư · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 395: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kisāgotamīvatthu<br/>Paṁsukūladharaṁ jantuṁ,<br/>kisaṁ dhamanisanthataṁ;<br/>Ekaṁ vanasmiṁ jhāyantaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Người mặc áo đống rác,<br/>Gầy ốm, lộ mạch gân,<br/>Độc thân thiền trong rừng.<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp395/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung một người tu bằng ba nét: mặc y may từ vải lượm ở đống rác (<span class="pali">paṁsukūladharaṁ</span>), thân gầy lộ gân (<span class="pali">kisaṁ dhamanisanthataṁ</span>), một mình thiền trong rừng (<span class="pali">ekaṁ vanasmiṁ jhāyantaṁ</span>). Không có gì ở đây gây ấn tượng theo nghĩa thông thường.

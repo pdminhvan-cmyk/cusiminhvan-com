@@ -39,6 +39,17 @@ Tôn giả có thói quen nói với cư sĩ lẫn Sa-môn bằng những lời 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 408: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pilindavacchattheravatthu<br/>Akakkasaṁ viññāpaniṁ,<br/>giraṁ saccamudīraye;<br/>Yāya nābhisaje kañci,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Nói lên lời ôn hòa,<br/>Lợi ích và chân thật,<br/>Không mất lòng một ai,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp408/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nêu ba phẩm chất của lời nói: không thô (<span class="pali">akakkasaṁ</span>), có ích, giúp người hiểu (<span class="pali">viññāpaniṁ</span>), và chân thật (<span class="pali">saccaṁ</span>). Kết quả là không làm mất lòng ai (<span class="pali">yāya nābhisaje kañci</span>).

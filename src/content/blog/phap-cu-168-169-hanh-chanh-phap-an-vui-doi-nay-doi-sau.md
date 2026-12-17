@@ -47,6 +47,18 @@ Tin ấy bay vào cung. Vua Tịnh Phạn vội vàng, áo còn chưa khoác nga
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng kệ Pāḷi; câu đối ứng gần nghĩa nhất trong phẩm Thế Tục là <span class="han">順行正道，勿隨邪業，行住臥安，世世無患</span> — "thuận theo đường chánh, chớ theo nghiệp tà; đi đứng nằm đều yên, đời đời không tai hoạn", trùng khít với ý "hãy hành chánh pháp, chớ hành tà pháp, người hành chánh pháp an vui đời này và đời sau" của kệ Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 168–169: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Suddhodanavatthu<br/>Uttiṭṭhe nappamajjeyya,<br/>dhammaṁ sucaritaṁ care;<br/>Dhammacārī sukhaṁ seti,<br/>asmiṁ loke paramhi ca.</p>
+<p class="pali">Dhammaṁ care sucaritaṁ,<br/>na naṁ duccaritaṁ care;<br/>Dhammacārī sukhaṁ seti,<br/>asmiṁ loke paramhi ca.</p>
+<p class="viet">Nỗ lực, chớ phóng dật!<br/>Hãy sống theo chánh hạnh.<br/>Người chánh hạnh hưởng lạc,<br/>Cả đời này, đời sau.<br/><br/>Hãy khéo sống chánh hạnh,<br/>Chớ sống theo tà hạnh!<br/>Người chánh hạnh hưởng lạc,<br/>Cả đời này đời sau.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp168/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ gắn liền nhau như một hơi thở. Câu đầu mở bằng một mệnh lệnh dứt khoát: <span class="pali">uttiṭṭhe</span> — "hãy đứng dậy", đừng nằm ì trong <span class="pali">pamāda</span> (phóng dật, buông lung, sống mà như ngủ). Câu sau nói cùng một điều theo chiều ngược lại: hãy <span class="pali">dhammaṁ care sucaritaṁ</span> — sống theo chánh pháp, bằng hạnh lành — **và chớ** sống theo <span class="pali">duccarita</span> (tà hạnh). Một đằng thúc ta tiến tới điều thiện, một đằng cản ta rơi vào điều ác; cả hai cùng chỉ về một lối sống.

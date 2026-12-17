@@ -49,6 +49,17 @@ Về sau, trong Pháp đường, chư Tăng bàn với nhau: người vợ đã 
 
 <p class="kinh-note">Bản Hán 法句經 trong phẩm Ác hạnh không có câu dịch sát một-đối-một với kệ Pāḷi 124; câu trên là chỗ gần nhất về <em>hình ảnh</em> (độc 毒 và vết thương 瘡), nhưng diễn theo chiều ngược lại: "như thuốc độc dính vào vết thương, như thuyền lọt vào dòng xoáy — việc ác một khi lan ra thì không gì không bị hại." Lời Pāḷi nhấn mặt kia của cùng một ví dụ: <em>chỗ nào không có vết thương thì độc không ngấm vào được.</em></p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 124: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kukkuṭamittanesādavatthu<br/>Pāṇimhi ce vaṇo nāssa,<br/>hareyya pāṇinā visaṁ;<br/>Nābbaṇaṁ visamanveti,<br/>natthi pāpaṁ akubbato.</p>
+<p class="viet">Bàn tay không thương tích,<br/>Có thể cầm thuốc độc.<br/>Không thương tích, tránh độc,<br/>Không làm, không có ác.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp124/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một hình ảnh của nghề thuốc thời xưa: thầy lang vẫn đưa tay bốc, nắm cả vị thuốc độc mà không hề hấn, **miễn là lòng bàn tay không có vết trầy**. Chất độc cần một chỗ hở để thấm; da lành thì nó nằm trên tay rồi thôi. Chữ Pāḷi ở đây rất gọn: <span class="pali">vaṇa</span> là *vết thương*, <span class="pali">visa</span> là *chất độc*, và <span class="pali">anveti</span> nghĩa là *đi theo, ngấm vào*. Không vết thương (<span class="pali">abbaṇa</span>) thì độc chẳng có đường mà theo.

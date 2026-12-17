@@ -1,5 +1,10 @@
 ---
-title: "Thig 8.1 - Kệ Thánh Ni Sīsūpacālā (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 7: thành tựu Ba Minh.** Thánh ni kể: "Sau khi lắng nghe lời nói của đức Phật, được thích thú ở lời chỉ dạy, ta đã an trú." Kết quả là Ba Minh được thành tựu, lời dạy của Đức Phật đã được thực hành. Đây là câu trả lời dứt khoát cho lời dụ dỗ về các cõi trời của Ma vương.
+ "Thig 8.1 - Kệ Thánh Ni Sīsūpacālā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 8.1 - Thánh ni Sīsūpacālā: không cầu cõi trời"
 description: "Thig 8.1, Nhóm Tám: Ma Vương khuyên Thánh ni Sīsūpacālā hướng tâm về các cõi trời; Ngài đáp toàn thế giới đang bốc cháy và chỉ vui thích Giáo Pháp của đức Phật."
 pubDate: 2026-12-02T13:10:00-06:00
@@ -78,6 +83,36 @@ Bài có tám kệ. Dưới đây trích kệ 1, 2, 4, 5, 6 và 8; toàn văn xe
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig8.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig8.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 8.1 - Kệ Thánh Ni Sīsūpacālā: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Bhikkhunī sīlasampannā,<br/>indriyesu susaṁvutā;<br/>Adhigacche padaṁ santaṁ,<br/>asecanakamojavaṁ”.</p>
+<p class="pali">“Tāvatiṁsā ca yāmā ca,<br/>tusitā cāpi devatā;<br/>Nimmānaratino devā,<br/>ye devā vasavattino;<br/>Tattha cittaṁ paṇīdhehi,<br/>yattha te vusitaṁ pure”.</p>
+<p class="pali">“Tāvatiṁsā ca yāmā ca,<br/>tusitā cāpi devatā;<br/>Nimmānaratino devā,<br/>ye devā vasavattino.</p>
+<p class="pali">Kālaṁ kālaṁ bhavābhavaṁ,<br/>sakkāyasmiṁ purakkhatā;<br/>Avītivattā sakkāyaṁ,<br/>jātimaraṇasārino.</p>
+<p class="pali">Sabbo ādīpito loko,<br/>sabbo loko padīpito;<br/>Sabbo pajjalito loko,<br/>sabbo loko pakampito.</p>
+<p class="pali">Akampiyaṁ atuliyaṁ,<br/>aputhujjanasevitaṁ;<br/>Buddho dhammamadesesi,<br/>tattha me nirato mano.</p>
+<p class="pali">Tassāhaṁ vacanaṁ sutvā,<br/>vihariṁ sāsane ratā;<br/>Tisso vijjā anuppattā,<br/>kataṁ buddhassa sāsanaṁ.</p>
+<p class="pali">Sabbattha vihatā nandī,<br/>tamokhandho padālito;<br/>Evaṁ jānāhi pāpima,<br/>nihato tvamasi antaka”.</p>
+<p class="pali">… Sīsūpacālā therī ….</p>
+<p class="pali">Aṭṭhakanipāto niṭṭhito.</p>
+<p class="viet">Vị tỳ khưu ni, được đầy đủ về giới, khéo được thu thúc ở các giác quan, có thể chứng đắc vị thế An Tịnh có vị ngọt ngào toàn vẹn.</p>
+<p class="viet">‘Có chư Thiên cõi Đao Lợi, cõi Dạ Ma, và luôn cả cõi Đẩu Suất, chư Thiên cõi Hóa Lạc, và chư Thiên cõi (Tha Hóa) Tự Tại, nàng hãy chú nguyện tâm ở nơi ấy, ở nơi mà nàng đã sống trước đây.’</p>
+<p class="viet">‘Có chư Thiên cõi Đao Lợi, cõi Dạ Ma, và luôn cả cõi Đẩu Suất, chư Thiên cõi Hóa Lạc, và chư Thiên cõi (Tha Hóa) Tự Tại.</p>
+<p class="viet">(Chư Thiên ấy) tôn vinh bản ngã, không vượt qua bản ngã, đều trôi theo sanh tử thời điểm này đến thời điểm khác, từ cõi này đến cõi khác.</p>
+<p class="viet">Toàn bộ thế giới đều bị đốt cháy, toàn bộ thế giới đều bị rực cháy, toàn bộ thế giới đều bị phát cháy, toàn bộ thế giới đều bị lay động.</p>
+<p class="viet">Đức Phật đã thuyết giảng Giáo Pháp không thể lay động, không thể so sánh, không được thực hành bởi các phàm nhân, tâm của ta đã vô cùng thích thú về Giáo Pháp ấy.</p>
+<p class="viet">Sau khi lắng nghe lời nói của đức Phật, được thích thú ở lời chỉ dạy, ta đã an trú. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.</p>
+<p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
+<p class="viet">Trưởng lão ni Sīsūpacālā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Sīsūpacālā.</p>
+<p class="viet">Nhóm Tám được chấm dứt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig8.1/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig8.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

@@ -1,5 +1,14 @@
 ---
-title: "Thig 11.1 - Kệ Thánh Ni Uppalavaṇṇā (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: dục là ô uế.** Thánh ni thốt lên: "Thật ghê tởm, các dục là không trong sạch, có mùi khó chịu, có nhiều phiền toái", nhắc lại cảnh mẹ và con gái cùng chung một chồng. Từ đó sinh tâm nhàm chán và xuất gia.
+
+**Kệ 6: thần thông đảnh lễ Đức Phật.** Thánh ni hóa hiện chiếc xe bốn ngựa bằng thần thông rồi đảnh lễ hai bàn chân Đức Phật, "đấng Bảo Hộ Thế Gian". Thần thông ở đây phục vụ việc tôn kính bậc Đạo Sư, không để khoe.
+
+**Kệ 9–10: đáp lời Ma vương.** Thánh ni nói với Ma vương: ta có thể biến mất, đi vào bụng ngươi hoặc đứng giữa hai lông mày ngươi mà ngươi không thấy. Kệ 10 nêu căn cứ: "các nền tảng của thần thông đã khéo được tu tập, sáu Thắng Trí đã được ta chứng ngộ".
+ "Thig 11.1 - Kệ Thánh Ni Uppalavaṇṇā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 11.1 - Thánh ni Uppalavaṇṇā: sáu Thắng Trí"
 description: "Thig 11.1, Nhóm Mười Hai: Thánh ni Uppalavaṇṇā thấy điều bất lợi của các dục, xuất gia ở Rājagaha, chứng sáu Thắng Trí và đứng vững không sợ hãi trước Ma Vương."
 pubDate: 2026-12-02T13:40:00-06:00
@@ -79,6 +88,44 @@ Dưới đây trích kệ 1, 3, 5, 7, 8, 11 và 12; toàn văn xem ở link ngu�
 <p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig11.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig11.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 11.1 - Kệ Thánh Ni Uppalavaṇṇā: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Ubho mātā ca dhītā ca,<br/>mayaṁ āsuṁ sapattiyo;<br/>Tassā me ahu saṁvego,<br/>abbhuto lomahaṁsano.</p>
+<p class="pali">Dhiratthu kāmā asucī,<br/>duggandhā bahukaṇṭakā;<br/>Yattha mātā ca dhītā ca,<br/>sabhariyā mayaṁ ahuṁ.</p>
+<p class="pali">Kāmesvādīnavaṁ disvā,<br/>nekkhammaṁ daṭṭhu khemato;<br/>Sā pabbajjiṁ rājagahe,<br/>agārasmānagāriyaṁ.</p>
+<p class="pali">Pubbenivāsaṁ jānāmi,<br/>dibbacakkhu visodhitaṁ;<br/>Cetopariccañāṇañca,<br/>sotadhātu visodhitā.</p>
+<p class="pali">Iddhīpi me sacchikatā,<br/>patto me āsavakkhayo;<br/>Chaḷabhiññā sacchikatā,<br/>kataṁ buddhassa sāsanaṁ.</p>
+<p class="pali">Iddhiyā abhinimmitvā,<br/>caturassaṁ rathaṁ ahaṁ;<br/>Buddhassa pāde vanditvā,<br/>lokanāthassa tādino”.</p>
+<p class="pali">“Supupphitaggaṁ upagamma pādapaṁ,<br/>Ekā tuvaṁ tiṭṭhasi sālamūle;<br/>Na cāpi te dutiyo atthi koci,<br/>Bāle na tvaṁ bhāyasi dhuttakānaṁ”.</p>
+<p class="pali">“Sataṁ sahassānipi dhuttakānaṁ,<br/>Samāgatā edisakā bhaveyyuṁ;<br/>Lomaṁ na iñje napi sampavedhe,<br/>Kiṁ me tuvaṁ māra karissaseko.</p>
+<p class="pali">Esā antaradhāyāmi,<br/>kucchiṁ vā pavisāmi te;<br/>Bhamukantare tiṭṭhāmi,<br/>tiṭṭhantiṁ maṁ na dakkhasi.</p>
+<p class="pali">Cittamhi vasībhūtāhaṁ,<br/>iddhipādā subhāvitā;<br/>Chaḷabhiññā sacchikatā,<br/>kataṁ buddhassa sāsanaṁ.</p>
+<p class="pali">Sattisūlūpamā kāmā,<br/>khandhāsaṁ adhikuṭṭanā;<br/>Yaṁ tvaṁ ‘kāmaratiṁ’ brūsi,<br/>‘āratī’ dāni sā mama.</p>
+<p class="pali">Sabbattha vihatā nandī,<br/>Tamokhandho padālito;<br/>Evaṁ jānāhi pāpima,<br/>Nihato tvamasi antakā”ti.</p>
+<p class="pali">… Uppalavaṇṇā therī ….</p>
+<p class="pali">Dvādasakanipāto niṭṭhito.</p>
+<p class="viet">“Cả hai chúng tôi, mẹ và con gái, đã có chung chồng. Tôi đây đã có sự chấn động, có sự kỳ lạ, có sự nổi da gà.</p>
+<p class="viet">Thật ghê tởm, các dục là không trong sạch, có mùi khó chịu, có nhiều phiền toái, là ở trường hợp chúng tôi, mẹ và con gái, đã là những người vợ có chung chồng.</p>
+<p class="viet">Sau khi nhìn thấy điều bất lợi ở các dục, sau khi nhận thấy sự xuất ly là an toàn, tôi đây đã xuất gia, rời nhà sống không nhà.</p>
+<p class="viet">Tôi biết được đời sống trong thời quá khứ, Thiên nhãn đã được trong sạch, trí biết được tâm của người khác và nhĩ giới đã được trong sạch.</p>
+<p class="viet">Thần thông cũng đã được tôi chứng ngộ, sự cạn kiệt của các lậu hoặc đã được tôi đạt đến, sáu Thắng Trí đã được chứng ngộ, lời dạy của đức Phật đã được thực hành.</p>
+<p class="viet">Sau khi đã hóa hiện ra chiếc xe kéo bốn ngựa bằng thần thông, tôi đã đảnh lễ hai bàn chân của đức Phật, đấng Bảo Hộ Thế Gian như thế ấy.</p>
+<p class="viet">‘Sau khi đi đến thân cây đã khéo trổ hoa ở trên ngọn, nàng đứng ở gốc cây sālā, một mình, và nàng cũng không có người bạn đồng hành nào. Này nàng trẻ tuổi, nàng không sợ hãi bọn người vô lại sao?’</p>
+<p class="viet">‘Cho dầu một trăm ngàn kẻ vô lại như ngươi có thể tụ tập lại, ta vẫn không nhúc nhích sợi lông, cũng không run rẩy. Này Ma Vương, một mình ngươi thì sẽ làm gì ta?</p>
+<p class="viet">Ta đây sẽ biến mất, hoặc sẽ đi vào bụng của ngươi, hoặc sẽ đứng ở giữa các lông mày (của ngươi), ngươi sẽ không nhìn thấy ta đang đứng (ở đó).</p>
+<p class="viet">Ta có được năng lực về tâm, các nền tảng của thần thông đã khéo được tu tập, sáu Thắng Trí đã được ta chứng ngộ, lời dạy của đức Phật đã được thực hành.</p>
+<p class="viet">Các dục như là gươm giáo, các uẩn như là cái thớt của chúng. Điều ngươi gọi là sự thích thú trong các dục, điều ấy giờ đây là sự không thích thú đối với ta.</p>
+<p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
+<p class="viet">Trưởng lão ni Uppalavaṇṇā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Uppalavaṇṇā.</p>
+<p class="viet">Nhóm Mười Hai được chấm dứt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig11.1/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig11.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

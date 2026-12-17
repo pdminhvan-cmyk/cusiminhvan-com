@@ -43,6 +43,17 @@ Ngài giải thích: người ngủ gục đã năm trăm kiếp làm rắn, que
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hỏa mạc nhiệt ư dâm, tiệp mạc tật ư nộ, võng mạc mật ư si, ái lưu sử hồ hà.</em><br/>
 <strong>Nghĩa từ:</strong> 火 <em>hỏa</em> = lửa · 婬 <em>dâm</em> = dâm dục, tham ái · 怒 <em>nộ</em> = giận dữ · 網 <em>võng</em> = lưới · 密 <em>mật</em> = dày, kín · 癡 <em>si</em> = si mê · 愛流 <em>ái lưu</em> = dòng ái · 駛 <em>sử</em> = chảy xiết</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 251: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcaupāsakavatthu<br/>Natthi rāgasamo aggi,<br/>natthi dosasamo gaho;<br/>Natthi mohasamaṁ jālaṁ,<br/>natthi taṇhāsamā nadī.</p>
+<p class="viet">Lửa nào bằng lửa tham!<br/>Chấp nào bằng sân hận!<br/>Lưới nào bằng lưới si!<br/>Sông nào bằng sông ái!</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp251/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chỉ bốn câu, mỗi câu một hình ảnh: tham như lửa (<span class="pali">aggi</span>), sân như cái kìm kẹp (<span class="pali">gaha</span>), si như tấm lưới (<span class="pali">jāla</span>), ái như dòng sông (<span class="pali">nadī</span>). Lửa thì đốt, kìm thì giữ chặt, lưới thì trùm kín, sông thì cuốn trôi - bốn cách khác nhau mà phiền não giữ người ta lại.

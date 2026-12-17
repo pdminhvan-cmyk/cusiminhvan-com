@@ -43,6 +43,18 @@ Các Tỳ-kheo đem chuyện bạch Phật. Ngài dạy: người không biết 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cẩu sinh vô sỉ, như điểu trường uế, cường nhan nại nhục, danh viết uế sinh; / liêm sỉ tuy khổ, nghĩa thủ thanh bạch, tị nhục bất vọng, danh viết khiết sinh.</em><br/>
 <strong>Nghĩa từ:</strong> 苟生 <em>cẩu sinh</em> = sống tạm bợ, cẩu thả · 無恥 <em>vô sỉ</em> = không biết hổ · 長喙 <em>trường uế</em> = mỏ dài (loài chim, như quạ) · 強顏 <em>cường nhan</em> = mặt dày · 穢生 <em>uế sinh</em> = đời sống nhơ · 廉恥 <em>liêm sỉ</em> = biết liêm, biết thẹn · 潔生 <em>khiết sinh</em> = đời sống trong sạch</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 244–245: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cūḷasāribhikkhuvatthu<br/>Sujīvaṁ ahirikena,<br/>kākasūrena dhaṁsinā;<br/>Pakkhandinā pagabbhena,<br/>saṅkiliṭṭhena jīvitaṁ.</p>
+<p class="pali">Hirīmatā ca dujjīvaṁ,<br/>niccaṁ sucigavesinā;<br/>Alīnenāppagabbhena,<br/>suddhājīvena passatā.</p>
+<p class="viet">Dễ thay, sống không hổ<br/>Sống lỗ mãng như quạ,<br/>Sống công kích huyênh hoang,<br/>Sống liều lĩnh, nhiễm ô.<br/><br/>Khó thay, sống xấu hổ,<br/>Thường thường cầu thanh tịnh,<br/>Sống vô tư, khiêm tốn,<br/>Trong sạch và sáng suốt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp244/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đặt cạnh nhau như hai mặt của một đồng tiền. Bài 244 vẽ người không biết thẹn (<span class="pali">ahirika</span>): sống dạn dĩ như quạ, lấn tới, huênh hoang, và nhiễm ô. Đời sống ấy *dễ* (<span class="pali">sujīvaṁ</span>), vì muốn gì thì cứ lấy, chẳng có gì ngăn lại bên trong.

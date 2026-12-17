@@ -40,6 +40,17 @@ Tôn giả chợt tỉnh, biết mình đã hành động thiếu suy nghĩ. Ở
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 415: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sundarasamuddattheravatthu<br/>Yodha kāme pahantvāna,<br/>anāgāro paribbaje;<br/>Kāmabhavaparikkhīṇaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ai ở đời, đoạn dục,<br/>Bỏ nhà, sống xuất gia,<br/>Dục hữu được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp415/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ ngắn và thẳng: người đã bỏ các dục (<span class="pali">kāme pahantvāna</span>), sống không nhà (<span class="pali">anāgāro paribbaje</span>), và sự tái sinh trong cõi dục đã cạn (<span class="pali">kāmabhavaparikkhīṇaṁ</span>).

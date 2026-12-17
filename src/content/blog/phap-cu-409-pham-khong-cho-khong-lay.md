@@ -45,6 +45,17 @@ Các Tỳ-kheo bạch Phật rằng vị ấy nói dối. Đức Phật dạy: k
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở thế ác pháp, tu đoản cự tế, vô thủ, vô xả, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 世 <em>thế</em> = đời · 惡法 <em>ác pháp</em> = pháp xấu · 修短 <em>tu đoản</em> = dài ngắn · 巨細 <em>cự tế</em> = lớn nhỏ · 無取 <em>vô thủ</em> = không lấy · 無捨 <em>vô xả</em> = không bỏ · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 409: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarattheravatthu<br/>Yodha dīghaṁ va rassaṁ vā,<br/>aṇuṁ thūlaṁ subhāsubhaṁ;<br/>Loke adinnaṁ nādiyati,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ở đời, vật dài, ngắn,<br/>Nhỏ, lớn, đẹp hay xấu<br/>Phàm không cho không lấy,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp409/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ liệt kê đủ cả: dài hay ngắn (<span class="pali">dīghaṁ va rassaṁ vā</span>), nhỏ hay lớn (<span class="pali">aṇuṁ thūlaṁ</span>), đẹp hay xấu (<span class="pali">subhāsubhaṁ</span>). Không có món nào "nhỏ quá nên lấy cũng được". Câu then chốt là <span class="pali">loke adinnaṁ nādiyati</span> - ở đời, cái gì không được cho thì không lấy.

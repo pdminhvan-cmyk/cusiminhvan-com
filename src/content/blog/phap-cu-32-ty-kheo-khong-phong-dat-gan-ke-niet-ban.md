@@ -49,6 +49,17 @@ Rồi Ngài nhắc lại một tiền thân. Thuở xưa, hàng ngàn con vẹt 
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ câu Pāḷi mà diễn cùng một ý bằng hình ảnh giới hạnh: người <span class="han">守戒</span> (giữ giới), <span class="han">犯戒有懼心</span> (phạm giới thì nơm nớp sợ) — tức là người "thấy sợ trong phóng dật" của câu Pāḷi — nhờ đó <span class="han">能斷三界漏</span> (dứt được lậu hoặc ba cõi) mà <span class="han">此乃近泥洹</span> (ấy là đã gần Niết-bàn). Cụm cuối trùng khít với <span class="pali">nibbānasseva santike</span>. SuttaCentral xếp câu Hán này là Verse 182.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 32: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Nigamavāsitissattheravatthu<br/>Appamādarato bhikkhu,<br/>pamāde bhayadassi vā;<br/>Abhabbo parihānāya,<br/>nibbānasseva santike.<br/>Appamādavaggo dutiyo.</p>
+<p class="viet">Vui thích không phóng dật,<br/>Tỷ kheo sợ phóng dật,<br/>Không thể bị thối đọa,<br/>Nhất định gần Niết Bàn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp32/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu đầu vẽ chân dung một người tu: <span class="pali">appamādarato bhikkhu</span> — vị tỳ-kheo *ưa thích* sự không phóng dật, và <span class="pali">pamāde bhayadassi</span> — kẻ *nhìn thấy mối nguy* trong phóng dật. Hai vế ấy là một thái độ nhìn từ hai phía: yêu cái tỉnh giác, và sợ cái buông lung. Không phóng dật (<span class="pali">appamāda</span>) trong Pháp Cú không phải là gồng mình căng thẳng, mà là sự có mặt liên tục của chánh niệm — sợi chỉ xuyên suốt cả phẩm thứ hai này.

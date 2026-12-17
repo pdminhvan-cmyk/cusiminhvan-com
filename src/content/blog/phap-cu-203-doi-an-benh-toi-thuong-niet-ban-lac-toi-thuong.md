@@ -48,6 +48,17 @@ Trên đường về, các Tỳ-kheo xì xào chuyện chưa từng thấy ấy.
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Cơ vi đại bệnh, hành vi tối khổ; dĩ đế tri thử, nê hoàn tối lạc.</em><br/>
 <strong>Nghĩa từ:</strong> 飢 <em>cơ</em> = đói · 大病 <em>đại bệnh</em> = bệnh lớn · 行 <em>hành</em> = các hành (pháp hữu vi) · 最苦 <em>tối khổ</em> = khổ nhất · 諦知 <em>đế tri</em> = biết đúng như thật · 泥洹 <em>nê hoàn</em> = Niết-bàn (phiên âm cổ của nibbāna) · 最樂 <em>tối lạc</em> = vui nhất.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 203: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ekaupāsakavatthu<br/>Jighacchāparamā rogā,<br/>saṅkhāraparamā dukhā;<br/>Etaṁ ñatvā yathābhūtaṁ,<br/>nibbānaṁ paramaṁ sukhaṁ.</p>
+<p class="viet">Đói ăn, bệnh tối thượng,<br/>Các hành, khổ tối thượng,<br/>Hiểu như thực là vậy,<br/>Niết Bàn, lạc tối thượng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp203/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Vế đầu nghe rất đời: <span class="pali">jighacchā</span>, cơn đói, là thứ bệnh nặng nhất. Bệnh khác chữa xong thì thôi, còn đói thì ngày nào cũng quay lại. Đức Phật không coi nhẹ chuyện ấy — câu chuyện cho thấy Ngài chịu chờ, chịu phá lệ, để một người đói được ăn trước khi nghe. Cái bụng rỗng không phải chỗ để Pháp bén rễ.

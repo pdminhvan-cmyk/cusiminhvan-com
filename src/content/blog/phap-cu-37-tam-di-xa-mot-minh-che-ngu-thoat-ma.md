@@ -50,6 +50,17 @@ Nghe hết câu chuyện từ tấm y cho đến chiếc quạt đập xuống �
 
 <p class="kinh-note">Bản Hán 法句經 nói cùng một ý với Pāḷi nhưng đặt trọng tâm hơi khác: hai vế đầu <span class="han">獨行遠逝，覆藏無形</span> ("đi một mình, trôi đi xa, ẩn kín không hình") trùng với <span class="pali">dūraṅgamaṁ ekacaraṁ asarīraṁ</span>; riêng chỗ Pāḷi tả tâm "nằm trong hang" (<span class="pali">guhāsayaṁ</span>) thì Hán chỉ giữ ý "ẩn kín vô hình". Hai vế sau <span class="han">損意近道，魔繫乃解</span> thêm sắc thái "chế phục ý thì gần Đạo, nhờ đó dây Ma mới được cởi" — nói rõ bước trung gian (gần Đạo) mà câu Pāḷi để ngầm. SuttaCentral xếp câu Hán này là Verse 192.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 37: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Saṅgharakkhitabhāgineyyattheravatthu<br/>Dūraṅgamaṁ ekacaraṁ,<br/>asarīraṁ guhāsayaṁ;<br/>Ye cittaṁ saṁyamissanti,<br/>mokkhanti mārabandhanā.</p>
+<p class="viet">Chạy xa, sống một mình,<br/>Không thân, ẩn hang sâu,<br/>Ai điều phục được tâm,<br/>Thoát khỏi Ma trói buộc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp37/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung cái tâm bằng bốn nét. Tâm **đi xa** (<span class="pali">dūraṅgamaṁ</span>): ngồi yên một chỗ mà nó đã phóng tới tận chuyện mua dê, cưới vợ, sinh con — y như Tăng Hộ cháu. Tâm **đi một mình** (<span class="pali">ekacaraṁ</span>): mỗi thời khắc chỉ có một niệm sinh rồi diệt, không hai niệm cùng lúc; nó lang thang cô độc trong dòng chảy của chính nó. Tâm **không hình thể** (<span class="pali">asarīraṁ</span>): không sắc, không màu, không nắm bắt được bằng tay. Và tâm **ẩn trong hang** (<span class="pali">guhāsayaṁ</span>) — Chú giải hiểu "hang" là thân tứ đại, nơi thức nương náu mà hoạt động.

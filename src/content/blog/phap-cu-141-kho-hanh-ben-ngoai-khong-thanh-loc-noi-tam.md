@@ -47,6 +47,17 @@ Lời ấy làm ông sực tỉnh. Ông thu lại dáng khiêm cung, quấn y t�
 
 <p class="kinh-note">Bản Hán 法句經 diễn lại ý kệ theo lối riêng, không khớp từng chữ với Pāḷi: câu Pāḷi khép lại ở <span class="pali">avitiṇṇakaṅkhaṁ</span> (người <em>chưa vượt nghi hoặc</em>), còn câu Hán khép lại ở 癡結 (<em>si kết</em> — kiết sử của si mê). Hai cách nói khác nhau nhưng cùng một mạch: hành xác bên ngoài không gột được cái trói buộc bên trong.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 141: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bahubhaṇḍikabhikkhuvatthu<br/>Na naggacariyā na jaṭā na paṅkā,<br/>Nānāsakā thaṇḍilasāyikā vā;<br/>Rajojallaṁ ukkuṭikappadhānaṁ,<br/>Sodhenti maccaṁ avitiṇṇakaṅkhaṁ.</p>
+<p class="viet">Không phải sống lõa thể,<br/>Bện tóc, tro trét mình,<br/>Tuyệt thực, lăn trên đất,<br/>Sống nhớp, siêng ngồi xổm,<br/>Làm con người được sạch,<br/>Nếu không trừ nghi hoặc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp141/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ liệt kê một loạt pháp tu khổ hạnh quen thuộc trong xã hội Ấn Độ đương thời: đi lõa thể (<span class="pali">naggacariyā</span>), để tóc bện (<span class="pali">jaṭā</span>), trét bùn lên người (<span class="pali">paṅkā</span>), nhịn ăn (<span class="pali">anāsakā</span>), nằm trên đất trống (<span class="pali">thaṇḍilasāyikā</span>), để thân lấm bụi (<span class="pali">rajojallaṁ</span>), ngồi xổm chuyên cần (<span class="pali">ukkuṭikappadhānaṁ</span>). Người ta tin những cách ấy "đốt" sạch nghiệp. Đức Phật không bảo chúng vô ích vì khó, mà vì chúng **nhắm sai chỗ**: tất cả đều tác động lên thân, trong khi cái cần được rửa lại nằm ở tâm.

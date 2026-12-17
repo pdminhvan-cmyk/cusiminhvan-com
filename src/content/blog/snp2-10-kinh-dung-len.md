@@ -54,6 +54,38 @@ Kinh có bốn kệ (333-336), không có văn xuôi dẫn truyện. Lời kệ 
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.10 - Kinh Đứng Lên: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">10. UṬṬHĀNASUTTAṂ</p>
+<p class="viet">10. KINH ĐỨNG LÊN</p>
+<p class="pali">333. Uṭṭhahatha nisīdatha ko attho supitena vo,<br/>āturānaṃ hi kā niddā sallaviddhāna ruppataṃ.</p>
+<p class="viet">333. Hãy đứng lên! Hãy ngồi dậy! Lợi ích gì cho các ngươi với việc ngủ? Bởi vì ngủ nghê gì đối với những kẻ bệnh, bị mũi tên xuyên thủng, đang bị khổ sở?</p>
+<p class="pali">334. Uṭṭhahatha nisīdatha daḷhaṃ sikkhatha santiyā,<br/>mā vo pamatte viññāya maccurājā amohayittha vasānuge.</p>
+<p class="viet">334. Hãy đứng lên! Hãy ngồi dậy! Các ngươi hãy rèn luyện vững chắc về sự an tịnh. Chớ để Ma Vương biết được các ngươi xao lãng rồi gạt gẫm các ngươi trở thành những kẻ chịu sự sai khiến.</p>
+<p class="pali">335. Yāya devā manussā ca sitā tiṭṭhanti atthikā,<br/>tarathetaṃ visattikaṃ khaṇo vo mā upaccagā,<br/>khaṇātītā hi socanti nirayamhi samappitā.</p>
+<p class="viet">335. Chư Thiên và nhân loại bị lệ thuộc vào điều nào mà tồn tại và có sự mong cầu, các ngươi hãy vượt qua điều vướng mắc ấy. Chớ để thời khắc trôi qua đối với ngươi, bởi vì những kẻ để thời khắc trôi qua (sẽ) sầu muộn khi bị đọa vào địa ngục.</p>
+<p class="pali">336. Pamādo rajo pamādo pamādānupatito rajo,<br/>appamattena vijjāya abbahe sallamattanoti.</p>
+<p class="viet">336. Sự xao lãng là bụi bặm, sự xao lãng kế tiếp sự xao lãng là bụi bặm. Nhờ không xao lãng, nhờ vào minh, có thể nhổ lên mũi tên của bản thân.</p>
+<p class="pali">Uṭṭhānasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Đứng Lên.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#10" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.10) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.10 Uṭṭhānasutta</p>
+<p class="pali">Uṭṭhahatha nisīdatha, ko attho supitena vo; Āturānañhi kā niddā, sallaviddhāna ruppataṁ.</p>
+<p class="pali">Uṭṭhahatha nisīdatha, Daḷhaṁ sikkhatha santiyā; Mā vo pamatte viññāya, Maccurājā amohayittha vasānuge.</p>
+<p class="pali">Yāya devā manussā ca, sitā tiṭṭhanti atthikā; Tarathetaṁ visattikaṁ, khaṇo vo mā upaccagā; Khaṇātītā hi socanti, nirayamhi samappitā.</p>
+<p class="pali">Pamādo rajo pamādo, Pamādānupatito rajo; Appamādena vijjāya, Abbahe sallamattanoti. Uṭṭhānasuttaṁ dasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.10/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.10</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Không thể ngủ yên (kệ 333).** "Hãy đứng lên! Hãy ngồi dậy!" Lý do: "ngủ nghê gì đối với những kẻ bệnh, bị mũi tên xuyên thủng, đang bị khổ sở?"

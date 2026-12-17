@@ -37,6 +37,17 @@ Trưởng lão nổi tiếng trong bốn chúng là người đi một mình, đ
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 305: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ekavihārittheravatthu<br/>Ekāsanaṁ ekaseyyaṁ,<br/>eko caramatandito;<br/>Eko damayamattānaṁ,<br/>vanante ramito siyā.<br/>Pakiṇṇakavaggo ekavīsatimo.</p>
+<p class="viet">Ai ngồi nằm một mình,<br/>Độc hành không buồn chán,<br/>Tự điều phục một mình<br/>Sống thoải mái rừng sâu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp305/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ cuối của phẩm Tạp Lục nhấn mạnh chữ "một" (<span class="pali">eka</span>) đến bốn lần: một chỗ ngồi, một chỗ nằm, đi một mình, tự điều phục một mình. Nhưng chữ quan trọng nằm ở giữa: không mệt mỏi, không buông lơi (<span class="pali">atandito</span>). Ở một mình mà lười thì chỉ là cô đơn; ở một mình mà tỉnh thức thì mới là độc cư.

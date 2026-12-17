@@ -69,6 +69,77 @@ Bản Việt dùng cho cả loạt Kinh Tập là bản văn xuôi của Ngài T
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.1/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.1 - Kinh Rắn: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">1. URAGASUTTAṂ</p>
+<p class="viet">1. KINH RẮN</p>
+<p class="pali">1. Yo uppatitaṃ vineti kodhaṃ visaṭaṃ sappavisaṃva osadhehi,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">1. Vị (tỳ khưu) nào xua đi cơn giận dữ đã trổi dậy, tựa như (kẻ xua đi) nọc rắn độc đã lan tỏa nhờ vào các loại thảo dược, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">2. Yo rāgamudacchidā asesaṃ bhisapupphaṃva saroruhaṃ vigayha,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">2. Vị (tỳ khưu) nào đã cắt đứt hoàn toàn luyến ái, tựa như kẻ đã lội xuống (cắt đứt) đóa hoa sen mọc lên ở hồ nước, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">3. Yo taṇhamudacchidā asesaṃ saritaṃ sīghasaraṃ visosayitvā,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">3. Vị (tỳ khưu) nào đã cắt đứt hoàn toàn tham ái, sau khi đã làm khô cạn dòng suối nước trôi nhanh, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">4. Yo mānamudabbadhī asesaṃ naḷasetuṃva sudubbalaṃ mahogho,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">4. Vị (tỳ khưu) nào đã hủy diệt hoàn toàn ngã mạn, tựa như cơn lũ lớn (hủy diệt) cây cầu làm bằng sậy vô cùng yếu ớt, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">5. Yo nājjhagamā bhavesu sāraṃ vicinaṃ pupphamiva udumbaresu,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">5. Vị (tỳ khưu) nào đã không đi đến bản thể ở các hữu, tựa như kẻ (không đạt được bông hoa) trong khi tìm kiếm bông hoa ở những cây sung, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">6. Yassantarato na santi kopā iti bhavābhavataṃ ca vītivatto,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">6. Đối với vị (tỳ khưu) nào mà các sự bực tức không hiện diện ở trong tâm, vị đã vượt qua khỏi hữu và phi hữu như thế, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">7. Yassa vitakkā vidhūpitā ajjhattaṃ suvikappitā asesā,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">7. Đối với vị (tỳ khưu) nào các ý nghĩ suy tầm được thiêu đốt, khéo được cắt bỏ ở nội tâm, không còn dư sót, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">8. Yo nāccasārī na paccasārī sabbaṃ accagamā imaṃ papañcaṃ,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">8. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, đã chế ngự tất cả vọng tưởng này, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">9. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti ñatva loke,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">9. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, sau khi biết được về thế gian rằng: Toàn bộ điều này là không thật, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">10. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītalobho,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">10. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) Toàn bộ điều này là không thật, có tham đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">11. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītarāgo,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">11. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) Toàn bộ điều này là không thật, có luyến ái đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">12. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītadoso,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">12. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) Toàn bộ điều này là không thật, có sân đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">13. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītamoho,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">13. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) Toàn bộ điều này là không thật, có si đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">14. Yassānusayā na santi keci mūlā akusalā samūhatāse,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">14. Đối với vị (tỳ khưu) nào mà các pháp tiềm ẩn đều không hiện diện, (và) các cội rễ bất thiện đều đã được trừ diệt, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">15. Yassa darathajā na santi keci oraṃ āgamanāya paccayāse,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">15. Đối với vị (tỳ khưu) nào mà các pháp sanh ra từ sự bực bội, (là) các duyên đưa về lại bờ này, đều không hiện diện, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">16. Yassa vanathajā na santi keci vinibandhāya bhavāya hetukappā,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">16. Đối với vị (tỳ khưu) nào mà các pháp sanh ra từ sự bám lấy đối tượng, (là) các pháp làm nhân đưa đến sự trói chặt vào hiện hữu, đều không hiện diện, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">17. Yo nīvaraṇe pahāya pañca anīgho tiṇṇakathaṃkatho visallo,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.</p>
+<p class="viet">17. Vị (tỳ khưu) nào sau khi đã dứt bỏ năm pháp che lấp, không có phiền muộn, có sự nghi ngờ đã được vượt qua, có mũi tên đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="pali">Uragasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Rắn.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.1) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.1 Uragasutta</p>
+<p class="pali">Yo uppatitaṁ vineti kodhaṁ, Visaṭaṁ sappavisaṁva osadhehi; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo rāgamudacchidā asesaṁ, Bhisapupphaṁva saroruhaṁ vigayha; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo taṇhamudacchidā asesaṁ, Saritaṁ sīghasaraṁ visosayitvā; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo mānamudabbadhī asesaṁ, Naḷasetuṁva sudubbalaṁ mahogho; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nājjhagamā bhavesu sāraṁ, Vicinaṁ pupphamivā udumbaresu; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yassantarato na santi kopā, Itibhavābhavatañca vītivatto; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yassa vitakkā vidhūpitā, Ajjhattaṁ suvikappitā asesā; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nāccasārī na paccasārī, Sabbaṁ accagamā imaṁ papañcaṁ; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nāccasārī na paccasārī, Sabbaṁ vitathamidanti ñatva loke; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nāccasārī na paccasārī, Sabbaṁ vitathamidanti vītalobho; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nāccasārī na paccasārī, Sabbaṁ vitathamidanti vītarāgo; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nāccasārī na paccasārī, Sabbaṁ vitathamidanti vītadoso; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nāccasārī na paccasārī, Sabbaṁ vitathamidanti vītamoho; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yassānusayā na santi keci, Mūlā ca akusalā samūhatāse; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yassa darathajā na santi keci, Oraṁ āgamanāya paccayāse; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yassa vanathajā na santi keci, Vinibandhāya bhavāya hetukappā; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇaṁ.</p>
+<p class="pali">Yo nīvaraṇe pahāya pañca, Anigho tiṇṇakathaṅkatho visallo; So bhikkhu jahāti orapāraṁ, Urago jiṇṇamivattacaṁ purāṇanti. Uragasuttaṁ paṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.1/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.1</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Sân.** Kệ 1 mở bằng <span class="pali">"Yo uppatitaṃ vineti kodhaṃ"</span>: "Vị (tỳ khưu) nào xua đi cơn giận dữ đã trổi dậy", như người dùng thảo dược chặn nọc rắn đang lan. Hình ảnh rắn có mặt ở cả hai đầu kệ: nọc rắn là sân, da rắn là cái cũ phải bỏ.

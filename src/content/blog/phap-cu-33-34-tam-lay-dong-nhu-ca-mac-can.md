@@ -47,6 +47,18 @@ Không chịu nổi, Meghiya vội quay về, trình hết sự tình lên Đứ
 
 <p class="kinh-note">Phẩm Tâm Ý 心意品 của bản Hán 法句經 chỉ có một câu đối ứng với Pháp Cú 33 (tâm khó giữ, khó ngăn — lấy tuệ làm cho ngay gốc). Bản Hán này **không có câu riêng** tương đương với hình ảnh "con cá bị quăng lên bờ" của Pháp Cú 34; ý ấy chỉ thấy đủ trong câu Pāḷi. Vì vậy phần Hán chỉ chép câu đối ứng với kệ 33.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 33–34: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Phandanaṁ capalaṁ cittaṁ,<br/>dūrakkhaṁ dunnivārayaṁ;<br/>Ujuṁ karoti medhāvī,<br/>usukārova tejanaṁ.</p>
+<p class="pali">Vārijova thale khitto,<br/>okamokataubbhato;<br/>Pariphandatidaṁ cittaṁ,<br/>māradheyyaṁ pahātave.</p>
+<p class="viet">Tâm hoảng hốt dao động,<br/>Khó hộ trì, khó nhiếp,<br/>Người trí làm tâm thẳng,<br/>Như thợ tên, làm tên.<br/><br/>Như cá quăng lên bờ,<br/>Vất ra ngoài thủy giới;<br/>Tâm này vùng vẫy mạnh,<br/>Hãy đoạn thế lực Ma.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp33/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ đi liền nhau như hai lát cắt của cùng một điều. Kệ 33 tả **bản tính** của tâm: nó <span class="pali">phandana</span> (lay động, run rẩy) và <span class="pali">capala</span> (dao động, bất định), nên <span class="pali">dūrakkha</span> (khó giữ) và <span class="pali">dunnivāraya</span> (khó ngăn). Đây không phải lời trách, mà là mô tả trung thực cái ta vẫn gặp mỗi khi ngồi xuống định tâm: vừa muốn yên thì nó đã nhảy đi chỗ khác. Điểm sáng nằm ở vế sau — người trí (<span class="pali">medhāvī</span>) **uốn nó cho thẳng** (<span class="pali">ujuṁ karoti</span>) như người thợ tên hơ lửa, vuốt cho mũi tên cong thành thẳng. Nghĩa là tâm khó giữ nhưng không phải không uốn được; chỉ cần đúng cách và kiên trì như một người thợ.

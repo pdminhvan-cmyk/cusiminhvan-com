@@ -40,6 +40,19 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khâu học lão đam. Diệc câu bất kiến ư thất kinh dã. Tứ sư tuy thánh. Tỷ chi ư Phật. Do bạch lộc chi dữ kỳ lân. Yên điểu chi dữ phượng hoàng dã. Nghiêu thuấn chu khổng thả do học chi. Huống Phật thân tương hảo biến hoa thần lực vô phương. Yên năng xả nhi bất học hồ. Ngũ kinh sự nghĩa hoặc hữu sở khuyết. Phật bất kiến ký. Hà túc quái nghi tai.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2b26-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
+## Toàn văn điều 7
+
+<div class="kinh"><div class="kinh-head">Điều 7 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。佛道至尊至大。堯舜周孔曷不修之乎。七經之中不見其辭。子既耽詩書悅禮樂。奚為復好佛道喜異術。豈能踰經傳美聖業哉。竊為吾子不取也。牟子曰。書不必孔丘之言。藥不必扁鵲之方。合義者從。愈病者良。君子博取眾善。以輔其身。子貢云。夫子何常師之有乎。堯事尹壽。舜事務成。且學呂望。丘學老聃。亦俱不見於七經也。四師雖聖。比之於佛。猶白鹿之與麒麟。燕鳥之與鳳凰也。堯舜周孔且猶學之。況佛身相好變化神力無方。焉能捨而不學乎。五經事義或有所闕。佛不見記。何足怪疑哉。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2b26-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 7 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Phật đạo chí tôn chí đại, tại sao Nghiêu, Thuấn, Chu, Khổng không tu theo? Trong Thất Kinh không thấy lời lẽ nào về Phật. Ông đã say mê Kinh Thi, Kinh Thư, vui thích Kinh Lễ, Kinh Nhạc, cớ sao lại quay sang ưa chuộng Phật đạo, thích học thuật lạ? Há có thể vượt qua kinh truyền, làm đẹp thêm sự nghiệp của Thánh nhân sao? Tôi trộm nghĩ ông không nên theo.”</p>
+<p class="viet">Mâu Tử đáp: “Sách không nhất thiết phải là lời của Khổng Khâu, thuốc không nhất thiết phải là phương của Biển Thước; hợp với nghĩa thì theo, chữa lành bệnh là tốt. Quân tử thu nhận rộng rãi các điều thiện để bổ trợ cho bản thân. Tử Cống nói: ‘Thầy ta có một bậc thầy cố định nào đâu?’. Vua Nghiêu học Doãn Thọ, vua Thuấn học Vụ Thành, Chu Công học Lã Vọng, Khổng Khâu học Lão Đam, những điều này cũng đều không thấy trong Thất Kinh. Bốn vị thầy ấy tuy là bậc thánh, nhưng so với Phật, thì như hươu trắng so với kỳ lân, chim én so với phượng hoàng vậy. Nghiêu, Thuấn, Chu, Khổng còn đi học họ, huống chi Phật thân tướng tốt đẹp, biến hóa thần lực vô cùng, sao lại có thể bỏ mà không học? Sự nghĩa trong Ngũ Kinh có chỗ còn khuyết thiếu; việc Phật không được ghi chép lại, có gì đáng để quái lạ và nghi ngờ?”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Câu hỏi: nếu đạo Phật cao nhất sao Nghiêu, Thuấn, Chu Công, Khổng Tử không tu. Mâu Tử đáp sách vở không nhất thiết là lời của thánh nhân, và thánh nhân xưa cũng không nói hết mọi điều; không được thấy ghi chép không có nghĩa là không có.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

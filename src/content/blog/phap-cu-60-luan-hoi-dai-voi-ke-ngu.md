@@ -45,6 +45,17 @@ Vua cùng hoàng hậu đến tinh xá. Đức Phật cho biết bốn âm thanh
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất mị dạ trường, bì quyện đạo trường; ngu sinh tử trường, mạc tri chánh pháp.</em><br/>
 <strong>Nghĩa từ:</strong> 不寐 <em>bất mị</em> = không ngủ, thức · 夜長 <em>dạ trường</em> = đêm dài · 疲惓 <em>bì quyện</em> = mệt mỏi · 道長 <em>đạo trường</em> = đường dài · 愚 <em>ngu</em> = kẻ ngu · 生死 <em>sinh tử</em> = vòng sinh tử, luân hồi · 長 <em>trường</em> = dài · 莫知 <em>mạc tri</em> = chẳng biết · 正法 <em>chánh pháp</em> = Chánh pháp.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 60: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dīghā jāgarato ratti,<br/>dīghaṁ santassa yojanaṁ;<br/>Dīgho bālāna saṁsāro,<br/>saddhammaṁ avijānataṁ.</p>
+<p class="viet">Đêm dài cho kẻ thức,<br/>Đường dài cho kẻ mệt,<br/>Luân hồi dài, kẻ ngu,<br/>Không biết chơn diệu pháp.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp60/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở ra bằng hai hình ảnh rất đời. Người mất ngủ thấy đêm sao mà dài; người lê bước mỏi mệt thấy một do-tuần (<span class="pali">yojana</span>) đường sao mà xa. Cùng một đêm, cùng một quãng đường, nhưng dài hay ngắn lại tùy ở cái tâm đang chịu đựng nó. Chính nhà vua trong đêm trằn trọc và người chồng trên đường đi tìm hoa là hai "phép thử" sống động cho hai vế đầu.

@@ -47,6 +47,17 @@ Các tỳ-kheo quyết định trở về Xá-vệ. Về đến nơi, họ vào 
 
 <p class="kinh-note">Bản Hán 法句經 không xếp câu này vào phẩm Ác (惡行品) mà đặt trong <strong>phẩm Ái Dục</strong> 愛欲品. Hai câu đầu giữ nguyên ảnh dụ người lái buôn của Pāḷi (<em>伴少而貨多，商人怵惕懼</em> — "ít người đi theo mà nhiều của, người buôn nơm nớp lo"); nhưng hai câu sau bản Hán chuyển trọng tâm: <em>嗜欲賊害命，故慧不貪欲</em> — "lòng tham dục cướp hại mạng sống, nên người trí không tham dục", thay cho vế "hãy tránh các điều ác" của Pāḷi. Ảnh dụ trùng khít, chỗ nhấn thì lệch một nhịp.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 123: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahādhanavāṇijavatthu<br/>Vāṇijova bhayaṁ maggaṁ,<br/>appasattho mahaddhano;<br/>Visaṁ jīvitukāmova,<br/>pāpāni parivajjaye.</p>
+<p class="viet">Ít bạn đường, nhiều tiền,<br/>Người buôn tránh đường hiểm.<br/>Muốn sống, tránh thuốc độc,<br/>Hãy tránh ác như vậy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp123/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên hai hình ảnh rất đời để nói một việc của tâm. Hình thứ nhất: một người lái buôn (<span class="pali">vāṇija</span>) chở nặng của cải (<span class="pali">mahaddhano</span>) mà đoàn hộ tống lại mỏng (<span class="pali">appasattho</span>) — người như thế, gặp con đường đầy hiểm nguy (<span class="pali">bhayaṁ maggaṁ</span>) thì tránh, không liều. Hình thứ hai còn dứt khoát hơn: người còn ham sống (<span class="pali">jīvitukāmo</span>) thì tránh thuốc độc (<span class="pali">visaṁ</span>), chẳng ai đang muốn sống lại đưa chén độc lên môi. Hai hình ảnh, một kết luận: <span class="pali">pāpāni parivajjaye</span> — **hãy tránh xa các điều ác, đúng với cái dứt khoát ấy.**

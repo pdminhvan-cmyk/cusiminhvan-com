@@ -46,6 +46,17 @@ Khi ngôi nhà xong, ông thỉnh Đức Phật và chư Tăng đến cúng dư�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuệ nhân dĩ tiệm, an từ sảo tiến, tẩy trừ tâm cấu, như công luyện kim.</em><br/>
 <strong>Nghĩa từ:</strong> 慧人 <em>tuệ nhân</em> = người trí · 以漸 <em>dĩ tiệm</em> = theo cách dần dần · 安徐 <em>an từ</em> = thong thả, vững vàng · 稍進 <em>sảo tiến</em> = tiến từng chút · 洗除 <em>tẩy trừ</em> = rửa sạch · 心垢 <em>tâm cấu</em> = vết nhơ của tâm · 鍊金 <em>luyện kim</em> = luyện kim loại quý</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 239: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabrāhmaṇavatthu<br/>Anupubbena medhāvī,<br/>thokaṁ thokaṁ khaṇe khaṇe;<br/>Kammāro rajatasseva,<br/>niddhame malamattano.</p>
+<p class="viet">Bậc trí theo tuần tự,<br/>Từng sát-na trừ dần.<br/>Như thợ vàng lọc bụi,<br/>Trừ cấu uế nơi mình.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp239/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chỉ bốn dòng nhưng chồng ba cụm chỉ sự từ từ: <span class="pali">anupubbena</span> (theo thứ lớp), <span class="pali">thokaṃ thokaṃ</span> (từng chút, từng chút), <span class="pali">khaṇe khaṇe</span> (từng sát-na). Hình ảnh đi kèm là <span class="pali">kammāro rajatasseva</span> - người thợ với bạc: kim loại không sạch trong một lần nung, mà qua nhiều lần thổi lửa, tạp chất mới tách hết.

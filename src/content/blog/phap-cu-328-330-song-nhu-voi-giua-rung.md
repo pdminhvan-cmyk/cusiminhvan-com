@@ -39,6 +39,19 @@ Rồi Ngài cho gọi năm trăm tỳ-kheo vào. Các thầy thưa rằng Ngài 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 328–330: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulabhikkhuvatthu<br/>Sace labhetha nipakaṁ sahāyaṁ,<br/>Saddhiṁ caraṁ sādhuvihāridhīraṁ;<br/>Abhibhuyya sabbāni parissayāni,<br/>Careyya tenattamano satīmā.</p>
+<p class="pali">No ce labhetha nipakaṁ sahāyaṁ,<br/>Saddhiṁ caraṁ sādhuvihāridhīraṁ;<br/>Rājāva raṭṭhaṁ vijitaṁ pahāya,<br/>Eko care mātaṅgaraññeva nāgo.</p>
+<p class="pali">Ekassa caritaṁ seyyo,<br/>Natthi bāle sahāyatā;<br/>Eko care na ca pāpāni kayirā,<br/>Appossukko mātaṅgaraññeva nāgo.</p>
+<p class="viet">Nếu được bạn hiền trí<br/>Đáng sống chung, hạnh lành,<br/>Nhiếp phục mọi hiểm nguy<br/>Hoan hỷ sống chánh niệm.<br/><br/>Không gặp bạn hiền trí.<br/>Đáng sống chung, hạnh lành<br/>Như vua bỏ nước bại<br/>Hãy sống riêng cô độc,<br/>Như voi sống rừng voi.<br/><br/>Tốt hơn sống một mình,<br/>Không người ngu kết bạn.<br/>Độc thân, không ác hạnh<br/>Sống vô tư vô lự,<br/>Như voi sống rừng voi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp328/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ba bài kệ đi theo một mạch. Bài đầu: nếu gặp được người bạn khôn khéo (<span class="pali">nipakaṁ sahāyaṁ</span>), sống tốt và vững vàng, thì hãy cùng đi với người ấy, vượt qua mọi hiểm nguy, hoan hỷ và chánh niệm. Bài hai lật lại: nếu không gặp, thì như ông vua bỏ lại vương quốc đã chinh phục (<span class="pali">rājāva raṭṭhaṁ vijitaṁ pahāya</span>), hãy đi một mình như voi trong rừng (<span class="pali">mātaṅgaraññeva nāgo</span>).
@@ -51,7 +64,7 @@ Bài thứ ba nói thẳng: sống một mình tốt hơn (<span class="pali">ek
 
 ## Đối chiếu các tạng
 
-- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1258-1260 bản Việt Indacanda (người bạn khôn ngoan, sống một mình như voi Mātaṅga ở trong rừng), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1258-1260 bản Việt Tỳ khưu Indacanda (người bạn khôn ngoan, sống một mình như voi Mātaṅga ở trong rừng), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Tượng Dụ 象喻品 không có câu khớp rõ với Dhp 328-330; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 328-330, bản dịch Bhikkhu Sujato: *"If you find an alert companion, an attentive friend to live happily together, then, overcoming all adversities, wander with them, joyful and mindful. / If you find no alert companion, no attentive friend to live happily together, then, like a king who flees his conquered realm, wander alone like a tusker in the wilds. / It’s better to wander alone, there’s no fellowship with fools. Wander alone and do no wrong, at ease like a tusker in the wilds."*
 

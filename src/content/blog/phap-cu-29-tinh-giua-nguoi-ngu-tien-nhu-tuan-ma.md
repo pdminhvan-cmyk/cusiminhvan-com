@@ -47,6 +47,17 @@ Mãn mùa an cư, cả hai về [Kỳ Viên](/tra-cuu/ky-vien/) đảnh lễ Đ�
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng kệ Pāḷi: câu 10.9 (SuttaCentral xếp là Verse 177) gộp ý Dhp 28–29 vào một bài sáu dòng. Hai dòng đầu <em>明智觀於愚，譬如山與地</em> ứng với Dhp 28 (bậc trí nhìn kẻ ngu như từ núi cao nhìn xuống đất bằng); bốn dòng sau trích trên ứng với Dhp 29 — chỉ khác hình ảnh: Pāḷi lấy <em>tuấn mã vượt ngựa hèn</em>, Hán lấy <em>sức mạnh vượt sư tử</em>, cùng một ý "người tỉnh giác bỏ xa kẻ buông lung".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 29: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pamattāpamattadvesahāyakabhikkhuvatthu<br/>Appamatto pamattesu,<br/>suttesu bahujāgaro;<br/>Abalassaṁva sīghasso,<br/>hitvā yāti sumedhaso.</p>
+<p class="viet">Tinh cần giữa phóng dật,<br/>Tỉnh thức giữa quần mê,<br/>Người trí như ngựa phi,<br/>Bỏ sau con ngựa hèn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp29/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên hai cặp tương phản rồi khép lại bằng một hình ảnh. Người tinh cần (<span class="pali">appamatto</span>) đứng **giữa** đám phóng dật (<span class="pali">pamattesu</span>); người tỉnh thức đứng **giữa** những kẻ đang ngủ (<span class="pali">suttesu</span>). Chữ "giữa" quan trọng: Đức Phật không bảo phải tìm một nơi lý tưởng, không ai quấy. Hai người bạn ở cùng một khu rừng, nghe cùng một lời dạy — khác nhau chỉ ở chỗ một người chịu thức.

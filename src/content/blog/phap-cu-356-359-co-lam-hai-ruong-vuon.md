@@ -43,6 +43,20 @@ Theo đó, Indaka từng cúng dường Tôn giả [A-na-luật](/tra-cuu/anurud
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ái dục ý vi điền, dâm nộ si vi chủng, cố thí độ thế giả, đắc phúc vô hữu lượng.</em><br/>
 <strong>Nghĩa từ:</strong> 愛欲 <em>ái dục</em> = tham ái, dục vọng · 意 <em>ý</em> = tâm ý · 田 <em>điền</em> = ruộng · 婬怒癡 <em>dâm nộ si</em> = tham, sân, si · 種 <em>chủng</em> = hạt giống · 施 <em>thí</em> = bố thí · 度世者 <em>độ thế giả</em> = người đã vượt qua đời · 得福 <em>đắc phúc</em> = được phước · 無有量 <em>vô hữu lượng</em> = không có hạn lượng</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 356–359: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aṅkuravatthu<br/>Tiṇadosāni khettāni,<br/>rāgadosā ayaṁ pajā;<br/>Tasmā hi vītarāgesu,<br/>dinnaṁ hoti mahapphalaṁ.</p>
+<p class="pali">Tiṇadosāni khettāni,<br/>dosadosā ayaṁ pajā;<br/>Tasmā hi vītadosesu,<br/>dinnaṁ hoti mahapphalaṁ.</p>
+<p class="pali">Tiṇadosāni khettāni,<br/>mohadosā ayaṁ pajā;<br/>Tasmā hi vītamohesu,<br/>dinnaṁ hoti mahapphalaṁ.</p>
+<p class="pali">Tiṇadosāni khettāni,<br/>icchādosā ayaṁ pajā;<br/>Tasmā hi vigaticchesu,<br/>dinnaṁ hoti mahapphalaṁ.<br/>Taṇhāvaggo catuvīsatimo.</p>
+<p class="viet">Cỏ làm hại ruộng vườn,<br/>Tham làm hại người đời.<br/>Bố thí người ly tham,<br/>Do vậy được quả lớn.<br/><br/>Cỏ làm hại ruộng vườn,<br/>Sân làm hại người đời.<br/>Bố thí người ly sân,<br/>Do vậy được quả lớn.<br/><br/>Cỏ làm hại ruộng vườn,<br/>Si làm hại người đời,<br/>Bố thí người ly si,<br/>Do vậy được quả lớn.<br/><br/>Cỏ làm hại ruộng vườn,<br/>Dục làm hại người đời.<br/>Bố thí người ly dục,<br/>Do vậy được quả lớn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp356/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn bài kệ lặp cùng một khung, chỉ đổi một chữ: tham (<span class="pali">rāga</span>), sân (<span class="pali">dosa</span>), si (<span class="pali">moha</span>), dục (<span class="pali">icchā</span>). Ruộng hỏng vì cỏ (<span class="pali">tiṇadosāni khettāni</span>), người hỏng vì những thứ ấy. Cách lặp này giống người nông dân đi dọc bờ ruộng, chỉ từng đám cỏ một.

@@ -49,6 +49,17 @@ Biết tâm chàng đã chín, Phật bảo Trưởng lão [Mục-kiền-liên](
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ như Pāḷi mà diễn ý câu "buông cả ba thời": <span class="han">不斷三世者，會復墮邊行</span> — "kẻ nào không dứt được ba thời (quá khứ, hiện tại, vị lai) thì sẽ còn rơi lại vào nẻo luân hồi". Chữ <span class="han">三世</span> (ba thời) ứng với <span class="pali">pure</span> (trước/quá khứ), <span class="pali">pacchato</span> (sau/vị lai) và <span class="pali">majjhe</span> (giữa/hiện tại) của câu Pāḷi. SuttaCentral xếp câu Hán này là Verse 565 trong phẩm Ái Dục.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 348: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Uggasenavatthu<br/>Muñca pure muñca pacchato,<br/>Majjhe muñca bhavassa pāragū;<br/>Sabbattha vimuttamānaso,<br/>Na punaṁ jātijaraṁ upehisi.</p>
+<p class="viet">Bỏ quá, hiện, vị lai,<br/>Đến bờ kia cuộc đời,<br/>Ý giải thoát tất cả,<br/>Chớ vướng tại sanh già.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp348/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn câu kệ mở ra bằng ba lần lặp một động từ: <span class="pali">muñca</span> — hãy buông. Buông cái "trước" (<span class="pali">pure</span>), buông cái "sau" (<span class="pali">pacchato</span>), buông luôn cái "giữa" (<span class="pali">majjhe</span>). Theo cách đọc của Chú giải, ba mốc ấy là quá khứ, vị lai và hiện tại: đừng tiếc nuối những gì đã qua, đừng mơ tưởng những gì chưa tới, cũng đừng dính mắc vào cái đang có trong tay. Không phải buông để trống rỗng, mà để tâm thôi bám — vì chính cái bám mới trói người lại trong vòng sanh tử.

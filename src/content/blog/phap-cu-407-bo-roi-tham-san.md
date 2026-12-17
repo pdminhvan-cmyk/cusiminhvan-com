@@ -43,6 +43,17 @@ Các Tỳ-kheo bàn tán về chuyện ấy và cho rằng ngay cả những v�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khứ dâm nộ si, kiêu mạn chư ác, như xà thoát bì, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 去 <em>khứ</em> = bỏ đi · 婬 <em>dâm</em> = tham dục · 怒 <em>nộ</em> = sân · 癡 <em>si</em> = si · 憍慢 <em>kiêu mạn</em> = kiêu căng ngã mạn · 諸惡 <em>chư ác</em> = các điều ác · 如蛇脫皮 <em>như xà thoát bì</em> = như rắn lột da · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 407: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahāpanthakattheravatthu<br/>Yassa rāgo ca doso ca,<br/>māno makkho ca pātito;<br/>Sāsaporiva āraggā,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Người bỏ rơi tham sân,<br/>Không mạn không ganh tị,<br/>Như hột cải đầu kim,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp407/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh của bài kệ rất nhỏ: một hột cải đặt lên mũi kim thì không đứng được, rơi ngay (<span class="pali">sāsaporiva āraggā</span>). Tham, sân, mạn và sự gièm pha (<span class="pali">rāgo ca doso ca, māno makkho ca</span>) nơi bậc A-la-hán cũng vậy - đã rơi khỏi (<span class="pali">pātito</span>), không còn chỗ bám.

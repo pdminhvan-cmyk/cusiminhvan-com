@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Tục ngữ có câu: Thấy ít thì lạ nhiều, nhìn thấy lạc đà lại bảo là con ngựa bị sưng lưng. Vua Nghiêu lông mày tám màu, vua Thuấn mắt có hai con ngươi, Cao Dao mỏ chim, Văn Vương bốn đầu vú, Hạ Vũ tai có ba lỗ, Chu Công lưng còng, Phục Hy mũi rồng, Trọng Ni đầu lõm; Lão Tử trán nổi hình sừng mặt lộ vẻ huyền vi, mũi có hai sống, tay nắm mười chữ, chân đạp hai số năm.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 8
+
+<div class="kinh"><div class="kinh-head">Điều 8 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。云佛有三十二相八十種好。何其異於人之甚也。殆富耳之語。非實之云也。牟子曰。諺云少所見多所怪。覩馲駝言馬腫背。堯眉八彩。舜目重瞳。臯陶馬喙。文王四乳。禹耳參漏。周公背僂。伏羲龍鼻。仲尼反宇。老子日角月玄鼻有雙柱。手把十文足蹈二五。此非異於人乎。佛之相好奚足疑哉。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 2c09-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 8 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Nói rằng Phật có ba mươi hai tướng tốt, tám mươi vẻ đẹp, sao lại khác người đến thế? Đó chắc là lời nói ngoa dụ, không phải chuyện có thực.”</p>
+<p class="viet">Mâu Tử đáp: “Tục ngữ có câu: Thấy ít thì lạ nhiều, nhìn thấy lạc đà lại bảo là con ngựa bị sưng lưng. Vua Nghiêu lông mày tám màu, vua Thuấn mắt có hai con ngươi, Cao Dao mỏ chim, Văn Vương bốn đầu vú, Hạ Vũ tai có ba lỗ, Chu Công lưng còng, Phục Hy mũi rồng, Trọng Ni đầu lõm; Lão Tử trán nổi hình sừng mặt lộ vẻ huyền vi, mũi có hai sống, tay nắm mười chữ, chân đạp hai số năm. Đây chẳng phải là khác với người thường sao? Tướng tốt của Phật có gì đáng để nghi ngờ!”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi ngờ ba mươi hai tướng tốt của Phật là chuyện phóng đại. Mâu Tử dẫn tục ngữ "thấy ít thì lạ nhiều" và kể các tướng lạ của thánh nhân Trung Hoa như Nghiêu, Thuấn, Khổng Tử để cho thấy bậc thánh có tướng khác người là điều đã có.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

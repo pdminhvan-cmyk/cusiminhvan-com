@@ -45,6 +45,18 @@ Một hôm các vị đến đảnh lễ Đức Phật và ngồi xuống một 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giới chúng bất ngôn, ngã hành đa thành, đắc định ý giả, yếu do bế tổn; ý giải cầu an, mạc tập phàm nhân, sử kết vị tận, mạc năng đắc thoát.</em><br/>
 <strong>Nghĩa từ:</strong> 戒 <em>giới</em> = giới luật · 多誠 <em>đa thành</em> = nhiều chân thành · 定意 <em>định ý</em> = tâm định · 閉損 <em>bế tổn</em> = đóng ngăn, giảm bớt · 求安 <em>cầu an</em> = tìm an ổn · 凡人 <em>phàm nhân</em> = phàm phu · 結 <em>kết</em> = kiết sử · 得脫 <em>đắc thoát</em> = được giải thoát</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 271–272: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulasīlādisampannabhikkhuvatthu<br/>Na sīlabbatamattena,<br/>bāhusaccena vā pana;<br/>Atha vā samādhilābhena,<br/>vivittasayanena vā.</p>
+<p class="pali">Phusāmi nekkhammasukhaṁ,<br/>aputhujjanasevitaṁ;<br/>Bhikkhu vissāsamāpādi,<br/>appatto āsavakkhayaṁ.<br/>Dhammaṭṭhavaggo ekūnavīsatimo.</p>
+<p class="viet">Chẳng phải chỉ giới cấm<br/>Cũng không phải học nhiều,<br/>Chẳng phải chứng thiền định,<br/>Sống thanh vắng một mình.<br/><br/>“Ta hưởng an ổn lạc,<br/>Phàm phu chưa hưởng được”:<br/>Tỳ-kheo, chớ tự tin<br/>Khi lậu hoặc chưa diệt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp271/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đi liền một hơi. Kệ 271 liệt kê những điều đáng quý: giới hạnh (<span class="pali">sīlabbata</span>), học nhiều (<span class="pali">bāhusacca</span>), đắc định (<span class="pali">samādhilābha</span>), chỗ nằm thanh vắng (<span class="pali">vivittasayana</span>). Không cái nào sai. Kệ 272 thêm một niềm vui cao hơn nữa: "Ta hưởng an ổn lạc, phàm phu chưa hưởng được" - <span class="pali">nekkhammasukhaṃ</span>, an lạc của sự xuất ly.

@@ -78,6 +78,101 @@ Kinh gồm hai mươi lăm kệ (427-451). Chú thích trong bản Việt cho bi
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.2 - Kinh Nỗ Lực: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">2. PADHĀNASUTTAṂ</p>
+<p class="viet">2. KINH NỖ LỰC</p>
+<p class="pali">427. Taṃ maṃ padhānapahitattaṃ nadiṃ nerañjaraṃ pati,<br/>viparakkamma jhāyantaṃ yogakkhemassa pattiyā.</p>
+<p class="viet">427. Trong lúc ta đây, với bản tánh cương quyết về việc nỗ lực, đang gắng hết sức tham thiền cạnh dòng sông Nerañjarā nhằm đạt đến sự an toàn đối với các trói buộc (Niết Bàn).  Lời thuật lại của đức Phật về thời kỳ thực hành khổ hạnh (SnA. ii, 386).</p>
+<p class="pali">428. Namucī karuṇaṃ vācaṃ bhāsamāno upāgamī,<br/>kiso tvamasi dubbaṇṇo santike maraṇaṃ tava.</p>
+<p class="viet">428. Namuci đã đi đến gần, thốt lên lời nói thương xót rằng: Ông trở nên ốm o, xuống sắc; cái chết là ở cạnh ông rồi.  Namuci: Ma Vương, sở dĩ được gọi như vậy vì không ai thoát khỏi (na muñcati) quyền cai quản của người này (sđd.).</p>
+<p class="pali">429. Sahassabhāgo maraṇassa ekaṃso tava jīvitaṃ,<br/>jīva bho jīvitaṃ seyyo jīvaṃ puññāni kāhasi.</p>
+<p class="viet">429. Đối với ông, có đến một ngàn phần chết, chỉ còn một phần sống. Này ông, hãy sống đi, mạng sống là tốt hơn. Trong khi sống, ông sẽ làm các việc phước đức.</p>
+<p class="pali">430. Carato va te brahmacariyaṃ aggihuttañca juhano,<br/>pahūtaṃ cīyate puññaṃ kimpadhānena kāhasi.</p>
+<p class="viet">430. Nhiều phước báu (sẽ) được tích lũy cho ông ngay trong khi ông thực hành Phạm hạnh,và dâng cúng vật tế thần lửa, ông sẽ làm gì với việc nỗ lực?</p>
+<p class="pali">431. Duggo maggo padhānāya dukkaro durabhisambhavo,<br/>imā gāthā bhaṇaṃ māro aṭṭhā buddhassa santike.</p>
+<p class="viet">431. Con đường đưa đến sự nỗ lực là khó đi, khó làm, khó hoàn thành, trong khi nói những lời kệ này Ma Vương đã đứng gần đức Phật.</p>
+<p class="pali">432. Taṃ tathāvādīnaṃ māraṃ bhagavā etadabravī,<br/>pamattabandhu pāpima yenatthena idhāgato.</p>
+<p class="viet">432. Khi Ác ma có lời nói như thế, đức Thế Tôn đã nói với Ác Ma ấy điều này: Này kẻ thân quyến của xao lãng, này Ác Ma, ngươi đến đây với mục dích gì?</p>
+<p class="pali">433. Aṇumattenapi puññena attho mayhaṃ na vijjati,<br/>yesaṃ ca attho puññānaṃ te māro vattumarahati.</p>
+<p class="viet">433. Ta không có mục đích về phước báu dầu chỉ là một phần nhỏ nhoi, Ma Vương nên nói với những người nào có mục đích về các việc phước báu.</p>
+<p class="pali">434. Atthi saddhā tathā viriyaṃ paññā ca mama vijjati,<br/>evaṃ maṃ pahitattampi kiṃ jīva mama pucchasi.</p>
+<p class="viet">434. Ta có đức tin cũng như tinh tấn, và trí tuệ được tìm thấy ở ta, ta còn là người có bản tánh cương quyết như vậy, sao ngươi còn hỏi hãy sống đối với ta?</p>
+<p class="pali">435. Nadīnamapi sotāni ayaṃ vāto visosaye,<br/>kiñca me pahitattassa lohitaṃ nūpasussaye.</p>
+<p class="viet">435. Gió này có thể làm khô cạn các dòng nước thậm chí của các con sông, nhưng sao máu của người có bản tánh cương quyết như ta không bị làm khô kiệt?</p>
+<p class="pali">436. Lohite sussamānamhi pittaṃ semhañca sussati,<br/>maṃsesu khīyamānesu bhiyyo cittaṃ pasīdati,<br/>bhiyyo sati ca paññā ca samādhi mama tiṭṭhati.</p>
+<p class="viet">436. Trong khi máu bị khô cạn, mật và đàm bị khô cạn, trong khi các phần xác thịt bị hủy hoại, thì tâm (của ta) càng thêm tịnh tín; niệm, tuệ, và định của ta càng thêm vững chải.</p>
+<p class="pali">437. Tassa mevaṃ viharato pattassuttamavedanaṃ,<br/>kāme nāpekkhate cittaṃ passa sattassa suddhataṃ,</p>
+<p class="viet">437. Trong khi sống như vậy ta đây đã đạt đến cảm thọ (khổ) cùng tột, tâm của ta (vẫn) không mong cầu các dục. Ngươi hãy nhìn xem trạng thái trong sạch của chúng sanh.</p>
+<p class="pali">438. Kāmā te paṭhamā senā dutiyā arati vuccati,<br/>tatiyā khuppipāsā te catutthī taṇhā pavuccati.</p>
+<p class="viet">438. Các dục là đạo binh thứ nhất của ngươi, thứ nhì gọi là sự không hứng thú, thứ ba của ngươi là đói và khát, thứ tư gọi là tham ái.</p>
+<p class="pali">439. Pañcamī thīnamiddhaṃ te chaṭṭhā bhīrū pavuccati,<br/>sattamī vicikicchā te makkho thambho te aṭṭhamī.</p>
+<p class="viet">439. Thứ năm của ngươi là dã dượi và buồn ngủ, thứ sáu gọi là sợ sệt, thứ bảy của ngươi là hoài nghi, thứ tám của ngươi là gièm pha, bướng bỉnh.</p>
+<p class="pali">440. Lābho siloko sakkāro micchā laddho ca yo yaso,<br/>yo cattānaṃ samukkaṃse pare ca avajānati.</p>
+<p class="viet">440. Lợi lộc, danh tiếng, tôn vinh, và danh vọng nào đã đạt được sai trái, kẻ nào đề cao bản thân và khi dễ những người khác, ...</p>
+<p class="pali">441. Esā namuci te senā kaṇhassābhippahāriṇī,<br/>na taṃ asūro jināti jetvā ca labhate sukhaṃ.</p>
+<p class="viet">441. ... Này Namuci, chúng là đạo binh của ngươi, là toán xung kích của Kaṇha. Kẻ khiếp nhược không chiến thắng nó, còn (người nào) sau khi chiến thắng thì đạt được sự an lạc.</p>
+<p class="pali">442. Esa muñjaṃ parihare dhiratthu mama jīvitaṃ,<br/>saṅgāme me mataṃ seyyo yañce jīve parājito.</p>
+<p class="viet">442. Ta đây có nên gắn lên cọng cỏ muñja? Thật xấu hổ thay mạng sống của ta! Đối với ta, việc chết ở chiến trường là tốt hơn việc có thể sống còn mà bị thua trận.  Chiến sĩ ở trận tiền gắn cọng cỏ muñja ở đầu, ở cờ hiệu, hoặc ở vũ khí để khẳng định việc không đầu hàng (SnA. ii, 390).</p>
+<p class="pali">443. Pagāḷhā ettha na dissanti eke samaṇabrāhmaṇā.<br/>tañca maggaṃ na jānanti yena gacchanti subbatā.</p>
+<p class="viet">443. Bị chìm đắm ở đây, một số Sa-môn và Bà-la-môn không được tỏa sáng và họ không biết được đạo lộ mà những vị có sự hành trì tốt đẹp đã đi qua.  Những vị có sự hành trì tốt đẹp (subbatā) là chư Phật Toàn Giác và Độc Giác (Sđd. 391).</p>
+<p class="pali">444. Samantā dhajiniṃ disvā yuttaṃ māraṃ savāhiniṃ,<br/>yuddhāya paccuggacchāmi mā maṃ ṭhānā acāvayi.</p>
+<p class="viet">444. Sau khi nhìn thấy Ma Vương cùng với đạo quân binh có cờ hiệu dàn trận ở xung quanh, ta tiến ra đối đầu ở chiến trường. Chớ để Ma Vương loại ta rời khỏi vị trí.</p>
+<p class="pali">445. Yante taṃ nappasahati senaṃ loko sadevako,<br/>tante paññāya gacchāmi āmaṃ pattaṃva asmanā.</p>
+<p class="viet">445. Thế gian luôn cả chư Thiên không chế ngự được đạo binh ấy của ngươi. Ta sẽ phá tan đạo binh ấy của ngươi bằng trí tuệ, tựa như đập vỡ cái bình bát chưa nung bằng viên đá.</p>
+<p class="pali">446. Vasiṃ karitvā saṃkappaṃ satiñca suppatiṭṭhitaṃ,<br/>raṭṭhā raṭṭhaṃ vicarissaṃ sāvake vinayaṃ puthu.</p>
+<p class="viet">446. Sau khi chế ngự được tầm (sự suy tư), và niệm đã khéo được thiết lập, trong khi huấn luyện các đệ tử đông đảo, ta sẽ du hành từ xứ sở này đến xứ sở khác.</p>
+<p class="pali">447. Te appamattā pahitattā mama sāsanakārakā,<br/>akāmassa te gamissanti yattha gantvā na socare.</p>
+<p class="viet">447. Họ là những người hành theo lời chỉ dạy của ta, không xao lãng, có bản tánh cương quyết. Dầu ngươi không muốn, họ sẽ đi đến nơi mà họ không sầu muộn sau khi đi đến.</p>
+<p class="pali">448. Sattavassāni bhagavantaṃ anubandhiṃ padā padaṃ,<br/>otāraṃ nādhigacchissaṃ sambuddhassa satīmato.</p>
+<p class="viet">447. Suốt bảy năm, ta đã theo sát đức Thế Tôn từng bước chân một. Ta đã không tìm được khuyết điểm nào của đấng Chánh Đẳng Giác, bậc có niệm.  Lời của Ma Vương (SnA. ii, 392).</p>
+<p class="pali">449. Medavaṇṇaṃva pāsāṇaṃ vāyaso anupariyagā,<br/>apettha mudu vindema api assādanā siyā.</p>
+<p class="viet">449. Ví như con quạ lượn vòng vòng quanh hòn đá giống như miếng mỡ (nghĩ rằng): Ở đây chúng ta cũng có thể kiếm được vật gì mềm mại, thậm chí là miếng ăn ngọt ngào?</p>
+<p class="pali">450. Aladdhā tattha assādaṃ vāyasetto apakkami,<br/>kākova selaṃ āsajja nibbijjāpema gotamaṃ.</p>
+<p class="viet">450. Không đạt được miếng ăn ngọt ngào ở nơi ấy, con quạ đã lìa bỏ nơi ấy. Tựa như con quạ với hòn đá, chúng ta đã đến với Gotama, đã chán nản và đã bỏ đi.</p>
+<p class="pali">451. Tassa sokaparetassa vīṇā kacchā abhassatha,<br/>tato so dummano yakkho tatthevantaradhāyathāti.</p>
+<p class="viet">451. Khi ấy, cây đàn vīṇā đã rơi xuống từ nách của kẻ bị sầu muộn tác động ấy. Sau đó, với tâm trí buồn bã, gã Dạ Xoa ấy đã biến mất ngay tại chỗ ấy.</p>
+<p class="pali">Padhānasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Nỗ Lực.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#02" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.2) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.2 Padhānasutta</p>
+<p class="pali">“Taṁ maṁ padhānapahitattaṁ, nadiṁ nerañjaraṁ pati; Viparakkamma jhāyantaṁ, yogakkhemassa pattiyā.</p>
+<p class="pali">Namucī karuṇaṁ vācaṁ, bhāsamāno upāgami; ‘Kiso tvamasi dubbaṇṇo, santike maraṇaṁ tava.</p>
+<p class="pali">Sahassabhāgo maraṇassa, ekaṁso tava jīvitaṁ; Jīva bho jīvitaṁ seyyo, jīvaṁ puññāni kāhasi.</p>
+<p class="pali">Carato ca te brahmacariyaṁ, Aggihuttañca jūhato; Pahūtaṁ cīyate puññaṁ, Kiṁ padhānena kāhasi.</p>
+<p class="pali">Duggo maggo padhānāya, dukkaro durabhisambhavo’”; Imā gāthā bhaṇaṁ māro, aṭṭhā buddhassa santike.</p>
+<p class="pali">Taṁ tathāvādinaṁ māraṁ, bhagavā etadabravi; “Pamattabandhu pāpima, yenatthena idhāgato.</p>
+<p class="pali">Aṇumattopi puññena, Attho mayhaṁ na vijjati; Yesañca attho puññena, Te māro vattumarahati.</p>
+<p class="pali">Atthi saddhā tathā viriyaṁ, paññā ca mama vijjati; Evaṁ maṁ pahitattampi, kiṁ jīvamanupucchasi.</p>
+<p class="pali">Nadīnamapi sotāni, ayaṁ vāto visosaye; Kiñca me pahitattassa, lohitaṁ nupasussaye.</p>
+<p class="pali">Lohite sussamānamhi, Pittaṁ semhañca sussati; Maṁsesu khīyamānesu, Bhiyyo cittaṁ pasīdati; Bhiyyo sati ca paññā ca, Samādhi mama tiṭṭhati.</p>
+<p class="pali">Tassa mevaṁ viharato, Pattassuttamavedanaṁ; Kāmesu nāpekkhate cittaṁ, Passa sattassa suddhataṁ.</p>
+<p class="pali">Kāmā te paṭhamā senā, Dutiyā arati vuccati; Tatiyā khuppipāsā te, Catutthī taṇhā pavuccati.</p>
+<p class="pali">Pañcamaṁ thinamiddhaṁ te, Chaṭṭhā bhīrū pavuccati; Sattamī vicikicchā te, Makkho thambho te aṭṭhamo.</p>
+<p class="pali">Lābho siloko sakkāro, Micchāladdho ca yo yaso; Yo cattānaṁ samukkaṁse, Pare ca avajānati.</p>
+<p class="pali">Esā namuci te senā, Kaṇhassābhippahārinī; Na naṁ asūro jināti, Jetvā ca labhate sukhaṁ.</p>
+<p class="pali">Esa muñjaṁ parihare, Dhiratthu mama jīvitaṁ; Saṅgāme me mataṁ seyyo, Yañce jīve parājito.</p>
+<p class="pali">Pagāḷhettha na dissanti, Eke samaṇabrāhmaṇā; Tañca maggaṁ na jānanti, Yena gacchanti subbatā.</p>
+<p class="pali">Samantā dhajiniṁ disvā, Yuttaṁ māraṁ savāhanaṁ; Yuddhāya paccuggacchāmi, Mā maṁ ṭhānā acāvayi.</p>
+<p class="pali">Yaṁ te taṁ nappasahati, Senaṁ loko sadevako; Taṁ te paññāya bhecchāmi, Āmaṁ pattaṁva asmanā.</p>
+<p class="pali">Vasīkaritvā saṅkappaṁ, Satiñca sūpatiṭṭhitaṁ; Raṭṭhā raṭṭhaṁ vicarissaṁ, Sāvake vinayaṁ puthū.</p>
+<p class="pali">Te appamattā pahitattā, Mama sāsanakārakā; Akāmassa te gamissanti, Yattha gantvā na socare”.</p>
+<p class="pali">“Satta vassāni bhagavantaṁ, Anubandhiṁ padāpadaṁ; Otāraṁ nādhigacchissaṁ, Sambuddhassa satīmato.</p>
+<p class="pali">Medavaṇṇaṁva pāsāṇaṁ, Vāyaso anupariyagā; Apettha muduṁ vindema, Api assādanā siyā.</p>
+<p class="pali">Aladdhā tattha assādaṁ, Vāyasetto apakkami; Kākova selamāsajja, Nibbijjāpema gotamaṁ”.</p>
+<p class="pali">Tassa sokaparetassa, Vīṇā kacchā abhassatha; Tato so dummano yakkho, Tatthevantaradhāyathāti. Padhānasuttaṁ dutiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.2/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.2</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời Ma Vương (kệ 428-431).** "Ông trở nên ốm o, xuống sắc; cái chết là ở cạnh ông rồi." Ma Vương khuyên làm phước thay vì nỗ lực: "ông sẽ làm gì với việc nỗ lực?"

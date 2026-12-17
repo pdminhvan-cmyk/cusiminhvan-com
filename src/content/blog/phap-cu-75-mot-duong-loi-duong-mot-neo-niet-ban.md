@@ -49,6 +49,17 @@ Hết mùa an cư, Tôn giả Sāriputta cùng Tôn giả Mahā Moggallāna và 
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý cùng câu Pāḷi nhưng kết bằng một vế khác: nơi Pāḷi khuyên <em>"hãy tu hạnh viễn ly"</em> (<span class="pali">vivekamanubrūhaye</span>), bản Hán nói thẳng tới kết quả <em>"trọn chẳng còn đọa sinh tử"</em> (終不墮生死). Lõi vẫn là một: phân biệt rõ đường lợi dưỡng với nẻo giải thoát.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 75: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vanavāsitissasāmaṇeravatthu<br/>Aññā hi lābhūpanisā,<br/>aññā nibbānagāminī;<br/>Evametaṁ abhiññāya,<br/>bhikkhu buddhassa sāvako;<br/>Sakkāraṁ nābhinandeyya,<br/>vivekamanubrūhaye.<br/>Bālavaggo pañcamo.</p>
+<p class="viet">Khác thay duyên thế lợi,<br/>Khác thay đường Niết Bàn.<br/>Tỷ kheo, đệ tử Phật,<br/>Hãy như vậy thắng tri.<br/>Chớ ưa thích cung kính,<br/>Hãy tu hạnh viễn ly.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp75/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu mở đầu đặt hai thứ cạnh nhau để thấy chúng không bao giờ là một: <span class="pali">lābhūpanisā</span> — cái dẫn tới lợi dưỡng, cung kính, danh vọng — và <span class="pali">nibbānagāminī</span> — cái đưa về Niết-bàn. Lợi dưỡng tự nó không phải là tội; vấn đề là nó đi theo một hướng khác hẳn với giải thoát. Ai lẫn lộn hai đường, tưởng được cúng dường nhiều nghĩa là tu tiến, thì càng bước càng xa chỗ mình muốn tới.

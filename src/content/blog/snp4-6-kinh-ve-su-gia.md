@@ -61,6 +61,56 @@ Kinh không có văn xuôi; gồm kệ 808-817 theo TTPV.
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.6 - Kinh về Sự Già: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">6. JARĀSUTTAṂ</p>
+<p class="viet">6. KINH VỀ SỰ GIÀ</p>
+<p class="pali">808. Appaṃ vata jīvitaṃ idaṃ<br/>oraṃ vassasatāpi mīyati,<br/>yo cepi aticca jīvati<br/>atha kho so jarasāpi mīyati.</p>
+<p class="viet">808. Quả thật, mạng sống này là ít ỏi, thậm chí kém hơn trăm tuổi cũng chết rồi. Nếu người nào vượt qua (hạn tuổi ấy) vẫn còn sống, người ấy rồi cũng chết vì già.</p>
+<p class="pali">809. Socanti janā mamāyite<br/>na hi santā niccā pariggahā,<br/>vinābhāvaṃ santamevidaṃ<br/>iti disvā nāgāramāvase.</p>
+<p class="viet">809. Loài người sầu muộn về vật đã được chấp là của ta, bởi vì các sự bám giữ được trường tồn là không có. Sự chia lìa này thật sự đang hiện diện, sau khi nhìn thấy như thế thì không nên sống đời tại gia.</p>
+<p class="pali">810. Maraṇenapi taṃ pahīyati<br/>yaṃ puriso mamidanti maññati,<br/>etaṃ disvāna paṇḍito<br/>na mamattāya nametha māmako.</p>
+<p class="viet">810. Cái nào mà người suy nghĩ rằng: Cái này là của tôi, cái ấy bị dứt bỏ cũng bởi sự chết. Sau khi nhìn thấy điều này, vị sáng suốt, là người thành tín, không nên thiên về trạng thái chấp là của tôi.</p>
+<p class="pali">811. Supinena yathāpi saṅgataṃ<br/>paṭibuddho puriso na passati,<br/>evampi piyāyitaṃ janaṃ<br/>petaṃ kālakataṃ na passati.</p>
+<p class="viet">811. Cũng giống như sự việc đã được gặp gỡ qua giấc chiêm bao, khi thức giấc, người không còn nhìn thấy, tương tự như thế, với người được yêu mến đã từ trần, đã quá vãng, thì không nhìn thấy nữa.</p>
+<p class="pali">812. Diṭṭhāpi sutāpi te janā<br/>yesaṃ nāmamidaṃ pavuccati,<br/>nāmamevāvasissati<br/>akkheyyaṃ petassa jantuno.</p>
+<p class="viet">812. Những người ấy dầu đã được thấy, dầu đã được nghe, đề cập đến họ, tên gọi này được nói ra. Chỉ mỗi tên gọi sẽ còn ở lại, sẽ được nhắc đến đối với người đã từ trần.</p>
+<p class="pali">813. Sokaparidevamaccharaṃ<br/>na jahanti giddhā mamāyite,<br/>tasmā munayo pariggahaṃ<br/>hitvā acariṃsu khemadassino.</p>
+<p class="viet">813. Những người bị thèm khát ở vật đã được chấp là của ta không buông bỏ sầu muộn, than vãn, và bỏn xẻn. Do đó, các bậc hiền trí, với việc nhìn thấy sự an toàn, sau khi từ bỏ sự bám giữ, đã du hành.</p>
+<p class="pali">814. Patilīnacarassa bhikkhuno<br/>bhajamānassa vivittamāsanaṃ,<br/>sāmaggiyamāhu tassa taṃ<br/>yo attānaṃ bhavane na dassaye.</p>
+<p class="viet">814. Ðối với vị tỳ khưu có hạnh sống tách ly, đang thân cận chỗ ngồi vắng vẻ, các vị đã nói rằng điều này là hợp nhất đối với vị ấy, vị ấy sẽ không thị hiện bản thân ở cảnh giới (tái sanh nào nữa).</p>
+<p class="pali">815. Sabbattha munī anissito<br/>na piyaṃ kubbati nopi appiyaṃ,<br/>tasmiṃ paradevamaccharaṃ<br/>paṇṇe vāri yathā na lippati.</p>
+<p class="viet">815. Bậc hiền trí, không bị lệ thuộc vào tất cả các nơi, không tạo ra vật yêu mến cũng không tạo ra vật không yêu mến, than vãn và bỏn xẻn không gây bẩn ở vị ấy, giống như nước không gây bẩn ở lá sen.</p>
+<p class="pali">816. Udabindu yathāpi pokkhare<br/>padume vāri yathā na lippati,<br/>evaṃ muni no palippati<br/>yadidaṃ diṭṭhasutaṃ mutesu vā.</p>
+<p class="viet">816. Cũng giống như giọt nước ở lá sen, giống như nước không gây bẩn ở hoa sen, tương tự như thế bậc hiền trí không vấy bẩn ở những điều đã được thấy, đã được nghe, hoặc đã được cảm giác.</p>
+<p class="pali">817. Dhono na hi tena maññati<br/>yadidaṃ diṭṭhasutaṃ mutesu vā,<br/>nāññena visuddhimicchati<br/>na hi so rajjati no virajjatī ti.</p>
+<p class="viet">817. Thật vậy, vị đã rũ sạch không suy nghĩ theo lối ấy, tức là về những điều đã được thấy, đã được nghe, hoặc đã được cảm giác, (cũng) không ước muốn sự thanh tịnh theo cách nào khác, bởi vì vị ấy không luyến ái, (cũng) không lìa luyến ái.</p>
+<p class="pali">Jarāsuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh về Sự Già.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#06" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.6) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.6 Jarāsutta</p>
+<p class="pali">Appaṁ vata jīvitaṁ idaṁ, Oraṁ vassasatāpi miyyati; Yo cepi aticca jīvati, Atha kho so jarasāpi miyyati.</p>
+<p class="pali">Socanti janā mamāyite, Na hi santi niccā pariggahā; Vinābhāvasantamevidaṁ, Iti disvā nāgāramāvase.</p>
+<p class="pali">Maraṇenapi taṁ pahīyati, Yaṁ puriso mamidanti maññati; Etampi viditvā paṇḍito, Na mamattāya nametha māmako.</p>
+<p class="pali">Supinena yathāpi saṅgataṁ, Paṭibuddho puriso na passati; Evampi piyāyitaṁ janaṁ, Petaṁ kālaṅkataṁ na passati.</p>
+<p class="pali">Diṭṭhāpi sutāpi te janā, Yesaṁ nāmamidaṁ pavuccati; Nāmaṁyevāvasissati, Akkheyyaṁ petassa jantuno.</p>
+<p class="pali">Sokapparidevamaccharaṁ, Na jahanti giddhā mamāyite; Tasmā munayo pariggahaṁ, Hitvā acariṁsu khemadassino.</p>
+<p class="pali">Patilīnacarassa bhikkhuno, Bhajamānassa vivittamāsanaṁ; Sāmaggiyamāhu tassa taṁ, Yo attānaṁ bhavane na dassaye.</p>
+<p class="pali">Sabbattha munī anissito, Na piyaṁ kubbati nopi appiyaṁ; Tasmiṁ paridevamaccharaṁ, Paṇṇe vāri yathā na limpati.</p>
+<p class="pali">Udabindu yathāpi pokkhare, Padume vāri yathā na limpati; Evaṁ muni nopalimpati, Yadidaṁ diṭṭhasutaṁ mutesu vā.</p>
+<p class="pali">Dhono na hi tena maññati, Yadidaṁ diṭṭhasutaṁ mutesu vā; Nāññena visuddhimicchati, Na hi so rajjati no virajjatīti. Jarāsuttaṁ chaṭṭhaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.6/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.6</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Mạng sống ít ỏi (808-810).** "Loài người sầu muộn về vật đã được chấp là của ta". Cái mình nghĩ "Cái này là của tôi" thì "bị dứt bỏ cũng bởi sự chết."

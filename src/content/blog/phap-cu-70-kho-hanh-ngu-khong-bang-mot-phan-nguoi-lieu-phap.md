@@ -50,6 +50,17 @@ Nghe lại chuyện cũ, Jambuka xúc động, phủ phục xuống đất. Ph�
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý hơi khác bản Pāḷi: câu Pāḷi lấy hình ảnh kẻ ngu tháng tháng chỉ ăn <em>chút đỉnh nơi đầu ngọn cỏ kusa</em> (khổ hạnh ép xác), còn câu Hán nói kẻ ngu <em>ham món ngon, tháng tháng càng nhiều</em> — song điểm rơi vẫn trùng: dù thế nào cũng "chưa được một phần mười sáu" của người biết tư duy Chánh pháp. Đây là bản đối chiếu T210, không phải dịch sát từng chữ.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 70: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Jambukattheravatthu<br/>Māse māse kusaggena,<br/>bālo bhuñjeyya bhojanaṁ;<br/>Na so saṅkhātadhammānaṁ,<br/>kalaṁ agghati soḷasiṁ.</p>
+<p class="viet">Kẻ ngu sống hằng tháng,<br/>Nhờ ngọn cỏ cô-xa,<br/>Chưa bằng phần mười sáu,<br/>Người hiểu Chánh Pháp mà!</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp70/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai thứ tưởng không so được: một bên là **khổ hạnh ép xác** kéo dài hằng tháng hằng năm, một bên là **trí tuệ liễu ngộ Chánh pháp**. Chữ Pāḷi then chốt là <span class="pali">saṅkhātadhammā</span> — người đã "cân nhắc, thẩm sát, thấu hiểu" Giáo pháp. Đối lại là <span class="pali">bāla</span>, kẻ ngu. Và thước đo Đức Phật dùng là <span class="pali">kalaṁ soḷasiṁ</span>: một phần mười sáu — khổ hạnh của kẻ ngu không đáng ngay cả cái phần nhỏ nhoi ấy so với một niệm hiểu pháp chân chính.

@@ -1,5 +1,14 @@
 ---
-title: "Thig 12.1 - Kệ Thánh Ni Puṇṇā (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 3–4: lập luận của vị Bà-la-môn.** Vị Bà-la-môn trách cô Puṇṇikā vì biết mà còn chất vấn người đang làm việc tốt. Ông cho rằng ai làm ác, già hay trẻ, "nhờ vào việc tắm gội bằng nước cũng được thoát khỏi" nghiệp ác.
+
+**Kệ 7: phản bác bằng hệ quả.** Cô Puṇṇikā kể ra kẻ giết cừu, giết heo, ngư phủ, kẻ bẫy thú, trộm cướp, đao phủ: nếu nước tẩy được ác nghiệp thì những người ấy cũng thoát hết. Lý lẽ ấy cho thấy tắm nước không thể rửa nghiệp.
+
+**Kệ 12–13: lời khuyên chân thật.** Cô khuyên: "ông chớ thực hiện việc làm ác, lộ liễu hay khuất lấp", vì đã làm ác thì không thoát được khổ dù cố chạy trốn. Nếu sợ khổ, hãy quy y Phật, Pháp, Tăng và giữ giới.
+ "Thig 12.1 - Kệ Thánh Ni Puṇṇā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 12.1 - Thánh ni Puṇṇā: tắm sông không rửa được ác"
 description: "Thig 12.1, Nhóm Mười Sáu: Thánh ni Puṇṇā hỏi vị Bà-la-môn tắm sông giữa trời lạnh: nếu nước rửa được ác thì ếch, rùa cũng lên cõi Trời; rồi khuyên quy y."
 pubDate: 2026-12-02T14:00:00-06:00
@@ -80,6 +89,52 @@ Dưới đây trích kệ 1, 2, 5, 6, 8, 10, 14 và 16; toàn văn xem ở link 
 <p class="viet">Trước đây, tôi đã là thân quyến của Phạm Thiên. Hôm nay, tôi là vị Bà-la-môn thật sự. Có ba Minh, đã đạt được sự hiểu biết, và có các sự tốt lành, tôi là người đã hoàn tất việc tắm.’”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig12.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig12.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 12.1 - Kệ Thánh Ni Puṇṇā: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Udahārī ahaṁ sīte,<br/>sadā udakamotariṁ;<br/>Ayyānaṁ daṇḍabhayabhītā,<br/>vācādosabhayaṭṭitā.</p>
+<p class="pali">Kassa brāhmaṇa tvaṁ bhīto,<br/>sadā udakamotari;<br/>Vedhamānehi gattehi,<br/>sītaṁ vedayase bhusaṁ”.</p>
+<p class="pali">“Jānantī vata maṁ bhoti,<br/>puṇṇike paripucchasi;<br/>Karontaṁ kusalaṁ kammaṁ,<br/>rundhantaṁ katapāpakaṁ.</p>
+<p class="pali">Yo ca vuḍḍho daharo vā,<br/>pāpakammaṁ pakubbati;<br/>Dakābhisecanā sopi,<br/>pāpakammā pamuccati”.</p>
+<p class="pali">“Ko nu te idamakkhāsi,<br/>ajānantassa ajānako;<br/>Dakābhisecanā nāma,<br/>pāpakammā pamuccati.</p>
+<p class="pali">Saggaṁ nūna gamissanti,<br/>sabbe maṇḍūkakacchapā;<br/>Nāgā ca susumārā ca,<br/>ye caññe udake carā.</p>
+<p class="pali">Orabbhikā sūkarikā,<br/>macchikā migabandhakā;<br/>Corā ca vajjhaghātā ca,<br/>ye caññe pāpakammino;<br/>Dakābhisecanā tepi,<br/>pāpakammā pamuccare.</p>
+<p class="pali">Sace imā nadiyo te,<br/>pāpaṁ pubbe kataṁ vahuṁ;<br/>Puññampimā vaheyyuṁ te,<br/>tena tvaṁ paribāhiro.</p>
+<p class="pali">Yassa brāhmaṇa tvaṁ bhīto,<br/>sadā udakamotari;<br/>Tameva brahme mā kāsi,<br/>mā te sītaṁ chaviṁ hane”.</p>
+<p class="pali">“Kummaggapaṭipannaṁ maṁ,<br/>ariyamaggaṁ samānayi;<br/>Dakābhisecanā bhoti,<br/>imaṁ sāṭaṁ dadāmi te”.</p>
+<p class="pali">“Tuyheva sāṭako hotu,<br/>nāhamicchāmi sāṭakaṁ;<br/>Sace bhāyasi dukkhassa,<br/>sace te dukkhamappiyaṁ.</p>
+<p class="pali">Mākāsi pāpakaṁ kammaṁ,<br/>āvi vā yadi vā raho;<br/>Sace ca pāpakaṁ kammaṁ,<br/>karissasi karosi vā.</p>
+<p class="pali">Na te dukkhā pamutyatthi,<br/>upeccāpi palāyato;<br/>Sace bhāyasi dukkhassa,<br/>sace te dukkhamappiyaṁ.</p>
+<p class="pali">Upehi saraṇaṁ buddhaṁ,<br/>dhammaṁ saṅghañca tādinaṁ;<br/>Samādiyāhi sīlāni,<br/>taṁ te atthāya hehiti”.</p>
+<p class="pali">“Upemi saraṇaṁ buddhaṁ,<br/>dhammaṁ saṅghañca tādinaṁ;<br/>Samādiyāmi sīlāni,<br/>taṁ me atthāya hehiti.</p>
+<p class="pali">Brahmabandhu pure āsiṁ,<br/>ajjamhi saccabrāhmaṇo;<br/>Tevijjo vedasampanno,<br/>sottiyo camhi nhātako”ti.</p>
+<p class="pali">… Puṇṇā therī ….</p>
+<p class="pali">Soḷasakanipāto niṭṭhito.</p>
+<p class="viet">“‘Tôi đã đội nước, vào lúc trời lạnh tôi đã thường xuyên lội xuống nước. Tôi bị sợ hãi vì nỗi lo về hình phạt của những người chủ, bị khổ sở vì nỗi lo về sự thô tháo của lời nói (la mắng).</p>
+<p class="viet">Này người Bà-la-môn, ông sợ hãi điều gì khiến ông đã thường xuyên lội xuống nước? Với các bộ phận của cơ thể đang run rẩy, ông biết sự lạnh là kinh khủng.’</p>
+<p class="viet">‘Này cô Puṇṇikā quý mến, quả nhiên trong khi cô biết lại còn chất vấn ta là người đang thực hiện việc tốt và đang cản ngăn điều ác đã làm.</p>
+<p class="viet">Và người nào già cả hay còn trẻ mà thực hiện việc làm ác, người ấy nhờ vào việc tắm gội bằng nước cũng được thoát khỏi nghiệp ác.’</p>
+<p class="viet">‘Ai đã nói cho ông điều này, kẻ không biết nói cho kẻ không biết, cái gọi là nhờ vào việc tắm gội bằng nước mà được thoát khỏi nghiệp ác?</p>
+<p class="viet">(Nếu vậy) chắc hẳn tất cả các con ếch, các con rùa, các con ba ba, các con cá sấu, và các loài thủy tộc khác đều sẽ đi đến cõi Trời.</p>
+<p class="viet">Những kẻ giết cừu, những kẻ giết heo, những ngư phủ, những người bẫy thú, những kẻ trộm cướp, những người đao phủ, và những kẻ khác có việc làm ác, những người ấy nhờ vào việc tắm gội bằng nước cũng được thoát khỏi nghiệp ác.</p>
+<p class="viet">Nếu những con sông này đã mang đi việc ác đã được ông làm trước đây, chúng cũng có thể mang đi những phước thiện, vì thế ông không có gì.</p>
+<p class="viet">Này người Bà-la-môn, điều nào khiến ông sợ hãi rồi đã thường xuyên lội xuống nước, này người Bà-la-môn, ông chớ làm chính cái điều ấy, chớ để cái lạnh hủy hoại thân thể của ông.’</p>
+<p class="viet">‘Này cô gái quý mến, cô đã đưa tôi, kẻ đã thực hành đạo lộ sai trái, vào con đường thánh thiện khỏi việc tắm gội bằng nước, tôi biếu cô tấm vải choàng này.’</p>
+<p class="viet">‘Hãy để tấm vải choảng cho chính ông, tôi không thích tấm vải choàng. Nếu ông sợ khổ, nếu khổ không được ông ưa thích, …</p>
+<p class="viet">… ông chớ thực hiện việc làm ác, lộ liễu hay khuất lấp. Và nếu ông sẽ thực hiện hoặc đang thực hiện việc làm ác, …</p>
+<p class="viet">… đối với ông, sự thoát khỏi khổ đau là không có, cho dầu ông đang cố tình chạy trốn. Nếu ông sợ khổ, nếu khổ không được ông ưa thích, …</p>
+<p class="viet">… ông hãy đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, hãy thọ trì các giới; việc ấy sẽ đem lại lợi ích cho ông.’</p>
+<p class="viet">‘Tôi đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, tôi thọ trì các giới; việc ấy sẽ đem lại lợi ích cho tôi.</p>
+<p class="viet">Trước đây, tôi đã là thân quyến của Phạm Thiên. Hôm nay, tôi là vị Bà-la-môn thật sự. Có ba Minh, đã đạt được sự hiểu biết, và có các sự tốt lành, tôi là người đã hoàn tất việc tắm.’”</p>
+<p class="viet">Trưởng lão ni Puṇṇā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Puṇṇā.</p>
+<p class="viet">Nhóm Mười Sáu được chấm dứt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig12.1/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig12.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

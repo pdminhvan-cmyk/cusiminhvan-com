@@ -70,6 +70,97 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.10 - Kinh Āḷavaka: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">10. ĀḶAVAKASUTTAṂ</p>
+<p class="viet">10. KINH ĀḶAVAKA</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā āḷaviyaṃ viharati āḷavakassa yakkhassa bhavane atha kho āḷavako yakkho yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ etadavoca: Nikkhama samaṇāti.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự ở Āḷavī, tại nơi trú ngụ của Dạ-xoa Āḷavaka. Khi ấy, Dạ-xoa Āḷavaka đã đi đến gặp đức Thế Tôn, sau khi đến đã nói với đức Thế Tôn điều này: Này Sa-môn, hãy đi ra.</p>
+<p class="pali">Sādhāvusoti bhagavā nikkhami.</p>
+<p class="viet">Này đạo hữu, tốt lắm. Đức Thế Tôn đã đi ra.</p>
+<p class="pali">Pavisa samaṇāti. Sādhāvusoti bhagavā pāvisi.</p>
+<p class="viet">Này Sa-môn, hãy đi vào. Này đạo hữu, tốt lắm. Đức Thế Tôn đã đi vào.</p>
+<p class="pali">Dutiyampi kho āḷavako yakkho bhagavantaṃ etadavoca: Nikkhama samaṇāti.</p>
+<p class="viet">Đến lần thứ nhì, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn điều này: Này Sa-môn, hãy đi ra.</p>
+<p class="pali">Sādhāvusoti bhagavā nikkhami.</p>
+<p class="viet">Này đạo hữu, tốt lắm. Đức Thế Tôn đã đi ra.</p>
+<p class="pali">Pavisa samaṇāti. Sādhāvusoti bhagavā pāvisi.</p>
+<p class="viet">Này Sa-môn, hãy đi vào. Này đạo hữu, tốt lắm. Đức Thế Tôn đã đi vào.</p>
+<p class="pali">Tatiyampi kho āḷavako yakkho bhagavantaṃ etadavoca: Nikkhama samaṇāti.</p>
+<p class="viet">Đến lần thứ ba, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn điều này: Này Sa-môn, hãy đi ra.</p>
+<p class="pali">Sādhāvusoti bhagavā nikkhami.</p>
+<p class="viet">Này đạo hữu, tốt lắm. Đức Thế Tôn đã đi ra.</p>
+<p class="pali">Pavisa samaṇāti.<br/>Sādhāvusoti bhagavā pāvisi.</p>
+<p class="viet">Này Sa-môn, hãy đi vào. Này đạo hữu, tốt lắm. Đức Thế Tôn đã đi vào.</p>
+<p class="pali">Catutthampi kho āḷavako yakkho bhagavantaṃ etadavoca: Nikkhama samaṇāti.</p>
+<p class="viet">Đến lần thứ tư, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn điều này: Này Sa-môn, hãy đi ra.</p>
+<p class="pali">Na khvāhaṃ taṃ āvuso nikkhamissāmi yaṃ te karaṇīyaṃ taṃ karohīti.</p>
+<p class="viet">Này đạo hữu, vậy thì Ta sẽ không đi ra. Điều gì mà ngươi cần làm thì ngươi hãy làm điều ấy đi.</p>
+<p class="pali">Pañhaṃ taṃ samaṇa pucchissāmi, sace me na vyākarissasi cittaṃ vā te khipissāmi, hadayaṃ vā te phālessāmi, pādesu vā gahetvā pāragaṅgāya khipissāmīti.</p>
+<p class="viet">Này Sa-môn, ta sẽ hỏi ông câu hỏi, nếu ông không trả lời ta, thì ta sẽ khuấy động tâm của ông, hoặc ta sẽ chẻ đôi trái tim của ông, hoặc ta sẽ nắm ở hai bàn chân rồi ném qua bên kia sông Gaṅgā.</p>
+<p class="pali">Na khvāhaṃ taṃ āvuso passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo me cittaṃ vā khipeyya hadayaṃ vā phāleyya pādesu vā gahetvā pāragaṅgāya khipeyya, api ca tvaṃ āvuso puccha, yadākaṅkhasīti.</p>
+<p class="viet">Này đạo hữu, Ta quả không nhìn thấy người nào trong thế gian tính luôn cõi của chư Thiên, cõi Ma Vương, cõi Phạm Thiên, cho đến dòng dõi Sa-môn, Bà-la-môn, các hạng chư Thiên và loài người mà có thể khuấy động tâm của Ta, hoặc có thể chẻ đôi trái tim của Ta, hoặc có thể nắm ở hai bàn chân rồi ném qua bên kia sông Gaṅgā. Này đạo hữu, tuy vậy ngươi hãy hỏi điều mà ngươi muốn.</p>
+<p class="pali">Atha kho āḷavako yakkho bhagavantaṃ gāthāya ajjhabhāsi:</p>
+<p class="viet">Khi ấy, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="pali">183. Kiṃ sūdha vittaṃ purisassa seṭṭhaṃ<br/>kiṃ sū suciṇṇaṃ sukhamāvahāti,<br/>kiṃ sū have sādutaraṃ rasānaṃ<br/>kathaṃ jīviṃ jīvitamāhu seṭṭhaṃ.</p>
+<p class="viet">183. "Cái gì ở thế gian này là của cải hạng nhất đối với con người? Cái gì được khéo thực hành đem lại sự an lạc? Cái gì quả thật là ngọt ngào hơn cả trong số các vị nếm? Sống cách nào người ta đã gọi là đời sống hạng nhất?"</p>
+<p class="pali">184. Saddhīdha vittaṃ purisassa seṭṭhaṃ<br/>dhammo suciṇṇo sukhamāvahāti,<br/>saccaṃ have sādutaraṃ rasānaṃ<br/>paññājīviṃ jīvitamāhu seṭṭhaṃ.</p>
+<p class="viet">184. "Đức tin ở thế gian này là của cải hạng nhất đối với con người. Giáo Pháp được khéo thực hành đem lại sự an lạc. Chân thật quả thật là ngọt ngào hơn cả trong số các vị nếm. Sống với trí tuệ người ta đã gọi là đời sống hạng nhất."</p>
+<p class="pali">185. Kathaṃ su tarati oghaṃ kathaṃ su tarati aṇṇavaṃ,<br/>kathaṃ su dukkhaṃ acceti kathaṃ su parisujjhati.</p>
+<p class="viet">185. "Làm thế nào vượt qua cơn lũ? Làm thế nào vượt qua biển cả? Làm thế nào khắc phục khổ đau? Làm thế nào trở nên thanh tịnh?"</p>
+<p class="pali">186. Saddhāya taratī oghaṃ appamādena aṇṇavaṃ,<br/>viriyena dukkhamacceti paññāya parisujjhati.</p>
+<p class="viet">186. "Nhờ đức tin vượt qua cơn lũ. Nhờ không xao lãng vượt qua biển cả. Nhờ tinh tấn khắc phục khổ đau. Nhờ trí tuệ trở nên thanh tịnh."</p>
+<p class="pali">187. Kathaṃ su labhate paññaṃ kathaṃ su vindate dhanaṃ,<br/>kathaṃ su kittiṃ pappoti kathaṃ mittāni ganthati,<br/>asmā lokā paraṃ lokaṃ kathaṃ pecca na socati.</p>
+<p class="viet">187. "Làm thế nào đạt được trí tuệ? Làm thế nào kiếm được tài sản? Làm thế nào thành đạt tiếng tăm? Làm thế nào kết giao bạn hữu? Từ đời này đến đời khác, làm thế nào không sầu muộn sau khi chết?"</p>
+<p class="pali">188. Saddhāno arahataṃ dhammaṃ nibbānapattiyā,<br/>sussūsā labhate paññaṃ appamatto vicakkhaṇo.</p>
+<p class="viet">188. "Trong khi có niềm tin vào Giáo Pháp của các bậc A-la-hán nhằm đạt đến Niết Bàn, nhờ vào sự mong mỏi lắng nghe, người không xao lãng, sâu sắc đạt được trí tuệ.</p>
+<p class="pali">189. Patirūpakārī dhuravā uṭṭhātā vindate dhanaṃ,<br/>saccena kittiṃ pappoti dadaṃ mittāni ganthati.</p>
+<p class="viet">189. Người có việc làm phù hợp, có trách nhiệm, năng động, kiếm được tài sản. Nhờ vào sự chân thật thành đạt tiếng tăm. Trong khi bố thí kết giao các bạn hữu.</p>
+<p class="pali">190. Yassete caturo dhammā saddhassa gharamesino,<br/>saccaṃ dhammo dhiti cāgo sa ve pecca na socati.</p>
+<p class="viet">190. Người nào, sống tại gia có đức tin, sở hữu bốn pháp này: chân thật, chính trực, kiên trì, xả thí, người ấy chắc chắn không sầu muộn sau khi chết.</p>
+<p class="pali">191. Iṅgha aññepi pucchassu puthu samaṇabrāhmaṇe,<br/>yadi saccā damā cāgā khantyā bhīneyā vijjati.</p>
+<p class="viet">191. Này, ngươi cũng hãy hỏi số đông các Sa-môn và Bà-la-môn về các điều khác, nếu có điều nào đó là tốt hơn sự chân thật, sự tự chế ngự, sự xả thí, và sự kham nhẫn."</p>
+<p class="pali">192. Kathaṃ nu dāni puccheyyaṃ puthu samaṇabrāhmaṇe,<br/>sohaṃ ajja pajānāmi yo cattho samparāyiko.</p>
+<p class="viet">192. "Vì sao con lại phải hỏi số đông các Sa-môn và Bà-la-môn? Hôm nay con đây biết rõ điều nào là việc lợi ích ở thời vị lai.</p>
+<p class="pali">193. Atthāya vata me buddho vāsāyāḷavimāgamī,<br/>sohaṃ ajja pajānāmi yattha dinnaṃ mahapphalaṃ.</p>
+<p class="viet">193. Quả thật vì lợi ích cho con mà đức Phật đã đi đến cư ngụ ở Āḷavī. Hôm nay con đây biết rõ vật đã được bố thí ở nơi nào là có quả báu lớn lao.</p>
+<p class="pali">194. So ahaṃ vivarissāmi gāmā gāmaṃ purāpuraṃ,<br/>namassamāno sambuddhaṃ dhammassa ca sudhammatanti.</p>
+<p class="viet">194. Con đây sẽ du hành từ làng này đến làng nọ, từ phố này đến phố khác, kính lễ đấng Toàn Giác và tính chất thánh thiện của Giáo Pháp."</p>
+<p class="pali">Evaṃ vutte āḷavako yakkho bhagavantaṃ etadavoca: Abhikkantaṃ bho gotama, abhikkantaṃ bho gotama, seyyathāpi bho gotama nikkujjitaṃ vā ukkujjeyya paṭicchannaṃ vā vivareyya mūḷhassa vā maggā ācikkheyya andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhintīti, evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito, esāhaṃ bhagavantaṃ gotamaṃ saraṇaṃ gacchāmi, dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatanti.</p>
+<p class="viet">Khi được nói như vậy, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn điều này: Bạch Ngài, thật là tuyệt vời! Bạch Ngài, thật là tuyệt vời! Bạch Ngài, giống như người có thể lật ngửa vật đã được úp lại, mở ra vật đã bị che kín, chỉ đường cho kẻ lạc lối, đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): Những người có mắt sẽ nhìn thấy được các hình dáng; tương tự như thế Pháp đã được đức Thế Tôn giảng rõ bằng nhiều phương tiện. Bạch Ngài, con đây xin đi đến nương nhờ đức Thế Tôn Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Xin đức Thế Tôn chấp nhận con là nam cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.</p>
+<p class="pali">Āḷavakasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Āḷavaka.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#10" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.10) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.10 Āḷavakasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā āḷaviyaṁ viharati āḷavakassa yakkhassa bhavane. Atha kho āḷavako yakkho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ etadavoca: “nikkhama, samaṇā”ti. “Sādhāvuso”ti bhagavā nikkhami. “Pavisa, samaṇā”ti. “Sādhāvuso”ti bhagavā pāvisi.</p>
+<p class="pali">Dutiyampi kho …pe… tatiyampi kho āḷavako yakkho bhagavantaṁ etadavoca: “nikkhama, samaṇā”ti. “Sādhāvuso”ti bhagavā nikkhami. “Pavisa, samaṇā”ti. “Sādhāvuso”ti bhagavā pāvisi.</p>
+<p class="pali">Catutthampi kho āḷavako yakkho bhagavantaṁ etadavoca: “nikkhama, samaṇā”ti. “Na khvāhaṁ taṁ, āvuso, nikkhamissāmi. Yaṁ te karaṇīyaṁ, taṁ karohī”ti.</p>
+<p class="pali">“Pañhaṁ taṁ, samaṇa, pucchissāmi. Sace me na byākarissasi, cittaṁ vā te khipissāmi, hadayaṁ vā te phālessāmi, pādesu vā gahetvā pāragaṅgāya khipissāmī”ti.</p>
+<p class="pali">“Na khvāhaṁ taṁ, āvuso, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo me cittaṁ vā khipeyya hadayaṁ vā phāleyya pādesu vā gahetvā pāragaṅgāya khipeyya. Api ca tvaṁ, āvuso, puccha yadākaṅkhasī”ti. Atha kho āḷavako yakkho bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="pali">“Kiṁ sūdha vittaṁ purisassa seṭṭhaṁ, Kiṁ su suciṇṇaṁ sukhamāvahāti; Kiṁ su have sādutaraṁ rasānaṁ, Kathaṁjīviṁ jīvitamāhu seṭṭhaṁ”.</p>
+<p class="pali">“Saddhīdha vittaṁ purisassa seṭṭhaṁ, Dhammo suciṇṇo sukhamāvahāti; Saccaṁ have sādutaraṁ rasānaṁ, Paññājīviṁ jīvitamāhu seṭṭhaṁ”.</p>
+<p class="pali">“Kathaṁ su tarati oghaṁ, kathaṁ su tarati aṇṇavaṁ; Kathaṁ su dukkhamacceti, kathaṁ su parisujjhati”.</p>
+<p class="pali">“Saddhāya tarati oghaṁ, appamādena aṇṇavaṁ; Vīriyena dukkhamacceti, paññāya parisujjhati”.</p>
+<p class="pali">“Kathaṁ su labhate paññaṁ, kathaṁ su vindate dhanaṁ; Kathaṁ su kittiṁ pappoti, kathaṁ mittāni ganthati; Asmā lokā paraṁ lokaṁ, kathaṁ pecca na socati”.</p>
+<p class="pali">“Saddahāno arahataṁ, dhammaṁ nibbānapattiyā; Sussūsaṁ labhate paññaṁ, appamatto vicakkhaṇo.</p>
+<p class="pali">Patirūpakārī dhuravā, uṭṭhātā vindate dhanaṁ; Saccena kittiṁ pappoti, dadaṁ mittāni ganthati.</p>
+<p class="pali">Yassete caturo dhammā, saddhassa gharamesino; Saccaṁ dhammo dhiti cāgo, sa ve pecca na socati.</p>
+<p class="pali">Iṅgha aññepi pucchassu, puthū samaṇabrāhmaṇe; Yadi saccā damā cāgā, khantyā bhiyyodha vijjati”.</p>
+<p class="pali">“Kathaṁ nu dāni puccheyyaṁ, Puthū samaṇabrāhmaṇe; Yohaṁ ajja pajānāmi, Yo attho samparāyiko.</p>
+<p class="pali">Atthāya vata me buddho, Vāsāyāḷavimāgamā; Yohaṁ ajja pajānāmi, Yattha dinnaṁ mahapphalaṁ.</p>
+<p class="pali">So ahaṁ vicarissāmi, Gāmā gāmaṁ purā puraṁ; Namassamāno sambuddhaṁ, Dhammassa ca sudhammatan”ti. Āḷavakasuttaṁ dasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.10/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.10</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Ra vào bốn lần.** Ba lần Dạ-xoa ra lệnh "Này Sa-môn, hãy đi ra", Ngài đều đáp "Này đạo hữu, tốt lắm". Lần thứ tư Ngài dừng: "Này đạo hữu, vậy thì Ta sẽ không đi ra. Điều gì mà ngươi cần làm thì ngươi hãy làm điều ấy đi."

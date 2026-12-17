@@ -43,6 +43,17 @@ Một hôm, Đức Phật cùng vị A-la-hán ấy vào thành khất thực. N
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giác sanh vi khổ, tùng thị diệt ý, năng hạ trọng đảm, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 覺 <em>giác</em> = biết rõ · 生為苦 <em>sanh vi khổ</em> = sự sống là khổ · 從是 <em>tùng thị</em> = từ đó · 滅意 <em>diệt ý</em> = dứt tâm (tham cầu) · 能下 <em>năng hạ</em> = đặt xuống được · 重擔 <em>trọng đảm</em> = gánh nặng · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 402: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabrāhmaṇavatthu<br/>Yo dukkhassa pajānāti,<br/>idheva khayamattano;<br/>Pannabhāraṁ visaṁyuttaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ai tự trên đời này,<br/>Giác khổ, diệt trừ khổ,<br/>Bỏ gánh nặng, giải thoát,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp402/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu chuyện có một sự trùng hợp rất đẹp. Người chủ thấy một kẻ tôi tớ, còn Đức Phật thấy một người đã đặt gánh nặng xuống (<span class="pali">pannabhāraṁ</span>). Cùng một con người, hai cách nhìn.

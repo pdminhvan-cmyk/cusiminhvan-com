@@ -49,6 +49,18 @@ Nghe xong, người Bà-la-môn chứng Sơ quả (Dự lưu). Suốt bảy ngà
 
 <p class="kinh-note"><strong>Nghĩa từ (Pāḷi):</strong> <span class="pali">pūjāraha</span> <em>pū-gia-ra-ha</em> = bậc xứng đáng được cúng dường/kính lễ · <span class="pali">pūjayato</span> <em>pū-gia-ia-tô</em> = (với) người đang kính lễ · <span class="pali">sāvaka</span> <em>sa-va-ka</em> = đệ tử (bậc Thanh văn) · <span class="pali">papañca</span> <em>pa-pan-cha</em> = hý luận, sự buông lung sinh sôi của tâm (tham–mạn–tà kiến) · <span class="pali">samatikkanta</span> <em>sa-ma-tík-kan-ta</em> = đã vượt qua hẳn · <span class="pali">tiṇṇa-soka-pariddava</span> <em>tin-na-sô-ka-pa-rít-đa-va</em> = đã vượt khỏi sầu (soka) và bi/than khóc (pariddeva) · <span class="pali">nibbuta</span> <em>níp-bu-ta</em> = đã tịch tịnh, dập tắt (lửa phiền não) · <span class="pali">akutobhaya</span> <em>a-ku-tô-bha-ia</em> = không sợ hãi từ bất cứ đâu, vô úy · <span class="pali">puñña</span> <em>pun-nha</em> = phước, công đức · <span class="pali">na sakkā saṅkhātuṁ</span> <em>na sắc-ka san-kha-tum</em> = không thể tính đếm, không thể lường định.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 195–196: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kassapadasabalassasuvaṇṇacetiyavatthu<br/>Pūjārahe pūjayato,<br/>buddhe yadi va sāvake;<br/>Papañcasamatikkante,<br/>tiṇṇasokapariddave.</p>
+<p class="pali">Te tādise pūjayato,<br/>nibbute akutobhaye;<br/>Na sakkā puññaṁ saṅkhātuṁ,<br/>imettamapi kenaci.<br/>Buddhavaggo cuddasamo.<br/>Paṭhamabhāṇavāraṁ.</p>
+<p class="viet">Cúng dường bậc đáng cúng,<br/>Chư Phật hoặc đệ tử,<br/>Các bậc vượt hý luận,<br/>Đoạn diệt mọi sầu bi.<br/><br/>Cúng dường bậc như vậy,<br/>Tịch tịnh, không sợ hãi,<br/>Các công đức như vậy,<br/>Không ai ước lường được.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp195/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ này đi liền thành một mạch: câu 195 tả **ai là người đáng kính lễ**, câu 196 nói **quả của việc kính lễ ấy lớn đến đâu**. Đối tượng không phải bất kỳ ai, mà là bậc đã <span class="pali">papañca-samatikkanta</span> — vượt khỏi hý luận, tức thoát khỏi cái vòng tham ái, ngã mạn và tà kiến khiến tâm cứ sinh sôi chuyện này chuyện khác; và là bậc <span class="pali">tiṇṇa-sokapariddava</span> — đã sang bờ bên kia của sầu muộn và than khóc. Dù đó là một vị Phật hay một đệ tử (<span class="pali">sāvaka</span>) đã giải thoát, phẩm chất bên trong mới là điều làm cho sự kính lễ có giá trị.

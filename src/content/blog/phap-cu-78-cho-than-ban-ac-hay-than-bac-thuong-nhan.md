@@ -47,6 +47,17 @@ Từ chỗ tự cao đó, ông buông lời nhục mạ hai vị Đại đệ t�
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý với câu Pāḷi: tránh kẻ bất nghĩa, không thân người ngu, mà nên theo bạn hiền và gần bậc thượng sĩ. Hai vế "chớ thân" và "hãy thân" đối nhau, đúng mạch kệ Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 78: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Channattheravatthu<br/>Na bhaje pāpake mitte,<br/>na bhaje purisādhame;<br/>Bhajetha mitte kalyāṇe,<br/>bhajetha purisuttame.</p>
+<p class="viet">Chớ thân với bạn ác,<br/>Chớ thân kẻ tiểu nhân.<br/>Hãy thân người bạn lành,<br/>Hãy thân bậc thượng nhân.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp78/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chia làm hai nhịp rõ rệt: hai câu đầu là điều nên tránh, hai câu sau là điều nên làm. Chữ Pāḷi dùng xuyên suốt là <span class="pali">bhajati</span> — thân cận, gần gũi, kết giao. Đức Phật không nói bóng gió chung chung mà chỉ đích danh: đừng gần <span class="pali">pāpake mitte</span> (bạn ác) và <span class="pali">purisādhame</span> (kẻ hạ liệt trong loài người); hãy gần <span class="pali">mitte kalyāṇe</span> (bạn lành) và <span class="pali">purisuttame</span> (bậc tối thượng trong loài người).

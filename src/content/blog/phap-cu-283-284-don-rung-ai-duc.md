@@ -41,6 +41,18 @@ Ngài dạy: "Khi nào còn rừng rậm tham, sân, si, các ông còn chịu �
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 283–284: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcamahallakabhikkhuvatthu<br/>Vanaṁ chindatha mā rukkhaṁ,<br/>vanato jāyate bhayaṁ;<br/>Chetvā vanañca vanathañca,<br/>nibbanā hotha bhikkhavo.</p>
+<p class="pali">Yāva hi vanatho na chijjati,<br/>Aṇumattopi narassa nārisu;<br/>Paṭibaddhamanova tāva so,<br/>Vaccho khīrapakova mātari.</p>
+<p class="viet">Đốn rừng không đốn cây<br/>Từ rừng, sinh sợ hãi;<br/>Đốn rừng và ái dục,<br/>Tỷ kheo, hãy tịch mịch.<br/><br/>Khi nào chưa cắt tiệt,<br/>Ái dục giữa gái trai,<br/>Tâm ý vẫn buộc ràng,<br/>Như bò con vú mẹ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp283/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 283 chơi chữ trong Pāḷi: <span class="pali">vana</span> là rừng, cũng là ái dục; <span class="pali">nibbana</span> (không còn rừng) gần âm với <span class="pali">nibbāna</span>. Đốn một cây thì rừng vẫn còn; nỗi sợ sinh ra từ cả khu rừng chứ không từ một gốc riêng lẻ. Vì thế lời dạy là đốn cả rừng và cả bụi rậm bên dưới (<span class="pali">vanañca vanathañca</span>).

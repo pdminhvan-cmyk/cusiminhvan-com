@@ -49,6 +49,17 @@ Các Tỳ-kheo lấy làm lạ: buổi sáng hôm ấy sao dài đến thế, m�
 
 <p class="kinh-note">Kệ Pāḷi 145 lặp lại gần như nguyên vẹn kệ <strong>Pháp Cú 80</strong>, chỉ đổi vế cuối: thay <span class="pali">paṇḍitā</span> ("bậc trí") bằng <span class="pali">subbatā</span> ("người giới đức, người có hạnh tốt"). Vì vậy bản Hán 法句經 không xếp riêng một câu cho kệ 145 trong phẩm Hình Phạt (刀杖品); câu Hán tương đương nằm ở phẩm Minh Triết <span class="han">明哲品</span> và dùng chung với Dhp 80: <span class="han">弓工調角、水人調船、材匠調木、智者調身</span>. Bản Hán chọn hình ảnh "thợ cung uốn sừng" và "người lái điều khiển thuyền" thay cho "người dẫn nước", nhưng ý vế cuối giống hệt.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 145: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sukhasāmaṇeravatthu<br/>Udakañhi nayanti nettikā,<br/>Usukārā namayanti tejanaṁ;<br/>Dāruṁ namayanti tacchakā,<br/>Attānaṁ damayanti subbatā.<br/>Daṇḍavaggo dasamo.</p>
+<p class="viet">Người trị thủy dẫn nước,<br/>Kẻ làm tên nắn tên,<br/>Người thợ mộc uốn ván,<br/>Bậc tự điều, điều thân.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp145/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp bốn hình ảnh cạnh nhau, ba cái đầu đều là nghề của đời thường. Người trị thủy (<span class="pali">nettikā</span>) khơi mương cho nước chảy về ruộng; thợ làm tên (<span class="pali">usukārā</span>) hơ lửa uốn cho mũi tên thẳng; thợ mộc (<span class="pali">tacchakā</span>) gọt khúc gỗ cong thành bánh xe tròn. Điểm chung: đối tượng đều **vô tri** — nước, tre, gỗ — không hề muốn đổi khác, vậy mà bàn tay khéo vẫn uốn được chúng theo mục đích.

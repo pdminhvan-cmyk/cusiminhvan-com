@@ -58,6 +58,50 @@ Người hỏi là Cunda, "con trai người thợ rèn", một cư sĩ. Kinh kh
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 1.5 - Kinh Cunda: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">5. CUNDASUTTAṂ</p>
+<p class="viet">5. KINH CUNDA</p>
+<p class="pali">83. Pucchāmi muniṃ pahūtapaññaṃ (iti cundo kammāraputto)<br/>buddhaṃ dhammassāmiṃ vītataṇhaṃ,<br/>dipaduttamaṃ sārathinaṃ pavaraṃ<br/>kati loke samaṇā tadiṅgha brūhi.</p>
+<p class="viet">83. (Cunda, con trai người thợ rèn nói): Con hỏi bậc Hiền Trí, vị có tuệ bao la, đức Phật, đấng Pháp chủ, có tham ái đã được xa lìa, bậc tối thượng của loài người, vị quý cao trong số các xa phu rằng: Ở thế gian có bao nhiêu hạng Sa-môn? Nào, xin Ngài hãy nói điều ấy.</p>
+<p class="pali">84. Caturo samaṇā na pañcamatthī (cundāti bhagavā)<br/>te te āvikaromi sakkhipuṭṭho,<br/>maggajino maggadesako ca<br/>magge jīvati yo ca maggadūsi.</p>
+<p class="viet">84. (Đức Phật nói: Này Cunda,) có bốn hạng Sa-môn, không có hạng thứ năm. Được hỏi trực diện, Ta nói rõ các hạng ấy cho ngươi: Hạng chiến thắng Đạo Lộ, và hạng thuyết giảng Đạo Lộ, hạng sống theo Đạo Lộ, và hạng làm ô uế Đạo Lộ.</p>
+<p class="pali">85. Kaṃ maggajinaṃ vadanti buddhā (iti cundo kammāraputto)<br/>maggakkhāyī kathaṃ atulyo hoti,<br/>magge jīvati me brūhi puṭṭho<br/>atha me āvikarohi maggadūsiṃ.</p>
+<p class="viet">85. (Cunda, con trai người thợ rèn nói): Chư Phật nói gì về hạng chiến thắng Đạo Lộ, bậc thuyết giảng Đạo Lộ là vô song nghĩa là thế nào? Được hỏi xin Ngài hãy nói cho con về hạng sống theo Đạo Lộ, rồi xin Ngài hãy nói cho con rõ về hạng làm ô uế Đạo Lộ.</p>
+<p class="pali">86. Yo tiṇṇakathaṃkatho visallo<br/>nibbānābhirato anānugiddho,<br/>lokassa sadevakassa netā<br/>tādiṃ maggajinaṃ vadanti buddhā.</p>
+<p class="viet">86. Ai đã vượt qua sự nghi ngờ, không còn mũi tên, thỏa thích Niết Bàn, không còn thèm muốn, vị hướng đạo của thế gian luôn cả chư Thiên, chư Phật nói vị như thế ấy là hạng chiến thắng Đạo Lộ.</p>
+<p class="pali">87. Paramaṃ paramanti yodha ñatvā<br/>akkhāti vibhajati idheva dhammaṃ,<br/>taṃ kaṅkhacchidaṃ muniṃ anejaṃ<br/>dutiyaṃ bhikkhūkamāhu maggadesiṃ.</p>
+<p class="viet">87. Ở đây, ai biết được tối thượng (Niết Bàn) là tối thượng, vị nói lên và phân tích Giáo Pháp ở ngay đây, vị ấy là bậc hiền trí, cắt đứt nỗi hoài nghi, không còn dục vọng, người ta đã gọi vị tỳ khưu thứ nhì là hạng thuyết giảng Đạo Lộ.</p>
+<p class="pali">88. Yo dhammapade sudesite<br/>magge jīvati saññato satīmā,<br/>anavajjapadāni sevamāno<br/>tatiyaṃ bhikkhunamāhu maggajīviṃ.</p>
+<p class="viet">88. Khi nền tảng Giáo Pháp đã khéo được thuyết giảng, vị nào sống theo Đạo Lộ, tự chế ngự, có niệm, đang thân cận các pháp không có tính chất tội lỗi, người ta đã gọi vị tỳ khưu thứ ba là hạng sống theo Đạo Lộ.</p>
+<p class="pali">89. Chadanaṃ katvāna subbatānaṃ<br/>pakkhandi kuladūsako pagabbho,<br/>māyāvī asaññato palāpo<br/>patirūpena caraṃ sa maggadūsī.</p>
+<p class="viet">89. Sau khi đã cải trang ở giữa những vị có sự hành trì tốt đẹp, kẻ xông xáo, kẻ làm hư hỏng các gia đình, xấc xược, xảo quyệt, không tự chế ngự, loại vỏ trấu, sống trá hình, kẻ ấy là hạng làm nhơ Đạo Lộ.</p>
+<p class="pali">90. Ete ca paṭivijjhi yo gahaṭṭho<br/>sutavā ariyasāvako sapañño,<br/>sabbe te tādisāti ñatvā<br/>iti disvā na hāpeti tassa saddhā,<br/>kathaṃ hi duṭṭhena asampaduṭṭhaṃ<br/>suddhaṃ asuddhena samaṃ kareyyāti.</p>
+<p class="viet">90. Và người tại gia nào đã thấu hiểu những hạng này, là đệ tử các bậc Thánh, có sự nghe nhiều, có tuệ, sau khi biết rằng: Tất cả các hạng ấy là như thế ấy, sau khi nhìn thấy như thế, không làm suy giảm niềm tin của người ấy, bởi vì làm thế nào vị không hư hỏng với kẻ xấu xa, vị trong sạch với kẻ không trong sạch lại có thể xem như nhau?</p>
+<p class="pali">Cundasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Cunda.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#05" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp1.5) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 1.5 Cundasutta</p>
+<p class="pali">“Pucchāmi muniṁ pahūtapaññaṁ, (iti cundo kammāraputto) Buddhaṁ dhammassāmiṁ vītataṇhaṁ; Dvipaduttamaṁ sārathīnaṁ pavaraṁ, Kati loke samaṇā tadiṅgha brūhi”.</p>
+<p class="pali">“Caturo samaṇā na pañcamatthi, (cundāti bhagavā) Te te āvikaromi sakkhipuṭṭho; Maggajino maggadesako ca, Magge jīvati yo ca maggadūsī”.</p>
+<p class="pali">“Kaṁ maggajinaṁ vadanti buddhā, (iti cundo kammāraputto) Maggakkhāyī kathaṁ atulyo hoti; Magge jīvati me brūhi puṭṭho, Atha me āvikarohi maggadūsiṁ”.</p>
+<p class="pali">“Yo tiṇṇakathaṅkatho visallo, Nibbānābhirato anānugiddho; Lokassa sadevakassa netā, Tādiṁ maggajinaṁ vadanti buddhā.</p>
+<p class="pali">Paramaṁ paramanti yodha ñatvā, Akkhāti vibhajate idheva dhammaṁ; Taṁ kaṅkhachidaṁ muniṁ anejaṁ, Dutiyaṁ bhikkhunamāhu maggadesiṁ.</p>
+<p class="pali">Yo dhammapade sudesite, Magge jīvati saññato satīmā; Anavajjapadāni sevamāno, Tatiyaṁ bhikkhunamāhu maggajīviṁ.</p>
+<p class="pali">Chadanaṁ katvāna subbatānaṁ, Pakkhandī kuladūsako pagabbho; Māyāvī asaññato palāpo, Patirūpena caraṁ sa maggadūsī.</p>
+<p class="pali">Ete ca paṭivijjhi yo gahaṭṭho, Sutavā ariyasāvako sapañño; Sabbe netādisāti ñatvā, Iti disvā na hāpeti tassa saddhā; Kathaṁ hi duṭṭhena asampaduṭṭhaṁ, Suddhaṁ asuddhena samaṁ kareyyā”ti. Cundasuttaṁ pañcamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.5/pli/ms" target="_blank" rel="noopener">SuttaCentral snp1.5</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Câu hỏi (kệ 83-85).** Cunda tôn xưng đức Phật là "đấng Pháp chủ, có tham ái đã được xa lìa" rồi hỏi về các hạng [Sa-môn](/tra-cuu/sa-mon/). Đức Phật kể ra bốn hạng: "Hạng chiến thắng Đạo Lộ, và hạng thuyết giảng Đạo Lộ, hạng sống theo Đạo Lộ, và hạng làm ô uế Đạo Lộ."

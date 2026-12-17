@@ -41,6 +41,17 @@ Các tỳ-kheo bạch Phật. Ngài dạy không cần trách họ, rồi nói b
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 306: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Abhūtavādī nirayaṁ upeti,<br/>Yo vāpi katvā na karomi cāha;<br/>Ubhopi te pecca samā bhavanti,<br/>Nihīnakammā manujā parattha.</p>
+<p class="viet">Nói láo đọa địa ngục<br/>Có làm nói không làm,<br/>Cả hai chết đồng đẳng,<br/>Làm người, nghiệp hạ liệt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp306/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Mở đầu phẩm Địa Ngục, bài kệ nói về hai kiểu dối trá. Kiểu thứ nhất là nói điều không có thật (<span class="pali">abhūtavādī</span>), như các ngoại đạo vu cho Đức Phật. Kiểu thứ hai là làm rồi mà chối "tôi không làm" (<span class="pali">katvā na karomi cāha</span>), như chính họ sau khi thuê người giết Sundarī. Câu chuyện có đủ cả hai.

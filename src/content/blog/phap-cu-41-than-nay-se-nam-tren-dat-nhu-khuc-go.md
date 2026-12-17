@@ -49,6 +49,17 @@ Thế là Đức Phật ra khỏi hương thất, đi vòng quanh tịnh xá r�
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà diễn ý câu Pāḷi: thay vì hình ảnh "khúc gỗ vô dụng" (<span class="pali">kaliṅgara</span>), bản Hán nhấn vào lẽ "hình hoại thần khứ" — thân rã, thức đi — rồi hỏi ngược "còn tham gì nơi chỗ gá tạm này?". Ý hướng về vô thường của hai bản vẫn trùng khít.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 41: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pūtigattatissattheravatthu<br/>Aciraṁ vatayaṁ kāyo,<br/>pathaviṁ adhisessati;<br/>Chuddho apetaviññāṇo,<br/>niratthaṁva kaliṅgaraṁ.</p>
+<p class="viet">Không bao lâu thân này,<br/>Sẽ nằm dài trên đất,<br/>Bị vất bỏ, vô thức,<br/>Như khúc cây vô dụng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp41/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ mở ra bằng hai tiếng <span class="pali">aciraṁ vata</span> — "chẳng bao lâu nữa, than ôi". Đó không phải lời doạ, mà là một sự thật trần trụi về chính tấm thân ta đang mang: nó sẽ <span class="pali">pathaviṁ adhisessati</span>, nằm xuống trên mặt đất. Cái thân mà cả đời ta chăm chút, tắm gội, nuôi dưỡng, lo sợ cho nó — rốt cuộc chỉ là vật sẽ được đặt nằm xuống đất.

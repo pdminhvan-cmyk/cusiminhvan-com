@@ -43,6 +43,18 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị tỳ-kheo, phi thời khất thực, tà hành dâm bỉ, xưng danh nhi dĩ; vị xả tội phúc, tịnh tu phạm hạnh, tuệ năng phá ác, thị vi tỳ-kheo.</em><br/>
 <strong>Nghĩa từ:</strong> 比丘 <em>tỳ-kheo</em> = vị tăng khất sĩ · 乞食 <em>khất thực</em> = xin ăn · 邪行 <em>tà hành</em> = làm điều sai · 稱名 <em>xưng danh</em> = chỉ mang tên gọi · 捨罪福 <em>xả tội phúc</em> = buông cả tội lẫn phúc · 梵行 <em>phạm hạnh</em> = đời sống thanh tịnh · 破惡 <em>phá ác</em> = phá điều ác</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 266–267: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabrāhmaṇavatthu<br/>Na tena bhikkhu so hoti,<br/>yāvatā bhikkhate pare;<br/>Vissaṁ dhammaṁ samādāya,<br/>bhikkhu hoti na tāvatā.</p>
+<p class="pali">Yodha puññañca pāpañca,<br/>bāhetvā brahmacariyavā;<br/>Saṅkhāya loke carati,<br/>sa ve “bhikkhū”ti vuccati.</p>
+<p class="viet">Chỉ khất thực nhờ người,<br/>Đâu phải là Tỳ-kheo!<br/>Phải theo pháp toàn diện,<br/>Khất sĩ không, không đủ.<br/><br/>Ai vượt qua thiện ác,<br/>Chuyên sống đời Phạm Hạnh,<br/>Sống thẩm sát ở đời,<br/>Mới xứng danh tỳ-kheo.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp266/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ <span class="pali">bhikkhu</span> liên hệ với động từ <span class="pali">bhikkhati</span>, xin. Người Bà-la-môn trong chuyện suy luận rất thẳng: tôi xin ăn, vậy tôi là tỳ-kheo. Kệ 266 trả lời đúng vào chỗ ấy: <span class="pali">na tena bhikkhu so hoti, yāvatā bhikkhate pare</span> - không phải cứ xin người khác là thành tỳ-kheo.

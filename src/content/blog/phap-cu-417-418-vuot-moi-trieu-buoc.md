@@ -43,6 +43,18 @@ Bản Việt ghi kệ 418 có câu chuyện giống như vậy, chỉ khác là 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ly nhân tụ xứ, bất đọa thiên tụ, chư tụ bất quy, thị vị Phạm chí. / Khí lạc vô lạc, diệt vô uân nhu, kiện vi chư thế, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 離 <em>ly</em> = lìa · 人聚 <em>nhân tụ</em> = sự ràng tụ của cõi người · 天聚 <em>thiên tụ</em> = sự ràng tụ của cõi trời · 不歸 <em>bất quy</em> = không trở về · 棄樂無樂 <em>khí lạc vô lạc</em> = bỏ cả vui lẫn không vui · 滅 <em>diệt</em> = tịch diệt · 熅燸 <em>uân nhu</em> = hơi nóng âm ỉ · 健 <em>kiện</em> = mạnh mẽ · 違諸世 <em>vi chư thế</em> = vượt khỏi các thế gian</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 417–418: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Naṭaputtakattheravatthu<br/>Hitvā mānusakaṁ yogaṁ,<br/>dibbaṁ yogaṁ upaccagā;<br/>Sabbayogavisaṁyuttaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="pali">Naṭaputtakattheravatthu<br/>Hitvā ratiñca aratiñca,<br/>sītibhūtaṁ nirūpadhiṁ;<br/>Sabbalokābhibhuṁ vīraṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Bỏ trói buộc loài người,<br/>Vượt trói buộc cõi trời.<br/>Giải thoát mọi buộc ràng,<br/>Ta gọi Bà-la-môn.<br/><br/>Bỏ điều ưa, điều ghét,<br/>Mát lạnh, diệt sanh y<br/>Bậc anh hùng chiến thắng,<br/>Nhiếp phục mọi thế giới,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp417/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đi thành cặp. Kệ 417 nói đến các "ách" hay trói buộc (<span class="pali">yoga</span>): trói buộc của loài người (<span class="pali">mānusakaṁ yogaṁ</span>) và trói buộc của cõi trời (<span class="pali">dibbaṁ yogaṁ</span>). Bỏ được cái thứ nhất mới chỉ là bước đầu - người ta vẫn có thể mong cầu một cõi trời. Bậc được gọi là Bà-la-môn ở đây vượt cả hai.

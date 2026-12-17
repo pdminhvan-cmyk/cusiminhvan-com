@@ -39,6 +39,17 @@ An cư xong, các thầy trở về Kỳ Viên đảnh lễ Đức Phật và k�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 315: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulabhikkhuvatthu<br/>Nagaraṁ yathā paccantaṁ,<br/>guttaṁ santarabāhiraṁ;<br/>Evaṁ gopetha attānaṁ,<br/>khaṇo vo mā upaccagā;<br/>Khaṇātītā hi socanti,<br/>nirayamhi samappitā.</p>
+<p class="viet">Như thành ở biên thùy,<br/>Trong ngoài điều phòng hộ<br/>Cũng vậy, phòng hộ mình,<br/>Sát na chớ buông lung.<br/>Sát na chớ buông lung.<br/>Khi rơi vào địa ngục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp315/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trong kệ lấy ngay từ điều các thầy vừa trải qua: một thành biên giới (<span class="pali">nagaraṁ paccantaṁ</span>) được canh giữ cả bên trong lẫn bên ngoài (<span class="pali">guttaṁ santarabāhiraṁ</span>). Thành ở biên thùy không có cái thong thả của kinh đô; nó luôn sát bên hiểm họa, nên cửa nào cũng phải có người giữ.

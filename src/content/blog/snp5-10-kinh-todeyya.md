@@ -54,6 +54,38 @@ Câu hỏi thứ chín của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1]
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.10 - Kinh Todeyya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">9. TODEYYASUTTAṂ</p>
+<p class="viet">9. KINH TODEYYA</p>
+<p class="pali">1093. Yasmiṃ kāmā na vasanti (iccāyasmā todeyyo)<br/>taṇhā yassa na vijjati,<br/>kathaṃkathā ca yo tiṇṇo vimokho tassa kīdiso.</p>
+<p class="viet">1093. (Tôn giả Todeyya nói:) Ở người nào các dục không sinh tồn, đối với người nào tham ái không tìm thấy, và người nào đã vượt qua các sự nghi ngờ, sự giải thoát của người ấy là như thế nào?</p>
+<p class="pali">1094. Yasmiṃ kāmā na vasanti (todeyyāti bhagavā)<br/>taṇhā yassa na vijjati,<br/>kathaṃkathā ca yo tiṇṇo vimokho tassa nāparo.</p>
+<p class="viet">1094. (Đức Thế Tôn nói: Này Todeyya,) ở người nào các dục không sinh tồn, đối với người nào tham ái không tìm thấy, và người nào đã vượt qua các sự nghi ngờ, đối với người ấy không có sự giải thoát khác nữa.</p>
+<p class="pali">1095. Nirāsaso so uda āsasāno<br/>paññāṇavā so uda paññakappī,<br/>muniṃ ahaṃ sakka yathā vijaññaṃ<br/>taṃ me viyācikkha samantacakkhu.</p>
+<p class="viet">1095. Vị ấy có sự không mong ước, hay có sự mong ước? Vị ấy có tuệ hay có sự sắp đặt về tuệ? Thưa vị dòng Sakya, để cho tôi có thể nhận biết về vị hiền trí, thưa bậc Toàn Nhãn, xin ngài hãy nói rõ điều ấy cho tôi.</p>
+<p class="pali">1096. Nirāsaso1 so na so āsasāno<br/>paññāṇavā so na ca paññakappī,<br/>evampi todeyya muniṃ vijāna<br/>akiñcanaṃ kāmabhave asattanti.</p>
+<p class="viet">1096. Vị ấy có sự không mong ước, vị ấy không có sự mong ước. Vị ấy có tuệ và không có sự sắp đặt về tuệ. Này Todeyya, ngươi hãy nhận biết về vị hiền trí là như vậy, là vị không sở hữu gì, không bị dính mắc ở dục và hữu.</p>
+<p class="pali">Todeyyasuttaṃ navamaṃ.</p>
+<p class="viet">Kinh Todeyya là thứ chín.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#09" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.10) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.10 Todeyyamāṇavapucchā</p>
+<p class="pali">“Yasmiṁ kāmā na vasanti, (iccāyasmā todeyyo) Taṇhā yassa na vijjati; Kathaṅkathā ca yo tiṇṇo, Vimokkho tassa kīdiso”.</p>
+<p class="pali">“Yasmiṁ kāmā na vasanti, (todeyyāti bhagavā) Taṇhā yassa na vijjati; Kathaṅkathā ca yo tiṇṇo, Vimokkho tassa nāparo”.</p>
+<p class="pali">“Nirāsaso so uda āsasāno, Paññāṇavā so uda paññakappī; Muniṁ ahaṁ sakka yathā vijaññaṁ, Taṁ me viyācikkha samantacakkhu”.</p>
+<p class="pali">“Nirāsaso so na ca āsasāno, Paññāṇavā so na ca paññakappī; Evampi todeyya muniṁ vijāna, Akiñcanaṁ kāmabhave asattan”ti. Todeyyamāṇavapucchā navamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.10/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.10</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Giải thoát như thế nào (1093-1094).** Câu hỏi giả định còn một sự giải thoát nào đó phải tìm thêm; câu đáp: "đối với người ấy không có sự giải thoát khác nữa."

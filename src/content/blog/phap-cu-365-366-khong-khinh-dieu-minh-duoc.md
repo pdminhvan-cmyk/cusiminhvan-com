@@ -45,6 +45,18 @@ Ngài kết luận: tỳ-kheo nên hài lòng với những gì mình nhận đ�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Học vô cầu lợi, vô ái tha hành, tỳ-kheo hiếu tha, bất đắc định ý. / Tỳ-kheo thiểu thủ, dĩ đắc vô tích, thiên nhân sở dự, sanh tịnh vô uế.</em><br/>
 <strong>Nghĩa từ:</strong> 求利 <em>cầu lợi</em> = mong cầu lợi lộc · 愛他行 <em>ái tha hành</em> = thèm muốn điều người khác có · 好他 <em>hiếu tha</em> = ưa thích cái của người · 定意 <em>định ý</em> = tâm định · 少取 <em>thiểu thủ</em> = nhận ít · 無積 <em>vô tích</em> = không tích trữ · 天人所譽 <em>thiên nhân sở dự</em> = được trời người khen · 無穢 <em>vô uế</em> = không nhơ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 365–366: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vipakkhasevakabhikkhuvatthu<br/>Salābhaṁ nātimaññeyya,<br/>nāññesaṁ pihayaṁ care;<br/>Aññesaṁ pihayaṁ bhikkhu,<br/>samādhiṁ nādhigacchati.</p>
+<p class="pali">Appalābhopi ce bhikkhu,<br/>salābhaṁ nātimaññati;<br/>Taṁ ve devā pasaṁsanti,<br/>suddhājīviṁ atanditaṁ.</p>
+<p class="viet">Không khinh điều mình được,<br/>Không ganh người khác được,<br/>Tỳ-kheo ganh tỵ người,<br/>Không sao chứng Thiền định.<br/><br/>Tỳ-kheo dù được ít,<br/>Không khinh điều mình được,<br/>Sống thanh tịnh không nhác,<br/>Chư thiên khen vị này.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp365/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ nhìn cùng một chuyện từ hai phía. Bài trước nói người có: đừng xem thường phần mình nhận (<span class="pali">salābhaṁ nātimaññeyya</span>), đừng thèm phần người khác (<span class="pali">nāññesaṁ pihayaṁ care</span>). Bài sau nói người được ít (<span class="pali">appalābhopi</span>): vẫn không khinh phần ít ấy, sống trong sạch, không biếng nhác, thì chư thiên khen.

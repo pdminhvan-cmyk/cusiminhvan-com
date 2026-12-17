@@ -43,6 +43,17 @@ Khi [La-hầu-la](/tra-cuu/rahula/) đem thức ăn dâng Đức Phật, Ngài h
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược kiến xâm khi, đãn niệm thủ giới, đoan thân tự điều, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 侵欺 <em>xâm khi</em> = bị xâm phạm, lấn hiếp · 但念 <em>đãn niệm</em> = chỉ nghĩ đến · 守戒 <em>thủ giới</em> = giữ giới · 端身 <em>đoan thân</em> = giữ thân ngay thẳng · 自調 <em>tự điều</em> = tự điều phục · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 400: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Akkodhanaṁ vatavantaṁ,<br/>sīlavantaṁ anussadaṁ;<br/>Dantaṁ antimasārīraṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Không hận, hết bổn phận,<br/>Trì giới, không tham ái,<br/>Nhiếp phục, thân cuối cùng,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp400/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ là một chân dung ngắn gồm năm nét: không giận (<span class="pali">akkodhanaṁ</span>), giữ các bổn phận tu tập (<span class="pali">vatavantaṁ</span>), giữ giới (<span class="pali">sīlavantaṁ</span>), không tham ái (<span class="pali">anussadaṁ</span>), đã điều phục (<span class="pali">dantaṁ</span>) - và đây là thân cuối cùng (<span class="pali">antimasārīraṁ</span>), không còn tái sinh.

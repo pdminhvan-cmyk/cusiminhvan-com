@@ -48,6 +48,17 @@ Chú sa-di Saṅkicca nghe vậy liền xin đi — chính vì khoảnh khắc n
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược nhân thọ bách tuế, viễn chính bất trì giới; bất như sinh nhất nhật, thủ giới chính ý thiền.</em><br/>
 <strong>Nghĩa từ:</strong> 壽 <em>thọ</em> = sống lâu · 百歲 <em>bách tuế</em> = trăm tuổi, trăm năm · 遠正 <em>viễn chính</em> = xa lìa điều chánh · 不持戒 <em>bất trì giới</em> = không giữ giới · 不如 <em>bất như</em> = chẳng bằng · 生一日 <em>sinh nhất nhật</em> = sống một ngày · 守戒 <em>thủ giới</em> = gìn giữ giới · 正意禪 <em>chính ý thiền</em> = tâm ngay thẳng, tu thiền định.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 110: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Saṅkiccasāmaṇeravatthu<br/>Yo ca vassasataṁ jīve,<br/>dussīlo asamāhito;<br/>Ekāhaṁ jīvitaṁ seyyo,<br/>sīlavantassa jhāyino.</p>
+<p class="viet">Dầu sống một trăm năm,<br/>Ác giới, không thiền định,<br/>Tốt hơn sống một ngày,<br/>Trì giới, tu thiền định.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp110/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt hai đời người lên bàn cân — một đời dài trăm năm, một đời ngắn chỉ một ngày — rồi lật ngược trực giác thông thường của ta về "nhiều" và "ít". Cái làm nên trọng lượng của một đời không phải là số năm, mà là **phẩm chất của tâm** sống trong những năm ấy. Trăm năm của kẻ <span class="pali">dussīla</span> (phá giới, ác giới) và <span class="pali">asamāhita</span> (tâm tán loạn, không định) rốt cuộc nhẹ hơn một ngày của người <span class="pali">sīlavant</span> (có giới) và <span class="pali">jhāyī</span> (có thiền).

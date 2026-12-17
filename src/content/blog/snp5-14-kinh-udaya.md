@@ -57,6 +57,47 @@ Câu hỏi thứ mười ba của các học trò Bà-la-môn Bāvarī (xem [Snp
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#13" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.14/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.14 - Kinh Udaya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">13. UDAYASUTTAṂ</p>
+<p class="viet">13. KINH UDAYA</p>
+<p class="pali">1110. Jhāyiṃ virajamāsīnaṃ (iccāyasmā udayo)<br/>katakiccaṃ anāsavaṃ<br/>pāraguṃ sabbadhammānaṃ atthi pañhena āgamaṃ,<br/>aññāvimokkhaṃ pabrūhi avijjāya pabhedanaṃ.</p>
+<p class="viet">1110. (Tôn giả Udaya nói:) Với ý định (hỏi) câu hỏi, tôi đã đi đến bậc có thiền chứng, không còn ô nhiễm, đã làm xong phận sự, không còn lậu hoặc, đã đi đến bờ kia của tất cả các pháp, xin ngài hãy nói về sự giải thoát do trí giác ngộ, về sự phá vỡ vô minh.</p>
+<p class="pali">1111. Pahānaṃ kāmacchandānaṃ (udayāti bhagavā)<br/>domanassānaṃ cūbhayaṃ,<br/>thīnassa ca panūdanaṃ kukkuccānaṃ nivāraṇaṃ.</p>
+<p class="viet">1111. (Đức Thế Tôn nói: Này Udaya,) sự dứt bỏ đối với lòng mong muốn ngũ dục và nỗi ưu phiền, cả hai loại, sự xua đi dã dượi, và sự chế ngự các trạng thái hối hận.</p>
+<p class="pali">1112. Upekhāsatisaṃsuddhaṃ dhammatakkapurejavaṃ,<br/>aññāvimokkhaṃ pabrūmi avijjāya pabhedanaṃ.</p>
+<p class="viet">1112. Ta nói về sự giải thoát do trí giác ngộ, về sự phá vỡ vô minh có xả và niệm đã được thanh tịnh, có sự suy tầm đúng pháp đi trước.</p>
+<p class="pali">1113. Kiṃsu saṃyojano loko (iccāyasmā udayo)<br/>kiṃsu tassa vicāraṇā,<br/>kissassa vippahānena nibbānamiti vuccati.</p>
+<p class="viet">1113. (Tôn giả Udaya nói:) Thế gian có cái gì là sự ràng buộc? Cái gì là phương tiện xét đoán của nó? Do lìa bỏ cái gì được gọi là Niết Bàn?</p>
+<p class="pali">1114. Nandisaṃyojano loko (udayāti bhagavā)<br/>vitakkassa vicāraṇā,<br/>taṇhāya vippahānena nibbānamiti vuccati.</p>
+<p class="viet">1114. (Đức Thế Tôn nói: Này Udaya,) thế gian có vui thích là sự ràng buộc? Suy tầm là phương tiện xét đoán của nó. Do lìa bỏ tham ái được gọi là Niết Bàn.</p>
+<p class="pali">1115. Kathaṃ satassa carato (iccāyasmā udayaṃ)<br/>viññāṇaṃ uparujjhati,<br/>bhagavantaṃ puṭṭhumāgamma taṃ suṇoma vaco tava.</p>
+<p class="viet">1115. (Tôn giả Udaya nói:) Đối với vị đang thực hành niệm, thức (của vị ấy) được hoại diệt như thế nào? Chúng tôi đã đi đến để hỏi đức Thế Tôn, hãy cho chúng tôi nghe lời nói của ngài.</p>
+<p class="pali">1116. Ajjhattañca bahiddhā ca vedanaṃ nābhinandito,<br/>evaṃ satassa carato viññāṇaṃ uparujjhatīti.</p>
+<p class="viet">1116. Đối với vị không thích thú cảm thọ ở nội phần và ngoại phần, đối với vị đang thực hành niệm như vậy, thức (của vị ấy) được hoại diệt.</p>
+<p class="pali">Udayasuttaṃ terasamaṃ.</p>
+<p class="viet">Kinh Udaya là thứ mười ba.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#13" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.14) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.14 Udayamāṇavapucchā</p>
+<p class="pali">“Jhāyiṁ virajamāsīnaṁ, (iccāyasmā udayo) Katakiccaṁ anāsavaṁ; Pāraguṁ sabbadhammānaṁ, Atthi pañhena āgamaṁ; Aññāvimokkhaṁ pabrūhi, Avijjāya pabhedanaṁ”.</p>
+<p class="pali">“Pahānaṁ kāmacchandānaṁ, (udayāti bhagavā) Domanassāna cūbhayaṁ; Thinassa ca panūdanaṁ, Kukkuccānaṁ nivāraṇaṁ.</p>
+<p class="pali">Upekkhāsatisaṁsuddhaṁ, dhammatakkapurejavaṁ; Aññāvimokkhaṁ pabrūmi, avijjāya pabhedanaṁ”.</p>
+<p class="pali">“Kiṁsu saṁyojano loko, kiṁsu tassa vicāraṇaṁ; Kissassa vippahānena, nibbānaṁ iti vuccati”.</p>
+<p class="pali">“Nandisaṁyojano loko, vitakkassa vicāraṇaṁ; Taṇhāya vippahānena, nibbānaṁ iti vuccati”.</p>
+<p class="pali">“Kathaṁ satassa carato, viññāṇaṁ uparujjhati; Bhagavantaṁ puṭṭhumāgamma, taṁ suṇoma vaco tava”.</p>
+<p class="pali">“Ajjhattañca bahiddhā ca, Vedanaṁ nābhinandato; Evaṁ satassa carato, Viññāṇaṁ uparujjhatī”ti. Udayamāṇavapucchā terasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.14/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.14</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Hỏi bậc thiền chứng (1110).** Tôn giả đến với "bậc có thiền chứng, không còn ô nhiễm, đã làm xong phận sự, không còn lậu hoặc".

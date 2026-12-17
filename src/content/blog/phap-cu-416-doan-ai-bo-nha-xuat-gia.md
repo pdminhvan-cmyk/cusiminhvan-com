@@ -47,6 +47,17 @@ Cả hai chuyện đều kết thúc giống nhau. Các Tỳ-kheo hỏi Jaṭila
 
 <p class="kinh-note">Bản HT. Thích Minh Châu trên SuttaCentral ghi kệ này lặp lại cho chuyện Trưởng lão Jotika với chú "(dị bản)".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 416: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Jaṭilattheravatthu<br/>Yodha taṇhaṁ pahantvāna,<br/>anāgāro paribbaje;<br/>Taṇhābhavaparikkhīṇaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.<br/>Jotikattheravatthu<br/>Yodha taṇhaṁ pahantvāna,<br/>anāgāro paribbaje;<br/>Taṇhābhavaparikkhīṇaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ai ở đời đoạn ái<br/>Bỏ nhà, sống xuất gia,<br/>Ái hữu được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp416/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ này gần như trùng lời với kệ 415 ngay trước, chỉ đổi một chữ: kệ 415 nói đoạn dục (<span class="pali">kāma</span>), kệ 416 nói đoạn ái (<span class="pali">taṇhā</span>). Dục là cái bị hướng tới; ái là cái khát vẫn còn khi đối tượng đã ở xa. Người bỏ nhà mà vẫn mang nhà theo trong lòng thì chưa thật sự ra đi.

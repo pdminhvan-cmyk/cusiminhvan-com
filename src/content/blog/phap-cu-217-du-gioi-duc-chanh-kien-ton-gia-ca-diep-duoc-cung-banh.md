@@ -46,6 +46,17 @@ Các Tỳ-kheo phật lòng: mấy người này thiên vị, chẳng cúng Th�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tham pháp giới thành, chí thành tri tàm, hành thân cận đạo, vi chúng sở ái.</em><br/>
 <strong>Nghĩa từ:</strong> 貪法 <em>tham pháp</em> = ham mến Chánh pháp · 戒成 <em>giới thành</em> = giới hạnh thành tựu · 至誠 <em>chí thành</em> = hết lòng chân thật · 知慚 <em>tri tàm</em> = biết hổ thẹn · 行身 <em>hành thân</em> = tự thân thực hành · 近道 <em>cận đạo</em> = gần với đạo · 為眾所愛 <em>vi chúng sở ái</em> = được mọi người yêu mến</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 217: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcasatadārakavatthu<br/>Sīladassanasampannaṁ,<br/>dhammaṭṭhaṁ saccavedinaṁ;<br/>Attano kamma kubbānaṁ,<br/>taṁ jano kurute piyaṁ.</p>
+<p class="viet">Đủ giới đức, chánh kiến;<br/>Trú pháp, chứng chân lý,<br/>Tự làm công việc mình,<br/>Được quần chúng ái kính.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp217/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung một người đáng mến qua bốn nét. <span class="pali">Sīladassanasampanna</span>: đầy đủ giới và kiến (chánh kiến). <span class="pali">Dhammaṭṭha</span>: đứng vững trong pháp. <span class="pali">Saccavedī</span>: người thấy biết chân lý. Và <span class="pali">attano kamma kubbāna</span>: tự làm việc của chính mình - theo cách hiểu thường gặp, là chuyên tâm vào việc tu tập của mình, không phải sống nhờ hình ảnh hay tranh giành.

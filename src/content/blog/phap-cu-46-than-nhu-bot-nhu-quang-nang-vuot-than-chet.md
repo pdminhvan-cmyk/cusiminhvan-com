@@ -48,6 +48,17 @@ Lúc đó Đức Phật đang ngự trong hương thất. Ngài thấy rõ vị 
 
 <p class="kinh-note">Bản Hán 法句經 trong phẩm Hoa Hương đặt câu này sát nghĩa Pāḷi: "thấy thân như bọt, các pháp vốn hư huyễn tự sinh tự diệt; chặt đứt hoa nở của Ma thì không còn bị sinh tử trông thấy." Chữ <span class="han">不覩生死</span> (không bị sinh tử thấy) tương ứng với <span class="pali">adassanaṁ maccurājassa</span> — "vượt khỏi tầm mắt Vua Thần chết." SuttaCentral xếp câu Hán này là Verse 204.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 46: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Marīcikammaṭṭhānikabhikkhuvatthu<br/>Pheṇūpamaṁ kāyamimaṁ viditvā,<br/>Marīcidhammaṁ abhisambudhāno;<br/>Chetvāna mārassa papupphakāni,<br/>Adassanaṁ maccurājassa gacche.</p>
+<p class="viet">Biết thân như bọt nước,<br/>Ngộ thân là như huyễn,<br/>Bẻ tên hoa của Ma,<br/>Vượt tầm mắt Thần chết.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp46/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên hai hình ảnh để nhìn thấu cái thân. Thứ nhất là bọt nước — <span class="pali">pheṇa</span>: một khối trông có hình khối, nhưng rỗng ruột, vừa thành đã vỡ, không lõi, không bền. Thứ hai là quáng nắng — <span class="pali">marīci</span>: vệt sáng run rẩy giữa trưa hè, từ xa ngỡ là nước, lại gần thì không có gì. Hai ví dụ cùng chỉ một sự thật: thân [năm uẩn](/tra-cuu/ngu-uan/) này chỉ *có vẻ* đặc chắc và thường hằng, còn bản chất là duyên sinh, trống rỗng, sinh diệt từng sát-na. "Biết" (<span class="pali">viditvā</span>) và "ngộ triệt" (<span class="pali">abhisambudhāno</span>) ở đây không phải tin suông, mà là thấy thẳng — đúng như vị tỳ-kheo thấy bọt vỡ ngay trước mắt.

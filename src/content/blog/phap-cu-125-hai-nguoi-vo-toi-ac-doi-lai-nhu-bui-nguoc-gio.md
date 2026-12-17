@@ -47,6 +47,17 @@ Lòng bất an vì một người đã chết dưới tấm y của mình, vị 
 
 <p class="kinh-note">Câu Hán 法句經 diễn cùng một ý với kệ Pāḷi: <em>"Giáng điều ác, vu hãm người trong sạch thì họ vẫn không nhơ; tai ương lại quay về chính kẻ ngu, như bụi tung ngược gió."</em></p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 125: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kokasunakhaluddakavatthu<br/>Yo appaduṭṭhassa narassa dussati,<br/>Suddhassa posassa anaṅgaṇassa;<br/>Tameva bālaṁ pacceti pāpaṁ,<br/>Sukhumo rajo paṭivātaṁva khitto.</p>
+<p class="viet">Hại người không ác tâm,<br/>Người thanh tịnh, không uế,<br/>Tội ác đến kẻ ngu,<br/>Như ngược gió tung bụi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp125/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ dựng lên hai vế đối nhau. Vế trước tả nạn nhân bằng ba lớp: <span class="pali">appaduṭṭha</span> — người "không làm điều gì sai quấy", <span class="pali">suddha</span> — người trong sạch, và <span class="pali">anaṅgaṇa</span> — người "không một vết uế nhiễm". Vị Tỳ-kheo trong truyện đúng là như thế: Ngài chẳng hề đụng đến con thú nào, chỉ tình cờ đi ngang đường. Vế sau là định luật: điều ác người ta ném vào một người như vậy không dính được vào họ, mà <span class="pali">pacceti</span> — "quay trở lại" — đúng kẻ đã ném.

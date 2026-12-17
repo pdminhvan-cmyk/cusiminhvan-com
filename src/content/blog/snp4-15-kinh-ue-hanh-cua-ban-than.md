@@ -71,6 +71,86 @@ Kinh không có văn xuôi; gồm kệ 939-958 theo TTPV (số SuttaCentral 935-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#15" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.15/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.15 - Kinh Uế Hạnh của Bản Thân: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">15. ATTADAṆḌASUTTAṂ</p>
+<p class="viet">15. KINH UẾ HẠNH CỦA BẢN THÂN</p>
+<p class="pali">939. Attadaṇḍā bhayaṃ jātaṃ janaṃ passatha medhagaṃ,<br/>saṃvegaṃ kittayissāmi yathā saṃvijitaṃ mayā.</p>
+<p class="viet">939. Sự sợ hãi sanh lên do uế hạnh của bản thân. Các người hãy nhìn xem loài người đang gây gỗ. Ta sẽ thuật lại trạng thái chấn động đúng theo sự việc đã bị chấn động bởi Ta. attadaṇḍā được dịch là uế hạnh của bản thân căn cứ vào lời giải thích của Chú Giải: attadaṇḍā bhayaṃ jātaṃ attano duccaritakāraṇā jātaṃ (SnA. ii, 566). Tựa đề của bài Kinh đã được ghi nghĩa theo ý nghĩa ấy.</p>
+<p class="pali">940. Phandamānaṃ pajaṃ disvā macche appodake yathā,<br/>aññamaññehi vyāruddhe disvā maṃ bhayamāvisi.</p>
+<p class="viet">940. Sau khi nhìn thấy nhân loại đang run rẩy tựa như những con cá ở chỗ ít nước, sau khi nhìn thấy chúng chống đối lẫn nhau, sự sợ hãi đã xâm nhập Ta.</p>
+<p class="pali">941. Samantamasāro loko disā sabbā sameritā,<br/>icchā bhavanamattano nāddasāsiṃ anositaṃ.</p>
+<p class="viet">941. Toàn bộ thế gian là không có cốt lõi, tất cả các phương đều bị chuyển động. Trong khi ước muốn chỗ trú ngụ cho bản thân, Ta đã không nhìn thấy (một nơi nào là) không bị chiếm cứ.</p>
+<p class="pali">942. Osāne tveva vyāruddhe disvā me aratī ahu,<br/>athettha sallaṃ addakkhiṃ duddasaṃ hadayanissitaṃ.</p>
+<p class="viet">942. Nhưng ngay sau khi nhìn thấy chúng chống đối vào giai đoạn cuối, sự chán ngán đã khởi lên ở Ta. Và ở đây, Ta đã nhìn thấy mũi tên khó thể nhìn thấy đã được cắm sâu vào trái tim (tâm thức).</p>
+<p class="pali">943. Yena sallena otiṇṇo disā sabbā vidhāvati,<br/>tameva sallaṃ abbuyha na dhāvati na sīdati.</p>
+<p class="viet">943. Kẻ đã bị mũi tên đâm vào chạy khắp tất cả các phương (luân hồi khắp các cõi), sau khi đã nhổ chính mũi tên ấy lên thì không chạy, (và) không chìm xuống.</p>
+<p class="pali">944. Tattha sikkhānugīyanti<br/>yāni loke gathitāni na tesu pasuto siyā,<br/>nibbijjha sabbaso kāme<br/>sikkhe nibbānamattano.</p>
+<p class="viet">944. Ở nơi ấy, các môn học tập được truyền tụng.<br/>Những gì bị trói buộc vào thế gian, không nên quan tâm đến chúng.<br/>Sau khi thấu triệt các dục về mọi phương diện,<br/>nên học tập về sự tịch diệt cho bản thân.</p>
+<p class="pali">945. Sacco siyā appagabbho amāyo rittapesuno,<br/>akkodhano lobhapāpaṃ vevicchaṃ vitare muni.</p>
+<p class="viet">945. Nên chân thật, không hỗn xược, không xảo quyệt, việc nói đâm thọc được buông bỏ, không giận dữ, bậc hiền trí có thể vượt qua sự xấu xa của tham, (và) sự keo kiệt.</p>
+<p class="pali">946. Niddaṃ tandiṃ sahe thīnaṃ pamādena na saṃvase,<br/>atimāne na tiṭṭheyya nibbānamanaso naro.</p>
+<p class="viet">946. Người có tâm ý hướng Niết Bàn nên khắc phục trạng thái ngủ gà ngủ gật, sự uể oải, sự dã dượi, không nên cộng trú với sự xao lãng, không nên trụ lại ở sự ngã mạn thái quá.</p>
+<p class="pali">947. Mosavajje na niyyetha rūpe snehaṃ na kubbaye,<br/>mānañca parijāneyya sāhasā virato care.</p>
+<p class="viet">947. Không nên bị lôi kéo vào việc nói lời dối trá, không nên tạo ra sự thương yêu ở sắc, và nên hiểu toàn diện về ngã mạn, nên sống tránh xa sự hung bạo.</p>
+<p class="pali">948. Purāṇaṃ nābhinandeyya nave khantiṃ na kubbaye,<br/>hīyamāne na soceyya ākāsaṃ na sito siyā.</p>
+<p class="viet">948. Không nên thích thú cái cũ (ngũ uẩn quá khư), không nên tạo ra sự ưa chuộng cái mới (ngũ uẩn vị lai), trong khi (cái gì) đang bị tiêu hoại, không nên sầu muộn, không nên nương tựa hư không (tham ái).</p>
+<p class="pali">949. Gedhaṃ brūmi mahoghoti ājavaṃ brūmi jappanaṃ,<br/>ārammaṇaṃ pakappanaṃ kāmapaṅko duraccayo.</p>
+<p class="viet">949. Ta gọi thèm khát là dòng lũ lớn, ta gọi tham muốn là dòng nước mạnh, sự bám vào (đối tượng) là rung động, dục là bãi lầy khó vượt qua được.</p>
+<p class="pali">950. Saccā avokkamma muni thale tiṭṭhati brāhmaṇo,<br/>sabbaṃ so paṭinissajja sa ve santoti vuccati.</p>
+<p class="viet">950. Không chệch khỏi sự thật (gọi là) bậc hiền trí, đứng ở đất liền (gọi là) vị Bà-la-môn. Vị ấy sau khi xả bỏ tất cả, vị ấy quả thật được gọi là bậc an tịnh.</p>
+<p class="pali">951. Sa ve vidvā sa vedagū ñatvā dhammaṃ anissito,<br/>sammā so loke iriyāno na pihetīdha kassaci.</p>
+<p class="viet">951. Quả thật, vị ấy là bậc đã hiểu biết, vị ấy là bậc đã đạt được sự thông hiểu, sau khi biết pháp, vị ấy không nương tựa (vào tham ái và tà kiến). Vị ấy, trong khi cư xử chân chánh ở thế gian, không mong cầu đối với bất cứ người nào ở nơi này.</p>
+<p class="pali">952. Yodha kāme accatari saṅgaṃ loke duraccayaṃ,<br/>na so socati nājjheti chinnasoto abandhano.</p>
+<p class="viet">952. Ở đây, vị nào vượt qua các dục, sự quyến luyến ở thế gian khó vượt qua được, vị ấy không sầu muộn, không ưu tư, có dòng chảy đã được cắt đứt, không còn sự trói buộc.</p>
+<p class="pali">953. Yaṃ pubbe taṃ visosehi pacchā te māhu kiñcanaṃ,<br/>majjhe ce no gahessasi upasanto carissasi.</p>
+<p class="viet">953. Điều gì trước đây (quá khứ), ngươi chớ nắm lấy điều ấy. Chớ có bất cứ điều gì sanh khởi đến ngươi sau này (vị lai). Nếu ngươi không nắm lấy ở khoảng giữa (hiện tại), ngươi sẽ sống, được an tịnh.</p>
+<p class="pali">954. Sabbaso nāmarūpasmiṃ yassa natthi mamāyitaṃ,<br/>asatā ca na socati sa ve loke na jiyyati.</p>
+<p class="viet">954. Đối với vị nào không có vật đã được chấp là của ta liên quan đến danh và sắc về mọi phương diện, và (là vị) không sầu muộn do tình trạng không có, vị ấy quả thật không bị thua thiệt ở thế gian.</p>
+<p class="pali">955. Yassa natthi idaṃ meti paresaṃ vāpi kiñcanaṃ,<br/>mamattaṃ so asaṃvindaṃ natthi meti na socati.</p>
+<p class="viet">955. Đối với vị nào, không có (ý nghĩ): Cái này là của tôi, hoặc (Cái này) là của những người khác về bất cứ điều gì, trong lúc không tìm kiếm trạng thái sở hữu chủ (nghĩ rằng): Không có gì là của tôi, vị ấy không sầu muộn.</p>
+<p class="pali">956. Aniṭṭhurī ananugiddho anejo sabbadhī samo,<br/>tamānisaṃsaṃ pabrūmi pucchito avikampinaṃ.</p>
+<p class="viet">956. Không ganh tỵ, không tham đắm, không dục vọng, bình đẳng ở mọi nơi, điều ấy là sự lợi ích mà Ta (sẽ) nói, khi được hỏi về vị không dao động.</p>
+<p class="pali">957. Anejassa vijānato natthi kāci nisaṅkhiti,<br/>virato so viyārambhā khemaṃ passati sabbadhi.</p>
+<p class="viet">957. Đối với vị không dục vọng, đang nhận thức, không có bất cứ sự tạo tác nào. Đã tránh xa khỏi sự tạo tác, vị ấy nhìn thấy an toàn ở mọi nơi.</p>
+<p class="pali">958. Na samesu na omesu na ussesu vadate muni,<br/>santo so vītamacchero nādeti na nirassatī ti.</p>
+<p class="viet">958. Bậc hiền trí không mô tả (bản thân) là trong số những người ngang bằng, không trong số những người thấp kém, không trong số những người ưu việt. Được an tịnh, đã xa lìa sự bỏn xẻn, vị ấy không nắm giữ, không buông bỏ.</p>
+<p class="pali">Attadaṇḍasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Uế Hạnh của Bản Thân.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#15" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.15) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.15 Attadaṇḍasutta</p>
+<p class="pali">“Attadaṇḍā bhayaṁ jātaṁ, janaṁ passatha medhagaṁ; Saṁvegaṁ kittayissāmi, yathā saṁvijitaṁ mayā.</p>
+<p class="pali">Phandamānaṁ pajaṁ disvā, macche appodake yathā; Aññamaññehi byāruddhe, disvā maṁ bhayamāvisi.</p>
+<p class="pali">Samantamasāro loko, disā sabbā sameritā; Icchaṁ bhavanamattano, nāddasāsiṁ anositaṁ.</p>
+<p class="pali">Osāne tveva byāruddhe, Disvā me aratī ahu; Athettha sallamaddakkhiṁ, Duddasaṁ hadayanissitaṁ.</p>
+<p class="pali">Yena sallena otiṇṇo, disā sabbā vidhāvati; Tameva sallamabbuyha, na dhāvati na sīdati.</p>
+<p class="pali">Tattha sikkhānugīyanti, yāni loke gadhitāni; Na tesu pasuto siyā, nibbijjha sabbaso kāme; Sikkhe nibbānamattano.</p>
+<p class="pali">Sacco siyā appagabbho, amāyo rittapesuṇo; Akkodhano lobhapāpaṁ, vevicchaṁ vitare muni.</p>
+<p class="pali">Niddaṁ tandiṁ sahe thīnaṁ, pamādena na saṁvase; Atimāne na tiṭṭheyya, nibbānamanaso naro.</p>
+<p class="pali">Mosavajje na nīyetha, rūpe snehaṁ na kubbaye; Mānañca parijāneyya, sāhasā virato care.</p>
+<p class="pali">Purāṇaṁ nābhinandeyya, Nave khantiṁ na kubbaye; Hiyyamāne na soceyya, Ākāsaṁ na sito siyā.</p>
+<p class="pali">Gedhaṁ brūmi mahoghoti, Ājavaṁ brūmi jappanaṁ; Ārammaṇaṁ pakappanaṁ, Kāmapaṅko duraccayo.</p>
+<p class="pali">Saccā avokkamma muni, Thale tiṭṭhati brāhmaṇo; Sabbaṁ so paṭinissajja, Sa ve santoti vuccati.</p>
+<p class="pali">Sa ve vidvā sa vedagū, Ñatvā dhammaṁ anissito; Sammā so loke iriyāno, Na pihetīdha kassaci.</p>
+<p class="pali">Yodha kāme accatari, Saṅgaṁ loke duraccayaṁ; Na so socati nājjheti, Chinnasoto abandhano.</p>
+<p class="pali">Yaṁ pubbe taṁ visosehi, Pacchā te māhu kiñcanaṁ; Majjhe ce no gahessasi, Upasanto carissasi.</p>
+<p class="pali">Sabbaso nāmarūpasmiṁ, Yassa natthi mamāyitaṁ; Asatā ca na socati, Sa ve loke na jīyati.</p>
+<p class="pali">Yassa natthi idaṁ meti, Paresaṁ vāpi kiñcanaṁ; Mamattaṁ so asaṁvindaṁ, Natthi meti na socati.</p>
+<p class="pali">Aniṭṭhurī ananugiddho, Anejo sabbadhī samo; Tamānisaṁsaṁ pabrūmi, Pucchito avikampinaṁ.</p>
+<p class="pali">Anejassa vijānato, Natthi kāci nisaṅkhati; Virato so viyārabbhā, Khemaṁ passati sabbadhi.</p>
+<p class="pali">Na samesu na omesu, Na ussesu vadate muni; Santo so vītamaccharo, Nādeti na nirassatī”ti. Attadaṇḍasuttaṁ pannarasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.15/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.15</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Sự chấn động (939-942).** "Sau khi nhìn thấy nhân loại đang run rẩy tựa như những con cá ở chỗ ít nước". "Toàn bộ thế gian là không có cốt lõi, tất cả các phương đều bị chuyển động."

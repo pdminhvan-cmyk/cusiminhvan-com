@@ -47,6 +47,17 @@ Tin ấy lan khắp thành và vào tới tinh xá. Các Tỳ-kheo thuật lại
 
 <p class="kinh-note">Bản Hán nói người thua "tự bỉ" (tự khinh mình) thay cho hình ảnh "nằm khổ" của Pāḷi, và nhấn thêm chữ 無爭 "không tranh" — cùng một ý buông bỏ thắng bại.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 201: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kosalaraññoparājayavatthu<br/>Jayaṁ veraṁ pasavati,<br/>dukkhaṁ seti parājito;<br/>Upasanto sukhaṁ seti,<br/>hitvā jayaparājayaṁ.</p>
+<p class="viet">Chiến thắng sinh thù oán,<br/>Thất bại chịu khổ đau,<br/>Sống tịch tịnh an lạc.<br/>Bỏ sau mọi thắng bại.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp201/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ ngắn mà đi trọn một vòng. Người thắng tưởng mình được, nhưng thứ họ "sinh ra" (<span class="pali">pasavati</span>) là <span class="pali">vera</span> — mối thù trong lòng kẻ bị đánh bại, sớm muộn sẽ quay lại. Người thua thì <span class="pali">dukkhaṁ seti</span>, "nằm trong khổ" — đúng y hình ảnh vua Ba-tư-nặc nằm dài trên giường, cơm không buồn ăn.

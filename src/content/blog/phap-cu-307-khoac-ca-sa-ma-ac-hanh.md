@@ -39,6 +39,17 @@ Về đến tinh xá, trước Đức Phật, Trưởng lão Lakkhaṇa hỏi l�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 307: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Duccaritaphalapīḷitavatthu<br/>Kāsāvakaṇṭhā bahavo,<br/>pāpadhammā asaññatā;<br/>Pāpā pāpehi kammehi,<br/>nirayaṁ te upapajjare.</p>
+<p class="viet">Nhiều người khoác cà-sa,<br/>Ác hạnh không nhiếp phục.<br/>Người ác, do ác hạnh,<br/>Phải sanh cõi Địa ngục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp307/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh mở đầu của kệ rất cụ thể: người có mảnh vải ca-sa quanh cổ (<span class="pali">kāsāvakaṇṭhā</span>). Chiếc áo là dấu hiệu bên ngoài của người xuất gia. Nhưng ngay câu sau, kệ nói rằng nhiều người trong số ấy mang pháp ác (<span class="pali">pāpadhammā</span>) và không tự chế ngự (<span class="pali">asaññatā</span>).

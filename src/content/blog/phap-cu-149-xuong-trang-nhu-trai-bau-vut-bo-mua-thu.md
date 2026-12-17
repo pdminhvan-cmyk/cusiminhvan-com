@@ -47,6 +47,17 @@ Thế Tôn ngồi trong hương thất, phóng một quang ảnh của Ngài đ�
 
 <p class="kinh-note">Bản Hán 法句經 không có câu dịch sát từng chữ cho kệ Pāḷi 149. Câu nêu trên là kệ cùng vị trí trong phẩm Lão Hao (SuttaCentral xếp là Verse 321) — **đối ứng theo chủ đề** "thân chết, xương tan, có gì đáng nương cậy", chứ không phải bản dịch từng dòng của câu Pāḷi. Hình ảnh "xương vứt bỏ" là điểm chung của cả hai.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 149: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulaadhimānikabhikkhuvatthu<br/>Yānimāni apatthāni,<br/>alābūneva sārade;<br/>Kāpotakāni aṭṭhīni,<br/>tāni disvāna kā rati.</p>
+<p class="viet">Như trái bầu mùa thu,<br/>Bị vất bỏ quăng đi,<br/>Nhóm xương trắng bồ câu,<br/>Thấy chúng còn vui gì?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp149/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ Pāḷi mở ra bằng một hình ảnh nghĩa địa rất cụ thể: <span class="pali">aṭṭhīni</span> — những khúc xương — màu <span class="pali">kāpotakāni</span>, xám trắng như lông chim bồ câu. Chúng bị <span class="pali">apatthāni</span>, quăng bỏ, nằm lăn lóc *"như trái bầu khô mùa thu"* (<span class="pali">alābūni sārade</span>) — thứ quả người ta vứt đi khi đã hết dùng. Câu hỏi ở vế cuối, <span class="pali">tāni disvāna kā rati</span>, không chờ câu trả lời: **thấy những thứ ấy thì còn vui thú được gì.**

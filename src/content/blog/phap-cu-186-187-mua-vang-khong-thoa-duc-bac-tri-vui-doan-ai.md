@@ -47,6 +47,18 @@ Rồi Ngài nói: *"Số tiền ngươi có quá ít; nương vào đó mà mong
 <p class="kinh-note"><strong>Phiên âm Hán-Việt (từ Pāḷi):</strong> cặp kệ này nằm trong <em>phẩm Phật Đà</em> (Buddhavagga) của bản Pāḷi. Bản Hán 法句經 (T210) sắp xếp các phẩm khác với bản Pāḷi và chưa tra ra câu Hán đối ứng chắc chắn, nên phần chữ Hán tạm để trống thay vì chép nhầm.<br/>
 <strong>Nghĩa từ Pāḷi:</strong> <em>kahāpaṇa</em> = đồng tiền vàng (đơn vị tiền cổ Ấn Độ) · <em>vassa</em> = mưa (kahāpaṇavassa = mưa tiền vàng) · <em>titti</em> = sự no đủ, thỏa mãn · <em>kāma</em> = dục, các khoái lạc giác quan · <em>appassāda</em> = ít vị ngọt · <em>dukha</em> = khổ · <em>paṇḍita</em> = bậc trí · <em>dibba</em> = thuộc cõi trời · <em>rati</em> = sự ưa thích · <em>taṇhakkhaya</em> = sự đoạn tận khát ái · <em>sammāsambuddhasāvaka</em> = đệ tử của bậc Chánh Đẳng Giác.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 186–187: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Anabhiratabhikkhuvatthu<br/>Na kahāpaṇavassena,<br/>titti kāmesu vijjati;<br/>Appassādā dukhā kāmā,<br/>iti viññāya paṇḍito.</p>
+<p class="pali">Api dibbesu kāmesu,<br/>ratiṁ so nādhigacchati;<br/>Taṇhakkhayarato hoti,<br/>sammāsambuddhasāvako.</p>
+<p class="viet">Dầu mưa bằng tiền vàng,<br/>Các dục khó thỏa mãn.<br/>Dục đắng nhiều, ngọt ít,<br/>Biết vậy là bậc trí.<br/><br/>Đệ tử bậc Chánh giác,<br/>Không tìm cầu dục lạc,<br/>Dầu là dục chư thiên,<br/>Chỉ ưa thích ái diệt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp186/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt một mệnh đề nghe rất ngược với bản năng: ngay cả khi tiền vàng rơi xuống như mưa, lòng dục cũng không bao giờ no. Vế Pāḷi dùng chữ <span class="pali">titti</span> — sự "đầy", sự thỏa — và nói thẳng rằng cái đầy ấy <span class="pali">na vijjati</span>, không tìm thấy được, trong các <span class="pali">kāma</span> (dục). Lý do nằm ở nửa sau: <span class="pali">appassādā dukhā kāmā</span> — các dục *ít ngọt mà nhiều khổ*. Chúng có vị ngọt thật, nhưng vị ngọt ấy mỏng, còn cái giá phải trả thì dày. Người thấy rõ điều đó, Pāḷi gọi là <span class="pali">paṇḍita</span> — bậc trí.

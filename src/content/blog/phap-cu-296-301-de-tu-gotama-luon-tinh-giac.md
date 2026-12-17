@@ -43,6 +43,22 @@ Sáng ra cả thành lùng kẻ trộm dĩa vàng, tìm thấy chiếc dĩa trê
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 296–301: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dārusākaṭikaputtavatthu<br/>Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ buddhagatā sati.</p>
+<p class="pali">Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ dhammagatā sati.</p>
+<p class="pali">Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ saṅghagatā sati.</p>
+<p class="pali">Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>niccaṁ kāyagatā sati.</p>
+<p class="pali">Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>ahiṁsāya rato mano.</p>
+<p class="pali">Suppabuddhaṁ pabujjhanti,<br/>sadā gotamasāvakā;<br/>Yesaṁ divā ca ratto ca,<br/>bhāvanāya rato mano.</p>
+<p class="viet">Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm Phật-đà.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm Chánh Pháp.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm Tăng già.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Thường tưởng niệm sắc thân.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Ý vui niềm bất hại.<br/><br/>Đệ tử Gotama,<br/>Luôn luôn tự tỉnh giác,<br/>Vô luận ngày hay đêm,<br/>Ý vui tu thiền quán.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp296/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Sáu bài kệ dùng chung một khung: người đệ tử Gotama luôn tỉnh thức (<span class="pali">suppabuddhaṁ pabujjhanti</span>), ngày cũng như đêm. Chỉ dòng cuối thay đổi, lần lượt là niệm Phật (<span class="pali">buddhagatā sati</span>), niệm Pháp, niệm Tăng - ba ngôi [Tam Bảo](/tra-cuu/tam-bao/); rồi niệm thân (<span class="pali">kāyagatā sati</span>); rồi tâm vui trong bất hại (<span class="pali">ahiṁsāya</span>); và tâm vui trong tu tập (<span class="pali">bhāvanāya</span>).

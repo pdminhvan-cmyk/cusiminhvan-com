@@ -41,6 +41,17 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như vệ-sư hoa, thục như tự đọa, thích dâm nộ si, sanh tử tự giải.</em><br/>
 <strong>Nghĩa từ:</strong> 衛師華 <em>vệ-sư hoa</em> = hoa vassika (phiên âm) · 熟 <em>thục</em> = chín, úa · 自墮 <em>tự đọa</em> = tự rơi · 釋 <em>thích</em> = buông, cởi bỏ · 婬怒癡 <em>dâm nộ si</em> = tham, sân, si · 生死 <em>sanh tử</em> = sống chết · 自解 <em>tự giải</em> = tự được giải thoát</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 377: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcasatabhikkhuvatthu<br/>Vassikā viya pupphāni,<br/>maddavāni pamuñcati;<br/>Evaṁ rāgañca dosañca,<br/>vippamuñcetha bhikkhavo.</p>
+<p class="viet">Như hoa Vassika,<br/>Quăng bỏ cánh úa tàn,<br/>Cũng vậy vị Tỳ-kheo,<br/>Hãy giải thoát tham sân.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp377/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh rất nhẹ: hoa vassika (<span class="pali">vassikā</span>, một loài lài) buông những cánh đã héo (<span class="pali">maddavāni pamuñcati</span>). Hoa không phải giằng co; đến lúc thì cánh tự rơi.

@@ -67,6 +67,77 @@ Kinh gồm mười bảy kệ (361-377). Lời kệ không nêu tên người h�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#13" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.13 - Kinh Du Hành Chân Chánh: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">13. SAMMĀPARIBBĀJANĪYASUTTAṂ</p>
+<p class="viet">13. KINH DU HÀNH CHÂN CHÁNH</p>
+<p class="pali">361. Pucchāmi muniṃ pahūtapaññaṃ<br/>tiṇṇaṃ pāragataṃ parinibbutaṃ ṭhitattaṃ,<br/>nikkhamma gharā panujja kāme<br/>kathaṃ bhikkhu sammā so loke paribbajeyya.</p>
+<p class="viet">361. Con hỏi bậc hiền trí, bậc có tuệ bao la, bậc đã vượt qua, đã đi đến bờ kia, đã hữu dư Niết Bàn, có bản thân ổn định rằng: Sau khi rời nhà ra đi, sau khi đã xua đuổi các dục, vị tỳ khưu ấy có thể du hành chân chánh ở thế gian như thế nào?</p>
+<p class="pali">362. Yassa maṅgalā samūhatā (iti bhagavā)<br/>uppāta supinā ca lakkhaṇā ca,<br/>so maṅgaladosavippahīno bhikkhu<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">362. (Lời của đức Thế Tôn) Đối với vị nào các điềm lành đã được bứng lên, các (hiện tượng) sao băng, các giấc chiêm bao, và các hiện tướng (cũng như vậy), vị tỳ khưu ấy đã dứt bỏ hẳn các điềm lành và điềm xấu, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">363. Rāgaṃ vinayetha mānusesu<br/>dibbesu kāmesu cāpi bhikkhu,<br/>atikkamma bhavaṃ samecca dhammaṃ<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">363. Vị tỳ khưu nên xua đi sự luyến ái ở các dục thuộc về nhân loại luôn cả thuộc về cõi trời. Sau khi vượt qua hữu, sau khi hiểu rõ Giáo Pháp (Tứ Diệu Đế), vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">364. Vipiṭṭhi katvāna pesunāni<br/>kodhaṃ kadariyaṃ jaheyya bhikkhu,<br/>anurodhavirodhavippahīno<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">364. Sau khi đã bỏ lại sau lưng các việc nói đâm thọc, vị tỳ khưu nên từ bỏ sự giận dữ và keo kiệt, đã dứt bỏ hẳn sự tùy thuận và chống đối, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">365. Hitvāna piyañca appiyañca<br/>anupādāya anissito kuhiñci,<br/>saṃyojaniyehi vippamutto<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">365. Sau khi từ bỏ thương và ghét, sau khi không còn chấp thủ, không bị lệ thuộc vào bất cứ nơi nào, được hoàn toàn thoát khỏi các sự trói buộc, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">366. Na so upadhīsu sārameti<br/>ādānesu vineyya chandarāgaṃ,<br/>so anissito anaññaneyyo<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">366. Không có việc vị ấy đi đến cốt lõi ở các mầm tái sanh, sau khi xua đi sự mong muốn và luyến ái ở các chấp thủ, vị ấy không bị lệ thuộc, không bị dẫn dắt bởi kẻ khác, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">367. Vacasā manasā ca kammanā ca<br/>aviruddho sammā viditvā dhammaṃ,<br/>nibbānapadābhipatthayāno<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">367. Không chống đối bằng lời nói, bằng ý nghĩ, và bằng hành động, sau khi hiểu biết Giáo Pháp một cách đúng đắn, trong khi ước nguyện trạng thái Niết Bàn, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">368. Yo vandati maṃ na uṇṇameyya<br/>akkuṭṭhopi na sandhiyetha bhikkhu,<br/>laddhā parabhojanaṃ na majje,<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">368. Vị nào không kiêu hãnh (nghĩ rằng) Họ đảnh lễ ta, ngay cả khi bị sỉ vả, vị tỳ khưu cũng không kết nối (thù hận), sau khi thọ lãnh vật thực của người khác, không đắc chí (tự mãn), vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">369. Lobhañca bhavañca vippahāya<br/>virato chedanabandhanāto bhikkhu,<br/>so tiṇṇakathaṃkatho visallo<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">369. Sau khi dứt bỏ hẳn tham và hữu, vị tỳ khưu lánh xa việc hãm hại và trói buộc (các chúng sanh khác), vị ấy đã vượt qua sự nghi ngờ, không còn mũi tên, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">370. Sāruppamattano viditvā<br/>na ca bhikkhu hiṃseyya kañci loke,<br/>yathātathiyaṃ viditvā dhammaṃ<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">370. Sau khi biết được điều thích hợp cho bản thân, vị tỳ khưu không hãm hại bất cứ ai ở thế gian, sau khi biết được Giáo Pháp đúng theo bản thể, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">371. Yassānusayā na santi keci<br/>mūlā akusalā samūhatā se,<br/>so nirāsayo anāsayāno<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">371. Đối với vị nào, không còn có bất cứ các pháp tiềm ẩn nào, các gốc rễ bất thiện đã được nhổ lên, vị ấy không còn ước ao (tham vọng), không có khao khát, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">372. Āsavakhīṇo pahīnamāno<br/>sabbaṃ rāgapathaṃ upātivatto,<br/>danto parinibbuto ṭhitatto<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">372. Có lậu hoặc đã được cạn kiệt, đã dứt bỏ ngã mạn, đã vượt lên trên tất cả lộ trình của luyến ái, đã được huấn luyện, đã hữu dư Niết Bàn, có bản thân ổn định vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">373. Saddho sutavā niyāmadassī<br/>vaggagatesu na vaggasāri dhīro,<br/>lobhaṃ dosaṃ vineyya paṭighaṃ<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">373. Có đức tin, có sự lắng nghe, có sự nhìn thấy quy luật, vị sáng trí không xuôi theo bè phái giữa những kẻ đi theo bè phái, sau khi xua đi tham lam, sân hận, bất bình, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">374. Saṃsuddhajino vivattacchaddo<br/>dhammesu vasī pāragū anejo,<br/>saṅkhāranirodhañāṇakusalo<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">374. Vị chiến thắng thanh tịnh, có màn che đã được cuốn lên, có năng lực ở các pháp, đã đi đến bờ kia, không dục vọng, được thiện xảo ở trí về sự tịch diệt của các hành, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">375. Atītesu anāgatesu cāpi<br/>kappātīto aticca suddhipañño,<br/>sabbāyatanehi vippamutto<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">375. Vị đã vượt qua suy tưởng (về tham ái và tà kiến) ở các thời quá khứ và còn ở các thời vị lai nữa, sau khi đã vượt qua, có tuệ trong sạch, được hoàn toàn thoát khỏi tất cả các xứ (sáu nội xứ và sáu ngoại xứ), vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">376. Aññāya padaṃ samecca dhammaṃ<br/>vivaṭaṃ disvāna pahānamāsavānaṃ,<br/>sabbūpadhinaṃ parikkhayāno<br/>sammā so loke paribbajeyya.</p>
+<p class="viet">376. Sau khi hiểu biết nền tảng (Tứ Đế), sau khi hiểu rõ Giáo Pháp, sau khi nhìn thấy sự dứt bỏ của các lậu hoặc một cách rõ rệt, nhờ vào sự diệt tận của tất cả các mầm tái sanh, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">377. Addhā hi bhagavā tatheva etaṃ<br/>yo so evaṃ vihāri danto bhikkhu,<br/>sabbasaṃyojaniye ca vītivatto<br/>sammā so loke paribbajeyyāti.</p>
+<p class="viet">377. Bạch đức Thế Tôn, thật vậy, bởi vì điều ấy đúng y như thế, vị tỳ khưu ấy đã sống như vậy, đã được huấn luyện và đã vượt qua khỏi tất cả các sự trói buộc, vị ấy có thể du hành chân chánh ở thế gian.</p>
+<p class="pali">Sammāparibbājanīyasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Du Hành Chân Chánh.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#13" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.13) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.13 Sammāparibbājanīyasutta</p>
+<p class="pali">“Pucchāmi muniṁ pahūtapaññaṁ, Tiṇṇaṁ pāraṅgataṁ parinibbutaṁ ṭhitattaṁ; Nikkhamma gharā panujja kāme, Kathaṁ bhikkhu sammā so loke paribbajeyya”.</p>
+<p class="pali">“Yassa maṅgalā samūhatā, (iti bhagavā) Uppātā supinā ca lakkhaṇā ca; So maṅgaladosavippahīno, Sammā so loke paribbajeyya.</p>
+<p class="pali">Rāgaṁ vinayetha mānusesu, Dibbesu kāmesu cāpi bhikkhu; Atikkamma bhavaṁ samecca dhammaṁ, Sammā so loke paribbajeyya.</p>
+<p class="pali">Vipiṭṭhikatvāna pesuṇāni, Kodhaṁ kadarīyaṁ jaheyya bhikkhu; Anurodhavirodhavippahīno, Sammā so loke paribbajeyya.</p>
+<p class="pali">Hitvāna piyañca appiyañca, Anupādāya anissito kuhiñci; Saṁyojaniyehi vippamutto, Sammā so loke paribbajeyya.</p>
+<p class="pali">Na so upadhīsu sārameti, Ādānesu vineyya chandarāgaṁ; So anissito anaññaneyyo, Sammā so loke paribbajeyya.</p>
+<p class="pali">Vacasā manasā ca kammunā ca, Aviruddho sammā viditvā dhammaṁ; Nibbānapadābhipatthayāno, Sammā so loke paribbajeyya.</p>
+<p class="pali">Yo vandati manti nunnameyya, Akkuṭṭhopi na sandhiyetha bhikkhu; Laddhā parabhojanaṁ na majje, Sammā so loke paribbajeyya.</p>
+<p class="pali">Lobhañca bhavañca vippahāya, Virato chedanabandhanā ca bhikkhu; So tiṇṇakathaṅkatho visallo, Sammā so loke paribbajeyya.</p>
+<p class="pali">Sāruppaṁ attano viditvā, No ca bhikkhu hiṁseyya kañci loke; Yathātathiyaṁ viditvā dhammaṁ, Sammā so loke paribbajeyya.</p>
+<p class="pali">Yassānusayā na santi keci, Mūlā ca akusalā samūhatāse; So nirāso anāsisāno, Sammā so loke paribbajeyya.</p>
+<p class="pali">Āsavakhīṇo pahīnamāno, Sabbaṁ rāgapathaṁ upātivatto; Danto parinibbuto ṭhitatto, Sammā so loke paribbajeyya.</p>
+<p class="pali">Saddho sutavā niyāmadassī, Vaggagatesu na vaggasāri dhīro; Lobhaṁ dosaṁ vineyya paṭighaṁ, Sammā so loke paribbajeyya.</p>
+<p class="pali">Saṁsuddhajino vivaṭṭacchado, Dhammesu vasī pāragū anejo; Saṅkhāranirodhañāṇakusalo, Sammā so loke paribbajeyya.</p>
+<p class="pali">Atītesu anāgatesu cāpi, Kappātīto aticcasuddhipañño; Sabbāyatanehi vippamutto, Sammā so loke paribbajeyya.</p>
+<p class="pali">Aññāya padaṁ samecca dhammaṁ, Vivaṭaṁ disvāna pahānamāsavānaṁ; Sabbupadhīnaṁ parikkhayāno, Sammā so loke paribbajeyya”.</p>
+<p class="pali">“Addhā hi bhagavā tatheva etaṁ, Yo so evaṁvihārī danto bhikkhu; Sabbasaṁyojanayogavītivatto, Sammā so loke paribbajeyyā”ti. Sammāparibbājanīyasuttaṁ terasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.13/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.13</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Câu hỏi (kệ 361).** "Sau khi rời nhà ra đi, sau khi đã xua đuổi các dục, vị tỳ khưu ấy có thể du hành chân chánh ở thế gian như thế nào?"

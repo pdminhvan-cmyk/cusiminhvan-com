@@ -49,6 +49,18 @@ Họ đến trước Đức Phật, buông lời mời mọc. Ngài không màng
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát hình ảnh "không dấu chân" của Pāḷi, mà nói theo hướng công hạnh: bậc tự thắng mình, trí rộng vô biên, mở lối cho người mê (kệ 179); chặt lưới ái, tâm Phật sâu thẳm, dẫn người đi vào con đường chưa ai từng đặt chân (kệ 180). Ý cốt lõi — một bậc đã đoạn tận tham ái, không còn chỗ để nắm bắt — thì vẫn gặp nhau với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 179–180: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Yassa jitaṁ nāvajīyati,<br/>Jitaṁ yassa noyāti koci loke;<br/>Taṁ buddhamanantagocaraṁ,<br/>Apadaṁ kena padena nessatha.</p>
+<p class="pali">Yassa jālinī visattikā,<br/>Taṇhā natthi kuhiñci netave;<br/>Taṁ buddhamanantagocaraṁ,<br/>Apadaṁ kena padena nessatha.</p>
+<p class="viet">Vị chiến thắng không bại,<br/>Vị bước đi trên đời,<br/>Không dấu tích chiến thắng,<br/>Phật giới rộng mênh mông,<br/>Ai dùng chân theo dõi,<br/>Bậc không để dấu tích?<br/><br/>Ai giải tỏa lưới tham,<br/>Ái phược hết dắt dẫn,<br/>Phật giới rộng mênh mông,<br/>Ai dùng chân theo dõi,<br/>Bậc không để dấu tích?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp179/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ tưởng như một câu đố, mà thật ra là một lời tuyên bố. Vế đầu của kệ 179 nói về <span class="pali">jita</span> — chiến thắng: chiến thắng của bậc này "không bị bại lại" (<span class="pali">nāvajīyati</span>), nghĩa là những phiền não đã bị đoạn trừ thì không thể sống dậy, không thể quay lại lật ngược. Và chiến thắng ấy "không ai ở đời theo kịp" — không ai có thể lặp lại hay chiếm đoạt nó, vì nó không phải thắng một kẻ bên ngoài mà là thắng chính gốc rễ tham-sân-si trong tâm.

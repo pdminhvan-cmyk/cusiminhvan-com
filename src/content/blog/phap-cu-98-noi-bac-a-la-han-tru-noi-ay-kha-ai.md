@@ -47,6 +47,17 @@ Sau mùa an cư, Đức Phật cùng năm trăm Tỳ-kheo đến thăm. Trưởn
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý với câu Pāḷi theo lối cô đọng: dù ở xóm làng hay đồng hoang, đất bằng hay gò cao, hễ nơi nào bậc "ứng chân" (A-la-hán) đặt chân tới, nơi ấy thảy đều được ân che chở. Vế Hán nhấn vào <em>phước ân toả ra</em> cho chốn ấy, còn vế Pāḷi nhấn vào <em>sự khả ái</em> của chốn ấy — hai mặt của một sự thật.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 98: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Khadiravaniyarevatattheravatthu<br/>Gāme vā yadi vāraññe,<br/>Ninne vā yadi vā thale;<br/>Yattha arahanto viharanti,<br/>Taṁ bhūmirāmaṇeyyakaṁ.</p>
+<p class="viet">Làng mạc hay rừng núi,<br/>Thung lũng hay đồi cao,<br/>La Hán trú chỗ nào,<br/>Đất ấy thật khả ái.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp98/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ dựng lên bốn cặp đối lập về nơi chốn: làng mạc hay rừng núi, thung lũng hay đồi cao — nghĩa là mọi địa hình, mọi hoàn cảnh sống. Trong tiếng Pāḷi là <span class="pali">gāme</span> (trong làng) đối với <span class="pali">araññe</span> (trong rừng), <span class="pali">ninne</span> (chỗ trũng) đối với <span class="pali">thale</span> (chỗ cao). Dù rơi vào ô nào trong bốn ô ấy, kết luận vẫn một: <span class="pali">taṁ bhūmirāmaṇeyyakaṁ</span> — đất ấy đáng ưa, khả ái.

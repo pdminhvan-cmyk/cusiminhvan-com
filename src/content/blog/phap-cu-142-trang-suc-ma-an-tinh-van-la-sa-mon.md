@@ -49,6 +49,17 @@ Về sau, chư tỳ-kheo trong giảng đường bàn luận: Santati chỉ còn
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý với câu Pāḷi: người tự trang nghiêm mà biết tu pháp, giảm trừ lỗi lầm, giữ hạnh thanh tịnh, không ra tay bạo lực với muôn loài — đó mới thật là bậc sa-môn, người hành đạo. "Tự nghiêm" (tự tô điểm) chính là vế <span class="pali">alaṅkato</span> (được trang sức) trong Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 142: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Santatimahāmattavatthu<br/>Alaṅkato cepi samaṁ careyya,<br/>Santo danto niyato brahmacārī;<br/>Sabbesu bhūtesu nidhāya daṇḍaṁ,<br/>So brāhmaṇo so samaṇo sa bhikkhu.</p>
+<p class="viet">Ai sống tự trang sức,<br/>Nhưng an tịnh, nhiếp phục,<br/>Sống kiên trì, phạm hạnh,<br/>Không hại mọi sinh linh,<br/>Vị ấy là Phạm-chí,<br/>Hay Sa-môn, khất sĩ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp142/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ lật ngược một định kiến quen thuộc: rằng đạo giải thoát phải đi liền với hình tướng khổ hạnh — đầu trần, áo rách, thân lấm bụi. Kệ 141 ngay trước đó đã phủ nhận điều ấy (lõa thể, bện tóc, nhịn ăn... chẳng rửa sạch được người còn hoài nghi). Đến kệ 142, Đức Phật đẩy ý xa hơn: ngay cả khi **được trang sức** (<span class="pali">alaṅkato</span>) — tức ở giữa đời, đủ đầy xa hoa — một người vẫn có thể là thánh nhân, nếu bên trong hội đủ phẩm chất thật.

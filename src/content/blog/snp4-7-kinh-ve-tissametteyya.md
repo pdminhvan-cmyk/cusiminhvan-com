@@ -61,6 +61,56 @@ Kinh có dạng hỏi đáp: kệ đầu là lời thỉnh cầu của Tôn gi�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#07" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.7/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.7 - Kinh về Tissametteyya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">7. TISSAMETTEYYASUTTAṂ</p>
+<p class="viet">7. KINH VỀ TISSAMETTEYYA</p>
+<p class="pali">818. Methunamanuyuttassa (iccāyasmā tisso metteyyo)<br/>vighātaṃ brūhi mārisa,<br/>sutvāna tava sāsanaṃ<br/>viveke sikkhissāma se.</p>
+<p class="viet">818. Thưa Ngài, xin Ngài hãy nói về sự tàn hại dành cho kẻ đeo bám việc đôi lứa. Sau khi lắng nghe lời dạy của Ngài, chúng con sẽ học tập về hạnh viễn ly, (Đại đức Tissa Metteyya đã nói thế ấy).</p>
+<p class="pali">819. Methunamanuyuttassa (metteyyāti bhagavā)<br/>mussate vāpi sāsanaṃ,<br/>micchā ca paṭipajjati<br/>etaṃ tasmiṃ anāriyaṃ.</p>
+<p class="viet">819. (Đức Thế Tôn đã nói như vầy: Này Metteyya,) đối với kẻ đeo bám việc đôi lứa, lời giảng dạy thậm chí còn bị quên lãng và là kẻ thực hành sai trái; điều này ở kẻ ấy là không thánh thiện.</p>
+<p class="pali">820. Eko pubbe caritvāna<br/>methunaṃ yo nisevati,<br/>yānaṃ bhantaṃ va taṃ loke<br/>hīnamāhu puthujjanaṃ.</p>
+<p class="viet">820. Sau khi sống một mình trước đây, kẻ nào (giờ) gần gũi việc đôi lứa, kẻ ấy ở thế gian, tựa như chiếc xe bị chao đảo, người ta đã gọi là kẻ phàm phu thấp hèn.</p>
+<p class="pali">821. Yaso kittiñca yā pubbe<br/>hāyate vāpi tassa sā,<br/>etampi disvā sikkhetha<br/>methunaṃ vippahātave.</p>
+<p class="viet">821. Danh vọng và tiếng tăm nào (đã có) trước đây, điều ấy của kẻ ấy (giờ) hiển nhiên cũng bị giảm thiểu. Sau khi nhìn thấy điều này, nên học tập nhằm dứt bỏ hẳn việc đôi lứa.</p>
+<p class="pali">822. Saṃkappehi pareto so<br/>kapaṇo viya jhāyati,<br/>sutvā paresaṃ nigghosaṃ<br/>maṅku hoti tathāvidho.</p>
+<p class="viet">822. Kẻ ấy, bị chi phối bởi các suy tư, trầm tư như là kẻ khốn khổ. Sau khi lắng nghe lời quở trách của những người khác, kẻ thuộc hạng như thế trở nên tủi hổ.</p>
+<p class="pali">823. Atha satthāni kurute<br/>paravādehi codito,<br/>esa khavassa mahāgedho<br/>mosavajjaṃ pagāhati.</p>
+<p class="viet">823. Rồi (kẻ ấy) tạo ra các vũ khí (các uế nghiệp), bị khiển trách bởi các lời nói của những người khác. Điều ấy, đối với kẻ này, quả là sự vướng mắc lớn lao; (kẻ ấy) lún sâu vào sự giả dối.</p>
+<p class="pali">824. Paṇḍitoti samaññāto<br/>ekacariyaṃ adhiṭṭhito,<br/>athāpi methune yutto<br/>mando va parikissati.</p>
+<p class="viet">824. Đã được công nhận là bậc sáng suốt, đã phát nguyện hạnh sống một mình, rồi cũng gắn bó vào việc đôi lứa, tựa như gã ngu khờ (kẻ ấy) bị sầu muộn.</p>
+<p class="pali">825. Etamādīnavaṃ ñatvā<br/>muni pubbāpare idha,<br/>ekacariyaṃ daḷhaṃ kayirā<br/>na nisevetha methunaṃ.</p>
+<p class="viet">825. Sau khi biết được điều bất lợi này, ở đây bậc hiền trí trước đó và sau này, nên thực hành vững chải hạnh sống một mình, không nên gần gũi việc đôi lứa.</p>
+<p class="pali">826. Vivekaṃ yeva sikkhetha<br/>etadariyānamuttamaṃ,<br/>na tena seṭṭho maññetha<br/>sa ve nibbānasantike.</p>
+<p class="viet">826. Nên học tập mỗi hạnh viễn ly, điều này đối với các bậc Thánh là tối thượng, với điều ấy không nên nghĩ (bản thân) là hạng nhất; vị ấy quả nhiên ở gần Niết Bàn.</p>
+<p class="pali">827. Rittassa munino carato<br/>kāmesu anapekkhino,<br/>oghatiṇṇassa pihayanti<br/>kāmesu gathitā pajāti.</p>
+<p class="viet">827. Đối với bậc hiền trí đang sống, trống vắng (mọi ô nhiễm), không có sự trông mong các dục, đã vượt qua (bốn) dòng nước lũ, người đời, bị buộc trói ở các dục, mong cầu (được như vị ấy)."</p>
+<p class="pali">Tissameteyyasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh về Tissametteyya.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#07" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.7) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.7 Tissametteyyasutta</p>
+<p class="pali">“Methunamanuyuttassa, (iccāyasmā tisso metteyyo) Vighātaṁ brūhi mārisa; Sutvāna tava sāsanaṁ, Viveke sikkhissāmase”.</p>
+<p class="pali">“Methunamanuyuttassa, (metteyyāti bhagavā) Mussate vāpi sāsanaṁ; Micchā ca paṭipajjati, Etaṁ tasmiṁ anāriyaṁ.</p>
+<p class="pali">Eko pubbe caritvāna, methunaṁ yo nisevati; Yānaṁ bhantaṁva taṁ loke, hīnamāhu puthujjanaṁ.</p>
+<p class="pali">Yaso kitti ca yā pubbe, hāyate vāpi tassa sā; Etampi disvā sikkhetha, methunaṁ vippahātave.</p>
+<p class="pali">Saṅkappehi pareto so, kapaṇo viya jhāyati; Sutvā paresaṁ nigghosaṁ, maṅku hoti tathāvidho.</p>
+<p class="pali">Atha satthāni kurute, paravādehi codito; Esa khvassa mahāgedho, mosavajjaṁ pagāhati.</p>
+<p class="pali">Paṇḍitoti samaññāto, ekacariyaṁ adhiṭṭhito; Athāpi methune yutto, mandova parikissati.</p>
+<p class="pali">Etamādīnavaṁ ñatvā, Muni pubbāpare idha; Ekacariyaṁ daḷhaṁ kayirā, Na nisevetha methunaṁ.</p>
+<p class="pali">Vivekaññeva sikkhetha, etaṁ ariyānamuttamaṁ; Na tena seṭṭho maññetha, sa ve nibbānasantike.</p>
+<p class="pali">Rittassa munino carato, Kāmesu anapekkhino; Oghatiṇṇassa pihayanti, Kāmesu gadhitā pajā”ti. Tissametteyyasuttaṁ sattamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.7/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.7</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời thỉnh cầu (818).** Tôn giả xin nghe về "sự tàn hại dành cho kẻ đeo bám việc đôi lứa".

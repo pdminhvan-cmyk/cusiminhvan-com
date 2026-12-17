@@ -43,6 +43,17 @@ Một ngày nọ, ba mươi vị tỳ-kheo từ xứ khác đến [Kỳ Viên](/
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ vô nhị pháp, thanh tịnh độ uyên, chư dục kết giải, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 二法 <em>nhị pháp</em> = hai pháp · 清淨 <em>thanh tịnh</em> = trong sạch · 渡淵 <em>độ uyên</em> = vượt qua vực sâu · 諸欲結 <em>chư dục kết</em> = các trói buộc của dục · 解 <em>giải</em> = cởi mở, dứt · 是謂 <em>thị vị</em> = ấy gọi là</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 384: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulabhikkhuvatthu<br/>Yadā dvayesu dhammesu,<br/>pāragū hoti brāhmaṇo;<br/>Athassa sabbe saṁyogā,<br/>atthaṁ gacchanti jānato.</p>
+<p class="viet">Nhờ thường trú hai pháp<br/>Đến được bờ bên kia.<br/>Bà-la-môn có trí,<br/>Mọi kiết sử dứt sạch.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp384/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 "Hai pháp" (<span class="pali">dvayesu dhammesu</span>) trong bài kệ, theo câu trả lời trong tích truyện, là thiền định và trí tuệ - hai cánh mà truyền thống thường gọi là [chỉ và quán](/tra-cuu/chi-quan/). Định làm tâm lắng, tuệ làm tâm thấy rõ; thiếu một bên thì việc qua sông không trọn.

@@ -43,6 +43,17 @@ Ngài kết luận rằng tỳ-kheo phải kiểm soát lời nói, sống lặn
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Học đương thủ khẩu, hựu ngôn an từ, pháp nghĩa vi định, ngôn tất nhu nhuyễn.</em><br/>
 <strong>Nghĩa từ:</strong> 學 <em>học</em> = người học đạo · 守口 <em>thủ khẩu</em> = giữ miệng · 宥言 <em>hựu ngôn</em> = lời khoan dung · 安徐 <em>an từ</em> = thong thả, chậm rãi · 法義 <em>pháp nghĩa</em> = pháp và nghĩa · 柔軟 <em>nhu nhuyễn</em> = mềm mại</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 363: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kokālikavatthu<br/>Yo mukhasaṁyato bhikkhu,<br/>mantabhāṇī anuddhato;<br/>Atthaṁ dhammañca dīpeti,<br/>madhuraṁ tassa bhāsitaṁ.</p>
+<p class="viet">Tỳ-kheo chế ngự miệng,<br/>Vừa lời, không cống cao,<br/>Khi trình bày pháp nghĩa,<br/>Lời lẽ dịu ngọt ngào.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp363/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu đầu chỉ có một điều kiện: chế ngự miệng (<span class="pali">mukhasaṁyato</span>). Câu hai thêm hai nét: nói có cân nhắc (<span class="pali">mantabhāṇī</span>), không cống cao (<span class="pali">anuddhato</span>).

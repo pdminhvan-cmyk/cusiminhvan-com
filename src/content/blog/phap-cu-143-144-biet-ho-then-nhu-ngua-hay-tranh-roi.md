@@ -48,6 +48,18 @@ Các tỳ-kheo thấy anh tới lui cành cây hoài, hỏi đi đâu. Anh đáp
 
 <p class="kinh-note">Bản Hán 法句經 chia hai kệ Pāḷi thành hai câu tương ứng: câu trên (biết hổ thẹn, như roi thúc ngựa hay) ứng với Dhp 143, câu dưới (tín–giới–định–tấn–tuệ, liền diệt mọi khổ) ứng với Dhp 144. Ý khớp với bản Pāḷi, chỉ gọn và văn hoa hơn.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 143–144: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pilotikatissattheravatthu<br/>Hirīnisedho puriso,<br/>koci lokasmi vijjati;<br/>Yo niddaṁ apabodheti,<br/>asso bhadro kasāmiva.</p>
+<p class="pali">Asso yathā bhadro kasāniviṭṭho,<br/>Ātāpino saṁvegino bhavātha;<br/>Saddhāya sīlena ca vīriyena ca,<br/>Samādhinā dhammavinicchayena ca;<br/>Sampannavijjācaraṇā patissatā,<br/>Jahissatha dukkhamidaṁ anappakaṁ.</p>
+<p class="viet">Thật khó tìm ở đời,<br/>Người biết thẹn, tự chế,<br/>Biết né tránh, chỉ trích,<br/>Như ngựa hiền tránh roi.<br/><br/>Như ngựa hiền chạm roi,<br/>Hãy nhiệt tâm hăng hái,<br/>Với tín, giới, tinh tấn,<br/>Thiền định cùng trạch pháp,<br/>Minh hạnh đủ, chánh niệm,<br/>Đoạn dứt vô lượng khổ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp143/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ đi thành một cặp: câu trước nêu ra sự hiếm hoi, câu sau chỉ cách làm. Kệ 143 mở bằng chữ <span class="pali">hirī</span> — **tàm**, cái hổ thẹn tự bên trong khi mình sắp làm điều thấp kém — ghép với <span class="pali">nisedha</span> (ngăn, chặn). Người "lấy hổ thẹn tự ngăn mình" (<span class="pali">hirīnisedho</span>) được ví với con **ngựa hiền** (<span class="pali">asso bhadro</span>): ngựa quý chỉ cần thoáng thấy bóng roi đã tự sửa, không đợi roi quất vào da. Đức Phật nói hạng người như vậy "hiếm có ở đời" — <span class="pali">koci lokasmi vijjati</span>, họa hoằn mới tìm được một người.

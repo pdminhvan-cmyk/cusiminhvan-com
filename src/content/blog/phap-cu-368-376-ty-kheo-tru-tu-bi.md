@@ -43,6 +43,25 @@ Sáng ra, cả bọn đến quỳ xin bà tha thứ, rồi xin xuất gia. Tôn 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tỳ-kheo vi từ, ái kính Phật giáo, thâm nhập chỉ quán, diệt hành nãi an. / Tỳ-kheo hỗ thuyền, trung hư tắc khinh, trừ dâm nộ si, thị vi nê-hoàn. / Xả ngũ đoạn ngũ, tư duy ngũ căn, năng phân biệt ngũ, nãi độ hà uyên. / Thiền vô phóng dật, mạc vi dục loạn, bất thôn dương đồng, tự não tiêu hình. / Vô thiền bất trí, vô trí bất thiền, đạo tùng thiền trí, đắc chí nê-hoàn. / Đương học nhập không, tĩnh cư chỉ ý, lạc độc bình xứ, nhất tâm quán pháp. / Thường chế ngũ ấm, phục ý như thủy, thanh tịnh hòa duyệt, vi cam lộ vị. / Bất thọ sở hữu, vi tuệ tỳ-kheo, nhiếp căn tri túc, giới luật tất trì. / Sanh đương hành tịnh, cầu thiện sư hữu, trí giả thành nhân, độ khổ trí hỷ.</em><br/>
 <strong>Nghĩa từ:</strong> 為慈 <em>vi từ</em> = sống với tâm từ · 止觀 <em>chỉ quán</em> = định và tuệ · 扈船 <em>hỗ thuyền</em> = tát nước thuyền · 中虛則輕 <em>trung hư tắc khinh</em> = trong rỗng thì nhẹ · 泥洹 <em>nê-hoàn</em> = Niết-bàn · 洋銅 <em>dương đồng</em> = đồng sôi chảy · 無禪不智 <em>vô thiền bất trí</em> = không thiền thì không trí · 入空 <em>nhập không</em> = vào chỗ vắng · 五陰 <em>ngũ ấm</em> = năm uẩn · 甘露 <em>cam lộ</em> = vị bất tử · 攝根知足 <em>nhiếp căn tri túc</em> = giữ các căn, biết đủ · 善師友 <em>thiện sư hữu</em> = thầy bạn lành</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 368–376: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulabhikkhuvatthu<br/>Mettāvihārī yo bhikkhu,<br/>pasanno buddhasāsane;<br/>Adhigacche padaṁ santaṁ,<br/>saṅkhārūpasamaṁ sukhaṁ.</p>
+<p class="pali">Siñca bhikkhu imaṁ nāvaṁ,<br/>sittā te lahumessati;<br/>Chetvā rāgañca dosañca,<br/>tato nibbānamehisi.</p>
+<p class="pali">Pañca chinde pañca jahe,<br/>pañca cuttari bhāvaye;<br/>Pañca saṅgātigo bhikkhu,<br/>“oghatiṇṇo”ti vuccati.</p>
+<p class="pali">Jhāya bhikkhu mā pamādo,<br/>Mā te kāmaguṇe ramessu cittaṁ;<br/>Mā lohaguḷaṁ gilī pamatto,<br/>Mā kandi “dukkhamidan”ti dayhamāno.</p>
+<p class="pali">Natthi jhānaṁ apaññassa,<br/>paññā natthi ajhāyato;<br/>Yamhi jhānañca paññā ca,<br/>sa ve nibbānasantike.</p>
+<p class="pali">Suññāgāraṁ paviṭṭhassa,<br/>santacittassa bhikkhuno;<br/>Amānusī rati hoti,<br/>sammā dhammaṁ vipassato.</p>
+<p class="pali">Yato yato sammasati,<br/>khandhānaṁ udayabbayaṁ;<br/>Labhatī pītipāmojjaṁ,<br/>amataṁ taṁ vijānataṁ.</p>
+<p class="pali">Tatrāyamādi bhavati,<br/>idha paññassa bhikkhuno;<br/>Indriyagutti santuṭṭhi,<br/>pātimokkhe ca saṁvaro.</p>
+<p class="pali">Mitte bhajassu kalyāṇe,<br/>suddhājīve atandite;<br/>Paṭisanthāravutyassa,<br/>ācārakusalo siyā;<br/>Tato pāmojjabahulo,<br/>dukkhassantaṁ karissati.</p>
+<p class="viet">Tỳ-kheo trú Từ Bi,<br/>Tín thành giáo Pháp Phật,<br/>Chứng cảnh giới tịch tỉnh.<br/>Các hạnh an tịnh lạc.<br/><br/>Tỳ-kheo, tát thuyền này,<br/>Thuyền không, nhẹ đi mau.<br/>Trừ tham, diệt sân hận,<br/>Tất chứng đạt Niết-bàn.<br/><br/>Đoạn năm, từ bỏ năm,<br/>Tu tập năm tối thượng,<br/>Tỳ-kheo cắt năm trói,<br/>Xứng danh vượt “bộc lưu”.<br/><br/>Tỳ-kheo, hãy tu thiền,<br/>Chớ buông lung phóng dật,<br/>Tâm chớ đắm say dục,<br/>Phóng dật, nuốt sắt nóng<br/>Bị đốt, chớ than khổ!<br/><br/>Không trí tuệ, không thiền,<br/>Không thiền, không trí tuệ.<br/>Người có thiền có tuệ,<br/>Nhất định gần Niết-bàn.<br/><br/>Bước vào ngôi nhà trống,<br/>Tỳ-kheo tâm an tịnh,<br/>Thọ hưởng vui siêu nhân,<br/>Tịnh quán theo chánh pháp.<br/><br/>Người luôn luôn chánh niệm,<br/>Sự sanh diệt các uẩn,<br/>Được hoan hỷ, hân hoan,<br/>Chỉ bậc bất tử biết.<br/><br/>Đây Tỳ-kheo có trí,<br/>Tu tập pháp căn bản<br/>Hộ căn, biết vừa đủ,<br/>Gìn giữ căn bản giới,<br/><br/>Thường gần gũi bạn lành,<br/>Sống thanh tịnh tinh cần.<br/>Giao thiệp khéo thân thiện,<br/>Cử chỉ mực đoan trang.<br/>Do vậy hưởng vui nhiều,<br/>Sẽ dứt mọi khổ đau.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp368/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chín bài kệ như một lộ trình tu đầy đủ. Mở đầu là tâm từ (<span class="pali">mettāvihārī</span>) và lòng tin nơi giáo pháp. Tiếp theo là hình ảnh tát thuyền (<span class="pali">siñca bhikkhu imaṁ nāvaṁ</span>): tát hết nước tham và sân thì thuyền nhẹ, đi nhanh đến [Niết-bàn](/tra-cuu/niet-ban/). Rồi đến những con số năm: đoạn năm, bỏ năm, tu năm, vượt năm trói buộc thì được gọi là người đã qua dòng nước lũ (<span class="pali">oghatiṇṇo</span>).

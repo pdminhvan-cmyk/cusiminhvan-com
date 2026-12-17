@@ -39,6 +39,17 @@ Các Tỳ-kheo bàn tán rằng Tôn giả Xá-lợi-phất theo tà kiến, m�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 392: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Yamhā dhammaṁ vijāneyya,<br/>sammāsambuddhadesitaṁ;<br/>Sakkaccaṁ taṁ namasseyya,<br/>aggihuttaṁva brāhmaṇo.</p>
+<p class="viet">Từ ai, biết chánh pháp<br/>Bậc Chánh Giác thuyết giảng,<br/>Hãy kính lễ vị ấy,<br/>Như phạm chí thờ lửa.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp392/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dùng một hình ảnh mà người thời ấy ai cũng quen: người Bà-la-môn giữ lửa tế (<span class="pali">aggihuttaṁ</span>) với sự chăm chút và kính cẩn hằng ngày. Đức Phật lấy chính sự tận tụy ấy để nói về lòng biết ơn đối với người đã cho mình biết chánh pháp (<span class="pali">yamhā dhammaṁ vijāneyya</span>).

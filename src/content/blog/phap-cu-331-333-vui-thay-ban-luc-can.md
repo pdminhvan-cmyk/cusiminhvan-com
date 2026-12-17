@@ -45,6 +45,19 @@ Ma vương bắt được ý nghĩ ấy, cho rằng Sa-môn Cồ-đàm đang mu�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sinh nhi hữu lợi an, bạn nhuyễn hòa vi an, mệnh tận vi phúc an, chúng ác bất phạm an. / Nhân gia hữu mẫu lạc, hữu phụ tư diệc lạc, thế hữu sa-môn lạc, thiên hạ hữu đạo lạc. / Trì giới chung lão an, tín chánh sở chánh thiện, trí tuệ tối an thân, bất phạm ác tối an.</em><br/>
 <strong>Nghĩa từ:</strong> 利 <em>lợi</em> = lợi ích, điều được nhờ · 伴 <em>bạn</em> = bạn đồng hành · 命盡 <em>mệnh tận</em> = lúc mạng chung · 福 <em>phúc</em> = phước đức · 母 <em>mẫu</em> = mẹ · 沙門 <em>sa-môn</em> = người xuất gia tu hành · 持戒 <em>trì giới</em> = giữ giới · 智慧 <em>trí tuệ</em> = hiểu biết sáng suốt</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 331–333: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Māravatthu<br/>Atthamhi jātamhi sukhā sahāyā,<br/>Tuṭṭhī sukhā yā itarītarena;<br/>Puññaṁ sukhaṁ jīvitasaṅkhayamhi,<br/>Sabbassa dukkhassa sukhaṁ pahānaṁ.</p>
+<p class="pali">Sukhā matteyyatā loke,<br/>atho petteyyatā sukhā;<br/>Sukhā sāmaññatā loke,<br/>atho brahmaññatā sukhā.</p>
+<p class="pali">Sukhaṁ yāva jarā sīlaṁ,<br/>sukhā saddhā patiṭṭhitā;<br/>Sukho paññāya paṭilābho,<br/>pāpānaṁ akaraṇaṁ sukhaṁ.<br/>Nāgavaggo tevīsatimo.</p>
+<p class="viet">Vui thay, bạn lúc cần!<br/>Vui thay, sống biết đủ,<br/>Vui thay, chết có đức!<br/>Vui thay, mọi khổ đoạn.<br/><br/>Vui thay, hiếu kính mẹ,<br/>Vui thay, hiếu kính cha,<br/>Vui thay, kính Sa-môn,<br/>Vui thay, kính Hiền Thánh.<br/><br/>Vui thay, già có giới!<br/>Vui thay, tín an trú!<br/>Vui thay, được trí tuệ,<br/>Vui thay, ác không làm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp331/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ba bài kệ mở đầu bằng cùng một chữ: <span class="pali">sukhā</span>, an vui. Bài đầu kể bốn niềm vui: có bạn khi việc đến (<span class="pali">atthamhi jātamhi sukhā sahāyā</span>), biết đủ với bất cứ thứ gì mình có (<span class="pali">tuṭṭhī sukhā yā itarītarena</span>), có phước khi mạng chung (<span class="pali">puññaṁ sukhaṁ jīvitasaṅkhayamhi</span>), và buông được mọi khổ (<span class="pali">sabbassa dukkhassa sukhaṁ pahānaṁ</span>).

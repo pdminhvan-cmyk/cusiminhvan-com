@@ -49,6 +49,17 @@ Nghe con gái một đời bố thí, giữ giới nay sinh về cõi phước l
 
 <p class="kinh-note">Bản Hán 法句經 nằm trong cặp kệ "vui/khổ": câu trước (Dhp 17) là <span class="han">今悔後悔</span> nói kẻ làm ác hai đời hối hận; câu này đối lại — người làm thiện hai đời hoan hỷ. SuttaCentral xếp câu Hán này là Verse 166.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 18: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sumanadevīvatthu<br/>Idha nandati pecca nandati,<br/>Katapuñño ubhayattha nandati;<br/>“Puññaṁ me katan”ti nandati,<br/>Bhiyyo nandati suggatiṁ gato.</p>
+<p class="viet">Nay sướng, đời sau sướng,<br/>Làm phước, hai đời sướng.<br/>Nó sướng: “Ta làm thiện”,<br/>Sanh cõi lành, sướng hơn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp18/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn câu kệ dựng lên ba mốc thời gian của một đời phước thiện: <span class="pali">idha</span> — đời này, <span class="pali">pecca</span> — đời sau, và <span class="pali">suggatiṁ gato</span> — khi đã sinh về cảnh lành. Người <span class="pali">katapuñño</span> (đã tạo phước) hoan hỷ (<span class="pali">nandati</span>) ở cả ba mốc ấy. Niềm vui không phải chờ đến kiếp sau mới có: ngay bây giờ, mỗi lần nhớ lại việc lành mình đã làm, tâm đã nhẹ và ấm.

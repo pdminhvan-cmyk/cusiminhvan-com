@@ -47,6 +47,20 @@ Tin dữ lan khắp. Vua A-xà-thế truy lùng, bắt trọn bọn cướp — 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Âu trượng lương thiện, vọng sàm vô tội, kỳ ương thập bội, tai tấn vô xá; sinh thọ khốc thống, hình thể hủy chiết, tự nhiên não bệnh, thất ý hoảng hốt; nhân sở vu cữu, hoặc huyện quan ách, tài sản hao tận, thân thích ly biệt; xá trạch sở hữu, tai hỏa phần thiêu, tử nhập địa ngục, như thị vi thập.</em><br/>
 <strong>Nghĩa từ:</strong> 歐杖 <em>âu trượng</em> = đánh bằng gậy · 良善 <em>lương thiện</em> = người hiền lành · 妄讒 <em>vọng sàm</em> = vu vạ càn · 殃 <em>ương</em> = tai ương · 十倍 <em>thập bội</em> = gấp mười · 無赦 <em>vô xá</em> = không tha · 酷痛 <em>khốc thống</em> = đau đớn dữ dội · 毀折 <em>hủy chiết</em> = thương tật, gãy nát · 惱病 <em>não bệnh</em> = bệnh nặng hành hạ · 恍惚 <em>hoảng hốt</em> = loạn tâm thất trí · 誣咎 <em>vu cữu</em> = bị vu oan · 縣官厄 <em>huyện quan ách</em> = nạn từ quan quyền · 耗盡 <em>hao tận</em> = hao mòn hết · 離別 <em>ly biệt</em> = chia lìa · 焚燒 <em>phần thiêu</em> = lửa thiêu · 地獄 <em>địa ngục</em> = địa ngục.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 137–140: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahāmoggallānattheravatthu<br/>Yo daṇḍena adaṇḍesu,<br/>appaduṭṭhesu dussati;<br/>Dasannamaññataraṁ ṭhānaṁ,<br/>khippameva nigacchati.</p>
+<p class="pali">Vedanaṁ pharusaṁ jāniṁ,<br/>sarīrassa va bhedanaṁ;<br/>Garukaṁ vāpi ābādhaṁ,<br/>cittakkhepaṁ va pāpuṇe.</p>
+<p class="pali">Rājato vā upasaggaṁ,<br/>Abbhakkhānaṁ va dāruṇaṁ;<br/>Parikkhayaṁ va ñātīnaṁ,<br/>Bhogānaṁ va pabhaṅguraṁ.</p>
+<p class="pali">Atha vāssa agārāni,<br/>aggi ḍahati pāvako;<br/>Kāyassa bhedā duppañño,<br/>nirayaṁ sopapajjati.</p>
+<p class="viet">Dùng trượng phạt không trượng,<br/>Làm ác người không ác.<br/>Trong mười loại khổ đau,<br/>Chịu gấp một loại khổ.<br/><br/>Hoặc khổ thọ khốc liệt,<br/>Thân thể bị thương vong,<br/>Hoặc thọ bệnh kịch liệt,<br/>Hay loạn ý tán tâm.<br/><br/>Hoặc tai họa từ vua,<br/>Hay bị vu trọng tội;<br/>Bà con phải ly tán,<br/>Tài sản bị nát tan.<br/><br/>Hoặc phòng ốc nhà cửa<br/>Bị hỏa tai thiêu đốt.<br/>Khi thân hoại mạng chung,<br/>Ác tuệ sanh địa ngục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp137/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Trục của bốn câu kệ nằm ở hai chữ Pāḷi: <span class="pali">adaṇḍesu</span> (với những người *không* cầm gậy, tức người không hại ai) và <span class="pali">appaduṭṭhesu</span> (với những người *không* lỗi lầm, trong sạch, vô tội). Hại một người như thế — một người hiền lương không chống cự, không đáng bị hại — là gieo một nghiệp nặng khác thường. Và quả của nó, kệ nói, đến <span class="pali">khippameva</span>: *rất mau*, ngay trong đời này, không đợi kiếp sau.

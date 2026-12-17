@@ -43,6 +43,17 @@ Một hôm, Ma vương giả dạng một người khác, đến chỗ Đức Ph
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thích bỉ vô bỉ, bỉ bỉ dĩ không, xả ly tham dâm, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 適彼 <em>thích bỉ</em> = đến bờ kia · 無彼 <em>vô bỉ</em> = không có bờ kia · 彼彼已空 <em>bỉ bỉ dĩ không</em> = cả hai bờ đều đã không · 捨離 <em>xả ly</em> = buông bỏ, lìa xa · 貪婬 <em>tham dâm</em> = tham dục · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí (Bà-la-môn)</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 385: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Māravatthu<br/>Yassa pāraṁ apāraṁ vā,<br/>pārāpāraṁ na vijjati;<br/>Vītaddaraṁ visaṁyuttaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Không bờ này, bờ kia<br/>Cả hai bờ không có,<br/>Lìa khổ, không trói buộc<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp385/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nói về bờ bên kia theo một cách lạ: người đã đến nơi thì không còn bờ này (<span class="pali">pāraṁ</span>), cũng không còn bờ kia (<span class="pali">apāraṁ</span>), không còn cả hai (<span class="pali">pārāpāraṁ na vijjati</span>). Khi không còn bám víu, cái phân chia “bên này - bên kia” cũng không còn chỗ đứng.

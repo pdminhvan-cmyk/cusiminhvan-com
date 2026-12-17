@@ -43,6 +43,17 @@ Với Tôn giả Mục-kiền-liên, kết cuộc cũng vậy: biết Tôn giả
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khí thân vô y, bất tụng dị hành, hành cam lộ diệt, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 棄身 <em>khí thân</em> = buông bỏ thân · 無猗 <em>vô y</em> = không nương tựa, không bám víu · 不誦異行 <em>bất tụng dị hành</em> = không theo hạnh khác lạ · 甘露 <em>cam lộ</em> = nước cam lộ, chỉ sự bất tử · 滅 <em>diệt</em> = tịch diệt · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 411: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahāmoggallānattheravatthu<br/>Yassālayā na vijjanti,<br/>aññāya akathaṅkathī;<br/>Amatogadhamanuppattaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Người không còn tham ái,<br/>Có trí, không nghi hoặc,<br/>Thể nhập vào bất tử,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp411/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nói ba điều nối nhau. Không còn chỗ bám (<span class="pali">yassālayā na vijjanti</span>) - chữ <span class="pali">ālaya</span> là cái nơi tâm tựa vào, nhà để tâm về ở. Nhờ hiểu biết mà không còn nghi hoặc (<span class="pali">aññāya akathaṅkathī</span>). Và đã đến nơi, đã lặn sâu vào bất tử (<span class="pali">amatogadhamanuppattaṁ</span>).

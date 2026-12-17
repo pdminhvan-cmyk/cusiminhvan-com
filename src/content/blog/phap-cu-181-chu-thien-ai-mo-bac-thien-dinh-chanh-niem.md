@@ -46,6 +46,17 @@ Trong khoảnh khắc trời người giao hòa đó, lòng đại chúng dấy 
 
 <p class="kinh-note"><strong>Đối chiếu Hán:</strong> Bản Hán <span class="han">法句經</span> (T210) thuộc một tụng bản khác, phẩm Thuật Phật <span class="han">述佛品</span> không có câu chữ trùng khít với kệ Pāḷi 181 (SuttaCentral hiện không liệt một câu T210 nào là parallel của Dhp 181). Vì thế lớp chữ Hán và phần phiên âm Hán-Việt của riêng kệ này <strong>đang được bổ sung</strong> — không chép tạm một câu Hán gần nghĩa để tránh đối chiếu sai.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 181: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Devorohaṇavatthu<br/>Ye jhānapasutā dhīrā,<br/>nekkhammūpasame ratā;<br/>Devāpi tesaṁ pihayanti,<br/>sambuddhānaṁ satīmataṁ.</p>
+<p class="viet">Người trí chuyên thiền định,<br/>Thích an tịnh viễn ly,<br/>Chư thiên đều ái kính,<br/>Bậc chánh giác, chánh niệm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp181/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nêu ba nét của bậc đáng cho cả cõi trời ngưỡng mộ. Thứ nhất, <span class="pali">jhānapasutā</span> — "chuyên chú thiền định": tâm không tán loạn chạy theo ngoại cảnh mà lắng sâu vào định. Thứ hai, <span class="pali">nekkhammūpasame ratā</span> — "vui trong an tịnh của xuất ly": niềm vui ấy không đến từ việc được thêm, mà từ việc buông bớt, từ sự tịch tịnh (<span class="pali">upasama</span>) khi lòng thôi đuổi theo dục. Thứ ba, <span class="pali">satīmant</span> — "có chánh niệm": tỉnh giác trọn vẹn trong từng sát-na.

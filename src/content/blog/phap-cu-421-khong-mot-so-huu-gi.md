@@ -43,6 +43,17 @@ Visākha đến thăm, đảnh lễ, rồi hỏi bà về quả Dự lưu, rồi
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vu tiền, vu hậu, nãi trung vô hữu, vô thao, vô xả, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 于前 <em>vu tiền</em> = nơi trước (quá khứ) · 于後 <em>vu hậu</em> = nơi sau (vị lai) · 乃中 <em>nãi trung</em> = đến cả ở giữa (hiện tại) · 無有 <em>vô hữu</em> = không có gì · 無操 <em>vô thao</em> = không nắm giữ · 無捨 <em>vô xả</em> = không có gì phải buông</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 421: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dhammadinnāttherīvatthu<br/>Yassa pure ca pacchā ca,<br/>majjhe ca natthi kiñcanaṁ;<br/>Akiñcanaṁ anādānaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ai quá, hiện, vị lai<br/>Không một sở hữu gì,<br/>Không sở hữu không nắm,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp421/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dùng ba mốc thời gian: trước (<span class="pali">pure</span>), sau (<span class="pali">pacchā</span>) và ở giữa (<span class="pali">majjhe</span>). Trong cả ba, "không có gì" (<span class="pali">natthi kiñcanaṁ</span>). Cái được nói là không có ở đây không phải đồ vật, mà là sự nắm giữ: không bám vào những gì đã qua, không mong cầu những gì sắp tới, không chiếm giữ những gì đang có.

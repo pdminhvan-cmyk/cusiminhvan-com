@@ -43,6 +43,17 @@ Các Tỳ-kheo đem chuyện bạch Phật. Ngài dạy: Ta không gọi ai là 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị trí giả, bất tất biện ngôn, vô khủng, vô cụ, thủ thiện vi trí.</em><br/>
 <strong>Nghĩa từ:</strong> 所謂 <em>sở vị</em> = cái gọi là · 智者 <em>trí giả</em> = người trí · 不必 <em>bất tất</em> = không cần phải · 辯言 <em>biện ngôn</em> = lời biện luận, nói giỏi · 無恐 <em>vô khủng</em> = không sợ hãi · 無懼 <em>vô cụ</em> = không e ngại · 守善 <em>thủ thiện</em> = giữ điều lành</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 258: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Chabbaggiyavatthu<br/>Na tena paṇḍito hoti,<br/>yāvatā bahu bhāsati;<br/>Khemī averī abhayo,<br/>“paṇḍito”ti pavuccati.</p>
+<p class="viet">Không phải vì nói nhiều,<br/>Mới xứng danh bậc trí.<br/>An ổn, không oán sợ.<br/>Thật đáng gọi bậc Trí.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp258/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ chia làm hai nửa rõ ràng. Nửa đầu bác bỏ một tiêu chuẩn quen thuộc: <span class="pali">na tena paṇḍito hoti, yāvatā bahu bhāsati</span> - không phải nói nhiều mà thành bậc trí. Nhóm Lục quần trong chuyện là minh họa trọn vẹn: tự xưng có trí, nói to, và dùng chính cái "trí" ấy để lấn người khác.

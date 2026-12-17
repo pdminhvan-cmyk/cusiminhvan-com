@@ -46,6 +46,17 @@ Tấm y may xong rất đẹp. Tissa rất thích và định ngày mai sẽ đ�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ác sinh ư tâm, hoàn tự hoại hình, như thiết sinh cấu, phản thực kỳ thân.</em><br/>
 <strong>Nghĩa từ:</strong> 惡 <em>ác</em> = điều xấu · 生於心 <em>sinh ư tâm</em> = sinh ra từ tâm · 還 <em>hoàn</em> = trở lại · 壞形 <em>hoại hình</em> = hủy hoại thân · 鐵 <em>thiết</em> = sắt · 垢 <em>cấu</em> = gỉ, vết nhơ · 反食 <em>phản thực</em> = quay lại ăn mòn</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 240: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tissattheravatthu<br/>Ayasāva malaṁ samuṭṭhitaṁ,<br/>Tatuṭṭhāya tameva khādati;<br/>Evaṁ atidhonacārinaṁ,<br/>Sāni kammāni nayanti duggatiṁ.</p>
+<p class="viet">Như sét từ sắt sinh,<br/>Sắt sinh lại ăn sắt,<br/>Cũng vậy, quá lợi dưỡng,<br/>Tự nghiệp dẫn cõi ác.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp240/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ví dụ trong bài kệ đơn giản mà sắc: <span class="pali">ayasā malaṃ samuṭṭhitaṃ</span> - gỉ sinh ra từ sắt, <span class="pali">tatuṭṭhāya tameva khādati</span> - từ chỗ ấy sinh ra rồi ăn chính chỗ ấy. Không có kẻ thù bên ngoài; thứ hủy hoại thanh sắt là thứ mọc ra từ thanh sắt.

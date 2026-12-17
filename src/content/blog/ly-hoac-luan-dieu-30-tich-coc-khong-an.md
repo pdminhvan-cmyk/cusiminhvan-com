@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Các đạo vụn vặt có tất cả chín mươi sáu thứ. Điềm đạm vô vi không gì hơn Phật. Tôi xem hai thiên thượng hạ của Lão thị, nghe có giới cấm năm vị, chưa thấy có lời nào tuyệt ngũ cốc. Thánh nhân chế định văn tự trong Thất điển không có thuật dừng ăn lương thực. Lão Tử viết năm ngàn chữ không có việc tịch cốc. Thánh nhân nói: Ăn ngũ cốc thì trí, ăn cỏ thì si, ăn thịt thì hung bạo, ăn khí thì thọ.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 30
+
+<div class="kinh"><div class="kinh-head">Điều 30 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。為道者或辟穀不食。而飲酒啖肉。亦云老氏之術也。然佛道以酒肉為上誡。而反食穀。何其乖異乎。牟子曰。眾道[＊]叢殘凡有九十六種。澹泊無為莫尚於佛。吾觀老氏上下之篇。聞其禁五味之戒。未覩其絕五穀之語。聖人制七典之文。無止糧之術。老子著五千文。無辟穀之事。聖人云。食穀者智。食草者癡。食肉者悍。食氣者壽。世人不達其事。見六禽閉氣不息秋冬不食欲効而為之。不知物類各自有性。猶礠石取鐵不能移毫毛矣。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6a12-a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 30 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Người tu đạo có kẻ tịch cốc không ăn mà lại uống rượu ăn thịt, cũng nói là phương thuật của Lão thị. Thế nhưng Phật đạo lấy rượu thịt làm giới luật hàng đầu, mà ngược lại ăn ngũ cốc. Sao lại trái ngược nhau như thế?”</p>
+<p class="viet">Mâu Tử đáp: “Các đạo vụn vặt có tất cả chín mươi sáu thứ. Điềm đạm vô vi không gì hơn Phật. Tôi xem hai thiên thượng hạ của Lão thị, nghe có giới cấm năm vị, chưa thấy có lời nào tuyệt ngũ cốc. Thánh nhân chế định văn tự trong Thất điển không có thuật dừng ăn lương thực. Lão Tử viết năm ngàn chữ không có việc tịch cốc. Thánh nhân nói: Ăn ngũ cốc thì trí, ăn cỏ thì si, ăn thịt thì hung bạo, ăn khí thì thọ. Người đời không đạt việc đó, thấy sáu loài chim muông đóng khí không thở, mùa thu mùa đông không ăn, liền muốn bắt chước làm theo. Không biết vật loại mỗi thứ tự có tính riêng, như đá nam châm hút sắt, không thể hút nổi sợi lông mảy vậy.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Có người tu tịch cốc không ăn mà vẫn uống rượu ăn thịt, tự cho là thuật của Lão Tử. Mâu Tử nói trong chín mươi sáu đạo, chỉ đạo Phật là tôn quý; Lão Tử không dạy tịch cốc, đó là thuật của kẻ sau gán cho.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

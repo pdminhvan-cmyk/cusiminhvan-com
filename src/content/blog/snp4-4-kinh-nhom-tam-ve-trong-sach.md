@@ -59,6 +59,50 @@ Kinh không có văn xuôi; gồm kệ 792-799 theo TTPV. Kệ 792 có lỗi gõ
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.4 - Kinh Nhóm Tám về Trong Sạch: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">4. SUDDHAṬṬHAKASUTTAṂ</p>
+<p class="viet">4. KINH NHÓM TÁM VỀ TRONG SẠCH</p>
+<p class="pali">792. Passāmi suddhaṃ paramaṃ arogaṃ<br/>diṭṭhena saṃsuddhi narassa hoti,<br/>etābhijānaṃ paramanti ñatvā<br/>suddhānupassīti pacceti ñāṇaṃ.</p>
+<p class="viet">792. Tôi nhìn thấy đối tượng trong sạch, tối thắng, không bệnh. Do việc nhìn thấy, con người có được sự thank khiết, trong khi biết rõ như thế, người đã biết (việc ấy) là tối thắng, có sự quan sát đối tượng trong sạch, tin tưởng rằng (điều ấy) là trí tuệ.</p>
+<p class="pali">793. Diṭṭhena ce suddhi narassa hoti<br/>ñāṇena vā so pajahāti dukkhaṃ,<br/>aññena so sujjhati sopadhīko<br/>diṭṭhi hi naṃ pāva tathā vadānaṃ.</p>
+<p class="viet">793. Nếu do nhìn thấy mà con người có được sự trong sạch, hoặc do nhận biết mà người ấy dứt bỏ khổ đau, thì người ấy--người còn mầm mống tái sanh--được trong sạch do (đạo lộ) khác (so với Thánh Đạo), chính tà kiến (thế ấy) đã mớm lời cho người ấy trong khi nói như thế.</p>
+<p class="pali">794. Na brāhmaṇo aññato suddhimāha<br/>diṭṭhe sute sīlavate mute vā,<br/>puññe ca pāpe ca anūpalitto<br/>attañjaho nayidha pakubbamāno.</p>
+<p class="viet">794. Vị Bà-la-môn đã nói rằng sự trong sạch là không do (đạo lộ) khác, không liên quan đến điều đã được thấy, đến điều đã được nghe, đến giới và phận sự, hoặc đến điều đã được cảm giác, là người không bị vấy bẩn bởi phước và tội, buông bỏ điều đã được chấp giữ, không tạo ra (nghiệp gì) ở nơi đây.</p>
+<p class="pali">795. Purimaṃ pahāya aparaṃ sitāse<br/>ejānugā te na taranti saṅgaṃ,<br/>te uggahāyanti nirassajanti<br/>kapīva sākhaṃ pamukhaṃ gahāya.</p>
+<p class="viet">795. Buông bỏ cái trước rồi nương vào cái khác, đeo đuổi dục vọng, những người ấy không vượt qua sự quyến luyến. Họ nắm bắt rồi rời bỏ, tựa như con khỉ với việc nắm lấy cành cây trước mặt.</p>
+<p class="pali">796. Sayaṃ samādāya vatāni jantu<br/>uccāvacaṃ gacchati saññasatto,<br/>vidvā ca vedehi samecca dhammaṃ<br/>na uccāvacaṃ gacchati bhūripañño.</p>
+<p class="viet">796. Sau khi tự mình thọ trì các phận sự, con người đi đến chỗ cao chỗ thấp, bị dính mắc vào tưởng; còn người có sự hiểu biết, nhờ các sự hiểu biết sau khi thông hiểu pháp không đi đến chỗ cao chỗ thấp, là người có tuệ bao la.</p>
+<p class="pali">797. Sa sabbadhammesu visenibhūto<br/>yaṃ kiñci diṭṭhaṃ va sutaṃ mutaṃ vā,<br/>tameva dassiṃ vivaṭaṃ carantaṃ<br/>kenīdha lokasmiṃ vikappayeyya.</p>
+<p class="viet">797. Vị ấy, người diệt đạo binh ở tất cả các pháp, về bất cứ điều gì đã được thấy, đã được nghe, hoặc đã được cảm giác. Vị ấy, người có nhãn quan như thế, đang hành xử rõ ràng, với cái gì ở thế gian này có thể chi phối được vị ấy?</p>
+<p class="pali">798. Na kappayanti na purekkharonti<br/>accantasuddhīti na te vadanti,<br/>adānaganthaṃ gathitaṃ visajja<br/>āsaṃ na kubbanti kuhiñci loke.</p>
+<p class="viet">798. Các vị ấy không sắp đặt, không chú trọng, không nói về sự trong sạch tột cùng. Sau khi tháo gỡ sự trói buộc vào chấp thủ đã bị buộc trói, các vị không tạo lập sự mong mỏi ở bất cứ đâu ở thế gian.</p>
+<p class="pali">799. Sīmātigo brāhmaṇo tassa natthi<br/>ñatvā va disvā va samuggahītaṃ,<br/>na rāgarāgī na virāgaratto<br/>tassīdha natthi paramuggahītanti.</p>
+<p class="viet">799. Vị Bà-la-môn, có sự vượt quá ranh giới, đối với vị ấy không có điều gì được ôm giữ sau khi đã biết và sau khi đã thấy, không có sự luyến ái với ái dục, không bị luyến ái ở pháp ly ái dục; đối với vị ấy, điều tối thắng được ôm giữ là không có ở nơi đây.</p>
+<p class="pali">Suddhaṭṭhakasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Nhóm Tám về Trong Sạch.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#04" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.4) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.4 Suddhaṭṭhakasutta</p>
+<p class="pali">Passāmi suddhaṁ paramaṁ arogaṁ, Diṭṭhena saṁsuddhi narassa hoti; Evābhijānaṁ paramanti ñatvā, Suddhānupassīti pacceti ñāṇaṁ.</p>
+<p class="pali">Diṭṭhena ce suddhi narassa hoti, Ñāṇena vā so pajahāti dukkhaṁ; Aññena so sujjhati sopadhīko, Diṭṭhī hi naṁ pāva tathā vadānaṁ.</p>
+<p class="pali">Na brāhmaṇo aññato suddhimāha, Diṭṭhe sute sīlavate mute vā; Puññe ca pāpe ca anūpalitto, Attañjaho nayidha pakubbamāno.</p>
+<p class="pali">Purimaṁ pahāya aparaṁ sitāse, Ejānugā te na taranti saṅgaṁ; Te uggahāyanti nirassajanti, Kapīva sākhaṁ pamuñcaṁ gahāyaṁ.</p>
+<p class="pali">Sayaṁ samādāya vatāni jantu, Uccāvacaṁ gacchati saññasatto; Vidvā ca vedehi samecca dhammaṁ, Na uccāvacaṁ gacchati bhūripañño.</p>
+<p class="pali">Sa sabbadhammesu visenibhūto, Yaṁ kiñci diṭṭhaṁ va sutaṁ mutaṁ vā; Tameva dassiṁ vivaṭaṁ carantaṁ, Kenīdha lokasmi vikappayeyya.</p>
+<p class="pali">Na kappayanti na purekkharonti, Accantasuddhīti na te vadanti; Ādānaganthaṁ gathitaṁ visajja, Āsaṁ na kubbanti kuhiñci loke.</p>
+<p class="pali">Sīmātigo brāhmaṇo tassa natthi, Ñatvā va disvā va samuggahītaṁ; Na rāgarāgī na virāgaratto, Tassīdha natthi paramuggahītanti. Suddhaṭṭhakasuttaṁ catutthaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.4/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.4</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Thanh tịnh nhờ thấy? (792-793).** Kệ 793: nếu do nhìn thấy mà được trong sạch thì người còn mầm tái sanh được trong sạch "do (đạo lộ) khác", và "chính tà kiến (thế ấy) đã mớm lời cho người ấy trong khi nói như thế."

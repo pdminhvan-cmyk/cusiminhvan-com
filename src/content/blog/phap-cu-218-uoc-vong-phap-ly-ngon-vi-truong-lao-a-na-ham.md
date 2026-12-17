@@ -45,6 +45,17 @@ Các đệ tử khóc than, đến đảnh lễ Đức Phật mà vẫn còn kh�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dục thái bất xuất, tư chánh nãi ngữ, tâm vô tham ái, tất tiệt lưu độ.</em><br/>
 <strong>Nghĩa từ:</strong> 欲態 <em>dục thái</em> = dáng vẻ ham muốn · 不出 <em>bất xuất</em> = không lộ ra · 思正 <em>tư chánh</em> = suy nghĩ chân chánh · 乃語 <em>nãi ngữ</em> = rồi mới nói · 心無貪愛 <em>tâm vô tham ái</em> = lòng không tham ái · 截流 <em>tiệt lưu</em> = cắt ngang dòng · 渡 <em>độ</em> = vượt qua bờ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 218: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ekaanāgāmittheravatthu<br/>Chandajāto anakkhāte,<br/>Manasā ca phuṭo siyā;<br/>Kāmesu ca appaṭibaddhacitto,<br/>Uddhaṁsototi vuccati.</p>
+<p class="viet">Ước vọng pháp ly ngôn<br/>Ý cảm xúc thượng quả<br/>Tâm thoát ly các dục,<br/>Xứng gọi bậc Thượng Lưu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp218/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 <span class="pali">Anakkhāta</span> - "cái không thể nói ra", pháp ly ngôn - ở đây chỉ [Niết-bàn](/tra-cuu/niet-ban/). Bài kệ tả một người có ước vọng (<span class="pali">chandajāta</span>) hướng về điều ấy, tâm thấm nhuần các quả thấp hơn, và không còn bị trói vào các dục. Người như thế gọi là <span class="pali">uddhaṁsota</span>, "bậc Thượng Lưu" - đi ngược dòng, hướng lên.

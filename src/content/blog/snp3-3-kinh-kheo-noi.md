@@ -64,6 +64,60 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.3 - Kinh Khéo Nói: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">3. SUBHĀSITASUTTAṂ</p>
+<p class="viet">3. KINH KHÉO NÓI</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane ―pe― Bhagavā etadavoca:</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. ―như trên― Đức Thế Tôn đã nói điều này:</p>
+<p class="pali">Catuhi bhikkhave aṅgehi samannāgatā vācā subhāsitā hoti na dubbhāsitā, anavajjā ca ananuvajjā ca viññūnaṃ. Katamehi catuhi?</p>
+<p class="viet">Này các tỳ khưu, hội đủ với bốn yếu tố lời nói là được khéo nói, không bị vụng nói, không có lỗi lầm, và không có sự chê trách của các bậc hiểu biết. Với bốn (yếu tố) nào?</p>
+<p class="pali">Idha bhikkhave bhikkhu subhāsitaṃ yeva bhāsati no dubbhāsitaṃ dhammaṃ yeva bhāsati no adhammaṃ, piyaṃ yeva bhāsati no appiyaṃ, saccaṃ yeva bhāsati no alikaṃ. Imehi kho bhikkhave catuhi aṅgehi samannāgatā vācā subhāsitā hoti na dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan ti.</p>
+<p class="viet">Này các tỳ khưu, ở đây (trong Giáo Pháp này), vị tỳ khưu chỉ nói lời khéo nói, không bị vụng nói, chỉ nói lời chính đáng, không phải sái quấy, chỉ nói lời khả ái, không phải không khả ái, chỉ nói lời chân thật, không phải giả dối. Này các tỳ khưu, hội đủ với bốn yếu tố này lời nói là được khéo nói, không bị vụng nói, không có lỗi lầm, và không có sự chê trách của các bậc hiểu biết.</p>
+<p class="pali">Idamavoca bhagavā idaṃ vatvā sugato athāparaṃ etadavoca satthā:</p>
+<p class="viet">Đức Thế Tôn đã nói điều này. Sau khi nói điều này, đấng Thiện Thệ, bậc Đạo Sư còn nói thêm điều này nữa:</p>
+<p class="pali">452. Subhāsitaṃ uttamamāhu santo<br/>dhammaṃ bhaṇe nādhammaṃ taṃ dutiyaṃ,<br/>piyaṃ bhaṇe nāppiyaṃ taṃ tatiyaṃ<br/>saccaṃ bhaṇe nālikaṃ taṃ catutthanti.</p>
+<p class="viet">452. Các bậc đức độ đã nói lời khéo nói là tối thượng. Nên nói lời chính đáng, không phải sái quấy; điều ấy là thứ nhì, nên nói lời khả ái, không phải không khả ái; điều ấy là thứ ba, nên nói lời chân thật, không phải giả dối; điều ấy là thứ tư.</p>
+<p class="pali">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ katvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi ấy, đại đức Vaṅgīsa đã từ chỗ ngồi đứng dậy, đắp y một bên vai, chắp tay hướng về đức Thế Tôn, và đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Paṭibhāti maṃ bhagavā paṭibhāti maṃ bhagavā ti.</p>
+<p class="viet">Bạch đức Thế Tôn, có điều này sáng tỏ cho con. Bạch đức Thế Tôn, có điều này sáng tỏ cho con.</p>
+<p class="pali">Paṭibhātu taṃ vaṅgīsā ti bhagavā avoca.</p>
+<p class="viet">Đức Thế Tôn đã nói rằng: Này Vaṅgīsa, hãy làm sáng tỏ điều ấy cho ngươi.</p>
+<p class="pali">Atha kho āyasmā vaṅgīso bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthavi:</p>
+<p class="viet">Khi ấy, đại đức Vaṅgīsa đã trực diện ca ngợi đức Thế Tôn bằng những lời kệ thích hợp rằng:</p>
+<p class="pali">453. Tameva bhāsaṃ bhāseyya yāyattātaṃ na tāpaye,<br/>pare ca na vihiṃseyya sā ve vācā subhāsitā.</p>
+<p class="viet">453. Chỉ nên nói lời nói nào không làm bản thân nóng nảy, và không hãm hại những người khác; chính lời nói ấy là khéo nói.</p>
+<p class="pali">454. Piyavācameva bhāseyya yā vācā patinanditā,<br/>yaṃ anādāya pāpāni paresaṃ bhāsate piyaṃ.</p>
+<p class="viet">454. Chỉ nên nói lời nói khả ái, là lời nói làm cho vui thích. Nên nói lời khả ái, là lời nói không mang lại những điều xấu xa cho những người khác.</p>
+<p class="pali">455. Saccaṃ ve amatā vācā esa dhammo sanantano,<br/>sacce atthe ca dhamme ca āhu santo patiṭṭhitā.</p>
+<p class="viet">455. Quả vậy, chân thật là lời nói bất tử. Điều này là quy luật muôn đời, Người ta đã nói rằng các bậc đức độ được thiết lập ở sự chân thật, ở mục đích, và ở sự chính trực.</p>
+<p class="pali">456. Yaṃ buddho bhāsati vācaṃ khemaṃ nibbānapattiyā,<br/>dukkhassantakiriyāya sā ve vācānamuttamāti.</p>
+<p class="viet">456. Lời nói nào đức Phật nói về sự an toàn đưa đến sự chứng đạt Niết Bàn, đưa đến việc làm chấm dứt khổ đau, lời nói ấy quả là tối thượng trong số các lời nói.</p>
+<p class="pali">Subhāsitasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Khéo Nói.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.3) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.3 Subhāsitasutta</p>
+<p class="pali">Evaṁ me sutaṁ—eka samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
+<p class="pali">“Catūhi, bhikkhave, aṅgehi samannāgatā vācā subhāsitā hoti, na dubbhāsitā, anavajjā ca ananuvajjā ca viññūnaṁ. Katamehi catūhi? Idha, bhikkhave, bhikkhu subhāsitaṁyeva bhāsati no dubbhāsitaṁ, dhammaṁyeva bhāsati no adhammaṁ, piyaṁyeva bhāsati no appiyaṁ, saccaṁyeva bhāsati no alikaṁ. Imehi kho, bhikkhave, catūhi aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan”ti. Idamavoca bhagavā. Idaṁ vatvāna sugato, athāparaṁ etadavoca satthā:</p>
+<p class="pali">“Subhāsitaṁ uttamamāhu santo, Dhammaṁ bhaṇe nādhammaṁ taṁ dutiyaṁ; Piyaṁ bhaṇe nāppiyaṁ taṁ tatiyaṁ, Saccaṁ bhaṇe nālikaṁ taṁ catutthan”ti.</p>
+<p class="pali">Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṁsaṁ cīvaraṁ katvā yena bhagavā tenañjaliṁ paṇāmetvā bhagavantaṁ etadavoca: “paṭibhāti maṁ, bhagavā, paṭibhāti maṁ, sugatā”ti. “Paṭibhātu taṁ, vaṅgīsā”ti bhagavā avoca. Atha kho āyasmā vaṅgīso bhagavantaṁ sammukhā sāruppāhi gāthāhi abhitthavi:</p>
+<p class="pali">“Tameva vācaṁ bhāseyya, yāyattānaṁ na tāpaye; Pare ca na vihiṁseyya, sā ve vācā subhāsitā.</p>
+<p class="pali">Piyavācameva bhāseyya, yā vācā paṭinanditā; Yaṁ anādāya pāpāni, paresaṁ bhāsate piyaṁ.</p>
+<p class="pali">Saccaṁ ve amatā vācā, esa dhammo sanantano; Sacce atthe ca dhamme ca, āhu santo patiṭṭhitā.</p>
+<p class="pali">Yaṁ buddho bhāsati vācaṁ, Khemaṁ nibbānapattiyā; Dukkhassantakiriyāya, Sā ve vācānamuttamā”ti. Subhāsitasuttaṁ tatiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.3/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.3</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Bốn yếu tố (văn xuôi).** Đức Phật dạy vị tỳ khưu "chỉ nói lời khéo nói, không bị vụng nói, chỉ nói lời chính đáng, không phải sái quấy, chỉ nói lời khả ái, không phải không khả ái, chỉ nói lời chân thật, không phải giả dối."

@@ -41,6 +41,17 @@ Nghe xong, Mahādhana chứng quả [Dự-lưu](/tra-cuu/du-luu/). Ông tiễn c
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 286: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahādhanavāṇijavatthu<br/>Idha vassaṁ vasissāmi,<br/>idha hemantagimhisu;<br/>Iti bālo vicinteti,<br/>antarāyaṁ na bujjhati.</p>
+<p class="viet">Mùa mưa ta ở đây<br/>Đông, hạ cũng ở đây,<br/>Người ngu tâm tưởng vậy,<br/>Không tự giác hiểm nguy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp286/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chỉ có bốn câu, ba câu đầu là lời tính toán rất bình thường: mùa mưa ở đây, mùa đông, mùa hạ cũng ở đây. Không có gì sai trong việc lập kế hoạch. Cái "ngu" (<span class="pali">bālo</span>) nằm ở câu cuối: <span class="pali">antarāyaṁ na bujjhati</span> - không nhận ra hiểm nguy đang chen vào giữa.

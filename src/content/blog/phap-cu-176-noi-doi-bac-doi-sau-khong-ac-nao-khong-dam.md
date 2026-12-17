@@ -50,6 +50,17 @@ Hôm sau, các Tỳ-kheo bàn tán về kết cục ấy. Đức Phật đến, 
 
 <p class="kinh-note">Câu Hán và câu Pāḷi gặp nhau ở một ý: người đã bỏ sự thật (<em>nhất pháp</em> / <span class="pali">ekaṁ dhammaṁ</span>) mà quen vọng ngữ, lại bác bỏ đời sau, thì "không ác nào không dám làm" (<em>mĩ ác bất canh</em> / <span class="pali">natthi pāpaṁ akāriyaṁ</span>).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 176: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ciñcamāṇavikāvatthu<br/>Ekaṁ dhammaṁ atītassa,<br/>musāvādissa jantuno;<br/>Vitiṇṇaparalokassa,<br/>natthi pāpaṁ akāriyaṁ.</p>
+<p class="viet">Ai vi phạm một pháp,<br/>Ai nói lời vọng ngữ,<br/>Ai bác bỏ đời sau,<br/>Không ác nào không làm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp176/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nêu một chuỗi trượt dốc có thứ tự. "Một pháp" bị vi phạm (<span class="pali">ekaṁ dhammaṁ atītassa</span>) — theo Chú giải — chính là **sự thật**. Khi một người đã quen vượt qua lằn ranh ấy, nói dối (<span class="pali">musāvāda</span>) trở thành chuyện thường; và một khi lời nói đã không còn ràng buộc với sự thật, thì không lời vu khống, lời thề gian, lời chối tội nào là không thể thốt ra.

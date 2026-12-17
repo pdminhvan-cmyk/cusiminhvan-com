@@ -46,6 +46,18 @@ Vua nghe theo, sai sứ đến bạch Phật, xin cử người đến hoàng cu
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Như khả ý hoa, sắc hảo vô hương; công ngữ như thị, bất hành vô đắc. Như khả ý hoa, sắc mỹ thả hương; công ngữ hữu hành, tất đắc kỳ phúc.</em><br/>
 <strong>Nghĩa từ:</strong> 可意華 <em>khả ý hoa</em> = đóa hoa đáng ưa, hoa đẹp · 色 <em>sắc</em> = màu sắc · 好 <em>hảo</em> = đẹp, tốt · 無香 <em>vô hương</em> = không mùi thơm · 工語 <em>công ngữ</em> = lời nói khéo, lời hay (ứng với <span class="pali">subhāsitā vācā</span>) · 不行 <em>bất hành</em> = không thực hành · 無得 <em>vô đắc</em> = không được gì (không kết quả) · 美且香 <em>mỹ thả hương</em> = đẹp lại thêm thơm · 有行 <em>hữu hành</em> = có thực hành · 必得其福 <em>tất đắc kỳ phúc</em> = ắt được phước quả ấy.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 51–52: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Chattapāṇiupāsakavatthu<br/>Yathāpi ruciraṁ pupphaṁ,<br/>vaṇṇavantaṁ agandhakaṁ;<br/>Evaṁ subhāsitā vācā,<br/>aphalā hoti akubbato.</p>
+<p class="pali">Yathāpi ruciraṁ pupphaṁ,<br/>Vaṇṇavantaṁ sagandhakaṁ;<br/>Evaṁ subhāsitā vācā,<br/>Saphalā hoti kubbato.</p>
+<p class="viet">Như bông hoa tươi đẹp,<br/>Có sắc nhưng không hương.<br/>Cũng vậy, lời khéo nói,<br/>Không làm, không kết quả.<br/><br/>Như bông hoa tươi đẹp,<br/>Có sắc lại thêm hương;<br/>Cũng vậy, lời khéo nói,<br/>Có làm, có kết quả.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp51/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ là một cặp sóng đôi, chỉ đổi vài chữ mà lật hẳn hai số phận của cùng một thứ: **lời hay.** Tiếng Pāḷi gọi lời hay ấy là <span class="pali">subhāsitā vācā</span> — lời được nói khéo, đúng pháp, nghe êm tai và hợp lẽ thật. Nhưng tự thân một lời hay chưa quyết định điều gì; điều quyết định nằm ở chữ cuối: <span class="pali">akubbato</span> (với người không làm) hay <span class="pali">kubbato</span> (với người có làm).

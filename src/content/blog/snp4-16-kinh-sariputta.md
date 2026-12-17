@@ -74,6 +74,97 @@ Kinh không có văn xuôi; gồm kệ 959-979 theo TTPV (số SuttaCentral 955-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#16" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.16 - Kinh Sāriputta: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">16. SĀRIPUTTASUTTAṂ</p>
+<p class="viet">16. KINH SĀRIPUTTA</p>
+<p class="pali">959. Na me diṭṭho ito pubbe<br/>(iccāyasmā sāriputto)<br/>nasuto uda kassaci,<br/>evaṃ vagguvado satthā<br/>tusitā gaṇimāgato.</p>
+<p class="viet">959. Từ đây trở về trước, con chưa từng được thấy,<br/>(Đại đức Sāriputta đã nói thế ấy),<br/>hoặc chưa từng được nghe của bất cứ người nào,<br/>tương tự như bậc Đạo Sư, vị có giọng nói êm dịu,<br/>bậc có đồ chúng, đã đi đến từ cõi trời Tusitā.</p>
+<p class="pali">960. Sadevakassa lokassa yathā dissati cakkhumā,<br/>sabbaṃ tamaṃ vinodetvā ekova ratimajjhagā.</p>
+<p class="viet">960. Đối với thế gian có cả chư Thiên, bậc Hữu Nhãn được nhìn thấy là như thế. Sau khi xua đi tất cả tăm tối, Ngài, chỉ một mình, đã đạt đến sự khoái cảm (của việc xuất gia, của sự viễn ly, của sự an tịnh, của sự giác ngộ).</p>
+<p class="pali">961. Taṃ buddhaṃ asitaṃ tādiṃ akuhaṃ gaṇimāgataṃ,<br/>bahunnamidha baddhānaṃ atthi pañhena āgamaṃ.</p>
+<p class="viet">961. Với ý định (hỏi) câu hỏi cho số đông đã được gắn bó ở đây, con đã đi đến gặp đức Phật, bậc không nương tựa, đấng tự tại, vị không dối trá, bậc có đồ chúng, đã đi đến ấy.</p>
+<p class="pali">962. Bhikkhuno vijigucchato bhajato rittamāsanaṃ,<br/>rukkhamūlaṃ susānaṃ vā pabbatānaṃ guhāsu vā.</p>
+<p class="viet">962. Đối với vị tỳ khưu nhờm gớm (sanh, già, bệnh, chết, v.v...) đang thân cận chỗ ngồi trống vắng, gốc cây, mộ địa, hoặc ở các hang động của những ngọn núi.</p>
+<p class="pali">963. Uccāvacesu sayanesu kīvanto tattha bheravā,<br/>yehi bhikkhu na vedheyya nigghose sayanāsane.</p>
+<p class="viet">963. Ở những chỗ trú ngụ cao thấp, có bao nhiêu sự khiếp đảm ở nơi ấy mà vị tỳ khưu không nên run sợ ở chỗ nằm ngồi không tiếng động?</p>
+<p class="pali">964. Katī parissayā loke gacchato agataṃ disaṃ,<br/>ye bhikkhu abhisambhave pantamhi sayanāsane.</p>
+<p class="viet">964. Đối với vị đang đi đến khu vực chưa từng đi đến, có bao nhiêu hiểm họa ở thế gian mà vị tỳ khưu cần khắc phục ở các chỗ nằm ngồi xa vắng?</p>
+<p class="pali">965. Kyāssa vyappathayo assu kyāssassu idha gocarā,<br/>kāni sīlabbatānassu pahitattassa bhikkhuno.</p>
+<p class="viet">965. Cách thức nói năng của vị ấy nên là như thế nào? Hành xứ ở nơi này của vị ấy nên là như thế nào? Giới và phận sự của vị tỳ khưu có bản tánh cương quyết nên là như thế nào?</p>
+<p class="pali">966. Kaṃ so sikkhaṃ samādāya ekodi nipako sato,<br/>kammāro rajatasseva niddhame malamattano.</p>
+<p class="viet">966. Sau khi thọ trì sự học tập gì, vị có sự chuyên nhất (của tâm), chín chắn, có niệm ấy, có thể loại bỏ bụi bặm (ô nhiễm) của bản thân, ví như người thợ kim hoàn có thể loại bỏ cáu bẩn của bạc?</p>
+<p class="pali">967. Vijigucchamānassa yadidaṃ phāsu<br/>(Sāriputtāti bhagavā)<br/>rittāsanaṃ sayanaṃ sevato ce,<br/>sambodhikāmassa yathānudhammaṃ<br/>taṃ te pavakkhāmi yathā pajānaṃ.</p>
+<p class="viet">967. (Đức Phật nói: Này Sāriputta,) Ta sẽ tuyên thuyết về điều ấy cho ngươi theo như Ta nhận biết, tức là sự thoải mái (an trú) dành cho vị nhờm gớm (sanh, già, bệnh, chết, v.v...) nếu vị ấy đang thân cận chỗ ngồi nằm trống vắng, có mong muốn quả vị giác ngộ thuận theo Giáo Pháp.</p>
+<p class="pali">968. Pañcannaṃ dhīro bhayānaṃ na bhāye<br/>bhikkhu sato sappariyantacāriṃ,<br/>ḍaṃsādhipātānaṃ siriṃsapānaṃ<br/>manussaphassānaṃ catuppadānaṃ.</p>
+<p class="viet">968. Vị tỳ khưu, sáng trí, có niệm, sống trong khuôn khổ, không nên sợ hãi đối với năm điều sợ hãi: đối với loài ruồi và muỗi mòng, đối với loài rắn, đối với các sự va chạm với con người, đối với loài bốn chân.</p>
+<p class="pali">969. Paradhammikānampi na santaseyya<br/>disvāpi tesaṃ bahubheravāni,<br/>athāparāni abhisambhaveyya<br/>parissayāni kusalānuesī.</p>
+<p class="viet">969. Cũng không nên sợ sệt đối với những kẻ theo các giáo phái khác, ngay cả sau khi nhìn thấy nhiều điều khiếp đảm của họ. Và vị tầm cầu điều tốt đẹp còn phải khắc phục những hiểm họa khác nữa.</p>
+<p class="pali">970. Ātaṅkaphassena khudāya phuṭṭho<br/>sītaṃ athuṇhaṃ adhivāsayeyya,<br/>so tehi phuṭṭho bahudhā anoko<br/>viriyaṃ parakkamma daḷhaṃ kareyya.</p>
+<p class="viet">970. Bị tác động bởi sự xúc chạm của bệnh tật, của cơn đói, nên chịu đựng sự lạnh, sự nóng. Bị tác động bởi những việc ấy dưới nhiều hình thức, vị không trú xứ ấy nên nỗ lực tinh tấn và nên thể hiện sự vững chãi.</p>
+<p class="pali">971. Theyyaṃ na kareyya na musā bhaṇeyya<br/>mettāya phasse tasathāvarāni,<br/>yadā vilattaṃ manaso vijaññā<br/>kaṇhassa pakkhoti vinodayeyya.</p>
+<p class="viet">971. Không nên thực hiện việc trộm cắp, không nên nói lời dối trá,<br/>nên tiếp xúc bằng từ tâm với các loài yếu hay mạnh,<br/>khi nào nhận biết được trạng thái bị khuấy động của tâm,<br/>nên xua đi (nghĩ rằng): Nó là phần đen tối.</p>
+<p class="pali">972. Kodhātimānassa vasaṃ na gacche<br/>mūlampi tesaṃ palikhañña tiṭṭhe,<br/>athappiyaṃ vā pana appiyaṃ vā<br/>addhā bhavanto abhisambhaveyya.</p>
+<p class="viet">972. Không nên rơi vào quyền lực của sự giận dữ và ngã mạn thái quá, nên đứng vững sau khi đào lên gốc rễ của chúng. Và trong khi khắc phục vật được yêu mến hoặc không được yêu mến, nên chế ngự chúng một cách chắc chắn.</p>
+<p class="pali">973. Paññaṃ purakkhatvā kalyāṇapīti<br/>vikkhambheyya tāni parissayāni,<br/>aratiṃ sahetha sayanamhi pante<br/>caturo sahetha paridevadhamme.</p>
+<p class="viet">973. Sau khi chú trọng về trí tuệ, với sự hoan hỷ về thiện pháp,<br/>nên loại trừ các hiểm họa ấy,<br/>nên khống chế sự không thích thú ở chỗ trú ngụ xa vắng,<br/>nên khống chế bốn pháp tạo nên sự than vãn.</p>
+<p class="pali">974. Kiṃsu asissāmi kuvaṃ vā asissaṃ<br/>dukkhaṃ vata settha kuvajja sessaṃ,<br/>ete vitakke paridevaneyye<br/>vinayetha sekho aniketasārī.</p>
+<p class="viet">974. Vậy ta sẽ ăn gì? Hoặc ta sẽ ăn ở đâu?<br/>Quả thật ta đã ngủ khổ sở. Hôm nay, ta sẽ ngủ ở đâu?<br/>Vị hữu học, không có sự vương vấn nhà ở,<br/>nên loại bỏ những suy tầm có tính chất than vãn này.</p>
+<p class="pali">975. Annañca laddhā vasanañca kāle<br/>mattaṃ so jaññā idha tosanatthaṃ,<br/>sotesu gutto yatacāri gāme<br/>rusitopi vācaṃ pharusaṃ na vajjā.</p>
+<p class="viet">975. Sau khi nhận lãnh vật thực và y phục đúng thời hạn,<br/>vị ấy nên biết chừng mực ở đây với mục đích vừa lòng.<br/>Vị đã được bảo vệ ở các dòng chảy (giác quan), sống thu thúc ở trong làng,<br/>dầu cho bị xúc phạm, không nên nói lời nói thô lỗ.</p>
+<p class="pali">976. Okkhittacakkhu na ca pādalolo<br/>jhānānuyutto bahujāgarassa,<br/>upekhamārabbha samāhitatto<br/>takkā sayaṃ kukkuccañcupachinde.</p>
+<p class="viet">976. Có mắt nhìn xuống và không buông thả bàn chân (đi đó đây),<br/>nên gắn bó với việc tham thiền, nên có nhiều tỉnh thức,<br/>sau khi nỗ lực về hành xả, có bản thân định tĩnh,<br/>nên cắt đứt nền tảng của sự suy tư và trạng thái hối hận.</p>
+<p class="pali">977. Cudito vacīhi satimābhinande<br/>sabrahmacārīsu khilaṃ pabhinde,<br/>vācaṃ pamuñce kusalaṃ nātivelaṃ<br/>janavādadhammāya na cetayeyya.</p>
+<p class="viet">977. Bị quở trách bởi những lời nói, vị (tỳ khưu) có niệm nên hoan hỷ.<br/>Nên phá vỡ sự cay nghiệt đối với các vị đồng phạm hạnh.<br/>Nên thốt lên lời nói tốt lành, không vượt quá giới hạn.<br/>Không nên suy nghĩ về chuyện phiếm luận của những người (khác).</p>
+<p class="pali">978. Athāparaṃ pañca rajāni loke<br/>yesaṃ satīmā vinayāya sikkhe,<br/>rūpesu saddesu atho rasesu<br/>gandhesu phassesu sahetha rāgaṃ.</p>
+<p class="viet">978. Và hơn thế nữa, có năm loại bụi bặm ở thế gian, đối với chúng vị có niệm nên học tập để loại bỏ. Nên khống chế sự luyến ái ở các sắc, ở các thinh, rồi ở các vị, ở các hương, ở các xúc.</p>
+<p class="pali">979. Etesu dhammesu vineyya chandaṃ<br/>bhikkhu satīmā suvimuttacitto,<br/>kālena so sammā dhammaṃ parivīmaṃsamāno<br/>ekodibhūto vihane tamaṃ so ti.</p>
+<p class="viet">979. Vị tỳ khưu có niệm, có tâm khéo được giải thoát, Nên loại bỏ sự mong muốn ở các pháp ấy. Vị ấy, đúng thời điểm, trong khi suy xét toàn diện một cách đúng đắn về Giáo Pháp, có trạng thái chuyên nhất (của tâm), vị ấy có thể diệt trừ sự tăm tối.</p>
+<p class="pali">Sāriputtasuttaṃ niṭṭhitaṃ. Aṭṭhakavaggo catuttho.</p>
+<p class="viet">Dứt Kinh Sāriputta. Phẩm Nhóm Tám là thứ tư.</p>
+<p class="pali">TASSUDDĀNAṂ</p>
+<p class="viet">TÓM LƯỢC PHẨM NÀY</p>
+<p class="pali">Kāmaguhaṭṭha duṭṭhāva suddhaṭṭha paramā jarā,<br/>metteyyo ca pasūro ca māgandi purābhedanaṃ.<br/>Kalahaṃ dveva vyuhāni punarevatuvaṭṭakaṃ,<br/>attadaṇḍaṃ therasuttaṃ therapañhena soḷasa,<br/>tāni etāni suttāni sabbānaṭṭhakavaggikā ti.</p>
+<p class="viet">Nhóm Tám về Dục, về Hang, về Xấu Xa, về Trong Sạch, về Tối Thắng, (bài Kinh về) Sự Già, vị Tissametteyya, vị Pasūra, và (Bà-la-môn) Māgandiya, (bài Kinh) Trước Khi Hoại Rã, sư Cãi Cọ, hai (bài Kinh) Sự Dàn Trận, rồi (bài Kinh) Một Cách Nhanh Chóng nữa, (bài Kinh) Uế Hạnh của Bản Thân, bài Kinh vị trưởng lão (Sāriputta) với câu hỏi của vị trưởng lão là mười sáu; tất cả những bài Kinh này đây là thuộc về Phẩm Nhóm Tám.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#16" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.16) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.16 Sāriputtasutta</p>
+<p class="pali">“Na me diṭṭho ito pubbe, (iccāyasmā sāriputto) Na suto uda kassaci; Evaṁ vagguvado satthā, Tusitā gaṇimāgato.</p>
+<p class="pali">Sadevakassa lokassa, yathā dissati cakkhumā; Sabbaṁ tamaṁ vinodetvā, ekova ratimajjhagā.</p>
+<p class="pali">Taṁ buddhaṁ asitaṁ tādiṁ, akuhaṁ gaṇimāgataṁ; Bahūnamidha baddhānaṁ, atthi pañhena āgamaṁ.</p>
+<p class="pali">Bhikkhuno vijigucchato, bhajato rittamāsanaṁ; Rukkhamūlaṁ susānaṁ vā, pabbatānaṁ guhāsu vā.</p>
+<p class="pali">Uccāvacesu sayanesu, kīvanto tattha bheravā; Yehi bhikkhu na vedheyya, nigghose sayanāsane.</p>
+<p class="pali">Katī parissayā loke, gacchato agataṁ disaṁ; Ye bhikkhu abhisambhave, pantamhi sayanāsane.</p>
+<p class="pali">Kyāssa byappathayo assu, kyāssassu idha gocarā; Kāni sīlabbatānāssu, pahitattassa bhikkhuno.</p>
+<p class="pali">Kaṁ so sikkhaṁ samādāya, ekodi nipako sato; Kammāro rajatasseva, niddhame malamattano”.</p>
+<p class="pali">“Vijigucchamānassa yadidaṁ phāsu, (sāriputtāti bhagavā) Rittāsanaṁ sayanaṁ sevato ce; Sambodhikāmassa yathānudhammaṁ, Taṁ te pavakkhāmi yathā pajānaṁ.</p>
+<p class="pali">Pañcannaṁ dhīro bhayānaṁ na bhāye, Bhikkhu sato sapariyantacārī; Ḍaṁsādhipātānaṁ sarīsapānaṁ, Manussaphassānaṁ catuppadānaṁ.</p>
+<p class="pali">Paradhammikānampi na santaseyya, Disvāpi tesaṁ bahubheravāni; Athāparāni abhisambhaveyya, Parissayāni kusalānuesī.</p>
+<p class="pali">Ātaṅkaphassena khudāya phuṭṭho, Sītaṁ athuṇhaṁ adhivāsayeyya; So tehi phuṭṭho bahudhā anoko, Viriyaṁ parakkammadaḷhaṁ kareyya.</p>
+<p class="pali">Theyyaṁ na kāre na musā bhaṇeyya, Mettāya phasse tasathāvarāni; Yadāvilattaṁ manaso vijaññā, Kaṇhassa pakkhoti vinodayeyya.</p>
+<p class="pali">Kodhātimānassa vasaṁ na gacche, Mūlampi tesaṁ palikhañña tiṭṭhe; Athappiyaṁ vā pana appiyaṁ vā, Addhā bhavanto abhisambhaveyya.</p>
+<p class="pali">Paññaṁ purakkhatvā kalyāṇapīti, Vikkhambhaye tāni parissayāni; Aratiṁ sahetha sayanamhi pante, Caturo sahetha paridevadhamme.</p>
+<p class="pali">Kiṁsū asissāmi kuva vā asissaṁ, Dukkhaṁ vata settha kvajja sessaṁ; Ete vitakke paridevaneyye, Vinayetha sekho aniketacārī.</p>
+<p class="pali">Annañca laddhā vasanañca kāle, Mattaṁ so jaññā idha tosanatthaṁ; So tesu gutto yatacāri gāme, Rusitopi vācaṁ pharusaṁ na vajjā.</p>
+<p class="pali">Okkhittacakkhu na ca pādalolo, Jhānānuyutto bahujāgarassa; Upekkhamārabbha samāhitatto, Takkāsayaṁ kukkucciyūpachinde.</p>
+<p class="pali">Cudito vacībhi satimābhinande, Sabrahmacārīsu khilaṁ pabhinde; Vācaṁ pamuñce kusalaṁ nātivelaṁ, Janavādadhammāya na cetayeyya.</p>
+<p class="pali">Athāparaṁ pañca rajāni loke, Yesaṁ satīmā vinayāya sikkhe; Rūpesu saddesu atho rasesu, Gandhesu phassesu sahetha rāgaṁ.</p>
+<p class="pali">Etesu dhammesu vineyya chandaṁ, Bhikkhu satimā suvimuttacitto; Kālena so sammā dhammaṁ parivīmaṁsamāno, Ekodibhūto vihane tamaṁ so”ti. Sāriputtasuttaṁ soḷasamaṁ. Aṭṭhakavaggo catuttho.</p>
+<p class="pali">Tassuddānaṁ Kāmaṁ guhañca duṭṭhā ca, suddhañca paramā jarā; Metteyyo ca pasūro ca, māgaṇḍi purābhedanaṁ.</p>
+<p class="pali">Kalahaṁ dve ca byūhāni, punadeva tuvaṭṭakaṁ; Attadaṇḍavaraṁ suttaṁ, therapuṭṭhena soḷasa; Iti etāni suttāni, sabbānaṭṭhakavaggikāti.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.16/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.16</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời tán thán và câu hỏi (959-966).** Tôn giả nói chưa từng thấy ai "tương tự như bậc Đạo Sư, vị có giọng nói êm dịu". Câu hỏi về vị tỳ khưu "đang thân cận chỗ ngồi trống vắng, gốc cây, mộ địa".

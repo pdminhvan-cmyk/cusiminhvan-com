@@ -48,6 +48,17 @@ Khi tâm chàng vừa lắng xuống đủ để nghe, [Đức Phật](/tra-cuu/
 
 <p class="kinh-note">Câu Hán xếp theo cặp "nhiệt – độc – khổ – lạc": lửa không gì nóng hơn tham, độc không gì hại hơn sân, khổ không gì nặng hơn tấm thân (năm uẩn), vui không gì hơn sự tịch diệt. Ý trùng khít với bốn vế Pāḷi, chỉ đổi hình ảnh "ngọn lửa / chất độc".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 202: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarakuladārikāvatthu<br/>Natthi rāgasamo aggi,<br/>Natthi dosasamo kali;<br/>Natthi khandhasamā dukkhā,<br/>Natthi santiparaṁ sukhaṁ.</p>
+<p class="viet">Lửa nào sánh lửa tham?<br/>Ác nào bằng sân hận?<br/>Khổ nào sánh khổ uẩn,<br/>Lạc nào bằng tịnh lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp202/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp cạnh nhau bốn cái "không gì sánh bằng", và mỗi vế đóng một chiếc đinh. Lửa thì ai cũng sợ, nhưng lửa ngoài kia còn dập được bằng nước; <span class="pali">rāga</span> — tham ái — là ngọn lửa cháy từ bên trong, càng chiều càng bùng, như chính chàng rể vừa trải qua: chỉ một cái nhìn mà đã quên sạch cả một căn nhà có Phật. Sân (<span class="pali">dosa</span>) được gọi là <span class="pali">kali</span>, nghĩa gốc là "nước cờ thua", điều rủi ro nhất — vì không có cái ác nào tàn phá người ôm nó nhanh bằng lòng giận.

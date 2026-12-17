@@ -58,6 +58,50 @@ Kinh toàn bằng kệ (318-325), không có văn xuôi dẫn truyện. Tên tro
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.8 - Kinh Giáo Pháp: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">8. DHAMMA (NĀVĀ) SUTTAṂ</p>
+<p class="viet">8. KINH GIÁO PHÁP (CHIẾC THUYỀN)</p>
+<p class="pali">318. Yasmā hi dhammaṃ puriso vijaññā<br/>indaṃ va naṃ devatā pūjayeyya,<br/>so pūjito tasmiṃ pasannacitto<br/>bahussuto pātukaroti dhammaṃ.</p>
+<p class="viet">318. Do bởi vị nào mà một người có thể nhận thức được Giáo Pháp, thì nên tôn vinh vị ấy, tựa như vị Thiên nhân tôn vinh Thiên Chủ Inda. Được tôn vinh, có tâm hoan hỷ ở người (học trò) ấy, vị đa văn ấy (sẽ) bày tỏ về Giáo Pháp.</p>
+<p class="pali">319. Tadaṭṭhikatvāna nisamma dhīro<br/>dhammānudhammaṃ paṭipajjamāno,<br/>viññū vibhāvī nipuṇo ca hoti<br/>yo tādisaṃ bhajate appamatto.</p>
+<p class="viet">319. Người nào thân cận với vị (thầy) như thế ấy, không xao lãng, là người sáng trí, sau khi lấy điều ấy làm mục đích, sau khi lắng tai nghe, trong khi thực hành đúng pháp và thuận pháp, trở thành người hiểu biết, thông suốt, và khôn khéo.</p>
+<p class="pali">320. Khuddañca bālaṃ upasevamāno<br/>anāgatatthañca usūyakañca,<br/>idheva dhammaṃ avibhāvayitvā<br/>avitiṇṇakaṅkho maraṇaṃ upeti.</p>
+<p class="viet">320. Trong khi phục vụ vị (thầy) nhỏ mọn và ngu dốt, còn chưa đạt đến mục đích và có tánh ganh tỵ, ngay tại nơi này người (học trò) không thông suốt Giáo Pháp và đi đến cái chết, còn chưa vượt qua sự nghi hoặc.</p>
+<p class="pali">321. Yathā naro āpagaṃ otaritvā<br/>mahodakaṃ salilaṃ sīghasotaṃ,<br/>so vuyhamāno anusotagāmi<br/>kiṃ so pare sakkati tārayetuṃ.</p>
+<p class="viet">321. Giống như người đàn ông sau khi lội xuống dòng sông có nước lớn, tràn lan, có dòng nước chảy xiết, trong khi bị cuốn trôi xuôi theo dòng nước, người ấy có khả năng để giúp những kẻ khác vượt qua không?</p>
+<p class="pali">322. Tatheva dhammaṃ avibhāvayitvā<br/>bahussutānaṃ anisāmayattha,<br/>sayaṃ ajānaṃ avītiṇṇakaṅkho<br/>kiṃ so pare sakkati nijjhāpetuṃ.</p>
+<p class="viet">322. Tương tự như thế ấy, người không thông suốt Giáo Pháp, không lắng tai nghe ý nghĩa ở những vị đa văn, trong khi chính mình không biết, còn chưa vượt qua sự nghi hoặc, người ấy có khả năng để giúp cho những kẻ khác lĩnh hội không?</p>
+<p class="pali">323. Yathāpi nāvaṃ daḷhamāruhitvā<br/>piyen arittena samaṅgibhūto,<br/>so tāraye tattha bahūpi aññe<br/>tatrūpāyaññū kusalo mutīmā.</p>
+<p class="viet">323. Cũng giống như người, sau khi leo lên chiếc thuyền vững chắc, được cung cấp mái chèo và bánh lái, là người thiện xảo, biết xử trí, hiểu biết cách thức (điều khiển) ở nơi ấy (chiếc thuyền), người ấy có thể giúp cho nhiều người khác nữa vượt qua nơi ấy.</p>
+<p class="pali">324. Evampi yo vedagū bhāvitatto<br/>bahussuto hoti avedhadhammo,<br/>so kho pare nijjhapaye pajānaṃ<br/>sotāvadhānūpanīsūpapanne.</p>
+<p class="viet">324. Cũng như vậy, vị nào đã đạt được tri kiến, có bản thân đã được tu tập, là vị nghe nhiều, có bản tánh không bị dao động, quả thật vị ấy, trong khi nhận biết, có thể giúp cho những người khác lĩnh hội, những người có sự lắng tai nghe và có được điều kiện căn bản (của sự chứng ngộ).</p>
+<p class="pali">325. Tasmā have sappurisaṃ bhajetha<br/>medhāvinañceva bahussutañca,<br/>aññāya atthaṃ paṭipajjamāno<br/>viññātadhammo so sukhaṃ labhethāti.</p>
+<p class="viet">325. Vì thế, thật vậy nên thân cận với bậc chân nhân, vị có sự thông minh và có sự nghe nhiều. Sau khi hiểu được ý nghĩa, trong khi thực hành, với Giáo Pháp đã được nhận thức, người ấy có thể đạt được sự an lạc.</p>
+<p class="pali">Dhammasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Giáo Pháp.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.8) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.8 Dhamma (nāvā) sutta</p>
+<p class="pali">Yasmā hi dhammaṁ puriso vijaññā, Indaṁva naṁ devatā pūjayeyya; So pūjito tasmi pasannacitto, Bahussuto pātukaroti dhammaṁ.</p>
+<p class="pali">Tadaṭṭhikatvāna nisamma dhīro, Dhammānudhammaṁ paṭipajjamāno; Viññū vibhāvī nipuṇo ca hoti, Yo tādisaṁ bhajati appamatto.</p>
+<p class="pali">Khuddañca bālaṁ upasevamāno, Anāgatatthañca usūyakañca; Idheva dhammaṁ avibhāvayitvā, Avitiṇṇakaṅkho maraṇaṁ upeti.</p>
+<p class="pali">Yathā naro āpagamotaritvā, Mahodakaṁ salilaṁ sīghasotaṁ; So vuyhamāno anusotagāmī, Kiṁ so pare sakkhati tārayetuṁ.</p>
+<p class="pali">Tatheva dhammaṁ avibhāvayitvā, Bahussutānaṁ anisāmayatthaṁ; Sayaṁ ajānaṁ avitiṇṇakaṅkho, Kiṁ so pare sakkhati nijjhapetuṁ.</p>
+<p class="pali">Yathāpi nāvaṁ daḷhamāruhitvā, Phiyena rittena samaṅgibhūto; So tāraye tattha bahūpi aññe, Tatrūpayaññū kusalo mutīmā.</p>
+<p class="pali">Evampi yo vedagu bhāvitatto, Bahussuto hoti avedhadhammo; So kho pare nijjhapaye pajānaṁ, Sotāvadhānūpanisūpapanne.</p>
+<p class="pali">Tasmā have sappurisaṁ bhajetha, Medhāvinañceva bahussutañca; Aññāya atthaṁ paṭipajjamāno, Viññātadhammo sa sukhaṁ labhethāti. Nāvāsuttaṁ aṭṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.8/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.8</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Tôn vinh người dạy Pháp (kệ 318-319).** Nhờ vị nào mà biết Giáo Pháp "thì nên tôn vinh vị ấy, tựa như vị Thiên nhân tôn vinh Thiên Chủ Inda." Ai thân cận vị thầy như thế, "trong khi thực hành đúng pháp và thuận pháp", sẽ "trở thành người hiểu biết, thông suốt, và khôn khéo."

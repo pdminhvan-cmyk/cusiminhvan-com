@@ -47,6 +47,17 @@ Mấy vị tỳ-kheo đi ngang nhà ông, nghe tiếng ồn ào, lại tưởng 
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý với câu Pāḷi: "Gây buồn nay, còn buồn về sau; làm ác thì buồn khổ cả hai đời; kẻ ấy chỉ ôm nỗi sợ, thấy tội mình gây mà lòng bối rối." SuttaCentral xếp câu Hán này là Verse 163.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 15: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cundasūkarikavatthu<br/>Idha socati pecca socati,<br/>Pāpakārī ubhayattha socati;<br/>So socati so vihaññati,<br/>Disvā kammakiliṭṭhamattano.</p>
+<p class="viet">Nay sầu, đời sau sầu,<br/>Kẻ ác, hai đời sầu;<br/>Nó sầu, nó ưu não,<br/>Thấy nghiệp uế mình làm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp15/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một cấu trúc rất cân: <span class="pali">idha</span> (đời này) đối với <span class="pali">pecca</span> (đời sau), và chốt lại bằng <span class="pali">ubhayattha</span> — **"ở cả hai nơi"**. Kẻ làm ác (<span class="pali">pāpakārī</span>) không phải chỉ trả giá sau khi chết; cái sầu khởi ngay từ bây giờ. Chữ <span class="pali">socati</span> lặp lại ba lần như một tiếng vọng: sầu ở đây, sầu ở kia, sầu rồi lại héo hon (<span class="pali">vihaññati</span>).

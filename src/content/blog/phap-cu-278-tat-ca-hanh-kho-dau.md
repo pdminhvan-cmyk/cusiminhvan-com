@@ -45,6 +45,17 @@ Rồi Ngài nói bài kệ này.
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tri chúng hành khổ, thị vi tuệ kiến, bãi yếm thế khổ, tùng thị đạo trừ.</em><br/>
 <strong>Nghĩa từ:</strong> 眾行 <em>chúng hành</em> = các hành (pháp hữu vi) · 苦 <em>khổ</em> = khổ · 慧見 <em>tuệ kiến</em> = cái thấy bằng tuệ · 罷厭 <em>bãi yếm</em> = nhàm chán, buông bỏ · 世苦 <em>thế khổ</em> = khổ của đời · 道除 <em>đạo trừ</em> = nhờ đạo mà trừ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 278: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dukkhalakkhaṇavatthu<br/>“Sabbe saṅkhārā dukkhā”ti,<br/>yadā paññāya passati;<br/>Atha nibbindati dukkhe,<br/>esa maggo visuddhiyā.</p>
+<p class="viet">Tất cả hành khổ đau<br/>Với Tuệ, quán thấy vậy,<br/>Đau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp278/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 278 lặp lại gần như từng chữ khuôn của kệ 277, chỉ đổi một chữ: <span class="pali">sabbe saṅkhārā dukkhā</span> - tất cả các hành là khổ. Ba kệ 277-278-279 đứng liền nhau như ba mặt của cùng một cái thấy: vô thường, khổ, vô ngã.

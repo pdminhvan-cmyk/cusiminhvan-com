@@ -49,6 +49,17 @@ Cùng lúc ấy, Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) khất thự
 
 <p class="kinh-note">Bản Hán 法句經 giữ nguyên cấu trúc "ba nghề uốn vật vô tri — bậc trí điều phục mình", nhưng chọn ba hình ảnh hơi khác bản Pāḷi: <em>thợ cung uốn sừng</em> và <em>người lái điều khiển thuyền</em> thay cho <em>người dẫn nước</em>. Vế cuối trùng khít: <span class="han">智者調身</span> — "người trí điều phục tự thân".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 80: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Paṇḍitasāmaṇeravatthu<br/>Udakañhi nayanti nettikā,<br/>Usukārā namayanti tejanaṁ;<br/>Dāruṁ namayanti tacchakā,<br/>Attānaṁ damayanti paṇḍitā.</p>
+<p class="viet">Người trị thủy dẫn nước,<br/>Kẻ làm tên nắn tên,<br/>Người thợ mộc uốn gỗ,<br/>Bậc trí nhiếp tự thân.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp80/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp bốn hình ảnh cạnh nhau, ba cái đầu là nghề của đời thường. Người trị thủy (<span class="pali">nettikā</span>) khơi mương để nước chảy về ruộng mình; thợ làm tên (<span class="pali">usukārā</span>) hơ lửa uốn cho mũi tên thẳng; thợ mộc (<span class="pali">tacchakā</span>) gọt khúc gỗ cong thành bánh xe tròn. Điểm chung: đối tượng đều **vô tri** — nước, tre, gỗ — không hề muốn đổi khác, vậy mà bàn tay có kỹ năng vẫn uốn được chúng theo mục đích.

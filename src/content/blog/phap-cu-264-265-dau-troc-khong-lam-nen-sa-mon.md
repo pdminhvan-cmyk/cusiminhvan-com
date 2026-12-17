@@ -43,6 +43,18 @@ Mỗi khi thua trong tranh luận, thầy Hatthaka lại hẹn đối phương �
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị sa-môn, phi tất trừ phát, vọng ngữ tham thủ, hữu dục như phàm; vị năng chỉ ác, khôi khuếch hoằng đạo, tức tâm diệt ý, thị vi sa-môn.</em><br/>
 <strong>Nghĩa từ:</strong> 沙門 <em>sa-môn</em> = người xuất gia tu tập · 除髮 <em>trừ phát</em> = cạo tóc · 妄語 <em>vọng ngữ</em> = nói dối · 貪取 <em>tham thủ</em> = tham lấy · 如凡 <em>như phàm</em> = như phàm phu · 止惡 <em>chỉ ác</em> = dừng điều ác · 息心 <em>tức tâm</em> = lắng tâm</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 264–265: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Hatthakavatthu<br/>Na muṇḍakena samaṇo,<br/>abbato alikaṁ bhaṇaṁ;<br/>Icchālobhasamāpanno,<br/>samaṇo kiṁ bhavissati.</p>
+<p class="pali">Yo ca sameti pāpāni,<br/>aṇuṁthūlāni sabbaso;<br/>Samitattā hi pāpānaṁ,<br/>“samaṇo”ti pavuccati.</p>
+<p class="viet">Đầu trọc, không Sa-môn<br/>Nếu phóng túng, nói láo.<br/>Ai còn đầy dục tham,<br/>Sao được gọi Sa-môn?<br/><br/>Ai lắng dịu hoàn toàn,<br/>Các điều ác lớn nhỏ,<br/>Vì lắng dịu ác pháp,<br/>Được gọi là Sa-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp264/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 264 nhắm vào một dấu hiệu bên ngoài rất cụ thể: cái đầu cạo (<span class="pali">muṇḍaka</span>). Cạo tóc là việc ai xuất gia cũng làm, nên nó dễ được coi là đủ. Bài kệ nói không đủ: người <span class="pali">abbato</span> - bỏ giới, bản Việt dịch "phóng túng" - và nói điều không thật (<span class="pali">alikaṁ bhaṇaṁ</span>), lại đầy ham muốn, thì <span class="pali">samaṇo kiṁ bhavissati</span>, làm sao là Sa-môn được.

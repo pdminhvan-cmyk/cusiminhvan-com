@@ -43,6 +43,17 @@ Muốn cầu lợi, người ấy leo lên cây xoài gần cổng thành, móc 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sức phát vô tuệ, thảo y hà thi? Nội bất ly trước, ngoại xả hà ích?</em><br/>
 <strong>Nghĩa từ:</strong> 飾髮 <em>sức phát</em> = chải chuốt tóc · 無慧 <em>vô tuệ</em> = không có trí tuệ · 草衣 <em>thảo y</em> = áo cỏ · 何施 <em>hà thi</em> = dùng làm gì · 內 <em>nội</em> = bên trong · 不離著 <em>bất ly trước</em> = không lìa chấp trước · 外捨 <em>ngoại xả</em> = bỏ bên ngoài · 何益 <em>hà ích</em> = có ích gì</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 394: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kuhakabrāhmaṇavatthu<br/>Kiṁ te jaṭāhi dummedha,<br/>kiṁ te ajinasāṭiyā;<br/>Abbhantaraṁ te gahanaṁ,<br/>bāhiraṁ parimajjasi.</p>
+<p class="viet">Kẻ ngu, có ích gì<br/>Bện tóc với da dê,<br/>Nội tâm toàn phiền não,<br/>Ngoài mặt đánh bóng suông.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp394/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trong bài kệ rất cụ thể: tóc bện (<span class="pali">jaṭāhi</span>), áo da dê (<span class="pali">ajinasāṭiyā</span>) - những thứ khiến người khác nhìn vào mà tin đó là người tu. Nhưng bên trong (<span class="pali">abbhantaraṁ</span>) thì là một rừng rậm (<span class="pali">gahanaṁ</span>) phiền não, và bên ngoài chỉ là được chà bóng (<span class="pali">bāhiraṁ parimajjasi</span>).

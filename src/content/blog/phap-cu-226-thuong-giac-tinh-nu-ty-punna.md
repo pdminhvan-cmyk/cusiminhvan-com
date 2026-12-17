@@ -47,6 +47,17 @@ Sáng sớm hôm sau, Puṇṇā lấy ít cám, nhồi với nước, nắn th�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ý thường giác ngụ, minh mộ cần học, lậu tận ý giải, khả trí Nê-hoàn.</em><br/>
 <strong>Nghĩa từ:</strong> 覺寤 <em>giác ngụ</em> = thức tỉnh · 明慕 <em>minh mộ</em> = sáng suốt ưa cầu · 勤學 <em>cần học</em> = siêng học · 漏盡 <em>lậu tận</em> = lậu hoặc dứt sạch · 意解 <em>ý giải</em> = tâm giải thoát · 可致 <em>khả trí</em> = có thể đạt đến · 泥洹 <em>Nê-hoàn</em> = Niết-bàn</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 226: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Puṇṇadāsīvatthu<br/>Sadā jāgaramānānaṁ,<br/>ahorattānusikkhinaṁ;<br/>Nibbānaṁ adhimuttānaṁ,<br/>atthaṁ gacchanti āsavā.</p>
+<p class="viet">Những người thường giác tỉnh,<br/>Ngày đêm siêng tu học,<br/>Chuyên tâm hướng Niết Bàn,<br/>Mọi lậu hoặc được tiêu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp226/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nói về ba điều nối nhau: <span class="pali">sadā jāgaramānā</span> - luôn thức tỉnh; <span class="pali">ahorattānusikkhino</span> - ngày đêm tu học; <span class="pali">nibbānaṁ adhimuttā</span> - tâm dốc hướng về [Niết-bàn](/tra-cuu/niet-ban/). Kết quả là <span class="pali">āsavā</span>, các [lậu hoặc](/tra-cuu/lau-hoac/), "đi đến chỗ tắt".

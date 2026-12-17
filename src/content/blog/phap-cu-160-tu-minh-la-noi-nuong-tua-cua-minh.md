@@ -49,6 +49,17 @@ Trưởng lão nghĩ: nếu nói lời dịu ngọt, mẹ sẽ càng vướng lu
 
 <p class="kinh-note">Bản Hán 法句經 ở đây dịch phóng, không khớp từng chữ với câu Pāḷi: nửa đầu (<em>thân chẳng tự lợi thì sao lợi được người</em>) nghiêng về chủ đề tự lợi – lợi tha, còn nửa sau (<em>tâm điều thể chính thì nguyện gì chẳng thành</em>) gần với ý "nhờ khéo điều phục chính mình" của Pāḷi. Lấy làm đối chiếu chủ đề, không phải dịch sát.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 160: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kumārakassapamātuttherivatthu<br/>Attā hi attano nātho,<br/>ko hi nātho paro siyā;<br/>Attanā hi sudantena,<br/>nāthaṁ labhati dullabhaṁ.</p>
+<p class="viet">Tự mình y chỉ mình,<br/>Nào có y chỉ khác.<br/>Nhờ khéo điều phục mình,<br/>Được y chỉ khó được.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp160/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt ra một câu hỏi tưởng như phũ phàng: <span class="pali">ko hi nātho paro siyā</span> — "còn ai khác làm nơi nương tựa (<span class="pali">nātho</span>) cho mình được đây?" Không phải Đức Phật phủ nhận vai trò của thầy, của bạn đạo, của giáo pháp. Ý Ngài là: tất cả những chỗ dựa bên ngoài ấy chỉ phát huy tác dụng khi chính ta chịu tự mình bước đi. Người khác có thể chỉ đường, nhưng không ai đi thay ta một bước nào trên con đường tâm.

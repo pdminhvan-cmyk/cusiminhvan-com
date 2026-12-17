@@ -48,6 +48,17 @@ Từ nơi Hương thất, bằng thiên nhĩ thanh tịnh siêu phàm, Đức Th
 
 <p class="kinh-note">Bản Hán 法句經 diễn ba vế đầu rất sát câu Pāḷi (Phật ra đời · giảng Pháp · chúng hòa hợp); riêng vế cuối, Pāḷi nói <span class="pali">samaggānaṁ tapo sukho</span> — "sự tu tập của những người hòa hợp là vui", còn bản Hán cô lại thành <em>"hòa thì thường an"</em>, nhấn vào kết quả an ổn của sự hòa hợp. Ý vẫn là một.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 194: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulabhikkhuvatthu<br/>Sukho buddhānamuppādo,<br/>sukhā saddhammadesanā;<br/>Sukhā saṅghassa sāmaggī,<br/>samaggānaṁ tapo sukho.</p>
+<p class="viet">Vui thay, Phật ra đời!<br/>Vui thay, Pháp được giảng!<br/>Vui thay, Tăng hòa hợp!<br/>Hòa hợp tu, vui thay!</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp194/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ không phản bác rằng vương quyền, dục lạc hay cái ăn "không vui" — chúng vẫn có cái vui của chúng. Điều Đức Phật chỉ ra là loại vui ấy mang mầm khổ: nó đổi thay, phải gìn giữ, và cột người ta chặt hơn vào vòng sinh tử. Bốn vế của kệ nêu một thứ an lạc khác hẳn — thứ không kéo theo trói buộc.

@@ -49,6 +49,17 @@ Giải xong tích Bổn Sanh *Vālodaka* (Tịnh Thủy), Đức Phật kết lu
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý câu Pāḷi theo mạch riêng: "bậc đại nhân tự tâm không dục, ở đâu cũng sáng tỏ; dẫu gặp khổ hay vui cũng chẳng vênh lên mà khoe trí." Ý vẫn một với câu Pāḷi: vắng dục vọng thì tâm không dao động theo được–mất, vui–khổ.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 83: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcasatabhikkhuvatthu<br/>Sabbattha ve sappurisā cajanti,<br/>Na kāmakāmā lapayanti santo;<br/>Sukhena phuṭṭhā atha vā dukhena,<br/>Na uccāvacaṁ paṇḍitā dassayanti.</p>
+<p class="viet">Người hiền bỏ tất cả,<br/>Người lành không bàn dục,<br/>Dầu cảm thọ lạc khổ,<br/>Bậc trí không vui buồn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp83/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung <span class="pali">sappurisa</span> — bậc chân nhân, người lành thật — qua bốn nét. Nét thứ nhất: *sabbattha… cajanti*, **buông xả ở khắp mọi nơi**. Không phải buông một món, một chỗ, mà buông cái thói bám víu nói chung — vào vật, vào cảm thọ, vào cái được–mất. Chính vì vậy đám người ăn tàn thực trong truyện là phản đề: cái gì ngon thì giành, no đủ thì sinh loạn; họ bị chính dục lạc dắt đi.

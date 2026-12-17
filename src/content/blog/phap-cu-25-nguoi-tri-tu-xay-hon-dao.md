@@ -49,6 +49,17 @@ Từ xa nơi nhà Jīvaka, Đức Phật biết duyên đã chín, phóng hào q
 
 <p class="kinh-note">Chữ Pāḷi <span class="pali">dīpa</span> mang cả hai nghĩa "hòn đảo" và "ngọn đèn". Bản dịch Việt của Hòa thượng Thích Minh Châu lấy nghĩa <em>hòn đảo</em> (chỗ nương giữa dòng lũ). Bản Hán 法句經 lại nghiêng về ánh sáng: trí tuệ tạo nên "định minh" (sự sáng tỏ do định) khiến người tu <em>không quay lại vực sâu tăm tối</em> (冥淵) — tức không bị dòng xoáy sinh tử nhấn chìm. Hai hình ảnh khác lối tả mà cùng một ý: tự dựng được chỗ an mà nước lũ không cuốn.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 25: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cūḷapanthakavatthu<br/>Uṭṭhānenappamādena,<br/>saṁyamena damena ca;<br/>Dīpaṁ kayirātha medhāvī,<br/>yaṁ ogho nābhikīrati.</p>
+<p class="viet">Nỗ lực, không phóng dật,<br/>Tự điều, khéo chế ngự.<br/>Bậc trí xây hòn đảo,<br/>Nước lụt khó ngập tràn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp25/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ liệt kê bốn chất liệu để dựng nên "hòn đảo": <span class="pali">uṭṭhāna</span> (nỗ lực, sự đứng dậy ra sức), <span class="pali">appamāda</span> (không phóng dật, luôn tỉnh giác), <span class="pali">saṁyama</span> (tự chế, thu thúc) và <span class="pali">dama</span> (điều phục). Không có phần nào nói tới tài năng bẩm sinh hay trí nhớ. Hòn đảo ở đây là chỗ nương an toàn mà bậc trí (<span class="pali">medhāvī</span>) **tự tay xây lấy** — không ai ban cho, không chờ hoàn cảnh thuận lợi.

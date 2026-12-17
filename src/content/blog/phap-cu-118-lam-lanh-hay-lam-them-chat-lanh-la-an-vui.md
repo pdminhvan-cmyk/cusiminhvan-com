@@ -49,6 +49,17 @@ Tiếng than ấy vọng tới hương thất [Kỳ Viên](/tra-cuu/ky-vien/). �
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ câu Pāḷi mà diễn cùng một ý: <em>"Người lành làm việc đức, [việc lành] nối nhau dồn thêm; vui lòng mà làm, phúc báo tự nhiên theo đến."</em> Câu này đứng ngay sau câu đối nghịch về người ác (17.3, ứng với Pháp Cú 117), làm thành một cặp thiện–ác trong phẩm Ác Hạnh.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 118: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Lājadevadhītāvatthu<br/>Puññañce puriso kayirā,<br/>kayirā naṁ punappunaṁ;<br/>Tamhi chandaṁ kayirātha,<br/>sukho puññassa uccayo.</p>
+<p class="viet">Nếu người làm điều thiện,<br/>Nên tiếp tục làm thêm.<br/>Hãy ước muốn điều thiện,<br/>Chứa thiện, được an lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp118/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên song song với câu liền trước nó. Pháp Cú 117 bảo: lỡ làm điều ác thì đừng làm lại, đừng ưa thích nó, vì <span class="pali">dukkho pāpassa uccayo</span> — chất chứa điều ác là khổ. Pháp Cú 118 lật mặt kia của cùng một quy luật: điều lành đã làm thì **làm thêm nữa**, hãy đặt lòng ưa thích (<span class="pali">chanda</span>) vào đó, vì <span class="pali">sukho puññassa uccayo</span> — chất chứa điều lành (<span class="pali">puñña</span>) là an vui. Chữ <span class="pali">uccaya</span> nghĩa là sự dồn lại, tích lũy: phước không rơi xuống một lần cho xong, nó lớn lên theo kiểu từng chút một cộng dồn, như nắm bỏng ngô hóa thành bình lúa vàng.

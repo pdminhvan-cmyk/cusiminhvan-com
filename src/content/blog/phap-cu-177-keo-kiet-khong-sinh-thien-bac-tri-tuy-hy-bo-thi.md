@@ -46,6 +46,17 @@ Nhà vua hiểu lầm, tưởng mình cúng vật không thích hợp nên tìm 
 
 <p class="kinh-note">Bản Hán <span class="han">法句經</span> (T210) sắp các kệ theo một hệ thống phẩm khác với bản Pāḷi; phẩm Thế Tục 世俗品 không có câu nào đối ứng chắc chắn với nội dung kệ 177 (keo kiệt — bố thí — sinh thiên). Để tránh gán sai, phần đối chiếu Hán xin ghi <em>đang bổ sung</em> thay vì nêu một câu không tương xứng.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 177: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Asadisadānavatthu<br/>Na ve kadariyā devalokaṁ vajanti,<br/>Bālā have nappasaṁsanti dānaṁ;<br/>Dhīro ca dānaṁ anumodamāno,<br/>Teneva so hoti sukhī parattha.</p>
+<p class="viet">Keo kiết không sanh thiên,<br/>Kẻ ngu ghét bố thí,<br/>Người trí thích bố thí,<br/>Đời sau, được hưởng lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp177/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gói ba hạng người trong một việc tưởng nhỏ — chuyện cho đi. Vế đầu nói về <span class="pali">kadariya</span>: kẻ keo kiệt, bủn xỉn, giữ chặt của cải mà không mở tay. Hạng ấy "không đi đến cõi trời" (<span class="pali">devalokaṁ na vajanti</span>) — không phải vì bị ai trừng phạt, mà vì chính cái tâm bám giữ ấy đã khép lại con đường phước. Người ta sinh về đâu là do nghiệp mình gieo; keo kiệt thì không có hạt giống bố thí để gặt quả an vui.

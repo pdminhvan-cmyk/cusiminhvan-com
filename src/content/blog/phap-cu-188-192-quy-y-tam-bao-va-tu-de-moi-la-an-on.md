@@ -48,6 +48,21 @@ Giữa lúc cả đoàn đang kinh ngạc thán phục, Đức Phật đến. T�
 
 <p class="kinh-note">Bản Hán 法句經 ở đây đối ứng khá sát từng kệ Pāḷi: năm câu Hán trên lần lượt ứng với Dhp 188–192. Chữ <span class="han">三尊</span> (Tam Tôn) chính là Tam Bảo, còn <span class="han">四諦</span>, <span class="han">八道</span> là Tứ Thánh Đế và Bát Chánh Đạo trong kệ 190–191.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 188–192: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aggidattabrāhmaṇavatthu<br/>Bahuṁ ve saraṇaṁ yanti,<br/>pabbatāni vanāni ca;<br/>Ārāmarukkhacetyāni,<br/>manussā bhayatajjitā.</p>
+<p class="pali">Netaṁ kho saraṇaṁ khemaṁ,<br/>netaṁ saraṇamuttamaṁ;<br/>Netaṁ saraṇamāgamma,<br/>sabbadukkhā pamuccati.</p>
+<p class="pali">Yo ca buddhañca dhammañca,<br/>saṅghañca saraṇaṁ gato;<br/>Cattāri ariyasaccāni,<br/>sammappaññāya passati.</p>
+<p class="pali">Dukkhaṁ dukkhasamuppādaṁ,<br/>dukkhassa ca atikkamaṁ;<br/>Ariyaṁ caṭṭhaṅgikaṁ maggaṁ,<br/>dukkhūpasamagāminaṁ.</p>
+<p class="pali">Etaṁ kho saraṇaṁ khemaṁ,<br/>etaṁ saraṇamuttamaṁ;<br/>Etaṁ saraṇamāgamma,<br/>sabbadukkhā pamuccati.</p>
+<p class="viet">Loài người sợ hoảng hốt,<br/>Tìm nhiều chỗ quy y,<br/>Hoặc rừng rậm, núi non,<br/>Hoặc vườn cây, đền tháp.<br/><br/>Quy y ấy không ổn,<br/>Không quy y tối thượng.<br/>Quy y các chỗ ấy,<br/>Không thoát mọi khổ đau.<br/><br/>Ai quy y Đức Phật,<br/>Chánh pháp và chư Tăng,<br/>Ai dùng chánh tri kiến,<br/>Thấy được bốn Thánh đế.<br/><br/>Thấy khổ và khổ tập,<br/>Thấy sự khổ vượt qua,<br/>Thấy đường Thánh tám ngành,<br/>Đưa đến khổ não tận.<br/><br/>Thật quy y an ổn,<br/>Thật quy y tối thượng,<br/>Có quy y như vậy,<br/>Mới thoát mọi khổ đau.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp188/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Năm bài kệ này là một mạch liền, không nên tách rời. Hai kệ đầu (188–189) nêu một sự thật về tâm lý: khi bị nỗi sợ dồn ép (<span class="pali">bhayatajjitā</span>), con người bản năng chạy đi tìm chỗ bám — núi non, rừng rậm, gốc cây thiêng, đền tháp. Đó là phản ứng rất người, và Đức Phật không chê trách cái sợ ấy. Ngài chỉ nói thẳng một điều: những chỗ ấy **không an ổn** (<span class="pali">na khemaṁ</span>), **không tối thượng** (<span class="pali">na uttamaṁ</span>); bám vào đó, ta vẫn không được giải thoát khỏi khổ (<span class="pali">na sabbadukkhā pamuccati</span>). Một ngọn núi không thể gánh giùm ai nghiệp của chính họ.

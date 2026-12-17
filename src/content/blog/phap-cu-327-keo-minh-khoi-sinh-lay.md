@@ -41,6 +41,17 @@ Các tỳ-kheo chứng kiến chuyện ấy, về bạch Phật. Ngài dạy: co
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 327: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pāveyyakahatthivatthu<br/>Appamādaratā hotha,<br/>sacittamanurakkhatha;<br/>Duggā uddharathattānaṁ,<br/>paṅke sannova kuñjaro.</p>
+<p class="viet">Hãy vui không phóng dật,<br/>Khéo phòng hộ tâm ý.<br/>Kéo mình khỏi ác đạo,<br/>Như voi bị sa lầy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp327/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ có ba lời khuyên liền nhau: hãy vui trong không phóng dật (<span class="pali">appamādaratā hotha</span>), hãy giữ gìn tâm mình (<span class="pali">sacittamanurakkhatha</span>), hãy kéo mình ra khỏi chỗ hiểm (<span class="pali">duggā uddharathattānaṁ</span>). Rồi hình ảnh: như con voi sa lầy (<span class="pali">paṅke sannova kuñjaro</span>).

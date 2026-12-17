@@ -45,6 +45,17 @@ Ngay khi ấy, mấy cô gái về đến cổng, trông thấy Đức Phật th
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngã sinh dĩ an, thanh tịnh vô vi; dĩ lạc vi thực, như Quang Âm thiên.</em><br/>
 <strong>Nghĩa từ:</strong> 我生 <em>ngã sinh</em> = đời ta, cuộc sống của ta · 已安 <em>dĩ an</em> = đã yên ổn, an lạc · 清淨 <em>thanh tịnh</em> = trong sạch, không nhiễm · 無為 <em>vô vi</em> = không tạo tác, không vướng bận · 以樂為食 <em>dĩ lạc vi thực</em> = lấy an lạc làm thức ăn · 光音天 <em>Quang Âm thiên</em> = cõi trời Quang Âm (Pāḷi <span class="pali">ābhassara</span>, hàng phạm thiên nuôi thân bằng hỷ lạc thiền định).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 200: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Māravatthu<br/>Susukhaṁ vata jīvāma,<br/>yesaṁ no natthi kiñcanaṁ;<br/>Pītibhakkhā bhavissāma,<br/>devā ābhassarā yathā.</p>
+<p class="viet">Vui thay, chúng ta sống,<br/>Không gì, gọi của ta.<br/>Ta sẽ hưởng hỷ lạc,<br/>Như chư thiên Quang Âm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp200/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một nghịch lý nhẹ nhàng: người **"không có gì để gọi là của mình"** (<span class="pali">yesaṁ no natthi kiñcanaṁ</span>) lại chính là người sống rất mực an vui (<span class="pali">susukhaṁ</span>). Chữ <span class="pali">kiñcana</span> không chỉ là tài sản vật chất, mà còn là những "vướng mắc" trong tâm — tham, sân, si bám vào cái gọi là "của tôi". Buông được những thứ ấy thì không còn gì để mất, cũng không còn gì để một Ma vương bên ngoài giật lấy.
@@ -61,7 +72,7 @@ Cái bát rỗng trong tích truyện chính là "phép thử" cho câu kệ. Ma
 - **English:** *Dhammapada* 200, bản dịch Bhikkhu Sujato: *"Let us live so very happily, we who have nothing. We shall feed on rapture, like the gods of sublime luminosity."*
 - **Milinda Vấn Đạo:** [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/): vua Milinda hỏi vì sao Ma Vương ngăn được vật thực của Phật ở làng Pañcasālā (cùng sự tích).
 
-- **Bổn Sanh:** SuttaCentral liệt kê Ja 539 là có kệ tương đương (kệ 4571 theo bản Việt Indacanda: "Chúng ta quả thật sống vô cùng an lạc, khi không có vật gì thuộc về chúng ta"): [Bổn Sanh Ja 539, Đại Bổn Sanh Janaka](/blog/ja539-dai-bon-sanh-janaka/).
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 539 là có kệ tương đương (kệ 4571 theo bản Việt Tỳ khưu Indacanda: "Chúng ta quả thật sống vô cùng an lạc, khi không có vật gì thuộc về chúng ta"): [Bổn Sanh Ja 539, Đại Bổn Sanh Janaka](/blog/ja539-dai-bon-sanh-janaka/).
 
 ## Tra cứu trong bài
 

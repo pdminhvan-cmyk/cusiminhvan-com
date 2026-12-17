@@ -39,6 +39,18 @@ Các vị tỳ-kheo nơi đây có thói quen trang trí giày dép. Họ tự l
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 292–293: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bhaddiyānaṁbhikkhūnaṁvatthu<br/>Yañhi kiccaṁ apaviddhaṁ,<br/>akiccaṁ pana karīyati;<br/>Unnaḷānaṁ pamattānaṁ,<br/>tesaṁ vaḍḍhanti āsavā.</p>
+<p class="pali">Yesañca susamāraddhā,<br/>niccaṁ kāyagatā sati;<br/>Akiccaṁ te na sevanti,<br/>kicce sātaccakārino;<br/>Satānaṁ sampajānānaṁ,<br/>atthaṁ gacchanti āsavā.</p>
+<p class="viet">Việc đáng làm, không làm,<br/>Không đáng làm, lại làm,<br/>Người ngạo mạn, phóng dật,<br/>Lậu hoặc ắt tăng trưởng.<br/><br/>Người siêng năng cần mẫn,<br/>Thường thường quán thân niệm,<br/>Không làm việc không đáng,<br/>Gắng làm việc đáng làm,<br/>Người tư niệm giác tỉnh,<br/>Lậu hoặc được tiêu trừ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp292/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ là hai bức tranh đối nhau. Bức thứ nhất: việc cần làm thì bỏ qua (<span class="pali">kiccaṁ apaviddhaṁ</span>), việc không cần thì lại làm; người như thế được gọi là "ngạo mạn" - chữ Pāḷi <span class="pali">unnaḷa</span> gợi hình ảnh cây sậy rỗng vươn cao. Kết quả: [lậu hoặc](/tra-cuu/lau-hoac/) tăng trưởng.

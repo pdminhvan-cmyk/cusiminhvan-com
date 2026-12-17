@@ -45,6 +45,17 @@ Nghe xong, Đức Phật xác nhận điều cốt lõi mà chư Tăng chưa th�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thí như hậu thạch, phong bất năng di; trí giả ý trọng, hủy dự bất khuynh.</em><br/>
 <strong>Nghĩa từ:</strong> 譬如 <em>thí như</em> = ví như · 厚石 <em>hậu thạch</em> = tảng đá dày, đặc ruột · 風 <em>phong</em> = gió · 不能移 <em>bất năng di</em> = không thể lay chuyển · 智者 <em>trí giả</em> = người trí · 意重 <em>ý trọng</em> = tâm ý vững nặng, kiên định · 毀 <em>hủy</em> = chê bai, phỉ báng · 譽 <em>dự</em> = khen ngợi · 不傾 <em>bất khuynh</em> = không nghiêng ngả.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 81: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Lakuṇḍakabhaddiyattheravatthu<br/>Selo yathā ekaghano,<br/>vātena na samīrati;<br/>Evaṁ nindāpasaṁsāsu,<br/>na samiñjanti paṇḍitā.</p>
+<p class="viet">Như tảng đá kiên cố,<br/>Không gió nào lay động,<br/>Cũng vậy, giữa khen chê,<br/>Người trí không giao động.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp81/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một hình ảnh gọn mà chắc: tảng đá liền khối, đặc ruột (<span class="pali">selo ekaghano</span>) thì gió (<span class="pali">vāta</span>) có thổi mấy cũng không lay được. Đá không "chịu đựng" cơn gió — nó đơn giản không có kẽ hở nào để gió xô. Cũng vậy, giữa chê (<span class="pali">nindā</span>) và khen (<span class="pali">pasaṁsā</span>), bậc trí (<span class="pali">paṇḍita</span>) không nghiêng ngả (<span class="pali">na samiñjanti</span>).

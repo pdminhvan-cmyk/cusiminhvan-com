@@ -39,6 +39,17 @@ Người Bà-la-môn ấy thầm nghĩ: Sa-môn Cồ-đàm thường gọi các 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 396: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ekabrāhmaṇavatthu<br/>Na cāhaṁ brāhmaṇaṁ brūmi,<br/>yonijaṁ mattisambhavaṁ;<br/>Bhovādi nāma so hoti,<br/>sace hoti sakiñcano;<br/>Akiñcanaṁ anādānaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Ta không gọi Phạm chí,<br/>Vì chỗ sanh, mẹ sanh.<br/>Chỉ được gọi tên suông<br/>Nếu tâm còn phiền não.<br/>Không phiền não, chấp trước<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp396/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ tách hai thứ thường bị gộp làm một: cái tên và cái thật. Sinh ra từ bụng mẹ nào (<span class="pali">yonijaṁ mattisambhavaṁ</span>) chỉ cho người ta một danh xưng. Nếu tâm còn vướng víu (<span class="pali">sakiñcano</span>), người ấy chỉ là kẻ “gọi tên suông”, chữ Pāli là <span class="pali">bhovādī</span> - người quen miệng xưng hô “bho” với kẻ khác, một dấu hiệu của giai cấp.

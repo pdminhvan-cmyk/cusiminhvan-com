@@ -49,6 +49,17 @@ Về sau, bước vào [Sāvatthī](/tra-cuu/savatthi/) khất thực, ông bị
 
 <p class="kinh-note">Bản Hán 法句經 không xếp kệ này ở phẩm Thế Gian 世俗品 như trật tự Pāḷi, mà gộp cụm Dhp 172–173 vào phẩm Phóng Dật 放逸品 thành một chùm bốn câu cùng điệp khúc <em>"是炤世間"</em> (chói sáng đời này). Trong chùm ấy, câu <span class="han">過失為惡，追覆以善</span> (<em>quá thất vi ác, truy phúc dĩ thiện</em> — lỗi ác đã trót, lấy điều thiện đuổi theo che lấp lại) khớp sát nhất với vế Pāḷi <span class="pali">kusalena pidhīyati</span> ("được điều thiện che lấp").</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 173: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aṅgulimālattheravatthu<br/>Yassa pāpaṁ kataṁ kammaṁ,<br/>kusalena pidhīyati;<br/>Somaṁ lokaṁ pabhāseti,<br/>abbhā muttova candimā.</p>
+<p class="viet">Ai dùng các hạnh lành,<br/>Làm xóa mờ nghiệp ác,<br/>Chói sáng rực đời này,<br/>Như trăng thoát mây che.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp173/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ không hứa hẹn rằng việc ác sẽ biến mất. Nó dùng một chữ rất chính xác: <span class="pali">pidhīyati</span> — **bị che lấp, bị đậy lại**. Nghiệp ác đã gieo vẫn còn đó như một hạt giống; nhưng khi người ta phủ lên trên nó một lớp thiện đủ dày — bằng giới, bằng định, bằng tuệ — thì cái ác cũ không còn cơ hội trổ quả chi phối đời sống nữa. Aṅgulimāla không được "xóa án": ông vẫn bị ném đá khi đi khất thực. Điều thay đổi là ông không còn là con người của những ngón tay ấy nữa.

@@ -1,5 +1,14 @@
 ---
-title: "Thig 9.1 - Kệ Thánh Ni Vaḍḍhamātā (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: hãy theo các bậc hiền trí.** Người mẹ khuyên Vaḍḍha thân cận các bậc hiền trí "không còn dục vọng, có các nghi ngờ đã được cắt đứt, có trạng thái mát mẻ". Đó là những người đã đạt đến sự chế ngự, xứng làm chỗ nương tựa.
+
+**Kệ 6: lời chứng của người mẹ.** Bà xác nhận: trong khi tham thiền không xao lãng, "tất cả các lậu hoặc của tôi đã được cạn kiệt", Ba Minh đã thành tựu. Lời khuyên vì thế xuất phát từ chính sự chứng ngộ.
+
+**Kệ 8: Vaḍḍha tỉnh ngộ.** Vaḍḍha kể: sau khi lắng nghe lời nhắc nhở của mẹ, "đấng sanh thành", vị ấy đạt đến sự chấn động trong Giáo Pháp, đưa đến sự an ổn khỏi các trói buộc. Kệ này cho thấy lời dạy của người mẹ chính là duyên giác ngộ của người con.
+ "Thig 9.1 - Kệ Thánh Ni Vaḍḍhamātā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 9.1 - Thánh ni Vaḍḍhamātā: mẹ dạy con thành đạo"
 description: "Thig 9.1, Nhóm Chín: Thánh ni Vaḍḍhamātā khuyên con trai Vaḍḍha theo đạo lộ chấm dứt khổ; người con nghe lời mẹ, tinh tấn và chạm đến sự An Tịnh tối thượng."
 pubDate: 2026-12-02T13:20:00-06:00
@@ -78,6 +87,38 @@ Bài có chín kệ. Dưới đây trích kệ 1, 3, 4, 5, 7 và 9; toàn văn x
 <p class="viet">Tôi đây, có sự ra sức, có bản tánh cương quyết, ngày và đêm không biếng nhác, trong khi được người mẹ khích lệ, tôi đã chạm đến sự An Tịnh tối thượng.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig9.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig9.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 9.1 - Kệ Thánh Ni Vaḍḍhamātā: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Mā su te vaḍḍha lokamhi,<br/>vanatho āhu kudācanaṁ;<br/>Mā puttaka punappunaṁ,<br/>ahu dukkhassa bhāgimā.</p>
+<p class="pali">Sukhañhi vaḍḍha munayo,<br/>anejā chinnasaṁsayā;<br/>Sītibhūtā damappattā,<br/>viharanti anāsavā.</p>
+<p class="pali">Tehānuciṇṇaṁ isībhi,<br/>maggaṁ dassanapattiyā;<br/>Dukkhassantakiriyāya,<br/>tvaṁ vaḍḍha anubrūhaya”.</p>
+<p class="pali">“Visāradāva bhaṇasi,<br/>etamatthaṁ janetti me;<br/>Maññāmi nūna māmike,<br/>vanatho te na vijjati”.</p>
+<p class="pali">“Ye keci vaḍḍha saṅkhārā,<br/>hīnā ukkaṭṭhamajjhimā;<br/>Aṇūpi aṇumattopi,<br/>vanatho me na vijjati.</p>
+<p class="pali">Sabbe me āsavā khīṇā,<br/>appamattassa jhāyato;<br/>Tisso vijjā anuppattā,<br/>kataṁ buddhassa sāsanaṁ”.</p>
+<p class="pali">“Uḷāraṁ vata me mātā,<br/>patodaṁ samavassari;<br/>Paramatthasañhitā gāthā,<br/>yathāpi anukampikā.</p>
+<p class="pali">Tassāhaṁ vacanaṁ sutvā,<br/>anusiṭṭhiṁ janettiyā;<br/>Dhammasaṁvegamāpādiṁ,<br/>yogakkhemassa pattiyā.</p>
+<p class="pali">Sohaṁ padhānapahitatto,<br/>rattindivamatandito;<br/>Mātarā codito santo,<br/>aphusiṁ santimuttamaṁ”.</p>
+<p class="pali">… Vaḍḍhamātā therī ….</p>
+<p class="pali">Navakanipāto niṭṭhito.</p>
+<p class="viet">“‘Này Vaḍḍha, con chớ có khao khát về thế gian vào bất cứ lúc nào. Này con trai bé bỏng, con chớ dự phần vào khổ đau lần này lần khác.</p>
+<p class="viet">Này Vaḍḍha, các bậc hiền trí, không còn dục vọng, có các nghi ngờ đã được cắt đứt, có trạng thái mát mẻ, đã đạt đến sự thuần phục, sống một cách thật sự an lạc, không còn lậu hoặc.</p>
+<p class="viet">Này Vaḍḍha, con hãy đeo đuổi đạo lộ đã được các bậc ẩn sĩ ấy thực hành nhằm đạt đến sự nhận thức, nhằm thực hiện việc chấm dứt khổ đau.’</p>
+<p class="viet">‘Thưa đấng sanh thành, mẹ vô cùng tự tin khi nói điều này với con. Thưa mẹ, con nghĩ rằng tham ái chắc chắn không còn tìm thấy ở nơi mẹ.’</p>
+<p class="viet">‘Này Vaḍḍha, bất cứ các hành nào là thấp thỏi, cao thượng, hay trung bình, tham ái dầu rất nhỏ, dầu có số lượng rất nhỏ, cũng không tìm thấy ở nơi mẹ.’</p>
+<p class="viet">Trong khi đang tham thiền không bị xao lãng, tất cả các lậu hoặc của tôi đã được cạn kiệt. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.</p>
+<p class="viet">Cũng giống như người có lòng bi mẫn, mẹ tôi quả thật đã vận dụng cây gậy thúc tuyệt vời, (đó là) những câu kệ ngôn gắn liền với mục đích tối hậu.</p>
+<p class="viet">Sau khi lắng nghe lời nói của mẹ, lời nhắc nhở của đấng sanh thành, tôi đã đạt đến sự chấn động trong Giáo Pháp, đưa đến sự an toàn khỏi các ràng buộc.</p>
+<p class="viet">Tôi đây, có sự ra sức, có bản tánh cương quyết, ngày và đêm không biếng nhác, trong khi được người mẹ khích lệ, tôi đã chạm đến sự An Tịnh tối thượng.”</p>
+<p class="viet">Trưởng lão ni Vaḍḍhamātā (mẹ của Vaḍḍha) đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Vaḍḍhamātā.</p>
+<p class="viet">Nhóm Chín được chấm dứt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig9.1/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig9.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

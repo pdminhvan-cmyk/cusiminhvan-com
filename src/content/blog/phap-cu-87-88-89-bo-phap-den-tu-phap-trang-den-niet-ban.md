@@ -47,6 +47,18 @@ Ngài thuyết pháp, rồi ngâm lên ba bài kệ liền nhau — kệ 87 mở
 
 <p class="kinh-note">Bản Hán <span class="han">法句經</span> là một truyền bản riêng, chia phẩm và số kệ khác tạng Pāḷi; ba câu trên là ba kệ cuối phẩm Minh Triết <span class="han">明哲品</span>, đối ứng gần với Dhp 87-88-89. Chữ dùng không khớp từng chữ với Pāḷi (câu Hán nhấn "đoạn ngũ ấm", "ức chế tình dục", "lậu tận độ thế"), nhưng cùng một mạch: buông pháp trói buộc, chế ngự dục, dứt lậu hoặc mà vượt đời.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 87–88: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcasataāgantukabhikkhuvatthu<br/>Kaṇhaṁ dhammaṁ vippahāya,<br/>Sukkaṁ bhāvetha paṇḍito;<br/>Okā anokamāgamma,<br/>Viveke yattha dūramaṁ.</p>
+<p class="pali">Tatrābhiratimiccheyya,<br/>hitvā kāme akiñcano;<br/>Pariyodapeyya attānaṁ,<br/>cittaklesehi paṇḍito.</p>
+<p class="viet">Kẻ trí bỏ pháp đen,<br/>Tu tập theo pháp trắng.<br/>Bỏ nhà, sống không nhà,<br/>Sống viễn ly khổ lạc.<br/><br/>Hãy cầu vui Niết-Bàn,<br/>Bỏ dục, không sở hữu,<br/>Kẻ trí tự rửa sạch,<br/>Cấu uế từ nội tâm.<br/><br/>Những ai với chánh tâm,<br/>Khéo tu tập giác chi,<br/>Từ bỏ mọi ái nhiễm,<br/>Hoan hỷ không chấp thủ,<br/>Không lậu hoặc, sáng chói,<br/>Sống tịch tịnh ở đời.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp87/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ba bài kệ xếp liền nhau như ba bước của một con đường. Kệ 87 nói việc **chọn hướng**: bỏ <span class="pali">kaṇha dhamma</span> — "pháp đen", tức các pháp bất thiện dẫn xuống — và tu <span class="pali">sukka dhamma</span> — "pháp trắng", các pháp thiện đưa lên. Hình ảnh đắt nhất nằm ở vế sau: <span class="pali">okā anokamāgamma</span> — "từ nhà (<span class="pali">oka</span>) đi đến chỗ không nhà (<span class="pali">anoka</span>)". Đó vừa là chuyện xuất gia rời mái nhà thật, vừa là nghĩa sâu: rời bỏ "ngôi nhà" của tham ái, nơi tâm quen trú ẩn, để bước vào <span class="pali">viveka</span> — sự viễn ly, tịch tịnh, một chỗ "khó tìm vui" với người còn đắm dục.

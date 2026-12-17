@@ -48,6 +48,19 @@ Các Tỳ-kheo bàn tán về lòng tôn kính lớn lao ấy. Đức Phật d�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến thánh nhân khoái, đắc y phụ khoái, đắc ly ngu nhân, vi thiện độc khoái. — Y hiền cư khoái, như thân thân hội, cận nhân trí giả, đa văn cao viễn.</em><br/>
 <strong>Nghĩa từ:</strong> 見聖人 <em>kiến thánh nhân</em> = được thấy bậc thánh · 快 <em>khoái</em> = vui, an lạc · 依附 <em>y phụ</em> = nương gần · 離愚人 <em>ly ngu nhân</em> = xa người ngu · 依賢居 <em>y hiền cư</em> = sống nương bậc hiền · 親親會 <em>thân thân hội</em> = như họp mặt bà con ruột thịt · 仁智者 <em>nhân trí giả</em> = người nhân hậu, có trí · 多聞 <em>đa văn</em> = nghe nhiều, học rộng.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 206–208: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sakkavatthu<br/>Sāhu dassanamariyānaṁ,<br/>sannivāso sadā sukho;<br/>Adassanena bālānaṁ,<br/>niccameva sukhī siyā.</p>
+<p class="pali">Bālasaṅgatacārī hi,<br/>dīghamaddhāna socati;<br/>Dukkho bālehi saṁvāso,<br/>amitteneva sabbadā;<br/>Dhīro ca sukhasaṁvāso,<br/>ñātīnaṁva samāgamo.</p>
+<p class="pali">Tasmā hi—<br/>Dhīrañca paññañca bahussutañca,<br/>Dhorayhasīlaṁ vatavantamariyaṁ;<br/>Taṁ tādisaṁ sappurisaṁ sumedhaṁ,<br/>Bhajetha nakkhattapathaṁva candimā.<br/>Sukhavaggo pannarasamo.</p>
+<p class="viet">Lành thay, thấy thánh nhân,<br/>Sống chung thường hưởng lạc.<br/>Không thấy những người ngu,<br/>Thường thường được an lạc.<br/><br/>Sống chung với người ngu,<br/>Lâu dài bị lo buồn.<br/>Khổ thay gần người ngu,<br/>Như thường sống kẻ thù.<br/>Vui thay, gần người trí,<br/>Như chung sống bà con.<br/><br/>Do vậy:<br/>Bậc hiền sĩ, trí tuệ<br/>Bậc nghe nhiều, trì giới,<br/>Bậc tự chế, Thánh nhân;<br/>Hãy gần gũi, thân cận<br/>Thiện nhân, trí giả ấy,<br/>Như trăng theo đường sao.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp206/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Ba bài kệ đi theo một lập luận chặt. Kệ 206 nói về cái thấy: chỉ cần được thấy (<span class="pali">dassana</span>) bậc thánh đã là điều lành, sống chung (<span class="pali">sannivāsa</span>) thì luôn an lạc; ngược lại, khỏi phải thấy kẻ ngu (<span class="pali">bāla</span>) đã là một niềm vui. Kệ 207 nói về hệ quả lâu dài: đi chung đường với kẻ ngu thì sầu khổ dài lâu, như ở chung với kẻ thù; ở cạnh người trí (<span class="pali">dhīra</span>) thì như gặp lại bà con.

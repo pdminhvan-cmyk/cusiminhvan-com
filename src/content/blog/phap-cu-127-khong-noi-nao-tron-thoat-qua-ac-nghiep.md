@@ -51,6 +51,17 @@ Nghe xong, một vị thưa: vậy thì khi đã tạo ác nghiệp, dù bay lê
 
 <p class="kinh-note">Bản Hán 法句經 đặt câu này ngay cạnh câu kế (Dhp 128) gần như sinh đôi — chỉ khác vế cuối: câu 127 nói về <span class="han">宿惡殃</span> (tai ương của ác nghiệp cũ), câu 128 nói về <span class="han">老死</span> (già và chết). Ý vế đầu trùng khít câu Pāḷi: giữa trời, giữa biển, trong khe núi — không đâu là nơi trú để tránh quả.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 127: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tayojanavatthu<br/>Na antalikkhe na samuddamajjhe,<br/>Na pabbatānaṁ vivaraṁ pavissa;<br/>Na vijjatī so jagatippadeso,<br/>Yatthaṭṭhito mucceyya pāpakammā.</p>
+<p class="viet">Không trên trời, giữa biển,<br/>Không lánh vào động núi,<br/>Không chỗ nào trên đời,<br/>Trốn được quả ác nghiệp.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp127/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp ra ba nơi ẩn náu mà con người thường tưởng tượng là an toàn: khoảng không trên cao (<span class="pali">antalikkha</span>), lòng biển sâu (<span class="pali">samuddamajjha</span>), và khe hở trong núi đá (<span class="pali">pabbatānaṁ vivaraṁ</span>). Rồi phủ định cả ba bằng một câu dứt khoát: <span class="pali">na vijjati so jagatippadeso</span> — "không tồn tại một chỗ nào trên mặt đất" mà đứng ở đó người ta thoát được <span class="pali">pāpakammā</span>, quả của nghiệp ác đã làm.

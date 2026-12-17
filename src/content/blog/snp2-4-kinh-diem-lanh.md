@@ -62,6 +62,65 @@ Kinh có đoạn văn xuôi mở đầu ở Sāvatthi, Jetavana, rồi đến m�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#04" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.4/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.4 - Kinh Điềm Lành: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">4. MAṄGALASUTTAṂ</p>
+<p class="viet">4. KINH ĐIỀM LÀNH</p>
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Khi ấy, lúc đêm đã khuya, một vị Thiên nhân nọ với màu sắc vượt trội đã làm cho toàn bộ Jetavana rực sáng rồi đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi đứng ở một bên. Đứng ở một bên, vị Thiên nhân ấy đã bạch với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="pali">260. Bahū devā manussā ca maṅgalāni acintayuṃ,<br/>ākaṅkhamānā sotthānaṃ brūhi maṅgalamuttamaṃ.</p>
+<p class="viet">260. Nhiều chư Thiên và nhân loại, trong khi mong mỏi các điều hưng thịnh, đã suy nghĩ về các điềm lành, xin Ngài hãy nói về điềm lành tối thượng.</p>
+<p class="pali">261. Asevanā ca bālānaṃ paṇḍitānañca sevanā,<br/>pūjā ca pūjanīyānaṃ etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">261. Không thân cận những kẻ ác, thân cận các bậc sáng suốt, và cúng dường các bậc xứng đáng cúng dường, điều này là điềm lành tối thượng.</p>
+<p class="pali">262. Patirūpadesavāso ca pubbe ca katapuññatā,<br/>attasammāpaṇidhi ca etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">262. Cư ngụ ở địa phương thích hợp, tính cách đã làm việc phước thiện trong quá khứ, và quyết định đúng đắn cho bản thân, điều này là điềm lành tối thượng.</p>
+<p class="pali">263. Bāhusaccañca sippañca vinayo ca susikkhito,<br/>subhāsitā ca yā vācā etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">263. Kiến thức rộng và (giỏi) nghề thủ công, việc rèn luyện khéo được học tập, và lời nói được khéo nói, điều này là điềm lành tối thượng.</p>
+<p class="pali">264. Mātāpitū upaṭṭhānaṃ puttadārassa saṅgaho,<br/>anākulā ca kammantā etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">264. Phụng dưỡng mẹ và cha, cấp dưỡng các con và vợ, các nghề nghiệp không có xung đột (thuần là công việc), điều này là điềm lành tối thượng.</p>
+<p class="pali">265. Dānañca dhammacariyā ca ñātakānañca saṅgaho,<br/>anavajjāni kammāni etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">265. Bố thí và thực hành Giáo Pháp, trợ giúp các thân quyến, những việc làm không bị chê trách, điều này là điềm lành tối thượng.</p>
+<p class="pali">266. Ārati virati pāpā majjapānā ca saññamo,<br/>appamādo ca dhammesu etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">266. Sự kiêng cữ, xa lánh điều ác, tự chế ngự trong việc uống các chất say, và không xao lãng trong các (thiện) pháp, điều này là điềm lành tối thượng.</p>
+<p class="pali">267. Gāravo ca nivāto ca santuṭṭhi ca kataññutā,<br/>kālena dhammasavaṇaṃ etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">267. Sự cung kính, khiêm nhường, tự biết đủ, và biết ơn, sự lắng nghe Giáo Pháp vào đúng thời điểm, điều này là điềm lành tối thượng.</p>
+<p class="pali">268. Khantī ca sovacassatā samaṇānañca dassanaṃ,<br/>kālena dhammasākacchā etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">268. Sự nhẫn nại, trạng thái người dễ dạy, và việc yết kiến các bậc Sa-môn, sự bàn luận Giáo Pháp lúc hợp thời, điều này là điềm lành tối thượng.</p>
+<p class="pali">269. Tapo ca brahmacariyañca ariyasaccānadassanaṃ,<br/>nibbānasacchikiriyā ca etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">269. Sự khắc khổ, và thực hành Phạm hạnh, sự nhận thức các Chân Lý Cao Thượng, và việc chứng ngộ Niết Bàn, điều này là điềm lành tối thượng.</p>
+<p class="pali">270. Phuṭṭhassa lokadhammehi cittaṃ yassa na kampati,<br/>asokaṃ virajaṃ khemaṃ etaṃ maṅgalamuttamaṃ.</p>
+<p class="viet">270. Tâm không dao động khi tiếp xúc với các pháp thế gian, không sầu muộn, có sự xa lìa bợn nhơ, được an ổn, điều này là điềm lành tối thượng.</p>
+<p class="pali">271. Etādisāni katvāna sabbatthamaparājitā,<br/>sabbattha sotthiṃ gacchanti taṃ tesaṃ maṅgalamuttaman ti.</p>
+<p class="viet">271. (Những người) đã thực hành những điều như thế này thì không bị thất bại ở mọi nơi, đi đến mọi nơi một cách hưng thịnh; đối với họ (những) điều ấy là điềm lành tối thượng.</p>
+<p class="pali">Maṅgalasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Điềm Lành.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#04" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.4) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.4 Maṅgalasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:</p>
+<p class="pali">“Bahū devā manussā ca, maṅgalāni acintayuṁ; Ākaṅkhamānā sotthānaṁ, brūhi maṅgalamuttamaṁ”.</p>
+<p class="pali">“Asevanā ca bālānaṁ, paṇḍitānañca sevanā; Pūjā ca pūjaneyyānaṁ, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Patirūpadesavāso ca, pubbe ca katapuññatā; Attasammāpaṇidhi ca, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Bāhusaccañca sippañca, vinayo ca susikkhito; Subhāsitā ca yā vācā, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Mātāpitu upaṭṭhānaṁ, puttadārassa saṅgaho; Anākulā ca kammantā, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Dānañca dhammacariyā ca, ñātakānañca saṅgaho; Anavajjāni kammāni, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Āratī viratī pāpā, majjapānā ca saṁyamo; Appamādo ca dhammesu, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Gāravo ca nivāto ca, santuṭṭhi ca kataññutā; Kālena dhammassavanaṁ, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Khantī ca sovacassatā, samaṇānañca dassanaṁ; Kālena dhammasākacchā, etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Tapo ca brahmacariyañca, Ariyasaccāna dassanaṁ; Nibbānasacchikiriyā ca, Etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Phuṭṭhassa lokadhammehi, Cittaṁ yassa na kampati; Asokaṁ virajaṁ khemaṁ, Etaṁ maṅgalamuttamaṁ.</p>
+<p class="pali">Etādisāni katvāna, Sabbattha maparājitā; Sabbattha sotthiṁ gacchanti, Taṁ tesaṁ maṅgalamuttaman”ti. Maṅgalasuttaṁ catutthaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.4/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.4</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Câu hỏi (kệ 260).** "Nhiều chư Thiên và nhân loại, trong khi mong mỏi các điều hưng thịnh, đã suy nghĩ về các điềm lành".

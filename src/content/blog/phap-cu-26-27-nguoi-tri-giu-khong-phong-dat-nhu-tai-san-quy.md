@@ -50,6 +50,18 @@ Hàng vạn cư sĩ đệ tử Phật ở Xá-vệ chọn cách lui về. Họ n
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý hai kệ: câu trên đối ứng Dhp 26 (kẻ ngu tham loạn ưa tranh, bậc trí giữ gìn như của báu — <em>護斯為寶尊</em>), câu dưới đối ứng Dhp 27 (chớ tham, chớ đắm dục lạc, giữ tâm không phóng dật thì được đại an). Chữ nghĩa có khác bản Pāḷi đôi chỗ nhưng mạch ý là một.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 26–27: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bālanakkhattasaṅghuṭṭhavatthu<br/>Pamādamanuyuñjanti,<br/>bālā dummedhino janā;<br/>Appamādañca medhāvī,<br/>dhanaṁ seṭṭhaṁva rakkhati.</p>
+<p class="pali">Mā pamādamanuyuñjetha,<br/>mā kāmaratisanthavaṁ;<br/>Appamatto hi jhāyanto,<br/>pappoti vipulaṁ sukhaṁ.</p>
+<p class="viet">Chúng ngu si, thiếu trí,<br/>Chuyên sống đời phóng dật.<br/>Người trí, không phóng dật,<br/>Như giữ tài sản quý.<br/><br/>Chớ sống đời phóng dật,<br/>Chớ mê say dục lạc.<br/>Không phóng dật, thiền định,<br/>Đạt được an lạc lớn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp26/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đi thành một cặp, như hai mặt của cùng một lời dạy. Kệ 26 **mô tả**: kẻ ngu, thiếu trí (<span class="pali">bālā dummedhino</span>), thì đắm mình trong <span class="pali">pamāda</span> — sự phóng dật, buông lung, thất niệm; còn người có trí (<span class="pali">medhāvī</span>) thì gìn giữ <span class="pali">appamāda</span> — sự không-phóng-dật — "như giữ tài sản quý nhất" (<span class="pali">dhanaṁ seṭṭhaṁva rakkhati</span>). Kệ 27 **khuyên nhủ**: vậy thì *chớ* buông mình theo phóng dật, *chớ* mê đắm dục lạc (<span class="pali">kāmaratisanthava</span>); người không phóng dật mà an trú thiền định (<span class="pali">jhāyanto</span>) sẽ "đạt được an lạc lớn" (<span class="pali">vipulaṁ sukhaṁ</span>).

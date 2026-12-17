@@ -47,6 +47,17 @@ Các tỳ-kheo đi sau trông thấy thi thể, về bạch Phật với một t
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà diễn ý: tâm cứ toan tính, rong ruổi qua lại không đầu mối, ý niệm phần nhiều tà vạy, nên **tự mình chuốc lấy điều ác**. Trọng tâm trùng với câu Pāḷi <span class="pali">micchāpaṇihitaṁ cittaṁ, pāpiyo naṁ tato kare</span> — "tâm đặt sai hướng còn làm hại mình nặng hơn thế". SuttaCentral xếp câu Hán này là Verse 198.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 42: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Nandagopālakavatthu<br/>Diso disaṁ yaṁ taṁ kayirā,<br/>verī vā pana verinaṁ;<br/>Micchāpaṇihitaṁ cittaṁ,<br/>pāpiyo naṁ tato kare.</p>
+<p class="viet">Kẻ thù hại kẻ thù,<br/>Oan gia hại oan gia,<br/>Không bằng tâm hướng tà,<br/>Gây ác cho tự thân.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp42/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một phép so sánh để rồi lật ngược nó. Vế đầu nhắc tới hai thứ hại người mà ai cũng sợ: <span class="pali">diso</span> — kẻ thù, và <span class="pali">verī</span> — người ôm mối oán. Kẻ thù có thể hại kẻ thù, oan gia có thể hại oan gia; đó là cái hại hữu hình, đến từ bên ngoài, giới hạn trong một đời. Nhưng Đức Phật nói có một thứ còn hại hơn thế: <span class="pali">micchāpaṇihitaṁ cittaṁ</span> — cái **tâm đặt sai hướng, hướng về nẻo tà**. Nó "làm cho mình xấu hơn" (<span class="pali">pāpiyo naṁ tato kare</span>) cả những gì kẻ thù hung dữ nhất có thể làm.

@@ -45,6 +45,18 @@ Rồi Ngài kể chuyện tiền thân: thuở vua Brahmadatta trị vì Ba-la-n
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy ngục hữu câu diệp, tuệ nhân bất vị lao, ngu kiến thê tử tức, nhiễm trước ái thậm lao. / Tuệ thuyết ái vi ngục, thâm cố nan đắc xuất, thị cố đương đoạn khí, bất thị dục năng an.</em><br/>
 <strong>Nghĩa từ:</strong> 獄 <em>ngục</em> = nhà tù · 鉤鍱 <em>câu diệp</em> = móc sắt, xiềng xích · 牢 <em>lao</em> = bền chắc · 妻子 <em>thê tử</em> = vợ con · 染著 <em>nhiễm trước</em> = đắm nhiễm, dính mắc · 深固 <em>thâm cố</em> = sâu chắc · 斷棄 <em>đoạn khí</em> = cắt bỏ · 安 <em>an</em> = an ổn</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 345–346: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bandhanāgāravatthu<br/>Na taṁ daḷhaṁ bandhanamāhu dhīrā,<br/>Yadāyasaṁ dārujapabbajañca;<br/>Sārattarattā maṇikuṇḍalesu,<br/>Puttesu dāresu ca yā apekkhā.</p>
+<p class="pali">Etaṁ daḷhaṁ bandhanamāhu dhīrā,<br/>Ohārinaṁ sithilaṁ duppamuñcaṁ;<br/>Etampi chetvāna paribbajanti,<br/>Anapekkhino kāmasukhaṁ pahāya.</p>
+<p class="viet">Sắt, cây, gai trói buộc<br/>Người trí xem chưa bền.<br/>Tham châu báu, trang sức<br/>Tham vọng vợ và con.<br/><br/>Người có trí nói rằng:<br/>Trói buộc này thật bền.<br/>Trì kéo xuống, lún xuống,<br/>Nhưng thật sự khó thoát.<br/>Người trí cắt trừ nó,<br/>Bỏ dục lạc, không màng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp345/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài đầu so sánh: sợi dây làm bằng sắt, gỗ hay cỏ gai (<span class="pali">yadāyasaṁ dārujapabbajañca</span>), người trí không gọi là trói chặt. Trói chặt thật là sự say đắm ngọc ngà, đồ trang sức, sự mong mỏi vợ con (<span class="pali">puttesu dāresu ca yā apekkhā</span>).

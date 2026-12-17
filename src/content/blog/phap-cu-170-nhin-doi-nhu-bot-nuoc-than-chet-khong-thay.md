@@ -48,6 +48,17 @@ Về tới sân tịnh xá thì trời đổ mưa. Các thầy đứng lại, nh
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý bằng hình ảnh song song: muôn vật như <em>bọt nước</em>, tâm ý như <em>quáng nắng</em> (野馬), sống ở đời thì như trò <em>huyễn hóa</em> — vậy cớ gì mà đắm vui? Hai ẩn dụ bọt nước và quáng nắng trùng khớp với <span class="pali">pubbuḷaka</span> và <span class="pali">marīcikā</span> trong câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 170: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pañcasatavipassakabhikkhuvatthu<br/>Yathā pubbuḷakaṁ passe,<br/>yathā passe marīcikaṁ;<br/>Evaṁ lokaṁ avekkhantaṁ,<br/>maccurājā na passati.</p>
+<p class="viet">Hãy nhìn như bọt nước,<br/>Hãy nhìn như cảnh huyễn!<br/>Quán nhìn đời như vậy,<br/>Thần chết không bắt gặp.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp170/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt ra một cách nhìn (<span class="pali">avekkhantaṁ</span> — người đang quán sát, đang nhìn kỹ) chứ không phải một lời than. Hai hình ảnh được chọn rất chính xác. **Bọt nước** (<span class="pali">pubbuḷaka</span>) là cái có thật trong khoảnh khắc: nó tròn, nó lóng lánh, nhưng chỉ cần một nhịp là vỡ — đó là vô thường thấy được bằng mắt. **Quáng nắng** (<span class="pali">marīcikā</span>) đi xa hơn: từ đằng xa trông như vũng nước, chạy tới thì chẳng có gì — đó là cái tưởng có mà vốn rỗng, tức vô ngã. Nhìn cuộc đời (<span class="pali">loka</span>) theo hai lớp ấy là nhìn thẳng vào bản chất sinh diệt và không lõi của nó.

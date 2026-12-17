@@ -45,6 +45,17 @@ Về đến nơi, Đức Phật hoan hỷ thăm hỏi các vị đã chứng qu�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khởi thời đương tức khởi, mạc như ngu phúc uyên, dữ đọa vô chiêm tụ, kế bãi bất tiến đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 起時 <em>khởi thời</em> = lúc cần đứng dậy · 即起 <em>tức khởi</em> = đứng dậy ngay · 愚 <em>ngu</em> = kẻ ngu · 覆淵 <em>phúc uyên</em> = rơi chìm vực sâu · 墮 <em>đọa</em> = sa đọa, buông trôi · 計罷 <em>kế bãi</em> = tính chuyện bỏ dở · 不進道 <em>bất tiến đạo</em> = không tiến trên đạo</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 280: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Padhānakammikatissattheravatthu<br/>Uṭṭhānakālamhi anuṭṭhahāno,<br/>Yuvā balī ālasiyaṁ upeto;<br/>Saṁsannasaṅkappamano kusīto,<br/>Paññāya maggaṁ alaso na vindati.</p>
+<p class="viet">Khi cần, không nỗ lực,<br/>Tuy trẻ mạnh, nhưng lười<br/>Chí nhu nhược, biếng nhác.<br/>Với trí tuệ thụ động,<br/>Sao tìm được chánh đạo?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp280/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu mở đầu trong Pāḷi là <span class="pali">uṭṭhānakālamhi anuṭṭhahāno</span> - đến lúc cần đứng dậy mà không đứng dậy. Bài kệ không chê người yếu sức: nó nói về người <span class="pali">yuvā balī</span>, trẻ và khỏe, mà vẫn <span class="pali">ālasiyaṁ upeto</span> - rơi vào lười biếng.

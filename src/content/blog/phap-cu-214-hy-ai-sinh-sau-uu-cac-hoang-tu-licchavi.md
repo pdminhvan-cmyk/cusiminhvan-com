@@ -44,6 +44,17 @@ Thọ trai xong trở về, Đức Phật và chư Tăng bắt gặp cảnh ấy
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>(đang bổ sung - Phẩm Hảo Hỷ 好喜品 của T 210 chỉ có ba bài cùng khuôn (愛喜 / 好樂 / 貪欲) cho năm bài Pāli 212-216, nên chưa xác định chắc câu Hán tương ứng Dhp 214; tạm để trống, không suy đoán.)</em><br/>
 <strong>Nghĩa từ (thuật ngữ Hán-Việt dùng trong bản dịch):</strong> 喜愛 <em>hỷ ái</em> = ưa thích, khoái lạc · 憂 <em>ưu</em> = sầu lo · 畏 <em>úy</em> = sợ hãi · 解脫 <em>giải thoát</em> = thoát ra khỏi</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 214: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Licchavīvatthu<br/>Ratiyā jāyatī soko,<br/>ratiyā jāyatī bhayaṁ;<br/>Ratiyā vippamuttassa,<br/>natthi soko kuto bhayaṁ.</p>
+<p class="viet">Hỷ ái sinh sầu ưu,<br/>Hỷ ái sinh sợ hãi.<br/>Ai giải thoát hỷ ái,<br/>Không sầu, đâu sợ hãi?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp214/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Từ khóa ở đây là <span class="pali">rati</span> - sự thích thú, khoái lạc, cái vui của ham muốn. Bản dịch Hòa thượng Thích Minh Châu gọi là "hỷ ái".

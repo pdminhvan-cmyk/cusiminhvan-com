@@ -47,6 +47,17 @@ Gánh nặng của ngần ấy việc ác cuối cùng quật ngã chính ông. 
 
 <p class="kinh-note">Bản Hán 法句經 diễn chữ Pāḷi <span class="pali">tappati</span> (bị thiêu đốt, nung nấu) bằng cặp chữ <span class="han">悔</span> (hối hận) và <span class="han">熱惱</span> (nhiệt não — sự dày vò nóng bỏng): "Nay hối, sau cũng hối; làm ác thì cả hai đời đều hối; kẻ ấy tự chuốc tai ương, chịu quả tội mà nung nấu khôn nguôi." Ý trùng khít câu Pāḷi — SuttaCentral xếp câu Hán này là Verse 165.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 17: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Devadattavatthu<br/>Idha tappati pecca tappati,<br/>Pāpakārī ubhayattha tappati;<br/>“Pāpaṁ me katan”ti tappati,<br/>Bhiyyo tappati duggatiṁ gato.</p>
+<p class="viet">Nay than, đời sau than,<br/>Kẻ ác, hai đời than,<br/>Nó than: “Ta làm ác”,<br/>Đọa cõi dữ, than hơn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp17/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Trọng tâm của kệ nằm ở một động từ: <span class="pali">tappati</span> — *bị nung nấu, bị thiêu đốt*. Đây không phải nỗi buồn thoáng qua như chữ <span class="pali">socati</span> (sầu) ở kệ 15, mà là sự dày vò âm ỉ bên trong, thứ lửa tự cháy trong tâm kẻ biết rõ việc ác mình đã làm. Đức Phật nói nó đốt ở **hai nơi** (<span class="pali">ubhayattha</span>): *idha* — ngay đời này, và *pecca* — ở đời sau. Làm ác không phải gieo một hạt giống nằm yên chờ quả; nó bắt đầu cháy ngay từ lúc gieo.

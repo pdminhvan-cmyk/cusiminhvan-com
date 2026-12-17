@@ -49,6 +49,17 @@ Trưởng lão hỏi một câu rất gọn: *"Ông tự ý giết người, hay
 
 <p class="kinh-note">Bản Hán 法句經 dịch sát ý: <em>"Dầu tụng ngàn lời mà câu nghĩa không chính đáng, chẳng bằng một lời cốt yếu, nghe xong dứt được [loạn] ý."</em> Chữ <span class="han">滅意</span> (dứt ý) ứng với <span class="pali">upasammati</span> (lắng dịu, an tịnh) của Pāḷi — SuttaCentral xếp câu Hán này là Verse 266.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 100: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sahassamapi ce vācā,<br/>anatthapadasaṁhitā;<br/>Ekaṁ atthapadaṁ seyyo,<br/>yaṁ sutvā upasammati.</p>
+<p class="viet">Dầu nói ngàn ngàn lời,<br/>Nhưng không gì lợi ích,<br/>Tốt hơn một câu nghĩa,<br/>Nghe xong, được tịnh lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp100/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai thứ tưởng như không so được: **số lượng** lời và **chất lượng** lời. Một bên là ngàn lời (<span class="pali">sahassaṁ vācā</span>) nhưng "không chứa câu lợi ích" (<span class="pali">anatthapadasaṁhitā</span>); một bên chỉ một câu "có nghĩa, có lợi" (<span class="pali">atthapadaṁ</span>). Thước đo nằm ở vế cuối: <span class="pali">yaṁ sutvā upasammati</span> — *nghe xong thì lắng dịu*. Lời đáng giá không phải lời hay, lời nhiều, mà là lời khiến người nghe bớt một phần phiền não.

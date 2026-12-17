@@ -47,6 +47,17 @@ Rồi bước chân lang thang ấy đến [Xá-vệ](/tra-cuu/savatthi/). Nàng
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý hơi khác chữ nhưng cùng một mạch với Pāḷi: thay vì "trăm câu kệ vô nghĩa", bản Hán nhấn vào chỗ <em>tụng nhiều mà không hiểu thì vô ích; hiểu thấu một câu pháp rồi đem ra hành mới đắc đạo</em>. Chữ 法句 (<em>pháp cú</em>) chính là cách dịch của <span class="pali">dhammapadaṁ</span> trong câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 102: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kuṇḍalakesitherīvatthu<br/>Yo ca gāthā sataṁ bhāse,<br/>anatthapadasaṁhitā;<br/>Ekaṁ dhammapadaṁ seyyo,<br/>yaṁ sutvā upasammati.</p>
+<p class="viet">Dầu nói trăm câu kệ<br/>Nhưng không gì lợi ích,<br/>Tốt hơn một câu pháp,<br/>Nghe xong, được tịnh lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp102/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai thứ tưởng như không so được: một bên là **số lượng** — trăm câu kệ (<span class="pali">gāthā sataṁ</span>) nhưng "rỗng chữ, vô nghĩa" (<span class="pali">anatthapadasaṁhitā</span>); một bên là **phẩm chất** — chỉ một "câu pháp" (<span class="pali">dhammapadaṁ</span>). Tiêu chuẩn để phân định không nằm ở chỗ nghe hay hay dở, mà ở kết quả: câu nào "nghe xong thì lắng dịu" (<span class="pali">yaṁ sutvā upasammati</span>) mới là câu đáng giá. Chữ <span class="pali">upasammati</span> — an tịnh, nguôi lặng — là thước đo thật của một lời dạy.

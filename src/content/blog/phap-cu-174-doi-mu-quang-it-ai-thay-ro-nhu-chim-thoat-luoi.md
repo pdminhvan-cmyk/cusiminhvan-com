@@ -51,6 +51,17 @@ Cô ôm giỏ tơ trở về nhà. Người cha đang ngồi ngủ gục bên kh
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà khai triển ý kệ Pāḷi thành bốn vế: hai vế đầu ứng với <em>"đời mù quáng, ít kẻ thấy rõ"</em>, hai vế sau mượn hình ảnh <em>đàn nhạn tránh lưới bay cao</em> (ứng với "chim thoát khỏi lưới") và người sáng trí dẫn dắt người đời vượt thoát. Ý cốt lõi vẫn là một với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 174: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pesakāradhītāvatthu<br/>Andhabhūto ayaṁ loko,<br/>tanukettha vipassati;<br/>Sakuṇo jālamuttova,<br/>appo saggāya gacchati.</p>
+<p class="viet">Đời này thật mù quáng,<br/>Ít kẻ thấy rõ ràng.<br/>Như chim thoát khỏi lưới,<br/>Rất ít đi thiên giới.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp174/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Vế đầu, <span class="pali">andhabhūto ayaṁ loko</span> — "thế gian này đã thành mù" — không nói về đôi mắt thịt. Người đời vẫn nhìn, vẫn tính toán giỏi giang; cái họ không thấy là vô thường, khổ, vô ngã đang vận hành ngay trong từng hơi thở. <span class="pali">Tanukettha vipassati</span>: *ít* ("tanuka") người ở đây thấy rõ ("vipassati" — cũng là gốc của chữ *minh sát*, vipassanā). Cái thấy mà bài kệ nói tới chính là cái thấy cô gái đã luyện ba năm: nhìn thẳng vào sự chết cho đến khi nó thôi là nỗi sợ và trở thành một sự thật bình thản.

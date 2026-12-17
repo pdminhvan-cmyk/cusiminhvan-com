@@ -54,6 +54,38 @@ Câu hỏi thứ mười hai của các học trò Bà-la-môn Bāvarī (xem [Sn
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.13 - Kinh Bhadrāvudha: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">12. BHADRĀVUDHASUTTAṂ</p>
+<p class="viet">12. KINH BHADRĀVUDHA</p>
+<p class="pali">1106. Okaṃ jahaṃ taṇhacchidaṃ anejaṃ (iccāyasmā bhadrāvudho)<br/>nandiṃ jahaṃ oghatiṇṇaṃ vimuttaṃ,<br/>kappaṃ jahaṃ abhiyāce sumedhaṃ<br/>sutvāna nāgassa apanamissanti ito.</p>
+<p class="viet">1106. (Tôn giả Bhadrāvudha nói:) Tôi khẩn cầu bậc khôn ngoan, bậc từ bỏ chỗ trú ngụ, bậc cắt đứt tham ái, bậc không còn dục vọng, bậc từ bỏ thú vui, bậc đã vượt qua dòng lũ, bậc đã được giải thoát, bậc từ bỏ sự sắp đặt (do tham ái và tà kiến). Sau khi lắng nghe (lời nói) của bậc Long Tượng, từ đây họ sẽ ra đi.</p>
+<p class="pali">1107. Nānā janā janapadehi saṅgatā<br/>tava vīra vākyaṃ abhikaṅkhamānā,<br/>tesaṃ tuvaṃ sādhu viyākarohi<br/>tathā hi te vidito esa dhammo.</p>
+<p class="viet">1107. Thưa bậc anh hùng, vô số người từ các xứ sở đã tụ hội lại, mong muốn lời nói của ngài. Xin ngài hãy khéo léo giải thích cho họ, bởi vì pháp này đã được ngài biết đúng theo bản thể.</p>
+<p class="pali">1108. Ādānataṇhaṃ vinayetha sabbaṃ (bhadrāvudhāti bhagavā)<br/>uddhaṃ adho tiriyañcāpi majjhe,<br/>yaṃ yaṃ hi lokasmiṃ upādiyanti<br/>teneva māro anveti jantuṃ.</p>
+<p class="viet">1108. (Đức Thế Tôn nói: Này Bhadrāvudha,) nên xua đi sự nắm giữ và tham ái, ở bên trên, bên dưới, luôn cả chiều ngang và khoảng giữa. Bởi vì, mỗi một điều gì họ chấp thủ ở thế gian, do chính điều ấy Ma Vương theo đuổi loài người.</p>
+<p class="pali">1109. Tasmā pajānaṃ na upādiyetha<br/>bhikkhu sato kiñcanaṃ sabbaloke,<br/>ādānasatte iti pekkhamāno<br/>pajaṃ imaṃ maccudheyye visattanti.</p>
+<p class="viet">1109. Vì thế, trong khi nhận biết rằng: Họ bị dính mắc ở sự nắm giữ, trong khi xem xét nhân loại này bị vướng mắc ở lãnh địa của Thần Chết, vị tỳ khưu, có niệm, không nên chấp thủ bất cứ điều gì ở khắp thế gian.</p>
+<p class="pali">Bhadrāvudhasuttaṃ dvādasamaṃ.</p>
+<p class="viet">Kinh Bhadrāvudha là thứ mười hai.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#12" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.13) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.13 Bhadrāvudhamāṇavapucchā</p>
+<p class="pali">“Okañjahaṁ taṇhacchidaṁ anejaṁ, (iccāyasmā bhadrāvudho) Nandiñjahaṁ oghatiṇṇaṁ vimuttaṁ; Kappañjahaṁ abhiyāce sumedhaṁ, Sutvāna nāgassa apanamissanti ito.</p>
+<p class="pali">Nānājanā janapadehi saṅgatā, Tava vīra vākyaṁ abhikaṅkhamānā; Tesaṁ tuvaṁ sādhu viyākarohi, Tathā hi te vidito esa dhammo”.</p>
+<p class="pali">“Ādānataṇhaṁ vinayetha sabbaṁ, (bhadrāvudhāti bhagavā Uddhaṁ adho tiriyañcāpi majjhe; Yaṁ yañhi lokasmimupādiyanti, Teneva māro anveti jantuṁ.</p>
+<p class="pali">Tasmā pajānaṁ na upādiyetha, Bhikkhu sato kiñcanaṁ sabbaloke; Ādānasatte iti pekkhamāno, Pajaṁ imaṁ maccudheyye visattan”ti. Bhadrāvudhamāṇavapucchā dvādasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.13/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.13</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời thỉnh (1106-1107).** "Thưa bậc anh hùng, vô số người từ các xứ sở đã tụ hội lại, mong muốn lời nói của ngài."

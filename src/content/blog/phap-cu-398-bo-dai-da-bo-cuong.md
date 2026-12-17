@@ -39,6 +39,17 @@ Các Tỳ-kheo ra sông tắm thấy cảnh ấy, về bạch Đức Phật. Ng�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 398: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dvebrāhmaṇavatthu<br/>Chetvā naddhiṁ varattañca,<br/>sandānaṁ sahanukkamaṁ;<br/>Ukkhittapalighaṁ buddhaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Bỏ đai da, bỏ cương<br/>Bỏ dây, đồ sở thuộc,<br/>Bỏ then chốt, sáng suốt,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp398/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ lấy ngay bộ đồ thắng của cỗ xe bò làm ví dụ: đai da (<span class="pali">naddhi</span>), dây cương (<span class="pali">varatta</span>), dây buộc cùng các thứ kèm theo (<span class="pali">sandānaṁ sahanukkamaṁ</span>). Theo truyền thống chú giải, đó là hình ảnh của sân, ái, các tà kiến và tùy miên. Then chốt được nhấc lên (<span class="pali">ukkhittapalighaṁ</span>) là vô minh đã được gỡ bỏ, và người ấy là bậc giác ngộ (<span class="pali">buddhaṁ</span>).

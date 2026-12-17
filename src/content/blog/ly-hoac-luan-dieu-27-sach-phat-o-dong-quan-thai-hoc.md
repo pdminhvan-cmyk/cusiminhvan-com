@@ -40,6 +40,19 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Huống chí đạo chi đãng đãng. Thướng thánh chi sở hành hồ. Yểu hề như thiên. Uyên hề như hải. Bất cáp khuy tường chi sĩ số nhận chi phu. Cố kỳ nghi dã. Bỉ kiến kỳ môn ngã đổ kỳ thất. Bỉ thái kỳ hoa ngã thủ kỳ thực. Bỉ cầu kỳ bị ngã thủ kỳ nhất. Tử tốc cải lộ ngô thỉnh lý chi. Hoạ phúc chi nguyên. Vị tri hà nhược hĩ.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5c11-c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
+## Toàn văn điều 27
+
+<div class="kinh"><div class="kinh-head">Điều 27 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。吾昔在京師。入東觀遊太學。視俊士之所規。聽儒林之所論。未聞修佛道以為貴。自損容以為上也。吾子曷為耽之哉。夫行迷則改路。術窮則反故。可不思與。牟子曰。夫長於變者不可示以詐通於道者不可驚以怪。審於辭者不可惑以言。達於義者不可動以利也。老子曰。名者身之害。利者行之穢。又曰。設詐立權。虛無自貴。修閨門之禮術時俗之際會。赴趣間隙務合當世。此下士之所行。中士之所廢也。況至道之蕩蕩。上聖之所行乎。杳兮如天。淵兮如海。不合闚牆之士數仞之夫。固其宜也。彼見其門我覩其室。彼採其華我取其實。彼求其備我守其一。子速改路吾請履之。禍福之源。未知何若矣。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5c11-c24 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 27 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Tôi xưa ở kinh sư, vào Đông Quán chơi Thái Học, xem điều các bậc tuấn sĩ quy định, nghe điều chốn nho lâm luận bàn. Chưa từng nghe việc tu Phật đạo là quý, tự hủy hoại dung mạo là cao thượng. Ông cớ sao lại say mê thế? Phải chăng đi lầm đường thì đổi lối, học thuật cùng thì quay về cội cũ, há không thể nghĩ lại sao?”</p>
+<p class="viet">Mâu Tử đáp: “Kẻ giỏi biến hóa không thể cho xem sự dối trá, người thông suốt đạo không thể làm kinh hãi bằng sự quái dị, kẻ xét kỹ lời không thể làm mê hoặc bằng ngôn từ, người đạt thấu nghĩa không thể làm lay động bằng lợi lộc vậy. Lão Tử nói: ‘Danh là cái hại của thân, lợi là cái uế của hạnh’. Lại nói: ‘Bày dối trá lập quyền biến, hư vô tự làm quý’. Tu sửa lễ thuật chốn khuê môn, giao tế theo thời tục; tìm đến chỗ xu hướng, nắm lấy thời cơ, cốt để hợp với đương thế; đó là việc làm của kẻ hạ sĩ, là điều bậc trung sĩ vứt bỏ vậy. Huống chi đại đạo thênh thang, là việc hành trì của bậc thượng thánh sao? Sâu thẳm như trời, thăm thẳm như biển, không hợp với kẻ ghé mắt nhìn tường, hạng người tầm thường, vốn là lẽ đương nhiên vậy. Họ nhìn thấy cửa, tôi thấy nhà; họ hái hoa của nó, tôi lấy quả của nó; họ cầu cái đầy đủ, tôi giữ cái duy nhất. Ông hãy mau đổi đường, còn tôi xin bước tiếp. Nguồn gốc của họa phúc, chưa biết thế nào đâu!”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi từng ở kinh sư, vào Đông Quán, Thái Học mà không thấy học sĩ chuộng đạo Phật. Mâu Tử đáp người giỏi biến hóa không thể chỉ cho kẻ không hiểu thấy; số đông không chuộng không có nghĩa là điều ấy sai.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

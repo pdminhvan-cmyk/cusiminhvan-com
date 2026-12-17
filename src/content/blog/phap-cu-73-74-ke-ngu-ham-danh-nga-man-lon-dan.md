@@ -47,6 +47,18 @@ Tiếng lành về đức hạnh của Citta vang xa đến mức hai vị Đạ
 
 <p class="kinh-note">Bản Hán 法句經 xếp phẩm Ngu Ám theo trật tự riêng và cô đọng hơn: câu <span class="han">多取供異姓</span> ("lấy nhiều để cầu cúng dường từ nhà người") ứng với vế <span class="pali">pūjā parakulesu</span> của kệ 73; câu <span class="han">但令欲慢增</span> ("chỉ khiến dục và mạn tăng") ứng đúng với <span class="pali">icchā māno ca vaḍḍhati</span> của kệ 74. Ý hai bản là một.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 73–74: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cittagahapativatthu<br/>Asantaṁ bhāvanamiccheyya,<br/>Purekkhārañca bhikkhusu;<br/>Āvāsesu ca issariyaṁ,<br/>Pūjaṁ parakulesu ca.</p>
+<p class="pali">Mameva kata maññantu,<br/>gihī pabbajitā ubho;<br/>Mamevātivasā assu,<br/>kiccākiccesu kismici;<br/>Iti bālassa saṅkappo,<br/>icchā māno ca vaḍḍhati.</p>
+<p class="viet">Ưa danh không tương xứng,<br/>Muốn ngồi trước tỷ-kheo,<br/>Ưa quyền tại tịnh xá,<br/>Muốn mọi người lễ kính.<br/><br/>"Mong cả hai tăng tục,<br/>Nghĩ rằng (chính ta làm),<br/>Trong mọi việc lớn nhỏ,<br/>Phải theo mệnh lệnh ta".<br/>Người ngu nghĩ như vậy,<br/>Dục và mạn tăng trưởng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp73/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 73 liệt kê bốn thứ mà kẻ ngu thèm khát, và điều đáng chú ý là không thứ nào trong đó là tội lỗi lộ liễu — chúng đều khoác áo "chính đáng" của đời tu. Muốn có được tiếng tốt mình *chưa* xứng đáng (<span class="pali">asantaṁ bhāvanaṁ</span> — đức hạnh không có thật); muốn được xếp ngồi trước các tỳ-kheo khác (<span class="pali">purekkhāra</span>); muốn nắm quyền quản trị trong trú xứ (<span class="pali">issariya</span>); muốn được các gia đình thí chủ cung kính cúng dường. Bốn tham muốn ấy chính là chân dung Sudhamma trước khi ông kịp nhận ra: ông đã quen xem ngôi tịnh xá của Citta như *vương quốc nhỏ* của mình.

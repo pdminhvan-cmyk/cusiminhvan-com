@@ -46,6 +46,17 @@ Hôm sau họ thỉnh thầy thuyết pháp. Thầy ngồi lên ghế, phe phẩ
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất tụng vi ngôn cấu, bất cần vi gia cấu, bất nghiêm vi sắc cấu, phóng dật vi sự cấu.</em><br/>
 <strong>Nghĩa từ:</strong> 不誦 <em>bất tụng</em> = không tụng đọc · 言垢 <em>ngôn cấu</em> = vết nhơ của lời (kinh) · 不勤 <em>bất cần</em> = không siêng năng · 家垢 <em>gia cấu</em> = vết nhơ của nhà · 不嚴 <em>bất nghiêm</em> = không chăm chút · 色垢 <em>sắc cấu</em> = vết nhơ của dung sắc · 放逸 <em>phóng dật</em> = buông lung</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 241: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Lāḷudāyīvatthu<br/>Asajjhāyamalā mantā,<br/>anuṭṭhānamalā gharā;<br/>Malaṁ vaṇṇassa kosajjaṁ,<br/>pamādo rakkhato malaṁ.</p>
+<p class="viet">Không tụng làm nhớp kinh,<br/>Không đứng dậy, bẩn nhà,<br/>Biếng nhác làm nhơ sắc,<br/>Phóng dật uế người canh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp241/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp bốn cặp cạnh nhau, mỗi thứ có "vết nhơ" (<span class="pali">mala</span>) riêng. <span class="pali">Mantā</span> - lời kinh, bài học thuộc lòng - bị hoen ố khi không được <span class="pali">sajjhāya</span>, ôn tụng. Ngôi nhà (<span class="pali">gharā</span>) xuống cấp khi không ai <span class="pali">uṭṭhāna</span>, đứng dậy làm. Dung sắc phai vì <span class="pali">kosajja</span>, lười biếng. Người canh giữ hỏng việc vì <span class="pali">pamāda</span>, lơ đễnh.

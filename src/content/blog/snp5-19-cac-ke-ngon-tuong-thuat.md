@@ -69,6 +69,109 @@ Sau khi mười sáu học trò được giải đáp, Tôn giả Piṅgiya tr�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#17" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.19/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.19 - Các Kệ Ngôn Tường Thuật: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">17. PARĀYANĀNUGĪTIGĀTHĀ</p>
+<p class="viet">17. ĐI ĐẾN BỜ KIA - CÁC KỆ NGÔN TƯỜNG THUẬT</p>
+<p class="pali">1136. Pārāyanamanugāyissaṃ (iccāyasmā piṅgiyo)<br/>yathāddakkhi tathā akkhāsi,<br/>vimalo bhūrimedhaso,<br/>nikkāmo nibbano nāgo<br/>kissa hetu musā bhaṇe.</p>
+<p class="viet">1136. (Tôn giả Piṅgiya nói:) Tôi sẽ tường thuật lại Kinh Đi Đến Bờ Kia. Bậc vô nhiễm, có tuệ bao la, không còn dục vọng, đã ra khỏi rừng (tham ái), bậc long tượng đã thấy như thế nào, ngài đã nói ra như thế ấy. Nguyên nhân gì khiến ngài lại nói lời sai trái?</p>
+<p class="pali">1137. Pahīnamalamohassa mānamakkhappahāyino,<br/>handāhaṃ kittayissāmi giraṃ vaṇṇūpasaṃhitaṃ.</p>
+<p class="viet">1137. Giờ tôi sẽ thuật lại lời nói đức độ của bậc đã dứt bỏ vết nhơ và si mê, của bậc có sự dứt bỏ ngã mạn và sự thâm hiểm.</p>
+<p class="pali">1138. Tamonudo buddho samantacakkhu<br/>lokantagū sabbabhavātivatto,<br/>anāsavo sabbadukkhappahīno<br/>saccavhayo brahme upāsito me.</p>
+<p class="viet">1138. Thưa vị Bà-la-môn, đức Phật, bậc xua tan bóng tối, đấng Toàn Nhãn, đã đi đến tận cùng thế giới, vượt trội mọi hiện hữu, không còn lậu hoặc, đã dứt bỏ tất cả khổ, có tên gọi là Sự Thật, đã được hầu cận bởi tôi.</p>
+<p class="pali">1139. Dvijo yathā kubbanakaṃ pahāya<br/>bahupphalaṃ kānanaṃ āvaseyya,<br/>evaṃpahaṃ appadasse pahāya<br/>mahodadhiṃ haṃsarivajjhapatto.</p>
+<p class="viet">1139. Giống như con chim, sau khi lìa bỏ khu rừng cây nhỏ, có thể sống ở khu rừng có nhiều trái cây, cũng tương tự như thế, sau khi lìa bỏ người có tầm nhìn nhỏ nhoi, tôi ví như con chim thiên nga đã đạt đến biển lớn.</p>
+<p class="pali">1140. Ye me pubbe vyākaṃsu<br/>huraṃ gotamasāsanā<br/>iccāsi iti bhavissati,<br/>sabbantaṃ itihītihaṃ<br/>sabbantaṃ takkavaḍḍhanaṃ.</p>
+<p class="viet">1140. Những người nào trước đây đã giải thích cho tôi khác với lời dạy của Gotama (nói rằng): Đã là như vầy, sẽ là như vầy, mọi điều ấy đều do nghe nói lại theo truyền thống, mọi điều ấy đều là sự tăng trưởng suy tầm (về dục).</p>
+<p class="pali">1141. Eko tamanudāsīno jutimā so pabhaṃkaro,<br/>gotamo bhūripaññāṇo gotamo bhūrimedhaso.</p>
+<p class="viet">1141. Vị xua tan bóng tối, một mình, đang ngồi, sáng chói, bậc tạo ra ánh sáng ấy là vị Gotama có tuệ bao la, là vị Gotama có sự sáng suốt bao la.</p>
+<p class="pali">1142. Yo me dhammamadesesi sandiṭṭhikamakālikaṃ,<br/>taṇhakkhayamanītikaṃ yassa natthi upamā kvaci.</p>
+<p class="viet">1142. Vị ấy đã thuyết giảng cho tôi Giáo Pháp có thể thấy được bởi tự thân, không bị chi phối bởi thời gian, có sự đoạn diệt tham ái, không có rủi ro, điều tương đương với pháp (Niết Bàn) ấy là không có ở bất cứ đâu.</p>
+<p class="pali">1143. Kinnu tamhā vippavasasi muhuttamapi piṅgiya,<br/>gotamā bhūripaññāṇā gotamā bhūrimedhasā.</p>
+<p class="viet">1143. Này Piṅgiya, sao ngươi không thể sống, dầu chỉ trong chốc lát, xa lìai khỏi vị Gotama có tuệ bao la, khỏi vị Gotama có sự sáng suốt bao la?</p>
+<p class="pali">1144. Yo te dhammamadesesi sandhiṭṭhikamakālikaṃ,<br/>taṇhakkhayamanītikaṃ yassa natthi upamā kvaci.</p>
+<p class="viet">1144. Là vị đã thuyết giảng cho ngươi Giáo Pháp có thể thấy được bởi tự thân, không bị chi phối bởi thời gian, có sự đoạn diệt tham ái, không có rủi ro; điều tương đương với pháp (Niết Bàn) ấy là không có ở bất cứ đâu.</p>
+<p class="pali">1145. Nāhaṃ tamhā vippavasāmi muhuttampi brāhmaṇa,<br/>gotamā bhūripaññāṇā gotamā bhūrimedhasā.</p>
+<p class="viet">1145. Thưa vị Bà-la-môn, tôi không thể sống, dầu chỉ trong chốc lát, xa lìa khỏi vị Gotama có tuệ bao la, khỏi vị Gotama có sự sáng suốt bao la.</p>
+<p class="pali">1146. Yo me dhammamadesesi sandhiṭṭhikamakālikaṃ,<br/>taṇhakkhayanītikaṃ yassa natthi upamā kvaci.</p>
+<p class="viet">1146. Là vị đã thuyết giảng cho tôi Giáo Pháp có thể thấy được bởi tự thân, không bị chi phối bởi thời gian, có sự đoạn diệt tham ái, không có rủi ro; điều tương đương với pháp (Niết Bàn) ấy là không có ở bất cứ đâu.</p>
+<p class="pali">1147. Passāmi naṃ manasā cakkhunā ca<br/>rattiṃ divaṃ brāhmaṇa appamatto,<br/>namassamāno vivasemi rattiṃ<br/>teneva maññāmi avippavāsaṃ.</p>
+<p class="viet">1147. Thưa vị Bà-la-môn, tôi nhìn thấy Ngài ấy bằng tâm và bằng mắt, ban đêm và ban ngày không bị xao lãng. Trong khi kính lễ (đến Ngài), tôi sống qua đêm; chính bằng cách ấy, tôi nghĩ là sống không xa lìa.</p>
+<p class="pali">1148. Saddhā ca pīti ca mano satī ca<br/>nāpenti me gotamasāsanamhā,<br/>yaṃ yaṃ disaṃ vajati bhūripañño<br/>sa tena teneva natohamasmi.</p>
+<p class="viet">1148. Tín, hỷ, tâm ý, và niệm của tôi không lìa xa lời giảng dạy của đức Gotama. Mỗi phương hướng nào bậc có tuệ bao la di chuyển đến, tôi đây đều kính lễ theo chính phương hướng ấy.</p>
+<p class="pali">1149. Jiṇṇassa me dubbalathāmakassa<br/>teneva kāyo na paleti tattha,<br/>saṅkappasattāya vajāmi niccaṃ<br/>mano hi me brāhmaṇa tena sutto.</p>
+<p class="viet">1149. Đối với tôi, là người đã già nua, có thể lực và sức mạnh kém cỏi, chính vì thế, thân xác của tôi không theo đến được nơi ấy. Thưa vị Bà-la-môn, tôi thường đi đến bằng cách hướng tâm, bởi vì tâm ý của tôi đã được gắn bó với vị ấy.</p>
+<p class="pali">1150. Paṅke sayāno pariphandamāno dīpā dīpaṃ upaplaviṃ,<br/>athaddasāsiṃ sambuddhaṃ oghatiṇṇamanāsavaṃ.</p>
+<p class="viet">1150. Trong khi đang nằm giãy giụa trong đám bùn (ngũ dục), tôi đã bơi từ hòn đảo này đến hòn đảo khác. Và tôi đã nhìn thấy bậc Toàn Giác, vị đã vượt qua dòng lũ, không còn lậu hoặc."</p>
+<p class="viet">CHÚ THÍCH CỦA NGƯỜI DỊCH: Vào thời điểm này, đức Phật đang ngự tại thành Sāvatthi. Biết được sự chín muồi về khả năng của Piṅgiya và Bārarī, Ngài đã phóng ra hào quang có màu sắc vàng chói. Piṅgiya ngay trong lúc đang ngồi tán dương ân đức của Phật cho Bāvarī đã nhìn thấy hào quang ấy, trong lúc xem xét cái gì đây? và sau khi đã nhìn thấy đức Thế Tôn như đang đứng trước mặt, Piṅgiya đã bảo vị Bà-la-môn Bārarī rằng: Đức Phật đã ngự đến. Bà-la-môn Bārarī đã từ chỗ ngồi chắp tay lên và đứng dậy. Đức Thế Tôn sau khi phóng ra hào quang đã hiện thân cho vị Bà-la-môn thấy. Sau khi thấy thời điểm phù hợp cho cả hai vị, trong lúc chỉ dạy riêng cho Piṅgiya, Ngài đã nói lên kệ ngôn này (SnA. ii,606).</p>
+<p class="pali">1151. Yathā ahū vakkali muttasaddho<br/>bhadrāvudho āḷavi gotamo ca,<br/>evameva tvampi pamuñcassu saddhaṃ<br/>gamissasi tvaṃ piṅgiya maccudheyyassa pāraṃ.</p>
+<p class="viet">1151. Giống như Vakkali có niềm tin đã được khẳng định, Bhadrāvudha và Āḷavi Gotamo (cũng thế), tương tự y như vậy, ngươi cũng hãy khẳng định niềm tin. Này Piṅgiya, ngươi sẽ đi đến bờ bên kia đối với lãnh địa của Thần Chết.</p>
+<p class="pali">1152. Esa bhiyyo pasīdāmi sutvāna munino vaco,<br/>vivattacchaddo sambuddho akhilo paṭibhānavā.</p>
+<p class="viet">1152. Sau khi lắng nghe lời nói của bậc hiền trí, tôi đây càng thêm tịnh tín. Ngài là bậc Chánh Đẳng Giác, có màn che đã được cuốn lên, không cọc nhọn (ô nhiễm), có tài biện giải.</p>
+<p class="pali">1153. Adhideve abhiññāya sabbaṃ vedi parovaraṃ,<br/>pañhānantakaro satthā kaṅkhinaṃ paṭijānataṃ.</p>
+<p class="viet">1153. Sau khi biết rõ chư Thiên bậc cao, Ngài đã hiểu tất cả từ thấp đến cao. Bậc Đạo Sư, vị làm chấm dứt các câu hỏi của những người có sự nghi hoặc, của những người bộc lộ cho biết.</p>
+<p class="pali">1154. Asaṃhīraṃ asaṅkuppaṃ yassa natthi upamā kvaci,<br/>addhā gamissāmi na mettha kaṅkhā evaṃ padhārehi adhimuttacittanti.</p>
+<p class="viet">1154. Đương nhiên, tôi sẽ đi đến trạng thái (Niết Bàn) không bị tiêu hoại, không bị lay chuyển, điều tương đương với pháp (Niết Bàn) ấy là không có ở bất cứ đâu. Sự nghi hoặc của tôi về nơi này (Niết Bàn) là không có. Như vậy xin Ngài hãy ghi nhận tôi là người có tâm đã được khẳng định.</p>
+<p class="pali">Pārāyanavaggo niṭṭhito.</p>
+<p class="viet">Dứt Phẩm Đi Đến Bờ Kia.</p>
+<p class="pali">SUTTANIPĀTO SAMATTO.</p>
+<p class="viet">KINH TẬP ĐƯỢC ĐẦY ĐỦ.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#17" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.19) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.19 Pārāyanānugītigāthā</p>
+<p class="pali">“Pārāyanamanugāyissaṁ, (iccāyasmā piṅgiyo) Yathāddakkhi tathākkhāsi; Vimalo bhūrimedhaso, Nikkāmo nibbano nāgo; Kissa hetu musā bhaṇe.</p>
+<p class="pali">Pahīnamalamohassa, mānamakkhappahāyino; Handāhaṁ kittayissāmi, giraṁ vaṇṇūpasañhitaṁ.</p>
+<p class="pali">Tamonudo buddho samantacakkhu, Lokantagū sabbabhavātivatto; Anāsavo sabbadukkhappahīno, Saccavhayo brahme upāsito me.</p>
+<p class="pali">Dijo yathā kubbanakaṁ pahāya, Bahupphalaṁ kānanamāvaseyya; Evampahaṁ appadasse pahāya, Mahodadhiṁ haṁsoriva ajjhapatto.</p>
+<p class="pali">Ye me pubbe viyākaṁsu, Huraṁ gotamasāsanā; Iccāsi iti bhavissati, Sabbaṁ taṁ itihītihaṁ; Sabbaṁ taṁ takkavaḍḍhanaṁ.</p>
+<p class="pali">Eko tamanudāsino, jutimā so pabhaṅkaro; Gotamo bhūripaññāṇo, gotamo bhūrimedhaso.</p>
+<p class="pali">Yo me dhammamadesesi, Sandiṭṭhikamakālikaṁ; Taṇhakkhayamanītikaṁ, Yassa natthi upamā kvaci”.</p>
+<p class="pali">“Kiṁ nu tamhā vippavasasi, muhuttamapi piṅgiya; Gotamā bhūripaññāṇā, gotamā bhūrimedhasā.</p>
+<p class="pali">Yo te dhammamadesesi, Sandiṭṭhikamakālikaṁ; Taṇhakkhayamanītikaṁ, Yassa natthi upamā kvaci”.</p>
+<p class="pali">“Nāhaṁ tamhā vippavasāmi, Muhuttamapi brāhmaṇa; Gotamā bhūripaññāṇā, Gotamā bhūrimedhasā.</p>
+<p class="pali">Yo me dhammamadesesi, Sandiṭṭhikamakālikaṁ; Taṇhakkhayamanītikaṁ, Yassa natthi upamā kvaci.</p>
+<p class="pali">Passāmi naṁ manasā cakkhunāva, Rattindivaṁ brāhmaṇa appamatto; Namassamāno vivasemi rattiṁ, Teneva maññāmi avippavāsaṁ.</p>
+<p class="pali">Saddhā ca pīti ca mano sati ca, Nāpentime gotamasāsanamhā; Yaṁ yaṁ disaṁ vajati bhūripañño, Sa tena teneva natohamasmi.</p>
+<p class="pali">Jiṇṇassa me dubbalathāmakassa, Teneva kāyo na paleti tattha; Saṅkappayantāya vajāmi niccaṁ, Mano hi me brāhmaṇa tena yutto.</p>
+<p class="pali">Paṅke sayāno pariphandamāno, Dīpā dīpaṁ upaplaviṁ; Athaddasāsiṁ sambuddhaṁ, Oghatiṇṇamanāsavaṁ”.</p>
+<p class="pali">“Yathā ahū vakkali muttasaddho, Bhadrāvudho āḷavigotamo ca; Evamevaṁ tvampi pamuñcassu saddhaṁ, Gamissasi tvaṁ piṅgiya maccudheyyassa pāraṁ”.</p>
+<p class="pali">“Esa bhiyyo pasīdāmi, Sutvāna munino vaco; Vivaṭṭacchado sambuddho, Akhilo paṭibhānavā.</p>
+<p class="pali">Adhideve abhiññāya, Sabbaṁ vedi varovaraṁ; Pañhānantakaro satthā, Kaṅkhīnaṁ paṭijānataṁ.</p>
+<p class="pali">Asaṁhīraṁ asaṅkuppaṁ, Yassa natthi upamā kvaci; Addhā gamissāmi na mettha kaṅkhā, Evaṁ maṁ dhārehi adhimuttacittan”ti. Pārāyanavaggo pañcamo. Suttuddānaṁ</p>
+<p class="pali">Urago dhaniyopi ca, Khaggavisāṇo kasi ca; Cundo bhavo punadeva, Vasalo ca karaṇīyañca; Hemavato atha yakkho, Vijayasuttaṁ munisuttavaranti.</p>
+<p class="pali">Paṭhamakaṭṭhavaro varavaggo, Dvādasasuttadharo suvibhatto; Desito cakkhumatā vimalena, Suyyati vaggavaro uragoti.</p>
+<p class="pali">Ratanāmagandho hirimaṅgalanāmo, Sucilomakapilo ca brāhmaṇadhammo; Nāvā kiṁsīlauṭṭhahano ca, Rāhulo ca punapi vaṅgīso.</p>
+<p class="pali">Sammāparibbājanīyopi cettha, Dhammikasuttavaro suvibhatto; Cuddasasuttadharo dutiyamhi, Cūḷakavaggavaroti tamāhu.</p>
+<p class="pali">Pabbajjapadhānasubhāsitanāmo, Pūraḷāso punadeva māgho ca; Sabhiyaṁ keṇiyameva sallanāmo, Vāseṭṭhavaro kālikopi ca.</p>
+<p class="pali">Nālakasuttavaro suvibhatto, Taṁ anupassī tathā punadeva; Dvādasasuttadharo tatiyamhi, Suyyati vaggavaro mahānāmo.</p>
+<p class="pali">Kāmaguhaṭṭhakaduṭṭhakanāmā, Suddhavaro paramaṭṭhakanāmo; Jarā mettiyavaro suvibhatto, Pasūramāgaṇḍiyā purābhedo.</p>
+<p class="pali">Kalahavivādo ubho viyuhā ca, Tuvaṭakaattadaṇḍasāriputtā; Soḷasasuttadharo catutthamhi, Aṭṭhakavaggavaroti tamāhu.</p>
+<p class="pali">Magadhe janapade ramaṇīye, Desavare katapuññanivese; Pāsāṇakacetiyavare suvibhatte, Vasi bhagavā gaṇaseṭṭho.</p>
+<p class="pali">Ubhayavāsamāgatiyamhi, Dvādasayojaniyā parisāya; Soḷasabrāhmaṇānaṁ kira puṭṭho, Pucchāya soḷasapañhakammiyā; Nippakāsayi dhammamadāsi.</p>
+<p class="pali">Atthapakāsakabyañjanapuṇṇaṁ, Dhammamadesesi parakhemajaniyaṁ; Lokahitāya jino dvipadaggo, Suttavaraṁ bahudhammavicitraṁ; Sabbakilesapamocanahetuṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Byañjanamatthapadaṁ samayuttaṁ, Akkharasaññitaopamagāḷhaṁ; Lokavicāraṇañāṇapabhaggaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Rāgamale amalaṁ vimalaggaṁ, Dosamale amalaṁ vimalaggaṁ; Mohamale amalaṁ vimalaggaṁ, Lokavicāraṇañāṇapabhaggaṁ; Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Klesamale amalaṁ vimalaggaṁ, Duccaritamale amalaṁ vimalaggaṁ; Lokavicāraṇañāṇapabhaggaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Āsavabandhanayogākilesaṁ, Nīvaraṇāni ca tīṇi malāni; Tassa kilesapamocanahetuṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Nimmalasabbakilesapanūdaṁ, Rāgavirāgamanejamasokaṁ; Santapaṇītasududdasadhammaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Rāgañca dosakamabhañjitasantaṁ, Yonicatuggatipañcaviññāṇaṁ; Taṇhāratacchadanatāṇalatāpamokkhaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Gambhīraduddasasaṇhanipuṇaṁ, Paṇḍitavedaniyaṁ nipuṇatthaṁ; Lokavicāraṇañāṇapabhaggaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Navaṅgakusumamālagīveyyaṁ, Indriyajhānavimokkhavibhattaṁ; Aṭṭhaṅgamaggadharaṁ varayānaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Somupamaṁ vimalaṁ parisuddhaṁ, Aṇṇavamūpamaratanasucittaṁ; Pupphasamaṁ ravimūpamatejaṁ, Desayi suttavaraṁ dvipadaggo.</p>
+<p class="pali">Khemasivaṁ sukhasītalasantaṁ, Maccutatāṇaparaṁ paramatthaṁ; Tassa sunibbutadassanahetuṁ, Desayi suttavaraṁ dvipadaggoti. Suttanipātapāḷi samattā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.19/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.19</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Thuật lại (1136-1138).** "Tôi sẽ tường thuật lại Kinh Đi Đến Bờ Kia."

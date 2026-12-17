@@ -45,6 +45,17 @@ Vua nói người ấy có gia tài lớn, ở gần tinh xá mà chẳng dùng 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ngu dĩ tham tự phược, bất cầu độ bỉ ngạn, tham vi bại xứ cố, hại nhân diệc tự hại.</em><br/>
 <strong>Nghĩa từ:</strong> 愚 <em>ngu</em> = kẻ ngu · 貪 <em>tham</em> = lòng tham · 自縛 <em>tự phược</em> = tự trói mình · 度 <em>độ</em> = vượt qua · 彼岸 <em>bỉ ngạn</em> = bờ kia · 敗處 <em>bại xứ</em> = chỗ đổ nát · 害人 <em>hại nhân</em> = hại người · 自害 <em>tự hại</em> = hại mình</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 355: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aputtakaseṭṭhivatthu<br/>Hananti bhogā dummedhaṁ,<br/>no ca pāragavesino;<br/>Bhogataṇhāya dummedho,<br/>hanti aññeva attanaṁ.</p>
+<p class="viet">Tài sản hại người ngu.<br/>Không người tìm bờ kia<br/>Kẻ ngu vì tham giàu,<br/>Hại mình và hại người.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp355/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu mở đầu rất thẳng: của cải giết kẻ ngu (<span class="pali">hananti bhogā dummedhaṃ</span>). Nhưng câu hai lập tức giới hạn lại: không giết người tìm bờ kia (<span class="pali">no ca pāragavesino</span>). Vấn đề không nằm ở của cải, mà ở người cầm nó.

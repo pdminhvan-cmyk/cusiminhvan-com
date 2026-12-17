@@ -45,6 +45,17 @@ Các vị chưa chứng quả nghĩ ông tưởng trong số họ có người l
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tiệt lưu nhi độ, vô dục như Phạm, tri hành dĩ tận, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 截流 <em>tiệt lưu</em> = cắt dòng · 而渡 <em>nhi độ</em> = mà vượt qua · 無欲 <em>vô dục</em> = không còn dục · 如梵 <em>như Phạm</em> = thanh tịnh như Phạm thiên · 知行已盡 <em>tri hành dĩ tận</em> = biết các hành đã dứt · 梵志 <em>Phạm chí</em> = Bà-la-môn</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 383: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Chinda sotaṁ parakkamma,<br/>kāme panuda brāhmaṇa;<br/>Saṅkhārānaṁ khayaṁ ñatvā,<br/>akataññūsi brāhmaṇa.</p>
+<p class="viet">Hỡi này Bà-la-môn,<br/>Hãy tinh tấn đoạn lòng,<br/>Từ bỏ các dục lạc,<br/>Biết được hành đoạn diệt,<br/>Ngươi là bậc vô vi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp383/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở đầu phẩm Bà-la-môn, và chữ "Bà-la-môn" ở đây đã đổi nghĩa: không còn chỉ dòng dõi, mà chỉ người đã cắt dòng ái (<span class="pali">chinda sotaṁ</span>), gạt bỏ dục lạc. Người thật sự là "Bà-la-môn" là người biết các hành đều đi đến đoạn diệt (<span class="pali">saṅkhārānaṁ khayaṁ ñatvā</span>) và thấy được cái không do tạo tác (<span class="pali">akataññū</span>).

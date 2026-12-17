@@ -39,6 +39,17 @@ Một vị lâm thần nghe được, muốn khích lệ thầy, nói kệ rằn
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 302: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vajjiputtakabhikkhuvatthu<br/>Duppabbajjaṁ durabhiramaṁ,<br/>Durāvāsā gharā dukhā;<br/>Dukkhosamānasaṁvāso,<br/>Dukkhānupatitaddhagū;<br/>Tasmā na caddhagū siyā,<br/>Na ca dukkhānupatito siyā.</p>
+<p class="viet">Vui hạnh xuất gia khó,<br/>Tại gia sinh hoạt khó,<br/>Sống bạn không đồng, khổ,<br/>Trôi lăn luân hồi, khổ.<br/>Vậy chớ sống luân hồi,<br/>Chớ chạy theo đau khổ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp302/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ không tô hồng đời xuất gia. Câu đầu thừa nhận thẳng: xuất gia khó, vui được trong đời xuất gia lại càng khó (<span class="pali">duppabbajjaṁ durabhiramaṁ</span>). Đức Phật không bảo vị tỳ-kheo buồn tủi kia rằng con đường của thầy dễ chịu. Ngài chỉ đặt nó cạnh những nỗi khổ khác để thầy tự cân nhắc.

@@ -48,6 +48,18 @@ Nhưng Đức Phật không dừng ở lời khen. Ngài quán xét tâm tính n
 
 <p class="kinh-note">Bản Hán 法句經 tách thành hai câu đối ứng: câu 自勝最賢… ứng với kệ Pāḷi 104 (tự thắng là hơn hết, luôn giữ ý điều thân), câu 雖曰尊天… ứng với kệ 105 (dù chư thiên, thần, Ma, Phạm thiên, Đế Thích cũng không thắng nổi người đã tự thắng) — ý trùng khít với hai kệ Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 104–105: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Anatthapucchakabrāhmaṇavatthu<br/>Attā have jitaṁ seyyo,<br/>yā cāyaṁ itarā pajā;<br/>Attadantassa posassa,<br/>niccaṁ saññatacārino.</p>
+<p class="pali">Neva devo na gandhabbo,<br/>na māro saha brahmunā;<br/>Jitaṁ apajitaṁ kayirā,<br/>tathārūpassa jantuno.</p>
+<p class="viet">Tự thắng, tốt đẹp hơn,<br/>Hơn chiến thắng người khác.<br/>Người khéo điều phục mình,<br/>Thường sống tự chế ngự.<br/><br/>Dầu Thiên Thần, Thát Bà,<br/>Dầu Ma vương, Phạm Thiên,<br/>Không ai chiến thắng nổi,<br/>Người tự thắng như vậy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp104/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai kệ này là một mạch liền. Kệ 104 đặt lên bàn cân hai kiểu chiến thắng: thắng "người khác" (<span class="pali">itarā pajā</span> — đám đông còn lại) và thắng chính mình (<span class="pali">attā</span>). Vế sau mới là <span class="pali">seyyo</span> — tốt hơn, cao hơn. Vì sao? Thắng người là chuyện bên ngoài, bấp bênh như ván bạc của thầy bà-la-môn: được đó rồi mất đó. Còn người đã <span class="pali">attadanta</span> (tự điều phục) và sống <span class="pali">saññatacārī</span> (luôn tự chế ngự) thì thành quả nằm ngay trong tâm, không ai tước đi được.

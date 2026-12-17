@@ -47,6 +47,18 @@ Thấy vua không trừng phạt, nhóm tỳ-kheo càng bất mãn, buông lời
 
 <p class="kinh-note">Hai lớp Hán và Pāḷi dùng hình ảnh hơi khác ở câu sau. Pāḷi lấy ảnh <em>quả chuông đã nứt</em> (<span class="pali">kaṁso upahato</span>) — gõ vào cũng lặng thinh — để ví người giữ mình im tiếng. Bản Hán 法句經 lại nhấn ở vế thiện: <em>"nói ra lời lành, như gõ chuông khánh; thân không tranh cãi, vượt đời thật dễ."</em> Một bên tả sự <strong>tịch tĩnh</strong> (lặng như chuông bể), một bên tả sự <strong>hòa nhã</strong> (tiếng lành như chuông khánh); cả hai cùng chỉ một chỗ: dừng lời tranh chấp.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 133–134: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Koṇḍadhānattheravatthu<br/>Māvoca pharusaṁ kañci,<br/>vuttā paṭivadeyyu taṁ;<br/>Dukkhā hi sārambhakathā,<br/>paṭidaṇḍā phuseyyu taṁ.</p>
+<p class="pali">Sace neresi attānaṁ,<br/>kaṁso upahato yathā;<br/>Esa pattosi nibbānaṁ,<br/>sārambho te na vijjati.</p>
+<p class="viet">Chớ nói lời ác độc,<br/>Nói ác, bị nói lại,<br/>Khổ thay lời phẫn nộ,<br/>Đao trượng phản chạm người.<br/><br/>Nếu tự mình yên lặng,<br/>Như quả chuông bể miệng,<br/>Người đã chứng Niết-bàn,<br/>Sẽ không còn phẫn nộ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp133/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu 133 vạch ra cơ chế của một cuộc cãi vã: lời thô ác không rơi vào hư không, nó dội lại. "Nói ác, bị nói lại" — kẻ bị ngươi mắng sẽ mắng ngươi, và cái <span class="pali">sārambha</span> (sự hiếu thắng, ăn miếng trả miếng) ấy, kinh gọi thẳng là <span class="pali">dukkha</span> — khổ. Hình ảnh đắt nhất nằm ở vế cuối: <span class="pali">paṭidaṇḍā phuseyyu taṁ</span> — "cây gậy đáp trả sẽ chạm đến ngươi". Ngươi vung lời như vung gậy, nhưng gậy ấy có đường vòng, cuối cùng giáng xuống chính ngươi.

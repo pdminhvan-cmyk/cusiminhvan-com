@@ -47,6 +47,18 @@ Từ hình ảnh rất đời thường ấy — con người ta lặn lội kh�
 
 <p class="kinh-note">Chữ "người" ở cuối hai vế Việt, theo chú thích bản dịch, chỉ <strong>người thợ làm vòng hoa</strong> (<span class="pali">kusalo mālākāro</span>) — người lành nghề biết lựa đúng đóa hoa hợp ý giữa cả vườn. Bản Hán 法句經 giữ nguyên lối hỏi ở kệ trước (孰能… 誰…) và đáp ở kệ sau (學者…), trùng khớp cấu trúc cặp của Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 44–45: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ko imaṁ pathaviṁ vicessati,<br/>Yamalokañca imaṁ sadevakaṁ;<br/>Ko dhammapadaṁ sudesitaṁ,<br/>Kusalo pupphamiva pacessati.</p>
+<p class="pali">Sekho pathaviṁ vicessati,<br/>Yamalokañca imaṁ sadevakaṁ;<br/>Sekho dhammapadaṁ sudesitaṁ,<br/>Kusalo pupphamiva pacessati.</p>
+<p class="viet">Ai chinh phục đất này<br/>Dạ ma, Thiên giới này?<br/>Ai khéo giảng Pháp cú,<br/>Như người khéo hái hoa?<br/><br/>Hữu học chinh phục đất,<br/>Dạ ma, Thiên giới này.<br/>Hữu học giảng Pháp cú,<br/>Như người khéo hái hoa.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp44/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ đi liền thành một cặp hỏi–đáp. Vế hỏi dựng lên một công việc nghe như bất khả: ai "chinh phục" được cả <span class="pali">pathavī</span> (quả đất), cõi <span class="pali">Yamaloka</span> (Dạ-ma, cõi của thần chết) lẫn <span class="pali">sadevaka</span> (thế giới này cùng chư thiên)? Trong mạch chú giải, "chinh phục đất" không phải là đi đo đạc hay làm chủ địa hình bên ngoài — thứ mà năm trăm vị tỳ-kheo vừa say sưa bàn tán — mà là **thấu suốt, quán triệt** chính tấm thân và các cõi hiện hữu này bằng tuệ giác, không còn bị chúng trói.

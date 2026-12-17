@@ -50,6 +50,17 @@ Về sau, một đêm thắp đèn trong giảng đường, ni cô Kisā Gotamī
 
 <p class="kinh-note">Bản Hán dịch chữ <span class="pali">amata</span> (bất tử) thành <span class="han">甘露</span> *cam lộ* — "nước bất tử" của chư thiên — một ẩn dụ quen thuộc cho Niết-bàn; vế trên nói "con đường cam lộ", vế dưới nói "nếm vị cam lộ", ý vẫn là một với <em>amataṁ padaṁ</em> của câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 114: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kisāgotamīvatthu<br/>Yo ca vassasataṁ jīve,<br/>apassaṁ amataṁ padaṁ;<br/>Ekāhaṁ jīvitaṁ seyyo,<br/>passato amataṁ padaṁ.</p>
+<p class="viet">Ai sống một trăm năm,<br/>Không thấy câu bất tử,<br/>Tốt hơn sống một ngày,<br/>Thấy được câu bất tử.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp114/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Cụm từ khóa của bài kệ là <span class="pali">amataṁ padaṁ</span> — "câu bất tử", "chỗ bất tử". <span class="pali">Amata</span> nghĩa đen là *không chết*, là tên gọi khác của [Niết-bàn](/tra-cuu/niet-ban/): trạng thái đã dứt sinh tử, không còn bị cuốn theo dòng sinh-diệt. <span class="pali">Padaṁ</span> vừa có nghĩa "câu/lời", vừa có nghĩa "chỗ đến, cảnh giới" — nên câu kệ hiểu được cả hai lớp: thấy được *lời dạy* dẫn tới bất tử, và thấy được *chính pháp* bất tử ấy.

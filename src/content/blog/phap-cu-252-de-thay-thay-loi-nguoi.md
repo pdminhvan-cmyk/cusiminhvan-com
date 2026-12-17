@@ -39,6 +39,17 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ngụ tại rừng Jā
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 252: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Meṇḍakaseṭṭhivatthu<br/>Sudassaṁ vajjamaññesaṁ,<br/>attano pana duddasaṁ;<br/>Paresaṁ hi so vajjāni,<br/>opunāti yathā bhusaṁ;<br/>Attano pana chādeti,<br/>kaliṁva kitavā saṭho.</p>
+<p class="viet">Dễ thay thấy lỗi người,<br/>Lỗi mình thấy mới khó.<br/>Lỗi người ta phanh tìm,<br/>Như sàng trấu trong gạo.<br/>Còn lỗi mình, che đậy,<br/>Như kẻ gian dấu bài.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp252/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ mở bằng một nghịch lý ai cũng từng thấy: <span class="pali">sudassaṁ vajjamaññesaṁ, attano pana duddasaṁ</span> - lỗi người dễ thấy, lỗi mình khó thấy. Không phải vì lỗi mình nhỏ hơn, mà vì ta đứng quá gần nó, và vì ta có lý do để không muốn nhìn.

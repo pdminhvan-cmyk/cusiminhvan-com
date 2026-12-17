@@ -47,6 +47,18 @@ Một ngày, anh đứng trước cửa một nhà nghỉ, nhận phần cơm th
 
 <p class="kinh-note">Hai kệ Pāḷi mở đầu giống hệt nhau (<em>"Lúc trẻ không sống phạm hạnh, không tạo tài sản"</em>) và chỉ khác ở hình ảnh cuối: kệ 155 là <span class="pali">jiṇṇakoñca</span> — con cò già ủ rũ bên hồ đã cạn cá; kệ 156 là <span class="pali">cāpātikhīṇa</span> — cây cung bị bắn mòn, gãy, nằm đó than tiếc ngày qua. Bản Hán tách thành hai câu tương ứng (SC Verse 327 và 328), đổi "phạm hạnh" của câu sau thành "thủ giới" (giữ giới) cho cân vần.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 155–156: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahādhanaseṭṭhiputtavatthu<br/>Acaritvā brahmacariyaṁ,<br/>aladdhā yobbane dhanaṁ;<br/>Jiṇṇakoñcāva jhāyanti,<br/>khīṇamaccheva pallale.</p>
+<p class="pali">Acaritvā brahmacariyaṁ,<br/>aladdhā yobbane dhanaṁ;<br/>Senti cāpātikhīṇāva,<br/>purāṇāni anutthunaṁ.<br/>Jarāvaggo ekādasamo.</p>
+<p class="viet">Lúc trẻ, không phạm hạnh,<br/>Không tìm kiếm bạc tiền.<br/>Như cò già bên ao,<br/>Ủ rũ, không tôm cá.<br/><br/>Lúc trẻ không phạm hạnh,<br/>Không tìm kiếm bạc tiền;<br/>Như cây cung bị gẫy,<br/>Thở than những ngày qua.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp155/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ dựng lên một thế đối xứng lạnh người: cùng một tiền đề, hai cái kết. Tiền đề là <span class="pali">acaritvā brahmacariyaṁ, aladdhā yobbane dhanaṁ</span> — thuở còn sức, người ấy không sống đời phạm hạnh (<span class="pali">brahmacariya</span>), cũng không chịu tạo ra của cải. Cả hai cánh cửa — đạo và đời — đều bị bỏ ngỏ. Đức Phật không chê giàu; Ngài chỉ ra sự lãng phí kép của một đời người biết hưởng mà không biết gieo: tuổi trẻ là vốn, mà vốn đã tiêu sạch.

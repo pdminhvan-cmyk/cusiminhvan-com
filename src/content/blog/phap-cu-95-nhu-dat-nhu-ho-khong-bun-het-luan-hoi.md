@@ -49,6 +49,17 @@ Chúng Tăng tán thán lòng độ lượng hiếm có. Đức Phật nghe vậ
 
 <p class="kinh-note">Câu Hán 法句經 diễn cùng một ý với kệ Pāḷi nhưng chọn hình ảnh hơi khác: chỗ Pāḷi ví sự vững chãi bằng <em>trụ đồng Đế Thích</em> (<span class="pali">indakhila</span>) thì bản Hán dùng <em>"bất động như sơn"</em> (vững như núi); bản Hán cũng gom ý <em>"hồ không bùn"</em> vào chữ <em>無垢 vô cấu</em> (không cấu nhiễm) thay vì nói riêng hình ảnh cái hồ. Lõi nghĩa — tâm bất động, không nhơ, hết sanh tử — thì trùng khớp.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 95: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Pathavisamo no virujjhati,<br/>Indakhilupamo tādi subbato;<br/>Rahadova apetakaddamo,<br/>Saṁsārā na bhavanti tādino.</p>
+<p class="viet">Như đất, không hiềm hận,<br/>Như cột trụ, kiên trì,<br/>Như hồ, không bùn nhơ,<br/>Không luân hồi, vị ấy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp95/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung bậc đã giải thoát qua ba hình ảnh, và cả ba đều nói về một thứ: tâm **không còn gì để va chạm**. Vế đầu, <span class="pali">pathavisamo no virujjhati</span> — "như đất, không chống đối". Người ta đổ xuống đất hương hoa hay rác rưởi, đất vẫn vậy; lời khen tiếng chê, cú gậy hay lời vu, chạm vào bậc ấy mà không gợn lên một đợt sân. Đây chính là điều Trưởng lão Xá-lợi-phất phô bày bằng chín ví dụ: không phải Ngài gồng mình nhịn, mà vì bên trong không còn cái "tôi" để bị xúc phạm.

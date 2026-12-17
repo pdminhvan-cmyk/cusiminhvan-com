@@ -46,6 +46,17 @@ Nói cách khác, bậc trí như một viên ngọc hiếm: không rơi vãi đ
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Minh nhân nan trị, diệc bất tỉ hữu; kỳ sở sanh xứ, tộc thân mông khánh.</em><br/>
 <strong>Nghĩa từ:</strong> 明人 <em>minh nhân</em> = người sáng trí, bậc trí · 難值 <em>nan trị</em> = khó gặp được · 亦 <em>diệc</em> = cũng · 不比有 <em>bất tỉ hữu</em> = chẳng phải nơi nào cũng sẵn có · 所生處 <em>sở sanh xứ</em> = nơi vị ấy sinh ra · 族親 <em>tộc thân</em> = họ hàng, gia tộc · 蒙慶 <em>mông khánh</em> = được đội ơn phúc, hưởng điều lành.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 193: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ānandattherapañhavatthu<br/>Dullabho purisājañño,<br/>na so sabbattha jāyati;<br/>Yattha so jāyati dhīro,<br/>taṁ kulaṁ sukhamedhati.</p>
+<p class="viet">Khó gặp bậc Thánh nhơn,<br/>Không phải đâu cũng có.<br/>Chỗ nào bậc trí sanh,<br/>Gia đình tất an lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp193/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở ra bằng một chữ cô đọng: <span class="pali">dullabho</span> — khó được, khó gặp. Cái khó ở đây không phải vì bậc trí keo kiệt ẩn mình, mà vì chính sự xuất hiện của một <span class="pali">purisājañño</span> — một "bậc thượng nhân, người thuần chủng trong loài người" — vốn là chuyện hiếm hoi của thế gian. Như vàng ròng không lẫn trong mọi nắm cát, bậc trí (<span class="pali">dhīro</span>) không ra đời ở bất cứ đâu (<span class="pali">na so sabbattha jāyati</span>).

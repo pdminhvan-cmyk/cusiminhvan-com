@@ -47,6 +47,17 @@ Mấy vị tỳ-kheo trông thấy liền bực mình, cho rằng Đế Thích t
 
 <p class="kinh-note">Bản Hán 法句經 nói "chế căn tùng chỉ" (chế ngự các căn, thuận về tĩnh chỉ) ở chỗ Pāḷi dùng <span class="pali">indriyāni samathaṅgatāni</span> (các căn đi đến an tịnh), và "vị thiên sở kính" (được chư thiên tôn kính) đối với <span class="pali">devāpi pihayanti</span> (ngay chư thiên cũng ái mộ). Ý hai bản trùng khít — SuttaCentral xếp câu Hán này là Verse 260 (Verse 15.5).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 94: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākaccāyanattheravatthu<br/>Yassindriyāni samathaṅgatāni,<br/>Assā yathā sārathinā sudantā;<br/>Pahīnamānassa anāsavassa,<br/>Devāpi tassa pihayanti tādino.</p>
+<p class="viet">Ai nhiếp phục các căn,<br/>Như đánh xe điều ngự,<br/>Mạn trừ, lậu hoặc dứt,<br/>Người vậy, Chư Thiên mến.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp94/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Trọng tâm của kệ nằm ở một hình ảnh rất cụ thể: <span class="pali">assā yathā sārathinā sudantā</span> — "như những con ngựa được người đánh xe khéo điều phục". Con ngựa hoang chạy loạn theo mỗi tiếng động, mỗi bóng cây; con ngựa đã thuần thì đi đúng đường, dừng đúng lúc, không bị cảnh bên ngoài giật dây. Các căn — mắt, tai, mũi, lưỡi, thân, ý — cũng vậy. "Nhiếp phục các căn" (<span class="pali">indriyāni samathaṅgatāni</span>) không phải là bịt kín giác quan, mà là không còn bị sắc, thanh, hương, vị lôi kéo thành tham hay sân.

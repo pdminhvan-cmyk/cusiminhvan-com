@@ -45,6 +45,17 @@ Vừa lúc ấy, Đức Phật đi khất thực cùng Trưởng lão Ānanda, d
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hữu tử, hữu tài, ngu duy cấp cấp; ngã thả phi ngã, hà ưu tử tài?</em><br/>
 <strong>Nghĩa từ:</strong> 有子 <em>hữu tử</em> = có con · 有財 <em>hữu tài</em> = có của · 愚 <em>ngu</em> = kẻ ngu · 惟 <em>duy</em> = chỉ, cứ mải · 汲汲 <em>cấp cấp</em> = tất bật lo lắng không yên · 我且非我 <em>ngã thả phi ngã</em> = chính "ta" còn chẳng phải là ta · 何憂 <em>hà ưu</em> = lo gì · 子財 <em>tử tài</em> = con cái và của cải.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 62: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ānandaseṭṭhivatthu<br/>Puttā matthi dhanaṁ matthi,<br/>iti bālo vihaññati;<br/>Attā hi attano natthi,<br/>kuto puttā kuto dhanaṁ.</p>
+<p class="viet">"Con tôi, tài sản tôi",<br/>Người ngu sanh ưu não,<br/>Tự ta, ta không có,<br/>Con đâu, tài sản đâu?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp62/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chạm thẳng vào cái mà cả đời chưởng khố A-nan bám chặt: ý niệm **"của tôi"**. Câu đầu ghi lại đúng giọng người ngu — <span class="pali">puttā me, dhanaṁ me</span>, "con là của tôi, của cải là của tôi" — và chữ <span class="pali">vihaññati</span> ở vế sau nói rõ cái giá của nó: người ấy *bị dày vò, khổ sở*. Không phải con cái hay tài sản làm khổ, mà chính sự ôm giữ chúng như một sở hữu vĩnh viễn mới sinh ra lo âu triền miên: lo mất, lo chia, lo chưa đủ.

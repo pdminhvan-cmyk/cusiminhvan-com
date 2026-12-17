@@ -45,6 +45,17 @@ Một hôm Đức Phật quán thấy người đánh cá này có khả năng c
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị hữu đạo, phi cứu nhất vật, phổ tế thiên hạ, vô hại vi đạo.</em><br/>
 <strong>Nghĩa từ:</strong> 有道 <em>hữu đạo</em> = người có đạo (tương ứng <em>ariya</em>) · 救 <em>cứu</em> = cứu giúp · 一物 <em>nhất vật</em> = một vật, một loài · 普濟 <em>phổ tế</em> = cứu độ khắp · 天下 <em>thiên hạ</em> = khắp thế gian · 無害 <em>vô hại</em> = không làm hại</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 270: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Bālisikavatthu<br/>Na tena ariyo hoti,<br/>yena pāṇāni hiṁsati;<br/>Ahiṁsā sabbapāṇānaṁ,<br/>“ariyo”ti pavuccati.</p>
+<p class="viet">Còn sát hại sinh linh,<br/>Đâu được gọi Hiền thánh.<br/>Không hại mọi hữu tình,<br/>Mới được gọi Hiền thánh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp270/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Cả câu chuyện xoay quanh một cái tên. Chữ <span class="pali">ariya</span> trong Pāḷi vừa là "cao quý", vừa là "bậc thánh". Người đánh cá mang tên ấy, nhưng tay anh vẫn cầm cần câu. Đức Phật không chê cái tên; Ngài chỉ đặt cái tên đứng cạnh việc làm.

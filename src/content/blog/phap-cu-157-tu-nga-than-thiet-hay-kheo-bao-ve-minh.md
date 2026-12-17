@@ -50,6 +50,17 @@ Hoàng tử mất người thợ nhưng vẫn khánh thành lâu đài, thỉnh 
 
 <p class="kinh-note">Bản Hán 法句經 đặt câu này mở đầu phẩm Ái Thân (愛身品), nhấn ở hai ý "khéo giữ điều phải giữ" và "học chánh, chẳng ngủ mê" — cùng một mạch với câu Pāḷi: biết thương mình thì phải tỉnh thức canh phòng.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 157: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Attānañce piyaṁ jaññā,<br/>rakkheyya naṁ surakkhitaṁ;<br/>Tiṇṇaṁ aññataraṁ yāmaṁ,<br/>paṭijaggeyya paṇḍito.</p>
+<p class="viet">Nếu biết yêu tự ngã,<br/>Phải khéo bảo vệ mình,<br/>Người trí trong ba canh,<br/>Phải luôn luôn tỉnh thức.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp157/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh một chữ tưởng quen mà dễ hiểu lệch: <span class="pali">attan</span> — "tự ngã", chính mình. "Biết thương mình" ở đây không phải chiều chuộng cái thân, mà là nhận ra mình đáng quý rồi **khéo canh giữ** (<span class="pali">surakkhitaṁ</span>) cái đáng quý ấy khỏi rơi vào buông lung, khỏi gieo nhân khổ. Người thợ mộc trong truyện là một hình ảnh thế tục rất sắc cho ý này: nghe một lời cảnh báo, ông lập tức "lo bảo vệ lấy mình" — không hoảng loạn, không chần chừ, mà lặng lẽ chuẩn bị rồi thoát ra đúng lúc. Giữ mình, trong nghĩa của kệ, là sự tỉnh táo chủ động như thế.

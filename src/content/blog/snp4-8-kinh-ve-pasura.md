@@ -62,6 +62,61 @@ Kinh không có văn xuôi; gồm kệ 828-838 theo TTPV (số SuttaCentral 824-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#08" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.8/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.8 - Kinh về Pasūra: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">8. PASŪRASUTTAṂ</p>
+<p class="viet">8. KINH VỀ PASŪRA</p>
+<p class="pali">828. Idheva suddhi iti vādiyanti<br/>nāññesu dhammesu visuddhimāhu,<br/>yaṃ nissitā tattha subhaṃ vadānā<br/>paccekasaccesu puthū niviṭṭhā.</p>
+<p class="viet">828. Họ (những kẻ theo tà kiến) nói rằng: Chính ở đây là trong sạch. Họ đã nói sự thanh tịnh không có ở các giáo pháp khác. Điều mà họ nương tựa, họ nói điều ấy là tốt đẹp. Phần đông đã đi theo những chân lý riêng biệt.</p>
+<p class="pali">829. Te vādakāmā parisaṃ vigayha<br/>bālaṃ dahantī mithu aññamaññaṃ,<br/>vadanti te aññasitā kathojjaṃ<br/>pasaṃsakāmā kusalā vadānā.</p>
+<p class="viet">829. Mong muốn tranh luận, những kẻ ấy sau khi chen vào hội chúng, từng đôi, chúng đánh giá lẫn nhau là ngu dốt. Dựa dẫm vào người khác, chúng nói lời bàn cãi, mong muốn lời ca ngợi, chúng nói (học thuyết) là tốt lành.</p>
+<p class="pali">830. Yutto kathāyaṃ parisāya majjhe<br/>pasaṃsamicchaṃ vinighāti hoti,<br/>apāhatasmiṃ pana maṅku hoti<br/>nindāya so kuppati randhamesī.</p>
+<p class="viet">830. Kẻ gắn bó với sự phát biểu ở giữa hội chúng, trong khi ước muốn lời ca ngợi, thì trở nên lo lắng. Hơn nữa, khi bị bác bỏ thì trở nên xấu hổ, vì sự chê bai kẻ ấy bị bực tức, có sự tìm kiếm điểm thiếu sót.</p>
+<p class="pali">831. Yamassa vādaṃ parihīnamāhu<br/>apāsadaṃ pañhavīmaṃsakā se,<br/>paridevati socati hīnavādo<br/>upaccagā manti anutthunāti.</p>
+<p class="viet">831. Họ đã nói rằng cuộc tranh luận của người này là hèn mọn, những vị xem xét câu hỏi đã bác bỏ. Người có cuộc tranh luận thấp hèn than vãn, sầu muộn, kể lể rằng: Kẻ ấy đã vượt hẳn tôi.</p>
+<p class="pali">832. Ete vivādā samaṇesu jātā<br/>etesu ugaghāti nighāti hoti,<br/>evampi disvā virame kathojjaṃ<br/>na haññadatthatthi pasaṃsalābhā.</p>
+<p class="viet">832. Những sự tranh cãi này đã sanh khởi giữa các vị Sa-môn. Ở những việc này có sự hưng phấn và chán nản. Sau khi nhìn thấy luôn cả điều này, nên xa lánh sự bàn cãi, bởi vì không có lợi ích nào khác ngoài việc đạt được lời ca ngợi.</p>
+<p class="pali">833. Pasaṃsito vā pana tattha hoti<br/>akkhāya vādaṃ parisāya majjhe,<br/>so taṃ hasatī unnamaticca tena<br/>pappuyya tamatthaṃ yathāmano ahū.</p>
+<p class="viet">833. Hoặc hơn nữa, kẻ được ca ngợi ở nơi ấy, sau khi đã nói lên lời tranh luận ở giữa hội chúng, kẻ ấy cười về điều ấy, hãnh diện vì điều ấy, sau khi đã đạt được mục đích ấy theo như ý định đã có.</p>
+<p class="pali">834. Yā unnatī sāssa vighātabhūmi<br/>mānātimānaṃ vadate paneso,<br/>etampi disvā na vivādayetha<br/>na hi tena suddhiṃ kusalā vadanti.</p>
+<p class="viet">834. Cái nào là sự kiêu hãnh, cái ấy đối với kẻ ấy là vùng đất tiêu diệt. Hơn nữa, kẻ ấy nói một cách ngã mạn và ngã mạn thái quá. Sau khi nhìn thấy luôn cả điều này, không nên tranh cãi, các bậc thiện xảo nói sự trong sạch hiển nhiên là không do việc ấy.</p>
+<p class="pali">835. Sūro yathā rājakhādāya puṭṭho<br/>abhigajjameti paṭisūramicchaṃ,<br/>yeneva so tena palehi sūra<br/>pubbeva natthi yadidaṃ yudhāya.</p>
+<p class="viet">835. Giống như vị dũng sĩ, được chu cấp với thức ăn của nhà vua, đi đến, la hét, ước muốn có dũng sĩ đối địch. Này dũng sĩ, ngươi hãy đi đến nơi kẻ (dũng sĩ đối địch) ấy, quả thật trước đây đã không còn (ô nhiễm) gì để mà chiến đấu.</p>
+<p class="pali">836. Ye diṭṭhimuggayha vivādayanti<br/>idameva saccanti ca vādayanti,<br/>te tvaṃ vadassu na hi tedha atthi<br/>vādamhi jāte paṭisenikattā.</p>
+<p class="viet">836. Những kẻ nào sau khi học hỏi tà kiến, rồi tranh cãi và nói rằng: Chỉ mỗi điều này là sự thật. Ngươi hãy nói với những kẻ ấy rằng: Khi cuộc nói chuyện sanh khởi, người đối kháng với ngươi ở đây thật sự không có.</p>
+<p class="pali">837. Visenikatvā pana ye caranti<br/>diṭṭhīhi diṭṭhiṃ avirujjhamānā,<br/>tesu tvaṃ kiṃ labhetho pasūra<br/>yesīdha natthi paramuggahītaṃ.</p>
+<p class="viet">837. Hơn nữa, sau khi tiêu diệt đạo binh (ô nhiễm), những vị nào sống không chống đối quan điểm (này) bằng các quan điểm (khác), này Pasūra, ngươi có thể đạt được gì ở những vị ấy, là những vị ở đây không có điều gì được ôm giữ là tối thắng.</p>
+<p class="pali">838. Atha tvaṃ pavitakkamāgamā<br/>manasā diṭṭhigatāni cintayanto,<br/>dhonena yugaṃ samāgamā<br/>na hi tvaṃ sakkhasi sampayātaveti.</p>
+<p class="viet">Giờ ngươi đã đi đến sự suy xét trong khi dùng ý suy nghĩ về các tà kiến. Ngươi đã gặp gỡ sánh đôi với vị đã rũ sạch, ngươi quả không có khả năng để đi cùng.</p>
+<p class="pali">Pasūrasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh về Pasūra.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#08" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.8) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.8 Pasūrasutta</p>
+<p class="pali">Idheva suddhī iti vādayanti, Nāññesu dhammesu visuddhimāhu; Yaṁ nissitā tattha subhaṁ vadānā, Paccekasaccesu puthū niviṭṭhā.</p>
+<p class="pali">Te vādakāmā parisaṁ vigayha, Bālaṁ dahantī mithu aññamaññaṁ; Vadanti te aññasitā kathojjaṁ, Pasaṁsakāmā kusalā vadānā.</p>
+<p class="pali">Yutto kathāyaṁ parisāya majjhe, Pasaṁsamicchaṁ vinighāti hoti; Apāhatasmiṁ pana maṅku hoti, Nindāya so kuppati randhamesī.</p>
+<p class="pali">Yamassa vādaṁ parihīnamāhu, Apāhataṁ pañhavimaṁsakāse; Paridevati socati hīnavādo, Upaccagā manti anutthunāti.</p>
+<p class="pali">Ete vivādā samaṇesu jātā, Etesu ugghātinighāti hoti; Etampi disvā virame kathojjaṁ, Na haññadatthatthi pasaṁsalābhā.</p>
+<p class="pali">Pasaṁsito vā pana tattha hoti, Akkhāya vādaṁ parisāya majjhe; So hassatī unnamatī ca tena, Pappuyya tamatthaṁ yathā mano ahu.</p>
+<p class="pali">Yā unnatī sāssa vighātabhūmi, Mānātimānaṁ vadate paneso; Etampi disvā na vivādayetha, Na hi tena suddhiṁ kusalā vadanti.</p>
+<p class="pali">Sūro yathā rājakhādāya puṭṭho, Abhigajjameti paṭisūramicchaṁ; Yeneva so tena palehi sūra, Pubbeva natthi yadidaṁ yudhāya.</p>
+<p class="pali">Ye diṭṭhimuggayha vivādayanti, Idameva saccanti ca vādayanti; Te tvaṁ vadassū na hi tedha atthi, Vādamhi jāte paṭisenikattā.</p>
+<p class="pali">Visenikatvā pana ye caranti, Diṭṭhīhi diṭṭhiṁ avirujjhamānā; Tesu tvaṁ kiṁ labhetho pasūra, Yesīdha natthī paramuggahītaṁ.</p>
+<p class="pali">Atha tvaṁ pavitakkamāgamā, Manasā diṭṭhigatāni cintayanto; Dhonena yugaṁ samāgamā, Na hi tvaṁ sakkhasi sampayātaveti. Pasūrasuttaṁ aṭṭhamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.8/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.8</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Mỗi người một chân lý (828-829).** Họ nói: "Chính ở đây là trong sạch." Phần đông "đã đi theo những chân lý riêng biệt."

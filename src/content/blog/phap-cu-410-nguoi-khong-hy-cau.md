@@ -39,6 +39,17 @@ Các Tỳ-kheo bàn tán rằng nghe lời dặn ấy, thấy Tôn giả vẫn c
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 410: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Āsā yassa na vijjanti,<br/>asmiṁ loke paramhi ca;<br/>Nirāsāsaṁ visaṁyuttaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Người không có hy cầu,<br/>Đời này và đời sau,<br/>Không hy cầu, giải thoát,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp410/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ then chốt của bài kệ là <span class="pali">āsā</span> - sự mong cầu, hy vọng có được. Người được gọi là Bà-la-môn không còn mong cầu gì ở đời này lẫn đời sau (<span class="pali">asmiṁ loke paramhi ca</span>), không còn ham muốn (<span class="pali">nirāsāsaṁ</span>) và không còn bị trói buộc (<span class="pali">visaṁyuttaṁ</span>).

@@ -48,6 +48,17 @@ Hôm sau, các Tỳ-kheo vào làng, đến hội đường thì không còn ai 
 
 <p class="kinh-note">Bản Hán <span class="han">法句經</span> phẩm Hoa Hương không chia kệ trùng khít với Pāḷi: cặp Dhp 47–48 (cùng mở bằng hình ảnh "mải hái hoa") được diễn gọn quanh câu trên — <em>thân như hoa héo rụng, cái chết ập đến như dòng nước xiết</em>, đúng ảnh "nước lụt cuốn đi" của câu Pāḷi. Riêng sắc thái của Dhp 48 — <strong>các dục chưa thỏa mãn</strong> — được câu kế tiếp nhấn mạnh: <span class="han">貪欲無厭</span> (<em>tham dục vô yếm</em> = lòng tham muốn không biết chán), chính là cái lõi <span class="pali">atitta kāmesu</span> trong kệ.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 48: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Patipūjikakumārivatthu<br/>Pupphāni heva pacinantaṁ,<br/>byāsattamanasaṁ naraṁ;<br/>Atittaññeva kāmesu,<br/>antako kurute vasaṁ.</p>
+<p class="viet">Người nhặt các loại hoa,<br/>Ý đắm say, tham nhiễm,<br/>Các dục chưa thỏa mãn,<br/>Đã bị chết chinh phục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp48/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xây trên một hình ảnh đời thường: một người cúi xuống **hái hoa** (<span class="pali">pupphāni pacinantaṁ</span>), tâm trí **dính mắc, cuốn theo** (<span class="pali">byāsattamanasaṁ</span>) những bông hoa trong tay. "Hoa" ở đây là ẩn dụ cho các dục lạc của năm giác quan — cái đẹp để ngắm, tiếng hay để nghe, những thứ ta mải mê gom góp. Vấn đề không nằm ở bông hoa, mà ở chỗ tâm bị hút sạch vào đó đến mức quên mất mình đang đứng ở đâu, còn bao nhiêu thời gian.

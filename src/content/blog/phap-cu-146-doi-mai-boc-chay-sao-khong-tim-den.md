@@ -47,6 +47,17 @@ Bấy giờ Ngài mới ôn tồn dạy: các cô đã đến với tâm phóng 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hà hỉ? Hà tiếu? Mệnh thường sí nhiên, thâm tệ u minh, như bất cầu đĩnh.</em><br/>
 <strong>Nghĩa từ:</strong> 何 <em>hà</em> = gì, nào · 喜 <em>hỉ</em> = vui mừng · 笑 <em>tiếu</em> = cười · 命 <em>mệnh</em> = mạng sống, cuộc đời · 常 <em>thường</em> = luôn, mãi · 熾然 <em>sí nhiên</em> = bốc cháy rừng rực (熾 <em>sí</em> = lửa cháy dữ) · 深 <em>thâm</em> = sâu · 弊 <em>tệ</em> = che lấp, trùm phủ · 幽冥 <em>u minh</em> = tối tăm mờ mịt · 求 <em>cầu</em> = tìm cầu · 錠 <em>định</em> (cũng đọc <em>đĩnh</em>) = cây đèn có chân (so: 錠光佛 Định Quang Phật = Phật Nhiên Đăng).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 146: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ko nu hāso kimānando,<br/>niccaṁ pajjalite sati;<br/>Andhakārena onaddhā,<br/>padīpaṁ na gavesatha.</p>
+<p class="viet">Cười gì, hân hoan gì,<br/>Khi đời mãi bị thiêu?<br/>Bị tối tăm bao trùm,<br/>Sao không tìm ngọn đèn?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp146/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt một câu hỏi tưởng như vô lý mà lại rất đúng với cảnh các cô say rượu: nhà đang cháy mà vẫn cười đùa trong đó. Hình ảnh then chốt là <span class="pali">pajjalite</span> — "đang bốc cháy". Đức Phật không nói một đám cháy cụ thể nào, mà nói về cả đời sống bị thiêu đốt không ngừng (<span class="pali">niccaṁ</span>, "thường hằng") bởi những ngọn lửa bên trong: lửa tham, lửa sân, lửa si; và bên ngoài là lửa già, bệnh, chết. Giữa ngọn lửa ấy, cái cười phóng dật (<span class="pali">hāsa</span>) và niềm vui hời hợt (<span class="pali">ānanda</span>) chỉ là quên lãng, không phải an ổn.

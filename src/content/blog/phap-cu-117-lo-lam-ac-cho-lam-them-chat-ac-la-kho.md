@@ -47,6 +47,17 @@ Khi chư Tăng hay biết và trình lên, Đức Phật cho gọi Seyyasaka đ�
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ như câu Pāḷi, nhưng cùng một ý: kẻ đắm chìm làm ác <em>lặp đi lặp lại</em> (數數 — đối ứng với <span class="pali">punappunaṁ</span>) và <em>ưa thích</em> việc ấy (快欲 — đối ứng <span class="pali">chanda</span>) thì quả báo tự nhiên dồn đến (罪報自然 — đối ứng <span class="pali">dukkho pāpassa uccayo</span>).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 117: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Seyyasakattheravatthu<br/>Pāpañce puriso kayirā,<br/>Na naṁ kayirā punappunaṁ;<br/>Na tamhi chandaṁ kayirātha,<br/>Dukkho pāpassa uccayo.</p>
+<p class="viet">Nếu người làm điều ác,<br/>Chớ tiếp tục làm thêm.<br/>Chớ ước muốn điều ác,<br/>Chứa ác, tất chịu khổ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp117/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ không nói đến người cố ý gieo ác từ đầu, mà nói đến người đã **lỡ** làm. Vế đầu — <span class="pali">pāpañce puriso kayirā</span>, "nếu một người có làm điều ác" — đặt ra một tình huống đã rồi. Điều Đức Phật nhấn mạnh nằm ở ba vế sau, và cả ba đều là lời khuyên về cách ứng xử *sau* khi đã lỡ.

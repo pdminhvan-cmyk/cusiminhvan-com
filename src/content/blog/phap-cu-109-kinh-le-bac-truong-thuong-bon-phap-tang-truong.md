@@ -50,6 +50,17 @@ Bình minh ngày thứ tám, đứa bé được đặt trước Thế Tôn đ�
 
 <p class="kinh-note">Bản Hán liệt kê bốn pháp theo thứ tự <em>sắc – lực – thọ – an</em> (色力壽而安), hơi khác thứ tự Pāḷi <em>āyu – vaṇṇa – sukha – bala</em> (thọ – sắc – lạc – lực). Nội dung bốn pháp là một; chỉ khác cách sắp xếp khi dịch.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 109: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Āyuvaḍḍhanakumāravatthu<br/>Abhivādanasīlissa,<br/>niccaṁ vuḍḍhāpacāyino;<br/>Cattāro dhammā vaḍḍhanti,<br/>āyu vaṇṇo sukhaṁ balaṁ.</p>
+<p class="viet">Thường tôn trọng, kính lễ<br/>Bậc kỳ lão trưởng thượng,<br/>Bốn pháp được tăng trưởng :<br/>Thọ, sắc, lạc, sức mạnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp109/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ nêu một nhân — quả rất gọn. Nhân là hai nết: <span class="pali">abhivādanasīla</span> — thói quen cúi đầu đảnh lễ, và <span class="pali">vuḍḍhāpacāyana</span> — thường tôn kính bậc trưởng thượng (người lớn tuổi hạ, lớn về giới đức, về trí tuệ). Quả là bốn pháp cùng tăng trưởng (<span class="pali">cattāro dhammā vaḍḍhanti</span>): <span class="pali">āyu</span> (thọ mạng), <span class="pali">vaṇṇa</span> (sắc đẹp, uy nghi), <span class="pali">sukha</span> (an lạc) và <span class="pali">bala</span> (sức mạnh).

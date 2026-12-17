@@ -47,6 +47,17 @@ Về sau các tỳ-kheo hỏi Phật những người trong chuyện tái sinh v
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hữu thức đọa bào thai, ác giả nhập địa ngục; hành thiện thượng thăng thiên, vô vi đắc nê-hoàn.</em><br/>
 <strong>Nghĩa từ:</strong> 有識 <em>hữu thức</em> = loài có thức, chúng sinh · 墮 <em>đọa</em> = rơi vào · 胞胎 <em>bào thai</em> = thai bào, bụng mẹ · 惡者 <em>ác giả</em> = kẻ làm ác · 地獄 <em>địa ngục</em> = địa ngục · 昇天 <em>thăng thiên</em> = lên cõi trời · 無為 <em>vô vi</em> = bậc đã dứt pháp hữu vi (tương đương "vô lậu") · 泥洹 <em>nê-hoàn</em> = Niết-bàn (phiên âm cổ của Nibbāna).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 126: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Maṇikārakulūpakatissattheravatthu<br/>Gabbhameke uppajjanti,<br/>nirayaṁ pāpakammino;<br/>Saggaṁ sugatino yanti,<br/>parinibbanti anāsavā.</p>
+<p class="viet">Một số sinh bào thai,<br/>Kẻ ác sinh địa ngục,<br/>Người thiện lên cõi trời,<br/>Vô lậu chứng Niết Bàn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp126/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ ra bốn hướng đi của một chúng sinh sau khi chết, mỗi hướng do một thứ nghiệp dẫn. "Một số sinh bào thai" (<span class="pali">gabbha</span>) — trở lại làm người, vào lại bụng mẹ, tiếp tục kiếp nhân gian. "Kẻ ác sinh địa ngục" (<span class="pali">niraya</span>) — ai gieo ác nghiệp nặng thì đọa xuống khổ cảnh. "Người thiện lên cõi trời" (<span class="pali">sagga</span>, thiện thú <span class="pali">sugati</span>) — ai tạo phước thì sinh về thiên giới. Ba cảnh ấy đều còn nằm trong vòng luân hồi: hết nghiệp thì lại chuyển, cõi trời cũng chưa phải chỗ dừng.

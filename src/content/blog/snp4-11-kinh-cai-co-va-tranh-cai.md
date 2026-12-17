@@ -67,6 +67,74 @@ Kinh không có văn xuôi; gồm kệ 866-881 theo TTPV (số SuttaCentral 862-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.11 - Kinh Cãi Cọ và Tranh Cãi: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">11. KALAHAVIVĀDASUTTAṂ</p>
+<p class="viet">11. KINH CÃI CỌ VÀ TRANH CÃI</p>
+<p class="pali">866. Kuto pahūtā kalahā vivādā<br/>paridevasokā sahamaccharā ca,<br/>mānātimānā sahapesunā ca<br/>kuto pahūtā te tadiṅgha brūhi.</p>
+<p class="viet">866. Từ đâu khởi sanh các sự cãi cọ, các sự tranh cãi,<br/>các sự than vãn, các nỗi sầu muộn, và thêm các sự bỏn xẻn,<br/>các sự ngã mạn, và ngã mạn thái quá, rồi thêm các việc nói đâm thọc?<br/>Từ đâu chúng khởi sanh? Nào, xin Ngài hãy nói về điều ấy.</p>
+<p class="pali">867. Piyā pahūtā kalahā vivādā<br/>paridevasokā sahamaccharā ca,<br/>mānātimānā sahapesunā1 ca<br/>macchiriyayuttā kalahā vivādā<br/>vivādajātesu ca pesunāni.</p>
+<p class="viet">867. Từ vật được yêu thương, khởi sanh các sự cãi cọ, các sự tranh cãi,<br/>các sự than vãn, các nỗi sầu muộn, và thêm các sự bỏn xẻn,<br/>các sự ngã mạn, và ngã mạn thái quá, rồi thêm các việc nói đâm thọc.<br/>Các sự cãi cọ, các sự tranh cãi là có liên quan đến sự bỏn xẻn.<br/>Và ở các cuộc tranh cãi đã được sanh ra, có các việc nói đâm thọc.</p>
+<p class="pali">868. Piyāsu lokasmiṃ kutonidānā<br/>ye cāpi lobhā vicaranti loke,<br/>āsā ca niṭṭhā ca kutonidānā<br/>ye samparāyāya narassa honti.</p>
+<p class="viet">868. Vậy các vật được yêu thương ở thế gian có căn nguyên từ đâu, và cũng do tham chúng (loài người) sống ở thế gian? Mong mỏi và sự thành tựu (của mong mỏi),―(nhân) đưa đến đời sống kế tiếp của con người,―có căn nguyên từ đâu?</p>
+<p class="pali">869. Chandanidānāni piyāni loke<br/>ye cāpi lobhā vicaranti loke,<br/>āsā ca niṭṭhā ca itonidānā<br/>ye samparāyāya narassa honti.</p>
+<p class="viet">869. Các vật được yêu thương ở thế gian có mong muốn là căn nguyên, và cũng do tham chúng (loài người) sống ở thế gian. Mong mỏi và sự thành tựu (của mong mỏi),―(nhân) đưa đến đời sống kế tiếp của con người,―có căn nguyên từ đây (sự mong muốn).</p>
+<p class="pali">870. Chando nu lokasmiṃ kutonidāno<br/>vinicchayā vāpi kuto pahūtā,<br/>kodho mosavajjañca kathaṃkathā ca<br/>ye vāpi dhammā samaṇena vuttā.</p>
+<p class="viet">870. Vậy mong muốn ở thế gian có căn nguyên từ đâu?<br/>Hoặc luôn cả các phán đoán được khởi sanh từ đâu?<br/>Sự giận dữ, lời nói giả dối, và sự nghi ngờ,<br/>hoặc luôn cả các pháp nào đã được bậc Sa-môn nói đến?</p>
+<p class="pali">871. Sātaṃ asātanti yamāhu loke<br/>tamupanissāya pahoti chando,<br/>rūpesu disvā vibhavaṃ bhavañca<br/>vinicchayaṃ kurute jantu loke.</p>
+<p class="viet">871. Khoái lạc, không khoái lạc là điều người ở thế gian đã nói;<br/>nương tựa vào điều ấy, mong muốn khởi sanh.<br/>Sau khi nhìn thấy sự biến mất và sự hình thành ở các sắc,<br/>con người ở thế gian tiến hành sự phán đoán.</p>
+<p class="pali">872. Kodho mosavajjañca kathaṃkathā ca<br/>etepi dhammā dvayameva sante,<br/>kathaṃkathī ñāṇapathāya sikkhe<br/>ñatvā pavuttā samaṇena dhammā.</p>
+<p class="viet">872. Sự giận dữ, lời nói giả dối, và sự nghi ngờ,<br/>các pháp này (sanh lên) trong khi cặp đôi có mặt.<br/>Kẻ có sự nghi ngờ nên học tập theo lộ trình của trí.<br/>Các pháp đã được bậc Sa-môn nói lên sau khi Ngài đã biết.</p>
+<p class="pali">873. Sātaṃ asātañca kutonidānā<br/>kismiṃ asante na bhavanti hete,<br/>vibhavaṃ bhavañcāpi yametamatthaṃ<br/>etaṃ me pabrūhi yatonidānaṃ.</p>
+<p class="viet">873. Khoái lạc và không khoái lạc có căn nguyên từ đâu?<br/>Khi cái gì không có mặt, thì hai pháp này không có mặt?<br/>Về sự biến mất và sự hình thành, điều nào là ý nghĩa,<br/>xin ngài hãy nói cho tôi điều ấy có căn nguyên từ đâu?</p>
+<p class="pali">874. Phassanidānaṃ sātaṃ asātaṃ<br/>phasse asante na bhavanti hete,<br/>vibhavaṃ bhavañcāpi yametamatthaṃ<br/>etaṃ te pabrūmi itonidānaṃ.</p>
+<p class="viet">874. Khoái lạc và không khoái lạc có xúc là căn nguyên.<br/>Khi xúc không có mặt, hai pháp này không có mặt.<br/>Về sự biến mất và sự hình thành, điều nào là ý nghĩa,<br/>Ta nói cho ngươi điều ấy có căn nguyên từ đây.</p>
+<p class="pali">875. Phasso nu lokasmiṃ kutonidāno<br/>pariggahā cāpi kuto pahūtā,<br/>kismiṃ asante na mamattamatthi<br/>kismiṃ vibhūte na phusanti phassā.</p>
+<p class="viet">875. Vậy xúc ở thế gian có căn nguyên từ đâu?<br/>Và các sự bám giữ được khởi sanh từ đâu?<br/>Khi cái gì không có mặt, thì không có trạng thái chấp là của tôi?<br/>Khi cái gì bị biến mất, thì các xúc không xúc chạm?</p>
+<p class="pali">876. Nāmañca rūpañca paṭicca phassā<br/>icchānidānāni pariggahāni,<br/>icchāya santyā na mamattamatthi<br/>rūpe vibhūte na phusanti phassā.</p>
+<p class="viet">876. Các xúc tùy thuộc vào danh và sắc.<br/>Và các sự bám giữ có ước muốn là căn nguyên.<br/>Khi ước muốn không có mặt thì không có trạng thái chấp là của tôi.<br/>Khi sắc bị biến mất, thì các xúc không xúc chạm.</p>
+<p class="pali">877. Kathaṃ sametassa vibhoti rūpaṃ<br/>sukhaṃ dukhaṃ vāpi kathaṃ vibhoti,<br/>etaṃ me brūhi yathā vibhoti<br/>taṃ jānissāma iti me mano ahū.</p>
+<p class="viet">877. Đối với vị đã thành đạt thế nào thì sắc biến mất?<br/>Hạnh phúc hoặc luôn cả khổ đau biến mất thế nào?<br/>Xin ngài hãy nói cho tôi việc ấy biến mất ra sao,<br/>chúng tôi nên biết điều ấy, ý nghĩ của tôi đã là thế ấy.</p>
+<p class="pali">878. Na saññasaññī na visaññasaññī<br/>nopi asaññī na vibhūtasaññī,<br/>evaṃ sametassa vibhoti rūpaṃ<br/>saññānidānā hi papañcasaṅkhā.</p>
+<p class="viet">878. Không phải là có tưởng ở tưởng, không phải là có tưởng ở tưởng sai lệch, cũng không phải là không có tưởng, không phải là có tưởng bị biến mất; đối với vị đã thành đạt như vậy thì sắc biến mất, bởi vì cái gọi là vọng tưởng có tưởng là căn nguyên.</p>
+<p class="pali">879. Yaṃ taṃ apucchimha akittayi no<br/>aññaṃ taṃ pucchāma tadiṅgha brūhi,<br/>ettāvataggaṃ nu vadanti heke<br/>yakkhassa suddhiṃ idha paṇḍitā se<br/>udāhu aññampi vadanti etto.</p>
+<p class="viet">879. Điều mà chúng tôi đã hỏi ngài, ngài đã trả lời chúng tôi. Chúng tôi hỏi ngài điều khác. Nào, xin Ngài hãy nói về điều ấy. Có phải một số bậc sáng suốt ở nơi đây nói rằng sự trong sạch của chúng sanh đến chừng này là cao nhất, hay là họ còn nói về điều khác so với điều này?</p>
+<p class="pali">880. Ettāvataggampi vadanti heke<br/>yakkhassa suddhiṃ idha paṇḍitā se,<br/>tesaṃ paneke samayaṃ vadanti<br/>anupādisese kusalā vadānā.</p>
+<p class="viet">880. Một số bậc sáng suốt ở nơi đây nói rằng sự trong sạch của chúng sanh chỉ đến chừng này là cao nhất. Trái lại, một số trong số đó nói về sự tịch diệt (đoạn kiến), tuyên bố là thiện xảo về trạng thái không còn dư sót.</p>
+<p class="pali">881. Ete ca ñatvā upanissitāti<br/>ñatvā munī nissaye so vimaṃsī,<br/>ñatvā vimutto na vivādameti<br/>bhavābhavāya na sameti dhīroti.</p>
+<p class="viet">881. Và sau khi nhận biết những người này là những kẻ nương tựa,<br/>sau khi nhận biết, bậc hiền trí ấy có sự cân nhắc về các sự nương tựa,<br/>sau khi nhận biết, bậc đã được giải thoát không đi đến tranh cãi,<br/>bậc sáng trí không đi đến tái sanh ở hữu và phi hữu.</p>
+<p class="pali">Kalahavivādasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Cãi Cọ và Tranh Cãi.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#11" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.11) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.11 Kalahavivādasutta</p>
+<p class="pali">“Kutopahūtā kalahā vivādā, Paridevasokā sahamaccharā ca; Mānātimānā sahapesuṇā ca, Kutopahūtā te tadiṅgha brūhi”.</p>
+<p class="pali">“Piyappahūtā kalahā vivādā, Paridevasokā sahamaccharā ca; Mānātimānā sahapesuṇā ca, Maccherayuttā kalahā vivādā; Vivādajātesu ca pesuṇāni”.</p>
+<p class="pali">“Piyā su lokasmiṁ kutonidānā, Ye cāpi lobhā vicaranti loke; Āsā ca niṭṭhā ca kutonidānā, Ye samparāyāya narassa honti”.</p>
+<p class="pali">“Chandānidānāni piyāni loke, Ye cāpi lobhā vicaranti loke; Āsā ca niṭṭhā ca itonidānā, Ye samparāyāya narassa honti”.</p>
+<p class="pali">“Chando nu lokasmiṁ kutonidāno, Vinicchayā cāpi kutopahūtā; Kodho mosavajjañca kathaṅkathā ca, Ye vāpi dhammā samaṇena vuttā”.</p>
+<p class="pali">“Sātaṁ asātanti yamāhu loke, Tamūpanissāya pahoti chando; Rūpesu disvā vibhavaṁ bhavañca, Vinicchayaṁ kubbati jantu loke.</p>
+<p class="pali">Kodho mosavajjañca kathaṅkathā ca, Etepi dhammā dvayameva sante; Kathaṅkathī ñāṇapathāya sikkhe, Ñatvā pavuttā samaṇena dhammā”.</p>
+<p class="pali">“Sātaṁ asātañca kutonidānā, Kismiṁ asante na bhavanti hete; Vibhavaṁ bhavañcāpi yametamatthaṁ, Etaṁ me pabrūhi yatonidānaṁ”.</p>
+<p class="pali">“Phassanidānaṁ sātaṁ asātaṁ, Phasse asante na bhavanti hete; Vibhavaṁ bhavañcāpi yametamatthaṁ, Etaṁ te pabrūmi itonidānaṁ”.</p>
+<p class="pali">“Phasso nu lokasmi kutonidāno, Pariggahā cāpi kutopahūtā; Kismiṁ asante na mamattamatthi, Kismiṁ vibhūte na phusanti phassā”.</p>
+<p class="pali">“Nāmañca rūpañca paṭicca phasso, Icchānidānāni pariggahāni; Icchāyasantyā na mamattamatthi, Rūpe vibhūte na phusanti phassā”.</p>
+<p class="pali">“Kathaṁ sametassa vibhoti rūpaṁ, Sukhaṁ dukhañcāpi kathaṁ vibhoti; Etaṁ me pabrūhi yathā vibhoti, Taṁ jāniyāmāti me mano ahu”.</p>
+<p class="pali">“Na saññasaññī na visaññasaññī, Nopi asaññī na vibhūtasaññī; Evaṁ sametassa vibhoti rūpaṁ, Saññānidānā hi papañcasaṅkhā”.</p>
+<p class="pali">“Yaṁ taṁ apucchimha akittayī no, Aññaṁ taṁ pucchāma tadiṅgha brūhi; Ettāvataggaṁ nu vadanti heke, Yakkhassa suddhiṁ idha paṇḍitāse; Udāhu aññampi vadanti etto”.</p>
+<p class="pali">“Ettāvataggampi vadanti heke, Yakkhassa suddhiṁ idha paṇḍitāse; Tesaṁ paneke samayaṁ vadanti, Anupādisese kusalā vadānā.</p>
+<p class="pali">Ete ca ñatvā upanissitāti, Ñatvā munī nissaye so vimaṁsī; Ñatvā vimutto na vivādameti, Bhavābhavāya na sameti dhīro”ti. Kalahavivādasuttaṁ ekādasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.11/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.11</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Căn nguyên của cãi cọ (866-869).** "Các sự cãi cọ, các sự tranh cãi là có liên quan đến sự bỏn xẻn." Vật được yêu thương "có mong muốn là căn nguyên".

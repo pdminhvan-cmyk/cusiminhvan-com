@@ -54,6 +54,41 @@ Kinh toàn bằng kệ (255-259), không có văn xuôi. Đề tài bạn hữu 
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#03" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.3/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.3 - Kinh Hổ Thẹn: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">3. HIRISUTTAṂ</p>
+<p class="viet">3. KINH HỔ THẸN</p>
+<p class="pali">255. Hiriṃ tarantaṃ vijigucchamānaṃ<br/>sakhāhamasmi iti bhāsamānaṃ,<br/>sayhāni kammāni anādiyantaṃ<br/>neso mamanti iti taṃ vijaññā.</p>
+<p class="viet">255. Kẻ (nào) vượt qua sự hổ thẹn, kinh tởm sự hổ thẹn, trong khi nói rằng: Tôi là bạn, (nhưng) không nhận lấy các việc làm trong khả năng, nên nhận biết về kẻ ấy rằng: Người này không là (bạn) của tôi.</p>
+<p class="pali">256. Ananvayaṃ piyaṃ vācaṃ yo mittesu pakubbati,<br/>akarontaṃ bhāsamānaṃ parijānanti paṇḍitā.</p>
+<p class="viet">256. Kẻ nào thể hiện lời nói trìu mến ở giữa bạn bè nhưng không làm theo, các bậc sáng suốt biết rõ là kẻ nói mà không làm.</p>
+<p class="pali">257. Na so mitto yo sadā appamatto<br/>bhedāsaṅkī randhamevānupassī,<br/>yasmiñca seti urasīva putto<br/>sa ve mitto so parehi abhejjo.</p>
+<p class="viet">257. Kẻ nào thường xuyên chú ý, nghi ngờ sự chia rẽ, chuyên soi mói khuyết điểm, kẻ ấy không phải là bạn. Và ở người nào (có thể) trông cậy được tựa như đứa con trai nằm dựa vào ngực (cha), người ấy quả thật là bạn, người ấy không bị chia cắt bởi những kẻ khác.</p>
+<p class="pali">258. Pāmujjakaraṇaṃ ṭhānaṃ pasaṃsāvahanaṃ sukhaṃ,<br/>phalānisaṃso bhāveti vahanto porisaṃ dhuraṃ.</p>
+<p class="viet">258. Trong khi gồng gánh phận sự của nam nhân, người mong cầu Quả Vị làm tăng trưởng (sự tinh tấn), nền tảng tạo ra sự hoan hỷ, (làm tăng trưởng) sự an lạc (Niết Bàn), nguồn mang lại sự khen ngợi.</p>
+<p class="pali">259. Pavivekarasaṃ pītvā rasaṃ upasamassa ca,<br/>niddaro hoti nippāpo dhammapīti rasaṃ pibanti.</p>
+<p class="viet">259. Sau khi đã uống hương vị của sự ẩn cư và hương vị của sự an tịnh, người uống hương vị hoan hỷ của Giáo Pháp trở nên không còn buồn bực, không còn ác xấu.</p>
+<p class="pali">Hirisuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Hổ Thẹn.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#03" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.3) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.3 Hirisutta</p>
+<p class="pali">Hiriṁ tarantaṁ vijigucchamānaṁ, Tavāhamasmi iti bhāsamānaṁ; Sayhāni kammāni anādiyantaṁ, Neso mamanti iti naṁ vijaññā.</p>
+<p class="pali">Ananvayaṁ piyaṁ vācaṁ, yo mittesu pakubbati; Akarontaṁ bhāsamānaṁ, parijānanti paṇḍitā.</p>
+<p class="pali">Na so mitto yo sadā appamatto, Bhedāsaṅkī randhamevānupassī; Yasmiñca seti urasīva putto, Sa ve mitto yo parehi abhejjo.</p>
+<p class="pali">Pāmujjakaraṇaṁ ṭhānaṁ, pasaṁsāvahanaṁ sukhaṁ; Phalānisaṁso bhāveti, vahanto porisaṁ dhuraṁ.</p>
+<p class="pali">Pavivekarasaṁ pitvā, Rasaṁ upasamassa ca; Niddaro hoti nippāpo, Dhammapītirasaṁ pivanti. Hirisuttaṁ tatiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.3/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.3</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Kẻ không biết hổ thẹn (kệ 255).** Đó là kẻ "vượt qua sự hổ thẹn, kinh tởm sự hổ thẹn", miệng nói "Tôi là bạn" nhưng "không nhận lấy các việc làm trong khả năng". Nên biết: "Người này không là (bạn) của tôi."

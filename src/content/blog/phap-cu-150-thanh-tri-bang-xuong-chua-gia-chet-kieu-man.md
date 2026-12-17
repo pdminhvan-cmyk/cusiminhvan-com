@@ -50,6 +50,17 @@ Thấy tâm nàng đã chín, Đức Phật dẫn nàng vào pháp quán Minh S�
 
 <p class="kinh-note">Bản Hán 法句經 lấy hình ảnh <span class="han">身為如城</span> — "thân như một tòa thành" — khớp với <span class="pali">aṭṭhīnaṁ nagaraṁ</span> (thành bằng xương) của Pāḷi. Hai chữ cất chứa trong thành, Hán ghi <span class="han">恚慢</span> (sân, mạn), Pāḷi nêu đủ hơn bốn thứ: <span class="pali">jarā</span> (già), <span class="pali">maccu</span> (chết), <span class="pali">māno</span> (mạn), <span class="pali">makkho</span> (gièm pha, dối trá). SuttaCentral xếp câu Hán này là Verse 322.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 150: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Janapadakalyāṇīrūpanandātherīvatthu<br/>Aṭṭhīnaṁ nagaraṁ kataṁ,<br/>maṁsalohitalepanaṁ;<br/>Yattha jarā ca maccu ca,<br/>māno makkho ca ohito.</p>
+<p class="viet">Thành này làm bằng xương,<br/>Quét tô bằng thịt máu,<br/>Ở đây già và chết,<br/>Mạn, lừa đảo chất chứa.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp150/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trung tâm của bài kệ là một phép ẩn dụ gai góc: thân người được ví như một <span class="pali">nagara</span> — một tòa thành. Thành ấy không xây bằng đá, mà **dựng khung bằng xương** (<span class="pali">aṭṭhīnaṁ</span>) rồi **trát mặt ngoài bằng thịt và máu** (<span class="pali">maṁsalohitalepana</span>). Lớp da thịt ta chăm chút, tô điểm mỗi ngày, trong câu kệ chỉ là lớp vữa phủ lên một bộ cốt. Đây không phải lời nói để ghê sợ thân xác, mà để nhìn nó đúng như nó là.

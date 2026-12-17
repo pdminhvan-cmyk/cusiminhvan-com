@@ -48,6 +48,17 @@ Họ đem chuyện bạch lên Đức Phật. Nhân đó, Thế Tôn không qu�
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ảnh dụ với câu Pāḷi: <span class="pali">dabbī</span> (cái muỗng/gáo) được dịch là <span class="han">瓢</span> (biều — gáo múc), <span class="pali">sūparasa</span> (vị canh) là <span class="han">味</span> (vị). "Kẻ ngu tối tăm gần bậc trí, như cái gáo múc canh; dù quen gần đã lâu, vẫn chẳng biết vị Pháp." SuttaCentral xếp câu Hán này là Verse 224.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 64: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Udāyittheravatthu<br/>Yāvajīvampi ce bālo,<br/>paṇḍitaṁ payirupāsati;<br/>Na so dhammaṁ vijānāti,<br/>dabbī sūparasaṁ yathā.</p>
+<p class="viet">Người ngu, dầu trọn đời,<br/>Thân cận người có trí,<br/>Không biết được Chánh pháp,<br/>Như muỗng với vị canh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp64/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên hai hình ảnh chồng khít lên nhau. Lớp thứ nhất là người: kẻ ngu (<span class="pali">bāla</span>) ngồi hầu gần, phụng sự (<span class="pali">payirupāsati</span>) bậc trí (<span class="pali">paṇḍita</span>) — không phải một buổi, mà *trọn đời* (<span class="pali">yāvajīvaṁ</span>). Khoảng cách vật lý đã rút xuống tận không; thầy giỏi ở ngay trước mặt. Vậy mà vế thứ ba kết lại một chữ lạnh: *vẫn không biết Chánh pháp* (<span class="pali">na so dhammaṁ vijānāti</span>). Gần, lâu, nhưng không thấm.

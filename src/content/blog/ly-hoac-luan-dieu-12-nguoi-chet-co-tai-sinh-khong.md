@@ -40,6 +40,25 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu hà dị hồ. Mưu tử viết. Sở vị vô nhất nhật chi thiện. Nhi vấn chung thân chi dự giả dã. Hữu đạo tuy tử thần quy phúc đường. Vi ác ký tử thần đương kỳ ương. Ngu phu ám ư thành sự. Hiền trí dự ư vị manh. Đạo dữ bất đạo như kim tỷ thảo. Thiện chi dữ phúc như bạch phương hắc. Yên đắc bất dị. Nhi ngôn hà dị hồ.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3b10-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
+## Toàn văn điều 12
+
+<div class="kinh"><div class="kinh-head">Điều 12 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。佛道言。人死當復更生。僕不信此之審也。牟子曰。人臨死。其家上屋呼之。死已復呼。誰或曰呼其魂魄。牟子曰。神還則生。不還神何之呼。曰成鬼神。牟子曰是也。魂神固不滅矣。但身自朽爛耳。身譬如五穀之根葉。魂神如五穀之種實。根葉生必當死。種實豈有終已。得道身滅耳。老子曰。吾所以有大患。以吾有身也。若吾無身吾有何患。又曰。功遂身退天之道也。或曰。為道亦死。不為亦死。有何異乎。牟子曰。所謂無一日之善。而問終身之譽者也。有道雖死神歸福堂。為惡既死神當其殃。愚夫闇於成事。賢智豫於未萌。道與不道如金比草。善之與福如白方黑。焉得不異。而言何異乎。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3b10-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 12 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Phật đạo nói: Người chết rồi sẽ lại đầu thai sinh ra đời khác. Tôi không tin điều này là xác thực.”</p>
+<p class="viet">Mâu Tử đáp: “Người sắp chết, người nhà trèo lên nóc nhà hú gọi. Người đã chết rồi, lại gọi ai?”</p>
+<p class="viet">Người kia đáp: “Gọi hồn phách của người đó”.</p>
+<p class="viet">Mâu Tử nói: “Thần hồn quay về thì sống, không quay về thì thần hồn đi đâu?”</p>
+<p class="viet">Đáp: “Thành quỷ thần”.</p>
+<p class="viet">Mâu Tử nói: “Đúng thế. Hồn thần vốn không diệt, chỉ có thân xác tự mục nát mà thôi. Thân xác ví như gốc lá của ngũ cốc, hồn thần như hạt giống của ngũ cốc; gốc lá mọc lên ắt phải chết, hạt giống há lại có lúc mất đi sao? Kẻ đắc đạo thì thân diệt mà thôi. Lão Tử nói: ‘Ta sở dĩ có nỗi lo lớn, là vì ta có thân; nếu ta không có thân, ta còn lo gì?’. Lại nói: ‘Công thành danh toại, thân lui về, ấy là đạo trời vậy’.”</p>
+<p class="viet">Có người hỏi: “Tu đạo cũng chết, không tu đạo cũng chết, có gì khác biệt đâu?”</p>
+<p class="viet">Mâu Tử đáp: “Đây gọi là kẻ không có nổi một ngày làm thiện mà lại đòi hỏi tiếng thơm suốt đời vậy. Người có đạo tuy chết, thần hồn về nhà phúc; kẻ làm ác đã chết, thần hồn chịu tai ương. Kẻ ngu muội tăm tối khi việc đã thành, người hiền trí dự tính từ khi chưa nảy mầm. Người có đạo và không có đạo, như vàng so với cỏ; điều thiện cùng niềm phúc, như sắc trắng đối với sắc đen. Sao lại không khác biệt, mà lại bảo có gì khác đâu?”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi không tin người chết sẽ tái sinh. Mâu Tử dùng tục gọi hồn để chỉ ra rằng ai cũng tin có hồn thần; hồn thần không diệt, chỉ thân xác mục nát, như hạt giống còn mà lá cây rụng. Có đạo thì hồn thần về chỗ phúc, ác thì chịu tai ương.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

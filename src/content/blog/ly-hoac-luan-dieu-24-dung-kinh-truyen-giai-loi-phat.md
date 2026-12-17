@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Không phải cái biện của tôi, mà vì thấy rộng nên không lầm lẫn</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 24
+
+<div class="kinh"><div class="kinh-head">Điều 24 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。吾子以經傳理佛說。其辭富而義顯。其文熾而說美。得無非其誠是子之辯也。牟子曰。非吾辯也。見博故不惑耳。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b19-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 24 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Ông dùng kinh truyền để luận giải lời Phật, lời lẽ phong phú mà nghĩa lý hiển hiện, văn phong sắc sảo mà lý luận đẹp đẽ. Chẳng hay đó có phải là không từ lòng thành, mà chỉ là tài biện bác của ông sao?”</p>
+<p class="viet">Mâu Tử đáp: “Không phải cái biện của tôi, mà vì thấy rộng nên không lầm lẫn vậy.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi sao Mâu Tử dùng kinh truyện Nho để giảng lời Phật. Ông đáp không phải do tài biện luận của mình, mà vì đã hiểu đạo nên lời nói tự thông.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

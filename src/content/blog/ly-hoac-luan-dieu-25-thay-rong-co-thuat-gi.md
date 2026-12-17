@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Nhờ vào kinh Phật vậy. Khi tôi chưa hiểu kinh Phật, lòng còn mê muội hơn ông. Tuy tụng Ngũ Kinh nhưng chỉ coi đó là hoa mỹ, chưa thành quả thực. Từ khi tôi xem lời thuyết của kinh Phật, duyệt qua điều cốt yếu của Lão Tử, giữ tính khí điềm đạm, xem hành vi vô vi, nhìn lại việc đời như đứng bên giếng trời mà nhìn xuống khe núi, lên núi Tung núi Thái mà nhìn xuống gò đống vậy.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 25
+
+<div class="kinh"><div class="kinh-head">Điều 25 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。見博其有術乎。牟子曰。由佛經也。吾未解佛經之時。惑甚於子。雖誦五經適以為華。未成實矣。既吾覩佛經之說。覽老子之要。守恬憺之性。觀無為之行。還視世事。猶臨天井而闚溪谷。登嵩岱而見丘垤矣。五經則五味。佛道則五穀矣。吾自聞道以來。如開雲見白日。炬火入冥室焉。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b22-b28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 25 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Thấy rộng có phương thuật gì chăng?”</p>
+<p class="viet">Mâu Tử đáp: “Nhờ vào kinh Phật vậy. Khi tôi chưa hiểu kinh Phật, lòng còn mê muội hơn ông. Tuy tụng Ngũ Kinh nhưng chỉ coi đó là hoa mỹ, chưa thành quả thực. Từ khi tôi xem lời thuyết của kinh Phật, duyệt qua điều cốt yếu của Lão Tử, giữ tính khí điềm đạm, xem hành vi vô vi, nhìn lại việc đời như đứng bên giếng trời mà nhìn xuống khe núi, lên núi Tung núi Thái mà nhìn xuống gò đống vậy. Ngũ Kinh là năm vị, Phật đạo là năm ngũ cốc vậy. Tôi từ khi nghe đạo đến nay, như gạt mây thấy mặt trời, cầm đuốc lớn vào phòng tối vậy.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Hỏi Mâu Tử nhờ thuật gì mà hiểu rộng. Ông đáp nhờ kinh Phật: trước khi biết Phật pháp, ông còn mê mờ; khi đọc kinh Phật, nhìn lại sách Nho, Lão mới thấy rõ chỗ đúng sai.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

@@ -47,6 +47,17 @@ Thế là nhân lúc vị Phật Độc Giác đi khất thực, chàng đập n
 
 <p class="kinh-note">Bản Hán 法句經 là một truyền bản khác, không dịch sát từng chữ câu Pāḷi. Câu Hán ở đây giữ đúng <em>vế sau</em> của kệ — hình ảnh ngọn lửa âm ỉ đuổi theo, bùng lên thiêu đốt kẻ ngu (<span class="han">殃追自焚，罪成熾燃</span>) — tương ứng <span class="pali">ḍahantaṁ bālamanveti, bhasmacchannova pāvako</span>; còn hình ảnh "sữa chưa đông" của vế đầu thì bản Hán không đặt vào câu này.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 71: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ahipetavatthu<br/>Na hi pāpaṁ kataṁ kammaṁ,<br/>Sajjukhīraṁva muccati;<br/>Ḍahantaṁ bālamanveti,<br/>Bhasmacchannova pāvako.</p>
+<p class="viet">Nghiệp ác đã được làm,<br/>Như sữa, không đông ngay,<br/>Cháy ngầm theo kẻ ngu,<br/>Như lửa tro che đậy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp71/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh một chữ Pāḷi: <span class="pali">muccati</span> — "trổ ra, chín tới". Nghiệp ác vừa làm xong **không** <span class="pali">muccati</span> tức khắc. Đức Phật mượn một hình ảnh rất đời: sữa mới vắt khỏi bò còn ở dạng lỏng, phải có thời gian mới đông lại thành sữa chua. Cũng vậy, một việc ác làm hôm nay thường không giáng quả ngay hôm sau — và chính khoảng lặng đó đánh lừa kẻ ngu, khiến họ tưởng mình đã "thoát", tưởng việc ác là vô hại.

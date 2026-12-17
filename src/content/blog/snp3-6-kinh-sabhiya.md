@@ -107,6 +107,192 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#06" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.6 - Kinh Sabhiya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">6. SABHIYASUTTAṂ</p>
+<p class="viet">6. KINH SABHIYA</p>
+<p class="pali">Evaṃ me sutaṃ Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena kho pana samayena sabhiyassa paribbājakassa purāṇasālohitāya devatāya pañhā uddiṭṭhā honti: Yo te sabhiya samano vā brāhmaṇo vā ime pañhe puṭṭho vyākaroti, tassa santike brahmacariyaṃ careyyāsīti.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Rājagaha, ở Veḷuvana, nơi nuôi dưỡng các con sóc. Vào lúc bấy giờ, có vị Thiên nhân, trước đây là thân nhân cùng huyết thống của du sĩ ngoại đạo Sabhiya đã nêu lên những câu hỏi rằng: Này Sabhiya, vị Sa-môn hoặc Bà-la-môn nào (có thể) trả lời khi được ngươi hỏi những câu hỏi này, thỉ ngươi nên thực hành Phạm hạnh ở nơi vị ấy.</p>
+<p class="pali">Atha kho sabhiyo paribbajāko tassā devatāya santike te pañhe uggahetvā ye te samaṇabrāhmaṇā saṅghino gaṇino gaṇācariyā ñātā yasassino titthakarā sādhusammatā bahujanassa, seyyathīdaṃ: Pūraṇo kassapo makkhali gosālo ajito kesakambalo pakudho kaccāyano sañjayo bellaṭṭhiputto nigaṇṭho nātaputto. Te upasaṅkamitvā te pañhe pucchati, te sabhiyena paribbājakena pañhe puṭṭhā na sampāyanti, asampāyantā kopañca dosañca appaccayañca pātukaronti, api ca sabhiyaññeva paribbājakaṃ paṭipucchanti.</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã học những câu hỏi ấy ở nơi vị Thiên nhân ấy, rồi đã đi đến gặp những Sa-môn hoặc Bà-la-môn nào là những vị có hội chúng, có đồ chúng, là giáo thọ sư của tập thể, được biết tiếng, có danh vọng, là các giáo chủ, được nhiều người đánh giá cao, như là Pūraṇa Kassapa, Makkhalī Gosāla, Ajita Kesakambala, Pakudha Kaccāyana, Sañjaya Bellaṭṭhiputta, Nigaṇṭha Nātaputta, sau khi đến đã hỏi các vị ấy những câu hỏi. Các vị ấy, khi được du sĩ ngoại đạo Sabhiya hỏi những câu hỏi, thì không thể trả lời. Trong khi không thể trả lời, các vị ấy trở nên giận dữ, sân hận, tỏ vẻ sự bực bội, và thậm chí còn hỏi ngược lại chính du sĩ ngoại đạo Sabhiya nữa.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: Ye kho te bhonto samaṇabrāhmaṇā saṅghino gaṇino gaṇācariyā ñātā yasassino titthakarā sādhusammatā bahujanassa, seyyathīdaṃ: Pūraṇo kassapo pe nigaṇṭho nātaputto, te mayā pañhe puṭṭhā na sampāyanti, asampāyantā kopañca dosañca appaccayañca pātukaronti, api ca mamaññevettha paṭipucchanti, yannunāhaṃ hīnāyāvattitvā kāme paribhuñjeyyanti.</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã khởi ý điều này: Những Sa-môn hoặc Bà-la-môn nào là những vị có hội chúng, có đồ chúng, là giáo thọ sư của tập thể, được biết tiếng, có danh vọng, là các giáo chủ, được nhiều người đánh giá cao, như là Pūraṇa Kassapa, như trên Nigaṇṭha Nātaputta, các vị ấy khi được ta hỏi những câu hỏi, thì không thể trả lời. Trong khi không thể trả lời, các vị ấy trở nên giận dữ, sân hận, tỏ vẻ sự bực bội, thậm chí ở đây còn hỏi ngược lại chính ta nữa; có lẽ ta nên quay trở lại đời sống thấp kém và thọ hưởng các dục?</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: Ayampi samaṇo gotamo saṅghī ceva gaṇī ca gaṇācariyo ca ñāto yasassī titthakaro sādhusammato bahujanassa, yannūnāhaṃ samaṇaṃ gotamaṃ upasaṅkamitvā ime pañhe puccheyyanti.</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã khởi ý điều này: Sa-môn Gotama này cũng là vị có hội chúng, có đồ chúng, là giáo thọ sư của tập thể, được biết tiếng, có danh vọng, là giáo chủ, được nhiều người đánh giá cao, có lẽ ta nên đi đến gặp Sa-môn Gotama và hỏi những câu hỏi này?</p>
+<p class="pali">Atha kho sabhiyassa paribbajākassa etadahosi: Yepi kho te bhonto samaṇabrāhmaṇā jiṇṇā vuddhā mahallakā addhagatā vayo anuppattā therā rattaññū cirapabbajitā saṅghino gaṇino gaṇācariyā ñātā yasassino titthakarā sādhusammatā bahujanassa, seyyathīdaṃ: Pūraṇo kassapo pe nigaṇṭho nātaputto. Tepi mayā pañhe puṭṭhā na sampāyanti, asampāyantā kopañca dosañca appaccayañca pātukaronti, api ca maññevettha paṭipucchanti. Kiṃ pana me samaṇo gotamo ime pañhe puṭṭho vyākarissati, samaṇo hi gotamo daharo ceva jātiyā navo ca pabbajjāyāti.</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã khởi ý điều này: Thậm chí các ngài Sa-môn và Bà-la-môn già cả, lão niên, lớn tuổi, đã sống thọ, đã đạt đến đoạn cuối cuộc đời, là các vị trưởng lão, thâm niên, xuất gia đã lâu, có hội chúng, có đồ chúng, là giáo thọ sư của tập thể, được biết tiếng, có danh vọng, là các giáo chủ, được nhiều người đánh giá cao, như là Pūraṇa Kassapa, như trên Nigaṇṭha Nātaputta. Ngay cả các ngài ấy, khi được ta hỏi những câu hỏi, còn không thể trả lời. Trong khi không thể trả lời, các ngài ấy trở nên giận dữ, sân hận, tỏ vẻ sự bực bội, thậm chí ở đây còn hỏi ngược lại chính ta nữa. Vậy thì Sa-môn Gotama, khi được ta hỏi những câu hỏi này, sẽ có trả lời chăng? Bởi vì Sa-môn Gotama còn trẻ về tuổi tác và còn mới mẻ trong việc xuất gia.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: Samaṇo kho daharoti [na uññātabbo] na paribhotabbo daharopi cesa samaṇo gotamo mahiddhiko hoti mahānubhāvo, yannūnāhaṃ samaṇaṃ gotamaṃ upasaṅkamitvā ime pañhe puccheyyanti.</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã khởi ý điều này: Quả [không nên khi dễ,[ không nên xem thường vị Sa-môn còn trẻ; mặc dầu còn trẻ, nhưng Sa-môn Gotama ấy có đại thần lực, có đại oai lực; có lẽ ta nên đi đến gặp Sa-môn Gotama và hỏi những câu hỏi này?</p>
+<p class="pali">Atha kho sabhiyo paribbājako yena rājagahaṃ tena cārikaṃ pakkāmi. Anupubbena cārikaṃ caramāno yena rājagahaṃ veḷuvanaṃ kalandakanivāpo, yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavatā saddhiṃ sammodi, sammodanīyaṃ kathaṃ sārāṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho sabhiyo paribbājako bhagavantaṃ gāthāya ajjhabhāsi:</p>
+<p class="viet">Sau đó, du sĩ ngoại đạo Sabhiya đã ra đi du hành về phía thành Rājagaha, trong khi tuần tự du hành đã đi đến thành Rājagaha, Veḷuvana, nơi nuôi dưỡng các con sóc, và đã đi đến gặp đức Thế Tôn, sau khi đến đã tỏ vẻ thân thiện với đức Thế Tôn, sau khi trao đổi lời xã giao thân thiện rồi đã ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, du sĩ ngoại đạo Sabhiya đã nói với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="pali">513. Kaṅkhī vecikicchī āgamaṃ (iti sabhiyo)<br/>pañhe pucchituṃ abhikaṅkhamāno,<br/>tesantakaro bhavāhi pañhe me puṭṭho<br/>anupubbaṃ anudhammaṃ vyākarohi me.</p>
+<p class="viet">513. (Sabhiya nói) Có sự phân vân, có sự hoài nghi, tôi đã đi đến, trong khi mong muốn hỏi những câu hỏi, xin ngài hãy là người giải quyết dứt điểm chúng. Được tôi hỏi những câu hỏi, xin ngài hãy tuần tự trả lời tôi thuận theo pháp.</p>
+<p class="pali">514. Dūrato āgato si sabhiyā (ti bhagavā)<br/>pañhe pucchituṃ abhikaṅkhamāno,<br/>tesantakaro bhavāmi puṭṭho<br/>anupubbaṃ anudhammaṃ vyākaromi te.</p>
+<p class="viet">514. (Đức Thế Tôn nói) Này Sabhiya, ngươi đã từ xa đi đến, trong khi mong muốn hỏi những câu hỏi, Ta là người giải quyết dứt điểm chúng. Được hỏi, Ta (sẽ) tuần tự trả lời ngươi thuận theo pháp.</p>
+<p class="pali">515. Puccha maṃ sabhiya pañhaṃ yaṃ kiñci manasicchasi,<br/>tassa tasseva pañhassa ahaṃ antaṃ karomi te ti.</p>
+<p class="viet">515. Này Sabhiya ngươi hãy hỏi Ta bất cứ câu hỏi nào mà ngươi muốn ở trong tâm, Ta (sẽ) giải quyết dứt điểm từng câu hỏi một cho ngươi.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: Acchariyaṃ vata bho abbhutaṃ vata bho yaṃ vatāhaṃ aññesu samaṇabrāhmaṇesu okāsakammamattampi nālatthaṃ, taṃ me idaṃ samaṇena gotamena okāsakammaṃ katanti attamano pamodito udaggo pītisomanassajāto bhagavantaṃ pañhaṃ apucchi:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã khởi ý điều này: Thật là kỳ diệu! Thật là phi thường! Quả thật là việc mà ta đã không đạt được mảy may cơ hội ở các Sa-môn và Bà-la-môn khác, cơ hội ấy đã được tạo ra cho ta bởi Sa-môn Gotama. Được hoan hỷ, vui mừng, phấn khởi, sanh tâm phỉ lạc, du sĩ ngoại đạo Sabhiya đã hỏi đức Thế Tôn câu hỏi rằng:</p>
+<p class="pali">516. Kiṃ pattinamāhu bhikkhunaṃ (iti sabhiyo)<br/>sorataṃ kena kathañca dantamāhu,<br/>buddhoti kathaṃ pavuccati<br/>puṭṭho me bhagavā vyākarohi.</p>
+<p class="viet">516. (Sabhiya nói) Đã đạt được điều gì khiến người ta gọi là tỳ khưu? Do (thành tựu) cái gì (gọi là) khéo an tịnh? Và như thế nào được gọi là đã được huấn luyện? Như thế nào được gọi là đức Phật? Thưa đức Thế Tôn, được tôi hỏi, xin ngài hãy trả lời.</p>
+<p class="pali">517. Pajjena katena attanā (sabhiyāti bhagavā)<br/>parinibbānagato vitiṇṇakaṅkho,<br/>vibhavañca bhavañca vippahāya<br/>vusitavā khīṇapunabbhavo sa bhikkhu.</p>
+<p class="viet">517. (Đức Thế Tôn nói: Này Sabhiya,) vị đã tự mình thực hành theo đường lối, đã đi đến sự tịch diệt hoàn toàn (ô nhiễm), đã vượt qua sự hoài nghi, đã lìa bỏ (hai thái cực) phi hữu và hữu, đã được hoàn mãn, có sự tái sanh đã được cạn kiệt, vị ấy là tỳ khưu.</p>
+<p class="pali">518. Sabbattha upekkhako satīmā<br/>na so hiṃsati kañci sabbaloke,<br/>tiṇṇo samaṇo anāvilo<br/>ussadā yassa na santi sorato so.</p>
+<p class="viet">518. Vị hành xả trong mọi trường hợp, có niệm, vị ấy không hãm hại bất cứ ai ở toàn thể thế gian, vị đã vượt qua, được tịnh lặng, không bị vẩn đục, vị nào không có các (thái độ) kiêu ngạo, vị ấy là khéo an tịnh.</p>
+<p class="pali">519. Yassindriyāni bhāvitāni<br/>ajjhattaṃ bahiddhā ca sabbaloke,<br/>nibbijjha imaṃ parañca lokaṃ<br/>kālaṃ kaṅkhati bhāvito sa danto.</p>
+<p class="viet">519. Vị nào có các giác quan đã được tu tập, ở nội phần và ở ngoại phần, ở toàn thể thế gian, sau khi thấu triệt đời này và đời sau, vị đã được tu tập chờ đợi thời điểm, vị ấy là đã được huấn luyện.</p>
+<p class="pali">520. Kappāni viceyya kevalāni<br/>saṃsāraṃ ubhayaṃ cutūpapātaṃ,<br/>vigatarajamanaṅgaṇaṃ visuddhaṃ<br/>pattaṃ jātikkhayaṃ tamāhu buddhanti.</p>
+<p class="viet">520. Vị đã hiểu rõ toàn bộ các kiếp sống, về sự luân hồi ở cả hai trường hợp chết và tái sanh, vị có ô nhiễm đã được xa lìa, không còn vết nhơ, hoàn toàn trong sạch, vị đã đạt đến sự diệt trừ tái sanh, người ta gọi vị ấy là đức Phật.</p>
+<p class="pali">Atha kho sabhiyo paribbājako bhagavato bhāsitaṃ abhinanditvā anumoditvā attamano pamodito udaggo pītisomanassajāto bhagavantaṃ uttariṃ pañhaṃ apucchi:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã thích thú, đã tùy hỷ với lời giảng giải của đức Thế Tôn. Được hoan hỷ, vui mừng, phấn khởi, sanh tâm phỉ lạc, du sĩ ngoại đạo Sabhiya đã hỏi đức Thế Tôn thêm câu hỏi nữa rằng:</p>
+<p class="pali">521. Kiṃ pattinamāhu brāhmaṇaṃ (iti sabhiyo)<br/>samaṇaṃ kena kathañca nahātakoti,<br/>nāgoti kathaṃ pavuccati<br/>puṭṭho me bhagavā vyākarohi.</p>
+<p class="viet">521. (Sabhiya nói) Đã đạt được điều gì khiến người ta gọi là Bà-la-môn? Do (thành tựu) cái gì (gọi là) Sa-môn? Và như thế nào được gọi là người gột rửa (tội)? Như thế nào được gọi là bậc Long Tượng? Thưa đức Thế Tôn, được tôi hỏi, xin ngài hãy trả lời.</p>
+<p class="pali">522. Bāhitvā sabbapāpāni (sabhiyāti bhagavā)<br/>vimalo sādhu samāhito ṭhitatto,<br/>saṃsāramaticca kevalī so<br/>asito tādi pavuccate brāhmā.</p>
+<p class="viet">522. (Đức Thế Tôn nói: Này Sabhiya,) sau khi loại trừ tất cả các điều ác, là người không còn bợn nhơ, tốt lành, định tỉnh, có bản thân vững chãi, vị ấy đã vượt qua luân hồi, có sự thành tựu, không bị lệ thuộc, tự tại, được gọi là Bà-la-môn.</p>
+<p class="pali">523. Samitāvi pahāya puññapāpaṃ<br/>virajo ñatvā imaṃ parañca lokaṃ,<br/>jātimaraṇaṃ upātivatto<br/>samaṇo tādi pavuccate tathattā.</p>
+<p class="viet">523. Vị đã được yên lặng, sau khi từ bỏ thiện và ác, lìa khỏi ô nhiễm, sau khi biết được đời này và đời sau, đã vượt lên trên sanh và tử, vị tự tại, có bản thể như thế, được gọi là Sa-môn.</p>
+<p class="pali">524. Ninhāya sabbapāpakāni<br/>ajjhattaṃ bahiddhā ca sabbaloke,<br/>devamanussesu kappiyesu<br/>kappaṃ neti tamāhu nahātakoti.</p>
+<p class="viet">524. Sau khi đã gột rửa sạch tất cả các điều ác, nội phần và ngoại phần, ở toàn thể thế gian; giữa chư Thiên và nhân loại chịu sự phân hạng, vị không đi đến sự phân hạng, người ta gọi vị ấy là người gột rửa (tội).</p>
+<p class="pali">525. Āguṃ na karoti kiñci loke<br/>sabbasaṃyoge visajja bandhanāni,<br/>sabbattha na sajjatī vimutto<br/>nāgo tādi pavuccate tathattāti.</p>
+<p class="viet">525. Vị không làm bất cứ điều ác xấu nào ở thế gian, sau khi tháo gở tất cả các sự ràng buộc (và) các sự trói buộc, không bám víu vào bất cứ nơi đâu, đã được giải thoát, vị tự tại, có bản thể như thế, được gọi là bậc Long Tượng.</p>
+<p class="pali">Atha kho sabhiyo paribbājako pe bhagavantaṃ uttariṃ pañhaṃ apucchi:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya như trên đã hỏi đức Thế Tôn thêm câu hỏi nữa rằng:</p>
+<p class="pali">526. Kaṃ khettajinaṃ vadanti buddhā (iti sabhiyo)<br/>kusalaṃ kena kathañca paṇḍitoti,<br/>muni nāma kathaṃ pavuccati<br/>puṭṭho me bhagavā vyākarohi.</p>
+<p class="viet">526. (Sabhiya nói) Người nào chư Phật nói là bậc chiến thắng đồng ruộng? Do (thành tựu) cái gì (gọi là) bậc thiện xảo? Và như thế nào được gọi là bậc sáng suốt? Như thế nào được gọi là bậc hiền trí? Thưa đức Thế Tôn, được tôi hỏi, xin ngài hãy trả lời.</p>
+<p class="pali">527. Khettāni viceyya kevalāni (sabhiyāti bhagavā)<br/>dibbaṃ mānusakañca brahmakhettaṃ,<br/>sabbakhettamūlabandhanā pamutto<br/>khettajino tādi pavuccate tathattā.</p>
+<p class="viet">527. (Đức Thế Tôn nói: Này Sabhiya,) Vị đã hiểu rõ toàn diện về các đồng ruộng (mười hai xứ) thuộc cõi trời, thuộc loài người, và đồng ruộng thuộc Phạm Thiên, được thoát khỏi sự trói buộc căn bản của tất cả các đồng ruộng, vị tự tại, có bản thể như thế, được gọi là bậc chiến thắng đồng ruộng.</p>
+<p class="pali">528. Kosāni viceyya kevalāni<br/>dibbaṃ mānusakañca brahmakosaṃ,<br/>sabbakosamūlabandhanā pamutto<br/>kusalo tādi pavuccate tathattā.</p>
+<p class="viet">528. Vị đã hiểu rõ toàn diện về các kho chứa (nghiệp) thuộc cõi trời, thuộc loài người, và kho chứa thuộc Phạm Thiên, được thoát khỏi sự trói buộc căn bản của tất cả các kho chứa, vị tự tại, có bản thể như thế, được gọi là bậc thiện xảo.</p>
+<p class="pali">529. Tadubhayāni viceyya paṇḍarāni<br/>ajjhattaṃ bahiddhā ca suddhipañño,<br/>kaṇhaṃ sukkam upātivatto<br/>paṇḍito tādi pavuccate tathattā.</p>
+<p class="viet">529. Vị đã hiểu rõ các xứ về cả hai lãnh vực, nội phần và ngoại phần, vị có sự trong sạch và trí tuệ, đã vượt lên trên đen và trắng, vị tự tại, có bản thể như thế, được gọi là bậc sáng suốt.</p>
+<p class="pali">530. Asatañca satañca ñatvā dhammaṃ<br/>ajjhattaṃ bahiddhā ca sabbaloke,<br/>devamanussehi pūjanīyo<br/>saṅgaṃ jālamaticca so munīti.</p>
+<p class="viet">530. Vị đã biết được bản chất của những kẻ xấu và của những người tốt, nội phần và ngoại phần, ở tất cả thế gian, vị được tôn vinh bởi chư Thiên và nhân loại, vị đã vượt qua sự quyến luyến và mạng lưới, vị ấy là bậc hiền trí.</p>
+<p class="pali">Atha kho sabhiyo paribbājako pe bhagavantaṃ uttariṃ pañhaṃ apucchi:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya như trên đã hỏi đức Thế Tôn thêm câu hỏi nữa rằng:</p>
+<p class="pali">531. Kiṃ pattinamāhu vedaguṃ (iti sabhiyo)<br/>anuviditaṃ kena kathañca viriyavāti,<br/>ājāniyo kinti nāma hoti<br/>puṭṭho me bhagavā vyākarohi.</p>
+<p class="viet">531. (Sabhiya nói) Đã đạt được điều gì khiến người ta gọi là bậc đã đạt được sự thông hiểu? Do (thành tựu) cái gì (gọi là) bậc đã nhận biết được? Và như thế nào được gọi là bậc có sự tinh tấn? Như thế nào được có tên là bậc thuần chủng? Thưa đức Thế Tôn, được tôi hỏi, xin ngài hãy trả lời.</p>
+<p class="pali">532. Vedāni viceyya kevalāni (sabhiyāti bhagavā)<br/>samaṇānaṃ yānidhatthi brāhmaṇānaṃ,<br/>sabbavedanāsu vītarāgo<br/>sabbaṃ vedamaticca vedagū so.</p>
+<p class="viet">532. (Đức Thế Tôn nói: Này Sabhiya,) Vị đã hiểu rõ toàn diện về kiến thức các loại thuộc về các Sa- môn, thuộc về các Bà-la- môn, vị đã xa lìa sự luyến ái ở tất cả các cảm thọ, vị đã vượt qua mọi kiến thức, vị ấy là bậc đã đạt được sự thông hiểu.</p>
+<p class="pali">533. Anuvicca papañcanāmarūpaṃ<br/>ajjhattaṃ bahiddhā ca rogamūlaṃ,<br/>sabbarogamūlabandhanā pamutto<br/>anuvidito tādi pavuccate tathattā,</p>
+<p class="viet">533. Vị đã nhận biết được các pháp chướng ngại, danh và sắc nội phần và ngoại phần, nền tảng của các tật bệnh, vị đã được thoát khỏi sự trói buộc căn bản của tất cả các tật bệnh, vị tự tại, có bản thể như thế, được gọi là bậc đã nhận biết được.</p>
+<p class="pali">534. Virato idha sabbapāpakehi<br/>nirayadukkhamaticca viriyavā so,<br/>so viriyavā padhānavā<br/>dhīro tādi pavuccate tathattā.</p>
+<p class="viet">534. Vị đã lánh xa tất cả các việc ác xấu ở đời này, đã vượt qua sự khổ đau ở địa ngục, có tinh tấn là nơi cư ngụ, vị ấy, có sự nỗ lực, sáng suốt, vị tự tại, có bản thể như thế, được gọi là bậc có sự tinh tấn.</p>
+<p class="pali">535. Yassassu lutāni bandhanāni<br/>ajjhattaṃ bahiddhā ca saṅgamūlaṃ,<br/>sabbasaṅgamūlabandhanā pamutto<br/>ājāniyo tādi pavuccate tathattā ti.</p>
+<p class="viet">535. Đối với vị nào, các sự trói buộc có thể đã được cắt lìa, nội phần và ngoại phần, gốc rễ của sự quyến luyến, vị đã được thoát khỏi sự trói buộc căn bản của tất cả các sự quyến luyến, vị tự tại, có bản thể như thế, được gọi là bậc thuần chủng.</p>
+<p class="pali">Atha kho sabhiyo paribbājako pe bhagavantaṃ uttariṃ pañhaṃ apucchi:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya như trên đã hỏi đức Thế Tôn thêm câu hỏi nữa rằng:</p>
+<p class="pali">536. Kiṃ pattinamāhu sottiyaṃ (iti sabhiyo)<br/>ariyaṃ kena kathañca caraṇavāti,<br/>paribbājako kinti nāma hoti<br/>puṭṭho me bhagavā vyākarohi.</p>
+<p class="viet">536. (Sabhiya nói) Đã đạt được điều gì khiến người ta gọi là bậc thiện tri thức? Do (thành tựu) cái gì (gọi là) bậc Thánh? Và như thế nào được gọi là có tánh hạnh? Như thế nào được có tên là bậc du sĩ? Thưa đức Thế Tôn, được tôi hỏi, xin ngài hãy trả lời.</p>
+<p class="pali">537. Sutvā sabbadhammaṃ abhiññāya loke (sabhiyāti bhagavā)<br/>sāvajjānavajjaṃ yadatthi kiñci,<br/>abhibhuṃ akathaṃkathiṃ vimuttaṃ<br/>anīghaṃ sabbadhimāhu sottiyoti.</p>
+<p class="viet">537. (Đức Thế Tôn nói: Này Sabhiya,) vị đã lắng nghe và biết rõ mọi pháp ở thế gian, bất cứ điều gì có tội hay không có tội, vị đã chế ngự, không còn hoài nghi, đã được giải thoát, không phiền muộn về mọi phương diện, người ta đã gọi là bậc thiện tri thức.</p>
+<p class="pali">538. Chetvā āsavāni ālayāni<br/>vidvā so na upeti gabbhaseyyaṃ,<br/>saññaṃ tividhaṃ panujja paṅkaṃ<br/>kappaṃ neti tamāhu ariyoti.</p>
+<p class="viet">538. Vị đã cắt đứt các lậu hoặc, (và) các pháp tiềm ẩn, sau khi đã hiểu biết, vị ấy không đi đến việc trú ở thai bào, sau khi đã xua đi ba loại tưởng, (và) bãi lầy (ngũ dục), vị không đi đến sự phân hạng, người ta gọi vị ấy là bậc Thánh.  Āsavāni: là bốn lậu gồm có: dục lậu, hữu lậu, tà kiến lậu, và vô minh lậu. Ālayāni: là hai pháp tiềm ẩn: tham ái và tà kiến (SnA. ii, 433).</p>
+<p class="pali">539. Yo idha caraṇesu pattipatto<br/>kusalo sabbadā ājāni dhammaṃ,<br/>sabbattha na sajjati vimutto<br/>paṭighā yassa na santi caraṇavā so.</p>
+<p class="viet">539. Vị nào đã đạt được mục đích về các tánh hạnh ở trong Giáo Pháp này, vị thiện xảo vào mọi lúc, đã hiểu biết Giáo Pháp, không bám víu vào bất cứ nơi đâu, đã được giải thoát, vị nào không có các sự bất bình, vị ấy là có tánh hạnh.</p>
+<p class="pali">540. Dukkhavepakkaṃ yadatthi kammaṃ<br/>uddhamadho tiriyañcāpi majjhe,<br/>paribbājayitvā pariññacārī<br/>māyaṃ mānamathopi lobhakodhaṃ,<br/>pariyantamakāsi nāmarūpaṃ<br/>taṃ paribbājakamāhu pattipattanti.</p>
+<p class="viet">540. Sau khi đã lánh xa bất kỳ nghiệp nào có quả báu khổ đau, ở bên trên và bên dưới, luôn cả bên ngang và khoảng giữa, có sự du hành với trí tuệ, vị đã làm chấm dứt sự xảo quyệt, ngã mạn, luôn cả tham lam và giận dữ, danh và sắc, người ta đã gọi vị ấy là bậc du sĩ đã đạt được mục đích.</p>
+<p class="pali">Atha kho sabhiyo paribbājako bhagavato bhāsitaṃ abhinanditvā anumoditvā attamano pamūdito udaggo pītisomanassajāto uṭṭhāyāsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthavi:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã thích thú, đã tùy hỷ với lời nói của đức Thế Tôn. Được hoan hỷ, vui mừng, phấn khởi, sanh tâm phỉ lạc, du sĩ ngoại đạo Sabhiya đã từ chỗ ngồi đứng dậy, đắp thượng y một bên vai, chắp tay hướng về đức Thế Tôn, và đã ca ngợi trực tiếp đến đức Thế Tôn bằng những lời kệ thích đáng rằng:</p>
+<p class="pali">541. Yāni ca tīṇi yāni ca saṭṭhi<br/>samaṇappavādasitāni bhūripañña,<br/>saññakkharasaññanissitāni<br/>osaraṇāni vineyya oghantamagā.</p>
+<p class="viet">541. Thưa bậc có tuệ bao la, bậc đã đi đến nơi tận cùng của các dòng lũ, sau khi đã xua tan ba và sáu mươi tà thuyết được dựa vào giáo điều của các Sa-môn (ngoại đạo), được nương tựa vào tưởng và sự suy diễn của tưởng.  Ba và sáu mươi tà thuyết; tức là sáu mươi hai tà kiến đã được đề cập ở Brahmajālasutta (Kinh Phạm Võng thuộc Trường Bộ 1) cộng với sakkāyadiṭṭhi - thân kiến (SnA. ii, 434-435).</p>
+<p class="pali">542. Antagū si pāragū dukkhassa<br/>arahāsi sammāsambuddho khīṇāsavaṃ taṃ maññe,<br/>jutimā mutimā pahūtapañño<br/>dukkhassantakara atāresi maṃ.</p>
+<p class="viet">542. Ngài là bậc đã đi đến tận cùng, bậc đã đi đến bờ kia của khổ đau. Ngài là bậc A-la-hán, Chánh Đẳng Giác, con nghĩ rằng Ngài có lậu hoặc đã được cạn kiệt. Ngài sáng láng, sâu sắc, có trí tuệ dồi dào. Thưa bậc đã làm chấm dứt khổ đau, ngài đã đưa con vượt qua (hoài nghi).</p>
+<p class="pali">543. Yaṃ me kaṃkhitamaññāsi<br/>vicikicchā maṃ tārayī namo te,<br/>muni monapathesu pattipatta<br/>akhila-ādiccabandhu soratosi.</p>
+<p class="viet">543. Khi ngài đã biết con có điều nghi ngờ, ngài đã đưa con vượt qua sự hoài nghi, xin kính lễ ngài. Thưa bậc hiền trí, vị đã đạt được mục đích ở đạo lộ trí tuệ, bậc không cứng nhắc, vị thân quyến của mặt trời, ngài là khéo an tịnh.</p>
+<p class="pali">544. Yā me kaṅkhā pure āsi taṃ me vyākāsi cakkhumā,<br/>addhā munīsi sambuddho natthi nīvaraṇā tava.</p>
+<p class="viet">544. Thưa bậc hữu nhãn, nghi ngờ nào của con đã có trước đây, ngài đều giải thích điều ấy cho con. Ngài quả thật là bậc hiền trí đã được hoàn toàn giác ngộ, không có sự che lấp nào đối với ngài.</p>
+<p class="pali">545. Upāyāsā ca te sabbe viddhastā vinalīkatā,<br/>sītibhūto damappatto dhitimā saccanikkamo.</p>
+<p class="viet">545. Và mọi sự sầu muộn của ngài đều đã được tan vỡ, đã được làm cho tiêu hoại. Ngài có trạng thái mát lạnh, đã đạt đến sự thu thúc, có sự kiên quyết, có thế mạnh là sự chân thật.</p>
+<p class="pali">546. Tassa te nāganāgassa mahāvīrassa bhāsato,<br/>sabbe devānumodanti ubho nāradapabbatā.</p>
+<p class="viet">546. Trong khi ngài đây, bậc long tượng của các loài long tượng, bậc đại anh hùng đang nói, tất cả chư Thiên, luôn cả hai nhóm Nārada và Pabbata, đều tùy hỷ.</p>
+<p class="pali">547. Namo te purisājañña namo te purisuttama,<br/>sadevakasmiṃ lokasmiṃ natthi te paṭipuggalo.</p>
+<p class="viet">547. Thưa bậc siêu nhân, xin kính lễ ngài. Thưa bậc tối thượng nhân, xin kính lễ ngài. Ở thế gian luôn cả chư Thiên, không có kẻ nào sánh bằng ngài.</p>
+<p class="pali">548. Tuvaṃ buddho tuvaṃ satthā tuvaṃ mārābhibhū muni,<br/>tuvaṃ anusaye chetvā tiṇṇo tāres imaṃ pajaṃ.</p>
+<p class="viet">548. Ngài là đức Phật, ngài là bậc đạo sư, ngài là bậc hiền trí, đấng chế ngự Ma Vương. Sau khi cắt đứt các pháp tiềm ẩn và đã vượt qua, ngài đưa dòng dõi này vượt qua.</p>
+<p class="pali">549. Upadhī te samatikkantā āsavā te padāḷitā,<br/>sīhosi anupādāno pahīnabhayabheravo.</p>
+<p class="viet">549. Các mầm tái sanh đã được ngài vượt qua, các lậu hoặc đã được ngài phá tan. Ngài là loài sư tử, không còn chấp thủ, đã dứt bỏ nỗi sợ hãi và khiếp đảm.</p>
+<p class="pali">550. Puṇḍarīkaṃ yathā vaggu toye na upalippati,<br/>evaṃ puññe ca pāpe ca ubhaye tvaṃ na lippasi,<br/>pāde vīra pasārehi sabhiyo vandati satthuno ti.</p>
+<p class="viet">550. Giống như đóa sen trắng xinh đẹp không bị vấy bẩn ở nước, tương tự như thế, ngài không bị vướng bận ở thiện và ác, cả hai loại. Thưa đấng anh hùng, xin ngài hãy duỗi ra hai bàn chân, Sabhiya xin đảnh lễ hai bản chân của đấng đạo sư.</p>
+<p class="pali">Atha kho sabhiyo paribbājako bhagavato pādesu sirasā nipatitvā bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi ấy, du sĩ ngoại đạo Sabhiya đã cúi xuống đê đầu ở hai bàn chân của đức Thế Tôn và đã nói điều này:</p>
+<p class="pali">Abhikkantaṃ bho gotama, pe dhammañca bhikkhusaṅghañca labheyyāhaṃ bhante, bhagavato santike pabbajjaṃ labheyyaṃ upasampadanti.</p>
+<p class="viet">Bạch ngài Gotama, thật là tuyệt vời! như trên Giáo Pháp, và Hội Chúng tỳ khưu. Con có thể xuất gia trong sự hiện diện của ngài Gotama không? Con có thể tu lên bậc trên không?</p>
+<p class="pali">Yo kho sabhiya, aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhati pabbajaṃ ākaṅkhati upasampadaṃ so cattāro māse parivasati, catunnaṃ māsānaṃ accayena [parivuṭṭhaparivāsaṃ ] āraddhacittā bhikkhū pabbājenti upasampādenti bhikkhubhāvāya, apica mettha puggalavemattatā viditāti.</p>
+<p class="viet">Này Sabhiya, người nào, trước đây theo ngoại đạo, mong mỏi sự xuất gia trong Pháp và Luật này, mong mỏi việc tu lên bậc trên, người ấy (phải) sống thử thách bốn tháng. Sau bốn tháng, có tâm được hài lòng, các vị tỳ khưu (sẽ) cho xuất gia, (sẽ) cho tu lên bậc trên để trở thành tỳ khưu; tuy nhiên ở đây Ta biết được tính chất khác biệt của mỗi cá nhân.</p>
+<p class="pali">Sace bhante, aññatitthiyapubbā imasmiṃ dhammavinaye ākaṅkhantā pabbajjaṃ ākaṅkhantā upasampadaṃ cattāro māse parivasanti, catunnaṃ māsānaṃ accayena [parivuṭṭhaparivāse] āraddhacittā bhikkhū pabbājenti upasampādenti bhikkhubhāvāya, ahaṃ cattāri vassāni parivasissāmi, catunnaṃ vassānaṃ accayena [parivuṭṭhaparivāsaṃ] āraddhacittā bhikkhū pabbājentu upasampādentu bhikkhubhāvāyāti.</p>
+<p class="viet">Thưa ngài, nếu người trước đây theo ngoại đạo mong mỏi sự xuất gia trong Pháp và Luật này, mong mỏi việc tu lên bậc trên, (phải) sống thử thách bốn tháng. Sau bốn tháng, có tâm được hài lòng, các vị tỳ khưu (sẽ) cho xuất gia, (sẽ) cho tu lên bậc trên để trở thành tỳ khưu, thì con sẽ sống thử thách bốn năm. Sau bốn năm, có tâm được hài lòng, các vị tỳ khưu hãy cho xuất gia, hãy cho tu lên bậc trên để trở thành tỳ khưu.</p>
+<p class="pali">Alattha kho sabhiyo paribbājako bhagavato santike pabbajjaṃ alattha upasampadaṃ, pe aññataro ca kho panāyasmā sabhiyo arahattaṃ ahosīti.</p>
+<p class="viet">Quả vậy, du sĩ ngoại đạo Sabhiya đã đạt được sự xuất gia trong sự hiện diện của đức Thế Tôn, đã đạt được sự tu lên bậc trên. như trên Và thêm một vị nữa là đại đức Sabhiya đã trở thành vị A-la-hán.</p>
+<p class="pali">Sabhiyasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Sabhiya.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-06.htm#06" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.6) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.6 Sabhiyasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena kho pana samayena sabhiyassa paribbājakassa purāṇasālohitāya devatāya pañhā uddiṭṭhā honti: “yo te, sabhiya, samaṇo vā brāhmaṇo vā ime pañhe puṭṭho byākaroti tassa santike brahmacariyaṁ careyyāsī”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako tassā devatāya santike te pañhe uggahetvā ye te samaṇabrāhmaṇā saṅghino gaṇino gaṇācariyā ñātā yasassino titthakarā sādhusammatā bahujanassa, seyyathidaṁ—pūraṇo kassapo makkhaligosālo ajito kesakambalo pakudho kaccāno sañcayo belaṭṭhaputto nigaṇṭho nāṭaputto—te upasaṅkamitvā te pañhe pucchati. Te sabhiyena paribbājakena pañhe puṭṭhā na sampāyanti; asampāyantā kopañca dosañca appaccayañca pātukaronti. Api ca sabhiyaṁyeva paribbājakaṁ paṭipucchanti.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: “ye kho te bhonto samaṇabrāhmaṇā saṅghino gaṇino gaṇācariyā ñātā yasassino titthakarā sādhusammatā bahujanassa, seyyathidaṁ—pūraṇo kassapo …pe… nigaṇṭho nāṭaputto—te mayā pañhe puṭṭhā na sampāyanti, asampāyantā kopañca dosañca appaccayañca pātukaronti; api ca maññevettha paṭipucchanti. Yannūnāhaṁ hīnāyāvattitvā kāme paribhuñjeyyan”ti.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: “ayampi kho samaṇo gotamo saṅghī ceva gaṇī ca gaṇācariyo ca ñāto yasassī titthakaro sādhusammato bahujanassa; yannūnāhaṁ samaṇaṁ gotamaṁ upasaṅkamitvā ime pañhe puccheyyan”ti.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: “yepi kho te bhonto samaṇabrāhmaṇā jiṇṇā vuḍḍhā mahallakā addhagatā vayoanuppattā therā rattaññū cirapabbajitā saṅghino gaṇino gaṇācariyā ñātā yasassino titthakarā sādhusammatā bahujanassa, seyyathidaṁ—pūraṇo kassapo …pe… nigaṇṭho nāṭaputto—tepi mayā pañhe puṭṭhā na sampāyanti, asampāyantā kopañca dosañca appaccayañca pātukaronti, api ca maññevettha paṭipucchanti; kiṁ pana me samaṇo gotamo ime pañhe puṭṭho byākarissati. Samaṇo hi gotamo daharo ceva jātiyā, navo ca pabbajjāyā”ti.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: “samaṇo kho daharoti na uññātabbo na paribhotabbo. Daharopi cesa samaṇo gotamo mahiddhiko hoti mahānubhāvo, yannūnāhaṁ samaṇaṁ gotamaṁ upasaṅkamitvā ime pañhe puccheyyan”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako yena rājagahaṁ tena cārikaṁ pakkāmi. Anupubbena cārikaṁ caramāno yena rājagahaṁ veḷuvanaṁ kalandakanivāpo, yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho sabhiyo paribbājako bhagavantaṁ gāthāya ajjhabhāsi—</p>
+<p class="pali">“Kaṅkhī vecikicchī āgamaṁ, (iti sabhiyo) Pañhe pucchituṁ abhikaṅkhamāno; Tesantakaro bhavāhi pañhe me puṭṭho, Anupubbaṁ anudhammaṁ byākarohi me”.</p>
+<p class="pali">“Dūrato āgatosi sabhiya, (iti bhagavā) Pañhe pucchituṁ abhikaṅkhamāno; Tesantakaro bhavāmi pañhe te puṭṭho, Anupubbaṁ anudhammaṁ byākaromi te.</p>
+<p class="pali">Puccha maṁ sabhiya pañhaṁ, Yaṁ kiñci manasicchasi; Tassa tasseva pañhassa, Ahaṁ antaṁ karomi te”ti.</p>
+<p class="pali">Atha kho sabhiyassa paribbājakassa etadahosi: “acchariyaṁ vata bho, abbhutaṁ vata bho. Yaṁ vatāhaṁ aññesu samaṇabrāhmaṇesu okāsakammamattampi nālatthaṁ taṁ me idaṁ samaṇena gotamena okāsakammaṁ katan”ti. Attamano pamudito udaggo pītisomanassajāto bhagavantaṁ pañhaṁ apucchi—</p>
+<p class="pali">“Kiṁpattinamāhu bhikkhunaṁ, (iti sabhiyo) Sorataṁ kena kathañca dantamāhu; Buddhoti kathaṁ pavuccati, Puṭṭho me bhagavā byākarohi”.</p>
+<p class="pali">“Pajjena katena attanā, (sabhiyāti bhagavā) Parinibbānagato vitiṇṇakaṅkho; Vibhavañca bhavañca vippahāya, Vusitavā khīṇapunabbhavo sa bhikkhu.</p>
+<p class="pali">Sabbattha upekkhako satimā, Na so hiṁsati kañci sabbaloke; Tiṇṇo samaṇo anāvilo, Ussadā yassa na santi sorato so.</p>
+<p class="pali">Yassindriyāni bhāvitāni, Ajjhattaṁ bahiddhā ca sabbaloke; Nibbijjha imaṁ parañca lokaṁ, Kālaṁ kaṅkhati bhāvito sa danto.</p>
+<p class="pali">Kappāni viceyya kevalāni, Saṁsāraṁ dubhayaṁ cutūpapātaṁ; Vigatarajamanaṅgaṇaṁ visuddhaṁ, Pattaṁ jātikhayaṁ tamāhu buddhan”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako bhagavato bhāsitaṁ abhinanditvā anumoditvā attamano pamudito udaggo pītisomanassajāto bhagavantaṁ uttariṁ pañhaṁ apucchi—</p>
+<p class="pali">“Kiṁpattinamāhu brāhmaṇaṁ, (iti sabhiyo) Samaṇaṁ kena kathañca nhātakoti; Nāgoti kathaṁ pavuccati, Puṭṭho me bhagavā byākarohi”.</p>
+<p class="pali">“Bāhitvā sabbapāpakāni, (sabhiyāti bhagavā) Vimalo sādhusamāhito ṭhitatto; Saṁsāramaticca kevalī so, Asito tādi pavuccate sa brahmā.</p>
+<p class="pali">Samitāvi pahāya puññapāpaṁ, Virajo ñatvā imaṁ parañca lokaṁ; Jātimaraṇaṁ upātivatto, Samaṇo tādi pavuccate tathattā.</p>
+<p class="pali">Ninhāya sabbapāpakāni, Ajjhattaṁ bahiddhā ca sabbaloke; Devamanussesu kappiyesu, Kappaṁ neti tamāhu nhātakoti.</p>
+<p class="pali">Āguṁ na karoti kiñci loke, Sabbasaṁyoge visajja bandhanāni; Sabbattha na sajjatī vimutto, Nāgo tādi pavuccate tathattā”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako …pe… bhagavantaṁ uttariṁ pañhaṁ apucchi—</p>
+<p class="pali">“Kaṁ khettajinaṁ vadanti buddhā, (iti sabhiyo) Kusalaṁ kena kathañca paṇḍitoti; Muni nāma kathaṁ pavuccati, Puṭṭho me bhagavā byākarohi”.</p>
+<p class="pali">“Khettāni viceyya kevalāni, (sabhiyāti bhagavā) Dibbaṁ mānusakañca brahmakhettaṁ; Sabbakhettamūlabandhanā pamutto, Khettajino tādi pavuccate tathattā.</p>
+<p class="pali">Kosāni viceyya kevalāni, Dibbaṁ mānusakañca brahmakosaṁ; Sabbakosamūlabandhanā pamutto, Kusalo tādi pavuccate tathattā.</p>
+<p class="pali">Dubhayāni viceyya paṇḍarāni, Ajjhattaṁ bahiddhā ca suddhipañño; Kaṇhaṁ sukkaṁ upātivatto, Paṇḍito tādi pavuccate tathattā.</p>
+<p class="pali">Asatañca satañca ñatvā dhammaṁ, Ajjhattaṁ bahiddhā ca sabbaloke; Devamanussehi pūjanīyo, Saṅgaṁ jālamaticca so munī”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako …pe… bhagavantaṁ uttariṁ pañhaṁ apucchi—</p>
+<p class="pali">“Kiṁpattinamāhu vedaguṁ, (iti sabhiyo) Anuviditaṁ kena kathañca viriyavāti; Ājāniyo kinti nāma hoti, Puṭṭho me bhagavā byākarohi”.</p>
+<p class="pali">“Vedāni viceyya kevalāni, (sabhiyāti bhagavā) Samaṇānaṁ yānidhatthi brāhmaṇānaṁ; Sabbavedanāsu vītarāgo, Sabbaṁ vedamaticca vedagū so.</p>
+<p class="pali">Anuvicca papañcanāmarūpaṁ, Ajjhattaṁ bahiddhā ca rogamūlaṁ; Sabbarogamūlabandhanā pamutto, Anuvidito tādi pavuccate tathattā.</p>
+<p class="pali">Virato idha sabbapāpakehi, Nirayadukkhaṁ aticca viriyavāso; So vīriyavā padhānavā, Dhīro tādi pavuccate tathattā.</p>
+<p class="pali">Yassassu lunāni bandhanāni, Ajjhattaṁ bahiddhā ca saṅgamūlaṁ; Sabbasaṅgamūlabandhanā pamutto, Ājāniyo tādi pavuccate tathattā”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako …pe… bhagavantaṁ uttariṁ pañhaṁ apucchi—</p>
+<p class="pali">“Kiṁpattinamāhu sottiyaṁ, (iti sabhiyo) Ariyaṁ kena kathañca caraṇavāti; Paribbājako kinti nāma hoti, Puṭṭho me bhagavā byākarohi”.</p>
+<p class="pali">“Sutvā sabbadhammaṁ abhiññāya loke, (sabhiyāti bhagavā) Sāvajjānavajjaṁ yadatthi kiñci; Abhibhuṁ akathaṅkathiṁ vimuttaṁ, Anighaṁ sabbadhimāhu sottiyoti.</p>
+<p class="pali">Chetvā āsavāni ālayāni, Vidvā so na upeti gabbhaseyyaṁ; Saññaṁ tividhaṁ panujja paṅkaṁ, Kappaṁ neti tamāhu ariyoti.</p>
+<p class="pali">Yo idha caraṇesu pattipatto, Kusalo sabbadā ājānāti dhammaṁ; Sabbattha na sajjati vimuttacitto, Paṭighā yassa na santi caraṇavā so.</p>
+<p class="pali">Dukkhavepakkaṁ yadatthi kammaṁ, Uddhamadho tiriyaṁ vāpi majjhe; Paribbājayitvā pariññacārī, Māyaṁ mānamathopi lobhakodhaṁ; Pariyantamakāsi nāmarūpaṁ, Taṁ paribbājakamāhu pattipattan”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako bhagavato bhāsitaṁ abhinanditvā anumoditvā attamano pamudito udaggo pītisomanassajāto uṭṭhāyāsanā ekaṁsaṁ uttarāsaṅgaṁ karitvā yena bhagavā tenañjaliṁ paṇāmetvā bhagavantaṁ sammukhā sāruppāhi gāthāhi abhitthavi:</p>
+<p class="pali">“Yāni ca tīṇi yāni ca saṭṭhi, Samaṇappavādasitāni bhūripañña; Saññakkharasaññanissitāni, Osaraṇāni vineyya oghatamagā.</p>
+<p class="pali">Antagūsi pāragū dukkhassa, Arahāsi sammāsambuddho khīṇāsavaṁ taṁ maññe; Jutimā mutimā pahūtapañño, Dukkhassantakara atāresi maṁ.</p>
+<p class="pali">Yaṁ me kaṅkhitamaññāsi, Vicikicchā maṁ tārayi namo te; Muni monapathesu pattipatta, Akhila ādiccabandhu soratosi.</p>
+<p class="pali">Yā me kaṅkhā pure āsi, Taṁ me byākāsi cakkhumā; Addhā munīsi sambuddho, Natthi nīvaraṇā tava.</p>
+<p class="pali">Upāyāsā ca te sabbe, Viddhastā vinaḷīkatā; Sītibhūto damappatto, Dhitimā saccanikkamo.</p>
+<p class="pali">Tassa te nāganāgassa, Mahāvīrassa bhāsato; Sabbe devānumodanti, Ubho nāradapabbatā.</p>
+<p class="pali">Namo te purisājañña, Namo te purisuttama; Sadevakasmiṁ lokasmiṁ, Natthi te paṭipuggalo.</p>
+<p class="pali">Tuvaṁ buddho tuvaṁ satthā, Tuvaṁ mārābhibhū muni; Tuvaṁ anusaye chetvā, Tiṇṇo tāresimaṁ pajaṁ.</p>
+<p class="pali">Upadhī te samatikkantā, Āsavā te padālitā; Sīhosi anupādāno, Pahīnabhayabheravo.</p>
+<p class="pali">Puṇḍarīkaṁ yathā vaggu, Toye na upalimpati; Evaṁ puññe ca pāpe ca, Ubhaye tvaṁ na limpasi; Pāde vīra pasārehi, Sabhiyo vandati satthuno”ti.</p>
+<p class="pali">Atha kho sabhiyo paribbājako bhagavato pādesu sirasā nipatitvā bhagavantaṁ etadavoca: “abhikkantaṁ, bhante …pe… esāhaṁ bhagavantaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca; labheyyāhaṁ, bhante, bhagavato santike pabbajjaṁ, labheyyaṁ upasampadan”ti.</p>
+<p class="pali">“Yo kho, sabhiya, aññatitthiyapubbo imasmiṁ dhammavinaye ākaṅkhati pabbajjaṁ, ākaṅkhati upasampadaṁ, so cattāro māse parivasati; catunnaṁ māsānaṁ accayena āraddhacittā bhikkhū pabbājenti, upasampādenti bhikkhubhāvāya. Api ca mettha puggalavemattatā viditā”ti.</p>
+<p class="pali">“Sace, bhante, aññatitthiyapubbā imasmiṁ dhammavinaye ākaṅkhantā pabbajjaṁ, ākaṅkhantā upasampadaṁ cattāro māse parivasanti, catunnaṁ māsānaṁ accayena āraddhacittā bhikkhū pabbājenti, upasampādenti bhikkhubhāvāya, ahaṁ cattāri vassāni parivasissāmi; catunnaṁ vassānaṁ accayena āraddhacittā bhikkhū pabbājentu upasampādentu bhikkhubhāvāyā”ti. Alattha kho sabhiyo paribbājako bhagavato santike pabbajjaṁ alattha upasampadaṁ …pe… aññataro kho panāyasmā sabhiyo arahataṁ ahosīti. Sabhiyasuttaṁ chaṭṭhaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.6/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.6</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Sáu giáo chủ không đáp (văn xuôi).** Các vị ấy "trở nên giận dữ, sân hận, tỏ vẻ sự bực bội". Sabhiya do dự vì "Sa-môn Gotama còn trẻ về tuổi tác và còn mới mẻ trong việc xuất gia", rồi nghĩ "không nên xem thường vị Sa-môn còn trẻ".

@@ -54,6 +54,38 @@ Câu hỏi thứ mười của các học trò Bà-la-môn Bāvarī (xem [Snp 5.
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.11 - Kinh Kappa: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">10. KAPPASUTTAṂ</p>
+<p class="viet">10. KINH KAPPA</p>
+<p class="pali">1097. Majjhe sarasmiṃ tiṭṭhataṃ (iccāyasmā kappo)<br/>oghe jāte mahabbhaye,<br/>jarāmaccuparetānaṃ dīpaṃ pabrūhi mārisa,<br/>tvañca me dīpamakkhāhi yathāyidaṃ nāparā siyā.</p>
+<p class="viet">1097. (Tôn giả Kappa nói:) Đối với những người đang đứng giữa hồ nước, ở dòng lũ có sự nguy hiểm lớn đã được sanh ra, thưa ngài, xin ngài hãy nói về hòn đảo dành cho những người đang bị chế ngự bởi sanh và chết. Và xin ngài hãy giải thích cho tôi về hòn đảo để điều này không thể xảy ra lần khác nữa.</p>
+<p class="pali">1098. Majjhe sarasmiṃ tiṭṭhataṃ (kappāti bhagavā)<br/>oghe jāte mahabbhaye,<br/>jarāmaccuparetānaṃ dīpaṃ pabrūmi kappa te.</p>
+<p class="viet">1098. (Đức Thế Tôn nói: Này Kappa,) đối với những người đang đứng giữa hồ nước, ở dòng lũ có sự nguy hiểm lớn đã được sanh ra, này Kappa, Ta sẽ nói cho ngươi về hòn đảo dành cho những người đang bị chế ngự bởi sanh và chết.</p>
+<p class="pali">1099. Akiñcanaṃ anādānaṃ etaṃ dīpaṃ anāparaṃ,<br/>nibbānamiti taṃ brūmi jarāmaccuparikkhayaṃ.</p>
+<p class="viet">1099. Hòn đảo này là không sở hữu gì, không nắm giữ, không có cái nào khác, Ta gọi cái ấy là Niết Bàn, sự diệt tận sanh và chết.</p>
+<p class="pali">1100. Etadaññāya ye satā diṭṭhadhammābhinibbutā,<br/>na te māravasānugā na te mārassa paddhagūti.</p>
+<p class="viet">1100. Sau khi nhận biết điều này, những người nào có niệm, đã nhận thức được Giáo Pháp, đã được diệt tắt, những người ấy không đi theo quyền lực của Ma Vương, những người ấy không là nô bộc của Ma Vương.</p>
+<p class="pali">Kappasuttaṃ dasamaṃ.</p>
+<p class="viet">Kinh Kappa là thứ mười.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#10" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.11) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.11 Kappamāṇavapucchā</p>
+<p class="pali">“Majjhe sarasmiṁ tiṭṭhataṁ, (iccāyasmā kappo) Oghe jāte mahabbhaye; Jarāmaccuparetānaṁ, Dīpaṁ pabrūhi mārisa; Tvañca me dīpamakkhāhi, Yathāyidaṁ nāparaṁ siyā”.</p>
+<p class="pali">“Majjhe sarasmiṁ tiṭṭhataṁ, (kappāti bhagavā) Oghe jāte mahabbhaye; Jarāmaccuparetānaṁ, Dīpaṁ pabrūmi kappa te.</p>
+<p class="pali">Akiñcanaṁ anādānaṁ, etaṁ dīpaṁ anāparaṁ; Nibbānaṁ iti naṁ brūmi, jarāmaccuparikkhayaṁ.</p>
+<p class="pali">Etadaññāya ye satā, Diṭṭhadhammābhinibbutā; Na te māravasānugā, Na te mārassa paddhagū”ti. Kappamāṇavapucchā dasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.11/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.11</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Xin một hòn đảo (1097-1098).** Tôn giả xin hòn đảo "để điều này không thể xảy ra lần khác nữa."

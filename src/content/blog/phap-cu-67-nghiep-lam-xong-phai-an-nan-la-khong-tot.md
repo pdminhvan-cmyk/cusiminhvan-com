@@ -50,6 +50,17 @@ Trên đường ra pháp trường, quân lính vừa áp giải vừa đánh. N
 
 <p class="kinh-note">Bản Hán và bản Pāḷi sắp thứ tự hai vế hơi khác nhau: câu Pāḷi nêu trước "nghiệp làm xong mà ăn năn", rồi mới tả "đẫm lệ khóc than lãnh chịu quả"; câu Hán 法句經 nói "việc làm bất thiện, về sau nhìn lại mà hối tiếc, nước mắt tràn mặt, ấy là quả do nghiệp tập đời trước". Ý cốt lõi vẫn là một.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 67: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kassakavatthu<br/>Na taṁ kammaṁ kataṁ sādhu,<br/>yaṁ katvā anutappati;<br/>Yassa assumukho rodaṁ,<br/>vipākaṁ paṭisevati.</p>
+<p class="viet">Nghiệp làm không chánh thiện,<br/>Làm rồi sanh ăn năn,<br/>Mặt nhuốm lệ, khóc than,<br/>Lãnh chịu quả dị thục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp67/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt ra một thước đo rất giản dị để biết một nghiệp (<span class="pali">kamma</span>) là tốt hay xấu: **hãy nhìn vào lúc sau khi đã làm.** Nếu làm xong mà trong lòng phải ray rứt, ăn năn (<span class="pali">anutappati</span>) — thậm chí đến mức mặt đẫm nước mắt, khóc than lãnh chịu quả (<span class="pali">vipāka</span>) — thì ngay từ đầu nghiệp ấy đã "không tốt" (<span class="pali">na... sādhu</span>). Đức Phật không chỉ nói về cái quả xa xôi ở đời sau; Ngài nói về chính dấu vết mà việc ác để lại nơi tâm người làm.

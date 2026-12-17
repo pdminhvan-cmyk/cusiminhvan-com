@@ -39,6 +39,18 @@ Các tỳ-kheo, người đồng ý, người không, bàn tán mãi. Sau cùng 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 316–317: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Nigaṇṭhavatthu<br/>Alajjitāye lajjanti,<br/>lajjitāye na lajjare;<br/>Micchādiṭṭhisamādānā,<br/>sattā gacchanti duggatiṁ.</p>
+<p class="pali">Abhaye bhayadassino,<br/>bhaye cābhayadassino;<br/>Micchādiṭṭhisamādānā,<br/>sattā gacchanti duggatiṁ.</p>
+<p class="viet">Không đáng hổ, lại hổ.<br/>Việc đáng hổ, lại không.<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.<br/><br/>Không đáng sợ, lại sợ,<br/>Đáng sợ, lại thấy không,<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp316/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ cùng một khuôn: chỗ nào phải thấy thì không thấy, chỗ nào không có thì lại thấy. Bài đầu nói về hổ thẹn: thẹn với cái không đáng thẹn (<span class="pali">alajjitāye lajjanti</span>), mà không thẹn với cái đáng thẹn. Bài sau nói về sợ hãi: thấy nguy ở chỗ không nguy (<span class="pali">abhaye bhayadassino</span>), lại không thấy nguy ở chỗ thật nguy.

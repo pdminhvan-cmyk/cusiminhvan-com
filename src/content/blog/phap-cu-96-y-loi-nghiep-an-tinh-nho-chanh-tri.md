@@ -48,6 +48,17 @@ Trưởng lão vẫn day dứt khôn nguôi, bèn mang theo vật tùy thân c�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm dĩ hưu tức, ngôn hành diệc chánh; tùng chánh giải thoát, tịch nhiên quy diệt.</em><br/>
 <strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, ý · 已 <em>dĩ</em> = đã · 休息 <em>hưu tức</em> = nghỉ ngơi, lắng dịu (an tịnh) · 言行 <em>ngôn hành</em> = lời nói và việc làm (khẩu nghiệp, thân nghiệp) · 亦 <em>diệc</em> = cũng · 正 <em>chánh</em> = ngay thẳng, chân chánh · 從正解脫 <em>tùng chánh giải thoát</em> = nhờ chánh (trí) mà được giải thoát · 寂然 <em>tịch nhiên</em> = lặng lẽ, tịch tịnh · 歸滅 <em>quy diệt</em> = trở về tịch diệt (Niết-bàn).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 96: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kosambivāsitissattherasāmaṇeravatthu<br/>Santaṁ tassa manaṁ hoti,<br/>santā vācā ca kamma ca;<br/>Sammadaññāvimuttassa,<br/>upasantassa tādino.</p>
+<p class="viet">Người tâm ý an tịnh,<br/>Lời an, nghiệp cũng an,<br/>Chánh trí, chơn giải thoát;<br/>Tịnh lạc là vị ấy.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp96/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung một bậc đã xong việc bằng ba nét: ý an, lời an, nghiệp an. Tiếng Pāḷi gọi cái tĩnh lặng ấy là <span class="pali">santa</span> — không phải sự im lặng gượng ép của người đang nén giận, mà là cái lặng tự nhiên của một nội tâm đã hết nhiên liệu để bốc cháy. Khi gốc tham-sân-si đã nhổ, thì chỗ phát ra lời và chỗ khởi lên hành động cũng nguội theo: không còn động cơ nào đẩy người ấy nói lời hại hay làm việc hại.

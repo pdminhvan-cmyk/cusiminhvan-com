@@ -47,6 +47,17 @@ Vị Thánh Thinh Văn nghe xong chỉ nghĩ thầm một câu: *"Anh này thậ
 
 <p class="kinh-note">Bản Hán 法句經 ở đây chỉ dựng lại <strong>nửa sau</strong> của câu Pāḷi — vế "kẻ ngu mà tự cho mình khôn": <em>"Kẻ u mê ngu đến cùng cực lại tự xưng mình trí; ngu mà tưởng mình trội hơn người trí, ấy mới gọi là chí ngu."</em> Vế đầu của Pāḷi (kẻ ngu biết mình ngu thì nhờ đó đã là có trí) không hiện trong câu Hán này; ý cốt lõi — tự biết mình ngu mới là khôn — vẫn trùng với tinh thần bài kệ.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 63: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Gaṇṭhibhedakacoravatthu<br/>Yo bālo maññati bālyaṁ,<br/>paṇḍito vāpi tena so;<br/>Bālo ca paṇḍitamānī,<br/>sa ve “bālo”ti vuccati.</p>
+<p class="viet">Người ngu nghĩ mình ngu,<br/>Nhờ vậy thành có trí.<br/>Người ngu tưởng có trí,<br/>Thật xứng gọi chí ngu.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp63/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xoay quanh một chữ Pāḷi: <span class="pali">bāla</span> — kẻ ngu. Nhưng Đức Phật không đo cái ngu bằng việc một người biết nhiều hay ít, mà bằng chỗ người ấy có **nhìn ra được chính mình** hay không. Kẻ ngu <span class="pali">maññati bālyaṁ</span> — tự biết mình đang ngu — thì ngay ở điểm ấy (<span class="pali">tena</span>) đã thành ra có trí (<span class="pali">paṇḍito</span>): vì biết mình thiếu là khởi đầu để học, để sửa, để tới gần cái đúng.

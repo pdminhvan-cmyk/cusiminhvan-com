@@ -43,6 +43,20 @@ Một lần, sau khi du hành khắp xứ, Đức Phật trở về [Xá-vệ](/
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bát trực tối thượng đạo, tứ đế vi pháp tích, bất dâm hành chi tôn, thí đăng tất đắc nhãn. Thị đạo vô phục úy, kiến tịnh nãi độ thế, thử năng hoại ma binh, lực hành diệt tà khổ. Ngã dĩ khai chánh đạo, vị đại hiện dị minh, dĩ văn đương tự hành, hành nãi giải tà phược.</em><br/>
 <strong>Nghĩa từ:</strong> 八直 <em>bát trực</em> = tám đường ngay (Bát chánh đạo) · 四諦 <em>tứ đế</em> = bốn sự thật · 法迹 <em>pháp tích</em> = dấu vết của pháp · 見淨 <em>kiến tịnh</em> = thấy biết thanh tịnh · 度世 <em>độ thế</em> = vượt qua đời · 魔兵 <em>ma binh</em> = quân Ma · 正道 <em>chánh đạo</em> = đường chánh · 邪縛 <em>tà phược</em> = trói buộc tà vạy</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 273–276: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Maggānaṭṭhaṅgiko seṭṭho,<br/>saccānaṁ caturo padā;<br/>Virāgo seṭṭho dhammānaṁ,<br/>dvipadānañca cakkhumā.</p>
+<p class="pali">Eseva maggo natthañño,<br/>Dassanassa visuddhiyā;<br/>Etañhi tumhe paṭipajjatha,<br/>Mārassetaṁ pamohanaṁ.</p>
+<p class="pali">Etañhi tumhe paṭipannā,<br/>dukkhassantaṁ karissatha;<br/>Akkhāto vo mayā maggo,<br/>aññāya sallakantanaṁ.</p>
+<p class="pali">Tumhehi kiccamātappaṁ,<br/>akkhātāro tathāgatā;<br/>Paṭipannā pamokkhanti,<br/>jhāyino mārabandhanā.</p>
+<p class="viet">Tám chánh, đường thù thắng,<br/>Bốn câu, lý thù thắng,<br/>Ly tham, pháp thù thắng,<br/>Giữa các loài hai chân, Pháp nhãn, người thù thắng.<br/><br/>Đường này, không đường khác<br/>Đưa đến kiến thanh tịnh.<br/>Nếu ngươi theo đường này,<br/>Ma quân sẽ mê loạn.<br/><br/>Nếu ngươi theo đường này,<br/>Đau khổ được đoạn tận.<br/>Ta dạy ngươi con đường.<br/>Với trí, gai chướng diệt.<br/><br/>Ngươi hãy nhiệt tình làm,<br/>Như Lai chỉ thuyết dạy.<br/>Người hành trì thiền địn<br/>Thoát trói buộc ác Ma.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp273/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu chuyện mở phẩm Đạo bằng một chi tiết rất đời thường: một nhóm người vừa đi đường xa về, ngồi kể đường nào dễ, đường nào khó. Đức Phật nắm lấy chính đề tài ấy mà chuyển hướng.

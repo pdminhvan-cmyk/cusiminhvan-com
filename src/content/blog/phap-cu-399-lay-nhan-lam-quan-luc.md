@@ -45,6 +45,17 @@ Các Tỳ-kheo bàn ở Pháp đường: thật kỳ diệu hạnh nhẫn của 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Kiến mạ kiến kích, mặc thọ bất nộ, hữu nhẫn nhục lực, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 見罵 <em>kiến mạ</em> = bị mắng · 見擊 <em>kiến kích</em> = bị đánh · 默受 <em>mặc thọ</em> = lặng lẽ chịu · 不怒 <em>bất nộ</em> = không giận · 忍辱力 <em>nhẫn nhục lực</em> = sức mạnh nhẫn nhục · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 399: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Akkosakabhāradvājavatthu<br/>Akkosaṁ vadhabandhañca,<br/>aduṭṭho yo titikkhati;<br/>Khantībalaṁ balānīkaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Không ác ý, nhẫn chịu,<br/>Phỉ báng, đánh, phạt hình,<br/>Lấy nhẫn làm quân lực,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp399/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ kể ra ba điều khó chịu nhất: lời mắng (<span class="pali">akkosaṁ</span>), đòn đánh và sự giam trói (<span class="pali">vadhabandhañca</span>). Điều được khen không phải là không gặp chúng, mà là chịu đựng chúng mà không có ác tâm (<span class="pali">aduṭṭho yo titikkhati</span>).

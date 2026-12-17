@@ -45,6 +45,17 @@ Những lời cay độc ấy cứ vang vọng trong đầu người nữ cư s�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Bất vụ quan bỉ, tác dữ bất tác; thường tự tỉnh thân, tri chánh bất chánh.</em><br/>
 <strong>Nghĩa từ:</strong> 不務 <em>bất vụ</em> = chớ mải, đừng lo việc · 觀 <em>quan</em> = nhìn, xét · 彼 <em>bỉ</em> = người kia · 作與不作 <em>tác dữ bất tác</em> = (việc người) đã làm hay chưa làm · 常 <em>thường</em> = luôn luôn · 自省 <em>tự tỉnh</em> = tự xét lại mình · 身 <em>thân</em> = bản thân · 知正不正 <em>tri chánh bất chánh</em> = biết điều đúng, điều chưa đúng (nơi mình).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 50: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pāveyyaājīvakavatthu<br/>Na paresaṁ vilomāni,<br/>na paresaṁ katākataṁ;<br/>Attanova avekkheyya,<br/>katāni akatāni ca.</p>
+<p class="viet">Không nên nhìn lỗi người,<br/>Người làm hay không làm.<br/>Nên nhìn tự chính mình,<br/>Có làm hay không làm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp50/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gồm hai vế đối nhau rất gọn. Vế đầu là một lời phủ định kép: *đừng* nhìn những điều trái ý nơi người khác (<span class="pali">na paresaṁ vilomāni</span>), *đừng* bận tâm chuyện người ta đã làm hay bỏ không làm (<span class="pali">na paresaṁ katākataṁ</span>). Vế sau xoay ngược ống kính lại: chỉ nên tự quán xét mình (<span class="pali">attanova avekkheyya</span>) — những gì mình đã làm và chưa làm (<span class="pali">katāni akatāni ca</span>). Cùng một cặp "làm / chưa làm", nhưng hướng nhìn đổi chiều: thôi dò xét người, quay về soi chính mình.

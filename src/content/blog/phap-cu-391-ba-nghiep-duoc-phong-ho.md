@@ -43,6 +43,17 @@ Về sau, một số Tỳ-kheo ni bàn tán rằng Thánh ni không có thầy t
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thân, khẩu dữ ý, tịnh vô quá thất, năng xả tam hành, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 身口與意 <em>thân khẩu dữ ý</em> = thân, miệng và ý · 淨 <em>tịnh</em> = trong sạch · 無過失 <em>vô quá thất</em> = không lỗi lầm · 能捨 <em>năng xả</em> = buông bỏ được · 三行 <em>tam hành</em> = ba loại hành (ác hành nơi thân, khẩu, ý) · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 391: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahāpajāpatigotamīvatthu<br/>Yassa kāyena vācāya,<br/>manasā natthi dukkaṭaṁ;<br/>Saṁvutaṁ tīhi ṭhānehi,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Với người thân miệng ý,<br/>Không làm các ác hạnh<br/>Ba nghiệp được phòng hộ,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp391/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ ngắn và rất thẳng: không làm ác bằng thân (<span class="pali">kāyena</span>), bằng lời (<span class="pali">vācāya</span>), bằng ý (<span class="pali">manasā</span>), được phòng hộ ở cả ba chỗ (<span class="pali">saṁvutaṁ tīhi ṭhānehi</span>). Chỉ vậy là đủ để Đức Phật gọi một người là Bà-la-môn.
@@ -57,7 +68,7 @@ Với người học, đây cũng là một tấm gương soi ngược lại mì
 
 - **Bổn Sanh:** SuttaCentral ghi bài kệ thứ ba của Ja 348 (Bổn sanh Khu Rừng, người không làm sái quấy bằng thân, khẩu, ý) song song với câu này: [Bổn Sanh Ja 341-350, Phẩm Tiểu Kuṇāla](/blog/ja341-350-pham-tieu-kunala/).
 
-- **Bổn Sanh:** SuttaCentral cũng ghi Ja 435 (Bổn sanh Tâm Chao Đảo) song song: kệ 1322 bản Việt Indacanda ("người nào không có việc làm sai trái bằng thân, bằng khẩu, bằng ý"), nay có trên site: [Bổn Sanh Ja 433-438, Nhóm Chín Kệ Ngôn (phần 2)](/blog/ja433-438-nhom-chin-ke-ngon/).
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 435 (Bổn sanh Tâm Chao Đảo) song song: kệ 1322 bản Việt Tỳ khưu Indacanda ("người nào không có việc làm sai trái bằng thân, bằng khẩu, bằng ý"), nay có trên site: [Bổn Sanh Ja 433-438, Nhóm Chín Kệ Ngôn (phần 2)](/blog/ja433-438-nhom-chin-ke-ngon/).
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.9 (T 0572c06-07; SC Verse 636), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán cùng ý ba cửa thân, miệng, ý trong sạch, không lỗi lầm; vế “năng xả tam hành” tương ứng ý không làm ác hạnh, ba nghiệp được phòng hộ.
 - **English:** *Dhammapada* 391, bản dịch Bhikkhu Sujato: *"Who does nothing wrong by body, speech or mind, restrained in these three respects, that’s who I declare a brahmin."*

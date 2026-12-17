@@ -45,6 +45,17 @@ Theo tích truyện, Upaka không tỏ ra đồng ý hay phản đối. Ông ch�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược giác nhất thiết pháp, năng bất trước chư pháp, nhất thiết ái ý giải, thị vi thông thánh ý.</em><br/>
 <strong>Nghĩa từ:</strong> 覺 <em>giác</em> = biết rõ, giác ngộ · 一切法 <em>nhất thiết pháp</em> = tất cả pháp · 不著 <em>bất trước</em> = không dính mắc · 愛意 <em>ái ý</em> = ý ái luyến · 解 <em>giải</em> = cởi, giải thoát · 通 <em>thông</em> = thấu suốt · 聖意 <em>thánh ý</em> = ý của bậc thánh</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 353: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Upakājīvakavatthu<br/>Sabbābhibhū sabbavidūhamasmi,<br/>Sabbesu dhammesu anūpalitto;<br/>Sabbañjaho taṇhakkhaye vimutto,<br/>Sayaṁ abhiññāya kamuddiseyyaṁ.</p>
+<p class="viet">Ta hàng phục tất cả,<br/>Ta rõ biết tất cả,<br/>Không bị nhiễm pháp nào.<br/>Ta từ bỏ tất cả<br/>Ái diệt, tự giải thoát.<br/>Đã tự mình thắng trí,<br/>Ta gọi ai thầy ta?</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp353/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ mở đầu bằng hai chữ "tất cả": vượt thắng tất cả (<span class="pali">sabbābhibhū</span>), biết tất cả (<span class="pali">sabbavidū</span>). Rồi đến chỗ không bị nhiễm bởi pháp nào (<span class="pali">sabbesu dhammesu anūpalitto</span>), bỏ tất cả, giải thoát nhờ ái đã diệt (<span class="pali">taṇhakkhaye vimutto</span>).

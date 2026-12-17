@@ -45,6 +45,17 @@ Ngài bảo Tôn giả [A-nan](/tra-cuu/ananda/) đưa bình cho các sa-di đi 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thảng hữu thiểu hành, ưng Phật giáo giới, thử chiếu thế gian, như nhật vô ế.</em><br/>
 <strong>Nghĩa từ:</strong> 少行 <em>thiểu hành</em> = người trẻ tu hành · 應 <em>ưng</em> = thuận theo · 佛教戒 <em>Phật giáo giới</em> = lời dạy và giới của Phật · 照世間 <em>chiếu thế gian</em> = soi sáng thế gian · 如日 <em>như nhật</em> = như mặt trời · 無曀 <em>vô ế</em> = không bị mây mù che</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 382: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sumanasāmaṇeravatthu<br/>Yo have daharo bhikkhu,<br/>yuñjati buddhasāsane;<br/>Somaṁ lokaṁ pabhāseti,<br/>abbhā muttova candimā.<br/>Bhikkhuvaggo pañcavīsatimo.</p>
+<p class="viet">Tỳ-kheo tuy tuổi nhỏ<br/>Siêng tu giáo pháp Phật,<br/>Soi sáng thế gian này,<br/>Như trăng thoát khỏi mây.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp382/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đáp thẳng vào cái nhìn xem nhẹ người trẻ. Chữ <span class="pali">daharo</span> là trẻ, còn non; nhưng điều quyết định không nằm ở tuổi mà ở chỗ người ấy có thật sự dấn thân vào giáo pháp (<span class="pali">yuñjati buddhasāsane</span>) hay không.

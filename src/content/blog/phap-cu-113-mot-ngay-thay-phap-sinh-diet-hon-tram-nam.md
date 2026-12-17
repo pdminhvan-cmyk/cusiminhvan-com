@@ -52,6 +52,17 @@ Một hôm, bà múc nước rửa chân. Dội lần đầu, nước chảy m�
 
 <p class="kinh-note">Bản Hán 法句經 diễn chữ Pāḷi <span class="pali">udayabbaya</span> (sinh và diệt) theo hướng cô đọng hơn: <em>"không biết việc thành–bại"</em> và <em>"thấy chỗ vi tế mà biết điều nên dè"</em>. Ý vẫn một với câu Pāḷi — thấy được lẽ khởi lên rồi tan rã của các pháp — nhưng chữ dùng nghiêng về "hưng suy" hơn là nói thẳng "sinh diệt".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 113: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Paṭācārātherīvatthu<br/>Yo ca vassasataṁ jīve,<br/>apassaṁ udayabbayaṁ;<br/>Ekāhaṁ jīvitaṁ seyyo,<br/>passato udayabbayaṁ.</p>
+<p class="viet">Ai sống một trăm năm,<br/>Không thấy pháp sinh diệt,<br/>Tốt hơn sống một ngày,<br/>Thấy được pháp sinh diệt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp113/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai đời sống: một trăm năm "mù" trước lẽ vô thường, và một ngày "thấy". Cái được cân không phải tuổi thọ, mà là **sự thấy** — thấy <span class="pali">udayabbaya</span>, sự sinh khởi (<span class="pali">udaya</span>) và hoại diệt (<span class="pali">vaya</span>) đang diễn ra từng khoảnh khắc nơi thân tâm. Trăm năm mà không thấy điều ấy thì vẫn là trăm năm sống trong giấc mơ; một ngày mà thấy thì ngày đó đã chạm vào cửa giải thoát.

@@ -49,6 +49,17 @@ Rồi Ngài nói bài kệ 97.
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát loạt từ "nghĩa kép" của Pāḷi mà diễn theo ý: <em>"Bỏ dục, không chấp, phá vỡ ràng buộc ba cõi, dứt sạch mong cầu — ấy gọi là bậc thượng nhân."</em> Cốt lõi "bậc tối thượng" (<span class="pali">uttamaporiso</span> = 上人 <em>thượng nhân</em>) vẫn khớp với câu Pāḷi; chỉ cách nói về các đặc tính là khác.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 97: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtattheravatthu<br/>Assaddho akataññū ca,<br/>sandhicchedo ca yo naro;<br/>Hatāvakāso vantāso,<br/>sa ve uttamaporiso.</p>
+<p class="viet">Không tin, hiểu vô vi,<br/>Người cắt mọi hệ lụy;<br/>Cơ hội tận, xả ly,<br/>Vị ấy thật tối thượng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp97/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Đây là một trong những bài kệ lạ nhất của Pháp Cú: đọc theo nghĩa đen, nó như một bản liệt kê tội — kẻ *không có lòng tin*, kẻ *vô ơn*, kẻ *đào tường khoét vách*, kẻ *đã vứt bỏ hết*. Vậy mà câu cuối lại gọi người ấy là **bậc tối thượng** (<span class="pali">uttamaporiso</span>). Chính sự nghịch lý đó là dụng ý của Đức Phật: Ngài mượn đúng những từ mà người đời dùng để chê, rồi lật sang lớp nghĩa cao nhất của chúng.

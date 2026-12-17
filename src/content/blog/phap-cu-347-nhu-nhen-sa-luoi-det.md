@@ -45,6 +45,17 @@ Bài pháp vừa dứt, hoàng hậu chứng quả [A-la-hán](/tra-cuu/a-la-han
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ dâm lạc tự khỏa, thí như tằm tác kiển, trí giả năng đoạn khí, bất miện trừ chúng khổ.</em><br/>
 <strong>Nghĩa từ:</strong> 婬樂 <em>dâm lạc</em> = khoái lạc ái dục · 自裹 <em>tự khỏa</em> = tự quấn mình · 蠶 <em>tằm</em> = con tằm · 繭 <em>kiển</em> = cái kén · 智者 <em>trí giả</em> = người trí · 斷棄 <em>đoạn khí</em> = cắt bỏ · 不眄 <em>bất miện</em> = không ngoái nhìn · 眾苦 <em>chúng khổ</em> = mọi khổ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 347: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Khemātherīvatthu<br/>Ye rāgarattānupatanti sotaṁ,<br/>Sayaṅkataṁ makkaṭakova jālaṁ;<br/>Etampi chetvāna vajanti dhīrā,<br/>Anapekkhino sabbadukkhaṁ pahāya.</p>
+<p class="viet">Người đắm say ái dục<br/>Tự lao mình xuống dòng<br/>Như nhện sa lưới dệt.<br/>Người trí cắt trừ nó,<br/>Bỏ mọi khổ, không màng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp347/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trung tâm là con nhện (<span class="pali">makkaṭakova jālaṃ</span>): lưới do chính nó dệt (<span class="pali">sayaṃkataṃ</span>), rồi nó nằm giữa lưới ấy. Người say đắm ái dục cũng thế, tự lao xuống dòng (<span class="pali">rāgarattānupatanti sotaṃ</span>). Không ai đẩy họ; họ tự dệt.

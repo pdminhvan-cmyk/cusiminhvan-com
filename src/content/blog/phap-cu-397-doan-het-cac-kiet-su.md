@@ -39,6 +39,17 @@ Về sau, các Tỳ-kheo đến bạch Đức Phật: Uggasena nói “tôi khô
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 397: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Uggasenaseṭṭhiputtavatthu<br/>Sabbasaṁyojanaṁ chetvā,<br/>yo ve na paritassati;<br/>Saṅgātigaṁ visaṁyuttaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Đoạn hết các kiết sử,<br/>Không còn gì lo sợ<br/>Không đắm trước buộc ràng<br/>Ta gọi Bà-la-môn</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp397/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Các Tỳ-kheo nghe một câu nói “tôi không sợ” và cho là khoác lác. Đức Phật nhìn vào chỗ khác: nỗi sợ có gốc. Khi mọi kiết sử (<span class="pali">sabbasaṁyojanaṁ</span>) đã bị cắt, người ta không còn run rẩy (<span class="pali">na paritassati</span>), vì không còn gì để mất.

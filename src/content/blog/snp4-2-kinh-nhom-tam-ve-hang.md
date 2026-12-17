@@ -41,7 +41,7 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 
 ## Bối cảnh
 
-Kinh không có văn xuôi duyên khởi. Tên Việt theo Ngài Indacanda: "Kinh Nhóm Tám về Hang". Gồm kệ 776-783 theo TTPV.
+Kinh không có văn xuôi duyên khởi. Tên Việt theo Ngài Tỳ khưu Indacanda: "Kinh Nhóm Tám về Hang". Gồm kệ 776-783 theo TTPV.
 
 ## Nguyên văn
 
@@ -58,6 +58,50 @@ Kinh không có văn xuôi duyên khởi. Tên Việt theo Ngài Indacanda: "Kin
 <p class="viet">Dứt Kinh Nhóm Tám về Hang.</p>
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.2 - Kinh Nhóm Tám về Hang: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">2. GUHAṬṬHAKASUTTAṂ</p>
+<p class="viet">2. KINH NHÓM TÁM VỀ HANG</p>
+<p class="pali">776. Satto guhāyaṃ bahunābhichanno<br/>tiṭṭhaṃ naro mohanasmiṃ pagāḷho,<br/>dūre vivekā hi tathāvidho so<br/>kāmā hi loke na hi suppahāyā.</p>
+<p class="viet">776. Bị dính mắc ở hang (thân xác), bị che đậy bởi nhiều (ô nhiễm), trong khi tồn tại, con người bị đắm chìm trong sự say mê (ngũ dục). Người thuộc hạng như thế ấy quả thật cách xa sự viễn ly, bởi vì các dục ở thế gian thật không dễ gì dứt bỏ.</p>
+<p class="pali">777. Icchānidānā bhavasātabaddhā<br/>te duppamuñcā na hi aññamokkhā,<br/>pacchā pure vāpi apekkhamānā<br/>ime va kāme purime va jappaṃ.</p>
+<p class="viet">777. Có ước muốn là căn nguyên, bị trói buộc vào lạc thú ở hiện hữu, đang trông mong về sau này hoặc luôn cả trước đây, đang tham muốn các dục này hoặc các dục trước đây, những kẻ ấy là khó giải thoát, đương nhiên không thể giúp cho những người khác giải thoát.</p>
+<p class="pali">778. Kāmesu giddhā pasutā pamūḷhā<br/>avadāniyā te visame niviṭṭhā,<br/>dukkhūpanītā paridevayanti<br/>kiṃ su bhavissāma ito cutāse.</p>
+<p class="viet">778. Bị thèm khát ở các dục, bị đeo níu, bị mê đắm, là những người thấp kém, họ đã đi theo lối sai trái. Bị dẫn đến khổ đau, họ than vãn: Vậy chúng ta sẽ trở thành cái gì sau khi đã chết từ nơi đây?</p>
+<p class="pali">779. Tasmā hi sikkhetha idheva jantu<br/>yaṃ kiñci jaññā visamanti loke,<br/>na tassa hetu visamaṃ careyya<br/>appaṃ hidaṃ jīvitaṃ āhu dhīrā.</p>
+<p class="viet">779. Chính vì điều ấy, con người ở ngay tại đây (trong Giáo Pháp này) nên học tập, nên biết bất cứ điều gì là sai trái ở thế gian, không nên làm điều sai trái do nhân của điều ấy, bởi vì các bậc sáng trí đã nói mạng sống này là ít ỏi.</p>
+<p class="pali">780. Passāmi loke pariphandamānaṃ<br/>pajaṃ imaṃ taṇhāgataṃ bhavesu,<br/>hīnā narā maccumukhe lapanti<br/>avītataṇhā se bhavābhavesu.</p>
+<p class="viet">780. Ta nhìn thấy con người này, bị nhiễm tham ái trong các cõi, đang chao đảo ở thế gian. Những người thấp hèn, chưa xa lìa tham ái ở hữu và phi hữu, rên rỉ ở cửa miệng Tử Thần.</p>
+<p class="pali">781. Mamāyite passatha phandamāne<br/>maccheva appodake khīṇasote,<br/>etampi disvā amamo careyya<br/>bhavesu āsattimakubbamāno.</p>
+<p class="viet">781. Hãy nhìn xem những kẻ đang chao động về vật đã được chấp là của tôi tựa như những con cá ở chỗ ít nước, ở dòng chảy bị cạn kiệt. Và sau khi nhìn thấy điều ấy, nên sống không chấp là của tôi, không tạo nên sự vướng bận ở các hữu.</p>
+<p class="pali">782. Ubhosu antesu vineyya chandaṃ<br/>phassaṃ pariññāya anānugiddho,<br/>yadattagarahī tadakubbamāno<br/>na lippati diṭṭhasutesu dhīro.</p>
+<p class="viet">782. Nên dẹp bỏ sự mong muốn ở cả hai thái cực, sau khi biết toàn diện về xúc thì không còn thèm muốn, bản thân chê trách điều nào thì không làm điều ấy, người sáng trí không nhơ bẩn ở những điều đã được thấy đã được nghe.</p>
+<p class="pali">783. Saññaṃ pariññā vitareyya oghaṃ<br/>pariggahesu muni nopalitto,<br/>abbūḷhasallo caraṃ appamatto<br/>nāsiṃsatī lokamimaṃ parañcāti.</p>
+<p class="viet">783. Sau khi biết toàn diện về tưởng, có thể băng qua dòng lũ, bậc hiền trí không bị vấy bẩn ở các sự bám giữ, có mũi tên đã được lấy ra, không bị xao lãng trong khi sinh hoạt, không mong ước đời này và đời khác.</p>
+<p class="pali">Guhaṭṭhakasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Nhóm Tám về Hang.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#02" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.2) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.2 Guhaṭṭhakasutta</p>
+<p class="pali">Satto guhāyaṁ bahunābhichanno, Tiṭṭhaṁ naro mohanasmiṁ pagāḷho; Dūre vivekā hi tathāvidho so, Kāmā hi loke na hi suppahāyā.</p>
+<p class="pali">Icchānidānā bhavasātabaddhā, Te duppamuñcā na hi aññamokkhā; Pacchā pure vāpi apekkhamānā, Ime va kāme purime va jappaṁ.</p>
+<p class="pali">Kāmesu giddhā pasutā pamūḷhā, Avadāniyā te visame niviṭṭhā; Dukkhūpanītā paridevayanti, Kiṁsū bhavissāma ito cutāse.</p>
+<p class="pali">Tasmā hi sikkhetha idheva jantu, Yaṁ kiñci jaññā visamanti loke; Na tassa hetū visamaṁ careyya, Appañhidaṁ jīvitamāhu dhīrā.</p>
+<p class="pali">Passāmi loke pariphandamānaṁ, Pajaṁ imaṁ taṇhagataṁ bhavesu; Hīnā narā maccumukhe lapanti, Avītataṇhāse bhavābhavesu.</p>
+<p class="pali">Mamāyite passatha phandamāne, Maccheva appodake khīṇasote; Etampi disvā amamo careyya, Bhavesu āsattimakubbamāno.</p>
+<p class="pali">Ubhosu antesu vineyya chandaṁ, Phassaṁ pariññāya anānugiddho; Yadattagarahī tadakubbamāno, Na lippatī diṭṭhasutesu dhīro.</p>
+<p class="pali">Saññaṁ pariññā vitareyya oghaṁ, Pariggahesu muni nopalitto; Abbūḷhasallo caramappamatto, Nāsīsatī lokamimaṁ parañcāti. Guhaṭṭhakasuttaṁ dutiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.2/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.2</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

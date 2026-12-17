@@ -49,6 +49,17 @@ Về sau, trong giảng đường các tỳ-kheo trầm trồ: người Một Á
 
 <p class="kinh-note">Bản Hán 法句經 ở đây <strong>diễn ý ngược chiều</strong> câu Pāḷi, không dịch sát từng dòng: thay vì khuyên "hãy mau làm lành", câu Hán tả thẳng người <span class="han">見善不從</span> — thấy lành mà chẳng theo, lại chạy theo tâm ác — để làm nổi hậu quả. Cái lõi "tâm ngả về điều ác" (<span class="pali">pāpasmiṁ ramatī mano</span>) vẫn trùng với vế <span class="han">反隨惡心 … 反樂邪婬</span>. Đây là câu mở đầu phẩm Ác Hạnh, SuttaCentral xếp tương ứng Dhp 116 (SC Verse 282).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 116: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Abhittharetha kalyāṇe,<br/>pāpā cittaṁ nivāraye;<br/>Dandhañhi karoto puññaṁ,<br/>pāpasmiṁ ramatī mano.</p>
+<p class="viet">Hãy gấp làm điều lành,<br/>Ngăn tâm làm điều ác.<br/>Ai chậm làm việc lành,<br/>Ý ưa thích việc ác.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp116/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ mở bằng một mệnh lệnh gấp gáp: <span class="pali">abhittharetha kalyāṇe</span> — hãy *mau* làm điều lành. Chữ <span class="pali">abhittharati</span> mang nghĩa hối hả, không để chậm. Vế thứ hai là mặt kia của cùng một việc: <span class="pali">pāpā cittaṁ nivāraye</span> — ngăn tâm khỏi điều ác. Làm lành và chặn ác không phải hai công phu rời nhau, mà là một nhịp: mỗi lần tâm hướng thiện được nuôi, là một lần cửa ác khép bớt lại.

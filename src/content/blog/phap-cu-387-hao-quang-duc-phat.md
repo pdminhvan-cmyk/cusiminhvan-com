@@ -45,6 +45,17 @@ Tôn giả A-nan ngắm ánh mặt trời hoàng hôn, ánh trăng đang lên, v
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhật chiếu ư trú, nguyệt chiếu ư dạ, giáp binh chiếu quân, thiền chiếu đạo nhân; Phật xuất thiên hạ, chiếu nhất thiết minh.</em><br/>
 <strong>Nghĩa từ:</strong> 日照於晝 <em>nhật chiếu ư trú</em> = mặt trời soi ban ngày · 月照於夜 <em>nguyệt chiếu ư dạ</em> = mặt trăng soi ban đêm · 甲兵 <em>giáp binh</em> = áo giáp, binh khí · 照軍 <em>chiếu quân</em> = làm sáng quân đội · 禪 <em>thiền</em> = thiền định · 道人 <em>đạo nhân</em> = người tu đạo · 佛出天下 <em>Phật xuất thiên hạ</em> = Phật ra đời · 一切冥 <em>nhất thiết minh</em> = mọi chốn tối tăm</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 387: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Ānandattheravatthu<br/>Divā tapati ādicco,<br/>rattimābhāti candimā;<br/>Sannaddho khattiyo tapati,<br/>jhāyī tapati brāhmaṇo;<br/>Atha sabbamahorattiṁ,<br/>buddho tapati tejasā.</p>
+<p class="viet">Mặt trời sáng ban ngày,<br/>Mặt trăng sáng ban đêm.<br/>Khí giới sáng Sát-lỵ,<br/>Thiền định sáng Phạm chí.<br/>Còn hào quang đức Phật,<br/>Chói sáng cả ngày đêm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp387/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ xếp bốn thứ ánh sáng cạnh nhau, mỗi thứ có giờ và chỗ riêng: mặt trời chỉ ban ngày, mặt trăng chỉ ban đêm, người chiến sĩ sáng khi mang giáp (<span class="pali">sannaddho khattiyo</span>), người tu sáng khi nhập thiền (<span class="pali">jhāyī tapati brāhmaṇo</span>). Rồi câu cuối phá cái giới hạn ấy: Đức Phật chói sáng suốt cả ngày đêm (<span class="pali">sabbamahorattiṁ</span>).

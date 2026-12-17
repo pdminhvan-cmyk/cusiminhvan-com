@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “So sánh loại đó như Ngũ bá so với Ngũ đế, Dương Hóa so với Trọng Ni; so sánh hình thể ấy như gò đống so với núi Hoa núi Hằng, dòng nước nhỏ so với sông biển; so sánh văn phong ấy như da hổ trơn so với da cừu, hoa văn rực rỡ so với gấm vóc vậy. Đạo có chín mươi sáu thứ, đến như tôn đại không gì hơn Phật đạo. Sách thần tiên nghe thì tràn ngập bên tai, nhưng tìm hiệu quả của nó thì như nắm gió bắt bóng.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 29
+
+<div class="kinh"><div class="kinh-head">Điều 29 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。王喬赤松八仙之籙神書百七十卷。長生之事與佛經豈同乎。牟子曰。比其類猶五霸之與五帝。陽貨之與仲尼。比其形猶丘垤之與華恒。涓瀆之與江海。比其文猶虎鞹之與羊皮。斑紵之與錦繡也。道有九十六種。至於尊大。莫尚佛道也。神仙之書。聽之則洋洋盈耳。求其效猶握風而捕影。是以大道之所不取。無為之所不貴。焉得同哉。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6a04-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 29 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Vương Kiều, Xích Tùng vào sổ thần tiên, sách thần có một trăm bảy mươi quyển. Chuyện trường sinh ấy với kinh Phật há giống nhau sao?”</p>
+<p class="viet">Mâu Tử đáp: “So sánh loại đó như Ngũ bá so với Ngũ đế, Dương Hóa so với Trọng Ni; so sánh hình thể ấy như gò đống so với núi Hoa núi Hằng, dòng nước nhỏ so với sông biển; so sánh văn phong ấy như da hổ trơn so với da cừu, hoa văn rực rỡ so với gấm vóc vậy. Đạo có chín mươi sáu thứ, đến như tôn đại không gì hơn Phật đạo. Sách thần tiên nghe thì tràn ngập bên tai, nhưng tìm hiệu quả của nó thì như nắm gió bắt bóng. Thế nên đại đạo không chọn, vô vi không quý, sao có thể giống nhau được!”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi so sách thần tiên Vương Kiều, Xích Tùng với kinh Phật. Mâu Tử đáp so như Ngũ Bá với Ngũ Đế, chuyện trường sinh không thể sánh với đạo giải thoát của Phật.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

@@ -39,6 +39,18 @@ Mưa tạnh, các thầy về tinh xá và bạch lại với Đức Phật. Ng�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 256–257: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Na tena hoti dhammaṭṭho,<br/>yenatthaṁ sāhasā naye;<br/>Yo ca atthaṁ anatthañca,<br/>ubho niccheyya paṇḍito.</p>
+<p class="pali">Asāhasena dhammena,<br/>samena nayatī pare;<br/>Dhammassa gutto medhāvī,<br/>“dhammaṭṭho”ti pavuccati.</p>
+<p class="viet">Ngươi đâu phải pháp trụ,<br/>Xử sự quá chuyên chế,<br/>Bậc trí cần phân biệt<br/>Cả hai chánh và tà!<br/><br/>Không chuyên chế, đúng pháp,<br/>Công bằng, dắt dẫn người,<br/>Bậc trí sống đúng pháp,<br/>Thật xứng danh Pháp trụ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp256/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ "pháp trụ" là cách Hòa thượng Minh Châu dịch <span class="pali">dhammaṭṭha</span>: người đứng vững trên pháp, tức người công chính. Bài 256 nói theo lối phủ định: không phải vì "xử sự quá chuyên chế" (<span class="pali">sāhasā</span>, vội vàng, độc đoán) mà thành người công chính. Người trí phải xét cả hai mặt - <span class="pali">atthaṁ anatthañca</span>, cái đúng lẫn cái sai, cái liên quan lẫn cái không liên quan.

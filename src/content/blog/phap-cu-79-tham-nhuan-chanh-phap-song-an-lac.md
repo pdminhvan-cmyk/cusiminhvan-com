@@ -47,6 +47,17 @@ Trở về [Kỳ Viên](/tra-cuu/ky-vien/), đi đâu Ngài cũng buột miệng
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hỷ pháp ngọa an, tâm duyệt ý thanh; thánh nhân diễn pháp, tuệ thường lạc hành.</em><br/>
 <strong>Nghĩa từ:</strong> 喜法 <em>hỷ pháp</em> = vui thích nơi Pháp · 臥 <em>ngọa</em> = nằm, ngủ · 安 <em>an</em> = yên ổn, an lạc · 心悅 <em>tâm duyệt</em> = lòng vui · 意清 <em>ý thanh</em> = ý trong sạch, thanh tịnh · 聖人 <em>thánh nhân</em> = bậc Thánh · 演法 <em>diễn pháp</em> = diễn giảng, thuyết pháp · 慧 <em>tuệ</em> = người trí · 樂行 <em>lạc hành</em> = vui thích thực hành.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 79: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākappinattheravatthu<br/>Dhammapīti sukhaṁ seti,<br/>vippasannena cetasā;<br/>Ariyappavedite dhamme,<br/>sadā ramati paṇḍito.</p>
+<p class="viet">Pháp hỷ đem an lạc,<br/>Với tâm tư thuần tịnh;<br/>Người trí thường hoan hỷ,<br/>Với pháp bậc Thánh thuyết.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp79/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Chữ mở đầu câu kệ là <span class="pali">dhammapīti</span> — "pháp hỷ", niềm vui uống lấy pháp như uống nước. Đức Phật không nói người thấm pháp sẽ *được ban* an lạc như một phần thưởng; Ngài nói họ **sống an lạc** (<span class="pali">sukhaṁ seti</span>, nghĩa đen là "nằm ngủ yên"). An lạc ở đây không phải một cảm xúc dễ chịu thoáng qua, mà là trạng thái thường trực của một cái tâm đã lắng — <span class="pali">vippasannena cetasā</span>, "với tâm trong suốt, tịnh sáng".

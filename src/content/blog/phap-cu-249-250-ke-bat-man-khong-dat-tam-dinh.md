@@ -44,6 +44,18 @@ Thật ra Tissa là con một người gác cổng, theo đoàn thợ lên [Xá-
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược tín bố thí, dục dương danh dự, hội nhân hư sức, phi nhập tịnh định. / Nhất thiết đoạn dục, tiệt ý căn nguyên, trú dạ thủ nhất, tất nhập định ý.</em><br/>
 <strong>Nghĩa từ:</strong> 布施 <em>bố thí</em> = cho, cúng dường · 名譽 <em>danh dự</em> = tiếng tăm · 虛飾 <em>hư sức</em> = tô vẽ giả dối · 淨定 <em>tịnh định</em> = định thanh tịnh · 截 <em>tiệt</em> = cắt đứt · 根原 <em>căn nguyên</em> = gốc rễ · 守一 <em>thủ nhất</em> = giữ tâm chuyên nhất</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 249–250: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tissadaharavatthu<br/>Dadāti ve yathāsaddhaṁ,<br/>yathāpasādanaṁ jano;<br/>Tattha yo ca maṅku bhavati,<br/>paresaṁ pānabhojane;<br/>Na so divā vā rattiṁ vā,<br/>samādhimadhigacchati.</p>
+<p class="pali">Yassa cetaṁ samucchinnaṁ,<br/>mūlaghaccaṁ samūhataṁ;<br/>Sa ve divā vā rattiṁ vā,<br/>samādhimadhigacchati.</p>
+<p class="viet">Do tín tâm, hỷ tâm<br/>Loài người mới bố thí.<br/>Ở đây ai bất mãn<br/>Người khác được ăn uống,<br/>Người ấy ngày hoặc đêm,<br/>Không đạt được tâm định.<br/><br/>Ai cắt được, phá được,<br/>Tận gốc nhổ tâm ấy.<br/>Người ấy ngày hoặc đêm,<br/>Tất đến được tâm định.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp249/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài 249 bắt đầu bằng một sự thật đơn giản: người ta cho tùy theo lòng tin, tùy theo niềm hoan hỷ của họ (<span class="pali">yathāsaddhaṁ yathāpasādanaṁ</span>). Cho bao nhiêu, cho ai, là chuyện của người cho. Người nhận mà khó chịu (<span class="pali">maṅku</span>) vì chuyện người khác được ăn uống thì ngày hay đêm cũng không đạt được định (<span class="pali">samādhi</span>).

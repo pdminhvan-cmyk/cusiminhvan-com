@@ -49,6 +49,17 @@ Khi chư Tăng về tới tịnh xá, [Đức Phật](/tra-cuu/duc-phat/) hỏi 
 
 <p class="kinh-note">Bản Hán 法句經 đặt câu này thành một cặp đối với câu nói về kẻ làm ác (造憂後憂 — "gây sầu, về sau sầu"): người làm lành thì "gây vui, về sau vui, làm thiện cả hai đều vui; niềm vui ấy thật hân hoan, thấy phước mình mà lòng an". Ý trùng khít với câu Pāḷi — SuttaCentral xếp câu Hán này là Verse 164.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 16: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dhammikaupāsakavatthu<br/>Idha modati pecca modati,<br/>Katapuñño ubhayattha modati;<br/>So modati so pamodati,<br/>Disvā kammavisuddhimattano.</p>
+<p class="viet">Nay vui, đời sau vui,<br/>Làm phước, hai đời vui.<br/>Người ấy vui, an vui,<br/>Thấy nghiệp tịnh mình làm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp16/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bốn câu kệ xoay quanh một động từ: <span class="pali">modati</span> — vui, hoan hỷ. Người <span class="pali">katapuñño</span> — "đã làm phước", đã tích chứa việc lành — thì vui ở <span class="pali">idha</span> (đời này) và <span class="pali">pecca</span> (đời sau), vui ở <span class="pali">ubhayattha</span> (cả hai nơi). Niềm vui ấy không phải thứ cảm xúc vay mượn từ hoàn cảnh bên ngoài, mà đến từ một chỗ rất riêng: <span class="pali">disvā kammavisuddhimattano</span> — **nhìn lại và thấy nghiệp của chính mình trong sạch**. Đó là cái vui của người soi lại đời mình mà không gợn hối tiếc.

@@ -45,6 +45,17 @@ Tờ mờ sáng, cổng vừa mở, Jīvaka tất tả chạy đến, chưa kị
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khứ ly ưu hoạn, thoát ư nhất thiết; phược kết dĩ giải, lãnh nhi vô noãn.</em><br/>
 <strong>Nghĩa từ:</strong> 去離 <em>khứ ly</em> = bỏ đi, lìa khỏi · 憂患 <em>ưu hoạn</em> = lo buồn, hoạn nạn (sầu khổ) · 脫 <em>thoát</em> = thoát, cởi ra · 一切 <em>nhất thiết</em> = tất cả, hết thảy · 縛結 <em>phược kết</em> = dây trói, nút buộc (các triền phược) · 已解 <em>dĩ giải</em> = đã cởi, đã mở · 冷 <em>lãnh</em> = nguội lạnh · 煖 <em>noãn</em> = hơi ấm, cái nóng (ý: không còn hơi nóng phiền não).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 90: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Gataddhino visokassa,<br/>vippamuttassa sabbadhi;<br/>Sabbaganthappahīnassa,<br/>pariḷāho na vijjati.</p>
+<p class="viet">Đích đã đến, không sầu,<br/>Giải thoát ngoài tất cả,<br/>Đoạn trừ mọi buộc ràng,<br/>Vị ấy không nhiệt não.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp90/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ vẽ chân dung một người đã **đi hết con đường**. Chữ Pāḷi mở đầu là <span class="pali">gataddhino</span> — "người đã đi trọn chặng đường", đường của sinh tử luân hồi lẫn đường tu đã tới đích. Đi hết rồi thì không còn gì phải ngoảnh lại tiếc nuối, nên tiếp theo là <span class="pali">visokassa</span>: hết sầu. Sầu muộn nảy ra từ chỗ còn níu, còn mong, còn sợ mất; người đã đặt gánh xuống thì lấy gì mà sầu.

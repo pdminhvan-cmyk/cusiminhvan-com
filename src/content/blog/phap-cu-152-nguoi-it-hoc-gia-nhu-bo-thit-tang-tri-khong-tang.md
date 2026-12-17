@@ -48,6 +48,17 @@ Vậy mà đến lúc đứng trước mặt vua, dồn hết sức đọc một
 
 <p class="kinh-note">Bản Hán 法句經 nói "da thịt béo mập" (<span class="han">肌肥</span>) ở chỗ Pāḷi nói <span class="pali">maṁsāni vaḍḍhanti</span> ("thịt tăng lên"), và dùng cặp <span class="han">福慧</span> (phúc + tuệ) cho chữ <span class="pali">paññā</span> (tuệ). Ý hai bản trùng khít: thân xác lớn thêm mà trí tuệ không lớn — SuttaCentral xếp câu Hán này là Verse 324.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 152: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Lāḷudāyītheravatthu<br/>Appassutāyaṁ puriso,<br/>balībaddhova jīrati;<br/>Maṁsāni tassa vaḍḍhanti,<br/>paññā tassa na vaḍḍhati.</p>
+<p class="viet">Người ít nghe kém học,<br/>Lớn già như trâu đực,<br/>Thịt nó tuy lớn lên,<br/>Nhưng tuệ không tăng trưởng.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp152/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một phép so sánh thẳng thừng. <span class="pali">Appassuta</span> — "ít nghe", kém học — ở đây không phải chuyện bằng cấp, mà là người không chịu học hỏi, không nghe và không hành Chánh pháp. Người như thế, Đức Phật nói, **già đi như một con bò đực** (<span class="pali">balībaddho</span>): tháng năm trôi qua, thân xác cứ nở nang, cân nặng cứ tăng, tuổi cứ chồng lên tuổi — nhưng đó chỉ là cái lớn của <span class="pali">maṁsa</span>, của khối thịt. Con bò càng già thì thịt càng nhiều, song nó vẫn chỉ là con bò kéo cày; cái tăng ấy không nâng nó lên một bậc nào.

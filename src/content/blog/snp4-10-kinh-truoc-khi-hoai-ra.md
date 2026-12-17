@@ -65,6 +65,68 @@ Kinh không có văn xuôi; gồm kệ 852-865 theo TTPV (số SuttaCentral 848-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#10" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.10/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.10 - Kinh Trước Khi Hoại Rã: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">10. PURĀBHEDASUTTAṂ</p>
+<p class="viet">10. KINH TRƯỚC KHI HOẠI RÃ</p>
+<p class="pali">852. Kathaṃdassī kathaṃsīlo upasantoti vuccati,<br/>taṃ me gotama pabrūhi pucchito uttamaṃ naraṃ.</p>
+<p class="viet">852. Có sự hiểu biết thế nào, có giới thế nào, được gọi là an tịnh? Thưa ngài Gotama, được hỏi về con người tối thượng, xin ngài hãy nói về vị ấy.</p>
+<p class="pali">853. Vītataṇho purā bhedā (iti bhagavā) pubbamantamanissito,<br/>vemajjhenupasaṅkheyyo tassa natthi purekkhataṃ.</p>
+<p class="viet">853. (Đức Thế Tôn nói): Vị có tham ái đã được xa lìa trước khi hoại rã (xác thân) không nương tựa vào thời gian trước (quá khứ), ở vào khoảng giữa (hiện tại) không thể phân hạng; việc mong ước là không có đối với vị ấy.</p>
+<p class="pali">854. Akkodhano asantāsī avikatthi akukkuco,<br/>mantabhāṇī anuddhato sa ve vācāyato muni.</p>
+<p class="viet">854. Không có sự giận dữ, không xao động, không khoe khoang, không hối tiếc, có lời nói khôn khéo, không cao ngạo, vị ấy quả thật là bậc hiền trí đã thu thúc về khẩu.</p>
+<p class="pali">855. Nirāsatti anāgate atītaṃ nānusocati,<br/>vivekadassī phassesu diṭṭhīsu ca na nīyati.</p>
+<p class="viet">855. Vị không có sự dính mắc ở tương lai, không sầu muộn về quá khứ, có cái nhìn tách biệt ở các xúc, và không bị dẫn đi bởi các tà kiến.</p>
+<p class="pali">856. Patilīno akuhako apihālu amaccharī,<br/>appagabbho ajeguccho pesuneyye ca no yuto.</p>
+<p class="viet">856. Vị đã xa rời (các bất thiện pháp), không xảo trá, không mong cầu, không bỏn xẻn, không xấc xược, không gây nhờm gớm, và không can dự vào việc nói đâm thọc.</p>
+<p class="pali">857. Sātiyesu anassāvi atimāne ca no yuto,<br/>saṇho ca paṭibhānavā na saddho na virajjati.</p>
+<p class="viet">857. Vị không có sự buông xuôi theo các khoái lạc, không can dự vào việc ngã mạn thái quá, tế nhị, và có biện tài, không cả tin, không thờ ơ lãnh đạm.</p>
+<p class="pali">858. Lābhakamyā na sikkhati alābhe na ca kuppati,<br/>aviruddho ca taṇhāya rasesu nānugijjhati.</p>
+<p class="viet">858. Vị học tập không vì ham muốn lợi lộc và không bực tức khi không được lợi lộc, không chống đối và không thèm muốn các vị nếm do tham ái.</p>
+<p class="pali">859. Upekkhako sadā sato na loke maññate samaṃ,<br/>na visesī na nīceyyo tassa no santi ussadā.</p>
+<p class="viet">859. Vị hành xả, luôn luôn có niệm, ở thế gian không nghĩ (bản thân) là ngang bằng, không (nghĩ) là có sự đặc biệt, không (nghĩ) là thấp hèn. Đối với vị ấy, không có các (thái độ) kiêu ngạo.</p>
+<p class="pali">860. Yassa nissayatā natthi ñatvā dhammaṃ anissito,<br/>bhavāya vibhavāya vā taṇhā yassa na vijjati.</p>
+<p class="viet">860. Đối với vị nào không có sự nương tựasau khi hiểu được Giáo Pháp (vị ấy) không còn nương tựađối với vị ấy tham ái ở hữu và phi hữu không tìm thấy.</p>
+<p class="pali">861. Taṃ brūmi upasantoti kāmesu anapekkhinaṃ,<br/>ganthā tassa na vijjanti atāri so visattikaṃ.</p>
+<p class="viet">861. Ta nói rằng vị ấy là bậc an tịnh không trông mong về các dục, đối với vị ấy các sự trói buộc không tìm thấy; vị ấy đã vượt qua sự vướng mắc.</p>
+<p class="pali">862. Na tassa puttā pasavo khettaṃ vatthuṃ ca vijjati,<br/>attā vāpi nirattā vā na tasmiṃ upalabbhati.</p>
+<p class="viet">862. Đối với vị ấy, những người con, các thú nuôi, ruộng vườn và đất đai đều không tìm thấy. Ngã (thường kiến) và luôn cả phi ngã (đoạn kiến) cũng không tồn tại ở vị ấy.</p>
+<p class="pali">863. Yena naṃ vajju puthujjanā atho samaṇabrāhmaṇā,<br/>taṃ tassa apurekkhatā tasmā vādesu n ejati.</p>
+<p class="viet">863. Vì việc nào mà các phàm phu, rồi các Sa-môn, và các Bà-la-môn có thể kết tội vị ấy, việc ấy là không được mong ước bởi vị ấy; vì thế vị ấy không run sợ ở những lời (buộc tội).</p>
+<p class="pali">864. Vītagedho amaccharī na ussesu vadate muni,<br/>na samesu na omesu kappaṃ neti akappiyo.</p>
+<p class="viet">864. Có sự thèm khát đã được xa lìa, không bỏn xẻn, bậc hiền trí không mô tả (bản thân) là trong số những người ưu việt, không trong số những người ngang bằng, không trong số những người thấp kém, là vị không bị sắp đặt, không đi đến sự sắp đặt (bởi tham ái và tà kiến).</p>
+<p class="pali">865. Yassa loke sakaṃ natthi asatā ca na socati,<br/>dhammesu ca na gacchati sa ve santoti vuccatīti.</p>
+<p class="viet">865. Đối với vị nào, vật sở hữu ở thế gian là không có, vị không sầu muộn do tình trạng không có, và không đi đến (sự lầm lẫn) trong mọi pháp; thật vậy vị ấy được gọi là bậc an tịnh.</p>
+<p class="pali">Purābhedasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Trước Khi Hoại Rã.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#10" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.10) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.10 Purābhedasutta</p>
+<p class="pali">“Kathaṁdassī kathaṁsīlo, upasantoti vuccati; Taṁ me gotama pabrūhi, pucchito uttamaṁ naraṁ”.</p>
+<p class="pali">“Vītataṇho purā bhedā, (iti bhagavā) Pubbamantamanissito; Vemajjhe nupasaṅkheyyo, Tassa natthi purakkhataṁ.</p>
+<p class="pali">Akkodhano asantāsī, avikatthī akukkuco; Mantabhāṇī anuddhato, sa ve vācāyato muni.</p>
+<p class="pali">Nirāsatti anāgate, atītaṁ nānusocati; Vivekadassī phassesu, diṭṭhīsu ca na nīyati.</p>
+<p class="pali">Patilīno akuhako, apihālu amaccharī; Appagabbho ajeguccho, pesuṇeyye ca no yuto.</p>
+<p class="pali">Sātiyesu anassāvī, atimāne ca no yuto; Saṇho ca paṭibhānavā, na saddho na virajjati.</p>
+<p class="pali">Lābhakamyā na sikkhati, alābhe ca na kuppati; Aviruddho ca taṇhāya, rasesu nānugijjhati.</p>
+<p class="pali">Upekkhako sadā sato, na loke maññate samaṁ; Na visesī na nīceyyo, tassa no santi ussadā.</p>
+<p class="pali">Yassa nissayanā natthi, ñatvā dhammaṁ anissito; Bhavāya vibhavāya vā, taṇhā yassa na vijjati.</p>
+<p class="pali">Taṁ brūmi upasantoti, Kāmesu anapekkhinaṁ; Ganthā tassa na vijjanti, Atarī so visattikaṁ.</p>
+<p class="pali">Na tassa puttā pasavo, Khettaṁ vatthuñca vijjati; Attā vāpi nirattā vā, Na tasmiṁ upalabbhati.</p>
+<p class="pali">Yena naṁ vajjuṁ puthujjanā, Atho samaṇabrāhmaṇā; Taṁ tassa apurakkhataṁ, Tasmā vādesu nejati.</p>
+<p class="pali">Vītagedho amaccharī, Na ussesu vadate muni; Na samesu na omesu, Kappaṁ neti akappiyo.</p>
+<p class="pali">Yassa loke sakaṁ natthi, Asatā ca na socati; Dhammesu ca na gacchati, Sa ve santoti vuccatī”ti. Purābhedasuttaṁ dasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.10/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.10</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Không nương quá khứ (853).** Vị ấy "không nương tựa vào thời gian trước (quá khứ)"; "việc mong ước là không có đối với vị ấy."

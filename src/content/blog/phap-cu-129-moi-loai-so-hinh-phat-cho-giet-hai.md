@@ -47,6 +47,17 @@ Rồi từ chỗ ấy, Ngài đọc lên bài kệ.
 
 <p class="kinh-note">Bản Hán đảo thứ tự hai vế đầu so với Pāḷi (Hán nói "sợ chết" trước, "sợ gậy" sau; Pāḷi nói "sợ gậy" trước, "sợ chết" sau) nhưng nghĩa là một: mọi loài đều sợ bị đánh và sợ chết. Chữ <em>thứ kỷ</em> (lấy mình mà lượng) chính là <span class="pali">attānaṁ upamaṁ katvā</span> — "lấy mình làm ví dụ".</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 129: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sabbe tasanti daṇḍassa,<br/>sabbe bhāyanti maccuno;<br/>Attānaṁ upamaṁ katvā,<br/>na haneyya na ghātaye.</p>
+<p class="viet">Mọi người sợ hình phạt,<br/>Mọi người sợ tử vong.<br/>Lấy mình làm ví dụ,<br/>Không giết, không bảo giết.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp129/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt nền trên một quan sát không ai chối được: <span class="pali">sabbe tasanti daṇḍassa</span> — hết thảy chúng sinh đều run sợ trước cây gậy, và <span class="pali">sabbe bhāyanti maccuno</span> — hết thảy đều sợ chết. Nỗi sợ đau, sợ mất mạng không phải của riêng ai; nó giống nhau nơi kẻ mạnh và kẻ yếu, nơi người đánh và người bị đánh. Nhóm Lục quần, trong cơn nóng giận giành chỗ, đã quên mất điều hiển nhiên ấy nơi người huynh đệ trước mặt mình.

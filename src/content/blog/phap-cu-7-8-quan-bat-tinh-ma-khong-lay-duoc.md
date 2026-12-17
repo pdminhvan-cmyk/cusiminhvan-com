@@ -49,6 +49,18 @@ Trong khi ấy Tiểu Hắc vẫn lăng xăng bận lòng, nhớ nhà nhớ vợ
 
 <p class="kinh-note">Đây là một cặp kệ đi liền (phẩm Song Yếu luôn nêu thiện–ác thành đôi): kệ 7 tả người <em>nhìn tịnh tướng</em> rồi buông lung, kệ 8 tả người <em>quán bất tịnh</em> mà nhiếp tâm. Bản Hán 法句經 giữ nguyên cặp đối ấy, nhưng ở vế "Ma" dùng chữ <span class="han">邪</span> (tà) thay cho <span class="pali">māra</span>, và ví dụ "gió" cũng được chuyển thành <span class="han">如風靡草</span> (gió rạp cỏ) / <span class="han">如風大山</span> (gió qua núi lớn). Ý vẫn trùng với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 7–8: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākāḷattheravatthu<br/>Subhānupassiṁ viharantaṁ,<br/>indriyesu asaṁvutaṁ;<br/>Bhojanamhi cāmattaññuṁ,<br/>kusītaṁ hīnavīriyaṁ;<br/>Taṁ ve pasahati māro,<br/>vāto rukkhaṁva dubbalaṁ.</p>
+<p class="pali">Asubhānupassiṁ viharantaṁ,<br/>Indriyesu susaṁvutaṁ;<br/>Bhojanamhi ca mattaññuṁ,<br/>Saddhaṁ āraddhavīriyaṁ;<br/>Taṁ ve nappasahati māro,<br/>Vāto selaṁva pabbataṁ.</p>
+<p class="viet">Ai sống nhìn tịnh tướng,<br/>Không hộ trì các căn,<br/>Ăn uống thiếu tiết độ,<br/>Biếng nhác, chẳng tinh cần.<br/>Ma uy hiếp kẻ ấy,<br/>Như cây yếu trước gió.<br/><br/>Ai sống quán bất tịnh,<br/>Khéo hộ trì các căn,<br/>Ăn uống có tiết độ,<br/>Có lòng tin, tinh cần,<br/>Ma không uy hiếp được,<br/>Như núi đá, trước gió.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp7/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ đặt cạnh nhau như hai tấm gương soi ngược. Vế đầu mỗi kệ là cái nhìn: người kia sống <span class="pali">subhānupassī</span> — **nhìn tịnh tướng**, chỉ thấy cái đẹp, cái khả ái của thân; người này sống <span class="pali">asubhānupassī</span> — **quán bất tịnh**, thấy đúng thân như nó đang là. Khác nhau ở cái nhìn ấy kéo theo tất cả phần còn lại: hộ trì hay buông lung các căn (<span class="pali">indriya</span>), tiết độ hay buông thả trong ăn uống, tinh cần hay biếng nhác.

@@ -45,6 +45,18 @@ Nghe kể lại, Đức Phật dạy: Ta không gọi ai là thánh chỉ vì ng
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị nhân minh, phi khẩu bất ngôn, dụng tâm bất tịnh, ngoại thuận nhi dĩ; vị tâm vô vi, nội hành thanh hư, thử bỉ tịch diệt, thị vi nhân minh.</em><br/>
 <strong>Nghĩa từ:</strong> 仁明 <em>nhân minh</em> = bậc hiền trí (dịch chữ <em>muni</em>) · 不言 <em>bất ngôn</em> = không nói · 用心 <em>dụng tâm</em> = cách dùng tâm · 外順 <em>ngoại thuận</em> = bề ngoài xuôi thuận · 無為 <em>vô vi</em> = không tạo tác · 清虛 <em>thanh hư</em> = trong lặng · 此彼 <em>thử bỉ</em> = đời này đời kia · 寂滅 <em>tịch diệt</em> = lặng dứt</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 268–269: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Titthiyavatthu<br/>Na monena munī hoti,<br/>mūḷharūpo aviddasu;<br/>Yo ca tulaṁva paggayha,<br/>varamādāya paṇḍito.</p>
+<p class="pali">Pāpāni parivajjeti,<br/>sa munī tena so muni;<br/>Yo munāti ubho loke,<br/>“muni” tena pavuccati.</p>
+<p class="viet">Im lặng nhưng ngu si,<br/>Đâu được gọi ẩn sĩ?<br/>Như người cầm cán cân,<br/>Bậc trí chọn điều lành.<br/><br/>Từ bỏ các ác pháp,<br/>Mới thật là ẩn sĩ.<br/>Ai thật hiểu hai đời<br/>Mới được gọi ẩn sĩ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp268/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ chơi chữ trên gốc <span class="pali">mona</span> - sự im lặng - và <span class="pali">muni</span>, bậc ẩn sĩ, người tịch mặc. Ngoại đạo lấy cái im lặng bên ngoài làm dấu hiệu của bậc <span class="pali">muni</span>. Kệ 268 gỡ đúng chỗ ấy: <span class="pali">na monena munī hoti</span> - không phải vì im lặng mà thành ẩn sĩ, nếu người ấy <span class="pali">mūḷharūpo aviddasu</span>, mê muội và không hiểu biết.

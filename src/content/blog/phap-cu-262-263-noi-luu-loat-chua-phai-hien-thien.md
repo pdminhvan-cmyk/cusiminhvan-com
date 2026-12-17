@@ -43,6 +43,18 @@ Các vị đến thưa như vậy. Đức Phật nghĩ: trong truyền thống c
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Sở vị đoan chính, phi sắc như hoa, khan tật hư sức, ngôn hành hữu vi; vị năng xả ác, căn nguyên dĩ đoạn, tuệ nhi vô khuể, thị vi đoan chính.</em><br/>
 <strong>Nghĩa từ:</strong> 端政 <em>đoan chính</em> = ngay thẳng, hiền chính · 色如花 <em>sắc như hoa</em> = dung sắc như hoa · 慳嫉 <em>khan tật</em> = keo kiệt, ganh ghét · 虛飾 <em>hư sức</em> = tô vẽ giả dối · 言行有違 <em>ngôn hành hữu vi</em> = lời và việc trái nhau · 根原 <em>căn nguyên</em> = gốc rễ · 無恚 <em>vô khuể</em> = không sân</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 262–263: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulabhikkhuvatthu<br/>Na vākkaraṇamattena,<br/>vaṇṇapokkharatāya vā;<br/>Sādhurūpo naro hoti,<br/>issukī maccharī saṭho.</p>
+<p class="pali">Yassa cetaṁ samucchinnaṁ,<br/>mūlaghaccaṁ samūhataṁ;<br/>Sa vantadoso medhāvī,<br/>“sādhurūpo”ti vuccati.</p>
+<p class="viet">Không phải nói lưu loát,<br/>Không phải sắc mặt đẹp,<br/>Thành được người lương thiện,<br/>Nếu ganh, tham, dối trá.<br/><br/>Ai cắt được, phá được<br/>Tận gốc nhổ tâm ấy<br/>Người trí ấy diệt sân,<br/>Được gọi người hiền thiện.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp262/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 262 kể ra hai thứ người ta dễ lấy làm dấu hiệu của người tốt: lời nói trôi chảy (<span class="pali">vākkaraṇa</span>) và dung mạo đẹp (<span class="pali">vaṇṇapokkharatā</span>). Rồi đặt bên cạnh ba thứ có thể nằm ngay sau chúng: ganh tị, keo kiệt, dối trá (<span class="pali">issukī maccharī saṭho</span>). Có ba thứ ấy thì hai thứ kia không cứu được.

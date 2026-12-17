@@ -39,6 +39,17 @@ Nghe vậy, Đức Phật dạy: này các Tỳ-kheo, người đã đoạn tr�
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 401: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Uppalavaṇṇāttherīvatthu<br/>Vāri pokkharapatteva,<br/>āraggeriva sāsapo;<br/>Yo na limpati kāmesu,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Như nước trên lá sen,<br/>Như hột cải đầu kim,<br/>Người không nhiễm ái dục,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp401/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chỉ có hai hình ảnh, cả hai đều rất nhỏ: giọt nước trên lá sen (<span class="pali">vāri pokkharapatteva</span>) và hột cải trên đầu mũi kim (<span class="pali">āraggeriva sāsapo</span>). Nước vẫn chạm lá, hột cải vẫn chạm đầu kim, nhưng không cái nào bám lại được. Chữ then chốt là <span class="pali">na limpati</span> - không dính, không nhiễm.

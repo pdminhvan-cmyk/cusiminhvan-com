@@ -50,6 +50,18 @@ Nghe Đức Phật khen người thầy "chẳng thuộc kinh" của mình mà k
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát hình ảnh "kẻ chăn bò đếm bò cho người" của Pāḷi, mà diễn ý khác: người nói nhiều lời, phóng đãng không giới, tụ tập đông đảo <span class="han">聚如群牛</span> (tụ như bầy bò) thì <span class="han">非佛弟子</span> (chẳng phải đệ tử Phật); ngược lại người nói ít, hành đạo đúng pháp, dứt tham-sân-si thì <span class="han">是佛弟子</span> (là đệ tử Phật). Ý cốt lõi — trọng hành hơn trọng tụng — vẫn trùng với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 19–20: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Dvesahāyakabhikkhuvatthu<br/>Bahumpi ce saṁhita bhāsamāno,<br/>Na takkaro hoti naro pamatto;<br/>Gopova gāvo gaṇayaṁ paresaṁ,<br/>Na bhāgavā sāmaññassa hoti.</p>
+<p class="pali">Appampi ce saṁhita bhāsamāno,<br/>Dhammassa hoti anudhammacārī;<br/>Rāgañca dosañca pahāya mohaṁ,<br/>Sammappajāno suvimuttacitto;<br/>Anupādiyāno idha vā huraṁ vā,<br/>Sa bhāgavā sāmaññassa hoti.<br/>Yamakavaggo paṭhamo.</p>
+<p class="viet">Nếu người nói nhiều kinh,<br/>Không hành trì, phóng dật;<br/>Như kẻ chăn bò người,<br/>Không phần Sa môn hạnh.<br/><br/>Dầu nói ít kinh điển,<br/>Nhưng hành pháp, tùy pháp,<br/>Từ bỏ tham, sân, si,<br/>Tĩnh giác, tâm giải thoát,<br/>Không chấp thủ hai đời,<br/>Dự phần Sa môn hạnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp19/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai kệ này là một cặp đối nhau từng vế, đúng kiểu phẩm **Song Yếu**. Vế mở của kệ 19 không chê việc học: <span class="pali">bahumpi ce saṁhita bhāsamāno</span> — "dù tụng đọc nhiều kinh điển". Chữ bẻ gãy nằm ở vế sau: <span class="pali">na takkaro</span> — "mà không làm theo", và <span class="pali">pamatto</span> — "kẻ phóng dật". Vấn đề chưa bao giờ là lượng kinh thuộc, mà là khoảng cách giữa điều đã đọc và điều đã sống.

@@ -47,6 +47,17 @@ Chính Đế Thích cũng thèm được đặt bát vào tay vị trưởng lã
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hoa hương khí vi, bất khả vị chân; trì giới chi hương, đáo thiên thù thắng.</em><br/>
 <strong>Nghĩa từ:</strong> 華香 <em>hoa hương</em> = hương của hoa · 氣 <em>khí</em> = hơi, mùi tỏa ra · 微 <em>vi</em> = nhỏ nhoi, mỏng manh · 不可 <em>bất khả</em> = không thể · 謂 <em>vị</em> = gọi là, kể là · 真 <em>chân</em> = (hương) thật, bậc nhất · 持戒 <em>trì giới</em> = giữ gìn giới hạnh · 香 <em>hương</em> = hương thơm · 到天 <em>đáo thiên</em> = bay đến cõi trời · 殊勝 <em>thù thắng</em> = vượt trội, tối thắng.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 56: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākassapattherapiṇḍapātadinnavatthu<br/>Appamatto ayaṁ gandho,<br/>yāyaṁ tagaracandanī;<br/>Yo ca sīlavataṁ gandho,<br/>vāti devesu uttamo.</p>
+<p class="viet">Ít giá trị hương này,<br/>Hương già-la, chiên-đàn;<br/>Chỉ hương người đức hạnh,<br/>Tối thượng tỏa thiên giới.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp56/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt hai loại hương lên cùng một bàn cân. Một bên là <span class="pali">tagara</span> (già-la, một loại gỗ thơm) và <span class="pali">candana</span> (chiên-đàn) — những hương liệu quý nhất mà người đời biết tới. Đức Phật không chê chúng dở; Ngài chỉ gọi hương ấy là <span class="pali">appamatto</span> — **ít ỏi, chẳng đáng kể**. Lý do rất cụ thể: hương gỗ thơm chỉ bay theo chiều gió, lan quanh một khoảng, rồi tắt. Nó bị trói vào vật chất và thời tiết.

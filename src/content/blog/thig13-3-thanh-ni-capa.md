@@ -1,5 +1,16 @@
 ---
-title: "Thig 13.3 - Kệ Thánh Ni Cāpā (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: dây trói của tình thân.** Cāpā chọc giỡn đứa con trai để níu chân Upaka, người tưởng mình "vô cùng cởi mở". Upaka thấy đó là sự trói buộc và quyết cắt đứt để xuất gia.
+
+**Kệ 4–8: lời níu kéo.** Upaka nói: "Tôi sẽ rời khỏi Nālā", không ở lại nơi sắc đẹp nữ nhân trói buộc người tu. Cāpā van nài: "Chàng Kāḷa ơi, chàng hãy quay về, chàng hãy thọ hưởng các dục lạc giống như trước đây", và tự ví mình như chồi takkārī trổ hoa trên đỉnh núi, tay chân bôi trầm hương vàng, mặc vải Kāsī. Upaka đáp: chỉ một phần tư điều ấy cũng đủ quý với người đang khát dục, nhưng không phải với vị ấy.
+
+**Kệ 10, 12–14: dùng con để giữ chồng.** Cāpā nhắc: đứa con trai này "là do chàng đã tạo ra", rồi dọa làm hại đứa bé. Upaka đáp: dù nàng có đem con cho chó rừng, ta cũng không quay lại vì đứa con. Cāpā đành hỏi: "Này chàng Kāḷa, chàng sẽ đi đâu?"
+
+**Kệ 17–18: gửi lời kính lễ.** Cāpā nhờ Upaka thuật lại với "đấng Bảo Hộ Thế Gian vô thượng" sự kính lễ của nàng. Upaka nhận lời và đi đến bên Đức Phật; về sau Cāpā cũng xuất gia, như phần cuối bài kể.
+ "Thig 13.3 - Kệ Thánh Ni Cāpā (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.3 - Thánh ni Cāpā: Kāḷa ra đi tìm Đạo Sư"
 description: "Thig 13.3, Nhóm Hai Mươi: Cāpā níu giữ người chồng Kāḷa bằng sắc đẹp và đứa con; Kāḷa vẫn đến sông Nerañjarā gặp đức Phật, xuất gia và thành tựu Ba Minh."
 pubDate: 2026-12-02T14:30:00-06:00
@@ -81,6 +92,60 @@ Dưới đây trích kệ 1, 3, 9, 11, 15, 16, 19, 20 và 21; toàn văn xem ở
 <p class="viet">Sau khi đảnh lễ hai bàn chân của Ngài, sau khi hướng bên phải nhiễu quanh Ngài, sau khi trình lên (vật cúng dường) của Cāpā, vị ấy đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.3/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.3/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 13.3 - Kệ Thánh Ni Cāpā: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Laṭṭhihattho pure āsi,<br/>so dāni migaluddako;<br/>Āsāya palipā ghorā,<br/>nāsakkhi pārametave.</p>
+<p class="pali">Sumattaṁ maṁ maññamānā,<br/>cāpā puttamatosayi;<br/>Cāpāya bandhanaṁ chetvā,<br/>pabbajissaṁ punopahaṁ”.</p>
+<p class="pali">“Mā me kujjhi mahāvīra,<br/>mā me kujjhi mahāmuni;<br/>Na hi kodhaparetassa,<br/>suddhi atthi kuto tapo”.</p>
+<p class="pali">“Pakkamissañca nāḷāto,<br/>kodha nāḷāya vacchati;<br/>Bandhantī itthirūpena,<br/>samaṇe dhammajīvino”.</p>
+<p class="pali">“Ehi kāḷa nivattassu,<br/>bhuñja kāme yathā pure;<br/>Ahañca te vasīkatā,<br/>ye ca me santi ñātakā”.</p>
+<p class="pali">“Etto cāpe catubbhāgaṁ,<br/>yathā bhāsasi tvañca me;<br/>Tayi rattassa posassa,<br/>uḷāraṁ vata taṁ siyā”.</p>
+<p class="pali">“Kāḷaṅginiṁva takkāriṁ,<br/>pupphitaṁ girimuddhani;<br/>Phullaṁ dālimalaṭṭhiṁva,<br/>antodīpeva pāṭaliṁ.</p>
+<p class="pali">Haricandanalittaṅgiṁ,<br/>kāsikuttamadhāriniṁ;<br/>Taṁ maṁ rūpavatiṁ santiṁ,<br/>kassa ohāya gacchasi”.</p>
+<p class="pali">“Sākuntikova sakuṇiṁ,<br/>yathā bandhitumicchati;<br/>Āharimena rūpena,<br/>na maṁ tvaṁ bādhayissasi”.</p>
+<p class="pali">“Imañca me puttaphalaṁ,<br/>kāḷa uppāditaṁ tayā;<br/>Taṁ maṁ puttavatiṁ santiṁ,<br/>kassa ohāya gacchasi”.</p>
+<p class="pali">“Jahanti putte sappaññā,<br/>tato ñātī tato dhanaṁ;<br/>Pabbajanti mahāvīrā,<br/>nāgo chetvāva bandhanaṁ”.</p>
+<p class="pali">“Idāni te imaṁ puttaṁ,<br/>Daṇḍena churikāya vā;<br/>Bhūmiyaṁ vā nisumbhissaṁ,<br/>Puttasokā na gacchasi”.</p>
+<p class="pali">“Sace puttaṁ siṅgālānaṁ,<br/>kukkurānaṁ padāhisi;<br/>Na maṁ puttakatte jammi,<br/>punarāvattayissasi”.</p>
+<p class="pali">“Handa kho dāni bhaddante,<br/>kuhiṁ kāḷa gamissasi;<br/>Katamaṁ gāmanigamaṁ,<br/>nagaraṁ rājadhāniyo”.</p>
+<p class="pali">“Ahumha pubbe gaṇino,<br/>Assamaṇā samaṇamānino;<br/>Gāmena gāmaṁ vicarimha,<br/>Nagare rājadhāniyo.</p>
+<p class="pali">Eso hi bhagavā buddho,<br/>nadiṁ nerañjaraṁ pati;<br/>Sabbadukkhappahānāya,<br/>dhammaṁ deseti pāṇinaṁ;<br/>Tassāhaṁ santikaṁ gacchaṁ,<br/>so me satthā bhavissati”.</p>
+<p class="pali">“Vandanaṁ dāni vajjāsi,<br/>lokanāthaṁ anuttaraṁ;<br/>Padakkhiṇañca katvāna,<br/>ādiseyyāsi dakkhiṇaṁ”.</p>
+<p class="pali">“Etaṁ kho labbhamamhehi,<br/>yathā bhāsasi tvañca me;<br/>Vandanaṁ dāni te vajjaṁ,<br/>lokanāthaṁ anuttaraṁ;<br/>Padakkhiṇañca katvāna,<br/>ādisissāmi dakkhiṇaṁ”.</p>
+<p class="pali">Tato ca kāḷo pakkāmi,<br/>nadiṁ nerañjaraṁ pati;<br/>So addasāsi sambuddhaṁ,<br/>desentaṁ amataṁ padaṁ.</p>
+<p class="pali">Dukkhaṁ dukkhasamuppādaṁ,<br/>dukkhassa ca atikkamaṁ;<br/>Ariyaṁ caṭṭhaṅgikaṁ maggaṁ,<br/>dukkhūpasamagāminaṁ.</p>
+<p class="pali">Tassa pādāni vanditvā,<br/>Katvāna naṁ padakkhiṇaṁ;<br/>Cāpāya ādisitvāna,<br/>Pabbajiṁ anagāriyaṁ;<br/>Tisso vijjā anuppattā,<br/>Kataṁ buddhassa sāsanaṁ.</p>
+<p class="pali">… Cāpā therī ….</p>
+<p class="viet">“‘Trước đây, người ấy đã là vị (đạo sĩ) có gậy ở bàn tay. Bây giờ, người ấy là thợ săn thú rừng. Vì tham ái, người ấy đã không thể đi đến bờ kia từ đầm lầy ghê rợn.</p>
+<p class="viet">Trong khi nghĩ rằng tôi là vô cùng cởi mở, Cāpā đã chọc giỡn đứa con trai. Sau khi cắt đứt sự trói buộc của Cāpā, tôi sẽ xuất gia lại lần nữa.’</p>
+<p class="viet">‘Ôi vị đại anh hùng, xin chàng chớ giận thiếp! Ôi vị đại hiền trí, xin chàng chớ giận thiếp! Bởi vì sự thanh tịnh không có cho người bị sự giận dữ chế ngự, từ đâu mà có được sự khổ hạnh?’</p>
+<p class="viet">‘Tôi sẽ rời khỏi Nālā. Ai sẽ sống ở nơi đây, tại Nālā, trong khi cô, với sắc đẹp nữ nhân, trói buộc các Sa-môn có cuộc sống theo Giáo Pháp?’</p>
+<p class="viet">‘Chàng Kāḷa ơi, chàng hãy đến, chàng hãy quay về, chàng hãy thọ hưởng các dục lạc giống như trước đây. Thiếp và những người nào là thân quyến của thiếp sẽ chịu sự sai khiến của chàng.’</p>
+<p class="viet">‘Chỉ cần một phần tư của điều ấy, giống như lời nàng nói với ta, điều ấy quả thật là quý hóa cho người đàn ông đã say đắm nàng.’</p>
+<p class="viet">‘Chàng Kāḷa ơi, (thiếp) tựa như chồi non của cây takkārī đã được đơm hoa ở trên đỉnh núi, tựa như giống dây leo dāḷima đã được nở rộ hoa, tựa như cây hoa kèn ở bên trong hòn đảo.</p>
+<p class="viet">(Thiếp) có tay chân được bôi trầm hương màu vàng, mặc loại vải Kāsī thượng hạng, trong khi thiếp đây đang có sắc đẹp, bởi vì ai chàng nỡ bỏ thiếp ra đi?’</p>
+<p class="viet">‘Giống y như người thợ bẫy chim muốn bắt con chim, nàng muốn trói buộc ta bằng sắc đẹp hấp dẫn. Nàng sẽ không cám dỗ được ta.’</p>
+<p class="viet">‘Chàng Kāḷa ơi, còn kết quả đứa con trai này của thiếp là do chàng đã tạo ra. Trong khi thiếp đây có con trai, bởi vì ai chàng nỡ bỏ thiếp ra đi?’</p>
+<p class="viet">‘Các bậc có trí tuệ lìa bỏ những đứa con trai, rồi các thân quyến, sau đến tài sản. Các bậc đại anh hùng xuất gia, tựa như con voi đã ra đi sau khi giật đứt sự trói buộc.’</p>
+<p class="viet">‘Giờ đây, bằng cây gậy hoặc bằng con dao, thiếp có thể làm đứa con trai này của chàng té ngã ở trên mặt đất. Vì sự lo âu cho con trai, chàng không ra đi.’</p>
+<p class="viet">‘Này cô nàng tồi tệ, nếu nàng cho đứa con trai đến những con chó rừng, đến những con chó hoang, do việc đã làm đối với đứa con trai, nàng cũng sẽ không làm cho ta quay trở lại.’</p>
+<p class="viet">‘Đã thế thì thưa bậc đạo hạnh, giờ đây thì hãy như vậy đi. Này chàng Kāḷa, chàng sẽ đi đâu? Làng mạc, thị trấn , thành phố , các kinh đô nào?’</p>
+<p class="viet">‘Trước đây, bọn ta đã có đồ chúng, không phải là các Sa-môn, nhưng nghĩ là Sa-môn. Bọn ta đã lang thang từ làng này đến làng khác, đến các thành phố, đến các kinh đô.</p>
+<p class="viet">Bởi vì đức Phật Thế Tôn ấy, ở cạnh dòng sông Nerañjarā, thuyết giảng Giáo Pháp nhằm việc dứt bỏ tất cả khổ đau cho các sanh linh. Ta sẽ đi đến gặp vị ấy; vị ấy sẽ là bậc Đạo Sư của ta.’</p>
+<p class="viet">‘Chàng nên thuật lại với đấng Bảo Hộ Thế Gian vô thượng về sự kính lễ bây giờ (của thiếp), và sau khi đã hướng bên phải nhiễu quanh, chàng nên trình lên vật cúng dường (của thiếp).’</p>
+<p class="viet">‘Điều ấy quả là khả dĩ đối với bọn ta, giống như lời nàng nói với ta. Ta sẽ thuật lại với đấng Bảo Hộ Thế Gian vô thượng về sự kính lễ bây giờ (của nàng), và sau khi đã hướng bên phải nhiễu quanh, ta sẽ trình lên vật cúng dường (của nàng).’</p>
+<p class="viet">Ngay sau đó, Kāḷa ra đi về phía dòng sông Nerañjarā. Vị ấy đã nhìn thấy đấng Toàn Giác đang thuyết giảng về vị thế Bất Tử, …</p>
+<p class="viet">… về Khổ, về sự sanh lên của Khổ, về sự vượt qua Khổ, và về Thánh Đạo tám chi phần đưa đến sự yên lặng của Khổ.</p>
+<p class="viet">Sau khi đảnh lễ hai bàn chân của Ngài, sau khi hướng bên phải nhiễu quanh Ngài, sau khi trình lên (vật cúng dường) của Cāpā, vị ấy đã xuất gia sống đời không nhà. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
+<p class="viet">Trưởng lão ni Cāpā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Cāpā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig13.3/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig13.3</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

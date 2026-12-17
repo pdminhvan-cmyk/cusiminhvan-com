@@ -49,6 +49,18 @@ Hôm sau Đức Phật đến cùng năm trăm vị Tỳ-kheo. Garahadinna mời
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ảnh dụ nhưng đổi cảnh: thay "đống rác bên đường lớn" bằng "rãnh ruộng gần đường lớn" (<span class="han">如作田溝，近于大道</span>) — nơi tầm thường, nước đọng — mà hoa sen vẫn mọc lên thơm sạch. Ý vẫn một với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 58–59: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Garahadinnavatthu<br/>Yathā saṅkāradhānasmiṁ,<br/>ujjhitasmiṁ mahāpathe;<br/>Padumaṁ tattha jāyetha,<br/>sucigandhaṁ manoramaṁ.</p>
+<p class="pali">Evaṁ saṅkārabhūtesu,<br/>andhabhūte puthujjane;<br/>Atirocati paññāya,<br/>sammāsambuddhasāvako.<br/>Pupphavaggo catuttho.</p>
+<p class="viet">Như giữa đống rác nhớp,<br/>Quăng bỏ trên đường lớn,<br/>Chỗ ấy hoa sen nở,<br/>Thơm sạch, đẹp ý người.<br/><br/>Cũng vậy giữa quần sanh,<br/>Uế nhiễm, mù, phàm tục,<br/>Đệ tử bậc Chánh Giác,<br/>Sáng ngời với Tuệ Trí.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp58/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ là một cặp so sánh liền mạch: vế trên dựng hình ảnh, vế dưới rút ra ý nghĩa. Nơi người ta đổ rác, quăng bỏ bên vệ đường cái — chỗ bẩn nhất, ai cũng ngoảnh mặt — ở đó một đoá sen có thể vươn lên, <span class="pali">sucigandhaṁ manoramaṁ</span>, **thơm sạch và đẹp ý**. Hoa sen không mang theo mùi bùn; nó mọc từ bùn mà chẳng nhiễm bùn. Đó là nghịch lý mà cả tích truyện vừa minh hoạ bằng đoá sen nở ngay trên hầm than đỏ.

@@ -39,6 +39,18 @@ Em ấy gặp Đức Phật và kể lại chuyện. Ngài bảo uống nước 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 318–319: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Titthiyasāvakavatthu<br/>Avajje vajjamatino,<br/>vajje cāvajjadassino;<br/>Micchādiṭṭhisamādānā,<br/>sattā gacchanti duggatiṁ.</p>
+<p class="pali">Vajjañca vajjato ñatvā,<br/>avajjañca avajjato;<br/>Sammādiṭṭhisamādānā,<br/>sattā gacchanti suggatiṁ.<br/>Nirayavaggo dvāvīsatimo.</p>
+<p class="viet">Không lỗi, lại thấy lỗi,<br/>Có lỗi, lại thấy không,<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.<br/><br/>Có lỗi, biết có lỗi,<br/>Không lỗi, biết là không,<br/>Do chấp nhận chánh kiến,<br/>Chúng sanh đi cõi lành.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp318/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai bài kệ đứng thành một cặp đối nhau. Bài đầu là cái thấy lệch: không lỗi lại cho là lỗi (<span class="pali">avajje vajjamatino</span>), có lỗi lại thấy không. Bài sau là cái thấy ngay: biết lỗi là lỗi (<span class="pali">vajjañca vajjato ñatvā</span>), không lỗi là không lỗi. Cái trước dẫn đến ác thú, cái sau đến cõi lành (<span class="pali">suggatiṁ</span>).

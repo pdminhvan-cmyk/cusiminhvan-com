@@ -49,6 +49,17 @@ Về sau người đời hiếu kỳ cứ xúm lại hỏi một câu: *"Trong h
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà nêu thẳng cái lõi: <em>"Phần ấy do chính tâm ý tạo nên, chẳng phải cha mẹ làm cho; hãy gắng hướng về điều chánh, tạo phúc chớ thối lui."</em> Ý vẫn trùng với câu Pāḷi — SuttaCentral xếp câu Hán này là Verse 199.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 43: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Soreyyavatthu<br/>Na taṁ mātā pitā kayirā,<br/>aññe vāpi ca ñātakā;<br/>Sammāpaṇihitaṁ cittaṁ,<br/>seyyaso naṁ tato kare.<br/>Cittavaggo tatiyo.</p>
+<p class="viet">Điều mẹ, cha, bà con,<br/>Không có thể làm được,<br/>Tâm hướng chánh làm được,<br/>Làm được tốt đẹp hơn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp43/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt một phép so sánh nghe qua tưởng nghịch lý: có điều mà **ngay cả mẹ cha, bà con ruột thịt cũng không làm được cho ta** — còn một cái tâm hướng chánh (<span class="pali">sammāpaṇihitaṁ cittaṁ</span>) thì làm được, và làm còn tốt đẹp hơn. Mẹ cha cho ta thân này, cho của cải, cho tình thương; nhưng cái phần cao quý nhất — sự thanh lọc nội tâm, sự giải thoát — thì không ai trao tay cho ai được. Nó chỉ nảy ra từ chính hướng đi của tâm mình.

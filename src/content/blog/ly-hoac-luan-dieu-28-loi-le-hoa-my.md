@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Ôi! Sự ca tụng của tôi như đem hạt bụi dính vào núi Tung núi Thái, gom giọt sương mai đổ vào sông biển. Sự báng bổ của ông như cầm bầu múc nước muốn làm giảm sông biển; dắt cày cuốc muốn làm mòn núi Côn Lôn; nghiêng một bàn tay muốn che ánh mặt trời; hốt cục đất muốn lấp dòng sông lớn.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 28
+
+<div class="kinh"><div class="kinh-head">Điều 28 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。子以經傳之辭華麗之說。褒讚佛行稱譽其德。高者凌清雲。廣者踰地圻。得無踰其本過其實乎。而僕譏刺頗得疹中而其病也。牟子曰。吁吾之所褒。猶以塵埃附嵩泰。收朝露投江海。子之所謗。猶握瓢觚欲減江海。躡耕耒欲損崑崙。側一掌以翳日光。舉土塊以塞河衝。吾所褒不能使佛高。子之毀不能令其下也。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5c25-a03 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 28 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Ông dùng lời lẽ kinh truyền, thuyết khoa trương hoa lệ để khen ngợi hạnh Phật, ca tụng đức Phật. Cao thì vượt tầng mây trong, rộng thì hơn bờ cõi đất, chẳng hay có vượt quá cái gốc, quá cái thực của nó sao? Còn tôi chê bai trách cứ, lại khá trúng vào căn bệnh của nó vậy.”</p>
+<p class="viet">Mâu Tử đáp: “Ôi! Sự ca tụng của tôi như đem hạt bụi dính vào núi Tung núi Thái, gom giọt sương mai đổ vào sông biển. Sự báng bổ của ông như cầm bầu múc nước muốn làm giảm sông biển; dắt cày cuốc muốn làm mòn núi Côn Lôn; nghiêng một bàn tay muốn che ánh mặt trời; hốt cục đất muốn lấp dòng sông lớn. Sự ca tụng của tôi không thể làm Phật cao lên, sự hủy báng của ông không thể làm Phật thấp xuống vậy.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi chê Mâu Tử dùng lời hoa mỹ để tán Phật quá mức. Mâu Tử đáp sự ca ngợi của ông như đem hạt bụi thêm vào núi Tung, giọt sương thêm vào sông biển, chưa nói hết công đức của Phật.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

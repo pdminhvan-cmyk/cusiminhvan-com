@@ -68,6 +68,77 @@ Kinh không có văn xuôi; gồm kệ 882-898 theo TTPV (số SuttaCentral 878-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#12" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.12/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.12 - Kinh Sự Dàn Trận Nhỏ: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">12. CŪḶAVIYŪHASUTTAṂ</p>
+<p class="viet">12. KINH SỰ DÀN TRẬN NHỎ</p>
+<p class="pali">882. Sakaṃ sakaṃ diṭṭhiparibbasānā<br/>viggayha nānā kusalā vadanti,<br/>yo evaṃ jānāti sa vedi dhammaṃ<br/>idaṃ paṭikkosamakevalī so.</p>
+<p class="viet">882. Trong khi sống theo quan điểm của chính mình, nhiều vị khác nhau (tự xưng là) thiện xảo, giữ khư khư (quan điểm của mình), nói rằng: Người nào biết như vầy, người ấy hiểu biết pháp. Kẻ khinh miệt điều này, kẻ ấy là không toàn hảo.</p>
+<p class="pali">883. Evampi viggayha vivādiyanti<br/>bālo paro akkusaloti cāhu,<br/>sacco nu vādo katamo imesaṃ<br/>sabbeva hime kusalāvadānā.</p>
+<p class="viet">883. Sau khi giữ khư khư (quan điểm của mình) như vậy, chúng tranh cãi, và đã nói rằng: Người khác là ngu si, không thiện xảo. Vậy thì lời nói nào trong số này là sự thật, bởi vì tất cả những người này đều tuyên bố (họ) là thiện xảo?</p>
+<p class="pali">884. Parassa ce dhammamanānujānaṃ<br/>bālo mago hoti nihīnapañño,<br/>sabbeva bālā sunihīnapaññā<br/>sabbevime diṭṭhiparibbasānā.</p>
+<p class="viet">884. Nếu không thừa nhận pháp của người khác,<br/>(kẻ ấy) là ngu si, là loài thú, có tuệ thấp kém,<br/>tất cả quả là những kẻ ngu si, có tuệ vô cùng thấp kém,<br/>tất cả những người này quả đang sống theo quan điểm (của mình).</p>
+<p class="pali">885. Sandiṭṭhiyā ceva na cevadātā<br/>sa suddhapaññā kusalā mutīmā,<br/>na tesaṃ koci parihīnapañño<br/>diṭṭhi hi tesampi tathā samattā.</p>
+<p class="viet">885. Và nếu do quan điểm của mình, những kẻ không trong sạch<br/>trở nên có tuệ thanh tịnh, thiện xảo, có sự nhận thức,<br/>không ai trong số họ là có tuệ hoàn toàn thấp kém,<br/>bởi vì quan điểm của họ cũng đã đạt đến bản thể thật.</p>
+<p class="pali">886. Na cāham etaṃ tathīyanti brūmi<br/>yamāhu bālā mithu aññamaññaṃ,<br/>sakaṃ sakaṃ diṭṭhimakaṃsu saccaṃ<br/>tasmā hi bāloti paraṃ dahanti.</p>
+<p class="viet">886. Nhưng Ta không nói rằng: Điều ấy là bản thể thật,<br/>là điều mà các kẻ ngu đã nói đối chọi lẫn nhau.<br/>Họ đã tạo lập quan điểm của chính mình là chân lý,<br/>chính vì điều ấy, họ đã xem người khác là kẻ ngu si.</p>
+<p class="pali">887. Yamāhu saccaṃ tathiyanti eke<br/>tamāhu aññe tucchaṃ musāti,<br/>evampi viggayha vivādiyanti<br/>tasmā na ekaṃ samaṇā vadanti.</p>
+<p class="viet">887. Điều mà một số kẻ đã nói: Là sự thật, là bản thể thật,<br/>những kẻ khác đã nói điều ấy Là rỗng không, là sai trái.<br/>Sau khi giữ khư khư (quan điểm của mình) như vậy, họ tranh cãi.<br/>Vì sao các vị Sa-môn nói không đồng nhất?</p>
+<p class="pali">888. Ekaṃ hi saccaṃ na dutiyamatthi<br/>yasmiṃ pajā no vivade pajānaṃ,<br/>nānā te saccāni sayaṃ thunanti<br/>tasmā na ekaṃ samaṇā vadanti.</p>
+<p class="viet">888. Bởi vì Sự Thật chỉ có một, không có cái thứ nhì,<br/>trong khi nhận biết về Sự Thật ấy, chúng sanh sẽ không tranh cãi.<br/>Chúng tự mình nói về các sự thật khác nhau;<br/>vì thế, các vị Sa-môn nói không đồng nhất.</p>
+<p class="pali">889. Kasmā nu saccāni vadanti nānā<br/>pavādiyā se kusalā vadānā,<br/>saccāni sutāni bahūni nānā<br/>udāhu te takkamanussaranti.</p>
+<p class="viet">889. Nhưng vì sao họnhững nhà biện luận tuyên bố (mình) là thiện xảolại nói về các sự thật khác nhau? Phải chăng các sự thật đã được nghe là có nhiều và khác nhau? Hay là các vị ấy theo đuổi sự suy tư (của riêng mình)?</p>
+<p class="pali">890. Na heva saccāni bahūni nānā<br/>aññatra saññāya niccāni loke,<br/>takkañca diṭṭhīsu pakappayitvā<br/>saccaṃ musāti dvayadhammamāhu.</p>
+<p class="viet">890. Đương nhiên là không có nhiều sự thật khác nhau và thường còn ở thế gian, ngoại trừ (các sự thật) do tưởng (tạo ra). Và sau khi xếp dặt sự suy tư về các quan điểm (do chúng tạo ra), chúng đã nói về hai pháp là: Đúng và sai.</p>
+<p class="pali">891. Diṭṭhe sute sīlavate mute vā<br/>ete ca nissāya vimānadassī,<br/>vinicchaye ṭhatvā pahassamāno<br/>bālo paro akkusaloti cāha.</p>
+<p class="viet">891. Liên quan đến điều đã được thấy, đến điều đã được nghe, đến giới và phận sự, hoặc đến điều đã được cảm giác, sau khi nương tựa vào các điều này, rồi có sự coi khinh (người khác), sau khi đứng vững ở các phán đoán, trong lúc hớn hở, (kẻ ấy) đã nói rằng: Người khác là ngu si, là không thiện xảo.</p>
+<p class="pali">892. Yeneva bāloti paraṃ dahāti<br/>tenātumānaṃ kusaloti cāha,<br/>sayamattanā so kusalāvadāno<br/>aññaṃ vimāneti tatheva pāvā.</p>
+<p class="viet">892. Bởi chính lý do nào mà kẻ ấy xem người khác là ngu si,<br/>thì bởi lý do ấy kẻ ấy đã nói về bản thân là thiện xảo.<br/>Kẻ ấy, trong khi tự mình tuyên bố chính mình là thiện xảo,<br/>rồi khinh chê người khác, và đã phát biểu y như thế.</p>
+<p class="pali">893. Atisāradiṭṭhiyā so samatto<br/>mānena matto paripuṇṇamānī,<br/>sayameva sāmaṃ manasābhisitto<br/>diṭṭhīhi sā tassa tathā samattā.</p>
+<p class="viet">893. Với quan điểm vượt quá giới hạn, kẻ ấy được thỏa mãn,<br/>bị say đắm vì ngã mạn, có sự tự cao là toàn thiện,<br/>rồi bằng tâm ý, tự mình đăng quang cho chính mình;<br/>quan điểm ấy của kẻ ấy đã được tiếp nhận như thế.</p>
+<p class="pali">894. Parassa ce hi vacasā nihīno<br/>tumo sahā hoti nihīnapañño,<br/>atha ce sayaṃ vedagū hoti dhīro<br/>na koci bālo samaṇesu atthi.</p>
+<p class="viet">894. Bởi vì, nếu do lời nói của kẻ khác mà trở thành thấp kém,<br/>thì bản thân, do điều ấy, (cũng) trở thành có tuệ thấp kém.<br/>Còn nếu do (lời nói) của mình mà trở thành người thông hiểu, sáng trí,<br/>thì không có bất cứ người nào là kẻ ngu trong số các vị Sa-môn.</p>
+<p class="pali">895. Aññaṃ ito yābhivadanti dhammaṃ<br/>aparaddhā suddhimakevali te,<br/>evampi tithyā puthuso vadanti<br/>sandiṭṭhirāgena hi tebhirattā.</p>
+<p class="viet">895. Những kẻ nào thuyết về pháp nào khác so với điều này,<br/>những kẻ ấy bị thất bại về (đạo lộ) trong sạch, họ không toàn hảo.<br/>Các kẻ ngoại đạo cũng nói như vậy theo kiểu cách riêng,<br/>bởi vì họ bị nhiễm nặng do sự luyến ái với quan điểm của mình.</p>
+<p class="pali">896. Idheva suddhiṃ itivādiyanti<br/>nāññesu dhammesu visuddhimāhu,<br/>evampi titthyā puthuso niviṭṭhā<br/>sakāyane tattha daḷhaṃ vadānā.</p>
+<p class="viet">896. Chỉ nơi đây có sự trong sạch, họ nói như thế ấy.<br/>Họ đã nói sự thanh tịnh không có ở các giáo pháp khác.<br/>Các kẻ ngoại đạo cũng đã gầy dựng như vậy theo kiểu cách riêng<br/>về đường lối của họ, trong khi nói một cách khẳng khái về điều ấy.</p>
+<p class="pali">897. Sakāyane cāpi daḷhaṃ vadāno<br/>kamettha bāloti paraṃ daheyya,<br/>sayameva so medhagaṃ āvaheyya<br/>paraṃ vadaṃ bālamasuddhidhammaṃ.</p>
+<p class="viet">897. Và trong khi nói một cách khẳng khái về đường lối của họ,<br/>người nào khác ở đây mà kẻ ấy có thể xem là ngu si?<br/>Kẻ ấy tự chính mình đem lại sự gây gỗ,<br/>trong khi nói kẻ khác là ngu si, là có pháp không trong sạch.</p>
+<p class="pali">898. Vinicchaye ṭhatvā sayaṃ pamāya<br/>uddhaṃ so lokasmiṃ vivādameti,<br/>hitvāna sabbāni vinicchayāni<br/>na medhagaṃ kurute jantu loketi.</p>
+<p class="viet">898. Sau khi đứng vững ở sự phán đoán, sau khi ước lượng bản thân,<br/>kẻ ấy đi đến sự tranh cãi ở thế gian nhiều hơn.<br/>Sau khi từ bỏ tất cả các sự phán đoán,<br/>con người không tạo ra sự gây gỗ ở thế gian.</p>
+<p class="pali">Cūḷaviyūhasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Sự Dàn Trận Nhỏ.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#12" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.12) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.12 Cūḷabyūhasutta</p>
+<p class="pali">“Sakaṁsakaṁdiṭṭhiparibbasānā, Viggayha nānā kusalā vadanti; Yo evaṁ jānāti sa vedi dhammaṁ, Idaṁ paṭikkosamakevalī so.</p>
+<p class="pali">Evampi viggayha vivādayanti, Bālo paro akkusaloti cāhu; Sacco nu vādo katamo imesaṁ, Sabbeva hīme kusalāvadānā”.</p>
+<p class="pali">“Parassa ce dhammamanānujānaṁ, Bālomako hoti nihīnapañño; Sabbeva bālā sunihīnapaññā, Sabbevime diṭṭhiparibbasānā.</p>
+<p class="pali">Sandiṭṭhiyā ceva na vīvadātā, Saṁsuddhapaññā kusalā mutīmā; Na tesaṁ koci parihīnapañño, Diṭṭhī hi tesampi tathā samattā.</p>
+<p class="pali">Na vāhametaṁ tathiyanti brūmi, Yamāhu bālā mithu aññamaññaṁ; Sakaṁ sakaṁ diṭṭhimakaṁsu saccaṁ, Tasmā hi bāloti paraṁ dahanti”.</p>
+<p class="pali">“Yamāhu saccaṁ tathiyanti eke, Tamāhu aññe tucchaṁ musāti; Evampi vigayha vivādayanti, Kasmā na ekaṁ samaṇā vadanti”.</p>
+<p class="pali">“Ekañhi saccaṁ na dutīyamatthi, Yasmiṁ pajā no vivade pajānaṁ; Nānā te saccāni sayaṁ thunanti, Tasmā na ekaṁ samaṇā vadanti”.</p>
+<p class="pali">“Kasmā nu saccāni vadanti nānā, Pavādiyāse kusalāvadānā; Saccāni sutāni bahūni nānā, Udāhu te takkamanussaranti”.</p>
+<p class="pali">“Na heva saccāni bahūni nānā, Aññatra saññāya niccāni loke; Takkañca diṭṭhīsu pakappayitvā, Saccaṁ musāti dvayadhammamāhu.</p>
+<p class="pali">Diṭṭhe sute sīlavate mute vā, Ete ca nissāya vimānadassī; Vinicchaye ṭhatvā pahassamāno, Bālo paro akkusaloti cāha.</p>
+<p class="pali">Yeneva bāloti paraṁ dahāti, Tenātumānaṁ kusaloti cāha; Sayamattanā so kusalāvadāno, Aññaṁ vimāneti tadeva pāva.</p>
+<p class="pali">Atisāradiṭṭhiyā so samatto, Mānena matto paripuṇṇamānī; Sayameva sāmaṁ manasābhisitto, Diṭṭhī hi sā tassa tathā samattā.</p>
+<p class="pali">Parassa ce hi vacasā nihīno, Tumo sahā hoti nihīnapañño; Atha ce sayaṁ vedagū hoti dhīro, Na koci bālo samaṇesu atthi.</p>
+<p class="pali">Aññaṁ ito yābhivadanti dhammaṁ, Aparaddhā suddhimakevalī te; Evampi titthyā puthuso vadanti, Sandiṭṭhirāgena hi tebhirattā.</p>
+<p class="pali">Idheva suddhiṁ iti vādayanti, Nāññesu dhammesu visuddhimāhu; Evampi titthyā puthuso niviṭṭhā, Sakāyane tattha daḷhaṁ vadānā.</p>
+<p class="pali">Sakāyane vāpi daḷhaṁ vadāno, Kamettha bāloti paraṁ daheyya; Sayaṁva so medhagamāvaheyya, Paraṁ vadaṁ bālamasuddhidhammaṁ.</p>
+<p class="pali">Vinicchaye ṭhatvā sayaṁ pamāya, Uddhaṁsa lokasmiṁ vivādameti; Hitvāna sabbāni vinicchayāni, Na medhagaṁ kubbati jantu loke”ti. Cūḷabyūhasuttaṁ dvādasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.12/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.12</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Ai cũng thiện xảo (882-883).** Họ nói: "Người nào biết như vầy, người ấy hiểu biết pháp." Câu hỏi: "Vậy thì lời nói nào trong số này là sự thật".

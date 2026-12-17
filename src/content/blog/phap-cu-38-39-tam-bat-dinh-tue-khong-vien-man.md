@@ -47,6 +47,18 @@ Trên đường, anh lặp đi lặp lại trong lòng một câu: *mọi pháp 
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý khá thoáng so với Pāḷi: câu đầu (<em>tâm vô trụ tức… vô hữu chánh trí</em>) bám sát Dhp 38 — tâm chao động, không biết pháp thì không có chánh trí. Câu sau (<em>niệm vô thích chỉ… giác giả vi hiền</em>) đối ứng Dhp 39 theo cách sắp xếp của bản Hán, nhưng dùng hình ảnh "phước ngăn ác, người giác là hiền" thay cho ý "tâm hết rỉ dục, vượt thiện ác, không sợ hãi" của Pāḷi. Nên đọc lớp Pāḷi và Việt làm chuẩn.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 38–39: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Cittahatthattheravatthu<br/>Anavaṭṭhitacittassa,<br/>saddhammaṁ avijānato;<br/>Pariplavapasādassa,<br/>paññā na paripūrati.</p>
+<p class="pali">Anavassutacittassa,<br/>ananvāhatacetaso;<br/>Puññapāpapahīnassa,<br/>natthi jāgarato bhayaṁ.</p>
+<p class="viet">Ai tâm không an trú,<br/>Không biết chân diệu pháp,<br/>Tịnh tín bị rúng động,<br/>Trí tuệ không viên thành.<br/><br/>Tâm không đầy tràn dục,<br/>Tâm không (hận) công phá,<br/>Đoạn tuyệt mọi thiện ác,<br/>Kẻ tỉnh không sợ hãi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp38/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ là hai nửa của một tấm gương. Câu 38 soi cái tâm còn loay hoay; câu 39 soi cái tâm đã lặng.

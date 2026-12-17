@@ -47,6 +47,17 @@ Nghe vậy, Tôn giả không vội phân giải đúng sai. Ngài biết việc
 
 <p class="kinh-note">Câu Hán 法句經 diễn ý hơi khác chữ nhưng cùng một mạch: <em>"Cúng tế quỷ thần để cầu phước, rồi về sau xét lại quả báo của nó — bốn phần cũng chưa mong bằng được một phần của việc kính lễ bậc hiền."</em> Chỗ Pāḷi nói <span class="pali">abhivādanā ujjugatesu</span> (kính lễ bậc đi đường ngay thẳng), bản Hán dịch gọn thành <span class="han">禮賢者</span> (lễ bậc hiền). SuttaCentral xếp câu Hán này là Verse 274.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 108: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sāriputtatherassa sahāyakabrāhmaṇavatthu<br/>Yaṁ kiñci yiṭṭhaṁ va hutaṁ va loke,<br/>Saṁvaccharaṁ yajetha puññapekkho;<br/>Sabbampi taṁ na catubhāgameti,<br/>Abhivādanā ujjugatesu seyyo.</p>
+<p class="viet">Suốt năm cúng tế vật,<br/>Để cầu phước ở đời,<br/>Không bằng một phần tư,<br/>Kính lễ bậc chánh trực.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp108/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt lên bàn cân hai thứ tưởng như không cùng hạng. Một bên là <span class="pali">yiṭṭhaṁ</span> và <span class="pali">hutaṁ</span> — lễ tế và vật hiến — làm ròng rã suốt một năm (<span class="pali">saṁvaccharaṁ</span>) bởi một người <span class="pali">puññapekkho</span>, tức "kẻ mong cầu phước". Bên kia chỉ là một cử chỉ nhỏ: <span class="pali">abhivādanā</span>, chắp tay cúi đầu đảnh lễ. Vậy mà Đức Phật nói cả một năm tế lễ kia gộp lại **không đáng một phần tư** (<span class="pali">na catubhāgameti</span>) cử chỉ cúi mình ấy.

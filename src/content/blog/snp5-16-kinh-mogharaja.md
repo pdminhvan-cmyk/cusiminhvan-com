@@ -54,6 +54,38 @@ Câu hỏi thứ mười lăm của các học trò Bà-la-môn Bāvarī (xem [S
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#15" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.16/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.16 - Kinh Mogharāja: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">15. MOGHARĀJASUTTAṂ</p>
+<p class="viet">15. KINH MOGHARĀJA</p>
+<p class="pali">1121. Dvāhaṃ sakka apucchissaṃ (iccāyasmā mogharājā)<br/>na me vyākāsi cakkhumā,<br/>yāva tatiyañca devīsi vyākarotīti me sutaṃ.</p>
+<p class="viet">1121. (Tôn giả Mogharājā nói:) Thưa vị dòng Sakya, tôi đã hỏi hai lần. Bậc Hữu Nhãn đã không giải thích điều ấy cho tôi. Và tôi đã được nghe rằng: (Được hỏi) đến lần thứ ba, bậc Thiên Nhân Ẩn Sĩ (sẽ) giải thích.</p>
+<p class="pali">1122. Ayaṃ loko paro loko brahmaloko sadevako,<br/>diṭṭhiṃ te nābhijānāti gotamassa yasassino.</p>
+<p class="viet">1122. Thế giới này, thế giới khác, thế giới Phạm Thiên luôn cả chư Thiên không biết rõ quan điểm của ngài, của vị Gotama có danh tiếng.</p>
+<p class="pali">1123. Etaṃ abhikkantadassāviṃ atthi pañhena āgamaṃ,<br/>kathaṃ lokaṃ avekkhantaṃ maccurājā na passati.</p>
+<p class="viet">1123. Với ý định (hỏi) câu hỏi, tôi đã đi đến bậc có nhãn quan vượt trội này. Người đang xem xét thế gian như thế nào thì Tử Thần không nhìn thấy (người ấy)?</p>
+<p class="pali">1124. Suññato lokaṃ avekkhassu mogharāja sadā sato,<br/>attānudiṭṭhiṃ ūhacca evaṃ maccutaro siyā,<br/>evaṃ lokaṃ avekkhantaṃ maccurājā na passatīti.</p>
+<p class="viet">1124. Này Mogharāja, ngươi hãy xem xét thế giới là trống không, luôn luôn có niệm. Sau khi nhổ lên tà kiến về bản ngã, như vậy có thể vượt qua sự chết. Người đang xem xét thế gian như vậy, Thần Chết không nhìn thấy (người ấy).</p>
+<p class="pali">Mogharājasuttaṃ paṇṇarasamaṃ.</p>
+<p class="viet">Kinh Mogharāja là thứ mười lăm.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#15" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.16) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.16 Mogharājamāṇavapucchā</p>
+<p class="pali">“Dvāhaṁ sakkaṁ apucchissaṁ, (iccāyasmā mogharājā) Na me byākāsi cakkhumā; Yāvatatiyañca devīsi, Byākarotīti me sutaṁ.</p>
+<p class="pali">Ayaṁ loko paro loko, brahmaloko sadevako; Diṭṭhiṁ te nābhijānāti, gotamassa yasassino.</p>
+<p class="pali">Evaṁ abhikkantadassāviṁ, atthi pañhena āgamaṁ; Kathaṁ lokaṁ avekkhantaṁ, maccurājā na passati”.</p>
+<p class="pali">“Suññato lokaṁ avekkhassu, Mogharāja sadā sato; Attānudiṭṭhiṁ ūhacca, Evaṁ maccutaro siyā; Evaṁ lokaṁ avekkhantaṁ, Maccurājā na passatī”ti. Mogharājamāṇavapucchā pannarasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.16/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.16</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Hỏi đến lần thứ ba (1121).** "Thưa vị dòng Sakya, tôi đã hỏi hai lần. Bậc Hữu Nhãn đã không giải thích điều ấy cho tôi."

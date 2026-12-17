@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Khi tôi chưa hiểu đại đạo cũng từng học qua. Phép tịch cốc có hàng ngàn hàng trăm thuật, hành trì không hiệu quả, làm mà không có chứng nghiệm, nên bỏ đi mà thôi. Xem các thầy tôi theo học, gồm ba người, kẻ tự xưng bảy trăm, năm trăm, ba trăm tuổi. Nhưng tôi theo học chưa đầy ba năm, họ đều lần lượt qua đời.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 31
+
+<div class="kinh"><div class="kinh-head">Điều 31 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。穀寧可絕不乎。牟子曰。吾未解大道之時。亦甞學焉。辟穀之法數千百術。行之無效為之無徵。故廢之耳。觀吾所從學師三人。或自稱七百五百三百歲。然吾從其學。未三載間各自殞沒。所以然者。蓋由絕穀不食而啖百果。享肉則重盤。飲酒則傾樽。精亂神昏穀氣不充。耳目迷惑淫邪不禁。吾問其故何。答曰。老子云。損之又損之。以至於無為。徒當日損耳。然吾觀之。但日益而不損也。是以各不至知命而死矣。且堯舜周孔各不能百載。而末世愚惑。欲服食辟穀求無窮之壽。哀哉。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6a22-b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 31 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Ngũ cốc có thể tuyệt được không?”</p>
+<p class="viet">Mâu Tử đáp: “Khi tôi chưa hiểu đại đạo cũng từng học qua. Phép tịch cốc có hàng ngàn hàng trăm thuật, hành trì không hiệu quả, làm mà không có chứng nghiệm, nên bỏ đi mà thôi. Xem các thầy tôi theo học, gồm ba người, kẻ tự xưng bảy trăm, năm trăm, ba trăm tuổi. Nhưng tôi theo học chưa đầy ba năm, họ đều lần lượt qua đời. Sở dĩ như thế là vì tuyệt ngũ cốc không ăn mà lại ăn trăm quả, gặp thịt thì bày đầy mâm, uống rượu thì nghiêng vò; tinh loạn thần hôn, cốc khí không đầy; tai mắt mê muội, dâm tà không cấm. Tôi hỏi cớ sao? Họ đáp: ‘Lão Tử nói: bớt rồi lại bớt để đến mức vô vi, chỉ nên ngày ngày bớt đi mà thôi’. Nhưng tôi xem ra, họ chỉ ngày càng tăng lên chứ không bớt đi, thế nên đều chưa đến tuổi biết mệnh đã chết rồi. Vả lại Nghiêu, Thuấn, Chu, Khổng đều không sống được trăm năm, mà kẻ ngu hoặc đời sau lại muốn uống thuốc tịch cốc, cầu tuổi thọ khôn cùng, thương thay!”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Hỏi ngũ cốc có thể bỏ được không. Mâu Tử kể chính ông từng học thuật tịch cốc, thấy các thầy dạy thuật ấy cũng chết, nên biết là vô ích, rồi bỏ để theo đạo Phật.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

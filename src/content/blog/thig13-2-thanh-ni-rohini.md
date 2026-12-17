@@ -1,5 +1,20 @@
 ---
-title: "Thig 13.2 - Kệ Thánh Ni Rohiṇī (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 2: người cha thắc mắc.** Người cha hỏi: con dâng cúng cơm nước cho các vị Sa-môn nhiều lắm, vì sao các vị ấy được con quý mến? Ông cho rằng họ lười làm việc, chỉ sống nhờ người khác.
+
+**Kệ 4, 6, 8: Rohiṇī ngợi ca các Sa-môn.** Cô hứa "sẽ ngợi ca với cha về trí tuệ, giới hạnh, và sự nỗ lực" của các vị. Các vị "giũ bỏ ba gốc rễ của việc ác", có các việc làm trong sạch. Các vị "trong trắng như là vỏ sò và ngọc trai", trong sạch cả trong lẫn ngoài.
+
+**Kệ 9–11: học, hành và an tịnh.** Các vị có sự nghe nhiều, ghi nhớ Giáo Pháp, sống theo Giáo Pháp, thuyết giảng mục đích và ý nghĩa. Các vị có tâm định, chánh niệm, ưa nơi xa vắng, lời nói đúng đắn, không tự kiêu, "nhận biết sự chấm dứt khổ đau".
+
+**Kệ 13–14: không cất chứa.** Các vị không cất chứa vật sở hữu trong kho, trong chum, trong giỏ; không giữ vàng khối, vàng ròng, bạc nén. Các vị "duy trì sự sống với vật trong hiện tại", nên được cô quý mến.
+
+**Kệ 16–18: người cha tin nhận.** Người cha thốt lên: "Này con gái quý mến, quả thật là điều tốt đẹp cho chúng ta!", và nhận ra "thửa ruộng phước vô thượng này". Rohiṇī khuyên: nếu cha sợ khổ, hãy nương tựa Đức Phật, Giáo Pháp và Hội Chúng, thọ trì giới.
+
+**Kệ 20: lời chứng của người cha.** Người cha sau này xuất gia, tự nói: trước đây tôi là thân quyến của Phạm Thiên, nay tôi là vị Bà-la-môn đích thực, có ba Minh, đã tắm sạch. Chữ "Bà-la-môn" ở đây được dùng theo nghĩa của Giáo Pháp: người đã dứt ác.
+ "Thig 13.2 - Kệ Thánh Ni Rohiṇī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.2 - Thánh ni Rohiṇī: vì sao quý các Sa-môn"
 description: "Thig 13.2, Nhóm Hai Mươi: người cha chê các Sa-môn lười biếng; Thánh ni Rohiṇī đáp từng điều vì sao các Sa-môn được quý mến, và người cha quy y Tam Bảo."
 pubDate: 2026-12-02T14:20:00-06:00
@@ -78,6 +93,59 @@ Dưới đây trích kệ 1, 3, 5, 7, 12 và 15; toàn văn xem ở link nguồn
 <p class="viet">Đã được xuất gia từ các gia tộc khác nhau, từ các xứ sở khác nhau, các vị quý mến lẫn nhau; vì thế các vị Sa-môn được con quý mến.’</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.2/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.2/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 13.2 - Kệ Thánh Ni Rohiṇī: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“‘Samaṇā’ti bhoti supi,<br/>‘samaṇā’ti pabujjhasi;<br/>Samaṇāneva kittesi,<br/>samaṇī nūna bhavissasi.</p>
+<p class="pali">Vipulaṁ annañca pānañca,<br/>samaṇānaṁ paveccasi;<br/>Rohinī dāni pucchāmi,<br/>kena te samaṇā piyā.</p>
+<p class="pali">Akammakāmā alasā,<br/>paradattūpajīvino;<br/>Āsaṁsukā sādukāmā,<br/>kena te samaṇā piyā”.</p>
+<p class="pali">“Cirassaṁ vata maṁ tāta,<br/>samaṇānaṁ paripucchasi;<br/>Tesaṁ te kittayissāmi,<br/>paññāsīlaparakkamaṁ.</p>
+<p class="pali">Kammakāmā analasā,<br/>kammaseṭṭhassa kārakā;<br/>Rāgaṁ dosaṁ pajahanti,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Tīṇi pāpassa mūlāni,<br/>dhunanti sucikārino;<br/>Sabbaṁ pāpaṁ pahīnesaṁ,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Kāyakammaṁ suci nesaṁ,<br/>vacīkammañca tādisaṁ;<br/>Manokammaṁ suci nesaṁ,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Vimalā saṅkhamuttāva,<br/>suddhā santarabāhirā;<br/>Puṇṇā sukkāna dhammānaṁ,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Bahussutā dhammadharā,<br/>ariyā dhammajīvino;<br/>Atthaṁ dhammañca desenti,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Bahussutā dhammadharā,<br/>ariyā dhammajīvino;<br/>Ekaggacittā satimanto,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Dūraṅgamā satimanto,<br/>mantabhāṇī anuddhatā;<br/>Dukkhassantaṁ pajānanti,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Yasmā gāmā pakkamanti,<br/>na vilokenti kiñcanaṁ;<br/>Anapekkhāva gacchanti,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Na te saṁ koṭṭhe openti,<br/>na kumbhiṁ na khaḷopiyaṁ;<br/>Pariniṭṭhitamesānā,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Na te hiraññaṁ gaṇhanti,<br/>na suvaṇṇaṁ na rūpiyaṁ;<br/>Paccuppannena yāpenti,<br/>tena me samaṇā piyā.</p>
+<p class="pali">Nānākulā pabbajitā,<br/>nānājanapadehi ca;<br/>Aññamaññaṁ piyāyanti,<br/>tena me samaṇā piyā”.</p>
+<p class="pali">“Atthāya vata no bhoti,<br/>kule jātāsi rohinī;<br/>Saddhā buddhe ca dhamme ca,<br/>saṅghe ca tibbagāravā.</p>
+<p class="pali">Tuvaṁ hetaṁ pajānāsi,<br/>puññakkhettaṁ anuttaraṁ;<br/>Amhampi ete samaṇā,<br/>paṭigaṇhanti dakkhiṇaṁ.</p>
+<p class="pali">Patiṭṭhito hettha yañño,<br/>vipulo no bhavissati”;<br/>“Sace bhāyasi dukkhassa,<br/>sace te dukkhamappiyaṁ.</p>
+<p class="pali">Upehi saraṇaṁ buddhaṁ,<br/>dhammaṁ saṅghañca tādinaṁ;<br/>Samādiyāhi sīlāni,<br/>taṁ te atthāya hehiti”.</p>
+<p class="pali">“Upemi saraṇaṁ buddhaṁ,<br/>dhammaṁ saṅghañca tādinaṁ;<br/>Samādiyāmi sīlāni,<br/>taṁ me atthāya hehiti.</p>
+<p class="pali">Brahmabandhu pure āsiṁ,<br/>so idānimhi brāhmaṇo;<br/>Tevijjo sottiyo camhi,<br/>vedagū camhi nhātako”.</p>
+<p class="pali">… Rohinī therī ….</p>
+<p class="viet">“‘Này con gái quý mến, con nằm ngủ (nhắc đến): Các vị Sa-môn. Con thức dậy (nhắc đến): Các vị Sa-môn. Con ngợi ca (các đức tính của) chỉ riêng các vị Sa-môn, chắc hẳn con sẽ trở thành vị nữ Sa-môn.</p>
+<p class="viet">Con dâng cúng đến các vị Sa-môn cơm ăn và nước uống nhiều lắm. Này Rohiṇī, giờ đây cha hỏi: Vì sao các vị Sa-môn được con quý mến?</p>
+<p class="viet">Họ không ưa thích công việc, lười biếng, sống nương vào sự bố thí của người khác, có sự mong cầu, ưa thích đồ ngon ngọt. Vì sao các vị Sa-môn lại được con quý mến?’</p>
+<p class="viet">‘Thưa cha, đúng là lâu nay cha hỏi con về các vị Sa-môn. Con sẽ ngợi ca với cha về trí tuệ, giới hạnh, và sự nỗ lực của những vị ấy.</p>
+<p class="viet">Ưa thích công việc, không lười biếng, là những người làm công việc tối thắng, các vị dứt bỏ luyến ái, sân hận; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Các vị giũ bỏ ba gốc rễ của việc ác, có các việc làm trong sạch, tất cả các việc ác của những vị ấy đã được dứt bỏ; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Thân nghiệp của các vị ấy là thanh tịnh, và khẩu nghiệp là tương tự như thế, ý nghiệp của các vị ấy là thanh tịnh; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Không bợn nhơ, trong trắng như là vỏ sò và ngọc trai, trong trắng bên trong và bên ngoài, được đầy đủ với các pháp trong trắng; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Có sự nghe nhiều, có sự ghi nhớ về Giáo Pháp, thánh thiện, sống theo (đường lối của) Giáo Pháp, các vị thuyết giảng về ý nghĩa và Giáo Pháp; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Có sự nghe nhiều, có sự ghi nhớ về Giáo Pháp, thánh thiện, sống theo (đường lối của) Giáo Pháp, (các vị) có tâm chuyên nhất, có niệm; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Có sự đi đến nơi xa vắng, có lời nói đúng đắn, không tự kiêu, các vị nhận biết sự chấm dứt khổ đau; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Khi các vị rời khỏi ngôi làng nào, các vị không nhìn ngắm bất cứ vật gì; các vị ra đi hiển nhiên không có sự trông ngóng; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Các vị không cất chứa vật sở hữu ở trong kho, ở trong chum, ở trong giỏ; các vị có sự tầm cầu vật thực đã được nấu chín; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Các vị ấy không cất giữ vàng khối, vàng ròng, bạc nén; các vị duy trì sự sống với vật trong hiện tại; vì thế các vị Sa-môn được con quý mến.</p>
+<p class="viet">Đã được xuất gia từ các gia tộc khác nhau, từ các xứ sở khác nhau, các vị quý mến lẫn nhau; vì thế các vị Sa-môn được con quý mến.’</p>
+<p class="viet">‘Này con gái quý mến, quả thật là điều tốt đẹp cho chúng ta! Này Rohiṇī, con đã được sanh ra ở gia đình! Con có niềm tin và sự tôn kính sắc bén đối với đức Phật, Giáo Pháp, và Hội Chúng.</p>
+<p class="viet">Chính con nhận biết thửa ruộng phước vô thượng này. Và các vị Sa-môn ấy cũng (sẽ) nhận lãnh vật cúng dường của chúng ta, bởi vì vật hiến dâng dồi dào của chúng ta sẽ được thiết lập cho các vị Sa-môn.’</p>
+<p class="viet">‘Nếu cha sợ khổ, nếu khổ không được cha ưa thích, cha hãy đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, hãy thọ trì các giới; việc ấy sẽ đem lại lợi ích cho cha.’</p>
+<p class="viet">‘Tôi đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng của những vị như thế ấy, tôi thọ trì các giới; việc ấy sẽ đem lại lợi ích cho tôi.</p>
+<p class="viet">Trước đây, tôi đã là thân quyến của Phạm Thiên. Bây giờ, tôi đây là vị Bà-la-môn. Tôi có ba Minh và có các sự tốt lành, đã đạt được sự hiểu biết, và tôi là người đã hoàn tất việc tắm.’”</p>
+<p class="viet">Trưởng lão ni Rohiṇī đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Rohiṇī.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig13.2/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig13.2</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

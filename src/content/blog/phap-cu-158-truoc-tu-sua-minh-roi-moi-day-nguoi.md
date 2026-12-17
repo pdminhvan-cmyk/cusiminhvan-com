@@ -49,6 +49,17 @@ Cũng mùa đó, tại một chùa có hai tỳ-kheo trẻ chia nhau được ha
 
 <p class="kinh-note">Bản Hán 法句經 diễn ý hơi khác chữ cuối: Pāḷi nói <span class="pali">na kilisseyya paṇḍito</span> ("bậc trí không bị nhiễm ô"), còn bản Hán dùng <span class="han">不惓則智</span> ("không trễ nải thì là bậc trí"). Trình tự cốt lõi — <em>tự sửa mình trước, rồi mới dạy người</em> — thì hai bản trùng khít; SuttaCentral xếp câu Hán này là Verse 333 trong phẩm Ái Thân.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 158: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Upanandasakyaputtattheravatthu<br/>Attānameva paṭhamaṁ,<br/>patirūpe nivesaye;<br/>Athaññamanusāseyya,<br/>na kilisseyya paṇḍito.</p>
+<p class="viet">Trước hết tự đặt mình,<br/>Vào những gì thích đáng,<br/>Sau mới giáo hóa người,<br/>Người trí khỏi bị nhiễm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp158/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên một thứ tự không thể đảo: <span class="pali">attānameva paṭhamaṁ</span> — "chính mình, trước đã". Trước khi quay sang người khác, hãy tự đặt mình (<span class="pali">attānaṁ nivesaye</span>) vào chỗ <span class="pali">patirūpe</span> — chỗ thích đáng, đúng đắn. Rồi sau đó (<span class="pali">atha</span>) mới giáo hoá người (<span class="pali">aññamanusāseyya</span>). Làm đúng thứ tự ấy thì bậc trí "không bị nhiễm ô" — không rơi vào chỗ đáng chê trách, không tự bôi bẩn mình bằng chính lời mình giảng.

@@ -40,6 +40,20 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phi bích chi tiện dã. Thị giả chi bất minh hĩ. Thần xà năng đoạn nhi phục tục. Bất năng sử nhân bất đoạn dã. Linh quy phát mộng ư tống nguyên. Bất năng miễn dự tư chi võng. Đại đạo vô vi phi tục sở kiến. Bất vi dự giả quý. Bất vi huỷ giả tiện. Dụng bất dụng tự thiên dã. Hành bất hành nãi thời dã. Tín bất tín kỳ mạng dã.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b06-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
+## Toàn văn điều 23
+
+<div class="kinh"><div class="kinh-head">Điều 23 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。云何佛道至尊至快無為憺怕。世人學士多謗毀之云。其辭說廓落難用。虛無難信何乎。</p>
+<p class="han">牟子曰。至味不合於眾口。大音不比於眾耳。作咸池設大章。發簫韶詠九成。莫之和也。張鄭衛之絃歌時俗之音。必不期而拊手也。故宋玉云。客歌於郢。為下里之曲。和者千人。引商激角。眾莫之應。此皆悅邪聲。不曉於大度者也。韓非以管闚之見而讓堯舜。接輿以毛𣯛之分而刺仲尼。皆耽小而忽大者也。夫聞清商而謂之角。非彈絃之過。聽者之不聰矣。見和璧而名之石。非璧之賤也。視者之不明矣。神蛇能斷而復續。不能使人不斷也。靈龜發夢於宋元。不能免豫苴之網。大道無為非俗所見。不為譽者貴。不為毀者賤。用不用自天也。行不行乃時也。信不信其命也。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 5b03-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 23 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Sao nói đạo Phật chí tôn, chí khoái, vô vi, điềm đạm? Người đời và học sĩ nhiều kẻ báng bổ chê bai rằng: Lời thuyết của nó trống rỗng khó dùng, hư vô khó tin, là sao?”</p>
+<p class="viet">Mâu Tử đáp: “Vị ngon nhất không hợp với miệng đám đông, tiếng lớn không vừa với tai đám đông. Trỗi nhạc Hàm trì, bày nhạc Đại chương; phát nhạc Tiêu thiều, ca bài Cửu thành; không ai họa theo cả. Gảy khúc đàn Trương, Trịnh, Vệ, là âm thanh thời tục, tất không hẹn mà vỗ tay rầm rập. Cho nên Tống Ngọc nói: ‘Khách hát ở đất Dĩnh, làm khúc Hạ lý, người họa theo có nghìn người. Dẫn điệu Thương kích điệu Giác, đám đông không ai ứng theo’. Đây đều là kẻ vui tiếng tà, không hiểu đại độ vậy. Hàn Phi lấy cái thấy qua ống tre mà trách Nghiêu Thuấn; Tiếp Dư lấy cái phân biệt sợi lông mảy mà mỉa mai Trọng Ni; đều là kẻ mê cái nhỏ mà bỏ qua cái lớn vậy. Kẻ nghe điệu Thanh thương mà bảo là điệu Giác, không phải lỗi của người gảy đàn, mà tại người nghe không thông vậy. Thấy ngọc Hòa bích mà gọi là hòn đá, không phải ngọc hèn, mà tại người nhìn không sáng vậy. Rắn thần có thể đứt rồi lại nối, nhưng không thể khiến người ta không chặt đứt nó; rùa thiêng báo mộng cho Tống Nguyên Công, nhưng không lánh khỏi lưới của Dự Thư. Đại đạo vô vi, không phải cõi tục nhìn thấy được. Không vì người khen mà quý, không vì người chê mà hèn, dùng hay không dùng là tự trời vậy! Hành hay không hành là tại thời vậy! Tin hay không tin là cái mệnh vậy!”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi sao đạo Phật cao quý mà nhiều học sĩ chê bai. Mâu Tử đáp vị ngon nhất không hợp miệng số đông, nhạc lớn không vừa tai số đông; người tầm thường chê điều cao xa là chuyện xưa nay vẫn vậy.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

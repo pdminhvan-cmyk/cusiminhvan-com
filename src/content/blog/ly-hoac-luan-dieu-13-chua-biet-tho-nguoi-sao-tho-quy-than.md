@@ -40,6 +40,19 @@ index: false
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Lão tử viết. Tri kỳ tử phục thủ kỳ mẫu. Một thân bất đãi. Hựu viết. Dụng kỳ quang phục kỳ minh. Vô di thân ương. Thử đạo sanh tử chi sở thú. Cát hung chi sở trú. Chí đạo chi yêu thực quý tịch mịch. Phật gia khải hảo ngôn hồ. Lai vấn bất đắc bất đối nhĩ. Chung cổ khải hữu tự minh giả. 捊 gia nhi hữu thanh hĩ.</p>
 <span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3b24-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>; trích một phần đoạn)</span></div></div>
 
+## Toàn văn điều 13
+
+<div class="kinh"><div class="kinh-head">Điều 13 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。孔子云。未能事人焉能事鬼。未知生焉知死。此聖人之所絕也。今佛家輒說生死之事鬼神之務。此殆非聖哲之語也。夫履道者。當虛無惔怕歸志質朴。何為乃道生死以亂志說鬼神之餘事乎。牟子曰。若子之言。所謂見外未識內者也。孔子疾子路不問本末以此抑之耳。孝經曰。為之宗廟以鬼享之。春秋祭祀以時思之。又曰。生事愛敬。死事哀慼。豈不教人事鬼神知生死哉。周公為武王請命曰。旦多才多藝能事鬼神。夫何為也。佛經所說生死之趣。非此類乎。老子曰。知其子復守其母。沒身不殆。又曰。用其光復其明。無遺身殃。此道生死之所趣。吉凶之所住。至道之要實貴寂寞。佛家豈好言乎。來問不得不對耳。鍾鼓豈有自鳴者。捊加而有聲矣。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 3b24-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 13 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: "Khổng Tử nói: 'Chưa biết thờ người, sao biết thờ quỷ?', 'Chưa biết việc sống, sao biết việc chết?'. Đây là những điều Thánh nhân ghi chép. Nay nhà Phật lại hay nói chuyện sống chết, việc quỷ thần, đây hẳn không phải lời của bậc Thánh triết. Người hành đạo nên hư vô điềm đạm, giữ chí chất phác. Cớ sao lại bàn chuyện sống chết làm loạn tâm chí, thuyết chuyện quỷ thần là việc dư thừa?"</p>
+<p class="viet">Mâu Tử đáp: "Lời ông nói là thấy vẻ ngoài mà chưa hiểu bên trong. Khổng Tử ghét Tử Lộ không hỏi gốc ngọn nên mới dùng lời đó ức chế mà thôi. Hiếu Kinh nói: 'Lập tông miếu để quỷ hưởng tế; xuân thu cúng tế theo thời mà tưởng nhớ'. Lại nói: 'Lúc sống thờ bằng lòng yêu kính, khi chết thờ bằng nỗi đau buồn'. Há chẳng phải dạy người thờ quỷ thần, biết chuyện sống chết sao! Chu Công vì vua Vũ Vương mà khấn xin mệnh rằng: 'Đán này đa tài đa nghệ, có thể thờ phụng quỷ thần'. Ấy là vì việc gì! Chuyện sống chết mà kinh Phật nói đến há chẳng phải cùng loại đó sao? Lão Tử nói: 'Biết con mình lại giữ lấy mẹ mình, suốt đời không nguy'. Lại nói: 'Dùng hào quang trở về sự sáng suốt, không để thân bị tai ương'. Đây là hướng đến của đạo sống chết, nơi trú ngụ của cát hung. Chỗ yếu cốt của chí đạo thực quý ở lặng lẽ, nhà Phật há lại thích nói sao? Chẳng qua vì ông hỏi nên không thể không đáp vậy! Chuông trống há tự kêu? Do dùi đánh vào mới có tiếng đó."</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Khổng Tử nói "chưa biết thờ người sao biết thờ quỷ". Mâu Tử cho rằng người hỏi chỉ thấy bề ngoài; chính sách Nho cũng có việc tế tự, nói đến quỷ thần, và đạo Phật nói về sống chết là để người ta biết lo trước.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

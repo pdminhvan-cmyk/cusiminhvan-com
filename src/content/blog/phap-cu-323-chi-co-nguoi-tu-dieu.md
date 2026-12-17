@@ -39,6 +39,17 @@ Các tỳ-kheo bạch lại với Đức Phật. Ngài gọi vị ấy lên hỏ
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 323: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Hatthācariyapubbakabhikkhuvatthu<br/>Na hi etehi yānehi,<br/>gaccheyya agataṁ disaṁ;<br/>Yathāttanā sudantena,<br/>danto dantena gacchati.</p>
+<p class="viet">Chẳng phải loài cưỡi ấy,<br/>Đưa người đến Niết bàn,<br/>Chỉ có người tự điều,<br/>Đến đích nhờ điều phục.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp323/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ nói rất gọn: không phải nhờ những cỗ xe ấy (<span class="pali">na hi etehi yānehi</span>), tức voi, ngựa và mọi loài cưỡi, mà người ta đến được phương chưa từng đến (<span class="pali">agataṁ disaṁ</span>). Phương ấy là [Niết-bàn](/tra-cuu/niet-ban/). Chỉ người đã khéo tự điều phục (<span class="pali">attanā sudantena</span>) mới đến được, nhờ chính sự điều phục ấy.

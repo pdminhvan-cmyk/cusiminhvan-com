@@ -47,6 +47,17 @@ Về lại Kỳ Viên, [Đức Phật](/tra-cuu/duc-phat/) ân cần hỏi các 
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ câu Pāḷi mà diễn cùng một ý theo mạch phẩm Ái Thân: <em>"Học thì trước phải tự sửa mình cho đúng, rồi sau mới sửa người; điều phục thân mà vào tuệ, ắt chuyển lên bậc trên."</em> Vẫn là lời nhắc "sửa mình trước, dạy người sau" của kệ Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 159: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Padhānikatissattheravatthu<br/>Attānañce tathā kayirā,<br/>yathāññamanusāsati;<br/>Sudanto vata dametha,<br/>attā hi kira duddamo.</p>
+<p class="viet">Hãy tự làm cho mình,<br/>Như điều mình dạy người.<br/>Khéo tự điều, điều người,<br/>Khó thay, tự điều phục!</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp159/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt một điều kiện rất gọn ở hai câu đầu: <span class="pali">attānañce tathā kayirā, yathāññamanusāsati</span> — "nếu một người tự làm cho mình đúng y như điều mình dạy người khác". Chữ <span class="pali">anusāsati</span> là "chỉ dạy, khuyên bảo"; còn <span class="pali">kayirā</span> là "làm, thực hành". Cả câu chuyện trên nằm gọn trong khoảng cách giữa hai chữ ấy: trưởng lão có thừa lời dạy, nhưng thiếu đúng một việc — làm điều mình dạy.

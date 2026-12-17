@@ -41,6 +41,17 @@ Bà thưa không tìm thấy, vì trong làng người chết còn nhiều hơn 
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 287: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Kisāgotamīvatthu<br/>Taṁ puttapasusammattaṁ,<br/>byāsattamanasaṁ naraṁ;<br/>Suttaṁ gāmaṁ mahoghova,<br/>maccu ādāya gacchati.</p>
+<p class="viet">Người tâm ý đắm say<br/>Con cái và súc vật,<br/>Tử thần bắt người ấy,<br/>Như lụt trôi hàng ngủ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp287/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trung tâm của kệ là một ngôi làng đang ngủ (<span class="pali">suttaṁ gāmaṁ</span>) bị trận lũ lớn (<span class="pali">mahogha</span>) cuốn đi. Người trong làng không phòng bị, không kịp chạy, không hề hay biết. Người mải đắm say con cái và tài sản cũng như vậy: tâm bị quấn chặt (<span class="pali">byāsattamanasaṁ</span>) vào những gì mình thương, nên không thấy dòng lũ đang tới.

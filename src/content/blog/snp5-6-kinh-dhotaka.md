@@ -58,6 +58,50 @@ Câu hỏi thứ năm của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.6/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.6 - Kinh Dhotaka: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">5. DHOTAKASUTTAṂ</p>
+<p class="viet">5. KINH DHOTAKA</p>
+<p class="pali">1065. Pucchāmi taṃ bhagavā brūhi metaṃ (iccāyasmā dhotako)<br/>vācābhikaṅkhāmi mahesi tuyhaṃ,<br/>tava sutvāna nigghosaṃ<br/>sikkhe nibbānamattano.</p>
+<p class="viet">1065. (Tôn giả Dhotaka nói:) Thưa đức Thế Tôn, con hỏi ngài. Xin ngài hãy trả lời con về điều này. Thưa bậc đại ẩn sĩ, con mong mỏi lời nói của ngài. Sau khi lắng nghe lời tuyên bố của ngài, con có thể học tập về sự tịch diệt cho bản thân.</p>
+<p class="pali">1066. Tena h ātappaṃ karohi (dhotakāti bhagavā)<br/>idheva nipako sato,<br/>ito sutvāna nigghosaṃ<br/>sikkhe nibbānamattano.</p>
+<p class="viet">1066. (Đức Thế Tôn nói: Này Dhotaka,) chính vì điều ấy ngươi hãy thực hiện sự năng nỗ, ngay tại nơi này hãy là người có sự chín chắn, có niệm. Sau khi lắng nghe lời tuyên bố từ nơi đây, nên học tập về sự tịch diệt cho bản thân.</p>
+<p class="pali">1067. Passāmahaṃ devamanussa loke (iccāyasmā dhotako)<br/>akiñcanaṃ brāhmaṇaṃ iriyamānaṃ,<br/>taṃ taṃ namassāmi samantacakkhu<br/>pamuñca maṃ sakka kathaṃkathāhi.</p>
+<p class="viet">1067. (Tôn giả Dhotaka nói:) Con nhìn thấy ở thế giới của chư Thiên và loài người vị Bà-la-môn không sở hữu gì đang hành sử (bốn oai nghi). Vì thế, thưa bậc Toàn Nhãn, con xin kính lễ ngài. Thưa vị dòng Sakya, xin ngài hãy giải thoát cho con khỏi các mối nghi ngờ.</p>
+<p class="pali">1068. Nāhaṃ gamissāmi pamocanāya (dhotakāti bhagavā)<br/>kathaṃkathiṃ dhotaka kañci loke,<br/>dhammañca seṭṭhaṃ ājānamāno<br/>evaṃ tuvaṃ oghamimaṃ taresi.</p>
+<p class="viet">1068. (Đức Thế Tôn nói: Này Dhotaka,) Ta sẽ không đi đến để giải thoát cho bất cứ người nào có nỗi nghi ngờ ở thế gian. Nhưng trong khi biết rõ Giáo Pháp tối thượng, như thế ngươi có thể vượt qua dòng lũ này.</p>
+<p class="pali">1069. Anusāsa brahme karaṇāyamāno (iccāyasmā dhotakā)<br/>vivekadhammaṃ yamahaṃ vijaññaṃ,<br/>yathāhaṃ ākāsova avyāpajjamāno<br/>idheva santo asito careyyaṃ.</p>
+<p class="viet">1069. (Tôn giả Dhotaka nói:) Thưa đấng Đại Phạm Thiên, xin ngài hãy từ mẫn chỉ dạy pháp viễn ly để con có thể nhận thức được pháp ấy, theo đó, ví như bầu trời không bị xâm phạm, trong khi tồn tại ở chính nơi này con có thể sống, không bị lệ thuộc.</p>
+<p class="pali">1070. Kittayissāmi te santiṃ (dhotakāti bhagavā)<br/>diṭṭhe dhamema anītihaṃ,<br/>yaṃ viditvā sato caraṃ tare loke visattikaṃ.</p>
+<p class="viet">1070. (Đức Thế Tôn nói: Này Dhotaka,) Ta sẽ giải bày cho ngươi về sự an tịnh, tự mình chứng ngộ, không phải do nghe nói lại. Sau khi hiểu pháp ấy, vị có niệm, trong khi sống, có thể vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">1071. Taṃ vāhaṃ abhinandāmi (iccāyasmā dhotako)<br/>mahesi santimuttamaṃ,<br/>yaṃ viditvā sato caraṃ tare loke visattikaṃ.</p>
+<p class="viet">1071. (Tôn giả Dhotaka nói:) Thưa bậc đại ẩn sĩ, con thích thú sự an tịnh tối thượng ấy. Sau khi hiểu pháp ấy, có niệm, trong khi sống, con có thể vượt qua sự vướng mắc này ở thế gian.</p>
+<p class="pali">1072. Yaṃ kiñci sampajānāsi (dhotakāti bhagavā)<br/>uddhaṃ adho tiriyañcāpi majjhe,<br/>etaṃ viditvā saṅgoti loke<br/>bhavābhavāya mākāsi taṇhanti.</p>
+<p class="viet">1072. (Đức Thế Tôn nói: Này Dhotaka,) bất cứ điều gì mà ngươi tự mình nhận biết, ở bên trên, bên dưới, luôn cả chiều ngang và khoảng giữa, sau khi hiểu điều này là sự quyến luyến ở thế gian, ngươi chớ tạo ra tham ái ở hữu và phi hữu.</p>
+<p class="pali">Dhotakasuttaṃ pañcamaṃ.</p>
+<p class="viet">Kinh Dhotaka là thứ năm.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#05" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.6) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.6 Dhotakamāṇavapucchā</p>
+<p class="pali">“Pucchāmi taṁ bhagavā brūhi metaṁ, (iccāyasmā dhotako) Vācābhikaṅkhāmi mahesi tuyhaṁ; Tava sutvāna nigghosaṁ, Sikkhe nibbānamattano”.</p>
+<p class="pali">“Tenahātappaṁ karohi, (dhotakāti bhagavā) Idheva nipako sato; Ito sutvāna nigghosaṁ, Sikkhe nibbānamattano”.</p>
+<p class="pali">“Passāmahaṁ devamanussaloke, Akiñcanaṁ brāhmaṇamiriyamānaṁ; Taṁ taṁ namassāmi samantacakkhu, Pamuñca maṁ sakka kathaṅkathāhi”.</p>
+<p class="pali">“Nāhaṁ sahissāmi pamocanāya, Kathaṅkathiṁ dhotaka kañci loke; Dhammañca seṭṭhaṁ abhijānamāno, Evaṁ tuvaṁ oghamimaṁ taresi”.</p>
+<p class="pali">“Anusāsa brahme karuṇāyamāno, Vivekadhammaṁ yamahaṁ vijaññaṁ; Yathāhaṁ ākāsova abyāpajjamāno, Idheva santo asito careyyaṁ”.</p>
+<p class="pali">“Kittayissāmi te santiṁ, (dhotakāti bhagavā) Diṭṭhe dhamme anītihaṁ; Yaṁ viditvā sato caraṁ, Tare loke visattikaṁ”.</p>
+<p class="pali">“Tañcāhaṁ abhinandāmi, mahesi santimuttamaṁ; Yaṁ viditvā sato caraṁ, tare loke visattikaṁ”.</p>
+<p class="pali">“Yaṁ kiñci sampajānāsi, (dhotakāti bhagavā) Uddhaṁ adho tiriyañcāpi majjhe; Etaṁ viditvā saṅgoti loke, Bhavābhavāya mākāsi taṇhan”ti. Dhotakamāṇavapucchā pañcamī.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.6/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.6</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Muốn học sự tịch diệt (1065-1066).** Đức Thế Tôn bảo: "ngay tại nơi này hãy là người có sự chín chắn, có niệm."

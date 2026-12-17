@@ -47,6 +47,17 @@ Ngài dạy: đừng bao giờ xem một việc làm xấu là nhỏ rồi bỏ 
 
 <p class="kinh-note">Bản Hán 法句經 diễn cùng một ý với câu Pāḷi: <em>"Chớ khinh điều ác nhỏ, tưởng là không tai họa; giọt nước tuy li ti, dần dần làm đầy chum lớn; tội lỗi chất đầy, cũng từ những điều nhỏ mà tích thành."</em></p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 121: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Asaññataparikkhāravatthu<br/>Māvamaññetha pāpassa,<br/>na mantaṁ āgamissati;<br/>Udabindunipātena,<br/>udakumbhopi pūrati;<br/>Bālo pūrati pāpassa,<br/>thokaṁ thokampi ācinaṁ.</p>
+<p class="viet">Chớ chê khinh điều ác,<br/>Cho rằng "chưa đến mình",<br/>Như nước nhỏ từng giọt,<br/>Rồi bình cũng đầy tràn.<br/>Người ngu chứa đầy ác,<br/>Do chất chứa dần dần.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp121/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đánh thẳng vào một lối tự trấn an rất quen: *"Chuyện nhỏ ấy mà, chưa đến mình đâu."* Chữ Pāḷi mở đầu là <span class="pali">mā avamaññetha</span> — **chớ xem thường, chớ khinh** — nhắm vào <span class="pali">pāpa</span> (điều ác, việc xấu). Vế "na mantaṁ āgamissati" là chính cái ý nghĩ sai lầm của người cẩu thả: *"quả của nó sẽ chẳng tìm đến ta."* Đức Phật bác bỏ đúng cái tâm lý ấy.

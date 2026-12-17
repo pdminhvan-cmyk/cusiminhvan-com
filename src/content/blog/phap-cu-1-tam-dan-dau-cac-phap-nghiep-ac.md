@@ -49,6 +49,17 @@ Mùa an cư mãn, sáu mươi vị kia đều đắc đạo. Trải bao gian nan
 
 <p class="kinh-note">Bản Hán 法句經 dùng chữ <span class="han">心</span> (tâm) ở chỗ Pāḷi nói <span class="pali">mano</span> (ý) và <span class="pali">dhammā</span> (các pháp): "Tâm là gốc của các pháp, tâm là chủ, tâm sai khiến; trong tâm nghĩ ác thì liền nói liền làm, tội khổ tự đuổi theo như bánh xe nghiến vết đường." Ý vẫn trùng khít với câu Pāḷi — SuttaCentral xếp câu Hán này là Verse 147.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 1: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Manopubbaṅgamā dhammā,<br/>manoseṭṭhā manomayā;<br/>Manasā ce paduṭṭhena,<br/>bhāsati vā karoti vā;<br/>Tato naṁ dukkhamanveti,<br/>cakkaṁva vahato padaṁ.</p>
+<p class="viet">Ý dẫn đầu các pháp,<br/>Ý làm chủ, ý tạo;<br/>Nếu với ý ô nhiễm,<br/>Nói lên hay hành động,<br/>Khổ não bước theo sau,<br/>Như xe, chân vật kéo.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp1/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ mở đầu bằng một chữ nặng ký: <span class="pali">mano</span> — ý, tâm. "Ý dẫn đầu các pháp" không nói về một thế giới do tâm tưởng tượng ra, mà về **nghiệp**: mọi lời nói, mọi hành động đều khởi đi từ một ý đã có mặt trước. Ý là người dẫn đường (<span class="pali">pubbaṅgamā</span>), là kẻ đứng đầu (<span class="pali">seṭṭhā</span>); lời và thân chỉ là nơi ý ấy hiện ra. Vì thế gốc của thiện hay ác không nằm ở việc đã làm, mà ở cái tâm đứng sau nó.

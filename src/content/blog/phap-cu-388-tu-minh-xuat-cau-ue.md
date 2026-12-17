@@ -43,6 +43,17 @@ Người Bà-la-môn ấy xuất gia theo một vị thầy khác chứ không t
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Xuất ác vi Phạm chí, nhập chánh vi Sa-môn, khí ngã chúng uế hạnh, thị tắc vi xả gia.</em><br/>
 <strong>Nghĩa từ:</strong> 出惡 <em>xuất ác</em> = ra khỏi điều ác · 梵志 <em>Phạm chí</em> = Bà-la-môn · 入正 <em>nhập chánh</em> = vào đường chánh · 沙門 <em>Sa-môn</em> = người tu hành · 棄 <em>khí</em> = vứt bỏ · 穢行 <em>uế hạnh</em> = hạnh nhơ bẩn · 捨家 <em>xả gia</em> = bỏ nhà, xuất gia</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 388: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabrāhmaṇapabbajitavatthu<br/>Bāhitapāpoti brāhmaṇo,<br/>Samacariyā samaṇoti vuccati;<br/>Pabbājayamattano malaṁ,<br/>Tasmā “pabbajito”ti vuccati.</p>
+<p class="viet">Dứt ác gọi Phạm chí,<br/>Tịnh hạnh gọi Sa-môn,<br/>Tự mình xuất cấu uế,<br/>Nên gọi bậc xuất gia.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp388/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ chơi chữ trên ba danh xưng. <span class="pali">Brāhmaṇo</span> được giải theo <span class="pali">bāhitapāpo</span> - người đã đẩy điều ác ra ngoài; <span class="pali">samaṇo</span> theo <span class="pali">samacariyā</span> - người sống hạnh an tịnh; <span class="pali">pabbajito</span> theo <span class="pali">pabbājayamattano malaṁ</span> - người đã tự đuổi cấu uế của mình đi.

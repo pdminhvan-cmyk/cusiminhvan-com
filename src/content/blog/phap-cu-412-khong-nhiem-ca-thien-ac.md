@@ -43,6 +43,17 @@ Chuyện về Tôn giả đã được kể đầy đủ trong phần chú giả
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Ư tội dữ phúc, lưỡng hành vĩnh trừ, vô ưu, vô trần, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 罪 <em>tội</em> = điều ác · 福 <em>phúc</em> = phước, điều thiện · 兩行 <em>lưỡng hành</em> = cả hai đường · 永除 <em>vĩnh trừ</em> = dứt hẳn · 無憂 <em>vô ưu</em> = không sầu · 無塵 <em>vô trần</em> = không bụi · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 412: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Revatattheravatthu<br/>Yodha puññañca pāpañca,<br/>ubho saṅgamupaccagā;<br/>Asokaṁ virajaṁ suddhaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Người sống ở đời này<br/>Không nhiễm cả thiện ác,<br/>Không sầu, sạch không bụi<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp412/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ này dễ làm người mới học giật mình: sao lại "không nhiễm cả thiện"? Bản Pāli nói rõ hơn: người đã vượt qua sự trói buộc của cả phước lẫn tội (<span class="pali">puññañca pāpañca, ubho saṅgamupaccagā</span>). Chữ <span class="pali">saṅga</span> là dây dính, chỗ vướng.

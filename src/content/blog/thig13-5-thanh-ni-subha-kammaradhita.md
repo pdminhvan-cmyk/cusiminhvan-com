@@ -1,5 +1,18 @@
 ---
-title: "Thig 13.5 - Kệ Thánh Ni Subhā, con gái người thợ rèn (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 4–5: rời bỏ của cải.** Thánh ni kể đã dứt bỏ của cải "không phải là ít" để xuất gia với niềm tin. Người đã quăng bỏ vàng bạc thì không nên nhận lại, vì "bạc hay vàng không đưa đến sự giác ngộ".
+
+**Kệ 6–8: hiểm họa của tham.** Tham vàng bạc là "lòng tham, là sự say đắm, sự mê muội, sự tăng trưởng nhơ bẩn". Vì nó, loài người đối chọi lẫn nhau; theo sau là giết chóc, giam cầm, mất mát, sầu muộn, than vãn.
+
+**Kệ 10, 15: dục là kẻ thù.** Các lậu hoặc không cạn kiệt nhờ vàng; "các dục là những kẻ thù, những kẻ giết người". Các dục là trở ngại, là nỗi sợ hãi, có gai nhọn.
+
+**Kệ 17–21: đám lầy của các dục.** Người ngu bị gắn vào "đám lầy của các dục" nên không biết chấm dứt sanh tử, và vì dục mà đi con đường dẫn đến cảnh khổ. Các dục sinh ra kẻ thù, là sự thiêu đốt, là mồi nhử, là lưới bẫy, là chất độc mạnh, có ít khoái lạc mà nhiều khổ.
+
+**Kệ 23 và 27: an trú và tự do.** Thánh ni quyết: sau khi vượt sự khuấy rối của các dục, "tôi sẽ an trú" trong trạng thái mát mẻ. Kệ 27 là lời của vị trời Sakka khen ngợi: nàng là người tự do, không còn nợ nần, là vị tỳ khưu ni có các căn đã được tu tập.
+ "Thig 13.5 - Kệ Thánh Ni Subhā, con gái người thợ rèn (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 13.5 - Thánh ni Subhā: các dục như đống lửa"
 description: "Thig 13.5: Thánh ni Subhā, con gái người thợ rèn, khước từ thân quyến lôi kéo, quán các dục như kẻ thù, đống lửa, đầu rắn; xuất gia tám ngày chứng ba Minh."
 pubDate: 2026-12-02T15:10:00-06:00
@@ -88,6 +101,77 @@ Dưới đây trích kệ 1, 2, 3, 10, 12, 13, 14, 15, 17, 23, 25, 26, 27 và 29
 <p class="viet">Vị chúa tể của các sanh linh Sakka, cùng với hội chúng chư Thiên, bằng thần thông đã đi đến gặp và lễ bái Subhā, con gái người thợ rèn.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig13.5/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig13.5/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 13.5 - Kệ Thánh Ni Subhā, con gái người thợ rèn: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Daharāhaṁ suddhavasanā,<br/>yaṁ pure dhammamassuṇiṁ;<br/>Tassā me appamattāya,<br/>saccābhisamayo ahu.</p>
+<p class="pali">Tatohaṁ sabbakāmesu,<br/>bhusaṁ aratimajjhagaṁ;<br/>Sakkāyasmiṁ bhayaṁ disvā,<br/>nekkhammameva pīhaye.</p>
+<p class="pali">Hitvānahaṁ ñātigaṇaṁ,<br/>dāsakammakarāni ca;<br/>Gāmakhettāni phītāni,<br/>ramaṇīye pamodite.</p>
+<p class="pali">Pahāyahaṁ pabbajitā,<br/>sāpateyyamanappakaṁ;<br/>Evaṁ saddhāya nikkhamma,<br/>saddhamme suppavedite.</p>
+<p class="pali">Netaṁ assa patirūpaṁ,<br/>Ākiñcaññañhi patthaye;<br/>Yo jātarūpaṁ rajataṁ,<br/>Chaḍḍetvā punarāgame.</p>
+<p class="pali">Rajataṁ jātarūpaṁ vā,<br/>na bodhāya na santiyā;<br/>Netaṁ samaṇasāruppaṁ,<br/>na etaṁ ariyaddhanaṁ.</p>
+<p class="pali">Lobhanaṁ madanañcetaṁ,<br/>mohanaṁ rajavaḍḍhanaṁ;<br/>Sāsaṅkaṁ bahuāyāsaṁ,<br/>natthi cettha dhuvaṁ ṭhiti.</p>
+<p class="pali">Ettha rattā pamattā ca,<br/>saṅkiliṭṭhamanā narā;<br/>Aññamaññena byāruddhā,<br/>puthu kubbanti medhagaṁ.</p>
+<p class="pali">Vadho bandho parikleso,<br/>jāni sokapariddavo;<br/>Kāmesu adhipannānaṁ,<br/>dissate byasanaṁ bahuṁ.</p>
+<p class="pali">Taṁ maṁ ñātī amittāva,<br/>kiṁ vo kāmesu yuñjatha;<br/>Jānātha maṁ pabbajitaṁ,<br/>kāmesu bhayadassiniṁ.</p>
+<p class="pali">Na hiraññasuvaṇṇena,<br/>parikkhīyanti āsavā;<br/>Amittā vadhakā kāmā,<br/>sapattā sallabandhanā.</p>
+<p class="pali">Taṁ maṁ ñātī amittāva,<br/>kiṁ vo kāmesu yuñjatha;<br/>Jānātha maṁ pabbajitaṁ,<br/>muṇḍaṁ saṅghāṭipārutaṁ.</p>
+<p class="pali">Uttiṭṭhapiṇḍo uñcho ca,<br/>paṁsukūlañca cīvaraṁ;<br/>Etaṁ kho mama sāruppaṁ,<br/>anagārūpanissayo.</p>
+<p class="pali">Vantā mahesīhi kāmā,<br/>ye dibbā ye ca mānusā;<br/>Khemaṭṭhāne vimuttā te,<br/>pattā te acalaṁ sukhaṁ.</p>
+<p class="pali">Māhaṁ kāmehi saṅgacchiṁ,<br/>yesu tāṇaṁ na vijjati;<br/>Amittā vadhakā kāmā,<br/>aggikkhandhūpamā dukhā.</p>
+<p class="pali">Paripantho esa bhayo,<br/>savighāto sakaṇṭako;<br/>Gedho suvisamo ceso,<br/>mahanto mohanāmukho.</p>
+<p class="pali">Upasaggo bhīmarūpo,<br/>kāmā sappasirūpamā;<br/>Ye bālā abhinandanti,<br/>andhabhūtā puthujjanā.</p>
+<p class="pali">Kāmapaṅkena sattā hi,<br/>bahū loke aviddasū;<br/>Pariyantaṁ na jānanti,<br/>jātiyā maraṇassa ca.</p>
+<p class="pali">Duggatigamanaṁ maggaṁ,<br/>manussā kāmahetukaṁ;<br/>Bahuṁ ve paṭipajjanti,<br/>attano rogamāvahaṁ.</p>
+<p class="pali">Evaṁ amittajananā,<br/>tāpanā saṅkilesikā;<br/>Lokāmisā bandhanīyā,<br/>kāmā maraṇabandhanā.</p>
+<p class="pali">Ummādanā ullapanā,<br/>kāmā cittappamaddino;<br/>Sattānaṁ saṅkilesāya,<br/>khippaṁ mārena oḍḍitaṁ.</p>
+<p class="pali">Anantādīnavā kāmā,<br/>bahudukkhā mahāvisā;<br/>Appassādā raṇakarā,<br/>sukkapakkhavisosanā.</p>
+<p class="pali">Sāhaṁ etādisaṁ katvā,<br/>byasanaṁ kāmahetukaṁ;<br/>Na taṁ paccāgamissāmi,<br/>nibbānābhiratā sadā.</p>
+<p class="pali">Raṇaṁ karitvā kāmānaṁ,<br/>sītibhāvābhikaṅkhinī;<br/>Appamattā vihassāmi,<br/>sabbasaṁyojanakkhaye.</p>
+<p class="pali">Asokaṁ virajaṁ khemaṁ,<br/>ariyaṭṭhaṅgikaṁ ujuṁ;<br/>Taṁ maggaṁ anugacchāmi,<br/>yena tiṇṇā mahesino”.</p>
+<p class="pali">“Imaṁ passatha dhammaṭṭhaṁ,<br/>subhaṁ kammāradhītaraṁ;<br/>Anejaṁ upasampajja,<br/>rukkhamūlamhi jhāyati.</p>
+<p class="pali">Ajjaṭṭhamī pabbajitā,<br/>saddhā saddhammasobhanā;<br/>Vinītuppalavaṇṇāya,<br/>tevijjā maccuhāyinī.</p>
+<p class="pali">Sāyaṁ bhujissā anaṇā,<br/>bhikkhunī bhāvitindriyā;<br/>Sabbayogavisaṁyuttā,<br/>katakiccā anāsavā”.</p>
+<p class="pali">Taṁ sakko devasaṅghena,<br/>upasaṅkamma iddhiyā;<br/>Namassati bhūtapati,<br/>subhaṁ kammāradhītaranti.</p>
+<p class="pali">… Subhā kammāradhītā therī ….</p>
+<p class="pali">Vīsatinipāto niṭṭhito.</p>
+<p class="viet">Tôi đã được nghe Giáo Pháp trước đây lúc còn trẻ tuổi, có y phục tinh khiết. Tôi đây, không bị xao lãng, đã có sự lãnh hội về các Sự Thật.</p>
+<p class="viet">Nhờ vậy, tôi đã đạt đến sự không thích thú lớn lao về tất cả các loại dục. Sau khi nhìn thấy nỗi sợ hãi về bản ngã, tôi ao ước chỉ mỗi việc xuất ly.</p>
+<p class="viet">Tôi đã lìa bỏ đám đông thân quyến, các nô lệ và những người hầu, các làng mạc ruộng đất phì nhiêu, các vật đáng yêu đã được vui thích.</p>
+<p class="viet">Sau khi dứt bỏ của cải không phải là ít, tôi đã xuất gia. Với niềm tin như thế, tôi đã xuất ly ở trong Chánh Pháp khéo được công bố. Việc này là không thích đáng đối với tôi, bởi vì tôi ước nguyện trạng thái không sở hữu.</p>
+<p class="viet">Người nào đã quăng bỏ vàng bạc không nên tiếp nhận trở lại. Bạc hay vàng không đưa đến sự giác ngộ, không đưa đến sự thanh tịnh. Việc này là không thích hợp với Sa-môn, việc này không là tài sản thánh thiện.</p>
+<p class="viet">Việc này là lòng tham, là sự say đắm, sự mê muội, sự tăng trưởng nhơ bẩn, có sự nguy hiểm, có nhiều phiền toái, và ở đây không có sự vững chắc, bền lâu.</p>
+<p class="viet">Ở đây, loài người bị tham đắm, và bị xao lãng, có tâm ý bị ô nhiễm. Bị đối chọi lẫn nhau, những kẻ phàm phu gây nên sự xung đột.</p>
+<p class="viet">Sự giết chóc, giam cầm, tai họa, mất mát, sầu muộn, than vãn, nhiều sự bất hạnh được nhìn thấy đối với những người bị đắm chìm trong các dục.</p>
+<p class="viet">Các người là thân quyến, tại sao lại lôi kéo tôi đây vào trong các dục, như là những kẻ thù vậy? Các người phải biết rằng tôi đã được xuất gia, có sự nhìn thấy nỗi sợ hãi trong các dục.</p>
+<p class="viet">Các lậu hoặc không được cạn kiệt nhờ vào vàng khối hay vàng ròng. Các dục là những kẻ thù, những kẻ giết người, là đối nghịch, là những sự trói buộc vào các mũi tên (luyến ái, sân hận, si mê).</p>
+<p class="viet">Các người là thân quyến, tại sao lại lôi kéo tôi đây vào trong các dục, như là những kẻ thù vậy? Các người phải biết rằng tôi đã được xuất gia, đầu cạo, trùm lên y hai lớp.</p>
+<p class="viet">Đồ ăn do đã đứng (chờ đợi), sự khất thực, và y may bằng vải quăng bỏ, việc này quả là thích hợp với tôi, là (những) vật nâng đỡ cho người sống không nhà.</p>
+<p class="viet">Các dục, thuộc về cõi trời và thuộc về loài người, đã bị chối từ bởi các vị đại ẩn sĩ. Ở chốn an toàn, các vị ấy đã được hoàn toàn giải thoát, các vị ấy đã đạt đến sự an lạc không bị dao động.</p>
+<p class="viet">Tôi đây đã tiếp xúc với các dục, chỗ nương tựa ở nơi chúng không được tìm thấy. Các dục là những kẻ thù, những kẻ giết người, những sự khổ đau, tương tự như những đống lửa.</p>
+<p class="viet">(Các dục) ấy là sự trở ngại, là nỗi sợ hãi, có sự phá hoại, có gai nhọn. Sự ham muốn là vô cùng khập khiễng, là sự bôi bẩn, là nguyên nhân lớn tạo ra sự mê muội.</p>
+<p class="viet">Các dục là sự khuấy rối, có dáng vóc ghê rợn, tương tự cái đầu con rắn; những kẻ nào là ngu dốt, bị mù lòa, những kẻ phàm phu thì ưa thích.</p>
+<p class="viet">Bởi vì bị gắn bó với đám lầy của các dục, nhiều người ngu dốt ở thế gian không biết về việc chấm dứt sanh tử.</p>
+<p class="viet">Vì nguyên nhân các dục, nhiều người, quả nhiên bằng nhiều lối, thực hành con đường dẫn đến cảnh giới khổ đau, đem lại bệnh tật cho bản thân.</p>
+<p class="viet">Như vậy, các dục là sự sản sanh ra kẻ thù, là sự thiêu đốt, liên quan đến phiền não, là mồi nhử của thế gian cần được buộc trói lại, là sự trói buộc vào cái chết.</p>
+<p class="viet">Các dục là (nguyên nhân tạo ra) các sự điên cuồng, các sự tâng bốc, các sự kích động của tâm, là lưới bẫy đã được giăng ra bởi Ma Vương, đem lại phiền não cho các chúng sanh.</p>
+<p class="viet">Các dục có những điều bất lợi vô hạn, có nhiều khổ đau, là các chất độc mạnh, có ít khoái lạc, là những yếu tố gây nên khuấy rối, có sự tiêu diệt các thành phần trong sạch.</p>
+<p class="viet">Sau khi đã gây nên điều bất hạnh như thế ấy, có nguyên nhân là các dục, tôi sẽ không quay trở lại việc ấy nữa, luôn luôn thỏa thích Niết Bàn.</p>
+<p class="viet">Sau khi vượt qua sự khuấy rối của các dục, có sự mong mỏi trạng thái mát mẻ, không bị xao lãng, tôi sẽ an trú trong sự cạn kiệt các điều ràng buộc.</p>
+<p class="viet">Tôi sẽ đi theo Đạo Lộ không có sầu muộn, xa lìa luyến ái, an toàn, thánh thiện, có tám chi phần, thẳng tắp ấy, nhờ nó mà các bậc đại ẩn sĩ đã được vượt qua.</p>
+<p class="viet">‘Các vị hãy nhìn xem Subhā này, con gái người thợ rèn, đã đứng vững ở trong Giáo Pháp. Sau khi tiến đến sự không còn dục vọng, nàng tham thiền ở cội cây.</p>
+<p class="viet">Đã được xuất gia đến hôm nay là ngày thứ tám, có niềm tin, có sự chói sáng của Chánh Pháp, được hướng dẫn bởi vị ni Uppalavaṇṇā, nàng có ba Minh, có sự chiến thắng Thần Chết.</p>
+<p class="viet">Nàng đây là người (nô lệ đã được) tự do, không còn nợ nần, là vị tỳ khưu ni, có các giác quan đã được tu tập, đã tách rời mọi điều ràng buộc, có phận sự đã làm xong, không còn lậu hoặc.’</p>
+<p class="viet">Vị chúa tể của các sanh linh Sakka, cùng với hội chúng chư Thiên, bằng thần thông đã đi đến gặp và lễ bái Subhā, con gái người thợ rèn.”</p>
+<p class="viet">Trưởng lão ni Subhā, con gái người thợ rèn, đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Subhā, con gái người thợ rèn.</p>
+<p class="viet">Nhóm Hai Mươi được chấm dứt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig13.5/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig13.5</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

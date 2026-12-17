@@ -45,6 +45,17 @@ Biết vậy, Đức Phật hiện thân trước thầy. Vừa thấy Ngài, n�
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hỷ tại Phật giáo, khả dĩ đa hỷ, chí đáo tịch mịch, hành diệt vĩnh an.</em><br/>
 <strong>Nghĩa từ:</strong> 喜在佛教 <em>hỷ tại Phật giáo</em> = hoan hỷ nơi giáo pháp Phật · 多喜 <em>đa hỷ</em> = nhiều hân hoan · 至到 <em>chí đáo</em> = đi đến, đạt tới · 寂寞 <em>tịch mịch</em> = cảnh vắng lặng, tịch tịnh · 行滅 <em>hành diệt</em> = các hành lắng diệt · 永安 <em>vĩnh an</em> = an ổn lâu dài</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 381: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vakkalittheravatthu<br/>Pāmojjabahulo bhikkhu,<br/>pasanno buddhasāsane;<br/>Adhigacche padaṁ santaṁ,<br/>saṅkhārūpasamaṁ sukhaṁ.</p>
+<p class="viet">Tỳ-kheo nhiều hân hoan,<br/>Tịnh tín giáo pháp Phật,<br/>Chứng cảnh giới tịch tịnh,<br/>Các hạnh an tịnh lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp381/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ ghép hai thứ tưởng như khác nhau: niềm hân hoan (<span class="pali">pāmojja</span>) và cảnh giới tịch tịnh (<span class="pali">padaṁ santaṁ</span>). Niềm vui ở đây không phải sự phấn khích, mà là niềm vui có gốc ở lòng tin trong sáng vào giáo pháp (<span class="pali">pasanno buddhasāsane</span>).

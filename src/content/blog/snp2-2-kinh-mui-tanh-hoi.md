@@ -63,6 +63,68 @@ Kinh toàn bằng kệ (241-254). Người hỏi là một đạo sĩ khổ hạ
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#02" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.2 - Kinh Mùi Tanh Hôi: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">2. ĀMAGANDHASUTTAṂ</p>
+<p class="viet">2. KINH MÙI TANH HÔI</p>
+<p class="pali">241. Sāmākaciṅguḷaka cīnakāni ca<br/>pattapphalaṃ mūlapphalaṃ gavipphalaṃ,<br/>dhammena laddhaṃ satamasnamānā<br/>na kāmakāmā alikaṃ bhaṇanti.</p>
+<p class="viet">241. Các bậc đức hạnh, trong khi ăn các loại hạt kê, hạt cỏ, đậu núi, lá cây, rễ củ, trái cây đã nhận được đúng pháp, các vị không vì ham muốn ngũ dục mà nói điều dối trá.</p>
+<p class="pali">242. Yadasnamāno sukataṃ suniṭṭhitaṃ<br/>parehi dinnaṃ payataṃ paṇītaṃ,<br/>sālīnamannaṃ paribhuñjamāno<br/>so bhuñjatī kassapa āmagandhaṃ.</p>
+<p class="viet">242. Còn kẻ nào, trong khi ăn vật thực hảo hạng được khéo làm, được khéo sửa soạn, được bố thí, được dâng hiến bởi những người khác, trong khi thọ dụng cơm nấu bằng gạo sālī, thưa Ngài Kassapa, kẻ ấy thọ thực vật có mùi tanh hôi.</p>
+<p class="pali">243. Na āmagandho mama kappatīti<br/>icceva tvaṃ bhāsasi brahmabandhu,<br/>sālīnamannaṃ paribhuñjamāno<br/>sakuntamaṃsehi susaṃkhatehi,<br/>pucchāmi taṃ kassapa etamatthaṃ<br/>kathaṃpakāro tava āmagandho.</p>
+<p class="viet">243. Vật có mùi tanh hôi không được phép đối với Ta,<br/>Ngài nói y như thế, thưa đấng quyến thuộc của Phạm Thiên,<br/>trong khi Ngài thọ dụng cơm nấu bằng gạo sālī<br/>với các miếng thịt chim khéo được nấu nướng.<br/>Thưa Ngài Kassapa, tôi hỏi Ngài ý nghĩa này,<br/>đối với Ngài kiểu cách như thế nào là có mùi tanh hôi?</p>
+<p class="pali">244. Pāṇātipāto vadhachedabandhanaṃ<br/>theyyaṃ musāvādo nikatī vañcanāni,<br/>ajjhenakujjhaṃ paradārasevanā<br/>esāmagandho na hi maṃsabhojanaṃ.</p>
+<p class="viet">244. Việc giết hại mạng sống, hành hạ, chặt chém, trói giam, trộm cướp, nói dối, gian lận, các sự lường gạt, làm ra vẻ học thức, ve vãn vợ người khác, việc ấy là có mùi tanh hôi, chẳng phải thức ăn thịt.</p>
+<p class="pali">245. Ye idha kāmesu asaññatā janā<br/>rasesu giddhā asucīkamissitā,<br/>natthikadiṭṭhi visamā durannayā<br/>esāmagandho na hi maṃsabhojanaṃ.</p>
+<p class="viet">245. Ở đây, những kẻ nào không tự kiềm chế trong các dục,<br/>thèm khát ở các vị nếm, xen lẫn với sự (nuôi mạng) không trong sạch,<br/>theo tà kiến không có gì hiện hữu, sái quấy, khó chỉ bảo,<br/>việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt<br/>.</p>
+<p class="pali">246. Ye lūkhasā dāruṇā piṭṭhimaṃsikā,<br/>mittadduno nikkaruṇātimānino,<br/>adānasīlā na ca denti kassaci<br/>esāmagandho na hi maṃsabhojanaṃ.</p>
+<p class="viet">246. Những kẻ nào thô lỗ, bạo tàn, nói xấu sau lưng, hãm hại bạn bè, nhẫn tâm, ngã mạn thái quá, có bản tánh keo kiệt và không bố thí đến bất cứ ai, việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="pali">247. Kodho mado thambho paccuṭṭhāpanā ca<br/>māyā usūyā bhassasamussayo ca,<br/>mānātimāno ca asabbhi santhavo<br/>esāmagandho na hi maṃsayojanaṃ.</p>
+<p class="viet">247. Giận dữ, đam mê, bướng bỉnh, và đối địch, xảo trá, ganh ghét, và nói khoác lác, ngã mạn, kiêu căng, và thân thiết với những kẻ không tốt, việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="pali">248. Ye pāpasīlā iṇaghātasūcakā<br/>vohārakūṭā idha pāṭirūpikā,<br/>narādhamā ye dha karonti kibbisaṃ<br/>esāmagandho na hi maṃsabhojanaṃ.</p>
+<p class="viet">248. Những kẻ nào có hành vi ác độc, quỵt nợ, vu khống, gian lận trong giao dịch, những kẻ giả mạo trong giáo pháp, những kẻ đê tiện làm điều sái quấy ở thế gian này, việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="pali">249. Ye idha pāṇesu asaññatā janā<br/>paresamādāya vihesamuyyutā,<br/>dussīlaluddā pharusā anādarā<br/>esāmagandho na hi maṃsabhojanaṃ.</p>
+<p class="viet">249. Những kẻ nào ở đời này không tự kiềm chế đối với các sinh mạng, sau khi đoạt lấy vật sở hữu của những người khác còn ra sức hãm hại, có bản tánh tồi tệ, tàn bạo, thô lỗ, không có sự tôn trọng, việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="pali">250. Etesu giddhā viruddhātipātino<br/>niccuyyutā pecca tamaṃ vajanti ye,<br/>patanti sattā nirayaṃ avaṃsirā<br/>esāmagandho na hi maṃsabhojanaṃ.</p>
+<p class="viet">250. Những kẻ nào thèm khát ở những mạng sống này rồi chống đối, giết hại, thường xuyên ra sức (làm ác), sau khi chết đi về nơi tăm tối, là các chúng sanh rơi vào địa ngục, đầu đi xuống trước, việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="pali">251. Na macchamaṃsaṃ nānāsakattaṃ<br/>na naggiyaṃ na muṇḍiyaṃ jaṭājallaṃ,<br/>kharājināni nāggihuttassūpasevanā vā<br/>ye vāpi loke amarā bahū tapā,<br/>mant āhutī yaññamutūpavesanā<br/>sodhenti maccaṃ avitiṇṇakaṅkhaṃ.</p>
+<p class="viet">251. Không phải cá và thịt, không phải việc nhịn ăn, không phải việc lõa thể, không phải cái đầu cạo, tóc bện và cáu đất, các y da dê thô cứng, hoặc không phải việc thờ phượng cúng tế ngọn lửa, hoặc thậm chí vô số sự khổ hạnh cho việc bất tử ở thế gian, các chú thuật, các đồ hiến cúng, sự hy sinh, các việc hành xác rửa tội theo mùa tiết, mà (có thể) làm trong sạch con người còn chưa vượt qua sự nghi hoặc.</p>
+<p class="pali">252. Sotesu gutto viditindriyo care<br/>dhamme ṭhito ajjavamaddave rato,<br/>saṅgātigo sabbadukkhappahīno<br/>na lippatī diṭṭhasutesu dhīro.</p>
+<p class="viet">252. Vị đã bảo vệ ở các dòng chảy (giác quan), có (sáu) căn đã được nhận biết, nên sống vững vàng ở Giáo Pháp, thích thú ở sự ngay thẳng và mềm mỏng, đã vượt qua sự quyến luyến, đã dứt bỏ tất cả khổ đau, bậc sáng trí không bị lấm lem bởi các điều đã được thấy hoặc đã được nghe.</p>
+<p class="pali">253. Iccetamatthaṃ bhagavā punappunaṃ<br/>akkhāsi naṃ vedayi mantapāragū,<br/>citrāhi gāthāhi munī pakāsayī<br/>nirāmagandho asito durannayo.</p>
+<p class="viet">253. Đức Thế Tôn đã nói lập đi lập lại ý nghĩa này như thế, vị tinh thông chú thuật đã hiểu được điều ấy. Bậc Hiền Trí, không có mùi tanh hôi, không bị lệ thuộc, khó bị lôi kéo, đã giảng giải bằng các kệ ngôn đa dạng.</p>
+<p class="pali">254. Sutvāna buddhassa subhāsitaṃ padaṃ<br/>nirāmagandhaṃ sabbadukkhappanūdanaṃ,<br/>nīcamano vandi tathāgatassa<br/>tattheva pabbajjamarocayitthāti.</p>
+<p class="viet">254. Sau khi lắng nghe lời nói không có mùi tanh hôi, có sự xua đi tất cả sự khổ đau, đã khéo được nói lên của đức Phật, (vị đạo sĩ khổ hạnh) với tâm ý khiêm nhượng đã đảnh lễ đấng Như Lai, rồi ngay tại nơi ấy đã tuyên bố việc xuất gia.</p>
+<p class="pali">Āmagandhasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Mùi Tanh Hôi.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#02" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.2) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.2 Āmagandhasutta</p>
+<p class="pali">“Sāmākaciṅgūlakacīnakāni ca, Pattapphalaṁ mūlaphalaṁ gavipphalaṁ; Dhammena laddhaṁ satamasnamānā, Na kāmakāmā alikaṁ bhaṇanti.</p>
+<p class="pali">Yadasnamāno sukataṁ suniṭṭhitaṁ, Parehi dinnaṁ payataṁ paṇītaṁ; Sālīnamannaṁ paribhuñjamāno, So bhuñjasī kassapa āmagandhaṁ.</p>
+<p class="pali">Na āmagandho mama kappatīti, Icceva tvaṁ bhāsasi brahmabandhu; Sālīnamannaṁ paribhuñjamāno, Sakuntamaṁsehi susaṅkhatehi; Pucchāmi taṁ kassapa etamatthaṁ, Kathaṁpakāro tava āmagandho”.</p>
+<p class="pali">“Pāṇātipāto vadhachedabandhanaṁ, Theyyaṁ musāvādo nikativañcanāni ca; Ajjhenakuttaṁ paradārasevanā, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Ye idha kāmesu asaññatā janā, Rasesu giddhā asucibhāvamassitā; Natthikadiṭṭhī visamā durannayā, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Ye lūkhasā dāruṇā piṭṭhimaṁsikā, Mittadduno nikkaruṇātimānino; Adānasīlā na ca denti kassaci, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Kodho mado thambho paccupaṭṭhāpanā, Māyā usūyā bhassasamussayo ca; Mānātimāno ca asabbhi santhavo, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Ye pāpasīlā iṇaghātasūcakā, Vohārakūṭā idha pāṭirūpikā; Narādhamā yedha karonti kibbisaṁ, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Ye idha pāṇesu asaññatā janā, Paresamādāya vihesamuyyutā; Dussīlaluddā pharusā anādarā, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Etesu giddhā viruddhātipātino, Niccuyyutā pecca tamaṁ vajanti ye; Patanti sattā nirayaṁ avaṁsirā, Esāmagandho na hi maṁsabhojanaṁ.</p>
+<p class="pali">Na macchamaṁsānamanāsakattaṁ, Na naggiyaṁ na muṇḍiyaṁ jaṭājallaṁ; Kharājināni nāggihuttassupasevanā, Ye vāpi loke amarā bahū tapā; Mantāhutī yaññamutūpasevanā, Sodhenti maccaṁ avitiṇṇakaṅkhaṁ.</p>
+<p class="pali">Sotesu gutto viditindriyo care, Dhamme ṭhito ajjavamaddave rato; Saṅgātigo sabbadukkhappahīno, Na lippati diṭṭhasutesu dhīro”.</p>
+<p class="pali">Iccetamatthaṁ bhagavā punappunaṁ, Akkhāsi naṁ vedayi mantapāragū; Citrāhi gāthāhi munī pakāsayi, Nirāmagandho asito durannayo.</p>
+<p class="pali">Sutvāna buddhassa subhāsitaṁ padaṁ, Nirāmagandhaṁ sabbadukkhappanūdanaṁ; Nīcamano vandi tathāgatassa, Tattheva pabbajjamarocayitthāti. Āmagandhasuttaṁ dutiyaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.2/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.2</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Câu chất vấn (kệ 241-243).** Đạo sĩ nói các bậc đức hạnh ăn "hạt kê, hạt cỏ, đậu núi, lá cây, rễ củ, trái cây" thì không nói dối. Rồi ông hỏi: Ngài bảo "Vật có mùi tanh hôi không được phép đối với Ta", sao lại dùng cơm "với các miếng thịt chim khéo được nấu nướng"?

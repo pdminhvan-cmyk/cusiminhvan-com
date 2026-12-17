@@ -48,6 +48,17 @@ Và chính cái cảnh tượng tình cờ ấy lại thành bài học thầy �
 
 <p class="kinh-note">Bản Hán 法句經 ở đây diễn ý theo một hướng hơi khác câu Pāḷi: thay vì "lửa tuệ thiêu kiết sử", bản Hán nhấn ở chiều ngược lại — tỳ-kheo cẩn thận thì an, còn phóng dật thì "tranh nhỏ hóa lớn, ác tích tụ mà cháy vào lửa". Cùng dùng hình ảnh lửa và cặp <em>nhỏ–lớn</em>, cùng lấy vị tỳ-kheo và sự phóng dật làm trục, nên SuttaCentral xếp câu Hán này (Verse 181) đối ứng với Dhp 31.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 31: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabhikkhuvatthu<br/>Appamādarato bhikkhu,<br/>pamāde bhayadassi vā;<br/>Saṁyojanaṁ aṇuṁ thūlaṁ,<br/>ḍahaṁ aggīva gacchati.</p>
+<p class="viet">Vui thích không phóng dật,<br/>Tỷ kheo sợ phóng dật,<br/>Bước tới như lửa hừng,<br/>Thiêu kiết sử lớn nhỏ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp31/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ gói trọn trong hai thái độ đối nghịch. Một bên là <span class="pali">appamādarato</span> — **ưa thích, vui ở trong sự không phóng dật**; không phải gắng gượng giữ mình, mà thật sự thấy an vui trong nếp sống tỉnh thức. Bên kia là <span class="pali">pamāde bhayadassī</span> — **thấy sự nguy hiểm, đáng sợ ngay trong phóng dật**; nhìn một phút buông lung như nhìn miệng vực. Người có đủ hai con mắt ấy, Đức Phật nói, sẽ "tiến tới như lửa" (<span class="pali">ḍahaṁ aggīva gacchati</span>), thiêu sạch mọi <span class="pali">saṁyojana</span> — kiết sử, những sợi dây trói buộc vào vòng sinh tử — dù "nhỏ hay lớn" (<span class="pali">aṇuṁ thūlaṁ</span>).

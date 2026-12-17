@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Khổng Tử nói: ‘Xem việc họ làm, xét do đâu họ làm, rõ chỗ họ an tâm, người ta giấu vào đâu được’. Xưa Lã Vọng, Chu Công hỏi về việc thi chính, đều biết kết cục về sau của nước kia. Ngày Nhan Uyên xem xe bốn ngựa chạy, thấy cách đánh xe của Đông Dã Tất liền biết xe sẽ đổ. Tử Cống xem cuộc hội thề Chu Lỗ, biết rõ lý do nước họ sẽ mất. Trọng Ni nghe tiếng đàn của Sư Khoáng mà nhận ra khúc dạo của Văn Vương.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 34
+
+<div class="kinh"><div class="kinh-head">Điều 34 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。吾子訕神仙抑奇怪。不信有不死之道是也。何為獨信佛道當得度世乎。佛在異域。子足未履其地。目不見其所。徒觀其文而信其行。夫觀華者不能知實。視影者不能審形。殆其不誠乎。牟子曰。孔子曰。視其所以。觀其所由。察其所安。人焉廋哉。昔呂望周公問於施政。各知其後所以終。顏淵乘駟之日。見東野畢之馭。知其將敗。子貢觀邾魯之會。照其所以喪。仲尼聞師曠之絃。而識文王之操。季子聽樂。覽眾國之風。何必足履目見乎。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6b27-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 34 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Ông chê thần tiên, dập quái dị, không tin có đạo bất tử là đúng rồi. Cớ sao lại chỉ tin Phật đạo sẽ được độ thế? Phật ở cõi khác, chân ông chưa từng đạp đến đất đó, mắt không thấy nơi đó, chỉ xem văn tự của Ngài mà tin hành vi của Ngài. Kẻ xem hoa không thể biết quả, người nhìn bóng không thể xét hình, hẳn là không chân thực sao?”</p>
+<p class="viet">Mâu Tử đáp: “Khổng Tử nói: ‘Xem việc họ làm, xét do đâu họ làm, rõ chỗ họ an tâm, người ta giấu vào đâu được’. Xưa Lã Vọng, Chu Công hỏi về việc thi chính, đều biết kết cục về sau của nước kia. Ngày Nhan Uyên xem xe bốn ngựa chạy, thấy cách đánh xe của Đông Dã Tất liền biết xe sẽ đổ. Tử Cống xem cuộc hội thề Chu Lỗ, biết rõ lý do nước họ sẽ mất. Trọng Ni nghe tiếng đàn của Sư Khoáng mà nhận ra khúc dạo của Văn Vương. Quý Tử nghe nhạc mà xem được phong tục các nước. Cần gì phải chân đạp mắt thấy chứ?”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi sao ông chê thần tiên mà lại tin Phật nói về sống chết. Mâu Tử dẫn Khổng Tử "xem việc họ làm, xét điều họ theo": thuật thần tiên không có chứng nghiệm, còn lời Phật có thể kiểm chứng.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

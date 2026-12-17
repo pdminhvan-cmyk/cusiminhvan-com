@@ -47,6 +47,18 @@ Về sau, hai kệ ấy được Ngài nhắc lại cho Trưởng lão [Ānanda]
 
 <p class="kinh-note">Pāḷi xếp đây là hai kệ: 153 gồm bốn dòng, 154 gồm sáu dòng — chung một mạch cảm hứng nên trên site để liền thành một bài. Trong bản Hán 法句經, phẩm Già 老耗品 (14 câu, SC Verse 318-331) nói về vô thường của tấm thân, nhưng không có câu đối ứng trực tiếp với "kẻ làm nhà"; phần đối chiếu Hán vì vậy để "đang bổ sung" thay vì gán nhầm.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 153–154: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Udānavatthu<br/>Anekajātisaṁsāraṁ,<br/>sandhāvissaṁ anibbisaṁ;<br/>Gahakāraṁ gavesanto,<br/>dukkhā jāti punappunaṁ.</p>
+<p class="pali">Gahakāraka diṭṭhosi,<br/>puna gehaṁ na kāhasi;<br/>Sabbā te phāsukā bhaggā,<br/>gahakūṭaṁ visaṅkhataṁ;<br/>Visaṅkhāragataṁ cittaṁ,<br/>taṇhānaṁ khayamajjhagā.</p>
+<p class="viet">Lang thang bao kiếp sống<br/>Ta tìm nhưng chẳng gặp,<br/>Người xây dựng nhà này,<br/>Khổ thay, phải tái sanh.<br/><br/>Ôi! Người làm nhà kia<br/>Nay ta đã thấy ngươi!<br/>Ngươi không làm nhà nữa.<br/>Đòn tay ngươi bị gẫy,<br/>Kèo cột ngươi bị tan,<br/>Tâm ta đạt tịch diệt,<br/>Tham ái thảy tiêu vong.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp153/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Toàn bộ sức nặng của hai kệ nằm ở một ẩn dụ: thân sinh tử là một **căn nhà**, và có một "kẻ làm nhà" đã dựng nó lên hết lần này đến lần khác. Chú giải nói thẳng kẻ ấy là <span class="pali">taṇhā</span> — tham ái, khát ái. Chính lòng muốn-có, muốn-thành, muốn-còn mãi là thợ cả gom vật liệu lại mà xây nên một đời sống mới mỗi khi một đời sống cũ tàn.

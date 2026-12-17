@@ -47,6 +47,18 @@ Nói xong lời ấy, Đức Phật đọc hai câu kệ.
 
 <p class="kinh-note">Bản Hán 法句經 nén cặp kệ Pāḷi 131-132 (một phủ định, một khẳng định) lại và chỉ giữ <strong>mặt tích cực</strong> — ứng với kệ 132: <em>"Hay thường làm yên cho các loài, không giáng khổ đau xuống chúng, thì đời này chẳng gặp tai hại, đời sau mãi được yên ổn."</em> Bản Hán còn thêm một ý mà câu Pāḷi không nêu: không hại thì <em>ngay đời này</em> (現世) cũng không chuốc tai hại.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 131–132: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sambahulakumārakavatthu<br/>Sukhakāmāni bhūtāni,<br/>yo daṇḍena vihiṁsati;<br/>Attano sukhamesāno,<br/>pecca so na labhate sukhaṁ.</p>
+<p class="pali">Sukhakāmāni bhūtāni,<br/>yo daṇḍena na hiṁsati;<br/>Attano sukhamesāno,<br/>pecca so labhate sukhaṁ.</p>
+<p class="viet">Chúng sanh cầu an lạc,<br/>Ai dùng trượng hại người,<br/>Để tìm lạc cho mình,<br/>Đời sau không được lạc.<br/><br/>Chúng sanh cầu an lạc,<br/>Không dùng trượng hại người,<br/>Để tìm lạc cho mình,<br/>Đời sau hưởng được lạc.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp131/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ là một cặp song sinh: cùng một mệnh đề, chỉ khác ở một chữ phủ định, nên phải đọc chung. Vế đầu của cả hai đều đặt ra một sự thật nền tảng — <span class="pali">sukhakāmāni bhūtāni</span>, "các loài chúng sanh đều mong hạnh phúc". Không riêng con người; con rắn trong truyện, mọi sinh vật biết đau biết sợ, thảy đều hướng về cái vui và tránh cái khổ. Đó là điểm chung khiến mình và muôn loài đứng trên cùng một mặt bằng.

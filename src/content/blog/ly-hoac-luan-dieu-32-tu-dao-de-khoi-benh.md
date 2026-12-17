@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Lão Tử nói: ‘Vật tráng thì già, gọi là không hợp đạo’. Không hợp đạo thì sớm hết, chỉ có người đắc đạo là không sinh. Không sinh thì không tráng, không tráng thì không già, không già thì không bệnh, không bệnh thì không mục nát. Thế nên Lão Tử lấy thân làm nỗi lo lớn vậy. Vũ Vương nằm bệnh, Chu Công cầu mệnh; Trọng Ni có bệnh, Tử Lộ xin cầu đảo.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 32
+
+<div class="kinh"><div class="kinh-head">Điều 32 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。為道之人云。能却疾不病。不御針藥而愈有之乎。何以佛家有病而進針藥耶。牟子曰。老子云。物壯則老。謂之不道。不道早已唯有得道者不生。不生亦不壯。不壯亦不老。不老亦不病。不病亦不朽是以老子以身為大患焉。武王居病周公乞命。仲尼病子路請禱。吾見聖人皆有病矣。未覩其無病也。神農甞草殆死者數十。黃帝稽首。受針於岐伯。此之三聖。豈當不如今之道士乎。察省斯言。亦足以廢矣。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6b05-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 32 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Người tu đạo nói có thể đẩy lùi tật bệnh không đau, không dùng châm thuốc mà khỏi. Có chuyện đó không? Sao nhà Phật có bệnh lại dùng châm thuốc?”</p>
+<p class="viet">Mâu Tử đáp: “Lão Tử nói: ‘Vật tráng thì già, gọi là không hợp đạo’. Không hợp đạo thì sớm hết, chỉ có người đắc đạo là không sinh. Không sinh thì không tráng, không tráng thì không già, không già thì không bệnh, không bệnh thì không mục nát. Thế nên Lão Tử lấy thân làm nỗi lo lớn vậy. Vũ Vương nằm bệnh, Chu Công cầu mệnh; Trọng Ni có bệnh, Tử Lộ xin cầu đảo. Tôi thấy thánh nhân đều có bệnh cả, chưa thấy ai không bệnh vậy. Thần Nông nếm cỏ suýt chết mấy mươi lần; Hoàng Đế cúi đầu nhận châm nơi Kỳ Bá. Ba vị thánh nhân này há lại không bằng các đạo sĩ ngày nay sao? Xét kỹ lời này cũng đủ để bỏ thuyết đó rồi.”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người tu đạo thuật nói có thể khỏi bệnh không cần thuốc. Mâu Tử dẫn Lão Tử "vật mạnh thì già" và nói thân người có sinh ắt có bệnh; ngay Khổng Tử cũng có lúc bệnh, nên tin thuật ấy là lầm.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

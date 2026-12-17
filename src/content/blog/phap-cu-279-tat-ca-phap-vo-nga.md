@@ -45,6 +45,17 @@ Rồi Ngài nói bài kệ này.
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chúng hành phi thân, thị vi tuệ kiến, bãi yếm thế khổ, tùng thị đạo trừ.</em><br/>
 <strong>Nghĩa từ:</strong> 眾行 <em>chúng hành</em> = các hành · 非身 <em>phi thân</em> = không phải tự thân, không phải ngã · 慧見 <em>tuệ kiến</em> = cái thấy bằng tuệ · 罷厭 <em>bãi yếm</em> = nhàm chán, buông bỏ · 道除 <em>đạo trừ</em> = nhờ đạo mà trừ</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 279: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Anattalakkhaṇavatthu<br/>“Sabbe dhammā anattā”ti,<br/>yadā paññāya passati;<br/>Atha nibbindati dukkhe,<br/>esa maggo visuddhiyā.</p>
+<p class="viet">Tất cả pháp vô ngã,<br/>Với Tuệ, quán thấy vậy,<br/>Đau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp279/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ 279 khép lại bộ ba. Nhưng có một chữ thay đổi đáng để ý: hai kệ trước nói <span class="pali">sabbe saṅkhārā</span> - tất cả các hành; kệ này nói <span class="pali">sabbe dhammā anattā</span> - tất cả các pháp đều vô ngã. Bản Việt giữ đúng sự phân biệt ấy: "Tất cả hành" ở 277-278, "Tất cả pháp" ở 279.

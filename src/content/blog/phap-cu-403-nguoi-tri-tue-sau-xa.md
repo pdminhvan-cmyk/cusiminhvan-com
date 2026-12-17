@@ -43,6 +43,17 @@ Một hôm, vào lúc đầu hôm, trời [Đế Thích](/tra-cuu/sakka/) dẫn 
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giải vi diệu tuệ, biện đạo bất đạo, thể hành thượng nghĩa, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 解 <em>giải</em> = thấu hiểu · 微妙慧 <em>vi diệu tuệ</em> = trí tuệ vi diệu · 辯 <em>biện</em> = phân biệt · 道不道 <em>đạo bất đạo</em> = đạo và phi đạo · 體行 <em>thể hành</em> = tự thân thực hành · 上義 <em>thượng nghĩa</em> = mục đích tối thượng · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 403: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Khemābhikkhunīvatthu<br/>Gambhīrapaññaṁ medhāviṁ,<br/>maggāmaggassa kovidaṁ;<br/>Uttamatthamanuppattaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Người trí tuệ sâu xa,<br/>Khéo biết đạo, phi đạo<br/>Chứng đạt đích vô thượng,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp403/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu chuyện ngắn đến mức gần như không có “sự kiện”: một vị Tỳ-kheo-ni đến, đảnh lễ, rồi lui ra vì thấy pháp hội đang có khách. Chính sự biết lúc nên đến, lúc nên lui ấy đã là một biểu hiện nhỏ của trí tuệ.

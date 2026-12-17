@@ -50,6 +50,18 @@ Lòng kiêu hãnh của dòng dõi chiến sĩ trong Tissa trỗi dậy. Ông g�
 
 <p class="kinh-note">Pháp Cú 3 và 4 là một "cặp" đúng nghĩa của phẩm Song Yếu: ba dòng đầu giống hệt nhau, chỉ khác một chữ ở dòng thứ ba — <span class="pali">upanayhanti</span> (ôm giữ, nuôi oán) đổi thành <span class="pali">na-upanayhanti</span> (không ôm giữ) — đủ lật ngược kết cục từ "hận không nguôi" sang "hận tự lặng". Bản Hán 法句經 không tách riêng từng kệ mà cô đọng cả cụm oán thù (Dhp 3–4–5) vào một câu: <em>"Ôm giận kẻ oán mình thì chưa từng hết oán; không ôm giận thì oán tự tiêu — đó mới là đạo đáng nương theo."</em> Ý vẫn trùng với câu Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 3–4: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Tissattheravatthu<br/>Akkocchi maṁ avadhi maṁ,<br/>ajini maṁ ahāsi me;<br/>Ye ca taṁ upanayhanti,<br/>veraṁ tesaṁ na sammati.</p>
+<p class="pali">Akkocchi maṁ avadhi maṁ,<br/>ajini maṁ ahāsi me;<br/>Ye ca taṁ nupanayhanti,<br/>veraṁ tesūpasammati.</p>
+<p class="viet">Nó mắng tôi, đánh tôi,<br/>Nó thắng tôi, cướp tôi,<br/>Ai ôm hiềm hận ấy,<br/>Hận thù không thể nguôi.<br/><br/>Nó mắng tôi, đánh tôi,<br/>Nó thắng tôi, cướp tôi,<br/>Không ôm hiềm hận ấy,<br/>Hận thù được tự nguôi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp3/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hai câu kệ bắt đầu bằng đúng một lời than quen thuộc của con người bị tổn thương: <span class="pali">akkocchi maṁ, avadhi maṁ</span> — "nó mắng tôi, nó đánh tôi", "nó thắng tôi, nó cướp của tôi". Điều đáng chú ý là Đức Phật không bảo những chuyện ấy không xảy ra. Người ta **có thể** đã bị mắng, bị đánh, bị lấy mất thật. Cái mà bài kệ soi vào không phải sự việc, mà là **động tác của tâm sau sự việc**: động từ <span class="pali">upanayhati</span> — ôm lấy, cột vào, nhẩm đi nhẩm lại mối hận ấy trong lòng.
@@ -64,7 +76,7 @@ Câu chuyện Tissa là phép thử sống động. Ông bị khiển trách —
 
 - **Bổn Sanh:** SuttaCentral ghi hai bài kệ "nó đã sỉ vả tôi, nó đã đánh đập tôi" của Ja 371 (Bổn sanh Vua Dīghiti Xứ Kosala) song song với hai câu này: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
 
-- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1253-1254 bản Việt Indacanda ("Nó đã sỉ vả tôi, nó đã đánh đập tôi..."), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1253-1254 bản Việt Tỳ khưu Indacanda ("Nó đã sỉ vả tôi, nó đã đánh đập tôi..."), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, câu <span class="han">慍於怨者，未甞無怨；不慍自除，是道可宗</span> (T 0562a20, SuttaCentral xếp là Verse 151). Bản Hán rút gọn, dùng một câu để gói cả cụm Dhp 3–4–5 về oán thù, nên một câu Hán đối ứng với nhiều kệ Pāḷi.
 - **English:** *Dhammapada* 3–4, bản dịch Bhikkhu Sujato: *"'They abused me, they hit me! They beat me, they robbed me!' For those who bear such a grudge, hatred is never laid to rest"* (Dhp 3); *"…For those who bear no such grudge, hatred is laid to rest"* (Dhp 4).

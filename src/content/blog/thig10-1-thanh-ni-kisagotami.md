@@ -1,5 +1,14 @@
 ---
-title: "Thig 10.1 - Kệ Thánh Ni Kisāgotamī (Trưởng Lão Ni Kệ)"
+title:
+## Dẫn giải các kệ bổ sung
+
+<!-- bu-pali-dangiai -->
+**Kệ 4: khổ của thân phận người nữ.** Kệ mở đầu bằng lời đã được "đấng Điều Ngự Trượng Phu nói đến": bản thể người nữ là khổ, chung chồng cũng là khổ. Đây là phần trải nghiệm riêng mà Thánh ni dùng làm nền cho câu chuyện của mình.
+
+**Kệ 5–6: sinh nở và mất mát.** Kệ 5 kể nỗi khổ của người nữ mang thai nghịch tử. Kệ 6 kể chính Thánh ni: gần lúc sanh, trên đường về nhà mẹ, thấy chồng chết và phải sanh con ngay trên đường.
+
+**Kệ 8: nước mắt vô ngần.** Lời này gọi bà là "người đàn bà khốn khổ có gia tộc đã bị tiêu tán": khổ đau bà đã gánh chịu là vô ngần, nước mắt đã đổ ra qua nhiều đời. Kệ này nối nỗi đau một đời với vòng luân hồi dài.
+ "Thig 10.1 - Kệ Thánh Ni Kisāgotamī (Trưởng Lão Ni Kệ)"
 seoTitle: "Thig 10.1 - Thánh ni Kisāgotamī: bạn lành, Bất Tử"
 description: "Thig 10.1, Nhóm Mười Một: Thánh ni Kisāgotamī ca ngợi bạn lành, nói về khổ đau của người nữ, và tuyên bố đã chứng đắc sự Bất Tử, đặt xuống gánh nặng."
 pubDate: 2026-12-02T13:30:00-06:00
@@ -79,6 +88,42 @@ Dưới đây trích kệ 1, 2, 3, 7, 9, 10 và 11; toàn văn xem ở link ngu�
 <p class="viet">Tôi có mũi tên đã được nhổ lên, có gánh nặng đã được đặt xuống, có việc cần làm đã được làm xong. Trưởng lão ni Kisāgotamī, với tâm đã được giải thoát, đã nói lên điều này.”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig10.1/pli/ms" target="_blank" rel="noopener">bản gốc</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig10.1/vi/indacanda" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Thig 10.1 - Kệ Thánh Ni Kisāgotamī: Pāḷi (Mahāsaṅgīti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">“Kalyāṇamittatā muninā,<br/>lokaṁ ādissa vaṇṇitā;<br/>Kalyāṇamitte bhajamāno,<br/>api bālo paṇḍito assa.</p>
+<p class="pali">Bhajitabbā sappurisā,<br/>Paññā tathā vaḍḍhati bhajantānaṁ;<br/>Bhajamāno sappurise,<br/>Sabbehipi dukkhehi pamucceyya.</p>
+<p class="pali">Dukkhañca vijāneyya,<br/>Dukkhassa ca samudayaṁ nirodhaṁ;<br/>Aṭṭhaṅgikañca maggaṁ,<br/>Cattāripi ariyasaccāni”.</p>
+<p class="pali">“Dukkho itthibhāvo,<br/>Akkhāto purisadammasārathinā;<br/>Sapattikampi hi dukkhaṁ,<br/>Appekaccā sakiṁ vijātāyo.</p>
+<p class="pali">Galake api kantanti,<br/>Sukhumāliniyo visāni khādanti;<br/>Janamārakamajjhagatā,<br/>Ubhopi byasanāni anubhonti”.</p>
+<p class="pali">“Upavijaññā gacchantī,<br/>addasāhaṁ patiṁ mataṁ;<br/>Panthamhi vijāyitvāna,<br/>appattāva sakaṁ gharaṁ.</p>
+<p class="pali">Dve puttā kālakatā,<br/>Patī ca panthe mato kapaṇikāya;<br/>Mātā pitā ca bhātā,<br/>Ḍayhanti ca ekacitakāyaṁ”.</p>
+<p class="pali">“Khīṇakulīne kapaṇe,<br/>Anubhūtaṁ te dukhaṁ aparimāṇaṁ;<br/>Assū ca te pavattaṁ,<br/>Bahūni ca jātisahassāni.</p>
+<p class="pali">Vasitā susānamajjhe,<br/>Athopi khāditāni puttamaṁsāni;<br/>Hatakulikā sabbagarahitā,<br/>Matapatikā amatamadhigacchiṁ.</p>
+<p class="pali">Bhāvito me maggo,<br/>Ariyo aṭṭhaṅgiko amatagāmī;<br/>Nibbānaṁ sacchikataṁ,<br/>Dhammādāsaṁ avekkhiṁhaṁ.</p>
+<p class="pali">Ahamamhi kantasallā,<br/>Ohitabhārā katañhi karaṇīyaṁ;<br/>Kisā gotamī therī,<br/>Vimuttacittā imaṁ bhaṇī”ti.</p>
+<p class="pali">… Kisā gotamī therī ….</p>
+<p class="pali">Ekādasakanipāto niṭṭhito.</p>
+<p class="viet">Tư cách bạn lành đã được bậc Hiền Trí khen ngợi khi đề cập đến thế gian. Trong khi thân cận với các bạn lành, ngay cả kẻ ngu dốt cũng có thể trở thành người sáng trí.</p>
+<p class="viet">Những người tốt nên được thân cận, như thế trí tuệ tăng trưởng cho những người thân cận. Người thân cận những người tốt có thể thoát khỏi tất cả những nỗi khổ đau.</p>
+<p class="viet">(Người thân cận những người tốt) có thể nhận thức được Khổ, sự sanh lên của Khổ, sự Tịch Diệt, và Đạo Lộ tám chi phần, luôn cả bốn Chân Lý cao thượng.</p>
+<p class="viet">Bản thể người nữ là khổ, (là điều) đã được đấng Điều Ngự Trượng Phu nói đến. Tình trạng có chung chồng cũng là khổ, một số người nữ sanh đẻ lần đầu (cũng là khổ).</p>
+<p class="viet">Những người nữ mang bào thai nghịch tử (nằm sai vị trí) thậm chí còn cắt ở cổ họng, những người có thân hình mảnh mai ăn vào các chất độc, cả hai (mẹ và con) đều gánh chịu các sự bất hạnh.</p>
+<p class="viet">Khi đã gần đến lúc sanh nở, trong khi đang đi (về nhà mẹ), tôi đã nhìn thấy người chồng bị chết. Tôi đã sanh đẻ ở trên đường, khi tôi còn chưa đạt đến căn nhà của mình.</p>
+<p class="viet">(Paṭācārā) người đàn bà khốn khổ có hai con trai đã qua đời, và người chồng đã chết trên đường đi, mẹ, cha, và em trai được thiêu đốt chung một giàn hỏa táng.</p>
+<p class="viet">Này người đàn bà khốn khổ có gia tộc đã bị tiêu tán, khổ đau của nàng đã gánh chịu là vô ngần, và nước mắt của nàng đã được tuôn trào trong nhiều ngàn kiếp sống.</p>
+<p class="viet">Tôi cũng đã nhìn thấy khi ấy, ở giữa bãi tha ma, những mẩu thịt của con trai bị ngấu nghiến (bởi loài thú). Là người nữ có gia tộc đã bị giết chết, bị mọi người quở trách, là góa phụ, tôi đã chứng đắc sự Bất Tử.</p>
+<p class="viet">Thánh Đạo tám chi phần đưa đến sự Bất Tử đã được tôi tu tập, Niết Bàn đã được tôi chứng ngộ; tôi đã nhìn thấy tấm gương Giáo Pháp.</p>
+<p class="viet">Tôi có mũi tên đã được nhổ lên, có gánh nặng đã được đặt xuống, có việc cần làm đã được làm xong. Trưởng lão ni Kisāgotamī, với tâm đã được giải thoát, đã nói lên điều này.”</p>
+<p class="viet">Trưởng lão ni Kisāgotamī đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Kisāgotamī.</p>
+<p class="viet">Nhóm Mười Một được chấm dứt.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti và bản Việt: <a href="https://suttacentral.net/thig10.1/vi/indacanda" target="_blank" rel="noopener">SuttaCentral thig10.1</a></span>
+</div></div>
+</details>
 
 ## Đọc từng đoạn
 

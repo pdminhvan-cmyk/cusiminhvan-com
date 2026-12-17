@@ -59,6 +59,50 @@ Kinh gồm kệ 1036-1043 theo TTPV (số SuttaCentral 1032-1039). Bản TTPV gh
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#01" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.2/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.2 - Kinh Ajita: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">1. AJITASUTTAṂ</p>
+<p class="viet">1. KINH AJITA</p>
+<p class="pali">1036. Kenassu nivuto loko (iccāyasmā ajito) kenassu nappakāsati,<br/>kissābhilepanaṃ brūsi kiṃsu tassa mahabbhayaṃ.</p>
+<p class="viet">1036. (Tôn giả Ajita hỏi:) Thế gian bị phủ kín bởi cái gì? Không chói sáng bởi điều gì? Ngài hãy nói cái gì là sự vấy nhiễm? Sự nguy hiểm lớn lao của nó là gì?</p>
+<p class="pali">1037. Avijjāya nivuto loko (ajitāti bhagavā)<br/>vevicchā pamādā nappakāsati,<br/>jappābhilepanaṃ brūmi dukkhamassa mahabbhayaṃ.</p>
+<p class="viet">1037. (Đức Thế Tôn nói: Này Ajita,) thế gian bị phủ kín bởi vô minh, không chói sáng bởi keo kiệt, bởi xao lãng. Ta nói tham muốn là sự uế nhiễm, khổ là sự nguy hiểm lớn lao của nó (thế gian).</p>
+<p class="pali">1038. Savanti sabbadhī sotā (iccāyasmā ajito)<br/>sotānaṃ kiṃ nivāraṇaṃ,<br/>sotānaṃ saṃvaraṃ brūhi kena sotā pithīyare.</p>
+<p class="viet">1038. (Tôn giả Ajita hỏi:) Các dòng chảy trôi đi khắp mọi nơi. Cái gì là sự ngăn cản các dòng chảy? Ngài hãy nói về sự chế ngự các dòng chảy. Các dòng chảy được chặn đứng bởi cái gì?</p>
+<p class="pali">1039. Yāni sotāni lokasmiṃ (ajitāti bhagavā)<br/>sati tesaṃ nivāraṇaṃ,<br/>sotānaṃ saṃvaraṃ brūmi paññāyete pithīyare.</p>
+<p class="viet">1039. (Đức Thế Tôn nói: Này Ajita,) những dòng chảy nào hiện diện ở thế gian, niệm là sự ngăn cản chúng. Ta nói về sự chế ngự các dòng chảy. Chúng được chặn đứng bởi tuệ.</p>
+<p class="pali">1040. Paññā ceva satī ceva (iccāyasmā ajito)<br/>nāmarūpañca mārisa,<br/>etaṃ me puṭṭho pabrūhi katthetaṃ uparujjhati.</p>
+<p class="viet">1040. (Tôn giả Ajita hỏi:) Thưa ngài, tuệ và luôn cả niệm, danh và sắc; được tôi hỏi điều này, xin ngài hãy nói lên, ở đâu điều này được diệt tận?</p>
+<p class="pali">1041. Yametaṃ pañhaṃ apucchi ajita taṃ vadāmi te,<br/>yattha nāmañca rūpañca asesaṃ uparujjhati,<br/>viññāṇassa nirodhena etthetaṃ uparujjhati.</p>
+<p class="viet">1041. Này Ajita, câu hỏi nào ông đã hỏi, Ta (sẽ) trả lời câu hỏi ấy cho ông: Nơi nào danh và sắc được diệt tận không dư sót. Do sự diệt tận của thức, ở đây, điều này (danh và sắc) được diệt tận.</p>
+<p class="pali">1042. Ye ca saṅkhātadhammā se ye ca sekhā puthū idha,<br/>tesaṃ me nipako iriyaṃ puṭṭho pabrūhi mārisa.</p>
+<p class="viet">1042. Những vị nào đã hiểu rõ Giáo Pháp (các bậc A-la- hán) và những vị nào là các bậc Hữu Học đông đảo ở nơi này, tôi hỏi bậc chín chắn về oai nghi của những vị ấy, thưa ngài, xin ngài hãy nói lên.</p>
+<p class="pali">1043. Kāmesu nābhigijjheyya manasā nāvilo siyā,<br/>kusalo sabbadhammānaṃ sato bhikkhu paribbaje ti.</p>
+<p class="viet">1043. Vị tỳ khưu không nên khát khao ở các dục, không nên bị vẩn đục ở tâm, thiện xảo đối với tất cả các pháp, có niệm, nên ra đi du phương.</p>
+<p class="pali">Ajitasuttaṃ paṭhamaṃ.</p>
+<p class="viet">Kinh Ajita là thứ nhất.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-01.htm#01" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.2) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.2 Ajitamāṇavapucchā</p>
+<p class="pali">“Kenassu nivuto loko, (iccāyasmā ajito) Kenassu nappakāsati; Kissābhilepanaṁ brūsi, Kiṁsu tassa mahabbhayaṁ”.</p>
+<p class="pali">“Avijjāya nivuto loko, (ajitāti bhagavā) Vevicchā pamādā nappakāsati; Jappābhilepanaṁ brūmi, Dukkhamassa mahabbhayaṁ”.</p>
+<p class="pali">“Savanti sabbadhi sotā, (iccāyasmā ajito) Sotānaṁ kiṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūhi, Kena sotā pidhiyyare”.</p>
+<p class="pali">“Yāni sotāni lokasmiṁ, (ajitāti bhagavā) Sati tesaṁ nivāraṇaṁ; Sotānaṁ saṁvaraṁ brūmi, Paññāyete pidhiyyare”.</p>
+<p class="pali">“Paññā ceva sati yañca, (iccāyasmā ajito) Nāmarūpañca mārisa; Etaṁ me puṭṭho pabrūhi, Katthetaṁ uparujjhati”.</p>
+<p class="pali">“Yametaṁ pañhaṁ apucchi, ajita taṁ vadāmi te; Yattha nāmañca rūpañca, asesaṁ uparujjhati; Viññāṇassa nirodhena, etthetaṁ uparujjhati”.</p>
+<p class="pali">“Ye ca saṅkhātadhammāse, ye ca sekhā puthū idha; Tesaṁ me nipako iriyaṁ, puṭṭho pabrūhi mārisa”.</p>
+<p class="pali">“Kāmesu nābhigijjheyya, Manasānāvilo siyā; Kusalo sabbadhammānaṁ, Sato bhikkhu paribbaje”ti. Ajitamāṇavapucchā paṭhamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.2/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.2</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Thế gian bị phủ kín (1036-1037).** "Ta nói tham muốn là sự uế nhiễm, khổ là sự nguy hiểm lớn lao của nó (thế gian)."

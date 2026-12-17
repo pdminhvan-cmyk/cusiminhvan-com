@@ -45,6 +45,17 @@ Hết mùa an cư, Ngài về gặp Đức Phật và kể lại. Các Tỳ-kheo
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Khí quyên gia cư, vô gia chi úy, thiểu cầu quả dục, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 棄捐 <em>khí quyên</em> = buông bỏ · 家居 <em>gia cư</em> = đời sống gia đình · 無家 <em>vô gia</em> = không nhà · 畏 <em>úy</em> = nỗi sợ, nỗi lo · 少求 <em>thiểu cầu</em> = ít mong cầu · 寡欲 <em>quả dục</em> = ít ham muốn · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 404: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Pabbhāravāsitissattheravatthu<br/>Asaṁsaṭṭhaṁ gahaṭṭhehi,<br/>anāgārehi cūbhayaṁ;<br/>Anokasārimappicchaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
+<p class="viet">Không liên hệ cả hai,<br/>Xuất gia và thế tục,<br/>Sống độc thân, ít dục,<br/>Ta gọi Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp404/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ dùng ba nét để vẽ chân dung: không lẫn lộn (<span class="pali">asaṁsaṭṭhaṁ</span>) với người tại gia lẫn người xuất gia, không lui tới nhà này nhà kia (<span class="pali">anokasāriṁ</span>), và ít muốn (<span class="pali">appicchaṁ</span>).

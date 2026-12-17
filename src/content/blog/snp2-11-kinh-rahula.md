@@ -59,6 +59,53 @@ Kinh gồm tám kệ (337-344) và một câu văn xuôi kết. Người đượ
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.11/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 2.11 - Kinh Rāhula: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">11. RĀHULASUTTAṂ</p>
+<p class="viet">11. KINH RĀHULA</p>
+<p class="pali">337. Kacci abhiṇhasaṃvāsā nāvajānāsi paṇḍitaṃ,<br/>ukkādhāro manussānaṃ kacci apacito tayā.</p>
+<p class="viet">337. Con có coi thường bậc sáng suốt do việc cộng trú thường xuyên hay không? Bậc nắm giữ ngọn đuốc của loài người có được con tôn kính hay không?</p>
+<p class="pali">338. Nāhaṃ abhiṇhasaṃvāsā avajānāmi paṇḍitaṃ,<br/>ukkādhāro manussānaṃ niccaṃ apacito mayā.</p>
+<p class="viet">338. Con không coi thường bậc sáng suốt do việc cộng trú thường xuyên. Bậc nắm giữ ngọn đuốc của loài người luôn luôn được con tôn kính.</p>
+<p class="pali">339. Pañca kāmaguṇe hitvā piyarūpe manorame,<br/>saddhāya gharā nikkhamma dukkhassantakaro bhava.</p>
+<p class="viet">339. Sau khi từ bỏ năm loại dục có hình thức đáng yêu, làm thích ý, sau khi rời căn nhà ra đi vì niềm tin, con hãy thực hiện việc chấm dứt khổ đau.</p>
+<p class="pali">340. Mitte bhajassu kalyāṇe pantañca sayanāsanaṃ,<br/>vivittaṃ appanigghosaṃ mattaññū hohi bhojane.</p>
+<p class="viet">340. Con hãy thân cận những người bạn tốt lành và chỗ nằm ngồi thanh vắng, cô quạnh, ít tiếng động. Con hãy biết chừng mực về vật thực.</p>
+<p class="pali">341. Cīvare piṇḍapāte ca paccaye sayanāsane,<br/>etesu taṇhaṃ mā kāsi mā lokaṃ punarāgami.</p>
+<p class="viet">341. Con chớ tạo ra sự tham ái ở những vật này: ở y phục, ở đồ ăn khất thực, ở thuốc men chữa bệnh, ở chỗ nằm ngồi. Con chớ đi đến thế gian lần nữa.</p>
+<p class="pali">342. Saṃvuto pātimokkhasmiṃ indriyesu ca pañcasu,<br/>sati kāyagatātyatthu nibbidā bahulo bhava.</p>
+<p class="viet">342. Con hãy thu thúc theo giới bổn Pātimokkha và ở năm giác quan. Con hãy có niệm đặt ở thân. Con hãy có nhiều nhàm chán (về thế gian).</p>
+<p class="pali">343. Nimittaṃ parivajjehi subhaṃ rāgūpasaṃhitaṃ,<br/>asubhāya cittaṃ bhāvehi ekaggaṃ susamāhitaṃ.</p>
+<p class="viet">343. Con hãy xa lánh hiện tướng xinh đẹp, được gắn liền với luyến ái. Con hãy tu tập tâm về đề mục tử thi, có sự chuyên nhất, khéo định tĩnh.</p>
+<p class="pali">344. Animittañca bhāvehi mānānusayamujjaha,<br/>tato mānābhisamayā upasanto carissasīti.</p>
+<p class="viet">344. Và con hãy tu tập về vô tướng. Con hãy nhổ bỏ sự tiềm ẩn của ngã mạn. Từ đó, nhờ vào sự lĩnh hội về ngã mạn, con sẽ sống được an tịnh.</p>
+<p class="pali">Itthaṃ sudaṃ bhagavā āyasmantaṃ rāhulaṃ imāhi gāthāhi abhiṇhaṃ ovadatīti.</p>
+<p class="viet">Như thế, đức Thế Tôn thường xuyên giáo huấn đại đức Rāhula bằng những lời kệ này.</p>
+<p class="pali">Rāhulasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Rāhula.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp2.11) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 2.11 Rāhulasutta</p>
+<p class="pali">“Kacci abhiṇhasaṁvāsā, nāvajānāsi paṇḍitaṁ; Ukkādhāro manussānaṁ, kacci apacito tayā”.</p>
+<p class="pali">“Nāhaṁ abhiṇhasaṁvāsā, avajānāmi paṇḍitaṁ; Ukkādhāro manussānaṁ, niccaṁ apacito mayā”.</p>
+<p class="pali">“Pañca kāmaguṇe hitvā, piyarūpe manorame; Saddhāya gharā nikkhamma, dukkhassantakaro bhava.</p>
+<p class="pali">Mitte bhajassu kalyāṇe, pantañca sayanāsanaṁ; Vivittaṁ appanigghosaṁ, mattaññū hohi bhojane.</p>
+<p class="pali">Cīvare piṇḍapāte ca, paccaye sayanāsane; Etesu taṇhaṁ mākāsi, mā lokaṁ punarāgami.</p>
+<p class="pali">Saṁvuto pātimokkhasmiṁ, indriyesu ca pañcasu; Sati kāyagatā tyatthu, nibbidābahulo bhava.</p>
+<p class="pali">Nimittaṁ parivajjehi, subhaṁ rāgūpasañhitaṁ; Asubhāya cittaṁ bhāvehi, ekaggaṁ susamāhitaṁ.</p>
+<p class="pali">Animittañca bhāvehi, Mānānusayamujjaha; Tato mānābhisamayā, Upasanto carissatī”ti.</p>
+<p class="pali">Itthaṁ sudaṁ bhagavā āyasmantaṁ rāhulaṁ imāhi gāthāhi abhiṇhaṁ ovadatīti. Rāhulasuttaṁ ekādasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.11/pli/ms" target="_blank" rel="noopener">SuttaCentral snp2.11</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Hỏi và đáp (kệ 337-338).** Câu hỏi: "Bậc nắm giữ ngọn đuốc của loài người có được con tôn kính hay không?" Lời đáp: "Bậc nắm giữ ngọn đuốc của loài người luôn luôn được con tôn kính."

@@ -49,6 +49,17 @@ Khi các Tỳ-kheo bàn về cái chết của Sāmāvatī cùng năm trăm cung
 
 <p class="kinh-note">Bản Hán 法句經 mở đầu phẩm Phóng Dật bằng chữ <span class="han">戒</span> (giới) thay cho <span class="pali">appamāda</span> (không phóng dật): <em>"Giới là đường cam lộ (bất tử), phóng dật là đường chết; không tham thì không chết, mất đạo là tự chuốc diệt vong."</em> Khác chữ nhưng cùng một ý với câu Pāḷi: con đường <span class="pali">amata</span> (bất tử) đối lại con đường <span class="pali">maccu</span> (sự chết).</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 21: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Appamādo amatapadaṁ,<br/>pamādo maccuno padaṁ;<br/>Appamattā na mīyanti,<br/>ye pamattā yathā matā.</p>
+<p class="viet">Không phóng dật, đường sống,<br/>Phóng dật là đường chết.<br/>Không phóng dật, không chết,<br/>Phóng dật như chết rồi.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp21/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt hai con đường cạnh nhau bằng một cặp chữ. <span class="pali">Appamāda</span> — không phóng dật — là trạng thái luôn tỉnh thức, không để tâm buông trôi theo quán tính; và nó được gọi là <span class="pali">amatapada</span>, "đường bất tử", lối dẫn về <a href="/tra-cuu/niet-ban/">Niết-bàn</a>. Ngược lại là <span class="pali">pamāda</span> — phóng dật, lơi lỏng, mê mải — mà kệ gọi thẳng là <span class="pali">maccuno padaṁ</span>, "đường của thần chết".
@@ -66,7 +77,7 @@ Hai kệ kế tiếp nối mạch: Pháp Cú 22 nói người trí "biết rõ s
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 10 **Phóng Dật** <span class="han">放逸品</span>, câu <span class="han">戒為甘露道，放逸為死徑，不貪則不死，失道為自喪</span> (T 0562b22, SuttaCentral xếp là Verse 169 — câu mở đầu phẩm). Bản Hán dùng chữ "giới" (戒) cho vế đối lại phóng dật, nhấn vào nền giới hạnh của sự tỉnh giác.
 - **English:** *Dhammapada* 21, bản dịch Bhikkhu Sujato: *"Heedfulness is the state free of death; heedlessness is the state of death."*
 - **Phật Tự Thuyết:** [Ud 7.10 - Kinh Udena](/blog/ud7-10-kinh-udena/): kinh ghi việc nội cung vua Udena bị cháy, năm trăm nữ nhân đứng đầu là Sāmāvatī mạng chung; Đức Phật dạy các vị ấy đã chứng Dự lưu, Nhất lai, Bất lai (Pāli: https://suttacentral.net/ud7.10).
-- **Bổn Sanh:** SuttaCentral ghi kệ này tương đương kệ mở đầu Ja 520 (Bổn sanh Thần Cây Tinduka, kệ 3043 bản Việt Indacanda): [Bổn Sanh Ja 518-520, Nhóm Ba Mươi Kệ Ngôn (phần 3)](/blog/ja518-520-nhom-ba-muoi-ke-ngon/).
+- **Bổn Sanh:** SuttaCentral ghi kệ này tương đương kệ mở đầu Ja 520 (Bổn sanh Thần Cây Tinduka, kệ 3043 bản Việt Tỳ khưu Indacanda): [Bổn Sanh Ja 518-520, Nhóm Ba Mươi Kệ Ngôn (phần 3)](/blog/ja518-520-nhom-ba-muoi-ke-ngon/).
 
 ## Tra cứu trong bài
 

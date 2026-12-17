@@ -37,6 +37,17 @@ Các vị tỳ-kheo này thường khen ngợi lẫn nhau trước mặt cư sĩ
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 308: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Vaggumudātīriyabhikkhuvatthu<br/>Seyyo ayoguḷo bhutto,<br/>tatto aggisikhūpamo;<br/>Yañce bhuñjeyya dussīlo,<br/>raṭṭhapiṇḍamasaññato.</p>
+<p class="viet">Tốt hơn nuốt hòn sắt<br/>Cháy đỏ như than hồng,<br/>Hơn ác giới, buông lung<br/>Ăn đồ ăn quốc độ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp308/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ đặt hai thứ lên bàn cân: một hòn sắt nung đỏ như ngọn lửa (<span class="pali">ayoguḷo ... aggisikhūpamo</span>), và bát cơm của dân trong nước (<span class="pali">raṭṭhapiṇḍaṁ</span>) khi người ăn là kẻ ác giới, không tự chế (<span class="pali">dussīlo ... asaññato</span>). Đức Phật nói thẳng: nuốt sắt nóng còn tốt hơn.

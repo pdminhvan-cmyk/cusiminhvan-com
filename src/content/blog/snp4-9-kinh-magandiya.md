@@ -64,6 +64,65 @@ Kinh không có văn xuôi; gồm kệ 839-851 theo TTPV (số SuttaCentral 835-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#09" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.9/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.9 - Kinh Māgandiya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">9. MĀGANDIYASUTTAṂ</p>
+<p class="viet">9. KINH VỀ MĀGANDIYA</p>
+<p class="pali">839. Disvāna taṇhaṃ aratiṃ ragañca<br/>nāhosi chando api methunasmiṃ,<br/>kimevidaṃ muttakarīsapuṇṇaṃ<br/>pādāpi naṃ samphusituṃ na icche.</p>
+<p class="viet">839. Sau khi nhìn thấy tham ái, bất mãn, và luyến ái,<br/>ngay cả sự mong muốn về việc đôi lứa đã không có.<br/>Vật được chứa đầy nước tiểu và phân này là cái gì đây?<br/>Ta không muốn chạm đến nó dầu là bàn chân.</p>
+<p class="pali">840. Etādisaṃ ce ratanaṃ na icchasi<br/>nāriṃ narindehi bahūhi patthitaṃ,<br/>diṭṭhiggataṃ sīlavatānujīvitaṃ<br/>bhavūpapattiñca vadesi kīdisaṃ.</p>
+<p class="viet">840. Nếu Ngài không ước muốn báu vật như thế này, một người nữ được mong ước bởi nhiều vị vua chúa, vậy Ngài nói về quan điểm, về giới, về phận sự, về cuộc sống, và về sự sanh lên của hiện hữu thuộc loại như thế nào?</p>
+<p class="pali">841. Idaṃ vadāmīti na tassa hoti (māgandiyāti bhagavā)<br/>dhammesu niccheyya samuggahītaṃ,<br/>passañca diṭṭhīsu anuggahāya<br/>ajjhattasantiṃ pacinaṃ adassaṃ.</p>
+<p class="viet">841. (Đức Thế Tôn nói: Này Māgandiya,) sau khi đã suy xét trong số các pháp (tà kiến), đối với Ta đây không có điều gì đã được nắm bắt (nói rằng): Ta nói điều này. Và trong khi nhìn thấy mà không bám níu vào các tà kiến, trong khi tìm tòi, Ta đã nhìn thấy sự an tịnh ở nội phần.</p>
+<p class="pali">842. Vinacchayā yāni pakappitāni (iti māgandiyo)<br/>te ve muni brūsi anuggahāya,<br/>ajjhantasantīti yametamatthaṃ.<br/>kathaṃ nu dhīrehi paveditaṃ taṃ.</p>
+<p class="viet">842. (Māgandiya nói rằng:) Các phán đoán nào đã được xếp đặt, này bậc hiền trí, ngài nói về chính chúng mà không bám níu. Điều nào có ý nghĩa là sự an tịnh ở nội phần, điều ấy đã được tuyên bố thế nào bởi các bậc sáng trí?</p>
+<p class="pali">843. Na diṭṭhiyā na sutiyā na ñāṇena (māgandiyāti bhagavā)<br/>sīlabbatenāpi na suddhimāha,<br/>adiṭṭhiyā assutiyā añāṇā<br/>asīlatā abbatā nopi tena,<br/>ete ca nissajja anuggahāya<br/>santo anissāya bhavaṃ na jappe.</p>
+<p class="viet">843. (Đức Thế Tôn nói: Này Māgandiya,) người ta đã nói rằng sự trong sạch không phải do kiến, không phải do nghe, không phải do trí, không phải do giới và phận sự, cũng không phải do (không có) điều ấy là do không kiến, do không nghe, do không trí, do không giới, do không phận sự. Và sau khi không nương tựa, không bám níu vào các điều này, được an tịnh, không phụ thuộc, không còn tham muốn hữu.</p>
+<p class="pali">844. No ce kira diṭṭhiyā na sutiyā na ñāṇena (iti māgandiyo)<br/>sīlabbatenāpi visuddhimāha,<br/>adiṭṭhiyā assutiyā añāṇā1<br/>asīlatā abbatā nopi tena,<br/>maññāmahaṃ momuhameva dhammaṃ<br/>diṭṭhiyā eke paccenti suddhiṃ.</p>
+<p class="viet">844. (Māgandiya nói rằng:) Nếu nói rằng sự trong sạch không phải do kiến, không phải do nghe, không phải do trí, không phải do giới và phận sự, cũng không phải do (không có) điều ấy, là do không kiến, do không nghe, do không trí, do không giới, do không phận sự, tôi nghĩ rằng giáo lý (ấy) thật mù mờ; một số người tin rằng trong sạch là do kiến.</p>
+<p class="pali">845. Diṭṭhiñca nissāya anupucchamāno (māgandiyāti bhagavā)<br/>samuggahitesu pamohamāga,<br/>ito ca nāddakkhi aṇumpi saññaṃ<br/>tasmā tuvaṃ momuhato dahāsi.</p>
+<p class="viet">845. (Đức Thế Tôn nói: Này Māgandiya,) sau khi nương tựa vào kiến, trong khi tìm hiểu, ngươi đã đi đến sự mê muội ở những điều đã được nắm bắt. Và từ đây ngươi đã không tiếp thâu sự nhận thức dầu là nhỏ nhoi; do đó ngươi ghi nhận (điều ấy) là mù mờ.</p>
+<p class="pali">846. Samo vihesi uda vā nihīno<br/>yo maññati so vivadetha tena,<br/>tīsu vidhāsu avikampamāno<br/>samo visesīti na tassa hoti.</p>
+<p class="viet">846. Bằng nhau, đặc biệt, hoặc thấp hèn,<br/>kẻ nào nghĩ vậy, kẻ ấy sẽ tranh cãi vì điều ấy.<br/>Người không dao động ở ba trạng thái kiêu mạn ấy,<br/>đối với người ấy không có (ý nghĩ): bằng nhau hay đặc biệt.</p>
+<p class="pali">847. Saccanti so brāhmaṇo kiṃ vadeyya<br/>musāti vā so vivadetha kena,<br/>yasmiṃ samaṃ visamaṃ vāpi natthi<br/>sa kena vādaṃ paṭisaṃyujeyya.</p>
+<p class="viet">847. Vị Bà-la-môn ấy có thể nói gì (cho rằng): Đây là sự thật?<br/>Hoặc vị ấy có thể tranh cãi với ai rằng: Đây là sai trái?<br/>Ở vị nào (ý niệm so sánh) bằng nhau hay không bằng nhau là không có,<br/>vị ấy có thể vướng víu vào sự tranh luận với ai đây?</p>
+<p class="pali">848. Okam pahāya aniketasārī<br/>gāme akubbaṃ muni santhavāni,<br/>kāmehi ritto apurekkharāno<br/>kathaṃ na viggayha janena kayirā.</p>
+<p class="viet">848. Sau khi từ bỏ chỗ ngụ, không có sự vương vấn nhà ở,<br/>vị hiền trí không nên tạo ra các sự thân thiết ở trong làng,<br/>trống vắng đối với các dục, không ước vọng,<br/>không nên tạo ra cuộc nói chuyện cãi vã với người (khác).</p>
+<p class="pali">849. Yehi vivitto vicareyya loke<br/>na tāni uggayha vadeyya nāgo,<br/>elambujaṃ kaṇṭakaṃ vārijaṃ yathā<br/>jalena paṅkena canūpalittaṃ,<br/>evaṃ munī santivādo agiddho<br/>kāme ca loke ca anūpalitto.</p>
+<p class="viet">849. Sống ở thế gian, (bản thân) đã được viễn ly với những điều nào, bậc long tượng sẽ không tiếp thu và sẽ không nói về những điều ấy. Giống như cây sen có gai (ở cuống), được sanh ra ở trong nước, không bị vấy bẩn bởi nước và bùn, tương tự như vậy, bậc hiền trí nói về sự an tịnh, không bị thèm khát, không bị vấy bẩn ở dục và ở thế gian.</p>
+<p class="pali">850. Na vedagū diṭṭhiyā na mutiyā<br/>sa mānameti na hi tammayo so,<br/>na kammunā nopi sutena neyyo<br/>anūpanīto sa nivesanesu.</p>
+<p class="viet">850. Bậc hiểu biết sâu sắc không do tà kiến, không do cảm giác mà vị ấy đi đến ngã mạn, bởi vì vị ấy không có điều ấy là bản tính. Không do hành động, cũng không do điều đã được nghe mà vị ấy có thể bị dẫn đi, vị ấy không bị dẫn dắt vào trong các sự chấp chặt.</p>
+<p class="pali">851. Saññā virattassa na santi ganthā<br/>paññā vimuttassa na santi mohā,<br/>saññañca diṭṭhiñca ye aggahesuṃ<br/>te ghaṭṭayantā vicaranti loketi.</p>
+<p class="viet">851. Đối với vị đã xa lìa tưởng, các trói buộc không hiện hữu,<br/>đối với vị đã được giải thoát do tuệ, các si mê không hiện hữu.<br/>Và những người nào đã nắm giữ tưởng và tà kiến,<br/>những người ấy sống, gây va chạm, ở thế gian.</p>
+<p class="pali">Māgandiyasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Māgandiya.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#09" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.9) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.9 Māgaṇḍiyasutta</p>
+<p class="pali">“Disvāna taṇhaṁ aratiṁ ragañca, Nāhosi chando api methunasmiṁ; Kimevidaṁ muttakarīsapuṇṇaṁ, Pādāpi naṁ samphusituṁ na icche”.</p>
+<p class="pali">“Etādisañce ratanaṁ na icchasi, Nāriṁ narindehi bahūhi patthitaṁ; Diṭṭhigataṁ sīlavataṁ nu jīvitaṁ, Bhavūpapattiñca vadesi kīdisaṁ”.</p>
+<p class="pali">“Idaṁ vadāmīti na tassa hoti, (māgaṇḍiyāti bhagavā) Dhammesu niccheyya samuggahītaṁ; Passañca diṭṭhīsu anuggahāya, Ajjhattasantiṁ pacinaṁ adassaṁ”.</p>
+<p class="pali">“Vinicchayā yāni pakappitāni, (iti māgaṇḍiyo) Te ve munī brūsi anuggahāya; Ajjhattasantīti yametamatthaṁ, Kathaṁ nu dhīrehi paveditaṁ taṁ”.</p>
+<p class="pali">“Na diṭṭhiyā na sutiyā na ñāṇena, (māgaṇḍiyāti bhagavā) Sīlabbatenāpi na suddhimāha; Adiṭṭhiyā assutiyā añāṇā, Asīlatā abbatā nopi tena; Ete ca nissajja anuggahāya, Santo anissāya bhavaṁ na jappe”.</p>
+<p class="pali">“No ce kira diṭṭhiyā na sutiyā na ñāṇena, (iti māgaṇḍiyo) Sīlabbatenāpi na suddhimāha; Adiṭṭhiyā assutiyā añāṇā, Asīlatā abbatā nopi tena; Maññāmahaṁ momuhameva dhammaṁ, Diṭṭhiyā eke paccenti suddhiṁ”.</p>
+<p class="pali">“Diṭṭhañca nissāya anupucchamāno, (māgaṇḍiyāti bhagavā) Samuggahītesu pamohamāgā; Ito ca nāddakkhi aṇumpi saññaṁ, Tasmā tuvaṁ momuhato dahāsi.</p>
+<p class="pali">Samo visesī uda vā nihīno, Yo maññati so vivadetha tena; Tīsu vidhāsu avikampamāno, Samo visesīti na tassa hoti.</p>
+<p class="pali">Saccanti so brāhmaṇo kiṁ vadeyya, Musāti vā so vivadetha kena; Yasmiṁ samaṁ visamaṁ vāpi natthi, Sa kena vādaṁ paṭisaṁyujeyya.</p>
+<p class="pali">Okaṁ pahāya aniketasārī, Gāme akubbaṁ muni santhavāni; Kāmehi ritto apurakkharāno, Kathaṁ na viggayha janena kayirā.</p>
+<p class="pali">Yehi vivitto vicareyya loke, Na tāni uggayha vadeyya nāgo; Jalambujaṁ kaṇḍakavārijaṁ yathā, Jalena paṅkena canūpalittaṁ; Evaṁ munī santivādo agiddho, Kāme ca loke ca anūpalitto.</p>
+<p class="pali">Na vedagū diṭṭhiyāyako na mutiyā, Sa mānameti na hi tammayo so; Na kammunā nopi sutena neyyo, Anūpanīto sa nivesanesu.</p>
+<p class="pali">Saññāvirattassa na santi ganthā, Paññāvimuttassa na santi mohā; Saññañca diṭṭhiñca ye aggahesuṁ, Te ghaṭṭayantā vicaranti loke”ti. Māgaṇḍiyasuttaṁ navamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.9/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.9</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Lời từ chối (839-840).** "Ta không muốn chạm đến nó dầu là bàn chân." Māgandiya hỏi về quan điểm, giới, phận sự của Ngài.

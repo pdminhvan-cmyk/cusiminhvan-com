@@ -39,6 +39,17 @@ Trong lúc ấy, vài người bà con bên vợ đến nhà thăm, mở cửa t
   </div>
   </div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 314: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Issāpakataitthivatthu<br/>Akataṁ dukkaṭaṁ seyyo,<br/>pacchā tappati dukkaṭaṁ;<br/>Katañca sukataṁ seyyo,<br/>yaṁ katvā nānutappati.</p>
+<p class="viet">Ác hạnh không nên làm,<br/>Làm xong, chịu khổ lụy,<br/>Thiện hạnh, ắt nên làm,<br/>Làm xong, không ăn năn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp314/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Kệ chia làm hai nửa cân xứng. Việc ác thì không làm tốt hơn (<span class="pali">akataṁ dukkaṭaṁ seyyo</span>), vì làm rồi nó thiêu đốt về sau (<span class="pali">pacchā tappati</span>). Việc lành thì làm tốt hơn (<span class="pali">katañca sukataṁ seyyo</span>), vì làm rồi không phải hối tiếc.

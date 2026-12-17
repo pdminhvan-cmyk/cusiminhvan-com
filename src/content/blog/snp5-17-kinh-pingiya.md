@@ -54,6 +54,38 @@ Câu hỏi thứ mười sáu của các học trò Bà-la-môn Bāvarī (xem [S
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.17/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 5.17 - Kinh Piṅgiya: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">16. PIṄGIYASUTTAṂ</p>
+<p class="viet">16. KINH PIṄGIYA</p>
+<p class="pali">1125. Jiṇṇohamasmi abalo vītavaṇṇo (iccāyasmā piṅgiyo)<br/>nettā na suddhā savanaṃ na phāsu,<br/>māhaṃ nassaṃ momuho antarāva<br/>ācikkha dhammaṃ yamahaṃ vijaññaṃ<br/>jātijarāya idha vippahānaṃ.</p>
+<p class="viet">1125. (Tôn giả Piṅgiya nói:) Tôi đã già, yếu sức, không còn vẻ đẹp, cặp mắt không còn trong sáng, việc nghe không thoải mái, mong rằng tôi chớ mệnh chung ngay trong lúc mê muội. Xin ngài hãy chỉ bảo về Giáo Pháp để tôi có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây.</p>
+<p class="pali">1126. Disvāna rūpesu vihaññamāne (piṅgiyāti bhagavā)<br/>rūppanti rūpesu janā pamattā,<br/>tasmā tuvaṃ piṅgiya appamatto<br/>jahassu rūpaṃ apunabbhavāya.</p>
+<p class="viet">1126. (Đức Thế Tôn nói: Này Piṅgiya,) sau khi nhìn thấy những người bị sầu khổ ở các sắc, các hạng người xao lãng bị khổ sở ở các sắc, này Piṅgiya, vì thế, (là người) không xao lãng, ngươi hãy từ bỏ sắc để không còn hiện hữu lại nữa.</p>
+<p class="pali">1127. Disā catasso vidisā catasso<br/>uddhaṃ adho dasadisā imāyo<br/>na tuyhaṃ adiṭṭhaṃ asutaṃ mutaṃ vā,<br/>atho aviññāṇaṃ kiñci na matthi loke<br/>ācikkha dhammaṃ yamahaṃ vijaññaṃ<br/>jāti jarāya idha vippahānaṃ.</p>
+<p class="viet">1127. Bốn hướng chính, bốn hướng phụ, bên trên, bên dưới, đây là mười phương. Đối với ngài, không có điều gì ở thế gian là không được thấy, không được nghe, không được cảm giác, và không được nhận thức (bởi ngài). Xin ngài hãy chỉ bảo về Giáo Pháp để tôi có thể nhận thức sự lìa bỏ đối với sanh và già ở nơi đây.</p>
+<p class="pali">1128. Taṇhādhipanne manuje pekkhamāno (piṅgiyāti bhagavā)<br/>santā pajā te jarasā parete,<br/>tasmā tuvaṃ piṅgiya appamatto<br/>jahassu taṇhaṃ apunabbhavāyāti.</p>
+<p class="viet">1128. (Đức Thế Tôn nói: Này Piṅgiya,) trong khi nhìn xem những người theo đuổi tham ái bị chế ngự bởi sự già, những con người ấy bị mệt mỏi, này Piṅgiya, vì thế, (là người) không xao lãng, ngươi hãy từ bỏ tham ái để không còn hiện hữu lại nữa.</p>
+<p class="pali">Piṅgiyasuttaṃ soḷasamaṃ.</p>
+<p class="viet">Kinh Piṅgiya là thứ mười sáu.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-05-09.htm#16" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp5.17) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 5.17 Piṅgiyamāṇavapucchā</p>
+<p class="pali">“Jiṇṇohamasmi abalo vītavaṇṇo, (iccāyasmā piṅgiyo) Nettā na suddhā savanaṁ na phāsu; Māhaṁ nassaṁ momuho antarāva, Ācikkha dhammaṁ yamahaṁ vijaññaṁ; Jātijarāya idha vippahānaṁ”.</p>
+<p class="pali">“Disvāna rūpesu vihaññamāne, (piṅgiyāti bhagavā) Ruppanti rūpesu janā pamattā; Tasmā tuvaṁ piṅgiya appamatto, Jahassu rūpaṁ apunabbhavāya”.</p>
+<p class="pali">“Disā catasso vidisā catasso, Uddhaṁ adho dasa disā imāyo; Na tuyhaṁ adiṭṭhaṁ asutaṁ amutaṁ, Atho aviññātaṁ kiñcanamatthi loke; Ācikkha dhammaṁ yamahaṁ vijaññaṁ, Jātijarāya idha vippahānaṁ”.</p>
+<p class="pali">“Taṇhādhipanne manuje pekkhamāno, (piṅgiyāti bhagavā) Santāpajāte jarasā parete; Tasmā tuvaṁ piṅgiya appamatto, Jahassu taṇhaṁ apunabbhavāyā”ti. Piṅgiyamāṇavapucchā soḷasamā.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp5.17/pli/ms" target="_blank" rel="noopener">SuttaCentral snp5.17</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Thân già, xin pháp (1125).** "Mong rằng tôi chớ mệnh chung ngay trong lúc mê muội."

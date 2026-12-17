@@ -71,6 +71,86 @@ Kinh không có văn xuôi; gồm kệ 899-918 theo TTPV (số SuttaCentral 895-
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#13" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.13/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.13 - Kinh Sự Dàn Trận Lớn: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">13. MAHĀVIYŪHASUTTAṂ</p>
+<p class="viet">13. KINH SỰ DÀN TRẬN LỚN</p>
+<p class="pali">899. Ye kecime diṭṭhi paribbasānā<br/>idameva saccanti vivādayanti,<br/>sabbeva te nindamanvānayanti<br/>atho pasaṃsampi labhanti tattha.</p>
+<p class="viet">899. Bất cứ những người nào, trong khi sống theo quan điểm (riêng của cá nhân), tranh cãi rằng: Chỉ điều này là chân lý, có phải tất cả những người ấy đều mang lại sự chê trách, hay họ cũng đạt được sự khen ngợi về việc ấy?</p>
+<p class="pali">900. Appaṃ hi etaṃ na alaṃ samāya<br/>duve vivādassa phalāni brūmi,<br/>evampi disvā na vivādayetha<br/>khemābhipassaṃ avivādabhūmiṃ.</p>
+<p class="viet">900. Bởi vì việc (ca ngợi) này là nhỏ nhoi, không đủ để đưa đến sự yên lặng. Ta nói đến hai kết quả của sự tranh cãi. Và sau khi nhìn thấy như vậy, thì không nên tạo ra sự tranh cãi, trong khi nhận thấy vùng đất không tranh cãi là an toàn (Niết Bàn). khen chê, thắng thua, v.v... (SnA. ii, 557).</p>
+<p class="pali">901. Yā kācimā sammutiyo puthujjā<br/>sabbā va etā na upeti vidvā,<br/>anūpayo so upayaṃ kimeyya<br/>diṭṭhe sute khantimakubbamāno.</p>
+<p class="viet">901. Bất cứ những thỏa thuận chung nào được sanh lên từ số đông, bậc đã hiểu biết không tiếp cận tất cả những điều ấy. Trong khi không thể hiện sự chấp nhận ở điều đã được thấy, ở điều đã được nghe, vị ấy, không có sự vướng bận, tại sao lại đi đến với sự vướng bận?</p>
+<p class="pali">902. Sīluttamā saññamenāhu suddhiṃ<br/>vataṃ samādāya upaṭṭhitā se,<br/>idh' eva sikkhema athassa suddhiṃ<br/>bhavūpanītā kusalā vadānā.</p>
+<p class="viet">902. Những kẻ chủ trương giới là tối thượng đã nói sự trong sạch là do sự tự chế ngự. Sau khi thọ trì phận sự, họ duy trì (nghĩ rằng): Chúng ta hãy học tập ở lãnh vực này thôi, rồi sẽ có sự trong sạch; họ bị dẫn đến hữu trong khi tuyên bố (mình) là thiện xảo.</p>
+<p class="pali">903. Sace cuto sīlavatato hoti<br/>sa vedhatī kammaṃ virādhayitvā,<br/>sa jappatī patthayatīdha suddhiṃ<br/>satthā va hīno pavasaṃ gharamhā.</p>
+<p class="viet">903. Nếu bị hư hỏng về giới và phận sự,<br/>kẻ ấy run rẩy sau khi thất bại về hành động,<br/>kẻ ấy tham muốn, ước nguyện sự trong sạch ở nơi này,<br/>ví như người bị bỏ lại bởi đoàn xe trong khi sống xa nhà.</p>
+<p class="pali">904. Sīlabbataṃ vāpi pahāya sabbaṃ<br/>kammañca sāvajjanavajjametaṃ,<br/>suddhiṃ asuddhinti apatthayāno<br/>virato care santimanuggahāya.</p>
+<p class="viet">904. Hoặc là sau khi đã dứt bỏ tất cả giới và phận sự,<br/>cùng hành động có tội hoặc không có tội ấy,<br/>trong khi không ước nguyện về sự trong sạch hay không trong sạch,<br/>đã lìa bỏ, vị ấy sống, không nắm bắt sự an tịnh (do tà kiến).</p>
+<p class="pali">905. Tamūpanissāya jigucchitaṃ vā<br/>athavāpi diṭṭhaṃ va sutaṃ mutaṃ vā,<br/>uddhaṃsarā suddhimanutthunanti<br/>avītataṇhā se bhavābhavesu.</p>
+<p class="viet">905. Sau khi nương tựa vào điều đã bị chán ghét ấy (khổ hạnh), hoặc vào điều gì đã được thấy, đã được nghe, hoặc đã được cảm giác, những kẻ chủ trương luân hồi hướng thượng nói về sự trong sạch, chúng chưa xa lìa tham ái ở hữu và phi hữu. uddhaṃsarā: những vị này có quan điểm không hành động (SnA. ii, 558). Mahāniddesa cho biết có bốn hạng thuyết về uddhaṃsarā và giải thích rằng những vị này chủ trương sự trong sạch đạt được thông qua tái sanh luân hồi (Nidd. i, 315; TTPV tập 35, trang 431).</p>
+<p class="pali">906. Patthayamānassa hi jappitāni<br/>pavedhitaṃ vāpi pakappitesu,<br/>cutūpapāto idha yassa natthi<br/>sa kena vedheyya kuhiṃva jappe.</p>
+<p class="viet">906. Bởi vì đối với những người đang ước nguyện, các sự tham muốn<br/>hoặc sự run sợ về các điều đã được (họ) xếp dặt.<br/>Ở đây, đối với vị nào tử và sanh là không có,<br/>vị ấy có thế run rẩy vì cái gì, có thể tham muốn về cái gì?</p>
+<p class="pali">907. Yamāhu dhammaṃ paramanti eke<br/>tameva hīnanti panāhu aññe,<br/>sacco nu vādo katamo imesaṃ<br/>sabbeva h ime kusalā vadānā.</p>
+<p class="viet">907. Pháp nào mà một số vị đã nói là tối cao,<br/>trái lại, những vị khác đã nói về chính pháp ấy là thấp kém;<br/>vậy trong số những vị này, lời nói nào là sự thật,<br/>bởi vì tất cả các vị này đều tuyên bố (mình) là thiện xảo?</p>
+<p class="pali">908. Sakaṃ hi dhammaṃ paripuṇṇamāhu<br/>aññassa dhammaṃ pana hīnamāhu,<br/>evampi viggayha vivādayanti<br/>sakaṃ sakaṃ sammutimāhu saccaṃ.</p>
+<p class="viet">908. Bởi vì họ đã tuyên bố pháp của chính mình là hoàn hảo,<br/>hơn nữa, họ đã tuyên bố pháp của người khác là thấp kém.<br/>Sau khi giữ khư khư (quan điểm của mình) như vậy, chúng tranh cãi,<br/>và đã tuyên bố quan điểm riêng của từng cá nhân là sự thật.</p>
+<p class="pali">909. Parassa ce vambhayitena hīno<br/>na koci dhammesu visesi assa,<br/>puthū hi aññassa vadanti dhammaṃ<br/>nihīnato samhi daḷhaṃ vadānā.</p>
+<p class="viet">909. Nếu là thấp kém do việc bị khinh miệt của người khác,<br/>thì không có pháp nào là đặc biệt trong số các pháp,<br/>bởi vì số đông tuyên bố pháp của người khác<br/>là thấp hèn, trong khi nói một cách chắc chắn về (pháp) của mình.</p>
+<p class="pali">910. Sadhammapūjā ca panā tatheva<br/>yathā pasaṃsanti sakāyanāni,<br/>sabbeva vādā tathiyā bhaveyyuṃ<br/>sudhī hi tesaṃ paccattameva.</p>
+<p class="viet">910. Họ ngợi khen đường lối của chính mình như thế nào,<br/>thì việc cúng dường đến học thuyết của họ sẽ là y như vậy.<br/>Tất cả các học thuyết có thể là đúng đắn,<br/>bởi vì sự trong sạch của họ chỉ liên quan đến cá nhân.</p>
+<p class="pali">911. Na brāhmaṇassa paraneyyamatthi<br/>dhammesu niccheyya samuggahītaṃ,<br/>tasmā vivādāni upātivatto<br/>na hi seṭṭhato passati dhammamaññaṃ.</p>
+<p class="viet">911. Sau khi suy xét về điều đã được ôm giữ trong số các pháp (tà kiến), đối với vị Bà-la-môn, không có việc bị dẫn dắt bởi người khác. Do điều ấy, vị Bà-la-môn vượt lên trên các sự tranh cãi, bởi vì vị Bà-la-môn nhìn thấy học thuyết khác là không tối thắng.</p>
+<p class="pali">912. Jānāmi passāmi tatheva etaṃ<br/>diṭṭhiyā eke paccenti suddhiṃ,<br/>addakkhi ce kimhi tumassa tena<br/>atisitvā aññena vadanti suddhiṃ.</p>
+<p class="viet">912. (Nói rằng): Tôi biết, tôi thấy điều ấy chắc chắn là như thế,<br/>một số tin rằng sự trong sạch là do việc thấy.<br/>Nếu đã nhìn thấy, điều gì có được cho bản thân với việc (thấy) ấy?<br/>Sau khi sai sót, chúng nói về sự trong sạch theo cách khác.</p>
+<p class="pali">913. Passaṃ naro dakkhiti nāmarūpaṃ<br/>disvāna vā ñassati tāni meva,<br/>kāmaṃ bahuṃ passatu appakaṃ vā<br/>na hi tena suddhiṃ kusalā vadanti.</p>
+<p class="viet">913. Một người, trong khi nhìn, sẽ nhìn thấy danh và sắc,<br/>hoặc sau khi nhìn thấy thì sẽ biết được mỗi chúng mà thôi.<br/>Hãy để người ấy nhìn nhiều hay ít theo ý thích,<br/>các bậc thiện xảo hẳn nhiên không nói sự trong sạch là do điều ấy.</p>
+<p class="pali">914. Nivissavādī na hi subbināyo<br/>pakappitaṃ diṭṭhi purekkharāno,<br/>yaṃ nissito tattha subhaṃ vadāno,<br/>suddhiṃ vado tattha tathaddasā so.</p>
+<p class="viet">914. Trong khi sùng bái quan điểm đã được xếp dặt,<br/>kẻ đã chấp chặt vào học thuyết quả thật không dễ hướng dẫn.<br/>Nương tựa vào cái gì thì nói điều tốt đẹp về cái ấy,<br/>với lời tuyên bố về sự trong sạch, kẻ ấy đã nhìn thấy sự thật ở nơi ấy.</p>
+<p class="pali">915. Na brāhmaṇo kappamupeti saṅkhaṃ<br/>na diṭṭhisārī napi ñāṇabandhu,<br/>ñatvā ca so sammatiyo puthujjā<br/>upekkhati uggaṇhanti maññe.</p>
+<p class="viet">915. Sau khi cân nhắc, vị Bà-la-môn không tiếp cận sự sắp đặt (của tham ái và tà kiến), không có sự hùa theo quan điểm, cũng không có sự thân thiết với các (thắng) trí. Và sau khi biết các sự đồng thuận được sanh lên từ số đông, vị ấy thản nhiên (nói rằng): Hãy để những kẻ khác tiếp thu.</p>
+<p class="pali">916. Visajja ganthāni munīdha loke<br/>vivādajātesu na vaggasāri,<br/>santo asantesu upekkhako so<br/>anuggaho uggaṇhantimaññe.</p>
+<p class="viet">916. Sau khi tháo gở các sự trói buộc ở thế gian này, bậc hiền trí không hùa theo phe nhóm ở các cuộc tranh cãi đã được sanh lên. Vị ấy thản nhiên, an tịnh giữa những người không an tịnh, không tiếp thu, (nói rằng): Hãy để những kẻ khác tiếp thu.</p>
+<p class="pali">917. Pubbāsave hitvā nave akubbaṃ<br/>na chandagū nopi nivissavādī,<br/>sa vippamutto diṭṭhigatehi dhīro<br/>na lippati loke anattagarahī.</p>
+<p class="viet">917. Sau khi từ bỏ các lậu hoặc trước đây, không tạo ra những lậu hoặc mới, không là người đi theo sự (tác động của) mong muốn, cũng không phải là kẻ đã chấp chặt vào học thuyết, vị ấy đã được giải thoát khỏi các tà kiến, là bậc sáng trí, không bị nhơ bẩn ở thế gian, không có sự chê trách bản thân.</p>
+<p class="pali">918. Sa sabbadhammesu visenibhūto<br/>yaṃ kiñci diṭṭhaṃ va sutaṃ mutaṃ vā,<br/>sa pannabhāro muni vippayutto<br/>na kappiyo nūparato na patthiyoti.</p>
+<p class="viet">918. Vị ấy là người diệt đạo binh ở tất cả các pháp (tà kiến), về bất cứ điều gì đã được thấy, đã được nghe, hoặc đã được cảm giác. Bậc hiền trí ấy có gánh nặng đã đặt xuống, đã được tách riêng, không chịu sự phân hạng, không phải kiêng chừa, không có ước nguyện.</p>
+<p class="pali">Mahāviyūhasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Sự Dàn Trận Lớn.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-09.htm#13" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.13) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.13 Mahābyūhasutta</p>
+<p class="pali">“Ye kecime diṭṭhiparibbasānā, Idameva saccanti vivādayanti; Sabbeva te nindamanvānayanti, Atho pasaṁsampi labhanti tattha”.</p>
+<p class="pali">“Appañhi etaṁ na alaṁ samāya, Duve vivādassa phalāni brūmi; Etampi disvā na vivādayetha, Khemābhipassaṁ avivādabhūmiṁ”.</p>
+<p class="pali">“Yā kācimā sammutiyo puthujjā, Sabbāva etā na upeti vidvā; Anūpayo so upayaṁ kimeyya, Diṭṭhe sute khantimakubbamāno”.</p>
+<p class="pali">“Sīluttamā saññamenāhu suddhiṁ, Vataṁ samādāya upaṭṭhitāse; Idheva sikkhema athassa suddhiṁ, Bhavūpanītā kusalāvadānā.</p>
+<p class="pali">Sace cuto sīlavatato hoti, Pavedhatī kamma virādhayitvā; Pajappatī patthayatī ca suddhiṁ, Satthāva hīno pavasaṁ gharamhā.</p>
+<p class="pali">Sīlabbataṁ vāpi pahāya sabbaṁ, Kammañca sāvajjanavajjametaṁ; Suddhiṁ asuddhinti apatthayāno, Virato care santimanuggahāya.</p>
+<p class="pali">Tamūpanissāya jigucchitaṁ vā, Atha vāpi diṭṭhaṁ va sutaṁ mutaṁ vā; Uddhaṁsarā suddhimanutthunanti, Avītataṇhāse bhavābhavesu.</p>
+<p class="pali">Patthayamānassa hi jappitāni, Pavedhitaṁ vāpi pakappitesu; Cutūpapāto idha yassa natthi, Sa kena vedheyya kuhiṁ va jappe”.</p>
+<p class="pali">“Yamāhu dhammaṁ paramanti eke, Tameva hīnanti panāhu aññe; Sacco nu vādo katamo imesaṁ, Sabbeva hīme kusalāvadānā”.</p>
+<p class="pali">“Sakañhi dhammaṁ paripuṇṇamāhu, Aññassa dhammaṁ pana hīnamāhu; Evampi viggayha vivādayanti, Sakaṁ sakaṁ sammutimāhu saccaṁ.</p>
+<p class="pali">Parassa ce vambhayitena hīno, Na koci dhammesu visesi assa; Puthū hi aññassa vadanti dhammaṁ, Nihīnato samhi daḷhaṁ vadānā.</p>
+<p class="pali">Saddhammapūjāpi nesaṁ tatheva, Yathā pasaṁsanti sakāyanāni; Sabbeva vādā tathiyā bhaveyyuṁ, Suddhī hi nesaṁ paccattameva.</p>
+<p class="pali">Na brāhmaṇassa paraneyyamatthi, Dhammesu niccheyya samuggahītaṁ; Tasmā vivādāni upātivatto, Na hi seṭṭhato passati dhammamaññaṁ.</p>
+<p class="pali">Jānāmi passāmi tatheva etaṁ, Diṭṭhiyā eke paccenti suddhiṁ; Addakkhi ce kiñhi tumassa tena, Atisitvā aññena vadanti suddhiṁ.</p>
+<p class="pali">Passaṁ naro dakkhati nāmarūpaṁ, Disvāna vā ñassati tānimeva; Kāmaṁ bahuṁ passatu appakaṁ vā, Na hi tena suddhiṁ kusalā vadanti.</p>
+<p class="pali">Nivissavādī na hi subbināyo, Pakappitaṁ diṭṭhi purakkharāno; Yaṁ nissito tattha subhaṁ vadāno, Suddhiṁ vado tattha tathaddasā so.</p>
+<p class="pali">Na brāhmaṇo kappamupeti saṅkhā, Na diṭṭhisārī napi ñāṇabandhu; Ñatvā ca so sammutiyo puthujjā, Upekkhatī uggahaṇanti maññe.</p>
+<p class="pali">Vissajja ganthāni munīdha loke, Vivādajātesu na vaggasārī; Santo asantesu upekkhako so, Anuggaho uggahaṇanti maññe.</p>
+<p class="pali">Pubbāsave hitvā nave akubbaṁ, Na chandagū nopi nivissavādī; Sa vippamutto diṭṭhigatehi dhīro, Na lippati loke anattagarahī.</p>
+<p class="pali">Sa sabbadhammesu visenibhūto, Yaṁ kiñci diṭṭhaṁ va sutaṁ mutaṁ vā; Sa pannabhāro muni vippamutto, Na kappiyo nūparato na patthiyo”ti. Mahābyūhasuttaṁ terasamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.13/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.13</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Khen chê từ tranh cãi (899-901).** "Ta nói đến hai kết quả của sự tranh cãi." Nên thấy "vùng đất không tranh cãi là an toàn (Niết Bàn)."

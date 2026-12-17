@@ -59,6 +59,50 @@ Kinh không có văn xuôi; gồm kệ 800-807 theo TTPV. Dòng kết trong ngu�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 4.5 - Kinh Nhóm Tám về Tối Thắng: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">5. PARAMAṬṬHAKASUTTAṂ</p>
+<p class="viet">5. KINH NHÓM TÁM VỀ TỐI THẮNG</p>
+<p class="pali">800. Paramanti diṭṭhīsu paribbasāno<br/>yaduttariṃ kurute jantu loke,<br/>hīnāti aññe tato sabbamāha<br/>tasmā vivādāni avītivatto.</p>
+<p class="viet">800. Trong khi sống trong các tà kiến, (nghĩ rằng) (Điều này) là tối thắng, con người làm nổi trội điều ấy ở thế gian, rồi đã nói tất cả những điều khác là thấp hèn so với điều ấy, vì thế không vượt lên trên các sự tranh cãi.</p>
+<p class="pali">801. Yadattanī passati ānisaṃsaṃ<br/>diṭṭhe sute sīlavate mute vā,<br/>tadeva so tattha samuggahāya<br/>nihīnato passati sabbamaññaṃ.</p>
+<p class="viet">801. Người nhìn thấy cái gì đó ở điều đã được thấy, ở điều đã được nghe, ở giới và phận sự, hoặc ở điều đã được cảm giác là sự lợi ích cho bản thân, sau khi ôm giữ chính cái (tà kiến) ấy về điều ấy, người ấy nhìn thấy mọi cái khác đều là hèn kém.</p>
+<p class="pali">802. Taṃ vāpi ganthaṃ kusalā vadanti<br/>yaṃ nissito passati hīnamaññaṃ,<br/>tasmā hi diṭṭhaṃ va sutaṃ mutaṃ vā<br/>sīlabbataṃ bhikkhu na nissayeyya.</p>
+<p class="viet">802. Hơn nữa, các bậc thiện xảo gọi điều ấy là sự trói buộc, người bị nương tựa vào điều ấy nhìn thấy cái khác là thấp hèn. Chính vì thế, vị tỳ khưu không nên nương tựa vào điều đã được thấy, điều đã được nghe, điều đã được cảm giác, hoặc vào giới và phận sự.</p>
+<p class="pali">803. Diṭṭhimpi lokasmiṃ na kappayeyya<br/>ñāṇena vā sīlavatena vāpi,<br/>samoti attānamanūpaneyya<br/>hīno na maññetha visesi vāpi.</p>
+<p class="viet">803. Cũng không nên hình thành quan điểm (nào nữa) ở thế gian dựa vào trí (chứng đắc) hoặc dựa vào giới và phận sự. Không nên tự nhủ bản thân là ngang bằng, không nên nghĩ mình là thấp hèn hoặc là có sự đặc biệt.</p>
+<p class="pali">804. Attaṃ pahāya anupādiyāno<br/>ñāṇepi so nissayaṃ no karoti,<br/>sa ve viyattesu na vaggasārī<br/>diṭṭhimpi so na pacceti kiñci.</p>
+<p class="viet">804. Sau khi dứt bỏ điều đã được chấp giữ, không còn chấp thủ, vị ấy không tạo lập sự nương tựa dầu là ở trí. Quả vậy, giữa những người đã bị phân ly, vị ấy không theo phe nhóm, vị ấy không quay trở lại bất cứ tà kiến nào nữa.</p>
+<p class="pali">805. Yassūbhayante paṇidhīdha natthi<br/>bhavābhavāya idha vā huraṃ vā,<br/>nivesanā tassa na santi keci<br/>dhammesu niccheyya samuggahītaṃ.</p>
+<p class="viet">805. Đối với vị nào, ở đây, không có ước vọng về cả hai thái cực, về hữu và phi hữu, về đời này hay đời sau, đối với vị ấy, không có bất cứ các sự chấp chặt nào sau khi đã suy xét điều đã được ôm giữ trong số các pháp (tà kiến).</p>
+<p class="pali">806. Tassīdha diṭṭhe va sute mute vā<br/>pakappitā natthi aṇūpi saññā,<br/>taṃ brāhmaṇaṃ diṭṭhimanādiyānaṃ<br/>kenīdha lokasmiṃ vikappayeyya.</p>
+<p class="viet">806. Sự nhận thức được xếp đặt liên quan đến điều đã được thấy, đã được nghe, hoặc đã được cảm giác ở nơi đây, dầu là nhỏ nhoi, cũng không có đối với vị ấy; vị Bà-la-môn ấy không chấp thủ tà kiến, ở thế gian này đây với cái gì có thể chi phối được vị ấy?</p>
+<p class="pali">807. Na kappyanti na purekkharonti<br/>dhammāpi tesaṃ na paṭicchitāse,<br/>na brāhmaṇo sīlavatena neyyo<br/>pāraṃgato na pacceti tādīti.</p>
+<p class="viet">807. (Các bậc A-la-hán) không sắp đặt, không chú trọng, luôn cả các pháp (tà kiến), đối với các vị ấy, đều không được chấp nhận. Vị Bà-la- môn không bị dẫn dắt đi bởi giới và phận sự, là bậc tự tại, đã đi đến bờ kia, không quay trở lại.</p>
+<p class="pali">Paramaṭṭhakasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Kinh Nhóm Tám về Tối Thắng.</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-04-01.htm#05" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp4.5) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 4.5 Paramaṭṭhakasutta</p>
+<p class="pali">Paramanti diṭṭhīsu paribbasāno, Yaduttari kurute jantu loke; Hīnāti aññe tato sabbamāha, Tasmā vivādāni avītivatto.</p>
+<p class="pali">Yadattanī passati ānisaṁsaṁ, Diṭṭhe sute sīlavate mute vā; Tadeva so tattha samuggahāya, Nihīnato passati sabbamaññaṁ.</p>
+<p class="pali">Taṁ vāpi ganthaṁ kusalā vadanti, Yaṁ nissito passati hīnamaññaṁ; Tasmā hi diṭṭhaṁ va sutaṁ mutaṁ vā, Sīlabbataṁ bhikkhu na nissayeyya.</p>
+<p class="pali">Diṭṭhimpi lokasmiṁ na kappayeyya, Ñāṇena vā sīlavatena vāpi; Samoti attānamanūpaneyya, Hīno na maññetha visesi vāpi.</p>
+<p class="pali">Attaṁ pahāya anupādiyāno, Ñāṇepi so nissayaṁ no karoti; Sa ve viyattesu na vaggasārī, Diṭṭhimpi so na pacceti kiñci.</p>
+<p class="pali">Yassūbhayante paṇidhīdha natthi, Bhavābhavāya idha vā huraṁ vā; Nivesanā tassa na santi keci, Dhammesu niccheyya samuggahītaṁ.</p>
+<p class="pali">Tassīdha diṭṭhe va sute mute vā, Pakappitā natthi aṇūpi saññā; Taṁ brāhmaṇaṁ diṭṭhimanādiyānaṁ, Kenīdha lokasmiṁ vikappayeyya.</p>
+<p class="pali">Na kappayanti na purekkharonti, Dhammāpi tesaṁ na paṭicchitāse; Na brāhmaṇo sīlavatena neyyo, Pāraṅgato na pacceti tādīti. Paramaṭṭhakasuttaṁ pañcamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp4.5/pli/ms" target="_blank" rel="noopener">SuttaCentral snp4.5</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Đề cao quan điểm mình (800-802).** Người thấy lợi ích ở quan điểm của mình thì "nhìn thấy mọi cái khác đều là hèn kém." Các bậc thiện xảo "gọi điều ấy là sự trói buộc".

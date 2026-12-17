@@ -80,6 +80,114 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 <span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#05" target="_blank" rel="noopener">bản gốc</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.5/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Snp 3.5 - Kinh Magha: Pāḷi (Buddha Jayanti) và bản Việt Ngài Tỳ khưu Indacanda</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">5. MĀGHASUTTAṂ</p>
+<p class="viet">5. KINH MĀGHA</p>
+<p class="pali">Evaṃ me sutaṃ Ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe pabbate. Atha kho māgho māṇavo yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavatā saddhiṃ sammodi, sammodanīyaṃ kathaṃ sārāṇīyaṃ vītisāretvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho māgho māṇavo bhagavantaṃ etadavoca:</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại thành Rājagaha, ở núi Gijjhakūṭa. Lúc bấy giờ, thanh niên Bà-la-môn Māgha đã đi đến gặp đức Thế Tôn, sau khi đến đã tỏ vẻ thân thiện với đức Thế Tôn, sau khi trao đổi lời xã giao thân thiện rồi đã ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, thanh niên Bà-la-môn Māgha đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Ahaṃ hi bho gotama, dāyako dānapatī vadaññū yācayogo dhammena bhoge pariyesāmi, dhammena bhoge pariyesitvā dhammaladdhehi bhogehi dhammādhigatehi ekassāpi dadāmi dvinnampi dadāmi tiṇṇampi dadāmi catunnampi dadāmi pañcannampi dadāmi channampi dadāmi sattannampi dadāmi aṭṭhannampi dadāmi navannampi dadāmi dasannampi dadāmi vīsāyapi dadāmi tiṃsāyapi dadāmi cattārīsāyapi dadāmi paññāsāyapi dadāmi satassapi dadāmi bhiyyopi dadāmi. Kaccāhaṃ gotama evaṃ dadanto evaṃ yajanto bahuṃ puññaṃ pasavāmīti.</p>
+<p class="viet">Thưa ngài Gotama, chính tôi là người bố thí, người thí chủ, ân cần, hào phóng, tôi tầm cầu các của cải một cách chân chánh; sau khi tầm cầu các của cải một cách chân chánh, với các của cải đã nhận được một cách chân chánh, đã thành đạt một cách chân chánh, tôi cho đến một người, tôi cho đến hai người, tôi cho đến ba người, tôi cho đến bốn người, tôi cho đến năm người, tôi cho đến sáu người, tôi cho đến bảy người, tôi cho đến tám người, tôi cho đến chín người, tôi cho đến mười người, tôi cho đến hai chục người, tôi cho đến ba chục người, tôi cho đến bốn chục người, tôi cho đến năm chục người, tôi cho đến một trăm người, tôi cho dến nhiều người hơn nữa. Thưa vị Gotama, trong khi cho như vậy, trong khi cống hiến như vậy, phải chăng tôi tạo ra được nhiều phước báu?</p>
+<p class="pali">Taggha tvaṃ māṇava, evaṃ dadanto evaṃ yajanto bahuṃ puññaṃ pasavasi; yo ca kho māṇava dāyako dānapatī vadaññū yācayogo dhammena bhoge pariyesati dhammena bhoge pariyesitvā dhammaladdhehi bhogehi dhammādhigatehi ekassapi dadāti pe satassapi dadāti bhiyyopi dadāti, bahuṃ so puññaṃ pasavatīti.</p>
+<p class="viet">Này thanh niên Bà-la-môn, đúng thế. Trong khi cho như vậy, trong khi cống hiến như vậy, ngươi tạo ra được nhiều phước báu. Và này thanh niên Bà-la-môn, người nào là người bố thí, người thí chủ, rộng rãi, hào phóng, tầm cầu các của cải một cách chân chánh; sau khi tầm cầu các của cải một cách chân chánh, với các của cải đã nhận được một cách chân chánh, đã thành đạt một cách chân chánh, (người ấy) cho đến một người, như trêncho đến một trăm người, cho dến nhiều người hơn nữa, người ấy tạo ra được nhiều phước báu.</p>
+<p class="pali">Atha kho māgho māṇavo bhagavantaṃ gāthāya ajjhabhāsi:</p>
+<p class="viet">Khi ấy, thanh niên Bà-la-môn Māgha đã nói với đức Thế Tôn bằng lời kệ này:</p>
+<p class="pali">490. Pucchāmahaṃ gotamaṃ vadaññuṃ (iti māgho māṇavo)<br/>kāsāyavāsiṃ agihaṃ carantaṃ<br/>yo yācayogo dānapatī gahaṭṭho,<br/>puññatthiko yajati puññapekho<br/>dadaṃ paresaṃ idha annapānaṃ<br/>kattha hutaṃ yajamānassa sujjhe.</p>
+<p class="viet">490. (Lời thanh niên Bà-la-môn Māgha) Tôi hỏi vị Gotama ân cần, mặc y màu ca-sa, không nhà, đang du hành rằng: Người thí chủ hào phóng, sống tại gia, có sự tầm cầu phước báu, cống hiến có sự mong mỏi phước báu, đang cho cơm nước đến những kẻ khác ở đây, như thế nào để vật cúng tế của người đang cống hiến có thể được trong sạch (có thể thành đạt phước báu)?</p>
+<p class="pali">491. Yo yācayogo dānapatī gahaṭṭho (māghāti bhagavā)<br/>puññatthiko yajati puññapekho,<br/>dadaṃ paresaṃ idha annapānaṃ<br/>ārādhaye dakkhiṇeyye hi tādi.</p>
+<p class="viet">491. (Lời đức Thế Tôn: Này Māgha,) người thí chủ hào phóng, sống tại gia, có sự tầm cầu phước báu, cống hiến có sự mong mỏi phước báu, đang cho cơm nước đến những những kẻ khác ở đây, người như thế ấy có thể thành đạt (phước báu) nhờ vào những bậc xứng đáng được cúng dường.</p>
+<p class="pali">492. Yo yācayogo dānapatī gahaṭṭho (iti māgho māṇavo)<br/>puññatthiko yajati puññapekho,<br/>dadaṃ paresaṃ idha annapānaṃ<br/>akkhāhi me bhagavā dakkhiṇeyye.</p>
+<p class="viet">492. (Lời thanh niên Bà-la-môn Māgha) Người thí chủ hào phóng, sống tại gia, có sự tầm cầu phước báu, cống hiến có sự mong mỏi phước báu, đang cho cơm nước đến những những kẻ khác ở đây, xin đức Thế Tôn hãy giải thích cho tôi về những bậc xứng đáng được cúng dường.</p>
+<p class="pali">493. Ye ve asattā vicaranti loke<br/>akiñcanā kevalino yatattā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">493. Quả vậy, những vị nào không bị dính mắc, du hành ở thế gian, không sở hữu gì, toàn hảo (đức hạnh), có bản thân đã được chế ngự, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">494. Ye sabbasaṃyojanabandhanacchidā<br/>dantā vimuttā anīghā nirāsā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">494. Những vị nào đã cắt đứt tất cả các sự trói buộc, đã được huấn luyện, đã được giải thoát, không phiền muộn, không mong cầu, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">495. Ye sabbasaṃyojanavippamuttā<br/>dantā vimuttā anīghā nirāsā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">495. Những vị nào đã được thoát ra khỏi tất cả các sự trói buộc, đã được huấn luyện, đã được giải thoát, không phiền muộn, không mong cầu, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">496. Rāgañca dosañca pahāya mohaṃ<br/>khīṇāsavā vusitabrahmacariyā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">496. (Những vị nào) sau khi từ bỏ tham ái sân hận và si mê, có lậu hoặc đã được cạn kiệt, đã sống đời Phạm hạnh, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">497. Yesu na māyā vasati na māno<br/>ye vītalobhā amamā nirāsā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">497. Ở những vị nào không có sự xảo quyệt trú ngụ, không có ngã mạn, là những vị có tham đã được xa lìa, không ích kỷ, không mong cầu, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">498. Ye ve na taṇhāsu upātipannā<br/>vitareyya oghaṃ amamā caranti,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">498. Thật vậy, những vị nào không bị sa đọa ở các tham ái, sau khi đã vượt qua dòng lũ, sống không ích kỷ, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">499. Yesaṃ taṇhā natthi kuhiñci loke<br/>bhavābhavāya idha vā huraṃ vā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">499. Những vị nào không có tham ái về bất cứ điều gì ở thế gian, ở hữu hoặc phi hữu, ở đời này hoặc đời sau, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">500. Ye kāme hitvā agihā caranti<br/>susaññatattā tasaraṃva ujjuṃ,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">500. Những vị nào, sau khi từ bỏ các dục, không nhà, đang du hành, có bản thân đã khéo tự chế ngự, ngay thẳng tựa như con thoi, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">501. Ye vītarāgā susamāhit indriyā<br/>candova rāhuggahaṇā pamuttā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">501. Những vị nào đã xa lìa luyến ái, có các giác quan đã khéo được định tĩnh, đã được giải thoát tựa như mặt trăng đã thoát khỏi sự nắm giữ của thần Rāhu, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">502. Samitāvino vītarāgā akopā<br/>yesaṃ gatī natthi idha vippahāya,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">502. Những vị đã được yên lặng, đã xa lìa luyến ái, không còn giận dữ, là những vị không có cảnh giới tái sanh sau khi lìa bỏ nơi này, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">503. Jahitvā jātimaraṇaṃ asesaṃ<br/>kathaṃkathaṃ sabbamupātivattā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">503. (Những vị nào) sau khi đã từ bỏ hoàn toàn sanh và tử, đã vượt lên trên tất cả hoài nghi, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">504. Ye attadīpā cīvaranti loke<br/>akiñcanā sabbadhi vippamuttā,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">504. Những vị nào du hành ở thế gian, có (đức hạnh là) hòn đảo (nương nhờ) của bản thân, không sở hữu gì, đã được giải thoát về mọi phương diện, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">505. Ye hettha jānanti yathā yathā idaṃ<br/>ayamantimā natthi punabbhavoti,<br/>kālena tesu havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">505. Những vị nào ở đây biết được điều này đúng theo bản thể: Đây là lần cuối cùng, không còn tái sanh lại nữa, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến các vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">506. Yo vedagū jhānarato satīmā<br/>sambodhipatto saraṇaṃ bahunnaṃ,<br/>kālena tamhi havyaṃ pavecche<br/>yo brāhmaṇo puññapekho yajetha.</p>
+<p class="viet">506. Vị nào là bậc đã đạt được sự thông hiểu, ưa thích việc tham thiền, có niệm, đã đạt đến quả vị Toàn Giác, nơi nương nhờ của nhiều người, vào đúng thời điểm nên dâng phẩm vật hiến cúng đến vị ấy. Người Bà-la-môn nào có sự mong mỏi về phước báu nên hiến dâng.</p>
+<p class="pali">507. Addhā amoghā mama pucchanā ahū (iti māgho māṇāvo)<br/>akkhāsi me bhagavā dakkhiṇeyye,<br/>tvaṃ hettha jānāsi yathā tathā idaṃ<br/>tathā hi te vidito esa dhammo.</p>
+<p class="viet">507. (Lời thanh niên Bà-la-môn Māgha) Thật vậy, câu hỏi của tôi đã không vô ích, đức Thế Tôn giải thích cho tôi về những bậc xứng đáng được cúng dường, bởi vì ở đây ngài biết điều này đúng theo bản thể, ngài biết pháp ấy đúng như thế.</p>
+<p class="pali">508. Yo yācayogo dānapatī gahaṭṭho<br/>puññatthiko yajati puññapekho,<br/>dadaṃ paresaṃ idha annapānaṃ<br/>akkhāhi me bhagavā yaññasampadaṃ.</p>
+<p class="viet">508. Người nào là thí chủ hào phóng, sống tại gia, có sự tầm cầu phước báu, cống hiến có sự mong mỏi phước báu, đang cho cơm nước đến những những kẻ khác ở đây, xin đức Thế Tôn hãy giải thích cho tôi về sự thành tựu của lễ hiến tế.</p>
+<p class="pali">509. Yajassu yajamāno māghāti bhagavā<br/>sabbattha ca vippasādehi cittaṃ,<br/>ārammaṇaṃ yajamānassa yaññaṃ<br/>ettha patiṭṭhāya jahāti dosaṃ.</p>
+<p class="viet">509. Đức Thế Tôn: Này Māgha, hãy hiến dâng; trong lúc hiến dâng hãy khiến cho tâm được tịnh tín về mọi phương diện. Đối tượng của người đang hiến dâng là lễ hiến tế, do sự đứng vững ở tại nơi này người (ấy) từ bỏ sân hận.</p>
+<p class="pali">510. So vītarāgo pavineyya dosaṃ<br/>mettaṃ cittaṃ bhāvayaṃ appamāṇaṃ,<br/>rattindivaṃ satataṃ appamatto<br/>sabbādisā pharate appamaññaṃ.</p>
+<p class="viet">510. Người ấy có luyến ái đã được xa lìa, có thể loại trừ sân hận. Trong khi phát triển tâm từ ái vô lượng, đêm và ngày, thường xuyên, không xao lãng, (người ấy) nên lan tỏa (tâm từ ái) không hạn lượng khắp tất cả các phương.</p>
+<p class="pali">511. Ko sujjhati muccati bajjhatī ca<br/>kenattanā gacchati brahmalokaṃ,<br/>ajānato me muni brūhi puṭṭho<br/>bhagavā hi me sakkhi brahmajja diṭṭho,<br/>tuvaṃ hi no brahmasamoti saccaṃ<br/>kathaṃ upapajjati brahmalokaṃ jutīmā.</p>
+<p class="viet">511. Ai trở nên trong sạch, ai được giải thoát, và ai bị trói buộc? Tự mình đi đến thế giới Phạm Thiên bằng cách nào? Thưa bậc hiền trí, được hỏi xin ngài hãy nói cho tôi, là kẻ không biết. Bởi vì đức Thế Tôn được tôi thấy rõ ràng hôm nay là đấng Phạm Thiên, bởi vì ngài ngang bằng dấng Phạm Thiên của chúng tôi là sự thật. Thưa bậc sáng chói, làm thế nào để được sanh về thế giới Phạm Thiên?</p>
+<p class="pali">512. Yo yajati tividhaṃ puññasampadaṃ (māghāti bhagavā)<br/>ārādhaye dakkhiṇeyyehi tādi,<br/>evaṃ yajitvā sammā yācayogo<br/>upapajjati brahmalokanti brūmīti.</p>
+<p class="viet">512. (Lời đức Thế Tôn: Này Māgha,) người nào cống hiến có sự thành tựu phước báu với ba yếu tố (ở vào ba thời điểm), người như thế ấy có thể thành đạt (phước báu) nhờ vào những bậc xứng đáng được cúng dường. Ta nói rằng: Sau khi cống hiến một cách đúng đắn như vậy, người hào phóng được sanh về thế giới Phạm Thiên.</p>
+<p class="pali">Evaṃ vutte māgho māṇavo bhagavantaṃ etadavoca:</p>
+<p class="viet">Khi được nói như vậy, thanh niên Bà-la-môn đã nói với đức Thế Tôn điều này:</p>
+<p class="pali">Abhikkantaṃ bho gotama pe ajjatagge pāṇupetaṃ saraṇaṃ gatanti.</p>
+<p class="viet">Bạch ngài Gotama, thật là tuyệt vời!như trên đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.</p>
+<p class="pali">Māghasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Dứt Kinh Māgha.</p>
+<p class="pali">&lt;Trang Trước&gt;</p>
+<p class="viet">&lt;Mục Lục&gt;&lt;Đầu Trang&gt;</p>
+<span class="kinh-cite">Pāḷi và Việt: Tam Tạng Pāli - Việt tập 29, bản Việt Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#05" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+</details>
+
+<details open><summary>Pāḷi bản Mahāsaṅgīti (SuttaCentral snp3.5) để đối chiếu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Sutta Nipāta 3.5 Māghasutta</p>
+<p class="pali">Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā rājagahe viharati gijjhakūṭe pabbate. Atha kho māgho māṇavo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho māgho māṇavo bhagavantaṁ etadavoca:</p>
+<p class="pali">“Ahañhi, bho gotama, dāyako dānapati vadaññū yācayogo; dhammena bhoge pariyesāmi; dhammena bhoge pariyesitvā dhammaladdhehi bhogehi dhammādhigatehi ekassapi dadāmi dvinnampi tiṇṇampi catunnampi pañcannampi channampi sattannampi aṭṭhannampi navannampi dasannampi dadāmi, vīsāyapi tiṁsāyapi cattālīsāyapi paññāsāyapi dadāmi, satassapi dadāmi, bhiyyopi dadāmi. Kaccāhaṁ, bho gotama, evaṁ dadanto evaṁ yajanto bahuṁ puññaṁ pasavāmī”ti?</p>
+<p class="pali">“Taggha tvaṁ, māṇava, evaṁ dadanto evaṁ yajanto bahuṁ puññaṁ pasavasi. Yo kho, māṇava, dāyako dānapati vadaññū yācayogo; dhammena bhoge pariyesati; dhammena bhoge pariyesitvā dhammaladdhehi bhogehi dhammādhigatehi ekassapi dadāti …pe… satassapi dadāti, bhiyyopi dadāti, bahuṁ so puññaṁ pasavatī”ti. Atha kho māgho māṇavo bhagavantaṁ gāthāya ajjhabhāsi—</p>
+<p class="pali">“Pucchāmahaṁ gotamaṁ vadaññuṁ, (iti māgho māṇavo) Kāsāyavāsiṁ agahaṁ carantaṁ; Yo yācayogo dānapati gahaṭṭho, Puññatthiko yajati puññapekkho; Dadaṁ paresaṁ idha annapānaṁ, Kathaṁ hutaṁ yajamānassa sujjhe”.</p>
+<p class="pali">“Yo yācayogo dānapati gahaṭṭho, (māghāti bhagavā) Puññatthiko yajati puññapekkho; Dadaṁ paresaṁ idha annapānaṁ, Ārādhaye dakkhiṇeyyebhi tādi”.</p>
+<p class="pali">“Yo yācayogo dānapati gahaṭṭho, (iti māgho māṇavo) Puññatthiko yajati puññapekkho; Dadaṁ paresaṁ idha annapānaṁ, Akkhāhi me bhagavā dakkhiṇeyye”.</p>
+<p class="pali">“Ye ve asattā vicaranti loke, Akiñcanā kevalino yatattā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye sabbasaṁyojanabandhanacchidā, Dantā vimuttā anīghā nirāsā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye sabbasaṁyojanavippamuttā, Dantā vimuttā anīghā nirāsā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Rāgañca dosañca pahāya mohaṁ, Khīṇāsavā vūsitabrahmacariyā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Yesu na māyā vasati na māno, Khīṇāsavā vūsitabrahmacariyā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye vītalobhā amamā nirāsā, Khīṇāsavā vūsitabrahmacariyā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye ve na taṇhāsu upātipannā, Vitareyya oghaṁ amamā caranti; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Yesaṁ taṇhā natthi kuhiñci loke, Bhavābhavāya idha vā huraṁ vā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye kāme hitvā agahā caranti, Susaññatattā tasaraṁva ujjuṁ; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye vītarāgā susamāhitindriyā, Candova rāhuggahaṇā pamuttā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Samitāvino vītarāgā akopā, Yesaṁ gatī natthidha vippahāya; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Jahitvā jātimaraṇaṁ asesaṁ, Kathaṅkathiṁ sabbamupātivattā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye attadīpā vicaranti loke, Akiñcanā sabbadhi vippamuttā; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Ye hettha jānanti yathā tathā idaṁ, Ayamantimā natthi punabbhavoti; Kālena tesu habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha.</p>
+<p class="pali">Yo vedagū jhānarato satīmā, Sambodhipatto saraṇaṁ bahūnaṁ; Kālena tamhi habyaṁ pavecche, Yo brāhmaṇo puññapekkho yajetha”.</p>
+<p class="pali">“Addhā amoghā mama pucchanā ahu, (iti māgho māṇavo) Akkhāsi me bhagavā dakkhiṇeyye; Tvañhettha jānāsi yathā tathā idaṁ, Tathā hi te vidito esa dhammo.</p>
+<p class="pali">Yo yācayogo dānapati gahaṭṭho, Puññatthiko yajati puññapekkho; Dadaṁ paresaṁ idha annapānaṁ, Akkhāhi me bhagavā yaññasampadaṁ”.</p>
+<p class="pali">“Yajassu yajamāno, (māghāti bhagavā) Sabbattha ca vippasādehi cittaṁ; Ārammaṇaṁ yajamānassa yañño, Ettha patiṭṭhāya jahāti dosaṁ.</p>
+<p class="pali">So vītarāgo pavineyya dosaṁ, Mettaṁ cittaṁ bhāvayamappamāṇaṁ; Rattindivaṁ satatamappamatto, Sabbā disā pharati appamaññaṁ”.</p>
+<p class="pali">“Ko sujjhati muccati bajjhatī ca, Kenattanā gacchati brahmalokaṁ; Ajānato me muni brūhi puṭṭho, Bhagavā hi me sakkhi brahmajjadiṭṭho; Tuvañhi no brahmasamosi saccaṁ, Kathaṁ upapajjati brahmalokaṁ jutima”.</p>
+<p class="pali">“Yo yajati tividhaṁ yaññasampadaṁ, (māghāti bhagavā) Ārādhaye dakkhiṇeyyebhi tādi; Evaṁ yajitvā sammā yācayogo, Upapajjati brahmalokanti brūmī”ti.</p>
+<p class="pali">Evaṁ vutte, māgho māṇavo bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama …pe… ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti. Māghasuttaṁ pañcamaṁ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.5/pli/ms" target="_blank" rel="noopener">SuttaCentral snp3.5</a></span>
+</div></div>
+</details>
+
 ## Đọc từng đoạn
 
 **Câu hỏi về phước (văn xuôi).** Māgha nói mình tầm cầu của cải "một cách chân chánh" và cho từ một người đến "nhiều người hơn nữa", rồi hỏi "phải chăng tôi tạo ra được nhiều phước báu?" Đức Phật đáp: "ngươi tạo ra được nhiều phước báu."

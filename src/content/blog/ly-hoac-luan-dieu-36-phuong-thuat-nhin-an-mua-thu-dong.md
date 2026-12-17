@@ -33,6 +33,19 @@ index: false
 <p class="viet">Mâu Tử đáp: “Chỉ Nam làm Bắc tự bảo không lầm; lấy Tây làm Đông tự bảo không mê; lấy chim cú chim diều mà cười chim phượng hoàng; bắt con sâu con giun mà trêu rùa thần rồng thiêng. Con ve không ăn, quân tử không quý; ếch rắn trốn hang, thánh nhân không trọng. Khổng Tử nói: ‘Tính của trời đất con người là quý’. Chưa từng nghe tôn sùng ve rắn vậy.</p>
 <span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
 
+## Toàn văn điều 36
+
+<div class="kinh"><div class="kinh-head">Điều 36 - Hoằng Minh Tập (T2102), trọn văn</div><div class="kinh-body">
+<p class="han">問曰。神仙之術秋冬不食。或入室累旬而不出。可謂[＊]憺怕之至也。僕以為可尊而貴。殆佛道之不若乎。牟子曰。指南為北自謂不惑。以西為東自謂不矇。以鵄梟而笑鳳凰。執螻蚓而調龜龍。蟬之不食君子不貴。蛙蟒穴藏聖人不重。孔子曰。天地之性人為貴。不聞尊蟬蟒也。然世人固有啖菖蒲而棄桂薑。覆甘露而啜酢漿者矣。毫毛雖小視之可察。太山之大背之不見。志有留與不留。意有銳與不銳。魯尊季氏卑仲尼。吳賢宰嚭不肖子胥。子之所疑不亦宜乎。</p>
+<span class="kinh-cite">Hán: CBETA, T52, no. 2102, p. 6c18-c28 (<a href="https://cbetaonline.dila.edu.tw/zh/T2102_001" target="_blank" rel="noopener">CBETA T2102_001</a>)</span></div></div>
+
+<div class="kinh"><div class="kinh-head">Điều 36 - Lý Hoặc Luận (bản Việt), trọn văn</div><div class="kinh-body">
+<p class="viet">Hỏi: “Phương thuật thần tiên mùa thu mùa đông không ăn, hoặc vào phòng mười ngày không ra, có thể gọi là điềm đạm đến cùng cực. Tôi cho là đáng tôn đáng quý, hẳn là Phật đạo không bằng chăng?”</p>
+<p class="viet">Mâu Tử đáp: “Chỉ Nam làm Bắc tự bảo không lầm; lấy Tây làm Đông tự bảo không mê; lấy chim cú chim diều mà cười chim phượng hoàng; bắt con sâu con giun mà trêu rùa thần rồng thiêng. Con ve không ăn, quân tử không quý; ếch rắn trốn hang, thánh nhân không trọng. Khổng Tử nói: ‘Tính của trời đất con người là quý’. Chưa từng nghe tôn sùng ve rắn vậy. Nhưng người đời vốn có kẻ ăn xương bồ mà bỏ quế gừng, đổ cam lộ mà húp nước giấm vậy. Sợi lông mảy tuy nhỏ nhìn vào có thể xét rõ; núi Thái Sơn tuy lớn quay lưng lại thì không thấy. Chí có đọng lại hay không, ý có sắc bén hay không; nước Lỗ tôn họ Quý hạ Trọng Ni, nước Ngô cho Tể Phỉ là hiền cho Tử Tư là bất tài. Sự nghi ngờ của ông chẳng phải cũng hợp lý sao?”</p>
+<span class="kinh-cite">Việt: bản dịch Lý Hoặc Luận (<a href="https://vi.wikisource.org/wiki/Biên_dịch:Lý_Hoặc_Luận" target="_blank" rel="noopener">bản gốc</a>); trích nguyên văn một phần</span></div></div>
+
+**Dẫn giải:** Người hỏi về phương thuật thần tiên nhịn ăn mùa thu đông, vào phòng kín nhiều tuần. Mâu Tử ví như chỉ Nam làm Bắc mà tự bảo không lầm; những thuật ấy không đem lại giải thoát.
+
 ## Đọc điều này thế nào
 
 Lý Hoặc Luận là văn bản biện luận: Mâu Tử thường dẫn Lão Tử, Khổng Tử, Kinh Thi, Kinh Thư để chứng minh đạo Phật không trái với truyền thống Trung Hoa. Vì vậy nên đọc như chứng tích về cuộc gặp gỡ Phật, Nho, Đạo ở Giao Chỉ thời Hán, hơn là trình bày giáo lý Phật giáo đầy đủ. Bản Việt là bản lưu hành phổ biến; khi cần trích dẫn học thuật nên đối chiếu thêm bản Lê Mạnh Thát.

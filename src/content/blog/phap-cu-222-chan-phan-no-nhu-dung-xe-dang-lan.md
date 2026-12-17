@@ -48,6 +48,17 @@ Rồi bà vẫn khóc, vì nhà mình đã bị phá. Đức Phật bảo đừn
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhuế năng tự chế, như chỉ bôn xa, thị vi thiện ngự, khí minh nhập minh.</em><br/>
 <strong>Nghĩa từ:</strong> 恚 <em>nhuế</em> = sân giận · 自制 <em>tự chế</em> = tự kìm giữ · 止 <em>chỉ</em> = dừng lại · 奔車 <em>bôn xa</em> = xe đang lao · 善御 <em>thiện ngự</em> = người đánh xe giỏi · 棄冥 <em>khí minh</em> = bỏ chỗ tối · 入明 <em>nhập minh</em> = vào chỗ sáng</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 222: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Aññatarabhikkhuvatthu<br/>Yo ve uppatitaṁ kodhaṁ,<br/>rathaṁ bhantaṁva vāraye;<br/>Tamahaṁ sārathiṁ brūmi,<br/>rasmiggāho itaro jano.</p>
+<p class="viet">Ai chận được phẫn nộ,<br/>Như dừng xe đang lăn,<br/>Ta gọi người đánh xe,<br/>Kẻ khác, cầm cương hờ.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp222/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Hình ảnh trong kệ rất cụ thể: cơn giận "bốc lên" (<span class="pali">uppatita</span>) giống chiếc xe đã lăn bánh, đang trượt đi theo đà. Người thật sự là <span class="pali">sārathi</span>, người đánh xe, là người dừng được nó ngay lúc ấy. Còn những người khác - <span class="pali">rasmiggāho</span> - chỉ là "người cầm dây cương": tay có nắm cương thật, nhưng xe chạy đâu thì theo đó.

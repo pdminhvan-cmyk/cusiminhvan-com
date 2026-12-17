@@ -49,6 +49,17 @@ Rời chỗ Phật, Đề-bà-đạt-đa gặp Tôn giả A-nan đang khất th�
 
 <p class="kinh-note">Bản Hán 法句經 nói cùng một ý nhưng đổi góc nhìn: <em>"Việc ác làm nguy hại thân mình, kẻ ngu lại tưởng là dễ; việc lành mới thật khéo giữ yên thân, kẻ ngu lại cho là khó."</em> Cái "dễ – khó" trong câu Pāḷi là chuyện tay làm; cái "dễ – khó" trong câu Hán nhấn thêm vào sự lầm tưởng của người ngu — nhưng lõi vẫn là một với kệ Pāḷi.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 163: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Saṅghabhedaparisakkanavatthu<br/>Sukarāni asādhūni,<br/>attano ahitāni ca;<br/>Yaṁ ve hitañca sādhuñca,<br/>taṁ ve paramadukkaraṁ.</p>
+<p class="viet">Dễ làm các điều ác,<br/>Dễ làm tự hại mình.<br/>Còn việc lành, việc tốt,<br/>Thật tối thượng khó làm.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp163/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Bài kệ đặt hai vế rất gọn mà rất nặng. Vế đầu — <span class="pali">sukarāni asādhūni, attano ahitāni</span> — nói rằng những điều <span class="pali">asādhu</span> (xấu, bất thiện) và <span class="pali">ahita</span> (bất lợi, hại cho chính mình) lại là những điều <span class="pali">sukara</span> (dễ làm). Vế sau lật ngược: điều <span class="pali">hita</span> (lợi ích) và <span class="pali">sādhu</span> (lành, tốt) mới là <span class="pali">paramadukkara</span> — **khó làm bậc nhất.**

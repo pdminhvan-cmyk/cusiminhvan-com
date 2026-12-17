@@ -47,6 +47,17 @@ Khi chuyện đến tai Đức Phật, Ngài gọi họ lại và dạy: *"Này 
 
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà chọn một câu đồng nghĩa trong phẩm La-hán, giữ nguyên hình ảnh cốt lõi: tâm đã sạch, không còn tham đắm, vượt khỏi si mê <em>"như con nhạn bỏ ao"</em> (<span class="han">如鴈棄池</span>) — trùng với vế Pāḷi <span class="pali">Haṁsāva pallalaṁ hitvā</span> (như thiên nga rời ao). Một chỗ khác biệt nhỏ về chữ: Pāḷi dùng <span class="pali">haṁsa</span> và bản Việt dịch là "ngỗng trời", còn bản Hán dùng chữ <span class="han">鴈</span> (nhạn) — cùng chỉ loài chim nước bay theo mùa, không phải sai khác về nghĩa.</p>
 
+## Toàn văn
+
+<!-- bu-pali-toanvan -->
+<details open><summary>Toàn văn Pháp Cú kệ 91: Pāḷi (Mahāsaṅgīti) và bản Việt Hòa thượng Thích Minh Châu</summary>
+<div class="kinh"><div class="kinh-body">
+<p class="pali">Mahākassapattheravatthu<br/>Uyyuñjanti satīmanto,<br/>na nikete ramanti te;<br/>Haṁsāva pallalaṁ hitvā,<br/>okamokaṁ jahanti te.</p>
+<p class="viet">Tự sách tấn, chánh niệm,<br/>Không thích cư xá nào,<br/>Như ngỗng trời rời ao,<br/>Bỏ sau mọi trú ẩn.</p>
+<span class="kinh-cite">Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/dhp91/pli/ms" target="_blank" rel="noopener">SuttaCentral</a> · Việt: bản dịch Hòa thượng Thích Minh Châu</span>
+</div></div>
+</details>
+
 ## Ý nghĩa
 
 Câu kệ mở bằng hai nét của bậc đã tu tập: <span class="pali">uyyuñjanti</span> — luôn gắng sức, tinh cần, không buông lung; và <span class="pali">satīmanto</span> — người có chánh niệm. Hai nét ấy đi liền nhau: chính nhờ niệm sáng mà sự tinh cần không thành cuồng nhiệt mù quáng, và chính nhờ tinh cần mà niệm không rơi vào trì trệ. Bản dịch Việt gói lại trong một dòng rất gọn: "Tự sách tấn, chánh niệm" — tự thúc mình tới, mà tỉnh.
