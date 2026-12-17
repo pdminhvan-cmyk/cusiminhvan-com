@@ -27,6 +27,11 @@ Phần này gồm thi ca 39 đến 48 theo cách chia của bản Việt. Mỗi 
 
 ### Thi ca 39
 
+<div class="kinh"><div class="kinh-head">Thi ca 39 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">心是根法是塵<br>兩種猶如鏡上痕<br>痕垢盡除光始現<br>心法雙忘性即真</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Tâm chị căn, Pháp thị trần<br>Lưỡng chủng du như cảnh thượng ngân<br>Ngân cấu tận trừ quang thỉ hiện<br>Tâm Pháp song vong tánh tức chân</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 39 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tâm chủ động, nảy sinh nhiều thọ tưởng</p>
 <p class="viet">Gọi là CĂN, vì hay sinh chi mạt quả hoa</p>
@@ -42,6 +47,11 @@ Tâm chủ động sinh thọ tưởng nên gọi là căn, núi rừng sông đ
 
 ### Thi ca 40
 
+<div class="kinh"><div class="kinh-head">Thi ca 40 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">嗟末法惡時世<br>眾生福薄難調制<br>去聖遠兮邪見深<br>魔強法弱多恐害<br>聞說如來頓教門<br>恨不滅除令瓦碎</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Ta mạt pháp! Ác thời thế!<br>Chúng sinh phước bạc nan điều chế<br>Khứ thánh diêu hề tà kiến thâm<br>Ma cường pháp nhược đa oan hại<br>Văn thuyết Như Lai đốn giáo môn<br>Hận bất diệt trừ như ngỏa toái</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 40 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Ôi! Mạt pháp, cõi đời nhiều trược ác</p>
 <p class="viet">Những chúng sinh phước mỏng khó dạy răn</p>
@@ -55,6 +65,11 @@ Kệ than thời mạt pháp nhiều trược ác, chúng sinh phước mỏng k
 
 ### Thi ca 41
 
+<div class="kinh"><div class="kinh-head">Thi ca 41 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">作在心殃在身<br>不須冤訴更尤人<br>欲得不招無間業<br>莫謗如來正法輪</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Tác hại tâm, ương tại thân<br>Bất tu oan tố cánh vưu nhân<br>Dục đắc bất chiêu vô gián nghiệp<br>Mạc báng Như Lai chánh pháp luân</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 41 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Dấy khởi niệm, dữ lành TÂM chủ động</p>
 <p class="viet">Nghiệp hiện hành, THÂN chịu hậu quả kia</p>
@@ -65,6 +80,11 @@ Kệ than thời mạt pháp nhiều trược ác, chúng sinh phước mỏng k
 Khởi niệm lành dữ là do tâm chủ động, nghiệp hiện hành thì thân chịu quả. Kệ dặn đừng trách ai, đừng đổ lỗi; muốn tránh nghiệp vô gián thì hãy tu học chánh pháp Như Lai.
 
 ### Thi ca 42
+
+<div class="kinh"><div class="kinh-head">Thi ca 42 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">旃檀林無雜樹<br>欝密森沈師子住<br>境靜林間獨自遊<br>走獸飛禽皆遠去</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Chiên đàn lâm vô tạp thọ<br>Uất mật sum trầm sư tử trụ<br>Cảnh tĩnh lâm nhàn độc tự du<br>Tẩu thú phi cầm giai viễn khứ</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 42 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Rừng cây quí, thuần chiên đàn không tạp</p>
@@ -77,6 +97,11 @@ Rừng chiên đàn thuần không cây tạp, sư tử vương một mình ở 
 
 ### Thi ca 43
 
+<div class="kinh"><div class="kinh-head">Thi ca 43 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">師子兒眾隨後<br>三歲便能大哮吼<br>若是野干逐法王<br>百年妖怪虛開口</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Sư tử nhi chúng tùy hậu<br>Tam tuế tiện năng đại hao hống<br>Nhược thị giả can trục Pháp vương<br>Bách niên yêu quái hư khai khẩu !</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 43 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Giống sư tử, sinh ra con, nòi sư tử</p>
 <p class="viet">Ba tuổi năm, gầm rung chuyển núi rừng xanh</p>
@@ -88,6 +113,11 @@ Nòi sư tử sinh ra sư tử, ba tuổi gầm đã rung chuyển núi rừng. 
 
 ### Thi ca 44
 
+<div class="kinh"><div class="kinh-head">Thi ca 44 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">圓頓教勿人情<br>有疑不決直須爭<br>不是山僧逞人我<br>修行恐落斷常坑</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Viên đốn giáo vật nhân tình<br>Hữu nghi bất quyết trực tu tranh<br>Bất thị sơn tăng sính nhân ngã<br>Tu hành khủng lạc đoạn thường khanh</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 44 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Pháp Viên Đốn, thuyết phải là trực thuyết</p>
 <p class="viet">Ai hoài nghi, mời tranh luận phân minh</p>
@@ -98,6 +128,11 @@ Nòi sư tử sinh ra sư tử, ba tuổi gầm đã rung chuyển núi rừng. 
 Pháp viên đốn phải nói thẳng, ai nghi thì mời tranh luận cho rõ. Người nói không tự tôn để lòe đời, vì chấp nhân ngã thì dễ rơi vào hố thường kiến, đoạn kiến.
 
 ### Thi ca 45
+
+<div class="kinh"><div class="kinh-head">Thi ca 45 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">非不非，是不是<br>差之毫釐失千里<br>是則龍女頓成佛<br>非則善星生陷墜</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Thị bất thị, phi bất phi<br>Sai chi hào ly thất thiên lý<br>Thị tắc long nữ đốn thành Phật<br>Phi tắc thiện tinh sanh hãm trụy</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 45 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Gọi là THỊ, không tướng mạo lấy chi làm chuẩn!</p>
@@ -114,6 +149,11 @@ Nói thị hay phi đều không có tướng mạo để làm chuẩn, mà nhâ
 
 ### Thi ca 46
 
+<div class="kinh"><div class="kinh-head">Thi ca 46 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">吾早年來積學問<br>亦曾討疏尋經論<br>分別名相不知休<br>却被如來苦訶責<br>數他珍寶有何益<br>入海算沙徒自困<br>從來蹭蹬覺虛行<br>多年枉作風塵客</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Ngô tảo niên lai tích học vấn<br>Diệc tằng thảo sớ tầm kinh luận<br>Phân biệt danh tướng bất tri hưu<br>Khước bị Như Lai khổ ha trách<br>Sổ tha trân bảo hữu hà ích<br>Nhập hải toán sa đồ tự bì<br>Tùng lai tắng đắng giác hư hành<br>Đa niên uổng tác phong trần khách</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 46 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Trong quá khứ, tôi mang danh nghe nhiều học rộng</p>
 <p class="viet">Từng dịch kinh, giải luận bấy lâu nay</p>
@@ -129,6 +169,11 @@ Người nói tự kể thuở trước nổi tiếng học rộng, dịch kinh 
 
 ### Thi ca 47
 
+<div class="kinh"><div class="kinh-head">Thi ca 47 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">種性邪錯知解<br>不達如來圓頓制<br>二乘精進勿道心<br>外道聰明無智慧<br>亦愚癡亦小騃<br>空拳指上生實解<br>執指為月枉施功<br>根境法中虛揑怪</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Chủng tánh tà, thố tri giải<br>Bất đạt Như Lai viên đốn giáo<br>Nhị thừa tinh tấn vật đạo tâm<br>Ngoại đạo thông minh vô trí tuệ<br>Diệc ngu si, diệc tiểu ngải<br>Không quyền chỉ thượng sinh thực giải<br>Chấp chỉ vi nguyệt uổng thi công<br>Căn cảnh pháp trung hư niết quái</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 47 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tà chủng tánh, thường hiểu sai chánh giáo</p>
 <p class="viet">Pháp ĐỐN VIÊN; Như Lai dạy khó tiếp thu</p>
@@ -143,6 +188,11 @@ Người nói tự kể thuở trước nổi tiếng học rộng, dịch kinh 
 Tà chủng tánh thường hiểu sai chánh giáo, khó tiếp nhận pháp đốn viên; Nhị thừa kém đạo tâm, ngoại đạo thông minh mà không trí tuệ. Còn hạng ngu si nhìn ngón tay tưởng đã thấy trăng, hiểu căn cảnh mơ hồ như người lòa mắt.
 
 ### Thi ca 48
+
+<div class="kinh"><div class="kinh-head">Thi ca 48 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">不見一法即如來<br>方得名為觀自在<br>了即業障本來空<br>未了應須還夙債</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Bất kiến nhất pháp tức Như Lai<br>Phương đắc danh vi quán tự tại<br>Liễu tức nghiệp chướng bổn lai không<br>Vị liễu ưng tu hoàn túc trái</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 48 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Bằng Phật nhãn, CẢNH CĂN là huyễn</p>

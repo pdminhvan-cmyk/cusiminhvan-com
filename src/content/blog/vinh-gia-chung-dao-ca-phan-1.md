@@ -27,6 +27,11 @@ Phần này gồm thi ca 1 đến 10 theo cách chia của bản Việt. Mỗi t
 
 ### Thi ca 1
 
+<div class="kinh"><div class="kinh-head">Thi ca 1 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">君不見<br>絕學無為閒道人<br>不除妄想不求真<br>無明實性即佛性<br>幻化空身即法身<br>法身覺了無一物<br>本源自性天真佛<br>五陰浮雲空去來<br>三毒水泡虛出沒</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>QUÂN BẤT KIẾN!<br>Tuyệt học vô vi nhàn đạo nhân<br>Bất trừ vọng tường bất cầu chân<br>Vô minh thực tánh tức Phật tánh<br>Ảo hóa không thân tức pháp thân<br>Pháp thân giác liễu vô nhất vật<br>Bản nguyên tự tánh thiên chân Phật<br>Ngũ uẩn phù hư không khứ lai<br>Tam độc thủy bào hư xuất một</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 1 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Ai có biết !</p>
 <p class="viet">Bậc tuyệt học vô vi nhàn đạo</p>
@@ -55,6 +60,11 @@ Thi ca mở đầu nêu chân dung bậc tuyệt học vô vi nhàn đạo: khô
 
 ### Thi ca 2
 
+<div class="kinh"><div class="kinh-head">Thi ca 2 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">證實相無人法<br>剎那滅却阿鼻業<br>若將妄語誑眾生<br>自招拔舌塵沙劫</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Chứng thực tướng vô nhơn pháp<br>Sát na diệt khước a tỳ nghiệp<br>Nhược tương vọng ngữ cuống chúng sanh<br>Tự chiêu bạt thiệt trần sa kiếp</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 2 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Chứng "thật tướng" thấy rõ cõi đời "vô tướng"</p>
 <p class="viet">VÔ TƯỚNG đồng với "vạn pháp giai không"</p>
@@ -70,6 +80,11 @@ Thi ca mở đầu nêu chân dung bậc tuyệt học vô vi nhàn đạo: khô
 
 ### Thi ca 3
 
+<div class="kinh"><div class="kinh-head">Thi ca 3 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">頓覺了如來禪<br>六度萬行體中圓<br>夢裏明明有六趣<br>覺後空空無大千</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Bốn giác liễu Như Lai thiền<br>Lục độ vạn hạnh thể trung viên<br>Mộng lý minh minh hữu lục thú<br>Giác hậu không không vô đại thiên</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 3 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Thoắt chứng nhập NHƯ LAI thiền định</p>
 <p class="viet">Vạn hạnh tròn mà lục độ cũng châu viên</p>
@@ -80,6 +95,11 @@ Thi ca mở đầu nêu chân dung bậc tuyệt học vô vi nhàn đạo: khô
 Thoắt chứng nhập Như Lai thiền thì vạn hạnh tròn và lục độ cũng châu viên. Bản dịch đặt hai cảnh đối nhau: còn mộng thì thấy sáu nẻo luân hồi, tỉnh rồi thì cõi Ta-bà không còn dấu vết.
 
 ### Thi ca 4
+
+<div class="kinh"><div class="kinh-head">Thi ca 4 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">無罪福無損益<br>寂滅性中莫問覓<br>比來塵鏡未曾磨<br>今日分明須剖析</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Vô tội phước, vô tổn ích<br>Tịch diệt tánh trung mạc vấn mịch<br>Tỉ lai trần kính vị tằng ma<br>Kim nhật phân minh tu phẫu tích</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 4 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tội là chi, phước lại là chi?</p>
@@ -98,6 +118,11 @@ Ba câu hỏi liên tiếp về tội phước, thiện ác cho thấy hai danh 
 
 ### Thi ca 5
 
+<div class="kinh"><div class="kinh-head">Thi ca 5 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">誰無念誰無生<br>若實無生無不生<br>喚取機關木人問<br>求佛施功早晚成</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Thùy vô niệm? Thùy vô sanh?<br>Nhược thực vô sanh vô bất sanh<br>Hoán thủ cơ quan mộc nhân vấn<br>Cầu Phật thi công tảo vãn thành</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 5 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Ai là người thường ước mơ vô niệm</p>
 <p class="viet">Ai là người hằng mong đạt đến vô sanh</p>
@@ -112,6 +137,11 @@ Ba câu hỏi liên tiếp về tội phước, thiện ác cho thấy hai danh 
 Thi ca hỏi ai là người mong vô niệm, mong vô sanh, rồi chỉ ra rằng mong cầu như vậy là cuồng vọng, chẳng khác hóa đá một kiếp người linh động. Câu hỏi ông người máy bao giờ thành quả Bồ-đề tự nó đã là câu trả lời.
 
 ### Thi ca 6
+
+<div class="kinh"><div class="kinh-head">Thi ca 6 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">放四大莫把捉<br>寂滅性中隨飲啄<br>諸行無常一切空<br>即是如來大圓覺</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Phóng tứ đại mạc bả tróc<br>Tịch diệt tánh trung tùy ẩm trác<br>Chư hạnh vô thường nhất thiết không<br>Tức Thị Như Lai Đại Viên Giác</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 6 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Thân tứ đại đừng sanh tâm chấp đắm</p>
@@ -128,6 +158,11 @@ Thi ca hỏi ai là người mong vô niệm, mong vô sanh, rồi chỉ ra rằ
 
 ### Thi ca 7
 
+<div class="kinh"><div class="kinh-head">Thi ca 7 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">決定說表真僧<br>有人不肯任情徵<br>直截根源佛所印<br>摘葉尋枝我不能</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Quyết định thuyết, biểu chân tăng<br>Hữu nhơn bất khẳng nhiệm tình trung<br>Trực triệt căn nguyên Phật sở ấn<br>Trích diệp tầm chi ngã bất năng!</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 7 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Nếu được nói, tôi lập trường thẳng thắng</p>
 <p class="viet">Để tỏ ra, lời của một chân tăng</p>
@@ -142,6 +177,11 @@ Thi ca hỏi ai là người mong vô niệm, mong vô sanh, rồi chỉ ra rằ
 Người nói tự nhận lập trường thẳng thắn của một chân tăng, dù huynh đệ nghịch ý trách móc cũng cam chịu. Điều được chọn là căn nguyên liễu nghĩa thượng thừa mà Phật Tổ đã dạy, không phải chuyện ba hoa vặt vãnh.
 
 ### Thi ca 8
+
+<div class="kinh"><div class="kinh-head">Thi ca 8 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">摩尼珠人不識<br>如來藏裏親收得<br>六般神用空不空<br>一顆圓光色非色</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Ma Ni Châu, nhân bất thức<br>Như Lai tàng lý thân thâu đắc<br>Lục ban thần dụng không bất không<br>Nhất lỏa viên quang sắc phi sắc</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 8 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tâm trong sáng người người ai cũng có</p>
@@ -158,6 +198,11 @@ Tâm trong sáng ai cũng có, được ví với ngọc Ma-ni, ngọc Như Ý, 
 
 ### Thi ca 9
 
+<div class="kinh"><div class="kinh-head">Thi ca 9 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">淨五眼得五力<br>唯證乃知難可測<br>鏡裏看形見不難<br>水中捉月爭拈得</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Tịnh ngũ nhãn, đắc ngũ lực<br>Duy chứng nãi tri nan khả trắc<br>Kính lý khán hình kiến bất nan<br>Thủy trung tróc nguyệt tranh niêm đắc</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 9 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tịnh ngũ nhãn, sẽ kéo thêm ngũ lực</p>
 <p class="viet">Chung môi trường mới biết được diệu dụng kia</p>
@@ -168,6 +213,11 @@ Tâm trong sáng ai cũng có, được ví với ngọc Ma-ni, ngọc Như Ý, 
 Tịnh ngũ nhãn thì có thêm ngũ lực, và chỉ người cùng cảnh giới mới biết diệu dụng ấy. Bản dịch đối hai hình ảnh: ngắm thân trong kính là việc dễ, còn giành trăng dưới đáy nước thì còn xa.
 
 ### Thi ca 10
+
+<div class="kinh"><div class="kinh-head">Thi ca 10 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">常獨行常獨步<br>達者同遊涅槃路<br>調古神清風自高<br>貌顇骨剛人不顧</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Thường độc hành, thường độc bộ<br>Đạt giả đồng du Niết bàn lộ<br>Điệu cổ thần thanh phong tự cao<br>Mạo tụy cốt cang nhân bất cố</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 10 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tôi chấp nhận cô đơn trên đường đạo</p>

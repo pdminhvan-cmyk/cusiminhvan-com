@@ -27,6 +27,11 @@ Phần này gồm thi ca 21 đến 30 theo cách chia của bản Việt. Mỗi 
 
 ### Thi ca 21
 
+<div class="kinh"><div class="kinh-head">Thi ca 21 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">覺即了不施功<br>一切有為法不同<br>住相布施生天福<br>猶如仰箭射虛空<br>勢力盡箭還墜<br>招得來生不如意<br>爭似無為實相門<br>一超直入如來地</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Giác tức liễu, bất thi công<br>Nhất thiết hữu vi pháp bất đồng<br>Trụ tướng bố thí sanh thiên phước<br>Do như ngưỡng tiễn xạ hư không<br>Thế lực tận, tiễn hoàn trụy<br>Chiêu đắc lai sanh bất như ý<br>Tranh tự vô vi thật tướng môn<br>Nhất siêu trực nhập Như Lai địa.</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 21 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Giác là hết, chẳng cần tu với chứng!</p>
 <p class="viet">Pháp hữu vi nhiều lắm kể sao cùng</p>
@@ -41,6 +46,11 @@ Phần này gồm thi ca 21 đến 30 theo cách chia của bản Việt. Mỗi 
 Giác là xong, không cần tu chứng thêm, còn pháp hữu vi thì nhiều vô số. Bố thí còn tâm chấp thì phước sanh cõi trời, phước hết lại rơi vào đời không như ý, như mũi tên bắn lên hư không hết sức thì rớt. Sao bằng thẳng vào thật tướng môn, một nhảy đến ngay đất Phật.
 
 ### Thi ca 22
+
+<div class="kinh"><div class="kinh-head">Thi ca 22 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">但得本莫愁末<br>如淨瑠璃含寶月<br>既能解此如意珠<br>自利利他終不竭</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Đản đắc bổn, mạc sầu mạt<br>Như tịnh lưu ly hàm bảo nguyệt<br>Ký năng giải thử như ý châu<br>Tự lợi, lợi tha chung bất kiệt</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 22 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Cần ôm gốc, quan tâm chi cành ngọn</p>
@@ -57,6 +67,11 @@ Cốt yếu là ôm lấy gốc, gốc vững thì cành ngọn tự sum suê, n
 
 ### Thi ca 23
 
+<div class="kinh"><div class="kinh-head">Thi ca 23 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">江月照松風吹<br>永夜清宵何所為<br>佛性戒珠心地印<br>霧露雲霞體上衣</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Giang nguyệt chiếu, tòng phong xuy<br>Vĩnh dạ thanh tiêu hà sở vi?<br>Phật tánh giới châu tâm địa ấn<br>Vụ lộ vâ hà thể thượng y</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 23 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Trăng vằng vặc, lung linh vờn đáy nước</p>
 <p class="viet">Gió ngọn tùng, nghe như cật vấn lương tri</p>
@@ -71,6 +86,11 @@ Cốt yếu là ôm lấy gốc, gốc vững thì cành ngọn tự sum suê, n
 Cảnh trăng sông, gió tùng như lời tra vấn lương tri, và câu đáp là Phật tánh, giới châu đã in sâu vào tâm địa. Người tu lấy ráng mây làm áo, sương mù làm màn, ôm Phật tánh và giới châu làm bạn đường.
 
 ### Thi ca 24
+
+<div class="kinh"><div class="kinh-head">Thi ca 24 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">降龍鉢解虎錫<br>兩鈷金環鳴歷歷<br>不是標形虛事持<br>如來寶杖親蹤跡</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Hàng long bát, giải hổ tích<br>Lưỡng cô kim hoàn minh lịch lịch<br>Bất thị tiêu hình hư sự trì<br>Như Lai bảo trượng thân tung tích</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 24 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Gậy đuổi cọp, đến nay còn chứng tích</p>
@@ -87,6 +107,11 @@ Bình bát thu rồng, tích trượng giải cọp là kỷ vật người xưa
 
 ### Thi ca 25
 
+<div class="kinh"><div class="kinh-head">Thi ca 25 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">不求真不斷妄<br>了知二法空無相<br>無相無空無不空<br>即是如來真實相</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Bất cầu chân, bất đoạn vọng<br>Liễu tri nhị pháp không vô tướng<br>Vô tướng vô không vô bất không<br>Tức thị Như Lai chân thực tướng</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 25 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Chân đạo sĩ chẳng cầu chân bỏ vọng</p>
 <p class="viet">Vốn biết rằng: Chân, vọng không có gì!</p>
@@ -102,6 +127,11 @@ Chân đạo sĩ không cầu chân bỏ vọng, vì chân vọng vốn không c
 
 ### Thi ca 26
 
+<div class="kinh"><div class="kinh-head">Thi ca 26 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">心鏡明鑒無礙<br>廓然瑩徹周沙界<br>萬象森羅影現中<br>一顆圓光非內外</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Tâm cảnh minh, giám vô ngại<br>Hoát nhiên huýnh triệt châu sa giới<br>Vạn tượng sum la ảnh hiện trung<br>Nhất lỏa viên quang phi nội ngoại</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 26 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Gương tâm sáng, rõ soi không ngăn ngại</p>
 <p class="viet">Thoắt ngộ rồi, thu hết thế giới hằng sa</p>
@@ -112,6 +142,11 @@ Chân đạo sĩ không cầu chân bỏ vọng, vì chân vọng vốn không c
 Gương tâm sáng soi không ngăn ngại, ngộ rồi thì thu hết thế giới hằng sa. Vạn tượng sum la là ảnh hiện của tâm, và khi có tuệ giác thì trong ngoài không còn ranh giới.
 
 ### Thi ca 27
+
+<div class="kinh"><div class="kinh-head">Thi ca 27 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">豁達空撥因果<br>莽莽蕩蕩招殃禍<br>棄有著空病亦然<br>還如避溺而投火</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Hoát đạt không bát nhân quả<br>Mảng mảng đãng đãng chiêu ương họa<br>Khí hữu trước vô bệnh diệc nhiên<br>Hoàn như tịch nhi đầu hỏa</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 27 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Kẻ thiển trí, chủ trương: RỖNG TUẾCH</p>
@@ -128,6 +163,11 @@ Kẻ thiển trí chủ trương rỗng tuếch, cho rằng nhân quả cũng kh
 
 ### Thi ca 28
 
+<div class="kinh"><div class="kinh-head">Thi ca 28 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">捨妄心取真理<br>取捨之心成巧偽<br>學人不了用修行<br>深成認賊將為子</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Xả vọng tâm, thủ chân lý<br>Thủ xả chi tâm thành xảo ngụy<br>Học nhân bất liễu dụng tu hành<br>Chân thành nhận tặc tương vi tử</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 28 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Bỏ tâm vọng. Vọng tìm không có</p>
 <p class="viet">Chân lý tìm? Chân lý biết ở đâu?</p>
@@ -139,6 +179,11 @@ Bỏ vọng thì vọng tìm không có, tìm chân thì chân lý không biết
 
 ### Thi ca 29
 
+<div class="kinh"><div class="kinh-head">Thi ca 29 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">損法財滅功德<br>莫不由斯心意識<br>是以禪門了却心<br>頓入無生知見力</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Tổn Pháp tài, diệt công đức<br>Mạc bất do tư tâm ý thức<br>Thị dĩ thiền môn liễu khước tâm<br>Đốn nhập vô sinh tri kiến lực</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 29 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Công đức giảm, pháp tài sa sút mãi</p>
 <p class="viet">Thảy đều do: Tâm, Ý, Thức mà ra</p>
@@ -149,6 +194,11 @@ Bỏ vọng thì vọng tìm không có, tìm chân thì chân lý không biết
 Công đức giảm, pháp tài sa sút đều do tâm, ý, thức mà ra. Vì vậy Thiền đạo đối với tâm phải trực diện, un đúc sức vô sinh tri kiến.
 
 ### Thi ca 30
+
+<div class="kinh"><div class="kinh-head">Thi ca 30 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">大丈夫秉慧劍<br>般若鋒兮金剛焰<br>非但空摧外道心<br>早曾落却天魔膽</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Đại trượng phu, bỉnh tuệ kiếm<br>Bát nhã phong hề kim cang diệm<br>Phi đản năng thôi ngoại đạo tâm<br>Tảo tằng lạc khước thiên ma đảm</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 30 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Chuôi kiếm tuệ, đại trượng phu nắm lấy</p>

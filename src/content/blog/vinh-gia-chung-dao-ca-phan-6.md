@@ -27,6 +27,11 @@ Phần này gồm thi ca 49 đến 56 theo cách chia của bản Việt. Mỗi 
 
 ### Thi ca 49
 
+<div class="kinh"><div class="kinh-head">Thi ca 49 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">饑逢王饍不能飡<br>病遇醫王爭得瘥<br>在欲行禪知見力<br>火中生蓮終不壞<br>勇施犯重悟無生<br>早時成佛于今在</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Cơ phùng ngọc thiện bất năng xan<br>Bệnh t? vương chẩm đắc ta !<br>Tại dục hành thiền tri kiến lực<br>Hỏa trung sanh liên chung bất hoại<br>Dũng thí phạm tội ngộ vô sinh<br>Tảo thời thành Phật ư kim tại</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 49 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Đói gặp cỗ không ăn sao no được !</p>
 <p class="viet">Bệnh trốn thầy (lương y) mong được lành sao</p>
@@ -40,6 +45,11 @@ Phần này gồm thi ca 49 đến 56 theo cách chia của bản Việt. Mỗi 
 
 ### Thi ca 50
 
+<div class="kinh"><div class="kinh-head">Thi ca 50 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">師子吼無畏說<br>深嗟懵懂頑皮靼<br>秖知犯重障菩提<br>不見如來開祕訣</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Sư tử hống vô úy thuyết<br>Thâm ta mông đổng ngoan bì đát<br>Chỉ tri phạm trọng chướng bồ đề<br>Bất kiến Như Lai khai bí quyết</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 50 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Phật thuyết pháp vạch ra đường vô úy</p>
 <p class="viet">Thật đáng thương cho người tim yếu, óc già suy</p>
@@ -51,6 +61,11 @@ Phật thuyết pháp mở đường vô úy, nhưng người tim yếu chỉ bi
 
 ### Thi ca 51
 
+<div class="kinh"><div class="kinh-head">Thi ca 51 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">有二比丘犯婬殺<br>波離螢光增罪結<br>維摩大士頓除疑<br>猶如赫日銷霜雪</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Hữu nhị Tỳ Khưu phạm dâm sát<br>Ba ly huỳnh quang tăng tội kiết<br>Duy ma đại sĩ đốn trừ nghi<br>Du như hách nhật tiêu sương tuyết</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 51 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Giới dâm sát có hai thầy phạm phải</p>
 <p class="viet">Ưu Ba Ly, khủng bố xử "đoạn đầu" !</p>
@@ -61,6 +76,11 @@ Phật thuyết pháp mở đường vô úy, nhưng người tim yếu chỉ bi
 Có hai thầy tỳ-kheo phạm giới dâm và sát, Tôn giả Ưu-ba-ly xử theo luật khiến hai thầy càng hoang mang. Duy-ma Đại sĩ trừ sạch mối nghi ấy như sương tan trong nắng sớm.
 
 ### Thi ca 52
+
+<div class="kinh"><div class="kinh-head">Thi ca 52 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">不思議解脫力<br>妙用恒沙也無極<br>四事供養敢辭勞<br>萬兩黃金亦銷得<br>粉骨碎身未足酬<br>一句了然超百億</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Bất tư nghì giải thoát lực<br>Diệu dụng hằng sa dã vô cực<br>Tứ sự cúng dường cảm từ lao<br>Vạn lượng huỳng kim diệc tiêu đắc<br>Phấn cốt thoái thân vị túc thù<br>Nhất cú liễ nhiên siêu bách ức</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 52 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Lực giải thoát nghĩ bàn sao cho hết</p>
@@ -77,6 +97,11 @@ Lực giải thoát bất tư nghì, diệu dụng hơn cả cát sông Hằng, 
 
 ### Thi ca 53
 
+<div class="kinh"><div class="kinh-head">Thi ca 53 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">法中王最高勝<br>恒沙如來同共證<br>我今解此如意珠<br>信受之者皆相應</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Pháp trung vương tối cao thắng<br>Hằng sa Như Lai đồng cộng chứng<br>Ngã kim giải thử Như Ý châu<br>Tín thọ chi giải giai tương ứng</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 53 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Vua các Pháp bậc tối tôn tối thắng</p>
 <p class="viet">Chư Như Lai đồng chứng địa vị nầy</p>
@@ -87,6 +112,11 @@ Lực giải thoát bất tư nghì, diệu dụng hơn cả cát sông Hằng, 
 Vua các pháp là bậc tối tôn tối thắng, chư Như Lai đồng chứng địa vị này. Người nói vừa phát hiện ngọc Như Ý, và mời ai tin nhận cùng nhau thọ dụng.
 
 ### Thi ca 54
+
+<div class="kinh"><div class="kinh-head">Thi ca 54 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">了了見無一物<br>亦無人亦無佛<br>大千沙界海中漚<br>一切聖賢如電拂<br>假使鐵輪頂上旋<br>定慧圓明終不失</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Liễu liễu kiến vô nhất vật<br>Diệc vô nhơn diệc vô Phật<br>Đại thiên sa giới hải trung âu<br>Nhất thiết thánh hiền như điện phất<br>Giả sử thiết luân đảnh thượng triền<br>Định tuệ viên minh chung bất thất</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 54 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Thấy rất rõ không hề có thật vật</p>
@@ -101,6 +131,11 @@ Thấy rõ không có một vật thật, không người, không Phật, không
 
 ### Thi ca 55
 
+<div class="kinh"><div class="kinh-head">Thi ca 55 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">日可冷月可熱<br>眾魔不能壞真說<br>象駕崢嶸謾進途<br>誰見螗蜋能拒轍</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Nhật khả lãnh nguyệt khả nhiệt<br>Chúng ma bất năng hoại chân thuyết<br>Tượng giá tranh vanh mạn tiến đồ<br>Thùy kiến đường lang năng cự triệt</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 55 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Trăng có nóng ! Mặt trời dù có lạnh !</p>
 <p class="viet">Lũ ma quân khôn xuyên tạc chân lý nầy</p>
@@ -111,6 +146,11 @@ Thấy rõ không có một vật thật, không người, không Phật, không
 Dù mặt trăng có nóng, mặt trời có lạnh, ma quân cũng không xuyên tạc được chân lý này. Như xe voi đổ dốc tiến tới, bầy bọ ngựa không sao chống nổi.
 
 ### Thi ca 56
+
+<div class="kinh"><div class="kinh-head">Thi ca 56 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">大象不遊於兔徑<br>大悟不拘於小節<br>莫將管見謗蒼蒼<br>未了吾今為君訣</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Đại tượng bất du ư thố kính<br>Đại ngộ bất câu ư tiểu tiết<br>Mạc tương quản kiến báng thương thương<br>Vị liễu ngô kim vị quân quyết</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 56 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Voi vĩ đại, không đi đường ngoằn ngoèo của thỏ</p>

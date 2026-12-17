@@ -27,6 +27,11 @@ Phần này gồm thi ca 31 đến 38 theo cách chia của bản Việt. Mỗi 
 
 ### Thi ca 31
 
+<div class="kinh"><div class="kinh-head">Thi ca 31 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">震法靁擊法鼓<br>布慈雲兮灑甘露<br>龍象蹴踏潤無邊<br>三乘五性皆醒悟</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Chấn pháp lôi, kích pháp cổ<br>Bố từ vân hề sái cam lộ<br>Long tượng xúc đạp nhuận vô biên<br>Tam thừa ngũ tánh giai tỉnh ngộ</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 31 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Vang sấm pháp, gióng lên hồi trống pháp</p>
 <p class="viet">Bủa mây từ, mưa sương ngọt nơi nơi</p>
@@ -37,6 +42,11 @@ Phần này gồm thi ca 31 đến 38 theo cách chia của bản Việt. Mỗi 
 Sấm pháp vang, trống pháp gióng, mây từ bủa mưa ngọt khắp nơi. Sự thấm nhuần ấy làm long tượng cho trời người, khiến các hạng ngũ tánh, tam thừa đều tỉnh ngộ.
 
 ### Thi ca 32
+
+<div class="kinh"><div class="kinh-head">Thi ca 32 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">雪山肥膩更無雜<br>純出醍醐我常納<br>一性圓通一切性<br>一法遍含一切法<br>一月普現一切水<br>一切水月一月攝<br>諸佛法身入我性<br>我性同共如來合</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Tuyết sơn phì nị cánh vô tạp<br>Thường xuất đề hồ ngã thường nạp<br>Nhất tánh viên thông nhất thiết tánh<br>Nhất pháp biến hàm nhất thiết Pháp<br>Nhất nguyệt phổ hiện nhất thiết thủy<br>Nhất thiết thủy nguyệt, nhất nguyệt nhiếp<br>Chư Phật Pháp thân nhập ngã tánh<br>Ngã tánh đồng cộng Như Lai hợp</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 32 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Vùng núi tuyết cỏ phì tươi tốt,</p>
@@ -55,6 +65,11 @@ Cỏ phì trên núi tuyết cho sữa thơm làm thành vị đề hồ, ví v�
 
 ### Thi ca 33
 
+<div class="kinh"><div class="kinh-head">Thi ca 33 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">一地具足一切地<br>非色非心非行業<br>一切數句非數句<br>與吾靈覺何交涉<br>彈指圓成八萬門<br>剎那滅却三祇劫</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Nhất địa cụ túc nhất thiết địa<br>Phi sắc phi tâm phi hạnh nghiệp<br>Nhất thiết số cú phi số cú<br>Dữ ngô linh giác hà giao thiệp<br>Đàn chỉ viên thành bát vạn môn<br>Sát na diệt khước tam kỳ nghiệp</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 33 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Đất một cõi cùng với đất hằng hà sa cõi</p>
 <p class="viet">Cõi nhất chân, không sắc cũng không tâm</p>
@@ -70,6 +85,11 @@ Cỏ phì trên núi tuyết cho sữa thơm làm thành vị đề hồ, ví v�
 
 ### Thi ca 34
 
+<div class="kinh"><div class="kinh-head">Thi ca 34 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">不可毀不可讚<br>體若虛空勿涯岸<br>不離當處常湛然<br>覓即知君不可見</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Bất khả hủy, bất khả tán<br>Thể nhược hư không vô nhai ngạn<br>Bất ly đường xứ thường trạm nhiên<br>Mịch tức tri quân bất năng kiến</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 34 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Tâm TĨNH ĐỊNH, có an lành ngay tại chỗ</p>
 <p class="viet">Chê hay khen, không giận cũng không mừng</p>
@@ -81,6 +101,11 @@ Tâm tĩnh định thì an lành ngay tại chỗ, khen chê không làm mừng 
 
 ### Thi ca 35
 
+<div class="kinh"><div class="kinh-head">Thi ca 35 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">取不得捨不得<br>不可得中只麼得<br>吾早曾經多劫修<br>不是等閒相誑惑</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Thủ bất đắc, xả bất đắc<br>Bất khả đắc trung chỉ ma đắc<br>Ngô tảo tằng kinh đa kiếp tu<br>Bất thị đẳng nhàn tương cuống hoặc</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 35 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Bỏ không được, lấy lại càng không được,</p>
 <p class="viet">KHÔNG ĐƯỢC gì, là cái ĐƯỢC của kẻ chân tu</p>
@@ -91,6 +116,11 @@ Tâm tĩnh định thì an lành ngay tại chỗ, khen chê không làm mừng 
 Bỏ không được, lấy cũng không được; không được gì chính là cái được của người chân tu. Người nói xác nhận đã thực hành từ nhiều kiếp, không phải ăn xổi ở thì hay nói lời dối mị.
 
 ### Thi ca 36
+
+<div class="kinh"><div class="kinh-head">Thi ca 36 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">默時說說時默<br>大施門開無壅塞<br>有人問我解何宗<br>報道摩訶般若力<br>或是或非人不識<br>逆行順行天莫測</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Mặc thời thuyết, thuyết thời mặc<br>Đại thí môn trung vô ủng tắc<br>Hữu nhân vấn ngã giải hà tông<br>Báo đạo Ma Ha Bát Nhã lực<br>Hoặc thị hoặc phi nhân bất thức<br>Thuận hành nghịch hành thiên mạc trắc</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 36 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Khi im lặng, mấy kẻ biết: đó là đang nói</p>
@@ -107,6 +137,11 @@ Im lặng có khi là đang nói, nói nhiều có khi chẳng nói gì; khi c�
 
 ### Thi ca 37
 
+<div class="kinh"><div class="kinh-head">Thi ca 37 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">建法幢立宗旨<br>明明佛勅曹溪是<br>第一迦葉首傳燈<br>二十八代西天記<br>法東流入此土<br>菩提達磨為初祖<br>六代傳衣天下聞<br>後人得道何窮數</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Kiến Pháp tràng lập tông chỉ<br>Minh minh Phật sắc tào khê thị<br>Đệ nhất Ca Diếp thủ truyền đăng<br>Nhị thập bát đại tây thiên ký<br>Pháp đông lưu nhập thử độ<br>Bồ Đề Đạt Ma vi sơ tổ<br>Lục đại truyền y thiên hạ văn<br>Hậu nhân đắc đạo hà cùng số</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
+
 <div class="kinh"><div class="kinh-head">Thi ca 37 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Dựng cờ pháp, lập ra tông chỉ</p>
 <p class="viet">Ý của Tào Khê, y lời Phật bảo ban</p>
@@ -121,6 +156,11 @@ Im lặng có khi là đang nói, nói nhiều có khi chẳng nói gì; khi c�
 Dựng cờ pháp, lập tông chỉ theo ý Tào Khê và lời Phật dạy. Kệ kể dòng truyền đăng từ Tôn giả Ca-diếp qua hai mươi tám đời Tây Thiên, rồi Tổ Bồ-đề-đạt-ma truyền sang Đông Độ, sáu đời trao y bát, người đắc đạo về sau không đếm hết.
 
 ### Thi ca 38
+
+<div class="kinh"><div class="kinh-head">Thi ca 38 - Hán văn và âm Hán-Việt</div><div class="kinh-body">
+<p class="han">真不立妄本空<br>有無俱遣不空空<br>二十空門元不著<br>一性如來體自同</p>
+<p class="hanviet"><strong>Âm Hán-Việt:</strong><br>Chân bất lập vọng bổn không<br>Hữu vô câu khiển bất không không<br>Thập lục không môn nguyên bất trước<br>Nhất tánh Như Lai thể tự đồng</p>
+<span class="kinh-cite">Hán: CBETA, T48, no. 2014 (<a href="https://cbetaonline.dila.edu.tw/zh/T2014_001" target="_blank" rel="noopener">CBETA T2014_001</a>); âm Hán-Việt: Hòa thượng Thích Từ Thông, Chứng Đạo Ca Trực Chỉ Đề Cương; trích nguyên văn trọn thi ca</span></div></div>
 
 <div class="kinh"><div class="kinh-head">Thi ca 38 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Chân không thực, lấy chân đâu để lập?</p>
