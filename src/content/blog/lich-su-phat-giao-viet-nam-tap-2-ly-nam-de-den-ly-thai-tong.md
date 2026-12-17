@@ -44,6 +44,18 @@ Mục lục cho thấy tập 2 đặt trọng tâm vào quan hệ giữa thiền
 
 ## Đọc tiếp
 
+- [Chương 1: Dòng thiền Pháp Vân: Tì Ni Đa Lưu Chi và Pháp Hiền](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-1-dong-thien-phap-van-ti-ni-da-luu-chi/)
+- [Chương 2: Thanh Biện và kinh Kim Cương](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-2-thanh-bien-kinh-kim-cuong/)
+- [Chương 3: Đại Thừa Đăng và những nhà Tây du cầu pháp](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-3-dai-thua-dang-tay-du-cau-phap/)
+- [Chương 4: Thượng nhân Vô Ngại và Phật giáo Hoan Ái](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-4-thuong-nhan-vo-ngai-hoan-ai/)
+- [Chương 5: Định Không và chủ nghĩa địa linh](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-5-dinh-khong/)
+- [Chương 6: Dòng thiền Kiến Sơ: Vô Ngôn Thông và Cảm Thành](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-6-dong-thien-kien-so-vo-ngon-thong/)
+- [Chương 7: La Quí và họ Khúc](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-7-la-qui-ho-khuc/)
+- [Chương 8: Khuông Việt và nhà Đinh](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-8-khuong-viet-nha-dinh/)
+- [Chương 9: Pháp Thuận và vua Lê Đại Hành](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-9-phap-thuan-vua-le-dai-hanh/)
+- [Chương 10: Vạn Hạnh và vua Lý Thái Tổ](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-10-van-hanh-vua-ly-thai-to/)
+- [Chương 11: Thiền Nguyệt và vua Lý Thái Tông](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-11-thien-nguyet-vua-ly-thai-tong/)
+- [Chương 12: Một số nhận định tổng quát](/blog/lich-su-phat-giao-viet-nam-tap-2-chuong-12-mot-so-nhan-dinh-tong-quat/)
 - [Tổng quan bộ Lịch sử Phật giáo Việt Nam](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
 - [Tập 1, chương 12: Trí Bân](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-12-tri-ban/)
 - [Tập 3: Lý Thánh Tông đến Trần Thánh Tông](/blog/lich-su-phat-giao-viet-nam-tap-3-ly-thanh-tong-den-tran-thanh-tong/)

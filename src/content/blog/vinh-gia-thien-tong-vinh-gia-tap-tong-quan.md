@@ -73,6 +73,10 @@ Kho mới có bản Việt (HT. Thích Thanh Từ) cho lời tựa và chương 
 
 ## Đọc tiếp
 
+- [Vĩnh Gia Tập: Lời tựa của Ngụy Tĩnh](/blog/vinh-gia-tap-loi-tua/)
+- [Chương 1: Nghi thức lập chí mộ đạo](/blog/vinh-gia-tap-chuong-1-nghi-thuc-lap-chi-mo-dao/)
+- [Chương 2: Răn ý kiêu sa](/blog/vinh-gia-tap-chuong-2-ran-y-kieu-sa/)
+- [Chương 3: Tịnh tu ba nghiệp](/blog/vinh-gia-tap-chuong-3-tinh-tu-ba-nghiep/)
 - [Chứng Đạo Ca: tổng quan](/blog/vinh-gia-chung-dao-ca-tong-quan/)
 - [Vĩnh Gia Huyền Giác: tiểu sử](/blog/vinh-gia-huyen-giac-tieu-su/)
 - [Chứng Đạo Ca phần 1](/blog/vinh-gia-chung-dao-ca-phan-1/)
