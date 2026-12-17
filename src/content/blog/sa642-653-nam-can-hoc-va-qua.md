@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa642", "sa643", "sa644", "sa645", "sa646", "sa648", "sa649", "sa650", "sa651", "sa652", "sa653", "nam-can", "tin", "tinh-tan", "chanh-niem", "thien-dinh", "tri-tue", "tu-da-hoan", "a-la-han", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 642, 643, 644, 645, 646, 648, 649, 650, 651, 652, 653"
-uids: ["sa642", "sa643", "sa644", "sa645", "sa646", "sa648", "sa649", "sa650", "sa651", "sa652", "sa653"]
+uids: ["sa642", "sa643", "sa644", "sa645", "sa646", "sa647", "sa648", "sa649", "sa650", "sa651", "sa652", "sa653"]
 heroImage: "/images/posts/sa642-653-hero-v1.webp"
 heroAlt: "Năm chồi cây non xếp hàng trong chậu đất trên bậu cửa sổ, nắng sớm chiếu nghiêng - Năm căn: tín, tấn, niệm, định, tuệ và các bậc Thánh, Tạp A-hàm 642-653"
 faq:
@@ -106,7 +106,25 @@ Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ
 
 Đây là kinh then chốt của nhóm: mỗi căn được "neo" vào một bộ pháp quen thuộc. Tín không phải tin mù quáng mà là niềm tin không lay chuyển vào Phật, Pháp, Tăng và giới; tuệ không phải hiểu biết chung chung mà là thấy bốn Thánh đế.
 
-## 6. SA648 - Kinh Lược Thuyết (Tu-đà-hoàn) (<span class="han">略說</span>)
+## 6. SA647 - Định nghĩa từng căn trong năm căn
+
+<div class="kinh"><div class="kinh-head">Định nghĩa từng căn trong năm căn - SA 647 1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五根。何等為五？謂信根、精進根、念根、定根、慧根。「何等為信根？若比丘於如來所起淨信心，根本堅固，餘沙門、婆羅門、諸天、魔、梵、沙門、婆羅門，及餘世間，無能沮壞其心者，是名信根。「何等為精進根？已生惡不善法令斷，生欲、方便、攝心、增進；未生惡不善法不起，生欲、方便、攝心、增進；未生善法令起，生欲、方便、攝心、增進；已生善法住不忘，修習增廣，生欲、方便、攝心、增進，是名精進根。「何等為念根？若比丘內身身觀住，慇懃方便，正念正智，調伏世間貪憂；外身、內外身，受、心、法法觀念住亦如是說，是名念根。「何等為定根？若比丘離欲惡不善法，有覺有觀，離生喜樂，乃至第四禪具足住，是名定根。「何等為慧根？若比丘苦聖諦如實知，苦集聖諦、苦滅聖諦、苦滅道跡聖諦如實知，是名慧根。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Có năm Căn. Những gì gọi là năm? Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ.</p>
+<p class="viet">“Sao gọi là căn Tín? Tỳ-kheo khởi tín tâm thanh tịnh, căn bản bền chắc đối với Như Lai mà các Sa-môn, Bà-la-môn khác, chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, cùng thế gian khác không thể làm cản trở, phá hoại tâm ấy, thì đó gọi là căn Tín.</p>
+<p class="viet">“Sao gọi là căn Tinh tấn? Pháp ác bất thiện đã sanh, khiến cho đoạn mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Pháp ác bất thiện chưa sanh, khiến không sanh, mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Pháp thiện chưa sanh, khiến cho sanh, mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Pháp thiện đã sanh, khiến cho an trú không mất, khiến không sanh, tu tập tăng rộng, mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Đó gọi là căn Tinh tấn.</p>
+<p class="viet">“Sao gọi là căn Niệm? Tỳ-kheo sống quán thân trên nội thân, tinh cần phương tiện, chánh niệm chánh trí, điều phục tham ưu thế gian; sống quán ngoại thân, nội ngoại thân; và thọ, tâm, pháp trên pháp cũng nói như vậy. Đó gọi là căn Niệm.</p>
+<p class="viet">“Sao gọi là căn Định? Tỳ-kheo ly dục, ly pháp ác bất thiện, có giác có quán, có hỷ lạc do viễn ly sanh, cho đến, chứng và an trú Tứ thiền. Đó gọi là căn Định.</p>
+<p class="viet">“Sao gọi là căn Tuệ? Tỳ-kheo biết như thật về Khổ Thánh đế, biết như thật về Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Đó gọi là căn Tuệ.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 647 - T99 0182b24–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh giải từng căn một: căn Tín là lòng tin thanh tịnh, bền chắc nơi Như Lai mà không ai lay chuyển được; căn Tinh tấn, Niệm, Định lần lượt được nêu rõ; căn Tuệ là biết như thật bốn Thánh đế. Đây là bản định nghĩa gọn nhất của năm căn trong nhóm kinh này.
+
+## 7. SA648 - Kinh Lược Thuyết (Tu-đà-hoàn) (<span class="han">略說</span>)
 
 <div class="kinh"><div class="kinh-head">Kinh lược: quán như thật năm căn, đoạn ba kết - SA 648 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「若比丘於此五根如實觀察已，於三結斷知。何等為三？謂身見、戒取、疑。是名須陀洹，不墮惡趣，決定正向三菩提，七有天人往生，究竟苦邊。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -119,7 +137,7 @@ Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ
 <span class="kinh-cite">SA 648 - T99 0182c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa648/vi/tue_sy-thang" target="_blank" rel="noopener">sa648/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA649 - Kinh Lậu Tận (<span class="han">漏盡</span>)
+## 8. SA649 - Kinh Lậu Tận (<span class="han">漏盡</span>)
 
 <div class="kinh"><div class="kinh-head">Kinh lược: dứt sạch các lậu - SA 649 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「若比丘於此五根如實觀察已，得盡諸漏，離欲解脫，是名阿羅漢。諸漏已盡，所作已作，離諸重擔，逮得己利，盡諸有結，正智心得解脫。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -132,7 +150,7 @@ Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ
 <span class="kinh-cite">SA 649 - T99 0182c22–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa649/vi/tue_sy-thang" target="_blank" rel="noopener">sa649/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA650 - Kinh Sa-môn Bà-la-môn (1) (<span class="han">沙門婆羅門</span>)
+## 9. SA650 - Kinh Sa-môn Bà-la-môn (1) (<span class="han">沙門婆羅門</span>)
 
 Hai kinh SA650-651 là lời Phật nói về chính mình, theo khuôn bốn đế áp vào từng căn.
 
@@ -152,7 +170,7 @@ Hai kinh SA650-651 là lời Phật nói về chính mình, theo khuôn bốn đ
 
 Khuôn ở đây là: căn, sự tập khởi của căn, sự diệt tận của căn, con đường đưa đến diệt tận. Phật nói nếu không biết như thật như vậy thì không thể tự nhận là đã thành tựu Chánh giác giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn.
 
-## 9. SA651 - Kinh Sa-môn Bà-la-môn (2) (<span class="han">沙門婆羅門</span>)
+## 10. SA651 - Kinh Sa-môn Bà-la-môn (2) (<span class="han">沙門婆羅門</span>)
 
 <div class="kinh"><div class="kinh-head">Thêm vị ngọt, tai hoạn, xuất ly của căn - SA 651 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「諸比丘！我此信根集、信根沒、信根味、信根患、信根離不如實知者，我不得於諸天、魔、梵、沙門、婆羅門眾中，為解脫，為出為離，心離顛倒，成阿耨多羅三藐三菩提。如是精進根、念根、定根、慧根亦如是說。「諸比丘！我於信根、信根集、信根沒、信根味、信根患、信根離如實知故，於諸天、魔、梵、沙門、婆羅門眾中，為解脫，為出為離，心離顛倒，得成阿耨多羅三藐三菩提。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -169,7 +187,7 @@ Khuôn ở đây là: căn, sự tập khởi của căn, sự diệt tận củ
 
 SA651 mở rộng khuôn: thêm vị ngọt (cái hấp dẫn), tai hoạn (mặt nguy hại) và xuất ly (lối ra). Ngay cả pháp lành như tín cũng cần được thấy rõ trọn vẹn, không bám chấp.
 
-## 10. SA652 - Kinh Căn Mạnh Yếu Và Bốn Quả (<span class="han">成</span>)
+## 11. SA652 - Kinh Căn Mạnh Yếu Và Bốn Quả (<span class="han">成</span>)
 
 <div class="kinh"><div class="kinh-head">Căn mạnh hay yếu, quả cao hay thấp - SA 652 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「若比丘於此五根若利、若滿足，得阿羅漢。若軟、若劣，得阿那含。若軟、若劣，得斯陀含。若軟、若劣，得須陀洹。滿足者成滿足事，不滿足者成不滿足事，於此五根不空無果，若於此五根一切無者，我說彼為外道凡夫之數。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -184,7 +202,7 @@ SA651 mở rộng khuôn: thêm vị ngọt (cái hấp dẫn), tai hoạn (mặ
 
 Câu đáng nhớ: năm căn "không phải trống không, không quả"; ai cho rằng tất cả đều không thì thuộc "số phàm phu ngoại đạo". Tu ít được ít, tu đủ được đủ, không có công sức nào mất đi.
 
-## 11. SA653 - Kinh Quảng Thuyết (Các Hạng Thánh Nhân) (<span class="han">成</span>)
+## 12. SA653 - Kinh Quảng Thuyết (Các Hạng Thánh Nhân) (<span class="han">成</span>)
 
 <div class="kinh"><div class="kinh-head">Các hạng người theo độ mạnh của căn - SA 653 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「若比丘於彼五根增上明利滿足者，得阿羅漢俱分解脫。若軟、若劣者，得身證。於彼若軟、若劣，得見到。於彼若軟、若劣，得信解脫。於彼若軟、若劣，得一種。於彼若軟、若劣，得斯陀含。於彼若軟、若劣，得家家。於彼若軟、若劣，得七有。於彼若軟、若劣，得法行。於彼若軟、若劣，得信行。是名比丘根波羅蜜因緣知果波羅蜜，果波羅蜜因緣知人波羅蜜。如是滿足者作滿足事，減少者作減少事，彼諸根則不空無果，若無此諸根者，我說彼為作凡夫數。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

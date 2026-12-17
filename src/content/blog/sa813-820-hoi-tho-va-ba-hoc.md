@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa813", "sa814", "sa816", "sa817", "sa818", "sa819", "sa820", "niem-hoi-tho", "tu-niem-xu", "tam-hoc", "gioi-dinh-tue", "a-nan", "than-thong", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 813, 814, 816, 817, 818, 819, 820"
-uids: ["sa813", "sa814", "sa816", "sa817", "sa818", "sa819", "sa820"]
+uids: ["sa813", "sa814", "sa815", "sa816", "sa817", "sa818", "sa819", "sa820"]
 heroImage: "/images/posts/sa813-820-hero-v1.webp"
 heroAlt: "Ngã tư đường đất ở làng quê buổi sớm, bánh xe bò lăn qua gò đất nhỏ giữa đường - Hơi thở và bốn niệm xứ, ba môn học giới định tuệ, Tạp A-hàm 813-820"
 faq:
@@ -101,7 +101,29 @@ Tôn giả Kim-tỳ-la im lặng khi được hỏi, phải nhờ A-nan nhắc m
 <span class="kinh-cite">SA 814 - T99 0209a24–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa814/vi/tue_sy-thang" target="_blank" rel="noopener">sa814/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA816 - Kinh Ba Học (1) (<span class="han">學</span>)
+## 3. SA815 - Các Tỳ-kheo trẻ tu niệm hơi thở
+
+<div class="kinh"><div class="kinh-head">Các Tỳ-kheo trẻ tu niệm hơi thở - SA 815 1-13</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園夏安居。爾時，眾多上座聲聞於世尊左右樹下、窟中安居。時，有眾多年少比丘詣佛所，稽首佛足，退坐一面。佛為諸年少比丘種種說法，示、教、照、喜；示、教、照、喜已，默然住。諸年少比丘聞佛所說，歡喜隨喜，從座起，作禮而去。諸年少比丘往詣上座比丘所，禮諸上座足已，於一面坐。時，諸上座比丘作是念：「我等當攝受此諸年少比丘，或一人受一人，或一人受二、三、多人。」作是念已，即便攝受，或一人受一人，或受二、三、多人，或有上座乃至受六十人。爾時，世尊十五日布薩時，於大眾前敷座而坐。爾時，世尊觀察諸比丘已，告比丘：「善哉！善哉！我今喜諸比丘行諸正事。是故，比丘！當勤精進。」於此舍衛國，滿迦低月，諸處人間比丘聞世尊於舍衛國安居，滿迦低月滿已，作衣竟，持衣鉢，於舍衛國人間遊行。漸至舍衛國，舉衣鉢，洗足已，詣世尊所，稽首禮足已，退坐一面。爾時，世尊為人間比丘種種說法，示、教、照、喜已，默然住。爾時人間比丘聞佛說法，歡喜隨喜，從座起，作禮而去。往詣上座比丘所，稽首禮足，退坐一面。時，諸上座作是念：「我等當受此人間比丘，或一人受一人，或二、三，乃至多人。」即便受之，或一人受一人，或二、三，乃至有受六十人者。彼上座比丘受諸人間比丘，教誡、教授，善知先後次第。爾時，世尊月十五日布薩時，於大眾前敷座而坐，觀察諸比丘眾，告諸比丘：「善哉！善哉！諸比丘！我欣汝等所行正事，樂汝等所行正事。諸比丘！過去諸佛亦有比丘眾所行正事如今此眾，未來諸佛所有諸眾亦當如是所行正事如今此眾。所以者何？今此眾中諸長老比丘，有得初禪、第二禪、第三禪、第四禪，慈、悲、喜、捨，空入處、識入處、無所有入處、非想非非想處具足住。有比丘三結盡，得須陀洹，不墮惡趣法，決定正向三菩提，七有天人往生，究竟苦邊。有比丘三結盡，貪、恚、癡薄，得斯陀含。有比丘五下分結盡，得阿那含，生般涅槃，不復還生此世。有比丘得無量神通境界，天耳、他心智、宿命智、生死智、漏盡智。有比丘修不淨觀，斷貪欲，修慈心，斷瞋恚，修無常想，斷我慢，修安那般那念，斷覺想。云何？比丘！修安那般那念斷覺想？是比丘依止聚落，乃至觀滅出息如觀滅出息學，是名修安那般那念斷覺想。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật hạ an cư ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ số đông các Thượng tọa Thanh văn, an cư ở chung quanh Thế Tôn, hoặc dưới gốc cây, hoặc trong hang động.</p>
+<p class="viet">Khi ấy, có số đông các Tỳ-kheo trẻ đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên. Đức Phật vì các Tỳ-kheo trẻ nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ rồi, Ngài ngồi im lặng. Các Tỳ-kheo trẻ sau khi nghe những gì Phật đã dạy, đều hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy làm lễ mà đi.</p>
+<p class="viet">Các Tỳ-kheo trẻ đến chỗ Tỳ-kheo Thượng tọa, lễ dưới chân Thượng tọa, rồi ngồi một bên. Khi ấy các Tỳ-kheo Thượng tọa suy nghĩ như vầy: ‘Chúng ta nên nhiếp thọ các Tỳ-kheo trẻ này. Hoặc một người nhận một người; hoặc một người nhận một, hai, ba hay nhiều người.’ Sau khi nghĩ như vậy xong liền nhiếp thọ hoặc một người nhận một người, hoặc nhận hai, ba, hay nhiều người; hoặc có Thượng tọa… cho đến nhận sáu mươi người.</p>
+<p class="viet">Bấy giờ là ngày mười lăm, lúc bố-tát, Đức Thế Tôn trải chỗ ngồi mà ngồi ở trước đại chúng. Sau khi Đức Thế Tôn quán sát các Tỳ-kheo xong, bảo các Tỳ-kheo rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Hôm nay Ta rất hoan hỷ vì các Tỳ-kheo đã làm những việc chính đáng. Cho nên Tỳ-kheo phải nỗ lực tinh tấn.”</p>
+<p class="viet">Ở tại Xá-vệ, sau khi tháng Ca-đê đã mãn, các Tỳ-kheo du hành trong nhân gian nghe rằng: ‘Đức Thế Tôn an cư ở nước Xá-vệ, tháng Ca-đê đã mãn, may y đã xong, đắp y mang bát đang du hành trong nhân gian ở nước Xá-vệ.’ Các Tỳ-kheo đi dần đến nước Xá-vệ, sau khi cất y bát, rửa chân xong, đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên.</p>
+<p class="viet">Bấy giờ, Thế Tôn vì các Tỳ-kheo du hành nhân gian nói pháp khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ rồi, Ngài ngồi im lặng. Sau khi các Tỳ-kheo du hành nhân gian nghe Phật nói pháp, đều hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy làm lễ mà đi. Họ đến chỗ Tỳ-kheo Thượng tọa, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên.</p>
+<p class="viet">Lúc này, các Tỳ-kheo Thượng tọa nghĩ như vầy: ‘Chúng ta nên nhiếp thọ các Tỳ-kheo du hành nhân gian này. Hoặc một người nhận một người, hoặc một người nhận một, hai, ba hay nhiều người.’ Sau đó liền nhiếp thọï, hoặc một người nhận một người, hoặc nhận hai, ba,… cho đến nhận sáu mươi người. Có Tỳ-kheo Thượng tọa nhận các Tỳ-kheo du hành nhân gian giáo giới, giáo thọ, làm khéo biết thứ lớp trước sau.</p>
+<p class="viet">Bấy giờ, ngày mười lăm, ngày bố-tát, Đức Thế Tôn trải chỗ ngồi mà ngồi trước đại chúng, sau khi quán sát chúng Tỳ-kheo, Ngài bảo các Tỳ-kheo:</p>
+<p class="viet">“Lành thay! Lành thay! Các Tỳ-kheo, Ta rất hoan hỷ vì các ông đã làm những việc chính đáng. Các Tỳ-kheo, chư Phật quá khứ, cũng có chúng Tỳ-kheo mà sở hành chính đáng, như chúng hiện tại này vậy. Chư Phật vị lai cũng sẽ có chúng và cũng sẽ có những sở hành chính đáng như vậy, như chúng hiện tại này vậy. Vì sao? Vì các Tỳ-kheo Trưởng lão trong chúng hiện tại này, có vị đã đắc và an trụ đầy đủ Sơ thiền, đệ Nhị thiền, đệ Tam thiền, đệ Tứ thiền, Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng xứ. Có Tỳ-kheo ba kết đã hết, đắc Tu-đà-hoàn, không đọa vào pháp đường ác, nhất định hướng đến Vô thượng Chánh giác, chỉ còn bảy lần qua lại Trời, Người, cứu cánh hết khổ. Có Tỳ-kheo ba kết đã hết, tham, thuế, si mỏng, đắc Tư-đà-hàm. Có Tỳ-kheo năm hạ phần kết đã hết, đắc A-na-hàm, Sanh Bát-niết-bàn, không tái sanh vào cõi đời này nữa. Có Tỳ-kheo đắc cảnh giới Vô lượng thần thông Thiên nhĩ, Tha tâm trí, Túc mạng trí, Sanh tử trí, Lậu tận trí. Có Tỳ-kheo tu quán bất tịnh để đoạn tham dục, tu tâm từ để đoạn sân nhuế, tu vô thường để đoạn ngã mạn, tu An-na-ban-na niệm để đoạn giác tưởng.</p>
+<p class="viet">“Thế nào là tu An-na-ban-na niệm để đoạn giác tưởng? Tỳ-kheo nương vào làng xóm mà ở… cho đến quán diệt khi hơi thở ra, học như quán diệt hơi thở ra. Đó gọi là tu An-na-ban-na niệm để đoạn trừ giác tưởng.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 815 - T99 0209b16–0210a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Trong mùa an cư, các Thượng tọa ở quanh Thế Tôn, còn các Tỳ-kheo trẻ đến nghe pháp. Đức Phật dạy tu An-na-ban-na niệm để đoạn trừ giác tưởng, kể đủ các bước quán hơi thở vào ra cho đến quán diệt.
+
+## 4. SA816 - Kinh Ba Học (1) (<span class="han">學</span>)
 
 <div class="kinh"><div class="kinh-head">Ba học và bài kệ "như đèn hết dầu tắt" - SA 816 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有三學。何等為三？謂增上戒學、增上意學、謂增上慧學。」爾時，世尊即說偈言：「三學具足者，  是比丘正行，<br> 增上戒心慧，  三法勤精進，<br> 勇猛堅固城，  常守護諸根。<br> 如晝如其夜，  如夜亦如晝，<br> 如前如其後，  如後亦如前，<br> 如上如其下，  如下亦如上。<br> 無量諸三昧，  映一切諸方，<br> 是說為覺跡，  第一清涼集，<br> 捨離無明諍，  其心善解脫，<br> 我為世間覺，  明行悉具足，<br> 正念不忘住，  其心得解脫，<br> 身壞而命終，  如燈盡火滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -121,7 +143,7 @@ Tôn giả Kim-tỳ-la im lặng khi được hỏi, phải nhờ A-nan nhắc m
 
 Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng như ngày", nghĩa là sự giữ gìn các căn liên tục, không lúc chăm lúc lơ. Câu cuối ví sự chấm dứt của bậc giải thoát như ngọn đèn hết dầu, tắt một cách bình lặng.
 
-## 4. SA817 - Kinh Ba Học (2) (<span class="han">學</span>)
+## 5. SA817 - Kinh Ba Học (2) (<span class="han">學</span>)
 
 <div class="kinh"><div class="kinh-head">Định nghĩa ba học tăng thượng - SA 817 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「亦復有三學。何等為三？謂增上戒學、增上意學、增上慧學。何等為增上戒學？若比丘住於戒波羅提木叉律儀，威儀行處具足，見微細罪則生怖畏，受持學戒。何等為增上意學？若比丘離欲、惡不善法，乃至第四禪具足住。何等為增上慧學？是比丘此苦聖諦如實知，集、滅、道聖諦如實知，是名增上慧學。」爾時，世尊即說偈，如上所說。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -137,7 +159,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <span class="kinh-cite">SA 817 - T99 0210a24–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa817/vi/tue_sy-thang" target="_blank" rel="noopener">sa817/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA818 - Kinh Ba Học (3) (<span class="han">學</span>)
+## 6. SA818 - Kinh Ba Học (3) (<span class="han">學</span>)
 
 <div class="kinh"><div class="kinh-head">Tuệ tăng thượng thì giới và định đầy đủ - SA 818 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有比丘增上戒學，非增上意、增上慧學，有增上戒、增上意學，非增上慧學。聖弟子增上慧方便隨順成就住者，增上戒、增上意修習滿足。如是聖弟子增上慧方便隨順成就住者，無上慧壽而活。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -150,7 +172,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <span class="kinh-cite">SA 818 - T99 0210b06–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa818/vi/tue_sy-thang" target="_blank" rel="noopener">sa818/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA819 - Kinh Ba Học Nhiếp Các Giới (<span class="han">學</span>)
+## 7. SA819 - Kinh Ba Học Nhiếp Các Giới (<span class="han">學</span>)
 
 <div class="kinh"><div class="kinh-head">Hơn hai trăm năm mươi giới gom vào ba học - SA 819 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過二百五十戒，隨次半月來說波羅提木叉修多羅，令彼自求學者而學，說三學，能攝諸戒。何等為三？謂增上戒學、增上意學、增上慧學。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -162,7 +184,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <span class="kinh-cite">SA 819 - T99 0210b14–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa819/vi/tue_sy-thang" target="_blank" rel="noopener">sa819/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA820 - Kinh Ba Học Và Các Quả (<span class="han">學</span>)
+## 8. SA820 - Kinh Ba Học Và Các Quả (<span class="han">學</span>)
 
 <div class="kinh"><div class="kinh-head">Mức chú trọng ba học và các quả chứng - SA 820 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「何等為增上戒學？謂比丘重於戒，戒增上，不重於定，定不增上，不重於慧，慧不增上；於彼彼分細微戒，犯則隨悔。所以者何？我不說彼不堪能，若彼戒隨順梵行、饒益梵行、久住梵行，如是比丘戒堅固、戒師常住、戒常隨順生，受持而學。如是知、如是見，斷三結，謂身見、戒取、疑。斷此三結，得須陀洹，不墮惡趣法，決定正趣三菩提，七有天人往生，究竟苦邊，是名學增上戒。「何等為增上意學？是比丘重於戒，戒增上，重於定，定增上，不重於慧，慧不增上；於彼彼分細微戒，乃至受持學戒。如是知、如是見，斷於五下分結，謂身見、戒取、疑、貪欲、瞋恚。斷此五下分結，受生般涅槃，阿那含，不還此世，是名增上意學。「何等為增上慧學？是比丘重於戒，戒增上，重於定，定增上，重於慧，慧增上。彼如是知、如是見，欲有漏心解脫、有有漏心解脫、無明有漏心解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』是名增上慧學。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1040", "sa1041", "sa1045", "sa1046", "sa1047", "thap-thien", "nghiep", "bo-thi", "chanh-kien", "luan-hoi", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1040, 1041, 1045, 1046, 1047"
-uids: ["sa1040", "sa1041", "sa1045", "sa1046", "sa1047"]
+uids: ["sa1040", "sa1041", "sa1042", "sa1043", "sa1044", "sa1045", "sa1046", "sa1047"]
 heroImage: "/images/posts/sa1040-1047-hero-v1.webp"
 heroAlt: "Hạt châu tròn rơi xuống nền đất và viên ngọc bốn cạnh nằm yên, ánh sáng dịu - Xả hành và hành rắn bò: thiện ác theo loại mà gặp, Tạp A-hàm 1040-1047"
 faq:
@@ -95,7 +95,69 @@ Phật không chê nghi lễ của Ba-la-môn mà chuyển nghĩa: "xả" thật
 <span class="kinh-cite">SA 1041 - T99 0272b09–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1041/vi/tue_sy-thang" target="_blank" rel="noopener">sa1041/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA1045 - Kinh Tùy Loại (<span class="han">隨類</span>)
+## 3. SA1042 - Kinh Bề-La-Ma (1) (<span class="han">鞞聞摩</span>)
+
+<div class="kinh"><div class="kinh-head">Vì sao sanh địa ngục, vì sao sanh lên trời - SA 1042 1-20</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在拘薩羅國人間遊行，住鞞羅磨聚落北身恕林中。鞞羅聚落婆羅門長者聞世尊住聚落北身恕林中，聞已，共相招集，往詣佛所，稽首佛足，退坐一面，白佛言：「世尊！何因、何緣有眾生身壞命終，生地獄中？」佛告諸婆羅門長者：「行非法行、行危嶮行因緣故，身壞命終，生地獄中。」諸婆羅門長者白佛：「行何等非法行、危嶮行，身壞命終，生地獄中？」佛告婆羅門長者：「殺生，乃至邪見，具足十不善業因緣故。婆羅門！是非法行、危嶮行，身壞命終，生地獄中。」婆羅門白佛：「何因緣諸眾生身壞命終，得生天上？」佛告婆羅門長者：「行法行、行正行，以是因緣故，身壞命終，得生天上。」復問：「世尊！行何等法行、何等正行，身壞命終，得生天上？」佛告婆羅門長者：「謂離殺生，乃至正見，十善業跡因緣故，身壞命終，得生天上。婆羅門長者！若有行此法行、行此正行者，欲求剎利大性家、婆羅門大性家、居士大性家，悉得往生。所以者何？以法行、正行因緣故。「若復欲求生四王、三十三天，乃至他化自在天，悉得往生。所以者何？以法行、正行故，行淨戒者，其心所願，悉自然得。「若復如是法行、正行者，欲求生梵天，亦得往生。所以者何？以行正行、法行故，持戒清淨，心離愛欲，所願必得。「若復欲求往生光音、遍淨，乃至阿伽尼吒，亦復如是。所以者何？以彼持戒清淨，心離欲故。「若復欲求離欲、惡不善法，有覺有觀，乃至第四禪具足住，悉得成就。所以者何？以彼法行、正行故，持戒清淨，心離愛欲，所願必得。「欲求慈、悲、喜、捨，空入處、識入處、無所有入處、非想非非想入處皆悉得。所以者何？以法行、正行故，持戒清淨，心離愛欲，所願必得。「欲求斷三結，得須陀洹、斯陀含、阿那含果，無量神通，天耳、他心智、宿命智、生死智、漏盡智皆悉得。所以者何？以法行、正行故，持戒、離欲，所願必得。」時，婆羅門長者聞佛所說，歡喜隨喜，作禮而去。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ phía Bắc làng Bề-la-ma. Bấy giờ, các gia chủ làng Bề-la-ma nghe Thế Tôn đang nghỉ trong rừng cây Thân-thứ phía Bắc làng. Nghe vậy, họ cùng rủ nhau đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, vì nhân gì, duyên gì, có những chúng sanh khi mạng chung sanh vào địa ngục?”</p>
+<p class="viet">Phật bảo các gia chủ Bà-la-môn:</p>
+<p class="viet">“Vì nhân duyên tạo những hành vi phi pháp hành, hành vi nguy hiểm hành, nên khi thân hoại mạng chung sẽ sanh vào địa ngục.”</p>
+<p class="viet">Các gia chủ Bà-la-môn bạch Phật:</p>
+<p class="viet">“Những gì là hành vi phi pháp hành, hành vi nguy hiểm hành, để đến khi thân hoại mạng chung bị sanh vào địa ngục?”</p>
+<p class="viet">Phật bảo các gia chủ Bà-la-môn:</p>
+<p class="viet">“Vì nhân duyên sát sanh … cho đến tà kiến, đủ mười nghiệp bất thiện.</p>
+<p class="viet">“Này Bà-la-môn, đó là những hành vi phi pháp hành, hành vi nguy hiểm hành, nên khi thân hoại mạng chung sẽ sanh vào địa ngục.”</p>
+<p class="viet">Bà-la-môn bạch Phật:</p>
+<p class="viet">“Vì những nhân duyên gì mà chúng sanh khi thân hoại mạng chung được sanh lên trời?”</p>
+<p class="viet">Phật bảo các gia chủ Bà-la-môn:</p>
+<p class="viet">“Vì nhân duyên đã tạo ra những hành động đúng pháp, hành động chân chánh nên khi thân hoại mạng chung được sanh lên trời.”</p>
+<p class="viet">Lại hỏi Thế Tôn:</p>
+<p class="viet">“Tạo những hành động gì đúng pháp, những hành động gì chân chánh để khi thân hoại mạng chung được sanh lên trời?”</p>
+<p class="viet">Phật bảo các gia chủ Bà-la-môn:</p>
+<p class="viet">“Là nhân duyên lìa sát sanh … cho đến chánh kiến, mười nghiệp lành thì khi thân hoại mạng chung được sanh lên trời.</p>
+<p class="viet">“Này các gia chủ Bà-la-môn, nếu người nào có những hành động đúng pháp, hành động chân chánh này, muốn cầu sanh vào nhà quyền quý Sát-lợi, hoặc dòng họ Bà-la-môn uy thế, dòng họ Cư sĩ có tiếng, đều được sanh vào đó. Vì sao? Vì nhân duyên hành động đúng pháp và hành động chân chánh. Hoặc lại muốn sanh vào Tứ thiên vương, Tam thập tam thiên … cho đến Tha hóa tự tại thiên, đều sẽ được sanh về. Vì sao? Vì hành động đúng pháp và hành động chân chánh, trì tịnh giới nên tự nhiên sẽ đạt được tất cả những gì mình muốn. Hoặc lại có người nào hành động đúng pháp và hành động chân chánh như vậy, mà muốn cầu sanh vào Phạm thiên thì cũng được sanh về. Vì sao? Vì đã tạo hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm lìa ái dục nên sẽ đạt được những sở nguyện. Hoặc lại muốn cầu sanh về cõi Quang âm, Biến tịnh, … cho đến A-già-ni-tra cũng lại như vậy. Vì sao? Vì người này trì giới thanh tịnh, tâm ly dục. Hoặc lại muốn cầu ly dục, pháp ác bất thiện, có giác, có quán, … cho đến chứng và trụ đệ Tứ thiền, tất cả được thành tựu. Vì sao? Vì người này hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm ly ái dục, nên thành tựu mọi ước nguyện. Muốn cầu Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng nhập xứ, tất cả đều được. Vì sao? Vì hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm ly ái dục, nên đạt được mọi ước nguyện. Muốn cầu đoạn tận ba kết, đắc quả Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm, vô lượng thần thông, thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, lậu tận trí, tất cả đều đạt được. Vì sao? Vì hành động đúng pháp và chân chánh, trì giới, ly dục, nên đạt được mọi ước nguyện.”</p>
+<p class="viet">Sau khi các gia chủ Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ rồi ra về.</p>
+<span class="kinh-cite">SA 1042 - T99 0272c19–0273a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Các gia chủ làng Bề-la-ma hỏi nhân duyên gì khiến chúng sanh chết đọa địa ngục hay sanh lên trời. Đức Phật trả lời bằng mười nghiệp: hành phi pháp, bất chánh nơi thân, miệng, ý thì đọa; hành đúng pháp, chân chánh thì được sanh thiện xứ, và người trì giới, ly dục thì mọi ước nguyện đều có thể đạt.
+
+## 4. SA1043 - Kinh Bề-La-Ma (2) (<span class="han">鞞聞摩</span>)
+
+<div class="kinh"><div class="kinh-head">Bề-la-ma lần thứ hai - SA 1043 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在拘薩羅國人間遊行，住鞞羅磨聚落北身恕林中。時，鞞羅磨聚落中，婆羅門長者聞世尊住鞞羅磨聚落身恕林中，聞已，乘白馬車，多將翼從，持金斗、傘蓋、金澡瓶，出鞞羅磨聚落，詣身恕林。至道口，下車步進，入於園門，至世尊前，面相問訊慰勞已，退坐一面，白佛言：「瞿曇！何因、何緣有人命終生地獄中，乃至生天？……」如上修多羅廣說。時，鞞羅磨婆羅門聞佛所說，歡喜隨喜，從坐起而去。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ phía Bắc làng Bề-la-ma. Bấy giờ, các gia chủ Bà-la-môn trong làng Bề-la-ma nghe Thế Tôn đang nghỉ trong rừng cây Thân-thứ làng Bề-la-ma. Nghe vậy, họ đi xe ngựa trắng, có nhiều tùy tùng theo hai bên, cầm dù lọng cán vàng, bình tắm vàng, ra khỏi làng Bề-la-ma, đến rừng cây Thân-thứ. Đến đầu đường, họ xuống xe đi bộ, tiến vào cửa vườn, đến trước Thế Tôn, thăm hỏi an úy nhau xong, ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Thưa Cù-đàm, vì nhân gì, duyên gì có người khi mạng chung sanh vào địa ngục, … cho đến sanh lên trời?” Nói đầy đủ như kinh trên.</p>
+<p class="viet">Sau khi các Bà-la-môn Tỳ-la-ma nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy, ra về.</p>
+<span class="kinh-cite">SA 1043 - T99 0273a29–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh rất ngắn, cùng câu hỏi với kinh trước và được ghi tắt "nói đầy đủ như kinh trên". Điểm khác là cảnh các gia chủ Bà-la-môn đi xe ngựa trắng, dù lọng, có tùy tùng đến hầu Phật.
+
+## 5. SA1044 - Pháp tự thông của người tại gia
+<div class="kinh"><div class="kinh-head">Pháp tự thông của người tại gia - SA 1044 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住在拘薩羅人間遊行，至鞞紐多羅聚落北身恕林中住。鞞紐多羅聚落婆羅門長者聞世尊住聚落北身恕林中，聞已，共相招引，往詣身恕林，至世尊所，面相慰勞已，退坐一面。爾時，世尊告婆羅門長者：「我當為說自通之法。諦聽，善思。何等自通之法？謂聖弟子作如是學：『我作是念：「若有欲殺我者，我不喜；我若所不喜，他亦如是。云何殺彼？」作是覺已，受不殺生，不樂殺生……』」如上說。「我若不喜人盜於我，他亦不喜，我云何盜他？是故持不盜戒，不樂於盜……」如上說。「我既不喜人侵我妻，他亦不喜，我今云何侵人妻婦？是故受持不他婬戒……」如上說。「我尚不喜為人所欺，他亦如是，云何欺他？是故受持不妄語戒……」如上說。「我尚不喜他人離我親友，他亦如是，我今云何離他親友？是故不行兩舌。我尚不喜人加麁言，他亦如是，云何於他而起罵辱？是故於他不行惡口……」如上說。「我尚不喜人作綺語，他亦如是，云何於他而作綺語？是故於他不行綺飾……」如上說。「如是七種，名為聖戒。「又復於佛不壞淨成就，於法、僧不壞淨成就，是名聖弟子四不壞淨成就。自現前觀察，能自記說：『我地獄盡，畜生、餓鬼盡，一切惡趣盡，得須陀洹，不墮惡趣法，決定正向三菩提，七有天人往生，究竟苦邊。』」時，鞞紐聚落婆羅門長者聞佛所說，歡喜隨喜，從坐起而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ, phía Bắc làng Bề-nữu-đa-la. Gia chủ Bà-la-môn làng Bề-nữu-đa-la nghe Phật đang nghỉ nơi này; sau đó rủ nhau đến rừng cây Thân-thứ, đến trước Thế Tôn thăm hỏi an úy nhau xong, ngồi lui qua một bên.</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo gia chủ Bà-la-môn:</p>
+<p class="viet">“Ta sẽ vì ông nói pháp tự thông, hãy lắng nghe và suy nghĩ kỹ. Những gì là pháp tự thông? Thánh đệ tử nên học như vầy: Tôi tự nghĩ, nếu có người muốn giết tôi, điều đó tôi không thích. Cũng như vậy, điều mà nếu tôi không thích người khác cũng không thích. Tại sao lại giết họ? Nhận ra điều này rồi, sẽ thọ trì sự không sát sanh, không thích sát sanh. Chi tiết như trên.</p>
+<p class="viet">“Nếu tôi không thích bị người trộm cướp, người khác cũng không thích. Vậy tại sao tôi lại trộm cướp đối với người? Cho nên hãy giữ giới không trộm cướp, không thích việc trộm cướp. Nói như trên.</p>
+<p class="viet">“Tôi đã không thích người xâm phạm đến vợ tôi, người khác cũng không thích. Vậy tại sao nay tôi lại xâm phạm đến vợ người? Cho nên phải giữ giới không tà dâm đối với người. Nói như trên.</p>
+<p class="viet">“Tôi còn không thích bị người dối gạt, người khác cũng như thế. Vậy tại sao lại dối gạt người khác? Cho nên, phải giữ giới không nói dối. Nói như trên.</p>
+<p class="viet">“Tôi còn không thích người khác chia lìa thân hữu tôi, người khác cũng như vậy. Vậy tại sao nay tôi lại chia lìa thân hữu người khác? Cho nên không nói hai lưỡi. Nói như trên.</p>
+<p class="viet">“Tôi còn không thích người khác nói lời thô ác, người khác cũng như thế. Vậy tại sao đối với người khác mà lại mạ nhục? Cho nên đối với người khác không nên nói lời ác khẩu. Nói như trên.</p>
+<p class="viet">“Tôi còn không thích người nói lời thêu dệt, người khác cũng như thế. Vậy tại sao đối với người lại nói lời thêu dệt? Cho nên đối với người khác không nên nói lời thêu dệt. Nói như trên.</p>
+<p class="viet">“Bảy pháp như vậy gọi là Thánh giới. Lại nữa, thành tựu tín thanh tịnh bất hoại đối với Phật, thành tựu tín thanh tịnh bất hoại đối với Pháp, đối với Tăng. Đó gọi là Thánh đệ tử thành tựu bốn bất hoại tịnh. Tự mình quán sát ngay bây giờ có thể tự ký thuyết, mình không còn vào địa ngục, không còn vào ngạ quỷ, súc sanh và không còn vào tất cả đường ác; đạt được pháp Tu-đà-hoàn, không rơi vào pháp đường ác, quyết định thẳng đến Chánh giác, chỉ còn bảy lần qua lại cõi trời, người, cứu cánh biên tế khổ.”</p>
+<p class="viet">Sau khi gia chủ Bà-la-môn làng Bề-nữu nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
+<span class="kinh-cite">SA 1044 - T99 0273b10–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Pháp tự thông là lấy chính mình làm thước đo: ta không muốn bị giết, bị trộm, bị lừa dối, thì cũng đừng làm vậy với người. Từ giới hạnh ấy cộng với lòng tin bất hoại nơi Phật, Pháp, Tăng, kinh nói người gia chủ có thể tự biết mình đã chứng quả, chỉ còn bảy lần qua lại cõi trời, người.
+
+## 6. SA1045 - Kinh Tùy Loại (<span class="han">隨類</span>)
 
 <div class="kinh"><div class="kinh-head">Thiện ác tùy loại thân cận nhau - SA 1045 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有相習近法。諦聽，善思，當為汝說。何等為相習近法？謂殺生者、殺生者習近，盜、婬、妄語、兩舌、惡口、綺語、貪、恚、邪見，各各隨類更相習近。譬如不淨物、不淨物自相和合。如是，殺生、殺生，乃至邪見、邪見自相習近。如是，比丘！不殺生、不殺生相習近，乃至正見、正見更相習近。譬如淨物、淨物自相和合，乳生酪，酪生酥，酥生醍醐，醍醐自相和合。如是，不殺、不殺更相習近，乃至正見、正見更相習近，是名比丘相習近法。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -108,7 +170,7 @@ Phật không chê nghi lễ của Ba-la-môn mà chuyển nghĩa: "xả" thật
 <span class="kinh-cite">SA 1045 - T99 0273c09–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1045/vi/tue_sy-thang" target="_blank" rel="noopener">sa1045/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA1046 - Kinh Xà Hành (<span class="han">蛇行</span>)
+## 7. SA1046 - Kinh Xà Hành (<span class="han">蛇行</span>)
 
 <div class="kinh"><div class="kinh-head">Thân, miệng, ý bò trườn - SA 1046 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有蛇行法。諦聽，善思，當為汝說。何等為蛇行法？謂殺生惡行，手常血腥，乃至十不善業跡……」如前淳陀修多羅廣說。「彼當爾時，身蛇行、口蛇行、意蛇行；彼如是身、口、意蛇行已，於其二趣向一一趣，若地獄、若畜生。蛇行眾生？謂蛇、鼠、猫、狸等腹行眾生，是名蛇行法。「云何非蛇行法？謂不殺生，乃至正見……」如前淳陀修多羅十業跡廣說，「是名非蛇行法。身非蛇行、口非蛇行、意非蛇行，於其二趣生一一趣，若天上、若人中，是名非蛇行法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -121,7 +183,7 @@ Phật không chê nghi lễ của Ba-la-môn mà chuyển nghĩa: "xả" thật
 <span class="kinh-cite">SA 1046 - T99 0273c22–0274a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1046/vi/tue_sy-thang" target="_blank" rel="noopener">sa1046/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA1047 - Kinh Viên Châu (1) (<span class="han">圓珠</span>)
+## 8. SA1047 - Kinh Viên Châu (1) (<span class="han">圓珠</span>)
 
 <div class="kinh"><div class="kinh-head">Hạt châu ném lên không - SA 1047 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有惡業因、惡心因、惡見因，如是眾生身壞命終，必墮惡趣泥犁中。譬如圓珠，擲著空中，落地流轉，不一處住。如是，惡業因、惡心因、惡見因，身壞命終，必墮地獄，中無住處。「云何為惡業？謂殺生，乃至綺語……」如上廣說，「是名惡業。云何惡心？謂貪恚心……」如上廣說，「是名惡心。云何惡見？謂邪顛倒……」如上廣說，「是名惡見。是名惡業因、惡心因、惡見因，身壞命終，必生惡趣泥犁中；善業因、善心因、善見因，身壞命終，必生善趣天上。「婆羅門！云何為善業？謂離殺生、不樂殺生，乃至不綺語，是名善業。云何善心？謂不貪、不恚，是名心善。云何為見善？謂正見不顛倒，乃至見不受後有，是名見善。是名業善因、心善因、見善因，身壞命終，得生天上。譬如四方摩尼珠，擲著空中，隨墮則安；如是彼三善因，所在受生，隨處則安。」佛說如是經已，諸比丘聞佛所說，歡喜奉行。</p>

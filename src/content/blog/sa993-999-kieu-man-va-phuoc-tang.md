@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa993", "sa996", "sa997", "sa998", "sa999", "bo-thi", "cong-duc", "kieu-man", "thieu-duc-tri-tuc", "thanh-van", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 993, 996, 997, 998, 999"
-uids: ["sa993", "sa996", "sa997", "sa998", "sa999"]
+uids: ["sa993", "sa994", "sa996", "sa997", "sa998", "sa999"]
 heroImage: "/images/posts/sa993-999-hero-v1.webp"
 heroAlt: "Người trẻ trồng một cây non bên đường làng, tay còn dính đất, trời vừa sáng - Kệ khen Thượng tọa, kiêu mạn và phước tăng trưởng, Tạp A-hàm 993-999"
 faq:
@@ -59,7 +59,169 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 993 - T99 0259a05–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa993/vi/tue_sy-thang" target="_blank" rel="noopener">sa993/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA996 - Kinh Kiêu Mạn (<span class="han">憍慢</span>)
+## 2. SA994 - Tôn giả Bà-kỳ-xá bệnh nặng
+
+<div class="kinh"><div class="kinh-head">Tôn giả Bà-kỳ-xá bệnh nặng - SA 994 1-153</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者婆耆舍住舍衛國東園鹿子母講堂，疾病困篤，尊者富隣尼為看病人，供給供養。時，尊者婆耆舍語尊者富隣尼言：「汝往詣世尊所，持我語白世尊言：『尊者婆耆舍稽首世尊足，問訊世尊少病少惱、起居輕利、得自安樂住不？』復作是言：『尊者婆耆舍住東園鹿子母講堂，疾病困篤，欲求見世尊，無力方便堪詣世尊。善哉！世尊！願往至東園鹿子母講堂尊者婆耆舍所，哀愍故。』」時，尊者富隣尼即受其語，往詣世尊。稽首佛足，退坐一面。作是言：「尊者婆耆舍住東園鹿子母講堂，疾病困篤，願見世尊，無力方便堪能奉見。善哉！世尊！願往東園鹿子母講堂尊者婆耆舍所，為哀愍故。」爾時，世尊默然而許。時，尊者富隣尼知佛許已，即從坐起，禮佛足而去。世尊晡時從禪起，往詣尊者婆耆舍。尊者婆耆舍遙見世尊，憑床欲起。爾時，世尊見尊者婆耆舍憑床欲起，語言：「婆耆舍！莫自輕動！」世尊即坐，問尊者婆耆舍：「汝所患苦，為平和可堪忍不？身諸苦痛為增為損？……」如前焰摩迦修多羅廣說，乃至「我所苦患，轉覺其增，不覺其損。」佛告婆耆舍：「我今問汝，隨意答我。汝得心不染、不著、不污、解脫、離諸顛倒不？」婆耆舍白佛言：「我心不染、不著、不污、解脫、離諸顛倒。」佛告婆耆舍：「汝云何得心不染、不著、不污、解脫、離諸顛倒？」婆耆舍白佛：「我過去眼識於色，心不顧念，於未來色不欣想，於現在色不著。我過去、未來、現在眼識於色，貪欲愛樂念於彼得盡，無欲、滅、沒、息、離、解脫；心解脫已，是故不染、不著、不污、離諸顛倒，正受而住。如是耳、鼻、舌、身、意識，過去於法，心不顧念，未來不欣，現在不著。過去、未來、現在法中，念欲愛盡，無欲、滅、沒、息、離、解脫；心解脫已，是故不染、不著、不污、解脫、離諸顛倒，正受而住。唯願世尊今日最後饒益於我，聽我說偈。」佛告婆耆舍：「宜知是時！」尊者婆耆舍起，正身端坐，繫念在前，而說偈言：「我今住佛前，稽首恭敬禮，於一切諸法，悉皆得解脫。善解諸法相，深信樂正法，世尊等正覺，世尊為大師。世尊降魔怨，世尊大牟尼，滅除一切使，自度群生類。世尊於世間，諸法悉覺知，世間悉無有，知法過佛者。於諸天人中，亦無與佛等，是故我今日，稽首大精進。稽首士之上，拔諸愛欲刺，我今是最後，得見於世尊。稽首日種尊，暮當般涅槃，正智繫正念，於此朽壞身。餘勢之所起，從今夜永滅，三界不復染，入無餘涅槃。苦受及樂受，亦不苦不樂，從觸因緣生，於今悉永斷。苦受及樂受，亦不苦不樂，從觸因緣生，於今悉已知。若內及與外，苦樂等諸受，於受無所著，正智正繫心。於初中最後，諸聚無障礙，諸聚既已斷，了知受無餘。明見真實者，說九十一劫，三劫中不空，有大仙人尊。餘空無洲依，唯畏恐怖劫，當知大仙人，乃復出於世。安慰諸天人，開眼離塵冥，示悟諸眾生，令覺一切苦。苦苦及苦集，超苦之寂滅，賢聖八正道，安隱趣涅槃。世間難得者，現前悉皆得，生世得人身，演說於正法。隨己之所欲，離垢求清淨，專修其己利，勿令空無果。空過則生憂，隣於地獄苦，於所說正法，不樂不欲受。當久處生死，輪迴息無期，長夜懷憂惱，如商人失財。我今眾慶集，無復生老死，輪迴悉已斷，不復重受生。愛識河水流，於今悉枯竭，已拔陰根本，連鎖不相續。供養大師畢，所作者已作，重擔悉已捨，有流悉已斷。不復樂受生，亦無死可惡，正智正繫念，唯待終時至。念空野龍象，六十雄猛獸，一旦免枷鎖，逸樂山林中。婆耆舍亦然，大師口生子，厭捨於徒眾，正念待時至。今告於汝等，諸來集會者，聽我最後偈，其義所饒益。生者悉歸滅，諸行無有常，速生速死法，何可久依怙。是故強其志，精勤方便求，觀察有恐怖，隨順牟尼道。速盡此苦陰，勿復增輪轉，佛口所生子，歎說此偈已。長辭於大眾，婆耆舍涅槃，彼以慈悲故，說此無上偈。尊者婆耆舍，如來法生子，垂心哀愍故，說此無上偈。然後般涅槃，一切當敬禮。」</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Tôn giả Bà-kỳ-xá đang ở tại giảng đường Lộc tử mẫu trong vườn phía Đông, nước Xá-vệ, bị bệnh nặng nguy khốn. Tôn giả Phú-lân-ni là người chăm sóc bệnh nhân, cung cấp cúng dường.</p>
+<p class="viet">Khi ấy Tôn giả Bà-kỳ-xá nói với Tôn giả Phú-lân-ni:</p>
+<p class="viet">“Thầy hãy đến chỗ Thế Tôn, chuyển lời tôi bạch Thế Tôn rằng: ‘Tôn giả Bà-kỳ-xá đảnh lễ dưới chân Thế Tôn, kính thăm hỏi Thế Tôn ít bệnh, ít não và sống khinh lợi, an vui chăng?’ Lại nói tiếp: ‘Tôn giả Bà-kỳ-xá ở tại giảng đường Lộc tử mẫu trong vườn phía Đông, đang bị bệnh nặng nguy khốn, muốn được gặp Thế Tôn, nhưng không đủ sức để đến chỗ Phật. Lành thay! Thế Tôn! Xin Ngài mở lòng thương xót đến chỗ của Bà-kỳ-xá ở giảng đường Lộc tử mẫu tại vườn phía Đông’.”</p>
+<p class="viet">Lúc ấy, Tôn giả Phú-lân-ni nhận lời đi đến Thế Tôn. Sau khi đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên thưa:</p>
+<p class="viet">“Tôn giả Bà-kỳ-xá ở giảng đường Lộc tử mẫu trong vườn phía Đông bị bệnh nặng nguy khốn, muốn được gặp Thế Tôn nhưng không đủ sức đi đến diện kiến Ngài. Lành thay! Thế Tôn! Xin Ngài vì thương xót đến chỗ Tôn giả Bà-kỳ-xá ở giảng đường Lộc tử mẫu trong vườn phía Đông.”</p>
+<p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời. Tôn giả Phú-lân-ni biết Phật đã nhận lời, liền từ chỗ ngồi đứng lên đảnh lễ dưới chân Phật rồi đi.</p>
+<p class="viet">Chiều hôm ấy sau khi từ thiền tịnh dậy, Thế Tôn đến Tôn giả Bà-kỳ-xá. Tôn giả Bà-kỳ-xá từ xa trông thấy Thế Tôn, muốn vịn giường mà đứng dậy. Bấy giờ, Thế Tôn thấy Tôn giả Bà-kỳ-xá tựa giường muốn gượng dậy, liền bảo:</p>
+<p class="viet">“Bà-kỳ-xá chớ nên khinh động.”</p>
+<p class="viet">Thế Tôn liền ngồi xuống hỏi Tôn giả Bà-kỳ-xá:</p>
+<p class="viet">“Những bệnh khổ của ông có bình hòa, dễ chịu đựng không? Sự đau nhức nơi thân tăng hay giảm.” Nói đầy đủ như kinh Diệm-ma-ca ở trước… cho đến “… những bệnh khổ của con có cảm giác càng tăng thêm chứ không thuyên giảm.”</p>
+<p class="viet">Phật bảo Bà-kỳ-xá:</p>
+<p class="viet">“Bây giờ Ta hỏi ông, tùy ý mà trả lời Ta. Ông đã được tâm không nhiễm, không đắm, không nhơ, giải thoát, lìa các điên đảo, phải không?”</p>
+<p class="viet">Bà-kỳ-xá bạch Phật:</p>
+<p class="viet">“Tâm con không nhiễm, không đắm, không nhơ, giải thoát, lìa các điên đảo.”</p>
+<p class="viet">Phật bảo Bà-kỳ-xá:</p>
+<p class="viet">“Làm sao ông có được tâm không nhiễm, không đắm, không nhơ, giải thoát, lìa các điên đảo?”</p>
+<p class="viet">Bà-kỳ-xá bạch Phật:</p>
+<p class="viet">“Con đối với sắc quá khứ được nhận thức bởi mắt, tâm không luyến tiếc, đối với sắc vị lai, không mơ tưởng, đối với sắc hiện tại không đắm nhiễm. Con ở nơi sắc quá khứ, vị lai, hiện tại được nhận thức bởi mắt, đã dứt sạch niệm tham dục, ái lạc, vô dục, diệt tận, tịch diệt, tịch tĩnh, viễn ly, giải thoát. Tâm đã giải thoát, cho nên không nhiễm, không đắm, không nhơ, lìa các điên đảo, an trụ chánh thọ. Cũng vậy, với nhĩ, tỷ, thiệt, thân, ý. Đối với pháp quá khứ được nhận thức bởi ý, tâm không luyến tiếc, đối với sắc vị lai, không mơ tưởng, đối với sắc hiện tại không đắm nhiễm. Trong pháp quá khứ, vị lai, hiện tại, niệm tham dục, niệm ái lạc không còn nữa, vô dục, diệt tận, tịch diệt, tịch tĩnh, viễn ly, giải thoát. Tâm đã giải thoát, cho nên không nhiễm, không đắm, không nhơ, lìa các điên đảo, an trụ chánh thọ. Xin Đức Thế Tôn hôm nay ban cho con điều lợi ích tối hậu, nghe con nói kệ.”</p>
+<p class="viet">Phật bảo Bà-kỳ-xá:</p>
+<p class="viet">“Nên biết đúng lúc.”</p>
+<p class="viet">Tôn giả Bà-kỳ-xá ngồi ngay ngắn, buộc niệm ở trước và nói kệ:</p>
+<p class="viet">Nay con ở trước Phật,</p>
+<p class="viet">Cúi đầu cung kính lạy.</p>
+<p class="viet">Đối với tất cả pháp,</p>
+<p class="viet">Thảy đều được giải thoát.</p>
+<p class="viet">Khéo hiểu các tướng pháp,</p>
+<p class="viet">Tin sâu, vui Chánh pháp.</p>
+<p class="viet">Thế Tôn, Đẳng Chánh Giác,</p>
+<p class="viet">Thế Tôn là Đại Sư.</p>
+<p class="viet">Thế Tôn hàng ma oán,</p>
+<p class="viet">Thế Tôn Đại Mâu-ni;</p>
+<p class="viet">Diệt trừ tất cả sử,</p>
+<p class="viet">Tự độ các loài sanh.</p>
+<p class="viet">Thế Tôn đối thế gian,</p>
+<p class="viet">Giác tri tất cả pháp.</p>
+<p class="viet">Thế gian ắt không có</p>
+<p class="viet">Ai biết pháp hơn Phật.</p>
+<p class="viet">Ở trong cõi Thiên, Nhân,</p>
+<p class="viet">Cũng không ai bằng Phật.</p>
+<p class="viet">Cho nên hôm nay con,</p>
+<p class="viet">Lễ bậc Đại tinh tấn,</p>
+<p class="viet">Cúi đầu lễ Thượng sĩ,</p>
+<p class="viet">Lễ đấng Đại tinh tấn,</p>
+<p class="viet">Đã nhổ gai ái dục.</p>
+<p class="viet">Hôm nay giờ phút cuối,</p>
+<p class="viet">Con được thấy Thế Tôn.</p>
+<p class="viet">Cúi lễ đấng Nhật chủng,</p>
+<p class="viet">Đêm nay Bát-niết-bàn.</p>
+<p class="viet">Chánh trí buộc chánh niệm,</p>
+<p class="viet">Đối thân hư hoại này;</p>
+<p class="viet">Các dư lực còn lại,</p>
+<p class="viet">Từ đêm nay diệt hẳn.</p>
+<p class="viet">Ba cõi không còn nhiễm,</p>
+<p class="viet">Vào Vô dư Niết-bàn.</p>
+<p class="viet">Cảm thọ khổ và vui,</p>
+<p class="viet">Cũng không khổ không vui;</p>
+<p class="viet">Từ nhân duyên xúc sanh,</p>
+<p class="viet">Hôm nay ắt đoạn tận.</p>
+<p class="viet">Khổ thọ và lạc thọ,</p>
+<p class="viet">Cũng không khổ không vui;</p>
+<p class="viet">Từ nhân duyên xúc sanh,</p>
+<p class="viet">Hôm nay đều biến tri.</p>
+<p class="viet">Hoặc bên trong, bên ngoài,</p>
+<p class="viet">Các cảm thọ khổ vui;</p>
+<p class="viet">Đối thọ không chỗ đắm,</p>
+<p class="viet">Chánh trí chánh buộc tâm;</p>
+<p class="viet">Ban đầu, giữa, sau cùng,</p>
+<p class="viet">Các tụ không chướng ngại.</p>
+<p class="viet">Các tụ đã đoạn rồi,</p>
+<p class="viet">Biết rõ ái không còn.</p>
+<p class="viet">Người thấy rõ chân thật,</p>
+<p class="viet">Nói chín mươi mốt kiếp;</p>
+<p class="viet">Trong ba kiếp không trống,</p>
+<p class="viet">Có đấng Đại Tiên nhân.</p>
+<p class="viet">Cõi không không nơi tựa,</p>
+<p class="viet">Chỉ sợ kiếp khủng bố.</p>
+<p class="viet">Nên biết Đại Tiên nhân,</p>
+<p class="viet">Lại xuất hiện thế gian,</p>
+<p class="viet">An ủi các trời, người,</p>
+<p class="viet">Mở mắt, lìa bụi mờ;</p>
+<p class="viet">Thức tỉnh các chúng sanh,</p>
+<p class="viet">Cho biết mọi thứ khổ:</p>
+<p class="viet">Khổ khổ và khổ tập,</p>
+<p class="viet">Tịch diệt, vượt qua khổ;</p>
+<p class="viet">Bát Thánh đạo Hiền thánh,</p>
+<p class="viet">An ổn đến Niết-bàn.</p>
+<p class="viet">Điều thế gian khó được,</p>
+<p class="viet">Hiện tiền tất đã được;</p>
+<p class="viet">Đời này, được thân người,</p>
+<p class="viet">Chánh pháp được diễn nói.</p>
+<p class="viet">Theo những gì mình muốn,</p>
+<p class="viet">Lìa cấu cầu thanh tịnh;</p>
+<p class="viet">Chuyên tu tự lợi mình,</p>
+<p class="viet">Chớ khiến rỗng không quả.</p>
+<p class="viet">Luống không thời sanh lo,</p>
+<p class="viet">Gần nơi địa ngục khổ.</p>
+<p class="viet">Đối Chánh pháp được nói,</p>
+<p class="viet">Không thích, không muốn nhận;</p>
+<p class="viet">Sẽ ở lâu sanh tử,</p>
+<p class="viet">Bao giờ dứt luân hồi!</p>
+<p class="viet">Trường kỳ ôm ưu não,</p>
+<p class="viet">Như người buôn mất của.</p>
+<p class="viet">Nay con đủ mọi tốt,</p>
+<p class="viet">Không còn sanh, già, chết.</p>
+<p class="viet">Luân hồi đã chấm dứt,</p>
+<p class="viet">Không còn sanh lại nữa.</p>
+<p class="viet">Dòng nước sông ái, thức,</p>
+<p class="viet">Từ nay tất cạn khô.</p>
+<p class="viet">Đã nhổ cội rễ uẩn,</p>
+<p class="viet">Khoen xích không tiếp nối.</p>
+<p class="viet">Cúng dường Đại Sư xong,</p>
+<p class="viet">Việc làm đã hoàn tất,</p>
+<p class="viet">Gánh nặng đã buông xuống,</p>
+<p class="viet">Hữu lưu đã đoạn xong;</p>
+<p class="viet">Không còn thích thọ sanh,</p>
+<p class="viet">Không còn tử đáng ghét;</p>
+<p class="viet">Chánh trí, chánh buộc niệm,</p>
+<p class="viet">Chỉ chờ phút cuối cùng.</p>
+<p class="viet">Long tượng nhớ rừng hoang,</p>
+<p class="viet">Sáu mươi thú hùng mạnh,</p>
+<p class="viet">Một mai thoát gông xiềng,</p>
+<p class="viet">Thong dong trong rừng núi.</p>
+<p class="viet">Bà-kỳ-xá cũng vậy,</p>
+<p class="viet">Miệng Đại Sư sanh con;</p>
+<p class="viet">Chán bỏ lìa đồ chúng,</p>
+<p class="viet">Chánh niệm chờ thời đến.</p>
+<p class="viet">Nay nói với mọi người,</p>
+<p class="viet">Những ai đến tụ hội;</p>
+<p class="viet">Nghe kệ Ta sau cùng,</p>
+<p class="viet">Nghĩa chúng được lợi ích.</p>
+<p class="viet">Có sanh ắt có diệt,</p>
+<p class="viet">Các hành đều vô thường.</p>
+<p class="viet">Pháp chóng sanh, chóng tử,</p>
+<p class="viet">Nào đáng nương cậy lâu.</p>
+<p class="viet">Nên phải có chí mạnh,</p>
+<p class="viet">Tinh cần cầu phương tiện;</p>
+<p class="viet">Quán sát có sợ hãi,</p>
+<p class="viet">Tùy thuận đạo Mâu-ni,</p>
+<p class="viet">Mau hết khổ ấm này,</p>
+<p class="viet">Chớ tăng thêm luân chuyển.</p>
+<p class="viet">Đứa con từ miệng Phật,</p>
+<p class="viet">Khen nói kệ này xong;</p>
+<p class="viet">Xin từ biệt đại chúng,</p>
+<p class="viet">Bà-kỳ-xá Niết-bàn.</p>
+<p class="viet">Vì tấm lòng từ bi,</p>
+<p class="viet">Nói kệ vô thượng này;</p>
+<p class="viet">Tôn giả Bà-kỳ-xá,</p>
+<p class="viet">Con sanh từ pháp Phật.</p>
+<p class="viet">Do rũ lòng bi mẫn,</p>
+<p class="viet">Nói kệ Vô thượng này;</p>
+<p class="viet">Sau đó Bát-niết-bàn,</p>
+<p class="viet">Tất cả nên kính lễ.</p>
+<span class="kinh-cite">SA 994 - T99 0259c07–0260c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả Bà-kỳ-xá bệnh nặng ở giảng đường Lộc tử mẫu, nhờ Tôn giả Phú-lân-ni thưa với Thế Tôn. Kinh kết bằng những bài kệ, trong đó vị ấy được xưng là con sanh từ pháp Phật, nói kệ vô thượng rồi Bát-niết-bàn.
+
+## 3. SA996 - Kinh Kiêu Mạn (<span class="han">憍慢</span>)
 
 <div class="kinh"><div class="kinh-head">Ở rừng mà phóng dật - SA 996 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有一天子，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。身諸光明遍照祇樹給孤獨園。時，彼天子而說偈言：「不欲起憍慢，  善自調其心，<br> 未曾修寂默，  亦不入正受，<br> 處林而放逸，  不度死彼岸。」爾時，世尊說偈答言：「已離於憍慢，  心常入正受，<br> 明智善分別，  解脫一切縛，<br> 獨一處閑林，  其心不放逸，<br> 於彼死魔怨，  疾得度彼岸。」時，彼天子復說偈言：「久見婆羅門，  逮得般涅槃，<br> 一切怖已過，  永超世恩愛。」時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
@@ -78,7 +240,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 996 - T99 0261a14–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa996/vi/tue_sy-thang" target="_blank" rel="noopener">sa996/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA997 - Kinh Công Đức Tăng Trưởng (<span class="han">修福增</span>)
+## 4. SA997 - Kinh Công Đức Tăng Trưởng (<span class="han">修福增</span>)
 
 <div class="kinh"><div class="kinh-head">Trồng cây, làm cầu, đào giếng - SA 997 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有一天子，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。身諸光明遍照祇樹給孤獨園。時，彼天子說偈問佛：「云何得晝夜，  功德常增長？<br> 云何得生天，  唯願為解說？」爾時，世尊說偈答言：「種植園果故，  林樹蔭清涼，<br> 橋船以濟度，  造作福德舍，<br> 穿井供渴乏，  客舍給行旅，<br> 如此之功德，  日夜常增長，<br> 如法戒具足，  緣斯得生天。」時，彼天子復說偈言：「久見婆羅門，  逮得般涅槃，<br> 一切怖已過，  永超世恩愛。」時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
@@ -99,7 +261,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Danh sách việc làm trong kinh rất gần với hoạt động thiện nguyện ngày nay: trồng cây xanh, làm cầu cho vùng khó khăn, khoan giếng nước sạch. Đó đều là việc tạo lợi ích lâu dài cho nhiều người.
 
-## 4. SA998 - Kinh Thí Gì Được Sức Lớn (<span class="han">云何大得</span>)
+## 5. SA998 - Kinh Thí Gì Được Sức Lớn (<span class="han">云何大得</span>)
 
 <div class="kinh"><div class="kinh-head">Thí ăn được sức lớn - SA 998 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有一天子，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。身諸光明遍照祇樹給孤獨園。時，彼天子說偈問佛：「施何得大力？  施何得妙色？<br> 施何得安樂？  施何得明目？<br> 修習何等施，  名曰一切施？<br> 今啟問世尊，  願為分別說。」爾時，世尊說偈答言：「施食得大力，  施衣得妙色，<br> 施乘得安樂，  施燈得明目，<br> 虛舘以待賓，  是名一切施，<br> 以法而誨彼，  是則施甘露。」時，彼天子復說偈言：「久見婆羅門，  逮得般涅槃，<br> 一切怖已過，  永超世恩愛。」時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
@@ -116,7 +278,7 @@ Danh sách việc làm trong kinh rất gần với hoạt động thiện nguy�
 <span class="kinh-cite">SA 998 - T99 0261b18–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa998/vi/tue_sy-thang" target="_blank" rel="noopener">sa998/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA999 - Kinh Hoan Hỷ (<span class="han">生歡喜</span>)
+## 6. SA999 - Kinh Hoan Hỷ (<span class="han">生歡喜</span>)
 
 <div class="kinh"><div class="kinh-head">Vua Tất-bề-lê bố thí - SA 999 ¶1-21</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有天子名悉鞞梨，容色絕妙，於後夜時來詣佛所，稽首佛足，退坐一面。身諸光明遍照祇樹給孤獨園。時，彼天子而說偈言：「諸天及世人，  於食悉欣樂，<br> 頗有諸世間，  福樂自隨逐。」爾時，世尊說偈答言：「淨信心惠施，  此世及後世，<br> 隨其所至處，  福報常影隨。<br> 是故當捨慳，  行無垢惠施，<br> 施已心歡喜，  此世他世受。」時，彼悉鞞梨天子白佛言：「奇哉！世尊！善說斯義：「淨信心惠施，  此世及他世，<br> 隨其所至處，  福報常影隨。<br> 是故當捨慳，  行無垢惠施，<br> 施已心歡喜，  此世他世受。」悉鞞梨天子白佛言：「世尊！我自知過去世時曾為國王，名悉鞞梨，於四城門普施為福，於其城內有四交道，亦於其中布施作福。「時，有第一夫人來語我言：『大王大作福德，而我無力修諸福業。』我時告言：『城東門外布施作福悉皆屬汝。』時，諸王子復來白我：『大王多作功德，夫人亦同，而我無力作諸福業，我今願得依於大王少作功德。』我時答言：『城南門外所作施福悉皆屬汝。』時，有大臣復來白我：『今日大王多作功德，夫人、王子悉皆共之，而我無力作諸福業，願依大王少有所作。』我時告言：『城西門外所作施福悉皆屬汝。』時，諸將士復來白我：『今日大王多作功德，夫人、太子及諸大臣悉皆共之，唯我無力能修福業，願依大王得有所作。』我時答言：『城北門外所作施福悉皆屬汝。』國中庶民復來白我：『今日大王多作功德，夫人、王子、大臣、諸將悉皆共之，唯我無力不能修福，願依大王少有所作。』我時答言：『於其城內四交道頭所作施福悉屬汝等。』爾時，國王夫人、王子、大臣、將士、庶民悉皆惠施，作諸功德，我先所作惠施功德於茲則斷。「時，我所使諸作福者，還至我所，為我作禮而白我言：『大王當知，諸修福處，夫人、王子、大臣、將士及諸庶民各據其處，行施作福，大王所施於茲則斷。』我時答言：『善男子！諸方邊國歲輸財物應入我者，分半入庫，分其半分，即於彼處惠施作福。』彼聞教旨，往詣邊國，集諸財物，半送於庫，半留於彼惠施作福。「我先長夜如是惠施作福，長夜常得可愛、可念、可意福報，常受快樂，無有窮極。以斯福業及福果福報，悉皆入於大功德聚數。譬如五大河合為一流，所謂恒河、耶蒲那、薩羅由、伊羅跋提、摩醯。如是五河合為一流，無有人能量其河水百千萬億斗斛之數。彼大河水得為大水聚數，我亦如是，所作功德果、功德報不可稱量，悉得入於大功德聚數。」爾時，悉鞞梨天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>

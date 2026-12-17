@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1155", "sa1156", "sa1157", "sa1159", "sa1160", "sa1161", "sa1162", "sa1163", "bat-sat-sanh", "bo-thi", "tam-minh", "vo-thuong", "giai-cap", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1155, 1156, 1157, 1159, 1160, 1161, 1162, 1163"
-uids: ["sa1155", "sa1156", "sa1157", "sa1159", "sa1160", "sa1161", "sa1162", "sa1163"]
+uids: ["sa1155", "sa1156", "sa1157", "sa1158", "sa1159", "sa1160", "sa1161", "sa1162", "sa1163"]
 heroImage: "/images/posts/sa1155-1163-hero-v1.webp"
 heroAlt: "Đôi vợ chồng già ngồi sưởi bên đống lửa nhỏ đầu ngõ vào buổi sáng se lạnh - Các Bà-la-môn hỏi Phật: tên Bất Hại, bố thí bình đẳng và đôi vợ chồng già, Tạp A-hàm 1155-1163"
 faq:
@@ -100,7 +100,51 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 1157 - T99 0308a04–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1157/vi/tue_sy-thang" target="_blank" rel="noopener">sa1157/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA1159 - Kinh Ma-cù (<span class="han">摩佉</span>)
+## 4. SA1158 - Bà-tứ-tra và chồng Bà-la-đậu-bà-giá
+<div class="kinh"><div class="kinh-head">Bà-tứ-tra và chồng Bà-la-đậu-bà-giá - SA 1158 1-36</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，舍衛國中婆肆吒婆羅門女信佛、法、僧，歸佛、歸法、歸比丘僧。於佛、法、僧已離狐疑，於苦習盡道亦離疑惑；見諦得果，得無間慧。其夫是婆羅豆婆遮種姓婆羅門。每至左右所為作時，有小得失，即稱南無佛，向如來所住方面，隨方合掌，三說是言：「南無多陀阿伽度、阿羅呵、三藐三佛陀，身純金色，圓光一尋，方身圓滿如尼拘律樹，善說妙法，牟尼之尊，仙人上首，是我大師！」時，夫婆羅門聞之，瞋恚不喜，語其婦言：「為鬼著耶？無有此義，捨諸三明大德婆羅門，而稱歎彼禿頭沙門。黑闇之分，世所不稱。我今當往共汝大師論議，足知勝如。」婦語夫言：「不見諸天、魔、梵、沙門、婆羅門、諸神、世人，能共世尊——如來、應、等正覺，金色之身，圓光一尋，如尼拘律樹圓滿之身，言說微妙，仙人上首，我之大師——共論議者。然今婆羅門且往，自可知之！」時，婆羅門即往詣佛，面相問訊慰勞已，退坐一面。而說偈言：「為殺於何等，而得安隱眠？為殺於何等，令心得無憂？為殺於何等，瞿曇所稱歎？」爾時，世尊知婆羅門心之所念，而說偈言：「殺於瞋恨者，而得安隱眠，殺於瞋恚者，而心得無憂。瞋恚為毒本，能害甘種子，能害於彼者，賢聖所稱歎。若能害彼者，其心得無憂？」時，婆羅豆婆遮婆羅門聞佛所說，示、教、照、喜，次第說法，謂說施，說戒，說生天法，說欲味著為災患煩惱，清淨、出要、遠離，隨順福利清淨，分別廣說；譬如清淨白［疊＊毛］，易為染色。如是，婆羅豆婆遮婆羅門即於座上，於四聖諦得無閡等，所謂苦、集、滅、道。是婆羅門見法、得法、知法、入法，度諸疑惑，不由他度，於正法、律得無所畏。即從座起，偏露右肩，合掌白佛：「已度，世尊！已度，善逝！我今歸佛、歸法、歸比丘僧已，盡其壽命為優婆塞，證知我！」時，婆羅豆婆遮婆羅門聞佛所說，歡喜隨喜，作禮而去，還歸自家。其婦優婆夷遙見夫來，見已，白言：「已與如來、應、等正覺——純金色身，圓光一尋，如尼拘律樹圓滿之身，妙說之上，仙人之首，大牟尼尊，為我大師——共論議耶？」其夫答言：「我未甞見諸天、魔、梵、沙門、婆羅門、諸神、世人，有能與如來、應、等正覺——真金色身，圓光一尋，如尼拘律樹圓滿之身，妙說之上，諸仙之首，牟尼之尊，汝之大師——共論議也。汝今與我作好法衣，我持至世尊所出家學道。」時，婦悉以鮮潔白［疊＊毛］，令作法衣。時，婆羅門持衣往詣世尊所，稽首禮足，退住一面，白言：「世尊！我今可得於世尊法中出家學道，修梵行不？」佛告婆羅門：「汝今可得於此法、律出家學道，修諸梵行。」即出家已，獨靜思惟：「所以善男子剃除鬚髮，著袈裟衣，出家學道……。」乃至得阿羅漢，心善解脫。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, nước Xá-vệ có một nữ Bà-la-môn là Bà-tứ-tra, tin Phật, Pháp, Tăng; quy y Phật, Pháp, Tăng. Đối với Phật, Pháp, Tăng đã dứt hồ nghi; đối với Khổ, Tập, Diệt, Đạo cũng đã dứt nghi hoặc, thấy đế, đắc quả, được tuệ vô gián. Chồng của bà là Bà-la-đậu-bà-giá thuộc chủng tánh Bà-la-môn. Mỗi khi bà làm công việc gì mà có chút ít nên hay hư, đều niệm: “Nam-mô Phật”, hướng về phương nào mà ở đó Như Lai đang trụ, chắp tay nói ba lần: “Nam-mô Đa-đà-a-già-độ A-la-ha Tam-miệu-tam-phật-đà, thân chói sáng như vàng ròng, sáng xa một tầm, thân tròn đầy như cây Ni-câu-luật, Đấng Mâu-ni khéo nói diệu pháp, là Thượng Thủ Tiên Nhân, là Đại Sư của con.”</p>
+<p class="viet">Bấy giờ người chồng Bà-la-môn nghe vậy, sân hận không vui, nói với vợ:</p>
+<p class="viet">“Bà bị quỷ ám chăng? Không có lý này. Bà đã bỏ các vị đại đức Bà-la-môn tam minh mà đi xưng tán lão Sa-môn đầu trọc, phần tử hắc ám, mà đời không ai khen. Bây giờ tôi sẽ đến cùng tranh luận với Đại Sư của bà thì đủ biết ai hơn thua.”</p>
+<p class="viet">Người vợ nói với chồng:</p>
+<p class="viet">“Tôi không thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, các Thần và người đời mà ai có thể cùng tranh luận với Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác, thân sắc vàng, chói sáng một tầm, thân tròn đầy như cây Ni-câu-luật, là Bậc Thượng Thủ Tiên Nhân, khéo nói pháp vi diệu, là Bậc Đại Sư của tôi. Nhưng bây giờ thì ông cứ đến đó để tự biết.”</p>
+<p class="viet">Lúc ấy, Bà-la-môn liền đi đến chỗ Phật. Thăm hỏi ủy lạo xong, ngồi lui qua một bên, nói kệ:</p>
+<p class="viet">Giết hại những thứ gì,</p>
+<p class="viet">Mà giấc ngủ an ổn?</p>
+<p class="viet">Giết hại những thứ gì;</p>
+<p class="viet">Khiến tâm còn không lo?</p>
+<p class="viet">Giết hại những thứ gì,</p>
+<p class="viet">Được Cù-đàm khen ngợi?</p>
+<p class="viet">Bậy giờ, Thế Tôn biết ý nghĩ Bà-la-môn, Ngài nói kệ:</p>
+<p class="viet">Người giết hại sân hận,</p>
+<p class="viet">Giấc ngủ được an ổn.</p>
+<p class="viet">Người giết hại sân hận,</p>
+<p class="viet">Thì tâm không còn lo.</p>
+<p class="viet">Sân nhuế là rễ độc,</p>
+<p class="viet">Hay hại hạt giống ngọt;</p>
+<p class="viet">Người nào giết hại chúng,</p>
+<p class="viet">Được Thánh hiền khen ngợi.</p>
+<p class="viet">Nếu người nào hại chúng,</p>
+<p class="viet">Tâm họ không còn lo.</p>
+<p class="viet">Khi ấy, Bà-la-môn Bà-la-đậu-bà-giá nghe những gì Phật nói, được khai thị, chỉ giáo, soi sáng, làm cho vui mừng và lần lượt Ngài thuyết pháp. Nghĩa là nói về bố thí, nói về trì giới, nói về pháp sanh lên trời, nói về sự mê đắm dục vị là tai hoạn, phiền não; về thanh tịnh xuất yếu, viễn ly, tùy thuận phúc lợi thanh tịnh, phân biệt một cách rộng rãi. Giống như tấm vải trắng trong sạch dễ được nhuộm màu, cũng vậy, Bà-la-môn Bà-la-đậu-bà-giá ngay tại chỗ ngồi, đối với bốn Thánh đế mà chứng đắc hiện quán, thấy Khổ, Tập, Diệt, Đạo. Bà-la-môn này thấy pháp, đắc pháp, biết pháp và nhập pháp, vượt qua khỏi mọi nghi hoặc, không do người khác độ. Đối với Chánh pháp luật được vô sở úy. Liền từ chỗ ngồi đứng dậy, bày vai bên hữu, chắp tay bạch Phật:</p>
+<p class="viet">“Con đã được độ, bạch Thế Tôn! Con đã được độ, bạch Thiện Thệ! Hôm nay sau khi quy y Phật, quy y Pháp, quy y Tỳ-kheo Tăng rồi, suốt đời con nguyện làm Ưu-bà-tắc. Xin chứng tri cho con.”</p>
+<p class="viet">Bà-la-môn Bà-la-đậu-bà-giá nghe những gì Phật nói, hoan hỷ, tùy hỷ làm lễ ra về.</p>
+<p class="viet">Trở về nhà mình, vợ ông Ưu-bà-di vừa thấy chồng về, liền thưa rằng:</p>
+<p class="viet">“Ông đã cùng luận nghị với Thầy tôi Như Lai, Ứng Cúng, Đẳng Chánh Giác có thân sắc vàng ròng, sáng xa một tầm, thân đầy đặn như cây Ni-câu-luật là Thượng Thủ Tiên Nhân, Đấng Đại Mâu-ni khéo nói pháp phải không?”</p>
+<p class="viet">Người chồng đáp:</p>
+<p class="viet">“Tôi chưa từng thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Quỷ thần hay người đời mà có thể luận nghị với Như Lai, Ứng Cúng, Đẳng Chánh Giác thân sắc vàng ròng, sáng xa một tầm, thân đầy đặn như cây Ni-câu-luật, Bậc Tiên Nhân Thượng Thủ, khéo nói diệu pháp, là Đấng Mâu-ni, Đại Sư của bà. Bây giờ bà may cho tôi một pháp y tốt để tôi đem đến chỗ Thế Tôn xin xuất gia học đạo.”</p>
+<p class="viet">Lúc ấy, người vợ lấy xấp vải lụa trắng, sai may pháp y cho ông. Bà-la-môn cầm y đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nay con có thể xuất gia học đạo, tu phạm hạnh, ở trong pháp của Thế Tôn được không?”</p>
+<p class="viet">Phật bảo Bà-la-môn:</p>
+<p class="viet">“Nay, ông có thể xuất gia học đạo, tu các phạm hạnh, trong Pháp luật này.”</p>
+<p class="viet">Ông liền xuất gia, một mình ở chỗ vắng suy tư về lý do khiến người thiện nam cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo,…cho đến đắc A-la-hán, tâm khéo giải thoát.</p>
+<span class="kinh-cite">SA 1158 - T99 0308b21–0309a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bà Bà-tứ-tra là người đã thấy đế, gặp việc gì cũng niệm Nam-mô Phật. Người chồng tức giận tìm đến định vấn nạn Đức Phật, nhưng sau khi nghe Phật đáp đã xin xuất gia, một mình ở chỗ vắng tu tập cho đến đắc A-la-hán.
+
+## 5. SA1159 - Kinh Ma-cù (<span class="han">摩佉</span>)
 
 <div class="kinh"><div class="kinh-head">Bố thí bình đẳng - SA 1159 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有魔瞿婆羅門來詣佛所，與世尊面相問訊慰勞已，退坐一面，白佛言：「瞿曇！我於家中常行布施，若一人來，施於一人；若二人、三人，乃至百千，悉皆施與。我如是施，得多福不？」佛告婆羅門：「汝如是施，實得大福。所以者何？以於家中常行布施，一人來乞，即施一人，二人、三人，乃至百千，悉皆施與故，即得大福。」時，魔瞿婆羅門即說偈言：「在家所為作，  布施復大會，<br> 因此惠施故，  欲求大功德。<br> 今問於牟尼，  我之所應知，<br> 同梵天所見，  為我分別說。<br> 云何為解脫，  勝妙之善趣？<br> 云何修方便，  得生於梵世？<br> 云何隨樂施，  生明勝梵天？」爾時，世尊說偈答言：「施者設大會，  隨彼愛樂施，<br> 歡喜淨信心，  攀緣善功德。<br> 以其所建立，  求離諸過惡，<br> 遠離於貪欲，  其心善解脫。<br> 修習於慈心，  其功德無量，<br> 況復加至誠，  廣施設大會。<br> 若於其中間，  所得諸善心，<br> 正向善解脫，  或餘純善趣。<br> 如是勝因緣，  得生於梵世，<br> 如是之惠施，  其心平等故。<br> 得生於梵世，  其壽命延長。」時，魔瞿婆羅門聞佛所說，歡喜隨喜，從座起而去。</p>
@@ -125,7 +169,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 1159 - T99 0309a21–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1159/vi/tue_sy-thang" target="_blank" rel="noopener">sa1159/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA1160 - Kinh Cầm Lọng Vàng (<span class="han">剎利</span>)
+## 6. SA1160 - Kinh Cầm Lọng Vàng (<span class="han">剎利</span>)
 
 <div class="kinh"><div class="kinh-head">Ai mới thanh tịnh - SA 1160 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有持金蓋、著舍勒導從婆羅門來詣佛所，與世尊面相問訊慰勞已，退坐一面。而說偈言：「無非婆羅門，  所行為清淨，<br> 剎利修苦行，  於靜亦復乖。<br> 三典婆羅門，  是則為清淨，<br> 如是清淨者，  不在餘眾生。」爾時，世尊說偈答言：「不知清淨道，  及諸無上淨，<br> 於餘求靜者，  至竟無淨時。」婆羅門白佛：「瞿曇說清淨道及無上清淨耶？何等為清淨道？何等為無上清淨？」佛告婆羅門：「正見者為清淨道，正見修習多修習，斷貪欲、斷瞋恚、斷愚癡。若婆羅門貪欲永斷，瞋恚、愚癡永斷，一切煩惱永斷，是名無上清淨。正志、正語、正業、正命、正方便、正念、正定，是名清淨道；正定修習多修習已，斷貪欲、斷瞋恚、斷愚癡。若婆羅門貪欲永斷，瞋恚、愚癡永斷，一切煩惱永斷，是名無上清淨。」婆羅門白佛言：「瞿曇說清淨道、無上清淨耶？瞿曇！世務多事，今且辭還。」佛告婆羅門：「宜知是時。」持華蓋著舍勒導從婆羅門聞佛所說，歡喜隨喜，從座起去。</p>
@@ -149,7 +193,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 1160 - T99 0309b24–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1160/vi/tue_sy-thang" target="_blank" rel="noopener">sa1160/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA1161 - Kinh La-hán Pháp (<span class="han">火</span>)
+## 7. SA1161 - Kinh La-hán Pháp (<span class="han">火</span>)
 
 <div class="kinh"><div class="kinh-head">Ba minh Bà-la-môn - SA 1161 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異婆羅門來詣佛所，與世尊面相問訊慰勞已，退坐一面。而說偈言：「云何為尸羅？  云何正威儀？<br> 云何為功德？  云何名為業？<br> 成就何等法，  羅漢婆羅門？」爾時，世尊說偈答言：「宿命憶念智，  見生天惡趣，<br> 得諸受生盡，  牟尼明決定。<br> 知心善解脫，  解脫一切貪，<br> 具足於三明，  三明婆羅門。」佛說此經已，異婆羅門聞佛所說，歡喜隨喜，從座起而去。</p>
@@ -168,7 +212,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 1161 - T99 0309c20–0310a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1161/vi/tue_sy-thang" target="_blank" rel="noopener">sa1161/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA1162 - Kinh Vợ Chồng Già (<span class="han">老夫婦</span>)
+## 8. SA1162 - Kinh Vợ Chồng Già (<span class="han">老夫婦</span>)
 
 <div class="kinh"><div class="kinh-head">Đôi vợ chồng già hơ lửa - SA 1162 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。世尊晨朝著衣持鉢，入舍衛城乞食，尊者阿難從世尊後。時，有二老男女，是其夫婦，年耆根熟，僂背如鉤，諸里巷頭，燒糞掃處，俱蹲向火。世尊見彼二老夫婦，年耆愚老，僂背如鉤，俱蹲向火，猶如老鵠，欲心相視。見已，告尊者阿難：「汝見彼夫婦二人，年耆愚老，僂背如鉤，俱蹲向火，猶如老鵠，欲心相視不？」阿難白佛：「如是，世尊！」佛告阿難：「此二老夫婦，於年少時盛壯之身，勤求財物者，亦可得為舍衛城中第一富長者；若復剃除鬚髮，著袈裟衣，正信非家，出家學道，精勤修習者，亦可得阿羅漢第一上果。於第二分盛壯之身，勤求財物，亦可得為舍衛城中第二富者；若復剃除鬚髮，著袈裟衣，正信非家，出家學道者，亦可得阿那含果證。若於第三分中年之身，勤求財物，亦可得為舍衛城中第三富者；若剃鬚髮，著袈裟衣，正信非家，出家學道者，亦可得為斯陀含果證。彼於今日，年耆根熟，無有錢財，無有方便，無所堪能，不復堪能，若覓錢財，亦不能得勝過人法。」爾時，世尊復說偈言：「不行梵行故，  不得年少財，<br> 思惟古昔事，  眠地如曲弓。<br> 不修於梵行，  不得年少財，<br> 猶如老鵠鳥，  守死於空池。」佛說此經已，尊者阿難陀聞佛所說，歡喜奉行。</p>
@@ -190,7 +234,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Một cảnh rất đời thường: hai người già ngồi sưởi bên đống rác cháy. Phật không quay đi mà dừng lại, chỉ cho A-nan thấy. Thời gian tuổi trẻ qua rất nhanh; dùng nó cho việc học, việc làm và việc lành.
 
-## 8. SA1163 - Kinh Già Chết (<span class="han">人生</span>)
+## 9. SA1163 - Kinh Già Chết (<span class="han">人生</span>)
 
 <div class="kinh"><div class="kinh-head">Tư lương theo mình - SA 1163 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園……如上說。差別者，唯說異偈言：「老死之所壞，  身及所受滅，<br> 唯有惠施福，  為隨己資糧。<br> 依於善攝護，  及修禪功德，<br> 隨力而行施，  錢財及飲食。<br> 於群則眠覺，  非為空自活。」佛說此經已，彼婆羅門聞佛所說，歡喜隨喜，作禮而去。</p>

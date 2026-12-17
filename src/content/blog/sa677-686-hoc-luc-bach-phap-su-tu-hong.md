@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa677", "sa678", "sa679", "sa680", "sa681", "sa682", "sa683", "sa685", "sa686", "nam-luc", "tam-quy", "tinh-tan", "ban-lanh", "thap-luc", "su-tu-hong", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 677, 678, 679, 680, 681, 682, 683, 685, 686"
-uids: ["sa677", "sa678", "sa679", "sa680", "sa681", "sa682", "sa683", "sa685", "sa686"]
+uids: ["sa677", "sa678", "sa679", "sa680", "sa681", "sa682", "sa683", "sa684", "sa685", "sa686"]
 heroImage: "/images/posts/sa677-686-hero-v1.webp"
 heroAlt: "Người mẹ trẻ dắt tay con tập đi trên bãi cỏ, rồi khẽ buông tay khi bé đã đứng vững - Năm học lực, tàm quý và người vú nuôi biết lúc buông tay, Tạp A-hàm 677-686"
 faq:
@@ -132,7 +132,38 @@ Tàm và quý ở đây gắn với hiểu biết hậu quả: thẹn với phá
 
 Tín, tinh tấn, tàm, quý, tuệ không phải thứ có một lần là xong; nếu thoái giảm và "an trú lâu dài" nơi bất tín, ác tuệ thì pháp bất thiện lại sanh.
 
-## 8. SA685 - Kinh Người Vú Nuôi (<span class="han">乳母</span>)
+## 8. SA684 - Như Lai và Thanh văn khác nhau ở đâu
+
+<div class="kinh"><div class="kinh-head">Như Lai và Thanh văn khác nhau ở đâu - SA 684 1-22</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若比丘於色生厭、離欲、滅盡、不起、解脫，是名阿羅訶三藐三佛陀。受、想、行、識亦如是說。若復比丘於色生厭、離欲、不起、解脫者，是名阿羅漢慧解脫。受、想、行、識亦如是說。諸比丘！如來應等正覺、阿羅漢慧解脫有何種種別異。」諸比丘白佛：「世尊是法根、法眼、法依，唯願為說，諸比丘聞已，當受奉行。」佛告比丘：「諦聽，善思，當為汝說。如來、應、等正覺者，先未聞法，能自覺知，現法自知，得三菩提，於未來世能說正法，覺諸聲聞，所謂四念處、四正斷、四如意足、五根、五力、七覺分、八聖道分，是名如來、應、等正覺。所未得法能得，未制梵行能制，能善知道、善說道，為眾將導，然後聲聞成就隨法隨道，樂奉大師教誡、教授，善於正法，是名如來應等正覺、阿羅漢慧解脫種種別異。「復次，五學力、如來十力。何等為學力？謂信力、精進力、念力、定力、慧力。何等為如來十力？謂如來處非處如實知，是名如來初力。若成就此力者，如來、應、等正覺得先佛最勝處智，轉於梵輪，於大眾中能師子吼而吼。「復次，如來於過去、未來、現在業法，受因事報如實知，是名第二如來力。如來、應、等正覺成就此力，得先佛最勝處，能轉梵輪，於大眾中作師子吼而吼。「復次，如來、應、等正覺禪解脫，三昧正受，染惡清淨，處淨如實知，是名如來第三力。若此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來知眾生種種諸根差別如實知，是名如來第四力。若成就此力，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來悉知眾生種種意解如實知，是名第五如來力。若此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來悉知世間眾生種種諸界如實知，是名第六如來力。若於此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來於一切至處道如實知，是名第七如來力。若此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來於過去宿命種種事憶念：『從一生至百千生，從一劫至百千劫。我爾時於彼生如是族、如是姓、如是名、如是食、如是苦樂覺、如是長壽、如是久住、如是壽分齊。我於彼處死、此處生，彼處生、此處死，如是行、如是因、如是方。』宿命所更悉如實知，是名第八如來力。若此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來以天眼淨過於人眼，見眾生死時、生時，妙色、惡色、下色、上色，向於惡趣、向於善趣、隨業法受悉如實知：『此眾生身惡業成就，口、意惡業成就，謗毀賢聖，受邪見業；以是因緣，身壞命終，墮惡趣，生地獄中。此眾生身善行，口、意善行，不謗賢聖，正見業法受；彼因彼緣，身壞命終，生善趣天上。』悉如實知，是名第九如來力。若此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「復次，如來諸漏已盡，無漏心解脫、慧解脫，現法自知身作證：『我生已盡，梵行已立，所作已作，自知不受後有。』是名第十如來力。若此力成就，如來、應、等正覺得先佛最勝處智，能轉梵輪，於大眾中師子吼而吼。「如此十力，唯如來成就，是名如來與聲聞種種差別。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu Tỳ-kheo, đối với sắc sanh tâm yểm ly, ly dục, diệt tận, không sanh khởi, giải thoát; đó gọi là A-la-ha Tam-miệu-tam Phật-đà. Đối với thọ, tưởng, hành, thức cũng nói như vậy. Lại, nếu Tỳ-kheo nào đối với sắc sanh tâm yểm ly, ly dục không sanh khởi, giải thoát; đó gọi là A-la-hán tuệ giải thoát. Đối với thọ, tưởng, hành, thức cũng nói như vậy.</p>
+<p class="viet">“Này các Tỳ-kheo, giữa Như Lai, Ứng Cúng, Đẳng Chánh Giác và A-la-hán tuệ giải thoát có những gì sai khác?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn là gốc của pháp, là mắt của pháp, là nơi y cứ của pháp, xin vì chúng con mà nói, các Tỳ-kheo sau khi nghe xong sẽ lãnh thọ, phụng hành.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy lắng nghe và suy nghĩ kỹ! Ta sẽ vì các ông mà nói. Như Lai, Ứng Cúng, Đẳng Chánh Giác đối với pháp trước kia chưa nghe, thì có thể tự giác tri, ngay trong đời hiện tại tự thân chứng ngộ, thành Chánh giác; đối với đời vị lai có thể giảng nói Chánh pháp, giác ngộ các Thanh văn; tức là, bốn Niệm xứ, bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác phần, tám Thánh đạo phần. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác đối với pháp chưa chứng đắc thì có thể sẽ chứng đắc; phạm hạnh chưa chế có thể chế; có thể khéo biết đạo, khéo nói đạo, vì chúng sanh mà dẫn đường. Sau đó, Thanh văn thành tựu tùy thuận pháp, tùy thuận đạo, vui thích vâng lời giáo giới, giáo thọ của Đại Sư, nên khéo thâm nhập Chánh pháp. Đó gọi là những sự sai khác giữa Như Lai, Ứng Cúng, Đẳng Chánh Giác và A-la-hán tuệ giải thoát.</p>
+<p class="viet">“Lại nữa, có năm học lực, mười lực Như Lai.</p>
+<p class="viet">“Những gì là học lực? Đó là tín lực, tinh tấn lực, niệm lực, định lực, tuệ lực.</p>
+<p class="viet">“Những gì là mười lực của Như Lai? Như Lai biết như thật về xứ, phi xứ, đó gọi là lực thứ nhất của Như Lai. Nếu thành tựu lực này, thì Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng, rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai biết như thật về việc thọ quả tạo nhân báo của nghiệp quá khứ, vị lai, hiện tại; đó gọi là lực thứ hai của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai, Ứng Cúng, Đẳng Chánh Giác biết như thật về nhiễm ác, thanh tịnh, xứ tịnh, của các thiền, giải thoát, tam-muội, chánh thọ, đó gọi là lực thứ ba của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai biết như thật những sai biệt căn tánh khác nhau của tất cả các loài chúng sanh; đó gọi là lực thứ tư của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai biết như thật về tất cả mọi ý giải của chúng sanh; đó gọi là lực thứ năm của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai biết như thật về tất cả các giới loại khác nhau của thế gian chúng sanh; đó gọi là lực thứ sáu của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai biết như thật về tất cả chí xứ đạo, đó gọi là lực thứ bảy của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai biết như thật về túc mạng, nhớ những sự khác nhau trong đời sống, từ một đời cho đến trăm, ngàn đời, từ một kiếp cho đến trăm, ngàn kiếp; Ta bấy giờ sanh vào chủng tộc như vậy, dòng họ như vậy, tên như vậy, ăn như vậy, cảm giác khổ lạc như vậy, tuổi thọ như vậy, sống lâu như vậy, mạng sống chấm dứt như vậy; ở chỗ kia Ta chết đi, ở chỗ này sanh ra, chỗ này sanh ra, chỗ kia chết đi, hành như vậy, nhân như vậy, phương như vậy; đó gọi là lực thứ tám của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai bằng thiên nhãn hơn mắt người thường, thấy chúng sanh lúc sanh lúc chết, đẹp, xấu, thua, hơn, hướng về đường ác, hướng về đường thiện, theo nghiệp mà thọ báo, tất cả biết như thật; chúng sanh này do nghiệp ác của thân thành tựu, do nghiệp ác của miệng, ý thành tựu, hủy báng Hiền thánh, sẽ mắc nghiệp tà kiến, vì nhân duyên này, sau khi thân hoại mạng chung, sẽ đọa vào đường ác, sanh vào trong địa ngục; chúng sanh này, thân làm việc thiện, miệng, ý làm việc thiện, không hủy báng Hiền thánh, sẽ lãnh nghiệp chánh kiến, vì nhân duyên này, sau khi thân hoại mạng chung, sẽ sanh về đường thiện cõi trời; tất cả biết như thật; đó gọi là lực thứ chín của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Lại nữa, Như Lai đã dứt sạch các lậu, tâm giải thoát vô lậu, tuệ giải thoát, hiện tại tự chứng tri, thân tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh kiếp sau nữa.’ Đó gọi là lực thứ mười của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
+<p class="viet">“Mười lực này chỉ có Như Lai mới thành tựu. Đó chính là những sự khác biệt giữa Như Lai và Thanh văn.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 684 - T99 0186b27–0187b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Về giải thoát khỏi sắc, thọ, tưởng, hành, thức thì Như Lai và A-la-hán Tuệ giải thoát giống nhau. Chỗ khác nhau là Như Lai biết đạo chưa từng được biết và thành tựu mười lực; kinh kể đủ mười lực ấy.
+
+## 9. SA685 - Kinh Người Vú Nuôi (<span class="han">乳母</span>)
 
 <div class="kinh"><div class="kinh-head">Vú nuôi trông trẻ và Như Lai trông đệ tử - SA 685 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「譬如嬰兒，父母生已，付其乳母，隨時摩拭，隨時沐浴，隨時乳哺，隨時消息。若乳母不謹慎者，兒或以草、以土諸不淨物著其口中，乳母當即教令除去。能時除却者善，兒不能自却者，乳母當以左手持其頭，右手探其哽，嬰兒當時雖苦，乳母要當苦探其哽，為欲令其子長夜安樂故。」佛告諸比丘：「若嬰兒長大，有所識別，復持草、土諸不淨物著口中不？」比丘白佛：「不也，世尊！嬰兒長大，有所別知，尚不以脚觸諸不淨物，況著口中。」佛告比丘：「嬰兒小時，乳母隨時料理消息，及其長大，智慧成就，乳母放捨，不勤消息，以其長大不自放逸故。如是，比丘！若諸聲聞始學，智慧未足，如來以法隨時教授而消息之；若久學智慧深固，如來放捨，不復隨時慇懃教授，以其智慧成就不放逸故。是故，聲聞五種學力，如來成就十種智力……」如上廣說。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -153,7 +184,7 @@ Tín, tinh tấn, tàm, quý, tuệ không phải thứ có một lần là xong
 
 Ví dụ cho thấy hai mặt của người dạy: lúc cần thì can thiệp mạnh, dù người học thấy đau; lúc người học đã trưởng thành thì buông tay. Kinh kết bằng đối chiếu: Thanh văn có năm học lực, Như Lai có mười trí lực.
 
-## 9. SA686 - Kinh Tiếng Rống Sư Tử (1) (<span class="han">師子吼</span>)
+## 10. SA686 - Kinh Tiếng Rống Sư Tử (1) (<span class="han">師子吼</span>)
 
 Kinh mở đầu nhóm kinh về các lực của Như Lai; "tiếng rống sư tử" là hình ảnh lời tuyên bố chắc chắn, không e ngại, giữa đại chúng.
 

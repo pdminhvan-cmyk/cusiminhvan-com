@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa975", "sa976", "sa977", "sa978", "sa980", "nghiep", "tho-vedana", "tam-hoc", "tam-bao", "kho-hanh", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 975, 976, 977, 978, 980"
-uids: ["sa975", "sa976", "sa977", "sa978", "sa980"]
+uids: ["sa975", "sa976", "sa977", "sa978", "sa979", "sa980"]
 heroImage: "/images/posts/sa975-980-hero-v1.webp"
 heroAlt: "Người trẻ ngồi trên giường bệnh viện cạnh cửa sổ, cầm cuốn sổ nhỏ ghi chép - Thi-bà hỏi về học, về nghiệp và cảm thọ, Tạp A-hàm 975-980"
 faq:
@@ -131,7 +131,52 @@ Kinh này rất cần cho người trẻ: khi bị bệnh, không nên tự trá
 <span class="kinh-cite">SA 978 - T99 0253a27–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa978/vi/tue_sy-thang" target="_blank" rel="noopener">sa978/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA980 - Kinh Niệm Tam Bảo (<span class="han">毘舍利賈客</span>)
+## 5. SA979 - Tu-bạt-đà-la, đệ tử cuối cùng
+
+<div class="kinh"><div class="kinh-head">Tu-bạt-đà-la, đệ tử cuối cùng - SA 979 1-36</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住俱夷那竭國力士生處堅固雙樹林中。爾時，世尊涅槃時至，告尊者阿難：「汝為世尊於雙樹間敷繩床，北首，如來今日中夜於無餘涅槃而般涅槃。」爾時，尊者阿難奉教，於雙樹間敷繩床，北首，訖，來詣佛所，稽首佛足，退住一面，白佛言：「世尊！已於雙樹間敷繩床，北首。」爾時，世尊詣雙樹間，於繩床上北首右脇而臥，足足相累，繫念明想，正念正智。時，俱夷那竭國有須跋陀羅外道出家，百二十歲，年耆根熟，為俱夷那竭國人恭敬供養，如阿羅漢。彼須跋陀羅出家聞世尊今日中夜當於無餘涅槃而般涅槃，然我有所疑，希望而住，沙門瞿曇有力，能開覺我，我今當詣沙門瞿曇，問其所疑。即出俱夷那竭，詣世尊所。爾時，尊者阿難於園門外經行。時，須跋陀羅語阿難言：「我聞沙門瞿曇今日中夜於無餘涅槃而般涅槃，我有所疑，希望而住，沙門瞿曇有力，能開覺我。若阿難不憚勞者，為我往白瞿曇，少有閑暇，答我所問？」阿難答言：「莫逼世尊！世尊疲極。」如是須跋陀羅再三請尊者阿難，尊者阿難亦再三不許。須跋陀羅言：「我聞古昔出家耆年大師所說，久久乃有如來、應、等正覺出於世間，如優曇鉢花。而今如來中夜當於無餘涅槃界而般涅槃，我今於法疑，信心而住，沙門瞿曇有力，能開覺我，若阿難不憚勞者，為我白沙門瞿曇。」阿難復答言：「須跋陀羅！莫逼世尊！世尊今日疲極。」爾時，世尊以天耳聞阿難與須跋陀羅共語來往，而告尊者阿難：「莫遮外道出家須跋陀羅！令入問其所疑。所以者何？此是最後與外道出家論議，此是最後得證聲聞善來比丘，所謂須跋陀羅。」爾時，須跋陀羅，世尊為開善根，歡喜增上，詣世尊所，與世尊面相問訊慰勞已，退坐一面，白佛言：「瞿曇！凡世間入處，謂富蘭那迦葉等六師，各作如是宗：『此是沙門，此是沙門。』云何？瞿曇！為實各各有是宗不？」爾時，世尊即為說偈言：「始年二十九，出家修善道，成道至於今，經五十餘年，三昧明行具，常修於淨戒，離斯少道分，此外無沙門。」佛告須跋陀羅：「於正法、律不得八正道者，亦不得初沙門，亦不得第二、第三、第四沙門。須跋陀羅！於此法、律得八正道者，得初沙門，得第二、第三、第四沙門，除此已，於外道無沙門，斯則異道之師，空沙門、婆羅門耳。是故，我今於眾中作師子吼。」說是法時，須跋陀羅外道出家遠塵離垢，得法眼淨。爾時，須跋陀羅見法、得法、知法、入法，度諸狐疑，不由他信，不由他度，於正法、律得無所畏。從坐起，整衣服，右膝著地，白尊者阿難：「汝得善利，汝得大師，為大師弟子，為大師雨，雨灌其頂。我今若得於正法、律出家、受具足，得比丘分者，亦當得斯善利！」時，尊者阿難白佛言：「世尊！是須跋陀羅外道出家今求於正法、律出家、受具足，得比丘分。」爾時，世尊告須跋陀羅：「此比丘來修行梵行。」彼尊者須跋陀羅即於爾時出家，即是受具足，成比丘分。如是思惟，乃至心善解脫，得阿羅漢。時，尊者須跋陀羅得阿羅漢，解脫樂覺知已，作是念：「我不忍見佛般涅槃，我當先般涅槃。」時，尊者須跋陀羅先般涅槃已，然後世尊般涅槃。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong rừng Sa-la song thọ, sanh địa của dòng họ Lực sĩ, nước Câu-di-na-kiệt. Bấy giờ Thế Tôn sắp Niết-bàn, Ngài bảo Tôn giả A-nan:</p>
+<p class="viet">“Hãy treo giường dây giữa hai cây Sa-la, đầu hướng về Bắc. Trong đêm nay Như Lai sẽ ở nơi Vô dư Niết-bàn, mà nhập Bát-niết-bàn.”</p>
+<p class="viet">Khi ấy Tôn giả A-nan vâng lời dạy, treo giường dây giữa hai cây Sa-la, đầu hướng về Bắc, rồi đến chỗ Phật, cúi đầu lễ dưới chân Phật, đứng lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con đã treo giường dây giữa hai cây song thọ, đầu hướng về Bắc.”</p>
+<p class="viet">Bấy giờ, Thế Tôn đến nằm trên giường dây giữa hai cây, đầu quay về hướng Bắc, nghiêng bên hông phải, hai chân chồng lên nhau, cột niệm vào ánh sáng, chánh niệm, chánh trí.</p>
+<p class="viet">Lúc ấy, trong nước Câu-di-na-kiệt có xuất gia ngoại đạo tên là Tu-bạt-đà-la, tuổi thọ một trăm hai mươi, tuổi già, căn yếu, được người nước Câu-di-na-kiệt cung kính cúng dường như A-la-hán. Xuất gia Tu-bạt-đà-la kia nghe Thế Tôn đêm nay sẽ ở nơi Vô dư Niết-bàn mà Bát-niết-bàn, nhưng ông nghĩ: ‘Ta có điều hoài nghi, hy vọng mà an trụ. Sa-môn Cù-đàm còn đủ sức có thể khai ngộ cho ta. Hôm nay ta nên đến chỗ Sa-môn Cù-đàm thưa hỏi điều hoài nghi của mình’. Ông liền ra khỏi Câu-di-na-kiệt, đi đến chỗ Thế Tôn. Trong lúc đó Tôn giả A-nan đang đi kinh hành ngoài cổng vườn. Tu-bạt-đà-la nói với Tôn giả A-nan:</p>
+<p class="viet">“Tôi nghe nói đêm nay Sa-môn Cù-đàm sẽ nhập Vô dư Niết-bàn mà Bát-niết-bàn, tôi có điều hoài nghi, hy vọng mà an trụ. Sa-môn Cù-đàm còn đủ sức có thể khiến cho tôi giác ngộ. Nếu như A-nan không ngại khó nhọc, vì tôi đến thưa lại với Cù-đàm, xin dành chút ít thì giờ rảnh để giải đáp cho những thắc mắc của tôi.”</p>
+<p class="viet">A-nan đáp:</p>
+<p class="viet">“Thế Tôn đang rất mệt mỏi như vậy, chớ nên làm nhọc Thế Tôn!”</p>
+<p class="viet">Qua ba lần Tu-bạt-đà-la nài nỉ Tôn giả A-nan, Tôn giả A-nan cũng ba lần từ chối. Tu-bạt-đà-la nói:</p>
+<p class="viet">“Tôi nghe các bậc xuất gia lão túc Đại sư thuở xưa nói rằng, lâu lắm mới có Như Lai, Ứng Cúng, Đẳng Chánh Giác xuất hiện ở thế gian này như hoa Ưu-đàm-bát, nhưng hiện tại trong đêm nay Như Lai sẽ vào cõi Vô dư Niết-bàn mà Bát-niết-bàn. Đối với pháp, hôm nay tôi có chút nghi, an trụ với tín tâm, vì Sa-môn Cù-đàm còn đủ sức có thể làm cho tôi giác ngộ. Nếu A-nan không ngại khó nhọc, vì tôi mà thưa với Sa-môn Cù-đàm.”</p>
+<p class="viet">A-nan lại đáp:</p>
+<p class="viet">“Này Tu-bạt-đà-la, hôm nay Thế Tôn quá mệt mỏi, chớ nên làm nhọc Thế Tôn.”</p>
+<p class="viet">Bấy giờ, Thế Tôn nhờ thiên nhĩ nghe những lời qua lại giữa A-nan và Tu-bạt-đà-la, liền bảo Tôn giả A-nan:</p>
+<p class="viet">“Đừng ngăn xuất gia ngoại đạo Tu-bạt-đà-la. Hãy để cho vào hỏi những điều nghi của ông ấy. Vì sao? Vì đây là lần cuối cùng luận nghị với xuất gia ngoại đạo và đây là vị thiện lai Tỳ-kheo Thanh văn chứng đắc sau cùng. Đó là Tu-bạt-đà-la.”</p>
+<p class="viet">Bấy giờ Tu-bạt-đà-la nghe Thế Tôn vì ông khai mở căn lành, thì vui mừng vô hạn, đến chỗ Thế Tôn cùng Thế Tôn chào đón, thăm hỏi an úy, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Thưa Cù-đàm, phàm nhập xứ của thế gian, tức là sáu vị Tông sư như Phú-lan-na Ca-diếp, v.v…, mỗi người tự lập tông như vầy: ‘Đây là Sa-môn! Đây là Sa-môn!’ Thế nào, thưa Cù-đàm, có đúng là mỗi một phái đều có tông này chăng?”</p>
+<p class="viet">Bấy giờ Thế Tôn liền vì Tu-bạt-đa-la nói kệ:</p>
+<p class="viet">Từ hai mươi chín tuổi,</p>
+<p class="viet">Xuất gia tu thiện đạo;</p>
+<p class="viet">Thành đạo tới ngày nay,</p>
+<p class="viet">Trải qua năm mươi năm.</p>
+<p class="viet">Tam-muội, minh, hạnh đủ,</p>
+<p class="viet">Thường tu tập tịnh giới:</p>
+<p class="viet">Lìa chút đạo phần này,</p>
+<p class="viet">Ngoài đây không Sa-môn.</p>
+<p class="viet">Phật bảo Tu-bạt-đà-la:</p>
+<p class="viet">“Ở trong Chánh pháp luật, ai không được tám Chánh đạo, thì cũng không được sơ quả Sa-môn, cũng không được đệ nhị, đệ tam, đệ tứ quả Sa-môn. Này Tu-bạt-đà-la, ở trong Chánh pháp luật này, ai được tám Chánh đạo thì được Sơ quả Sa-môn, được đệ Nhị, đệ Tam, đệ Tứ quả Sa-môn. Ngoài đây ra, ngoại đạo không có Sa-môn. Ở đây các ông ngoại đạo kia, chỉ Sa-môn, Bà-la-môn suông mà thôi. Cho nên nay Ta ở trong chúng, rống lên tiếng rống sư tử.”</p>
+<p class="viet">Khi Phật nói pháp này, xuất gia ngoại đạo Tu-bạt-đà-la lìa xa trần cấu, được pháp nhãn tịnh. Khi ấy Tu-bạt-đà-la thấy pháp, đắc pháp, biết pháp, nhập pháp, vượt qua các hồ nghi, được tín tâm không do người khác, không nhờ người độ, trong Chánh pháp luật đắc vô sở úy. Từ chỗ ngồi đứng lên, ông sửa lại y phục, gối phải sát đất, bạch Tôn giả A-nan:</p>
+<p class="viet">“Tôn giả được thiện lợi, Tôn giả có được Đại Sư, được làm đệ tử Đại Sư, được mưa pháp của Đại Sư rưới lên đỉnh đầu. Ngày nay nếu tôi được xuất gia thọ giới cụ túc làm Tỳ-kheo ở trong Chánh pháp luật, thì cũng sẽ được lợi ích như vậy.”</p>
+<p class="viet">Lúc ấy, Tôn giả A-nan bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, xuất gia ngoại đạo Tu-bạt-đà-la nay cầu xin xuất gia thọ giới cụ túc, làm Tỳ-kheo ở trong Chánh pháp luật.”</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo Tu-bạt-đà-la:</p>
+<p class="viet">“Tỳ-kheo này, hãy đến đây tu hành phạm hạnh.”</p>
+<p class="viet">Ngay lúc ấy Tôn giả Tu-bạt-đà-la liền được xuất gia thọ giới cụ túc, trở thành Tỳ-kheo. Từ đó tư duy như vậy… cho đến tâm thiện giải thoát, đắc A-la-hán. Khi Tôn giả Tu-bạt-đà-la đắc A-la-hán, được an lạc giải thoát, đã giác tri, tự nghĩ: “Ta không nỡ nhìn Phật Bát-niết-bàn, ta sẽ Bát-niết-bàn trước.” Lúc này, Tôn giả Tu-bạt-đà-la Bát-niết-bàn trước, sau đó Thế Tôn mới Bát-niết-bàn.</p>
+<span class="kinh-cite">SA 979 - T99 0253c25–0254c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đêm Đức Phật sắp nhập Niết-bàn giữa hai cây Sa-la, du sĩ Tu-bạt-đà-la xin được hỏi đạo. Nghe Phật dạy rằng chỉ nơi có Bát Thánh đạo mới có Sa-môn quả, vị ấy xuất gia, chứng A-la-hán, rồi không nỡ thấy Phật diệt độ nên nhập Niết-bàn trước.
+
+## 6. SA980 - Kinh Niệm Tam Bảo (<span class="han">毘舍利賈客</span>)
 
 <div class="kinh"><div class="kinh-head">Khách buôn Tỳ-xá-ly - SA 980 ¶1-20</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛在跋耆人間遊行，至毘舍離國，住獼猴池側重閣講堂。時，毘舍離國有眾多賈客，欲向怛剎尸羅國方便莊嚴。是眾多賈客聞世尊於跋耆人間遊行，至毘舍離國，住獼猴池側重閣講堂。聞已，來詣佛所，稽首佛足，退坐一面。佛為諸賈客種種說法，示、教、照、喜；示、教、照、喜已，默然住。時，諸賈客從坐起，整衣服，為佛作禮，合掌白佛言：「世尊！我等諸賈客方便莊嚴，欲至怛剎尸羅國，唯願世尊與諸大眾明旦受我供養。」爾時，世尊默然而許。時，諸賈客知世尊受請已，從坐起，禮佛足，各還自家，辦種種淨美飲食，敷床座，安置淨水。晨朝遣使，白佛：「時到。」爾時，世尊與諸大眾著衣持鉢。詣諸賈客所，就座而坐。時，諸賈客以淨美飲食自手供養。食畢洗鉢訖，取卑小床，於大眾前坐，聽佛說法。爾時，世尊告諸賈客：「汝等當行於曠野中，有諸恐怖，心驚毛竪。爾時，當念如來事，謂如來、應、等正覺，乃至佛世尊。如是念者，恐怖則除。又，念法事，佛正法、律，現法能離熾然，不待時節，通達親近，緣自覺知。又，念僧事，世尊弟子善向、正向，乃至世間福田。如是念者，恐怖即除。「過去世時，天、阿須輪共鬪。時，天帝釋告諸天眾：『汝等與阿須輪共鬪戰之時，生恐怖者，當念我幢，名摧伏幢。念彼幢時，恐怖得除。若不念我幢者，當念伊舍那天子幢；若不念伊舍那天子幢者，當念婆留那天子幢。念彼幢時，恐怖即除。』如是，諸商人！汝等於曠野中，有恐怖者，當念如來事、法事、僧事。」爾時，世尊為諸毘舍離賈客說供養隨喜偈：「供養比丘僧，  飲食隨時服，<br> 專念諦思惟，  正知而行捨。<br> 淨物良福田，  汝等悉具足，<br> 緣斯功德利，  長夜獲安樂。<br> 發心有所求，  眾利悉皆應，<br> 兩足四足安，  道路往來安。<br> 夜安晝亦安，  一切離諸惡，<br> 如沃壤良田，  精純好種子。<br> 溉灌以時澤，  收實不可量，<br> 淨戒良福田，  精餚饍種子。<br> 正行以將順，  終期妙果成，<br> 是故行施者，  欲求備眾德。<br> 當隨智慧行，  眾果自然備，<br> 於明行足尊，  正心盡恭敬。<br> 種殖眾善本，  終獲大福利，<br> 如實知世間，  得具備正見。<br> 具足見正道，  具足而昇進，<br> 遠離一切垢，  逮得涅槃道，<br> 究竟於苦邊，  是名備眾德。」爾時，世尊為諸毘舍離賈客說種種法，示、教、照、喜已，從坐起去。</p>

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1145", "sa1146", "sa1147", "sa1149", "sa1150", "pasenadi", "bo-thi", "giai-cap", "vo-thuong", "thieu-duc-tri-tuc", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1145, 1146, 1147, 1149, 1150"
-uids: ["sa1145", "sa1146", "sa1147", "sa1149", "sa1150"]
+uids: ["sa1145", "sa1146", "sa1147", "sa1148", "sa1149", "sa1150"]
 heroImage: "/images/posts/sa1145-1150-hero-v1.webp"
 heroAlt: "Bốn ngọn đèn dầu xếp hàng, hai ngọn sáng hai ngọn tắt, trên nền gỗ tối - Vua Ba-tư-nặc hỏi Phật: bố thí, sáng tối, núi đá và ăn có tiết độ, Tạp A-hàm 1145-1150"
 faq:
@@ -147,7 +147,41 @@ Bài học rất mạnh cho người trẻ: hoàn cảnh xuất phát không quy
 <span class="kinh-cite">SA 1147 - T99 0305b07–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1147/vi/tue_sy-thang" target="_blank" rel="noopener">sa1147/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA1149 - Kinh Bảy Vua (<span class="han">諸王</span>)
+## 4. SA1148 - Biết người phải sống chung lâu ngày
+<div class="kinh"><div class="kinh-head">Biết người phải sống chung lâu ngày - SA 1148 1-26</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，波斯匿王來詣佛所，稽首佛足，退坐一面。時，有尼乾子七人、闍祇羅七人、一舍羅七人，身皆麁大，彷徉行住祇洹門外。時，波斯匿王遙見斯等彷徉門外，即從座起，往至其前，合掌問訊，三自稱名言：「我是波斯匿王、拘薩羅王。」爾時，世尊告波斯匿王：「汝今何故恭敬斯等，三稱姓名，合掌問訊？」王白佛言：「我作是念：『世間若有阿羅漢者，斯等則是。』」佛告波斯匿王：「汝今且止！汝亦不知是阿羅漢、非阿羅漢，不得他心智故。且當親近觀其戒行，久而可知，勿速自決！審諦觀察，勿但洛莫！當用智慧，不以不智。經諸苦難，堪能自辯；交契計挍，真偽則分。見說知明，久而則知，非可卒識，當須思惟，智慧觀察！」王白佛言：「奇哉！世尊！善說斯理，言：『久相習，觀其戒行，乃至見說知明。』我有家人，亦復出家，作斯等形相，周流他國，而復來還，捨其被服，還受五欲。是故當知世尊善說，應與同止，觀其戒行，乃至言說知有智慧。」爾時，世尊而說偈言：「不以見形相，知人之善惡，不應暫相見，而與同心志，有現身口密，俗心不斂攝。猶如鍮石銅，塗以真金色，內懷鄙雜心，外現聖威儀，遊行諸國土，欺誑於世人。」佛說此經已，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, vua Ba-tư-nặc đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên.</p>
+<p class="viet">Khi ấy có bảy người Ni-kiền Tử, bảy người Xà-kỳ-la, bảy người Nhất-xá-la, thân thể thô lớn, đang đi lượn quanh, rồi đứng trước của tinh xá Kỳ-hoàn. Vua Ba-tư-nặc từ xa trông thấy họ đang lượn quanh ngoài cửa, liền từ chỗ ngồi đứng dậy, đi ra trước cửa, chắp tay bạch hỏi và tự xưng tên ba lần: “Tôi là vua Ba-tư-nặc, vua xứ Câu-tát-la.”</p>
+<p class="viet">Bấy giờ, Phật hỏi vua:</p>
+<p class="viet">“Vì cớ gì, hôm nay bệ hạ lại cung kính những người đó, chắp tay thưa hỏi, ba lần xưng tên họ?”</p>
+<p class="viet">Vua bạch Phật:</p>
+<p class="viet">“Con tự nghĩ ở thế gian nếu có những vị A-la-hán, thì chính họ là những vị đó.”</p>
+<p class="viet">Phật dạy bảo vua Ba-tư-nặc:</p>
+<p class="viet">“Này bệ hạ, thôi đủ rồi. Chính bệ hạ cũng không phân biệt được đó có phải là A-la-hán thật, hay không phải là A-la-hán, vì không có được tha tâm trí. Vả lại cần phải gần gũi, xem xét giới hạnh của họ, một thời gian lâu mới có thể biết được; chớ tự quyết vội vàng. Hãy xem xét kỹ, không chỉ hời hợt; hãy dùng trí tuệ, chớ không phải vô trí. Phải kinh qua các khổ cực khó khăn, mới có khả năng tự mình biện biệt, đối chiếu so sánh, thật giả sẽ phân biệt được. Thấy lời nói mới biết sự sáng suốt, chứ không thể phân biệt vội vàng, cần phải dùng trí tuệ tư duy quán sát.”</p>
+<p class="viet">Vua bạch Phật:</p>
+<p class="viet">“Lạ thay! Bạch Thế Tôn, khéo nói lý này. Phải tiếp xúc chuyện trò một thời gian lâu, quán sát giới hạnh của họ… cho đến thấy sự nói năng hiểu biết rõ ràng.</p>
+<p class="viet">“Con có người nhà cũng đi xuất gia. Mang hình tướng cũng như những người này, đi khắp các nước và khi trở về lại, khi cởi bỏ y phục kia, là trở lại hưởng thọ ngũ dục. Cho nên, nên biết, Thế Tôn nói đúng, nên cùng họ sống chung để xem xét giới hạnh của họ,… cho đến nói năng mà biết có trí tuệ.”</p>
+<p class="viet">Bấy giờ, Thế Tôn nói kệ:</p>
+<p class="viet">Không do thấy hình tướng,</p>
+<p class="viet">Biết thiện ác của người.</p>
+<p class="viet">Không phải vừa gặp nhau,</p>
+<p class="viet">Mà cùng đồng tâm chí.</p>
+<p class="viet">Điều kín hiện thân, miệng,</p>
+<p class="viet">Tâm tục không kiểm thúc;</p>
+<p class="viet">Giống như miếng đồng xi,</p>
+<p class="viet">Thếp lên lớp vàng ròng.</p>
+<p class="viet">Trong ôm lòng tạp mọn,</p>
+<p class="viet">Ngoài hiện oai nghi Thánh;</p>
+<p class="viet">Đi khắp các quốc độ,</p>
+<p class="viet">Lừa dối khắp thế gian.</p>
+<p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ ra về.</p>
+<span class="kinh-cite">SA 1148 - T99 0305c22–0306a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Vua Ba-tư-nặc thấy các nhóm ngoại đạo thân thể thô lớn liền cung kính, cho họ là A-la-hán. Đức Phật dạy rằng giới hạnh của một người phải sống chung lâu ngày mới biết, sự thanh tịnh phải qua chuyện trò, sự kiên cố phải gặp hoạn nạn, trí tuệ phải qua bàn luận; bài kệ cuối so người đội lốt Thánh với đồ đồng bọc lớp vàng.
+
+## 5. SA1149 - Kinh Bảy Vua (<span class="han">諸王</span>)
 
 <div class="kinh"><div class="kinh-head">Bảy vua bàn về ngũ dục - SA 1149 ¶1-17</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，波斯匿王為首，并七國王及諸大臣悉共集會，作如是論議：「五欲之中，何者第一？」有一人言：「色最第一。」又復有稱聲、香、味、觸為第一者。中有人言：「我等人人各說第一，竟無定判，當詣世尊！問如此義。如世尊說，當共憶持。」爾時，波斯匿王為首，與七國王、大臣、眷屬來詣佛所，稽首佛足，退坐一面，白佛言：「世尊！我等七王與諸大臣如是論議：『五欲功德，何者為勝？』其中有言色勝、有言聲勝、有言香勝、有言味勝、有言觸勝，竟無決定。來問世尊，竟何者勝？」佛告諸王：「各隨意適，我悉有餘說，以是因緣，我說五欲功德。然自有人於色適意，止愛一色，滿其志願，正使過上有諸勝色，非其所愛，不觸不視，言己所愛最為第一，無過其上。如愛色者。聲、香、味、觸亦皆如是。當其所愛，輒言最勝，歡喜樂著，雖更有勝過其上者，非其所欲，不觸不視，唯我愛者最勝最妙，無比無上。」爾時，座中有一優婆塞，名曰栴檀，從座起，整衣服，偏袒右肩，合掌白佛：「善說！世尊！善說！善逝！」佛告優婆塞：「善說！栴檀！快說！栴檀！」時，栴檀優婆塞即說偈言：「央伽族姓王，  服珠瓔珞鎧，<br> 摩竭眾慶集，  如來出其國。<br> 名聞普流布，  猶如雪山王，<br> 如淨水蓮華，  清淨無瑕穢。<br> 隨日光開敷，  芬香熏其國，<br> 央耆國明顯，  猶如空中日。<br> 觀如來慧力，  如夜然炬火，<br> 為眼為大明，  來者為決疑。」時，諸國王歎言：「善說！栴檀優婆塞！」爾時，七王脫七寶上衣，奉優婆塞。時，彼七王聞佛所說，歡喜隨喜，從座起去。爾時，栴檀優婆塞知諸王去已，從座起，整衣服，偏袒右肩，合掌白佛：「今七國王遺我七領上衣，唯願世尊受此七衣，以哀愍故！」爾時，世尊為哀愍故，受其七衣，栴檀優婆塞歡喜隨喜，作禮而去。</p>
@@ -184,7 +218,7 @@ Bài học rất mạnh cho người trẻ: hoàn cảnh xuất phát không quy
 <span class="kinh-cite">SA 1149 - T99 0306a22–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1149/vi/tue_sy-thang" target="_blank" rel="noopener">sa1149/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA1150 - Kinh Thở Suyển (<span class="han">喘息</span>)
+## 6. SA1150 - Kinh Thở Suyển (<span class="han">喘息</span>)
 
 <div class="kinh"><div class="kinh-head">Ăn uống biết tiết độ - SA 1150 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，波斯匿王其體肥大，舉體流汗，來詣佛所，稽首佛足，退坐一面，氣息長喘。爾時，世尊告波斯匿王：「大王身體極肥盛。」大王白佛言：「如是，世尊！患身肥大，常以此身極肥大故，慚恥厭苦。」爾時，世尊即說偈言：「人當自繫念，  每食知節量，<br> 是則諸受薄，  安消而保壽。」時，有一年少，名欝多羅，於會中坐。時，波斯匿王告欝多羅：「汝能從世尊受向所說偈，每至食時，為我誦不？若能爾者，賜金錢十萬，亦常與食。」欝多羅白王：「奉教當誦。」時，波斯匿王聞佛所說，歡喜隨喜，作禮而去。時，欝多羅知王去已，至世尊前，受所說偈，於王食時，食食為誦，白言大王：「如佛世尊、如來、應、等正覺所知所見，而說斯偈：「『人當自繫念，  每食知節量，<br>  是則諸受薄，  安消而保壽。』」如是，波斯匿王漸至後時，身體傭細，容貌端正，處樓閣上，向佛住處合掌恭敬，右膝著地，三說是言：「南無敬禮世尊、如來、應、等正覺，南無敬禮世尊、如來、應、等正覺，與我現法利益、後世利益、現法後世利益，以其飯食知節量故。」</p>

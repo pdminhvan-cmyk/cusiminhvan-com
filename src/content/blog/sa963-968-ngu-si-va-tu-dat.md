@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa963", "sa965", "sa966", "sa967", "sa968", "vo-ky", "ta-kien", "ngu-uan", "kieu-man", "chanh-kien", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 963, 965, 966, 967, 968"
-uids: ["sa963", "sa965", "sa966", "sa967", "sa968"]
+uids: ["sa963", "sa964", "sa965", "sa966", "sa967", "sa968"]
 heroImage: "/images/posts/sa963-968-hero-v1.webp"
 heroAlt: "Người trẻ đứng trước cổng thành cổ duy nhất, ánh sáng hắt qua khung cửa đá - Vô tri sanh tà kiến, đạo xuất ly và cư sĩ đối đáp, Tạp A-hàm 963-968"
 faq:
@@ -53,7 +53,92 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 963 - T99 0246a19–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa963/vi/tue_sy-thang" target="_blank" rel="noopener">sa963/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA965 - Kinh Uất-đê-ca (<span class="han">優陟</span>)
+## 2. SA964 - Kinh Xuất Gia (<span class="han">出家</span>)
+
+<div class="kinh"><div class="kinh-head">Xuất gia Bà-sa - SA 964 1-76</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有婆蹉種出家來詣佛所，與世尊面相慰勞已，退坐一面，白佛言：「瞿曇！欲有所問，寧有閑暇為解說不？」爾時，世尊默然而住。婆蹉種出家第二、第三問，佛亦第二、第三默然而住。時，婆蹉種出家白佛言：「我與瞿曇共相隨順，今有所問，何故默然？」爾時，世尊作是念：「此婆蹉種出家長夜質直，不諂不偽，時有所問，皆以不知故，非故惱亂，我今當以阿毘曇律納受於彼。」作是念已，告婆蹉種出家：「隨汝所問，當為解說。」婆蹉白佛：「云何？瞿曇！有善法耶？」佛答言：「有。」婆蹉白佛：「當為我說善、不善法，令我得解。」佛告婆蹉：「我今當為汝略說善、不善法。諦聽，善思。婆蹉！貪欲者是不善法，調伏貪欲是則善法；瞋恚、愚癡是不善法，調伏恚、癡是則善法。殺生者是不善法，離殺生者是則善法；偷盜、邪婬、妄語、兩舌、惡口、綺語、貪、恚、邪見是不善法，不盜，乃至正見是則善法，是為，婆蹉！我今已說三種善法、三種不善法。如是，聖弟子於三種善法、三種不善法如實知，十種不善法、十種善法如實知者，則於貪欲無餘滅盡，瞋恚、愚癡無餘滅盡者，則於一切有漏滅盡，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」婆蹉白佛：「頗有一比丘於此法、律得盡有漏，無漏心解脫，乃至不受後有耶？」佛告婆蹉：「不但若一，若二、若三，乃至五百，有眾多比丘於此法、律盡諸有漏，乃至不受後有。」婆蹉白佛：「且置比丘，有一比丘尼於此法、律盡諸有漏，乃至不受後有不？」佛告婆蹉：「不但一、二、三比丘尼，乃至五百，有眾多比丘尼於此法、律盡諸有漏，乃至不受後有。」婆蹉白佛：「置比丘尼，有一優婆塞修諸梵行，於此法、律度狐疑不？」佛告婆蹉：「不但一、二、三，乃至五百優婆塞，乃有眾多優婆塞修諸梵行，於此法、律斷五下分結，得成阿那含，不復還生此。」婆蹉白佛：「復置優婆塞，頗有一優婆夷於此法、律修持梵行，於此法、律度狐疑不？」佛告婆蹉：「不但一、二、三優婆夷，乃至五百，乃有眾多優婆夷於此法、律斷五下分結，於彼化生，得阿那含，不復還生此。」婆蹉白佛：「置比丘、比丘尼、優婆塞、優婆夷修梵行者，頗有優婆塞受五欲，而於此法、律度狐疑不？」佛告婆蹉：「不但一、二、三，乃至五百，乃有眾多優婆塞居家妻子，香華嚴飾，畜養奴婢，於此法、律斷三結，貪、恚、癡薄，得斯陀含，一往一來，究竟苦邊。」婆蹉白佛：「復置優婆塞，頗有一優婆夷受習五欲，於此法、律得度狐疑不？」佛告婆蹉：「不但一、二、三，乃至五百，乃有眾多優婆夷在於居家，畜養男女，服習五欲，華香嚴飾，於此法、律三結盡，得須陀洹，不墮惡趣法，決定正向三菩提，七有天人往生，究竟苦邊。」婆蹉白佛言：「瞿曇！若沙門瞿曇成等正覺，若比丘、比丘尼、優婆塞、優婆夷修梵行者，及優婆塞、優婆夷服習五欲，不得如是功德者，則不滿足；以沙門瞿曇成等正覺，比丘、比丘尼、優婆塞、優婆夷修諸梵行，及優婆塞、優婆夷服習五欲，而成就爾所功德故，則為滿足。瞿曇！今當說譬。」佛告婆蹉：「隨意所說。」婆蹉白佛：「如天大雨，水流隨下，瞿曇法、律亦復如是。比丘、比丘尼、優婆塞、優婆夷，若男、若女，悉皆隨流，向於涅槃，浚輸涅槃。甚奇！佛、法、僧平等法、律。為餘異道出家來詣瞿曇所，於正法、律求出家、受具足者，幾時便聽出家？」佛告婆蹉：「若餘異道出家欲來於正法、律求出家、受具足者，乃至四月於和尚所受衣而住，然此是為人粗作齊限耳。」婆蹉白佛：「若諸異道出家來於正法、律欲求出家、受具足，聽於和尚所受依，若滿四月聽出家者，我今堪能於四月在和尚所受依。若於正法、律而得出家、受具足，我當於瞿曇法中出家、受具足，修持梵行。」佛告婆蹉：「我先不說粗為人作分齊耶？」婆蹉白佛：「如是，瞿曇！」爾時世尊告諸比丘：「汝等當度彼婆蹉出家於正法、律出家、受具足。」婆蹉種出家即得於正法、律出家、受具足，成比丘分，乃至半月，學所應知、應識、應見、應得、應覺、應證，悉知、悉識、悉見、悉得、悉覺、悉證如來正法。尊者婆蹉作是念：「我今已覺所應知、應識、應見、應得、應覺、應證，彼一切悉知、悉識、悉見、悉得、悉覺、悉證，今當往見世尊。」是時，婆蹉詣世尊所，稽首禮足，於一面住，白佛言：「世尊！我於學所應知、應識、應見、應得、應覺、應證，悉知、悉識、悉見、悉得、悉覺、悉證世尊正法，唯願世尊為我說法，我聞法已，當獨一靜處，專精思惟，不放逸住，思惟：『所以善男子剃除鬚髮，著袈裟衣，正信出家學道，乃至自知不受後有。』」佛告婆蹉：「有二法，修習多修習，所謂止、觀。此二法修習多修習，得知界、果，覺了於界，知種種界，覺種種界。如是，比丘！欲求離欲，惡不善法，乃至第四禪具足住，慈、悲、喜、捨，空入處、識入處、無所有入處、非想非非想入處，令我三結盡，得須陀洹；三結盡，貪、恚、癡薄，得斯陀含；五下分結盡，得阿那含；種種神通境界，天眼、天耳、他心智、宿命智、生死智、漏盡智皆悉得。是故，比丘！當修二法，修習多修習，修二法故，知種種界，乃至漏盡。」爾時，尊者婆蹉聞佛所說，歡喜作禮而去。爾時，婆蹉獨一靜處，專精思惟，不放逸住，乃至自知不受後有。時，有眾多比丘莊嚴方便，欲詣世尊恭敬供養。爾時，婆蹉問眾多比丘：「汝等莊嚴方便，欲詣世尊恭敬供養耶？」諸比丘答言：「爾。」爾時，婆蹉語諸比丘：「尊者！持我語，敬禮世尊，問訊起居輕利，少病少惱，安樂住不？言：『婆蹉比丘白世尊言：「我已供養世尊，具足奉事，令歡悅，非不歡悅；大師弟子所作皆悉已作，供養大師，令歡悅，非不歡悅。」』」時，眾多比丘往詣佛所，稽首禮足，退坐一面，白佛言：「世尊！尊者婆蹉稽首敬禮世尊足……」乃至「歡悅，非不歡悅。」佛告諸比丘：「諸天先已語我，汝今復說。如來成就第一知見，亦如婆蹉比丘，有如是德力。」爾時，世尊為彼婆蹉比丘說第一記。佛說此經已，諸比丘聞佛所說，歡喜奉行。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ có xuất gia họ Bà-sa, đến chỗ Phật, cùng Thế Tôn thăm hỏi, khích kệ xong, ngồi lui qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Thưa Cù-đàm, con có điều muốn hỏi, Ngài có rảnh thì giờ giải đáp cho không?”</p>
+<p class="viet">Bấy giờ Thế Tôn ngồi im lặng. Bà-sa xuất gia hỏi hai, ba lần, Phật cũng hai, ba lần ngồi im lặng. Lúc này, Bà-sa xuất gia bạch Phật:</p>
+<p class="viet">“Con cùng Cù-đàm cả hai tùy thuận nhau. Hôm nay có điều muốn hỏi vì sao Ngài lại im lặng?”</p>
+<p class="viet">Bấy giờ, Thế Tôn tự nghĩ: “Bà-sa xuất gia này lúc nào cũng chất trực, không dối trá. Những gì muốn hỏi hôm nay đều từ không biết, chứ không phải cố ý nhiễu loạn. Ta nay, nên dùng A-tỳ-đàm, Luật để nạp thọ ông ta.” Nghĩ xong, liền bảo Bà-sa xuất gia:</p>
+<p class="viet">“Tùy những gì ông hỏi, Ta sẽ vì ông mà giải đáp.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Thế nào, thưa Cù-đàm, có pháp thiện, pháp bất thiện không?”</p>
+<p class="viet">Phật đáp:</p>
+<p class="viet">“Có.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Xin Ngài vì con mà nói về pháp thiện, pháp bất thiện, khiến cho con được hiểu.”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Hôm nay, Ta sẽ vì ông mà nói lược về pháp thiện và pháp bất thiện. Hãy lắng nghe và suy nghĩ kỹ.</p>
+<p class="viet">“Này Bà-sa, tham dục là pháp bất thiện. Điều phục được tham dục là pháp thiện. Sân nhuế, ngu si là pháp bất thiện. Điều phục được sân nhuế ngu si là pháp thiện. Sát sanh là pháp bất thiện. Lìa sát sanh, là pháp thiện. Trộm cắp, tà dâm, nói dối, hai lưỡi, ác khẩu, thêu dệt, tham nhuế, tà kiến là pháp bất thiện. Không trộm cắp … cho đến chánh kiến, đó là pháp thiện. Này Bà-sa, hôm nay Ta đã nói ba thứ pháp thiện và ba thứ pháp bất thiện. Cũng vậy, khi Thánh đệ tử biết như thật về ba thứ pháp thiện và ba thứ pháp bất thiện; biết như thật về mười loại pháp thiện và mười loại pháp bất thiện, thì đối với tham dục được diệt tận không còn sót. Khi sân nhuế, ngu si, được diệt tận không còn, thì đối với tất cả pháp hữu lậu đều diệt tận, vô lậu tâm giải thoát, tuệ giải thoát, ngay trong đời này tự biết tác chứng: ‘Ta, sự sanh đã hết, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Có Tỳ-kheo nào, đối với Pháp luật này sạch được hữu lậu, vô lậu tâm giải thoát, … cho đến không còn tái sanh đời sau nữa không?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Không những chỉ có một, hai, ba, mà cho đến năm trăm; có rất nhiều Tỳ-kheo, đối với Pháp luật này đã sạch hết các hữu lậu, … cho đến không tái sanh đời sau nữa.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Hãy gác Tỳ-kheo lại! Có một Tỳ-kheo-ni nào đối với Pháp luật này mà hết sạch các hữu lậu, ‘ … cho đến không tái sanh đời sau nữa,’ không?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Không những một, hai, ba Tỳ-kheo-ni mà cho đến năm trăm, có rất nhiều Tỳ-kheo-ni, đối với Pháp luật này đã hết các hữu, ‘ … cho đến không tái sanh đời sau nữa’.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Xin gác Tỳ-kheo-ni lại! Có một Ưu-bà-tắc nào tu các phạm hạnh, đối với Pháp luật này đã thoát khỏi hồ nghi không?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Không những chỉ có một, hai, ba, mà cho đến năm trăm Ưu-bà-tắc, cho đến có rất nhiều Ưu-bà-tắc, tu các phạm hạnh, đối với Pháp luật này, đã đoạn năm hạ phần kết, được thành A-na-hàm không tái sanh lại cõi này nữa.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Xin gác Ưu-bà-tắc lại! Có một Ưu-bà-di nào, đối với Pháp luật này tu các phạm hạnh; đối với Pháp luật này đã thoát khỏi hồ nghi không?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Không những chỉ có một, hai, ba, mà cho đến năm trăm Ưu-bà-di, cho đến có rất nhiều Ưu-bà-di, đối với Pháp luật này, đã đoạn năm hạ phần kết, đối với họ hóa sanh đắc A-na-hàm không tái sanh lại cõi này nữa.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Xin hãy gác Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di tu phạm hạnh lại! Có Ưu-bà-tắc nào hưởng thọ ngũ dục, mà đối với Pháp luật này thoát khỏi hồ nghi không?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Không những chỉ có một, hai, ba, mà cho đến năm trăm, cho đến có rất nhiều Ưu-bà-tắc, có gia đình vợ con, trang sức hương hoa, nuôi dưỡng nô tỳ, mà đối với Pháp luật này đã đoạn trừ ba kết; tham, nhuế, si đã mỏng, đắc Tư-đà-hàm, chỉ còn một lần qua lại, cứu cánh thoát khổ.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Xin gác Ưu-bà-tắc lại! Có một Ưu-bà-di nào hưởng thọ ngũ dục mà đối với Pháp luật này thoát khỏi hồ nghi không?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Không những một, hai, ba mà cho đến năm trăm, cho đến rất nhiều Ưu-bà-di ở tại gia, nuôi nấng con cái, hưởng thụ ngũ dục, trang điểm hoa thơm, mà đối với Pháp luật này đã đoạn tận ba kết, đắc Tu-đà-hoàn, không còn đọa vào pháp đường ác, quyết định hướng thẳng Chánh giác, chỉ còn qua lại bảy lần sanh trong Trời, Người, cứu cánh thoát khổ.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Thưa Cù-đàm, như Sa-môn Cù-đàm đã thành Đẳng Chánh Giác; nếu Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di tu phạm hạnh, Ưu-bà-tắc, Ưu-bà-di hưởng thụ ngũ dục, mà không được công đức như vậy, thì không đầy đủ. Nhưng vì Sa-môn Cù-đàm thành Đẳng Chánh Giác và Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di tu phạm hạnh, cùng Ưu-bà-tắc, Ưu-bà-di hưởng thụ ngũ dục, do thành tựu những công đức như vậy, nên đó là sự đầy đủ. Thưa Cù-đàm, bây giờ con sẽ nói thí dụ.”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Ông cứ tùy ý mà nói.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Như trời mưa to, nước chảy xuống thành dòng. Pháp luật của Cù-đàm lại cũng như vậy. Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di, hoặc nam, hoặc nữ, tất cả đều theo dòng hướng đến Niết-bàn, chuyển đến Niết-bàn. Kỳ lạ thay! Phật, Pháp, Tăng, bình đẳng pháp và luật. Còn những xuất gia ngoại đạo khác đến chỗ Cù-đàm, ở trong Chánh pháp luật muốn cầu xuất gia thọ cụ túc thì phải mất bao nhiêu thời gian mới cho phép xuất gia?”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Nếu những xuất gia ngoại đạo khác muốn cầu xuất gia thọ cụ túc ở trong Chánh pháp luật, phải qua bốn tháng ở bên Hòa thượng thọ y chỉ mà an trụ. Nhưng điều này chỉ vì người mà tạm bày ra giới hạn mà thôi.”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Nếu những xuất gia ngoại đạo muốn đến cầu xuất gia thọ cụ túc ở trong Chánh pháp luật, được phép ở bên Hòa thượng nhận lãnh y chỉ và nếu đủ bốn tháng thì cho phép xuất gia. Vậy, nay con có thể ở bên Hòa thượng bốn tháng thọ y chỉ. Nếu ở trong Chánh pháp luật mà được xuất gia thọ cụ túc, thì con sẽ xuất gia thọ cụ túc tu trì phạm hạnh ở trong pháp Cù-đàm.”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Trước đây Ta không nói là tạm vì người mà bày ra giới hạn sao?”</p>
+<p class="viet">Bà-sa bạch Phật:</p>
+<p class="viet">“Đúng vậy, thưa Cù-đàm!”</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Các ông nên độ Bà-sa này xuất gia thọ cụ túc ở trong Chánh pháp luật.”</p>
+<p class="viet">Xuất gia dòng họ Bà-sa liền được phép xuất gia thọ cụ túc thành Tỳ-kheo ở trong Chánh pháp luật, … cho đến trong vòng nửa tháng những gì cần học nên biết, nên phân biệt, nên thấy, nên đắc, nên hiểu rõ, nên chứng, thì đều biết, đều phân biệt, đều thấy, đều đắc, đều hiểu rõ, đều chứng Chánh pháp của Như Lai.</p>
+<p class="viet">Tôn giả Bà-sa tự nghĩ: “Nay ta đã học những gì nên biết, nên phân biệt, nên thấy, nên đắc, nên hiểu rõ, nên chứng. Tất cả những điều đó ta đều biết, đều phân biệt, đều thấy, đều đắc, đều hiểu rõ, đều chứng. Bây giờ, nên đến gặp Thế Tôn.”</p>
+<p class="viet">Ngay lúc ấy, Bà-sa đến chỗ Thế Tôn, đảnh lễ dưới chân, rồi đứng sang một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, những gì cần học nên biết, nên phân biệt, nên thấy, nên đắc, nên hiểu rõ, nên chứng, con đều biết, đều phân biệt, đều thấy, đều đắc, đều hiểu rõ, đều chứng Chánh pháp của Thế Tôn. Xin Thế Tôn vì con mà thuyết pháp, sau khi con nghe rồi, sẽ ở một mình nơi vắng vẻ chuyên tinh tư duy, sống không buông lung, tư duy về lý do người thiện nam cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo, … cho đến tự biết không còn tái sanh đời sau nữa.”</p>
+<p class="viet">Phật bảo Bà-sa:</p>
+<p class="viet">“Có hai pháp tu tập, tu tập nhiều, đó là chỉ và quán. Tu tập, tu tập nhiều hai pháp này, thì sẽ biết được quả báo của các cõi, hiểu rõ các cõi; biết các thứ cõi, hiểu rõ các thứ cõi. Tỳ-kheo như vậy là muốn cầu ly dục, pháp ác bất thiện, … cho đến thành tựu, trụ đệ Tứ thiền; an trụ từ, bi, hỷ xả, không nhập xứ, thức nhập xứ, vô sở hữu nhập xứ, phi tưởng phi phi tưởng nhập xứ; khiến ba kết của ta diệt tận, đắc Tu-đà-hoàn. Với ba kết đã tạân diệt, tham, nhuế, si mỏng, đắc Tư-đà-hàm. Với năm hạ phần kết đã diệt tận, đắc A-na-hàm. Với các thứ cảnh giới thần thông, thiên nhãn, thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, lậu tận trí, tất cả đều đạt được. Cho nên Tỳ-kheo, nên tu hai pháp, tu tập, tu tập nhiều. Nhờ tu tập hai pháp, nên biết các thứ cõi, … cho đến lậu tận.”</p>
+<p class="viet">Sau khi Tôn giả Bà-sa nghe những gì Phật dạy, hoan hỷ làm lễ mà lui.</p>
+<p class="viet">Bấy giờ, Tôn giả Bà-sa ở một mình nơi vắng vẻ chuyên tinh tư duy, sống không buông lung, ‘ … cho đến tự biết không còn tái sanh đời sau nữa.’</p>
+<p class="viet">Lúc ấy có nhiều Tỳ-kheo phượng tiện trang nghiêm muốn đến cung kính cúng dường Thế Tôn. Bấy giờ, Tôn giả Bà-sa hỏi các Tỳ-kheo:</p>
+<p class="viet">“Có phải các ông phương tiện trang nghiêm muốn đến cung kính cúng dường Thế Tôn không?”</p>
+<p class="viet">Các Tỳ-kheo đáp:</p>
+<p class="viet">“Vâng.”</p>
+<p class="viet">Lúc này Bà-sa nói các Tỳ-kheo:</p>
+<p class="viet">“Tôn giả cho tôi gởi lời kính lễ thăm hỏi Thế Tôn: ‘Ngài sống nhẹ nhàng, ít bệnh, ít não, an lạc không?’ Và thưa: ‘Tỳ-kheo Bà-sa bạch Thế Tôn rằng: Con đã cúng dường, phụng sự Thế Tôn đầy đủ, khiến Ngài hài lòng, chứ không phải không hài lòng. Những gì mà đệ tử của Đại Sư cần làm, con đã làm xong. Đã cúng dường Đại Sư, khiến Ngài hài lòng, chứ không phải không hài lòng.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo đến chỗ Phật đảnh lễ dưới chân, ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, Tôn giả Bà-sa đê đầu kính lễ dưới chân Thế Tôn, … cho đến hài lòng chứ không phải không hài lòng.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Chư Thiên đã nói trước cho Ta rồi, nay các ông lại nói. Như Lai đã thành tựu tri kiến đệ nhất, cũng như Tỳ-kheo Bà-sa có đức lực như vậy.”</p>
+<p class="viet">Bấy giờ Thế Tôn vì Tỳ-kheo Bà-sa kia mà nói thọ ký bậc nhất.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 964 - T99 0246b13–0247c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa964/vi/tue_sy-thang" target="_blank" rel="noopener">sa964/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bà-sa hỏi về pháp thiện và bất thiện, rồi xin xuất gia trong Chánh pháp. Sau khi tu tập, vị ấy chứng quả và được Đức Phật thọ ký là bậc nhất; kinh nêu Bà-sa làm ví dụ cho đức lực của một Tỳ-kheo tu tập đến cùng.
+
+## 3. SA965 - Kinh Uất-đê-ca (<span class="han">優陟</span>)
 
 <div class="kinh"><div class="kinh-head">Thành chỉ có một cổng - SA 965 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有外道出家名曰欝低迦，來詣佛所，與世尊面相問訊慰勞已，退坐一面，白佛言：「瞿曇！云何？瞿曇！世有邊耶？」佛告欝低迦：「此是無記。」欝低迦白佛：「云何？瞿曇！世無邊耶？有邊無邊耶？非有邊非無邊耶？」佛告欝低迦：「此是無記。」欝低迦白佛：「云何？瞿曇！世有邊耶？答言『無記。』世無邊耶？世有邊無邊耶？世非有邊非無邊耶？答言『無記。』瞿曇！於何等法而可記說？」佛告欝低迦：「知者，智者，我為諸弟子而記說道，令正盡苦，究竟苦邊。」欝低迦白佛：「云何？瞿曇！為諸弟子說道，令正盡苦，究竟苦邊？為一切世間從此道出，為少分耶？」爾時，世尊默然不答。第二、第三問，佛亦第二、第三默然不答。爾時，尊者阿難住於佛後，執扇扇佛。尊者阿難語欝低迦外道出家：「汝初已問此義，今復以異說而問，是故，世尊不為記說。欝低迦！今當為汝說譬，夫智者因譬得解。「譬如國王，有邊境城，四周堅固，巷陌平正，唯有一門。立守門者聰明黠慧，善能籌量，外有人來，應入者聽入，不應入者不聽。周匝遶城，求第二門，都不可得，都無猫狸出入之處，況第二門？彼守門者都不覺悟入者、出者，然彼士夫知一切人唯從此門若出若入，更無餘處。如是，世尊雖不用心覺悟眾生，一切世間從此道出，及以少分，然知眾生正盡苦，究竟苦邊者，一切皆悉從此道出。」時，欝低迦外道出家聞佛所說，歡喜隨喜，從坐起而去。</p>
@@ -79,7 +164,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 965 - T99 0247c15–0248a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa965/vi/tue_sy-thang" target="_blank" rel="noopener">sa965/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA966 - Kinh Phú-lân-ni (<span class="han">分匿</span>)
+## 4. SA966 - Kinh Phú-lân-ni (<span class="han">分匿</span>)
 
 <div class="kinh"><div class="kinh-head">Không phải đoạn diệt, mà diệt ngã mạn - SA 966 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有尊者富隣尼住王舍城耆闍崛山中。時，有眾多外道出家詣尊者富隣尼，共相問訊慰勞已，退坐一面，問尊者富隣尼：「我聞沙門瞿曇作斷滅破壞有教授耶？今問尊者富隣尼，竟為爾不？」富隣尼語諸外道出家：「我不如是知世尊教語，眾生斷滅壞有，令無所有者，無有是處！我作如是解：『世尊所說有諸眾生，計言有我、我慢、邪慢，世尊為說，令其斷滅。』」時，諸外道出家聞富隣尼所說，心不喜悅，呵責而去。爾時，尊者富隣尼，諸外道去已，往詣佛所，稽首禮足，退坐一面。以向諸外道出家所說具白世尊：「世尊！我向答諸外道說，得無謗毀世尊耶？為是法說，如佛所說，如法說，隨順法說，得不為諸論議者所見嫌責耶？」佛告富隣尼：「如汝所說，不謗如來，不失次第。如我記說，如法法說，隨順法說，不為諸論者之所嫌責。所以者何？富隣尼！先諸眾生我慢、邪慢，邪慢所迫、邪慢集、邪慢不無間等，亂如狗腸，如鐵鉤鏁，亦如亂草，往反驅馳，此世他世、他世此世，驅馳往反，不能遠離。富隣尼！一切眾生於諸邪慢無餘永滅者，彼一切眾生長夜安隱快樂。」佛說此經已，富隣尼比丘聞佛所說，歡喜奉行。</p>
@@ -97,7 +182,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 966 - T99 0248a16–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa966/vi/tue_sy-thang" target="_blank" rel="noopener">sa966/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA967 - Kinh Câu-ca-na (<span class="han">俱迦那</span>)
+## 5. SA967 - Kinh Câu-ca-na (<span class="han">俱迦那</span>)
 
 <div class="kinh"><div class="kinh-head">A-nan bên bờ sông Tháp-bổ - SA 967 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者阿難陀於後夜時，向［木＊翕］補河邊，脫衣置岸邊，入水洗手足。還上岸，著一衣，摩拭身體。時，俱迦那外道出家亦至水邊。尊者阿難聞其行聲，聞聲已，即便謦咳作聲。俱迦那外道出家聞有人聲，而問言：「為何等人？」尊者阿難答言：「沙門。」俱迦那外道言：「何等沙門？」尊者阿難答言：「釋種子。」俱迦那外道言：「欲有所問，寧有閑暇見答以不？」尊者阿難答言：「隨意所問，知者當答。」俱迦那言：「云何？阿難！如來死後有耶？」阿難答言：「世尊所說，此是無記。」復問：「如來死後無耶？死後有無耶？非有非無耶？」阿難言：「世尊所說，此是無記。」俱迦那外道言：「云何？阿難！如來死後有？答言無記，死後無？死後有無？死後非有非無？答言無記。云何？阿難！為不知不見耶？」阿難答言：「非不知、非不見，悉知、悉見。」復問阿難：「云何知？云何見？」阿難答言：「見可見處，見所起處，見纏斷處，此則為知，此則為見。我如是知、如是見，云何說言不知、不見？」俱迦那外道復問：「尊者何名？」阿難陀答言：「我名阿難陀。」俱迦那外道言：「奇哉！大師弟子，而共論議！我若知是尊者阿難陀者，不敢發問。」說是語已，即捨而去。</p>
@@ -141,7 +226,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 967 - T99 0248b12–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa967/vi/tue_sy-thang" target="_blank" rel="noopener">sa967/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA968 - Kinh Cấp Cô Độc (<span class="han">須達</span>)
+## 6. SA968 - Kinh Cấp Cô Độc (<span class="han">須達</span>)
 
 <div class="kinh"><div class="kinh-head">Cư sĩ đối đáp với ngoại đạo - SA 968 ¶1-24</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，給孤獨長者日日出見世尊，禮事供養，給孤獨長者作是念：「我今出太早，世尊及諸比丘禪思未起，我寧可過諸外道住處。」即入外道精舍，與諸外道共相問訊慰勞已，退坐一面。時，彼外道問言：「長者！汝見沙門瞿曇，云何見？何所見？」長者答言：「我亦不知云何見世尊，世尊何所見。」諸外道言：「汝言見眾僧，云何見眾僧？眾僧何所見？」長者答言：「我亦不知云何見僧，僧何所見。」外道復問：「長者！汝今云何自見？自何所見？」長者答言：「汝等各各自說所見，然後我說所見，亦不難。」時，有一外道作如是言：「長者！我見一切世間常，是則真實，餘者虛妄。」復有說言：「長者！我見一切世間無常，此是真實，餘則虛妄。」復有說言：「長者！世間常無常，此是真實，餘則虛妄。」復有說言：「世間非常非無常，此是真實，餘則虛妄。」復有說言：「世有邊，此是真實，餘則虛妄。」復有說言：「世無邊，此是真實，餘則虛妄。」復有說言：「世有邊無邊。」復有說言：「世非有邊非無邊。」復有說言：「命即是身。」復有說言：「命異身異。」復有說言：「如來死後有。」復有說言：「如來死後無。」復有說言：「如來死後有無。」復有說言：「如來死後非有非無，此是真實，餘則虛妄。」諸外道語長者言：「我等各各已說所見，汝復應說汝所見。」長者答言：「我之所見真實、有為、思量、緣起，若復真實、有為、思量、緣起者，彼則無常，無常者是苦。如是知已，於一切見都無所得。如汝所見：『世間常，此是真實，餘則虛妄。』者，此見真實、有為、思量、緣起；若真實、有為、思量、緣起者，是則無常，無常者是苦。是故汝等習近於苦，唯得於苦，堅住於苦，深入於苦。如是汝言世間無常，此是真實，餘則虛妄。有如是咎。」世間常、無常、非常非無常，世有邊、世無邊、世有邊無邊、世非有邊非無邊，命即是身、命異身異，如來死後有、如來死後無、如來死後有無、如來死後非有非無，此是真實，餘則虛妄，皆如上說。有一外道語給孤獨長者言：「如汝所說，若有見彼，則真實、有為、思量、緣起者，是無常法，若無常者是苦。是故，長者所見亦習近苦，得苦，住苦，深入於苦？」長者答言：「我先不言所見者，是真實、有為、思量、緣起法，悉皆無常，無常者是苦，知苦已，我於所見無所得耶？」彼外道言：「如是，長者！」爾時，給孤獨長者於外道精舍伏彼異論，建立正論，於異學眾中作師子吼已，往詣佛所，稽首禮足，退坐一面，以向與諸外道共論事向佛廣說。佛告給孤獨長者：「善哉！善哉！宜應時時摧伏愚癡外道，建立正論。」佛說是語已，給孤獨長者歡喜隨喜，作禮而去。</p>

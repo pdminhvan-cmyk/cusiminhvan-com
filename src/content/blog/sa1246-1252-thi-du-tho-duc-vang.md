@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1246", "sa1247", "sa1250", "sa1251", "sa1252", "thien-dinh", "tinh-tan", "khong-phong-dat", "vien-ly", "ly-tham", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1246, 1247, 1250, 1251, 1252"
-uids: ["sa1246", "sa1247", "sa1250", "sa1251", "sa1252"]
+uids: ["sa1246", "sa1247", "sa1248", "sa1249", "sa1250", "sa1251", "sa1252"]
 heroImage: "/images/posts/sa1246-1252-hero-v1.webp"
 heroAlt: "Lò rèn nhỏ với ống bệ và chậu nước, vài hạt vàng lấp lánh trong máng gỗ, không có người - Luyện tâm như luyện vàng: \"Tùy thời tư duy về ba tướng\", Tạp A-hàm 1246-1252"
 faq:
@@ -66,7 +66,64 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Hình ảnh rất gần đời thường: học hay làm việc mà chỉ thả lỏng thì trì trệ, chỉ căng thì bồn chồn, chỉ buông thì không thành gì. Biết khi nào nghỉ, khi nào gắng sức là cả một nghệ thuật.
 
-## 3. SA1250 - Kinh Na-đề-ca (1) (<span class="han">那提迦</span>)
+## 3. SA1248 - Kinh Chăn Bò (1) (<span class="han">牧牛者</span>)
+
+<div class="kinh"><div class="kinh-head">Người chăn bò ngu và người chăn bò khôn - SA 1248 1-23</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「過去世時，摩竭提國有牧牛者，愚癡無慧，夏末秋初，不善觀察恒水此岸，亦不善觀恒水彼岸，而駈群牛峻岸而下，峻岸而上，中間洄澓，多起患難。諸比丘！過去世時，摩竭提國有牧牛人，不愚不癡者，有方便慧，夏末秋初，能善觀察恒水此岸，亦善觀察恒水彼岸，善度其牛，至平博山谷好水草處。彼初度時，先度大牛能領群者，斷其急流。次駈第二多力少牛，隨後而度，然後第三駈羸小者，隨逐下流，悉皆次第安隱得度。新生犢子愛戀其母，亦隨其後，得度彼岸。「如是，比丘！我說斯譬，當知其義。彼摩竭提牧牛者，愚癡無慧；彼諸六師富蘭那等亦復如是，習諸邪見，向於邪道。如彼牧牛人愚癡無慧，夏末秋初，不善觀察此岸彼岸，高峻山嶮，從峻岸下，峻岸而上，中間洄澓，多生患難。如是六師富蘭那等愚癡無慧，不觀此岸，謂於此世；不觀彼岸，謂於他世；中間洄澓，謂境諸魔，自遭苦難。彼諸見者，習其所學，亦遭患難。「彼摩竭提善牧牛者，不愚不癡，有方便慧，謂如來、應、等正覺。如牧牛者善觀此岸，善觀彼岸，善度其牛，於平博山谷，先度大牛能領群者，橫截急流，安度彼岸。如是我聲聞能盡諸漏，乃至自知不受後有。橫截惡魔世間貪流，安隱得度生死彼岸。「如摩竭提國善牧牛者，次度第二多力少牛，截流橫度。如是我諸聲聞斷五下分結，得阿那含，於彼受生，不還此世，亦復斷截惡魔貪流，安隱得度生死彼岸。「如摩竭提國善牧牛者，駈其第三羸小少牛，隨其下流，安隱得度。如是我聲聞斷三結，貪、恚、癡薄，得斯陀含，一來此世，究竟苦邊，橫截於彼惡魔貪流，安隱得度生死彼岸。「如摩竭提國善牧牛者，新生犢子愛戀其母，亦隨得度。如是我聲聞斷三結，得須陀洹，不墮惡趣，決定正向三菩提，七有天人往生，究竟苦邊，斷截惡魔貪流，安隱得度生死彼岸。」爾時，世尊即說偈言：「此世及他世，明智善顯現，諸魔得未得，乃至於死魔。一切悉知者，三藐三佛智，斷截諸魔流，破壞令消亡。開示甘露門，顯現正真道，心常多欣悅，逮得安隱處。」佛說此經已，諸比丘聞佛所說，歡喜奉行。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Vào thời quá khứ, tại nước Ma-kiệt-đề có người chăn bò ngu si không có trí tuệ. Cuối hạ đầu thu, không chịu xem xét kỹ bờ này sông Hằng, cũng không chịu xem xét kỹ bờ kia sông Hằng, mà lùa bầy bò xuống bờ dốc dựng đứng, lên bờ dốc dựng đứng, giữa dòng nước xoáy, phát sanh nhiều tai nạn.</p>
+<p class="viet">“Này các Tỳ-kheo, vào thời quá khứ, tại nước Ma-kiệt-đề có người chăn bò, không ngu, không si, có phương tiện trí tuệ. Cuối hạ đầu thu có thể xem xét kỹ bờ này sông Hằng, xem xét kỹ bờ kia sông Hằng, khéo lùa bò qua sông, đến hang núi rộng bằng, nơi cỏ tươi, nước sạch. Khi bắt đầu lùa bò qua sông, trước tiên lùa những con bò lớn có khả năng làm đầu đàn để chận bớt dòng nước đang chảy xiết kia; tiếp đến, lùa những con bò trẻ sung sức, theo sau qua sông; sau cùng, lùa những con bò nhỏ gầy yếu theo phía dưới dòng nước. Tất cả đều theo thứ lớp qua sông an ổn. Những con nghé mới sanh, quyến luyến mẹ chúng, cũng theo sau mẹ qua được bờ kia.</p>
+<p class="viet">“Cũng vậy, Tỳ-kheo, nên hiểu nghĩa của thí dụ mà Ta đã nói này. Những người chăn bò ngu si vô trí ở nước Ma-kiệt-đề kia, là lục sư ngoại đạo, Phú-lan-na Ca-diếp và những người khác, cũng lại như vậy. Tập hành những tà kiến, hướng đến đường tà, như người chăn bò ngu si vô trí kia, cuối hạ đầu thu không xem xét kỹ bờ bên này bờ bên kia, dốc dựng đứng, núi hiểm trở, xuống bờ dốc, lên bờ dốc, giữa dòng nước xoáy, phát sanh nhiều tai nạn. Cũng vậy, các lục sư ngoại đạo Phú-lan-na Ca-diếp v.v… ngu si, vô trí, không biết xem xét bờ này, là chỉ cho đời này; không biết xem xét bờ kia, là chỉ cho đời khác; giữa dòng nước chảy xoáy, là chỉ cho các ma cảnh, tự gặp những khổ nạn. Những tà kiến kia, những sở học được tập hành, đều dẫn đến các hoạn nạn.</p>
+<p class="viet">“Người khéo chăn bò nước Ma-kiệt-đề kia không ngu, không si, có phương tiện trí tuệ, là chỉ cho Như Lai, Ứng Cúng, Đẳng Chánh Giác. Như người chăn bò xem xét kỹ bờ này, xem xét kỹ bờ kia, khéo lùa bò qua sông, đến hang núi rộng bằng; trước tiên lùa những con bò lớn có khả năng làm đầu đàn để chận ngang dòng nước đang chảy xiết, an ổn qua bờ kia. Cũng vậy, hàng Thanh văn của Ta diệt tận các lậu, … cho đến tự biết không còn tái sanh, cắt ngang dòng ác ma tham dục thế gian, được an ổn qua sanh tử, đến bờ kia.</p>
+<p class="viet">“Như người khéo chăn bò nước Ma-kiệt-đề, kế đến, thứ hai, lùa những con bò trẻ sung sức, cắt ngang dòng nước mà qua. Cũng vậy, các hàng Thanh văn của Ta đoạn tận năm hạ phần kết sử, được A-na-hàm, đối với việc thọ sanh kia, không trở lại cõi này nữa; lại cũng cắt đứt dòng tham dục ác ma, được an ổn qua sanh tử, đến bờ kia.</p>
+<p class="viet">“Như người khéo chăn bò nước Ma-kiệt-đề, tiếp đến, thứ ba, lùa bầy bò nhỏ yếu theo phía dưới dòng, được qua an ổn. Cũng vậy, hàng Thanh văn của Ta đã đoạn ba kết; tham, sân, si mỏng, đắc Tư-đà-hàm, tái sanh cõi này một lần, rốt ráo hết khổ, cắt ngang dòng ác ma tham dục kia, được an ổn qua sanh tử, đến bờ kia.</p>
+<p class="viet">“Như người khéo chăn bò nước Ma-kiệt-đề, những con nghé mới sanh, quyến luyến mẹ chúng cũng theo mà qua sông được. Cũng vậy, hàng Thanh văn của Ta đã đoạn ba kết, đắc Tu-đà-hoàn, không rơi vào đường ác, nhất định hướng thẳng đến Chánh giác, bảy lần qua lại Trời, Người, rốt ráo hết khổ, cắt đứt dòng ác ma tham dục, được an ổn qua sanh tử, đến bờ kia.”</p>
+<p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
+<p class="viet">Đời này và đời khác,</p>
+<p class="viet">Minh trí khéo hiển bày:</p>
+<p class="viet">Chỗ ma đến, không đến;</p>
+<p class="viet">Cho đến đối ma chết.</p>
+<p class="viet">Tất cả đều được biết,</p>
+<p class="viet">Bằng trí Đẳng chánh giác;</p>
+<p class="viet">Cắt đứt các dòng ma,</p>
+<p class="viet">Phá hoại, khiến tiêu mất.</p>
+<p class="viet">Khai mở cửa cam lộ,</p>
+<p class="viet">Hiển hiện đạo chánh chân;</p>
+<p class="viet">Tâm luôn luôn vui vẻ,</p>
+<p class="viet">Đến được nơi an ổn.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1248 - T99 0342a23–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Người chăn bò ngu không xem bờ sông, lùa bò qua chỗ nước xoáy nên bò chết; người khôn chọn chỗ cạn mà cho bò qua. Đức Phật ví mình như người chăn bò khéo, mở cửa cam lộ, chỉ con đường an ổn vượt khỏi dòng của ma.
+
+## 4. SA1249 - Kinh Chăn Bò (2) (<span class="han">牧牛者</span>)
+
+<div class="kinh"><div class="kinh-head">Mười một điều của người chăn bò - SA 1249 1-16</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若牧牛人成就十一法者，不能令牛增長，亦不能擁護大群牛，令等安樂。何等為十一？謂不知色、不知相、不去蟲、不能覆護其瘡、不能起烟、不知擇路、不知擇處、不知度處、不知食處、盡［（殼-一）／牛］其乳、不善料理能領群者，是名十一法成就，不能黨護大群牛。「如是，比丘成就十一法者，不能自安，亦不安他。何等為十一？謂不知色、不知相、不能除其害蟲、不覆其瘡、不能起烟、不知正路、不知止處、不知度處、不知食處、盡［（殼-一）／牛］其乳、若有上座多聞耆舊，久修梵行，大師所歎，不向諸明智修梵行者稱譽其德，悉令宗敬、奉事、供養。「云何名不知色？諸所有色，彼一切四大，及四大造，是名為色不如實知。「云何不知相？事業是過相，事業是慧相，是不如實知，是名不知相。「云何名不知去蟲？所起欲覺能安，不離、不覺、不滅，所起瞋恚、害覺能安，不離，不覺、不滅，是名不去蟲。「云何不覆瘡？謂眼見色，隨取形相，不守眼根，世間貪憂，惡不善法，心隨生漏，不能防護；耳、鼻、舌、身、意根亦復如是。是名不覆其瘡。「云何不起烟？如所聞，如所受法，不能為人分別顯示，是名不起烟。「云何不知正道？八正道及聖法、律是名為道，彼不如實知，是名不知道。「云何不知止處？謂於如來所知法，不得歡喜、悅樂、勝妙、出離、饒益，是名不知止處。「云何不知度處？謂彼不知修多羅、毘尼、阿毘曇，不隨時往到其所，諮問請受：『云何為善？云何不善？云何有罪？云何無罪？作何等法為勝非惡？』於隱密法不能開發，於顯露法不能廣問，於甚深句義自所知者，不能廣宣顯示，是名不知度處。「云何不知放牧處？謂四念處及賢聖法、律是名放牧處，於此不如實知，是名不知放牧處。「云何為盡［（殼-一）／牛］其乳？彼剎利、婆羅門長者自在施與衣被、飲食、床臥、醫藥、資生眾具，彼比丘受者不知限量，是名盡［（殼-一）／牛］其乳。「云何為上座大德多聞耆舊，乃至不向諸勝智梵行者所稱其功德，令其宗重承事供養，令得悅樂？謂比丘不稱彼上座，乃至令諸智慧梵行者往詣其所，以隨順身、口、意業承望奉事，是名不於上座多聞耆舊，乃至令智慧梵行往詣其所，承望奉事，令得悅樂。「彼牧牛者成就十一法，堪能令彼群牛增長，擁護群牛，令其悅樂。何等為十一？謂知色、知相，如上清淨分說，乃至能領群者，隨時料理，令得安樂，是名牧牛者十一事成就，能令群牛增長擁護，令得安樂。如是，比丘成就十一法者，能自安樂，亦能安他。何等十一？謂知色、知相乃至十一……」如清淨分廣說，「是名比丘十一事成就，自安安他。」佛說此經已，諸比丘聞佛所說，歡喜奉行。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Người chăn bò nếu có đủ mười một pháp, sẽ không thể làm cho bò tăng trưởng, cũng không thể giữ gìn bầy bò lớn được an ổn. Những gì là mười một? Không biết sắc; không biết tướng; không biết trừ trùng; không băng giữ vết thương; không un khói; không biết chọn đường; không biết chọn chỗ nghỉ; không biết chỗ qua sông; không biết chỗ cho ăn; vắt hết sữa của bò; không biết chăm sóc con đầu đàn. Đó gọi là người có đủ mười một pháp thì không thể chăn giữ đàn bò lớn. Cũng vậy, Tỳ-kheo có đủ mười một pháp, không thể tự mình an ổn, cũng không thể an ổn cho người khác. Những gì là mười một điều? Không biết sắc; không biết tướng; không thể trừ trùng hại; không băng vết thương; không thể un khói; không biết đường chánh; không biết chỗ dừng nghỉ; không biết chỗ vượt qua; không biết chỗ để ăn; vắt hết sữa của bò; hoặc có Thượng tọa đa văn kỳ cựu, tu phạm hạnh lâu, được Đại Sư khen ngợi, mà không hướng đến các phạm hạnh có minh trí để khen ngợi đức độ kia, khiến tất cả tôn kính, phụng sự, cung dưỡng.</p>
+<p class="viet">“Thế nào là không biết sắc? Những gì có sắc, tất cả đều là bốn đại và sở tạo từ bốn đại. Đó gọi là không biết như thật về sắc.</p>
+<p class="viet">“Thế nào gọi là không biết tướng? Không biết như thật về sự nghiệp nào là tướng lỗi, sự nghiệp nào là tướng tuệ. Đó gọi là không biết tướng.</p>
+<p class="viet">“Thế nào gọi là không biết trừ trùng. Dục giác đã khởi mà nhẫn thọ, không xa lìa, không giác sát, không trừ diệt; sân nhuế, hại giác đã khởi, mà nhẫn thọ, không xa lìa, không giác sát, không trừ diệt. Đó gọi là không biết trừ trùng.</p>
+<p class="viet">“Thế nào là không băng vết thương? Mắt thấy sắc, theo đó nắm giữ hình tướng. Do không thủ hộ mắt, khiến cho tham ưu thế gian, pháp ác bất thiện chảy lọt vào tâm mà không thể phòng hộ. Tai mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là không băng vết thương.</p>
+<p class="viet">“Thế nào là không un khói? Như những pháp đã nghe, như những pháp đã thọ, không thể vì người phân biệt, chỉ rõ. Đó gọi là không un khói.</p>
+<p class="viet">“Thế nào là không biết chánh đạo? Tám Chánh đạo và Thánh pháp luật, đó gọi là đạo. Kia không biết như thật; đó gọi là không biết chánh đạo.</p>
+<p class="viet">“Thế nào là không biết chỗ nghỉ? Đối với những pháp mà Như Lai sở tri, không đạt được sự hoan hỷ, sự hân hoan, sự thắng diệu, sự ích lợi xuất ly. Đó là không biết chỗ dừng nghỉ.</p>
+<p class="viet">“Thế nào là không biết chỗ vượt qua? Không biết Tu-đa-la, Tỳ-ni, A-tì-đàm, không biết tùy thời đến thưa hỏi thỉnh thọ, rằng, ‘Thế nào là thiện, thế nào là bất thiện, thế nào là có tội, thế nào là không có tội; tạo những pháp nào là pháp thù thắng không phải ác?’ Đối với pháp ẩn mật thì không thể khai phát, đối với pháp hiển lộ thì không thể hỏi rộng, đối với cú nghĩa sâu xa đã tự biết mà không thể diễn rộng chỉ rõ. Đó gọi là không biết chỗ vượt qua.</p>
+<p class="viet">“Thế nào là không biết chỗ chăn thả bò? Bốn Niệm xứ và pháp luật Thánh hiền, gọi là chỗ chăn thả bò. Ở đó mà không biết như thật, thì đó gọi là không biết chăn thả bò.</p>
+<p class="viet">“Thế nào là vắt hết sữa? Hàng Sát-đế-lợi, Bà-la-môn hay gia chủ kia, tự tại bố thí y phục, đồ ăn thức uống, giường nằm, thuốc men và những vật dụng trong đời sống; Tỳ-kheo thọ dụng không biết hạn lượng, đó gọi là vắt hết sữa.</p>
+<p class="viet">“Thế nào là đối với các Thượng tọa, Đại đức đa văn kỳ cựu, … cho đến không hướng đến chỗ các vị thắng trí, phạm hạnh, xưng dương công đức kia, khiến cho họ tôn trọng thừa sự, cung dưỡng để được an vui? Là Tỳ-kheo không tán dương Thượng tọa kia, … cho đến khiến các bậc trí tuệ phạm hạnh đi đến chỗ đó, đem thân khẩu ý nghiệp tùy thuận thừa sự. Đó gọi là không hướng đến những bậc Thượng tọa đa văn kỳ túc,… cho đến, khiến tất cả tôn kính, phụng sự, cung dưỡng.</p>
+<p class="viet">“Người chăn bò kia nếu có đủ mười một pháp thì có thể làm cho đàn bò kia tăng trưởng, bảo vệ bầy bò, làm cho vui vẻ. Những gì là mười một? Biết sắc, biết tướng, nói rõ ràng phân biệt như trên, … cho đến có thể lãnh đàn, tùy thời liệu lý, khiến được an ổn. Đó gọi là người chăn bò có đủ mười một pháp, sẽ khiến cho bầy bò tăng trưởng, bảo vệ khiến chúng được an ổn. Cũng vậy, Tỳ-kheo có đầy đủ mười một pháp, tự mình sẽ được an lạc, cũng có thể làm cho người khác được an lạc. Những gì là mười một? Biết sắc, biết tướng, … cho đến nói đầy đủ phân biệt rõ ràng. Đó gọi là Tỳ-kheo có đủ mười một điều, tự mình an và làm cho người an.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1249 - T99 0342c12–0343b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Người chăn bò thiếu mười một điều như không biết sắc, không biết tướng, không trừ trùng, không băng vết thương thì bầy bò không tăng trưởng. Tỳ-kheo cũng vậy: có đủ mười một điều tương ứng thì tự mình an và làm cho người an.
+
+## 5. SA1250 - Kinh Na-đề-ca (1) (<span class="han">那提迦</span>)
 
 <div class="kinh"><div class="kinh-head">Ta không cầu lợi - SA 1250 ¶1-13</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛在拘薩羅人間遊行，至一奢能伽羅聚落，住一奢能伽羅林中。時，有尊者那提迦，舊住一奢能伽羅聚落。一奢能伽羅聚落沙門、婆羅門聞沙門瞿曇拘薩羅國人間遊行，至一奢能伽羅聚落，住一奢能伽羅林中。聞已，各辦一釜食，著門邊，作是念：「我先供養世尊！我先供養善逝！」各各高聲大聲，作如是唱。爾時，世尊聞園林內有多人眾高聲大聲，語尊者那提伽：「何因、何緣園林內有眾多人高聲大聲唱說之聲？」尊者那提伽白佛言：「世尊！此一奢能伽羅聚落諸剎利、婆羅門長者聞世尊住此林中，各作一釜食置園林內，各自唱言：『我先供養世尊！我先供養善逝！』以是故，於此林中多人高聲大聲唱說之聲。唯願世尊當受彼食。」佛告那提伽：「莫以利我，我不求利；莫以稱我，我不求稱。那提伽！若於如來如是便得出要、遠離、寂滅、等正覺樂者，則於彼彼所起利樂，若味若求？那提伽！唯我於此像類得出要、遠離、寂滅、等正覺樂，不求而得，不苦而得，於何彼彼所起利樂，若味若求？那提伽！汝等於如是像類色不得出要、遠離、寂滅、等正覺樂故，不得不求之樂、不苦之樂。那提迦！天亦不得如是像類出要、遠離、寂滅、等正覺樂、不求之樂、不苦之樂。唯有我得如是像類出要、遠離、寂滅、等正覺樂、不求之樂、不苦之樂。於何彼彼所起利樂，若味若求？」那提伽白佛言：「世尊！我今欲說譬。」佛告那提伽：「宜知是時。」那提迦白佛言：「世尊！譬如天雨，水流順下，隨其彼彼世尊住處，於彼彼處剎利、婆羅門長者信敬奉事，以世尊戒德清淨，正見真直。是故，我今作如是說，唯願世尊哀受彼請。」佛告那提伽：「莫以利我，我不求利。乃至云何於彼彼所起利樂，有味有求？那提迦！我見比丘食好食已，仰腹而臥，急喘長息。我見已，作是思惟：『如此長老不得出要、遠離、寂滅、等正覺樂、不求之樂、不苦之樂。』復次，那提迦！我見此有二比丘食好食已，飽腹喘息，偃闡而行。我作是念：『非彼長老能得出要、遠離、寂滅、等正覺之樂、不求之樂、不苦之樂。』「那提迦！我見眾多比丘食好食已，從園至園，從房至房，從人至人，從群聚至群聚。我見是已，而作是念：『非彼長老如是能得出要、遠離、寂滅、等正覺樂、不求之樂、不苦之樂；我得如是像類出要、遠離、寂滅、等正覺樂、不求之樂、不苦之樂。』「復次，那提迦！我於一時隨道行，見有比丘於前遠去，復有比丘於後來亦遠。我於爾時，閑靜無為，亦無有便利之勞。所以者何？依於食飲，樂著滋味，故有便利，此則為依。觀五受陰生滅，而厭離住，此則為依。於六觸入處觀察集滅，厭離而住，此則為依。於群聚之樂勤習群聚，厭於遠離，是則為依。樂修遠離，則勤於遠離，厭離群聚，是則為依。是故，那提迦！當如是學：『於五受陰觀察生滅，於六觸入處觀察集滅，樂於遠離，精勤遠離。』當如是學。」佛說此經已，尊者那提迦聞佛所說，歡喜隨喜，作禮而去。</p>
@@ -96,7 +153,7 @@ Hình ảnh rất gần đời thường: học hay làm việc mà chỉ thả 
 <span class="kinh-cite">SA 1250 - T99 0343b08–0344a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1250/vi/tue_sy-thang" target="_blank" rel="noopener">sa1250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA1251 - Kinh Na-đề-ca (2) (<span class="han">那提迦</span>)
+## 6. SA1251 - Kinh Na-đề-ca (2) (<span class="han">那提迦</span>)
 
 <div class="kinh"><div class="kinh-head">Bỏ lợi dưỡng về nơi vắng - SA 1251 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛在拘薩羅人間遊行，至那楞伽羅聚落……如上廣說，乃至彼彼所起求利。佛告那提迦：「我見聚落邊有精舍，有比丘坐禪。我見已，作如是念：『今此尊者聚落人，此或沙彌，來往聲響作亂，障其禪思，覺其正受，於不到欲到、不獲欲獲、不證欲證而作留難。』那提迦！我不喜彼比丘住聚落精舍。「那提迦！我見比丘住空閑處，仰臥吁咄。我見是已，而作是念：『令彼比丘覺寤睡眠，思空閑想。』那提迦！我亦不喜如是比丘住空閑處。「那提迦！我復見比丘住空閑處，搖身坐睡。見已，作是念：『今此比丘於睡覺寤，不定得定，定心者得解脫。』是故，那提迦！我不喜如是比丘住空閑處。「那提迦！我復見比丘住空閑處，端坐正受。我見已，作是念：『令此比丘不解脫者，疾得解脫；已解脫者，令自防護，使不退失。』那提迦！我喜如是比丘住空閑處。「那提迦！我復見比丘住空閑處，彼於後時，遠離空處集捨床臥具，還入聚落受床臥具。那提迦！我亦不喜如是比丘還入聚落。「復次，那提迦！我見比丘住聚落精舍，名聞大德能感財利、衣被、飲食、湯藥、眾具。彼於後時，集捨利養聚落床座，至於空閑，床臥安止。那提迦！我喜如是比丘集捨利養聚落床臥，住於空閑。那提迦！比丘當如是學。」佛說此經已，那提迦比丘歡喜隨喜，作禮而去。</p>
@@ -115,7 +172,7 @@ Hình ảnh rất gần đời thường: học hay làm việc mà chỉ thả 
 <span class="kinh-cite">SA 1251 - T99 0344a09–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1251/vi/tue_sy-thang" target="_blank" rel="noopener">sa1251/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA1252 - Kinh Gối Gỗ (<span class="han">枕木</span>)
+## 7. SA1252 - Kinh Gối Gỗ (<span class="han">枕木</span>)
 
 <div class="kinh"><div class="kinh-head">Không buông lung - SA 1252 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住鞞舍離國獼猴池側重閣講堂。爾時，世尊告諸比丘：「諸離車子常枕木枕，手足龜坼，疑畏莫令摩竭陀王阿闍世毘提希子得其間便。是故，常自儆策，不放逸住；以彼不放逸住故，摩竭陀王阿闍世毘提希子不能伺求得其間便。於未來世，不久，諸離車子恣樂無事，手足柔軟，繒纊為枕，四體安臥，日出不起，放逸而住；以放逸住故，摩竭陀王阿闍世毘提希子得其間便。「如是，比丘精勤方便，堅固堪能，不捨善法，肌膚損瘦，筋連骨立。精勤方便，不捨善法，乃至未得所應得者，不捨精進，常攝其心，不放逸住，以不放逸住故；魔王波旬不得其便。「當來之世，有諸比丘恣樂無事，手足柔軟，繒纊為枕，四體安臥，日出不起，放逸而住；以放逸住故，惡魔波旬伺得其便。是故，比丘！當如是學：『精勤方便，乃至不得未得，不捨方便。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

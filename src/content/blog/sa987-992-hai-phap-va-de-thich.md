@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa987", "sa988", "sa989", "sa991", "sa992", "tinh-tan", "ai-tan-giai-thoat", "phuoc-dien", "cu-si", "sakka", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 987, 988, 989, 991, 992"
-uids: ["sa987", "sa988", "sa989", "sa991", "sa992"]
+uids: ["sa987", "sa988", "sa989", "sa990", "sa991", "sa992"]
 heroImage: "/images/posts/sa987-992-hero-v1.webp"
 heroAlt: "Hai người trẻ ngồi xoay lưng vào nhau trên băng ghế công viên, mỗi người nhìn một hướng - Không biết đủ với điều thiện, Đế Thích hỏi đạo và đừng xét đoán người, Tạp A-hàm 987-992"
 faq:
@@ -74,7 +74,41 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 989 - T99 0257b16–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa989/vi/tue_sy-thang" target="_blank" rel="noopener">sa989/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA991 - Kinh Lộc Trụ (2) (<span class="han">鹿住</span>)
+## 4. SA990 - Ưu-bà-di Lộc Trụ hỏi về người chết
+
+<div class="kinh"><div class="kinh-head">Ưu-bà-di Lộc Trụ hỏi về người chết - SA 990 1-25</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿難晨朝著衣持鉢，詣舍衛城，次第乞食，至鹿住優婆夷舍。鹿住優婆夷遙見尊者阿難，疾敷床座，白言：「尊者阿難令坐。」時，鹿住優婆夷稽首禮阿難足，退住一面，白尊者阿難：「云何言世尊知法？我父富蘭那先修梵行，離欲清淨，不著香花，遠諸凡鄙；叔父梨師達多不修梵行，然其知足。二俱命終，而今世尊俱記二人同生一趣，同一受生，同於後世得斯陀含，生兜率天，一來世間，究竟苦邊。云何？阿難！修梵行、不修梵行，同生一趣、同一受生、同其後世？」阿難答言：「姊妹！汝今且停。汝不能知眾生世間根之差別，如來悉知眾生世間根之優劣。」如是說已，從坐起去。時，尊者阿難還精舍，舉衣鉢，洗足已，往詣佛所，稽首佛足，退坐一面。以鹿住優婆夷所說廣白世尊。佛告阿難：「彼鹿住優婆夷云何能知眾生世間根之優劣？阿難！如來悉知眾生世間根之優劣。阿難！或有一犯戒，彼於心解脫、慧解脫不如實知，彼所起犯戒無餘滅、無餘沒、無餘欲盡。或有一犯戒，於心解脫、慧解脫如實知，彼所起犯戒無餘滅、無餘沒、無餘欲盡。於彼籌量者言：『此亦有如是法，彼亦有是法，此則應俱同生一趣、同一受生、同一後世。』彼如是籌量者，得長夜非義饒益苦。「阿難！彼犯戒者，於心解脫、慧解脫不如實知，彼所起犯戒無餘滅、無餘沒、無餘欲盡。當知此人是退，非勝進，我說彼人為退分。阿難！有犯戒，彼於心解脫、慧解脫如實知，彼於所起犯戒無餘滅、無餘沒、無餘欲盡。當知是人勝進不退，我說彼人為勝進分。自非如來，此二有間，誰能悉知？是故，阿難！莫籌量人人而取，人善籌量人人而病。人籌量人人，自招其患。唯有如來能知人耳，如二犯戒，二持戒亦如是。彼於心解脫、慧解脫不如實知，彼所起持戒無餘滅。若掉動者，彼於心解脫、慧解脫不如實知，彼所起掉無餘滅。彼若瞋恨者，彼於心解脫、慧解脫不如實知，彼所起瞋恨無餘滅。若苦貪者，彼於心解脫、慧解脫如實知，彼所起苦貪無餘滅……」穢污清淨如上說，乃至「如來能知人人。「阿難！鹿住優婆夷愚癡少智，而於如來一向說法心生狐疑。云何？阿難！如來所說，豈有二耶？」阿難白佛：「不也，世尊！」佛告阿難：「善哉！善哉！如來說法若有二者，無有是處。阿難！若富蘭那持戒，梨師達多亦同持戒者，所生之趣，富蘭那所不能知。梨師達多為生何趣？云何受生？云何後世？若梨師達多所成就智，富蘭那亦成就此智者，梨師達多亦不能知彼富蘭那當生何趣？云何受生？後世云何？阿難！彼富蘭那持戒勝，梨師達多智慧勝；彼俱命終，我說二人同生一趣，同一受生，後世亦同是斯陀含，生兜率天，一來生此究竟苦邊。彼二有間，自非如來，誰能得知？是故，阿難！莫量人人，量人人者，自生損減。唯有如來能知人耳。」佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Trúc, khu Ca-lan-đà tại thành Vương xá. Bấy giờ, sáng sớm, Tôn giả A-nan đắp y, ôm bát, đi đến thành Xá-vệ, lần lượt khất thực, đến nhà Ưu-bà-di Lộc Trụ. Ưu-bà-di Lộc Trụ từ xa trông thấy Tôn giả A-nan vội vàng sửa soạn chỗ ngồi và mời Tôn giả A-nan an tọa. Sau đó, Ưu-bà-di Lộc Trụ cúi đầu lễ dưới chân Tôn giả A-nan, rồi đứng lui qua một bên, bạch Tôn giả A-nan:</p>
+<p class="viet">“Thưa Tôn giả, pháp của Thế Tôn cần được hiểu như thế nào? Cha của con là Phú-lan-na trước kia tu phạm hạnh, lìa dục, thanh tịnh, không đeo hương hoa, xa lìa những thứ phàm tục thô bỉ. Còn chú là Lê-sư-đạt-đa không tu phạm hạnh nhưng ông biết đủ. Cả hai người đều qua đời, mà Thế Tôn đều ký thuyết hai người sanh một nơi, cùng thọ sanh như nhau, đời sau đồng đắc Tư-đà-hàm, sanh về cõi trời Đâu-suất, một lần trở lại thế gian, cứu cánh biên tế của khổ.</p>
+<p class="viet">“Tại sao, thưa A-nan, người tu phạm hạnh và người không tu phạm hạnh lại cùng sanh một nơi, cùng thọ sanh như nhau và đời sau của họ cũng giống nhau?”</p>
+<p class="viet">A-nan đáp:</p>
+<p class="viet">“Này cô, hãy thôi đi! Cô không thể biết được căn tánh sai biệt của chúng sanh thế gian. Như Lai tất biết rõ căn tính ưu, liệt của chúng sanh thế gian.”</p>
+<p class="viet">Nói như vậy xong, từ chỗ ngồi đứng dậy ra đi.</p>
+<p class="viet">Tôn giả A-nan trở về tinh xá, cất y bát, rửa chân, rồi đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên, đem những gì Ưu-bà-di Lộc Trụ nói bạch hết lên Thế Tôn.</p>
+<p class="viet">Thế Tôn bảo Tôn giả A-nan:</p>
+<p class="viet">“Ưu-bà-di Lộc Trụ làm sao có thể biết được căn tính ưu, liệt của chúng sanh thế gian. A-nan, Như Lai tất biết rõ căn tánh ưu, liệt của chúng sanh thế gian. Này A-nan, hoặc có một người phạm giới. Người ấy không biết như thật đối với tâm giải thoát, tuệ giải thoát. Nhưng sự phạm giới mà người ấy khởi lên đã diệt không còn, đã chìm mất không còn, dục hết không còn. Lại có một người phạm giới, do biết như thật tâm giải thoát, tuệ giải thoát, sự phạm giới mà người ấy khởi lên đã diệt không còn, đã chìm mất không còn, dục hết không còn. Đối với những người này, so sánh mà nói rằng: ‘Người này cũng có pháp như vậy, người kia cũng có pháp như vậy, ở đây cả hai phải cùng sanh một chỗ, đồng thọ sanh như nhau và đời sau cũng như nhau.’ Người nào so sánh như vậy, sẽ khổ lâu dài, không nghĩa, không lợi ích.</p>
+<p class="viet">“Này A-nan, người phạm giới kia, đối với tâm giải thoát, tuệ giải thoát mà không biết như thật, nhưng sự phạm giới mà người ấy khởi lên đã diệt không còn, đã chìm mất không còn, dục hết không còn. Nên biết người này thoái đọa, không phải thăng tiến. Ta nói người này thuộc hạng thoái đọa.</p>
+<p class="viet">“A-nan, có kẻ phạm giới, do biết như thật tâm giải thoát, tuệ giải thoát, nên sự phạm giới mà người ấy khởi lên đã diệt không còn, đã chìm mất không còn, dục hết không còn; nên biết người này thăng tiến chứ không thoái đọa. Ta nói người này thuộc hạng thăng tiến. Nếu chẳng phải Như Lai thì ai có thể biết rõ sự gián cách giữa hai hạng người này?</p>
+<p class="viet">“Cho nên, này A-nan, chớ nên so sánh người này với người kia mà thiên chấp người. Chớ so sánh người này với người kia gây bệnh người. Chớ so sánh người này với người kia thì tự chiêu lấy tai hại. Chỉ có Như Lai mới biết rõ người này với người kia mà thôi.</p>
+<p class="viet">“Như hai hạng người phạm giới, hai hạng người trì giới cũng vậy. Người kia không biết như thật tâm giải thoát, tuệ giải thoát, nhưng sự trì giới mà người ấy khởi lên thì đã diệt, không còn.</p>
+<p class="viet">“Hoặc người trạo cử tháo động, không biết như thật đối với tâm giải thoát, tuệ giải thoát, nhưng sự trạo cử của người ấy đã diệt không còn.</p>
+<p class="viet">“Hoặc người kia sân hận, không biết như thật đối với tâm giải thoát, tuệ giải thoát, nhưng tâm sân hận của họ đã diệt không còn.</p>
+<p class="viet">“Hoặc người khổ tham, không biết như thật đối với tâm giải thoát, tuệ giải thoát, nhưng sự khổ tham của họ đã diệt không còn.”</p>
+<p class="viet">Ô uế và thanh tịnh, cũng được nói như trên… cho đến “Chỉ có Như Lai mới biết rõ người này với người kia mà thôi.”</p>
+<p class="viet">“Này A-nan, Ưu-bà-di Lộc Trụ ngu si, trí kém, nên đối với việc thuyết pháp nhất hướng của Như Lai tâm sanh hồ nghi. Thế nào, A-nan, những gì Như Lai dạy có phải là hai hướng không?”</p>
+<p class="viet">A-nan bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, không!”</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">“Lành thay! Lành thay! Như Lai nói pháp nếu là hai thì điều này không thể có. Này A-nan, nếu Phú-lan-na trì giới, Lê-sư-đạt-đa cũng là người trì giới, mà chỗ thọ sanh, là điều Phú-lan-na không thể biết được, rằng Lê-sư-đạt-đa sanh nơi nào, thọ sanh thế nào, đời sau thế nào? Nếu Lê-sư-đạt-đa thành tựu trí tuệ và Phú-lan-na cũng thành tựu trí tuệ này, thì Lê-sư-đạt-đa cũng không thể biết Phú-lan-na sẽ sanh nơi nào, thọ sanh thế nào, đời sau thế nào? A-nan, Phú-lan-na trì giới hơn, còn Lê-sư-đạt-đa trí tuệ hơn, nếu cả hai mạng chung, thì Ta nói hai người cùng sanh một nơi, cùng thọ sanh như nhau, đời sau cùng đắc Tư-đà-hàm, sanh lên cõi trời Đâu-suất, chỉ một lần sanh trở lại nơi này cứu cánh biên tế của khổ.</p>
+<p class="viet">“Giữa hai người này nếu chẳng phải Như Lai, thì ai có thể biết được? Cho nên A-nan, chớ nên so sánh người này với người kia. Nếu so sánh người này với người kia thì tự sanh tổn giảm. Chỉ có Như Lai mới có thể biết rõ người.”</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 990 - T99 0257b27–0258a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ưu-bà-di Lộc Trụ thắc mắc vì sao người sống phạm hạnh và người không phạm hạnh lại được nói là cùng sanh một chỗ. Đức Phật dạy chớ đem người này so sánh với người kia, vì so sánh thì tự sanh tổn giảm; chỉ có Như Lai mới biết rõ người.
+
+## 5. SA991 - Kinh Lộc Trụ (2) (<span class="han">鹿住</span>)
 
 <div class="kinh"><div class="kinh-head">Đừng xét đoán người - SA 991 ¶1-15</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住釋氏彌城留利邑夏安居，有餘比丘於舍衛國祇樹給孤獨園夏安居。時，彼比丘於晨朝著衣持鉢，入舍衛城乞食，次第至鹿住優婆夷舍，鹿住優婆夷遙見比丘來，疾敷床座，請比丘令坐，如上阿難修多羅說。時，彼比丘語鹿住優婆夷：「姊妹且停！汝那得知眾生根之優劣。姊妹！唯有如來能知眾生根之優劣。」如是說已，從坐起去。時，彼比丘三月夏安居訖，作衣竟，持衣鉢，往詣彌城留利釋氏邑。到已，舉衣鉢，洗足已，往詣佛所，稽首佛足，退坐一面。以共鹿住優婆夷所論說事向佛廣說。佛告比丘：「鹿住優婆夷云何能知世間眾生諸根優劣？唯有如來能知世間眾生諸根優劣耳。不離瞋恨、憍慢，時起貪法，不聽受法，不學多聞，於法不調伏見，不能時時起解脫心法。比丘！若復有一不離瞋慢，時起貪法，然彼聞法，修學多聞，於善調伏見，時時能起解脫心法。若思量彼，此有是法，彼有是法，此則同一趣、同一受生、同一後世；如是思量者，長得非義不饒益苦。比丘！若復彼人不離瞋慢，時時起貪法，亦不聽法，不習多聞，不調伏見，亦不時時得解脫心法，我說此人卑鄙下賤。比丘！若復彼人不離瞋慢，時時起貪法，然彼聞法，樂多聞，調伏諸見，時時能得解脫心法，我說是人第一勝妙。彼二有間，自非如來，誰能別知？是故，比丘！莫量人人，乃至如來能知優劣。「比丘！復次，有一不離瞋慢，時時起口惡行……」餘如上說。「比丘！復次，有一賢善，安樂同止，欣樂明智，修梵行者樂與同止，而彼不樂聞法，乃至不時時得心法解脫，當知彼人住賢善地，不能轉進。賢善地者，謂人、天趣。復次，有一其性賢善，同止安樂，欣樂梵行，以為伴侶，樂聞正法，學習多聞，善調伏見，時時能得解脫心法，當知彼人於賢善地能轉勝進，當知此人於正法流有所堪能。此二有間，自非如來，誰能別知？是故，比丘！莫量人人，量人人者，自招其患。唯有如來能知人耳。比丘！鹿住優婆夷愚癡少智……」如上修多羅廣說。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -101,7 +135,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Kinh này chỉ ghi lược "nói giống như kinh A-nan ở trước" (SA990, không thuộc nhóm này). Điểm chính: Phật không trả lời bằng phán xét, mà nhắc rằng con người có nhiều mặt mình không thấy hết. Chỉ nhìn một phần mà kết luận cả một người là dễ sai.
 
-## 5. SA992 - Kinh Phước Điền (<span class="han">延清</span>)
+## 6. SA992 - Kinh Phước Điền (<span class="han">延清</span>)
 
 <div class="kinh"><div class="kinh-head">Hai loại ruộng phước - SA 992 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，給孤獨長者來詣佛所，稽首佛足，退坐一面，白佛言：「世尊！世間有幾種福田？」佛告長者：「世間有二種福田。何等為二？學及無學。」即說偈言：「世有學無學，  大會常延請，<br> 正直心真實，  身口亦復然，<br> 是即良福田，  施者獲大果。」佛說此經已，給孤獨長者聞佛所說，歡喜奉行。</p>
