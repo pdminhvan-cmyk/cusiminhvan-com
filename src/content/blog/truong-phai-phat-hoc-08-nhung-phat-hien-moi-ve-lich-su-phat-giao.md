@@ -1,7 +1,7 @@
 ---
 title: "Những phát hiện mới về lịch sử Phật giáo: đóng góp của từng trường phái"
 description: "Từ ấn bản Pāli của trường phái Anh-Đức, nguồn Hán-Phạn của trường phái Pháp-Bỉ, kho thủ bản Trung Á của trường phái Leningrad, đến bia ký, thủ bản Gandhāra và cuộc tranh luận niên đại: mỗi truyền thống nghiên cứu đã làm thay đổi hiểu biết của chúng ta về lịch sử Phật giáo theo cách riêng."
-pubDate: 2026-12-24T08:00:00-06:00
+pubDate: 2026-12-16T08:08:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","Pali Text Society","Sylvain Lévi","Étienne Lamotte","S. F. Oldenburg","thủ bản Gandhāra","niên đại đức Phật"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Trường phái nào đóng góp nhiều nhất cho hiểu biết về lịch sử Phật giáo?", a: "Không có câu trả lời công bằng cho câu hỏi này. Trường phái Anh-Đức cung cấp văn bản Pāli chuẩn; trường phái Pháp-Bỉ mở rộng sang nguồn Hán, Tạng và Sanskrit; trường phái Leningrad xây dựng kho thủ bản Trung Á và nghiên cứu triết học kinh viện. Những phát hiện lớn nhất từ cuối thế kỷ XX, như thủ bản Gandhāra hay tranh luận niên đại đức Phật, lại là thành quả của các nhóm quốc tế, vượt ra ngoài ranh giới các 'trường phái' cũ." }
   - { q: "Sơ đồ ba trường phái còn hữu ích không?", a: "Hữu ích như một tấm bản đồ về phương pháp và nguồn tư liệu trước khoảng năm 1935, như Edward Conze đã mô tả. Nhưng sau Thế chiến II, các phương pháp hội tụ lại, và nghiên cứu hiện đại phần lớn kết hợp mọi nguồn: văn bản nhiều ngôn ngữ, bia ký, khảo cổ, thủ bản." }
   - { q: "Những phát hiện nào được coi là thay đổi lớn nhất trong ba mươi năm qua?", a: "Thường được nêu là các thủ bản Phật giáo Gāndhārī (từ năm 1994), những bản kinh Phật cổ nhất đã biết; cuộc xét lại niên đại đức Phật sau hội nghị Göttingen 1988; và các cuộc khai quật mới ở Lumbini cùng các tranh luận về chúng. Mỗi phát hiện đều kèm theo những điểm còn đang tranh cãi." }
-draft: true
+draft: false
 ---
 
 Các bài trước trong loạt này kể về ba trường phái Phật học phương Tây theo cách Edward Conze phân loại năm 1959: Anh-Đức chuyên Pāli, Pháp-Bỉ dùng mọi nguồn, Leningrad đào sâu triết học kinh viện [1]. Bài này đặt một câu hỏi thực dụng hơn: mỗi trường phái đã thực sự *tìm ra* điều gì về lịch sử Phật giáo? Và những phát hiện lớn của mấy thập niên gần đây đến từ đâu?

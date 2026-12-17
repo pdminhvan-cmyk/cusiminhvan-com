@@ -1,7 +1,7 @@
 ---
 title: "Giới thiệu các trường phái nghiên cứu Phật học và những hướng nghiên cứu mới"
 description: "Một cái nhìn tổng quan: ba trường phái Phật học phương Tây cổ điển (Anh-Đức, Pháp-Bỉ, Nga/Leningrad), sự hội tụ sau Thế chiến II, và những hướng nghiên cứu mới từ Nhật Bản, Bắc Mỹ, vấn đề niên đại Đức Phật đến các phê phán của Almond, Lopez, Schopen."
-pubDate: 2026-12-17T08:00:00-06:00
+pubDate: 2026-12-16T08:01:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","trường phái Anh-Đức","trường phái Pháp-Bỉ","trường phái Leningrad","Nakamura Hajime","Đại Chánh tạng","niên đại Đức Phật","Gregory Schopen"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Ba trường phái Phật học phương Tây cổ điển là gì?", a: "Theo cách chia quen thuộc (Edward Conze, 1959): trường phái Anh-Đức dựa chủ yếu vào tạng Pāli; trường phái Pháp-Bỉ dùng mọi nguồn Sanskrit, Hán, Tạng, Pāli, minh văn; trường phái Nga hay Leningrad tập trung vào triết học kinh viện và luận lý học, dựa vào truyền thống sống Tạng-Mông. Conze cho rằng cách chia này đúng cho giai đoạn đến khoảng năm 1935." }
   - { q: "Có phải đã có một cuộc tranh luận giữa Lamotte và Bechert về niên đại Đức Phật?", a: "Nên hiểu là hai lập trường hơn là một cuộc tranh luận tay đôi. Lamotte, trong Histoire du bouddhisme indien (1958), thường được xem là theo niên đại 'dài'. Bechert khởi xướng việc xét lại, tổ chức hội thảo Göttingen tháng 4/1988 và chủ biên bộ kỷ yếu The Dating of the Historical Buddha (1991–1997), trong đó in lại phần bàn về niên đại Đức Phật của Lamotte như một phụ lục." }
   - { q: "Người học Phật Việt Nam nên đọc học thuật phương Tây thế nào?", a: "Nên đọc có phê phán: xem học giả dùng nguồn nào, thuộc truyền thống phương pháp nào, và giả định gì về 'Phật giáo đích thực'. Các phê phán của Almond, Lopez, Schopen là lời nhắc rằng chính ngành học này cũng có lịch sử và thiên kiến của nó." }
-draft: true
+draft: false
 ---
 
 Người Việt đọc Phật học hôm nay rất hay gặp tên những học giả phương Tây: Rhys Davids, Oldenberg, Lamotte, Stcherbatsky, Conze. Họ được trích trong luận văn, trong lời giới thiệu các bản dịch kinh, trong sách nhập môn. Nhưng ít khi ta hỏi: những người ấy thuộc truyền thống học thuật nào, họ đọc kinh điển bằng con mắt gì, và vì sao kết luận của họ đôi khi trái ngược nhau?

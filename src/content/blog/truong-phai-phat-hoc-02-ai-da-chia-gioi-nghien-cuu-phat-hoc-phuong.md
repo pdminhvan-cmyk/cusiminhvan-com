@@ -1,7 +1,7 @@
 ---
 title: "Ai đã chia giới nghiên cứu Phật học phương Tây thành ba trường phái?"
 description: "Sơ đồ Anh-Đức, Pháp-Bỉ, Leningrad quen thuộc trong sách Phật học thực ra do ai đặt ra? Truy nguyên câu mở đầu của Edward Conze năm 1959, chú thích dẫn về Constantin Regamey, và vài ngộ nhận cần đính chính."
-pubDate: 2026-12-18T08:00:00-06:00
+pubDate: 2026-12-16T08:02:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","Edward Conze","Constantin Regamey","trường phái Pháp-Bỉ","trường phái Anh-Đức","trường phái Leningrad","EFEO"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Ai là người đầu tiên chia Phật học phương Tây thành ba trường phái?", a: "Văn bản thường được dẫn là bài 'Recent Progress in Buddhist Studies' của Edward Conze (1959). Nhưng chính Conze ghi trong chú thích rằng phần mô tả và thuật ngữ của ông theo Constantin Regamey (các công trình 1950 và 1951). Regamey nêu đủ ba hay chỉ hai trường phái thì vẫn cần đọc trực tiếp sách của ông mới khẳng định được." }
   - { q: "J. W. de Jong có dùng sơ đồ ba trường phái không?", a: "Không. Cuốn A Brief History of Buddhist Studies in Europe and America của de Jong chia lịch sử ngành theo giai đoạn (đến 1877, 1877–1942, sau 1942) và theo từng học giả, văn bản. Các cụm 'Anglo-German', 'Franco-Belgian', 'Leningrad school' không xuất hiện trong bản 1976." }
   - { q: "Sơ đồ ba trường phái có còn dùng được không?", a: "Dùng được như một tấm bản đồ thô về phương pháp và nguồn tư liệu trước khoảng năm 1935. Nhưng nên nhớ nó là một lát cắt nhìn lại từ thập niên 1950, mang quan điểm riêng của Conze, và bỏ sót nhiều học giả không thuộc ba nhóm ấy." }
-draft: true
+draft: false
 ---
 
 Ai từng đọc sách nhập môn về lịch sử Phật học phương Tây hẳn đã gặp một bảng chia quen thuộc: trường phái Anh-Đức chuyên về tạng Pāli, trường phái Pháp-Bỉ dùng mọi nguồn Sanskrit, Hán, Tạng, và trường phái Leningrad đào sâu triết học kinh viện. Gọn gàng. Dễ nhớ. Và vì dễ nhớ, nó được chép đi chép lại đến mức ít ai hỏi: sơ đồ này từ đâu ra, ai vẽ, vẽ vào lúc nào, và vẽ để làm gì?

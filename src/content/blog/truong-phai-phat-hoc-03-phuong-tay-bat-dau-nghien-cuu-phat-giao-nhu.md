@@ -1,7 +1,7 @@
 ---
 title: "Phương Tây bắt đầu nghiên cứu Phật giáo như thế nào? (1820–1877)"
 description: "Trước khi có các trường phái, phải có sách để đọc. Từ cuốn ngữ pháp Pāli của Burnouf và Lassen năm 1826, những thủ bản Sanskrit Hodgson gửi từ Kathmandu, đến cuốn Introduction năm 1844 và cuốn từ điển Pāli của Childers năm 1875: Phật học phương Tây đã ra đời trong thư viện như thế nào."
-pubDate: 2026-12-19T08:00:00-06:00
+pubDate: 2026-12-16T08:03:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","Eugène Burnouf","Brian Houghton Hodgson","Christian Lassen","thủ bản Sanskrit","Pāli học","Robert Childers"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Ai được xem là người đặt nền cho ngành Phật học ở phương Tây?", a: "Thường là Eugène Burnouf (1801–1852), giáo sư Sanskrit ở Collège de France. Ông cùng Christian Lassen viết cuốn ngữ pháp Pāli đầu tiên in ở châu Âu (1826), rồi dựa vào các thủ bản Sanskrit do Brian Houghton Hodgson gửi từ Nepal để viết cuốn Introduction à l'histoire du Buddhisme indien (1844). Karttunen gọi cuốn này là bản trình bày hữu dụng đầu tiên về Phật giáo." }
   - { q: "Brian Houghton Hodgson đã đóng góp gì?", a: "Hodgson là viên chức người Anh làm việc nhiều năm ở Kathmandu. Ông sưu tầm thủ bản Phật giáo Sanskrit ở Nepal và chia cho các thư viện ở Calcutta, London và Paris, gửi thành nhiều đợt từ 1825 đến 1837. Lô thủ bản Hội Á châu Paris (Société Asiatique) nhận năm 1837 là nguồn chính để Burnouf nghiên cứu." }
   - { q: "Vì sao các nhà sử học thường lấy năm 1877 làm mốc?", a: "Vì đến lúc đó người học Pāli ở châu Âu đã có ngữ pháp (Minaev, 1872), từ điển (Childers, 1875) và các bộ sưu tập thủ bản tốt. De Jong viết rằng từ 1877 trở đi văn bản Pāli bắt đầu được ấn hành và dịch với số lượng lớn; cũng năm đó Fausbøll in tập đầu bộ Jātaka." }
-draft: true
+draft: false
 ---
 
 Kỳ trước, chúng ta đã đi tìm người vẽ tấm bản đồ "ba trường phái". Kỳ này lùi xa hơn, về giai đoạn trước khi có trường phái nào. Muốn chia phe về cách đọc kinh thì trước hết phải có kinh để đọc, có ngữ pháp để hiểu câu chữ, có từ điển để tra. Giữa thế kỷ 19, châu Âu thiếu cả ba thứ đó.

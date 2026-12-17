@@ -1,7 +1,7 @@
 ---
 title: "Trường phái Anh – Đức: nghiên cứu Phật giáo qua kinh tạng Pāli"
 description: "Rhys Davids và Hội Văn bản Pāli (1881), Oldenberg và cuốn Buddha cùng năm, Fausbøll, Childers, Geiger, Max Müller: những người đặt cược vào tạng Pāli, ấn hành gần trọn bộ Nikāya, và vẽ nên hình ảnh một Đức Phật duy lý, đạo đức. Đóng góp lớn và những giới hạn của họ."
-pubDate: 2026-12-20T08:00:00-06:00
+pubDate: 2026-12-16T08:04:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","trường phái Anh-Đức","T. W. Rhys Davids","Pali Text Society","Hermann Oldenberg","kinh tạng Pāli","Max Müller"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Trường phái Anh-Đức chủ trương gì?", a: "Theo mô tả của Edward Conze (1959), trường phái này đặt nền hoàn toàn trên tạng Pāli và cho rằng tạng Pāli giữ lời dạy của Đức Phật trung thực hơn mọi bộ kinh khác. Hai bậc thầy tiêu biểu là T. W. Rhys Davids và Hermann Oldenberg. Theo Conze, trường phái này giữ vai trò chủ đạo đến khoảng năm 1914." }
   - { q: "Hội Văn bản Pāli (Pali Text Society) ra đời khi nào và đã làm được gì?", a: "Hội do T. W. Rhys Davids lập ở London năm 1881; tạp chí của Hội ra số đầu năm 1882. Theo de Jong, gần như mọi văn bản Pāli in ở châu Âu từ đó về sau đều do Hội ấn hành, và đến năm 1930 cả năm bộ Nikāya đã được in xong." }
   - { q: "Vì sao trường phái Anh-Đức bị phê phán?", a: "Conze cho rằng uy tín của tạng Pāli ở châu Âu một phần là vì nó hợp với tâm thế duy lý, nặng đạo đức của chính người châu Âu, và rằng tạng Pāli không cổ hơn tạng của các bộ phái khác. Về sau, Gregory Schopen (1991) phê phán thói quen ưu tiên văn bản kinh điển hơn bằng chứng khảo cổ, minh văn. Dù vậy, các ấn bản Pāli do trường phái này để lại vẫn là công cụ nền tảng của ngành." }
-draft: true
+draft: false
 ---
 
 Kỳ trước kết thúc ở năm 1877, khi người châu Âu đã có trong tay ngữ pháp, từ điển và các kho thủ bản Pāli. Kỳ này kể về những người tận dụng các thứ ấy nhiều nhất. Đó là nhóm mà Edward Conze, khi viết năm 1959, gọi là "trường phái Anh–Đức cũ":

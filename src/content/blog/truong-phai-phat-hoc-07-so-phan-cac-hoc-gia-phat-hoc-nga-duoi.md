@@ -1,7 +1,7 @@
 ---
 title: "Số phận các học giả Phật học Nga dưới thời Stalin"
 description: "Vostrikov bị xử bắn năm 1937, Obermiller mất vì bệnh năm 1935, Stcherbatsky qua đời khi sơ tán ở Kazakhstan năm 1942. Kể lại số phận trường phái Phật học Nga theo tư liệu đã kiểm chứng, và đính chính vài nhầm lẫn của Conze và Berzin."
-pubDate: 2026-12-23T08:00:00-06:00
+pubDate: 2026-12-16T08:07:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","trường phái Leningrad","Vostrikov","Stcherbatsky","Obermiller","Đại thanh trừng","Viện Văn hóa Phật giáo"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Obermiller có bị thanh trừng không?", a: "Không. Eugène Obermiller mất ngày 3/6/1935 tại Leningrad vì bệnh, hai năm trước đợt bắt bớ 1937. Câu của Conze gộp cái chết của Obermiller và Stcherbatsky vào 'thập niên 1940' là nhầm về thời gian, và dễ khiến người đọc tưởng cả hai là nạn nhân thanh trừng." }
   - { q: "Stcherbatsky có bị bắt không?", a: "Theo các nguồn chúng tôi đối chiếu, không. Ông mất vị trí trong thập niên 1930 nhưng không bị bắt. Ông qua đời ngày 18/3/1942 tại Borovoe (Kazakhstan), nơi các viện sĩ được sơ tán trong chiến tranh." }
   - { q: "Có đúng là gần như toàn bộ nhân viên Viện Đông phương học bị bắt và xử bắn?", a: "Câu này của Alexander Berzin là cường điệu. Các trường hợp đã kiểm chứng như Vostrikov và Tubyansky là có thật và rất nặng nề, nhưng không có cơ sở để nói 'gần như toàn bộ' nhân viên viện bị xử bắn. Nên nói rằng trường phái bị đàn áp tàn khốc, và nêu đích danh từng trường hợp có tư liệu." }
-draft: true
+draft: false
 ---
 
 Trong bài viết năm 1959, Edward Conze tóm tắt kết cục của trường phái Leningrad bằng một mệnh đề ngắn: nó "đã tàn lụi vì những điều kiện xã hội bất lợi" (*has perished through unfavourable social conditions*) [1]. Đọc kỹ thì câu ấy vừa đúng vừa né. Đúng, vì trường phái này quả thật không chết vì cạn ý tưởng. Né, vì "điều kiện xã hội bất lợi" ở đây có nghĩa là bắt bớ, xử bắn và giải tán thể chế.

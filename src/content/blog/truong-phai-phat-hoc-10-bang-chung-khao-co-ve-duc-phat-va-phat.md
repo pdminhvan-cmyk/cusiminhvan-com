@@ -1,7 +1,7 @@
 ---
 title: "Bằng chứng khảo cổ về đức Phật và Phật giáo sơ kỳ: Lumbini, Piprahwa và bia ký A-dục"
 description: "Từ lúc James Prinsep giải mã chữ Brāhmī năm 1837, đến trụ đá Rummindei năm 1896, bình xá-lợi Piprahwa năm 1898 và cuộc khai quật Lumbini năm 2013: khảo cổ học nói được gì, và không nói được gì, về đức Phật lịch sử."
-pubDate: 2026-12-26T08:00:00-06:00
+pubDate: 2026-12-16T08:10:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["khảo cổ Phật giáo","Lumbini","Piprahwa","bia ký A-dục","James Prinsep","chữ Brāhmī","Robin Coningham"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Có bằng chứng khảo cổ nào nhắc trực tiếp đến đức Phật không?", a: "Có hai văn khắc thường được dẫn. Trụ đá Lumbini (Rummindei) của vua A-dục ghi rằng 'đức Phật, bậc hiền giả dòng Thích-ca, đã sinh ra ở đây'. Bình xá-lợi Piprahwa có dòng chữ Brāhmī nói về xá-lợi của 'đức Phật, đấng Thế Tôn' gắn với dòng họ Thích-ca. Cả hai đều muộn hơn đời đức Phật ít nhất vài thế kỷ (nếu theo niên đại ngắn thì khoảng một thế kỷ rưỡi), nên chứng minh ký ức tôn giáo đã định hình, chứ không phải 'chứng nhận' trực tiếp từ thời Ngài." }
   - { q: "Bình xá-lợi Piprahwa có phải đồ giả không?", a: "Nghi vấn xuất hiện vì Alois Führer, người làm việc gần đó vào cùng thời, về sau bị phát hiện làm giả tài liệu. Nhưng phần lớn giới văn khắc học hiện nay, tiêu biểu là Harry Falk (2017), coi văn khắc Piprahwa là thật. Cách đọc câu chữ (xá-lợi của chính đức Phật hay của người thân dòng Thích-ca) thì vẫn còn bàn." }
   - { q: "Khai quật Lumbini năm 2013 có chứng minh đức Phật sống vào thế kỷ VI TCN?", a: "Nhóm Robin Coningham cho rằng có một kiến trúc gỗ dưới đền Maya Devi, niên đại thế kỷ VI TCN, và coi đó là điện thờ Phật giáo sớm nhất. Richard Gombrich và nhiều người khác phản bác: không có dấu vết nào cho thấy lớp ấy mang tính Phật giáo. Đây là điểm còn tranh cãi, chưa phải kết luận." }
-draft: true
+draft: false
 ---
 
 Đức Phật không để lại bút tích. Không có tượng chân dung nào cùng thời, cũng không có văn bản nào được viết khi Ngài còn tại thế. Tất cả những gì ta có về Ngài đều đến qua kinh điển truyền khẩu, được chép thành văn sau đó nhiều thế kỷ. Vậy khảo cổ học, thứ chỉ làm việc với đất, đá và đồ vật, có thể nói gì?

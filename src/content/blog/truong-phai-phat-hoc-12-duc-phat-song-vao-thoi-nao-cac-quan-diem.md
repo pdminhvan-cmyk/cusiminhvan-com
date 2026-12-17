@@ -1,7 +1,7 @@
 ---
 title: "Đức Phật sống vào thời nào? Các quan điểm về niên đại đức Phật"
 description: "Phật lịch nói đức Phật nhập Niết-bàn năm 544/543 TCN, sách giáo khoa phương Tây từng ghi 563-483 TCN, còn hội nghị Göttingen năm 1988 kéo mốc ấy xuống quanh năm 400 TCN. Bài viết giải thích các hệ niên đại dài, dài hiệu chỉnh, ngắn, và nơi học giới đang đứng hiện nay."
-pubDate: 2026-12-28T08:00:00-06:00
+pubDate: 2026-12-16T08:12:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["niên đại đức Phật","Heinz Bechert","Étienne Lamotte","niên đại ngắn","niên đại dài","vua A-dục","L. S. Cousins"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Vì sao Phật lịch khác với niên đại trong sách của học giả phương Tây?", a: "Phật lịch của các nước Phật giáo Nam truyền dựa trên truyền thống Tích Lan, đặt năm nhập Niết-bàn vào 544/543 TCN. Từ thế kỷ XIX, học giả phương Tây nhận ra truyền thống này đặt vua A-dục sớm hơn khoảng sáu mươi năm so với niên đại tính từ các vua Hy Lạp nêu trong bia ký, nên họ 'hiệu chỉnh' xuống khoảng 486 hoặc 483 TCN. Phật lịch vẫn là lịch tôn giáo có giá trị riêng; hai hệ thống phục vụ hai mục đích khác nhau." }
   - { q: "Hiện nay đa số học giả cho rằng đức Phật nhập Niết-bàn năm nào?", a: "Sau hội nghị Göttingen năm 1988 do Heinz Bechert tổ chức, nhiều học giả nghiêng về khoảng quanh năm 400 TCN, xê dịch vài chục năm. Bechert đề xuất khoảng 400-350 TCN; L. S. Cousins viết 'khoảng 400 TCN' và cố ý dùng số tròn để cho thấy biên độ rộng. Tuy vậy, không có đồng thuận tuyệt đối và niên đại dài hiệu chỉnh vẫn có người bảo vệ." }
   - { q: "Khảo cổ học có giải quyết được câu hỏi này không?", a: "Chưa. Cuộc khai quật Lumbini năm 2013 của nhóm Robin Coningham được giới thiệu là ủng hộ niên đại thế kỷ VI TCN, nhưng nhiều học giả, như Richard Gombrich, cho rằng lớp đất ấy không chứng minh được điều gì về đức Phật. Niên đại đức Phật vẫn chủ yếu được tính qua văn bản và niên đại vua A-dục." }
-draft: true
+draft: false
 ---
 
 Năm 2026 Dương lịch, ở Thái Lan là Phật lịch 2569. Con số ấy dựa trên một mốc: đức Phật nhập Niết-bàn năm 544 hoặc 543 TCN, tùy cách tính năm đầu. Nhưng mở một cuốn sách lịch sử Ấn Độ xuất bản ở Anh vào giữa thế kỷ XX, ta lại thấy 563-483 TCN. Và nếu đọc các công trình Phật học từ thập niên 1990 trở đi, con số hay gặp nhất là "khoảng 400 TCN".

@@ -1,7 +1,7 @@
 ---
 title: "Thủ bản Gandhāra: những kinh Phật cổ nhất từng được tìm thấy"
 description: "Năm 1994, Thư viện Anh nhận một lô cuộn vỏ cây bạch dương viết chữ Kharoṣṭhī. Ba thập niên sau, các bộ sưu tập British Library, Senior, Bajaur, Schøyen và Split đã thay đổi cách giới học thuật hình dung về kinh điển Phật giáo sơ kỳ và nguồn gốc Đại thừa."
-pubDate: 2026-12-27T08:00:00-06:00
+pubDate: 2026-12-16T08:11:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["thủ bản Gandhāra","Gāndhārī","Kharoṣṭhī","Richard Salomon","Early Buddhist Manuscripts Project","Bajaur","Bát-nhã","nguồn gốc Đại thừa"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Thủ bản Gandhāra cổ đến mức nào?", a: "Các cuộn của Thư viện Anh được Richard Salomon xếp vào khoảng nửa đầu thế kỷ I sau Công nguyên dựa trên chữ viết và văn khắc đi kèm. Bộ Senior được các nhà nghiên cứu Đại học Sydney định niên đại vào khoảng năm 140 CN nhờ văn khắc trên bình chứa và kết quả carbon phóng xạ. Một bản Bát-nhã trong bộ Split cho kết quả carbon phóng xạ quanh năm 74 CN. Đó là những bản viết tay kinh Phật cổ nhất đã biết." }
   - { q: "Thủ bản Gandhāra có chứng minh Đại thừa ra đời ở Gandhāra không?", a: "Không. Chúng chứng minh rằng kinh Đại thừa đã được chép ở Gandhāra từ khoảng thế kỷ I-II CN, sớm hơn mọi bản viết tay khác đã biết. Nhưng nơi chép không nhất thiết là nơi kinh được soạn ra. Vấn đề nguồn gốc Đại thừa vẫn còn mở." }
   - { q: "Vì sao phần lớn thủ bản này không rõ xuất xứ?", a: "Hầu hết đến tay giới học thuật qua thị trường cổ vật, nên mất bối cảnh khảo cổ. Các học giả chỉ có thể suy đoán nơi tìm thấy, ví dụ vùng Haḍḍa ở Afghanistan cho bộ British Library và bộ Senior. Riêng bộ Bajaur được ghi nhận gắn với một địa điểm ở Bajaur, Pakistan, năm 1999. Việc dùng hiện vật không rõ nguồn gốc là một vấn đề đạo đức mà chính giới nghiên cứu cũng thừa nhận." }
-draft: true
+draft: false
 ---
 
 Năm 1994, Thư viện Anh (British Library) ở London tiếp nhận một lô hiện vật lạ: mấy chiếc bình đất nung, và bên trong là những cuộn vỏ cây bạch dương mủn nát, viết bằng chữ Kharoṣṭhī. Khi được mở ra từng chút một, các cuộn ấy hóa ra là kinh Phật, viết bằng tiếng Gāndhārī, và cổ hơn mọi bản kinh Phật viết tay từng biết [1][2].

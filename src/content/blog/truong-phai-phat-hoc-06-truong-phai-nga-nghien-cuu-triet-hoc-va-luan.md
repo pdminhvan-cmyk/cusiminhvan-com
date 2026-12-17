@@ -1,7 +1,7 @@
 ---
 title: "Trường phái Nga: nghiên cứu triết học và luận lý học Phật giáo"
 description: "Từ Minayev, Oldenburg đến Stcherbatsky, Rosenberg và Obermiller: trường phái mà Conze gọi là Leningrad đã đọc Phật giáo qua A-tì-đạt-ma, luận lý học Trần-na, Pháp Xứng và truyền thống sống Tạng-Mông. Thành tựu, phương pháp và giới hạn."
-pubDate: 2026-12-22T08:00:00-06:00
+pubDate: 2026-12-16T08:06:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","trường phái Leningrad","Stcherbatsky","Oldenburg","Bibliotheca Buddhica","Pháp Xứng","luận lý học Phật giáo"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Vì sao trường phái Nga còn được gọi là trường phái Leningrad?", a: "Đây là cách gọi của Edward Conze (1959), theo tên thành phố nơi nhóm Stcherbatsky làm việc sau 1924. Nhưng gốc rễ của nhóm có từ thời Sankt-Peterburg thế kỷ 19, với Minayev và Oldenburg, nên gọi chung là trường phái Nga cũng hợp lý." }
   - { q: "Bibliotheca Buddhica là gì?", a: "Là tùng thư ấn hành văn bản Phật giáo do Sergey Oldenburg sáng lập ở Viện Hàn lâm Khoa học Nga. Tập 1 là Śikṣāsamuccaya do Cecil Bendall biên tập (1897–1902). Tùng thư mời cả học giả nước ngoài, chẳng hạn bản Sanskrit kinh Pháp Hoa của Kern và Nanjio (1908–1912)." }
   - { q: "Đọc Stcherbatsky ngày nay cần lưu ý gì?", a: "Các sách của ông, nhất là Buddhist Logic, vẫn là cửa ngõ quan trọng vào luận lý học Phật giáo. Nhưng ông dịch nhiều thuật ngữ bằng khái niệm của Kant và triết học châu Âu; J. W. de Jong cho rằng cách làm ấy chưa nói hết bản chất tôn giáo của con đường giải thoát. Nên đọc ông cùng các bản dịch và nghiên cứu mới hơn." }
-draft: true
+draft: false
 ---
 
 Trong ba trường phái của sơ đồ Conze, trường phái Nga là trường phái ngắn ngủi nhất. Nó nổi lên sau năm 1916, đạt đỉnh trong thập niên 1920, và gần như không còn ở cuối thập niên 1930. Vậy mà dấu ấn của nó lại rất sâu. Ngày nay, ai muốn tìm hiểu luận lý học Phật giáo bằng một ngôn ngữ châu Âu, sớm muộn cũng phải mở cuốn *Buddhist Logic* của Stcherbatsky.

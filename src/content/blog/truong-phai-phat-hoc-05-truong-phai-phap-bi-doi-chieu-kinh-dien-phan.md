@@ -1,7 +1,7 @@
 ---
 title: "Trường phái Pháp – Bỉ: đối chiếu kinh điển Phạn, Hán, Tạng và Pāli"
 description: "Sylvain Lévi, Louis de La Vallée Poussin, Étienne Lamotte, Jean Przyluski, Paul Demiéville, André Bareau: những học giả không đặt cược vào một tạng kinh nào, mà đặt các bản Phạn, Hán, Tạng, Pāli cạnh nhau để đối chiếu. Phương pháp của họ, giới hạn của họ, và con đường nối họ với Trường Viễn Đông Bác cổ ở Hà Nội."
-pubDate: 2026-12-21T08:00:00-06:00
+pubDate: 2026-12-16T08:05:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
 tags: ["lịch sử Phật học","trường phái Pháp-Bỉ","Sylvain Lévi","Louis de La Vallée Poussin","Étienne Lamotte","Paul Demiéville","EFEO","Hán tạng"]
@@ -11,7 +11,7 @@ faq:
   - { q: "Trường phái Pháp-Bỉ khác trường phái Anh-Đức ở điểm nào?", a: "Trường phái Anh-Đức coi tạng Pāli là nguồn gần lời Phật nhất. Trường phái Pháp-Bỉ dùng mọi nguồn: Sanskrit, Hán, Tạng, Pāli, cả minh văn và khảo cổ. Theo Regamey (qua lời dẫn của Conze), các học giả này từ bỏ ý định tái dựng một 'Phật giáo thuần túy' và coi Phật giáo là công trình của cả cộng đồng Phật tử, không chỉ của riêng Đức Phật." }
   - { q: "Trường phái Pháp-Bỉ có liên quan gì đến Việt Nam?", a: "Có. Sylvain Lévi là một trong những người sáng lập Trường Viễn Đông Bác cổ (EFEO) ở Hà Nội năm 1899. Jean Przyluski làm việc cho EFEO ở Đông Dương từ 1907 đến 1913, rồi dạy tiếng Việt ở Paris từ 1913 đến 1933. Paul Demiéville làm việc ở EFEO Hà Nội từ 1920 đến 1924. Một chuyên khảo về các bộ phái Phật giáo của André Bareau được EFEO in ở Sài Gòn năm 1956." }
   - { q: "Nên bắt đầu đọc trường phái Pháp-Bỉ từ đâu?", a: "Một lối vào dễ là cuốn The Way to Nirvāṇa (1917) của La Vallée Poussin, viết bằng tiếng Anh và có bản quét đọc tự do. Muốn có cái nhìn tổng quát về lịch sử Phật giáo Ấn Độ theo phương pháp đối chiếu thì có Histoire du bouddhisme indien (1958) của Étienne Lamotte." }
-draft: true
+draft: false
 ---
 
 Hai kỳ trước, ta đã thấy Phật học phương Tây khởi đầu với Burnouf, người đọc cả kinh Sanskrit lẫn Pāli, rồi thấy một nhóm học giả dồn hết sức vào tạng Pāli. Kỳ này kể về nhánh đi theo hướng ngược lại: thay vì chọn một tạng làm chuẩn, họ đặt mọi tạng cạnh nhau.
