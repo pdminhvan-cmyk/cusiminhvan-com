@@ -40,25 +40,26 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 159 - T26 0681c27–0682b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>)</span>
 </div></div>
 
-## Kinh điển nương vào đâu
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Từ kinh điển đến đất - MA 159</div><div class="kinh-body">
-<p class="han">梵志即便問曰：「瞿曇！梵志經典何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức tiện vấn viết: “Cù-đàm! Phạm-chí kinh điển hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「梵志經典依於人住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Phạm-chí kinh điển y ư nhân trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！人何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Nhân hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「人依稻麥住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Nhân y đạo mạch trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！稻麥何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Đạo mạch hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「稻麥依地住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Đạo mạch y địa trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！地何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Địa hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「地依水住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Địa y thủy trụ. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ có Bà-la-môn A-già-la-ha-na, sau bữa cơm trưa, ung dung đi đến chỗ Đức Phật, chào hỏi rồi ngồi qua một bên và nói:</p>
+<p class="viet">“Thưa Cù-đàm, tôi có điều muốn hỏi, mong Ngài cho phép, tôi mới dám trình bày.”</p>
+<p class="viet">Thế Tôn đáp:</p>
+<p class="viet">“Ông muốn hỏi gì tùy ý.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Xá-vệ, sau bữa trưa Bà-la-môn A-già-la-ha-na đến chào hỏi Đức Phật và xin phép được hỏi. Thế Tôn bảo cứ hỏi tùy ý.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn liền hỏi:</p>
 <p class="viet">“Thưa Cù-đàm, kinh điển của Bà-la-môn nương vào đâu mà tồn tại?”</p>
 <p class="viet">Đức Thế Tôn đáp:</p>
 <p class="viet">“Kinh điển của Bà-la-môn nương vào con người mà tồn tại.”</p>
@@ -66,98 +67,93 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Con người nương vào lúa gạo mà tồn tại.”</p>
 <p class="viet">“Thưa Cù-đàm, lúa gạo nương vào đâu mà tồn tại?”</p>
 <p class="viet">“Lúa gạo nương vào đất mà tồn tại.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông hỏi kinh điển Bà-la-môn nương vào đâu. Thế Tôn đáp nương vào con người; con người nương vào lúa gạo, lúa gạo nương vào đất.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Bà-la-môn lại hỏi:</p>
 <p class="viet">“Thưa Cù-đàm, đất nương vào đâu mà tồn tại?”</p>
 <p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Đất nương vào nước mà tồn tại.”</p>
-<span class="kinh-cite">MA 159 - T26 0682a01–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
-
-## Hư không không có nương tựa
-
-<div class="kinh"><div class="kinh-head">Nước, gió, hư không - MA 159</div><div class="kinh-body">
-<p class="han">梵志即復問曰：「瞿曇！水何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Thủy hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「水依風住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Thủy y phong trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！風何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Phong hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「風依空住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Phong y không trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！空何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Không hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「空無所依，但因日月，故有虛空。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Không vô sở y, đãn nhân nhật nguyệt, cố hữu hư không. ”</p>
 <p class="viet">“Thưa Cù-đàm, nước nương vào đâu mà tồn tại?”</p>
 <p class="viet">“Nước nương vào gió mà tồn tại.”</p>
 <p class="viet">“Thưa Cù-đàm, gió nương vào đâu mà tồn tại?”</p>
 <p class="viet">“Gió nương vào hư không mà tồn tại?”</p>
 <p class="viet">“Thưa Cù-đàm, hư không nương vào đâu mà tồn tại?”</p>
 <p class="viet">“Hư không không có nương tựa, nhưng nhân mặt trời, mặt trăng mà có hư không.”</p>
-<span class="kinh-cite">MA 159 - T26 0682a07–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lên các cõi trời
+Chuỗi hỏi đáp tiếp tục: đất nương nước, nước nương gió, gió nương hư không. Hư không không có nương tựa, nhưng nhân mặt trời, mặt trăng mà có hư không.
 
-<div class="kinh"><div class="kinh-head">Mặt trời, mặt trăng, Tứ thiên vương - MA 159</div><div class="kinh-body">
-<p class="han">梵志即復問曰：「瞿曇！日月何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Nhật nguyệt hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「日月依於四王天住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Nhật nguyệt y ư tứ vương (vượng) thiên trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！四王天何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Tứ vương (vượng) thiên hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「四王天依三十三天住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Tứ vương (vượng) thiên y Tam Thập Tam Thiên trụ. ”</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Thưa Cù-đàm, mặt trời và mặt trăng nương vào đâu mà tồn tại?”</p>
 <p class="viet">“Mặt trời, mặt trăng nương vào Tứ thiên vương mà tồn tại.”</p>
 <p class="viet">Bà-la-môn lại hỏi:</p>
 <p class="viet">“Thưa Cù-đàm, Tứ thiên vương nương vào đâu mà tồn tại?”</p>
 <p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Tứ Thiên vương nương vào Tam thập tam thiên mà tồn tại?”</p>
-<span class="kinh-cite">MA 159 - T26 0682a12–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<p class="viet">“Thưa Cù-đàm, Tam thập tam thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Tam thập tam thiên nương vào Diệm-ma thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Diệm-ma thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Diệm-ma thiên nương vào Đâu-suất-đà thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Đâu-suất-đà thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Đâu-suất-đà thiên nương vào Hóa lạc thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Hóa lạc thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Hóa lạc thiên nương vào Tha hóa lạc thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Tha hóa lạc thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Tha hóa lạc thiên nương vào Phạm thiên mà tồn tại.”</p>
+<p class="viet">“Thưa Cù-đàm, Phạm thiên nương vào đâu mà tồn tại?”</p>
+<p class="viet">“Phạm thiên nương vào Đại phạm mà tồn tại.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đại Phạm nương vào nhẫn nhục
+Mặt trời, mặt trăng nương vào Tứ thiên vương, rồi lần lượt Tam thập tam thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa lạc thiên, Phạm thiên và Đại phạm. Mỗi cõi nương vào cõi trên nó.
 
-<div class="kinh"><div class="kinh-head">Nhẫn nhục ôn hòa - MA 159</div><div class="kinh-body">
-<p class="han">梵志即復問曰：「瞿曇！大梵何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Đại phạm hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「大梵依於忍辱溫良住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Đại phạm y ư nhẫn nhục ôn lương trụ. ”</p>
-<p class="han">梵志即復問曰：「瞿曇！忍辱溫良何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Nhẫn nhục ôn lương hà sở y trụ? ”</p>
-<p class="han">世尊答曰：「忍辱溫良依涅槃住。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Nhẫn nhục ôn lương y Niết-bàn trụ. ”</p>
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Thưa Cù-đàm, Đại phạm nương vào đâu mà tồn tại?”</p>
 <p class="viet">“Đại phạm nương vào nhẫn nhục, ôn hòa mà tồn tại.”</p>
 <p class="viet">Bà-la-môn lại hỏi:</p>
 <p class="viet">“Thưa Cù-đàm, nhẫn nhục, ôn hòa nương vào đâu mà tồn tại?”</p>
 <p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Nhẫn nhục, ôn hòa nương vào Niết-bàn mà tồn tại.”</p>
-<span class="kinh-cite">MA 159 - T26 0682a25–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Niết-bàn không nương vào đâu
+Đại phạm nương vào nhẫn nhục, ôn hòa; nhẫn nhục, ôn hòa nương vào Niết-bàn.
 
-<div class="kinh"><div class="kinh-head">Câu hỏi không cùng - MA 159</div><div class="kinh-body">
-<p class="han">梵志即復問曰：「瞿曇！涅槃何所依住？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí tức phục (phúc) vấn viết: “Cù-đàm! Niết-bàn hà sở y trụ? ”</p>
-<p class="han">世尊告曰：「梵志意欲依無窮事，汝今從我受問無邊，然涅槃者無所依住，但涅槃滅訖，涅槃為最。梵志！以此義故，從我行梵行。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Phạm-chí ý dục y vô cùng sự, nhữ kim tùng (thung, tung, tòng, túng, tụng) ngã thọ vấn vô biên, nhiên Niết-bàn giả vô sở y trụ, đãn Niết-bàn diệt ngật, Niết-bàn vi (vy, vị) tối. Phạm-chí! Dĩ thử nghĩa cố, tùng ngã hành (hạnh, hàng, hạng) phạm hạnh. ”</p>
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn lại hỏi:</p>
 <p class="viet">“Thưa Cù-đàm, Niết-bàn nương vào đâu mà tồn tại?”</p>
 <p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Ý muốn của Bà-la-môn nương vào những sự kiện không cùng nên ông nay đã hỏi Ta về sự không có giới hạn, nhưng Niết-bàn không nương vào đâu cả. Niết-bàn là tịch diệt, Niết-bàn là tối thượng. Này Bà-la-môn, vì mục đích này mà nhiều người theo ta mà tu hành Phạm hạnh.”</p>
-<span class="kinh-cite">MA 159 - T26 0682a29–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Khi ông hỏi Niết-bàn nương vào đâu, Thế Tôn chỉ ra ông đang hỏi về điều không có giới hạn. Niết-bàn không nương vào đâu cả; Niết-bàn là tịch diệt, là tối thượng, và vì mục đích ấy mà nhiều người theo Ngài tu Phạm hạnh.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 159 ¶37</div><div class="kinh-body">
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn thưa:</p>
+<p class="viet">“Bạch Đức Thế Tôn, con đã biết. Bạch Thiện Thệ, con đã rõ. Bạch Đức Thế Tôn, con nay xin đem mình quy y Phật, Pháp và chúng Tỳ-kheo. Mong Đức Thế Tôn nhận con làm Ưu-bà-tắc từ nay và suốt đời, con nguyện đem mình quy y cho đến lúc mạng chung.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bà-la-môn thưa đã hiểu rõ, quy y Phật, Pháp, chúng Tỳ-kheo và xin làm Ưu-bà-tắc trọn đời.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy, Bà-la-môn A-già-la-ha-na sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 159 - T26 0681c27–0682b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma159/vi/tue_sy" target="_blank" rel="noopener">ma159/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, Bà-la-môn A-già-la-ha-na hoan hỷ phụng hành.
 
 ## Giải thích
 

@@ -37,15 +37,10 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Mục-kiền-liên - MA 12 ¶1-6</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị:</p>
 <p class="han">一時，佛遊釋羇瘦迦維羅衛，在尼拘類園。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật du Thích-ki-sấu Ca-duy-la-vệ, tại Ni-câu-loại viên.</p>
 <p class="han">爾時，尊者大目乾連與比丘眾俱，於中食後有所為故，集坐講堂。是時，尼乾有一弟子，釋種，名曰惒破，中後彷徉至尊者大目乾連所，共相問訊，却坐一面。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả Đại Mục-kiền-liên dữ Tỳ-kheo chúng câu, ư trung (trúng) thực (tự) hậu hữu sở vi (vy, vị) cố, tập tọa giảng đường. Thị thời, Ni-kiền hữu nhất đệ tử, thích chủng (chúng), danh viết Hòa-phá, trung hậu phảng dương chí tôn giả Đại Mục-kiền-liên sở, cộng tương (tướng) vấn tấn, khước tọa nhất diện.</p>
 <p class="han">於是，尊者大目乾連問如此事：「於惒破意云何？若有比丘身、口、意護，汝頗見是處，因此生不善漏，令至後世耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, tôn giả Đại Mục-kiền-liên vấn như thử sự: “Ư Hòa-phá ý vân hà? Nhược hữu Tỳ-kheo thân, khẩu, ý hộ, nhữ phả kiến (hiện) thị xứ (xử), nhân thử sinh bất thiện lậu, lệnh (linh) chí hậu thế da? ”</p>
 <p class="han">惒破答曰：「大目乾連！若有比丘身、口、意護，我見是處，因此生不善漏令至後世。大目乾連！若有前世行不善行，因此生不善漏令至後世。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hòa-phá đáp viết: “Đại Mục-kiền-liên! Nhược hữu Tỳ-kheo thân, khẩu, ý hộ, ngã kiến (hiện) thị xứ (xử), nhân thử sinh bất thiện lậu lệnh (linh) chí hậu thế. Đại Mục-kiền-liên! Nhược hữu tiền thế hành (hạnh, hàng, hạng) bất thiện hạnh, nhân thử sinh bất thiện lậu lệnh chí hậu thế. ”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại Thích-ki-sấu nước Ca-duy-la-vệ, trong vườn Ni-câu-loại.</p>
 <p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên cùng với đại chúng Tỳ-kheo, sau giờ ăn trưa, do có việc nên tập họp ngồi tại giảng đường. Lúc bấy giờ Ni-kiền có một người đệ tử thuộc dòng họ Thích tên Hòa-phá, sau giờ ăn trưa, thong thả đi đến chỗ Tôn giả Đại Mục-kiền-liên; cùng chào hỏi nhau rồi ngồi sang một bên.</p>
@@ -56,49 +51,126 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 12 - T26 0434a14–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
-## Đức Phật hỏi lại
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật nghe được câu chuyện bằng thiên nhĩ, chiều đến giảng đường. Ngài đặt điều kiện cho cuộc bàn: đúng thì nói đúng, sai thì nói sai, nghi thì hỏi. Rồi Ngài hỏi Hòa-phá: một Tỳ-kheo đã diệt thân hành bất thiện, không tạo nghiệp mới, bỏ nghiệp cũ, thì còn gì để sinh lậu? Lần này Hòa-phá trả lời là không thấy.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">Cây và bóng cây - MA 12 ¶15-16</div><div class="kinh-body">
-<p class="han">猶如惒破，因樹有影，若使有人持利斧來斫彼樹根，段段斬截，破為十分，或為百分，火燒成灰，或大風吹，或著水中。於惒破意云何？影因樹有，彼影從是已絕其因，滅不生耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như, Hòa-phá! Nhân thụ hữu ảnh, nhược sử hữu nhân trì lợi phủ lai chước bỉ thụ căn, đoạn đoạn trảm tiệt, phá vi (vy, vị) thập phân (phận), hoặc vi bách phân, hỏa thiêu thành hôi, hoặc đại phong xuy, hoặc trước (trứ) thủy trung (trúng). Ư Hòa-phá ý vân hà? Ảnh nhân thụ hữu, bỉ ảnh tùng (thung, tung, tòng, túng, tụng) thị dĩ tuyệt kỳ nhân, diệt bất sinh da? ”</p>
-<p class="han">惒破答曰：「如是。瞿曇！」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hòa-phá đáp viết: “Như thị. Cù-đàm! ”</p>
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Thích-ki-sấu nước Ca-duy-la-vệ, trong vườn Ni-câu-loại.</p>
+<p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên cùng với đại chúng Tỳ-kheo, sau giờ ăn trưa, do có việc nên tập họp ngồi tại giảng đường. Lúc bấy giờ Ni-kiền có một người đệ tử thuộc dòng họ Thích tên Hòa-phá, sau giờ ăn trưa, thong thả đi đến chỗ Tôn giả Đại Mục-kiền-liên; cùng chào hỏi nhau rồi ngồi sang một bên.</p>
+<p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên hỏi sự việc như thế này:</p>
+<p class="viet">“Này Hòa-phá, ý ông nghĩ sao? Giả sử có Tỳ-kheo thủ hộ thân, miệng, ý; ông thấy có trường hợp nào vị ấy nhân đó mà vị ấy sanh khởi lậu bất thiện dẫn đến đời sau chăng?”</p>
+<p class="viet">Hòa-phá trả lời rằng:</p>
+<p class="viet">“Này Đại Mục-kiền-liên, giả sử có vị Tỳ-kheo thủ hộ thân, miệng, ý; tôi thấy rằng có trường hợp nhân đó mà vị ấy sanh khởi lậu bất thiện dẫn đến đời sau. Này Đại Mục-kiền-liên, giả sử có ai ở đời trước đã làm các hành vi bất thiện, người ấy nhân đó mà sanh khởi lậu bất thiện dẫn đến đời sau”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại vườn Ni-câu-loại, nước Ca-duy-la-vệ, Hòa-phá họ Thích, đệ tử Ni-kiền, đến gặp Tôn giả Đại Mục-kiền-liên. Tôn giả hỏi: Tỳ-kheo thủ hộ thân, miệng, ý thì có còn sanh lậu bất thiện dẫn đến đời sau không; Hòa-phá cho rằng vẫn có, do các hành bất thiện đời trước.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó Đức Thế Tôn đang tĩnh tọa ở chỗ vắng vẻ; bằng thiên nhĩ thanh tịnh siêu việt loài người, nghe Tôn giả Đại Mục-kiền-liên và Thích Hòa-phá đệ tử của Ni-kiền cùng bàn luận như thế.</p>
+<p class="viet">Đức Thế Tôn nghe xong, vào lúc xế chiều, rời chỗ tĩnh tọa, đi đến giảng đường, trải chỗ và ngồi trước chúng Tỳ-kheo. Sau khi ngồi, Đức Thế Tôn hỏi rằng:</p>
+<p class="viet">“Này Đại Mục-kiền-liên, vừa rồi ông cùng đệ tử của Ni-kiền Thích Hòa-phá bàn luận về việc gì? Lại có việc gì mà tập họp ngồi tại giảng đường?”</p>
+<p class="viet">Tôn giả Đại Mục-kiền-liên bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay con cùng với đại chúng Tỳ-kheo sau giờ ăn trưa, vì có việc nên tập họp ngồi tại giảng đường. Lúc bấy giờ đệ tử Ni-kiền là Thích Hòa-phá này, sau giờ ăn trưa, thong thả đi đến chỗ con; cùng chào hỏi nhau rồi ngồi sang một bên. Con hỏi như vầy: ‘Này Hòa-phá, ý ông nghĩ sao? Giả sử có Tỳ-kheo thủ hộ thân, miệng, ý; ông thấy vị ấy có trường hợp nào nhân đó mà sanh khởi lậu bất thiện dẫn đến đời sau chăng?’ Hòa-phá trả lời con rằng: ‘Này Đại Mục-kiền-liên, giả sử có Tỳ-kheo thủ hộ thân, miệng, ý; tôi thấy rằng có trường hợp nhân đó mà sanh khởi lậu bất thiện dẫn đến đời sau. Này Đại Mục-kiền-liên, giả sử có ai ở đời trước làm hành vi bất thiện, người ấy nhân đó mà sanh khởi lậu bất thiện dẫn đến đời sau’. Bạch Thế Tôn, vừa rồi con cùng Thích Hòa-phá đệ tử Ni-kiền bàn luận như vậy. Vì việc đó mà ngồi tập họp tại giảng đường”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn dùng thiên nhĩ nghe cuộc bàn luận, xế chiều đến giảng đường hỏi chuyện. Tôn giả Đại Mục-kiền-liên thuật lại đầy đủ.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó Thế Tôn nói với Thích Hòa-phá, đệ tử của Ni-kiền, rằng:</p>
+<p class="viet">“Nếu những gì Ta nói là đúng, ông trả lời là đúng; nếu không đúng ông nên trả lời là không đúng. Ông có điều gì nghi ngờ thì nên hỏi Ta như vầy: ‘Sa-môn Cù-đàm, cái này có sự gì? Cái này có ý nghĩa gì?’ Tùy những điều Ta nói mà ông có thể tiếp nhận được thì Ta với ông có thể bàn luận điều ấy”.</p>
+<p class="viet">Hòa-phá trả lời rằng:</p>
+<p class="viet">“Sa-môn Cù-đàm, nếu điều Ngài nói là đúng, tôi sẽ nói là đúng. Nếu không đúng tôi sẽ nói là không đúng. Nếu có điều nào nghi ngờ tôi sẽ hỏi Cù-đàm: ‘Thưa Cù-đàm, điều này có sự gì? Điều này có nghĩa gì?’ Tùy theo những điều Sa-môn Cù-đàm nói, tôi tiếp nhận. Vậy, Sa-môn Cù-đàm hãy cùng tôi bàn luận việc ấy”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn đề nghị Hòa-phá: điều gì đúng thì nói đúng, không đúng thì nói không đúng, có nghi thì hỏi lại. Hòa-phá đồng ý bàn luận theo cách ấy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn hỏi rằng:</p>
+<p class="viet">“Ý Hòa-phá nghĩ sao? Giả sử có Tỳ-kheo sanh khởi thân hành bất thiện, là các lậu khiến bức rức, ưu sầu. Vị ấy sau đó thân hành bất thiện được diệt trừ, không tạo thêm những nghiệp mới, xả bỏ nghiệp cũ, tức thời ngay trong hiện tại liền đạt đến cứu cánh, không còn bị nóng bức, bền vững không biến đổi, tức điều được nói là được thấy bởi Thánh tuệ, được biết bởi Thánh tuệ.</p>
+<p class="viet">“Nếu thân hành bất thiện, khẩu hành bất thiện, ý hành bất thiện, do vô minh hành mà sanh lậu, nóng bức và ưu sầu, người ấy sau đó diệt trừ vô minh hành bất thiện, không tạo thêm những nghiệp mới, xả bỏ nghiệp cũ, ngay trong hiện tại này liền chứng được cứu cánh, không còn nóng bức, thường trụ không đổi, tức điều được nói là được thấy bởi Thánh tuệ, được biết bởi Thánh tuệ. Thế nào, này Hòa-phá, Tỳ-kheo thủ hộ thân, miệng, ý như vậy, trong trường hợp này ông có thấy vị ấy nhân đó mà sanh khởi lậu bất thiện dẫn đến đời sau chăng?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn giảng: Tỳ-kheo diệt trừ thân hành, khẩu hành, ý hành bất thiện do vô minh sanh, không tạo nghiệp mới, xả nghiệp cũ. Vị ấy ngay hiện tại đạt cứu cánh, không còn nóng bức; đó là điều được thấy và biết bởi Thánh tuệ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Hòa-phá trả lời rằng:</p>
+<p class="viet">“Thưa Cù-đàm, giả sử có vị Tỳ-kheo thủ hộ thân, miệng, ý như vậy, trong trường hợp này tôi không thấy vị ấy do đó mà sanh khởi lậu bất thiện dẫn đến đời sau”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hòa-phá thừa nhận với Tỳ-kheo thủ hộ thân, miệng, ý như vậy thì không thấy có lậu bất thiện nào dẫn đến đời sau.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn khen rằng:</p>
+<p class="viet">“Lành thay, Hòa-phá! Thế nào, này Hòa-phá, Tỳ-kheo nào mà vô minh đã dứt hết, minh đã sanh khởi; vị ấy, vô minh đã dứt hết, minh đã sanh khởi, khi cảm giác về thân tối hậu sanh khởi thì biết là cảm giác về thân tối hậu sanh khởi; khi cảm giác về mạng tối hậu sanh khởi thì biết là cảm giác về mạng tối hậu sanh khởi. Khi thân hoại mạng chung, tuổi thọ đã kết thúc, ngay trong đời này, tất cả mọi cảm giác đã ngưng bặt, tự thân mình biết sẽ đi đến chỗ lãnh đạm hoàn toàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tỳ-kheo đã dứt vô minh, minh đã sanh, biết rõ khi cảm giác về thân tối hậu và mạng tối hậu khởi lên. Khi mạng chung, mọi cảm giác ngưng bặt ngay trong đời này.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này Hòa-phá, cũng như nhân cây mà có bóng. Giả sử có người mang búa thật bén đến chặt đứt rễ cây, chặt nát ra thành nhiều khúc, phá làm mười phần, hoặc trăm phần, đốt cháy thành tro, rồi hoặc để gió thổi bay đi, hoặc mang bỏ vào trong nước. Ý Hòa-phá nghĩ sao? Bóng nhân cây mà có; bóng ấy do đó mà mất hẳn cái nhân của nó, nên tuyệt diệt không còn sanh nữa chăng?”</p>
 <p class="viet">Hòa-phá trả lời rằng:</p>
 <p class="viet">“Đúng như thế, thưa Cù-đàm”.</p>
-<span class="kinh-cite">MA 12 - T26 0434c09–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<p class="viet">“Này Hòa-phá, nên biết vị Tỳ-kheo kia lại cũng như vậy. Vô minh đã dứt hết, minh đã sanh khởi. Vị kia, vô minh đã dứt hết, minh đã sanh khởi, khi cảm giác về thân tối hậu sanh khởi thì vi ấy biết là cảm giác về thân tối hậu sanh khởi; khi cảm giác về mạng tối hậu sanh khởi thì vị ấy biết là cảm giác về mạng tối hậu sanh khởi. Khi thân hoại mạng chung, tuổi thọ đã kết thúc, ngay trong đời này, tất cả mọi cảm giác đã ngưng bặt, tự thân mình biết sẽ đi đến chỗ lãnh đạm hoàn toàn. Này Hòa-phá, vị Tỳ-kheo với tâm giải thoát chơn chánh như vậy, liền được sáu hằng trụ. Sáu trụ xứ đó là gì? Này Hòa-phá, Tỳ-kheo mắt thấy sắc mà không hỷ, không ưu, an trú xả, chánh niệm, chánh trí. Này Hòa-phá, vị Tỳ-kheo chánh tâm giải thoát như vậy, đó gọi là được hằng trú thứ nhất. Cũng vậy, tai, mũi, lưỡi, thân, ý biết pháp mà không hỷ không ưu, xả cầu, vô vi, chánh niệm, chánh trí. Này Hòa-phá, vị Tỳ-kheo chánh tâm giải thoát như vậy, đó gọi là được hằng trụ thứ sáu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Sáu thiện trú xứ
+Như bóng có là nhờ cây; khi cây bị chặt, chẻ, đốt thành tro thì bóng mất hẳn nhân và không còn sanh nữa. Tỳ-kheo tâm giải thoát chân chánh như vậy được sáu hằng trụ: mắt thấy sắc cho đến ý biết pháp mà không hỷ, không ưu, an trú xả, chánh niệm, chánh trí.
 
-Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</span> <span class="hanviet-inline">(chính tâm giải (giới, giái) thoát)</span> được sáu chỗ an trú lành. Hòa-phá lặp lại nguyên lời ấy để xác nhận. Tóm theo bản Việt:
+### Đoạn 8
 
-| Căn | Đối tượng | Thái độ của người đã giải thoát |
-|---|---|---|
-| Mắt | sắc | không hỷ, không ưu, an trú xả, chánh niệm, chánh trí |
-| Tai, mũi, lưỡi, thân | tiếng, hương, vị, xúc | như trên |
-| Ý | pháp | như trên |
-
-<div class="kinh"><div class="kinh-head">Sáu thiện trú xứ - MA 12 ¶20</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Hòa-phá bạch rằng:</p>
+<p class="viet">“Đúng như vậy, thưa Sa-môn Cù-đàm!”</p>
+<p class="viet">“Đa văn Thánh đệ tử chánh tâm giải thoát như vậy, được sáu hằng trụ. Sáu hằng trụ là những gì?”</p>
 <p class="viet">“Thưa Cù-đàm, Đa văn Thánh đệ tử khi mắt thấy sắc, không hỷ, không ưu, an trú xả, chánh niệm, chánh trí”.</p>
-<span class="kinh-cite">MA 12 - T26 0434a14–0435a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">“Này Hòa-phá, Tỳ-kheo với tâm giải thoát chơn chánh như vậy, được nói là đạt được hằng trụ thứ nhất. Cũng vậy, tai, mũi, lưỡi, thân, ý biết pháp mà không hỷ, không ưu, an trú xả, chánh niệm, chánh trí. Này Hòa-phá, Tỳ-kheo với tâm giải thoát chơn chánh như vậy được nói là đạt được hằng trụ thứ sáu. Này Hòa-phá, Tỳ-kheo với tâm giải thoát chơn chánh như vậy, được sáu hằng trú này”.</p>
+<p class="viet">Hòa-phá bạch rằng:</p>
+<p class="viet">“Đúng như thế, thưa Cù-đàm, Đa văn Thánh đệ tử với tâm giải thoát chơn chánh như vậy, được sáu hằng trú. Thưa Cù-đàm, Đa văn Thánh đệ tử khi mắt thấy sắc, không hỷ, không ưu, an trú xả, chánh niệm, chánh trí. Thưa Cù-đàm, Đa văn Thánh đệ tử với tâm giải thoát chơn chánh như vậy, được nói là đạt được hằng trụ thứ nhất. Cũng vậy, tai, mũi, lưỡi, thân, ý biết pháp mà không hỷ, không ưu, an trú xả, chánh niệm, chánh trí. Thưa Cù-đàm, Đa văn Thánh đệ tử với tâm giải thoát chơn chánh như vậy được nói là đạt được hằng trụ thứ sáu. Như vậy, Thưa Cù-đàm, Đa văn Thánh đệ tử với tâm giải thoát chơn chánh như vậy, được sáu hằng trụ này”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh: ba lần quy y
+Hòa-phá xác nhận và tự nhắc lại đúng sáu hằng trụ của đa văn Thánh đệ tử có tâm giải thoát chân chánh.
 
-<div class="kinh"><div class="kinh-head">Người nuôi ngựa dở - MA 12 ¶cuối</div><div class="kinh-body">
-<p class="han">「世尊！猶如有人養不良馬，望得其利，徒自疲勞而不獲利。世尊！我亦如是，彼愚癡尼乾不善曉了，不能解知，不識良田而不自審，長夜奉敬供養禮事，望得其利，唐苦無益。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thế Tôn! Do như hữu nhân dưỡng (dượng, dường) bất lương mã, vọng đắc kỳ lợi, đồ tự bì lao nhi bất hoạch lợi. Thế Tôn! Ngã diệc như thị, bỉ ngu si Ni-kiền bất thiện hiểu liễu, bất năng giải (giới, giái) tri, bất thức (chí) lương điền nhi bất tự thẩm, trường (trưởng, trướng) dạ phụng kính cúng (cung) dưỡng lễ sự, vọng đắc kỳ lợi, đường khổ vô ích.</p>
-<p class="viet">“Bạch Thế Tôn, cũng như người nuôi con ngựa dở mà mong có lợi ích. Bạch Thế Tôn, con cũng như vậy. Con vì không hiểu rõ tường tận, không thể giải biết, không biết được ruộng tốt, không suy xét mà cung kính, lễ bái, phụng sự Ni-kiền Tử ngu si kia trong một thời gian dài, mong được lợi ích, nhưng chỉ luống nhọc khổ, vô ích.</p>
-<span class="kinh-cite">MA 12 - T26 0435a11–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+### Đoạn 9
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 12 ¶27</div><div class="kinh-body">
-<p class="viet">Thích Hòa-phá và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 12 - T26 0434a14–0435a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Rồi thì, Hòa-phá bạch Thế Tôn rằng:</p>
+<p class="viet">“Bạch đức Cù-đàm, con đã biết. Bạch Đức Thiện Thệ, con đã hiểu. Bạch Đức Cù-đàm, cũng như người có mắt sáng, cái gì bị úp thì lật lên; cái gì bị che đậy thì giở ra; đối với người mê thì chỉ đường cho; trong tối tăm thì cho ánh sáng để ai có mắt thì thấy ánh sáng màu sắc. Sa-môn Cù-đàm cũng giống như vậy, vì con mà dùng vô lượng phương tiện thuyết pháp và hiển hiện nghĩa lý, theo đạo thậm thâm.</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay con xin tự quy y với Phật, Pháp và Chúng Tỳ-kheo, cúi nguyện Thế Tôn nhận cho con làm Ưu-bà-tắc; kể từ hôm nay trọn đời xin tự quy y, cho đến mạng chung.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hòa-phá tán thán Thế Tôn như người lật ngửa vật bị úp, chỉ đường cho người lạc, đem đèn vào chỗ tối. Ông quy y Phật, Pháp, chúng Tỳ-kheo và xin làm Ưu-bà-tắc.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, cũng như người nuôi con ngựa dở mà mong có lợi ích. Bạch Thế Tôn, con cũng như vậy. Con vì không hiểu rõ tường tận, không thể giải biết, không biết được ruộng tốt, không suy xét mà cung kính, lễ bái, phụng sự Ni-kiền Tử ngu si kia trong một thời gian dài, mong được lợi ích, nhưng chỉ luống nhọc khổ, vô ích. Bạch Thế Tôn, con nay lần nữa xin tự quy y Phật, Pháp và Chúng Tỳ-kheo, cúi nguyện Thế Tôn nhận cho con làm Ưu-bà-tắc; kể từ hôm nay, trọn đời xin tự quy y, cho đến mạng chung.</p>
+<p class="viet">“Bạch Thế Tôn, con trước đây do không biết nên đối với Ni-kiền ngu si kia mà có tín, có kính, từ nay dứt hẳn. Vì sao thế? Vì phỉnh gạt con vậy. Bạch Thế Tôn, nay lần thứ ba xin tự quy y với Phật, Pháp và Chúng Tỳ-kheo, cúi nguyện Thế Tôn nhận lời cho con làm Ưu-bà-tắc; hôm nay, trọn đời xin tự quy y, cho đến khi mạng chung”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hòa-phá ví mình như người nuôi con ngựa dở mà mong lợi ích: lâu nay phụng sự Ni-kiền chỉ nhọc khổ vô ích. Ông dứt hẳn tín kính với Ni-kiền vì đã bị phỉnh gạt, và quy y lần thứ hai, thứ ba.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Thích Hòa-phá và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Thích Hòa-phá và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

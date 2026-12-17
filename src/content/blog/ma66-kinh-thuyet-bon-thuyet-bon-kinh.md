@@ -40,79 +40,254 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 66 - T26 0508c11–0511c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>)</span>
 </div></div>
 
-## Một bát cơm của người nhặt mót
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-A-na-luật kể: xưa ở Ba-la-nại gặp năm mất mùa, ông sống bằng nghề nhặt mót. Bích-chi-phật Vô Hoạn vào thành khất thực, ôm bát không đi ra.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">Nhường phần cơm - MA 66</div><div class="kinh-body">
-<p class="han">諸賢！我持捃還到家，捨擔而迴顧視，便見無患辟支佛來追尋我後，如影隨形。我見彼已，便作是念：『我旦出時，見此仙人入城乞食，今此仙人或未得食，我寧可自闕己食，分與此仙人。』作是念已，即持食分與辟支佛，白曰：『仙人！當知此食是我己分，為慈愍故，願哀受之。』時，辟支佛即答我曰：『居士！當知今年災旱、早霜、蟲蟥，五穀不熟，人民荒儉，乞求難得。汝可減半著我鉢中，汝自食半，俱得存命，如是者好。』我復白曰：『仙人！當知我在居家，自有釜竈、有樵薪、有穀米，飲食早晚亦無時節。仙人！當為慈愍我故，盡受此食。』時，辟支佛為慈愍故，便盡受之。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Ngã trì quấn (quận) hoàn đáo gia, xả đam (đảm) nhi hồi cố thị, tiện kiến (hiện) vô hoạn bách (bễ, phích, thí, tích, tịch, tỵ) chi Phật lai truy (đôi) tầm ngã hậu, như ảnh tùy hình. Ngã kiến bỉ dĩ, tiện tác thị niệm: ‘Ngã đán xuất thời, kiến thử tiên nhân nhập thành khất thực (tự), kim thử tiên nhân hoặc vị đắc thực, ngã ninh khả tự khuyết (quyết) kỷ thực, phân (phận) dữ thử tiên nhân. ’tác thị niệm dĩ, tức trì thực phân dữ bách chi Phật, bạch viết: ‘Tiên nhân! Đương (đáng) tri thử thực thị ngã kỷ phân, vi (vy, vị) từ mẫn cố, nguyện ai thọ chi. ’thời, bách chi Phật tức đáp ngã viết: ‘Cư sĩ! Đương tri kim niên tai hạn, tảo sương, trùng hoàng, ngũ cốc bất thục, nhân dân hoang kiệm, khất cầu nan (nạn) đắc. Nhữ khả giảm bán trước (trứ) ngã bát trung (trúng), nhữ tự thực bán, câu đắc tồn mạng, như thị giả hảo (hiếu). ’ngã phục (phúc) bạch viết: ‘Tiên nhân! Đương tri ngã tại cư gia, tự hữu phủ táo, hữu tiều tân, hữu cốc mễ, ẩm thực tảo vãn diệc vô thời tiết. Tiên nhân! Đương vi từ mẫn ngã cố, tận thọ thử thực. ’thời, bách chi Phật vi từ mẫn cố, tiện tận thọ chi.</p>
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại Ba-la-nại, trú ở Tiên nhân đọa xứ, trong vườn Lộc dã.</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau bữa ăn trưa, vì một nhân duyên nhỏ nên tụ tập ngồi tại giảng đường cùng bàn luận vấn đề này:</p>
+<p class="viet">“Thế nào Chư Hiền, trong hàng cư sĩ tại gia, ai là người thù Thắng Lâm? Phải chăng là người có các Tỳ-kheo trì giới, diệu pháp, thành tựu oai nghi đến nhà thọ thực? Hay là người mà lợi lộc cứ tăng lên mỗi ngày, gấp trăm ngàn vạn lần?”</p>
+<p class="viet">Hoặc có Tỳ-kheo nói rằng:</p>
+<p class="viet">“Này Chư Hiền, lợi lộc gấp trăm ngàn vạn lần thì có nghĩa lý gì! Chỉ có điều này là chí yếu: nếu có một Tỳ-kheo trì giới diệu pháp, thành tựu oai nghi mà đến nhà thọ thực, chứ không phải là ngày ngày được lợi lộc gấp trăm ngàn vạn lần.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại vườn Lộc dã, các Tỳ-kheo sau bữa ăn bàn luận: cư sĩ nào là thù thắng, người được Tỳ-kheo trì giới đến nhà thọ thực, hay người lợi lộc tăng gấp trăm ngàn lần mỗi ngày. Có vị cho rằng được Tỳ-kheo trì giới đến thọ thực mới là chí yếu.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó, Tôn giả A-na-luật cùng ngồi trong chúng. Bấy giờ Tôn giả A-na-luật nói với các Tỳ-kheo rằng:</p>
+<p class="viet">“Này Chư Hiền, lợi lộc gấp trăm ngàn vạn lần thì có nghĩa gì? Giả sử có nhiều hơn nữa thì chỉ có điều này là chí yếu: nếu có một Tỳ-kheo trì giới diệu pháp, thành tựu oai nghi đến nhà thọ thực, chứ không phải ngày ngày lợi lộc càng tăng gấp trăm ngàn vạn lần. Vì sao? Tôi nhớ, thuở xưa, tôi là một người nghèo khổ ở nước Ba-la-nại này, chỉ nhờ lượm mót gánh của khách mà sống. Lúc ấy nước Ba-la-nại bị hạn hán, sương móc và trùng hoàng làm cho ngũ cốc không thể chín được. Nhân dân túng thiếu, kiếm xin khó được. Bấy giờ có một vị Bích-chi-phật hiệu là Vô Hoạn, trú tại Ba-la-nại này. Lúc ấy, vào buổi sáng sớm, Bích-chi-phật Vô Hoạn mang y cầm bát vào Ba-la-nại khất thực. Bấy giờ tôi đi ra khỏi Ba-la-nại vào lúc sớm để đi lượm mót. Này Chư Hiền, khi đang đi ra, tôi thấy từ xa Bích-chi-phật Vô Hoạn đi vào thành. Lúc Bích-chi-phật Vô Hoạn cầm tịnh bát đi vào thế nào thì lúc đi ra tịnh bát vẫn y như cũ.</p>
+<p class="viet">“Này Chư Hiền, khi tôi lượm mót rồi trở về Ba-la-nại, tôi lại thấy Bích-chi-phật Vô Hoạn đi ra. Ngài thấy tôi liền nghĩ: ‘Sáng sớm, lúc Ta đi vào thì thấy người này đi ra. Bấy giờ ta trở ra lại thấy người này trở vào. Người này có thể chưa ăn. Nay ta hãy đi theo người này’. Rồi Bích-chi-phật đi theo tôi như bóng theo hình.</p>
 <p class="viet">“Này Chư Hiền, khi tôi mang đồ lượm mót về đến nhà, bỏ gánh xuống và quay lại nhìn thì thấy Bích-chi-phật Vô Hoạn đi đến, theo sau tôi bén gót, như bóng theo hình. Tôi thấy Ngài, liền nghĩ: ‘Sáng sớm, lúc đi ra, mình thấy vị Tiên nhân này đi vào thành khất thực. Bây giờ vị Tiên nhân này có lẽ chưa có gì ăn. Ta hãy sớt bớt phần ăn của mình cho Tiên nhân này’. Nghĩ như vậy xong, tôi liền mang phần cơm bố thí cho Đức Bích-chi-phật và bạch rằng: ‘Mong Tiên nhân biết cho, cơm này là phần ăn của con. Vì lòng từ mẫn, mong ngài thương xót nhận cho’. Bấy giờ, vị Bích-chi-phật tức thì trả lời tôi rằng: ‘Cư sĩ nên biết, năm nay hạn hán, sương móc và trùng hoàng làm cho ngũ cốc không thể chín được. Nhân dân túng thiếu, kiếm xin khó được. Thí chủ có thể bớt phân nửa bỏ vào trong bát của ta và dùng phân nửa kia, cả hai cùng được sống còn. Như vậy đã là tốt rồi’. Tôi lại thưa rằng: ‘Tiên nhơn, xin biết cho, trong nhà con sẵn có chảo, có bếp, có củi, có thóc gạo, ăn uống sớm muộn cũng chẳng cần đúng giờ giấc. Tiên nhơn, xin hãy thương xót con mà nhận hết thức ăn này’. Bấy giờ Tiên nhân vì lòng từ mẫn mà nhận hết.</p>
-<span class="kinh-cite">MA 66 - T26 0509a07–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Phật quở A-di-đa
+Tôn giả A-na-luật đồng ý và kể chuyện đời trước: khi ông nghèo, sống bằng lượm mót ở Ba-la-nại, Bích-chi-phật Vô Hoạn khất thực không được gì, theo ông về nhà, và ông đã cúng dường bát cơm của mình.
 
-Phật kể về thời người thọ tám vạn tuổi, có vua Loa làm [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/), dựng cột phướn vàng, bố thí rồi xuất gia. Tôn giả [A-di-đa](/tra-cuu/a-di-da/) đứng dậy xin được làm vua Loa ấy.
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Chết thêm một lần - MA 66</div><div class="kinh-body">
-<p class="han">世尊訶尊者阿夷哆曰：「汝愚癡人！應更一死，而求再終。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn ha tôn giả a di đa viết: “Nhữ ngu si nhân! Ưng (ứng) cánh (canh) nhất tử, nhi cầu tái chung.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Chư Hiền, tôi nhân phước bố thí cho Tiên nhân kia một bát cơm mà bảy lần tái sanh vào cõi trời, được làm Thiên vương; bảy lần tái sanh vào loài người lại làm bậc Nhân chủ.</p>
+<p class="viet">“Này Chư Hiền, tôi nhân phước bố thí cho Tiên nhân kia một bát cơm mà được sanh vào dòng họ Thích như thế này, giàu có cùng tột, súc vật chăn nuôi vô số, phòng hộ, thực ấp, của cải vô lượng, châu báu đầy đủ.</p>
+<p class="viet">“Này Chư Hiền, tôi nhân phước bố thí cho Tiên nhân kia một bát cơm nên xả bỏ được địa vị chủ nhân của trăm ngàn thể nữ, vàng bạc và vô số những tài vật khác nữa, xuất gia học đạo.</p>
+<p class="viet">“Này Chư Hiền, tôi nhân bố thí cho Tiên nhân kia một bát cơm mà được vua chúa, vương thần, Bà-la-môn, cư sĩ và tất cả nhân dân thấy là tiếp đãi; bốn chúng Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc và Ưu-bà-di thấy thì kính trọng.</p>
+<p class="viet">“Này Chư Hiền, tôi nhân bố thí một bát cơm kia mà thường được người thỉnh cầu thọ nhận đồ ăn thức uống, áo chăn, đệm lông, thảm dệt, giường nệm, thuốc thang trị bệnh và các dụng cụ cần cho sự sống; không gì là không được thỉnh cầu. Lúc bấy giờ nếu tôi biết vị Sa-môn ấy là Bậc Vô Sở Trước Chân Nhân thì phước báo được thu hoạch chắc chắn gấp bội, thọ nhận đại quả báo công đức cực diệu, ánh sáng soi chiếu, thấu suốt rất rộng, rất lớn, cùng khắp.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nhờ phước một bát cơm ấy, ông bảy lần làm Thiên vương, bảy lần làm Nhân chủ, sanh vào dòng họ Thích giàu có, xả bỏ tất cả để xuất gia, được mọi người kính trọng và thường được thỉnh cúng dường các vật dụng.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Tôn giả A-na-luật, bậc Vô Sở Trước Chân Nhân, được chánh giải thoát, nói bài tụng rằng:</p>
+<p class="viet">Tôi nhớ, xưa nghèo nàn,</p>
+<p class="viet">Chỉ nhặt cỏ mà sống.</p>
+<p class="viet">Bớt phần, cúng Sa-môn</p>
+<p class="viet">Vô Hoạn tối thượng đức.</p>
+<p class="viet">Nhân đó sanh dòng Thích,</p>
+<p class="viet">Tên là A-na-luật.</p>
+<p class="viet">Hiểu rành về ca vũ;</p>
+<p class="viet">Làm nhạc, thường hoan hỷ.</p>
+<p class="viet">Tôi được gặp Thế Tôn</p>
+<p class="viet">Chánh giác, như cam lồ.</p>
+<p class="viet">Đã gặp, sanh tín tâm,</p>
+<p class="viet">Bỏ nhà đi học đạo.</p>
+<p class="viet">Tôi biết được đời trước,</p>
+<p class="viet">Biết chỗ sanh trước kia;</p>
+<p class="viet">Sanh Tam Thập Tam Thiên,</p>
+<p class="viet">Bảy lần trú ở đó.</p>
+<p class="viet">Đó bảy, đây cũng bảy;</p>
+<p class="viet">Thọ sanh mười bốn lần,</p>
+<p class="viet">Nhân gian và thiên thượng,</p>
+<p class="viet">Chưa từng đọa ác đạo.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-na-luật nói bài tụng: xưa nghèo, cúng Sa-môn Vô Hoạn, nhân đó sanh dòng Thích, gặp Thế Tôn mà xuất gia; mười bốn lần thọ sanh ở trời và người, chưa từng đọa ác đạo.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Nay biết rõ sanh tử,</p>
+<p class="viet">Nơi chúng sanh qua lại;</p>
+<p class="viet">Biết tâm người thị phi;</p>
+<p class="viet">Hiền thánh, năm lạc thú;</p>
+<p class="viet">Chứng năm chi thiền định,</p>
+<p class="viet">Thường định, tâm tĩnh mặc.</p>
+<p class="viet">Đã chứng đắc tịch tịnh</p>
+<p class="viet">Liền đắc tịnh thiên nhãn.</p>
+<p class="viet">Mục đích là học đạo;</p>
+<p class="viet">Viễn ly, bỏ gia đình;</p>
+<p class="viet">Nay ta đạt nghĩa ấy</p>
+<p class="viet">Được vào cảnh giới Phật.</p>
+<p class="viet">Ta không vui sự chết,</p>
+<p class="viet">Cũng chẳng mong sự sanh;</p>
+<p class="viet">Thời nào cũng tự tại,</p>
+<p class="viet">Kiến lập chánh niệm trí.</p>
+<p class="viet">Tỳ-da-ly, Trúc lâm,</p>
+<p class="viet">Ở đây, mạng ta dứt;</p>
+<p class="viet">Ngay dưới rừng trúc này,</p>
+<p class="viet">Nhập Vô dư Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bài tụng tiếp: nay ông biết rõ sanh tử của chúng sanh, chứng thiền định và tịnh thiên nhãn, đạt mục đích của người bỏ nhà học đạo; không vui sự chết, không mong sự sanh, và sẽ nhập Vô dư Niết-bàn dưới rừng trúc ở Tỳ-da-ly.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn ở chỗ tĩnh tọa, bằng thiên nhĩ thanh tịnh vượt xa hơn người thường, nghe các Tỳ-kheo sau bữa ăn trưa tụ tập tại giảng đường cùng bàn luận về vấn đề ấy. Nghe xong, vào buổi xế chiều, Đức Thế Tôn rời chỗ tĩnh tọa đứng dậy, đi đến giảng đường, trải chỗ ngồi trước chúng Tỳ-kheo mà ngồi, rồi hỏi rằng:</p>
+<p class="viet">“Này các Tỳ-kheo, hôm nay các ngươi vì chuyện gì mà tụ tập tại giảng đường?”</p>
+<p class="viet">Các Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay vì Tôn giả A-na-luật nhân chuyện quá khứ mà thuyết pháp nên chúng con tụ tập tại giảng đường.”</p>
+<p class="viet">Rồi thì, Đức Thế Tôn nói:</p>
+<p class="viet">“Bây giờ các ngươi có muốn nghe nhân chuyện vị lai mà Phật thuyết pháp chăng?”</p>
+<p class="viet">Các Tỳ-kheo thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nay thật đúng thời. Bạch Thiện Thệ, nay thật đúng thời. Nếu Thế Tôn nhân chuyện vị lai mà thuyết pháp cho các Tỳ-kheo, thì các Tỳ-kheo sau khi nghe sẽ khéo thọ trì.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này các Tỳ-kheo, hãy lắng nghe và khéo mà thọ trì, suy nghĩ, ghi nhớ! Ta phân biệt diễn thuyết rộng rãi cho các ngươi.”</p>
+<p class="viet">Bấy giờ các Tỳ-kheo vâng lời ngồi nghe. Đức Thế Tôn nói:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bằng thiên nhĩ, Đức Thế Tôn nghe cuộc bàn luận, đến giảng đường hỏi chuyện. Các Tỳ-kheo thưa Tôn giả A-na-luật nhân chuyện quá khứ thuyết pháp; Ngài hỏi họ có muốn nghe Ngài nhân chuyện vị lai mà thuyết pháp không, và các vị xin lắng nghe.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các Tỳ-kheo, một thời gian lâu xa ở vị lai, sẽ có lúc mà nhân dân thọ đến tám vạn tuổi. Lúc con người thọ đến tám vạn tuổi thì châu Diêm-phù này giàu có cùng tột, an lạc cùng tột, dân chúng đông đúc, thôn ấp gần nhau bằng khoảng cách của con gà bay.</p>
+<p class="viet">“Này các Tỳ-kheo, lúc con người thọ đến tám vạn tuổi thì con gái đến năm trăm tuổi mới lấy chồng.</p>
+<p class="viet">“Này các Tỳ-kheo, lúc con người thọ tám vạn tuổi thì chỉ những bệnh như thế này: nóng, lạnh, đại tiểu tiện, tham dục, ăn uống, già và ngoài ra không có tai họa nào khác.</p>
+<p class="viet">Này các Tỳ-kheo, lúc con người thọ tám vạn tuổi có vua tên là Loa, là Chuyển luân vương, thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại, là Pháp vương theo đúng như pháp, thành tựu bảy báu. Bảy báu là: xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Đó là bảy báu. vua có đầy đủ một ngàn người con trai, dung mạo khôi ngô, dũng mãnh, không khiếp sợ, hàng phục được địch quân. vua thống lĩnh quả đất này cho đến bờ biển, không dùng đao gậy mà chỉ đem pháp để trị hóa, khiến dân chúng được an lạc. Có cây phướn bằng vàng lớn, được trang hoàng bằng các thứ châu báu, treo cao một ngàn khuỷu tay, chu vi mười tám khuỷu tay, sẽ do vua dựng lên. Sau khi dựng xong, ngay phía dưới tổ chức bố thí cho Sa-môn, Bà-la-môn, người nghèo khổ cô độc từ các phương xa lại xin, đem đồ ăn thức uống, áo chăn, xe cộ, tràng hoa, bột hoa, bột hương, nhà cửa, giường nệm, đệm lông, khăn quấn và cung cấp dầu đèn... Sau khi bố thí như vậy, vua cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo. Mục đích mà thiện gia nam tử kia cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo, duy chỉ cầu đắc vô thượng phạm hạnh, ngay trong đời này mà tự tri tự giác, tự thân chứng ngộ, thành tựu và an trú, biết như thật rằng: Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật kể về thời vị lai, khi người thọ tám vạn tuổi: cõi Diêm-phù giàu có, an lạc, đông đúc; con gái năm trăm tuổi mới lấy chồng; chỉ có vài bệnh như nóng, lạnh, tham dục, già. Khi ấy có vua Loa là Chuyển luân vương, thành tựu bảy báu.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ có Tôn giả A-di-đa đang ngồi trong chúng. Tôn giả A-di-đa từ chỗ ngồi đứng dậy, kéo lệch tay áo đang mặc, chắp tay hướng về Đức Phật mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn! Một thời gian lâu dài ở vị lai, lúc con người thọ đến tám vạn tuổi, con sẽ có thể được làm vua, hiệu là Loa, là Chuyển luân vương, thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại, là vị Pháp vương theo đúng như pháp, thành tựu bảy báu. Bảy báu là xe báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu, đó là bảy báu. Con sẽ có đủ một ngàn người con dung mạo khôi ngô, dũng mãnh không khiếp sợ, hàng phục được địch quân. Con sẽ thống lĩnh trọn quả đất này cho đến biển cả, không dùng dao gậy, chỉ đem pháp giáo hóa, khiến cho nhân dân an lạc. Con sẽ có cây phướn lớn bằng vàng, được trang hoàng bằng các loại châu báu, treo cao một ngàn khuỷu tay, do con dựng lên. Sau khi dựng xong, ngay bên dưới, tổ chức bố thí cho hàng Sa-môn, Bà-la-môn, kẻ khốn khổ cô độc từ phương xa lại xin, đem đồ ăn thức uống, áo chăn, xe cộ, tràng hoa, bột hương, nhà cửa, giường nệm, nệm lông, khăn quấn và cung cấp đèn dầu. Sau khi bố thí xong, con liền cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, xuất gia học đạo. Con sẽ vì mục đích mà thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo, duy chỉ cầu đắc vô thượng phạm hạnh, ngay trong đời này mà tự tri tự giác, tự thân chứng ngộ, thành tựu và an trú, biết như thật rằng: Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.”</p>
 <p class="viet">Bấy giờ Đức Thế Tôn quở Tôn giả A-di-đa rằng:</p>
-<p class="viet">“Ngươi là kẻ ngu si, chỉ nên chết thêm một lần, sao lại mong một lần tái sanh nữa?</p>
-<span class="kinh-cite">MA 66 - T26 0510a18–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
-</div></div>
+<p class="viet">“Ngươi là kẻ ngu si, chỉ nên chết thêm một lần, sao lại mong một lần tái sanh nữa? Vì sao như thế? Vì ngươi nghĩ rằng: Bạch Thế Tôn! Một thời gian lâu dài ở vị lai, lúc con người thọ đến tám vạn tuổi, con có thể được làm vua, hiệu là Loa, là Chuyển luân vương, thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại, là vị Pháp vương theo đúng như pháp, thành tựu bảy báu. Bảy báu là xe báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu, đó là bảy báu. Con có đủ một ngàn người con dung mạo khôi ngô, dũng mãnh không khiếp sợ, hàng phục được địch quân. Con thống lĩnh trọn quả đất này cho đến biển cả, không dùng dao gậy, chỉ đem pháp giáo hóa, khiến cho nhân dân an lạc. Con có cây phướn lớn bằng vàng, được trang hoàng bằng các loại châu báu, treo cao một ngàn khuỷu tay, do con dựng lên. Sau khi dựng xong, ngay bên dưới, tổ chức bố thí cho hàng Sa-môn, Bà-la-môn, kẻ khốn khổ cô độc từ phương xa lại xin, đem đồ ăn thức uống, áo chăn, xe cộ, tràng hoa, bột hương, nhà cửa, giường nệm, nệm lông, khăn quấn và cung cấp đèn dầu. Sau khi bố thí xong, con liền cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, xuất gia học đạo. Con vì mục đích mà thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo, duy chỉ cầu đắc vô thượng phạm hạnh, ngay trong đời này mà tự tri tự giác, tự thân chứng ngộ, thành tựu và an trú, biết như thật rằng: Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.”</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Này A-di-đa! Một thời gian lâu dài ở vị lai, ngươi sẽ làm vua hiệu là Loa, một vị Chuyển luân vương, thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại, là vị Pháp vương theo đúng như pháp, thành tựu bảy báu. Bảy báu đó là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu và tướng quân báu, đó là bảy báu. Ngươi sẽ có đủ một ngàn người con dung mạo khôi ngô, dũng mãnh không khiếp sợ, hàng phục được địch quân. Ngươi sẽ thống lĩnh toàn quả đất này cho đến biển cả, không dùng dao gậy, chỉ đem pháp giáo hóa khiến cho nhân dân an lạc. Ngươi sẽ có một cây phướn lớn bằng vàng, được trang hoàng bằng các loại châu báu, dựng cao một ngàn khuỷu tay, do ngươi dựng lên. Sau khi dựng lên, ngay bên dưới, tổ chức bố thí cho hàng Sa-môn, Bà-la-môn, kẻ cùng khổ, cô độc từ các phương xa lại xin; đem đồ ăn, thức uống, áo chăn, xe cộ, tràng hoa, bột hoa, bột hương, nhà cửa, giường nệm, nệm lông, khăn quấn, cung cấp đèn dầu... Sau khi bố thí xong, ngươi liền cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo. Ngươi vì mục đích mà thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, chỉ vì cầu vô thượng phạm hạnh, ngay trong đời hiện tại mà tự tri, tự giác, tự thân chứng đắc, thành tựu và an trú, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Phật khen Di-lặc
+Tôn giả A-di-đa đứng dậy nguyện được làm vua Loa. Đức Thế Tôn quở là ngu si, chỉ nên chết thêm một lần sao lại mong tái sanh, nhưng rồi Ngài cũng thọ ký rằng A-di-đa sẽ làm vua Loa.
 
-Phật nói tiếp: thời ấy sẽ có Phật hiệu Di-lặc. Tỳ-kheo Di-lặc đứng dậy nguyện được thành Phật ấy.
+### Đoạn 9
 
-<div class="kinh"><div class="kinh-head">Phát tâm cực diệu - MA 66</div><div class="kinh-body">
-<p class="han">世尊歎彌勒曰：「善哉，善哉！彌勒！汝發心極妙，謂領大眾。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn thán di lặc viết: “Thiện tai, thiện tai! Di lặc! Nhữ phát tâm cực diệu, vị lĩnh đại chúng.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Một thời gian lâu dài ở thời vị lai, lúc con người thọ tám vạn tuổi sẽ có Đức Phật hiệu là Di-lặc, Như Lai Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn; cũng như hôm nay Ta đã thành vị Như Lai Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.</p>
+<p class="viet">“Đức Phật ấy ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ. Cũng như hôm nay Ta ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ.</p>
+<p class="viet">“Đức Phật ấy sẽ thuyết pháp, phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh. Cũng như Ta hôm nay, thuyết pháp phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh.</p>
+<p class="viet">“Đức Phật ấy sẽ quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi, hiển hiện. Cũng như Ta hôm nay quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi, hiển hiện.</p>
+<p class="viet">“Đức Phật ấy sẽ có vô lượng trăm ngàn chúng Tỳ-kheo, cũng như Ta hôm nay có vô lượng trăm ngàn chúng Tỳ-kheo.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói thời ấy sẽ có Đức Phật hiệu Di-lặc, tự chứng đắc, thuyết pháp đầu giữa cuối đều vi diệu, quảng diễn phạm hạnh, có vô lượng trăm ngàn Tỳ-kheo, cũng như Ngài hôm nay.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Tôn giả Di-lặc đang ở trong chúng ấy, từ chỗ ngồi đứng dậy, kéo lệch áo đang mặc, vòng tay hướng về Đức Phật, thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn! Một thời gian lâu dài ở thời vị lai, lúc con người thọ mạng đến tám vạn tuổi, con sẽ thành Phật hiệu là Di-lặc Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Cũng như bây giờ Đức Thế Tôn là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.</p>
+<p class="viet">“Con sẽ ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ. Cũng như hôm nay Thế Tôn ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ.</p>
+<p class="viet">“Con sẽ thuyết pháp, phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh. Cũng như Thế Tôn hôm nay, thuyết pháp phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh.</p>
+<p class="viet">“Con sẽ quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi, hiển hiện. Cũng như Thế Tôn hôm nay quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi hiển hiện.</p>
+<p class="viet">“Con sẽ có vô lượng trăm ngàn chúng Tỳ-kheo, cũng như hiện giờ Thế Tôn có vô lượng trăm ngàn chúng Tỳ-kheo.”</p>
 <p class="viet">Bấy giờ Đức Thế Tôn tán thán Tôn giả Di-lặc rằng:</p>
-<p class="viet">“Lành thay! Lành thay! Di-lặc, ngươi phát tâm cực diệu là dẫn lãnh đại chúng.</p>
-<span class="kinh-cite">MA 66 - T26 0510c27–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
-</div></div>
+<p class="viet">“Lành thay! Lành thay! Di-lặc, ngươi phát tâm cực diệu là dẫn lãnh đại chúng. Lý do vì sao? Vì ngươi đã nghĩ:</p>
+<p class="viet">“—Bạch Thế Tôn! Một thời gian lâu dài ở thời vị lai, lúc con người thọ mạng đến tám vạn tuổi, con sẽ thành Phật hiệu là Di-lặc Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện thệ, Thế gian giải, Vô thượng sĩ, Điều Ngự Trượng Phu, Thiên nhân sư, Phật, Thế Tôn. Cũng như bây giờ Đức Thế Tôn là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Con sẽ ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ. Cũng như hôm nay Thế Tôn ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ. Con sẽ thuyết pháp, phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh. Cũng như Thế Tôn hôm nay, thuyết pháp phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh. Con sẽ quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi, hiển hiện. Cũng như Thế Tôn hôm nay quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi hiển hiện.”</p>
+<p class="viet">Đức Phật lại nói:</p>
+<p class="viet">“Này Di-lặc, vào một thời gian lâu dài ở thời vị lai, lúc con người thọ đến tám vạn tuổi, ngươi sẽ thành Phật hiệu là Di-lặc Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Giống như Ta hiện nay là Như Lai Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.</p>
+<p class="viet">“Ngươi sẽ ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ. Cũng như hôm nay Ta ở trong đời này gồm Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người cho đến trời, mà tự tri tự giác, tự thân chứng đắc, thành tựu và an trụ.</p>
+<p class="viet">“Ngươi sẽ thuyết pháp, phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh. Cũng như Ta hôm nay, thuyết pháp phần đầu vi diệu, phần giữa vi diệu và phần sau cũng vi diệu, có nghĩa, có văn, hiển hiện phạm hạnh đầy đủ thanh tịnh.</p>
+<p class="viet">“Ngươi sẽ quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi, hiển hiện. Cũng như Ta hôm nay quảng diễn, lưu bố phạm hạnh với những đại hội vô lượng, từ người cho đến trời, khéo phát khởi hiển hiện.</p>
+<p class="viet">“Ngươi sẽ có vô lượng trăm ngàn chúng Tỳ-kheo, cũng như hiện giờ Ta có vô lượng trăm ngàn chúng Tỳ-kheo.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Tấm y dệt chỉ vàng
+Tôn giả Di-lặc đứng dậy nguyện sẽ thành Phật hiệu Di-lặc như vậy. Đức Thế Tôn tán thán tâm nguyện cực diệu ấy và thọ ký cho Tôn giả đúng như lời nguyện.
 
-<div class="kinh"><div class="kinh-head">Y chỉ vàng - MA 66</div><div class="kinh-body">
-<p class="han">尊者阿難執拂侍佛。於是，世尊迴顧告曰：「阿難！汝取金縷織成衣來，我今欲與彌勒比丘。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan chấp phất thị Phật. Ư thị, Thế Tôn hồi cố cáo viết: “A-nan! Nhữ thủ kim lũ chức thành y lai, ngã kim dục dữ di lặc Tỳ-kheo. ”</p>
-<p class="han">爾時，尊者阿難受世尊教，即取金縷織成衣來，授與世尊。於是，世尊從尊者阿難受此金縷織成衣已，告曰：「彌勒！汝從如來取此金縷織成之衣，施佛、法、眾。所以者何？彌勒！諸如來、無所著、等正覺，為世間護，求義及饒益，求安隱快樂。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả A-nan thọ Thế Tôn giáo, tức thủ kim lũ chức thành y lai, thụ dữ Thế Tôn. Ư thị, Thế Tôn tùng (thung, tung, tòng, túng, tụng) tôn giả A-nan thọ thử kim lũ chức thành y dĩ, cáo viết: “Di lặc! Nhữ tùng Như Lai thủ thử kim lũ chức thành chi y, thí (thi, dị, thỉ) Phật, pháp, chúng. Sở dĩ giả hà? Di lặc! Chư Như Lai, vô sở trước (trứ), đẳng chính giác, vi (vy, vị) thế gian hộ, cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo). ”</p>
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Bấy giờ, Tôn giả A-nan cầm quạt đứng hầu Phật. Lúc đó, Đức Thế Tôn quay lại bảo:</p>
 <p class="viet">“Này A-nan, ngươi hãy lấy tấm y được dệt bằng sợi tơ vàng dệt mang lại đây. Nay Ta muốn cho Tỳ-kheo Di-lặc.”</p>
 <p class="viet">Bấy giờ Tôn giả A-nan vâng lời Đức Thế Tôn, liền lấy tấm y được dệt bằng sợi tơ vàng dệt mang lại trao cho Đức Thế Tôn. Sau khi Đức Thế Tôn nhận tấm y được dệt bằng chỉ vàng từ Tôn giả A-nan, Ngài bảo:</p>
 <p class="viet">“Này Di-lặc, ngươi hãy nhận tấm y được dệt bằng chỉ vàng này từ Như Lai mà bố thí cho Phật, Pháp và Đại chúng. Lý do vì sao? Này Di-lặc, các Đức Như Lai Vô Sở Trước, Đẳng Chánh Giác vì muốn cứu hộ thế gian và mong cầu thiện lợi và hữu ích, mong an ổn khoái lạc.”</p>
-<span class="kinh-cite">MA 66 - T26 0511a29–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
-</div></div>
+<p class="viet">Bấy giờ Tôn giả Di-lặc nhận lấy tấm y dệt bằng chỉ vàng từ Đức Như Lai xong, liền dâng cúng cho Phật, Pháp và Đại chúng.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ma Ba-tuần đến quấy
+Đức Thế Tôn bảo Tôn giả A-nan mang tấm y dệt chỉ vàng, trao cho Di-lặc để Tôn giả đem cúng dường Phật, Pháp và Đại chúng. Tôn giả Di-lặc nhận và dâng cúng.
 
-Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần đáp bằng cõi Di-lặc. Bài đáp cuối:
+### Đoạn 12
 
-<div class="kinh"><div class="kinh-head">Bài kệ cuối - MA 66</div><div class="kinh-body">
-<p class="han">彼為必度岸，如鳥破網出，得禪自在遊，具樂常歡喜，汝魔必當知，我已相降伏。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ vi (vy, vị) tất độ (đạc) ngạn, như điểu phá võng xuất, đắc thiền tự tại du, cụ lạc (nhạc, nhạo) thường hoan hỷ, nhữ ma tất đương (đáng) tri, ngã dĩ tương (tướng) hàng (giáng) phục. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc ấy Ma Ba-tuần liền nghĩ: “Sa-môn Cù-đàm này đang trú tại Ba-la-nại, ở trong vườn Lộc dã, Tiên nhân trú xứ. Vị ấy nhân chuyện vị lai mà thuyết pháp cho các đệ tử. Ta hãy đến đấy để gây nhiễu loạn.”</p>
+<p class="viet">Rồi Ma Ba-tuần đi đến chỗ Đức Phật, hướng về Ngài và nói bài tụng rằng:</p>
+<p class="viet">Người ấy tất sẽ được</p>
+<p class="viet">Dung mạo diệu đệ nhất;</p>
+<p class="viet">Thân tràng hoa anh lạc,</p>
+<p class="viet">Ngọc sáng đeo cánh tay.</p>
+<p class="viet">Nếu ở thành Kê-đầu,</p>
+<p class="viet">Trong bờ cõii vua Loa.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn nghĩ rằng: “Ma Ba-tuần này đến chỗ Ta muốn gây nhiễu loạn.” Đức Thế Tôn sau khi đã biết là Ma Ba-tuần liền nói bài tụng:</p>
+<p class="viet">Người ấy tất sẽ được</p>
+<p class="viet">Tối Thắng Lâm không nghi ngại</p>
+<p class="viet">Dứt sanh, lão, bệnh, tử;</p>
+<p class="viet">Vô lậu, việc làm xong.</p>
+<p class="viet">Ai tu hành phạm hạnh,</p>
+<p class="viet">Sẽ ở cõi Di-lặc.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ma Ba-tuần đến quấy nhiễu, nói tụng rằng người ấy sẽ được dung mạo đẹp, đeo ngọc, ở cõi vua Loa. Đức Thế Tôn đáp rằng người ấy sẽ dứt sanh lão bệnh tử, vô lậu, ai tu phạm hạnh sẽ ở cõi Di-lặc.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Ma Ba-tuần lại nói bài kệ:</p>
+<p class="viet">Người ấy tất sẽ được</p>
+<p class="viet">Y phục tối thượng diệu;</p>
+<p class="viet">Thân ướp trầm chiên-đàn,</p>
+<p class="viet">Tay chân đầy châu ngọc;</p>
+<p class="viet">Nếu ở thành Kê-đầu</p>
+<p class="viet">Sẽ ở cõi Loa vương.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn lại nói bài tụng:</p>
+<p class="viet">Người ấy tất sẽ được</p>
+<p class="viet">Vô chủ và vô gia;</p>
+<p class="viet">Tay không cầm vàng ngọc,</p>
+<p class="viet">Vô vi, không sầu não;</p>
+<p class="viet">Nếu tu hành phạm hạnh,</p>
+<p class="viet">Sẽ ở cõi Di-lặc.</p>
+<p class="viet">Ma Ba-tuần lại nói bài tụng:</p>
+<p class="viet">Người kia tất sẽ được</p>
+<p class="viet">Danh, tài, ẩm thực diệu;</p>
+<p class="viet">Khéo hiểu rành ca vũ,</p>
+<p class="viet">Tạo nhạc, thường hoan hỷ;</p>
+<p class="viet">Sẽ ở cõi Loa vương.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn lại nói bài tụng:</p>
 <p class="viet">Người ấy tất qua bờ;</p>
 <p class="viet">Như chim phá lưới ra;</p>
 <p class="viet">Chứng trụ thiền tự tại;</p>
 <p class="viet">Đủ lạc, thường hoan hỷ.</p>
 <p class="viet">Này Ma, ngươi nên biết,</p>
 <p class="viet">Ta đã hàng phục ngươi.</p>
-<span class="kinh-cite">MA 66 - T26 0511c06–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Ma lại tụng về y phục đẹp, châu ngọc, danh tài, ca vũ ở cõi vua Loa; Đức Thế Tôn lần lượt đáp rằng người tu phạm hạnh không nhà, không vàng ngọc, qua bờ như chim phá lưới, và Ngài đã hàng phục Ma.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 66 ¶59</div><div class="kinh-body">
-<p class="viet">Tôn giả Di-lặc, A-di-đa, A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 66 - T26 0508c11–0511c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 14
 
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó Ma vương lại nghĩ: “Thế Tôn biết ta. Thiện Thệ biết ta.” Nghĩ vậy, nó buồn bã, sầu não, không thể ở lại, liền biến mất, không thấy ở chỗ ấy nữa.</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả Di-lặc, A-di-đa, A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ma biết Thế Tôn đã biết mình, sầu não biến mất. Tôn giả Di-lặc, A-di-đa, A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

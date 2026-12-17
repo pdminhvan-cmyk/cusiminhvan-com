@@ -40,64 +40,116 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 35 - T26 0475c18–0477b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>)</span>
 </div></div>
 
-## Tám điều của biển lớn
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Điều thứ nhất của biển - MA 35</div><div class="kinh-body">
-<p class="han">世尊復問曰：「婆羅邏！大海中有幾未曾有法，令諸阿修羅見已樂中。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn phục (phúc) vấn viết: “Bà la la! Đại hải trung (trúng) hữu kỷ vị tằng hữu pháp, lệnh (linh) chư a tu la kiến (hiện) dĩ lạc (nhạc, nhạo) trung. ”</p>
-<p class="han">婆羅邏答曰：「世尊！我大海中有八未曾有法，令諸阿修羅見已樂中。云何為八？世尊！我大海從下至上，周迴漸廣，均調轉上，以成於岸，其水常滿，未曾流出。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà la la đáp viết: “Thế Tôn! Ngã đại hải trung (trúng) hữu bát vị tằng hữu pháp, lệnh (linh) chư a tu la kiến (hiện) dĩ lạc (nhạc, nhạo) trung. Vân hà vi (vy, vị) bát? Thế Tôn! Ngã đại hải tùng (thung, tung, tòng, túng, tụng) hạ chí thượng, chu hồi tiệm quảng, quân (vận) điều (điệu) chuyển thượng, dĩ thành ư ngạn, kỳ thủy thường mãn, vị tằng lưu xuất.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-lan-nhã, trong vườn Hoàng lô.</p>
+<p class="viet">Bấy giờ vua A-tu-la là Bà-la-la con trai của Mâu-lê-già A-tu-la, sắc tướng uy nghi, ánh sáng chói rực, vào lúc đêm gần sáng, đi đến chỗ Phật, đảnh lễ dưới chân Thế Tôn rồi ngồi sang một bên.</p>
+<p class="viet">Đức Thế Tôn hỏi rằng:</p>
+<p class="viet">“Này Bà-la-la, phải chăng trong đại hải, A-tu-la không bị các sự suy thối này, là tuổi thọ của A-tu-la, sắc tướng của A-tu-la, sự hoan lạc của A-tu-la, sức mạnh của A-tu-la? Các A-tu-la cũng thích sống trong đại hải chăng?”</p>
+<p class="viet">Vua A-tu-la là Bà-la-la con trai của Mâu-lê-già A-tu-la trả lời rằng:</p>
+<p class="viet">“Bạch Thế Tôn, các A-tu-la của con ở trong đại hải không bị các sự suy thối này, là tuổi thọ của A-tu-la, sắc tướng của A-tu-la, sự hoan lạc của A-tu-la, sức mạnh của A-tu-la. Các A-tu-la thích sống trong đại hải.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại vườn Hoàng lô xứ Tì-lan-nhã, vua A-tu-la Bà-la-la đến lễ Phật lúc gần sáng. Thế Tôn hỏi A-tu-la sống trong đại hải có bị suy thối về tuổi thọ, sắc tướng, hoan lạc, sức mạnh không; vua đáp không, và các A-tu-la thích sống ở đó.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Thế Tôn lại hỏi:</p>
 <p class="viet">“Này Bà-la-la, trong đại hải có mấy pháp vị tằng hữu, khiến cho các A-tu-la thấy vậy nên thích sống trong ấy?”</p>
 <p class="viet">Bà-la-la trả lời rằng:</p>
 <p class="viet">“Trong đại hải của con có tám pháp vị tằng hữu, khiến cho các A-tu-la thấy vậy nên thích sống trong ấy. Những gì là tám?</p>
-<p class="viet">“Bạch Thế Tôn, đại hải của con từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài.</p>
-<span class="kinh-cite">MA 35 - T26 0475c27–0476a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Bảy điều còn lại: thủy triều không sai thời; sâu không đáy, rộng không bờ; nước cùng một vị mặn; nhiều châu báu; là chỗ ở của các loài thần lớn, có thân đến bảy trăm do-tuần; không dung tử thi, qua đêm gió đẩy vào bờ; năm sông lớn chảy vào thì bỏ tên cũ, gọi chung là biển.
+Thế Tôn hỏi đại hải có mấy pháp vị tằng hữu khiến A-tu-la thích sống. Vua đáp có tám.
 
-## Tám điều của chánh pháp luật
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Học dần - MA 35</div><div class="kinh-body">
-<p class="han">我正法、律中亦有八未曾有法，令諸比丘見已樂中。云何為八？婆羅邏！如大海從下至上，周迴漸廣，均調轉上，以成於岸，其水常滿，未曾流出。婆羅邏！我正法、律亦復如是，漸作漸學，漸盡漸教。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã chính pháp, luật trung (trúng) diệc hữu bát vị tằng hữu pháp, lệnh (linh) chư Tỳ-kheo kiến (hiện) dĩ lạc (nhạc, nhạo) trung. Vân hà vi (vy, vị) bát? Bà la la! Như đại hải tùng (thung, tung, tòng, túng, tụng) hạ chí thượng, chu hồi tiệm quảng, quân (vận) điều (điệu) chuyển thượng, dĩ thành ư ngạn, kỳ thủy thường mãn, vị tằng lưu xuất. Bà la la! Ngã chính pháp, luật diệc phục (phúc) như thị, tiệm tác tiệm học, tiệm tận tiệm giáo.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, đại hải của con từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ nhất trong đại hải của con: đại hải của con từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài. Các A-tu-la thấy vậy bèn thích sống ở trong đó.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, thủy triều trong đại hải của con chưa từng sai thời. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ hai trong đại hải của con: thủy triều trong đại hải của con chưa từng sai thời. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, nước trong đại hải của con rất sâu không có đáy, rất rộng không thấy bờ. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ ba trong đại hải của con: nước trong đại hải của con rất không sâu có đáy, rất rộng không thấy bờ. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, nước trong đại hải của con đều cùng một vị. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ tư trong đại hải của con: nước trong đại hải của con cùng một vị. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đáy biển thoai thoải dần lên bờ, nước luôn đầy; thủy triều không sai thời; nước sâu không đáy, rộng không bờ; nước cùng một vị.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, bạch Thế Tôn, trong đại hải của con có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Tên của các trân bảo đó là vàng, bạc, thủy tinh, lưu ly, ma ni, trân châu, bích ngọc, bạch kha, loa bích, san hô, hổ phách, mã não, đồi mồi, đá đỏ, tuyền châu. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ năm trong đại hải của con: trong đại hải của con có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Tên của các trân bảo đó là vàng, bạc, thủy tinh, lưu ly, ma ni, trân châu, bích ngọc, bạch kha, loa bích, san hô, hổ phách, mã não, đồi mồi, đá đỏ, tuyền châu. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, đại hải là chỗ cư trú của các vị thần lớn. Những vị thần đó tên là A-tu-la, Kiền-thát-bà, La-sát, cá kình, rùa, cá sấu, Bà-lưu-nê, Đế-nghê, Đế-nghê-già-la, Đề-đế-nghê-già-la. Lại nữa, trong đại hải, rất kỳ lạ, rất đặc biệt, có chúng sanh thân thể tới một trăm do-tuần, hai trăm do-tuần, cho đến ba trăm do-tuần, bảy trăm do-tuần mà thân vẫn ở trong đại hải. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ sáu trong đại hải của con: có những vị thần cư trú trong đại hải của con; những vị thần đó tên là A-tu-la, Kiền-thát-bà, La-sát, cá kình, rùa, cá sấu, Bà-lưu-nê, Đế-nghê, Đế-nghê-già-la, Đề-đế-nghê-già-la. Lại nữa, trong đại hải, rất kỳ lạ, rất đặc biệt, có chúng sanh thân thể tới một trăm do-tuần, hai trăm do-tuần, cho đến ba trăm do-tuần, bảy trăm do-tuần mà thân vẫn ở trong đại hải. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, đại hải của con thanh tịnh không dung chứa tử thi. Nếu có người nào mạng chung thì qua một đêm gió liền thổi tấp vào bờ. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ bảy trong đại hải của con: đại hải của con thanh tịnh không dung chứa tử thi. Nếu có người nào mạng chung thì qua một đêm gió liền thổi tấp vào bờ. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, trong đại hải của con thuộc về châu Diêm-phù có năm sông lớn, là Hằng-già, Diêu-vưu-na, Xa-lao-phù, A-di-la-ba-đề, Ma-xí. Tất cả đều chảy vào đại hải. Chảy vào đó rồi, thảy đều bỏ tên cũ, gọi chung là đại hải. Bạch Thế Tôn, đây là pháp vị tằng hữu thứ tám trong đại hải của con: trong đại hải của con thuộc về châu Diêm-phù có năm sông lớn, là Hằng-già, Diêu-vưu-na, Xa-lao-phù, A-di-la-ba-đề, Ma-xí. Tất cả đều chảy vào đại hải. Chảy vào đó rồi, thảy đều bỏ tên cũ, gọi chung là đại hải. Các A-tu-la thấy vậy bèn thích sống trong đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biển chứa nhiều trân bảo, là chỗ ở của các thần lớn và chúng sanh thân dài đến bảy trăm do-tuần. Biển không dung chứa tử thi, và năm sông lớn chảy vào thì đều bỏ tên cũ, gọi chung là đại hải.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, đó là tám vị tằng hữu trong đại hải của con. Các A-tu-la thấy vậy nên thích sống trong ấy.</p>
+<p class="viet">“Bạch Thế Tôn, trong Chánh pháp luật của Thế Tôn có mấy pháp vị tằng hữu, khiến cho các Tỳ-kheo thấy được bèn hoan lạc trong đó?”</p>
+<p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Này Bà-la-la, trong Chánh pháp luật của ta cũng có tám pháp vị tằng hữu, khiến cho các Tỳ-kheo thấy được bèn hoan lạc trong đó. Những gì là tám?</p>
-<p class="viet">“Này Bà-la-la, giống như đại hải, từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, dần dần thực hành, dần dần học tập, dần dần đoạn trừ và dần dần giáo hóa.</p>
-<span class="kinh-cite">MA 35 - T26 0476b21–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Một vị - MA 35</div><div class="kinh-body">
-<p class="han">如大海水鹹，皆同一味，婆羅邏！我正法、律亦復如是，無欲為味，覺味、息味及道味。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như đại hải thủy giảm (hàm), giai đồng nhất vị, bà la la! Ngã chính pháp, luật diệc phục (phúc) như thị, vô dục vi (vy, vị) vị, giác (giáo) vị, tức vị cập đạo vị.</p>
-<p class="viet">“Lại nữa, này Bà-la-la, giống như nước trong đại hải cùng một vị mặn. Này Bà-la-la, Chánh pháp của ta cũng giống như vậy, chỉ có một vị là vị vô dục, vị giác, vị tịch tĩnh và vị đạo.</p>
-<span class="kinh-cite">MA 35 - T26 0476c11–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+Vua hỏi lại Chánh pháp luật có mấy pháp vị tằng hữu khiến các Tỳ-kheo hoan lạc. Thế Tôn đáp cũng có tám.
 
-Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm xứ](/tra-cuu/tu-niem-xu/), bốn chánh cần, bốn như ý túc, năm căn, năm lực, [bảy giác chi](/tra-cuu/that-giac-chi/), [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/). Các "thần lớn" của pháp là [bốn đôi tám bậc Thánh](/tra-cuu/tu-thanh-chung/), từ hướng Tu-đà-hoàn đến A-la-hán.
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Không dung tử thi - MA 35</div><div class="kinh-body">
-<p class="han">如大海清淨，不受死屍，若有命終者，過夜風便吹著岸上。婆羅邏！我正法、律亦復如是，聖眾清淨，不受死尸。若有不精進人惡生，非梵行稱梵行，非沙門稱沙門，彼雖墮在聖眾之中，然去聖眾遠，聖眾亦復去離彼遠。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như đại hải thanh tịnh, bất thọ tử thi, nhược hữu mạng chung giả, quá dạ phong tiện xuy trước (trứ) ngạn thượng. Bà la la! Ngã chính pháp, luật diệc phục (phúc) như thị, thánh chúng thanh tịnh, bất thọ tử thi. Nhược hữu bất tinh tiến nhân ác (ố, ô) sinh, phi phạm hạnh (hành, hàng, hạng) xưng (xứng) phạm hạnh, phi Sa-môn xưng Sa-môn, bỉ tuy đọa tại thánh chúng chi trung (trúng), nhiên khứ thánh chúng viễn, thánh chúng diệc phục khứ ly bỉ viễn.</p>
-<p class="viet">“Lại nữa, này Bà-la-la, giống như đại hải thanh tịnh không dung chứa tử thi, nếu có người mạng chung trong biển, thì qua một đêm, gió sẽ thổi tấp vào bờ. Này Bà-la-la, Chánh pháp luật của ta cũng giống như vậy, Thánh chúng thanh tịnh không dung chứa tử thi. Nếu có người nào không tinh tấn, sanh ra điều ác, phi phạm hạnh mà xưng là phạm hạnh, phi Sa-môn mà xưng là Sa-môn; người ấy dù ở trong Thánh chúng, nhưng cách Thánh chúng rất xa; Thánh chúng cũng lại cách người ấy rất xa.</p>
-<span class="kinh-cite">MA 35 - T26 0477a10–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà-la-la, giống như đại hải, từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, dần dần thực hành, dần dần học tập, dần dần đoạn trừ và dần dần giáo hóa. Này Bà-la-la, đây là pháp vị tằng hữu thứ nhất trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: trong chánh pháp Ta dần dần thực hành, dần dần học, dần dần đoạn trừ và dần dần giáo hóa.</p>
+<p class="viet">“Lại nữa, này Bà-la-la, giống như thủy triều trong đại hải chưa từng sai thời. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, những cấm giới được thi thiết cho Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di; các thiện nam tử ấy dù cho đến mạng chung cũng không phạm giới. Này Bà-la-la, đây là pháp vị tằng hữu thứ hai trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: trong Chánh pháp luật của Ta những cấm giới được thi thiết cho Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di; các thiện nam tử ấy dù cho đến mạng chung cũng không phạm giới.</p>
+<p class="viet">“Lại nữa, này Bà-la-la, giống như nước trong đại hải rất sâu không đáy, rộng không thấy bờ. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, các pháp rất sâu không đáy, rất rộng không thấy bờ. Này Bà-la-la đây là pháp vị tằng hữu thứ ba trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: Chánh pháp luật của Ta rất sâu không có đáy, rất rộng không thấy bờ.</p>
+<p class="viet">“Lại nữa, này Bà-la-la, giống như nước trong đại hải cùng một vị mặn. Này Bà-la-la, Chánh pháp của ta cũng giống như vậy, chỉ có một vị là vị vô dục, vị giác, vị tịch tĩnh và vị đạo. Này Bà-la-la đây là pháp vị tằng hữu thứ tư trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: Chánh pháp luật của Ta chỉ có một vị là vị vô dục, vị giác, vị tịch tĩnh và vị đạo.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh
+Như đáy biển thoai thoải, Chánh pháp luật dần dần thực hành, học, đoạn trừ, giáo hóa. Như thủy triều không sai thời, bốn chúng giữ giới đến chết không phạm. Các pháp sâu rộng như biển, và chỉ có một vị là vô dục, giác, tịch tĩnh và đạo.
 
-<div class="kinh"><div class="kinh-head">Bà-la-la quy y - MA 35</div><div class="kinh-body">
-<p class="han">婆羅邏白曰：「世尊！我大海中有八未曾有法，不及如來八未曾有法，不如千倍萬倍，不可比，不可喻，不可稱，不可數，但世尊八未曾有法為上、為勝、為妙、為最。世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà la la bạch viết: “Thế Tôn! Ngã đại hải trung (trúng) hữu bát vị tằng hữu pháp, bất cập Như Lai bát vị tằng hữu pháp, bất như thiên bội vạn bội, bất khả tỳ, bất khả dụ, bất khả xưng (xứng), bất khả số (sổ, sác, xúc), đãn Thế Tôn bát vị tằng hữu pháp vi (vy, vị) thượng, vi thắng, vi diệu, vi tối. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng (thung, tung, tòng, túng, tụng) kim nhật thủy, chung thân tự quy, nãi chí mạng tận. ”</p>
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-la, giống như đại hải có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Tên của các trân bảo đó là vàng, bạc, thủy tinh, lưu ly, ma ni, trân châu, bích ngọc, bạch kha, loa bích, san hô, hổ phách, mã não, đồi mồi, đá đỏ, tuyền châu. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Những pháp trân bảo đó là: bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi, Thánh đạo tám chi. Này Bà-la-la đây là pháp vị tằng hữu năm hai trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: trong Chánh pháp luật của Ta cũng có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Những pháp trân bảo đó là: bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi, Thánh đạo tám chi.</p>
+<p class="viet">“Lại nữa, này Bà-la-la, giống như đại hải là chỗ cư trú của các vị thần lớn. Những vị thần đó tên là A-tu-la, Kiền-thấp-hòa, La-sát, cá kình, rùa, cá sấu, Bà-lưu-nê, Đế-nghê, Đế-nghê-già-la, Đề-đế-nghê-già-la. Lại nữa, trong đại hải, rất kỳ lạ, rất đặc biệt, có chúng sanh thân thể tới một trăm do-tuần, hai trăm do-tuần, cho đến ba trăm do-tuần, bảy trăm do-tuần mà thân vẫn ở trong trong đại hải. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, có các thần to lớn, là Thánh chúng, đều cư trú trong đó. Tên của các thần to lớn đó là: A-la-hán, Hướng A-la-hán, A-na-hàm, Hướng A-na-hàm, Tư-đà-hàm, Hướng Tư-đà-hàm, Tu-đà-hoàn, Hướng Tu-đà-hoàn. Này Bà-la-la đây là pháp vị tằng hữu thứ sáu trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: trong Chánh pháp luật của Ta, có các thần to lớn, là Thánh chúng, đều cư trú trong đó. Tên của các thần to lớn đó là: A-la-hán, Hướng A-la-hán, A-na-hàm, Hướng A-na-hàm, Tư-đà-hàm, Hướng Tư-đà-hàm, Tu-đà-hoàn, Hướng Tu-đà-hoàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-la, giống như đại hải thanh tịnh không dung chứa tử thi, nếu có người mạng chung trong biển, thì qua một đêm, gió sẽ thổi tấp vào bờ. Này Bà-la-la, Chánh pháp luật của ta cũng giống như vậy, Thánh chúng thanh tịnh không dung chứa tử thi. Nếu có người nào không tinh tấn, sanh ra điều ác, phi phạm hạnh mà xưng là phạm hạnh, phi Sa-môn mà xưng là Sa-môn; người ấy dù ở trong Thánh chúng, nhưng cách Thánh chúng rất xa; Thánh chúng cũng lại cách người ấy rất xa. Này Bà-la-la đây là pháp vị tằng hữu thứ bảy trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: trong Chánh pháp luật của Ta cũng giống như vậy, Thánh chúng thanh tịnh không dung chứa tử thi. Nếu có người nào không tinh tấn, sanh ra điều ác, phi phạm hạnh mà xưng là phạm hạnh, phi Sa-môn mà xưng là Sa-môn; người ấy dù ở trong Thánh chúng, nhưng cách Thánh chúng rất xa; Thánh chúng cũng lại cách người ấy rất xa.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như biển chứa trân bảo, Chánh pháp có bốn niệm xứ, bốn chánh cần cho đến Thánh đạo tám chi. Như các thần lớn ở trong biển, Thánh chúng bốn hướng bốn quả ở trong Chánh pháp; Thánh chúng thanh tịnh không dung chứa kẻ phi phạm hạnh.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-la, giống như đại hải thuộc về châu Diêm-phù có năm sông lớn, là Hằng-già, Diêu-vưu-na, Xa-lao-phù, A-di-la-ba-đề, Ma-xí. Tất cả đều chảy vào đại hải. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như thế; thiện nam tử, thuộc dòng Sát-lị, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo; người ấy bỏ tên cũ, có tên chung là Sa-môn. Thiện nam tử thuộc dòng Bà-la-môn, dòng cư sĩ, dòng thợ thuyền, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo; người ấy bỏ tên cũ, có tên chung là Sa-môn. Này Bà-la-la, đây là pháp vị tằng hữu thứ tám trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi thích sống trong đó: trong Chánh pháp luật của ta, thiện nam tử, thuộc dòng Sát-lị, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo; người ấy bỏ tên cũ, có tên chung là Sa-môn. Thiện nam tử thuộc dòng Bà-la-môn, dòng cư sĩ, dòng thợ thuyền, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo; người ấy bỏ tên cũ, có tên chung là Sa-môn.</p>
+<p class="viet">“Này Bà-la-la, đó là tám pháp vị tằng hữu trong Chánh pháp luật của Ta, khiến cho các Tỳ-kheo thấy rồi ưa thích trú trong đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như năm sông vào biển đều bỏ tên cũ, người thuộc mọi dòng họ xuất gia đều bỏ tên cũ, có tên chung là Sa-môn. Đó là tám pháp vị tằng hữu khiến các Tỳ-kheo ưa thích sống trong Chánh pháp luật.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà-la-la, ý ông nghĩ thế nào? Trong Chánh pháp luật của Ta có tám pháp vị tằng hữu, trong đại hải của ông cũng có tám pháp vị tằng hữu; hai loại vị tằng hữu ấy, loại nào thù Thắng Lâm hơn? Vi diệu, tối thượng hơn?</p>
 <p class="viet">Bà-la-la thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, tám pháp vị tằng hữu có trong đại hải của con không bằng tám pháp vị tằng hữu của Như Lai; không bằng một phần ngàn, một phần vạn; không thể so sánh, không thể ví dụ, không thể đếm, không thể kể, chỉ có tám pháp vị tằng hữu của Thế Tôn là cao hơn cả, là tối Thắng Lâm, là vi diệu, là tối thượng.</p>
 <p class="viet">“Hôm nay con xin tự quy y Phật, quy y Pháp và Chúng Tỳ-kheo; cúi mong Thế Tôn chấp nhận cho con làm Ưu-bà-tắc; bắt đầu từ hôm nay, con thân tự quy y, cho đến mạng chung.”</p>
-<span class="kinh-cite">MA 35 - T26 0477b09–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 35 ¶31</div><div class="kinh-body">
-<p class="viet">A-tu-la vương Bà-la-la và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 35 - T26 0475c18–0477b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>)</span>
-</div></div>
+Thế Tôn hỏi hai loại pháp vị tằng hữu, loại nào thù thắng hơn. Vua đáp tám pháp của đại hải không bằng một phần ngàn, một phần vạn tám pháp của Như Lai, rồi quy y Tam bảo, xin làm Ưu-bà-tắc trọn đời.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy. A-tu-la vương Bà-la-la và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, A-tu-la vương Bà-la-la và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

@@ -40,54 +40,153 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 38 - T26 0479c13–0481b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>)</span>
 </div></div>
 
-## Thấy Phật, tỉnh rượu
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Say rượu vào Đại Lâm - MA 38</div><div class="kinh-body">
-<p class="han">於是郁伽長者飲酒大醉，捨諸婦女，至大林中，郁伽長者飲酒大醉，遙見世尊在林樹間，端正姝好，猶星中月，光耀暐曄，晃若金山，相好具足，威神巍巍，諸根寂定，無有蔽礙，成就調御，息心靜默。彼見佛已，即時醉醒</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị uất (Úc, úc) già trưởng (trường, trướng) giả ẩm tửu đại túy, xả chư phụ nữ, chí đại lâm trung (trúng), uất già trưởng giả ẩm tửu đại túy, dao kiến (hiện) Thế Tôn tại lâm thụ gian, đoan chính xu hảo (hiếu), do tinh trung nguyệt, quang diệu vĩ diệp, hoảng nhược kim sơn, tướng (tương) hảo cụ túc, uy thần nguy nguy, chư căn tịch định, vô hữu tế ngại, thành tựu điều (điệu) ngự, tức tâm tĩnh mặc. Bỉ kiến Phật dĩ, tức thời túy tinh (tỉnh)</p>
-<p class="viet">Rồi thì, Trưởng giả Úc-già, uống rượu say túy lúy, bỏ các phụ nữ kia ở lại đó, đi vào trong Đại lâm. Đang lúc Trưởng giả Úc-già say rượu lúy túy, từ đàng xa trông thấy Đức Thế Tôn ở giữa rừng cây, đoan chánh đẹp đẽ như vầng trăng giữa đám sao, ánh sáng chói lọi rực rỡ, ánh sáng như tòa núi vàng, đầy đủ tướng tốt, oai thần nguy nga, các căn tịch tĩnh, không bị ngăn che, thành tựu sự điều ngự, tâm vắng lặng tịch mặc. Trưởng giả thấy Đức Phật rồi, lập tức tỉnh rượu.</p>
-<span class="kinh-cite">MA 38 - T26 0479c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Đức Phật nói pháp theo thứ tự: bố thí, giữ giới, sinh thiên, dục là tai họa, rồi Khổ, Tập, Diệt, Đạo. Như vải trắng dễ nhuộm, Úc-già thấy bốn Thánh đế ngay tại chỗ, xin làm Ưu-bà-tắc, trọn đời lấy phạm hạnh làm đầu.
+### Đoạn 1
 
-## Gả người vợ cả
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-xá-li, trong Đại lâm.</p>
+<p class="viet">Bấy giờ Trưởng giả Úc-già, chỉ có một số phụ nữ theo hầu hạ và ông đang ở trước các phụ nữ ấy, từ Tì-xá-li ra đi, đến khoảng giữa Đại lâm và Tì-xá-li, chỉ để hoan lạc với các kỹ nữ, như vị quốc vương.</p>
+<p class="viet">Rồi thì, Trưởng giả Úc-già, uống rượu say túy lúy, bỏ các phụ nữ kia ở lại đó, đi vào trong Đại lâm. Đang lúc Trưởng giả Úc-già say rượu lúy túy, từ đàng xa trông thấy Đức Thế Tôn ở giữa rừng cây, đoan chánh đẹp đẽ như vầng trăng giữa đám sao, ánh sáng chói lọi rực rỡ, ánh sáng như tòa núi vàng, đầy đủ tướng tốt, oai thần nguy nga, các căn tịch tĩnh, không bị ngăn che, thành tựu sự điều ngự, tâm vắng lặng tịch mặc. Trưởng giả thấy Đức Phật rồi, lập tức tỉnh rượu. Sau khi tỉnh rượu, Trưởng giả Úc-già liền đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Về nhà, ông cho các bà vợ chọn: ở lại làm phước, về nhà mình, hoặc ông gả chồng cho. Người vợ cả xin được gả cho một người đàn ông. Người ấy sợ đến dựng lông, hỏi có phải ông muốn giết mình không.
+Tại Đại lâm gần Tì-xá-li, Trưởng giả Úc-già dẫn các kỹ nữ đi hoan lạc, uống rượu say rồi một mình vào rừng. Từ xa ông thấy Đức Thế Tôn đoan chánh như vầng trăng giữa đám sao.
 
-<div class="kinh"><div class="kinh-head">Không hối tiếc - MA 38</div><div class="kinh-body">
-<p class="han">郁伽長者已與大夫人，當與、與時都無悔心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Uất (Úc, úc) già trưởng (trường, trướng) giả dĩ dữ đại phu nhân, đương (đáng) dữ, dữ thời đô vô hối tâm.</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, như thông lệ của chư Phật, trước hết nói về pháp theo thuận tự cho người nghe hoan hỷ; tức là nói về thí, về giới, nói pháp sanh thiên, chê bai dục là tai hoạn, sanh tử là cấu uế, khen ngợi vô dục là vi diệu, đạo phẩm thanh tịnh trong trắng. Sau khi Đức Thế Tôn nói những pháp ấy cho ông rồi, ngài biết ông có tâm hoan hỷ, tâm cụ túc, tâm nhu nhuyến, tâm nhẫn nại, tâm thăng tấn, tâm chuyên nhất, tâm không nghi, tâm không bị che lấp, có khả năng, có sức mạnh, có thể kham thọ Chánh pháp, bấy giờ, như pháp thường của chư Phật, Ngài nói về pháp yếu chân chánh, Đức Thế Tôn thuyết cho ông nghe về Khổ, Tập, Diệt, Đạo.</p>
+<p class="viet">Lúc ấy Trưởng giả Úc-già, ngay trên chỗ ngồi, thấy được bốn Thánh đế: Khổ, Tập, Diệt, Đạo. Cũng như vải trắng dễ nhuộm thành màu. Trưởng giả Úc-già, cũng giống như vậy, ngay nơi chỗ ngồi thấy được bốn Thánh đế, là Khổ, Tập, Diệt, Đạo. Tức thì, Trưởng giả Úc-già thấy pháp và đắc pháp, giác ngộ pháp bạch tịnh, đoạn trừ nghi, vượt qua hoặc, không còn tôn sùng ai khác, không còn theo ai khác, không còn do dự, đã trụ nơi quả chứng, được vô sở úy đối với giáo pháp của Thế Tôn, liền rời chỗ ngồi đứng dậy, đảnh lễ và thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con nay tự thân xin quy y Phật, Pháp và Chúng Tỳ-kheo, cúi mong Đức Thế Tôn chấp nhận cho con làm Ưu-bà-tắc; bắt đầu từ hôm nay trọn đời, xin tự quy y cho đến mạng chung. Bạch Thế Tôn, từ ngày hôm nay, con xin theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới.”</p>
+<p class="viet">Sau khi Trưởng giả Úc-già xin theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, cúi đầu đảnh lễ dưới chân Phật nhiễu quanh ba vòng rồi ra đi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn thuyết pháp tuần tự cho ông; ngay trên chỗ ngồi ông thấy bốn Thánh đế như vải trắng dễ nhuộm màu. Ông xin quy y Phật, Pháp, Tăng làm Ưu-bà-tắc, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Ông liền trở về nhà, triệu tập các người vợ lại nói rằng:</p>
+<p class="viet">“Các ngươi biết không? Ta đã theo Đức Thế Tôn trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới. Các ngươi nếu còn muốn được sống ở nơi đây thì có thể ở và làm việc bố thí tạo phước. Nếu không muốn ở, ai về nhà nấy. Nếu các ngươi muốn có chồng thì ta sẽ gả chồng cho.”</p>
+<p class="viet">Bấy giờ người vợ cả thưa Trưởng giả Úc-già rằng:</p>
+<p class="viet">“Nếu tôn ông đã theo Đức Phật, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, thì nên đem tôi gả cho người đàn ông kia.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Về nhà, ông cho các người vợ tự chọn: ở lại làm việc bố thí tạo phước, về nhà mình, hay được gả chồng. Người vợ cả xin được gả cho một người đàn ông.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Trưởng giả Úc-già liền gọi người đàn ông kia đến, tay trái cầm tay người vợ cả, tay phải bưng chậu nước bằng vàng, bảo người kia rằng:</p>
+<p class="viet">“Nay tôi đem người vợ cả này cho ông làm vợ.”</p>
+<p class="viet">Người ấy nghe rồi, liền vì quá sợ hãi, nên lông trong thân đều dựng đứng, thưa Trưởng giả Úc-già rằng:</p>
+<p class="viet">“Thưa Trưởng giả, ngài muốn giết tôi chăng? Ngài muốn giết tôi chăng?”</p>
+<p class="viet">Trưởng giả trả lời rằng:</p>
+<p class="viet">“Tôi không giết ông đâu. Vì tôi đã theo Phật trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, do đó tôi sẽ đem người vợ cả này cho ông làm vợ.</p>
 <p class="viet">Trưởng giả Úc-già khi đã cho người vợ cả này và ngay trong khi đó, hoàn toàn không có lòng hối tiếc.</p>
-<span class="kinh-cite">MA 38 - T26 0480a26–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ông kể lại tám pháp
+Trưởng giả tay cầm tay vợ cả, tay bưng chậu nước vàng trao cho người kia. Người ấy sợ hãi tưởng mình bị giết, nhưng ông giải thích vì đã giữ phạm hạnh nên gả vợ, và trong lúc cho hoàn toàn không hối tiếc.
 
-Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại chúng, và hỏi ông có những pháp gì. Úc-già đáp: Thế Tôn không nói sai, nhưng ông không biết Thế Tôn nói vì lẽ gì, rồi kể từng điều. Hai điều cuối:
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Bố thí không phân biệt - MA 38</div><div class="kinh-body">
-<p class="han">我施比丘眾時，未曾憶有分別意。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thí (thi, dị, thỉ) Tỳ-kheo chúng thời, vị tằng ức hữu phân (phận) biệt ý.</p>
-<p class="viet">Bạch Tôn giả, khi con cúng thí cho đại chúng Tỳ-kheo, con nhớ chưa từng có ý phân biệt.</p>
-<span class="kinh-cite">MA 38 - T26 0481a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, với vô lượng trăm ngàn đại chúng vây quanh, Đức Thế Tôn ở trong đó tán thán khen ngợi Trưởng giả Úc-già rằng Trưởng giả Úc-già có tám pháp vị tằng hữu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Năm hạ phần kết - MA 38</div><div class="kinh-body">
-<p class="han">謂佛所說五下分結，貪欲、瞋恚、身見、戒取、疑、我見此五，無一不盡令縛我還此世間，入於胎中。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị Phật sở thuyết (duyệt, thuế) ngũ hạ phần (phân, phận) kết, tham dục, sân khuể, thân kiến (hiện), giới thủ, nghi, ngã kiến thử ngũ, vô nhất bất tận lệnh (linh) phược ngã hoàn thử thế gian, nhập ư thai trung (trúng).</p>
-<p class="viet">Đức Phật có nói về năm hạ phần kết, tức tham dục, sân nhuế, thân kiến, giới thủ, và nghi. Con thấy năm kết sử ấy, hoàn toàn không có một kiết sử nào còn trói buộc con thác sanh vào bào thai, trở lại thế gian này.</p>
-<span class="kinh-cite">MA 38 - T26 0481a26–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
-## Kết kinh
+Giữa vô lượng đại chúng, Đức Thế Tôn khen Trưởng giả Úc-già có tám pháp vị tằng hữu.
 
-Đoạn kết của kinh:
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 38 ¶54</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Rồi thì, có một vị Tỳ-kheo, khi đêm đã qua, vào lúc hừng sáng, khoác y ôm bát, đi đến nhà Trưởng giả Úc-già.</p>
+<p class="viet">Trưởng giả Úc-già từ đàng xa trông thấy Tỳ-kheo đi đến, liền từ chỗ ngồi đứng dậy, trịch vai sửa áo, chắp tay hướng về Tỳ-kheo mà thưa rằng:</p>
+<p class="viet">“Kính chào Tôn giả. Tôn giả đã từ lâu không đến đây. Mời ngồi nơi giường này.”</p>
+<p class="viet">Bấy giờ Tỳ-kheo ngồi xuống giường ấy. Trưởng giả Úc-già đảnh lễ dưới chân Tỳ-kheo rồi ngồi sang một bên. Tỳ-kheo bảo rằng:</p>
+<p class="viet">“Này Trưởng giả. Ông có điều thiệân lợi, có công đức lớn. Vì sao vậy? Đức Thế Tôn, với vô lượng trăm ngàn đại chúng vây quanh, ở trong đó tán thán khen ngợi Trưởng giả Úc-già rằng Trưởng giả Úc-già có tám pháp vị tằng hữu. Này trưởng giả, ông có những pháp gì?”</p>
+<p class="viet">Trưởng giả Úc-già trả lời Tỳ-kheo rằng:</p>
+<p class="viet">“Đức Thế Tôn không hề nói sai, nhưng con không biết Đức Thế Tôn vì lẽ gì nói như vậy. Nhưng mong Tôn giả nghe cho, về những pháp gì mà con có.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Một Tỳ-kheo đến nhà ông khất thực, được ông cung kính mời ngồi, rồi hỏi ông có những pháp gì mà được Phật khen. Ông thưa Thế Tôn không nói sai, dù ông không biết vì lẽ gì, và xin kể lại.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Một thời Phật trú tại Tì-xá-li, trong Đại lâm. Bấy giờ con chỉ có một số phụ nữ theo hầu hạ và đang ở trước các phụ nữ ấy, từ Tì-xá-li ra đi. Con đi đến khoảng giữa Đại lâm và Tì-xá-li, chỉ để hoan lạc với các kỹ nữ, như vị quốc vương. Rồi thì, thưa Tôn giả, con lúc bấy giờ uống rượu say lúy túy, bỏ các phụ nữ kia ở lại đó, tự mình đi vào trong Đại lâm. Thưa Tôn giả, con đang lúc say rượu lúy túy, từ đàng xa trông thấy Đức Thế Tôn ở giữa rừng cây, đoan chánh đẹp đẽ như vầng trăng giữa đám sao, ánh sáng chói lọi rực rỡ, ánh sáng như tòa núi vàng, đầy đủ tướng tốt, oai thần nguy nga, các căn tịch tĩnh, không bị ngăn che, thành tựu sự điều ngự, tâm vắng lặng tịch mặc. Con thấy Đức Phật rồi, lập tức tỉnh rượu. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, sau khi tỉnh rượu, con liền đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên. Bấy giờ Đức Thế Tôn thuyết pháp cho con, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiên thuyết pháp cho con, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, như thông lệ của chư Phật, trước hết nói về pháp thuận tự cho người nghe hoan hỷ; tức là nói về thí, về giới, nói pháp sanh thiên, chê bai dục là tai hoạn, sanh tử là cấu uế, khen ngợi vô dục là vi diệu, đạo phẩm thanh tịnh trong trắng. Sau khi Đức Thế Tôn nói những pháp ấy cho con rồi, Phật biết con có tâm hoan hỷ, tâm cụ túc, tâm nhu nhuyến, tâm nhẫn nại, tâm thăng tấn, tâm chuyên nhất, tâm không nghi, tâm không bị che lấp, có khả năng, có sức mạnh, có thể kham thọ Chánh pháp, rồi như thông lệ của chư Phật, ngài nói về pháp yếu chân chánh, Đức Thế Tôn thuyết cho con nghe về Khổ, Tập, Diệt, Đạo. Lúc ấy con, ngay trên chỗ ngồi, thấy được bốn Thánh đế, là Khổ, Tập, Diệt, Đạo. Cũng như vải trắng dễ nhuộm thành màu, con cũng giống như vậy, ngay nơi chỗ ngồi thấy được bốn Thánh đế, là Khổ, Tập, Diệt, Đạo. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, con thấy pháp, giác ngộ pháp, đắc pháp bạch tịnh, đoạn trừ nghi, vượt qua hoặc, không còn tôn sùng người khác, không còn theo người khác, không còn do dự, đã trụ nơi quả chứng, được vô sở úy đối với giáo pháp của Đức Thế Tôn. Bạch Tôn giả, lúc ấy, con liền từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ dưới chân Phật thưa rằng: ‘Bạch Thế Tôn, hôm nay con tự thân xin quy y Phật, quy y Pháp và Chúng Tỳ-kheo, mong Đức Thế Tôn nhận con là Ưu-bà-tắc, bắt đầu từ hôm nay cho đến trọn đời, xin’ tự thân quy y cho đến khi mạng chung. Bạch Thế Tôn, từ nay con xin theo Đức Thế Tôn trọn đời, lấy phạm hạnh làm đầu, thọ trì năm giới’. Bạch Tôn giả, từ khi con theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, chưa từng biết mình đã phạm giới. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông kể: lần đầu thấy Phật lúc say rượu thì lập tức tỉnh rượu; được nghe pháp thấy bốn Thánh đế; rồi thấy pháp, đoạn nghi, không còn theo người khác, trụ nơi quả chứng. Mỗi điều vị Tỳ-kheo đều khen là kỳ diệu, hy hữu.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, bấy giờ sau khi con theo Đức Thế Tôn, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới rồi, cúi đầu nhiễu quanh Phật ba vòng rồi ra về. Trở về nhà, con liền tập trung các phụ nữ, rồi nói rằng:</p>
+<p class="viet">“—Các ngươi biết không? Ta đã theo Đức Thế Tôn trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới. Các ngươi nếu còn muốn được sống ở nơi đây thì có thể ở và làm việc bố thí tạo phước. Nếu không muốn ở, ai về nhà nấy. Nếu các ngươi muốn có chồng thì ta sẽ gả chồng cho.</p>
+<p class="viet">“Bấy giờ người vợ cả thưa với con rằng:</p>
+<p class="viet">“—Nếu tôn ông đã theo Đức Phật, trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, thì nên đem tôi gả cho người đàn ông kia.</p>
+<p class="viet">“Con bấy giờ gọi người đàn ông kia đến, tay trái cầm tay người vợ cả, tay phải bưng chậu nước bằng vàng, bảo người kia rằng:</p>
+<p class="viet">“—Nay tôi đem người vợ cả này cho ông làm vợ.</p>
+<p class="viet">“Người ấy nghe rồi, liền vì quá sợ hãi, nên lông trong thân đều dựng đứng, thưa với con rằng:</p>
+<p class="viet">“—Thưa Trưởng giả, ngài muốn giết tôi chăng? Ngài muốn giết tôi chăng?”</p>
+<p class="viet">“Con nói với người ấy rằng:</p>
+<p class="viet">“—Tôi không giết ông đâu. Vì tôi đã theo Phật trọn đời lấy phạm hạnh làm đầu, thọ trì năm giới, do đó ta sẽ đem người vợ cả này cho ông làm vợ.</p>
+<p class="viet">“Thưa Tôn giả, con đã cho người vợ cả này, và ngay trong khi cho đó hoàn toàn không có lòng hối tiếc.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông kể tiếp việc về nhà cho các vợ tự chọn và gả vợ cả cho người khác mà hoàn toàn không hối tiếc. Vị Tỳ-kheo lại khen là hy hữu.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con đến chúng viên, nếu trước hết mà gặp một vị Tỳ-kheo nào, con liền đảnh lễ. Nếu vị Tỳ-kheo ấy kinh hành, thì con cũng kinh hành. Nếu vị ấy ngồi, con cũng ngồi theo một bên, ngồi rồi nghe pháp. Vị Tôn giả ấy thuyết pháp cho con nghe; con cũng thuyết pháp cho vị Tôn giả ấy nghe. Vị Tôn giả ấy vấn sự con, con cũng vấn sự vị Tôn giả ấy. Vị Tôn giả ấy trả lời câu hỏi của con, con cũng trả lời vị Tôn giả ấy. Con nhớ chưa từng có lần nào con khinh mạn các vị Tỳ-kheo Thượng tôn Trưởng lão, trung hay hạ. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con ở giữa chúng Tỳ-kheo, hành sự bố thí, bấy giờ có Chư Thiên trụ giữa hư không bảo con rằng: ‘Này Trưởng giả, đây là vị A-la-hán, đây là vị Hướng A-la-hán, đây là vị A-na-hàm, đây là vị Hướng A-na-hàm, đây là vị Tư-đà-hàm, đây là vị Hướng Tư-đà-hàm, đây là vị Tu-đà-hoàn, đây là vị Hướng Tu-đà-hoàn. Vị này tinh tấn, vị này không tinh tấn’. Bạch Tôn giả, khi con cúng thí cho đại chúng Tỳ-kheo, con nhớ chưa từng có ý phân biệt. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con hành sự bố thí ở trong chúng Tỳ-kheo, có Chư Thiên trên hư không bảo con rằng: ‘Này Trưởng giả, có Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng’. Bạch Tôn giả, con không do vi trời kia mà có tín, không do vị trời kia mà dục lạc, không nghe theo vị kia, nhưng con tự có tịnh trí để biết Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, Đức Phật có nói về năm hạ phần kết, tức tham dục, sân nhuế, thân kiến, giới thủ, và nghi. Con thấy năm kết sử ấy, hoàn toàn không có một kiết sử nào còn trói buộc con thác sanh vào bào thai, trở lại thế gian này. Bạch Tôn giả con có pháp ấy.”</p>
+<p class="viet">Thầy Tỳ-kheo khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Các pháp kế tiếp: ông cung kính mọi Tỳ-kheo ở chúng viên; bố thí bình đẳng dù chư Thiên chỉ cho biết vị nào là A-la-hán hay chưa; khi chư Thiên nói về Như Lai, Pháp, Tăng, ông không do vị trời ấy mà có tín, vì tự có tịnh trí để biết; và ông thấy không còn kiết sử nào trong năm hạ phần kết trói buộc mình. Vị Tỳ-kheo đều khen là hy hữu.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Trưởng giả liền thưa với thầy Tỳ-kheo rằng:</p>
+<p class="viet">“Mong Tôn giả ở lại đây thọ thực. Tỳ-kheo im lặng nhận lời. Sau khi biết Tỳ-kheo đã im lặng nhận lời, Trưởng giả Úc-già liền từ chỗ ngồi đứng dậy, tự mình múc nước rửa tay, rồi đem tất cả rất nhiều món ăn cứng và mềm rất mỹ, diệu tinh khiết, ngon lành, tự tay hầu sớt, để cho Tỳ-kheo ăn được no đủ. Ăn xong, dọn cất đồ đạc và dùng nước rồi, lấy một giường nhỏ ngồi riêng để nghe pháp.</p>
+<p class="viet">Thầy Tỳ-kheo thuyết pháp cho Trưởng giả, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Tỳ-kheo liền từ chỗ ngồi đứng dậy mà đi. Đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên, rồi đem trình bày đầy đủ lại cuộc thảo luận giữa thầy và Trưởng giả Úc-già lên Đức Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả thỉnh vị Tỳ-kheo thọ thực, tự tay cúng dường. Vị Tỳ-kheo thuyết pháp cho ông rồi trở về bạch lại với Đức Phật.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các thầy Tỳ-kheo rằng:</p>
+<p class="viet">“Ta vì lẽ ấy mà khen ngợi tán thán Trưởng giả Úc-già có tám pháp vị tằng hữu.”</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 38 - T26 0479c13–0481b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Đức Thế Tôn xác nhận chính vì lẽ ấy mà Ngài khen Trưởng giả Úc-già có tám pháp vị tằng hữu. Các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

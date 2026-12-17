@@ -40,74 +40,211 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 104 - T26 0591b28–0595c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>)</span>
 </div></div>
 
-## Cư sĩ Thật Ý ghé vườn ngoại đạo
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Cư sĩ Thật Ý - MA 104</div><div class="kinh-body">
-<p class="han">爾時，有一居士名曰實意，彼於平旦從王舍城出，欲往詣佛供養禮事。於是，實意居士作如是念：「且置詣佛，世尊或能宴坐及諸尊比丘，我寧可往優曇婆邏林詣異學園。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hữu nhất cư sĩ danh viết thật ý, bỉ ư bình đán tùng (thung, tung, tòng, túng, tụng) vương (vượng) xá thành xuất, dục vãng nghệ Phật cúng (cung) dưỡng (dượng, dường) lễ sự. Ư thị, thật ý cư sĩ tác như thị niệm: “Thả trí nghệ Phật, Thế Tôn hoặc năng yến tọa cập chư tôn Tỳ-kheo, ngã ninh khả vãng ưu đàm bà la lâm nghệ dị học viên. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ có một Cư sĩ tên là Thật Ý, vào buổi sáng sớm, ông rời thành Vương xá, muốn đến chỗ Đức Phật để cúng dường lễ sự. Lúc bấy giờ Cư sĩ Thật Ý nghĩ rằng: “Hãy gác qua chuyện đi đến chỗ Phật. Thế Tôn và các Tỳ-kheo có thể vẫn còn đang thiền định. Ta hãy vào rừng Ưu-đàm-bà-la, đến Dị học viên”.</p>
-<span class="kinh-cite">MA 104 - T26 0591b29–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_026" target="_blank" rel="noopener">CBETA T0026_026</a></span>
-</div></div>
+<p class="viet">Bấy giờ Cư sĩ Thật Ý liền đi vào rừng Ưu-đàm-bà-la, đến Dị học viên. Tại đây có một Dị học tên là Vô Nhuế, được tôn làm tông chủ của dị học, được mọi người kính trọng, quy phục, được năm trăm Dị học tôn sùng. Giữa một đám đông ồn ào, ông đang cao giọng luận bàn đủ mọi vấn đề chào xáo, như bàn chuyện vua chúa, bàn chuyện trộm cướp, bàn chuyện đấu tranh, bàn chuyện ăn uống, bàn chuyện y phục, bàn chuyện phụ nữ, bàn chuyện đồng nữ, bàn chuyện dâm nữ, bàn chuyện thế tục, bàn chuyện phi đạo, bàn chuyện sông biển, bàn chuyện quốc gia, tất cả những vấn đề cũng lại chào xáo như thế đều tập họp tại chỗ ngồi của ông.</p>
+<p class="viet">Lúc bấy giờ, Dị học Vô Nhuế thấy Cư sĩ Thật Ý từ xa tiến đến, liền ra lệnh bảo hội chúng của mình hãy im lặng:</p>
+<p class="viet">“Này Chư Hiền, các ông chớ nói nữa, hãy vui vẻ im lặng! Mỗi người hãy tự mình thu liễm! Vì sao vậy? Vì có Cư sĩ Thật Ý sắp đến đây. Ông ấy là đệ tử của Sa-môn Cù-đàm. Trong số Cư sĩ tại gia ở trong thành Vương xá này, nếu có đệ tử của Sa-môn Cù-đàm mà danh đức vang dội, được mọi người kính trọng thì ông ấy là người bậc nhất. Ông ấy không ưa sự huyên náo, thích im lặng, tự mình thu liễm. Nếu ông ấy biết hội chúng đây im lặng có thể sẽ đến”.</p>
+<p class="viet">Dị học Vô Nhuế bảo hội chúng im lặng, rồi tự mình cũng im lặng. Lúc bấy giờ Cư sĩ Thật Ý đi đến chỗ Dị học Vô Nhuế, cùng nhau chào hỏi, rồi ngồi xuống một bên.</p>
+<p class="viet">Cư sĩ Thật Ý nói:</p>
+<p class="viet">“Này Vô Nhuế, Đức Phật Thế Tôn của tôi, hoặc ở tại rừng vắng, sơn lâm, dưới gốc cây hay sống trên sườn núi cao, những nơi vắng vẻ không có tiếng động, xa vắng, không có sự dữ, không có người đời và tùy thuận mà thiền tọa. Phật Thế Tôn là như vậy. Ngài sống ở tại rừng vắng, sơn lâm, dưới gốc cây, hay sống trên sườn núi cao, những nơi vắng lặng không có tiếng động, xa vắng, không có sự dữ, không có người đời, tùy thuận mà thiền tọa. Ngài ở nơi xa vắng, thường thích thiền tọa, an ổn, khoái lạc. Đức Phật Thế Tôn chưa hề một ngày một đêm tụ tập, hội họp cùng mọi người như ông và quyến thuộc của ông hôm nay”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Khổ hạnh chỉ tới vỏ và đốt
+Tại Vương xá, Cư sĩ Thật Ý thấy Đức Thế Tôn đang tĩnh tọa nên ghé vườn Dị học trong rừng Ưu-đàm-bà-la. Dị học Vô Nhuế bảo hội chúng ồn ào im lặng vì đệ tử Sa-môn Cù-đàm đến. Thật Ý nói Đức Phật ưa sống nơi rừng vắng.
 
-<div class="kinh"><div class="kinh-head">Chưa tới bậc nhất - MA 104</div><div class="kinh-body">
-<p class="han">異學無恚問曰：「瞿曇！此不了可憎行，是得第一、得真實耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị học vô khuể vấn viết: “Cù-đàm! Thử bất liễu khả tăng hành (hạnh, hàng, hạng), thị đắc đệ nhất, đắc chân thật da? ”</p>
-<p class="han">世尊答曰：「無恚！此不了可憎行，不得第一、不得真實；然有二種，得皮、得節。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Vô khuể! Thử bất liễu khả tăng hành (hạnh, hàng, hạng), bất đắc đệ nhất, bất đắc chân thật; nhiên hữu nhị chủng (chúng), đắc bì, đắc tiết.</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Dị học Vô Nhuế liền nói:</p>
+<p class="viet">“Thôi, thôi, Cư cĩ! Ông do đâu mà biết được? Cái tuệ giải thoát trống rỗng của Sa-môn Cù-đàm, cái đó không đủ để nói, hoặc tương ưng hay không tương ưng, hoặc tùy thuận hay không tùy thuận. Sa-môn Cù-đàm đi từ biên này đến biên kia, ưa thích từ biên này đến biên kia, sống từ biên này đến biên kia. Như con trâu đui ăn cỏ nơi biên địa, nó đi từ biên này đến biên kia, ưa thích từ biên này đến biên kia, sống từ biên này đến biên kia. Sa-môn Cù-đàm cũng giống như vậy.</p>
+<p class="viet">“Này Cư sĩ, nếu Sa-môn Cù-đàm đến nơi hội chúng này, chỉ bằng một vấn đề, tôi cũng đủ hủy diệt ông ấy như lăn cái bình không, và cũng sẽ nói cái ví dụ con trâu đui cho ông ấy nghe”.</p>
+<p class="viet">Rồi Dị học Vô Nhuế bảo với đồ chúng của mình:</p>
+<p class="viet">“Này Chư Hiền, giả sử Sa-môn Cù-đàm đến nơi hội chúng này, nếu như có đến thật, thì các ông chớ có đứng dậy chắp tay nghinh đón, cũng chớ có mời ngồi. Hãy để riêng một chỗ cho ông ấy ngồi thôi. Khi ông ấy đến đây rồi thì hãy nói như vầy, ‘Này Cù-đàm! Có chỗ ngồi đây, muốn ngồi tùy ý’.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vô Nhuế chê tuệ giải thoát của Sa-môn Cù-đàm là trống rỗng, khoe sẽ dùng một câu hỏi đánh đổ Ngài như lăn cái bình không, và dặn đồ chúng đừng đứng dậy nghinh đón Ngài.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn đang thiền tọa, bằng thiên nhĩ thanh tịnh, nghe xa hơn người, nghe rõ cuộc thảo luận như vậy giữa Cư sĩ Thật Ý và Dị học Vô Nhuế. Vào lúc xế, Ngài liền rời chỗ ngồi đứng dậy, đi vào rừng Ưu-đàm-bà-la, đến Dị học viên. Thấy Đức Thế Tôn đang từ xa đi đến, Dị học Vô Nhuế liền từ chỗ ngồi đứng dậy, trịch áo bày vai phải, chắp tay hướng Phật mà tán thán rằng:</p>
+<p class="viet">“Kính chào Cù-đàm, đã lâu ngày không đến đây. Xin mời ngồi chỗ này”.</p>
+<p class="viet">Khi ấy Đức Thế Tôn thầm nghĩ: “Người ngu si này tự phản lại điều mình đặt ra”. Biết như vậy, Đức Thế Tôn liền ngồi trên giường đó. Dị học Vô Nhuế sau khi chào hỏi Đức Thế Tôn, liền ngồi xuống một bên.</p>
+<p class="viet">Đức Thế Tôn hỏi:</p>
+<p class="viet">“Này Vô Nhuế! Ông và Cư sĩ Thật Ý vừa bàn luận việc gì thế? Vì lý do gì mà nhóm họp nơi đây?”</p>
+<p class="viet">Dị học Vô Nhuế trả lời:</p>
+<p class="viet">“Thưa Cù-đàm, chúng tôi nghĩ như vầy, ‘Sa-môn Cù-đàm có những pháp gì dạy bảo cho đệ tử, các đệ tử sau khi vâng lãnh sự dạy bảo rồi liền được an ổn, trọn đời tịnh tu phạm hạnh và đem dạy cho người khác nữa?’ Thưa Cù-đàm, tôi và Cư sĩ Thật Ý vừa bàn luận việc như vậy. Vì lý do đó mà chúng tôi nhóm họp nơi đây”.</p>
+<p class="viet">Cư sĩ Thật Ý nghe ông ta nói vậy liền nghĩ: ‘Lạ thay, Dị học Vô Nhuế lại nói láo. Vì sao vậy? Vì ở trước Đức Thế Tôn mà dám lừa dối Ngài’.</p>
+<p class="viet">Đức Thế Tôn biết vậy, Ngài liền nói:</p>
+<p class="viet">“Này Vô Nhuế, Pháp của Ta rất sâu sắc, rất kỳ diệu, rất hy hữu, khó hiểu, khó biết, khó thấy, khó chứng đắc, mà Ta dạy bảo cho đệ tử và đệ tử sau khi vâng lãnh sự dạy bảo rồi liền được an ổn, trọn đời tịnh tu phạm hạnh và đem dạy lại cho người khác nữa. Này Vô Nhuế, hãy hỏi Ta về lối tu khổ hạnh kinh tởm mà Sư tông của ông chấp nhận, Ta cũng sẽ giải đáp cho ông thỏa mãn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bằng thiên nhĩ, Đức Thế Tôn nghe biết và đến. Vô Nhuế lại đứng dậy mời ngồi, trái với điều mình dặn. Đức Phật hỏi chuyện; Vô Nhuế nói dối là đang bàn về pháp Ngài dạy đệ tử. Đức Phật nói pháp của Ngài sâu xa khó hiểu, và đề nghị bàn về tông chỉ của chính họ.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó các chúng Dị học ồn ào đó cùng nhau lớn tiếng nói rằng:</p>
+<p class="viet">“Sa-môn Cù-đàm thật là kỳ diệu! Thật là hy hữu! Có như ý túc, có uy đức lớn, có phước hựu lớn, có oai thần lớn. Vì sao vậy? Ngài bỏ qua tông chỉ của mình mà lại đề nghị thảo luận về tông chỉ của người”.</p>
+<p class="viet">Lúc bấy giờ Dị học Vô Nhuế ra lệnh bảo hội chúng của mình im lặng rồi hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, lối tu khổ hạnh kinh tởm, thế nào là được hoàn toàn? Thế nào là không được hoàn toàn?</p>
+<p class="viet">Bấy giờ Đức Thế Tôn trả lời:</p>
+<p class="viet">“Này Vô Nhuế! Hoặc có Sa-môn, Bà-la-môn lõa hình, không y phục, hoặc dùng tay làm y phục, hoặc lấy lá làm y phục, hoặc lấy hạt châu làm y phục; hoặc không múc nước bằng bình, hoặc không múc nước bằng gáo; không ăn đồ ăn xốc xỉa bằng dao gậy, không ăn đồ ăn lừa dối, không tự mình đến, không sai người đi, không làm khách được mời, không làm khách được chào đón, không làm khách được lưu, không ăn từ giữa hai người đang ăn, không ăn tại nhà có thai, không ăn từ nhà có nuôi chó, không ăn từ nhà có lằng xanh bay đến; không ăn cá, không ăn thịt, không uống rượu, không uống nước dấm, hoặc không uống gì cả, học tập hạnh không uống; hoặc ăn một miếng, cho một miếng là đủ, hoặc ăn hai, ba, bốn, cho đến bảy miếng, và cho bảy miếng là đủ, hoặc ăn bởi một lần nhận được, và cho đến một lần nhận được là đủ, hoặc ăn bởi hai, ba bốn cho đến bảy lần nhận được và cho bảy lần nhận được là đủ, hoặc ăn ngày một lần và cho một lần là đủ, hoặc hai, ba, bốn, năm, sáu, bảy ngày, nửa tháng, hay một tháng, ăn một lần và cho một lần là đủ; hoặc ăn cỏ, hoặc ăn lúa cỏ, hoặc ăn nếp tuế, hoặc ăn cám, hoặc ăn gạo đầu-đầu-la, hoặc ăn đồ ăn thô; hoặc đến chỗ rừng văng, y nơi rừng vắng; hoặc ăn rễ, hoặc ăn trái, hoặc ăn quả tự rụng; hoặc mặc áo khâu đủ thứ vải, hoặc mặc áo lông, hoặc mặc áo vải đầu-xá, hoặc mặc áo vải đầu-xá bằng lông, hoặc mặc bằng da nguyên, hoặc mặc da có xoi lỗ, hoặc mặc da toàn xoi lỗ; hoặc để tóc xõa, hoặc để tóc bện, hoặc để tóc vừa xõa vừa bện, hoặc chỉ cạo tóc, hoặc chỉ cạo râu, hoặc cạo cả râu tóc, hoặc nhổ tóc, hoặc nhổ râu, hoặc nhổ cả râu tóc, hoặc chỉ đứng thẳng không hề ngồi, hoặc đi chồm hổm, hoặc nằm gai, lấy gai làm giường; hoặc nằm cỏ, lấy cỏ làm giường; hoặc thờ nước, ngày đêm lấy tay vọc; hoặc thờ lửa, ngày đêm đốt lên; hoặc thờ mặt trời, mặt trăng, thờ đấng Tôn hựu Đại đức, chắp tay hướng về kia. Những sự như vậy thọ khổ vô lượng, học hạnh nóng bức.</p>
+<p class="viet">“Này Vô Nhuế, ý ông nghĩ sao, lối tu khổ hạnh kinh tởm như vậy là hoàn toàn hay không hoàn toàn?”</p>
+<p class="viet">Dị học Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, lối tu khổ hạnh kinh tởm như vậy là hoàn toàn, không phải là không hoàn toàn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hội chúng Dị học khen Ngài hy hữu vì bỏ qua tông chỉ mình mà bàn tông chỉ người. Vô Nhuế hỏi lối khổ hạnh kinh tởm thế nào là hoàn toàn; Đức Phật kể các lối khổ hạnh như lõa hình, ăn uống kiêng khem, và Vô Nhuế cho là hoàn toàn.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại nói:</p>
+<p class="viet">“Này Vô Nhuế, Ta sẽ chỉ cho ông thấy cái lối tu khổ hạnh kinh tởm hoàn toàn đó bị vô lượng cấu uế làm ô nhiễm”.</p>
+<p class="viet">Dị học Vô Nhuế hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, câu nói, ‘Ta sẽ chỉ cho ông thấy cái lối tu khổ hạnh kinh tởm hoàn toàn đó bị vô lượng cấu uế làm ô nhiễm’, nghĩa là thế nào?”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người chuyên hành khổ hạnh một cách tân khổ. Nhân bởi hành khổ hạnh một cách tân khổ mà có ác dục, niệm tưởng dục. Này Vô Nhuế, nếu ai chuyên hành khổ hạnh một cách tân khổ, rồi nhân hành khổ hạnh ấy mà có ác dục, niệm tưởng dục. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ này mà chỉ ngước nhìn ánh mặt trời, hấp thụ khí trời. Này Vô Nhuế, nếu ai hành khổ hạnh, rồi do chuyên hành khổ hạnh ấy nên chỉ ngước nhìn ánh mặt trời, hấp thụ khí trời. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh mà tự cống cao cho rằng ta đã tu khổ hạnh, nên tâm liền bị trói buộc. Này Vô Nhuế, nếu có người chuyên hành khổ hạnh rồi do chuyên hành khổ hạnh mà tự cống cao cho rằng đã tự tu khổ hạnh, nên tâm liền bị trói buộc. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ. Do nhân hành khổ hạnh mà quý mình khinh người. Này Vô Nhuế, nếu có ai chuyên hành khổ hạnh, rồi do chuyên hành khổ hạnh mà quý mình khinh người. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên đến nhà người mà tự khen rằng: ‘Tôi hành tân khổ; hành của tôi rất khó’. Này Vô Nhuế, nếu có ai chuyên hành khổ hạnh một cách tân khổ, rồi do duyên hành khổ hạnh nên đến nhà người mà tự khen rằng: ‘Tôi hành tân khổ; hành của tôi rất khó’. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh một cách tân khổ nên nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự liền sanh lòng tật đố, nói rằng ‘Sao lại kính trọng, cúng dường, lễ sự Sa-môn, Bà-la-môn ấy? Hãy nên kính trọng, cúng dường, lễ sự tôi đây. Vì sao vậy? Vì tôi hành khổ hạnh.’</p>
+<p class="viet">Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh một cách tân khổ nên nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự liền sanh lòng tật đố, nói rằng ‘Sao lại kính trọng, lễ sự, cúng dường Sa-môn, Bà-la-môn ấy? Hãy nên kính trọng, cúng dường, lễ sự tôi đây. Vì sao vậy? Vì tôi hành khổ hạnh’. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ nên nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự liền đến mắng ngay mặt Sa-môn, Bà-la-môn đó, nói rằng: ‘Sao ông lại được kính trọng, lễ sự, cúng dường? Ông là người nhiều ham muốn, nhiều mong cầu, thường ăn năm thứ hạt, hạt sanh từ gốc cây, hạt sanh từ thân cây, hạt sanh từ trái cây, hạt sanh từ mắt cây và hạt sanh từ hạt. Ví như một trận mưa lớn làm tổn hại năm thứ hạt giống, nhiễu loạn súc sanh và nhân dân, Sa-môn, Bà-la-môn kia mà hay đến nhà người, cũng giống như vậy’. Này Vô Nhuế, hoặc có ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ nên nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự liền đến mắng ngay mặt Sa-môn, Bà-la-môn đó, nói rằng ‘Sao ông lại được kính trọng, lễ sự, cúng dường? Ông là người nhiều ham muốn, nhiều mong cầu, thường ăn năm thứ hạt sanh từ gốc cây, hạt sanh từ thân cây, hạt sanh từ trái cây, hạt sanh từ mắt cây và hạt sanh từ hạt. Ví như một trận mưa lớn làm tổn hại năm thứ hạt giống, nhiễu loạn súc sanh và nhân dân, Sa-môn, Bà-la-môn mà hay đến nhà người, cũng giống như vậy’. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ nên có sầu, có si, khủng bố, khủng cụ, sống lén lút, nghi ngờ, sợ mất tiếng, tham lam, phóng dật. Này Vô Nhuế, nếu có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ nên có sầu, có si, khủng bố, khủng cụ, sống lén lút, nghi ngờ, sợ mất tiếng, tham lam, phóng dật. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc ai chuyên tu khổ hạnh một cách tân khổ, do chuyên tu khổ hạnh nên sanh thân kiến, biên kiến, tà kiến, kiến thủ, khó tánh, không biết tiết hạn, những pháp mà Sa-môn, Bà-la-môn phải thông suốt lại không thông suốt. Này Vô Nhuế, nếu có người tu khổ hạnh, rồi do tu khổ hạnh nên sanh thân kiến, biên kiến, tà kiến, kiến thủ, khó tánh, không biết tiết hạn, những pháp mà Sa-môn, Bà-la-môn phải thông suốt lại không thông suốt. Vô Nhuế, hành khổ hạnh như thế là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên có sân triền, phú kết, bỏn sẻn, ganh tị, dua siểm, dối trá, vô tàm, vô quý. Này Vô Nhuế, nếu ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên có sân triền, phú kết, bỏn sẻn, ganh tị, dua siểm, dối trá, vô tàm, vô quý. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên sanh ra nói dối, nói hai lưỡi, nói thô ác, nói phù phiếm, đủ cả ác giới. Này Vô Nhuế, nếu có ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên sanh ra nói dối, nói hai lưỡi, nói thô ác, nói phù phiếm, đủ cả ác giới. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên không có tín tâm, giải đãi, không chánh niệm, chánh trí, có đủ ác tuệ. Này Vô Nhuế, nếu có ai hành khổ hạnh một cách tân khổ, do hành khổ hạnh nên không có tín tâm, giải đãi, không chánh niệm, chánh trí, có đủ ác tuệ. Vô Nhuế, hành khổ hạnh như vậy là cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, Ta đã chỉ cho ông thấy cái lối tu khổ hạnh kinh tởm hoàn toàn đó bị vô lượng cấu uế làm ô nhiễm, có phải vậy chăng?”</p>
+<p class="viet">Dị học Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, đúng vậy, Ngài đã chỉ cho tôi thấy cái lối tu khổ hạnh kinh tởm hoàn toàn đó bị vô lượng cấu uế làm ô nhiễm”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật chỉ ra lối khổ hạnh ấy bị vô lượng cấu uế làm ô nhiễm: do khổ hạnh mà có ác dục, cống cao, quý mình khinh người, tự khen, tật đố, mắng người, sầu si sợ hãi, tà kiến, sân, bỏn sẻn, nói dối, không tín, không chánh niệm. Vô Nhuế thừa nhận.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Vô Nhuế, Ta cũng chỉ cho ông thấy cái lối tu khổ hạnh kinh tởm hoàn toàn đó không bị vô lượng cấu uế làm ô nhiễm”.</p>
+<p class="viet">Dị học Vô Nhuế lại hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, Ngài có thể chỉ cho tôi thấy cái lối tu khổ hạnh kinh tởm hoàn toàn đó không bị vô lượng cấu uế làm ô nhiễm như thế nào không?”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không có ác dục, không niệm tưởng dục. Này Vô Nhuế, nếu có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không có ác dục, không niệm tưởng dục. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không nhìn ánh mặt trời, không hấp thụ khí trời. Này Vô Nhuế, nếu có người chuyên hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ nên không nhìn ánh mặt trời, không hấp thụ khí trời. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ mà không tự cống cao cho rằng đã tu khổ hạnh nên tâm không bị trói buộc. Này Vô Nhuế, nếu có người chuyên hành khổ hạnh, rồi do chuyên hành khổ hạnh mà không tự cống cao cho rằng đã tu khổ hạnh nên tâm không bị trói buộc. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh một cách tân khổ mà không quý mình khinh người. Này Vô Nhuế, nếu có người hành khổ hạnh rồi do hành khổ hạnh mà không quý mình khinh người. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không đến nhà người mà tự khen rằng ‘Tôi hành tân khổ, hành của tôi rất khó khăn’. Này Vô Nhuế, nếu có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không đến nhà người mà tự khen rằng ‘Tôi hành tân khổ; hành của tôi rất khó khăn’. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự thì không sanh lòng tật đố, nói rằng ‘Sao lại kính trọng, cúng dường, lễ sự Sa-môn, Bà-la-môn ấy? Hãy nên kính trọng, cúng dường, lễ sự ta đây. Vì sao vậy? Vì ta là người tu khổ hạnh’. Này Vô Nhuế, nếu có ai hành khổ hạnh một cách tân khổ, rồi do hành khổ hạnh tân khổ mà nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự thì không sanh lòng tật đố, nói rằng ‘Sao lại kính trọng, cúng dường, lễ sự Sa-môn, Bà-la-môn ấy? Hãy nên kính trọng, cúng dường, lễ sự ta đây. Vì sao vậy? Vì ta là người tu khổ hạnh.’ Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự thì không đến mắng ngay mặt Sa-môn, Bà-la-môn đó, nói rằng: ‘Sao ông lại được kính trọng, cúng dường, lễ sự? Ông là người nhiều ham muốn, nhiều mong cầu, thường ăn năm thứ hạt, hạt sanh từ gốc cây, hạt sanh từ thân cây, hạt sanh từ trái cây, hạt sanh từ mắt cây và hạt sanh từ hạt. Ví như một trận mưa lớn làm tổn hại năm thứ hạt giống, nhiễu loạn súc sanh và nhân dân, Sa-môn, Bà-la-môn mà hay đến nhà người cũng giống như vậy!’ Này Vô Nhuế, nếu có ai chuyên hành khổ hạnh một cách tân khổ, rồi do chuyên hành khổ hạnh tân khổ nên nếu thấy Sa-môn, Bà-la-môn được người kính trọng, cúng dường, lễ sự mà không đến mắng ngay mặt Sa-môn, Bà-la-môn đó, nói rằng: ‘Sao ông lại được kính trọng, cúng dường, lễ sự? Ông là người nhiều ham muốn, nhiều mong cầu, thường ăn năm thứ hạt, hạt sanh từ gốc cây, hạt sanh từ thân cây, hạt sanh từ trái cây, hạt sanh từ mắt cây và hạt sanh từ hạt. Ví như một trận mưa lớn làm tổn hại năm thứ hạt giống, nhiễu loạn súc sanh và nhân dân, Sa-môn, Bà-la-môn mà hay đến nhà người cũng giống như vậy.’ Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không sầu, không si, không khủng bố, không khủng cụ, không sống lén lút, không nghi ngờ, không mất tiếng, không tham lam, không phóng dật. Này Vô Nhuế, nếu ai chuyên hành khổ hạnh một cách tân khổ, rồi do hành khổ hạnh tân khổ mà không sầu, không si, không khủng bố, không khủng cụ, không sống lén lút, không nghi ngờ, sợ mất tiếng, không tham lam, không phóng dật. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không sanh thân kiến, biên kiến, tà kiến, kiến thủ, khó tánh, không biết tiết hạn, những pháp mà Sa-môn, Bà-la-môn phải thông suốt thì thông suốt. Này Vô Nhuế, nếu ai chuyên hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ mà không sanh thân kiến, biên kiến, tà kiến, kiến thủ, khó tánh, không biết tiết hạn, những pháp mà Sa-môn, Bà-la-môn phải thông suốt thì thông suốt. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do hành khổ hạnh tân khổ mà không có sân triền, phú kết, bỏn sẻn, ganh tị, dua siểm, dối trá, vô tàm, vô quý. Này Vô Nhuế! Nếu có ai chuyên hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ mà không có sân triền, phú kết, bỏn sẻn, ganh tị, dua nịnh, dối trá, vô tàm, vô quý. Này Vô Nhuế! Hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ mà không nói dối, không nói hai lưỡi, không nói thô ác, không nói phù phiếm, không có ác giới. Này Vô Nhuế, nếu ai chuyên hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ nên không nói dối, không nói hai lưỡi, không nói thô ác, không nói phù phiếm, không có ác giới. Này Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, hoặc có người hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ mà có tín tâm, không giải đãi, có chánh niệm, chánh trí, không có ác tuệ. Này Vô Nhuế, nếu có ai chuyên hành khổ hạnh một cách tân khổ, do chuyên hành khổ hạnh tân khổ mà có tín tâm, không giải đãi, có chánh niệm, chánh trí, không có ác tuệ. Vô Nhuế, hành khổ hạnh như vậy là không cấu uế.</p>
+<p class="viet">“Này Vô Nhuế, Ta đã chỉ cho ông thấy cái lối tu khổ hạnh kinh tởm hoàn toàn không bị vô lượng cấu uế làm ô nhiễm; có phải vậy không?”</p>
+<p class="viet">Dị học Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, đúng vậy, Ngài đã chỉ cho tôi thấy cái lối tu khổ hạnh kinh tởm hoàn toàn không bị cấu uế làm ô nhiễm”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngược lại, người khổ hạnh mà không sanh các cấu uế ấy thì khổ hạnh của họ không bị ô nhiễm. Vô Nhuế cũng thừa nhận.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Dị học Vô Nhuế lại hỏi:</p>
 <p class="viet">“Thưa Cù-đàm, lối tu khổ hạnh kinh tởm này đã đạt đến bậc nhất, đã đạt đến chân thật chưa?”</p>
 <p class="viet">Đức Thế Tôn đáp:</p>
 <p class="viet">“Này Vô Nhuế, lối tu khổ hạnh kinh tởm này chưa đạt đến bậc nhất, chưa đạt đến chân thật, nhưng có hai hạnh đạt đến vỏ và đạt đến đốt”.</p>
-<span class="kinh-cite">MA 104 - T26 0594b09–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_026" target="_blank" rel="noopener">CBETA T0026_026</a></span>
-</div></div>
+<p class="viet">Dị học Vô Nhuế lại hỏi:</p>
+<p class="viet">“Thưa Cù-đàm! Thế nào là lối tu khổ hạnh kinh tởm này chỉ đạt đến vỏ ngoài?”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Này Vô Nhuế, ở đây hoặc có Sa-môn, Bà-la-môn tu tập bốn hạnh, không sát sanh, không bảo người sát sanh, không đồng tình với người sát sanh. Không trộm cắp, không bảo người trộm cắp, không đồng tình với người trộm cắp. Không phạm con gái của người, không bảo người khác phạm con gái của người, không đồng tình với người phạm con gái của người. Không nói dối, không bảo người khác nói dối, không đồng tình với người nói dối. Vị đó tu tập bốn hạnh này, ưa thích mà không tiến tới, tâm đi đôi với từ, biến mãn cả một phương, thành tựu và an trụ. Như vậy cho đến hai, ba, bốn phương, bốn phương phụ, phương trên, phương dưới, phổ biến tất cả, tâm đi đôi với từ, không kết, không oán, không sân nhuế, không não hại, rộng lớn, bao la, vô lượng, khéo tu tập biến mãn khắp cả thế gian, thành tựu và an trụ. Cũng như vậy, đối với bi, hỷ, tâm đi đôi với xả, không kết, không oán, không sân nhuế, không não hại, rộng lớn bao la, vô lượng, tu tập biến mãn khắp cả thế gian, thành tựu và an trụ.</p>
+<p class="viet">“Này Vô Nhuế, ý ông nghĩ sao, phải chăng lối tu khổ hạnh kinh tởm như vậy đạt đến vỏ ngoài?”</p>
+<p class="viet">Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm! Lối tu khổ hạnh kinh tởm như vậy đạt đến vỏ ngoài. Thưa Cù-đàm, còn thế nào là hạnh bất liễu khả tắng này đạt đến đốt?”</p>
+<p class="viet">Đức Thế Tôn dạy:</p>
+<p class="viet">“Này Vô Nhuế, hoặc có Sa-môn, Bà-la-môn tu tập bốn hạnh. Không sát sanh, không bảo người sát sanh, không đồng tình với người sát sanh. Không trộm cắp, không bảo người trộm cắp, không đồng tình với người trộm cắp. Không phạm con gái của người, không bảo người khác phạm con gái của người, không đồng tình với người phạm con gái của người. Không nói dối, không bảo người khác nói dối, không đồng tình với người nói dối. Vị đó tu tập bốn hạnh này, ưa thích mà không tiến tới. Hnữhg gì là hành, những gì là tướng mạo, vị ấy nhớ lại vô lượng kiếp đã trải qua, hoặc một đời, hai đời, trăm ngàn đời, thành kiếp, hoại kiếp, vô lượng thành hoại kiếp, tại chỗ đó ta là chúng sanh tên đó, ta đã trải qua ở đó, đã từng sanh ở đó, có họ như vậy, tên như vậy, sinh hoạt như vậy, uống ăn như vậy, cảm thọ khổ lạc như vậy, tuổi thọ như vậy, sống lâu như vậy, dứt thọ mạng như vậy, rồi chết đây sanh kia, chết kia sanh đây. Ta sanh tại chỗ này như vậy, có họ như vậy, có tên như vậy, sinh hoạt như vậy, uống ăn như vậy, chịu khổ vui như vậy, tuổi thọ như vậy, sống lâu như vậy, dứt thọ mạng như vậy.</p>
+<p class="viet">“Này Vô Nhuế, ý ông nghĩ sao, lối tu khổ hạnh kinh tởm như vậy có đạt đến đốt cây hay không?”</p>
+<p class="viet">“Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, lối tu khổ hạnh kinh tởm như vậy là đã đạt đến đốt cây. Thưa Cù-đàm, thế nào là hạnh bất liễu khả tắng đạt đến bậc nhất, đạt đến chân thật”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Này Vô Nhuế, hoặc có Sa-môn, Bà-la-môn tu tập bốn hạnh. Không sát sanh, không bảo người sát sanh, không đồng tình với người sát sanh. Không trộm cắp, không bảo người trộm cắp, không đồng tình với người trộm cắp. Không phạm con gái của người, không bảo người khác phạm con gái của người, không đồng tình với người phạm con gái của người. Không nói dối, không bảo người khác nói dối, không đồng tình với người nói dối. Vị đó tu tập bốn hạnh này, ưa thích mà không tiến tới. Vị đó bằng thiên nhãn thanh tịnh, thấy xa hơn người, nhìn thấy chúng sanh lúc sanh lúc tử, sắc đẹp hoặc xấu, diệu hoặc bất diệu, qua lại chỗ lành hoặc chỗ không lành, tùy theo nghiệp mà chúng sanh ấy đã tạo. Vị ấy thấy sự kiện ấy đúng như thật, nếu chúng sanh nào thành tựu ác hạnh về thân, ác hạnh về khẩu, ác hạnh về ý, phỉ báng Thánh nhân, tà kiến, thành tựu nghiệp tà kiến; do nhân duyên đó, khi thân hoại mạng chung, chúng sanh ấy chắc chắn đi đến chỗ ác, sanh vào địa ngục. Nếu chúng sanh nào thành tựu diệu hạnh về thân, diệu hạnh về khẩu, diệu hạnh về ý, không phỉ báng Thánh nhân, chánh kiến, thành tựu nghiệp chánh kiến; do nhân duyên đó, khi thân hoại mạng chung, chúng sanh ấy chắc chắn đi lên chỗ lành, sanh vào cõi trời.</p>
+<p class="viet">“Này Vô Nhuế, ý ông nghĩ sao, hạnh bất liễu khả tắng như vậy có đạt đến bậc nhất, đạt đến chân thật hay không?”</p>
+<p class="viet">Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, lối tu khổ hạnh kinh tởm như vậy là đã đạt đến bậc nhất, đạt đến chân thật. Thưa Cù-đàm, phải chăng vì để tác chứng lối tu khổ hạnh kinh tởm này mà các đệ tử của Sa-môn Cù-đàm nương tựa nơi Sa-môn Cù-đàm để tu hành phạm hạnh?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Ba bậc trong kinh: giữ bốn hạnh (không sát, không trộm, không phạm vợ con người, không nói dối) và tu tâm từ, bi, hỷ, xả là **vỏ**; thêm nhớ lại vô lượng đời trước là **đốt cây**; thêm thiên nhãn thấy chúng sinh chết đây sinh kia là bậc nhất của khổ hạnh. Vẫn chưa phải mục đích của đệ tử Phật.
+Đức Phật nói khổ hạnh ấy chưa đạt bậc nhất, chỉ đến vỏ và đến đốt cây. Người giữ bốn hạnh không sát, trộm, dối, và tu tâm từ, bi, hỷ, xả là đạt vỏ ngoài; thêm túc mạng trí là đạt đốt; thêm thiên nhãn thấy chúng sanh theo nghiệp sanh tử là đạt bậc nhất, chân thật.
 
-## Đệ tử Phật tu vì điều gì
+### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Pháp tối thượng - MA 104</div><div class="kinh-body">
-<p class="han">世尊答曰：「無恚！非因此不了可憎行作證故，我弟子依我行梵行也。無恚！更有異，最上、最妙、最勝，為彼證故，我弟子依我行梵行。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Vô khuể! Phi nhân thử bất liễu khả tăng hành (hạnh, hàng, hạng) tác chứng cố, ngã đệ tử y ngã hành phạm hạnh dã. Vô khuể! Cánh (canh) hữu dị, tối thượng, tối diệu, tối thắng, vị (vi, vy) bỉ chứng cố, ngã đệ tử y ngã hành phạm hạnh. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn đáp:</p>
 <p class="viet">“Này Vô Nhuế, không phải vì để tác chứng lối tu khổ hạnh kinh tởm này mà đệ tử của Ta nương tựa nơi Ta để tu hành phạm hạnh.</p>
 <p class="viet">“Này Vô Nhuế, lại còn có pháp khác tối thượng, tối diệu, tối thắng, chính vì để chứng đắc pháp ấy nên đệ tử của Ta nương tựa nơi Ta mà tu hành phạm hạnh”.</p>
-<span class="kinh-cite">MA 104 - T26 0594c27–0595a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_026" target="_blank" rel="noopener">CBETA T0026_026</a></span>
-</div></div>
+<p class="viet">Lúc đó, những Dị học trong hội chúng ồn ào đó liền lớn tiếng la ó:</p>
+<p class="viet">“Đúng vậy! Đúng vậy! Vì để chứng đắc pháp ấy nên đệ tử của Sa-môn Cù-đàm nương tựa nơi Sa-môn Cù-đàm để mà tu hành phạm hạnh”.</p>
+<p class="viet">Bấy giờ, Dị học Vô Nhuế ra lệnh bảo hội chúng của mình im lặng, rồi hỏi:</p>
+<p class="viet">“Thưa Cù-đàm, pháp nào được gọi là còn có pháp khác tối thượng tối diệu, tối thắng; chính vì để chứng đắc pháp ấy nên đệ tử của Sa-môn Cù-đàm nương tựa nơi Sa-môn Cù-đàm mà tu hành phạm hạnh?”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn đáp:</p>
+<p class="viet">“Này Vô Nhuế, nếu Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật Thế Tôn xuất hiện ở thế gian. Vị đó xả bỏ năm triền cái làm tâm ô uế, tuệ yếu kém, ly dục, ly pháp ác bất thiện, cho đến chứng Tứ thiền, thành tựu và an trụ. Vị ấy với định tâm như vậy, thanh tịnh không ô uế, không phiền não, nhu nhuyến, khéo an trụ, chứng đắc tâm bất động mà thú hướng sự diệt tận các lậu, tự thân chứng ngộ trí thông, biết như thật rằng ‘Đây là Khổ, đây là Khổ tập, đây là Khổ diệt, biết như thật đây là Khổ diệt đạo’. Cũng biết như thật đây là lậu, biết đây là lậu tận, đây là lậu diệt, biết như thật đây là lậu diệt đạo. Vị đó biết như vậy, thấy như vậy rồi thì tâm giải thoát dục lậu, tâm giải thoát hữu lậu, vô minh lậu. Giải thoát rồi liền biết mình đã giải thoát, biết đúng một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<p class="viet">“Này Vô Nhuế, như vậy gọi là còn có pháp khác tối thượng, tối diệu, tối thắng. Chính vì để chứng đắc pháp ấy nên đệ tử của Ta nương nơi Ta mà tu hành phạm hạnh”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Thầy ông Ta trả lại cho ông
+Đức Phật nói đệ tử Ngài không phải vì khổ hạnh ấy mà tu phạm hạnh, mà vì pháp tối thượng: Như Lai xuất thế, người xuất gia giữ giới, tu định, chứng lậu tận trí, biết như thật bốn đế và giải thoát các lậu.
 
-<div class="kinh"><div class="kinh-head">Không vì tham mà thuyết pháp - MA 104</div><div class="kinh-body">
-<p class="han">無恚！若汝作是念：『沙門瞿曇貪師故說法。』汝莫作是念，以師還汝，我其為汝說法。無恚！若汝作是念：『沙門瞿曇貪弟子故說法。』汝莫作是念，弟子還汝，我其為汝說法。無恚！若汝作是念：『沙門瞿曇貪供養故說法。』汝莫作是念，供養還汝，我其為汝說法。無恚！若汝作是念：『沙門瞿曇貪稱譽故說法。』汝莫作是念，稱譽還汝，我其為汝說法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô khuể! Nhược nhữ tác thị niệm: ‘Sa-môn Cù-đàm tham sư cố thuyết (duyệt, thuế) pháp. ’nhữ mạc tác thị niệm, dĩ sư hoàn nhữ, ngã kỳ vị (vi, vy) nhữ thuyết pháp. Vô khuể! Nhược nhữ tác thị niệm: ‘Sa-môn Cù-đàm tham đệ tử cố thuyết pháp. ’nhữ mạc tác thị niệm, đệ tử hoàn nhữ, ngã kỳ vị nhữ thuyết pháp. Vô khuể! Nhược nhữ tác thị niệm: ‘Sa-môn Cù-đàm tham cúng (cung) dưỡng (dượng, dường) cố thuyết pháp. ’nhữ mạc tác thị niệm, cúng dưỡng hoàn nhữ, ngã kỳ vị nhữ thuyết pháp. Vô khuể! Nhược nhữ tác thị niệm: ‘Sa-môn Cù-đàm tham xưng (xứng) dự cố thuyết pháp. ’nhữ mạc tác thị niệm, xưng dự hoàn nhữ, ngã kỳ vị nhữ thuyết pháp.</p>
-<p class="viet">“Này Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì muốn làm Thầy cho nên thuyết pháp’. Ông chớ nghĩ như vậy. Thầy ông Ta trả lại cho ông. Ta chỉ thuyết pháp cho nghe thôi. Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì tham đệ tử cho nên thuyết pháp’. Ông chớ nghĩ như vậy. Đệ tử của ông trả lại cho ông, Ta chỉ thuyết pháp cho ông nghe thôi. Này Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì tham sự cúng dường cho nên thuyết pháp’ Ông chớ nghĩ như vậy. Đồ cúng dường trả lại cho ông, ta chỉ thuyết pháp cho ông nghe thôi. Này Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì tham được khen ngợi cho nên thuyết pháp’. Ông chớ nghĩ như vậy. Điều khen ngợi trả lại cho ông, Ta chỉ thuyết pháp cho ông nghe thôi.</p>
-<span class="kinh-cite">MA 104 - T26 0595b18–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_026" target="_blank" rel="noopener">CBETA T0026_026</a></span>
-</div></div>
+### Đoạn 9
 
-## Bảng các bậc khổ hạnh
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Cư sĩ Thật Ý nói rằng:</p>
+<p class="viet">“Này Vô Nhuế, Đức Thế Tôn đang ở đấy. Ông hãy chỉ bằng một vấn đề đủ để hủy diệt Ngài như lăn cái bình không đi! Ông hãy nói cái ví dụ con trâu đui ăn cỏ nơi biên địa như khi nãy đi!”</p>
+<p class="viet">Đức Thế Tôn nghe xong, hỏi Dị học Vô Nhuế:</p>
+<p class="viet">“Quả thật ông có nói như vậy không?”</p>
+<p class="viet">Dị học Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, quả thật tôi có nói như vậy”.</p>
+<p class="viet">Đức Thế Tôn hỏi tiếp:</p>
+<p class="viet">“Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác ở quá khứ, nếu gặp khu rừng vắng, sơn lâm, dưới gốc cây hay trên sườn núi cao, vắng lặng không có tiếng động, xa vắng, không có sự dữ, không có người đời, liền tùy thuận mà thiền tọa. Các Đức Phật Thế Tôn ở nơi rừng vắng, sơn lâm, dưới gốc cây hay trên sườn cao, vắng lặng không có tiếng động, xa vắng, không có sự dữ, không có người đời, liền tùy thuận mà thiền tọa. Các Ngài ở nơi xa vắng, thường thích thiền tọa, an ổn và khoái lạc. Các Ngài chưa hề một ngày một đêm tụ tập hội họp cùng mọi người như ông và quyến thuộc của ông hôm nay. Này Vô Nhuế, ông có bao giờ nghe các vị trưởng lão cựu học nói như vậy không?”</p>
+<p class="viet">Dị học Vô Nhuế đáp:</p>
+<p class="viet">“Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác ở quá khứ, nếu gặp khu rừng vắng, sơn lâm, dưới gốc cây hay trên sườn núi cao, vắng lặng, không có tiếng động, xa vắng, không có sự dữ, không có người đời, liền tùy thuận mà thiền tọa. Các Đức Phật Thế Tôn ở nơi rừng vắng, sơn lâm, dưới gốc cây hay trên sườn núi cao, vắng lặng, không có sự dữ, không có người đời, liền tùy thuận mà thiền tọa. Các Ngài ở nơi xa vắng, thường thích thiền tọa, an ổn khoái lạc. Các Ngài chưa hề một ngày một đêm tụ tập, hội họp cùng mọi người như tôi và quyến thuộc của tôi hôm nay. Thưa đức Cù-đàm, tôi có nghe các vị trưởng lão cựu học nói như vậy”.</p>
+<p class="viet">“Này Vô Nhuế, ông há không nghĩ rằng ‘Như các Đức Thế Tôn đó ở nơi rừng vắng, sơn lâm, dưới gốc cây hay trên sườn núi cao, vắng lặng, không có tiếng động, xa vắng, không có sự dữ, không có người đời, liền tùy thuận mà thiền tọa. Các Ngài ở nơi xa vắng thường thích thiền tọa, an ổn khoái lạc. Vị Sa-môn Cù-đàm này cũng học đạo chánh giác như vậy’. Có phải vậy không?”</p>
+<p class="viet">Dị học Vô Nhuế đáp:</p>
+<p class="viet">“Thưa Cù-đàm, nếu tôi biết như vậy, tôi đã chẳng nói rằng chỉ bằng một vấn đề cũng đủ hủy diệt Ngài như lăn cái bình không, và cũng đã chẳng nói đến cái ví dụ con trâu đui ăn cỏ nơi biên địa”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-| Bậc | Nội dung trong kinh | Chữ Hán |
-|---|---|---|
-| Bị cấu uế | Khổ hạnh mà sinh ác dục, cống cao, khinh người, ganh tị, tà kiến... | <span class="han">無量穢所污</span> <span class="hanviet-inline">(vô lượng (lương) uế sở ô)</span> |
-| Không bị cấu uế | Khổ hạnh mà không sinh các lỗi trên | <span class="han">不為無量穢所污</span> <span class="hanviet-inline">(bất vi (vy, vị) vô lượng (lương) uế sở ô)</span> |
-| Vỏ | Bốn hạnh và bốn tâm vô lượng | <span class="han">得皮</span> <span class="hanviet-inline">(đắc bì)</span> |
-| Đốt | Thêm nhớ lại đời trước | <span class="han">得節</span> <span class="hanviet-inline">(đắc tiết)</span> |
-| Bậc nhất của khổ hạnh | Thêm thiên nhãn | <span class="han">得第一</span> <span class="hanviet-inline">(đắc đệ nhất)</span> |
-| Pháp tối thượng | Bỏ năm cái, tứ thiền, biết bốn đế, lậu tận | <span class="han">最上最妙最勝</span> <span class="hanviet-inline">(tối thượng tối diệu tối thắng)</span> |
+Cư sĩ Thật Ý nhắc lời Vô Nhuế khoe khoang. Đức Phật hỏi Vô Nhuế có biết chư Phật quá khứ cũng ưa sống nơi rừng vắng tĩnh lặng không; Vô Nhuế nhận nếu biết thế thì đã chẳng nói như vậy.
 
-<div class="kinh"><div class="kinh-head">Bảng các bậc khổ hạnh - MA 104 ¶58</div><div class="kinh-body">
-<p class="viet">“Thưa Cù-đàm, đúng vậy, Ngài đã chỉ cho tôi thấy cái lối tu khổ hạnh kinh tởm hoàn toàn không bị cấu uế làm ô nhiễm”.</p>
-<span class="kinh-cite">MA 104 - T26 0591b28–0595c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 10
 
-## Kết kinh
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này Vô Nhuế, Ta có pháp thiện tương ưng với thiện, giải thoát tương ưng với giải thoát, có thể tự thân chứng ngộ. Do đây mà Như Lai tự xưng là Bậc Vô Úy. Các Tỳ-kheo đệ tử của Ta, ai đến với tâm không dua nịnh, không lừa dối, chất trực không hư vọng, Ta giáo huấn cho và theo giáo huấn ấy, chắc chắn sẽ đạt đến cứu cánh trí.</p>
+<p class="viet">“Này Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì muốn làm Thầy cho nên thuyết pháp’. Ông chớ nghĩ như vậy. Thầy ông Ta trả lại cho ông. Ta chỉ thuyết pháp cho nghe thôi. Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì tham đệ tử cho nên thuyết pháp’. Ông chớ nghĩ như vậy. Đệ tử của ông trả lại cho ông, Ta chỉ thuyết pháp cho ông nghe thôi. Này Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì tham sự cúng dường cho nên thuyết pháp’ Ông chớ nghĩ như vậy. Đồ cúng dường trả lại cho ông, ta chỉ thuyết pháp cho ông nghe thôi. Này Vô Nhuế, nếu ông nghĩ rằng ‘Sa-môn Cù-đàm vì tham được khen ngợi cho nên thuyết pháp’. Ông chớ nghĩ như vậy. Điều khen ngợi trả lại cho ông, Ta chỉ thuyết pháp cho ông nghe thôi. Này Vô Nhuế, nếu ông nghĩ rằng ‘Nếu ta có thiện pháp tương ưng thiện, giải thoát đưa đến giải thoát, vì Sa-môn Cù-đàm này đoạt của ta, hủy diệt ta’. Ông chớ nghĩ như vậy. Pháp của ông trả lại cho ông, Ta chỉ thuyết pháp cho ông nghe thôi”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Đức Phật nói Ngài có pháp thiện, giải thoát, tự thân chứng ngộ nên xưng là Bậc Vô Úy. Ngài bảo Vô Nhuế chớ nghĩ rằng Ngài thuyết pháp vì muốn làm Thầy của họ; Ngài chỉ thuyết pháp cho họ nghe.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 104 ¶91</div><div class="kinh-body">
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ tất cả hội chúng đều im lặng. Vì sao vậy? Vì họ bị Ma vương chế phục.</p>
+<p class="viet">Khi ấy Đức Thế Tôn bảo Cư sĩ Thật Ý:</p>
+<p class="viet">“Ông hãy nhìn tất cả hội chúng đang im lặng này. Vì sao vậy? Vì họ đang bị Ma vương chế phục. Nó khiến cả hội chúng Dị học không có một Dị học nào có ý niệm ‘Ta hãy thử theo Sa-môn Cù-đàm tu hành phạm hạnh’.”</p>
+<p class="viet">Đức Thế Tôn biết vậy, Ngài thuyết pháp cho Cư sĩ Thật Ý nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông ấy nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ rồi, Ngài liền từ chỗ ngồi đứng dậy, nắm tay Cư sĩ Thật Ý, vận dụng thần túc, nương hư không mà đi.</p>
 <p class="viet">Phật thuyết như vậy. Cư sĩ Thật Ý sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 104 - T26 0591b28–0595c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma104/vi/tue_sy" target="_blank" rel="noopener">ma104/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Hội chúng im lặng vì bị Ma vương chế phục, không ai nghĩ đến việc theo Ngài tu phạm hạnh. Đức Thế Tôn thuyết pháp cho Cư sĩ Thật Ý, và Thật Ý hoan hỷ phụng hành.
 
 ## Giải thích
 

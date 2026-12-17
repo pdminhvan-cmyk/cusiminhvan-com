@@ -40,86 +40,291 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 97 - T26 0578b03–0582b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>)</span>
 </div></div>
 
-## Tôn giả A-nan thấy duyên khởi rất cạn
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Chớ nghĩ duyên khởi là cạn - MA 97</div><div class="kinh-body">
-<p class="han">爾時，尊者阿難閑居獨處，宴坐思惟，心作是念：「此緣起甚奇，極甚深，明亦甚深，然我觀見至淺至淺。」於是，尊者阿難則於晡時從宴坐起，往詣佛所，稽首佛足，却住一面，白曰：「世尊！我今閑居獨處，宴坐思惟，心作是念：『此緣起甚奇，極甚深，明亦甚深，然我觀見至淺至淺。』」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả A-nan nhàn cư độc xứ (xử), yến tọa tư (tai, tứ) duy, tâm tác thị niệm: “Thử duyên khởi thậm kỳ, cực thậm thâm, minh diệc thậm thâm, nhiên ngã quán (quan) kiến (hiện) chí thiển (tiên) chí thiển. ”ư thị, tôn giả A-nan tắc ư bô thời tùng (thung, tung, tòng, túng, tụng) yến tọa khởi, vãng nghệ Phật sở, khể thủ Phật túc, khước trụ nhất diện, bạch viết: “Thế Tôn! Ngã kim nhàn cư độc xứ, yến tọa tư duy, tâm tác thị niệm: ‘Thử duyên khởi thậm kỳ, cực thậm thâm, minh diệc thậm thâm, nhiên ngã quán kiến chí thiển chí thiển. ’”</p>
-<p class="han">世尊告曰：「阿難！汝莫作是念，此緣起至淺至淺。所以者何？此緣起極甚深，明亦甚深。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “A-nan! Nhữ mạc tác thị niệm, thử duyên khởi chí thiển (tiên) chí thiển. Sở dĩ giả hà? Thử duyên khởi cực thậm thâm, minh diệc thậm thâm.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở Kiếm-ma-sắt-đàm, một đô ấp của Câu-lâu.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan, một mình tĩnh tọa tại một nơi vắng vẻ, tâm nghĩ như vầy, ‘Kỳ diệu thay, pháp duyên khởi này! Thật là vô cùng sâu sắc và ánh sáng cũng thật là vô cùng sâu sắc, nhưng ta quán sát thấy rất nông cạn, rất nông cạn!’</p>
 <p class="viet">Rồi vào lúc xế, Tôn giả A-nan rời chỗ tĩnh tọa, qua đến chỗ Phật, đảnh lễ chân Ngài, rồi đứng sang một bên, bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, hôm nay con một mình tĩnh tọa tại một nơi thanh vắng, tâm nghĩ như vầy, ‘Kỳ diệu thay, duyên khởi này! Thật là vô cùng sâu sắc, nhưng ta quán sát thấy rất nông cạn, rất nông cạn!”</p>
 <p class="viet">Đức Thế Tôn bảo:</p>
 <p class="viet">“A-nan, ngươi chớ nghĩ rằng ‘Duyên khởi này rất nông cạn, rất nông cạn!’ Vì sao? Vì duyên khởi này thật là vô cùng sâu sắc và ánh sáng cũng thật là vô cùng sâu sắc.</p>
-<span class="kinh-cite">MA 97 - T26 0578b09–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_024" target="_blank" rel="noopener">CBETA T0026_024</a></span>
-</div></div>
+<p class="viet">“Này A-nan, đối với duyên khởi này, vì không biết như thật, thấy như thật, không giác ngộ, không thấu triệt, nên khiến chúng sanh ấy dính móc nhau như khung cửi rối ren, như đám uẩn-mạn mọc chằng chịt, tấp nập huyên náo, đi từ đời này đến đời kia, từ đời kia đến đời này, qua rồi lại, lại rồi qua, không thể ra khỏi vòng sanh tử. A-nan, cho nên phải biết duyên khởi này thật vô cùng sâu sắc và ánh sáng cũng rất là sâu sắc.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Như khung cửi rối
+Tại Kiếm-ma-sắt-đàm, Tôn giả A-nan bạch Phật rằng duyên khởi tuy sâu sắc nhưng mình quán thấy rất nông cạn. Đức Thế Tôn bảo chớ nghĩ vậy: duyên khởi vô cùng sâu sắc; vì không biết như thật mà chúng sanh rối ren như khung cửi, không thoát khỏi sanh tử.
 
-<div class="kinh"><div class="kinh-head">Không biết duyên khởi thì rối như khung cửi - MA 97</div><div class="kinh-body">
-<p class="han">阿難！於此緣起不知如真，不見如實，不覺不達故。念彼眾生如織機相鎖，如蘊蔓草，多有調亂，怱怱喧閙，從此世至彼世，從彼世至此世，往來不能出過生死。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Ư thử duyên khởi bất tri như chân, bất kiến (hiện) như thật, bất giác bất đạt cố. Niệm bỉ chúng sinh như chức cơ (ki, ky) tương (tướng) tỏa, như uẩn mạn thảo, đa hữu điều (điệu) loạn, thông thông huyên náo, tùng (thung, tung, tòng, túng, tụng) thử thế chí bỉ thế, tùng bỉ thế chí thử thế, vãng lai bất năng xuất quá sinh tử.</p>
-<p class="viet">“Này A-nan, đối với duyên khởi này, vì không biết như thật, thấy như thật, không giác ngộ, không thấu triệt, nên khiến chúng sanh ấy dính móc nhau như khung cửi rối ren, như đám uẩn-mạn mọc chằng chịt, tấp nập huyên náo, đi từ đời này đến đời kia, từ đời kia đến đời này, qua rồi lại, lại rồi qua, không thể ra khỏi vòng sanh tử.</p>
-<span class="kinh-cite">MA 97 - T26 0578b17–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_024" target="_blank" rel="noopener">CBETA T0026_024</a></span>
-</div></div>
+### Đoạn 2
 
-## Chuỗi duyên trong kinh
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, nếu có người hỏi: ‘Già và chết có duyên không?’ Hãy trả lời như vầy, ‘Già, chết có duyên’. Nếu có người hỏi: ‘Già, chết có duyên gì?’ Hãy trả lời như vầy: ‘Duyên nơi sanh vậy’.</p>
+<p class="viet">“A-nan, nếu có người hỏi: ‘Sanh có duyên không?’ Hãy trả lời rằng: ‘Sanh cũng có duyên’. Nếu có người hỏi rằng: ‘Sanh có duyên gì?’ Hãy trả lời rằng: “Duyên nơi hữu vậy”.</p>
+<p class="viet">“A-nan, nếu có người hỏi: ‘Hữu có duyên không?’, Hãy trả lời rằng ‘Hữu cũng có duyên’. Nếu có người hỏi: ‘Hữu có duyên gì?’, Hãy trả lời rằng: ‘Duyên nơi thủ vậy’.</p>
+<p class="viet">“A-nan, nếu có người hỏi: ‘Thủ có duyên không?’ Hãy trả lời rằng ‘Thủ cũng có duyên’. Nếu có người hỏi: ‘Thủ có duyên gì?’ Hãy trả lời rằng: ‘Duyên nơi ái vậy’.</p>
+<p class="viet">“A-nan, đó là duyên ái có thủ; duyên thủ có hữu; duyên hữu có sanh; duyên sanh có già và chết, duyên già chết có buồn lo, khóc lóc, buồn khổ, áo não; đều duyên nơi già chết mà có. Như thế là trọn đủ toàn khối khổ đau to lớn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đức Phật hỏi đáp từng mắt xích theo một khuôn: "nếu không có X thì có Y không?" và Tôn giả A-nan đáp "không". Thứ tự trong kinh như sau.
+Nếu có người hỏi, hãy đáp: già chết duyên nơi sanh, sanh duyên nơi hữu, hữu duyên nơi thủ, thủ duyên nơi ái. Như vậy trọn khối khổ đau phát sanh.
 
-| Mắt xích | Duyên nơi | Chữ Hán |
-|---|---|---|
-| Già chết | Sanh | <span class="han">老死</span> <span class="hanviet-inline">(lão tử)</span> |
-| Sanh | Hữu | <span class="han">生</span> <span class="hanviet-inline">(sinh)</span> |
-| Hữu | Thủ | <span class="han">有</span> <span class="hanviet-inline">(hữu)</span> |
-| Thủ | Ái | <span class="han">受</span> <span class="hanviet-inline">(thọ)</span> |
-| Ái (dục ái, hữu ái) | Thọ | <span class="han">愛</span> <span class="hanviet-inline">(ái)</span> |
-| Thọ | Xúc | <span class="han">覺</span> <span class="hanviet-inline">(giác)</span> |
-| Xúc | Danh sắc | <span class="han">更樂</span> <span class="hanviet-inline">(cánh (canh) lạc (nhạc, nhạo))</span> |
-| Danh sắc | Thức | <span class="han">名色</span> <span class="hanviet-inline">(danh sắc)</span> |
-| Thức | Danh sắc | <span class="han">識</span> <span class="hanviet-inline">(thức (chí))</span> |
+### Đoạn 3
 
-Kinh còn chen một nhánh phụ: từ ái sinh tầm cầu, lợi đắc, phân phối, nhiễm dục, đắm trước, keo kiệt, tư hữu, canh giữ, rồi đến dao gậy, đấu tranh và vô lượng pháp ác.
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, duyên sanh có già chết. Đây nói duyên sanh có già chết; nên biết, điều được nói là duyên sanh có già chết. A-nan, nếu không sự sanh, như cá và loài cá, chim và loài chim, muỗi và loài muỗi, rồng và loài rồng, thần và loài thần, quỷ và loài quỷ, trời và loài trời, người và loài người; A-nan, các loài chúng sanh như thế này hay như thế kia ấy, ở bất cứ nơi này hay nơi kia ấy; nếu không sự sanh, mỗi loài và mỗi loài đều không sanh, thì giả sử tách rời sự sanh, có già chết không?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng, nguyên nhân của già chết, tập khởi của già chết, căn bản của già chết, duyên sanh của già chết, gọi đó là sanh. Vì sao? Vì duyên nơi sanh nên có già chết.</p>
+<p class="viet">“A-nan, duyên hữu có sanh. Đây nói là duyên hữu có sanh; nên biết, điều được nói là duyên hữu có sanh.</p>
+<p class="viet">“A-nan, nếu không có hữu, như cá và loài cá, chim và loài chim, muỗi và loài muỗi, rồng và loài rồng, thần và loài thần, quỷ và loài quỷ, trời và loài trời, người và loài người. A-nan, các loài chúng sanh như thế này hay như thế kia ấy, ở bất cứ nơi này hay nơi kia; nếu không có sự hữu, mỗi loài và mỗi loài đều không có hữu, thì giả sử tách rời sự hữu, có sanh chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nguyên nhân của sanh, tập khởi của sanh, căn bản của sanh, duyên sanh của sanh, gọi đó là hữu. Vì sao? Vì duyên hữu nên có sanh.</p>
+<p class="viet">“A-nan, duyên thủ có hữu. Đây nói là duyên thủ có hữu; nên biết, điều được nói là duyên thủ có hữu. A-nan, nếu không có thủ, mỗi loài và mỗi loài đều không có thủ, thì giả sử tách rời thủ, sẽ có hữu chăng? Thi thiết có hữu chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nguyên nhân của hữu, tập khởi của hữu, căn bản của hữu, duyên sanh của hữu, gọi đó là thủ. Vì sao? Vì duyên thủ nên có hữu.</p>
+<p class="viet">“A-nan, duyên ái có thủ. Đây nói là duyên ái có thủ; nên biết, điều được nói là duyên ái có thủ. A-nan, nếu không có ái, mỗi loài và mỗi loài đều không có ái, giả sử tách rời ái, sẽ có thủ chăng? Thi thiết có thủ chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nguyên nhân của thủ, tập khởi của thủ, căn bản của thủ, duyên sanh của thủ, gọi đó là ái. Vì sao? Vì duyên ái nên có thủ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Chuỗi duyên trong kinh - MA 97 ¶23</div><div class="kinh-body">
+Đức Phật giải thích từng chi: nếu không có sanh thì có già chết chăng, không có hữu thì có sanh chăng, không có thủ thì có hữu chăng, không có ái thì có thủ chăng; Tôn giả A-nan đều đáp không. Do đó mỗi chi là nhân, tập khởi, căn bản của chi kế tiếp.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, đó là duyên ái có tầm cầu, duyên tầm cầu có lợi đắc, duyên lợi đắc có phân phối, duyên phân phối có nhiễm dục, duyên nhiễm dục có đắm trước, duyên đắm trước có keo kiệt, duyên keo kiệt có tư hữu, duyên tư hữu có canh giữ.</p>
+<p class="viet">“A-nan, vì duyên canh giữ nên có dao gậy, đấu tranh, dua siểm, lừa gạt, nói láo, nói hai lưỡi, khởi lên vô lượng pháp ác bất thiện. Như vậy là trọn đủ toàn khối khổ đau to lớn.</p>
 <p class="viet">“A-nan, nếu không có canh giữ, tất cả đều không có canh giữ, giả sử tách rời canh giữ sẽ có dao gậy, đấu tranh, dua siểm, lừa gạt, nói láo, nói hai lưỡi, khởi lên vô lượng pháp ác bất thiện chăng?”</p>
-<span class="kinh-cite">MA 97 - T26 0578b03–0582b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng dao gậy, đấu tranh, dua siểm, lừa gạt, nói láo, nói hai lưỡi, khởi lên vô lượng pháp ác bất thiện, thì nhân của chúng, tập khởi của chúng, căn bản của chúng và duyên của chúng chính là bảo thủ vậy. Vì sao? Vì duyên bảo thủ nên có dao gậy, đấu tranh, dua nịnh, lừa gạt, nói láo, nói hai lưỡi, khởi lên vô lượng pháp ác bất thiện. Như vậy là trọn đủ toàn khối khổ đau to lớn.</p>
+<p class="viet">“A-nan, duyên tư hữu có canh giữ. Đây nói là duyên tư hữu có canh giữ; nên biết, điều được nói là duyên tư hữu có canh giữ. A-nan, nếu không có tư hữu, tất cả đều không có tư hữu, giả sử tách rời tư hữu, có canh giữ chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của canh giữ, tập khởi của canh giữ, căn bản nguyên của canh giữ, duyên của canh giữ, gọi đó là tư hữu vậy. Vì sao? Vì duyên tư hữu nên có canh giữ.</p>
+<p class="viet">“A-nan, duyên keo kiệt có tư hữu. Đây nói là duyên keo kiệt có tư hữu; nên biết, điều được nói là duyên keo kiệt có tư hữu. A-nan, nếu không có keo kiệt, tất cả đều không có keo kiệt, giả sử tách rời keo kiệt, có tư hữu chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của tư hữu, tập khởi của tư hữu, căn bản của tư hữu, duyên của tư hữu, gọi đó là keo kiệt. Vì sao? Vì duyên keo kiệt nên có tư hữu.</p>
+<p class="viet">“A-nan, duyên đắm trước có keo kiệt. Đây nói là duyên đắm trước có keo kiệt; nên biết, điều được nói là duyên đắm trước có keo kiệt. A-nan, nếu không có đắm trước, tất cả đều không có đắm trước, giả sử tách rời đắm trước, có keo kiệt chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của keo kiệt, tập khởi của keo kiệt, căn bản của keo kiệt, duyên của keo kiệt, gọi đó là đắm trước. Vì sao? Vì duyên đắm trước nên có keo kiệt.</p>
+<p class="viet">“A-nan, duyên dục có đắm trước. Đây nói là duyên dục có đắm trước; nên biết, điều được nói là duyên dục có đắm trước. A-nan, nếu không có dục, tất cả đều không có dục, giả sử tách rời dục, có đắm trước chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của đắm trước, tập khởi của đắm trước, bản của đắm trước, duyên của đắm trước, gọi đó là dục. Vì sao? Vì duyên dục nên có đắm trước.</p>
+<p class="viet">“A-nan, duyên phân phối có nhiễm dục. Đây nói là duyên phân phối có nhiễm dục; nên biết, điều được nói là duyên phân phối có nhiễm dục. A-nan, nếu không có phân phối, tất cả đều không có phân phối, giả sử tách rời phân phối, có nhiễm dục chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của nhiễm dục, tập khởi của nhiễm dục, căn bản của nhiễm dục, gọi đó là phân phối. Vì sao? Vì duyên phân phối nên có nhiễm dục vậy.</p>
+<p class="viet">“A-nan, duyên lợi đắc có phân phối. Đây nói là duyên lợi đắc có phân phối; nên biết, điều được nói là duyên lợi đắc có phân phối. A-nan, nếu không có lợi đắc, tất cả đều không có lợi đắc, giả sử tách rời lợi đắc, có phân phối chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của phân phối, tập khởi của phân phối, bản của phân phối, duyên của phân phối gọi đó là lợi. Vì sao? Vì duyên lợi nên có phân phối.</p>
+<p class="viet">“A-nan, duyên tầm cầu có lợi đắc. Đây nói là duyên tầm cầu có lợi đắc; nên biết, điều được nói là duyên tầm cầu có lợi đắc. A-nan, nếu không có tầm cầu, tất cả đều không có tầm cầu, giả sử tách rời tầm cầu, có lợi đắc chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, nhân của lợi đắc, tập khởi của lợi, căn bản của lợi đắc, duyên của lợi đắc, gọi đó là tầm cầu. Vì sao? Vì duyên tầm cầu cho nên có lợi đắc.</p>
+<p class="viet">“A-nan, duyên ái có tầm cầu. Đây nói là duyên ái có tầm cầu; nên biết, điều được nói là duyên ái có tầmcầu.</p>
+<p class="viet">“A-nan, nếu không có ái, tất cả đều không có ái, thì giả sử tách rời ái, có tầm cầu chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của tầm cầu, tập khởi của tầm cầu, căn bản của tầm cầu, duyên của tầm cầu, gọi đó là ái. Vì sao? Vì duyên ái nên có tầm cầu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Thức và danh sắc đi đôi
+Từ ái còn có một chuỗi khác: duyên ái có tầm cầu, rồi lợi đắc, phân phối, nhiễm dục, đắm trước, keo kiệt, tư hữu, canh giữ, và từ canh giữ sanh dao gậy, đấu tranh, nói dối cùng vô lượng pháp ác. Đức Phật lần lượt xác lập từng mắt xích ấy.
 
-<div class="kinh"><div class="kinh-head">Thức và danh sắc cùng đi đôi - MA 97</div><div class="kinh-body">
-<p class="han">是為緣名色有識，緣識亦有名色，由是增語，增語說傳，傳說可施設有，謂識、名色共俱也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi (vy, vị) duyên danh sắc hữu thức (chí), duyên thức diệc hữu danh sắc, do thị tăng ngữ, tăng ngữ thuyết (duyệt, thuế) truyền (truyện, truyến), truyền thuyết khả thí (thi, dị, thỉ) thiết hữu, vị thức, danh sắc cộng câu dã.</p>
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, dục ái và hữu ái, hai pháp này nhân thọ, duyên thọ đưa đến.</p>
+<p class="viet">“A-nan, nếu có người hỏi ‘Thọ có duyên không?’ Hãy trả lời rằng ‘Thọ cũng có duyên’. Nếu có người hỏi ‘Thọ có duyên gì?’ Hãy trả lời rằng ‘Thọ duyên với xúc’ nên biết rằng: duyên xúc có thọ.</p>
+<p class="viet">“A-nan, nếu không có nhãn xúc, tất cả đều không có nhãn xúc, giả sử tách rời nhãn xúc sẽ có duyên nhãn xúc mà sanh ra lạc thọ, khổ thọ, bất khổ bất lạc thọ chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, nếu không có nhĩ, tỷ, thiệt, thân, ý xúc, tất cả đều không có ý xúc, giả sử tách rời ý xúc sẽ có duyên ý xúc mà sanh ra lạc thọ, khổ thọ, bất khổ bất lạc thọ chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của thọ, tập khởi của thọ, căn bản của thọ, duyên của thọ, gọi đó là xúc. Vì sao? Vì duyên xúc nên có thọ vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Dục ái và hữu ái đều do thọ mà có. Thọ duyên nơi xúc: nếu không có nhãn xúc cho đến ý xúc thì không có lạc thọ, khổ thọ, bất khổ bất lạc thọ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, nếu có người hỏi ‘Xúc có duyên không?’ Hãy trả lời rằng ‘Xúc có duyên’. Nếu có người hỏi ‘Xúc có duyên gì?’ Hãy trả lời rằng ‘Duyên danh sắc’. Nên biết rằng duyên danh sắc có xúc.</p>
+<p class="viet">“A-nan, do sở hành, sở duyên mà biết có danh thân. Rời hành này, ly duyên này thì có hữu đối xúc chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, do sở hành, sở duyên mà biết có sắc thân. Rời hành này, ly duyên này thì có tăng ngữ xúc chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“Giả sử rời danh thân và sắc thân thì sẽ có xúc, có thi thiết xúc chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của xúc, tập khởi của xúc, căn bản của xúc, duyên của xúc, gọi đó là danh sắc. Vì sao? Vì duyên danh sắc nên có xúc.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Xúc duyên nơi danh sắc: rời danh thân thì không có hữu đối xúc, rời sắc thân thì không có tăng ngữ xúc; rời cả hai thì không có xúc.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, nếu có người hỏi ‘Danh sắc có duyên chăng?’ Hãy trả lời rằng ‘Danh sắc có duyên’. Nếu có người hỏi ‘Danh sắc có duyên gì?’ Hãy trả lời rằng ‘Duyên thức’. Nên biết rằng duyên thức có danh sắc.</p>
+<p class="viet">“A-nan, nếu thức không vào thai mẹ mà chỉ có danh sắc, thì có thành thân này chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, nếu thức mới vào thai, liền ra tức khắc thì danh sắc hợp với tinh chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, nếu thức của trẻ nhỏ, con trai hay con gái, bị đoạn hoại không còn, thì danh sắc tăng trưởng dần được chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của danh sắc, tập khởi của danh sắc, căn bản của danh sắc, duyên của danh sắc, gọi đó là thức. Vì sao? Vì duyên thức nên có danh sắc.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Danh sắc duyên nơi thức: nếu thức không vào thai mẹ, hay vào rồi ra ngay, hay thức của trẻ nhỏ bị đoạn hoại, thì danh sắc không thể thành và tăng trưởng.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, nếu có người hỏi ‘Thức có duyên chăng?’ Hãy trả lời rằng ‘Thức có duyên’. Nếu có người hỏi ‘Thức có duyên gì?’ Hãy trả lời rằng ‘Duyên danh sắc’. Nên biết rằng duyên danh sắc có thức.</p>
+<p class="viet">“A-nan, nếu thức không có danh sắc, nếu thức không an lập, không dựa vào danh sắc thì thức có sanh, có già, có bệnh, có chết chăng? Có khổ chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên biết rằng nhân của thức, tập khởi của thức, căn bản của thức, duyên của thức, gọi đó là danh sắc. Vì sao? Vì duyên danh sắc nên có thức.</p>
 <p class="viet">“A-nan, đó là duyên danh sắc có thức; duyên thức cũng có danh sắc; trong giới hạn đó mà có tăng ngữ, do tăng ngữ có truyền thuyết, do truyền thuyết mà có thể thi thiết là có, nghĩa là thức và danh sắc cùng đi đôi vậy.</p>
-<span class="kinh-cite">MA 97 - T26 0580a01–a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_024" target="_blank" rel="noopener">CBETA T0026_024</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Tuệ giải thoát và câu giải thoát
+Thức cũng duyên nơi danh sắc: nếu thức không an lập nơi danh sắc thì không có sanh, già, bệnh, chết. Danh sắc và thức làm duyên cho nhau, và trong giới hạn đó có tăng ngữ, truyền thuyết, thi thiết.
 
-<div class="kinh"><div class="kinh-head">Tuệ giải thoát - MA 97</div><div class="kinh-body">
-<p class="han">若有比丘彼七識住及二處知如真，心不染著，得解脫者，是謂比丘阿羅訶，名慧解脫。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo bỉ thất thức (chí) trụ cập nhị xứ (xử) tri như chân, tâm bất nhiễm trước (trứ), đắc giải (giới, giái) thoát giả, thị vị Tỳ-kheo A-la-ha, danh tuệ giải thoát.</p>
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, thế nào là có một loại kiến chấp có thần ngã?”</p>
+<p class="viet">Tôn giả A-nan bạch Đức Thế Tôn:</p>
+<p class="viet">“Thế Tôn là Pháp bản, Thế Tôn là Pháp chủ, Pháp do Thế Tôn, cúi xin Thế Tôn nói điều đó. Con nay nghe xong, được biết ý nghĩa một cách rộng rãi”.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“A-nan, hãy lắng nghe kỹ. Hãy khéo hý luận kỹ! Ta sẽ phân biệt cho ông nghe ý nghĩa một cách rộng rãi”.</p>
+<p class="viet">Tôn giả A-nan vâng lời dạy, lắng nghe.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“A-nan, hoặc có kiến chấp thọ là ngã. Hoặc lại có kiến chấp không cho rằng thọ là ngã, nhưng thần ngã có cảm thọ, mà tính cách của ngã là khả năng cảm thọ. Hoặc lại có kiến chấp không cho rằng thọ là ngã và cũng không cho rằng ngã có cảm thọ, vì tính cách của ngã là khả năng cảm thọ, mà chỉ cho rằng ngã không cảm thọ gì cả.</p>
+<p class="viet">“A-nan, Nếu có người cho rằng ‘thọ là thần ngã’, thì nên hỏi người ấy rằng ‘Ông có ba cảm thọ: lạc thọ, khổ thọ và không khổ không lạc thọ; trong ba cảm thọ này, ông cho thọ nào là ngã?’ A-nan, nên nói tiếp với người ấy ‘Nếu lúc có cảm thọ về lạc thọ, thì ngay lúc ấy hai cảm thọ kia, khổ thọ và không khổ không lạc thọ, diệt mất. Lúc ấy chỉ có cảm thọ về lạc thọ, nhưng lạc thọ là pháp vô thường, khổ, hoại diệt’. Nếu khi lạc thọ diệt rồi thì người ấy há không nghĩ rằng ‘Chẳng phải là ngã diệt chăng?’ A-nan, nếu chỉ có cảm thọ về khổ thọ, thì lúc ấy hai cảm thọ kia, lạc thọ và không khổ không lạc thọ, diệt mất. Người ấy lúc đó chỉ có cảm thọ về khổ thọ, nhưng khổ thọ là pháp vô thường, khổ, hoại diệt. Nếu khổ thọ đã diệt thì người ấy há không nghĩ rằng ‘Chẳng phải là ngã diệt chăng?’ A-nan, nếu chỉ có cảm thọ về bất khổ bất lạc thọ thì lúc ấy cả hai cảm thọ kia, lạc thọ và khổ thọ, diệt mất. Người ấy lúc đó chỉ có cảm giác về không khổ không lạc thọ, nhưng không khổ không lạc thọ là pháp vô thường, khổ, hoại diệt. Nếu không khổ không lạc thọ đã diệt thì người ấy há không nghĩ rằng ‘Chẳng phải là ngã diệt chăng?’ A-nan, thọ là pháp vô thường như vậy, khi khổ khi lạc, há lại còn chấp rằng thọ là ngã chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, thọ vô thường như vậy, khi khổ khi lạc, không nên chấp rằng thọ là ngã.</p>
+<p class="viet">“A-nan, lại có một loại kiến chấp không cho rằng thọ là ngã, nhưng ngã có cảm thọ vì tính cách của ngã là khả năng cảm thọ, thì nên nói với người ấy: ‘Nếu ông không có thọ, thì thọ không thể có, không thể nói rằng cái này là sở hữu của tôi’. A-nan, người kia còn chấp như vầy ‘Thọ không phải là ngã, nhưng ngã có cảm thọ, vì tính cách của ngã là khả năng cảm thọ’ nữa chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên người kia không nên chấp như vầy ‘Thọ không phải là ngã, nhưng ngã có cảm thọ, vì tính cách của ngã là khả năng cảm thọ’.</p>
+<p class="viet">“A-nan, nếu lại có một loại kiến chấp không cho rằng thọ là ngã, cũng không cho rằng ngã có cảm thọ vì tính cách của ngã là khả năng cảm thọ, mà chỉ chấp rằng ngã không cảm thọ gì cả, thì nên nói với người ấy ‘Nếu ông không có cảm thọ, ông sẽ không cảm nhân được bất cứ gì cái cả; nhưng nếu ngã tách rời cảm thọ, thì không thể nói: ngã thanh tịnh’. A-nan, người kia còn chấp ‘Thọ không phải là ngã, cũng không chấp ngã có cảm thọ vì tính cách của ngã là khả năng cảm thọ, mà chỉ chấp ngã hoàn toàn không có cảm thọ’ nữa chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, cho nên người kia không nên chấp như vầy ‘Thọ không phải là ngã, cũng không chấp ngã có cảm thọ vì tính cách của ngã là khả năng cảm thọ, mà chỉ chấp ngã hoàn toàn không có cảm thọ’. Đó gọi là một loại kiến chấp có ngã.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói về các kiến chấp thần ngã liên quan đến thọ: thọ là ngã; ngã có cảm thọ; ngã không có cảm thọ. Ngài bác từng kiến chấp, vì thọ vô thường, lúc khổ lúc lạc, và nếu không có thọ thì không thể nói đó là ngã.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, Thế nào là có loại không kiến chấp rằng có ngã?”</p>
+<p class="viet">Tôn giả A-nan bạch Đức Thế Tôn:</p>
+<p class="viet">“Thế Tôn là Pháp bản, Thế Tôn là Pháp chủ, Pháp do Thế Tôn. Cúi xin Thế Tôn nói điều đó. Con nay nghe rồi được biết ý nghĩa rộng rãi”.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">“A-nan, Hãy lắng nghe kỹ. Hãy khéo hý luận kỹ. Ta sẽ phân biệt cho thầy nghe ý nghĩa một cách rộng rãi”.</p>
+<p class="viet">Tôn giả A-nan vâng lời dạy, lắng nghe.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“A-nan, ở đây có người không cho rằng ‘Thọ là ngã, cũng không cho rằng ngã có cảm thọ vì tính cách của ngã là khả năng cảm thọ và cũng không cho rằng ngã hoàn toàn không có cảm thọ’. Người ấy do không chấp như vậy nên không còn thọ sanh ở thế gian này. Người ấy do không còn thọ sanh nên không còn phiền lụy. Do không phiền lụy mà Bát-niết-bàn, biết một cách như thật rằng ‘Sự sanh đã hết, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<p class="viet">“A-nan, đó gọi là tăng ngữ, do tăng ngữ có truyền thuyết, do truyền thuyết mà thi thiết là có. Biết như vậy thì không còn gì để chấp thủ.</p>
+<p class="viet">“A-nan, nếu Tỳ-kheo chánh giải thoát như vậy thì không có kiến chấp rằng Như Lai còn hay Như Lai không còn sau khi chết; chấp Như Lai vừa còn, vừa không còn; Như Lai không phải còn hay không còn. Đó gọi là có một loại không thấy có ngã.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người không chấp thọ là ngã, cũng không chấp ngã có thọ hay không có thọ, thì không chấp thủ gì trong thế gian, không phiền lụy mà Bát-niết-bàn. Tỳ-kheo giải thoát như vậy không còn kiến chấp Như Lai còn hay không còn sau khi chết.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, thế nào là có một quan niệm có thần ngã được chủ trương?</p>
+<p class="viet">Tôn giả A-nan bạch Phật rằng:</p>
+<p class="viet">“Thế Tôn là Pháp bản, Thế Tôn là Pháp chủ, pháp do Thế Tôn. Cúi xin Thế Tôn nói điều đó. Con nay nghe rồi biết ý nghĩa rộng rãi”.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">“A-nan, hãy lắng nghe kỹ. Hãy khéo hý luận kỹ! Ta sẽ phân biệt cho thầy nghe ý nghĩa một cách rộng rãi”.</p>
+<p class="viet">Tôn giả A-nan vâng lời, lắng nghe.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Hoặc có chủ trương với quan niệm ngã có sắc, có hạn lượng; hoặc có chủ trưong với quan niệm ngã không phải là có sắc, có hạn lượng mà là không hạn lượng; hoặc có chủ trưong với quan niệm ngã không phải là có sắc, có hạn lượng, cũng không phải là có sắc không hạn lượng, mà ngã là không sắc, có hạn lượng; hoặc có chủ trưong với quan niệm ngã không phải là có sắc, hạn lượng, cũng không phải là có sắc không hạn lượng, cũng không phải là không có sắc, có hạn lượng, mà là không sắc không hạn lượng.</p>
+<p class="viet">“A-nan, trường hợp chủ trương với quan niệm ngã có sắc có hạn lượng, người ấy chủ trương quan niệm ngã trong hiên tại là có sắc có hạn lượng, khi thân hoại mạng chung người ấy nói nó cũng như vậy, thấy nó cũng như vậy. Nếu khi ngã tách ngoài sắc nhỏ hẹp này, người ấy cũng suy niệm như vậy, tư duy nó như vậy, như vậy. A-nan, đó là trường hợp chủ trương với quan niệm ngã có sắc với lượng ít. Như vậy, có trường hợp cho rằng ngã có sắc, có hạn lượng mà chấp trước.</p>
+<p class="viet">“A-nan, trường hợp chủ trưong với quan niệm ngã không phải là có sắc với lượng ít mà là có sắc không hạn lượng, người ấy trong hiện tại với vô lượng sắc này mà quan niệm ngã được chủ trương, và khi thân hoại mạng chung cũng nói nó như vậy, cũng thấy nó như vậy. Nếu khi ngã tách khỏi vô lượng sắc, người ấy cũng suy niệm như vậy, tư duy nó như vậy, như vậy. A-nan, đó là trường hợp chủ trưong với quan niệm ngã có sắc không hạn lượng. Như vậy, có trường hợp cho rằng ngã có sắc, không hạn lượng mà chấp trước.</p>
+<p class="viet">“A-nan, trường hợp chủ trưong với quan niệm ngã không phải là có sắc với hạn lượng ít cũng không phải là có sắc vô lượng, mà ngã là vô sắc với lượng ít, người ấy, trong hiện tại, căn cứ vào vô sắc nhỏ hẹp mà quan niệm ngã được chủ trương, khi thân hoại mạng chung cũng nói nó như vậy, cũng thấy nó như vậy. Nếu khi ngã rời khỏi vô sắc nhỏ hẹp, người ấy suy niệm như vậy, tư duy nó như vậy, như vậy. A-nan, đó là trường hợp chủ trưong với quan niệm ngã là không có sắc với lượng ít. Như vậy có trường hợp cho rằng ngã không sắc, có hạn lượng mà chấp trước.</p>
+<p class="viet">“A-nan, trường hợp chủ trưong với quan niệm ngã không phải là có sắc với lượng it, cũng không phải là có sắc không hạn lượng, cũng khong phải là không có sắc với lượng ít, mà là không có sắc không hạn lượng, người ấy trong hiện tại, với vô lượng vô sắc mà quan niệm ngã được chủ trương, khi thân hoại mạng chung cũng nói nó như vậy, cũng thấy nó như vậy. Nếu khi ngã rời khỏi vô lượng vô sắc, người ấy suy niệm như vậy, tư duy nó như vậy, như vậy. A-nan, đó là trường hợp chủ trưong với quan niệm ngã là vô sắc vô lượng. Như vậy, có trường hợp cho rằng ngã không sắc không hạn lượng mà chấp trước.</p>
+<p class="viet">“A-nan, như vậy là trường hợp quan niệm ngã được chủ trương.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài nói về bốn chủ trương ngã: ngã có sắc có hạn lượng, có sắc không hạn lượng, vô sắc có hạn lượng, vô sắc không hạn lượng, áp dụng cho hiện tại và sau khi chết.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, thế nào là trường hợp quan niệm vô ngã được chủ trương?</p>
+<p class="viet">Tôn giả A-nan bạch Đức Thế Tôn:</p>
+<p class="viet">“Thế Tôn là Pháp bản, Thế Tôn là Pháp chủ, Pháp do Thế Tôn. Cúi mong Thế Tôn nói điều đó. Con nay nghe rồi được biết ý nghĩa rộng rãi”.</p>
+<p class="viet">Phật bảo:</p>
+<p class="viet">“A-nan, hãy lắng nghe kỹ. Hãy khéo hý luận kỹ! Ta sẽ phân biệt cho ngươi nghe ý nghĩa một cách rộng rãi”.</p>
+<p class="viet">Tôn giả A-nan vâng lời dạy, lắng nghe.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“A-nan, ở đây là trường hợp không chủ trương với quan niệm ngã có sắc, có hạn lượng; cũng không chủ trương với quan niệm ngã có sắc không hạn lượng; cũng không chủ trương với quan niệm mgã không có sắc, có hạn lượng; cũng không chủ trương ngã không sắc không hạn lượng.</p>
+<p class="viet">“A-nan, ở đây trường hợp không chủ trương với quan niệm ngã có sắc, có hạn lượng, người ấy trong hiện tại không căn cứ vào sắc nhỏ hẹp mà quan niệm ngã được chủ trương; khi thân hoại mạng chung cũng không nói nó như vậy, cũng không thấy nó như vậy. Nếu khi ngã rời khỏi sắc nhỏ hẹp, người ấy không suy niệm như vậy, cũng không tư duy nó như vậy, như vậy. A-nan, đó là trường hợp không chủ trương với quan niệm ngã có sắc, không hạn lượng. Như vậy, có trường hợp không cho rằng ngã có sắc, có hạn lượng để mà chấp trước.</p>
+<p class="viet">“A-nan, ở đây trường hợp không chủ trương với quan niệm ngã có sắc không hạn lượng, người ấy, trong hiện tại không căn cứ vào sắc vô lượng mà quan niệm ngã được chủ trương, khi thân hoại mạng chung cũng không nói nó như vậy, cũng không thấy nó như vậy. Nếu khi ngã rời sắc vô lượng, người ấy không suy niệm như vậy, cũng không tư duy nó như vậy, như vậy. A-nan, đó là trường hợp không chủ trương với quan niệm ngã có sắc không hạn lượng. Như vậy, có trường hợp không cho rằng ngã có sắc, không hạn lượng để mà chấp trước.</p>
+<p class="viet">“A-nan, ở đây trường hợp không chủ trương với quan niệm ngã không có sắc, có hạn lượng, người ấy, trong hiện tại không căn cứ vào không sắc, có hạn lưpựng mà quan niệm ngã được chủ trương, khi thân hoại mạng chung người ấy không nói nó cũng như vậy, không thấy nó cũng như vậy. Nếu khi ngã rời khỏi vô sắc nhỏ hẹp, người ấy không suy niệm như vậy, cũng không tư duy nó như vậy, như vậy. A-nan, đó là trường hợp không chủ trương với quan niệm mgã không có sắc, có hạn lượng. Như vậy, có trường hợp không cho rằng ngã không sắc, có hạn lượng để mà chấp trước.</p>
+<p class="viet">“A-nan, ở đây trường hợp không chủ trương ngã không sắc không hạn lượng, người ấy, trong hiện tại, không căn cứ vào không sắc không hạn lượng mà quan niệm ngã được chủ trương. Khi thân hoại mạng chung người ấy không nói nó cũng như vậy, không thấy nó cũng như vậy. Nếu khi ngã rời khỏi vô sắc vô lượng, người ấy không suy niệm như vậy, cũng không tư duy nó như vậy, như vậy. A-nan, đó là trường hợp không chủ trương ngã không có sắc không hạn lượng. Như vậy, có trường hợp không cho rằng ngã không sắc, không hạn lượng để mà chấp trước.</p>
+<p class="viet">“A-nan, đó gọi là có một loại quan niệm vô ngã được chủ trương.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngược lại, người không chủ trương bốn quan niệm về ngã ấy thì gọi là quan niệm vô ngã được chủ trương.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này A-nan, có bảy trú xứ của thức và hai xứ. Thế nào là bảy trú xứ của thức? Chúng sanh hữu sắc với các chủng loại thân khác nhau, các chủng loại tướng khác nhau, ấy là loài người và loài trời cõi Dục. Đó là trú xứ thứ nhất của thức.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh hữu sắc với các chủng loại thân khác nhau, nhưng chỉ có một loại tưởng, ấy là Phạm thiên sơ sanh không yểu thọ. Gọi đó là trụ xứ thứ hai của thức.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh hữu sắc với một loại thân nhưng nhiều chủng loại tưởng, ấy là Hoảng dục thiên. Gọi đó là trụ xứ thứ ba của thức.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh hữu sắc với một thân, với một loại tưởng, ấy là Biến tịnh thiên. Gọi đó là trụ xứ thứ tư của thức.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh vô sắc, vượt qua tất cả sắc tưởng, diệt trừ hữu đối tưởng, không tư duy các loại tưởng, vào Không vô biên xứ, thành tựu an trụ Không vô biên xứ, ấy là Không vô biên xứ thiên. Gọi đó là trụ xứ thứ năm của thức.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh vô sắc, vượt qua tất cả Không vô biên xứ, vào Thức vô biên xứ, thành tựu an trụ Thức vô biên xứ, ấy là Thức vô biên xứ thiên. Gọi đó là trụ xứ thứ sáu của thức.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh vô sắc, vượt qua tất cả vô lượng thức tưởng, vào Vô sở hữu xứ, thành tựu an trụ Vô sở hữu xứ, ấy là Vô sở hữu xứ thiên. Gọi đó là trụ xứ thứ bảy của thức.</p>
+<p class="viet">“Thế nào là có hai xứ? Chúng sanh hữu sắc không có tưởng, không có thọ, ấy là Vô tưởng thiên. Gọi đó là xứ thứ nhất.</p>
+<p class="viet">“Lại nữa, này A-nan, chúng sanh vô sắc vượt qua tất cả Vô sở hữu xứ, vào Phi tưởng phi phi tưởng xứ, thành tựu an trụ Phi tưởng phi phi tưởng xứ, ấy là Phi tưởng phi phi tưởng thiên. Gọi đó là xứ thứ hai.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nêu bảy trú xứ của thức, từ loài người và trời cõi Dục cho đến Vô sở hữu xứ thiên, và hai xứ là Vô tưởng thiên và Phi tưởng phi phi tưởng xứ.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, đối với trụ xứ thứ nhất của thức, chúng sanh hữu sắc với các chủng loại thân, với các chủng loại tưởng, là loài người và loài trời cõi Dục; nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự tập khởi của trụ xứ của thức, biết sự diệt tận, vị ngọt, tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo kia có thể vui thích nơi trụ xứ của thức ấy, chấp trước và trụ nơi trụ xứ ấy của thức chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ hai của thức, chúng sanh hữu sắc với các chủng loại thân nhưng một chủng loại tưởng, là Phạm thiên sơ sanh không yểu thọ; nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự tập khởi của trụ xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo ấy có thể hoan lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ ba của thức, chúng sanh hữu sắc với một loại thân nhưng nhiều chủng loại tưởng, ấy là Hoảng dục thiên. Nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo ấy có thể hoan lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ tư của thức, chúng sanh hữu sắc với một loại thân, với một loại tưởng, ấy là Biến tịnh thiên. Nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo ấy có thể hoan lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ năm của thức, chúng sanh vô sắc, vượt qua tất cả sắc tưởng, diệt trừ hữu đối tưởng, không tư duy các loại tưởng, vào Không vô biên xứ, thành tựu an trụ Không vô biên xứ, ấy là Không vô biên xứ thiên. Nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, này A-nan, vị Tỳ-kheo ấy có thể hoan lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ sáu của thức, chúng sanh vô sắc vượt tất cả Không vô biên xứ, vào Thức vô biên xứ, thành tựu an trụ Thức vô biên xứ, ấy là Thức vô biên xứ thiên. Nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo ấy có thể an lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ bảy của thức, chúng sanh vô sắc vượt qua tất cả vô lượng thức tưởng, vào Vô sở hữu xứ, thành tựu an trụ Vô sở hữu xứ, ấy là Vô sở hữu xứ thiên. Nếu có Tỳ-kheo biết như thật trụ xứ của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, vị Tỳ-kheo ấy có thể hoan lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ nhất, chúng sanh hữu sắc không có tưởng, không có thọ, ấy là Vô tưởng thiên. Nếu có Tỳ-kheo biết như thật trụ xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo ấy có thể hoan lạc nơi trụ xứ kia của thức, kế trước và trụ nơi trụ xứ kia của thức chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
+<p class="viet">“A-nan, đối với trụ xứ thứ hai của thức, chúng sanh vô sắc, vượt qua tất cả Vô sở hữu xứ, vào Phi tưởng phi phi tưởng xứ, thành tựu an trụ Phi tưởng phi phi tưởng xứ, ấy là Phi tưởng phi phi tưởng thiên. Nếu có Tỳ-kheo biết như thật xứ ấy của thức, biết sự diệt tận, biết vị ngọt, biết tai hoạn, biết xuất yếu, thì này A-nan, Tỳ-kheo ấy có thể hoan lạc nơi xứ kia của thức, kế trước và trụ nơi xứ kia của thức chăng?</p>
+<p class="viet">“Bạch Thế Tôn, không”.</p>
 <p class="viet">“A-nan, nếu có Tỳ-kheo biết như thật bảy trụ xứ của thức và hai xứ kia, tâm không nhiễm trước, được giải thoát thì gọi là Tỳ-kheo A-la-hán, được gọi là tuệ giải thoát.</p>
-<span class="kinh-cite">MA 97 - T26 0582a15–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_024" target="_blank" rel="noopener">CBETA T0026_024</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Câu giải thoát - MA 97</div><div class="kinh-body">
-<p class="han">阿難！若有比丘彼七識住及二處知如真，心不染著，得解脫，及此八解脫，順逆身作證成就遊，亦慧觀諸漏盡者，是謂比丘阿羅訶，名俱解脫。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Nhược hữu Tỳ-kheo bỉ thất thức (chí) trụ cập nhị xứ (xử) tri như chân, tâm bất nhiễm trước (trứ), đắc giải (giới, giái) thoát, cập thử bát giải thoát, thuận nghịch thân tác chứng thành tựu du, diệc tuệ quán (quan) chư lậu tận giả, thị vị Tỳ-kheo A-la-ha, danh câu giải thoát.</p>
+Với từng trú xứ, Tỳ-kheo biết như thật sự tập khởi, diệt tận, vị ngọt, tai họa và xuất ly của nó thì không còn ưa thích. Biết như thật bảy trú xứ và hai xứ, tâm không nhiễm trước mà giải thoát thì gọi là A-la-hán tuệ giải thoát.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này A-nan, có tám giải thoát.</p>
+<p class="viet">“Những gì là tám?”</p>
+<p class="viet">“Có sắc, quán sắc, đó là giải thoát thứ nhất.</p>
+<p class="viet">“Lại nữa, bên trong không sắc tưởng, bên ngoài quán sắc, đó là giải thoát thứ hai.</p>
+<p class="viet">“Lại nữa, với tịnh giải thoát, tự thân chứng ngộ, thành tựu an trụ, đó là giải thoát thứ ba.</p>
+<p class="viet">“Lại nữa, vượt qua tất cả sắc tưởng, diệt trừ hữu đối tưởng, không tư duy các loại tưởng, vào Không vô biên xứ, thành tựu an trụ không vô biên xứ, đó là giải thoát thứ tư.</p>
+<p class="viet">“Lại nữa, vượt qua tất cả Không vô biên xứ, vào Thức vô biên xứ, thành tựu an trụ thức vô biên xứ, đó là giải thoát thứ năm.</p>
+<p class="viet">“Lại nữa, vượt qua tất cả Thức vô biên xứ, vào Vô sở hữu xứ, thành tựu an trụ Vô sở hữu xứ, đó là giải thoát thứ sáu.</p>
+<p class="viet">“Lại nữa, vượt qua tất cả Vô sở hữu xứ, vào Phi tưởng phi phi tưởng xứ, thành tựu an trụ Phi tưởng phi phi tưởng xứ, đó là giải thoát thứ bảy.</p>
+<p class="viet">“Lại nữa, vượt qua tất cả Phi tưởng phi phi tưởng xứ, tưởng thọ diệt giải thoát, tự thân chứng ngộ, thành tựu an trụ, đó là giải thoát thứ tám.</p>
 <p class="viet">“A-nan, Tỳ-kheo biết như thật về bảy trụ xứ của thức và hai xứ kia, tâm không nhiễm trước, được giải thoát, thành tựu an trụ và với tám giải thoát này, thuận và nghịch mà tự thân chứng ngộ, thành tựu an trụ và cũng do tuệ quán mà diệt tận các lậu, đó là Tỳ-kheo A-la-hán, được gọi Câu giải thoát.”</p>
-<span class="kinh-cite">MA 97 - T26 0582a29–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_024" target="_blank" rel="noopener">CBETA T0026_024</a></span>
-</div></div>
-## Kết kinh
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 97 ¶123</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 97 - T26 0578b03–0582b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma97/vi/tue_sy" target="_blank" rel="noopener">ma97/vi/tue_sy</a>)</span>
-</div></div>
-
+Đức Phật nêu tám giải thoát, từ có sắc quán sắc cho đến tưởng thọ diệt. Tỳ-kheo biết như thật các trú xứ của thức và thành tựu tám giải thoát thuận nghịch gọi là câu giải thoát. Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

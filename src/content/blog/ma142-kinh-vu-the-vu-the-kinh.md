@@ -40,82 +40,229 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 142 - T26 0648a20–0650b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>)</span>
 </div></div>
 
-## Vua A-xà-thế muốn diệt Bạt-kỳ
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Ý định của nhà vua - MA 142</div><div class="kinh-body">
-<p class="han">爾時，摩竭陀王未生怨鞞陀提子，與跋耆相憎，常在眷屬數作是說：「跋耆國人有大如意足，有大威德，有大福祐，有大威神，我當斷滅跋耆人種，破壞跋耆，令跋耆人遭無量厄。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, ma kiệt đà vương (vượng) vị sinh oán bệ đà đề (thì, để) tử, dữ (chưa rõ âm Hán Việt) kỳ tương (tướng) tăng, thường tại quyến thuộc số (sổ, sác, xúc) tác thị thuyết (duyệt, thuế): “(chưa rõ âm Hán Việt) kỳ quốc nhân hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần, ngã đương (đáng) đoạn diệt (chưa rõ âm Hán Việt) kỳ nhân chủng (chúng), phá hoại (chưa rõ âm Hán Việt) kỳ, lệnh (linh) (chưa rõ âm Hán Việt) kỳ nhân tao vô lượng (lương) ách. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại thành Vương xá, ở trong núi Thứu nham.</p>
 <p class="viet">Bấy giờ vua nước Ma-kiệt-đà là A-xà-thế cùng với nước Bạt-kỳ thù nghịch nhau, thường ở giữa quyến thuộc nhiều lần nói rằng:</p>
 <p class="viet">“Người nước Bạt-kỳ có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, nhưng ta sẽ diệt trừ giống người Bạt-kỳ, tàn phá Bạt-kỳ, làm cho nhân dân nước Bạt-kỳ gặp vô số tai ách.”</p>
-<span class="kinh-cite">MA 142 - T26 0648a26–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
-</div></div>
+<p class="viet">Khi ấy, A-xà-thế, vua nước Ma-kiệt-đà, nghe Đức Thế Tôn trú thành Vương xá, ở trong núi Thứu nham, nên nói với đại thần Vũ Thế:</p>
+<p class="viet">“Ta nghe Sa-môn Cù-đàm trú thành Vương xá, ở trong núi Thứu nham. Này Vũ Thế, ngươi hãy đi đến chỗ Sa-môn Cù-đàm, nhân danh ta mà thăm hỏi Thánh thể có được an vui không bệnh, sức lực có được bình thường hay không? Rồi hãy nói như vầy, ‘Bạch Cù-đàm, vua nước Ma-kiệt-đà là A-xà-thế thăm hỏi Thánh thể có được an vui không bệnh, sức lực có được bình thường chăng? Bạch Sa-môn Cù-đàm, vua nước Ma-kiệt-đà là A-xà-thế, cùng với nước Bạt-kỳ thù nghịch nhau, thường ở giữa quyến thuộc và nhiều lần nói rằng: ‘Người nước Bạt-kỳ có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, nhưng ta sẽ diệt trừ giống người Bạt-kỳ, tàn phá Bạt-kỳ, làm cho nhân dân nước Bạt-kỳ gặp vô số tai ách’. Bạch Sa-môn Cù-đàm, về vấn đề này Ngài dạy như thế nào?’ Này Vũ Thế, nếu Sa-môn Cù-đàm có dạy những gì thì ngươi hãy cố gắng ghi nhớ, thọ trì. Vì sao? Bởi lẽ những người như vậy nhất định không khi nào nói sai.”</p>
+<p class="viet">Đại thần Vũ Thế vâng lời vua dạy xong, lên một cỗ xe rất đẹp và cùng năm trăm cỗ xe khác đồng ra khỏi thành Vương xá, đi đến trong núi Thứu nham và leo lên núi Thứu nham, rồi xuống xe đi bộ đến chỗ Phật.</p>
+<p class="viet">Đại thần Vũ Thế cùng với Đức Thế Tôn nói lời chào hỏi rồi ngồi sang một bên, thưa rằng:</p>
+<p class="viet">“Thưa Cù-đàm, vua nước Ma-kiệt-đà là A-xà-thế thăm hỏi Thánh thể có được an vui không bệnh, sức lực có được bình thường chăng? Bạch Sa-môn Cù-đàm, vua nước Ma-kiệt-đà là A-xà-thế, cùng với nước Bạt-kỳ thù nghịch nhau, thường ở giữa quyến thuộc và nhiều lần nói rằng: ‘Người nước Bạt-kỳ có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, nhưng ta sẽ diệt trừ giống người Bạt-kỳ, tàn phá Bạt-kỳ, làm cho nhân dân nước Bạt-kỳ gặp vô số tai ách’. Bạch Sa-môn Cù-đàm, về vấn đề này Ngài dạy như thế nào?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Phật nói về bảy pháp bất thối
+Vua A-xà-thế nước Ma-kiệt-đà thù nghịch nước Bạt-kỳ, muốn diệt trừ họ. Vua sai đại thần Vũ Thế lên núi Thứu nham thăm hỏi Đức Thế Tôn và thưa lại ý định ấy.
 
-<div class="kinh"><div class="kinh-head">Câu trả lời vắn tắt - MA 142</div><div class="kinh-body">
-<p class="han">世尊聞已，告曰：「雨勢！我昔曾遊於跋耆國，彼國有寺名遮惒邏。雨勢！爾時我為跋耆國人說七不衰法，跋耆國人則能受行七不衰法。雨勢！若跋耆國人行七不衰法而不犯者，跋耆必勝，則為不衰。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, cáo viết: “Vũ thế! Ngã tích tằng du ư (chưa rõ âm Hán Việt) kỳ quốc, bỉ quốc hữu tự danh già hòa la. Vũ thế! Nhĩ thời ngã vị (vi, vy) (chưa rõ âm Hán Việt) kỳ quốc nhân thuyết (duyệt, thuế) thất bất suy pháp, (chưa rõ âm Hán Việt) kỳ quốc nhân tắc năng thọ hành (hạnh, hàng, hạng) thất bất suy pháp. Vũ thế! Nhược (chưa rõ âm Hán Việt) kỳ quốc nhân hành thất bất suy pháp nhi bất phạm giả, (chưa rõ âm Hán Việt) kỳ tất thắng, tắc vi bất suy. ”</p>
-<p class="viet">Này Vũ Thế, xưa kia Ta đã từng đi đến nước Bạt-kỳ. Nước đó có ngôi chùa tên là Giá-hòa-la. Lúc ấy, này Vũ Thế, Ta giảng nói pháp bất thối cho người nước Bạt-kỳ nghe. Người nước Bạt-kỳ có thể vâng thọ và thực hành bảy pháp bất thối đó. Này Vũ Thế, nếu người dân nước Bạt-kỳ thực hành được bảy pháp bất thối mà không trái phạm thì nước Bạt-kỳ chắc chắn hùng mạnh, không thể suy vi được.”</p>
-<span class="kinh-cite">MA 142 - T26 0648b23–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
-</div></div>
+### Đoạn 2
 
-## Hỏi Tôn giả A-nan
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nghe rồi, bảo rằng:</p>
+<p class="viet">“Này Vũ Thế, xưa kia Ta đã từng đi đến nước Bạt-kỳ. Nước đó có ngôi chùa tên là Giá-hòa-la. Lúc ấy, này Vũ Thế, Ta giảng nói pháp bất thối cho người nước Bạt-kỳ nghe. Người nước Bạt-kỳ có thể vâng thọ và thực hành bảy pháp bất thối đó. Này Vũ Thế, nếu người dân nước Bạt-kỳ thực hành được bảy pháp bất thối mà không trái phạm thì nước Bạt-kỳ chắc chắn hùng mạnh, không thể suy vi được.”</p>
+<p class="viet">Đại thần Vũ Thế bạch Đức Thế Tôn:</p>
+<p class="viet">“Sa-môn Cù-đàm, về việc này chỉ nói một cách tóm tắt, chứ không phân biệt rộng rãi. Chúng con không thể hiểu được nghĩa này. Kính xin Sa-môn Cù-đàm phân biệt rộng rãi để chúng con được biết ý nghĩa này.”</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Vũ Thế, hãy lắng nghe, suy nghĩ kỹ! Ta sẽ giảng nói rộng rãi ý nghĩa này cho ông nghe.”</p>
+<p class="viet">Đại thần Vũ Thế vâng lời, lắng nghe.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Pháp thứ nhất: thường hội họp - MA 142</div><div class="kinh-body">
-<p class="han">是時，尊者阿難執拂侍佛，世尊迴顧問曰：「阿難！頗聞跋耆數數集會，多聚集耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, tôn giả A-nan chấp phất thị Phật, Thế Tôn hồi cố vấn viết: “A-nan! Phả văn (chưa rõ âm Hán Việt) kỳ sác (số, sổ, xúc) sác tập hội (cối), đa tụ tập da? ”</p>
-<p class="han">尊者阿難白曰：「世尊！我聞跋耆數數集會，多聚集也。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan bạch viết: “Thế Tôn! Ngã văn (chưa rõ âm Hán Việt) kỳ sác (số, sổ, xúc) sác tập hội (cối), đa tụ tập dã. ”</p>
-<p class="han">世尊即告大臣雨勢：「若彼跋耆數數集會，多聚集者，跋耆必勝，則為不衰。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn tức cáo đại thần vũ thế: “Nhược bỉ (chưa rõ âm Hán Việt) kỳ sác (số, sổ, xúc) sác tập hội (cối), đa tụ tập giả, (chưa rõ âm Hán Việt) kỳ tất thắng, tắc vi (vy, vị) bất suy. ”</p>
+Đức Thế Tôn cho biết xưa Ngài từng giảng bảy pháp bất thối cho người Bạt-kỳ tại chùa Giá-hòa-la, và nếu họ vâng giữ thì không suy vi. Vũ Thế xin Ngài giảng rộng.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc ấy, Tôn giả A-nan đang cầm quạt đứng hầu Phật, Đức Thế Tôn quay lại hỏi A-nan rằng:</p>
 <p class="viet">“Ngươi có từng nghe người nước Bạt-kỳ thường xuyên hội họp và tụ tập đông đảo chăng?</p>
 <p class="viet">Tôn giả A-nan bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, con nghe người nước Bạt-kỳ thường xuyên hội họp và tụ tập đông đảo.”</p>
 <p class="viet">Đức Thế Tôn liền bảo đại thần Vũ Thế:</p>
 <p class="viet">“Nếu người nước Bạt-kỳ thường xuyên hội họp và tụ tập đông đảo thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
-<span class="kinh-cite">MA 142 - T26 0648c04–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
-</div></div>
+<p class="viet">Đức Thế Tôn lại hỏi Tôn giả A-nan:</p>
+<p class="viet">“Ngươi có từng nghe người nước Bạt-kỳ cùng chung hội họp, cùng chung làm công việc của người Bạt-kỳ và cùng giải tán?”</p>
+<p class="viet">“Bạch Đức Thế Tôn, con nghe người nước Bạt-kỳ cùng chung hội họp, cùng chung làm công việc của người Bạt-kỳ và cùng giải tán.”</p>
+<p class="viet">Đức Thế Tôn lại bảo đại thần Vũ Thế:</p>
+<p class="viet">“Nếu người nước Bạt-kỳ cùng chung hội họp, cùng chung làm công việc của người Bạt-kỳ và cùng giải tán thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
+<p class="viet">Đức Thế Tôn lại hỏi Tôn giả A-nan:</p>
+<p class="viet">“Ngươi có từng nghe nước Bạt-kỳ đối với những điều chưa thi thiết thì không thi thiết thêm, những điều đã thi thiết thì không cải đổi, những pháp cũ xưa của nước Bạt-kỳ thì được nghiêm chỉnh phụng hành chăng?”</p>
+<p class="viet">“Bạch Đức Thế Tôn, con nghe nước Bạt-kỳ đối với những điều chưa thi thiết thì không thi thiết thêm; những điều đã thi thiết thì không cải đổi; những pháp cũ xưa của nước Bạt-kỳ thì được nghiêm chỉnh phụng hành.”</p>
+<p class="viet">Đức Thế Tôn lại bảo đại thần Vũ Thế:</p>
+<p class="viet">“Nếu nước Bạt-kỳ đối với những điều chưa thi thiết thì không thi thiết thêm; những điều đã thi thiết thì không cải đổi; những pháp cũ xưa của nước Bạt-kỳ thì được nghiêm chỉnh phụng hành, thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Vũ Thế xin lui về
+Đức Thế Tôn hỏi Tôn giả A-nan, và qua lời đáp nói với Vũ Thế: người Bạt-kỳ thường hội họp đông đảo; cùng hội họp, cùng làm việc, cùng giải tán; không đặt thêm điều chưa có, không đổi điều đã có, giữ pháp cũ. Như vậy nước Bạt-kỳ tất thắng, không suy vi.
 
-<div class="kinh"><div class="kinh-head">Một pháp cũng đủ - MA 142</div><div class="kinh-body">
-<p class="han">設彼跋耆成就一不衰法者，摩竭陀王未生怨鞞陀提子不能伏彼，況復具七不衰法耶？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiết bỉ (chưa rõ âm Hán Việt) kỳ thành tựu nhất bất suy pháp giả, ma kiệt đà vương (vượng) vị sinh oán bệ đà đề (thì, để) tử bất năng phục bỉ, huống phục (phúc) cụ thất bất suy pháp da?</p>
-<p class="viet">Bạch Cù-đàm, dù cho nước Bạt-kỳ chỉ thành tựu một pháp bất thối thì nước Ma-kiệt-đà là A-xà-thế, con bà Tì-đà-đề, cũng không thể khuất phục họ được, huống chi họ đầy đủ cả bảy pháp bất thối.</p>
-<span class="kinh-cite">MA 142 - T26 0649a26–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
-</div></div>
+### Đoạn 4
 
-## Bảy pháp bất thối của chúng Tỳ-kheo
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại hỏi Tôn giả A-nan:</p>
+<p class="viet">“Ngươi có từng nghe người nước Bạt-kỳ không ỷ thế mà xâm phạm vợ của người và con gái của người khác chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, con nghe người nước Bạt-kỳ không ỷ thế mà xâm phạm vợ của người và con gái của người khác.”</p>
+<p class="viet">Đức Thế Tôn lại bảo đại thần Vũ Thế:</p>
+<p class="viet">“Nếu người nước Bạt-kỳ không ỷ thế mà xâm phạm vợ của người và con gái của người khác thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
+<p class="viet">Đức Thế Tôn lại hỏi Tôn giả A-nan:</p>
+<p class="viet">“Ngươi có từng nghe ở nước Bạt-kỳ nếu có những bậc danh đức đáng tôn trọng thì những người nước Bạt-kỳ cùng nhau tôn kính, cung phụng, cúng dường chăng? Và họ có nghe lời dạy của những bậc ấy mà làm theo chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, con nghe ở nước Bạt-kỳ nếu có những bậc danh đức đáng tôn kính thì những người nước Bạt-kỳ cùng nhau tôn kính, cung phụng, cúng dường và họ nghe theo lời dạy của những bậc ấy mà làm theo.”</p>
+<p class="viet">Đức Thế Tôn lại bảo đại thần Vũ Thế:</p>
+<p class="viet">“Này Vũ Thế, nếu người nước Bạt-kỳ có những bậc danh đức đáng tôn trọng thì người nước Bạt-kỳ cùng nhau tôn kính, cung phụng, cúng dường và họ nghe lời dạy của những bậc ấy mà làm theo, thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
+<p class="viet">Đức Thế Tôn lại hỏi Tôn giả A-nan:</p>
+<p class="viet">“Ngươi có từng nghe người nước Bạt-kỳ nếu có chùa cũ nào thì người nước Bạt-kỳ cùng nhau tu bổ, tuân phụng cúng dường, lễ bái, thường không bỏ bê những tế tự đã có, không giảm thiểu tập tục đã làm chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, con nghe người nước Bạt-kỳ nếu có chùa cũ nào thì người nước Bạt-kỳ cùng nhau tu bổ, tuân phụng cúng dường, lễ bái, thường không bỏ bê những tế tự đã có, không giảm thiểu tập tục đã làm.”</p>
+<p class="viet">Đức Thế Tôn lại bảo đại thần Vũ Thế:</p>
+<p class="viet">“Nếu nước Bạt-kỳ có chùa cũ nào thì người nước Bạt-kỳ cùng nhau tu bổ, tuân phụng, cúng dường, lễ bái, thường không bỏ bê những tế tự đã có, không giảm thiểu tập tục đã làm, thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
+<p class="viet">Đức Thế Tôn lại hỏi Tôn giả A-nan:</p>
+<p class="viet">“Ngươi có từng nghe người nước Bạt-kỳ thảy đều ủng hộ các vị A-la-hán và vô cùng kính mến, thường mong muốn các vị A-la-hán chưa đến thì đến, đã đến rồi thì mong hằng an trụ lâu dài, thường không để các vị ấy thiếu thốn các nhu dụng sinh sống như quần áo, đồ ăn uống, giường chõng, thuốc thang chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, con nghe người nước Bạt-kỳ thảy đều ủng hộ các vị A-la-hán và vô cùng kính mến, thường mong muốn các vị A-la-hán chưa đến thì đến, đã đến rồi thì mong hằng an trụ lâu dài, thường không để các vị ấy thiếu thốn các nhu dụng sinh sống như quần áo, đồ ăn uống, giường chõng, thuốc thang.”</p>
+<p class="viet">Đức Thế Tôn lại bảo đại thần Vũ Thế:</p>
+<p class="viet">“Nếu người nước Bạt-kỳ thảy đều ủng hộ các vị A-la-hán và vô cùng kính mến, thường mong muốn các vị A-la-hán chưa đến thì đến, đã đến rồi thì mong hằng an trụ lâu dài, thường không để các vị ấy thiếu thốn các nhu dụng sinh sống như quần áo, đồ ăn uống, giường chõng, thuốc thang, thì nước Bạt-kỳ tất thắng, không thể suy vi được.</p>
+<p class="viet">“Này Vũ Thế, người nước Bạt-kỳ đã thực hành bảy pháp bất thối này. Nếu vâng giữ bảy pháp bất thối này thì nước Bạt-kỳ tất thắng, không thể suy vi được.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Trưởng lão và rừng vắng - MA 142</div><div class="kinh-body">
-<p class="han">若比丘此『未來有愛，喜、欲共俱，愛樂彼彼』有起不隨者，比丘必勝，則法不衰。若比丘有長老上尊俱學梵行，比丘悉共宗敬、恭奉、供養，於彼聞教則受者，比丘必勝，則法不衰。若比丘有無事處山林高巖，閑居靜處，寂無音聲，遠離，無惡，無有人民，隨順宴坐，樂住不離者，比丘必勝，則法不衰。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo thử‘Vị lai hữu ái, hỷ, dục cộng câu, ái lạc (nhạc, nhạo) bỉ bỉ’hữu khởi bất tùy giả, Tỳ-kheo tất thắng, tắc pháp bất suy. Nhược Tỳ-kheo hữu trưởng (trường, trướng) lão thượng tôn câu học phạm hạnh (hành, hàng, hạng), Tỳ-kheo tất cộng tông kính, cung phụng, cúng (cung) dưỡng (dượng, dường), ư bỉ văn giáo tắc thọ giả, Tỳ-kheo tất thắng, tắc pháp bất suy. Nhược Tỳ-kheo hữu vô sự xứ (xử) sơn lâm cao nham, nhàn cư tĩnh xứ, tịch vô âm thanh, viễn ly, vô ác (ố, ô), vô hữu nhân dân, tùy thuận yến tọa, lạc trụ bất ly giả, Tỳ-kheo tất thắng, tắc pháp bất suy.</p>
-<p class="viet">Nếu chúng Tỳ-kheo không bị chi phối bởi hữu ái đưa đến vị lai, hiện hành với hỷ dục, ái lạc đời sống như vầy như kia, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+Người Bạt-kỳ không ỷ thế xâm phạm vợ con người khác; tôn kính và nghe lời các bậc danh đức; tu bổ, cúng dường chùa cũ, không bỏ tế tự; ủng hộ các vị A-la-hán. Đó là bảy pháp bất thối của nước Bạt-kỳ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi ấy, đại thần Vũ Thế liền từ chỗ ngồi đứng dậy, trịch áo vai hữu, chắp tay hướng về Đức Phật, bạch rằng:</p>
+<p class="viet">“Bạch Cù-đàm, dù cho nước Bạt-kỳ chỉ thành tựu một pháp bất thối thì nước Ma-kiệt-đà là A-xà-thế, con bà Tì-đà-đề, cũng không thể khuất phục họ được, huống chi họ đầy đủ cả bảy pháp bất thối. Bạch Cù-đàm, con nhiều việc nước, xin được từ giã lui về.”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Muốn lui về xin cứ tùy ý.”</p>
+<p class="viet">Đại thần Vũ Thế sau khi nghe những điều Phật dạy, khéo léo ghi nhớ, đi quanh Đức Thế Tôn ba vòng rồi ra về.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vũ Thế thưa rằng chỉ một pháp bất thối thôi vua A-xà-thế cũng không khuất phục được người Bạt-kỳ, huống chi cả bảy, rồi xin cáo lui.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Sau khi Đại thần Vũ Thế ra về chẳng bao lâu, bấy giờ Đức Thế Tôn quay lại bảo Tôn giả A-nan:</p>
+<p class="viet">“A-nan, những Tỳ-kheo hiện đang sống rải rác trong núi Thứu nham, ngươi hãy truyền cho tất cả tập họp tại giảng đường. Sau khi tất cả đã tụ họp xong, hãy đến cho Ta hay.”</p>
+<p class="viet">Tôn giả A-nan liền vâng lời Phật dạy:</p>
+<p class="viet">“Kính vâng, bạch Thế Tôn!”</p>
+<p class="viet">Ngay khi đó, Tôn giả A-nan đi truyền lệnh:</p>
+<p class="viet">“Những Tỳ-kheo hiện đang sống rải rác trong núi Thứu nham, truyền cho tất cả hãy tập họp tại giảng đường.”</p>
+<p class="viet">Sau khi tất cả tập họp xong, Tôn giả trở lại chỗ Phật, cúi đầu làm lễ rồi đứng sang một bên, bạch rằêng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã truyền lệnh: những Tỳ-kheo nào hiện đang sống rải rác trong núi Thứu nham, tất cả hãy tập họp tại giảng đường. Giờ đây đã tập họp xong, kính mong Thế Tôn tự biết thời.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn cùng Tôn giả A-nan đi đến giảng đường, trải chỗ ngồi trước chúng Tỳ-kheo rồi nói với các thầy Tỳ-kheo:</p>
+<p class="viet">“Nay Ta sẽ nói cho các ngươi nghe về bảy pháp bất thối. Các ngươi hãy lắng nghe, khéo suy nghĩ kỹ.”</p>
+<p class="viet">Lúc ấy các Tỳ-kheo bạch Phật rằng:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau đó, Đức Thế Tôn bảo Tôn giả A-nan triệu tập các Tỳ-kheo trong núi Thứu nham về giảng đường, và Ngài nói về bảy pháp bất thối cho chúng Tỳ-kheo.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Nếu chúng Tỳ-kheo thường xuyên hội họp, tụ tập đông đảo thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu chúng Tỳ-kheo cùng chung hội, cùng chung làm việc chung và cùng giải tán thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu chúng Tỳ-kheo đối với những việc chưa thi thiết thì không thêm; những việc đã thi thiết thì không thay đổi; những giới luật do Ta nói ra được phụng hành nghiêm chỉnh; thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu chúng Tỳ-kheo không bị chi phối bởi hữu ái đưa đến vị lai, hiện hành với hỷ dục, ái lạc đời sống như vầy như kia, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
 <p class="viet">“Nếu chúng Tỳ-kheo có bậc Trưởng lão Thượng tôn đồng học phạm hạnh, các Tỳ-kheo thảy đều tôn kính, cung phụng, cúng dường và nghe theo lời dạy của các vị ấy, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
 <p class="viet">“Nếu chúng Tỳ-kheo đối với rừng vắng, sườn núi cao, chỗ thanh tịnh nhàn cư, vắng bặt không có tiếng động, xa lánh sự dữ, không có bóng người, tùy thuận mà tĩnh tọa, hoan lạc an trụ không rời, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
-<span class="kinh-cite">MA 142 - T26 0649b18–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
-</div></div>
+<p class="viet">“Nếu chúng Tỳ-kheo thảy đều ủng hộ các đồng phạm hạnh, hết sức tôn trọng, ái kính, thường mong muốn các đồng phạm hạnh chưa đến thì đến, đã đến rồi thì hằng mong an trụ lâu dài, thường không để các vị ấy thiếu thốn những nhu dụng sinh sống như quần áo, đồ ăn uống, giường chõng, thuốc thang, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu chúng Tỳ-kheo thực hành bảy pháp bất thối này, thọ trì, không trái phạm, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Sáu pháp ủy lạo
+Bảy pháp đầu: thường hội họp; cùng hội, cùng làm, cùng giải tán; không thêm bớt giới luật; không bị hữu ái chi phối; tôn kính Trưởng lão; ưa sống nơi rừng vắng tĩnh tọa; ủng hộ đồng phạm hạnh. Giữ như vậy thì chúng Tỳ-kheo không suy thoái.
 
-<div class="kinh"><div class="kinh-head">Từ hòa và chia sẻ - MA 142</div><div class="kinh-body">
-<p class="han">以慈身業向諸梵行，是慰勞法，愛法樂法，令愛令重，令奉令敬，令修令攝，得沙門，得一心，得精進，得涅槃。如是慈口業、慈意業。若有法利，如法得利，自所飯食，至在鉢中，如是利分，布施諸梵行，是慰勞法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ từ thân nghiệp hướng chư phạm hạnh (hành, hàng, hạng), thị úy lao pháp, ái pháp lạc (nhạc, nhạo) pháp, lệnh (linh) ái lệnh trọng (trùng), lệnh phụng lệnh kính, lệnh tu lệnh nhiếp, đắc Sa-môn, đắc nhất tâm, đắc tinh tiến, đắc Niết-bàn. Như thị từ khẩu nghiệp, từ ý nghiệp. Nhược hữu pháp lợi, như pháp đắc lợi, tự sở phạn thực (tự), chí tại bát trung (trúng), như thị lợi phân (phận), bố thí (thi, dị, thỉ) chư phạm hạnh, thị úy lao pháp.</p>
-<p class="viet">Thân nghiệp từ hòa hướng đến các vị đồng phạm hạnh. Pháp ấy gọi là pháp ủy lạo, là pháp khả ái, là pháp khả lạc, dẫn đến thân ái, dẫn đến tôn trọng, dẫn đến tương trợ, dẫn đến tương kính, khiến cho tu tập, khiến cho hòa thuận, được Sa-môn, được sự nhất tâm, được sự tinh cần, chứng đắc Niết-bàn.</p>
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Ta lại nói cho các ngươi nghe về bảy pháp bất thối khác. Các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<p class="viet">“Nếu Tỳ-kheo đối với Tôn sư mà hết sức cung kính, cúng dường, phụng sự, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu Tỳ-kheo đối với Pháp, với Tăng, với Giới, với sự không phóng dật, với sự cung cấp và đối với định mà hết sức cung kính thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu chúng Tỳ-kheo thực hành bảy pháp bất thối này, thọ trì không trái phạm thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Ta lại nói cho các ngươi nghe về bảy pháp bất thối khác. Các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<p class="viet">“Nếu chúng Tỳ-kheo không hành nơi thế nghiệp, không hoan lạc nơi thế nghiệp, không tập quán thế nghiệp, thì chúng Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu chúng Tỳ-kheo không hành nơi phiếm luận, không hoan lạc nơi phiếm luận, không tập quán nơi phiếm luận; không hành nơi tụ hội, không hoan lạc nơi tụ hội, không thân cận nơi tụ hội; không hành nơi sự kết hợp hỗn tạp, không hoan lạc nơi sự kết hợp hỗn tạp, không tập quán sự kết hợp hỗn tạp; không hành ngủ nghỉ, không hoan lạc ngủ nghỉ, không tập quán ngủ nghỉ; không vì lợi, không vì tiếng khen, không vì người khác mà tu hành phạm hạnh; đối với quả thấp, đối với quả cao không nửa chừng gián đoạn nỗ lực hướng thượng, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu Tỳ-kheo thực hành bảy pháp bất thối này, thọ trì không trái phạm thì Tỳ-kheo chắc chắn vững mạnh không thể suy thoái.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bảy pháp khác là cung kính Tôn sư, Pháp, Tăng, Giới, không phóng dật, sự cung cấp và định. Bảy pháp nữa là không ưa thế nghiệp, phiếm luận, tụ hội và các điều tương tự.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Ta lại nói cho các ngươi nghe về bảy pháp bất thối khác. Các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<p class="viet">“Nếu Tỳ-kheo thành tựu tài sản tín, tài sản giới, tài sản tàm, tài sản quý, tài sản bác văn, tài sản thí và thành tựu tài sản tuệ, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu Tỳ-kheo thực hành được bảy pháp bất thối này, thọ trì không trái phạm, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo</p>
+<p class="viet">“Ta lại nói cho các ngươi nghe về bảy pháp bất thối khác. Các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<p class="viet">“Nếu Tỳ-kheo thành tựu năng lực tín, năng lực tinh tấn, năng lực tàm, năng lực quý, năng lực niệm, năng lực định, và thành tựu năng lực tuệ, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu Tỳ-kheo thực hành được bảy pháp bất thối này, thọ trì không trái phạm thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lại có bảy pháp là bảy tài sản: tín, giới, tàm, quý, bác văn, thí, tuệ; và bảy pháp là bảy năng lực: tín, tinh tấn, tàm, quý, niệm, định, tuệ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Ta lại nói cho các ngươi nghe về bảy pháp bất thối khác. các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<p class="viet">“Nếu Tỳ-kheo tu niệm giác chi, y xả ly, y vô dục, y diệt tận, thú hướng xuất yếu. Cũng vậy, trạch pháp, tinh tấn, hỷ, khinh an, định; tu xả giác chi, y xả ly, y vô dục, y diệt tận, thú hướng xuất yếu; Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.</p>
+<p class="viet">“Nếu Tỳ-kheo thực hành được bảy pháp bất thối này, thọ trì không trái phạm, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.”</p>
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Ta lại nói cho các ngươi nghe về bảy pháp bất thối khác. Các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các thầy Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là bảy?</p>
+<p class="viet">“Nếu Tỳ-kheo cần cho luật hiện tiền thì cho luật hiện tiền. Cần cho luật ức niệm thì cho luật ức niệm. Cần cho luật bất si thì cho luật bất si. Cần cho luật tự phát lồ thì cho luật tự phát lồ. Cần cho luật quân thì cho luật quân. Cần cho luật triển chuyển thì cho luật triển chuyển. Nếu trong chúng khởi lên sự tranh tụng thì đúng theo pháp diệt tránh như liệng bỏ giẻ rách để chấm dứt.</p>
+<p class="viet">“Nếu Tỳ-kheo thực hành được bảy pháp bất thối này, thọ trì không trái phạm, thì Tỳ-kheo chắc chắn vững mạnh, không thể suy thoái.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lại có bảy pháp là tu bảy giác chi y xả ly, vô dục, diệt tận, hướng xuất yếu; và bảy pháp diệt tránh như luật hiện tiền, ức niệm, bất si, tự phát lồ.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn lại bảo các Tỳ-kheo:</p>
+<p class="viet">“Nay Ta sẽ nói cho các ngươi nghe về sáu pháp ủy lạo. Các ngươi hãy lắng nghe, suy nghĩ kỹ.”</p>
+<p class="viet">Các thầy Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Kính vâng.”</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">“Những gì là sáu?</p>
+<p class="viet">“Thân nghiệp từ hòa hướng đến các vị đồng phạm hạnh. Pháp ấy gọi là pháp ủy lạo, là pháp khả ái, là pháp khả lạc, dẫn đến thân ái, dẫn đến tôn trọng, dẫn đến tương trợ, dẫn đến tương kính, khiến cho tu tập, khiến cho hòa thuận, được Sa-môn, được sự nhất tâm, được sự tinh cần, chứng đắc Niết-bàn.</p>
 <p class="viet">“Cũng vậy, khẩu nghiệp từ hòa, ý nghiệp từ hòa.</p>
-<p class="viet">Lợi lộc nào đúng theo pháp mà được, cho đến miếng cơm ở chính trong bình bát của mình, với phần lợi như vậy mang chia xẻ cho các vị đồng phạm hạnh.</p>
-<span class="kinh-cite">MA 142 - T26 0650a20–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_035" target="_blank" rel="noopener">CBETA T0026_035</a></span>
-</div></div>
-## Kết kinh
-
-Đoạn kết của kinh:
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 142 ¶80</div><div class="kinh-body">
+<p class="viet">“Lợi lộc nào đúng theo pháp mà được, cho đến miếng cơm ở chính trong bình bát của mình, với phần lợi như vậy mang chia xẻ cho các vị đồng phạm hạnh. Pháp đó gọi là pháp ủy lạo, là pháp khả ái, là pháp khả lạc, dẫn đến thân ái, dẫn đến tôn trọng, dẫn đến tương trợ, dẫn đến tương kính, khiến cho tu tập, khiến cho hòa thuận, được Sa-môn, được sự nhất tâm, được sự tinh cần, chứng đắc Niết-bàn.</p>
+<p class="viet">“Nếu có giới nào không bị sứt mẻ, không bị hư thủng, không bị uế tạp, không bị đen, vững vàng như mặt đất, được Thánh khen ngợi, đầy đủ, cẩn thận thọ trì. Với giới phần như vậy, cùng chia xẻ với các vị đồng phạm hạnh. Pháp đó gọi là pháp ủy lạo, là pháp khả ái, là pháp khả lạc, dẫn đến thân ái, dẫn đến tôn trọng, dẫn đến tương trợ, dẫn đến tương kính, khiến cho tu tập, khiến cho hòa thuận, được Sa-môn, được sự nhất tâm, được sự tinh cần, chứng đắc Niết-bàn.</p>
+<p class="viet">“Nếu có kiến giải của Thánh, có sự xuất yếu, có sự thấy rõ, có sự thấu triệt, đưa đến sự chân chánh diệt khổ; với kiến phần như vậy, cùng chia xẻ với các vị đồng phạm hạnh. Pháp đó gọi là pháp ủy lạo, là pháp khả ái, là pháp khả lạc, dẫn đến thân ái, dẫn đến tôn trọng, dẫn đến tương trợ, dẫn đến tương kính, khiến cho tu tập, khiến cho hòa thuận, được Sa-môn, được sự nhất tâm, được sự tinh cần, chứng đắc Niết-bàn.</p>
+<p class="viet">“Nhân đây nên Ta nói sáu pháp ủy lạo.”</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 142 - T26 0648a20–0650b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma142/vi/tue_sy" target="_blank" rel="noopener">ma142/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Đức Phật nói sáu pháp ủy lạo đưa đến thân ái, tôn trọng giữa đồng phạm hạnh: thân, khẩu, ý nghiệp từ hòa; chia sẻ lợi lộc đúng pháp; cùng giữ giới thanh tịnh; cùng chung Thánh kiến dẫn đến diệt khổ. Các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

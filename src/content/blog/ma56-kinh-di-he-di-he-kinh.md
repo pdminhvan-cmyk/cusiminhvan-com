@@ -40,75 +40,122 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 56 - T26 0491a16–0492a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>)</span>
 </div></div>
 
-## Một khu rừng đẹp
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Di-hê thấy rừng - MA 56</div><div class="kinh-body">
-<p class="han">爾時，尊者彌醯為奉侍者。於是，尊者彌醯過夜平旦，著衣持鉢，入闍鬪村而行乞食。乞食已竟，往至金鞞河邊，見地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，見已歡喜，便作是念：「此地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，若族姓子欲學斷者，當於此處，我亦有所斷，寧可在此靜處學</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả di hề (ê) vi (vy, vị) phụng thị giả. Ư thị, tôn giả di hề quá dạ bình đán, trước (trứ) y trì bát, nhập xà đấu thôn nhi hành (hạnh, hàng, hạng) khất thực (tự). Khất thực dĩ cánh, vãng chí kim bệ hà biên, kiến (hiện) địa bình chính, danh hảo (hiếu) nại lâm, kim bệ hà thủy cực diệu khả lạc (nhạc, nhạo), thanh tuyền từ lưu, lãnh noãn hòa thích, kiến dĩ hoan hỷ, tiện tác thị niệm: “Thử địa bình chính, danh hảo nại lâm, kim bệ hà thủy cực diệu khả lạc, thanh tuyền từ lưu, lãnh noãn hòa thích, nhược tộc tánh tử dục học đoạn giả, đương (đáng) ư thử xứ (xử), ngã diệc hữu sở đoạn, ninh khả tại thử tĩnh xứ học đoạn da? ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Ma-kiệt-đà, trong một cái hang trong rừng Mãng nại, thôn Xà-đấu.</p>
 <p class="viet">Bấy giờ Tôn giả Di-hê làm thị giả Phật.</p>
 <p class="viet">Vào buổi sáng sớm, Tôn giả Di-hê mang y cầm bát vào thôn Xà-đấu khất thực. Khất thực xong, Tôn giả Di-hê đến bờ sông Kim-tì, thấy một khu đất bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Thấy xong, Tôn giả hoan hỷ, thầm nghĩ: “Khu đất này bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Nếu thiện gia nam tử nào muốn tu pháp đoạn trừ thì nên ở chỗ này. Ta cũng có điều phải đoạn trừ, có nên ở chỗ yên tĩnh này để tu pháp đoạn trừ chăng?”</p>
-<span class="kinh-cite">MA 56 - T26 0491a17–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Di-hê về bạch Phật xin đi. Phật bảo hãy ở lại ít lâu, đợi có tỳ-kheo khác đến hầu rồi hãy đi. Di-hê xin đến ba lần, Phật cũng ba lần bảo chờ.
+Thế Tôn trú trong hang ở rừng Mãng nại, thôn Xà-đấu, nước Ma-kiệt-đà, Tôn giả Di-hê làm thị giả. Đi khất thực, Tôn giả thấy rừng xoài bằng phẳng bên sông Kim-tì nước trong mát, và khởi ý muốn đến đó tu pháp đoạn trừ.
 
-<div class="kinh"><div class="kinh-head">Lời xin lần cuối - MA 56</div><div class="kinh-body">
-<p class="han">世尊無為無作，亦無所觀。世尊！我有為有作而有所觀。世尊！我至彼㮈林靜處學斷。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vô vi (vy, vị) vô tác, diệc vô sở quán (quan). Thế Tôn! Ngã hữu vi hữu tác nhi hữu sở quán. Thế Tôn! Ngã chí bỉ nại lâm tĩnh xứ (xử) học đoạn. ”</p>
-<p class="viet">Thế Tôn không có việc cần làm, không có phận sự cần hoàn tất, không có điều gì cần phải quán sát Con còn có những bổn phận, những điều phải làm, những điều phải quán sát. Bạch Thế Tôn, con đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
-<span class="kinh-cite">MA 56 - T26 0491b13–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+### Đoạn 2
 
-Phật không giữ nữa: "Ngươi cứ đi, làm theo những gì mà ngươi muốn" (bản Việt HT. Thích Tuệ Sỹ, [suttacentral.net/ma56/vi/tue_sy](https://suttacentral.net/ma56/vi/tue_sy)).
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Liền đó, sau khi ăn xong, Di-hê thu xếp y bát, rửa tay chân, vắt ni-sư-đàn lên vai, đi đến chỗ Đức Phật, đảnh lễ dưới chân Phật, rồi ngồi sang một bên mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, sáng sớm hôm nay con mang y cầm bát vào thôn Xà-đấu khất thực. Khất thực xong, con đến bờ sông Kim-tì, thấy một khu đất bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Thấy xong, con hoan hỷ, thầm nghĩ: ‘Khu đất này bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Nếu thiện gia nam tử nào muốn tu pháp đoạn trừ thì nên ở chỗ này. Ta cũng có điều phải đoạn trừ, có nên ở chỗ yên tĩnh này để tu pháp đoạn trừ chăng?’ Bạch Thế Tôn, nay con muốn đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ba niệm ác trong rừng
+Tôn giả đến thưa với Phật về khu rừng xoài và xin được đến đó học pháp đoạn trừ.
 
-<div class="kinh"><div class="kinh-head">Ba niệm ác - MA 56</div><div class="kinh-body">
-<p class="han">尊者彌醯住㮈林中便生三惡不善之念，欲念、恚念及與害念，彼由此故便念世尊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả di hề (ê) trụ nại lâm trung (trúng) tiện sinh tam ác (ố, ô) bất thiện chi niệm, dục niệm, khuể niệm cập dữ hại niệm, bỉ do thử cố tiện niệm Thế Tôn.</p>
-<p class="viet">Tôn giả Di-hê sống trong rừng xoài, sanh khởi lên ba tâm niệm ác bất thiện là tâm niệm dục, tâm niệm nhuế và tâm niệm hại. Do đó, Tôn giả liền nghĩ đến Đức Thế Tôn.</p>
-<span class="kinh-cite">MA 56 - T26 0491b19–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+### Đoạn 3
 
-## Năm pháp làm chín tâm giải thoát
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Di-hê, ngươi nay có biết chăng? Ta một mình không có ai, không có thị giả. Ngươi có thể ở lại ít lâu, đợi có Tỳ-kheo khác đến làm thị giả cho Ta rồi ngươi có thể đến chỗ yên tĩnh khu rừng xoài kia mà học pháp đoạn trừ”.</p>
+<p class="viet">Tôn giả Di-hê lặp lại ba lần bạch:</p>
+<p class="viet">“Bạch Thế Tôn, nay con muốn đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<p class="viet">Đức Thế Tôn cũng ba lần nói rằng:</p>
+<p class="viet">“Này Di-hê, ngươi nay có biết chăng? Ta một mình không có ai, không có thị giả. Ngươi có thể ở lại ít lâu, đợi có Tỳ-kheo khác đến làm thị giả cho Ta rồi ngươi có thể đến chỗ yên tĩnh khu rừng xoài kia mà học pháp đoạn trừ”.</p>
+<p class="viet">Di-hê lại bạch rằng:</p>
+<p class="viet">“Thế Tôn không có việc cần làm, không có phận sự cần hoàn tất, không có điều gì cần phải quán sát Con còn có những bổn phận, những điều phải làm, những điều phải quán sát. Bạch Thế Tôn, con đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Di-hê, ngươi mong cầu sự đoạn trừ, Ta có gì để nói thêm nữa? Di-hê, ngươi cứ đi, làm theo những gì mà ngươi muốn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Pháp thứ nhất - MA 56</div><div class="kinh-body">
-<p class="han">心解脫未熟，欲令熟者有五習法。云何為五？彌醯！比丘者自善知識與善知識俱，善知識共和合。彌醯！心解脫未熟，欲令熟者，是謂第一習法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tâm giải (giới, giái) thoát vị thục, dục lệnh (linh) thục giả hữu ngũ tập pháp. Vân hà vi (vy, vị) ngũ? Di hề (ê)! Tỳ-kheo giả tự thiện tri thức (chí) dữ thiện tri thức câu, thiện tri thức cộng hòa hợp. Di hề! Tâm giải thoát vị thục, dục lệnh thục giả, thị vị đệ nhất tập pháp.</p>
-<p class="viet">Này Di-hê, tâm giải thoát chưa thuần thục mà muốn cho thuần thục, có năm pháp để tu tập. Những gì là năm?</p>
+Thế Tôn ba lần bảo Tôn giả ở lại ít lâu, vì Ngài một mình không có thị giả. Tôn giả vẫn ba lần thưa xin, cho rằng Thế Tôn không còn việc phải làm còn mình thì có; Thế Tôn bảo cứ đi theo ý muốn.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Di-hê sau khi nghe lời Đức Phật dạy, khéo lãnh thọ, khéo ghi nhớ và khéo tụng tập. Tôn giả liền đảnh lễ sát chân Đức Phật, đi quanh ba vòng, rồi đi.</p>
+<p class="viet">Sau khi đến rừng xoài, vào rừng, Tôn giả đi đến một gốc cây, trải ni-sư-đàn mà ngồi kết già. Tôn giả Di-hê sống trong rừng xoài, sanh khởi lên ba tâm niệm ác bất thiện là tâm niệm dục, tâm niệm nhuế và tâm niệm hại. Do đó, Tôn giả liền nghĩ đến Đức Thế Tôn.</p>
+<p class="viet">Bấy giờ vào lúc xế chiều, Tôn giả từ chỗ tĩnh tọa đứng dậy, đến trước Đức Thế Tôn, đảnh lễ chân Ngài, ngồi sang một bên và bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đến rừng xoài kia, ngồi ở chỗ yên tĩnh, liền sanh khởi ba tâm niệm ác bất thiện là tâm niệm dục, tâm niệm nhuế và tâm niệm hại. Do đó, con liền nghĩ đến Thế Tôn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả đảnh lễ rồi đến rừng xoài ngồi kiết già dưới gốc cây. Nhưng ở đó khởi lên ba niệm ác bất thiện là dục, nhuế và hại, nên Tôn giả nhớ đến Thế Tôn, xế chiều trở về thưa lại.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này Di-hê, tâm giải thoát chưa thuần thục mà muốn cho thuần thục, có năm pháp để tu tập. Những gì là năm?</p>
 <p class="viet">“Di-hê, Tỳ-kheo tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ nhất.</p>
-<span class="kinh-cite">MA 56 - T26 0491b25–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Bốn pháp còn lại: giữ giới, thủ hộ biệt giải thoát; được nghe những điều đáng nói như giới, định, tuệ, giải thoát, thiểu dục, tri túc, duyên khởi; tinh tấn bỏ ác tu thiện; tu trí tuệ, quán sự hưng suy của các pháp.
+Thế Tôn dạy năm pháp làm cho tâm giải thoát chưa thuần thục được thuần thục. Pháp thứ nhất là tự mình là thiện tri thức, sống chung và hòa hợp với thiện tri thức.
 
-## Bốn pháp tu tiếp
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Bốn pháp - MA 56</div><div class="kinh-body">
-<p class="han">彼有此五習法已，復修四法。云何為四？修惡露，令斷欲；修慈，令斷恚；修息出息入，令斷亂念；修無常想，令斷我慢。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ hữu thử ngũ tập pháp dĩ, phục (phúc) tu tứ pháp. Vân hà vi (vy, vị) tứ? Tu ác (ố, ô) lộ, lệnh (linh) đoạn dục; tu từ, lệnh đoạn khuể; tu tức xuất tức nhập, lệnh đoạn loạn niệm; tu vô thường tưởng, lệnh đoạn ngã mạn.</p>
-<p class="viet">Vị ấy khi đã có năm pháp tu tập như vậy rồi, lại phải tu bốn pháp khác nữa. Những gì là bốn? Tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
-<span class="kinh-cite">MA 56 - T26 0491c15–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo phải tu tập cấm giới, thủ hộ Biệt giải thoát, lại phải khéo thâu nhiếp oai nghi lễ tiết, thấy tội lỗi nhỏ nhặt cũng thường sanh lòng lo sợ, thọ trì học giới. Này Di-hê, với tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ hai.</p>
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo nên nói điều đáng nói, phù hợp nghĩa của bậc Thánh, khiến tâm nhu nhuyến, làm cho tâm không bị che lấp, tức là nói về giới, nói về định, nói về tuệ, nói về giải thoát, nói về giải thoát tri kiến, nói về sự tổn giảm lần lần, nói về việc không ưa tụ họp, nói về thiểu dục, nói về tri túc, nói về pháp đoạn trừ, nói về vô dục, nói về pháp diệt, nói về tĩnh tọa, nói về duyên khởi. Có được những điều được nói như vậy của Sa-môn, được trọn đủ, dễ được chứ không khó. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ ba.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần sau lặp lại từng pháp và nói rõ: ai đã có pháp thứ nhất thì chắc chắn sẽ có bốn pháp kia và bốn pháp tu tiếp. Kinh kết như sau:
+Pháp thứ hai là tu cấm giới, thủ hộ Biệt giải thoát, thấy lỗi nhỏ cũng lo sợ. Pháp thứ ba là nói những điều đáng nói hợp nghĩa bậc Thánh: về giới, định, tuệ, giải thoát, thiểu dục, tri túc, tĩnh tọa, duyên khởi.
 
-<div class="kinh"><div class="kinh-head">Kết - MA 56</div><div class="kinh-body">
-<p class="han">若比丘得無常想者，必得無我想。彌醯！若比丘得無我想者，便於現法斷一切我慢，得息、滅、盡、無為、涅槃。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo đắc vô thường tưởng giả, tất đắc vô ngã tưởng. Di hề (ê)! Nhược Tỳ-kheo đắc vô ngã tưởng giả, tiện ư hiện pháp đoạn nhất thiết ngã mạn, đắc tức, diệt, tận, vô vi (vy, vị), Niết-bàn. ”</p>
-<p class="viet">nếu Tỳ-kheo nào đắc vô thường tưởng, chắc chắn đắc vô ngã tưởng.</p>
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo thường tu hành tinh tấn, đoạn trừ pháp ác bất thiện, tu các pháp thiện, hằng tự sách tấn, chuyên nhất kiên cố; vì mục đích tìm cầu gốc rễ thiện mà không xả bỏ phương tiện. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ tư.</p>
+<p class="viet">“Lại nữa, này Di-hê, Tỳ-kheo tu hành về trí tuệ, quán sát sự hưng thịnh và suy vi của các pháp; chứng trí như vậy, bằng Thánh tuệ minh đạt, phân biệt thấu hiểu, mà chân chánh diệt tận khổ đau. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ năm.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Pháp thứ tư là thường tinh tấn đoạn pháp ác, tu pháp thiện, không xả bỏ phương tiện. Pháp thứ năm là tu trí tuệ, quán sự hưng suy của các pháp, bằng Thánh tuệ mà diệt tận khổ đau.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vị ấy khi đã có năm pháp tu tập như vậy rồi, lại phải tu bốn pháp khác nữa. Những gì là bốn? Tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Có năm pháp ấy rồi lại tu thêm bốn pháp: tu ố lộ để đoạn dục, tu từ để đoạn sân nhuế, tu sổ tức để đoạn niệm tán loạn, tu vô thường để đoạn ngã mạn.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết vị ấy chắc chắn tu tập cấm giới, thủ hộ Biệt giải thoát, lại khéo thâu nhiếp các oai nghi, lễ tiết, thấy tội nhỏ cũng sanh lòng lo sợ, thọ trì học giới.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết, vị ấy nói điều đáng nói, đúng theo nghĩa của bậc Thánh, khiến tâm nhu nhuyến, làm cho tâm chẳng bị ngăn che, tức là nói về giới, nói về định, nói về tuệ, nói về giải thoát, nói về giải thoát tri kiến, nói về sự tổn giảm dần dần, nói về việc không ưa tụ họp, nói về thiểu dục, nói về tri túc, nói về pháp đoạn, nói về pháp diệt, nói về vô dục, nói về tĩnh tọa, nói về duyên khởi. Có được những điều được nói như vậy của Sa-môn, được trọn đủ, dễ được chứ không khó.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết rằng, vị ấy chắc chắn thường tu hành tinh tấn, đoạn các pháp ác bất thiện, thường khởi tâm chuyên nhất kiên cố, vì mục đích tìm cầu gốc rễ thiện mà không xả bỏ phương tiện.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết rằng, vị ấy chắc chắn tu hành về trí tuệ, quán sát sự hưng thịnh và suy vi của các pháp; chứng trí như vậy, bằng Thánh tuệ minh đạt, phân biệt thấu hiểu, mà chân chánh diệt tận khổ đau.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức, thì nên biết rằng, vị ấy chắc chắn tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn nhấn mạnh: Tỳ-kheo nào là thiện tri thức, sống với thiện tri thức thì chắc chắn sẽ thành tựu các pháp còn lại. Đó là giữ giới, nói lời đáng nói, tinh tấn, tu tuệ và tu bốn pháp đoạn trừ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào đắc vô thường tưởng, chắc chắn đắc vô ngã tưởng.</p>
 <p class="viet">“Này Di-hê, nếu Tỳ-kheo nào đắc vô ngã tưởng thì ngay trong đời hiện tại đoạn hết thảy ngã mạn, chứng đắc tịch tĩnh, diệt tận, vô vi, Niết-bàn”.</p>
-<span class="kinh-cite">MA 56 - T26 0492a07–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Ai được vô thường tưởng thì chắc chắn được vô ngã tưởng. Được vô ngã tưởng thì ngay đời này đoạn hết ngã mạn, chứng tịch tĩnh, diệt tận, vô vi, Niết-bàn.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 56 ¶28</div><div class="kinh-body">
-<p class="viet">Tôn giả Di-hê và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 56 - T26 0491a16–0492a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 11
 
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Tôn giả Di-hê và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả Di-hê và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

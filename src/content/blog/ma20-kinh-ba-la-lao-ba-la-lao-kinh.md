@@ -42,81 +42,202 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 20 - T26 0445a27–0448c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>)</span>
 </div></div>
 
-## Biết mà không làm
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Đức Phật hỏi về lính Câu-lệ-sấu. Ba-la-lao nói họ phạm giới nhiều nhất đời, còn ông thì giữ giới. Đức Phật kết:
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">Biết huyễn mà không là kẻ huyễn - MA 20</div><div class="kinh-body">
-<p class="han">如來何以不得知幻而自非幻？所以者何？我知幻，知幻人，知幻報，知斷幻。伽彌尼！我亦知殺生，知殺生人，知殺生報，知斷殺生。伽彌尼！我知不與取，知不與取人，知不與取報，知斷不與取。伽彌尼！我知妄言，知妄言人，知妄言報，知斷妄言。伽彌尼！我如是知、如是見。若有作是說，沙門瞿曇知幻即是幻者，彼未斷此語，聞彼心、彼欲、彼願、彼聞、彼念、彼觀，如屈伸臂頃，命終生地獄中。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai hà dĩ bất đắc tri huyễn nhi tự phi huyễn? Sở dĩ giả hà? Ngã tri huyễn, tri huyễn nhân, tri huyễn báo, tri đoạn huyễn. Già di ni! Ngã diệc tri sát sinh, tri sát sinh nhân, tri sát sinh báo, tri đoạn sát sinh. Già di ni! Ngã tri bất dữ thủ, tri bất dữ thủ nhân, tri bất dữ thủ báo, tri đoạn bất dữ thủ. Già di ni! Ngã tri vọng ngôn, tri vọng ngôn nhân, tri vọng ngôn báo, tri đoạn vọng ngôn. Già di ni! Ngã như thị tri, như thị kiến (hiện). Nhược hữu tác thị thuyết (duyệt, thuế), Sa-môn Cù-đàm tri huyễn tức thị huyễn giả, bỉ vị đoạn thử ngữ, văn bỉ tâm, bỉ dục, bỉ nguyện, bỉ văn, bỉ niệm, bỉ quán (quan), như khuất thân tý khoảnh, mạng chung sinh địa ngục trung (trúng). ”</p>
-<p class="viet">Vậy thì vì sao không thể rằng Như Lai biết huyễn thuật, trong khi chính mình không phải là nhà huyễn thuật. Vì sao thế? Ta biết huyễn thuật, biết người huyễn thuật, biết quả báo của huyễn thuật, biết đoạn trừ huyễn thuật.</p>
-<p class="viet">“Này Già-di-ni, Ta cũng biết sát sanh, biết người sát sanh, biết sự đoạn trừ sát sanh. Này Già-di-ni, Ta biết việc lấy của không cho, biết người lấy của không cho, biết quả báo việc lấy của không cho, biết sự đoạn trừ việc lấy của không cho. Này Già-di-ni, Ta biết việc nói dối, biết người nói dối, biết quả báo việc nói dối, biết đoạn trừ sự nói dối. Này Già-di-ni, Ta biết như vậy, thấy như vậy. Ai nói như vầy: ‘Sa-môn Cù-đàm biết huyễn thuật tức là nhà huyễn thuật’, nếu người ấy chưa đoạn trừ lời nói này, mà nghe tâm ấy, dục ấy, nguyện ấy, văn ấy, niệm ấy, quán ấy, thì trong khoảnh khắc như co duỗi cánh tay, mạng chung sanh vào địa ngục</p>
-<span class="kinh-cite">MA 20 - T26 0445c16–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
-</div></div>
+### Đoạn 1
 
-Ba-la-lao sợ hãi, xin sám hối. Đức Phật nhận và nói người biết lỗi, phát lộ, giữ không tái phạm thì <span class="han">長養聖法</span> <span class="hanviet-inline">(trưởng (trường, trướng) dưỡng (dượng, dường) thánh pháp)</span>.
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú ở Câu-lệ-sấu, cùng với đại chúng Tỳ-kheo, đi đến Bắc thôn, trú ở phía Bắc của thôn trong rừng Thi-nhiếp-hòa.</p>
+<p class="viet">Bấy giờ Ba-la-lao Già-di-ni nghe rằng: “Sa-môn Cù-đàm thuộc dòng họ Thích, đã từ bỏ dòng họ Thích, xuất gia học đạo, đang trú tại Câu-lệ-sấu, cùng đại chúng Tỳ-kheo, đi đến Bắc thôn, trú ở phía Bắc của thôn trong rừng Thi-nhiếp-hòa. Vị Sa-môn Cù-đàm ấy có tiếng tăm lớn, truyền khắp mười phương rằng: ‘Sa-môn Cù-đàm là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy ở trong thế gian này giữa Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ loài người cho đến loài trời, tự tri tự giác, tự tác chứng, thành tựu và an trụ. Pháp mà vị ấy thuyết, khoảng đầu thiện, khoảng giữa thiện, cứu cánh cũng thiện, có nghĩa, có văn, hiển hiện phạm hạnh thanh tịnh trọn đủ’. Nếu gặp được Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, để tôn trọng, lễ bái cúng dường, thừa sự, thì sẽ được nhiều thiện lợi”. Người kia suy nghĩ rằng: “Ta nên đến yết kiến Sa-môn Cù-đàm để lễ bái, cúng dường”.</p>
+<p class="viet">Ba-la-lao Già-di-ni nghe vậy rồi, ra khỏi Bắc thôn, đi về hướng Bắc, đến rừng Thi-nhiếp-hòa, muốn yết kiết Thế Tôn để lễ bái cúng dường. Ba-la-lao Già-di-ni từ xa trông thấy Thế Tôn ở trong rừng cây, đoan nghiêm đẹp đẽ, như mặt trăng giữa đám tinh tú sáng ngời chói lọi, rực rỡ như tòa núi vàng, đầy đủ tướng hảo, uy thần vời vợi, các căn tịch tịnh, không gì ngăn che, thành tựu sự điều ngự, tâm yên tĩnh lặng. Ba-la-lao Già-di-ni từ xa trông thấy Đức Thế Tôn rồi, đến trước chỗ Thế Tôn, cùng chào hỏi rồi ngồi xuống một phía, thưa với Thế Tôn rằng:</p>
+<p class="viet">“Tôi nghe Sa-môn Cù-đàm biết huyễn thuật, là nhà huyễn thuật. Thưa Cù-đàm, nếu ai nói như vậy: ‘Sa-môn Cù-đàm biết huyễn thuật, là nhà huyễn thuật’, người ấy không hủy báng Sa-môn Cù-đàm chăng? Người ấy có nói đúng sự thật không? Người ấy nói có đúng pháp chăng? Người ấy nói đúng pháp và như pháp chăng? Đối với như pháp, không có sai lầm và không bị chỉ trích chăng?”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Này Già-di-ni, nếu có ai nói như vầy, ‘Sa-môn Cù-đàm biết huyễn thuật, là nhà huyễn thuật’, thì người ấy không hủy báng Sa-môn Cù-đàm, người ấy nói chân thật, ngươi ấy nói đúng pháp, người ấy nói pháp như pháp, đối với pháp không có lỗi lầm, không bị chỉ trích. Vì sao thế? Này Già-di-ni, Ta biết huyễn thuật ấy, nhưng chính Ta không phải là nhà huyễn thuật”.</p>
+<p class="viet">Già-di-ni nói rằng:</p>
+<p class="viet">“Những điều các Sa-môn, Bà-la-môn kia nói là chân thật, nhưng tôi không tin họ nói rằng ‘Sa-môn Cù-đàm biết huyễn thuật và là nhà huyễn thuật”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Quả báo có đến ngay không
+Tại Câu-lệ-sấu, Ba-la-lao Già-di-ni đến yết kiến Đức Thế Tôn và hỏi: người nói Sa-môn Cù-đàm biết huyễn thuật, là nhà huyễn thuật, có hủy báng Ngài không. Đức Thế Tôn đáp người nói Ngài biết huyễn thuật là nói đúng; Già-di-ni nói ông không tin Ngài là nhà huyễn thuật.
 
-Ba-la-lao kể một thuyết: ai sát sinh, trộm, nói dối thì <span class="han">即於現法受報</span> <span class="hanviet-inline">(tức ư hiện pháp thọ báo)</span>. Đức Phật đưa ba cặp cảnh để Ba-la-lao tự thấy thuyết ấy sai. Tóm theo bản Việt:
+### Đoạn 2
 
-| Việc làm | Người được thưởng, sống như vua | Người bị vua xử tội |
-|---|---|---|
-| sát sinh | giết kẻ thù cho vua, được vua ban thưởng | giết người vô tội của nhà vua, bị chém ở cửa Nam |
-| lấy của không cho | lấy của nước khác | lấy của trong nước vua, bị chém ở cửa Nam |
-| nói dối | làm trò, nói dối cho vua vui | nói dối làm chứng trước vua, bị đánh chết, bỏ ở cửa Bắc |
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Già-di-ni, nếu người nào biết huyễn thuật thì người đó là nhà huyễn thuật chăng?”</p>
+<p class="viet">Già-di-ni thưa rằng:</p>
+<p class="viet">“Quả thật vậy, Thế Tôn. Quả thật vậy, Thiện Thệ”.</p>
+<p class="viet">Thế Tôn bảo rằng:</p>
+<p class="viet">“Này Già-di-ni, ông đừng tự lầm lẫn mà hủy báng Ta. Nếu hủy báng Ta thì chỉ tự gây tổn hại, có sự não hại, có xúc phạm, điều mà Hiền Thánh ghét bỏ, và bị tội lớn. Vì sao thế? Này Già-di-ni, điều ấy thật ra không đúng như lời ông nói.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Mỗi lần, Ba-la-lao đều đáp thuyết kia là <span class="han">妄言</span> <span class="hanviet-inline">(vọng ngôn)</span>. Cùng một việc mà người được thưởng, người bị giết, nên không thể nói mọi quả báo đều hiện ngay đời này.
+Đức Thế Tôn hỏi có phải ai biết huyễn thuật cũng là nhà huyễn thuật; Già-di-ni nhận là phải. Ngài bảo ông đừng tự lầm mà hủy báng Ngài, vì điều ấy không đúng sự thật và tự gây tổn hại.
 
-<div class="kinh"><div class="kinh-head">Quả báo có đến ngay không - MA 20 ¶23</div><div class="kinh-body">
-<p class="viet">“Thưa Cù-đàm, có Sa-môn, Bà-la-môn, thấy thế này, nói thế này: ‘Nếu kẻ nào sát sanh, kẻ ấy nhất thiết thọ báo ngay trong đời này;</p>
-<span class="kinh-cite">MA 20 - T26 0445a27–0448c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 3
 
-## Bốn luận sư và mối nghi
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Già-di-ni, ông có nghe Câu-lệ-sấu có binh tốt chăng?</p>
+<p class="viet">Già-di-ni đáp rằng:</p>
+<p class="viet">“Tôi nghe rằng có”.</p>
+<p class="viet">“Này Già-di-ni, ông nghĩ thế nào, Câu-lệ-sấu có binh tốt ấy để làm gì?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Thưa Cù-đàm, để làm thông sứ và giết giặc cướp. Vì việc đó nên Câu-lệ-sấu nuôi các binh tốt ấy”.</p>
+<p class="viet">“Này Già-di-ni, ông nghĩ thế nào, binh tốt Câu-lệ-sấu có giữ giới cấm hay không giữ giới cấm?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Thưa Cù-đàm, nếu trên thế gian này có những người không giữ giới cấm, vẫn không thể quá hơn binh tốt Câu-lệ-sấu. Vì sao thế? Vì binh tốt Câu-lệ-sấu phạm rất nhiều giới cấm, chỉ làm các ác pháp”.</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Ông thấy như vậy, biết như vậy, Ta không hỏi ông. Nếu có người khác hỏi ông, ‘Vì Già-di-ni biết rằng binh tốt Câu-lệ-sấu phạm rất nhiều những giới cấm, chỉ làm những ác pháp; nhân việc đó nên Già-di-ni cũng phạm rất nhiều cấm giới, chỉ làm các ác pháp’. Nên nói như vậy, là lời nói đúng sự thật chăng?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Không phải vậy, thưa Cù-đàm. Vì sao thế? Vì binh tốt Câu-lệ-sấu có tri kiến khác, có sở nguyện khác, nên binh tốt Câu-lệ-sấu phạm rất nhiều cấm giới, chỉ làm các ác pháp. Còn tôi thì rất trì giới, không làm các ác pháp”.</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Già-di-ni, ông biết binh tốt Câu-lệ-sấu phạm rất nhiều cấm giới, chỉ làm các ác pháp, nhưng ông không do đó mà phạm cấm giới, chỉ làm các ác pháp. Vậy thì vì sao không thể rằng Như Lai biết huyễn thuật, trong khi chính mình không phải là nhà huyễn thuật. Vì sao thế? Ta biết huyễn thuật, biết người huyễn thuật, biết quả báo của huyễn thuật, biết đoạn trừ huyễn thuật.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Ba-la-lao kể ông dựng nhà lớn ở Bắc thôn cho các Sa-môn nghỉ. Có bốn luận sư đến: người thứ nhất nói không có bố thí, không có nghiệp báo, không có đời sau; người thứ hai nói ngược lại; người thứ ba nói giết hại không phải làm ác; người thứ tư nói ngược lại. Ông không biết ai đúng. Đức Phật đáp:
+Ngài dùng ví dụ binh tốt Câu-lệ-sấu: Già-di-ni biết họ phạm nhiều giới cấm nhưng ông không vì biết mà cũng phạm giới. Vậy Như Lai biết huyễn thuật mà không phải là nhà huyễn thuật.
 
-<div class="kinh"><div class="kinh-head">Chớ nghi, có định viễn ly - MA 20</div><div class="kinh-body">
-<p class="han">伽彌尼！有法之定，名曰遠離，汝因此定，可得正念，可得一心。如是，汝於現法便斷疑惑，而得昇進。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Già di ni! Hữu pháp chi định, danh viết viễn ly, nhữ nhân thử định, khả đắc chính niệm, khả đắc nhất tâm. Như thị, nhữ ư hiện pháp tiện đoạn nghi hoặc, nhi đắc thăng tiến. ”</p>
-<p class="viet">Này Già-di-ni, có một pháp định được gọi là “Viễn ly”. Ông nhờ định ấy sẽ có thể được chánh niệm, có thể đạt tới nhất tâm; như vậy, ở trong đời hiện tại ông sẽ đoạn trừ sự nghi hoặc, và được thăng tấn”.</p>
-<span class="kinh-cite">MA 20 - T26 0447a25–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
-</div></div>
+### Đoạn 4
 
-## Định viễn ly
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Già-di-ni, Ta cũng biết sát sanh, biết người sát sanh, biết sự đoạn trừ sát sanh. Này Già-di-ni, Ta biết việc lấy của không cho, biết người lấy của không cho, biết quả báo việc lấy của không cho, biết sự đoạn trừ việc lấy của không cho. Này Già-di-ni, Ta biết việc nói dối, biết người nói dối, biết quả báo việc nói dối, biết đoạn trừ sự nói dối. Này Già-di-ni, Ta biết như vậy, thấy như vậy. Ai nói như vầy: ‘Sa-môn Cù-đàm biết huyễn thuật tức là nhà huyễn thuật’, nếu người ấy chưa đoạn trừ lời nói này, mà nghe tâm ấy, dục ấy, nguyện ấy, văn ấy, niệm ấy, quán ấy, thì trong khoảnh khắc như co duỗi cánh tay, mạng chung sanh vào địa ngục”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Từ lìa ác đến nhất tâm - MA 20</div><div class="kinh-body">
-<p class="han">彼於晝日教田作耕稼，至暮放息，入室坐定，過夜曉時而作是念：『我離殺斷殺，斷不與取、邪婬、妄言，至斷邪見，得正見。』彼便自見，我斷十惡業道，念十善業道。彼自見斷十惡業道，念十善業道已，便生歡悅，生歡悅已，便生於喜，生於喜已，便止息身，止息身已，便身覺樂，身覺樂已，便得一心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ ư trú nhật giáo điền tác canh giá, chí mộ phóng tức, nhập thất tọa định, quá dạ hiểu thời nhi tác thị niệm: ‘Ngã ly sát đoạn sát, đoạn bất dữ thủ, tà dâm, vọng ngôn, chí đoạn tà kiến (hiện), đắc chính kiến. ’bỉ tiện tự kiến, ngã đoạn thập ác (ố, ô) nghiệp đạo, niệm thập thiện nghiệp đạo. Bỉ tự kiến đoạn thập ác nghiệp đạo, niệm thập thiện nghiệp đạo dĩ, tiện sinh hoan duyệt, sinh hoan duyệt dĩ, tiện sinh ư hỷ, sinh ư hỷ dĩ, tiện chỉ tức thân, chỉ tức thân dĩ, tiện thân giác (giáo) lạc (nhạc, nhạo), thân giác lạc dĩ, tiện đắc nhất tâm.</p>
-<p class="viet">Vị ấy ban ngày cày ruộng, và gieo giống; đến chiều nghỉ ngơi và vào nhà ngồi thiền định; qua đêm, lúc hừng sáng suy nghĩ như vầy: ‘Ta xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy liền tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’. Vị ấy sau khi tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’, liền sanh ra hân hoan. Sau khi sanh ra hân hoan liền phát sanh hỷ; sau khi phát sanh hỷ, thân liền an định; sau khi thân được an định, thân liền cảm giác lạc. Sau khi thân cảm giác lạc thì được nhất tâm.</p>
-<span class="kinh-cite">MA 20 - T26 0447b04–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
-</div></div>
+Đức Phật nói Ngài biết sát sanh, người sát sanh, quả báo và sự đoạn trừ sát sanh; Ngài cũng biết như vậy về lấy của không cho và các nghiệp khác.
 
-Được nhất tâm, vị ấy trải tâm từ khắp các phương, rồi nghĩ về thuyết của luận sư thứ nhất:
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Không cho là đúng, không cho là sai - MA 20</div><div class="kinh-body">
-<p class="han">若彼沙門、梵志所說真實者，我不犯世怖與不怖，常當慈愍一切世間，我心不與眾生共諍，無濁歡悅。我今得無上人上之法，昇進得安樂居，謂遠離法定。彼沙門、梵志所說，不是不非。』不是不非已，得內心止。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược bỉ Sa-môn, Phạm-chí sở thuyết (duyệt, thuế) chân thật giả, ngã bất phạm thế bố dữ bất bố, thường đương (đáng) từ mẫn nhất thiết thế gian, ngã tâm bất dữ chúng sinh cộng tránh, vô trọc hoan duyệt. Ngã kim đắc vô thượng nhân thượng chi pháp, thăng tiến đắc an lạc (nhạc, nhạo) cư, vị viễn ly pháp định. Bỉ Sa-môn, Phạm-chí sở thuyết, bất thị bất phi. ’bất thị bất phi dĩ, đắc nội tâm chỉ.</p>
-<p class="viet">Nếu những điều mà Sa-môn, Bà-la-môn kia nói ra là chân thật, nhưng ta không xâm phạm đời, dù kẻ sợ hay kẻ không sợ, thường thương mến tất cả thế gian. Tâm ta không cùng thế gian tranh cãi, cũng không có sự hân hoan thô trược. Nay ta được pháp của bậc Vô thượng, thăng tấn đến trú xứ an lạc. Đó là pháp định viễn ly. Những gì Sa-môn, Bà-la-môn kia nói, không cho là đúng, không cho là sai. Sau khi không cho là đúng, không cho là sai, liền được nội tâm tĩnh chỉ.</p>
-<span class="kinh-cite">MA 20 - T26 0447b20–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Già-di-ni nghe vậy, kinh hãi khủng khiếp, lông trên mình dựng đứng lên, liền từ chỗ ngồi đứng dậy đảnh lễ chân Phật, quỳ mọp, chắp tay hướng về Thế Tôn mà bạch rằng:</p>
+<p class="viet">“Cù-đàm, tôi ăn năn tội lỗi. Thiện Thệ, tôi tự thú. Tôi như ngu, như si, như bất định, như bất thiện. Vì sao thế? Vì tôi nói quấy rằng Sa-môn Cù-đàm là nhà huyễn thuật. Cúi mong Cù-đàm cho tôi được ăn năn tội lỗi, thấy tội thì bày tỏ. Tôi đã ăn năn tội rồi, sẽ giữ gìn không để tái phạm nữa”.</p>
+<p class="viet">Thế Tôn bảo rằng:</p>
+<p class="viet">“Thật như vậy, Già-di-ni, ông quả thật ngu, như si, như bất định, như bất thiện. Vì sao thế? Vì ông nói quấy rừang Như Lai, Vô Sở Trước, Đẳng Chánh Giác là nhà huyễn thuật. Nhưng ông có thể ăn năn tội lỗi, thấy tội thì nên bày tỏ, giữ gìn không để tái phạm nữa. Như vậy, này Già-di-ni, nếu có người ăn năn tội lỗi, thấy tội nên bày tỏ, hộ trì mà không tạo lại nữa, thì trưởng dưỡng Thánh pháp, không còn có sự sai lầm nữa”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ nhất, tâm bi với luận sư thứ hai, tâm hỷ với luận sư thứ ba, tâm xả với luận sư thứ tư.
+Già-di-ni kinh hãi, đảnh lễ sám hối vì đã nói quấy rằng Ngài là nhà huyễn thuật. Đức Thế Tôn xác nhận lỗi của ông, và chấp nhận sự ăn năn.
 
-## Kết kinh
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Ba-la-lao thấy pháp - MA 20 ¶cuối</div><div class="kinh-body">
-<p class="han">說此法時，波羅牢伽彌尼遠塵離垢，諸法淨眼生。於是，波羅牢伽彌尼見法、得法，覺白淨法，斷疑度惑，更無餘尊，不復從他，無有猶豫，已住果證，於世尊法得無所畏。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết (duyệt, thuế) thử pháp thời, ba la lao già di ni viễn trần ly cấu, chư pháp tịnh nhãn sinh. Ư thị, ba la lao già di ni kiến (hiện) pháp, đắc pháp, giác (giáo) bạch tịnh pháp, đoạn nghi độ (đạc) hoặc, cánh (canh) vô dư tôn, bất phục (phúc) tùng (thung, tung, tòng, túng, tụng) tha, vô hữu do dự, dĩ trụ quả chứng, ư Thế Tôn pháp đắc vô sở úy.</p>
-<p class="viet">Khi Phật nói bài pháp ấy xong, Già-di-ni viễn ly trần cấu, phát sanh con mắt thanh tịnh thấy rõ các pháp. Lúc đó, Già-di-ni thấy pháp, chứng pháp, giác ngộ pháp bạch tịnh, đoạn nghi, vượt qua hoặc, không còn tôn sùng ai khác, không còn do ai khác, không còn do dự, đã trụ nói quả chứng đạt, được vô sở úy đối với giáo pháp của Thế Tôn</p>
-<span class="kinh-cite">MA 20 - T26 0448b27–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó Già-di-ni chắp tay hướng về Thế Tôn mà bạch rằng:</p>
+<p class="viet">“Thưa Cù-đàm, có Sa-môn, Bà-la-môn, thấy thế này, nói thế này: ‘Nếu kẻ nào sát sanh, kẻ ấy nhất thiết thọ báo ngay trong đời này; nhân đó mà sanh ra ưu khổ. Nếu kẻ nào lấy của không cho, nói dối, kẻ ấy nhất thiết thọ báo; nhân đó mà sanh ra ưu khổ’. Thưa Sa-môn Cù-đàm, ý Ngài nghĩ sao?”</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">Này Già-di-ni, nay Ta hỏi ông, tùy sự hiểu biết mà trả lời. Này Già-di-ni, ý ông nghĩ sao? Nếu trong thôn ấp, hoặc có một người đầu đội tràng hoa, dùng nhiều loại hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích, vui cười nữ sắc, hoan lạc như vua. Nếu có người hỏi rằng: ‘Người này trước kia làm những gì mà nay đầu đội tràng hoa, hoặc dùng nhiều loại hương xoa vào thân rồi xướng nhạc, ca vũ, tự mình thỏa thích, vui cười nữ sắc, hoan lạc như vua?’ Hoặc có người trả lời rằng: ‘Người ấy vì Quốc vương mà giết hại kẻ thù. Quốc vương sau khi vui vẻ liền ban thưởng cho. Do đó người ấy đầu đội tràng hoa, dùng nhiều loại hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích, vui cười nữ sắc, hoan lạc như vua. Này Già-di-ni, ông có thấy như vậy, nghe như vậy chăng?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Tôi có thấy như vậy, nghe như vậy, Cù-đàm. Tôi đã nghe và sẽ được nghe nữa”.</p>
+<p class="viet">“Già-di-ni, rồi lại thấy Quốc vương bắt bớ tội nhân, trói quặt hai tay lại, đánh trống, xướng lệnh, kéo ra cửa thành phía Nam, để ngồi dưới cây nêu cao, rồi chém bêu đầu. Nếu có người hỏi rằng: ‘Người này phạm tội gì mà bị Quốc vương giết nhỉ?’ Hoặc có người trả lời rằng: ‘Người này giết một người trong Vương gia, do đó Quốc vương ra lệnh hành hình như vậy’. Này Già-di-ni, ông có thấy như vậy, nghe như vậy chăng?”</p>
+<p class="viet">Già-di-ni trả lời:</p>
+<p class="viet">“Tôi có thấy như vậy, Cù-đàm, tôi đã nghe và sẽ được nghe nữa”.</p>
+<p class="viet">“Này Già-di-ni, nếu có Sa-môn, Bà-la-môn, thấy như vậy, nói như vậy: ‘Nếu có người nào sát sanh người ấy nhất thiết phải thọ báo ngay trong hiện tại này; nhân đó mà sanh ra ưu khổ’, thì đó là lời nói chân thật hay lời nói hư dối?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Đó là lời nói hư dối, thưa Cù-đàm”.</p>
+<p class="viet">“Nếu người ấy nói hư vọng, ông có tin chăng?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Tôi không tin, thưa Cù-đàm”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 20 ¶61</div><div class="kinh-body">
-<p class="viet">Ba-la-lao Già-di-ni và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 20 - T26 0445a27–0448c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>)</span>
-</div></div>
+Già-di-ni thuật lời các Sa-môn, Bà-la-môn cho rằng ai sát sanh, trộm cắp, nói dối thì nhất thiết thọ báo ngay đời này. Đức Phật hỏi về người từng giết người mà nay vẫn sống vui như vua, và người bị vua chém vì sát sanh; Già-di-ni nhận rằng lời chủ trương ấy là hư dối và ông không tin.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn khen rằng:</p>
+<p class="viet">“Lành thay, Già-di-ni, Ta lại hỏi ông, ông nghĩ thế nào? Nếu trong thôn ấp, hoặc có người đầu đội tràng hoa, dùng nhiều thứ hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích, vui chơi nữ sắc, hoan lạc như vua. Nếu có người hỏi rằng: ‘Người này trước kia đã làm những việc gì mà nay đầu đội tràng hoa, dùng nhiều thứ hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích vui chơi nữ sắc, hoan lạc như vua?’ Hoặc có người trả lời rằng, ‘Người ấy ở nước khác, vì lấy của không cho, do đó người ấy đầu đội tràng hoa, dùng nhiều thứ hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích vui chơi nữ sắc, hoan lạc như vua’. Này Già-di-ni, ông có thấy như vậy, nghe như vậy chăng?”</p>
+<p class="viet">Già-di-ni thưa:</p>
+<p class="viet">“Tôi có thấy như vậy, thưa Cù-đàm, tôi đã nghe và sẽ được nghe nữa”.</p>
+<p class="viet">“Này Già-di-ni, rồi lại thấy Quốc vương bắt bớ tội nhân trói quặt hai tay ra sau, đánh trống, xướng lệnh kéo ra cửa phía Nam, để ngồi dưới gốc cây nêu cao rồi chém bêu đầu. Nếu có người hỏi rằng: ‘Người này mắc tội gì mà bị Quốc vương giết chết?’ Hoặc có người trả lời rằng: ‘Người ấy lấy của không cho trong Vương gia, do đó Quốc vương ra lệnh hành hình như vậy’. Này Già-di-ni, ông có thấy như vậy, nghe như vậy chăng?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Tôi có thấy như vậy, Cù-đàm, tôi đã nghe và sẽ được nghe nữa”.</p>
+<p class="viet">“Này Già-di-ni, nếu có Sa-môn, Bà-la-môn thấy và nói như vậy: ‘Nếu có kẻ nào lấy của không cho, kẻ ấy nhất thiết phải thọ báo ngay trong đời hiện tại này, nhân đó mà sanh ra ưu khổ’, thì lời nói đó chân thật hay lời nói hư dối?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Đó là lời nói hư dối, thưa Cù-đàm”.</p>
+<p class="viet">“Nếu người ấy nói hư vọng, ông có tin chăng?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Tôi không tin, thưa Cù-đàm!”</p>
+<p class="viet">Đức Thế Tôn khen rằng.</p>
+<p class="viet">“Lành thay! Lành thay! Già-di-ni!”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật hỏi tương tự về việc lấy của không cho: có người trộm cắp mà vẫn hưởng lạc, có người bị xử chém. Già-di-ni lại nhận lời chủ trương nhất thiết thọ báo hiện đời là hư dối, và được Ngài khen.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lại hỏi Già-di-ni:</p>
+<p class="viet">“Già-di-ni, ông nghĩ thế nào, nếu trong thôn ấp hoặc có người đầu đội tràng hoa, dùng nhiều thứ hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích vui chơi nữ sắc, hoan lạc như vua. Nếu có người hỏi rằng: ‘Người ấy trước kia làm những việc gì mà nay đầu đội tràng hoa, dùng nhiều thứ hương xoa vào thân, rồi xướng nhạc ca vũ, tự mình thỏa thích vui chơi nữ sắc, hoan lạc như vua?’ Hoặc có người trả lời rằng: ‘Người ấy ca múa để vui giỡn, cười đùa. Người ấy bằng lời nói dối làm cho Quốc vương vui vẻ. Sau khi Quốc vương vui vẻ liền ban thưởng cho, do đó người ấy đầu đội tràng hoa, dùng nhiều thứ hương xoa vào thân, rồi xướng nhạc, ca vũ, tự mình thỏa thích vui chơi nữ sắc, hoan lạc như vua’. Này Già-di-ni, ông có thấy như vậy, nghe như vậy chăng?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Tôi có thấy như vậy, Cù-đàm, tôi đã nghe và sẽ được nghe nữa”.</p>
+<p class="viet">“Này Già-di-ni, rồi lại thấy Quốc vương bắt bớ tội nhân, dùng gậy đánh đến chết, rồi bỏ vào củi cây, chở trên xe trống đi ra cửa thành phía Bắc, vất vào trong rãnh nước, nếu có người hỏi rằng: ‘Người ấy mắc tội gì mà bị quốc vương giết chết đi?’ Hoặc có người trả lời rằng: ‘Người ấy ở trước Quốc vương nói dối là có chứng đắc. Người ấy do lừa gạt Quốc vương bằng lời nói dối nên bị Quốc vương ra lệnh bắt làm như thế’. Này Già-di-ni, ông có thấy như vậy, nghe như vậy không?”</p>
+<p class="viet">Già-di-ni trả lời rằng:</p>
+<p class="viet">“Tôi có thấy vậy, Cù-đàm, tôi đã nghe và sẽ nghe nữa”.</p>
+<p class="viet">“Này Già-di-ni, ông nghĩ thế nào, nếu có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: ‘Nếu có người nào nói dối, người ấy nhất thiết phải thọ báo ngay trong đời hiện tại này, nhân đó mà sanh ra ưu khổ’, thì lời nói đó là lời nói chân thật hay hư dối?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Đó là lời nói hư dối, thưa Cù-đàm”.</p>
+<p class="viet">“Nếu người ấy nói hư vọng, ông có tin chăng?”</p>
+<p class="viet">Già-di-ni đáp:</p>
+<p class="viet">“Tôi không tin, thưa Cù-đàm”.</p>
+<p class="viet">Đức Thế Tôn khen rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Già-di-ni!”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Về việc nói dối cũng vậy: có người nói dối mà vẫn vui chơi, có người bị đánh đến chết. Già-di-ni cho lời ấy là hư dối, không tin, và được Đức Thế Tôn khen.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó, Già-di-ni liền từ chỗ ngồi đứng dậy, trịch vai sửa áo chắp tay hướng về Thế Tôn mà thưa rằng:</p>
+<p class="viet">“Kỳ diệu thay, những điều Cù-đàm nói rất vi diệu, khéo ví dụ, khéo dẫn chứng. Bạch Cù-đàm, tôi ở trong Bắc thôn có xây dựng một ngôi nhà cao lớn, sắp đặt giường nệm, để sẵn đồ chứa nước thắp sáng những ngọn đèn lớn. Nếu có vị Sa-môn, Bà-la-môn tinh tấn nào đến nghỉ ở ngôi nhà cao lớn ấy, tôi sẽ tùy khả năng mà cung cấp những gì vị ấy cần thiết. Có bốn vị luận sĩ mà sở kiến khác nhau, cùng đến tập hợp tại ngôi nhà cao lớn ấy. Trong đó có một vị luận sĩ thấy như vầy, nói như vầy: ‘Không có bố thí, không có trai tế, không có chú thuyết, không có nghiệp thiện, nghiệp ác, không có quả báo của nghiệp thiện ác, không có đời này đời sau, không có cha, không có mẹ, trên đời không có bậc chân nhân đi đến thiện xứ, khéo đi, khéo hướng, tự tri, tự giác, tự chứng ngộ đời này và đời khác, thành tựu và an trụ’.</p>
+<p class="viet">“Vị luận sư thứ hai lại có sở kiến trái ngược với sở kiến của vị luận sư thứ nhất. Vị ấy cũng thấy như vầy, nói như vầy: ‘Có bố thí, có trai tế, có chú thuyết, có nghiệp thiện ác, có nghiệp báo thiện ác, có đời này đời sau, có cha có mẹ có bậc chân nhân trên đời này đi đến thiện xứ, khéo đi, khéo hướng, tự tri, tự giác, tự chứng ngộ đời này và đời khác, thành tựu và an trụ’.</p>
+<p class="viet">“Vị luận sư thứ ba thấy như vầy, nói như vầy: ‘Tự mình làm và sai bảo người khác làm, tự mình chém giết và sai bảo người khác chém giết, tự mình nấu và sai bảo người khác nấu; ưu sầu, phiền muộn, lo lắng, đấm ngực, áo não, khóc lóc, ngu si; sát sanh, lấy của không cho, tà dâm, nói dối, uống rượu; đào vách, mở kho, đến ngõ hẻm khác để ăn cướp, phá làng hại xóm, phá thành, diệt nước; làm như thế không phải là làm ác. Lại dùng vòng sắt bén như dao cạo, người ấy đối với tất cả chúng sanh ở trên cõi đời này, trong vòng một ngày mà bửa, mà cắt, mà chém, mà chặt, mà lột da, mà lóc xẻ từng mảng thịt, lách từng phần từng khối; do vậy vẫn không có nghiệp ác, do vậy vẫn không có nghiệp báo ác. Ở bờ sông Hằng-già phía Nam, giết rồi cắt, rồi khiến nấu’; và ở bờ sông Hằng-già phía Bắc mà bố thí, trai tế, chú thuyết. Không do đó mà có tội hay có phước; không do đó mà có quả báo tội phước. Cấp thí, tự chế ngự, thủ hộ, nhiếp trì, tán thán, nhiêu ích, ái ngữ lợi hành, không do đó mà có phước, không do đó mà có quả báo của phước’.</p>
+<p class="viet">Luận sĩ thứ tư lại có sở kiến trái ngược sở kiến vị luận chủ thứ ba. Vị ấy thấy như vầy, nói như vầy: ‘Tự mình làm và sai bảo người khác làm, tự mình chém giết và sai bảo người khác chém giết, tự mình nấu và sai bảo người khác nấu; ưu sầu, phiền muộn, lo lắng, đấm ngực, áo não, khóc lóc, ngu si; sát sanh, lấy của không cho, tà dâm, nói dối, uống rượu; đào vách, mở kho, đến ngõ hẻm khác để ăn cướp, phá làng hại xóm, phá thành, diệt nước; làm như thế chính là làm ác. Lại dùng vòng sắt bén như dao cạo, người ấy đối với tất cả chúng sanh ở trên cõi đất này, trong vòng một ngày mà bửa, mà cắt, mà chém, mà chặt, mà lột da, mà lóc xẻ từng mảng thịt, lách từng phần từng khối; do vậy vẫn không có nghiệp ác, do vậy vẫn không có nghiệp báo ác. Ở bờ sông Hằng-già phía Nam, giết rồi cắt, rồi khiến nấu’; và ở bờ sông Hằng-già phía Bắc mà bố thí, trai tế, chú thuyết. Do đó có tội có phước; do đó mà có quả báo tội phước. Cấp thí, tự chế, thủ hộ, nhiếp trì, tán thán, nhiêu ích, ái ngữ, lợi hành, do đó mà có quả báo tội phước.</p>
+<p class="viet">“Thưa Cù-đàm, tôi nghe như vậy liền sanh nghi hoặc: ‘Những vị Sa-môn, Bà-la-môn đó, ai nói chân thật, ai nói hư dối?’.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Già-di-ni kể ông có ngôi nhà lớn ở Bắc thôn để cúng dường các Sa-môn, Bà-la-môn. Bốn luận sĩ ở đó có sở kiến trái nhau: có người nói không có bố thí, nghiệp báo, đời sau, người nói có; có người nói tự làm hay sai làm điều ác không có tội, người nói có. Ông sanh nghi không biết ai nói thật.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn trả lời:</p>
+<p class="viet">“Này Già-di-ni, ông chớ sanh hoài nghi. Vì sao thế? Có hoài nghi tất sanh ra phân vân. Này Già-di-ni, ông tự mình không có tịnh trí, để biết là có đời sau hay không có đời sau. Này Già-di-ni, ông lại cũng không có tịnh trí để biết điều được làm là ác hay điều được làm là thiện? Này Già-di-ni, có một pháp định được gọi là “Viễn ly”. Ông nhờ định ấy sẽ có thể được chánh niệm, có thể đạt tới nhất tâm; như vậy, ở trong đời hiện tại ông sẽ đoạn trừ sự nghi hoặc, và được thăng tấn”.</p>
+<p class="viet">Lúc đó Già-di-ni từ chỗ ngồi đứng dậy, trịch vai sửa áo, chắp tay hướng về Đức Thế Tôn mà bạch rằng:</p>
+<p class="viet">“Thưa Cù-đàm, thế nào là có một pháp định được gọi là “Viễn ly”, mà tôi nhờ định ấy sẽ có thể được chánh niệm, có thể đạt tới nhất tâm; như vậy, ở trong đời hiện tại tôi có thể đoạn trừ sự nghi hoặc, và được thăng tấn?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn dạy ông chớ hoài nghi, vì ông không có tịnh trí để biết có đời sau hay không, việc làm là thiện hay ác. Ngài nói có một pháp định gọi là Viễn ly, nhờ đó được chánh niệm, nhất tâm, đoạn nghi ngay hiện tại; Già-di-ni thỉnh hỏi pháp ấy.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Thánh đệ tử đa văn xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy ban ngày cày ruộng, và gieo giống; đến chiều nghỉ ngơi và vào nhà ngồi thiền định; qua đêm, lúc hừng sáng suy nghĩ như vầy: ‘Ta xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy liền tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’. Vị ấy sau khi tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’, liền sanh ra hân hoan. Sau khi sanh ra hân hoan liền phát sanh hỷ; sau khi phát sanh hỷ, thân liền an định; sau khi thân được an định, thân liền cảm giác lạc. Sau khi thân cảm giác lạc thì được nhất tâm. Này Già-di-ni, sau khi Thánh đệ tử đa văn được nhất tâm rồi thì tâm câu hữu với từ, biến khắp một phương, thành tựu và an trụ. Cũng thế hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết không oán, không sân, không nhuế, không não hại, quảng đại vô biên, vô lượng, khéo tu tập biến mãn tất cả thế gian, thành tựu và an trụ. Vị ấy suy nghĩ như vầy: “Nếu có Sa-môn, Bà-la-môn nào thấy như vầy, nói như vầy: ‘Không có sự bố thí, không có trai tế, không có chú thuyết, không có nghiệp thiện ác, không có nghiệp báo thiện ác, không có đời này đời sau, không có cha, không có mẹ trên đời, không có bậc thiện nhân đi đến thiện xứ, khéo đi, khéo hướng, tự tri, tự giác, tự chứng ngộ đời này và đời khác, thành tựu và an trụ’. Nếu những điều mà Sa-môn, Bà-la-môn kia nói ra là chân thật, nhưng ta không xâm phạm đời, dù kẻ sợ hay kẻ không sợ, thường thương mến tất cả thế gian. Tâm ta không cùng thế gian tranh cãi, cũng không có sự hân hoan thô trược. Nay ta được pháp của bậc Vô thượng, thăng tấn đến trú xứ an lạc. Đó là pháp định viễn ly. Những gì Sa-môn, Bà-la-môn kia nói, không cho là đúng, không cho là sai. Sau khi không cho là đúng, không cho là sai, liền được nội tâm tĩnh chỉ.</p>
+<p class="viet">“Này Già-di-ni, đó là pháp định, được gọi là viễn ly. Ông có thể nhân định này mà được chánh niệm, mà được nhất tâm. Như vậy, ông có thể đoạn hết nghi hoặc trong đời hiện tại mà được thăng tiến.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thánh đệ tử đa văn đoạn mười nghiệp đạo ác, được chánh kiến; ban ngày cày ruộng, chiều vào nhà ngồi thiền. Tự thấy mình đã đoạn mười nghiệp ác, vị ấy sanh hân hoan, hỷ, thân an, lạc, nhất tâm, rồi tâm câu hữu với từ biến khắp các phương. Đó là pháp định Viễn ly.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa Già-di-ni: Thánh đệ tử đa văn xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy ban ngày cày ruộng, và gieo giống; đến chiều nghỉ ngơi và vào nhà ngồi thiền định; qua đêm, lúc hừng sáng suy nghĩ như vầy: ‘Ta xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy liền tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’. Vị ấy sau khi tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’, liền sanh ra hân hoan. Sau khi sanh ra hân hoan liền phát sanh hỷ; sau khi phát sanh hỷ, thân liền an định; sau khi thân được an định, thân liền cảm giác lạc. Sau khi thân cảm giác lạc thì được nhất tâm. Này Già-di-ni, sau khi Thánh đệ tử đa văn được nhất tâm rồi thì tâm câu hữu với bi, biến khắp một phương thành tựu và an trụ; cũng thế hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả. Tâm câu với bi, không kết, không oán không sân nhuế, không não hại, quảng đại, vô lượng vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Vị ấy suy nghĩ như vậy: “Nếu có Sa-môn, Bà-la-môn nào thấy như vầy, nói như vầy: ‘Có sự bố thí, có trai tế, có chú thuyết, có nghiệp thiện ác, có nghiệp báo thiện ác, có đời này đời sau, có cha, có mẹ trên đời, có bậc thiện nhân đi đến thiện xứ, khéo đi, khéo hướng, tự tri, tự giác, tự chứng ngộ đời này và đời khác, thành tựu và an trụ’. Nếu điều vị Sa-môn, Bà-la-môn kia nói ra là chân thật, nhưng ta không xâm phạm đời, dù kẻ sợ hãi hay kẻ không sợ hãi, thường thương mến tất cả thế gian. Tâm ta không cùng thế gian tranh cãi, cũng không có sự hân hoan thô trược. Nay ta được pháp của bậc Vô thượng, thăng tấn đến trú xứ an lạc. Đó là pháp định viễn ly. Những gì Sa-môn, Bà-la-môn kia nói, không cho là đúng, không cho là sai. Sau khi không cho là đúng, không cho là sai, liền được nội tâm tĩnh chỉ.</p>
+<p class="viet">“Này Già-di-ni, đó là pháp định, được gọi là viễn ly. Ông có thể nhân định này mà được chánh niệm, mà được nhất tâm; như vậy, ông có thể đoạn hết nghi hoặc trong đời hiện tại mà được thăng tiến.</p>
+<p class="viet">“Lại nữa Già-di-ni, Thánh đệ tử đa văn xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy ban ngày cày ruộng, và gieo giống; đến chiều nghỉ ngơi và vào nhà ngồi thiền định; qua đêm, lúc hừng sáng suy nghĩ như vầy: ‘Ta xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy liền tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’. Vị ấy sau khi tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’, liền sanh ra hân hoan. Sau khi sanh ra hân hoan liền phát sanh hỷ; sau khi phát sanh hỷ, thân liền an định; sau khi thân được an định, thân liền cảm giác lạc. Sau khi thân cảm giác lạc thì được nhất tâm. Này Già-di-ni, sau khi Thánh đệ tử đa văn được nhất tâm rồi thì tâm câu hữu với hỷ, biến khắp một phương thành tựu và an trụ; cũng thế hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả. Tâm câu với hỷ, không kết, không oán, không sân nhuế, không não hại, quảng đại, vô lượng vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Vị ấy suy nghĩ như vầy: ‘Tự mình làm và sai bảo người khác làm, tự mình chém giết và sai bảo người khác chém giết, tự mình nấu và sai bảo người khác nấu; ưu sầu, phiền muộn, lo lắng, đấm ngực, áo não, khóc lóc, ngu si; sát sanh, lấy của không cho, tà dâm, nói dối, uống rượu; đào vách, mở kho, đến ngõ hẻm khác để ăn cướp, phá làng hại xóm, phá thành, diệt nước; làm như thế không phải là làm ác. Lại dùng vòng sắt bén như dao cạo, người ấy đối với tất cả chúng sanh ở trên cõi đất này, trong vòng một ngày mà bửa, mà cắt, mà chém, mà chặt, mà lột da, mà lóc xẻ từng mảng thịt, lách từng phần từng khối; do vậy vẫn không có nghiệp ác, do vậy vẫn không có nghiệp báo ác. Ở bờ sông Hằng-già phía Nam, giết rồi cắt, rồi khiến nấu’; và ở bờ sông Hằng-già phía Bắc mà bố thí, trai tế, chú thuyết. Không do đó mà có tội hay có phước; không do đó mà có quả báo tội phước. Cấp thí, tự chế ngự, thủ hộ, nhiếp trì, tán thán, nhiêu ích, ái ngữ lợi hành, không do đó mà có phước, không do đó mà có quả báo của phước’. Nếu điều vị Sa-môn, Bà-la-môn kia nói ra là chân thật, nhưng ta không xâm phạm đời, dù sợ hãi hay không sợ hãi, thường thương mến tất cả thế gian. Tâm ta không cùng thế gian tranh cãi, cũng không có sự hân hoan thô trược. Nay ta được pháp của bậc Vô thượng, thăng tấn đến trú xứ an lạc. Đó là pháp định viễn ly. Những gì Sa-môn, Bà-la-môn kia nói, không cho là đúng, không cho là sai. Sau khi không cho là đúng, không cho là sai, liền được nội tâm tĩnh chỉ.</p>
+<p class="viet">“Này Già-di-ni, đó là pháp định, được gọi là viễn ly. Ông có thể nhân định này mà được chánh niệm, mà được nhất tâm. Như vậy, ông có thể đoạn hết nghi hoặc trong đời hiện tại mà được thăng tiến.</p>
+<p class="viet">“Lại nữa Già-di-ni, Thánh đệ tử đa văn xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy ban ngày cày ruộng, và gieo giống; đến chiều nghỉ ngơi và vào nhà ngồi thiền định; qua đêm, lúc hừng sáng suy nghĩ như vầy: ‘Ta xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy liền tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’. Vị ấy sau khi tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’, liền sanh ra hân hoan. Sau khi sanh ra hân hoan liền phát sanh hỷ; sau khi phát sanh hỷ, thân liền an định; sau khi thân được an định, thân liền cảm giác lạc. Sau khi thân cảm giác lạc thì được nhất tâm. Này Già-di-ni, sau khi Thánh đệ tử đa văn được nhất tâm rồi thì tâm câu hữu với xả, biến khắp một phương thành tựu và an trụ; cũng thế hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả. Tâm câu với xả, không kết, không oán, không sân nhuế, không não hại, quảng đại, vô lượng vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Vị ấy suy nghĩ như vầy: ‘Tự mình làm và sai bảo người khác làm, tự mình chém giết và sai bảo người khác chém giết, tự mình nấu và sai bảo người khác nấu; ưu sầu, phiền muộn, lo lắng, đấm ngực, áo não, khóc lóc, ngu si; sát sanh, lấy của không cho, tà dâm, nói dối, uống rượu; đào vách, mở kho, đến ngõ hẻm khác để ăn cướp, phá làng hại xóm, phá thành, diệt nước; làm như thế thật sự là làm ác. Lại dùng vòng sắt bén như dao cạo, người ấy đối với tất cả chúng sanh ở trên cõi đất này, trong vòng một ngày mà bửa, mà cắt, mà chém, mà chặt, mà lột da, mà lóc xẻ từng mảng thịt, lách từng phần từng khối; do vậy có nghiệp ác, do vậy có nghiệp báo ác. Ở bờ sông Hằng-già phía Nam, giết rồi cắt, rồi khiến nấu; và ở bờ sông Hằng-già phía Bắc mà bố thí, trai tế, chú thuyết. Do đó mà có tội hay có phước; do đó mà có quả báo tội phước. Cấp thí, tự chế ngự, thủ hộ, nhiếp trì, tán thán, nhiêu ích, ái ngữ, lợi hành; do đó mà có phước, do đó mà có quả báo của phước’. Nếu điều vị Sa-môn, Bà-la-môn kia nói ra là chân thật, nhưng ta không xâm phạm đời, dù kẻ sợ hãi hay kẻ không sợ, thường thương mến tất cả thế gian. Tâm ta không cùng thế gian tranh cãi, cũng không có sự hân hoan thô trược. Nay ta được pháp của bậc Vô thượng, thăng tấn đến trú xứ an lạc. Đó là pháp định viễn ly. Những gì Sa-môn, Bà-la-môn kia nói, không cho là đúng, không cho là sai. Sau khi không cho là đúng, không cho là sai, liền được nội tâm tĩnh chỉ.</p>
+<p class="viet">“Này Già-di-ni, đó là pháp định, được gọi là viễn ly. Ông có thể nhân định này mà được chánh niệm, mà được nhất tâm. Như vậy, ông có thể đoạn hết nghi hoặc trong đời hiện tại mà được thăng tiến”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Cũng vậy, vị ấy với tâm câu hữu với bi, với hỷ, với xả biến khắp các phương; mỗi pháp ấy đều là định Viễn ly, nhờ đó đoạn hết nghi hoặc ngay đời hiện tại mà được thăng tiến.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi Phật nói bài pháp ấy xong, Già-di-ni viễn ly trần cấu, phát sanh con mắt thanh tịnh thấy rõ các pháp. Lúc đó, Già-di-ni thấy pháp, chứng pháp, giác ngộ pháp bạch tịnh, đoạn nghi, vượt qua hoặc, không còn tôn sùng ai khác, không còn do ai khác, không còn do dự, đã trụ nói quả chứng đạt, được vô sở úy đối với giáo pháp của Thế Tôn, liền từ chỗ ngồi đứng dậy, cúi đầu lễ dưới chân Phật mà bạch rằng.</p>
+<p class="viet">“Bạch Đức Thế Tôn, con từ nay xin quy y Phật, quy y Pháp và Chúng Tỳ-kheo; cúi mong Đức Thế Tôn nhận con làm Ưu-bà-tắc; bắt đầu từ hôm nay, trọn đời quy y cho đến khi mạng chung”.</p>
+<p class="viet">Phật thuyết như vậy. Ba-la-lao Già-di-ni và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Già-di-ni được con mắt pháp thanh tịnh, đoạn nghi, xin quy y Phật, Pháp, Tăng làm Ưu-bà-tắc trọn đời, và hoan hỷ phụng hành cùng các Tỳ-kheo.
 
 ## Giải thích
 

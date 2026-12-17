@@ -40,72 +40,189 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 86 - T26 0562a21–0566a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>)</span>
 </div></div>
 
-## Lời đáp đầu tiên
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nói về xứ, dạy về xứ - MA 86</div><div class="kinh-body">
-<p class="han">世尊告曰：「阿難！汝當為諸年少比丘說處及教處。若為諸年少比丘說處及教處者，彼便得安隱，得力得樂，身心不煩熱，終身行梵行。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “A-nan! Nhữ đương (đáng) vị (vi, vy) chư niên thiểu (thiếu) Tỳ-kheo thuyết (duyệt, thuế) xứ (xử) cập giáo xứ. Nhược vị chư niên thiểu Tỳ-kheo thuyết xứ cập giáo xứ giả, bỉ tiện đắc an ổn, đắc lực đắc lạc (nhạc, nhạo), thân tâm bất phiền nhiệt, chung thân hành (hạnh, hàng, hạng) phạm hạnh. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật đến nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ Tôn giả A-nan vào lúc xế, rời chỗ ngồi tĩnh tọa đứng dậy, dẫn các Tỳ-kheo niên thiếu đi đến chỗ Phật, cúi lạy dưới chân Phật rồi ngồi qua một bên. Các Tỳ-kheo niên thiếu cũng cúi lạy chân Phật, rồi ngồi qua một bên.</p>
+<p class="viet">Tôn giả A-nan bạch rằng:</p>
+<p class="viet">“Bạch Đức Thế Tôn, với các Tỳ-kheo niên thiếu này, con phải răn bảo như thế nào? Dạy dỗ như thế nào? Thuyết pháp cho họ nghe như thế nào?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Xá-vệ, Tôn giả A-nan dẫn các Tỳ-kheo niên thiếu đến đảnh lễ Phật và hỏi phải răn bảo, dạy dỗ, thuyết pháp cho các vị ấy như thế nào.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
 <p class="viet">“Này A-nan, ông hãy nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu. Nếu ông nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh”.</p>
-<span class="kinh-cite">MA 86 - T26 0562a27–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
-</div></div>
+<p class="viet">Tôn giả A-nan chắp tay hướng về Phật, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nay thật là đúng thời. Bạch Thiện Thệ, nay thật là đúng thời. Nếu Thế Tôn nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu, con và các Tỳ-kheo niên thiếu sau khi nghe Thế Tôn nói sẽ khéo léo thọ trì”.</p>
+<p class="viet">Đức Thế Tôn bảo rằng</p>
+<p class="viet">“A-nan, các ông hãy lắng nghe, hãy khéo suy nghĩ! Ta sẽ phân biệt rộng rãi cho ông và các Tỳ-kheo niên thiếu nghe”.</p>
+<p class="viet">Tôn giả A-nan thọ giáo, lắng nghe.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Các nhóm pháp
+Đức Thế Tôn dạy hãy nói về xứ và dạy về xứ, vì như vậy các Tỳ-kheo niên thiếu sẽ được an ổn, có sức lực, an lạc, thân tâm không phiền nhiệt, trọn đời tu phạm hạnh. Tôn giả A-nan thưa đã đúng thời và xin Ngài giảng.
 
-Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="hanviet-inline">(ngã bản vị (vi, vy) nhữ thuyết (duyệt, thuế))</span> ("trước kia Ta đã nói cho ông") và khép bằng cùng câu về lợi ích cho người trẻ.
+### Đoạn 3
 
-| Số | Nhóm pháp |
-|---|---|
-| 5 | Năm thịnh ấm (<span class="han">五盛陰</span> <span class="hanviet-inline">(ngũ thịnh ấm)</span>) |
-| 6 | Nội xứ, ngoại xứ, thức, xúc (<span class="han">更樂</span> <span class="hanviet-inline">(cánh (canh) lạc (nhạc, nhạo))</span>), thọ, tưởng, tư, ái, giới |
-| - | Duyên khởi và pháp do duyên khởi sanh |
-| 4 | Niệm xứ, chánh đoạn, như ý túc, thiền, thánh đế, tưởng, vô lượng, vô sắc, thánh chủng (<span class="han">聖種</span> <span class="hanviet-inline">(thánh chủng (chúng))</span>), quả sa-môn |
-| 5 | Thục giải thoát tưởng, giải thoát xứ, căn, lực, xuất yếu giới (<span class="han">出要界</span> <span class="hanviet-inline">(xuất yếu (yêu) giới)</span>) |
-| 7 | Tài, lực, giác chi |
-| 8 | Chi thánh đạo |
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về năm thủ uẩn: sắc thủ uẩn, thọ, tưởng, hành và thức thủ uẩn. Này A-nan, năm thủ uẩn này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về năm thủ uẩn này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu nội xứ: nhãn xứ, nhĩ, tỷ, thiệt, thân, ý xứ. A-nan, sáu nội xứ này ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu nội xứ này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu ngoại xứ: sắc xứ, thanh, hương, vị, xúc, pháp xứ. A-nan, sáu ngoại xứ này ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu ngoại xứ này, họ sẽ được an ổn, được sức lực, được hoan lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu thức thân: nhãn thức, nhĩ, tỷ, thiệt, thân, ý thức. A-nan, sáu thức thân này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu thức thân này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Các nhóm pháp - MA 86 ¶47</div><div class="kinh-body">
-<p class="viet">“A-nan, nếu được đảnh pháp này nhưng lại mất đi, suy thoái, không tu thủ hộ, không tập tinh tấn, này A-nan, ấy gọi là đảnh pháp thối.</p>
-<span class="kinh-cite">MA 86 - T26 0562a21–0566a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>)</span>
-</div></div>
+Đức Phật nhắc lại những pháp Ngài đã nói trước kia và dặn A-nan đem dạy: năm thủ uẩn, sáu nội xứ, sáu ngoại xứ, sáu thức thân. Mỗi pháp đều kèm lời hứa về sự an ổn và trọn đời tu phạm hạnh.
 
-## Ví dụ lông gà vào lửa
+### Đoạn 4
 
-Ở năm xuất yếu giới, đệ tử quán kỹ dục, nhuế, hại, sắc, thân mình; tâm vừa khởi liền co rút.
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu xúc thân: nhãn xúc, nhĩ, tỷ, thiệt, thân, ý xúc. A-nan, sáu xúc thân này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu xúc thân này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu thọ thân: nhãn thọ, nhĩ, tỷ, thiệt, thân, ý thọ. A-nan, sáu thọ thân này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu thọ thân này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu tưởng thân: nhãn tưởng, nhĩ, tỷ, thiệt, thân, ý tưởng. A-nan, sáu tưởng thân này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu tưởng thân này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu tư thân: nhãn tư, nhĩ, tỷ, thiệt, thân, ý tư. A-nan, sáu tư thân này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu tư thân này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu ái thân: nhãn ái, nhĩ, tỷ, thiệt, thân, ý ái. Này A-nan, sáu ái thân này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu ái thân này, họ sẽ được an ổn, được sức lực, được hoan lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về sáu giới: địa giới, thủy, hỏa, phong, không, thức giới. A-nan, sáu giới này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về sáu giới này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Lông gà và gân - MA 86</div><div class="kinh-body">
-<p class="han">阿難！猶如雞毛及筋，持著火中，即時融消燋縮，轉還不得舒張。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Do như kê mao cập cân, trì trước (trứ) hỏa trung (trúng), tức thời dung tiêu tiêu (tiều) súc, chuyển hoàn bất đắc thư trương.</p>
-<p class="viet">A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc cháy tiêu, khô héo, co rút lại, bị cuốn tròn lại chứ không được mở rộng ra.</p>
-<span class="kinh-cite">MA 86 - T26 0564b16–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
-</div></div>
+Tiếp theo là sáu xúc thân, sáu thọ thân, sáu tưởng thân, sáu tư thân, sáu ái thân và sáu giới gồm địa, thủy, hỏa, phong, không, thức.
 
-## Đảnh pháp và đảnh pháp thối
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Đảnh pháp - MA 86</div><div class="kinh-body">
-<p class="han">阿難！多聞聖弟子真實因心，思念稱量，善觀分別無常、苦、空、非我，彼如是思念，如是稱量，如是善觀分別，便生忍、生樂、生欲、欲聞、欲念、欲觀，阿難！是謂頂法。阿難！若得此頂法復失衰退，不修守護，不習精勤，阿難！是謂頂法退。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Đa văn thánh đệ tử chân thật nhân tâm, tư (tai, tứ) niệm xứng (xưng) lượng (lương), thiện quán (quan) phân (phận) biệt vô thường, khổ, không, phi ngã, bỉ như thị tư niệm, như thị xứng lượng, như thị thiện quán phân biệt, tiện sinh nhẫn, sinh lạc (nhạc, nhạo), sinh dục, dục văn, dục niệm, dục quán, A-nan! Thị vị đỉnh pháp. A-nan! Nhược đắc thử đỉnh pháp phục (phúc) thất suy thoái, bất tu thủ hộ, bất tập tinh cần, A-nan! Thị vị đỉnh pháp thoái.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về nhân duyên khởi và pháp sanh khởi do nhân duyên khởi: ‘Nếu có cái này thì có cái kia, nếu không có cái này thì không có cái kia. Nếu sanh cái này thì sanh cái kia, nếu diệt cái này thì diệt cái kia. Duyên vô minh, có hành. Duyên hành, có thức. Duyên thức, có danh sắc. Duyên danh sắc, có sáu xứ. Duyên sáu xứ, có xúc. Duyên xúc, có thọ. Duyên thọ, có ái. Duyên ái, có thủ. Duyên thủ, có hữu. Duyên hữu, có sanh. Duyên sanh, có già chết. Nếu vô minh diệt thì hành diệt, hành diệt thì thức diệt, thức diệt thì danh sắc diệt, danh sắc diệt thì sáu xứ diệt, sáu xứ diệt thì xúc diệt, xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì già chết diệt. A-nan, nhân duyên khởi và pháp sanh khởi do nhân duyên khởi này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về nhân duyên khởi và pháp sanh khởi do nhân duyên khởi này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài nhắc đến nhân duyên khởi và pháp do nhân duyên khởi: có cái này thì có cái kia, và chuỗi duyên từ vô minh đến già chết, cùng chiều diệt tương ứng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn niệm xứ, quán thân như thân, quán thọ, quán tâm, quán pháp như pháp. A-nan, bốn niệm xứ này ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn niệm xứ này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn chánh đoạn, Tỳ-kheo đối với pháp ác bất thiện đã sanh, vì để đoạn trừ chúng nên khởi ước muốn, nỗ lực hành, tinh cần, dốc hết tâm, đoạn trừ. Đối với các pháp ác bất thiện chưa sanh, vì để chúng không phát sanh nên khởi ước muốn, nỗ lực hành, tinh cần, dốc hết tâm, đoạn trừ. Đối với các pháp thiện chưa sanh, vì để cho phát sanh nên khởi ước muốn, nỗ lực hành, tinh cần, dốc hết tâm, đoạn trừ. Đối với các pháp thiện đã sanh, vì để chúng kiên trụ, không bị quên lãng, không bị thoái hóa, được bồi bổ tăng tiến, được phát triển rộng rãi, được viên mãn cụ túc, nên khởi ước muốn, nỗ lực hành, tinh cần, dốc hết tâm, đoạn trừ. A-nan, bốn chánh đoạn này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn chánh đoạn này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn như ý túc, Tỳ-kheo thành tựu dục định, thiêu đốt các hành, tu tập như ý túc, y vô dục, y viễn ly, y diệt, nguyện đến phi phẩm. Tinh tấn định, tâm định cũng như vậy. Thành tựu tư duy định, thiêu đốt các hành, tu tập như ý túc, nương vào dô vục, nương vào viễn ly, nương vào diệt, nguyện đến phi phẩm. Này A-nan, bốn như ý túc này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn như ý túc này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn thiền, Tỳ-kheo ly dục, ly ác bất thiện cho đến được bốn thiền, thành tựu an trụ. Này A-nan, bốn thiền này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn thiền này, họ sẽ được an ổn, được sức lực, được hoan lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Kế đến là các pháp tu tập: bốn niệm xứ, bốn chánh đoạn, bốn như ý túc và bốn thiền, mỗi pháp được nêu tóm lược nội dung rồi dặn A-nan đem dạy.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn Thánh đế: Khổ thánh đế, Tập, Diệt và Đạo thánh đế. A-nan, bốn Thánh đế này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn thánh đế này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn tưởng, Tỳ-kheo có tiểu tưởng, có đại tưởng, có vô lượng tưởng, có vô sở hữu tưởng. A-nan, bốn tưởng này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn tưởng này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn vô lượng, Tỳ-kheo tâm đi đôi với từ biến mãn một phương, thành tựu an trụ. Cứ như thế, hai phương, ba phương, bốn phương, tứ duy, trên dưới biến khắp tất cả, tâm đi đôi với từ, không kết, không oán, không sân nhuế, không tranh, vô cùng rộng lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu an trụ. Bi và hỷ cũng vậy. Tâm đi đôi với xả, không kết, không oán, không sân nhuế, không tranh, vô cùng rộng lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu an trụ. A-nan, bốn vô lượng này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn vô lượng này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn vô sắc, Tỳ-kheo đoạn trừ tất cả sắc tưởng, cho đến chứng đắc phi tưởng phi phi tưởng xứ, thành tựu an trụ. A-nan, bốn vô sắc này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn vô sắc này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nêu bốn Thánh đế, bốn tưởng (tiểu, đại, vô lượng, vô sở hữu), bốn vô lượng tâm từ, bi, hỷ, xả biến mãn các phương, và bốn vô sắc.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn Thánh chủng. Tỳ-kheo, Tỳ-kheo-ni nhận được cái y thô xấu mà biết hài lòng, tri túc, không phải vì y áo mà mong thỏa mãn ý mình. Nếu chưa được y thì không u uất, không khóc than, không đấm ngực, không si dại. Nếu đã được y áo thì không nhiễm, không trước, không ham muốn, không tham lam, không cất giấu, không tích trữ. Khi dùng y thì thấy rõ tai hoạn và biết sự xuất ly. Được sự lợi như vậy vẫn không giải đãi mà có chánh trí. Đó là Tỳ-kheo, Tỳ-kheo-ni chân chánh an trụ nơi Thánh chúng cựu truyền. Về ẩm thực và trụ xứ cũng như vậy. Mong muốn đoạn trừ, vui thích đoạn trừ, mong muốn tu, vui thích tu. Vị ấy nhân muốn đoạn trừ, vui thích đoạn trừ, muốn tu, vui thích tu nên không quý mình, không khinh người. Sự lợi như vậy, không giải đãi nhưng chánh trí. Đó gọi là Tỳ-kheo, Tỳ-kheo-ni chân chánh an trụ nơi Thánh chúng cựu truyền.</p>
+<p class="viet">“A-nan, bốn Thánh chủng này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn Thánh chúng này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bốn quả Sa-môn: Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm, tối thượng A-la-hán quả. A-nan, bốn quả Sa-môn này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về bốn quả Sa-môn này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bốn Thánh chủng là biết đủ với y, thức ăn, chỗ ở và ưa đoạn trừ, tu tập; tiếp đó là bốn quả Sa-môn từ Tu-đà-hoàn đến A-la-hán.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về năm thành thục giải thoát tưởng: tưởng về vô thường, tưởng vì vô thường cho nên khổ, tưởng khổ cho nên vô ngã, tưởng bất tịnh ố lộ, tưởng hết thảy thế gian không có gì đáng ái lạc. A-nan, năm thục giải thoát này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về năm thục giải thoát tưởng này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về năm giải thoát xứ. Nếu Tỳ-kheo, Tỳ-kheo-ni chưa giải thoát thì nhờ ở đây mà tâm được giải thoát. Nếu chưa tận trừ các lậu thì sẽ được tận trừ hoàn toàn. Nếu chưa chứng đắc vô thượng Niết-bàn thì sẽ chứng đắc vô thượng Niết-bàn. Thế nào là năm? A-nan, Thế Tôn thuyết pháp cho Tỳ-kheo, Tỳ-kheo-ni nghe, các đồng phạm hạnh có trí cũng thuyết pháp cho Tỳ-kheo, Tỳ-kheo-ni nghe. A-nan, nếu Thế Tôn thuyết pháp cho Tỳ-kheo, Tỳ-kheo-ni nghe, các đồng phạm hạnh có trí cũng thuyết pháp cho Tỳ-kheo, Tỳ-kheo-ni nghe; họ nghe pháp rồi thấu hiểu pháp, thấu hiểu nghĩa, và do sự thấu hiểu pháp, thấu hiểu nghĩa đó nên được hân hoan, nhân ông nói và dạy cho các Tỳ-kheo niên thiếu về năm giải thoát xứ này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Năm thành thục giải thoát tưởng gồm vô thường, khổ, vô ngã, bất tịnh, không gì đáng ái lạc. Năm giải thoát xứ là những cơ hội nhờ đó tâm chưa giải thoát được giải thoát, như nghe Thế Tôn hay đồng phạm hạnh thuyết pháp.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về năm căn, tín, tinh tấn, niệm, định và tuệ căn. A-nan, năm căn này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về năm căn này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về năm lực, tín, tinh tấn, niệm, định, tuệ lực. A-nan, năm lực này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về năm lực này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về năm xuất yếu giới. Những gì là năm? A-nan, Đa văn Thánh đệ tử quán sát dục một cách cực kỳ mãnh liệt. Vị ấy do cực kỳ mãnh liệt quán sát dục nên tâm không hướng theo dục, không vui say dục, không thân cận với dục, không quyết tâm nơi dục. Khi tâm dục vừa sanh, tức thì bị cháy tiêu, khô héo, co rút lại, bị cuốn tròn lại chứ không được mở rộng ra, bị vứt bỏ đi; không trụ nơi dục, chán ghét, nhàm tởm. A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc cháy tiêu, khô héo, co rút lại, bị cuốn tròn lại chứ không được mở rộng ra. A-nan, Đa văn Thánh đệ tử cũng vậy, cực kỳ mãnh liệt quán sát dục. Vị ấy do cực kỳ mãnh liệt quán sát dục nên tâm không hướng theo dục, không vui say trong dục, không thân cận với dục, không quyết tâm nơi dục. Khi tâm dục vừa sanh, tức thì bị cháy tiêu, khô héo, co rút lại, bị cuốn tròn lại chứ không được mở rộng ra. Vị ấy vứt bỏ, không trụ nơi dục, chán ghét, nhàm tởm, chế ngự dục. Vị ấy quán sát vô dục, tâm hướng về vô dục, vui say vô dục, thân cận vô dục, quyết tâm nơi vô dục, tâm không bị chướng ngại, không ô trược, tâm được an lạc, rất an lạc, viễn ly tất cả dục, viễn ly các lậu và các thứ phiền nhọc, ưu sầu do dục mà có, giải chúng, thoát chúng và lại giải thoát khỏi chúng. Vị ấy không còn nhận lãnh các cảm thọ ấy nữa, tức các cảm thọ sanh ra bởi dục. Như vậy, đó là sự xuất ly khỏi dục. A-nan, đó là xuất yếu giới thứ nhất. A-nan, Đa văn Thánh đệ tử quán sát sân nhuế cực kỳ mãnh liệt. Vị ấy do cực kỳ mãnh liệt quán sát sân nhuế nên tâm không hướng theo sân nhuế, không vui say trong sân nhuế, không thân cận với sân nhuế, không quyết tâm nơi sân nhuế. Khi tâm sân nhuế vừa sanh, tức khắc bị cháy tiêu, bị khô héo, co rút lại, bị cuốn tròn lại chứ không được nở rộng ra, bị vứt bỏ di. Vị ấy không trụ nơi sân nhuế, chán ghét, nhàm tởm, chế ngự sân nhuế. A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc bị cháy tiêu, bị khô rút lại, bị cuốn tròn lại chứ không được nở rộng ra. A-nan, Đa văn Thánh đệ tử cũng vậy, cực kỳ mãnh liệt quán sát sân nhuế. Vị ấy do cực kỳ mãnh liệt quán sát sân nhuế nên tâm không hướng theo nhuế, không vui say nhuế, không quyết định nơi nhuế. Tâm nhuế vừa sanh, tức khắc bị cháy tiêu, bị khô rút, bị cuốn tròn chứ không nở rộng ra được, bị vứt bỏ đi, vị ấy không an trụ nơi nhuế, chán ghét, nhàm tởm, chế ngự nhuế. Vị ấy quán sát vô nhuế, tâm hướng về vô nhuế, vui say vô nhuế, thân cận vô nhuế, quyết định nơi vô nhuế, tâm không bị chướng ngại, không ô trược, tâm được an lạc, rất an lạc, viễn ly dục nhuế, viễn ly các lậu và các thứ phiền nhọc, ưu sầu do nhuế mà có, thoát chúng, giải chúng và lại giải thoát khỏi chúng. Vị ấy không còn nhận lãnh cảm thọ này nữa, tức cảm thọ sanh ra bởi nhuế. Như vậy, đó là sự xuất ly khỏi nhuế. A-nan, đó là xuất yếu giới thứ hai. Lại nữa, A-nan, Đa văn Thánh đệ tử quán sát một cách cực kỳ mãnh liệt não hại. Vị ấy do cực kỳ mãnh liệt quán sát hại nên tâm không hướng theo hại, không vui say hại, không thân cận với hại, không quyết định nơi hại. Khi tâm hại vừa sanh, tức khắc bị cháy tiêu, bị khô héo, co rút lại, bị cuốn tròn lại chứ không được nở rộng ra, bị vứt bỏ đi. Vị ấy không trụ nơi hại, chán ghét, nhàm tởm, chế ngự não hại. A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc bị cháy tiêu, bị khô, bị cuốn tròn lại chứ không được nở rộng ra. A-nan, Đa văn Thánh đệ tử cũng vậy, cực kỳ mãnh liệt quán sát não hại. Vị ấy do cực kỳ quán sát não hại nên tâm không hướng theo hại, không vui say hại, không thân cận với hại, không quyết định nơi hại. tâm hại vừa sanh, tức khắc bị cháy tiêu, bị khô rút, bị cuốn tròn chứ không nở rộng ra được, bị vứt bỏ đi. Vị ấy không an trụ nơi hại, chán ghét, nhàm tởm, chế ngự hại. Vị ấy quán sát vô hại, tâm hướng về vô hại, vui say vô hại, thân cận vô hại, quyết định nơi vô hại, tâm không bị chướng ngại, không ô trược, tâm được an lạc, rất an lạc, viễn ly dục hại, viễn ly các lậu và các thứ phiền nhọc, ưu sầu do hại mà có, thoát chúng, giải chúng và lại giải thoát khỏi chúng. Vị ấy không còn nhận lãnh cảm thọ này nữa, tức cảm thọ sanh ra bởi hại. Như vậy, đó là sự xuất ly khỏi hại. A-nan, đó là xuất yếu giới thứ ba. Lại nữa, A-nan, Đa văn Thánh đệ tử quán sát sắc cực kỳ mãnh liệt. Vị ấy do cực kỳ mãnh liệt quán sát sắc nên tâm không hướng theo sắc, không vui say trong sắc, không thân cận với sắc, không quyết định nơi sắc. Khi tâm sắc vừa sanh, tức thì bị cháy tiêu, bị khô héo, co rút lại, bị cuốn tròn lại chứ không được nở rộng ra, bị vứt bỏ đi. Vị ấy không trụ nơi sắc, chán ghét, nhàm tởm, chế ngự sắc. A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc bị cháy tiêu, bị khô, bị cuốn tròn lại chứ không được nở rộng ra. A-nan, Đa văn Thánh đệ tử cũng vậy, cực kỳ mãnh liệt quán sát sắc. Vị ấy do cực kỳ quán sát sắc nên tâm không hướng theo sắc, không vui say sắc, không thân cận với sắc, không quyết định nơi sắc. Tâm sắc vừa sanh, tức khắc bị cháy tiêu, bị khô rút, bị cuốn tròn chứ không nở rộng ra được, bị vứt bỏ đi. Vị ấy không an trụ nơi sắc, chán ghét, nhàm tởm, chế ngự sắc. Vị ấy quán sát vô sắc, tâm hướng về vô sắc, vui say vô sắc, thân cận vô sắc, quyết định nơi vô sắc, tâm không bị chướng ngại, không ô trược, tâm được an lạc, rất an lạc, viễn ly dục sắc, viễn ly các lậu và các thứ phiền nhọc, ưu sầu do sắc mà có, thoát chúng, giải chúng và lại giải thoát khỏi chúng. Vị ấy không còn nhận lãnh cảm thọ này nữa, tức cảm thọ sanh ra bởi sắc. Như vậy, đó là sự xuất ly khỏi sắc. A-nan, đó là xuất yếu giới thứ tư. Lại nữa, A-nan, Đa văn Thánh đệ tử hết sức thận trọng khéo léo, quán sát hữu thân một cách cực kỳ mãnh liệt. Vị ấy do cực kỳ mãnh liệt quán sát hữu thân nên tâm không hướng theo hữu thân, không vui say trong hữu thân, không thân cận với hữu thân, không quyết định nơi hữu thân. Khi hữu thân vừa sanh, tức khắc bị cháy tiêu, bị khô héo, co rút lại, bị cuốn tròn lại chứ không được nở rộng ra, bị vứt bỏ đi. Vị ấy không trụ nơi thân, chán ghét, nhàm tởm, chế ngự hữu thân. A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc bị cháy tiêu, bị khô, bị cuốn tròn lại chứ không được nở rộng ra. A-nan, Đa văn Thánh đệ tử cũng vậy, cực kỳ mãnh liệt quán sát hữu thân. Vị ấy do cực kỳ mãnh liệt quán sát hữu thân nên tâm không hướng theo thân, không vui say thân, không quyết định nơi thân. Hữu thân vừa sanh, tức khắc bị cháy tiêu, bị khô rút, bị cuốn tròn chứ không nở rộng ra được, bị vứt bỏ đi. Vị ấy không an trụ nơi thân, chán ghét, nhàm tởm, chế ngự thân. Vị ấy quán sát vô thân, tâm hướng về vô thân, vui say vô thân, thân cận vô thân, quyết định vô thân, tâm không bị chướng ngại, không ô trược, tâm được an lạc, rất an lạc; viễn ly dục thân, viễn ly các lậu và các thứ phiền nhọc, ưu sầu do thân mà có, thoát chúng, giải chúng và lại giải thoát khỏi chúng. Vị ấy không còn nhận lãnh cảm thọ này nữa, tức cảm thọ sanh ra bởi thân. Như vậy, đó là sự xuất ly khỏi thân. A-nan, đó là xuất yếu giới thứ năm. A-nan, năm xuất yếu giới này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy cho các Tỳ-kheo niên thiếu về năm xuất yếu giới này, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Năm căn, năm lực và năm xuất yếu giới được nêu tiếp; ở xuất yếu giới, Thánh đệ tử quán dục mãnh liệt nên tâm dục vừa khởi liền co rút như lông gà gặp lửa.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bảy tài sản: tín, giới, tàm, quý, văn, thí và tuệ tài. A-nan, bảy tài sản này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy bảy tài sản này cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bảy lực: tín, tinh tấn, tàm, quý, niệm, định, tuệ lực. A-nan, bảy lực này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy bảy lực này cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về bảy giác chi: niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả giác chi. A-nan, bảy giác chi này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy bảy giác chi này cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh.</p>
+<p class="viet">“A-nan, trước kia Ta đã nói cho ông nghe về Thánh đạo tám chi: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Đó là tám. A-nan, Thánh đạo tám chi này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy tám chi Thánh đạo này cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau cùng là bảy tài sản, bảy lực, bảy giác chi và Thánh đạo tám chi, cũng đều được dặn đem dạy cho các Tỳ-kheo niên thiếu.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc ấy, Tôn giả A-nan chắp tay hướng về Phật, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, thật là kỳ diệu, thật là hy hữu! Đức Thế Tôn đã nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu”.</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này A-nan, thật vậy, thật vậy! Thật là kỳ diệu, thật là hy hữu, Ta nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu. Này A-nan, nếu ông lại hỏi về đảnh pháp và đảnh pháp thối từ nơi Như Lai thì ông hết sức tin tưởng, hoan hỷ đối với Như Lai”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan tán thán sự kỳ diệu hy hữu. Đức Thế Tôn xác nhận và nói thêm rằng nếu A-nan hỏi về đảnh pháp và đảnh pháp thối thì sẽ càng tin tưởng, hoan hỷ đối với Như Lai.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Tôn giả A-nan chắp tay hướng về Phật, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nay thật đúng thời. Bạch Thiện Thệ, nay thật đúng thời. Nếu Thế Tôn nói và dạy về đảnh pháp và đảnh pháp thối cho các Tỳ-kheo niên thiếu thì con và các Tỳ-kheo niên thiếu từ Đức Thế Tôn nghe xong sẽ khéo léo thọ trì”.</p>
+<p class="viet">Đức Thế Tôn bảo:</p>
+<p class="viet">“Này A-nan, các ông hãy lắng nghe. Hãy khéo suy nghiệm! Ta sẽ nói về đảnh pháp và đảnh pháp thối cho ông và các Tỳ-kheo niên thiếu nghe”.</p>
+<p class="viet">Tôn giả A-nan và các Tỳ-kheo niên thiếu thọ trì lắng nghe.</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan thỉnh Phật nói về đảnh pháp và đảnh pháp thối; Đức Thế Tôn bảo lắng nghe và khéo suy nghiệm.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“A-nan, Đa văn Thánh đệ tử chân thật, nhân nơi tâm hý luận, tư lương, khéo quán sát, phân biệt về vô thường, khổ, không, phi ngã. Vị ấy khi hý luận như vậy, tư lương như vậy, khéo quán sát, phân biệt như vậy, liền phát sanh nhẫn, phát sanh lạc, phát sanh dục, tức mong cầu nghe, mong cầu niệm, mong cầu quán. Này A-nan, ấy gọi là đảnh pháp.</p>
-<p class="viet">“A-nan, nếu được đảnh pháp này nhưng lại mất đi, suy thoái, không tu thủ hộ, không tập tinh tấn, này A-nan, ấy gọi là đảnh pháp thối.</p>
-<span class="kinh-cite">MA 86 - T26 0565c03–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
-</div></div>
+<p class="viet">“A-nan, nếu được đảnh pháp này nhưng lại mất đi, suy thoái, không tu thủ hộ, không tập tinh tấn, này A-nan, ấy gọi là đảnh pháp thối. Cũng vậy, đối với thức nội xứ, thức ngoại xứ, xúc, thọ, tưởng, tư, ái, giới, nhân duyên khởi và pháp do nhân duyên khởi cũng như vậy.</p>
+<p class="viet">“A-nan, Đa văn Thánh đệ tử đối với nhân duyên khởi và nhân duyên khởi pháp này mà hý luận, tư lương, khéo quán sát, phân biệt về vô thường, khổ, không, phi ngã, vị ấy khi hý luận như vậy, tư lương như vậy, khéo quán sát, phân biệt như vậy nên phát sanh nhẫn, phát sanh lạc, phát sanh dục, tức mong cầu nghe, mong cầu niệm, mong cầu quán. A-nan, đó gọi là đảnh pháp.</p>
+<p class="viet">“A-nan, nếu được đảnh pháp này nhưng lại mất đi, suy thoái, không tu thủ hộ, không tập tinh tấn, này A-nan, ấy gọi là đảnh pháp thối. A-nan, đảnh pháp và đảnh pháp thối này, ông hãy nói để dạy cho các Tỳ-kheo niên thiếu. Nếu ông nói và dạy đảnh pháp và đảnh pháp thối này cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu phạm hạnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lời dặn cuối
+Thánh đệ tử quán sát, phân biệt các pháp là vô thường, khổ, không, phi ngã, phát sanh nhẫn, lạc, dục, mong cầu nghe, niệm, quán: đó là đảnh pháp. Được rồi lại mất, không thủ hộ, không tinh tấn, gọi là đảnh pháp thối; điều này áp dụng cho các xứ, xúc, thọ, cho đến nhân duyên khởi.
 
-<div class="kinh"><div class="kinh-head">Phần việc của các ông - MA 86</div><div class="kinh-body">
-<p class="han">汝等當復自作，至無事處、山林樹下、空安靜處宴坐思惟，勿得放逸，勤加精進，莫令後悔。此是我之教勅，是我訓誨。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng đương (đáng) phục (phúc) tự tác, chí vô sự xứ (xử), sơn lâm thụ hạ, không an tĩnh xứ yến tọa tư (tai, tứ) duy, vật đắc phóng dật, cần gia tinh tiến, mạc lệnh (linh) hậu hối. Thử thị ngã chi giáo sắc, thị ngã huấn hối. ”</p>
-<p class="viet">các ông cũng nên tự chính mình thực hiện. Hãy đến nơi rừng vắng, nơi núi rừng, dưới gốc cây, chỗ an tĩnh không nhàn, tĩnh tọa tư duy, không được phóng dật, siêng năng tinh tấn, đừng để ân hận về sau. Đây là lời giáo sắc của Ta, là lời huấn thị của Ta”.</p>
-<span class="kinh-cite">MA 86 - T26 0565c22–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
-</div></div>
-## Kết kinh
+### Đoạn 15
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, Ta đã nói về xứ, dạy về xứ, về đảnh pháp, đảnh pháp thối cho các ông nghe. Như vị Tôn sư vì đệ tử nên khởi lòng đại từ ái, lân niệm, mẫn thương mà mong cầu sự thiện lợi và hữu ích, mong cầu an ổn, khoái lạc. Ta đã thực hiện như vậy, các ông cũng nên tự chính mình thực hiện. Hãy đến nơi rừng vắng, nơi núi rừng, dưới gốc cây, chỗ an tĩnh không nhàn, tĩnh tọa tư duy, không được phóng dật, siêng năng tinh tấn, đừng để ân hận về sau. Đây là lời giáo sắc của Ta, là lời huấn thị của Ta”.</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo niên thiếu nghe lời Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 86 ¶51</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan và các Tỳ-kheo niên thiếu nghe lời Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 86 - T26 0562a21–0566a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>)</span>
-</div></div>
+Đức Phật nói Ngài đã làm điều một bậc Tôn sư từ ái nên làm cho đệ tử, và khuyên các vị tự mình đến rừng vắng, gốc cây tĩnh tọa tư duy, tinh tấn, đừng để ân hận về sau. Tôn giả A-nan và các Tỳ-kheo niên thiếu hoan hỷ phụng hành.
 
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Uẩn, nội, ngoại, thức, xúc,</p>
+<p class="viet">Thọ, tưởng, tư, ái, giới;</p>
+<p class="viet">Nhân duyên, niệm, chánh đoạn,</p>
+<p class="viet">Như ý, thiền, đế tưởng,</p>
+<p class="viet">Vô lượng, vô sắc chủng,</p>
+<p class="viet">Sa-môn quả, giải thoát,</p>
+<p class="viet">Xứ, căn, lực, xuất yếu,</p>
+<p class="viet">Tài, lực, giác, đạo, danh.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Bài tụng tóm tắt các đề mục của kinh, từ uẩn, nội xứ, ngoại xứ cho đến tài, lực, giác chi và Thánh đạo.
 
 ## Giải thích
 

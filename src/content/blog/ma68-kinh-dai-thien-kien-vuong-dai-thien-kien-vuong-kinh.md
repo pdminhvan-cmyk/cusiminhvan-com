@@ -40,76 +40,208 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 68 - T26 0515b05–0518c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>)</span>
 </div></div>
 
-## A-nan hỏi: sao lại ở thành nhỏ này?
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Thành đất nhỏ - MA 68</div><div class="kinh-body">
-<p class="han">尊者阿難執拂侍佛，尊者阿難叉手向佛，白曰：「世尊！更有餘大城，一名瞻波，二名舍衛，三名鞞舍離，四名王舍城，五名波羅㮈，六名加維羅衛。世尊不於彼般涅槃，何故正在此小土城，諸城之中此最為下？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan chấp phất thị Phật, tôn giả A-nan xoa thủ hướng Phật, bạch viết: “Thế Tôn! Cánh (canh) hữu dư đại thành, nhất danh chiêm ba, nhị danh xá vệ, tam danh Tì-xá-li, tứ danh vương (vượng) xá thành, ngũ danh ba la nại, lục danh gia duy la vệ. Thế Tôn bất ư bỉ bát-niết-bàn, hà cố chính tại thử tiểu thổ thành, chư thành chi trung (trúng) thử tối vi (vy, vị) hạ? ”</p>
-<p class="han">是時，世尊告曰：「阿難！汝莫說此為小土城，諸城之中此最為下。所以者何？乃過去時，此拘尸城名拘尸王城，極大豐樂，多有人民。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, Thế Tôn cáo viết: “A-nan! Nhữ mạc thuyết (duyệt, thuế) thử vi (vy, vị) tiểu thổ thành, chư thành chi trung (trúng) thử tối vi hạ. Sở dĩ giả hà? Nãi quá khứ thời, thử câu thi thành danh câu thi vương (vượng) thành, cực đại phong lạc (nhạc, nhạo), đa hữu nhân dân.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại thành Câu-thi, trú trong rừng Sa-la của Hòa-bạt-đơn lực sĩ.</p>
+<p class="viet">Bấy giờ, vào lúc tối hậu, sắp nhập Niết-bàn, Đức Thế Tôn bảo:</p>
+<p class="viet">“Này A-nan, hãy đến giữa hai cây Sa-la song thọ trải chỗ nằm cho Như Lai, đầu quay về hướng Bắc. Như Lai vào giữa đêm nay sẽ nhập Niết-bàn.”</p>
+<p class="viet">Tôn giả A-nan vâng lời Đức Như Lai, liền đến giữa hai cây song thọ trải chỗ nằm cho Như Lai, đầu quay về hướng Bắc. Sau khi trải chỗ nằm xong, trở lại chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Ngài rồi đứng sang một bên, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã trải chỗ nằm cho Như Lai, đầu quay về hướng Bắc. Cúi mong Thế Tôn tự biết thời.”</p>
+<p class="viet">Bấy giờ Thế Tôn cùng Tôn giả A-nan đến giữa hai cây song thọ, trải y uất-đa-la-tăng bốn lớp lên chỗ nằm, gấp y tăng-già-lê làm gối. Ngài nằm nghiêng về hông bên phải, hai chân chồng lên nhau. Đây là lúc tối hậu, Phật sắp Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại rừng Sa-la ở Câu-thi, vào lúc sắp nhập Niết-bàn, Đức Thế Tôn bảo Tôn giả A-nan trải chỗ nằm giữa hai cây song thọ, đầu quay về hướng Bắc. Ngài nằm nghiêng hông phải, hai chân xếp chồng lên nhau.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc ấy Tôn giả A-nan đang cầm quạt hầu Phật. Tôn giả chắp tay hướng về Đức Phật thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, còn có những thành lớn khác. Một là Chiêm-bà, hai là Xá-vệ, ba là Tì-xá-ly, bốn là Vương Xá, năm là Ba-la-nại, sáu là Ca-tỳ-la-vệ. Sao Thế Tôn không nhập Niết-bàn ở các nơi ấy, mà quyết định tại thành bằng đất nhỏ hẹp này, một thành nhỏ hẹp nhất trong các thành?”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo:</p>
 <p class="viet">“Này A-nan, ngươi chớ nói rằng đây là thành đất nhỏ hẹp, là thành nhỏ nhất trong các thành. Vì sao? Vì thuở quá khứ, thành Câu-thi-na này tên là Câu-thi vương thành, giàu có cùng tột, dân chúng đông đúc.</p>
-<span class="kinh-cite">MA 68 - T26 0515b15–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_014" target="_blank" rel="noopener">CBETA T0026_014</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Phật tả tiếp kinh đô xưa: dài mười hai do-tuần, bảy lớp hào, bảy lớp tường, bảy hàng cây đa-la bằng bốn báu. Các tiểu vương xây cho vua chánh điện, ao sen và vườn đa-la. Vua lên lầu vàng, lầu bạc, lầu lưu ly, lầu thủy tinh tu thiền.
+Tôn giả A-nan thưa sao Thế Tôn không nhập Niết-bàn ở các thành lớn như Chiêm-bà, Xá-vệ, Vương Xá mà ở thành nhỏ hẹp này. Đức Thế Tôn bảo chớ nói vậy, vì thuở xưa nơi đây là Câu-thi vương thành giàu có cùng tột.
 
-## "Này các em"
+### Đoạn 3
 
-Các phu nhân và nữ báu đến khuyên vua nhớ đến họ. Vua đáp:
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“A-nan, Câu-thi vương thành dài mười hai do-tuần, rộng bảy do-tuần.</p>
+<p class="viet">“A-nan, ở đây dựng tháp canh cao bằng một người, hoặc hai, ba, bốn..., cho đến bảy người.</p>
+<p class="viet">“A-nan, ở chung quanh bên ngoài Câu-thi vương thành, có bảy lớp hào. Hào ấy được xây bằng gạch bốn báu là vàng, bạc, lưu ly và thủy tinh. Đáy hào cũng trải cát bằng bốn loại báu là vàng, bạc, lưu ly và thủy tinh.</p>
+<p class="viet">“Này A-nan, Câu-thi vương thành có bảy lớp tường thành bao bọc bên ngoài. Những lớp tường thành ấy cũng được xây bằng gạch bốn báu là vàng, bạc, lưu ly và thủy tinh.</p>
+<p class="viet">“Này A-nan, Câu-thi vương thành có bảy lớp hàng cây đa-la bằng bốn báu là vàng, bạc, lưu ly và thủy tinh bao bọc xung quanh. Cây đa-la bằng vàng thì hoa, lá và trái bằng bạc. Cây đa-la bằng bạc thì hoa, lá và trái bằng vàng. Cây đa-la bằng lưu ly thì hoa, lá và trái bằng thủy tinh. Cây đa-la bằng thủy tinh thì hoa, lá và trái bằng lưu ly.</p>
+<p class="viet">“Này A-nan, ở giữa những cây đa-la có đào nhiều hồ sen; hồ sen xanh, hồ sen hồng, hồ sen đỏ và hồ hoa sen trắng.</p>
+<p class="viet">“Này A-nan, bờ hồ hoa ấy được đắp bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Ở đáy hồ thì rải cát bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Trong thành hồ ấy có thềm cấp bằng bốn báu là vàng, bạc, lưu ly, thủy tinh. Thềm cấp bằng vàng thì bậc chân bằng bạc, thềm cấp bằng bạc thì có bậc chân bằng vàng. Thềm cấp bằng lưu ly thì có bậc chân bằng thủy tinh. Thềm cấp bằng thủy tinh thì có bậc chân bằng lưu ly.</p>
+<p class="viet">“Này A-nan, xung quanh hồ ấy có câu lan bằng bốn báu, là vàng, bạc, lưu ly, thủy tinh. Lan bằng vàng thì câu bằng bạc. Lan bằng bạc thì câu bằng vàng. Lan bằng lưu ly thì lưỡi bằng thủy tinh. Lan bằng thủy tinh thì câu bằng lưu ly.</p>
+<p class="viet">“Này A-nan, hồ ấy được trùm bởi màn lưới có chuông treo ở giữa. Chuông ấy làm bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Chuông bằng vàng thì quả lắc bằng bạc. Chuông bằng bạc thì quả lắc bằng vàng. Chuông bằng lưu ly thì quả lắc bằng thủy tinh. Chuông bằng thủy tinh thì quả lắc bằng lưu ly.</p>
+<p class="viet">“Này A-nan, trong hồ ấy trồng nhiều loại hoa dưới nước như hoa sen xanh, hoa sen hồng, hoa sen đỏ, hoa sen trắng; thường có nước, có hoa, không có người trông giữ ngăn cấm vì thuộc về tất cả mọi người.</p>
+<p class="viet">“Này A-nan, ở bờ hồ ấy có trồng nhiều loại hoa như hoa tu-ma-na, hoa bà-sư, hoa chiêm-bặc, hoa kiện-đề, hoa ma-đầu-kiện-đề, hoa a-đề-mâu-đa, hoa ba-la đầu.</p>
+<p class="viet">“Này A-nan, bên các bờ hồ sen ấy, có nhiều người nữ thân thể nõn nà, sạch sẽ, trong sáng, sắc đẹp hơn người, chẳng kém thiên nữ, tư dung đoan chánh, ai nhìn cũng thấy vui thích, được trang sức đầy đủ các loại ngọc báu; những người nữ ấy bố thí tùy theo nhu cầu của mọi người như đồ ăn thức uống, áo, chăn, xe cộ, nhà cửa, giường nệm, đệm lông ngũ sắc, tôi tớ, đèn dầu... đem cung cấp đầy đủ.</p>
+<p class="viet">“Này A-nan, lá cây đa-la ấy lúc gió thổi thì phát ra âm thanh cực kỳ vi diệu, cũng như năm loại kỹ nhạc được nhạc sư tài ba tấu lên thì có âm thanh hết sức hài hòa, tuyệt diệu. Này A-nan, lá cây ấy lúc gió thổi cũng lại như vậy.</p>
+<p class="viet">“Này A-nan, trong thành Câu-thi ấy giả sử có người tồi tệ thấp hèn hạ, muốn được thưởng thức năm loại kỹ nhạc, nếu cùng đến giữa những cây đa-la, thảy đều được thưởng thức thỏa thích.</p>
+<p class="viet">“Này A-nan, Câu-thi vương thành thường có mười hai loại tiếng không bao giờ gián đoạn, là tiếng voi, tiếng ngựa, tiếng xe, tiếng đi bộ, tiếng tù và, tiếng trống, tiếng trống bạc lạc, tiếng trống kỷ, tiếng ca, tiếng vũ, tiếng ăn, tiếng bố thí.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Gọi là em - MA 68</div><div class="kinh-body">
-<p class="han">妹！汝等長夜教我為惡，不令行慈。妹！汝等從今已後，當教我行慈，莫令為惡。』阿難！八萬四千夫人及女寶却住一面，涕零悲泣，而作此語：『我等非是天王之妹，而今天王稱我等為妹。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Muội! Nhữ đẳng trường (trưởng, trướng) dạ giáo ngã vị (vi, vy) ác (ố, ô), bất lệnh (linh) hành (hạnh, hàng, hạng) từ. Muội! Nhữ đẳng tùng (thung, tung, tòng, túng, tụng) kim dĩ hậu, đương (đáng) giáo ngã hành từ, mạc lệnh vi ác. ’A-nan! Bát vạn tứ thiên phu nhân cập nữ bảo khước trụ nhất diện, thế linh bi khấp, nhi tác thử ngữ: ‘Ngã đẳng phi thị thiên vương (vượng) chi muội, nhi kim thiên vương xưng (xứng) ngã đẳng vi muội. ’</p>
+Đức Phật tả kinh thành xưa: dài mười hai do-tuần, có bảy lớp hào, bảy lớp tường, bảy lớp hàng cây đa-la bằng bốn báu, nhiều hồ sen; lá đa-la gió thổi phát âm thanh vi diệu như năm loại kỹ nhạc; trong thành thường có mười hai loại tiếng không gián đoạn.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, trong thành Câu-thi có vua tên là Đại Thiện Kiến, là vị Chuyển luân vương thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại; là vị Pháp vương như pháp, thành tựu bảy báu, được bốn đức như ý của con người.</p>
+<p class="viet">“Này A-nan, bấy giờ các Bà-la-môn, Cư sĩ trong Câu-thi vương thành mang các loại châu báu, kiềm-bà-la báu, chở đến chỗ vua Đại Thiện Kiến, thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, các loại châu báu, kiềm-bà-la báu này, mong Thiên vương vì lòng từ mẫn mà nạp thọ.</p>
+<p class="viet">“Đại Thiện Kiến vương nói với các Bà-la-môn:</p>
+<p class="viet">“—Này các khanh, các khanh hiến dâng nhưng ta thấy chưa cần thiết, vì ta đã có đủ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua thành ấy là Đại Thiện Kiến, một Chuyển luân vương như pháp, thành tựu bảy báu. Khi các Bà-la-môn, Cư sĩ dâng châu báu, vua từ chối vì đã có đủ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, lại có tám vạn bốn ngàn vị Tiểu quốc vương, đến thưa vua Đại Thiện Kiến rằng:</p>
+<p class="viet">“—Tâu Thiên vương, chúng tôi muốn xây chánh điện cho Thiên vương.</p>
+<p class="viet">“Đại Thiện Kiến vương nói với các Tiểu quốc vương:</p>
+<p class="viet">“—Các khanh muốn xây chánh điện cho ta, nhưng ta thấy chưa cần thiết, vì ta đã có chánh điện.</p>
+<p class="viet">“Tám vạn bốn ngàn vị Tiểu quốc vương đều chắp tay hướng về Đại Thiện Kiến vương, lặp lại ba lần rằng:</p>
+<p class="viet">“—Tâu Thiên vương, chúng tôi muốn xây chánh điện cho Thiên vương. Chúng tôi muốn xây chánh điện cho Thiên vương.</p>
+<p class="viet">“Bấy giờ, Đại Thiện Kiến vương im lặng nhận lời của tám vạn bốn ngàn vua các tiểu quốc. Khi biết vua đã im lặng nhận lời, các Tiểu quốc vương liền bái biệt, đi quanh ba vòng rồi lui ra. Vua nước nào trở về nước ấy, dùng tám vạn bốn ngàn cỗ xe chất đầy những vàng và các loại tiền, bằng vàng tinh luyện hay chưa tinh luyện. Lại lấy các trụ đều bằng ngọc lớn chở đến thành Câu-thi, cách thành không xa xây đại chánh điện.</p>
+<p class="viet">“Này A-nan, đại chánh điện ấy dài một do-tuần, rộng một do-tuần. Đại chánh điện ấy được xây bằng gạch làm bằng bốn báu là vàng, bạc, lưu ly và thủy tinh.</p>
+<p class="viet">“Này A-nan, thềm cấp của đại chánh điện ấy làm bằng bốn loại báu là vàng, bạc, lưu ly và thủy tinh. Thềm cấp bằng vàng thì trụ bằng bạc. Thềm cấp bằng bạc thì trụ bằng vàng. Thềm cấp bằng lưu ly thì trụ bằng thủy tinh. Thềm cấp bằng thủy tinh thì trụ bằng lưu ly.</p>
+<p class="viet">“Này A-nan, trong đại chánh điện có tám vạn bốn ngàn cột trụ làm bằng bốn báu là: Vàng, bạc, lưu ly và thủy tinh. Cột bằng vàng thì đá tảng bằng bạc. Cột bằng bạc thì đá tảng bằng vàng. Cột bằng lưu ly thì đá tảng bằng thủy tinh. Cột bằng thủy tinh thì đá tảng bằng lưu ly.</p>
+<p class="viet">“Này A-nan, bên trong chánh điện lại xây tám vạn bốn ngàn lầu làm bằng bốn báu là vàng, bạc, lưu ly, thủy tinh. Lầu bằng vàng thì mái lợp bằng bạc. Lầu bằng bạc thì mái lợp bằng vàng. Lầu bằng lưu ly thì mái lợp bằng thủy tinh. Lầu bằng thủy tinh thì mái lợp bằng lưu ly.</p>
+<p class="viet">“Này A-nan, trong đại chánh điện có thiết trí tám vạn bốn ngàn ngự tòa, cũng làm bằng bốn báu: vàng, bạc, lưu ly và thủy tinh. Lầu bằng vàng thì thiết trí ngự tòa bằng bạc, trải lên trên các thứ nệm chiếu, đệm lông năm sắc, phủ lên trên bằng những thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối, trải thảm quý bằng da sơn dương. Cũng vậy, lầu bằng bạc thì thiết trí ngự tòa bằng vàng. Lầu bằng lưu ly thì thiết trí ngự tòa bằng thủy tinh. Lầu bằng thủy tinh thì thiết trí ngự tòa bằng lưu ly, trải lên bằng các thứ nệm chiếu, đệm lông năm sắc, phủ lên bằng các thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương.</p>
+<p class="viet">“Này A-nan, đại chánh điện ấy xung quanh có câu lan bằng bốn báu, vàng, bạc, lưu ly và thủy tinh. Lan bằng vàng thì câu bằng bạc. Lan bằng bạc thì câu bằng vàng. Lan bằng lưu ly thì câu bằng thủy tinh. Lan bằng thủy tinh thì câu bằng lưu ly.</p>
+<p class="viet">“Này A-nan, đại chánh điện ấy được che bằng màn lưới, trong đó treo các thứ chuông lắc. Chuông ấy làm bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Chuông bằng vàng thì quả lắc bằng bạc. Chuông làm bằng bạc thì quả lắc bằng vàng. Chuông bằng lưu ly thì quả lắc bằng thủy tinh. Chuông bằng thủy tinh thì quả lắc bằng lưu ly.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tám vạn bốn ngàn vị Tiểu quốc vương ba lần xin xây chánh điện, vua im lặng nhận lời. Đại chánh điện dài rộng một do-tuần, xây bằng bốn báu, có tám vạn bốn ngàn cột, tám vạn bốn ngàn lầu và ngự tòa.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, đại chánh điện ấy sau khi được kiến trúc đầy đủ, bốn vạn tám ngàn vua các Tiểu quốc đi ra cách đại chánh điện không xa, xây ao sen lớn.</p>
+<p class="viet">“Này A-nan, ao sen lớn ấy dài một do-tuần; rộng một do-tuần.</p>
+<p class="viet">“Này A-nan, ao sen lớn ấy được đắp gạch bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Đáy ao được rải cát bốn thứ báu là vàng, bạc, lưu ly và thủy tinh.</p>
+<p class="viet">“Này A-nan, ao sen lớn ấy có thềm cấp bằng bốn thứ báu là vàng, bạc, lưu ly và thủy tinh. Thềm cấp bằng vàng thì thềm bằng bạc. Thềm cấp bằng bạc thì thềm bằng vàng. Thềm cấp bằng lưu ly thì thềm bằng thủy tinh. Thềm bằng thủy tinh thì thềm bằng lưu ly.</p>
+<p class="viet">“Này A-nan, chung quanh ao sen lớn có câu lan bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Lan bằng vàng thì câu bằng bạc. Lan bằng bạc thì câu bằng vàng. Lan bằng lưu ly thì câu bằng thủy tinh. Lan bằng thủy tinh thì câu bằng lưu ly.</p>
+<p class="viet">“Này A-nan, ao sen lớn ấy được che bởi màn lưới, trong đó treo các thứ chuông lắc. Chuông ấy làm bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Chuông bằng vàng thì quả lắc bằng bạc. Chuông bằng bạc thì quả lắc bằng vàng. Chuông bằng lưu ly thì quả lắc bằng thủy tinh. Chuông bằng thủy tinh thì quả lắc bằng lưu ly.</p>
+<p class="viet">“Này A-nan, trong ao sen lớn ấy có nhiều loại thủy hoa như hoa sen xanh, hoa sen hồng, hoa sen trắng, hoa sen đỏ, thường có nước ở hoa, có người gìn giữ, không cho bất cứ ai vào.</p>
+<p class="viet">“Này A-nan, bên bờ ao sen lớn ấy có nhiều loại lục hoa, như hoa tu-ma-na, hoa bà-sư, hoa chiêm-bặc, hoa tu-kiền-đề, hoa ma-đầu-kiẹn-đề, hoa a-đề-mâu-đa, hoa ba-la-lại.</p>
+<p class="viet">“Này A-nan, sau khi kiến trúc đại điện và hồ hoa lớn đầy đủ như thế, tám vạn bốn ngàn vua các Tiểu quốc đi ra cách điện không xa, thiết lập vườn Đa-la.</p>
+<p class="viet">“Này A-nan, vườn Đa-la ấy dài một do-tuần, rộng một do-tuần. Trong vườn Đa-la trồng tám vạn bốn ngàn cây đa-la, đều dùng bốn báu là vàng, bạc, lưu ly và thủy tinh. Cây đa-la bằng vàng thì lá, hoa, quả bằng bạc. Cây đa-la bằng bạc thì lá, hoa, quả bằng vàng. Cây đa-la bằng lưu ly thì lá, hoa, quả bằng thủy tinh. Cây đa-la bằng thủy tinh thì lá, hoa, quả bằng lưu ly.</p>
+<p class="viet">“Này A-nan, chung quanh vườn Đa-la ấy có câu lan bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Lan bằng vàng thì câu bằng bạc. Lan bằng bạc thì câu bằng vàng. Lan bằng lưu ly thì câu bằng thủy tinh. Lan bằng thủy tinh thì câu bằng lưu ly.</p>
+<p class="viet">“Này A-nan, vườn Đa-la ấy được che bằng lưới báu, có chuông treo lơ lửng ở khoảng giữa. Chuông ấy làm bằng bốn báu là vàng, bạc, lưu ly và thủy tinh. Chuông bằng vàng thì quả lắc bằng bạc. Chuông bằng bạc thì quả lắc bằng vàng. Chuông bằng lưu ly thì quả lắc bằng thủy tinh. Chuông bằng thủy tinh thì quả lắc bằng lưu ly.</p>
+<p class="viet">“Này A-nan, sau khi kiến trúc đại điện, ao hoa và vườn Đa-la đầy đủ như thế, tám vạn bốn ngàn Tiểu quốc vương cùng đến chỗ vua Đại Thiện Kiến thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, xin biết cho rằng, đại điện, ao hoa và vườn cây Đa-la, tất cả đã kiến trúc đầy đủ. Mong Thiên vương sử dụng tùy thích.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Các vua còn xây ao sen lớn và vườn Đa-la bằng bốn báu bên cạnh chánh điện, rồi thỉnh vua Đại Thiện Kiến tùy ý sử dụng.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, bấy giờ vua Đại Thiện Kiến nghĩ rằng: ‘Ta không nên lên đại điện này trước. Nếu có bậc Thượng tôn Sa-môn, Bà-la-môn ở thành Câu-thi vương này, ta nên mời tất cả tụ tập ngồi ở đại điện này, soạn các thức ăn ngon lành, mỹ diệu, đầy đủ thức cứng và mềm, tự tay bưng hầu khiến các ngài ăn no. Ăn xong, dọn bát và dùng nước rửa, rồi mời các ngài trở về’.</p>
+<p class="viet">“Này A-nan, sau khi vua Đại Thiện Kiến nghĩ như vậy, liền mời tất cả các bậc Thượng tôn Sa-môn, Bà-la-môn đang trú tại thành Câu-thi vương ấy tụ tập trên đại chánh điện. Tất cả tụ tập và an tọa xong, vua thân hành lấy nước rửa rồi đem các thức ăn ngon lành, mỹ diệu, đầy đủ các thức cứng và mềm, tự tay bưng hầu khiến các ngài ăn no. Sau khi ăn, dọn bát, đem nước rửa và nhận lời cầu chúc, rồi vua mời các ngài trở về.</p>
+<p class="viet">“Này A-nan, vua Đại Thiện Kiến lại nghĩ: ‘Nay ta không nên vào đại chánh điện để hưởng dục lạc. Ta nên đem độc nhất một người hầu lên ở tại đại chánh điện’.</p>
+<p class="viet">“Này A-nan, sau đó vua Đại Thiện Kiến đem người hầu lên đại chánh điện, đi vào lầu bằng vàng, ngồi ở ngự tòa bằng bạc, được trải lên bằng những thứ nệm chăn, đệm lông năm sắc, được phủ lên bằng những thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, vua ly dục, ly các pháp ác bất thiện; có tầm, có tứ, hỷ và lạc do ly dục sanh, tiến vào Sơ thiền, thành tựu và an trú.</p>
+<p class="viet">“Từ lầu bằng vàng đi ra, lại đi vào lầu bằng bạc, ngồi vào ngự sàng bằng vàng được trải các thứ nệm chăn, đệm lông năm sắc, được phủ lên bằng những thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, vua ly dục, ly pháp ác bất thiện, có tầm, có tứ, hỷ và lạc do ly dục sanh, tiến vào Sơ thiền, thành tựu và an trú.</p>
+<p class="viet">“Từ lầu bằng bạc đi ra, lại đi vào lầu bằng lưu ly, ngồi vào ngự sàng bằng tủy tinh được trải các thứ nệm chăn, đệm lông năm sắc, được phủ lên bằng những thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, vua ly dục, ly pháp ác bất thiện, có tầm, có tứ, hỷ và lạc do ly dục sanh, tiến vào Sơ thiền, thành tựu và an trú.</p>
+<p class="viet">“Từ lầu bằng lưu ly đi ra, lại vào lầu bằng thủy tinh, ngồi vào ngự sàng bằng lưu ly được trải các thứ nệm chăn, đệm lông năm sắc, được phủ lên bằng những thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, vua ly dục, ly pháp ác bất thiện, có tầm, có tứ, hỷ và lạc do ly dục sanh, tiến vào Sơ thiền, thành tựu và an trú.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua không lên điện trước mà mời các bậc Thượng tôn Sa-môn, Bà-la-môn đến cúng dường. Rồi vua quyết không vào điện để hưởng dục lạc, chỉ đem một người hầu lên, lần lượt vào các lầu vàng, bạc, lưu ly, thủy tinh.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, bấy giờ tám vạn bốn ngàn phu nhân và nữ báu quá lâu không thấy vua Đại Thiện Kiến, ai cũng nhớ mong, khao khát muốn thấy. Lúc đó, tám vạn bốn ngàn phu nhân cùng nhau đi đến nữ báu thưa thỉnh rằng:</p>
+<p class="viet">“—Thiên hậu, nên biết cho, từ lâu chúng tôi không được hầu cận Thiên vương. Thiên hậu, chúng tôi nay muốn cùng nhân dân đến yết kiến Thiên vương.</p>
+<p class="viet">“Nữ báu nghe xong, liền bảo Tướng quân:</p>
+<p class="viet">“—Ông nên biết cho, chúng tôi từ lâu không được hầu cận Thiên vương, nay muốn đến yết kiến Thiên vương.</p>
+<p class="viet">“Tướng quân nghe vậy, liền đưa tám vạn bốn ngàn phu nhân và nữ báu đến đại chánh điện. Tám vạn bốn ngàn thớt voi, tám vạn bốn ngàn con ngựa, tám vạn bốn ngàn cỗ xe, tám vạn bốn ngàn lính bộ, tám vạn bốn ngàn Tiểu vương cũng cùng hộ tống, đi đến đại chánh điện. Lúc cả đoàn đang đi, âm thanh ấy vang dội chấn động mạnh mẽ. Vua Đại Thiện Kiến nghe được âm thanh vang dội chấn động mạnh mẽ ấy. Nghe vậy, vua liền hỏi người đứng hầu bên cạnh:</p>
+<p class="viet">“—Đó là tiếng gì mà vang dội chấn động mạnh mẽ thế?</p>
+<p class="viet">“Người hầu thưa:</p>
+<p class="viet">“—Tâu Thiên vương, đó là do tám vạn bốn ngàn phu nhân và nữ báu, hôm nay tất cả cùng đến đại chánh điện; tám vạn bốn ngàn thớt voi, tám vạn bốn ngàn con ngựa, tám vạn bốn ngàn cỗ xe, tám vạn bốn ngàn lính bộ, tám vạn bốn ngàn Tiểu vương lại cùng nhau đến chánh điện, cho nên âm thanh ấy vang dội, chấn động mạnh mẽ.</p>
+<p class="viet">“Nghe xong, vua Đại Thiện Kiến bảo người hầu cận:</p>
+<p class="viet">“—Ngươi mau xuống khỏi đại điện, đến chỗ đất trống, trải nhanh giường bằng vàng rồi trở lại cho ta hay.</p>
+<p class="viet">“Người hầu cận vâng lời, liền từ điện đi xuống, đến chỗ đất trống, trải giường bằng vàng một cách nhanh chóng, liền trở lại thưa rằng:</p>
+<p class="viet">“—Con đã trải giường bằng vàng ở chỗ đất trống cho Thiên vương, xin tùy ý Thiên vương.</p>
+<p class="viet">“Này A-nan, vua Đại Thiện Kiến cùng với người hầu từ điện đi xuống, ngự trên giường bằng vàng và ngồi kiết già.</p>
+<p class="viet">“Này A-nan, bấy giờ tám vạn bốn ngàn phu nhân và nữ báu cùng nhau đến trước vua Đại Thiện Kiến.</p>
+<p class="viet">“Này A-nan, từ xa, vua Đại Thiện Kiến trông thấy tám vạn bốn ngàn phu nhân và nữ báu, liền đóng kín các căn. Tám vạn bốn ngàn phu nhân và nữ báu thấy vua đóng kín các căn, liền nghĩ: ‘Thiên vương nay chắc không cần đến chúng ta nữa. Vì sao? Vì Thiên vương vừa thấy chúng ta, liền đóng kín các căn’.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tám vạn bốn ngàn phu nhân và nữ báu lâu không gặp vua, cùng bốn binh đến đại điện, tiếng vang dội. Vua bảo trải giường vàng nơi đất trống, ngồi kiết già và đóng kín các căn khi thấy họ đến.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, khi đó nữ báu đi đến trước vua Đại Thiện Kiến. Đến rồi thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, xin biết cho, tám vạn bốn ngàn phu nhân và nữ báu này hoàn toàn thuộc về Thiên vương. Mong Thiên vương thương tưởng đến chúng tôi cho đến lúc mạng chung. Tám vạn bốn ngàn thớt voi, tám vạn bốn ngàn con ngựa, tám vạn bốn ngàn cỗ xe, tám vạn bốn ngàn lính bộ, tám vạn bốn ngàn tiểu vương cũng hoàn toàn thuộc về Thiên vương, mong Thiên vương tưởng đến tất cả cho đến lúc mạng chung.</p>
+<p class="viet">“Bấy giờ vua Đại Thiện Kiến nghe những lời ấy xong, bảo nữ báu rằng:</p>
 <p class="viet">“—Này hiền muội, các người luôn luôn xúi dục ta làm điều xấu, mà không khuyến khích ta làm điều tốt. Này hiền muội, từ nay về sau nên khuyến khích ta làm điều tốt, chớ xúi dục ta làm xấu.</p>
 <p class="viet">“Này A-nan, tám vạn bốn ngàn phu nhân và nữ báu ấy liền ngồi qua một bên, nước mắt tràn ra, khóc lóc bi thảm, thưa rằng:</p>
 <p class="viet">“—Chúng tôi chẳng phải là em của Thiên vương, mà nay Thiên vương gọi chúng tôi là hiền muội.</p>
-<span class="kinh-cite">MA 68 - T26 0517b24–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_014" target="_blank" rel="noopener">CBETA T0026_014</a></span>
-</div></div>
+<p class="viet">“Này A-nan, tám vạn bốn ngàn phu nhân và nữ báu ấy, mỗi người dùng áo lau nước mắt, lại đến trước vua Đại Thiện Kiến thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, chúng tôi làm thế nào để khuyến khích Thiên vương làm điều tốt, không làm điều xấu?</p>
+<p class="viet">“Vua Đại Thiện Kiến đáp:</p>
+<p class="viet">“—Các hiền muội, hãy nói với ta như thế này: ‘Tâu Thiên vương, ngài biết không, mạng người ngắn ngũi, rồi sẽ đi qua đời sau, nên phải tu phạm hạnh. Sự sống cũng có lúc chấm dứt. Thiên vương nên biết, pháp ấy chắc chắn đến, không thể ái niệm, không thể hoan hỷ, hoại diệt tất cả, người đời gọi là ‘sự chết’. Cho nên, tâu Thiên vương, đối với tám vạn bốn ngàn phu nhân và nữ báu, nếu có ái niệm, có dục thì mong Thiên vương đoạn trừ, xả ly tất cả, cho đến lúc mạng chung vẫn chớ niệm tưởng. Đối với tám vạn bốn ngàn thớt voi, tám vạn bốn ngàn con ngựa, tám vạn bốn ngàn cỗ xe, tám vạn bốn ngàn lính bộ, tám vạn bốn ngàn tiểu vương, tâu Thiên vương, nếu có ái niệm, có dục thì mong Thiên vương đoạn trừ, xả ly tất cả, cho đến lúc mạng chung vẫn chớ niệm tưởng’. Này các hiền muội, các hiền muội hãy khuyến khích ta làm điều tôt, chớ xúi dục ta làm điều xấu, đúng như thế.</p>
+<p class="viet">“Này A-nan, tám vạn bốn ngàn phu nhân và nữ báu ấy thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, chúng tôi từ nay về sau sẽ khuyến khích Thiên vương làm lành, chớ không xúi dục Thiên vương làm ác, như thế này: ‘Tâu Thiên vương, mạng người ngắn ngũi, rồi sẽ đi qua đời sau. Pháp ấy chắc chắn đến, cũng không thể ái niệm, cũng không thể hoan hỷ, hoại diệt tất cả, người đời gọi là ‘sự chết’, cho nên, tâu Thiên vương, đối với tám vạn bốn ngàn phu nhân và nữ báu, nếu có niệm có dục thì mong Thiên vương hãy đoạn trừ, xả ly tất cả, cho đến lúc mạng chung cũng không niệm tưởng’.</p>
+<p class="viet">“Này A-nan, vua Đại Thiện Kiến thuyết pháp cho tám vạn bốn ngàn phu nhân và nữ báu, khuyến phát khát ngưỡng, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện thuyết pháp cho những người ấy, khuyến phát khát ngưỡng, thành tựu hoan hỷ xong, vua bảo họ trở về.</p>
+<p class="viet">“Này A-nan, biết vua đã ra lệnh, tám vạn bốn ngàn phu nhân và nữ báu mỗi người đều đến bái biệt vua rồi trở về.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Cái chết nhẹ
+Nữ báu xin vua thương tưởng họ đến trọn đời; vua gọi họ là hiền muội và bảo họ hãy khuyên vua làm lành, nhắc rằng mạng người ngắn ngủi, phải tu phạm hạnh. Họ khóc vì bị gọi là em, rồi hứa khuyên vua như vậy; vua thuyết pháp cho họ rồi bảo họ về.
 
-<div class="kinh"><div class="kinh-head">Sanh cõi Phạm thiên - MA 68</div><div class="kinh-body">
-<p class="han">大善見王於最後時生微微死痛，猶如居士或居士子，食極妙食，生小微煩。阿難！大善見王於最後時生微微死痛亦復如是。阿難！爾時大善見王修習四梵室，捨念欲已，乘是命終，生梵天中。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại thiện kiến (hiện) vương (vượng) ư tối hậu thời sinh vi vi tử thống, do như cư sĩ hoặc cư sĩ tử, thực (tự) cực diệu thực, sinh tiểu vi phiền. A-nan! Đại thiện kiến vương ư tối hậu thời sinh vi vi tử thống diệc phục (phúc) như thị. A-nan! Nhĩ thời đại thiện kiến vương tu tập tứ phạm thất, xả niệm dục dĩ, thừa (thặng) thị mạng chung, sinh Phạm thiên trung (trúng).</p>
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, tám vạn bốn ngàn phu nhân và nữ báu ấy trở về chưa bao lâu, vua Đại Thiện Kiến cùng người hầu cận trở lên đại điện, vào lầu bằng vàng, ngồi trên ngự sàng bằng bạc, được trải bằng các thứ nệm, chăn, đệm lông năm sắc, được phủ lên bằng các thứ gấm, lụa, the, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, quán như thế này: ‘Ta đến đây là cuối cùng. Niệm dục, niệm nhuế, niệm hại, đấu tranh, ghét nhau, dua siễm, dối trá, lừa gạt, nói láo, vô lượng các pháp ác bất thiện đến đây là cuối cùng. Tâm cùng với từ tương ưng, biến mãn một phương, thành tựu và an trú. Cũng như thế, hai, ba, bốn phương trên và dưới phổ biến cùng khắp, không kết không oán, không nhuế, không tranh, bao la rộng lớn, vô lượng, khéo tu tập, biến mãn cùng khắp thế gian, thành tựu và an trú’.</p>
+<p class="viet">“Từ lầu bằng vàng đi ra, vua lại vào lầu bằng bạc, ngồi trên ngự sàng bằng vàng, được trải lên bằng các chăn nệm, đệm lông năm sắc, được trải lên bằng các thứ gấm, the, lụa, sa trun, có chăn đệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, quán tưởng rằng: ‘Ta đến đây là cuối cùng. Niệm dục, niệm nhuế, niệm hại, đấu tranh, ghét nhau, dua siễm, dối trá, lừa gạt, nói láo,... vô lượng các pháp ác bất thiện, đến đây là cuối cùng, tâm cùng với bi tương ưng, biến mãn một phương, thành tựu và an trú. Cũng như thế, hai, ba, bốn phương, tứ duy, phương trên và phương dưới, phổ biến cùng khắp, không kết không oán, không nhuế, không tranh, rộng rãi bao la vô lượng, khéo tu tập, biến mãn cùng khắp thế gian, thành tựu an trú’.</p>
+<p class="viet">“Từ lầu bằng bạc đi ra, vua lại vào lầu bằng lưu ly, ngồi trên ngự tòa bằng thủy tinh, được trải bằng các thứ chăn nệm, đệm lông năm sắc, được phủ lên bằng các thứ gấm, the, lụa, sa trun, có chăn nệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, quán thế này: ‘Ta đến đây là cuối cùng. Niệm dục, niệm nhuế, niệm hại, đấu tranh, ghét nhau, dua siễm, dối trá, lừa gạt, nói láo, vô lượng các pháp ác bất thiện, đến đây là cuối cùng, tâm cùng với hỷ tương ưng, biến mãn một phương, thành tựu và an trú. Cũng như thế, hai, ba, bốn phương, tứ duy, phương trên và phương dưới, phổ biến cùng khắp, không kết không oán, không nhuế, không tranh, rộng rãi bao la vô lượng, khéo tu tập, biến mãn cùng khắp thế gian, thành tựu và an trú’.</p>
+<p class="viet">“Từ lầu bằng lưu ly đi ra, vua vào lầu bằng thủy tinh, ngồi trên ngự tòa bằng lưu ly, được trải lên bằng các thứ chăn nệm, đệm lông năm sắc, được phủ lên bằng các thứ gấm, the, lụa, sa trun, có chăn nệm lót hai đầu để gối và trải thảm quý bằng da sơn dương. Ngồi xong, quán thế này: “Ta đến đây là cuối cùng. Niệm dục, niệm nhuế, niệm hại, đấu tranh, ghét nhau, dua siễm, dối trá, lừa gạt, nói láo,... vô lượng các pháp ác bất thiện, đến đây là cuối cùng, tâm cùng với xả tương ưng, biến mãn một phương, thành tựu và an trú. Cũng như thế, hai, ba, bốn phương, tứ duy, phương trên và phương dưới, phổ biến cùng khắp, không kết không oán, không nhuế, không tranh, rộng rãi bao la vô lượng, khéo tu tập, biến mãn cùng khắp thế gian, thành tựu và an trú.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua trở lại đại điện cùng người hầu, lần lượt vào các lầu, ngồi tư duy xả ly dục, rồi tâm câu hữu với từ, bi, hỷ, xả biến mãn các phương, thành tựu và an trú.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này A-nan, Vua Đại Thiện Kiến vào giờ phút cuối cùng, chết với một cảm giác đau phơn phớt.</p>
 <p class="viet">“Cũng giống như cư sĩ hoặc con của cư sĩ, ăn món ăn mỹ diệu, cảm thấy một chút khó chịu. Này A-nan, vua Đại Thiện Kiến vào giờ phút cuối cùng chết với một cảm giác đau phơn phớt cũng lại như vậy.</p>
 <p class="viet">“Này A-nan, bấy giờ vua Đại Thiện Kiến tu bốn Phạm trụ, sau khi xả niệm dục, nhờ đó khi mạng chung, sanh vào cõi Phạm thiên.</p>
-<span class="kinh-cite">MA 68 - T26 0518b03–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_014" target="_blank" rel="noopener">CBETA T0026_014</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Vua ấy chính là Ta
+Vào giờ cuối cùng, vua chết với cảm giác đau phơn phớt như người ăn món ngon thấy hơi khó chịu. Nhờ tu bốn Phạm trụ, xả niệm dục, vua sanh lên cõi Phạm thiên.
 
-<div class="kinh"><div class="kinh-head">Chưa rốt ráo - MA 68</div><div class="kinh-body">
-<p class="han">在昔異時大善見王者，汝謂異人耶？莫作斯念，當知即是我也。阿難！我於爾時為自饒益，亦饒益他，饒益多人，愍傷世間，為天、為人求義及饒益，求安隱快樂。爾時說法不至究竟，不究竟白淨，不究竟梵行，不究竟梵行訖。爾時不離生老病死、啼哭憂慼，亦未能得脫一切苦。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tại tích dị thời đại thiện kiến (hiện) vương (vượng) giả, nhữ vị dị nhân da? Mạc tác tư niệm, đương (đáng) tri tức thị ngã dã. A-nan! Ngã ư nhĩ thời vi (vy, vị) tự nhiêu ích, diệc nhiêu ích tha, nhiêu ích đa nhân, mẫn thương thế gian, vị thiên, vị nhân cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo). Nhĩ thời thuyết (duyệt, thuế) pháp bất chí cứu cánh, bất cứu cánh bạch tịnh, bất cứu cánh phạm hạnh (hành, hàng, hạng), bất cứu cánh phạm hạnh ngật. Nhĩ thời bất ly sinh lão bệnh tử, đề khốc ưu thích, diệc vị năng đắc thoát nhất thiết khổ.</p>
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này A-nan, vua Đại Thiện Kiến thuở xưa ấy ông cho là ai khác chăng? Chớ nghĩ như vậy, nên biết rằng vị ấy chính là Ta vậy.</p>
 <p class="viet">“Này A-nan, lúc bấy giờ Ta làm lợi ích cho mình, cũng làm lợi ích cho kẻ khác, làm lợi ích cho mọi người. Ta thương xót thế gian, mong cầu thiện lợi và hữu ích, mong cầu an ổn và khoái lạc cho trời và người. Bấy giờ Ta thuyết pháp không đến chỗ rốt ráo, không rốt ráo bạch tịnh, không rốt ráo phạm hạnh. Vì không rốt ráo phạm hạnh nên khi ấy không lìa khỏi sự sanh, tuổi già, bệnh tật, sự chết, khóc lóc, áo não, cũng chưa thoát khỏi mọi khổ đau.</p>
-<span class="kinh-cite">MA 68 - T26 0518b08–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_014" target="_blank" rel="noopener">CBETA T0026_014</a></span>
-</div></div>
+<p class="viet">“Này A-nan, nay Ta xuất hiện ở đời là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Nay Ta đã làm lợi ích cho mình, cũng làm lợi ích cho kẻ khác, làm lợi ích cho mọi người. Ta thương xót thế gian, mong cầu sự thiện lợi và hữu ích, cầu sự an ổn và khoái lạc cho trời và người. Nay Ta thuyết pháp đến chỗ rốt ráo, rốt ráo bạch tịnh, rốt ráo phạm hạnh. Rốt ráo phạm hạnh nên nay Ta lìa khỏi sự sanh, tuổi già, tật bệnh, sự chết, khóc lóc, áo não. Ta nay đã thoát khỏi mọi sự đau khổ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lần xả thân cuối cùng
+Đức Phật cho biết vua Đại Thiện Kiến chính là Ngài. Khi ấy Ngài làm lợi ích cho mình và người, nhưng pháp chưa rốt ráo phạm hạnh nên chưa thoát khỏi sanh, già, bệnh, chết.
 
-<div class="kinh"><div class="kinh-head">Thân cuối cùng - MA 68</div><div class="kinh-body">
-<p class="han">從拘尸城，從惒跋單力士娑羅林，從尼連然河，從求求河，從天冠寺，從為我敷床處，我於其中間七反捨身，於中六反為轉輪王，今第七如來、無所著、等正覺。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tùng (thung, tung, tòng, túng, tụng) câu thi thành, tùng hòa bạt đơn lực sĩ sa la lâm, tùng ni liên nhiên hà, tùng cầu cầu hà, tùng thiên quan (quán) tự, tùng vị (vi, vy) ngã phu sàng xứ (xử), ngã ư kỳ trung (trúng) gian thất phản xả thân, ư trung lục phản vi chuyển luân vương (vượng), kim đệ thất Như Lai, vô sở trước (trứ), đẳng chính giác.</p>
-<p class="han">「阿難！我不復見世中天及魔、梵、沙門、梵志，從天至人，更復捨身者，是處不然。阿難！我今最後生、最後有、最後身、最後形、得最後我，我說是苦邊。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Ngã bất phục (phúc) kiến (hiện) thế trung (trúng) thiên cập ma, phạm, Sa-môn, Phạm-chí, tùng (thung, tung, tòng, túng, tụng) thiên chí nhân, cánh (canh) phục xả thân giả, thị xứ (xử) bất nhiên. A-nan! Ngã kim tối hậu sinh, tối hậu hữu, tối hậu thân, tối hậu hình, đắc tối hậu ngã, ngã thuyết (duyệt, thuế) thị khổ biên. ”</p>
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này A-nan, từ thành Câu-thi-la, từ rừng Sa-la của Hòa-bạt-đơn Lực sĩ, từ sông Ni-liên-nhiên, từ sông Bà-cầu, từ Thiên Quang tự, từ chỗ trải chỗ nằm cho Ta hôm nay, trong khoảng thời gian giữa đó, Ta đã bảy lần xả thân. Trong bảy lần ấy, sáu lần làm Chuyển luân vương, nay là lần thứ bảy thành Như Lai, Vô Sở Trước, Đẳng Chánh Giác. Này A-nan, Ta không thấy ở đâu trong thế gian này, Trời hay Ma, Phạm, Sa-môn, Bà-la-môn, từ trời đến người mà Ta sẽ xả thân thêm lần nữa, vì điều đó không có thể có.</p>
 <p class="viet">“Này A-nan, nay đây là sự sanh cuối cùng của Ta, là sự hữu cuối cùng, là thân cuối cùng, là bẩm hình cuối cùng. Ta nói đây là chỗ tận cùng của khổ.”</p>
-<span class="kinh-cite">MA 68 - T26 0518b21–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_014" target="_blank" rel="noopener">CBETA T0026_014</a></span>
-</div></div>
-## Kết kinh
-
-Đoạn kết của kinh:
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 68 ¶103</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy, Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 68 - T26 0515b05–0518c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma68/vi/tue_sy" target="_blank" rel="noopener">ma68/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Nay Ngài là Như Lai, thuyết pháp rốt ráo, đã lìa mọi khổ. Ngài đã nhiều lần xả thân nơi đây khi làm Chuyển luân vương, nay là lần thứ bảy và là Như Lai, và không còn xả thân thêm lần nào nữa; đây là thân cuối cùng, tận cùng của khổ. Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

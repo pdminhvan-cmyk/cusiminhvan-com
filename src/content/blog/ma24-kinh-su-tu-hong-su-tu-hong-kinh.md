@@ -40,72 +40,141 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 24 - T26 0452b23–0454a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>)</span>
 </div></div>
 
-## Lời vu khống
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Xá-lợi-phất vừa đi, có một vị <span class="han">犯相違法</span> <span class="hanviet-inline">(phạm tương (tướng) vi pháp)</span> thưa Phật rằng Xá-lợi-phất đã khinh mạn mình. Đức Phật sai người gọi Xá-lợi-phất về. [A-nan](/tra-cuu/ananda/) cầm chìa khóa đi khắp các phòng gọi chúng Tỳ-kheo:
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">A-nan gọi đại chúng - MA 24</div><div class="kinh-body">
-<p class="han">善哉！諸尊！速詣講堂，今尊者舍梨子當在佛前而師子吼，若尊者舍梨子所說甚深，息中之息，妙中之妙，如是說者，諸尊及我得聞此已，當善誦習，當善受持。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tai! Chư tôn! Tốc nghệ giảng đường, kim tôn giả xá lê tử đương (đáng) tại Phật tiền nhi sư tử hống, nhược tôn giả xá lê tử sở thuyết (duyệt, thuế) thậm thâm, tức trung (trúng) chi tức, diệu trung chi diệu, như thị thuyết giả, chư tôn cập ngã đắc văn thử dĩ, đương thiện tụng tập, đương thiện thọ trì. ”</p>
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ trong rừng Thắng Lâm Lâm Lâm vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Thế Tôn cùng với đại chúng Tỳ-kheo an cư mùa mưa tại nước Xá-vệ. Tôn giả Xá-lợi-phất cũng an cư mùa mưa tại nước Xá-vệ. Lúc ấy Tôn giả Xá-lợi-phất an cư mùa mưa tại nước Xá-vệ xong, đã trải qua ba tháng, sau khi vá sửa các y rồi, liền xếp y ôm bát đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật, lui qua một bên rồi thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con an cư mùa mưa ở nước Xá-vệ vừa xong. Bạch Thế Tôn, bây giờ con muốn trú trong nhân gian”.</p>
+<p class="viet">Đức Phật nói rằng:</p>
+<p class="viet">“Này Xá-lợi-phất, ngươi hãy đi đến nơi nào theo ý muốn. Những người nào chưa được hóa độ hãy khiến cho được hóa độ. Những người nào chưa được giải thoát hãy khiến cho họ được giải thoát. Những người nào chưa chứng Niết-bàn hãy cho chứng đắc Niết-bàn. Này Xá-lợi-phất, ngươi hãy đi đến nơi nào theo ý muốn”.</p>
+<p class="viet">Rồi thì, Tôn giả Xá-lợi-phất sau khi nghe những lời Phật nói, ghi nhớ kỹ, liền từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ dưới chân Phật, đi quanh ba vòng, rồi lui ra, trở về phòng riêng, dọn dẹp giường ghế, xếp y, ôm bát, ra đi trú trong nhân gian.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau ba tháng an cư ở Xá-vệ, Tôn giả Xá-lợi-phất xin Thế Tôn đi du hành trong nhân gian. Thế Tôn cho phép và dạy hãy độ người chưa được độ, giải thoát người chưa giải thoát; Tôn giả đảnh lễ rồi ra đi.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Sau khi Tôn giả Xá-lợi-phất ra đi chẳng bao lâu, có một đồng phạm hạnh ở trước Đức Phật phạm vào pháp tương vi, vị ấy bạch Thế Tôn:</p>
+<p class="viet">“Hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con rồi đi trú trong nhân gian”.</p>
+<p class="viet">Đức Thế Tôn nghe rồi, bảo một vị Tỳ-kheo rằng:</p>
+<p class="viet">‘Ngươi hãy tìm đến chỗ Xá-lợi-phất, bảo với Xá-lợi-phất rằng: ‘Đức Thế Tôn gọi thầy rằng, sau khi thầy đi không bao lâu có một đồng phạm hạnh ở trước Ta phạm pháp tương vi, nói thế này: Bạch Thế Tôn, hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con, rồi đi trú trong nhân gian.’”</p>
+<p class="viet">Thế Tôn nghe xong, liền bảo một Tỳ-kheo:</p>
+<p class="viet">“Ngươi hãy đi đến Xá-lợi-phất nói rằng Thế Tôn cho gọi Thầy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả đi chưa lâu, một đồng phạm hạnh đến trước Phật vu rằng Tôn giả đã khinh mạn mình rồi mới ra đi. Thế Tôn sai một Tỳ-kheo đi gọi Tôn giả Xá-lợi-phất về.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Vị Tỳ-kheo kia vâng lời Đức Phật dậy, rời chỗ ngồi đứùng dậy, đảnh lễ Đức Phật rồi ra đi. Bấy giờ Tôn giả A-nan đứng sau Đức Thế Tôn, đang cầm quạt hầu Đức Phật.</p>
+<p class="viet">Sau khi vị Tỳ-kheo kia đi chẳng bao lâu, Tôn giả A-nan liền cầm chìa khóa cửa, đi đến khắp các phòng, gặp các vị Tỳ-kheo nào cũng nói như thế này:</p>
 <p class="viet">“Lành thay, Chư Tôn, hãy kíp đến giảng đường. Vì hôm nay Tôn giả Xá-lợi-phất sẽ đứng trước Đức Phật mà rống tiếng sư tử. Những gì mà Tôn giả Xá-lợi-phất nói ra đều sâu xa, tịch tĩnh ở trong tịch tĩnh, vi diệu ở trong vi diệu. Những lời như vậy sau khi các vị và tôi nghe được rồi, nên khéo tụng tập, nên khéo ghi nhớ”.</p>
-<span class="kinh-cite">MA 24 - T26 0452c16–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<p class="viet">Các Tỳ-kheo nghe Tôn giả A-nan nói như vậy, tất cả đều đến giảng đường.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Tiếng rống sư tử
+Tôn giả A-nan cầm chìa khóa đi khắp các phòng, gọi các Tỳ-kheo đến giảng đường. Vì hôm nay Tôn giả Xá-lợi-phất sẽ rống tiếng sư tử trước Phật, lời sâu xa vi diệu nên khéo tụng tập, ghi nhớ.
 
-<div class="kinh"><div class="kinh-head">Trâu gãy sừng - MA 24</div><div class="kinh-body">
-<p class="han">世尊！若無身身念者，彼便輕慢於一梵行而遊人間。世尊！我善有身身念，我當云何輕慢一梵行而遊人間？世尊！猶截角牛，至忍溫良，善調善御，從村至村，從巷至巷，所遊行處，無所侵犯。世尊！我亦如是，心如截角牛，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Nhược vô thân thân niệm giả, bỉ tiện khinh mạn ư nhất phạm hạnh (hành, hàng, hạng) nhi du nhân gian. Thế Tôn! Ngã thiện hữu thân thân niệm, ngã đương (đáng) vân hà khinh mạn nhất phạm hạnh nhi du nhân gian? Thế Tôn! Do tiệt giác ngưu, chí nhẫn ôn lương, thiện điều (điệu) thiện ngự, tùng (thung, tung, tòng, túng, tụng) thôn chí thôn, tùng hạng chí hạng, sở du hành xứ (xử), vô sở xâm phạm. Thế Tôn! Ngã diệc như thị, tâm như tiệt giác ngưu, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng (lương) thiện tu, biến mãn nhất thiết thế gian thành tựu du.</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ vị Tỳ-kheo kia đến chỗ Tôn giả Xá-lợi-phất thưa rằng:</p>
+<p class="viet">“Đức Thế Tôn gọi Thầy, bảo rằng, sau khi Thầy đi không bao lâu có một đồng phạm hạnh ở trước Đức Thế Tôn, phạm pháp tương vi, nói thế này: ‘Bạch Thế Tôn, hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con, rồi đi trú trong nhân gian.’”</p>
+<p class="viet">Tôn giả Xá-lợi-phất sau khi nghe như vậy, liền rời chỗ ngồi đứng dậy, đi đến chỗ Đức Phật, cúi đầu đảnh lễ rồi lui sang mọât bên. Đức Phật liền bảo rằng:</p>
+<p class="viet">“Này Xá-lợi-phất, sau khi ngươi đi không bao lâu, có một đồng phạm hạnh ở trước Ta, phạm pháp tương vi, nói thế này: ‘Bạch Thế Tôn hôm nay Tôn giả Xá-lợi-phất sau khi khinh mạn con, rồi đi trú trong nhân gian.’ Này Xá-lợi-phất, có thật sau khi khinh mạn một đồng phạm hạnh rồi ngươi đi trú trong nhân gian chăng?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả Xá-lợi-phất trở về đảnh lễ, và Thế Tôn hỏi có thật Tôn giả đã khinh mạn một đồng phạm hạnh rồi ra đi chăng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, nếu người nào không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, vì sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
-<p class="viet">“Bạch Thế Tôn, như một con trâu gãy sừng, rất nhường nhịn, hiền lành, dễ sai khiến, dễ chế ngự. Nó từ thôn này đi đến thôn khác, từ xóm này đi đến xóm khác; những nơi nó đi qua, không có gì bị xâm phạm. Bạch Thế Tôn, con cũng vậy. Tâm con như con trâu gãy sừng, không kết, không oán, không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ.</p>
-<span class="kinh-cite">MA 24 - T26 0453a01–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<p class="viet">“Bạch Thế Tôn, như một con trâu gãy sừng, rất nhường nhịn, hiền lành, dễ sai khiến, dễ chế ngự. Nó từ thôn này đi đến thôn khác, từ xóm này đi đến xóm khác; những nơi nó đi qua, không có gì bị xâm phạm. Bạch Thế Tôn, con cũng vậy. Tâm con như con trâu gãy sừng, không kết, không oán, không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Rồi Xá-lợi-phất nói tiếp các ví dụ, mỗi ví dụ khép bằng cùng một câu: người không có niệm thân mới khinh mạn đồng phạm hạnh. Tóm theo bản Việt:
+Tôn giả đáp: chỉ người không có niệm thân trên thân mới khinh mạn đồng phạm hạnh. Tâm Tôn giả như con trâu gãy sừng hiền lành, đi đâu cũng không xâm phạm ai, không kết, không oán, biến mãn thế gian.
 
-| # | Ví dụ | Điều được tả |
-|---|---|---|
-| 1 | trâu gãy sừng <span class="han">截角牛</span> <span class="hanviet-inline">(tiệt giác ngưu)</span> | hiền, đi qua làng không xâm phạm ai |
-| 2 | con người Chiên-đà-la bị chặt tay | ý rất thấp, không xâm phạm ai |
-| 3 | đất | nhận cả sạch lẫn dơ, không thương ghét |
-| 4 | nước | rửa cả sạch lẫn dơ |
-| 5 | lửa | đốt cả sạch lẫn dơ |
-| 6 | gió | thổi cả sạch lẫn dơ |
-| 7 | cây chổi | quét cả sạch lẫn dơ |
-| 8 | giẻ lau <span class="han">晡旃尼</span> <span class="hanviet-inline">(bô chiên ni)</span> | lau cả sạch lẫn dơ |
-| 9 | bình mỡ nứt rỉ | quán thân chín lỗ chảy rỉ bất tịnh |
-| 10 | người trẻ bị quàng ba xác chết vào cổ | quán thân hôi dơ, hổ thẹn, nhờm chán |
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Tâm như đất - MA 24</div><div class="kinh-body">
-<p class="han">世尊！猶若如地，淨與不淨，大便、小便、涕、唾悉受，地不以此而有憎愛，不羞不慙，亦不愧恥。世尊！我亦如是，心如彼地，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Do nhược như địa, tịnh dữ bất tịnh, đại tiện, tiểu tiện, thế, thóa tất thọ, địa bất dĩ thử nhi hữu tăng ái, bất tu bất tàm, diệc bất quý sỉ. Thế Tôn! Ngã diệc như thị, tâm như bỉ địa, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng (lương) thiện tu, biến mãn nhất thiết thế gian thành tựu du.</p>
-<p class="viet">“Bạch Thế Tôn, cũng như mặt đất dung nạp tất cả đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Đất không phải vì thế mà khởi sự thương ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như mặt đất kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ.</p>
-<span class="kinh-cite">MA 24 - T26 0453a18–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, như con của một người Chiên-đà-la bị chặt hai tay, tâm ý rất thấp hèn. Nó từ thôn này đi đến thôn khác, từ xóm này đi đến xóm khác, những nơi nó đi ngang qua không có gì bị xâm phạm. Bạch Thế Tôn con cũng như thế. Tâm con như con của mọât người Chiên-đà-la bị chặt hai tay, không kết, không oán, không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Sám hối và kết kinh
+Tâm Tôn giả cũng như người con Chiên-đà-la bị chặt hai tay, tâm ý thấp hèn, đi qua đâu cũng không xâm phạm gì.
 
-<div class="kinh"><div class="kinh-head">Người vu khống sám hối - MA 24</div><div class="kinh-body">
-<p class="han">於是，彼比丘即從坐起，稽首佛足，白世尊曰：「悔過，世尊！自首，善逝！如愚如癡，如不定，如不善。所以者何？謂我以虛妄言誣謗清淨梵行舍梨子比丘。世尊！我今悔過，願為受之，見已發露，後不更作。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, bỉ Tỳ-kheo tức tùng (thung, tung, tòng, túng, tụng) tọa khởi, khể thủ Phật túc, bạch Thế Tôn viết: “Hối quá, Thế Tôn! Tự thủ, Thiện Thệ! Như ngu như si, như bất định, như bất thiện. Sở dĩ giả hà? Vị ngã dĩ hư vọng ngôn vu báng thanh tịnh phạm hạnh (hành, hàng, hạng) xá lê tử Tỳ-kheo. Thế Tôn! Ngã kim hối quá, nguyện vi (vy, vị) thọ chi, kiến (hiện) dĩ phát lộ, hậu bất cánh (canh) tác. ”</p>
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, cũng như mặt đất dung nạp tất cả đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Đất không phải vì thế mà khởi sự thương ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như mặt đất kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như dòng nước rửa sạch tất cả các đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Nước ấy không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như nước kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như ngọn lửa đốt cháy tất cả các đồ sạch, đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Lửa không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như lửa kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như ngọn gió thổi bay đi đồ sạch đồ bẩn, đại tiện, tiểu tiện, nước mũi, nước miếng. Gió cũng không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như gió kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như cây chổi quét sạch đồ bẩn, đồ sạch, đại tiện, tiểu tiện, nước mũi, nước miếng. Chổi vẫn không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như cây chổi kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<p class="viet">“Bạch Thế Tôn, cũng như cái giẻ lau, chùi lau tất cả các đồ bẩn đồ sạch, đại tiện tiểu tiện, nước mũi nước miếng, cái giẻ lau cũng không vì thế mà có sự yêu ghét, không lấy làm sỉ nhục, xấu xa, không hổ, cũng không thẹn. Bạch Thế Tôn, con cũng như vậy. Tâm con như cái gỉ lau kia, không ghét, không oán, cũng không sân nhuế, không não hại, rộng lớn, vô biên, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tâm Tôn giả như đất, nước, lửa, gió, cây chổi, cái giẻ lau. Chúng tiếp nhận cả đồ sạch lẫn đồ bẩn mà không thương ghét, không lấy làm sỉ nhục; tâm Tôn giả cũng không ghét, không oán, rộng lớn vô biên.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, cũng như cái bình đựng dầu mỡ nứt nẻ nhiều chỗ. Người ta đựng đầy mỡ rồi để nó dưới ánh mặt trời. Nó chảy rỉ khắp, thắm ướt tất cả. Nếu người có mắt đứng bất cứ nơi nào, sẽ thấy bình mỡ ấy, nứt nẻ nhiều chỗ, đựng đầy mỡ rồi được để dưới ánh mặt trời, chảy rỉ khắp, thắm ướt tất cả. Bạch Thế Tôn, con cũng như thế. Con thường quán sát thân này có chín lỗ, đồ bất tịnh chảy rỉ khắp, thấm ướt khắp. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như bình mỡ nứt nẻ để dưới nắng thì rỉ ra khắp nơi, Tôn giả thường quán thân có chín lỗ chảy rỉ đồ bất tịnh.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, cũng như một người ưa thích tuổi thiếu niên của mình, tắm gội sạch sẽ, xông thân thể bằng hương thoa, mặc áo trắng, đeo vòng ngọc để trang sức; cạo râu, sửa tóc, đầu đội tràng hoa. Bấy giờ nếu đem ba xác chết mà quấn quanh nơi cổ họng; xác rắn chết, xác người chết, xác chó chết, máu ứ bầm xanh, sình trướng to lên, rất thối tha, rửa nát, nước nhớp chảy tràn. Người ấy sẽ ôm lòng hổ thẹn, rất ghét đồ bẩn uế đó. Bạch Thế Tôn, con cũng như thế; con luôn luôn quán sát những chỗ thối tha không sạch sẽ trong thân này, trong tâm hằng hổ thẹn, rất ghét vật cấu uế đó. Bạch Thế Tôn, nếu ai không có niệm thân trên thân thì người ấy mới khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian. Bạch Thế Tôn, con khéo có niệm thân trên thân, làm sao con lại khinh mạn một đồng phạm hạnh rồi đi trú trong nhân gian?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như người trẻ trang sức đẹp đẽ mà bị quấn xác rắn, xác người, xác chó thối rữa quanh cổ thì hổ thẹn, ghê tởm. Tôn giả cũng luôn quán những chỗ không sạch trong thân này mà hổ thẹn; vậy sao có thể khinh mạn đồng phạm hạnh.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ vị Tỳ-kheo kia liền từ chỗ ngồi đứng dậy, cúi đầu lễ sát chân Phật bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, con xin sám hối. Bạch Thiện Thệ, con xin sám hối. Con như ngu, như si, như người bất định, như người bất thiện. Vì sao thế? Vì con đã đem lời dối trá để vu khống Tỳ-kheo Xá-lợi-phất, là đồng phạm hạnh thanh tịnh. Bạch Thế Tôn, con nay xin sám hối tội lỗi, cúi mong Thế Tôn chấp nhận cho. Sau khi con đã phát lồ rồi, sẽ không còn tạo tội nữa”.</p>
-<span class="kinh-cite">MA 24 - T26 0453c17–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Xá-lợi-phất nhận sám hối - MA 24 ¶cuối</div><div class="kinh-body">
-<p class="han">於是，佛告尊者舍梨子：「汝速受彼癡人悔過，莫令彼比丘即於汝前頭破七分。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Phật cáo tôn giả xá lê tử: “Nhữ tốc thọ bỉ si nhân hối quá, mạc lệnh (linh) bỉ Tỳ-kheo tức ư nhữ tiền đầu phá thất phân (phận). ”</p>
-<p class="han">尊者舍梨子即為哀愍彼比丘故，便受悔過。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử tức vi (vy, vị) ai mẫn bỉ Tỳ-kheo cố, tiện thọ hối quá.</p>
-<p class="han">佛說如是。尊者舍梨子及諸比丘，聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Tôn giả xá lê tử cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
+Vị Tỳ-kheo vu khống đứng dậy lễ chân Phật, nhận mình ngu si, bất thiện vì đã dùng lời dối trá vu khống Tôn giả Xá-lợi-phất thanh tịnh, và xin sám hối.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Quả thật vậy, này Tỳ-kheo! Ngươi thật như ngu, như si, như người bất định, như người bất thiện. Vì sao thế? Vì ngươi đã đem lời dối trá hoàn toàn không chân thật để vu khống Tỳ-kheo Xá-lợi-phất phạm hạnh thanh tịnh. Ngươi có thể sám hối tội lỗi, đã phát lồ rồi sau này sẽ không còn tạo tội nữa. Nếu có người nào sám hối tội lỗi đã phát lồ rồi, sau này không còn tạo tội nữa, như thế sẽ được trưởng thành trong Thánh pháp luật mà chẳng bị suy giảm”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn xác nhận lỗi ấy và dạy rằng ai sám hối, phát lồ rồi không tái phạm thì được trưởng thành trong Thánh pháp luật, không suy giảm.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Thế rồi Đức Thế Tôn bảo Tôn giả Xá-lợi-phất rằng:</p>
 <p class="viet">“Ngươi nên sẵn sàng nhận sự sám hối tội lỗi của người ngu si kia, chớ để Tỳ-kheo ấy lập tức ở trước ngươi mà đầu bị vỡ thành bảy mảnh”.</p>
 <p class="viet">Tôn giả Xá-lợi-phất vì thương xót Tỳ-kheo kia nên liền nhận sự sám hối tội lỗi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn bảo Tôn giả Xá-lợi-phất hãy nhận sự sám hối, kẻo đầu Tỳ-kheo kia vỡ làm bảy mảnh. Vì thương xót, Tôn giả nhận sự sám hối.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy. Tôn giả Xá-lợi-phất và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 24 - T26 0453c26–0454a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma24/vi/tue_sy" target="_blank" rel="noopener">ma24/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả Xá-lợi-phất và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

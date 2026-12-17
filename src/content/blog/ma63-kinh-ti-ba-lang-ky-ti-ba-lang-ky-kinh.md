@@ -29,7 +29,6 @@ Khác với phần lớn các kinh mở ra trong một tịnh xá, kinh này b�
 
 <div class="kinh"><div class="kinh-head">Mở đầu — Thế Tôn mỉm cười - MA 63 ¶1–3</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊拘薩羅國。爾時，世尊與大比丘眾俱行道，中路欣然而笑。尊者阿難見世尊笑，叉手向佛，白曰：「世尊！何因緣笑？諸佛如來、無所著、等正覺若無因緣，終不妄笑。願聞其意。」彼時，世尊告曰：「阿難！此處所中，迦葉如來、無所著、等正覺在此處坐，為弟子說法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Câu-tát-la quốc. Nhĩ thời, Thế Tôn dữ đại Tỳ-kheo chúng câu hành đạo, trung lộ hân nhiên nhi tiếu. Tôn giả A-nan kiến Thế Tôn tiếu, xoa thủ hướng Phật, bạch viết: “Thế Tôn! Hà nhân duyên tiếu? Chư Phật Như Lai, Vô Sở Trước, đẳng chính giác nhược vô nhân duyên, chung bất vọng tiếu. Nguyện văn kỳ ý.” Bỉ thời, Thế Tôn cáo viết: “A-nan! Thử xứ sở trung, Ca-diếp Như Lai, Vô Sở Trước, đẳng chính giác tại thử xứ tọa, vi đệ tử thuyết pháp.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Câu-tát-la.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn và đại chúng Tỳ-kheo cùng đi trên đường; giữa đường, Ngài mỉm cười rạng rỡ. Tôn giả A-nan thấy Thế Tôn mỉm cười, liền chắp tay hướng về Thế Tôn và bạch:<br>“Bạch Thế Tôn, do nhân duyên gì Thế Tôn mỉm cười? Các Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, nếu không có nhân duyên gì, thì không bao giờ cười suông. Con mong nghe được ý nghĩa ấy.”</p>
@@ -41,265 +40,229 @@ Nghe vậy, Tôn giả A-nan liền trải chỗ ngồi, thỉnh Thế Tôn cũn
 
 <div class="kinh"><div class="kinh-head">Thôn Tì-bà-lăng-kỳ, Bà-la-môn Vô Nhuế, Ưu-đa-la và người bạn thợ gốm - MA 63 ¶7–9</div><div class="kinh-body">
 <p class="han">此處所中昔有村邑，名鞞婆陵耆，極大豐樂，多有人民。阿難！鞞婆陵耆村邑之中有梵志大長者，名曰無恚，極大富樂，資財無量，畜牧產業不可稱計，封戶食邑種種具足。阿難！梵志大長者無恚有子，名優多羅摩納，為父母所舉，受生清淨，乃至七世父母不絕種族，生生無惡，博聞總持，誦過四典經，深達因、緣、正、文、戲五句說。阿難！優多羅童子有善朋友，名難提波羅陶師，常為優多羅童子之所愛念，喜見無厭。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử xứ sở trung tích hữu thôn ấp, danh bệ bà lăng kỳ, cực đại phong lạc, đa hữu nhân dân. A-nan! Bệ bà lăng kỳ thôn ấp chi trung hữu Phạm chí đại trưởng giả, danh viết vô khuể, cực đại phú lạc, tư tài vô lượng, súc mục sản nghiệp bất khả xưng kế, phong hộ thực ấp chủng chủng cụ túc. A-nan! Phạm chí đại trưởng giả vô khuể hữu tử, danh Ưu-đa-la Ma-nạp, vi phụ mẫu sở cử, thọ sinh thanh tịnh, nãi chí thất thế phụ mẫu bất tuyệt chủng tộc, sinh sinh vô ác, bác văn tổng trì, tụng quá tứ điển kinh, thâm đạt nhân, duyên, chính, văn, hí ngũ cú thuyết. A-nan! Ưu-đa-la đồng tử hữu thiện bằng hữu, danh nan đề ba la đào sư, thường vi Ưu-đa-la đồng tử chi sở ái niệm, hỷ kiến vô yếm.</p>
 <p class="viet">Này A-nan, trong xứ sở này, xưa kia có thôn ấp, tên là Tì-bà-lăng-kỳ, giàu có cùng cực, dân chúng đông đúc. Này A-nan, trong thôn ấp Tì-bà-lăng-kỳ, có Bà-la-môn đại trưởng giả tên là Vô Nhuế, giàu có tột đỉnh, của cải vô lượng, sản nghiệp chăn nuôi, không thể tính toán, phong hộ, thực ấp đầy đủ mọi thứ.<br>“Này A-nan, Bà-la-môn đại trưởng giả Vô Nhuế có người con tên là Ưu đa-la Ma-nạp, được cha mẹ nuông chìu, giòng dõi thuần chủng, cho đến bảy đời cha mẹ, chủng tộc không tuyệt, đời đời không pha tạp, học rộng, nghe nhiều, đọc hết bốn điển kinh, thấu triệt nhân duyên, chánh văn, hí là năm, cùng với cú pháp và thuyết văn.<br>“Này A-nan, đồng tử Ưu-đa-la có người bạn lành làm thợ đồ gốm tên là Nan-đề-bà-la thường được đồng tử Ưu-đa-la yêu thương, tưởng nhớ, ưa gặp gỡ không chán.</p>
 <span class="kinh-cite">MA 63 - T26 0499a24–0499b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
 </div></div>
 
-## Phẩm hạnh của thợ gốm Nan-đề-bà-la
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Trước khi vào câu chuyện, Đức Phật dừng lại rất lâu để dựng chân dung người thợ gốm. Bản Hán kể hơn **hai mươi nét** theo cùng một khuôn câu: *"xa lìa X, đoạn trừ X, … đối với tâm niệm X, vị ấy đã tịnh trừ"* — từ ba việc quy y, vô nghi [bốn Thánh đế](/tra-cuu/tu-dieu-de/), rồi lần lượt từng giới. Dưới đây trích khung ở hai nét đầu (sát sanh, lấy của không cho) làm mẫu.
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-<div class="kinh"><div class="kinh-head">Khuôn chung — quy y, giữ giới, "tịnh trừ tâm" - MA 63 ¶10–11</div><div class="kinh-body">
-<p class="han">難提波羅陶師歸佛、歸法、歸比丘眾，不疑三尊，不惑苦、習、滅、道，得信、持戒、博聞、惠施、成就智慧，離殺、斷殺、棄捨刀杖，有慚有愧，有慈悲心，饒益一切乃至蜫蟲，彼於殺生淨除其心。阿難！難提波羅陶師離不與取，斷不與取，與之乃取，樂於與取，常好布施，歡喜無悋，不望其報，彼於不與取淨除其心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nan đề ba la đào sư quy Phật, quy pháp, quy Tỳ-kheo chúng, bất nghi tam tôn, bất hoặc khổ, tập, diệt, đạo, đắc tín, trì giới, bác văn, huệ thí, thành tựu trí tuệ, ly sát, đoạn sát, khí xả đao trượng, hữu tàm hữu quý, hữu từ bi tâm, nhiêu ích nhất thiết nãi chí côn trùng, bỉ ư sát sinh tịnh trừ kỳ tâm. A-nan! Nan đề ba la đào sư ly bất dữ thủ, đoạn bất dữ thủ, dữ chi nãi thủ, lạc ư dữ thủ, thường hảo bố thí, hoan hỷ vô lận, bất vọng kỳ báo, bỉ ư bất dữ thủ tịnh trừ kỳ tâm.</p>
-<p class="viet">Này A-nan, thợ đồ gốm Nan-đề-bà-la quy y Phật, Pháp và Chúng Tỳ-kheo, không nghi ngờ Ba ngôi tôn quý, không nghi hoặc Khổ, Tập, Diệt, Đạo; có tín, có giới, học rộng, ưa bố thí, thành tựu trí tuệ; xa lìa sát sanh, đoạn trừ sự sát sanh, xả bỏ đao gậy, biết tàm, biết quý, có tâm từ bi, làm lợi ích tất cả cho đến loài côn trùng. Đối với tâm niệm sát sanh, vị ấy đã tịnh trừ.</p>
-<p class="viet">Này A-nan, thợ gốm Nan-đề-bà-la xa lìa lấy của không cho, đoạn trừ việc không cho mà lấy, cái gì cho mới lấy, vui lòng nhận những gì được cho; thường thích bố thí, hoan hỷ không bỏn sẻn, không mong báo đáp. Đối với tâm niệm không cho mà lấy, vị ấy đã tịnh trừ.</p>
-<span class="kinh-cite">MA 63 - T26 0499b04–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 1
 
-Hai nét cuối là điểm riêng, gắn liền với nghề gốm và với lý do vị ấy không xuất gia. Thứ nhất, **trọn đời không cầm cuốc đào đất** — chỉ lấy đất ở bờ đê sập hoặc do chuột đào lên để làm đồ gốm, rồi để gốm đó cho người cần tự đổi lấy bằng đậu, lúa.
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn và đại chúng Tỳ-kheo cùng đi trên đường; giữa đường, Ngài mỉm cười rạng rỡ. Tôn giả A-nan thấy Thế Tôn mỉm cười, liền chắp tay hướng về Thế Tôn và bạch:</p>
+<p class="viet">“Bạch Thế Tôn, do nhân duyên gì Thế Tôn mỉm cười? Các Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, nếu không có nhân duyên gì, thì không bao giờ cười suông. Con mong nghe được ý nghĩa ấy.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn bảo:</p>
+<p class="viet">“Này A-nan, chính trong xứ sở này, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, ngồi tại nơi đây mà nói pháp cho các đệ tử.”</p>
+<p class="viet">Lúc đó Tôn giả A-nan, ngay tại chỗ ấy, liền nhanh chóng trải chỗ ngồi, chắp tay hướng về Thế Tôn và bạch:</p>
+<p class="viet">“Bạch Thế Tôn, cúi mong Thế Tôn cũng ngồi nơi đây mà nói pháp cho các đệ tử. Như vậy, chỗ này là sở hành của hai Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn ngồi xuống trên chỗ mà Tôn giả A-nan đã trải. Sau khi ngồi xuống Ngài bảo:</p>
+<p class="viet">“A-nan, ở trong xứ sở này, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, có giảng đường. Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, sau khi ngồi ở trong đó, bèn giảng pháp cho các đệ tử nghe. Này A-nan, trong xứ sở này, xưa kia có thôn ấp, tên là Tì-bà-lăng-kỳ, giàu có cùng cực, dân chúng đông đúc. Này A-nan, trong thôn ấp Tì-bà-lăng-kỳ, có Bà-la-môn đại trưởng giả tên là Vô Nhuế, giàu có tột đỉnh, của cải vô lượng, sản nghiệp chăn nuôi, không thể tính toán, phong hộ, thực ấp đầy đủ mọi thứ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Không đào đất, để gốm cho người tự đổi - MA 63 ¶30</div><div class="kinh-body">
-<p class="han">難提波羅陶師盡形壽手離鏵鍬，不自掘地，亦不教他，若水岸崩土及鼠傷土，取用作器，舉著一面，語買者曰：『汝等若有豌豆、稻、麥、大小麻豆、豍豆、芥子，瀉已持器去，隨意所欲。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nan đề ba la đào sư tận hình thọ thủ ly hoa thiêu, bất tự quật địa, diệc bất giáo tha, nhược thủy ngạn băng thổ cập thử thương thổ, thủ dụng tác khí, cử trước nhất diện, ngữ mãi giả viết: ‘Nhữ đẳng nhược hữu uyển đậu, đạo, mạch, đại tiểu ma đậu, tỳ đậu, giới tử, tả dĩ trì khí khứ, tùy ý sở dục.</p>
-<p class="viet">Này A-nan, thợ gốm Nan-đề-bà-la trọn đời tay không cầm cuốc, không tự tay đào đất, cũng không bảo người khác đào; nếu đất ở đê chận nước lở ra, hoặc đất do chuột đào lên thì ông lấy làm đồ gốm, rồi đưa ra cho người mua thấy và nói rằng: ‘Các ngài, nếu có đậu oản, gạo giẻ, lúa mạch, đậu ma lớn nhỏ, đậu bệ và hạt cải, sau khi trút xuống rồi, ngài cứ mang gốm này mà đi, tùy theo ý muốn</p>
-<span class="kinh-cite">MA 63 - T26 0499c27–0500a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+Trên đường du hành, Đức Thế Tôn mỉm cười; Tôn giả A-nan hỏi duyên cớ. Ngài cho biết chính nơi đây Đức Ca-diếp Như Lai từng ngồi thuyết pháp. Tôn giả A-nan trải chỗ ngồi thỉnh Ngài cũng thuyết pháp nơi ấy, để chỗ này là sở hành của hai Đức Như Lai.
 
-Thứ hai, **trọn đời hầu hạ cha mẹ mù loà** — chi tiết sẽ thành bản lề của cả bài kinh.
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Nuôi cha mẹ mù loà - MA 63 ¶31</div><div class="kinh-body">
-<p class="han">難提波羅陶師盡形壽供侍父母，父母無目，唯仰於人，是故供侍。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nan đề ba la đào sư tận hình thọ cúng thị phụ mẫu, phụ mẫu vô mục, duy ngưỡng ư nhân, thị cố cúng thị.</p>
-<p class="viet">Này A-nan, thợ gốm Nan-đề-bà-la trọn đời hầu hạ cha mẹ, cha mẹ mù lòa chỉ trông cậy vào vị ấy; cho nên ông phải hầu hạ.</p>
-<span class="kinh-cite">MA 63 - T26 0500a03–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, Bà-la-môn đại trưởng giả Vô Nhuế có người con tên là Ưu đa-la Ma-nạp, được cha mẹ nuông chìu, giòng dõi thuần chủng, cho đến bảy đời cha mẹ, chủng tộc không tuyệt, đời đời không pha tạp, học rộng, nghe nhiều, đọc hết bốn điển kinh, thấu triệt nhân duyên, chánh văn, hí là năm, cùng với cú pháp và thuyết văn.</p>
+<p class="viet">“Này A-nan, đồng tử Ưu-đa-la có người bạn lành làm thợ đồ gốm tên là Nan-đề-bà-la thường được đồng tử Ưu-đa-la yêu thương, tưởng nhớ, ưa gặp gỡ không chán.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<img src="/images/posts/ma63-pham-hanh-v1.webp" alt="Sơ đồ phẩm hạnh thợ gốm Nan-đề-bà-la trong Kinh Tì-bà-lăng-kỳ (MA63): quy y, giữ giới, không đào đất, nuôi cha mẹ mù" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+Đức Phật kể: thuở ấy ở thôn Tì-bà-lăng-kỳ có đồng tử Ưu-đa-la, con Bà-la-môn Vô Nhuế, dòng dõi thuần chủng, và bạn thân của Ưu-đa-la là thợ gốm Nan-đề-bà-la.
 
-### Bảng tổng hợp các nét giới
+### Đoạn 3
 
-| # | Nét | Chi tiết trong kinh |
-|---|---|---|
-| 1 | Quy y Tam Bảo, vô nghi | quy y Phật – Pháp – Tăng; không nghi Ba ngôi tôn quý; không nghi Khổ, Tập, Diệt, Đạo; có tín – giới – văn – thí – tuệ |
-| 2 | Không sát sanh | xả đao gậy, biết tàm quý, có tâm từ bi, lợi ích cả loài côn trùng |
-| 3 | Không lấy của không cho | cái gì cho mới lấy; thường bố thí, hoan hỷ không bỏn sẻn, không mong báo đáp |
-| 4 | Phi phạm hạnh | lìa dục, đoạn dâm, siêng tu phạm hạnh |
-| 5 | Không nói dối | nói chân thật, an trú sự thật, không lừa dối thế gian |
-| 6 | Không nói hai lưỡi | không phá hoại, ai chia lìa thì làm cho hoà hợp, không lập bè đảng |
-| 7 | Không nói thô ác | bỏ lời thô bạo trái tai; nói lời hoà nhã, lọt tai, khiến người an lạc |
-| 8 | Không nói phù phiếm (ỷ ngữ) | nói đúng lúc, nói pháp, nói nghĩa, nói về tịch tĩnh |
-| 9 | Không kinh doanh buôn bán | xả đong lường đấu hộc, không lừa đo, không vì lợi nhỏ mà gạt người |
-| 10 | Không nhận đàn bà goá, đồng nữ | tịnh trừ tâm niệm ấy |
-| 11 | Không nhận nô tỳ | tịnh trừ tâm niệm ấy |
-| 12 | Không nhận voi, ngựa, trâu, dê | tịnh trừ tâm niệm ấy |
-| 13 | Không nhận gà, heo | tịnh trừ tâm niệm ấy |
-| 14 | Không nhận ruộng đất, quán xá | tịnh trừ tâm niệm ấy |
-| 15 | Không nhận nếp, lúa, đậu sống | tịnh trừ tâm niệm ấy |
-| 16 | Không uống rượu | tịnh trừ tâm niệm ấy |
-| 17 | Không dùng giường sang, cao rộng | tịnh trừ tâm niệm ấy |
-| 18 | Không đeo vòng hoa, chuỗi ngọc, thoa hương, đánh phấn | tịnh trừ tâm niệm ấy |
-| 19 | Không ca múa, xướng hát, đến nghe xem | tịnh trừ tâm niệm ấy |
-| 20 | Không nhận vàng, bạc, châu báu | tịnh trừ tâm niệm ấy |
-| 21 | Không ăn quá giữa trưa | thường ăn một bữa, không ăn ban đêm, học hạnh ăn đúng thời |
-| 22 | Không đào đất | chỉ lấy đất đê sập / chuột đào, để gốm cho người tự đổi gạo đậu |
-| 23 | Nuôi cha mẹ mù loà | cha mẹ chỉ trông cậy vào vị ấy nên phải hầu hạ |
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, thợ đồ gốm Nan-đề-bà-la quy y Phật, Pháp và Chúng Tỳ-kheo, không nghi ngờ Ba ngôi tôn quý, không nghi hoặc Khổ, Tập, Diệt, Đạo; có tín, có giới, học rộng, ưa bố thí, thành tựu trí tuệ; xa lìa sát sanh, đoạn trừ sự sát sanh, xả bỏ đao gậy, biết tàm, biết quý, có tâm từ bi, làm lợi ích tất cả cho đến loài côn trùng. Đối với tâm niệm sát sanh, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa lấy của không cho, đoạn trừ việc không cho mà lấy, cái gì cho mới lấy, vui lòng nhận những gì được cho; thường thích bố thí, hoan hỷ không bỏn sẻn, không mong báo đáp. Đối với tâm niệm không cho mà lấy, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa phi phạm hạnh, đoạn trừ phi phạm hạnh, siêng tu phạm hạnh, tinh tấn tu diệu hạnh, thanh tịnh, không cấu uế, lìa dục, đoạn dâm; đối với tâm niệm phi phạm hạnh, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ đồ gốm Nan-đề-bà-la xa lìa nói dối, đoạn trừ nói dối, nói chân thật, ưa chân thật, an trú nơi sự chân thật không chút di động, hoàn toàn đáng tin cậy, không lừa dối thế gian. Đối với tâm niệm nói dối, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi, tu hạnh không nói hai lưỡi, không phá hoại ai, không nghe chuyện người này rồi mách lại người kia, xúi dục phá hoại người này, không nghe chuyện người kia, rồi mách lại người này, xúi dục phá hoại người kia, ai chia lìa thì làm cho hòa hợp, ai hòa hợp thì làm cho hoan hỷ, không lập bè đảng, không ưa bè đảng, không khen ngợi bè đảng. Đối với tâm niệm nói hai lưỡi, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa lời nói thô ác, đoạn trừ lời nói thô ác. Nếu có những lời thô bạo, hung ác, trái tai, khiến mọi người không hoan hỷ, mọi người không thương mến, khiến người khác khổ não, không được định tĩnh, vị ấy đoạn trừ lời nói như vậy. Nếu có những lời hòa nhã, nhu thuận, lọt tai, vừa lòng, khiến được hoan hỷ, được mến thương, khiến người khác an lạc, âm thanh rõ ràng, không làm người sợ, khiến người khác định tĩnh, vị ấy nói những lời như vậy. Đối với tâm niệm ưa nói thô ác, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm, nói đúng lúc, nói chân thật, nói về pháp, nói về nghĩa, nói về tịch tĩnh, nói về việc ưa thích tịch tĩnh, nói việc thuận thời, thích hợp, khéo dạy, khéo quở trách. Đối với tâm niệm ưa nói ỷ bgữ, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc kinh doanh buôn bán, đoạn trừ việc kinh doanh buôn bán, xả bỏ đong lường và đấu hộc, xả bỏ việc nhận hàng hóa, không cột trói người, không trông mong sự đo lường tà vạy, không vì chút lợi nhỏ mà lấn lướt, lừa dối người. Đối với tâm niệm kinh doanh buôn bán, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa nhận đàn bà góa, đồng nữ, đoạn trừ việc nhận đàn bà góa, đồng nữ; đối với tâm niệm nhận đàn bà góa, đồng nữ, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc nhận nô tỳ, đoạn trừ việc nhận nô tỳ. Đối với tâm niệm nhận nô tỳ, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc nhận voi, ngựa, trâu, dê, đoạn trừ việc nhận voi, ngựa, trâu, dê. Đối với tâm niệm nhận voi, ngựa, trâu, dê vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc nhận gà, heo, đoạn trừ việc nhận gà, heo. Đối với tâm niệm nhận gà, heo, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc nhận ruộng đất, quán xá, đoạn trừ việc nhận ruộng đất, quán xá. Đối với tâm niệm nhận ruộng đất, quán xá, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc nhận nếp, lúa, đậu sống, đoạn trừ việc nhận nếp, lúa, đậu sống. Đối với tâm niệm nhận nếp, lúa, đậu sống, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc uống rượu, đoạn trừ việc uống rượu. Đối với tâm niệm uống rượu, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc dùng giường sang, cao rộng, đoạn trừ việc dùng giường sang, cao rộng. Đối với tâm niệm dùng giường sang, cao rộng, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc đeo vòng hoa, đeo chuỗi ngọc, thoa hương, đánh phấn, đoạn trừ việc đeo vòng hoa, chuỗi ngọc, thoa hương, đánh phấn. Đối với tâm niệm đeo vòng hoa, chuỗi ngọc, thoa hương, đánh phấn, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc ca múa, xướng hát hoặc đến nghe, xem, đoạn trừ việc ca múa, xướng hát hoặc đến nghe, xem. Đối với tâm niệm ca múa, xướng hát và đến xem, nghe, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la xa lìa việc nhận vàng, bạc, châu báu, đoạn trừ việc nhận vàng, bạc, châu báu. Đối với tâm niệm nhận vàng, bạc, châu báu, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la lìa việc ăn quá giữa trưa, đoạn trừ việc ăn quá giữa trưa, thường ăn một bữa, không ăn ban đêm, học hạnh ăn đúng thờ. Đối với tâm niệm ăn quá giữa trưa, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la trọn đời tay không cầm cuốc, không tự tay đào đất, cũng không bảo người khác đào; nếu đất ở đê chận nước lở ra, hoặc đất do chuột đào lên thì ông lấy làm đồ gốm, rồi đưa ra cho người mua thấy và nói rằng: ‘Các ngài, nếu có đậu oản, gạo giẻ, lúa mạch, đậu ma lớn nhỏ, đậu bệ và hạt cải, sau khi trút xuống rồi, ngài cứ mang gốm này mà đi, tùy theo ý muốn ’.</p>
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la trọn đời hầu hạ cha mẹ, cha mẹ mù lòa chỉ trông cậy vào vị ấy; cho nên ông phải hầu hạ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Nan-đề-bà-la nắm tóc kéo bạn đi gặp Phật
+Thợ gốm Nan-đề-bà-la quy y Tam bảo, có tín, có giới. Ông xa lìa trộm cắp, phi phạm hạnh, các lời nói sai, buôn bán, nhận nô tỳ, súc vật, ruộng đất, vàng bạc, rượu, giường cao, hương hoa, ca múa, ăn phi thời; không tự đào đất, và trọn đời phụng dưỡng cha mẹ mù lòa.
 
-Một sáng, Nan-đề-bà-la đến gặp Phật Ca-diếp nghe pháp rồi ra về. Giữa đường, ông gặp Ưu-đa-la đang cưỡi xe ngựa trắng cùng năm trăm đồng tử ra khu rừng để dạy họ đọc sách Bà-la-môn. Nan-đề-bà-la rủ bạn cùng đi lễ Phật, nhưng Ưu-đa-la gạt phắt: thấy "Sa-môn trọc đầu" làm gì, đạo ấy khó chứng đắc. Không lay chuyển được bằng lời, người thợ gốm chuyển sang hành động chưa từng có với kẻ dưới giai cấp mình: **túm lấy chỏm tóc kéo bạn xuống xe**.
+### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">"Sa-môn trọc đầu" và cái nắm tóc - MA 63 ¶36–38</div><div class="kinh-body">
-<p class="han">我不欲見禿頭沙門，禿沙門不應得道，道難得故。』於是，難提波羅陶師捉優多羅童子頭髻，牽令下車。於是，優多羅童子便作是念：『此難提波羅陶師常不調戲，不狂不癡，今捉我頭髻，必當有以。』念已，語曰：『難提波羅！我隨汝去，我隨汝去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất dục kiến thốc đầu Sa-môn, thốc Sa-môn bất ưng đắc đạo, đạo nan đắc cố.’ Ư thị, nan đề ba la đào sư tróc Ưu-đa-la đồng tử đầu kế, khiên lệnh hạ xa. Ư thị, Ưu-đa-la đồng tử tiện tác thị niệm: ‘Thử nan đề ba la đào sư thường bất điều hí, bất cuồng bất si, kim tróc ngã đầu kế, tất đương hữu dĩ.’ Niệm dĩ, ngữ viết: ‘Nan đề ba la! Ngã tùy nhữ khứ, ngã tùy nhữ khứ.</p>
-<p class="viet">—Này anh Nan-đề-bà-la, tôi không muốn thấy Sa-môn trọc đầu. Sa-môn trọc đầu không thể đắc đạo, vì đạo khó chứng đắc.</p>
-<p class="viet">Rồi thì, thợ gốm Nan-đề-bà-la túm lấy chỏm tóc của đồng tử Ưu-đa-la kéo xuống xe. Lúc đó đồng tử Ưu-đa-la nghĩ: ‘Anh thợ gốm Nan-đề-bà-la này không bỡn cợt, không khùng, không si, nay kéo tóc mình chắc có điều gì?’ Nghĩ xong liền bảo:</p>
-<p class="viet">—Này anh Nan-đề-bà-la, tôi đi theo anh, tôi đi theo anh!</p>
-<span class="kinh-cite">MA 63 - T26 0500a21–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, thợ gốm Nan-đề-bà-la vào một sáng sớm, đi đến trước Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác. Khi đến nơi, ông đảnh lễ Ngài, rồi ngồi qua một bên. Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp cho ông, khuyến phát, làm cho khát ngưỡng, thành tựu tâm hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho vị ấy, khuyến phát, làm cho khát ngưỡng, thành tựu tâm hoan hỷ xong, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác ngồi im lặng.</p>
+<p class="viet">“Này A-nan, sau khi được Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp, khuyến phát, làm cho khát ngưỡng, thành tựu tâm hoan hỷ rồi, thợ gốm Nan-đề-bà-la từ chỗ ngồi đứng dậy, đảnh lễ dưới chân Ngài, đi quanh ba vòng, rồi lui ra.</p>
+<p class="viet">“Bấy giờ đồng tử Ưu-đa-la cưỡi xe ngựa trắng, cùng với năm trăm đồng tử nữa, vào lúc vừa sáng, từ thôn ấp Tì-bà-lăng-kỳ ra đi, đến một khu rừng, muốn giáo hóa các đệ tử từ nhiều nước đến, dạy chúng đọc sách Bà-la-môn. Bấy giờ đồng tử Ưu-đa-la từ xa trông thấy thợ gốm Nan-đề-bà-la đi đến, liền hỏi:</p>
+<p class="viet">“—Nan-đề-bà-la, anh từ đâu đến?”</p>
+<p class="viet">“Nan-đề-bà-la đáp:</p>
+<p class="viet">“—Hôm nay tôi từ chỗ Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác. Sau khi cúng dường lễ bái Ngài xong, tôi đến đây. Này Ưu-đa-la, bạn có thể cùng với tôi đến chỗ Đức Ca-diếp Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác để cúng dường, lễ bái Ngài?</p>
+<p class="viet">“Khi ấy, đồng tử Ưu-đa-la đáp:</p>
+<p class="viet">“—Này anh Nan-đề-bà-la, tôi không muốn thấy Sa-môn trọc đầu. Sa-môn trọc đầu không thể đắc đạo, vì đạo khó chứng đắc.</p>
+<p class="viet">“Rồi thì, thợ gốm Nan-đề-bà-la túm lấy chỏm tóc của đồng tử Ưu-đa-la kéo xuống xe. Lúc đó đồng tử Ưu-đa-la nghĩ: ‘Anh thợ gốm Nan-đề-bà-la này không bỡn cợt, không khùng, không si, nay kéo tóc mình chắc có điều gì?’ Nghĩ xong liền bảo:</p>
+<p class="viet">“—Này anh Nan-đề-bà-la, tôi đi theo anh, tôi đi theo anh!</p>
+<p class="viet">“Bấy giờ Nan-đề-bà-la hoan hỷ nói rằng:</p>
+<p class="viet">“—Lành thay, chúng ta đi!</p>
+<p class="viet">“Thợ gốm Nan-đề-bà-la và đồng tử Ưu-đa-la cùng nhau đến chỗ Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác. Đến nơi, hai người đảnh lễ rồi ngồi qua một bên. Thợ gốm Nan-đề-bà-la bạch Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác rằng:</p>
+<p class="viet">“—Bạch Thế Tôn, đồng tử Ưu-đa-la này là bạn của con. Bạn này thường ưa đến thăm, thường thích đến thăm con, không hề nhàm chán, nhưng không có lòng tin và cung kính đối với Thế Tôn. Mong Thế Tôn khéo léo thuyết pháp cho bạn con, hoan hỷ, khởi lòng tin và cung kính.”</p>
+<p class="viet">“Bấy giờ Đức Ca-diếp Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác thuyết pháp cho thợ gốm Nan-đề-bà-la và đồng tử Ưu-đa-la, khuyến khích, phát khởi lòng ngưỡng mộ, thành tựu tâm hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho hai vị ấy, khuyến phát, làm cho khát ngưỡng, thành tựu tâm hoan hỷ xong, Đức Thế Tôn ngồi im lặng. Bấy giờ, sau khi được Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp, khuyến phát, làm cho khát ngưỡng, thành tựu tâm hoan hỷ, hai vị liền từ chỗ ngồi đứng dậy, đảnh lễ dưới chân Ngài, đi quanh ba vòng, rồi lui ra.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Cái nắm tóc ấy khiến Ưu-đa-la khựng lại: người bạn thợ gốm vốn không bỡn cợt, không khùng, nay dám kéo tóc mình thì hẳn "có điều gì". Đến nơi, Nan-đề-bà-la thưa với Phật Ca-diếp, xin Ngài thuyết pháp cho người bạn chưa có lòng tin.
+Nan-đề-bà-la rủ Ưu-đa-la đến gặp Đức Ca-diếp Như Lai; Ưu-đa-la chê Sa-môn trọc đầu không thể đắc đạo. Nan-đề-bà-la nắm chỏm tóc kéo bạn xuống xe; Ưu-đa-la biết bạn có ý nghiêm túc nên đi theo, và cả hai được nghe pháp.
 
-<div class="kinh"><div class="kinh-head">Xin Phật thuyết pháp cho bạn - MA 63 ¶40</div><div class="kinh-body">
-<p class="han">此優多羅童子是我朋友，彼常見愛，常喜見我，無有厭足。彼於世尊無信敬心，唯願世尊善為說法，令彼歡喜得信敬心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử Ưu-đa-la đồng tử thị ngã bằng hữu, bỉ thường kiến ái, thường hỷ kiến ngã, vô hữu yếm túc. Bỉ ư Thế Tôn vô tín kính tâm, duy nguyện Thế Tôn thiện vị thuyết pháp, lệnh bỉ hoan hỷ đắc tín kính tâm.</p>
-<p class="viet">—Bạch Thế Tôn, đồng tử Ưu-đa-la này là bạn của con. Bạn này thường ưa đến thăm, thường thích đến thăm con, không hề nhàm chán, nhưng không có lòng tin và cung kính đối với Thế Tôn. Mong Thế Tôn khéo léo thuyết pháp cho bạn con, hoan hỷ, khởi lòng tin và cung kính.”</p>
-<span class="kinh-cite">MA 63 - T26 0500b01–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 5
 
-## Ưu-đa-la xin xuất gia
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lúc trở về, đi chưa bao xa, đồng tử Ưu-đa-la lại hỏi:</p>
+<p class="viet">“—Này anh Nan-đề-bà-la, anh đã được nghe pháp vi diệu như thế từ Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tại sao anh còn ở nhà, không thể lìa bỏ để học Thánh đạo?</p>
+<p class="viet">“Bấy giờ thợ gốm Nan-đề-bà-la đáp:</p>
+<p class="viet">“—Này Ưu-đa-la, chính bạn đã biết tôi phải trọn đời hầu hạ, nuôi nấng cha mẹ; vì cha mẹ tôi mù lòa, chỉ trông cậy ở mình tôi. Tôi vì hầu hạ phụng dưỡng cha mẹ vậy.</p>
+<p class="viet">“Bấy giờ đồng tử Ưu-đa-la hỏi:</p>
+<p class="viet">“—Này Nan-đề-bà-la, tôi có thể theo Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác xuất gia học đạo, thọ giới Cụ túc, làm Tỳ-kheo, tu hành phạm hạnh được chăng?</p>
+<p class="viet">“Sau đó, thợ gốm Nan-đề-bà-la và đồng tử Ưu-đa-la từ nơi ấy quay trở lại chỗ Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác. Đến nơi, họ đảnh lễ Ngài, rồi ngồi qua một bên. Thợ gốm Nan-đề-bà-la bạch Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác rằng:</p>
+<p class="viet">“—Bạch Thế Tôn, đồng tử Ưu-đa-la này trở về chưa bao xa, lại hỏi con rằng: ‘Này anh Nan-đề-bà-la, từ Đức Ca-diếp Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác, anh được nghe pháp vi diệu như thế; tại sao anh còn ở nhà, không thể lìa bỏ để học Thánh đạo?’ Bạch Thế Tôn, con đã trả lời rằng: ‘Chính bạn đã rõ, tôi phải trọn đời hầu hạ, phụng dưỡng cha mẹ. Cha mẹ tôi mù lòa, chỉ trông cậy vào một mình tôi. Như vậy, tôi phải hầu hạ, phụng dưỡng cha mẹ’. Ưu-đa-la lại hỏi: ‘Này anh Nan-đề-bà-la, tôi có thể theo Đức Ca-diếp Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác, xuất gia học đạo, thọ cụ túc giới, làm Tỳ-kheo, tu hành phạm hạnh được không?’ Bạch Thế Tôn, mong Ngài độ cho bạn con xuất gia, học đạo, truyền trao giới Cụ túc cho bạn con được làm Tỳ-kheo.</p>
+<p class="viet">“Đức Ca-diếp Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác im lặng nhận lời của Nan-đề-bà-la. Sau khi biết Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác im lặng nhận lời, thợ gốm Nan-đề-bà-la từ chỗ ngồi đứng dậy, đảnh lễ dưới chân Ngài, đi quanh ba vòng rồi lui ra.</p>
+<p class="viet">“Sau khi Nan-đề-bà-la đi chưa bao lâu, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác độ cho đồng tử Ưu-đa-la xuất gia, học đạo, truyền trao giới Cụ túc. Sau khi cho Ưu-đa-la xuất gia, cho thọ cụ túc xong, Ngài ở thôn ấp Tì-bà-lăng-kỳ vài ngày, rồi mang y, cầm bát cùng với đại chúng Tỳ-kheo trú, muốn đến ấp Ba-la-nại, nước Ca-tư. Đến Ba-la-nại, Ngài trú trong vườn Lộc dã tại Tiên nhân trú xứ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Trên đường về, chính Ưu-đa-la — người vừa còn khinh miệt — lại hỏi bạn: nghe pháp vi diệu như thế rồi, sao anh còn ở nhà mà không xuất gia? Câu đáp của Nan-đề-bà-la là bản lề của cả kinh: vì phải trọn đời hầu hạ cha mẹ mù loà. Thế là Ưu-đa-la quyết định tự mình xuất gia.
+Trên đường về, Ưu-đa-la hỏi sao bạn không xuất gia; Nan-đề-bà-la đáp vì phải phụng dưỡng cha mẹ mù lòa. Ưu-đa-la xin xuất gia, được Nan-đề-bà-la đưa trở lại, và Đức Ca-diếp Như Lai độ cho thọ giới Cụ túc.
 
-<div class="kinh"><div class="kinh-head">Vì sao không xuất gia — gánh hiếu dưỡng - MA 63 ¶43–44</div><div class="kinh-body">
-<p class="han">汝從迦葉如來、無所著、等正覺得聞如是微妙之法，何意住家？不能捨離學聖道耶？』於是，難提波羅陶師答曰：『優多羅！汝自知我盡形壽供養父母，父母無目，唯仰於人，我以供養侍父母故。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ tùng Ca-diếp Như Lai, Vô Sở Trước, đẳng chính giác đắc văn như thị vi diệu chi pháp, hà ý trụ gia? Bất năng xả ly học thánh đạo da?’ Ư thị, nan đề ba la đào sư đáp viết: ‘Ưu-đa-la! Nhữ tự tri ngã tận hình thọ cúng dường phụ mẫu, phụ mẫu vô mục, duy ngưỡng ư nhân, ngã dĩ cúng dường thị phụ mẫu cố.</p>
-<p class="viet">—Này anh Nan-đề-bà-la, anh đã được nghe pháp vi diệu như thế từ Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tại sao anh còn ở nhà, không thể lìa bỏ để học Thánh đạo?</p>
-<p class="viet">—Này Ưu-đa-la, chính bạn đã biết tôi phải trọn đời hầu hạ, nuôi nấng cha mẹ; vì cha mẹ tôi mù lòa, chỉ trông cậy ở mình tôi. Tôi vì hầu hạ phụng dưỡng cha mẹ vậy.</p>
-<span class="kinh-cite">MA 63 - T26 0500b12–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 6
 
-Hai người quay lại gặp Phật Ca-diếp; Nan-đề-bà-la thưa xin Ngài độ cho bạn mình xuất gia. Phật im lặng nhận lời. Sau khi Nan-đề-bà-la về, Phật Ca-diếp độ cho Ưu-đa-la xuất gia, thọ giới Cụ túc; ở lại Tì-bà-lăng-kỳ vài ngày rồi lên đường đến Ba-la-nại nước Ca-tư, trú tại vườn Lộc dã, Tiên nhân trú xứ.
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bấy giờ, vua Giáp-tì nghe Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đang trú trong nước Ca-tư, cùng với đại chúng Tỳ-kheo, đến Ba-la-nại, trú trong vườn Lộc dã tại Tiên nhân xứ. Nghe vậy, Vua bảo người đánh xe:</p>
+<p class="viet">“—Ngươi hãy sửa soạn xe, hôm nay ta muốn đi đến chỗ Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác.</p>
+<p class="viet">“Người đánh xe kia vâng lời Vua bảo liền sửa soạn xa giá, sửa soạn xong, tâu với vua rằng:</p>
+<p class="viet">“—Con đã sửa soạn xe đẹp, xin tùy ý Thiên vương.</p>
+<p class="viet">“Vua Giáp-tì, ngồi xe đẹp, từ Ba-la-nại ra đi, đến vườn Lộc dã, chỗ trú xứ Tiên nhơn. Từ xa, vua Giáp-tì nhìn thấy, giữa rừng cây, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác trang nghiêm đẹp đẽ như vầng trăng giữa vòm sao, chói lọi sáng ngời như núi vàng, tướng tốt vẹn toàn, oai nghi lồng lộng, các căn vắng lặng, không bị ngăn che, hoàn toàn tự chế ngự, lắng tâm tĩnh mặc. Sau khi thấy, Vua xuống xe, đi đến chỗ Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đảnh lễ, rồi ngồi qua một bên. Sau khi vua ngồi xuống, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho vua, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ rồi, Ngài ngồi im lặng. Sau khi được Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, khuyến khích khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ rồi, Vua liền đứng dậy, kéo lệch vai áo đang mặc, chắp tay hướng về Phật và bạch:</p>
+<p class="viet">“—Mong Thế Tôn cùng với đại chúng Tỳ-kheo ngày mai nhận lời mời của con!</p>
+<p class="viet">“Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, im lặng nhận lời mời của vua Giáp-bệ. Sau khi biết Đức Như Lai đã im lặng nhận lời, vua cúi đầu đảnh lễ, đi quanh ba vòng rồi lui ra, trở về nhà.</p>
+<p class="viet">“Đêm ấy, Vua hạ lệnh sắp sửa đủ các món ăn, thức uống ngon lành, sạch sẽ, mỹ diệu, với đủ các thức ăn loại cứng, loại mềm. Việc bày biện đã xong ngay đêm ấy. Lúc tảng sáng, vua trải giường ngồi, rồi sai người đến bạch Phật rằng: ‘Bạch Thế Tôn, nay giờ đã đến, thức ăn đã sẵn sàng, mong Thế Tôn đến biết thời’.</p>
+<p class="viet">“Bấy giờ, vào lúc sáng sớm, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác mang y, cầm bát và có chúng Tỳ-kheo theo sau, đi đến nhà của vua Giáp-bệ, ngồi vào chỗ ngồi phía trên chúng Tỳ-kheo. Vua Giáp-bệ thấy Phật và chúng Tỳ-kheo ngồi xong, tự tay múc nước rửa, tự tay bưng hầu các thức ăn, thức uống, đầy đủ các món ngon, sạch, mỹ diệu, khiến các Ngài ăn no. Ăn rồi dọn bát, lấy nước rửa xong, vua lấy ghế nhỏ ngồi riêng một bên để nghe pháp. Vua Giáp-tì ngồi xong, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp cho vua, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho vua, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ xong rồi, Ngài ngồi im lặng. Sau khi được Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ rồi, vua Giáp-tì từ chỗ ngồi đứng dậy, kéo lệch vai áo đang mặc, chắp tay hướng về Đức Như Lai và bạch:</p>
+<p class="viet">“—Mong Thế Tôn và chúng Tỳ-kheo nhận lời của con mà an cư mùa mưa tại Ba-la-nại này. Con xin xây cất năm trăm gian phòng, năm trăm giường nệm và cúng thí câu-chấp, cung cấp nếp trắng và đủ các món thực phẩm thứ vua dùng để cúng dường Ngài và chúng Tỳ-kheo.</p>
+<p class="viet">“Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác bảo vua:</p>
+<p class="viet">“—Thôi, thôi, Đại vương! Chỉ cần có tâm hoan hỷ là đủ.</p>
+<p class="viet">“Ba lần như thế, vua Giáp-tì chắp tay hướng về Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thưa:</p>
+<p class="viet">“—Mong Thế Tôn và chúng Tỳ-kheo nhận lời mời của con mà an cư mùa mưa tại Ba-la-nại này. Con xin xây cất năm trăm gian phòng, năm trăm giường nệm, và cúng thí câu-chấp, cung cấp nếp trắng và các món ăn thực phẩm thứ vua dùng vua để cúng dường Phật và chúng Tỳ-kheo.</p>
+<p class="viet">“Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác cũng ba lần bảo:</p>
+<p class="viet">“—Thôi, thôi, Đại vương! Chỉ cần có tâm hoan hỷ là đủ.</p>
+<p class="viet">“Bấy giờ vua Giáp-tì không nhẫn được, không vừa ý, tâm rất ưu sầu, nghĩ rằng: ‘Đức Ca-diếp Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác không nhận lời mời của ta mà an cư mùa mưa tại Ba-la-nại này cùng với chúng Tỳ-kheo’. Nghĩ xong, Vua bạch Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Ưu-đa-la thọ giới Cụ túc - MA 63 ¶49</div><div class="kinh-body">
-<p class="han">難提波羅去後不久，度優多羅童子出家學道，授與具足，出家學道。授與具足已，於鞞婆陵耆村邑隨住數日，攝持衣鉢，與大比丘眾俱共遊行，欲至波羅㮈迦私國邑，展轉遊行，便到波羅㮈迦私國邑，遊波羅㮈住仙人處鹿野園中。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nan đề ba la khứ hậu bất cửu, độ Ưu-đa-la đồng tử xuất gia học đạo, thụ dữ cụ túc, xuất gia học đạo. Thụ dữ cụ túc dĩ, ư bệ bà lăng kỳ thôn ấp tùy trụ số nhật, nhiếp trì y bát, dữ đại Tỳ-kheo chúng câu cộng du hành, dục chí ba la □ Ca-tư quốc ấp, triển chuyển du hành, tiện đáo ba la □ Ca-tư quốc ấp, du ba la □ trụ tiên nhân xứ lộc dã viên trung.</p>
-<p class="viet">Sau khi Nan-đề-bà-la đi chưa bao lâu, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác độ cho đồng tử Ưu-đa-la xuất gia, học đạo, truyền trao giới Cụ túc. Sau khi cho Ưu-đa-la xuất gia, cho thọ cụ túc xong, Ngài ở thôn ấp Tì-bà-lăng-kỳ vài ngày, rồi mang y, cầm bát cùng với đại chúng Tỳ-kheo trú, muốn đến ấp Ba-la-nại, nước Ca-tư. Đến Ba-la-nại, Ngài trú trong vườn Lộc dã tại Tiên nhân trú xứ.</p>
-<span class="kinh-cite">MA 63 - T26 0500c07–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+Vua Giáp-tì đến yết kiến và thỉnh Đức Ca-diếp Như Lai cùng chúng Tỳ-kheo thọ trai, rồi ba lần xin Ngài an cư mùa mưa tại Ba-la-nại, hứa xây năm trăm phòng. Đức Ca-diếp Như Lai đều từ chối, và vua rất ưu sầu.
 
-## Phật Ca-diếp đến Ba-la-nại, vua Giáp-tì thỉnh trai
+### Đoạn 7
 
-Vua Giáp-tì nước Ca-tư nghe tin Phật Ca-diếp đến vườn Lộc dã liền truyền sửa soạn xe đẹp, ra tận nơi yết kiến. Từ xa, vua thấy giữa rừng cây một dung nghi "như vầng trăng giữa vòm sao, chói lọi như núi vàng".
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“—Bạch Thế Tôn, có kẻ bạch y tại gia nào phụng sự Thế Tôn giống con chăng?</p>
+<p class="viet">“Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đáp:</p>
+<p class="viet">“—Có, và ở tại thôn Tì-bà-lăng-kỳ giàu có, hoan lạc tột cùng, nhân dân đông đúc, thuộc lãnh thổ của Đại vương. Này Đại vương, ở trong thôn Tì-bà-lăng-kỳ ấy có thợ gốm Nan-đề-bà-la. Đại vương, thợ gốm Nan-đề-bà-la quy y Phật, Pháp và chúng Tỳ-kheo, không hoài nghi Ba ngôi báu, không nghi hoặc Khổ, Tập, Diệt, Đạo, có tín, trì giới, học rộng, ưa bố thí, thành tựu trí tuệ, xa lìa sát sanh, đoạn trừ sát sanh, xả bỏ dao gậy, biết hổ thẹn, có tâm từ bi, làm lợi ích cho đến cả tất cả loài côn trùng. Đối với tâm niệm sát sanh vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa lấy của không cho, đoạn trừ việc không cho mà lấy, cái gì cho mới lấy, vui lòng nhận những gì được cho; thường thích bố thí, hoan hỷ không bỏn xẻn, không mong báo đáp. Đối với tâm niệm không cho mà lấy, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa phi phạm hạnh, đoạn trừ phi phạm hạnh, siêng tu phạm hạnh, tinh tấn tu diệu hạnh, thanh tịnh, không cấu uế, lìa dục, đoạn dâm. Đối với tâm niệm phi phạm hạnh, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ đồ gốm Nan-đề-bà-la xa lìa nói dối, đoạn trừ nói dối, nói chân thật, ưa chân thật, an trú nơi sự chân thật không chút di động, hoàn toàn đáng tin cậy, không lừa dối thế gian. Đối với tâm niệm nói dối, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi, tu hạnh không nói hai lưỡi, không phá hoại ai, không nghe chuyện người này rồi mách lại người kia, xúi dục phá hoại người này, không nghe chuyện người kia, rồi mách lại người này, xúi dục phá hoại người kia, ai chia lìa thì làm cho hòa hợp, ai hòa hợp thì làm cho hoan hỷ, không lập bè đảng, không ưa bè đảng, không khen ngợi bè đảng. Đối với tâm niệm nói hai lưỡi, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa lời nói thô ác, đoạn trừ lời nói thô ác. Nếu có những lời thô bạo, hung ác, trái tai, khiến mọi người không hoan hỷ, mọi người không thương mến, khiến người khác khổ não, không được định tĩnh, vị ấy đoạn trừ lời nói như vậy. Nếu có những lời hòa nhã, nhu thuận, lọt tai, vừa lòng, khiến được hoan hỷ, được mến thương, khiến người khác an lạc, âm thanh rõ ràng, không làm người sợ, khiến người khác định tĩnh, vị ấy nói những lời như vậy. Đối với tâm niệm ưa nói thô ác, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm, nói đúng lúc, nói chân thật, nói về pháp, nói về nghĩa, nói về tịch tĩnh, nói về việc ưa thích tịch tĩnh, nói việc thuận thời, thích hợp, khéo dạy, khéo quở trách. Đối với tâm niệm ưa nói phù phiếm, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc kinh doanh buôn bán, đoạn trừ việc kinh doanh buôn bán, xả bỏ đong lường và đấu hộc, xả bỏ việc nhận hàng hóa, không cột trói người, không trông mong sự đo lường tà vạy, không vì chút lợi nhỏ mà lấn lướt, lừa dối người. Đối với tâm niệm kinh doanh buôn bán, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa nhận đàn bà góa, đồng nữ, đoạn trừ việc nhận đàn bà góa, đồng nữ. Đối với tâm niệm nhận đàn bà góa, đồng nữ, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc nhận nô tỳ, đoạn trừ việc nhận nô tỳ. Đối với tâm niệm nhận nô tỳ, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc nhận voi, ngựa, trâu, dê, đoạn trừ việc nhận voi, ngựa, trâu, dê. Đối với tâm niệm nhận voi, ngựa, trâu, dê vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc nhận gà, heo, đoạn trừ việc nhận gà, heo. Đối với tâm niệm nhận gà, heo, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc nhận ruộng đất, quán xá, đoạn trừ việc nhận ruộng đất, quán xá. Đối với tâm niệm nhận ruộng đất, quán xá, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc nhận nếp, lúa, đậu sống, đoạn trừ việc nhận nếp, lúa, đậu sống. Đối với tâm niệm nhận nếp, lúa, đậu sống, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc uống rượu, đoạn trừ việc uống rượu. Đối với tâm niệm uống rượu, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc dùng giường sang, cao rộng, đoạn trừ việc dùng giường sang, cao rộng. Đối với tâm niệm dùng giường sang, cao rộng, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc đeo vòng hoa, đeo chuỗi ngọc, thoa hương, đánh phấn, đoạn trừ việc đeo vòng hoa, chuỗi ngọc, thoa hương, đánh phấn. Đối với tâm niệm đeo vòng hoa, chuỗi ngọc, thoa hương, đánh phấn, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc ca múa, xướng hát hoặc đến nghe, xem, đoạn trừ việc ca múa, xướng hát hoặc đến nghe, xem. Đối với tâm niệm ca múa, xướng hát và đến xem, nghe, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la xa lìa việc nhận vàng, bạc, châu báu, đoạn trừ việc nhận vàng, bạc, châu báu. Đối với tâm niệm nhận vàng, bạc, châu báu, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la lìa việc ăn quá ngọ, đoạn trừ việc ăn quá ngọ, thường ăn một bữa, không ăn ban đêm, học hạnh ăn đúng thời. Đối với tâm niệm ăn quá ngọ, vị ấy đã tịnh trừ.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la trọn đời tay không cầm cuốc, không tự tay đào đất, cũng không bảo người khác đào; nếu đất ở đê chận nước lở ra, hoặc đất do chuột đào lên thì ông lấy làm đồ gốm đưa ra và nói với người mua rằng: ‘Các ngài, nếu có đậu oản, gạo giẻ, lúa mạch, đậu ma lớn nhỏ, đậu bệ và hạt cải, sau khi trút xuống rồi, ngài cứ mang gốm này mà đi, tùy theo ý muốn’.</p>
+<p class="viet">“Này Đại vương, thợ gốm Nan-đề-bà-la trọn đời hầu hạ cha mẹ, cha mẹ mù lòa chỉ trông cậy vào vị ấy; cho nên vị ấy phải hầu hạ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Vua Giáp-tì thấy Phật giữa rừng - MA 63 ¶54</div><div class="kinh-body">
-<p class="han">頰鞞王遙見樹間迦葉如來、無所著、等正覺，端正姝好，猶星中月，光耀煒曄，晃若金山，相好具足，威神巍巍，諸根寂定，無有蔽礙，成就調御，息心靜默。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Giáp bệ vương dao kiến thụ gian Ca-diếp Như Lai, Vô Sở Trước, đẳng chính giác, đoan chính xu hảo, do tinh trung nguyệt, quang diệu vĩ diệp, hoảng nhược kim sơn, tướng hảo cụ túc, uy thần nguy nguy, chư căn tịch định, vô hữu tế ngại, thành tựu điều ngự, tức tâm tĩnh mặc.</p>
-<p class="viet">Từ xa, vua Giáp-tì nhìn thấy, giữa rừng cây, Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác trang nghiêm đẹp đẽ như vầng trăng giữa vòm sao, chói lọi sáng ngời như núi vàng, tướng tốt vẹn toàn, oai nghi lồng lộng, các căn vắng lặng, không bị ngăn che, hoàn toàn tự chế ngự, lắng tâm tĩnh mặc.</p>
-<span class="kinh-cite">MA 63 - T26 0500c20–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+Vua hỏi có ai tại gia phụng sự Ngài như vua chăng. Đức Ca-diếp Như Lai kể về thợ gốm Nan-đề-bà-la ở Tì-bà-lăng-kỳ với đầy đủ các hạnh trong sạch như trên, và trọn đời phụng dưỡng cha mẹ mù lòa.
 
-Nghe pháp xong, vua thỉnh Phật và chúng Tỳ-kheo thọ trai ngày mai; Phật im lặng nhận lời. Đêm ấy vua sắm đủ các món ăn ngon, sáng ra đích thân dâng cúng, rồi lấy ghế nhỏ ngồi riêng nghe pháp.
+### Đoạn 8
 
-## Ba lần thỉnh an cư mùa mưa, ba lần bị từ chối
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Đại vương, Ta nhớ lúc xưa có lần trú tại thôn ấp Tì-bà-lăng-kỳ. Này Đại vương, bấy giờ vào lúc sáng sớm, Ta mang y, cầm bát vào thôn ấp Tì-bà-lăng-kỳ khất thực; khất thực theo thứ tự, Ta đến nhà thợ gốm Nan-đề-bà-la. Lúc đó, vì bận chút việc, nên Nan-đề-bà-la đi vắng. Đại vương, Ta hỏi cha mẹ Nan-đề-bà-la rằng:</p>
+<p class="viet">“‘—Này Trưởng lão, thợ gốm bây giờ ở đâu?’</p>
+<p class="viet">“Cha mẹ người ấy đáp:</p>
+<p class="viet">“‘—Bạch Thế Tôn, đứa hầu vì bận chút việc nên tạm thời đi khỏi, không ở nhà. Bạch Thiện Thệ, đứa hầu ấy vì bận chút việc nên tạm thời đi khỏi nhà, không có ở nhà. Bạch Thế Tôn, trong rá có cơm gạo tẻ, trong chảo có canh đậu. Mong Thế Tôn thương xót chúng con, lấy dùng theo ý Ngài.</p>
+<p class="viet">“Này Đại vương, Ta liền thọ nhận pháp Uất-đan-viết, lấy cơm canh ở trong rá rồi đi. Thợ gốm Nan-đề-bà-la, sau khi trở về nhà, thấy cơm trong rá còn ít, canh trong chảo giảm bớt, hỏi cha mẹ rằng:</p>
+<p class="viet">“‘—Ai lấy bớt cơm canh?’</p>
+<p class="viet">“Cha mẹ đáp:</p>
+<p class="viet">“‘—Này con, hôm nay Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đến đây khất thực. Ngài lấy cơm và canh trong rá, trong chảo rồi đi’.</p>
+<p class="viet">“Thợ gốm Nan-đề-bà-la nghe xong liền nghĩ rằng: ‘Ta có lợi ích lớn lao, có công đức lớn lao. Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đối với nhà ta, Ngài tùy ý tự tại’. Nhờ đó vị ấy hoan hỷ, ngồi kiết già lắng tâm tịnh mặc suốt bảy ngày, mười lăm ngày sau vẫn còn hoan lạc. Cha mẹ trong gia đình ấy suốt bảy ngày cũng được hoan hỷ.</p>
+<p class="viet">“Lại nữa, này Đại vương, Ta nhớ xưa có lần trú tại thôn ấp Tì-bà-lăng-kỳ, bấy giờ vào lúc sáng sớm, Ta mang y, cầm bát vào thôn Tì-bà-lăng-kỳ khất thực. Khất thực theo thứ tự, ta đến nhà thợ gốm Nan-đề-bà-la. Bấy giờ Nan-đề-bà-la vì bận chút việc nên đi vắng. Này Đại vương, ta hỏi cha mẹ Nan-đề-bà-la rằng:</p>
+<p class="viet">“‘—Này Trưởng lão, thợ gốm bấy giờ ở đâu?’</p>
+<p class="viet">“Hai người ấy đáp:</p>
+<p class="viet">“‘—Bạch Đức Thế Tôn, đứa hầu ấy vì bận chút việc nên tạm thời đi khỏi, không ở nhà. Bạch Đức Thiện Thệ, đứa hầu ấy, vì bận chút việc, đi khỏi một lát, không có ở đây. Bạch Đức Thế Tôn, trong chảo lớn có cơm nếp, trong chảo nhỏ có canh; mong Đức Thế Tôn thương xót chúng con, lấy dùng theo ý của Ngài’.</p>
+<p class="viet">“Này Đại vương, Ta liền thọ nhận pháp Uất-đân-viết, lấy cơm canh trong chảo lớn và chảo nhỏ rồi đi. Sau khi trở về nhà, thợ gốm Nan-đề-bà-la thấy cơm trong chảo lớn còn ít, canh trong chảo nhỏ giảm bớt, hỏi cha mẹ rằng:</p>
+<p class="viet">“‘—Ai lấy cơm trong chảo lớn, lấy canh trong chảo nhỏ?’</p>
+<p class="viet">“Cha mẹ đáp:</p>
+<p class="viet">“‘—Này con, hôm nay Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đến đây khất thực. Ngài lấy cơm trong chảo lớn và chảo nhỏ rồi đi.’</p>
+<p class="viet">“Nghe xong, thợ gốm Nan-đề-bà-la nghĩ rằng: ‘Ta có lợi ích lớn lao, có công đức lớn lao. Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đối với nhà ta, đã tùy ý tự tại’. Nhờ đó, vị ấy hoan hỷ, ngồi kiết già lắng tâm tịnh mặc suốt bảy ngày, mười lăm ngày sau vẫn còn hoan lạc; cha mẹ trong gia đình ấy suốt bảy ngày cũng được hoan lạc.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Thọ trai xong, vua Giáp-tì thỉnh Phật **an cư mùa mưa** ngay tại Ba-la-nại, hứa xây năm trăm gian phòng, năm trăm giường nệm, cúng dường suốt mùa. Phật Ca-diếp từ chối, chỉ đáp một câu: "Thôi, thôi, Đại vương! Chỉ cần có tâm hoan hỷ là đủ." Vua thỉnh đến **ba lần**, Phật vẫn ba lần từ chối. Vua không nhẫn được, tâm rất ưu sầu.
+Ngài kể có lần khất thực đến nhà thợ gốm khi ông vắng, Ngài tự lấy cơm canh mà đi. Nan-đề-bà-la biết chuyện liền hoan hỷ, nghĩ rằng Đức Như Lai đối với nhà mình được tùy ý tự tại; việc ấy xảy ra hai lần.
 
-<div class="kinh"><div class="kinh-head">Lời thỉnh an cư và lời từ chối - MA 63 ¶59–61</div><div class="kinh-body">
-<p class="han">唯願世尊於此波羅㮈受我夏坐，及比丘眾，我為世尊作五百房、五百床褥，及施拘執如此白粳米。王之所食種種諸味，飯飼世尊及比丘眾。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duy nguyện Thế Tôn ư thử ba la □ thọ ngã hạ tọa, cập Tỳ-kheo chúng, ngã vị Thế Tôn tác ngũ bách phòng, ngũ bách sàng nhục, cập thí câu-chấp như thử bạch canh mễ. Vương chi sở thực chủng chủng chư vị, phạn tự Thế Tôn cập Tỳ-kheo chúng.</p>
-<p class="han">止！止！大王！但心喜足。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chỉ! Chỉ! Đại vương! Đãn tâm hỷ túc.</p>
-<p class="viet">—Mong Thế Tôn và chúng Tỳ-kheo nhận lời của con mà an cư mùa mưa tại Ba-la-nại này. Con xin xây cất năm trăm gian phòng, năm trăm giường nệm và cúng thí câu-chấp, cung cấp nếp trắng và đủ các món thực phẩm thứ vua dùng để cúng dường Ngài và chúng Tỳ-kheo.</p>
-<p class="viet">—Thôi, thôi, Đại vương! Chỉ cần có tâm hoan hỷ là đủ.</p>
-<span class="kinh-cite">MA 63 - T26 0501a21–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 9
 
-## Vua hỏi: có đàn tín nào hơn con?
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Đại vương, Ta nhớ xưa kia có lần an cư mùa mưa tại thôn Tì-bà-lăng-kỳ. Bấy giờ Ta mới làm nhà chưa kịp lợp. Nhà làm gốm cũ của thợ gốm Nan-đề-bà-la vừa mới lợp. Này Đại vương, Ta bảo các Tỳ-kheo đang đứng hầu rằng: ‘Các ông hãy đến dở nhà cũ làm đồ gốm của thợ gốm Nan-đề-bà-la đem về lợp nhà Ta’. Tỳ-kheo hầu hạ vâng lời Ta dạy, liền đến nhà của Nan-đề-bà-la và dở nhà cũ làm đồ gốm, bó lại rồi mang về lợp nhà của Ta. Cha mẹ thợ gốm Nan-đề-bà-la nghe dở nhà cũ làm đồ gốm liền hỏi:</p>
+<p class="viet">“‘—Ai dở nhà cũ làm đồ gốm của Nan-đề-bà-la đó?’</p>
+<p class="viet">“Các Tỳ-kheo đáp:</p>
+<p class="viet">“‘—Trưởng lão, chúng tôi là các Tỳ-kheo hầu Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đến dở nhà cũ làm đồ gốm của Nan-đề-bà-la bó lại, mang về lợp nhà của Ngài’.</p>
+<p class="viet">“Cha mẹ của thợ gốm bảo:</p>
+<p class="viet">“‘—Chư Hiền, Chư Hiền hãy đem đi theo ý muốn, không có ai ngăn cản đâu’.</p>
+<p class="viet">“Sau khi trở về, thợ gốm Nan-đề-bà-la thấy nhà cũ làm đồ gốm bị dở, liền hỏi cha mẹ:</p>
+<p class="viet">“‘—Ai dở nhà cũ làm đồ gốm của mình vậy?’</p>
+<p class="viet">“Cha mẹ đáp:</p>
+<p class="viet">“‘—Này con, hôm nay các Tỳ-kheo hầu Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đến dở nhà cũ làm đồ gốm, bó lại, đem về lợp nhà của Ngài’.</p>
+<p class="viet">“Nghe xong, Nan-đề-bà-la nghĩ: ‘Ta có lợi ích lớn, có công đức lớn lao. Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đối với trong nhà ta, đã tùy ý tự tại’.</p>
+<p class="viet">“Vì việc ấy, vị ấy hoan hỷ, ngồi kiết già lắng tâm tĩnh mặc suốt bảy ngày; mười lăm ngày sau vẫn còn hoan lạc. Cha mẹ trong gia đình ấy suốt bảy ngày cũng được hoan lạc.</p>
+<p class="viet">“Này Đại vương, nhà cũ làm đồ gốm của thợ gốm Nan-đề-bà-la suốt bốn tháng mùa mưa hoàn toàn không bị dột. Vì sao như vậy? Vì nhờ oai thần của Phật. Này Đại vương, thợ gốm Nan-đề-bà-la không có điều gì không nhẫn được, không có điều gì không thích thú, nên tâm không ưu sầu, đã nghĩ rằng: ‘Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đối với gia đình ta đã được tùy ý tự tại’.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Ưu sầu vì bị từ chối, vua hỏi một câu rất người: có kẻ bạch y tại gia nào phụng sự Thế Tôn giống con chăng? Phật Ca-diếp đáp: có — chính là thợ gốm Nan-đề-bà-la ở thôn Tì-bà-lăng-kỳ thuộc lãnh thổ của vua.
+Lần khác, các Tỳ-kheo dỡ mái nhà làm gốm của ông để lợp nhà cho Đức Như Lai; ông hoan hỷ, ngồi tĩnh mặc bảy ngày. Suốt bốn tháng mùa mưa, nhà gốm ấy không bị dột nhờ oai thần của Phật.
 
-<div class="kinh"><div class="kinh-head">Có, đó là thợ gốm Nan-đề-bà-la - MA 63 ¶67–69</div><div class="kinh-body">
-<p class="han">頗更有在家白衣，奉事世尊如我者耶？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phả cánh hữu tại gia bạch y, phụng sự Thế Tôn như ngã giả da?</p>
-<p class="han">有，在王境界鞞婆陵耆村極大豐樂，多有人民。大王！彼鞞婆陵耆村中有難提波羅陶師。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu, tại vương cảnh giới bệ bà lăng kỳ thôn cực đại phong lạc, đa hữu nhân dân. Đại vương! Bỉ bệ bà lăng kỳ thôn trung hữu nan đề ba la đào sư.</p>
-<p class="viet">—Bạch Thế Tôn, có kẻ bạch y tại gia nào phụng sự Thế Tôn giống con chăng?</p>
-<p class="viet">—Có, và ở tại thôn Tì-bà-lăng-kỳ giàu có, hoan lạc tột cùng, nhân dân đông đúc, thuộc lãnh thổ của Đại vương. Này Đại vương, ở trong thôn Tì-bà-lăng-kỳ ấy có thợ gốm Nan-đề-bà-la.</p>
-<span class="kinh-cite">MA 63 - T26 0501b07–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 10
 
-Rồi Phật Ca-diếp kể lại cho vua **nguyên vẹn** bảng phẩm hạnh của Nan-đề-bà-la — từng nét một, đúng khuôn "xa lìa X … tịnh trừ tâm" như đã nêu ở phần trên, chỉ đổi lời gọi từ "Này A-nan" sang "Này Đại vương". (Vì đây là đoạn lặp lại y hệt, bài không trích lại toàn bộ; xem [bảng tổng hợp các nét giới](#phẩm-hạnh-của-thợ-gốm-nan-đề-bà-la) ở trên.)
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Đại vương, Đại vương có điều không nhẫn được, có điều không thích thú, nên tâm quá ưu sầu, đã nghĩ rằng: ‘Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác và chúng Tỳ-kheo không nhận lời mời của ta mà an cư mùa mưa tại Ba-la-nại này’.</p>
+<p class="viet">“Bấy giờ Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác thuyết pháp cho vua Giáp-tì, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho vua, khuyến phát, khát ngưỡng, thành tựu tâm hoan hỷ xong, Ngài từ chỗ ngồi đứng dậy và ra đi.</p>
+<p class="viet">“Khi Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác ra đi chưa bao lâu, vua Giáp-bệ hạ lệnh cho người hầu cận: ‘Các ngươi dùng năm trăm cỗ xe chất đầy gạo, nếp và đủ các món thực phẩm của Vua, chở đến nhà thợ gốm Nan-đề-bà-la và nói với Nan-đề-bà-la rằng: ‘Này Nan-đề-bà-la, năm trăm cỗ xe này chất đầy gạo trắng, và đủ các món thực phẩm mà Vua thường dùng, do Vua Giáp-tì bảo chở đến tặng cho ông. Mong ông thương xót; hôm nay xin ông nhận cho’. Lúc đó, người hầu cận vâng lời Vua, lấy năm trăm cỗ xe chất đầy gạo trắng, và đủ các món thực phẩm của vua, chở đến nhà thợ gốm Nan-đề-bà-la. Đến nơi, vị ấy nói:</p>
+<p class="viet">“—Thưa thợ gốm Nan-đề-bà-la, năm trăm cỗ xe này chất đầy gạo trắng, và đủ các món thực phẩm của vua dùng, do vua Giáp-bệ bảo chở đến biếu tặng ông. Mong ông thương xót; hôm nay, xin ông nhận cho.</p>
+<p class="viet">“Bấy giờ thợ gốm Nan-đề-bà-la từ chối, không nhận và nói với các người hầu vua rằng:</p>
+<p class="viet">“—Chư Hiền, Vua Giáp-tì phải lo đại sự cho nước nhà nên chi phí nhiều. Tôi biết như vậy, nên không thọ nhận.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Khuôn ấy kể lại cho vua - MA 63 ¶70</div><div class="kinh-body">
-<p class="han">大王！難提波羅陶師歸佛、歸法、歸比丘眾，不疑三尊，不惑苦、習、滅、道，得信、持戒、博聞、惠施、成就智慧，離殺、斷殺，棄捨刀杖，有慙有愧，有慈悲心，饒益一切乃至蜫蟲，彼於殺生淨除其心。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại vương! Nan đề ba la đào sư quy Phật, quy pháp, quy Tỳ-kheo chúng, bất nghi tam tôn, bất hoặc khổ, tập, diệt, đạo, đắc tín, trì giới, bác văn, huệ thí, thành tựu trí tuệ, ly sát, đoạn sát, khí xả đao trượng, hữu tàm hữu quý, hữu từ bi tâm, nhiêu ích nhất thiết nãi chí côn trùng, bỉ ư sát sinh tịnh trừ kỳ tâm.</p>
-<p class="viet">Đại vương, thợ gốm Nan-đề-bà-la quy y Phật, Pháp và chúng Tỳ-kheo, không hoài nghi Ba ngôi báu, không nghi hoặc Khổ, Tập, Diệt, Đạo, có tín, trì giới, học rộng, ưa bố thí, thành tựu trí tuệ, xa lìa sát sanh, đoạn trừ sát sanh, xả bỏ dao gậy, biết hổ thẹn, có tâm từ bi, làm lợi ích cho đến cả tất cả loài côn trùng. Đối với tâm niệm sát sanh vị ấy đã tịnh trừ.</p>
-<span class="kinh-cite">MA 63 - T26 0501b11–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+Ngài nhắc đến nỗi ưu sầu của vua vì không được nhận lời thỉnh an cư, rồi thuyết pháp cho vua. Vua sai chở năm trăm xe gạo biếu thợ gốm, nhưng Nan-đề-bà-la từ chối vì biết vua phải lo việc nước nhiều chi phí.
 
-## Khuôn chung của ba lần Phật Ca-diếp tự tại trong nhà thợ gốm
+### Đoạn 11
 
-Để cho thấy sự thân thiết giữa mình và Nan-đề-bà-la, Phật Ca-diếp kể **ba lần** Ngài (hoặc chúng Tỳ-kheo) tự ý dùng đồ trong nhà vị ấy lúc vị ấy vắng mặt. Cả ba lần đều theo một khuôn: Phật tự tại lấy đồ → cha mẹ hoặc chính Nan-đề-bà-la biết chuyện → vị ấy khởi **cùng một niệm hoan hỷ**: "Ta có lợi ích lớn, Đức Ca-diếp tùy ý tự tại trong nhà ta", rồi ngồi kiết già an lạc suốt bảy ngày, mười lăm ngày sau vẫn còn hoan lạc; cha mẹ cũng hoan lạc bảy ngày. Dưới đây trích đủ khung ở lần thứ nhất; hai lần sau chỉ nêu điểm khác.
-
-### 1. Lấy cơm canh trong rá, trong chảo
-
-<div class="kinh"><div class="kinh-head">Lần thứ nhất: cơm canh trong rá - MA 63 ¶91–96</div><div class="kinh-body">
-<p class="han">我憶昔時依鞞婆陵耆村邑遊行。大王！我爾時平旦著衣持鉢，入鞞婆陵耆村邑乞食，次第乞食，往到難提波羅陶師家。爾時，難提波羅為小事故，出行不在。大王！我問難提波羅陶師父母曰：「長老！陶師今在何處？」彼答我曰：「世尊！侍者為小事故，暫出不在。善逝！侍者為小事故，暫出不在。世尊！籮中有麥飯，釜中有豆羹，唯願世尊為慈愍故隨意自取。」大王！我便受鬱單曰法，即於籮釜中取羹飯而去。「『難提波羅陶師於後還家，見籮中飯少，釜中羹減，白父母曰：「誰取羹飯？」父母答曰：「賢子！今日迦葉如來、無所著、等正覺至此乞食，彼於籮釜中取羹飯去。」難提波羅陶師聞已，便作是念：「我有善利，有大功德，迦葉如來、無所著、等正覺於我家中隨意自在。」彼以此歡喜結跏趺坐，息心靜默，至于七日，於十五日中而得歡樂，其家父母於七日中亦得歡樂。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã ức tích thời y bệ bà lăng kỳ thôn ấp du hành. Đại vương! Ngã nhĩ thời bình đán trước y trì bát, nhập bệ bà lăng kỳ thôn ấp khất thực, thứ đệ khất thực, vãng đáo nan đề ba la đào sư gia. Nhĩ thời, nan đề ba la vi tiểu sự cố, xuất hành bất tại. Đại vương! Ngã vấn nan đề ba la đào sư phụ mẫu viết: “Trưởng lão! Đào sư kim tại hà xứ?” Bỉ đáp ngã viết: “Thế Tôn! Thị giả vi tiểu sự cố, tạm xuất bất tại. Thiện Thệ! Thị giả vi tiểu sự cố, tạm xuất bất tại. Thế Tôn! La trung hữu mạch phạn, phủ trung hữu đậu canh, duy nguyện Thế Tôn vi từ mẫn cố tùy ý tự thủ.” Đại vương! Ngã tiện thọ uất đơn viết pháp, tức ư la phủ trung thủ canh phạn nhi khứ. “‘Nan đề ba la đào sư ư hậu hoàn gia, kiến la trung phạn thiểu, phủ trung canh giảm, bạch phụ mẫu viết: “Thùy thủ canh phạn?” Phụ mẫu đáp viết: “Hiền tử! Kim nhật Ca-diếp Như Lai, Vô Sở Trước, đẳng chính giác chí thử khất thực, bỉ ư la phủ trung thủ canh phạn khứ.” Nan đề ba la đào sư văn dĩ, tiện tác thị niệm: “Ngã hữu thiện lợi, hữu đại công đức, Ca-diếp Như Lai, Vô Sở Trước, đẳng chính giác ư ngã gia trung tùy ý tự tại.” Bỉ dĩ thử hoan hỷ kết già phu tọa, tức tâm tĩnh mặc, chí vu thất nhật, ư thập ngũ nhật trung nhi đắc hoan lạc, kỳ gia phụ mẫu ư thất nhật trung diệc đắc hoan lạc.</p>
-<p class="viet">Này Đại vương, Ta nhớ lúc xưa có lần trú tại thôn ấp Tì-bà-lăng-kỳ. Này Đại vương, bấy giờ vào lúc sáng sớm, Ta mang y, cầm bát vào thôn ấp Tì-bà-lăng-kỳ khất thực; khất thực theo thứ tự, Ta đến nhà thợ gốm Nan-đề-bà-la. Lúc đó, vì bận chút việc, nên Nan-đề-bà-la đi vắng. Đại vương, Ta hỏi cha mẹ Nan-đề-bà-la rằng:</p>
-<p class="viet">‘—Này Trưởng lão, thợ gốm bây giờ ở đâu?’</p>
-<p class="viet">‘—Bạch Thế Tôn, đứa hầu vì bận chút việc nên tạm thời đi khỏi, không ở nhà. Bạch Thiện Thệ, đứa hầu ấy vì bận chút việc nên tạm thời đi khỏi nhà, không có ở nhà. Bạch Thế Tôn, trong rá có cơm gạo tẻ, trong chảo có canh đậu. Mong Thế Tôn thương xót chúng con, lấy dùng theo ý Ngài.</p>
-<p class="viet">Này Đại vương, Ta liền thọ nhận pháp Uất-đan-viết, lấy cơm canh ở trong rá rồi đi. Thợ gốm Nan-đề-bà-la, sau khi trở về nhà, thấy cơm trong rá còn ít, canh trong chảo giảm bớt</p>
-<p class="viet">‘—Ai lấy bớt cơm canh?’</p>
-<p class="viet">‘—Này con, hôm nay Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đến đây khất thực. Ngài lấy cơm và canh trong rá, trong chảo rồi đi’.</p>
-<p class="viet">Thợ gốm Nan-đề-bà-la nghe xong liền nghĩ rằng: ‘Ta có lợi ích lớn lao, có công đức lớn lao. Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đối với nhà ta, Ngài tùy ý tự tại’. Nhờ đó vị ấy hoan hỷ, ngồi kiết già lắng tâm tịnh mặc suốt bảy ngày, mười lăm ngày sau vẫn còn hoan lạc. Cha mẹ trong gia đình ấy suốt bảy ngày cũng được hoan hỷ.</p>
-<span class="kinh-cite">MA 63 - T26 0502a11–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
-
-### 2. Lấy cơm trong chảo lớn, canh trong chảo nhỏ
-
-(Khung trích ở trên.) Một lần khác lặp lại y hệt, chỉ khác chỗ đựng: lần này Phật lấy **cơm nếp trong chảo lớn và canh trong chảo nhỏ**; Nan-đề-bà-la về thấy "cơm trong chảo lớn còn ít, canh trong chảo nhỏ giảm bớt", rồi cũng khởi cùng niệm hoan hỷ, an lạc không rời nửa tháng.
-
-### 3. Dỡ nhà gốm cũ lợp cốc Phật — mái nhà bốn tháng không dột
-
-Lần thứ ba khác hẳn: Phật mới làm nhà chưa kịp lợp, bèn sai chư Tỳ-kheo đến dỡ **nhà làm gốm cũ** của Nan-đề-bà-la đem về lợp. Cha mẹ vị ấy chẳng những không giận mà còn giục chư Tỳ-kheo cứ lấy.
-
-<div class="kinh"><div class="kinh-head">Dỡ nhà gốm cũ lợp cốc Phật - MA 63 ¶104, 107</div><div class="kinh-body">
-<p class="han">我憶昔時依鞞婆陵耆村邑而受夏坐。大王！我爾時新作屋未覆，難提波羅陶師故陶屋新覆。大王！我告瞻侍比丘曰：「汝等可去壞難提波羅陶師故陶屋，持來覆我屋。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã ức tích thời y bệ bà lăng kỳ thôn ấp nhi thọ hạ tọa. Đại vương! Ngã nhĩ thời tân tác ốc vị phú, nan đề ba la đào sư cố đào ốc tân phú. Đại vương! Ngã cáo chiêm thị Tỳ-kheo viết: “Nhữ đẳng khả khứ hoại nan đề ba la đào sư cố đào ốc, trì lai phú ngã ốc.</p>
-<p class="han">諸賢！隨意持去，無有制者。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Tùy ý trì khứ, vô hữu chế giả.</p>
-<p class="viet">Lại nữa, này Đại vương, Ta nhớ xưa kia có lần an cư mùa mưa tại thôn Tì-bà-lăng-kỳ. Bấy giờ Ta mới làm nhà chưa kịp lợp. Nhà làm gốm cũ của thợ gốm Nan-đề-bà-la vừa mới lợp. Này Đại vương, Ta bảo các Tỳ-kheo đang đứng hầu rằng: ‘Các ông hãy đến dở nhà cũ làm đồ gốm của thợ gốm Nan-đề-bà-la đem về lợp nhà Ta’.</p>
-<p class="viet">‘—Chư Hiền, Chư Hiền hãy đem đi theo ý muốn, không có ai ngăn cản đâu’.</p>
-<span class="kinh-cite">MA 63 - T26 0502b18–0502c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
-
-Biết chuyện, Nan-đề-bà-la lại khởi niệm hoan hỷ như hai lần trước. Và một điều lạ: suốt **bốn tháng mùa mưa**, nhà gốm cũ bị dỡ mái ấy hoàn toàn không bị dột. Bản Hán nói thẳng lý do: **nhờ oai thần của Phật** (<span class="han">蒙佛威神故</span> <span class="hanviet-inline">(mông Phật uy thần cố)</span>).
-
-<div class="kinh"><div class="kinh-head">Bốn tháng không dột nhờ oai thần Phật - MA 63 ¶113</div><div class="kinh-body">
-<p class="han">竟夏四月都不患漏。所以者何？蒙佛威神故。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cánh hạ tứ nguyệt đô bất hoạn lậu. Sở dĩ giả hà? Mông Phật uy thần cố.</p>
-<p class="viet">Này Đại vương, nhà cũ làm đồ gốm của thợ gốm Nan-đề-bà-la suốt bốn tháng mùa mưa hoàn toàn không bị dột. Vì sao như vậy? Vì nhờ oai thần của Phật. Này Đại vương, thợ gốm Nan-đề-bà-la không có điều gì không nhẫn được, không có điều gì không thích thú, nên tâm không ưu sầu, đã nghĩ rằng: ‘Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác đối với gia đình ta đã được tùy ý tự tại’.</p>
-<span class="kinh-cite">MA 63 - T26 0502c11–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
-
-### Bảng tổng hợp ba lần
-
-| Lần | Việc | Chỗ đựng / tình tiết | Kết |
-|---|---|---|---|
-| 1 | Phật tự lấy đồ ăn | cơm canh trong **rá** và trong **chảo** | hoan hỷ: vị ấy nửa tháng, cha mẹ bảy ngày |
-| 2 | Phật tự lấy đồ ăn | cơm **chảo lớn**, canh **chảo nhỏ** | hoan hỷ: vị ấy nửa tháng, cha mẹ bảy ngày |
-| 3 | Dỡ mái nhà gốm cũ lợp cốc Phật | nhà bị dỡ mái, **bốn tháng** mùa mưa không dột (oai thần Phật) | hoan hỷ: vị ấy nửa tháng, cha mẹ bảy ngày |
-
-<img src="/images/posts/ma63-ba-lan-v1.webp" alt="Sơ đồ ba lần Phật Ca-diếp tự tại trong nhà thợ gốm Nan-đề-bà-la: lấy cơm trong rá, lấy cơm trong chảo, dỡ mái nhà gốm — Kinh Tì-bà-lăng-kỳ MA63" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
-
-## Vua Giáp-tì gởi quà, Nan-đề-bà-la từ chối
-
-Kể xong, Phật Ca-diếp đặt một đối chiếu sắc bén: thợ gốm Nan-đề-bà-la **không hề ưu sầu** khi bị Phật "tự tiện" lấy đồ, trong khi vua thì **ưu sầu** chỉ vì lời thỉnh an cư bị từ chối.
-
-<div class="kinh"><div class="kinh-head">Đối chiếu: vua ưu sầu, thợ gốm thì không - MA 63 ¶114</div><div class="kinh-body">
-<p class="han">汝有不忍，汝有不欲，心大憂慼</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ hữu bất nhẫn, nhữ hữu bất dục, tâm đại ưu thích</p>
-<p class="viet">Này Đại vương, Đại vương có điều không nhẫn được, có điều không thích thú, nên tâm quá ưu sầu, đã nghĩ rằng: ‘Đức Ca-diếp Như Lai, Vô Sở Trước, Đẳng Chánh Giác và chúng Tỳ-kheo không nhận lời mời của ta mà an cư mùa mưa tại Ba-la-nại này’.</p>
-<span class="kinh-cite">MA 63 - T26 0502c14–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
-
-Nghe xong, vua Giáp-tì sai chở **năm trăm cỗ xe** chất đầy gạo trắng và thực phẩm đến tặng Nan-đề-bà-la. Nhưng ông từ chối, với lý lẽ vừa khiêm vừa thấu đáo: nhà vua lo đại sự quốc gia, chi phí nhiều, nên ông không nhận.
-
-<div class="kinh"><div class="kinh-head">Từ chối năm trăm cỗ xe - MA 63 ¶118–119</div><div class="kinh-body">
-<p class="han">諸賢！頰鞞王家國大事多，費用處廣，我知如此，以故不受。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Giáp bệ vương gia quốc đại sự đa, phí dụng xứ quảng, ngã tri như thử, dĩ cố bất thọ.</p>
-<p class="viet">—Chư Hiền, Vua Giáp-tì phải lo đại sự cho nước nhà nên chi phí nhiều. Tôi biết như vậy, nên không thọ nhận.”</p>
-<span class="kinh-cite">MA 63 - T26 0503a02–a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
-
-## Lời Thế Tôn: "Ưu-đa-la chính là Ta"
-
-Kể xong câu chuyện xa xưa, Đức Phật hướng về Tôn giả A-nan với câu kết bất ngờ — cốt lõi của kinh. Chàng Ưu-đa-la ngạo mạn năm ấy chính là tiền thân của Ngài. Nhưng bản Hán đi xa hơn Pāḷi: Phật còn đối chiếu lời dạy của mình **thuở làm Ưu-đa-la** (chưa rốt ráo, chưa thoát sanh già bệnh chết) với lời dạy **hôm nay** (đã rốt ráo, đã thoát mọi khổ).
-
-<div class="kinh"><div class="kinh-head">Ưu-đa-la chính là Ta — xưa và nay - MA 63 ¶120</div><div class="kinh-body">
-<p class="han">爾時童子優多羅者，汝謂異人耶？莫作斯念，當知即是我也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời đồng tử Ưu-đa-la giả, nhữ vị dị nhân da? Mạc tác tư niệm, đương tri tức thị ngã dã.</p>
-<p class="han">爾時說法不至究竟，不究竟白淨，不究竟梵行，不究竟梵行訖。爾時不離生老病死、啼哭憂慼，亦未能得脫一切苦。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời thuyết pháp bất chí cứu cánh, bất cứu cánh bạch tịnh, bất cứu cánh phạm hạnh, bất cứu cánh phạm hạnh ngật. Nhĩ thời bất ly sinh lão bệnh tử, đề khốc ưu thích, diệc vị năng đắc thoát nhất thiết khổ.</p>
-<p class="han">我今說法得至究竟，究竟白淨，究竟梵行，究竟梵行訖。我今已離生老病死、啼哭憂慼，我今已得脫一切苦。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã kim thuyết pháp đắc chí cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh, cứu cánh phạm hạnh ngật. Ngã kim dĩ ly sinh lão bệnh tử, đề khốc ưu thích, ngã kim dĩ đắc thoát nhất thiết khổ.</p>
-<p class="viet">Này A-nan, ý ông nghĩ thế nào? Đồng tử Ưu-đa-la lúc bấy giờ, ông cho là người nào chăng? Chớ nghĩ vậy. Nên biết rằng chính là Ta vậy.</p>
-<p class="viet">Lúc bấy giờ ta thuyết pháp không được rốt ráo, không rốt ráo bạch tịnh, không rốt ráo phạm hạnh. Không rốt ráo phạm hạnh, nên bấy giờ ta không xa lìa được sanh, già, bệnh, chết, ưu sầu, khóc lóc, cũng không thoát được mọi khổ đau.</p>
-<p class="viet">Nay Ta thuyết pháp được rốt ráo, rốt ráo bạch tịnh, rốt ráo phạm hạnh. Do rốt ráo phạm hạnh, Ta đã lìa khỏi sanh, già, bệnh, chết, ưu sầu, khóc lóc. Nay ta đã thoát được mọi khổ đau.”</p>
-<span class="kinh-cite">MA 63 - T26 0503a04–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
-
-## Kết kinh
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 63 ¶121</div><div class="kinh-body">
-<p class="han">佛說如是。尊者阿難及諸比丘，聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-nan cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đến đây, Đức Phật bảo A-nan:</p>
+<p class="viet">“Này A-nan, ý ông nghĩ thế nào? Đồng tử Ưu-đa-la lúc bấy giờ, ông cho là người nào chăng? Chớ nghĩ vậy. Nên biết rằng chính là Ta vậy. Này A-nan, Ta lúc bấy giờ đã làm lợi ích cho chính mình, cũng làm lợi ích cho người khác, làm lợi ích cho mọi người, thương xót thế gian. Vì loài trời và loài người mà Ta đã cầu nghĩa lợi, cầu sự lợi ích, an ổn khoái lạc. Lúc bấy giờ ta thuyết pháp không được rốt ráo, không rốt ráo bạch tịnh, không rốt ráo phạm hạnh. Không rốt ráo phạm hạnh, nên bấy giờ ta không xa lìa được sanh, già, bệnh, chết, ưu sầu, khóc lóc, cũng không thoát được mọi khổ đau. Này A-nan, nay Ta xuất hiện ở đời, là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, hiệu là Phật, Thế Tôn. Hôm nay ta đã làm lợi ích cho chính mình, cũng làm lợi ích cho người khác, lợi ích cho nhiều người, thương xót thế gian. Vì trời và người mà Ta tìm cầu nghĩa lợi, tìm cầu sự an ổn khoái lạc. Nay Ta thuyết pháp được rốt ráo, rốt ráo bạch tịnh, rốt ráo phạm hạnh. Do rốt ráo phạm hạnh, Ta đã lìa khỏi sanh, già, bệnh, chết, ưu sầu, khóc lóc. Nay ta đã thoát được mọi khổ đau.”</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 63 - T26 0503a17–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma63/vi/tue_sy" target="_blank" rel="noopener">ma63/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cho biết đồng tử Ưu-đa-la thuở ấy chính là Ngài. Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

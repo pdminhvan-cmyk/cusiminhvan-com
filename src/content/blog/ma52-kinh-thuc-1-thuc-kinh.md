@@ -40,47 +40,135 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 52 - T26 0487c26–0489a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>)</span>
 </div></div>
 
-## Hữu ái có thức ăn
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Mở đầu - MA 52</div><div class="kinh-body">
-<p class="han">有愛者，其本際不可知，本無有愛，然今生有愛，便可得知，所因有愛。有愛者，則有食，非無食。何謂有愛食？答曰無明為食。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu ái giả, kỳ bản tế bất khả tri, bản vô hữu ái, nhiên kim sinh hữu ái, tiện khả đắc tri, sở nhân hữu ái. Hữu ái giả, tắc hữu thực (tự), phi vô thực. Hà vị hữu ái thực? Đáp viết vô minh vi (vy, vị) thực.</p>
-<p class="viet">Không thể biết biên tế tối sơ của hữu ái, rằng trước vốn không có hữu ái, mà nay sanh ra hữu ái. Nhưng có thể biết được sở nhân của hữu ái.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời, Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
+<p class="viet">“Không thể biết biên tế tối sơ của hữu ái, rằng trước vốn không có hữu ái, mà nay sanh ra hữu ái. Nhưng có thể biết được sở nhân của hữu ái.</p>
 <p class="viet">“Hữu ái có thức ăn chứ không phải không thức ăn. Thức ăn của hữu ái là gì? Vô minh là thức ăn.</p>
-<span class="kinh-cite">MA 52 - T26 0487c27–0488a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Chuỗi tiếp theo y như [MA51 Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-kinh/), chỉ thay chữ "tập" bằng "thức ăn": vô minh ăn năm triền cái, năm triền cái ăn ba ác hành, rồi không hộ các căn, không chánh niệm chánh trí, không chánh tư duy, không tín, nghe pháp ác, thân cận ác tri thức, và người ác.
+Tại Xá-vệ, Đức Thế Tôn dạy không thể biết biên tế ban đầu của hữu ái, nhưng có thể biết được nhân của nó. Hữu ái có thức ăn, và thức ăn của hữu ái là vô minh.
 
-## Ví dụ mưa làm đầy biển cả
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Ví dụ biển cả - MA 52</div><div class="kinh-body">
-<p class="han">有時大雨，大雨已，則山巖溪澗、平澤水滿。山巖溪澗、平澤水滿已，則小川滿。小川滿已，則大川滿。大川滿已，則小河滿。小河滿已，則大河滿。大河滿已，則大海滿。如是彼大海展轉成滿。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu thời đại vũ, đại vũ dĩ, tắc sơn nham hoát (khê) (chưa rõ âm Hán Việt), bình trạch thủy mãn. Sơn nham hoát (chưa rõ âm Hán Việt), bình trạch thủy mãn dĩ, tắc tiểu xuyên mãn. Tiểu xuyên mãn dĩ, tắc đại xuyên mãn. Đại xuyên mãn dĩ, tắc tiểu hà mãn. Tiểu hà mãn dĩ, tắc đại hà mãn. Đại hà mãn dĩ, tắc đại hải mãn. Như thị bỉ đại hải triển chuyển thành mãn.</p>
-<p class="viet">Có lúc mưa lớn. Mưa lớn rồi thì suối, chằm trong các sườn núi tràn đầy. Suối, chằm trong các sườn núi tràn đầy rồi thì lạch nhỏ tràn đầy. Lạch nhỏ tràn đầy rồi thì lạch lớn tràn đầy. Lạch lớn tràn đầy thì sông nhỏ tràn đầy. Sông nhỏ tràn đầy thì sông lớn tràn đầy. Sông lớn tràn đầy thì biển cả tràn đầy. Như vậy, biển cả kia lần hồi tràn đầy trọn vẹn.</p>
-<span class="kinh-cite">MA 52 - T26 0488a29–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vô minh cũng có thức ăn chứ không phải không thức ăn. Thức ăn của vô minh là gì? Năm triền cái là thức ăn.</p>
+<p class="viet">“Năm triền cái cũng có thức ăn chứ không phải không thức ăn. Thức ăn của năm triền cái là gì? Ba ác hành là thức ăn.</p>
+<p class="viet">“Ba ác hành cũng có thức ăn chứ không phải không thức ăn. Thức ăn của ba ác hành là gì? Không thủ hộ các căn là thức ăn.</p>
+<p class="viet">“Không thủ hộ các căn cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không thủ hộ các căn là gì? Không chánh niệm chánh trí là thức ăn.</p>
+<p class="viet">“Không chánh niệm chánh trí cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không chánh niệm chánh trí là gì? Không chánh tư duy là thức ăn.</p>
+<p class="viet">“Không chánh tư duy cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không chánh tư duy là gì? Không có tín là thức ăn.</p>
+<p class="viet">“Không có tín cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không có tín là gì? Nghe pháp ác là thức ăn.</p>
+<p class="viet">“Nghe pháp ác cũng có thức ăn chứ không phải không thức ăn. Thức ăn của nghe pháp ác là gì? Thân cận ác tri thức là thức ăn.</p>
+<p class="viet">“Thân cận ác tri thức cũng có thức ăn chứ không phải không thức ăn. Thức ăn của thân cận ác tri thức là gì? Người ác là thức ăn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Minh giải thoát cũng có thức ăn
+Chuỗi thức ăn được truy ngược từng bậc: vô minh lấy năm triền cái làm thức ăn, rồi ba ác hành, không thủ hộ các căn, không chánh niệm chánh trí, không chánh tư duy, không có tín, nghe pháp ác, thân cận ác tri thức, và gốc là người ác.
 
-<div class="kinh"><div class="kinh-head">Chiều thiện - MA 52</div><div class="kinh-body">
-<p class="han">明、解脫亦有食，非無食。何謂明、解脫食？答曰七覺支為食。七覺支亦有食，非無食。何謂七覺支食？答曰四念處為食。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Minh, giải (giới, giái) thoát diệc hữu thực (tự), phi vô thực. Hà vị minh, giải thoát thực? Đáp viết thất giác chi vi (vy, vị) thực. Thất giác chi diệc hữu thực, phi vô thực. Hà vị thất giác chi thực? Đáp viết tứ niệm xứ (xử) vi thực.</p>
-<p class="viet">Minh giải thoát cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của minh giải thoát là gì? Bảy giác chi là thức ăn.</p>
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Như thế, có đủ người ác liền có đủ sự thân cận ác tri thức. Có đủ sự thân cận ác tri thức rồi liền có đủ sự nghe pháp ác. Có đủ sự nghe pháp ác rồi, liền có đủ sự sanh lòng bất tín. Có đủ sự sanh lòng bất tín rồi, liền không chánh tư duy. Có đủ sự không chánh tư duy rồi, liền có đủ sự không chánh niệm chánh trí. Có đủ sự không chánh niệm chánh trí rồi, liền có đủ sự không thủ hộ các căn. Có đủ sự không thủ hộ các căn rồi, liền có đủ ba ác hành. Đủ ba ác hành rồi, liền có đủ năm triền cái. Đủ năm triền cái rồi, liền có đủ vô minh. Có đủ vô minh rồi, liền đầy đủ hữu ái.</p>
+<p class="viet">“Như vậy, hữu ái này lần lượt được phát triên tựu thành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Theo chiều thuận, có đủ người ác thì có đủ thân cận ác tri thức, rồi lần lượt đủ các bậc cho đến vô minh và hữu ái. Như vậy hữu ái được tựu thành.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Biển cả cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của biển cả là gì? Sông lớn là thức ăn.</p>
+<p class="viet">“Sông lớn cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của sông lớn là gì? Sông nhỏ là thức ăn.</p>
+<p class="viet">“Sông nhỏ cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của sông nhỏ là gì? Lạch lớn là thức ăn.</p>
+<p class="viet">“Lạch lớn cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của lạch lớn là gì? Lạch nhỏ là thức ăn.</p>
+<p class="viet">“Lạch nhỏ cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của lạch nhỏ là gì? Suối, chằm trong các sườn núi là thức ăn.</p>
+<p class="viet">“Suối, chằm trong các sườn núi cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của suối, chằm trong các sườn núi là gì? Mưa là thức ăn.</p>
+<p class="viet">“Có lúc mưa lớn. Mưa lớn rồi thì suối, chằm trong các sườn núi tràn đầy. Suối, chằm trong các sườn núi tràn đầy rồi thì lạch nhỏ tràn đầy. Lạch nhỏ tràn đầy rồi thì lạch lớn tràn đầy. Lạch lớn tràn đầy thì sông nhỏ tràn đầy. Sông nhỏ tràn đầy thì sông lớn tràn đầy. Sông lớn tràn đầy thì biển cả tràn đầy. Như vậy, biển cả kia lần hồi tràn đầy trọn vẹn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dùng ví dụ nước: biển cả lấy sông lớn làm thức ăn, sông lớn lấy sông nhỏ, rồi lạch lớn, lạch nhỏ, suối chằm, và gốc là mưa. Khi mưa lớn thì lần lượt suối, lạch, sông đều tràn đầy cho đến biển cả.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Giống như vậy, hữu ái cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của hữu ái là gì? Vô minh là thức ăn.</p>
+<p class="viet">“Vô minh cũng có thức ăn chứ không phải không thức ăn. Thức ăn của vô minh là gì? Năm triền cái là thức ăn.</p>
+<p class="viet">“Năm triền cái cũng có thức ăn chứ không phải không thức ăn. Thức ăn của năm triền cái là gì? Ba ác hành là thức ăn.</p>
+<p class="viet">“Ba ác hành cũng có thức ăn chứ không phải không thức ăn. Thức ăn của ba ác hành là gì? Không thủ hộ các căn là thức ăn.</p>
+<p class="viet">“Không thủ hộ các căn cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không thủ hộ các căn là gì? Không chánh niệm chánh trí là thức ăn.</p>
+<p class="viet">“Không chánh niệm chánh trí cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không chánh niệm chánh trí là gì? Không chánh tư duy là thức ăn.</p>
+<p class="viet">“Không chánh tư duy cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không chánh tư duy là gì? Không có tín là thức ăn.</p>
+<p class="viet">“Không có tín cũng có thức ăn chứ không phải không thức ăn. Thức ăn của không có tín là gì? Nghe pháp ác là thức ăn.</p>
+<p class="viet">“Nghe pháp ác cũng có thức ăn chứ không phải không thức ăn. Thức ăn của nghe pháp ác là gì? Thân cận ác tri thức là thức ăn.</p>
+<p class="viet">“Thân cận ác tri thức cũng có thức ăn chứ không phải không thức ăn. Thức ăn của thân cận ác tri thức là gì? Người ác là thức ăn.</p>
+<p class="viet">“Như thế, có đủ người ác liền có đủ sự thân cận ác tri thức. Có đủ sự thân cận ác tri thức rồi liền có đủ sự nghe pháp ác. Có đủ sự nghe pháp ác rồi, liền có đủ sự sanh lòng bất tín. Có đủ sự sanh lòng bất tín rồi, liền không chánh tư duy. Có đủ sự không chánh tư duy rồi, liền có đủ sự không chánh niệm chánh trí. Có đủ sự không chánh niệm chánh trí rồi, liền có đủ sự không thủ hộ các căn. Có đủ sự không thủ hộ các căn rồi, liền có đủ ba ác hành. Đủ ba ác hành rồi, liền có đủ năm triền cái. Đủ năm triền cái rồi, liền có đủ vô minh. Có đủ vô minh rồi, liền đầy đủ hữu ái.</p>
+<p class="viet">“Như vậy, hữu ái này lần lượt được tựu thành trọn vẹn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Cũng như vậy, chuỗi thức ăn của hữu ái được nhắc lại đầy đủ, từ người ác cho đến vô minh, và hữu ái lần lượt tựu thành trọn vẹn.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Minh giải thoát cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của minh giải thoát là gì? Bảy giác chi là thức ăn.</p>
 <p class="viet">“Bảy giác chi cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của bảy giác chi là gì? Bốn niệm xứ là thức ăn.</p>
-<span class="kinh-cite">MA 52 - T26 0488b27–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
-</div></div>
+<p class="viet">“Bốn niệm xứ cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của bốn niệm xứ là gì? Ba diệu hạnh là thức ăn.</p>
+<p class="viet">“Ba diệu hạnh cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của ba diệu hạnh là gì? Thủ hộ các căn là thức ăn.</p>
+<p class="viet">“Thủ hộ các căn cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của gìn giữ các căn là gì? Chánh niệm chánh trí là thức ăn.</p>
+<p class="viet">“Chánh niệm chánh trí cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của chánh niệm chánh trí là gì? Chánh tư duy là thức ăn.</p>
+<p class="viet">“Chánh tư duy cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của chánh tư duy là gì? Tín là thức ăn.</p>
+<p class="viet">“Tín cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của tín là gì? Nghe điều thiện là thức ăn.</p>
+<p class="viet">“Nghe điều thiện cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của nghe điều thiện là gì? Thân cận thiện tri thức là thức ăn.</p>
+<p class="viet">“Thân cận thiện tri thức cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của thân cận thiện tri thức là gì? Người thiện là thức ăn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hành, ba diệu hành ăn [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), rồi chánh niệm chánh trí, chánh tư duy, tín, nghe pháp thiện, thân cận [thiện tri thức](/tra-cuu/thien-tri-thuc/), và người thiện. Ví dụ biển cả được nhắc lại lần nữa trước khi kinh kết.
-## Kết kinh
+Về chiều thanh tịnh, minh giải thoát lấy bảy giác chi làm thức ăn; bảy giác chi lấy bốn niệm xứ, rồi ba diệu hạnh, thủ hộ các căn, chánh niệm chánh trí, chánh tư duy, tín, nghe điều thiện, thân cận thiện tri thức, và gốc là người thiện.
 
-Đoạn kết của kinh:
+### Đoạn 7
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 52 ¶62</div><div class="kinh-body">
-<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 52 - T26 0487c26–0489a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Đó là, có đủ người thiện liền có đủ sự thân cận thiện tri thức. Đủ sự thân cận thiện tri thức liền có đủ sự nghe điều thiện. Có đủ sự nghe điều thiện liền có đủ tín. Có đủ tín liền có đủ chánh tư duy. Có đủ chánh tư duy liền có đủ chánh niệm chánh trí. Có đủ chánh niệm chánh trí mới có đủ sự thủ hộ các căn. Có đủ sự thủ hộ các căn liền có đủ ba diệu hành. Có đủ ba diệu hành liền có đủ bốn niệm xứ. Có đủ bốn niệm xứ liền có đủ bảy giác chi. Có đủ bảy giác chi liền đầy đủ minh giải thoát. Như vậy, minh giải thoát này lần lượt được thành tựu toàn vẹn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Theo chiều thuận, có đủ người thiện thì có đủ thân cận thiện tri thức, nghe điều thiện, tín, chánh tư duy, cho đến bảy giác chi và minh giải thoát được tựu thành.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Biển cả cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của biển cả là gì? Sông lớn là thức ăn.</p>
+<p class="viet">“Sông lớn cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của sông lớn là gì? Sông nhỏ là thức ăn.</p>
+<p class="viet">“Sông nhỏ cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của sông nhỏ là gì? Lạch lớn là thức ăn.</p>
+<p class="viet">“Lạch lớn cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của lạch lớn là gì? Lạch nhỏ là thức ăn.</p>
+<p class="viet">“Lạch nhỏ cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của lạch nhỏ là gì? Suối, chằm trong các sườn núi là thức ăn.</p>
+<p class="viet">“Suối, chằm trong các sườn núi cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của suối, chằm trong các sườn núi là gì? Mưa là thức ăn.</p>
+<p class="viet">“Có lúc mưa lớn. Mưa lớn rồi thì suối, chằm trong các sườn núi tràn đầy. Suối, chằm trong các sườn núi tràn đầy rồi thì lạch nhỏ tràn đầy. Lạch nhỏ tràn đầy rồi thì lạch lớn tràn đầy. Lạch lớn tràn đầy thì sông nhỏ tràn đầy. Sông nhỏ tràn đầy thì sông lớn tràn đầy. Sông lớn tràn đầy thì biển cả tràn đầy. Như vậy, biển cả kia lần hồi tràn đầy trọn vẹn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ví dụ nước được nhắc lại: mưa lớn làm suối chằm, lạch, sông lần lượt tràn đầy cho đến biển cả.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Cũng vậy, minh giải thoát cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của minh giải thoát là gì? Bảy giác chi là thức ăn.</p>
+<p class="viet">“Bảy giác chi cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của bảy giác chi là gì? Bốn niệm xứ là thức ăn.</p>
+<p class="viet">“Bốn niệm xứ cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của bốn niệm xứ là gì? Ba diệu hạnh là thức ăn.</p>
+<p class="viet">“Ba diệu hạnh cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của ba diệu hạnh là gì? Thủ hộ các căn là thức ăn.</p>
+<p class="viet">“Thủ hộ các căn cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của gìn giữ các căn là gì? Chánh niệm chánh trí là thức ăn.</p>
+<p class="viet">“Chánh niệm chánh trí cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của chánh niệm chánh trí là gì? Chánh tư duy là thức ăn.</p>
+<p class="viet">“Chánh tư duy cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của chánh tư duy là gì? Tín là thức ăn.</p>
+<p class="viet">“Tín cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của tín là gì? Nghe điều thiện là thức ăn.</p>
+<p class="viet">“Nghe điều thiện cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của nghe điều thiện là gì? Thân cận thiện tri thức là thức ăn.</p>
+<p class="viet">“Thân cận thiện tri thức cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của thân cận thiện tri thức là gì? Người thiện là thức ăn.</p>
+<p class="viet">“Đó là, có đủ người thiện liền có đủ sự thân cận thiện tri thức. Đủ sự thân cận thiện tri thức liền có đủ sự nghe điều thiện. Có đủ sự nghe điều thiện liền có đủ tín. Có đủ tín liền có đủ chánh tư duy. Có đủ chánh tư duy liền có đủ chánh niệm chánh trí. Có đủ chánh niệm chánh trí mới có đủ sự thủ hộ các căn. Có đủ sự thủ hộ các căn liền có đủ ba diệu hành. Có đủ ba diệu hành liền có đủ bốn niệm xứ. Có đủ bốn niệm xứ liền có đủ bảy giác chi. Có đủ bảy giác chi liền đầy đủ minh giải thoát. Như vậy, minh giải thoát này lần lượt được thành tựu toàn vẹn”. Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Cũng vậy, chuỗi thức ăn của minh giải thoát được nhắc lại đầy đủ, từ người thiện cho đến bảy giác chi, và minh giải thoát lần lượt được tựu thành.
 
 ## Giải thích
 

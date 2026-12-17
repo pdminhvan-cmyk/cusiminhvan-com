@@ -40,51 +40,116 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 37 - T26 0478b15–0479c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>)</span>
 </div></div>
 
-## Đêm im lặng
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Ngồi im đến hết đầu đêm - MA 37</div><div class="kinh-body">
-<p class="han">世尊月十五日說從解脫時，於比丘眾前敷座而坐。世尊坐已，即便入定，以他心智觀察眾心，觀眾心已，至初夜竟，默然而坐。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn nguyệt thập ngũ nhật thuyết (duyệt, thuế) tùng (thung, tung, tòng, túng, tụng) giải (giới, giái) thoát thời, ư Tỳ-kheo chúng tiền phu tọa nhi tọa. Thế Tôn tọa dĩ, tức tiện nhập định, dĩ tha tâm trí quán (quan) sát chúng tâm, quán chúng tâm dĩ, chí sơ dạ cánh, mặc nhiên nhi tọa.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Chiêm-ba, ở bên hồ Hằng-già.</p>
 <p class="viet">Bấy giờ là ngày mười lăm trong tháng, là ngày Thế Tôn thuyết Biệt giải thoát, trải tọa ngồi trước chúng Tỳ-kheo. Khi Đức Thế Tôn ngồi xong, liền nhập định và bằng tha tâm trí Ngài quan sát tâm đại chúng. Khi quan sát tâm đại chúng rồi, cho đến lúc hết buổi đầu hôm, Ngài vẫn ngồi im lặng.</p>
-<span class="kinh-cite">MA 37 - T26 0478b16–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Một Tỳ-kheo ba lần đứng dậy thỉnh, vào đầu đêm, giữa đêm và cuối đêm. Lần thứ ba Đức Phật mới nói trong chúng có một Tỳ-kheo bất tịnh.
+Tại Chiêm-ba bên hồ Hằng-già, ngày rằm thuyết Biệt giải thoát, Thế Tôn ngồi trước chúng, nhập định và dùng tha tâm trí quan sát tâm đại chúng. Ngài ngồi im lặng suốt đầu hôm.
 
-<div class="kinh"><div class="kinh-head">Mục-kiền-liên đưa người ra - MA 37</div><div class="kinh-body">
-<p class="han">尊者大目乾連即從定起，至彼比丘前，牽臂將出，開門置外：「癡人遠去，莫於此住，不復得與比丘眾會，從今已去，非是比丘。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Đại Mục-kiền-liên tức tùng (thung, tung, tòng, túng, tụng) định khởi, chí bỉ Tỳ-kheo tiền, khiên tý tương (thương, tướng) xuất, khai môn trí ngoại: “Si nhân viễn khứ, mạc ư thử trụ, bất phục (phúc) đắc dữ Tỳ-kheo chúng hội (cối), tùng kim dĩ khứ, phi thị Tỳ-kheo. ”</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ có một Tỳ-kheo từ chỗ ngồi đứng dậy, trịch vai, sửa y chắp tay hướng về Đức Phật thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, đã hết buổi đầu hôm, Phật và chúng Tỳ-kheo tập trung ngồi đây đã lâu, mong Đức Thế Tôn nói thuyết Biệt giải thoát.”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn im lặng không trả lời.</p>
+<p class="viet">Thế rồi, cho đến phần giữa đêm, Đức Thế Tôn vẫn ngồi im lặng. Tỳ-kheo kia lại lần nữa, từ chỗ ngồi đứng dậy, trịch vai sửa y, chắp tay hướng về Đức Phật và thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, buổi đầu hôm đã qua, phần giữa đêm cũng sắp hết; Phật và chúng Tỳ-kheo tập trung ngồi đây đã lâu, mong Đức Thế Tôn nói thuyết Biệt giải thoát.”</p>
+<p class="viet">Đức Thế Tôn lại một lần nữa không trả lời.</p>
+<p class="viet">Thế rồi, cho đến phần cuối đêm, Đức Thế Tôn vẫn ngồi im lặng. Tỳ-kheo kia lại lần thứ ba từ chỗ ngồi đứng dậy, trịch vai sửa y, chắp tay hướng về Đức Thế Tôn mà thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, buổi đầu hôm đã qua, phần giữa đêm cũng chấm dứt, rồi buổi cuối đêm cũng sắp hết, trời gần về sáng, không bao lâu nữa, mặt trời sẽ mọc; Phật và chúng Tỳ-kheo tập trung ngồi đây đã quá lâu, mong Đức Thế Tôn thuyết pháp Biệt giải thoát.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Một Tỳ-kheo ba lần đứng dậy thỉnh Thế Tôn thuyết Biệt giải thoát, vào đầu hôm, giữa đêm và lúc gần sáng. Cả ba lần Thế Tôn đều im lặng.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn bảo vị Tỳ-kheo kia rằng:</p>
+<p class="viet">“Trong chúng này có một thầy Tỳ-kheo làm đã việc bất tịnh.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Cuối cùng Thế Tôn nói: trong chúng này có một Tỳ-kheo đã làm việc bất tịnh.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó Tôn giả Đại Mục-kiền-liên cũng đang ở trong chúng. Rồi Tôn giả Đại Mục-kiền-liên liền suy nghĩ thế này: “Vì Tỳ-kheo nào mà Đức Thế Tôn nói trong chúng này có một thầy Tỳ-kheo đã làm việc bất tịnh? Ta nên nhập định như thế, nhân trong định như thế, bằng tha tâm trí mà quan sát tâm niệm đại chúng.”</p>
+<p class="viet">Tôn giả Đại Mục-kiền-liên nhập định như thế, nhân trong định như thế, bằng tha tâm trí mà quan sát tâm niệm đại chúng. Tôn giả Đại Mục-kiền-liên liền biết vị Tỳ-kheo mà vì vị ấy Đức Thế Tôn nói trong chúng này có một thầy Tỳ-kheo đã làm việc bất tịnh.</p>
 <p class="viet">Rồi thì, Tôn giả Đại Mục-kiền-liên xuất định, đi đến trước vị Tỳ-kheo ấy, nắm tay kéo đi, mở cửa lôi ra bên ngoài mà nói:</p>
 <p class="viet">“Này người ngu si, hãy đi xa đi, đừng sống ở đây, không được trở lại hội họp với đại chúng Tỳ-kheo, từ nay trở đi ông không phải là Tỳ-kheo nữa.”</p>
-<span class="kinh-cite">MA 37 - T26 0478c09–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<p class="viet">Ngài đóng cửa, gài chốt then lại, rồi trở về chỗ Đức Phật, cúi đầu sát lạy chân Phật, rồi ngồi sang một bên mà thưa rằng:</p>
+<p class="viet">“Vị Tỳ-kheo mà vì vị ấy Đức Thế Tôn nói trong chúng này có một Tỳ-kheo đã làm việc bất tịnh; con đã đuổi vị ấy đi rồi. Bạch Thế Tôn, buổi đầu hôm đã qua, phần giữa đêm cũng chấm dứt, rồi buổi cuối đêm cũng sắp hết, trời gần về sáng, không bao lâu nữa, mặt trời sẽ mọc; Phật và chúng Tỳ-kheo tập trung ngồi đây đã quá lâu, mong Đức Thế Tôn thuyết pháp Biệt giải thoát.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Như Lai không thuyết giới nữa - MA 37</div><div class="kinh-body">
-<p class="han">若使如來在不淨眾說從解脫者，彼人則便頭破七分。是故大目乾連！汝等從今已後說從解脫，如來不復說從解脫。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược sử Như Lai tại bất tịnh chúng thuyết (duyệt, thuế) tùng (thung, tung, tòng, túng, tụng) giải (giới, giái) thoát giả, bỉ nhân tắc tiện đầu phá thất phân (phận). Thị cố Đại Mục-kiền-liên! Nhữ đẳng tùng kim dĩ hậu thuyết tùng giải thoát, Như Lai bất phục (phúc) thuyết tùng giải thoát.</p>
-<p class="viet">nếu Đức Như Lai ở giữa chúng bất tịnh mà thuyết Biệt giải thoát thì đầu người kia sẽ vỡ thành bảy mảnh. Do đó, này Đại Mục-kiền-liên, từ nay về sau các thầy hãy thuyết Biệt giải thoát, Đức Như Lai không thuyết Biệt giải thoát nữa.</p>
-<span class="kinh-cite">MA 37 - T26 0478c19–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+Tôn giả Đại Mục-kiền-liên nhập định, dùng tha tâm trí biết được vị ấy, rồi nắm tay lôi ra ngoài, bảo từ nay không còn là Tỳ-kheo. Tôn giả đóng cửa, trở về thưa đã đuổi vị ấy đi và lại thỉnh Thế Tôn thuyết Biệt giải thoát.
 
-## Tám pháp chưa từng có
+### Đoạn 5
 
-Tám điều giống hệt [MA35 Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/): học dần; giới không phạm; pháp sâu rộng; một vị (vô dục, giác, tịch tĩnh, đạo); nhiều báu vật là [bốn niệm xứ](/tra-cuu/tu-niem-xu/), [bảy giác chi](/tra-cuu/that-giac-chi/), [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/)...; có [bốn đôi tám bậc Thánh](/tra-cuu/tu-thanh-chung/); Thánh chúng không dung người ác. Điều thứ tám ở đây khác MA35:
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này Đại Mục-kiền-liên, kẻ ngu si sẽ mắc đại tội nếu gây phiền nhiễu cho Đức Thế Tôn và chúng Tỳ-kheo. Này Đại Mục-kiền-liên, nếu Đức Như Lai ở giữa chúng bất tịnh mà thuyết Biệt giải thoát thì đầu người kia sẽ vỡ thành bảy mảnh. Do đó, này Đại Mục-kiền-liên, từ nay về sau các thầy hãy thuyết Biệt giải thoát, Đức Như Lai không thuyết Biệt giải thoát nữa. Vì sao như thế?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Bất động tâm giải thoát - MA 37</div><div class="kinh-body">
-<p class="han">剎利種族姓子剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，不移動心解脫，自作證成就遊。大目乾連！不移動心解脫，於我正法、律中無增無減</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sát-lị chủng (chúng) tộc tánh tử thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo, bất di động tâm giải (giới, giái) thoát, tự tác chứng thành tựu du. Đại Mục-kiền-liên! Bất di động tâm giải thoát, ư ngã chính pháp, luật trung (trúng) vô tăng vô giảm</p>
-<p class="viet">Thiện gia nam tử thuộc dòng Sát-lị, cạo bỏ râu tóc, khoác áo cà xa, chí tín, lìa bỏ gia đình, xuất gia học đạo, bất động tâm giải thoát được tự tác chứng, thành tựu và an trụ. Này Đại Mục-kiền-liên, bất động tâm giải thoát trong Chánh pháp luật của Ta không tăng không giảm.</p>
-<span class="kinh-cite">MA 37 - T26 0479b22–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
-## Kết kinh
+Thế Tôn dạy: nếu Như Lai thuyết Biệt giải thoát giữa chúng bất tịnh thì đầu kẻ ấy sẽ vỡ bảy mảnh. Từ nay các Tỳ-kheo tự thuyết Biệt giải thoát, Như Lai không thuyết nữa.
 
-Đoạn kết của kinh:
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 37 ¶28</div><div class="kinh-body">
-<p class="viet">Tôn giả Đại Mục-kiền-liên và các Tỳ-kheo, sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 37 - T26 0478b15–0479c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma37/vi/tue_sy" target="_blank" rel="noopener">ma37/vi/tue_sy</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Đại Mục-kiền-liên, giống như đại hải, từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài. Này Đại Mục-kiền-liên, Chánh pháp luật của Ta cũng giống như vậy, dần dần thực hành, dần dần học tập, dần dần đoạn trừ và dần dần giáo hóa. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ nhất trong Chánh pháp luật của Ta: trong chánh pháp Ta dần dần thực hành, dần dần học, dần dần đoạn trừ và dần dần giáo hóa.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Rồi Thế Tôn so sánh Chánh pháp luật với đại hải. Thứ nhất, như đáy biển thoai thoải dần lên bờ, Chánh pháp luật cũng dần dần thực hành, dần dần học, dần dần đoạn trừ, dần dần giáo hóa.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như thủy triều trong đại hải chưa từng sai thời. Này Đại Mục-kiền-liên, Chánh pháp luật của Ta cũng giống như vậy, những cấm giới được thi thiết cho Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di; các thiện nam tử ấy dù cho đến mạng chung cũng không phạm giới. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ hai trong Chánh pháp luật của Ta: trong Chánh pháp luật của Ta những cấm giới được thi thiết cho Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di; các thiện nam tử ấy dù cho đến mạng chung cũng không phạm giới.</p>
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như nước trong đại hải rất sâu không đáy, rộng không thấy bờ. Này Đại Mục-kiền-liên, Chánh pháp luật của Ta cũng giống như vậy, các pháp rất sâu không đáy, rất rộng không thấy bờ. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ ba trong Chánh pháp luật của Ta: Chánh pháp luật của Ta rất sâu không có đáy, rất rộng không thấy bờ.</p>
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như nước trong đại hải cùng một vị mặn. Này Đại Mục-kiền-liên, Chánh pháp của Ta cũng giống như vậy, chỉ có một vị là vị vô dục, vị giác, vị tịch tĩnh và vị đạo. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ tư trong Chánh pháp luật của Ta: Chánh pháp luật của Ta chỉ có một vị là vị vô dục, vị giác, vị tịch tĩnh và vị đạo.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như thủy triều không sai thời, bốn chúng giữ giới đến chết không phạm. Như biển sâu rộng không đáy không bờ, các pháp cũng sâu rộng như vậy; như nước biển một vị mặn, Chánh pháp chỉ một vị vô dục, giác, tịch tĩnh và đạo.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như đại hải có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Tên của các trân bảo đó là vàng, bạc, thủy tinh, lưu ly, ma ni, trân châu, bích ngọc, bạch kha, loa bích, san hô, hổ phách, mã não, đồi mồi, đá đỏ, tuyền châu. Này Đại Mục-kiền-liên, Chánh pháp luật của Ta cũng giống như vậy, có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Những pháp trân bảo đó là: Bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi, Thánh đạo tám chi. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ năm trong Chánh pháp luật của Ta: trong Chánh pháp luật của Ta cũng có rất nhiều trân bảo, vô lượng đồ quí báu lạ mắt; đủ các loại đồ trân kỳ được chứa đầy trong đó. Những pháp trân bảo đó là: Bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi, Thánh đạo tám chi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như biển chứa nhiều trân bảo, Chánh pháp luật có các pháp báu: bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi, Thánh đạo tám chi.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như đại hải là chỗ cư trú của các vị thần lớn. Những vị thần đó tên là A-tu-la, Kiền-thấp-hòa, La-sát, cá kình, rùa, cá sấu, Bà-lưu-nê, Đế-nghê, Đế-nghê-già-la, Đề-đế-nghê-già-la. Lại nữa, trong đại hải, rất kỳ lạ, rất đặc biệt, có chúng sanh thân thể tới một trăm do-tuần, hai trăm do-tuần, cho đến ba trăm do-tuần, bảy trăm do-tuần mà thân vẫn ở trong trong đại hải. Này Đại Mục-kiền-liên, Chánh pháp luật của Ta cũng giống như vậy, có các thần to lớn, là Thánh chúng, đều cư trú trong đó. Tên của các thần to lớn đó là: A-la-hán, Hướng A-la-hán, A-na-hàm, Hướng A-na-hàm, Tư-đa-hàm, Hướng Tư-đa-hàm, Tu-đà-hoàn, Hướng Tu-đà-hoàn. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ sáu trong Chánh pháp luật của Ta: trong Chánh pháp luật của Ta, có các thần to lớn, là Thánh chúng, đều cư trú trong đó. Tên của các thần to lớn đó là: A-la-hán, Hướng A-la-hán, A-na-hàm, Hướng A-na-hàm, Tư-đà-hàm, Hướng Tư-đà-hàm, Tu-đà-hoàn, Hướng Tu-đà-hoàn.</p>
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như đại hải thanh tịnh không dung chứa tử thi, nếu có người mạng chung trong biển, thì qua một đêm, gió sẽ thổi tấp vào bờ. Này Đại Mục-kiền-liên, Chánh pháp luật của Ta cũng giống như vậy, Thánh chúng thanh tịnh không dung chứa tử thi. Nếu có người nào không tinh tấn, sanh ra điều ác, phi phạm hạnh mà xưng là phạm hạnh, phi Sa-môn mà xưng là Sa-môn; người ấy dù ở trong Thánh chúng, nhưng cách Thánh chúng rất xa; Thánh chúng cũng lại cách người ấy rất xa. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ bảy trong Chánh pháp luật của Ta: trong Chánh pháp luật của Ta cũng giống như vậy, Thánh chúng thanh tịnh không dung chứa tử thi. Nếu có người nào không tinh tấn, sanh ra điều ác, phi phạm hạnh mà xưng là phạm hạng, phi Sa-môn mà xưng là Sa-môn; người ấy dù ở trong Thánh chúng, nhưng cách Thánh chúng rất xa; Thánh chúng cũng lại cách người ấy rất xa.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như biển là chỗ ở của các thần lớn, Thánh chúng gồm bốn hướng và bốn quả cư trú trong Chánh pháp luật. Như biển không dung chứa tử thi, Thánh chúng thanh tịnh cũng cách xa kẻ phi phạm hạnh mà xưng là phạm hạnh.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Đại Mục-kiền-liên, giống như đại hải thuộc về châu Diêm-phù có năm sông lớn, là Hằng-già, Diêu-vưu-na, Xa-lao-phù, A-di-la-ba-đề, Ma-xí. Tất cả đều chảy vào đại hải. Và trong đại hải nước do rồng tuôn từ trời đổ xuống, giọt nước lớn bằng cái bánh xe. Tất nhiên, nước ấy không thể khiến cho đại hải có tăng có giảm. Này Đại Mục-kiền-liên, trong Chánh pháp luật của Ta cũng lại như vậy. Thiện gia nam tử thuộc dòng Sát-lị, cạo bỏ râu tóc, khoác áo cà xa, chí tín, lìa bỏ gia đình, xuất gia học đạo, bất động tâm giải thoát được tự tác chứng, thành tựu và an trụ. Này Đại Mục-kiền-liên, bất động tâm giải thoát trong Chánh pháp luật của Ta không tăng không giảm. Cũng như vậy, đối với thiện gia nam tử thuộc dòng Bà-la-môn, dòng cư sĩ, dòng thợ thuyền, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, bất động tâm giải thoát được tự tác chứng thành tựu an trụ. Này Đại Mục-kiền-liên, bất động tâm giải thoát trong Chánh pháp luật của Ta không tăng không giảm. Này Đại Mục-kiền-liên, đây là pháp vị tằng hữu thứ tám trong Chánh pháp luật của Ta: trong Chánh pháp luật của Ta, thiện gia nam tử thuộc gòng Sát-lị, cạo bỏ râu tóc, khoác áo cà xa, chí tín, lìa bỏ gia đình, sống không gia đình xuất gia học đạo, bất động tâm giải thoát, tự tác chứng, thành tựu an trụ. Cũng vậy đối với với tọâc tánh tử thuộc dòng Bà-la-môn, cư sĩ, thợ thuyền, cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, bất đọâng tâm giải thoát được tự tác chứng thành tựu và an trụ. Này Đại Mục-kiền-liên, bất đọâng tâm giải thoát trong Chánh pháp luật của Ta không tăng không giảm.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Như năm sông lớn và mưa trời đổ vào mà biển không tăng giảm, thiện nam tử thuộc mọi dòng họ xuất gia đều chứng bất động tâm giải thoát, và tâm giải thoát ấy không tăng không giảm. Đó là pháp vị tằng hữu thứ tám.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Phật thuyết như vậy. Tôn giả Đại Mục-kiền-liên và các Tỳ-kheo, sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả Đại Mục-kiền-liên và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

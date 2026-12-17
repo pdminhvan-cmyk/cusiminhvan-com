@@ -40,86 +40,124 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 147 - T26 0658b02–0659b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>)</span>
 </div></div>
 
-## Học rộng để làm gì
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Mục đích của bác văn tụng tập - MA 147</div><div class="kinh-body">
-<p class="han">生聞梵志即便問曰：「沙門瞿曇弟子或有在家，或有出家學道，以何義故博聞誦習耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sinh văn Phạm-chí tức tiện vấn viết: “Sa-môn Cù-đàm đệ tử hoặc hữu tại gia, hoặc hữu xuất gia học đạo, dĩ hà nghĩa cố bác văn tụng tập da? ”</p>
-<p class="han">世尊答曰：「梵志！我弟子或有在家，或出家學道，所以博聞誦習，欲自調御，欲自息止，自求滅訖。梵志！我弟子或有在家，或出家學道，以此義故博聞誦習。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Phạm-chí! Ngã đệ tử hoặc hữu tại gia, hoặc xuất gia học đạo, sở dĩ bác văn tụng tập, dục tự điều (điệu) ngự, dục tự tức chỉ, tự cầu diệt ngật. Phạm-chí! Ngã đệ tử hoặc hữu tại gia, hoặc xuất gia học đạo, dĩ thử nghĩa cố bác văn tụng tập. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<p class="viet">Bấy giờ, Bà-la-môn Sanh Văn, sau giữa trưa thong dong tản bộ đi đến chỗ Phật, chào hỏi xong, ngồi xuống một bên, bạch rằng:</p>
+<p class="viet">“Cù-đàm, tôi có điều muốn hỏi, Ngài nghe cho mới dám trình bày.”</p>
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, muốn hỏi gì xin cứ hỏi.”</p>
 <p class="viet">Bà-la-môn Sanh Văn bèn hỏi:</p>
 <p class="viet">“Đệ tử của Sa-môn Cù-đàm, hoặc có người tại gia, hoặc có người xuất gia học đạo, nhưng vì mục đích gì mà bác văn, tụng tập?”</p>
 <p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Đệ tử của Ta, hoặc tại gia hay xuất gia học đạo mà bác văn, tụng tập là muốn tự điều phục, muốn tự tịch tịnh, tự tìm cầu cứu cánh tịch diệt. Này Bà-la-môn, đệ tử của Ta tại gia hay xuất gia học đạo vì mục đích này mà bác văn tụng tập.”</p>
-<span class="kinh-cite">MA 147 - T26 0658b05–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Việc hỏng mà không sầu
+Tại Xá-vệ, Bà-la-môn Sanh Văn hỏi đệ tử của Cù-đàm bác văn, tụng tập vì mục đích gì. Thế Tôn đáp: để tự điều phục, tự tịch tịnh và tìm cầu cứu cánh tịch diệt.
 
-<div class="kinh"><div class="kinh-head">Công đức thứ nhất - MA 147</div><div class="kinh-body">
-<p class="han">梵志！多聞聖弟子晝日作業，欲得其利，彼所作業敗壞不成，彼所作業敗壞不成已，然不憂慼、愁煩、啼哭，不椎身懊惱，亦不癡狂。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí! Đa văn thánh đệ tử trú nhật tác nghiệp, dục đắc kỳ lợi, bỉ sở tác nghiệp bại hoại bất thành, bỉ sở tác nghiệp bại hoại bất thành dĩ, nhiên bất ưu thích, sầu phiền, đề khốc, bất chuy thân áo não, diệc bất si cuồng.</p>
-<p class="viet">Này Bà-la-môn, đa văn Thánh đệ tử ban ngày làm các công nghiệp cốt để mưu cầu lợi ích, nhưng công nghiệp của họ thất bại, không thành. Khi những công nghiệp của họ thất bại không thành, họ không ưu sầu, phiền muộn, khóc than; không vật mình, áo não; cũng không phát cuồng.</p>
-<span class="kinh-cite">MA 147 - T26 0658b15–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
+### Đoạn 2
 
-## Xa người thương mà không cuồng
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn Sanh Văn lại hỏi:</p>
+<p class="viet">“Này Cù-đàm, bác văn tụng tập có sự sai biệt chăng? Bác văn tụng tập có công đức chăng?”</p>
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, bác văn tụng tập có sự sai biệt, bác văn tụng tập cũng có công đức.”</p>
+<p class="viet">Bà-la-môn Sanh Văn hỏi:</p>
+<p class="viet">“Cù-đàm, bác văn tụng tập có sự sai biệt gì? Có công đức gì?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Khi phải chia lìa - MA 147</div><div class="kinh-body">
-<p class="han">復次，梵志！多聞聖弟子所有愛念，異無散解，不復相應，與別離已，然不憂慼、愁煩、啼哭，不椎身懊惱，亦不癡狂。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, Phạm-chí! Đa văn thánh đệ tử sở hữu ái niệm, dị vô tán giải (giới, giái), bất phục tương (tướng) ưng (ứng), dữ biệt ly dĩ, nhiên bất ưu thích, sầu phiền, đề khốc, bất chuy thân áo não, diệc bất si cuồng.</p>
-<p class="viet">Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có những gì yêu thương mà bị đổi thay, tán thất, không còn sum họp, cách biệt chia lìa, nhưng vẫn không ưu sầu phiền muộn, khóc than; không vật mình áo não, cũng không phát si phát cuồng.</p>
-<span class="kinh-cite">MA 147 - T26 0658b23–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
+Sanh Văn hỏi bác văn tụng tập có sự sai biệt và công đức gì. Thế Tôn xác nhận là có và bắt đầu giải thích.
 
-## Nhẫn được khổ
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Đói khát, lời dữ, bệnh tật - MA 147</div><div class="kinh-body">
-<p class="han">復次，梵志！多聞聖弟子能忍飢渴、寒熱、蚊虻、蠅蚤，風日所逼、惡聲捶杖亦能忍之，身遇諸疾，極為苦痛，至命欲絕，諸不可樂皆能堪耐。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, Phạm-chí! Đa văn thánh đệ tử năng nhẫn cơ khát, hàn nhiệt, văn manh, dăng tảo, phong nhật sở bức, ác (ố, ô) thanh chủy trượng diệc năng nhẫn chi, thân ngộ chư tật, cực vi (vy, vị) khổ thống, chí mạng dục tuyệt, chư bất khả lạc (nhạc, nhạo) giai năng kham nại.</p>
-<p class="viet">Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có thể nhẫn nại đói khát, lạnh nóng, muỗi mòng, chí rận, gió nắng bức bách, tiếng dữ, gậy hèo cũng có thể nhẫn; thân thể gặp các thứ bệnh tật rất đau đớn đến gần như tuyệt mạng và những điều không khả lạc thảy đều có thể nhẫn nại.</p>
-<span class="kinh-cite">MA 147 - T26 0658c09–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thế Tôn nói:</p>
+<p class="viet">“Này Bà-la-môn, đa văn Thánh đệ tử ban ngày làm các công nghiệp cốt để mưu cầu lợi ích, nhưng công nghiệp của họ thất bại, không thành. Khi những công nghiệp của họ thất bại không thành, họ không ưu sầu, phiền muộn, khóc than; không vật mình, áo não; cũng không phát cuồng. Này Bà-la-môn, nếu đa văn Thánh đệ tử ban ngày làm các công nghiệp mà những công nghiệp ấy thất bại không thành; dù những công nghiệp ấy đã thất bại không thành, họ vẫn không ưu sầu phiền muộn, khóc than; không vật mình áo não; cũng không phát si phát cuồng, này Bà-la-môn, đó là bác văn tụng tập có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có những gì yêu thương mà bị đổi thay, tán thất, không còn sum họp, cách biệt chia lìa, nhưng vẫn không ưu sầu phiền muộn, khóc than; không vật mình áo não, cũng không phát si phát cuồng. Này Bà-la-môn, nếu đa văn Thánh đệ tử có những gì yêu thương mà bị đổi thay, tán thất, không còn sum họp, cách biệt, chia lìa, nhưng vẫn không ưu sầu, phiền muộn, khóc than; không vật mình áo não, cũng không phát si phát cuồng, này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ba niệm ác không dính
+Đa văn Thánh đệ tử khi công việc mưu sinh thất bại thì không ưu sầu, khóc than, không phát cuồng. Khi những gì yêu thương bị đổi thay, chia lìa, vị ấy cũng không ưu sầu, phiền muộn.
 
-<div class="kinh"><div class="kinh-head">Dục, nhuế, hại - MA 147</div><div class="kinh-body">
-<p class="han">復次，梵志！多聞聖弟子若生三惡不善之念，欲念、恚念及害念，為此三惡不善念已，心終不著。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, Phạm-chí! Đa văn thánh đệ tử nhược sinh tam ác (ố, ô) bất thiện chi niệm, dục niệm, khuể niệm cập hại niệm, vi (vy, vị) thử tam ác bất thiện niệm dĩ, tâm chung bất trước (trứ).</p>
-<p class="viet">Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử khi sanh khởi ba niệm ác bất thiện là: niệm dục, niệm nhuế và niệm hại, với ba niệm ác bất thiện này, trong tâm không hề bị dính trước.</p>
-<span class="kinh-cite">MA 147 - T26 0658c23–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
+### Đoạn 4
 
-## Chứng Tu-đà-hoàn
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử biết rằng những tài vật sở hữu này thảy đều vô thường, nên nghĩ đến sự xuất gia học đạo. Này Bà-la-môn, nếu đa văn Thánh đệ tử biết rằng những tài vật sở hữu thảy đều vô thường nên nghĩ đến sự xuất gia học đạo, này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử sau khi biết rằng tài vật sở hữu thảy đều vô thường, bèn cạo bỏ râu tóc, chí tín, lìa bỏ gia đình, sống không gia đình, học đạo. Này Bà-la-môn, nếu đa văn Thánh đệ tử sau khi biết rằng những sở hữu tài vật thảy đều vô thường, bèn cạo bỏ râu tóc, khoác áo ca-sa, chí tín lìa bỏ gia đình sống không gia đình học đạo, này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Bảy lần qua lại - MA 147</div><div class="kinh-body">
-<p class="han">復次，梵志！多聞聖弟子三結已盡，得須陀洹，不墮惡法，定趣正覺，極受七有，天上、人間七往來已，則得苦邊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, Phạm-chí! Đa văn thánh đệ tử tam kết dĩ tận, đắc Tu-đà-hoàn, bất đọa ác (ố, ô) pháp, định thú chính giác, cực thọ thất hữu, thiên thượng, nhân gian thất vãng lai dĩ, tắc đắc khổ biên.</p>
-<p class="viet">Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử mà ba kết sử đã đoạn tận, chứng đắc Tu-đà-hoàn, không đọa pháp ác, quyết định đi đến chánh giác, tối đa bảy lần tái sanh; sau khi bảy lần qua lại nhân gian thiên thượng rồi đoạn tận khổ biên.</p>
-<span class="kinh-cite">MA 147 - T26 0659a04–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
+Vị ấy biết tài vật đều vô thường nên nghĩ đến xuất gia, rồi cạo bỏ râu tóc, chí tín xuất gia học đạo.
 
-## Không gì hơn nữa
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Công đức tối thượng - MA 147</div><div class="kinh-body">
-<p class="han">生聞梵志復問世尊：「此博聞誦習有此差別，有此功德，頗更有差別，更有功德，最上、最妙、最勝耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sinh văn Phạm-chí phục (phúc) vấn Thế Tôn: “Thử bác văn tụng tập hữu thử sai biệt, hữu thử công đức, phả cánh (canh) hữu sai biệt, cánh hữu công đức, tối thượng, tối diệu, tối thắng da? ”</p>
-<p class="han">世尊答曰：「梵志！此博聞誦習有此差別，有此功德，更無差別，更無功德，最上、最妙、最勝者。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Phạm-chí! Thử bác văn tụng tập hữu thử sai biệt, hữu thử công đức, cánh (canh) vô sai biệt, cánh vô công đức, tối thượng, tối diệu, tối thắng giả. ”</p>
-<p class="viet">Bạch Thế Tôn, bác văn tụng tập có sự sai biệt này, có công đức này. Còn có sự sai biệt nào, còn có công đức nào tối thượng, tối diệu, tối thắng nữa chăng?”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có thể nhẫn nại đói khát, lạnh nóng, muỗi mòng, chí rận, gió nắng bức bách, tiếng dữ, gậy hèo cũng có thể nhẫn; thân thể gặp các thứ bệnh tật rất đau đớn đến gần như tuyệt mạng và những điều không khả lạc thảy đều có thể nhẫn nại. Này Bà-la-môn, nếu đa văn Thánh đệ tử có thể kham nhẫn đói khát, lạnh nóng, muỗi mòng, chí rận, gió nắng bức bách, tiếng dữ, gậy hèo cũng có thể nhẫn; thân thể gặp các bệnh tật rất đau đớn đến gần như tuyệt mạng và những điều không khả lạc thảy đều có thể nhẫn nại, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử nhẫn nại những điều không hoan lạc. Khi những điều không hoan lạc đã sanh, trong lòng không hề bị vướng bận. Này Bà-la-môn, nếu đa văn Thánh đệ tử nhẫn nại những điều không hoan lạc; những điều không hoan lạc đã sanh, trong tâm không hề bị vướng bận, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử nhẫn nại sự sợ hãi. Khi sự sợ hãi phát sanh, trong tâm không hề bị vướng bận. Này Bà-la-môn, nếu đa văn Thánh đệ tử nhẫn nại sự sợ hãi, khi sự sợ hãi phát sanh, trong tâm không hề vướng bận, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị ấy nhẫn nại được đói khát, lạnh nóng, muỗi mòng, tiếng dữ, gậy hèo, bệnh đau gần chết. Những điều không hoan lạc và sự sợ hãi khởi lên, tâm cũng không vướng bận.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử khi sanh khởi ba niệm ác bất thiện là: niệm dục, niệm nhuế và niệm hại, với ba niệm ác bất thiện này, trong tâm không hề bị dính trước. Này Bà-la-môn, nếu đa văn Thánh đệ tử phát sanh ba niệm ác bất thiện, niệm dục, niệm nhuế và niệm hại, với ba niệm ác bất thiện này mà trong tâm không hề bị dính trước, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử ly dục, ly ác bất thiện pháp, cho đến chứng đắc Tứ thiền, thành tựu an trụ. Này Bà-la-môn, nếu đa văn Thánh đệ tử ly dục, ly ác bất thiện pháp, cho đến chứng đắc Tứ thiền, thành tựu an trụ, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi niệm dục, niệm nhuế, niệm hại sanh khởi, tâm vị ấy không dính trước. Vị ấy ly dục, ly pháp bất thiện, cho đến chứng Tứ thiền.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử mà ba kết sử đã đoạn tận, chứng đắc Tu-đà-hoàn, không đọa pháp ác, quyết định đi đến chánh giác, tối đa bảy lần tái sanh; sau khi bảy lần qua lại nhân gian thiên thượng rồi đoạn tận khổ biên. Này Bà-la-môn, nếu đa văn Thánh đệ tử ba kết sử đã đoạn tận, chứng đắc Tu-đà-hoàn, không đọa pháp ác, quyết định đi đến chánh giác, tối đa bảy lần tái sanh; sau khi bảy lần qua lại nhân gian và thiên thượng rồi đoạn tận khổ biên, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử ba kết sử đã đoạn tận, dâm, nộ và si đã mỏng, chứng đắc Nhất lai, chỉ một lần qua lại thiên thượng và nhân gian rồi đạt đến khổ biên. Này Bà-la-môn, nếu đa văn Thánh đệ tử ba kết sử đã đoạn tận, dâm, và nộ si đã mỏng, chứng đắc Nhất lai, chỉ một lần qua lại thiên thượng và nhân gian rồi đạt đến khổ biên, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử năm hạ phần kết đã đoạn tận, sanh vào nơi kia mà Bát-niết-bàn, chứng đắc pháp bất thối, không trở lại thế gian này. Này Bà-la-môn, nếu đa văn Thánh đệ tử năm hạ phần kết đã đoạn tận, sanh vào nơi kia mà Bát-niết-bàn, chứng đắc pháp bất thối, không trở lại thế gian này, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị ấy đoạn ba kết sử, chứng Tu-đà-hoàn, tối đa bảy lần tái sanh. Rồi làm mỏng dâm, nộ, si mà chứng Nhất lai; đoạn năm hạ phần kết thì sanh nơi kia mà Bát-niết-bàn, không trở lại.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, đa văn Thánh đệ tử có tịch tịnh giải thoát, ly sắc, chứng vô sắc, với định như thế mà thân tác chứng, thành tựu an trụ, do tuệ quán mà vĩnh viễn đoạn trừ các lậu. Này Bà-la-môn, nếu đa văn Thánh đệ tử có tịch tịnh giải thoát, ly sắc, chứng vô sắc, với định như thế mà thân tác chứng, thành tựu an trụ, do tuệ quán mà vĩnh viễn đoạn trừ các lậu, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.</p>
+<p class="viet">“Lại nữa, đa văn Thánh đệ tử với các như ý túc là thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, các lậu đã đoạn tận, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại mà tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa’. Này Bà-la-môn, đa văn Thánh đệ tử này với các như ý túc là thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, các lậu đã đoạn tận, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại mà tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa’, thì này Bà-la-môn, đó là bác văn tụng tập mà có sự sai biệt, có công đức này.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị ấy chứng tịch tịnh giải thoát, ly sắc, chứng vô sắc, dùng tuệ quán đoạn trừ các lậu. Cuối cùng vị ấy có như ý túc, thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, lậu tận, tâm giải thoát, tuệ giải thoát ngay đời này. Mỗi bậc đều là sai biệt và công đức của bác văn tụng tập.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn Sanh Văn lại hỏi:</p>
+<p class="viet">“Bạch Thế Tôn, bác văn tụng tập có sự sai biệt này, có công đức này. Còn có sự sai biệt nào, còn có công đức nào tối thượng, tối diệu, tối thắng nữa chăng?”</p>
 <p class="viet">Thế Tôn nói:</p>
 <p class="viet">“Này Bà-la-môn, bác văn tụng tập này có sự sai biệt này và với công đức này không còn có sự sai biệt, không còn có công đức nào tối thượng, tối diệu, tối thắng nữa.”</p>
-<span class="kinh-cite">MA 147 - T26 0659b05–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_036" target="_blank" rel="noopener">CBETA T0026_036</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Sanh Văn hỏi còn công đức nào tối thượng hơn nữa không. Thế Tôn đáp không còn sai biệt hay công đức nào tối thượng, tối thắng hơn.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 147 ¶26</div><div class="kinh-body">
-<p class="viet">Bà-la-môn Sanh Văn sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 147 - T26 0658b02–0659b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma147/vi/tue_sy" target="_blank" rel="noopener">ma147/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 10
 
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn Sanh Văn bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã hiểu. Bạch Thiện Thệ, con đã rõ. Bạch Thế Tôn, con nay tự quy y Phật, Pháp và Tỳ-kheo Tăng. Cúi mong Thế Tôn nhận con làm Ưu-bà-tắc, kể từ hôm nay trọn đời quy y cho đến tận mạng.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sanh Văn thưa đã hiểu rõ, quy y Phật, Pháp, Tỳ-kheo Tăng và xin làm Ưu-bà-tắc trọn đời.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Bà-la-môn Sanh Văn sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Bà-la-môn Sanh Văn hoan hỷ phụng hành.
 
 ## Giải thích
 

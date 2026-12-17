@@ -40,32 +40,62 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 22 - T26 0449c08–0450c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>)</span>
 </div></div>
 
-## Lời Xá-lợi-phất và lời bác
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Xá-lợi-phất nói, Ô-đà-di bác - MA 22</div><div class="kinh-body">
-<p class="han">若比丘成就戒，成就定，成就慧者，便於現法出入想知滅定，必有此處；若於現法不得究竟智，身壞命終，過摶食天，生餘意生天中，於彼出入想知滅定，必有此處。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ giả, tiện ư hiện pháp xuất nhập tưởng tri diệt định, tất hữu thử xứ (xử); nhược ư hiện pháp bất đắc cứu cánh trí, thân hoại mạng chung, quá đoàn thực (tự) thiên, sinh dư ý sinh thiên trung (trúng), ư bỉ xuất nhập tưởng tri diệt định, tất hữu thử xứ. ”</p>
-<p class="han">是時，尊者烏陀夷共在眾中，尊者烏陀夷白曰：「尊者舍梨子！若比丘生餘意生天中，出入想知滅定者，終無此處。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, tôn giả ô đà di cộng tại chúng trung (trúng), tôn giả ô đà di bạch viết: “Tôn giả xá lê tử! Nhược Tỳ-kheo sinh dư ý sinh thiên trung, xuất nhập tưởng tri diệt định giả, chung vô thử xứ (xử). ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất nói với các Tỳ-kheo rằng:</p>
 <p class="viet">“Nếu Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ thì ngay trong đời hiện tại mà ra vào định tưởng thọ diệt; tất có trường hợp này. Nếu ngay trong đời hiện tại mà không chứng được cứu cánh trí, khi thân hoại mạng chung, vượt qua khỏi trời Đoàn thực, sanh lên các cõi trời Ý sanh, tại các cõi ấy mà ra vào định tướng tri diệt; tất có trường hợp này”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Xá-vệ, Tôn giả Xá-lợi-phất nói: Tỳ-kheo thành tựu giới, định, tuệ thì ngay đời này có thể ra vào định tưởng thọ diệt. Nếu đời này chưa chứng cứu cánh trí thì khi mạng chung, vượt trời Đoàn thực, sanh các cõi trời Ý sanh và ra vào định ấy tại đó.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc đó Tôn giả Ô-đà-di cũng hiện diện trong đại chúng. Tôn giả Ô-đà-di nói rằng:</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu Tỳ-kheo sanh lên các cõi trời ý sanh khác, mà ra vào định tưởng tri diệt; hoàn toàn không có trường hợp ấy”.</p>
-<span class="kinh-cite">MA 22 - T26 0449c09–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<p class="viet">Tôn giả Xá-lợi-phất ba lần lặp lại, nói với các Tỳ-kheo rằng:</p>
+<p class="viet">“Nếu Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ thì ngay trong đời hiện tại mà ra vào định tưởng thọ diệt; tất có trường hợp này. Nếu ngay trong đời hiện tại mà không chứng được cứu cánh trí, khi thân hoại mạng chung, vượt qua khỏi trời Đoàn thực, sanh lên các cõi trời Ý sanh, tại các cõi ấy mà ra vào định tướng tri diệt; tất có trường hợp này”.</p>
+<p class="viet">Tôn giả Ô-đà-di cũng ba lần lặp lại, thưa rằng:</p>
+<p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu Tỳ-kheo sanh lên các cõi trời Ý sanh khác, mà ra vào định tưởng thọ diệt; hoàn toàn không có trường hợp ấy”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Hai bên lặp lại ba lần. Không ai lên tiếng bênh, Xá-lợi-phất đi đến chỗ Phật; Ô-đà-di cũng theo đến. Trước mặt Phật, cuộc tranh luận lặp lại thêm ba lần nữa. Lần này Xá-lợi-phất nghĩ <span class="han">我宜默然</span> <span class="hanviet-inline">(ngã nghi mặc nhiên)</span>: ta nên im lặng.
+Tôn giả Ô-đà-di cho rằng sanh lên cõi trời Ý sanh mà ra vào định tưởng thọ diệt là không có trường hợp ấy. Cả hai vị đều ba lần lặp lại ý mình.
 
-## Đức Phật quở trách
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Đức Phật hỏi Ô-đà-di - MA 22</div><div class="kinh-body">
-<p class="han">於是，世尊問曰：「烏陀夷！汝說意生天為是色耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn vấn viết: “Ô đà di! Nhữ thuyết (duyệt, thuế) ý sinh thiên vi (vy, vị) thị sắc da? ”</p>
-<p class="han">尊者烏陀夷白世尊曰：「是也。世尊！」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả ô đà di bạch Thế Tôn viết: “Thị dã. Thế Tôn! ”</p>
-<p class="han">世尊面訶烏陀夷曰：「汝愚癡人！盲無有目，以何等故，論甚深阿毘曇？」於是，尊者烏陀夷為佛面訶已，內懷憂慼，低頭默然，失辯無言，如有所思。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn diện ha ô đà di viết: “Nhữ ngu si nhân! Manh vô hữu mục, dĩ hà đẳng cố, luận thậm thâm a tỳ đàm? ”ư thị, tôn giả ô đà di vi (vy, vị) Phật diện ha dĩ, nội hoài ưu thích, đê đầu mặc nhiên, thất biện vô ngôn, như hữu sở tư (tai, tứ).</p>
-<p class="han">世尊面訶尊者烏陀夷已，語尊者阿難曰：「上尊名德長老比丘為他所詰，汝何以故，縱而不撿？汝愚癡人！無有慈心，捨背上尊名德長老。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn diện ha tôn giả ô đà di dĩ, ngữ tôn giả A-nan viết: “Thượng tôn danh đức trưởng (trường, trướng) lão Tỳ-kheo vị (vi, vy) tha sở cật, nhữ hà dĩ cố, tung (tông, túng, tổng) nhi bất kiểm? Nhữ ngu si nhân! Vô hữu từ tâm, xả bối thượng tôn danh đức trưởng lão. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc đó Tôn giả Xá-lợi-phất liền suy nghĩ như thế này: “Thầy Tỳ-kheo này cho đến ba lần bác lời ta nói, và cũng không có vị Tỳ-kheo nào tán thán lời ta nói. Vậy ta hãy đi đến Đức Thế Tôn”.</p>
+<p class="viet">Rồi Tôn giả Xá-lợi-phất đi đến chỗ Phật, cúi đầu đảnh lễ rồi ngồi xuống một bên.</p>
+<p class="viet">Sau khi Tôn giả Xá-lợi-phất ra đi chẳng bao lâu, Tôn giả Ô-đà-di cũng đi đến chỗ Phật, cúi đầu đảnh lễ rồi ngồi xuống một bên.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thấy không ai tán thán lời mình, Tôn giả Xá-lợi-phất đến chỗ Phật; Tôn giả Ô-đà-di cũng theo đến.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Nơi đây, Tôn giả Xá-lợi-phất lại nói với các Tỳ-kheo rằng:</p>
+<p class="viet">“Nếu Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ thì ngay trong đời hiện tại mà ra vào định tưởng thọ diệt; tất có trường hợp này. Nếu ngay trong đời hiện tại mà không chứng được cứu cánh trí, khi thân hoại mạng chung, vượt qua khỏi trời Đoàn thực, sanh lên các cõi trời Ý sanh, tại các cõi ấy mà ra vào định tưởng thọ diệt; tất có trường hợp này”.</p>
+<p class="viet">Tôn giả Ô-đà-di lại thưa rằng:</p>
+<p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu Tỳ-kheo sanh lên các cõi trời Ý sanh khác, mà ra vào định tưởng thọ diệt; hoàn toàn không có trường hợp ấy”.</p>
+<p class="viet">Tôn giả Xá-lợi-phất ba lần lặp lại, nói với các Tỳ-kheo rằng:</p>
+<p class="viet">“Nếu Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ thì ngay trong đời hiện tại mà ra vào định tưởng thọ diệt; tất có trường hợp này. Nếu ngay trong đời hiện tại mà không chứng được cứu cánh trí, khi thân hoại mạng chung, vượt qua khỏi trời Đoàn thực, sanh lên các cõi trời Ý sanh, tại các cõi ấy mà ra vào định tướng tri diệt; tất có trường hợp này”.</p>
+<p class="viet">Tôn giả Ô-đà-di cũng ba lần lặp lại, thưa rằng:</p>
+<p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu Tỳ-kheo sanh lên các cõi trời Ý sanh khác, mà ra vào định tưởng thọ diệt; hoàn toàn không có trường hợp ấy”.</p>
+<p class="viet">Tôn giả Xá-lợi-phất suy nghĩ thế này: “Thầy Tỳ-kheo này ở trưóc Đức Thế Tôn, lặp lại ba lần bác lời ta nói, cũng không có vị Tỳ-kheo nào tán thán lời ta nói; vậy ta nên im lặng”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trước Thế Tôn, hai vị lại ba lần nói như cũ. Tôn giả Xá-lợi-phất thấy không ai tán thán nên im lặng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc ấy Đức Thế Tôn hỏi rằng:</p>
 <p class="viet">“Này Ô-đà-di, ngươi cho Ý sanh thiên là sắc chăng?”</p>
 <p class="viet">Tôn giả Ô-đà-di bạch Đức Thế Tôn rằng:</p>
@@ -73,47 +103,110 @@ Hai bên lặp lại ba lần. Không ai lên tiếng bênh, Xá-lợi-phất đ
 <p class="viet">Đức Thế Tôn liền khiển trách:</p>
 <p class="viet">“Ngươi là người ngu si mờ tối, không có mắt, bằng vào những gì mà có thể luận bàn về A-tỳ-đàm thâm sâu?”</p>
 <p class="viet">Bấy giờ Tôn giả Ô-đà-di sau khi bị Thế Tôn quở mắng lòng dạ u sầu, cúi đầu im lặng, không còn lời lẽ để biện luận, như có điều suy nghĩ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn hỏi Ô-đà-di có cho trời Ý sanh là sắc không; Tôn giả đáp đúng vậy. Thế Tôn quở trách Tôn giả ngu si, không có mắt mà luận bàn A-tỳ-đàm thâm sâu; Tôn giả cúi đầu im lặng.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Thế Tôn sau khi quở mắng Tôn giả Ô-đà-di rồi, nói Tôn giả A-nan rằng:</p>
 <p class="viet">“Khi một Tỳ-kheo trưởng lão là bậc Danh đức Thượng tôn mà bị người khác cật vấn, tại sao ngươi bỏ mặc, không chiếu cố? Ngươi, là người ngu si, không có lòng từ, quay lưng lại với bậc Trưởng lão Thượng tôn Danh đức”.</p>
-<span class="kinh-cite">MA 22 - T26 0450a15–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Rồi Đức Phật nhắc lại đúng lời Xá-lợi-phất và vào thiền thất. A-nan thấy mình bị trách vì việc người khác, nhờ Tôn giả Bạch Tịnh (<span class="han">白淨</span> <span class="hanviet-inline">(bạch tịnh)</span>) chiều nay đứng ra trả lời.
+Thế Tôn cũng quở Tôn giả A-nan đã bỏ mặc khi một bậc Trưởng lão Thượng tôn Danh đức bị cật vấn.
 
-## Năm pháp của bậc trưởng lão
+### Đoạn 7
 
-Buổi chiều, Đức Phật hỏi Bạch Tịnh trưởng lão có mấy pháp thì được đồng phạm hạnh kính trọng. Bạch Tịnh kể năm pháp. Tóm theo bản Việt:
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn sau khi quở mắng Tôn giả Ô-đà-di và Tôn giả A-nan, bèn nói với các Tỳ-kheo rằng:</p>
+<p class="viet">“Nếu Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ thì ngay trong đời hiện tại mà ra vào định tưởng thọ diệt; tất có trường hợp này. Nếu ngay trong đời hiện tại mà không chứng được cứu cánh trí, khi thân hoại mạng chung, vượt qua khỏi trời Đoàn thực, sanh lên các cõi trời ý sanh, tại các cõi ấy mà ra vào định tưởng thọ diệt; tất có trường hợp này”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-| # | Pháp | Tên gọi trong bản Hán |
-|---|---|---|
-| 1 | giữ giới cấm, thấy lỗi nhỏ cũng sợ | <span class="han">禁戒長老</span> <span class="hanviet-inline">(cấm giới trưởng (trường, trướng) lão)</span> |
-| 2 | học rộng nghe nhiều, nhớ không quên | <span class="han">多聞長老</span> <span class="hanviet-inline">(đa văn trưởng (trường, trướng) lão)</span> |
-| 3 | được bốn tăng thượng tâm, dễ không khó | <span class="han">禪伺長老</span> <span class="hanviet-inline">(thiền tứ trưởng (trường, trướng) lão)</span> |
-| 4 | tu trí tuệ, thấy pháp hưng suy | <span class="han">智慧長老</span> <span class="hanviet-inline">(trí tuệ trưởng (trường, trướng) lão)</span> |
-| 5 | các lậu đã hết | <span class="han">漏盡長老</span> <span class="hanviet-inline">(lậu tận trưởng (trường, trướng) lão)</span> |
+Rồi Thế Tôn tự nói lại với các Tỳ-kheo đúng như lời Tôn giả Xá-lợi-phất đã nói.
 
-Câu hỏi tiếp theo mới là chỗ sắc của kinh:
+### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Nếu không có năm pháp - MA 22</div><div class="kinh-body">
-<p class="han">世尊問曰：「白淨！若長老比丘無此五法，當以何義使諸梵行者愛敬尊重？」尊者白淨白曰：「世尊！若長老比丘無此五法者，更無餘事使諸梵行愛敬尊重，唯以老耄、頭白、齒落，盛壯日衰，身曲脚戾，體重氣上，柱杖而行，肌縮皮緩，皺如麻子，諸根毀熟，顏色醜惡，彼因此故，使諸梵行愛敬尊重。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vấn viết: “Bạch tịnh! Nhược trưởng (trường, trướng) lão Tỳ-kheo vô thử ngũ pháp, đương (đáng) dĩ hà nghĩa sử chư phạm hạnh (hành, hàng, hạng) giả ái kính tôn trọng (trùng)? ”tôn giả bạch tịnh bạch viết: “Thế Tôn! Nhược trưởng lão Tỳ-kheo vô thử ngũ pháp giả, cánh (canh) vô dư sự sử chư phạm hạnh ái kính tôn trọng, duy dĩ lão mạo, đầu bạch, xỉ lạc, thịnh tráng nhật suy, thân khúc cước lệ, thể trọng khí thượng, trụ trượng nhi hành, cơ súc bì hoãn, trứu như ma tử, chư căn hủy thục, nhan sắc xú ác (ố, ô), bỉ nhân thử cố, sử chư phạm hạnh ái kính tôn trọng. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói như vậy xong liền vào tịnh thất im lặng tĩnh tọa. Bấy giờ Tôn giả Bạch Tịnh đang hiện diện trong đại chúng. Tôn giả A-nan thưa với Tôn giả Bạch Tịnh rằng:</p>
+<p class="viet">“Đó là việc làm của vị khác mà tôi bị quở mắng. Thưa Tôn giả Bạch Tịnh, vào xế chiều Thế Tôn rời khỏi tịnh thất mà đến trước chúng Tỳ-kheo, trải tòa ngồi, để cùng thảo luận vấn đề này. Tôn giả Bạch Tịnh, ngài nên trả lời việc này. Tôi rất thẹn với Đức Thế Tôn và các đồng phạm hạnh”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn vào tịnh thất. Tôn giả A-nan nói với Tôn giả Bạch Tịnh rằng mình bị quở vì việc của người khác, và nhờ Tôn giả trả lời khi Thế Tôn trở ra thảo luận.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ vào lúc xế chiều, Đức Thế Tôn từ thiền thất đi ra, đến trước chúng Tỳ-kheo, trải chỗ mà ngồi, rồi Ngài bảo rằng:</p>
+<p class="viet">“Này Bạch Tịnh, Tỳ-kheo Trưởng lão có mấy pháp để được các đồng phạm hạnh kính mến, tôn trọng?”</p>
+<p class="viet">Tôn giả Bạch Tịnh thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo Trưởng lão nếu có năm pháp sẽ được các đồng phạm hạnh khác tôn trọng, kính mến.</p>
+<p class="viet">“Những gì là năm?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Xế chiều, Thế Tôn ra trước chúng và hỏi Tôn giả Bạch Tịnh: Tỳ-kheo Trưởng lão có mấy pháp để được đồng phạm hạnh kính mến, tôn trọng. Tôn giả đáp có năm pháp.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo Trưởng lão tu tập các giới cấm, thủ hộ biệt giải thoát luật nghi, lại còn khéo thâu nhiếp các oai nghi lễ tiết, thấy những tội lỗi nhỏ nhặt cũng thường sanh tâm lo sợ, thọ trì học giới. Bạch Thế Tôn, vị Tỳ-kheo Trưởng lão Thượng tôn có cấm giới ấy sẽ được các đồng phạm hạnh kính mến tôn trọng.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, Tỳ-kheo Trưởng lão học rộng, nghe nhiều, ghi nhớ không quên, tích lũy kiến thức rộng rãi; những pháp nào mà khoảng đầu hoàn hảo, khoảng giữa hoàn hảo, khoảng cuối cùng hoàn hảo, có nghĩa lý, có văn từ, hiển hiện phạm hạnh, thanh tịnh trọn đủ, vị ấy học rộng nghe nhiều các pháp như vậy, học tập nhuần nhuyễn cả ngàn lần, tâm ý tư duy quán sát, thấy rõ ràng và hiểu thấu sâu xa. Bạch Thế Tôn, Tỳ-kheo trưởng lão thượng tôn đa văn ấy sẽ được các đồng phạm hạnh kính mến tôn trọng.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ nhất là giữ giới, thủ hộ Biệt giải thoát, thấy lỗi nhỏ cũng lo sợ. Thứ hai là đa văn, học thuộc nhuần nhuyễn các pháp đầu, giữa, cuối đều thiện và quán sát thấu suốt.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, bạch Thế Tôn, Tỳ-kheo Trưởng lão Thượng tôn có bốn tăng thượng tâm, sống an lạc trong đời hiện tại, dễ được chớ không khó. Bạch Thế Tôn, Tỳ-kheo Trưởng lão Thượng tôn có thiền tư ấy sẽ được các đồng phạm hạnh kính mến tôn trọng.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, Tỳ-kheo Trưởng lão tu hành trí tuệ, quán sát sự hưng khởi và suy tàn của các pháp, chứng đắc như thật trí, được sự sáng suốt của Thánh tuệ, phân biệt rõ ràng, chân chánh dứt hết khổ. Bạch Thế Tôn, Tỳ-kheo Trưởng lão Thượng tôn có trí tuệ sẽ được các đồng phạm hạnh kính mến tôn trọng.</p>
+<p class="viet">“Lại nữa, bạch Thế Tôn, Tỳ-kheo Trưởng lão đã dứt sạch các lậu, không còn kết sử, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại tự tri, tự giác, tự tác chứng, thành tựu và an trụ, ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Bạch Thế Tôn, Tỳ-kheo trưởng lão thượng tôn đã lậu tận ấy sẽ đưọc các đồng phạm hạnh kính mến tôn trọng”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ ba là có bốn tăng thượng tâm, an lạc ngay đời này. Thứ tư là tu tuệ, quán sự hưng suy của các pháp, chân chánh dứt khổ; thứ năm là lậu tận, tâm giải thoát, tuệ giải thoát.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn hỏi rằng:</p>
 <p class="viet">“Này Bạch Tịnh, nếu vị Tỳ-kheo Trưởng lão Thượng tôn không có năm pháp này, thì do nghĩa nào để cho các đồng phạm hạnh kính mến tôn trọng?”</p>
 <p class="viet">Tôn giả Bạch Tịnh thưa:</p>
 <p class="viet">“Bạch Thế Tôn, nếu vị Tỳ-kheo trưởng lão thượng tôn không có pháp này, thì thật không còn điều nào khác hơn để cho các đồng phạm hạnh kính mến tôn trọng. Chỉ còn lấy sự già nua, tóc bạc, răng rụng, sức khỏe ngày càng suy tàn, thân còm chân vẹo, cơ thể nặng nề, hơi thở đưa lên, chống gậy mà đi, thịt teo, da nhăn, xù xì như cây gai, các căn rời rụng, nhan sắc xấu xí. Vị ấy nhân những điều này được các đồng phạm hạnh kính mến, tôn trọng”.</p>
-<span class="kinh-cite">MA 22 - T26 0450b29–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh
+Thế Tôn hỏi nếu không có năm pháp ấy thì do đâu được kính trọng. Tôn giả Bạch Tịnh đáp chỉ còn sự già nua: tóc bạc, răng rụng, thân còm, chống gậy, da nhăn, các căn rời rụng.
 
-<div class="kinh"><div class="kinh-head">Xá-lợi-phất có đủ năm pháp - MA 22 ¶cuối</div><div class="kinh-body">
-<p class="han">白淨！舍梨子比丘成就此五法，汝等應共愛敬尊重。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bạch tịnh! Xá lê tử Tỳ-kheo thành tựu thử ngũ pháp, nhữ đẳng ưng (ứng) cộng ái kính tôn trọng (trùng). ”</p>
-<p class="han">佛說如是。尊者白淨及諸比丘，聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Tôn giả bạch tịnh cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Quả thật như vậy, quả thật như vậy, nếu Tỳ-kheo Trưởng lão Thượng tôn mà không có năm pháp này, thì thật không còn điều kiện nào khác hơn để cho các đồng phạm hạnh kính mến tôn trọng. Chỉ còn lấy sự già nua, tóc bạc, răng rụng, sức khỏe ngày càng suy tàn, thân còm chân vẹo, cơ thể nặng nề, hơi thở đưa lên, chống gậy mà đi, thịt teo, da nhăn, xù xì như cây gai, các căn rời rụng, nhan sắc xấu xí. Vị ấy nhân những điều này được các đồng phạm hạnh kính mến, tôn trọng.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn xác nhận đúng như vậy.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất có đủ năm pháp này, các ngươi phải kính mến tôn trọng. Vì sao thế?</p>
+<p class="viet">“Này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất tu tập các giới cấm, thủ hộ biệt giải thoát luật nghi, lại còn khéo thâu nhiếp các oai nghi lễ tiết, thấy những tội lỗi nhỏ nhặt cũng thường sanh tâm lo sợ, thọ trì học giới.</p>
+<p class="viet">“Lại nữa, này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất học rộng, nghe nhiều, ghi nhớ không quên, tích lũy kiến thức rộng rãi; những pháp nào mà khoảng đầu hoàn hảo, khoảng giữa hoàn hảo, khoảng cuối cùng hoàn hảo, có nghĩa lý, có văn từ, hiển hiện phạm hạnh, thanh tịnh trọn đủ; học rộng nghe nhiều các pháp như vậy, học tập nhuần nhuyễn cả ngàn lần, tâm ý tư duy quán sát, thấy rõ ràng và hiểu thấu sâu xa.</p>
+<p class="viet">“Lại nữa, này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất có bốn tăng thượng tâm, sống an lạc trong đời hiện tại, dễ được chớ không khó.</p>
+<p class="viet">“Lại nữa, này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất tu hành trí tuệ, quán sát sự hưng khởi và suy tàn của các pháp, chứng đắc như thật trí, được sự sáng suốt của Thánh tuệ, phân biệt rõ ràng, chân chánh dứt hết khổ.</p>
+<p class="viet">“Lại nữa, này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất đã dứt sạch các lậu, không còn kết sử, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại tự tri, tự giác, tự tác chứng, thành tựu và an trụ, ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
 <p class="viet">“Này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất thành tựu năm pháp này, các ngươi nên kính mến tôn trọng”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn dạy Tỳ-kheo Xá-lợi-phất có đủ năm pháp ấy: giữ giới, đa văn, bốn tăng thượng tâm, trí tuệ và lậu tận. Vì vậy các Tỳ-kheo nên kính mến, tôn trọng Tôn giả.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy. Tôn giả Bạch Tịnh và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 22 - T26 0450c26–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tôn giả Bạch Tịnh và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

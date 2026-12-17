@@ -40,73 +40,132 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 172 - T26 0709a08–0709c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>)</span>
 </div></div>
 
-## Tâm dẫn thế gian đi
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Câu hỏi thứ nhất - MA 172</div><div class="kinh-body">
-<p class="han">爾時，有一比丘獨安靖處宴坐思惟，心作是念：「誰將世間去？誰為染著？誰起自在？」彼時，比丘則於晡時從宴坐起，往詣佛所，稽首禮足，却坐一面，白曰：「世尊！我今獨安靖處宴坐思惟，心作是念：『誰將世間去？誰為染著？誰起自在？』」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hữu nhất Tỳ-kheo độc an tĩnh xứ (xử) yến tọa tư (tai, tứ) duy, tâm tác thị niệm: “Thùy tương (thương, tướng) thế gian khứ? Thùy vi (vy, vị) nhiễm trước (trứ)? Thùy khởi tự tại? ”bỉ thời, Tỳ-kheo tắc ư bô thời tùng (thung, tung, tòng, túng, tụng) yến tọa khởi, vãng nghệ Phật sở, khể thủ lễ túc, khước tọa nhất diện, bạch viết: “Thế Tôn! Ngã kim độc an tĩnh xứ yến tọa tư duy, tâm tác thị niệm: ‘Thùy tương thế gian khứ? Thùy vi nhiễm trước? Thùy khởi tự tại? ’”</p>
-<p class="han">世尊聞已，歎曰：「善哉！善哉！比丘！謂有賢道而有賢觀，極妙辯才，有善思惟。『誰將世間去？誰為染著？誰起自在？』比丘！所問為如是耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, thán viết: “Thiện tai! Thiện tai! Tỳ-kheo! Vị hữu hiền đạo nhi hữu hiền quán (quan), cực diệu biện tài, hữu thiện tư (tai, tứ) duy. ‘Thùy tương (thương, tướng) thế gian khứ? Thùy vi (vy, vị) nhiễm trước (trứ)? Thùy khởi tự tại? ’Tỳ-kheo! Sở vấn vi như thị da? ”</p>
-<p class="han">比丘答曰：「如是。世尊！」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo đáp viết: “Như thị. Thế Tôn! ”</p>
-<p class="han">世尊告曰：「比丘！心將世間去，心為染著，心起自在。比丘！彼將世間去，彼為染著，彼起自在。比丘！多聞聖弟子非心將去，非心染著，非心自在。比丘！多聞聖弟子不隨心自在，而心隨多聞聖弟子。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Tỳ-kheo! Tâm tương (thương, tướng) thế gian khứ, tâm vi (vy, vị) nhiễm trước (trứ), tâm khởi tự tại. Tỳ-kheo! Bỉ tương thế gian khứ, bỉ vi nhiễm trước, bỉ khởi tự tại. Tỳ-kheo! Đa văn thánh đệ tử phi tâm tương khứ, phi tâm nhiễm trước, phi tâm tự tại. Tỳ-kheo! Đa văn thánh đệ tử bất tùy tâm tự tại, nhi tâm tùy đa văn thánh đệ tử. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ, có một Tỳ-kheo sống cô độc tại một nơi an tĩnh, thiền tọa tư duy, tâm khởi ý niệm: “Cái gì dẫn thế gian đi? Bởi cái gì bị nhiễm trước? Cái gì sanh khởi mà tự tại?”</p>
 <p class="viet">Khi ấy, vào lúc xế chiều, Tỳ-kheo ấy từ thiền tọa dậy, đi đến chỗ Phật, cúi đầu đảnh lễ chân Phật rồi ngồi xuống một bên, bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, hôm nay con một mình ở một nơi yên tĩnh, thiền tọa tư duy, tâm khởi ý niệm ‘Cái gì dẫn thế gian đi? Bởi cái gì bị nhiễm trước? Cái gì sanh khởi mà tự tại?’”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Xá-vệ, một Tỳ-kheo thiền tọa nơi an tĩnh khởi nghĩ: cái gì dẫn thế gian đi, bởi cái gì bị nhiễm trước, cái gì sanh khởi mà tự tại. Xế chiều, vị ấy đến đảnh lễ và thưa câu hỏi ấy với Phật.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Thế Tôn nghe xong, khen ngợi:</p>
 <p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đường hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Cái gì dẫn thế gian đi? Bởi cái gì bị nhiễm trước? Cái gì sanh khởi mà tự tại?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
 <p class="viet">Thầy Tỳ-kheo ấy đáp:</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn khen câu hỏi là con đường hiền thiện, biện tài tinh diệu, và hỏi lại để xác nhận. Tỳ-kheo thưa đúng vậy.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Này Tỳ-kheo, tâm dẫn thế gian đi, tâm làm nhiễm trước, tâm sanh khởi tự tại. Này Tỳ-kheo, chính nó dẫn thế gian đi, chính nó làm nhiễm trước và cũng chính nó khởi tự tại. Này Tỳ-kheo, đa văn Thánh đệ tử không để tâm dẫn đi, không để tâm nhiễm trước, không để tâm tự tại. Này Tỳ-kheo, đa văn Thánh đệ tử không vâng theo sự tự tại của tâm, mà tâm tùy theo tự tại của đa văn Thánh đệ tử.”</p>
-<span class="kinh-cite">MA 172 - T26 0709a14–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_045" target="_blank" rel="noopener">CBETA T0026_045</a></span>
-</div></div>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành rồi lại hỏi tiếp:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Thế nào là đa văn
+Thế Tôn đáp: chính tâm dẫn thế gian đi, tâm làm nhiễm trước, tâm sanh khởi tự tại. Đa văn Thánh đệ tử không để tâm dẫn đi; không phải vị ấy theo tâm mà tâm tùy theo sự tự tại của vị ấy. Tỳ-kheo hoan hỷ và hỏi tiếp.
 
-<div class="kinh"><div class="kinh-head">Bốn câu kệ là đủ - MA 172</div><div class="kinh-body">
-<p class="han">世尊告曰：「比丘！我所說甚多，謂正經、歌詠、記說、偈他、因緣、撰錄、本起、此說、生處、廣解、未曾有法及說義。比丘！若有族姓子，我所說四句偈，知義知法，趣法向法，趣順梵行。比丘！說多聞比丘無復過是。比丘！如是多聞比丘，如來如是施設多聞比丘。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Tỳ-kheo! Ngã sở thuyết (duyệt, thuế) thậm đa, vị chính kinh, ca vịnh, ký thuyết, kệ tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sinh xứ (xử), quảng giải (giới, giái), vị tằng hữu pháp cập thuyết nghĩa. Tỳ-kheo! Nhược hữu tộc tánh tử, ngã sở thuyết tứ cú kệ, tri nghĩa tri pháp, thú pháp hướng pháp, thú thuận phạm hạnh (hành, hàng, hạng). Tỳ-kheo! Thuyết đa văn Tỳ-kheo vô phục (phúc) quá thị. Tỳ-kheo! Như thị đa văn Tỳ-kheo, Như Lai như thị thí (thi, dị, thỉ) thiết đa văn Tỳ-kheo. ”</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo đa văn; được nói là Tỳ-kheo đa văn. Bạch Thế Tôn, thế nào gọi là Tỳ-kheo đa văn? Thế nào để được tuyên bố là Tỳ-kheo đa văn?”</p>
+<p class="viet">Đức Thế Tôn nghe xong, khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đuờng hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Bạch Thế Tôn, Tỳ-kheo đa văn; được nói là Tỳ-kheo đa văn, bạch Thế Tôn, thế nào gọi là Tỳ-kheo đa văn? Thế nào để được tuyên bố là Tỳ-kheo đa văn?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tỳ-kheo hỏi thế nào là Tỳ-kheo đa văn. Thế Tôn khen câu hỏi và xác nhận lại.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Này Tỳ-kheo, những gì được Ta thuyết giảng rất nhiều, là chánh kinh, ca vịnh, ký thuyết, kệ-tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sanh xứ, quảng giải, vị tằng hữu pháp và thuyết nghĩa. Này Tỳ-kheo, nếu có thiện nam tử chỉ nghe Ta nói bốn câu kệ mà biết nghĩa, biết pháp, thực hành pháp tùy pháp, thuận theo phạm hạnh, thì này Tỳ-kheo, nói Tỳ-kheo đa văn là chỉ nói như vậy chứ không hơn nữa. Này Tỳ-kheo, như vậy là Tỳ-kheo đa văn. Như Lai tuyên bố như vậy là Tỳ-kheo đa văn.”</p>
-<span class="kinh-cite">MA 172 - T26 0709b06–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_045" target="_blank" rel="noopener">CBETA T0026_045</a></span>
-</div></div>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành rồi lại hỏi tiếp:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Trí tuệ minh đạt
+Ngài đã thuyết rất nhiều: chánh kinh, ca vịnh, ký thuyết, kệ-tha, nhân duyên cho đến thuyết nghĩa. Nhưng thiện nam tử chỉ nghe bốn câu kệ mà biết nghĩa, biết pháp, thực hành pháp tùy pháp, thuận phạm hạnh thì đã là Tỳ-kheo đa văn.
 
-<div class="kinh"><div class="kinh-head">Thấy bốn đế như thật - MA 172</div><div class="kinh-body">
-<p class="han">世尊告曰：「比丘！若比丘聞此苦，復以慧正見苦如真者，聞苦習、苦滅、苦滅道，復以慧正見苦滅道如真者，比丘！如是多聞比丘明達智慧，如來如是施設多聞比丘明達智慧。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Tỳ-kheo! Nhược Tỳ-kheo văn thử khổ, phục (phúc) dĩ tuệ chính kiến (hiện) khổ như chân giả, văn khổ tập, khổ diệt, khổ diệt đạo, phục dĩ tuệ chính kiến khổ diệt đạo như chân giả, Tỳ-kheo! Như thị đa văn Tỳ-kheo minh đạt trí tuệ, Như Lai như thị thí (thi, dị, thỉ) thiết đa văn Tỳ-kheo minh đạt trí tuệ. ”</p>
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo đa văn có trí tuệ minh đạt, nói là Tỳ-kheo đa văn có trí tuệ minh đạt. Bạch Thế Tôn, thế nào Tỳ-kheo đa văn có trí tuệ minh đạt? Thế nào để được tuyên bố là Tỳ-kheo đa văn có trí tuệ minh đạt?”</p>
+<p class="viet">Đức Thế Tôn nghe xong khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đuờng hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Bạch Thế Tôn, Tỳ-kheo đa văn có trí tuệ minh đạt, nói là Tỳ-kheo đa văn có trí tuệ minh đạt. Bạch Thế Tôn, thế nào Tỳ-kheo đa văn có trí tuệ minh đạt? Thế nào để được tuyên bố là Tỳ-kheo đa văn có trí tuệ minh đạt?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Câu hỏi kế tiếp: thế nào là Tỳ-kheo đa văn có trí tuệ minh đạt. Thế Tôn khen và xác nhận câu hỏi.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Này Tỳ-kheo, Tỳ-kheo nghe rằng ‘Đây là Khổ’, tức thì với trí tuệ mà chân chánh thấy khổ như thật; nghe Khổ tập, Khổ diệt, Khổ diệt đạo, tức thì với trí tuệ mà chân chánh thấy Khổ diệt đạo như thật. Này Tỳ-kheo, như vậy là đa văn Tỳ-kheo có trí tuệ minh đạt. Như Lai tuyên bố như vậy là đa văn Tỳ-kheo có trí tuệ minh đạt.”</p>
-<span class="kinh-cite">MA 172 - T26 0709b21–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_045" target="_blank" rel="noopener">CBETA T0026_045</a></span>
-</div></div>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành rồi lại hỏi tiếp:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Tuệ rộng
+Tỳ-kheo nghe “Đây là Khổ”, Khổ tập, Khổ diệt, Khổ diệt đạo, liền dùng trí tuệ thấy như thật; đó là đa văn có trí tuệ minh đạt.
 
-<div class="kinh"><div class="kinh-head">Không hại, chỉ lợi - MA 172</div><div class="kinh-body">
-<p class="han">世尊告曰：「若比丘不念自害，不念害他，亦不念俱害，比丘但念自饒益及饒益他，饒益多人，愍傷世間，為天、為人求義及饒益，求安隱快樂。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Nhược Tỳ-kheo bất niệm tự hại, bất niệm hại tha, diệc bất niệm câu hại, Tỳ-kheo đãn niệm tự nhiêu ích cập nhiêu ích tha, nhiêu ích đa nhân, mẫn thương thế gian, vị (vi, vy) thiên, vị nhân cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo).</p>
-<p class="viet">“Nếu Tỳ-kheo không có tâm niệm gây tự hại, không có tâm niệm gây hại người, cũng không có tâm niệm gây hại cả hai. Tỳ-kheo chỉ có tâm niệm làm lợi ích cho tự thân và lợi ích cho người, lợi ích cho mọi người, thương xót thế gian, mong muốn cho trời, người được lợi ích và phước lành, được an ổn khoái lạc.</p>
-<span class="kinh-cite">MA 172 - T26 0709c05–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_045" target="_blank" rel="noopener">CBETA T0026_045</a></span>
-</div></div>
+### Đoạn 8
 
-## Chứng A-la-hán
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ, nói là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ. Bạch Thế Tôn, thế nào là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ? Thế nào để được tuyên bố là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ?”</p>
+<p class="viet">Đức Thế Tôn nghe xong, khen ngợi:</p>
+<p class="viet">“Lành thay, lành thay, Tỳ-kheo, là con đuờng hiền thiện lại được quán sát hiền thiện, là biện tài tinh diệu với tư duy khéo léo rằng ‘Bạch Thế Tôn, Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ, nói là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ. Bạch Thế Tôn, thế nào là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ? Thế nào để được tuyên bố là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ?’ Này Tỳ-kheo, câu hỏi của ngươi là như vậy chăng?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Sống một mình, tinh cần - MA 172</div><div class="kinh-body">
-<p class="han">彼時，比丘聞世尊教，在遠離獨住，心無放逸，修行精勤。彼在遠離獨住，心無放逸，修行精勤已，族姓子所為，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道者，唯無上梵行訖，於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真。彼尊者知法已，乃至得阿羅訶。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, Tỳ-kheo văn Thế Tôn giáo, tại viễn ly độc trụ, tâm vô phóng dật, tu hành (hạnh, hàng, hạng) tinh cần. Bỉ tại viễn ly độc trụ, tâm vô phóng dật, tu hành tinh cần dĩ, tộc tánh tử sở vi (vy, vị), thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo giả, duy vô thượng phạm hạnh ngật, ư hiện pháp trung (trúng) tự tri tự giác, tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân. Bỉ tôn giả tri pháp dĩ, nãi chí đắc A-la-ha.</p>
+Tỳ-kheo hỏi thêm thế nào là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ. Thế Tôn khen và xác nhận câu hỏi.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Nếu Tỳ-kheo không có tâm niệm gây tự hại, không có tâm niệm gây hại người, cũng không có tâm niệm gây hại cả hai. Tỳ-kheo chỉ có tâm niệm làm lợi ích cho tự thân và lợi ích cho người, lợi ích cho mọi người, thương xót thế gian, mong muốn cho trời, người được lợi ích và phước lành, được an ổn khoái lạc. Này Tỳ-kheo, như vậy là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ, Như Lai tuyên bố như vậy là Tỳ-kheo thông minh có hiệt tuệ, quảng tuệ.”</p>
+<p class="viet">Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Kính vâng, Bạch Thế Tôn!”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đó là Tỳ-kheo không có tâm niệm hại mình, hại người hay hại cả hai. Vị ấy chỉ nghĩ đến lợi ích cho mình, cho người, cho mọi người, thương xót thế gian, mong trời người được an ổn khoái lạc.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi ấy, Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, khéo thọ lãnh, khéo ghi nhớ, khéo tụng tập, rồi từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ chân Phật, nhiễu quanh ba vòng rồi lui ra.</p>
 <p class="viet">Lúc bấy giờ Tỳ-kheo ấy lãnh thọ lời dạy của Đức Thế Tôn, sống cô độc nơi yên tĩnh xa vắng, tâm không phóng dật, tu hành tinh cần. Tỳ-kheo ấy khi sống cô độc ở nơi xa vắng, tâm không phóng dật, tu hành tinh cần để đạt đến mục đích mà một thiện nam tử cạo bỏ râu tóc, khoác áo cà-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo, là duy chỉ mong thành tựu phạm hạnh vô thượng, ngay trong đời hiện tại này tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’ Vị Tôn giả ấy đã biết pháp rồi, liền chứng quả A-la-hán.</p>
-<span class="kinh-cite">MA 172 - T26 0709c13–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_045" target="_blank" rel="noopener">CBETA T0026_045</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Vị Tỳ-kheo khéo thọ trì, đảnh lễ rồi lui ra, sống cô độc nơi xa vắng, không phóng dật, tu hành tinh cần. Rồi vị ấy tự chứng biết sự sanh đã dứt và đắc A-la-hán.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 172 ¶25</div><div class="kinh-body">
-<p class="viet">Các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 172 - T26 0709a08–0709c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma172/vi/tue_sy" target="_blank" rel="noopener">ma172/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 11
 
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết như vậy. Các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

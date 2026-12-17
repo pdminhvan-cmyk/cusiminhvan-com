@@ -37,9 +37,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 <div class="kinh"><div class="kinh-head">Mối nghi của người Già-lam và câu trả lời - MA 16</div><div class="kinh-body">
 <p class="han">瞿曇！有一沙門梵志來詣伽藍！但自稱歎己所知見，而呰毀他所知所見。瞿曇！復有一沙門梵志來詣伽藍，亦自稱歎己所知見，而呰毀他所知所見。瞿曇！我等聞已，便生疑惑：『此沙門梵志何者為實，何者為虛？』」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Hữu nhất Sa-môn Phạm-chí lai nghệ già lam! Đãn tự xưng (xứng) thán kỷ sở tri kiến (hiện), nhi tử hủy tha sở tri sở kiến. Cù-đàm! Phục (phúc) hữu nhất Sa-môn Phạm-chí lai nghệ già lam, diệc tự xưng thán kỷ sở tri kiến, nhi tử hủy tha sở tri sở kiến. Cù-đàm! Ngã đẳng văn dĩ, tiện sinh nghi hoặc: ‘Thử Sa-môn Phạm-chí hà giả vi (vy, vị) thật, hà giả vi hư? ’”</p>
 <p class="han">世尊告曰：「伽藍！汝等莫生疑惑。所以者何？因有疑惑，便生猶豫。伽藍！汝等自無淨智，為有後世，為無後世？伽藍！汝等亦無淨智，所作有罪，所作無罪？伽藍！當知諸業有三，因習本有。云何為三？伽藍！謂貪是諸業，因習本有。伽藍！恚及癡是諸業，因習本有。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Già lam! Nhữ đẳng mạc sinh nghi hoặc. Sở dĩ giả hà? Nhân hữu nghi hoặc, tiện sinh do dự. Già lam! Nhữ đẳng tự vô tịnh trí, vi (vy, vị) hữu hậu thế, vi vô hậu thế? Già lam! Nhữ đẳng diệc vô tịnh trí, sở tác hữu tội, sở tác vô tội? Già lam! Đương (đáng) tri chư nghiệp hữu tam, nhân tập bản hữu. Vân hà vi tam? Già lam! Vị tham thị chư nghiệp, nhân tập bản hữu. Già lam! Khuể cập si thị chư nghiệp, nhân tập bản hữu.</p>
 <p class="viet">Thưa Cù-đàm, có một vị Sa-môn, Bà-la-môn đi đến Già-lam chỉ tự khen ngợi tri kiến của mình mà chê bai tri kiến của người khác. Thưa Cù-đàm, lại có một vị Sa-môn, Bà-la-môn đi đến Già-lam cũng chỉ tự khen ngợi tri kiến của mình mà chê bai tri kiến của kẻ khác. Thưa Cù-đàm, chúng tôi nghe vậy liền sanh nghi hoặc: Những vị Sa-môn, Bà-la-môn ấy, vị nào thật? Vị nào hư?”</p>
 <p class="viet">Đức Thế Tôn nói rằng:</p>
 <p class="viet">“Này các người Già-lam, các người chớ sanh nghi hoặc. Vì sao vậy? Vì nhân có nghi hoặc liền sanh ra do dự. Này các người Già-lam, các người tự mình không có tịnh trí để biết có đời sau hay không có đời sau. Này các người Già-lam, các người cũng không có tịnh trí để biết điều đã làm có tội hay không có tội. Này các người Già-lam, nên biết các nghiệp có ba cái là nguyên nhân, là sự tập khởi, là căn bản là duyên của nó. Những gì là ba? Này các người Già-lam, tham là nhân, là tập, là bản, là duyên của các nghiệp. Này các người Già-lam, nhuế và si là nhân, là tập, là bản, là duyên của các nghiệp.</p>
@@ -51,55 +49,136 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 16 - T26 0438b14–0439c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>)</span>
 </div></div>
 
-## Mười điều lìa bỏ
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-Sau khi nói ba gốc, Đức Phật kể người có tham, nhuế, si thì dễ sát sinh, trộm, tà dâm, nói dối, uống rượu. Rồi Ngài tả vị Thánh đệ tử đa văn lần lượt lìa mười điều, cũng là [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/). Tóm theo bản Việt:
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-| # | Lìa bỏ | Mặt tích cực kinh nêu |
-|---|---|---|
-| 1 | sát sinh | có tàm quý, từ bi, làm lợi ích đến cả côn trùng |
-| 2 | lấy của không cho | ưa bố thí, không keo kiệt, không mong đền trả |
-| 3 | phi phạm hạnh | siêng tu phạm hạnh, thanh tịnh |
-| 4 | nói dối | nói thật, không lừa gạt thế gian |
-| 5 | nói hai lưỡi | không phá người, người xa thì muốn hòa hợp |
-| 6 | nói thô ác | lời hòa nhã, xuôi tai, làm người an ổn |
-| 7 | nói phù phiếm | nói đúng lúc, đúng pháp, đúng nghĩa |
-| 8 | tham lam | không mong của người về mình |
-| 9 | sân nhuế | có tâm từ bi |
-| 10 | tà kiến | thấy có bố thí, có nghiệp báo, có đời này đời sau |
+### Đoạn 1
 
-Từ thân, khẩu, ý đã sạch, vị ấy trải tâm từ, bi, hỷ, xả khắp các phương.
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Già-lam viên, cùng đại chúng Tỳ-kheo, đến Ki-xá Tử, trụ trong vườn Thi-nhiếp-hòa, phía Bắc thôn Ki-xá Tử.</p>
+<p class="viet">Bấy giờ những người Già-lam ở Ki-xá Tử nghe đồn Sa-môn Cù-đàm thuộc dòng họ Thích, đã từ bỏ dòng họ Thích, xuất gia học đạo, đang trú tại Già-lam viên, và cùng đại chúng Tỳ-kheo đến Ki-xá Tử này, trụ trong rừng Thi-nhiếp-hòa ở phía Bắc thôn Ki-xá Tử. Vị Sa-môn Cù-đàm ấy có tiếng tăm lớn, truyền khắp mười phương rằng: ‘Sa-môn Cù-đàm là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy ở trong thế gian này giữa Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ loài người cho đến loài trời, tự tri tự giác, tự tác chứng, thành tựu và an trụ. Pháp mà vị ấy thuyết, khoảng đầu thiện, khoảng giữa thiện, cứu cánh cũng thiện, có nghĩa, có văn, hiển hiện phạm hạnh thanh tịnh trọn đủ’. Nếu gặp được Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác để tôn trọng, lễ bái cúng dường, thừa sự, thì sẽ được nhiều thiện lợi. Chúng ta hãy cùng nhau đến gặp Sa-môn Cù-đàm để lễ bái, cúng đường”.</p>
+<p class="viet">Những người Già-lam ở Ki-xá Tử, nghe như vậy rồi, mỗi người cùng với quyến thuộc của mình kéo nhau ra khỏi Ki-xá Tử, đi về phía Bắc, tới rừng Thi-nhiếp-hòa. Họ muốn gặp Đức Thế Tôn để lễ bái cúng dường.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mười điều lìa bỏ - MA 16 ¶18</div><div class="kinh-body">
-<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa sân nhuế, đoạn trừ sân nhuế, có tàm, có quý, có tâm từ bi, làm lợi ích cho tất cả, cho đến loài côn trùng.</p>
-<span class="kinh-cite">MA 16 - T26 0438b14–0439c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>)</span>
-</div></div>
+Thế Tôn cùng đại chúng Tỳ-kheo đến rừng Thi-nhiếp-hòa, phía Bắc thôn Ki-xá Tử. Người Già-lam nghe tiếng tăm Sa-môn Cù-đàm với mười hiệu, pháp thuyết ra đầu, giữa, cuối đều thiện, nên cùng quyến thuộc đến lễ bái cúng dường.
 
-## Bốn chỗ an ổn
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Bốn trụ xứ an ổn - MA 16</div><div class="kinh-body">
-<p class="han">云何為四？有此世彼世，有善惡業報，我得此正見相應業，受持具足，身壞命終，必至善處，乃生天上。如是，伽藍！多聞聖弟子心無結無怨，無恚無諍，是謂得第一安隱住處。復次，伽藍！無此世彼世，無善惡業報，如是我於現法中，非以此故為他所毀，但為正智所稱譽，精進人、正見人說其有。如是，伽藍！多聞聖弟子心無結無怨，無恚無諍，是謂得第二安隱住處。復次，伽藍！若有所作，必不作惡，我不念惡。所以者何？自不作惡，苦何由生？如是，伽藍！多聞聖弟子心無結無怨，無恚無諍，是謂得第三安隱住處。復次，伽藍！若有所作，必不作惡，我不犯世怖與不怖，常當慈愍一切世間，我心不與眾生共諍，無濁歡悅。如是，伽藍！多聞聖弟子心無結無怨，無恚無諍，是謂得第四安隱住處。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vi (vy, vị) tứ? Hữu thử thế bỉ thế, hữu thiện ác (ố, ô) nghiệp báo, ngã đắc thử chính kiến (hiện) tương (tướng) ưng (ứng) nghiệp, thọ trì cụ túc, thân hoại mạng chung, tất chí thiện xứ (xử), nãi sinh thiên thượng. Như thị, già lam! Đa văn thánh đệ tử tâm vô kết vô oán, vô khuể vô tránh, thị vị đắc đệ nhất an ổn trụ xứ. Phục (phúc) thứ, già lam! Vô thử thế bỉ thế, vô thiện ác nghiệp báo, như thị ngã ư hiện pháp trung (trúng), phi dĩ thử cố vị tha sở hủy, đãn vi chính trí sở xưng (xứng) dự, tinh tiến nhân, chính kiến nhân thuyết (duyệt, thuế) kỳ hữu. Như thị, già lam! Đa văn thánh đệ tử tâm vô kết vô oán, vô khuể vô tránh, thị vị đắc đệ nhị an ổn trụ xứ. Phục thứ, già lam! Nhược hữu sở tác, tất bất tác ác, ngã bất niệm ác. Sở dĩ giả hà? Tự bất tác ác, khổ hà do sinh? Như thị, già lam! Đa văn thánh đệ tử tâm vô kết vô oán, vô khuể vô tránh, thị vị đắc đệ tam an ổn trụ xứ. Phục thứ, già lam! Nhược hữu sở tác, tất bất tác ác, ngã bất phạm thế bố dữ bất bố, thường đương (đáng) từ mẫn nhất thiết thế gian, ngã tâm bất dữ chúng sinh cộng tránh, vô trọc hoan duyệt. Như thị, già lam! Đa văn thánh đệ tử tâm vô kết vô oán, vô khuể vô tránh, thị vị đắc đệ tứ an ổn trụ xứ.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đi đến chỗ Phật ngụ, những người Già-lam ấy hoặc có người lễ bái cúi đầu dưới chân Phật rồi ngồi sang một bên, hoặc có người chào hỏi Đức Phật rồi ngồi sang một bên, hoặc có người chắp tay hướng đến Phật rồi ngồi sang một bên, hoặc có người từ đàng xa thấy Đức Phật rồi im lặng ngồi xuống.</p>
+<p class="viet">Lúc đó, những người Già-lam đều ngồi yên. Đức Phật thuyết pháp cho họ, khai thị, giáo giới, khiến cho hoan hỷ, được lợi ích. Sau khi bằng vô lượng phương tiện thuyết pháp, khai thị, giáo giới, khiến cho hoan hỷ, được lợi ích, Ngài ngồi im lặng.</p>
+<p class="viet">Bấy giờ những người Già-lam sau khi được Đức Phật thuyết pháp, khai thị, giáo giới, khiến cho hoan hỷ, được lợi ích, họ đều từ chỗ ngồi đứng dậy, sửa áo trịch vai bên hữu, chắp tay đến hướng Đức Phật, rồi bạch Đức Thế Tôn rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Họ chào Phật theo nhiều cách rồi ngồi xuống. Thế Tôn thuyết pháp, khai thị, khiến họ hoan hỷ, rồi ngồi im lặng; họ đứng dậy chắp tay bạch Phật.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, có một vị Sa-môn, Bà-la-môn đi đến Già-lam chỉ tự khen ngợi tri kiến của mình mà chê bai tri kiến của người khác. Thưa Cù-đàm, lại có một vị Sa-môn, Bà-la-môn đi đến Già-lam cũng chỉ tự khen ngợi tri kiến của mình mà chê bai tri kiến của kẻ khác. Thưa Cù-đàm, chúng tôi nghe vậy liền sanh nghi hoặc: Những vị Sa-môn, Bà-la-môn ấy, vị nào thật? Vị nào hư?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Họ thưa: các Sa-môn, Bà-la-môn đến Già-lam đều chỉ khen tri kiến mình, chê tri kiến người. Nghe vậy họ sanh nghi, không biết vị nào thật, vị nào hư.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói rằng:</p>
+<p class="viet">“Này các người Già-lam, các người chớ sanh nghi hoặc. Vì sao vậy? Vì nhân có nghi hoặc liền sanh ra do dự. Này các người Già-lam, các người tự mình không có tịnh trí để biết có đời sau hay không có đời sau. Này các người Già-lam, các người cũng không có tịnh trí để biết điều đã làm có tội hay không có tội. Này các người Già-lam, nên biết các nghiệp có ba cái là nguyên nhân, là sự tập khởi, là căn bản là duyên của nó. Những gì là ba? Này các người Già-lam, tham là nhân, là tập, là bản, là duyên của các nghiệp. Này các người Già-lam, nhuế và si là nhân, là tập, là bản, là duyên của các nghiệp.</p>
+<p class="viet">“Này các người Già-lam, người có tham bị tham che lấp, tâm không nhàm đủ, hoặc sát sanh, hoặc lấy của không cho, hoặc hành tà dâm, hoặc biết mà nói dối, hoặc lại uống rượu. Này các người Già-lam, người có nhuế bị nhuế che lấp, tâm không nhàm đủ, hoặc sát sanh, hoặc lấy của không cho, hoặc hành tà dâm, hoặc biết mà nói dối, hoặc lại uống rượu. Này các người Già-lam, người có si bị si che lấp, tâm không nhàm đủ, hoặc sát sanh, hoặc lấy của không cho, hoặc hành tà dâm, hoặc biết mà nói dối, hoặc lại uống rượu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn bảo chớ nghi hoặc, vì nghi thì sanh do dự; họ không có tịnh trí để biết có đời sau hay không. Các nghiệp có ba nhân là tham, nhuế, si; người bị chúng che lấp thì sát sanh, trộm cắp, tà dâm, nói dối, uống rượu.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa việc giết hại, dứt bỏ sự giết hại, dẹp bỏ dao gậy; có tàm, có quý, có tâm từ bi, làm lợi ích cho tất cả, cho đến côn trùng. Vị ấy đối với sự sát sanh, tâm đã trừ sạch.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa việc lấy của không cho, đoạn trừ việc lấy của không cho; vui vẻ trong việc nhận của được cho, thường ưa sự bố thí, vui vẻ không keo kiệt, không mong người kia đền trả. Vị ấy đối với việc lấy của không cho, tâm đã trừ sạch.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa việc phi phạm hạnh, đoạn trừ việc phi phạm hạnh; siêng tu phạm hạnh, siêng tu diệu hành, thanh tịnh, không uế, ly dục, đoạn dâm. Vị ấy đối với việc việc phi phạm hạnh, tâm đã trừ sạch.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa việc nói dối, đoạn trừ sự nói dối; nói lời chân thật, ưa thích sự chân thật, an trụ nơi chân thật không di động, tất cả những điều vị ấy nói đều đáng tin, không lừa gạt thế gian. Vị ấy đối với việc nói dối, tâm đã trừ sạch.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đa văn Thánh đệ tử lìa sát sanh với tâm từ bi đến cả côn trùng, lìa lấy của không cho và ưa bố thí. Vị ấy lìa phi phạm hạnh, lìa nói dối, chỉ nói lời chân thật.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa sự nói hai lưỡi, đoạn trừ việc nói hai lưỡi, không phá hoại kẻ khác, không nghe nơi người này nói lại người kia muốn phá hoại người này, không nghe nơi người kia nói lại với người này muốn phá hoại người kia; những người xa lìa nhau thì muốn kết hợp lại, thấy người kết hợp lại thì vui vẻ, không kết bè đảng, không khen việc kết bè đảng. Vị ấy đối với việc việc nói hai lưỡi, tâm đã trừ sạch.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa việc nói thô ác, đoạn trừ việc nói thô ác. Nếu có những lời mà từ khí thô bạo, âm thanh hung dữ trái tai, mọi người không vui, mọi người không ưa, làm cho người khác khổ não, làm cho họ không được an ổn, vị ấy đoạn trừ những lời nói như vậy. Nếu có những lời hòa nhã dịu dàng, xuôi tai, đi sâu vào lòng người, đáng thích, đáng yêu, làm cho người kia an lạc, âm thânh vừa đủ rõ ràng, không làm cho người kia sợ sệt, làm cho người kia được an ổn, vị ấy nói những lời như vậy. Vị ấy đối với việc nói lời thô ác, tâm đã tịnh trừ.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm; nói đúng lúc, đúng sự thật, nói đúng pháp, nói đúng nghĩa, nói về tịch tĩnh, ưa nói về tịch tĩnh, hợp việc, hợp thời, thích nghi, khéo dạy dỗ, khéo quở rầy. Vị ấy đối với việc nói phù phiếm, tâm đã tịnh trừ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị ấy lìa nói hai lưỡi, muốn hòa hợp người xa lìa; lìa lời thô ác, chỉ nói lời hòa nhã. Vị ấy cũng lìa lời phù phiếm, nói đúng lúc, đúng pháp, đúng nghĩa.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa tham lam, đoạn trừ tham lam, không ôm lòng não hại, thấy của cải và các nhu cầu sinh sống của người khác không móng lòng tham lam, muốn cho được trở về mình. Vị ấy đối với việc tham lam tâm đã tịnh trừ.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa sân nhuế, đoạn trừ sân nhuế, có tàm, có quý, có tâm từ bi, làm lợi ích cho tất cả, cho đến loài côn trùng. Vị ấy đối với sân nhuế tâm đã tịnh trừ.</p>
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử xa lìa tà kiến, đoạn trừ tà kiến, thực hành chánh kiến, không điên đảo; thấy như vậy, nói như vậy: ‘Có sự bố thí, có sự trai phước, và cũng có chú thuyết, có nghiệp thiện ác, có nghiệp báo thiện ác. Có đời này và đời sau. Có cha, có mẹ, trên đời có những bậc chân nhân đi đến thiện xứ, khéo vượt qua, khéo hướng đến, trong đời này và đời sau mà tự tri tự giác, tự tác chứng thành tựu và an trụ. Vị ấy đối với việc tà kiến, tâm đã tịnh trừ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị ấy lìa tham, lìa sân nhuế và lìa tà kiến. Vị ấy thấy có bố thí, có nghiệp báo thiện ác, có đời này đời sau và có bậc chân nhân tự chứng.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các người Già-lam, Đa văn Thánh đệ tử thành tựu tịnh nghiệp nơi thân, thành tựu tịnh nghiệp nơi khẩu và ý. Xa lìa nhuế, xa lìa não hại, trừ bỏ thùy miên, không trạo cử, cống cao, đoạn trừ nghi, vượt qua mạn, chánh niệm, chánh trí, không có ngu si; tâm vị ấy tương ứng với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, trong hai, ba, bốn phương, tứ duy, thượng, hạ, cùng khắp tất cả, tâm tương ứng với từ, không thù, không oán, không sân nhuế, không não hại, rất rộng lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, tâm bi, hỷ; tâm tương ứng với xả, không thù không oán, không sân nhuế, không não hại, rộng lớn vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không thù, không oán, không sân nhuế, không não hại, liền được bốn trụ xứ an ổn. Những gì là bốn?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thành tựu tịnh nghiệp thân, khẩu, ý, lìa các triền cái, chánh niệm chánh trí, tâm vị ấy tương ưng với từ, bi, hỷ, xả biến mãn khắp thế gian. Nhờ tâm không thù, không oán, vị ấy được bốn trụ xứ an ổn.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“‘Nếu có đời này đời sau, có quả báo của nghiệp thiện và ác. Khi ta đã được nghiệp tương ứng với chánh kiến này rồi, ta thọ trì đầy đủ, thân hoại mạng chung chắc chắn sanh đến thiện xứ, cho đến sanh lên các cõi trời’. Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không sân nhuế, không não hại; đó là trụ xứ an ổn thứ nhất.</p>
 <p class="viet">“Lại nữa, này các người Già-lam, ‘Nếu không có đời này và đời sau, không có quả báo của nghiệp thiện và ác.” Như vậy, ta ở ngay trong đời này không phải do cớ ấy mà bị người khác bài bác; nhưng lại được bậc chánh trí khen ngợi, người tinh tấn, người có chánh kiến nói là có’. Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại, đó là được trụ xứ an ổn thứ hai.</p>
 <p class="viet">“Lại nữa, này các người Già-lam, ‘Nếu có tạo tác gì, chắc chắn ta không có tạo ác, ta không niệm ác. Vì sao vậy? Vì tự mình không tạo ác, khổ do đâu mà sanh?’ Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại; đó là trụ xứ an ổn thứ ba.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ nhất, nếu có đời sau và quả báo thiện ác thì vị ấy chắc chắn sanh lên cõi trời. Thứ hai, nếu không có đời sau thì ngay đời này vị ấy cũng không bị bài bác và được bậc chánh trí khen. Thứ ba, mình không tạo ác thì khổ do đâu mà sanh.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Lại nữa, này các người Già-lam, ‘Nếu có tạo tác, chắc chắn ta không tạo ác, nhưng ta không phạm đời, dù kẻ sợ hay kẻ không sợ, luôn luôn nên thương xót tất cả thế gian, tâm ta không tranh chấp với tất cả thế gian, không vẩn đục, nhưng hân hoan’. Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại; đó là trụ xứ an ổn thứ tư.</p>
-<span class="kinh-cite">MA 16 - T26 0439b09–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<p class="viet">“Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không sân hận, không não hại; đó là được bốn trụ xứ an ổn”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh
+Thứ tư, vị ấy không tạo ác, không phạm đến ai, thương xót tất cả thế gian, tâm không tranh chấp, không vẩn đục mà hân hoan. Đó là bốn trụ xứ an ổn.
 
-Người Già-lam lặp lại nguyên bốn chỗ an ổn, rồi xin quy y.
+### Đoạn 11
 
-<div class="kinh"><div class="kinh-head">Người Già-lam quy y - MA 16 ¶cuối</div><div class="kinh-body">
-<p class="han">瞿曇！我已知，善逝，我已解。世尊！我等盡自歸佛、法及比丘眾，唯願世尊受我等為優婆塞，從今日始，終身自歸，乃至命盡。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Ngã dĩ tri, Thiện Thệ, ngã dĩ giải (giới, giái). Thế Tôn! Ngã đẳng tận tự quy Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã đẳng vi (vy, vị) Ưu-bà-tắc, tùng (thung, tung, tòng, túng, tụng) kim nhật thủy, chung thân tự quy, nãi chí mạng tận. ”</p>
-<p class="han">佛說如是。一切伽藍人及諸比丘，聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Nhất thiết già lam nhân cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
-<p class="viet">Thưa Cù-đàm, chúng con đã biết. Bạch Thiện Thệ, chúng con đã hiểu. Bạch Thế Tôn, chúng con trọn đời tự quy y với Phật, Pháp và Chúng Tỳ-kheo. Duy nguyện Thế Tôn chấp nhận cho chúng con làm Ưu-bà-tắc, bắt đầu từ hôm nay, trọn đời tự quy y, cho đến lúc mạng chung”.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Những người Già-lam bạch Phật:</p>
+<p class="viet">“Thưa Cù-đàm, đúng vậy, Đa văn Thánh đệ tử tâm không thù, không oán, không sân nhuế, không não hại, liền được bốn trụ xứ an ổn. Những gì là bốn?</p>
+<p class="viet">“‘Nếu có đời này đời sau, có quả báo của nghiệp thiện và ác. Khi ta đã được nghiệp tương ứng với chánh kiến này rồi, ta thọ trì đầy đủ, thân hoại mạng chung chắc chắn sanh đến thiện xứ cho đến sanh lên các cõi trời’. Như vậy, thưa Cù-đàm, Đa văn Thánh đệ tử tâm không kết, không oán, không sân nhuế, không não hại; đó là trụ xứ an ổn thứ nhất.</p>
+<p class="viet">“Lại nữa, thưa Cù-đàm, ‘Nếu không có đời này và đời sau, không có quả báo của nghiệp thiện và ác. Như vậy, ta ở ngay trong đời này không phải do cớ ấy mà bị người khác bài bác; nhưng lại được bậc chánh trí khen ngợi, người tinh tấn, người có chánh kiến nói là có’. Như vậy, thưa Cù-đàm, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại, đó là được trụ xứ an ổn thứ hai.</p>
+<p class="viet">“Lại nữa, thưa Cù-đàm, ‘Nếu có tạo tác gì, chắc chắn ta không có tạo ác, ta không niệm ác. Vì sao vậy? Vì tự mình không tạo ác, khổ do đâu mà sanh?’ Như vậy, thưa Cù-đàm, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại; đó là trụ xứ an ổn thứ ba.</p>
+<p class="viet">“Lại nữa, thưa Cù-đàm, ‘Nếu có tạo tác, chắc chắn ta không tạo ác, ta không phạm đời sợ hay không sợ, luôn luôn nên thương xót tất cả thế gian, tâm ta không tranh chấp với tất cả thế gian, không vẩn đục, nhưng hân hoan’. Như vậy, thưa Cù-đàm, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại; đó là trụ xứ an ổn thứ tư.</p>
+<p class="viet">“Như vậy, thưa Cù-đàm, Đa văn Thánh đệ tử tâm không kết, không oán, không sân hận, không não hại; đó là được bốn trụ xứ an ổn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Người Già-lam lặp lại đúng bốn trụ xứ an ổn của đa văn Thánh đệ tử có tâm không kết, không oán, không não hại.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, chúng con đã biết. Bạch Thiện Thệ, chúng con đã hiểu. Bạch Thế Tôn, chúng con trọn đời tự quy y với Phật, Pháp và Chúng Tỳ-kheo. Duy nguyện Thế Tôn chấp nhận cho chúng con làm Ưu-bà-tắc, bắt đầu từ hôm nay, trọn đời tự quy y, cho đến lúc mạng chung”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Họ thưa đã hiểu, trọn đời quy y Phật, Pháp, chúng Tỳ-kheo và xin làm Ưu-bà-tắc.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Tất cả những người Già-lam và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 16 - T26 0439c17–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, những người Già-lam và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

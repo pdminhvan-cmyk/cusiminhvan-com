@@ -40,108 +40,167 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 116 - T26 0605a10–0607b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>)</span>
 </div></div>
 
-## Lần xin thứ nhất
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Thôi! Thôi! Cù-đàm-di - MA 116</div><div class="kinh-body">
-<p class="han">爾時，瞿曇彌大愛往詣佛所，稽首佛足，却住一面，白曰：「世尊！女人可得第四沙門果耶？因此故，女人於此正法、律中，至信、捨家、無家、學道耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Cù-đàm di đại ái vãng nghệ Phật sở, khể thủ Phật túc, khước trụ nhất diện, bạch viết: “Thế Tôn! Nữ nhân khả đắc đệ tứ Sa-môn quả da? Nhân thử cố, nữ nhân ư thử chính pháp, luật trung (trúng), chí tín, xả gia, vô gia, học đạo da? ”</p>
-<p class="han">世尊告曰：「止！止！瞿曇彌！汝莫作是念：『女人於此正法、律中，至信、捨家、無家、學道。』瞿曇彌！如是汝剃除頭髮，著袈裟衣，盡其形壽，淨修梵行。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Chỉ! Chỉ! Cù-đàm di! Nhữ mạc tác thị niệm: ‘Nữ nhân ư thử chính pháp, luật trung (trúng), chí tín, xả gia, vô gia, học đạo. ’Cù-đàm di! Như thị nhữ thế trừ đầu phát, trước (trứ) ca-sa y, tận kỳ hình thọ, tịnh tu phạm hạnh (hành, hàng, hạng). ”</p>
-<p class="han">於是，瞿曇彌大愛為佛所制，稽首佛足，繞三匝而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Cù-đàm di đại ái vi (vy, vị) Phật sở chế, khể thủ Phật túc, nhiễu tam táp nhi khứ.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú Thích-ki-sấu, tại Ca-duy-la-vệ, vườn Ni-câu-loại, cùng với đại chúng Tỳ-kheo đồng thọ hạ an cư.</p>
 <p class="viet">Bấy giờ, Cù-đàm-di Đại Ái đi đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật, rồi ngồi qua một bên mà bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, nữ nhân có thể đắc quả Sa-môn thứ tư được chăng? Do nhân duyên này nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo được chăng?”</p>
 <p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Thôi! Thôi! Cù-đàm-di, người chớ nên nghĩ rằng ‘Nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo’. Cù-đàm-di, người cứ như vậy mà cạo bỏ đầu tóc, khoác áo ca-sa, suốt đời tịnh tu phạm hạnh.” Khi ấy, Cù-đàm-di Đại Ái bị Phật ngăn cản, cúi đầu đảnh lễ sát chân Phật, nhiễu quanh ba vòng rồi lui ra.</p>
-<span class="kinh-cite">MA 116 - T26 0605a11–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Kinh kể thêm hai lần xin nữa, lần thứ ba ở tinh xá Na-ma-đề Kiền-ni. Cả ba lần đều được đáp như nhau.
+Tại vườn Ni-câu-loại, Cù-đàm-di Đại Ái đến hỏi Đức Phật nữ nhân có thể đắc quả Sa-môn thứ tư, và có thể xuất gia học đạo trong Pháp Luật này chăng. Đức Thế Tôn ngăn lại, bảo bà cứ như vậy mà cạo tóc, khoác áo ca-sa, suốt đời tịnh tu phạm hạnh.
 
-## Tôn giả A-nan thưa thay
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Đứng ngoài cửa khóc - MA 116</div><div class="kinh-body">
-<p class="han">彼時，瞿曇彌大愛塗跣污足，塵土坌體，疲極悲泣，住立門外。尊者阿難見瞿曇彌大愛塗跣污足，塵土坌體，疲極悲泣，住立門外，見已，問曰：「瞿曇彌！以何等故，塗跣污足，塵土坌體，疲極悲泣，住立門外？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, Cù-đàm di đại ái đồ tiên (tiển) ô túc, trần thổ bộn thể, bì cực bi khấp, trụ lập môn ngoại. Tôn giả A-nan kiến (hiện) Cù-đàm di đại ái đồ tiên ô túc, trần thổ bộn thể, bì cực bi khấp, trụ lập môn ngoại, kiến dĩ, vấn viết: “Cù-đàm di! Dĩ hà đẳng cố, đồ tiên ô túc, trần thổ bộn thể, bì cực bi khấp, trụ lập môn ngoại? ”</p>
-<p class="han">瞿曇彌大愛答曰：「尊者阿難！女人不得於此正法、律中，至信、捨家、無家、學道。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm di đại ái đáp viết: “Tôn giả A-nan! Nữ nhân bất đắc ư thử chính pháp, luật trung (trúng), chí tín, xả gia, vô gia, học đạo. ”</p>
-<p class="han">尊者阿難語曰：「瞿曇彌！今且住此，我往詣佛，白如是事。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan ngữ viết: “Cù-đàm di! Kim thả trụ thử, ngã vãng nghệ Phật, bạch như thị sự. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ các Tỳ-kheo khâu vá y cho Đức Phật. Đức Thế Tôn ở Thích-ki-sấu không bao lâu, sau khi trải qua ba tháng thọ hạ an cư xong và đã khâu vá y rồi, Ngài khoác y, cầm bát, sửa soạn du hành nhân gian. Cù-đàm-di Đại Ái nghe tin các Tỳ-kheo khâu vá y của Đức Phật, Đức Thế Tôn ở Thích-ki-sấu không bao lâu, sau khi trải qua ba tháng thọ hạ an cư xong và đã khâu vá y rồi, Ngài khoác y, ôm bát, sửa soạn du hành nhân gian. Sau khi nghe tin, bà Cù-đàm-di Đại Ái lại đi đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật, rồi ngồi qua một bên mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nữ nhân có thể đắc quả thứ tư được chăng? Do nhân duyên này, nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo được chăng?”</p>
+<p class="viet">Đức Thế Tôn cũng lại nói:</p>
+<p class="viet">“Thôi! Thôi! Cù-đàm-di, người chớ nên nghĩ rằng ‘Nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo’. Cù-đàm-di, người cứ như vậy mà cạo bỏ đầu tóc, khoác áo ca-sa, suốt đời tịnh tu phạm hạnh.”</p>
+<p class="viet">Khi ấy, Cù-đàm-di Đại Ái bị Phật ngăn cản lần thứ hai, cúi đầu đảnh lễ sát chân Phật, nhiễu quanh ba vòng rồi lui ra.</p>
+<p class="viet">Lúc bấy giờ, Đức Thế Tôn ở Thích-ki-sấu, sau khi trải qua ba tháng thọ hạ an cư xong và đã khâu vá y rồi, Ngài khoác y, ôm bát du hành nhân gian. Cù-đàm-di Đại Ái nghe tin Đức Thế Tôn ở Thích-ki-sấu sau khi trải qua ba tháng thọ hạ an cư xong và đã khâu vá y rồi, Ngài khoác y ôm bát mà du hành nhân gian, Cù-đàm-di Đại Ái liền cùng các lão mẫu Xá-di đi theo sau Phật, tiến dần đến Na-ma-đề, trú tại tinh xá Na-ma-đề Kiền-ni. Khi ấy, Cù-đàm-di Đại Ái lại đi đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật rồi ngồi một bên mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nữ nhân có thể đắc quả thứ tư được chăng? Do nhân duyên này, nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo được chăng?”</p>
+<p class="viet">Đức Thế Tôn nói lại lần thứ ba:</p>
+<p class="viet">“Thôi! Thôi! Cù-đàm-di, người chớ nên nghĩ rằng ‘Nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo’. Cù-đàm-di, người cứ như vậy mà cạo bỏ đầu tóc, khoác áo ca-sa, suốt đời tịnh tu phạm hạnh”. Khi ấy, Cù-đàm-di Đại Ái bị Phật ngăn cản lần thứ ba, cúi đầu đảnh lễ sát chân Phật, nhiễu quanh ba vòng rồi lui ra.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau an cư, khi Đức Thế Tôn du hành, Cù-đàm-di Đại Ái hai lần nữa đến thưa hỏi như trước, và cả ba lần đều được trả lời như vậy.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Cù-đàm-di Đại Ái chân cẳng bết bùn, mình mẩy dính đầy bụi bặm, vô cùng mệt mỏi, đứng ngoài cửa buồn rầu khóc lóc. Tôn giả A-nan trông thấy Cù-đàm-di Đại Ái chân cẳng bết bùn, mình mẩy dính đầy bụi bặm, vô cùng mệt mỏi, đứng ngoài cửa buồn rầu khóc lóc, liền hỏi:</p>
 <p class="viet">“Cù-đàm-di, vì cớ gì mà chân cẳng bết bùn, mình mẩy dính đầy bụi bặm, vô cùng mệt mỏi, đứng ngoài cửa buồn rầu khóc lóc như vậy?”</p>
 <p class="viet">Cù-đàm-di Đại Ái đáp:</p>
 <p class="viet">“Thưa Tôn giả A-nan, nữ nhân không được ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo”.</p>
 <p class="viet">Tôn giả A-nan nói:</p>
 <p class="viet">“Cù-đàm-di, hãy đứng dậy, để tôi đi đến Đức Phật thưa hỏi việc này cho”.</p>
-<span class="kinh-cite">MA 116 - T26 0605b18–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
-</div></div>
+<p class="viet">Cù-đàm-di Đại Ái Đạo bạch:</p>
+<p class="viet">“Kính vâng, thưa Tôn giả A-nan”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ơn dưỡng dục và ơn Chánh pháp
+Cù-đàm-di Đại Ái chân bết bùn, thân đầy bụi, mệt mỏi đứng khóc ngoài cửa. Tôn giả A-nan hỏi duyên cớ và nhận lời đến thưa với Đức Phật.
 
-<div class="kinh"><div class="kinh-head">Hai chiều lợi ích - MA 116</div><div class="kinh-body">
-<p class="han">尊者阿難復白曰：「世尊！瞿曇彌大愛為世尊多所饒益。所以者何？世尊母亡後，瞿曇彌大愛鞠養世尊。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan phục (phúc) bạch viết: “Thế Tôn! Cù-đàm di đại ái vi (vy, vị) Thế Tôn đa sở nhiêu ích. Sở dĩ giả hà? Thế Tôn mẫu vong hậu, Cù-đàm di đại ái cúc dưỡng (dượng, dường) Thế Tôn. ”</p>
-<p class="han">世尊告曰：「如是，阿難！如是，阿難！瞿曇彌大愛多饒益我，謂母亡後，鞠養於我。阿難！我亦多饒益於瞿曇彌大愛。所以者何？阿難！瞿曇彌大愛因我故，得歸佛、歸法、歸比丘僧，不疑三尊及苦、習、滅、道，成就於信，奉持禁戒，修學博聞，成就布施而得智慧，離殺、斷殺、離不與取、斷不與取，離邪婬、斷邪婬，離妄言、斷妄言，離酒、斷酒。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Như thị, A-nan! Như thị, A-nan! Cù-đàm di đại ái đa nhiêu ích ngã, vị mẫu vong hậu, cúc dưỡng (dượng, dường) ư ngã. A-nan! Ngã diệc đa nhiêu ích ư Cù-đàm di đại ái. Sở dĩ giả hà? A-nan! Cù-đàm di đại ái nhân ngã cố, đắc quy Phật, quy pháp, quy Tỳ-kheo tăng, bất nghi tam tôn cập khổ, tập, diệt, đạo, thành tựu ư tín, phụng trì cấm giới, tu học bác văn, thành tựu bố thí (thi, dị, thỉ) nhi đắc trí tuệ, ly sát, đoạn sát, ly bất dữ thủ, đoạn bất dữ thủ, ly tà dâm, đoạn tà dâm, ly vọng ngôn, đoạn vọng ngôn, ly tửu, đoạn tửu.</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Rồi Tôn giả A-nan đi đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật, chắp tay hướng Phật mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nữ nhân có thể đắc quả thứ tư được chăng? Do nhân duyên này nữ nhân có thể ở trong Pháp Luật chân chánh chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo được chăng?”</p>
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Thôi! Thôi! A-nan, người chớ nên nghĩ rằng ‘Nữ nhân có thể ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo’. A-nan, nếu cho nữ nhân được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo thì phạm hạnh này sẽ không tồn tại lâu dài. A-nan, ví như gia đình có nhiều người nữ, ít người nam thì gia đình này có được hưng thịnh lâu không?</p>
+<p class="viet">“Bạch Thế Tôn, không thể vậy”.</p>
+<p class="viet">“Cũng vậy, này A-nan, nếu có nữ nhân được ở trong Pháp Luật chân chánh này chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo thì phạm hạnh sẽ không được tồn tại lâu dài.</p>
+<p class="viet">“A-nan, ví như trong ruộng lúa dé, ruộng lúa tẻ có sanh cỏ uế thì ruộng lúa kia chắc chắn bị hư hại. Cũng vậy, này A-nan, nếu cho nữ nhân được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo thì phạm hạnh này sẽ không được tồn tại lâu dài”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan thưa hỏi; Đức Thế Tôn cũng ngăn lại, nói nếu nữ nhân xuất gia thì phạm hạnh sẽ không tồn tại lâu dài, như nhà nhiều nữ ít nam dễ bị trộm cướp, như ruộng lúa sanh cỏ uế thì bị hư hại.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Tôn giả A-nan lại bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, Cù-đàm-di Đại Ái đã đem lại cho Thế Tôn nhiều lợi ích. Vì sao? Vì sau khi thân mẫu Thế Tôn mất, Cù-đàm-di Đại Ái đã bảo dưỡng Đức Thế Tôn”.</p>
 <p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Đúng vậy, A-nan! Đúng vậy, A-nan! Cù-đàm-di Đại Ái đã đem lại cho Ta nhiều lợi ích, đã bảo dưỡng Ta sau khi thân mẫu Ta mất. Nhưng này A-nan, Ta cũng đem lại cho Cù-đàm-di Đại Ái nhiều lợi ích. Vì sao? Này A-nan, Cù-đàm-di Đại Ái nhờ Ta mà được quy y Phật, quy y Pháp, quy y Chúng Tỳ-kheo, không nghi ngờ ba ngôi tôn quý và Khổ-Tập-Diệt-Đạo, thành tựu tín tâm, phụng trì giới cấm, tu học bác văn, thành tựu hạnh bố thí, được trí tuệ, xa lìa nghiệp sát, đoạn trừ nghiệp sát; xa lìa nghiệp không cho mà lấy, đoạn trừ nghiệp không cho mà lấy; xa lìa nghiệp tà dâm, đoạn trừ nghiệp tà dâm; xa lìa nghiệp nói dối, đoạn trừ nghiệp nói dối; xa lìa nghiệp uống rượu, đoạn trừ nghiệp uống rượu.</p>
-<span class="kinh-cite">MA 116 - T26 0605c11–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
-</div></div>
+<p class="viet">“A-nan, nếu có người nhờ người mà được quy y Phật, quy y Pháp, quy y Chúng Tỳ-kheo, không nghi ngờ ba ngôi tôn quý và Khổ-Tập-Diệt-Đạo, thành tựu tín tâm, phụng trì giới cấm, tu học bác văn, thành tựu bố thí, được trí tuệ, xa lìa nghiệp sát, đoạn trừ nghiệp sát; xa lìa nghiệp không cho mà lấy, đoạn trừ nghiệp không cho mà lấy; xa lìa nghiệp tà dâm, đoạn trừ nghiệp tà dâm; xa lìa nghiệp nói dối, đoạn trừ nghiệp nói dối; xa lìa nghiệp uống rượu, đoạn trừ nghiệp uống rượu. Rồi, này A-nan, giả như người này cúng dường người kia y phục, ăn uống, tọa cụ, thuốc thang, các vật dụng cho cuộc sống, cho đến trọn đời, chẳng lẽ nào lại không được đền ơn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Tám pháp tôn sư
+Tôn giả A-nan nhắc rằng Cù-đàm-di Đại Ái đã bảo dưỡng Đức Thế Tôn sau khi thân mẫu Ngài mất. Đức Phật xác nhận, nhưng nói Ngài cũng đem lại cho bà nhiều lợi ích: nhờ Ngài mà bà quy y Tam bảo, thành tựu tín, giới, văn, tuệ, điều mà dù cúng dường trọn đời cũng không đền đáp được.
 
-<div class="kinh"><div class="kinh-head">Như đắp đập giữ nước - MA 116</div><div class="kinh-body">
-<p class="han">阿難！我今為女人施設八尊師法，謂女人不當犯，女人奉持，盡其形壽。阿難！猶如魚師及魚師弟子，深水作塢，為守護水，不令流出。如是，阿難！我今為女人說八尊師法，謂女人不當犯，女人奉持，盡其形壽。云何為八？阿難！比丘尼當從比丘求受具足。阿難！我為女人施設此第一尊師法，謂女人不當犯，女人奉持，盡其形壽。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Ngã kim vi (vy, vị) nữ nhân thí (thi, dị, thỉ) thiết bát tôn sư pháp, vị nữ nhân bất đương (đáng) phạm, nữ nhân phụng trì, tận kỳ hình thọ. A-nan! Do như ngư sư cập ngư sư đệ tử, thâm thủy tác ổ, vi thủ hộ thủy, bất lệnh (linh) lưu xuất. Như thị, A-nan! Ngã kim vi nữ nhân thuyết (duyệt, thuế) bát tôn sư pháp, vị nữ nhân bất đương phạm, nữ nhân phụng trì, tận kỳ hình thọ. Vân hà vi bát? A-nan! Tỳ-kheo ni đương tùng (thung, tung, tòng, túng, tụng) Tỳ-kheo cầu thọ cụ túc. A-nan! Ngã vị nữ nhân thí thiết thử đệ nhất tôn sư pháp, vị nữ nhân bất đương phạm, nữ nhân phụng trì, tận kỳ hình thọ.</p>
-<p class="viet">Này A-nan, Ta vì nữ nhân mà tuyên bố tám pháp tôn sư, nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này A-nan, Ta vì nữ nhân mà tuyên bố tám pháp tôn sư, nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
 <p class="viet">“A-nan, ví như người thợ đánh cá và đệ tử của người thợ đánh cá đắp đập ở khoảng nước sâu để giữ nước, không cho chảy ra ngoài; cũng vậy, này A-nan, nay Ta vì nữ nhân mà tuyên bố tám pháp tôn sư, nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
 <p class="viet">“Tám pháp đó là những gì?</p>
 <p class="viet">“A-nan, Tỳ-kheo-ni phải cầu thọ giới Cụ túc nơi Tỳ-kheo. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ nhất. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
-<span class="kinh-cite">MA 116 - T26 0605c28–0606a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
-</div></div>
+<p class="viet">“A-nan, Tỳ-kheo-ni cứ mỗi nửa tháng phải đến thọ giáo nơi Tỳ-kheo. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ hai. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, nếu nơi trụ xứ không có Tỳ-kheo, Tỳ-kheo-ni không được thọ hạ an cư. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ ba. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, Tỳ-kheo-ni sau khi thọ hạ an cư phải đối trước hai bộ chúng thỉnh cầu chỉ rõ về ba sự kiện: thấy, nghe và nghi. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ tư. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, nếu Tỳ-kheo không cho phép Tỳ-kheo-ni thưa hỏi thì Tỳ-kheo-ni không được thưa hỏi Tỳ-kheo về Kinh-Luật hoặc A-tỳ-đàm. Nếu cho phép hỏi thì Tỳ-kheo-ni mới được thưa hỏi về Kinh-Luật hoặc A-tỳ-đàm. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ năm. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, Tỳ-kheo-ni không được nói điều trái phạm của Tỳ-kheo, nhưng Tỳ-kheo được quyền nói điều trái phạm của Tỳ-kheo-ni. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ sáu. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, Tỳ-kheo-ni nếu phạm Tăng-già-bà-thi-sa thì phải đối trước hai bộ chúng hành bất mạn trong vòng mười lăm ngày. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ bảy. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, Tỳ-kheo-ni dù đã thọ giới Cụ túc lâu đến một trăm năm, nhưng đối với trước Tỳ-kheo mới thọ giới Cụ túc vẫn phải khiêm cung cúi đầu làm lễ, cung kính chắp tay thưa hỏi. A-nan, Ta đã vì nữ nhân mà tuyên bố pháp tôn sư thứ tám. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“A-nan, Ta đã vì nữ nhân tuyên bố tám pháp tôn sư này, nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời. A-nan, nếu Cù-đàm-di Đại Ái phụng trì tám pháp tôn sư này thì được ở trong Pháp Luật chân chánh mà xuất gia học đạo, được thọ giới Cụ túc, làm Tỳ-kheo-ni”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-| Thứ | Nội dung (theo bản Việt) |
-|---|---|
-| 1 | Tỳ-kheo-ni cầu thọ Cụ túc nơi tỳ-kheo |
-| 2 | Mỗi nửa tháng đến thọ giáo nơi tỳ-kheo |
-| 3 | Trụ xứ không có tỳ-kheo thì không thọ hạ an cư |
-| 4 | An cư xong, trước hai bộ chúng thỉnh ba việc: thấy, nghe, nghi |
-| 5 | Tỳ-kheo không cho phép thì không hỏi Kinh, Luật, A-tỳ-đàm |
-| 6 | Tỳ-kheo-ni không nói lỗi tỳ-kheo; tỳ-kheo được nói lỗi tỳ-kheo-ni |
-| 7 | Phạm Tăng-già-bà-thi-sa thì hành bất mạn mười lăm ngày trước hai bộ chúng |
-| 8 | Dù thọ Cụ túc trăm năm vẫn đảnh lễ tỳ-kheo mới thọ Cụ túc |
+Đức Phật tuyên bố tám pháp tôn sư cho nữ nhân phải phụng trì suốt đời, như người đắp đập giữ nước: cầu thọ Cụ túc nơi Tỳ-kheo, mỗi nửa tháng thọ giáo, an cư nơi có Tỳ-kheo, tự tứ trước hai bộ chúng, hỏi Kinh Luật khi được phép, không nói lỗi Tỳ-kheo, hành bất mạn khi phạm Tăng-già-bà-thi-sa, và kính lễ Tỳ-kheo mới thọ giới. Nếu Cù-đàm-di Đại Ái phụng trì thì được xuất gia.
 
-## Ví dụ tràng hoa
+### Đoạn 7
 
-<div class="kinh"><div class="kinh-head">Hai tay nhận lấy cài lên đầu - MA 116</div><div class="kinh-body">
-<p class="han">於是，瞿曇彌大愛白曰：「尊者阿難！聽我說喻，智者聞喻則解其義。尊者阿難！猶剎利女，梵志、居士、工師女，端正姝好，極淨沐浴以香塗身，著明淨衣，種種瓔珞嚴飾其容。或復有人為念彼女，求利及饒益，求安隱快樂，以青蓮華鬚、或瞻蔔華鬘、或修摩那華鬚、或婆師華鬚、或阿提牟多華鬚，持與彼女。彼女歡喜，兩手受之，以嚴其頭。如是，尊者阿難！世尊為女人施設此八尊師法，我盡形壽頂受奉持。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Cù-đàm di đại ái bạch viết: “Tôn giả A-nan! Thính ngã thuyết (duyệt, thuế) dụ, trí giả văn dụ tắc giải (giới, giái) kỳ nghĩa. Tôn giả A-nan! Do Sát-lị nữ, Phạm-chí, cư sĩ, công sư nữ, đoan chính xu hảo (hiếu), cực tịnh mộc dục dĩ hương đồ thân, trước (trứ) minh tịnh y, chủng (chúng) chủng anh lạc nghiêm sức kỳ dung. Hoặc phục (phúc) hữu nhân vi (vy, vị) niệm bỉ nữ, cầu lợi cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo), dĩ thanh liên hoa tu, hoặc chiêm bặc hoa man, hoặc tu ma na (nả) hoa tu, hoặc bà sư hoa tu, hoặc a đề (thì, để) mâu đa hoa tu, trì dữ bỉ nữ. Bỉ nữ hoan hỷ, lưỡng thủ thọ chi, dĩ nghiêm kỳ đầu. Như thị, tôn giả A-nan! Thế Tôn vi nữ nhân thí (thi, dị, thỉ) thiết thử bát tôn sư pháp, ngã tận hình thọ đỉnh thọ phụng trì. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi ấy Tôn giả A-nan nghe Đức Phật dạy, khéo léo nhận lãnh và ghi nhớ, cúi đầu đảnh lễ sát chân Phật, nhiễu quanh ba vòng rồi lui ra, đi đến chỗ Cù-đàm-di Đại Ái, nói rằng:</p>
+<p class="viet">“Cù-đàm-di, nữ nhân đã được phép ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo. Cù-đàm-di, Đức Thế Tôn đã vì nữ nhân mà tuyên bố tám pháp tôn sư, nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Tám pháp này là những gì?</p>
+<p class="viet">“Cù-đàm-di, Tỳ-kheo-ni phải cầu thọ giới Cụ túc nơi Tỳ-kheo. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ nhất. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, Tỳ-kheo-ni cứ mỗi nửa tháng phải đến thọ giáo nơi Tỳ-kheo. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ hai. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, nếu nơi trụ xứ không có Tỳ-kheo thì Tỳ-kheo-ni không được thọ hạ an cư. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ ba. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, Tỳ-kheo-ni sau khi thọ hạ an cư phải đối trước hai bộ chúng thỉnh cầu chỉ rõ về ba sự kiện: thấy, nghe và nghi. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ tư. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, nếu Tỳ-kheo không cho phép Tỳ-kheo-ni thưa hỏi thì Tỳ-kheo-ni không được thưa hỏi Tỳ-kheo về Kinh-Luật hoặc A-tỳ-đàm. Nếu cho phép hỏi thì Tỳ-kheo-ni mới được thưa hỏi về Kinh-Luật hoặc A-tỳ-đàm. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ năm. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, Tỳ-kheo-ni không được nói điều trái phạm của Tỳ-kheo, nhưng Tỳ-kheo được quyền nói điều trái phạm của Tỳ-kheo-ni. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ sáu. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, Tỳ-kheo-ni nếu phạm Tăng-già-bà-thi-sa thì phải đối trước hai bộ chúng hành bất mạn trong vòng mười lăm ngày. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ bảy. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, Tỳ-kheo-ni dù đã thọ giới Cụ túc lâu đến một trăm năm, nhưng đối với trước Tỳ-kheo mới thọ giới Cụ túc vẫn phải khiêm cung cúi đầu làm lễ, cung kính chắp tay thưa hỏi. Cù-đàm-di, Thế Tôn đã vì nữ nhân mà tuyên bố pháp tôn sư thứ tám. Nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời.</p>
+<p class="viet">“Cù-đàm-di, Thế Tôn đã vì nữ nhân tuyên bố tám pháp tôn sư này, nữ nhân không được trái phạm, nữ nhân phải phụng trì suốt đời. Cù-đàm-di, Thế Tôn nói như vầy, ‘Nếu Cù-đàm-di Đại Ái phụng trì tám pháp tôn sư này thì được ở trong Pháp Luật chân chánh mà xuất gia học đạo, được thọ giới Cụ túc, làm Tỳ-kheo-ni”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan đến truyền lại nguyên văn tám pháp tôn sư ấy cho Cù-đàm-di Đại Ái.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Khi ấy, Cù-đàm-di Đại Ái bạch:</p>
 <p class="viet">“Thưa Tôn giả A-nan, cho phép tôi nói ví dụ này, người trí tuệ nghe dụ này phải hiểu rõ nghĩa lý. Thưa Tôn giả A-nan, giả sử có thiếu nữ Sát-lị, Bà-la-môn, Cư sĩ hay Công sư đoan chánh, đẹp đẽ, tắm gội sạch sẽ, lấy hương xoa khắp thân, mặc y phục mới, dung mạo trang sức bằng đủ thứ anh lạc, nếu có người nghĩ tưởng đến thiếu nữ ấy, mong muốn cho được lợi ích và phước lành, được an ổn khoái lạc, liền đem tràng hoa sen xanh, tràng hoa chiêm bặc, tràng hoa tu-ma-na, tràng hoa bà-sư, hoặc tràng hoa a-đề-mưu-đa trao tặng thiếu nữ ấy, thiếu nữ ấy vui mừng, hai tay nhận lãnh, đem cài lên đầu mình. Cũng vậy, thưa Tôn giả A-nan, Đức Thế Tôn đã vì nữ nhân mà tuyên bố tám pháp tôn sư này, tôi nguyện suốt đời nhận lãnh phụng trì”.</p>
-<span class="kinh-cite">MA 116 - T26 0606c13–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
-</div></div>
+<p class="viet">Bấy giờ Cù-đàm-di Đại Ái ở trong Pháp Luật chân chánh xuất gia học đạo, được thọ giới Cụ túc mà làm Tỳ-kheo-ni.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lời cuối kinh
+Cù-đàm-di Đại Ái ví mình như thiếu nữ đoan chánh vừa tắm gội được người tặng vòng hoa, vui mừng đội lên đầu; bà xin đội tám pháp ấy mà phụng trì. Bà được xuất gia, thọ Cụ túc làm Tỳ-kheo-ni.
 
-<div class="kinh"><div class="kinh-head">Chánh pháp ngàn năm - MA 116</div><div class="kinh-body">
-<p class="han">正法當住千年，今失五百歲，餘有五百年。阿難！當知女人不得行五事，若女人作如來、無所著、等正覺，及轉輪王、天帝釋、魔王、大梵天者，終無是處。當知男子得行五事，若男子作如來、無所著、等正覺，及轉輪王、天帝釋、魔王、大梵天者，必有是處。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chính pháp đương (đáng) trụ thiên niên, kim thất ngũ bách tuế, dư hữu ngũ bách niên. A-nan! Đương tri nữ nhân bất đắc hành (hạnh, hàng, hạng) ngũ sự, nhược nữ nhân tác Như Lai, vô sở trước (trứ), đẳng chính giác, cập chuyển luân vương (vượng), thiên đế thích, Ma vương, đại Phạm thiên giả, chung vô thị xứ (xử). Đương tri nam tử đắc hành ngũ sự, nhược nam tử tác Như Lai, vô sở trước, đẳng chính giác, cập chuyển luân vương, thiên đế thích, Ma vương, đại Phạm thiên giả, tất hữu thị xứ. ”</p>
-<p class="viet">A-nan, giả như nữ nhân không được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo thì Chánh pháp sẽ tồn tại đến ngàn năm. Thế nhưng, giờ đây đã mất hết một nửa, chỉ còn lại có được năm trăm năm.</p>
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Cù-đàm-di Đại Ái, về sau trở thành Đại Tỳ-kheo-ni, cùng với các Trưởng lão Thượng tôn Tỳ-kheo-ni, là những vị danh tiếng trong hàng vương giả, tu hành phạm hạnh đã lâu, đồng đi đến chỗ Tôn giả A-nan cúi đầu làm lễ rồi đứng một bên mà bạch rằng:</p>
+<p class="viet">“Thưa Tôn giả A-nan, nên biết, các Tỳ-kheo-ni Trưởng lão Thượng tôn này là những vị danh tiếng trong hàng vương giả, tu hành phạm hạnh đã lâu, còn các Tỳ-kheo kia nhỏ tuổi, mới học đạo, xuất gia sau, vào trong Pháp Luật chân chánh này chưa được bao lâu, mong rằng các thầy Tỳ-kheo ấy đối với các Tỳ-kheo-ni nên tùy theo lớn nhỏ mà cúi đầu làm lễ, cung kính chắp tay thưa hỏi.”</p>
+<p class="viet">Khi ấy Tôn giả A-nan nói:</p>
+<p class="viet">“Cù-đàm-di, hãy đứng dậy, để tôi đi đến Đức Phật thưa hỏi việc này”.</p>
+<p class="viet">Cù-đàm-di Đại Ái Đạo bạch rằng:</p>
+<p class="viet">“Kính vâng, thưa Tôn giả A-nan.”</p>
+<p class="viet">Rồi thì Tôn giả A-nan đi đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật rồi đứng một bên, chắp tay hướng Phật mà bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, hôm nay Cù-đàm-di Đại Ái cùng các Tỳ-kheo-ni Trưởng lão Thượng tôn là những vị danh tiếng trong hàng vương giả, tu hành phạm hạnh đã lâu, đồng đi đến chỗ của con, cúi đầu đảnh lễ sát chân con rồi đứng qua một bên, chắp tay mà nói với con rằng: ‘Thưa Tôn giả A-nan, các Tỳ-kheo-ni Trưởng lão Thượng tôn này là những vị danh tiếng trong hàng vương giả, tu hành phạm hạnh đã lâu, còn các thầy Tỳ-kheo nhỏ kia còn nhỏ tuổi, mới học đạo, xuất gia sau, vào nơi Pháp Luật chân chánh này chưa được bao lâu, mong rằng các thầy Tỳ-kheo ấy đối với Tỳ-kheo-ni nên tùy theo lớn nhỏ mà cúi đầu làm lễ, cung kính chắp tay thưa hỏi’”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Về sau, Đại Tỳ-kheo-ni cùng các Trưởng lão Tỳ-kheo-ni đến xin Tôn giả A-nan thưa với Phật cho Tỳ-kheo-ni lâu năm được lễ kính tùy theo hạ lạp đối với Tỳ-kheo nhỏ tuổi; Tôn giả A-nan đến thưa lại.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Thôi, thôi! A-nan, hãy gìn giữ lời nói này. Hãy thận trọng, chớ có nói điều đó! A-nan, giả sử người hiểu biết như Ta biết thì một câu cũng không nên nói, huống nữa là đã nói như vậy.</p>
+<p class="viet">“A-nan, ví như nữ nhân không được ở trong Pháp Luật chân chánh, chí tín, lìa bỏ gia đình, sống không gia đình, học đạo, thì các Bà-la-môn, Cư sĩ sẽ lấy áo trải lên đất mà nói rằng: ‘Thưa Sa-môn tinh tấn, ngài có thể đi lên trên này. Thưa Sa-môn tinh tấn, ngài đã làm việc khó làm, khiến cho chúng tôi được lợi ích, phước lành, an ổn, khoái lạc lâu dài’.</p>
+<p class="viet">“A-nan, ví như nữ nhân không được Pháp Luật chân chánh, chí tín, lìa bỏ gia đình, sống không gia đình mà học đạo thì các Bà-la-môn, Cư sĩ sẽ đem đầu tóc mình trải lên đất mà nói rằng: ‘Thưa Sa-môn tinh tấn, ngài có thể đi lên trên này. Thưa Sa-môn tinh tấn, ngài đã làm việc khó làm, khiến cho chúng tôi được lợi ích, phước lành, được an ổn, khoái lạc lâu dài’.</p>
+<p class="viet">“A-nan, ví như nữ nhân không được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo, thì các Bà-la-môn, Cư sĩ nếu trông thấy Sa-môn, hai tay sẽ bưng các thức ăn ra đứng bên đường chờ đợi mà nói rằng: ‘Thưa Tôn giả, xin thọ nhận món ăn này. Có thể mang đi tùy ý thọ dụng để cho chúng tôi được lợi ích phước lành, được an ổn khoái lạc lâu dài’.</p>
+<p class="viet">“A-nan, ví như nữ nhân không được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo, các Bà-la-môn, Cư sĩ nếu trông thấy Sa-môn tinh tấn liền sanh tâm kính mến, dìu đỡ vào nhà, đem các tài vật ra cúng dường Sa-môn tinh tấn mà nói rằng: ‘Thưa Tôn giả, xin thọ nhận tài vật này. Có thể mang đi tùy ý thọ dụng để cho chúng tôi được lợi ích phước lành, được an ổn khoái lạc lâu dài’.</p>
+<p class="viet">“A-nan, ví như nữ nhân không được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo, thì dù cho mặt trời mặt trăng này có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, nhưng đối trước đức oai thần của vị Sa-môn tinh tấn vẫn không thể sánh bằng, huống nữa là đối với hàng dị đạo dở chết ấy!</p>
+<p class="viet">“A-nan, giả như nữ nhân không được ở trong Pháp Luật chân chánh này chí tín lìa bỏ gia đình, sống không gia đình mà học đạo thì Chánh pháp sẽ tồn tại đến ngàn năm. Thế nhưng, giờ đây đã mất hết một nửa, chỉ còn lại có được năm trăm năm.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Thế Tôn bảo A-nan thận trọng chớ nói điều ấy. Ngài nói nếu nữ nhân không xuất gia thì cư sĩ sẽ trải áo, trải tóc, dâng thức ăn kính trọng Sa-môn hơn nữa, và Chánh pháp tồn tại đến ngàn năm; nay đã mất đi năm trăm năm.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“A-nan, có năm việc nữ nhân không làm được. Nếu nói rằng nữ nhân được thành Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác, hoặc Chuyển luân vương, Thiên Đế Thích, Ma vương hay Đại Phạm thiên, điều này nhất định không thể có.</p>
 <p class="viet">“Nhưng có năm việc người nam làm được. Nếu nói rằng người nam được thành Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác, hoặc Chuyển luân vương, Thiên Đế Thích, Ma vương hay Đại Phạm thiên vương, điều này chắc chắn có thật”.</p>
-<span class="kinh-cite">MA 116 - T26 0607b09–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_028" target="_blank" rel="noopener">CBETA T0026_028</a></span>
-</div></div>
-## Kết kinh
+<p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 116 ¶62</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 116 - T26 0605a10–0607b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma116/vi/tue_sy" target="_blank" rel="noopener">ma116/vi/tue_sy</a>)</span>
-</div></div>
-
+Đức Phật nói về năm việc nữ nhân không làm được và người nam làm được: thành Như Lai, Chuyển luân vương, Thiên Đế Thích, Ma vương, Đại Phạm thiên. Tôn giả A-nan và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

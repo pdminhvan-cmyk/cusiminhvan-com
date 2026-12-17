@@ -40,77 +40,129 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 40 - T26 0482c09–0484b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>)</span>
 </div></div>
 
-## Bốn nhiếp sự
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Bốn nhiếp sự - MA 40</div><div class="kinh-body">
-<p class="han">汝今有此極大眾，長者！汝以何法攝此大眾？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ kim hữu thử cực đại chúng, trưởng (trường, trướng) giả! Nhữ dĩ hà pháp nhiếp thử đại chúng? ”</p>
-<p class="han">彼時手長者白曰：「世尊！謂有四事攝，如世尊說，一者惠施，二者愛言，三者以利，四者等利。世尊！我以此攝於大眾，或以惠施，或以愛言，或以利，或以等利</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời thủ trưởng (trường, trướng) giả bạch viết: “Thế Tôn! Vị hữu tứ sự nhiếp, như Thế Tôn thuyết (duyệt, thuế), nhất giả huệ thí (thi, dị, thỉ), nhị giả ái ngôn, tam giả dĩ lợi, tứ giả đẳng lợi. Thế Tôn! Ngã dĩ thử nhiếp ư đại chúng, hoặc dĩ huệ thí, hoặc dĩ ái ngôn, hoặc dĩ lợi, hoặc dĩ đẳng lợi</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Môt thời Phật trú tại A-la-bệ Già-la, trong Hòa lâm.</p>
+<p class="viet">Bấy giờ Thủ Trưởng giả, cùng với năm trăm Đại trưởng giả đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên. Năm trăm Trưởng giả cũng cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên.</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
 <p class="viet">“Này Thủ Trưởng giả, nay ông có một chúng rất đông này. Trưởng giả, ông dùng phương pháp gì để nhiếp hộ đại chúng này?”</p>
 <p class="viet">Bấy giờ Thủ Trưởng giả thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, có bốn nhiếp sự, như Đức Thế Tôn đã dạy. Một là huệ thí, hai là ái ngôn, ba là lợi hành, bốn là đồng sự. Bạch Thế Tôn, con dùng bốn phương pháp ấy để nhiếp hộ đại chúng này, hoặc là bằng bố thí, hoặc là bằng ái ngôn, hoặc là bằng lợi hành, hoặc là bằng đồng sự.</p>
-<span class="kinh-cite">MA 40 - T26 0482c12–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đức Phật khen: mọi Sa-môn, Bà-la-môn trong quá khứ, vị lai, hiện tại nhiếp hóa đại chúng như pháp đều không ra ngoài bốn điều này.
+Tại Hòa lâm, A-la-bệ Già-la, Thủ Trưởng giả cùng năm trăm Đại trưởng giả đến lễ Phật. Thế Tôn hỏi ông nhiếp hộ đại chúng đông như vậy bằng cách nào; ông đáp bằng bốn nhiếp sự Thế Tôn đã dạy: huệ thí, ái ngôn, lợi hành, đồng sự.
 
-## Về nhà, thuyết pháp và tu tâm từ
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Từ cổng ngoài vào nhà - MA 40</div><div class="kinh-body">
-<p class="han">到外門已，若有人者，盡為說法，勸發渴仰，成就歡喜；中門、內門及入在內，若有人者盡為說法，勸發渴仰，成就歡喜已，昇堂敷床，結跏趺坐，心與慈俱，遍滿一方成就遊</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáo ngoại môn dĩ, nhược hữu nhân giả, tận vị (vi, vy) thuyết (duyệt, thuế) pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ; trung (trúng) môn, nội môn cập nhập tại nội, nhược hữu nhân giả tận vị thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, thăng đường phu sàng, kết già phu tọa, tâm dữ từ câu, biến mãn nhất phương thành tựu du</p>
-<p class="viet">Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ.</p>
-<span class="kinh-cite">MA 40 - T26 0483a01–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn khen rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Này Thủ Trưởng giả, ông có thể bằng như pháp ấy mà nhiếp hộ đại chúng, lại bằng như môn ấy mà nhiếp hộ đại chúng, lại bằng như nhân duyên mà nhiếp hóa đại chúng. Này Thủ Trưởng giả, nếu trong quá khứ có Sa-môn, Bà-la-môn nào, bằng như pháp mà nhiếp hộ đại chúng, tất cả những sự nhiếp hộ đấy đều hoàn toàn ở trong bốn sự nhiếp này. Này Thủ Trưởng giả, nếu trong vị lai có Sa-môn, Bà-la-môn nào bằng như pháp nhiếp hóa đại chúng, tất cả những sự nhiếp hóa ấy hoàn toàn ở trong bốn sự nhiếp này. Này Thủ Trưởng Giả, nếu trong hiện tại có Sa-môn, Bà-la-môn nào bằng như pháp nhiếp hóa đại chúng, tất cả những pháp ấy đều hoàn toàn ở trong bốn sự nhiếp này.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Rồi ông trải tâm từ khắp bốn phương, trên dưới, tiếp đến bi, hỷ, xả. Chư thiên cõi Ba Mươi Ba tụ ở pháp đường khen ngợi ông; Tỳ-sa-môn Đại thiên vương đến tận nhà báo tin.
+Thế Tôn khen lành thay. Mọi Sa-môn, Bà-la-môn trong quá khứ, vị lai, hiện tại nhiếp hộ đại chúng đúng pháp đều không ra ngoài bốn nhiếp sự này.
 
-## Im lặng trước thiên vương
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Giữ gìn định - MA 40</div><div class="kinh-body">
-<p class="han">手長者默然不語，不觀、不視毘沙門大天王。所以者何？以尊重定，守護定故</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thủ trưởng (trường, trướng) giả mặc nhiên bất ngữ, bất quán (quan), bất thị Tỳ-sa-môn đại thiên vương (vượng). Sở dĩ giả hà? Dĩ tôn trọng (trùng) định, thủ hộ định cố</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn thuyết pháp cho Thủ Trưởng giả, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Ngài ngồi im lặng.</p>
+<p class="viet">Bấy giờ, sau khi được Đức Thế Tôn thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Thủ Trưởng giả liền từ chỗ ngồi đứng dậy, đảnh lễ Đức Phật, nhiễu quanh ba vòng rồi ra đi.</p>
+<p class="viet">Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nghe pháp xong, Trưởng giả đảnh lễ ra về, gặp ai từ cổng ngoài đến trong nhà cũng thuyết pháp cho người ấy hoan hỷ. Vào nhà, ông ngồi kiết già tu tâm từ, bi, hỷ, xả biến mãn khắp thế gian.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Chư Thiên ở cõi Tam Thập Tam Thiên tập trung tại pháp đường xuýt xoa khen ngợi Thủ Trưởng giả.</p>
+<p class="viet">“Này Chư Hiền, Thủ Trưởng giả có đại thiện lợi, đại công đức. Vì sao thế? Này Chư Hiền, Thủ Trưởng giả ấy, sau khi được Đức Phật thuyết pháp, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Phật, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập, biến mãn tất cả thế gian thành tựu và an trụ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Chư Thiên cõi Tam Thập Tam tập trung ở pháp đường, khen ngợi Thủ Trưởng giả có đại thiện lợi, đại công đức vì những việc ấy.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Tỳ-sa-môn Đại thiên vương, sắc tượng nguy nga, ánh sáng rực rỡ, lúc đêm gần về sáng, đi đến nhà Thủ Trưởng giả, nói rằng:</p>
+<p class="viet">“Này Trưởng giả, ông có đại thiện lợi, có đại công đức. Vì sao thế? Hôm nay ở cõi Tam Thập Tam Thiên vì Trưởng giả mà tập trung tại pháp đường xuýt xoa khen ngợi: ‘Thủ Trưởng giả ấy có đại thiện lợi, có đại công đức. Vì sao thế? Này Chư Hiền, vì Thủ Trưởng giả ấy, sau khi được Đức Phật thuyết pháp, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Phật, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ.’”</p>
 <p class="viet">Bấy giờ Thủ Trưởng giả im lặng không nói gì cả; không ngắm, không nhìn Tỳ-sa-môn Đại thiên vương. Vì sao thế? Vì tôn trọng định tâm và để thủ họ định tâm của mình.</p>
-<span class="kinh-cite">MA 40 - T26 0483b07–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Không muốn người khác biết
+Gần sáng, Tỳ-sa-môn Đại thiên vương đến nhà thuật lại lời khen của chư Thiên. Trưởng giả im lặng, không nhìn Thiên vương, vì tôn trọng và thủ hộ định tâm của mình.
 
-Một [Tỳ-kheo](/tra-cuu/ty-kheo/) đến nhà kể lại lời Phật khen. Trưởng giả hỏi lại một điều:
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Lúc ấy có bạch y không - MA 40</div><div class="kinh-body">
-<p class="han">是時無白衣耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời vô bạch y da? ”</p>
-<p class="han">比丘答曰：「無白衣也。」又問曰：「若有白衣者，當有何咎？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo đáp viết: “Vô bạch y dã. ”hựu vấn viết: “Nhược hữu bạch y giả, đương (đáng) hữu hà cữu? ”</p>
-<p class="han">長者答曰：「尊者！或有不信世尊語者，彼當長夜不義不忍，生極惡處，受苦無量。若有信佛語者，彼因此事故，便能尊重恭敬禮事我。尊者！我亦不欲令爾也</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trưởng (trường, trướng) giả đáp viết: “Tôn giả! Hoặc hữu bất tín Thế Tôn ngữ giả, bỉ đương (đáng) trường dạ bất nghĩa bất nhẫn, sinh cực ác (ố, ô) xứ (xử), thọ khổ vô lượng (lương). Nhược hữu tín Phật ngữ giả, bỉ nhân thử sự cố, tiện năng tôn trọng (trùng) cung kính lễ sự ngã. Tôn giả! Ngã diệc bất dục lệnh (linh) nhĩ dã</p>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn ở giữa vô lượng trăm nghìn đại chúng, khen ngợi Thủ Trưởng giả:</p>
+<p class="viet">“Thủ Trưởng giả có bảy pháp vị tằng hữu. Sau khi Ta thuyết pháp cho Thủ Trưởng giả ấy, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Ta, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ.</p>
+<p class="viet">“Hôm nay Chư Thiên ở Tam Thập Tam Thiên vì Trưởng già ấy mà tập trung ở pháp đường để khen ngợi: ‘Thủ Trưởng giả có đại thiện lợi, đại công đức. Vì sao thế? Này Chư Hiền, Thủ Trưởng giả ấy, sau khi được Đức Phật thuyết pháp, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi dứng dậy đảnh lễ Phật, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ’.</p>
+<p class="viet">“Hôm nay Tỳ-sa-môn Đại thiên vương, sắc tượng nguy nga, ánh sáng rực rỡ, lúc đêm gần về sáng, đi đến nhà Thủ Trưởng giả, nói:</p>
+<p class="viet">“—Này Trưởng giả, ông có đại thiện lợi, có đại công đức. Vì sao thế? Hôm nay ở cõi Tam Thập Tam Thiên vì Trưởng giả mà tập trung tại pháp đường xuýt xoa khen ngợi: ‘Thủ Trưởng giả ấy có đại thiện lợi, có đại công đức. Vì sao thế? Này Chư Hiền, vì Thủ Trưởng giả ấy, sau khi được Đức Phật thuyết pháp, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Phật, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ’.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Giữa vô lượng đại chúng, Thế Tôn khen Thủ Trưởng giả có bảy pháp vị tằng hữu. Ngài kể lại việc ông thuyết pháp cho người khác, tu bốn tâm vô lượng, được chư Thiên khen và Tỳ-sa-môn Thiên vương đến báo tin.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ có một Tỳ-kheo, sau khi đêm đã qua, vào lúc sáng sớm, khoác y ôm bát đến nhà Thủ Trưởng giả. Thủ Trưởng giả từ xa trông thấy Tỳ-kheo, liền từ chỗ ngồi đứng dậy, chắp tay hướng về thầy Tỳ-kheo mà thưa:</p>
+<p class="viet">“Kính chào Tôn giả! Tôn giả đã lâu không đến đây. Mời ngồi trên giường này.”</p>
+<p class="viet">Lúc đó Tỳ-kheo liền ngồi trên giường đó. Thủ Trưởng giả đảnh lễ dưới chân Tỳ-kheo, rồi ngồi sang một bên. Tỳ-kheo nói:</p>
+<p class="viet">“Này Trưởng giả, ông có đại thiện lợi, đại công đức. Vì sao thế? Đức Thế Tôn vì ông ở giữa vô lượng trăm ngàn đại chúng mà khen ngợi Thủ Trưởng giả: ‘Thủ Trưởng giả có bảy pháp vị tằng hữu. Sau khi Ta thuyết pháp cho Thủ Trưởng giả ấy, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Ta, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ.</p>
+<p class="viet">“Hôm nay Chư Thiên ở Tam Thập Tam Thiên vì Trưởng già ấy mà tập trung ở pháp đường để khen ngợi: ‘Thủ Trưởng giả có đại thiện lợi, đại công đức. Vì sao thế? Này Chư Hiền, Thủ Trưởng giả ấy, sau khi được Đức Phật thuyết pháp, khuyến giáo, khích lệ, làm cho cho hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Phật, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ’.</p>
+<p class="viet">“Hôm nay Tỳ-sa-môn Đại thiên vương, sắc tượng nguy nga, ánh sáng rực rỡ, lúc đêm gần về sáng, đi đến nhà Thủ Trưởng giả, nói:</p>
+<p class="viet">“—Này Trưởng giả, ông có đại thiện lợi, có đại công đức. Vì sao thế? Hôm nay ở cõi Tam Thập Tam Thiên vì Trưởng giả mà tập trung tại pháp đường xuýt xoa khen ngợi: ‘Thủ Trưởng giả ấy có đại thiện lợi, có đại công đức. Vì sao thế? Này Chư Hiền, vì Thủ Trưởng giả ấy, sau khi được Đức Phật thuyết pháp, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, ông liền từ chỗ ngồi đứng dậy đảnh lễ Phật, nhiễu quanh ba vòng rồi ra đi. Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy, thượng hạ, biến khắp tất cả, tâm câu hữu với từ, không kết, không nhuế, không oán, không tránh, rộng lớn bao la vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, với bi và hỷ; tâm câu hữu với xả, không kết, không oán, không nhuế, không tránh, rộng lớn bao la, khéo tu tập biến mãn tất cả thế gian thành tựu và an trụ.</p>
+<p class="viet">“Bấy giờ Thủ Trưởng giả im lặng không nói gì cả, không ngắm, không nhìn Tỳ-sa-môn Đại thiên vương. Vì sao thế? Vì tôn trọng định tâm và để thủ hộ địng tâm của mình.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sáng hôm sau, một Tỳ-kheo đến nhà Trưởng giả, được đón tiếp và mời ngồi. Vị ấy thuật lại đầy đủ lời Thế Tôn khen ngợi, kể cả việc ông im lặng giữ định tâm trước Thiên vương.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Thủ Trưởng giả thưa với thầy Tỳ-kheo rằng:</p>
 <p class="viet">“Bạch Tôn giả lúc bấy giờ không có người bạch y nào chăng?”</p>
 <p class="viet">Tỳ-kheo đáp:</p>
 <p class="viet">“Không có người bạch y nào.”</p>
 <p class="viet">Và hỏi lại:</p>
 <p class="viet">“Nếu có người bạch y thì sẽ có sai lầm gì?”</p>
 <p class="viet">Trưởng giả đáp:</p>
-<p class="viet">“Bạch Tôn giả, hoặc có người không tin lời của Đức Thế Tôn; người ấy sẽ ấy sẽ trong lâu dài không được lợi ích, không đợc an ổn, sanh vào chỗ cực ác, thọ vô lượng khổ. Nếu kẻ nào tin lời Đức Thế Tôn người ấy do việc đó sẽ cung kính lễ bái con. Bạch Tôn giả, con cũng không thích được như vậy.</p>
-<span class="kinh-cite">MA 40 - T26 0484b09–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<p class="viet">“Bạch Tôn giả, hoặc có người không tin lời của Đức Thế Tôn; người ấy sẽ ấy sẽ trong lâu dài không được lợi ích, không đợc an ổn, sanh vào chỗ cực ác, thọ vô lượng khổ. Nếu kẻ nào tin lời Đức Thế Tôn người ấy do việc đó sẽ cung kính lễ bái con. Bạch Tôn giả, con cũng không thích được như vậy. Bạch Tôn giả, mời ở lại đây thọ thực.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Pháp thứ tám - MA 40</div><div class="kinh-body">
-<p class="han">我以是故，稱說手長者有七未曾有法。復次汝等當知，手長者復有第八未曾有法，手長者無求無欲</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã dĩ thị cố, xưng (xứng) thuyết (duyệt, thuế) thủ trưởng (trường, trướng) giả hữu thất vị tằng hữu pháp. Phục (phúc) thứ nhữ đẳng đương (đáng) tri, thủ trưởng giả phục hữu đệ bát vị tằng hữu pháp, thủ trưởng giả vô cầu vô dục</p>
+Trưởng giả hỏi lúc ấy có người bạch y nào không; Tỳ-kheo đáp không có và hỏi lại có thì sao. Trưởng giả đáp: người không tin lời Thế Tôn sẽ lâu dài chịu khổ; người tin thì sẽ cung kính lễ bái ông, mà ông không thích được như vậy.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tỳ-kheo ấy im lặng nhận lời. Sau khi biết Tỳ-kheo đã im lặng nhận lời, Trưởng giả Úc-già liền từ chỗ ngồi đứng dậy, tự mình múc nước rửa tay, rồi đem tất cả rất nhiều món ăn cứng và mềm rất mỹ diệu tinh khiết, ngon lành, tự tay hầu sớt, để cho Tỳ-kheo ăn được no đủ. Ăn xong, dọn cất đồ đạc và dùng nước rồi, lấy một giường nhỏ ngồi riêng để nghe pháp.</p>
+<p class="viet">Thầy Tỳ-kheo thuyết pháp cho Trưởng giả, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Tỳ-kheo liền từ chỗ ngồi đứng dậy mà đi. Đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật rồi ngồi sang một bên, rồi đem trình bày đầy đủ lại cuộc thảo luận giữa thầy và Thủ Trưởng giả lên Đức Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả mời Tỳ-kheo thọ thực, tự tay dâng các món ăn, rồi ngồi nghe pháp. Tỳ-kheo thuyết pháp xong, trở về trình bày đầy đủ với Phật.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Đức Thế Tôn bảo các thầy Tỳ-kheo rằng:</p>
 <p class="viet">“Ta vì cớ ấy mà khen Thủ Trưởng giả có bảy pháp vị tằng hữu. Lại nữa, Thủ Trưởng giả có pháp vị tằng hữu thứ tám là Thủ Trưởng giả vô cầu, vô dục.</p>
-<span class="kinh-cite">MA 40 - T26 0484b23–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Thế Tôn dạy: vì những lẽ ấy Ngài khen Thủ Trưởng giả có bảy pháp vị tằng hữu. Ông còn có pháp vị tằng hữu thứ tám là vô cầu, vô dục.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 40 ¶35</div><div class="kinh-body">
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 40 - T26 0482c09–0484b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

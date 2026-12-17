@@ -40,63 +40,228 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 70 - T26 0520b18–0525a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>)</span>
 </div></div>
 
-## Tự thắp đèn pháp
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Đèn pháp - MA 70</div><div class="kinh-body">
-<p class="han">當自然法燈，自歸己法，莫然餘燈，莫歸餘法。諸比丘！若自然法燈，自歸己法，不然餘燈，不歸餘法者，便能求學得利，獲福無量。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương (đáng) tự nhiên pháp đăng, tự quy kỷ pháp, mạc nhiên dư đăng, mạc quy dư pháp. Chư Tỳ-kheo! Nhược tự nhiên pháp đăng, tự quy kỷ pháp, bất nhiên dư đăng, bất quy dư pháp giả, tiện năng cầu học đắc lợi, hoạch phúc vô lượng (lương).</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại Ma-đâu-lệ Sát-lị, trong rừng xoài, trên bờ sông Sử hà.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Này các Tỳ-kheo, hãy tự mình thắp lên ngọn đèn pháp. Hãy nương tựa nơi pháp của chính mình, chớ đừng thắp nơi khác làm ngọn, đừng nương tựa một pháp khác.</p>
-<p class="viet">“Này chư Tỳ-kheo, nếu ai tự mình thắp lên ngọn đèn pháp, tự nương tựa nơi pháp của chính mình, không thắp nơi khác làm ngọn đèn khác, không nương tựa một pháp khác, người ấy có thể cầu học, được lợi và phước vô lượng.</p>
-<span class="kinh-cite">MA 70 - T26 0520b20–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
-</div></div>
+<p class="viet">“Này chư Tỳ-kheo, nếu ai tự mình thắp lên ngọn đèn pháp, tự nương tựa nơi pháp của chính mình, không thắp nơi khác làm ngọn đèn khác, không nương tựa một pháp khác, người ấy có thể cầu học, được lợi và phước vô lượng. Vì sao?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Phật kể vua Kiên Niệm, một [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/). Bánh xe báu rời chỗ, vua truyền ngôi rồi xuất gia. Các đời con nối nhau giữ "pháp tương thừa" thì bánh xe báu lại hiện. Đến một đời vua làm theo ý mình, không theo pháp ấy.
+Tại rừng xoài bên sông Sử hà, Đức Thế Tôn dạy các Tỳ-kheo hãy tự thắp đèn pháp, nương tựa nơi pháp của chính mình, không nương tựa pháp khác.
 
-## Cho của người trộm
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Người trộm được cho tiền - MA 70</div><div class="kinh-body">
-<p class="han">剎利頂生王即出財物而給與之，語盜者曰：『汝等還去，後莫復作。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sát-lị đỉnh sinh vương (vượng) tức xuất tài vật nhi cấp dữ chi, ngữ đạo giả viết: ‘Nhữ đẳng hoàn khứ, hậu mạc phục (phúc) tác. ’</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, thuở xưa có vua tên là Kiên Niệm làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại, là vị Pháp vương như pháp, thành tựu bảy báu, được bốn đức như ý của con người.</p>
+<p class="viet">“Thành tựu bảy báu và được thành tựu bảy báu, được bốn đức như ý của con người là như thế nào? Đã nói trước đây về sự thành tựu bảy báu, được bốn đức như ý của con người.</p>
+<p class="viet">“Bấy giờ vua Kiên Niệm, vào một thời gian sau, bánh xe báu báu di chuyển, bỗng rời khỏi chỗ cũ. Có người trông thấy, đến chỗ vua Kiên Niệm tâu rằng:</p>
+<p class="viet">“—Tâu Thiên vương, nên biết rằng bánh xe báu di chuyển, rời khỏi chỗ cũ.</p>
+<p class="viet">“Vua Kiên Niệm nghe xong, bảo rằng:</p>
+<p class="viet">“—Này Thái tử, bánh xe báu báu của ta di chuyển, rời khỏi chỗ cũ. Thái tử, chính ta từng nghe cổ nhân nói rằng ‘Nếu bánh xe báu báu của Chuyển luân vương di chuyển, rời khỏi chỗ cũ, thì vua ấy chắc chắn không còn sống lâu, mạng vua không tồn tại lâu nữa. Này Thái tử, ta đã hưởng dục lạc nhân gian, nay ta sẽ cầu dục lạc thiên thượng. Này Thái tử, ta muốn cạo bỏ râu tóc, mặc áo ca-sa, chí tín từ bỏ gia đình, sống không gia đình, xuất gia học đạo. Này Thái tử, nay ta đem bốn châu thiên hạ này giao phó cho con, con hãy chỉnh trị giáo hóa đúng như pháp, chớ dùng phi pháp, không để trong nước có người tạo ác nghiệp và phi phạm hạnh. Này Thái tử, về sau nếu con thấy bánh xe báu báu rời khỏi chỗ cũ một ít thì con cũng phải đem việc quốc chính của nước này giao phó cho con của con, khéo dạy bảo và ủy thác giang sơn lại cho nó, rồi con cũng phải cạo bỏ râu tóc, mặc áo ca-sa, chí tín từ bỏ gia đình, sống không gia đình, xuất gia học đạo.</p>
+<p class="viet">“Bấy giờ vua Kiên Niệm giao phó đất nước lại cho Thái tử. Khéo dạy bảo xong, vua liền cạo bỏ râu tóc, mặc áo ca-sa, chí tín từ bỏ gia đình, sống không gia đình, xuất gia học đạo. Sau khi vua Kiên Niệm xuất gia học đạo bảy ngày, bánh xe báu báu ấy biến mất, không thấy.</p>
+<p class="viet">“Lúc mất bánh xe báu, vua Sát-lị Đảnh Sanh quá ưu sầu áo não, không hoan lạc. Vua Sát-lị Đảnh Sanh liền đến chỗ Tiên nhân, tức vua cha Kiên Niệm, thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, nên biết rằng, sau khi Thiên vương học đạo mới bảy ngày thì bánh xe báu báu biến mất, không thấy nữa.</p>
+<p class="viet">“Cha là Tiên nhân, vua Kiên Niệm bảo con rằng:</p>
+<p class="viet">“—Con chớ vì mất bánh xe báu mà nhớ tiếc, ưu sầu. Vì sao? Vì con không được bánh xe báu này từ nơi cha.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài kể chuyện xưa: Chuyển luân vương Kiên Niệm thấy bánh xe báu rời chỗ cũ, liền giao nước cho Thái tử, xuất gia học đạo. Bảy ngày sau bánh xe báu biến mất; vua cha bảo Thái tử chớ ưu sầu, vì bánh xe báu không phải được thừa hưởng từ cha.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vua Sát-lị Đảnh Sanh thưa vua cha rằng:</p>
+<p class="viet">“—Tâu Thiên vương, vậy con phải làm gì.</p>
+<p class="viet">“Cha là Tiên nhân tức vua Kiên Niệm bảo con rằng:</p>
+<p class="viet">“—Con phải học pháp tương thừa. Nếu học pháp tương thừa thì vào ngày rằm thuyết Biệt giải thoát, sau khi tắm rửa và đi lên chánh điện, bánh xe báu ấy chắc chắn sẽ từ phương Đông hiện đến, có ngàn căm và đầy đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người tạo, màu sắc như ánh lửa, chói lọi sáng ngời.</p>
+<p class="viet">“Vua Sát-lị Đảnh Sanh lại thưa cha rằng:</p>
+<p class="viet">“—Tâu Thiên vương, pháp tương thừa như thế nào mà Thiên vương muốn bảo con học, để lúc học rồi, vào ngày rằm, thuyết Biệt giải thoát, sau khi tắm rửa và lên chánh điện, bánh xe báu báu ấy sẽ từ phương Đông hiện đến; bánh xe có ngàn căm và đầy đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người tạo, màu sắc như ánh lửa, chói lọi sáng ngời?</p>
+<p class="viet">“Vua Kiên Niệm bảo con rằng:</p>
+<p class="viet">“—Con hãy quán pháp như pháp, thực hành pháp đúng như pháp. Hãy vì thái tử, hậu phi, thể nữ và các thần dân, Sa-môn, Bà-la-môn, cho đến loài côn trùng mà phụng trì trai giới vào những ngày mồng tám, mười bốn, mười lăm, tu hạnh bố thí. Bố thí cho những người nghèo khốn, Sa-môn, Bà-la-môn, kẻ bần cùng, người cô độc từ các phương xa lại xin; đem đồ ăn thức uống, áo chăn, xe cộ, tràng hoa, bột hoa, bột hương, nhà cửa, giường nệm, đệm lông, khăn quấn và cung cấp đèn dầu đầy đủ. Nếu trong nước con có các bậc Thượng tôn danh đức Sa-môn, Bà-la-môn, thì con phải tùy thời đi đến chỗ của các vị đó để hỏi pháp, thọ pháp như thế này: ‘Thưa Chư Tôn, thế nào là pháp thiện, thế nào là pháp bất thiện? Thế nào là tội, thế nào là phước? Thế nào là diệu, thế nào là phi diệu? Thế nào là hắc, thế nào là bạch? Pháp hắc bạch từ đâu sanh? Thế nào là mục đích của cuộc đời này? Thế nào là mục đích của đời sau? Làm thế nào để thọ thiện, không thọ ác?’ Sau khi nghe từ các vị ấy, con phải thực hành đúng như lời các vị đã dạy. Nếu trong nước của con có kẻ bần cùng thì hãy lấy của cải cung cấp đầy đủ. Này con, đó là pháp tương thừa, con nên khéo học. Con đã khéo học thì vào ngày rằm, thuyết Biệt giải thoát, sau khi tắm rửa và lên chánh điện, chắc chắn Bánh xe báu ấy sẽ từ phương Đông hiện đến, có ngàn căm và đầy đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người tạo, màu sắc như ánh lửa, chói lọi sáng ngời.</p>
+<p class="viet">“Vua Sát-lị Đảnh Sanh sau đó liền quán pháp đúng như pháp, thực hành pháp đúng như pháp, đã vì thái tử, hậu phi, thể nữ và các thần dân, Sa-môn, Bà-la-môn, cho đến loài côn trùng mà phụng trì trai giới vào các ngày mồng tám, mười bốn và mười lăm, tu hạnh bố thí. Bố thí cho những người nghèo khốn, Sa-môn, Bà-la-môn, kẻ bần cùng, người cô độc từ các phương xa lại xin; đã đem cho đồ ăn thức uống, y, mền, xe cộ, tràng hoa, bột hoa, bột hương, nhà cửa, giường nệm, đệm lông, khăn quấn và cung cấp dầu đèn đầy đủ. Nếu trong nước của vua có các bậc Thượng tôn danh đức Sa-môn, Bà-la-môn thì vua tùy thời đích thân đến chỗ các vị hỏi pháp, thọ pháp thế này:</p>
+<p class="viet">“—Thưa Chư Tôn, thế nào là pháp thiện, thế nào là pháp bất thiện? Thế nào là tội, thế nào là phước? Thế nào là diệu, thế nào là phi diệu? Thế nào là hắc, thế nào là bạch? Pháp hắc bạch từ đâu sanh? Thế nào là mục đích của đời này? Thế nào là mục đích của đời sau? Làm thế nào để thọ thiện mà không thọ ác?</p>
+<p class="viet">“Sau khi nghe họ nói, vua thực hành đúng như pháp những lời các vị đã dạy. Nếu trong nước của vua có kẻ bần cùng, vua liền lấy của cải tùy thời cung cấp đầy đủ. Sau đó, vua Sát-lị Đảnh Sanh vào ngày rằm thuyết Biệt giải thoát, sau khi tắm rửa bèn lên chánh điện. Khi ấy Bánh xe báu ấy từ phương Đông hiện đến, có ngàn căm và đầy đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người tạo, màu sắc như ánh lửa, chói lọi sáng ngời. vua đã được làm Chuyển luân vương, cũng thành tựu bảy báu, cũng được bốn đức như ý của con người.</p>
+<p class="viet">“Thành tựu bảy báu và được bốn đức như ý của con người như thế nào? Điều này đã nói ở trước.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua cha dạy con học pháp tương thừa: quán pháp như pháp, hành pháp như pháp, vì mọi người cho đến côn trùng mà giữ trai giới, hỏi Sa-môn, Bà-la-môn về thiện ác, và cấp của cho người nghèo. Vua làm theo và bánh xe báu trở lại.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vua Chuyển luân vương ấy, vào một thời gian sau, bánh xe báu bỗng nhiên rời khỏi chỗ cũ một ít, có người trông thấy, liền đến chỗ vua Chuyển luân vương tâu rằng:</p>
+<p class="viet">“—Tâu Thiên vương, nên biết cho rằng bánh xe báu đã rời khỏi chỗ cũ một ít.</p>
+<p class="viet">“Chuyển luân vương nghe xong liền bảo thái tử:</p>
+<p class="viet">“—Này Thái tử, bánh xe báu của ta đã rời khỏi chỗ cũ. Này Thái tử, ta từng nghe từ Phụ vương ta là vua Kiên Niệm nói như thế này: ‘Nếu bánh xe báu của vua Chuyển luân vương rời khỏi chỗ cũ thì vua ấy chắc chắn không còn sống lâu, mạng vua không còn tồn tại bao lâu nữa’. Này Thái tử, ta đã hưởng dục lạc của thế gian, nay ta cầu dục lạc thiên thượng. Này Thái tử, ta muốn cạo bỏ râu tóc, mặc áo ca-sa, chí tín từ bỏ gia đình, sống không gia đình, xuất gia học đạo. Này Thái tử, con hãy chỉnh trị giáo hóa đúng như pháp, chớ đừng phi pháp, không để cho trong nước có những người tạo ác nghiệp và phi phạm hạnh. Này Thái tử, về sau nếu con thấy bánh xe báu rời khỏi chỗ cũ, thì con cũng phải đem việc quốc chính của nước này giao phó lại cho con của con, khéo dạy bảo và ủy thác giang sơn lại cho nó, rồi con cũng cạo bỏ râu tóc, mặc áo ca-sa, chí tín từ bỏ gia đình, sống không gia đình, xuất gia học đạo.</p>
+<p class="viet">“Bấy giờ, vua Chuyển luân vương ấy giao phó đất nước cho thái tử, khéo dạy bảo xong, liền cạo bỏ râu tóc, mặc áo ca-sa, chí tín từ bỏ gia đình, sống không gia đình, xuất gia học đạo. Sau khi vua Chuyển luân vương ấy xuất gia học đạo được bảy ngày thì bánh xe báu báu ấy biến mất không thấy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đời các vua kế tiếp cũng vậy: khi bánh xe báu rời chỗ, vua giao nước cho thái tử và xuất gia.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lúc mất bánh xe báu, vua Sát-lị Đảnh Sanh không ưu sầu mà lại nhiễm dục, trước dục, tham dục, không nhàm tởm, bị dục trói buộc, bị lệ thuộc vào dục, không thấy tai họa của dục, không biết sự xuất ly khỏi dục, tự cai trị đất nước theo ý của mình nên đất nước suy vong, không phục hưng nổi. Như các vị Chuyển luân vương thuở xưa học pháp tương thừa, nên đất nước nhân dân càng hưng thịnh thêm mãi, không hề suy giảm; trái lại vua Sát-lị Đảnh Sanh tự cai trị đất nước theo ý mình. Vì tự cai trị đất nước theo ý mình nên đất nước suy vong, không phục hưng nổi.</p>
+<p class="viet">“Bấy giờ, Bà-la-môn Quốc sư đi quan sát tình cảnh đất nước, thấy đất nước nhân dân đã suy vong, không phục hưng nổi, liền nghĩ rằng: ‘Vua Sát-lị Đảnh Sanh tự cai trị đất nước theo ý của vua. Vì cai trị đất nước theo ý của vua nên đất nước nhân dân đã suy vong, không phục hưng nổi. Như các bậc Chuyển luân vương thuở xưa học pháp tương thừa nên đất nước nhân dân càng hưng thịnh thêm mãi, không hề suy giảm; trái lại vua Sát-lị Đảnh Sanh này tự cai trị đất nước theo ý của vua. Vì cai trị đất nước theo ý của vua nên nhân dân đất nước đã suy vong, không phục hưng nổi.’ Bà-la-môn Quốc sư liền đến vua Sát-lị Đảnh Sanh thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, nên biết rằng, Thiên vương đã tự cai trị đất nước theo ý của Thiên vương. Vì đã cai trị đất nước theo ý của Thiên vương nên đất nước nhân dân đã suy giảm, không phục hưng nổi. Như các vị Chuyển luân vương thuở xưa học pháp tương thừa nên đất nước nhân dân càng hưng thịnh mãi, không hề suy giảm. Nay Thiên vương thì trái lại, cai trị đất nước theo ý của Thiên vương nên đất nước nhân dân đã suy vong, không phục hưng nổi.</p>
+<p class="viet">“Nghe xong, vua Sát-lị Đảnh Sanh bảo rằng:</p>
+<p class="viet">“—Này Bà-la-môn, ta phải làm thế nào?</p>
+<p class="viet">Bà-la-môn Quốc sư trả lời:</p>
+<p class="viet">“—Tâu Thiên vương, trong nước có người thông minh trí tuệ, am tường toán số. Trong nước có đại thần và quyến thuộc học kinh, hiểu rõ kinh, tụng tập, thọ trì pháp tương thừa. Khi đã học pháp tương thừa thì vào ngày rằm thuyết Biệt giải thoát, Thiên vương tắm rửa, lên chánh điện, bánh xe báu ấy chắc chắn từ phương Đông hiện đến, có ngàn căm và đầy đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người tạo, màu sắc như ánh lửa, chói lọi sáng ngời.</p>
+<p class="viet">“Vua Sát-lị Đảnh Sanh lại hỏi:</p>
+<p class="viet">“—Này Bà-la-môn, pháp tương thừa như thế nào mà Bà-la-môn muốn ta học, để lúc học rồi, vào ngày rằm thuyết Biệt giải thoát, sau khi tắm rửa và lên chánh điện, bánh xe báu từ phương Đông hiện đến, có một ngàn căm, đầy đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người làm, màu sắc tự như ánh lửa, chói lọi sáng ngời?</p>
+<p class="viet">“ Bà-la-môn Quốc sư thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, Thiên vương hãy quán pháp đúng như pháp, thực hành pháp đúng như pháp. Hãy vì thái tử, hậu phi, thể nữ và các thần dân, Sa-môn, Bà-la-môn cho đến loài côn trùng mà phụng trì trai giới. Vào những ngày mồng tám, mười bốn và ngày rằm tu hạnh bố thí. Bố thí cho những người nghèo khốn, Sa-môn, Bà-la-môn, kẻ bần cùng, người cô độc từ các phương xa lại xin, đem cho đồ ăn thức uống, y, mền, xe cộ, tràng hoa, bột hoa, bột hương, nhà cửa, giường nằm, đệm lông, chăn quấn và cung cấp đèn dầu đầy đủ. Nếu ở trong nước có những bậïc thượng tôn danh đức Sa-môn, Bà-la-môn thì Thiên vương hãy tùy thời, đi đến chỗ của các ngài để hỏi pháp, thọ pháp như thế này: ‘Thưa Chư Tôn, thế nào là pháp thiện, thế nào là pháp bất thiện? Thế nào là tội, thế nào là phước? Thế nào là diệu, thế nào là phi diệu? Thế nào là hắc, thế nào là bạch? Pháp hắc bạch từ đâu sanh? Thế nào là mục đích của đời này? Thế nào là mục đích của đời sau làm thế nào để thọ thiện mà không thọ ác?’ Khi đã được nghe xong, Thiên vương nên thực hành đúng như lời các ngài đã dạy. Nếu trong nước của Thiên vương có kẻ bần cùng thì nên lấy của cải trong cung để cung cấp đầy đủ. Tâu Thiên vương, đó là pháp tương thừa, Thiên vương nên khéo học và ghi nhớ, rồi vào ngày rằm thuyết Biệt giải thoát, sau khi tắm rửa và lên chánh điện, Thiên vương, bánh xe báu báu ấy chắc chắn sẽ từ phương Đông hiện đến, có một ngàn căm và đủ các bộ phận, thanh tịnh tự nhiên, chẳng phải do người tạo, màu sắc như ánh lửa, chói lọi sáng ngời.</p>
+<p class="viet">“Sau đó, vua Sát-lị Đảnh Sanh liền quán pháp đúng như pháp, thực hành đúng như pháp, vì thể nữ, hậu phi và các thần dân, Sa-môn, Bà-la-môn cho đến loài côn trùng mà phụng trì trai giới vào ngày mồng tám, mười bốn và ngày rằm, tu hành bố thí, bố thí cho những người nghèo khốn, Sa-môn, Bà-la-môn, kẻ bần cùng, người cô độc từ các phương xa lại xin, đem cho đồ ăn, thức uống, y, mền, xe cộ, tràng hoa, bột hoa, bột hương, nhà cửa, giường nệm, đệm lông, khăn quấn và cung cấp đèn dầu đầy đủ. Nếu trong nước có các bậc Thượng tôn danh đức, Sa-môn, Bà-la-môn thì vua đã đích thân tùy thời đến chỗ các vị ấy để hỏi pháp, thọ pháp như thế này:</p>
+<p class="viet">“—Thưa chư tôn, thế nào là pháp thiện, thế nào là pháp bất thiện? Thế nào là tội, thế nào là phước? Thế nào là diệu, thế nào là phi diệu? Thế nào hắc, thế nào là bạch? Pháp hắc bạch từ đâu sanh? Thế nào là mục đích của đời này? Thế nào là mục đích của đời sau? Làm thế nào để thọ thiện mà không thọ ác?</p>
+<p class="viet">“Khi đã nghe xong, vua đã thực hành đúng như lời các ngài đã chỉ bảo. Nhưng trong nước có người bần cùng, vua không đem vật dụng cấp phát. Do đó kẻ nghèo khốn không có của cải, đã nghèo khổ lại càng nghèo khổ hơn. Vì nghèo khốn nên ăn trộm vật dụng của kẻ khác, vì ăn trộm nên bị chủ nhân rình bắt trói đem đến vua Sát-lị Đảnh Sanh, thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, người này ăn trộm vật dụng của con, xin Thiên vương trừng trị.</p>
+<p class="viet">“Vua Sát-lị Đảnh Sanh hỏi tội nhân:</p>
+<p class="viet">“—Quả thật ngươi có ăn trộm?</p>
+<p class="viet">Người ấy đáp:</p>
+<p class="viet">“—Tâu Thiên vương, quả thật con có ăn trộm. Vì sao? Tâu Thiên vương, vì nghèo khốn. Nếu không ăn trộm thì không có gì để sống.</p>
 <p class="viet">“Vua Sát-lị Đảnh Sanh liền đem của cải cấp phát cho và nói với người ăn trộm rằng:</p>
 <p class="viet">“—Ngươi hãy trở về và sau này chớ trái phạm.</p>
-<span class="kinh-cite">MA 70 - T26 0522b05–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
-</div></div>
+<p class="viet">“Bấy giờ, dân chúng trong nước nghe nói về vua Sát-lị Đảnh Sanh như thế này: ‘Nếu trong nước có ai trộm cắp thì Vua liền đem của cải cấp phát cho,’ Do đó, có người nghĩ rằng: ‘Chúng ta cũng nên ăn cắp của cải kẻ khác’. Từ đó, dân chúng trong nước ai cũng tranh nhau trộm cắp của cải kẻ khác. Vì thế, người nghèo khốn không có của cải, không được cấp phát, càng trở nên nghèo khốn hơn, nên nạn trộm cắp càng lan tràn. Vì trộm cắp lan tràn nên tuổi thọ con người giảm xuống, hình sắc trở nên thô xấu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, chém đầu kẻ trộm; kẻ trộm lại rèn dao giết chủ nhà. Đến lượt nói dối, nói hai lưỡi... Ác càng tăng, thọ mạng càng giảm, cho đến khi người chỉ thọ mười tuổi.
+Có vua Sát-lị Đảnh Sanh mất bánh xe báu mà không ưu sầu, chỉ đắm dục, tự trị nước theo ý mình nên nước suy. Nghe Quốc sư khuyên, vua học pháp tương thừa nhưng không cấp của cho người nghèo, nên trộm cắp phát sinh; vua lại cấp của cho kẻ trộm, khiến trộm cắp càng tăng.
 
-## Bảy ngày đao binh
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Người biết hổ thẹn - MA 70</div><div class="kinh-body">
-<p class="han">慙耻羞愧，厭惡不愛，彼人七日刀兵劫時，便入山野，在隱處藏，過七日已，則從山野於隱處出，更互相見，生慈愍心，極相愛念。猶如慈母，唯有一子，與久離別，從遠來還，安隱歸家，相見喜歡，生慈愍心，極相愛念。如是彼人過七日後，則從山野於隱處出，更互相見，生慈愍心，極相愛念，共相見已，便作是語：『諸賢！我今相見，今得安隱，我等坐生不善法故，今值見此，親族死盡，我等寧可共行善法。云何當共行善法耶？我等皆是殺生之人，今寧可共離殺、斷殺，我等應共行是善法。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tàm sỉ tu quý, yếm ố (ác, ô) bất ái, bỉ nhân thất nhật đao binh kiếp thời, tiện nhập sơn dã, tại ổn xứ (xử) tàng (tạng), quá thất nhật dĩ, tắc tùng (thung, tung, tòng, túng, tụng) sơn dã ư ổn xứ xuất, cánh (canh) hỗ tương (tướng) kiến (hiện), sinh từ mẫn tâm, cực tương ái niệm. Do như từ mẫu, duy hữu nhất tử, dữ cửu ly biệt, tùng viễn lai hoàn, an ổn quy gia, tương kiến hỷ hoan, sinh từ mẫn tâm, cực tương ái niệm. Như thị bỉ nhân quá thất nhật hậu, tắc tùng sơn dã ư ổn xứ xuất, cánh hỗ tương kiến, sinh từ mẫn tâm, cực tương ái niệm, cộng tương kiến dĩ, tiện tác thị ngữ: ‘Chư hiền! Ngã kim tương kiến, kim đắc an ổn, ngã đẳng tọa sinh bất thiện pháp cố, kim trị kiến thử, thân tộc tử tận, ngã đẳng ninh khả cộng hành (hạnh, hàng, hạng) thiện pháp. Vân hà đương (đáng) cộng hành thiện pháp da? Ngã đẳng giai thị sát sinh chi nhân, kim ninh khả cộng ly sát, đoạn sát, ngã đẳng ưng (ứng) cộng hành thị thiện pháp. ’</p>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, sau khi tuổi thọ của con người giảm xuống, hình sắc trở nên thô xấu thì người cha thọ tám vạn tuổi, con thọ bốn vạn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ bốn vạn tuổi, có người trộm cắp vật dụng của kẻ khác, chủ nhân rình bắt trói đem đến vua Sát-lị Đảnh Sanh, thưa rằng:</p>
+<p class="viet">“—Tâu thiên vương, người này trộm cắp vật dụng của con, xin Thiên vương trừng trị.</p>
+<p class="viet">“Vua Sát-lị Đảnh Sanh hỏi người lấy trộm:</p>
+<p class="viet">“—Quả thiệt ngươi có ăn trộm phải không?</p>
+<p class="viet">Người ấy đáp:</p>
+<p class="viet">“—Tâu Thiên vương, quả con có ăn trộm. Vì sao? —Vì nghèo khốn. Nếu không ăn trộm, con không có gì để sống.</p>
+<p class="viet">“Nghe xong, vua Sát-lị Đảnh Sanh nghĩ rằng: ‘Nếu trong nước ta có nạn trộm cắp mà ta lại đem của cải cấp phát đầy đủ, như vậy chỉ làm cho kho tàng của quốc gia khô kiệt, dung túng cho nạn trộm cắp lan tràn. Ta nên rèn dao thật bén, nếu trong nước ta có ai trộm cắp thì bắt trói ngay dưới gốc cây nêu cao và chém đầu nó’.</p>
+<p class="viet">“Sau đó, vua Sát-lị Đảnh Sanh hạ lệnh rèn dao thật bén. Nếu trong nước có ai trộm cắp vật dụng của kẻ khác thì cho bắt trói dưới cây nêu cao mà chém đầu.</p>
+<p class="viet">“Người trong nước bấy giờ nghe vua Sát-lị Đảnh Sanh ra lệnh rèn dao thật bén, nếu trong nước có ai ăn trộm vật dụng của kẻ khác thì cho bắt trói dưới cây nêu cao và chém đầu, dân chúng bèn nghĩ rằng: ‘Ta cũng nên bắt chước rèn dao thật bén, mang đi ăn trộm vật dụng. Nếu lấy vật dụng của ai thì bắt chủ nhân của vật ấy mà chém đầu’.</p>
+<p class="viet">“Từ đó về sau, những người ăn trộm thi nhau rèn dao bén mang đi ăn trộm vật dụng, bắt các chủ nhân mà chém đầu. Do đó, kẻ nghèo khốn không của cải, không được cấp phát, càng nghèo khốn hơn. Vì càng nghèo khốn hơn nên nạn trộm cắp càng lan tràn. Vì nạn trộm cắp càng lan tràn nên sự chém giết càng tăng lên. Do đó tuổi thọ của loài người giảm xuống, hình sắc trở nên thô xấu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tuổi thọ con người giảm dần. Vua đổi sang chém đầu kẻ trộm; kẻ trộm cũng rèn dao giết chủ nhân, nên sát hại tăng lên.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, sau khi tuổi thọ giảm xuống, hình sắc trở nên thô xấu thì người cha chỉ còn bốn vạn tuổi và con thọ hai vạn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ hai vạn tuổi, có người ăn trộm vật dụng của kẻ khác, chủ nhân bắt trói dẫn tới vua Sát-lị Đảnh Sanh, thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, người này ăn trộm vật dụng của con, xin Thiên vương trừng trị.</p>
+<p class="viet">“Vua Sát-lị Đảnh Sanh hỏi tội nhân:</p>
+<p class="viet">“—Quả thật ngươi có ăn trộm phải không?</p>
+<p class="viet">“Bấy giờ, người ăn trộm nghĩ rằng: ‘Vua Sát-lị Đảnh Sanh nếu biết sự thật này thì sẽ trói và đánh mình, hoặc vứt ném, hoặc tẩn xuất, hoặc phạt tiền của, hoặc trừng trị đau đớn đủ cách, hoặc treo lên cây rồi bêu đầu mình. Có lẽ mình dùng lời nói dối, lừa gạt vua Sát-lị Đảnh Sanh chăng?’</p>
+<p class="viet">“Nghĩ xong, thưa rằng:</p>
+<p class="viet">“—Tâu Thiên vương, tôi không lấy trộm.</p>
+<p class="viet">“Do đó kẻ nghèo khốn không có của cải, không được cấp phát, càng nghèo khốn hơn. Vì càng nghèo khốn hơn nên nạn trộm cắp càng lan tràn mãi. Vì sự trộm cắp càng lan tràn nên sự chém giết gia tăng. Vì sự chém giết gia tăng nên sự nói dối, nói hai lưỡi nhiều hơn. Vì sự nói dối, nói hai lưỡi nhiều hơn nên tuổi thọ của loài người càng giảm xuống, hình sắc trở nên thô xấu.</p>
+<p class="viet">“Này Tỳ-kheo, lúc tuổi thọ giảm xuống, hình sắc trở nên thô xấu thì người cha chỉ thọ hai vạn tuổi, người con chỉ thọ một vạn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ một vạn tuổi thì trong nhân dân có người có đức, có người vô đức. Nếu ai vô đức thì ghen ghét người có đức và phạm tà hạnh với vợ của người. Do đó kẻ nghèo khốn không có của cải, không được cấp phát, càng nghèo khốn hơn. Vì càng nghèo khốn nên nạn trộm cắp càng lan tràn. Vì trộm cắp lan tràn nên chém giết gia tăng. Vì chém giết gia tăng nên nói dối, nói hai lưỡi gia tăng. Vì nói dối, nói hai lưỡi gia tăng nên tật đố, tà dâm gia tăng. Vì tật đố, tà dâm gia tăng nên tuổi thọ của loài người giảm xuống, hình sắc trở nên thô xấu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Kẻ trộm bắt đầu nói dối, rồi người vô đức ghen ghét và tà hạnh. Mỗi khi một ác pháp hưng thịnh thì tuổi thọ và hình sắc con người lại giảm.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, lúc tuổi thọ giảm xuống, hình sắc trở nên thô xấu thì người cha chỉ thọ một vạn tuổi, người con chỉ thọ năm ngàn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ hai ngàn năm trăm tuổi thì ba pháp khác lại hưng thịnh; đó là, lưỡng thiệt, ác khẩu và phù phiếm. Vì ba pháp này hưng thịnh nên tuổi thọ của loài người giảm xuống, hình sắc trở nên thô xấu.</p>
+<p class="viet">“Này Tỳ-kheo, lúc tuổi thọ loài người giảm xuống, hình sắc trở nên thô xấu thì người cha chỉ thọ hai ngàn năm trăm tuổi, người con chỉ thọ một ngàn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ một ngàn tuổi thì một pháp hưng thịnh, đó là tà kiến. Vì pháp này hưng thịnh nên tuổi thọ loài người giảm xuống, hình sắc trở nên thô xấu.</p>
+<p class="viet">“Này Tỳ-kheo, lúc tuổi thọ loài người giảm xuống, hình sắc trở nên thô xấu, thì người cha chỉ thọ một ngàn tuổi, người con chỉ thọ năm trăm tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, khi loài người thọ năm trăm tuổi thì con người lúc ấy hoàn toàn không hiếu thảo với cha mẹ, không kính trọng Sa-môn, Bà-la-môn, không làm việc thuận lợi, không tạo phước nghiệp, không thấy tội đời sau. Lúc loài người không hiếu thảo với cha mẹ, không kính trọng Sa-môn, Bà-la-môn, không làm việc thuận lợi, không tạo phước nghiệp, không thấy tội đời sau, cho nên này Tỳ-kheo, lúc đó người cha chỉ thọ năm trăm tuổi, người con chỉ thọ hai trăm năm mươi tuổi, hoặc hai trăm tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, hiện giờ nếu có ai được trường thọ thì được một trăm tuổi và có thể là không chừng.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lần lượt lưỡng thiệt, ác khẩu, phù phiếm, rồi tà kiến hưng thịnh; đến khi người thọ năm trăm tuổi thì không hiếu kính cha mẹ, Sa-môn. Hiện nay người sống lâu được khoảng một trăm tuổi.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Phật lại bảo:</p>
+<p class="viet">“—Một thời gian lâu xa về đời vị lai, sẽ có lúc con người chỉ thọ mười tuổi; khi ấy con gái sanh ra mới năm tháng đã lấy chồng.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi, có một giống lúa tên là bại tử, là thức ăn ngon nhất. Cũng như lúa gạo là thức ăn ngon nhất của loài người hôm nay. Này Tỳ-kheo, cũng giống như thế, lúc con người thọ mười tuổi thì có loại lúa tên là bại tử, là món ăn ngon nhất.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi, những thứ mỹ vị mà ngày nay hiện có như tô-du, muối, mật, mía, đường thì thời ấy những thứ này sẽ biến mất tất.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi, nếu ai tạo mười ác nghiệp đạo thì kẻ ấy sẽ được người khác kính trọng. Cũng như hiện giờ, nếu ai tạo mười thiện nghiệp đạo thì kẻ ấy được người khác kính trọng. Này Tỳ-kheo, lúc con người thọ mười tuổi, cũng như vậy, nếu ai tạo mười ác nghiệp đạo thì kẻ ấy được người khác kính trọng.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi thì hoàn toàn không có một danh từ “thiện”, huống nữa là có tạo mười thiện nghiệp đạo.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi, có người tên là Đàn Phạt, đi đến khắp mọi nhà mà đàn phạt.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi, thì mẹ đối với con có tâm giết hại rất mãnh liệt, con đối với mẹ cũng có tâm giết hại rất mãnh liệt. Cha con, anh em, chị em thân thuộc đối với nhau đều có tâm giết hại lẫn nhau. Cũng như người thợ săn trông thấy con nai thì có tâm giết hại rất mãnh liệt. Này Tỳ-kheo, lúc con người thọ mười tuổi cũng lại như thế, mẹ đối với con có tâm giết hại rất mãnh liệt. Cha con, anh em, chị em quyến thuộc đối với nhau đều có tâm giết hại lẫn nhau.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ mười tuổi, có nạn đao binh bảy ngày. Nếu ai có nắm cỏ thì cỏ biến thành dao. Nếu nắm cây củi thì cây củi cũng biến thành dao. Ai cũng dùng dao ấy để giết hại lẫn nhau. Qua bảy ngày, nạn đao binh chấm dứt.</p>
 <p class="viet">“Bấy giờ cũng có người biết thẹn thùng, xấu hổ, nhờm tởm, chán ghét, không ưa những sự hung ác kia. Lúc có nạn đao binh bảy ngày, họ đi vào núi non hoặc đồng nội, ẩn náu ở nơi yên ổn. Sau bảy ngày ấy, thì từ núi non đồng nội, nơi yên ổn đi ra, trông thấy nhau sanh lòng thương mến, quyến luyến nhau vô cùng. Cũng như mẹ hiền chỉ có một đứa con đã xa cách lâu ngày, nay từ phương xa trở lại gia đình yên ổn, mẹ con thấy nhau hoan hỷ, sanh lòng thương mến nhau vô cùng. Những người kia, sau bảy ngày từ núi non đồng nội, nơi yên ổn đi ra, trông thấy nhau sanh lòng thương mến, quyến luyến nhau vô cùng, cũng giống như thế. Trông thấy nhau rồi, liền nói rằng: ‘Chư Hiền, ta nay thấy nhau còn được yên ổn. Chúng ta vì tạo pháp bất thiện nên gặp gỡ nơi đây, thân thuộc chết sạch. Chúng ta hãy cùng nhau thực hành thiện pháp. Làm thế nào để chúng ta cùng thực hành thiện pháp? Chúng ta đều là kẻ sát nhân, nay nên xa lìa sát sanh, đoạn trừ sát sanh, chúng ta nên thực hành thiện pháp ấy’.</p>
-<span class="kinh-cite">MA 70 - T26 0523b05–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Cảnh giới của cha
+Về vị lai, người chỉ thọ mười tuổi: mỹ vị biến mất, kẻ làm mười ác được kính trọng, không còn danh từ thiện, cha mẹ con cái có tâm giết hại nhau, có nạn đao binh bảy ngày. Những người biết hổ thẹn trốn vào núi rừng ẩn náu.
 
-<div class="kinh"><div class="kinh-head">Thọ, sắc, lạc, lực của tỳ-kheo - MA 70</div><div class="kinh-body">
-<p class="han">云何比丘行自境界，從父所得？此比丘觀內身如身，觀內覺、心、法如法，是謂比丘行自境界，從父所得。云何比丘壽？此比丘修欲定如意足，依遠離，依無欲，依滅盡，趣向出要；修精進定，修心定，修思惟定如意足，依遠離，依無欲，依滅盡，趣向出要，是謂比丘壽。云何比丘色？此比丘修習禁戒，守護從解脫，又復善攝威儀禮節，見纖介罪，常懷畏怖，受持學戒，是謂比丘色。云何比丘樂？此比丘離欲、離惡不善之法，乃至得第四禪成就遊，是謂比丘樂。云何比丘力？此比丘諸漏已盡，得無漏，心解脫、慧解脫，於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真，是謂比丘力。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo hành (hạnh, hàng, hạng) tự cảnh giới, tùng (thung, tung, tòng, túng, tụng) phụ sở đắc? Thử Tỳ-kheo quán (quan) nội thân như thân, quán nội giác, tâm, pháp như pháp, thị vị Tỳ-kheo hành tự cảnh giới, tùng phụ sở đắc. Vân hà Tỳ-kheo thọ? Thử Tỳ-kheo tu dục định như ý túc, y viễn ly, y vô dục, y diệt tận, thú hướng xuất yếu (yêu); tu tinh tiến định, tu tâm định, tu tư (tai, tứ) duy định như ý túc, y viễn ly, y vô dục, y diệt tận, thú hướng xuất yếu, thị vị Tỳ-kheo thọ. Vân hà Tỳ-kheo sắc? Thử Tỳ-kheo tu tập cấm giới, thủ hộ tùng giải (giới, giái) thoát, hựu phục (phúc) thiện nhiếp uy nghi lễ tiết, kiến (hiện) tiêm giới tội, thường hoài úy bố, thọ trì học giới, thị vị Tỳ-kheo sắc. Vân hà Tỳ-kheo lạc (nhạc, nhạo)? Thử Tỳ-kheo ly dục, ly ác (ố, ô) bất thiện chi pháp, nãi chí đắc đệ tứ thiền thành tựu du, thị vị Tỳ-kheo lạc. Vân hà Tỳ-kheo lực? Thử Tỳ-kheo chư lậu dĩ tận, đắc vô lậu, tâm giải thoát, tuệ giải thoát, ư hiện pháp trung (trúng) tự tri tự giác, tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân, thị vị Tỳ-kheo lực.</p>
-<p class="han">「比丘！我不更見有力不可降伏如魔王力，彼漏盡比丘則以無上聖慧之力而能降伏。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Ngã bất cánh (canh) kiến (hiện) hữu lực bất khả hàng (giáng) phục như Ma vương (vượng) lực, bỉ lậu tận Tỳ-kheo tắc dĩ vô thượng thánh tuệ chi lực nhi năng hàng phục. ”</p>
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Những người kia cùng nhau thực hành thiện pháp, tuổi thọ liền tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ đã tăng lên, hình sắc trở nên đẹp đẽ thì người thọ mười tuổi sanh ra con thọ hai mươi tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ hai mươi tuổi lại nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta nên cùng nhau làm điều thiện nhiều hơn. Làm thế nào để chúng ta cùng làm điều thiện nhiều hơn? Chúng ta hãy xa lìa sát sanh, đoạn trừ sát sanh nhưng vẫn còn lấy của không cho. Chúng ta nên xa lìa việc lấy của không cho, đoạn trừ việc lấy của không cho. Chúng ta nên cùng nhau làm điều thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm điều thiện như thế. Khi đã làm điều thiện ấy, tuổi thọ lại tăng lên, hình sắc trở nên đẹp đẽ thì người thọ hai mươi tuổi sanh con thọ bốn mươi tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ bốn mươi tuổi cũng nghĩ như thế này: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta nên làm việc thiện nhiều hơn nữa. Làm thế nào để chúng ta làm việc thiện nhiều hơn nữa? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh, xa lìa việc lấy của không cho, nhưng vẫn còn tà dâm. Chúng ta nên xa lìa tà dâm, đoạn trừ tà dâm. Chúng ta nên làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm điều thiện như thế. Khi đã làm điều thiện ấy, tuổi thọ lại tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ loài người đã tăng lên, hình sắc trở nên đẹp đẽ thì người thọ bốn mươi tuổi sanh con thọ tám mươi tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ tám mươi tuổi cũng nghĩ thế này: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta cùng nhau làm điều thiện nhiều hơn nữa. Làm thế nào để chúng ta cùng nhau làm điều thiện nhiều hơn? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh, xa lìa việc lấy của không cho, đoạn trừ việc lấy của không cho, xa lìa tà dâm, đoạn trừ tà dâm, nhưng vẫn còn nói dối. Chúng ta nên xa lìa nói dối, đoạn trừ nói dối. Chúng ta nên làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện ấy. Khi đã làm việc thiện ấy thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, khi loài người tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ thì người thọ tám mươi tuổi sanh con thọ một trăm sáu mươi tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ một trăm sáu mươi tuổi cũng nghĩ như thế này: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ, chúng ta nên cùng nhau học điều thiện nhiều hơn nữa. Làm thế nào để chúng ta cùng làm việc thiện nhiều hơn nữa? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; đã xa lìa trộm cắp, đoạn trừ trộm cắp; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa nói dối, đoạn trừ nói dối, nhưng chúng ta vẫn còn nói hai lưỡi. Chúng ta nên xa lìa nói hai lưỡi đoạn trừ nói hai lưỡi. Chúng ta nên cùng nhau làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi làm việc thiện ấy, tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người tăng lên, hình sắc trở nên đẹp đẽ thì người thọ một trăm sáu mươi tuổi sanh con thọ ba trăm hai mươi tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ ba trăm hai mươi tuổi cũng nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ, chúng ta nên cùng nhau học điều thiện nhiều hơn nữa. Làm thế nào để chúng ta cùng làm việc thiện nhiều hơn nữa? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; đã xa lìa trộm cắp, đoạn trừ trộm cắp; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa nói dối, đoạn trừ nói dối; xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi, nhưng vẫn còn nói thô ác. Chúng ta nên xa lìa lời nói thô ác, đoạn trừ lời nói thô ác. Chúng ta nên làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi làm việc thiện ấy, tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người tăng lên, hình sắc trở nên đẹp đẽ thì người thọ ba trăm hai mươi tuổi sanh con thọ sáu trăm bốn mươi tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ sáu trăm bốn mươi tuổi cũng nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ, chúng ta nên cùng nhau học điều thiện nhiều hơn nữa. Làm thế nào để chúng ta cùng làm việc thiện nhiều hơn? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; đã xa lìa trộm cắp, đoạn trừ trộm cắp; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa nói dối, đoạn trừ nói dối, xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi; xa lìa nói thô ác, đoạn trừ nói thô ác, nhưng chúng ta vẫn còn nói phù phiếm. Chúng ta nên xa lìa nói phù phiếm, đoạn trừ nói phù phiếm. Chúng ta nên cùng nhau làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi đã làm việc thiện ấy, tuổi thọ liền tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người tăng lên, hình sắc trở nên đẹp đẽ thì người thọ sáu trăm bốn mươi tuổi sanh con thọ hai ngàn năm trăm tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ hai ngàn năm trăm tuổi cũng nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta nên cùng nhau làm việc thiện nhiều hơn nữa. Làm thế nào để chúng ta làm việc thiện nhiều hơn? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; đã xa lìa trộm cắp, đoạn trừ trộm cắp; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa nói dối, đoạn trừ nói dối, xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi; xa lìa nói thô ác, đoạn trừ nói thô ác, xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm, nhưng còn tham lam tật đố. Chúng ta nên xa lìa tham lam tật đố, đoạn trừ tham lam tật đố. Chúng ta nên cùng nhau làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi đã làm việc thiện ấy, tuổi thọ liền tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người tăng lên, hình sắc trở nên đẹp đẽ thì người thọ hai ngàn năm trăm tuổi sanh con thọ năm ngàn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ năm ngàn tuổi cũng nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta nên cùng nhau làm việc thiện nhiều hơn nữa. Làm thế nào để chúng ta làm việc thiện nhiều hơn? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; xa lìa việc lấy của không cho, đoạn trừ việc lấy của không cho; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa lời nói dối, đoạn trừ lời nói dối, xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi; xa lìa nói thô ác, đoạn trừ nói thô ác, xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm, xa lìa tham lam tật đố, đoạn trừ tham lam tật đố, nhưng vẫn còn sân hận. Chúng ta nên xa lìa sân nhuế, đoạn trừ sân nhuế. Chúng ta nên cùng nhau làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi đã làm việc thiện ấy, tuổi thọ liền tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người tăng lên, hình sắc trở nên đẹp đẽ thì người thọ năm ngàn tuổi sanh con thọ một vạn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ một vạn tuổi cũng nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta nên cùng nhau làm việc thiện nhiều hơn nữa. Làm thế nào để chúng ta làm việc thiện nhiều hơn? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; xa lìa việc lấy của không cho, đoạn trừ việc lấy của không cho; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa nói dối, đoạn trừ nói dối, xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi; xa lìa lời nói thô ác, đoạn trừ lời nói thô ác, xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm, xa lìa tham lam tật đố, đoạn trừ tham lam tật đố, xa lìa sân nhuế, đoạn trừ sân nhuế, nhưng vẫn còn tà kiến. Chúng ta nên xa lìa tà kiến, đoạn trừ tà kiến. Chúng ta nên cùng nhau tu học việc thiện này’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi đã làm việc thiện ấy, tuổi thọ liền tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người đã tăng lên, hình sắc trở nên đẹp đẽ thì người thọ một vạn tuổi sanh con thọ hai vạn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, người thọ hai vạn tuổi cũng nghĩ rằng: ‘Nếu cầu học điều thiện thì tuổi thọ tăng lên, hình sắc trở nên đẹp đẽ. Chúng ta nên cùng nhau làm việc thiện nhiều hơn nữa. Làm thế nào để chúng ta làm việc thiện nhiều hơn? Chúng ta đã xa lìa sát sanh, đoạn trừ sát sanh; xa lìa việc lấy của không cho, đoạn trừ việc lấy của không cho; xa lìa tà dâm, đoạn trừ tà dâm; xa lìa nói dối, đoạn trừ nói dối, xa lìa nói hai lưỡi, đoạn trừ nói hai lưỡi; xa lìa lời nói thô ác, đoạn trừ lời nói thô ác, xa lìa lời nói phù phiếm, đoạn trừ lời nói phù phiếm, xa lìa tham lam tật đố, đoạn trừ tham lam tật đố, xa lìa sân nhuế, đoạn trừ sân nhuế, xa lìa tà kiến, đoạn trừ tà kiến, nhưng vẫn còn có phi pháp dục, ác tham hạnh và tà pháp. Chúng ta nên xa lìa ba pháp ác bất thiện này, đoạn trừ ba pháp ác bất thiện này. Chúng ta nên cùng nhau làm việc thiện ấy’.</p>
+<p class="viet">“Những người kia cùng nhau làm việc thiện như thế. Khi đã làm việc thiện ấy, tuổi thọ liền tăng lên, hình sắc trở nên đẹp đẽ. Này Tỳ-kheo, lúc tuổi thọ của loài người đã tăng lên, hình sắc trở nên đẹp đẽ thì người thọ hai vạn tuổi sanh con thọ bốn vạn tuổi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Những người ấy cùng làm điều thiện, tuổi thọ và hình sắc tăng lên. Thế hệ sau thấy lợi ích của thiện pháp lại làm thiện nhiều hơn, tuổi thọ lần lượt tăng gấp đôi.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ bốn vạn tuổi thì biết hiếu thuận với cha mẹ, tôn trọng cung kính Sa-môn, Bà-la-môn, làm việc thuận lợi, tu tập phước nghiệp, thấy tội lỗi đời sau. Loài người nhân vì hiếu thuận với cha mẹ, cung kính tôn trọng Sa-môn, Bà-la-môn, làm việc thuận lợi, tu tập phước nghiệp, thấy tội đời sau, cho nên này Tỳ-kheo, người thọ bốn vạn tuổi sanh con thọ tám vạn tuổi.</p>
+<p class="viet">“Này Tỳ-kheo, lúc người thọ tám vạn tuổi, châu Diêm-phù này giàu có cùng tột, nhân dân đông đúc, thôn ấp gần nhau bằng khoảng cách con gà bay.</p>
+<p class="viet">“Này Tỳ-kheo, lúc con người thọ tám vạn tuổi, con gái đến năm trăm tuổi mới có thể lấy chồng. Này Tỳ-kheo, lúc con người thọ tám vạn tuổi thì chỉ có những chứng bệnh như đại tiểu tiện, nóng, lạnh, muốn ăn uống và già. Ngoài ra, không còn tai họa nào nữa.</p>
+<p class="viet">“Này Tỳ-kheo, lúc loài người thọ tám vạn tuổi, có một vị vua tên là Loa làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do tự tại, là vị Pháp vương như pháp, thành tựu bảy báu. Bảy báu đó là luân báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu; đó là bảy báu. vua có đủ ngàn người con thông minh trí tuệ, dung mạo khôi ngô, dũng mãnh không sợ, hàng phục được địch quân. vua thống lĩnh quả đất này cho đến bể cả, không dùng dao gậy, chỉ dùng pháp giáo hóa, khiến nhân dân an lạc.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi người thọ tám vạn tuổi, cõi Diêm-phù giàu có, đông đúc, con gái năm trăm tuổi mới lấy chồng, chỉ có ít bệnh, và có Chuyển luân vương Loa xuất hiện.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, các vua Sát-lị Đảnh Sanh làm nhân chủ chỉnh trị thiên hạ, đi lại trong cảnh giới của chính mình mà phụ vương đã truyền lại nên tuổi thọ không giảm xuống, hình sắc không thô xấu, chưa từng mất hoan lạc, sức lực cũng không suy.</p>
+<p class="viet">“Này Tỳ-kheo, các ngươi cũng phải như vậy, cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo, đi lại trong cảnh giới của chính mình mà phụ vương đã truyền lại, nên tuổi thọ không giảm xuống, hình sắc không thô xấu, chưa từng mất an lạc, thế lực cũng không suy.</p>
 <p class="viet">“Thế nào gọi là Tỳ-kheo đi lại trong cảnh giới của chính mình mà phụ vương đã truyền lại? Đó là Tỳ-kheo quán thân trên nội thân, thọ trên thọ, tâm trên tâm, pháp trên pháp. Như thế gọi là Tỳ-kheo đi lại trong cảnh giới của chính mình mà phụ vương đã truyền lại.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Các vua đi trong cảnh giới cha truyền lại thì tuổi thọ, sắc, lạc, lực không giảm. Tỳ-kheo cũng vậy, phải đi trong cảnh giới của mình là bốn niệm xứ.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Thế nào gọi là tuổi thọ của Tỳ-kheo? Tỳ-kheo ấy tu dục định như ý túc, y viễn ly, y vô dục, y diệt tận, hướng dẫn đến xuất yếu; tu tinh tấn định, tu tâm định, tu tư duy định, như ý túc, y viễn ly, y vô dục, y diệt tận, hướng đến xuất yếu. Đó là tuổi thọ của Tỳ-kheo.</p>
 <p class="viet">“Thế nào là sắc của Tỳ-kheo? Đó là Tỳ-kheo tu tập cấm giới, thủ hộ Biệt giải thoát giới, lại khéo thu nhiếp các oai nghi lễ tiết, thấy tội nhỏ cũng thường canh cánh lo sợ, thọ trì học giới. Đó là sắc của Tỳ-kheo.</p>
 <p class="viet">“Thế nào là lạc của Tỳ-kheo? Đó là Tỳ-kheo ly dục, ly pháp ác bất thiện, cho đến chứng đắc cảnh thiền thứ tư, thành tựu và an trú. Đó là lạc của Tỳ-kheo.</p>
 <p class="viet">“Thế nào là lực của Tỳ-kheo? Đó là Tỳ-kheo diệt sạch các lậu, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, trong đời hiện tại tự tri tự giác, tự thân tác chứng, thành tựu và an trú, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Đó là lực của Tỳ-kheo.</p>
 <p class="viet">“Này Tỳ-kheo, Ta không thấy có lực nào không gì có thể hàng phục được như lực của Ma vương. Cho nên Tỳ-kheo lậu tận phải dùng lực của vô thượng trí tuệ mới hàng phục được.”</p>
-<span class="kinh-cite">MA 70 - T26 0524c14–0525a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
-</div></div>
-## Kết kinh
-
-Đoạn kết của kinh:
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 70 ¶108</div><div class="kinh-body">
 <p class="viet">Phật thuyết như thế. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 70 - T26 0520b18–0525a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Tuổi thọ của Tỳ-kheo là tu bốn như ý túc; sắc là giữ giới Biệt giải thoát; lạc là chứng bốn thiền; lực là diệt sạch các lậu. Không có lực nào khó hàng phục như lực của Ma vương, chỉ Tỳ-kheo lậu tận với trí tuệ vô thượng mới hàng phục được. Các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

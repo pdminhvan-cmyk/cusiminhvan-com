@@ -40,56 +40,141 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 39 - T26 0481b15–0482c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>)</span>
 </div></div>
 
-## Tàu chìm và lời khuyên
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Tàu hàng chìm - MA 39</div><div class="kinh-body">
-<p class="han">復於海中有一舶船，載滿貨還，價直百千，一時沒失。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) ư hải trung (trúng) hữu nhất bạc (bạch) thuyền, tải mãn hóa hoàn, giá trực bách thiên, nhất thời một thất.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời sau khi Phật nhập Niết-bàn không bao lâu, có một số đông Tỳ-kheo Thượng tôn Trưởng lão trú tại Tì-xá-li, ở bên dòng sông Di hầu, tại ngôi lầu cao.</p>
+<p class="viet">Bấy giờ Trưởng giả Úc-già tổ chức đại bố thí như sau: Đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom Tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Ông tổ chức đại bố thí như vậy.</p>
 <p class="viet">Trên biển lại còn có một chiếc tàu buồm lớn chở đầy hàng hóa trở về, giá trị đến trăm ngàn, vừa bị chìm mất.</p>
-<span class="kinh-cite">MA 39 - T26 0481b20–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Các Trưởng lão bàn nhau ai nên đến nói: "Trưởng giả nên thôi, chớ bố thí nữa". Tôn giả A-nan e Úc-già nghiêm nghị, nói tự ý sẽ làm ông phật lòng, nên hỏi mình nói thay ai. Các Trưởng lão bảo cứ xưng là lời chúng Tỳ-kheo.
+Không lâu sau khi Phật nhập Niết-bàn, các Tỳ-kheo Thượng tôn Trưởng lão trú bên sông Di hầu, Tì-xá-li. Trưởng giả Úc-già tổ chức đại bố thí cho khách phương xa, người bệnh, người nuôi bệnh và chúng Tỳ-kheo, trong khi một tàu buồm chở hàng trăm ngàn của ông vừa chìm trên biển.
 
-<div class="kinh"><div class="kinh-head">Úc-già đáp - MA 39</div><div class="kinh-body">
-<p class="han">若尊者阿難宣比丘眾語者，無所復論，若自語者，或能致大不喜。尊者阿難！若我如是捨與，如是惠施，一切財物皆悉竭盡，但使我願滿，如轉輪王願。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tôn giả A-nan tuyên Tỳ-kheo chúng ngữ giả, vô sở phục (phúc) luận, nhược tự ngữ giả, hoặc năng trí đại bất hỷ. Tôn giả A-nan! Nhược ngã như thị xả dữ, như thị huệ thí (thi, dị, thỉ), nhất thiết tài vật giai tất kiệt tận, đãn sử ngã nguyện mãn, như chuyển luân vương (vượng) nguyện. ”</p>
-<p class="viet">Nếu Tôn giả A-nan truyền lại lời của chúng Tỳ-kheo, thì không có gì phải luận. Còn nếu tự mình nói như vậy thì có thể làm cho con rất không được vừa lòng. Bạch Tôn giả A-nan, nếu con có thí xả như thế, có huệ thí như thế, dù tất cả tài vật đều khô cạn, cũng chỉ làm cho con mãn nguyện thôi. Giống như ý nguyện của Chuyển luân vương vậy.</p>
-<span class="kinh-cite">MA 39 - T26 0482a08–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+### Đoạn 2
 
-## Ý nguyện của vua Chuyển luân
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Số đông Tỳ-kheo Thượng tôn Trưởng lão nghe Trưởng giả Úc-già tổ chức đại bố thí như sau: Đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn.</p>
+<p class="viet">Các vị ấy nghe rồi bàn luận với nhau rằng:</p>
+<p class="viet">“Này Chư Hiền, vị nào có thể đến nói với với Trưởng giả Úc-già rằng: Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết?”</p>
+<p class="viet">Rồi các vị ấy nghĩ như vầy: “Tôn giả A-nan là thị giả của Phật, nhận được sự chỉ giáo của Đức Thế Tôn; được Phật và các vị đồng phạm hạnh có trí khen ngợi. Tôn giả A-nan có thể đến nói với Trưởng giả Úc-già rằng: ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết’.”</p>
+<p class="viet">“—Này Chư Hiền, chúng ta nên cùng nhau đến Tôn giả A-nan trình bày sự việc như thế.” Bấy giờ số đông Tỳ-kheo Thượng tôn Trưởng lão đi đến chỗ Tôn giả A-nan, cùng nhau chào hỏi, rồi ngồi sang một bên thưa rằng:</p>
+<p class="viet">“Thưa Hiền giả A-nan, ngài có biết không? Trưởng giả Úc-già tổ chức đại bố thí như sau: đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom Tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Ông tổ chức đại bố thí như vậy. Trên biển lại còn có một chiếc tàu buồm lớn chở đầy hàng hóa trở về, giá trị đến trăm ngàn, vừa bị chìm mất. Chúng tôi cùng bàn luận với nhau như thế này: vị nào có thể đến nói với với Trưởng giả Úc-già rằng ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết’? Lại nghĩ như vầy: Tôn giả A-nan là thị giả của Phật, nhận được sự chỉ giáo của Đức Thế Tôn; được Phật và các vị đồng phạm hạnh có trí khen ngợi. Tôn giả A-nan có thể đến nói với Trưởng giả Úc-già rằng ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết’. Này Hiền giả A-nan, ngài có thể đến bảo với Trưởng giả Úc-già rằng ‘Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết Trưởng giả’.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Người nghèo muốn giàu nhất làng; người giàu làng muốn giàu nhất ấp, rồi nhất thành; rồi làm tông chánh, quốc tướng, tiểu vương, Chuyển luân vương. Bậc cuối cùng:
+Các Trưởng lão bàn nhau ai có thể khuyên Trưởng giả thôi bố thí, và nghĩ đến Tôn giả A-nan, thị giả của Phật, được Phật và đồng phạm hạnh khen ngợi. Họ đến nhờ Tôn giả A-nan.
 
-<div class="kinh"><div class="kinh-head">Chuyển luân vương muốn xuất gia - MA 39</div><div class="kinh-body">
-<p class="han">轉輪王作是念：『令我如族姓子所為，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道者，謂無上梵行訖，令我於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chuyển luân vương (vượng) tác thị niệm: ‘Lệnh (linh) ngã như tộc tánh tử sở vi (vy, vị), thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo giả, vị vô thượng phạm hạnh (hành, hàng, hạng) ngật, lệnh ngã ư hiện pháp trung (trúng) tự tri tự giác (giáo), tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân. ’</p>
-<p class="viet">Vị Chuyển luân vương suy nghĩ như vầy: ‘Mong sao ta làm được điều mà một thiện nam tử có thể làm, cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo để thành tựu phạm hạnh vô thượng, tự tri, tự giác, tự tác chứng, thành tựu và an trụ, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
-<span class="kinh-cite">MA 39 - T26 0482a20–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+### Đoạn 3
 
-## Các pháp Úc-già kể
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan thưa với các Tỳ-kheo thượng tôn trưởng lão rằng:</p>
+<p class="viet">“Thưa các Tôn giả, Trưởng giả Úc-già tính tình nghiêm nghị; nếu tôi tự tiện nói thì biết đâu làm Trưởng giả không vui. Thưa các ngài, tôi đại diện cho ai để nói đây?”</p>
+<p class="viet">Các Tỳ-kheo thượng tôn trưởng lão trả lời rằng:</p>
+<p class="viet">“Hiền giả nên xưng là chúng Tỳ-kheo bảo như vậy. Sau khi ngài xưng là chúng Tỳ-kheo bảo vậy, ông ấy sẽ không còn nói gì nữa.”</p>
+<p class="viet">Tôn giả A-nan liền im lặng nhận lời các vị Tỳ-kheo thượng tôn trưởng lão. Bấy giờ các Tỳ-kheo thượng tôn trưởng lão biết Tôn giả A-nan im lặng nhận lời rồi, liền từ chỗ ngồi đứng dậy đi quanh Tôn giả A-nan rồi ai về chỗ ấy. Sau khi đêm qua vào lúc hừng sáng, Tôn giả A-nan khoác y, cầm bát đi đến nhà Trưởng giả Úc-già. Trưởng giả Úc-già thấy Tôn giả A-nan từ xa đi lại, liền từ chỗ ngồi đứng dậy, trịch vai sửa áo chắp tay hướng về Tôn giả A-nan thưa rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Ông kể tiếp: kính trọng mọi Tỳ-kheo; bố thí không phân biệt dù chư thiên chỉ ra ai là A-la-hán; lòng tin tự biết, không nhờ lời trời (ba điều này giống [MA38](/blog/ma38-kinh-uc-gia-truong-gia-1-uc-gia-truong-gia-kinh/)). Điều cuối:
+Tôn giả A-nan ngại Trưởng giả tính nghiêm nghị, hỏi nên nhân danh ai để nói. Các Trưởng lão bảo hãy xưng là chúng Tỳ-kheo; Tôn giả im lặng nhận lời, sáng hôm sau đến nhà Trưởng giả.
 
-<div class="kinh"><div class="kinh-head">Thiền định - MA 39</div><div class="kinh-body">
-<p class="han">我離欲、離惡不善之法，至得第四禪成就遊。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã ly dục, ly ác (ố, ô) bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du.</p>
-<p class="viet">con ly dục, ly ác bất thiện pháp, v.v..., cho đến, thành tựu và an trụ.</p>
-<span class="kinh-cite">MA 39 - T26 0482b23–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
-</div></div>
+### Đoạn 4
 
-Bản Hán ghi rõ <span class="han">第四禪</span> <span class="hanviet-inline">(đệ tứ thiền)</span>; bản Việt dịch "v.v..., cho đến". Đây là [tứ thiền](/tra-cuu/tu-thien/).
-## Kết kinh
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Kính chào Tôn giả A-nan, Tôn giả từ lâu không đến đây. Mời ngồi lên giường này.”</p>
+<p class="viet">Tôn giả A-nan liền ngồi lên giường ấy. Trưởng giả Úc-già đảnh lễ dưới chân Tôn giả A-nan, rồi ngồi sang một bên. Tôn giả A-nan bảo rằng:</p>
+<p class="viet">“Trưởng giả có biết không? Trưởng giả đã tổ chức đại bố thí như sau: đãi ăn cho những khách từ phương xa đến, đãi ăn cho các hành khách, các bệnh nhân và các người nuôi bệnh; thường dọn cháo, thường dọn cơm, cung cấp cho người trông nom tăng viện; thường mời đại chúng gồm hai mươi vị Tỳ-kheo đến thọ thực, cứ mỗi năm ngày đều có mời chúng Tỳ-kheo đến ăn. Trưởng giả tổ chức đại bố thí như vậy. Trên biển lại còn có một chiếc tàu buồm lớn chở đầy hàng hóa trở về, giá trị đến trăm ngàn, vừa bị chìm mất. Này Trưởng giả, nên thôi, chớ bố thí nữa. Sau này Trưởng giả sẽ tự biết.”</p>
+<p class="viet">Trưởng giả thưa rằng:</p>
+<p class="viet">“Bạch Tôn giả A-nan, đây là lời nói của ai vậy?”</p>
+<p class="viet">Tôn giả A-nan đáp rằng:</p>
+<p class="viet">“Này Trưởng giả, tôi truyền lại lời của Chúng Tỳ-kheo.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Được đón tiếp, Tôn giả A-nan khuyên Trưởng giả thôi bố thí. Trưởng giả hỏi đây là lời của ai; Tôn giả đáp là lời của chúng Tỳ-kheo.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 39 ¶36</div><div class="kinh-body">
-<p class="viet">Trưởng giả Úc-già sau khi nghe Tôn giả A-nan thuyết pháp, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 39 - T26 0481b15–0482c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma39/vi/tue_sy" target="_blank" rel="noopener">ma39/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 5
 
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Trưởng giả thưa rằng:</p>
+<p class="viet">“Nếu Tôn giả A-nan truyền lại lời của chúng Tỳ-kheo, thì không có gì phải luận. Còn nếu tự mình nói như vậy thì có thể làm cho con rất không được vừa lòng. Bạch Tôn giả A-nan, nếu con có thí xả như thế, có huệ thí như thế, dù tất cả tài vật đều khô cạn, cũng chỉ làm cho con mãn nguyện thôi. Giống như ý nguyện của Chuyển luân vương vậy.”</p>
+<p class="viet">Tôn giả A-nan hỏi rằng:</p>
+<p class="viet">“Này Trưởng giả, thế nào là ý nguyện của Chuyển luân vương?”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả nói nếu là lời chúng Tỳ-kheo thì không có gì phải bàn. Nhưng dù tài vật cạn kiệt vì bố thí, ông vẫn mãn nguyện, như ý nguyện của Chuyển luân vương.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Trưởng giả đáp:</p>
+<p class="viet">“Bạch Tôn giả A-nan, người nghèo trong thôn nghĩ như vầy: ‘Mong sao ta trở nên giàu nhất trong thôn’. Đó là ý nguyện của người ấy. Người giàu trong thôn nghĩ như vầy: ‘Mong sao ta trở nên giàu nhất trong ấp’. Đó là ý nguyện của người đó. Người giàu trong ấp suy nghĩ như vầy: ‘Mong sao ta giàu nhất trong thành’. Đó là ý nguyện của người ấy. Người giàu trong thành nghĩ như vầy: ‘Mong sao ta làm được chức tông chánh trong thành’. Đó là ý nguyện của người ấy. Vị tông chánh trong thành nghĩ như vầy: ‘Mong sao ta làm được quan quốc tướng. Đó là ý nguyện của người ấy. Quan quốc tướng suy nghĩ như vầy: ‘Mong sao ta làm được vị tiểu vương’. Đó là ý nguyện của người ấy. Vị tiểu vương suy nghĩ như vầy: ‘Mong sao ta làm được Chuyển luân vương’. Đó là ý nguyện của người ấy. Vị Chuyển luân vương suy nghĩ như vầy: ‘Mong sao ta làm được điều mà một thiện nam tử có thể làm, cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo để thành tựu phạm hạnh vô thượng, tự tri, tự giác, tự tác chứng, thành tựu và an trụ, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Đó là ý nguyện Chuyển luân vương.</p>
+<p class="viet">“Bạch Tôn giả A-nan, nếu con có thí xả như thế, có huệ thí như thế, dù cho tất cả tài vật đều khô cạn, cũng chỉ làm cho con mãn nguyện thôi, như thế là ý nguyện của vị Chuyển luân vương. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông giải thích: người nghèo mong giàu nhất thôn, rồi lần lượt mong giàu nhất ấp, nhất thành, làm tông chánh, quốc tướng, tiểu vương, Chuyển luân vương. Còn Chuyển luân vương thì mong xuất gia học đạo để thành tựu phạm hạnh vô thượng; ông có ý nguyện như vậy.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<p class="viet">“Bạch Tôn giả, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả A-nan, khi con đến chúng viên, nếu trước hết mà gặp một vị Tỳ-kheo nào, con liền đảnh lễ. Nếu vị Tỳ-kheo ấy kinh hành, thì con cũng kinh hành. Nếu vị ấy ngồi, con cũng ngồi theo một bên, ngồi rồi nghe pháp. Vị Tôn giả ấy thuyết pháp cho con nghe; con cũng thuyết pháp cho vị Tôn giả ấy nghe. Vị Tôn giả ấy vấn sự con, con cũng vấn sự vị Tôn giả ấy. Vị Tôn giả ấy trả lời câu hỏi của con, con cũng trả lời vị Tôn giả ấy. Con nhớ chưa từng có lần nào con khinh mạn các vị Tỳ-kheo Thượng tôn Trưởng lão, trung hay hạ. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan khen kỳ diệu, hy hữu. Trưởng giả kể thêm: đến chúng viên, gặp Tỳ-kheo nào ông cũng đảnh lễ, cùng kinh hành, cùng nghe và nói pháp, chưa từng khinh mạn vị Tỳ-kheo nào.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Tôn giả A-nan, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả A-nan, khi con ở giữa chúng Tỳ-kheo, hành sự bố thí, bấy giờ có Chư Thiên trụ giữa hư không bảo con rằng: ‘Này Trưởng giả, đây là vị A-la-hán, đây là vị Hướng A-la-hán, đây là vị A-na-hàm, đây là vị Hướng A-na-hàm, đây là vị Tư-đà-hàm, đây là vị Hướng Tư-đà-hàm, đây là vị Tu-đà-hoàn, đây là vị Hướng Tu-đà-hoàn. Vị này tinh tấn, vị này không tinh tấn’. Bạch Tôn giả, khi con cúng thí cho đại chúng Tỳ-kheo, con nhớ chưa từng có ý phân biệt. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Khi ông bố thí, chư Thiên trên hư không chỉ cho ông vị này là A-la-hán, vị kia là Tu-đà-hoàn, vị này tinh tấn, vị kia không. Nhưng ông bố thí cho chúng Tỳ-kheo mà chưa từng phân biệt.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Tôn giả A-nan, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả, khi con hành sự bố thí ở trong chúng Tỳ-kheo, có Chư Thiên trên hư không bảo con rằng: ‘Này Trưởng giả, có Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng’. Bạch Tôn giả, con không do vi trời kia mà có tín, không do vị trời kia mà dục lạc, không nghe theo vị kia, nhưng con tự có tịnh trí để biết Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Pháp được Thế Tôn khéo thuyết, và Thánh chúng của Như Lai khéo thú hướng. Bạch Tôn giả, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Chư Thiên cũng bảo ông có Như Lai, Pháp khéo thuyết, Thánh chúng khéo thú hướng. Nhưng ông không do chư Thiên mà tin, vì tự có tịnh trí biết rõ Tam bảo.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bạch Tôn giả A-nan, con không phải chỉ có pháp này mà thôi. Lại nữa, bạch Tôn giả A-nan, con ly dục, ly ác bất thiện pháp, v.v..., cho đến, thành tựu và an trụ. Bạch Tôn giả A-nan, con có pháp ấy.”</p>
+<p class="viet">Tôn giả A-nan khen rằng:</p>
+<p class="viet">“Này Trưởng giả, nếu ông có pháp ấy thì thật là kỳ diệu, thật là hy hữu.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông còn ly dục, ly pháp bất thiện, chứng thiền và an trụ. Mỗi lần ông kể, Tôn giả A-nan đều khen là kỳ diệu, hy hữu.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Rồi thì, Trưởng giả Úc-già liền thưa với Tôn giả A-nan rằng:</p>
+<p class="viet">“Tôn giả A-nan, mời ở lại đây thọ thực.”</p>
+<p class="viet">Tôn giả A-nan im lặng nhận lời mời của Trưởng giả Úc-già. Sau khi biết Tôn giả A-nan đã im lặng nhận lời, Trưởng giả Úc-già liền từ chỗ ngồi đứng dậy, tự mình múc nước rửa tay, rồi đem tất cả rất nhiều món ăn cứng và mềm rất mỹ diệu tinh khiết, ngon lành, tự tay hầu sớt, để cho Tôn giả ăn được no đủ. Ăn xong, dọn cất đồ đạc và dùng nước rồi, lấy một giường nhỏ ngồi riêng để nghe pháp.</p>
+<p class="viet">Tôn giả A-nan thuyết pháp cho Trưởng giả, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiẹân thuyết pháp cho ông, khuyến phát, khát ngưỡng, thành tựu hoan hỷ rồi, Tôn giả liền từ chỗ ngồi đứng dậy mà đi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả mời Tôn giả ở lại thọ thực, tự tay dâng món ăn, rồi ngồi nghe pháp. Tôn giả thuyết pháp khiến ông hoan hỷ rồi ra về.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan thuyết pháp như vậy. Trưởng giả Úc-già sau khi nghe Tôn giả A-nan thuyết pháp, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả A-nan thuyết pháp xong, Trưởng giả Úc-già hoan hỷ phụng hành.
 
 ## Giải thích
 

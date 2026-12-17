@@ -40,83 +40,131 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 157 - T26 0679b03–0680b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>)</span>
 </div></div>
 
-## Lời trách của Bà-la-môn già
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Không đứng dậy chào - MA 157</div><div class="kinh-body">
-<p class="han">爾時，鞞蘭若梵志年耆宿老，壽將欲過，命埀至盡，年百二十，拄杖而行。中後彷徉，往詣佛所，共相問訊，當在佛前倚杖而立，白曰：「瞿曇！我聞沙門瞿曇年幼極少，新出家學。若有名德沙門梵志親自來詣，而不禮敬，亦不尊重，不從坐起，不請令坐。瞿曇！此事大為不可。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, bệ lan nhược Phạm-chí niên kỳ túc (tú) lão, thọ tương (thương, tướng) dục quá, mạng thùy chí tận, niên bách nhị thập, trụ trượng nhi hành (hạnh, hàng, hạng). Trung (trúng) hậu phảng dương, vãng nghệ Phật sở, cộng tương (tướng) vấn tấn, đương (đáng) tại Phật tiền ỷ trượng nhi lập, bạch viết: “Cù-đàm! Ngã văn Sa-môn Cù-đàm niên ấu cực thiểu (thiếu), tân xuất gia học. Nhược hữu danh đức Sa-môn Phạm-chí thân tự lai nghệ, nhi bất lễ kính, diệc bất tôn trọng (trùng), bất tùng (thung, tung, tòng, túng, tụng) tọa khởi, bất thỉnh lệnh (linh) tọa. Cù-đàm! Thử sự đại vi (vy, vị) bất khả. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại Tì-lan-nhã, trú trong vườn Hoàng lô.</p>
 <p class="viet">Bấy giờ Bà-la-môn Tì-lan-nhã tuổi cao tác lớn, tuổi thọ gần dứt, mạng sống gần tàn, tuổi đã một trăm hai mươi, chống gậy mà đi. Vào buổi xế trưa, Bà-la-môn ấy thong dong đi đến chỗ Đức Phật, chào hỏi nhau rồi, chống gậy đứng trước Đức Phật và nói:</p>
 <p class="viet">“Này Cù-đàm, ta nghe Sa-môn Cù-đàm lúc thiếu thời, tuổi còn quá trẻ, vừa mới xuất gia học đạo, thế mà nếu có danh đức Sa-môn Bà-la-môn nào đích thân đi đến, vẫn không kính lễ, cũng không tôn trọng, cũng không đứng dậy, không mời các vị ấy ngồi. Này Cù-đàm, việc ấy quả không thể được.”</p>
-<span class="kinh-cite">MA 157 - T26 0679b07–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Không ai đáng để Như Lai đứng dậy
+Tại vườn Hoàng lô xứ Tì-lan-nhã, một Bà-la-môn một trăm hai mươi tuổi chống gậy đến trước Đức Phật. Ông trách Sa-môn Cù-đàm còn trẻ mà không kính lễ, không đứng dậy, không mời ngồi các Sa-môn, Bà-la-môn có danh đức.
 
-<div class="kinh"><div class="kinh-head">Lời đáp của Thế Tôn - MA 157</div><div class="kinh-body">
-<p class="han">世尊告曰：「梵志！我初不見天及魔、梵、沙門、梵志，從人至天，謂自來詣，能令如來禮敬尊重，而從坐起，請令坐者。梵志！若有來詣，欲令如來禮敬尊重，而從坐起，請令坐者，彼人必當頭破七分。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Phạm-chí! Ngã sơ bất kiến (hiện) thiên cập ma, phạm, Sa-môn, Phạm-chí, tùng (thung, tung, tòng, túng, tụng) nhân chí thiên, vị tự lai nghệ, năng lệnh (linh) Như Lai lễ kính tôn trọng (trùng), nhi tùng tọa khởi, thỉnh lệnh tọa giả. Phạm-chí! Nhược hữu lai nghệ, dục lệnh Như Lai lễ kính tôn trọng, nhi tùng tọa khởi, thỉnh lệnh tọa giả, bỉ nhân tất đương (đáng) đầu phá thất phân (phận). ”</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thế Tôn đáp:</p>
 <p class="viet">“Này Bà-la-môn, Ta chưa từng thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn nào từ loài Người cho đến Trời đi đến, khiến Như Lai kính lễ, tôn trọng, đứng dậy, mời các vị ấy ngồi. Này Bà-la-môn, nếu có ai đến mà muốn Như Lai kính lễ, tôn trọng, đứng dậy, mời ngồi, thì đầu của vị ấy chắc chắn vỡ thành bảy mảnh.”</p>
-<span class="kinh-cite">MA 157 - T26 0679b13–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Vô vị, nhưng không như lời ông nói
+Thế Tôn đáp: trong cõi Trời, Ma, Phạm, Sa-môn, Bà-la-môn, Ngài chưa thấy ai đáng để Như Lai đứng dậy kính lễ. Nếu Như Lai làm vậy thì đầu người ấy sẽ vỡ thành bảy mảnh.
 
-<div class="kinh"><div class="kinh-head">Nhận lời chê theo nghĩa khác - MA 157</div><div class="kinh-body">
-<p class="han">梵志復白：「瞿曇無味。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm-chí phục (phúc) bạch: “Cù-đàm vô vị. ”</p>
-<p class="han">世尊告曰：「梵志！有事令我無味，然不如汝言。若有色味、聲味、香味、觸味者，彼如來斷智絕滅拔根終不復生，是謂有事令我無味，然不如汝言。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Phạm-chí! Hữu sự lệnh (linh) ngã vô vị, nhiên bất như nhữ ngôn. Nhược hữu sắc vị, thanh vị, hương vị, xúc vị giả, bỉ Như Lai đoạn trí tuyệt diệt bạt căn chung bất phục (phúc) sinh, thị vị hữu sự lệnh ngã vô vị, nhiên bất như nhữ ngôn. ”</p>
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn lại nói:</p>
 <p class="viet">“Cù-đàm vô vị.”</p>
 <p class="viet">Đức Thế Tôn bảo:</p>
 <p class="viet">“Này Bà-la-môn, có sự kiện khiến Ta vô vị, nhưng không phải như lời ông nói. Nếu có vị của sắc, vị của tiếng, vị của hương, vị của xúc, thì những thứ ấy đã bị Như Lai đoạn trừ, dứt sạch, nhổ tận gốc rễ, không bao giờ sanh lại nữa. Đó là kiện khiến Ta vô vị, nhưng không như lời ông nói.”</p>
-<span class="kinh-cite">MA 157 - T26 0679b17–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Gà con mổ vỡ vỏ trứng
+Bà-la-môn chê Cù-đàm vô vị. Thế Tôn nhận có lý do để gọi Ngài là vô vị, nhưng không như ông nghĩ: vị của sắc, tiếng, hương, xúc đã bị Như Lai nhổ tận gốc rễ.
 
-<div class="kinh"><div class="kinh-head">Ví dụ con gà - MA 157</div><div class="kinh-body">
-<p class="han">猶鷄生卵，或十或十二，隨時念，隨時覆，隨時暖，隨時擁護。彼於其後，鷄設放逸，於中有鷄子，或以口嘴，或以足爪，啄破其卵，安隱自出，彼於鷄子為最第一。我亦如是，於此眾生無明來，無明樂、無明覆，無明卵之所裹，我先觀法，我於眾生為最第一。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do kê sinh noãn, hoặc thập hoặc thập nhị, tùy thời niệm, tùy thời phú (phúc), tùy thời noãn, tùy thời ủng hộ. Bỉ ư kỳ hậu, kê thiết phóng dật, ư trung (trúng) hữu kê tử, hoặc dĩ khẩu chuỷ, hoặc dĩ túc trảo, trác phá kỳ noãn, an ổn tự xuất, bỉ ư kê tử vi (vy, vị) tối đệ nhất. Ngã diệc như thị, ư thử chúng sinh vô minh lai, vô minh lạc (nhạc, nhạo), vô minh phú, vô minh noãn chi sở khỏa, ngã tiên quán (quan) pháp, ngã ư chúng sinh vi tối đệ nhất.</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn lại nói:</p>
+<p class="viet">“Cù-đàm không biết sợ.”</p>
+<p class="viet">Đức Thế tôn đáp:</p>
+<p class="viet">“Này Bà-la-môn, có sự kiện khiến Ta không sợ hãi, nhưng không như lời ông nói. Nếu có sợ hãi sắc, thanh, hương, vị, xúc, thì Như Lai đã đoạn trừ, dứt sạch, nhổ tận gốc rễ, không bao giờ sanh lại nữa. Đó là sự kiện khiến Như Lai không sợ hãi, nhưng không như lời ông nói.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông lại chê Cù-đàm không biết sợ. Thế Tôn đáp sự sợ hãi đối với sắc, thanh, hương, vị, xúc đã được Như Lai đoạn trừ tận gốc.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bà-la-môn lại nói:</p>
+<p class="viet">“Cù-đàm không nhập thai.”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Có sự kiện khiến Ta không đầu thai, nhưng không như lời ông nói. Nếu có Sa-môn, Bà-la-môn đối với sự mang thai trong tương lai mà đã đoạn trừ, dứt sạch, nhổ tận gốc rễ, không bao giờ sanh lại nữa, Ta nói rằng vị ấy không đầu thai. Như Lai đối với sự mang thai trong tương lai đã vĩnh viễn đoạn trừ, tuyệt diệt, nhổ tận gốc rễ, không bao giờ sanh lại nữa, cho nên Ta không đầu thai. Đó là sự kiện Ta không đầu thai, nhưng không như lời ông nói.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ông chê Cù-đàm không nhập thai. Thế Tôn đáp sự mang thai trong tương lai đã được Như Lai vĩnh viễn đoạn trừ, nên Ngài không đầu thai.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà-la-môn, Ta ở trong chúng sanh này đến từ vô minh, say đắm vô minh, bị vô minh che lấp, bị phủ kín trong vỏ trứng vô minh, thì Ta là người trước tiên quán pháp; đối với chúng sanh ấy, Ta là bậc nhất.</p>
 <p class="viet">“Cũng như gà mái sanh trứng, mười hoặc mười hai trứng, luôn luôn nghĩ nhớ, luôn luôn ấp ủ, luôn luôn sưởi ấm, luôn luôn bảo bọc. Một thời gian sau, giả sử gà mái buông trôi; gà con ở bên trong, hoặc dùng mỏ mổ, hoặc dùng móng chân mà chọi, phá vỡ trứng chui ra an ổn; đối với các gà con khác, nó là bậc nhất. Ta cũng như thế, Ta ở trong chúng sanh này, đến từ vô minh, say đắm vô minh, bị vô minh che lấp, bị bọc kín trong vỏ trứng vô minh. Ta là người trước tiên quán pháp; đối với chúng sanh ấy Ta là bậc nhất.</p>
-<span class="kinh-cite">MA 157 - T26 0679c04–c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Dưới cội cây Giác
+Giữa chúng sanh bị bọc kín trong vỏ trứng vô minh, Ngài là người đầu tiên quán pháp, là bậc nhất. Như gà mái ấp trứng, con gà con đầu tiên tự mổ vỡ vỏ trứng chui ra an ổn là con lớn nhất trong bầy.
 
-<div class="kinh"><div class="kinh-head">Thiền thứ nhất - MA 157</div><div class="kinh-body">
-<p class="han">我持蒿草往詣覺樹，布草樹下，敷尼師檀，結加趺坐，不破正坐，要至漏盡，我不破正坐，要至漏盡。我正坐已，離欲、離惡不善之法，有覺、有觀，離生喜、樂，逮初禪成就遊</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã trì hao thảo vãng nghệ giác thụ, bố thảo thụ hạ, phu ni-sư-đàn, kết gia phu tọa, bất phá chính tọa, yếu (yêu) chí lậu tận, ngã bất phá chính tọa, yếu chí lậu tận. Ngã chính tọa dĩ, ly dục, ly ác (ố, ô) bất thiện chi pháp, hữu giác, hữu quán (quan), ly sinh hỷ, lạc (nhạc, nhạo), đãi sơ thiền thành tựu du</p>
-<p class="viet">Ta ôm cỏ khô đi đến cây Giác thọ, rãi cỏ xuống gốc cây, trải ni-sư-đàn lên mà ngồi kiết già, quyết ngồi ngay ngắn, thề cho đến khi dứt sạch các lậu mới thôi. Rồi Ta ngồi ngay ngắn cho đến khi dứt sạch các lậu. Sau khi ngồi ngay ngắn, Ta ly dục, ly pháp ác, bất thiện, có tầm có tứ, có hỷ lạc do ly dục sanh, đạt được Thiền thứ nhất, thành tựu an trú;</p>
-<span class="kinh-cite">MA 157 - T26 0679c10–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+### Đoạn 7
 
-## Minh thứ ba vào cuối đêm
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà-la-môn, Ta ôm cỏ khô đi đến cây Giác thọ, rãi cỏ xuống gốc cây, trải ni-sư-đàn lên mà ngồi kiết già, quyết ngồi ngay ngắn, thề cho đến khi dứt sạch các lậu mới thôi. Rồi Ta ngồi ngay ngắn cho đến khi dứt sạch các lậu. Sau khi ngồi ngay ngắn, Ta ly dục, ly pháp ác, bất thiện, có tầm có tứ, có hỷ lạc do ly dục sanh, đạt được Thiền thứ nhất, thành tựu an trú; nghĩa là lúc bấy giờ Ta chứng đắc tâm tăng thượng thứ nhất, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên đến Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, sau khi Ta tầm tứ dứt sạch, bên trong tịch tĩnh, nhất tâm, không tầm không tứ, có hỷ lạc do định sanh, đạt được Thiền thứ hai, thành tựu an trú; nghĩa là lúc bấy giờ Ta chứng đắc tâm tăng thượng thứ hai, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta ly hỷ, ly dục, xả vô cầu, an trú chánh niệm, chánh trí mà thân cảm giác lạc, điều mà bậc Thánh nói là Thánh xả, có niệm, an trụ lạc, đạt được Thiền thứ ba, thành tựu an trú; nghĩa là lúc bấy giờ chứng đắc tâm tăng thượng thứ ba, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên Niết-bàn.</p>
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta diệt lạc, diệt khổ, hỷ và ưu vốn có cũng đã diệt, không khổ không lạc, xả niệm thanh tịnh, đạt được Thiền thứ tư, thành tựu an trú; nghĩa là lúc bấy giờ Ta chứng đắc tâm tăng thượng thứ tư, đạt được sự an lạc ngay trong hiện tại, chứng đắc dễ dàng, không khó, sống an lạc, không sợ hãi, an ổn khoái lạc, khiến lên Niết-bàn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Lậu tận trí - MA 157</div><div class="kinh-body">
-<p class="han">學於漏盡智通作證，我知此苦如真，知此苦習、知此苦滅，知此苦滅道如真。知此漏如真，知此漏習、知此漏滅，知此漏滅道如真。我如是知、如是見，欲漏心解脫，有漏、無明漏心解脫，解脫已，便知解脫，生已盡，梵行已立，所作已辦，不更受有，知如真。是謂我爾時後夜得此第三明達。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Học ư lậu tận trí thông tác chứng, ngã tri thử khổ như chân, tri thử khổ tập, tri thử khổ diệt, tri thử khổ diệt đạo như chân. Tri thử lậu như chân, tri thử lậu tập, tri thử lậu diệt, tri thử lậu diệt đạo như chân. Ngã như thị tri, như thị kiến (hiện), dục lậu tâm giải (giới, giái) thoát, hữu lậu, vô minh lậu tâm giải thoát, giải thoát dĩ, tiện tri giải thoát, sinh dĩ tận, phạm hạnh (hành, hàng, hạng) dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân. Thị vị ngã nhĩ thời hậu dạ đắc thử đệ tam minh đạt.</p>
-<p class="viet">học Lậu tận thông và chứng đắc. Ta biết như thật rằng: ‘Đây là Khổ,’ biết như thật rằng ‘đây là Khổ tập, Khổ diệt, Khổ diệt đạo’; biết như thật rằng: ‘Đây là lậu’, biết như thật rằng ‘đây là lậu tập, lậu diệt, lậu diệt đạo.’ Ta biết như thế, Ta thấy như thế, tâm giải thoát khỏi dục lậu, tâm giải thoát khỏi hữu lậu và vô minh lậu. Sau khi giải thoát liền biết mình đã giải thoát, biết như thật rằng: ‘Sự sanh đã dứt, Phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’ Bấy giờ là vào lúc cuối đêm, Ta chứng đắc minh đạt trí thứ ba này,</p>
-<span class="kinh-cite">MA 157 - T26 0680a27–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+Thế Tôn kể việc Ngài trải cỏ dưới cây Giác thọ, ngồi kiết già thề đến khi dứt sạch các lậu mới thôi. Ngài lần lượt chứng bốn thiền, mỗi thiền là một tâm tăng thượng, an lạc ngay trong hiện tại và dẫn lên Niết-bàn.
 
-## Bỏ gậy, đảnh lễ
+### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Bà-la-môn xin quy y - MA 157</div><div class="kinh-body">
-<p class="han">於是，鞞蘭若梵志即便捨杖，稽首佛足，白世尊曰：「世尊為第一，世尊為大，世尊為最，世尊為勝，世尊為等，世尊為不等，世尊無與等等，世尊無障，世尊無障人。世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, bệ lan nhược Phạm-chí tức tiện xả trượng, khể thủ Phật túc, bạch Thế Tôn viết: “Thế Tôn vi (vy, vị) đệ nhất, Thế Tôn vi đại, Thế Tôn vi tối, Thế Tôn vi thắng, Thế Tôn vi đẳng, Thế Tôn vi bất đẳng, Thế Tôn vô dữ đẳng đẳng, Thế Tôn vô chướng, Thế Tôn vô chướng nhân. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng (thung, tung, tòng, túng, tụng) kim nhật thủy, chung thân tự quy, nãi chí mạng tận. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta đã đạt được định tâm thanh tịnh như thế, không uế, không phiền nhiệt, nhu nhuyến, khéo an trú, đạt đến tâm bất động, học Túc mạng trí thông và chứng đắc, nhớ vô lượng đời trước mà Ta đã trải qua, có hành động và có dung mạo thế nào. Nghĩa là Ta nhớ lại một đời, trăm đời, ngàn đời, kiếp thành, kiếp hoại, vô lượng kiếp thành và hoại, chúng sanh kia tên như thế, thuở xưa trải qua đó. Ta từng sanh ở đó, họ như thế, tên như thế, sanh như thế, ăn uống như thế, tồn tại lâu dài như thế, chấm dứt tuổi thọ như thế, chết nơi này sanh nơi kia, chết chỗ kia sanh chỗ này; Ta sanh nơi này, họ như thế, tên như thế, sanh như thế, ăn uống như thế, thọ khổ và lạc như thế, trường thọ như thế, tồn tại lâu dài như thế, chấm dứt mạng sống như thế. Bấy giờ là lúc vào khoảng đầu, chứng đắc minh đạt thứ nhất này, nhờ trước kia không phóng dật, sống an lạc trong đời sống viễn ly, tu hành tinh tấn, nên vô trí diệt, mà trí pháp sanh, mê ám tiêu tan mà minh thành tựu, vô minh hoại diệt mà minh phát sanh. Đó là Ta đắc minh đạt Túc mạng trí.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Với tâm định thanh tịnh, nhu nhuyến, bất động, vào đầu đêm Ngài chứng Túc mạng trí, nhớ vô lượng đời trước với tên, họ, sanh, tử. Đó là minh đạt thứ nhất, vô minh diệt mà minh sanh.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta đã đạt được định tâm thanh tịnh như thế, không ô uế, không phiền nhiệt, nhu nhuyến, khéo an trú, đạt đến tâm bất động, học Sanh tử trí thông và tác chứng. Ta bằng thiên nhãn thanh tịnh vượt lên người thường, tháy chúng sanh này khi chết, khi sanh, sắc tốt sắc xấu, đẹp hay không đẹp, qua lại chỗ thiện và chỗ bất thiện tùy theo nghiệp mà chúng sanh này đã làm; Ta thấy điều đó một cách như thực. Nếu chúng sanh này thành tựu ác hành bởi thân, miệng, ý, phỉ báng Thánh nhân, thành tựu tà kiến, thành tựu nghiệp tà kiến, nó do nhân duyên này khi thân hoại mạng chung tất đến cõi dữ, sanh trong địa ngục. Nếu chúng sanh này thành tựu diệu hành bởi thân, miệng, ý, không phỉ báng Thánh nhân. thành tựu chánh kiến, có nghiệp chánh kiến. Nó do nhân duyên này khi thân hoại mạng chung tất đi lên cõi lành, sanh lên trên trời. Như vậy Ta bấy giờ lúc nửa đêm đạt được minh đạt thứ hai này, do trước kia không buông lung, sống an lạc trong đời sống viễn ly, tu hành tinh tấn, nên vô trí diệt, mà trí pháp sanh, mê ám tiêu tan mà minh thành tựu, vô minh hoại diệt mà minh phát sanh. Đó là Ta đắc minh đạt Sanh tử trí thông.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nửa đêm, Ngài chứng Sanh tử trí, dùng thiên nhãn thấy chúng sanh chết đây sanh kia tùy theo nghiệp. Ai làm ác hành và tà kiến thì đọa địa ngục, ai làm diệu hành và chánh kiến thì sanh lên trời; đó là minh đạt thứ hai.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, Ta đã đạt được định tâm thanh tịnh như thế, không ô uế, không phiền nhiệt, nhu nhuyến, khéo an trú, đạt đến tâm bất động, học Lậu tận thông và chứng đắc. Ta biết như thật rằng: ‘Đây là Khổ,’ biết như thật rằng ‘đây là Khổ tập, Khổ diệt, Khổ diệt đạo’; biết như thật rằng: ‘Đây là lậu’, biết như thật rằng ‘đây là lậu tập, lậu diệt, lậu diệt đạo.’ Ta biết như thế, Ta thấy như thế, tâm giải thoát khỏi dục lậu, tâm giải thoát khỏi hữu lậu và vô minh lậu. Sau khi giải thoát liền biết mình đã giải thoát, biết như thật rằng: ‘Sự sanh đã dứt, Phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’ Bấy giờ là vào lúc cuối đêm, Ta chứng đắc minh đạt trí thứ ba này, nhờ không phóng dật, sống an lạc trong đời sống viễn ly, tu hành tinh tấn, nên vô trí diệt, trí phát sanh, mê ám tiêu tan, minh thành tựu, vô minh hoại diệt, minh phát sanh. Đó là Ta chứng đắc minh đạt Lậu tận trí.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Cuối đêm, Ngài chứng Lậu tận trí, biết như thật Khổ, Khổ tập, Khổ diệt, Khổ diệt đạo và các lậu. Tâm giải thoát khỏi dục lậu, hữu lậu, vô minh lậu, biết sự sanh đã dứt; đó là minh đạt thứ ba.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà-la-môn, nếu có ai với sự thuyết giảng chân chánh mà thuyết bất si pháp, đối với chúng sanh sanh ra trong thế gian, ở giữa tất cả chúng sanh, vị ấy là tối thắng, không bị khổ lạc phủ kín, nên biết rằng vị thuyết giảng chân chánh ấy chính là Ta. Vì sao? Vì Ta thuyết bất si pháp, đối với chúng sanh sanh trong thế gian, ở giữa tất cả chúng sanh ấy, Ta là tối thắng, không bị khổ lạc phủ kín.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ai thuyết pháp bất si một cách chân chánh, là tối thắng giữa chúng sanh và không bị khổ lạc phủ kín, thì người ấy chính là Như Lai.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Nghe vậy, Bà-la-môn xứ Tỳ-lan-nhã liền bỏ gậy xuống, cúi đầu đảnh lễ sát chân Phật và bạch Thế Tôn:</p>
 <p class="viet">“Thế Tôn là bậc nhất, Thế Tôn thật vĩ đại, Thế Tôn tối thượng, Thế Tôn cao tột, Thế Tôn chánh đẳng, Thế Tôn không có ai bằng, Thế Tôn không có một ai so sánh, Thế Tôn không chướng ngại, Thế Tôn là bậc không gây chướng ngại! Bạch Thế Tôn, con nay nguyện đem mình quy y Phật, Pháp và Chúng Tỳ-kheo. Mong Đức Thế Tôn nhận con làm Ưu-bà-tắc bắt đầu từ hôm nay cho đến trọn đời, con nguyện đem mình quy y cho đến lúc mạng chung.”</p>
-<span class="kinh-cite">MA 157 - T26 0680b11–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Nghe vậy, Bà-la-môn bỏ gậy, đảnh lễ chân Phật, tán thán Thế Tôn là bậc nhất, không ai sánh bằng. Ông quy y Phật, Pháp, chúng Tỳ-kheo và xin làm Ưu-bà-tắc trọn đời.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 157 ¶20</div><div class="kinh-body">
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy, Bà-la-môn xứ Tỳ-lan-nhã và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 157 - T26 0679b03–0680b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma157/vi/tue_sy" target="_blank" rel="noopener">ma157/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, Bà-la-môn xứ Tỳ-lan-nhã và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

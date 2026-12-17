@@ -42,24 +42,26 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 29 - T26 0461b21–0464b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>)</span>
 </div></div>
 
-## Câu hỏi và lần đáp đầu
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Câu hỏi về chánh kiến - MA 29</div><div class="kinh-body">
-<p class="han">尊者舍梨子則於晡時從燕坐起，至尊者大拘絺羅所，共相問訊，却坐一面。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử tắc ư bô thời tùng (thung, tung, tòng, túng, tụng) yến tọa khởi, chí tôn giả đại câu hi la sở, cộng tương (tướng) vấn tấn, khước tọa nhất diện.</p>
-<p class="han">尊者舍梨子語尊者大拘絺羅：「我欲有所問，聽我問耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử ngữ tôn giả đại câu hi la: “Ngã dục hữu sở vấn, thính ngã vấn da? ”</p>
-<p class="han">尊者大拘絺羅答曰：「尊者舍梨子！欲問便問，我聞已當思。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả đại câu hi la đáp viết: “Tôn giả xá lê tử! Dục vấn tiện vấn, ngã văn dĩ đương (đáng) tư (tai, tứ). ”</p>
-<p class="han">尊者舍梨子問曰：「賢者大拘絺羅！頗有事因此事，比丘成就見，得正見，於法得不壞淨，入正法耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử vấn viết: “Hiền giả đại câu hi la! Phả hữu sự nhân thử sự, Tỳ-kheo thành tựu kiến (hiện), đắc chính kiến, ư pháp đắc bất hoại tịnh, nhập chính pháp da? ”</p>
-<p class="han">答曰：「有也。尊者舍梨子！謂有比丘知不善、知不善根。云何知不善？謂身惡行不善，口、意惡行不善，是謂知不善。云何知不善根？謂貪不善根，恚、癡不善根，是謂知不善根。尊者舍梨子！若有比丘如是知不善及不善根者，是謂比丘成就見，得正見，於法得不壞淨，入正法中。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáp viết: “Hữu dã. Tôn giả xá lê tử! Vị hữu Tỳ-kheo tri bất thiện, tri bất thiện căn. Vân hà tri bất thiện? Vị thân ác (ố, ô) hành (hạnh, hàng, hạng) bất thiện, khẩu, ý ác hành bất thiện, thị vị tri bất thiện. Vân hà tri bất thiện căn? Vị tham bất thiện căn, khuể, si bất thiện căn, thị vị tri bất thiện căn. Tôn giả xá lê tử! Nhược hữu Tỳ-kheo như thị tri bất thiện cập bất thiện căn giả, thị vị Tỳ-kheo thành tựu kiến (hiện), đắc chính kiến, ư pháp đắc bất hoại tịnh, nhập chính pháp trung (trúng). ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại thành Vương Xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ, vào lúc xế chiều, Tôn giả Xá-lợi-phất từ chỗ tĩnh tọa đứng dậy, đi đến chỗ Tôn giả Đại Câu-hi-la, chào hỏi lẫn nhau, rồi ngồi xuống một bên.</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói với Tôn giả Đại Câu-hi-la như vầy:</p>
 <p class="viet">“Tôi có điều muốn hỏi, mong ngài nghe cho chăng?”</p>
 <p class="viet">Tôn giả Đại Câu-hi-la trả lời rằng:</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, ngài muốn hỏi điều gì xin cứ hỏi, tôi nghe rồi sẽ suy nghĩ”.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại rừng Trúc, Tôn giả Xá-lợi-phất đến hỏi Tôn giả Đại Câu-hi-la; Tôn giả Đại Câu-hi-la mời cứ hỏi.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Tôn giả Xá-lợi-phất hỏi rằng:</p>
 <p class="viet">“Này Hiền giả Đại Câu-hi-la, có điều kiện nào mà nhân điều kiện đó mà Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp không?”</p>
 <p class="viet">Tôn giả Đại Câu-hi-la trả lời rằng:</p>
@@ -67,47 +69,252 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <p class="viet">“Thế nào là biết bất thiện? Ác hành của thân là bất thiện, ác hành của khẩu là bất thiện, và ác hành của ý là bất thiện. Đó là biết bất thiện.</p>
 <p class="viet">“Thế nào là biết bất thiện căn? Tham là căn của bất thiện, nhuế, và si là căn của bất thiện. Đó là biết căn của bất thiện.</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu có Tỳ-kheo biết bất thiện và biết căn của bất thiện như vậy, đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp.</p>
-<span class="kinh-cite">MA 29 - T26 0461b25–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
-</div></div>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Sau mỗi lần đáp, Xá-lợi-phất khen <span class="han">善哉！善哉！</span> <span class="hanviet-inline">(thiện tai! Thiện tai!)</span> rồi hỏi tiếp: còn điều nào khác nữa chăng? Lần thứ hai Đại Câu-hi-la đáp: biết thiện và căn của thiện, tức vô tham, vô nhuế, vô si.
+Câu hỏi là do điều kiện nào Tỳ-kheo thành tựu chánh kiến, được bất hoại tịnh đối với pháp. Tôn giả Đại Câu-hi-la đáp: biết bất thiện là ác hành thân, khẩu, ý, và biết căn của bất thiện là tham, nhuế, si.
 
-## Bốn thực
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Biết như thật về thực - MA 29</div><div class="kinh-body">
-<p class="han">謂有比丘知食如真，知食習、知食滅、知食滅道如真。云何知食如真？謂有四食，一者摶食麤、細，二者更樂食，三者意思食，四者識食，是謂知食如真。云何知食習如真？謂因愛便有食，是謂知食習如真。云何知食滅如真？謂愛滅食便滅，是謂知食滅如真。云何知食滅道如真？謂八支聖道，正見乃至正定為八，是謂知食滅道如真。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị hữu Tỳ-kheo tri thực (tự) như chân, tri thực tập, tri thực diệt, tri thực diệt đạo như chân. Vân hà tri thực như chân? Vị hữu tứ thực, nhất giả đoàn thực thô, tế, nhị giả cánh (canh) lạc (nhạc, nhạo) thực, tam giả ý tư (tai, tứ) thực, tứ giả thức (chí) thực, thị vị tri thực như chân. Vân hà tri thực tập như chân? Vị nhân ái tiện hữu thực, thị vị tri thực tập như chân. Vân hà tri thực diệt như chân? Vị ái diệt thực tiện diệt, thị vị tri thực diệt như chân. Vân hà tri thực diệt đạo như chân? Vị bát chi thánh đạo, chính kiến (hiện) nãi chí chính định vi (vy, vị) bát, thị vị tri thực diệt đạo như chân.</p>
-<p class="viet">Nghĩa là Tỳ-kheo biết như thật về thức ăn, biết như thật về tập của thức ăn, về diệt của thức ăn và đạo của thức ăn.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều kiện nào mà nhân điều kiện đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?</p>
+<p class="viet">“Có vậy, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết thiện và biết căn của thiện.</p>
+<p class="viet">“Thế nào là biết thiện? Diệu hành của thân là thiện. Diệu hành của ý và khẩu là thiện. Đó là biết thiện.</p>
+<p class="viet">“Thế nào là biết căn của thiện? Vô tham là căn của thiện, vô nhuế và vô si là căn của thiện. Đó là biết căn của thiện.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất. Nếu có Tỳ-kheo biết thiện và biết thiện căn như vậy, đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp.</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lại nữa, biết thiện là diệu hành thân, khẩu, ý, và biết căn của thiện là vô tham, vô nhuế, vô si.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">Tôn giả Đại Câu-hi-la trả lời rằng:</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Nghĩa là Tỳ-kheo biết như thật về thức ăn, biết như thật về tập của thức ăn, về diệt của thức ăn và đạo của thức ăn.</p>
 <p class="viet">“Thế nào là biết như thật về thức ăn? Có bốn loại thức ăn: Một là đoàn thực, thô và tế; hai là xúc thực; ba là ý tư thực; bốn là thức thực. Đó là biết như thật về thức ăn.</p>
 <p class="viet">“Thế nào là biết như thật về tập của thức ăn? Do ái mới có thức ăn. Đó là biết như thật về tập của thức ăn.</p>
 <p class="viet">“Thế nào là biết như thật về diệt của thức ăn? Ái diệt tức là thức ăn diệt. Đó là biết như thật về diệt của thức ăn.</p>
 <p class="viet">“Thế nào là biết như thật về diệt đạo của thức ăn? Tám chi Thánh đạo, từ chánh kiến cho tới chánh định là tám. Đó là biết như thật về diệt đạo của thức ăn.</p>
-<span class="kinh-cite">MA 29 - T26 0461c24–0462a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
-</div></div>
+<p class="viet">“Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về thức ăn, biết như thật về tập của thức ăn, thực diệt và thực diệt đạo của thức ăn như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Từ đây mỗi lần đáp đều theo khuôn bốn bước: biết pháp ấy, biết tập, biết diệt, biết con đường đưa đến diệt, mà con đường luôn là [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/). Lần lượt là: lậu (do vô minh), khổ (do lão tử), lão tử (do sanh), sanh (do hữu), hữu (do thủ), thủ (do ái), ái (do thọ), thọ, xúc, sáu xứ, danh sắc, thức, hành.
+Biết như thật về bốn loại thức ăn: đoàn thực, xúc thực, ý tư thực, thức thực; thức ăn do ái mà có, ái diệt thì thức ăn diệt, và con đường diệt là Thánh đạo tám chi.
 
-## Thọ
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Biết như thật về thọ - MA 29</div><div class="kinh-body">
-<p class="han">云何知覺如真？謂有三覺：樂覺、苦覺、不苦不樂覺，是謂知覺如真。云何知覺習如真？謂因更樂便有覺，是謂知覺習</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà tri giác (giáo) như chân? Vị hữu tam giác: lạc (nhạc, nhạo) giác, khổ giác, bất khổ bất lạc giác, thị vị tri giác như chân. Vân hà tri giác tập như chân? Vị nhân cánh (canh) lạc tiện hữu giác, thị vị tri giác tập</p>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về lậu, biết như thật về tập của lậu, diệt của lậu và diệt đạo của lậu.</p>
+<p class="viet">“Thế nào là biết như thật về lậu? Có ba lậu là dục lậu, hữu lậu và vô minh lậu. Đó là biết như thật về lậu.</p>
+<p class="viet">“Thế nào là biết như thật về tập của lậu? Do vô minh mới có lậu. Đó là biết như thật về tập của lậu.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của lậu? Do vô minh diệt thì lậu diệt. Đó là biết như thật về diệt của lậu.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của lậu? Tám chi Thánh đạo từ chánh kiến cho tới chánh định là tám. Đó là biết như thật về diệt đạo của lậu.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về lậu, biết như thật về tập của lậu, diệt của lậu và diệt đạo của lậu như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết như thật về ba lậu: dục lậu, hữu lậu, vô minh lậu; lậu do vô minh mà có, vô minh diệt thì lậu diệt, con đường diệt là Thánh đạo tám chi.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về Khổ, biết như thật về Khổ tập, Khổ diệt và Khổ diệt đạo.</p>
+<p class="viet">“Thế nào là biết như thật về Khổ? Sinh khổ, lão khổ, bệnh khổ, tử khổ, oán tắng hội khổ, ái biệt ly khổ, sở cầu bất đắc khổ, nói tóm lại năm thủ uẩn khổ. Đó là biết như thật về khổ.</p>
+<p class="viet">“Thế nào là biết như thật về Khổ tập? Do già-chết mới có khổ. Đó là biết như thật về khổ tập.</p>
+<p class="viet">“Thế nào là biết như thật về Khổ diệt? Già-chết diệt tức khổ diệt. Đó là biết như về Khổ diệt.</p>
+<p class="viet">“Thế nào là biết như thật về Khổ diệt đạo? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về Khổ diệt đạo.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về Khổ, biết như thật về Khổ tập, Khổ diệt và Khổ diệt đạo như vậy, đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết như thật về khổ: sanh, già, bệnh, chết, oán tắng hội, ái biệt ly, cầu bất đắc, tóm lại năm thủ uẩn là khổ; cùng sự tập, diệt và con đường diệt khổ.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về già chết, biết như thật về tập khởi của già chết, diệt của già chết và diệt đạo của già chết.</p>
+<p class="viet">“Thế nào là biết như thật về già? Đó là, người kia già cả, đầu bạc, răng rụng, sự cường tráng càng ngày càng suy giảm, thân còng, chân vẹo, cơ thể nặng nề, hơi thở đưa lên, chống gậy mà đi, thịt teo rút, da nhăn như cây gai, các căn rụng rời, nhan sắc xấu xí. Đó là biết như thật về già.</p>
+<p class="viet">“Thế nào là biết như thật về chết? Đó là, chúng sanh kia và tất cả chủng loại sai biệt của chúng sanh kia, khi mạng chung, cơn vô thường đến, thì chết rồi chôn và tan rã, tuổi thọ chấm dứt và bị phá hoại, mạng căn bế tắc; đó là của chết. Trước kia là nói về già, đây là nói về chết. Đó gọi là lão tử. Đó là biết như thật về già-chết.</p>
+<p class="viet">“Thế nào là biết như thật về tập của già chết? Đó là, do sanh mà có già chết. Đó là biết như thật về tập của già chết.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của già chết? Đó là, sanh diệt tức già chết diệt. Đó là biết như thật về diệt của già chết.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của già chết? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của già chết.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất. Nếu có Tỳ-kheo biết như thật về già chết. Biết như thật về tập của già chết, diệt của già chết và diệt đạo của già chết như vậy; đó là Tỳ-kheo đã thành tựu kiến được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết như thật về già và chết; già chết do sanh mà có, sanh diệt thì già chết diệt, con đường diệt là Thánh đạo tám chi.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về sanh, biết như thật về tập của sanh, diệt của sanh và diệt đạo của sanh.</p>
+<p class="viet">“Thế nào là biết như thật về sanh? Đó là, chúng sanh kia và tất cả chủng loại sai biệt của chúng sanh kia, đến lúc sanh thì sanh, đến lúc xuất thì xuất, đến lúc thành thì thành; khi phát khởi năm uẩn liền có mạng căn. Đó là biết như thật về sanh.</p>
+<p class="viet">“Thế nào là biết như thật về tập của sanh? Do hữu mà có sanh. Đó là biết như thật về tập của sanh.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của sanh? Hữu diệt tức sanh diệt. Đó là biết như thật về diệt của sanh.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của sanh? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của sanh.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về sanh, biết như thật về tập của sanh, diệt của sanh và diệt đạo của sanh như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về hữu, biết như thật về tập của hữu, diệt của hữu và diệt đạo của hữu.</p>
+<p class="viet">“Thế nào là biết như thật về hữu? Có ba hữu: Dục hữu, sắc hữu và vô sắc hữu. Đó là biết như thật về hữu.</p>
+<p class="viet">“Thế nào là biết như thật về tập của hữu? Do thủ mà có hữu. Đó là biết như thật về hữu tập.</p>
+<p class="viet">“Thế nào là biết như thật về hữu diệt? Thủ diệt tức hữu diệt. Đó là biết như thật về hữu diệt.</p>
+<p class="viet">“Thế nào là biết như thật về hữu diệt đạo? Tám chi Thánh đạo, từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về hữu diệt đạo?</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về hữu, biết như thật về hữu tập, hữu diệt và hữu diệt đạo như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi hoan hỷ khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tương tự, biết như thật về sanh do hữu mà có, và về ba hữu là dục hữu, sắc hữu, vô sắc hữu do thủ mà có, cùng sự diệt và con đường diệt của chúng.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về thủ, biết như thật về tập của thủ, diệt của thủ và diệt đạo của thủ.</p>
+<p class="viet">“Thế nào là biết như thật về thủ? Đó là bốn thủ: dục thủ, giới thủ, kiến thủ và ngã thủ. Đó là biết như thật về thủ.</p>
+<p class="viet">“Thế nào là biết như thật về tập của thủ? Do ái mà có thủ. Đó là biết như thật về tập của thủ.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của thủ? Nghĩa là ái diệt thì thủ diệt. Đó là biết như thật về diệt của thủ.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của thủ? Tám chi Thánh đạo, từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của thủ.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về thủ, biết như thật về tập của thủ, diệt của thủ và diệt đạo của thủ như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về ái, biết như thật về tập của ái, diệt của ái và diệt đạo của ái.</p>
+<p class="viet">“Thế nào là biết như thật về ái? Có ba ái: dục ái, sắc ái và vô sắc ái. Đó là biết như thật về ái.</p>
+<p class="viet">“Thế nào là biết như thật về tập của ái? Do thọ mà có ái. Đó là biết như thật về tập của ái.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của ái? Thọ diệt tức ái diệt. Đó là biết như thật về diệt của ái.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của ái? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của ái.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về ái, biết như thật về tập của ái, diệt của ái và diệt đạo của ái như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết như thật về bốn thủ là dục thủ, giới thủ, kiến thủ, ngã thủ, do ái mà có; và ba ái là dục ái, sắc ái, vô sắc ái, do thọ mà có.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về thọ, biết như thật về tập của thọ, diệt của thọ và diệt đạo của thọ.</p>
 <p class="viet">“Thế nào là biết như thật về thọ? Có ba thọ: lạc thọ, khổ thọ và bất lạc bất khổ thọ. Đó là biết như thật về thọ.</p>
 <p class="viet">“Thế nào là biết như thật về tập của thọ? Do xúc mà có thọ. Đó là biết như thật về tập của thọ.</p>
-<span class="kinh-cite">MA 29 - T26 0463b07–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
-</div></div>
+<p class="viet">“Thế nào là biết như thật về diệt của thọ? Do xúc diệt nên thọ diệt. Đó là biết như thật về diệt của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của thọ? Tám chi Thánh đạo từ chánh kiến cho đến chánh định. Đó là biết như thật về diệt đạo của thọ.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về thọ, biết như thật về tập của thọ, diệt của thọ và diệt đạo của thọ như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về xúc, biết như thật về tập của xúc, diệt của xúc và diệt đạo của xúc.</p>
+<p class="viet">“Thế nào là biết như thật về xúc? Có ba xúc: lạc xúc, khổ xúc và bất lạc bất khổ xúc. Đó là biết như thật về xúc.</p>
+<p class="viet">“Thế nào là biết như thật về tập của xúc? Do sáu xứ mà có xúc. Đó là biết như thật về tập của xúc.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của xúc? Sáu xứ diệt tức xúc diệt. Đó là biết như thật về diệt của xúc.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của xúc? Tám chi Thánh đạo từ chánh kiến đến chánh định là tám. Đó là biết như thật về diệt đạo của xúc.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về xúc, biết như thật về tập của xúc, diệt của xúc và diệt đạo của xúc như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kết kinh
+Biết như thật về ba thọ là lạc, khổ, bất lạc bất khổ, do xúc mà có; và ba xúc tương ứng, do sáu xứ mà có.
 
-<div class="kinh"><div class="kinh-head">Vô minh đã dứt - MA 29</div><div class="kinh-body">
-<p class="han">若有比丘無明已盡，明已生，復作何等？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo vô minh dĩ tận, minh dĩ sinh, phục (phúc) tác hà đẳng? ”</p>
-<p class="han">尊者大拘絺羅答曰：「尊者舍梨子！若有比丘無明已盡，明已生，無所復作。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả đại câu hi la đáp viết: “Tôn giả xá lê tử! Nhược hữu Tỳ-kheo vô minh dĩ tận, minh dĩ sinh, vô sở phục (phúc) tác. ”</p>
-<p class="han">尊者舍梨子聞已，歎曰：「善哉！善哉！賢者大拘絺羅！」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử văn dĩ, thán viết: “Thiện tai! Thiện tai! Hiền giả đại câu hi la! ”</p>
-<p class="han">如是，彼二尊更互說義，各歡喜奉行，從坐起去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, bỉ nhị tôn cánh (canh) hỗ thuyết (duyệt, thuế) nghĩa, các hoan hỷ phụng hành (hạnh, hàng, hạng), tùng (thung, tung, tòng, túng, tụng) tọa khởi khứ.</p>
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về sáu xứ, biết như thật về tập của sáu xứ, diệt của sáu xứ và diệt đạo của sáu xứ.</p>
+<p class="viet">“Thế nào là biết như thật về sáu xứ? Nhãn xứ, nhĩ xứ, tỷ xứ, thiệt xứ, thân xứ, ý xứ. Đó là biết như thật về sáu xứ.</p>
+<p class="viet">“Thế nào là biết như thật về tập của sáu xứ? Do danh sắc mà có sáu xứ. Đó là biết như thật về tập của sáu xứ.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của sáu xứ? Danh sắc diệt tức sáu xứ diệt. Đó là biết như thật về diệt của sáu xứ.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của sáu xứ? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của sáu xứ.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về sáu xứ, biết như thật về tập của sáu xứ, diệt của sáu xứ và diệt đạo của sáu xứ như vậy; đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất, đó là có Tỳ-kheo biết như thật về danh sắc, biết như thật về tập của danh sắc, diệt của danh sắc và diệt đạo của danh sắc.</p>
+<p class="viet">“Thế nào là biết như thật về danh sắc? Đó là bốn uẩn phi sắc là danh. Thế nào là biết về sắc? Bốn đại và sắc do bốn đại tạo. Đây là nói về sắc. Trước đó nói về danh, đó là danh sắc. Đó là biết như thật về danh sắc.</p>
+<p class="viet">Thế nào là biết như thật về tập của danh sắc? Do thức mà có danh sắc. Đó là biết như thật về tập của danh sắc.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của danh sắc? Thức diệt tức danh sắc diệt? Đó là biết như thật về diệt của danh sắc.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của danh sắc? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của danh sắc.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về danh sắc, biết như thật về tập của danh sắc, diệt của danh sắc và diệt đạo của danh sắc như vậy; đó là Tỳ-kheo đã thành tựu kiến được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết như thật về sáu xứ do danh sắc mà có; và danh sắc, trong đó danh là bốn uẩn phi sắc, sắc là bốn đại và sắc do bốn đại tạo, do thức mà có.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về thức, biết như thật về tập của thức, diệt của thức và diệt đạo của thức.</p>
+<p class="viet">“Thế nào là biết như thật về thức? Có sáu thức: nhãn thức, nhĩ thức, tỷ thức, thiệt thức, thân thức và ý thức. Đó là biết như thật về thức.</p>
+<p class="viet">“Thế nào là biết như thật về tập của thức? Do hành mà có thức. Đó là biết như thật về tập của thức.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của thức? Hành diệt tức thức diệt. Đó là biết như thật về diệt của thức.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của thức? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của thức.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về thức, biết như thật về tập của thức, diệt của thức và diệt đạo của thức như vậy, đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Hiền giả Đại Câu-hi-la, lại còn có điều nào mà nhân điều đó Tỳ-kheo thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp chăng?”</p>
+<p class="viet">“Có, thưa Tôn giả Xá-lợi-phất. Đó là có Tỳ-kheo biết như thật về hành, biết như thật về tập của hành, diệt của hành và diệt đạo của hành.</p>
+<p class="viet">“Thế nào là biết như thật về hành? Có ba hành: thân hành, khẩu hành và ý hành. Đó là biết như thật về hành.</p>
+<p class="viet">“Thế nào là biết như thật về tập của hành? Do vô minh mà có hành. Đó là biết như thật về tập của hành.</p>
+<p class="viet">“Thế nào là biết như thật về diệt của hành? Vô minh diệt tức hành diệt. Đó là biết như thật về diệt của hành.</p>
+<p class="viet">“Thế nào là biết như thật về diệt đạo của hành? Tám chi Thánh đạo từ chánh kiến cho đến chánh định là tám. Đó là biết như thật về diệt đạo của hành.</p>
+<p class="viet">“Này Tôn giả Xá-lợi-phất, nếu Tỳ-kheo biết như thật về hành, biết như thật về tập của hành, diệt của hành và diệt đạo của hành như vậy, đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh và thể nhập chánh pháp.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nghe rồi khen rằng:</p>
+<p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
+<p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Biết như thật về sáu thức do hành mà có; và ba hành là thân hành, khẩu hành, ý hành, do vô minh mà có. Mỗi lần, Tôn giả Xá-lợi-phất đều khen ngợi và hoan hỷ.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
 <p class="viet">“Hiền giả Đại Câu-hi-la, nếu có Tỳ-kheo mà vô minh đã dứt, minh đã phát sanh, thì vị ấy còn phải làm những gì nữa?”</p>
 <p class="viet">Tôn giả Đại Câu-hi-la trả lời rằng:</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, Tỳ-kheo nào mà vô minh đã dứt, minh đã phát sanh, thì vị ấy không còn gì phải làm nữa.”</p>
@@ -115,8 +322,10 @@ Từ đây mỗi lần đáp đều theo khuôn bốn bước: biết pháp ấy
 <p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
 <p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
 <p class="viet">Hai vị Tôn giả cùng nhau nói về nghĩa như vậy, thảy đều hoan hỷ phụng hành, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">MA 29 - T26 0464b10–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau cùng Tôn giả Xá-lợi-phất hỏi người vô minh đã dứt, minh đã sanh thì còn phải làm gì; Tôn giả Đại Câu-hi-la đáp không còn gì phải làm nữa. Hai vị hoan hỷ rồi đứng dậy ra đi.
 
 ## Giải thích
 

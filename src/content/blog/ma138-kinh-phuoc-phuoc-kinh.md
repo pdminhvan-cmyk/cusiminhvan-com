@@ -40,54 +40,138 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 138 - T26 0645c16–0646c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>)</span>
 </div></div>
 
-## Đừng sợ phước
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phước là lạc - MA 138</div><div class="kinh-body">
-<p class="han">莫畏於福，愛樂意所念。所以者何？福者是說樂。畏於福，不愛樂意所念。所以者何？非福者，是說苦。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mạc úy ư phúc, ái lạc (nhạc, nhạo) ý sở niệm. Sở dĩ giả hà? Phúc giả thị thuyết (duyệt, thuế) lạc. Úy ư phúc, bất ái lạc ý sở niệm. Sở dĩ giả hà? Phi phúc giả, thị thuyết khổ.</p>
-<p class="viet">Đừng sợ hãi phước mà hãy có ý niệm yêu thích. Vì sao vậy? Vì những gì được gọi là phước thì cũng nói là lạc. Sự sợ hãi đối với phước là không có ý niệm yêu thích. Vì sao vậy? Những gì là phi phước được nói là khổ.</p>
-<span class="kinh-cite">MA 138 - T26 0645c18–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-## Bảy năm tu từ tâm
+### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Bảy kiếp thành hoại - MA 138</div><div class="kinh-body">
-<p class="han">我往昔時七年行慈，七返成敗，不來此世，世敗壞時，生晃昱天，世成立時，來下生空梵宮殿中，於彼梵中，作大梵天，餘處千返作自在天王，三十六返作天帝釋，復無量返作剎利頂生王。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã vãng tích thời thất niên hành (hạnh, hàng, hạng) từ, thất phản thành bại, bất lai thử thế, thế bại hoại thời, sinh Hoảng Dục thiên, thế thành lập thời, lai hạ sinh không phạm cung điện trung (trúng), ư bỉ phạm trung, tác đại Phạm thiên, dư xứ (xử) thiên phản tác tự tại thiên vương (vượng), tam thập lục phản tác thiên đế thích, phục (phúc) vô lượng (lương) phản tác Sát-lị đỉnh sinh vương.</p>
-<p class="viet">Thời quá khứ Ta hành từ tâm trong bảy năm mà trải qua bảy lần kiếp thành và kiếp hoại, không tái sanh trong thế gian này. Nếu thời kiếp hoại, Ta sanh lên cõi trời Hoảng dục. Trong thời kiếp thành, Ta tái sanh trở xuống trong cung điện trống không của Phạm thiên và là Đại Phạm thiên trong cõi Phạm thiên đó.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ, Phật bảo các vị Tỳ-kheo:</p>
+<p class="viet">“Đừng sợ hãi phước mà hãy có ý niệm yêu thích. Vì sao vậy? Vì những gì được gọi là phước thì cũng nói là lạc. Sự sợ hãi đối với phước là không có ý niệm yêu thích. Vì sao vậy? Những gì là phi phước được nói là khổ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Xá-vệ, Thế Tôn dạy các Tỳ-kheo đừng sợ hãi phước mà hãy yêu thích, vì phước cũng được gọi là lạc. Những gì phi phước thì được nói là khổ.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Ta nhớ lại trong thời quá khứ, lâu dài tác phước, lâu dài thọ báo mà ý niệm yêu thích. Thời quá khứ Ta hành từ tâm trong bảy năm mà trải qua bảy lần kiếp thành và kiếp hoại, không tái sanh trong thế gian này. Nếu thời kiếp hoại, Ta sanh lên cõi trời Hoảng dục. Trong thời kiếp thành, Ta tái sanh trở xuống trong cung điện trống không của Phạm thiên và là Đại Phạm thiên trong cõi Phạm thiên đó.</p>
 <p class="viet">“Trong những trường hợp khác, ta trải qua một ngàn lần làm Tự Tại Thiên vương, ba mươi sáu lần làm Thiên đế Thích và vô lượng lần làm vua Sát-lị Đảnh Sanh.</p>
-<span class="kinh-cite">MA 138 - T26 0645c21–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ba nghiệp đem lại phước lớn
+Ngài nhớ thuở quá khứ tu từ tâm bảy năm, trải bảy kiếp thành hoại không trở lại thế gian này. Kiếp hoại Ngài sanh trời Hoảng dục, kiếp thành Ngài làm Đại Phạm thiên; Ngài còn một ngàn lần làm Tự Tại Thiên vương, ba mươi sáu lần làm Thiên đế Thích và vô lượng lần làm vua Sát-lị Đảnh Sanh.
 
-<div class="kinh"><div class="kinh-head">Bố thí, điều phục, thủ hộ - MA 138</div><div class="kinh-body">
-<p class="han">是三業果，為三業報，令我今日有大如意足，有大威德，有大福祐，有大威神。一者布施，二者調御，三者守護。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị tam nghiệp quả, vi (vy, vị) tam nghiệp báo, lệnh (linh) ngã kim nhật hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần. Nhất giả bố thí (thi, dị, thỉ), nhị giả điều (điệu) ngự, tam giả thủ hộ.</p>
-<p class="viet">Đó là ba nghiệp quả, là ba nghiệp báo, khiến ta ngày nay có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần: một là bố thí, hai là điều phục, ba là thủ hộ.</p>
-<span class="kinh-cite">MA 138 - T26 0646b14–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
+### Đoạn 3
 
-## Bài tụng: hãy vì mình
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn thớt voi lớn được phủ những đồ cưỡi rất đẹp; dùng các báu bạch châu lạc trang sức, phủ lên voi chúa đầu đàn Vu-sa-hạ.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn con ngựa được phủ lên các thứ đồ cưỡi đẹp. Dùng các báu vàng, bạc, dao lạc để trang sức cho ngựa đầu đàn là ngựa Mao.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn cỗ xe, trang sức bằng bốn loại trang sức, dùng da vằn quý báu đủ màu của các thú như sư tử, cọp, beo, dệt thành đủ loại màu sắc xen lẫn trang sức cho cỗ xe dẫn đầu chạy rất nhanh chóng tên là xe Nhạc thanh.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn thành lớn, giàu có cùng cực, dân chúng đông đúc, lấy vương thành Câu-xá-hòa-đề làm đầu.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn ngôi lầu; có bốn loại lầu báu, làm bằng vàng, bạc, lưu ly và thủy tinh; đứng đầu là Chánh pháp điện.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn ngự tòa; bốn loại tòa báu, bằng vàng, bạc, lưu ly và thủy tinh; trải lên bằng các thứ nệm, chiếu dệt bằng lông năm sắc, phủ lên bằng những gấm, the, sa trun, lụa là; có chăn nệm lót, hai đầu để gối, trải thảm quý bằng da sơn dương.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn chiếc áo song y, áo sơ-ma, áo gấm, áo lụa, áo kiếp bối, áo da sơn dương đen.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn người nữ, thân thể nõn nà, sạch sẽ sáng sủa, sắc đẹp hơn người, không thua chư Thiên, tư dung đoan chánh, ai nhìn cũng sinh ưa thích, trang điểm bằng các thứ vật báu, anh lạc; tất cả đều thuộc dòng Sát-lị. Ngoài ra, những người thuộc dòng khác thì nhiều vô số.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn món ăn, ngày đêm thường dọn ra cho Ta ăn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Mong cầu đại phước hựu - MA 138</div><div class="kinh-body">
-<p class="han">是故當自為，欲求大福祐，當恭敬於法，常念佛法律。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố đương (đáng) tự vi (vy, vị), dục cầu đại phúc hựu, đương cung kính ư pháp, thường niệm Phật pháp luật.</p>
+Khi làm vua Đảnh Sanh, Ngài có tám vạn bốn ngàn voi, ngựa, xe, thành lớn, lầu báu, ngự tòa, áo, người nữ và món ăn. Đứng đầu là voi chúa Vu-sa-hạ, ngựa Mao, xe Nhạc thanh, thành Câu-xá-hòa-đề và Chánh pháp điện.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn món ăn kia, có một món hết sức ngon, sạch sẽ, có vô lượng mùi vị, là món Ta thường ăn.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn người nữ kia có một người thuộc dòng Sát-lị, đoan chánh đẹp đẽ khác thường, hầu hạ Ta.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn song y kia có một chiếc áo song y, hoặc là áo sơ-ma, hoặc áo gấm, hoặc áo lụa, hoặc áo kiếp-bối, hoặc áo da sơn dương đen là Ta thường mặc.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn ngự tòa kia, có một ngự tòa làm bằng vàng, hoặc bạc, hoặc lưu ly, hoặc thủy tinh; đồ trải lên thì dùng những tấm nệm, những chiếc chiếu dệt bằng lông năm sắc; đồ phủ lên thì dùng gấm, the, sa trun, lụa là, có chăn nệm lót, hai đầu để gối, có trải thảm quý bằng da sơn dương, là Ta thường nằm.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn lầu quán kia, có một lầu quán làm bằng vàng, hoặc bạc, hoặc lưu ly, hoặc thủy tinh, tên là Chánh pháp điện, là nơi Ta thường ở.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn thành lớn kia, có một thành giàu có cùng cực, dân chúng đông đúc, gọi là thành Câu-xá-hòa-đề là chỗ ta thường ở.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn cỗ xe kia, có một cỗ được dùng da đủ màu của các thú như sư tử, cọp, beo dệt thành, màu sắc xen kẽ để trang hoàng, chạy rất nhanh chóng, tên là xe Nhạc thanh, Ta thường ngồi lên, đi đến các lầu quán để ngắm nhìn các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn con ngựa kia có một con màu xanh biếc, đầu như chim, gọi là ngựa Mao, là Ta thường cưỡi, đi đến các lầu quán để ngắm các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn thớt voi lớn kia, có một thớt toàn thân trắng toát, bảy chi thảy đều ngay thẳng, gọi là voi chúa Vu-sa-hạ, là Ta thường cưỡi đi đến các lầu quán để ngắm các vườn tược.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nhưng trong mỗi loại tám vạn bốn ngàn ấy, Ngài chỉ thường dùng một: một món ăn, một người nữ hầu hạ, một chiếc áo, một ngự tòa. Ngài cũng chỉ ở một lầu Chánh pháp điện, một thành Câu-xá-hòa-đề, và thường cưỡi một xe Nhạc thanh, một ngựa Mao, một voi Vu-sa-hạ đi ngắm vườn tược.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, bấy giờ Ta nghĩ: ‘Đó là nghiệp quả gì, là nghiệp báo gì, mà ngày nay Ta có đại như ý túc, đại oai đức, đại phước hựu, đại oai thần?’</p>
+<p class="viet">“Này Tỳ-kheo, Ta lại nghĩ: Đó là ba nghiệp quả, là ba nghiệp báo, khiến ta ngày nay có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần: một là bố thí, hai là điều phục, ba là thủ hộ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài tự hỏi do nghiệp quả gì mà có đại như ý túc, đại oai đức, đại phước hựu như vậy. Ngài nhận ra đó là quả của ba nghiệp: bố thí, điều phục và thủ hộ.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Thế Tôn liền nói bài kệ:</p>
+<p class="viet">Quán sát phước báo này,</p>
+<p class="viet">Diệu thiện, nhiều ích lợi.</p>
+<p class="viet">Tỳ-kheo, Ta quá khứ</p>
+<p class="viet">Bảy năm tu từ tâm;</p>
+<p class="viet">Bảy kiếp thành, kiếp hoại,</p>
+<p class="viet">Không tái sinh cõi này.</p>
+<p class="viet">Lúc thế gian hủy hoại,</p>
+<p class="viet">Ta sanh trời Hoảng dục.</p>
+<p class="viet">Lúc thế gian chuyển thành,</p>
+<p class="viet">Ta sanh vào Phạm thiên;</p>
+<p class="viet">Ở đó, Ta Đại phạm.</p>
+<p class="viet">Nghìn sanh, Tự Tại thiên;</p>
+<p class="viet">Ba sáu lần Đế Thích;</p>
+<p class="viet">Vô lượng trăm Đảnh vương.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn nói kệ, nhắc lại phước báo của bảy năm tu từ tâm: bảy kiếp thành hoại không tái sanh cõi này, sanh trời Hoảng dục, làm Đại phạm, Tự Tại thiên, Đế Thích và vô lượng lần làm Đảnh vương.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Sát-lị Đảnh Sanh vương,</p>
+<p class="viet">Tối tôn trong loài người.</p>
+<p class="viet">Đúng pháp, không dao gậy,</p>
+<p class="viet">Thống trị cả thiên hạ.</p>
+<p class="viet">Đúng pháp, không dối trá,</p>
+<p class="viet">Chánh an lạc, dạy dân.</p>
+<p class="viet">Đúng pháp, lần lượt truyền,</p>
+<p class="viet">Khắp tất cả cõi đất.</p>
+<p class="viet">Chỗ giàu sang, nhiều của,</p>
+<p class="viet">Sanh vào chủng tộc ấy;</p>
+<p class="viet">Lúa gạo thảy tràn đầy’</p>
+<p class="viet">Thánh tựu bảy trân bảo.</p>
+<p class="viet">Do các phước lớn ấy,</p>
+<p class="viet">Chỗ sanh đều tự tại.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Làm vua Đảnh Sanh, Ngài thống trị thiên hạ đúng pháp, không dao gậy, không dối trá, dạy dân an lạc. Do phước lớn ấy, sanh nơi nào cũng giàu sang, đủ bảy báu và tự tại.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Chư Phật ngự thế gian,</p>
+<p class="viet">Những điều Phật ấy dạy;</p>
+<p class="viet">Biết điều này kỳ diệu,</p>
+<p class="viet">Thấy thần thông không ít.</p>
+<p class="viet">Ai biết mà không tin,</p>
+<p class="viet">Như vậy sanh trong tối.</p>
 <p class="viet">Vì vậy hãy vì mình</p>
 <p class="viet">Mong cầu đại phước hựu.</p>
 <p class="viet">Hãy cung kính Chánh pháp;</p>
 <p class="viet">Thường niệm Pháp Luật Phật.</p>
-<span class="kinh-cite">MA 138 - T26 0646c06–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_034" target="_blank" rel="noopener">CBETA T0026_034</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Ai biết những điều kỳ diệu chư Phật dạy mà không tin thì như sanh trong tối. Vì vậy hãy vì mình mà cầu đại phước, cung kính Chánh pháp và thường niệm Pháp Luật của Phật.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 138 ¶25</div><div class="kinh-body">
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 138 - T26 0645c16–0646c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma138/vi/tue_sy" target="_blank" rel="noopener">ma138/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

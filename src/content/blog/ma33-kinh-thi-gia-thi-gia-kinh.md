@@ -40,84 +40,198 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 33 - T26 0471c28–0475a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>)</span>
 </div></div>
 
-## Đức Phật cần thị giả
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Lời Đức Phật - MA 33</div><div class="kinh-body">
-<p class="han">是時，世尊告諸比丘：「我今年老，體轉衰弊，壽過埀訖，宜須侍者，汝等見為舉一侍者，令瞻視我可非不可，受我所說，不失其義。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim niên lão, thể chuyển suy tệ, thọ quá thùy ngật, nghi tu thị giả, nhữ đẳng kiến (hiện) vi (vy, vị) cử nhất thị giả, lệnh (linh) chiêm thị ngã khả phi bất khả, thọ ngã sở thuyết (duyệt, thuế), bất thất kỳ nghĩa. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, có các đại đệ tử, là các Tỳ-kheo Trưởng lão Thượng tôn Danh đức, được nhiều người biết đến; đó là Tôn giả Câu-lân-nhã, A-nhiếp-bối, Tôn giả Thích-ca Vương Bạt-đề, Tôn giả Ma-ha-nam Câu-lệ, Tôn giả Hòa-phá, Tôn giả Da-xá, Tôn giả Bân-nậu, Tôn giả Duy-ma-la, Tôn giả Già-hòa-ba-đề, Tôn giả Tu-đà-da, Tôn giả Xá-lợi-phất, Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la, Tôn giả Lệ-ba-đá, Tôn giả Đại Mục-kiền-liên, Tôn giả Đại Ca-diếp, Tôn giả Đại Câu-hi-la, Tôn giả Đại Châu-na, Tôn giả Đại Ca-chiên-diên, Tôn giả Bân-nạu-da-nậu-tả trưởng lão, Tôn giả Da-xá Hành Trù trưởng lão, rất nhiều các vị Tỳ-kheo Trưởng lão Thượng tôn Danh đức, đại đệ tử, được mọi người biết đến, tương tự như vậy, cũng ở thành Vương Xá. Tất cả đều trú gần ngôi nhà lá của Phật.</p>
 <p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo rằng:</p>
 <p class="viet">“Hiện nay tuổi của Ta đã già; thân thể ngày càng suy yếu, tuổi thọ đã quá già rồi, nên Ta cần có thị giả. Các thầy hãy cử cho Ta một thị giả, làm sao để chăm sóc Ta, xứng ý chớ không phải không xứng ý, ghi nhớ lời Ta nói mà không quên mất ý nghĩa.”</p>
-<span class="kinh-cite">MA 33 - T26 0472a09–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+<p class="viet">Lúc ấy Tôn giả Câu-lân-nhã liền từ chỗ ngồi đứng dậy, trịch vai sửa y, chắp tay hướng về Đức Phật thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con xin nguyện hầu hạ, xứng ý chớ không phải không xứng ý, ghi nhớ những lời Ngài nói mà không quên mất ý nghĩa.”</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Này Câu-lân-nhã, thầy cũng tuổi đã già, thân thể ngày càng suy yếu, tuổi thọ đã qua dài rồi. Chính thầy cũng cần có thị giả. Này Câu-lân-nhã, thầy nên lui về chỗ ngồi đi.”</p>
+<p class="viet">Bấy giờ Tôn giả Câu-lân-nhã đảnh lễ chân Phật rồi lui về chỗ ngồi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu-lân-nhã xin hầu trước. Đức Phật bảo: thầy cũng đã già, chính thầy cũng cần người chăm sóc, hãy về chỗ. Lần lượt các vị khác, đến trưởng lão Da-xá, đều được trả lời như vậy. Tôn giả Mục-kiền-liên nhập định, quán tâm chúng Tỳ-kheo, biết ý Phật đặt vào Tôn giả A-nan, rồi cùng các Tỳ-kheo đến khuyên.
+Đức Thế Tôn nói Ngài đã già yếu nên cần một thị giả xứng ý, ghi nhớ lời dạy không quên. Tôn giả Câu-lân-nhã xin nhận việc ấy, nhưng Đức Thế Tôn bảo Tôn giả cũng đã già, chính Tôn giả cũng cần thị giả.
 
-## A-nan từ chối, rồi đặt ba điều nguyện
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Voi chúa sáu mươi tuổi và hoa Ưu-đàm - MA 33</div><div class="kinh-body">
-<p class="han">尊者阿難白曰：「尊者大目乾連！我不堪任奉侍世尊。所以者何？諸佛世尊難可難侍謂為侍者。尊者大目乾連！猶如王大雄象，年滿六十，憍發力盛，牙足體具，難可難近謂為看視也。尊者大目乾連！如來、無所著、等正覺亦復如是，難可難近謂為侍者。尊者大目乾連！我以是故，不任侍者。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan bạch viết: “Tôn giả Đại Mục-kiền-liên! Ngã bất kham nhậm phụng thị Thế Tôn. Sở dĩ giả hà? Chư Phật Thế Tôn nan (nạn) khả nan thị vị vi (vy, vị) thị giả. Tôn giả Đại Mục-kiền-liên! Do như vương (vượng) đại hùng tượng, niên mãn lục thập, kiêu phát lực thịnh, nha túc thể cụ, nan khả nan cận vị vi khán thị dã. Tôn giả Đại Mục-kiền-liên! Như Lai, vô sở trước (trứ), đẳng chính giác (giáo) diệc phục (phúc) như thị, nan khả nan cận vị vi thị giả. Tôn giả Đại Mục-kiền-liên! Ngã dĩ thị cố, bất nhậm thị giả. ”</p>
-<p class="han">尊者大目乾連復語曰：「賢者阿難！聽我說喻，智者聞喻，即解其義。賢者阿難！猶如優曇鉢華，時生於世，賢者阿難！如來、無所著、等正覺亦復如是，時時出世。賢者阿難！汝可速為世尊侍者，瞿曇當得大果。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Đại Mục-kiền-liên phục (phúc) ngữ viết: “Hiền giả A-nan! Thính ngã thuyết (duyệt, thuế) dụ, trí giả văn dụ, tức giải (giới, giái) kỳ nghĩa. Hiền giả A-nan! Do như ưu đàm bát hoa, thời sinh ư thế, hiền giả A-nan! Như Lai, vô sở trước (trứ), đẳng chính giác (giáo) diệc phục như thị, thời thời xuất thế. Hiền giả A-nan! Nhữ khả tốc vi (vy, vị) Thế Tôn thị giả, Cù-đàm đương (đáng) đắc đại quả. ”</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Cũng như vậy, lần lượt Tôn giả A-nhiếp-bối, Tôn giả Thích-ca Vương Bạt-đề, Tôn giả Ma-ha-nam Câu-lệ, Tôn giả Hòa-phá, Tôn giả Da-xá, Tôn giả Bân-nậu, Tôn giả Duy-ma-la, Tôn giả Già-hòa-ba-đề, Tôn giả Tu-đà-da, Tôn giả Xá-lợi-phất, Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la, Tôn giả Lệ-bà-đá, Tôn giả Đại Mục-kiền-liên, Tôn giả Đại Ca-diếp, Tôn giả Đại Câu-hi-la, Tôn giả Đại Châu-na, Tôn giả Đại Ca-chiên-diên, Tôn giả Bân-nậu-da-nậu-tả trưởng lão.</p>
+<p class="viet">Tôn giả Da-xá Hành Trù Trưởng lão rời chỗ ngồi đứng dậy, trịch vai sửa áo, chắp tay hướng về Đức Phật thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con xin nguyẹân hầu hạ xứng ý chớ không phải không xứng ý, ghi nhớ những lời Ngài dạy mà không quên ý nghĩa.”</p>
+<p class="viet">Đức Thế Tôn bảo rằng:</p>
+<p class="viet">“Này Da-xá, thầy cũng tuổi đã già, thân thể ngày càng suy yếu, tuổi thọ đã qua dài rồi. Chính thầy cũng cần có thị giả. Này Da-xá, thầy nên lui về chỗ ngồi đi.”</p>
+<p class="viet">Tôn giả Da-xá lạy dướic chân Phật rồi quay về chỗ ngồi.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Lần lượt các vị Trưởng lão khác đều xin, và đến Tôn giả Da-xá cũng vậy; Đức Thế Tôn đều bảo các vị đã già, hãy trở về chỗ ngồi.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên đang ở trong đại chúng ấy liền suy nghĩ như vầy: ‘Đức Thế Tôn muốn tìm vị nào làm thị giả? Ý nghĩ đặt vào Tỳ-kheo nào? Muốn cho ai chăm sóc Ngài, xứng ý chớ không phải không xứng ý, và ghi nhớ những lời Ngài dạy mà không quên mất nghĩa? Có lẽ ta nên nhập định như thế để quan sát tâm của chúng Tỳ-kheo’. Tôn giả Đại Mục-kiền-liên liền nhập định như thế, biết Thế Tôn muốn chọn Hiền giả A-nan làm thị giả, ý Ngài đặt vào A-nan, muốn A-nan chăm sóc, xứng ý chớ không phải không xứng ý, ghi nhớ lời dạy mà không quên ý nghĩa.</p>
+<p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên liền xuất định, thưa với chúng Tỳ-kheo rằng:</p>
+<p class="viet">“Chư Hiền biết không, Đức Thế Tôn muốn chọn Hiền giả A-nan làm thị giả. Ý Ngài đặt vào A-nan; muốn A-nan chăm sóc, xứng ý chớ không phải là không xứng ý, ghi nhớ lời dạy mà không quên ý nghĩa. Bây giờ chúng ta nên cùng nhau đến chỗ Hiền giả A-nan khuyến dụ thầy ấy làm thị giả của Thế Tôn.”</p>
+<p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên và các Tỳ-kheo cùng nhau đến chỗ Tôn giả A-nan, chào hỏi xong rồi ngồi sang một bên. Tôn giả Đại Mục-kiền-liên sau khi ngồi xuống, nói rằng:</p>
+<p class="viet">“Hiền giả A-nan, thầy có biết không, Đức Thế Tôn muốn chọn thầy làm thị giả; ý Ngài đặt vào A-nan, muốn A-nan chăm sóc Ngài, vì thầy xứng ý Ngài chớ không phải không xứng ý, ghi nhớ lời dạy của Ngài mà không quên mất ý nghĩa.</p>
+<p class="viet">“A-nan, cũng như ngoài thôn xóm không bao xa, có một tòa lâu đài to lớn, cửa sổ mở ra ở phía Đông; khi mặt trời mọc lên, ánh sáng sẽ rọi thẳng vào vách phía Tây. Này Hiền giả A-nan, Đức Thế Tôn cũng vậy, muốn chọn A-nan làm thị giả, ý Ngài đặt vào A-nan, muốn A-nan chăm sóc Ngài, xứng ý chớ không phải không xứng ý, ghi nhớ lời dạy của Ngài mà không quên mất ý nghĩa. Này Hiền giả A-nan, bây giờ thầy nên làm thị giả Đức Thế Tôn.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả Đại Mục-kiền-liên nhập định quán biết Đức Thế Tôn muốn chọn A-nan. Tôn giả cùng chúng Tỳ-kheo đến khuyên Tôn giả A-nan, ví ý Đức Thế Tôn hướng về A-nan như ánh mặt trời qua cửa sổ phía Đông rọi thẳng vào vách phía Tây.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giảû A-nan thưa rằng:</p>
 <p class="viet">“Bạch Tôn giả Đại Mục-kiền-liên, tôi không thể lãnh trách nhiệm hầu hạ Đức Thế Tôn nổi. Vì sao thế? Vì với các Đức Phật Thế Tôn khó xứng ý, khó hầu hạ, nghĩa là khó làm thị giả. Tôn giả Đại Mục-kiền-liên, cũng như đối với một con voi rất hùng mạnh, đã hơn sáu mươi tuổi, kiêu ngạo, sức mạnh cường thạnh, đủ ngà, đủ vóc, khó làm xứng ý, khó thân cận; nghĩa là khó coi sóc.</p>
 <p class="viet">“Thưa Tôn giả Đại Mục-kiền-liên, với Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, cũng như vậy, khó xứng ý, khó thân cận; nghĩa là khó làm thị giả. Thưa Tôn giả Đại Mục-kiền-liên, vì vậy tôi không thể lãnh trách nhiệm làm thị giả được.”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên, nói rằng:</p>
 <p class="viet">“Này Hiền giả A-nan, thầy hãy nghe tôi nói ví dụ, người có trí nghe ví dụ liền hiểu ý nghĩa của nó. Này Hiền giả A-nan, cũng như hoa Ưu-đàm-bát-la thỉnh thoảng mới xuất hiện thế gian. Này Hiền giả A-nan, Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác cũng lại như vậy. Tỉnh thoảng mới xuất thế. Này Hiền giả A-nan, thầy nên mau làm thị giả Đức Thế Tôn rồi sẽ được kết quả lớn.”</p>
-<span class="kinh-cite">MA 33 - T26 0472b22–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Ba điều nguyện - MA 33</div><div class="kinh-body">
-<p class="han">若世尊與我三願者，我便然可為佛侍者。云何為三？我願不著佛新故衣，願不食別請佛食，願不非時見佛。尊者大目乾連！若世尊與我此三願者，如是我便為佛侍者。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Thế Tôn dữ ngã tam nguyện giả, ngã tiện nhiên khả vi (vy, vị) Phật thị giả. Vân hà vi tam? Ngã nguyện bất trước (trứ) Phật tân cố y, nguyện bất thực (tự) biệt thỉnh Phật thực, nguyện bất phi thời kiến (hiện) Phật. Tôn giả Đại Mục-kiền-liên! Nhược Thế Tôn dữ ngã thử tam nguyện giả, như thị ngã tiện vi Phật thị giả. ”</p>
-<p class="viet">nếu Đức Thế Tôn chấp thuận ba điều nguyện của tôi thì tôi mới có thể làm thị giả. Những gì là ba? Tôi nguyện không đắp y của Thế Tôn, dù cũ hay mới. Nguyện không ăn thực phẩm biệt thỉnh của Phật. Nguyện không gặp Thế Tôn phi thời. Thưa Tôn giả Đại Mục-kiền-liên, nếu Đức Thế Tôn cho phép tôi nguyện ba điều ấy, tôi mới làm thị giả Đức Thế Tôn.”</p>
-<span class="kinh-cite">MA 33 - T26 0472c05–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+Tôn giả A-nan từ chối vì chư Phật khó xứng ý, khó hầu hạ. Tôn giả Đại Mục-kiền-liên ví Như Lai xuất hiện hiếm như hoa Ưu-đàm-bát-la để khuyên.
 
-Nghe Mục-kiền-liên thưa lại, Đức Phật nói A-nan <span class="han">聰明智慧，豫知當有譏論</span> <span class="hanviet-inline">(thông minh trí tuệ, dự tri đương (đáng) hữu ky luận)</span>: biết trước sẽ có người chê "A-nan hầu Phật vì y, vì ăn". Ngài gọi đó là pháp chưa từng có của A-nan, rồi kể thêm: A-nan khéo biết lúc nào nên và không nên gặp Như Lai, biết người nào có thể đàm luận với Như Lai, biết món ăn nào hợp với Như Lai.
+### Đoạn 5
 
-## Hai mươi lăm năm hầu Phật
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan lại bạch:</p>
+<p class="viet">“Thưa Tôn giả Đại Mục-kiền-liên, nếu Đức Thế Tôn chấp thuận ba điều nguyện của tôi thì tôi mới có thể làm thị giả. Những gì là ba? Tôi nguyện không đắp y của Thế Tôn, dù cũ hay mới. Nguyện không ăn thực phẩm biệt thỉnh của Phật. Nguyện không gặp Thế Tôn phi thời. Thưa Tôn giả Đại Mục-kiền-liên, nếu Đức Thế Tôn cho phép tôi nguyện ba điều ấy, tôi mới làm thị giả Đức Thế Tôn.”</p>
+<p class="viet">Bấy giờ, sau khi khuyên Tôn giả A-nan làm thị giả rồi, Tôn giả Đại Mục-kiền-liên đứng dậy đi quanh Tôn giả A-nan rồi trở về. Đi đến chỗ Đức Phật, Tôn giả cúi đầu đảnh lễ chân Phật, rồi ngồi sang một bên, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã khuyến dụ Hiền giả A-nan làm thị giả Phật. Bạch Thế Tôn, Hiền giả A-nan xin nơi Phật ba lời nguyện, nói rằng: ‘Những gì là ba? Nguyện không đắp y của Thế Tôn, dù cũ hay mới; nguyện không ăn thực phẩm biệt thỉnh của Phật; nguyện không gặp Thế Tôn phi thời. Thưa Tôn giả Đại Mục-kiền-liên, nếu Đức Thế Tôn cho phép tôi nguyện ba điều ấy, tôi mới làm thị giả Đức Thế Tôn.’”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Phần giữa kinh là một chuỗi lời A-nan tự nói, mỗi lời kết bằng câu "đó là pháp vị tằng hữu": hầu Phật hai mươi lăm năm không khởi tâm cống cao, chưa từng gặp Phật phi thời, chỉ bị quở một lần mà lỗi ấy cũng vì người khác; thọ tám vạn pháp tụ không quên, không thọ pháp từ ai khác, và thọ pháp <span class="han">但欲自御自息，自般涅槃故</span> <span class="hanviet-inline">(đãn dục tự ngự tự tức, tự bát-niết-bàn cố)</span>. Trước câu hỏi dồn của Xá-lợi-phất, A-nan đáp hai mươi lăm năm chưa từng khởi dục tâm, vì luôn có lòng hổ thẹn với Phật và các bậc phạm hạnh. Đức Phật dạy A-nan cách nằm như sư tử, và từ đó A-nan không nằm nghiêng trái nữa.
+Tôn giả A-nan xin ba điều nguyện: không đắp y của Thế Tôn, không ăn thực phẩm biệt thỉnh của Phật, không gặp Thế Tôn phi thời. Tôn giả Đại Mục-kiền-liên đến bạch lại với Đức Phật.
 
-<div class="kinh"><div class="kinh-head">Hai mươi lăm năm hầu Phật - MA 33 ¶34</div><div class="kinh-body">
-<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi thọ tám vạn pháp tụ từ Đức Như Lai, chưa hề thọ pháp từ người khác.”</p>
-<span class="kinh-cite">MA 33 - T26 0471c28–0475a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>)</span>
-</div></div>
+### Đoạn 6
 
-## Bên hai cây sa-la
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn nói:</p>
+<p class="viet">“Này Đại Mục-kiền-liên, Tỳ-kheo A-nan thông minh trí tuệ, biết trước sẽ có những lời hiềm tỵ, hoặc có vị đồng phạm hạnh sẽ nói như vầy: ‘Tỳ-kheo A-nan vì y áo nên hầu hạ Đức Thế Tôn’. Này Đại Mục-kiền-liên, Tỳ-kheo A-nan thông minh trí tuệ, biết trước sẽ có những lời hiềm tỵ hoặc các đồng phạm hạnh, nói như vầy: ‘Tỳ-kheo A-nan vì y áo nên hầu hạ Đức Thế Tôn’; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">“Này Đại Mục-kiền-liên, Tỳ-kheo A-nan thông minh trí tuệ, biết trước sẽ có những lời hiềm tỵ, hoặc có vị đồng phạm hạnh sẽ nói như vầy: ‘Tỳ-kheo A-nan vì đồ ăn nên hầu hạ Đức Thế Tôn’. Này Đại Mục-kiền-liên, Tỳ-kheo A-nan thông minh trí tuệ, dự đoán sẽ có những lời hiềm tỵ hoặc các đồng phạm hạnh nói như vầy: ‘Tỳ-kheo A-nan vì đồ ăn nên hầu hạ Đức Thế Tôn’; đó là pháp vị tằêng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">“Này Đại Mục-kiền-liên, Tỳ-kheo A-nan khéo biết thời, khéo phân biệt được thời, biết lúc nào là thời nên đến gặp Như Lai, lúc nào không phải là thời đến gặp Như Lai; biết lúc nào là thời chúng Tỳ-kheo và chúng Tỳ-kheo-ni nên đến gặp Như Lai, lúc nào không phải là thời chúng Tỳ-kheo và chúng Tỳ-kheo-ni nên đến gặp Như Lai; biết lúc nào là thời chúng Ưu-bà-tắc và chúng Ưu-bà-di nên đến gặp Như Lai, lúc nào không phải là thời chúng Ưu-bà-tắc và chúng Ưu-bà-di nên đến gặp Như Lai; biết lúc nào các hàng Sa-môn, Bà-la-môn, dị học nên đến gặp Như Lai, biết lúc nào các hàng Sa-môn, Bà-la-môn, dị học không nên đến gặp Như Lai; biết lúc nào các hàng Sa-môn, Bà-la-môn, dị học không nên đến gặp Như Lai; biết các hàng Sa-môn, Bà-la-môn, dị học nào có thể bàn luận với Như Lai; biết các hàng Sa-môn, Bà-la-môn, dị học nào không thể bàn luận với Như Lai; biết thức ăn loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ an ổn, có lợi ích, loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ không được an ổn, có lợi ích; thức ăn loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ được biẹân tài thuyết pháp. Biết thức ăn loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ không được biện tài thuyết pháp; đó là pháp vị tằêng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">“Này Đại Mục-kiền-liên, mặc dù Tỳ-kheo A-nan không có tha tâm trí, nhưng có thể khéo biết trước được Như Lai sẽ thuyết pháp cho ai khi Như Lai rời tĩnh tọa đứng dậy vào buổi xế, hôm nay Như Lai sẽ làm như vậy, sẽ có hiện pháp lạc trụ như vậy, nhận xét đúng lời Ngài nói, chắc thật không thể sai khác. Đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Lúc Đức Phật sắp nhập Niết-bàn ở Câu-thi-na, Tôn giả A-nan cầm quạt hầu, lau nước mắt, nghĩ rằng từ nay chư Tỳ-kheo bốn phương không còn được đến lễ Phật. Đức Phật gọi Tôn giả A-nan đến:
+Đức Thế Tôn khen A-nan thông minh, biết trước những lời hiềm nghi rằng mình hầu Phật vì y áo, vì đồ ăn. A-nan khéo biết thời gặp Như Lai, và tuy không có tha tâm trí vẫn khéo biết trước Như Lai sẽ làm gì.
 
-<div class="kinh"><div class="kinh-head">Không thị giả nào hơn A-nan - MA 33</div><div class="kinh-body">
-<p class="han">阿難！汝勿啼泣，亦莫憂慼。所以者何？阿難！汝奉侍我，身行慈，口、意行慈，初無二心，安樂無量，無邊無限。阿難！若過去時，諸如來、無所著、等正覺有奉侍者，無勝於汝。阿難！若未來諸如來、無所著、等正覺有奉侍者，亦無勝汝。阿難！我今現在如來、無所著、等正覺，若有侍者，亦無勝汝。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Nhữ vật đề khấp, diệc mạc ưu thích. Sở dĩ giả hà? A-nan! Nhữ phụng thị ngã, thân hành (hạnh, hàng, hạng) từ, khẩu, ý hành từ, sơ vô nhị tâm, an lạc (nhạc, nhạo) vô lượng (lương), vô biên vô hạn. A-nan! Nhược quá khứ thời, chư Như Lai, vô sở trước (trứ), đẳng chính giác (giáo) hữu phụng thị giả, vô thắng ư nhữ. A-nan! Nhược vị lai chư Như Lai, vô sở trước, đẳng chính giác hữu phụng thị giả, diệc vô thắng nhữ. A-nan! Ngã kim hiện tại Như Lai, vô sở trước, đẳng chính giác, nhược hữu thị giả, diệc vô thắng nhữ.</p>
-<p class="viet">“Này A-nan, ngươi chớ khóc lóc, cũng chớ buồn rầu. Vì sao vậy? Này A-nan, ngươi hầu hạ Ta, thân hành từ hòa, khẩu và ý hành từ hòa, chưa từng có hai lòng, an lạc vô lường, vô biên, vô hạn. Này A-nan, nếu các Như Lai, Vô Sở Trước, Đẳng Chánh Giác, trong đời quá khứ, có người thị giả nào hầu hạ cũng không thể hơn ngươi được. Này A-nan, nếu các Như Lai, Vô Sở Trước, Đẳng Chánh Giác, trong đời vị lai, có người thị giả nào hầu hạ cũng không thể hơn ngươi được. Này A-nan, Ta, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, trong đời hiện tại, nếu có người nào làm thị giả, cũng không thể hơn ngươi được.</p>
-<span class="kinh-cite">MA 33 - T26 0474b01–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
+### Đoạn 7
 
-## A-nan chứng quả
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Khi Tôn giả A-nan nói như vầy: ‘Thưa Chư Hiền, tôi đã hầu Đức Thế Tôn đã hai mươi lăm năm, nếu do đó mà khởi tâm cống cao, không thể có sự kiện như vậy’. Tôn giả A-nan nói như thế; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi đã hầu Đức Thế Tôn trong hai mươi lăm năm, cho đến nay chưa hề gặp Đức Thế Tôn phi thời.” Tôn giả A-nan nói như thế; đó là pháp vị tằêng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi đã hầu Đức Thế Tôn trong hai mươi lăm năm, chưa từng một lần bị Phật khiển trách, trừ có một lỗi, lỗi đó cũng vì người khác.” Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa từ Đức Như Lai, thọ trì không quên; nếu nhân điều đó mà khởi cống cao, sự kiện như vậy không thể có.” Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi thọ tám văn pháp tụ từ Đức Như Lai, chưa hỏi lần thứ hai, trừ có một câu, câu ấy như vậy cũng không dễ. Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi thọ tám vạn pháp tụ từ Đức Như Lai, chưa hề thọ pháp từ người khác.” Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, tôi thọ tám vạn pháp tụ từ Đức Như Lai, khởi đầu chưa có tâm này, rằng ‘Tôi thọ trì pháp ấy để dạy lại người khác’. Này Chư Hiền, tôi chỉ muốn tự chế ngự, tự tịch tịnh, tự Bát-niết-bàn thôi.” Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, có điều rất kỳ lạ này. Đó là có bốn bộ chúng đi đến chỗ tôi để nghe pháp. Nếu tôi vì thế mà khởi cống cao, điều ấy không thể có được. Tôi cũng không hề tác ý trước rằng: ‘Nếu có ai đến hỏi, ta sẽ trả lời như vầy’. Này Chư Hiền, tôi ngay trên chỗ ngồi tùy theo nghĩa người kia hỏi mà trả lời.” Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy: “Thưa Chư Hiền, có điều rất kỳ lạ này. Đó là có số đông Sa-môn, Bà-la-môn, Dị học đến hỏi tôi sự việc gì, nếu vì thế mà tôi sợ sệt, hãi hùng, lông tóc dựng đứng; không thể có sự kiện ấy. Tôi cũng không hề tác ý trước rằng: ‘Nếu có ai đến hỏi, ta sẽ trả lời như vầy’. Này Chư Hiền, tôi ngay trên chỗ ngồi tùy theo nghĩa người kia hỏi mà trả lời.” Tôn giả A-nan nói như vậy; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Sau khi Phật nhập diệt không lâu, Tôn giả Kim Cang Tử nhập định thấy Tôn giả A-nan vẫn còn là bậc hữu học, liền nói bài kệ nhắc Tôn giả A-nan vào rừng thiền định. Tôn giả A-nan nghe theo, sống một mình, tinh tấn:
+Kinh ghi các pháp vị tằng hữu của Tôn giả A-nan: hầu Phật hai mươi lăm năm không khởi cống cao, chưa gặp Phật phi thời, chỉ bị quở một lần vì người khác; thọ tám vạn pháp tụ từ Như Lai, chỉ để tự chế ngự; bốn chúng đến nghe pháp không cống cao, ngoại đạo đến hỏi không sợ hãi.
 
-<div class="kinh"><div class="kinh-head">Chưa đặt đầu xuống gối - MA 33</div><div class="kinh-body">
-<p class="han">我坐床上，下頭未至枕頃，便斷一切漏，得心解脫。』若尊者阿難作此說，是謂尊者阿難未曾有法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tọa sàng thượng, hạ đầu vị chí chẩm khoảnh, tiện đoạn nhất thiết lậu, đắc tâm giải (giới, giái) thoát. ”nhược tôn giả A-nan tác thử thuyết (duyệt, thuế), thị vị tôn giả A-nan vị tằng hữu pháp.</p>
-<p class="han">尊者阿難復作是說：『諸賢！我當結加趺坐而般涅槃。』尊者阿難便結加趺坐而般涅槃。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan phục (phúc) tác thị thuyết (duyệt, thuế): “Chư hiền! Ngã đương (đáng) kết gia phu tọa nhi bát-niết-bàn. ”tôn giả A-nan tiện kết gia phu tọa nhi bát-niết-bàn.</p>
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lại nữa, có một thời, Tôn giả Xá-lợi-phất, Tôn giả Đại Mục-kiền-liên, Tôn giả A-nan trú tại nước Xá-vệ, trong núi Bà-la-la. Bấy giờ Tôn giả Xá-lợi-phất hỏi rằng: “Này Hiền giả A-nan, thầy hầu hạ Đức Phật cho đến nay là hai mươi lăm năm, thầy nhớ có lần nào khởi dục tâm không?”</p>
+<p class="viet">Tôn giả A-nan thưa rằng:</p>
+<p class="viet">“Thưa Tôn giả Xá-lợi-phất, tôi còn là hàng hữu học chưa ly dục.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Này Hiền giả A-nan, tôi không hỏi thầy là bậc hữu học hay vô học. Tôi chỉ hỏi, trong hai mươi lăm năm qua hầu hạ Đức Thế Tôn, thầy nhớ có lần nào khởi dục tâm không?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất ba lần lặp lại câu hỏi:</p>
+<p class="viet">“Này Hiền giả A-nan, hai mươi lăm năm qua thầy hầu hạ Đức Thế Tôn, thầy nhớ có lần nào khởi dục tâm không?”</p>
+<p class="viet">Tôn giả A-nan cũng ba lần lặp lại câu trả lời rằng:</p>
+<p class="viet">“Thưa Tôn giả Xá-lợi-phất, tôi còn là hàng hữu học chưa ly dục.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất lại hỏi rằng:</p>
+<p class="viet">“Này Hiền giả A-nan, tôi không hỏi thầy là bậc hữu học hay vô học. Tôi chỉ hỏi, trong hai mươi lăm năm qua hầu hạ Đức Thế Tôn, thầy nhớ có lần nào khởi dục tâm không?”</p>
+<p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên nói rằng:</p>
+<p class="viet">“Này Hiền giả A-nan, đáp nhanh đi, đáp nhanh đi, này A-nan, thầy đừng quấy rầy Thượng tôn Trưởng lão.”</p>
+<p class="viet">Lúc đó Tôn giả A-nan trả lời rằng:</p>
+<p class="viet">“Thưa Tôn giả Xá-lợi-phất, hai mươi lăm năm qua, tôi đã hầu hạ Đức Phật, tôi nhớ lại chưa hề có lần nào phát khởi dục tâm. Vì sao vậy? Vì tôi thường hướng đến Thế Tôn và các vị đồng phạm hạnh với tâm niệm hổ thẹn.” Tôn giả A-nan nói như thế; đó là pháp vị tăng hữu của Tôn giả A-nan.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn giả Xá-lợi-phất ba lần hỏi trong hai mươi lăm năm A-nan có khởi dục tâm không; A-nan ba lần đáp mình còn là hữu học. Được Tôn giả Mục-kiền-liên nhắc, A-nan đáp chưa từng khởi dục tâm, vì luôn hướng về Thế Tôn và đồng phạm hạnh với tâm cung kính.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lại nữa, có một thời Đức Thế Tôn trú thành Vương Xá, trú trong Nham sơn. Bấy giờ Thế Tôn bảo rằng:</p>
+<p class="viet">“Này A-nan, ngươi nên nằm như cách nằm của sư tử.”</p>
+<p class="viet">Tôn giả A-nan bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, sư tử, chúa tể của loài thú, nằm theo cách nào?”</p>
+<p class="viet">Đức Thế Tôn đáp:</p>
+<p class="viet">“Này A-nan, sư tử, chúa tể của loài thú, ban ngày đi tìm ăn, xong rồi vào hang; khi muốn ngủ, bốn chân xếp chồng lên nhau, ngay đuôi ra sau, nằm bằng hông bên phải; qua đêm đến sáng hôm sau, quay lại sau nhìn thân thể. Nếu sư tử chúa tể của loài thú, mà thân thể không ngay thẳng, thì khi thấy rồi, nó không vui. Nếu sư tử chúa tể của loài thú, mà thân thể được ngay ngắn khắp mọi phía, thì khi thấy rồi nó liền vui mừng. Nó từ chỗ nằm đứng dậy, ở trong hang đi ra; đi ra rồi gầm gừ; gầm gừ rồi tự ngắm thân thể; tự ngắm thân thể rồi nhìn khắp bốn hướng, xoay nhìn khắp bốn hướng rồi liền rống lên ba lần, rống ba lần rồi liền đi tìm ăn. Cách thức nằm của sư tử chúa là như vậy.”</p>
+<p class="viet">Tôn giả A-nan bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, cách thức nằm của sư tử, chúa tể của loài thú, là như vậy. Còn cách nằm của Tỳ-kheo phải như thế nào?”</p>
+<p class="viet">Đức Thế Tôn đáp rằng:</p>
+<p class="viet">“Này A-nan, nếu Tỳ-kheo sống nơi thôn ấp, khi đêm đã qua, vào lúc sáng sớm, khoác y ôm bát, đi vào thôn khất thực, khéo hộ trì thân thể, nhiếp thủ các căn, trụ với chánh niệm. Vị ấy từ thôn ấp khất thực xong, xếp y cất bát, rửa sạch tay chân, vắt Ni-sư-đàn lên vai đi đến chỗ rừng vắng, hoặc đến dưới bóng cây, hoặc vào trong nhà trống, hoặc kinh hành, hoặc tọa thiền, tịnh trừ những pháp chướng ngại trong tâm. Ban ngày hoặc kinh hành hoặc tọa thiền để tịnh trừ những pháp chướng ngại trong tâm rồi. Lại vào đầu hôm hoặc kinh hành, hoặc tọa thiền, để tịnh trừ những pháp chướng ngại trong tâm. Sau khi hoặc kinh hành, hoặc tọa thiền để tịnh trừ những pháp chướng ngại trong tâm vào lúc đầu hôm rồi, đến nữa đêm đi vào tĩnh thất để nằm, xếp làm tư uất-đa-la-tăng, trải lên giường, gấp y tăng-già-lê làm gối, nằm xuống phía hông bên phải, hai chân xếp chồng lên nhau, buộc ý vào ấn tượng ánh sáng, chánh niệm, chánh trí, hằng hướng tâm niệm đến ý tưởng sẽ trỗi dậy. Sau đêm ấy liền nhanh chóng ngồi dậy, hoăc kinh hành, hoặc tọa thiền, để tịnh trừ những pháp chướng ngại trong tâm. Như thế là pháp nằm như sư tử của Tỳ-kheo.”</p>
+<p class="viet">Tôn giả A-nan bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, cách nằm như sư tử của Tỳ-kheo là như vậy.”</p>
+<p class="viet">Tôn giả A-nan lại nói như vầy:</p>
+<p class="viet">“Này Chư Hiền, Đức Thế Tôn dạy tôi cách nằm giống như sư tử; từ đó trở đi chưa hề có lần nào tôi nằm nghiêng về bên hông trái.” Tôn giả A-nan nói như thế;đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Vương Xá, Đức Thế Tôn dạy A-nan cách nằm như sư tử: nằm hông bên phải, chân xếp chồng, chánh niệm. Từ đó A-nan chưa hề nằm nghiêng bên trái; đó là pháp vị tằng hữu.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lại nữa, có thời Đức Thế Tôn trú Câu-thi-na-kiệt, trụ trong rừng Sa-la của Hòa-bạt-đan Lực sĩ. Bấy giờ là lúc tối hậu, Thế Tôn sắp nhập Bát-niết-bàn, Ngài bảo rằng: ‘Này A-nan, ngươi hãy đi đến giữa hai cây Song thọ, trải giường đầu quay về hướng Bắc, cho Như Lai. Nửa khuya đêm nay Như Lai sẽ Bát-niết-bàn.”</p>
+<p class="viet">Tôn giả A-nan vâng lời dạy của Như Lai, liền đến giữa hai cây Song thọ trải giường nằm, đầu quay về hướng Bắc cho Đức Như Lai. Trải giường rồi trở về nơi Đức Phật, cúi đầu lễ chân Phật, đứng sang một bên, thưa rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã trải giường nằm, đầu quay hướng Bắc, cho Đức Như Lai, ở giữa hai cây Song thọ. Kính mong Đức Thế Tôn tự nên biết thời.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn dẫn Tôn giả A-nan đến giữa hai cây Song thọ, xếp làm tư uất-đà-la-tăng trải lên giường, gấp y tăng-già-lê làm gối, nằm về hướng hông bên phải, hai chân xếp chồng lên nhau. Lúc tối hậu sắp Bát-niết-bàn, Tôn giả A-nan quạt hầu Phật, đưa tay gạt nước mắt, rồi nghĩ như vầy: ‘Trước kia, có chúng Tỳ-kheo ở các nơi muốn đến thăm viếng Đức Thế Tôn để cúng dường lễ bái, họ đều có thể tùy lúc mà được thăm viếng Đức Thế Tôn để lễ bái cúng dường. Nếu nghe Đức Thế Tôn đã Bát-niết-bàn, họ sẽ không còn đến để được thăm viếng Đức Thế Tôn mà cúng dường lễ bái. Ta cũng không còn tùy lúc mà thăm viếng Đức Thế Tôn để cúng dường lễ bái’.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn hỏi các Tỳ-kheo rằng:</p>
+<p class="viet">“Tỳ-kheo A-nan bây giờ ở đâu?”</p>
+<p class="viet">Lúc ấy các Tỳ-kheo bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, Tôn giả A-nan đang cầm quạt hầu Phật, đưa tay gạt nước mắt rồi nghĩ thế này: ‘Trước kia, có chúng Tỳ-kheo ở các nơi muốn đến thăm viếng Đức Thế Tôn để cúng dường lễ bái, thì đều có thể tùy lúc mà được thăm viếng Đức Thế Tôn để lễ bái cúng dường. Nếu họ nghe Đức Thế Tôn đã Bát-niết-bàn thì họ sẽ không còn đến để được thăm viếng Đức Thế Tôn mà cúng dường lễ bái. Ta cũng không còn tùy lúc mà thăm viếng Đức Thế Tôn để cúng dường lễ bái’.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Câu-thi-na-kiệt, khi sắp nhập Niết-bàn, Đức Thế Tôn bảo A-nan trải giường giữa hai cây Song thọ. A-nan cầm quạt hầu, gạt nước mắt nghĩ rằng từ nay các Tỳ-kheo không còn được thăm viếng Thế Tôn.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ Thế Tôn bảo rằng:</p>
+<p class="viet">“Này A-nan, ngươi chớ khóc lóc, cũng chớ buồn rầu. Vì sao vậy? Này A-nan, ngươi hầu hạ Ta, thân hành từ hòa, khẩu và ý hành từ hòa, chưa từng có hai lòng, an lạc vô lường, vô biên, vô hạn. Này A-nan, nếu các Như Lai, Vô Sở Trước, Đẳng Chánh Giác, trong đời quá khứ, có người thị giả nào hầu hạ cũng không thể hơn ngươi được. Này A-nan, nếu các Như Lai, Vô Sở Trước, Đẳng Chánh Giác, trong đời vị lai, có người thị giả nào hầu hạ cũng không thể hơn ngươi được. Này A-nan, Ta, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, trong đời hiện tại, nếu có người nào làm thị giả, cũng không thể hơn ngươi được. Vì sao vậy? A-nan khéo biết thời, khéo phân biệt được thời, biết lúc nào là thời nên đến gặp Như Lai, lúc nào không phải là thời đến gặp Như Lai; biết lúc nào là thời chúng Tỳ-kheo và chúng Tỳ-kheo-ni nên đến gặp Như Lai, lúc nào không phải là thời chúng Tỳ-kheo và chúng Tỳ-kheo-ni nên đến gặp Như Lai; biết lúc nào là thời chúng Ưu-bà-tắc và chúng Ưu-bà-di nên đến gặp Như Lai, lúc nào không phải là thời chúng Ưu-bà-tắc và chúng Ưu-bà-di nên đến gặp Như Lai; biết lúc nào các hàng Sa-môn, Bà-la-môn, Dị học nên đến gặp Như Lai, biết lúc nào các hàng Sa-môn, Bà-la-môn, Dị học không nên đến gặp Như Lai; biết lúc nào các hàng Sa-môn, Bà-la-môn, Dị học không nên đến gặp Như Lai; biết các hàng Sa-môn, Bà-la-môn, Dị học nào có thể bàn luận với Như Lai; biết các hàng Sa-môn, Bà-la-môn, Dị học nào không thể bàn luận với Như Lai; biết thức ăn loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ an ổn, có lợi ích loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ không được an ổn, có lợi ích; thức ăn loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ được biện tài thuyết pháp. Biết thức ăn loại cứng hay loại mềm nào Đức Như Lai dùng rồi sẽ không được biẹân tài thuyết pháp.</p>
+<p class="viet">“Lại nữa, này A-nan, ngươi tuy không có tha tâm trí, nhưng có thể khéo biết trước được Đức Như Lai sẽ thuyết pháp cho ai khi Như Lai rời tĩnh tọa đứng dậy vào buổi xế, hôm nay Đức Như Lai sẽ làm như vậy, sẽ hiện pháp lạc trụ như vậy, nhận xét đúng lời Ngài nói, chắc thật không thể sai khác.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn muốn làm cho A-nan vui vẻ, bảo với các thầy Tỳ-kheo ấy rằng:</p>
+<p class="viet">“Vị Chuyển luân Thánh vương có bốn pháp vị tằng hữu. Những gì là bốn? Đó là chúng Sát-lị đến yết kiến Chuyển luân vương, nếu lúc ấy im lặng, họ thấy vậy liền vui vẻ, nếu lúc ấy có nói gì, họ nghe rồi liền vui vẻ. Tỳ-kheo A-nan cũng giống như vậy, nghĩa là có bốn pháp vị tằng hữu. Những gì là bốn? Đó là chúng Tỳ-kheo khi đến gặp A-nan, nếu lúc ấy im lặng, thấy vậy liền vui vẻ, nếu lúc ấy có nói gì, họ nghe rồi liền hoan hỷ. Chúng Tỳ-kheo-ni, chúng Ưu-bà-tắc, chúng Ưu-bà-di, nếu gặp A-nan, gặp lúc im lặng, thấy vậy liền hoan hỷ, nếu lúc ấy có nói gì, nghe rồi liền hoan hỷ.</p>
+<p class="viet">“Lại nữa, A-nan thuyết pháp cho đại chúng, có bốn pháp vị tằng hữu. Những gì là bốn? Tỳ-kheo A-nan thuyết pháp cho chúng Tỳ-kheo bằng chí tâm, không phải không chí tâm. Chúng Tỳ-kheo kia cũng nghĩ như vầy: ‘Mong Tôn giả A-nan thường thuyết pháp, không dừng lại nửa chừng. Chúng Tỳ-kheo kia nghe Tôn giả A-nan thuyết pháp, hoàn toàn không chán nản. Nhưng Tỳ-kheo A-nan tự nhiên ngồi im lặng’. Tỳ kheo A-nan thuyết pháp cho chúng Tỳ-kheo-ni, chúng Ưu-bà-tắc, chúng Ưu-bà-di, bằng chí tâm, không phải không chí tâm. Chúng Ưu-bà-di ấy cũng nghĩ như vầy: ‘Mong Tôn giả A-nan thường thuyết pháp, không dừng lại nửa chừng. Chúng Ưu-bà-di kia nghe Tôn giả A-nan thuyết pháp, hoàn toàn không chán nản. Nhưng Tỳ-kheo A-nan tự nhiên ngồi im lặng.’”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật an ủi A-nan đã hầu Ngài với thân, khẩu, ý từ hòa. Ngài nói Chuyển luân vương có bốn pháp vị tằng hữu, và A-nan thuyết pháp cho bốn chúng cũng có bốn pháp vị tằng hữu như vậy.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lại nữa, một thời sau khi Thế Tôn Bát-niết-bàn không bao lâu, Tôn giả A-nan trú tại Kim cang, trú ở thôn Kim cang. Bấy giờ Tôn giả A-nan thuyết pháp cho vô lượng trăm ngàn đại chúng vây quanh trước sau. Bấy giờ, Tôn giả Kim Cang Tử cũng đang ở trong đại chúng ấy. Tôn giả Kim Cang Tử trong tâm suy nghĩ như vầy: ‘Tôn giả A-nan này vẫn còn là bậc hữu học chưa ly dục sao? Ta nên như vậy, và bằng định ấy mà quan sát tâm của Tôn giả A-nan’. Thế rồi Tôn giả Kim Cang Tử nhập định, và bằng định như vậy mà quan sát tâm của Tôn giả A-nan. Tôn giả Kim Cang Tử biết Tôn giả A-nan vẫn còn là hữu học nên chưa ly dục. Bấy giờ Tôn giả ra khỏi tam muội, hướng về Tôn giả A-nan nói bài tụng rằng:</p>
+<p class="viet">Núi rừng vắng tư duy,</p>
+<p class="viet">Khiến tâm trụ Niết-bàn,</p>
+<p class="viet">Cù-đàm Thiền không loạn,</p>
+<p class="viet">Sẽ sớm chứng tịch tĩnh.</p>
+<p class="viet">Bấy giờ Tôn giả A-nan vâng theo lời của Tôn giả Kim Cang Tử, rời bỏ chỗ đông mà sống một mình, tinh tấn, không tán loạn. Tôn giả rời bỏ chỗ đông, sống một mình, tinh tấn, không tán loạn, để đạt mục đích vì đó mà một thiện nam tử đã cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo; chỉ vì mục đích là thành tựu phạm hạnh vô thượng, ngay trong đời hiện tại, tự tri tự giác, tự chứng nghiệm, thành tựu và an trụ, biết như thật rằng: ‘Sự sanh đã đứt, phạm hạnh đã vững, việc cần làm đã xong, không còn tái sanh nữa’.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Sau khi Thế Tôn Bát-niết-bàn, Tôn giả Kim Cang Tử quán biết A-nan còn là hữu học, nói tụng khuyên vào núi rừng tư duy. A-nan vâng lời, rời chỗ đông sống một mình tinh tấn.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Tôn giả A-nan biết pháp rồi, cho đến, chứng đắc A-la-hán. Tôn giả A-nan nói vầy:</p>
 <p class="viet">“Này Chư Hiền, tôi ngồi trên giường, ngả đầu chưa đụng gối, liền đoạn tất cả lậu, chứng tâm giải thoát.” Tôn giả A-nan nói như thế; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
 <p class="viet">Tôn giả A-nan lại nói:</p>
-<p class="viet">“Này Chư Hiền, tôi sẽ ngồi kiết già để Bát-niết-bàn.” Tôn giả A-nan liền ngồi kiết già mà Bát-niết-bàn.</p>
-<span class="kinh-cite">MA 33 - T26 0475a02–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
-</div></div>
-## Kết kinh
-
-Đoạn kết của kinh:
-
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 33 ¶73</div><div class="kinh-body">
+<p class="viet">“Này Chư Hiền, tôi sẽ ngồi kiết già để Bát-niết-bàn.” Tôn giả A-nan liền ngồi kiết già mà Bát-niết-bàn. Tôn giả A-nan ngồi kiết già mà Bát-niết-bàn; đó là pháp vị tằng hữu của Tỳ-kheo A-nan.</p>
 <p class="viet">Đức Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 33 - T26 0471c28–0475a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma33/vi/tue_sy" target="_blank" rel="noopener">ma33/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Tôn giả A-nan chứng A-la-hán ngay khi ngả đầu chưa đụng gối; về sau ngồi kiết già mà Bát-niết-bàn. Đó đều là pháp vị tằng hữu; các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

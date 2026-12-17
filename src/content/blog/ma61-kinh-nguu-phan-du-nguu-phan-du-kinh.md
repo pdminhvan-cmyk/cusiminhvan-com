@@ -40,53 +40,136 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 61 - T26 0496a17–0497b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>)</span>
 </div></div>
 
-## Chút phân bò
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phân bò trên móng tay - MA 61</div><div class="kinh-body">
-<p class="han">於是，世尊以手指爪抄少牛糞，告曰：「比丘！汝今見我以手指爪抄少牛糞耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn dĩ thủ chỉ trảo sao thiểu (thiếu) ngưu phẩn, cáo viết: “Tỳ-kheo! Nhữ kim kiến (hiện) ngã dĩ thủ chỉ trảo sao thiểu ngưu phẩn da? ”</p>
-<p class="han">比丘白曰：「見也。世尊！」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo bạch viết: “Kiến (hiện) dã. Thế Tôn! ”</p>
-<p class="han">佛復告曰比丘：「如是，無有少色常住不變，而一向樂，恒久存也。如是，無有少覺、想、行、識常住不變，而一向樂，恒久存也。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật phục (phúc) cáo viết: “Tỳ-kheo! Như thị, vô hữu thiểu (thiếu) sắc thường trụ bất biến, nhi nhất hướng lạc (nhạc, nhạo), hằng cửu tồn dã. Như thị, vô hữu thiểu giác, tưởng, hành (hạnh, hàng, hạng), thức (chí) thường trụ bất biến, nhi nhất hướng lạc, hằng cửu tồn dã.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
+<p class="viet">Bấy giờ có một vị Tỳ-kheo ở chỗ nhàn tĩnh, ngồi tư duy, suy nghĩ như vầy: “Có sắc nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn chăng? Có thọ, tưởng, hành, thức nào thường trú, bất biến, chỉ có lạc, tồn tại vĩnh viễn chăng?”</p>
+<p class="viet">Vào lúc xế chiều, vị Tỳ-kheo ấy từ chỗ ngồi yên tĩnh đứng dậy, đi đến chỗ Phật, cúi đầu đảnh lễ rồi ngồi qua một bên và bạch:</p>
+<p class="viet">“Bạch Đức Thế Tôn, hôm nay ở chỗ nhàn tĩnh, con ngồi tư duy, suy nghĩ như vầy: ‘Có sắc nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn chăng? Có thọ, tưởng, hành, thức nào thường trú, bất biến, chỉ có lạc, tồn tại vĩnh viễn chăng?’”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tại Xá-vệ, một Tỳ-kheo ngồi nơi nhàn tĩnh tự hỏi: có sắc, thọ, tưởng, hành, thức nào thường trú, bất biến, chỉ có lạc, tồn tại vĩnh viễn chăng. Xế chiều, vị ấy đến thưa câu hỏi ấy với Phật.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Không có một sắc nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn; không có thọ, tưởng, hành, thức nào thường trú, bất biến, hoàn toàn chỉ có lạc, tồn tại vĩnh viễn.”</p>
 <p class="viet">Bấy giờ Đức Thế Tôn dùng móng tay khơi ít phân bò, bảo Tỳ-kheo:</p>
 <p class="viet">“Này Tỳ-kheo, nay ngươi có thấy Ta dùng móng tay khơi chút ít phân bò chăng?”</p>
 <p class="viet">Tỳ-kheo đáp:</p>
 <p class="viet">“Bạch Thế Tôn, con có thấy.”</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Này Tỳ-kheo, cũng vậy, không có một tí sắc nào thường trụ, bất biến, chỉ toàn có lạc, tồn tại vĩnh viễn; cũng như vậy, không có một tí giác, tưởng, hành, thức nào thường trụ, bất biến, chỉ toàn có lạc, tồn tại vĩnh viễn. Vì sao?</p>
-<span class="kinh-cite">MA 61 - T26 0496a28–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Ba nghiệp và sự mất mát
+Thế Tôn đáp không có sắc hay thọ, tưởng, hành, thức nào như vậy. Ngài dùng móng tay khơi chút phân bò và dạy: dù chỉ một tí như thế, cũng không có sắc hay giác, tưởng, hành, thức nào thường trụ, bất biến.
 
-Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn voi, ngựa, xe, thành, lầu, tòa, áo, thể nữ, món ăn. Trong mỗi loại, vua chỉ thật dùng một: một món ăn, một người nữ, một chiếc áo, một tòa, một lầu, một thành, một xe, một ngựa, một voi.
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Ba nghiệp - MA 61</div><div class="kinh-body">
-<p class="han">是三業果，為三業報，令我今日有大如意足，有大威德，有大福祐，有大威神。一者布施，二者調御，三者守護。』比丘！汝觀彼一切所有盡滅，如意足亦失。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị tam nghiệp quả, vi (vy, vị) tam nghiệp báo, lệnh (linh) ngã kim nhật hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần. Nhất giả bố thí (thi, dị, thỉ), nhị giả điều (điệu) ngự, tam giả thủ hộ. ’Tỳ-kheo! Nhữ quán (quan) bỉ nhất thiết sở hữu tận diệt, như ý túc diệc thất.</p>
-<p class="viet">Đó là ba nghiệp quả, là ba nghiệp báo, khiến Ta ngày nay có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần: một là bố thí, hai là điều phục, ba là thủ hộ’.</p>
-<p class="viet">“Này Tỳ-kheo, ngươi hãy quán sát rằng, tất cả những gì sở hữu đều phải tiêu diệt, cả đến như ý túc cũng phải mất.</p>
-<span class="kinh-cite">MA 61 - T26 0496c26–0497a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, nhớ lại xưa kia, trong một thời gian dài, Ta thường làm phúc. Sau một thời gian dài làm phúc ấy, Ta thọ quả báo an lạc. Vào thuở xưa đó, Ta tu hành về từ tâm trong bảy năm; trải qua bảy kiếp thành hoại vẫn không trở lại thế gian này. Vào thời kiếp hoại, Ta sanh vào cõi trời Hoảng dục. Vào thời kiếp thành, Ta sanh vào trong cung điện trống không của Phạm thiên, ở trong cõi Phạm kia, làm Đại Phạm thiên. Qua một ngàn lần tái sanh vào những nơi khác, Ta làm Thiên vương trời Tự tại; ba mươi sáu lần tái sinh làm Thiên đế Thích, rồi lại vô lượng lần tái sinh làm Sát-lị Đảnh Sanh vương.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Quán năm uẩn
+Ngài nhớ thuở xưa tu từ tâm bảy năm, trải bảy kiếp thành hoại không trở lại thế gian này. Ngài từng làm Đại Phạm thiên, Thiên vương trời Tự tại, ba mươi sáu lần làm Thiên đế Thích và vô lượng lần làm vua Sát-lị Đảnh Sanh.
 
-<div class="kinh"><div class="kinh-head">Không phải ta - MA 61</div><div class="kinh-body">
-<p class="han">是故，比丘！汝應如是學。若有色，或過去、或未來、或現在，或內、或外，或麤、或細，或好、或惡，或近、或遠，彼一切非我，非我所，我非彼所，當以慧觀知如真。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố, Tỳ-kheo! Nhữ ưng (ứng) như thị học. Nhược hữu sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc nội, hoặc ngoại, hoặc thô, hoặc tế, hoặc hảo (hiếu), hoặc ác (ố, ô), hoặc cận, hoặc viễn, bỉ nhất thiết phi ngã, phi ngã sở, ngã phi bỉ sở, đương (đáng) dĩ tuệ quán (quan) tri như chân.</p>
-<p class="viet">Vậy thì, này Tỳ-kheo, ngươi nên học như vầy: ‘Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp, hoặc xấu, hoặc gần hoặc xa; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật.</p>
-<span class="kinh-cite">MA 61 - T26 0497a10–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
-</div></div>
-## Kết kinh
+### Đoạn 4
 
-Đoạn kết của kinh:
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn thớt voi lớn được phủ những đồ cưỡi rất đẹp; dùng các báu bạch châu lạc trang sức, phủ lên voi chúa đầu đàn Vu-sa-hạ.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn con ngựa được phủ lên các thứ đồ cưỡi đẹp. Dùng các báu vàng, bạc, dao lạc để trang sức cho ngựa đầu đàn là ngựa Mao.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn cỗ xe, trang sức bằng bốn cánh, dùng da vằn quý báu đủ màu của các thú như sư tử, cọp, beo, dệt thành đủ loại màu sắc xen lẫn trang sức cho cỗ xe dẫn đầu chạy rất nhanh chóng tên là xe Nhạc thanh.</p>
+<p class="viet">“Này Tỳ-kheo, lúc Ta làm vua Sát-lị Đảnh Sanh, có tám vạn bốn ngàn thành lớn, giàu có cùng cực, dân chúng đông đúc, lấy vương thành Câu-xá-hòa-đề làm đầu.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn ngôi lầu; có bốn loại lầu báu, làm bằng vàng, bạc, lưu ly và thủy tinh; đứng đầu là Chánh pháp điện.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn ngự tòa; bốn loại tòa báu, bằng vàng, bạc, lưu ly và thủy tinh; trải lên bằng các thứ nệm, chiếu dệt bằng lông năm sắc, phủ lên bằng những gấm, the, sa trun, lụa là; có chăn nệm lót, hai đầu để gối, trải thảm quý bằng da sơn dương.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn chiếc áo song y, áo sơ-ma, áo gấm, áo lụa, áo kiếp bối, áo da sơn dương.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn người nữ, thân thể nõn nà, sạch sẽ, sáng sủa, sắc đẹp hơn người, không thua Chư Thiên, tư dung đoan chánh, ai nhìn cũng sinh ưa thích, trang điểm bằng các thứ vật báu, anh lạc; tất cả đều thuộc dòng Sát-lị. Ngoài ra, những người thuộc dòng khác thì nhiều vô số.</p>
+<p class="viet">“Này Tỳ-kheo, lúc làm vua Sát-lị Đảnh Sanh, Ta có tám vạn bốn ngàn món ăn, ngày đêm thường dọn ra cho Ta ăn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 61 ¶36</div><div class="kinh-body">
-<p class="viet">Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 61 - T26 0496a17–0497b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>)</span>
-</div></div>
+Khi làm vua Đảnh Sanh, Ngài có tám vạn bốn ngàn voi, ngựa, xe, thành lớn, lầu báu, ngự tòa, áo, người nữ và món ăn.
 
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn món ăn kia, có một món hết sức ngon, sạch sẽ, có vô lượng mùi vị, là món Ta thường ăn.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn người nữ kia có một người thuộc dòng Sát-lị, đoan chánh đẹp đẽ khác thường, hầu hạ Ta.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn song y kia có một chiếc áo song y, hoặc là áo sơ-ma, hoặc áo gấm, hoặc áo lụa, hoặc áo kiếp-bối, hoặc áo da sơn dương quý là Ta thường mặc.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn ngự tòa kia, có một ngự tòa làm bằng vàng, hoặc bạc, hoặc lưu ly, hoặc thủy tinh; đồ trải lên thì dùng những tấm nệm, những chiếc chiếu dệt bằng lông năm sắc; đồ phủ lên thì dùng gấm, the, sa trun, lụa là, có chăn nệm lót, hai đầu để gối, có trải thảm quý bằng da sơn dương, là Ta thường nằm.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn lầu quán kia, có một lầu quán làm bằng vàng, hoặc bạc, hoặc lưu ly, hoặc thủy tinh, tên là Chánh pháp điện, là nơi Ta thường ở.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn thành lớn kia, có một thành giàu có cùng cực, dân chúng đông đúc, gọi là thành Câu-xá-hòa-đề là chỗ ta thường ở.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn cỗ xe kia, có một cỗ được dùng da đủ màu của các thú như sư tử, cọp, beo dệt thành, màu sắc xen kẽ để trang hoàng, chạy rất nhanh chóng, tên là xe Nhạc thanh, Ta thường ngồi lên, đi đến các lầu quán để ngắm nhìn các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn con ngựa kia có một con màu xanh biếc, đầu như chim, gọi là ngựa Mao, là Ta thường cưỡi, đi đến các lầu quán để ngắm các vườn tược.</p>
+<p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn thớt voi lớn kia, có một thớt toàn thân trắng toát, bảy chi thảy đều ngay thẳng, gọi là voi chúa Vu-sa-hạ, là Ta thường cưỡi đi đến các lầu quán để ngắm các vườn tược.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nhưng trong mỗi loại ấy Ngài chỉ dùng một: một món ăn, một người nữ hầu hạ, một chiếc áo, một ngự tòa. Ngài chỉ ở một lầu Chánh pháp điện, một thành Câu-xá-hòa-đề, và chỉ cưỡi một xe, một ngựa, một voi.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, bấy giờ Ta nghĩ rằng: ‘Đó là nghiệp quả gì, là nghiệp báo gì, mà ngày nay Ta có đại như ý túc, đại oai đức, đại phước hựu, đại oai thần?’</p>
+<p class="viet">“Này Tỳ-kheo, Ta lại nghĩ: ‘Đó là ba nghiệp quả, là ba nghiệp báo, khiến Ta ngày nay có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần: một là bố thí, hai là điều phục, ba là thủ hộ’.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài tự hỏi do nghiệp gì mà có đại như ý túc, đại oai đức như vậy, và nhận ra đó là quả của bố thí, điều phục và thủ hộ.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, ngươi hãy quán sát rằng, tất cả những gì sở hữu đều phải tiêu diệt, cả đến như ý túc cũng phải mất. Này Tỳ-kheo, ngươi nghĩ thế nào? Sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Vô thường là khổ hay không phải khổ?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là khổ và biến dịch.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu là pháp vô thường, khổ, biến dịch, thì Đa văn Thánh đệ tử có nên cho rằng: ‘Cái này là ta, cái này là sở hữu của ta; ta là sở hữu của cái kia’ chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn dạy hãy quán sát: tất cả những gì sở hữu đều phải tiêu diệt, cả như ý túc cũng mất. Sắc là vô thường, vô thường là khổ và biến dịch; vậy không nên cho rằng cái ấy là ta hay sở hữu của ta.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Vậy thì, này Tỳ-kheo, ngươi nên học như vầy: ‘Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp, hoặc xấu, hoặc gần hoặc xa; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật. ‘Những gì là thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô, hoặc tế, hoặc đẹp, hoặc xấu, hoặc xa, hoặc gần; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Hãy học như vầy: mọi sắc, thọ, tưởng, hành, thức thuộc quá khứ, vị lai, hiện tại, trong, ngoài, thô, tế, đẹp, xấu, gần, xa đều không phải là ta, không phải của ta. Hãy dùng trí tuệ quán sát, biết đúng như thật.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Tỳ-kheo, nếu Đa văn Thánh đệ tử quán như thế thì liền nhàm chán sắc, nhàm chán thọ, tưởng, hành, thức. Do nhàm chán mà vô dục; do vô dục nên giải thoát; sau khi giải thoát thì biết là giải thoát, biết đúng như thật rằng: Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Quán như vậy thì nhàm chán năm uẩn, do nhàm chán mà vô dục, do vô dục mà giải thoát. Giải thoát rồi thì biết như thật sự sanh đã dứt.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Sau khi, nghe Phật dạy như vậy xong, Tỳ-kheo ấy khéo ghi nhận, khéo ghi nhớ, rời chỗ ngồi đứng dậy, lễ chân Phật, đi quanh ba vòng rồi lui.</p>
+<p class="viet">Tỳ-kheo ấy sau khi thọ nhận lời giáo hóa của Đức Phật, liền sống một mình, viễn ly, tâm không buông lung, tu hành tinh tấn. Vị ấy đã sống một mình, viễn ly, tâm không buông lung, tu hành tinh tấn, đạt đến mục đích mà vì đó thiện nam tử đã cạo bỏ râu tóc, mặc áo ca-sa, từ bỏ gia đình, sống không gia đình, xuất gia học đạo; đó là chỉ cầu vô thượng phạm hạnh, ngay trong đời hiện tại, tự biết, tự ngộ, tự thân chứng, thành tựu an trú, biết đúng như thật rằng: “Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.” Như vậy, Tỳ-kheo ấy, sau khi đã biết pháp, cho đến chứng đắc A-la-hán.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vị Tỳ-kheo đảnh lễ lui ra, sống một mình viễn ly, không buông lung, tu hành tinh tấn. Vị ấy tự chứng biết sự sanh đã dứt và đắc A-la-hán.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Phật thuyết giảng như vậy. Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, hoan hỷ phụng hành.</p>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật thuyết xong, Tỳ-kheo ấy hoan hỷ phụng hành.
 
 ## Giải thích
 

@@ -40,82 +40,142 @@ Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên Sut
 <span class="kinh-cite">MA 202 - T26 0770a11–0773a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>)</span>
 </div></div>
 
-## Ngày trì trai
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Cư sĩ Tì-xá-khư đến lễ Phật - MA 202</div><div class="kinh-body">
-<p class="han">爾時，鹿子母毘舍佉平旦沐浴，著白淨衣，將子婦等眷屬圍繞，往詣佛所，稽首作禮，却住一面。世尊問曰：「居士婦！今沐浴耶？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, lộc tử mẫu tỳ xá khư bình đán mộc dục, trước (trứ) bạch tịnh y, tương (thương, tướng) tử phụ đẳng quyến thuộc vi nhiễu, vãng nghệ Phật sở, khể thủ tác lễ, khước trụ nhất diện. Thế Tôn vấn viết: “Cư sĩ phụ! Kim mộc dục da? ”</p>
-<p class="han">答曰：「世尊！我今持齋。善逝！我今持齋。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáp viết: “Thế Tôn! Ngã kim trì trai. Thiện Thệ! Ngã kim trì trai. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trụ trong Đông viên, Lộc tử mẫu giảng đường.</p>
 <p class="viet">Bấy giờ Lộc Tử Mẫu Tì-xá-khư, vào lúc sáng sớm, tắm gội, mặc chiếc áo trắng tinh, dẫn các con dâu với đoàn tùy tùng vây quanh đi đến chỗ Phật. Cúi đầu làm lễ, rồi đứng sang một bên, Thế Tôn hỏi:</p>
 <p class="viet">“Này Bà Cư sĩ, Bà vừa tắm gội chăng?”</p>
 <p class="viet">Đáp rằng:</p>
 <p class="viet">“Bạch Thế Tôn, hôm nay con trì trai. Bạch Thế Tôn, hôm nay con trì trai.”</p>
-<span class="kinh-cite">MA 202 - T26 0770a18–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
-</div></div>
-
-## Ba loại trai và trai mục đồng
-
-<div class="kinh"><div class="kinh-head">Trai của mục đồng - MA 202</div><div class="kinh-body">
-<p class="han">世尊問曰：「居士婦！今持何等齋耶？齋有三種。云何為三？一者放牛兒齋，二者尼揵齋，三者聖八支齋。居士婦！云何名為放牛兒齋？若放牛兒朝放澤中，晡收還村，彼還村時，作如是念：『我今日在此處放牛，明日當在彼處放牛。我今日在此處飲牛，明日當在彼處飲牛。我牛今在此處宿止，明日當在彼處宿止。』居士婦！如是有人若持齋時，作是思惟：『我今日食如此之食，明日當食如彼食也。我今日飲如此之飲，明日當飲如彼飲也。我今含消如此含消，明日含消如彼含消。』其人於此晝夜樂著欲過，是謂名曰放牛兒齋。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vấn viết: “Cư sĩ phụ! Kim trì hà đẳng trai da? Trai hữu tam chủng (chúng). Vân hà vi (vy, vị) tam? Nhất giả phóng ngưu nhi trai, nhị giả ni kiền trai, tam giả thánh bát chi trai. Cư sĩ phụ! Vân hà danh vi phóng ngưu nhi trai? Nhược phóng ngưu nhi triều phóng trạch trung (trúng), bô thu hoàn thôn, bỉ hoàn thôn thời, tác như thị niệm: ‘Ngã kim nhật tại thử xứ (xử) phóng ngưu, minh nhật đương (đáng) tại bỉ xứ phóng ngưu. Ngã kim nhật tại thử xứ ẩm ngưu, minh nhật đương tại bỉ xứ ẩm ngưu. Ngã ngưu kim tại thử xứ túc (tú) chỉ, minh nhật đương tại bỉ xứ túc chỉ. ’cư sĩ phụ! Như thị hữu nhân nhược trì trai thời, tác thị tư (tai, tứ) duy: ‘Ngã kim nhật thực (tự) như thử chi thực, minh nhật đương thực như bỉ thực dã. Ngã kim nhật ẩm như thử chi ẩm, minh nhật đương ẩm như bỉ ẩm dã. Ngã kim hàm tiêu như thử hàm tiêu, minh nhật hàm tiêu như bỉ hàm tiêu. ’kỳ nhân ư thử trú dạ lạc (nhạc, nhạo) trước (trứ) dục quá, thị vị danh viết phóng ngưu nhi trai.</p>
+<p class="viet">Thế Tôn hỏi:</p>
 <p class="viet">“Này Bà Cư sĩ, hôm nay Bà trì loại trai nào? Vì trai có ba loại. Những gì là ba? Thứ nhất là loại trai của mục đồng; thứ hai là loại trai của Ni-kiền; thứ ba là Thánh trai tám chi.</p>
-<p class="viet">“Này Bà Cư sĩ, thế nào là loại trai của mục đồng? Mục đồng buổi sáng thả bò trong đầm, buổi xế dẫn bò về thôn. Khi về thôn, nó nghĩ rằng, ‘Ngày hôm nay ta thả bò ở chỗ này; ngày mai ta sẽ thả bò ở chỗ kia. Ngày hôm nay ta cho bò uống ở chỗ này; ngày mai ta sẽ cho bò uống nước tại chỗ kia. Này Bà Cư sĩ, nếu người trì trai nghĩ rằng, ‘Ngày hôm nay ta ăn thức ăn như vầy; ngày mai ta sẽ ăn thức ăn như kia. Ngày hôm nay ta uống thức uống như vầy; ngày mai ta sẽ uống thức uống như kia. Ngày hôm nay ta nuốt thức ăn như vầy; ngày mai ta sẽ nuốt thức ăn như thế kia.’ Người ấy ở đây trải qua ngày đêm hoan lạc, đắm trước trong dục vọng như vậy. Đó gọi là loại trai của mục đồng.</p>
-<span class="kinh-cite">MA 202 - T26 0770a21–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Trai của Ni-kiền thì bảo người ta tuyên bố mình không có cha mẹ, vợ con, nô tỳ, trong khi ngày ngày vẫn gặp và nhận họ là của mình. Kinh gọi đó là khuyến khích bằng lời chân thật mà thành lời hư dối.
+Tại Đông viên, Lộc Tử Mẫu Tì-xá-khư cùng các con dâu, mặc áo trắng, sáng sớm đến lễ Phật và thưa hôm nay bà trì trai. Thế Tôn hỏi bà trì loại trai nào, vì có ba loại: trai của mục đồng, trai của Ni-kiền và Thánh trai tám chi.
 
-## Thánh trai tám chi
+### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Chi thứ nhất: xa lìa sát sinh - MA 202</div><div class="kinh-body">
-<p class="han">居士婦！云何名為聖八支齋？多聞聖弟子若持齋時，作是思惟：『阿羅訶真人盡形壽離殺、斷殺，棄捨刀杖，有慙有愧，有慈悲心，饒益一切，乃至蜫蟲，彼於殺生淨除其心，我亦盡形壽離殺、斷殺，棄捨刀杖，有慙有愧，有慈悲心，饒益一切，乃至蜫蟲。我今於殺生淨除其心，我以此支於阿羅訶等同無異。』是故說齋。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ phụ! Vân hà danh vi (vy, vị) thánh bát chi trai? Đa văn thánh đệ tử nhược trì trai thời, tác thị tư (tai, tứ) duy: ‘A-la-ha chân nhân tận hình thọ ly sát, đoạn sát, khí xả đao trượng, hữu tàm hữu quý, hữu từ bi tâm, nhiêu ích nhất thiết, nãi chí côn trùng, bỉ ư sát sinh tịnh trừ kỳ tâm, ngã diệc tận hình thọ ly sát, đoạn sát, khí xả đao trượng, hữu tàm hữu quý, hữu từ bi tâm, nhiêu ích nhất thiết, nãi chí côn trùng. Ngã kim ư sát sinh tịnh trừ kỳ tâm, ngã dĩ thử chi ư A-la-ha đẳng đồng vô dị. ’thị cố thuyết (duyệt, thuế) trai.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà Cư sĩ, thế nào là loại trai của mục đồng? Mục đồng buổi sáng thả bò trong đầm, buổi xế dẫn bò về thôn. Khi về thôn, nó nghĩ rằng, ‘Ngày hôm nay ta thả bò ở chỗ này; ngày mai ta sẽ thả bò ở chỗ kia. Ngày hôm nay ta cho bò uống ở chỗ này; ngày mai ta sẽ cho bò uống nước tại chỗ kia. Này Bà Cư sĩ, nếu người trì trai nghĩ rằng, ‘Ngày hôm nay ta ăn thức ăn như vầy; ngày mai ta sẽ ăn thức ăn như kia. Ngày hôm nay ta uống thức uống như vầy; ngày mai ta sẽ uống thức uống như kia. Ngày hôm nay ta nuốt thức ăn như vầy; ngày mai ta sẽ nuốt thức ăn như thế kia.’ Người ấy ở đây trải qua ngày đêm hoan lạc, đắm trước trong dục vọng như vậy. Đó gọi là loại trai của mục đồng. Nếu trì loại trai mục đồng như vầy, không thu hoạch được đại lợi, không được đại quả, không có đại công đức, không được phát triển.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trai của mục đồng là người trì trai mà nghĩ hôm nay ăn món này, mai ăn món kia, ngày đêm đắm trước trong dục vọng. Như mục đồng tính chuyện mai thả bò chỗ nào; trì trai như vậy không được đại quả.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà Cư sĩ, thế nào là loại trai của Ni-kiền? Có người xuất gia học theo Ni-kiền. Vị ấy khuyên người rằng, ‘Ngươi đối với chúng sanh ở ngoài một trăm do-diên về phía Đông, để ủng hộ chúng sanh ấy, hãy loại bỏ dao gậy. Cũng vậy, đối với phương Tây, phương Nam và phương Bắc, ngoài một trăm do-diên mà có chúng sanh nào, vì để ủng hộ chúng sanh ấy, hãy loại bỏ dao gậy.’ Người ấy khuyến khích sách tấn người khác như vậy. Hoặc chúng sanh có tưởng được thủ hộ, hoặc chúng sanh không có tưởng không được ủng hộ. ‘Ngươi vào ngày mười lăm là ngày thuyết Biệt giải thoát, cởi bỏ y phục, để mình trần truồng, đứng ngay về phương Đông, nói như vầy: Ta không có cha mẹ, không thuộc về cha mẹ. Ta không có vợ con, không thuộc về vợ con. Ta không có nô tỳ, không thuộc về nô tỳ.’ Này Bà Cư sĩ, người ấy khuyến khích sách tấn bằng lời nói chân thật, nhưng ngược lại sự khuyến khích sách tấn trở thành những lời nói hư dối. Người ấy ngày ngày gặp mặt cha mẹ mình và nghĩ rằng, ‘Đây là cha mẹ ta.’ Cha mẹ người ấy ngày ngày cũng thấy con mình, cũng nghĩ rằng, ‘Đây là con ta.’ Người ấy gặp mặt vợ con và nghĩ rằng, ‘Đây là vợ con ta.’ Vợ con cũng thấy người ấy và cũng nghĩ rằng ‘Đây là tôn trưởng của ta.’ Người ấy gặp mặt nô tỳ cũng nghĩ rằng, ‘Đây là nô tỳ của ta.’ Nô tỳ cũng thấy người ấy và cũng nghĩ rằng, ‘Đây là chủ của ta.’ Người ấy thọ dụng dục lạc này, không được cho mà thọ dụng, chứ không phải được cho mà thọ dụng. Đó gọi là loại trai của Ni-kiền, như vậy không thu hoạch được đại lợi, không được đại quả, không được phát triển.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Trai của Ni-kiền khuyên người bỏ dao gậy với chúng sanh ngoài trăm do-diên, ngày rằm cởi y trần truồng nói mình không có cha mẹ, vợ con, nô tỳ. Lời khuyến khích ấy thành hư dối, vì hằng ngày người ấy vẫn nhận cha mẹ, vợ con, nô tỳ là của mình; trì trai như vậy cũng không được đại quả.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này Bà Cư sĩ, thế nào là Thánh trai tám chi? Đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời xa lìa sát sanh, đoạn trừ sát sanh, dẹp bỏ dao gậy, có tàm, có quý, có tâm từ bi, làm lợi ích cho tất cả cho đến côn trùng; Ngài đối với sự sát sanh tâm đã tịnh trừ. Tôi cũng một ngày một đêm xa lìa sát sanh, đoạn trừ sát sanh, dẹp bỏ dao gậy, có tàm có quý, có tâm từ bi, làm lợi ích cho tất cả cho đến côn trùng. Đối với việc sát sanh nay tôi tịnh trừ tâm ấy. Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
-<span class="kinh-cite">MA 202 - T26 0770b24–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
-</div></div>
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời không lấy của không cho, đoạn trừ sự lấy của không cho, những gì được cho rồi mới lấy, vui thích trong việc lấy của được cho, thường ưa bố thí, tâm vui thích sự phóng xả, hoan hỷ, không bỏn sẻn, không trông chờ báo đáp, không để sự trộm cắp che lấp tâm mình, hay tự chế ngự. Vị ấy đối với việc không cho mà lấy, tâm đã tịnh trừ. Tôi cũng một ngày một đêm xa lìa sự lấy của không cho, đoạn trừ sự lấy của không cho, những gì được cho mới lấy, vui thích trong việc lấy của được cho, thường ưa bố thí, tâm vui thích sự phóng xả, hoan hỷ, không bỏn sẻn, thường không trông chờ sự báo đáp, không để sự trộm cắp che lấp tâm mình hay tự chế ngự. Đối với việc không cho mà lấy, nay tôi tịnh trừ tâm ấy. Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời xa lìa phi phạm hạnh, đoạn trừ phi phạm hạnh, tu hành phạm hạnh, chí thành tâm tịnh, sống không xú uế, ly dục, đoạn dâm, vị ấy đối với phi phạm hạnh, tâm đã tịnh trừ. Tôi nay trong một ngày một đêm này xa lìa phi phạm hạnh, đoạn trừ phi phạm hạnh tu hành phạm hạnh, chí thành tịnh tâm, sống không xú uế, ly dục, đoạn dâm. Đối với phi phạm hạnh, nay tôi tịnh trừ tâm ấy. Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời không nói láo, đoạn trừ sự nói láo; chỉ nói lời chắc thật, vui thích sự thật, an trụ nơi sự thật, được mọi người tin tưởng, không lừa gạt thế gian. Vị ấy đối với sự nói dối, tâm đã tịch trừ. Tôi nay một ngày một đêm không nói dối, đoạn trừ sự nói dối, chỉ nói lời chắc thật, vui thích sự thật, an trụ nơi sự thật, được mọi người tin tưởng, không lừa gạt thế gian. Đối với sự nói dối, tôi nay tịnh trừ tâm ấy. Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Bảy chi còn lại cùng khuôn: xa lìa lấy của không cho, phi phạm hạnh, nói dối, uống rượu buông lung, giường cao rộng lớn, tràng hoa hương phấn ca múa, và ăn phi thời.
+Thánh trai tám chi là đa văn Thánh đệ tử nghĩ: A-la-hán trọn đời lìa sát sanh, lìa lấy của không cho, lìa phi phạm hạnh, lìa nói dối. Trong một ngày một đêm, mình cũng giữ đúng như vậy, và do mỗi chi ấy mà đồng đẳng với A-la-hán.
 
-## Năm pháp tùy niệm
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Niệm Như Lai - MA 202</div><div class="kinh-body">
-<p class="han">於上當復修習五法。云何為五？居士婦！多聞聖弟子若持齋時，憶念如來：『彼世尊、如來、無所著、等正覺、明行成為、善逝、世間解、無上士、道法御、天人師，號佛、眾祐。』彼作如是憶念如來已，若有惡伺，彼便得滅，所有穢污惡不善法，彼亦得滅。居士婦！多聞聖弟子緣如來故，心靖得喜。若有惡伺，彼便得滅，所有穢污惡不善法，彼亦得滅。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thượng đương (đáng) phục (phúc) tu tập ngũ pháp. Vân hà vi (vy, vị) ngũ? Cư sĩ phụ! Đa văn thánh đệ tử nhược trì trai thời, ức niệm Như Lai: ‘Bỉ Thế Tôn, Như Lai, vô sở trước (trứ), đẳng chính giác, minh hành (hạnh, hàng, hạng) thành vi, Thiện Thệ, thế gian giải (giới, giái), vô thượng sĩ, đạo pháp ngự, thiên nhân sư, hiệu Phật, chúng hựu. ’bỉ tác như thị ức niệm Như Lai dĩ, nhược hữu ác (ố, ô) tứ, bỉ tiện đắc diệt, sở hữu uế ô ác bất thiện pháp, bỉ diệc đắc diệt. Cư sĩ phụ! Đa văn thánh đệ tử duyên Như Lai cố, tâm tĩnh đắc hỷ. Nhược hữu ác tứ, bỉ tiện đắc diệt, sở hữu uế ô ác bất thiện pháp, bỉ diệc đắc diệt.</p>
-<p class="han">「譬若如人，頭有垢膩，因膏澤、暖湯、人力、洗沐故，彼便得淨。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thí nhược như nhân, đầu hữu cấu nị, nhân cao trạch, noãn thang, nhân lực, tẩy mộc cố, bỉ tiện đắc tịnh.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời xa lìa việc uống rượu buông lung, đoạn trừ sự uống rượu buông lung. Vị ấy đối với việc uống rượu buông lung, tâm đã tịnh trừ. Tôi nay cũng một ngày một đêm xa lìa sự uống rượu buông lung, đoạn trừ sự uống rượu buông lung. Đối với việc uống rượu buông lung, nay tôi tịnh trừ tâm ấy. Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời xa lìa giường lớn cao rộng, đoạn trừ giường lớn cao rộng, vui thích nằm ngồi chỗ thấp, hoặc giường hoặc trải cỏ. Vị ấy đối với giường lớn cao rộng, tâm đã tịnh trừ. Tôi nay trong một ngày một đêm này xa lìa giường lớn cao rộng, đoạn trừ giường lớn cao rộng, vui thích nằm ngồi chỗ thấp, hoặc giường hoặc trải cỏ. Đối với giường lớn cao rộng, tôi nay tịnh trừ tâm ấy.’ Ta coi chi này đồng đẳng không khác với A-la-hán, cho nên nói là trai.</p>
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời xa lìa tràng hoa anh lạc, hương bột, phấn sáp, ca, vũ, xướng, kỹ và đi đến xem nghe. Đoạn trừ tràng hoa anh lạc, hương bột, phấn sáp, ca, vũ, xướng, kỹ và đi đến xem nghe. Vị ấy đối với tràng hoa anh lạc, hương bột, phấn sáp, ca, vũ, xướng, kỹ và đi đến xem nghe tâm đã tịnh trừ. Tôi nay trong một ngày một đêm này xa lìa tràng hoa anh lạc, hương bột, phấn sáp, ca, vũ, xướng, kỹ và đi đến xem nghe. Đoạn trừ tràng hoa anh lạc, hương bột phấn sáp, ca, vũ, xướng, kỹ và đi đến xem nghe. Đối với tràng hoa anh lạc, hương bột, phấn sáp, ca, vũ, xướng, kỹ và đi đến xem nghe, nay tôi tịnh trừ tâm ấy.’ Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy như vầy, ‘A-la-hán chân nhân trọn đời xa lìa sự ăn phi thời, đoạn trừ sự ăn phi thời. Vị ấy đối với sự ăn phi thời tâm đã tịnh trừ. Tôi nay trong một ngày một đêm xa lìa sự ăn phi thời, đoạn trừ sự ăn phi thời. Đối với sự ăn phi thời, tôi nay tịnh trừ tâm ấy.’ Tôi do chi này mà đồng đẳng không khác với A-la-hán.’ Do đó nói là trai.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Các chi còn lại là lìa uống rượu buông lung, lìa giường lớn cao rộng, lìa tràng hoa, hương phấn, ca múa và xem nghe, lìa ăn phi thời. Mỗi chi đều giữ một ngày một đêm như A-la-hán giữ trọn đời.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Người ấy sau khi đến với Thánh trai tám chi này rồi, để tiến lên, lại nên tu tập năm pháp.</p>
-<p class="viet">“Những gì là năm? Này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai niệm tưởng Như Lai rằng, ‘Thế Tôn là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.’ Người ấy sau khi niệm tưởng Như Lai như vậy, ác tham nếu có liền bị tiêu diệt. Những pháp tạp uế, ác bất thiện, nếu có cũng bị diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi Như Lai cho nên tâm tĩnh, được hỷ, ác tham lam nếu có liền bị diệt, pháp tạp uế, ác bất thiện nếu có cũng bị tiêu diệt. Cũng như một người trên đầu có cáu ghét, do cao, nước nóng, sức người tắm gội cho nên được sạch.</p>
-<span class="kinh-cite">MA 202 - T26 0771a25–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
-</div></div>
+<p class="viet">“Những gì là năm? Này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai niệm tưởng Như Lai rằng, ‘Thế Tôn là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.’ Người ấy sau khi niệm tưởng Như Lai như vậy, ác tham nếu có liền bị tiêu diệt. Những pháp tạp uế, ác bất thiện, nếu có cũng bị diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi Như Lai cho nên tâm tĩnh, được hỷ, ác tham lam nếu có liền bị diệt, pháp tạp uế, ác bất thiện nếu có cũng bị tiêu diệt. Cũng như một người trên đầu có cáu ghét, do cao, nước nóng, sức người tắm gội cho nên được sạch. Cũng vậy, đa văn Thánh đệ tử khi trì trai niệm tưởng Như Lai rằng, ‘Thế Tôn là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.’ Người ấy sau khi niệm tưởng Như Lai như vậy ác lam tham nếu có liền bị diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi Như Lai nên tâm tĩnh, được hỷ, ác tham lam nếu có liền bị diệt, pháp tạp uế, bất thiện nếu có cũng bị diệt. Đó gọi là đa văn Thánh đệ tử thọ trì Phạm trai, cùng cộng hội với Phạm, nhân Phạm cho nên tâm tĩnh, được hỷ, ác tham lam nếu có liền bị diệt, pháp tạp uế, ác bất thiện nếu có cũng bị diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Phước báo cõi trời
+Để tiến lên, người trì trai tu thêm năm pháp. Thứ nhất là niệm Như Lai với mười hiệu; nhờ vậy tâm tĩnh, được hỷ, ác tham và pháp bất thiện đều diệt, như cái đầu có cáu ghét nhờ tắm gội mà sạch. Đó gọi là Phạm trai.
 
-<div class="kinh"><div class="kinh-head">Lạc của vua người không bằng lạc cõi trời - MA 202</div><div class="kinh-body">
-<p class="han">我因此故說，人王者不如天樂。若人五十歲是四王天一晝一夜，如是三十晝夜為一月，十二月為一歲，如此五百歲是四王天壽。居士婦！必有是處，若族姓男、族姓女持聖八支齋，身壞命終，生四天王中。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã nhân thử cố thuyết (duyệt, thuế), nhân vương (vượng) giả bất như thiên lạc (nhạc, nhạo). Nhược nhân ngũ thập tuế thị tứ vương thiên nhất trú nhất dạ, như thị tam thập trú dạ vi (vy, vị) nhất nguyệt, thập nhị nguyệt vi nhất tuế, như thử ngũ bách tuế thị tứ vương thiên thọ. Cư sĩ phụ! Tất hữu thị xứ (xử), nhược tộc tánh nam, tộc tánh nữ trì thánh bát chi trai, thân hoại mạng chung, sinh tứ thiên vương trung (trúng).</p>
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai niệm tưởng Pháp rằng, ‘Pháp này do Thế Tôn giảng thuyết toàn thiện, cứu cánh, thường hằng, không biến đổi, được biết bởi chánh trí, được thấy bởi chánh trí, được chứng giác bởi chánh trí.’ Người ấy sau khi niệm tưởng như vậy rồi, ác tham lam nếu có liền bị diệt, pháp tạp uế, ác bất thiện nếu có cũng bị diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi pháp nên tâm tĩnh, được hỷ; ác tham lam nếu có liền diệt, pháp tạp uế, ác bất thiện nếu có cũng bị diệt. Cũng như một người trong mình có cấu ghét, nhờ bột tắm, nước nóng và sức người tắm gội kỹ cho nên được sạch sẽ. Cũng vậy, đa văn Thánh đệ tử khi trì trai niệm tưởng Pháp rằng, ‘Pháp này do Thế Tôn giảng thuyết toàn thiện, cứu cánh, thường hằng, không biến đổi.’ Người ấy sau khi niệm pháp như vậy rồi, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi pháp cho nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đó gọi là đa văn Thánh đệ tử thọ trì pháp trai, cùng cộng hội với pháp, nhân pháp cho nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, bất thiện nếu có cũng được diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ hai là niệm Pháp do Thế Tôn khéo thuyết, cứu cánh, được chứng bởi chánh trí. Như thân nhờ bột tắm và nước nóng mà sạch; đó là pháp trai.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai niệm tưởng Tăng rằng, ‘Tăng là đệ tử Thế Tôn, khéo thú hướng, chất trực, hành yếu, hành thú, trong Tăng chúng của Như Lai thật sự có A-la-hán thú, A-la-hán quả chứng, A-na-hàm thú, A-na-hàm quả chứng, Tư-đà-hàm thú, Tư-đà-hàm quả chứng, Tu-đà-hoàn thú, Tu-đà-hoàn quả chứng. Đó là bốn đôi, tám hạng Thánh sĩ. Đó là chúng tăng đệ tử của Thế Tôn, thành tựu giới, định, tuệ, giải thoát, giải thoát tri kiến, xứng đáng mời gọi, xứng đáng thỉnh, xứng đáng cúng dường, xứng đáng phụng sự, xứng đáng kính trọng, là ruộng phước là ruộng phước tốt cho trời và người.’ Người đó sau khi niệm tưởng như vậy rồi, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi Tăng nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Cũng như một người nơi áo có cấu ghét, bất tịnh, nhờ tro, bột kết, bột giặt, nước nóng, sức người giặt giũ, nên nó được sạch sẽ như vậy. Cũng vậy, đa văn Thánh đệ tử khi trì trai niệm tưởng Tăng rằng, ‘Tăng là đệ tử Thế Tôn, khéo thú hướng, chất trực, hành yếu, hành thú, trong Tăng chúng của Như Lai thật sự có A-la-hán thú, A-la-hán quả chứng, A-na-hàm thú, A-na-hàm quả chứng. Tư-đà-hàm thú, Tư-đà-hàm quả chứng, Tu-đà-hoàn thú, Tu-đà-hoàn quả chứng. Đó là bốn đôi tám hạng Thánh sĩ, đó là Tăng chúng của Thế Tôn, thành tựu, giới, định, tuệ, giải thoát, giải thoát tri kiến, xứng đáng mời gọi, xứng đáng thỉnh, xứng đáng cung kính, xứng đáng cúng dường, xứng đáng phụng sự, xứng đáng kính trọng, là ruộng phước tốt cho trời và người.’ Người ấy niệm tưởng Tăng như vậy, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi tăng nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Đó gọi là đa văn Thánh đệ tử thọ trì Tăng trai, cùng tăng cộng hội, nhân tăng mà tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ ba là niệm Tăng gồm bốn đôi tám hạng Thánh sĩ, thành tựu giới, định, tuệ, là ruộng phước của trời người. Như áo bẩn nhờ tro, bột giặt mà sạch; đó là Tăng trai.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai tư duy Giới mình đang thọ trì, không sứt, không thủng, không uế, không ô, rất rộng, rất lớn, không trông chờ báo đáp, được bậc trí khen ngợi, khéo trọn đủ, khéo thú hướng, khéo thọ, khéo trì. Người ấy sau khi niệm tưởng Giới mình đang thọ rồi, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi Giới, nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Cũng như một tấm gương bụi nhơ, không sáng, nhờ đá, đá mài, ngọc oanh, và sức người lau chùi, mài dũa mà được trong sáng. Cũng vậy, đa văn Thánh đệ tử khi trì trai niệm tưởng Giới mình đang thọ trì, không sứt, không thủng, không ô, không uế, rất rộng, rất lớn, không trông chờ báo đáp, được bậc trí khen ngợi, khéo trọn đủ, khéo thú hướng, khéo thọ, khéo trì. Người ấy sau khi niệm tưởng Giới mình đang thọ trì như vậy, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi Giới nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt pháp tạp uế, ác bất thiện nếu có cũng được diệt. Đó gọi là đa văn Thánh đệ tử thọ trì giới trai. Cùng Giới cộng hội, nhân Giới, tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ tư là niệm giới mình đang giữ, không sứt, không thủng, được bậc trí khen. Như tấm gương bụi nhờ mài chùi mà sáng; đó là giới trai.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, này Bà Cư sĩ, đa văn Thánh đệ tử khi trì trai niệm tưởng chư Thiên rằng, ‘Thật sự có Tứ vương thiên. Hàng Thiên ấy, nếu ai thành tựu tín, mạng chung nơi này được sanh nơi ấy. Tôi cũng có tín ấy. Hàng Thiên ấy, nếu ai thành tựu giới, văn, thí, tuệ, mạng chung nơi này được sanh nơi ấy. Tôi cũng có tuệ ấy. Thật sự có Tam thập tam thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa lạc thiên. Hàng Thiên ấy, nếu ai thành tựu tín, mạng chung nơi này được sanh nơi ấy, tôi cũng có tín ấy. Hàng Thiên ấy, nếu ai thành tựu giới, văn, thí, tuệ, mạng chung nơi này được sanh nơi ấy. Tôi cũng thành tựu tuệ ấy.’ Người ấy sau khi niệm tưởng như vậy rồi, và chư Thiên có tín, giới, văn, thí, tuệ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Này Bà Cư sĩ, đa văn Thánh đệ tử duyên nơi chư Thiên nên tâm tĩnh, được hỷ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt. Cũng như vàng ròng thượng sắc, bị bụi đóng bất tịnh, nhờ lửa, bài, kiềm, chùy, đất đỏ, sức người lau chùi mài dũa mà được minh tịnh. Cũng vậy, đa văn Thánh đệ tử khi trì trai niệm tưởng chư Thiên rằng ‘Thật sự có Tứ vương thiên. Hàng Thiên ấy, nếu ai thành tựu tín, mạng chung nơi này được sanh nơi kia, tôi cũng có tín ấy. Hàng Thiên ấy, nếu ai thành tựu giới, văn, thí, tuệ, mạng chung nơi này được sanh nơi kia, tôi cũng có tuệ ấy. Thật sự có Tam thập tam thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa lạc thiên. Hàng Thiên ấy, nếu ai thành tựu tín, mạng chung nơi này được sanh nơi ấy. Tôi cũng thành tựu tín ấy. Hàng Thiên ấy, nếu ai thành tựu giới, văn, thí, tuệ, mạng chung nơi này được sanh nơi ấy; tôi cũng thành tựu tuệ ấy.’ Người ấy niệm tưởng như vậy, và chư Thiên có tín, giới, văn, thí, tuệ, ác tham lam nếu có liền được diệt, pháp tạp uế, ác bất thiện nếu có cũng được diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thứ năm là niệm chư Thiên: ai có tín, giới, văn, thí, tuệ thì sanh các cõi trời, và mình cũng có những pháp ấy. Như vàng ròng nhờ lửa và mài dũa mà minh tịnh.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này Bà Cư sĩ, nếu hành trì Thánh trai tám chi này như vậy và ở đây với mười sáu đại quốc này, một là Ương-ca, hai là Ma-kiệt-đà, ba là Ca-thi, bốn là Câu-tát-la, năm là Câu-lâu, sáu là Ban-xà-la, bảy là A-nhiếp-bối, tám là A-hòa-đàn-đề, chín là Chi-đề, mười là Bạt-kỳ, mười một là Bạt-ta, mười hai là Bạt-la, mười ba là Tô-ma, mười bốn là Tô-la-tra, mười lăm là Dụ-ni, mười sáu là Kiếm-phù. Trong các nước này những sở hữu tiền tài, bảo vật, kim ngân, ma ni, chơn châu, lưu ly, tương-già, bích ngọc, san hô, lưu-thiệu, tì-lưu, tì-lặc, mã não, đồi mồi, xích thạch, tuyền châu, và giả sử một người làm vua trong đó, sẽ được xử dụng tự tại, tùy ý. Nhưng người ấy so với người thọ trì Thánh trai tám chi hoàn toàn không bằng một phần mười sáu.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Dù làm vua cả mười sáu đại quốc với mọi châu báu, sự hưởng thụ ấy cũng không bằng một phần mười sáu của người thọ trì Thánh trai tám chi.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này Bà Cư sĩ, Ta nhân đó mà nói như vầy, ‘Lạc thú của nhân vương không bằng lạc thú của chư Thiên.’ Nếu nhân gian năm mươi năm, ở trên Tứ vương thiên mới là một ngày một đêm. Như vậy ba mươi ngày đêm là một tháng, mười hai tháng là một năm. Năm trăm năm như vậy là tuổi thọ của Tứ vương thiên. Này Bà Cư sĩ, tất có trường hợp này, là thiện nam tử hay thiện nữ nhân, thọ trì Thánh trai tám chi, thân hoại mạng chung sẽ sanh lên Tứ vương Thiên.</p>
-<span class="kinh-cite">MA 202 - T26 0772b22–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
-</div></div>
+<p class="viet">“Này Bà Cư sĩ, do đó mà ta nói như vầy, ‘Lạc thú nhân vương không bằng lạc thú chư Thiên.’ Nếu nhân gian sống một trăm tuổi, thì ở Tam thập tam thiên mới một ngày một đêm. Như vậy ba mươi ngày đêm là một tháng, mười hai tháng là một năm và một nghìn năm như vậy là tuổi thọ của Tam thập tam thiên. Này Bà Cư sĩ, tất có trường hợp này, là thiện nam tử hay thiện nữ nhân, thọ trì Thánh trai tám chi này, khi thân hoại mạng chung sẽ được sanh lên Tam thập tam thiên.</p>
+<p class="viet">“Này Bà Cư sĩ, Ta nhân đó mà nói như vầy, ‘Lạc thú nhân vương không bằng lạc thú chư Thiên.’ Ở nhân gian hai trăm năm thì Diệm-ma thiên mới là một ngày một đêm. Như vậy ba mươi ngày đêm là một tháng, mười hai tháng là một năm. Hai nghìn năm như vậy là tuổi thọ của Diệm-ma thiên. Này Bà Cư sĩ, tất có trường hợp này, là thiện nam tử hay thiện nữ nhân thọ trì Thánh trai tám chi, khi thân hoại mạng chung sẽ được sanh lên trên Diệm-ma thiên.</p>
+<p class="viet">“Này Bà Cư sĩ, Ta nhân đó mà nói như vầy, ‘Lạc thú của nhân vương không bằng lạc thú của chư Thiên.’ Nhân gian bốn trăm năm thì Đâu-suất-đà thiên mới là một ngày một đêm. Như vậy, ba mươi ngày đêm là một tháng, mười hai tháng là một năm. Bốn ngàn năm như vậy là tuổi thọ của Đâu-suất-đà thiên. Này Bà Cư sĩ, tất có trường hợp này, là thiện nam tử hay thiện nữ nhân thọ trì Thánh trai tám chi này, khi thân hoại mạng chung sẽ được sanh lên Đâu-suất-đà thiên.</p>
+<p class="viet">“Này Bà Cư sĩ, Ta nhân đó mà nói như vầy, ‘Lạc thú nhân vương không bằng lạc thú chư Thiên.’ Nhân gian sống tám trăm tuổi, thì Hóa lạc thiên mới là một ngày một đêm. Như vậy ba mươi ngày đêm là một tháng, mười hai tháng là một năm, tám ngàn năm như vậy là tuổi thọ của Hóa lạc thiên. Này Bà Cư sĩ, tất có trường hợp này, là thiện nam tử hay thiện nữ nhân thọ trì Thánh trai tám chi này, khi thân hoại mạng chung sẽ được sanh lên Hóa lạc thiên.</p>
+<p class="viet">“Này Bà Cư sĩ, Ta nhân đó mà nói rằng, ‘Lạc thú của nhân vương không bằng lạc thú chư Thiên.’ Nhân gian một ngàn sáu trăm năm, thì Tha hóa lạc thiên mới một ngày một đêm. Như vậy ba mươi ngày đêm là một tháng, mười hai tháng là một năm, một vạn sáu ngàn năm như vậy là tuổi thọ của Tha hóa lạc thiên. Này Bà Cư sĩ, tất có trường hợp này, là thiện nam tử hay thiện nữ nhân thì trì Thánh trai tám chi này, khi thân hoại mạng chung sẽ được sanh lên Tha hóa lạc thiên.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lời phát nguyện
+Lạc thú của nhân vương không bằng lạc thú chư Thiên. Thế Tôn kể tuổi thọ của trời Tứ vương, Tam thập tam, Diệm-ma, Đâu-suất-đà, Hóa lạc, Tha hóa lạc, mỗi cõi dài hơn cõi trước; người thọ trì Thánh trai tám chi có thể sanh lên các cõi ấy.
 
-<div class="kinh"><div class="kinh-head">Cư sĩ Tì-xá-khư thọ trì trọn đời - MA 202</div><div class="kinh-body">
-<p class="han">於是，鹿子母毘舍佉叉手向佛，白曰：「世尊！聖八支齋甚奇！甚特！大利大果，有大功德，有大廣布。世尊！我從今始，自盡形壽持聖八支齋，隨其事力，布施修福。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, lộc tử mẫu tỳ xá khư xoa thủ hướng Phật, bạch viết: “Thế Tôn! Thánh bát chi trai thậm kỳ! Thậm đặc! Đại lợi đại quả, hữu đại công đức, hữu đại quảng bố. Thế Tôn! Ngã tùng (thung, tung, tòng, túng, tụng) kim thủy, tự tận hình thọ trì thánh bát chi trai, tùy kỳ sự lực, bố thí (thi, dị, thỉ) tu phúc. ”</p>
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ Lộc Tử Mẫu Tì-xá-khư chắp tay hướng về Đức Phật bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, Thánh trai tám chi thật là kỳ diệu, thật là hy hữu, đại lợi, đại quả, có đại công đức, có đại quảng bố, con từ nay cho đến trọn đời xin thọ trì Thánh trai tám chi này, tùy theo năng lực mà bố thí tu phước.”</p>
-<span class="kinh-cite">MA 202 - T26 0772c23–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_055" target="_blank" rel="noopener">CBETA T0026_055</a></span>
-</div></div>
-## Kết kinh
+<p class="viet">Rồi Lộc Tử Mẫu sau khi nghe những lời Phật dạy, khéo thọ trì, khéo tu tập, cúi đầu đảnh lễ chân Phật, đi quanh ba vòng rồi lui về.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Lộc Tử Mẫu tán thán Thánh trai tám chi là kỳ diệu, có đại lợi, đại quả, nguyện trọn đời thọ trì và tùy sức bố thí tu phước. Bà đảnh lễ, nhiễu ba vòng rồi lui về.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 202 ¶31</div><div class="kinh-body">
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Thế Tôn thuyết như vậy, Lộc Tử Mẫu Tì-xá-khư và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 202 - T26 0770a11–0773a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma202/vi/tue_sy" target="_blank" rel="noopener">ma202/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Thế Tôn thuyết xong, Lộc Tử Mẫu Tì-xá-khư và các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 

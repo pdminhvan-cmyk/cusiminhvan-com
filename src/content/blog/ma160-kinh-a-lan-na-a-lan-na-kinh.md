@@ -40,66 +40,196 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 <span class="kinh-cite">MA 160 - T26 0682b12–0684c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>)</span>
 </div></div>
 
-## Câu chuyện ở giảng đường
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Mạng người rất ngắn - MA 160</div><div class="kinh-body">
-<p class="han">爾時，諸比丘於中食後集坐講堂，論如是事：「諸賢！甚奇！甚奇！人命極少，要至後世，應作善事，應行梵行，生無不死。然今世人於法行、於義行、於善行、於妙行，無為無求。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, chư Tỳ-kheo ư trung (trúng) thực (tự) hậu tập tọa giảng đường, luận như thị sự: “Chư hiền! Thậm kỳ! Thậm kỳ! Nhân mạng cực thiểu (thiếu), yếu (yêu) chí hậu thế, ưng (ứng) tác thiện sự, ưng hành (hạnh, hàng, hạng) phạm hạnh, sinh vô bất tử. Nhiên kim thế nhân ư pháp hành, ư nghĩa hành, ư thiện hạnh, ư diệu hành, vô vi (vy, vị) vô cầu. ”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Tuệ Sỹ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ sau bữa ăn trưa, các Tỳ-kheo tụ tập ngồi tại giảng đường bàn luận thế này: “Này chư Hiền, thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó cần phải làm các việc lành, cần tu phạm hạnh, vì đã sanh ra thì không thể không chết. Nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc lành, việc tốt lại không thực hành, cũng chẳng mong cầu.”</p>
-<span class="kinh-cite">MA 160 - T26 0682b13–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Như hạt sương mai
+Tại Xá-vệ, sau bữa trưa các Tỳ-kheo bàn ở giảng đường: sanh mạng con người quá ngắn ngủi, phút chốc đã qua đời khác, nên cần làm việc lành, tu phạm hạnh. Thế nhưng người đời nay lại không thực hành và cũng không mong cầu việc đúng pháp.
 
-<div class="kinh"><div class="kinh-head">Ví dụ thứ nhất - MA 160</div><div class="kinh-body">
-<p class="han">『摩納磨！猶如朝露渧在草上，日出則消，暫有不久。如是，摩納磨！人命如朝露，甚為難得，至少少味，大苦災患，災患甚多。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> ‘Ma nạp ma! Do như triều lộ đế tại thảo thượng, nhật xuất tắc tiêu, tạm hữu bất cửu. Như thị, ma nạp ma! Nhân mạng như triều lộ, thậm vi (vy, vị) nan (nạn) đắc, chí thiểu (thiếu) thiểu vị, đại khổ tai hoạn, tai hoạn thậm đa. ’</p>
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Lúc ấy, Đức Thế Tôn đang ở tại chỗ nghỉ trưa, bằng Thiên nhĩ thanh tịnh hơn hẳn người thường, nghe các Tỳ-kheo sau bữa cơn trưa, tụ tập ngồi tại giảng đường, đã bàn luận như thế này: “Chư Hiền, thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc lành, cần tu Phạm hạnh, vì đã sanh ra thì không thể không chết. Nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng chẳng cầu mong.” Nghe vậy, Đức Thế Tôn, vào lúc xế trưa từ chỗ tĩnh tọa, đứng dậy, đi đến giảng đường. Ngài trải chỗ ngồi, ngồi trước đại chúng Tỳ-kheo và hỏi:</p>
+<p class="viet">“Này các Tỳ-kheo, các Thầy bàn luận chuyện gì? Vì duyên cớ nào mà tụ tập ngồi tại giảng đường?”</p>
+<p class="viet">Nghe Đức Thế Tôn hỏi như vậy, các Tỳ-kheo thưa:</p>
+<p class="viet">“Bạch Thế Tôn, chúng Tỳ-kheo chúng con, sau bữa ăn trưa, tụ tập ngồi tại giảng đường, bàn luận thế này: ‘Thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc lành, cần tu phạm hạnh, vì đã sanh ra thì không thể không chết. Nhưng người đời này đối với việc làm đúng pháp, việc làm hợp lẽ, việc lành, việc tốt lại không thực hành, cũng chẳng cầu mong.’ Bạch Đức Thế Tôn, chúng con đã bàn luận với nhau như vậy. Vì việc ấy, nên chúng con đã tụ tập ngồi ở giảng đường.”</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn dùng thiên nhĩ nghe được, xế trưa đến giảng đường hỏi, và các Tỳ-kheo thuật lại điều đã bàn.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Thế Tôn tán thán:</p>
+<p class="viet">“Lành thay! Lành thay! Khi các ngươi nói với nhau rằng: ‘Chư Hiền, thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc lành, cần tu phạm hạnh, vì đã sanh ra thì không thể không chết. Nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng không cầu mong.’ Vì sao? Vì ta cũng nghĩ thế này: 'Thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc lành, cần tu phạm hạnh, vì đã sanh ra thì không thể không chết. Nhưng ngươì đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng không cầu mong?’ Vì sao?</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn khen lành thay, vì chính Ngài cũng nghĩ như vậy.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các Tỳ-kheo, vào đời quá khứ, có lúc chúng sanh thọ tám vạn tuổi, châu Diêm-phù này rất giàu, có nhiều của cải châu báu, thôn ấp gần nhau bằng khoảng cách con gà bay. Lúc ấy, con gái đến năm trăm tuổi mới lấy chồng. Con người chỉ có bệnh như thế này: lạnh, nóng, đại và tiểu tiện, ham muốn, không ăn và già lão, ngoài ra không còn tai hoạn nào khác.</p>
+<p class="viet">“Này các Tỳ-kheo, lúc con người thọ tám vạn tuổi, có vua tên là Câu-lao-bà làm Chuyển luân vương, thông minh, trí tuệ, có bốn loại quân chỉnh trị thiên hạ, tự do, tự tại, là pháp vương đúng như pháp, thành tựu bảy báu. Bảy báu đó là luân báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu và tướng quân báu. Đó là bảy báu. Vua có đủ một ngàn người con, dung mạo khôi ngô, dõng mãnh, không sợ, hàng phục được kẻ khác, chắc chắn thống trị toàn cõi đất này, cho đến biển cả, không dùng đao gậy, chỉ dùng pháp giáo hóa, khiến dân an ổn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thuở quá khứ, người thọ tám vạn tuổi, châu Diêm-phù giàu có, con gái năm trăm tuổi mới lấy chồng, chỉ có vài thứ bệnh như lạnh, nóng, già. Bấy giờ có vua Câu-lao-bà làm Chuyển luân vương, đủ bảy báu, trị dân bằng pháp.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các Tỳ-kheo, vua Câu-lao-bà có vị Bà-la-môn tên A-lan-na đại trưởng giả, được cha mẹ nuôi lớn, thọ sanh thanh tịnh cho đến bảy đời cha mẹ không tuyệt chủng tộc, đời đời không bị xấu, học rộng, thông suốt, tụng đọc hết bốn loại kinh điển, thấu triệt nhân duyên, chánh văn, truyện giải trí thứ năm, và cú thuyết. Bà-la-môn A-lan-na có vô lượng trăm ngàn Ma-nạp ma. Bà-la-môn đã ở nơi yên tĩnh truyền dạy kinh thư cho vô lượng trăm ngàn Ma-nạp ma.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Vua có Bà-la-môn A-lan-na, dòng dõi thanh tịnh bảy đời, tinh thông bốn bộ kinh điển, dạy kinh thư cho vô lượng trăm ngàn Ma-nạp ma.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Bấy giờ Bà-la-môn A-lan-na sống một mình ở nơi yên tĩnh, tĩnh tọa tư duy, đã suy nghĩ rằng: ‘Thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực hành quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc thiện, cần tu phạm hạnh, vì đã sanh ra không thể không chết. Nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng không cầu mong. Có lẽ ta nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo.’ Thế rồi, Bà-la-môn A-lan-na đi đến chỗ các Ma-nạp ma thuộc nhiều nước khác nhau và nói:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, khi ta sống một mình nơi chỗ yên tĩnh, tĩnh tọa tư duy, đã suy nghĩ rằng: ‘Thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc thiện cần tu phạm hạnh, vì sanh ra không thể không chết. Thế nhưng con người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng không mong cầu. Có lẽ ta nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình xuất gia học đạo.’ Này các Ma-nạp ma, nay ta muốn cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, thì các ông sẽ làm những gì?’</p>
+<p class="viet">“Nghe vậy, các chúng Ma-nạp ma của những nước khác nhau ấy thưa rằng:</p>
+<p class="viet">“—‘Thưa Tôn sư, những gì chúng con đã biết đều nhờ ơn Tôn sư chỉ dạy, nếu Tôn sư cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, thì chúng con cũng sẽ cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo theo gót Tôn sư.’</p>
+<p class="viet">“Thế rồi Bà-la-môn A-lan-na, sau đó, đã cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo. Các chúng Ma-nạp ma thuộc những nước khác ấy cũng đều cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, theo Tôn sư là Bà-la-môn A-lan-na ấy mà xuất gia học đạo. Đó là sự phát sanh danh hiệu Tôn sư A-lan-na,và đệ tử của Tôn sư A-lan-na.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+A-lan-na ngồi nơi yên tĩnh cũng suy nghĩ rằng mạng người ngắn ngủi, nên quyết định xuất gia và báo cho các Ma-nạp ma. Các đệ tử thưa sẽ xuất gia theo thầy, và thế là có danh hiệu Tôn sư A-lan-na cùng các đệ tử.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Tôn sư A-lan-na thuyết pháp cho đệ tử:</p>
+<p class="viet">“—Này các Ma-nạp ma, thực là kỳ lạ, thực là kỳ lạ? Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc lành, cần tu Phạm hạnh, vì đã sanh ra thì không thể không chết. Thế nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng không cầu mong.”</p>
+<p class="viet">Bấy giờ, Tôn sư A-lan-na thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, thực là kỳ lạ, thực là kỳ lạ! Sanh mạng con người thực quá ngắn ngủi, phút chốc đã qua đời khác. Do đó, cần phải làm các việc lành, cần tu phạm hạnh, vì đã sanh ra thì không thể không chết. Thế nhưng người đời nay đối với việc làm đúng pháp, việc làm hợp lẽ, việc thiện, việc tốt lại không thực hành, cũng không cầu mong.’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn sư A-lan-na thuyết pháp cho đệ tử rằng mạng người ngắn ngủi, phút chốc đã qua đời khác, nên phải làm việc lành, tu phạm hạnh.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Lại nữa, Tôn sư A-lan-na đã thuyết pháp cho đệ tử:</p>
 <p class="viet">“—‘Này các Ma-nạp ma, giống như hạt sương mai trên ngọn cỏ, lúc mặt trời mọc thì tan mất, tồn tại tạm thời không thể trường cửu. Cũng vậy, này Ma-nạp ma, sanh mạng con người như hạt sương mai, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ tai hoạn lại lớn, tai hoạn quá nhiều!’</p>
-<span class="kinh-cite">MA 160 - T26 0683a28–b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, cũng như lúc trời mưa lớn, nước giọt tạo thành bong bóng, thoạt hiện thoạt biến; cũng vậy, này Ma-nạp ma, mạng người cũng như bọt nước, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ tai hoạn rất lớn, tai hoạn quá nhiều!’</p>
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vây. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như cây gậy ném xuống nước, nó sẽ trồi trở lên rất nhanh; cũng vậy, này Ma-nạp ma, mạng người cũng như cây gậy ném xuống nước, trồi lên rất nhanh, rất khó giữ được rất ít, quá ít vị ngọt, mà tai hoạn, khổ đau lại lớn, tai hoạn quá nhiều!’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Như cây gậy ném trong đêm
+Ngài dạy mạng người như hạt sương mai trên ngọn cỏ, mặt trời mọc liền tan; như bọt nước khi mưa lớn, thoạt hiện thoạt biến; như cây gậy ném xuống nước, trồi lên rất nhanh. Mạng người khó giữ, ít vị ngọt mà nhiều tai hoạn.
 
-<div class="kinh"><div class="kinh-head">Bị vô minh che, ái trói - MA 160</div><div class="kinh-body">
-<p class="han">『摩納磨！猶如夜闇以杖投地，或下頭墮地，或上頭墮地，或復臥墮，或墮淨處，或墮不淨處。如是，摩納磨！眾生為無明所覆，為愛所繫，或生泥犁，或生畜生，或生餓鬼，或生天上，或生人間。如是，摩納磨！人命如闇杖投地，甚為難得，至少少味，大苦災患，災患甚多。』</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> ‘Ma nạp ma! Do như dạ ám dĩ trượng đầu địa, hoặc hạ đầu đọa địa, hoặc thượng đầu đọa địa, hoặc phục (phúc) ngọa đọa, hoặc đọa tịnh xứ (xử), hoặc đọa bất tịnh xứ. Như thị, ma nạp ma! Chúng sinh vi (vy, vị) vô minh sở phú (phúc), vi ái sở hệ, hoặc sinh nê lê, hoặc sinh súc sinh, hoặc sinh ngạ quỷ, hoặc sinh thiên thượng, hoặc sinh nhân gian. Như thị, ma nạp ma! Nhân mạng như ám trượng đầu địa, thậm vi nan (nạn) đắc, chí thiểu (thiếu) thiểu vị, đại khổ tai hoạn, tai hoạn thậm đa. ’</p>
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như viên ngói mới được nhúng vào bồn nước, rồi đem ra ngay, để ở nơi có gió và nóng thì khô ráo liền; cũng vậy, này Ma-nạp ma, mạng người cũng như viên ngói mới được nhúng vào bồn nước, rồi khô ráo ngay, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ tai hoạn lớn, tai hoạn quá nhiều!’</p>
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như một miếng thịt nhỏ được bỏ vào nồi nước lớn, bên dưới lửa cháy hừng hực, sẽ tiêu tan rất nhanh; cũng vậy, này Ma-nạp ma, mạng người cũng như miếng thịt tiêu tan kia, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ, tai hoạn lại lớn, tai hoạn rất nhiều!’</p>
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như trói tên ăn cướp dẫn đến dưới gốc cây nêu để giết; mỗi bước chân đi là một bước tiến gần chỗ chết, là một bước rời xa sự sống; cũng vậy, này Ma-nạp ma, mạng sống con người cũng như tên cướp bị trói dẫn đến dưới cây nêu để sát hại, rất khó giữ được, rất ít, quá ít vị ngọt mà đau khổ, tai hoạn lại lớn, tai hoạn quá nhiều!’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Mạng người như viên ngói mới nhúng nước rồi khô ngay, như miếng thịt nhỏ bỏ vào nồi nước sôi tiêu tan rất nhanh. Mạng người cũng như tên cướp bị dẫn đến chỗ giết, mỗi bước là một bước gần cái chết.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như gã đồ tể dẫn bò đi làm thịt; mỗi bước chân đi là một bước tiến gần đến chỗ chết, là một bước rời xa sự sống; cũng vậy, này Ma-nạp ma, mạng sống con người cũng như con bò bị dẫn đi làm thịt, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ, tai hoạn lại lớn, tai hoạn quá nhiều!’</p>
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như dệt vải, thêm một hàng chỉ ngang là thêm một phần gần thành, gần xong; cũng vậy, này Ma-nạp ma, mạng sống con người như vải dệt gần xong, khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ, tai hoạn lại lớn, tai hoạn quá nhiều!’</p>
+<p class="viet">“Tôn sư A-lan-na thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, giống như dòng nước trên núi đổ xiết, chảy nhanh, cuốn trôi các thứ, nước chảy ào ạt không phút nào ngừng; cũng vậy này Ma-nạp ma, mạng sống con người quá nhanh, không phút nào ngừng. Này Ma-nạp ma, mạng sống con người cũng như giòng nước chảy nhanh, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ, tai hoạn lại lớn, tai hoạn quá nhiều!’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Mạng người như con bò bị dẫn đi làm thịt, như tấm vải dệt thêm mỗi hàng chỉ là gần xong. Mạng người cũng như dòng nước núi chảy xiết, không phút nào ngừng.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho đệ tử:</p>
 <p class="viet">“—‘Này các Ma-nạp ma, giống như lúc đêm tối mà liệng gậy xuống đất, hoặc đầu dưới đụng đất, hoặc đầu trên đụng đất hoặc rơi ngay xuống đất, có khi trúng chỗ đất sạch, có khi trúng chỗ đất không sạch; cũng vậy, này Ma-nạp ma, chúng sanh bị vô minh phủ kín, bị ái dục cuốn chặt, hoặc sanh vào địa ngục, sanh vào súc sanh hay loài ngạ quỷ, hoặc sanh cõi trời, hoặc sanh cõi người. Cũng vậy, này Ma-nạp ma, mạng sống con người như trong tối mà liệng gậy xuống đất, rất khó giữ được, rất ít, quá ít vị ngọt, mà đau khổ, tai hoạn lại lớn, tai hoạn quá nhiều!’</p>
-<span class="kinh-cite">MA 160 - T26 0683c11–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Tôn sư A-lan-na là ai
+Như ném gậy xuống đất trong đêm tối, đầu nào chạm đất không biết trước. Chúng sanh bị vô minh che và ái dục trói buộc cũng vậy, có thể sanh vào địa ngục, súc sanh, ngạ quỷ, cõi trời hay cõi người.
 
-<div class="kinh"><div class="kinh-head">Chính là Ta - MA 160</div><div class="kinh-body">
-<p class="han">「比丘！於意云何？昔時尊師阿蘭那者謂異人耶？莫作斯念。所以者何？比丘，當知即是我也。我於爾時名尊師阿蘭那，我於爾時有無量百千弟子，我於爾時為諸弟子說梵世法。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Ư ý vân hà? Tích thời tôn sư a lan na (nả) giả vị dị nhân da? Mạc tác tư niệm. Sở dĩ giả hà? Tỳ-kheo, đương (đáng) tri tức thị ngã dã. Ngã ư nhĩ thời danh tôn sư a lan na, ngã ư nhĩ thời hữu vô lượng (lương) bách thiên đệ tử, ngã ư nhĩ thời vị (vi, vy) chư đệ tử thuyết (duyệt, thuế) phạm thế pháp.</p>
-<p class="viet">“Này các Tỳ-kheo, các ngươi nghĩ sao, Tôn sư A-lan-na thuở xưa ấy là ai khác chăng? Chớ nghĩ như vậy. Vì sao? Các Tỳ-kheo nên biết, vị ấy chính là Ta vậy. Bấy giờ Ta tên là Tôn sư A-lan-na. Lúc đó Ta có vô lượng trăm ngàn đệ tử. Ta đã thuyết Phạm thế pháp cho các đệ tử ấy.</p>
-<span class="kinh-cite">MA 160 - T26 0684a25–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+### Đoạn 12
 
-<div class="kinh"><div class="kinh-head">Xưa chưa rốt ráo, nay đã rốt ráo - MA 160</div><div class="kinh-body">
-<p class="han">比丘！我今出世，如來、無所著、等正覺、明行成為、善逝、世間解、無上士、道法御、天人師，號佛、眾祐。我今自饒益，亦饒益他，饒益多人，愍傷世間，為天為人求義及饒益，求安隱快樂。我今說法得至究竟，究竟白淨、究竟梵行、究竟梵行訖。我今已離生老病死、啼哭憂慼，我今已得脫一切苦。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Ngã kim xuất thế, Như Lai, vô sở trước (trứ), đẳng chính giác, minh hành (hạnh, hàng, hạng) thành vi (vy, vị), Thiện Thệ, thế gian giải (giới, giái), vô thượng sĩ, đạo pháp ngự, thiên nhân sư, hiệu Phật, chúng hựu. Ngã kim tự nhiêu ích, diệc nhiêu ích tha, nhiêu ích đa nhân, mẫn thương thế gian, vị thiên vị nhân cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo). Ngã kim thuyết (duyệt, thuế) pháp đắc chí cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh, cứu cánh phạm hạnh ngật. Ngã kim dĩ ly sinh lão bệnh tử, đề khốc ưu thích, ngã kim dĩ đắc thoát nhất thiết khổ.</p>
-<p class="viet">Này các Tỳ-kheo, nay Ta là Bậc Xuất Thế, Như Lai, Vô Sở Trước Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Nay Ta tự làm lợi cho mình, làm lợi ích cho kẻ khác, làm lợi ích cho mọi người. Ta thương xót thế gian, mưu cầu thiện lợi và hữu ích, an ổn, khoái lạc cho Trời và Người. Nay Ta thuyết pháp đã đến chỗ rốt ráo, rốt ráo bạch tịnh, rốt ráo Phạm hạnh, thành tựu Phạm hạnh. Nay Ta đã xa lìa sự sanh, sự già, tật bệnh, sự chết, khóc lóc, áo não. Nay Ta đã thoát khỏi mọi khổ đau.</p>
-<span class="kinh-cite">MA 160 - T26 0684b16–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na lại thuyết pháp cho các đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, ngay đời này, nay đã đoạn trừ tham lam, tâm không não hại; thấy của cải của kẻ khác hay các vật dụng cần cho sự sống, ta không móng khởi tham lam, muốn chiếm đoạt cho ta. Đối với tham tâm, ta đã tịnh trừ; cũng vậy, đối với sân nhuế, thụy miên, điệu hối và nghi. Ngay trong đời này, ta đã đoạn trừ nghi hoặc, đối với các pháp thiện không còn do dự, đối với tâm nghi hoặc, ta đã tịnh trừ. Này Ma-nạp ma, ngay trong đời này các con cũng nên đoạn trừ tham, tâm không não hại, thấy của cải của kẻ khác hay các vật dụng cần cho sự sống, không nên sanh khởi tham lam, muốn chiếm đoạt cho mình. Đối với tham tâm, các con nên tịnh trừ; cũng vậy, đối với sân nhuế, thụy miên, điệu hối và nghi. Ngay trong đời này, các con nên đoạn nghi hoặc, đối với các pháp thiện không nên do dự.’</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lời khuyến giáo
+Tôn sư nói chính mình đã đoạn tham, sân, thùy miên, trạo hối, nghi ngay đời này, và khuyên đệ tử cũng đoạn như vậy.
 
-<div class="kinh"><div class="kinh-head">Hãy vào rừng ngồi thiền - MA 160</div><div class="kinh-body">
-<p class="han">「比丘！若有尊師所為弟子起大慈哀，憐念愍傷，求義及饒益，求安隱快樂者，我今已作。汝亦當復作，至無事處、山林樹下、空安靜處，燕坐思惟，勿得放逸，懃加精進，莫令後悔。此是我之教勅，是我訓誨。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Nhược hữu tôn sư sở vi (vy, vị) đệ tử khởi đại từ ai, liên niệm mẫn thương, cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo) giả, ngã kim dĩ tác. Nhữ diệc đương (đáng) phục (phúc) tác, chí vô sự xứ (xử), sơn lâm thụ hạ, không an tĩnh xứ, yến tọa tư (tai, tứ) duy, vật đắc phóng dật, cần gia tinh tiến, mạc lệnh (linh) hậu hối. Thử thị ngã chi giáo sắc, thị ngã huấn hối. ”</p>
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy. Và Tôn sư A-lan-na thuyết pháp cho đệ tử:</p>
+<p class="viet">“—‘Này các Ma-nạp ma, tâm ta cùng với từ tương ưng, biến mãn một phương, thành tựu an trú. Cũng vậy, hai ba, bốn phương, bốn hướng, phương trên, phương dưới, phổ biến cùng khắp, tâm cùng với từ tương ưng, không kết, không oán, không sân nhuế, không tranh chấp, rộng rãi, bao la, vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu an trú. Cũng vậy, bi và hỷ, tâm cùng với xả tương ưng, không kết, không oán, không nhuế, không tranh, rộng rãi, bao la, vô lượng, khéo tu tập biến mãn cùng khắp thế gian, thành tựu an trú. Này Ma-nạp ma, các con cũng nên thực hành tâm cùng với từ tương ưng, biến mãn một phương, thành tựu an trú. Cũng vậy, hai, ba, bốn phương, bốn hướng, phương trên, phương dưới, phổ biến cùng khắp tâm cùng với từ tương ưng, không kết, không oán, không nhuế, không tranh, rộng rãi, bao la, vô lượng, khéo tu tập, biến mãn khắp thế gian, thành tựu an trú. Cũng vậy, bi và hỷ, tâm cùng với xả tương ưng, không kết, không oán, không nhuế, không tranh, rộng rãi bao la, vô lượng, khéo tu tập, biến mãn cùng khắp thế gian, thành tựu an trú.’</p>
+<p class="viet">“Tôn sư A-lan-na đã thuyết pháp cho đệ tử như vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn sư tu tâm từ, bi, hỷ, xả biến mãn khắp thế gian và khuyên đệ tử cùng tu.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“ Tôn sư A-lan-na lại thuyết Phạm thế pháp cho đệ tử. Khi Tôn sư A-lan-na thuyết Phạm thế pháp cho các đệ tử, nếu có vị nào không thực hành pháp ấy đầy đủ, thì sau khi thân hoại mạng chung, vị ấy sanh vào Tứ thiên vương hoặc sanh vào Tam thập tam thiên, hoặc sanh vào Diệm-ma thiên, hoặc sanh vào Đâu-suất-đà thiên, hoặc sanh vào Hóa lạc thiên, hoặc sanh vào Tha hóa lạc thiên. Còn lúc Tôn sư A-lan-na thuyết Phạm thế pháp cho các đệ tử, nếu vị nào phụng hành pháp ấy đầy đủ, tu bốn Phạm trụ, xả ly ái dục, thì sau khi thân hoại mạng chung, vị ấy được sanh vào cõi Phạm thiên.</p>
+<p class="viet">“Bấy giờ Tôn sư A-lan-na nghĩ rằng: ‘Đến đời sau, ta không nên cùng với đệ tử sanh chung nơi. Vậy nay ta nên tu tăng thượng từ. Sau khi tu tăng thượng từ, mạng chung sẽ được sanh vào trong Hoảng dục thiên.’ Nghĩ vậy, sau đó Tôn sư A-lan-na liền tu tăng thượng từ, sau khi tu tăng thượng từ, mạng chung được sanh vào cõi Hoảng dục thiên. Tôn sư A-lan-na và các đệ tử đã tu học đạo không hư đối, được đại phước báo.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Tôn sư thuyết Phạm thế pháp. Ai hành chưa đủ thì sanh các cõi trời Dục giới, ai hành đủ bốn Phạm trụ thì sanh Phạm thiên; còn Tôn sư tu tăng thượng từ và sanh lên Hoảng dục thiên.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các Tỳ-kheo, các ngươi nghĩ sao, Tôn sư A-lan-na thuở xưa ấy là ai khác chăng? Chớ nghĩ như vậy. Vì sao? Các Tỳ-kheo nên biết, vị ấy chính là Ta vậy. Bấy giờ Ta tên là Tôn sư A-lan-na. Lúc đó Ta có vô lượng trăm ngàn đệ tử. Ta đã thuyết Phạm thế pháp cho các đệ tử ấy. Lúc Ta thuyết Phạm thế pháp cho các đệ tử; có người phụng hành không đầy đủ pháp ấy, nên khi lâm chung, đã sanh vào Tứ thiên vương, hoặc Tam thập tam thiên, hoặc Diệm-ma thiên hoặc Đâu-suất-đà thiên, hoặc Hóa lạc thiên, hoặc Tha hóa lạc thiên. Còn lúc Ta thuyết Phạm thế pháp cho các đệ tử; có vị phụng hành đầy đủ pháp ấy, tu bốn Phạm thất, xả ly ái dục, thì sau khi mạng chung, được sanh vào cõi Phạm thiên. Bấy giờ Ta nghĩ rằng: ‘Đời sau Ta không nên cùng với các đệ tử sanh chung một nơi. Vậy nay ta nên tu tăng thượng từ. Sau khi tu tăng thượng từ, mạng chung sẽ được sanh vào cõi Hoảng dục thiên.’ Ta và các đệ tử bấy giờ tu học đạo không hư dối, được đại quả báo. Bấy giờ Ta làm lợi ích cho mình, làm lợi ích cho kẻ khác, làm lợi ích cho mọi người. Ta thương xót thế gian, mưu cầu thiện lợi và hữu ích, an ổn khoái lạc cho Trời và Người. Lúc ấy, Ta thuyết pháp chưa đến chỗ rốt ráo, chưa rốt ráo bạch tịnh, chưa rốt ráo Phạm hạnh, chưa thành tựu rốt ráo Phạm hạnh. Bấy giờ Ta chưa xa lìa được sự sanh, sự già, bệnh tật, sự chết, khóc lóc, áo não, cũng chưa thoát khỏi mọi khổ đau. Này các Tỳ-kheo, nay Ta là Bậc Xuất Thế, Như Lai, Vô Sở Trước Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Nay Ta tự làm lợi cho mình, làm lợi ích cho kẻ khác, làm lợi ích cho mọi người. Ta thương xót thế gian, mưu cầu thiện lợi và hữu ích, an ổn, khoái lạc cho Trời và Người. Nay Ta thuyết pháp đã đến chỗ rốt ráo, rốt ráo bạch tịnh, rốt ráo Phạm hạnh, thành tựu Phạm hạnh. Nay Ta đã xa lìa sự sanh, sự già, tật bệnh, sự chết, khóc lóc, áo não. Nay Ta đã thoát khỏi mọi khổ đau.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn cho biết Tôn sư A-lan-na chính là Ngài thuở trước. Thuở ấy pháp Ngài nói chưa rốt ráo, chưa thoát sanh, già, bệnh, chết; nay Ngài là Như Lai, pháp đã rốt ráo bạch tịnh và Ngài đã thoát mọi khổ đau.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Này các Tỳ-kheo, nếu có người nói đúng, thì sẽ nói rằng: ‘Mạng sống con người ngắn ngủi, phút chốc đã qua đời khác; do đó cần phải làm các việc lành, cần tu Phạm hạnh, vì đã sanh ra không thể không chết.’ Này các Tỳ-kheo, nay nói như thế là nói đúng. Vì sao? Vì nay có ai trường thọ thì lâu lắm là một trăm tuổi, hoặc quá hơn một ít nữa mà thôi. Nếu ai trường thọ, thì sống được ba trăm mùa, một trăm mùa xuân, một trăm mùa hạ, một trăm mùa đông. Như vậy sống được một ngàn hai trăm tháng; bốn trăm tháng mùa xuân, bốn trăm tháng mùa hạ, bốn trăm tháng mùa đông. Sống một ngàn hai trăm tháng là sống hai ngàn bốn trăm nửa tháng, tám trăm mùa xuân, tám trăm mùa hạ, tám trăm mùa đông. Sống hai ngàn bốn trăm nửa tháng là ba vạn sáu ngàn ngày đêm; một vạn hai ngàn mùa xuân, một vạn hai ngàn mùa hạ, một vạn hai ngàn mùa đông. Sống ba vạn sáu ngàn ngày đêm là bảy vạn hai ngàn lần ăn với nghỉ ăn và bú sữa mẹ.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Nói mạng người ngắn ngủi là nói đúng. Người sống lâu chỉ trăm tuổi hoặc hơn chút ít, tức ba trăm mùa, một ngàn hai trăm tháng, ba vạn sáu ngàn ngày đêm, bảy vạn hai ngàn lần ăn và nghỉ ăn.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<p class="viet">“Về sự nghỉ ăn, đó là khổ không ăn, sân không ăn, bệnh không ăn, bận việc không ăn, đi đường không ăn, đến chỗ nhà vua không ăn, ngày trai không ăn, thất bại không nên ăn.</p>
+<p class="viet">“Này các Tỳ-kheo, đó là sự sống trong một trăm năm. Trong một trăm năm ấy với bao nhiêu mùa; với bấy nhiêu mùa có bao nhiêu tháng, với bấy nhiêu tháng nửa tháng, bao nhiêu ngày, bao nhiêu đêm, bao nhiêu ngày đêm, bao nhiêu lần ăn, bao nhiêu lần nghỉ ăn, bao nhiêu lần ăn và nghỉ ăn.</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+
+Có nhiều lý do phải nghỉ ăn như khổ, sân, bệnh, bận việc, đi đường, ngày trai. Thế Tôn đã kể rõ một trăm năm có bao nhiêu mùa, tháng, ngày đêm, lần ăn và nghỉ ăn.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">“Này các Tỳ-kheo, như một Tôn sư khởi tâm đại bi đoái tưởng, xót thương, mưu cầu thiện lợi ích, an ổn khoái lạc cho đệ tử; sự việc ấy Ta đã làm xong. Các ngươi hãy nên làm như vậy: Hãy đến nơi rừng vắng, nơi rừng sâu núi thẳm, hay dưới gốc cây, nơi yên tĩnh an ổn mà tĩnh tọa tư duy, không được phóng dật, luôn luôn tinh tấn, đừng để hối hận về sau. Đó là lời khuyến giáo của Ta. Đó là huấn thị của ta.”</p>
-<span class="kinh-cite">MA 160 - T26 0684c08–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_040" target="_blank" rel="noopener">CBETA T0026_040</a></span>
-</div></div>
-## Kết kinh
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn kết của kinh:
+Như một Tôn sư thương xót đệ tử, những gì cần làm Thế Tôn đã làm xong. Các Tỳ-kheo hãy đến rừng vắng, gốc cây mà tĩnh tọa tư duy, không phóng dật, tinh tấn, đừng để hối hận về sau.
 
-<div class="kinh"><div class="kinh-head">Kết kinh - MA 160 ¶52</div><div class="kinh-body">
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
 <p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 160 - T26 0682b12–0684c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma160/vi/tue_sy" target="_blank" rel="noopener">ma160/vi/tue_sy</a>)</span>
-</div></div>
+<p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
 
+Phật thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
 ## Giải thích
 
