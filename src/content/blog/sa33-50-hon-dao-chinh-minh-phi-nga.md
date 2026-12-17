@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa33", "sa35", "sa36", "sa38", "sa49", "sa50", "vo-nga", "ngu-uan", "tu-y", "ananda", "anuruddha", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 33, 35, 36, 38, 49, 50"
-uids: ["sa33", "sa35", "sa36", "sa38", "sa49", "sa50"]
+uids: ["sa33", "sa35", "sa36", "sa38", "sa39", "sa41", "sa42", "sa43", "sa44", "sa45", "sa46", "sa49", "sa50"]
 heroImage: "/images/posts/sa33-50-hero-v1.webp"
 heroAlt: "Hòn đảo nhỏ có một cây xanh giữa dòng sông rộng lúc sương sớm, không có người - Hãy an trú nơi hòn đảo chính mình: năm uẩn không phải là ta, Tạp A-hàm 33-50"
 faq:
@@ -125,7 +125,202 @@ Câu hỏi của Phật hướng vào bên trong: ưu, bi, khổ, não do đâu 
 
 Phật dùng ví dụ một món đồ có nhiều tên gọi ở nhiều xứ: không cần cãi nhau về danh xưng. Điều Ngài chỉ ra là năm uẩn vô thường, khổ, biến dịch.
 
-## 5. SA49 - Kinh A-nan (1) (<span class="han">阿難</span>)
+## 5. SA39 - Năm loại hạt giống
+
+<div class="kinh"><div class="kinh-head">Năm loại hạt giống - SA 39 1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五種種子。何等為五？謂根種子、莖種子、節種子、自落種子、實種子。此五種子不斷、不壞、不腐、不中風，新熟堅實，有地界而無水界，彼種子不生長增廣。若彼種新熟堅實，不斷、不壞、不中風，有水界而無地界，彼種子亦不生長增廣。若彼種子新熟堅實，不斷、不壞、不腐、不中風，有地、水界，彼種子生長增廣。「比丘！彼五種子者，譬取陰俱識；地界者，譬四識住；水界者，譬貪喜四取攀緣識住。何等為四？於色中識住，攀緣色，喜貪潤澤，生長增廣；於受、想、行中識住，攀緣受、想、行，貪喜潤澤，生長增廣。比丘！識於中若來、若去、若住、若沒、若生長增廣。「比丘！若離色、受、想、行，識有若來、若去、若住、若生者，彼但有言數，問已不知，增益生癡，以非境界故。色界離貪，離貪已，於色封滯意生縛斷；於色封滯意生縛斷已，攀緣斷；攀緣斷已，識無住處，不復生長增廣。受、想、行界離貪，離貪已，於行封滯意生觸斷；於行封滯意生觸斷已，攀緣斷，攀緣斷已，彼識無所住，不復生長增廣。不生長故，不作行；不作行已住，住已知足，知足已解脫；解脫已，於諸世間都無所取、無所著；無所取、無所著已，自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』我說彼識不至東、西、南、北、四維、上、下，無所至趣，唯見法，欲入涅槃、寂滅、清涼、清淨、真實。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có năm loại hạt giống. Năm loại đó là gì? Đó là, hạt giống từ rễ, hạt giống từ thân, hạt giống từ đốt, hạt giống tự rụng, hạt giống từ quả. Năm loại hạt giống này tuy không bị gián đoạn, không bị hư hoại, không bị mục thối, không bị trúng gió, vừa chín, chắc hạt, có đất, nhưng nếu không có nước, thì những loại hạt giống đó không thể sanh trưởng lớn mạnh được. Nếu những hạt giống mới vừa chín tới, chắc hạt này, tuy không bị gián đoạn, không bị hư hoại, không bị mục thối, không bị trúng gió, có nước, nhưng nếu không có đất, thì chúng cũng không sanh trưởng lớn mạnh được. Nếu những hạt giống mới vừa chín tới, chắc hạt này, mà không bị gián đoạn, không bị hư hoại, không bị mục thối, không bị trúng gió, có nước, có đất đầy đủ, thì những hạt giống này sẽ sanh trưởng lớn mạnh.</p>
+<p class="viet">“Tỳ-kheo, năm loại hạt giống này được ví cho các thọ ấm cùng hiện hữu với thức. Đất được ví cho bốn thức trụ. Nước được ví cho hỷ tham. Bốn thủ vin bám nơi thức mà trụ. Bốn là những gì? Thức trụ ở trong sắc, vin bám sắc, hỷ tham được ướt nhuần, sanh trưởng lớn mạnh. Cũng vậy, thức trụ trong thọ, tưởng và hành, vin bám thọ, tưởng, hành, hỷ tham được ướt nhuần, sanh trưởng lớn mạnh.</p>
+<p class="viet">“Tỳ-kheo, thức ở trong đó, hoặc đến, hoặc đi, hoặc hiện, hoặc mất, hoặc sanh trưởng lớn mạnh.</p>
+<p class="viet">“Tỳ-kheo, nếu lìa sắc, thọ, tưởng, hành mà thức có đến, có đi, có hiện, có mất, có sanh, thì chỉ có trên ngôn thuyết, chứ nếu hỏi đến thì sẽ không biết, càng làm cho si mê, vì không phải là cảnh giới.</p>
+<p class="viet">“Đối với sắc giới mà lìa tham. Khi đã lìa tham rồi, sự trói buộc bởi ý sanh và sự ngưng trệ nơi sắc bị đoạn trừ. Khi sự trói buộc bởi ý sanh và sự ngưng trệ nơi thức bị đoạn trừ rồi, thì sự vin bám bị cắt đứt. Khi sự vin bám bị cắt đứt rồi, thì thức cũng không còn chỗ trụ để sanh trưởng lớn mạnh trở lại. Cũng vậy, đối với thọ, tưởng và hành giới lìa tham. Khi đã lìa tham rồi, thì ý sanh xúc và sự ngưng trệ nơi hành bị đoạn trừ. Khi ý sanh xúc và sự ngưng trệ nơi hành bị đoạn trừ rồi, thì sự vin bám bị cắt đứt. Khi sự vin bám bị cắt đứt rồi, thì thức cũng không còn chỗ trụ để sanh trưởng lớn mạnh trở lại. Vì đã không sanh trưởng cho nên không tác hành. Khi đã không tác hành, thì trụ vững. Do an trụ vững mà tri túc. Do tri túc mà giải thoát. Do giải thoát mà đối với các thế gian không còn gì để thủ, không còn gì để chấp trước. Khi đã không còn gì để thủ và không còn gì để chấp trước, do đó tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết sẽ không còn tái sanh đời sau nữa.’</p>
+<p class="viet">“Ta nói thức này, không đi sang Đông, Tây, Nam, Bắc, bốn phía, trên, dưới. Nó không đi đến đâu cả, mà chỉ ngay trong đời hiện tại sẽ nhập Niết-bàn, tịch diệt, thanh lương, thanh tịnh, chân thật.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 39 - T99 0008c27–0009a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Năm loại hạt giống dù còn tốt mà không có đất, nước thì không sanh trưởng. Đức Phật ví năm loại hạt giống với thức có thủ, đất với bốn thức trụ, nước với hỷ tham; thức trụ vào sắc, thọ, tưởng, hành, được hỷ tham thấm nhuần mà tăng trưởng. Khi lìa tham đối với bốn thức trụ thì thức không còn chỗ trụ, không đi đến đâu cả, ngay đời hiện tại nhập Niết-bàn.
+
+## 6. SA41 - Năm như thật tri về năm thọ ấm
+
+<div class="kinh"><div class="kinh-head">Năm như thật tri về năm thọ ấm - SA 41 1-31</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五受陰——色受陰，受、想、行、識受陰。我於此五受陰，五種如實知——色如實知，色集、色味、色患、色離如實知。如是受、想、行、識如實知，識集、識味、識患、識離如實知。「云何色如實知？諸所有色，一切四大及四大造色，是名色，如是色如實知。云何色集如實知？於色喜愛，是名色集，如是色集如實知。云何色味如實知？謂色因緣生喜樂，是名色味，如是色味如實知。云何色患如實知？若色無常、苦、變易法，是名色患，如是色患如實知。云何色離如實知？若於色調伏欲貪、斷欲貪、越欲貪，是名色離，如是色離如實知。「云何受如實知？有六受身——眼觸生受，耳、鼻、舌、身、意觸生受，是名受，如是受如實知。云何受集如實知？觸集是受集，如是受集如實知。云何受味如實知？緣六受生喜樂，是名受味，如是受味如實知。云何受患如實知？若受無常、苦、變易法，是名受患，如是受患如實知。云何受離如實知？於受調伏欲貪、斷欲貪、越欲貪，是名受離，如是受離如實知。「云何想如實知？謂六想身。云何為六？謂眼觸生想，耳、鼻、舌、身、意觸生想，是名想，如是想如實知。云何想集如實知？謂觸集是想集，如是想集如實知。云何想味如實知？想因緣生喜樂，是名想味，如是想味如實知。云何想患如實知？謂想無常、苦、變易法，是名想患，如是想患如實知。云何想離如實知？若於想調伏欲貪、斷欲貪、越欲貪，是名想離，如是想離如實知。「云何行如實知？謂六思身——眼觸生思，耳、鼻、舌、身、意觸生思，是名為行，如是行如實知。云何行集如實知？觸集是行集，如是行集如實知。云何行味如實知？謂行因緣生喜樂，是名行味，如是行味如實知。云何行患如實知？若行無常、苦、變易法，是名行患，如是行患如實知。云何行離如實知？若行調伏欲貪、斷欲貪、越欲貪，是名行離，如是行離如實知。「云何識如實知？謂六識身——眼識身，耳、鼻、舌、身、意識身，是名為識身，如是識身如實知。云何識集如實知？謂名色集，是名識集，如是識集如實知。云何識味如實知？識因緣生喜樂，是名識味，如是識味如實知。云何識患如實知？若識無常、苦、變易法，是名識患，如是識患如實知。云何識離如實知？謂於識調伏欲貪、斷欲貪、越欲貪，是名識離，如是識離如實知。「比丘！若沙門、婆羅門於色如是知、如是見；如是知、如是見，離欲向，是名正向。若正向者，我說彼入。受、想、行、識亦復如是。若沙門、婆羅門於色如實知、如實見，於色生厭、離欲，不起諸漏，心得解脫；若心得解脫者，則為純一；純一者，則梵行立；梵行立者，離他自在，是名苦邊。受、想、行、識亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có năm thọ ấm. Đó là sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Ta đối với năm thọ ấm này, có năm như thật tri. Như thật tri về sắc, về sự tập khởi của sắc, về vị ngọt của sắc, về tai hại của sắc và về sự xuất ly sắc. Cũng vậy, như thật tri về thọ, tưởng, hành, thức, về sự tập khởi của thức, về vị ngọt của thức, về tai hại của thức và về sự xuất ly thức.</p>
+<p class="viet">“Thế nào là như thật tri về sắc? Những gì là sắc là tất cả bốn đại và sắc do bốn đại sanh ra. Đó gọi là sắc. Như vậy, như thật tri về sắc.</p>
+<p class="viet">“Thế nào là như thật tri về sự tập khởi của sắc? Đối với sắc mà có hỷ ái. Đó gọi là sự tập khởi của sắc. Như vậy, như thật tri về sự tập khởi của sắc.</p>
+<p class="viet">“Thế nào là như thật tri về vị ngọt của sắc? Do duyên vào sắc mà sanh ra hỷ lạc. Đó gọi là vị ngọt của sắc. Như vậy, như thật tri về vị ngọt của sắc.</p>
+<p class="viet">“Thế nào là như thật tri về sự tai hại của sắc? Sắc là vô thường, khổ, là pháp biến dịch. Đóù gọi là sự tai hại của sắc. Như vậy, như thật tri về sự tai hại của sắc.</p>
+<p class="viet">“Thế nào là như thật tri về sự xuất ly sắc? Đối với sắc mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly sắc. Như vậy, như thật tri về sự xuất ly sắc.</p>
+<p class="viet">“Thế nào là như thật tri về thọ? Có sáu thọ thân. Thọ phát sanh từ nhãn xúc, thọ phát sanh từ tai, mũi, lưỡi, thân và ý xúc. Đó gọi là sáu thọ. Như vậy, như thật tri về thọ.</p>
+<p class="viet">“Thế nào là như thật tri về sự tập khởi của thọ? Sự tập khởi của xúc là sự tập khởi của thọ. Như vậy, như thật tri về sự tập khởi của thọ.</p>
+<p class="viet">“Thế nào là như thật tri về vị ngọt của thọ? Hỷ lạc duyên vào sáu thọ mà sanh. Đó gọi là vị ngọt của thọ. Như vậy, như thật tri về vị ngọt của thọ.</p>
+<p class="viet">“Thế nào là như thật tri về sự tai hại của thọ? Thọ là vô thường, khổ, là pháp biến dịch. Đóù gọi là tai hại của thọ. Như vậy, như thật tri về sự tai hại của thọ.</p>
+<p class="viet">“Thế nào là như thật tri về sự xuất ly thọ? Đối với thọ mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là lìa thọ. Như vậy, như thật tri về sự lìa thọ.</p>
+<p class="viet">“Thế nào là như thật tri về về tưởng? Có sáu tưởng thân. Tưởng phát sanh bởi nhãn xúc; tưởng phát sanh bởi tai, mũi, lưỡi, thân, ý xúc. Đó gọi là tưởng. Như vậy, như thật tri về tưởng.</p>
+<p class="viet">“Thế nào là như thật tri về sự tập khởi của tưởng? Sự tập khởi của xúc là sự tập khởi của tưởng. Như vậy, như thật tri về sự tập khởi của tưởng.</p>
+<p class="viet">“Thế nào là như thật tri về vị ngọt của tưởng? Hỷ lạc do duyên vào tưởng mà sanh. Đó gọi là vị ngọt của tưởng. Như vậy, như thật tri về vị ngọt của tưởng.</p>
+<p class="viet">“Thế nào như thật tri về sự tai hại của tưởng? Tưởng là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của tưởng. Như vậy, như thật tri về sự tai hại của tưởng.</p>
+<p class="viet">“Thế nào là như thật tri về sự xuất ly tưởng? Đối với tưởng mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự lìa tưởng. Như vậy, như thật tri về sự lìa tưởng.</p>
+<p class="viet">“Thế nào là như thật tri về sự hiện hữu của hành? Có sáu tư thân. Tư phát sanh bởi nhãn xúc. Tư phát sanh bởi tai, mũi, lưỡi, thân, ý xúc. Đó gọi là hành. Như vậy, như thật tri về hành.</p>
+<p class="viet">“Thế nào là như thật tri về sự tập khởi của hành? Sự tập khởi của xúc là sự tập khởi của hành. Như vậy, như thật tri về sự tập khởi của hành.</p>
+<p class="viet">“Thế nào là như thật tri về vị ngọt của hành? Hỷ lạc do duyên vào hành mà sanh. Đó gọi là vị ngọt của hành. Như vậy, như thật tri về vị ngọt của hành.</p>
+<p class="viet">“Thế nào gọi là như thật tri về sự tai hại của hành? Hành là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của hành. Như vậy, như thật tri về sự tai hại của hành.</p>
+<p class="viet">“Thế nào là như thật tri về sự xuất ly hành? Đối với hành mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly hành. Như vậy, như thật tri về sự xuất ly hành.</p>
+<p class="viet">“Thế nào là như thật tri về thức? Có sáu thức thân. Thức của mắt, thức của tai, mũi, lưỡi, thân, ý. Đó gọi là thức. Như vậy, như thật tri về thức.</p>
+<p class="viet">“Thế nào là như thật tri về sự tập khởi của thức? Sự tập khởi của sắc là sự tập khởi của thức. Như vậy, như thật tri về sự tập khởi của thức.</p>
+<p class="viet">“Thế nào là như thật tri về vị ngọt của thức? Hỷ lạc do duyên vào thức mà sanh. Đó gọi là vị ngọt của thức. Như vậy, như thật tri về vị ngọt của thức.</p>
+<p class="viet">“Thế nào là như thật tri về sự tại hại của thức? Thức là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của thức. Như vậy, như thật tri về sự tai hại của thức.</p>
+<p class="viet">“Thế nào là như thật tri về sự xuất ly thức? Đối với thức mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự lìa thức. Như vậy, như thật tri về sự xuất ly của thức.</p>
+<p class="viet">“Tỳ-kheo, nếu Sa-môn, Bà-la-môn nào, đối với sắc mà biết như vậy, mà thấy như vậy, thì do biết như vậy, thấy như vậy người đó hướng đến ly dục, đó gọi là chánh hướng. Nếu người nào hướng đến chân chánh, thì ta nói người đó đã được thể nhập. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào, đối với sắc mà biết như thật, thấy như thật; do biết như thật, thấy như thật, đối với sắc sanh yểm ly, ly dục, không khởi lên các lậu, tâm đạt được giải thoát. Nếu người nào đã đạt được tâm giải thoát, thì người đó thuần nhứt. Người nào đã được thuần nhứt, thì phạm hạnh đã lập. Người nào phạm hạnh đã lập, không còn bị ai khống chế. Đó gọi là biên tế của khổ. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 41 - T99 0009b08–0010a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đối với mỗi thọ ấm, Đức Phật có năm như thật tri: biết sắc, sự tập khởi của sắc, vị ngọt, tai hại và sự xuất ly sắc. Kinh lần lượt định nghĩa: sắc là bốn đại và sắc do bốn đại sanh ra, tập khởi của sắc là hỷ ái đối với sắc, cho đến xuất ly là điều phục, đoạn trừ dục tham. Ai biết như thật như vậy, đã lập phạm hạnh, không còn bị ai khống chế, gọi là biên tế của khổ.
+
+## 7. SA42 - Bảy xứ thiện và ba phương pháp quán nghĩa
+
+<div class="kinh"><div class="kinh-head">Bảy xứ thiện và ba phương pháp quán nghĩa - SA 42 1-43</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有七處善、三種觀義。盡於此法得漏盡，得無漏，心解脫、慧解脫，現法自知身作證具足住：『我生已盡，梵行已立，所作已作，自知不受後有。』云何比丘七處善？比丘！如實知色、色集、色滅、色滅道跡、色味、色患、色離如實知；如是受、想、行、識，識集、識滅、識滅道跡、識味、識患、識離如實知。「云何色如實知？諸所有色、一切四大及四大造色，是名為色，如是色如實知。云何色集如實知？愛喜是名色集，如是色集如實知。云何色滅如實知？愛喜滅是名色滅，如是色滅如實知。云何色滅道跡如實知？謂八聖道——正見、正志、正語、正業、正命、正方便、正念、正定，是名色滅道跡，如是色滅道跡如實知。云何色味如實知？謂色因緣生喜樂，是名色味，如是色味如實知。云何色患如實知？若色無常、苦、變易法，是名色患，如是色患如實知。云何色離如實知？謂於色調伏欲貪、斷欲貪、越欲貪，是名色離，如是色離如實知。「云何受如實知？謂六受——眼觸生受，耳、鼻、舌、身、意觸生受，是名受，如是受如實知。云何受集如實知？觸集是受集，如是受集如實知。云何受滅如實知？觸滅是受滅，如是受滅如實知。云何受滅道跡如實知？謂八聖道——正見乃至正定，是名受滅道跡，如是受滅道跡如實知。云何受味如實知？受因緣生喜樂，是名受味，如是受味如實知。云何受患如實知？若無常、苦、變易法，是名受患，如是受患如實知。云何受離如實知？若於受調伏欲貪、斷欲貪、越欲貪，是名受離，如是受離如實知。「云何想如實知？謂六想——眼觸生想，耳、鼻、舌、身、意觸生想，是名為想，如是想如實知。云何想集如實知？觸集是想集，如是想集如實知。云何想滅如實知？觸滅是想滅，如是想滅如實知。云何想滅道跡如實知？謂八聖道——正見乃至正定，是名想滅道跡，如是想滅道跡如實知。云何想味如實知？想因緣生喜樂，是名想味，如是想味如實知。云何想患如實知？若想無常、苦、變易法，是名想患，如是想患如實知。云何想離如實知？若於想調伏欲貪、斷欲貪、越欲貪，是名想離，如是想離如實知。「云何行如實知？謂六思身——眼觸生思，耳、鼻、舌、身、意觸生思，是名為行，如是行如實知。云何行集如實知？觸集是行集，如是行集如實知。云何行滅如實知？觸滅是行滅，如是行滅如實知。云何行滅道跡如實知？謂八聖道——正見乃至正定，是名行滅道跡，如是行滅道跡如實知。云何行味如實知？行因緣生喜樂，是名行味，如是行味如實知。云何行患如實知？若行無常、苦、變易法，是名行患，如是行患如實知。云何行離如實知？若於行調伏欲貪、斷欲貪、越欲貪，是名行離，如是行離如實知。「云何識如實知？謂六識身——眼識，耳、鼻、舌、身、意識身，是名為識，如是識如實知。云何識集如實知？名色集是識集，如是識集如實知。云何識滅如實知？名色滅是識滅，如是識滅如實知。云何識滅道跡如實知？謂八聖道——正見乃至正定，是名識滅道跡，如是識滅道跡如實知。云何識味如實知？識因緣生喜樂，是名識味，如是識味如實知。云何識患如實知？若識無常、苦、變易法，是名識患，如是識患如實知。云何識離如實知？若識調伏欲貪、斷欲貪、越欲貪，是名識離如實知。比丘！是名七處善。「云何三種觀義？比丘！若於空閑、樹下、露地，觀察陰、界、入，正方便思惟其義，是名比丘三種觀義。是名比丘七處善、三種觀義。盡於此法得漏盡，得無漏，心解脫、慧解脫，現法自知作證具足住：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có bảy xứ thiện, với ba phương pháp quán nghĩa, hoàn toàn ở trong trong pháp này mà chứng đắc lậu tận, đắc vô lậu tâm giải thoát, tuệ giải thoát, ngay trong đời này mà tự tri, tự thân chứng ngộ cụ túc và an trụ, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
+<p class="viet">“Tỳ-kheo, thế nào là bảy xứ thiện? Tỳ-kheo biết như thật về sắc; biết như thật về sự tập khởi của sắc, về sự tận diệt của sắc, về con đường đưa đến sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Cũng vậy, biết như thật về thọ, tưởng, hành, thức; biết như thật về sự tập khởi của thức, về sự tận diệt của thức, về con đường đưa đến sự diệt tạân của thức, về vị ngọt của thức, về sự tai hại của thức, về sự xuất ly của thức.</p>
+<p class="viet">“Thế nào là biết như thật về sắc? Những gì là sắc là tất cả bốn đại và sắc do bốn đại tạo ra. Đó gọi là sắc. Như vậy là biết như thật về sắc.</p>
+<p class="viet">“Thế nào là biết như thật về sự tập khởi của sắc? Ái hỷ là sự tập khởi của sắc. Như vậy là biết như thật về sự tập khởi của sắc.</p>
+<p class="viet">“Thế nào là biết như thật về sự đoạn tận của sắc? Ái hỷ diệt. Đó gọi là sự diệt tận của sắc. Như vậy là biết như thật về sự diệt tận của sắc.</p>
+<p class="viet">“Thế nào là biết như thật về con đường đưa đến sự tận diệt của sắc? Là tám Thánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là con đường đưa đến sự tận diệt của sắc. Như vậy là biết như thật về con đường đưa đến sự tận diệt của sắc.</p>
+<p class="viet">“Thế nào là biết như thật về vị ngọt của sắc? Hỷ lạc do duyên vào sắc mà sanh. Đó gọi là vị ngọt của sắc. Như vậy là biết như thật về vị ngọt của sắc.</p>
+<p class="viet">“Thế nào là biết như thật về sự tai hại của sắc? Sắc là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của sắc. Như vậy là biết như thật về sự tai hại của sắc.</p>
+<p class="viet">“Thế nào là biết như thật về sự xuất ly sắc? Đối với sắc mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly sắc. Như vậy là biết như thật về sự xuất ly sắc.</p>
+<p class="viet">“Thế nào là biết như thật về sự hiện hữu của thọ? Có sáu loại thọ: mắt tiếp xúc sanh ra thọ và tai, mũi, lưỡi, thân, ý khi tiếp xúc sanh ra thọ, đó gọi là sự hiện hữu của thọ. Như vậy là biết như thật về sự hiện hữu của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về sự tập khởi của thọ? Sự tập khởi của xúc là sự tập khởi của thọ. Như vậy là biết như thật về sự tập khởi của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về sự đoạn tận của thọ? Khi xúc diệt, thì đó là sự diệt tận của thọ. Như vậy là biết như thật về sự diệt tận của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về con đường đưa đến sự tận diệt của thọ? Là tám Thánh đạo: Chánh kiến… cho đến chánh định, đó gọi là con đường đưa đến sự tận diệt của thọ. Như vậy là biết như thật về con đường đưa đến sự tận diệt của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về vị ngọt của thọ? Hỷ lạc do duyên thọ mà sanh. Đó gọi là vị ngọt của thọ. Như vậy là biết như thật về vị ngọt của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về sự tai hại của thọ? Thọ là vô thường, khổ, là biến dịch. Đó gọi là sự tai hại của thọ. Như vậy là biết như thật về sự tai hại của thọ.</p>
+<p class="viet">“Thế nào là biết như thật về sự xuất ly thọ? Nếu ở nơi thọ mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự lìa thọ. Như vậy là biết như thật về sự lìa thọ.</p>
+<p class="viet">“Thế nào là biết như thật về tưởng? Có sáu tưởng thân. Tưởng phát sanh từ xúc của mắt; tưởng phát sanh từ xúc của tai, mũi, lưỡi, thân, ý. Đó gọi là sự hiện hữu của tưởng. Như vậy là biết như thật về sự hiện hữu của tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về sự tập khởi của tưởng? Tập khởi của xúc là tập khởi của tưởng. Như vậy là biết như thật về sự tập khởi của tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về sự diệt tận của tưởng? Diệt tận xúc là diệt tận tưởng. Như vậy là biết như thật về sự đoạn diệt của tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về con đường đưa đến sự diệt tận của tưởng? Là tám Thánh đạo: Chánh kiến… cho đến chánh định. Đó gọi là con đường đưa đến sự đoạn diệt của tưởng. Như vậy là biết như thật về con đường đoạn diệt của tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về vị ngọt của tưởng? Hỷ lạc nhờ duyên vào tưởng mà sanh ra. Đó gọi là vị ngọt của tưởng. Như vậy là biết như thật về vị ngọt của tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về sự tai hại của tưởng? Tưởng làø vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của tưởng. Như vậy là biết như thật về sự tai hại của tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về sự xuất ly tưởng? Nếu ở nơi tưởng mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly tưởng. Như vậy là biết như thật về sự xuất ly tưởng.</p>
+<p class="viet">“Thế nào là biết như thật về hành? Có sáu tư thân. Tư phát sanh từ xúc của mắt. Tư phát sanh từ xúc của tai, mũi, lưỡi, thân, ý. Đó gọi là hành. Như vậy là biết như thật về sự hiện hữu của hành.</p>
+<p class="viet">Thế nào là biết như thật về sự tập khởi của hành? Sự tập khởi của xúc là sự tập khởi của hành. Như vậy là biết như thật về sự tập khởi của hành.</p>
+<p class="viet">“Thế nào là biết như thật về sự diệt tận của hành? Sự diệt tận của xúc là sự diệt tận của hành. Như vậy là biết như thật về sự diệt tận của hành.</p>
+<p class="viet">“Thế nào là biết như thật về con đường đưa đến sự diệt tận của hành? Là tám Thánh đạo: Chánh kiến cho đến chánh định. Đóù gọi là con đường đưa đến sự diệt tận của hành. Như vậy là biết như thật về con đường đưa đến sự diệt tận của hành.</p>
+<p class="viet">Thế nào là biết như thật về vị ngọt của hành? Hỷ lạc do duyên vào hành mà sanh ra, nên gọi là vị ngọt của hành. Như vậy là biết như thật về vị ngọt của hành.</p>
+<p class="viet">“Thế nào là biết như thật về sự tai hại của hành? Hành là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của hành. Như vậy là biết như thật về sự tai hại của hành.</p>
+<p class="viet">“Thế nào là biết như thật về sự xuất ly hành? Nếu ở nơi hành mà điều phục dục tham, đoạn trừ dục tham, vượt qua được dục tham. Đó gọi là sự xuất ly hành. Như vậy là biết như thật về sự xuất ly hành.</p>
+<p class="viet">“Thế nào là biết như thật về thức? Có sáu thức thân. Thức của mắt, tai, mũi, lưỡi, thân, ý. Đó gọi là sự hiện hữu của thức. Như vậy là biết như thật về sự hiện hữu của thức.</p>
+<p class="viet">“Thế nào là biết như thật về sự tập khởi của thức? Sự tập khởi của danh sắc là sự tập khởi của thức. Như vậy là biết như thật về sự tập khởi của thức.</p>
+<p class="viet">“Thế nào là biết như thật về sự diệt tận của thức? Sự diệt tận của danh sắc là sự diệt tận của thức. Như vậy là biết như thật về sự diệt tận của thức.</p>
+<p class="viet">“Thế nào là biết như thật về con đường đưa đến sự diệt tận của thức? Là tám Thánh đạo: Chánh kiến cho đến chánh định. Đó gọi là con đường đưa đến sự diệt tận của thức. Như vậy là biết như thật về con đường đưa đến sự diệt tận của thức.</p>
+<p class="viet">“Thế nào là biết như thật về vị ngọt của thức? Hỷ lạc do duyên thức mà sanh. Đó gọi là vị ngọt của thức. Như vậy là biết như thật về vị ngọt của thức.</p>
+<p class="viet">“Thế nào là biết như thật về sự tai hại của thức? Thức là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của thức. Như vậy là biết như thật về sự tai hại của thức.</p>
+<p class="viet">“Thế nào là biết như thật về sự xuất ly thức? Nếu ở nơi thức mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly thức. Như vậy là biết như thật về sự xuất ly thức.</p>
+<p class="viet">“Tỳ-kheo, đó gọi là bảy xứ thiện.</p>
+<p class="viet">“Thế nào là ba phương pháp quán nghĩa? Nếu, Tỳ-kheo ở nơi hoang vắng, dưới gốc cây, hay nơi đồng trống, quán sát ấm, giới, nhập bằng phương tiện chân chánh mà tư duy nghĩa của chúng. Đó gọi là ba phương pháp quán nghĩa của Tỳ-kheo.</p>
+<p class="viet">“Đó gọi là bảy xứ thiện và ba phương pháp quán nghĩa của Tỳ-kheo, hoàn toàn ở trong trong pháp này mà chứng đắc lậu tận, đắc vô lậu tâm giải thoát, tuệ giải thoát, ngay trong đời này mà tự tri, tự thân chứng ngộ cụ túc và an trụ, biết rằng, ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 42 - T99 0010a05–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tỳ-kheo khéo biết bảy xứ đối với mỗi thọ ấm, gồm như thật biết sắc, sự tập khởi, sự diệt, con đường đưa đến diệt, vị ngọt, tai hại và xuất ly. Ba phương pháp quán nghĩa là ở nơi vắng vẻ, dưới gốc cây, quán sát ấm, giới, nhập bằng phương tiện chân chánh mà tư duy nghĩa của chúng. Hoàn toàn trong pháp này mà chứng đắc lậu tận, tâm giải thoát, tuệ giải thoát.
+
+## 8. SA43 - Chấp thủ sanh đắm trước
+
+<div class="kinh"><div class="kinh-head">Chấp thủ sanh đắm trước - SA 43 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「取故生著，不取則不著。諦聽，善思，當為汝說。」比丘白佛：「唯然，受教！」佛告比丘：「云何取故生著？愚癡無聞凡夫於色見是我、異我、相在，見色是我、我所而取；取已，彼色若變、若異，心亦隨轉；心隨轉已，亦生取著攝受心住；攝受心住故，則生恐怖、障礙、心亂，以取著故。愚癡無聞凡夫於受、想、行、識，見我、異我、相在，見識是我、我所而取；取已，彼識若變、若異，彼心隨轉；心隨轉故，則生取著攝受心住；住已，則生恐怖、障礙、心亂，以取著故，是名取著。「云何名不取不著？多聞聖弟子於色不見我、異我、相在，於色不見我、我所而取；不見我、我所而取色，彼色若變、若異，心不隨轉；心不隨轉故，不生取著攝受心住；不攝受住故，則不生恐怖、障礙、心亂，不取著故。如是受、想、行、識，不見我、異我、相在，不見我、我所而取。彼識若變、若異，心不隨轉；心不隨轉故，不取著攝受心住；不攝受心住故，心不恐怖、障礙、心亂，以不取著故，是名不取著。是名取著、不取著。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Chấp thủ nên sanh đắm trước. Không chấp thủ, không đắm trước. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thưa vâng, chúng con xin theo lời dạy.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Thế nào là do chấp thủ nên sanh đắm trước? Phàm phu ngu si không học, đối với sắc thấy là ngã, khác ngã, hay ở trong nhau; thấy sắc là ngã, hay ngã sở để mà chấp thủ. Khi đã chấp thủ, nếu sắc kia chuyển biến hay đổi khác, thì tâm cũng chuyển theo. Khi tâm đã chuyển theo, thì sanh ra sự chấp thủ, nắm giữ tâm mà trụ. Sau khi trụ, sanh ra sợ hãi, chướng ngại tâm loạn, do thủ trước vậy.</p>
+<p class="viet">“Phàm phu ngu si vô học, ở nơi thọ, tưởng, hành, thức thấy là ngã, khác ngã, hay ở trong nhau; thấy thức là ngã, hay ngã sở để mà chấp thủ. Khi đã chấp thủ, nếu thức kia chuyển biến hay đổi khác, thì tâm cũng chuyển theo. Khi tâm đã chuyển theo, thì sanh ra sự chấp thủ, nắm giữ tâm mà trụ. Sau khi trụ, sanh ra sợ hãi, chướng ngại tâm loạn; do thủ trước vậy. Đó gọi là thủ trước.</p>
+<p class="viet">“Thế nào là không thủ, thì không đắm? Đa văn Thánh đệ tử ở nơi sắc không thấy ngã, khác ngã, hay ở trong nhau; ở nơi sắc không thấy ngã và ngã sở để mà chấp thủ. Không thấy ngã và ngã sở để mà chấp thủ, khi sắc kia chuyển biến, hay đổi khác, thì tâm cũng không chuyển theo. Tâm không chuyển theo, không sanh thủ trước, nắm giữ tâm mà trụ. Do không nắm giữ tâm mà trụ, không sanh sợ hãi, chướng ngại, tâm loạn; do không thủ trước vậy.</p>
+<p class="viet">“Cũng vậy, ở nơi thọ, tưởng, hành, thức không thấy ngã, khác ngã, hay ở trong nhau; ở nơi thức không thấy ngã và ngã sở để mà chấp thủ. Không thấy ngã và ngã sở để mà chấp thủ, khi thức kia chuyển biến, hay đổi khác, thì tâm cũng không chuyển theo. Tâm không chuyển theo, không sanh thủ trước, nắm giữ tâm mà trụ. Do không nắm giữ tâm mà trụ, không sanh sợ hãi, chướng ngại, tâm loạn; do không thủ trước vậy. Đó gọi là không thủ trước.</p>
+<p class="viet">“Đó gọi là thủ trước và không thủ trước.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 43 - T99 0010c20–0011a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Phàm phu thấy sắc là ngã hay ngã sở mà chấp thủ; khi sắc ấy chuyển biến, đổi khác thì tâm cũng chuyển theo, sanh chấp thủ, chướng ngại, tâm loạn. Thánh đệ tử đa văn không thấy sắc là ngã, ngã sở nên khi sắc biến đổi tâm không chuyển theo, không chướng ngại, không tâm loạn. Đó là thủ trước và không thủ trước, thọ, tưởng, hành, thức cũng vậy.
+
+## 9. SA44 - Có sanh thì có trói buộc
+
+<div class="kinh"><div class="kinh-head">Có sanh thì có trói buộc - SA 44 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若生則繫著，不生則不繫著。諦聽，善思，當為汝說。「云何若生則繫著？愚癡無聞凡夫於色集、色滅、色味、色患、色離不如實知故，於色愛喜、讚歎、取著，於色是我、我所而取；取已，彼色若變、若異，心隨變異；心隨變異故，則攝受心住，攝受心住故，則生恐怖、障礙、顧念，以生繫著故。受、想、行、識亦復如是。是名生繫著。「云何不生不繫著？多聞聖弟子色集、色滅、色味、色患、色離如實知。如實知故，不愛喜、讚歎、取著，不繫我、我所而取；以不取故，彼色若變、若異，心不隨變異；心不隨變異故，心不繫著攝受心住；不攝受心住故，心不恐怖、障礙、顧念，以不生不著故。受、想、行、識亦復如是。是名不生不繫著。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu có sanh thì sẽ có trói buộc, nếu không sanh thì sẽ không có trói buộc. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Thế nào là nếu có sanh thì sẽ có trói buộc? Phàm phu ngu si vô học, không biết như thật về sự tập khởi của sắc, sự diệt tận của sắc, vị ngọt của sắc, sự tai hại của sắc, sự xuất ly sắc, nên đối với sắc mà ái hỷ, tán thán, thủ trước; ở nơi sắc thấy là ngã, là ngã sở mà chấp thủ. Khi đã chấp thủ rồi, nếu sắc kia biến chuyển hay đổi khác, tâm theo đó mà biến khác. Vì tâm theo đó biến khác, nên nắm giữ tâm mà trụ. Vì nắm giữ tâm trụ nên sanh sợ hãi, chướng ngại, hoài vọng. Vì có sanh nên có sự trói buộc. Đối với thọ, tưởng, hành, thức cũng lại như vậy. Đó gọi là có sanh nên có sự trói buộc.</p>
+<p class="viet">“Thế nào là nếu không sanh thì không trói buộc? Đa văn Thánh đệ tử biết như thật về sự tập khởi của sắc, về sự tận diệt của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Vì đã biết như thật, nên không ái hỷ, tán thán, thủ trước; không buộc chặt ngã và ngã sở, mà chấp thủ. Vì không chấp thủ nên sắc kia nếu biến chuyển hay đổi khác, tâm không theo đó mà biến khác. Vì tâm không theo sự biến khác, nên tâm không bị trói buộc, nắm giữ tâm mà trụ. Do không nắm giữ tâm mà trụ, nên tâm không sợ hãi, chướng ngại, hoài vọng; vì không sanh nên không trói buộc vậy. Đó gọi là không sanh, nên không có trói buộc.</p>
+<p class="viet">“Đối với thọ, tưởng, hành, thức cũng lại như vậy. Đó gọi là không sanh, nên không bị trói buộc.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 44 - T99 0011a14–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Phàm phu không biết như thật sự tập khởi, diệt, vị ngọt, tai hại, xuất ly của sắc nên ái hỷ sắc, tán thán, đắm trước, tâm trụ nơi sắc nên sanh sợ hãi, chướng ngại, hoài vọng; vì có sanh nên có trói buộc. Thánh đệ tử biết như thật nên không ái hỷ, không đắm trước, gọi là không sanh nên không bị trói buộc; thọ, tưởng, hành, thức cũng vậy.
+
+## 10. SA45 - Thấy ngã đều nơi năm thọ ấm
+
+<div class="kinh"><div class="kinh-head">Thấy ngã đều nơi năm thọ ấm - SA 45 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五受陰。云何為五？色受陰，受、想、行、識受陰。若諸沙門、婆羅門見有我者，一切皆於此五受陰見我。諸沙門、婆羅門見色是我，色異我，我在色，色在我；見受、想、行、識是我，識異我，我在識，識在我。愚癡無聞凡夫以無明故，見色是我、異我、相在，言我真實不捨；以不捨故，諸根增長；諸根長已，增諸觸；六觸入處所觸故，愚癡無聞凡夫起苦樂覺，從觸入處起。何等為六？謂眼觸入處，耳、鼻、舌、身、意觸入處。「如是，比丘！有意界、法界、無明界，愚癡無聞凡夫無明觸故，起有覺、無覺、有無覺、我勝覺、我等覺、我卑覺、我知我見覺。如是知、如是見覺，皆由六觸入故。多聞聖弟子於此六觸入處，捨離無明而生明，不生有覺、無覺、有無覺、勝覺、等覺、卑覺、我知我見覺。如是知、如是見已，先所起無明觸滅，後明觸覺起。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có năm thọ ấm. Những gì là năm? Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Nếu có những Sa-môn, Bà-la-môn nào thấy có ngã, thì tất cả cũng đều ở nơi năm thọ ấm này mà thấy có ngã. Các Sa-môn, Bà-la-môn thấy sắc là ngã, sắc là khác ngã, hay ngã ở trong sắc, sắc ở trong ngã; thấy thọ, tưởng, hành, thức là ngã, khác ngã, ngã ở trong thức, thức ở trong ngã.</p>
+<p class="viet">“Phàm phu ngu si vô học vì vô minh nên thấy sắc là ngã, là khác ngã, hay ở trong nhau và nói ngã là chân thật nên không xả. Vì không xả nên các căn tăng trưởng. Khi các căn đã tăng trưởng rồi, thì sẽ sanh ra các xúc. Do bị xúc chạm bởi sáu xúc nhập xứ, do đó phàm phu ngu si vô học khởi lên cảm giác khổ vui, từ xúc mà nhập xứ khởi lên. Những gì là sáu? Nhãn xúc nhập xứ, nhĩ, tỷ, thiệt, thân và ý xúc nhập xứ.</p>
+<p class="viet">“Như vậy, Tỳ-kheo, có ý giới, pháp giới, vô minh giới. Kẻ phàm phu ngu si vô học, vì vô minh xúc cho nên khởi lên ý tưởng có, ý tưởng không, ý tưởng vừa có vừa không, ý tưởng ta hơn, ý tưởng ta bằng, ý tưởng ta kém, ý tưởng ta biết, ta thấy. Những ý tưởng biết như vậy, những ý tưởng thấy như vậy đều do sáu xúc–nhập xứ mà phát sanh.</p>
+<p class="viet">“Đa văn Thánh đệ tử đối với sáu xúc–nhập xứ này, xả bỏ vô minh mà sanh minh. Không sanh ra ý tưởng về có, ý tưởng về không, ý tưởng về vừa có vừa không, ý tưởng hơn, ý tưởng bằng, ý tưởng kém, ý tưởng ta biết, ta thấy. Khi đã biết như vậy, đã thấy như vậy rồi, thì những gì do vô minh–xúc khởi lên trước kia sẽ bị diệt và cảm thọ phát sanh do minh xúc sau đó sẽ khởi lên.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 45 - T99 0011b02–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sa-môn, Bà-la-môn nào thấy có ngã đều thấy ở nơi năm thọ ấm: thấy sắc là ngã, sắc là khác ngã, ngã ở trong sắc, sắc trong ngã. Phàm phu do vô minh xúc sanh ra các cảm thọ, khởi các ý niệm như ta bằng, ta hơn, ta kém. Thánh đệ tử trụ nơi sáu xúc nhập xứ mà nhàm lìa vô minh, sanh minh, nên những gì do vô minh xúc khởi lên đều diệt.
+
+## 11. SA46 - Năm thọ ấm và nghĩa của chúng
+
+<div class="kinh"><div class="kinh-head">Năm thọ ấm và nghĩa của chúng - SA 46 1-23</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五受陰。云何為五？色、受、想、行、識受陰。若沙門、婆羅門以宿命智自識種種宿命，已識、當識、今識，皆於此五受陰；已識、當識、今識，我過去所經。如是色、如是受、如是想、如是行、如是識。若可閡可分，是名色受陰。指所閡，若手、若石、若杖、若刀、若冷、若暖、若渴、若飢、若蚊、虻、諸毒虫、風、雨觸，是名觸閡，是故閡是色受陰。復以此色受陰無常、苦、變易。諸覺相是受受陰，何所覺？覺苦、覺樂、覺不苦不樂，是故名覺相是受受陰。復以此受受陰是無常、苦、變易。諸想是想受陰，何所想？少想、多想、無量想、都無所有作無所有想，是故名想受陰。復以此想受陰是無常、苦、變易法。為作相是行受陰，何所為作？於色為作，於受、想、行、識為作，是故為作相是行受陰。復以此行受陰是無常、苦、變易法。別知相是識受陰，何所識？識色，識聲、香、味、觸、法，是故名識受陰。復以此識受陰是無常、苦、變易法。「諸比丘！彼多聞聖弟子於此色受陰作如是學：『我今為現在色所食，過去世已曾為彼色所食，如今現在。』復作是念：『我今為現在色所食，我若復樂著未來色者，當復為彼色所食，如今現在。』作如是知已，不顧過去色，不樂著未來色，於現在色生厭、離欲、滅患、向滅。多聞聖弟子於此受、想、行、識受陰學：『我今現在為現在識所食，於過去世已曾為識所食，如今現在。我今已為現在識所食，若復樂著未來識者，亦當復為彼識所食，如今現在。』如是知已，不顧過去識，不樂未來識，於現在識生厭、離欲、滅患、向滅，滅而不增，退而不進，滅而不起，捨而不取。「於何滅而不增？色滅而不增，受、想、行、識滅而不增。於何退而不進？色退而不進，受、想、行、識退而不進。於何滅而不起？色滅而不起，受、想、行、識滅而不起。於何捨而不取？色捨而不取，受、想、行、識捨而不取。「滅而不增，寂滅而住；退而不進，寂退而住；滅而不起，寂滅而住；捨而不取，不生繫著；不繫著已，自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經時，眾多比丘不起諸漏，心得解脫。佛說此經已，諸比丘聞佛所說，歡喜奉行。我、卑下、種子封滯、五轉、七二繫著及覺三世陰世食</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có năm thọ ấm. Những gì là năm? Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm.</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào nhờ trí túc mạng tự biết rõ những đời sống trước của mình, thì việc đã biết, đang biết, sẽ biết đều phát xuất từ năm thọ ấm này. Việc đã biết đang biết, sẽ biết về đời quá khứ của ta đã từng trải qua, có sắc như vậy, thọ như vậy, tưởng như vậy, hành như vậy, thức như vậy.</p>
+<p class="viet">“Cái gì có thể phân tán, trở ngại, thì cái đó gọi là sắc thọ ấm. Như bàn tay, đá, gậy, dao, bị trở ngại bởi ngón tay; hoặc do lạnh, nóng, khát, đói, hoặc do xúc bởi muỗi mòng, độc trùng, mưa gió; đó gọi là trở ngại do xúc. Cho nên, chướng ngại, đó là sắc thọ ấm. Lại nữa, sắc thọ ấm này là vô thường, khổ, biến dịch.</p>
+<p class="viet">“Những tướng cảm nhận, đó là thọ thọ ấm. Cảm nhận cái gì? Cảm nhận sự khổ, cảm nhận sự lạc, cảm nhận sự không khổ không lạc. Cho nên gọi tướng cảm nhận là thọ thọ ấm. Lại nữa, thọ thọ ấm này là vô thường, khổ, biến dịch.</p>
+<p class="viet">“Các tưởng, là tưởng thọ ấm. Tưởng cái gì? Tưởng ít, tưởng nhiều, tưởng vô lượng, hoàn toàn không có gì tưởng là không có gì. Đó gọi là tưởng thọ ấm. Lại nữa, tưởng thọ ấm này là vô thường, khổ, là pháp biến dịch.</p>
+<p class="viet">“Tướng tạo tác hữu vi là hành thọ ấm. Tạo tác cái gì? là tạo tác sắc, tạo tác thọ, tưởng, hành và thức. Cho nên tướng tạo tác hữu vi là hành thọ ấm.</p>
+<p class="viet">“Lại nữa, hành thọ ấm này là pháp vô thường, khổ, biến dịch.</p>
+<p class="viet">“Tướng phân biệt biết rõ là thức thọ ấm. Biết rõ cái gì? Là biết rõ sắc, biết rõ thanh, hương, vị, xúc và pháp, cho nên gọi là thức thọ ấm. Lại nữa, thức thọ ấm là pháp vô thường, khổ, biến dịch.</p>
+<p class="viet">“Này các Tỳ-kheo, đa văn Thánh đệ tử kia đối với sắc thọ ấm kia phải học như vầy, ‘Ta nay bị sắc hiện tại ăn. Quá khứ đã từng bị sắc kia ăn, như trong hiện tại.’ Lại nghĩ như vầy: ‘Nay ta đang bị sắc hiện tại ăn, nếu mà ta ham muốn sắc vị lai, thì cũng sẽ bị sắc kia ăn như trong hiện tại.’ Biết như vậy rồi, người ấy không hoài niệm sắc quá khứ, không ham muốn sắc vị lai, đối với sắc hiện tại sanh yểm ly, lìa dục, diệt hết tai hại, hướng đến tịch diệt. Đa văn Thánh đệ tử đối với thọ, tưởng, hành, thức thọ ấm hãy học như vầy, ‘Ta nay bị thức hiện tại ăn. Quá khứ đã từng bị thức kia ăn, như trong hiện tại. Nếu mà ta ham muốn thức vị lai, thì cũng sẽ bị thức kia ăn như trong hiện tại.’ Biết như vậy rồi, người ấy không hoài niệm thức quá khứ, không ham muốn thức vị lai, đối với thức hiện tại sanh yểm ly, lìa dục, diệt tận, hướng đến tịch diệt. Ở đây, diệt chứ không tăng, lui chứ không tiến, diệt chứ không khởi, xả chứ không thủ.</p>
+<p class="viet">“Ở nơi cái gì diệt mà không tăng? Sắc diệt mà không tăng. Thọ, tưởng, hành, thức diệt mà không tăng.</p>
+<p class="viet">“Ở nơi cái gì lùi mà không tiến? Sắc lùi mà không tiến. Thọ, tưởng, hành, thức lùi mà không tiến.</p>
+<p class="viet">“Ở nơi cái gì diệt mà không khởi? Sắc diệt mà không khởi. Thọ, tưởng, hành, thức diệt mà không khởi.</p>
+<p class="viet">“Ở nơi cái gì xả mà không thủ? Sắc xả mà không thủ. Thọ, tưởng, hành, thức xả mà không thủ.</p>
+<p class="viet">“Diệt chứ không tăng, tịch diệt mà an trụ. Lùi chứ không tiến, im lặng lui mà an trụ. Diệt chứ không khởi, tịch diệt mà an trụ. Xả chứ không thủ, không sanh ra sự trói buộc. Không bị trói buộc, nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Khi Đức Phật nói kinh này số đông các Tỳ-kheo không khởi các lậu, tâm được giải thoát.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Bài kệ tóm tắt:</p>
+<p class="viet">Ngã, ty hạ, chủng tử,</p>
+<p class="viet">Phong trệ, ngũ chuyển, thất (xứ thiện)</p>
+<p class="viet">Hai hệ trước và giác,</p>
+<p class="viet">Tam thế ấm thế thực.</p>
+<span class="kinh-cite">SA 46 - T99 0011b22–0012a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sa-môn, Bà-la-môn nhớ lại đời trước thì những gì đã biết, đang biết, sẽ biết đều phát xuất từ năm thọ ấm. Kinh định nghĩa: cái gì có thể trở ngại, như bị tay, đá, dao gậy, lạnh nóng, đói khát, muỗi mòng chạm đến, gọi là sắc thọ ấm; rồi lần lượt giải nghĩa thọ, tưởng, hành, thức. Thánh đệ tử diệt chứ không tăng, lùi chứ không tiến, xả chứ không thủ, không bị trói buộc nên tự giác ngộ Niết-bàn; nghe kinh này, số đông Tỳ-kheo tâm được giải thoát.
+
+## 12. SA49 - Kinh A-nan (1) (<span class="han">阿難</span>)
 
 <div class="kinh"><div class="kinh-head">Biết sắc là pháp sanh diệt - SA 49 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告尊者阿難曰：「若信心長者、長者子來問汝言：『於何等法知其生滅？』汝當云何答乎？」阿難白佛：「世尊！若有長者、長者子來問我者，我當答言：『知色是生滅法，知受、想、行、識是生滅法。』世尊！若長者、長者子如是問者，我當如是答。」佛告阿難：「善哉！善哉！應如是答。所以者何？色是生滅法，受、想、行、識是生滅法。知色是生滅法者，名為知色；知受、想、行、識是生滅法者，名為知識。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -141,7 +336,7 @@ Phật dùng ví dụ một món đồ có nhiều tên gọi ở nhiều xứ: 
 <span class="kinh-cite">SA 49 - T99 0012a28–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa49/vi/tue_sy-thang" target="_blank" rel="noopener">sa49/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA50 - Kinh A-nan (2) (<span class="han">阿難</span>)
+## 13. SA50 - Kinh A-nan (2) (<span class="han">阿難</span>)
 
 <div class="kinh"><div class="kinh-head">Vì sao tu phạm hạnh - SA 50 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告尊者阿難曰：「若有諸外道出家來問汝言：『阿難！世尊何故教人修諸梵行？』如是問者，云何答乎？」阿難白佛：「世尊！若外道出家來問我言：『阿難！世尊何故教人修諸梵行？』者，我當答言：『為於色修厭、離欲、滅盡、解脫、不生故，世尊教人修諸梵行；為於受、想、行、識，修厭、離欲、滅盡、解脫、不生故，教人修諸梵行。』世尊！若有外道出家作如是問者，我當作如是答。」佛告阿難：「善哉！善哉！應如是答。所以者何？我實為於色修厭、離欲、滅盡、解脫、不生故，教人修諸梵行；於受、想、行、識，修厭、離欲、滅盡、解脫、不生故，教人修諸梵行。」佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>

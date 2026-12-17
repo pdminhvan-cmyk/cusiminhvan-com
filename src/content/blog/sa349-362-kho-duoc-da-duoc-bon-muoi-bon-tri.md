@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa349", "sa350", "sa356", "sa362", "duyen-khoi", "thap-nhi-nhan-duyen", "da-van", "tri-tue", "tu-thanh-de", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 349, 350, 356, 362"
-uids: ["sa349", "sa350", "sa356", "sa362"]
+uids: ["sa349", "sa350", "sa351", "sa352", "sa353", "sa354", "sa355", "sa356", "sa357", "sa362"]
 heroImage: "/images/posts/sa349-362-hero-v1.webp"
 heroAlt: "Cuốn kinh cũ mở trên bàn gỗ cạnh cửa sổ có nắng sớm chiếu vào, không có người - Chỗ khó được đã được, bốn mươi bốn thứ trí và thế nào là đa văn, Tạp A-hàm 349-362"
 faq:
@@ -59,7 +59,113 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 350 - T99 0098b23–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa350/vi/tue_sy-thang" target="_blank" rel="noopener">sa350/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA356 - Kinh Chủng Trí (<span class="han">種智</span>)
+## 3. SA351 - Giếng nước giữa đồng vắng
+
+<div class="kinh"><div class="kinh-head">Giếng nước giữa đồng vắng - SA 351 1-29</div><div class="kinh-body">
+<p class="han">如是我聞：一時，尊者那羅、尊者茂師羅、尊者殊勝、尊者阿難住舍衛國象耳池側。爾時，尊者那羅語尊者茂師羅言：「有異信、異欲、異聞、異行覺想、異見審諦忍，有如是正自覺知見生，所謂生故有老死，不離生有老死耶？」尊者茂師羅言：「有異信、異欲、異聞、異行覺想、異見審諦忍，有如是正自覺知見生，所謂有生故有老死，不異生有老死。如是說有。」「尊者茂師羅！有異信，乃至異忍，得自覺知見生，所謂有滅、寂滅、涅槃耶？」尊者茂師羅答言：「有異信，乃至異忍，得自覺知見生，所謂有滅、寂滅、涅槃。」復問：「尊者茂師羅！有滅則寂滅、涅槃，說者汝今便是阿羅漢，諸漏盡耶？」尊者茂師羅默然不答，第二、第三問亦默然不答。爾時，尊者殊勝語尊者茂師羅：「汝今且止，我當為汝答尊者那羅。」尊者茂師羅言：「我今且止，汝為我答。」爾時，尊者殊勝語尊者那羅：「有異信，乃至異忍，得自覺知見生，所謂有滅則寂滅、涅槃。」時，尊者那羅問尊者殊勝言：「有異信，乃至異忍，得自覺知見生，所謂有滅則寂滅、涅槃者，汝今便是漏盡阿羅漢耶？」尊者殊勝言：「我說有滅則寂滅、涅槃，而非漏盡阿羅漢也。」尊者那羅言：「所說不同，前後相違，如尊者所說，有滅則寂滅、涅槃，而復言非漏盡阿羅漢耶？」尊者殊勝語尊者那羅言：「今當說譬，夫智者以譬得解，如曠野路邊有井，無繩無罐，得取其水。時，有行人，熱渴所逼，繞井求覓，無繩無罐，諦觀井水，如實知見，而不觸身。如是，我說有滅則寂滅、涅槃，而自不得漏盡阿羅漢。」爾時，尊者阿難語尊者那羅言：「彼尊者殊勝所說，汝復云何？」尊者那羅語尊者阿難言：「尊者殊勝善說真實，知復何言。」時，彼正士各各說已，從座起去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Tôn giả Na-la, Tôn giả Mậu-sư-la, Tôn giả Thù Thắng và Tôn giả A-nan đang ở bên ao Tượng nhĩ tại nước Xá-vệ. Bấy giờ Tôn giả Na-la nói với Tôn giả Mậu-sư-la:</p>
+<p class="viet">“Ngoại trừ tín, ngoại trừ sở thích, ngoại trừ sở văn, ngoại trừ giác tưởng hành tướng, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh nào như vậy phát sanh không, tức là nói ‘Do sanh nên có già chết; không lìa sanh mà có già chết’?”</p>
+<p class="viet">Tôn giả Mậu-sư-la nói:</p>
+<p class="viet">“Ngoại trừ tín, ngoại trừ sở thích, ngoại trừ sở văn, ngoại trừ giác tưởng hành tướng, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh như vậy phát sanh, tức là nói: ‘Vì có sanh nên có già, chết, không thể ngoại trừ sanh mà có già, chết.’ Có thuyết như vậy.”</p>
+<p class="viet">“Bạch Tôn giả Mậu-sư-la, có tin tưởng khác… cho đến, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh nào như vậy phát sanh, tức là nói: ‘Hữu diệt là tịch diệt, Niết-bàn’ chăng?”</p>
+<p class="viet">Tôn giả Mậu-sư-la đáp:</p>
+<p class="viet">“Ngoại trừ tín,… cho đến, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh như vậy phát sanh, tức là nói: ‘Hữu diệt là tịch diệt, Niết-bàn.’”</p>
+<p class="viet">Tôn giả Na-la lại hỏi Tôn giả Mậu-sư-la:</p>
+<p class="viet">“Nói rằng ‘Hữu diệt là tịch diệt, Niết-bàn;’ vậy thì thầy có phải là A-la-hán đã dứt các lậu chăng?’”</p>
+<p class="viet">Tôn giả Mậu-sư-la im lặng, không đáp. Hỏi lần thứ hai, lần thứ ba, cũng không đáp. Khi ấy Tôn giả Thù Thắng nói với Tôn giả Mậu-sư-la:</p>
+<p class="viet">“Thôi, Tôn giả cứ im lặng, tôi sẽ thay Tôn giả trả lời Tôn giả Na-la.”</p>
+<p class="viet">Tôn giả Mậu-sư-la nói:</p>
+<p class="viet">“Tôi xin dừng nơi đây, Tôn giả hãy giải đáp giúp tôi.”</p>
+<p class="viet">Khi ấy Tôn giả Thù Thắng nói với Tôn giả Na-la:</p>
+<p class="viet">“Ngoại trừ tín,… cho đến, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh như vậy phát sanh, tức là nói: ‘Hữu diệt là tịch diệt, Niết-bàn.’”</p>
+<p class="viet">Bấy giờ, Tôn giả Na-la hỏi Tôn giả Thù Thắng:</p>
+<p class="viet">“Ngoại trừ tín,… cho đến, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh như vậy phát sanh, tức là nói: ‘Hữu diệt là tịch diệt, Niết-bàn; vậy nay Tôn giả là A-la-hán lậu tận’ chăng?”</p>
+<p class="viet">Tôn giả Thù Thắng nói:</p>
+<p class="viet">“Tôi nói ‘Hữu diệt là tịch diệt, Niết-bàn,’ nhưng tôi chẳng phải là A-la-hán sạch hết các lậu.”</p>
+<p class="viet">Tôn giả Na-la nói:</p>
+<p class="viet">“Lời nói của Tôn giả không đồng nhất, trước sau mâu thuẫn. Như Tôn giả nói ‘Hữu diệt là tịch diệt, Niết-bàn;’ nhưng lại nói không phải là A-la-hán sạch hết các lậu, như vậy là thế nào?”</p>
+<p class="viet">Tôn giả Thù Thắng nói với Tôn giả Na-la:</p>
+<p class="viet">“Bây giờ sẽ nói thí dụ, người trí nhờ thí dụ sẽ hiểu liền. Như giữa cánh đồng vắng bên đường có giếng nước, nhưng không có dây cũng không có gàu để lấy nước. Người đi đường lúc ấy bị cơn khát bức bách, đi quanh giếng tìm nhưng không có dây, cũng không có gàu. Người ấy xem xét kỹ nước giếng thấy biết như thật mà chẳng chạm vào thân. Cũng như thế tôi nói ‘Hữu diệt là tịch diệt, Niết-bàn,’ nhưng tự mình chưa được là bậc A-la-hán sạch hết các lậu.”</p>
+<p class="viet">Khi ấy Tôn giả A-nan hỏi Tôn giả Na-la:</p>
+<p class="viet">“Tôn giả Na-la nghĩ thế nào về điều Tôn giả Thù Thắng nói.”</p>
+<p class="viet">Tôn giả Na-la trả lời Tôn giả A-nan:</p>
+<p class="viet">“Tôn giả Thù Thắng khéo nói và biết như thật, đâu còn gì để nói nữa.”</p>
+<p class="viet">Sau khi đàm đạo xong, các vị Chánh sĩ rời chỗ ngồi đứng lên, rồi ra đi.</p>
+<span class="kinh-cite">SA 351 - T99 0098c02–0099a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bên ao Tượng nhĩ, Tôn giả Na-la hỏi Mậu-sư-la: ngoài tín, sở thích, sở văn, giác tưởng hành tướng, thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh rằng do sanh nên có già chết không; Mậu-sư-la xác nhận nhưng đến câu hỏi thứ ba thì im lặng. Tôn giả Thù Thắng đáp thay rằng tự biết hữu diệt là tịch diệt, Niết-bàn, mà vẫn chưa phải A-la-hán lậu tận, và dùng thí dụ giếng nước giữa đồng vắng không dây không gàu: thấy biết như thật có nước nhưng chưa chạm thân được. Tôn giả Na-la nói với A-nan rằng Thù Thắng khéo nói và biết như thật.
+
+## 4. SA352 - Sa-môn, Bà-la-môn biết như thật về pháp (1)
+
+<div class="kinh"><div class="kinh-head">Sa-môn, Bà-la-môn biết như thật về pháp (1) - SA 352 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若諸沙門、婆羅門於法不如實知，法集、法滅、法滅道跡不如實知，彼非沙門、沙門數，非婆羅門、婆羅門數，彼亦非沙門義、婆羅門義，見法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』「云何法不如實知？云何法集不如實知？云何法滅不如實知？云何法滅道跡不如實知？謂於老死法不如實知，老死集、老死滅、老死滅道跡不如實知。如是生、有、取、愛、受、觸、六入處不如實知，六入處集、六入處滅、六入處滅道跡不如實知。如是諸法不如實知，法集、法滅、法滅道跡不如實知。「若諸沙門、婆羅門於法如實知，法集、法滅、法滅道跡如實知，當知是沙門、婆羅門，沙門之沙門數、婆羅門之婆羅門數。彼以沙門義、婆羅門義，見法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』「何等法如實知？何等法集、法滅、法滅道跡如實知？謂老死法如實知，老死集、老死滅、老死滅道跡如實知。如是生、有、取、愛、受、觸、六入處如實知，六入處集、六入處滅、六入處滅道跡如實知。如是諸法如實知，法集、法滅、法滅道跡如實知。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu các Sa-môn, Bà-la-môn nào, ở nơi pháp mà không biết như thật về pháp; không biết như thật về sự tập khởi của pháp, về sự diệt tận của pháp, về con đường đưa đến sự diệt tận của pháp, thì người này chẳng phải là Sa-môn, chẳng được kể vào hàng Sa-môn, chẳng phải là Bà-la-môn, chẳng được kể vào hàng Bà-la-môn. Người này chẳng đúng với ý nghĩa Sa-môn hay Bà-la-môn, ngay trong đời này không tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
+<p class="viet">“Thế nào là chẳng biết như thật về pháp? Thế nào là chẳng biết như thật về sự tập khởi của pháp? Thế nào là chẳng biết như thật về sự diệt tận của pháp? Thế nào là chẳng biết như thật về con đường đưa đến sự diệt tận của pháp? Là đối với pháp già chết mà không biết như thật; và không biết như thật về sự tập khởi đối với già chết, về sự diệt tận của già chết, về con đường đưa đến sự diệt tận của già chết. Cũng vậy, không biết như thật đối với sanh, hữu, thủ, ái, thọ, xúc, lục nhập xứ,… không biết như thật về sự tập khởi của lục nhập xứ, về sự diệt tận của lục nhập xứ, về con đường đưa đến sự diệt tận của lục nhập xứ. Như vậy là không biết như thật về các pháp; không biết như thật về sự tập khởi của pháp, về sự diệt tận của pháp, về con đường đưa đến sự diệt tận của pháp.</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà biết như thật về pháp; biết như thật về sự tập khởi của pháp, về sự diệt tận của pháp, về con đường đưa đến sự diệt tận của pháp, thì Sa-môn, Bà-la-môn này được kể vào hàng Sa-môn, Bà-la-môn chân chánh, đúng với nghĩa Sa-môn, Bà-la-môn, ngay trong đời này mà tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
+<p class="viet">“Biết như thật những pháp gì? Biết như thật những pháp gì, sự tập khởi của pháp gì, sự diệt tận của pháp gì, con đường đưa đến sự diệt tận của pháp gì? Đó là pháp già chết nên biết như thật. Nên biết như thật về sự tập khởi của già chết, về sự diệt tận của già chết, về con đường đưa đến sự diệt tận của già chết. Cũng vậy, đối với sanh, hữu, ái, thọ, xúc, lục nhập xứ nên biết như thật. Nên biết như thật về sự tập khởi của lục nhập xứ, về sự diệt tận của lục nhập xứ, về con đường đưa đến sự diệt tận của lục nhập xứ. Đó là biết như thật về các pháp; biết như thật về sự tập khởi của pháp, về sự diệt tận của pháp, về con đường đưa đến sự diệt tận của pháp.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 352 - T99 0099a07–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa352/vi/tue_sy-thang" target="_blank" rel="noopener">sa352/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sa-môn, Bà-la-môn nào không biết như thật về pháp, sự tập khởi, sự diệt tận và con đường đưa đến diệt tận của pháp thì chẳng phải Sa-môn, chẳng phải Bà-la-môn, ngay đời này không tự tri tự tác chứng. Kinh lần lượt áp dụng cho già chết, sanh cho đến hành; người biết như thật thì xứng với nghĩa Sa-môn, Bà-la-môn.
+
+## 5. SA353 - Sa-môn, Bà-la-môn biết như thật về pháp (2)
+
+<div class="kinh"><div class="kinh-head">Sa-môn, Bà-la-môn biết như thật về pháp (2) - SA 353 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若沙門、婆羅門於法不如實知，法集、法滅、法滅道跡不如實知，當知是沙門、婆羅門，非沙門之沙門數，非婆羅門之婆羅門數，彼亦非沙門義、非婆羅門義，見法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』「何等法不如實知？何等法集、法滅、法滅道跡不如實知？謂六入處法不如實知，六入處集、六入處滅、六入處滅道跡不如實知，而於觸如實知者，無有是處，觸集、觸滅、觸滅道跡如實知者，無有是處。如是受、愛、取、有、生、老、死如實知者，無有是處。「若沙門、婆羅門於六入處如實知，六入處集、六入處滅、六入處滅道跡如實知者，於觸如實知，斯有是處。如是受、愛、取、有、生、老、死如實知者，斯有是處。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu các Sa-môn, Bà-la-môn nào, ở nơi pháp mà không biết như thật về pháp; không biết như thật về sự tập khởi của pháp, về sự diệt tận của pháp, về con đường đưa đến sự diệt tận của pháp, thì người này chẳng phải là Sa-môn, chẳng được kể vào hàng Sa-môn, chẳng phải là Bà-la-môn, chẳng được kể vào hàng Bà-la-môn; người này chẳng đúng với ý nghĩa Sa-môn, hay Bà-la-môn, ngay trong đời này không tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
+<p class="viet">“Không biết như thật về những pháp nào, không biết như thật về sự tập khởi của những pháp nào, về sự diệt tận của những pháp nào, về con đường đưa đến sự diệt tận của những pháp nào? Không biết như thật về pháp sáu nhập xứ; không biết như thật về sự tập khởi của sáu nhập xứ, về sự diệt tận của sáu nhập xứ diệt, về con đường đưa đến sự diệt tận của sáu nhập xứ. Nhưng nếu đối với xúc mà vị này lại biết như thật thì không thể được; đối với sự tập khởi của xúc, về sự diệt tận của xúc, về con đường đưa đến sự diệt tận của xúc mà biết như thật, thì không thể có được. Cũng vậy, đối với thọ, ái, thủ, hữu, sanh, già chết mà biết như thật thì cũng không thể có được.</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào biết như thật về của sáu nhập xứ; biết như thật về sự tập khởi của sáu nhập xứ, về sự diệt tận của sáu nhập xứ, về con đường đưa đến sự diệt tận của sáu nhập xứ, thì việc biết như thật về sự hiện hữu của xúc, điều này có thể có được. Cũng vậy, biết như thật đối với thọ, ái, thủ, hữu, sanh, già chết…, điều này có thể có được.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 353 - T99 0099b03–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Lặp lại khuôn kinh trước: không biết như thật về pháp, sự tập khởi, diệt tận và con đường đưa đến diệt tận của pháp thì chẳng phải Sa-môn, Bà-la-môn. Kinh xét lần lượt từng chi, và kết rằng biết như thật đối với thọ, ái, thủ, hữu, sanh, già chết thì điều này có thể có được.
+
+## 6. SA354 - Vượt thoát khỏi xúc
+
+<div class="kinh"><div class="kinh-head">Vượt thoát khỏi xúc - SA 354 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「若諸沙門、婆羅門於六入處不如實知，而欲超度觸者，無有是處，觸集、觸滅、觸滅道跡超度者，無有是處。如是超度受、愛、取、有、生、老、死者，無有是處，超度老死集、老死滅、老死滅道跡者，無有是處。若沙門、婆羅門於六入處如實知，六入處集、六入處滅、六入處滅道跡如實知，而超度觸者，斯有是處。如是超度受、愛、取、有、生、老、死者，斯有是處，乃至超度老死滅道跡者，斯有是處。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如老死，乃至六入處三經。如是老死，乃至行三經，亦如是說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">Nói như trên, chỉ có một vài điểm sai biệt như:</p>
+<p class="viet">“Nếu các Sa-môn, Bà-la-môn nào không biết như thật về sáu nhập xứ mà muốn vượt thoát khỏi xúc, thì không thể có được; đối với sự tập khởi của xúc, sự diệt tận của xúc, con đường đưa đến sự diệt tận của xúc mà muốn vượt thoát, thì cũng không thể có được. Cũng vậy, đối với thọ, ái, thủ, hữu, sanh, già chết mà muốn vượt thoát khỏi chúng, điều này cũng không thể có được. Và muốn vượt thoát khỏi sự tập khởi của già chết, sự diệt tận của già chết, con đường đưa đến sự diệt tận của già chết, điều này không thể có được.</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào biết như thật sáu nhập xứ; biết như thật đối với sự tập khởi của sáu nhập xứ, đối với sự diệt tận của sáu nhập xứ, đối với con đường đưa đến sự diệt tận của sáu nhập xứ, thì vượt thoát khỏi sự hiện hữu của xúc; điều này có thể có được. Cũng vậy, muốn vượt thoát khỏi thọ, ái, thủ, hữu, sanh, già chết, điều này có thể có được,… muốn vượt thoát khỏi con đường đưa đến sự diệt tận của già chết, điều này có thể có được.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng vậy, từ già chết… lục nhập xứ có ba kinh, từ già chết đến hành có ba kinh cũng nói như vậy.</p>
+<span class="kinh-cite">SA 354 - T99 0099b20–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Nói như kinh trên, chỉ khác ở chỗ: không biết như thật về sáu nhập xứ, sự tập khởi, diệt tận và con đường đưa đến diệt tận của nó mà muốn vượt thoát khỏi xúc thì không thể có được. Kinh ghi thêm: từ già chết đến lục nhập xứ có ba kinh, từ già chết đến hành có ba kinh, cũng nói như vậy.
+
+## 7. SA355 - Giác tri già chết cho đến hành
+
+<div class="kinh"><div class="kinh-head">Giác tri già chết cho đến hành - SA 355 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當覺知老死，覺知老死集、老死滅、老死滅道跡。如是，乃至當覺知行、行集、行滅、行滅道跡。「云何當覺知老死？覺知緣生故有老死，如是老死覺知。云何老死集？生集是老死集，如是老死集覺知。云何老死滅覺知？謂生滅是老死滅，如是老死滅覺知。云何老死滅道跡覺知？謂八聖道是老死滅道跡，如是老死滅道跡覺知，乃至云何行覺知？謂三行，身行、口行、意行，如是行覺知。云何行集覺知？謂無明集是行集，如是行集覺知。云何行滅覺知？無明滅是行滅，如是行滅覺知。云何行滅道跡覺知？謂八聖道是行滅道跡，如是行滅道跡覺知。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Hãy giác tri về già chết, giác tri về sự tập khởi của già chết, về sự diệt tận của già chết, về con đường đưa đến sự diệt tận của già chết. Như vậy, cho đến giác tri về hành, về sự tập khởi của hành, về sự diệt tận của hành, về con đường đưa đến sự diệt tận của hành.</p>
+<p class="viet">“Thế nào là hãy giác tri thế nào về già chết? Giác tri rằng duyên sanh nên có già chết, như vậy gọi là giác tri về già chết.</p>
+<p class="viet">“Thế nào là hãy giác tri thế nào về sự tập khởi của già chết? Sanh tập khởi thì già chết tập khởi, như vậy gọi là giác tri về sự tập khởi của già chết.</p>
+<p class="viet">“Thế nào là hãy giác tri thế nào về sự diệt tận của già chết? Sanh diệt đi thì già chết cũng diệt, như vậy gọi là giác tri về sự diệt tận của già chết.</p>
+<p class="viet">“Thế nào là hãy giác tri thế nào về con đường đưa đến sự diệt tận của già chết? Tám Thánh đạo, đó là con đường đưa đến sự diệt tận của già chết, như vậy gọi là giác tri lão về con đường đưa đến sự diệt tận của tử.</p>
+<p class="viet">“Cho đến, thế nào là hãy giác tri thế nào về hành? Có ba hành: thân hành, khẩu hành, ý hành; như vậy gọi là giác tri về sự hiện hữu của hành.</p>
+<p class="viet">“Thế nào là hãy giác tri về sự tập khởi của hành? Vô minh tập khởi thì hành tập khởi; như vậy gọi là giác tri về sự tập khởi của hành.</p>
+<p class="viet">“Thế nào là hãy giác tri thế nào về sự diệt tận của hành? Vô minh diệt đi thì hành cũng diệt, như vậy gọi là giác tri về sự diệt tận của hành.</p>
+<p class="viet">“Thế nào là hãy giác tri thế nào về con đường đưa đến sự diệt tận của hành? Tám Thánh đạo, đó là con đường đưa đến sự diệt tận của hành, như vậy gọi là giác tri về con đường đưa đến sự diệt tận của hành.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 355 - T99 0099c05–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy hãy giác tri già chết, sự tập khởi, sự diệt tận và con đường đưa đến diệt tận của già chết; lần lượt như vậy cho đến hành. Con đường đưa đến diệt tận của mỗi chi đều là Tám Thánh đạo.
+
+## 8. SA356 - Kinh Chủng Trí (<span class="han">種智</span>)
 
 <div class="kinh"><div class="kinh-head">Bốn mươi bốn thứ trí - SA 356 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四十四種智。諦聽，善思，當為汝說。何等為四十四種智？謂老死智、老死集智、老死滅智、老死滅道跡智。如是生、有、取、愛、受、觸、六入處、名色、識、行智，行集智、行滅智、行滅道跡智，是名四十四種智。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -72,7 +178,20 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 356 - T99 0099c20–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa356/vi/tue_sy-thang" target="_blank" rel="noopener">sa356/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA362 - Kinh Đa Văn Đệ Tử (<span class="han">多聞</span>)
+## 9. SA357 - Bảy mươi bảy thứ trí
+
+<div class="kinh"><div class="kinh-head">Bảy mươi bảy thứ trí - SA 357 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有七十七種智。諦聽，善思，當為汝說。云何七十七種智，生緣老死智，非餘生緣老死智；過去生緣老死智，非餘過去生緣老死智；未來生緣老死智，非餘未來生緣老死智；及法住智，無常、有為、心所緣生、盡法、變易法、離欲法、滅法斷知智。如是生、有、取、愛、受、觸、六入處、名色、識、行、無明緣行智，非餘無明緣行智；過去無明緣行智，非餘過去無明緣行智；未來無明緣行智，非餘未來無明緣行智；及法住智，無常、有為、心所緣生、盡法、變易法、無欲法、滅法斷智，是名七十七種智。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, cây Kỳ-đà thuộc nước Xá-vệ, thì bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Có bảy mươi bảy thứ trí, hãy lắng nghe, khéo suy nghĩ, Ta sẽ vì các ông mà nói. Thế nào là bảy mươi bảy thứ trí? Đó là trí về sanh duyên nên có già chết; trí về sự không phải ngoài sanh làm duyên mà có già chết; trí về sanh quá khứ làm duyên nên có già chết; trí về sự không phải ngoài sanh quá khứ làm duyên mà có già chết; trí về sanh vị lai làm duyên nên có già chết; cùng với trí về pháp trụ, là trí về vô thường, hữu vi, tâm duyên mà sanh, là pháp đoạn tận, là pháp biến dịch, pháp ly dục, pháp diệt, đoạn biến tri. Cũng vậy, trí về sanh, hữu, thủ, ái, thọ, xúc, sáu nhập xứ, danh sắc, thức, hành; trí về vô minh duyên nên có hành, trí về sự không phải ngoài vô minh làm duyên mà có hành; trí về vô minh quá khứ làm duyên nên có hành, trí về sự không phải ngoài vô minh quá khứ làm duyên mà có hành; trí về vô minh vị lai làm duyên nên có hành, trí về sự chẳng phải ngoài vô minh vị lai làm duyên mà có hành; cùng với trí pháp trụ là trí về vô thường, hữu vi, tâm duyên mà sanh, là pháp đoạn tận, là pháp biến dịch, pháp ly dục, pháp diệt, đoạn biến tri. Đó gọi là bảy mươi bảy thứ trí.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 357 - T99 0099c28–0100a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa357/vi/tue_sy-thang" target="_blank" rel="noopener">sa357/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bảy mươi bảy thứ trí là: trí về sanh duyên nên có già chết, trí về không phải ngoài sanh mà có già chết; cũng vậy đối với sanh quá khứ và sanh vị lai; cùng với trí về pháp trụ, là trí về vô thường, hữu vi, tâm duyên sanh, là pháp đoạn tận, biến dịch, ly dục, diệt. Mỗi chi từ già chết đến hành đều có bảy trí như vậy.
+
+## 10. SA362 - Kinh Đa Văn Đệ Tử (<span class="han">多聞</span>)
 
 <div class="kinh"><div class="kinh-head">Thế nào là Tỳ-kheo đa văn - SA 362 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有多聞比丘。云何如來施設多聞比丘？」諸比丘白佛：「世尊是法根、法眼、法依。唯願為說『多聞比丘』，諸比丘聞已，當受奉行。」佛告比丘：「諦聽，善思，當為汝說。諸比丘！若有比丘聞老、病、死，生厭、離欲、滅盡法，是名多聞比丘。如是生、有、取、愛、受、觸、六入處、名色、識、行，生厭、離欲、滅盡法，是名多聞比丘，是名如來所施設多聞比丘。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

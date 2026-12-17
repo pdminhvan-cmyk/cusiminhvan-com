@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa20", "sa25", "sa28", "sa29", "sa32", "da-van", "ngu-uan", "niet-ban", "vo-nga", "sariputta", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 20, 25, 28, 29, 32"
-uids: ["sa20", "sa25", "sa28", "sa29", "sa32"]
+uids: ["sa20", "sa21", "sa22", "sa23", "sa24", "sa25", "sa28", "sa29", "sa32"]
 heroImage: "/images/posts/sa20-32-hero-v1.webp"
 heroAlt: "Chồng sách cũ đặt cạnh cửa sổ gỗ mở ra rừng trúc, ánh nắng sớm, không có người - Thế nào là đa văn, Thuyết pháp sư và Niết-bàn ngay hiện tại, Tạp A-hàm 20-32"
 faq:
@@ -43,7 +43,104 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 20 - T99 0004b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa20/vi/tue_sy-thang" target="_blank" rel="noopener">sa20/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA25 - Kinh Đa Văn (<span class="han">多聞</span>)
+## 2. SA21 - Dao động thì bị ma trói
+
+<div class="kinh"><div class="kinh-head">Dao động thì bị ma trói - SA 21 1-18</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘從坐起，為佛作禮，而白佛言：「世尊！為我略說法要，我聞法已，當獨一靜處，專精思惟，不放逸住。不放逸住已，思惟：『所以善男子正信非家出家，乃至自知不受後有。』」爾時，世尊告彼比丘：「善哉！善哉！汝今作是說：『善哉！世尊！為我略說法要，我聞法已，當獨一靜處，專精思惟，不放逸住，乃至自知不受後有。』耶？」比丘白佛言：「如是，世尊！」佛告比丘：「諦聽！諦聽！善思念之，當為汝說。比丘！動搖時，則為魔所縛；若不動者，則解脫波旬。」比丘白佛言：「知已。世尊！知已。善逝！」佛告比丘：「汝云何於我略說法中，廣解其義？」比丘白佛言：「世尊！色動搖時，則為魔所縛；若不動者，則解脫波旬。如是受、想、行、識動搖時，則為魔所縛；若不動者，則解脫波旬。是故我於世尊略說法中，廣解其義。」佛告比丘：「善哉！善哉！汝於我略說法中，廣解其義。所以者何？若色動搖時，則為魔所縛；若不動者，則解脫波旬。如是受、想、行、識動搖時，則為魔所縛；若不動者，則解脫波旬。」乃至自知不受後有，心得解脫，成阿羅漢。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo kia, từ chỗ ngồi đứng dậy, trịch áo vai bên phải, lễ Phật rồi đứng sang một bên, bạch Phật rằng:</p>
+<p class="viet">“Lành thay, Thế Tôn! Nay xin vì con mà nói vắn tắt pháp yếu. Sau khi nghe pháp, con sẽ ở một mình nơi chỗ vắng, tu tập không buông lung. Khi tu tập không buông lung con sẽ tư duy về lý do mà một thiện nam tử xuất gia, cạo bỏ râu tóc, mình mặc pháp y, có lòng tin, từ bỏ gia đình, sống không gia đình, cho đến, tự biết không còn tái sanh đời sau nữa.”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn dạy Tỳ-kheo kia:</p>
+<p class="viet">“Lành thay! Lành thay! Tỳ-kheo, đã khéo nói những lời này: ‘Nay xin vì con mà nói vắn tắt pháp yếu. Sau khi nghe pháp, con sẽ ở một mình nơi chỗ vắng, tu tập không buông lung… cho đến, tự biết không còn tái sanh đời sau nữa.’ Ông đã nói như vậy phải chăng?”</p>
+<p class="viet">Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Đúng như vậy, bạch Thế Tôn!”</p>
+<p class="viet">Đức Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Ông hãy lắng nghe, hãy lắng nghe, khéo léo suy nghĩ kỹ, Ta sẽ vì ông mà nói.</p>
+<p class="viet">“Này Tỳ-kheo, người nào dao động thì sẽ bị ma trói. Nếu người nào không động thì sẽ giải thoát khỏi Ba-tuần.”</p>
+<p class="viet">Tỳ-kheo bạch Phật rằng:</p>
+<p class="viet">“Con đã hiểu, bạch Thế Tôn. Con đã hiểu, bạch Thiện Thệ.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Đối với pháp đã được Ta nói tóm tắt, ông hiểu nghĩa rộng của nó như thế nào?”</p>
+<p class="viet">Tỳ-kheo bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, khi bị sắc làm dao động thì bị ma trói buộc. Nếu không dao động thì giải thoát khỏi Ba-tuần. Cũng vậy khi thọ, tưởng, hành, thức làm dao động thì bị ma trói buộc. Nếu không dao động thì giải thoát khỏi Ba-tuần. Cho nên đối với những pháp đã được Đức Thế Tôn nói tóm tắt, con đã hiểu được nghĩa rộng của nó.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Lành thay! Lành thay! Đối với những pháp đã được Ta nói tóm tắt, ông đã hiểu được nghĩa rộng của nó. Vì sao? Khi bị sắc làm dao động, thì bị ma trói buộc. Nếu không động, thì giải thoát khỏi Ba-tuần. Cũng vậy khi bị thọ, tưởng, hành, thức làm dao động, thì sẽ bị ma trói buộc. Nếu không động, thì giải thoát khỏi Ba-tuần”… cho đến: ‘… tự biết không còn tái sanh đời sau nữa.’ Tâm được giải thoát, thành bậc A-la-hán.</p>
+<span class="kinh-cite">SA 21 - T99 0004b27–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Một Tỳ-kheo xin pháp yếu vắn tắt để một mình tu tập. Đức Phật dạy: người nào dao động thì bị ma trói buộc, không dao động thì giải thoát khỏi Ba-tuần; bị sắc, thọ, tưởng, hành, thức làm dao động là bị ma trói buộc. Tỳ-kheo ấy y lời tu tập, tâm được giải thoát, thành A-la-hán.
+
+## 3. SA22 - Kiếp-ba hỏi tâm khéo giải thoát
+
+<div class="kinh"><div class="kinh-head">Kiếp-ba hỏi tâm khéo giải thoát - SA 22 1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有比丘名劫波，來詣佛所，頭面禮足，却住一面，白佛言：「如世尊說，比丘心得善解脫。世尊！云何比丘心得善解脫？」爾時，世尊告劫波曰：「善哉！善哉！能問如來心善解脫。善哉！劫波！諦聽！諦聽！善思念之，當為汝說。劫波！當觀知諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切悉皆無常。正觀無常已，色愛即除。色愛除已，心善解脫。如是觀受、想、行、識，若過去、若未來、若現在，若內、若外、若麁、若細，若好、若醜，若遠、若近，彼一切悉皆無常。正觀無常已，識愛即除。識愛除已，我說心善解脫。劫波！如是，比丘心善解脫者，如來說名心善解脫。所以者何？愛欲斷故。愛欲斷者，如來說名心善解脫。」時，劫波比丘聞佛所說，心大歡喜，禮佛而退。爾時，劫波比丘受佛教已，獨一靜處，專精思惟，不放逸住。乃至自知不受後有。心善解脫，成阿羅漢。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo tên là Kiếp-ba, đi đến chỗ Phật, đầu mặt lạy sát chân Phật, rồi đứng qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Như lời Đức Thế Tôn đã dạy, ‘Tỳ-kheo tâm khéo được giải thoát.’ Bạch Thế Tôn, thế nào là Tỳ-kheo tâm khéo được giải thoát?”</p>
+<p class="viet">Bấy giờ, Thế Tôn nói với Kiếp-ba rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Ông có thể hỏi Như Lai về tâm khéo giải thoát. Lành thay, Kiếp-ba! Hãy lắng nghe, lắng nghe và suy nghĩ kỹ, Ta sẽ vì ông mà nói.</p>
+<p class="viet">“Này Kiếp-ba, hãy quán sát biết rõ những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoăïc xa, hoặc gần; tất cả những thứ đó đều vô thường. Khi đã quán sát chân chính về vô thường rồi, thì sắc ái liền được trừ. Khi sắc ái đã được trừ rồi, thì tâm khéo giải thoát. Cũng vậy, quán sát thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ đó đều vô thường. Khi đã quán sát chân chính về vô thường rồi, thì thức ái liền được trừ. Khi thức ái đã được trừ rồi, thì Ta nói là tâm khéo giải thoát.</p>
+<p class="viet">“Này Kiếp-ba, Tỳ-kheo có tâm khéo giải thoát như vậy, Như Lai nói là tâm khéo giải thoát. Vì sao? Vì ái dục đã được đoạn trừ. Người nào ái dục đã được đoạn trừ, thì Như Lai gọi người đó là tâm khéo giải thoát.”</p>
+<p class="viet">Sau khi Tỳ-kheo Kiếp-ba nghe những lời dạy của Đức Phật, tâm rất vui mừng, lạy Phật rồi lui.</p>
+<p class="viet">Bấy giờ, Tỳ-kheo Kiếp-ba, sau khi nhận lãnh những lời Phật dạy rồi, một mình ở chỗ vắng chuyên cần tinh tấn tư duy, sống không buông lung… cho đến ‘… tự biết không còn tái sanh đời sau nữa.’ Tâm khéo giải thoát, thành bậc A-la-hán.</p>
+<span class="kinh-cite">SA 22 - T99 0004c21–0005a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tỳ-kheo Kiếp-ba hỏi thế nào là tâm khéo giải thoát. Đức Phật dạy quán sát mọi sắc, dù quá khứ, vị lai, hiện tại, trong hay ngoài, thô hay tế, xa hay gần, đều vô thường; quán chân chánh về vô thường thì sắc ái được trừ, sắc ái trừ thì tâm khéo giải thoát, thọ, tưởng, hành, thức cũng vậy. Kiếp-ba tinh tấn tu tập, thành A-la-hán.
+
+## 4. SA23 - La-hầu-la hỏi về ngã, ngã sở kiến, ngã mạn
+
+<div class="kinh"><div class="kinh-head">La-hầu-la hỏi về ngã, ngã sở kiến, ngã mạn - SA 23 1-13</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者羅睺羅往詣佛所，頭面禮足，却住一面，白佛言：「世尊！云何知、云何見我此識身及外境界一切相，能令無有我、我所見、我慢使繫著？」佛告羅睺羅：「善哉！善哉！能問如來：『云何知、云何見我此識身及外境界一切相，令無有我、我所見、我慢使繫著？』耶。」羅睺羅白佛言：「如是，世尊！」佛告羅睺羅：「善哉！諦聽！諦聽！善思念之，當為汝說。羅睺羅！當觀若所有諸色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切悉皆非我、不異我、不相在，如是平等慧正觀。如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是平等慧如實觀。「如是，羅睺羅！比丘如是知、如是見。如是知、如是見者，於此識身及外境界一切相，無有我、我所見、我慢使繫著。「羅睺羅！比丘若如是於此識身及外境界一切相，無有我、我所見、我慢使繫著者，比丘是名斷愛欲，轉去諸結，正無間等，究竟苦邊。」時，羅睺羅聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong rừng trúc Ca-lan-đà, tại thành Vương xá. Bấy giờ, Tôn giả La-hầu-la đi đến chỗ Phật, đầu mặt lạy sát chân Phật, rồi đứng qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, biết như thế nào, thấy như thế nào để cho thân thức này của con cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có các kết sử trói buộc là ngã, ngã sở kiến, ngã mạn?”</p>
+<p class="viet">Đức Phật dạy La-hầu-la:</p>
+<p class="viet">“Lành thay! Lành thay! Phải chăng ngươi hỏi Như Lai rằng, ‘biết như thế nào, thấy như thế nào để cho thân thức này của con cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có các kết sử trói buộc là ngã, ngã sở kiến, ngã mạn’?”</p>
+<p class="viet">La-hầu-la bạch Phật rằng:</p>
+<p class="viet">“Đúng vậy, bạch Thế Tôn.”</p>
+<p class="viet">Phật dạy La-hầu-la:</p>
+<p class="viet">“Lành thay! Hãy lắng nghe, lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
+<p class="viet">“Này La-hầu-la, hãy quán sát, những gì thuộc về các sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc xấu, hoặc tốt; hoặc xa, hoặc gần; tất cả những thứ đó đều chẳng phải ngã, không khác ngã, không ở trong nhau; nên bằng tuệ bình đẳng mà quán sát như thật như vậy. Cũng vậy thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc xấu, hoặc tốt; hoặc xa, hoặc gần; tất cả những thứ đó đều chẳng phải ngã, không khác ngã, không ở trong nhau; nên bằng tuệ bình đẳng quán sát như thật như vậy.</p>
+<p class="viet">“Như vậy, này La-hầu-la, Tỳ-kheo nên biết như vậy, thấy như vậy. Người nào biết như vậy, thấy như vậy, thì đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn.</p>
+<p class="viet">“Này La-hầu-la, Tỳ-kheo nếu như vậy đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn, thì Tỳ-kheo đó được gọi là người đoạn ái dục, chuyển đi các kết sử, chân chánh hiện quán đạt đến biên tế của khổ.”</p>
+<p class="viet">La-hầu-la sau khi nghe những lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 23 - T99 0005a12–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+La-hầu-la hỏi biết thế nào, thấy thế nào để thân thức này và các tướng bên ngoài không có kết sử ngã, ngã sở kiến, ngã mạn. Đức Phật dạy quán mọi sắc, thọ, tưởng, hành, thức đều chẳng phải ngã, không khác ngã, không ở trong nhau. Tỳ-kheo thấy như vậy gọi là đoạn ái dục, chuyển các kết sử, chân chánh hiện quán, đạt biên tế của khổ.
+
+## 5. SA24 - Phật hỏi lại La-hầu-la
+
+<div class="kinh"><div class="kinh-head">Phật hỏi lại La-hầu-la - SA 24 1-21</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城伽蘭陀竹園。爾時，世尊告羅睺羅：「比丘！云何知、云何見我此識身及外境界一切相，無有我、我所見、我慢使繫著？」羅睺羅白佛言：「世尊為法主、為導、為覆。善哉！世尊當為諸比丘演說此義，諸比丘從佛聞已，當受持奉行。」佛告羅睺羅：「諦聽！諦聽！善思念之，當為汝說。」羅睺羅白佛：「唯然，受教。」佛告羅睺羅：「當觀諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是平等慧如實觀。如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是平等慧如實觀。「比丘！如是知、如是見我此識身及外境界一切相，無有我、我所見、我慢使繫著。「羅睺羅！比丘如是識身及外境界一切相，無有我、我所見、我慢使繫著者，超越疑心，遠離諸相，寂靜解脫，是名比丘斷除愛欲，轉去諸結，正無間等，究竟苦邊。」時，羅睺羅聞佛所說，歡喜奉行。使、增諸數非我、非彼結繫、動搖劫波所問亦羅睺羅所問二經</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Thế Tôn bảo La-hầu-la:</p>
+<p class="viet">“Tỳ-kheo biết như thế nào, thấy như thế nào để cho thân thức này của ta cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có các kết sử trói buộc là ngã, ngã sở kiến, ngã mạn?”</p>
+<p class="viet">La-hầu-la bạch Phật rằng:</p>
+<p class="viet">“Thế Tôn là chủ các pháp, là vị dẫn đường, là người che chở. Lành thay, Thế Tôn! Hãy vì các Tỳ-kheo mà diễn nói nghĩa này. Các Tỳ-kheo, sau khi đã được nghe những lời Phật dạy, sẽ hoan hỷ phụng hành.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Hãy lắng nghe, lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.”</p>
+<p class="viet">La-hầu-la bạch Phật:</p>
+<p class="viet">“Thưa vâng, con xin vâng lời.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Hãy quán sát những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ đó chẳng phải ngã, không khác ngã, không ở trong nhau; nên dùng tuệ bình đẳng quán sát như thật như vậy. Cũng vậy thọ, tưởng, hành và thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ đó chẳng phải ngã, không khác ngã, không ở trong nhau; nên dùng tuệ bình đẳng quán sát như thật như vậy.</p>
+<p class="viet">“Tỳ-kheo biết như vậy, phải thấy như vậy, đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn.</p>
+<p class="viet">“Này La-hầu-la, Tỳ-kheo như vậy đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn, sẽ siêu việt nghi tâm, xa lìa các tướng, tịch tịnh giải thoát. Đó gọi là Tỳ-kheo đoạn trừ ái dục, chuyển đi các kết sử, chân chánh hiện quán, đạt đến chỗ tận cùng của mé khổ một cách chân chính.”</p>
+<p class="viet">La-hầu-la sau khi nghe những lời Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Kệ tóm tắt:</p>
+<p class="viet">Sử, tăng chư số,</p>
+<p class="viet">Phi ngã, phi bỉ,</p>
+<p class="viet">Kết phược, dao động,</p>
+<p class="viet">Kiếp-ba sở vấn,</p>
+<p class="viet">Cùng La-hầu-la,</p>
+<p class="viet">Hai kinh sở vấn.</p>
+<span class="kinh-cite">SA 24 - T99 0005b06–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Lần này Thế Tôn tự nêu câu hỏi ấy cho La-hầu-la, và La-hầu-la thưa Thế Tôn là chủ các pháp, xin Ngài giảng giải. Đức Phật dạy quán năm ấm đều chẳng phải ngã, không khác ngã, không ở trong nhau, dùng tuệ bình đẳng quán sát như thật. Kinh kết bằng kệ tóm tắt các kinh trong phẩm.
+
+## 6. SA25 - Kinh Đa Văn (<span class="han">多聞</span>)
 
 <div class="kinh"><div class="kinh-head">Nghe pháp mà sanh yểm ly - SA 25 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有異比丘來詣佛所，為佛作禮，却住一面，白佛言：「如世尊說多聞，云何為多聞？」佛告比丘：「善哉！善哉！汝今問我多聞義耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。比丘當知，若聞色是生厭、離欲、滅盡、寂靜法，是名多聞；如是聞受、想、行、識，是生厭、離欲、滅盡、寂靜法，是名多聞比丘，是名如來所說多聞。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。</p>
@@ -64,7 +161,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Đa văn ở đây không đo bằng số kinh đã nghe, mà bằng việc nghe xong tâm có bớt dính mắc hay không.
 
-## 3. SA28 - Kinh Kiến Pháp Niết-bàn (<span class="han">見法涅槃</span>)
+## 7. SA28 - Kinh Kiến Pháp Niết-bàn (<span class="han">見法涅槃</span>)
 
 <div class="kinh"><div class="kinh-head">Niết-bàn ngay trong hiện tại - SA 28 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘來詣佛所，頭面禮足，却住一面，白佛言：「世尊！如世尊所說，得見法涅槃，云何比丘得見法涅槃？」佛告比丘：「善哉！善哉！汝今欲知見法涅槃耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。」佛告比丘：「於色生厭、離欲、滅盡，不起諸漏，心正解脫，是名比丘見法涅槃；如是受、想、行、識，於識生厭、離欲、滅盡，不起諸漏，心正解脫，是名比丘見法涅槃。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。</p>
@@ -84,7 +181,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 28 - T99 0006a01–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa28/vi/tue_sy-thang" target="_blank" rel="noopener">sa28/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA29 - Kinh Tam-mật-ly-đề (<span class="han">三密離提</span>)
+## 8. SA29 - Kinh Tam-mật-ly-đề (<span class="han">三密離提</span>)
 
 <div class="kinh"><div class="kinh-head">Thuyết pháp sư - SA 29 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘名三蜜離提，來詣佛所，頭面禮足，却住一面，白佛言：「如世尊說說法師。云何名為說法師？」佛告比丘：「汝今欲知說法師義耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。若比丘於色說厭、離欲、滅盡，是名說法師。如是於受、想、行、識，於識說厭、離欲、滅盡，是名說法師。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。多聞、善說法  向法及涅槃<br> 三蜜離提問  云何說法師</p>
@@ -106,7 +203,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 29 - T99 0006a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa29/vi/tue_sy-thang" target="_blank" rel="noopener">sa29/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA32 - Kinh Thâu-lũ-na (<span class="han">輸屢那</span>)
+## 9. SA32 - Kinh Thâu-lũ-na (<span class="han">輸屢那</span>)
 
 <div class="kinh"><div class="kinh-head">Biết như thật năm uẩn - SA 32 ¶1-13</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗在耆闍崛山。時，有長者子名輸屢那，日日遊行，到耆闍崛山，詣舍利弗所，頭面禮足，却坐一面。時，舍利弗告輸屢那：「若沙門、婆羅門於色不如實知，色集不如實知，色滅不如實知，色味不如實知，色患不如實知，色離不如實知故，不堪能超越色。若沙門、婆羅門於受、想、行、識不如實知，識集不如實知，識滅不如實知，識味不如實知，識患不如實知，識離不如實知故，此沙門、婆羅門不堪能超越識。「若沙門、婆羅門於色、色集、色滅、色味、色患、色離如實知，此沙門、婆羅門堪能超越色。若沙門、婆羅門於受、想、行、識、識集、識滅、識味、識患、識離如實知，此沙門、婆羅門堪能超越識。「輸屢那！於汝意云何？色為常、為無常耶？」答言：「無常。」「無常者，為苦耶？」答言：「是苦。」「輸屢那！若色無常、苦，是變易法，聖弟子於中寧有是我、異我、相在不？」答言：「不也。」「輸屢那！於汝意云何？如是受、想、行、識為常、為無常？」答言：「無常。」「若無常者，是苦耶？」答言：「是苦。」「輸屢那！若無常、苦，是變易法，聖弟子於中寧有是我、異我、相在不？」答言：「不也。」「輸屢那！當知色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，於一切色不是我、不異我、不相在，是名如實知。「輸屢那！受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，於一切識不是我、不異我、不相在，是名如實知。「輸屢那！聖弟子於此五受陰正觀非我、非我所。如是正觀，於諸世間無所攝受；無攝受者，則無所著；無所著者，自得涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，長者子輸屢那聞舍利弗所說，歡喜踊躍，作禮而去。</p>
