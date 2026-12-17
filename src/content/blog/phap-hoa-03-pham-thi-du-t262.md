@@ -519,6 +519,12 @@ Tội của người khinh chê kinh này nói cùng kiếp không hết, nên k
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Cho đến lúc sắp nhập Niết bàn, Như Lai mới nói thật hoài bão của mình. Thì ra trong quá trình thuyết giáo độ sanh đăng đẳng hơn 40 năm, Như Lai sử dụng vô số "phương tiện". Hiểu được chủ ý của Phật, ông Xá lợi Phất trút bỏ gánh nghi ngờ, ân hận, trách phận, thương thân, ông tự xác định lỗi do mình "hấp tấp" vừa nghe pháp "phương tiện" vội ham.......</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

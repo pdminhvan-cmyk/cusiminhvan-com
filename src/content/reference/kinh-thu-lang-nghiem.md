@@ -73,7 +73,7 @@ posts:
 
 ## Bản Việt
 
-Loạt bài trên trang dùng bản Việt của Hòa thượng Thích Từ Thông trong sách *Thủ Lăng Nghiêm Trực Chỉ Đề Cương*: kinh văn được Ngài dịch và diễn thuật theo từng đoạn, sau mỗi đoạn có lời giảng Trực chỉ. Mỗi bài trích nguyên văn trọn phần kinh văn của đoạn tương ứng, kèm Hán văn T945 theo quyển.
+Loạt bài trên trang dùng bản Việt của Hòa thượng Thích Từ Thông trong sách *Thủ Lăng Nghiêm Trực Chỉ Đề Cương*: kinh văn được Ngài dịch và diễn thuật theo từng đoạn, sau mỗi đoạn có lời giảng Trực chỉ. Đây là bản lược giảng, không phải toàn văn bản dịch; mỗi bài trích nguyên văn phần kinh văn trong sách, kèm trọn đoạn Hán văn T945 tương ứng.
 
 ## Mục lục
 

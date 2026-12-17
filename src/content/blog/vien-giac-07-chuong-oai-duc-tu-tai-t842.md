@@ -94,6 +94,12 @@ Trong kinh Pali, chỉ và quán cũng được dạy đi đôi: [Đại kinh S�
 - **Khinh an rồi mới định:** giống thứ tự Thất giác chi.
 - **Chỉ quán song tu:** cùng tinh thần samatha-vipassanā trong kinh Pali.
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Trong đạo Phật có rất nhiều pháp môn để tu và hành. Tùy hoàn cảnh, căn tánh, hành giả có thể chọn một pháp môn tu thích hợp với mình. Kinh sách Phật có câu: "vô lượng pháp môn tu".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

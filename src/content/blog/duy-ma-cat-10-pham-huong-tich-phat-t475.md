@@ -247,6 +247,12 @@ Bồ-tát ở cõi này thành tựu tám pháp thì hạnh không thương tổ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Kinh Duy Ma Cật ba lần hiện bày Tịnh độ trong Pháp giới nhất chân. Nói "nhất chân" người học Phật phải hiểu là pháp giới chỉ có một. Toàn thể chỉ có một.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

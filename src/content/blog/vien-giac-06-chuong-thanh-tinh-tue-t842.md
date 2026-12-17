@@ -113,6 +113,12 @@ Bốn câu "không khởi vọng niệm, không dứt vọng tâm, ở cảnh v�
 - **Kinh là ngón tay chỉ trăng:** pháp như chiếc bè (MN 22).
 - **Câu "phá giới cũng là Niết-bàn" thuộc bậc Như Lai:** người tu vẫn lấy giới định tuệ làm nền.
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Hiện tượng sanh từ bản thể. Tùy duyên sanh trong bất biến. Cảnh mộng sanh từ cõi thực, khách về chủ ở luôn.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

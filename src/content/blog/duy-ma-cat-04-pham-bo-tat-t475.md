@@ -207,6 +207,12 @@ Thiện Đức dâng chuỗi anh lạc, ông chia làm hai: một phần cho ng�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Kinh Phật thường gọi đức Di Lặc là Bồ Tát nhất sanh bổ xứ. Được Phật thọ ký một đời sẽ thành vô thượng Bồ Đề. Tự tin mình một đời sẽ thành tựu quả vô thượng Bồ Đề.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

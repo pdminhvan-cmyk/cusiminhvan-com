@@ -108,6 +108,12 @@ Lời phát nguyện có hai vế đi đôi: độ hết chúng sanh, mà "trong
 - **Gốc chưa giải thoát là thương ghét:** trị bằng tâm từ (MN 21).
 - **Phát tâm không ngã:** độ tất cả mà không có người giác.
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>NGÃ, NHƠN, CHÚNG SANH, THỌ MỆNH là bốn chứng bệnh chướng ngại Bồ đề. TÁC, NHẬM, CHỈ, DIỆT lại là bốn chứng bệnh cắt đức con đường Niết bàn. Ngã, nhơn, chúng sanh, thọ mệnh, phát sanh từ nơi "chấp".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

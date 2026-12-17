@@ -295,6 +295,12 @@ Ngài Văn-thù hỏi lại Duy-ma-cật thì ông lặng thinh không nói. Ng�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Chứng nhập pháp môn không hai, kinh Duy Ma Cật không nhằm dạy cho người đệ tử tu hành phải tìm về con số một, hay cái một nào đó. Bởi vì chữ hai ở đây không phải là chữ "2" ở số lượng như 1,2...cũng không phải chữ hai ở số thứ tự như: thứ hai, thứ ba...</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

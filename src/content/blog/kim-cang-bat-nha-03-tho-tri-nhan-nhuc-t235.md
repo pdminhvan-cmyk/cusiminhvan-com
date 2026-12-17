@@ -204,6 +204,12 @@ Nhẫn ở đây không phải nén chịu, mà là thấy rõ cơn giận cũng
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Theo giáo lý Đạo Phật, thân ngũ ấm là thân phàm phu, thân của tất cả mọi con người. Thân ngũ uẩn thất đại cũng chẳng có gì là Phật. Thế thì tại sao thân 32 tướng lại là Như Lai?</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kim Cang Bát Nhã Ba La Mật Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

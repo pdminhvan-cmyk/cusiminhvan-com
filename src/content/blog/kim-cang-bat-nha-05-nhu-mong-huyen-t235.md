@@ -173,6 +173,12 @@ Phần cuối Kim Cang gói toàn bộ giáo lý vào bài kệ sáu ví dụ, v
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Tiền tài, sự nghiệp lớn lao rộng nhiều, chủ yếu để cung cấp phục vụ cho con người được an vui sung sướng, người đời gọi là hạnh phúc... Nhưng tiền tài sự nghiệp thất bảo dù có lớn lao đi nữa cũng không đem lại an lạc hạnh phúc chơn thật bền chắc cho cuộc sống của đời người.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kim Cang Bát Nhã Ba La Mật Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

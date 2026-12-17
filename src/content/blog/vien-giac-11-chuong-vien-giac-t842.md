@@ -104,6 +104,12 @@ Phần "sổ tức" gần nhất với [kinh Quán niệm hơi thở (MN 118)](/
 - **Không nắm cảnh lạ:** ánh sáng, hình sắc trong thiền không phải mục đích (MN 128).
 - **Đếm hơi thở:** phương tiện vào niệm hơi thở (MN 118).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Pháp CHỈ, QUÁN và THIỀN NA có thể thay đổi trước sau thành 25 cách như lời Phật dạy ở chương tám trước kia. Tùy người, tuỳ hoàn cảnh có thể thay đổi, nhưng nếu sự tu hành thanh tịnh như nhau thì kết quả ngang nhau không hơn kém.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

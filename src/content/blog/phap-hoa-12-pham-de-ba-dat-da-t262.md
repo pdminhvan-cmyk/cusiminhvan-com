@@ -293,6 +293,12 @@ Phẩm kết bằng lời quy kính chư Phật, Bồ Tát trong hội Pháp Hoa
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phật nói phẩm Đề Bà Đạt Đa như mở thêm một đại lộ trong hệ tư tưởng tối thượng thừa. Kinh nói: "Nghe phẩm Đề Bà Đạt Đa mà kính tin không nghi hoặc thì người đó không đọa vào ba đường ác". * Nhà vua ham cầu pháp Đại thừa thuở xưa, nay là Phật Thích Ca.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

@@ -139,6 +139,12 @@ Kệ nhắc lại các thần lực vừa hiện và nói công đức người 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Như Lai thần lực là sức thần Như Lai. Nói "sức thần Như Lai" là nói cái sức nhiệm mầu huyền diệu, sự giác ngộ chân lý tận cùng, sự giải thoát cứu cánh của con người đạt đến đỉnh cao trí tuệ. Sức thần Như Lai là kết quả của Giới, của Định, của Tuệ mà mọi người đệ tử Phật ai cũng có thể tu hành và thành tựu được sức thần đó.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

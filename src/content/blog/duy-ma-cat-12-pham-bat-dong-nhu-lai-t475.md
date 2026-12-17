@@ -211,6 +211,12 @@ Ngài Xá-lợi-phất nguyện chúng sanh đều được cõi thanh tịnh nh
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Đáp câu hỏi của đức Phật, ông Duy Ma Cật nói: Muốn thấy Như Lai phải Quán. Quán tức là quán chiếu. Nghĩa là phải dùng trí mà soi rọi vào nội tâm.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

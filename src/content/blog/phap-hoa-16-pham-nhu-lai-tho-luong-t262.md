@@ -254,6 +254,12 @@ Kệ tụng nhắc lại: Phật thành đạo đã vô lượng kiếp, thườ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Lời nói của Như Lai quyết định phải là lời nói chắc thật. Vậy mà trước khi nói về Như Lai thọ lượng, Phật phải ba lần nhắc nhở: "Bồ tát các ông phải tin hiểu lời nói chắc thật của Như Lai.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

@@ -163,6 +163,12 @@ Kệ kết: các lời dụ đều là phương tiện để diễn một pháp.
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Dược thảo dụ là lấy các loại cây cối và thảo mộc có tánh chất nên thuốc, ví cho ba hạng người có căn tánh bậc thượng, bậc trung và bậc hạ. Đó là Thanh van, Duyên giác và Bồ tát.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

@@ -243,6 +243,12 @@ Khi Đức Phật nói phẩm này, vô lượng Bồ Tát được trăm nghìn
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phổ Hiền Bồ tát khuyến phát được xếp vào phẩm thứ 28 cuối cùng của bộ kinh Diệu Pháp Liên Hoa, nó có ý nghĩa nghệ thuật về hình thức bố cục, có ý nghĩa sâu xa về nội dung giáo lý. Phổ Hiền Bồ tát khuyến phát, có nghĩa là khuyên hành giả Pháp Hoa phát khởi hạnh Phổ Hiền. Phổ Hiền được biểu trưng cho đức Tinh Tấn.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

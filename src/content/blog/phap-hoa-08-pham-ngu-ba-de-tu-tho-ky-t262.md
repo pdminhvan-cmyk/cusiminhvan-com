@@ -236,6 +236,12 @@ Ngài A Nhã Kiều Trần Như nói kệ nhắc lại: được chút phần Ni
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phật thọ ký cho 500 đệ tử Thanh Văn, đọc tụng phẩm kinh nầy cần quan tâm về hiện tượng Phú Lâu Na, Phú Lâu Na là một trong mười đệ tử Phật được tôn vinh vào hàng "đệ nhất" theo sở trường của môi vị. Phú Lâu Na được Phật khen thuyết pháp "đệ nhất" trong hàng đệ tử Thanh Văn. Việc đó, có nguyên nhân chánh đáng, không phải chuyện ngẫu nhiên.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

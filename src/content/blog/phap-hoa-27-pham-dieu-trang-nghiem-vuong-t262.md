@@ -263,6 +263,12 @@ Khi Đức Phật nói phẩm này, tám muôn bốn nghìn người xa lìa tr�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phẩm Diệu Trang Nghiêm Vương Bổn sự nầy, Phật nói về chuyện tiền kiếp xa xưa của Bồ tát Dược Vương và Dược Thượng, hai con của Diệu Trang Nghiêm Vương cách đây vô lượng vô biên a tăng kỳ hằng hà sa kiếp, ở vào thời Phật Vân Lôi Âm Tú Vương Hoa Trí Như Lai. Chuẩn bị nói kinh Đại Thừa Diệu Pháp Liên Hoa, ngay ở phẩm Tựa, Phật cho đại chúng biết rằng: Cách đây vô lượng vô biên a tăng kỳ kiếp về trước có hai muôn đức Phật nối tiếp ra đời, cùng một hiệu Nhật Nguyệt Đăng Minh, Đức Phật rốt sau vốn là một nhà vua, trước khi xuất gia đã có 8 người con tên: Hữu Ý, Thiện ý, Vô Lượng ý, Bửu Ý, Tăng ý, Trừ Nghi ý, Hưởng ý và Pháp ý.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

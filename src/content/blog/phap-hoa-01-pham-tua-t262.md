@@ -400,6 +400,12 @@ Ngài Văn Thù kết: người lười biếng thuở ấy là Ngài Di Lặc, 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Học kinh Phật các tiền bối thường hay quan tâm đoạn mở đầu. Các ngài cho rằng ở phần thông tựa phải có đủ những yếu tố "Lục Chủng Thành Tựu" thì mới được xem là chánh thống kinh Phật nói. Thí dụ: "Kinh Pháp Hoa này, tôi nghe một thời nọ, đức Phật trụ tại Linh Thứu Son, cùng với Tăng Ni đại chúng cả thảy có bao nhiêu ngàn người".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

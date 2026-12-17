@@ -282,6 +282,12 @@ Kệ nêu các việc khó: nói hằng sa kinh khác, ném núi Diệu Cao sang
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Một ngôi tháp bằng thất bảo, cực kỳ tráng lệ nguy nga. Cao 500, rộng 250 do tuần, từ đất nổi lên trụ trong hư không rồi vang ra lời tán thán rằng: "Phật Thích Ca nói kinh Pháp Hoa rất hay, dạy rõ về chân lý". Để cởi mở mối kinh nghi trong lòng đại chúng, đức Phật Thích Ca nói: "Trong tháp báu nầy có toàn thân Như Lai.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

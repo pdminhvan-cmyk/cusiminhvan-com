@@ -218,6 +218,12 @@ Phật bảo ngài A-nan thọ trì và truyền bá kinh. Kinh có tên là Duy
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Từ lâu theo Phật và Đại Trí Văn Thù Sư Lợi Bồ tát, từng nghe trăm ngàn kinh điển, nhưng chưa hề được nghe kinh Bất tư nhì giải thoát như vầy, lời của Thiên Đế Thích nói. Thật vậy, người tu học kinh này quyết định sẽ được sự giải thoát bất tư nghì.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

@@ -316,6 +316,12 @@ Cúng dường Đức Thích Ca và tháp Đức Đa Bảo xong, Diệu Âm tr�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Diệu Âm là tiếng mầu nhiệm. Diệu Âm Bồ tát được biểu trưng cho tiếng mầu nhiệm của chân tâm thanh tịnh. Kinh nói Diệu Âm Bồ tát ở nước Nhất Thiết Tịnh Quang Trang Nghiêm có nghĩa là Diệu Âm Bồ tát chỉ có mặt ở thế giới "Nhất Thiết Tịnh Quang Trang Nghiêm".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

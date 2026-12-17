@@ -575,6 +575,12 @@ Kệ nhắc lại thí dụ đường hiểm năm trăm do tuần nhiều thú d
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Đức Phật Thích Ca kể lại sự tích về quá trình hành đạo, chứng quả của đức Đại Thông Trí Thắng Phật cách đây bất khả thuyết, bất khả thuyết vô lượng a tăng kỳ kiếp. Thế mà, với Tri Kiến Phật sự kiện đó như là việc hiện tiền, Như Lai thấy biết không cần sự hồi ức khó khăn.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

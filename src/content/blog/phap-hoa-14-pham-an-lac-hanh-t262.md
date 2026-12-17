@@ -248,6 +248,12 @@ Kệ tụng nhắc lại: thường tu nhẫn nhục, thương xót chúng sinh 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>An Lạc Hạnh là việc làm đem lại sự an vui. Đạo Phật dạy tu hành nhằm đem lại cho mọi người sự an vui trong cuộc sống. Chớ Niết bàn không phải là một "cảnh giới" xa xăm nào khác.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

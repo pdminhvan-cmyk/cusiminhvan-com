@@ -181,6 +181,12 @@ Cuối phẩm, Đức Phật báo rằng năm trăm đệ tử có oai đức đ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Thọ ký là một môn đặc biệt, chỉ có trong kinh giáo thuộc hệ tư tưởng tối thượng thừa. Khó mà định nghĩa gọn gàng giản đơn về hai chữ "thọ ký". *Rằng "thọ ký" tức là dự đoán.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

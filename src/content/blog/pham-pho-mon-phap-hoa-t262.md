@@ -234,6 +234,12 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phẩm Quán Thế Âm Bồ tát Phổ Môn thường gọi giản lược là phẩm Phổ Môn. Phẩm kinh nầy tùy chủng tánh và trình độ kiến giải của mỗi người mà có sự nhận thức khác nhau. Vì vậy khi ứng dụng việc tu tập hành trì, mỗi người theo sự nhận thức của mình mà "tín ngưỡng".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Quán Thế Âm](/tra-cuu/quan-the-am/)

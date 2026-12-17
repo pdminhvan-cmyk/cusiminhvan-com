@@ -177,6 +177,12 @@ Vì vậy, "an trụ tâm" trong Kim Cang không phải tìm một chỗ đứng
 - **Không thấy Phật qua thân tướng**: gần với lời Phật dạy Tôn giả Vakkali trong Tương Ưng (SN 22.87): "Ai thấy Pháp là thấy Ta" — thân thể tan hoại này không phải là chỗ để thấy Phật.
 - **Pháp như chiếc bè**: phần sau của Kim Cang (ngoài phạm vi bài này) dùng hình ảnh chiếc bè giống [Kinh Ví Dụ Con Rắn (MN22)](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Trưởng lão Tu Bồ Đề, ở kinh Kim Cang Bát Nhã Ba La Mật Thầy đóng vai “Phát khởi chúng”. Thầy là người đại phát đoan, đặt vấn đề, nêu ra câu hỏi.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kim Cang Bát Nhã Ba La Mật Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

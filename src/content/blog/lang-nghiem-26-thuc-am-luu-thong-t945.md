@@ -21,7 +21,9 @@ index: false
 
 Kinh Thủ Lăng Nghiêm (T945, ngài Bát Lạt Mật Đế dịch đời Đường, 10 quyển) là bộ kinh Đại thừa bàn về chơn tâm thường trú, tánh tịnh minh thể và đại định Thủ Lăng Nghiêm. Loạt bài này đi theo thứ tự bản Việt của **Hòa thượng Thích Từ Thông** trong sách *Thủ Lăng Nghiêm Trực Chỉ Đề Cương*. Ở sách này Hòa thượng dịch và diễn thuật kinh văn theo từng đoạn, sau mỗi đoạn có phần Trực chỉ là lời giảng của Ngài.
 
-Bài này là phần 26/26, ứng với quyển 10 của bản Hán. Mỗi khối trích dưới đây là nguyên văn trọn đoạn bản Việt; phần dẫn giải hoặc trích ngắn lời giảng Trực chỉ của Ngài (ghi rõ), hoặc là vài câu tóm ý đoạn kinh.
+Bài này là phần 26/26, ứng với quyển 10 của bản Hán. Mỗi khối trích dưới đây là nguyên văn đoạn bản Việt trong sách; phần dẫn giải hoặc trích ngắn lời giảng Trực chỉ của Ngài (ghi rõ), hoặc là vài câu tóm ý đoạn kinh.
+
+> Bản Việt trích theo *Thủ Lăng Nghiêm Trực Chỉ Đề Cương* của Hòa thượng Thích Từ Thông (bản lược giảng), không phải toàn văn bản dịch; khối Hán văn ở cuối bài giữ đủ đoạn kinh tương ứng.
 
 ## Ii - Những nhận thức sai lầm thuộc phạm vi thức ấm
 
@@ -59,7 +61,7 @@ Bài này là phần 26/26, ứng với quyển 10 của bản Hán. Mỗi khố
 <p class="viet">Sắc và không là biên giới của sắc ấm. Xúc và ly là biên giới của Thọ ấm. Nhớ và quên là biên giới của Tưởng ấm. Diệt và sinh là biên giới của Hành ấm. Đứng lặng hợp với đứng lặng là biên giới của Thức ấm.</p>
 <p class="viet">Năm ấm ấy trùng điệp sanh khởi. Sanh nhân thức ấm mà có. Diệt từ sắc ấm mà trừ. Lý thì ngộ liền, nhân ngộ mà tất cả vọng tưởng đều tiêu. Sự không thể trừ liền, theo thứ lớp mà diệt.</p>
 <p class="viet">A Nan ! Như Lai đã chỉ cho ông về cái gút của khăn kiếp ba la đã quá rõ ràng, ông còn hỏi lại chi nữa ! Tâm ông cần phải thông suốt cội gốc vọng tưởng đó. Rồi đem truyền dạy cho người tu hành hậu thế khiến cho họ biết vọng tưởng là vọng để sanh tâm nhàm chán, và biết có Niết bàn mà không lưu luyến ba cõi.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 191–195; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 191–195; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Phật trình bày mười thứ nhận thức sai lầm thuộc phạm vi thức ấm, khi người tu đã gần đến chỗ cùng tột. Mỗi chỗ chấp đều là một chỗ dừng sai, không phải Niết-bàn.
 
@@ -70,7 +72,7 @@ Phật trình bày mười thứ nhận thức sai lầm thuộc phạm vi thứ
 <p class="viet">Ông A Nan thưa ! Bạch Thế Tôn ! Hư không vô tận, trân bảo không cùng. Như lời Phật dạy, ngày xưa có chúng sanh cúng Phật chỉ có bảy đồng tiền, vậy mà khi xả thân còn được phước báo làm chuyển luân vương, huống nữa trân bảo vô lượng, cúng dường chư Phật vô lượng khắp mười phương thì dùng trí mà suy nghĩ cùng tột, ức kiếp không thể thấu được, vì phước đức ấy không có ngằn mé !</p>
 <p class="viet">Phật bảo: A Nan ! Chư Phật Như Lai lời nói không hư vọng, giả sử có người gây đủ các tội: Tứ trọng, thập ác, giây lát phải trải qua địa ngục A tỳ phương nầy sang phương khác cho đến cùng khắp các địa ngục vô gián trong mười phương, nhưng nếu người đó cùng một niệm đem pháp môn nầy truyền bá cho người chưa học trong đời sau thì tội chướng người đó liền được tiêu hết, biến cái nhân phải chịu khổ ở địa ngục thành cái nhân sanh về cõi an lạc. Niết bàn, được phúc vượt hơn người bố thí cúng dường trước kia trăm ngàn lần, muôn ức vạn lần cho đến không thể dùng toán số so sánh, không thể có ngữ ngôn nói hết được.</p>
 <p class="viet">Đức Thế Tôn nói kinh nầy rồi, các vị Tỳ kheo, Tỳ kheo ni, ưu bà tắc, ưu bà di, tất cả Trời, Người, A tu la, các vị Bồ tát, Nhị thừa, Thánh Tiên, đồng tử và các đại lực quỷ thần mới phát tâm, đều rất vui mừng lễ Phật mà lui.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 195–196; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 195–196; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Phần lưu thông: Phật dạy công đức của người truyền bá kinh này lớn hơn công đức đem thất bảo đầy hư không cúng dường Phật. Đại chúng nghe xong hoan hỷ, đảnh lễ mà lui.
 
@@ -117,24 +119,8 @@ Phần lưu thông: Phật dạy công đức của người truyền bá kinh n
 <p class="viet">Ông A Nan thưa ! Bạch Thế Tôn ! Hư không vô tận, trân bảo không cùng. Như lời Phật dạy, ngày xưa có chúng sanh cúng Phật chỉ có bảy đồng tiền, vậy mà khi xả thân còn được phước báo làm chuyển luân vương, huống nữa trân bảo vô lượng, cúng dường chư Phật vô lượng khắp mười phương thì dùng trí mà suy nghĩ cùng tột, ức kiếp không thể thấu được, vì phước đức ấy không có ngằn mé !</p>
 <p class="viet">Phật bảo: A Nan ! Chư Phật Như Lai lời nói không hư vọng, giả sử có người gây đủ các tội: Tứ trọng, thập ác, giây lát phải trải qua địa ngục A tỳ phương nầy sang phương khác cho đến cùng khắp các địa ngục vô gián trong mười phương, nhưng nếu người đó cùng một niệm đem pháp môn nầy truyền bá cho người chưa học trong đời sau thì tội chướng người đó liền được tiêu hết, biến cái nhân phải chịu khổ ở địa ngục thành cái nhân sanh về cõi an lạc. Niết bàn, được phúc vượt hơn người bố thí cúng dường trước kia trăm ngàn lần, muôn ức vạn lần cho đến không thể dùng toán số so sánh, không thể có ngữ ngôn nói hết được.</p>
 <p class="viet">Đức Thế Tôn nói kinh nầy rồi, các vị Tỳ kheo, Tỳ kheo ni, ưu bà tắc, ưu bà di, tất cả Trời, Người, A tu la, các vị Bồ tát, Nhị thừa, Thánh Tiên, đồng tử và các đại lực quỷ thần mới phát tâm, đều rất vui mừng lễ Phật mà lui.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương</span></div></div>
-<div class="kinh"><div class="kinh-head">Hán văn T945 - quyển 10 (toàn quyển)</div><div class="kinh-body">
-<p class="han">大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第十[＊]一名中印度那蘭陀大道場經，於灌頂部錄出別行</p>
-<p class="han">大唐神龍元年龍集乙巳五月己卯朔二十三日辛丑中天竺沙門般剌蜜帝於廣州制止道場譯出</p>
-<p class="han">菩薩戒弟子前正諫大夫同中書門下平章事清河房融筆授</p>
-<p class="han">烏長國沙門彌伽釋迦譯語</p>
-<p class="han">「阿難！彼善男子修三摩提想陰盡者，是人平常夢想銷滅，寤寐恒一。覺明虛靜猶如晴空，無復麁重前塵影事，觀諸世間大地山河，如鏡鑑明，來無所粘，過無蹤跡。虛受照應，了罔陳習，唯一精真；生滅根元，從此披露。見諸十方十二眾生，畢殫其類。雖未通其各命由緒，見同生基，猶如野馬熠熠清擾，為浮根塵究竟樞穴；此則名為行陰區宇。若此清擾熠熠元性，性入元澄，一澄元習，如波瀾滅化為澄水，名行陰盡，是人則能超眾生濁。觀其所由，幽隱妄想以為其本。</p>
-<p class="han">「阿難當知，是得正知奢摩他中諸善男子凝明正心，十類天魔不得其便；方得精研，窮生類本，於本類中生元露者，觀彼幽清圓擾動元，於圓元中起計度者，是人墜入二無因論：一者、是人見本無因。何以故？是人既得生機全破，乘于眼根八百功德，見八萬劫所有眾生，業流灣環、死此生彼，秖見眾生輪迴其處。八萬劫外，冥無所觀，便作是解：『此等世間十方眾生，八萬劫來無因自有。』由此計度，亡正遍知，墮落外道，惑菩提性。二者、是人見末無因。何以故？是人於生既見其根，知人生人，悟鳥生鳥；烏從來黑，鵠從來白，人天本竪，畜生本橫，白非洗成，黑非染造；從八萬劫無復改移。今盡此形，亦復如是。而我本來不見菩提，云何更有成菩提事！當知今日一切物象，皆本無因。由此計度，亡正遍知，墮落外道，惑菩提性。是則名為第一外道，立無因論。</p>
-<p class="han">「阿難！是三摩中諸善男子，凝明正心，魔不得便；窮生類本，觀彼幽清常擾動元，於圓常中起計度者，是人墜入四遍常論：一者、是人窮心境性，二處無因；修習能知二萬劫中十方眾生所有生滅，咸皆循環不曾散失，計以為常。二者、是人窮四大元，四性常住；修習能知四萬劫中十方眾生所有生滅，咸皆體恒不曾散失，計以為常。三者、是人窮盡六根末那執受，心意識中本元由處，性常恒故；修習能知八萬劫中一切眾生循環不失，本來常住，窮不失性，計以為常。四者、是人既盡想元，生理更無流止運轉，生滅想心今已永滅，理中自然成不生滅；因心所度，計以為常。由此計常，亡正遍知，墮落外道，惑菩提性。是則名為第二外道，立圓常論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於自他中起計度者，是人墜入四顛倒見，一分無常、一分常論：一者、是人觀妙明心遍十方界，湛然以為究竟神我。從是則計我遍十方，凝明不動；一切眾生，於我心中自生自死。則我心性名之為常，彼生滅者真無常性。二者、是人不觀其心，遍觀十方恒沙國土，見劫壞處名為究竟無常種性；劫不壞處，名究竟常。三者、是人別觀我心，精細微密猶如微塵，流轉十方性無移改。能令此身即生即滅，其不壞性名我性常；一切死生從我流出，名無常性。四者、是人知想陰盡，見行陰流，行陰常流計為常性；色、受、想等今已滅盡，名為無常。由此計度一分無常、一分常故，墮落外道，惑菩提性。是則名為第三外道一分常論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於分位中生計度者，是人墜入四有邊論：一者、是人心計生元，流用不息，計過未者名為有邊；計相續心名為無邊。二者、是人觀八萬劫則見眾生，八萬劫前寂無聞見。無聞見處名為無邊；有眾生處名為有邊。三者、是人計我遍知，得無邊性。彼一切人現我知中，我曾不知彼之知性；名彼不得無邊之心，但有邊性。四者、是人窮行陰空，以其所見心路籌度，一切眾生一身之中，計其咸皆半生半滅。明其世界一切所有，一半有邊，一半無邊。由此計度有邊無邊，墮落外道，惑菩提性。是則名為第四外道立有邊論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於知見中生計度者，是人墜入四種顛倒不死矯亂遍計虛論：一者、是人觀變化元，見遷流處名之為變；見相續處名之為恒；見所見處名之為生；不見見處名之為滅。相續之因，性不斷處名之為增；正相續中，中所離處名之為減；各各生處名之為有；互互亡處名之為無。以理都觀，用心別見。有求法人來問其義，答言：『我今亦生亦滅，亦有亦無，亦增亦減。』於一切時皆亂其語，令彼前人遺失章句。二者、是人諦觀其心，互互無處，因無得證。有人來問，唯答一字，但言其無。除無之餘，無所言說。三者、是人諦觀其心，各各有處，因有得證。有人來問，唯答一字，但言其是。除是之餘，無所言說。四者、是人有無俱見，其境枝故其心亦亂。有人來問，答言：『亦有即是亦無，亦無之中不是亦有。』一切矯亂，無容窮詰。由此計度矯亂虛無，墮落外道，惑菩提性。是則名為第五外道四顛倒性不死矯亂遍計虛論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於無盡流生計度者，是人墜入死後有相發心顛倒：或自固身，云色是我；或見我圓含遍國土，云我有色；或彼前緣隨我迴復，云色屬我；或復我依行中相續，云我在色。皆計度言死後有相，如是循環有十六相。從此惑計畢竟煩惱，畢竟菩提，兩性並驅，各不相觸。由此計度死後有故，墮落外道，惑菩提性。是則名為第六外道，立五陰中死後有相心顛倒論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於先除滅色、受、想中生計度者，是人墜入死後無相發心顛倒：見其色滅形無所因，觀其想滅心無所繫，知其受滅無復連綴，陰性銷散。縱有生理而無受、想，與草木同。此質現前猶不可得，死後云何更有諸相？因之勘校死後相無。如是循環有八無相。從此或計涅槃因果一切皆空，徒有名字，究竟斷滅。由此計度死後無故，墮落外道，惑菩提性。是則名為第七外道立五陰中死後無相心顛倒論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於行存中，兼受想滅，雙計有無，自體相破；是人墜入死後俱非起顛倒論：色、受、想中見有非有；行遷流內觀無不無。如是循環，窮盡陰、界八俱非相；隨得一緣，皆言死後有相無相。又計諸行性遷訛故，心發通悟，有無俱非，虛實失措。由此計度死後俱非，後際昏瞢無可道故，墮落外道，惑菩提性。是則名為第八外道立五陰中死後俱非心顛倒論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於後後無生計度者，是人墜入七斷滅論：或計身滅，或欲盡滅，或苦盡滅，或極樂滅，或極捨滅。如是循環窮盡七際，現前銷滅，滅已無復。由此計度死後斷滅，墮落外道，惑菩提性。是則名為第九外道立五陰中死後斷滅心顛倒論。</p>
-<p class="han">「又三摩中諸善男子，堅凝正心，魔不得便；窮生類本，觀彼幽清常擾動元，於後後有生計度者，是人墜入五涅槃論：或以欲界為正轉依，觀見圓明生愛慕故；或以初禪，性無憂故；或以二禪，心無苦故；或以三禪，極悅隨故；或以四禪，苦樂二亡不受輪迴生滅性故。迷有漏天，作無為解，五處安隱為勝淨依。如是循環，五處究竟，由此計度五現涅槃，墮落外道，惑菩提性。是則名為第十外道立五陰中五現涅槃心顛倒論。</p>
-<p class="han">「阿難！如是十種禪那狂解，皆是行陰用心交互，故現斯悟。眾生頑迷，不自忖量，逢此現前，以迷為解，自言登聖，大妄語成，墮無間獄。汝等必須將如來語，於我滅後傳示末法，遍令眾生覺了斯義。無令心魔自起深㜸，保持覆護，消息邪見，教其身心，開覺真義，於無上道不遭枝岐。勿令心祈得少為足，作大覺王清淨標指。</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương (bản lược giảng, không phải toàn văn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Hán văn T945 - quyển 10 (đoạn ứng với bài)</div><div class="kinh-body">
 <p class="han">「阿難！彼善男子修三摩提，行陰盡者，諸世間性幽清擾動同分生機倏然墮裂，沈細綱紐補特伽羅酬業深脈感應懸絕。於涅槃天將大明悟，如鷄後鳴；瞻顧東方已有精色。六根虛靜，無復馳逸，內外湛明，入無所入，深達十方十二種類受命元由。觀由執元，諸類不召，於十方界已獲其同，精色不沈發現幽祕；此則名為識陰區宇。若於群召已獲同中，銷磨六門合開成就，見聞通隣，互用清淨；十方世界及與身心如吠瑠璃，內外明徹，名識陰盡，是人則能超越命濁。觀其所由，罔象虛無顛倒妄想以為其本。</p>
 <p class="han">「阿難當知，是善男子窮諸行空，於識還元，已滅生滅而於寂滅精妙未圓，能令己身根隔合開，亦與十方諸類通覺，覺知通㳷能入圓元。若於所歸立真常因生勝解者，是人則墮因所因執，娑毘迦羅所歸冥諦，成其伴侶。迷佛菩提，亡失知見，是名第一立所得心，成所歸果；違遠圓通，背涅槃城，生外道種。</p>
 <p class="han">「阿難！又善男子窮諸行空，已滅生滅而於寂滅精妙未圓。若於所歸覽為自體，盡虛空界十二類內所有眾生，皆我身中一類流出生勝解者，是人則墮能非能執，摩醯首羅現無邊身，成其伴侶。迷佛菩提，亡失知見。是名第二立能為心，成能事果；違遠圓通，背涅槃城，生大慢天我遍圓種。</p>
@@ -159,7 +145,7 @@ Phần lưu thông: Phật dạy công đức của người truyền bá kinh n
 <p class="han">佛說此經已，比丘、比丘尼、優婆塞、優婆夷，一切世間、天、人、阿修羅，及諸他方菩薩、二乘、聖仙童子，并初發心大力鬼神，皆大歡喜，作禮而去。</p>
 <p class="han">大佛[＊]頂萬行首楞嚴經卷第十</p>
 <p class="han">【經文資訊】大正新脩大藏經第19冊No.945大佛頂如來密因修證了義諸菩薩萬行首楞嚴經【版本記錄】發行日期：2026-12，最後更新：2026-10-29【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，北美某大德提供，中華佛教百科文獻基金會提供新式標點，CBETA提供新式標點重校【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
-<span class="kinh-cite">Hán: CBETA, T19, no. 945, quyển 10, từ p. 0151b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0945_010" target="_blank" rel="noopener">CBETA T0945 quyển 10</a>)</span></div></div>
+<span class="kinh-cite">Hán: CBETA, T19, no. 945, quyển 10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0945_010" target="_blank" rel="noopener">CBETA T0945 quyển 10</a>)</span></div></div>
 </details>
 <!-- TOANVAN:END -->
 
@@ -167,7 +153,7 @@ Phần lưu thông: Phật dạy công đức của người truyền bá kinh n
 
 *(tham khảo)*
 
-- **Hán văn gốc:** T945 quyển 10, toàn văn ở khối cuối bài để đối chiếu với bản Việt.
+- **Hán văn gốc:** T945 quyển 10, đoạn tương ứng ở khối cuối bài để đối chiếu với bản Việt.
 - **Bản Việt khác của Hòa thượng:** *Thủ Lăng Nghiêm Kinh Tuyển Trạch Tân Tu* (bản giảng rút gọn của cùng tác giả).
 
 ## Tra cứu trong bài

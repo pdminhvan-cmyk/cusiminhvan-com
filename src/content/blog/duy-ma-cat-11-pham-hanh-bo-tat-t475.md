@@ -262,6 +262,12 @@ Các Bồ-tát cõi Chúng Hương hoan hỷ rải hoa hương khắp tam thiên
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Trong các kinh điển Đại thừa, Đất thường được đem ví dụ cho Tâm chúng sanh. Vì vậy, kinh điển khi nói đến tâm hay dùng qua cái từ Tâm địa. ..."</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

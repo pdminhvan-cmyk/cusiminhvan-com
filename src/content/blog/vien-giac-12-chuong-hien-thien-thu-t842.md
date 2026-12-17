@@ -86,6 +86,12 @@ Trong truyền thống, các vị hộ pháp là biểu tượng của sức m�
 - **Pháp thí thắng mọi thí:** Pháp Cú 354; giá trị ở chỗ hiểu và sống theo.
 - **Hộ trì thật sự:** tự hộ mình bằng niệm xứ là hộ người (SN 47.19).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phật dạy cho Bồ tát Hiền Thiện Thủ: "Kinh nầy trăm ngàn muôn ức hằng hà sa Phật nói ra, ba đời các Như Lai đều thủ hộ, mười phương Bồ tát làm chỗ quy y là con mắt trong sáng của 12 bộ kinh trong toàn bộ giáo lý Phật". Thật vậy, lửa thì nóng, băng thì lạnh.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

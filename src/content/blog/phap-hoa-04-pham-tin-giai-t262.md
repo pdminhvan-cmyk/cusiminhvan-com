@@ -288,6 +288,12 @@ Nay các vị mới thật là Thanh văn, đem tiếng đạo Phật cho tất 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Tín là đức tin, phát khởi lòng tin. Giải là hiểu rõ, là tiếp thu được lời Phật ý kinh. Nội dung phẩm Tín - Giải có hai ý chánh: Trước Phật, ông Tu bồ Đề, ông Đại ca Diếp... xin được nói lên nỗi vui mừng và lòng hối hận của mình trong những thời gian trước, đối với giáo lý Đại thừa. Xin được nói một thí dụ trình lên Phật về sự tiếp thu và "tin hiểu" vững chắc của mình.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa phẩm Tín Giải, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

@@ -317,6 +317,12 @@ Khi cõi tịnh hiện, năm trăm trưởng giả được Vô sanh pháp nhẫ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phật quốc là cõi nước Phật. Nói cách khác là cảnh giới của người tỉnh thức hoàn toàn và giác ngộ chân lý trọn vẹn. Cõi nước Phật không ở cao cũng chẳng phải ở xa.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

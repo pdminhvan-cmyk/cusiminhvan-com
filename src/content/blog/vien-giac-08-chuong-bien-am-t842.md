@@ -75,6 +75,12 @@ Phần này đi lần lượt: lấy Chỉ làm gốc rồi thêm Quán hoặc T
 - **Nhiều cửa vào:** chỉ trước, quán trước, hoặc song hành; tương ứng AN 4.170.
 - **Biết căn cơ của mình:** chọn pháp tu theo tánh hạnh (MN 62), giữ giới và chí thành.
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>CHỈ, QUÁN và THIỀN là ba pháp căn bản trong vô lượng pháp môn tu. theo phương cách tu thông thường, trước phải tu CHỈ, tiếp theo tu b, sau là CHỈ QUÁN ĐỒNG TU, tức là THIỀN. CHỈ có công dụng như GIỚI.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

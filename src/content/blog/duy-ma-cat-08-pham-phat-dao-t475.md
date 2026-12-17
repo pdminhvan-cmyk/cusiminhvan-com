@@ -247,6 +247,12 @@ Tùy người cần gì để vào Phật đạo, Bồ-tát dùng phương tiệ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Để trả lời câu hỏi của Bồ tát Văn Thù Sư Lợi: "Bồ tát phải làm gì để đi con đường Phật được thông suốt, không bị trở ngại". Ông Duy Ma Cật đáp: "Bồ tát hành phi đạo thị vi thông đạt Phật đạo". Nghĩa là muốn đi theo con đường Phật được thông suốt thì Bồ tát phải đi ngược lại con đường chúng sanh đi.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

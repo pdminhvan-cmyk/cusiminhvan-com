@@ -199,6 +199,12 @@ Hai nghìn vị Hữu học, Vô học nghe thọ ký vui mừng nói kệ: Th�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Thọ ký cho tất cả những người hữu học và vô học đều được thành Phật là một hình thức khác, nhằm nói lên cái chân lý: "Tất cả chúng sanh đều sẽ thành Phật". Chân lý đó được Bồ tát Thường Bất Khinh pháp hiện từ vô lượng đời kiếp trước được Phật nhắc lại ở phẩm hai mươi sau.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

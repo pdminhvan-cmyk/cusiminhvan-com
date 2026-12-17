@@ -112,6 +112,12 @@ Phật Thích Ca cho các Phật phân thân mười phương trở về bổn �
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Chúc lụy có nghĩa là dặn dò, ủy thác, là giao phó. Trước khi chết, cha gọi các con dạy bảo những điều đạo đức cần có để sống ở đời. Trò sắp xa thầy, thầy truyền đạt cho những món nghề tâm huyết sâu xa trong học vấn...</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

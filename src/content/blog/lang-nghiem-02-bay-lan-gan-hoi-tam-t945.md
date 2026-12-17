@@ -21,7 +21,9 @@ index: false
 
 Kinh Thủ Lăng Nghiêm (T945, ngài Bát Lạt Mật Đế dịch đời Đường, 10 quyển) là bộ kinh Đại thừa bàn về chơn tâm thường trú, tánh tịnh minh thể và đại định Thủ Lăng Nghiêm. Loạt bài này đi theo thứ tự bản Việt của **Hòa thượng Thích Từ Thông** trong sách *Thủ Lăng Nghiêm Trực Chỉ Đề Cương*. Ở sách này Hòa thượng dịch và diễn thuật kinh văn theo từng đoạn, sau mỗi đoạn có phần Trực chỉ là lời giảng của Ngài.
 
-Bài này là phần 2/26, ứng với quyển 1 của bản Hán. Mỗi khối trích dưới đây là nguyên văn trọn đoạn bản Việt; phần dẫn giải hoặc trích ngắn lời giảng Trực chỉ của Ngài (ghi rõ), hoặc là vài câu tóm ý đoạn kinh.
+Bài này là phần 2/26, ứng với quyển 1 của bản Hán. Mỗi khối trích dưới đây là nguyên văn đoạn bản Việt trong sách; phần dẫn giải hoặc trích ngắn lời giảng Trực chỉ của Ngài (ghi rõ), hoặc là vài câu tóm ý đoạn kinh.
+
+> Bản Việt trích theo *Thủ Lăng Nghiêm Trực Chỉ Đề Cương* của Hòa thượng Thích Từ Thông (bản lược giảng), không phải toàn văn bản dịch; khối Hán văn ở cuối bài giữ đủ đoạn kinh tương ứng.
 
 ## Ông A-Nan cho rằng tâm ở trong thân
 
@@ -32,7 +34,7 @@ Bài này là phần 2/26, ứng với quyển 1 của bản Hán. Mỗi khối 
 <p class="viet">- Thật vậy, A-Nan ! Ở trong giảng đường, trước hết phải thấy bên trong, nhìn ra cửa mới thấy biết hoa lá vườn rừng, sự vật bên ngoài. Nhưng theo lời ông nói: Cái tâm hiểu biết ở trong thân thì lẽ ra khi người bị bệnh thổ huyết, cái tâm phải biết gốc bệnh xuất huyết do tỳ, phế hay viêm loét dạ dày. Nầy, A-Nan ! Mọi người trên thế gian không một ai biết được gốc bệnh của mình như vậy.</p>
 <p class="viet">A-Nan ! Người ngồi trong giảng đường mà không thấy biết Như Lai và đại chúng, lại thấy biết mọi việc bên ngoài đã là vô lý thì cái tâm hiểu biết ở trong thân mà không hiểu biết thương tật của tâm cang tỳ phế thận, lại biết rõ hết trần cảnh bên ngoài, hai sự kiện này đều vô lý như nhau !</p>
 <p class="viet">Thế cho nên ông nói Tâm Ở Trong Thân là không đúng lý.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 11–12; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 11–12; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Câu trả lời đầu tiên của ông A-Nan là cách nghĩ phổ thông nhất: tâm ở trong thân. Phật hỏi lại rằng nếu tâm ở trong thì trước hết phải thấy tim gan bên trong, rồi mới thấy cảnh bên ngoài. Không ai thấy được như vậy, nên chỗ chấp này không đứng được.
 
@@ -44,9 +46,9 @@ Câu trả lời đầu tiên của ông A-Nan là cách nghĩ phổ thông nh�
 <p class="viet">- Bạch Thế Tôn ! Không. Dù các tỳ kheo là A La Hớn, nhưng thân thể khác nhau, không thể người nầy ăn mà người khác no được.</p>
 <p class="viet">- Cũng vậy, A-Nan ! Nếu cái tâm hiểu biết của ông ở ngoài thân thì thân và tâm riêng cách, tất không dính líu gì nhau. Vậy cái gì tâm biết thì thân không thể biết, cái gì thân biết thì tâm không thể biết. Thế mà, này A-Nan ! Khi tôi đưa tay tôi lên cho ông xem, mắt ông vừa thấy thì tâm ông liền biết. Thân tâm biết cùng một lúc với nhau, thì sao lại bảo là tâm ở ngoài thân cho được.</p>
 <p class="viet">Vậy nên biết rằng: Ông nói tâm hiểu biết ở ngoài thân, hẳn là không phải vậy.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 12; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 12; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
-Bị bác chỗ thứ nhất, ông A-Nan chuyển sang cho rằng tâm ở ngoài thân, như ngọn đèn đặt ngoài nhà. Phật chỉ ra rằng thân và tâm vẫn biết nhau: mắt thấy thì tâm biết, tay động thì tâm hay. Nếu tâm ở ngoài, hai bên đã chẳng dính gì với nhau.
+Bị bác chỗ thứ nhất, ông A-Nan chuyển sang cho rằng tâm ở ngoài thân: như ngọn đèn đặt trong nhà thì phải soi trong nhà trước, mà mình không thấy được trong thân. Phật chỉ ra rằng thân và tâm vẫn biết nhau: mắt thấy thì tâm biết, tay động thì tâm hay. Nếu tâm ở ngoài, hai bên đã chẳng dính gì với nhau.
 
 ## Ông A-Nan cho rằng tâm núp sau con mắt
 
@@ -55,7 +57,7 @@ Bị bác chỗ thứ nhất, ông A-Nan chuyển sang cho rằng tâm ở ngoà
 <p class="viet">Phật bảo: A-Nan ! Ông nên nhớ rằng: Con mắt núp sau chén thủy tinh như lời ông nói, thì khi ông trông thấy núi sông cảnh vật, đồng thời cũng trông thấy chén thủy tinh. Nếu tâm núp sau con mắt, thì khi nhận thấy núi sông cảnh vật lúc đó cũng phải nhận thấy con mắt.</p>
 <p class="viet">Nầy, A-Nan ! Thực tế không phải vậy, khi ông nhận biết núi sông cảnh vật, tâm ông không nhận biết được con mắt của ông.</p>
 <p class="viet">Do đó, biết rằng: Ông nói cái tâm núp sau con mắt, như con mắt núp sau chén thủy tinh là không hợp lý.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 12–13; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 12–13; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Lần thứ ba, ông A-Nan cho rằng tâm núp sau con mắt như mắt người đeo kính lưu ly. Phật hỏi: người đeo kính thì thấy cả cái kính, vậy khi thấy núi sông sao không thấy con mắt của mình? Vì không thấy được, chỗ chấp này cũng không thành.
 
@@ -69,7 +71,7 @@ Lần thứ ba, ông A-Nan cho rằng tâm núp sau con mắt như mắt ngườ
 <p class="viet">Vả lại khi nhắm mắt thấy tối, ông cho là thấy bên trong thân, vậy khi mở mắt thấy sáng, sao ông không thấy cái mặt ?</p>
 <p class="viet">Đã không thấy mặt thì không thể nói con mắt đối vào trong mà thấy. Còn như thấy được mặt thì cái tâm và con mắt ắt đã lơ lững giữa hư không rồi, còn tương quan gì đến ông nữa ?</p>
 <p class="viet">Vậy nên biết rằng: Nhắm mắt thấy tối là thấy trong thân, chỉ là một ngụy thuyết không thành lập được.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 13; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 13; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Lần thứ tư, ông A-Nan cho rằng nhắm mắt thấy tối là thấy trong thân, mở mắt thấy sáng là thấy ngoài thân. Phật hỏi cái tối ấy có thật ở trước mắt hay không. Nếu ở trước mắt thì đó là cảnh bên ngoài, không phải bên trong thân; nên cách giải thích này cũng không đứng được.
 
@@ -84,7 +86,7 @@ Lần thứ tư, ông A-Nan cho rằng nhắm mắt thấy tối là thấy tron
 <p class="viet">Bảo rằng tự thể khắp mình thì không còn biết được chỗ gãi…</p>
 <p class="viet">Bảo rằng không khắp mình, tại sao khi đầu chạm xà nhà, dưới chân đạp đinh lại cùng một lúc biết đau ?</p>
 <p class="viet">Do vậy, bảo rằng: Sự suy nghĩ hợp chỗ nào, tâm ở chỗ đó là không có lý,</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 14; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 14; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Lần thứ năm, ông A-Nan dựa vào lời Phật dạy tâm sanh thì các pháp sanh để cho rằng tâm hợp với chỗ nào thì có ở chỗ đó. Phật hỏi cái tâm ấy có thể tánh hay không, là một hay nhiều, khắp thân hay không khắp. Hỏi theo lối nào cũng dẫn đến chỗ mâu thuẫn.
 
@@ -96,7 +98,7 @@ Lần thứ năm, ông A-Nan dựa vào lời Phật dạy tâm sanh thì các p
 <p class="viet">Ông A-Nan thưa: Tôi nói chặng giữa là giữa nhãn căn và sắc trần, nhãn thức sanh ra ở chặng giữa ấy.</p>
 <p class="viet">Phật bảo: Nếu tâm ông ở giữa nhãn căn và sắc trần, vậy cái tâm giữa ấy có gồm cả hai hay không gồm cả hai ? Nếu gồm cả hai thì vật và tâm xen lộn lẫn nhau, còn biết cái gì là tâm cái gì là vật ? Và đã lộn lạo với nhau thì không có cái giữa. Còn như không gồm cả hai bên thì là một. Đã là một bên thì cái chặng giữa ông định đặt nó vào đâu ?</p>
 <p class="viet">Vì vậy, biết rằng: Ông nói tâm ở chặng giữa là một điều không hợp lý.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 15; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 15; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Lần thứ sáu, ông A-Nan nhớ lời Phật dạy tâm không ở trong, không ở ngoài, nên cho rằng tâm ở chặng giữa căn và trần. Phật hỏi chặng giữa ấy ở đâu, thuộc về căn hay thuộc về trần. Không chỉ ra được chỗ cố định, nên chặng giữa cũng chỉ là tên gọi.
 
@@ -109,7 +111,7 @@ Lần thứ sáu, ông A-Nan nhớ lời Phật dạy tâm không ở trong, kh�
 <p class="viet">Phật bảo: A-Nan ! Ông nói cái tâm hiểu biết của ông không dính dáng, vậy tôi hỏi ông:</p>
 <p class="viet">Biển cả, đất liền, núi rừng, hoa, cỏ… nói chung mọi sự vật hiện tượng trên thế gian mà ông cho là không dính dáng, chúng có hay là không có ? Nếu chúng là không, thì ông khỏi đề cập: Rằng dính dáng hay không dính dáng. Bởi vì có ai dính với chuyện lông rùa sừng thỏ bao giờ ! Nếu đã có cái "không dính dáng" thì không thể nói sự vật hiện tượng là không. Đã không phải không thì có tướng. Đã có tướng thì có dính dáng, làm sao không dính dáng được ?</p>
 <p class="viet">Vậy nên biết rằng: Ông nói cái không dính dáng là tâm, lại càng không hợp lý.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 16; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 16; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 **Dẫn giải (theo lời giảng Trực chỉ của HT. Thích Từ Thông):**
 
@@ -122,9 +124,9 @@ Lần thứ sáu, ông A-Nan nhớ lời Phật dạy tâm không ở trong, kh�
 <p class="viet">Những gì là hai thứ căn bản ?</p>
 <p class="viet">Một, là căn bản sanh tử vô thỉ. Như ông hiện nay và tất cả chúng sanh cũng thế, hằng ngày sử dụng cái tâm phan duyên mà lầm cho là tự tánh của chính mình.</p>
 <p class="viet">Hai, là căn bản Bồ Đề, Niết Bản vô thỉ. Như ông hiện nay, cái tánh thanh tịnh bản minh vốn có, nó nhậm vận tùy duyên, nhưng ông và tất cả chúng sanh lại bỏ sót mất đi, cho nên tuy cả ngày sống ở trong tánh thanh tịnh bản minh mà không hay không biết. Đành oan uổng lặn lội trong lục đạo chuyển luân !</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 18; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 18; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
-Đoạn này mở ra căn bản của toàn kinh: chúng sanh trôi lăn vì dùng vọng tâm làm tâm mình. Hai thứ căn bản Phật nêu ra là gốc sanh tử và thể bồ đề niết bàn sẵn có. Mê thì thấy cái này, ngộ thì thấy cái kia, chứ không do ai ban cho.
+Đoạn này mở ra căn bản của toàn kinh: chúng sanh trôi lăn vì dùng vọng tâm làm tâm mình. Hai thứ căn bản Phật nêu ra là gốc sanh tử và thể bồ đề niết bàn sẵn có.
 
 ## Lại gạn hỏi cái tâm
 
@@ -134,7 +136,7 @@ Lần thứ sáu, ông A-Nan nhớ lời Phật dạy tâm không ở trong, kh�
 <p class="viet">Ông A Nan thưa: Tôi thấy Như Lai đưa cánh tay và co ngón tay lại thành cái nắm tay, nó phản ánh tác động vào tâm và con mắt của tôi. Tôi và đại chúng đều do con mắt mà thấy.</p>
 <p class="viet">Phật bảo: A Nan ! Ông trả lời với tôi: Rằng: Như Lai co ngón tay làm thành nắm tay, phản ánh tác động vào tâm và con mắt của ông. Con mắt của ông thì thấy việc đó tất nhiên. Còn ông lấy cái gì làm tâm để nhận biết cái nắm tay tôi ?</p>
 <p class="viet">- Bạch Thế Tôn: Như Lai gạn hỏi tâm tôi, tôi dùng tâm suy nghĩ để trả lời Phật, thì rõ là cái suy nghĩ ấy là tâm tôi vậy.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 19; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 19; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Phật đưa nắm tay lên hỏi ông A-Nan lấy gì để thấy, lấy gì làm tâm. Ông A-Nan trả lời chính cái suy xét tìm kiếm là tâm. Phật quát lên: Đó không phải là tâm của ông, mở đầu cho đoạn chỉ rõ vọng tâm và chơn tâm.
 
@@ -194,29 +196,8 @@ Phật đưa nắm tay lên hỏi ông A-Nan lấy gì để thấy, lấy gì l
 <p class="viet">Ông A Nan thưa: Tôi thấy Như Lai đưa cánh tay và co ngón tay lại thành cái nắm tay, nó phản ánh tác động vào tâm và con mắt của tôi. Tôi và đại chúng đều do con mắt mà thấy.</p>
 <p class="viet">Phật bảo: A Nan ! Ông trả lời với tôi: Rằng: Như Lai co ngón tay làm thành nắm tay, phản ánh tác động vào tâm và con mắt của ông. Con mắt của ông thì thấy việc đó tất nhiên. Còn ông lấy cái gì làm tâm để nhận biết cái nắm tay tôi ?</p>
 <p class="viet">- Bạch Thế Tôn: Như Lai gạn hỏi tâm tôi, tôi dùng tâm suy nghĩ để trả lời Phật, thì rõ là cái suy nghĩ ấy là tâm tôi vậy.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương</span></div></div>
-<div class="kinh"><div class="kinh-head">Hán văn T945 - quyển 1 (toàn quyển)</div><div class="kinh-body">
-<p class="han">新印大佛頂首楞嚴經序</p>
-<p class="han">前雄武軍節度推官許洞撰</p>
-<p class="han">楞嚴經者，括諸佛萬行之樞紐也。通幽洞微，非二乘所賾；開物成務，乃十地攸宗。其文曲而達，其旨隱而暢，入於至妙之域，出於無生之表，鏗鏘磅礴群彙率化，窮玄絕聖其在茲乎。是知大和無私雖幽必煦，至神無迹雖微必貫，玄功無宰雖遐必達，率由心絕有為而大千同照，道躋無作而至感必通。</p>
-<p class="han">如來謂斯經可以鼓吹乎群心、開決乎佛性，爰集大眾會于室羅筏城，天龍鬼神共覃斯教。嗚呼！三界以五欲而成，故摩登伽以宣淫為發題之始也；眾生以愛纏而起，故阿難以破惑為成道之基也。是以論有心則以無心為攝，悲有生則以無生為誘，談有相則破一切色境為主，示有作則脫一切煩惱為樂，此蓋覺虛妄而歸真實也。至若舉三十六地獄之因果、十鬼十類之緣業，此蓋昧真實而起虛妄也。不明實相無以煥菩提之心，不破妄塵無以悟眾生之性，是法微妙，知之者亦已鮮矣；能深究於此復廣其利於天下，余見其。</p>
-<p class="han">大佛頂如來萬行首楞嚴經序</p>
-<p class="han">趙宋泉南沙門釋祖派述</p>
-<p class="han">至心歸命禮南謨無見頂相首楞嚴王。圓如來之密因，具菩薩之萬行，真修行路，妙證悟門，大乘義以了明，一切事而究竟。爰自祇園休夏聖王延齋，紫金光聚耀十方，迦陵仙音流法界，恒沙薩埵咸來咨決心疑，闔國王臣畢集願聞法要。教由緣起，阿難被溺於婬坊，道假人弘，師利承宣於祕呪。由是七處徵心，全是妄性淨元明；八還顯見，本來真覺圓常住。標迷悟之根本，令諸闡提而墮彌戾車；示同別之狂勞，俾一顛迦而摧惡叉聚。富樓那執相難性，四緣本紀於異同；波斯匿惑斷為常，一念元無於生滅。妙明覺體，非因非緣非自然；精真見元，不合不和不離即。以至六根虛妄無非菩提妙心，七大遍周盡是如來藏性。三緣永斷，不迷鏡裏之頭；二義斯明，頓悟衣中之寶；金鐘擊處，聲滅而聞自不消。華㲲綰時，六忘而一不可得。譬夫天王賜屋，二十五聖而各陳悟入之門；遠客遊方，十河沙眾而盡識歸還之路。勅文殊之揀選，誰當其根；指觀音之圓通，實從中入。而況三無漏學，真為修習之要機，四淨律儀，實號秉持之明誨。欲誦祕密之章句，須嚴清淨之壇場，無邊積業悉氷消，一切所求皆果遂。復乃開三門之漸次，是先佛之規模；立五品之名題，作將來之眼目。良由兩種之顛倒，遂成十二之類生，歷七趣之輪迴，織五重之渾濁。於是迴千光相攬七寶床，深憐恣客迷主人，痛念認賊為己子。洗心非正，五十重之魔境現前；覺際入交，四十四之聖心超越。而後慶喜欽承於妙誨，能仁宣發於真慈，窮五陰之妄源，勝十方之獻寶。貧人七錢而布施，尚獲輪王；行者一念以流通，定登佛果。真乘奧典，祕字靈文，《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》甚深法藏。</p>
-<p class="han">大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第一一名中印度那蘭陀大道場經，於灌頂部錄出別行</p>
-<p class="han">大唐神龍元年龍集乙巳五月己卯朔二十三日辛丑中天竺沙門般剌蜜帝於廣州制止道場譯出</p>
-<p class="han">菩薩戒弟子前正諫大夫同中書門下平章事清河房融筆授</p>
-<p class="han">烏長國沙門彌伽釋迦譯語</p>
-<p class="han">如是我聞：</p>
-<p class="han">一時，佛在室羅筏城祇桓精舍，與大比丘眾千二百五十人俱，皆是無漏大阿羅漢——佛子住持，善超諸有，能於國土成就威儀；從佛轉輪，妙堪遺囑，嚴淨毘尼，弘範三界；應身無量，度脫眾生，拔濟未來，越諸塵累。——其名曰大智舍利弗、摩訶目犍連、摩訶拘絺羅、富樓那彌多羅尼子、須菩提、優波尼沙陀等而為上首。復有無量辟支無學，并其初心同來佛所。屬諸比丘休夏自恣，十方菩薩諮決心疑，欽奉慈嚴，將求密義。即時如來敷座宴安，為諸會中宣示深奧。法筵清眾得未曾有，迦陵仙音遍十方界。恒沙菩薩來聚道場，文殊師利而為上首。</p>
-<p class="han">時波斯匿王為其父王諱日營齋，請佛宮掖。自迎如來，廣設珍羞無上妙味，兼復親延諸大菩薩。城中復有長者、居士，同時飯僧，佇佛來應。佛勅文殊，分領菩薩及阿羅漢，應諸齋主。唯有阿難先受別請，遠遊未還，不遑僧次。既無上座及阿闍黎，途中獨歸，其日無供，即時阿難執持應器，於所遊城次第循乞。心中初求最後檀越以為齋主，無問淨穢、剎利尊姓及旃陀羅。方行等慈，不擇微賤，發意圓成一切眾生無量功德，阿難已知如來世尊訶須菩提及大迦葉，為阿羅漢心不均平。欽仰如來，開闡無遮，度諸疑謗。經彼城隍，徐步郭門，嚴整威儀，肅恭齋法。</p>
-<p class="han">爾時，阿難因乞食次，經歷婬室，遭大幻術摩登伽女，以娑毘迦羅先梵天呪攝入婬席，婬躬撫摩，將毀戒體。如來知彼婬術所加，齋畢旋歸，王及大臣、長者、居士，俱來隨佛，願聞法要。于時世尊頂放百寶無畏光明，光中出生千葉寶蓮，有佛化身結跏趺坐，宣說神呪。勅文殊師利將呪往護，惡呪銷滅，提㢡阿難及摩登伽歸來佛所。阿難見佛，頂禮悲泣，恨無始來一向多聞未全道力，殷勤啟請十方如來得成菩提、妙奢摩他、三摩、禪那最初方便。於時復有恒沙菩薩，及諸十方大阿羅漢、辟支佛等，俱願樂聞。退坐默然，承受聖旨。</p>
-<p class="han">佛告阿難：「汝我同氣，情均天倫，當初發心，於我法中見何勝相？頓捨世間深重恩愛！」</p>
-<p class="han">阿難白佛：「我見如來三十二相勝妙殊絕，形體映徹猶如瑠璃。常自思惟：『此相非是欲愛所生。何以故？欲氣麁濁，腥臊交遘，膿血雜亂，不能發生勝淨妙明紫金光聚。』是以渴仰，從佛剃落。」</p>
-<p class="han">佛言：「善哉！阿難！汝等當知：一切眾生從無始來生死相續，皆由不知常住真心性淨明體，用諸妄想，此想不真故有輪轉。汝今欲研無上菩提真發明性，應當直心詶我所問。十方如來同一道故出離生死，皆以直心！心言直故，如是乃至終始地位，中間永無諸委曲相。</p>
-<p class="han">「阿難！我今問汝，當汝發心緣於如來三十二相，將何所見？誰為愛樂？」</p>
-<p class="han">阿難白佛言：「世尊！如是愛樂，用我心目。由目觀見如來勝相，心生愛樂，故我發心，願捨生死。」</p>
-<p class="han">佛告阿難：「如汝所說真所愛樂因于心目，若不識知心目所在，則不能得降伏塵勞。譬如國王為賊所侵，發兵討除，是兵要當知賊所在。使汝流轉，心目為咎；吾今問汝，唯心與目，今何所在？」</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương (bản lược giảng, không phải toàn văn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Hán văn T945 - quyển 1 (đoạn ứng với bài)</div><div class="kinh-body">
 <p class="han">阿難白佛言：「世尊！一切世間十種異生，同將識心居在身內；縱觀如來青蓮花眼，亦在佛面。我今觀此浮根四塵，秖在我面；如是識心，實居身內。」</p>
 <p class="han">佛告阿難：「汝今現坐如來講堂，觀祇陀林今何所在？」</p>
 <p class="han">「世尊！此大重閣清淨講堂在給孤園，今祇陀林實在堂外。」</p>
@@ -264,43 +245,7 @@ Phật đưa nắm tay lên hỏi ông A-Nan lấy gì để thấy, lấy gì l
 <p class="han">阿難言：「我與大眾同將眼見。」</p>
 <p class="han">佛告阿難：「汝今答我：如來屈指為光明拳，耀汝心目，汝目可見，以何為心當我拳耀？」</p>
 <p class="han">阿難言：「如來現今徵心所在，而我以心推窮尋逐，即能推者我將為心。」</p>
-<p class="han">佛言：「咄！阿難！此非汝心！」</p>
-<p class="han">阿難矍然，避座、合掌，起立白佛：「此非我心，當名何等？」</p>
-<p class="han">佛告阿難：「此是前塵虛妄相想，惑汝真性！由汝無始至于今生，認賊為子，失汝元常，故受輪轉。」</p>
-<p class="han">阿難白佛言：「世尊！我佛寵弟，心愛佛故，令我出家；我心何獨供養如來，乃至遍歷恒沙國土承事諸佛及善知識，發大勇猛行諸一切難行法事，皆用此心；縱令謗法永退善根，亦因此心。若此發明不是心者，我乃無心同諸土木，離此覺知更無所有，云何如來說此非心？我實驚怖，兼此大眾無不疑惑，唯垂大悲開示未悟！」</p>
-<p class="han">爾時，世尊開示阿難及諸大眾，欲令心入無生法忍。於師子座摩阿難頂而告之言：「如來常說諸法所生，唯心所現。一切因果、世界、微塵，因心成體。阿難！若諸世界一切所有，其中乃至草葉縷結，詰其根元咸有體性；縱令虛空亦有名貌；何況清淨妙淨明心、性一切心而自無體？若汝執悋分別覺觀所了知性必為心者，此心即應離諸一切色、香、味、觸諸塵事業別有全性。如汝今者承聽我法，此則因聲而有分別。縱滅一切見、聞、覺、知，內守幽閑，猶為法塵分別影事。我非勅汝執為非心，但汝於心微細揣摩，若離前塵有分別性，即真汝心；若分別性離塵無體，斯則前塵分別影事。塵非常住，若變滅時此心則同龜毛、兔角，則汝法身同於斷滅，其誰修證無生法忍？」即時阿難與諸大眾，默然自失。</p>
-<p class="han">佛告阿難：「世間一切諸修學人，現前雖成九次第定，不得漏盡成阿羅漢，皆由執此生死妄想，誤為真實。是故汝今雖得多聞，不成聖果。」</p>
-<p class="han">阿難聞已，重復悲淚，五體投地，長跪合掌而白佛言：「自我從佛發心出家，恃佛威神，常自思惟：『無勞我修，將謂如來惠我三昧，不知身心本不相代，失我本心；雖身出家，心不入道，譬如窮子捨父逃逝。今日乃知雖有多聞，若不修行與不聞等，如人說食終不能飽。』世尊！我等今者二障所纏，良由不知寂常心性，唯願如來哀愍窮露，發妙明心，開我道眼！」</p>
-<p class="han">即時如來從胸卍字涌出寶光，其光晃昱有百千色。十方微塵普佛世界一時周遍，遍灌十方所有寶剎諸如來頂，旋至阿難及諸大眾。告阿難言：「吾今為汝建大法幢，亦令十方一切眾生獲妙微密性淨明心，得清淨眼。</p>
-<p class="han">「阿難！汝先答我見光明拳，此拳光明因何所有？云何成拳？汝將誰見？」</p>
-<p class="han">阿難言：「由佛全體閻浮檀金，赩如寶山，清淨所生，故有光明；我實眼觀；五輪指端屈握示人，故有拳相。」</p>
-<p class="han">佛告阿難：「如來今日實言告汝：諸有智者要以譬喻而得開悟。阿難！譬如我拳，若無我手不成我拳，若無汝眼不成汝見；以汝眼根例我拳理，其義均不？」</p>
-<p class="han">阿難言：「唯然！世尊！既無我眼，不成我見；以我眼根例如來拳，事義相類。」</p>
-<p class="han">佛告阿難：「汝言相類，是義不然。何以故？如無手人，拳畢竟滅；彼無眼者，非見全無。所以者何？汝試於途詢問盲人：『汝何所見？』彼諸盲人必來答汝：『我今眼前唯見黑暗，更無他矚。』以是義觀，前塵自暗，見何虧損？」</p>
-<p class="han">阿難言：「諸盲眼前唯覩黑暗，云何成見？」</p>
-<p class="han">佛告阿難：「諸盲無眼唯觀黑暗，與有眼人處於暗室，二黑有別、為無有別？」</p>
-<p class="han">「如是，世尊！此暗中人與彼群盲，二黑校量，曾無有異。」</p>
-<p class="han">「阿難！若無眼人全見前黑，忽得眼光，還於前塵見種種色名眼見者；彼暗中人全見前黑，忽獲燈光，亦於前塵見種種色應名燈見。若燈見者，燈能有見，自不名燈。又則燈觀，何關汝事？是故當知，燈能顯色，如是見者是眼非燈；眼能顯色，如是見性是心非眼。」</p>
-<p class="han">阿難雖復得聞是言，與諸大眾口已默然，心未開悟。猶冀如來慈音宣示，合掌清心佇佛悲誨。</p>
-<p class="han">爾時，世尊舒兜羅綿網相光手，開五輪指，誨勅阿難及諸大眾：「我初成道，於鹿園中，為阿若多五比丘等及汝四眾言：『一切眾生不成菩提及阿羅漢，皆由客塵煩惱所誤。』汝等當時因何開悟，今成聖果？」</p>
-<p class="han">時憍陳那起立白佛：「我今長老，於大眾中獨得解名，因悟客塵二字成果。世尊！譬如行客投寄旅亭，或宿或食，食宿事畢，俶裝前途，不遑安住；若實主人，自無攸往。如是思惟：『不住名客，住名主人，以不住者名為客義。』又如新霽，清暘昇天，光入隙中，發明空中諸有塵相；塵質搖動，虛空寂然。如是思惟：『澄寂名空，搖動名塵，以搖動者名為塵義。』」</p>
-<p class="han">佛言：「如是。」</p>
-<p class="han">即時如來於大眾中，屈五輪指，屈已復開、開已又屈，謂阿難言：「汝今何見？」</p>
-<p class="han">阿難言：「我見如來百寶輪掌，眾中開合。」</p>
-<p class="han">佛告阿難：「汝見我手眾中開合，為是我手有開有合？為復汝見有開有合？」</p>
-<p class="han">阿難言：「世尊寶手眾中開合，我見如來手自開合，非我見性自開自合。」</p>
-<p class="han">佛言：「誰動誰靜？」</p>
-<p class="han">阿難言：「佛手不住，而我見性尚無有靜，誰為無住！」</p>
-<p class="han">佛言：「如是。」</p>
-<p class="han">如來於是從輪掌中，飛一寶光在阿難右，即時阿難迴首右𥌊；又放一光在阿難左，阿難又則迴首左𥌊。佛告阿難：「汝頭今日何因搖動？」</p>
-<p class="han">阿難言：「我見如來出妙寶光來我左右，故左右觀，頭自搖動。」</p>
-<p class="han">「阿難！汝𥌊佛光左右動頭，為汝頭動？為復見動？」</p>
-<p class="han">「世尊！我頭自動，而我見性尚無有止，誰為搖動！」</p>
-<p class="han">佛言：「如是。」</p>
-<p class="han">於是如來普告大眾：「若復眾生，以搖動者名之為塵，以不住者名之為客；汝觀阿難頭自動搖，見無所動。又汝觀我手自開合，見無舒卷。云何汝今以動為身？以動為境？從始洎終念念生滅遺失真性，顛倒行事，性心失真，認物為己；輪迴是中，自取流轉！」</p>
-<p class="han">大佛頂萬行首楞嚴經卷第一</p>
-<p class="han">【經文資訊】大正新脩大藏經第19冊No.945大佛頂如來密因修證了義諸菩薩萬行首楞嚴經【版本記錄】發行日期：2026-12，最後更新：2026-10-29【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，北美某大德提供，中華佛教百科文獻基金會提供新式標點，CBETA提供新式標點重校【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
-<span class="kinh-cite">Hán: CBETA, T19, no. 945, quyển 1, từ p. 0105b29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0945_001" target="_blank" rel="noopener">CBETA T0945 quyển 1</a>)</span></div></div>
+<span class="kinh-cite">Hán: CBETA, T19, no. 945, quyển 1 (<a href="https://cbetaonline.dila.edu.tw/zh/T0945_001" target="_blank" rel="noopener">CBETA T0945 quyển 1</a>)</span></div></div>
 </details>
 <!-- TOANVAN:END -->
 
@@ -308,7 +253,7 @@ Phật đưa nắm tay lên hỏi ông A-Nan lấy gì để thấy, lấy gì l
 
 *(tham khảo)*
 
-- **Hán văn gốc:** T945 quyển 1, toàn văn ở khối cuối bài để đối chiếu với bản Việt.
+- **Hán văn gốc:** T945 quyển 1, đoạn tương ứng ở khối cuối bài để đối chiếu với bản Việt.
 - **Bản Việt khác của Hòa thượng:** *Thủ Lăng Nghiêm Kinh Tuyển Trạch Tân Tu* (bản giảng rút gọn của cùng tác giả).
 
 ## Tra cứu trong bài

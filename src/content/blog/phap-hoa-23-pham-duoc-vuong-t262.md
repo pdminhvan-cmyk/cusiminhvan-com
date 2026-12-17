@@ -381,6 +381,12 @@ Khi nói phẩm này, tám muôn bốn nghìn Bồ Tát được Giải nhất t
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Dược Vương Bồ tát Bổn Sự là sự tích xa xưa của Bồ tát Dược Vương. Mật ý của phẩm kinh nầy. Phật dạy cho chúng sanh về "một phương thuốc chúa".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

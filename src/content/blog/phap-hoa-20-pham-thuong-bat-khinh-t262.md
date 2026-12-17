@@ -194,6 +194,12 @@ Kệ tụng nhắc lại toàn bộ câu chuyện: Thường Bất Khinh nhẫn 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Thường Bất Khinh là danh hiệu do các Tỳ kheo và những người Tăng thượng mạn đặt, để tặng cho người với ác ý mỉa mai khinh thị. Nhưng với hệ giáo lý thuần viên độc diệu của Pháp Hoa, Thường Bất Khinh Bồ tát là một âm thanh réo gọi, thức tỉnh những ai còn mê mệt, mơ hồ về Tri Kiến Phật, và khả năng thành Phật của mình.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

@@ -113,6 +113,12 @@ Lời nguyện mẫu kinh đưa ra rất giản dị: "Nguyện con nay trụ n�
 - **Hai chướng:** thấy sai và phiền não; chánh kiến đi trước (Bát chánh đạo).
 - **Thầy bạn chân chánh:** là toàn bộ đời sống phạm hạnh (SN 45.2).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Luân hồi là một chân lý phổ biến. Giáo lý luân hồi không phải dành riêng cho những người có đức tin Phật. Hiện tượng vạn hữu đều ở trong quy luật tuần hoàn luân hồi.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

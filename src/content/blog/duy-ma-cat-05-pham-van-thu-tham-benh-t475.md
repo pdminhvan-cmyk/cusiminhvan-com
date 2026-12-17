@@ -231,6 +231,12 @@ Bồ-tát không trụ nơi điều phục tâm như Thanh văn, cũng không tr
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Tịnh thất trống, tiêu biểu "Nhất chân pháp giới, vạn pháp giai không" mhằm xiển dương chân lý: "Sắc chẳng khác không, không chẳng khác sắc. Sắc là không, không là sắc". Một giường, một thân.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

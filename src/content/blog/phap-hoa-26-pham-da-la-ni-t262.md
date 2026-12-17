@@ -230,6 +230,12 @@ Phật khen: chỉ ủng hộ người thọ trì tên kinh Pháp Hoa đã đư�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Người ta thường nói đạo Phật có 84.000 pháp môn, hay nhiều hơn nữa. Hành giả có thể chọn pháp tu nào hợp ý thích của mình.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

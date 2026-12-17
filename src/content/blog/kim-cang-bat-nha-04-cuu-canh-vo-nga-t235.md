@@ -161,6 +161,12 @@ Lời mời thực tập: thử quan sát một ý nghĩ từ lúc khởi đến
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Hàng phục tâm, không chấp ta hàng phục. Đã trụ tâm, không trách ta có cách trụ tâm tốt. Diệt độ chúng sanh, không chấp ta giúp họ. Chúng sanh diệt độ, không chấp ta đã thi ân.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kim Cang Bát Nhã Ba La Mật Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

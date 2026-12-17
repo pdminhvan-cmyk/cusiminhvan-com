@@ -21,7 +21,9 @@ index: false
 
 Kinh Thủ Lăng Nghiêm (T945, ngài Bát Lạt Mật Đế dịch đời Đường, 10 quyển) là bộ kinh Đại thừa bàn về chơn tâm thường trú, tánh tịnh minh thể và đại định Thủ Lăng Nghiêm. Loạt bài này đi theo thứ tự bản Việt của **Hòa thượng Thích Từ Thông** trong sách *Thủ Lăng Nghiêm Trực Chỉ Đề Cương*. Ở sách này Hòa thượng dịch và diễn thuật kinh văn theo từng đoạn, sau mỗi đoạn có phần Trực chỉ là lời giảng của Ngài.
 
-Bài này là phần 16/26, ứng với quyển 6 của bản Hán. Mỗi khối trích dưới đây là nguyên văn trọn đoạn bản Việt; phần dẫn giải hoặc trích ngắn lời giảng Trực chỉ của Ngài (ghi rõ), hoặc là vài câu tóm ý đoạn kinh.
+Bài này là phần 16/26, ứng với quyển 6 của bản Hán. Mỗi khối trích dưới đây là nguyên văn đoạn bản Việt trong sách; phần dẫn giải hoặc trích ngắn lời giảng Trực chỉ của Ngài (ghi rõ), hoặc là vài câu tóm ý đoạn kinh.
+
+> Bản Việt trích theo *Thủ Lăng Nghiêm Trực Chỉ Đề Cương* của Hòa thượng Thích Từ Thông (bản lược giảng), không phải toàn văn bản dịch; khối Hán văn ở cuối bài giữ đủ đoạn kinh tương ứng.
 
 ## Phật bảo văn thù so sánh chọn căn ưu việt nhất
 
@@ -33,7 +35,7 @@ Bài này là phần 16/26, ứng với quyển 6 của bản Hán. Mỗi khối
 <p class="viet">Chấp tướng "sở" mất tánh bản minh Do phân biệt vọng thấy hư không Tựa hư không hình thành thế giới Chủng tử vô tri thành cõi nước Sắc tâm minh liễu tức nhơn sinh Hư không sanh trong "Đại Giác"</p>
 <p class="viet">Như bong bóng nổi giữa đại dương Cõi nước hữu lậu như vi trần Sanh khởi trong bầu hư không ấy Hư không chưa ví tày nước bể !</p>
 <p class="viet">Thì sá chi ba cõi vốn bọt bèo Về nguồn không hai đích Phương tiện có nhiều đường Quả chứng chẳng ngại nhau Thuận nghịch là phương tiện Sơ tâm vào tam muội Mau chậm chẳng đồng nhau.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 129; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 129; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 **Dẫn giải (theo lời giảng Trực chỉ của HT. Thích Từ Thông):**
 
@@ -71,7 +73,7 @@ Bài này là phần 16/26, ứng với quyển 6 của bản Hán. Mỗi khối
 <p class="viet">Phật ra đời ở cõi Ta Bà Trong cõi này giáo môn thích ứng Hiệu quả tốt ở: nói và nghe Muốn thành tựu được tam ma đề Phải vận dụng tánh nghe mà nhập Lìa khổ được giải thoát Hay thay Quán Thế Âm Kiếp số như cát sông Hằng Vào cõi nước vi trần Phật độ Sức tự tại không thể nghĩ lường Vô úy bình đẳng thí chúng sanh Quán Thế Âm là Diệu Âm Quán Thế Âm tức Phạm Âm Quán Thế Âm, hải triều âm đó Cứu thế vững an khang Xuất thế hằng thường trú Tôi kính bạch Như Lai Như lời Quán Âm nói Ví như ngồi chỗ tĩnh Mười phương cùng đánh trống Mười hướng thảy đồng nghe Đấy là viên chơn thật Cách vách nghe âm tưởng Xa gần có thể nghe Năm căn không sánh được Thông chân thật, nhĩ căn Tiếng chuông, tánh nghe không diệt Tiếng có, chẳng phải mới sanh Có không, không quan hệ Thường chơn thật của nhĩ căn Dù có đang say ngủ Chẳng vì ngủ không nghe Tánh nghe ngoài suy nghĩ Thân ý chẳng so bằng Hiện tại cõi Ta Bà Thanh luận được biểu dương Mê muội đối với tánh nghe Bị thanh trần cuốn theo dòng lưu chuyển Dùng tánh nghe trú trì Phật Pháp Hãy tự mình nghe lấy tánh nghe Xoay cái nghe thoát khỏi thanh trần Tánh nghe ấy là tánh nghe thường trú Một căn đã xoay về bản tánh Thì năm căn sẽ được giải thoát theo Sắc thanh… trần như bệnh lòa huyễn hóa Ba cõi dường hoa đốm trong không Xoay tánh nghe là trừ hết bệnh lòa Trần tưởng diệt, giác tâm hiển hiện Tột thanh tịnh trí quang thông suốt Tịch như mặt trời chiếu tợ thái dương Quay nhìn xem hiện tượng thế gian Như vật sắc chiêm bao chẳng khác Ma Đăng Già há không là mộng huyễn Thì còn ai quyến rũ ! Hởi A Nan ?</p>
 <p class="viet">Như các huyễn sư khéo tạo hình người Giỏi trang điểm làm ra trai hay gái Dù các căn có cử động rung rinh Do cái máy giật dây điều khiển Động cơ nghỉ, tứ chi "người" tê liệt Trò múa men đến lúc trở thành không Tư duy kỹ, sáu căn người cũng thế Phát xuất từ một thể tánh tịnh minh Chia ra thành sáu thứ "hợp" "hòa"</p>
 <p class="viet">Một đã tịch thì sáu căn đều thanh tịnh Trần cấu còn thì gọi là học vị Giác tột cùng thì gọi đó Như Lai Hởi A Nan ! Và đại chúng hiện tiền Hãy chỉ tức nghe thanh trần điên đảo Xoay tánh nghe, nghe tự tánh của mình Nghe tự tánh là thành Vô Thượng Giác Xin đảnh lễ như lai tàng tánh Gia bị cho mạt thế chúng sanh Đủ khả năng làm chủ lấy nhĩ căn Giàu nghị lực sống với viên thông thường ba chơn thật tánh</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 130–134; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 130–134; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu trần, năm căn, sáu thức và bảy đại, để thấy tất cả đều chưa phải phương tiện viên thông cho chúng sanh cõi này. Cuối cùng Ngài chọn nhĩ căn của Bồ-tát Quán Thế Âm là thù thắng nhất.
 
@@ -80,7 +82,7 @@ Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu t
 <div class="kinh"><div class="kinh-head">Đoạn 3 - T945, bản Việt HT. Thích Từ Thông</div><div class="kinh-body">
 <p class="viet">Ông A Nan và đại chúng được sự hướng dẫn rõ ràng của Bồ Tát Văn Thù, mọi người cảm thấy khinh an sảng khoái, tâm trí sáng bừng, nhận thức rõ: Rằng Bồ Đề Niết Bàn Phật là gia bảo chung của tất cả chúng sanh, mọi người đều có quyền thừa hưởng. Từ lâu mình tự bỏ cha bỏ nhà đi hoang, biến mình thành những kẻ lạc loài cùng khổ, xa quê hương rời nguyên quán, đánh mất gia tài cự phú vô tận của cha ông. Nay đại chúng nhận rõ: Rằng dù họ chưa về nhưng đã biết đường về và tin ở khả năng trở về của họ. Họ xác định rõ cái quyền thừa hưởng của họ đối với sự nghiệp vĩ đại của cha ông mình.</p>
 <p class="viet">Hàng hữu học vô học nhị thừa, hàng sơ phát tâm Bồ Tát đông như số cát mười sông Hằng, xa lìa trần cấu được pháp luân thanh tịnh. Vô lượng chúng sanh phát tâm cầu Vô Thượng Chánh Đẳng Chánh Giác.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 134; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 134; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 **Dẫn giải (theo lời giảng Trực chỉ của HT. Thích Từ Thông):**
 
@@ -94,7 +96,7 @@ Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu t
 <p class="viet">Phật bảo: A Nan ! Lời thưa hỏi của ông có lợi lạc cho chúng sanh hậu thế.</p>
 <p class="viet">A Nan ! Trong giáo pháp của Như Lai các ông hãy siêng năng thu nhiếp tâm mình.</p>
 <p class="viet">Người thu nhiếp làm chủ được tâm gọi là người có giới. Nhân nơi giới mà có được định tâm. Nhân nơi định tâm mà phát sanh trí tuệ. Đó là ba môn học làm cho những người phát tâm tu hành không lọt rớt trong lục thú tam đồ.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 135–136; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 135–136; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 **Dẫn giải (theo lời giảng Trực chỉ của HT. Thích Từ Thông):**
 
@@ -115,7 +117,7 @@ Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu t
 <p class="viet">Những người đáng thương ấy chỉ vì lợi dưỡng, vì sự lễ bái cúng dường của tín thí đàn việt, họ tự hủy diệt hạt giống Phật, thành nhất xiển đề trong Phật Pháp, sẽ bị chìm đắm mãi trong biển khổ luân hồi không lượng được ngày ra.</p>
 <p class="viet">Như Lai dạy các hàng Thanh Văn Duyên Giác, Bồ Tát trong mạt thế tương lai có thể hiện thân qua các dạng người: Hoặc sa môn, bạch y cư sĩ, vua, đồng nam, đồng nữ, quả phụ, dâm nữ, thậm chí dạng người trộm cướp để đồng sự với chúng sanh, để khen ngợi Phật thừa, hướng dẫn những người lầm lạc trở về chánh đạo, thành tựu tam ma đề. Nhưng tuyệt đối không được tự xưng là: A La Hớn, Bồ Tát, Phật Như Lai…</p>
 <p class="viet">A Nan ! Ông đã phát tâm vì chúng sanh hậu thế, nên dạy cho những người ham tu tập tam ma đề bỏ dứt tâm đại vọng ngữ. Đó là lời dạy chân chính, là điều cơ bản thứ tư của các Như Lai Thế Tôn. Nếu nói ngược lại lời dạy của Như Lai là lời của ma ba tuần, không nên tin mà lầm lạc.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 136–138; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương, tr. 136–138; trích nguyên văn theo sách (bản lược giảng)</span></div></div>
 
 **Dẫn giải (theo lời giảng Trực chỉ của HT. Thích Từ Thông):**
 
@@ -182,15 +184,8 @@ Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu t
 <p class="viet">Những người đáng thương ấy chỉ vì lợi dưỡng, vì sự lễ bái cúng dường của tín thí đàn việt, họ tự hủy diệt hạt giống Phật, thành nhất xiển đề trong Phật Pháp, sẽ bị chìm đắm mãi trong biển khổ luân hồi không lượng được ngày ra.</p>
 <p class="viet">Như Lai dạy các hàng Thanh Văn Duyên Giác, Bồ Tát trong mạt thế tương lai có thể hiện thân qua các dạng người: Hoặc sa môn, bạch y cư sĩ, vua, đồng nam, đồng nữ, quả phụ, dâm nữ, thậm chí dạng người trộm cướp để đồng sự với chúng sanh, để khen ngợi Phật thừa, hướng dẫn những người lầm lạc trở về chánh đạo, thành tựu tam ma đề. Nhưng tuyệt đối không được tự xưng là: A La Hớn, Bồ Tát, Phật Như Lai…</p>
 <p class="viet">A Nan ! Ông đã phát tâm vì chúng sanh hậu thế, nên dạy cho những người ham tu tập tam ma đề bỏ dứt tâm đại vọng ngữ. Đó là lời dạy chân chính, là điều cơ bản thứ tư của các Như Lai Thế Tôn. Nếu nói ngược lại lời dạy của Như Lai là lời của ma ba tuần, không nên tin mà lầm lạc.</p>
-<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương</span></div></div>
-<div class="kinh"><div class="kinh-head">Hán văn T945 - quyển 6 (toàn quyển)</div><div class="kinh-body">
-<p class="han">大佛頂如來密因修證了義諸菩薩萬行首楞嚴經卷第六[＊]一名中印度那蘭陀大道場經，於灌頂部錄出別行</p>
-<p class="han">[＊]唐天竺沙門般剌蜜[＊]帝[＊]譯</p>
-<p class="han">爾時，觀世音菩薩即從座起，頂禮佛足而白佛言：「世尊！憶念我昔無數恒河沙劫，於時有佛出現於世，名觀世音。我於彼佛發菩提心，彼佛教我從聞思修入三摩地。初於聞中入流亡所；所入既寂，動靜二相了然不生。如是漸增，聞所聞盡；盡聞不住，覺所覺空；空覺極圓，空所空滅。生滅既滅，寂滅現前，忽然超越世出世間，十方圓明，獲二殊勝：一者、上合十方諸佛本妙覺心，與佛如來同一慈力。二者、下合十方一切六道眾生，與諸眾生同一悲仰。</p>
-<p class="han">「世尊！由我供養觀音如來，蒙彼如來授我如幻聞薰聞修金剛三昧。與佛如來同慈力故，令我身成三十二應入諸國土。世尊！若諸菩薩入三摩地，進修無漏勝解現圓，我現佛身而為說法，令其解脫；若諸有學寂靜妙明，勝妙現圓，我於彼前，現獨覺身而為說法，令其解脫；若諸有學斷十二緣，緣斷勝性，勝妙現圓，我於彼前，現緣覺身而為說法，令其解脫；若諸有學得四諦空，修道入滅，勝性現圓，我於彼前，現聲聞身而為說法，令其解脫；若諸眾生欲心明悟，不犯欲塵，欲身清淨，我於彼前，現梵王身而為說法，令其解脫；若諸眾生欲為天主，統領諸天，我於彼前，現帝釋身而為說法，令其成就；若諸眾生欲身自在，遊行十方，我於彼前，現自在天身而為說法，令其成就；若諸眾生欲身自在，飛行虛空，我於彼前，現大自在天身而為說法，令其成就；若諸眾生愛統鬼神，救護國土，我於彼前，現天大將軍身而為說法，令其成就；若諸眾生愛統世界，保護眾生，我於彼前，現四天王身而為說法，令其成就；若諸眾生愛生天宮，驅使鬼神，我於彼前，現四天王國太子身而為說法，令其成就；若諸眾生樂為人主，我於彼前，現人王身而為說法，令其成就；若諸眾生愛主族姓，世間推讓，我於彼前，現長者身而為說法，令其成就；若諸眾生愛談名言，清淨自居，我於彼前，現居士身而為說法，令其成就；若諸眾生愛治國土，剖斷邦邑，我於彼前，現宰官身而為說法，令其成就；若諸眾生愛諸數術，攝衛自居，我於彼前，現婆羅門身而為說法，令其成就；若有男子好學出家，持諸戒律，我於彼前，現比丘身而為說法，令其成就；若有女子好學出家，持諸禁戒，我於彼前，現比丘尼身而為說法，令其成就；若有男子樂持五戒，我於彼前，現優婆塞身而為說法，令其成就；若復女子五戒自居，我於彼前，現優婆夷身而為說法，令其成就；若有女人內政立身，以修家國，我於彼前，現女主身及國夫人、命婦、大家而為說法，令其成就；若有眾生不壞男根，我於彼前，現童男身而為說法，令其成就；若有處女愛樂處身，不求侵暴，我於彼前，現童女身而為說法，令其成就，若有諸天樂出天倫，我現天身而為說法，令其成就；若有諸龍樂出龍倫，我現龍身而為說法，令其成就；若有藥叉樂度本倫，我於彼前，現藥叉身而為說法，令其成就；若乾闥婆樂脫其倫，我於彼前，現乾闥婆身而為說法，令其成就；若阿修羅樂脫其倫，我於彼前，現阿修羅身而為說法，令其成就；若緊陀羅樂脫其倫，我於彼前，現緊陀羅身而為說法，令其成就；若摩呼羅伽樂脫其倫，我於彼前，現摩呼羅伽身而為說法，令其成就；若諸眾生樂人修人，我現人身而為說法，令其成就；若諸非人——有形無形、有想無想樂度其倫，我於彼前，皆現其身而為說法，令其成就。是名妙淨三十二應入國土身，皆以三昧聞薰聞修無作妙力自在成就。</p>
-<p class="han">「世尊！我復以此聞薰聞修金剛三昧無作妙力，與諸十方三世六道一切眾生同悲仰故，令諸眾生於我身心獲十四種無畏功德：一者、由我不自觀音以觀觀者，令彼十方苦惱眾生觀其音聲即得解脫。二者、知見旋復，令諸眾生設入大火火不能燒。三者、觀聽旋復，令諸眾生大水所漂水不能溺。四者、斷滅妄想心無殺害，令諸眾生入諸鬼國鬼不能害。五者、薰聞成聞，六根銷復同於聲聽，能令眾生臨當被害刀段段壞，使其兵戈猶如割水，亦如吹光，性無搖動。六者、聞薰精明明遍法界，則諸幽暗性不能全，能令眾生藥叉、羅剎、鳩槃茶鬼及毘舍遮、富單那等，雖近其傍目不能視。七者、音性圓銷，觀聽返入離諸塵妄，能令眾生禁繫枷鎖所不能著。八者、滅音圓聞遍生慈力，能令眾生經過嶮路賊不能劫。九者、薰聞離塵色所不劫，能令一切多婬眾生遠離貪欲。十者、純音無塵，根境圓融無對所對，能令一切忿恨眾生離諸嗔恚。十一者、銷塵旋明，法界身心猶如瑠璃朗徹無礙，能令一切昏鈍性障諸阿顛迦，永離癡暗。十二者、融形復聞，不動道場涉入世間不壞世界，能遍十方供養微塵諸佛如來，各各佛邊為法王子；能令法界無子眾生欲求男者，誕生福德智慧之男。十三者、六根圓通明照無二，含十方界，立大圓鏡空如來藏，承順十方微塵如來祕密法門受領無失；能令法界無子眾生欲求女者，誕生端正福德柔順眾人愛敬有相之女。十四者、此三千大千世界百億日月，現住世間諸法王子有六十二恒河沙數，修法垂範教化眾生，隨順眾生方便智慧各各不同。由我所得圓通本根發妙耳門，然後身心微妙含容遍周法界，能令眾生持我名號，與彼共持六十二恒河沙諸法王子，二人福德正等無異。世尊！我一名號與彼眾多名號無異，由我修習得真圓通。是名十四施無畏力，福備眾生。</p>
-<p class="han">「世尊！我又獲是圓通，修證無上道故，又能善獲四不思議無作妙德：一者、由我初獲妙妙聞心，心精遺聞，見、聞、覺、知不能分隔，成一圓融清淨寶覺。故我能現眾多妙容，能說無邊祕密神呪。其中或現一首、三首、五首、七首、九首、十一首，如是乃至一百八首，千首、萬首、八萬四千爍迦囉首。二臂、四臂、六臂、八臂、十臂、十二臂、十四、十六、十八、二十、至二十四，如是乃至一百八臂，千臂、萬臂、八萬四千母陀羅臂。二目、三目、四目、九目、如是乃至一百八目，千目、萬目、八萬四千清淨寶目。或慈、或威、或定、或慧；救護眾生得大自在。二者、由我聞思脫出六塵，如聲度垣不能為礙。故我妙能現一一形、誦一一呪，其形、其呪能以無畏施諸眾生。是故十方微塵國土，皆名我為施無畏者。三者、由我修習本妙圓通清淨本根，所遊世界皆令眾生捨身珍寶求我哀愍。四者、我得佛心證於究竟，能以珍寶種種供養十方如來，傍及法界六道眾生：求妻得妻，求子得子，求三昧得三昧，求長壽得長壽，如是乃至求大涅槃得大涅槃。</p>
-<p class="han">「佛問圓通，我從耳門圓照三昧緣心自在，因入流相得三摩提，成就菩提，斯為第一。世尊！彼佛如來歎我善得圓通法門，於大會中授記我為觀世音號。由我觀聽十方圓明，故觀音名遍十方界。」</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Từ Thông dịch, Thủ Lăng Nghiêm Trực Chỉ Đề Cương (bản lược giảng, không phải toàn văn)</span></div></div>
+<div class="kinh"><div class="kinh-head">Hán văn T945 - quyển 6 (đoạn ứng với bài)</div><div class="kinh-body">
 <p class="han">爾時，世尊於師子座，從其五體同放寶光，遠灌十方微塵如來及法王子諸菩薩頂。彼諸如來亦於五體同放寶光，從微塵方來灌佛頂，并灌會中諸大菩薩及阿羅漢。林木池沼皆演法音，交光相羅，如寶絲網。是諸大眾得未曾有，一切普獲金剛三昧。即時天雨百寶蓮華，青黃赤白間錯紛糅，十方虛空成七寶色。此娑婆界，大地山河俱時不現，唯見十方微塵國土合成一界，梵唄詠歌自然敷奏。於是如來告文殊師利法王子：「汝今觀此二十五無學諸大菩薩及阿羅漢，各說最初成道方便，皆言修習真實圓通；彼等修行，實無優劣、前後差別。我今欲令阿難開悟，二十五行誰當其根？兼我滅後，此界眾生入菩薩乘求無上道，何方便門得易成就？」</p>
 <p class="han">文殊師利法王子奉佛慈旨，即從座起，頂禮佛足，承佛威神，說偈對佛：</p>
 <p class="han">於是阿難及諸大眾，身心了然，得大開示，觀佛菩提及大涅槃；猶如有人，因事遠遊未得歸還，明了其家所歸道路。普會大眾，天龍八部、有學二乘、及諸一切新發心菩薩，其數凡有十恒河沙，皆得本心，遠塵離垢，獲法眼淨。性比丘尼聞說偈已，成阿羅漢。無量眾生，皆發無等等阿耨多羅三藐三菩提心。</p>
@@ -208,7 +203,7 @@ Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu t
 <p class="han">「是故阿難！若不斷其大妄語者，如刻人糞為栴檀形，欲求香氣無有是處。我教比丘直心道場，於四威儀一切行中尚無虛假，云何自稱得上人法？譬如窮人妄號帝王，自取誅滅。況復法王，如何妄竊？因地不直，果招紆曲。求佛菩提，如噬臍人欲誰成就？若諸比丘心如直絃，一切真實，入三摩提永無魔事。我印是人，成就菩薩無上知覺。如我是說，名為佛說；不如此說，即波旬說。</p>
 <p class="han">大佛[＊]頂萬行首楞嚴經卷第六</p>
 <p class="han">【經文資訊】大正新脩大藏經第19冊No.945大佛頂如來密因修證了義諸菩薩萬行首楞嚴經【版本記錄】發行日期：2026-12，最後更新：2026-10-29【編輯說明】本資料庫由財團法人佛教電子佛典基金會（CBETA）依「大正新脩大藏經」所編輯【原始資料】蕭鎮國大德提供，北美某大德提供，中華佛教百科文獻基金會提供新式標點，CBETA提供新式標點重校【其他事項】詳細說明請參閱【財團法人佛教電子佛典基金會資料庫版權宣告】</p>
-<span class="kinh-cite">Hán: CBETA, T19, no. 945, quyển 6, từ p. 0128b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0945_006" target="_blank" rel="noopener">CBETA T0945 quyển 6</a>)</span></div></div>
+<span class="kinh-cite">Hán: CBETA, T19, no. 945, quyển 6 (<a href="https://cbetaonline.dila.edu.tw/zh/T0945_006" target="_blank" rel="noopener">CBETA T0945 quyển 6</a>)</span></div></div>
 </details>
 <!-- TOANVAN:END -->
 
@@ -216,7 +211,7 @@ Bồ-tát Văn Thù nói kệ, lần lượt chỉ nhược điểm của sáu t
 
 *(tham khảo)*
 
-- **Hán văn gốc:** T945 quyển 6, toàn văn ở khối cuối bài để đối chiếu với bản Việt.
+- **Hán văn gốc:** T945 quyển 6, đoạn tương ứng ở khối cuối bài để đối chiếu với bản Việt.
 - **Bản Việt khác của Hòa thượng:** *Thủ Lăng Nghiêm Kinh Tuyển Trạch Tân Tu* (bản giảng rút gọn của cùng tác giả).
 
 ## Tra cứu trong bài

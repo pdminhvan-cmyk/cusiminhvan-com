@@ -136,6 +136,12 @@ Phương thuốc kinh đưa ra rất gần với [Tứ chánh cần](/tra-cuu/ba
 - **Phép thử thực tế:** khen không mừng, chê không giận (DN 1).
 - **Thuốc chữa:** chánh cần, hàng phục tham sân mạn, cầu thầy chân chánh, không học để tranh hơn (MN 22).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>"Tâm Viên Giác vốn thanh tịnh, duyên cớ gì lại có nhiễm ô" ? Bồ tát Tịnh Chư Nghiệp Chướng nêu câu hỏi giá trị vô cùng. Một câu hỏi đem lại lợi ích lớn lao cho chúng sanh hậu thế.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

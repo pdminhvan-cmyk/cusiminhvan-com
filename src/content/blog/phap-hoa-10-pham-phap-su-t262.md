@@ -248,6 +248,12 @@ Kệ tụng nhắc lại: muốn bỏ biếng lười nên nghe kinh này; kinh 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Pháp sư là người học hiểu chánh pháp, sống với chánh pháp, và truyền bá chánh pháp. Thọ trì, đọc tụng, biên chép, giảng thuyết đều được công đức vô lượng, đều được gọi Pháp sư. Pháp Hoa Pháp sư cần có những điều kiện căn bản thể hiện trong đời sống hằng ngày, thì việc lợi mình lợi người mới được viên mãn.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

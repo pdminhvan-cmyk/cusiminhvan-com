@@ -220,6 +220,12 @@ Kệ tụng nhắc lại: ý căn sáng sạch biết pháp thượng, trung, h�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Gọi là Pháp sư Pháp Hoa, gồm năm hạng người: Thọ trì, đọc tụng, biên chép, giảng diễn và tùy hỉ. Nói rằng công đức Pháp sư, kỳ thật nói về công đức sáu căn của pháp sư vậy. Tu học Pháp Hoa, sáu căn của pháp sư sẽ thanh tịnh.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

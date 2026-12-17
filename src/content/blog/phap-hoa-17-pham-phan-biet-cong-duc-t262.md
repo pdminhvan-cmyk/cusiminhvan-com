@@ -254,6 +254,12 @@ Kệ tụng nhắc lại: sau khi Phật diệt độ, người phụng trì kin
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Diệu Pháp Liên Hoa kinh được liệt vào hệ tư tưởng tối thượng thừa trong Phật giáo. Các nhà Phật học uyên thâm còn phê phán: Tư tưởng Pháp Hoa cị trí của nó không những ở vào Đại thừa Viên giáo mà còn siêu viên giáo nữa. Đấy là hệ tư tưởng vòi vọi "Độc diệu thuần viên".</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

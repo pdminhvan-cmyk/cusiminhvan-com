@@ -88,6 +88,12 @@ Bài kệ lặp lại hai hình ảnh chính: hoa đốm trong hư không và l�
 - **Phương tiện là củi đốt củi:** dùng giới, định, tuệ để lìa phiền não, rồi không bám vào chính phương tiện (MN 22).
 - **Thấy rõ là đã lìa:** thấy tâm đang khởi như nó đang là (MN 19, MN 10).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Phát tâm tu học Đại thừa phải tư duy tìm hiểu về VIÊN GIÁC TÁNH của vạn pháp và VIÊN GIÁC TÂM của chính mình, vì đó là mục tiêu chính của hành giả cần đạt đến. 1. Huyễn cảnh, huyễn thân, huyễn tâm sanh trong NHƯ LAI VIÊN GIÁC DIỆU TÂM, ví như hoa đốm sanh khởi trong hư không.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

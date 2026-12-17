@@ -578,6 +578,12 @@ Pháp mầu này là bí yếu của chư Phật. Chúng sinh đời ác năm tr
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Vận dụng "phương tiện" nhằm đạt đến chỗ "cứu cánh"...Cũng như khi người ta sử dụng "sách lược" nhằm đạt đến "mục đích lý tưởng"...</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

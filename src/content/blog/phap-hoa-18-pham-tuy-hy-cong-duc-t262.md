@@ -163,6 +163,12 @@ Thế Tôn nói kệ tuyên lại nghĩa trên: vị đại thí chủ dạy ch�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Khi thấy một người khác làm một điều gì mà mình đồng ý vui mừng tán thán hỗ trợ, gọi đó là tùy hỉ. Tùy hỉ cũng có thể là tùy hỉ thiện và cũng có thể là tùy hỉ ác.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

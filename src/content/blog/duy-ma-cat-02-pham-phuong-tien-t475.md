@@ -113,6 +113,12 @@ Thân như vậy đáng chán, nên phải ưa thích thân Phật, tức pháp 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Tạo cái cớ qui tựu đông người đến để thuyết pháp, Bồ Tát Duy Ma Cật không bệnh giả bệnh. Đó là phương tiện về việc làm. Pháp được nói ở phẩm kinh nầy chưa đá động gì đến pháp Đại thừa.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

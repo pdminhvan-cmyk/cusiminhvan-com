@@ -317,6 +317,12 @@ Ngài A-nan hổ thẹn thì nghe tiếng trong không trung: đúng như cư s�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Thiền là pháp môn tu phổ biến trong đạo Phật. Sau Phật Niết Bàn, giáo lý Phật bị phân hóa. Tùy căn cơ nhận thức, họ chia thành bộ phái.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

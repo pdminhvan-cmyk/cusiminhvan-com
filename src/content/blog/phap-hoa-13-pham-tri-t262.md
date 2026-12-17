@@ -172,6 +172,12 @@ Kệ của các Bồ tát: trong đời ác sẽ nhẫn chịu lời mắng rủ
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Là đệ tử Phật vấn đề Văn - Tư - Tu phải là một tiến trình liên tục không thể thiếu. Cái vạc ba chân, thiếu một không đứng vững. Văn - Tư - Tu thiếu một, sẽ không có quả giải thoát giác ngộ.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

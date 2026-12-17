@@ -193,6 +193,12 @@ Duy-ma-cật nói thêm: nhiều vị làm ma vương ở mười phương là B
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Bất khả tư nghì có nghĩa là vượt ngoài khái niệm suy tư phân biệt của sự hiểu biết thường tình. Sự kiện bất tư nghì đồng nghĩa với những gì xưa nay chưa từng có mà nay có. Duy Ma Cật là người bất tư nghì.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)

@@ -109,6 +109,12 @@ Hình ảnh ánh sáng trăm ngàn ngọn đèn cùng chiếu một gian nhà: s
 - **Cấu uế là khách:** như gương, như ngọc ma-ni; tu là làm sạch (AN 1.49-52).
 - **Thấy rõ thì Xả:** không yêu ghét, nhưng không bỏ giới; Xả là một chi của Thất giác chi.
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Ở chương một và chương hai, đức Phật dạy cho Bồ tát Văn Thù và Phổ Hiền phương pháp tu "Đốn". Đốn là thẳng tắp đạt mục đích nhanh, không lệ thuộc thời gian.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

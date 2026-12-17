@@ -308,6 +308,12 @@ Ngài Di Lặc nói kệ nhắc lại mối nghi: Phật thành đạo chưa xa 
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Để được sáng nghĩa hơn, ta có thể gọi tiểu đề của phẩm kinh này là Bồ tát tùng địa dũng xuất. Nội dung phẩm kinh nói về sự kiện lạ lùng: Bồ tát từ dưới đất hiện ra. Chữ địa ở đây nên hiểu là tâm địa, là cõi đất tâm của chính con người.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Thâm nghĩa, HT. Thích Từ Thông, Diệu Pháp Liên Hoa Kinh Thâm Nghĩa Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)

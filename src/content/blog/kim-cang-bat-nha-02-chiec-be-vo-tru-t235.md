@@ -236,6 +236,12 @@ Phần 6–10 của Kim Cang đi sâu một bước: không chỉ buông cái t�
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Đời quá khứ cũng như hiện tại và tương lai, trên đường tu học, hành đạo không được nghĩ rằng ta có ĐẮC ĐẠO, ta được CHỨNG QUẢ... Bởi vì có ý nghĩ như vậy tức là ta đã vướng mắc CHẤP NGÃ rồi.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kim Cang Bát Nhã Ba La Mật Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Bát-nhã (Prajñā)](/tra-cuu/bat-nha/)

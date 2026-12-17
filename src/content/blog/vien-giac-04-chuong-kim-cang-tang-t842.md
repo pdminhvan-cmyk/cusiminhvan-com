@@ -99,6 +99,12 @@ Hình ảnh hài hước mà sâu: lấy lửa đom đóm đốt núi Tu-di. Suy
 - **Vô minh không có khởi điểm, nhưng có duyên:** cắt duyên thì dứt (AN 10.61, Duyên khởi).
 - **Vàng không trở lại quặng:** tu là lọc từng lớp, đạt rồi không thoái (AN 3.101, kinh Người đãi vàng).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Ba câu hỏi của Bồ Tát Kim Cang Tạng mới nghe qua tưởng chừng như khó mà trả lời cho rốt ráo. Dường như bao nhiêu chân lý đã gom vào đó cả rồi. Thực lý mà nói, đó vẫn là chân lý.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

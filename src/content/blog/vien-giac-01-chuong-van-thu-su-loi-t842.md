@@ -102,6 +102,12 @@ Bài kệ gói lại toàn chương: tánh giác như hư không, "bình đẳng
 - **Tu là thấy rõ, không phải tiêu diệt:** "bản tánh nó vốn không"; tương ứng cái thấy như thật trong Tứ niệm xứ (MN 10).
 - **Không chấp cả cái biết:** có, không đều buông, như bỏ bè sau khi qua sông (MN 22).
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Qua nhận thức của Đại thừa thì Phật lúc nào cũng trụ trong thiền định chứ không phải lúc sắp nói kinh đức Phật mới trụ trong thiền định. Với mười tám pháp bất cọng của Phật chứng minh cho điều đó : 1. Thân không lỗi.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Kinh Như Lai Viên Giác Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Viên Giác](/tra-cuu/kinh-vien-giac/)

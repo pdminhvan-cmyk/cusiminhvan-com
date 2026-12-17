@@ -436,6 +436,12 @@ Nói chư Phật đã được, sẽ được là do văn tự thế tục mà n
 </details>
 <!-- TOANVAN:END -->
 
+## Lời giảng của Hòa thượng Thích Từ Thông
+
+<blockquote>Quán tức là chữ Quan. Nếu đọc là Quan thì có nghĩa là quan sát.Quan sát là nhìn sự vật bằng cách đưa mắt mà trông mà nhìn.</blockquote>
+
+<span class="kinh-cite">Trích lời giảng Trực chỉ, HT. Thích Từ Thông, Duy Ma Cật Sở Thuyết Kinh Trực Chỉ Đề Cương</span>
+
 ## Tra cứu trong bài
 
 - [Kinh Duy-ma-cật](/tra-cuu/kinh-duy-ma-cat/)
