@@ -61,6 +61,18 @@ Bài tựa cho thấy một quan niệm thiền thống nhất: thiền hơi th�
 - [Tiểu sử Khương Tăng Hội](/blog/khuong-tang-hoi-tieu-su-cao-tang-truyen/)
 - [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/)
 
+## Đọc trọn kinh theo loạt bài
+
+Toàn văn Phật Thuyết Đại An Ban Thủ Ý Kinh (T602) được đăng trọn trong 7 bài, mỗi đoạn có chữ Hán CBETA, bản Việt của Ban phiên dịch Linh Sơn Pháp Bảo Đại Tạng Kinh và dẫn giải:
+
+1. [Bài tựa của Khương Tăng Hội](/blog/an-ban-thu-y-kinh-01-bai-tua-khuong-tang-hoi/)
+2. [Quyển thượng (1): nghĩa An ban và phép sổ tức](/blog/an-ban-thu-y-kinh-02-quyen-thuong-nghia-an-ban-so-tuc/)
+3. [Quyển thượng (2): ngồi thiền, ba độc và sáu phép](/blog/an-ban-thu-y-kinh-03-quyen-thuong-thien-va-sau-phep/)
+4. [Quyển thượng (3): quán, hoàn, tịnh và thân thể trong ngoài](/blog/an-ban-thu-y-kinh-04-quyen-thuong-quan-hoan-tinh-than-the/)
+5. [Quyển hạ (1): tư duy vô vi, mười tám phiền não](/blog/an-ban-thu-y-kinh-05-quyen-ha-tu-duy-vo-vi-muoi-tam-phien-nao/)
+6. [Quyển hạ (2): ba mươi bảy phẩm và bốn ý chỉ](/blog/an-ban-thu-y-kinh-06-quyen-ha-ba-muoi-bay-pham-bon-y-chi/)
+7. [Quyển hạ (3): thần túc, năm căn, tám hạnh, Nê-hoàn](/blog/an-ban-thu-y-kinh-07-quyen-ha-than-tuc-nam-can-niet-ban/)
+
 ## Nguồn tham khảo
 
 - Hán: T15 no. 602 (bài tựa đầu quyển thượng); T55 no. 2145, Xuất Tam Tạng Ký Tập quyển 6, bản CBETA.
