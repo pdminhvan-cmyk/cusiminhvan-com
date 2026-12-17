@@ -38,20 +38,20 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Khi Đức Phật ở trong vườn Nai, chỗ ở của Tiên nhân, nước Ba-la-nại, thì bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu mặt trời, mặt trăng không xuất hiện giữa thế gian, tất cả các vì tinh tú cũng không xuất hiện giữa thế gian này, thì ngày và đêm, nửa tháng, thời tiết, số năm, thời khắc, khoảnh khắc, tất cả đều không xuất hiện. Như thế, thế gian sẽ luôn luôn tối tăm, không có ánh sáng, chỉ có đêm dài, thuần là một khối mù tối lớn hiện ra ở thế gian.</p>
-<span class="kinh-cite">SA 395 - T99 0106c03–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 395 - T99 0106c03–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như Lai không xuất hiện - SA 395 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「若日月不出世間者，一切眾星亦不出於世間，晝夜、半月、一月、時節、歲數、尅數、須臾，皆悉不現，世間常冥，無有明照，唯有長夜，純大闇苦現於世間。若如來、應供、等正覺不出世間時，不說苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦現於世間，世間盲冥，無有明照。如是長夜，純大闇冥現於世間。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược nhật nguyệt bất xuất thế gian giả, nhất thiết chúng tinh diệc bất xuất ư thế gian, trú dạ, bán nguyệt, nhất nguyệt, thời tiết, tuế số, khắc số, tu du, giai tất bất hiện, thế gian thường minh, vô hữu minh chiếu, duy hữu trường dạ, thuần đại ám khổ hiện ư thế gian. Nhược Như Lai, Ứng Cúng, đẳng chánh giác bất xuất thế gian thời, bất thuyết khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế hiện ư thế gian, thế gian manh minh, vô hữu minh chiếu. Như thị trường dạ, thuần đại ám minh hiện ư thế gian.</p>
 <p class="viet">“Nếu Như Lai, Ứng Cúng, Đẳng Chánh Giác không xuất hiện ở thế gian, không nói về Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, thế gian này sẽ mù tối, không có ánh sáng chiếu rọi, như thế đêm dài thuần là bóng tối trùm khắp thế gian.</p>
-<span class="kinh-cite">SA 395 - T99 0106c03–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 395 - T99 0106c03–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mặt trời mọc và Như Lai ra đời - SA 395 ¶4</div><div class="kinh-body">
 <p class="han">「若日月出於世間，眾星亦現，晝夜、半月、一月、時節、歲數、尅數、須臾，悉現世間，長夜明照，出於世間。如是，如來、應、等正覺出於世間，說苦聖諦現於世間，苦集聖諦、苦滅聖諦、苦滅道跡聖諦現於世間，不復闇冥，長夜照明，純一智慧現於世間。」</p>
 <p class="viet">“Nếu mặt trời, mặt trăng xuất hiện ở thế gian, các tinh tú cũng xuất hiện, ngày và đêm nửa tháng, thời tiết, số năm, thời khắc, khoảnh khắc, tất cả đều xuất hiện ở thế gian. Cũng thế, Như Lai, Ứng Cúng, Đẳng Chánh Giác xuất hiện ở thế gian nói Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, thì thế gian không còn tối tăm và đêm dài được soi sáng, thuần nhất, trí tuệ sẽ hiện ra ở thế gian.”</p>
-<span class="kinh-cite">SA 395 - T99 0106c10–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 395 - T99 0106c10–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 395 - T99 0106c16–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 395 - T99 0106c16–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

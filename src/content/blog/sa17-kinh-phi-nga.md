@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một vị Tỳ-kheo từ chỗ ngồi đứng dậy, trịch áo vai bên phải, chắp tay bạch Đức Phật rằng:</p>
 <p class="viet">“Lành thay, Thế Tôn! Nay xin vì con mà nói vắn tắt pháp yếu. Sau khi nghe pháp, con sẽ ở một mình nơi chỗ vắng, tu tập không buông lung. Khi tu tập không buông lung con sẽ tư duy về lý do mà một thiện nam tử xuất gia, cạo bỏ râu tóc, mình mặc pháp y, có lòng tin, từ bỏ gia đình, sống không gia đình, chỉ vì để ngay trong đời này chứng nghiệm cứu cánh phạm hạnh vô thượng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 17 - T99 0003b29–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 17 - T99 0003b29–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật khen và hỏi lại - SA 17 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Tỳ-kheo, đã khéo nói những lời này: ‘Nay xin vì con mà nói vắn tắt pháp yếu. Sau khi nghe pháp, con sẽ ở một mình nơi chỗ vắng, tu tập không buông lung… cho đến, tự biết không còn tái sanh đời sau nữa.’ Ngươi đã nói như vậy phải chăng?”</p>
 <p class="viet">Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Đúng vậy, bạch Thế Tôn.”</p>
-<span class="kinh-cite">SA 17 - T99 0003c06–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 17 - T99 0003c06–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời dạy tóm tắt - SA 17 ¶4-6</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Tỳ-kheo, pháp nào không thích ứng đối với ngươi thì nên nhanh chóng đoạn trừ. Đoạn trừ pháp này để được lợi, được ích, được an vui lâu dài.”</p>
 <p class="viet">Tỳ-kheo kia bạch Phật rằng:</p>
 <p class="viet">“Con đã hiểu, bạch Thế Tôn! Con đã hiểu, bạch Thiện Thệ!”</p>
-<span class="kinh-cite">SA 17 - T99 0003c10–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 17 - T99 0003c10–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo giải rộng - SA 17 ¶7-8</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với những pháp đã được nói tóm tắt, ngươi hiểu rộng ý như thế nào?”</p>
 <p class="viet">Tỳ-kheo bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, sắc chẳng phải là thích ứng đối với con, nên cần phải nhanh chóng đoạn trừ. Cũng vậy, thọ, tưởng, hành, thức chẳng phải là thích ứng đối với con, nên cần phải nhanh chóng đoạn trừ. Đoạn trừ pháp này để được lợi, được ích, được an vui lâu dài. Cho nên, bạch Thế Tôn, đối với pháp mà Thế Tôn đã nói tóm tắt con đã hiểu rộng nghĩa của nó như vậy.”</p>
-<span class="kinh-cite">SA 17 - T99 0003c13–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 17 - T99 0003c13–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật ấn chứng - SA 17 ¶9</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Thiện tai! Thiện tai! Tỳ-kheo! Nhữ ư ngã lược thuyết pháp trung, quảng giải kỳ nghĩa. Sở dĩ giả hà? Sắc giả phi nhữ sở ưng, nghi tốc đoạn trừ. Như thị thọ, tưởng, hành, thức phi nhữ sở ưng, nghi tốc đoạn trừ. Đoạn trừ dĩ, dĩ nghĩa nhiêu ích, trường dạ an lạc.”</p>
 <p class="viet">Đức Phật dạy:</p>
 <p class="viet">“Lành thay! Lành thay! Này Tỳ-kheo, đối với những pháp đã được nói tóm tắt của Ta, ông đã hiểu nghĩa rộng của nó. Vì sao? Vì sắc chẳng phải là thích ứng đối với ông, nên cần phải nhanh chóng đoạn trừ. Cũng vậy thọ, tưởng, hành, thức chẳng phải là thích ứng đối với ông, nên cần phải nhanh chóng đoạn trừ. Đoạn trừ pháp này để được lợi, được ích, được an vui lâu dài.”</p>
-<span class="kinh-cite">SA 17 - T99 0003c18–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 17 - T99 0003c18–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ Tỳ-kheo văn Phật sở thuyết, tâm đại hoan hỷ, lễ Phật nhi thoái. Độc nhất tĩnh xử, tinh cần tu tập, trú bất phóng dật. Tinh cần tu tập, trú bất phóng dật dĩ, tư duy: “Sở dĩ thiện nam tử xuất gia, thế trừ tu phát, thân trước pháp phục, chánh tín phi gia xuất gia, nãi chí tự tri bất thọ hậu hữu.” Thời, bỉ Tỳ-kheo thành A-la-hán, tâm đắc giải thoát.</p>
 <p class="viet">Sau khi vị Tỳ-kheo kia nghe những lời dạy của Phật, tâm rất vui mừng, lạy Phật rồi lui; một mình ở chỗ vắng, siêng năng tu tập, sống không buông lung. Sau khi siêng năng tu tập, sống không buông lung, thầy tư duy về lý do mà một thiện nam tử xuất gia, cạo bỏ râu tóc, mình mặc pháp y, có lòng tin, từ bỏ gia đình, sống không gia đình, chỉ vì để ngay trong đời này chứng nghiệm cứu cánh phạm hạnh vô thượng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">Bấy giờ, vị Tỳ-kheo kia thành bậc A-la-hán, tâm được giải thoát.</p>
-<span class="kinh-cite">SA 17 - T99 0003c22–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 17 - T99 0003c22–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa17/vi/tue_sy-thang" target="_blank" rel="noopener">sa17/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

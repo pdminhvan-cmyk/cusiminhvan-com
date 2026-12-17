@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Cù-đàm, sao lại làm khó tôi! Tại sao có sự khác biệt này? Nay tôi có điều muốn hỏi, xin Ngài giải đáp cho.”</p>
 <p class="viet">Phật bảo A-chi-la Ca-diếp:</p>
 <p class="viet">“Vậy thì tùy ý ông hỏi.”</p>
-<span class="kinh-cite">SA 302 - T99 0086a05–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 302 - T99 0086a05–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn câu hỏi về nguồn gốc của khổ - SA 302 ¶5-14</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Cù-đàm, thế nào, tôi hỏi khổ tự tác chăng? Ngài đáp không ký thuyết. Tôi hỏi khổ tha tác, tự tha tác chăng? Chẳng phải tự, tha, vô nhân tác chăng? Ngài cũng đáp là không ký thuyết. Vậy, nay không có cái khổ này chăng?”</p>
 <p class="viet">Phật bảo Ca-diếp:</p>
 <p class="viet">“Chẳng phải không có cái khổ này, mà thật có cái khổ này.”</p>
-<span class="kinh-cite">SA 302 - T99 0086a13–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 302 - T99 0086a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trung đạo: duyên khởi - SA 302 ¶15-16</div><div class="kinh-body">
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay, bạch Cù-đàm! Ngài nói có cái khổ này. Vậy xin vì tôi thuyết pháp khiến cho tôi biết khổ, thấy khổ.”</p>
 <p class="viet">Phật bảo Ca-diếp:</p>
 <p class="viet">“Nếu thọ tức là tự cảm thọ, thì Ta mới có thể nói nói khổ do tự tạo. Nếu người khác thọ người khác tức là thọ giả, thì Ta nói là tha tạo. Nhưng nếu nói thọ, vừa tự thọ vừa cái khác cảm thọ rồi mang lại khổ, như thế thì tự làm vừa do người khác làm, nhưng Ta cũng chẳng nói như vậy. Hoặc chẳng phải nhân tự, tha, mà là vô nhân sanh ra khổ, Ta cũng chẳng nói như vậy. Như Lai thuyết pháp lìa hai bên này mà nói Trung đạo; tức là ‘Cái này có nên cái kia có, cái này khởi nên cái kia khởi, nghĩa là duyên vô minh nên có hành,… cho đến thuần một khối khổ lớn. Nếu vô minh diệt thì hành diệt,… cho đến thuần một khối khổ lớn bị diệt.”</p>
-<span class="kinh-cite">SA 302 - T99 0086a23–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 302 - T99 0086a23–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ca-diếp đắc pháp nhãn, quy y - SA 302 ¶17-19</div><div class="kinh-body">
@@ -89,7 +89,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ca-diếp chắp tay bạch Phật:</p>
 <p class="viet">“Thế Tôn, nay con đã được Phật hóa độ, từ hôm nay con xin quy y Phật, quy y Pháp, quy y Tăng, suốt đời làm Ưu-bà-tắc, xin Ngài chứng tri cho con.”</p>
 <p class="viet">A-chi-la Ca-diếp nghe Phật dạy xong, vui mừng, hài lòng làm lễ mà đi.</p>
-<span class="kinh-cite">SA 302 - T99 0086b03–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 302 - T99 0086b03–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ca-diếp mạng chung, Phật thọ ký - SA 302 ¶20-24</div><div class="kinh-body">
@@ -101,7 +101,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Ông ấy đã thấy pháp, biết pháp và thứ pháp, không còn chấp thủ nơi pháp, đã đạt đến Bát-niết-bàn. Các ông nên đến cúng dường thân A-chi-la Ca-diếp.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn thọ ký A-chi-la Ca-diếp bậc nhất.</p>
-<span class="kinh-cite">SA 302 - T99 0086b09–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 302 - T99 0086b09–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa302/vi/tue_sy-thang" target="_blank" rel="noopener">sa302/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

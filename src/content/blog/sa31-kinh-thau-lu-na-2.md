@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất ở trong núi Kỳ-xà-quật.</p>
 <p class="viet">Lúc ấy có con của một trưởng giả tên là Thâu-lũ-na, hằng ngày du hành đến núi Kỳ-xà-quật và ghé chỗ Tôn giả Xá-lợi-phất, sau khi chào đón thăm hỏi rồi, ngồi qua một bên.</p>
-<span class="kinh-cite">SA 31 - T99 0006c05–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0006c05–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không biết như thật thì không đoạn trừ được - SA 31 ¶3-4</div><div class="kinh-body">
@@ -46,14 +46,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, Xá-lợi-phất vị: “Thâu lũ na! Nhược sa-môn, Bà-la-môn ư sắc bất như thực tri, sắc tập bất như thực tri, sắc diệt bất như thực tri, sắc diệt đạo tích bất như thực tri cố, thâu lũ na! Đương tri thử sa-môn, Bà-la-môn bất kham năng đoạn sắc. Như thị sa-môn, Bà-la-môn ư thọ, tưởng, hành, thức bất như thực tri, thức tập bất như thực tri, thức diệt bất như thực tri, thức diệt đạo tích bất như thực tri cố, bất kham năng đoạn thức.</p>
 <p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất nói với Thâu-lũ-na:</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà không biết như thật về sắc, không biết như thật sự tập khởi của sắc, không biết như thật sự diệt tận của sắc, không biết như thật con đường đưa đến sự diệt tận của sắc; Thâu-lũ-na, nên biết rằng Sa-môn, Bà-la-môn này không đủ khả năng để đoạn trừ sắc. Cũng vậy, nếu Sa-môn, Bà-la-môn nào mà không biết như thật về thọ, tưởng, hành và thức; không biết như thật về sự tập khởi của chúng, không biết như thật về sự diệt tận của chúng, không biết như thật về con đường đưa đến sự diệt tận của chúng, thì họ không đủ khả năng đoạn trừ chúng.</p>
-<span class="kinh-cite">SA 31 - T99 0006c07–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0006c07–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật thì đủ khả năng đoạn trừ - SA 31 ¶5</div><div class="kinh-body">
 <p class="han">「輸屢那！若沙門、婆羅門於色如實知，色集如實知，色滅如實知，色滅道跡如實知故，輸屢那！當知此沙門、婆羅門堪能斷色。如是，輸屢那！若沙門、婆羅門於受、想、行、識如實知，識集如實知，識滅如實知，識滅道跡如實知故，輸屢那！當知此沙門、婆羅門堪能斷識。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thâu lũ na! Nhược sa-môn, Bà-la-môn ư sắc như thực tri, sắc tập như thực tri, sắc diệt như thực tri, sắc diệt đạo tích như thực tri cố, thâu lũ na! Đương tri thử sa-môn, Bà-la-môn kham năng đoạn sắc. Như thị, thâu lũ na! Nhược sa-môn, Bà-la-môn ư thọ, tưởng, hành, thức như thực tri, thức tập như thực tri, thức diệt như thực tri, thức diệt đạo tích như thực tri cố, thâu lũ na! Đương tri thử sa-môn, Bà-la-môn kham năng đoạn thức.</p>
 <p class="viet">“Này Thâu-lũ-na, nếu có Sa-môn, Bà-la-môn nào mà biết như thật về sắc, biết như thật về sự tập khởi của sắc, biết như thật về sự diệt tận của sắc, biết như thật về con đường đưa đến sự diệt tận của sắc; Thâu-lũ-na, nên biết rằng Sa-môn, Bà-la-môn này đủ khả năng đoạn trừ sắc. Cũng vậy, này Thâu-lũ-na nếu Sa-môn, Bà-la-môn nào mà biết như thật về với thọ, tưởng, hành và thức, biết như thật về sự tập khởi của chúng, biết như thật về sự diệt tận của chúng, biết như thật về con đường đưa đến sự diệt tận của chúng; Thâu-lũ-na, nên biết rằng Sa-môn, Bà-la-môn này đủ khả năng đoạn trừ chúng.</p>
-<span class="kinh-cite">SA 31 - T99 0006c13–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0006c13–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp: sắc vô thường, khổ, không phải ngã - SA 31 ¶6-8</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu sắc là vô thường, là khổ, thì nó là pháp biến dịch. Thánh đệ tử có nên ở trong đó thấy sắc là ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Không.”</p>
-<span class="kinh-cite">SA 31 - T99 0006c20–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0006c20–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ, tưởng, hành, thức cũng vậy - SA 31 ¶9-11</div><div class="kinh-body">
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu vô thường là khổ, thì nó là pháp biến dịch. Thánh đệ tử có nên ở trong đó thấy chúng là ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Không.”</p>
-<span class="kinh-cite">SA 31 - T99 0006c24–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0006c24–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật thì yểm ly, giải thoát - SA 31 ¶12-15</div><div class="kinh-body">
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Thâu-lũ-na, Thánh đệ tử đối với sắc nên sanh tâm yểm ly, ly dục, giải thoát, giải thoát sanh, già, bệnh, chết, ưu bi, khổ não.</p>
 <p class="viet">“Cũng vậy, thọ, tưởng, hành, thức quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng không phải là ngã, không phải khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
 <p class="viet">“Này Thâu-lũ-na, Thánh đệ tử đối với chúng nên sanh tâm yểm ly, ly dục, giải thoát, giải thoát sanh, già, bệnh, chết, ưu bi, khổ não.”</p>
-<span class="kinh-cite">SA 31 - T99 0006c27–0007a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0006c27–0007a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，輸屢那聞舍利弗所說，歡喜踊躍，作禮已，去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, thâu lũ na văn Xá-lợi-phất sở thuyết, hoan hỷ dũng dược, tác lễ dĩ, khứ.</p>
 <p class="viet">Khi Thâu-lũ-na đã nghe những gì từ Tôn giả Xá-lợi-phất dạy rồi, phấn khởi vui mừng, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 31 - T99 0007a08–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 31 - T99 0007a08–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

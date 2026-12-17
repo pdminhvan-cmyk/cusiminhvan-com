@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như khi mặt trời mọc có tiền tướng của nó, là minh tướng, ánh sáng ban đầu. Cũng vậy, Tỳ-kheo tận cùng biên tế khổ, cứu cánh biên tế khổ có tiền tướng là chánh kiến. Chánh kiến này có thể phát khởi lên chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Vì nhờ phát khởi định chánh thọ, nên Thánh đệ tử tâm chánh giải thoát tham dục, sân nhuế, ngu si. Với tâm khéo giải thoát như vậy, Thánh đệ tử đạt được Chánh tri kiến: ‘Ta, sự sanh đã hết, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không tái sanh kiếp sau’.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 748 - T99 0198b05–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa748/vi/tue_sy-thang" target="_blank" rel="noopener">sa748/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 748 - T99 0198b05–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa748/vi/tue_sy-thang" target="_blank" rel="noopener">sa748/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA750 - Kinh Vô Minh (<span class="han">無明</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu, Tỳ-kheo, các pháp ác bất thiện sanh khởi, tất cả đều do vô minh làm gốc, vô minh tập, vô minh sanh, vô minh khởi. Vì sao? Vì vô minh là vô tri, không biết như thật đối với pháp thiện, pháp bất thiện; không biết như thật có tội, không có tội, pháp thấp, pháp cao, nhiễm ô, không nhiễm ô, phân biệt, không phân biệt, duyên khởi, không duyên khởi. Vì không biết như thật nên khởi lên tà kiến; khi đã khởi tà kiến rồi, thì có khả năng khởi lên tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định.</p>
 <p class="viet">“Nếu các pháp thiện sanh, tất cả đều do minh làm gốc, minh tập, minh sanh, minh khởi. Vì minh, biết như thật đối với pháp thiện, bất thiện; tất cả đều biết như thật về tội, không tội, thân cận, không thân cận, pháp thấp, pháp cao, ô uế, bạch tịnh, có phân biệt, không phân biệt, duyên khởi, không duyên khởi, biết như thật, đó là chánh kiến. Chánh kiến hay khởi lên chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Khi đã khởi lên chánh định rồi, Thánh đệ tử được chánh giải thoát tham, nhuế, si; khi tham, nhuế, si đã giải thoát rồi, Thánh đệ tử được chánh tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau’.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 750 - T99 0198b27–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa750/vi/tue_sy-thang" target="_blank" rel="noopener">sa750/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 750 - T99 0198b27–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa750/vi/tue_sy-thang" target="_blank" rel="noopener">sa750/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 "Vô minh" ở đây không phải là thiếu kiến thức sách vở, mà là không thấy rõ điều gì thiện, điều gì bất thiện, điều gì có tội, điều gì nên gần, điều gì nên tránh.
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tại gia cùng xuất gia,<br>Mà khởi lên việc tà;<br>Người kia không vui thích<br>Chánh pháp tối vô thượng.</p>
 <p class="viet">Tại gia cùng xuất gia,<br>Mà khởi lên việc chánh;<br>Thì tâm luôn vui thích,<br>Chánh pháp tối vô thượng.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 751 - T99 0198c15–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa751/vi/tue_sy-thang" target="_blank" rel="noopener">sa751/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 751 - T99 0198c15–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa751/vi/tue_sy-thang" target="_blank" rel="noopener">sa751/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA753 - Kinh A-lê-sắt-tra (<span class="han">阿黎吒</span>)
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Có, đó là tám Thánh đạo phần: Từ chánh kiến… cho đến chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 753 - T99 0199a14–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa753/vi/tue_sy-thang" target="_blank" rel="noopener">sa753/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 753 - T99 0199a14–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa753/vi/tue_sy-thang" target="_blank" rel="noopener">sa753/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA754 - Kinh Tư Cụ Của Chánh Định (<span class="han">舍利弗</span>)
@@ -105,7 +105,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Đó là Bảy chánh đạo phần, là căn bản, là các tư cụ cho chánh tam-muội của bậc Hiền thánh. Những gì là bảy? Là chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm. Này Xá-lợi-phất, sau khi lấy bảy Đạo phần này làm tác nghiệp căn cơ rồi, tâm được chuyên nhất; đó gọi là những tư cụ căn bản cho chánh tam-muội bậc Hiền thánh.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 754 - T99 0199a23–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa754/vi/tue_sy-thang" target="_blank" rel="noopener">sa754/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 754 - T99 0199a23–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa754/vi/tue_sy-thang" target="_blank" rel="noopener">sa754/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Định của bậc Thánh không đứng một mình: nó cần nền của thấy đúng, nghĩ đúng, nói đúng, làm đúng, sống đúng, nỗ lực đúng và nhớ đúng.
@@ -117,7 +117,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thướng tam kinh. Như thị Phật vấn chư Tỳ-kheo tam kinh diệc như thị thuyết.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Như ba kinh trên, cũng vậy ba kinh Phật hỏi các Tỳ-kheo cũng nói như vậy.</p>
-<span class="kinh-cite">SA 755 - T99 0199b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa755/vi/tue_sy-thang" target="_blank" rel="noopener">sa755/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 755 - T99 0199b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa755/vi/tue_sy-thang" target="_blank" rel="noopener">sa755/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA756 - Kinh Phật Hỏi Các Tỳ-kheo (2) (<span class="han">畏</span>)
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thướng tam kinh. Như thị Phật vấn chư Tỳ-kheo tam kinh diệc như thị thuyết.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Như ba kinh trên, cũng vậy ba kinh Phật hỏi các Tỳ-kheo cũng nói như vậy.</p>
-<span class="kinh-cite">SA 756 - T99 0199b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa756/vi/tue_sy-thang" target="_blank" rel="noopener">sa756/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 756 - T99 0199b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa756/vi/tue_sy-thang" target="_blank" rel="noopener">sa756/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA757 - Kinh Phật Hỏi Các Tỳ-kheo (3) (<span class="han">受</span>)
@@ -137,7 +137,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thướng tam kinh. Như thị Phật vấn chư Tỳ-kheo tam kinh diệc như thị thuyết.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Như ba kinh trên, cũng vậy ba kinh Phật hỏi các Tỳ-kheo cũng nói như vậy.</p>
-<span class="kinh-cite">SA 757 - T99 0199b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa757/vi/tue_sy-thang" target="_blank" rel="noopener">sa757/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 757 - T99 0199b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa757/vi/tue_sy-thang" target="_blank" rel="noopener">sa757/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA758 - Kinh Nỗi Sợ Mẹ Con (<span class="han">三法</span>)
@@ -160,7 +160,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Có đạo lộ, có hành trì dẫn đến đoạn trừ được ba sự sợ hãi này. Những gì là đạo lộ? Những gì là hành trì mà tu tập, tu tập nhiều, dẫn đến đoạn trừ được ba thứ sợ hãi của con có mẹ ở trước và đoạn trừ được ba thứ sợ hãi của con không mẹ ở sau? Đó là tám Thánh đạo phần: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 758 - T99 0199b06–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa758/vi/tue_sy-thang" target="_blank" rel="noopener">sa758/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 758 - T99 0199b06–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa758/vi/tue_sy-thang" target="_blank" rel="noopener">sa758/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là một trong những kinh gần gũi nhất: người mẹ thương con đến đâu cũng không thể bệnh thay con, người con thương mẹ đến đâu cũng không thể già thay mẹ. Hiểu điều đó không phải để buồn, mà để biết trân quý nhau khi còn bên nhau và tự mình đi con đường của mình.

@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật tại bạt chỉ nhân gian du hành, đáo bỉnh xá ly quốc Am-la viên trung trú. Nhĩ thời, Am-la nữ văn Thế Tôn bạt chỉ nhân gian du hành chí Am-la viên trung trú, tức tự trang nghiêm thừa xa, xuất bỉnh xá ly thành, nghệ Thế Tôn sở, cung kính cúng dường. Nghệ Am-la viên môn, hạ xa bộ tiến, dao kiến Thế Tôn dữ chư đại chúng vi nhiễu thuyết pháp.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú tại Bạt-kỳ, du hành trong nhân gian, đến nghỉ trong vườn Am-la, nước Tỳ-xá-ly. Bấy giờ có nàng kỹ nữ Am-la nghe tin Đức Thế Tôn du hành từ Bạt-kỳ đến ở trong vườn Am-la, liền sửa soạn đánh xe ra khỏi thành Tỳ-xá-ly, đến chỗ Thế Tôn cung kính cúng dường. Khi đến cửa vườn Am-la, xuống xe đi bộ, từ xa trông thấy Thế Tôn thuyết pháp cho đại chúng đang vây quanh. Thế Tôn thấy nàng Am-la sắp đến, bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 622 - T99 0174a03–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 622 - T99 0174a03–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật dạy tinh cần nhiếp tâm - SA 622 ¶2-3</div><div class="kinh-body">
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn dao kiến Am-la nữ lai, ngữ chư Tỳ-kheo: “Nhữ đẳng Tỳ-kheo cần nhiếp tâm trú, chánh niệm chánh trí. Kim Am-la nữ lai, thị cố giới nhữ. Vân hà vi Tỳ-kheo cần nhiếp tâm trú? Nhược Tỳ-kheo dĩ sanh ác bất thiện pháp đương đoạn, sanh dục, phương tiện, tinh tiến nhiếp tâm. Vị sanh ác bất thiện pháp bất lệnh khởi, vị sanh thiện pháp lệnh sanh, dĩ sanh thiện pháp lệnh trú bất vong, tu tập tăng mãn, sanh dục, phương tiện, tinh cần nhiếp tâm, thị danh Tỳ-kheo cần nhiếp tâm trú.</p>
 <p class="viet">“Này các Tỳ-kheo, các ông nên tinh cần nhiếp tâm an trụ, chánh niệm, chánh trí. Nay có cô gái Am-la đến, nên phải giáo giới các ông.</p>
 <p class="viet">“Thế nào là Tỳ-kheo tinh cần nhiếp tâm an trụ? Nếu Tỳ-kheo nào đối với pháp ác bất thiện đã sanh thì nên đoạn trừ, phát khởi ý chí, phương tiện, tinh tấn, nhiếp tâm; đối với pháp ác bất thiện nếu chưa sanh, thì đừng để sanh. Đối với pháp thiện chưa sanh thì nên làm cho phát sanh; nếu pháp thiện đã sanh, thì khiến an trụ không để mất. Tu tập đầy đủ, phát khởi ý chí, phương tiện, tinh tấn, nhiếp tâm. Đó gọi là Tỳ-kheo tinh cần an trụ nhiếp tâm.</p>
-<span class="kinh-cite">SA 622 - T99 0174a07–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 622 - T99 0174a07–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh trí và chánh niệm - SA 622 ¶4-5</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà danh Tỳ-kheo chánh trí? Nhược Tỳ-kheo khứ lai uy nghi thường tùy chánh trí, hồi cố thị chiêm, khuất thân phủ ngưỡng, chấp trì y bát, hành trú tọa ngoạ, miên giác ngữ mặc, giai tùy chánh trí trú, thị chánh trí. “Vân hà chánh niệm? Nhược Tỳ-kheo nội thân thân quán niệm trú, tinh cần phương tiện, chánh trí chánh niệm, điều phục thế gian tham ưu. Như thị thọ, tâm, pháp pháp quán niệm trú, tinh cần phương tiện, chánh trí chánh niệm, điều phục thế gian tham ưu, thị danh Tỳ-kheo chánh niệm. Thị cố nhữ đẳng cần nhiếp kỳ tâm, chánh trí chánh niệm, kim Am-la nữ lai, thị cố giới nhữ.”</p>
 <p class="viet">“Thế nào gọi là Tỳ-kheo chánh trí? Nếu Tỳ-kheo nào trong những oai nghi tới, lui, thường theo chánh trí; quay nhìn, trông, ngắm, co, duỗi, cúi, ngước, cầm y bát, đi, đứng, nằm, ngồi, ngủ, nghỉ, thức, nói, im lặng, đều an trụ với chánh trí. Đó là chánh trí.</p>
 <p class="viet">“Thế nào là chánh niệm? Nếu Tỳ-kheo nào an trụ chánh niệm quán thân trên nội thân, tinh cần, phương tiện, chánh trí, chánh niệm, điều phục tham ưu thế gian; an trụ chánh niệm quán thọ, tâm, pháp trên pháp, tinh cần, phương tiện, chánh trí, chánh niệm, điều phục tham ưu thế gian. Đó gọi là Tỳ-kheo chánh niệm. Cho nên, các ông hãy tinh cần nhiếp tâm an trụ, chánh niệm, chánh trí. Nay có cô gái Am-la đến, nên phải giáo giới các ông.”</p>
-<span class="kinh-cite">SA 622 - T99 0174a13–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 622 - T99 0174a13–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Am-la nghe pháp và thỉnh Phật - SA 622 ¶6-9</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nàng Am-la sửa lại y phục đảnh lễ Phật, rồi chắp tay bạch Phật:</p>
 <p class="viet">“Xin Thế Tôn và đại chúng nhận lời mời cúng dường trưa mai của con.”</p>
 <p class="viet">Khi ấy, Thế Tôn im lặng nhận lời. Người nữ Am-la biết Thế Tôn đã im lặng nhận lời, cúi đầu đảnh lễ dưới chân Phật rồi cáo từ về nhà mình, sửa soạn thức ăn, sắp xếp bàn ghế. Sáng sớm hôm sau cho người đến bạch Phật là đã đến giờ.</p>
-<span class="kinh-cite">SA 622 - T99 0174a21–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 622 - T99 0174a21–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cúng dường và kệ tùy hỷ - SA 622 ¶10-14</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Sanh lên trời Đao-lợi,<br>Mãi mãi hưởng khoái lạc;<br>Suốt đời thường tu đức,<br>Vui chơi vườn Nan-đà.</p>
 <p class="viet">Gồm trăm thứ nhạc trời,<br>Năm dục đẹp lòng mình;<br>Kia khi ở đời này,<br>Được nghe Phật nói pháp.</p>
 <p class="viet">Làm đệ tử Thiện Thệ,<br>Vui hóa sanh về đó.</p>
-<span class="kinh-cite">SA 622 - T99 0174a28–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 622 - T99 0174a28–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，世尊為菴羅女種種說法，示、教、照、喜；示、教、照、喜已，從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn vi Am-la nữ chủng chủng thuyết pháp, thị, giáo, chiếu, hỷ; thị, giáo, chiếu, hỷ dĩ, tòng tọa khởi nhi khứ.</p>
 <p class="viet">Sau khi Thế Tôn vì người nữ Am-la nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ xong, Ngài từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 622 - T99 0174b12–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 622 - T99 0174b12–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa622/vi/tue_sy-thang" target="_blank" rel="noopener">sa622/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

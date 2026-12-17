@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, con sẽ nói về Tỳ-kheo và những gì Tỳ-kheo nói.”</p>
 <p class="viet">Phật bảo Thiên tử Ca-diếp:</p>
 <p class="viet">“Tùy theo sở thích mà nói.”</p>
-<span class="kinh-cite">SA 1318 - T99 0361c21–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1318 - T99 0361c21–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về Tỳ-kheo lìa trần cấu - SA 1318 ¶3-6</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo giữ chánh niệm,<br>Tâm kia khéo giải thoát;<br>Ngày đêm thường siêng cầu,<br>Mong lìa được trần cấu.</p>
 <p class="viet">Biết rõ ràng thế gian,<br>Ở đời, lìa trần cấu;<br>Tỳ-kheo không ưu tư,<br>Tâm không bị nhiễm trước.</p>
 <p class="viet">“Bạch Thế Tôn, đó gọi là Tỳ-kheo, đó gọi là những gì Tỳ-kheo nói!”</p>
-<span class="kinh-cite">SA 1318 - T99 0361c25–0362a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1318 - T99 0361c25–0362a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật xác nhận - SA 1318 ¶7</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Ca-diếp: “Như thị, như thị, như nhữ sở thuyết.”</p>
 <p class="viet">Phật bảo Ca-diếp:</p>
 <p class="viet">“Đúng vậy! Đúng vậy! Đúng như những gì ông đã nói!</p>
-<span class="kinh-cite">SA 1318 - T99 0362a02–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1318 - T99 0362a02–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">迦葉天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca-diếp thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử Ca-diếp nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1318 - T99 0362a03–a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1318 - T99 0362a03–a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1318/vi/tue_sy-thang" target="_blank" rel="noopener">sa1318/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

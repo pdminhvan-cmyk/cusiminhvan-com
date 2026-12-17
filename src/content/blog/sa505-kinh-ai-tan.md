@@ -28,7 +28,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên đang ở trong núi Kỳ-xà-quật, một mình nơi chỗ vắng thiền tịnh tư duy và nghĩ rằng: Thuở xưa, có lần Thích Đề-hoàn Nhân, ở trong hang đá núi Giới cách, đã hỏi Thế Tôn về nghĩa ái tận giải thoát. Thế Tôn đã vì ông mà nói, nghe xong ông đã tùy hỷ. Dường như ông ấy còn muốn hỏi lại nghĩa nào đó nữa. Nay ta nên đi đến hỏi về ý tùy hỷ của ông. Nghĩ như vậy rồi, trong khoảnh khắc như lực sĩ co duỗi cánh tay, Mục-kiền-liên biến khỏi núi Kỳ-xà-quật, đến cõi trời Tam thập tam và đứng không xa một cái ao Phân-đà-lợi mấy. Lúc ấy, Đế Thích cùng năm trăm thể nữ đang nô đùa nơi ao tắm và có cả âm thanh mỹ diệu của các Thiên nữ. Bấy giờ Đế Thích từ xa trông thấy Tôn giả Đại Mục-kiền-liên, liền bảo các Thiên nữ:</p>
 <p class="viet">“Đừng hát nữa! Đừng hát nữa!”</p>
 <p class="viet">Các Thiên nữ liền im lặng. Đế Thích liền đi đến chỗ Tôn giả Đại Mục-kiền-liên, cúi đầu lễ dưới chân Tôn giả, rồi lui đứng qua một bên.</p>
-<span class="kinh-cite">SA 505 - T99 0133b25–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 505 - T99 0133b25–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đế Thích thoái thác
@@ -39,7 +39,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Trước kia, ở trong núi Giới cách, ông có hỏi Đức Thế Tôn về nghĩa ái tận giải thoát, khi nghe rồi tùy hỷ, vậy thì ý ông thế nào? Vì nghe Phật nói xong tùy hỷ, hay là còn muốn hỏi nghĩa nào khác nữa, mà ông tùy hỷ?”</p>
 <p class="viet">Thiên đế Thích đáp:</p>
 <p class="viet">“Thưa Tôn giả Đại Mục-kiền-liên, cõi trời Tam thạâp tam của con, đa phần là say đắm buông lung theo dục lạc; hoặc nhớ việc trước, hoặc có khi không nhớ. Đức Thế Tôn hiện ở vườn Trúc, khu Ca-lan-đà, thành Vương xá. Tôn giả muốn biết những việc con hỏi khi ở trong núi Giới cách, nay xin Tôn giả có thể đến hỏi Đức Thế Tôn. Đức Thế Tôn dạy sao thì Tôn giả cứ theo đó mà thọ trì. Bây giờ, ở chỗ này của con có một cung điện tốt đẹp, mới làm xong chưa bao lâu, mời Tôn giả vào viếng thăm.”</p>
-<span class="kinh-cite">SA 505 - T99 0133c06–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 505 - T99 0133c06–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Cung điện mới xây
@@ -48,7 +48,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="han">時，尊者大目揵連默然受請，即與天帝釋共入堂觀。彼諸天女遙見帝釋來，皆作天樂，或歌或舞。諸天女輩著身瓔珞莊嚴之具，出妙音聲，合於五樂，如善作樂，音聲不異。諸天女輩既見尊者大目揵連，悉皆慚愧，入室藏隱。時，天帝釋語尊者大目揵連：「觀此堂觀地好平正，其壁、柱、梁、重閣、牕牖、羅網、簾障，悉皆嚴好。」</p>
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên im lặng nhận lời, liền cùng với Thiên đế Thích đi vào cung điện. Các Thiên nữ vừa thấy Đế Thích đến, liền trổi nhạc trời, ca múa. Đồ vật trang sức bằng anh lạc trên thân họ phát ra âm thanh vi diệu hợp với ngũ nhạc, như âm thanh của những nốt nhạc được trổi hay không khác. Các Thiên nữ chợt thấy Tôn giả Đại Mục-kiền-liên, tất cả đều hổ thẹn, trốn núp vào trong phòng. Khi ấy, Thiên đế Thích thưa với Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Tôn giả xem đất của cung điện này rất bằng phẳng; tường vách, cột kèo, lầu gác, cửa nẻo, màn lưới tất cả đều trang hoàng tốt đẹp.”</p>
-<span class="kinh-cite">SA 505 - T99 0133c15–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 505 - T99 0133c15–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba lần tự khen - SA 505 ¶8-10</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Tôn giả Đại Mục-kiền-liên nói với Đế Thích:</p>
 <p class="viet">“Này Kiều-thi-ca, nhờ nhân duyên phước đức đã tu thiện pháp trước đây, nên mới thành tựu được kết quả vi diệu này.”</p>
 <p class="viet">Đế Thích ba lần tự khen ngợi như trên, rồi hỏi Tôn giả Đại Mục-kiền-liên. Tôn giả Đại Mục-kiền-liên cũng ba lần trả lời như vậy.</p>
-<span class="kinh-cite">SA 505 - T99 0133c22–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 505 - T99 0133c22–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Một ngón chân làm rung cung điện
@@ -68,7 +68,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên liền nghĩ: Nay, Đế Thích này tự quá buông lung, đắm trước nơi trú xứ của giới thần, ca ngợi đường quán này. Ta sẽ làm cho tâm ông sanh nhàm chán xa lìa.</p>
 <p class="viet">Tôn giả liền nhập định, dùng sức thần thông, dùng một ngón chân bấm vào ngôi đường quán này, làm cho tất cả đều chấn động. Sau đó, Tôn giả Đại Mục-kiền-liên liền biến mất. Các Thiên nữ thấy đường quán bị đảo lộn, rung chuyển, thì hoảng hốt sợ hãi, vội vàng chạy đến tâu với Thiên đế Thích:</p>
 <p class="viet">“Đây là Đại Sư của Kiều-thi-ca, có sức công đức lớn như vậy ư?”</p>
-<span class="kinh-cite">SA 505 - T99 0133c25–0134a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 505 - T99 0133c25–0134a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## "Đó là đệ tử của Đại Sư"
@@ -80,7 +80,7 @@ Kinh thuộc quyển 19 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Vị ấy chẳng phải là Thầy của ta, mà là Đại Mục-kiền-liên, đệ tử của Đại Sư, là người có phạm hạnh thanh tịnh và có công đức thần lực rất lớn.”</p>
 <p class="viet">Các Thiên nữ thưa:</p>
 <p class="viet">“Lành thay! Kiều-thi-ca, có được người đồng học, mà có phạm hạnh, công đức, thần lực lớn lao như vậy, huống gì là công đức, thần lực của Bậc Đại Sư thì không biết thế nào nữa!”</p>
-<span class="kinh-cite">SA 505 - T99 0134a03–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 505 - T99 0134a03–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa505/vi/tue_sy-thang" target="_blank" rel="noopener">sa505/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

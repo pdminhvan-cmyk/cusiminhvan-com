@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta sẽ dạy về sự tu tập bốn Niệm xứ. Hãy lắng nghe và suy nghĩ kỹ!</p>
 <p class="viet">“Thế nào là tu bốn Niệm xứ? Sống chánh niệm quán thân trên nội thân, tinh cần phương tiện, chánh niệm, chánh tri, điều phục lo buồn của thế gian; sống quán ngoại thân, nội ngoại thân, tinh cần phương tiện, chánh niệm chánh tri, điều phục sự lo buồn của thế gian. Cũng vậy sống chánh niệm quán thọ, tâm, pháp, nội pháp, ngoại pháp, nội ngoại pháp, tinh cần phương tiện, chánh niệm chánh tri, điều phục sự lo buồn của thế gian, thì đó gọi là Tỳ-kheo tu bốn Niệm xứ.”</p>
-<span class="kinh-cite">SA 610 - T99 0171b15–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa610/vi/tue_sy-thang" target="_blank" rel="noopener">sa610/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 610 - T99 0171b15–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa610/vi/tue_sy-thang" target="_blank" rel="noopener">sa610/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Quá khứ, vị lai tu tứ niệm xử diệc như thị thuyết.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Thời quá khứ, vị lai, tu bốn Niệm xứ cũng được thuyết như vậy.</p>
-<span class="kinh-cite">SA 610 - T99 0171b21–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa610/vi/tue_sy-thang" target="_blank" rel="noopener">sa610/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 610 - T99 0171b21–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa610/vi/tue_sy-thang" target="_blank" rel="noopener">sa610/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

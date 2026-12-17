@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi ấy Ma Ba-tuần tự nghĩ: ‘Hôm nay Sa-môn Cù-đàm đang ở nước Xá-vệ, vườn Cấp cô độc, có đệ tử là Tỳ-kheo-ni Tỳ-xà-da, ở tại tinh xá với chúng Tỳ-kheo-ni, trong vườn vua nước Xá-vệ. Sáng sớm đắp y, ôm bát vào thành Xá-vệ khất thực. Ăn xong trở về tinh xá, cất y bát, rửa chân xong, lấy tọa cụ vắt lên vai, vào rừng An-đà, ngồi dưới một bóng cây, nhập chánh thọ ban ngày. Nay ta nên đến đó gây chướng nạn.’ Liền hóa thành thiếu niên, dung mạo đoan chánh, đến trước cô, nói kệ:</p>
 <p class="viet">Nay cô còn tuổi trẻ,<br>Tôi cũng còn trẻ tuổi;<br>Nơi này, cùng ở chung,<br>Tạo năm thứ âm nhạc.</p>
 <p class="viet">Để cùng nhau vui hưởng,<br>Thiền tư để làm gì?</p>
-<span class="kinh-cite">SA 1204 - T99 0327c17–0328a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1204/vi/tue_sy-thang" target="_blank" rel="noopener">sa1204/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1204 - T99 0327c17–0328a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1204/vi/tue_sy-thang" target="_blank" rel="noopener">sa1204/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-xà-da đáp: ta chẳng cần - SA 1204 ¶5-9</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu chánh thọ vắng lặng,<br>Thì ngũ dục trời, người;<br>Tất cả đều cùng cho,<br>Ta cũng không cần chúng.</p>
 <p class="viet">Bỏ tất cả vui vẻ,<br>Xa lìa mọi tối tăm;<br>Đã tác chứng, tịch diệt,<br>Các lậu hết, an trụ.</p>
 <p class="viet">Đã biết ngươi, ác ma,<br>Hãy tự biến khỏi đây.</p>
-<span class="kinh-cite">SA 1204 - T99 0328a01–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1204/vi/tue_sy-thang" target="_blank" rel="noopener">sa1204/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1204 - T99 0328a01–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1204/vi/tue_sy-thang" target="_blank" rel="noopener">sa1204/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，魔波旬作是念：「是毘闍耶比丘尼已知我心。」內懷憂慼，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ba tuần tác thị niệm: “Thị tỳ đồ da Tỳ-kheo-ni dĩ tri ngã tâm.” Nội hoài ưu thích, tức một bất hiện.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: ‘Tỳ-kheo-ni Tỳ-xà-da đã biết rõ tâm ta.’ Nên trong lòng ôm lo lắng, liền biến mất.</p>
-<span class="kinh-cite">SA 1204 - T99 0328a12–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1204/vi/tue_sy-thang" target="_blank" rel="noopener">sa1204/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1204 - T99 0328a12–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1204/vi/tue_sy-thang" target="_blank" rel="noopener">sa1204/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

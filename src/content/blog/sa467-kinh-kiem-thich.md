@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả La-hầu-la đi đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, biết cái gì, thấy cái gì, để ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn?”</p>
-<span class="kinh-cite">SA 467 - T99 0119a23–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 467 - T99 0119a23–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba cách quán ba thọ - SA 467 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo La-hầu-la: “Hữu tam thọ, khổ thọ, lạc thọ, bất khổ bất lạc thọ. Quán ư lạc thọ nhi tác khổ tưởng, quán ư khổ thọ tác kiếm thích tưởng, quán bất khổ bất lạc thọ tác vô thường tưởng. Nhược bỉ Tỳ-kheo quán ư lạc thọ nhi tác khổ tưởng, quán ư khổ thọ tác kiếm thích tưởng, quán bất khổ bất lạc thọ tác vô thường, diệt tưởng giả, thị danh chánh kiến.”</p>
 <p class="viet">Phật bảo Tôn giả A-nan:</p>
 <p class="viet">“Có ba thứ thọ, đó là khổ thọ, lạc thọ, không khổ không lạc thọ. Quán sát lạc thọ mà khởi tưởng là khổ; quán sát khổ thọ mà khởi tưởng là kiếm đâm; quán sát không khổ không lạc thọ mà khởi tưởng là vô thường. Nếu Tỳ-kheo quán sát lạc thọ mà khởi tưởng là khổ, quán sát khổ thọ mà khởi tưởng là kiếm đâm, quán sát không khổ không lạc thọ mà khởi tưởng là vô thường, hoại diệt, thì đó gọi là chánh kiến.”</p>
-<span class="kinh-cite">SA 467 - T99 0119a26–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 467 - T99 0119a26–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ tóm tắt - SA 467 ¶4-5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Sau đó Thế Tôn nói bài kệ:</p>
 <p class="viet">Quán vui, khởi tưởng khổ,<br>Khổ thọ như kiếm đâm,<br>Đối với không khổ vui,<br>Tu tưởng vô thường, diệt;<br>Đó gọi là Tỳ-kheo<br>Thành tựu được chánh kiến.</p>
 <p class="viet">Đạo an vui tịch diệt,<br>Trụ nơi mé cuối cùng,<br>Vĩnh viễn lìa phiền não,<br>Dẹp tan chúng quân ma.</p>
-<span class="kinh-cite">SA 467 - T99 0119b02–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 467 - T99 0119b02–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả La-hầu-la văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 467 - T99 0119b08–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 467 - T99 0119b08–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

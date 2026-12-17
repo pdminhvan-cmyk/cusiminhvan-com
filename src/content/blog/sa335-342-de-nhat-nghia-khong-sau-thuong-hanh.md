@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Pháp tục số, tức là nói, cái này có thì cái kia có, cái này khởi thì cái kia khởi, như vô minh duyên hành, hành duyên thức, nói chi tiết đầy đủ cho đến thuần một khối khổ lớn tập khởi. Lại nữa, cái này không thì cái kia không, cái này diệt thì cái kia diệt, vô minh diệt nên hành diệt, hành diệt nên thức diệt. Như vậy, nói rộng cho đến thuần một khối khổ lớn tụ diệt.</p>
 <p class="viet">“Này các Tỳ-kheo, đó gọi là kinh Đệ nhất nghĩa không.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 335 - T99 0092c13–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa335/vi/tue_sy-thang" target="_blank" rel="noopener">sa335/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 335 - T99 0092c13–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa335/vi/tue_sy-thang" target="_blank" rel="noopener">sa335/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA336 - Kinh Lục Hỷ Hành (<span class="han">六喜行</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu hỷ hành. Đó là: Này các Tỳ-kheo, nếu ngay khi thấy sắc, hỷ tiến hành nơi sắc xứ ấy. Khi tai nghe tiếng, mũi ngửi mùi, lưỡi nếm vị, thân xúc chạm, ý tiếp xúc pháp trần, khi ấy hỷ tiến hành nơi pháp xứ hành này. Các Tỳ-kheo gọi đó là sáu hỷ hành.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 336 - T99 0092c28–0093a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa336/vi/tue_sy-thang" target="_blank" rel="noopener">sa336/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 336 - T99 0092c28–0093a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa336/vi/tue_sy-thang" target="_blank" rel="noopener">sa336/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA337 - Kinh Lục Ưu Hành (<span class="han">六憂行</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu ưu hành. Đó là, này các Tỳ-kheo, nếu mắt thấy sắc, mà ưu tiến hành nơi sắc xứ đó. Tai đối với thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, mà ưu tiến hành nơi pháp xứ này, các Tỳ-kheo gọi đó là sáu ưu hành.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 337 - T99 0093a05–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa337/vi/tue_sy-thang" target="_blank" rel="noopener">sa337/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 337 - T99 0093a05–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa337/vi/tue_sy-thang" target="_blank" rel="noopener">sa337/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA338 - Kinh Lục Xả Hành (<span class="han">六捨行</span>)
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu xả hành. Đó là, này các Tỳ-kheo, khi mắt thấy sắc, xả tiến hành nơi sắc xứ này. Tai đối với thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp cũng vậy, xả tiến hành nơi pháp xứ này, thì đó gọi là sáu hành xả của Tỳ-kheo.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 338 - T99 0093a11–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa338/vi/tue_sy-thang" target="_blank" rel="noopener">sa338/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 338 - T99 0093a11–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa338/vi/tue_sy-thang" target="_blank" rel="noopener">sa338/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA339 - Kinh Lục Thường Hành (1) (<span class="han">六常行</span>)
@@ -93,7 +93,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu thường hành. Đó là, nếu Tỳ-kheo mắt thấy sắc, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí. Tai đối với âm thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí, thì đó gọi là sáu thường hành của Tỳ-kheo.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 339 - T99 0093a17–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa339/vi/tue_sy-thang" target="_blank" rel="noopener">sa339/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 339 - T99 0093a17–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa339/vi/tue_sy-thang" target="_blank" rel="noopener">sa339/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA340 - Kinh Lục Thường Hành (2) (<span class="han">六常行</span>)
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có sáu thường hành. Đó là, nếu Tỳ-kheo mắt thấy sắc, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí. Tai đối với thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí.</p>
 <p class="viet">“Tỳ-kheo thành tựu sáu thường hành này, là điều thế gian khó làm được.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 340 - T99 0093a23–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa340/vi/tue_sy-thang" target="_blank" rel="noopener">sa340/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 340 - T99 0093a23–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa340/vi/tue_sy-thang" target="_blank" rel="noopener">sa340/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA341 - Kinh Lục Thường Hành (3) (<span class="han">六常行</span>)
@@ -119,7 +119,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có sáu thường hành. Đó là, nếu Tỳ-kheo mắt thấy sắc, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí. Tai đối với thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí.</p>
 <p class="viet">“Nếu Tỳ-kheo nào thành tựu sáu pháp thường hành này, là điều thế gian khó làm được, thì người này đáng được phụng sự, cung kính, cúng dường, là ruộng phước vô thượng của thế gian.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 341 - T99 0093b01–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa341/vi/tue_sy-thang" target="_blank" rel="noopener">sa341/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 341 - T99 0093b01–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa341/vi/tue_sy-thang" target="_blank" rel="noopener">sa341/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA342 - Kinh Lục Thường Hành (4) (<span class="han">六常行</span>)
@@ -133,7 +133,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có Tỳ-kheo nào thành tựu được sáu pháp thường hành này, thì nên biết đó là Xá-lợi-phất v.v… Tỳ-kheo Xá-lợi-phất khi mắt thấy sắc, an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí. Tai đối với thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, mà an trụ với tâm xả, thấy không khổ, không lạc, chánh niệm, chánh trí.</p>
 <p class="viet">“Tỳ-kheo Xá-lợi-phất thành tựu sáu pháp thường hành mà thế gian khó làm được, nên xứng đáng được phụng sự, cung kính, cúng dường, là ruộng phước vô thượng của thế gian.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 342 - T99 0093b09–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa342/vi/tue_sy-thang" target="_blank" rel="noopener">sa342/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 342 - T99 0093b09–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa342/vi/tue_sy-thang" target="_blank" rel="noopener">sa342/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Vui, buồn, dửng dưng đều khởi lên qua sáu căn. Thường hành là giữ được chánh niệm ngay giữa những cảm xúc ấy.

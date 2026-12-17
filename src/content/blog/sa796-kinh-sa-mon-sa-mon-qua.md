@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có pháp Sa-môn và quả Sa-môn. Hãy lắng nghe và suy nghĩ cho kỹ, Ta sẽ vì các ông mà nói:</p>
-<span class="kinh-cite">SA 796 - T99 0205b16–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa796/vi/tue_sy-thang" target="_blank" rel="noopener">sa796/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 796 - T99 0205b16–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa796/vi/tue_sy-thang" target="_blank" rel="noopener">sa796/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tám Thánh đạo và bốn quả - SA 796 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「有沙門法及沙門果。諦聽，善思，當為汝說。何等為沙門法？謂八聖道——正見乃至正定。何等為沙門果？謂須陀洹果、斯陀含果、阿那含果、阿羅漢果。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu sa-môn pháp cập sa-môn quả. Đế thính, thiện tư, đương vị nhữ thuyết. Hà đẳng vi sa-môn pháp? Vị bát thánh đạo — — chánh kiến nãi chí chánh định. Hà đẳng vi sa-môn quả? Vị Tu-đà-hoàn quả, Tư-đà-hàm quả, A-na-hàm quả, A-la-hán quả.”</p>
 <p class="viet">“Những gì là pháp Sa-môn? Đó là tám Thánh đạo, từ chánh kiến… cho đến chánh định. Những gì là quả Sa-môn? Đó là quả Tu-đà-hoàn, quả Tư-đà-hàm, quả A-na-hàm và quả A-la-hán.”</p>
-<span class="kinh-cite">SA 796 - T99 0205b16–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa796/vi/tue_sy-thang" target="_blank" rel="noopener">sa796/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 796 - T99 0205b16–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa796/vi/tue_sy-thang" target="_blank" rel="noopener">sa796/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 796 - T99 0205b20–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa796/vi/tue_sy-thang" target="_blank" rel="noopener">sa796/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 796 - T99 0205b20–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa796/vi/tue_sy-thang" target="_blank" rel="noopener">sa796/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

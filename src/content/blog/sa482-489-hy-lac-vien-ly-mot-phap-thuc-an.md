@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Đúng thế, đúng thế! Nếu Thánh đệ tử học để thành tựu và tự thân tác chứng hỷ lạc do viễn ly, sở đắc viễn ly năm pháp và phải tu tập viên mãn năm pháp.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 482 - T99 0122c25–0123a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa482/vi/tue_sy-thang" target="_blank" rel="noopener">sa482/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 482 - T99 0122c25–0123a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa482/vi/tue_sy-thang" target="_blank" rel="noopener">sa482/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA483 - Có thực vị và không thực vị
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là vô thực giải thoát? Hành cùng đi với vô sắc.</p>
 <p class="viet">“Thế nào là giải thoát vừa không thực vị vừa có thực vị? Tỳ-kheo kia, giải thoát với tâm không nhiễm tham dục, không nhiễm sân nhuế, ngu si. Đó gọi là giải thoát vừa không thực vị vừa có thực vị.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 483 - T99 0123a24–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123a24–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đức Phật phân biệt niệm, lạc, xả và giải thoát, mỗi thứ đều có loại có thực vị (còn nhiễm), loại không thực vị và loại vượt hẳn hơn cả. Cao nhất là giải thoát của tâm không còn nhiễm tham dục, sân nhuế, ngu si.
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-nan nói với Tôn giả Bạt-đà-la:</p>
 <p class="viet">“Có nhiều người thấy như vậy, nói như vậy; vậy thì Tôn giả cũng giống họ, đâu có khác gì? Tôi dùng phương tiện hỏi Tôn giả, Tôn giả hãy lắng nghe, tôi sẽ vì Tôn giả mà nói. Theo như cái được quán sát này, mà lần lượt diệt tận các lậu, đó mới gọi là cái thấy đệ nhất. Theo như điều được nghe mà lần lượt diệt tận các lậu, đó mới gọi là cái nghe đệ nhất. Theo như lạc được phát sanh mà lần lượt diệt tận các lậu, đó mới gọi là lạc đệ nhất. Theo như điều được tưởng mà lần lượt diệt tận các lậu, đó mới gọi là tưởng đệ nhất. Như thực quán sát, lần lượt diệt tận các lậu, thì đó mới gọi là hữu đệ nhất.”</p>
 <p class="viet">Bấy giờ, hai vị Chánh sĩ sau khi bàn luận xong, đứng dậy cáo từ.</p>
-<span class="kinh-cite">SA 484 - T99 0123b21–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa484/vi/tue_sy-thang" target="_blank" rel="noopener">sa484/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 484 - T99 0123b21–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa484/vi/tue_sy-thang" target="_blank" rel="noopener">sa484/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA485 - Vua Bình-sa hỏi Tôn giả Ưu-đà-di về các thọ
@@ -133,7 +133,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có người nói: ‘Chỉ có những xứ này, cho đến, Phi tưởng phi phi tưởng là cực lạc, không còn chỗ nào khác.’ Như vậy cũng lại không đúng. Vì sao? Vì còn có cái lạc thù thắng hơn những nơi này nữa. Đó là gì? Tỳ-kheo vượt qua tất cả Phi tưởng phi phi tưởng nhập xứ, tưởng thọ diệt, tự thân tác chứng thành tựu; đó là cái lạc thù thắng hơn cái lạc trên.</p>
 <p class="viet">“Nếu có kẻ xuất gia dị học nói: ‘Sa-môn Thích tử chỉ nói đến tưởng thọ diệt và cho là đã đến chỗ tận cùng của lạc’, điều này không đúng. Vì sao? Vì đây không phải là danh nghĩa thọ lạc mà Thế Tôn đã nói. Danh nghĩa thọ lạc mà Thế Tôn nói là, như nói: ‘Này Ưu-đà-di, có bốn thứ lạc. Những gì là bốn? Đó là lạc ly dục, lạc viễn ly, lạc tịch diệt và lạc Bồ-đề.’”</p>
 <p class="viet">Phật nói kinh này xong, Ưu-đà-di và vua Bình-sa nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 485 - T99 0123c22–0124b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0123c22–0124b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Vua Bình-sa hỏi Thế Tôn nói bao nhiêu thọ; Tôn giả Ưu-đà-di nói ba, có người lại nói hai. Đức Phật dạy cả hai đều đúng tùy theo pháp môn, rồi nói các mức lạc từ lạc ngũ dục lên đến bốn thứ lạc: ly dục, viễn ly, tịch diệt và Bồ-đề.
@@ -148,7 +148,7 @@ Vua Bình-sa hỏi Thế Tôn nói bao nhiêu thọ; Tôn giả Ưu-đà-di nói
 <p class="viet">“Nếu đối với một pháp, mà sanh chân chánh nhàm tởm, không ưa, xả bỏ, sẽ chứng đắc lậu tận. Đó là, tất cả chúng sanh do thức ăn mà tồn tại.</p>
 <p class="viet">“Lại có hai pháp, đó là danh và sắc. Lại có ba pháp, đó là ba thọ. Lại có bốn pháp, đó là bốn thực. Lại có năm pháp, đó là năm thọ ấm. Lại có sáu pháp, đó là sáu nội, ngoại nhập xứ. Lại có bảy pháp, đó là bảy thức trụ. Lại có tám pháp, đó là tám pháp thế gian. Lại có chín pháp, đó là chín chỗ cư ngụ của chúng sanh. Lại có mười pháp, đó là mười nghiệp. Đối với mười pháp này, thật sự nhàm tởm, không ưa, xả bỏ, sẽ đến chỗ tận cùng mé khổ và giải thoát khỏi khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 486 - T99 0124b19–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa486/vi/tue_sy-thang" target="_blank" rel="noopener">sa486/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 486 - T99 0124b19–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa486/vi/tue_sy-thang" target="_blank" rel="noopener">sa486/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA488 - Kinh Nhất Pháp (2) (<span class="han">一法</span>)
@@ -161,7 +161,7 @@ Vua Bình-sa hỏi Thế Tôn nói bao nhiêu thọ; Tôn giả Ưu-đà-di nói
 <p class="viet">“Nếu đối với một pháp, mà quán sát vô thường, quán sát biến đổi, quán sát ly dục, quán sát diệt tận, quán sát xả ly, sẽ tận trừ các lậu hoặc. Đó là, tất cả chúng sanh do thức ăn mà tồn tại.</p>
 <p class="viet">“Lại có hai pháp, đó là danh và sắc. Lại có ba pháp, đó là ba thọ. Lại có bốn pháp, đó là bốn thực. Lại có năm pháp, đó là năm thọ ấm. Lại có sáu pháp, đó là sáu nội, ngoại nhập xứ. Lại có bảy pháp, đó là bảy thức trụ. Lại có tám pháp, đó là tám pháp thế gian. Lại có chín pháp, đó là chín chỗ cư ngụ của chúng sanh. Lại có mười pháp, đó là mười nghiệp. Đối với mười pháp này, chân chánh quán sát vô thường, quán sát biến đổi, quán sát ly dục, quán sát diệt tận, quán sát xả ly, sẽ diệt trừ hết các lậu.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 488 - T99 0124c11–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa488/vi/tue_sy-thang" target="_blank" rel="noopener">sa488/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 488 - T99 0124c11–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa488/vi/tue_sy-thang" target="_blank" rel="noopener">sa488/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA489 - Kinh Nhất Pháp (3) (<span class="han">一法</span>)
@@ -174,7 +174,7 @@ Vua Bình-sa hỏi Thế Tôn nói bao nhiêu thọ; Tôn giả Ưu-đà-di nói
 <p class="viet">“Nếu đối với một pháp, mà quán sát vô thường, quán sát biến đổi, quán sát ly dục, quán sát diệt tận, quán sát xả ly, sẽ đến chỗ tận cùng của mé khổ và giải thoát khỏi khổ. Đó là, tất cả chúng sanh do thức ăn mà tồn tại.</p>
 <p class="viet">“Lại có hai pháp, đó là danh và sắc. Lại có ba pháp, đó là ba thọ. Lại có bốn pháp, đó là bốn thực. Lại có năm pháp, đó là năm thọ ấm. Lại có sáu pháp, đó là sáu nội, ngoại nhập xứ. Lại có bảy pháp, đó là bảy thức trụ. Lại có tám pháp, đó là tám pháp thế gian. Lại có chín pháp, đó là chín chỗ ở của chúng sanh. Lại có mười pháp, đó là mười nghiệp. Đối với mười pháp này, chân chánh quán sát vô thường, quán sát biến đổi, quán sát ly dục, quán sát diệt tận, quán sát xả ly, sẽ đến chỗ tận cùng của mé khổ và giải thoát khỏi khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 489 - T99 0124c23–0125a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa489/vi/tue_sy-thang" target="_blank" rel="noopener">sa489/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 489 - T99 0124c23–0125a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa489/vi/tue_sy-thang" target="_blank" rel="noopener">sa489/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đếm từ một đến mười: thức ăn, danh sắc, ba thọ, bốn thực, năm uẩn... Kinh dùng cách đếm để giúp người nghe dễ nhớ.

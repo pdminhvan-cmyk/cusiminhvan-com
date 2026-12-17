@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, trạo cử, điệu mạn, vô minh.</p>
 <p class="viet">“Giống như người làm ruộng, cuối hạ đầu thu, cày đất cho sâu, làm sạch hết cỏ. Cũng vậy, Tỳ-kheo, tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
-<span class="kinh-cite">SA 270 - T99 0070c03–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 270 - T99 0070c03–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các ví dụ: cắt cỏ, quả rụng, lầu gác - SA 270 ¶4-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo, như người cắt cỏ, tay cầm ngọn cỏ, đưa lên và giũ sạch, tất cả cỏ khô héo đều rơi rớt hết và lấy được những cọng cỏ dài. Cũng vậy, Tỳ-kheo tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
 <p class="viet">“Giống như trái Am-la bám lơ lửng trên cây; một cơn gió mạnh thổi qua cành, quả rụng xuống. Cũng vậy, tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
 <p class="viet">“Giống như bên trong lầu gác là nơi chứa các loại gỗ ván quí, bền chắc, để gìn giữ không cho thất lạc. Cũng vậy, tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
-<span class="kinh-cite">SA 270 - T99 0070c07–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 270 - T99 0070c07–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dấu chân voi, biển cả, mặt trời, Chuyển luân vương - SA 270 ¶7-10</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Giống như tất cả các sông ngòi ở thế gian này đều đổ vào biển cả. Biển cả là hơn hết, vì nó dung nạp tất cả. Cũng vậy, tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
 <p class="viet">“Giống như mặt trời xuất hiện, có thể phá tan mọi sự tối tăm của thế gian. Cũng vậy, tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
 <p class="viet">“Giống như Chuyển luân Thánh vương, so với các tiểu vương là tối thượng, tối thắng. Cũng vậy, tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh.</p>
-<span class="kinh-cite">SA 270 - T99 0070c15–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 270 - T99 0070c15–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cách tu tưởng vô thường - SA 270 ¶11-12</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Vân hà tu vô thường tưởng, tu tập đa tu tập, năng đoạn nhất thiết dục ái, sắc ái, vô sắc ái, điệu, mạn, vô minh? Nhược Tỳ-kheo ư không lộ địa, nhược lâm thụ gian, thiện chánh tư duy, quán sát sắc vô thường, thọ, tưởng, hành, thức vô thường. Như thị tư duy, đoạn nhất thiết dục ái, sắc ái, vô sắc ái, điệu, mạn, vô minh. Sở dĩ giả hà? Vô thường tưởng giả, năng kiến lập vô ngã tưởng, thánh đệ tử trú vô ngã tưởng, tâm ly ngã mạn, thuận đắc Niết-bàn.”</p>
 <p class="viet">“Tỳ-kheo, làm thế nào để tu tập tưởng vô thường, tu tập nhiều, có thể dứt trừ tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh?</p>
 <p class="viet">“Nếu Tỳ-kheo ở chỗ đồng trống hay ở trong rừng cây, mà khéo tư duy chân chánh, quán sát sắc là vô thường; thọ, tưởng, hành, thức vô thường; tư duy như thế thì dứt hết tất cả dục ái, sắc ái, vô sắc ái, điệu mạn, vô minh. Vì sao? Vì nếu người nào tu tập được tưởng vô thường, thì có thể tu tập được tưởng vô ngã. Thánh đệ tử an trú ở tưởng vô ngã, tâm lìa ngã mạn, tùy thuận chứng đắc Niết-bàn.”</p>
-<span class="kinh-cite">SA 270 - T99 0070c25–0071a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 270 - T99 0070c25–0071a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 270 - T99 0071a02–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 270 - T99 0071a02–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa270/vi/tue_sy-thang" target="_blank" rel="noopener">sa270/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

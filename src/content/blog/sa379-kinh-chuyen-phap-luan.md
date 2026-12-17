@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo năm vị Tỳ-kheo:</p>
 <p class="viet">“Đây là Khổ Thánh đế, là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác. Đây là Khổ tập, Khổ diệt, Khổ diệt đạo tích Thánh đế, là vốn pháp chưa từng nghe, khi được tư duy chân chánh, thì phát sanh nhãn, trí, minh, giác.</p>
-<span class="kinh-cite">SA 379 - T99 0103c14–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0103c14–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chuyển thứ hai: biết, đoạn, chứng, tu - SA 379 ¶3-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đây là Khổ tập Thánh đế đã biết, cần phải đoạn, là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác.</p>
 <p class="viet">“Lại nữa, đây là Khổ diệt Thánh đế đã biết, cần phải tác chứng; là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác.</p>
 <p class="viet">“Lại nữa, đây là Khổ diệt đạo tích Thánh đế đã biết, cần phải tu, là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác.</p>
-<span class="kinh-cite">SA 379 - T99 0103c17–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0103c17–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chuyển thứ ba: đã biết, đã đoạn, đã chứng, đã tu - SA 379 ¶7-10</div><div class="kinh-body">
@@ -58,14 +58,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, đây là Khổ tập Thánh đế đã biết, đã đoạn, đã xuất; là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác.</p>
 <p class="viet">“Lại nữa, đây là Khổ diệt Thánh đế đã biết, đã tác chứng, đã xuất; là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác.</p>
 <p class="viet">“Lại nữa, đây là Khổ diệt đạo tích Thánh đế đã biết, đã tu, đã xuất; là pháp vốn chưa từng nghe, khi được tư duy chân chánh, phát sanh nhãn, trí, minh, giác.</p>
-<span class="kinh-cite">SA 379 - T99 0103c24–0104a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0103c24–0104a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba chuyển mười hai hành và sự tự chứng giác ngộ - SA 379 ¶11</div><div class="kinh-body">
 <p class="han">「諸比丘！我於此四聖諦三轉十二行不生眼、智、明、覺者，我終不得於諸天、魔、梵、沙門、婆羅門聞法眾中，為解脫、為出、為離，亦不自證得阿耨多羅三藐三菩提。我已於四聖諦三轉十二行生眼、智、明、覺，故於諸天、魔、梵、沙門、婆羅門聞法眾中，得出、得脫，自證得成阿耨多羅三藐三菩提。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Ngã ư thử tứ thánh đế tam chuyển thập nhị hành bất sanh nhãn, trí, minh, giác giả, ngã chung bất đắc ư chư thiên, ma, phạn, sa-môn, Bà-la-môn văn pháp chúng trung, vi giải thoát, vi xuất, vi ly, diệc bất tự chứng đắc a-nậu-đa-la tam-miệu tam-bồ-đề. Ngã dĩ ư tứ thánh đế tam chuyển thập nhị hành sanh nhãn, trí, minh, giác, cố ư chư thiên, ma, phạn, sa-môn, Bà-la-môn văn pháp chúng trung, đắc xuất, đắc thoát, tự chứng đắc thành a-nậu-đa-la tam-miệu tam-bồ-đề.”</p>
 <p class="viet">“Này các Tỳ-kheo, đối với bốn Thánh đế này, với ba chuyển, mười hai hành, Ta nếu không sanh nhãn, sanh trí, sanh minh, sanh giác, thì ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng nghe pháp, Ta không bao giờ được coi là đã giải thoát, đã xuất ly và cũng không tự chứng đắc Vô thượng Chánh đẳng Chánh giác. Đối với bốn Thánh đế này, với ba chuyển, mười hai hành, Ta sanh nhãn, sanh trí, sanh minh, sanh giác; do đó, ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng nghe pháp, Ta đã đã giải thoát, đã xuất ly và tự chứng đắc Vô thượng Chánh đẳng Chánh giác.”</p>
-<span class="kinh-cite">SA 379 - T99 0104a02–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0104a02–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kiều-trần-như biết pháp - SA 379 ¶12-14</div><div class="kinh-body">
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Câu-lân bạch Phật:</p>
 <p class="viet">“Bạch Thiện Thệ, đã biết.”</p>
 <p class="viet">Vì Tôn giả Câu-lân đã biết pháp cho nên gọi là A-nhã Câu-lân.</p>
-<span class="kinh-cite">SA 379 - T99 0104a08–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0104a08–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chư thiên truyền vang tin chuyển pháp luân - SA 379 ¶15-19</div><div class="kinh-body">
@@ -92,7 +92,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Địa thần xướng lên xong, vọng đến các thần hư không, vua trời Tứ thiên, trời Tam thập tam, trời Diệm-ma, trời Đâu-suất-đà, trời Hóa lạc, trời Tha hóa tự tại, lần lượt truyền xướng, trong khoảnh khắc, lại vọng đến cõi Phạm thiên, nghe truyền vang âm thanh rằng:</p>
 <p class="viet">“Các Nhân giả, Đức Thế Tôn ở trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại đã ba lần chuyển pháp luân mười hai hành mà các Sa-môn, Bà-la-môn, chư Thiên, Ma, Phạm chưa từng chuyển, đem lại nhiều lợi ích, đem lại nhiều an lạc; vì lòng thương xót thế gian, bằng nghĩa lợi và sự hữu ích, làm lợi ích an vui cho trời, người, làm tăng thêm số chúng cõi trời, giảm bớt chúng A-tu-la.”</p>
 <p class="viet">Vì Thế Tôn ở trong trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại chuyển pháp luân, cho nên kinh này được gọi là kinh Chuyển pháp luân.</p>
-<span class="kinh-cite">SA 379 - T99 0104a13–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0104a13–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -101,7 +101,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 379 - T99 0104a28–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 379 - T99 0104a28–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa379/vi/tue_sy-thang" target="_blank" rel="noopener">sa379/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

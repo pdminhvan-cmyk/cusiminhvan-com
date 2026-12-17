@@ -41,7 +41,7 @@ Kinh mở đầu bằng nỗi đau của một người mẹ:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú di hy la quốc Am-la viên trung. Thời, hữu bà tứ tra Bà-la-môn ni, hữu lục tử tương tục mạng chung, niệm tử phát cuồng, loã hình bị phát, tùy lộ nhi tẩu, chí di hy la Am-la viên trung. Nhĩ thời, Thế Tôn vô lượng đại chúng vi nhiễu thuyết pháp, bà tứ tra Bà-la-môn ni dao kiến Thế Tôn, kiến dĩ, tức đắc bản tâm, tàm quý tu sỉ, liễm thân tồn tọa.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Am-la, tại nước Di-hy-la. Khi ấy, có thiếu phụ Bà-la-môn tên là Bà-tứ-tra, có sáu người con qua đời liên tiếp. Vì nhớ con nên phát cuồng, trần truồng, xõa tóc, cứ theo đường mà chạy, đến trong vườn Am-la, Di-hy-la. Bấy giờ, Thế Tôn đang thuyết pháp cho vô lượng đại chúng đang vây quanh. Từ xa, thiếu phụ Bà-la-môn Bà-tứ-tra trông thấy Thế Tôn. Vừa thấy, bỗng tỉnh tâm lại, thẹn thùng xấu hổ nép mình ngồi xổm xuống.</p>
-<span class="kinh-cite">SA 1178 - T99 0317b22–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1178 - T99 0317b22–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Tấm y của A-nan
@@ -52,7 +52,7 @@ Kinh mở đầu bằng nỗi đau của một người mẹ:
 <p class="han">爾時，世尊告尊者阿難：「取汝鬱多羅僧與彼婆四吒婆羅門尼，令著聽法。」尊者阿難即受佛教，取衣令著。時，婆羅門尼得衣著已，至於佛前，稽首禮佛，退坐一面。爾時，世尊為其說法，示、教、照、喜已，如佛常法，說法次第，乃至信心清淨，受三自歸，聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="viet">Bấy giờ, Thế Tôn bảo Tôn giả A-nan: “Lấy Uất-đa-la-tăng của ông đem cho thiếu phụ Bà-la-môn Bà-tứ-tra và bảo khoác vào để nghe pháp.” Tôn giả A-nan vâng lời Phật dạy, lấy y đưa cho bà khoác vào. Sau khi bà được y, mặc xong, đến trước Phật cúi đầu lễ Phật, ngồi lui qua một bên. Bấy giờ, Thế Tôn vì bà thuyết pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Như thường lệ, Đức Phật thuyết pháp theo thứ lớp cho đến khi tín tâm thanh tịnh, thọ tam tự quy.</p>
 <p class="viet">Sau khi nghe Phật thuyết pháp, bà hoan hỷ, tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1178 - T99 0317b27–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1178 - T99 0317b27–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Trước khi nói pháp, Phật cho bà một tấm y để che thân. Lòng từ bắt đầu từ việc rất cụ thể: giúp người đang khổ được an toàn và được tôn trọng.
@@ -81,7 +81,7 @@ Thời gian sau, nỗi mất mát lại đến. Người chồng ngạc nhiên v
 <p class="viet">Nay tôi cũng sẽ đến,<br>Vườn Am-la, Di-hy;<br>Đức Thế Tôn cũng sẽ,<br>Dạy bỏ khổ nhớ con.</p>
 <p class="viet">Ưu-bà-di lại nói kệ đáp:</p>
 <p class="viet">Nên quán Đẳng Chánh Giác,<br>Mềm mại thân sắc vàng;<br>Điều phục người khó điều,<br>Đưa khắp người qua bể.</p>
-<span class="kinh-cite">SA 1178 - T99 0317c04–0318a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1178 - T99 0317c04–0318a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Người chồng tìm đến Phật
@@ -93,7 +93,7 @@ Nghe vợ nói, người chồng tự mình tìm đến Phật:
 <p class="viet">Bấy giờ, Bà-la-môn liền sửa soạn xe cộ; rồi lên xe ngựa đến vườn Am-la, Di-hy. Từ xa trông thấy Thế Tôn, lòng tin vui tăng lên, đến trước Đại Sư. Khi ấy Đại Sư vì ông mà nói kệ, khai mở pháp nhãn cho ông, thấy khổ, tập, diệt, đạo, thẳng đến Niết-bàn. Ông liền thấy pháp, thành tựu hiện quán. Sau khi biết pháp rồi, xin được phép xuất gia. Ngay lúc đó Bà-la-môn liền được xuất gia và một mình ở chỗ yên tĩnh, tư duy… cho đến đắc A-la-hán.</p>
 <p class="viet">Thế Tôn đã ký thuyết là chờ vào đêm thứ ba, ông sẽ đắc tam minh. Sau khi đắc tam minh rồi, Đức Thế Tôn bảo ông, sai người đánh xe hãy đem xe về nhà, cho Ưu-bà-di Bà-tứ-tra biết, khởi phát lời tùy hỷ chúc mừng rằng:</p>
 <p class="viet">“Bà-la-môn đã đến gặp Thế Tôn; đã có được tín tâm thanh tịnh và kính thờ làm Thầy. Đại Sư liền vì ông thuyết pháp, vì ông mà khai mở pháp nhãn, ông đã thấy Khổ Thánh đế, Khổ tập, Khổ diệt và tám đường Hiền thánh an ổn thẳng đến Niết-bàn, thành tựu hiện quán. Sau khi biết pháp rồi, liền xin xuất gia và Thế Tôn đã ký thuyết là vào đêm thứ ba ông đắc tam minh đầy đủ.”</p>
-<span class="kinh-cite">SA 1178 - T99 0318a05–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1178 - T99 0318a05–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Cả nhà xuất gia
@@ -118,7 +118,7 @@ Kinh kết bằng một chuỗi chuyển hóa nối tiếp nhau:
 <p class="viet">Người đánh xe thưa:</p>
 <p class="viet">“Thưa bà Ưu-bà-di, nếu như vậy, sở nguyện của bà ắt sẽ thành tựu. Không bao lâu sẽ thấy bà Ưu-bà-di ít muốn, biết đủ, đắp y, mang bát, xin nhận những gì người ta bỏ đi mà ăn, cạo tóc mặc áo nhuộm. Đối với ấm, giới, nhập, đoạn trừ ái dục, xa lìa sự trói buộc của tham và dứt hết các hữu lậu.”</p>
 <p class="viet">Ông Bà-la-môn, người đánh xe, bà Ưu-bà-di Bà-tứ-tra và cô con gái là Tôn-đà-bàn-lê đều xuất gia, cứu cánh thoát khổ.</p>
-<span class="kinh-cite">SA 1178 - T99 0318a17–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1178 - T99 0318a17–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1178/vi/tue_sy-thang" target="_blank" rel="noopener">sa1178/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Từ một người mẹ suy sụp đến cả gia đình tìm thấy bình an. Kinh không nói nỗi đau biến mất ngay, mà cho thấy hiểu biết về vô thường dần dần giúp con người đứng vững trước mất mát.

@@ -36,7 +36,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有長壽童子，是樹提長者孫子，身嬰重病。</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Trúc, khu Ca-lan-đà tại thành Vương xá. Bấy giờ có đồng tử Trường Thọ là cháu gia chủ Thọ Đề thân mắc bệnh nặng.</p>
-<span class="kinh-cite">SA 1034 - T99 0270a19–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1034 - T99 0270a19–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đến thăm, dạy bốn bất hoại tịnh - SA 1034 ¶2-4</div><div class="kinh-body">
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cho nên, đồng tử, nên học như vầy: Hãy có tín thanh tịnh bất hoại đối với Phật. Hãy có tín thanh tịnh bất hoại đối với Pháp, Tăng và thành tựu Thánh giới. Nên học như vậy.”</p>
 <p class="viet">Đồng tử bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, như Thế Tôn đã nói về bốn bất hoại tịnh. Hiện tại con đều có. Con lúc nào cũng có tín thanh tịnh bất hoại đối với Phật; có tín thanh tịnh bất hoại đối với Pháp, Tăng và thành tựu Thánh giới.”</p>
-<span class="kinh-cite">SA 1034 - T99 0270a20–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1034 - T99 0270a20–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu minh phần tưởng - SA 1034 ¶5</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo đồng tử: “Nhữ đương y tứ bất hoại tịnh, ư thướng tu tập lục minh phân tưởng. Hà đẳng vi lục? Vị nhất thiết hành vô thường tưởng, vô thường khổ tưởng, khổ vô ngã tưởng, quán thực tưởng, nhất thiết thế gian bất khả lạc tưởng, tử tưởng.”</p>
 <p class="viet">Phật bảo đồng tử:</p>
 <p class="viet">“Ông nên y vào bốn bất hoại tịnh, để hướng lên tu tập sáu minh phần tưởng. Những gì là sáu? Quán tưởng tất cả hành là vô thường, quán tưởng vô thường là khổ, quán tưởng khổ là vô ngã, quán tưởng về thực, quán tưởng tất cả thế gian không gì đáng vui, quán tưởng về sự chết.”</p>
-<span class="kinh-cite">SA 1034 - T99 0270a28–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1034 - T99 0270a28–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nỗi lo cho ông nội - SA 1034 ¶6-8</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như Thế Tôn nói y vào bốn bất hoại tịnh để tu tập sáu minh phần tưởng. Hiện tại con đều có. Nhưng con tự nghĩ, sau khi chết, con không biết ông nội của con là gia chủ Thọ Đề sẽ thế nào?”</p>
 <p class="viet">Bấy giờ gia chủ Thọ Đề nói với đồng tử Trường Thọ:</p>
 <p class="viet">“Đối với ông, cháu đừng nghĩ đến. Hiện giờ cháu nên nghe Thế Tôn nói pháp, suy nghĩ và nhớ lấy, mới có thể được phước lợi, an vui, nhiêu ích lâu dài.”</p>
-<span class="kinh-cite">SA 1034 - T99 0270b02–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1034 - T99 0270b02–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán sáu tưởng, được ấn chứng - SA 1034 ¶9-10</div><div class="kinh-body">
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với tất cả hành con sẽ quán tưởng chúng là vô thường, quán tưởng vô thường là khổ, quán tưởng khổ là vô ngã, quán tưởng về thực, quán tưởng thế gian không gì đáng vui, quán tưởng về tử, lúc nào chúng cũng hiện hữu trước mặt.”</p>
 <p class="viet">Phật bảo đồng tử:</p>
 <p class="viet">“Hôm nay con đã tự ký thuyết quả Tư-đà-hàm.”</p>
-<span class="kinh-cite">SA 1034 - T99 0270b07–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1034 - T99 0270b07–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đồng tử Trường Thọ bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, xin thỉnh Ngài thọ thực tại nhà con.”</p>
 <p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời. Trường Thọ đồng tử liền cho sửa soạn đồ ăn thức uống tinh khiết, ngon lành, cung kính cúng dường. Thế Tôn thọ thực xong, vì đồng tử thuyết pháp, chỉ dạy, soi sáng, làm cho an vui, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1034 - T99 0270b11–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1034 - T99 0270b11–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1034/vi/tue_sy-thang" target="_blank" rel="noopener">sa1034/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

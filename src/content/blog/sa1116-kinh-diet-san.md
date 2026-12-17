@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ.</p>
 <p class="viet">Bấy giờ sáng sớm, Thiên đế Thích đi đến chỗ Phật, đảnh lễ dưới chân Phật. Do thần lực của Đế Thích, ánh sáng từ thân tỏa ra chiếu khắp tinh xá Kỳ thọ. Lúc này, Thích Đề-hoàn Nhân nói kệ hỏi Phật:</p>
 <p class="viet">Vì giết hại những gì,<br>Mà ngủ được an ổn?<br>Vì giết hại những gì,<br>Mà được không lo sợ?<br>Vì sát hại những gì,<br>Được Cù-đàm khen ngợi?</p>
-<span class="kinh-cite">SA 1116 - T99 0295b25–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1116/vi/tue_sy-thang" target="_blank" rel="noopener">sa1116/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1116 - T99 0295b25–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1116/vi/tue_sy-thang" target="_blank" rel="noopener">sa1116/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: hại sân nhuế - SA 1116 ¶4-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Hại sân nhuế, hung ác,<br>Mà ngủ được an ổn,<br>Hại sân nhuế, hung ác,<br>Tâm được không lo sợ.</p>
 <p class="viet">Sân nhuế là rắn độc,<br>Chủng tử khổ tìm tàng.</p>
 <p class="viet">Ta đã diệt chúng rồi,<br>Nên được không lo sợ,<br>Vì giống khổ đã diệt,<br>Nên được Hiền thánh khen.</p>
-<span class="kinh-cite">SA 1116 - T99 0295c01–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1116/vi/tue_sy-thang" target="_blank" rel="noopener">sa1116/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1116 - T99 0295c01–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1116/vi/tue_sy-thang" target="_blank" rel="noopener">sa1116/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，釋提桓因聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thích-đề-hoàn-nhân văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Sau khi Thích Đề-hoàn Nhân nghe những gì Phật dạy, hoan hỷ, tùy hỷ đảnh lễ lui ra.</p>
-<span class="kinh-cite">SA 1116 - T99 0295c07–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1116/vi/tue_sy-thang" target="_blank" rel="noopener">sa1116/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1116 - T99 0295c07–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1116/vi/tue_sy-thang" target="_blank" rel="noopener">sa1116/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

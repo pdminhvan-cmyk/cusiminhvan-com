@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên. Nhĩ thời, hữu dị Tỳ-kheo độc nhất tĩnh xử thiền tư. Như thị quán sát chư thọ. Vân hà thọ? Vân hà thọ tập? Vân hà thọ diệt? Vân hà thọ tập đạo tích? Vân hà thọ diệt đạo tích? Vân hà thọ vị? Vân hà thọ hoạn? Vân hà thọ ly?</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có Tỳ-kheo, một mình ở chỗ vắng vẻ, thiền tịnh, tư duy, quán sát các thọ như vầy: Thế nào là thọ? Thế nào là sự tập khởi của thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự tập khởi của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ? Thế nào là vị ngọt của thọ? Thế nào là sự tai hại của thọ? Thế nào là xuất ly thọ?</p>
-<span class="kinh-cite">SA 476 - T99 0121c14–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 476 - T99 0121c14–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đến hỏi Phật - SA 476 ¶2-3</div><div class="kinh-body">
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ Tỳ-kheo tòng thiền giác dĩ, nghệ Thế Tôn sở, kê thủ lễ túc, thoái trú nhất diện, bạch Phật ngôn: “Thế Tôn! Ngã độc nhất tĩnh xử thiền tư, quán sát chư thọ. Vân hà vi thọ? Vân hà thọ tập? Vân hà thọ diệt? Vân hà thọ tập đạo tích? Vân hà thọ diệt đạo tích? Vân hà thọ vị? Vân hà thọ hoạn? Vân hà thọ ly?”</p>
 <p class="viet">Bấy giờ, Tỳ-kheo này sau khi từ thiền tịnh tỉnh giấc, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con một mình ở nơi chỗ vắng thiền tịnh, tư duy, quán sát các thọ: Thế nào là thọ? Thế nào là sự tập khởi của thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự tập khởi của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ? Thế nào là vị ngọt của thọ? Thế nào là sự tai hại của thọ? Thế nào là sự xuất ly thọ?</p>
-<span class="kinh-cite">SA 476 - T99 0121c17–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 476 - T99 0121c17–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật dạy về ba thọ - SA 476 ¶4</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Hữu tam thọ — — lạc thọ, khổ thọ, bất khổ bất lạc thọ. Xúc tập thị thọ tập, xúc diệt thị thọ diệt. Nhược ư thọ ái lạc, tán thán, nhiễm trước, kiên trú, thị danh thọ tập đạo tích. Nhược ư thọ bất ái lạc, tán thán, nhiễm trước, kiên trú, thị danh thọ diệt đạo tích. Nhược thọ nhân duyên sanh lạc hỷ, thị danh thọ vị, nhược thọ vô thường biến dịch pháp, thị danh thọ hoạn. Nhược ư thọ đoạn dục tham, việt dục tham, thị danh thọ ly.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Có ba thọ: khổ thọ, lạc thọ, không khổ không lạc thọ. Khi xúc tập khởi thì thọ tập khởi, khi xúc diệt tận thì thọ diệt tận. Nếu đối với thọ mà ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự tập khởi của thọ. Nếu đối với thọ mà không ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự diệt tận của thọ. Hỷ lạc nếu do nhân duyên thọ mà sanh, đó gọi là vị ngọt của thọ. Nếu cảm thọ là vô thường, là pháp biến dịch, đó gọi đó là sự tai hại của thọ. Nếu đối với cảm thọ mà đoạn trừ dục tham, vượt qua dục tham, gọi đó là xuất ly thọ.”</p>
-<span class="kinh-cite">SA 476 - T99 0121c21–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 476 - T99 0121c21–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 476 - T99 0121c27–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 476 - T99 0121c27–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

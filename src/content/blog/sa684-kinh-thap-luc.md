@@ -27,14 +27,14 @@ Kinh số 684 thuộc quyển 26 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo, đối với sắc sanh tâm yểm ly, ly dục, diệt tận, không sanh khởi, giải thoát; đó gọi là A-la-ha Tam-miệu-tam Phật-đà. Đối với thọ, tưởng, hành, thức cũng nói như vậy. Lại, nếu Tỳ-kheo nào đối với sắc sanh tâm yểm ly, ly dục không sanh khởi, giải thoát; đó gọi là A-la-hán tuệ giải thoát. Đối với thọ, tưởng, hành, thức cũng nói như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, giữa Như Lai, Ứng Cúng, Đẳng Chánh Giác và A-la-hán tuệ giải thoát có những gì sai khác?”</p>
-<span class="kinh-cite">SA 684 - T99 0186b27–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0186b27–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 684 ¶4</div><div class="kinh-body">
 <p class="han">諸比丘白佛：「世尊是法根、法眼、法依，唯願為說，諸比丘聞已，當受奉行。」</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc của pháp, là mắt của pháp, là nơi y cứ của pháp, xin vì chúng con mà nói, các Tỳ-kheo sau khi nghe xong sẽ lãnh thọ, phụng hành.”</p>
-<span class="kinh-cite">SA 684 - T99 0186c03–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0186c03–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Người tìm ra đường và người đi theo đường
@@ -43,7 +43,7 @@ Kinh số 684 thuộc quyển 26 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="han">佛告比丘：「諦聽，善思，當為汝說。如來、應、等正覺者，先未聞法，能自覺知，現法自知，得三菩提，於未來世能說正法，覺諸聲聞，所謂四念處、四正斷、四如意足、五根、五力、七覺分、八聖道分，是名如來、應、等正覺。所未得法能得，未制梵行能制，能善知道、善說道，為眾將導，然後聲聞成就隨法隨道，樂奉大師教誡、教授，善於正法，是名如來應等正覺、阿羅漢慧解脫種種別異。</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ! Ta sẽ vì các ông mà nói. Như Lai, Ứng Cúng, Đẳng Chánh Giác đối với pháp trước kia chưa nghe, thì có thể tự giác tri, ngay trong đời hiện tại tự thân chứng ngộ, thành Chánh giác; đối với đời vị lai có thể giảng nói Chánh pháp, giác ngộ các Thanh văn; tức là, bốn Niệm xứ, bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác phần, tám Thánh đạo phần. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác đối với pháp chưa chứng đắc thì có thể sẽ chứng đắc; phạm hạnh chưa chế có thể chế; có thể khéo biết đạo, khéo nói đạo, vì chúng sanh mà dẫn đường. Sau đó, Thanh văn thành tựu tùy thuận pháp, tùy thuận đạo, vui thích vâng lời giáo giới, giáo thọ của Đại Sư, nên khéo thâm nhập Chánh pháp. Đó gọi là những sự sai khác giữa Như Lai, Ứng Cúng, Đẳng Chánh Giác và A-la-hán tuệ giải thoát.</p>
-<span class="kinh-cite">SA 684 - T99 0186c05–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0186c05–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Năm học lực và lực thứ nhất
@@ -53,7 +53,7 @@ Kinh số 684 thuộc quyển 26 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">“Lại nữa, có năm học lực, mười lực Như Lai.</p>
 <p class="viet">“Những gì là học lực? Đó là tín lực, tinh tấn lực, niệm lực, định lực, tuệ lực.</p>
 <p class="viet">“Những gì là mười lực của Như Lai? Như Lai biết như thật về xứ, phi xứ, đó gọi là lực thứ nhất của Như Lai. Nếu thành tựu lực này, thì Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng, rống lên tiếng rống sư tử.</p>
-<span class="kinh-cite">SA 684 - T99 0186c14–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0186c14–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lực thứ hai đến thứ bảy
@@ -66,7 +66,7 @@ Kinh số 684 thuộc quyển 26 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">“Lại nữa, Như Lai biết như thật về tất cả mọi ý giải của chúng sanh; đó gọi là lực thứ năm của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
 <p class="viet">“Lại nữa, Như Lai biết như thật về tất cả các giới loại khác nhau của thế gian chúng sanh; đó gọi là lực thứ sáu của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
 <p class="viet">“Lại nữa, Như Lai biết như thật về tất cả chí xứ đạo, đó gọi là lực thứ bảy của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
-<span class="kinh-cite">SA 684 - T99 0186c19–0187a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0186c19–0187a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Ba lực sau cùng: túc mạng, thiên nhãn, lậu tận
@@ -76,7 +76,7 @@ Kinh số 684 thuộc quyển 26 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">“Lại nữa, Như Lai biết như thật về túc mạng, nhớ những sự khác nhau trong đời sống, từ một đời cho đến trăm, ngàn đời, từ một kiếp cho đến trăm, ngàn kiếp; Ta bấy giờ sanh vào chủng tộc như vậy, dòng họ như vậy, tên như vậy, ăn như vậy, cảm giác khổ lạc như vậy, tuổi thọ như vậy, sống lâu như vậy, mạng sống chấm dứt như vậy; ở chỗ kia Ta chết đi, ở chỗ này sanh ra, chỗ này sanh ra, chỗ kia chết đi, hành như vậy, nhân như vậy, phương như vậy; đó gọi là lực thứ tám của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
 <p class="viet">“Lại nữa, Như Lai bằng thiên nhãn hơn mắt người thường, thấy chúng sanh lúc sanh lúc chết, đẹp, xấu, thua, hơn, hướng về đường ác, hướng về đường thiện, theo nghiệp mà thọ báo, tất cả biết như thật; chúng sanh này do nghiệp ác của thân thành tựu, do nghiệp ác của miệng, ý thành tựu, hủy báng Hiền thánh, sẽ mắc nghiệp tà kiến, vì nhân duyên này, sau khi thân hoại mạng chung, sẽ đọa vào đường ác, sanh vào trong địa ngục; chúng sanh này, thân làm việc thiện, miệng, ý làm việc thiện, không hủy báng Hiền thánh, sẽ lãnh nghiệp chánh kiến, vì nhân duyên này, sau khi thân hoại mạng chung, sẽ sanh về đường thiện cõi trời; tất cả biết như thật; đó gọi là lực thứ chín của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
 <p class="viet">“Lại nữa, Như Lai đã dứt sạch các lậu, tâm giải thoát vô lậu, tuệ giải thoát, hiện tại tự chứng tri, thân tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh kiếp sau nữa.’ Đó gọi là lực thứ mười của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
-<span class="kinh-cite">SA 684 - T99 0187a10–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0187a10–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Kinh số 684 thuộc quyển 26 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thử thập lực, duy Như Lai thành tựu, thị danh Như Lai dữ thanh văn chủng chủng sai biệt.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">“Mười lực này chỉ có Như Lai mới thành tựu. Đó chính là những sự khác biệt giữa Như Lai và Thanh văn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 684 - T99 0187b04–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0187b04–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

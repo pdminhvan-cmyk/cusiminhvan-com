@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta không tranh luận với thế gian. Thế gian tranh luận với Ta. Vì sao vậy? Tỳ-kheo, nếu người nào nói đúng pháp, thì người ấy không tranh luận với thế gian.</p>
 <p class="viet">“Những gì người trí thế gian nói có, Ta cũng nói có. Thế nào là người trí thế gian nói có, Ta cũng nói có? Tỳ-kheo, sắc là vô thường, khổ, là pháp biến dịch; người trí thế gian nói có, Ta cũng nói có. Cũng vậy, thọ, tưởng, hành, thức là vô thường, khổ, là pháp biến dịch; người trí thế gian nói có, thì Ta cũng nói có.</p>
 <p class="viet">“Những gì người trí thế gian nói không, Ta cũng nói không. Thế nào là người trí thế gian nói không, Ta cũng nói không? Tỳ-kheo, sắc thường hằng, không biến dịch, tồn tại mãi mãi, là điều người trí thế gian nói là không, thì Ta cũng nói là không. Cũng vậy, thọ, tưởng, hành, thức là thường hằng, không biến dịch, tồn tại mãi mãi; là điều người trí nói không, thì Ta cũng nói không. Đó gọi là người trí thế gian nói không, Ta cũng nói không.</p>
-<span class="kinh-cite">SA 37 - T99 0008b16–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa37/vi/tue_sy-thang" target="_blank" rel="noopener">sa37/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 37 - T99 0008b16–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa37/vi/tue_sy-thang" target="_blank" rel="noopener">sa37/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp thế gian Ta tự chứng mà kẻ mù không thấy - SA 37 ¶5-7</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo, có những pháp thế gian, ở trong thế gian, Ta đã tự chứng tri, tự giác ngộ, rồi vì mọi người mà phân biệt, giảng nói, hiển thị, nhưng những kẻ mù không có mắt trong thế gian đã không biết, không thấy, đó không phải là lỗi của Ta.</p>
 <p class="viet">“Tỳ-kheo, những gì là pháp thế gian ở trong thế gian mà Ta đã tự chứng tri, tự giác ngộ, rồi vì mọi người phân biệt, giảng nói, hiển hiện, nhưng những kẻ mù không mắt, không biết không thấy? Tỳ-kheo, đó là, sắc là pháp vô thường, khổ, biến dịch, nó là pháp thế gian ở trong thế gian. Cũng vậy, thọ, tưởng, hành, thức là vô thường, khổ, là pháp thế gian ở trong thế gian.</p>
 <p class="viet">“Tỳ-kheo, đó là pháp thế gian ở trong thế gian, mà Ta đã tự chứng tri, đã tự giác ngộ, rồi vì mọi người phân biệt, giảng nói, hiển hiện, nhưng những kẻ mù không mắt, không biết, không thấy. Đối với những kẻ mù, không mắt, không biết, không thấy kia, Ta làm gì được.”</p>
-<span class="kinh-cite">SA 37 - T99 0008b28–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa37/vi/tue_sy-thang" target="_blank" rel="noopener">sa37/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 37 - T99 0008b28–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa37/vi/tue_sy-thang" target="_blank" rel="noopener">sa37/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 37 - T99 0008c06–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa37/vi/tue_sy-thang" target="_blank" rel="noopener">sa37/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 37 - T99 0008c06–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa37/vi/tue_sy-thang" target="_blank" rel="noopener">sa37/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

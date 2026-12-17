@@ -45,7 +45,7 @@ Kinh mở đầu tại tinh xá Kim Sư, khi Phật hỏi gia chủ Thuần-đà
 <p class="viet">“Hiện tại, ông ưa thích tịnh hạnh của những Sa-môn, Bà-la-môn nào?”</p>
 <p class="viet">Thuần-đà bạch Phật:</p>
 <p class="viet">“Có Sa-môn, Bà-la-môn thờ phụng nước, thờ Tỳ-thấp-ba Thiên, cầm trượng, bình nước, thường rửa sạch tay mình. Vị Chánh sĩ như vậy thường khéo nói pháp rằng: ‘Này thiện nam, vào ngày mười lăm mỗi tháng dùng mạt vụn hồ-ma và am-ma-la để gội tóc, tu hành trai pháp, mặc đồ mới sạch, đeo tràng hoa dài, lụa trắng, nằm lên trên đất trét phân bò. Này thiện nam, sáng mai dậy sớm lấy tay sờ đất và nói như vầy: ‘Đất này trong sạch. Ta cũng sạch như vậy’. Tay cầm cục phân trâu cùng nắm một nắm cỏ tươi, miệng nói: ‘Cái này trong sạch. Ta cũng trong sạch như vậy.’ Nếu ai như vậy thì được thấy là trong sạch. Nếu ai không như vậy, hoàn toàn không trong sạch’. Bạch Thế Tôn, Sa-môn, Bà-la-môn nào, nếu trong sạch như vậy thì đáng cho con kính ngưỡng.”</p>
-<span class="kinh-cite">SA 1039 - T99 0271b02–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1039/vi/tue_sy-thang" target="_blank" rel="noopener">sa1039/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1039 - T99 0271b02–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1039/vi/tue_sy-thang" target="_blank" rel="noopener">sa1039/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Pháp đen, báo ứng đen
@@ -68,7 +68,7 @@ Phật không bàn chuyện nghi lễ đúng sai mà chuyển sự chú ý sang 
 <p class="viet">“Không lìa bỏ tham lam; đối với tài vật người khác khởi tham dục, nói rằng ‘Nếu ta có vật này thì rất tốt’.</p>
 <p class="viet">“Không xả bỏ sân nhuế tệ ác; trong tâm suy nghĩ, chúng sanh kia đáng bị trói, đáng bị roi vọt, gậy gộc, đáng giết, muốn cho nó khó sống.</p>
 <p class="viet">“Không bỏ tà kiến; điên đảo thấy như vầy: ‘Không có bố thí, không có quả báo, không có phước, không có điều thiện điều ác, không có nghiệp thiện ác và quả báo, không có đời này, đời khác, không có cha mẹ, không có chúng sanh hóa sanh; thế gian không có A-la-hán, không có các vị chánh hành, chánh hướng mà trong đời này hay đời khác tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Này Thuần-đà, đó gọi là pháp đen, báo ứng đen, bất tịnh, quả bất tịnh, gánh nặng chúc xuống… cho đến cầm lấy hay không cầm lấy tất cả đều bất tịnh.</p>
-<span class="kinh-cite">SA 1039 - T99 0271b14–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1039/vi/tue_sy-thang" target="_blank" rel="noopener">sa1039/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1039 - T99 0271b14–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1039/vi/tue_sy-thang" target="_blank" rel="noopener">sa1039/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phần về lời nói rất chi tiết: nói dối, nói hai lưỡi, nói lời thô, nói thêu dệt. Bốn trong mười điều ác là về lời nói, điều rất đáng nghĩ trong thời bình luận trên mạng.
@@ -84,7 +84,7 @@ Phật kết lại bằng chiều ngược lại:
 <p class="viet">“Thuần-đà, thế nào là pháp trắng, báo ứng trắng, đến, sờ hay không sờ, thì cũng được thanh tịnh?</p>
 <p class="viet">“Đó là, có nghĩa là người không sát sanh, lìa bỏ sát sanh, bỏ đao trượng, biết hổ thẹn, thương xót nghĩ đến tất cả chúng sanh. Không trộm cướp, lìa bỏ trộm cướp, vật cho thì lấy, không cho không lấy, tâm sạch không tham. Lìa tà dâm hoặc đối người được cha mẹ bảo hộ,… cho đến người trao vòng hoa đều không cưỡng bức, làm chuyện tà dâm. Lìa nói dối, căn cứ vào sự thật mà nói. Xa lìa nói hai lưỡi, không đi đến chỗ này nói chuyện chỗ kia, đến chỗ kia nói chuyện chỗ này, phá hoại lẫn nhau; đã bị ly gián nên làm hòa hợp, đã hòa hợp nên tùy hỷ. Xa lìa ác khẩu, không thô rắn, những lời nói ra khiến nhiều người ưa thích. Tránh lời nói hư hoại, nói lời chân thật, nói đúng lúc, nói đúng sự thật, nói có ý nghĩa, nói như pháp, nói chánh kiến. Lìa tham dục, đối với của cải, đồ vật người khác không tưởng là của mình mà sanh tham đắm. Lìa sân nhuế, không nghĩ đến việc đánh đập, bắt trói, giết hại, gây các tai nạn. Thành tựu chánh kiến, không thấy điên đảo, nói có bố thí, có quả báo, có phước, có quả báo thiện hạnh, ác hạnh, có đời này, có cha mẹ, có chúng sanh hóa sanh, trong đời có A-la-hán, ngay trong đời này hay đời khác mà hiện tại tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Này Thuần-đà, đó gọi là pháp trắng, báo ứng trắng, đến, sờ hay không sờ, thì cũng được thanh tịnh.”</p>
 <p class="viet">Sau khi gia chủ Thuần-đà nghe những gì Phật dạy, hoan hỷ, tùy hỷ đảnh lễ ra về.</p>
-<span class="kinh-cite">SA 1039 - T99 0271c18–0272a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1039/vi/tue_sy-thang" target="_blank" rel="noopener">sa1039/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1039 - T99 0271c18–0272a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1039/vi/tue_sy-thang" target="_blank" rel="noopener">sa1039/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu "sờ hay không sờ, thì cũng được thanh tịnh" là điểm nhấn: khi hành động đã trong sạch thì nghi thức không còn quyết định gì nữa.

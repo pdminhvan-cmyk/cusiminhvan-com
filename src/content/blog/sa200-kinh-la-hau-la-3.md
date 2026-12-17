@@ -26,7 +26,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả La-hầu-la đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Lành thay, Thế Tôn! Xin vì con mà nói pháp. Sau khi con nghe pháp, một mình con ở nơi thanh vắng, chuyên tinh tư duy, không buông lung. Sau khi sống một mình ở nơi thanh vắng, chuyên tinh tư duy, sống không buông lung, con sẽ tư duy về mục đích mà một thiện gia nam tử cạo bỏ râu tóc, chánh tín xuất gia học đạo, sống không gia đình, tu trì phạm hạnh, ngay trong đời này, tự tri tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 200 - T99 0051a16–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 200 - T99 0051a16–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lần một: hãy giảng năm thọ ấm
@@ -41,7 +41,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Ngươi nên vì người khác mà diễn nói năm thọ ấm.”</p>
 <p class="viet">Khi La-hầu-la nghe lời dạy của Phật rồi, sau đó vì người khác diễn nói về năm thọ ấm. Nói xong trở lại chỗ Phật, đảnh lễ dưới chân Phật, rồi đứng lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn con đã vì người khác nói về năm thọ ấm rồi, xin Thế Tôn vì con mà nói pháp. Sau khi con nghe pháp xong rồi sẽ ở một mình chuyên tinh suy nghĩ, sống không buông lung và… cho đến ‘tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 200 - T99 0051a23–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 200 - T99 0051a23–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lần hai: hãy giảng sáu nhập xứ
@@ -56,7 +56,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Ngươi nên vì người khác diễn nói về sáu nhập xứ.”</p>
 <p class="viet">Rồi, vào một lúc khác, La-hầu-la lại diễn nói sáu nhập xứ cho người khác nghe. Sau khi nói sáu nhập xứ xong, đi đến chỗ Đức Phật, đảnh lễ dưới chân, rồi đứng lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con đã vì người khác mà diễn nói sáu nhập xứ rồi. Xin Đức Thế Tôn vì con mà nói pháp. Sau khi con nghe pháp xong sẽ ở một mình nơi vắng vẻ, chuyên tinh suy nghĩ, sống không buông lung, … cho đến ‘tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 200 - T99 0051b02–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 200 - T99 0051b02–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lần ba: hãy giảng pháp Ni-đà-na
@@ -71,7 +71,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Ngươi nên vì người khác mà diễn nói pháp Ni-đà-na đi.”</p>
 <p class="viet">Rồi, vào môt lúc khác, La-hầu-la lại vì người khác nói đầy đủ pháp Ni-đà-na xong, đi đến chỗ Phật, đảnh lễ dưới chân, rồi đứng lui sang một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn vì con mà nói pháp, sau khi con nghe pháp xong, sẽ ở một mình nơi chỗ vắng chuyên tinh suy nghĩ, sống không buông lung, … cho đến ‘tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 200 - T99 0051b11–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 200 - T99 0051b11–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lần bốn: tự suy ngẫm
@@ -84,7 +84,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Bấy giờ, La-hầu-la vâng lời Phật dạy, như pháp đã nói, như pháp đã được nghe, suy nghĩ cân nhắc, quán sát nghĩa lý của chúng, tự nghĩ: “Các pháp này, tất cả đều thuận hướng Niết-bàn, lưu nhập Niết-bàn, cuối cùng an trụ Niết-bàn.</p>
 <p class="viet">Rồi, một lúc khác, La-hầu-la đi đến chỗ Đức Phật, đảnh lễ dưới chân, rồi lui đứng sang một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, đối với pháp đã được nói, pháp con đã được nghe như trên, con đã ở một mình nơi vắng vẻ, tư duy cân nhắc và quán sát nghĩa lý của chúng, thì biết những pháp này tất cả đều thuận hướng Niết-bàn, lưu nhập Niết-bàn, cuối cùng an trụ Niết-bàn.</p>
-<span class="kinh-cite">SA 200 - T99 0051b19–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 200 - T99 0051b19–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Tâm đã chín: tất cả vô thường
@@ -97,7 +97,7 @@ Kinh thuộc quyển 8 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Tôn giả La-hầu-la sau khi nghe những gì Phật nói, hoan hỷ, làm lễ mà lui.</p>
 <p class="viet">Sau khi La-hầu-la đã vâng theo lời Phật dạy rồi, một mình ở nơi vắng vẻ, sống không buông lung, chuyên tinh tư duy về mục đích mà một thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo, sống không gia đình, chuyên tu phạm hạnh cho đến… ngay trong đời này, tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Thành bậc A-la-hán, tâm khéo giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 200 - T99 0051b29–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 200 - T99 0051b29–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa200/vi/tue_sy-thang" target="_blank" rel="noopener">sa200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

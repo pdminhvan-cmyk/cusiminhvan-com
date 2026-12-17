@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không nên gần pháp ác,<br>Không nên hành buông lung;<br>Không nên tập tà kiến,<br>Tăng trưởng nơi thế gian.</p>
 <p class="viet">Giả sử có thế gian,<br>Người chánh kiến tăng thượng;<br>Dù trải trăm ngàn tuổi,<br>Quyết không vào đường ác.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 788 - T99 0204b10–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa788/vi/tue_sy-thang" target="_blank" rel="noopener">sa788/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 788 - T99 0204b10–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa788/vi/tue_sy-thang" target="_blank" rel="noopener">sa788/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu kệ bản Việt "Dù trải trăm ngàn tuổi", bản Hán là 雖復百千生 (dù trải trăm ngàn đời). Bài giữ nguyên văn bản Việt.
@@ -67,7 +67,7 @@ Ghi chú bản dịch: câu kệ bản Việt "Dù trải trăm ngàn tuổi", b
 <p class="viet">“Bà-la-môn, thế nào là chánh kiến thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, hết khổ chân thật, hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo, tương ưng với tư duy vô lậu, ở nơi pháp mà tuyển trạch, phân biệt, suy cầu, giác tri, hiệt tuệ, quán sát tỏ ngộ. Đó gọi là chánh kiến thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Bà-la-môn Sanh Văn nghe những gì Phật đã dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
 <p class="viet">Như Chánh kiến. Cũng vậy, Chánh chí, Chánh ngữ, Chánh nghiệp, Chánh mạng, Chánh phương tiện, Chánh niệm, Chánh định, kinh nào cũng nói như trên.</p>
-<span class="kinh-cite">SA 789 - T99 0204c15–0205a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa789/vi/tue_sy-thang" target="_blank" rel="noopener">sa789/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 789 - T99 0204c15–0205a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa789/vi/tue_sy-thang" target="_blank" rel="noopener">sa789/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA790 - Kinh Tà Đạo Chánh Đạo (1) (<span class="han">邪正</span>)
@@ -81,7 +81,7 @@ Ghi chú bản dịch: câu kệ bản Việt "Dù trải trăm ngàn tuổi", b
 <p class="viet">“Những gì là tà? Đó là địa ngục, súc sanh, ngạ quỷ. Những gì là tà đạo? Đó là tà kiến… cho đến tà định.</p>
 <p class="viet">“Những gì là chánh? Đó là người, trời, Niết-bàn. Những gì là chánh đạo? Đó là chánh kiến… cho đến chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 790 - T99 0205a04–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa790/vi/tue_sy-thang" target="_blank" rel="noopener">sa790/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 790 - T99 0205a04–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa790/vi/tue_sy-thang" target="_blank" rel="noopener">sa790/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA791 - Kinh Tà Đạo Chánh Đạo (2) (<span class="han">邪正</span>)
@@ -95,7 +95,7 @@ Ghi chú bản dịch: câu kệ bản Việt "Dù trải trăm ngàn tuổi", b
 <p class="viet">“Những gì là tà? Đó là địa ngục, súc sanh, ngạ quỷ. Những gì là tà đạo? Đó là sát sanh, trộm cắp, tà dâm, nói dối, hai lưỡi, ác khẩu, lời thêu dệt, tham, nhuế, tà kiến.</p>
 <p class="viet">“Những gì là chánh? Đó là người, trời, Niết-bàn. Những gì là chánh đạo? Đó là không sát sanh, không trộm cắp, không tà dâm, không nói dối, không nói hai lưỡi, không ác khẩu, không nói lời thêu dệt, không tham, không nhuế và chánh kiến.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 791 - T99 0205a11–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa791/vi/tue_sy-thang" target="_blank" rel="noopener">sa791/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 791 - T99 0205a11–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa791/vi/tue_sy-thang" target="_blank" rel="noopener">sa791/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này đặt mười điều thiện (không sát, không trộm, không tà dâm, không nói dối, không nói hai lưỡi, không ác khẩu, không thêu dệt, không tham, không sân, chánh kiến) làm con đường chánh, gần gũi với đời sống người tại gia.
@@ -110,7 +110,7 @@ Kinh này đặt mười điều thiện (không sát, không trộm, không tà
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Những gì là ác thú đạo? Đó là giết cha, giết mẹ, giết A-la-hán, phá Tăng, ác tâm làm thân Phật ra máu.” Ngoài ra đều nói như trên.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 792 - T99 0205a20–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa792/vi/tue_sy-thang" target="_blank" rel="noopener">sa792/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 792 - T99 0205a20–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa792/vi/tue_sy-thang" target="_blank" rel="noopener">sa792/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA793 - Kinh Thuận Dòng Nghịch Dòng (<span class="han">順流逆流</span>)
@@ -124,7 +124,7 @@ Kinh này đặt mười điều thiện (không sát, không trộm, không tà
 <p class="viet">“Những gì là đường thuận dòng? Đó là tà kiến… cho đến tà định. Những gì là con đường nghịch dòng? Đó là chánh kiến… cho đến chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như thuận dòng và nghịch dòng. Cũng vậy, đường thoái và đường tiến, đường xuống và đường lên, cùng ba kinh Đạo tích, cũng nói như trên.</p>
-<span class="kinh-cite">SA 793 - T99 0205a25–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa793/vi/tue_sy-thang" target="_blank" rel="noopener">sa793/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 793 - T99 0205a25–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa793/vi/tue_sy-thang" target="_blank" rel="noopener">sa793/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA794 - Kinh Sa-môn (<span class="han">沙門及沙門果</span>)
@@ -137,7 +137,7 @@ Kinh này đặt mười điều thiện (không sát, không trộm, không tà
 <p class="viet">“Có Sa-môn và pháp Bà-la-môn. Hãy lắng nghe và suy nghĩ cho kỹ, Ta sẽ vì các ông mà nói:</p>
 <p class="viet">“Những gì là pháp Sa-môn? Đó là tám Thánh đạo: Từ chánh kiến… cho đến chánh định. Thế nào là Sa-môn? Nếu người nào thành tựu pháp này. Đó gọi là Sa-môn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 794 - T99 0205b04–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa794/vi/tue_sy-thang" target="_blank" rel="noopener">sa794/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 794 - T99 0205b04–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa794/vi/tue_sy-thang" target="_blank" rel="noopener">sa794/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu mở đầu bản Việt viết "Có Sa-môn và pháp Bà-la-môn", trong khi bản Hán là 有沙門及沙門法 (có Sa-môn và pháp Sa-môn), và nội dung kinh cũng chỉ nói pháp Sa-môn. Bài giữ nguyên văn.
@@ -151,7 +151,7 @@ Ghi chú bản dịch: câu mở đầu bản Việt viết "Có Sa-môn và ph�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có pháp Sa-môn và nghĩa Sa-môn. Những gì là pháp Sa-môn? Đó là tám Thánh đạo, từ chánh kiến… cho đến chánh định. Thế nào là nghĩa Sa-môn? Tham dục đã vĩnh viễn trừ hết; sân nhuế, ngu si đã vĩnh viễn trừ hết; tất cả mọi phiền não vĩnh viễn tận trừ. Đó gọi là nghĩa Sa-môn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 795 - T99 0205b10–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa795/vi/tue_sy-thang" target="_blank" rel="noopener">sa795/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 795 - T99 0205b10–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa795/vi/tue_sy-thang" target="_blank" rel="noopener">sa795/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

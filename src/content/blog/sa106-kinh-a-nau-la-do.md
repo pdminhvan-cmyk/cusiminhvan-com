@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng tôi có điều muốn hỏi. Ngài có rảnh mà giải thích cho chúng tôi không?”</p>
 <p class="viet">A-nậu-la-độ nói với các ngoại đạo:</p>
 <p class="viet">“Tùy theo điều muốn hỏi, nếu biết tôi sẽ trả lời.”</p>
-<span class="kinh-cite">SA 106 - T99 0032c03–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 106 - T99 0032c03–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn câu hỏi về Như Lai sau khi chết - SA 106 ¶5-12</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào, Tôn giả, Như Lai sau khi chết là tồn tại chăng? Bảo rằng vô ký. Như Lai sau khi chết không tồn tại chăng? Bảo rằng vô ký. Như Lai sau khi chết là cũng tồn tại, cũng không tồn tại; chẳng phải tồn tại, chẳng phải không tồn tại chăng? Bảo rằng vô ký. Thế nào, Tôn giả, Sa-môn Cù-đàm không biết, không thấy chăng?”</p>
 <p class="viet">A-nậu-la-độ nói:</p>
 <p class="viet">“Đức Thế Tôn chẳng phải không biết, chẳng phải không thấy.”</p>
-<span class="kinh-cite">SA 106 - T99 0032c08–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 106 - T99 0032c08–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nậu-la-độ trình Phật - SA 106 ¶13-15</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, các ngoại đạo không hài lòng về những gì mà Tôn giả A-nậu-la-độ đã nói, bèn chỉ trích, rồi từ chỗ ngồi đứng dậy ra về.</p>
 <p class="viet">Tôn giả A-nậu-la-độ chờ cho các ngoại đạo đi rồi, đến chỗ Đức Phật, đảnh lễ dưới chân, rồi đứng sang một bên, đem những gì các ngoại đạo đã hỏi trình lên tất cả cho Phật:</p>
 <p class="viet">“Bạch Thế Tôn, họ đã hỏi như vậy và con đáp như vậy, nói như vậy, có phù hợp với Chánh pháp không? Con không mắc tội hủy báng Thế Tôn chăng? Là thuận theo pháp hay là trái với pháp? Không khiến cho khi có người đến cật vấn mà bị bế tắc chăng?”</p>
-<span class="kinh-cite">SA 106 - T99 0032c17–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 106 - T99 0032c17–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật hỏi về năm uẩn - SA 106 ¶16-19</div><div class="kinh-body">
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nói chi tiết như kinh Diệm-ma-ca, cho đến, thức là Như Lai chăng? Đáp là không.</p>
 <p class="viet">Phật bảo A-nậu-la-độ:</p>
 <p class="viet">“Nói như vậy là nói lời phù hợp, chẳng phải hủy báng Như Lai, chẳng phải vượt qua thứ lớp, như những lời của Như Lai nói theo các pháp tùy thuận không ai có thể đến cật vấn chê trách được. Vì sao? Vì đối với sắc, Ta biết như thật về sắc, về sự tập khởi của sắc, về sự đoạn tận của sắc, về con đường đưa đến sự diệt tận của sắc. Này A-nậu-la-độ, nếu bỏ qua những điều Như Lai giải thích mà bảo là Như Lai không biết, không thấy, thì đây chẳng phải là lời nói chính xác.”</p>
-<span class="kinh-cite">SA 106 - T99 0032c24–0033a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 106 - T99 0032c24–0033a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，阿［少／兔］羅度聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, a ［ thiểu ／ thỏ ］ la độ văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, A-nậu-la-độ nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 106 - T99 0033a04–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 106 - T99 0033a04–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa106/vi/tue_sy-thang" target="_blank" rel="noopener">sa106/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

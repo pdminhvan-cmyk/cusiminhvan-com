@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật, tại A-tỳ-xà, bên Hằng thủy. Bấy giờ, có Tỳ-kheo đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Lành thay! Bạch Thế Tôn, xin vì con thuyết pháp. Sau khi nghe pháp rồi, con một mình ở chỗ vắng, chuyên tinh tư duy, sống không buông lung và hiểu được lý do về những nhà dòng dõi, cạo bỏ râu tóc, chánh tín xuất gia học đạo, không nhà, tiến tu phạm hạnh, thấy pháp, tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 1174 - T99 0314c08–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0314c08–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khúc cây lớn trôi ra biển - SA 1174 ¶3-6</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Tỳ-kheo cũng lại như vậy. Không vướng bờ bên này, không vướng bờ bên kia, không bị chìm, không mắc bãi cù lao, không vào dòng nước xoáy, cũng không bị người vớt lấy, phi nhân không giữ lại, cũng không bị mục, vị ấy sẽ theo dòng nước mà xuôi về, rót về, đổ về Niết-bàn.”</p>
-<span class="kinh-cite">SA 1174 - T99 0314c13–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0314c13–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giải nghĩa: bờ này, bờ kia, người vớt, phi nhân giữ - SA 1174 ¶7-9</div><div class="kinh-body">
@@ -62,14 +62,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Bờ bên này là sáu nhập xứ. Bờ bên kia là sáu ngoại nhập xứ. Bị người vớt lấy là như người nào gần gũi với người thế tục, hay với người xuất gia; nếu gặp chuyện sướng, khổ, buồn, vui và những việc làm của họ, tất cũng cùng họ cộng đồng. Đó gọi là bị người vớt lấy. Bị phi nhân giữ lại là như có người nào nguyện tu phạm hạnh, rằng: ‘Nay ta trì giới, khổ hạnh, tu các phạm hạnh để được sanh lên các cõi trời.’ Đó gọi là bị phi nhân giữ lại. Bị dòng nước xoáy là như có người nào hoàn giới thoái chuyển. Hư mục là phạm giới, hành các pháp bất thiện, hủ bại, ít học, giống như cỏ dại, như tiếng thổi tù và. Họ không phải là Sa-môn mà giống Sa-môn, không phải là Phạm hạnh mà giống Phạm hạnh.</p>
 <p class="viet">“Như vậy, Tỳ-kheo, đó gọi là không vướng bờ bên này, bờ bên kia,… cho đến Niết-bàn.”</p>
-<span class="kinh-cite">SA 1174 - T99 0314c23–0315a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0314c23–0315a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vị Tỳ-kheo thành A-la-hán - SA 1174 ¶10</div><div class="kinh-body">
 <p class="han">時，彼比丘聞佛所說，歡喜隨喜，作禮而去。時，彼比丘獨一靜處，思惟佛所說水流大樹經教，乃至自知不受後有，得阿羅漢。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ Tỳ-kheo văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ. Thời, bỉ Tỳ-kheo độc nhất tĩnh xử, tư duy Phật sở thuyết thủy lưu đại thụ kinh giáo, nãi chí tự tri bất thọ hậu hữu, đắc A-la-hán.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nghe những gì Phậy dạy, hoan hỷ làm lễ ra về. Lúc này, một mình ở chỗ vắng, tư duy về những lời Đức Phật đã dạy trong kinh Cây lớn trôi theo dòng nước,… cho đến tự biết không còn tái sanh đời sau nữa và đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1174 - T99 0315a08–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0315a08–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người chăn bò Nan-đồ xin xuất gia - SA 1174 ¶11-15</div><div class="kinh-body">
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo người chăn bò:</p>
 <p class="viet">“Tuy bò tự có thể về nhà được. Nhưng con đã nhận lãnh cơm ăn áo mặc của người, điều cần là con phải về báo cho chủ nhà con biết.”</p>
 <p class="viet">Lúc này, người chăn bò đã nghe lời Phật, hoan hỷ lễ Phật ra về.</p>
-<span class="kinh-cite">SA 1174 - T99 0315a11–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0315a11–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật giải thích với Xá-lợi-phất - SA 1174 ¶16-18</div><div class="kinh-body">
@@ -93,7 +93,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, người chăn bò Nan-đồ muốn xin xuất gia, sao Thế Tôn bảo trở về nhà.”</p>
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Người chăn bò Nan-đồ, nếu trở về nhà để hưởng thụ ngũ dục, thì không có việc đó. Sau khi giao bò lại cho người chủ rồi, sẽ nhanh chóng trở lại xuất gia học đạo, tịnh tu phạm hạnh, trong Pháp luật này,… cho đến tự biết không còn tái sanh đời sau nữa, đắc A-la-hán.”</p>
-<span class="kinh-cite">SA 1174 - T99 0315a22–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0315a22–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo người chăn bò Nan-đồ:</p>
 <p class="viet">“Con được xuất gia học đạo, thọ giới cụ túc làm Tỳ-kheo, ở trong Chánh pháp luật này.”</p>
 <p class="viet">Sau khi xuất gia rồi, tự tư duy về lý do những người con nhà dòng dõi đã cạo bỏ râu tóc, xuất gia học đạo, không nhà, tiến tu phạm hạnh,… cho đến không còn tái sanh đời sau nữa, thành A-la-hán.</p>
-<span class="kinh-cite">SA 1174 - T99 0315a28–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1174 - T99 0315a28–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1174/vi/tue_sy-thang" target="_blank" rel="noopener">sa1174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

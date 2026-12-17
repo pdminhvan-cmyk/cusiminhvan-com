@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có ba lực: lực Tín, lực Niệm, lực Tuệ. Lực Tín là thế nào? Thánh đệ tử, đối với Như Lai, đã thâm nhập tịnh tín, căn bản vững chắc, không có chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn cùng những kẻ đồng pháp nào có thể phá hoại được. Đó gọi là lực Tín. Lực Tinh tấn là những gì? Là bốn Chánh đoạn. Lực Tuệ là những gì? Là bốn Thánh đế.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 666 - T99 0184c10–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa666/vi/tue_sy-thang" target="_blank" rel="noopener">sa666/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 666 - T99 0184c10–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa666/vi/tue_sy-thang" target="_blank" rel="noopener">sa666/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bản Việt liệt kê "lực Tín, lực Niệm, lực Tuệ" nhưng phần giải thích lại nói lực Tinh tấn (bốn chánh đoạn); bài giữ nguyên văn như bản dịch. Lực tín được định nghĩa là tịnh tín nơi Như Lai "căn bản vững chắc", không ai phá hoại được.
@@ -59,7 +59,7 @@ Bản Việt liệt kê "lực Tín, lực Niệm, lực Tuệ" nhưng phần gi
 <p class="viet">Ba lực của những kinh này cũng nói như trên, nhưng chỉ có một vài sai biệt:</p>
 <p class="viet">“Lực Giác là thế nào? Biết như thật, đối với pháp thiện, bất thiện; biết như thật là có tội, không tội; đáng thân cận, không thân cận; pháp thấp kém, pháp thắng diệu; pháp đen, pháp trắng; pháp có phân biệt, pháp không phân biệt; pháp duyên khởi, pháp phi duyên khởi. Đó gọi là lực Giác. Lực Tinh tấn là những gì? Là bốn Chánh đoạn như đã nói đầy đủ ở trước. Lực không tội là thế nào? Là thân, miệng, ý không tạo tội; đó gọi là lực không tội. Lực Nhiếp là những gì? Là bốn nhiếp sự. Đó là Huệ thí, Ái ngữ, Hành lợi, Đồng lợi.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 667 - T99 0184c19–0185a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa667/vi/tue_sy-thang" target="_blank" rel="noopener">sa667/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 667 - T99 0184c19–0185a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa667/vi/tue_sy-thang" target="_blank" rel="noopener">sa667/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lực giác là biết phân biệt như thật: thiện và bất thiện, có tội và không tội, nên gần và không nên gần, pháp đen và pháp trắng. Lực vô tội là thân, miệng, ý không tạo tội. Đây là sức mạnh của người sống ngay thẳng.
@@ -74,7 +74,7 @@ Lực giác là biết phân biệt như thật: thiện và bất thiện, có 
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Bố thí tối thắng, đó là pháp thí. Ái ngữ tối thắng, là khiến thiện nam tử thích nghe, nói pháp đúng lúc. Hành lợi tối thắng là đối với người không có tín khiến có tín, xác lập trên tín; đối với người học giới thì xác lập bằng tịnh giới; đối với người bỏn sẻn thì bằng bố thí; đối với người ác trí tuệ thì bằng chánh trí mà xác lập. Đồng lợi tối thắng là, A-la-hán thì trao cho quả A-la-hán. A-na-hàm thì trao cho A-na-hàm. Tư-đà-hàm thì trao cho Tư-đà-hàm. Tu-đà-hoàn thì trao cho Tu-đà-hoàn. Người Tịnh giới thì trao người khác bằng Tịnh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 668 - T99 0185a03–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa668/vi/tue_sy-thang" target="_blank" rel="noopener">sa668/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 668 - T99 0185a03–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa668/vi/tue_sy-thang" target="_blank" rel="noopener">sa668/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mỗi nhiếp sự có một hình thức cao nhất: cho thì cho pháp, nói thì nói pháp đúng lúc, giúp thì giúp người tiến bộ về tín, giới, bố thí, trí tuệ, cùng thì cùng chia sẻ điều mình đã chứng được.
@@ -94,7 +94,7 @@ Mỗi nhiếp sự có một hình thức cao nhất: cho thì cho pháp, nói t
 <p class="viet">Cũng không tôn trọng cha,<br>Không khiêm tốn phụng sự.<br>Vì có bốn nhiếp sự,<br>Và tùy thuạân pháp này.</p>
 <p class="viet">Cho nên có Đại sĩ,<br>Đức trùm cả thế gian.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 669 - T99 0185a13–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa669/vi/tue_sy-thang" target="_blank" rel="noopener">sa669/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 669 - T99 0185a13–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa669/vi/tue_sy-thang" target="_blank" rel="noopener">sa669/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ ví bốn nhiếp sự như cái chốt giữ bánh xe: thiếu nó thì đời "quên ơn mẹ nuôi con", không tôn trọng cha. Nhờ có bốn nhiếp sự mà các bậc Đại sĩ có đức trùm khắp thế gian.
@@ -108,7 +108,7 @@ Bài kệ ví bốn nhiếp sự như cái chốt giữ bánh xe: thiếu nó th
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có Bốn lực. Những gì là bốn? Đó là lực Giác, lực Tinh tấn, lực Vô tội, lực Nhiếp, như trên đã nói. Nếu Tỳ-kheo nào thành tựu được bốn lực này, thì tránh xa được năm sự sợ hãi. Những gì là năm? Sợ không sống, sợ tiếng xấu, sợ giữa đám đông, sợ chết, sợ đường ác. Đó gọi là năm sự sợ hãi.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 670 - T99 0185b02–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa670/vi/tue_sy-thang" target="_blank" rel="noopener">sa670/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 670 - T99 0185b02–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa670/vi/tue_sy-thang" target="_blank" rel="noopener">sa670/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA671 - Kinh Không Còn Sợ (<span class="han">四力</span>)
@@ -121,7 +121,7 @@ Bài kệ ví bốn nhiếp sự như cái chốt giữ bánh xe: thiếu nó th
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Thánh đệ tử thành tựu Bốn lực này, phải học như vầy: ‘Ta chẳng sợ không sống. Vì lý do gì mà ta phải sợ không sống? Nếu ai mà thân hành hạnh bất tịnh, miệng hành hạnh bất tịnh, ý hành hạnh bất tịnh, làm các việc tà tham, bất tín, biếng nhác, không tinh tấn, mất niệm, không định, ác tuệ, keo lẫn không nhiếp thủ; thì kẻ đó đáng sợ không sống. Ta có bốn lực, đó là Giác lực, Tinh tấn lực, Vô tội lực, Nhiếp lực. Vì đã thành tựu bốn lực này, nên chẳng nên sợ. Như sợ không sống, cũng vậy sợ tiếng xấu, sợ ở giữa đám đông, sợ chết, sợ đường ác cũng nói như trên’…”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 671 - T99 0185b09–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa671/vi/tue_sy-thang" target="_blank" rel="noopener">sa671/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 671 - T99 0185b09–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa671/vi/tue_sy-thang" target="_blank" rel="noopener">sa671/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lý lẽ rất thẳng: người đáng sợ không sống nổi là người làm điều bất tịnh, tà tham, biếng nhác, mất niệm, không định, keo lẫn. Ai có bốn lực thì không có lý do để sợ. Đây là sự vững vàng đến từ cách sống, không phải từ may rủi.
@@ -135,7 +135,7 @@ Lý lẽ rất thẳng: người đáng sợ không sống nổi là người l�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn lực; đó là Giác lực, Tinh tấn lực, Vô tội lực, Nhiếp lực. Giác lực là thế nào? Là chỉ cho tuệ, đại tuệ, thâm tuệ, nan thắng tuệ; đó gọi là giác lực. Tinh tấn lực là thế nào? Là xa lìa đối với pháp bất thiện, số bất thiện; pháp đen, số đen; pháp có tội, số có tội, pháp không nên thân cận, số không nên thân cận. Sau khi tránh xa các pháp này rồi, nếu đối với các pháp thiện, số thiện; pháp trắng, số trắng, pháp vô tội, số vô tội, pháp nên thân cận, số nên thân cận, những pháp như vậy mà tu tập, tăng thượng tinh cần, nỗ lực phương tiện, kham năng, chánh niệm, chánh trí; đó gọi là Tinh tấn lực. Còn vô tội lực, nhiếp lực như kinh trên đã nói.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 672 - T99 0185b19–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa672/vi/tue_sy-thang" target="_blank" rel="noopener">sa672/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 672 - T99 0185b19–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa672/vi/tue_sy-thang" target="_blank" rel="noopener">sa672/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Giác lực được nói là tuệ, đại tuệ, thâm tuệ, nan thắng tuệ. Tinh tấn lực có hai mặt: tránh xa pháp bất thiện, có tội, không nên gần; rồi chăm chỉ tu tập pháp thiện, vô tội, nên gần.
@@ -149,7 +149,7 @@ Giác lực được nói là tuệ, đại tuệ, thâm tuệ, nan thắng tu�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Lực. Những gì là năm? Đó là Tín lực, Tinh tấn lực, Niệm lực, Định lực, Tuệ lực.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 673 - T99 0185c01–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa673/vi/tue_sy-thang" target="_blank" rel="noopener">sa673/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 673 - T99 0185c01–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa673/vi/tue_sy-thang" target="_blank" rel="noopener">sa673/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA674 - Kinh Ngũ Lực Đương Thành Tựu (<span class="han">五力</span>)
@@ -162,7 +162,7 @@ Giác lực được nói là tuệ, đại tuệ, thâm tuệ, nan thắng tu�
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Các Tỳ-kheo nên học như vầy: ‘Ta nên nỗ lực tinh tấn, thành tựu Tín lực, Tinh tấn lực, Niệm lực, Định lực, Tuệ lực.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 674 - T99 0185c05–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa674/vi/tue_sy-thang" target="_blank" rel="noopener">sa674/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 674 - T99 0185c05–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa674/vi/tue_sy-thang" target="_blank" rel="noopener">sa674/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA675 - Kinh Đương Tri Ngũ Lực (<span class="han">當知</span>)
@@ -175,7 +175,7 @@ Giác lực được nói là tuệ, đại tuệ, thâm tuệ, nan thắng tu�
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Tín lực kia, nên biết, đó là Bốn bất hoại tín. Tinh tấn lực, đó là bốn Chánh đoạn. Niệm lực là bốn Niệm xứ. Định lực là bốn Thiền. Tuệ lực là bốn Thánh đế.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 675 - T99 0185c10–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa675/vi/tue_sy-thang" target="_blank" rel="noopener">sa675/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 675 - T99 0185c10–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa675/vi/tue_sy-thang" target="_blank" rel="noopener">sa675/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Giống cách hiểu năm căn ở SA646: tín lực là bốn bất hoại tín, tinh tấn lực là bốn chánh đoạn, niệm lực là bốn niệm xứ, định lực là bốn thiền, tuệ lực là bốn Thánh đế.
@@ -190,7 +190,7 @@ Giống cách hiểu năm căn ở SA646: tín lực là bốn bất hoại tín
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Cho nên, các Tỳ-kheo nên học như vầy: Ta nên thành tựu Tín lực, Tinh tấn lực, Niệm lực, Định lực, Tuệ lực.’”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 676 - T99 0185c16–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa676/vi/tue_sy-thang" target="_blank" rel="noopener">sa676/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 676 - T99 0185c16–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa676/vi/tue_sy-thang" target="_blank" rel="noopener">sa676/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

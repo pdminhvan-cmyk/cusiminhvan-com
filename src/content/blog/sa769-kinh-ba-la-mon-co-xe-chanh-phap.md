@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-nan sáng sớm, đắp y, mang bát, vào thành Xá-vệ khất thực. Bấy giờ có Bà-la-môn Sanh Văn, đi xe ngựa trắng, cùng với đoàn tùy tùng số đông thanh niên, đi ngựa trắng, xe trắng, dàm ngựa trắng, roi trắng, đầu đội mão trắng, dù lọng trắng; tay cầm phất trắng, mặc y phục trắng, đeo anh lạc trắng, dùng hương trắng thoa mình, tùy tùng đều mặc đồ trắng, ra khỏi thành Xá-vệ, muốn vào rừng để truyền dạy đọc tụng. Mọi người trông thấy vậy đều bảo: ‘Xe tốt, xe tốt! Đó là xe của Bà-la-môn.’</p>
 <p class="viet">Sau khi Tôn giả thấy Bà-la-môn, cùng với các quyến thuộc và mọi thứ, tất cả đều màu trắng như vậy rồi, thì vào thành khất thực, trở về tinh xá cất y bát, rửa chân xong, đến chỗ Phật; cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, sáng sớm hôm nay, con đắp y, mang bát, vào thành Xá-vệ khất thực, thấy Bà-la-môn Sanh Văn đi xe ngựa trắng, cùng quyến thuộc và mọi thứ, tất cả đều màu trắng, được mọi người khen rằng: ‘Xe tốt, xe tốt! Đó là xe của Bà-la-môn.’ Thế nào Thế Tôn! Đối với Chánh pháp luật, thì đó là xe của người đời, hay là xe của Bà-la-môn?”</p>
-<span class="kinh-cite">SA 769 - T99 0200c12–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 769 - T99 0200c12–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cỗ xe chánh pháp là tám Thánh đạo - SA 769 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Đó là xe của người đời, chứ chẳng phải xe Pháp luật của Ta, hay xe của Bà-la-môn. Này A-nan, xe Chánh pháp luật của Ta, xe của trời, xe của Bà-la-môn, xe lớn là có khả năng điều phục quân ma phiền não. Hãy lắng nghe và suy nghĩ kỹ! Ta sẽ vì ông mà nói:</p>
 <p class="viet">“Này A-nan, những gì là xe Chánh pháp luật, xe cõi trời, xe Bà-la-môn, cỗ xe lớn, có khả năng điều phục quân ma phiền não? Đó là tám Thánh đạo: Chánh kiến… cho đến chánh định. A-nan, đó gọi là xe Chánh pháp luật, xe cõi trời, xe Bà-la-môn, cỗ xe lớn, có khả năng điều phục quân phiền não.”</p>
-<span class="kinh-cite">SA 769 - T99 0200c25–0201a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 769 - T99 0200c25–0201a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: các bộ phận của cỗ xe - SA 769 ¶6-8</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tín, giới là cái ách,<br>Tàm quý là vòng cổ;<br>Chánh niệm khéo hộ trì,<br>Là người khéo điều khiển.</p>
 <p class="viet">Xả, tam-muội: càng xe,<br>Trí, tinh tấn bánh xe;<br>Nhẫn, vô trước: giáp sắt,<br>An ổn, đi đúng pháp.</p>
 <p class="viet">Tiến thẳng không thoái lui,<br>Vĩnh viễn không chỗ lo;<br>Người trí đi chiến xa,<br>Dẹp kẻ thù vô trí.</p>
-<span class="kinh-cite">SA 769 - T99 0201a02–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 769 - T99 0201a02–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

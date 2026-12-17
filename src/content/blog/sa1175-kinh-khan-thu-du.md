@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa các Tỳ-kheo biết thế nào, thấy thế nào để khiến cái thấy được thanh tịnh?”</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“Tôn giả, biết đúng như thật về tập, diệt, vị, hoạn, ly của sáu xúc nhập xứ. Tỳ-kheo nào biết, thấy như vậy, sẽ được cái thấy thanh tịnh.”</p>
-<span class="kinh-cite">SA 1175 - T99 0315b08–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1175 - T99 0315b08–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hai vị khác trả lời - SA 1175 ¶4-9</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo, biết thế nào, thấy thế nào để được cái thấy thanh tịnh?”</p>
 <p class="viet">Tỳ-kheo kia đáp:</p>
 <p class="viet">“Quán sát năm thủ uẩn như là bệnh tật, như ung nhọt, như gai nhọn, như giết hại, là vô thường, khổ, không, phi ngã. Biết như vậy, thấy như vậy, sẽ được cái thấy thanh tịnh.”</p>
-<span class="kinh-cite">SA 1175 - T99 0315b13–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1175 - T99 0315b13–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo đến hỏi Phật - SA 1175 ¶10-11</div><div class="kinh-body">
@@ -62,14 +62,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị Tỳ-kheo văn chư Tỳ-kheo ký thuyết, tâm diệc bất hỷ, vãng nghệ Phật sở, kê thủ lễ túc, thoái tọa nhất diện, bạch Phật ngôn: “Thế Tôn! Ngã độc tĩnh tư duy: ‘Tỳ-kheo vân hà tri, vân hà kiến, đắc kiến thanh tịnh?’ Tác thị niệm dĩ, nghệ chư Tỳ-kheo, tam xử sở thuyết, cụ bạch Thế Tôn, ngã văn bỉ thuyết, tâm bất hoan hỷ, lai nghệ Thế Tôn. Cố dĩ thử nghĩa thỉnh vấn Thế Tôn: ‘Tỳ-kheo vân hà tri, vân hà kiến, đắc kiến thanh tịnh?’”</p>
 <p class="viet">Tỳ-kheo này nghe Tỳ-kheo kia ký thuyết như vậy tâm cũng không lạc, đi đến chỗ Phật, cúi đầu lễ dưới chân, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con một mình ở chỗ vắng tư duy: ‘Tỳ-kheo, biết thế nào, thấy thế nào để được cái thấy thanh tịnh?’ Sau khi nghĩ như vậy, rồi con đi đến chỗ các Tỳ-kheo, ba nơi đã nói những gì, như đã bạch đầy đủ lên Thế Tôn, con nghe họ nói vậy, tâm không hoan hỷ, nên đến Thế Tôn đem nghĩa này xin hỏi Thế Tôn: ‘Tỳ-kheo, biết thế nào, thấy thế nào để được cái thấy thanh tịnh?’”</p>
-<span class="kinh-cite">SA 1175 - T99 0315b22–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1175 - T99 0315b22–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ cây khẩn-thú - SA 1175 ¶12</div><div class="kinh-body">
 <p class="han">佛告比丘：「過去世時，有一士夫，未曾見緊獸，往詣曾見緊獸者，問曾見緊獸士夫言：『汝知緊獸不？』答言：『知。』復問：『其狀云何？』答言：『其色黑如火燒柱。』當彼見時，緊獸黑色，如火燒柱。「時，彼士夫聞緊獸黑色如火燒柱，不大歡喜，復更詣一曾見緊獸士夫，復問彼言：『汝知緊獸不？』彼答言：『知。』復問：『其狀云何？』彼曾見緊獸士夫答言：『其色赤而開敷，狀似肉段。』彼人見時，緊獸開敷，實似肉段。「是士夫聞彼所說，猶復不喜，復更詣餘曾見緊獸士夫，問：『汝知緊獸不？』答言：『知。』復問：『其狀云何？』答言：『毿毿下垂，如尸利沙果。』「是人聞已，心復不喜，復行問餘知緊獸者，問：『汝知緊獸不？』彼答言：『知。』又問：『其狀云何？』彼復答言：『其葉青、其葉滑、其葉長廣，如尼拘婁陀樹。』如彼士夫問其緊獸，聞則不喜，處處更求，而彼諸人見緊獸者，隨時所見，而為記說，是故不同。</p>
 <p class="viet">Phật đáp:</p>
 <p class="viet">“Vào thời quá khứ, có một người chưa từng thấy cây khẩn-thú, đến người đã từng thấy khẩn-thú; hỏi người đã từng thấy khẩn thú rằng: ‘Ông biết cây khẩn-thú không?’ Đáp: ‘Biết.’ Lại hỏi: ‘Hình dạng của nó thế nào?’ Đáp: ‘Nó màu đen như cái cột bị cháy.’ Vì người kia đang lúc thấy khẩn-thú màu đen như cột trụ cháy sém. Người này nghe nói khẩn-thú màu đen như cái cột cháy sém thì không hoan hỷ lắm. Lại đi đến người khác đã từng thấy khẩn-thú và hỏi: ‘Ông đã từng biết khẩn-thú phải không?’ Người kia đáp: ‘Biết.’ Lại hỏi: ‘Hình dạng của nó thế nào?’ Người từng thấy khẩn-thú đáp: ‘Sắc của nó màu đỏ, hoa nở ra như khúc thịt.’ Vì người kia lúc thấy khẩn-thú nở hoa thật như một khúc thịt. Người này nghe những gì người kia nói như vậy không hoan hỷ. Lại đến người đã từng thấy khẩn-thú khác hỏi: ‘Ông từng biết khẩn-thú phải không?’ Người kia đáp: ‘Biết.’ Lại hỏi: ‘Hình dạng của nó thế nào?’ Đáp: ‘Lông thân của nó dài thườn thượt rủ xuống như quả Thi-lợi-sa.’ Người này nghe rồi, tâm cũng không hoan hỷ. Lại đi hỏi người đã biết khẩn-thú khác: ‘Ông đã biết khẩn-thú phải không?’ Đáp: ‘Biết.’ Lại hỏi: ‘Hình dáng của nó thế nào?’ Người kia trả lời: ‘Nó màu xanh lá cây, lá bóng, lá dài rộng như cây Ni-câu-lâu-đà.’ Như những người kia, khi hỏi về khẩn-thú, nghe xong, tâm không hoan hỷ. Lại đi tìm khắp nơi, nhưng những người thấy khẩn-thú, tùy thời tùy sở kiến của mỗi người mà trả lời; cho nên không giống nhau.</p>
-<span class="kinh-cite">SA 1175 - T99 0315b28–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1175 - T99 0315b28–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ thành biên giới - SA 1175 ¶13-14</div><div class="kinh-body">
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cũng vậy, các Tỳ-kheo, nếu ở nơi thanh vắng, chuyên tinh tư duy, sống không buông lung, nhân theo pháp tư duy mà không khởi lên các lậu, tâm được giải thoát và tùy theo sở kiến của họ mà ký thuyết. Nay ông nghe Ta nói thí dụ, người trí nhờ thí dụ sẽ hiểu được. Thí như có một quốc vương biên địa, khéo chỉnh trị thành quách, dưới cửa kiên cố, đường sá bằng phẳng. Bốn cửa thành đặt bốn người canh gác. Tất cả đều thông minh trí tuệ, biết người đi người đến. Trong thành này, tại một con đường ngã tư, an trí giường chõng. Thành chủ ngồi trên đó. Nếu có sứ giả từ phương Đông đến hỏi người giữ cửa: ‘Thành chủ ở đâu?’ Liền được trả lời: ‘Đang ngồi trên tòa, ở ngã tư đường, trong thành.’ Vị sứ giả kia nghe rồi, đến chỗ thành chủ nhận chỉ thị rồi trở về đường cũ. Những sứ giả từ Nam, Tây, Bắc, đến cũng hỏi người giữ cửa: ‘Thành chủ ở đâu?’ Họ cũng đáp: ‘Ở giữa ngã tư đường, trong thành.’ Các sứ giả kia nghe rồi đều đến chỗ thành chủ, nhận chỉ thị của ông, rồi mỗi người trở về chỗ cũ của mình.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Ta đã nói thí dụ. Nay sẽ nói ý nghĩa. Thành là dụ cho sắc thô của thân người. Giống như kinh nói thí dụ cái tráp rắn độc. Khéo sửa sang tường thành là chỉ cho chánh kiến. Đường sá bằng phẳng là nội sáu nhập xứ. Bốn cửa chỉ cho bốn trú xứ của thức. Bốn người giữ cửa chỉ cho tứ niệm xứ. Thành chủ chỉ cho thức thủ uẩn. Sứ giả là Chánh quán. Nói lời như thật là Bốn chân đế. Trở về đường cũ là tám Thánh đạo.”</p>
-<span class="kinh-cite">SA 1175 - T99 0315c16–0316a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1175 - T99 0315c16–0316a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Nếu Đại Sư có những điều cần làm cho đệ tử; thì nay Ta đã làm xong. Vì thương xót nên: Như kinh thí dụ về cái tráp rắn độc.”</p>
 <p class="viet">Sau khi Tỳ-kheo nghe những gì Phật dạy, chuyên tinh tư duy, không sống buông lung, tiến tu phạm hạnh,… cho đến không tái sanh đời sau nữa, thành A-la-hán.</p>
-<span class="kinh-cite">SA 1175 - T99 0316a05–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1175 - T99 0316a05–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1175/vi/tue_sy-thang" target="_blank" rel="noopener">sa1175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

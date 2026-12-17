@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, biết thế nào, thấy thế nào để lần lượt ngã kiến được đoạn trừ, vô ngã kiến phát sanh?”</p>
-<span class="kinh-cite">SA 202 - T99 0052a01–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa202/vi/tue_sy-thang" target="_blank" rel="noopener">sa202/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 202 - T99 0052a01–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa202/vi/tue_sy-thang" target="_blank" rel="noopener">sa202/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh quán vô thường, vô ngã - SA 202 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo kia:</p>
 <p class="viet">“Đối với mắt mà chánh quán vô thường. Sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc, kia cũng chánh quán là vô ngã. Cũng vậy, cho đến, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là ý xúc, kia cũng chánh quán là vô ngã.</p>
 <p class="viet">“Này Tỳ-kheo, biết như vậy, thấy như vậy, thì sẽ lần lượt ngã kiến được đoạn trừ, vô ngã kiến phát sanh. Khi Tỳ-kheo kia nghe những gì Đức Phật đã dạy, vui mừng làm lễ mà lui.</p>
-<span class="kinh-cite">SA 202 - T99 0052a03–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa202/vi/tue_sy-thang" target="_blank" rel="noopener">sa202/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 202 - T99 0052a03–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa202/vi/tue_sy-thang" target="_blank" rel="noopener">sa202/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

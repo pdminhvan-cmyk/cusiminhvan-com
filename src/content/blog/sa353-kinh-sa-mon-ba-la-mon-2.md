@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu các Sa-môn, Bà-la-môn nào, ở nơi pháp mà không biết như thật về pháp; không biết như thật về sự tập khởi của pháp, về sự diệt tận của pháp, về con đường đưa đến sự diệt tận của pháp, thì người này chẳng phải là Sa-môn, chẳng được kể vào hàng Sa-môn, chẳng phải là Bà-la-môn, chẳng được kể vào hàng Bà-la-môn; người này chẳng đúng với ý nghĩa Sa-môn, hay Bà-la-môn, ngay trong đời này không tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
-<span class="kinh-cite">SA 353 - T99 0099b03–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 353 - T99 0099b03–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu nhập xứ là gốc - SA 353 ¶3</div><div class="kinh-body">
 <p class="han">「何等法不如實知？何等法集、法滅、法滅道跡不如實知？謂六入處法不如實知，六入處集、六入處滅、六入處滅道跡不如實知，而於觸如實知者，無有是處，觸集、觸滅、觸滅道跡如實知者，無有是處。如是受、愛、取、有、生、老、死如實知者，無有是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hà đẳng pháp bất như thực tri? Hà đẳng pháp tập, pháp diệt, pháp diệt đạo tích bất như thực tri? Vị lục nhập xử pháp bất như thực tri, lục nhập xử tập, lục nhập xử diệt, lục nhập xử diệt đạo tích bất như thực tri, nhi ư xúc như thực tri giả, vô hữu thị xử, xúc tập, xúc diệt, xúc diệt đạo tích như thực tri giả, vô hữu thị xử. Như thị thọ, ái, thủ, hữu, sanh, lão, tử như thực tri giả, vô hữu thị xử.</p>
 <p class="viet">“Không biết như thật về những pháp nào, không biết như thật về sự tập khởi của những pháp nào, về sự diệt tận của những pháp nào, về con đường đưa đến sự diệt tận của những pháp nào? Không biết như thật về pháp sáu nhập xứ; không biết như thật về sự tập khởi của sáu nhập xứ, về sự diệt tận của sáu nhập xứ diệt, về con đường đưa đến sự diệt tận của sáu nhập xứ. Nhưng nếu đối với xúc mà vị này lại biết như thật thì không thể được; đối với sự tập khởi của xúc, về sự diệt tận của xúc, về con đường đưa đến sự diệt tận của xúc mà biết như thật, thì không thể có được. Cũng vậy, đối với thọ, ái, thủ, hữu, sanh, già chết mà biết như thật thì cũng không thể có được.</p>
-<span class="kinh-cite">SA 353 - T99 0099b08–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 353 - T99 0099b08–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật thì có thể - SA 353 ¶4</div><div class="kinh-body">
 <p class="han">「若沙門、婆羅門於六入處如實知，六入處集、六入處滅、六入處滅道跡如實知者，於觸如實知，斯有是處。如是受、愛、取、有、生、老、死如實知者，斯有是處。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược sa-môn, Bà-la-môn ư lục nhập xử như thực tri, lục nhập xử tập, lục nhập xử diệt, lục nhập xử diệt đạo tích như thực tri giả, ư xúc như thực tri, tư hữu thị xử. Như thị thọ, ái, thủ, hữu, sanh, lão, tử như thực tri giả, tư hữu thị xử.”</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào biết như thật về của sáu nhập xứ; biết như thật về sự tập khởi của sáu nhập xứ, về sự diệt tận của sáu nhập xứ, về con đường đưa đến sự diệt tận của sáu nhập xứ, thì việc biết như thật về sự hiện hữu của xúc, điều này có thể có được. Cũng vậy, biết như thật đối với thọ, ái, thủ, hữu, sanh, già chết…, điều này có thể có được.”</p>
-<span class="kinh-cite">SA 353 - T99 0099b14–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 353 - T99 0099b14–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 353 - T99 0099b17–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 353 - T99 0099b17–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa353/vi/tue_sy-thang" target="_blank" rel="noopener">sa353/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Đó là tám Thánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 759 - T99 0199c18–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa759/vi/tue_sy-thang" target="_blank" rel="noopener">sa759/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 759 - T99 0199c18–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa759/vi/tue_sy-thang" target="_blank" rel="noopener">sa759/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA760 - Kinh Già Bệnh Chết (<span class="han">正士</span>)
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Có đạo lộ, có hành trì để tu tập, tu tập nhiều, sẽ dẫn đến đoạn trừ ba điều không đáng vui, không đáng yêu, không đáng nhớ này. Những gì là đạo lộ, là hành trì để tu tập, tu tập nhiều, sẽ dẫn đến đoạn trừ ba điều không đáng vui, không đáng, yêu, không đáng nhớ này. Đó là tám Thánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 760 - T99 0199c28–0200a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa760/vi/tue_sy-thang" target="_blank" rel="noopener">sa760/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 760 - T99 0199c28–0200a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa760/vi/tue_sy-thang" target="_blank" rel="noopener">sa760/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang trí cho cuộc đời êm ả, mà là câu trả lời cho những điều ai cũng phải đối diện. Già, bệnh, chết không thể xóa khỏi thế gian, nhưng nỗi khổ của tâm trước chúng thì có đường để vượt qua.
@@ -79,7 +79,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">“Ta sẽ nói về Học và Vô học. Hãy lắng nghe và suy nghĩ kỹ. Thế là Học? Học thành tựu chánh kiến, học thành tựu chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là Học. Những gì là Vô học? Vô học thành tựu chánh kiến, Vô học thành tựu chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là Vô học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Học và Vô học, cũng vậy Đại sĩ và Chánh sĩ cũng nói như vậy.</p>
-<span class="kinh-cite">SA 761 - T99 0200a15–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa761/vi/tue_sy-thang" target="_blank" rel="noopener">sa761/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 761 - T99 0200a15–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa761/vi/tue_sy-thang" target="_blank" rel="noopener">sa761/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA762 - Kinh Thánh Lậu Tận (<span class="han">八正道分</span>)
@@ -91,7 +91,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta sẽ nói về Thánh lậu tận. Sao gọi là Thánh lậu tận? Vô học thành tựu chánh kiến,… cho đến không còn Học thành tựu chánh định. Đó gọi là bậc Thánh lậu tận.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 762 - T99 0200a24–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa762/vi/tue_sy-thang" target="_blank" rel="noopener">sa762/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 762 - T99 0200a24–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa762/vi/tue_sy-thang" target="_blank" rel="noopener">sa762/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA763 - Kinh Tám Thánh Đạo Phần (<span class="han">修</span>)
@@ -103,7 +103,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về tám Thánh đạo phần. Những gì là tám? Đó là Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 763 - T99 0200a29–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa763/vi/tue_sy-thang" target="_blank" rel="noopener">sa763/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 763 - T99 0200a29–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa763/vi/tue_sy-thang" target="_blank" rel="noopener">sa763/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA764 - Kinh Tu Tám Thánh Đạo (<span class="han">修</span>)
@@ -115,7 +115,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta sẽ nói về sự tu tập tám Thánh đạo. Hãy lắng nghe và, suy nghĩ kỹ. Tu tập tám Thánh đạo là thế nào? Tỳ-kheo tu tập chánh kiến, y viễn ly, y vô dục, y diệt, hướng đến xả. Tu chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định, đều y viễn ly, y vô dục, y diệt, hướng đến xả. Đó gọi là tu tám Thánh đạo.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 764 - T99 0200b05–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa764/vi/tue_sy-thang" target="_blank" rel="noopener">sa764/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 764 - T99 0200b05–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa764/vi/tue_sy-thang" target="_blank" rel="noopener">sa764/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA765 - Kinh Quá Khứ Vị Lai (<span class="han">清淨</span>)
@@ -126,7 +126,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về Tỳ-kheo đã tu tập tám Thánh đạo trong quá khứ, sẽ tu tập tám Thánh đạo trong vị lai, chi tiết cho đến, các Tỳ-kheo sau khi nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.”</p>
-<span class="kinh-cite">SA 765 - T99 0200b12–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa765/vi/tue_sy-thang" target="_blank" rel="noopener">sa765/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 765 - T99 0200b12–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa765/vi/tue_sy-thang" target="_blank" rel="noopener">sa765/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA766 - Kinh Chưa Khởi Thì Khởi (<span class="han">清淨</span>)
@@ -140,7 +140,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">“Nếu đối với chánh kiến thanh tịnh, trắng tinh, không có các lỗi lầm, xa lìa các phiền não; chánh kiến chưa khởi có thể khởi… cho đến chánh định cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như chỉ trừ những gì Phật đã điều phục, cũng vậy chỉ trừ những gì Thiện Thệ đã điều phục cũng nói như trên.</p>
-<span class="kinh-cite">SA 766 - T99 0200b16–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa766/vi/tue_sy-thang" target="_blank" rel="noopener">sa766/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 766 - T99 0200b16–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa766/vi/tue_sy-thang" target="_blank" rel="noopener">sa766/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA767 - Kinh Khối Thiện (<span class="han">聚</span>)
@@ -153,7 +153,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">“Nói tụ bất thiện tức chỉ cho năm triền cái. Đó là chánh thuyết. Vì sao? Tụ chỉ thuần bất thiện, đó là năm triền cái. Những gì là năm? Đó la tham dục, sân nhuế, thùy miên, trạo hối và nghi cái.</p>
 <p class="viet">“Nói tụ thiện, tức chỉ cho tám Thánh đạo. Đó là chánh thuyết. Vì sao? Tụ chỉ thuần đầy pháp thiện, đó là tám Thánh đạo. Những gì là tám? Đó là chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 767 - T99 0200b24–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa767/vi/tue_sy-thang" target="_blank" rel="noopener">sa767/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 767 - T99 0200b24–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa767/vi/tue_sy-thang" target="_blank" rel="noopener">sa767/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA768 - Thiện tri thức là trọn phạm hạnh (Bát chánh đạo)
@@ -164,7 +164,7 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <p class="viet">Một thời, Phật ở trong tinh xá Sơn cốc, thành Vương xá. Bấy giờ Tôn giả A-nan một mình ở nơi chỗ vắng, tự nghĩ như vầy: “Một nửa phạm hạnh, tức là thiện tri thức, thiện bạn đảng, thiện tùy tùng… cho đến Phật bảo A-nan:</p>
 <p class="viet">“Phạm hạnh viên mãn, thuần nhất thanh tịnh, tức là thiện tri thức. Vì sao? Vì Ta là thiện tri thức nên khiến cho các chúng sanh tu tập chánh kiến, y viễn ly, y vô dục, y diệt, hướng đến xả… cho đến tu chánh định, y viễn ly, y vô dục, y diệt, hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 768 - T99 0200c04–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 768 - T99 0200c04–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Cùng câu hỏi của Tôn giả A-nan như kinh trước, nhưng ở đây Phật nói nhờ thiện tri thức mà người ta tu chánh kiến cho đến chánh định, y viễn ly, y vô dục, y diệt, hướng đến xả. Thiện tri thức vì thế là toàn bộ phạm hạnh, không phải một nửa.
@@ -193,7 +193,7 @@ Cùng câu hỏi của Tôn giả A-nan như kinh trước, nhưng ở đây Ph�
 <p class="viet">Vĩnh viễn không chỗ lo;</p>
 <p class="viet">Người trí đi chiến xa,</p>
 <p class="viet">Dẹp kẻ thù vô trí.</p>
-<span class="kinh-cite">SA 769 - T99 0200c12–0201a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 769 - T99 0200c12–0201a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thấy Bà-la-môn Sanh Văn đi cỗ xe toàn màu trắng, người đời khen đó là xe tốt nhất. Tôn giả A-nan thưa Phật, Phật dạy cỗ xe tốt nhất là Bát Thánh đạo, gọi là xe Chánh pháp, xe Thiên, xe Phạm; bài kệ ví tín, giới, tàm quý, niệm, xả, trí, tinh tấn như các bộ phận của chiến xa.
@@ -208,7 +208,7 @@ Thấy Bà-la-môn Sanh Văn đi cỗ xe toàn màu trắng, người đời khe
 <p class="viet">“Nên xa lìa tà kiến, nên đoạn trừ tà kiến. Nếu tà kiến mà không thể đoạn trừ được, thì Ta đã không bao giờ nói nên xa lìa tà kiến. Vì tà kiến có thể đoạn trừ được, nên Ta nói Tỳ-kheo hãy xa lìa tà kiến. Nếu không xa lìa tà kiến, thì tà kiến sẽ tạo ra cái khổ phi nghĩa, không lợi ích. Cho nên Ta nói hãy xa lìa tà kiến. Cũng vậy tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định cũng nói như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, khi xa lìa tà kiến rồi, nên tu tập chánh kiến. Nếu chánh kiến tu không được, Ta đã không bao giờ nói tu tập chánh kiến. Vì tu tập chánh kiến được, nên Ta nói Tỳ-kheo hãy tu tập chánh kiến. Nếu không tu tập chánh kiến, thì sẽ tạo ra cái khổ phi nghĩa không lợi ích. Vì không tu tập chánh kiến tạo ra cái khổ phi nghĩa, không lợi ích, cho nên Ta nói phải tu tập chánh kiến, vì mục đích lợi ích, luôn được an lạc. Cho nên Tỳ-kheo hãy tu tập chánh kiến. Cũng vậy, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 770 - T99 0201a10–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa770/vi/tue_sy-thang" target="_blank" rel="noopener">sa770/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 770 - T99 0201a10–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa770/vi/tue_sy-thang" target="_blank" rel="noopener">sa770/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là một lời động viên: Phật không bắt ai làm điều không thể. Thói quen nghĩ sai, nói sai có thể đổi được, nên mới có đường tu.

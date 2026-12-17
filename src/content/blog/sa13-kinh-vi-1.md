@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu chúng sanh nào không nếm vị ngọt của sắc thì sẽ không nhiễm đắm sắc. Vì chúng sanh nếm vị ngọt của sắc cho nên bị đắm trước.</p>
 <p class="viet">“Cũng vậy, chúng sanh nào không nếm vị ngọt của thọ, tưởng, hành, thức thì chúng sanh ấy không bị đắm nhiễm thức. Vì chúng sanh nếm vị ngọt của thọ, tưởng, hành, thức cho nên chúng sanh ấy bị nhiễm trước vào thức.</p>
-<span class="kinh-cite">SA 13 - T99 0002b16–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 13 - T99 0002b16–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì có tai hại nên nhàm chán - SA 13 ¶4-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Nhược sắc ư chúng sanh bất vi hoạn giả, bỉ chư chúng sanh bất ưng yếm sắc, dĩ sắc vi chúng sanh hoạn cố, bỉ chư chúng sanh tắc yếm ư sắc. Như thị thọ, tưởng, hành, thức bất vi hoạn giả, bỉ chư chúng sanh bất ưng yếm thức; dĩ thọ, tưởng, hành, thức vi chúng sanh hoạn cố, bỉ chư chúng sanh tắc yếm ư thức.</p>
 <p class="viet">“Này các Tỳ-kheo, nếu sắc đối với chúng sanh không phải là sự tai hại, thì chúng sanh ấy không nên nhàm chán sắc. Vì sắc là mối hại của chúng sanh cho nên những chúng sanh ấy nhàm chán sắc.</p>
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức nếu không phải là mối hại thì chúng sanh ấy không nên nhàm chán thức. Vì thọ, tưởng, hành, thức là mối hại của chúng sanh, cho nên những chúng sanh ấy nhàm chán thức.</p>
-<span class="kinh-cite">SA 13 - T99 0002b20–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 13 - T99 0002b20–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì có xuất ly nên thoát ly - SA 13 ¶6-7</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Nhược sắc ư chúng sanh vô xuất ly giả, bỉ chư chúng sanh bất ưng xuất ly ư sắc; dĩ sắc ư chúng sanh hữu xuất ly cố, bỉ chư chúng sanh xuất ly ư sắc. Như thị thọ, tưởng, hành, thức ư chúng sanh vô xuất ly giả, bỉ chư chúng sanh bất ưng xuất ly ư thức. Dĩ thọ, tưởng, hành, thức ư chúng sanh hữu xuất ly cố, bỉ chư chúng sanh xuất ly ư thức.</p>
 <p class="viet">“Này các Tỳ-kheo, nếu sắc đối với chúng sanh mà không có sự xuất ly, thì những chúng sanh ấy không nên thoát ly sắc. Vì sắc đối với chúng sanh có sự xuất ly, cho nên những chúng sanh ấy thoát ly sắc.</p>
 <p class="viet">“Cũng vậy, nếu thọ, tưởng, hành, thức đối với chúng sanh không có sự xuất ly, thì những chúng sanh ấy không nên thoát ly thức. Vì thọ, tưởng, hành, thức đối với chúng sanh có sự xuất ly, cho nên những chúng sanh ấy thoát ly thức.</p>
-<span class="kinh-cite">SA 13 - T99 0002b25–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 13 - T99 0002b25–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật nên chứng Chánh giác - SA 13 ¶8-9</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Nhược ngã ư thử ngũ thọ ấm bất như thực tri vị thị vị, hoạn thị hoạn, ly thị ly giả, ngã ư chư thiên, nhược ma, nhược phạn, sa-môn, Bà-la-môn, thiên, nhân chúng trung, bất thoát, bất xuất, bất ly, vĩnh trú điên đảo, diệc bất năng tự chứng đắc a-nậu-đa-la tam-miệu tam-bồ-đề. “Chư Tỳ-kheo! Ngã dĩ như thực tri thử ngũ thọ ấm vị thị vị, hoạn thị hoạn, ly thị ly cố, ngã ư chư thiên, nhược ma, nhược phạn, sa-môn, Bà-la-môn, thiên, nhân chúng trung, tự chứng đắc thoát, đắc xuất, đắc ly, đắc giải thoát kết buộc, vĩnh bất trú điên đảo, diệc năng tự chứng đắc a-nậu-đa-la tam-miệu tam-bồ-đề.”</p>
 <p class="viet">“Này các Tỳ-kheo, nếu Ta đối với năm thọ ấm này mà không biết một cách như thạât vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, thì Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã không thể tự chứng, không được thoát, không vượt ra, không xa lìa, vĩnh viễn an trú trong sự điên đảo, cũng không thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">“Này các Tỳ-kheo, vì Ta đã biết năm thọ ấm này một cách như thật rằng vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, nên Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã có thể tự chứng, đã thoát, đã vượt ra, đã xa lìa, vĩnh viễn không an trú trong sự điên đảo, cũng có thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.”</p>
-<span class="kinh-cite">SA 13 - T99 0002c01–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 13 - T99 0002c01–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 13 - T99 0002c09–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 13 - T99 0002c09–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa13/vi/tue_sy-thang" target="_blank" rel="noopener">sa13/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

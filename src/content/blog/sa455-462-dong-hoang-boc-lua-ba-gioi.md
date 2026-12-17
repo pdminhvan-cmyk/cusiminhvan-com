@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Tỳ-kheo, đó gọi là duyên các chủng loại sai biệt giới sanh các chủng loại sai biệt xúc… cho đến vì duyên các nhiệt nên sanh ra các thứ mong cầu, chứ không phải duyên các thứ mong cầu nên sanh ra các nhiệt,… cho đến không phải duyên các xúc nên sanh ra các giới, mà chỉ vì duyên các giới nên sanh ra các thứ xúc,… cho đến, duyên các nhiệt nên sanh ra các thứ mong cầu.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Giống như nội lục nhập xứ, ngoại lục nhập xứ cũng nói như vậy.</p>
-<span class="kinh-cite">SA 455 - T99 0125a07–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa455/vi/tue_sy-thang" target="_blank" rel="noopener">sa455/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 455 - T99 0125a07–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa455/vi/tue_sy-thang" target="_blank" rel="noopener">sa455/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA456 - Bảy giới: từ quang giới đến diệt giới
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới; các cõi này ngay nơi chánh thọ đang tự hành mà đạt được. Phi tưởng phi phi tưởng nhập xứ giới ở nơi chánh thọ của đệ nhất hữu mà đạt được và diệt giới do chánh thọ của diệt hữu thân mà đạt được.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 456 - T99 0116c12–0117a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 456 - T99 0116c12–0117a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đức Phật nêu bảy giới: quang giới, tịnh giới, bốn vô sắc nhập xứ giới và diệt giới. Một Tỳ-kheo hỏi mỗi giới duyên đâu mà có và do chánh thọ nào mà đạt; Phật lần lượt trả lời, như quang giới duyên bóng tối, diệt giới duyên hữu thân và đạt được do chánh thọ diệt hữu thân.
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Đối với Chánh đẳng Chánh giác mà khởi kiến giải không phải Chánh đẳng Chánh giác, cũng duyên theo giới mà sanh ra, không phải không duyên giới. Vì sao? Giới của phàm phu là vô minh giới. Như trước Ta đã nói, duyên hạ giới sanh hạ thuyết, hạ kiến,… cho đến, hạ thọ sanh. Duyên trung giới cũng như vậy, đối với thắng giới, cũng sanh thắng thuyết, thắng kiến, cho đến, thắng thọ sanh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 457 - T99 0117a04–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 457 - T99 0117a04–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đàn-na rồi dạy: do duyên giới mà sanh thuyết, sanh kiến, sanh tư duy, sanh thọ. Duyên hạ giới thì sanh hạ thuyết cho đến hạ thọ sanh; trung giới và thắng giới cũng như vậy.
@@ -109,7 +109,7 @@ Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đ�
 <p class="viet">“Nếu các Sa-môn, Bà-la-môn an trụ nơi sanh mà sanh tưởng bất hại, không lìa bỏ, không loại bỏ, không nhả ra, ngay hiện tại sống lạc; không khổ, không khốn quẫn, không thất vọng, không nóng bức; sau khi chết sanh vào cõi lành.</p>
 <p class="viet">“Ví như ven thành ấp, làng xóm, có cánh đồng hoang chợt bốc lửa lớn. Có người có khả năng dùng tay, chân để dập tắt lửa. Nên biết, các chúng sanh sống nương cây cỏ đều không bị hại. Cũng vậy, Sa-môn, Bà-la-môn an trụ nơi sanh mà sanh tưởng bất hại, không lìa bỏ, không loại bỏ, không nhả ra, ngay hiện tại sống lạc; không khổ, không khốn quẫn, không thất vọng, không nóng bức; sau khi chết sanh vào cõi lành.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 458 - T99 0117a22–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa458/vi/tue_sy-thang" target="_blank" rel="noopener">sa458/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 458 - T99 0117a22–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa458/vi/tue_sy-thang" target="_blank" rel="noopener">sa458/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA459 - Kinh Tự Tác (<span class="han">自作</span>)
@@ -139,7 +139,7 @@ Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đ�
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Ở đời có nhiều công việc, ông nên đúng thời.”</p>
 <p class="viet">Sau khi nghe lời Phật dạy, Bà-la-môn hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 459 - T99 0117c03–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa459/vi/tue_sy-thang" target="_blank" rel="noopener">sa459/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 459 - T99 0117c03–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa459/vi/tue_sy-thang" target="_blank" rel="noopener">sa459/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA461 - Kinh Tam Giới (1) (<span class="han">三界</span>)
@@ -156,7 +156,7 @@ Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đ�
 <p class="viet">Hiểu rõ về Dục giới,<br>Sắc giới cũng như vậy.<br>Bỏ tất cả hữu dư,<br>Được tịch diệt vô dư.</p>
 <p class="viet">Nơi thân hòa hợp giới,<br>Đoạn tuyệt, chứng vô dư.<br>Đấng Chánh Giác đã chỉ,<br>Dấu vô ưu, ly cấu.</p>
 <p class="viet">Tôn giả A-nan nói kinh này xong, gia chủ Cù-sư-la hoan hỷ, tùy hỷ, rồi lui ra.</p>
-<span class="kinh-cite">SA 461 - T99 0118a09–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa461/vi/tue_sy-thang" target="_blank" rel="noopener">sa461/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 461 - T99 0118a09–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa461/vi/tue_sy-thang" target="_blank" rel="noopener">sa461/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA462 - Kinh Tam Giới (2) (<span class="han">三界</span>)
@@ -173,7 +173,7 @@ Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đ�
 <p class="viet">Nếu chúng sanh Sắc giới,<br>Và trụ Vô sắc giới,<br>Mà không biết Diệt giới,<br>Thì lại thọ các hữu.</p>
 <p class="viet">Nếu đoạn được sắc giới,<br>Không trụ vô sắc giới,<br>Diệt giới, tâm giải thoát,<br>Thì xa lìa sanh tử.</p>
 <p class="viet">Khi Tôn giả A-nan nói kinh này xong, thì gia chủ Cù-sư-la tùy hỷ, vui mừng làm lễ mà lui.</p>
-<span class="kinh-cite">SA 462 - T99 0118a21–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa462/vi/tue_sy-thang" target="_blank" rel="noopener">sa462/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 462 - T99 0118a21–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa462/vi/tue_sy-thang" target="_blank" rel="noopener">sa462/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một ý nghĩ giận nhỏ như tàn lửa trên đồng cỏ khô. Dập sớm bằng tay còn dễ, để lan thì khó.

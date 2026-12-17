@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Pháp Hiền thánh khéo nói,<br>Đây là điều tối thượng.<br>Ái ngữ chẳng phải không,<br>Đây là điều thứ hai.</p>
 <p class="viet">Nói thật chẳng hư vọng,<br>Đây là lời thứ ba;<br>Thuyết pháp không nói khác,<br>Đây là điều thứ tư.</p>
 <p class="viet">“Này các Tỳ-kheo, đó gọi là nói về bốn cú pháp.”</p>
-<span class="kinh-cite">SA 1218 - T99 0332a09–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1218 - T99 0332a09–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bà-kỳ-xá xin tán thán - SA 1218 ¶6-7</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật dạy:</p>
 <p class="viet">“Tùy theo sở thích mà nói.”</p>
 <p class="viet">Lúc ấy, Tôn giả Bà-kỳ-xá liền nói kệ:</p>
-<span class="kinh-cite">SA 1218 - T99 0332a15–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1218 - T99 0332a15–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen bốn pháp cú - SA 1218 ¶8-11</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Điều người ái ngữ thuyết,<br>Nói làm người hoan hỷ;<br>Không khiến họ làm ác,<br>Thì đó là ái thuyết.</p>
 <p class="viet">Nói thật, biết cam lộ,<br>Nói thật, biết vô thượng.<br>Nói pháp, nói nghĩa thật,<br>Chỗ Chánh sĩ kiến lập.</p>
 <p class="viet">Như pháp Phật đã nói,<br>Đạo Niết-bàn an ổn;<br>Diệt trừ tất cả khổ,<br>Đó gọi khéo nói pháp.</p>
-<span class="kinh-cite">SA 1218 - T99 0332a20–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1218 - T99 0332a20–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1218 - T99 0332a28–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1218 - T99 0332a28–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1218/vi/tue_sy-thang" target="_blank" rel="noopener">sa1218/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

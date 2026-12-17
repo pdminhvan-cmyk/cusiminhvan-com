@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là hàng thiện nam có đủ nhanh nhẹn, có đủ sắc, nhưng chẳng có đủ hình thể? Hàng thiện nam biết như thật ‘Đây là Khổ Thánh đế,… cho đến không còn tái sanh đời sau nữa’, đó gọi là có đủ nhanh nhạy. Thế nào là có đủ sắc? Nếu có ai hỏi về Luận, Luật,… cho đến có thể vì họ quyết định giải nói, đó gọi là có đủ sắc. Thế nào là chẳng có đủ hình thể? Chẳng phải tiếng tăm, đức lớn,… cho đến không thể cảm hóa được thuốc men các loại, đó gọi là hàng thiện nam có đủ nhanh nhẹn, có đủ sắc, nhưng chẳng có đủ hình thể.</p>
 <p class="viet">“Thế nào là hàng thiện nam có đủ nhanh nhẹn, có đủ sắc, cũng có đủ hình thể? Hàng thiện nam biết như thật ‘Đây là Khổ Thánh đế,… cho đến không còn tái sanh đời sau nữa’, đó gọi là có đủ nhanh nhẹn. Thế nào là sắc có đủ? Hàng thiện nam nếu có ai hỏi về Luận, Luật,… cho đến có thể vì họ quyết định giải nói, đó gọi là có đủ sắc. Thế nào là có đủ hình thể? Hàng thiện nam tiếng tăm, đức lớn,… cho đến thể cảm hóa thuốc men các loại, đó gọi có đủ hình thể, hay đó gọi là hàng thiện nam có đủ nhanh nhẹn, có đủ sắc, có đủ hình thể.”</p>
 <p class="viet">Sau khi Đức Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 919 - T99 0233b13–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa919/vi/tue_sy-thang" target="_blank" rel="noopener">sa919/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 919 - T99 0233b13–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa919/vi/tue_sy-thang" target="_blank" rel="noopener">sa919/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA920 - Kinh Ngựa Kéo Xe Vua (<span class="han">三</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế gian có ba loại ngựa tốt được vua dùng để kéo xe. Những gì là ba? Loại ngựa tốt có đủ sắc, có đủ lực, có đủ nhanh nhẹn. Cũng vậy, ở Chánh pháp luật cũng có ba hàng thiện nam, là nơi thế gian phụng sự, cúng dường cung kính, là ruộng phước trên hết. Những gì là ba? Hàng thiện nam có đủ sắc, có đủ lực, có đủ nhanh nhẹn.</p>
 <p class="viet">“Thế nào là có đủ sắc? Là hàng thiện nam sống an trụ tịnh giới, luật nghi Ba-la-đề-mộc-xoa, có đầy đủ oai nghi hành xử, thấy tội vi tế thường phát sanh lòng sợ hãi, thọ trì học giới. Đó gọi là có đủ sắc. Thế nào là có đủ lực? Đối với pháp ác bất thiện đã sanh khiến đoạn diệt, phát khởi ý dục, tinh cần phương tiện, nhiếp thọ tăng trưởng. Đối với pháp ác bất thiện chưa sanh không cho sanh khởi, phát khởi ý dục, tinh cần phương tiện, nhiếp thọ tăng trưởng. Đối với pháp thiện chưa sanh khiến sanh khởi, phát khởi ý dục, tinh cần phương tiện, nhiếp thọ tăng trưởng. Đối với pháp thiện đã sanh, an trụ không cho mất, phát khởi ý dục, tinh cần phương tiện, nhiếp thọ tăng trưởng. Đó gọi là có đủ lực. Thế nào là có đủ nhanh nhẹn? Là biết như thật ‘Đây là Khổ Thánh đế’,… cho đến đạt được A-la-hán, không còn tái sanh đời sau nữa, đó gọi là có đủ nhanh nhẹn, hay gọi là hàng thiện nam có đủ sắc, có đủ lực, có đủ nhanh nhẹn.”</p>
 <p class="viet">Sau khi Đức Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 920 - T99 0233c20–0234a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa920/vi/tue_sy-thang" target="_blank" rel="noopener">sa920/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 920 - T99 0233c20–0234a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa920/vi/tue_sy-thang" target="_blank" rel="noopener">sa920/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA921 - Kinh Bốn Đức (<span class="han">四</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Trúc, khu Ca-lan-đà tại thành Vương xá. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ngựa tốt thế gian có đủ bốn năng lực, nên biết chúng được vua dùng để kéo xe. Những gì là bốn? Đó là khôn ngoan, nhanh nhẹn, kham năng, thuần tánh. Cũng vậy, hàng thiện nam thành tựu bốn đức, được thế gian tôn trọng, phụng sự cúng dường, là đám ruộng phước trên hết. Những gì là bốn? Là thiện nam thành tựu giới thân vô học, định thân vô học, tuệ thân vô học và giải thoát thân vô học.”</p>
 <p class="viet">Sau khi Đức Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 921 - T99 0234a09–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa921/vi/tue_sy-thang" target="_blank" rel="noopener">sa921/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 921 - T99 0234a09–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa921/vi/tue_sy-thang" target="_blank" rel="noopener">sa921/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA922 - Kinh Bóng Roi (<span class="han">鞭影</span>)
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, có hàng thiện nam không do nghe, thấy những người nam nữ chòm xóm láng giềng khác bị khổ vì lão bệnh tử mà sanh lòng sợ hãi với chánh tư duy; nhưng vì thấy thành ấp chòm xóm có những người quen biết, thân thuộc bị khổ vì lão bệnh tử nên sanh lòng sợ hãi với chánh tư duy. Như con ngựa tốt kia, phải bị roi chạm vào da thịt, sau đó mới chịu theo ý điều phục người điều khiển, đó gọi là hàng thiện nam ở trong Chánh pháp luật có thể tự điều phục.</p>
 <p class="viet">“Lại nữa, có hàng thiện nam không do nghe thấy những người nam nữ chòm xóm láng giềng khác và những người thân thuộc bị khổ vì lão bệnh tử nên sanh lòng sợ hãi với chánh tư duy; nhưng chính tự thân bị khổ vì lão bệnh tử mới sanh lòng nhàm tởm sợ hãi với chánh tư duy. Như con ngựa tốt kia, phải bị đâm vào da thịt thấu xương cốt, sau đó mới chịu theo ý điều phục của người điều khiển, thì đó gọi là hàng thiện nam thứ tư ở trong Chánh pháp luật có thể tự điều phục.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 922 - T99 0234a17–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa922/vi/tue_sy-thang" target="_blank" rel="noopener">sa922/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 922 - T99 0234a17–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa922/vi/tue_sy-thang" target="_blank" rel="noopener">sa922/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh không bắt ai phải sợ hãi, mà hỏi: mình cần đến mức nào mới tỉnh? Có người đọc tin một người lạ mất đã biết quý thời gian, có người phải đợi chính mình ngã bệnh. Tỉnh sớm thì đỡ đau.
@@ -132,7 +132,7 @@ Kinh không bắt ai phải sợ hãi, mà hỏi: mình cần đến mức nào 
 <p class="viet">Phật bảo chủ tụ lạc:</p>
 <p class="viet">“Lành thay những lời này!”</p>
 <p class="viet">Người chủ tụ lạc luyện ngựa Chỉ-thi nghe những gì Phật đã dạy, hoan hỷ, tùy hỷ, lễ dưới chân rồi lui.</p>
-<span class="kinh-cite">SA 923 - T99 0234b22–0235a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa923/vi/tue_sy-thang" target="_blank" rel="noopener">sa923/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 923 - T99 0234b22–0235a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa923/vi/tue_sy-thang" target="_blank" rel="noopener">sa923/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

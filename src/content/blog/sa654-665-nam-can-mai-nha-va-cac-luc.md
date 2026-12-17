@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Căn, những gì gọi là năm? Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ. Năm Căn này, căn Tuệ nhiếp thọ tất cả. Thí như các thứ cây gỗ của nhà, gác, thì cây đòn nóc là ở trên hết, mọi cây gỗ khác đều nương vào cây đòn nóc mà giữ yên. Như vậy trong năm căn, Tuệ thâu nhiếp tất cả nên Tuệ trên hết.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 654 - T99 0183b19–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa654/vi/tue_sy-thang" target="_blank" rel="noopener">sa654/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 654 - T99 0183b19–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa654/vi/tue_sy-thang" target="_blank" rel="noopener">sa654/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh rất đời thường: cây đòn nóc không phải là cả ngôi nhà, nhưng thiếu nó thì mọi cây gỗ khác không có chỗ tựa. Tuệ không thay thế tín, tấn, niệm, định mà giữ cho chúng đi đúng hướng.
@@ -58,7 +58,7 @@ Hình ảnh rất đời thường: cây đòn nóc không phải là cả ngôi
 <p class="viet">“Có năm Căn. Những gì gọi là năm? Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ. Căn Tín, nên biết, đó là bốn Bất hoại tịnh. Căn Tinh tấn, nên biết, đó là bốn Chánh đoạn. Căn Niệm, nên biết, đó là bốn Niệm xứ. Căn Định, nên biết, đó là bốn Thiền. Căn Tuệ, nên biết, đó là bốn Thánh đế.</p>
 <p class="viet">“Các công đức này Tuệ đứng hàng đầu, vì Tuệ nhiếp trì tất cả.”</p>
 <p class="viet">Cho đến sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 655 - T99 0183b26–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa655/vi/tue_sy-thang" target="_blank" rel="noopener">sa655/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 655 - T99 0183b26–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa655/vi/tue_sy-thang" target="_blank" rel="noopener">sa655/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh lặp lại cách hiểu năm căn của SA646 (tín là bốn bất hoại tịnh, tấn là bốn chánh đoạn, niệm là bốn niệm xứ, định là bốn thiền, tuệ là bốn Thánh đế) rồi thêm câu kết: tuệ đứng hàng đầu.
@@ -75,7 +75,7 @@ Kinh lặp lại cách hiểu năm căn của SA646 (tín là bốn bất hoại
 <p class="viet">“Như căn Tín, cũng vậy căn Tinh tấn, căn Niệm, căn Định, căn Tuệ cũng nói như vậy.</p>
 <p class="viet">“Cho nên khi đối với năm căn này, căn Tuệ đứng hàng đầu vì nhiếp trì tất cả. Thí như các thứ cây gỗ của nhà, gác, thì cây đòn nóc là ở trên hết, mọi cây gỗ khác đều nương vào cây đòn nóc mà giữ yên. Như vậy trong năm căn, Tuệ trên hết vì Tuệ thâu nhiếp tất cả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 656 - T99 0183c05–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa656/vi/tue_sy-thang" target="_blank" rel="noopener">sa656/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 656 - T99 0183c05–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa656/vi/tue_sy-thang" target="_blank" rel="noopener">sa656/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ý đáng chú ý: tín được tu "y viễn ly, y vô dục, y tịch diệt, hướng đến xả". Thành tựu căn tín "tức là căn tuệ", nghĩa là niềm tin đúng đắn luôn đi cùng hiểu biết, không phải tin suông.
@@ -91,7 +91,7 @@ Bản Việt của kinh này có một chỗ người dịch tự ghi dấu (?) 
 <p class="viet">“Có năm Căn, những gì gọi là năm? Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ.</p>
 <p class="viet">“Thánh đệ tử thành tựu căn Tín, học như vầy: ‘Thánh đệ tử sanh tử từ vô thỉ. Bị vô minh che lấp, ái trói buộc, chúng sanh mãi mãi trôi lăn qua lại trong sanh tử, không biết bản tế. Vì có nhân nên có sanh tử. Nếu nhân vĩnh viễn đoạn tận thì sẽ không có sanh tử. Vô minh là khối tối tăm vĩ đại làm chướng ngại, ai nhập Bát-niết-bàn? mà chỉ có khổ diệt, khổ dứt, mát mẻ không còn (?).’ Như căn Tín, cũng vậy căn Tinh tấn, căn Niệm, căn Định, căn Tuệ cũng nói như vậy. Trong năm Căn này, Tuệ nhiếp trì tất cả nên nó là hàng đầu. Thí như cây đòn nóc của nhà gác, vì nó giữ vững các cây nên nó ở trên hết.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 657 - T99 0183c16–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa657/vi/tue_sy-thang" target="_blank" rel="noopener">sa657/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 657 - T99 0183c16–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa657/vi/tue_sy-thang" target="_blank" rel="noopener">sa657/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Niềm tin ở đây là hiểu rằng sanh tử có nguyên nhân (vô minh che lấp, ái trói buộc); nhân dứt thì sanh tử dứt. Đó là niềm tin có lý do, đặt trên quan sát nhân quả.
@@ -106,7 +106,7 @@ Niềm tin ở đây là hiểu rằng sanh tử có nguyên nhân (vô minh che
 <p class="viet">“Có năm Căn, là Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ.</p>
 <p class="viet">“Thế nào là căn Tín? Tín tâm mà Thánh đệ tử phát khởi nơi Như Lai, có gốc rễ bền chặt, chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn cùng các pháp thế gian không thể nào phá hoại được; đó gọi là căn Tín. Thế nào là căn Tinh tấn? Là bốn Chánh đoạn. Thế nào là căn Niệm? Là bốn Niệm xứ. Thế nào là căn Định? Là bốn Thiền. Thế nào là căn Tuệ? Là bốn Thánh đế. Những công đức này đều lấy Tuệ làm đầu, thí như nhà, gác, cây đòn nóc là ở trên hết.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 658 - T99 0183c28–0184a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa658/vi/tue_sy-thang" target="_blank" rel="noopener">sa658/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 658 - T99 0183c28–0184a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa658/vi/tue_sy-thang" target="_blank" rel="noopener">sa658/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Căn tín được định nghĩa là niềm tin nơi Như Lai "có gốc rễ bền chặt", chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn cùng các pháp thế gian không phá được. Gốc rễ đó cũng lấy tuệ làm đầu.
@@ -121,7 +121,7 @@ Căn tín được định nghĩa là niềm tin nơi Như Lai "có gốc rễ b
 <p class="viet">“Có năm Căn, những gì là năm? Đó là, căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ. Đối với năm Căn này, nếu tu tập, tu tập nhiều, thì tất cả những cái khổ quá khứ, hiện tại, vị lai đều sẽ dứt sạch.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như đoạn khổ, cũng vậy cứu cánh biên tế khổ, đoạn tận khổ, dập tắt khổ, diệt tận khổ, qua dòng khổ, giải thoát mọi trói buộc, tổn hại sắc, đoạn tận tất cả lậu quá khứ, hiện tại, vị lai; đều cũng nói như vậy.</p>
-<span class="kinh-cite">SA 660 - T99 0184a21–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa660/vi/tue_sy-thang" target="_blank" rel="noopener">sa660/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 660 - T99 0184a21–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa660/vi/tue_sy-thang" target="_blank" rel="noopener">sa660/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phần lược cuối kinh kê một chuỗi cách nói tương đương: cứu cánh biên tế khổ, đoạn tận khổ, qua dòng khổ, giải thoát mọi trói buộc, đoạn tận các lậu quá khứ, hiện tại, vị lai.
@@ -137,7 +137,7 @@ Từ đây bắt đầu nhóm kinh về các lực. Chữ "số" (數) trong "s�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có hai loại sức mạnh. Những gì là hai? Sức mạnh của số và sức mạnh của tu. Thế nào là sức mạnh của số? Thánh đệ tử ở dưới bóng cây, ngồi trong rừng vắng, tư duy như vầy: ‘Đối với ác hành của thân, đời này và đời sau chịu báo ác. Nếu thân ta làm hạnh ác, thì tự ta phải tự chê trách và khiến người khác cũng chê trách ta. Đại Sư của ta cũng sẽ chê trách ta, Đại đức phạm hạnh của ta cũng chê trách ta. Ta sẽ bị khiển trách đúng pháp, tiếng ác của ta vang khắp, sau khi thân hoại mạng chung sẽ đọa ác thú, sanh trong địa ngục. Quả báo đời này và đời sau như vậy. Đoạn trừ ác hành của thân; tu thiện hành của thân. Cũng như thân làm ác, miệng, ý làm ác cũng nói như vậy. Đó gọi là sức mạnh của số. Thế nào là sức mạnh của tu? Tỳ-kheo học sức mạnh của số; Thánh đệ tử đã thành tựu được sức mạnh của số rồi, tùy thuận mà đạt được sức mạnh của tu. Khi sức mạnh của tu đã được rồi, thì sức mạnh của tu sẽ đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 661 - T99 0184b01–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa661/vi/tue_sy-thang" target="_blank" rel="noopener">sa661/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 661 - T99 0184b01–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa661/vi/tue_sy-thang" target="_blank" rel="noopener">sa661/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Sức suy xét được mô tả rất cụ thể: nghĩ đến hậu quả của việc ác ngay đời này (tự chê trách, người trí chê trách, tiếng xấu) và đời sau. Đây là động lực đạo đức dựa trên hiểu biết hậu quả. Phần "đọa ác thú, sanh trong địa ngục" là cách kinh nói về quả xấu theo vũ trụ quan cổ Ấn; điều cốt lõi là thấy rõ việc ác gây khổ cho mình và người.
@@ -152,7 +152,7 @@ Sức suy xét được mô tả rất cụ thể: nghĩ đến hậu quả củ
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt:</p>
 <p class="viet">“Thánh đệ tử đã học sức mạnh của số đã thành tựu, tham, nhuế, si hoặc tiết hoặc giảm, hoặc hết sạch. Thánh đệ tử y trên sức mạnh của số, xác lập trên sức mạnh của số như vậy, tùy thuận mà đạt được sức mạnh của tu lực. Khi sức mạnh của tu đã được rồi, thì sức mạnh của tu sẽ đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 662 - T99 0184b14–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa662/vi/tue_sy-thang" target="_blank" rel="noopener">sa662/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 662 - T99 0184b14–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa662/vi/tue_sy-thang" target="_blank" rel="noopener">sa662/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Khi sức suy xét đã thành tựu, tham, sân, si "hoặc tiết hoặc giảm, hoặc hết sạch", và người tu tùy thuận đạt sức mạnh của tu.
@@ -167,7 +167,7 @@ Khi sức suy xét đã thành tựu, tham, sân, si "hoặc tiết hoặc giả
 <p class="viet">“Cái gì là sức mạnh của tu? Đó là bốn Niệm xứ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như bốn Niệm xứ, cũng vậy tu bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác phần, tám Thánh đạo phần, Bốn đạo, Bốn pháp cú, Chỉ quán, cũng nói như vậy.</p>
-<span class="kinh-cite">SA 663 - T99 0184b20–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa663/vi/tue_sy-thang" target="_blank" rel="noopener">sa663/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 663 - T99 0184b20–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa663/vi/tue_sy-thang" target="_blank" rel="noopener">sa663/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đoạn lược cuối kinh nối dài thành gần trọn bộ ba mươi bảy phẩm trợ đạo, cộng thêm chỉ quán: tất cả đều là "sức mạnh của tu".
@@ -181,7 +181,7 @@ Khi sức suy xét đã thành tựu, tham, sân, si "hoặc tiết hoặc giả
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có ba thứ lực. Những gì là ba? Đó là lực Tín, lực Tinh tấn, lực Tuệ. Lại có ba lực. Những gì là ba? Đó là lực Tín, lực Niệm, lực Tuệ. Lại có ba lực. Những gì là ba? Đó là lực Tín, lực Định, lực Tuệ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 664 - T99 0184b27–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa664/vi/tue_sy-thang" target="_blank" rel="noopener">sa664/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 664 - T99 0184b27–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa664/vi/tue_sy-thang" target="_blank" rel="noopener">sa664/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba bộ ba đều mở đầu bằng tín và kết bằng tuệ; ở giữa thay nhau là tinh tấn, niệm, định. Tín và tuệ như hai đầu cân bằng: tin mà không hiểu thì dễ mù quáng, hiểu mà không tin thì khó bước đi.
@@ -195,7 +195,7 @@ Ba bộ ba đều mở đầu bằng tín và kết bằng tuệ; ở giữa tha
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có ba lực; đó là lực Tín, lực Tinh tấn, lực Tuệ. Như vậy Tỳ-kheo phải học như vầy: ‘Ta phải thành tựu lực Tín, lực Tinh tấn, lực Tuệ.’”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 665 - T99 0184c04–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa665/vi/tue_sy-thang" target="_blank" rel="noopener">sa665/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 665 - T99 0184c04–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa665/vi/tue_sy-thang" target="_blank" rel="noopener">sa665/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

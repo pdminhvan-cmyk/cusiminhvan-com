@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại nước Câu-tát-la, du hành trong nhân gian đến vườn Cấp cô độc, rừng cây Kỳ-dà, nước Xá-vệ. Bấy giờ, vua Ba-tư-nặc nghe Thế Tôn ở Câu-tát-la du hành trong nhân gian, đến vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ; nghe rồi, đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con nghe Thế Tôn tự ký thuyết đã chứng Vô thượng Bồ-đề mà mọi người đã loan truyền, là không phải hư vọng và nói quá chăng? Là đã nói như thuyết, nói như pháp, nói tùy thuận pháp chăng? Chẳng phải là bị người khác làm tổn thương đồng pháp chăng? Trong khi hỏi đáp, không bị rơi vào chỗ yếu kém chăng?”</p>
-<span class="kinh-cite">SA 1226 - T99 0334c14–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1226 - T99 0334c14–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật xác nhận, vua vẫn chưa tin - SA 1226 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những điều họ nói như vậy là lời nói chân thật, chẳng phải là hư vọng, nói như thuyết, nói như pháp, nói tùy thuận pháp. Chẳng phải là bị người khác làm tổn thương đồng pháp. Trong khi hỏi đáp, không bị rơi vào chỗ yếu kém. Vì sao? Này Đại vương, hiện tại thực sự Ta đã đắc Vô thượng Bồ-đề.”</p>
 <p class="viet">Vua Ba-tư-nặc bạch Phật:</p>
 <p class="viet">“Tuy Thế Tôn đã nói như vậy, nhưng con vẫn còn chưa tin. Vì sao? Vì trong đây còn có nhiều vị Sa-môn, Bà-la-môn tôn túc, trọng vọng, như Phú-lan-na Ca-diếp, Mặc-già-lợi Cù-xá-lê Tử, San-xà-da Tỳ-la-chi Tử, A-kỳ-đa Chỉ-xá-khâm-bà-la, Ca-la-câu-đà Ca-chiên-diên, Ni-kiền-đà Nhã-đề Tử. Những vị đó không tự nói được Vô thượng Bồ-đề. Sao Thế Tôn còn trẻ, tuổi còn nhỏ, xuất gia chưa bao lâu, mà lại tự nói chứng Vô thượng Bồ-đề?”</p>
-<span class="kinh-cite">SA 1226 - T99 0334c20–0335a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1226 - T99 0334c20–0335a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn thứ tuy nhỏ chớ coi thường - SA 1226 ¶5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo đại vương: “Hữu tứ chủng tuy tiểu nhi bất khả khinh. Hà đẳng vi tứ? Sát-lợi vương tử niên thiểu ấu tiểu nhi bất khả khinh, long tử niên thiểu ấu tiểu nhi bất khả khinh, tiểu hoả tuy vi nhi bất khả khinh, Tỳ-kheo ấu tiểu nhi bất khả khinh.” Nhĩ thời, Thế Tôn tức thuyết kệ ngôn:</p>
 <p class="viet">Phật bảo Đại vương:</p>
 <p class="viet">“Có bốn thứ tuy trẻ, nhưng không thể xem thường. Những gì là bốn? Vương tử Sát-lợi, tuổi tuy trẻ nhỏ, nhưng chớ xem thường. Rồng con, tuổi tuy trẻ nhỏ, nhưng chớ xem thường. Đóm lửa tuy nhỏ, nhưng chớ xem thường. Tỳ-kheo tuổi tuy trẻ nhỏ, nhưng chớ xem thường.”</p>
-<span class="kinh-cite">SA 1226 - T99 0335a03–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1226 - T99 0335a03–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về bốn thứ nhỏ - SA 1226 ¶6-19</div><div class="kinh-body">
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cho nên phải tự hộ,<br>Như tự hộ mạng mình;<br>Vì khéo tự hộ này,<br>Tránh xa để hộ mạng.</p>
 <p class="viet">Đủ hình tướng Sát-lợi,<br>Rắn con và đóm lửa;<br>Đủ tịnh giới, Tỳ-kheo,<br>Không nên sanh coi thường.</p>
 <p class="viet">Cho nên phải tự hộ,<br>Như tự hộ mạng mình;<br>Vì khéo tự hộ này,<br>Tránh xa để hộ mạng.</p>
-<span class="kinh-cite">SA 1226 - T99 0335a07–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1226 - T99 0335a07–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ba-tư-nặc vương văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc kia, nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1226 - T99 0335b06–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1226 - T99 0335b06–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1226/vi/tue_sy-thang" target="_blank" rel="noopener">sa1226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong giảng đường Lộc tử mẫu, vườn phía Đông, nước Xá-vệ. Bấy giờ buổi chiều, sau khi từ thiền tịnh dậy, Thế Tôn đến dưới bóng mát giảng đường, đi kinh hành giữa khoảng đất trống. Khi ấy có Bà-la-môn Kiện Mạ Bà-la-đậu-bà-giá, đến chỗ Phật, trước mặt Phật thốt ra những lời thô ác, bất thiện, mạ lỵ, chỉ trích. Thế Tôn kinh hành. Ông đi theo sau Thế Tôn. Khi Thế Tôn đã kinh hành xong, dừng lại một chỗ, Bà-la-môn nói:</p>
 <p class="viet">“Cù-đàm! Bị thua chăng?”</p>
-<span class="kinh-cite">SA 1153 - T99 0307b11–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1153 - T99 0307b11–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: hơn thua đều buông - SA 1153 ¶2</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tức thuyết kệ ngôn: “Thắng giả cánh tăng oán, phục giả ngoạ bất an,<br>Thắng phục nhị câu xả, thị đắc an ẩn miên.”</p>
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Người hơn liền thêm oán,<br>Người thua nằm không yên.<br>Hơn thua đều buông xả,<br>Là được ngủ an lành.</p>
-<span class="kinh-cite">SA 1153 - T99 0307b16–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1153 - T99 0307b16–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bà-la-môn sám hối - SA 1153 ¶3</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà-la-môn bạch ngôn: “Cù-đàm! Ngã kim hối quá, như ngu như si, bất biện bất thiện, hà ư Cù-đàm diện tiền tác thô ác bất thiện ngữ, mạ lị a trách?”</p>
 <p class="viet">Bà-la-môn bạch:</p>
 <p class="viet">“Bạch Cù-đàm, nay xin sám hối! Con thật ngu, thật si, không biết phân biệt, không tốt, ở trước mặt Cù-đàm thốt ra những lời thô ác, bất thiện, mạ lỵ, chỉ trích!”</p>
-<span class="kinh-cite">SA 1153 - T99 0307b18–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1153 - T99 0307b18–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，婆羅門聞佛所說，歡喜隨喜，復道而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ, phục đạo nhi khứ.</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1153 - T99 0307b21–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1153 - T99 0307b21–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1153/vi/tue_sy-thang" target="_blank" rel="noopener">sa1153/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

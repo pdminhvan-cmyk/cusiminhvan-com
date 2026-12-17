@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thời quá khứ, có một con chồn mèo đói khát, gầy yếu, rình con chuột ở trong hang. Nếu chuột ra thì nó sẽ bắt lấy mà ăn. Một hôm, chuột ra khỏi hang rong chơi, chú mèo kia liền chộp nuốt nhanh. Thân chuột nhỏ, bị nuốt sống vào bụng. Khi vào bụng rồi, nó ăn nội tạng mèo. Bị ăn nội tạng, mèo mê cuồng chạy lung tung khắp nơi, từ nhà trống đến gò mả, không biết dừng lại nơi nào, dần dần cho đến chết. Cũng vậy, Tỳ-kheo, có người ngu si nương nơi làng xóm mà sống, sáng sớm đắp y, ôm bát, vào thôn khất thực mà không khéo hộ thân, không giữ các căn, tâm không cột niệm, thấy các nữ nhân, khởi tư duy bất chánh, liền nắm bắt tướng sắc mà phát khởi lòng tham dục. Khi tham dục đã phát khởi, lửa dục cháy bừng, thiêu đốt thân tâm. Khi thân tâm bị thiêu đốt, tâm dong ruổi cuồng phóng, không thích ở tinh xá, không thích nơi rừng vắng, không thích dưới bóng cây; bị tâm ác bất thiện ăn vào pháp bên trong mà xả giới, thoái thất. Người ngu này lâu dài chịu khổ đau, không lợi lạc. Cho nên, Tỳ-kheo, cần phải học như vậy: Khéo hộ thân mình, giữ gìn các căn môn, buộc tâm chánh niệm mà vào thôn khất thực. Cần phải học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1260 - T99 0345c08–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1260/vi/tue_sy-thang" target="_blank" rel="noopener">sa1260/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1260 - T99 0345c08–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1260/vi/tue_sy-thang" target="_blank" rel="noopener">sa1260/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1261 - Kinh Chày Gỗ (<span class="han">木杵</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thí như cái chày gỗ thường dùng không thôi, lâu ngày mòn dần. Cũng vậy, Tỳ-kheo! Nếu Sa-môn, Bà-la-môn từ trước đến nay không đóng chặt các căn, ăn uống không biết chừng mực, đầu đêm cuối đêm không tinh cần tỉnh giác tu tập thiện pháp; nên biết hạng người này trọn ngày bị tổn giảm, thiện pháp không tăng, như cái chày gỗ kia.</p>
 <p class="viet">“Này các Tỳ-kheo, thí như cây ưu-bát-la, bát-đàm-ma, câu-mâu-đâu, phân-đà-lợi mọc ở trong nước, lớn lên trong nước, theo nước tăng trưởng. Cũng vậy, Sa-môn, Bà-la-môn nào khéo đóng các căn môn, ăn uống biết chừng mực; đầu đêm cuối đêm tinh cần tỉnh giác, công đức thiện pháp ngày đêm tăng trưởng. Cần phải học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1261 - T99 0345c25–0346a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1261/vi/tue_sy-thang" target="_blank" rel="noopener">sa1261/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1261 - T99 0345c25–0346a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1261/vi/tue_sy-thang" target="_blank" rel="noopener">sa1261/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba thói quen giản dị ở đây ai cũng áp dụng được: biết giữ mắt tai khỏi những gì làm tâm rối, ăn uống vừa đủ, và có giờ giấc tỉnh táo để học, làm điều tốt.
@@ -73,7 +73,7 @@ Ba thói quen giản dị ở đây ai cũng áp dụng được: biết giữ m
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Có một người ngu si suy nghĩ như vầy: ‘Mong ta thọ thân, được hình tướng như vầy, phát ra tiếng như vậy.’ Người ngu si này mong cầu chỗ thọ sanh tương tợ như vậy, có gì mà không được! Cho nên, Tỳ-kheo, các ông phải tinh cần phương tiện, cầu đoạn tận các hữu, đừng tạo phương tiện tăng trưởng các hữu. Cần phải học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1262 - T99 0346a09–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1262/vi/tue_sy-thang" target="_blank" rel="noopener">sa1262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1262 - T99 0346a09–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1262/vi/tue_sy-thang" target="_blank" rel="noopener">sa1262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1263 - Kinh Phân Uế (<span class="han">尿糞</span>)
@@ -85,7 +85,7 @@ Ba thói quen giản dị ở đây ai cũng áp dụng được: biết giữ m
 <p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta không tán thán ít thọ hữu thân, huống chi là thọ nhiều. Vì sao? Vì thọ hữu là khổ. Thí như phân tiểu, dù ít cũng đã hôi thối, huống chi là nhiều. Cũng vậy các hữu dù ít cho đến sát-na cũng không tán thán, huống chi lại nhiều. Vì sao? Vì hữu là khổ. Cho nên, Tỳ-kheo, cần phải học như vầy: Đoạn trừ các hữu, chớ cho hữu tăng trưởng. Cần phải học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1263 - T99 0346a19–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1263/vi/tue_sy-thang" target="_blank" rel="noopener">sa1263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1263 - T99 0346a19–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1263/vi/tue_sy-thang" target="_blank" rel="noopener">sa1263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1264 - Kinh Chồn Hoang (2) (<span class="han">野狐</span>)
@@ -100,7 +100,7 @@ Ba thói quen giản dị ở đây ai cũng áp dụng được: biết giữ m
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Con chồn hoang kia bị khốn vì ghẻ lở nên nó phải kêu. Nếu có người nào vì con chồn hoang kia mà chữa trị ghẻ lở cho nó, chồn hoang ắt sẽ biết ơn và báo ơn. Nay có một kẻ ngu si không có biết nhớ ơn và báo ơn. Cho nên, các Tỳ-kheo cần phải học như vầy: Biết ơn và báo ơn. Nếu có ơn nhỏ còn báo đáp, trọn không hề quên, huống chi là ơn lớn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1264 - T99 0346a27–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1264/vi/tue_sy-thang" target="_blank" rel="noopener">sa1264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1264 - T99 0346a27–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1264/vi/tue_sy-thang" target="_blank" rel="noopener">sa1264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

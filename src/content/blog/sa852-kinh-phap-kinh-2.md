@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ một số đông các Tỳ-kheo đắp y mang bát vào thành Xá-vệ khất thực. Trong khi khất thực nghe tin Tỳ-kheo Nan-đồ, Tỳ-kheo-ni Nan-đà, Ưu-bà-tắc Thiện Sanh, Ưu-bà-di Thiện Sanh đều qua đời. Sau khi khất thực xong trở về tinh xá cất y bát và rửa chân xong, đến chỗ Phật, cúi đầu đảnh lễ dưới chân, rồi ngồi qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, sáng sớm hôm nay con vào thành Xá-vệ khất thực, nghe tin Tỳ-kheo Nan-đồ, Tỳ-kheo-ni Nan-đà, Ưu-bà-tắc Thiện Sanh, Ưu-bà-di Thiện Sanh đều đã qua đời. Bạch Thế Tôn, vậy bốn vị này sau khi qua đời, họ sẽ sanh về nơi nào?”</p>
-<span class="kinh-cite">SA 852 - T99 0217a24–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 852 - T99 0217a24–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hai vị hết lậu, hai vị đắc A-na-hàm - SA 852 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Bỉ nan đồ Tỳ-kheo, nan đà Tỳ-kheo-ni chư lậu dĩ tận, vô lậu tâm giải thoát, tuệ giải thoát, hiện pháp tự tri tác chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’ Thiện sanh Ưu-bà-tắc, thiện sanh ưu bà di ngũ hạ phân kết tận, đắc A-na-hàm, sanh ư thiên thướng nhi bát-niết-bàn, bất phục hoàn sanh thử thế.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Tỳ-kheo Nan-đồ và Tỳ-kheo-ni Nan-đà vì đã hết các lậu nên đã được tâm giải thoát vô lậu, tuệ giải thoát; ngay trong đời này tự tri, tự tác chứng: ‘Ta, sự sanh đã hết, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Còn Ưu-bà-tắc Thiện Sanh và Ưu-bà-di Thiện Sanh vì năm hạ phần kết đã hết nên đắc A-na-hàm, sanh lên cõi trời mà vào Bát-niết-bàn, không còn sanh vào cõi này nữa.”</p>
-<span class="kinh-cite">SA 852 - T99 0217b02–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 852 - T99 0217b02–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kinh Pháp kính - SA 852 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim đương vị nhữ thuyết pháp kính kinh, ư Phật bất hoại tịnh, nãi chí thánh giới thành tựu, thị danh pháp kính kinh.”</p>
 <p class="viet">Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói kinh Pháp kính… Thánh đệ tử có bất hoại tịnh đối với Phật,…, thành tựu Thánh giới. Đó gọi là kinh Pháp kính.”</p>
-<span class="kinh-cite">SA 852 - T99 0217b07–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 852 - T99 0217b07–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 852 - T99 0217b09–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 852 - T99 0217b09–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa852/vi/tue_sy-thang" target="_blank" rel="noopener">sa852/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

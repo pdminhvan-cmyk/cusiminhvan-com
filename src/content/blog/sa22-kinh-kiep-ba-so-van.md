@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo tên là Kiếp-ba, đi đến chỗ Phật, đầu mặt lạy sát chân Phật, rồi đứng qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Như lời Đức Thế Tôn đã dạy, ‘Tỳ-kheo tâm khéo được giải thoát.’ Bạch Thế Tôn, thế nào là Tỳ-kheo tâm khéo được giải thoát?”</p>
-<span class="kinh-cite">SA 22 - T99 0004c21–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 22 - T99 0004c21–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán năm uẩn vô thường thì ái được trừ - SA 22 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Ông có thể hỏi Như Lai về tâm khéo giải thoát. Lành thay, Kiếp-ba! Hãy lắng nghe, lắng nghe và suy nghĩ kỹ, Ta sẽ vì ông mà nói.</p>
 <p class="viet">“Này Kiếp-ba, hãy quán sát biết rõ những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoăïc xa, hoặc gần; tất cả những thứ đó đều vô thường. Khi đã quán sát chân chính về vô thường rồi, thì sắc ái liền được trừ. Khi sắc ái đã được trừ rồi, thì tâm khéo giải thoát. Cũng vậy, quán sát thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ đó đều vô thường. Khi đã quán sát chân chính về vô thường rồi, thì thức ái liền được trừ. Khi thức ái đã được trừ rồi, thì Ta nói là tâm khéo giải thoát.</p>
 <p class="viet">“Này Kiếp-ba, Tỳ-kheo có tâm khéo giải thoát như vậy, Như Lai nói là tâm khéo giải thoát. Vì sao? Vì ái dục đã được đoạn trừ. Người nào ái dục đã được đoạn trừ, thì Như Lai gọi người đó là tâm khéo giải thoát.”</p>
-<span class="kinh-cite">SA 22 - T99 0004c24–0005a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 22 - T99 0004c24–0005a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, kiếp ba Tỳ-kheo văn Phật sở thuyết, tâm đại hoan hỷ, lễ Phật nhi thoái. Nhĩ thời, kiếp ba Tỳ-kheo thọ Phật giáo dĩ, độc nhất tĩnh xử, chuyên tinh tư duy, bất phóng dật trú. Nãi chí tự tri bất thọ hậu hữu. Tâm thiện giải thoát, thành A-la-hán.</p>
 <p class="viet">Sau khi Tỳ-kheo Kiếp-ba nghe những lời dạy của Đức Phật, tâm rất vui mừng, lạy Phật rồi lui.</p>
 <p class="viet">Bấy giờ, Tỳ-kheo Kiếp-ba, sau khi nhận lãnh những lời Phật dạy rồi, một mình ở chỗ vắng chuyên cần tinh tấn tư duy, sống không buông lung… cho đến ‘… tự biết không còn tái sanh đời sau nữa.’ Tâm khéo giải thoát, thành bậc A-la-hán.</p>
-<span class="kinh-cite">SA 22 - T99 0005a06–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 22 - T99 0005a06–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa22/vi/tue_sy-thang" target="_blank" rel="noopener">sa22/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

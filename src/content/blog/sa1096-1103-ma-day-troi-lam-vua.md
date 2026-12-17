@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn tự nghĩ: ‘Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
 <p class="viet">Ta thoát tất cả rồi,<br>Mọi trói buộc trời, người.<br>Đã biết ngươi Ba-tuần,<br>Hãy tự diệt, mất đi.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1096 - T99 0288b01–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1096/vi/tue_sy-thang" target="_blank" rel="noopener">sa1096/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1096 - T99 0288b01–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1096/vi/tue_sy-thang" target="_blank" rel="noopener">sa1096/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi ích nhiều nơi, an lạc cho trời, người". Tinh thần ấy là phục vụ, không phải thu nạp người theo.
@@ -63,7 +63,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Bấy giờ, Thế Tôn tự nghĩ: ‘Ác Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
 <p class="viet">Dạ-xoa ngươi nên biết,<br>Chúng sanh sanh tập quần,<br>Những người có trí tuệ,<br>Ai mà không thương xót?<br>Vì có lòng thương xót,<br>Không thể không giáo hóa,<br>Thương xót mọi chúng sanh,<br>Lẽ tự nhiên như vậy.</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1097 - T99 0288b20–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1097/vi/tue_sy-thang" target="_blank" rel="noopener">sa1097/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1097 - T99 0288b20–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1097/vi/tue_sy-thang" target="_blank" rel="noopener">sa1097/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1098 - Kinh Làm Vua (<span class="han">作王</span>)
@@ -84,7 +84,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Dù thật có vàng ròng,<br>Giống như núi Tuyết chúa,<br>Một người được vàng này,<br>Cũng còn không biết đủ.</p>
 <p class="viet">Cho nên người trí tuệ,<br>Vàng đá coi như nhau.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1098 - T99 0288c12–0289a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1098/vi/tue_sy-thang" target="_blank" rel="noopener">sa1098/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1098 - T99 0288c12–0289a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1098/vi/tue_sy-thang" target="_blank" rel="noopener">sa1098/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1099 - Kinh Số Đông (<span class="han">眾多</span>)
@@ -111,7 +111,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Biết đời là kiếm nhọn,<br>Người nào ưa thích dục?<br>Biết thế gian hữu dư,<br>Tất cả là kiếm nhọn,<br>Cho nên người trí tuệ,<br>Phải luôn tự điều phục.</p>
 <p class="viet">Tích tụ vàng ròng nhiều,<br>Giống như núi Tuyết chúa,<br>Chỉ một người thọ dụng,<br>Ý còn không biết đủ,<br>Cho nên người trí tuệ,<br>Phải tu bình đẳng quán.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1099 - T99 0289a09–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1099/vi/tue_sy-thang" target="_blank" rel="noopener">sa1099/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1099 - T99 0289a09–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1099/vi/tue_sy-thang" target="_blank" rel="noopener">sa1099/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1100 - Kinh Thiện Giác (<span class="han">善覺</span>)
@@ -131,7 +131,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Ta chánh tín không nhà,<br>Để xuất gia học đạo.<br>Nơi Phật, vô giá bảo,<br>Chuyên buộc tâm chánh niệm.</p>
 <p class="viet">Mặc ngươi hóa hình sắc,<br>Tâm ta không dao động.<br>Biết ngươi là huyễn hóa,<br>Từ đây hãy mất đi.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1100 - T99 0289b16–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1100/vi/tue_sy-thang" target="_blank" rel="noopener">sa1100/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1100 - T99 0289b16–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1100/vi/tue_sy-thang" target="_blank" rel="noopener">sa1100/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1101 - Kinh Sư Tử (<span class="han">師子</span>)
@@ -147,7 +147,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Bấy giờ, Thế Tôn tự nghĩ: ‘Ác Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
 <p class="viet">Như Lai đối tất cả,<br>Chánh pháp luật sâu xa,<br>Phương tiện sư tử rống,<br>Nơi pháp không sợ hãi,<br>Nếu người có trí tuệ,<br>Cớ sao tự lo sợ?</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1101 - T99 0289c22–0290a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1101/vi/tue_sy-thang" target="_blank" rel="noopener">sa1101/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1101 - T99 0289c22–0290a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1101/vi/tue_sy-thang" target="_blank" rel="noopener">sa1101/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1102 - Kinh Bát (<span class="han">缽</span>)
@@ -162,7 +162,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Sắc, thọ, tưởng, hành, thức,<br>Không phải ngã, ngã sở,<br>Nếu biết nghĩa chân thật,<br>Không đắm trước nơi chúng.</p>
 <p class="viet">Tâm không đắm trước pháp,<br>Thoát khỏi sắc ràng buộc,<br>Thấu rõ khắp mọi nơi,<br>Không trụ cảnh giới ma.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1102 - T99 0290a11–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1102/vi/tue_sy-thang" target="_blank" rel="noopener">sa1102/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1102 - T99 0290a11–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1102/vi/tue_sy-thang" target="_blank" rel="noopener">sa1102/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1103 - Kinh Nhập Xứ (<span class="han">入處</span>)
@@ -180,7 +180,7 @@ Lời Phật sai các Tỳ-kheo đã giải thoát đi vào nhân gian: "lợi �
 <p class="viet">Sắc, thanh, hương, vị, xúc,<br>Và thứ sáu: các pháp,<br>Niệm, ái, thích, vừa ý,<br>Thế gian chỉ có vậy.</p>
 <p class="viet">Đây là tham ác nhất,<br>Thường trói buộc phàm phu,<br>Người vượt những bệnh này,<br>Là Thánh đệ tử Phật,<br>Vượt qua cảnh giới ma,<br>Như mặt trời không mây.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1103 - T99 0290a26–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1103/vi/tue_sy-thang" target="_blank" rel="noopener">sa1103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1103 - T99 0290a26–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1103/vi/tue_sy-thang" target="_blank" rel="noopener">sa1103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

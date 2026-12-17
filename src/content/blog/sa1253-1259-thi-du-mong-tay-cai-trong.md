@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thí như có người, buổi sáng đem ba trăm chảo thức ăn bố thí cho chúng sanh, trưa và chiều cũng lại làm như vậy. Người thứ hai, chỉ trong khoảnh khắc tu tập lòng từ đối tất cả chúng sanh, cho đến như khoảnh khắc vắt sữa bò. Nếu so sánh, công đức bố thí của người trước không bằng phần trăm, phần nghìn, phần vạn ức, hay dùng toán số thí dụ cũng không thể so sánh được. Cho nên các Tỳ-kheo, phải khởi học như vậy: ‘Trong thời gian khoảnh khắc tu tập lòng từ đối với tất cả chúng sanh cho đến như khoảnh khắc vắt sữa bò.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1253 - T99 0344b26–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1253/vi/tue_sy-thang" target="_blank" rel="noopener">sa1253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1253 - T99 0344b26–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1253/vi/tue_sy-thang" target="_blank" rel="noopener">sa1253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1254 - Kinh Gia Đình (<span class="han">人家</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thí như gia đình con gái nhiều, con trai ít, nên biết gia đình này dễ bị cướp đoạt bởi giặc trộm. Cũng vậy, người thiện nam, thiện nữ không thể thường tu tập lòng từ đối tất cả chúng sanh, cho đến như khoảnh khắc vắt sữa bò, nên biết người này sẽ dễ bị lừa dối bởi quỷ thần ác. Thí như gia đình có con trai nhiều, con gái ít, sẽ không bị cướp đoạt bởi giặc trộm. Cũng vậy, người thiện nam thường tu tập lòng từ đối tất cả chúng sanh, cho đến như khoảnh khắc vắt sữa bò, sẽ không bị lừa dối bởi các quỷ thần ác. Cho nên, các Tỳ-kheo, phải luôn luôn tu tập lòng từ cho đến như trong khoảnh khắc vắt sữa bò.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1254 - T99 0344c07–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1254/vi/tue_sy-thang" target="_blank" rel="noopener">sa1254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1254 - T99 0344c07–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1254/vi/tue_sy-thang" target="_blank" rel="noopener">sa1254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1255 - Kinh Dao Găm (<span class="han">七手劍</span>)
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, không thể được. Vì con dao găm kia có mũi rất bén nhọn. Người đàn ông kia không thể dùng tay, hay nắm tay đập cho vụn, mà chính tự làm khốn khổ.”</p>
 <p class="viet">“Cũng vậy, Tỳ-kheo, nếu Sa-môn, Bà-la-môn tu tập lòng từ đối tất cả chúng sanh cho đến như trong khoảnh khắc vắt sữa bò, nếu có quỷ thần ác muốn đến dò tìm chỗ hở, không thể tìm được cơ hội thuận tiện. Chúng chỉ tự làm thương tổn lại chính mình. Cho nên, các Tỳ-kheo, phải học như vậy, thường thường tu tập lòng từ cho đến như khoảnh khắc vắt sữa bò.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1255 - T99 0344c18–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1255/vi/tue_sy-thang" target="_blank" rel="noopener">sa1255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1255 - T99 0344c18–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1255/vi/tue_sy-thang" target="_blank" rel="noopener">sa1255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1256 - Kinh Móng Tay (<span class="han">爪上</span>)
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Cũng vậy, chúng sanh thường xuyên tu tập lòng từ đối với tất cả chúng sanh, cho đến như trong khoảnh khắc khảy móng tay, chúng sanh đó ít như đất trên móng tay; còn những chúng sanh thường không tu tập lòng từ đối tất cả chúng sanh, cho đến như trong khoảnh khắc khảy móng tay, số chúng sanh đó nhiều như đất đại địa. Cho nên, các Tỳ-kheo, phải luôn luôn tu tập lòng từ đối với tất cả chúng sanh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1256 - T99 0345a02–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1256/vi/tue_sy-thang" target="_blank" rel="noopener">sa1256/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1256 - T99 0345a02–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1256/vi/tue_sy-thang" target="_blank" rel="noopener">sa1256/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chỉ vài giây chúc lành cho mọi người, kể cả người mình không ưa, đã là tu lòng từ. Việc nhỏ nhưng làm thường xuyên thì rất hiếm.
@@ -114,7 +114,7 @@ Chỉ vài giây chúc lành cho mọi người, kể cả người mình không
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Người chụp những mũi tên này tuy có nhanh chóng, nhưng có Địa thần Thiên tử còn nhanh chóng hơn người đó gấp bội. Thiên thần Hư không lại nhanh hơn Địa thần gấp bội. Tứ thiên vương lại nhanh hơn Thiên thần hư không gấp bội. Có Nhật nguyệt thiên tử lại nhanh hơn Tứ thiên vương gấp bội. Có thần hướng đạo Nhật nguyệt lại nhanh hơn Nhật nguyệt thiên tử gấp bội. Này các Tỳ-kheo, sự thay đổi biến hoại của mạng hành còn nhanh hơn thần hướng đạo Nhật nguyệt gấp bội. Cho nên, các Tỳ-kheo, phải tinh tấn phương tiện quán sát mạng hành là vô thường nhanh chóng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1257 - T99 0345a13–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1257/vi/tue_sy-thang" target="_blank" rel="noopener">sa1257/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1257 - T99 0345a13–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1257/vi/tue_sy-thang" target="_blank" rel="noopener">sa1257/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1258 - Kinh Cái Trống (<span class="han">鼓</span>)
@@ -126,7 +126,7 @@ Chỉ vài giây chúc lành cho mọi người, kể cả người mình không
 <p class="viet">Một thời, Đức Phật ở trong vườn Lộc uyển, trú xứ của các Tiên nhân, nước Ba-la-nại. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thời quá khứ có một người tên là Đà-xá-la-ha. Người này có một cái trống tên là A-năng-ha, âm thanh rất hay, rất thâm trầm, vang bốn mươi dặm. Trống kia đã lâu nên nhiều chỗ bị rách thủng. Bấy giờ, thợ bịt trống cắt lột da bò để quấn chung quanh. Tuy được quấn chung quanh, tiếng trống vẫn không cao, không hay, không thâm trầm. Một thời gian sau, trống lại hư mục, da bị tróc mảng lớn, chỉ còn lại là đống gỗ. Cũng vậy, Tỳ-kheo tu thân, tu giới, tu tâm, tu tuệ. Do tu thân, tu giới, tu tâm, tu tuệ, nên đối với những kinh điển mà Như Lai đã nói, sâu xa, chiếu sáng, khó thấy khó hiểu, không thể suy lường, quyết định nghĩa vi diệu bí mật, là chỗ biết của bậc minh trí; Tỳ-kheo ấy nhận hiểu nhanh chóng và đầy đủ hết, nghe những điều được nói ấy, hoan hỷ kính cẩn tu tập, để được lợi ích xuất ly. Tỳ-kheo đời vị lai không tu thân, không tu giới, không tu tâm, không tu tuệ; nghe kinh điển mà Như Lai đã nói, sâu xa, chiếu sáng, là pháp duyên khởi tùy thuận tương ưng với Không, mà không thọ trì liền, không thích đến để nhận lãnh; nghe những lời nói ấy thì không hoan hỷ, không kính cẩn tu tập, không được lợi ích xuất ly. Nhưng đối với những sách dị luận tạp nham thế gian, văn từ trau chuốt, tạp cú thế tục, thì chuyên tâm lãnh thọ, nghe những lời nói ấy hoan hỷ, kính cẩn tập theo, không được lợi ích xuất ly. Đối với Tỳ-kheo ấy, những điều được Như Lai thuyết, sâu xa, chiếu sáng, là pháp duyên khởi tùy thuận tương ưng với Không, ở đây tiêu diệt. Cũng như trống kia vì hư mục nên rách nát, chỉ còn lại đống gỗ. Cho nên, này các Tỳ-kheo, phải siêng năng phương tiện tu thân, tu giới, tu tâm, tu tuệ, đối với những điều mà Như Lai đã nói, sâu xa, chiếu sáng, là pháp duyên khởi tùy thuận tương ưng với Không, hãy tức thời thọ trì, toàn bộ thọ trì; nghe những lời nói ấy thì hoan hỷ, kính cẩn tu tập, được lợi ích xuất ly.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1258 - T99 0345b02–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1258/vi/tue_sy-thang" target="_blank" rel="noopener">sa1258/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1258 - T99 0345b02–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1258/vi/tue_sy-thang" target="_blank" rel="noopener">sa1258/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1259 - Kinh Hòn Sắt (<span class="han">鐵丸</span>)
@@ -141,7 +141,7 @@ Chỉ vài giây chúc lành cho mọi người, kể cả người mình không
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Người ngu si sống nương nơi thôn xóm, sáng sớm đắp y, ôm bát, vào thôn xóm khất thực; không khéo hộ thân, không giữ căn môn, tâm không buộc niệm; nếu thấy thiếu nữ, mà không chánh tư duy, nắm giữ tướng sắc kia, khởi tâm tham dục; dục thiêu đốt tâm, dục thiêu đốt thân. Khi thân tâm đã bị thiêu đốt, xả giới, thoái thất. Người ngu này sẽ lâu dài không được nghĩa lợi, hữu ích. Cho nên, này Tỳ-kheo, phải học tập như vầy: Khéo giữ thân mình, thủ hộ các căn môn, buộc niệm, khi vào thôn khất thực. Phải học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1259 - T99 0345b25–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1259/vi/tue_sy-thang" target="_blank" rel="noopener">sa1259/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1259 - T99 0345b25–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1259/vi/tue_sy-thang" target="_blank" rel="noopener">sa1259/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

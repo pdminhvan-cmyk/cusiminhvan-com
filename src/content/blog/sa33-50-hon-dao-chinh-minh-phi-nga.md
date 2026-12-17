@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cho nên, Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng không phải là ngã, không phải khác ngã, hay không ở trong nhau. Hãy quán sát như vậy. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Tỳ-kheo, đa văn Thánh đệ tử, đối với năm thọ ấm này, hãy quán sát như thật chúng là chẳng phải ngã, chẳng phải ngã sở. Khi quán sát như thật rồi, thì đối với thế gian không có gì phải chấp thủ. Vì đã không có gì để chấp thủ, nên cũng không có gì để đắm trước. Vì đã không có gì để đắm trước, nên tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết sẽ không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 33 - T99 0007b22–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa33/vi/tue_sy-thang" target="_blank" rel="noopener">sa33/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 33 - T99 0007b22–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa33/vi/tue_sy-thang" target="_blank" rel="noopener">sa33/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA35 - Kinh Tam Chánh Sĩ (<span class="han">三正士</span>)
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Sắc là vô thường, là pháp biến dịch, yểm ly, ly dục, diệt tận, tịch tĩnh. Sắc như vậy từ xưa tới nay, tất cả đều là pháp vô thường, khổ, biến dịch. Khi đã biết như vậy rồi, thì tất cả các lậu, hại, xí nhiên, ưu não đã từng duyên vào sắc này mà sanh ra, thảy đều bị đoạn diệt. Khi đã đoạn diệt rồi, thì không còn gì để chấp trước. Khi đã không còn gì để chấp trước rồi, thì sống an lạc. Khi đã sống an lạc rồi, thì đạt được Bát-niết-bàn. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Khi Đức Phật nói kinh này, ba vị Chánh sĩ lậu hoạêc không còn khởi lên nữa, tâm được giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 35 - T99 0008a06–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa35/vi/tue_sy-thang" target="_blank" rel="noopener">sa35/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 35 - T99 0008a06–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa35/vi/tue_sy-thang" target="_blank" rel="noopener">sa35/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA36 - Kinh Thập Lục Tỳ-kheo (<span class="han">十六比丘</span>)
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Kệ tóm tắt:</p>
 <p class="viet">Trúc viên, Tỳ-xá-ly,<br>Thanh tịnh, chánh quán sát,<br>Vô thường, khổ, phi ngã,<br>Năm, ba và mười sáu.</p>
-<span class="kinh-cite">SA 36 - T99 0008a22–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa36/vi/tue_sy-thang" target="_blank" rel="noopener">sa36/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 36 - T99 0008a22–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa36/vi/tue_sy-thang" target="_blank" rel="noopener">sa36/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu hỏi của Phật hướng vào bên trong: ưu, bi, khổ, não do đâu sanh và tăng trưởng. Câu trả lời không nằm ở chỗ khác mà ở cách mình bám vào năm uẩn.
@@ -120,7 +120,7 @@ Câu hỏi của Phật hướng vào bên trong: ưu, bi, khổ, não do đâu 
 <p class="viet">“Tỳ-kheo, những gì là pháp thế gian ở trong thế gian mà Ta đã tự chứng tri, tự giác ngộ, rồi vì mọi người phân biệt, giảng nói, hiển hiện, nhưng những kẻ mù không mắt, không biết, không thấy? Tỳ-kheo, đó là, sắc là pháp vô thường, khổ, biến dịch, nó là pháp thế gian ở trong thế gian. Cũng vậy, thọ, tưởng, hành, thức là vô thường, khổ, là pháp thế gian ở trong thế gian.</p>
 <p class="viet">“Tỳ-kheo, đó là pháp thế gian ở trong thế gian, mà Ta đã tự biết, tự thấy,… cho đến, những kẻ mù không mắt, không biết không thấy, thì Ta làm gì được!”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 38 - T99 0008c09–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa38/vi/tue_sy-thang" target="_blank" rel="noopener">sa38/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 38 - T99 0008c09–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa38/vi/tue_sy-thang" target="_blank" rel="noopener">sa38/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật dùng ví dụ một món đồ có nhiều tên gọi ở nhiều xứ: không cần cãi nhau về danh xưng. Điều Ngài chỉ ra là năm uẩn vô thường, khổ, biến dịch.
@@ -138,7 +138,7 @@ Phật dùng ví dụ một món đồ có nhiều tên gọi ở nhiều xứ: 
 <p class="viet">Phật bảo Tôn giả A-nan:</p>
 <p class="viet">“Lành thay! Lành thay! Nên đáp như vậy. Vì sao vậy? Vì sắc là pháp sanh diệt; thọ, tưởng, hành, thức là pháp sanh diệt. Biết sắc là pháp sanh diệt, thì đó gọi là biết sắc. Biết thọ, tưởng, hành, thức là pháp sanh diệt, thì đó gọi là biết… thức.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 49 - T99 0012a28–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa49/vi/tue_sy-thang" target="_blank" rel="noopener">sa49/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 49 - T99 0012a28–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa49/vi/tue_sy-thang" target="_blank" rel="noopener">sa49/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA50 - Kinh A-nan (2) (<span class="han">阿難</span>)
@@ -154,7 +154,7 @@ Phật dùng ví dụ một món đồ có nhiều tên gọi ở nhiều xứ: 
 <p class="viet">Phật bảo Tôn giả A-nan:</p>
 <p class="viet">“Lành thay! Lành thay! Nên đáp như vậy. Vì sao vậy? Thật vậy, Ta vì đối với sắc mà tu tập yểm ly, lìa dục, diệt tận, giải thoát, không sanh, nên dạy tu các phạm hạnh. Và vì đối với thọ, tưởng, hành, thức, tu tập yểm ly, ly dục, diệt tận, giải thoát, không sanh, nên dạy tu các phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 50 - T99 0012b11–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa50/vi/tue_sy-thang" target="_blank" rel="noopener">sa50/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 50 - T99 0012b11–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa50/vi/tue_sy-thang" target="_blank" rel="noopener">sa50/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

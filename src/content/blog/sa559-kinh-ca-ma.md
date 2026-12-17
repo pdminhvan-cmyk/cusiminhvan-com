@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lạ thay! Thưa Tôn giả A-nan, có mắt, có sắc; có tai, có âm thanh; có mũi, có mùi; có lưỡi, có vị; có thân, có xúc; có ý, có pháp. Nhưng có Tỳ-kheo có những pháp này mà lại không giác tri được. Vì sao, Tôn giả A-nan, Tỳ-kheo này vì có tưởng nên không giác tri được, hay vì không có tưởng nên không giác tri được?”</p>
 <p class="viet">Tôn giả A-nan nói với Tôn giả Ca-ma:</p>
 <p class="viet">“Người có tưởng cũng không giác tri được, huống chi là người không có tưởng!”</p>
-<span class="kinh-cite">SA 559 - T99 0146b24–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 559 - T99 0146b24–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Có tưởng mà không giác tri - SA 559 ¶5-8</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo nào ly dục, ly pháp ác bất thiện, có giác có quán, có hỷ lạc phát sanh do viễn ly, chứng và an trụ Sơ thiền; như vậy Tỳ-kheo có tưởng có pháp mà không giác tri. Cũng vậy, chứng và an trụ đệ Nhị thiền, đệ Tam thiền, đệ Tứ thiền, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ. Như vậy Tỳ-kheo có tưởng có pháp mà không giác tri.”</p>
 <p class="viet">“Thế nào là không có tưởng, có pháp mà không giác tri?”</p>
 <p class="viet">“Tỳ-kheo như vậy không niệm tưởng hết thảy tưởng, thân tác chứng, thành tựu và an trú vô tưởng tâm tam-muội; đó gọi là Tỳ-kheo không có tưởng, có pháp mà không giác tri.”</p>
-<span class="kinh-cite">SA 559 - T99 0146c04–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 559 - T99 0146c04–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vô tướng tâm tam-muội - SA 559 ¶9-10</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo nào đạt được tâm vô tướng tam-muội, không vọt lên, không chìm xuống, giải thoát rồi an trụ, an trụ rồi giải thoát, thì Thế Tôn nói đây là quả gì, công đức gì?”</p>
 <p class="viet">Tôn giả A-nan bảo Tôn giả Ca-ma:</p>
 <p class="viet">“Nếu Tỳ-kheo nào đạt được tâm vô tướng tam-muội, không vọt lên, không chìm xuống, giải thoát rồi an trụ, an trụ rồi giải thoát, thì Thế Tôn nói đó là trí quả, trí công đức.”</p>
-<span class="kinh-cite">SA 559 - T99 0146c13–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 559 - T99 0146c13–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士共論議已，歡喜隨喜，各從坐起去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ cộng luận nghị dĩ, hoan hỷ tùy hỷ, các tòng tọa khởi khứ.</p>
 <p class="viet">Hai vị Tôn giả cùng nhau bàn luận rồi tùy hỷ hoan hỷ, mỗi người từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 559 - T99 0146c18–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 559 - T99 0146c18–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa559/vi/tue_sy-thang" target="_blank" rel="noopener">sa559/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

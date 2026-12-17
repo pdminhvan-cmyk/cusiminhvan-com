@@ -27,7 +27,7 @@ Kinh thuộc quyển 22 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, rừng cây Kỳ-đà, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ, trưởng giả Cấp Cô Độc bị bệnh nặng, từ trần sanh về cung trời Đâu-suất, làm Thiên tử cõi trời này, suy nghĩ rằng: “Ta chẳng nên ở đây lâu, nên đến gặp Đức Thế Tôn”. Nghĩ như thế rồi, trong khoảnh khắc như người lực sĩ co duỗi cánh tay, biến mất từ trời Đâu-suất, hiện ra trước Phật, cúi đầu lễ chân Phật, rồi lui ngồi một bên. Thiên tử Cấp Cô Độc thân tỏa ánh sáng chiếu khắp rừng Kỳ-đà, vườn Cấp cô độc. Bấy giờ, Thiên tử Cấp Cô Độc nói kệ:</p>
-<span class="kinh-cite">SA 593 - T99 0158b25–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 593 - T99 0158b25–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Bài kệ của thiên tử
@@ -39,7 +39,7 @@ Kinh thuộc quyển 22 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Tin sâu nghiệp, tịnh giới,<br>Trí tuệ, thọ tối thắng;<br>Lấy đó tịnh chúng sanh,<br>Không dòng họ, tài vật.</p>
 <p class="viet">Xá-lợi-phất Đại trí,<br>Chánh niệm thường tịch tĩnh;<br>An nhàn tu viễn ly,<br>Bạn lành người mới học.</p>
 <p class="viet">Nói kệ này xong liền biến mất.</p>
-<span class="kinh-cite">SA 593 - T99 0158c01–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 593 - T99 0158c01–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Thế Tôn kể lại cho chúng Tăng
@@ -52,7 +52,7 @@ Kinh thuộc quyển 22 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Ở rừng Kỳ-hoàn này,<br>Tiên nhân Tăng trụ đó;<br>Các Vua cũng ở đó,<br>Khiến con càng vui mừng.</p>
 <p class="viet">Tin sâu nghiệp tịnh giới,<br>Trí tuệ, thọ tối thắng;<br>Lấy đó tịnh chúng sanh,<br>Không dòng họ, tài vật.</p>
 <p class="viet">Xá-lợi-phất Đại trí,<br>Chánh niệm thường tịch tĩnh;<br>An nhàn tu viễn ly,<br>Bạn lành người mới học.</p>
-<span class="kinh-cite">SA 593 - T99 0158c08–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 593 - T99 0158c08–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## A-nan nhận ra Cấp Cô Độc
@@ -63,7 +63,7 @@ Kinh thuộc quyển 22 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Bạch Thế Tôn, như con hiểu lời Thế Tôn nói, gia chủ Cấp Cô Độc sanh lên cõi trời kia rồi đến diện kiến Thế Tôn, nhưng gia chủ Cấp Cô Độc kia, đối với Tôn giả Xá-lợi-phất rất mực kính trọng.”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Này A-nan, đúng thế! Này A-nan, gia chủ Cấp Cô Độc sanh về cõi trời kia rồi đến gặp Ta.”</p>
-<span class="kinh-cite">SA 593 - T99 0158c18–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 593 - T99 0158c18–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kệ về trí tuệ Xá-lợi-phất – Kết kinh
@@ -75,7 +75,7 @@ Kinh thuộc quyển 22 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Tất cả trí thế gian,<br>Chỉ trừ trí Như Lai;<br>So trí Xá-lợi-phất,<br>Không bằng phần mười sáu.</p>
 <p class="viet">Như trí Xá-lợi-phất,<br>Cùng tất cả trời người;<br>So với trí Như Lai,<br>Không bằng phần mười sáu.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 593 - T99 0158c23–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 593 - T99 0158c23–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa593/vi/tue_sy-thang" target="_blank" rel="noopener">sa593/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

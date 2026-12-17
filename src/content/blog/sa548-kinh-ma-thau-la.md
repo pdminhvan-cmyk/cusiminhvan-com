@@ -26,7 +26,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Ma-ha Ca-chiên-diên tại trù lâm trung trụ. Thời, Ma-thâu-la quốc vương thị Tây Phương vương tử, nghệ Tôn giả Ma-ha Ca-chiên-diên sở, lễ Ma-ha Ca-chiên-diên túc, thoái tọa nhất diện, vấn Tôn giả Ma-ha Ca-chiên-diên:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở trong rừng rậm. Lúc ấy, quốc vương nước Ma-thâu-la là Tây Phương vương tử đi đến chỗ Tôn giả Ma-ha Ca-chiên-diên, đảnh lễ, rồi ngồi lui qua một bên, hỏi Tôn giả Ma-ha Ca-chiên-diên:</p>
-<span class="kinh-cite">SA 548 - T99 0142a19–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142a19–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa548-vua-den-v1.webp" alt="Minh hoạ: Vua Ma-thâu-la xuống xe, chắp tay đảnh lễ Tôn giả Ma-ha Ca-chiên-diên đang ngồi trong rừng gần Xá-vệ, đoàn tùy tùng và cỗ xe đợi phía sau" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -39,7 +39,7 @@ Nhà vua nêu lại nguyên văn lời tự tôn của giới Bà-la-môn, gồm
 <p class="han">婆羅門自言：『我第一，他人卑劣，我白，餘人黑，婆羅門清淨，非非婆羅門；是婆羅門子從口生，婆羅門所化，是婆羅門所有。』尊者摩訶迦旃延！此義云何？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà-la-môn tự ngôn: ‘Ngã đệ nhất, tha nhân ti liệt, ngã bạch, dư nhân hắc, Bà-la-môn thanh tịnh, phi phi Bà-la-môn; thị Bà-la-môn tử tùng khẩu sinh, Bà-la-môn sở hóa, thị Bà-la-môn sở hữu.’ Tôn giả Ma-ha Ca-chiên-diên! Thử nghĩa vân hà?</p>
 <p class="viet">Người Bà-la-môn tự nói, ta là nhất, kẻ khác là thấp hèn. Ta là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính con Phạm thiên từ miệng sanh ra, được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên, nên chúng là sở hữu của Phạm thiên. Thưa Tôn giả Ma-ha Ca-chiên-diên nghĩa này thế nào?</p>
-<span class="kinh-cite">SA 548 - T99 0142a22–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142a22–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## "Chỉ là ngôn thuyết thế gian — nghiệp mới chân thật"
@@ -50,7 +50,7 @@ Tôn giả không bác bằng một tuyên bố ngược lại. Ngài nhận r�
 <p class="han">大王！此是世間言說耳。世間言說言：『婆羅門第一，餘人卑劣，婆羅門白，餘人黑，婆羅門清淨，非非婆羅門。婆羅門從婆羅門生，生從口生，婆羅門所化，是婆羅門所有。』大王當知，業真實者，是依業者。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại vương! Thử thị thế gian ngôn thuyết nhĩ. Thế gian ngôn thuyết ngôn: ‘Bà-la-môn đệ nhất, dư nhân ti liệt, Bà-la-môn bạch, dư nhân hắc, Bà-la-môn thanh tịnh, phi phi Bà-la-môn. Bà-la-môn tùng Bà-la-môn sinh, sinh tùng khẩu sinh, Bà-la-môn sở hóa, thị Bà-la-môn sở hữu.’ Đại vương đương tri, nghiệp chân thật giả, thị y nghiệp giả.</p>
 <p class="viet">Đại vương, đây chỉ là ngôn thuyết của thế gian. Người thế gian cho rằng Bà-la-môn là nhất, kẻ khác là thấp hèn. Bà-la-môn là trắng, kẻ khác là đen. Bà-la-môn là thanh tịnh, chứ không phải phi Bà-la-môn. Chính Bà-la-môn được Phạm thiên sanh, từ miệng sanh ra, được hóa sanh từ Phạm thiên, là thừa tự của Phạm thiên. Đại vương nên biết, nghiệp là chân thật; điều đó căn cứ vào nghiệp.</p>
-<span class="kinh-cite">SA 548 - T99 0142a26–0142b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142a26–0142b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn luận chứng
@@ -70,7 +70,7 @@ Khối dưới trích **bước chốt** của khuôn (lấy ở luận chứng 
 <p class="han">是故，大王！當知四姓，世間言說為差別耳，乃至依業，真實無差別也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố, đại vương! Đương tri tứ tính, thế gian ngôn thuyết vi sai biệt nhĩ, nãi chí y nghiệp, chân thật vô sai biệt dã.</p>
 <p class="viet">Cho nên, Đại vương nên biết, bốn chủng tánh này theo ngôn thuyết của thế gian là có sai khác, cho đến, căn cứ vào nghiệp, chân thật chứ không sai khác.</p>
-<span class="kinh-cite">SA 548 - T99 0142b12–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142b12–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa548-bon-luan-chung-v1.webp" alt="Sơ đồ bốn luận chứng trong SA548: quyền lực, pháp luật, ác nghiệp, thiện nghiệp — luận chứng nào cũng dẫn nhà vua nhận bốn chủng tánh bình đẳng, cái chân thật là nghiệp" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -86,7 +86,7 @@ Luận chứng đầu nhắm vào quyền lực. Tôn giả hỏi: nếu Đại 
 <p class="han">復問：「大王！剎利為王、居士為王、長者為王，於自國土所有四姓悉皆召來，以財以力令其侍衛，先起後臥，及諸使令，皆如意不？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục vấn: “Đại vương! Sát-lợi vi vương, cư sĩ vi vương, trưởng giả vi vương, ư tự quốc thổ sở hữu tứ tính tất giai triệu lai, dĩ tài dĩ lực lệnh kỳ thị vệ, tiên khởi hậu ngọa, cập chư sử lệnh, giai như ý bất?</p>
 <p class="viet">Tâu Đại vương, Sát-đế-lợi là vua, cư sĩ là vua, gia chủ là vua. Nếu tại đất nước của mình có bốn chủng tánh, đều được gọi đến. Nhà vua dùng của cải, thế lực, khiến họ hầu cận phòng vệ, họ dậy trước ngủ sau và vua ra lệnh làm các việc, thì có được như ý vua không?</p>
-<span class="kinh-cite">SA 548 - T99 0142b05–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142b05–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 2. Phạm pháp: trộm cắp giai cấp nào cũng thành "giặc", chịu phạt như nhau
@@ -100,7 +100,7 @@ Luận chứng thứ hai nhắm vào pháp luật. Nếu trong nước có ngư�
 <p class="han">婆羅門中有偷盜者，或鞭、或縛，或驅出國，或罰其金，或截手足耳鼻，罪重則殺，及其盜者。然婆羅門，則名為賊。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà-la-môn trung hữu thâu đạo giả, hoặc tiên, hoặc phược, hoặc khu xuất quốc, hoặc phạt kỳ kim, hoặc tiệt thủ túc nhĩ tỵ, tội trọng tắc sát, cập kỳ đạo giả. Nhiên Bà-la-môn, tắc danh vi tặc.</p>
 <p class="viet">Trong dòng Bà-la-môn nếu có người nào trộm cắp thì sẽ bị đánh bằng roi, bị trói, hoặc bị đuổi ra khỏi nước, hoặc phạt tiền của, hoặc bị chặt tay chân, xẻo tai mũi; nếu là tội nặng thì sẽ bị giết chết. Kẻ trộm đó dù là dòng Bà-la-môn cũng gọi là giặc.</p>
-<span class="kinh-cite">SA 548 - T99 0142b18–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142b18–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 3. Mười nghiệp bất thiện → đọa đường ác
@@ -114,7 +114,7 @@ Luận chứng thứ ba chuyển sang nghiệp báo. Nếu một người **Bà-
 <p class="han">婆羅門作十不善業跡，當墮惡趣，阿羅呵所，作如是聞。剎利、居士、長者亦如是說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà-la-môn tác thập bất thiện nghiệp tích, đương đọa ác thú, a la ha sở, tác như thị văn. Sát-lợi, cư sĩ, trưởng giả diệc như thị thuyết.</p>
 <p class="viet">Bà-la-môn tạo mười nghiệp đạo bất thiện sẽ đọa vào đường ác. Từ nơi A-la-hán tôi nghe như vậy. Sát-đế-lợi, cư sĩ, gia chủ cũng nói như vậy.</p>
-<span class="kinh-cite">SA 548 - T99 0142c04–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142c04–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 4. Mười nghiệp thiện → sanh cõi lành
@@ -128,7 +128,7 @@ Chiều ngược lại cũng vậy. Nếu người **Bà-la-môn** làm **mườ
 <p class="han">若婆羅門行十善業跡者，當生善趣，阿羅呵所，作如是、聞如是，剎利、居士、長者亦如是說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Bà-la-môn hành thập thiện nghiệp tích giả, đương sinh thiện thú, a la ha sở, tác như thị, văn như thị, Sát-lợi, cư sĩ, trưởng giả diệc như thị thuyết.</p>
 <p class="viet">Nếu Bà-la-môn làm mười nghiệp đạo lành thì sẽ sanh vào cõi lành. Từ nơi A-la-hán tôi nghe như vậy. Sát-đế-lợi, cư sĩ, gia chủ cũng nói như vậy.</p>
-<span class="kinh-cite">SA 548 - T99 0142c10–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142c10–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn luận chứng
@@ -150,7 +150,7 @@ Kinh không có đoạn nhà vua quy y hay đổi đạo. Nghe hết bốn luậ
 <p class="han">爾時，摩偷羅王聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Ma-thâu-la vương văn Tôn giả Ma-ha Ca-chiên-diên sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Vua Ma-thâu-la nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ vui mừng làm lễ rồi đi.</p>
-<span class="kinh-cite">SA 548 - T99 0142c27–0143a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 548 - T99 0142c27–0143a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa548/vi/tue_sy-thang" target="_blank" rel="noopener">sa548/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

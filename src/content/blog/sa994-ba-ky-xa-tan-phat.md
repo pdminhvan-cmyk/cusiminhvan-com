@@ -46,7 +46,7 @@ Kinh mở đầu tại giảng đường Lộc Tử Mẫu, nơi Bà-kỳ-xá đa
 <p class="viet">Lúc ấy, Tôn giả Phú-lân-ni nhận lời đi đến Thế Tôn. Sau khi đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên thưa:</p>
 <p class="viet">“Tôn giả Bà-kỳ-xá ở giảng đường Lộc tử mẫu trong vườn phía Đông bị bệnh nặng nguy khốn, muốn được gặp Thế Tôn nhưng không đủ sức đi đến diện kiến Ngài. Lành thay! Thế Tôn! Xin Ngài vì thương xót đến chỗ Tôn giả Bà-kỳ-xá ở giảng đường Lộc tử mẫu trong vườn phía Đông.”</p>
 <p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời. Tôn giả Phú-lân-ni biết Phật đã nhận lời, liền từ chỗ ngồi đứng lên đảnh lễ dưới chân Phật rồi đi.</p>
-<span class="kinh-cite">SA 994 - T99 0259c07–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 994 - T99 0259c07–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Phật đến thăm bệnh
@@ -66,7 +66,7 @@ Chiều hôm ấy Phật đến. Chi tiết nhỏ đáng chú ý là Phật bả
 <p class="viet">“Tâm con không nhiễm, không đắm, không nhơ, giải thoát, lìa các điên đảo.”</p>
 <p class="viet">Phật bảo Bà-kỳ-xá:</p>
 <p class="viet">“Làm sao ông có được tâm không nhiễm, không đắm, không nhơ, giải thoát, lìa các điên đảo?”</p>
-<span class="kinh-cite">SA 994 - T99 0259c22–0260a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 994 - T99 0259c22–0260a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Tâm không nhiễm qua sáu căn
@@ -80,7 +80,7 @@ Bà-kỳ-xá trình bày trạng thái tâm của mình và xin được nói k�
 <p class="viet">“Con đối với sắc quá khứ được nhận thức bởi mắt, tâm không luyến tiếc, đối với sắc vị lai, không mơ tưởng, đối với sắc hiện tại không đắm nhiễm. Con ở nơi sắc quá khứ, vị lai, hiện tại được nhận thức bởi mắt, đã dứt sạch niệm tham dục, ái lạc, vô dục, diệt tận, tịch diệt, tịch tĩnh, viễn ly, giải thoát. Tâm đã giải thoát, cho nên không nhiễm, không đắm, không nhơ, lìa các điên đảo, an trụ chánh thọ. Cũng vậy, với nhĩ, tỷ, thiệt, thân, ý. Đối với pháp quá khứ được nhận thức bởi ý, tâm không luyến tiếc, đối với sắc vị lai, không mơ tưởng, đối với sắc hiện tại không đắm nhiễm. Trong pháp quá khứ, vị lai, hiện tại, niệm tham dục, niệm ái lạc không còn nữa, vô dục, diệt tận, tịch diệt, tịch tĩnh, viễn ly, giải thoát. Tâm đã giải thoát, cho nên không nhiễm, không đắm, không nhơ, lìa các điên đảo, an trụ chánh thọ. Xin Đức Thế Tôn hôm nay ban cho con điều lợi ích tối hậu, nghe con nói kệ.”</p>
 <p class="viet">Phật bảo Bà-kỳ-xá:</p>
 <p class="viet">“Nên biết đúng lúc.”</p>
-<span class="kinh-cite">SA 994 - T99 0260a04–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 994 - T99 0260a04–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba vế "không luyến tiếc, không mơ tưởng, không đắm nhiễm" là một cách sống rất gần với người hôm nay: không bị kéo về chuyện cũ, không bị cuốn vào lo âu tương lai, không dính chặt vào hiện tại.
@@ -125,7 +125,7 @@ Bà-kỳ-xá ngồi ngay ngắn, buộc niệm và nói bài kệ dài:
 <p class="viet">Đứa con từ miệng Phật,<br>Khen nói kệ này xong;<br>Xin từ biệt đại chúng,<br>Bà-kỳ-xá Niết-bàn.</p>
 <p class="viet">Vì tấm lòng từ bi,<br>Nói kệ vô thượng này;<br>Tôn giả Bà-kỳ-xá,<br>Con sanh từ pháp Phật.</p>
 <p class="viet">Do rũ lòng bi mẫn,<br>Nói kệ Vô thượng này;<br>Sau đó Bát-niết-bàn,<br>Tất cả nên kính lễ.</p>
-<span class="kinh-cite">SA 994 - T99 0260a15–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 994 - T99 0260a15–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ không phải lời than thở về cái chết, mà là lời tán thán và lời khuyên. Điểm sáng của nó là câu nhắc rằng được thân người và được nghe Chánh pháp là "Điều thế gian khó được".

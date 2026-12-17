@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nên tu vô lượng tam-ma-đề, chuyên cần tinh tấn cột niệm tu vô lượng Tam-ma-đề, khi đã chuyên cần tinh tấn cột niệm rồi, thì sẽ hiển hiện như thật như vậy. Thế nào là hiển hiện như thật? Già chết hiển hiện như thật, cho đến hành hiển hiện như thật. Các pháp này vốn vô thường, hữu vi, hữu lậu, được hiển hiện như thật như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 368 - T99 0101b18–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa368/vi/tue_sy-thang" target="_blank" rel="noopener">sa368/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 368 - T99 0101b18–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa368/vi/tue_sy-thang" target="_blank" rel="noopener">sa368/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA369 - Kinh Thập Nhị Nhân Duyên (1) (<span class="han">十二因緣</span>)
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các pháp sanh như thế,<br>Phạm chí siêng thiền tư,<br>Chiếu sáng khắp thế gian,<br>Như mặt trời giữa không,<br>Phá tan các quân ma,<br>Biết các kết giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như Phật Tỳ-bà-thi; cũng vậy Phật Thi-khí, Phật Tỳ-thấp-ba-phù, Phật Ca-la-ca-tôn-đề, Phật Ca-na-ca Mâu-ni, Phật Ca-diếp cũng nói như vậy.</p>
-<span class="kinh-cite">SA 369 - T99 0101b25–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa369/vi/tue_sy-thang" target="_blank" rel="noopener">sa369/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 369 - T99 0101b25–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa369/vi/tue_sy-thang" target="_blank" rel="noopener">sa369/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA370 - Kinh Thập Nhị Nhân Duyên (2) (<span class="han">十二因緣</span>)
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú uất tỳ la Ni-liên-thiền hà trắc đại bồ-đề sở, bất cửu đương thành chánh giác, vãng nghệ bồ-đề thụ hạ, phu thảo vi tọa, kết già phu tọa, chánh thân chánh niệm … … như tiền quảng thuyết.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tòa đại Bồ-đề, bên bờ sông Ni-liên-thiền, tại Uất-tỳ-la, thì sau đó một thời gian ngắn Ngài thành Chánh giác. Ngài đến dưới bóng cây Bồ-đề trải cỏ làm tòa, ngồi kiết già, chánh thân, chánh niệm. Nói đầy đủ như trên.</p>
-<span class="kinh-cite">SA 370 - T99 0101c22–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa370/vi/tue_sy-thang" target="_blank" rel="noopener">sa370/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 370 - T99 0101c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa370/vi/tue_sy-thang" target="_blank" rel="noopener">sa370/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA375 - Kinh Hữu Tham (2) (<span class="han">有貪</span>)
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bốn loại thức ăn giúp ích chúng sanh, khiến được nuôi lớn và sống còn ở đời, đó là: một đoàn thực, hai là xúc thực, ba là ý tư thực, bốn là thức thực. Nếu các Tỳ-kheo nào đối với bốn loại thức ăn này mà có tham, có hỷ, thì ắt phải có ưu bi, có trần cấu. Nếu đối với bốn loại thức ăn này mà không tham, không hỷ, thì ắt không có ưu bi, cũng không có trần cấu.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 375 - T99 0103a14–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa375/vi/tue_sy-thang" target="_blank" rel="noopener">sa375/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 375 - T99 0103a14–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa375/vi/tue_sy-thang" target="_blank" rel="noopener">sa375/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA376 - Kinh Hữu Tham (3) (<span class="han">有貪</span>)
@@ -108,7 +108,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, đối với bốn loại thức ăn mà không tham, không hỷ, thì thức không có chỗ trụ, cho đến thuần một khối khổ lớn đã tụ tập bị diệt.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 376 - T99 0103a22–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa376/vi/tue_sy-thang" target="_blank" rel="noopener">sa376/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 376 - T99 0103a22–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa376/vi/tue_sy-thang" target="_blank" rel="noopener">sa376/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA377 - Kinh Hữu Tham (4) (<span class="han">有貪</span>)
@@ -128,7 +128,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch không thể được. Vì sao? Vì hư không này không phải sắc, không có đối ngại, không thể thấy. Cũng vậy, Tỳ-kheo đối với bốn loại thức ăn này mà không tham, không hỷ, thì không có thức tồn tại, tăng trưởng cho đến thuần một khối khổ lớn đã tụ tập bị diệt như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 377 - T99 0103b09–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa377/vi/tue_sy-thang" target="_blank" rel="noopener">sa377/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 377 - T99 0103b09–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa377/vi/tue_sy-thang" target="_blank" rel="noopener">sa377/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA378 - Kinh Hữu Tham (5) (<span class="han">有貪</span>)
@@ -148,7 +148,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, không thể được.”</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, nếu đối với bốn loại thức ăn mà không tham, không hỷ, thì không có thức tồn tại, tăng trưởng,… cho đến thuần một khối khổ lớn đã tụ tập bị diệt.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 378 - T99 0103b25–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa378/vi/tue_sy-thang" target="_blank" rel="noopener">sa378/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 378 - T99 0103b25–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa378/vi/tue_sy-thang" target="_blank" rel="noopener">sa378/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ánh nắng cần một bức vách để in hình, bức tranh cần một mặt phẳng để vẽ. Thức cũng cần tham và hỷ để bám trụ.

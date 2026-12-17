@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đoạn dứt ái.”</p>
 <p class="viet">“Thưa Tôn giả A-nan, y chỉ gì để đoạn dứt ái?”</p>
 <p class="viet">“Này Bà-la-môn, y chỉ dục để đoạn dứt ái.”</p>
-<span class="kinh-cite">SA 561 - T99 0147a14–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 561 - T99 0147a14–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Há không phải vô biên? - SA 561 ¶6-8</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa Tôn giả A-nan, há không phải không có biên tế?”</p>
 <p class="viet">“Này Bà-la-môn, không phải không có biên tế. Quả vậy, có biên tế, không phải không có biên tế.”</p>
 <p class="viet">“Thưa Tôn giả A-nan, thế nào là có biên tế, không phải không có biên tế?”</p>
-<span class="kinh-cite">SA 561 - T99 0147a20–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 561 - T99 0147a20–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ đến tinh xá - SA 561 ¶9-12</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-nan lại hỏi:</p>
 <p class="viet">“Sau khi đến tinh xá thì sự tinh tấn, phương tiẹân, trù lượng có dứt không?”</p>
 <p class="viet">“Đúng vậy.”</p>
-<span class="kinh-cite">SA 561 - T99 0147a23–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 561 - T99 0147a23–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn như ý túc - SA 561 ¶13-15</div><div class="kinh-body">
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Bà-la-môn, ý ông thế nào? Đây chẳng phải là biên tế chăng?”</p>
 <p class="viet">Bà-la-môn thưa:</p>
 <p class="viet">“Thưa Tôn giả A-nan, đây là biên tế chẳng phải không biên tế.”</p>
-<span class="kinh-cite">SA 561 - T99 0147a29–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 561 - T99 0147a29–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，婆羅門聞尊者阿難所說，歡喜隨喜，從座起去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Bà-la-môn văn tôn giả A-nan sở thuyết, hoan hỷ tùy hỷ, tòng tọa khởi khứ.</p>
 <p class="viet">Bà-la-môn nghe Tôn giả A-nan nói, hoan hỷ, tùy hỷ, làm lễ rồi đi.</p>
-<span class="kinh-cite">SA 561 - T99 0147b11–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 561 - T99 0147b11–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa561/vi/tue_sy-thang" target="_blank" rel="noopener">sa561/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

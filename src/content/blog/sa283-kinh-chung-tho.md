@@ -38,13 +38,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu đối với pháp kết sử hệ phược mà tùy thuận nếm vị, rồi đoái tưởng, tâm hệ lụy, thì ái sanh; ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên già chết, ưu, bi, khổ, não và tụ tập thành thuần một khối khổ lớn như vậy. Như người trồng cây, ban đầu cây còn nhỏ yếu mềm, cần yêu quí bảo vệ làm cho nó an ổn, vun bồi dất, tùy thời tưới nước, nóng lạnh điều hòa. Nhờ những nhân duyên này nên cây mới lớn dần. Cũng vậy, này các Tỳ-kheo, đối với các pháp kết sử ràng buộc mà nếm vị, chăm sóc cho lớn, thì ân ái sanh; ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên già chết, ưu, bi, khổ, não và tụ tập thành thuần một khối khổ lớn như vậy.</p>
-<span class="kinh-cite">SA 283 - T99 0079a25–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 283 - T99 0079a25–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán vô thường thì ái diệt - SA 283 ¶3</div><div class="kinh-body">
 <p class="han">「若於結所繫法隨順無常觀，住生滅觀、無欲觀、滅觀、捨觀，不生顧念，心不縛著，則愛滅；愛滅則取滅，取滅則有滅，有滅則生滅，生滅則老、病、死、憂、悲、惱、苦滅，如是如是純大苦聚滅。猶如種樹，初小軟弱，不愛護，不令安隱，不壅糞土，不隨時溉灌，冷暖不適，不得增長；若復斷根、截枝，段段斬截，分分解析，風飄日炙，以火焚燒，燒以成糞，或颺以疾風，或投之流水。比丘！於意云何？非為彼樹斷截其根，乃至焚燒，令其磨滅，於未來世成不生法耶？」</p>
 <p class="viet">“Nếu đối với các pháp kết sử ràng buộc mà thùy thuận quán vô thường, quán trụ, sanh, diệt, quán vô dục, quán tịch diệt, quán xả, chẳng sanh đoái tưởng, tâm không hệ lụy, thì ái diệt; ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì lão, bệnh, tử, ưu, bi, khổ, não diệt và khối khổ lớn đã tụ tập thuần thành cũng diệt. Cũng giống trồng cây, ban đầu cây còn nhỏ, mềm yếu, mà không yêu quý bảo vệ, không làm cho nó an ổn, không vun bồi phân đất, không tưới nước theo thời, không tạo sự thích hợp nóng lạnh, thì cây ấy sẽ không thể tăng trưởng. Lại còn chặt gốc, bẻ cành, cắt ra từng đoạn, chia ra từng phần, để cho gió thổi nắng táp; hay dùng lửa thiêu đốt, cây cháy thành tro; hoặc để cho gió lốc bốc lên; hoặc bị quăng xuống nước, thì này các Tỳ-kheo, ý các ông thế nào, làm như vậy há không phải là chặt đứt gốc rễ cây này, cho đến thiêu đốt khiến cho nó bị tiêu diệt, thành pháp không sanh khởi trong đời vị lai chăng?”</p>
-<span class="kinh-cite">SA 283 - T99 0079b05–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 283 - T99 0079b05–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo xác nhận - SA 283 ¶4</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, đúng như vậy.”</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, đối với các pháp kết sử ràng buộc mà tùy thuận quán vô thường, quán trụ, sanh, diệt, quán vô dục, quán tịch diệt, quán xả, chẳng sanh đoái tưởng, tâm không hệ lụy, thì ái diệt; ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì lão, bệnh, tử, ưu, bi, khổ, não diệt và khối khổ lớn đã tụ tập thuần thành cũng diệt.”</p>
-<span class="kinh-cite">SA 283 - T99 0079b16–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 283 - T99 0079b16–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 283 - T99 0079b21–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 283 - T99 0079b21–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa283/vi/tue_sy-thang" target="_blank" rel="noopener">sa283/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

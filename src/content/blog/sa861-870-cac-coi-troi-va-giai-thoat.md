@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Bốn trăm năm ở nhân gian bằng một ngày một đêm trên cõi trời Đâu-suất-đà. Ba mươi ngày như vậy là một tháng; mười hai tháng là một năm. Chư Thiên Đâu-suất-đà thọ bốn ngàn năm. Kẻ phàm phu vì ngu si không học, sau khi mạng chung ở đó, sanh vào địa ngục, ngạ quỷ, súc sanh. Đa văn Thánh đêï tử sau khi mạng chung ở đó không sanh vào trong địa ngục, ngạ quỷ, súc sanh.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 861 - T99 0219b04–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa861/vi/tue_sy-thang" target="_blank" rel="noopener">sa861/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 861 - T99 0219b04–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa861/vi/tue_sy-thang" target="_blank" rel="noopener">sa861/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA862 - Kinh Trời Hóa Lạc (<span class="han">化樂</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Tám trăm năm ở nhân gian bằng một ngày một đêm trên cõi trời Hóa-lạc. Ba mươi ngày như vậy là một tháng; mười hai tháng là một năm. Chư thiên Hóa lạc thọ tám ngàn tuổi. Kẻ phàm phu vì ngu si không học, sau khi mạng chung ở đó, sanh vào địa ngục, ngạ quỷ, súc sanh. Đa văn Thánh đêï tử sau khi mạng chung ở đó không sanh vào trong địa ngục, ngạ quỷ, súc sanh.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 862 - T99 0219b12–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa862/vi/tue_sy-thang" target="_blank" rel="noopener">sa862/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 862 - T99 0219b12–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa862/vi/tue_sy-thang" target="_blank" rel="noopener">sa862/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA863 - Kinh Trời Tha Hóa Tự Tại (<span class="han">他化</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sáu ngàn năm ở nhân gian bằng một ngày một đêm trên cõi trời Tha hóa tự tại. Ba mươi ngày như vậy là một tháng; mười hai tháng là một năm. Chư Thiên Tha hóa tự tại thọ một vạn sáu ngàn năm. Kẻ phàm phu vì ngu si không học, sau khi mạng chung ở đó, sanh vào địa ngục, ngạ quỷ, súc sanh. Đa văn Thánh đêï tử sau khi mạng chung ở đó không sanh vào trong địa ngục, ngạ quỷ và súc sanh.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Phật đã nói sáu kinh; cũng vậy, Tỳ-kheo nọ hỏi sáu kinh và Phật hỏi các Tỳ-kheo sáu kinh cũng nói như vậy.</p>
-<span class="kinh-cite">SA 863 - T99 0219b19–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa863/vi/tue_sy-thang" target="_blank" rel="noopener">sa863/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 863 - T99 0219b19–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa863/vi/tue_sy-thang" target="_blank" rel="noopener">sa863/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt viết "Sáu ngàn năm ở nhân gian", trong khi bản Hán ghi 千六百歲 (một ngàn sáu trăm năm), phù hợp với dãy gấp đôi bốn trăm, tám trăm, một ngàn sáu trăm và tuổi thọ một vạn sáu ngàn năm. Bài giữ nguyên văn.
@@ -82,7 +82,7 @@ Ghi chú bản dịch: bản Việt viết "Sáu ngàn năm ở nhân gian", tro
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo, với hành, hoặc hình, hay tướng, ly dục, ly pháp ác bất thiện, có giác, có quán có hỷ lạc do viễn ly sanh, chứng và an trụ Sơ thiền; vị ấy không nhớ nghĩ hành như vậy, hình như vậy, tướng như vậy. Nhưng đối với sắc, thọ, tưởng, hành, thức, vị ấy tư duy như là bệnh, như ung nhọt, như gai nhọn, như sát hại, là vô thường, khổ, không, vô ngã. Đối với những pháp này mà sanh tâm nhàm chán, sợ hãi, phòng hộ. Do nhàm chán, xa lìa, phòng hộ, bằng cửa cam lộ mà tự làm lợi ích cho mình. Đây là tịch tĩnh, đây là thắng diệu, tức là xả ly tất cả hữu dư, ái tận, vô dục, diệt tận, Niết-bàn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 864 - T99 0219b29–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa864/vi/tue_sy-thang" target="_blank" rel="noopener">sa864/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 864 - T99 0219b29–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa864/vi/tue_sy-thang" target="_blank" rel="noopener">sa864/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm tinh tế: vị Tỳ-kheo "không nhớ nghĩ hành, hình, tướng" của thiền, tức không bám vào cảm giác thiền. Thiền là chiếc thuyền, không phải bờ bên kia.
@@ -97,7 +97,7 @@ Ghi chú bản dịch: bản Việt viết "Sáu ngàn năm ở nhân gian", tro
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt:</p>
 <p class="viet">“Biết như vậy, thấy như vậy, tâm giải thoát dục hữu lậu, tâm giải thoát hữu hữu lậu, tâm giải thoát vô minh lậu, với giải thoát tri kiến, biết rằng: ‘Ta, sự sanh đã hết, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 865 - T99 0219c10–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa865/vi/tue_sy-thang" target="_blank" rel="noopener">sa865/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 865 - T99 0219c10–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa865/vi/tue_sy-thang" target="_blank" rel="noopener">sa865/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA866 - Kinh Sơ Thiền (3) (<span class="han">中般涅槃經</span>)
@@ -110,7 +110,7 @@ Ghi chú bản dịch: bản Việt viết "Sáu ngàn năm ở nhân gian", tro
 <p class="viet">Như đã nói ở trên, nhưng có một vài sự sai biệt:</p>
 <p class="viet">“Nếu không được giải thoát, nhưng do pháp kia, dục pháp, niệm pháp, lạc pháp, nên thủ Trung Bát-niết-bàn; hoặc không như vậy, thì thủ Sanh Bát-niết-bàn; hoặc không như vậy, thì thủ Hữu hành Bát-niết-bàn; hoặc không như vậy, thủ Vô hành Bát-niết-bàn; hoặc không như vậy, thì Thượng lưu Bát-niết-bàn. Hoặc không như vậy, do dục pháp, niệm pháp, lạc pháp, do công đức này mà sanh làm Đại Phạm thiên, hoặc sanh về cõi Phạm phụ thiên, hay sanh về cõi Phạm thân thiên.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 866 - T99 0219c16–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa866/vi/tue_sy-thang" target="_blank" rel="noopener">sa866/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 866 - T99 0219c16–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa866/vi/tue_sy-thang" target="_blank" rel="noopener">sa866/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA867 - Kinh Nhị Thiền (1) (<span class="han">第二禪</span>)
@@ -122,7 +122,7 @@ Ghi chú bản dịch: bản Việt viết "Sáu ngàn năm ở nhân gian", tro
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo, với hành như vậy, hình như vậy, tướng như vậy, mà dứt hữu giác, hữu quán, bên trong thanh tịnh nhất tâm, không giác không quán, có hỷ lạc do định sanh, chứng và trụ đệ Nhị thiền; hoặc nhớ nghĩ không hành như vậy, hình như vậy, tướng như vậy; mà đối với sắc, thọ, tưởng, hành, thức tư duy như là bệnh, như là ung nhọt, như là gai nhọn, như là sát hại, là vô thường, khổ, không, vô ngã. Đối với những pháp này tâm sẽ sanh ra nhàm chán, xa lìa, sợ hãi, phòng hộ. Do nhàm chán, xa lìa, phòng hộ, bằng pháp giới cam lộ mà tự làm lợi ích cho mình. Đây là tịch tĩnh, đây là thắng diệu, tức là xả ly tất cả hữu dư, ái tận, vô dục, diệt tận, Niết-bàn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 867 - T99 0219c25–0220a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa867/vi/tue_sy-thang" target="_blank" rel="noopener">sa867/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 867 - T99 0219c25–0220a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa867/vi/tue_sy-thang" target="_blank" rel="noopener">sa867/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA868 - Kinh Nhị Thiền (2) (<span class="han">解脫</span>)
@@ -135,7 +135,7 @@ Ghi chú bản dịch: bản Việt viết "Sáu ngàn năm ở nhân gian", tro
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt:</p>
 <p class="viet">“Nếu không được giải thoát, nhưng do pháp kia, dục pháp, niệm pháp, lạc pháp, nên thủ Trung Bát-niết-bàn; hoặc không như vậy, thì thủ Sanh Bát-niết-bàn; hoặc không như vậy, thì thủ Hữu hành Bát-niết-bàn; hoặc không như vậy, thủ Vô hành Bát-niết-bàn; hoặc không như vậy, thì Thượng lưu Bát-niết-bàn. Hoặc không như vậy, do dục pháp, niệm pháp, lạc pháp, nên sanh về cõi trời Tự tánh Quang âm; hoặc không như vậy, thì sanh về cõi trời Vô lượng quang; hoặc không như vậy, thì sanh về cõi trời Thiểu quang.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 868 - T99 0220a06–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa868/vi/tue_sy-thang" target="_blank" rel="noopener">sa868/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 868 - T99 0220a06–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa868/vi/tue_sy-thang" target="_blank" rel="noopener">sa868/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Hán SA868 có trước một đoạn "biết như vậy, thấy như vậy, tâm giải thoát... không còn tái sanh đời sau", bản Việt bắt đầu ngay từ "Nếu không được giải thoát". Bài giữ nguyên văn.
@@ -149,7 +149,7 @@ Ghi chú bản dịch: bản Hán SA868 có trước một đoạn "biết như 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo, với hành như vậy, hình như vậy, tướng như vậy, lìa tham hỷ, an trụ xả, chánh niệm chánh trí, thân cảm giác lạc, điều mà Thánh nhân nói là xả, với niệm, an trụ lạc, chứng và an trú đệ Tam thiền. Nếu không như vậy, mà với hành như vậy, hình như vậy, tướng như vậy, đối với các pháp sắc, thọ, tưởng, hành, thức mà tư duy như là bệnh tật, như là ung nhọt, như là gai nhọn, như là sát hại,… cho đến Thượng lưu Bát-niết-bàn. Nếu không như vậy, do dục pháp, niệm pháp, lạc pháp, nên sanh về cõi trời Biến tịnh; hoặc không như vậy, thì sanh về cõi trời Vô lượng tịnh; hoặc không như vậy, thì sanh về cõi trời Thiểu tịnh.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 869 - T99 0220a18–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa869/vi/tue_sy-thang" target="_blank" rel="noopener">sa869/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 869 - T99 0220a18–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa869/vi/tue_sy-thang" target="_blank" rel="noopener">sa869/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA870 - Kinh Tứ Thiền (<span class="han">解脫</span>)
@@ -162,7 +162,7 @@ Ghi chú bản dịch: bản Hán SA868 có trước một đoạn "biết như 
 <p class="viet">“Nếu Tỳ-kheo, với hành như vậy, hình như vậy, tướng như vậy lìa khổ dứt lạc, ưu hỷ trước đã diệt, không khổ không lạc, xả, tịnh niệm, nhất tâm, chứng và an trụ đệ Tứ thiền. Nếu không nhớ nghĩ như vậy, mà đối với sắc, thọ, tưởng, hành, thức mà tư duy như là bệnh tật, như là ung nhọt, như là gai nhọn, như là sát hại,… cho đến Thượng lưu Bát-niết-bàn. Nếu không như vậy, thì sanh về cõi trời Nhân tánh Quả thật; hoặc không như vậy, thì sanh về cõi trời Phước sanh; hoặc không như vậy, thì sanh về cõi trời Thiểu phước.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Tứ thiền, Bốn vô sắc định cũng được nói như vậy.</p>
-<span class="kinh-cite">SA 870 - T99 0220a28–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa870/vi/tue_sy-thang" target="_blank" rel="noopener">sa870/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 870 - T99 0220a28–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa870/vi/tue_sy-thang" target="_blank" rel="noopener">sa870/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

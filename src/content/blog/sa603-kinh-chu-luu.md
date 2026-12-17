@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử tướng mạo tuyệt diệu, cuối đêm đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, thân tỏa ánh sáng chiếu khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Bấy giờ Thiên tử ấy nói kệ hỏi Phật:</p>
 <p class="viet">Làm sao qua các dòng,<br>Làm sao qua biển lớn;<br>Làm sao trừ được khổ,<br>Làm sao được thanh tịnh?</p>
-<span class="kinh-cite">SA 603 - T99 0161a23–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 603 - T99 0161a23–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tín, không buông lung, tinh tấn, trí tuệ - SA 603 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tức thuyết kệ ngôn: “Tín năng độ chư lưu, bất phóng dật độ hải,<br>Tinh tiến năng trừ khổ, trí tuệ đắc thanh tịnh.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Lòng tin vượt các dòng,<br>Không buông lung qua biển;<br>Tinh tấn hay trừ khổ,<br>Trí tuệ được thanh tịnh.</p>
-<span class="kinh-cite">SA 603 - T99 0161a27–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 603 - T99 0161a27–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 603 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 603 - T99 0161b01–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 603 - T99 0161b01–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này sau khi nghe Phật dạy xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 603 - T99 0161b04–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 603 - T99 0161b04–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa603/vi/tue_sy-thang" target="_blank" rel="noopener">sa603/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

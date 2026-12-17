@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, vua Ba-tư-nặc một mình ở nơi chỗ yên tĩnh tư duy, tự nghĩ: ‘Thế nào là tự hộ, thế nào là không tự hộ?’ Lại nghĩ: ‘Nếu người nào thân hành ác hạnh, khẩu hành ác hạnh, ý hành ác hạnh, nên biết những người này là không tự hộ. Nếu người nào thân hành thiện hạnh, khẩu hành thiện hạnh, ý hành thiện hạnh, nên biết những người này là tự hộ.’ Sau khi từ thiền tịnh dậy, đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con một mình ở chỗ yên tĩnh tư duy, tự nghĩ: ‘Thế nào là tự hộ, thế nào là không tự hộ?’ Rồi lại nghĩ: ‘Nếu người nào thân hành ác hạnh, khẩu hành ác hạnh, ý hành ác hạnh, nên biết những người này là không tự hộ. Nếu người nào thân hành thiện hạnh, khẩu hành thiện hạnh, ý hành thiện hạnh, nên biết những người này là tự hộ.’</p>
-<span class="kinh-cite">SA 1229 - T99 0336a25–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1229 - T99 0336a25–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hộ bên ngoài và hộ bên trong - SA 1229 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Đại vương:</p>
 <p class="viet">“Đúng vậy, Đại vương! Đúng vậy, Đại vương! Nếu người nào thân hành ác hạnh, khẩu hành ác hạnh, ý hành ác hạnh, nên biết những người này là không tự hộ, mà nói là hay tự phòng hộ. Tuy nói là tự phòng hộ bằng quân voi, ngựa, xe, bộ, dùng chúng để tự phòng hộ, nhưng thực ra không phải là tự phòng hộ. Vì sao? Vì tuy phòng hộ bên ngoài, nhưng không phòng hộ bên trong. Cho nên, Đại vương! Đó gọi là không tự phòng hộ.</p>
 <p class="viet">“Đại vương, nếu người nào thân hành thiện hạnh, khẩu hành thiện hạnh, ý hành thiện hạnh, nên biết những người này là tự phòng hộ. Tuy họ không dùng quân voi, ngựa, xe, bộ để tự phòng hộ, nhưng thực ra là tự phòng hộ. Vì sao? Vì phòng hộ bên trong. Đó gọi là khéo tự phòng hộ, chẳng cần phòng hộ bên ngoài.”</p>
-<span class="kinh-cite">SA 1229 - T99 0336b06–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1229 - T99 0336b06–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: tự hộ bằng tàm quý - SA 1229 ¶5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thiện hộ ư thân khẩu, cập ý nhất thiết nghiệp,<br>Tàm quý nhi tự phòng, thị danh thiện thủ hộ.”</p>
 <p class="viet">Bấy giờ, Thế Tôn lại nói kệ:</p>
 <p class="viet">Khéo phòng hộ thân, khẩu,<br>Và tất cả ý nghiệp;<br>Tự hộ bằng tàm quý,<br>Đó là khéo phòng hộ.</p>
-<span class="kinh-cite">SA 1229 - T99 0336b15–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1229 - T99 0336b15–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, Ba-tư-nặc vương văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1229 - T99 0336b17–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1229 - T99 0336b17–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1229/vi/tue_sy-thang" target="_blank" rel="noopener">sa1229/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

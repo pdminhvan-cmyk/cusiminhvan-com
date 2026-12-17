@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Thế gian là thường; thế gian là vô thường; thế gian là thường – vô thường; thế gian là chẳng phải thường, chẳng phải vô thường. Thế gian là hữu biên, thế gian là vô biên; thế gian là hữu biên – vô biên; thế gian là chẳng phải hữu biên, chẳng phải vô biên. Mạng tức là thân, mạng khác thân khác. Sau khi Như Lai mất là có, sau khi Như Lai mất là không; sau khi Như Lai mất là vừa có vừa không; sau khi Như Lai mất là vừa chẳng phải có vừa chẳng phải chăng’?”</p>
-<span class="kinh-cite">SA 168 - T99 0045b07–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa168/vi/tue_sy-thang" target="_blank" rel="noopener">sa168/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 168 - T99 0045b07–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa168/vi/tue_sy-thang" target="_blank" rel="noopener">sa168/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 168 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 168 - T99 0045b13–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa168/vi/tue_sy-thang" target="_blank" rel="noopener">sa168/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 168 - T99 0045b13–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa168/vi/tue_sy-thang" target="_blank" rel="noopener">sa168/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

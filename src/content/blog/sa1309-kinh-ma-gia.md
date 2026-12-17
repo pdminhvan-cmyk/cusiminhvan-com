@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Thiên tử Ma-già dung sắc tuyệt diệu, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên, từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ, Thiên tử Ma-già nói kệ hỏi Phật:</p>
 <p class="viet">Giết gì được ngủ yên?<br>Giết gì được hỷ lạc?<br>Giết những hạng người nào,<br>Được Cù-đàm tán thán?</p>
-<span class="kinh-cite">SA 1309 - T99 0360b04–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1309/vi/tue_sy-thang" target="_blank" rel="noopener">sa1309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1309 - T99 0360b04–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1309/vi/tue_sy-thang" target="_blank" rel="noopener">sa1309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: giết sân nhuế - SA 1309 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Nếu giết hại sân nhuế,<br>Giấc ngủ được an ổn.<br>Sự giết hại sân nhuế,<br>Khiến người được hỷ lạc.</p>
 <p class="viet">Sân nhuế là gốc độc,<br>Ta khen người giết được.<br>Giết sân nhuế kia rồi,<br>Đêm dài không lo lắng.</p>
-<span class="kinh-cite">SA 1309 - T99 0360b09–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1309/vi/tue_sy-thang" target="_blank" rel="noopener">sa1309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1309 - T99 0360b09–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1309/vi/tue_sy-thang" target="_blank" rel="noopener">sa1309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">於時，摩伽天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thời, ma già thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Sau khi Thiên tử Ma-già nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1309 - T99 0360b14–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1309/vi/tue_sy-thang" target="_blank" rel="noopener">sa1309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1309 - T99 0360b14–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1309/vi/tue_sy-thang" target="_blank" rel="noopener">sa1309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

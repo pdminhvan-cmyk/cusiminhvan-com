@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, vua Ba-tư-nặc một mình ở nơi chỗ yên tĩnh thiền tứ tư duy, tự nghĩ: ‘Thế nào là tự thương yêu mình, thế nào là không tự thương yêu mình?’ Lại nghĩ: ‘Nếu người nào thân hành ác hạnh, khẩu hành ác hạnh, ý hành ác hạnh, thì nên biết những người này không tự thương yêu mình. Nếu người nào thân hành thiện hạnh, khẩu hành thiện hạnh, ý hành thiện hạnh, thì nên biết những người này tự thương yêu mình.’ Sau khi từ thiền tịnh dậy, đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con một mình ở chỗ yên tĩnh tư duy, tự nghĩ: ‘Thế nào là tự thương yêu, thế nào là không tự thương yêu mình?’ Rồi lại nghĩ: ‘Nếu người nào thân hành ác hạnh, khẩu hành ác hạnh, ý hành ác hạnh, thì nên biết những người này không tự thương yêu mình. Nếu người nào thân hành thiện hạnh, khẩu hành thiện hạnh, ý hành thiện hạnh, thì nên biết những người này tự thương yêu mình’.”</p>
-<span class="kinh-cite">SA 1228 - T99 0335c18–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1228 - T99 0335c18–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Làm ác là không thương mình, làm thiện mới là thương mình - SA 1228 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo đại vương: “Như thị, đại vương! Như thị, đại vương! Nhược hữu hành thân ác hành, hành khẩu ác hành, hành ý ác hành giả, đương tri tư đẳng vi bất tự niệm. Bỉ tuy tự vị: ‘Vi tự ái niệm.’ Nhi thực phi tự niệm. Sở dĩ giả hà? Vô hữu ác tri thức sở tác ác bất niệm giả, sở bất niệm bất ái giả, sở bất ái sở tác như kỳ tự vi tự kỷ sở tác giả, thị cố tư đẳng vi bất tự niệm. “Nhược phục, đại vương! Hành thân thiện hạnh, hành khẩu thiện hạnh, hành ý thiện hạnh giả, đương tri tư đẳng tắc vi tự niệm, tư đẳng tự vị: ‘Bất tự ái tích kỷ thân.’ Nhiên kỳ tư đẳng thực vi tự niệm. Sở dĩ giả hà? Vô hữu thiện hữu, ư thiện hữu sở tác niệm giả, niệm tác ái giả, ái tác như tự vi kỷ sở tác giả, thị cố tư đẳng tắc vi tự niệm.” Nhĩ thời, Thế Tôn phục thuyết kệ ngôn:</p>
 <p class="viet">Phật bảo Đại vương:</p>
 <p class="viet">“Đúng vậy, Đại vương! Đúng vậy, Đại vương, nếu người nào thân hành ác hạnh, khẩu hành ác hạnh, ý hành ác hạnh, thì nên biết những người này không tự thương yêu. Dầu cho họ tự nói, tự thương yêu, nhưng thật ra không phải tự thương yêu. Vì sao? Vì không có điều xấu ác nào mà người bạn xấu ác làm cho không phải là điều không là thân thương đối với người mà nó không thân thương, không phải là điều được yêu mến đối với người mà nó không yêu mến. Cho nên những người này là không phải tự yêu thương mình. Lại nữa, Đại vương, người nào thân hành thiện hạnh, khẩu hành thiện hạnh, ý hành thiện hạnh, thì nên biết những người này tự thương yêu mình. Dầu cho những người này tự nói không tự thương tiếc thân mình, nhưng thực ra những người này là tự thương yêu mình. Vì sao? Vì không có điều tốt nào mà người bạn tốt làm không phải là đáng thân đối với người mà nó thân, không phải là đáng yêu đối với người mà nó yêu. Cho nên những người này là người tự thương yêu mình.”</p>
-<span class="kinh-cite">SA 1228 - T99 0335c28–0336a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1228 - T99 0335c28–0336a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: giữ mình như vua giữ nước - SA 1228 ¶4-8</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu ai tự yêu mình,<br>Khéo hộ mà tự hộ;<br>Như vua khéo giữ nước,<br>Ngoài, canh phòng biên giới.</p>
 <p class="viet">Nếu ai tự yêu mình,<br>Khéo tự giữ báu vật;<br>Như vua khéo giữ nước,<br>Trong, canh giữ thành quách.</p>
 <p class="viet">Như tự giữ bảo vật,<br>Sát-na không gián đoạn;<br>Sát-na nếu thiếu lo,<br>Đường ác chịu khổ mãi.</p>
-<span class="kinh-cite">SA 1228 - T99 0336a11–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1228 - T99 0336a11–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ba-tư-nặc vương văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1228 - T99 0336a21–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1228 - T99 0336a21–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1228/vi/tue_sy-thang" target="_blank" rel="noopener">sa1228/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

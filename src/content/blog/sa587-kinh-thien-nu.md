@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử dung nhan tuyệt diệu, vào cuối đêm, đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, từ thân tỏa ánh sáng khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Thiên tử ấy nói kệ rằng:</p>
 <p class="viet">Các Thiên nữ vây quanh,<br>Như chúng Tỳ-xá-chi;<br>Trong rừng rậm si hoặc,<br>Do đâu được ra khỏi?</p>
-<span class="kinh-cite">SA 587 - T99 0156a12–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 587 - T99 0156a12–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cỗ xe ra khỏi rừng - SA 587 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đạo chánh trực bình đẳng,<br>Phương thoát ly sợ hãi;<br>Cỡi chiếc xe tịch mặc,<br>Che kín bởi pháp tưởng.</p>
 <p class="viet">Tàm quý vòng dây cổ,<br>Chánh niệm là dây buộc;<br>Trí tuệ người đánh xe,<br>Chánh kiến dẫn đường trước.</p>
 <p class="viet">Cỗ xe mầu nhiệm ấy,<br>Cùng đưa cả nam nữ;<br>Ra khỏi rừng sanh tử,<br>Chóng đến nơi an lạc.</p>
-<span class="kinh-cite">SA 587 - T99 0156a16–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 587 - T99 0156a16–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 587 ¶6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 587 - T99 0156a23–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 587 - T99 0156a23–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử kia nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 587 - T99 0156a26–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 587 - T99 0156a26–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa587/vi/tue_sy-thang" target="_blank" rel="noopener">sa587/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

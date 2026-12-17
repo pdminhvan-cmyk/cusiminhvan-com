@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bảy xứ thiện, với ba phương pháp quán nghĩa, hoàn toàn ở trong trong pháp này mà chứng đắc lậu tận, đắc vô lậu tâm giải thoát, tuệ giải thoát, ngay trong đời này mà tự tri, tự thân chứng ngộ cụ túc và an trụ, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Tỳ-kheo, thế nào là bảy xứ thiện? Tỳ-kheo biết như thật về sắc; biết như thật về sự tập khởi của sắc, về sự tận diệt của sắc, về con đường đưa đến sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Cũng vậy, biết như thật về thọ, tưởng, hành, thức; biết như thật về sự tập khởi của thức, về sự tận diệt của thức, về con đường đưa đến sự diệt tạân của thức, về vị ngọt của thức, về sự tai hại của thức, về sự xuất ly của thức.</p>
-<span class="kinh-cite">SA 42 - T99 0010a05–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010a05–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy xứ đối với sắc - SA 42 ¶4-10</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là biết như thật về vị ngọt của sắc? Hỷ lạc do duyên vào sắc mà sanh. Đó gọi là vị ngọt của sắc. Như vậy là biết như thật về vị ngọt của sắc.</p>
 <p class="viet">“Thế nào là biết như thật về sự tai hại của sắc? Sắc là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của sắc. Như vậy là biết như thật về sự tai hại của sắc.</p>
 <p class="viet">“Thế nào là biết như thật về sự xuất ly sắc? Đối với sắc mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly sắc. Như vậy là biết như thật về sự xuất ly sắc.</p>
-<span class="kinh-cite">SA 42 - T99 0010a12–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010a12–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy xứ đối với thọ - SA 42 ¶11-17</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là biết như thật về vị ngọt của thọ? Hỷ lạc do duyên thọ mà sanh. Đó gọi là vị ngọt của thọ. Như vậy là biết như thật về vị ngọt của thọ.</p>
 <p class="viet">“Thế nào là biết như thật về sự tai hại của thọ? Thọ là vô thường, khổ, là biến dịch. Đó gọi là sự tai hại của thọ. Như vậy là biết như thật về sự tai hại của thọ.</p>
 <p class="viet">“Thế nào là biết như thật về sự xuất ly thọ? Nếu ở nơi thọ mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự lìa thọ. Như vậy là biết như thật về sự lìa thọ.</p>
-<span class="kinh-cite">SA 42 - T99 0010a24–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010a24–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy xứ đối với tưởng - SA 42 ¶18-24</div><div class="kinh-body">
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là biết như thật về vị ngọt của tưởng? Hỷ lạc nhờ duyên vào tưởng mà sanh ra. Đó gọi là vị ngọt của tưởng. Như vậy là biết như thật về vị ngọt của tưởng.</p>
 <p class="viet">“Thế nào là biết như thật về sự tai hại của tưởng? Tưởng làø vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của tưởng. Như vậy là biết như thật về sự tai hại của tưởng.</p>
 <p class="viet">“Thế nào là biết như thật về sự xuất ly tưởng? Nếu ở nơi tưởng mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly tưởng. Như vậy là biết như thật về sự xuất ly tưởng.</p>
-<span class="kinh-cite">SA 42 - T99 0010b06–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010b06–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy xứ đối với hành - SA 42 ¶25-31</div><div class="kinh-body">
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thế nào là biết như thật về vị ngọt của hành? Hỷ lạc do duyên vào hành mà sanh ra, nên gọi là vị ngọt của hành. Như vậy là biết như thật về vị ngọt của hành.</p>
 <p class="viet">“Thế nào là biết như thật về sự tai hại của hành? Hành là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của hành. Như vậy là biết như thật về sự tai hại của hành.</p>
 <p class="viet">“Thế nào là biết như thật về sự xuất ly hành? Nếu ở nơi hành mà điều phục dục tham, đoạn trừ dục tham, vượt qua được dục tham. Đó gọi là sự xuất ly hành. Như vậy là biết như thật về sự xuất ly hành.</p>
-<span class="kinh-cite">SA 42 - T99 0010b17–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010b17–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy xứ đối với thức - SA 42 ¶32-38</div><div class="kinh-body">
@@ -105,7 +105,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là biết như thật về sự tai hại của thức? Thức là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của thức. Như vậy là biết như thật về sự tai hại của thức.</p>
 <p class="viet">“Thế nào là biết như thật về sự xuất ly thức? Nếu ở nơi thức mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly thức. Như vậy là biết như thật về sự xuất ly thức.</p>
 <p class="viet">“Tỳ-kheo, đó gọi là bảy xứ thiện.</p>
-<span class="kinh-cite">SA 42 - T99 0010b29–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010b29–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba phương pháp quán nghĩa - SA 42 ¶39-40</div><div class="kinh-body">
@@ -113,7 +113,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà tam chủng quán nghĩa? Tỳ-kheo! Nhược ư không nhàn, thụ hạ, lộ địa, quán sát ấm, giới, nhập, chánh phương tiện tư duy kỳ nghĩa, thị danh Tỳ-kheo tam chủng quán nghĩa. Thị danh Tỳ-kheo thất xử thiện, tam chủng quán nghĩa. Tận ư thử pháp đắc lậu tận, đắc vô lậu, tâm giải thoát, tuệ giải thoát, hiện pháp tự tri tác chứng cụ túc trú: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Thế nào là ba phương pháp quán nghĩa? Nếu, Tỳ-kheo ở nơi hoang vắng, dưới gốc cây, hay nơi đồng trống, quán sát ấm, giới, nhập bằng phương tiện chân chánh mà tư duy nghĩa của chúng. Đó gọi là ba phương pháp quán nghĩa của Tỳ-kheo.</p>
 <p class="viet">“Đó gọi là bảy xứ thiện và ba phương pháp quán nghĩa của Tỳ-kheo, hoàn toàn ở trong trong pháp này mà chứng đắc lậu tận, đắc vô lậu tâm giải thoát, tuệ giải thoát, ngay trong đời này mà tự tri, tự thân chứng ngộ cụ túc và an trụ, biết rằng, ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 42 - T99 0010c11–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010c11–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -122,7 +122,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 42 - T99 0010c17–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 42 - T99 0010c17–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa42/vi/tue_sy-thang" target="_blank" rel="noopener">sa42/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

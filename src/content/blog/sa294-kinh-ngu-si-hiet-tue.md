@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Kẻ phàm phu ngu si không học bị vô minh che lấp, ái duyên ràng buộc, nên có được thức thân này. Bên trong thân có thức này, ngoài thân có danh sắc. Hai nhân duyên này sanh ra xúc. Bị xúc chạm sáu xúc nhập này, phàm phu ngu si không học cảm nghiệm các cảm thọ khổ lạc, nhân đây khởi lên các thứ sai biệt. Những gì là sáu? Nhãn xúc nhập xứ; nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ.</p>
 <p class="viet">“Người có trí thông bác, bị vô minh che mờ, ái duyên ràng buộc nên có được thức thân này. Như vậy, bên trong có thức thân, ngoài có danh sắc. Hai duyên này sanh ra sáu xúc nhập xứ. Bị xúc chạm bởi sáu xúc, người trí cảm nghiệm các cảm thọ khổ và lạc, nhân đây khởi lên những thứ sai biệt. Những gì là sáu? Nhãn xúc nhập xứ; nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ.</p>
 <p class="viet">“Người ngu tối và người trí tuệ, hai hạng người này ở nơi Ta tu các phạm hạnh, có cái gì sai khác không?”</p>
-<span class="kinh-cite">SA 294 - T99 0083c24–0084a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 294 - T99 0083c24–0084a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 294 ¶5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo bạch Phật ngôn: “Thế Tôn thị pháp căn, pháp nhãn, pháp y. Thiện tai! Thế Tôn! Duy nguyện diễn thuyết, chư Tỳ-kheo văn dĩ, đương thọ phụng hành.”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là căn bản của pháp, là con mắt pháp, là sở y của pháp. Lành thay, bạch Thế Tôn, cúi xin diễn nói, các Tỳ-kheo nghe xong, sẽ lãnh thọ và thực hành.”</p>
-<span class="kinh-cite">SA 294 - T99 0084a04–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 294 - T99 0084a04–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người ngu: vô minh không dứt, lại tái sanh - SA 294 ¶6-7</div><div class="kinh-body">
@@ -57,13 +57,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
 <p class="viet">“Này các Tỳ-kheo, đối với kẻ phàm phu ngu si không học vì bị vô minh che khuất, ái duyên ràng buộc, nên có được thức thân này. Vô minh chẳng dứt, ái duyên chẳng hết, nên sau khi chết rồi lại tái sanh. Vì trở lại thọ thân nên không được giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não. Vì sao? Vì kẻ phàm phu ngu si vốn chẳng tu phạm hạnh, chân chánh hướng đến dứt sạch khổ, tận cùng của mé khổ, nên người này sau khi chết trở lại tái sanh. Bởi thọ thân trở lại nên không giải thoát khỏi sanh, lão, bệnh, tử, ưu, bi, khổ, não.</p>
-<span class="kinh-cite">SA 294 - T99 0084a06–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 294 - T99 0084a06–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người trí: tu phạm hạnh, không còn tái sanh - SA 294 ¶8</div><div class="kinh-body">
 <p class="han">「若黠慧者無明所覆，愛緣所繫，得此識身，彼無明斷，愛緣盡；無明斷，愛緣盡故，身壞命終，更不復受；不更受故，得解脫生、老、病、死、憂、悲、惱、苦。所以者何？彼先修梵行，正向盡苦，究竟苦邊故，是故彼身壞命終，更不復受；更不受故，得解脫生、老、病、死、憂、悲、惱、苦，是名凡夫及黠慧者，彼於我所修諸梵行，種種差別。」</p>
 <p class="viet">“Người trí tuệ vì bị vô minh che khuất, ái duyên ràng buộc, nên có được thức thân này. Kia vô minh dứt trừ, ái duyên hết sạch. Do vô minh dứt trừ, ái duyên hết sạch, nên sau khi chết không còn tái sanh nữa. Vì chẳng thọ sanh trở lại nên giải thoát khỏi sanh, lão, bệnh, tử, ưu, bi, khổ, não. Vì sao? Vì người này trước đây đã tu phạm hạnh, chân chánh hướng đến dứt sạch khổ, tận cùng của mé khổ, nên người này sau khi chết không tái sanh trở lại. Bởi không thọ thân nên giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não. Đó là chỗ sai khác giữa phàm phu và người trí tuệ khi ở nơi Ta tu các phạm hạnh.”</p>
-<span class="kinh-cite">SA 294 - T99 0084a14–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 294 - T99 0084a14–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 294 - T99 0084a21–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 294 - T99 0084a21–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa294/vi/tue_sy-thang" target="_blank" rel="noopener">sa294/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

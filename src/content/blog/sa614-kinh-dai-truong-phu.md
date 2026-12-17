@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Tỳ-kheo nọ đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, như được nói, Đại trượng phu. Thế nào là Đại trượng phu, không phải là Đại trượng phu?”</p>
-<span class="kinh-cite">SA 614 - T99 0172a09–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa614/vi/tue_sy-thang" target="_blank" rel="noopener">sa614/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 614 - T99 0172a09–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa614/vi/tue_sy-thang" target="_blank" rel="noopener">sa614/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm giải thoát mới là Đại trượng phu - SA 614 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Thiện tai! Thiện tai! Tỳ-kheo năng vấn Như Lai đại trượng phu nghĩa. Đế thính, thiện tư, đương vị nhữ thuyết. Nhược Tỳ-kheo thân thân quán niệm trú, bỉ thân thân quán niệm trú dĩ, tâm bất ly dục, bất đắc giải thoát, tận chư hữu lậu, ngã thuyết bỉ phi vi đại trượng phu. Sở dĩ giả hà? Tâm bất giải thoát cố. Nhược Tỳ-kheo thọ, tâm, pháp pháp quán niệm trú, tâm bất ly dục, bất đắc giải thoát, tận chư hữu lậu, ngã bất thuyết bỉ vi đại trượng phu. Sở dĩ giả hà? Tâm bất giải thoát cố. “Nhược Tỳ-kheo thân thân quán niệm trú, tâm đắc ly dục, tâm đắc giải thoát, tận chư hữu lậu, ngã thuyết bỉ vi đại trượng phu dã. Sở dĩ giả hà? Tâm giải thoát cố. Nhược thọ, tâm, pháp pháp quán niệm trú, thọ, tâm, pháp pháp quán niệm trú dĩ, tâm ly tham dục, tâm đắc giải thoát, tận chư hữu lậu, ngã thuyết bỉ vi đại trượng phu dã. Sở dĩ giả hà? Tâm giải thoát cố. Thị danh, Tỳ-kheo! Đại trượng phu cập phi đại trượng phu.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Tỳ-kheo hỏi Như Lai về nghĩa Đại trượng phu. Hãy lắng nghe, suy nghĩ kỹ, Ta sẽ vì ngươi mà nói. Nếu Tỳ-kheo nào an trụ chánh niệm quán thân trên thân; sau khi an trụ chánh niệm quán thân trên thân này rồi, tâm không ly dục, không được giải thoát, dứt sạch các lậu, Ta nói người này không phải là Đại trượng phu. Vì sao? Vì tâm không giải thoát. Nếu Tỳ-kheo an trụ chánh niệm quán thọ, tâm, pháp trên pháp, mà tâm không ly dục, không được giải thoát, dứt sạch hết các lậu, Ta không nói người kia là Đại trượng phu. Vì sao? Vì tâm không được giải thoát. Nếu Tỳ-kheo nào an trụ chánh niệm quán thân trên thân; tâm đạt đến ly dục, tâm đạt đến giải thoát được, dứt sạch các lậu, Ta nói người này là Đại trượng phu. Vì sao? Vì tâm giải thoát. Nếu an trụ chánh niệm quán thọ, tâm, pháp trên pháp và khi an trụ chánh niệm quán thọ, tâm, pháp trên pháp rồi, mà tâm đạt đến ly dục, tâm đạt đến giải thoát được, dứt sạch các lậu, Ta nói người này là Đại trượng phu. Vì sao? Vì tâm giải thoát. Đó gọi là Tỳ-kheo Đại trượng phu và không phải Đại trượng phu.”</p>
-<span class="kinh-cite">SA 614 - T99 0172a11–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa614/vi/tue_sy-thang" target="_blank" rel="noopener">sa614/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 614 - T99 0172a11–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa614/vi/tue_sy-thang" target="_blank" rel="noopener">sa614/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜隨喜，禮足而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ tùy hỷ, lễ túc nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 614 - T99 0172a24–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa614/vi/tue_sy-thang" target="_blank" rel="noopener">sa614/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 614 - T99 0172a24–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa614/vi/tue_sy-thang" target="_blank" rel="noopener">sa614/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

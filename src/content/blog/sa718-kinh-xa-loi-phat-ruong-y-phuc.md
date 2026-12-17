@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Xá-lợi-phất bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bảy Giác phần. Những gì là bảy? Đó là Niệm giác phần, Trạch pháp giác phần, Tinh tấn giác phần, Hỷ giác phần, Khinh an giác phần, Định giác phần, Xả giác phần. Bảy Giác phần này quyết định mà được, không tinh cần mà được, tôi tùy theo ý muốn mà chứng nhập một giác phần. Hoặc buổi sáng, giữa trưa, hay buổi chiều mà nếu muốn chứng nhập, thì nhiều lần chứng nhập tùy theo sở dục. Thí như vua, đại thần, có đủ thứ y phục để ở trong rương tráp, tùy theo nhu cầu cần dùng của mình mà vào lúc trưa hay chiều, theo ý dùng tự do. Cũng vậy, này các Tỳ-kheo, bảy Giác phần này, vì quyết định mà được, không tinh cần mà được, tùy ý chứng nhập. Tôi, đối với Niệm giác phần này, là thuần trắng thanh tịnh, lúc khởi biết khởi, lúc diệt biết diệt, lúc biến mất biết biến mất; đã khởi biết đã khởi, đã diệt biết đã diệt. Cũng vậy, đối với Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần, thì cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 718 - T99 0193b15–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa718/vi/tue_sy-thang" target="_blank" rel="noopener">sa718/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 718 - T99 0193b15–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa718/vi/tue_sy-thang" target="_blank" rel="noopener">sa718/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">尊者舍利弗說此經已，諸比丘聞其所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Xá-lợi-phất thuyết thử kinh dĩ, chư Tỳ-kheo văn kỳ sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe những gì Tôn giả đã nói, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 718 - T99 0193b26–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa718/vi/tue_sy-thang" target="_blank" rel="noopener">sa718/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 718 - T99 0193b26–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa718/vi/tue_sy-thang" target="_blank" rel="noopener">sa718/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

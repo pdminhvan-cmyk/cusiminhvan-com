@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thường khi Đức Thế Tôn và các đệ tử của Ngài vui vẻ, mỉm cười là có duyên cớ. Vậy hôm nay Tôn giả vì nhân duyên gì lại mỉm cười như vậy?”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên bảo Tôn giả Lặc-xoa-na:</p>
 <p class="viet">“Câu hỏi chưa đúng lúc. Chúng ta hãy đi khất thực xong, khi trở về trước Thế Tôn sẽ hỏi việc này.”</p>
-<span class="kinh-cite">SA 523 - T99 0137b13–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 523 - T99 0137b13–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Về trước Thế Tôn - SA 523 ¶5-9</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sáng nay giữa đường vì lý do gì Thầy lại vui vẻ mỉm cười?”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên đáp Tôn giả Lặc-xoa-na:</p>
 <p class="viet">“Giữa đường tôi thấy một chúng sanh to lớn, toàn thân đầy máu mủ, hôi hám, dơ nhớp, đi giữa hư không, bị chim, quạ, chó sói, chó đói rượt theo cấu xé để ăn. Kẻ ấy khóc lóc, kêu gào. Tôi liền nghĩ: ‘Chúng sanh này phải mang cái thân như vậy, mà còn phải chịu sự thống khổ như vậy, sao mà đau đớn thay!’”</p>
-<span class="kinh-cite">SA 523 - T99 0137b20–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 523 - T99 0137b20–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật kể nghiệp cũ - SA 523 ¶10-12</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta cũng thấy chúng sanh này nhưng không nói, sợ người không tin. Vì sao? Những điều Như Lai nói, có kẻ không tin. Kẻ ngu si ấy phải chịu khổ lâu dài.</p>
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Ba-la-nại này, là người nữ buôn bán nhan sắc để sanh sống. Bấy giờ có Tỳ-kheo theo Phật Ca-diếp xuất gia. Người con gái ấy đem lòng không trong sạch mời vị Tỳ-kheo. Tỳ-kheo này trực tâm, nhận lời mời, không hiểu được ý cô. Cô gái nổi giận, lấy nước bất tịnh tạt vào mình Tỳ-kheo. Vì tội này nên đọa vào địa ngục, chịu vô lượng khổ. Nay vì dư báo tội này, nên nó phải mang thân này, tiếp tục chịu đau khổ như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là chân thật không khác. Các ông cần nên ghi nhớ.”</p>
-<span class="kinh-cite">SA 523 - T99 0137b27–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 523 - T99 0137b27–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 523 - T99 0137c07–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 523 - T99 0137c07–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa523/vi/tue_sy-thang" target="_blank" rel="noopener">sa523/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

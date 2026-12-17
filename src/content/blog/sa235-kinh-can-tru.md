@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có thầy, có đệ tử gần gũi, là khổ đối với đời sống cô độc. Không thầy, không đệ tử gần gũi, là an lạc đối với đời sống cô độc. Thế nào là có thầy, có đệ tử gần gũi, là khổ đối với đời sống cô độc? Duyên vào mắt thấy sắc, sanh ra các niệm tưởng ác bất thiện câu hữu với tham, nhuế, si. Nếu Tỳ-kheo nào thực hành pháp này, thì gọi là có thầy; nếu trụ vào bên cạnh đó thì gọi là đệ tử gần gũi. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.</p>
 <p class="viet">“Như vậy nói là có thầy, có đệ tử gần gũi, thì thường khổ đối với đời sống cô độc.</p>
-<span class="kinh-cite">SA 235 - T99 0057a17–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa235/vi/tue_sy-thang" target="_blank" rel="noopener">sa235/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 235 - T99 0057a17–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa235/vi/tue_sy-thang" target="_blank" rel="noopener">sa235/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không thầy, không đệ tử thì an lạc - SA 235 ¶4-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà vô sư, vô cận trú đệ tử, thường lạc độc trú? Duyên nhãn, sắc, sanh ác bất thiện giác, tham, huệ, si câu, bỉ Tỳ-kheo bất hành, thị danh vô sư. Bất y bỉ trú, thị danh vô cận trú đệ tử. Thị danh vô sư, vô cận trú đệ tử, thường lạc độc trú. Nhược bỉ Tỳ-kheo vô sư, vô cận trú đệ tử giả, ngã thuyết bỉ đắc phạm hạnh phúc. Sở dĩ giả hà? Vô sư, vô cận trú đệ tử, Tỳ-kheo ư ngã kiến lập phạm hạnh, năng chánh tận khổ, cứu cánh khổ tập.”</p>
 <p class="viet">“Thế nào là không thầy, không đệ tử gần gũi, thường an lạc đối với đời sống cô độc? Duyên vào mắt thấy sắc, sanh ra niệm ác bất thiện câu hữu với tham, nhuế, si, mà Tỳ-kheo này không hành theo, đó gọi là không thầy. Nếu không nương vào đó mà trụ thì gọi là không đệ tử gần gũi. Đó gọi là không thầy, không đệ tử gần gũi, thường an lạc đối với đời sống cô độc.</p>
 <p class="viet">“Nếu Tỳ-kheo nào, không thầy, không đệ tử gần gũi, thì Ta nói người này phước phạm hạnh. Vì sao? Tỳ-kheo không thầy, không đệ tử gần gũi, thì Tỳ-kheo ấy đã kiến lập phạm hạnh ở nơi Ta, có khả năng chân chánh diệt tận khổ, cứu cánh biên tế khổ.”</p>
-<span class="kinh-cite">SA 235 - T99 0057a23–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa235/vi/tue_sy-thang" target="_blank" rel="noopener">sa235/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 235 - T99 0057a23–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa235/vi/tue_sy-thang" target="_blank" rel="noopener">sa235/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 235 - T99 0057b01–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa235/vi/tue_sy-thang" target="_blank" rel="noopener">sa235/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 235 - T99 0057b01–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa235/vi/tue_sy-thang" target="_blank" rel="noopener">sa235/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

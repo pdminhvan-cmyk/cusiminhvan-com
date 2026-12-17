@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ái sanh, lớn từ thân,<br>Như cây Ni-câu-luật;<br>Khắp nơi bị dính mắc,<br>Như rừng rậm chằng chịt.</p>
 <p class="viet">Nếu biết nguyên nhân kia,<br>Tĩnh ngộ khiến khai giác;<br>Qua dòng biển sanh tử,<br>Không còn thọ thân sau.</p>
 <p class="viet">Sau khi Thiên tử Ca-ma nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1314 - T99 0361a24–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1314/vi/tue_sy-thang" target="_blank" rel="noopener">sa1314/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1314 - T99 0361a24–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1314/vi/tue_sy-thang" target="_blank" rel="noopener">sa1314/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1315 - Kinh Chiên-đàn (1) (<span class="han">栴檀</span>)
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nhiếp trì thân, miệng, ý,<br>Không tạo ba pháp ác;<br>Sống tại nhà của mình,<br>Rộng họp nhiều khách khứa.</p>
 <p class="viet">Tín, bố thí tài, pháp,<br>Dùng pháp lập tất cả.<br>Trụ kia, học pháp kia,<br>Không còn sợ đời khác.</p>
 <p class="viet">Phật nói kinh này xong, Thiên tử Chiên-đàn nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1315 - T99 0361b10–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1315/vi/tue_sy-thang" target="_blank" rel="noopener">sa1315/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1315 - T99 0361b10–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1315/vi/tue_sy-thang" target="_blank" rel="noopener">sa1315/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1316 - Kinh Chiên-đàn (2) (<span class="han">栴檀</span>)
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tất cả giới đầy đủ,<br>Trí tuệ khéo chánh thọ;<br>Trong chánh niệm tư duy,<br>Vượt qua dòng khó vượt.</p>
 <p class="viet">Không nhiễm tưởng dục này,<br>Vượt qua sắc ái kia;<br>Tham, hỷ đều đã hết,<br>Không vào chỗ khó dò.</p>
 <p class="viet">Sau khi Thiên tử Chiên-đàn kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1316 - T99 0361b24–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1316/vi/tue_sy-thang" target="_blank" rel="noopener">sa1316/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1316 - T99 0361b24–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1316/vi/tue_sy-thang" target="_blank" rel="noopener">sa1316/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1319 - Kinh Khuất-ma (<span class="han">崛摩</span>)
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn bảo quỷ Dạ-xoa Khuất-ma:</p>
 <p class="viet">“Đúng vậy, đúng vậy! Như những gì ông nói!”</p>
 <p class="viet">Sau khi quỷ Dạ-xoa Khuất-ma nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, trở về chỗ mình ở.</p>
-<span class="kinh-cite">SA 1319 - T99 0362a06–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1319/vi/tue_sy-thang" target="_blank" rel="noopener">sa1319/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1319 - T99 0362a06–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1319/vi/tue_sy-thang" target="_blank" rel="noopener">sa1319/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1320 - Kinh Ma-cưu-la (<span class="han">白山</span>)
@@ -118,7 +118,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Hoặc Bà-la-môn nào,<br>Tự mình qua bờ kia,<br>Tất cả các nhân ngã,<br>Thảy đều đã diệt tận.</p>
 <p class="viet">Hoặc Bà-la-môn nào,<br>Tự mình qua bờ kia,<br>Nơi sanh, già, bệnh, chết,<br>Thảy đều đã vượt qua.</p>
 <p class="viet">Phật nói kinh này xong, Thiên đế Thích nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1320 - T99 0362b01–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1320/vi/tue_sy-thang" target="_blank" rel="noopener">sa1320/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1320 - T99 0362b01–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1320/vi/tue_sy-thang" target="_blank" rel="noopener">sa1320/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1321 - Kinh Tất-lăng-già Quỷ (<span class="han">賓伽羅</span>)
@@ -131,7 +131,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Này Tất-lăng-ca con,<br>Nay, con không được khóc;<br>Hãy nghe Tỳ-kheo kia<br>Đọc tụng kệ Pháp cú.</p>
 <p class="viet">Nếu ai biết Pháp cú,<br>Tự mình hộ trì giới,<br>Xa lìa sự sát sanh,<br>Nói thật, không nói dối,<br>Tự bỏ điều phi nghĩa,<br>Giải thoát đường quỷ thần.</p>
 <p class="viet">Sau khi quỷ mẹ Tất-lăng-ca nói kệ, quỷ con Tất-lăng-già nín khóc.</p>
-<span class="kinh-cite">SA 1321 - T99 0362c08–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1321/vi/tue_sy-thang" target="_blank" rel="noopener">sa1321/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1321 - T99 0362c08–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1321/vi/tue_sy-thang" target="_blank" rel="noopener">sa1321/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1322 - Kinh Phú-na-bà-tẩu (<span class="han">富那婆藪</span>)
@@ -153,7 +153,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lạ thay, con trí tuệ,<br>Khéo hay chìu tâm ta.<br>Con Phú-na-bà-tẩu,<br>Khéo khen Phật Đạo Sư.</p>
 <p class="viet">Con Phú-na-bà-tẩu,<br>Cùng con Uất-đa-la;<br>Nên sanh lòng tùy hỷ,<br>Ta đã thấy Thánh đế.”</p>
 <p class="viet">Sau khi, quỷ mẹ Phá-na-bà-tẩu nói kệ xong, quỷ con trai và con gái, tùy hỷ im lặng.</p>
-<span class="kinh-cite">SA 1322 - T99 0362c23–0363a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1322/vi/tue_sy-thang" target="_blank" rel="noopener">sa1322/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1322 - T99 0362c23–0363a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1322/vi/tue_sy-thang" target="_blank" rel="noopener">sa1322/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu kệ "Cha mẹ không thể nào, Khiến con giải thoát khổ" không phủ nhận tình thương cha mẹ; nó nói mỗi người phải tự hiểu và tự đi con đường của mình.
@@ -178,7 +178,7 @@ Câu kệ "Cha mẹ không thể nào, Khiến con giải thoát khổ" không p
 <p class="viet">Người nữ ấy nghe Phật thuyết pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ; những pháp như bố thí, trì giới, phước báo sanh Thiên, vị ngọt của dục, tai hại của dục, phiền não, thanh tịnh, xuất yếu, viễn ly, công đức phước lợi, tiếp tục diễn nói pháp Phật thanh tịnh. Giống như tấm vải trắng sạch dễ nhuộm màu, người nữ kia cũng vậy, ngay trên chỗ ngồi đắc bình đẳng quán: Khổ, Tập, Diệt, Đạo đối với bốn Thánh đế. Lúc đó, người nữ này đắc pháp, thấy pháp, biết pháp và nhập pháp, vượt qua các nghi hoặc, không do người khác, đối với Chánh pháp luật được vô sở uý, liền từ chỗ ngồi đứng dậy sửa lại y phục, chắp tay bạch Phật:</p>
 <p class="viet">“Con đã được độ, bạch Thế Tôn! Con đã được độ, bạch Thiện Thệ! Từ hôm nay cho đến suốt đời quy y Phật, quy y Pháp, quy y Tỳ-kheo Tăng.”</p>
 <p class="viet">Sau khi người nữ ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, lễ Phật rồi ra về.</p>
-<span class="kinh-cite">SA 1323 - T99 0363a23–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1323/vi/tue_sy-thang" target="_blank" rel="noopener">sa1323/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1323 - T99 0363a23–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1323/vi/tue_sy-thang" target="_blank" rel="noopener">sa1323/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA1324 - Kinh Châm Mao Quỷ (<span class="han">箭毛</span>)
@@ -205,7 +205,7 @@ Câu kệ "Cha mẹ không thể nào, Khiến con giải thoát khổ" không p
 <p class="viet">Nếu biết những nhân kia,<br>Sẽ khiến quỷ giác ngộ;<br>Vượt dòng biển sanh tử,<br>Không còn tái sanh nữa.</p>
 <p class="viet">Bấy giờ, quỷ Châm Mao nghe Phật nói kệ, tâm được vui vẻ, sám hối Phật và xin thọ trì tam quy.</p>
 <p class="viet">Phật nói kinh này xong, quỷ Châm Mao nghe những gì Phật nói, hoan hỷ, phụng hành.</p>
-<span class="kinh-cite">SA 1324 - T99 0363c01–0364a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1324/vi/tue_sy-thang" target="_blank" rel="noopener">sa1324/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1324 - T99 0363c01–0364a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1324/vi/tue_sy-thang" target="_blank" rel="noopener">sa1324/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

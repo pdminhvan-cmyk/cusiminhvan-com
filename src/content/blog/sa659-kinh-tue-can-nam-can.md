@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Căn, những gì là năm? Đó là, căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ.</p>
 <p class="viet">“Thế nào là căn Tín? Tín tâm thanh tịnh màThánh đệ tử phát khởi nơi Như Lai khi phát tâm Bồ-đề; đó gọi là căn Tín. Thế nào là căn Tinh tấn? Tinh tấn phương tiện được phát khởi đối với Như Lai khi mới phát tâm Bồ-đề; đó gọi là căn Tinh tấn. Thế nào là căn Niệm? Niệm được phát khởi đối với Như Lai lúc mới phát tâm Bồ-đề; đó gọi là căn Niệm. Thế nào là căn Định? Tam-muội được phát khởi đối với Như Lai khi mới phát tâm Bồ-đề khởi Tam-muội; đó gọi là căn Định. Thế nào là căn Tuệ? Tuệ được phát khởi đối với Như Lai lúc bắt đầu phát tâm Bồ-đề; đó gọi là căn Tuệ. Còn những thí dụ về nhà, gác thì như đã nói ở trên.”</p>
-<span class="kinh-cite">SA 659 - T99 0184a09–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa659/vi/tue_sy-thang" target="_blank" rel="noopener">sa659/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 659 - T99 0184a09–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa659/vi/tue_sy-thang" target="_blank" rel="noopener">sa659/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 659 - T99 0184a18–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa659/vi/tue_sy-thang" target="_blank" rel="noopener">sa659/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 659 - T99 0184a18–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa659/vi/tue_sy-thang" target="_blank" rel="noopener">sa659/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

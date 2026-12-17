@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thiên đạo của chư Thiên. Những gì là bốn? Thánh đệ tử niệm tưởng Như Lai sự như vầy: ‘Như Lai là Đấng Ứng Cúng, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy niệm tưởng Như Lai sự như vậyï rồi, liền đoạn trừ tham ác và đoạn trừ lỗi tham ác bất thiện của tâm. Vì nghĩ đến Như Lai nên sanh tâm tùy hỷ; do tùy hỷ, tâm hân hoan; do tâm hân hoan, thân khinh an; do thân khinh an, có cảm giác thọ lạc; do có cảm giác thọ lạc, được định tam-muội; do định tam-muội, Thánh đệ tử học như vầy: ‘Thế nào là Thiên đạo của chư Thiên?’ Và lại suy nghĩ: ‘Ta đã từng nghe không sân nhuế là Thiên đạo trên hết của chư Thiên.’ Rồi lại nghĩ: ‘Đối với thế gian, từ hôm nay dù ta gặp hoặc sợ hãi, hoặc an ổn, cũng không nổi sân giận; ta chỉ tự chọn cho mình Thiên đạo hoàn toàn thanh tịnh thuần nhất của chư Thiên. Đó gọi là Thiên đạo thứ hai của chư Thiên làm cho chúng sanh chưa tịnh khiến tịnh, đã tịnh rồi lại khiến tịnh hơn. Cũng vậy, đối với Pháp, Tăng và thành tựu Thánh giới cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 849 - T99 0216c18–0217a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa849/vi/tue_sy-thang" target="_blank" rel="noopener">sa849/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 849 - T99 0216c18–0217a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa849/vi/tue_sy-thang" target="_blank" rel="noopener">sa849/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt của SA849 và SA850 đều kết bằng "Đó gọi là Thiên đạo thứ hai", câu này không có trong bản Hán của hai kinh. Bài giữ nguyên văn.
@@ -55,7 +55,7 @@ Ghi chú bản dịch: bản Việt của SA849 và SA850 đều kết bằng "�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thiên đạo của chư Thiên. Những gì là bốn? Thánh đệ tử niệm tưởng Như Lai sự như vầy: ‘Như Lai là Đấng Ứng Cúng, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị Thánh đệ tử ấy niệm tưởng Như Lai sự như vậyï rồi, tâm không bị tham dục triền phược, sân hận, ngu si triền phược. Tâm ấy chánh trực, niệm tưởng Như Lai sự. Thánh đệ tử này được dòng nước pháp, được dòng nước của nghĩa, được tùy hỷ lợi ích do niệm tưởng Như Lai. Do tùy hỷ, tâm hân hoan; do tâm hân hoan, thân khinh an; do thân khinh an, có cảm giác thọ lạc; do có cảm giác thọ lạc, được định tam-muội; do định tam-muội, Thánh đệ tử học như vầy: ‘Thế nào là Thiên đạo của chư thiên?’ Và lại suy nghĩ: ‘Ta đã từng nghe không sân nhuế là Thiên đạo trên hết của chư Thiên.’ Rồi lại nghĩ: ‘Đối với thế gian, từ hôm nay dù ta gặp hoặc sợ hãi, hoặc an ổn, cũng không nổi sân giận; ta chỉ tự chọn cho mình Thiên đạo hoàn toàn thanh tịnh thuần nhất của chư Thiên. Đó gọi là Thiên đạo thứ hai của chư Thiên làm cho chúng sanh chưa tịnh khiến tịnh, đã tịnh rồi lại khiến tịnh hơn. Cũng vậy, đối với Pháp, Tăng và thành tựu Thánh giới cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 850 - T99 0217a03–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa850/vi/tue_sy-thang" target="_blank" rel="noopener">sa850/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 850 - T99 0217a03–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa850/vi/tue_sy-thang" target="_blank" rel="noopener">sa850/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA851 - Kinh Pháp Kính (1) (<span class="han">法鏡</span>)
@@ -67,7 +67,7 @@ Ghi chú bản dịch: bản Việt của SA849 và SA850 đều kết bằng "�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói kinh Pháp kính. Hãy lắng nghe và suy nghĩ cho kỹ, Ta sẽ vì các ông mà nói. Thế nào là kinh Pháp kính? Thánh đệ tử có bất hoại tịnh đối với Phật, có bất hoại tịnh đối với Pháp, Tăng, thành tựu Thánh giới. Đó gọi là kinh Pháp kính.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 851 - T99 0217a18–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa851/vi/tue_sy-thang" target="_blank" rel="noopener">sa851/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 851 - T99 0217a18–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa851/vi/tue_sy-thang" target="_blank" rel="noopener">sa851/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA853 - Kinh Pháp Kính (2) (<span class="han">法鏡</span>)
@@ -79,7 +79,7 @@ Ghi chú bản dịch: bản Việt của SA849 và SA850 đều kết bằng "�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ.</p>
 <p class="viet">Như đã nói đầy đủ ở trên, nhưng có một vài sai biệt:</p>
 <p class="viet">“Có Tỳ-kheo, Tỳ-kheo-ni kia, Ưu-bà-tắc, Ưu-bà-di kia qua đời, cũng nói như trên.”</p>
-<span class="kinh-cite">SA 853 - T99 0217b12–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa853/vi/tue_sy-thang" target="_blank" rel="noopener">sa853/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 853 - T99 0217b12–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa853/vi/tue_sy-thang" target="_blank" rel="noopener">sa853/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA854 - Kinh Na-lê-ca (<span class="han">那黎迦</span>)
@@ -100,7 +100,7 @@ Ghi chú bản dịch: bản Việt của SA849 và SA850 đều kết bằng "�
 <p class="viet">“Các ông theo người này qua đời, người kia qua đời mà hỏi, thì thật là phiền nhọc. Chẳng phải là điều Như Lai muốn đáp. Phàm có sanh thì có tử, có gì là lạ! Dù Như Lai có ra đời hay chẳng ra đời, thì pháp tánh vẫn thường trụ, điều đó Như Lai tự chứng tri, thành Đẳng Chánh Giác, hiển bày, diễn nói, phân biệt, chỉ dạy, rằng: Cái này có nên cái kia có; cái này khởi nên cái kia khởi; vì duyên vô minh nên có hành,… cho đến vì duyên sanh nên có già, bệnh, chết, ưu, bi, khổ, não và khổ ấm tích tập như vậy. Vô minh diệt thì hành diệt,… cho đến sanh diệt thì già, bệnh, chết, ưu, bi, khổ, não diệt và khổ ấm bị diệt như vậy.</p>
 <p class="viet">“Nay Ta sẽ vì các ông nói về kinh Pháp kính. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông giảng nói. Thế nào là kinh Pháp kính? Thánh đệ tử có bất hoại tịnh đối với Phật, có bất hoại tịnh đối với Pháp, Tăng và thành tựu Thánh giới. Đó gọi là kinh Pháp kính.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 854 - T99 0217b15–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa854/vi/tue_sy-thang" target="_blank" rel="noopener">sa854/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 854 - T99 0217b15–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa854/vi/tue_sy-thang" target="_blank" rel="noopener">sa854/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: trong bản Hán, phần các Tỳ-kheo nói về hai trăm năm mươi, năm trăm cư sĩ là câu hỏi (kết bằng "...不?" ý "có phải không?"), bản Việt chuyển thành câu kể. Bài giữ nguyên văn. Câu trả lời của Phật thật thực tế: thay vì thỏa mãn tò mò về người khác, hãy học duyên khởi và tự soi gương pháp.
@@ -118,7 +118,7 @@ Ghi chú bản dịch: trong bản Hán, phần các Tỳ-kheo nói về hai tr�
 <p class="viet">“Này Nan-đề, nếu vị Thánh đệ tử đã thành tựu bất hoại tịnh đối với Phật mà không cầu hướng thượng, không ở trong rừng vắng, hoặc ngồi nơi đất trống, ngày đêm thiền tịnh tư duy, tinh cần tu tập, để được thắng diệu xuất ly, lợi ích tùy hỷ được. Do không tùy hỷ, hoan hỷ không sanh; do hoan hỷ không sanh, thân không khinh an; do thân không khinh an, cảm giác khổ phát sanh; do cảm giác khổ phát sanh, tâm không được định. Tâm không định, Thánh đệ tử ấy được gọi là phóng dật. Thành tựu bất hoại tịnh đối với Pháp, Tăng và thành tựu Thánh giới cũng nói như vậy.</p>
 <p class="viet">“Như vậy, Nan-đề, nếu Thánh đệ tử đã thành tựu bất hoại tịnh đối với Phật, mà tâm không khởi tưởng thỏa mãn, ở trong rừng vắng, dưới bóng cây, nơi đất vắng, ngày đêm thiền định tư duy, phương tiện tinh tấn, hay khởi thắng diệu xuất ly, được tùy hỷ; do được tùy hỷ, hoan hỷ phát sanh; do hoan hỷ sanh, thân khinh an; do thân khinh an, có cảm giác thọ lạc; do có cảm giác thọ lạc, tâm được định. Nếu Thánh đệ tử tâm định thì được gọi là không phóng dật. Thành tựu bất hoại tịnh đối với Pháp, Tăng và thành tựu Thánh giới cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Ưu-bà-tắc Nan-đề nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy đảnh lễ dưới chân Phật rồi lui.</p>
-<span class="kinh-cite">SA 855 - T99 0217c19–0218a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa855/vi/tue_sy-thang" target="_blank" rel="noopener">sa855/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 855 - T99 0217c19–0218a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa855/vi/tue_sy-thang" target="_blank" rel="noopener">sa855/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA856 - Kinh Nan-đề (2) (<span class="han">難提</span>)
@@ -133,7 +133,7 @@ Ghi chú bản dịch: trong bản Hán, phần các Tỳ-kheo nói về hai tr�
 <p class="viet">“Nếu đối với bốn bất hoại tịnh mà không lúc nào thành tựu, thì Ta bảo đó là những kẻ thuộc ngoài hạng phàm phu.”</p>
 <p class="viet">“Này Thích thị Nan-đề Thánh đệ tử hoặc phóng dật hay không phóng dật. Nay Ta sẽ nói…” chi tiết đầy đủ như trên.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Thích thị Nan-đề nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 856 - T99 0218a11–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa856/vi/tue_sy-thang" target="_blank" rel="noopener">sa856/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 856 - T99 0218a11–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa856/vi/tue_sy-thang" target="_blank" rel="noopener">sa856/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt viết "những kẻ thuộc ngoài hạng phàm phu", bản Hán là 外凡夫數 (thuộc hạng phàm phu bên ngoài). Bài giữ nguyên văn; nên hiểu là vẫn còn ở hạng phàm phu.
@@ -149,7 +149,7 @@ Ghi chú bản dịch: bản Việt viết "những kẻ thuộc ngoài hạng p
 <p class="viet">Phật bảo Thích thị Nan-đề:</p>
 <p class="viet">“Dù có gặp Phật hay không gặp Phật, dù có gặp Tỳ-kheo tri thức hay không gặp, thì ông vẫn nên tùy thời tu tập năm điều hoan hỷ. Những gì là năm? Ông nên tùy thời niệm tưởng Như Lai sự: ‘Như Lai là Đấng Ứng Cúng, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.’ Niệm tưởng Pháp sự, Tăng sự, tự mình giữ giới sự cùng hành thế sự. Người hãy tùy thời nhớ nghĩ là: ‘Ta đã được lợi cho mình. Đối với những bỏn sẻn cấu uế của chúng sanh, ta sẽ tu tập nhiều lìa khỏi cuộc sống bỏn sẻn cấu uế, tu bố thí giải thoát, bố thí xả, luôn bố thí nhiệt tình, vui thích xả, huệ thí bình đẳng, tâm luôn nhớ đến việc bố thí.’ Như vậy, Thích thị Nan-đề, với năm chi của định này, hoặc đứng, đi, ngồi, nằm cho đến cùng với vợ con, luôn luôn phải buộc niệm tam-muội này.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Thích thị Nan-đề nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 857 - T99 0218a20–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa857/vi/tue_sy-thang" target="_blank" rel="noopener">sa857/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 857 - T99 0218a20–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa857/vi/tue_sy-thang" target="_blank" rel="noopener">sa857/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Cảm giác "rã rời, bốn phương đổi thay" của Nan-đề rất con người. Phật không an ủi bằng lời hứa sẽ quay lại, mà trao cho ông cách giữ Pháp trong lòng, ngay cả khi ở nhà với vợ con.
@@ -165,7 +165,7 @@ Cảm giác "rã rời, bốn phương đổi thay" của Nan-đề rất con ng
 <p class="viet">Phật bảo Thích thị Nan-đề:</p>
 <p class="viet">“Dù có gặp Như Lai hay chẳng gặp, dù có gặp Tỳ-kheo tri thức hay chẳng gặp, thì ông cũng nên tùy thời mà tu tập về sáu niệm. Những gì là sáu niệm? Hãy niệm Như Lai sự, Pháp sự, Tăng sự, giới mình đã giữ, việc hành thí của mình, niệm chư Thiên.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Thích thị Nan-đề nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 858 - T99 0218b14–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa858/vi/tue_sy-thang" target="_blank" rel="noopener">sa858/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 858 - T99 0218b14–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa858/vi/tue_sy-thang" target="_blank" rel="noopener">sa858/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA859 - Kinh Lê-sư-đạt-đa (<span class="han">黎師達多</span>)
@@ -178,7 +178,7 @@ Cảm giác "rã rời, bốn phương đổi thay" của Nan-đề rất con ng
 <p class="viet">như nói ở trước, nhưng có một vài sai biệt:</p>
 <p class="viet">“Bấy giờ gia chủ tên là Lê-sư-đạt-đa và Phú-lan-na. Hai anh em nghe các Tỳ-kheo tập trung tại nhà ăn, may y cho Thế Tôn, như kinh Nan-đề đã nói đầy đủ ở trên.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, gia chủ Lê-sư-đạt-đa và Phú-lan-na nghe những gì Phật dạy, đều hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy làm lễ mà lui.</p>
-<span class="kinh-cite">SA 859 - T99 0218c03–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa859/vi/tue_sy-thang" target="_blank" rel="noopener">sa859/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 859 - T99 0218c03–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa859/vi/tue_sy-thang" target="_blank" rel="noopener">sa859/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

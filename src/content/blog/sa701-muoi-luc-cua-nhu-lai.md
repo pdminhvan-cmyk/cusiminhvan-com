@@ -40,7 +40,7 @@ Kinh mở đầu như thường lệ:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 701 - T99 0189a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa701/vi/tue_sy-thang" target="_blank" rel="noopener">sa701/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 701 - T99 0189a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa701/vi/tue_sy-thang" target="_blank" rel="noopener">sa701/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Mười lực và tiếng rống sư tử
@@ -50,7 +50,7 @@ Toàn bộ lời dạy nằm trong một đoạn:
 <div class="kinh"><div class="kinh-head">Mười lực của Như Lai - SA 701 ¶2</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「有十種如來力。若此力成就，如來、應、等正覺得先佛最勝處，能轉梵輪，於大眾中師子吼而吼。何等為十？謂如來處非處如實知，是名初力……」乃至漏盡，如上說。</p>
 <p class="viet">“Có mười lực của Như Lai. Nếu thành tựu lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng, rống tiếng rống sư tử. Những gì là mười? Là Như Lai biết như thật về xứ, phi xứ, đó gọi là lực ban đầu,… cho đến hết lậu, đã nói như trên.”</p>
-<span class="kinh-cite">SA 701 - T99 0189a08–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa701/vi/tue_sy-thang" target="_blank" rel="noopener">sa701/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 701 - T99 0189a08–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa701/vi/tue_sy-thang" target="_blank" rel="noopener">sa701/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 "Xứ, phi xứ" là biết điều gì có thể xảy ra và điều gì không thể. Trí tuệ bắt đầu từ chỗ thấy đúng nhân quả, không phải từ chỗ biết nhiều.
@@ -61,7 +61,7 @@ Toàn bộ lời dạy nằm trong một đoạn:
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 701 - T99 0189a12–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa701/vi/tue_sy-thang" target="_blank" rel="noopener">sa701/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 701 - T99 0189a12–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa701/vi/tue_sy-thang" target="_blank" rel="noopener">sa701/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

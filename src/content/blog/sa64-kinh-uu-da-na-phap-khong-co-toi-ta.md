@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại giảng đường Lộc-tử-mẫu trong Ðông-viên, nước Xá vệ.</p>
 <p class="viet">Bấy giờ, buổi chiều, sau giờ Thế Tôn từ thiền tịnh dậy, đến giảng đường, vào trong nhà giảng, trải tòa ngồi trước đại chúng. Rồi thì, Thế tôn nói kệ Ưu-đà-na:</p>
 <p class="viet">Pháp không có tôi ta,<br>Cũng lại không của ta;<br>Cũng sẽ không có ta,<br>Của ta từ đâu sanh?<br>Tỳ kheo giải thóat đây,<br>Ðoạn trừ hạ phần kết</p>
-<span class="kinh-cite">SA 64 - T99 0016c05–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 64 - T99 0016c05–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không thấy năm uẩn là ngã, đoạn hạ phần kết - SA 64 ¶4-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là không có tôi ta, cũng lại không của ta; cũng sẽ không có ta, của ta từ đâu sanh? Tỳ kheo giải thóat đây, đoạn trừ hạ phần kết?”</p>
 <p class="viet">Phật bảo Tỳ kheo:</p>
 <p class="viet">“Phàm phu ngu si không học, chấp sắc là ngã, khác ngã, hay ở trong nhau; đối với thọ, tưởng, hành, thức cũng cho là ngã, khác ngã, hay ở trong nhau. Ða văn Thánh đệ tử, không thấy sắc là ngã, khác ngã, hay ở trong nhau; cũng như không thấy thọ, tưởng, hành, thức là ngã, khác ngã, hay ở trong nhau; cũng chẳng phải là người biết, cũng chẳng phải là người thấy. Sắc này là vô thường. Thọ, tưởng, hành, thức là vô thường. Sắc là khổ. Thọ, tưởng, hành, thức là khổ. Sắc là vô ngã. Thọ, tưởng, hành, thức là vô ngã. Sắc này sẽ không tồn tại. Thọ, tưởng, hành, thức sẽ không tồn tại. Vì sắc này sẽ hủy hoại Thọ, tưởng, hành, thức hủy hoại. Cho nên, chẳng có ngã, chẳng có ngã sở, ngã, và cũng sẽ chẳng có ngã, ngã sở. Nếu người nào giải thóat như vậy, thì sẽ đọan trừ được năm kết sử hạ phần.”</p>
-<span class="kinh-cite">SA 64 - T99 0016c10–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 64 - T99 0016c10–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không sợ chỗ không đáng sợ - SA 64 ¶7-10</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Phàm phu chúng sanh ngu si không học, nên ở chỗ không sợ hãi mà sanh ra sợ hãi. Phàm phu chúng sanh ngu si không học sanh ra sự sợ hãi rằng không ngã, không ngã sở; cả hai sẽ chẳng sanh.</p>
 <p class="viet">“Do vin bám mà có bốn trú xứ của thức Thức trụ nơi sắc, vin bám sắc, ham muốn sắc, để tăng tiến, sanh trưởng rộng lớn. Thức trụ nơi thọ, tưởng, hành, vin bám hành, ham muốn hành, để tăng tiến, sanh trưởng rộng lớn. Tỳ kheo, thức ở nơi này, hoặc đến, hoặc đi, hoặc ở, hoặc khởi, hoặc diệt, tăng tiến, sanh trưởng rộng lớn. Nếu nói rằng lại có pháp khác ,và ở đó thức hoặc đến, hoặc đi, hoặc ở, hoặc khởi, hoặc diệt, tăng tiến, sanh trưởng rộng lớn; thì đây chỉ có trên ngôn thuyết, chứ nếu hỏi đến, thì sẽ không biết, chỉ tăng thêm ngu si, vì chúng chẳng phải là cảnh giới. Vì sao? Vì Tỳ kheo, xa lìa tham dục của sắc giơi, thì triền phược của ý sanh đối với sắc cũng sẽ bị đoạn trừ. Khi triền phược của ý sanh đối với sắc bị đoạn trừ rồi, thì sự vin bám của thức cũng sẽ bị đọan trừ. Khi ấy, thức không có chỗ trú, cũng không tăng tiến, sanh trưởng rộng lớn trở lại. Khi triền phược của ý sanh đối với thọ, tưởng, hành giới, nếu đã lìa tham dục rồi, thì sự vin bám của thức cũng sẽ bị đọan trừ. Khi ấy, thức không có chỗ trú, cũng không tăng tiến, sanh trưởng rộng lớn trở lại. Vì thức không chỗ trụ, nên không tăng trưởng. Vì không tăng trưởng nên không có gì để tác hành Vì không có gì để tác hành cho nên được an trụ. Vì đã an trụ nên biết đủ. Vì đã biết đủ nên được giải thóat. Vì đã giải thóat nên đối với các thế gian đều không có gì để chấp thủ. Vì không có gì để chấp thủ nên không có gì để đắm trước. Vì không có gì để đắm trước nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Này Tỳ kheo, Ta nói thức không trụ Ðông, Tây, Nam, Bắc, bốn bên, trên, dưới, ngoại trừ ngay trong đời hiện tại sẽ nhập Niết-bàn, diệt tận, tịch tĩnh, thanh lương.”</p>
-<span class="kinh-cite">SA 64 - T99 0016c22–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 64 - T99 0016c22–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 64 - T99 0016c28–0017a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 64 - T99 0016c28–0017a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ tóm tắt - SA 64 ¶12</div><div class="kinh-body">
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sanh diệt dĩ bất lạc cập tam chủng phân biệt<br>Tham trước đẳng quán sát thị danh ưu đà na</p>
 <p class="viet">Bài kệ tóm tắt</p>
 <p class="viet">Sanh diệt và bất lạc,<br>Và ba Kinh phân biệt,<br>Quán sát về tham trước,<br>Ðó là Ưu-đà-na.</p>
-<span class="kinh-cite">SA 64 - T99 0017a20–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 64 - T99 0017a20–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa64/vi/tue_sy-thang" target="_blank" rel="noopener">sa64/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

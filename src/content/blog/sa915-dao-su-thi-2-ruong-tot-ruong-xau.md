@@ -46,7 +46,7 @@ Kinh mở đầu khi thôn trưởng Đao Sư Thị đến gặp thầy cũ củ
 <p class="viet">“Thưa thầy, thế nào là luận thuyết ‘Tật-lê luận’ có thể làm cho Sa-môn Cù-đàm muốn nói cũng không được, mà không muốn nói cũng không được?”</p>
 <p class="viet">Ni-kiền bảo thôn trưởng:</p>
 <p class="viet">“Ông hãy đến chỗ Sa-môn Cù-đàm nói như vầy: ‘Cù-đàm không thường muốn an ủi tất cả chúng sanh và khen ngợi an ủi tất cả chúng sanh phải không?’ Nếu nói là không, thì ông nên nói rằng: ‘Vậy, Cù-đàm có khác gì với kẻ phàm ngu si?’ Nếu trả lời là thường muốn an ủi tất cả chúng sanh và khen ngợi an ủi tất cả chúng sanh, thì ông nên hỏi lại rằng: ‘Nếu muốn an ủi tất cả chúng sanh, vậy thì vì sao chỉ vì một hạng người này nói pháp mà không vì một hạng người kia mà nói pháp?’ Hỏi như vậy thì đó gọi là ‘Tật-lê luận’ sẽ làm cho Sa-môn Cù-đàm muốn nói cũng không được, không muốn nói cũng không được.”</p>
-<span class="kinh-cite">SA 915 - T99 0230c17–0231a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 915 - T99 0230c17–0231a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Câu hỏi hai đầu
@@ -62,7 +62,7 @@ Thôn trưởng đến chỗ Phật và hỏi đúng như được dạy:
 <p class="viet">“Lúc nào Như Lai cũng thương xót, an ủi tất cả chúng sanh và lúc nào cũng khen ngợi nói lời an ủi tất cả chúng sanh.”</p>
 <p class="viet">Thôn trưởng bạch Phật rằng:</p>
 <p class="viet">“Nếu như vậy, thì tại sao Như Lai chỉ vì một hạng người này nói pháp, mà không vì một hạng người kia nói pháp?”</p>
-<span class="kinh-cite">SA 915 - T99 0231a01–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 915 - T99 0231a01–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Thí dụ ba loại ruộng
@@ -94,7 +94,7 @@ Phật không tránh câu hỏi mà dùng một thí dụ nhà nông mà thôn t
 <p class="viet">“Này thôn trưởng, như đám ruộng xấu nhất của nhà nông kia, cũng vậy, Ta vì các dị học ngoại đạo Ni-kiền Tử, cũng vì họ mà nói pháp, pháp ban đầu, khoảng giữa, sau cùng đều thiện, nghĩa thiện, vị thiện, thanh tịnh thuần nhất, phạm hạnh thanh bạch, khai thị rõ ràng. Song đối với những người ít nghe pháp, Ta cũng vì họ mà nói và những người nghe pháp nhiều Ta cũng vì họ mà nói. Nhưng trong số những người này, đối với việc khéo nói pháp của Ta, đạt được một câu pháp mà biết được ý nghĩa của nó, thì cũng lại nhờ nghĩa lợi này mà sống yên ổn an lạc mãi mãi.”</p>
 <p class="viet">Bấy giờ, thôn trưởng bạch Phật:</p>
 <p class="viet">“Thật là kỳ diệu, Thế Tôn! Ngài đã khéo nói thí dụ về ba loại ruộng như vậyï.”</p>
-<span class="kinh-cite">SA 915 - T99 0231a07–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 915 - T99 0231a07–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu "không muốn bỏ phế ruộng" là chìa khóa: thứ tự gieo hạt không phải là bỏ rơi, mà là không để thửa ruộng nào bị bỏ hoang.
@@ -125,7 +125,7 @@ Phật thêm một thí dụ thứ hai để làm rõ ý:
 <p class="viet">Lúc thôn trưởng Đao Sư Thị nghe những gì Phật nói, tâm sợ hãi vô cùng, lông toàn thân dựng đứng lên, liền đến trước Phật lễ dưới chân, sám hối những lỗi lầm:</p>
 <p class="viet">“Bạch Thế Tôn, con như ngu, như si, không tốt, không hiểu biết; đối với Thế Tôn con đã nói những lời lừa dối hư trá không chân thật.”</p>
 <p class="viet">Sau khi nghe những gì Phật dạy, hoan hỷ tùy hỷ làm lễ mà lui.</p>
-<span class="kinh-cite">SA 915 - T99 0231b07–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 915 - T99 0231b07–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

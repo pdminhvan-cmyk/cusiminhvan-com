@@ -42,7 +42,7 @@ Kinh mở đầu ở một nơi xa trung tâm:
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Tôn giả Ma-ha Ca-chiên-diên trú tại hang A-luyện-nhã, trong thôn Di hầu, bên cạnh sông Thấp-ma-đà, nước A-bàn-đề. Có Bà-la-môn Lỗ-hê-giá, cung kính phụng sự theo pháp của một La-hán.</p>
 <p class="viet">Bấy giờ là sáng sớm, Tôn giả Ma-ha Ca-chiên-diên đắp y mang bát vào thôn Di-hầu-thất, theo thứ tự khất thực, khất thực xong trở về, cất y bát, rửa chân rồi, vào thất ngồi thiền.</p>
-<span class="kinh-cite">SA 255 - T99 0063b20–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0063b20–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Các thiếu niên chế giễu
@@ -59,7 +59,7 @@ Các đệ tử trẻ của Lỗ-hê-già đi nhặt củi ngang qua:
 <p class="viet">“Này các cậu trẻ, các cậu đừng làm ồn nữa. Bây giờ, ta sẽ vì các cậu mà nói pháp, các cậu hãy lắng nghe.”</p>
 <p class="viet">Các thiếu niên nói:</p>
 <p class="viet">“Vâng ạ, xin ngài giảng pháp cho, chúng con sẽ lắng nghe và lãnh thọ.”</p>
-<span class="kinh-cite">SA 255 - T99 0063b24–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0063b24–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả không đáp lại lời chế giễu bằng lời chế giễu; Ngài đề nghị nói pháp.
@@ -76,7 +76,7 @@ Tôn giả nói kệ:
 <p class="viet">Bỏ gốc hành chân thật,<br>Mà giữ việc hư dối,<br>Giữ tộc tánh buông lung,<br>Theo căn duyên sáu cảnh,<br>Đói khát ở gò mả,<br>Tắm ba (lần), tụng ba kinh,<br>Không giữ gìn cửa căn,<br>Giống như mộng được báu.</p>
 <p class="viet">Bện tóc, khoác áo da,<br>Giới trộm, mình trét tro,<br>Áo thô dùng che hình,<br>Chống gậy mang bình nước,<br>Giả hình Bà-la-môn,<br>Vì tìm cầu lợi dưỡng.</p>
 <p class="viet">Khéo nhiếp hộ thân mình,<br>Lắng sạch lìa trần cấu,<br>Không não hại chúng sanh,<br>Là đạo Bà-la-môn.</p>
-<span class="kinh-cite">SA 255 - T99 0063c04–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0063c04–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Các thiếu niên mách thầy
@@ -92,7 +92,7 @@ Nghe kệ, các thiếu niên phật ý:
 <p class="viet">“Các con chớ nói những lời như vậy. Vì sao? Vì ngài Ma-ha Ca-chiên-diên giữ trọng giới đức, không lý lại đi hủy báng kinh điển ta, dùng lời lẽ chê bai, mạ nhục Bà-la-môn?”</p>
 <p class="viet">Các thiếu niên bạch:</p>
 <p class="viet">“Nếu Hòa thượng không tin những lời của chúng con, thì nên tự mình đến đó xem sao?”</p>
-<span class="kinh-cite">SA 255 - T99 0063c18–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0063c18–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Lỗ-hê-già đến hỏi
@@ -115,7 +115,7 @@ Người thầy tự đến tìm hiểu:
 <p class="viet">“Trước đây, tôi không tin những lời của bọn trẻ, nhưng bây giờ thì đích thật là ngài đã phỉ báng kinh điển tôi, nói những lời lẽ chê bai và mạ nhục Bà-la-môn.”</p>
 <p class="viet">Ngừng một lát, ông lại nói với Tôn giả Ma-ha Ca-chiên-diên:</p>
 <p class="viet">“Nhân giả đã nói về cửa. Vậy cái gì là cửa?”</p>
-<span class="kinh-cite">SA 255 - T99 0063c27–0064a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0063c27–0064a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lỗ-hê-già nổi giận, nhưng không bỏ đi; ông dừng lại một lát và đặt câu hỏi. Chính câu hỏi ấy mở ra bài pháp.
@@ -133,7 +133,7 @@ Tôn giả giảng từ chữ "cửa" trong bài kệ:
 <p class="viet">“Kỳ diệu thay, ngài Ma-ha Ca-chiên-diên! Tôi hỏi về cửa thì ngài liền nói về cửa. Như những gì ngài đã nói, không giữ gìn cửa. Vậy thế nào là không giữ gìn cửa?”</p>
 <p class="viet">Ngài Ma-ha Ca-chiên-diên nói:</p>
 <p class="viet">“Lành thay, lành thay, Bà-la-môn! Ông đã hỏi về việc không giữ gìn cửa, là câu hỏi đúng pháp. Bây giờ tôi sẽ ông nói về việc không giữ gìn cửa. Này Bà-la-môn, kẻ phàm phu ngu si không học, khi mắt thấy sắc rồi, nếu là sắc đáng nhớ thì khởi tâm duyên vào đắm nhiễm; nếu là sắc không đáng nhớ thì khởi tâm sân nhuế, không an trụ vào thân niệm xứ, nên đối với tâm giải thoát, tuệ giải thoát, không biết như thật, ở nơi đó khởi lên các thứ pháp ác bất thiện, không đạt được Vô dư Niết-bàn, đối với tâm giải thoát, tuệ giải thoát có phương hại, không được đầy đủ. Vì tâm giải thoát, tuệ giải thoát không đầy đủ, nên thân dẫy đầy những ác hạnh, không dừng nghỉ, tâm không được tịch tĩnh. Vì nó không tịch tĩnh nên đối với các căn nó không điều phục, không giữ gìn, không tu tập. Như mắt và sắc, tai và âm thanh, mũi và mùi hương, lưỡi và vị, thân và xúc, ý và pháp cũng lại như vậy.”</p>
-<span class="kinh-cite">SA 255 - T99 0064a08–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0064a08–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. Khéo giữ gìn cửa
@@ -146,7 +146,7 @@ Rồi đến cách giữ cửa:
 <p class="viet">“Kỳ diệu thay, kỳ diệu thay, ngài Ma-ha Ca-chiên-diên! Tôi hỏi về việc không giữ gìn cửa, thì ngài liền vì tôi nói về việc không giữ gìn cửa. Vậy, bạch ngài Ma-ha Ca-chiên-diên, thế nào gọi là việc khéo giữ gìn cửa?”</p>
 <p class="viet">Tôn giả Ma-ha Ca-chiên-diên nói với Bà-la-môn:</p>
 <p class="viet">“Lành thay! Lành thay! Ông đã hỏi tôi về việc khéo giữ gìn cửa. Hãy lắng nghe và suy nghĩ kỹ. Tôi sẽ vì ông mà nói về nghĩa khéo giữ gìn. Đa văn Thánh đệ tử biết như thật khi mắt thấy sắc rồi, đối với sắc đáng nhớ thì không khởi lên tâm duyên vào đắm nhiễm; đối với sắc không đáng nhớ, thì không khởi lên tâm sân nhuế, thường nhiếp tâm mình, an trụ vào thân niệm xứ, vô lượng tâm giải thoát, tuệ giải thoát. Những pháp ác bất thiện khởi lên ở nơi đó, thì hoàn toàn dứt bặt, đối với tâm giải thoát, tuệ giải thoát thì được đầy đủ. Do đã giải thoát đầy đủ rồi nên những ác hạnh của thân xúc tất cả đều được dừng nghỉ, tâm đạt được chánh niệm. Đó gọi là cửa đầu tiên của việc khéo điều phục giữ gìn trong lúc tu tập. Như mắt và sắc, đối với tai và âm thanh, mũi và mùi hương, lưỡi và vị, thân và xúc, ý và pháp lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 255 - T99 0064a24–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0064a24–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Thuốc độc thành cam lộ
@@ -158,7 +158,7 @@ Rồi đến cách giữ cửa:
 <p class="viet">Tôn giả Ma ha Ca-chiên-diên nói:</p>
 <p class="viet">“Bà-la-môn, nên biết đúng thời.”</p>
 <p class="viet">Sau khi nghe những gì Tôn giả Ma-ha Ca-chiên-diên nói xong, Bà-la-môn hoan hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 255 - T99 0064b07–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 255 - T99 0064b07–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa255/vi/tue_sy-thang" target="_blank" rel="noopener">sa255/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xướng lớn, càng ưa thí,<br>Như sấm mưa ruộng tốt;<br>Công đức chảy nhuần khắp,<br>Thấm ướt tâm thí chủ.</p>
 <p class="viet">Được nổi tiếng, giàu có,<br>Và quả lớn Niết-bàn.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1145 - T99 0304a01–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1145/vi/tue_sy-thang" target="_blank" rel="noopener">sa1145/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1145 - T99 0304a01–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1145/vi/tue_sy-thang" target="_blank" rel="noopener">sa1145/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1146 - Kinh Sáng Tối (<span class="han">明闇</span>)
@@ -110,7 +110,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khuyên người nên cúng dường,<br>Khen người cho và nhận.</p>
 <p class="viet">Những người như thế đó,<br>Đời này đến đời sau,<br>Sanh cõi Tam thập tam,<br>Là từ sáng vào sáng.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1146 - T99 0304b28–0305b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1146/vi/tue_sy-thang" target="_blank" rel="noopener">sa1146/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1146 - T99 0304b28–0305b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1146/vi/tue_sy-thang" target="_blank" rel="noopener">sa1146/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài học rất mạnh cho người trẻ: hoàn cảnh xuất phát không quyết định ta là ai. Người sanh trong khó khăn vẫn có thể đi "từ tối vào sáng".
@@ -144,7 +144,7 @@ Bài học rất mạnh cho người trẻ: hoàn cảnh xuất phát không quy
 <p class="viet">Kiến lập lòng tin sạch,<br>Tin Phật, Pháp, Tăng bảo;<br>Thân, khẩu, ý thanh tịnh,<br>Tùy thuận theo Chánh pháp.</p>
 <p class="viet">Đời này được tiếng khen,<br>Mạng chung sanh lên trời.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1147 - T99 0305b07–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1147/vi/tue_sy-thang" target="_blank" rel="noopener">sa1147/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1147 - T99 0305b07–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1147/vi/tue_sy-thang" target="_blank" rel="noopener">sa1147/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1148 - Biết người phải sống chung lâu ngày
@@ -176,7 +176,7 @@ Bài học rất mạnh cho người trẻ: hoàn cảnh xuất phát không quy
 <p class="viet">Đi khắp các quốc độ,</p>
 <p class="viet">Lừa dối khắp thế gian.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1148 - T99 0305c22–0306a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0305c22–0306a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Vua Ba-tư-nặc thấy các nhóm ngoại đạo thân thể thô lớn liền cung kính, cho họ là A-la-hán. Đức Phật dạy rằng giới hạnh của một người phải sống chung lâu ngày mới biết, sự thanh tịnh phải qua chuyện trò, sự kiên cố phải gặp hoạn nạn, trí tuệ phải qua bàn luận; bài kệ cuối so người đội lốt Thánh với đồ đồng bọc lớp vàng.
@@ -215,7 +215,7 @@ Vua Ba-tư-nặc thấy các nhóm ngoại đạo thân thể thô lớn liền 
 <p class="viet">Khi Ưu-bà-tắc Chiên-đàn biết các vị quốc vương đã đi rồi, từ chỗ ngồi đứng dậy, sửa lại y phục, bày vai phải, chắp tay bạch Phật:</p>
 <p class="viet">“Hôm nay bảy vị quốc vương để lại cho con bảy cái áo thượng hảo hạng này, xin Thế Tôn vì lòng thương xót mà nhận bảy cái áo này.”</p>
 <p class="viet">Bấy giờ, Thế Tôn vì lòng thương xót, nên nhận bảy cái áo đó, Ưu-bà-tắc Chiên-đàn hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1149 - T99 0306a22–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1149/vi/tue_sy-thang" target="_blank" rel="noopener">sa1149/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1149 - T99 0306a22–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1149/vi/tue_sy-thang" target="_blank" rel="noopener">sa1149/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1150 - Kinh Thở Suyển (<span class="han">喘息</span>)
@@ -239,7 +239,7 @@ Vua Ba-tư-nặc thấy các nhóm ngoại đạo thân thể thô lớn liền 
 <p class="viet">Người nên tự cột niệm,<br>Khi ăn biết tiết độ;<br>Thì các thọ sẽ giảm,<br>Yên ổn mà sống lâu.</p>
 <p class="viet">Như vậy, từ đó trở đi, vua Ba-tư-nặc thân thể gầy thon lại, tướng mạo đoan chánh. Ở trên lầu, hướng về chỗ Phật ở, vua cung kính chắp tay quỳ sát đất, nói ra ba lần như vầy:</p>
 <p class="viet">“Nam-mô kính lễ Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác. Nam-mô kính lễ Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác. Nam-mô kính lễ Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác, đã ban cho con những lợi ích trong hiện tại và đời sau. Đời này, đời sau được lợi ích do biết tiết độ ăn uống.”</p>
-<span class="kinh-cite">SA 1150 - T99 0306c03–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1150/vi/tue_sy-thang" target="_blank" rel="noopener">sa1150/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1150 - T99 0306c03–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1150/vi/tue_sy-thang" target="_blank" rel="noopener">sa1150/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

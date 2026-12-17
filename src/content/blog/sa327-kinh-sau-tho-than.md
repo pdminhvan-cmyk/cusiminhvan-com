@@ -26,7 +26,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 327 - T99 0092a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa327/vi/tue_sy-thang" target="_blank" rel="noopener">sa327/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 327 - T99 0092a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa327/vi/tue_sy-thang" target="_blank" rel="noopener">sa327/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Sáu thọ thân
@@ -35,7 +35,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">爾時，世尊告諸比丘：「有六受身。云何為六？眼觸生受，耳、鼻、舌、身、意觸生受，是名六受身。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu lục thọ thân. Vân hà vi lục? Nhãn xúc sanh thọ, nhĩ, tỵ, thiệt, thân, ý xúc sanh thọ, thị danh lục thọ thân.”</p>
 <p class="viet">“Có sáu thọ thân. Đó là mắt tiếp xúc sanh ra thọ và tai mũi, lưỡi, thân, ý tiếp xúc sanh ra thọ. Đó gọi là sáu thọ thân.”</p>
-<span class="kinh-cite">SA 327 - T99 0092a14–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa327/vi/tue_sy-thang" target="_blank" rel="noopener">sa327/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 327 - T99 0092a14–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa327/vi/tue_sy-thang" target="_blank" rel="noopener">sa327/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -44,7 +44,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 327 - T99 0092a16–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa327/vi/tue_sy-thang" target="_blank" rel="noopener">sa327/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 327 - T99 0092a16–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa327/vi/tue_sy-thang" target="_blank" rel="noopener">sa327/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

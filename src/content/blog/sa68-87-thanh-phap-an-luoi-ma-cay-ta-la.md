@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cũng như Kinh quán sát, cũng vậy, cho đến Kinh Tác chứng, gồm 12, cũng cần diễn rộng.</p>
 <p class="viet">Bài kệ tóm tắt</p>
 <p class="viet">Thọ và sanh và lạc,<br>Cũng nói lục nhập xứ,<br>Mỗi một mười hai thứ,<br>Kinh thiền định tam muội.</p>
-<span class="kinh-cite">SA 68 - T99 0018a07–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa68/vi/tue_sy-thang" target="_blank" rel="noopener">sa68/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 68 - T99 0018a07–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa68/vi/tue_sy-thang" target="_blank" rel="noopener">sa68/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA74 - Kinh Vãng Nghệ (<span class="han">往詣</span>)
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ða văn Thánh đệ tử biết như thật về sắc, về sự tập khởi của sắc, về sự diêt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Vì đã biết như thật, nên không tham vui sắc, không ngợi khen, không bị dính mắc mà trụ; không bị trói buộc bởi dây trói của sắc, không bị trói buộc bởi dây trói bên trong, biết nguồn gốc, biết biên tế, biết xuất ly.</p>
 <p class="viet">“Ðó gọi là Ða văn Thánh đệ tử, không bị lệ thuộc vào sự trói buộc mà sanh, không bị lệ thuộc vào sự trói buộc mà chết, từ đời này sang đời khác cũng không bị lệ thuộc vào sự trói buộc từ đời này sang đời khác; không Ma khống chế, không bị rơi vào tay ma, không Ma tạo tác , không bị ma trói buộc, giải thoát sự trói buộc của ma, lìa khỏi sự dẫn dắt của ma. Ðối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hhoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 74 - T99 0019b03–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa74/vi/tue_sy-thang" target="_blank" rel="noopener">sa74/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 74 - T99 0019b03–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa74/vi/tue_sy-thang" target="_blank" rel="noopener">sa74/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA76 - Kinh Dục (<span class="han">欲</span>)
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Ða văn Thánh đệ tử thì đối với năm thọ ấm này quán sát là chẳng phải ngã, chẳng phải ngã sở. Khi đã quán sát như vậy rồi, thì đối với thế gian không có gì để chấp thủ. Khi đã không có gì để chấp giữ thì sẽ không có gì để đắm trước. Khi đã không có gì để đắm trước thì sẽ tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 76 - T99 0019c13–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa76/vi/tue_sy-thang" target="_blank" rel="noopener">sa76/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 76 - T99 0019c13–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa76/vi/tue_sy-thang" target="_blank" rel="noopener">sa76/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA77 - Kinh Tham (<span class="han">貪</span>)
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Hãy đọan trừ dục tham đối với sắc. Dục tham đã đọan trừ rồi thì sắc đoạn. Khi sắc đoạn rồi, thì được biến tri về đoạn Khi được biến tri về đoạn, thì gốc rễ bị đoạn. Như chặt ngọn cây Ta-la, sau này không còn tái sanh được nữa. Cũng vậy, thọ, tưởng, hành, thức, dục tham đoạn …… cho đến, đời sau không tái sanh được nữa.”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 77 - T99 0019c26–0020a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa77/vi/tue_sy-thang" target="_blank" rel="noopener">sa77/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 77 - T99 0019c26–0020a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa77/vi/tue_sy-thang" target="_blank" rel="noopener">sa77/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA78 - Kinh Sanh (<span class="han">生</span>)
@@ -107,7 +107,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu sắc khởi, trụ, xuất thì khổ ở đây khởi, bệnh ở đây trụ, già, chết ở đây xuất. Ðối với thọ, tưởng, hành, thức cũng lại như vậy.</p>
 <p class="viet">“Tỳ kheo, nếu sắc diệt, ngừng nghỉ, biến mất thì khổ ở đây diệt, bệnh ở đây dừng, già chết ở đây biến mất. Ðối với thọ, tưởng, hành, thức cũng lại như vậy.”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 78 - T99 0020a04–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa78/vi/tue_sy-thang" target="_blank" rel="noopener">sa78/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 78 - T99 0020a04–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa78/vi/tue_sy-thang" target="_blank" rel="noopener">sa78/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA80 - Kinh Pháp Ấn (<span class="han">法印</span>)
@@ -132,7 +132,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại tư duy do nhân gì , duyên gì mà thức thức; nhân kia, duyên kia của thức đều là vô thường. Lại nữa, nhân kia, duyên kia tất cả đều là vô thường, thức được sanh bởi đó làm sao là thường được? Vô thường là hành của hữu vi, từ duyên khởi, là pháp tai hại, là pháp họai diệt, là pháp ly dục, là pháp đoạn tri Ðó gọi là Thánh pháp ấn, tri kiến thanh tịnh.</p>
 <p class="viet">“Ðó là nói rằng: ‘Tỳ kheo Ta sẽ nói về Thánh pháp ấn và kiến thanh tịnh.’ Ðược nói rộng như vậy.”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 80 - T99 0020a26–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa80/vi/tue_sy-thang" target="_blank" rel="noopener">sa80/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 80 - T99 0020a26–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa80/vi/tue_sy-thang" target="_blank" rel="noopener">sa80/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt Vô tướng, Vô sở hữu. Nói đúng mức chứng của mình là một phần của chánh kiến.
@@ -161,7 +161,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <p class="viet">“Thế tôn, không.”</p>
 <p class="viet">“Ðối với thọ, tưởng, hành, thức cũng lại như vậy. Cho nên, Tỳ kheo, những gì là sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế ; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng khác ngã, chẳng ở trong nhau. Thọ, tưởng, hành, thức lại cũng như vậy. Ða văn Thánh đệ tử quán sát như vậy mà nhàm chán sắc, nhàm chán thọ, tưởng, hành, thức. Vì nhàm chán nên không còn thích; vì không thích nên được giải thóat; vì đã được giải thoát cho nên biết rằng, ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 82 - T99 0021a26–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa82/vi/tue_sy-thang" target="_blank" rel="noopener">sa82/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 82 - T99 0021a26–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa82/vi/tue_sy-thang" target="_blank" rel="noopener">sa82/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA83 - Kinh Tỳ-xá-ly (<span class="han">毗舍利</span>)
@@ -189,7 +189,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <p class="viet">“Thế Tôn, không.”</p>
 <p class="viet">“Thọ, tưởng, hành, thức lại cũng như vậy. Cho nên, Tỳ kheo, những gì là các sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Ðó gọi là quán chánh xác như thật. Thọ, tưởng, hành, thức lại cũng như vậy. Ða văn Thánh đệ tử quán sát như vậy đối với sắc được giải thóat, đối với thọ, tưởng, hành, thức cũng được giải thoát. Ta nói người này giải thoát khỏi sanh, lão, bệnh, tử, ưu, bi, não, khổ, cùng tụ khổ thuần lớn.”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 83 - T99 0021b15–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa83/vi/tue_sy-thang" target="_blank" rel="noopener">sa83/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 83 - T99 0021b15–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa83/vi/tue_sy-thang" target="_blank" rel="noopener">sa83/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA86 - Kinh Vô Thường (<span class="han">無常</span>)
@@ -213,7 +213,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <p class="viet">“Thế tôn, không.”</p>
 <p class="viet">“Ðối với thọ, tưởng, hành, thức lại cũng như vậy. Cho nên, Tỳ kheo, những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong , hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng chẳng phải ngã, chẳng phải ngã sở, biết như thật. Thọ, tưởng, hành, thức lại cũng như vậy. Ða văn Thánh đệ tử quán chánh xác sắc; khi đã quán sát chánh xác sắc rồi thì sẽ sanh ra nhàm chán, ly dục, không ham thích, giải thoát. Ðối với thọ, tưởng, hành, thức cũng sanh ra nhàm chán, ly dục, không ham thích, giải thoát, biết rằng: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 86 - T99 0022a07–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa86/vi/tue_sy-thang" target="_blank" rel="noopener">sa86/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 86 - T99 0022a07–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa86/vi/tue_sy-thang" target="_blank" rel="noopener">sa86/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA87 - Kinh Khổ (<span class="han">苦</span>)
@@ -237,7 +237,7 @@ Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt V�
 <p class="viet">“Thế Tôn, không.”</p>
 <p class="viet">“Ðối với thọ, tưởng, hành, thức cũng lại như vậy. Cho nên, Tỳ kheo, những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau, quán sát như thật. Thọ, tưởng, hàng, thức lại cũng như vậy. Ða văn Thánh đệ tử đối với sắc sẽ được giải thóat, đối với thọ, tưởng, hành, thức sẽ được giải thóat. Ta nói người này sẽ giải thóat sanh, lão, bệnh, tử, ưu, bi, não, khổ, và tụ khổ thuần lớn.”</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 87 - T99 0022a26–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa87/vi/tue_sy-thang" target="_blank" rel="noopener">sa87/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 87 - T99 0022a26–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa87/vi/tue_sy-thang" target="_blank" rel="noopener">sa87/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

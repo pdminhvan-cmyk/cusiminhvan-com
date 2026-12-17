@@ -39,21 +39,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo tên là Tam-di-ly-đề đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, gọi là thế gian. Vậy, thế nào gọi là thế gian?”</p>
 <p class="viet">Phật bảo Tam-di-ly-đề:</p>
-<span class="kinh-cite">SA 230 - T99 0056a24–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 230 - T99 0056a24–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Có sáu xứ thì có thế gian - SA 230 ¶3</div><div class="kinh-body">
 <p class="han">佛告三彌離提：「謂眼、色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂。耳、鼻、舌、身、意、法、意識、意觸、意觸因緣生受，內覺若苦、若樂、不苦不樂，是名世間。所以者何？六入處集則觸集，如是乃至純大苦聚集。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo tam di ly đề: “Vị nhãn, sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, bất khổ bất lạc. Nhĩ, tỵ, thiệt, thân, ý, pháp, ý thức, ý xúc, ý xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, bất khổ bất lạc, thị danh thế gian. Sở dĩ giả hà? Lục nhập xử tập tắc xúc tập, như thị nãi chí thuần đại khổ tụ tập.</p>
 <p class="viet">“Con mắt, sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc. Tai, mũi, lưỡi, thân, ý, pháp, ý thức, ý xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên ý xúc. Đó gọi là thế gian. Vì sao? Vì sáu nhập xứ tập khởi nên xúc tập khởi, như vậy cho đến thuần một tụ khổ lớn cũng tập khởi.</p>
-<span class="kinh-cite">SA 230 - T99 0056a27–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 230 - T99 0056a27–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không có thì không thi thiết thế gian - SA 230 ¶4</div><div class="kinh-body">
 <p class="han">「三彌離提！若無彼眼、無色、無眼識、無眼觸、無眼觸因緣生受，內覺若苦、若樂、不苦不樂；無耳、鼻、舌、身、意、法、意識、意觸、意觸因緣生受，內覺若苦、若樂、若不苦不樂者，則無世間，亦不施設世間。所以者何？六入處滅則觸滅，如是乃至純大苦聚滅故。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tam di ly đề! Nhược vô bỉ nhãn, vô sắc, vô nhãn thức, vô nhãn xúc, vô nhãn xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, bất khổ bất lạc; vô nhĩ, tỵ, thiệt, thân, ý, pháp, ý thức, ý xúc, ý xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, nhược bất khổ bất lạc giả, tắc vô thế gian, diệc bất thí thiết thế gian. Sở dĩ giả hà? Lục nhập xử diệt tắc xúc diệt, như thị nãi chí thuần đại khổ tụ diệt cố.”</p>
 <p class="viet">“Này Tam-di-ly-đề, nếu không có con mắt kia, không có sắc, không có nhãn thức, không có nhãn xúc và không có cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc; không có tai, mũi, lưỡi, thân, ý, pháp, ý thức, ý xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên ý xúc, thì không có thế gian, cũng không thi thiết thế gian. Vì sao? Vì sáu nhập xứ diệt nên xúc diệt, cho đến thuần một tụ khổ lớn cũng diệt.”</p>
-<span class="kinh-cite">SA 230 - T99 0056b03–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 230 - T99 0056b03–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như thế gian. Như thị chúng sanh, như thị ma, diệc như thị thuyết.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Tam-di-ly-đề nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như thế gian, chúng sanh, cũng được thuyết như vậy.</p>
-<span class="kinh-cite">SA 230 - T99 0056b08–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 230 - T99 0056b08–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa230/vi/tue_sy-thang" target="_blank" rel="noopener">sa230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

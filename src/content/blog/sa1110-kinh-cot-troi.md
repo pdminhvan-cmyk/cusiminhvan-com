@@ -42,14 +42,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hôm nay chư Thiên cùng A-tu-la đánh nhau, nếu chư Thiên thắng, A-tu-la bại, thì sẽ bắt sống vua A-tu-la Tỳ-ma-chất-đa-la, trói chặt năm chỗ, đem về Thiên cung.”</p>
 <p class="viet">A-tu-la Tỳ-ma-chất-đa-la bảo các A-tu-la:</p>
 <p class="viet">“Hôm nay chư Thiên cùng A-tu-la đánh nhau, nếu A-tu-la thắng, chư Thiên bại, thì sẽ bắt sống Thích Đề-hoàn Nhân, trói chặt năm chỗ, đem về cung A-tu-la.”</p>
-<span class="kinh-cite">SA 1110 - T99 0292b15–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1110 - T99 0292b15–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vua A-tu-la bị trói, mắng Đế Thích - SA 1110 ¶6</div><div class="kinh-body">
 <p class="han">「時，彼諸天捉得毘摩質多羅阿修羅王，以五繫縛，將還天宮，縛在帝釋斷法殿前門下。帝釋從此門入出之時，毘摩質多羅阿修羅縛在門側瞋恚罵詈。「時，帝釋御者見阿修羅王，身被五縛，在於門側，帝釋出入之時輒瞋恚罵詈。見已即便說偈，白帝釋言：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thời, bỉ chư thiên tróc đắc tỳ ma Chất-đa-la A-tu-la vương, dĩ ngũ hệ buộc, tương hoàn thiên cung, buộc tại Đế Thích đoạn pháp điện tiền môn hạ. Đế Thích tòng thử môn nhập xuất chi thời, tỳ ma Chất-đa-la A-tu-la buộc tại môn trắc sân huệ mạ lị. “Thời, Đế Thích ngự giả kiến A-tu-la vương, thân bị ngũ buộc, tại ư môn trắc, Đế Thích xuất nhập chi thời triếp sân huệ mạ lị. Kiến dĩ tức tiện thuyết kệ, bạch Đế Thích ngôn:</p>
 <p class="viet">Đang lúc họ đánh nhau, chư Thiên đắc thắng, A-tu-la bị bại. Khi ấy, chư Thiên bắt được vua A-tu-la Tỳ-ma-chất-đa-la, lấy dây trói lại năm chỗ đem về Thiên cung, cột dưới cửa, trước điện Đoán pháp của Đế Thích. Khi Đế Thích ra vào cửa này, A-tu-la Tỳ-ma-chất-đa-la bị cột ở bên cửa tức giận, mạ lỵ. Lúc đó người hầu cận của Đế Thích thấy vua A-tu-la thân bị trói năm vòng, cột bên cửa, thấy Đế Thích ra vào thì nổi giận mạ lỵ, liền làm bài kệ:</p>
-<span class="kinh-cite">SA 1110 - T99 0292b23–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1110 - T99 0292b23–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người hầu hỏi: nhẫn vì sợ chăng - SA 1110 ¶7-10</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Có người trí tuệ nào,<br>Tranh cãi với kẻ ngu.</p>
 <p class="viet">Người hầu cận lại tâu:<br>Nếu chỉ hành nhẫn nhục,<br>Sự việc tất thiếu sót.</p>
 <p class="viet">Kẻ ngu si sẽ bảo,<br>Vì sợ nên nhẫn nhục.<br>Cho nên phải khổ trị,<br>Dùng trí chế ngu si.</p>
-<span class="kinh-cite">SA 1110 - T99 0292b29–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1110 - T99 0292b29–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nhẫn với kẻ yếu là nhẫn tối thượng - SA 1110 ¶11-19</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ngu bảo mình thắng nhẫn,<br>Càng tăng thêm lời ác.<br>Chưa biết nhẫn mạ lỵ,<br>Đối kia thường đắc thắng.</p>
 <p class="viet">Nhẫn đối người hơn mình,<br>Đó là nhẫn do sợ.</p>
 <p class="viet">Hành nhẫn, đối người bằng,<br>Đó là nhẫn tránh nhẫn,<br>Hành nhẫn, đối người thua,<br>Đó là nhẫn tối thượng.</p>
-<span class="kinh-cite">SA 1110 - T99 0292c09–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1110 - T99 0292c09–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân là vua Tự tại của trời Tam thập tam, thường hành nhẫn nhục, khen ngợi nhẫn nhục. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà, cũng nên nhẫn nhục như vậy và khen ngợi nhẫn nhục, nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1110 - T99 0292c27–0293a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1110 - T99 0292c27–0293a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1110/vi/tue_sy-thang" target="_blank" rel="noopener">sa1110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cũng vậy, Thánh đệ tử an trụ chánh niệm quán pháp trên pháp, biết khéo tư duy bên trong.</p>
 <p class="viet">“Này A-nan, đó gọi là Tỳ-kheo phương tiện tinh tấn tu bốn Niệm xứ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 813 - T99 0208c13–0209a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa813/vi/tue_sy-thang" target="_blank" rel="noopener">sa813/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 813 - T99 0208c13–0209a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa813/vi/tue_sy-thang" target="_blank" rel="noopener">sa813/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả Kim-tỳ-la im lặng khi được hỏi, phải nhờ A-nan nhắc mới đáp. Kinh ghi lại cả chi tiết rất đời thường ấy. Còn ví dụ ụ đất ngã tư cho thấy một pháp đơn giản như hơi thở đủ để đi qua cả bốn niệm xứ.
@@ -98,7 +98,7 @@ Tôn giả Kim-tỳ-la im lặng khi được hỏi, phải nhờ A-nan nhắc m
 <p class="viet">“Tỳ-kheo muốn cầu ly dục pháp ác bất thiện, có giác, có quán, có hỷ lạc do viễn ly sanh, chứng và an trú Sơ thiền; Tỳ-kheo ấy nên tu An-na-ban-na niệm. Như vậy, tu An-na-ban-na niệm được quả lớn, phước lợi lớn.</p>
 <p class="viet">“Tỳ-kheo muốn cầu đệ Nhị, đệ Tam, đệ Tứ thiền, Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng nhập xứ; ba kết hoàn toàn hết, đắc quả Tu-đà-hoàn; ba kết đã hết, tham, nhuế, si đã mỏng, đắc quả Tư-đà-hàm; năm hạ phần kết sử đã hết, đắc quả A-na-hàm; đạt được vô lượng sức thần thông, Thiên nhĩ, Tha tâm trí, Túc mạng trí, Sanh tử trí và Lậu tận trí; Tỳ-kheo ấy nên tu An-na-ban-na niệm. Như vậy, tu An-na-ban-na niệm, được quả lớn, phước lợi lớn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 814 - T99 0209a24–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa814/vi/tue_sy-thang" target="_blank" rel="noopener">sa814/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 814 - T99 0209a24–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa814/vi/tue_sy-thang" target="_blank" rel="noopener">sa814/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA815 - Các Tỳ-kheo trẻ tu niệm hơi thở
@@ -118,7 +118,7 @@ Tôn giả Kim-tỳ-la im lặng khi được hỏi, phải nhờ A-nan nhắc m
 <p class="viet">“Lành thay! Lành thay! Các Tỳ-kheo, Ta rất hoan hỷ vì các ông đã làm những việc chính đáng. Các Tỳ-kheo, chư Phật quá khứ, cũng có chúng Tỳ-kheo mà sở hành chính đáng, như chúng hiện tại này vậy. Chư Phật vị lai cũng sẽ có chúng và cũng sẽ có những sở hành chính đáng như vậy, như chúng hiện tại này vậy. Vì sao? Vì các Tỳ-kheo Trưởng lão trong chúng hiện tại này, có vị đã đắc và an trụ đầy đủ Sơ thiền, đệ Nhị thiền, đệ Tam thiền, đệ Tứ thiền, Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng xứ. Có Tỳ-kheo ba kết đã hết, đắc Tu-đà-hoàn, không đọa vào pháp đường ác, nhất định hướng đến Vô thượng Chánh giác, chỉ còn bảy lần qua lại Trời, Người, cứu cánh hết khổ. Có Tỳ-kheo ba kết đã hết, tham, thuế, si mỏng, đắc Tư-đà-hàm. Có Tỳ-kheo năm hạ phần kết đã hết, đắc A-na-hàm, Sanh Bát-niết-bàn, không tái sanh vào cõi đời này nữa. Có Tỳ-kheo đắc cảnh giới Vô lượng thần thông Thiên nhĩ, Tha tâm trí, Túc mạng trí, Sanh tử trí, Lậu tận trí. Có Tỳ-kheo tu quán bất tịnh để đoạn tham dục, tu tâm từ để đoạn sân nhuế, tu vô thường để đoạn ngã mạn, tu An-na-ban-na niệm để đoạn giác tưởng.</p>
 <p class="viet">“Thế nào là tu An-na-ban-na niệm để đoạn giác tưởng? Tỳ-kheo nương vào làng xóm mà ở… cho đến quán diệt khi hơi thở ra, học như quán diệt hơi thở ra. Đó gọi là tu An-na-ban-na niệm để đoạn trừ giác tưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 815 - T99 0209b16–0210a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0209b16–0210a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Trong mùa an cư, các Thượng tọa ở quanh Thế Tôn, còn các Tỳ-kheo trẻ đến nghe pháp. Đức Phật dạy tu An-na-ban-na niệm để đoạn trừ giác tưởng, kể đủ các bước quán hơi thở vào ra cho đến quán diệt.
@@ -138,7 +138,7 @@ Trong mùa an cư, các Thượng tọa ở quanh Thế Tôn, còn các Tỳ-khe
 <p class="viet">Lìa bỏ vô minh tránh,<br>Tâm ấy khéo giải thoát.<br>Ta Đấng Thế Gian Giác,<br>Minh hạnh đều đầy đủ.</p>
 <p class="viet">Trụ chánh niệm không quên,<br>Tâm này được giải thoát.<br>Khi thân hoại mạng chung,<br>Như đèn hết dầu tắt.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 816 - T99 0210a07–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa816/vi/tue_sy-thang" target="_blank" rel="noopener">sa816/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 816 - T99 0210a07–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa816/vi/tue_sy-thang" target="_blank" rel="noopener">sa816/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng như ngày", nghĩa là sự giữ gìn các căn liên tục, không lúc chăm lúc lơ. Câu cuối ví sự chấm dứt của bậc giải thoát như ngọn đèn hết dầu, tắt một cách bình lặng.
@@ -156,7 +156,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <p class="viet">“Thế nào là tăng thượng Tuệ học? Tỳ-kheo biết như thật về Khổ Thánh đế này, biết như thật về Tập, Diệt, Đạo Thánh đế, đó gọi là tăng thượng Tuệ học.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn liền nói kệ như đã nói ở trên.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 817 - T99 0210a24–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa817/vi/tue_sy-thang" target="_blank" rel="noopener">sa817/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 817 - T99 0210a24–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa817/vi/tue_sy-thang" target="_blank" rel="noopener">sa817/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA818 - Kinh Ba Học (3) (<span class="han">學</span>)
@@ -169,7 +169,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <p class="viet">“Có Tỳ-kheo học tăng thượng Giới, không phải học tăng thượng Ý, tăng thượng Tuệ. Có vị học tăng thượng Giới, tăng thượng Ý, không phải học tăng thượng Tuệ.</p>
 <p class="viet">“Thánh đệ tử an trụ tăng thượng Tuệ, phương tiện tùy thuận mà thành tựu và an trụ, thì sự tu tập tăng thượng Giới, tăng thượng Ý cũng sẽ đầy đủ. Cũng vậy, Thánh đệ tử an trụ tăng thượng Tuệ, phương tiện tùy thuận mà thành tựu và an trú, thì sẽ sống theo tuổi thọ của trí tuệ vô thượng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 818 - T99 0210b06–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa818/vi/tue_sy-thang" target="_blank" rel="noopener">sa818/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 818 - T99 0210b06–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa818/vi/tue_sy-thang" target="_blank" rel="noopener">sa818/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA819 - Kinh Ba Học Nhiếp Các Giới (<span class="han">學</span>)
@@ -181,7 +181,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Hơn hai trăm năm mươi giới, cứ mỗi nửa tháng, lại thuyết Ba-la-đề-mộc-xoa. Để cho kia tự minh cầu học mà học, nói ba học có thể tổng nhiếp các giới. Những gì là ba? Đó là tăng thượng Giới học, tăng thượng Ý học và tăng thượng Tuệ học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 819 - T99 0210b14–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa819/vi/tue_sy-thang" target="_blank" rel="noopener">sa819/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 819 - T99 0210b14–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa819/vi/tue_sy-thang" target="_blank" rel="noopener">sa819/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA820 - Kinh Ba Học Và Các Quả (<span class="han">學</span>)
@@ -196,7 +196,7 @@ Bài kệ có những câu đẹp: "Ngày cũng như ban đêm, ban đêm cũng 
 <p class="viet">“Thế nào là tăng thượng Ý học? Tỳ-kheo thiên trọng giới, giới tăng thượng; thiên trọng định, định tăng thượng; không thiên trọng tuệ, tuệ không tăng thượng. Đối với từng phần từng phần giới vi tế… cho đến thọ trì học giới. Biết như vậy, thấy như vậy, đoạn trừ năm hạ phần kết, là thân kiến, giới thủ, nghi, tham dục, sân nhuế. Năm hạ phần kết này đã đoạn trừ, đắc Sanh Bát-niết-bàn A-na-hàm, không còn trở lại đời này. Đó gọi là tăng thượng Ý học.</p>
 <p class="viet">“Thế nào là tăng thượng Tuệ học? Tỳ-kheo thiên trọng giới, giới tăng thượng; thiên trọng định, định tăng thượng; thiên trọng tuệ, tuệ tăng thượng. Tỳ-kheo biết như vậy, thấy như vậy, tâm giải thoát dục hữu lậu, tâm giải thoát hữu hữu lậu, tâm giải thoát vô minh hữu lậu; giải thoát tri kiến,‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đó gọi là tăng thượng Tuệ học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 820 - T99 0210b20–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa820/vi/tue_sy-thang" target="_blank" rel="noopener">sa820/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 820 - T99 0210b20–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa820/vi/tue_sy-thang" target="_blank" rel="noopener">sa820/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh không chê người còn nặng về giới mà nhẹ về định, tuệ: "Ta không nói là kia không có khả năng". Mỗi người ở một mức, và mỗi mức đều đưa đến một quả tương ứng.

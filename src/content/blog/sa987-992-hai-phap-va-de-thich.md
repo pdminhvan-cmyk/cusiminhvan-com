@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta y chỉ, an trụ nhiều nơi hai pháp. Những gì là hai? Đó là, đối với các pháp thiện Ta chưa từng biết đủ; đối với việc đoạn pháp ác Ta chưa từng lìa bỏ. Vì đối với pháp thiện không biết đủ và đối với việc đoạn trừ pháp ác chưa từng lìa bỏ, nên dù đến da khô thịt tiêu, gân liền với xương, trọn không lìa bỏ cố gắng siêng năng, không bỏ thiện pháp, không được những điều chưa được thì quyết không dừng nghỉ; đối với tâm yếu kém chưa từng sanh vui mừng, lúc nào cũng ưa thích tiến lên, vượt lên đạo cả. Vì sống tinh tấn như vậy nên mau đạt Vô thượng Chánh đẳng Chánh giác. Đối với hai pháp này Tỳ-kheo nên y chỉ, an trụ nhiều. Đối với các pháp thiện thì không sanh ý tưởng thỏa mãn. Y chỉ trên những đoạn trừ chưa từng lìa bỏ,… cho đến da khô, thịt tiêu, gân liền với xương, siêng năng nỗ lực không ngừng mới có thể tu tập pháp thiện. Cho nên Tỳ-kheo đối với các điều hạ liệt chớ nên sanh ý tưởng hoan hỷ, hãy nên lúc nào cũng sống, tu tập thăng tiến hơn nữa. Tu tập như vậy, không bao lâu sẽ nhanh chóng diệt tận các lậu, tâm vô lậu giải thoát, tuệ giải thoát, hiện tại tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 987 - T99 0257a12–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa987/vi/tue_sy-thang" target="_blank" rel="noopener">sa987/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 987 - T99 0257a12–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa987/vi/tue_sy-thang" target="_blank" rel="noopener">sa987/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA988 - Kinh Đế Thích (1) (<span class="han">帝釋</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Đế Thích:</p>
 <p class="viet">“Tỳ-kheo nào biết như thật khi tiếp nhận những cảm giác có được hoặc khổ hoặc lạc, hoặc không khổ không lạc; biết như thật về các thọ tập, thọ diệt, thọ vị, thọ hoạn, thọ xuất. Sau khi đã biết như thật rồi, quán sát thọ kia vô thường, quán sanh diệt, quán lìa dục, quán diệt tận, quán xả bỏ. Sau khi đã quán sát như vậy, chắc chắn đi đến tận cùng, tột cùng mục đích, tận cùng ly nhiễm, tận cùng phạm hạnh.</p>
 <p class="viet">“Này Câu-thi-ca, đó gọi là Tỳ-kheo đi đến tận cùng trong Chánh pháp luật, tột cùng mục đích, tận cùng ly nhiễm, tận cùng phạm hạnh… cho đến Thiên đế Thích nghe Phật dạy xong, hoan hỷ, tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 988 - T99 0257a29–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa988/vi/tue_sy-thang" target="_blank" rel="noopener">sa988/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 988 - T99 0257a29–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa988/vi/tue_sy-thang" target="_blank" rel="noopener">sa988/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA989 - Kinh Đế Thích (2) (<span class="han">帝釋</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, cuối đêm qua con ra khỏi phòng kinh hành, trông thấy ánh sáng chói lọi chiếu khắp vườn Trúc, khu Ca-lan-đà. Thấy rồi nghĩ thầm: ‘Chắc có vị Đại lực quỷ thần nào đến chỗ Thế Tôn nên có ánh sáng này.’”</p>
 <p class="viet">Phật bảo Đại Mục-kiền-liên:</p>
 <p class="viet">‘Cuối đêm qua Thích Đề-hoàn Nhân đến chỗ Ta cúi đầu đảnh lễ, rồi ngồi lui qua một bên…” Nói rộng như kinh trên… hoan hỷ, tùy hỷ làm lễ mà lui.</p>
-<span class="kinh-cite">SA 989 - T99 0257b16–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa989/vi/tue_sy-thang" target="_blank" rel="noopener">sa989/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 989 - T99 0257b16–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa989/vi/tue_sy-thang" target="_blank" rel="noopener">sa989/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA990 - Ưu-bà-di Lộc Trụ hỏi về người chết
@@ -103,7 +103,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Như Lai nói pháp nếu là hai thì điều này không thể có. Này A-nan, nếu Phú-lan-na trì giới, Lê-sư-đạt-đa cũng là người trì giới, mà chỗ thọ sanh, là điều Phú-lan-na không thể biết được, rằng Lê-sư-đạt-đa sanh nơi nào, thọ sanh thế nào, đời sau thế nào? Nếu Lê-sư-đạt-đa thành tựu trí tuệ và Phú-lan-na cũng thành tựu trí tuệ này, thì Lê-sư-đạt-đa cũng không thể biết Phú-lan-na sẽ sanh nơi nào, thọ sanh thế nào, đời sau thế nào? A-nan, Phú-lan-na trì giới hơn, còn Lê-sư-đạt-đa trí tuệ hơn, nếu cả hai mạng chung, thì Ta nói hai người cùng sanh một nơi, cùng thọ sanh như nhau, đời sau cùng đắc Tư-đà-hàm, sanh lên cõi trời Đâu-suất, chỉ một lần sanh trở lại nơi này cứu cánh biên tế của khổ.</p>
 <p class="viet">“Giữa hai người này nếu chẳng phải Như Lai, thì ai có thể biết được? Cho nên A-nan, chớ nên so sánh người này với người kia. Nếu so sánh người này với người kia thì tự sanh tổn giảm. Chỉ có Như Lai mới có thể biết rõ người.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 990 - T99 0257b27–0258a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 990 - T99 0257b27–0258a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ưu-bà-di Lộc Trụ thắc mắc vì sao người sống phạm hạnh và người không phạm hạnh lại được nói là cùng sanh một chỗ. Đức Phật dạy chớ đem người này so sánh với người kia, vì so sánh thì tự sanh tổn giảm; chỉ có Như Lai mới biết rõ người.
@@ -130,7 +130,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Giữa hai người này, nếu chẳng phải tự Như Lai, thì ai có thể phân biệt, biết rõ? Cho nên, Tỳ-kheo, chớ nên so sánh người này với người kia. Nếu so sánh người này với người kia thì sẽ chuốc lấy tai hại, chỉ có Như Lai mới có thể biết rõ người mà thôi.</p>
 <p class="viet">“Này Tỳ-kheo, Ưu-bà-di Lộc Trụ vì ngu si, trí kém…”Nói như kinh trên.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 991 - T99 0258a28–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa991/vi/tue_sy-thang" target="_blank" rel="noopener">sa991/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 991 - T99 0258a28–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa991/vi/tue_sy-thang" target="_blank" rel="noopener">sa991/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này chỉ ghi lược "nói giống như kinh A-nan ở trước" (SA990, không thuộc nhóm này). Điểm chính: Phật không trả lời bằng phán xét, mà nhắc rằng con người có nhiều mặt mình không thấy hết. Chỉ nhìn một phần mà kết luận cả một người là dễ sai.
@@ -149,7 +149,7 @@ Kinh này chỉ ghi lược "nói giống như kinh A-nan ở trước" (SA990, 
 <p class="viet">Đời có Học, Vô học,<br>Đại hội thường kính thỉnh;<br>Tâm ngay thẳng chân thật,<br>Thân, miệng cũng như vậy.</p>
 <p class="viet">Đó là ruộng phước tốt,<br>Người thí được quả lớn.</p>
 <p class="viet">Phật nói kinh này xong, gia chủ Cấp Cô Độc nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 992 - T99 0258c12–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa992/vi/tue_sy-thang" target="_blank" rel="noopener">sa992/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 992 - T99 0258c12–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa992/vi/tue_sy-thang" target="_blank" rel="noopener">sa992/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

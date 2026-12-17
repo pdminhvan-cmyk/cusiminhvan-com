@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm pháp, có thể làm cho đen tối, có thể làm cho không mắt, có thể làm cho không trí, có thể làm cho sút giảm trí tuệ, chẳng phải minh, chẳng phải đẳng giác, chẳng chuyển hướng Niết-bàn. Những gì là năm? Đó là tham dục, sân nhuế, thùy miên, trạo hối và nghi. Như vậy, năm pháp này có thể làm cho đen tối, có thể làm cho không mắt, có thể làm cho không trí, chẳng phải minh, chẳng phải chánh giác, chẳng chuyển hướng Niết-bàn.</p>
-<span class="kinh-cite">SA 706 - T99 0189c03–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa706/vi/tue_sy-thang" target="_blank" rel="noopener">sa706/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 706 - T99 0189c03–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa706/vi/tue_sy-thang" target="_blank" rel="noopener">sa706/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy giác chi làm ánh sáng - SA 706 ¶3</div><div class="kinh-body">
 <p class="han">「若有七覺支，能作大明，能為目，增長智慧，為明、為正覺，轉趣涅槃。何等為七？謂念覺支、擇法覺支、精進覺支、猗覺支、喜覺支、定覺支、捨覺支。為明、為目，增長智慧，為明、為正覺，轉趣涅槃。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược hữu thất giác chi, năng tác đại minh, năng vi mục, tăng trưởng trí tuệ, vi minh, vi chánh giác, chuyển thú Niết-bàn. Hà đẳng vi thất? Vị niệm giác chi, trạch pháp giác chi, tinh tiến giác chi, y giác chi, hỷ giác chi, định giác chi, xả giác chi. Vi minh, vi mục, tăng trưởng trí tuệ, vi minh, vi chánh giác, chuyển thú Niết-bàn.”</p>
 <p class="viet">“Nếu có bảy Giác chi, thì có thể làm ánh sáng lớn, có thể làm con mắt, tăng trưởng trí tuệ, là minh, là chánh giác, chuyển hướng Niết-bàn. Những gì là bảy? Đó là Niệm giác chi, Trạch pháp giác chi, Tinh tấn giác chi, Khinh an giác chi, Hỷ giác chi, Định giác chi, Xả giác chi, làm ánh sáng lớn, có thể làm con mắt, tăng trưởng trí tuệ, là minh, là chánh giác, chuyển hướng Niết-bàn.”</p>
-<span class="kinh-cite">SA 706 - T99 0189c08–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa706/vi/tue_sy-thang" target="_blank" rel="noopener">sa706/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 706 - T99 0189c08–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa706/vi/tue_sy-thang" target="_blank" rel="noopener">sa706/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 706 - T99 0189c12–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa706/vi/tue_sy-thang" target="_blank" rel="noopener">sa706/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 706 - T99 0189c12–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa706/vi/tue_sy-thang" target="_blank" rel="noopener">sa706/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

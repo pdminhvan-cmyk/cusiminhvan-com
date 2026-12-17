@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu có thiện gia nam tử, xả bỏ công việc đời, xuất gia học đạo; cạo bỏ râu tóc, mặc ca-sa, chánh tín sống không nhà, xuất gia học đạo. Trong số xuất gia như vậy, có người ngu si, nương vào nơi xóm làng, thành ấp; sáng đắp y mang bát vào thôn khất thực, nhưng vì không khéo giữ thân, không giữ gìn cửa các căn, không nhiếp thu các niệm mình, nên khi nhìn thấy những thiếu nữ trang điểm xinh đẹp, sanh tâm đắm nhiễm, không chánh tư duy, tâm chạy theo nắm bắt sắc tướng, tưởng đến sắc dục, làm cho tâm dục hừng hẫy, thiêu đốt tâm, thiêu đốt thân, trả lại giới, trở về thế gian, tự thụt lùi chìm đắm. Trong khi đã yểm ly việc đời, xuất gia học đạo rồi mà còn nhiễm đắm trở lại, làm tăng thêm các tội nghiệp để tự phá hoại, che lấp, chìm đắm.</p>
-<span class="kinh-cite">SA 708 - T99 0190a09–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa708/vi/tue_sy-thang" target="_blank" rel="noopener">sa708/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 708 - T99 0190a09–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa708/vi/tue_sy-thang" target="_blank" rel="noopener">sa708/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm cây lớn che khuất cây nhỏ - SA 708 ¶3</div><div class="kinh-body">
 <p class="han">「有五種大樹，其種至微，而樹生長巨大，而能映障眾雜小樹，蔭翳萎悴，不得生長。何等五？謂揵遮耶樹、迦捭多羅樹、阿濕波他樹、優曇鉢羅樹、尼拘留他樹。如是五種心樹，種子至微，而漸漸長大，蔭覆諸節，能令諸節蔭覆墮臥。何等為五？謂貪欲蓋漸漸增長，睡眠、掉悔、疑蓋漸漸增長，以增長故，令善心蔭覆墮臥。「若修習七覺支，多修習已，轉成不退。何等為七？謂念覺支、擇法、精進、猗、喜、定、捨覺支。如是七覺支，修習多修習已，轉成不退轉。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hữu ngũ chủng đại thụ, kỳ chủng chí vi, nhi thụ sanh trưởng cự đại, nhi năng ánh chướng chúng tạp tiểu thụ, ấm ế ủy tuỵ, bất đắc sanh trưởng. Hà đẳng ngũ? Vị kiền già da thụ, ca bãi đa-la thụ, a thấp ba tha thụ, ưu đàm bát la thụ, ni câu lưu tha thụ. Như thị ngũ chủng tâm thụ, chủng tử chí vi, nhi tiêm tiêm trưởng đại, ấm phúc chư tiết, năng lệnh chư tiết ấm phúc đoạ ngoạ. Hà đẳng vi ngũ? Vị tham dục cái tiêm tiêm tăng trưởng, thuỵ miên, điệu hối, nghi cái tiêm tiêm tăng trưởng, dĩ tăng trưởng cố, lệnh thiện tâm ấm phúc đoạ ngoạ. “Nhược tu tập thất giác chi, đa tu tập dĩ, chuyển thành bất thoái. Hà đẳng vi thất? Vị niệm giác chi, trạch pháp, tinh tiến, y, hỷ, định, xả giác chi. Như thị thất giác chi, tu tập đa tu tập dĩ, chuyển thành bất thoái chuyển.”</p>
 <p class="viet">“Có năm loại cây lớn, hạt mầm của nó rất nhỏ, nhưng cây lớn lên thì to lớn, bóng cây có thể che tối các loại cây tạp nhỏ, khiến âm u héo úa, không sanh trưởng được. Những gì là năm? Đó là cây kiền-giá-da, cây Ca-tỳ-đa-la, cây A-thấp-ba-tha, cây Ưu-đàm-bát-la, cây Ni-câu-lưu-tha. Như vậy, năm loại cây đại thọ này, tuy mầm của nó rất nhỏ, nhưng từ từ phát triển lớn lên, bóng của nó che khuất các cây nhỏ, có thể khiến cho tất cả bị che khuất rũ xuống. Những gì là năm? Đó là tham dục cái, dần dần tăng trưởng; là sân nhuế, thùy miên, trạo hối, nghi cái, dần dần tăng trưởng. Vì tăng trưởng, nên khiến cho thiện tâm bị che khuất rũ xuống. Nếu tu tập bảy Giác chi, tu tập nhiều, sẽ chuyển thành bất thoái. Những gì là bảy? Là Niệm giác chi, Trạch pháp, Tinh tấn, Khinh an, Hỷ, Định, Xả giác chi. Tu tập bảy Giác chi như vậy, tu tập nhiều, sẽ chuyển thành bất thoái chuyển.”</p>
-<span class="kinh-cite">SA 708 - T99 0190a18–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa708/vi/tue_sy-thang" target="_blank" rel="noopener">sa708/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 708 - T99 0190a18–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa708/vi/tue_sy-thang" target="_blank" rel="noopener">sa708/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 708 - T99 0190a28–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa708/vi/tue_sy-thang" target="_blank" rel="noopener">sa708/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 708 - T99 0190a28–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa708/vi/tue_sy-thang" target="_blank" rel="noopener">sa708/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

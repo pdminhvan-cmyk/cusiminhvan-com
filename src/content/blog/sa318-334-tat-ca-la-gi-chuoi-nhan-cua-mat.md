@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Mắt chẳng phải ngã. Nếu mắt là ngã thì đáng lý không phải chịu khổ bức bách và đối với mắt có thể muốn nó phải được như thế này, hay không muốn nó phải như thế này. Nhưng vì mắt chẳng phải là ngã, nên phải chịu khổ bức bách và đối với mắt không thể muốn nó phải như thế này, hay không muốn nó phải như thế này. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như ba kinh Nội lục nhập xứ, ba kinh Ngoại lục nhập xứ cũng nói như vậy.</p>
-<span class="kinh-cite">SA 318 - T99 0091a17–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa318/vi/tue_sy-thang" target="_blank" rel="noopener">sa318/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 318 - T99 0091a17–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa318/vi/tue_sy-thang" target="_blank" rel="noopener">sa318/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA320 - Kinh Nhất Thiết Hữu (<span class="han">生聞一切有</span>)
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Sa-môn Cù-đàm, có.”</p>
 <p class="viet">“Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy. Nói rộng ra như trên cho đến chẳng phải cảnh giới ấy.”</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Sanh Văn nghe lời Phật dạy, hoan hỷ phụng hành, đứng lên từ giã.</p>
-<span class="kinh-cite">SA 320 - T99 0091b05–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa320/vi/tue_sy-thang" target="_blank" rel="noopener">sa320/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 320 - T99 0091b05–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa320/vi/tue_sy-thang" target="_blank" rel="noopener">sa320/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA321 - Kinh Nhất Thiết (<span class="han">生聞一切法</span>)
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Mắt, sắc, nhãn thức sanh ra nhãn xúc, nhãn xúc làm nhân duyên sanh ra cảm thọ, hoặc khổ, hoặc lạc, hoặc không khổ không lạc. Tai, mũi, lưỡi, thân, ý… pháp, ý thức sanh ra ý xúc; ý xúc làm hân duyên sanh ra cảm thọ, hoặc khổ, hoặc lạc, hoặc không khổ không lạc, đó gọi là tất cả pháp. Nếu có người lại nói: ‘Ở đây không phải là tất cả các pháp, như Sa-môn Cù-đàm nói là tất cả pháp. Nay ta bỏ tất cả pháp này mà lập riêng tất cả pháp khác,’ thì người ấy chỉ nói trên ngôn thuyết, nếu hỏi đến thì lại không biết, chỉ tăng thêm nghi hoặc. Vì sao? Vì chẳng phải là cảnh giới ấy.”</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Sanh Văn nghe lời Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Giống như ba kinh Bà-la-môn Sanh Văn đã hỏi, ba kinh có Tỳ-kheo khác hỏi và ba kinh Tôn giả A-nan hỏi, ba kinh Đức Thế Tôn nói về pháp nhãn, pháp căn, pháp y cũng dạy như trên.</p>
-<span class="kinh-cite">SA 321 - T99 0091b16–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa321/vi/tue_sy-thang" target="_blank" rel="noopener">sa321/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 321 - T99 0091b16–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa321/vi/tue_sy-thang" target="_blank" rel="noopener">sa321/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA322 - Kinh Nhãn Nội Nhập Xứ (<span class="han">眼是內入處</span>)
@@ -115,7 +115,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Pháp ngoại nhập xứ là những pháp không gồm trong mười một loại nhập xứ này, không thể thấy, không đối ngại. Đó gọi là pháp ngoại nhập xứ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 322 - T99 0091c02–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa322/vi/tue_sy-thang" target="_blank" rel="noopener">sa322/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 322 - T99 0091c02–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa322/vi/tue_sy-thang" target="_blank" rel="noopener">sa322/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA328 - Kinh Lục Tưởng Thân (<span class="han">六想身</span>)
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có sáu tưởng thân. Đó là mắt tiếp xúc sanh ra tưởng và tai, mũi, lưỡi, thân, ý tiếp xúc sanh ra tưởng. Đó gọi là sáu tưởng thân.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 328 - T99 0092a19–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa328/vi/tue_sy-thang" target="_blank" rel="noopener">sa328/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 328 - T99 0092a19–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa328/vi/tue_sy-thang" target="_blank" rel="noopener">sa328/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA329 - Kinh Lục Tư Thân (<span class="han">六思身</span>)
@@ -139,7 +139,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu tư thân. Đó là mắt tiếp xúc sanh ra tư và tai, mũi, lưỡi, thân, ý tiếp xúc sanh ra tư. Đó gọi là sáu tư thân.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 329 - T99 0092a24–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa329/vi/tue_sy-thang" target="_blank" rel="noopener">sa329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 329 - T99 0092a24–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa329/vi/tue_sy-thang" target="_blank" rel="noopener">sa329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA331 - Kinh Lục Cố Niệm (<span class="han">六顧念</span>)
@@ -151,7 +151,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu thứ luyến nhớ. Đó là luyến nhớ sắc, luyến nhớ thanh, luyến nhớ hương, luyến nhớ vị, luyến nhớ xúc, luyến nhớ pháp. Đó gọi là sáu thứ luyến nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 331 - T99 0092b05–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa331/vi/tue_sy-thang" target="_blank" rel="noopener">sa331/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 331 - T99 0092b05–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa331/vi/tue_sy-thang" target="_blank" rel="noopener">sa331/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA332 - Kinh Lục Phú (<span class="han">六覆</span>)
@@ -163,7 +163,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có sáu thứ che đậy. Đó là sắc hữu lậu giữ tâm che đậy, thanh, hương, vị, xúc, pháp hữu lậu giữ tâm che đậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 332 - T99 0092b10–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa332/vi/tue_sy-thang" target="_blank" rel="noopener">sa332/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 332 - T99 0092b10–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa332/vi/tue_sy-thang" target="_blank" rel="noopener">sa332/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA333 - Kinh Vô Thường (<span class="han">過去</span>)
@@ -176,7 +176,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Mắt quá khứ, vị lai là vô thường, huống chi là mắt hiện tại. Đa văn Thánh đệ tử quán sát như vậy, chẳng luyến tiếc mắt quá khứ, chẳng hân hoan mắt vị lai, đối với mắt hiện tại sanh ra nhàm tởm, ly dục, hướng đến diệt tận. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.”</p>
 <p class="viet">Như vô thường, thì khổ, không, vô ngã cũng nói như vậy.</p>
 <p class="viet">Như bốn kinh Nội nhập xứ, bốn kinh Ngoại nhập xứ cũng nói như vậy.</p>
-<span class="kinh-cite">SA 333 - T99 0092b15–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa333/vi/tue_sy-thang" target="_blank" rel="noopener">sa333/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 333 - T99 0092b15–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa333/vi/tue_sy-thang" target="_blank" rel="noopener">sa333/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA334 - Kinh Hữu Nhân Hữu Duyên Hữu Phược Pháp (<span class="han">有縛法</span>)
@@ -194,7 +194,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Không tư duy đúng có nhân, có duyên, có hệ phược. Những gì là nhân của không tư duy đúng? là duyên của không tư duy đúng, là hệ phược của không tư duy đúng? Do mắt thấy sắc không tư duy đúng nên sanh ra si mê. Sự ngu si ấy là vô minh. Dục cầu si mê gọi là ái. Hành vi do ái tạo tác nên gọi là nghiệp.</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, không tư duy đúng là nhân của vô minh. Vô minh là nhân của ái. Ái là nhân của nghiệp. Nghiệp là nhân của mắt. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy. Đó gọi là kinh có nhân, có duyên, có pháp hệ phược.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 334 - T99 0092b22–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa334/vi/tue_sy-thang" target="_blank" rel="noopener">sa334/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 334 - T99 0092b22–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa334/vi/tue_sy-thang" target="_blank" rel="noopener">sa334/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chuỗi nhân của SA334 bắt đầu từ một chỗ rất gần: cách mình nhìn và nghĩ về điều vừa thấy. Sửa từ đó là sửa từ gốc.

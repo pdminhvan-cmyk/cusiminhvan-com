@@ -26,7 +26,7 @@ Kinh nằm trong **Tương ưng Niệm xứ** của [Tạp A-hàm](/blog/categor
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 612 - T99 0171c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa612/vi/tue_sy-thang" target="_blank" rel="noopener">sa612/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 612 - T99 0171c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa612/vi/tue_sy-thang" target="_blank" rel="noopener">sa612/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Bốn cung thủ và pháp vô tận
@@ -35,7 +35,7 @@ Kinh nằm trong **Tương ưng Niệm xứ** của [Tạp A-hàm](/blog/categor
 <p class="han">爾時，世尊告諸比丘：「如人執持四種強弓，大力方便射多羅樹影，疾過無閡。如是如來四種聲聞，增上方便，利根智慧，盡百年壽，於如來所百年說法教授，唯除食息、［示＊甫］寫、睡眠，中間常說、常聽；智慧明利，於如來所說，盡底受持，無諸障閡，於如來所不加再問。如來說法無有終極，聽法盡壽，百歲命終，如來說法猶不能盡。當知如來所說無量無邊，名、句、味身亦復無量，無有終極，所謂四念處。何等為四？謂身念處，受、心、法念處。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Như nhân chấp trì tứ chủng cường cung, đại lực phương tiện xạ đa-la thụ ảnh, tật quá vô ngại. Như thị Như Lai tứ chủng thanh văn, tăng thướng phương tiện, lợi căn trí tuệ, tận bách niên thọ, ư Như Lai sở bách niên thuyết pháp giáo thụ, duy trừ thực tức, ［ thị ＊ phủ ］ tả, thuỵ miên, trung gian thường thuyết, thường thính; trí tuệ minh lợi, ư Như Lai sở thuyết, tận để thọ trì, vô chư chướng ngại, ư Như Lai sở bất gia tái vấn. Như Lai thuyết pháp vô hữu chung cực, thính pháp tận thọ, bách tuế mạng chung, Như Lai thuyết pháp do bất năng tận. Đương tri Như Lai sở thuyết vô lượng vô biên, danh, câu, vị thân diệc phục vô lượng, vô hữu chung cực, sở vị tứ niệm xử. Hà đẳng vi tứ? Vị thân niệm xử, thọ, tâm, pháp niệm xử.”</p>
 <p class="viet">“Như người cầm bốn thứ cung cứng, dùng hết sức mạnh bắn vào bóng cây đa-la, qua nhanh không trở ngại. Cũng vậy, bốn hạng Thanh văn của Như Lai, với tăng thượng phương tiện, lợi căn, trí tuệ, sống đến một trăm năm tuổi thọ; đối vối pháp được giảng thuyết, được truyền trao bởi Như Lai, chỉ trừ lúc ăn uống, ngủ nghỉ, bổ tả, trong khoảng trung gian, thường nói, thường nghe, với trí tuệ sáng suốt lanh lợi, đối với những gì Như Lai đã dạy, triệt để lãnh thọ, giữ gìn, không chướng ngại; ở chỗ Như Lai không có gì để hỏi thêm. Như Lai nói pháp không có chung cực. Nghe pháp suốt cả đời, cho đến khi trăm tuổi mạng chung, mà pháp được Như Lai nói vẫn không cùng tận. Nên biết, vô lượng vô biên; danh thân, cú thân, vị thân, mà Như Lai đã thuyết cũng lại vô lượng, không có chung cực; đó chính là bốn Niệm xứ. Những gì là bốn? Thân niệm xứ; thọ, tâm, pháp niệm xứ.”</p>
-<span class="kinh-cite">SA 612 - T99 0171c07–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa612/vi/tue_sy-thang" target="_blank" rel="noopener">sa612/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 612 - T99 0171c07–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa612/vi/tue_sy-thang" target="_blank" rel="noopener">sa612/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh và câu tổng cú
@@ -45,7 +45,7 @@ Kinh nằm trong **Tương ưng Niệm xứ** của [Tạp A-hàm](/blog/categor
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Nhất thiết tứ niệm xử kinh, giai dĩ thử tổng câu, sở vị “Thị cố, Tỳ-kheo! Ư tứ niệm xử tu tập, khởi tăng thướng dục, tinh cần phương tiện, chánh niệm chánh trí, ưng đương học.”</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Tất cả kinh bốn Niệm xứ đều lấy câu tổng quát này. Tức là: “Cho nên, Tỳ-kheo đối với bốn Niệm xứ tu tập, phát khởi tăng thượng dục, tinh cần phương tiện, chánh niệm chánh tri, cần nên học.</p>
-<span class="kinh-cite">SA 612 - T99 0171c17–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa612/vi/tue_sy-thang" target="_blank" rel="noopener">sa612/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 612 - T99 0171c17–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa612/vi/tue_sy-thang" target="_blank" rel="noopener">sa612/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

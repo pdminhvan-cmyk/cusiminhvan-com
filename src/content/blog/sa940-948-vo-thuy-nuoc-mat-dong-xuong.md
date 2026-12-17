@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử luân chuyển mãi, mà không biết biên tế tối sơ của khổ. Các Tỳ-kheo, ý các ông nghĩ thế nào? Tất cả loại cỏ cây trên mặt đất này, nếu xẻ ra làm thẻ bằng bốn ngón tay dùng để đếm cha mẹ của các ông đã trải qua sanh tử luân hồi, thì số thẻ tre đã hết, nhưng số cha mẹ các ông vẫn còn không hết.</p>
 <p class="viet">“Này các Tỳ-kheo, từ vô thỉ sanh tử luân chuyển mãi như vậy, mà không biết biên tế tối sơ của khổ. Cho nên các Tỳ-kheo hãy học như vầy: ‘Hãy siêng năng tinh tấn, đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 940 - T99 0241b15–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa940/vi/tue_sy-thang" target="_blank" rel="noopener">sa940/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 940 - T99 0241b15–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa940/vi/tue_sy-thang" target="_blank" rel="noopener">sa940/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA941 - Kinh Viên Đất (<span class="han">如豆粒</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử luân chuyển mãi, mà không biết biên tế tối sơ của khổ. Thế nào, các Tỳ-kheo? Nếu đem hết bùn đất nơi đại địa này vo lại thành viên như trái bà-la để đếm cha mẹ của các ông đã trải qua sanh tử luân hồi, thì số viên đất đã hết, nhưng số cha mẹ các ông vẫn còn không hết.</p>
 <p class="viet">“Này các Tỳ-kheo, từ vô thỉ sanh tử luân chuyển mãi như vậy, mà không biết biên tế tối sơ của khổ. Cho nên các Tỳ-kheo nên học như vầy: ‘Hãy siêng năng tinh tấn, đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 941 - T99 0241b25–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa941/vi/tue_sy-thang" target="_blank" rel="noopener">sa941/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 941 - T99 0241b25–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa941/vi/tue_sy-thang" target="_blank" rel="noopener">sa941/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA942 - Kinh An Lạc (<span class="han">喜樂</span>)
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử luân chuyển mãi, mà không biết biên tế tối sơ của khổ. Các Tỳ-kheo, các ông thấy các chúng sanh hưởng thụ khoái lạc an ổn, thì nên nghĩ rằng: ‘Chúng ta mãi mãi ở trong sanh tử luân hồi, cũng đã từng hưởng thụ khoái lạc kia, thú vui kia vô lượng.’</p>
 <p class="viet">“Này các Tỳ-kheo, từ vô thỉ sanh tử luân chuyển mãi như vậy, mà không biết biên tế tối sơ của khổ. Cho nên các Tỳ-kheo nên học như vầy: ‘Hãy siêng năng tinh tấn, đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 942 - T99 0241c05–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa942/vi/tue_sy-thang" target="_blank" rel="noopener">sa942/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 942 - T99 0241c05–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa942/vi/tue_sy-thang" target="_blank" rel="noopener">sa942/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA943 - Kinh Khổ Não (<span class="han">苦惱</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử luân chuyển mãi, mà không biết biên tế tối sơ của khổ. Các Tỳ-kheo, nếu thấy các chúng sanh chịu các khổ não, thì nên nghĩ rằng: ‘Ta từ vô thỉ sanh tử luân hồi mãi cho đến nay, cũng đã từng chịu khổ như vậy, đến số vô lượng.’</p>
 <p class="viet">“Này các Tỳ-kheo, từ vô thỉ sanh tử luân chuyển mãi như vậy, mà không biết biên tế tối sơ của khổ. Cho nên các Tỳ-kheo nên học như vầy: ‘Hãy siêng năng tinh tấn, đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành</p>
-<span class="kinh-cite">SA 943 - T99 0241c13–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa943/vi/tue_sy-thang" target="_blank" rel="noopener">sa943/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 943 - T99 0241c13–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa943/vi/tue_sy-thang" target="_blank" rel="noopener">sa943/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA944 - Kinh Khủng Bố (<span class="han">恐怖</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử luân chuyển mãi, mà không biết biên tế tối sơ của khổ. Này các Tỳ-kheo, các ông thấy các chúng sanh mà sanh lòng sợ hãi, dựng đứng chân lông; nên nghĩ rằng: ‘Quá khứ chúng ta chắc chắn đã từng sát sanh, đã từng làm tổn thương, đã từng làm hại, đã từng làm ác tri thức, mãi mãi ở trong sanh tử luân hồi vô thủy, không biết biên tế tối sơ của khổ.’</p>
 <p class="viet">“Các Tỳ-kheo, nên học như vầy: Hãy đoạn trừ các hữu, chớ cho tăng trưởng.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 944 - T99 0241c20–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa944/vi/tue_sy-thang" target="_blank" rel="noopener">sa944/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 944 - T99 0241c20–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa944/vi/tue_sy-thang" target="_blank" rel="noopener">sa944/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA945 - Kinh Ái Niệm (<span class="han">彼愛</span>)
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử luân chuyển mãi, mà không biết biên tế tối sơ của khổ. Các Tỳ-kheo, nếu thấy chúng sanh mà khởi ái niệm hoan hỷ, thì nên nghĩ rằng: ‘Chúng sanh như vậy, trong đời quá khứ chắc chắn đã từng là cha mẹ, anh em, vợ con, quyến thuộc, thầy bạn, tri thức của chúng ta, cứ mãi mãi luân chuyển sanh tử như vậy, không biết biên tế tối sơ của khổ. Cho nên các Tỳ-kheo, nên học như vầy: Hãy nỗ lực tinh cần, đoạn trừ các hữu, chớ cho tăng trưởng.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ phụng hành</p>
-<span class="kinh-cite">SA 945 - T99 0241c28–0242a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa945/vi/tue_sy-thang" target="_blank" rel="noopener">sa945/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 945 - T99 0241c28–0242a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa945/vi/tue_sy-thang" target="_blank" rel="noopener">sa945/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này mở ra một cách nhìn rất ấm áp: người mình gặp hôm nay, dù lạ hay quen, có thể đã từng là cha mẹ, anh em, bạn bè trong một đời nào đó. Nhìn như vậy thì khó mà ghét ai được lâu.
@@ -132,7 +132,7 @@ Kinh này mở ra một cách nhìn rất ấm áp: người mình gặp hôm na
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Chấp thuận cho ông xuất gia tu phạm hạnh, được làm Tỳ-kheo trong Chánh pháp luật.”</p>
 <p class="viet">Bấy giờ, Bà-la-môn liền được xuất gia thọ cụ túc, sau khi xuất gia một mình ở nơi thanh vắng tư duy về nguyên nhân làm cho người thiện nam, chánh tín xuất gia học đạo, sống không nhà,… cho đến đắc A-la-hán.</p>
-<span class="kinh-cite">SA 946 - T99 0242a09–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa946/vi/tue_sy-thang" target="_blank" rel="noopener">sa946/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 946 - T99 0242a09–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa946/vi/tue_sy-thang" target="_blank" rel="noopener">sa946/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA947 - Kinh Đống Xương (<span class="han">骨聚</span>)
@@ -149,7 +149,7 @@ Kinh này mở ra một cách nhìn rất ấm áp: người mình gặp hôm na
 <p class="viet">Tu tập tám con đường,<br>Hướng thẳng đến Niết-bàn;<br>Chỉ còn trải bảy lần,<br>Qua lại sanh trời người.</p>
 <p class="viet">Sạch hết tất cả kết,<br>Giải thoát bờ mé khổ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 947 - T99 0242a29–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa947/vi/tue_sy-thang" target="_blank" rel="noopener">sa947/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 947 - T99 0242a29–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa947/vi/tue_sy-thang" target="_blank" rel="noopener">sa947/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA948 - Kinh Thành Trì (<span class="han">城</span>)
@@ -169,7 +169,7 @@ Kinh này mở ra một cách nhìn rất ấm áp: người mình gặp hôm na
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Có thể nói. Này Tỳ-kheo, thí như thành trì bằng sắt, vuông vức một do-tuần, từ trên xuống dưới cũng như vậy, bên trong đầy hạt cải. Cứ một trăm năm có người lấy một hạt cải. Số hạt cải kia có thể hết, nhưng kiếp vẫn còn chưa hết. Cũng vậy Tỳ-kheo, kiếp kia dài lâu như vậy. Kiếp dài cả trăm, ngàn, vạn, ức khổ lớn nối tiếp nhau, mà xương trắng chất thành gò, máu mủ chảy thành sông, trong các đường ác địa ngục, súc sanh, ngạ quỷ. Tỳ-kheo, đó gọi là từ vô thỉ sanh tử mãi luân hồi, không biết nguồn gốc khổ. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 948 - T99 0242b17–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa948/vi/tue_sy-thang" target="_blank" rel="noopener">sa948/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 948 - T99 0242b17–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa948/vi/tue_sy-thang" target="_blank" rel="noopener">sa948/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

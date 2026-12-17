@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có năm thọ ấm. Những gì là năm? Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm.</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào nhờ trí túc mạng tự biết rõ những đời sống trước của mình, thì việc đã biết, đang biết, sẽ biết đều phát xuất từ năm thọ ấm này. Việc đã biết đang biết, sẽ biết về đời quá khứ của ta đã từng trải qua, có sắc như vậy, thọ như vậy, tưởng như vậy, hành như vậy, thức như vậy.</p>
-<span class="kinh-cite">SA 46 - T99 0011b22–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 46 - T99 0011b22–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Định nghĩa sắc, thọ, tưởng, hành, thức - SA 46 ¶4-9</div><div class="kinh-body">
@@ -51,14 +51,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tướng tạo tác hữu vi là hành thọ ấm. Tạo tác cái gì? là tạo tác sắc, tạo tác thọ, tưởng, hành và thức. Cho nên tướng tạo tác hữu vi là hành thọ ấm.</p>
 <p class="viet">“Lại nữa, hành thọ ấm này là pháp vô thường, khổ, biến dịch.</p>
 <p class="viet">“Tướng phân biệt biết rõ là thức thọ ấm. Biết rõ cái gì? Là biết rõ sắc, biết rõ thanh, hương, vị, xúc và pháp, cho nên gọi là thức thọ ấm. Lại nữa, thức thọ ấm là pháp vô thường, khổ, biến dịch.</p>
-<span class="kinh-cite">SA 46 - T99 0011b22–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 46 - T99 0011b22–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ta đang bị năm uẩn ăn - SA 46 ¶10</div><div class="kinh-body">
 <p class="han">「諸比丘！彼多聞聖弟子於此色受陰作如是學：『我今為現在色所食，過去世已曾為彼色所食，如今現在。』復作是念：『我今為現在色所食，我若復樂著未來色者，當復為彼色所食，如今現在。』作如是知已，不顧過去色，不樂著未來色，於現在色生厭、離欲、滅患、向滅。多聞聖弟子於此受、想、行、識受陰學：『我今現在為現在識所食，於過去世已曾為識所食，如今現在。我今已為現在識所食，若復樂著未來識者，亦當復為彼識所食，如今現在。』如是知已，不顧過去識，不樂未來識，於現在識生厭、離欲、滅患、向滅，滅而不增，退而不進，滅而不起，捨而不取。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Bỉ đa văn thánh đệ tử ư thử sắc thọ ấm tác như thị học: ‘Ngã kim vi hiện tại sắc sở thực, quá khứ thế dĩ tằng vi bỉ sắc sở thực, như kim hiện tại.’ Phục tác thị niệm: ‘Ngã kim vi hiện tại sắc sở thực, ngã nhược phục lạc trước vị lai sắc giả, đương phục vi bỉ sắc sở thực, như kim hiện tại.’ Tác như thị tri dĩ, bất cố quá khứ sắc, bất lạc trước vị lai sắc, ư hiện tại sắc sanh yếm, ly dục, diệt hoạn, hướng diệt. Đa văn thánh đệ tử ư thử thọ, tưởng, hành, thức thọ ấm học: ‘Ngã kim hiện tại vi hiện tại thức sở thực, ư quá khứ thế dĩ tằng vi thức sở thực, như kim hiện tại. Ngã kim dĩ vi hiện tại thức sở thực, nhược phục lạc trước vị lai thức giả, diệc đương phục vi bỉ thức sở thực, như kim hiện tại.’ Như thị tri dĩ, bất cố quá khứ thức, bất lạc vị lai thức, ư hiện tại thức sanh yếm, ly dục, diệt hoạn, hướng diệt, diệt nhi bất tăng, thoái nhi bất tiến, diệt nhi bất khởi, xả nhi bất thủ.</p>
 <p class="viet">“Này các Tỳ-kheo, đa văn Thánh đệ tử kia đối với sắc thọ ấm kia phải học như vầy, ‘Ta nay bị sắc hiện tại ăn. Quá khứ đã từng bị sắc kia ăn, như trong hiện tại.’ Lại nghĩ như vầy: ‘Nay ta đang bị sắc hiện tại ăn, nếu mà ta ham muốn sắc vị lai, thì cũng sẽ bị sắc kia ăn như trong hiện tại.’ Biết như vậy rồi, người ấy không hoài niệm sắc quá khứ, không ham muốn sắc vị lai, đối với sắc hiện tại sanh yểm ly, lìa dục, diệt hết tai hại, hướng đến tịch diệt. Đa văn Thánh đệ tử đối với thọ, tưởng, hành, thức thọ ấm hãy học như vầy, ‘Ta nay bị thức hiện tại ăn. Quá khứ đã từng bị thức kia ăn, như trong hiện tại. Nếu mà ta ham muốn thức vị lai, thì cũng sẽ bị thức kia ăn như trong hiện tại.’ Biết như vậy rồi, người ấy không hoài niệm thức quá khứ, không ham muốn thức vị lai, đối với thức hiện tại sanh yểm ly, lìa dục, diệt tận, hướng đến tịch diệt. Ở đây, diệt chứ không tăng, lui chứ không tiến, diệt chứ không khởi, xả chứ không thủ.</p>
-<span class="kinh-cite">SA 46 - T99 0011c11–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 46 - T99 0011c11–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Diệt mà không tăng, xả mà không thủ - SA 46 ¶11-14</div><div class="kinh-body">
@@ -68,14 +68,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ở nơi cái gì lùi mà không tiến? Sắc lùi mà không tiến. Thọ, tưởng, hành, thức lùi mà không tiến.</p>
 <p class="viet">“Ở nơi cái gì diệt mà không khởi? Sắc diệt mà không khởi. Thọ, tưởng, hành, thức diệt mà không khởi.</p>
 <p class="viet">“Ở nơi cái gì xả mà không thủ? Sắc xả mà không thủ. Thọ, tưởng, hành, thức xả mà không thủ.</p>
-<span class="kinh-cite">SA 46 - T99 0011c25–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 46 - T99 0011c25–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tịch diệt an trụ, tự giác Niết-bàn - SA 46 ¶15</div><div class="kinh-body">
 <p class="han">「滅而不增，寂滅而住；退而不進，寂退而住；滅而不起，寂滅而住；捨而不取，不生繫著；不繫著已，自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Diệt nhi bất tăng, tịch diệt nhi trú; thoái nhi bất tiến, tịch thoái nhi trú; diệt nhi bất khởi, tịch diệt nhi trú; xả nhi bất thủ, bất sanh hệ trước; bất hệ trước dĩ, tự giác Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Diệt chứ không tăng, tịch diệt mà an trụ. Lùi chứ không tiến, im lặng lui mà an trụ. Diệt chứ không khởi, tịch diệt mà an trụ. Xả chứ không thủ, không sanh ra sự trói buộc. Không bị trói buộc, nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 46 - T99 0011c29–0012a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 46 - T99 0011c29–0012a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Bài kệ tóm tắt:</p>
 <p class="viet">Ngã, ty hạ, chủng tử,<br>Phong trệ, ngũ chuyển, thất (xứ thiện)<br>Hai hệ trước và giác,<br>Tam thế ấm thế thực.</p>
-<span class="kinh-cite">SA 46 - T99 0012a04–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 46 - T99 0012a04–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa46/vi/tue_sy-thang" target="_blank" rel="noopener">sa46/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

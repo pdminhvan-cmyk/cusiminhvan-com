@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có niệm có thực vị, có niệm không thực vị, có niệm vừa không thực vị vừa có thực vị. Có lạc có thực vị, có lạc không thực vị, có lạc vừa không thực vị vừa có thực vị. Có xả có thực vị, có niệm không thực vị, có xả vừa không thực vị vừa có thực vị. Có giải thoát có thực vị, có giải thoát không thực vị, có giải thoát vừa không thực vị vừa có thực vị.</p>
-<span class="kinh-cite">SA 483 - T99 0123a24–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123a24–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Niệm có và không thực vị - SA 483 ¶3-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là niệm có thực vị? Niệm sanh ra do năm dục làm nhân duyên.</p>
 <p class="viet">“Thế nào là niệm không thực vị? Tỳ-kheo ly dục, ly pháp ác bất thiện; có giác, có quán, có hỷ lạc do viễn ly sanh, thành tựu và an trụ Sơ thiền. Đó gọi là niệm không thực vị.</p>
 <p class="viet">“Thế nào là niệm vừa không thực vị vừa có thực vị? Tỳ-kheo có giác, có quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh, thành tựu và trụ Nhị thiền. Đó gọi là niệm vừa không thực vị vừa có thực vị.</p>
-<span class="kinh-cite">SA 483 - T99 0123a28–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123a28–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lạc có và không thực vị - SA 483 ¶6-8</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là lạc có thực vị? Lạc, hỷ, do năm dục làm nhân duyên sanh ra. Đó gọi là lạc có thực vị.</p>
 <p class="viet">“Thế nào là lạc không thực vị? Dứt có giác có quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh. Đó gọi là vô thực lạc.</p>
 <p class="viet">“Thế nào là lạc vừa không thực vị vừa có thực vị? Tỳ-kheo lìa hỷ, tham, an trụ xả tâm với chánh niệm, chánh tri, trụ an lạc, điều mà Thánh nói là xả. Đó gọi là lạc vừa không thực vị vừa có thực vị.</p>
-<span class="kinh-cite">SA 483 - T99 0123b04–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123b04–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xả có và không thực vị - SA 483 ¶9-11</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là xả có thực vị? Xả do ngũ dục làm nhân duyên sanh ra. Đó gọi là xả có thực vị.</p>
 <p class="viet">“Thế nào là xả không thực vị? Tỳ-kheo lìa hỷ tham, an trụ xả tâm, với chánh niệm, chánh tri, an trụ lạc, điều Thánh nói là xả, thành tựu và an trú Tam thiền. Đó gọi là xả không thực vị.</p>
 <p class="viet">“Thế nào là xả vừa không thực vị vừa có thực vị? Tỳ-kheo xa lìa khổ, dứt lạc; ưu và hỷ trước đã dứt, không khổ không lạc, xả và niệm thanh tịnh, nhất tâm, thành tựu và an trụ Tứ thiền. Đó gọi là vừa không thực vị vừa có thực vị.</p>
-<span class="kinh-cite">SA 483 - T99 0123b09–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123b09–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giải thoát - SA 483 ¶12-14</div><div class="kinh-body">
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là giải thoát có thực vị? Hành cùng đi với sắc.</p>
 <p class="viet">“Thế nào là vô thực giải thoát? Hành cùng đi với vô sắc.</p>
 <p class="viet">“Thế nào là giải thoát vừa không thực vị vừa có thực vị? Tỳ-kheo kia, giải thoát với tâm không nhiễm tham dục, không nhiễm sân nhuế, ngu si. Đó gọi là giải thoát vừa không thực vị vừa có thực vị.”</p>
-<span class="kinh-cite">SA 483 - T99 0123b15–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123b15–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 483 - T99 0123b18–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 483 - T99 0123b18–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

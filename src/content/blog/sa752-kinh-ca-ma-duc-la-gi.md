@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, gọi là dục; thế nào là dục?”</p>
 <p class="viet">Phật bảo Ca-ma:</p>
 <p class="viet">“Dục là chỉ cho năm công năng của dục. Những gì là năm? Sắc được thấy bởi mắt, đáng yêu, đáng thích ý, đáng nhớ, khiến nuôi lớn dục lạc. Cũng vậy, tai, mũi, lưỡi; xúc biết bởi thân thức đáng yêu, vừa ý, đáng nhớ, khiến nuôi lớn dục lạc. Đó gọi là dục. Nhưng chúng không phải là dục, sự tham đắm nơi chúng, đó gọi là dục.</p>
-<span class="kinh-cite">SA 752 - T99 0198c28–0199a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 752 - T99 0198c28–0199a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: dục là giác tưởng tham - SA 752 ¶4-5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ rằng:</p>
 <p class="viet">Năm sắc tạp thế gian,<br>Tự chúng phi ái dục.<br>Cái giác tưởng tham dục,<br>Là dục của con người.</p>
 <p class="viet">Các sắc thường ở đời,<br>Hành giả đoạn tâm dục.</p>
-<span class="kinh-cite">SA 752 - T99 0199a05–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 752 - T99 0199a05–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tám Thánh đạo đoạn dục - SA 752 ¶6-7</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, có con đường đưa đến đoạn trừ ái dục này không?”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Có tám Thánh đạo, có thể đoạn trừ ái dục, đó là chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
-<span class="kinh-cite">SA 752 - T99 0199a08–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 752 - T99 0199a08–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，迦摩比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ca-ma Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tỳ-kheo Ca-ma nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 752 - T99 0199a11–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 752 - T99 0199a11–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

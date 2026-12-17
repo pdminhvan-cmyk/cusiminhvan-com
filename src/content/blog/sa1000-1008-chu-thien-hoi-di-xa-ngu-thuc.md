@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1000 - T99 0262b04–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1000/vi/tue_sy-thang" target="_blank" rel="noopener">sa1000/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1000 - T99 0262b04–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1000/vi/tue_sy-thang" target="_blank" rel="noopener">sa1000/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1001 - Kinh Xâm Bức (<span class="han">強親回</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1001 - T99 0262b23–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1001/vi/tue_sy-thang" target="_blank" rel="noopener">sa1001/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1001 - T99 0262b23–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1001/vi/tue_sy-thang" target="_blank" rel="noopener">sa1001/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1002 - Kinh Đoạn Trừ (<span class="han">思惟</span>)
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1002 - T99 0262c13–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1002/vi/tue_sy-thang" target="_blank" rel="noopener">sa1002/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1002 - T99 0262c13–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1002/vi/tue_sy-thang" target="_blank" rel="noopener">sa1002/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1003 - Kinh Tỉnh Ngủ (<span class="han">睡寤</span>)
@@ -109,7 +109,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1003 - T99 0262c29–0263a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1003/vi/tue_sy-thang" target="_blank" rel="noopener">sa1003/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1003 - T99 0262c29–0263a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1003/vi/tue_sy-thang" target="_blank" rel="noopener">sa1003/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1005 - Kinh Người Vật (<span class="han">義利</span>)
@@ -129,7 +129,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1005 - T99 0263a29–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1005/vi/tue_sy-thang" target="_blank" rel="noopener">sa1005/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1005 - T99 0263a29–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1005/vi/tue_sy-thang" target="_blank" rel="noopener">sa1005/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1006 - Kinh Yêu Ai Hơn Con (<span class="han">所愛無過子</span>)
@@ -146,7 +146,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1006 - T99 0263b14–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1006/vi/tue_sy-thang" target="_blank" rel="noopener">sa1006/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1006 - T99 0263b14–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1006/vi/tue_sy-thang" target="_blank" rel="noopener">sa1006/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 "Yêu mình" ở đây không phải ích kỷ. Người biết thương chính mình sẽ không làm điều hại mình, và từ đó hiểu người khác cũng thương bản thân họ như vậy, nên không nỡ làm hại ai.
@@ -169,7 +169,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1007 - T99 0263b28–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1007/vi/tue_sy-thang" target="_blank" rel="noopener">sa1007/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1007 - T99 0263b28–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1007/vi/tue_sy-thang" target="_blank" rel="noopener">sa1007/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1008 - Kinh Chủng Tử (<span class="han">種子</span>)
@@ -205,7 +205,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1008 - T99 0263c13–0264a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1008/vi/tue_sy-thang" target="_blank" rel="noopener">sa1008/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1008 - T99 0263c13–0264a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1008/vi/tue_sy-thang" target="_blank" rel="noopener">sa1008/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

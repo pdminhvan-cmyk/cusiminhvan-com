@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hãy quán sát chân chánh mắt là vô thường. Quán sát như vậy gọi là chánh kiến. Do chánh quán nên sanh nhàm tởm. Do nhàm tởm nên lìa hỷ, lìa tham. Do lìa hỷ, lìa tham, Ta nói là tâm chánh giải thoát. Cũng vậy, tai, mũi, lưỡi, thân, ý lìa hỷ, lìa tham. Do lìa hỷ, lìa tham, Ta nói là tâm chánh giải thoát. Tâm chánh giải thoát rồi, thì có thể tự tuyên bố: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh nói về “vô thường”, cũng vậy, nói về “khổ, không, chẳng phải ngã”.</p>
-<span class="kinh-cite">SA 188 - T99 0049b07–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa188/vi/tue_sy-thang" target="_blank" rel="noopener">sa188/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 188 - T99 0049b07–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa188/vi/tue_sy-thang" target="_blank" rel="noopener">sa188/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA189 - Kinh Ly Dục Tham (<span class="han">正思惟</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Đối với mắt, hãy tư duy chân chánh, quán sát là vô thường. Vì sao? Đối với mắt mà tư duy chân chánh, quán sát là vô thường thì ở nơi mắt dục tham được đoạn trừ. Do dục tham được đoạn trừ, Ta nói là tâm chánh giải thoát. Cũng vậy, đối với tai, mũi, lưỡi, thân, ý, do tư duy chân chánh, quán sát, nên dục tham được đoạn trừ. Do dục tham đã được đoạn trừ, Ta nói là tâm chánh giải thoát. Như vậy, này các Tỳ-kheo, người nào được tâm chánh giải thoát thì có thể ký thuyết: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 189 - T99 0049b18–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa189/vi/tue_sy-thang" target="_blank" rel="noopener">sa189/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 189 - T99 0049b18–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa189/vi/tue_sy-thang" target="_blank" rel="noopener">sa189/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA192 - Kinh Bất Ly Dục (1) (<span class="han">不離欲</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Đối với mắt mà không ly dục, tâm không giải thoát, thì không thể có khả năng hoàn toàn diệt tận khổ. Đối với tai, mũi, lưỡi, thân, ý mà không ly dục, tâm không giải thoát, thì không thể có khả năng hoàn toàn diệt tận khổ. Này các Tỳ-kheo, đối với mắt nếu ly dục, tâm giải thoát, thì có khả năng hoàn toàn diệt tận khổ. Đối với tai, mũi, lưỡi, thân, ý mà ly dục, tâm giải thoát, thì có thể có khả năng hoàn toàn diệt tận khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 192 - T99 0049c14–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa192/vi/tue_sy-thang" target="_blank" rel="noopener">sa192/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 192 - T99 0049c14–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa192/vi/tue_sy-thang" target="_blank" rel="noopener">sa192/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA193 - Kinh Bất Ly Dục (2) (<span class="han">不離欲</span>)
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Đối với mắt và sắc mà không ly dục, tâm không giải thoát, thì không thể có khả năng vượt qua cái khổ của sanh, già, bệnh, chết. Đối với tai, mũi, lưỡi, thân, ý mà không ly dục, tâm không giải thoát, thì không thể có khả vượt qua cái khổ của sanh, già, bệnh, chết. Này các Tỳ-kheo, đối với mắt và sắc nếu ly dục, tâm giải thoát, thì có khả năng vượt qua cái khổ của sanh, già, bệnh, chết. Đối với tai, mũi, lưỡi, thân, ý mà ly dục, tâm giải thoát, thì có thể có khả năng vượt qua cái khổ của sanh, già, bệnh, chết.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 193 - T99 0049c22–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa193/vi/tue_sy-thang" target="_blank" rel="noopener">sa193/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 193 - T99 0049c22–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa193/vi/tue_sy-thang" target="_blank" rel="noopener">sa193/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA196 - Kinh Vô Thường (2) (<span class="han">無常</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh nói “Tất cả là vô thường”, cũng vậy, các kinh nói:</p>
 <p class="viet">Cũng đều nói chi tiết như hai kinh trên như vậy.</p>
-<span class="kinh-cite">SA 196 - T99 0050a25–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa196/vi/tue_sy-thang" target="_blank" rel="noopener">sa196/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 196 - T99 0050a25–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa196/vi/tue_sy-thang" target="_blank" rel="noopener">sa196/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA201 - Kinh Lậu Tận (<span class="han">比丘盡一切結</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh Đức Phật đã dạy cho Tỳ-kheo trên, nhưng có điểm sai biệt ở chỗ:</p>
 <p class="viet">“Này Tỳ-kheo, quán sát mắt là vô thường như vậy, cho đến… biết như vậy, thấy như vậy lần lượt vô minh được đoạn trừ để sanh ra minh.”</p>
 <p class="viet">Khi Tỳ-kheo kia nghe những gì Đức Phật đã dạy rồi vui mừng, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 201 - T99 0051c12–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa201/vi/tue_sy-thang" target="_blank" rel="noopener">sa201/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 201 - T99 0051c12–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa201/vi/tue_sy-thang" target="_blank" rel="noopener">sa201/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA203 - Kinh Năng Đoạn Nhất Pháp (<span class="han">能斷一切法</span>)
@@ -133,7 +133,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy quán sát chân chánh mắt là vô thường. Sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc, hãy quán sát là vô thường. Đối với tai, mũi, lưỡi, thân, ý, cũng như vậy. Tỳ-kheo nào biết như vậy, thấy như vậy đối với vô minh ly dục, minh phát sanh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 203 - T99 0052a11–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa203/vi/tue_sy-thang" target="_blank" rel="noopener">sa203/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 203 - T99 0052a11–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa203/vi/tue_sy-thang" target="_blank" rel="noopener">sa203/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bảy kinh đi chung một lối: nhìn kỹ những gì mình thấy, nghe, nếm, chạm, nghĩ đều thay đổi; thấy rõ điều ấy thì bớt bám víu.

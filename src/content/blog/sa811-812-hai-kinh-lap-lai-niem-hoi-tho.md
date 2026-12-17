@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如是異比丘所問，佛問諸比丘亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị dị Tỳ-kheo sở vấn, Phật vấn chư Tỳ-kheo diệc như thướng thuyết.</p>
 <p class="viet">Cũng vậy, những gì Tỳ-kheo khác hỏi và Đức Phật hỏi các Tỳ-kheo cũng nói như trên.</p>
-<span class="kinh-cite">SA 811 - T99 0208c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa811/vi/tue_sy-thang" target="_blank" rel="noopener">sa811/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 811 - T99 0208c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa811/vi/tue_sy-thang" target="_blank" rel="noopener">sa811/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA812 - Kinh Tỳ-kheo (Phật hỏi) (<span class="han">比丘</span>)
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如是異比丘所問，佛問諸比丘亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị dị Tỳ-kheo sở vấn, Phật vấn chư Tỳ-kheo diệc như thướng thuyết.</p>
 <p class="viet">Cũng vậy, những gì Tỳ-kheo khác hỏi và Đức Phật hỏi các Tỳ-kheo cũng nói như trên.</p>
-<span class="kinh-cite">SA 812 - T99 0208c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa812/vi/tue_sy-thang" target="_blank" rel="noopener">sa812/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 812 - T99 0208c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa812/vi/tue_sy-thang" target="_blank" rel="noopener">sa812/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một lời dạy được ghi lại ba lần với ba người hỏi khác nhau: A-nan, một Tỳ-kheo khác, và chính Phật hỏi chúng Tăng. Cách kết tập này cho thấy lời dạy về hơi thở được nhắc nhiều lần, cho nhiều người.

@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sự tập khởi của ái hỷ là sự tập khởi của sắc; sự diệt tận của ái hỷ là sự diệt tận của sắc. Sự tập khởi của xúc là sự tập khởi của thọ, tưởng, hành; sự diệt tận của xúc là sự diệt tận của thọ, tưởng, hành. Sự tập khởi của danh sắc là sự tập khởi của thức; sự diệt tận của danh sắc là sự diệt tận của thức.</p>
 <p class="viet">“Này Tỳ kheo, như vậy sự tập khởi của sắc, sự diệt tận của sắc, đó là sự tập khởi của sắc, sự diệt tận của sắc. Như vậy sự tập khởi của thọ, tưởng, hành, thức, sự diệt tận của thọ, tưởng, hành, thức; đó là sự tập khởi của thọ, tưởng, hành, thức, sự diệt tận của thọ, tưởng, hành, thức.”</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 59 - T99 0015b10–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa59/vi/tue_sy-thang" target="_blank" rel="noopener">sa59/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 59 - T99 0015b10–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa59/vi/tue_sy-thang" target="_blank" rel="noopener">sa59/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA60 - Kinh Bất Lạc (<span class="han">不乘</span>)
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ kheo không ưa sắc, tâm được giải thóat. Cũng vậy, nếu không ưa thọ, tưởng, hành, thức, tâm được giải thóat, không sanh không diệt, bình đẳng an trú xả với chánh niệm chánh trí.</p>
 <p class="viet">“Tỳ kheo này đã biết như vậy, thấy như vậy rồi, kiến chấp liên hệ biên tế quá khứ vĩnh viễn diệt tận không dư tàn. Khi kiến chấp liên hệ biên tế quá khư vĩnh viễn diệt tận không dư tàn, thì kiến chấp liên hệ biên tế vị lai cũng vĩnh viễn diệt tận không dư tàn. Khi kiến chấp liên hệ biên tế vị lai cũng vĩnh viễn diệt tận không dư tàn, thì kiến chấp liện hệ biên tế quá khứ và biên tế vị lai cũng diệt tận không dư tàn, không còn gì ngăn che. Khi đa không còn gì ngăn che, thì đối với các thế gian đều không có gì để chấp thủ. Không chấp thủ nên cũng không có gì để mong cầu. Không có gì để mong cầu, nên tự mình chứng ngộ Niết-bàn: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những điều cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 60 - T99 0015b23–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa60/vi/tue_sy-thang" target="_blank" rel="noopener">sa60/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 60 - T99 0015b23–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa60/vi/tue_sy-thang" target="_blank" rel="noopener">sa60/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA61 - Kinh Phân Biệt (<span class="han">分別</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Tỳ kheo, đối với pháp này nếu bằng trí tuệ chân chánh mà quán sát như thật, ba kết được biết là hoàn toàn đoạn trừ ; đó là, thân kiến, giới thủ, nghi. Tỳ kheo, đó gọi là quả Tu-đà-hòan, sẽ không rơi vào đường ác, quyết định thẳng đến Chánh giác , bảy lần sanh qua lại giữa Trời-người, cuối cùng sẽ cứu cánh biên tế của khổ.</p>
 <p class="viet">“Này Tỳ kheo, đối với pháp này nếu dùng trí tuệ chân chánh mà quán sát như thật, tâm sẽ không khởi lên lậu hoặc, thì gọi là A-la-hán. Khi các lậu đã sạch rồi, thì những gì cần làm đã làm xong, trút bỏ gánh nặng, đạt được mục đích của mình , các kết sử hữu dứt sạch, chánh trí, tâm đạt được giải thóat.”</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 61 - T99 0015c15–0016a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa61/vi/tue_sy-thang" target="_blank" rel="noopener">sa61/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 61 - T99 0015c15–0016a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa61/vi/tue_sy-thang" target="_blank" rel="noopener">sa61/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh cho thấy con đường có nhiều bậc: người tin theo, người hiểu pháp, người đoạn ba kết, đến người không còn lậu hoặc. Ai cũng bắt đầu từ quán sát năm uẩn.
@@ -99,7 +99,7 @@ Kinh cho thấy con đường có nhiều bậc: người tin theo, người hi�
 <p class="viet">“Vì sao kẻ phàm phu ngu si không học, không trí tuệ, không sáng suốt, đối với năm thọ ấm, bị ngã kiến trói buộc, khiến cho tâm bị trói buộc dính mắc mà sanh ra tham dục? Này Tỳ kheo, kẻ phàm phu ngu si không học, không trí tuệ, không sáng suốt, thấy rằng sắc là ngã, là khác ngã, hay ở trong nhau. Cũng vậy, thấy thọ, tưởng, hành, thức là ngã, khác ngã, hay ở trong nhau. Những kẻ phàm phu ngu si không học, không trí tuệ, không sáng suốt như vậy, đối với năm thọ ấm nói là ngã và bị trói buộc vào, làm cho tâm bị trói buộc mà sanh ra tham dục.</p>
 <p class="viet">“Vì sao Thánh đệ tử, có trí tuệ, sáng suốt, không cho là ngã trói buộc, khiến kết buộc tâm mà sanh tham dục? Vì không thấy sắc là ngã, khác ngã, hay ở trong nhau. Cũng vậy, đối với thọ tưởng, hành, thức không thấy là ngã, khác ngã, hay ở trong ngã. Như vậy, Thánh đệ tử, có trí tuệ, sáng suốt, thì đối với năm thọ ấm không thấy ngã trói buộc, để khiến trói buộc tâm mà sanh ra tham dục. Nếu những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, thì nên quán sát đúng tất cả chúng đều là vô thường. Cũng vậy, đối với thọ, tưởng, hành, thức, hoặc là quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, thì cũng nên quán sát đúng tất cả chúng đều là vô thường.”</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 62 - T99 0016a20–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa62/vi/tue_sy-thang" target="_blank" rel="noopener">sa62/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 62 - T99 0016a20–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa62/vi/tue_sy-thang" target="_blank" rel="noopener">sa62/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA67 - Kinh Lục Nhập Xứ (<span class="han">六入處</span>)
@@ -115,7 +115,7 @@ Kinh cho thấy con đường có nhiều bậc: người tin theo, người hi�
 <p class="viet">“Thế nào là đa văn Thánh đệ tử biết như thật về thọ, tưởng, hành, thức, và về sự tập khởi của …… thức, về sự diệt tận của …… thức, về vị ngọt của …… thức, về sự tai hại của …… thức, về sự xa lìa …… thức? Vì đã biết như thật về chúng, nên không thích đắm …… thức kia, không khen ngợi …… thức. Vì không thích đắm …… thức nên ái lạc diệt . Ái diệt , nên thủ diệt. Thủ diệt nên hữu diệt. Hữu diệt nên sanh cụng bị diệt. Sanh diệt nên lão, bệnh, tử, ưu, bi, não, khổ diệt, như vậy thuần khối lớn đau khổ tất cả đều diệt. Này Tỳ kheo, đó gọi là sự diệt tận của sắc; là sự diệt tận của thọ, tưởng, hành, thức. Tỳ kheo nên thường xuyên tu tập phương tiện thiền tư để cho nội tâm được tĩnh lặng.”</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như Kinh quán sát, cũng vậy, cho đến Kinh Tác chúng, gồm 12, cũng cần diễn rộng.</p>
-<span class="kinh-cite">SA 67 - T99 0017c11–0018a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa67/vi/tue_sy-thang" target="_blank" rel="noopener">sa67/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 67 - T99 0017c11–0018a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa67/vi/tue_sy-thang" target="_blank" rel="noopener">sa67/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tâm lặng thì mới thấy rõ. Thiền ở đây là điều kiện để nhìn thấy sự tập khởi và diệt tận của năm uẩn, không phải mục đích tự thân.

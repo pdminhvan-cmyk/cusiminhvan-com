@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Ai yêu thích sắc, thì cũng yêu thích khổ. Ai yêu thích khổ thì đối với khổ không được giải thoát.</p>
 <p class="viet">“Cũng vậy, ai yêu thích thọ, tưởng, hành và thức, thì cũng yêu thích khổ. Ai yêu thích khổ thì đối với khổ không được giải thoát.</p>
-<span class="kinh-cite">SA 7 - T99 0001c12–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 7 - T99 0001c12–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không yêu thích sắc thì thoát khổ - SA 7 ¶4-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Ư sắc bất ái hỷ giả, tắc bất hỷ ư khổ; bất hỷ ư khổ giả, tắc ư khổ đắc giải thoát. Như thị thọ, tưởng, hành, thức bất ái hỷ giả, tắc bất hỷ ư khổ; bất hỷ ư khổ giả, tắc ư khổ đắc giải thoát.”</p>
 <p class="viet">“Này các Tỳ-kheo, ai không yêu thích sắc, thì sẽ không thích khổ. Ai không yêu thích khổ, thì đối với khổ sẽ được giải thoát.</p>
 <p class="viet">“Cũng vậy, ai không yêu thích thọ, tưởng, hành, thức thì sẽ không thích khổ. Ai không thích khổ, thì đối với khổ sẽ được giải thoát.”</p>
-<span class="kinh-cite">SA 7 - T99 0001c15–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 7 - T99 0001c15–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Kệ tóm tắt:</p>
 <p class="viet">Vô thường và khổ không,<br>Phi ngã, chánh tư duy.<br>Có bốn kinh vô tri,<br>Cùng hỷ lạc nơi sắc.</p>
-<span class="kinh-cite">SA 7 - T99 0001c19–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 7 - T99 0001c19–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

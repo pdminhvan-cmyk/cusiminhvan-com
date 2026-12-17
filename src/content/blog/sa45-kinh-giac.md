@@ -38,28 +38,28 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có năm thọ ấm. Những gì là năm? Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Nếu có những Sa-môn, Bà-la-môn nào thấy có ngã, thì tất cả cũng đều ở nơi năm thọ ấm này mà thấy có ngã. Các Sa-môn, Bà-la-môn thấy sắc là ngã, sắc là khác ngã, hay ngã ở trong sắc, sắc ở trong ngã; thấy thọ, tưởng, hành, thức là ngã, khác ngã, ngã ở trong thức, thức ở trong ngã.</p>
-<span class="kinh-cite">SA 45 - T99 0011b02–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 45 - T99 0011b02–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vô minh, các căn, xúc và cảm thọ - SA 45 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「有五受陰。云何為五？色受陰，受、想、行、識受陰。若諸沙門、婆羅門見有我者，一切皆於此五受陰見我。諸沙門、婆羅門見色是我，色異我，我在色，色在我；見受、想、行、識是我，識異我，我在識，識在我。愚癡無聞凡夫以無明故，見色是我、異我、相在，言我真實不捨；以不捨故，諸根增長；諸根長已，增諸觸；六觸入處所觸故，愚癡無聞凡夫起苦樂覺，從觸入處起。何等為六？謂眼觸入處，耳、鼻、舌、身、意觸入處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu ngũ thọ ấm. Vân hà vi ngũ? Sắc thọ ấm, thọ, tưởng, hành, thức thọ ấm. Nhược chư sa-môn, Bà-la-môn kiến hữu ngã giả, nhất thiết giai ư thử ngũ thọ ấm kiến ngã. Chư sa-môn, Bà-la-môn kiến sắc thị ngã, sắc dị ngã, ngã tại sắc, sắc tại ngã; kiến thọ, tưởng, hành, thức thị ngã, thức dị ngã, ngã tại thức, thức tại ngã. Ngu si vô văn phàm phu dĩ vô minh cố, kiến sắc thị ngã, dị ngã, tương tại, ngôn ngã chân thực bất xả; dĩ bất xả cố, chư căn tăng trưởng; chư căn trường dĩ, tăng chư xúc; lục xúc nhập xử sở xúc cố, ngu si vô văn phàm phu khởi khổ lạc giác, tòng xúc nhập xử khởi. Hà đẳng vi lục? Vị nhãn xúc nhập xử, nhĩ, tỵ, thiệt, thân, ý xúc nhập xử.</p>
 <p class="viet">“Phàm phu ngu si vô học vì vô minh nên thấy sắc là ngã, là khác ngã, hay ở trong nhau và nói ngã là chân thật nên không xả. Vì không xả nên các căn tăng trưởng. Khi các căn đã tăng trưởng rồi, thì sẽ sanh ra các xúc. Do bị xúc chạm bởi sáu xúc nhập xứ, do đó phàm phu ngu si vô học khởi lên cảm giác khổ vui, từ xúc mà nhập xứ khởi lên. Những gì là sáu? Nhãn xúc nhập xứ, nhĩ, tỷ, thiệt, thân và ý xúc nhập xứ.</p>
-<span class="kinh-cite">SA 45 - T99 0011b02–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 45 - T99 0011b02–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vô minh xúc sanh ý tưởng hơn, bằng, kém - SA 45 ¶4</div><div class="kinh-body">
 <p class="han">「如是，比丘！有意界、法界、無明界，愚癡無聞凡夫無明觸故，起有覺、無覺、有無覺、我勝覺、我等覺、我卑覺、我知我見覺。如是知、如是見覺，皆由六觸入故。多聞聖弟子於此六觸入處，捨離無明而生明，不生有覺、無覺、有無覺、勝覺、等覺、卑覺、我知我見覺。如是知、如是見已，先所起無明觸滅，後明觸覺起。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Hữu ý giới, pháp giới, vô minh giới, ngu si vô văn phàm phu vô minh xúc cố, khởi hữu giác, vô giác, hữu vô giác, ngã thắng giác, ngã đẳng giác, ngã ti giác, ngã tri ngã kiến giác. Như thị tri, như thị kiến giác, giai do lục xúc nhập cố. Đa văn thánh đệ tử ư thử lục xúc nhập xử, xả ly vô minh nhi sanh minh, bất sanh hữu giác, vô giác, hữu vô giác, thắng giác, đẳng giác, ti giác, ngã tri ngã kiến giác. Như thị tri, như thị kiến dĩ, tiên sở khởi vô minh xúc diệt, hậu minh xúc giác khởi.”</p>
 <p class="viet">“Như vậy, Tỳ-kheo, có ý giới, pháp giới, vô minh giới. Kẻ phàm phu ngu si vô học, vì vô minh xúc cho nên khởi lên ý tưởng có, ý tưởng không, ý tưởng vừa có vừa không, ý tưởng ta hơn, ý tưởng ta bằng, ý tưởng ta kém, ý tưởng ta biết, ta thấy. Những ý tưởng biết như vậy, những ý tưởng thấy như vậy đều do sáu xúc–nhập xứ mà phát sanh.</p>
-<span class="kinh-cite">SA 45 - T99 0011b11–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 45 - T99 0011b11–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xả vô minh, sanh minh - SA 45 ¶5</div><div class="kinh-body">
 <p class="han">「如是，比丘！有意界、法界、無明界，愚癡無聞凡夫無明觸故，起有覺、無覺、有無覺、我勝覺、我等覺、我卑覺、我知我見覺。如是知、如是見覺，皆由六觸入故。多聞聖弟子於此六觸入處，捨離無明而生明，不生有覺、無覺、有無覺、勝覺、等覺、卑覺、我知我見覺。如是知、如是見已，先所起無明觸滅，後明觸覺起。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Hữu ý giới, pháp giới, vô minh giới, ngu si vô văn phàm phu vô minh xúc cố, khởi hữu giác, vô giác, hữu vô giác, ngã thắng giác, ngã đẳng giác, ngã ti giác, ngã tri ngã kiến giác. Như thị tri, như thị kiến giác, giai do lục xúc nhập cố. Đa văn thánh đệ tử ư thử lục xúc nhập xử, xả ly vô minh nhi sanh minh, bất sanh hữu giác, vô giác, hữu vô giác, thắng giác, đẳng giác, ti giác, ngã tri ngã kiến giác. Như thị tri, như thị kiến dĩ, tiên sở khởi vô minh xúc diệt, hậu minh xúc giác khởi.”</p>
 <p class="viet">“Đa văn Thánh đệ tử đối với sáu xúc–nhập xứ này, xả bỏ vô minh mà sanh minh. Không sanh ra ý tưởng về có, ý tưởng về không, ý tưởng về vừa có vừa không, ý tưởng hơn, ý tưởng bằng, ý tưởng kém, ý tưởng ta biết, ta thấy. Khi đã biết như vậy, đã thấy như vậy rồi, thì những gì do vô minh–xúc khởi lên trước kia sẽ bị diệt và cảm thọ phát sanh do minh xúc sau đó sẽ khởi lên.”</p>
-<span class="kinh-cite">SA 45 - T99 0011b11–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 45 - T99 0011b11–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 45 - T99 0011b19–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 45 - T99 0011b19–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa45/vi/tue_sy-thang" target="_blank" rel="noopener">sa45/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

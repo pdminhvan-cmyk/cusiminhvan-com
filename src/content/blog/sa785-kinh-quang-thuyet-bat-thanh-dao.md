@@ -27,7 +27,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
-<span class="kinh-cite">SA 785 - T99 0203a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 **Khuôn chung của tám chi.** Mỗi chi được trình bày theo cùng một khuôn ba câu:
@@ -47,7 +47,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh chí? Chánh chí có hai loại: Có chánh chí thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có chánh chí thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh chí thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện? Chánh chí giác tri về xuất yếu, giác tri về vô nhuế, giác tri về bất hại; đó gọi là chánh chí thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện.</p>
 <p class="viet">“Thế nào là chánh chí thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo, tâm pháp tương ưng với tư duy vô lậu, phân biệt, tự quyết, ý giải, suy tính, lập y. Đó gọi là chánh chí thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
-<span class="kinh-cite">SA 785 - T99 0203a20–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203a20–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Chánh ngữ, chánh nghiệp, chánh mạng
@@ -58,7 +58,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh ngữ? Chánh ngữ có hai loại: Có loại chánh ngữ thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có loại chánh ngữ thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh ngữ thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành? Lời nói đúng, xa lìa lời nói dối, hai lưỡi, ác khẩu, lời nói thêu dệt. Đó gọi là chánh ngữ thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành.</p>
 <p class="viet">“Thế nào là chánh ngữ thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo, trừ tà mạng, niệm tưởng xa lìa bốn ác hạnh của miệng và các ác hạnh khác của miệng, xa lìa các ác hành ấy; vô lậu, viễn ly, không dính trước, giữ chặt, nhiếp trì không phạm; không vượt qua thời tiết, không vượt qua giới hạn. Đó gọi là chánh ngữ thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
-<span class="kinh-cite">SA 785 - T99 0203b11–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203b11–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh nghiệp - SA 785 ¶12-14</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh nghiệp? Chánh nghiệp có hai loại: Có loại chánh nghiệp thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có loại chánh nghiệp thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh nghiệp thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện? Xa lìa sát, đạo, dâm. Đó gọi là chánh nghiệp thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện.</p>
 <p class="viet">“Thế nào là chánh nghiệp thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo, trừ tà mạng, nhớ đến ba ác hạnh nơi thân và các thứ ác hạnh khác nơi thân; vô lậu, viễn ly, không dính trước, giữ chặt, nhiếp trì không phạm; không vượt qua thời tiết, không vượt qua giới hạn. Đó gọi là chánh nghiệp thuộc về xuất thế gian, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
-<span class="kinh-cite">SA 785 - T99 0203b22–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203b22–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh mạng - SA 785 ¶15-17</div><div class="kinh-body">
@@ -76,7 +76,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh mạng? Chánh mạng có hai loại: Có loại chánh mạng thuộc thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có loại chánh mạng thuộc xuất thế gian của bậc Thánh, vô lậu, bất thủ, hết khổ chân thật, hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh mạng thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện? Tìm cầu y, thực, ngọa cụ, thuốc thang theo bệnh đúng như pháp, chứ chẳng phải không như pháp. Đó gọi là chánh mạng thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện.</p>
 <p class="viet">“Thế nào là chánh mạng thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo; đối với các tà mạng, vô lậu, không thích đắm trước cố thủ, giữ gìn không phạm, không vượt qua thời tiết, không vượt qua giới hạn. Đó gọi là chánh mạng thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
-<span class="kinh-cite">SA 785 - T99 0203c03–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203c03–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Chánh phương tiện, chánh niệm, chánh định
@@ -87,7 +87,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh phương tiện? Chánh phương tiện có hai loại: Có chánh phương tiện thuộc thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có chánh phương tiện thuộc xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh phương tiện thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện? Dục, tinh tấn, phương tiện siêu xuất, xác lập vững chắc, có khả năng tạo tác, tinh tấn, nhiếp thọ tâm pháp, thường không dừng nghỉ. Đó gọi là chánh phương tiện thuộc về thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện.</p>
 <p class="viet">“Thế nào là chánh phương tiện thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo; tâm pháp tương ưng với ức niệm vô lậu, dục, tinh tấn, phương tiện siêu xuất, xác lập vững chắc, có khả năng tạo tác, tinh tấn, nhiếp thọ tâm pháp, thường không dừng nghỉ. Đó gọi là chánh phương tiện thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
-<span class="kinh-cite">SA 785 - T99 0203c13–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203c13–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh niệm - SA 785 ¶21-23</div><div class="kinh-body">
@@ -96,7 +96,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh niệm? Chánh niệm có hai loại: Có chánh niệm thuộc thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có chánh niệm thuộc xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh niệm thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành? Hoặc niệm, hoặc tùy niệm, hoặc trùng niệm, hoặc ức niệm, không quên lãng, không hư. Đó gọi là chánh niệm thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành.</p>
 <p class="viet">“Thế nào là chánh niệm thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo; tâm pháp tương ưng với tư duy vô lậu, hoặc niệm, hoặc tùy niệm, hoặc trùng niệm, hoặc ức niệm, không quên lãng, không hư. Đó gọi là chánh niệm thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
-<span class="kinh-cite">SA 785 - T99 0203c25–0204a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203c25–0204a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh định - SA 785 ¶24-26</div><div class="kinh-body">
@@ -105,7 +105,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="viet">“Thế nào là chánh định? Chánh định có hai: Có chánh định thuộc thế tục, hữu lậu, hữu thủ, chuyển hướng cõi thiện; có chánh định thuộc xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.</p>
 <p class="viet">“Thế nào là chánh định thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành? Tâm trụ không loạn, không động, nhiếp thọ, tĩnh chỉ, chánh định, nhất tâm. Đó gọi là chánh định thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành.</p>
 <p class="viet">“Thế nào là chánh định thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo; tâm pháp tương ưng với tư duy vô lậu, an trụ không loạn không tán, nhiếp thọ, tĩnh chỉ, chánh định, nhất tâm. Đó gọi là chánh định thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.”</p>
-<span class="kinh-cite">SA 785 - T99 0204a05–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0204a05–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -114,7 +114,7 @@ Kinh số 785 thuộc **Tương ưng Đạo** của [Tạp A-hàm](/blog/categor
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 785 - T99 0204a14–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0204a14–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

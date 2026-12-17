@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu để cho suy lường, để cho vọng tưởng sanh khởi, để cho kia sai sử, thì thức duyên níu mà tồn tại. Vì có chỗ duyên níu cho thức trụ nên trong đời vị lai có sanh, lão, tử, ưu, bi, khổ, não và tập hợp thuần một khối khổ lớn như vậy.</p>
-<span class="kinh-cite">SA 359 - T99 0100a24–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 359 - T99 0100a24–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không suy lường thì khối khổ diệt - SA 359 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「若思量、若妄想生，彼使攀緣識住；有攀緣識住故，有未來世生、老、病、死、憂、悲、惱、苦。如是純大苦聚集。若不思量、不妄想，無使無攀緣識住；無攀緣識住故，於未來世生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược tư lượng, nhược vọng tưởng sanh, bỉ sử phan duyên thức trú; hữu phan duyên thức trú cố, hữu vị lai thế sanh, lão, bệnh, tử, ưu, bi, não, khổ. Như thị thuần đại khổ tụ tập. Nhược bất tư lượng, bất vọng tưởng, vô sử vô phan duyên thức trú; vô phan duyên thức trú cố, ư vị lai thế sanh, lão, bệnh, tử, ưu, bi, não, khổ diệt, như thị thuần đại khổ tụ diệt.”</p>
 <p class="viet">“Nếu không suy lường, không vọng tưởng, không để cho kia sai sử thì thức không có chỗ duyên níu mà tồn tại. Vì thức không có chỗ duyên níu mà tồn tại nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai đều bị diệt và thuần một khối khổ lớn như vậy bị diệt.”</p>
-<span class="kinh-cite">SA 359 - T99 0100a24–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 359 - T99 0100a24–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 359 - T99 0100a29–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 359 - T99 0100a29–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

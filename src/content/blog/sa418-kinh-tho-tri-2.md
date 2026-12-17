@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Các ông có thọ trì những gì mà Ta đã dạy về bốn Thánh đế không?”</p>
 <p class="viet">Khi ấy có Tỳ-kheo từ chỗ ngồi đứng dậy, sửa lại y phục, vì Phật mà làm lễ, rồi chắp tay bạch Phật:</p>
 <p class="viet">“Thưa vâng Thế Tôn, những gì mà Thế Tôn đã dạy về bốn Thánh đế, con đều đã thọ trì. Bốn đế là gì? Như Thế Tôn đã dạy là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, con cũng đều đã thọ trì.”</p>
-<span class="kinh-cite">SA 418 - T99 0110c14–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa418/vi/tue_sy-thang" target="_blank" rel="noopener">sa418/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 418 - T99 0110c14–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa418/vi/tue_sy-thang" target="_blank" rel="noopener">sa418/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không thể lập bốn Đế khác - SA 418 ¶5-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Như những gì mà Ta đã dạy về bốn Thánh đế, ngươi đều đã thọ trì.</p>
 <p class="viet">“Này các Tỳ-kheo, nếu có Sa-môn, Bà-la-môn nào nói như vầy: ‘Như những gì mà Sa-môn Cù-đàm đã nói về Khổ Thánh đế, ta sẽ bỏ đi và sẽ lập lại Khổ Thánh đế khác.’ Điều đó chỉ có trên ngôn thuyết, nếu gạn hỏi đến thì họ sẽ không biết và càng làm tăng thêm sự nghi hoặc, vì đó không phải là cảnh giới. ‘Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế này ta sẽ bỏ đi, rồi sẽ lập lại bốn Thánh đế khác.’ Điều đó cũng chỉ có trên ngôn thuyết, nếu gạn hỏi đến thì họ chẳng biết và càng tăng thêm nghi hoặc cho họ, vì đó không phải là cảnh giới của họ.</p>
 <p class="viet">“Cho nên, Tỳ-kheo đối với bốn Thánh đế nếu chưa được hiện quán thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 418 - T99 0110c19–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa418/vi/tue_sy-thang" target="_blank" rel="noopener">sa418/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 418 - T99 0110c19–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa418/vi/tue_sy-thang" target="_blank" rel="noopener">sa418/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 418 - T99 0110c28–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa418/vi/tue_sy-thang" target="_blank" rel="noopener">sa418/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 418 - T99 0110c28–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa418/vi/tue_sy-thang" target="_blank" rel="noopener">sa418/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

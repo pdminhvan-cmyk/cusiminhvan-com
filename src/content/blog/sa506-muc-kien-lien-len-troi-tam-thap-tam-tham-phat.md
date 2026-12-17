@@ -45,7 +45,7 @@ Kinh mở đầu khi Phật vắng mặt ở cõi người:
 <p class="viet">Tôn giả Đại Mục-kiền-liên đáp:</p>
 <p class="viet">“Tôi nghe Thế Tôn đang ở trên tảng đá mềm xốp màu xám, tại cõi trời Tam thập tam, cách cây Ba-lê-da-đa-la, loại cây đàn hương Câu-tỳ-đà-la, không xa. Phật an cư ở đó để thuyết pháp cho mẫu thân và chư Thiên cõi trời Tam thập tam.”</p>
 <p class="viet">Sau khi nghe Tôn giả Đại Mục-kiền-liên nói như vậy, tất cả bốn chúng đều tùy hỷ, hoan hỷ, đứng dậy làm lễ mà lui.</p>
-<span class="kinh-cite">SA 506 - T99 0134a08–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134a08–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Bốn chúng nhớ Phật
@@ -57,7 +57,7 @@ Ba tháng trôi qua, bốn chúng không giấu nỗi nhớ:
 <p class="viet">Bấy giờ bốn chúng đã qua ba tháng an cư, lại cùng nhau đến chỗ Tôn giả Đại Mục-kiền-liên, cúi đầu lễ dưới chân Tôn giả, rồi ngồi lui qua một bên. Bấy giờ, Tôn giả Đại Mục-kiền-liên vì bốn chúng mà nói pháp, khai thị, chỉ giáo, khích lệ, khiến cho hoan hỷ. Sau khi khai thị, chỉ giáo, khích lệ, khiến cho hoan hỷ, Tôn giả ngồi im. Khi ấy, bốn chúng từ chỗ ngồi đứng dậy, đảnh lễ và thưa với Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Tôn giả Đại Mục-kiền-liên nên biết, chúng tôi không được gặp Đức Thế Tôn đã lâu, lòng rất khao khát muốn gặp Đức Thế Tôn. Xin Tôn giả Đại Mục-kiền-liên nếu không mệt mỏi, hãy vì chúng tôi mà lên cõi trời Tam thập tam, thay cho chúng tôi hầu thăm Đức Thế Tôn, có được ít bệnh ít não, đi đứng an lạc, nhẹ nhàng không? Và Tôn giả bạch với Đức Thế Tôn là bốn chúng ở Diêm-phù-đề mong muốn gặp Thế Tôn, nhưng vì không có thần lực để bay lên cõi trời Tam thập tam kính lễ Đức Thế Tôn được, còn trời Tam thập tam vì có thần lực nên họ đi xuống nhân gian! Cúi xin Đức Thế Tôn rủ lòng thương xót trở lại cõi Diêm-phù-đề.”</p>
 <p class="viet">Tôn giả Mục-kiền-liên im lặng nhận lời. Khi bốn chúng biết Tôn giả Đại Mục-kiền-liên đã im lặng nhận lời rồi, thì mỗi người từ chỗ ngồi đứng dậy làm lễ ra về.</p>
-<span class="kinh-cite">SA 506 - T99 0134a17–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134a17–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời nhờ cậy rất mộc mạc: "nếu không mệt mỏi". Tôn giả im lặng nhận lời.
@@ -72,7 +72,7 @@ Tôn giả Mục-kiền-liên đến nơi Phật đang thuyết pháp:
 <p class="viet">Bấy giờ, Đức Thế Tôn đang thuyết pháp với vô lượng quyến thuộc của Thiên chúng cõi trời Tam thập tam đang vây quanh. Tôn giả Mục-kiền-liên vừa trông thấy Đức Thế Tôn, liền hân hoan vui mừng, nghĩ rằng: ‘Nay Thế Tôn thuyết pháp cho đại chúng chư Thiên đang vây quanh, không khác gì chúng hội ở cõi Diêm-phù-đề.’</p>
 <p class="viet">Khi ấy, Thế Tôn biết được ý nghĩ trong tâm của Tôn giả Đại Mục-kiền-liên, bèn nói với Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Này Đại Mục-kiền-liên, không phải là vì tự lực, mà khi Ta muốn thuyết pháp cho chư Thiên thì chư Thiên kia liền vân tập đến và muốn khiến cho họ đi, thì họ lập tức trở về. Chư Thiên kia theo tâm Ta mà đến, tùy tâm Ta mà đi.”</p>
-<span class="kinh-cite">SA 506 - T99 0134b02–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134b02–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Bất hoại tịnh
@@ -90,7 +90,7 @@ Tôn giả hỏi về nhân duyên của chư Thiên trong hội:
 <p class="viet">“Đúng vậy, đúng vậy! Thưa Tôn giả Đại Mục-kiền-liên, trong chúng hội chư Thiên ở đây, tất cả đều từ đời trước đã từng nghe Chánh pháp, đã chứng đắc bất hoại tịnh đối với Phật, bất hoại tịnh đối với Pháp, Tăng và thành tựu Thánh giới, nên khi thân hoại mạng chung lại sanh đến cõi này.”</p>
 <p class="viet">Lúc đó có một Tỳ-kheo, thấy Thế Tôn và Tôn giả Đại Mục-kiền-liên cùng Đế Thích trao đổi những lời tốt đẹp, Tỳ-kheo ấy nói với Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Đúng vậy, đúng vậy, thưa Tôn giả Đại Mục-kiền-liên, chư Thiên đến trong pháp hội này đều là những người từ đời trước đã từng nghe chánh pháp, đã chứng đắc bất hoại tịnh đối với Phật, Pháp, Tăng và thành tựu Thánh giới, sau khi thân hoại mạng chung lại sanh đến cõi này.”</p>
-<span class="kinh-cite">SA 506 - T99 0134b13–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134b13–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Chư Thiên tự nói
@@ -109,7 +109,7 @@ Các Thiên tử lần lượt đứng dậy:
 <p class="viet">Có vị nói:</p>
 <p class="viet">“Đã thành tựu được Thánh giới, nên lại sanh đến cõi này.”</p>
 <p class="viet">Vô lượng ngàn số chư Thiên như vậy, đến trước Thế Tôn mỗi người tự ký thuyết là đã đạt được pháp Tu-đà-hoàn, tất cả ở trước Phật liền biến mất.</p>
-<span class="kinh-cite">SA 506 - T99 0134b29–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134b29–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mỗi vị nói một điều: tin Phật, tin Pháp, tin Tăng, giữ Thánh giới. Bốn điều nghe đơn giản, nhưng kinh xem đó là nền của Tu-đà-hoàn.
@@ -127,7 +127,7 @@ Tôn giả chuyển lời hỏi thăm của bốn chúng:
 <p class="viet">“Ngươi hãy trở về nói với người cõi Diêm-phù-đề rằng: Sau bảy ngày nữa Thế Tôn sẽ từ cõi trời Tam thập tam trở lại cõi Diêm-phù-đề, dưới cây Ưu-đàm-bát, phía bên ngoài cổng ngoài của thành Tăng-ca-xá.”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên vâng lời dạy Thế Tôn, liền nhập chánh định trong khoảnh khắc, như lực sĩ co duỗi cánh tay, từ cõi trời Tam thập tam biến mất, hiện đến Diêm-phù-đề, báo với bốn chúng:</p>
 <p class="viet">“Các người nên biết, sau bảy ngày nữa Thế Tôn sẽ từ cõi trời Tam thập tam trở lại cõi Diêm-phù-đề, dưới cây Ưu-đàm-bát, phía bên ngoài cổng ngoài của thành Tăng-ca-xá.”</p>
-<span class="kinh-cite">SA 506 - T99 0134c06–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134c06–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Phật trở về
@@ -136,7 +136,7 @@ Tôn giả chuyển lời hỏi thăm của bốn chúng:
 <p class="han">如期七日，世尊從三十三天下閻浮提僧迦舍城優曇鉢樹下，天龍鬼神，乃至梵天，悉從來下，即於此時，名此會名天下處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như kỳ thất nhật, Thế Tôn tòng Tam thập tam thiên hạ Diêm-phù-đề tăng ca xá thành ưu đàm bát thụ hạ, thiên long quỷ thần, nãi chí phạn thiên, tất tòng lai hạ, tức ư thử thời, danh thử hội danh thiên hạ xử.</p>
 <p class="viet">Đúng như bảy ngày đã hẹn, Đức Thế Tôn từ cõi trời Tam thập tam trở lại Diêm-phù-đề, dưới cây Ưu-đàm-bát, phía bên ngoài cổng ngoài của thành Tăng-ca-xá. Thiên long, Quỷ thần cho đến Phạm thiên, đều theo Thế Tôn xuống nơi này. Ngay lúc ấy, gọi hội này là chỗ trời xuống.</p>
-<span class="kinh-cite">SA 506 - T99 0134c20–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 506 - T99 0134c20–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa506/vi/tue_sy-thang" target="_blank" rel="noopener">sa506/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Giống như nước sông phát xuất từ khe núi, nước sâu chảy xiết, dòng nước cuồn cuộn cuốn trôi tất cả những vật chìm nổi. Hai bên bờ sông mọc um tùm nhiều loại cỏ cây, bị dòng nước lớn cuốn rạp cả hai bên bờ. Nhiều người lội qua, số lớn bị nước cuốn trôi, theo dòng chìm đắm; gặp sóng đẩy vào gần bờ, dùng tay chộp lấy cỏ cây, nhưng cây cỏ lại bị đứt và trở lại theo dòng nước cuốn trôi.</p>
-<span class="kinh-cite">SA 268 - T99 0070a13–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 268 - T99 0070a13–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phàm phu chấp năm uẩn - SA 268 ¶3</div><div class="kinh-body">
 <p class="han">「如是，比丘！若凡愚眾生不如實知色、色集、色滅、色味、色患、色離，不如實知故，樂著於色，言色是我，彼色隨斷。如是不如實知受、想、行、識、識集、識滅、識味、識患、識離，不如實知故，樂著於識，言識是我，識復隨斷。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Nhược phàm ngu chúng sanh bất như thực tri sắc, sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly, bất như thực tri cố, lạc trước ư sắc, ngôn sắc thị ngã, bỉ sắc tùy đoạn. Như thị bất như thực tri thọ, tưởng, hành, thức, thức tập, thức diệt, thức vị, thức hoạn, thức ly, bất như thực tri cố, lạc trước ư thức, ngôn thức thị ngã, thức phục tùy đoạn.</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, nếu chúng sanh phàm phu ngu muội nào không biết như thật về sắc, về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc; và vì không biết như thật nên đắm nhiễm sắc, ở nơi sắc, nói sắc là ngã, nhưng rồi sắc kia theo đó mà đoạn. Cũng vậy, không biết như thật về thọ, tưởng, hành, thức,… về sự tập khởi của thức, về sự diệt tận của thức, về vị ngọt của thức, về sự tai hại của thức, về sự xuất ly thức. Vì không biết như thật nên đắm nhiễm thức, nói thức là ngã, nhưng rồi thức kia lại theo đó mà đoạn.</p>
-<span class="kinh-cite">SA 268 - T99 0070a17–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 268 - T99 0070a17–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử không đắm nhiễm - SA 268 ¶4</div><div class="kinh-body">
 <p class="han">「若多聞聖弟子如實知色、色集、色滅、色味、色患、色離，如實知故，不樂著於色。如實知受、想、行、識、識集、識滅、識味、識患、識離，如實知故，不樂著識，不樂著故。如是自知，得般涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược đa văn thánh đệ tử như thực tri sắc, sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly, như thực tri cố, bất lạc trước ư sắc. Như thực tri thọ, tưởng, hành, thức, thức tập, thức diệt, thức vị, thức hoạn, thức ly, như thực tri cố, bất lạc trước thức, bất lạc trước cố. Như thị tự tri, đắc bát-niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử biết như thật về sắc, về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc; và vì đã biết như thật nên không đắm nhiễm sắc. Biết như thật về thọ, tưởng, hành, thức; về sự tập khởi của thọ, tưởng, hành, thức, về sự diệt tận của thọ, tưởng, hành, thức, về vị ngọt của thọ, tưởng, hành, thức, về sự tai hại của thọ, tưởng, hành, thức, về sự xuất ly thọ, tưởng, hành, thức; biết như thật nên không đắm nhiễm thọ, tưởng, hành, thức. Không đắm nhiễm nên như vậy tự biết chứng đắc Bát-niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 268 - T99 0070a22–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 268 - T99 0070a22–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，時諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, thời chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 268 - T99 0070a27–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 268 - T99 0070a27–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa268/vi/tue_sy-thang" target="_blank" rel="noopener">sa268/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

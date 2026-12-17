@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Địa thần, hư không thiên,<br>Thiên tử Tam thập tam;<br>Ánh sáng ắt bị che,<br>Cho nên gọi là Phật.</p>
 <p class="viet">Qua bờ sanh tử hữu,<br>Siêu việt vượt mọi loài;<br>Mềm mỏng khéo điều phục,<br>Chánh giác đệ nhất giác;<br>Đoạn tận mọi kết phược,<br>Hàng phục các ngoại đạo;<br>Đập tan bọn ma oán,<br>Đắc Vô thượng Chánh giác;<br>Lìa trần diệt các cấu:<br>Cho nên con cúi lạy.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ khen ngợi, các Tỳ-kheo lắng nghe những lời này, tất cả đều hoan hỷ.</p>
-<span class="kinh-cite">SA 993 - T99 0259a05–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa993/vi/tue_sy-thang" target="_blank" rel="noopener">sa993/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 993 - T99 0259a05–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa993/vi/tue_sy-thang" target="_blank" rel="noopener">sa993/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA994 - Tôn giả Bà-kỳ-xá bệnh nặng
@@ -216,7 +216,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nói kệ Vô thượng này;</p>
 <p class="viet">Sau đó Bát-niết-bàn,</p>
 <p class="viet">Tất cả nên kính lễ.</p>
-<span class="kinh-cite">SA 994 - T99 0259c07–0260c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 994 - T99 0259c07–0260c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa994/vi/tue_sy-thang" target="_blank" rel="noopener">sa994/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả Bà-kỳ-xá bệnh nặng ở giảng đường Lộc tử mẫu, nhờ Tôn giả Phú-lân-ni thưa với Thế Tôn. Kinh kết bằng những bài kệ, trong đó vị ấy được xưng là con sanh từ pháp Phật, nói kệ vô thượng rồi Bát-niết-bàn.
@@ -237,7 +237,7 @@ Tôn giả Bà-kỳ-xá bệnh nặng ở giảng đường Lộc tử mẫu, nh
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 996 - T99 0261a14–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa996/vi/tue_sy-thang" target="_blank" rel="noopener">sa996/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 996 - T99 0261a14–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa996/vi/tue_sy-thang" target="_blank" rel="noopener">sa996/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA997 - Kinh Công Đức Tăng Trưởng (<span class="han">修福增</span>)
@@ -256,7 +256,7 @@ Tôn giả Bà-kỳ-xá bệnh nặng ở giảng đường Lộc tử mẫu, nh
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 997 - T99 0261b01–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa997/vi/tue_sy-thang" target="_blank" rel="noopener">sa997/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 997 - T99 0261b01–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa997/vi/tue_sy-thang" target="_blank" rel="noopener">sa997/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Danh sách việc làm trong kinh rất gần với hoạt động thiện nguyện ngày nay: trồng cây xanh, làm cầu cho vùng khó khăn, khoan giếng nước sạch. Đó đều là việc tạo lợi ích lâu dài cho nhiều người.
@@ -275,7 +275,7 @@ Danh sách việc làm trong kinh rất gần với hoạt động thiện nguy�
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 998 - T99 0261b18–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa998/vi/tue_sy-thang" target="_blank" rel="noopener">sa998/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 998 - T99 0261b18–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa998/vi/tue_sy-thang" target="_blank" rel="noopener">sa998/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA999 - Kinh Hoan Hỷ (<span class="han">生歡喜</span>)
@@ -309,7 +309,7 @@ Danh sách việc làm trong kinh rất gần với hoạt động thiện nguy�
 <p class="viet">“Người kia vâng theo lệnh vua, đến nước lân cận, gom góp tài vật, phân nửa cho vào kho, phân nửa để lại cho nước đó thí ân, làm phước.</p>
 <p class="viet">“Trước kia con trường kỳ thí ân, làm phước như vậy, nên luôn luôn được phước báo khả ái, khả niệm, khả ý, thường hưởng được khoái lạc không cùng tận. Do phước nghiệp này cùng với quả phước báo phước, tất cả đều dồn vào nhóm công đức lớn. Ví như năm con sông lớn hợp thành một dòng, đó là sông Hằng, Da-bố-na, Tát-la-do, Y-la-bạt-đề, Ma-hê. Năm con sông này hợp thành một dòng như vậy mà không ai có thể đo lường số lượng trăm, ngàn, vạn, ức đấu hộc nước sông kia. Nước của con sông lớn này trở thành một khối lượng nước lớn. Quả báo của các công đức đã làm của con cũng như vậy, không thể đo lường, tất cả đều nhập vào nhóm công đức lớn.”</p>
 <p class="viet">Thiên tử Tất-bề-lê nghe những gì Phật dạy, hoan hỷ, tùy hỷ lễ Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 999 - T99 0261c06–0262b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa999/vi/tue_sy-thang" target="_blank" rel="noopener">sa999/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 999 - T99 0261c06–0262b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa999/vi/tue_sy-thang" target="_blank" rel="noopener">sa999/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng tôi có điều muốn hỏi, Tôn giả có rảnh thì giờ giải đáp cho không?”</p>
 <p class="viet">Tôn giả Phù-di bảo các xuất gia ngoại đạo:</p>
 <p class="viet">“Tùy theo những gì các vị hỏi, tôi sẽ trả lời các vị.”</p>
-<span class="kinh-cite">SA 343 - T99 0093b25–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 343 - T99 0093b25–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn câu hỏi về nguồn gốc khổ lạc - SA 343 ¶5-12</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Khổ lạc có phải là chẳng phải vừa tự vừa tha nhân tác, mà vô nhân tạo không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Khổ lạc là chẳng vừa tự vừa tha nhân tác, mà vô nhân tạo, những điều này Đức Thế Tôn bảo ‘Ta không khẳng định.’”</p>
-<span class="kinh-cite">SA 343 - T99 0093c02–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 343 - T99 0093c02–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khổ lạc sanh từ duyên khởi - SA 343 ¶13-15</div><div class="kinh-body">
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Phù-di đáp:</p>
 <p class="viet">“Này chúng xuất gia ngoại đạo, Đức Thế Tôn bảo khổ lạc được sanh ra từ duyên khởi.”</p>
 <p class="viet">Lúc ấy chúng xuất gia ngoại đạo nghe những gì Tôn giả Phù-di nói, tâm không hoan hỷ, chỉ trích, rồi bỏ ra đi.</p>
-<span class="kinh-cite">SA 343 - T99 0093c09–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 343 - T99 0093c09–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất xác nhận: khổ lạc duyên xúc - SA 343 ¶16-20</div><div class="kinh-body">
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Tôn giả Phù-di, những điều thầy nói là đúng như lời Phật dạy, không hủy báng Như Lai, nói như những gì Phật đã nói, nói như pháp, pháp hành, pháp thuyết, không bị những người khác nhân nơi luận nghĩa, mà đến cật vấn, quở trách. Vì sao? Vì Đức Thế Tôn dạy khổ lạc được sanh ra từ duyên khởi.</p>
 <p class="viet">“Tôn giả Phù-di, những gì các Sa-môn, Bà-la-môn kia hỏi về khổ lạc là do tự tác, điều này cũng sanh ra từ duyên khởi. Nếu bảo rằng chúng không sanh ra từ duyên khởi, điều này không thể có được. Khổ lạc là do tha nhân tác, do tự tha tác, cũng chẳng phải do tự chẳng phải do tha tác, hay bảo là vô duyên tạo, chúng cũng đều sanh ra từ duyên khởi. Nếu bảo không phải sanh ra từ duyên khởi, điều này không thể có được.</p>
 <p class="viet">“Tôn giả Phù-di, những gì mà các Sa-môn, Bà-la-môn kia nói về khổ lạc là do tự tác, chúng cũng duyên xúc mà sanh ra; nếu bảo là chúng không sanh ra từ xúc, điều này không thể có được. Khổ lạc là do tha tạo, là do tự tha nhân tác, do tự tha tác, cũng chẳng phải do tự chẳng phải do tha tác, vô nhân tác, chúng cũng duyên vào xúc mà sanh ra. Nếu bảo không phải sanh ra từ xúc, điều này không thể có được.”</p>
-<span class="kinh-cite">SA 343 - T99 0093c15–0094a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 343 - T99 0093c15–0094a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan bạch Phật, Phật khen Xá-lợi-phất - SA 343 ¶21-24</div><div class="kinh-body">
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! A-nan, Tôn giả Xá-lợi-phất có người đến hỏi, đã có thể tùy thời mà đáp. Lành thay! Vì Xá-lợi-phất là người có trí ứng phó kịp thời, nên có người đến hỏi, liền có thể tùy thời mà giải đáp. Hàng Thanh văn của Ta nếu gặp có người hỏi, thì cũng nên tùy thời mà đáp như cách Xá-lợi-phất đã nói.</p>
 <p class="viet">“Này A-nan, trước đây khi Ta ở trong núi tại Tiên nhân trú xứ, thành Vương xá, bấy giờ có chúng xuất gia ngoại đạo đã đem ý vị như vậy, văn cú như vậy, nghĩa lý như vậy đến hỏi Ta. Ta vì họ mà đem ý vị thế này, văn cú thế này, nghĩa lý thế này nói cho họ, giống như những gì Tôn giả Xá-lợi-phất đã nói.</p>
 <p class="viet">“A-nan, nếu các Sa-môn, Bà-la-môn cho rằng khổ lạc là do tự tác, Ta liền đến hỏi họ: ‘Thật sự các vị có nói khổ lạc là do tự tác không?’ Họ đáp: ‘Tôi nói như vậy’ Ta liền nói với họ: ‘Các vị có thể chấp chặt lấy nghĩa này cho đây là chân thật, còn những gì khác đều là ngu dối. Ta không chấp nhận như vậy. Vì sao? Vì Ta nói sự sanh khởi của khổ lạc khác hẳn với điều này.’ Nếu họ hỏi Ta: ‘Cù-đàm nói sự sanh khởi của khổ lạc là khác như thế nào?’ Ta đáp: ‘Khổ lạc sanh ra từ duyên khởi.’ Cũng vậy nếu họ nói: ‘Khổ lạc là do tha nhân tác, do tự tha tác, chẳng phải do tự, chẳng phải do tha, vô nhân tạo, Ta cũng đến chỗ họ nói như trên.’”</p>
-<span class="kinh-cite">SA 343 - T99 0094a05–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 343 - T99 0094a05–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-nan bạch Phật:</p>
 <p class="viet">“Như nghĩa lý Thế Tôn vừa nói, con đã hiểu. Có sanh nên có già chết, chẳng phải duyên nào khác mà có sanh nên có già chết. Cho đến vì vô minh nên có hành, chẳng phải duyên nào khác mà có vô minh nên có hành. Nếu vô minh diệt thì hành diệt, cho đến sanh diệt thì già, bệnh, chết, ưu, bi, khổ, não cũng diệt; và thuần một khối khổ lớn diệt.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 343 - T99 0094a24–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 343 - T99 0094a24–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa343/vi/tue_sy-thang" target="_blank" rel="noopener">sa343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

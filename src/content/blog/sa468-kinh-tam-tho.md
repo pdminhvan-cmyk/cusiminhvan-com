@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả La-hầu-la đi đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, biết cái gì, thấy cái gì, để ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn?”</p>
-<span class="kinh-cite">SA 468 - T99 0119b12–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 468 - T99 0119b12–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba thọ và ba kết sử - SA 468 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tôn giả La-hầu-la:</p>
 <p class="viet">“Có ba thứ thọ, đó là khổ thọ, lạc thọ, không khổ không lạc thọ. Khi quán sát lạc thọ, vì muốn dứt trừ tham sử đối lạc thọ, nên ở nơi Ta mà tu phạm hạnh; vì muốn dứt trừ sân nhuế sử đối với khổ thọ, nên ở nơi Ta mà tu phạm hạnh; vì muốn dứt trừ ngu si sử đối với bất khổ bất lạc thọ, nên ở nơi Ta mà tu phạm hạnh.</p>
 <p class="viet">“Này La hầu la, nếu Tỳ-kheo nào đối với kết sử tham nơi lạc thọ đã dứt trừ, đã biết; đối với kết sử sân nhuế nơi khổ thọ đã dứt trừ, đã biết; và đối với kết sử si nơi bất khổ bất lạc thọ đã dứt trừ, đã biết, thì đó gọi là Tỳ-kheo đã đoạn trừ ái dục, bứt các kết buộc, diệt kiêu mạn, đến tột cùng của mé khổ.”</p>
-<span class="kinh-cite">SA 468 - T99 0119b15–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 468 - T99 0119b15–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về các thọ - SA 468 ¶5-9</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thọ không vui không khổ,<br>Đấng Chánh Giác đã nói,<br>Nếu không khéo quán sát,<br>Quyết không qua bờ kia.</p>
 <p class="viet">Tỳ-kheo cần tinh tấn,<br>Chánh tri không động chuyển,<br>Như tất cả thọ nàyï,<br>Người trí thường hiểu biết.</p>
 <p class="viet">Người hiểu biết các thọ,<br>Hiện tại hết các lậu,<br>Người trí sáng mạng chung,<br>Không rơi vào các số,<br>Các số đã dứt tuyệt,<br>Thường nhập Niết-bàn lạc.</p>
-<span class="kinh-cite">SA 468 - T99 0119b22–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 468 - T99 0119b22–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả La-hầu-la văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 468 - T99 0119c04–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 468 - T99 0119c04–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

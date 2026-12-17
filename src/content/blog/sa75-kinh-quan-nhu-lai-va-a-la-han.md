@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có năm thọ ấm. Ðó là, sắc thọ ấm. Này Tỳ kheo, đối với sắc nhàm tởm, ly dục, tịch diệt, không làm sanh khởi, giải thoát. Ðó gọi là Như Lai Ứng Ðẳng Chánh Giác. Cũng vậy, thọ, tưởng, hành, thức; nhàm tởm, ly dục, tịch diệt, không làm sanh khởi, giải thóat. Ðó gọi là Như Lai Ứng Ðẳng Chánh Giác.</p>
 <p class="viet">“Lại nữa, Tỳ kheo, đối với sắc nhàm tởm, ly dục, tịch diệt, không làm sanh khởi, giải thóat. Ðó gọi là A-la-hán tuệ giải thoát. Cũng vậy, thọ, tưởng, hành, thức; nhàm tởm, ly dục, tịch diệt, không làm sanh khởi, giải thóat. Ðó gọi là A-la-hán tuệ giải thoát.</p>
 <p class="viet">“Này Tỳ kheo, Như Lai Ứng Ðẳng Chánh Giác và A-la-hán tuệ giải thóat có sự sai biệt nào?”</p>
-<span class="kinh-cite">SA 75 - T99 0019b22–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 75 - T99 0019b22–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 75 ¶5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo bạch Phật: “Như Lai vi pháp căn, vi pháp nhãn, vi pháp y, duy nguyện Thế Tôn vi chư Tỳ-kheo quảng thuyết thử nghĩa, chư Tỳ-kheo văn dĩ, đương thọ phụng hành.”</p>
 <p class="viet">Các Tỳ kheo bạch Phật:</p>
 <p class="viet">“Như Lai là gốc của pháp, là con mắt của pháp, là nơi nương tựa của pháp. Cúi xin Ðức Thế Tôn vì các Tỳ kheo mà nói rộng nghĩa này, các Tỳ kheo sau khi nghe xong sẽ thực hành theo.”</p>
-<span class="kinh-cite">SA 75 - T99 0019b29–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 75 - T99 0019b29–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như Lai là người tự giác ngộ và mở đường - SA 75 ¶6-7</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ kheo:</p>
 <p class="viet">“Hãy lắng nghe, và suy nghĩ kỹ, Ta sẽ vì các ngươi mà nói.</p>
 <p class="viet">“Như Lai Ứng Ðẳng Chánh Giác chưa từng nghe pháp nhưng có thể tự mình giác ngộ pháp, tự thông đạt Vô thượng Bồ đề, rồi để giác ngộ cho hàng Thinh văn trong đời vị lai, mà pháp đó là, bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác, tám Thánh đạo. Này các Tỳ kheo, đó gọi là Như Lai Ứng Ðẳng Chánh Giác đạt được những gì chưa đạt, được những cái lợi chưa từng được lợi, biết đạo, phân biệt đạo, nói đạo, thông suốt đạo; lại có thể thành tựu cho các Thinh văn, truyền dạy, răn bảo; như vậy mà thuận theo thiện pháp, hoan hỷ thiện pháp. Ðó gọi là sự sai biệt giữa Như Lai và A-la-hán.”</p>
-<span class="kinh-cite">SA 75 - T99 0019c02–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 75 - T99 0019c02–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 75 - T99 0019c10–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 75 - T99 0019c10–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa75/vi/tue_sy-thang" target="_blank" rel="noopener">sa75/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

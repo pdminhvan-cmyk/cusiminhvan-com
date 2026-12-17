@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh thuyết về vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường, tám kinh cũng dạy như trên vậy.</p>
 <p class="viet">Như tám kinh dạy về chánh kiến, trong mỗi một kinh của tám kinh dạy về chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định cũng dạy như trên.</p>
 <p class="viet">Như sáu mươi bốn kinh dạy về nên đoạn trừ, trong mỗi một kinh của sáu mươi bốn kinh dạy về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 183 - T99 0047c12–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa183/vi/tue_sy-thang" target="_blank" rel="noopener">sa183/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 183 - T99 0047c12–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa183/vi/tue_sy-thang" target="_blank" rel="noopener">sa183/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA184 - Kinh Khổ Tập Tận Đạo (<span class="han">（一八四）</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh dạy về vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường, tám kinh cũng thuyết như trên vậy.</p>
 <p class="viet">Như tám kinh dạy về Khổ-Tập-Tận-Đạo, trong mỗi một kinh của tám kinh dạy về khổ tận đạo lạc, phi tận đạo lạc tận đạo cũng thuyết như trên vậy.</p>
 <p class="viet">Như ba mươi hai kinh dạy về nên đoạn trừ, thì trong mỗi một kinh của ba mươi hai kinh dạy về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 184 - T99 0047c29–0048a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa184/vi/tue_sy-thang" target="_blank" rel="noopener">sa184/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 184 - T99 0047c29–0048a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa184/vi/tue_sy-thang" target="_blank" rel="noopener">sa184/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA185 - Kinh Vô Tham Pháp Cú (<span class="han">（一八五）</span>)
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh thuyết về vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường, tám kinh cũng thuyết như trên vậy.</p>
 <p class="viet">Như tám kinh thuyết về nên tu pháp cú không tham, trong mỗi một kinh của tám kinh thuyết về pháp cú chánh cú, các cú không nhuế, không si cũng thuyết như trên vậy.</p>
 <p class="viet">Như hai mươi bốn kinh dạy về nên đoạn trừ, trong mỗi một kinh của hai mươi bốn kinh dạy về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 185 - T99 0048a17–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa185/vi/tue_sy-thang" target="_blank" rel="noopener">sa185/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 185 - T99 0048a17–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa185/vi/tue_sy-thang" target="_blank" rel="noopener">sa185/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA186 - Kinh Chỉ Quán (<span class="han">（一八六）</span>)
@@ -116,7 +116,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cho đến: đoạn trừ quá khứ, vị lai, hiện tại là vô thường, phải tu chỉ quán. Vậy muốn đoạn trừ những pháp nào trong quá khứ, vị lai, hiện tại là vô thường cho đến dứt bặt, để phải tu chỉ quán? Vì muốn đoạn trừ sắc quá khứ, vị lai, hiện tại là vô thường, cho đến khi dứt bặt nên tu chỉ quán. Đối với thọ, tưởng, hành, thức lại cũng như vậy. Cho nên những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng chẳng phải là ngã, chẳng phải khác ngã, chẳng ở trong nhau phải biết như thật. Đối với thọ, tưởng, hành, thức cũng lại như vậy.</p>
 <p class="viet">“Đa văn Thánh đệ tử phải quán như vậy, đối với sắc sẽ sanh ra nhàm chán và đối với thọ, tưởng, hành, thức cũng sanh ra nhàm chán. Vì đã nhàm chán nên sẽ không thích, vì đã không thích nên sẽ được giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 186 - T99 0048b05–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa186/vi/tue_sy-thang" target="_blank" rel="noopener">sa186/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 186 - T99 0048b05–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa186/vi/tue_sy-thang" target="_blank" rel="noopener">sa186/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Danh sách hình ảnh rất dài nhưng cùng một ý: năm uẩn mong manh, không bền, không phải nơi nương tựa. Đọc chậm từng hình ảnh cũng là một cách quán.
@@ -133,7 +133,7 @@ Danh sách hình ảnh rất dài nhưng cùng một ý: năm uẩn mong manh, k
 <p class="viet">Như thành tựu và không thành tựu, đối với biết và không biết, gần và không gần, sáng và không sáng, hiểu và không hiểu, quan sát và không quan sát, suy lường và không suy lường, che giấu và không che giấu, gieo trồng và không gieo trồng, đè nén và không đè nén, che mờ và không che mờ lại cũng như vậy. Biết (tri) như vậy, thức như vậy, hiểu rõ (giải) như vậy, chấp nhận (cho), mong cầu, biện biệt, tiếp xúc, nhận thật lại cũng như vậy.</p>
 <p class="viet">Như tham, đối với nhuế, si, sân, hận, mắng chưởi, chấp chặt, ganh ghét, keo kiệt, lừa dối, không hổ, không thẹn, mạn, mạn mạn, tăng mạn, ngã mạn, tăng thượng mạn, tà mạn, ty mạn, kiêu mạn, buông lung, kiêu căng, cống cao, quanh co, hình thức dối trá, dụ lợi, ác lợi, muốn nhiều, muốn thường không cung kính, miệng ác, tri thức ác, không nhẫn, tham đắm, hạ tham, ác tham; thân kiến, biên kiến, tà kiến, kiến thủ, giới thủ, dục ái, sân nhuế, thùy miên, trạo hối, nghi, hôn túy, quanh quẹo, mạnh bạo, lười biếng, loạn tưởng, nhớ nghĩ không đúng, thân nhơ, không ngay thẳng, không dịu dàng, không khác; tầm cầu dục (dục giác), tầm cầu sân (sân giác), tầm cầu hại, tầm cầu thân thuộc, tầm cầu bờ cõi, tầm cầu nhẹ dễ, tầm cầu yêu nhà người, sầu ưu, não khổ. Đối với những thứ này tất cả cho đến: “bị che mờ, không có khả năng tác chứng sự đoạn diệt sắc. Pháp ấy là pháp nào? Là pháp khổ não, vì khổ não che mờ nên không có khả năng tác chứng sự đoạn diệt sắc, không có khả năng tác chứng sự đoạn diệt thọ, tưởng, hành, thức. Có một pháp không che mờ, nên có khả năng tác chứng sự đoạn diệt sắc và có khả năng tác chứng sự đoạn diệt thọ, tưởng, hành, thức. Pháp ấy là pháp nào? Là pháp khổ não, vì pháp này không che mờ nên có khả năng tác chứng sự đoạn diệt sắc và cũng có khả năng tác chứng sự đoạn diệt thọ, tưởng, hành, thức.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 187 - T99 0048c28–0049a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa187/vi/tue_sy-thang" target="_blank" rel="noopener">sa187/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 187 - T99 0048c28–0049a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa187/vi/tue_sy-thang" target="_blank" rel="noopener">sa187/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

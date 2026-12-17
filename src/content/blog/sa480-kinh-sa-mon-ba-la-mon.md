@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà không biết như thật đối với các thọ; không biết như thật đối với sự tập khởi của thọ, sự diệt tận của thọ, con đường đưa đến sự tập khởi của thọ, con đường đưa đến sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, xuất ly thọ, người này không phải là Sa-môn, không phải là Bà-la-môn, không đồng với Sa-môn, Bà-la-môn, cũng không phải nghĩa Sa-môn, cũng không phải nghĩa Bà-la-môn, ngay trong đời hiện tại không tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 480 - T99 0122a27–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 480 - T99 0122a27–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật về thọ - SA 480 ¶3</div><div class="kinh-body">
 <p class="han">「若沙門、婆羅門於諸受如實知，受集、受滅、受集道跡、受滅道跡、受味、受患、受離如實知者，彼是沙門之沙門、婆羅門之婆羅門，同沙門、同婆羅門，沙門義、婆羅門義，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược sa-môn, Bà-la-môn ư chư thọ như thực tri, thọ tập, thọ diệt, thọ tập đạo tích, thọ diệt đạo tích, thọ vị, thọ hoạn, thọ ly như thực tri giả, bỉ thị sa-môn chi sa-môn, Bà-la-môn chi Bà-la-môn, đồng sa-môn, đồng Bà-la-môn, sa-môn nghĩa, Bà-la-môn nghĩa, hiện pháp tự tri tác chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà biết như thật đối với các thọ; biết như thật đối với sự tập khởi của thọ, sự diệt tận của thọ, con đường đưa đến sự tập khởi của thọ, con đường đưa đến sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, xuất ly thọ, người này là Sa-môn của Sa-môn, Bà-la-môn của Bà-la-môn, đồng với Sa-môn, đồng với Bà-la-môn, đúng nghĩa Sa-môn, đúng nghĩa Bà-la-môn, ngay trong đời hiện tại tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 480 - T99 0122b04–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 480 - T99 0122b04–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như sa-môn, phi sa-môn, như thị sa-môn số, phi sa-môn số diệc như thị.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">“Như Sa-môn, không phải Sa-môn. Cũng vậy, Sa-môn số và không phải Sa-môn số cũng đều như vậy.”</p>
-<span class="kinh-cite">SA 480 - T99 0122b09–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 480 - T99 0122b09–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

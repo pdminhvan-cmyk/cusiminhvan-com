@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi ấy Thiên tử lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn ái ân đời.</p>
 <p class="viet">Sau khi Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1269 - T99 0348c10–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1269/vi/tue_sy-thang" target="_blank" rel="noopener">sa1269/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1269 - T99 0348c10–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1269/vi/tue_sy-thang" target="_blank" rel="noopener">sa1269/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1270 - Kinh Câu-ca-ni (1) (<span class="han">拘迦尼</span>)
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chánh trí, chánh buộc niệm.<br>Không tập cận các khổ,<br>Cùng hòa hợp phi nghĩa.</p>
 <p class="viet">“Khi nói những lời này, Thiên nữ Câu-ca-ni nghe những gì Ta nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Ta, liền biến mất.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1270 - T99 0348c26–0349a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1270/vi/tue_sy-thang" target="_blank" rel="noopener">sa1270/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1270 - T99 0348c26–0349a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1270/vi/tue_sy-thang" target="_blank" rel="noopener">sa1270/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Hán gọi Câu-ca-ni là 光明天女 (Thiên nữ Quang minh), bản Việt dịch là "con gái của Quang minh thiên". Bài giữ nguyên văn.
@@ -108,7 +108,7 @@ Ghi chú bản dịch: bản Hán gọi Câu-ca-ni là 光明天女 (Thiên nữ
 <p class="viet">Chánh trí, chánh buộc niệm.<br>Không tập cận các khổ,<br>Cùng hòa hợp phi nghĩa.</p>
 <p class="viet">“Cho nên Bà-la-môn, nên biết, những điều trong bài kệ này nói là do phi nhân nói, không phải người nói.”</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn kia nghe những gì Phật dạy, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, ra về.</p>
-<span class="kinh-cite">SA 1271 - T99 0349a24–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1271/vi/tue_sy-thang" target="_blank" rel="noopener">sa1271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1271 - T99 0349a24–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1271/vi/tue_sy-thang" target="_blank" rel="noopener">sa1271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1272 - Kinh Câu-ca-ni (2) (<span class="han">拘迦那沙</span>)
@@ -135,7 +135,7 @@ Ghi chú bản dịch: bản Hán gọi Câu-ca-ni là 光明天女 (Thiên nữ
 <p class="viet">Không tập cận các khổ,<br>Cùng hòa hợp phi nghĩa.</p>
 <p class="viet">Thiên nữ Câu-ca-na,<br>Ánh chớp sáng rực rỡ;<br>Kính lễ Phật, Pháp, Tăng,<br>Nói kệ nghĩa lợi ích.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1272 - T99 0349b25–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1272/vi/tue_sy-thang" target="_blank" rel="noopener">sa1272/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1272 - T99 0349b25–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1272/vi/tue_sy-thang" target="_blank" rel="noopener">sa1272/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1273 - Kinh Câu-ca-ni (3) (<span class="han">波純提女</span>)
@@ -164,7 +164,7 @@ Ghi chú bản dịch: bản Hán gọi Câu-ca-ni là 光明天女 (Thiên nữ
 <p class="viet">Không tập cận các khổ,<br>Cùng hòa hợp phi nghĩa.</p>
 <p class="viet">“Thiên nữ kia nghe những gì Ta nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Ta, liền biến mất.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1273 - T99 0349c24–0350a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1273/vi/tue_sy-thang" target="_blank" rel="noopener">sa1273/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1273 - T99 0349c24–0350a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1273/vi/tue_sy-thang" target="_blank" rel="noopener">sa1273/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1274 - Kinh Hai Thiên Nữ (<span class="han">波純提女</span>)
@@ -199,7 +199,7 @@ Ghi chú bản dịch: bản Hán gọi Câu-ca-ni là 光明天女 (Thiên nữ
 <p class="viet">Tâm kia không tạo ác,<br>Và thân, miệng; trong đời<br>Năm dục đều hư vọng,<br>Chánh trí, chánh buộc niệm.</p>
 <p class="viet">Không tập cận các khổ,<br>Cùng hòa hợp phi nghĩa.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ, phụng hành.</p>
-<span class="kinh-cite">SA 1274 - T99 0350a27–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1274/vi/tue_sy-thang" target="_blank" rel="noopener">sa1274/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1274 - T99 0350a27–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1274/vi/tue_sy-thang" target="_blank" rel="noopener">sa1274/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bốn câu kệ ngắn gọn như một "tóm tắt" cả đời sống tu tập: không làm ác bằng thân, miệng, ý; không để ham muốn dẫn dắt; tỉnh táo; tránh xa điều vô ích.

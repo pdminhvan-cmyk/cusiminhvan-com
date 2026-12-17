@@ -41,7 +41,7 @@ Kinh mở đầu bằng công việc của Đà-phiêu và sự bực bội củ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên. Thời, hữu đà phiếu ma la tử, cựu trú Vương Xá thành, điển tri chúng tăng ẩm thực, sàng tọa tùy thứ sai thỉnh, bất lệnh việt thứ. Thời, hữu từ địa Tỳ-kheo, tần tam quá thứ đắc thô thực xử, thực thời tân khổ, tác thị niệm: “Quái tai! Đại khổ! Đà phiếu ma la tử Tỳ-kheo hữu tình cố, dĩ thô thực não ngã, lệnh ngã thực thời cực khổ, ngã đương vân hà vi kỳ tác bất nhiêu ích sự?”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại thành Vương xá, trong vườn Trúc, khu Ca-lan-đà, có Đà-phiêu Ma-la Tử, quê cũ ở thành Vương xá, lo việc Tăng chúng, phân chia thức ăn uống và các vật dụng: giường nằm, chỗ ngồi,… và xếp đặt phiên thứ, sai thỉnh rất chu đáo. Lúc đó, có Tỳ-kheo Từ Địa trải qua ba lần nhận thức ăn thô dở. Trong khi ăn lòng cảm thấy khó chịu, cay đắng nghĩ thầm: “Quái lạ thay! Khổ thay! Tỳ-kheo Đà-phiêu Ma-la Tử chắc cố tình đem thức ăn dở để là xúc não ta, khiến ta khi ăn cảm thấy cực khổ. Ta phải làm sao gây bất lợi cho y mới được?”</p>
-<span class="kinh-cite">SA 1075 - T99 0279c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1075 - T99 0279c15–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Âm mưu vu khống
@@ -68,7 +68,7 @@ Từ Địa giận dỗi với em gái rồi bày ra một lời vu khống. M�
 <p class="viet">“A-lê khiến tôi làm như thế, tôi sẽ vâng theo lời dạy.”</p>
 <p class="viet">Tỳ-kheo Từ Địa bảo:</p>
 <p class="viet">“Cô hãy đợi tôi đi đến Thế Tôn trước, cô sẽ đi theo sau.”</p>
-<span class="kinh-cite">SA 1075 - T99 0279c20–0280a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1075 - T99 0279c20–0280a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là một cảnh rất đời: áp lực từ người thân khiến một người làm điều mình biết là sai. Câu hỏi của Mật-đa-la "làm sao tôi lại đem tội Ba-la-di để vu báng cho Tỳ-kheo phạm hạnh?" cho thấy cô biết rõ điều đó.
@@ -105,7 +105,7 @@ Lời vu khống được nói ra trước Phật và đại chúng. Phật khô
 <p class="viet">“Bạch Thế Tôn, nếu con nhớ con sẽ nói nhớ, nếu không nhớ sẽ nói không nhớ.”</p>
 <p class="viet">Phật bảo La-hầu-la:</p>
 <p class="viet">“Này người ngu si, ngươi còn nói được những lời này, huống chi Đà-phiêu Ma-la Tử là Tỳ-kheo thanh tịnh, cớ sao không nói được những lời như vậy?”</p>
-<span class="kinh-cite">SA 1075 - T99 0280a06–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1075 - T99 0280a06–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Từ Địa thú nhận
@@ -127,7 +127,7 @@ Phật giao cho Tăng chúng xử lý theo luật, rồi vào thiền thất. S�
 <p class="viet">Nếu hay xả một pháp,<br>Biết mà cố vọng ngữ;<br>Chẳng kể gì đời sau,<br>Điều ác nào chẳng làm.</p>
 <p class="viet">Thà ăn viên sắt nóng,<br>Như lửa than cháy hừng;<br>Không vì phạm giới cấm,<br>Ăn của thí cho Tăng.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1075 - T99 0280b01–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1075 - T99 0280b01–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chỉ vì ba bữa ăn không ngon mà suýt hủy hoại danh dự một người vô tội. Kinh nhắc rằng cơn giận nhỏ có thể dẫn đến lời nói dối rất lớn.

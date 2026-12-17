@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tỳ-kheo-ni Cát-ly-xá Cù-đàm-di ở trong tinh xá chúng Tỳ-kheo-ni. Sáng sớm đắp y, ôm bát, vào thành Xá-vệ khất thực. Ăn xong, trở về tinh xá, cất y bát, rửa chân xong, lấy tọa cụ vắt lên vai, vào rừng An-đà, kiết già phu tọa, nhập chánh thọ ban ngày, dưới bóng cây.</p>
 <p class="viet">Khi ấy Ma Ba-tuần tự nghĩ: “Hôm nay Sa-môn Cù-đàm đang ở nước Xá-vệ, vườn Cấp cô độc, có đệ tử là Tỳ-kheo-ni Cát-ly-xá Cù-đàm-di, ở trong tinh xá chúng Tỳ-kheo-ni, tại vườn vua nước Xá-vệ. Sáng sớm đắp y ôm bát vào thành Xá-vệ khất thực. Ăn xong, trở về tinh xá, cất y bát, rửa chân xong, lấy tọa cụ vắt lên vai, vào rừng An-đà, kiết già phu tọa, nhập chánh thọ ban ngày, dưới một bóng cây. Nay ta hãy đến đó làm trở ngại.” Liền hóa thành thiếu niên, dung mạo đoan chánh, đến chỗ Tỳ-kheo-ni Cát-ly-xá Cù-đàm-di nói kệ:</p>
 <p class="viet">Có phải người chôn con,<br>Mặt buồn rầu khóc lóc?<br>Một mình dưới bóng cây,<br>Muốn tìm nam tử nào?</p>
-<span class="kinh-cite">SA 1200 - T99 0326b16–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1200/vi/tue_sy-thang" target="_blank" rel="noopener">sa1200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1200 - T99 0326b16–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1200/vi/tue_sy-thang" target="_blank" rel="noopener">sa1200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cù-đàm-di đáp kệ - SA 1200 ¶4-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Con cái, cùng biên tế,<br>Tất cả đều mất hết.<br>Đây biên tế nam tử,<br>Đã vượt tướng nam tử.</p>
 <p class="viet">Không não, không lo sầu,<br>Phật dạy làm, đã làm;<br>Tất cả lìa ưu khổ,<br>Bỏ tất cả tối tăm.</p>
 <p class="viet">Đã diệt tận tác chứng,<br>Hết các lậu, an ổn.<br>Đã biết ngươi ma xấu,<br>Hãy mất đi khỏi đây.</p>
-<span class="kinh-cite">SA 1200 - T99 0326c01–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1200/vi/tue_sy-thang" target="_blank" rel="noopener">sa1200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1200 - T99 0326c01–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1200/vi/tue_sy-thang" target="_blank" rel="noopener">sa1200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，魔波旬作是念：「吉離舍瞿曇彌比丘尼已知我心。」愁憂苦惱，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ba tuần tác thị niệm: “Cát ly xá Cù-đàm di Tỳ-kheo-ni dĩ tri ngã tâm.” Sầu ưu khổ não, tức một bất hiện.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: “Tỳ-kheo-ni Cát-ly-xá Cù-đàm-di đã biết rõ tâm ta.” Rồi buồn lo khổ não, liền biến mất.</p>
-<span class="kinh-cite">SA 1200 - T99 0326c10–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1200/vi/tue_sy-thang" target="_blank" rel="noopener">sa1200/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1200 - T99 0326c10–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1200/vi/tue_sy-thang" target="_blank" rel="noopener">sa1200/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

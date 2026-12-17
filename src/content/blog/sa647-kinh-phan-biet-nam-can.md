@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Căn. Những gì gọi là năm? Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ.</p>
-<span class="kinh-cite">SA 647 - T99 0182b24–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 647 - T99 0182b24–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Căn tín và căn tinh tấn - SA 647 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hà đẳng vi tín căn? Nhược Tỳ-kheo ư Như Lai sở khởi tịnh tín tâm, căn bản kiên cố, dư sa-môn, Bà-la-môn, chư thiên, ma, phạn, sa-môn, Bà-la-môn, cập dư thế gian, vô năng trở hoại kỳ tâm giả, thị danh tín căn. “Hà đẳng vi tinh tiến căn? Dĩ sanh ác bất thiện pháp lệnh đoạn, sanh dục, phương tiện, nhiếp tâm, tăng tiến; vị sanh ác bất thiện pháp bất khởi, sanh dục, phương tiện, nhiếp tâm, tăng tiến; vị sanh thiện pháp lệnh khởi, sanh dục, phương tiện, nhiếp tâm, tăng tiến; dĩ sanh thiện pháp trú bất vong, tu tập tăng quảng, sanh dục, phương tiện, nhiếp tâm, tăng tiến, thị danh tinh tiến căn.</p>
 <p class="viet">“Sao gọi là căn Tín? Tỳ-kheo khởi tín tâm thanh tịnh, căn bản bền chắc đối với Như Lai mà các Sa-môn, Bà-la-môn khác, chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, cùng thế gian khác không thể làm cản trở, phá hoại tâm ấy, thì đó gọi là căn Tín.</p>
 <p class="viet">“Sao gọi là căn Tinh tấn? Pháp ác bất thiện đã sanh, khiến cho đoạn mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Pháp ác bất thiện chưa sanh, khiến không sanh, mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Pháp thiện chưa sanh, khiến cho sanh, mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Pháp thiện đã sanh, khiến cho an trú không mất, khiến không sanh, tu tập tăng rộng, mà phát khởi ý dục, nỗ lực phương tiện, nhiếp tâm, sách tiến. Đó gọi là căn Tinh tấn.</p>
-<span class="kinh-cite">SA 647 - T99 0182b25–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 647 - T99 0182b25–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Căn niệm, định, tuệ - SA 647 ¶5-7</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sao gọi là căn Niệm? Tỳ-kheo sống quán thân trên nội thân, tinh cần phương tiện, chánh niệm chánh trí, điều phục tham ưu thế gian; sống quán ngoại thân, nội ngoại thân; và thọ, tâm, pháp trên pháp cũng nói như vậy. Đó gọi là căn Niệm.</p>
 <p class="viet">“Sao gọi là căn Định? Tỳ-kheo ly dục, ly pháp ác bất thiện, có giác có quán, có hỷ lạc do viễn ly sanh, cho đến, chứng và an trú Tứ thiền. Đó gọi là căn Định.</p>
 <p class="viet">“Sao gọi là căn Tuệ? Tỳ-kheo biết như thật về Khổ Thánh đế, biết như thật về Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Đó gọi là căn Tuệ.”</p>
-<span class="kinh-cite">SA 647 - T99 0182c04–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 647 - T99 0182c04–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 647 - T99 0182c12–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 647 - T99 0182c12–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

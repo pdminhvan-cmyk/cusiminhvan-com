@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bà bị quỷ ám chăng? Không có lý này. Bà đã bỏ các vị đại đức Bà-la-môn tam minh mà đi xưng tán lão Sa-môn đầu trọc, phần tử hắc ám, mà đời không ai khen. Bây giờ tôi sẽ đến cùng tranh luận với Đại Sư của bà thì đủ biết ai hơn thua.”</p>
 <p class="viet">Người vợ nói với chồng:</p>
 <p class="viet">“Tôi không thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, các Thần và người đời mà ai có thể cùng tranh luận với Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác, thân sắc vàng, chói sáng một tầm, thân tròn đầy như cây Ni-câu-luật, là Bậc Thượng Thủ Tiên Nhân, khéo nói pháp vi diệu, là Bậc Đại Sư của tôi. Nhưng bây giờ thì ông cứ đến đó để tự biết.”</p>
-<span class="kinh-cite">SA 1158 - T99 0308b21–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1158 - T99 0308b21–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giết gì thì ngủ yên - SA 1158 ¶5-11</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Người giết hại sân hận,<br>Giấc ngủ được an ổn.<br>Người giết hại sân hận,<br>Thì tâm không còn lo.</p>
 <p class="viet">Sân nhuế là rễ độc,<br>Hay hại hạt giống ngọt;<br>Người nào giết hại chúng,<br>Được Thánh hiền khen ngợi.</p>
 <p class="viet">Nếu người nào hại chúng,<br>Tâm họ không còn lo.</p>
-<span class="kinh-cite">SA 1158 - T99 0308c10–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1158 - T99 0308c10–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chứng pháp và quy y - SA 1158 ¶12-14</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi ấy, Bà-la-môn Bà-la-đậu-bà-giá nghe những gì Phật nói, được khai thị, chỉ giáo, soi sáng, làm cho vui mừng và lần lượt Ngài thuyết pháp. Nghĩa là nói về bố thí, nói về trì giới, nói về pháp sanh lên trời, nói về sự mê đắm dục vị là tai hoạn, phiền não; về thanh tịnh xuất yếu, viễn ly, tùy thuận phúc lợi thanh tịnh, phân biệt một cách rộng rãi. Giống như tấm vải trắng trong sạch dễ được nhuộm màu, cũng vậy, Bà-la-môn Bà-la-đậu-bà-giá ngay tại chỗ ngồi, đối với bốn Thánh đế mà chứng đắc hiện quán, thấy Khổ, Tập, Diệt, Đạo. Bà-la-môn này thấy pháp, đắc pháp, biết pháp và nhập pháp, vượt qua khỏi mọi nghi hoặc, không do người khác độ. Đối với Chánh pháp luật được vô sở úy. Liền từ chỗ ngồi đứng dậy, bày vai bên hữu, chắp tay bạch Phật:</p>
 <p class="viet">“Con đã được độ, bạch Thế Tôn! Con đã được độ, bạch Thiện Thệ! Hôm nay sau khi quy y Phật, quy y Pháp, quy y Tỳ-kheo Tăng rồi, suốt đời con nguyện làm Ưu-bà-tắc. Xin chứng tri cho con.”</p>
 <p class="viet">Bà-la-môn Bà-la-đậu-bà-giá nghe những gì Phật nói, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1158 - T99 0308c20–0309a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1158 - T99 0308c20–0309a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Về nhà, xin vợ may pháp y - SA 1158 ¶15-17</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông đã cùng luận nghị với Thầy tôi Như Lai, Ứng Cúng, Đẳng Chánh Giác có thân sắc vàng ròng, sáng xa một tầm, thân đầy đặn như cây Ni-câu-luật là Thượng Thủ Tiên Nhân, Đấng Đại Mâu-ni khéo nói pháp phải không?”</p>
 <p class="viet">Người chồng đáp:</p>
 <p class="viet">“Tôi chưa từng thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Quỷ thần hay người đời mà có thể luận nghị với Như Lai, Ứng Cúng, Đẳng Chánh Giác thân sắc vàng ròng, sáng xa một tầm, thân đầy đặn như cây Ni-câu-luật, Bậc Tiên Nhân Thượng Thủ, khéo nói diệu pháp, là Đấng Mâu-ni, Đại Sư của bà. Bây giờ bà may cho tôi một pháp y tốt để tôi đem đến chỗ Thế Tôn xin xuất gia học đạo.”</p>
-<span class="kinh-cite">SA 1158 - T99 0309a04–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1158 - T99 0309a04–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nay, ông có thể xuất gia học đạo, tu các phạm hạnh, trong Pháp luật này.”</p>
 <p class="viet">Ông liền xuất gia, một mình ở chỗ vắng suy tư về lý do khiến người thiện nam cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo,…cho đến đắc A-la-hán, tâm khéo giải thoát.</p>
-<span class="kinh-cite">SA 1158 - T99 0309a13–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1158 - T99 0309a13–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

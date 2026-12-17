@@ -28,7 +28,7 @@ Khung cảnh rất đời thường: [Đức Phật](/tra-cuu/duc-phat/) ở t�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn ư bô thời tùng thiền giác, ư chư Tỳ-kheo tiền phu tọa nhi tọa, cáo chư Tỳ-kheo: “Hữu ngũ thọ ấm. Vân hà vi ngũ? Vị sắc thọ ấm, thọ, tưởng, hành, thức thọ ấm.”</p>
 <p class="viet">Tôi nghe như vầy</p>
 <p class="viet">Một thời, Phật ở tại giảng đường Lộc mẫu, Đông viên, nước Xá-vệ. Bấy giờ, vào buổi chiều, sau khi từ thiền tịnh dậy, Thế Tôn đến trước các Tỳ-kheo, trải tòa ngồi và bảo các Tỳ-kheo:<br>“Có năm thọ ấm. Những gì là năm? Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm.</p>
-<span class="kinh-cite">SA 58 - T99 0014b13–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014b13–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa58-mo-dau-v1.webp" alt="Minh hoạ: Đức Phật ngồi trước chúng Tỳ-kheo tại giảng đường Lộc Mẫu buổi chiều, một Tỳ-kheo quỳ chắp tay thưa hỏi về năm thọ ấm — Kinh Ấm Căn SA58" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -43,7 +43,7 @@ Câu hỏi đầu đi thẳng vào gốc: năm thọ ấm này lấy gì làm g�
 <p class="han">此五受陰，以何為根？以何集？以何生？以何觸？」佛告比丘：「此五受陰，欲為根，欲集、欲生、欲觸。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử ngũ thọ ấm, dĩ hà vi căn? Dĩ hà tập? Dĩ hà sinh? Dĩ hà xúc?” Phật cáo Tỳ-kheo: “Thử ngũ thọ ấm, dục vi căn, dục tập, dục sinh, dục xúc.”</p>
 <p class="viet">năm thọ ấm này, lấy gì làm gốc, do gì tập khởi, do cái gì mà sanh, do cái gì mà xúc?<br>Phật bảo Tỳ-kheo:<br>“Năm thọ ấm này, lấy dục làm gốc, do dục tập khởi, vì dục sanh và vì dục mà xúc.</p>
-<span class="kinh-cite">SA 58 - T99 0014b20–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014b20–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## "Ấm tức thọ": chấp thủ nằm ở dục tham, không ở chính uẩn
@@ -54,7 +54,7 @@ Vị Tỳ-kheo hoan hỷ, tùy hỷ rồi hỏi thêm một câu rất sắc, đ
 <p class="han">陰即受，為五陰異受耶？」佛告比丘：「非五陰即受，亦非五陰異受；能於彼有欲貪者，是五受陰。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ấm tức thọ, vi ngũ ấm dị thọ da?” Phật cáo Tỳ-kheo: “Phi ngũ ấm tức thọ, diệc phi ngũ ấm dị thọ; năng ư bỉ hữu dục tham giả, thị ngũ thọ ấm.”</p>
 <p class="viet">ấm là thọ hay năm ấm khác thọ?”<br>Phật bảo Tỳ-kheo:<br>“Chẳng phải năm ấm là thọ, cũng chẳng phải năm ấm khác thọ. Ở nơi đó mà có dục tham, thì đó là năm thọ ấm.</p>
-<span class="kinh-cite">SA 58 - T99 0014b24–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014b24–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## "Hai ấm tương quan"
@@ -65,7 +65,7 @@ Tỳ-kheo hỏi tiếp: có chuyện **hai ấm liên quan nhau** chăng? Đức
 <p class="han">有二陰相關耶？」佛告比丘：「如是，如是。猶若有一人如是思惟：『我於未來得如是色、如是受、如是想、如是行、如是識。』是名比丘陰陰相關也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu nhị ấm tương quan da?” Phật cáo Tỳ-kheo: “Như thị, như thị. Do nhược hữu nhất nhân như thị tư duy: ‘Ngã ư vị lai đắc như thị sắc, như thị thọ, như thị tưởng, như thị hành, như thị thức.’ Thị danh Tỳ-kheo ấm ấm tương quan dã.”</p>
 <p class="viet">Có hai ấm tương quan chăng?”<br>Phật bảo Tỳ-kheo:<br>“Đúng vậy! Đúng vậy! Cũng như có một người suy nghĩ như vầy: ‘Ta ở đời vị lai sẽ được sắc như vậy, thọ như vậy, tưởng như vậy, hành như vậy, thức như vậy.’ Đó gọi là ấm ấm tương quan.</p>
-<span class="kinh-cite">SA 58 - T99 0014b28–0014c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014b28–0014c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## "Thế nào gọi là ấm"
@@ -76,7 +76,7 @@ Vì sao gọi là "ấm" (<span class="han">陰</span>, *khandha* — nghĩa đe
 <p class="han">云何名陰？」佛告比丘：「諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切總說陰，是名為陰。受、想、行、識亦復如是。如是，比丘！是名為陰。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà danh ấm?” Phật cáo Tỳ-kheo: “Chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết tổng thuyết ấm, thị danh vi ấm. Thọ, tưởng, hành, thức diệc phục như thị. Như thị, Tỳ-kheo! Thị danh vi ấm.”</p>
 <p class="viet">thế nào gọi là ấm?”<br>Phật bảo Tỳ-kheo:<br>“Những gì sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, tất cả chúng gọi chung là ấm. Thọ, tưởng, hành, thức cũng lại như vậy. Như vậy, này Tỳ-kheo, đó gọi là ấm.</p>
-<span class="kinh-cite">SA 58 - T99 0014c04–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014c04–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Nhân và duyên của mỗi ấm
@@ -87,7 +87,7 @@ Mỗi ấm được gọi tên dựa trên nền nào? Đức Phật chỉ ra ba
 <p class="han">何因何緣名為色陰？何因何緣名受、想、行、識陰？」佛告比丘：「四大因、四大緣，是名色陰。所以者何？諸所有色陰，彼一切悉皆四大，緣四大造故。觸因、觸緣，生受、想、行，是故名受、想、行陰。所以者何？若所有受、想、行，彼一切觸緣故，名色因、名色緣，是故名為識陰。所以者何？若所有識，彼一切名色緣故。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà nhân hà duyên danh vi sắc ấm? Hà nhân hà duyên danh thọ, tưởng, hành, thức ấm?” Phật cáo Tỳ-kheo: “Tứ đại nhân, tứ đại duyên, thị danh sắc ấm. Sở dĩ giả hà? Chư sở hữu sắc ấm, bỉ nhất thiết tất giai tứ đại, duyên tứ đại tạo cố. Xúc nhân, xúc duyên, sinh thọ, tưởng, hành, thị cố danh thọ, tưởng, hành ấm. Sở dĩ giả hà? Nhược sở hữu thọ, tưởng, hành, bỉ nhất thiết xúc duyên cố, danh sắc nhân, danh sắc duyên, thị cố danh vi thức ấm. Sở dĩ giả hà? Nhược sở hữu thức, bỉ nhất thiết danh sắc duyên cố.”</p>
 <p class="viet">do nhân gì, duyên gì mà gọi là sắc ấm? Do nhân gì, duyên gì mà gọi thọ, tưởng, hành, thức ấm?”<br>Phật bảo Tỳ-kheo:<br>“Bốn đại là nhân, bốn đại là duyên; đó gọi là sắc ấm. Vì sao? Vì những gì thuộc về sắc ấm, tất cả những cái đó đều là bốn đại, được tác thành do duyên bốn đại. Xúc là nhân, xúc là duyên sanh ra thọ, tưởng, hành; cho nên gọi là thọ, tưởng, hành ấm. Vì sao? Vì nếu những gì thuộc về thọ, tưởng, hành, thì tất cả chúng đều lấy xúc làm duyên. Danh sắc là nhân, danh sắc là duyên, đó gọi là thức ấm. Vì sao? Vì nếu những gì thuộc về thức, thì tất cả chúng đều lấy danh sắc làm duyên.</p>
-<span class="kinh-cite">SA 58 - T99 0014c10–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014c10–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa58-nhan-duyen-am-v1.webp" alt="Sơ đồ nhân duyên của năm thọ ấm trong SA58: bốn đại là nhân của sắc ấm; xúc là nhân của thọ, tưởng, hành ấm; danh sắc là nhân của thức ấm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -100,7 +100,7 @@ Với mỗi ấm, Đức Phật soi ba mặt: **vị ngọt** là hỷ lạc nư
 <p class="han">云何色味？云何色患？云何色離？云何受、想、行、識味？云何識患？云何識離？」佛告比丘：「緣色生喜樂，是名色味；若色無常、苦、變易法，是名色患；若於色調伏欲貪、斷欲貪、越欲貪，是名色離。若緣受、想、行、識生喜樂，是名識味；受、想、行、識，無常、苦、變易法，是名識患；於受、想、行、識，調伏欲貪、斷欲貪、越欲貪，是名識離。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà sắc vị? Vân hà sắc hoạn? Vân hà sắc ly? Vân hà thọ, tưởng, hành, thức vị? Vân hà thức hoạn? Vân hà thức ly?” Phật cáo Tỳ-kheo: “Duyên sắc sinh hỷ lạc, thị danh sắc vị; nhược sắc vô thường, khổ, biến dịch pháp, thị danh sắc hoạn; nhược ư sắc điều phục dục tham, đoạn dục tham, việt dục tham, thị danh sắc ly. Nhược duyên thọ, tưởng, hành, thức sinh hỷ lạc, thị danh thức vị; thọ, tưởng, hành, thức, vô thường, khổ, biến dịch pháp, thị danh thức hoạn; ư thọ, tưởng, hành, thức, điều phục dục tham, đoạn dục tham, việt dục tham, thị danh thức ly.”</p>
 <p class="viet">Thế nào là vị ngọt của sắc? Thế nào là sự tai hại của sắc? Thế nào là sự xuất ly sắc? Thế nào là vị ngọt của thọ, tưởng, hành, thức? Thế nào là sự tai hại của thức? Thế nào là sự xuất ly của thức?”<br>Phật bảo Tỳ-kheo:<br>“Hỷ lạc duyên vào sắc sanh ra, đó gọi là vị ngọt của sắc. Nếu sắc là vô thường, khổ, là pháp biến dịch, đó gọi là sự tai hại của sắc. Nếu đối với sắc mà điều phục dục tham, đoạn trừ dục tham, vượt qua khỏi dục tham, đó gọi là sự xuất ly sắc. Nếu hỷ lạc duyên vào thọ, tưởng, hành, thức sanh ra, đó gọi là vị ngọt của thức. Nếu thọ, tưởng, hành, thức là pháp vô thường, khổ, biến dịch, thì đó gọi là sự tai hại của thức. Đối với thọ, tưởng, hành, thức mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham, thì đó gọi là sự xuất ly thức.</p>
-<span class="kinh-cite">SA 58 - T99 0014c19–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014c19–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Ngã mạn sinh khởi từ đâu
@@ -111,7 +111,7 @@ Với mỗi ấm, Đức Phật soi ba mặt: **vị ngọt** là hỷ lạc nư
 <p class="han">云何生我慢？」佛告比丘：「愚癡無聞凡夫於色見我、異我、相在，於受、想、行、識見我、異我、相在，於此生我慢。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà sinh ngã mạn?” Phật cáo Tỳ-kheo: “Ngu si vô văn phàm phu ư sắc kiến ngã, dị ngã, tương tại, ư thọ, tưởng, hành, thức kiến ngã, dị ngã, tương tại, ư thử sinh ngã mạn.”</p>
 <p class="viet">Từ cái gì sanh ra ngã mạn?”<br>Phật bảo Tỳ-kheo:<br>“Phàm phu ngu si không học, ở nơi sắc thấy là ngã, là khác ngã, hay ở trong nhau. Đối với thọ, tưởng, hành, thức là ngã, là khác ngã, hay ở trong nhau. Từ đây sanh ra ngã mạn.</p>
-<span class="kinh-cite">SA 58 - T99 0014c28–0015a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0014c28–0015a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Dứt ngã mạn
@@ -122,7 +122,7 @@ Ngược lại, làm sao **không** còn ngã mạn? **Đa văn Thánh đệ t�
 <p class="han">云何得無我慢？」佛告比丘：「多聞聖弟子不於色見我、異我、相在，不於受、想、行、識，見我、異我、相在。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà đắc vô ngã mạn?” Phật cáo Tỳ-kheo: “Đa văn thánh đệ tử bất ư sắc kiến ngã, dị ngã, tương tại, bất ư thọ, tưởng, hành, thức, kiến ngã, dị ngã, tương tại.”</p>
 <p class="viet">làm thế nào để đạt được không ngã mạn?”<br>Phật bảo Tỳ-kheo:<br>“Đa văn Thánh đệ tử ở nơi sắc không thấy là ngã, là khác ngã, là ở trong nhau. Ở nơi thọ, tưởng, hành, thức cũng không thấy là ngã, là khác ngã, là ở trong nhau.</p>
-<span class="kinh-cite">SA 58 - T99 0015a03–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0015a03–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Biết gì, thấy gì để chóng chứng lậu tận
@@ -133,7 +133,7 @@ Câu hỏi chạm tới đích: **biết thế nào, thấy thế nào** thì nh
 <p class="han">何所知、何所見，盡得漏盡？」佛告比丘：「諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在；受、想、行、識亦復如是。比丘！如是知，如是見，疾得漏盡。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà sở tri, hà sở kiến, tận đắc lậu tận?” Phật cáo Tỳ-kheo: “Chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại; thọ, tưởng, hành, thức diệc phục như thị. Tỳ-kheo! Như thị tri, như thị kiến, tật đắc lậu tận.”</p>
 <p class="viet">Biết cái gì, thấy cái gì nhanh chóng chứng đắc lậu tận?”<br>Phật bảo Tỳ-kheo:<br>“Những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, tất cả chúng đều chẳng phải là ngã, không khác ngã, không ở trong nhau. Và thọ, tưởng, hành, thức lại cũng như vậy. Tỳ-kheo, biết như vậy, nên thấy như vậy, nhanh chóng chứng đắc lậu tận.</p>
-<span class="kinh-cite">SA 58 - T99 0015a06–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0015a06–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Nghi vấn: vô ngã thì ai thọ quả?
@@ -144,7 +144,7 @@ Câu hỏi chạm tới đích: **biết thế nào, thấy thế nào** thì nh
 <p class="han">若無我者，作無我業，於未來世，誰當受報？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược vô ngã giả, tác vô ngã nghiệp, ư vị lai thế, thùy đương thọ báo?</p>
 <p class="viet">Nếu vô ngã, tạo nghiệp vô ngã, vậy thì ai là người sẽ chịu quả báo trong đời vị lai?</p>
-<span class="kinh-cite">SA 58 - T99 0015a12–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0015a12–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đức Thế Tôn biết ngay ý nghĩ trong tâm vị Tỳ-kheo kia, liền bảo cả chúng: ở đây có kẻ ngu si, vô trí, vô minh đang nghĩ như thế — nhưng điều nghi ấy Ngài "trước đây đã giải thích". Thay vì tranh biện về "ai", Ngài không khẳng định một cái ngã để "nhận" quả, cũng không tuyên bố "chẳng có ai"; Ngài lập tức chuyển sang **phương pháp quán sát trực tiếp**.
@@ -157,7 +157,7 @@ Câu hỏi chạm tới đích: **biết thế nào, thấy thế nào** thì nh
 <p class="han">色為常耶？為非常耶？」答言：「無常。世尊！」「若無常者，是苦耶？」答言：「是苦。世尊！」「若無常、苦，是變易法，多聞聖弟子於中寧見是我、異我、相在不？」答言：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！若所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、非我所。如是見者，是為正見；受、想、行、識亦復如是。多聞聖弟子如是觀者便修厭，厭已離欲，離欲已解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sắc vi thường da? Vi phi thường da?” Đáp ngôn: “Vô thường. Thế Tôn!” “Nhược vô thường giả, thị khổ da?” Đáp ngôn: “Thị khổ. Thế Tôn!” “Nhược vô thường, khổ, thị biến dịch pháp, đa văn thánh đệ tử ư trung ninh kiến thị ngã, dị ngã, tương tại bất?” Đáp ngôn: “Bất dã, Thế Tôn!” “Thọ, tưởng, hành, thức diệc phục như thị. Thị cố, Tỳ-kheo! Nhược sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, phi ngã sở. Như thị kiến giả, thị vi chính kiến; thọ, tưởng, hành, thức diệc phục như thị. Đa văn thánh đệ tử như thị quán giả tiện tu yếm, yếm dĩ ly dục, ly dục dĩ giải thoát, giải thoát tri kiến: ‘Ngã sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.</p>
 <p class="viet">sắc là thường hay vô thường?”<br>Đáp:<br>“Bạch Thế Tôn, vô thường.”<br>Hỏi:<br>“Vô thường là khổ chăng?”<br>Đáp:<br>“Bạch Thế Tôn, là khổ.”<br>Hỏi:<br>“Vô thường, khổ, là pháp biến dịch, vậy đa văn Thánh đệ tử có nên ở trong đó thấy là ngã, khác ngã, ở trong nhau không?”<br>Đáp:<br>“Bạch Thế Tôn, không.”<br>“Đối với thọ, tưởng, hành, thức cũng lại như vậy. Cho nên, này các Tỳ-kheo, nếu những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải là ngã, chẳng phải những gì thuộc về ngã. Ai thấy như vậy được gọi là thấy đúng. Đối với thọ, tưởng, hành, thức lại cũng như vậy. Đa văn Thánh đệ tử quán như vậy, liền tu tập tâm nhàm chán. Đã nhàm chán rồi, thì ly dục. Do ly dục mà giải thoát, giải thoát tri kiến, biết rằng, ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những điều cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.</p>
-<span class="kinh-cite">SA 58 - T99 0015a17–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0015a17–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa58-chuoi-van-dap-v1.webp" alt="Sơ đồ chuỗi vấn đáp SA58: từ năm thọ ấm → gốc là dục → ấm tức thọ → hai ấm tương quan → nghĩa chữ ấm → nhân duyên → vị ngọt/tai hại/xuất ly → ngã mạn → chóng lậu tận → nghi vấn vô ngã → quán vô thường khổ vô ngã → giải thoát" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -170,7 +170,7 @@ Bài kinh khép lại với một chi tiết đáng chú ý: ngay khi bài giả
 <p class="han">佛說此經時，眾多比丘不起諸漏，心得解脫。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh thời, chúng đa Tỳ-kheo bất khởi chư lậu, tâm đắc giải thoát. Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Khi Phật nói kinh này xong, phần nhiều các Tỳ-kheo không khởi lên các lậu, tâm được giải thoát.<br>Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 58 - T99 0015a28–0015b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0015a28–0015b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kinh này nằm trong một nhóm kinh về uẩn; bản Hán khép nhóm bằng một bài **kệ tóm tắt** (uddāna) điểm lại tên từng kinh — trong đó hai chữ đầu "Ấm căn" trở thành nhan đề bản Việt của bài này.
@@ -179,7 +179,7 @@ Bài kinh này nằm trong một nhóm kinh về uẩn; bản Hán khép nhóm b
 <p class="han">陰、根、陰即受二陰共相關名字、因、二味我慢、疾漏盡</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ấm, căn, ấm tức thọ nhị ấm cộng tương quan danh tự, nhân, nhị vị ngã mạn, tật lậu tận</p>
 <p class="viet">Ấm căn, ấm tức thọ,<br>Hai ấm cùng tương quan,<br>Danh tự, nhân, hai vị,<br>Ngã mạn, chóng lậu tận.</p>
-<span class="kinh-cite">SA 58 - T99 0015b02–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 58 - T99 0015b02–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa58/vi/tue_sy-thang" target="_blank" rel="noopener">sa58/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

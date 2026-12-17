@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ có thôn trưởng Giá-la-châu-la-na-la đi đến chỗ Phật. Sau khi chào hỏi úy lạo xong, ngồi lui qua một bên bạch Phật rằng:</p>
 <p class="viet">“Thưa Cù-đàm, tôi nghe các vị kỳ cựu trong hàng ca vũ kịch ngày xưa nói như vầy ‘Nếu các con hát ở trước mọi người', 'ca múa', diễn hài', 'trình diễn các thứ ca kỹ', 'làm cho mọi người vui cười hoan lạc'" Còn ở trong pháp Cù-đàm này thì nói như thế nào?”</p>
-<span class="kinh-cite">SA 907 - T99 0227a03–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 907 - T99 0227a03–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật ba lần không đáp - SA 907 ¶3</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo thôn trưởng:</p>
 <p class="viet">“Thôi, chớ nên hỏi nghĩa này!”</p>
 <p class="viet">Ba lần như vậy, nhưng ông vẫn hỏi thỉnh không thôi.</p>
-<span class="kinh-cite">SA 907 - T99 0227a09–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 907 - T99 0227a09–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khơi thêm tham, sân, si như nhỏ nước lên dây trói - SA 907 ¶4-7</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này thôn trưởng, xưa kia chúng sanh cũng lại như vậy. Không xa lìa sự trói buộc của tham dục, sân nhuế và si; duyên vào những cuộc giải trí vui cười, hoan lạc, làm tăng thêm sự trói buộïc ấy.”</p>
 <p class="viet">Thôn trưởng nói:</p>
 <p class="viet">“Thật vậy, thưa Cù-đàm, những con hát này đã làm cho mọi người vui cười hoan lạc, nhưng càng làm tăng thêm sự trói buộc cho tham dục, sân nhuế và si mê mà thôi. Vì nhân duyên này mà khi thân hoại mạng chung được sanh về đường thiện, điều này không thể có được.”</p>
-<span class="kinh-cite">SA 907 - T99 0227a10–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 907 - T99 0227a10–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tin như vậy là tà kiến - SA 907 ¶8</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo tụ lạc chủ: “Nhược ngôn cổ tích kỹ nhi năng lệnh đại chúng hoan lạc hỷ tiếu, dĩ thị nghiệp duyên, sanh hoan hỷ thiên giả, thị tắc tà kiến! Nhược tà kiến giả, ưng sanh nhị thú, nhược địa ngục thú, nhược súc sanh thú.”</p>
 <p class="viet">Phật bảo thôn trưởng:</p>
 <p class="viet">“Nếu bảo các con hát xưa kia có thể làm cho mọi người vui cười, hoan lạc, vì nhờ nghiệp duyên này mà sanh về cõi trời Hoan hỷ, thì đây là tà kiến. Nếu người nào là tà kiến, có thể sanh về hai đường: hoặc là đường địa ngục, hoặc là đường súc sanh.”</p>
-<span class="kinh-cite">SA 907 - T99 0227a25–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 907 - T99 0227a25–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật dạy:</p>
 <p class="viet">“Lành thay, thôn trưởng! Đây là điều chân thật.”</p>
 <p class="viet">Sau khi thôn trưởng Giá-la-châu-la-na-la nghe những gì Phật dạy, hoan hỷ tùy hỷ, đảnh lễ dưới chân Phật, rồi vui vẻ ra về.</p>
-<span class="kinh-cite">SA 907 - T99 0227a28–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 907 - T99 0227a28–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa907/vi/tue_sy-thang" target="_blank" rel="noopener">sa907/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

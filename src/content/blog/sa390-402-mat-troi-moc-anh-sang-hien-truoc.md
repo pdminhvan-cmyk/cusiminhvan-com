@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà biết như thật Thánh đế về khổ này, biết như thật Thánh đế về sự tập khởi của khổ này, biết như thật Thánh đế về sự diệt tận của khổ này, biết như thật Thánh đế về về con đường đưa đến sự diệt tận của khổ này, thì nên biết các Sa-môn, Bà-la-môn ấy chính là Sa-môn của Sa-môn, là Bà-la-môn của Bà-la-môn; những người ấy, đối với nghĩa của Sa-môn, nghĩa Bà-la-môn, trong đời hiện tại tự tri tự tác chứng rằng ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Cho nên, này các Tỳ-kheo, đối với bốn Thánh đế hiện quán, nên khởi lòng mong muốn hơn lên, tinh cần, nỗ lực, phương tiện tu học. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 390 - T99 0105b22–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa390/vi/tue_sy-thang" target="_blank" rel="noopener">sa390/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 390 - T99 0105b22–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa390/vi/tue_sy-thang" target="_blank" rel="noopener">sa390/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA391 - Kinh Sa-môn Bà-la-môn (2) (<span class="han">沙門婆羅門</span>)
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nói rộng như trên, chỉ có một vài sự sai biệt là:</p>
 <p class="viet">“Nếu không biết như thật bốn Thánh đế, nên biết Sa-môn, Bà-la-môn này chẳng phải Sa-môn số, chẳng phải Bà-la-môn số. Nếu biết như thật đối với Thánh đế, thì Sa-môn, Bà-la-môn này…” cho đến…</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 391 - T99 0105c10–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa391/vi/tue_sy-thang" target="_blank" rel="noopener">sa391/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 391 - T99 0105c10–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa391/vi/tue_sy-thang" target="_blank" rel="noopener">sa391/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA392 - Kinh Như Thật Tri (<span class="han">如實知</span>)
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu không biết cái khổ<br>Và nhân các khổ này;<br>Và tất cả pháp khổ<br>Tịch diệt trọn không còn;<br>Nếu không biết dấu đạo,<br>Tư duy tất cả khổ;<br>Không có tâm giải thoát,<br>Tuệ giải thoát cũng không,<br>Không thể vượt các khổ,<br>Để cứu cánh thoát khổ.</p>
 <p class="viet">Nếu biết khổ như thật;<br>Cùng biết nhân các khổ;<br>Và tất cả các khổ<br>Tịch diệt hết không còn;<br>Nếu lại biết như thật,<br>Dấu đạo của dứt khổ,<br>Ý giải thoát đầy đủ,<br>Tuệ giải thoát cũng vậy,<br>Có thể vượt các khổ,<br>Cứu cánh được giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 392 - T99 0105c16–0106a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa392/vi/tue_sy-thang" target="_blank" rel="noopener">sa392/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 392 - T99 0105c16–0106a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa392/vi/tue_sy-thang" target="_blank" rel="noopener">sa392/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA393 - Kinh Thiện Nam Tử (<span class="han">善男子</span>)
@@ -103,7 +103,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">(…)</p>
 <p class="viet">“Nếu đạt được Vô thượng Chánh đẳng Chánh giác, tất cả đều cần biết bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Nên biết như vậy, nên thấy như vậy và hiện quán như vậy. (…)” cũng nói như trên.</p>
 <p class="viet">“Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.”</p>
-<span class="kinh-cite">SA 393 - T99 0106a17–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa393/vi/tue_sy-thang" target="_blank" rel="noopener">sa393/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 393 - T99 0106a17–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa393/vi/tue_sy-thang" target="_blank" rel="noopener">sa393/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA394 - Kinh Nhật Nguyệt (1) (<span class="han">日月</span>)
@@ -115,7 +115,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Như mặt trời mọc, ánh sáng hiện trước. Cũng vậy, chân chánh diệt tận khổ cũng có dấu hiệu xuất hiện trước; tức là biết bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 394 - T99 0106b25–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa394/vi/tue_sy-thang" target="_blank" rel="noopener">sa394/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 394 - T99 0106b25–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa394/vi/tue_sy-thang" target="_blank" rel="noopener">sa394/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA396 - Kinh Thánh Đệ Tử (<span class="han">日月</span>)
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Như mặt trời xuất hiện, đi vòng khắp giữa không trung, phá tan mọi tăm tối, ánh sáng chiếu rõ. Cũng vậy, Thánh đệ tử, có những pháp tập khởi, tất cả đều diệt hết rồi, xa lìa các trần cấu, sanh được mắt pháp cùng sanh với hiện quán, đoạn trừ ba kết là thân kiến, giới thủ và nghi. Ba kết này đoạn tận, gọi là Tu-đà-hoàn, không rơi vào đường ác pháp, chắc chắn hướng đến Chánh giác, bảy lần qua lại cõi trời, cõi người, rồi giải thoát được khổ. Thánh đệ tử kia, trong lúc đó tuy có khởi lên ưu, khổ, chỉ nghe nói Thánh đệ tử kia ly dục, lìa pháp ác bất thiện, có giác, có quán, có hỷ lạc do viễn ly sanh, đầy đủ an trụ Sơ thiền; chứ không thấy Thánh đệ tử kia có một pháp không đoạn, để có thể khiến tái sanh vào đời này. Ở đây, đệ tử của bậc Thánh này được nghĩa lớn của mắt pháp. Cho nên các Tỳ-kheo đối với bốn Thánh đế này nếu chưa hiện quán thì nên siêng năng, tinh cần tìm phương tiện, khởi ý muốn tinh tấn tu học.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 396 - T99 0106c19–0107a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa396/vi/tue_sy-thang" target="_blank" rel="noopener">sa396/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 396 - T99 0106c19–0107a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa396/vi/tue_sy-thang" target="_blank" rel="noopener">sa396/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA402 - Kinh Bình Đẳng Chánh Giác (<span class="han">平等正覺</span>)
@@ -138,7 +138,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Đối với bốn Thánh đế mà bình đẳng giác ngộ, thì gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác. Những gì là bốn? Đó là Khổ tập Thánh đế, khổ diệt Thánh đế, khổ diệt đạo tích Thánh đế. Đối với bốn Thánh đế này, mà bình đẳng giác ngộ thì gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác. Cho nên các Tỳ-kheo đối với bốn Thánh đế nếu chưa được hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 402 - T99 0107c26–0108a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa402/vi/tue_sy-thang" target="_blank" rel="noopener">sa402/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 402 - T99 0107c26–0108a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa402/vi/tue_sy-thang" target="_blank" rel="noopener">sa402/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Không phải danh xưng hay hình thức làm nên một người tu, mà là sự hiểu như thật về khổ và con đường ra khỏi khổ.

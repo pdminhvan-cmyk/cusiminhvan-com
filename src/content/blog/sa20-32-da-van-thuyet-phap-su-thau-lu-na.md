@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">染經亦如是說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhiễm kinh diệc như thị thuyết.</p>
 <p class="viet">Thâm kinh cũng nói như vậy.</p>
-<span class="kinh-cite">SA 20 - T99 0004b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa20/vi/tue_sy-thang" target="_blank" rel="noopener">sa20/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 20 - T99 0004b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa20/vi/tue_sy-thang" target="_blank" rel="noopener">sa20/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA25 - Kinh Đa Văn (<span class="han">多聞</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
 <p class="viet">“Tỳ-kheo, nên biết, nếu nghe pháp mà đối với sắc phát sanh yểm ly, ly dục, diệt tận, tịch tĩnh, thì đó gọi là đa văn. Cũng vậy nếu nghe pháp mà đối với thọ, tưởng, hành, thức phát sanh yểm ly, ly dục, diệt tận, tịch tĩnh, thì gọi đó là đa văn. Này Tỳ-kheo, đó gọi là đa văn mà Như Lai nói.”</p>
 <p class="viet">Tỳ-kheo kia sau khi nghe những lời Phật dạy, phấn khởi vui mừng, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 25 - T99 0005b29–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa25/vi/tue_sy-thang" target="_blank" rel="noopener">sa25/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 25 - T99 0005b29–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa25/vi/tue_sy-thang" target="_blank" rel="noopener">sa25/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đa văn ở đây không đo bằng số kinh đã nghe, mà bằng việc nghe xong tâm có bớt dính mắc hay không.
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Đối với sắc mà sanh tâm yểm ly, ly dục, diệt tận, không khởi lên các lậu, tâm giải thoát chân chánh, thì đó gọi là Tỳ-kheo chứng đắc Niết-bàn ngay trong hiện tại. Cũng vậy, đối với thọ, tưởng, hành, thức mà sanh tâm yểm ly, ly dục, diệt tận, không khởi lên các lậu, tâm giải thoát chân chánh, thì đó gọi là Tỳ-kheo chứng đắc Niết-bàn ngay trong hiện tại.”</p>
 <p class="viet">Tỳ-kheo kia sau khi nghe những lời Phật dạy, phấn khởi vui mừng, lạy Phật mà lui.</p>
-<span class="kinh-cite">SA 28 - T99 0006a01–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa28/vi/tue_sy-thang" target="_blank" rel="noopener">sa28/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 28 - T99 0006a01–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa28/vi/tue_sy-thang" target="_blank" rel="noopener">sa28/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA29 - Kinh Tam-mật-ly-đề (<span class="han">三密離提</span>)
@@ -103,7 +103,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đa văn, thiện thuyết pháp,<br>Hướng pháp và Niết-bàn.</p>
 <p class="viet">Tam-mật-ly-đề hỏi:</p>
 <p class="viet">Thế nào, Thuyết pháp sư?</p>
-<span class="kinh-cite">SA 29 - T99 0006a13–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa29/vi/tue_sy-thang" target="_blank" rel="noopener">sa29/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 29 - T99 0006a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa29/vi/tue_sy-thang" target="_blank" rel="noopener">sa29/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA32 - Kinh Thâu-lũ-na (<span class="han">輸屢那</span>)
@@ -139,7 +139,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Thâu-lũ-na, cũng vậy, thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng không phải là ngã, không khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
 <p class="viet">“Này Thâu-lũ-na, là Thánh đệ tử đối với năm thọ ấm này phải quán chân chánh là chẳng phải ngã, chẳng phải sở hữu của ngã. Quán sát chân chánh như vậy đối với thế gian không có gì để nhiếp thọ. Khi không có gì để nhiếp thọ, thì sẽ không có gì để chấp trước. Khi đã không có gì để chấp trước, thì sẽ tự đạt được Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết sẽ không còn tái sanh đời sau nữa.’</p>
 <p class="viet">Khi Thâu-lũ-na con của một trưởng giả đã được nghe những gì Tôn giả Xá-lợi-phất dạy rồi, phấn khởi vui mừng, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 32 - T99 0007a11–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa32/vi/tue_sy-thang" target="_blank" rel="noopener">sa32/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 32 - T99 0007a11–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa32/vi/tue_sy-thang" target="_blank" rel="noopener">sa32/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Xá-lợi-phất dẫn dắt bằng câu hỏi để Thâu-lũ-na tự thấy: cái gì vô thường thì khổ, cái gì khổ và biến dịch thì không nên chấp là ta.

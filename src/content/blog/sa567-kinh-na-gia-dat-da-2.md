@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong rừng Am-la tại làng Am-la, cùng với các Tỳ-kheo Thượng tọa. Bấy giờ có trưởng giả Chất-đa-la đến chỗ các Tỳ-kheo Thượng tọa, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên. Các Tỳ-kheo Thượng tọa vì trưởng giả Chất-đa-la nói pháp bằng nhiều hình thức, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi nói pháp bằng nhiều hình thức, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, các Thượng tọa ngồi im lặng. Trưởng giả Chất-đa-la liền cúi đầu đảnh lễ các Tỳ-kheo Thượng tọa, rồi đi đến phòng Tỳ-kheo Na-già-đạt-đa; đảnh lễ Tỳ-kheo Na-già-đạt-đa, rồi ngồi lui qua một bên. Tỳ-kheo Na-già-đạt-đa hỏi trưởng giả Chất-đa-la:</p>
 <p class="viet">“Có vô lượng tâm tam-muội, vô tướng tâm tam-muội, vô sở hữu tâm tam-muội, không tâm tam-muội. Thế nào, trưởng giả, các pháp này vì có nhiều nghĩa khác nhau nên có nhiều tên khác nhau, hay là chỉ có một nghĩa mà có nhiều tên?”</p>
-<span class="kinh-cite">SA 567 - T99 0149c07–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 567 - T99 0149c07–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trưởng giả xin suy nghĩ - SA 567 ¶3-8</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xin cho tôi được suy nghĩ một chút nghĩa này, rồi sẽ trả lời.”</p>
 <p class="viet">Sau giây lát suy nghĩ, trưởng giả nói với Tôn giả Na-già-đạt-đa:</p>
 <p class="viet">“Có pháp gồm nhiều nghĩa, nhiều câu, nhiều vị khác nhau, có pháp chỉ một nghĩa mà nhiều vị.”</p>
-<span class="kinh-cite">SA 567 - T99 0149c10–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 567 - T99 0149c10–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn tam-muội khác nghĩa - SA 567 ¶9-15</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào gọi là vô sở hữu tâm tam-muội? Thánh đệ tử vượt qua tất cả vô lượng thức nhập xứ, vô sở hữu, trụ vô sở hữu. Đó gọi là vô sở hữu tâm tam-muội.</p>
 <p class="viet">“Thế nào gọi là không tâm tam-muội? Thánh đệ tử, thế gian trống rỗng, quan sát như thật rằng thế gian trống rỗng, thường trụ, không biến đổi, chẳng phải ngã, chẳng phải ngã sở. Đó gọi là không tâm tam-muội.</p>
 <p class="viet">“Đó gọi là pháp gồm nhiều nghĩa, nhiều câu, nhiều vị.”</p>
-<span class="kinh-cite">SA 567 - T99 0149c21–0150a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 567 - T99 0149c21–0150a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cùng một nghĩa: vô tránh - SA 567 ¶16-17</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Na-già-đạt-đa hỏi trưởng giả:</p>
 <p class="viet">“Thế nào là pháp chỉ có một nghĩa mà có nhiều vị?”</p>
 <p class="viet">“Thưa Tôn giả, tham là có lượng. Nếu vô tránh, là đệ nhất vô lượng. Nghĩa là, tham là có tướng; nhuế, si là có tướng; vô tránh là vô tướng. Tham là sở hữu, sân nhuế là sở hữu, vô tránh là vô sở hữu. Lại nữa, vô tránh là trống không, không có tham, không có sân, không có si, trống không thường trụ chẳng biến đổi, không phải ngã, không phải ngã sở. Đó là pháp chỉ có một nghĩa mà có nhiều vị.”</p>
-<span class="kinh-cite">SA 567 - T99 0150a05–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 567 - T99 0150a05–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Trưởng giả, ông được lợi ích lớn, ở nơi Phật pháp sâu xa này mà được thâm nhập bằng tuệ nhãn của Hiền thánh.”</p>
 <p class="viet">Trưởng giả Chất-đa-la sau khi nghe Tôn giả Na-già-đạt-đa nói xong, tùy hỷ, hoan hỷ, làm lễ rồi lui.</p>
 <p class="viet">Sau khi trưởng giả nghe Tôn giả Na-già-đạt-đa nói xong, tùy hỷ hoan hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 567 - T99 0150a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 567 - T99 0150a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa567/vi/tue_sy-thang" target="_blank" rel="noopener">sa567/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

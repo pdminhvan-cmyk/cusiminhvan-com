@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu không chánh tư duy, tham dục triền cái chưa khởi sẽ khởi; tham dục triền cái đã khởi sẽ tăng trưởng rộng lớn. Sân nhuế, thùy miên, trạo hối và nghi triền cái chưa khởi thì sẽ khởi; sân nhuế, thùy miên, trạo hối và nghi cái đã khởi sẽ tăng trưởng rộng lớn. Niệm giác chi chưa khởi sẽ không khởi; niệm giác chi đã khởi sẽ thoái thất. Trạch pháp, tinh tấn, khinh an, hỷ, định, xả giác chi chưa khởi sẽ không khởi; trạch pháp, tinh tấn, khinh an, hỷ, định, xả giác chi đã khởi sẽ thoái thất.</p>
-<span class="kinh-cite">SA 704 - T99 0189b11–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa704/vi/tue_sy-thang" target="_blank" rel="noopener">sa704/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 704 - T99 0189b11–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa704/vi/tue_sy-thang" target="_blank" rel="noopener">sa704/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh tư duy: triền cái diệt, giác chi tăng - SA 704 ¶3</div><div class="kinh-body">
 <p class="han">「若比丘正思惟者，未起貪欲蓋不起，已起貪欲蓋令滅；未起瞋恚、睡眠、掉悔、疑蓋不起，已起瞋恚、睡眠、掉悔、疑蓋則斷。未起念覺支則起，已起者重生令增廣；未起擇法、精進、猗、喜、定、捨覺支則起，已起者重生令增廣。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược Tỳ-kheo chánh tư duy giả, vị khởi tham dục cái bất khởi, dĩ khởi tham dục cái lệnh diệt; vị khởi sân huệ, thuỵ miên, điệu hối, nghi cái bất khởi, dĩ khởi sân huệ, thuỵ miên, điệu hối, nghi cái tắc đoạn. Vị khởi niệm giác chi tắc khởi, dĩ khởi giả trùng sanh lệnh tăng quảng; vị khởi trạch pháp, tinh tiến, y, hỷ, định, xả giác chi tắc khởi, dĩ khởi giả trùng sanh lệnh tăng quảng.”</p>
 <p class="viet">“Nếu Tỳ-kheo chánh tư duy, tham dục cái chưa khởi sẽ không khởi; tham dục cái đã khởi sẽ khiến diệt. Sân nhuế, thùy miên, trạo hối và nghi cái chưa khởi sẽ không khởi; sân nhuế, thùy miên, trạo hối và nghi cái đã khởi sẽ đoạn. Niệm giác chi chưa khởi sẽ khởi; đã khởi rồi thì sẽ tái sanh khiến thêm rộng; trạch pháp, tinh tấn, khinh an, hỷ, định, xả giác chi chưa khởi sẽ khởi; đã khởi sẽ tái sanh khiến thêm rộng.”</p>
-<span class="kinh-cite">SA 704 - T99 0189b17–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa704/vi/tue_sy-thang" target="_blank" rel="noopener">sa704/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 704 - T99 0189b17–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa704/vi/tue_sy-thang" target="_blank" rel="noopener">sa704/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 704 - T99 0189b22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa704/vi/tue_sy-thang" target="_blank" rel="noopener">sa704/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 704 - T99 0189b22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa704/vi/tue_sy-thang" target="_blank" rel="noopener">sa704/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

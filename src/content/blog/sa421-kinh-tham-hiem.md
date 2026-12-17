@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Các ông hãy đi cùng Ta đi đến vách núi sâu nguy hiểm.”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thưa vâng Thế Tôn.”</p>
-<span class="kinh-cite">SA 421 - T99 0111a21–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 421 - T99 0111a21–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hang núi này thật sâu hiểm - SA 421 ¶3</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn dữ chư đại chúng chí thâm hiểm nham, phu tọa nhi tọa, chu táp quán sát thâm hiểm nham dĩ, cáo chư Tỳ-kheo: “Thử nham cực đại thâm hiểm.”</p>
 <p class="viet">Bấy giờ, Thế Tôn cùng đại chúng đến vách núi sâu nguy hiểm, trải tòa ngồi, sau khi đi quan sát chung quanh hang núi sâu hiểm trở xong, rồi bảo các Tỳ-kheo:</p>
 <p class="viet">“Hang núi này thật là sâu và nguy hiểm.”</p>
-<span class="kinh-cite">SA 421 - T99 0111a22–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 421 - T99 0111a22–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo hỏi điều đáng sợ hơn - SA 421 ¶4-5</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, hữu dị Tỳ-kheo tòng tọa khởi, chỉnh y phục, vi Phật tác lễ, cáp chưởng bạch Phật ngôn: “Thế Tôn! Thử cực thâm hiểm, nhiên phục hữu nhất cực thâm hiểm cực hiểm ư thử, thậm khả bố uý giả bất?”</p>
 <p class="viet">Lúc ấy có Tỳ-kheo từ chỗ ngồi đứng dậy, sửa lại y phục, đảnh lễ Phật, rồi chắp tay bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, vách núi này thật là sâu hiểm, nhưng còn có thứ gì sâu hiểm cùng cực và đáng sợ hơn nó không?”</p>
-<span class="kinh-cite">SA 421 - T99 0111a24–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 421 - T99 0111a24–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không biết bốn đế là vực thẳm lớn nhất - SA 421 ¶6-7</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tri kỳ ý, tức cáo ngôn: “Như thị, Tỳ-kheo! Thử cực thâm hiểm, nhiên phục hữu đại thâm hiểm hiểm ư thử giả, thậm khả bố uý, vị chư sa-môn, Bà-la-môn ư khổ thánh đế bất như thực tri, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế bất như thực tri, bỉ ư sanh bản chư hành lạc trước, ư lão, bệnh, tử, ưu, bi, não, khổ sanh bản chư hành lạc trước, nhi tác thị hành; lão, bệnh, tử, ưu, bi, não, khổ hạnh, chuyển tăng trưởng cố, đoạ ư sanh thâm hiểm chi xử; đoạ ư lão, bệnh, tử, ưu, bi, não, khổ thâm hiểm chi xử. Như thị, Tỳ-kheo! Thử tắc đại thâm hiểm hiểm ư thử giả. Thị cố, Tỳ-kheo! Ư tứ thánh đế vị vô gian đẳng giả, đương cần phương tiện, khởi tăng thướng dục, học vô gian đẳng.”</p>
 <p class="viet">Phật biết ý của Tỳ-kheo này nên đáp liền:</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, vách núi này rất sâu hiểm, nhưng đối với nó còn có thứ sâu hiểm đáng sợ hơn nữa, đó là Sa-môn, Bà-la-môn không biết như thật Khổ Thánh đế; không biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Những vị này hoan lạc nơi các hành vốn là cội gốc của sự sanh; hoan lạc nơi các hành vốn là cội gốc của sự già, bệnh, chết, ưu, bi, khổ, não, mà tạo tác các hành này, khiến cho các hành lão, bệnh, tử, ưu, bi, khổ, não càng ngày càng tăng trưởng, để rơi vào chỗ sâu hiểm của lão, bệnh, tử, ưu, bi, khổ, não. Như vậy, Tỳ-kheo, cái này rất sâu hiểm; nguy hiểm hơn cả cái kia. Cho nên Tỳ-kheo đối với bốn Thánh đế nếu chưa hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 421 - T99 0111a27–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 421 - T99 0111a27–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 421 - T99 0111b08–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 421 - T99 0111b08–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa421/vi/tue_sy-thang" target="_blank" rel="noopener">sa421/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

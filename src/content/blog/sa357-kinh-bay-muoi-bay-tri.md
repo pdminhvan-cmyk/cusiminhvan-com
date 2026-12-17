@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, cây Kỳ-đà thuộc nước Xá-vệ, thì bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bảy mươi bảy thứ trí, hãy lắng nghe, khéo suy nghĩ, Ta sẽ vì các ông mà nói. Thế nào là bảy mươi bảy thứ trí? Đó là trí về sanh duyên nên có già chết; trí về sự không phải ngoài sanh làm duyên mà có già chết; trí về sanh quá khứ làm duyên nên có già chết; trí về sự không phải ngoài sanh quá khứ làm duyên mà có già chết; trí về sanh vị lai làm duyên nên có già chết; cùng với trí về pháp trụ, là trí về vô thường, hữu vi, tâm duyên mà sanh, là pháp đoạn tận, là pháp biến dịch, pháp ly dục, pháp diệt, đoạn biến tri. Cũng vậy, trí về sanh, hữu, thủ, ái, thọ, xúc, sáu nhập xứ, danh sắc, thức, hành; trí về vô minh duyên nên có hành, trí về sự không phải ngoài vô minh làm duyên mà có hành; trí về vô minh quá khứ làm duyên nên có hành, trí về sự không phải ngoài vô minh quá khứ làm duyên mà có hành; trí về vô minh vị lai làm duyên nên có hành, trí về sự chẳng phải ngoài vô minh vị lai làm duyên mà có hành; cùng với trí pháp trụ là trí về vô thường, hữu vi, tâm duyên mà sanh, là pháp đoạn tận, là pháp biến dịch, pháp ly dục, pháp diệt, đoạn biến tri. Đó gọi là bảy mươi bảy thứ trí.”</p>
-<span class="kinh-cite">SA 357 - T99 0099c28–0100a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa357/vi/tue_sy-thang" target="_blank" rel="noopener">sa357/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 357 - T99 0099c28–0100a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa357/vi/tue_sy-thang" target="_blank" rel="noopener">sa357/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 357 - T99 0100a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa357/vi/tue_sy-thang" target="_blank" rel="noopener">sa357/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 357 - T99 0100a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa357/vi/tue_sy-thang" target="_blank" rel="noopener">sa357/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

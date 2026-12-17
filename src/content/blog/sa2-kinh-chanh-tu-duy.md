@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Đối với sắc, các ông hãy tư duy chân chánh, quán sát và biết một cách như thật sắc là vô thường. Vì sao vậy? Vì Tỳ-kheo, đối với sắc mà tư duy chân chánh, quán sát và biết một cách như thật sắc là vô thường, thì đối với sắc, dục tham được đoạn trừ. Do dục tham được đoạn trừ mà nói là tâm giải thoát.</p>
-<span class="kinh-cite">SA 2 - T99 0001a17–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 2 - T99 0001a17–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ, tưởng, hành, thức cũng vậy - SA 2 ¶3</div><div class="kinh-body">
 <p class="han">「如是受、想、行、識當正思惟，觀識無常如實知。所以者何？於識正思惟，觀識無常者，則於識欲貪斷；欲貪斷者，說心解脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị thọ, tưởng, hành, thức đương chánh tư duy, quán thức vô thường như thực tri. Sở dĩ giả hà? Ư thức chánh tư duy, quán thức vô thường giả, tắc ư thức dục tham đoạn; dục tham đoạn giả, thuyết tâm giải thoát.</p>
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức các ông hãy tư duy chân chánh, quán sát và biết một cách như thật… thức là vô thường. Vì sao vậy? Vì Tỳ-kheo, đối với thức mà tư duy chân chánh, quán sát và biết một cách như thật… thức là vô thường, thì đối với thức, dục tham được đoạn trừ. Do dục tham được đoạn trừ mà nói là tâm giải thoát.</p>
-<span class="kinh-cite">SA 2 - T99 0001a20–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 2 - T99 0001a20–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tự chứng giải thoát - SA 2 ¶4-5</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị tâm giải thoát giả, nhược dục tự chứng, tắc năng tự chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’ Như thị chánh tư duy vô thường, khổ, không, phi ngã diệc phục như thị.”</p>
 <p class="viet">“Như vậy, Tỳ-kheo, nếu muốn tự chứng tâm giải thoát này thì có thể tự chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong và tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Cũng như tư duy chân chánh về vô thường, khổ, không, phi ngã cũng như vậy.”</p>
-<span class="kinh-cite">SA 2 - T99 0001a23–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 2 - T99 0001a23–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 2 - T99 0001a26–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 2 - T99 0001a26–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa2/vi/tue_sy-thang" target="_blank" rel="noopener">sa2/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

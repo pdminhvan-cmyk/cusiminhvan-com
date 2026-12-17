@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Thời, hữu nhất thiên tử, dung sắc tuyệt diệu, ư hậu dạ thời lai nghệ Phật sở, kê thủ Phật túc, thoái tọa nhất diện. Thân chư quang minh biến chiếu Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Thiên tử tướng mạo tuyệt vời, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ chân Phật, rồi ngồi lui qua một bên; từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Thiên tử này bạch Phật:</p>
-<span class="kinh-cite">SA 1267 - T99 0348b07–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1267 - T99 0348b07–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không vin, không trụ mà vượt dòng xiết - SA 1267 ¶2-5</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Không chỗ vin duyên, cũng không chỗ trụ mà vượt qua dòng xiết, ý nghĩa ấy thế nào?”</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Này Thiên tử, Ta ôm chặt như vậy, như vậy, tiến thẳng như vậy, như vậy; không bị nước cuốn trôi. Không ôm chặt như vậy, như vậy, không tiến thẳng như vậy, như vậy, thì bị nước cuốn trôi. Thiên tử, như vậy gọi là không chỗ vin duyên, cũng không chỗ trụ mà vượt qua dòng xiết.”</p>
-<span class="kinh-cite">SA 1267 - T99 0348b10–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1267 - T99 0348b10–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ của Thiên tử - SA 1267 ¶6</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Khi ấy Thiên tử kia nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn ái ân đời.</p>
-<span class="kinh-cite">SA 1267 - T99 0348b18–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1267 - T99 0348b18–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật dạy, hoan hỷ, tùy hỷ đảnh lễ chân Phật, rồi biến mất.</p>
-<span class="kinh-cite">SA 1267 - T99 0348b20–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1267 - T99 0348b20–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1267/vi/tue_sy-thang" target="_blank" rel="noopener">sa1267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

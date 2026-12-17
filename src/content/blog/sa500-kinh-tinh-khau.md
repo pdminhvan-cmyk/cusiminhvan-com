@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sa-môn đang ăn phải không?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Vâng, đang ăn.”</p>
-<span class="kinh-cite">SA 500 - T99 0131c10–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 500 - T99 0131c10–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn câu hỏi về cách ăn - SA 500 ¶3</div><div class="kinh-body">
@@ -65,14 +65,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa tỷ muội, không.”</p>
 <p class="viet">Lại hỏi:</p>
 <p class="viet">“Tôi hỏi Sa-môn đang ăn phải không, Sa-môn đáp là đang ăn. Tôi hỏi ngửa mặt lên mà ăn chăng? Sa-môn đáp là không; hỏi cúi mặt xuống mà ăn chăng? Sa-môn đáp không; hỏi xoay mặt bốn phương mà ăn chăng? Sa-môn đáp là không; hỏi xoay mặt bốn góc mà ăn chăng? Sa-môn đều trả lời không. Những gì Sa-môn nói như vậy là có ý nghĩa gì?”</p>
-<span class="kinh-cite">SA 500 - T99 0131c15–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 500 - T99 0131c15–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn cách ăn tà mạng - SA 500 ¶4</div><div class="kinh-body">
 <p class="han">尊者舍利弗言：「姊妹！諸所有沙門、婆羅門明於事者、明於橫法、邪命求食者、如是沙門、婆羅門下口食也。若諸沙門、婆羅門仰觀星曆，邪命求食者，如是沙門、婆羅門則為仰口食也。若諸沙門、婆羅門為他使命，邪命求食者。如是沙門、婆羅門則為方口食也。若有沙門、婆羅門為諸醫方種種治病，邪命求食者，如是沙門、婆羅門則為四維口食也。姊妹！我不墮此四種邪命而求食也。然我，姊妹！但以法求食而自活也，是故我說不為四種食也。」</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Này tỷ muội, những Sa-môn, Bà-la-môn có kiến thức về sự vật, có kiến thức về hoành pháp, kiếm ăn một cách tà mạng; những Sa-môn, Bà-la-môn này cúi mặt mà ăn. Nếu Sa-môn, Bà-la-môn nào ngước mặt nhìn xem hiện tượng trăng sao, kiếm ăn một cách tà mạng như vậy; Sa-môn, Bà-la-môn này ngửa mặt mà ăn. Nếu Sa-môn, Bà-la-môn nào làm sứ giả cho người khác, kiếm ăn một cách tà mạng, những Sa-môn, Bà-la-môn như vậy xoay mặt bốn phương mà ăn. Nếu Sa-môn, Bà-la-môn nào làm thuốc trị các thứ bệnh, kiếm ăn một cách tà mạng, những Sa-môn, Bà-la-môn như vậy xoay mặt bốn góc mà ăn. Này tỷ muội, tôi không thuộc vào cách kiếm ăn theo bốn thứ tà mạng này, mà tôi chỉ theo đúng pháp kiếm ăn để tự nuôi sống. Cho nên, tôi nói là không phải là bốn cách ăn tà mạng đó.”</p>
-<span class="kinh-cite">SA 500 - T99 0131c22–0132a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 500 - T99 0131c22–0132a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời khen ngợi và kết cục - SA 500 ¶5-6</div><div class="kinh-body">
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tịnh khẩu ngoại đạo xuất gia ni văn tôn giả Xá-lợi-phất sở thuyết, hoan hỷ tùy hỷ nhi khứ. Thời, tịnh khẩu ngoại đạo xuất gia ni ư Vương Xá thành lý hạng tứ cù xử tán thán ngôn: “Sa-môn thích tử tịnh mạng tự hoạt, cực tịnh mạng tự hoạt; chư hữu dục vi thí giả, ưng thí sa-môn thích chủng tử; nhược dục vi phúc giả, ưng ư sa-môn thích tử sở tác phúc.” Thời, hữu chư ngoại đạo xuất gia văn tịnh khẩu ngoại đạo xuất gia ni tán thán sa-môn thích tử thanh, dĩ tật đố tâm, hại bỉ tịnh khẩu ngoại đạo xuất gia ni, mạng chung chi hậu sanh Đâu-suất thiên, dĩ ư tôn giả Xá-lợi-phất sở sanh tín tâm cố dã.</p>
 <p class="viet">Khi xuất gia ngoại đạo tên là Tịnh Khẩu nghe Tôn giả Xá-lợi-phất nói xong, hoan hỷ, tùy hỷ từ giã, rồi bà đi đến chỗ ngã tư đường trong thành Vương xá, khen ngợi rằng: ‘Sa-môn Thích tử nuôi sống chân chính, tự nuôi sống rất chân chính! Nếu người nào muốn bố thí cúng dường, thì nên cúng dường cho Sa-môn Thích tử; nếu muốn tạo phước, thì nên đến Sa-môn Thích tử tạo phước.”</p>
 <p class="viet">Lúc ấy các Sa-môn ngoại đạo nghe xuất gia nữ ngoại đạo tên là Tịnh Khẩu khen ngợi Sa-môn họ Thích, bèn khởi tâm tật đố hại bà ấy. Nữ ngoại đạo ấy bị họ hại chết, được sanh lên cõi trời Đâu-suất, nhờ sanh lòng tin đối với Tôn giả Xá-lợi-phất.</p>
-<span class="kinh-cite">SA 500 - T99 0132a03–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 500 - T99 0132a03–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa500/vi/tue_sy-thang" target="_blank" rel="noopener">sa500/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

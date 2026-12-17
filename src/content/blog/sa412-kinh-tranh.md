@@ -37,14 +37,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên. Thời, hữu chúng đa Tỳ-kheo tập ư thực đường, tác như thị thuyết: “Ngã tri pháp, luật, nhữ đẳng bất tri ngã sở thuyết thành tựu, ngã đẳng sở thuyết dữ lý cáp; nhữ đẳng sở thuyết bất thành tựu, bất dữ lý cáp, ưng tiền thuyết giả, tắc tại hậu thuyết; ưng hậu thuyết giả, tắc tại tiền thuyết, nhi cộng tránh luận ngôn. Ngã luận thị nhữ đẳng bất như, năng đáp giả đương đáp.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có số đông Tỳ-kheo tụ tập nơi nhà ăn, nói với nhau như vầy: ‘Tôi biết pháp luật, các ông không biết; những gì tôi nói là thành tựu, những gì tôi nói là hợp lý; những gì các ông nói là không thành tựu, không hợp lý; cái đáng nói trước thì lại nói sau, cái đáng nói sau thì nói trước. Thế rồi tranh luận nhau. Luận của tôi đúng; luận của các ông không bằng. Ai trả lời được thì trả lời đi!’</p>
-<span class="kinh-cite">SA 412 - T99 0109c23–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa412/vi/tue_sy-thang" target="_blank" rel="noopener">sa412/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 412 - T99 0109c23–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa412/vi/tue_sy-thang" target="_blank" rel="noopener">sa412/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hãy tu học hiện quán bốn Đế - SA 412 ¶2</div><div class="kinh-body">
 <p class="han">爾時，世尊於禪定中，以天耳聞諸比丘諍論之聲……如是廣說，乃至「於四聖諦無間等者，當勤起方便，起增上欲，學無間等。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn ư thiền định trung, dĩ thiên nhĩ văn chư Tỳ-kheo tránh luận chi thanh … … như thị quảng thuyết, nãi chí “Ư tứ thánh đế vô gian đẳng giả, đương cần khởi phương tiện, khởi tăng thướng dục, học vô gian đẳng.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn đang ở trong thiền định, bằng thiên nhĩ, nghe tiếng các Tỳ-kheo tranh luận… Nói đầy đủ như trên cho đến, “bốn Thánh đế nếu chưa hiện quán thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 412 - T99 0109c27–0110a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa412/vi/tue_sy-thang" target="_blank" rel="noopener">sa412/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 412 - T99 0109c27–0110a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa412/vi/tue_sy-thang" target="_blank" rel="noopener">sa412/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 412 - T99 0110a01–a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa412/vi/tue_sy-thang" target="_blank" rel="noopener">sa412/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 412 - T99 0110a01–a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa412/vi/tue_sy-thang" target="_blank" rel="noopener">sa412/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

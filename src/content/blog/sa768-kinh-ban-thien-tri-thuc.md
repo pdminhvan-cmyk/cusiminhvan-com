@@ -37,14 +37,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành sơn cốc tinh xá.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong tinh xá Sơn cốc, thành Vương xá. Bấy giờ Tôn giả A-nan một mình ở nơi chỗ vắng, tự nghĩ như vầy: “Một nửa phạm hạnh, tức là thiện tri thức, thiện bạn đảng, thiện tùy tùng… cho đến Phật bảo A-nan:</p>
-<span class="kinh-cite">SA 768 - T99 0200c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 768 - T99 0200c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiện tri thức là trọn phạm hạnh - SA 768 ¶2</div><div class="kinh-body">
 <p class="han">時，尊者阿難獨一靜處，作如是念：「半梵行者，謂善知識、善伴黨、善隨從。」乃至。佛告阿難：「純一滿淨具梵行者，謂善知識。所以者何？我為善知識故，令諸眾生修習正見，依遠離、依無欲、依滅、向於捨，乃至修正定，依遠離、依無欲、依滅、向於捨。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả A-nan độc nhất tĩnh xử, tác như thị niệm: “Bán phạm hạnh giả, vị thiện tri thức, thiện bạn đảng, thiện tùy tòng.” Nãi chí. Phật cáo A-nan: “Thuần nhất mãn tịnh cụ phạm hạnh giả, vị thiện tri thức. Sở dĩ giả hà? Ngã vi thiện tri thức cố, lệnh chư chúng sanh tu tập chánh kiến, y viễn ly, y vô dục, y diệt, hướng ư xả, nãi chí tu chánh định, y viễn ly, y vô dục, y diệt, hướng ư xả.”</p>
 <p class="viet">“Phạm hạnh viên mãn, thuần nhất thanh tịnh, tức là thiện tri thức. Vì sao? Vì Ta là thiện tri thức nên khiến cho các chúng sanh tu tập chánh kiến, y viễn ly, y vô dục, y diệt, hướng đến xả… cho đến tu chánh định, y viễn ly, y vô dục, y diệt, hướng đến xả.”</p>
-<span class="kinh-cite">SA 768 - T99 0200c04–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 768 - T99 0200c04–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 768 - T99 0200c09–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 768 - T99 0200c09–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

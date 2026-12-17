@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại núi Ma-câu-la.</p>
 <p class="viet">Bấy giờ có Tỳ-kheo thị giả tên là La-đà đi đến chỗ Phật, đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Lành thay, Thế Tôn! Vì con mà nói tóm lược pháp yếu. Sau khi nghe pháp rồi, con sẽ ở một mình nơi vắng vẻ, sống không buông lung, chuyên tâm suy nghĩ về mục đích mà người con trai của tông tộc cạo bỏ râu tóc, mình mặc nhiễm y, chánh tín xuất gia học đạo, sống không gia đình, nỗ lực siêng năng tu các phạm hạnh, ngay trong đời này, tự tri, tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 123 - T99 0040a20–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 123 - T99 0040a20–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hữu thân: biết, đoạn, chứng, tu - SA 123 ¶3-8</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là sự diệt tận của hữu thân? Đương lai hữu ái, câu hữu với tham và hỷ, ái lạc nơi này nơi kia, hoàn toàn bị đoạn trừ, vất bỏ, nhổ sạch, ly dục, tịch diệt, tĩnh chỉ. Đó gọi là sự diệt tận của hữu thân.</p>
 <p class="viet">“Thế nào là con đường đưa đến sự diệt tận của hữu thân? Là chỉ cho Bát chánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là con đường đưa đến sự diệt tận của hữu thân. Hữu thân, nên biết: sự tập khởi của hữu thân nên đoạn; sự diệt tận của hữu thân nên chứng; con đường đưa đến sự diệt tận của hữu thân nên tu.</p>
 <p class="viet">“Này La-đà, nếu đa văn Thánh đệ tử, đối với hữu thân hoặc biết, hoặc đoạn; đối với sự tập khởi của hữu thân hoặc biết, hoặc đoạn; đối với sự diệt tận của hữu thân hoặc biết, hoặc chứng; đối với con đường đưa đến sự diệt tận của hữu thân hoặc biết, hoặc tu rồi, thì này La-đà, đó gọi là đoạn trừ ái, xả ly ái, chuyển đổi kết sử, đình chỉ mạn, chứng đắc vô gián đẳng, cứu cánh biên tế khổ.”</p>
-<span class="kinh-cite">SA 123 - T99 0040a26–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 123 - T99 0040a26–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành, từ chỗ ngồi đứng dậy làm lễ rồi cáo lui.</p>
 <p class="viet">Sau khi Đức Thế Tôn đã dạy như vậy rồi, thì Tỳ-kheo La-đà một mình ở chỗ vắng, chuyên tinh suy nghĩ về mục đích mà thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chánh tín, xuất gia, học đạo, sống không gia đình, nỗ lực siêng năng tu các phạm hạnh, ngay trong đời này, tự tri, tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Thành bậc A-la-hán, tâm khéo giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 123 - T99 0040b11–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 123 - T99 0040b11–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa123/vi/tue_sy-thang" target="_blank" rel="noopener">sa123/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

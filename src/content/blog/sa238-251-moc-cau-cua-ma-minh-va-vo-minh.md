@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vì mắt do duyên sắc nên nhãn thức sanh. Vì sao? Khi nhãn thức sanh, là do tất cả mắt và sắc làm nhân duyên. Tai và âm thanh làm nhân duyên, mũi và hương làm nhân duyên, lưỡi và vị làm nhân duyên; ý và pháp làm nhân duyên nên ý thức sanh. Vì sao? Vì những gì là ý thức, tất cả chúng đều do ý và pháp làm nhân duyên sanh ra.</p>
 <p class="viet">“Này Tỳ-kheo, đó gọi là do nhân duyên sanh ra nhãn thức, cho đến do nhân duyên sanh ra ý thức.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo kia nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 238 - T99 0057c15–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa238/vi/tue_sy-thang" target="_blank" rel="noopener">sa238/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 238 - T99 0057c15–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa238/vi/tue_sy-thang" target="_blank" rel="noopener">sa238/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA239 - Kinh Kết (<span class="han">結法</span>)
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là pháp bị kết sử trói buộc? Là mắt và sắc, tai và âm thanh, mũi và mùi, lưỡi và vị, thân và xúc, ý và pháp. Đó gọi là pháp bị kết sử trói buộc.</p>
 <p class="viet">“Thế nào là pháp kết sử? Là dục tham. Đó gọi là pháp kết sử.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 239 - T99 0057c25–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa239/vi/tue_sy-thang" target="_blank" rel="noopener">sa239/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 239 - T99 0057c25–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa239/vi/tue_sy-thang" target="_blank" rel="noopener">sa239/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA240 - Kinh Thủ (<span class="han">取法</span>)
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là pháp bị chấp thủ? Là mắt và sắc, tai và âm thanh, mũi và mùi, lưỡi và vị, thân và xúc, ý và pháp. Đó gọi là pháp bị chấp thủ.</p>
 <p class="viet">“Thế nào là pháp chấp thủ? Là dục tham. Đó gọi là pháp chấp thủ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 240 - T99 0058a02–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa240/vi/tue_sy-thang" target="_blank" rel="noopener">sa240/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 240 - T99 0058a02–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa240/vi/tue_sy-thang" target="_blank" rel="noopener">sa240/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA242 - Kinh Tri (<span class="han">知</span>)
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với mắt mà không liễu tri, không nhận thức, không đoạn tận, không ly dục, thì không thể chân chánh diệt khổ. Đối với mắt, nếu liễu tri, nhận thức, đoạn tận, ly dục, thì có thể chân chánh diệt khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như bốn kinh thuyết về mắt cho đến ý, hai mươi bốn kinh cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 242 - T99 0058b22–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa242/vi/tue_sy-thang" target="_blank" rel="noopener">sa242/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 242 - T99 0058b22–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa242/vi/tue_sy-thang" target="_blank" rel="noopener">sa242/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA244 - Kinh Ma Câu (<span class="han">魔釣</span>)
@@ -99,7 +99,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có sáu móc câu của ma. Những gì là sáu? Đó là, sắc được con mắt nếm vị, đó là móc câu của ma. Tiếng được tai nếm vị, đó là móc câu của ma. Hương được mũi nếm vị, đó là móc câu của ma. Lưỡi đắm vào vị ngọt của vị, đó là móc câu của ma. Xúc được thân nếm vị, đó là móc câu của ma. Pháp được ý nếm vị, đó là móc câu của ma. Nếu Sa-môn, Bà-la-môn nào mà mắt nếm vị ngọt của sắc, thì nên biết là Sa-môn, Bà-la-môn ấy bị móc câu của ma móc vào yết hầu của họ, đối với ma không được tự tại.”</p>
 <p class="viet">Nói uế, nói về tịnh, cũng chi tiết như trên.</p>
-<span class="kinh-cite">SA 244 - T99 0058c10–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa244/vi/tue_sy-thang" target="_blank" rel="noopener">sa244/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 244 - T99 0058c10–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa244/vi/tue_sy-thang" target="_blank" rel="noopener">sa244/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA247 - Kinh Tập Cận (<span class="han">魔</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có Sa-môn, Bà-la-môn nào mắt quen gần gũi sắc, thì bị rơi vào chỗ tự tại của ma, cho đến không giải thoát được sự trói buộc của ma. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Nếu có Sa-môn, Bà-la-môn nào, mà mắt không quen gần gũi sắc, không bị rơi vào chỗ tự tại của ma, cho đến, sẽ giải thoát được sự trói buộc của ma. Đối với tai mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh quen gần gũi: trói buộc, đắm nhiễm, vị ngọt, chòm xóm láng giềng, (nếu) sai sử, trói chặt, ngã sở, mong cầu, ham muốn, thuần, nồng hậu không bỏ, cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 247 - T99 0059b09–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa247/vi/tue_sy-thang" target="_blank" rel="noopener">sa247/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 247 - T99 0059b09–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa247/vi/tue_sy-thang" target="_blank" rel="noopener">sa247/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA248 - Kinh Thuần-đà (<span class="han">純陀</span>)
@@ -172,7 +172,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cho nên, này Tôn giả, Như Lai Ứng Cúng Chánh Đẳng Chánh Giác, bậc Tri giả, Kiến giả, đã nói, thức cũng vô thường.</p>
 <p class="viet">“Giống như có người cầm rìu vào núi, thấy cây chuối, cho là có thể dùng được, liền chặt đứt gốc, tách bỏ lá, lột bẹ để tìm lõi của nó. Nhưng lột đến chỗ tận cùng vẫn không thấy chỗ nào chắc cả. Cũng vậy, đa văn Thánh đệ tử quán sát chân chánh nhãn thức, nhĩ, tỷ, thiệt, thân, ý thức. Khi quán sát chân chánh, không có gì để chấp thủ. Vì không có gì để chấp thủ nên không có gì để đắm nhiễm; vì không có gì để đắm nhiễm nên tự mình chứng ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Khi hai vị Chánh sĩ kia nói pháp trên, cả hai đều hoan hỷ và mỗi vị trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 248 - T99 0059b18–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa248/vi/tue_sy-thang" target="_blank" rel="noopener">sa248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 248 - T99 0059b18–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa248/vi/tue_sy-thang" target="_blank" rel="noopener">sa248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA249 - Kinh Câu-hi-la (1) (<span class="han">拘絺羅</span>)
@@ -201,7 +201,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất bảo Tôn giả A-nan:</p>
 <p class="viet">“Sáu xúc nhập xứ, sau khi đã đoạn tận, ly dục, diệt tận, tịch tĩnh, có còn gì chăng? Đây là những lời hư vọng. Hoặc không còn gì chăng? Đây cũng là lời hư vọng. Hoặc có và không còn gì chăng? Đây cũng là lời hư vọng. Hoặc chẳng phải có còn chẳng phải không còn gì chăng? Đây cũng là những lời hư vọng. Nếu nói, sáu xúc nhập xứ sau khi đã đoạn tận, ly dục, diệt tận, tịch diệt, thì xa lìa các hư ngụy, đạt được Niết-bàn. Đó là những lời dạy của Phật.”</p>
 <p class="viet">Bấy giờ, hai vị Chánh sĩ đều hoan hỷ và mỗi người trở về chỗ của mình.</p>
-<span class="kinh-cite">SA 249 - T99 0059c28–0060a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa249/vi/tue_sy-thang" target="_blank" rel="noopener">sa249/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 249 - T99 0059c28–0060a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa249/vi/tue_sy-thang" target="_blank" rel="noopener">sa249/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA251 - Kinh Câu-hi-la (3) (<span class="han">拘絺羅</span>)
@@ -225,7 +225,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất trả lời:</p>
 <p class="viet">“Là biết. Biết tức là minh. Biết những gì? Mắt là vô thường, nên biết như thật mắt là vô thường; mắt là pháp sanh diệt, nên biết như thật mắt là pháp sanh diệt. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Thưa Tôn giả Ma-ha Câu-hi-la, đối với sáu xúc nhập xứ này mà như thật biết, thấy, sáng tỏ, giác ngộ, có trí tuệ, có vô gián đẳng, đó gọi là minh.”</p>
 <p class="viet">Bấy giờ, hai vị Chánh sĩ đều tùy hỷ, mỗi người trở về chỗ của mình.</p>
-<span class="kinh-cite">SA 251 - T99 0060b23–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa251/vi/tue_sy-thang" target="_blank" rel="noopener">sa251/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 251 - T99 0060b23–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa251/vi/tue_sy-thang" target="_blank" rel="noopener">sa251/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Móc câu chỉ bắt được con cá ham mồi. Cũng vậy, kinh chỉ chỗ mắc là cái "nếm vị", không phải đôi mắt hay cái đẹp.

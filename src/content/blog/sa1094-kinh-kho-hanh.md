@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật mới thành đạo, ở dưới cây Bồ-đề lớn, bên bờ sông Ni-liền-thiền, tại xứ Uất-bề-la. Bấy giờ, Thế Tôn một mình ở chỗ yên tĩnh, chuyên tâm thiền định tư duy, tự nghĩ như vầy: ‘Nay Ta khéo giải thoát khổ hạnh. Lành thay! Nay Ta khéo giải thoát khổ hạnh. Trước kia tu chánh nguyện, ngày nay đã được quả Vô thượng Bồ-đề.’</p>
 <p class="viet">Khi ấy, Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm mới thành Chánh giác đang ở dưới cây Bồ-đề, tại xứ Uất-bề-la bên bờ sông Ni-liền-thiền. Nay ta sẽ đến làm chướng ngại’. Liền biến thành một thiếu niên đến trước Phật mà nói kệ:</p>
 <p class="viet">Chỗ tu đại khổ hạnh,<br>Thường khiến được thanh tịnh,<br>Nay ngược lại, vất bỏ,<br>Ở đây tìm những gì?<br>Muốn cầu tịnh ở đây,<br>Tịnh cũng không thể được.</p>
-<span class="kinh-cite">SA 1094 - T99 0287c22–0288a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1094 - T99 0287c22–0288a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật: khổ hạnh vô ích, giới định tuệ đem lại thanh tịnh - SA 1094 ¶4-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn tự nghĩ: ‘Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
 <p class="viet">Biết các tu khổ hạnh,<br>Thảy đều không có nghĩa,<br>Hoàn toàn không được ích,<br>Như cung chỉ có tiếng.</p>
 <p class="viet">Giới, định, văn, tuệ, đạo,<br>Ta đều đã tu tập,<br>Được thanh tịnh bậc nhất,<br>Tịnh này không gì hơn.</p>
-<span class="kinh-cite">SA 1094 - T99 0288a02–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1094 - T99 0288a02–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，魔波旬作是念：「沙門瞿曇已知我心。」內懷憂慼，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ba tuần tác thị niệm: “Sa-môn Cù-đàm dĩ tri ngã tâm.” Nội hoài ưu thích, tức một bất hiện.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1094 - T99 0288a08–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1094 - T99 0288a08–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

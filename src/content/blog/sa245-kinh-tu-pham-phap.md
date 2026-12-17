@@ -37,21 +37,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở nơi tụ lạc Điều phục bác ngưu, tại Câu-lưu-sấu, lúc bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ vì các ông nói pháp, ngôn ngữ phần đầu thiện xảo, ngôn ngữ phần giữa thiện xảo, ngôn ngữ phần cuối cũng thiện xảo, nghĩa thiện xảo, vị thiện xảo, thuần nhất, thanh tịnh, phạm hạnh thanh bạch. Đó là kinh ‘Tứ phẩm pháp’, hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 245 - T99 0058c18–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 245 - T99 0058c18–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hoan hỷ và sân hận: bị ma trói - SA 245 ¶3</div><div class="kinh-body">
 <p class="han">「何等為四品法經？有眼識色可愛、可念、可樂、可著，比丘見已，歡喜、讚歎、樂著、堅住，有眼識色不可愛、不可念、不可樂著、苦厭。比丘見已，瞋恚、嫌薄。如是比丘於魔不得自在，乃至不得解脫魔繫。耳、鼻、舌、身、意亦復如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hà đẳng vi tứ phẩm pháp kinh? Hữu nhãn thức sắc khả ái, khả niệm, khả lạc, khả trước, Tỳ-kheo kiến dĩ, hoan hỷ, tán thán, lạc trước, kiên trú, hữu nhãn thức sắc bất khả ái, bất khả niệm, bất khả lạc trước, khổ yếm. Tỳ-kheo kiến dĩ, sân huệ, hiềm bạc. Như thị Tỳ-kheo ư ma bất đắc tự tại, nãi chí bất đắc giải thoát ma hệ. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị.</p>
 <p class="viet">“Kinh Tứ phẩm pháp là gì? Có sắc được nhận thức bởi mắt là đáng yêu, đáng nhớ, đáng thích, đáng say đắm. Tỳ-kheo thấy rồi thì hoan hỷ, tán thán, ái lạc, bám chặt vào đó. Có sắc được nhận thức bởi mắt là không đáng yêu, không đáng nhớ, không đáng thích đắm vào, chỉ có khổ, đáng nhàm tởm. Tỳ-kheo thấy rồi thì sân hận, bất mãn. Những Tỳ-kheo như vậy không được tự tại thoát khỏi ma,… cho đến sẽ không giải thoát khỏi sự trói buộc của ma. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
-<span class="kinh-cite">SA 245 - T99 0058c21–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 245 - T99 0058c21–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không hoan hỷ, không sân hận - SA 245 ¶4</div><div class="kinh-body">
 <p class="han">「有眼識色可愛、可念、可樂、可著，比丘見已，知喜不讚歎、不樂著堅實，有眼識色不可愛、念、樂、著，比丘見已，不瞋恚、嫌薄。如是比丘不隨魔，自在，乃至解脫魔繫。耳、鼻、舌、身、意亦復如是。是名比丘四品法經。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hữu nhãn thức sắc khả ái, khả niệm, khả lạc, khả trước, Tỳ-kheo kiến dĩ, tri hỷ bất tán thán, bất lạc trước kiên thực, hữu nhãn thức sắc bất khả ái, niệm, lạc, trước, Tỳ-kheo kiến dĩ, bất sân huệ, hiềm bạc. Như thị Tỳ-kheo bất tùy ma, tự tại, nãi chí giải thoát ma hệ. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị. Thị danh Tỳ-kheo tứ phẩm pháp kinh.”</p>
 <p class="viet">“Có sắc được nhận thức bởi mắt là đáng yêu, đáng nhớ, đáng thích, đáng say đắm. Tỳ-kheo thấy rồi không hoan hỷ, không tán thán, không ái lạc mà bám chặt vào đó. Có sắc được nhận thức bởi mắt là không đáng yêu, không đáng nhớ, không đáng thích đắm vào, chỉ có khổ, đáng nhàm tởm. Tỳ-kheo thấy rồi thì không sân hận, không bất mãn. Tỳ-kheo như vậy, không bị ma tự tại chi phối,… cho đến thoát khỏi mọi sự trói buộc của ma. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là kinh Tứ phẩm pháp của Tỳ-kheo.”</p>
-<span class="kinh-cite">SA 245 - T99 0058c26–0059a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 245 - T99 0058c26–0059a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa245/vi/tue_sy-thang" target="_blank" rel="noopener">sa245/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

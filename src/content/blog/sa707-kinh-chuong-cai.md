@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm chướng, năm cái, phiền não nơi tâm, có thể làm sút giảm trí tuệ và làm phần chướng ngại, chẳng phải minh, chẳng phải chánh giác, chẳng chuyển hướng Niết-bàn. Những gì là năm? Đó là tham dục cái, sân cái, thùy miên cái, trạo hối cái, nghi cái. Năm cái này là che kín, là bao phủ, phiền não ở tâm, khiến cho trí tuệ bị suy giảm, là phần chướng ngại, chẳng phải minh, chẳng phải đẳng giác, chẳng chuyển hướng Niết-bàn.</p>
-<span class="kinh-cite">SA 707 - T99 0189c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 707 - T99 0189c15–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy giác chi không che lấp - SA 707 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu là bảy Giác chi, thì chẳng che kín, chẳng bao phủ, chẳng phiền não nơi tâm, tăng trưởng trí tuệ, là minh, là chánh giác, chuyển hướng Niết-bàn.</p>
 <p class="viet">Những gì là bảy? Đó là Niệm giác chi… Như đã nói ở trên… cho đến Xả giác chi. Như bảy Giác chi này chẳng che kín, chẳng bao phủ, chẳng phiền não nơi tâm, tăng trưởng trí tuệ, là minh, là chánh giác, chuyển hướng Niết-bàn.”</p>
 <p class="viet">Bấy giờ, Thế Tôn liền nói bài kệ rằng:</p>
-<span class="kinh-cite">SA 707 - T99 0189c20–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 707 - T99 0189c20–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về năm cái và bảy giác chi - SA 707 ¶5-9</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu đắc Thất giác chi,<br>Thì có thể chiếu sáng;<br>Chỉ lời chân thật này,<br>Đấng Chánh Giác đã nói.</p>
 <p class="viet">Niệm giác chi là đầu,<br>Trạch pháp, chánh tư duy;<br>Tinh tấn, ỷ, hỷ giác,<br>Tam-muội, xả giác chi.</p>
 <p class="viet">Như bảy Giác chi này,<br>Chánh đạo của Mâu-ni;<br>Tùy thuận Đấng Đại Tiên,<br>Thoát sợ hãi sanh tử.</p>
-<span class="kinh-cite">SA 707 - T99 0189c25–0190a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 707 - T99 0189c25–0190a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 707 - T99 0190a06–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 707 - T99 0190a06–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa707/vi/tue_sy-thang" target="_blank" rel="noopener">sa707/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

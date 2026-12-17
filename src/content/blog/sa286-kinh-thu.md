@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Ta nhớ về thuở trước, khi chưa thành Chánh giác, sống một mình ở chỗ thanh vắng, chuyên cần tinh tấn thiền định, tư duy. Nói đầy đủ như kinh trên, chỉ có một vài sự sai biệt là:</p>
 <p class="viet">“Ví như vác mười bó củi, hai mươi bó, ba mươi bó, bốn mươi bó, năm mươi bó, trăm bó, ngàn bó, trăm ngàn bó, gom chất lại thành một đống, đốt lên thành một đống lửa lớn. Nếu có người nào cho thêm củi và cỏ khô vào, thì các Tỳ-kheo, các ông nghĩ sao, lửa này có tiếp tục cháy mãi được không?”</p>
-<span class="kinh-cite">SA 286 - T99 0080b09–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 286 - T99 0080b09–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thêm củi thì lửa cháy mãi - SA 286 ¶4-5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, có như vậy.”</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, đối với pháp bị chấp thủ, mà tham đắm vị, tham luyến, tâm hệ lụy, thì ái dục tăng trưởng. Ái này lấy thủ làm duyên. Thủ duyên hữu và cho đến tụ tập thuần một khối khổ lớn.</p>
 <p class="viet">“Này các Tỳ-kheo, nếu đống lửa đang cháy kia mà không thêm củi và cỏ khô vào, thì các Tỳ-kheo nghĩ sao, lửa kia có bị tắt không?”</p>
-<span class="kinh-cite">SA 286 - T99 0080b14–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 286 - T99 0080b14–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không thêm củi thì lửa tắt - SA 286 ¶6</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáp ngôn: “Như thị, Thế Tôn!” “Như thị, chư Tỳ-kheo! Ư sở thủ pháp quán sát vô thường, sanh diệt, ly dục, diệt tận, xả ly, tâm bất cố niệm, buộc trước, ái tắc diệt, ái diệt tắc thủ diệt … …” như thị quảng thuyết, nãi chí “Thuần đại khổ tụ diệt.”</p>
 <p class="viet">“Bạch Thế Tôn, có như vậy.”</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, đối với các pháp bị chấp thủ nên quán sát là vô thường, sanh diệt, ly dục, diệt tận, xả, tâm không tham luyến, tâm không hệ lụy, thì ái diệt. Ái diệt thì thủ diệt; nói đầy đủ như vậy cho đến, khối khổ lớn thuần nhất đã tụ tập kia cũng diệt.”</p>
-<span class="kinh-cite">SA 286 - T99 0080b18–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 286 - T99 0080b18–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 286 - T99 0080b22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 286 - T99 0080b22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa286/vi/tue_sy-thang" target="_blank" rel="noopener">sa286/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Chư Thiên, người thế gian, đối với sắc thì yêu thích, đắm nhiễm, bám trụ. Sắc này nếu vô thường, biến đổi, hoặc diệt mất, thì trời và người sẽ cảm thấy rất khổ đau. Đối với âm thanh, mùi, vị, xúc, pháp cũng yêu thích, đắm nhiễm, bám trụ; nếu các pháp này vô thường, biến đổi, hoặc diệt mất, thì trời, người sẽ sống trong đau khổ. Đối với sự hiện hữu của sắc, sự tập khởi của sắc, sự diệt tận của sắc, vị ngọt của sắc, sự tai hại của sắc, sự xuất ly sắc, Như Lai biết như thật. Vì đã biết như thật, nên đối với sắc không còn yêu thích, đắm nhiễm, bám vào. Cho dù nếu sắc này là vô thường, biến đổi, diệt tận đi nữa, thì vẫn sống an vui. Đối với sự hiện hữu, sự tập khởi, sự diệt tận, vị ngọt, tai hại, xuất ly của thanh, hương, vị, xúc, pháp, nên biết như thật. Khi đã biết như thật thì không còn ưa thích, đắn nhiễm, bám vào. Cho dù sắc này là vô thường, biến đổi, diệt tận đi nữa, thì vẫn sống an vui. Vì sao? Vì mắt và sắc làm duyên sanh ra nhãn thức, ba sự hòa hợp sanh ra nhãn xúc; xúc làm duyên sanh ra cảm thọ, hoặc khổ hoặc vui, hoặc không khổ không vui, nên sự tập khởi của thọ này, sự diệt tận của thọ này, vị ngọt của thọ này, sự tai hại của thọ này, xuất ly thọ này, nên biết như thật. Do nhân duyên sắc kia sự ách ngại phát sanh. Ách ngại bị diệt tận, đó gọi là vô thượng an ổn, Niết-bàn. Đối với sự hiện hữu của tai, mũi, lưỡi, thân, ý và… pháp làm duyên sanh ra ý thức, ba sự hòa hợp này sanh ra xúc. Xúc duyên thọ, hoặc khổ hoặc vui, hoặc không khổ không vui như vậy, đối với sự tập khởi của thọ, sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, sự xuất ly thọ này cũng phải biết như thật. Khi đã biết như thật rồi, pháp này làm nhân duyên sanh ra trở ngại và khi đã hết trở ngại rồi thì gọi là vô thượng an ổn, Niết-bàn.”</p>
-<span class="kinh-cite">SA 308 - T99 0088b16–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa308/vi/tue_sy-thang" target="_blank" rel="noopener">sa308/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 308 - T99 0088b16–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa308/vi/tue_sy-thang" target="_blank" rel="noopener">sa308/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ - SA 308 ¶3-8</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Hiền thánh thấy là khổ,<br>Thế gian cho là vui,<br>Cái khổ của thế gian,<br>Đối với Thánh là vui.</p>
 <p class="viet">Pháp sâu xa khó hiểu,<br>Thế gian sanh nghi hoặc,<br>Chìm đắm trong tối tăm,<br>Mờ mịt chẳng thấy gì.</p>
 <p class="viet">Chỉ có người trí tuệ,<br>Mở bày sự sáng tỏ,<br>Lời sâu xa như vậy,<br>Phi Thánh nào ai biết?<br>Không lại thọ thân sau,<br>Đạt xa lẽ chân thật.</p>
-<span class="kinh-cite">SA 308 - T99 0088c03–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa308/vi/tue_sy-thang" target="_blank" rel="noopener">sa308/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 308 - T99 0088c03–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa308/vi/tue_sy-thang" target="_blank" rel="noopener">sa308/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 308 - T99 0088c16–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa308/vi/tue_sy-thang" target="_blank" rel="noopener">sa308/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 308 - T99 0088c16–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa308/vi/tue_sy-thang" target="_blank" rel="noopener">sa308/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

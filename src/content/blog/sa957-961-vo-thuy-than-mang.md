@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Bà-sa:</p>
 <p class="viet">“Ông tự biết đúng lúc.”</p>
 <p class="viet">Bà-sa xuất gia nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy, ra về.</p>
-<span class="kinh-cite">SA 957 - T99 0244a10–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa957/vi/tue_sy-thang" target="_blank" rel="noopener">sa957/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 957 - T99 0244a10–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa957/vi/tue_sy-thang" target="_blank" rel="noopener">sa957/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA958 - Kinh Mục-liên (<span class="han">目連</span>)
@@ -100,7 +100,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Các Sa-môn, Bà-la-môn khác vì không biết như thật đối với sắc, sự tập khởi sắc, sự diệt tận sắc, vị ngọt của sắc, sự tai hại của sắc, sự xuất ly sắc, nên đối với việc Như Lai sau chết có còn, sanh ra chấp trước; hay sau khi chết Như Lai không còn; Như Lai sau khi chết vừa có, vừa không; Như Lai sau khi chết chẳng phải có, chẳng phải không có, sanh khởi chấp trước. Không biết như thật đối với thọ, tưởng, hành, thức,… sự tập khởi của thức, sự diệt tận của thức, vị ngọt của thức, sự tai hại của thức, sự xuất ly thức. Vì không biết như thật nên đối với việc Như Lai sau khi chết có còn, sanh ra chấp trước; sau khi chết không còn, sau khi chết vừa có vừa không, sau khi chết chẳng phải có chẳng phải không có, sanh ra chấp trước. Như Lai, biết như thật đối với sắc, biết như thật đối với sự tập khởi của sắc, sự diệt tận của sắc, vị ngọt của sắc, sự tai hại của sắc, sự xuất ly sắc. Vì biết như thật nên đối với việc Như Lai sau khi chết có còn, không chấp trước; hay sau khi chết không còn, sau khi chết vừa có vừa không có, sau khi chết chẳng phải có chẳng phải không có không sanh chấp trước. Và biết như thật đối với thọ, tưởng, hành, thức,… biết như thật đối với sự tập khởi của thức, sự diệt tận của thức, vị ngọt của thức, sự tai hại của thức, sự xuất ly thức. Vì biết như thật nên đối với việc Như Lai sau khi chết có còn, không đúng; hay sau khi chết không còn, sau khi chết vừa có vừa không có, sau khi chết chẳng phải có chẳng phải không có, cũng không đúng. Vì Như Lai là sâu xa, rộng lớn, vô lượng, vô số, nhưng tất cả đều tịch diệt.</p>
 <p class="viet">“Này Bà-sa, vì nhân như vậy, duyên như vậy, các Sa-môn, Bà-la-môn khác, nếu có người đến hỏi: ‘Như Lai sau khi chết có còn, sau khi chết không còn, sau khi chết vừa có vừa không; sau khi chết chẳng phải có chẳng phải không có’, thì vì họ mà ký thuyết. Cũng vì nhân như vậy, duyên như vậy, đối Như Lai, nếu có người nào đến hỏi: ‘Như Lai sau khi chết có còn, sau khi chết không còn, sau khi chết vừa có vừa không có; sau khi chết chẳng phải có chẳng phải không có’, thì không vì họ mà ký thuyết.”</p>
 <p class="viet">Sau khi Bà-sa xuất gia nghe những gì Tôn giả Đại Mục-kiền-liên nói, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 958 - T99 0244b11–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa958/vi/tue_sy-thang" target="_blank" rel="noopener">sa958/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 958 - T99 0244b11–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa958/vi/tue_sy-thang" target="_blank" rel="noopener">sa958/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA959 - Kinh Kỳ Tai (<span class="han">迦旃延</span>)
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bà-sa xuất gia nói:</p>
 <p class="viet">“Tiên-đà Ca-chiên-diên, nhanh thay, ngài được điều thiện lợi! Mới xuất gia chỉ một thời gian ngắn mà đã đạt được luật nghi về thân, miệng như vậy và lại được trí tuệ biện tài như vậy.”</p>
 <p class="viet">Sau khi Bà-sa xuất gia nghe những gì Tiên-đà Ca-chiên-diên nói, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 959 - T99 0244c14–0245a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa959/vi/tue_sy-thang" target="_blank" rel="noopener">sa959/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 959 - T99 0244c14–0245a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa959/vi/tue_sy-thang" target="_blank" rel="noopener">sa959/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA960 - Kinh Kỳ Đặc (<span class="han">未曾有</span>)
@@ -146,7 +146,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bà-sa xuất gia bạch Phật:</p>
 <p class="viet">“Lạ thay! Thưa Cù-đàm, giữa Đại Sư và đệ tử, nghĩa đồng nghĩa, cú đồng cú, vị đồng vị, cho đến đồng đệ nhất nghĩa. Thưa Cù-đàm, con có chút duyên sự đến tụ lạc Na-lợi-già để lo liệu công việc đã xong, tạm ghé qua chỗ Sa-môn Ca-chiên-diên, đem nghĩa như vậy, cú như vậy, vị như vậy hỏi Sa-môn Ca-chiên-diên. Tôn giả cũng dùng nghĩa như vậy, cú như vậy, vị như vậy để trả lời những gì con hỏi, như những gì Sa-môn Cù-đàm nói hôm nay. Cho nên biết, thật là kỳ đặc! Giữa Thầy và đệ tử nghĩa cú vị cả hai đều đồng.”</p>
 <p class="viet">Sau khi Bà-sa xuất gia nghe những gì Phật nói, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 960 - T99 0245a21–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa960/vi/tue_sy-thang" target="_blank" rel="noopener">sa960/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 960 - T99 0245a21–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa960/vi/tue_sy-thang" target="_blank" rel="noopener">sa960/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA961 - Kinh Hữu Ngã (<span class="han">無我</span>)
@@ -164,7 +164,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Nếu Ta đáp là có ngã, sẽ làm tăng tà kiến có từ trước của kia. Nếu đáp rằng không ngã, thì sẽ làm cho nghi hoặc trước kia, há không tăng thêm nghi hoặc sao? Nói rằng trước có ngã, từ nay sẽ đoạn diệt. Nếu trước vốn có ngã, đó là thường kiến; mà nay đoạn diệt, đó là đoạn kiến. Như Lai lìa hai bên, thuyết pháp ở giữa. Nghĩa là: ‘Cái này có, nên cái kia có; cái này khởi nên cái kia sanh. Đó là, duyên vô minh nên có hành… cho đến sanh, lão, bệnh, tử, ưu, bi, khổ, não diệt.’”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 961 - T99 0245b10–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa961/vi/tue_sy-thang" target="_blank" rel="noopener">sa961/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 961 - T99 0245b10–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa961/vi/tue_sy-thang" target="_blank" rel="noopener">sa961/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

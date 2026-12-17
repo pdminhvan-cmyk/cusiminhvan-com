@@ -26,7 +26,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 324 - T99 0091c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa324/vi/tue_sy-thang" target="_blank" rel="noopener">sa324/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 324 - T99 0091c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa324/vi/tue_sy-thang" target="_blank" rel="noopener">sa324/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Sáu ngoại nhập xứ
@@ -35,7 +35,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">爾時，世尊告諸比丘：「有六外入處。云何為六？謂色是外入處，聲、香、味、觸、法是外入處，是名六外入處。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu lục ngoại nhập xử. Vân hà vi lục? Vị sắc thị ngoại nhập xử, thanh, hương, vị, xúc, pháp thị ngoại nhập xử, thị danh lục ngoại nhập xử.”</p>
 <p class="viet">“Có sáu ngoại nhập xứ. Vậy thế nào là sáu ngoại nhập xứ? Sắc ngoại nhập xứ, thanh, hương, vị, xúc, pháp ngoại nhập xứ. Đó gọi là sáu ngoại nhập xứ.”</p>
-<span class="kinh-cite">SA 324 - T99 0091c28–0092a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa324/vi/tue_sy-thang" target="_blank" rel="noopener">sa324/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 324 - T99 0091c28–0092a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa324/vi/tue_sy-thang" target="_blank" rel="noopener">sa324/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -44,7 +44,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 324 - T99 0092a01–a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa324/vi/tue_sy-thang" target="_blank" rel="noopener">sa324/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 324 - T99 0092a01–a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa324/vi/tue_sy-thang" target="_blank" rel="noopener">sa324/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

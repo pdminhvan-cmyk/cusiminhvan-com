@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn trúc Ca-lan-đà, tại thành Vương xá. Bấy giờ Tôn giả Xá-lợi phất đang ở trong làng Ma-kiệt-đề Na-la, bị bệnh và vào Niết-bàn. Sa-di Thuần-đà chăm sóc, cúng dường. Tôn giả Xá-lợi-phất nhân bệnh mà Niết-bàn. Sa-di Thuần-đà sau khi cúng dường Tôn giả Xá-lợi-phất, nhặt lấy xá-lợi còn lại, mang theo cùng với y bát đến thành Vương xá. Đến nơi, thâu cất y bát, rửa chân xong, Sa-di Thuần-đà đi đến chỗ Tôn giả A-nan, đảnh lễ rồi, lui đứng một bên, bạch:</p>
 <p class="viet">“Bạch Tôn giả, Hòa thượng của con là Tôn giả Xá-lợi-phất đã Niết-bàn. Con đem xá-lợi và y bát về đây.”</p>
-<span class="kinh-cite">SA 638 - T99 0176b29–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 638 - T99 0176b29–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan rã rời - SA 638 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị tôn giả A-nan văn thuần đà sa di ngữ dĩ, vãng nghệ Phật sở, bạch Phật ngôn: “Thế Tôn! Ngã kim cử thể ly giải, tứ phương dịch vận, trì biện bế tắc, thuần đà sa di lai ngữ ngã ngôn: ‘Hoà thướng Xá-lợi-phất dĩ Niết-bàn, trì dư xá lợi cập y bát lai.’”</p>
 <p class="viet">Tôn giả A-nan nghe Sa-di Thuần-đà báo tin ấy rồi, liền đi đến chỗ Phật, bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, hôm nay con tưởng chừng thân thể rã rời, bốn phương đổi khác, mờ ám, nghẹn ngào không nói nên lời. Sa-di Thuần-đà nói với con rằng: ‘Hòa thượng Xá-lợi-phất đã Niết-bàn. Con đem xá-lợi và y bát về đây.’”</p>
-<span class="kinh-cite">SA 638 - T99 0176c07–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 638 - T99 0176c07–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giới thân, pháp thân có mất đi không? - SA 638 ¶5-7</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hay là pháp được thuyết mà Ta tự chứng tri, thành Đẳng chánh giác, tức là bốn Niệm xứ, bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác chi và tám Thánh đạo; đem những pháp này mà nhập Niết-bàn?”</p>
 <p class="viet">Tôn giả A-nan bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không. Tuy không đem cái thân thọ giới… cho đến các pháp đạo phẩm mà Niết-bàn, nhưng Tôn giả Xá-lợi-phất giữ giới, học nhiều, ít muốn, biết đủ, thường tu hạnh viễn ly, tinh cần, phương tiện, nhiếp niệm an trụ, nhất tâm chánh định, trí tuệ bén nhạy, trí tuệ sâu xa, trí tuệ siêu việt, trí tuệ phân biệt, trí tuệ lớn, trí tuệ rộng, trí tuệ sâu, trí tuệ không ai bằng, trí báu thành tựu, hay chỉ bày, hay dạy dỗ, hay soi sáng, hay làm cho hoan hỷ, khéo léo khen ngợi, vì chúng nói pháp. Cho nên bạch Thế Tôn, con vì pháp, vì người lãnh thọ giáo pháp, cảm thấy buồn rầu khổ não.”</p>
-<span class="kinh-cite">SA 638 - T99 0176c11–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 638 - T99 0176c11–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mọi điều thân yêu đều phải chia lìa - SA 638 ¶8</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Nhữ mạc sầu ưu khổ não. Sở dĩ giả hà? Nhược tọa, nhược khởi, nhược tác, hữu vi bại hoại chi pháp, hà đắc bất hoại, dục lệnh bất hoại giả, vô hữu thị xử, ngã tiên dĩ thuyết, nhất thiết sở ái niệm chủng chủng chư vật, thích ý chi sự, nhất thiết giai thị quai ly chi pháp, bất khả thường bảo. Thí như đại thụ, căn, hành, chi, diệp, hoa, quả mậu thịnh, đại chi tiên chiết, như đại bảo sơn, đại nham tiên băng. Như thị, Như Lai đại chúng quyến thuộc, kỳ đại thanh văn tiên bát-niết-bàn, nhược bỉ phương hữu Xá-lợi-phất trú giả, ư bỉ phương ngã tắc vô sự, nhiên kỳ bỉ phương, ngã tắc bất không, dĩ hữu Xá-lợi-phất cố, ngã tiên dĩ thuyết cố. Nhữ kim, A-nan! Như ngã tiên thuyết, sở khả ái niệm chủng chủng thích ý chi sự, giai thị biệt ly chi pháp, thị cố nhữ kim mạc đại sầu độc. A-nan! Đương tri, Như Lai bất cửu diệc đương quá khứ. Thị cố, A-nan! Đương tác tự châu nhi tự y, đương tác pháp châu nhi pháp y, đương tác bất dị châu bất dị y.”</p>
 <p class="viet">Phật dạy A-nan:</p>
 <p class="viet">“Ngươi chớ buồn rầu khổ não! Vì sao? Hoặc sanh, hoặc khởi, hoặc tạo tác, đều là pháp hữu vi bại hoại; làm sao có thể không bại hoại? Muốn cho không hoại, không có trường hợp ấy. Trước đây Ta đã nói, tất cả những vật yêu thích, những việc hợp ý, tất cả đều là pháp trái lìa, chẳng thể giữ mãi. Ví như cội cây to, rễ, cành, nhánh, lá, hoa, trái sum sê tươi tốt, cành lớn gãy trước. Như núi báu lớn, sườn lớn sụp đổ trước. Cũng vậy, trong hàng đại chúng quyến thuộc của Như Lai, Đại Thanh văn vào Niết-bàn trước. Nếu phương kia có Xá-lợi-phất an trụ thì ở phương ấy Ta vô sự, nhưng nơi ấy với Ta không phải trống không, vì có Xá-lợi-phất. Như trước đây Ta đã nói. Nay ngươi, này A-nan, như từ trước Ta đã nói, tất cả những thứ ưa thích, hợp ý đều là pháp biệt ly, bởi vậy cho nên A-nan đừng quá buồn rầu. A-nan nên biết, Như Lai chẳng bao lâu cũng sẽ ra đi. Cho nên, A-nan, hãy tự mình làm hòn đảo để tự nương tựa. Hãy lấy pháp làm nơi nương tựa, đừng lấy chỗ nào khác làm hòn đảo, đừng nương tựa vào chỗ nào khác.”</p>
-<span class="kinh-cite">SA 638 - T99 0176c23–0177a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 638 - T99 0176c23–0177a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tự làm hòn đảo, lấy pháp làm hòn đảo - SA 638 ¶9-10</div><div class="kinh-body">
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, thế nào là tự mình làm hòn đảo, tự nương tựa chính mình? Thế nào là lấy pháp làm hòn đảo, lấy pháp làm nơi nương tựa? Thế nào là không lấy cái khác làm hòn đảo, không nương tựa cái khác?”</p>
 <p class="viet">Phật đáp:</p>
 <p class="viet">“Nếu Tỳ-kheo nào sống an trú chánh niệm quán thân trên thân, tinh cần, phương tiện, chánh trí, chánh niệm, điều phục tham ưu thế gian; cũng vậy, an trú chánh niệm quán ngoại thân, nội ngoại thân; thọ, tâm, pháp trên pháp, cũng nói như vậy. A-nan, đó gọi là tự mình làm hòn đảo, tự nương tựa chính mình, tự lấy pháp làm hòn đảo, tự lấy pháp làm chỗ nương tựa, không lấy chỗ nào khác làm hòn đảo, không nương tựa chỗ nào khác.”</p>
-<span class="kinh-cite">SA 638 - T99 0177a07–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 638 - T99 0177a07–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ thực hành theo.</p>
-<span class="kinh-cite">SA 638 - T99 0177a13–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 638 - T99 0177a13–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa638/vi/tue_sy-thang" target="_blank" rel="noopener">sa638/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông nên khởi lòng thương mến và lòng từ bi. Đối với những gì các ông nói, nếu có người nào thích nghe, thích lãnh thọ, thì các ông hãy vì họ mà nói về bốn bất hoại tịnh, khiến cho chứng nhập, khiến cho an trụ. Những gì là bốn? Bất hoại tịnh đối với Phật; bất hoại tịnh đối với Pháp; bất hoại tịnh đối với Tăng; thành tựu Thánh giới. Vì sao? Dù bốn đại: đất, nước, lửa, gió có sự thay đổi tăng giảm, bốn bất hoại tịnh này chưa từng có sự tăng giảm biến khác. Chúng không tăng giảm biến khác, cho nên đa văn Thánh đệ tử đã thành tựu được đối với Phật, mà nếu bị đọa vào địa ngục, ngạ quỷ, súc sanh, thì điều này không thể có được. Cho nên, các Tỳ-kheo nên học như vầy: ‘Tôi sẽ thành tựu bất hoại tịnh đối với Phật; sẽ thành tựu bất hoại tịnh với Pháp, Tăng và thành tựu Thánh giới và sẽ thiết lập cho người khác cũng được thành tựu.’”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 836 - T99 0214b08–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa836/vi/tue_sy-thang" target="_blank" rel="noopener">sa836/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 836 - T99 0214b08–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa836/vi/tue_sy-thang" target="_blank" rel="noopener">sa836/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA837 - Kinh Năm Lỗi Của Tin Người (<span class="han">過患</span>)
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, nếu người được tin kính kia, thân hoại mạng chung, người dễ tin kính người kia sẽ nghĩ như vầy: ‘Ông là thầy ta, được ta kính trọng, nay đã qua đời; nay ta còn lý gì để vào chùa tháp này nữa?’ Khi đã không còn vào chùa nữa, thì sẽ không còn kính Tăng. Đó gọi là lỗi lầm thứ năm do dễ tin kính người sanh ra.</p>
 <p class="viet">“Cho nên, các Tỳ-kheo, phải học như vầy: ‘Ta sẽ thành tựu bất hoại tịnh đối với Phật, bất hoại tịnh đối với Pháp, Tăng và thành tựu Thánh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 837 - T99 0214b21–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa837/vi/tue_sy-thang" target="_blank" rel="noopener">sa837/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 837 - T99 0214b21–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa837/vi/tue_sy-thang" target="_blank" rel="noopener">sa837/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này rất thời sự: người trẻ dễ thần tượng một người, rồi khi thần tượng sụp đổ thì quay lưng với tất cả. Phật dạy đặt niềm tin vào giáo pháp và cộng đồng thực hành, không vào một cá nhân.
@@ -72,7 +72,7 @@ Kinh này rất thời sự: người trẻ dễ thần tượng một người,
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có Bốn loại thức ăn nuôi lớn chúng sanh, nhiếp thọ và làm tăng trưởng bốn đại. Những gì là bốn? Đó là Đoàn thực, Xúc thực, Ý tư thực và Thức thực. Cũng vậy, có bốn thứ phước đức thấm nhuần làm thức ăn an lạc. Những gì là bốn? Bất hoại tịnh đối với Phật; bất hoại tịnh đối Pháp, Tăng và thành tựu Thánh giới. Cho nên các Tỳ-kheo phải học như vầy: ‘Ta sẽ thành tựu bất hoại tịnh đối với Phật; bất hoại tịnh đối với Pháp, Tăng và thành tựu Thánh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 838 - T99 0214c26–0215a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa838/vi/tue_sy-thang" target="_blank" rel="noopener">sa838/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 838 - T99 0214c26–0215a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa838/vi/tue_sy-thang" target="_blank" rel="noopener">sa838/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA839 - Kinh Được Nghe Pháp (<span class="han">戒</span>)
@@ -85,7 +85,7 @@ Kinh này rất thời sự: người trẻ dễ thần tượng một người,
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Người thành tựu bất hoại tịnh đối với Phật, được nghe Pháp, được chúng Tăng hộ niệm và thành tựu Thánh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 839 - T99 0215a05–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa839/vi/tue_sy-thang" target="_blank" rel="noopener">sa839/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 839 - T99 0215a05–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa839/vi/tue_sy-thang" target="_blank" rel="noopener">sa839/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA840 - Kinh Lìa Bỏn Sẻn (<span class="han">戒</span>)
@@ -96,7 +96,7 @@ Kinh này rất thời sự: người trẻ dễ thần tượng một người,
 <p class="viet">Kinh kế này cũng nói như trên, nhưng có một vài sai biệt:</p>
 <p class="viet">“Người nào nếu thành tựu bất hoại tịnh đối với Phật, Pháp, Tăng, thì đối với sự bỏn sẻn nhơ nhớp trói buộc chúng sanh, sẽ xa lìa được lòng bỏn sẻn nhơ nhớp, tại gia mà an trụ giải thoát; tâm thường hành bố thí, thích bố thí, luôn an lạc trong việc thực hành xả thí bình đẳng, thành tựu được Thánh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 840 - T99 0215a10–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa840/vi/tue_sy-thang" target="_blank" rel="noopener">sa840/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 840 - T99 0215a10–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa840/vi/tue_sy-thang" target="_blank" rel="noopener">sa840/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA841 - Kinh Năm Sông (<span class="han">潤澤</span>)
@@ -110,7 +110,7 @@ Kinh này rất thời sự: người trẻ dễ thần tượng một người,
 <p class="viet">Biển lớn nhiều tốt lành,<br>Sạch mình, sạch vật khác;<br>Sâu rộng mà lặng trôi,<br>Gồm đầy trăm dòng nước.</p>
 <p class="viet">Tất cả các sông rạch,<br>Đều quy về biển lớn;<br>Nơi các loài nương sống.</p>
 <p class="viet">Thân này cũng như vậy,<br>Tu công đức thí, giới;<br>Nơi trăm phước quy về.</p>
-<span class="kinh-cite">SA 841 - T99 0215a15–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa841/vi/tue_sy-thang" target="_blank" rel="noopener">sa841/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 841 - T99 0215a15–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa841/vi/tue_sy-thang" target="_blank" rel="noopener">sa841/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA842 - Kinh Đạo Hư Dối (<span class="han">婆羅門</span>)
@@ -121,7 +121,7 @@ Kinh này rất thời sự: người trẻ dễ thần tượng một người,
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Người Bà-la-môn nói đạo hư dối, ngu si, tà ác, không chân chánh thú hướng, chẳng phải trí Đẳng giác hướng đến Niết-bàn. Người ấy giáo hóa đệ tử như vầy: Vào ngày rằm, dùng bột hồ-ma, bột am-la-ma-la tắm gội thân thể, mặc áo kiếp-bối mới, đầu phủ tơ dài, trét phân bò trên đất, mà nằm lên, rồi bảo rằng: ‘Thiện nam tử, buổi mai dậy sớm, cởi áo để ở một chỗ, thân hình trần truồng, chạy nhanh về hướng Đông. Giữa đường giả sử có gặp voi hung, ngựa dữ, trâu điên, chó dại, gai gốc, rừng rậm, hầm hố, nước sâu đi nữa vẫn phải thẳng tiến về phía trước chớ nên tránh. Nếu gặp hại mà chết, quyết sẽ được sanh lên cõi Phạm thiên.’ Đó gọi là ngoại đạo ngu si tà kiến, chẳng phải trí Đẳng giác hướng đến Niết-bàn. Ta vì các đệ tử nói về đường chính bằng phẳng chẳng phải ngu si, mà là hướng đến trí tuệ Đẳng giác, hướng đến Niết-bàn. Đó là tám Thánh đạo: Chánh kiến… cho đến chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 842 - T99 0215b02–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa842/vi/tue_sy-thang" target="_blank" rel="noopener">sa842/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 842 - T99 0215b02–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa842/vi/tue_sy-thang" target="_blank" rel="noopener">sa842/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh cho thấy thái độ rõ ràng của Phật trước những hứa hẹn kiểu "liều mình sẽ được lên trời": đó là ngu si. Con đường Ngài dạy là bằng phẳng, dựa trên hiểu biết và đạo đức.
@@ -147,7 +147,7 @@ Kinh cho thấy thái độ rõ ràng của Phật trước những hứa hẹn 
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Như những gì ông đã nói, dòng tức là tám Thánh đạo. Nhập lưu phần có bốn pháp là thân cận thiện nam tử, nghe chánh pháp, bên trong tư duy chân chánh, hướng đến pháp và thứ pháp. Người Nhập lưu thành tựu bốn pháp, là bất hoại tịnh đối với Phật, bất hoại tịnh đối với Pháp, bất hoại tịnh đối với Tăng, thành tựu Thánh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 843 - T99 0215b16–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa843/vi/tue_sy-thang" target="_blank" rel="noopener">sa843/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 843 - T99 0215b16–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa843/vi/tue_sy-thang" target="_blank" rel="noopener">sa843/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

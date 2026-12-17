@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo tên là Tam-di-ly-đề, đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui sang một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, gọi là thế gian. Vậy, thế nào gọi là thế gian?”</p>
 <p class="viet">Phật bảo Tam-di-ly-đề:</p>
-<span class="kinh-cite">SA 231 - T99 0056b12–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa231/vi/tue_sy-thang" target="_blank" rel="noopener">sa231/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 231 - T99 0056b12–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa231/vi/tue_sy-thang" target="_blank" rel="noopener">sa231/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mong manh tan vỡ gọi là thế gian - SA 231 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo tam di ly đề: “Nguy thuý bại hoại, thị danh thế gian. Vân hà nguy thuý bại hoại? Tam di ly đề! Nhãn thị nguy thuý bại hoại pháp, nhược sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, bất khổ bất lạc, bỉ nhất thiết diệc thị nguy thuý bại hoại. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị. Thị thuyết nguy thuý bại hoại pháp, danh vi thế gian.”</p>
 <p class="viet">“Mong manh tan vỡ, đó gọi là thế gian. Thế nào là mong manh tan vỡ?</p>
 <p class="viet">“Này Tam-di-ly-đề, mắt là pháp mong manh tan vỡ. Sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng đều mong manh tan vỡ. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Đó là nói rằng vì nó mong manh tan vỡ cho nên gọi là thế gian.”</p>
-<span class="kinh-cite">SA 231 - T99 0056b14–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa231/vi/tue_sy-thang" target="_blank" rel="noopener">sa231/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 231 - T99 0056b14–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa231/vi/tue_sy-thang" target="_blank" rel="noopener">sa231/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，三彌離提比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tam di ly đề Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Tam-di-ly-đề nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 231 - T99 0056b19–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa231/vi/tue_sy-thang" target="_blank" rel="noopener">sa231/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 231 - T99 0056b19–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa231/vi/tue_sy-thang" target="_blank" rel="noopener">sa231/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

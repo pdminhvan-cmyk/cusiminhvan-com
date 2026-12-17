@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ta nói, ở thế gian,<br>Năm dục, ý thứ sáu;<br>Đối chúng đã lìa hẳn,<br>Tất cả khổ đã dứt.</p>
 <p class="viet">Ta đã lìa dục kia,<br>Tâm ý thức cũng diệt.<br>Ba-tuần, Ta biết ngươi,<br>Mau đi khỏi nơi đây.</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Liền hổ thẹn, lo buồn biến mất.</p>
-<span class="kinh-cite">SA 1086 - T99 0284c29–0285a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1086/vi/tue_sy-thang" target="_blank" rel="noopener">sa1086/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1086 - T99 0284c29–0285a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1086/vi/tue_sy-thang" target="_blank" rel="noopener">sa1086/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1087 - Kinh Ngủ Nghỉ (<span class="han">睡眠</span>)
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vì lưới ái nên nhiễm,<br>Không ái, ai kéo đi?<br>Diệt tất cả hữu dư,<br>Chỉ Phật được ngủ yên.</p>
 <p class="viet">Ngươi ác Ma Ba-tuần,<br>Nói những gì ở đây?</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Liền hổ thẹn, lo buồn biến mất.</p>
-<span class="kinh-cite">SA 1087 - T99 0285a17–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1087/vi/tue_sy-thang" target="_blank" rel="noopener">sa1087/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1087 - T99 0285a17–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1087/vi/tue_sy-thang" target="_blank" rel="noopener">sa1087/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1088 - Kinh Kinh Hành (<span class="han">經行</span>)
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Dù núi Kỳ-xà-quật,<br>Trước Ta, bị bóp nát;<br>Thì chư Phật giải thoát,<br>Cũng không động mảy lông.</p>
 <p class="viet">Giả sử trong bốn biển,<br>Khiến tất cả núi non;<br>Và thân tộc phóng dật,<br>Khiến nát thành vi trần,<br>Cũng không làm lay động,<br>Một sợi tóc Như Lai.</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Liền hổ thẹn, lo buồn biến mất.</p>
-<span class="kinh-cite">SA 1088 - T99 0285b03–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1088/vi/tue_sy-thang" target="_blank" rel="noopener">sa1088/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1088 - T99 0285b03–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1088/vi/tue_sy-thang" target="_blank" rel="noopener">sa1088/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1090 - Kinh Ngủ Yên (<span class="han">無所為</span>)
@@ -96,7 +96,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Hoặc ngày, hoặc lại đêm,<br>Không tăng cũng không giảm.<br>Vì thương chúng sanh ngủ,<br>Nên không có tổn giảm.</p>
 <p class="viet">Dù dùng trăm mũi nhọn,<br>Xuyên thân, luôn khuấy động,<br>Vẫn được ngủ an ổn,<br>Vì lìa gươm bên trong.</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Liền hổ thẹn, lo buồn biến mất.</p>
-<span class="kinh-cite">SA 1090 - T99 0285c07–0286a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1090/vi/tue_sy-thang" target="_blank" rel="noopener">sa1090/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1090 - T99 0285c07–0286a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1090/vi/tue_sy-thang" target="_blank" rel="noopener">sa1090/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1091 - Kinh Cù-đề-ca (<span class="han">求德</span>)
@@ -135,7 +135,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn lại nói kệ:</p>
 <p class="viet">Bậc kiên cố như vậy,<br>Không thể tìm ở đâu.<br>Nhổ sạch gốc ân ái,<br>Cù-đề Bát-niết-bàn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1091 - T99 0286a03–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1091/vi/tue_sy-thang" target="_blank" rel="noopener">sa1091/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1091 - T99 0286a03–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1091/vi/tue_sy-thang" target="_blank" rel="noopener">sa1091/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh kể một bi kịch: một người tu nghiêm túc nhưng thất vọng vì nhiều lần thoái lui. Điều người đọc hôm nay cần mang theo là sự thoái lui trong tu tập là bình thường; chán nản kéo dài là lúc cần nói chuyện với người thân và tìm đến bác sĩ hoặc cơ sở y tế gần nhất, không phải lúc chịu đựng một mình.
@@ -290,7 +290,7 @@ Kinh kể một bi kịch: một người tu nghiêm túc nhưng thất vọng v
 <p class="viet">Trong biển lớn Chánh giác,</p>
 <p class="viet">Tìm dao động cũng vậy.</p>
 <p class="viet">Ma Ba-tuần trêu ba cô con gái rồi biến mất.</p>
-<span class="kinh-cite">SA 1092 - T99 0286b23–0287c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1092 - T99 0286b23–0287c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thế Tôn vừa thành đạo dưới cội Bồ-đề, ma Ba-tuần đến quấy phá không được nên buồn rầu ngồi vạch đất. Ba người con gái của ma xin đi cám dỗ, biến hiện nhiều hình dạng nhưng Thế Tôn không chút động tâm; bài kệ ví Như Lai như biển lớn, không có chỗ nào để lay động.
@@ -312,7 +312,7 @@ Thế Tôn vừa thành đạo dưới cội Bồ-đề, ma Ba-tuần đến qu�
 <p class="viet">Biết ma ác như vậy,</p>
 <p class="viet">Ma liền tự biến mất.</p>
 <p class="viet">Khi ấy, Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1093 - T99 0287c08–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1093 - T99 0287c08–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ma Ba-tuần biến thân thành nhiều hình sắc tốt xấu để làm chướng ngại Đức Phật mới thành đạo. Thế Tôn đáp bằng kệ rằng người khéo giữ thân, khẩu, ý không bị ma sai sử, khống chế; biết bị nhận ra, ma buồn lo biến mất.
@@ -340,7 +340,7 @@ Ma Ba-tuần biến thân thành nhiều hình sắc tốt xấu để làm chư
 <p class="viet">Được thanh tịnh bậc nhất,</p>
 <p class="viet">Tịnh này không gì hơn.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1094 - T99 0287c22–0288a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1094 - T99 0287c22–0288a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thế Tôn tự nghĩ mình đã khéo giải thoát khỏi khổ hạnh vô ích. Ma đến bảo Ngài đã rời đạo thanh tịnh; Thế Tôn đáp khổ hạnh không đem lại lợi ích, còn giới, định, văn, tuệ thì Ta đã tu tập, đạt thanh tịnh bậc nhất.
@@ -359,7 +359,7 @@ Thế Tôn tự nghĩ mình đã khéo giải thoát khỏi khổ hạnh vô íc
 <p class="viet">Dù thật không có gì,<br>Vẫn an lạc tự sống.<br>Như trời Quang âm kia,<br>Hỷ lạc là thức ăn.</p>
 <p class="viet">Dù thật không có gì,<br>Vẫn an lạc tự sống.<br>Hỷ lạc là thức ăn.<br>Không nương vào có thân.</p>
 <p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1095 - T99 0288a12–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1095/vi/tue_sy-thang" target="_blank" rel="noopener">sa1095/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1095 - T99 0288a12–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1095/vi/tue_sy-thang" target="_blank" rel="noopener">sa1095/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại thành Vương xá… cho đến Tôn giả Đại Mục-kiền-liên giữa đường thấy một chúng sanh, dịch hoàn như cái lu nước, ngồi thì xoạc chân lên trên, đi thì phải vác lên vai… cho đến Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Vương xá này, làm thợ đúc đồng, làm đồ giả, gạt người. Vì tội này nên đọa vào địa ngục. Nay vì dư báo địa ngục nên nó phải chịu cái thân như vậy, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là chân thật không khác. Các ông cần nên ghi nhớ.”</p>
-<span class="kinh-cite">SA 518 - T99 0136c27–0137a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa518/vi/tue_sy-thang" target="_blank" rel="noopener">sa518/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 518 - T99 0136c27–0137a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa518/vi/tue_sy-thang" target="_blank" rel="noopener">sa518/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như đoán đồng sư, như thị đẩu xứng khi nhân, thôn chủ, thị giam, diệc phục như thị.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
 <p class="viet">Như người thợ đúc đồng, cũng vậy người cân lường dối trá, kẻ thôn chủ, kẻ chủ chợ cũng lại như vậy.</p>
-<span class="kinh-cite">SA 518 - T99 0137a03–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa518/vi/tue_sy-thang" target="_blank" rel="noopener">sa518/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 518 - T99 0137a03–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa518/vi/tue_sy-thang" target="_blank" rel="noopener">sa518/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

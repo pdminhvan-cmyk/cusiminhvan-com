@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Uất-để-ca đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Lành thay, Đức Thế Tôn! Xin vì con nói pháp. Sau khi nghe pháp, con sẽ ở một mình chỗ vắng, chuyên tinh tư duy, sống không buông lung và suy nghĩ về lý do khiến người thiện nam cạo bỏ râu tóc, chánh tín xuất gia học đạo, sống không nhà. Nói đầy đủ như trên,… cho đếnkhông còn tái sanh nữa.”</p>
-<span class="kinh-cite">SA 624 - T99 0174c22–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 624 - T99 0174c22–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nghe mà không làm thì không lợi ích - SA 624 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đúng vậy! Đúng vậy! Như những gì ngươi nói. Nhưng đối với những pháp mà Ta đã nói, mà không làm cho Ta hài lòng, thì sự nghiệp của người kia cũng không thành tựu. Tuy đi theo sau Ta nhưng không được lợi ích, trái lại còn sanh chướng ngại.”</p>
 <p class="viet">Uất-để-ca bạch Phật:</p>
 <p class="viet">“Theo những gì Thế Tôn đã nói, con có thể làm Thế Tôn hài lòng, sự nghiệp của con được thành tựu không sanh chướng ngại. Xin Thế Tôn vì con nói pháp, con sẽ ở một mình chỗ vắng, chuyên tinh tư duy sống không buông lung. Nói đầy đủ như trên,… cho đếnkhông còn tái sanh nữa. Hai ba lần bạch thỉnh như vậy.”</p>
-<span class="kinh-cite">SA 624 - T99 0174c26–0175a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 624 - T99 0174c26–0175a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trước hết làm sạch nghiệp bản sơ - SA 624 ¶5-6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Trước hết ngươi nên làm thanh tịnh nghiệp bản sơ của mình, sau đó tu tập phạm hạnh.”</p>
 <p class="viet">Uất-để-ca bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nay con làm thế nào để tẩy sạch nghiệp bản sơ của mình để tu tập phạm hạnh?”</p>
-<span class="kinh-cite">SA 624 - T99 0175a04–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 624 - T99 0175a04–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giới, tri kiến, ba nghiệp, rồi bốn niệm xứ - SA 624 ¶7</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo uất đê ca: “Nhữ đương tiên tịnh kỳ giới, trực kỳ kiến, cụ túc tam nghiệp, nhiên hậu tu tứ niệm xử. Hà đẳng vi tứ? Nội thân thân quán niệm trú, chuyên tinh phương tiện, chánh trí chánh niệm, điều phục thế gian tham ưu. Như thị ngoại thân, nội ngoại thân thân quán niệm trú, thọ, tâm, pháp pháp quán niệm trú … …” diệc như thị quảng thuyết.</p>
 <p class="viet">Phật dạy Uất-để-ca:</p>
 <p class="viet">“Trước hết ngươi phải làm thanh tịnh cho giới, chánh trực cho tri kiến, ba nghiệp phải đầy đủ, sau đó tu tập bốn Niệm xứ. Những gì là bốn? Đó là: Sống an trú chánh niệm quán thân trên nội thân, phương tiện, tinh cần, chánh trí, chánh niệm, điều phục tham ưu thế gian. Cũng vậy, sống an trú chánh niệm quán ngoại thân, nội ngoại thân trên thân, sống an trú chánh niệm quán thọ, tâm, pháp trên pháp, cũng nói đầy đủ như vậy.”</p>
-<span class="kinh-cite">SA 624 - T99 0175a07–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 624 - T99 0175a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi Uất-để-ca nghe Phật dạy xong, tùy hỷ hoan hỷ từ chỗ ngồi đứng dậy lui ra.</p>
 <p class="viet">Sau khi nghe Phật chỉ dạy rồi, một mình Uất-để-ca ở chỗ vắng chuyên tinh tư duy, sống không buông lung, tự suy nghĩ về lý do khiến người thiện nam cạo bỏ râu tóc, khoác áo ca-sa, chánh tín xuất gia học đạo, sống không nhà,… cho đến không còn tái sanh nữa.</p>
 <p class="viet">Như những gì Uất-để-ca hỏi. Cũng vậy, những gì Tỳ-kheo khác hỏi, cũng dạy như trên.</p>
-<span class="kinh-cite">SA 624 - T99 0175a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 624 - T99 0175a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa624/vi/tue_sy-thang" target="_blank" rel="noopener">sa624/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

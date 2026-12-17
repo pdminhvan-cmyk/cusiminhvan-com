@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, các ngoại đạo đi đến chỗ Tu-thâm bảo rằng:</p>
 <p class="viet">“Hôm nay chúng tôi tập hợp đại chúng tại giảng đường Vị tằng bàn luận như vầy: ‘Từ trước đến nay chúng ta được nhà vua, đại thần, gia chủ, cư sĩ và những người khác cung kính, phụng sự, cúng dường, y phục, ẩm thực, ngọa cụ, thuốc men, nhưng ngày nay bỗng bị dứt tuyệt. Nhà vua, đại thần, gia chủ, cư sĩ và mọi người đều đua nhau phụng sự Cù-đàm và đại chúng Thanh văn. Trong đại chúng này ai là người thông minh, trí tuệ có thể lén đến trong chúng Sa-môn Cù-đàm xuất gia, học đạo, nghe pháp Sa-môn Cù-đàm rồi trở về nói lại và đem ra giáo hóa quốc vương, các đại thần, gia chủ, cư sĩ để chúng của ta trở lại được cung kính, tôn trọng cúng dường?’ Trong chúng có người nói rằng: ‘Chỉ có Tu-thâm thông minh trí tuệ, có thể lén đến trong pháp của Cù-đàm xuất gia học đạo, nghe Cù-đàm thuyết pháp chắc chắn có thể lãnh hội được để trở về nói lại.’ Cho nên chúng tôi cùng nhau đến đây mời Nhân giả nên nhận lời đi.”</p>
 <p class="viet">Bấy giờ, Tu-thâm im lặng nhận lời, đi đến trong vườn Trúc, khu Ca-lan-đà tại thành Vương xá. Lúc ấy có nhiều Tỳ-kheo ra khỏi phòng, đi kinh hành ngoài đất trống. Tu-thâm liền đi đến chỗ các Tỳ-kheo bạch rằng:</p>
-<span class="kinh-cite">SA 347 - T99 0096b26–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0096b26–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tu-thâm xin xuất gia - SA 347 ¶7-11</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, hôm nay ngoại đạo Tu-thâm muốn cầu xin được ở trong Chánh pháp xuất gia, thọ giới Cụ túc, tu phạm hạnh.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn biết rõ tâm niệm của Tu-thâm, nên bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông nên độ cho ngoại đạo Tu-thâm này được xuất gia.”</p>
-<span class="kinh-cite">SA 347 - T99 0096c24–0097a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0096c24–0097a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo tuệ giải thoát - SA 347 ¶12-19</div><div class="kinh-body">
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào, bạch Tôn giả, lời nói của Tôn giả chẳng đồng nhất, trước sau mâu thuẫn. Tại sao không đắc thiền định nhưng lại tuyên bố như vậy?”</p>
 <p class="viet">Tỳ-kheo đáp:</p>
 <p class="viet">“Tôi được tuệ giải thoát.”</p>
-<span class="kinh-cite">SA 347 - T99 0097a03–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0097a03–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trước biết pháp trụ, sau biết Niết-bàn - SA 347 ¶20-25</div><div class="kinh-body">
@@ -100,7 +100,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Không luận là ngươi biết hay không biết, mà trước hết phải tự biết pháp trụ, sau đến biết Niết-bàn, như các thiện nam tử kia một mình ở nơi thanh vắng, chuyên cần tinh tấn tư duy, sống không buông lung, xa lìa ngã kiến, tâm khéo giải thoát đã.”</p>
 <p class="viet">Tu-thâm bạch Phật:</p>
 <p class="viet">“Xin Đức Thế Tôn vì con mà nói pháp khiến cho con biết được trí pháp trụ, thấy được trí pháp trụ.”</p>
-<span class="kinh-cite">SA 347 - T99 0097a22–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0097a22–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật dẫn Tu-thâm thấy duyên khởi - SA 347 ¶26-35</div><div class="kinh-body">
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, không phải vậy.”</p>
 <p class="viet">Phật bảo Tu-thâm:</p>
 <p class="viet">“Đó gọi là trước hết biết pháp trụ, sau đến biết Niết-bàn, mà các thiện nam tử kia, một mình ở nơi thanh vắng, chuyên cần tinh tấn tư duy, sống không buông lung, xa lìa ngã kiến, không khởi lên các lậu, tâm khéo giải thoát.”</p>
-<span class="kinh-cite">SA 347 - T99 0097b15–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0097b15–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tu-thâm đắc pháp nhãn, sám hối - SA 347 ¶36-41</div><div class="kinh-body">
@@ -142,7 +142,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, có nhiều người ngoại đạo đến chỗ con nói với con: ‘Tu-thâm nên biết, chúng ta trước đây được quốc vương, đại thần, gia chủ, cư sĩ và người thế gian đều cung kính, cúng dường, mà nay bị đoạn tuyệt. Bởi vì họ đều cúng dường Sa-môn Cù-đàm và đại chúng Thanh văn. Ngày nay ông hãy lén đến trong chúng Thanh văn của Sa-môn Cù-đàm xuất gia, thọ giới pháp; khi đã thông đạt pháp của họ rồi, trở về nói cho chúng tôi nghe và đem giáo pháp đã nghe đó giáo hóa thế gian khiến họ trở lại cung kính, cúng dường như trước.’ Bạch Thế Tôn vì vậy nên con đã ở trong Chánh pháp luật trộm lén xuất gia, hôm nay con xin sám hối. Xin Thế Tôn thương xót cho phép con được sám hối.”</p>
 <p class="viet">Vì lòng từ bi nên Phật bảo Tu-thâm:</p>
 <p class="viet">“Ta nhận sự sám hối của ngươi. Ngươi nên nói đầy đủ: ‘Ngày xưa vì con ngu si, bất thiện, vô trí nên ở trong Chánh pháp luật trộm lén xuất gia. Ngày nay ăn năn lỗi lầm, tự thấy tội, tự biết tội, trong đời sau sẽ thành tựu luật nghi, công đức tăng trưởng, cuối cùng không thoái giảm.’ Vì sao? Vì người có tội tự thấy, tự biết và ăn năn lỗi lầm nên ở đời sau luật nghi sẽ thành tựu, công đức tăng trưởng, cuối cùng không thoái giảm.”</p>
-<span class="kinh-cite">SA 347 - T99 0097c04–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0097c04–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ ba trăm mũi giáo - SA 347 ¶42-46</div><div class="kinh-body">
@@ -159,7 +159,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, khổ tột cùng! Nếu bị một mũi giáo đâm vào cũng đã là đau đớn, không chịu nổi, huống chi là ba trăm mũi giáo mà có thể cam chịu được sao!”</p>
 <p class="viet">Phật bảo Tu-thâm:</p>
 <p class="viet">“Việc này còn có thể chịu đựng được, nhưng nếu như ở nơi Chánh pháp luật mà có kẻ trộm lén xuất gia, trộm thọ trì giới pháp rồi đem nói lại cho người, sẽ phải chịu thống khổ gấp bội hơn cả người kia.”</p>
-<span class="kinh-cite">SA 347 - T99 0097c23–0098a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0097c23–0098a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -168,7 +168,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是法時，外道須深漏盡意解，佛說此經已，尊者須深聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị pháp thời, ngoại đạo tu thâm lậu tận ý giải, Phật thuyết thử kinh dĩ, tôn giả tu thâm văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Trong lúc Phật nói pháp ấy rồi, ngoại đạo Tu-thâm nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 347 - T99 0098a10–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 347 - T99 0098a10–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa347/vi/tue_sy-thang" target="_blank" rel="noopener">sa347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

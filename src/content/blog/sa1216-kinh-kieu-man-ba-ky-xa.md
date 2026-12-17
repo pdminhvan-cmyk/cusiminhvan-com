@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Thời, tôn giả bà kỳ xá tự dĩ trí tuệ kham năng thiện thuyết, ư pháp thông minh phạm hạnh sở sanh kiêu mạn tâm, tức tự tâm niệm: “Ngã bất lợi, bất đắc lợi, đắc khổ bất đắc lạc, ngã tự dĩ trí tuệ khinh mạn ư bỉ thông minh phạm hạnh giả, ngã kim đương thuyết năng sanh yếm ly kệ.” Tức thuyết kệ ngôn:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả Bà-kỳ-xá tự cho trí tuệ của mình có khả năng nói hay, rồi đối với những vị phạm hạnh thông minh khác sanh tâm kiêu mạn, sau đó liền tự tâm nghĩ: ‘Ta bất lợi, sẽ không được lợi, bị khổ không được vui, ta tự cho mình có trí tuệ, mà đối với những người phạm hạnh thông minh khác khinh mạn. Bây giờ ta nên nói kệ sanh lòng yểm ly’, liền nói kệ:</p>
-<span class="kinh-cite">SA 1216 - T99 0331c03–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1216 - T99 0331c03–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ yểm ly đoạn mạn - SA 1216 ¶2-5</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đối người không che giấu,<br>Sát mạn rơi địa ngục;<br>Chánh định hay trừ ưu,<br>Thấy đạo trụ Chánh đạo.</p>
 <p class="viet">Tâm này được hỷ lạc,<br>Thấy đạo tự thâu giữ;<br>Cho nên biện không ngại,<br>Thanh tịnh lìa chướng cái.</p>
 <p class="viet">Đoạn trừ tất cả mạn,<br>Khởi minh tất cả nơi;<br>Đối Tam minh, chánh niệm,<br>Thần túc tha tâm trí.</p>
-<span class="kinh-cite">SA 1216 - T99 0331c07–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1216 - T99 0331c07–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，尊者婆耆舍說此生厭離偈已，心得清淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả bà kỳ xá thuyết thử sanh yếm ly kệ dĩ, tâm đắc thanh tịnh.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ sanh lòng yểm ly rồi, tâm được thanh tịnh.</p>
-<span class="kinh-cite">SA 1216 - T99 0331c15–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1216 - T99 0331c15–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

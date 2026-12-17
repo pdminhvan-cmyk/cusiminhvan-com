@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta cũng cày ruộng gieo giống, để cung cấp lương thực.”</p>
 <p class="viet">Bà-la-môn bạch Phật:</p>
 <p class="viet">“Tôi không thấy Sa-môn Cù-đàm sắm cái cày, cái ách, dây buộc, cái bừa, hay cái roi, mà nay Cù-đàm lại nói: “Ta cũng cày ruộng, gieo giống, để cung cấp lương thực!”</p>
-<span class="kinh-cite">SA 98 - T99 0027a11–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 98 - T99 0027a11–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ hỏi về phép cày - SA 98 ¶5-6</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy, Bà-la-môn cày ruộng Bà-la-đậu-bà-giá liền nói kệ rằng:</p>
 <p class="viet">Người tự nói cày ruộng,<br>Mà không thấy cái cày;<br>Lại bảo tôi cày ruộng.</p>
 <p class="viet">Xin cho biết phép cày.</p>
-<span class="kinh-cite">SA 98 - T99 0027a21–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 98 - T99 0027a21–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: tín tâm là hạt giống - SA 98 ¶7-11</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tự gìn giữ chánh niệm,<br>Là người giỏi chế ngự.<br>Giữ kín nghiệp thân, miệng,<br>Như thực phẩm trong kho.</p>
 <p class="viet">Chân thật là xe tốt,<br>Sống vui không biếng nhác,<br>Tinh tấn không bỏ hoang,<br>An ổn mà tiến nhanh,<br>Thẳng đến không trở lại,<br>Đến được chỗ không lo.</p>
 <p class="viet">Người cày ruộng như vậy,<br>Chứng đắc quả Niết-bàn.<br>Người cày ruộng như vậy,<br>Không tái sinh các hữu.</p>
-<span class="kinh-cite">SA 98 - T99 0027a24–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 98 - T99 0027a24–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không nhận thức ăn do nói kệ - SA 98 ¶12-16</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Rồi thì, sau khi nghe Đức Thế Tôn nói kệ, tín tâm đối với ông càng tăng, Bà-la-môn cày ruộng Bà-la-đậu-bà-giá đem dâng cúng Phật một bát đầy đồ ăn thức uống thơm ngon. Đức Thế Tôn không nhận, vì có được là do nói bài kệ. Ngài bèn nói kệ rằng:</p>
 <p class="viet">Không vì việc nói pháp,<br>Nhận ăn thức ăn này.<br>Chỉ vì lợi ích người,<br>Nói pháp không thọ thực.</p>
 <p class="viet">Nói rộng như đã nói rộng với Hỏa chủng Bà-la-môn ở trước như vậy.</p>
-<span class="kinh-cite">SA 98 - T99 0027b05–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 98 - T99 0027b05–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thức ăn đặt vào nước - SA 98 ¶17-20</div><div class="kinh-body">
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Ta không thấy chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, thiên thần, hay người thế gian nào, mà dùng thức ăn này được an ổn được. Này Bà-la-môn, ông hãy đem thức ăn này để vào trong nước không có trùng hay chỗ đất nào ít cỏ tươi.”</p>
 <p class="viet">Khi ấy, người Bà-la-môn này đem thức ăn đặt vào trong nước không có trùng, nước liền bốc khói, sôi bùng kêu xèo xèo. Như hòn sắt nóng được ném vào trong nước lạnh phát ra tiếng kêu xèo xèo; cũng vậy, thức ăn này được để vào trong nước không có trùng thì sôi bùng khói bốc lên và phát ra tiếng kêu xèo xèo. Bà-la-môn tự nghĩ: “Sa-môn Cù-đàm thật là kỳ đặc, có oai đức lớn, có oai lực lớn nên mới có thể làm cho đồ ăn thức uống thần biến như vậy.” Khi Bà-la-môn thấy thức ăn hiện điềm lành, lòng tin của ông càng tăng, lại bạch Phật rằng:</p>
-<span class="kinh-cite">SA 98 - T99 0027b12–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 98 - T99 0027b12–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đức Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nay ông có thể được phép ở trong chánh pháp, xuất gia thọ cụ túc; được làm Tỳ-kheo.”</p>
 <p class="viet">Sau khi Bà-la-môn này xuất gia rồi, một mình lặng lẽ tư duy về lý do người dòng họ quý tộc cạo bỏ râu tóc, mặc áo ca-sa, chánh tín, xuất gia, học đạo, sống không gia đình, cho đến đắc quả A-la-hán, tâm khéo giải thoát.</p>
-<span class="kinh-cite">SA 98 - T99 0027b22–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 98 - T99 0027b22–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa98/vi/tue_sy-thang" target="_blank" rel="noopener">sa98/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

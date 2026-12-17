@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong rừng Am-la tại làng Am-la, cùng các vị Tỳ-kheo Thượng tọa. Bấy giờ có Ni-kiền Nhã-đề Tử cùng với năm trăm quyến thuộc đi đến rừng Am-la, muốn dụ trưởng giả Chất-đa-la làm đệ tử. Trưởng giả Chất-đa-la nghe tin Ni-kiền Nhã-đề Tử cùng với năm trăm quyến thuộc đến rừng Am-la muốn dụ mình làm đệ tử. Sau khi nghe như vậy rồi, ông liền đi đến chỗ Ni-kiền Nhã-đề Tử. Hai bên cùng nhau chào hỏi, rồi mỗi người ngồi lui qua một bên. Bấy giờ Ni-kiền Nhã-đề Tử nói với trưởng giả Chất-đa-la:</p>
 <p class="viet">“Ông có tin Sa-môn Cù-đàm được tam-muội không giác không quán chăng?”</p>
-<span class="kinh-cite">SA 574 - T99 0152b29–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 574 - T99 0152b29–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không phải vì tin mà đến - SA 574 ¶3</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi không vì tin mà đến đây.”</p>
 <p class="viet">A-kỳ-tỳ-ca nói:</p>
 <p class="viet">“Này Trưởng giả, ông không quanh co, không dối trá, chất thực, bản chất chất trực. Này Trưởng giả, nếu người có thể dứt được hữu giác hữu quán, cũng có thể dùng dây buộc gió; hoặc người dứt hữu giác hữu quán, cũng có thể lấy một nắm đất ngăn được dòng nước sông Hằng. Ta trong lúc đi, đứng, nằm, ngồi, tri kiến thường sanh.”</p>
-<span class="kinh-cite">SA 574 - T99 0152c05–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 574 - T99 0152c05–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tín và trí cái nào hơn - SA 574 ¶4-8</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tín nên đặt trước, sau đó có trí. Tín và trí so sánh nhau thì trí là hơn.”</p>
 <p class="viet">Trưởng giả Chất-đa-la nói với Ni-kiền Nhã-đề Tử:</p>
 <p class="viet">“Tôi đã cầu được dứt hữu giác hữu quán, nội tịnh, nhất, không giác không quán, có hỷ lạc do tam-muội sanh, chứng và an trụ đệ Nhị thiền. Ban ngày tôi cũng ở trong tam-muội này. Ban đêm tôi cũng ở trong tam-muội này. Có trí như vậy thì cần gì tin Thế Tôn!”</p>
-<span class="kinh-cite">SA 574 - T99 0152c11–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 574 - T99 0152c11–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ni-kiền tự mâu thuẫn - SA 574 ¶9-11</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lúc nãy ông đã nói là tôi không quanh co, không dối trá, chất thực, bản chất chất trực, vì sao bây giờ lại nói là tôi quanh co, dối trá, không chất thực, bản chất không chất trực? Nếu như lời trước của ông là thật, thì lời sau là dối trá; hoặc lời sau thật thì lời trước dối trá! Trước ông đã nói: ‘Ta trong đi, đứng, nằm, ngồi tri kiến thường sanh, đối với trước sau, việc nhỏ như vậy mà còn không rõ thì làm sao biết được pháp siêu quá người thường, hoặc tri kiến, hoặc việc trụ an lạc?’”</p>
 <p class="viet">Trưởng giả lại hỏi Ni-kiền Nhã-đề Tử:</p>
 <p class="viet">“Có người hỏi một liền đáp một, cho đến hỏi mười đáp mười, ông có như vậy không? Nếu không hỏi một đáp một, hỏi mười đáp mười, mà đến rừng Am-la này hòng mong dụ dỗ tôi sao?”</p>
-<span class="kinh-cite">SA 574 - T99 0152c19–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 574 - T99 0152c19–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">於是尼犍若提子息閉掉頭，反拱而出，不復還顧。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị ni kiền nhược đề tử tức bế điệu đầu, phản củng nhi xuất, bất phục hoàn cố.</p>
 <p class="viet">Ngay lúc ấy Ni-kiền Nhã-đề Tử nghẹn thở, lắc đầu, chắp tay chào và đi thẳng không nhìn lại.</p>
-<span class="kinh-cite">SA 574 - T99 0152c29–0153a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 574 - T99 0152c29–0153a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa574/vi/tue_sy-thang" target="_blank" rel="noopener">sa574/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

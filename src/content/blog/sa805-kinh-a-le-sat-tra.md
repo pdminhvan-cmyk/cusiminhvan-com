@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như An-na-ban-na niệm mà Ta đã giảng dạy, các ông có tu tập không?”</p>
-<span class="kinh-cite">SA 805 - T99 0206b26–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 805 - T99 0206b26–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-lê-sắt-tra trình bày cách tu - SA 805 ¶3-6</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông tu tập thế nào An-na-ban-na niệm mà Ta đã giảng dạy?”</p>
 <p class="viet">Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Đối các hành quá khứ con không luyến tiếc, các hành vị lai không sanh ra hoan lạc, đối với các hành hiện tại không sanh ra đắm nhiễm; khéo chân chánh trừ diệt những tưởng về đối ngại bên trong và bên ngoài. Con đã tu tập An-na-ban-na niệm mà Thế Tôn đã giảng dạy như vậy.”</p>
-<span class="kinh-cite">SA 805 - T99 0206b27–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 805 - T99 0206b27–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật chỉ cách tu vi diệu hơn - SA 805 ¶7</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo a lê sắt tra Tỳ-kheo: “Nhữ thực tu ngã sở thuyết an na ban na niệm, phi bất tu, nhiên kỳ Tỳ-kheo ư nhữ sở tu an na ban na niệm sở, cánh hữu thắng diệu quá kỳ thướng giả. Hà đẳng thị thắng diệu quá a lê sắt tra sở tu an na ban na niệm giả? Thị Tỳ-kheo y chỉ thành ấp, tụ lạc … …” như tiền quảng thuyết, nãi chí “Ư diệt xuất tức quán sát thiện học, thị danh, a lê sắt tra Tỳ-kheo! Thắng diệu quá nhữ sở tu an na ban na niệm giả.”</p>
 <p class="viet">Phật bảo Tỳ-kheo A-lê-sắt-tra:</p>
 <p class="viet">“Ông thật sự đã tu An-na-ban-na niệm mà Ta đã giảng dạy, chứ chẳng phải không tu. Song có Tỳ-kheo đối với chỗ tu tập An-na-ban-na niệm của ông lại còn có phần vi diệu hơn, vượt trội hơn. Những gì là An-na-ban-na niệm vi diệu hơn, vượt trội hơn những gì An-na-ban-na niệm tu tập? Tỳ-kheo nương vào làng xóm, thành ấp mà ở, như đã nói ở trên… cho đến, quán sát diệt thở ra, phải khéo học. Này Tỳ-kheo A-lê-sắt-tra, đó gọi là An-na-ban-na niệm vi diệu hơn, vượt trội hơn những gì An-na-ban-na niệm mà ông tu tập.”</p>
-<span class="kinh-cite">SA 805 - T99 0206c06–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 805 - T99 0206c06–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 805 - T99 0206c12–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 805 - T99 0206c12–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

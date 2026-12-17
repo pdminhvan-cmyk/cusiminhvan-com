@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có pháp thoái chuyển, không thoái chuyển và sáu xúc nhập xứ. Các Tỳ-kheo hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 278 - T99 0076a04–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 278 - T99 0076a04–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp thoái chuyển - SA 278 ¶3</div><div class="kinh-body">
 <p class="han">「云何退法？謂眼識色生欲覺，彼比丘歡喜讚歎，執取繫著，隨順彼法迴轉，當知是比丘退諸善法，世尊所說，是名退法。耳、鼻、舌、身、意亦復如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà thoái pháp? Vị nhãn thức sắc sanh dục giác, bỉ Tỳ-kheo hoan hỷ tán thán, chấp thủ hệ trước, tùy thuận bỉ pháp hồi chuyển, đương tri thị Tỳ-kheo thoái chư thiện pháp, Thế Tôn sở thuyết, thị danh thoái pháp. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị.</p>
 <p class="viet">“Thế nào là pháp thoái chuyển? Khi mắt biết sắc, tri giác dục vọng phát sanh, Tỳ-kheo đó vui mừng, khen ngợi, chấp lấy, dính mắc, thuận theo sự xoay chuyển của pháp này, nên biết Tỳ-kheo này đã thoái chuyển các pháp lành. Thế Tôn nói đó là pháp thoái chuyển. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
-<span class="kinh-cite">SA 278 - T99 0076a05–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 278 - T99 0076a05–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp không thoái chuyển - SA 278 ¶4</div><div class="kinh-body">
 <p class="han">「云何名不退法？眼識色緣，生欲覺結，彼比丘不喜、不讚歎、不執取、不繫著，於彼法不隨順迴轉，當知是比丘不退轉諸善法，世尊說是不退法。耳、鼻、舌、身、意亦復如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà danh bất thoái pháp? Nhãn thức sắc duyên, sanh dục giác kết, bỉ Tỳ-kheo bất hỷ, bất tán thán, bất chấp thủ, bất hệ trước, ư bỉ pháp bất tùy thuận hồi chuyển, đương tri thị Tỳ-kheo bất thoái chuyển chư thiện pháp, Thế Tôn thuyết thị bất thoái pháp. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị.</p>
 <p class="viet">“Thế nào là pháp không thoái chuyển? Khi mắt biết sắc mà kết buộc của tri giác dục vọng không sanh, Tỳ-kheo đó không vui mừng, không khen ngợi, không chấp lấy, không dính mắc và đối với pháp này không thuận theo sự xoay chuyển, nên biết Tỳ-kheo này không thoái chuyển các pháp lành. Thế Tôn nói đó là pháp không thoái chuyển. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
-<span class="kinh-cite">SA 278 - T99 0076a09–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 278 - T99 0076a09–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu thắng nhập xứ - SA 278 ¶5-6</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà lục thắng nhập xử? Nhãn thức sắc duyên, bất sanh dục giác, kết nhiễm trước, đương tri thị Tỳ-kheo thắng bỉ nhập xử. Thắng bỉ nhập xử, thị Thế Tôn sở thuyết. Nhĩ, tỵ, thiệt, thân, ý, diệc phục như thị. Nhược bỉ Tỳ-kheo ư lục thắng nhập xử thắng dĩ, tham dục kết đoạn, sân huệ, ngu si kết đoạn. Thí như vương giả, tồi địch thắng oán, danh viết thắng vương; đoạn trừ chúng kết, danh thắng Bà-la-môn.”</p>
 <p class="viet">“Thế nào là sáu thắng nhập xứ? Khi nhãn thức duyên sắc, mà không sanh tri giác dục vọng dẫn đến kết buộc ô nhiễm, thì nên biết Tỳ-kheo này đã thắng được nhập xứ kia. Thế Tôn nói đó là thắng được nhập xứ kia. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
 <p class="viet">“Nếu Tỳ-kheo nào, đối với sáu thắng nhập xứ đã thắng được rồi, thì sẽ đoạn trừ được kết sử tham dục và sẽ đoạn trừ được kết sử ngu si, sân hận. Giống như ông vua đánh thắng oán địch và được tôn là ‘Ông vua chiến thắng’, người đã đoạn trừ các kết sử rồi được gọi là ‘Bà-la-môn chiến thắng.’”</p>
-<span class="kinh-cite">SA 278 - T99 0076a12–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 278 - T99 0076a12–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 278 - T99 0076a18–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 278 - T99 0076a18–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa278/vi/tue_sy-thang" target="_blank" rel="noopener">sa278/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

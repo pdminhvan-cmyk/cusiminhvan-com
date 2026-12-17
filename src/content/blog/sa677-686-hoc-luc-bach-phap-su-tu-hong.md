@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm học lực. Những gì là năm? Tín lực là học lực, Tinh tấn lực là học lực, Tàm lực là học lực, Quý lực là học lực, Tuệ lực là học lực.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 677 - T99 0185c21–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa677/vi/tue_sy-thang" target="_blank" rel="noopener">sa677/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 677 - T99 0185c21–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa677/vi/tue_sy-thang" target="_blank" rel="noopener">sa677/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA678 - Kinh Đương Thành Học Lực (1) (<span class="han">學力</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Các Tỳ-kheo nên học như vầy: Ta nên thành tựu tín lực là học lực; nên thành tựu tinh tấn lực là học lực; nên thành tựu tàm lực là học lực; nên thành tựu quý lực là học lực; nên thành tựu tuệ lực là học lực.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 678 - T99 0185c26–0186a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa678/vi/tue_sy-thang" target="_blank" rel="noopener">sa678/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 678 - T99 0185c26–0186a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa678/vi/tue_sy-thang" target="_blank" rel="noopener">sa678/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA679 - Kinh Quảng Thuyết Học Lực (<span class="han">學力</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Quý lực là học lực, là thế nào? Là lấy làm thẹn các điều đáng thẹn, tự thẹn về các pháp ác, bất thiện, các số phiền não đã khởi, sẽ phải chịu các quả báo khổ bức bách của sanh, lão bệnh, tử, ưu, bi, khổ, não ở trong đời vị lai. Đó gọi là Quý lực là học lực.</p>
 <p class="viet">“Tuệ lực là học lực, là thế nào? Là Thánh đệ tử trụ trí tuệ, thành tựu trí tuệ về sự sanh diệt của thế gian, về sự xuất ly, yểm ly của Thánh hiền, về sự chân chánh diệt tận khổ đã quyết định. Đó gọi là Tuệ lực là học lực.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 679 - T99 0186a03–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa679/vi/tue_sy-thang" target="_blank" rel="noopener">sa679/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 679 - T99 0186a03–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa679/vi/tue_sy-thang" target="_blank" rel="noopener">sa679/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tàm và quý ở đây gắn với hiểu biết hậu quả: thẹn với pháp ác vì thấy chúng dẫn đến khổ của sanh, già, bệnh, chết, sầu bi về sau. Đây không phải mặc cảm tội lỗi mà là sự tự trọng có hiểu biết.
@@ -88,7 +88,7 @@ Tàm và quý ở đây gắn với hiểu biết hậu quả: thẹn với phá
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Cho nên các Tỳ-kheo phải học như vầy: ‘Ta sẽ thành tựu Tín lực là học lực, Tinh tấn lực, Tàm lực, Quý lực, Tuệ lực là học lực’.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 680 - T99 0186a19–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa680/vi/tue_sy-thang" target="_blank" rel="noopener">sa680/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 680 - T99 0186a19–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa680/vi/tue_sy-thang" target="_blank" rel="noopener">sa680/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA681 - Kinh Năm Bạch Pháp (1) (<span class="han">白法</span>)
@@ -100,7 +100,7 @@ Tàm và quý ở đây gắn với hiểu biết hậu quả: thẹn với phá
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào đối với pháp thiện mà thay đổi hoặc thoái thất, hay không trụ lâu, thì Tỳ-kheo khác nên dùng năm thứ bạch pháp đến quở trách họ. Những gì là năm? Bảo rằngï: ‘Ông không có tín thâm nhập trong các pháp thiện. Nếu y trên tín thì có thể xa lìa được pháp bất thiện, tu các pháp thiện. Ông không tinh tấn, không tàm, không quý; không tuệ thâm nhập pháp thiện. Nếu y trên tuệ, có thể xa lìa các pháp bất thiện, tu các pháp thiện. Nếu Tỳ-kheo nào, đối với Chánh pháp mà không đổi thay, không thoái thất, trụ lâu, thì Tỳ-kheo khác nên dùng năm thứ bạch pháp đến chúc mừng. Những gì là năm? Có chính tín thâm nhập pháp. Nếu y trên tín, thì xa lìa được pháp bất thiện, tu các pháp thiện. Tinh tấn, có tàm, có quý, có tuệ thâm nhập. Nếu người nào y cứ vào tuệ, thì xa lìa được pháp bất thiện, tu các pháp thiện.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 681 - T99 0186a24–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa681/vi/tue_sy-thang" target="_blank" rel="noopener">sa681/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 681 - T99 0186a24–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa681/vi/tue_sy-thang" target="_blank" rel="noopener">sa681/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm đẹp của kinh: cùng năm điều ấy vừa dùng để nhắc nhở vừa dùng để khen ngợi. Nhắc bạn không phải để hạ thấp mà để chỉ ra chỗ có thể dựa vào (tín, tuệ…) mà bỏ ác làm lành.
@@ -115,7 +115,7 @@ Tàm và quý ở đây gắn với hiểu biết hậu quả: thẹn với phá
 <p class="viet">“Nếu Tỳ-kheo nào hoàn giới, thoái thất giới, Tỳ-kheo khác nên dùng năm thứ bạch pháp đến quở trách. Những gì là năm? Hoặc Tỳ-kheo không có tín đối với pháp thiện. Nếu y trên tín, thì tránh xa pháp bất thiện, tu các pháp thiện. Hoặc không có tinh tấn, tàm, quý và tuệ thâm nhập pháp thiện. Nếu y trên tuệ, thì xa lìa pháp bất thiện, tu các pháp thiện.</p>
 <p class="viet">“Nếu có Tỳ-kheo suốt đời thanh tịnh thuần nhất, phạm hạnh thanh bạch, thì Tỳ-kheo khác nên dùng năm thứ bạch pháp đến an ủi, khuyến khích, như trên đã nói.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 682 - T99 0186b08–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa682/vi/tue_sy-thang" target="_blank" rel="noopener">sa682/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 682 - T99 0186b08–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa682/vi/tue_sy-thang" target="_blank" rel="noopener">sa682/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA683 - Kinh Bất Thiện Pháp (<span class="han">不善法</span>)
@@ -127,7 +127,7 @@ Tàm và quý ở đây gắn với hiểu biết hậu quả: thẹn với phá
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu có Tỳ-kheo nào, hoặc không muốn pháp ác bất thiện sanh khởi, duy chỉ có tín nơi pháp thiện. Nếu tín bị thoái giảm, an trú lâu dài nơi bất tín, các pháp bất thiện lại sanh,… cho đến nếu muốn cho các pháp ác bất thiện không còn sanh, duy chỉ có tinh tấn, tàm, quý, tuệ. Nếu tinh tấn, tàm, quý, tuệ lực bị thoái giảm an trú lâu dài với ác tuệ, thì pháp ác bất thiện sẽ sanh ra. Nếu Tỳ-kheo nào y trên tín, thì sẽ xa lìa được pháp bất thiện, tu các pháp thiện. Người nào y cứ vào tinh tấn, tàm, quý, tuệ, thì lìa được pháp ác bất thiện và tu các pháp thiện.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 683 - T99 0186b17–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa683/vi/tue_sy-thang" target="_blank" rel="noopener">sa683/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 683 - T99 0186b17–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa683/vi/tue_sy-thang" target="_blank" rel="noopener">sa683/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tín, tinh tấn, tàm, quý, tuệ không phải thứ có một lần là xong; nếu thoái giảm và "an trú lâu dài" nơi bất tín, ác tuệ thì pháp bất thiện lại sanh.
@@ -158,7 +158,7 @@ Tín, tinh tấn, tàm, quý, tuệ không phải thứ có một lần là xong
 <p class="viet">“Lại nữa, Như Lai đã dứt sạch các lậu, tâm giải thoát vô lậu, tuệ giải thoát, hiện tại tự chứng tri, thân tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh kiếp sau nữa.’ Đó gọi là lực thứ mười của Như Lai. Nếu thành tựu được lực này, Như Lai, Ứng Cúng, Đẳng Chánh Giác đạt được trí tối thắng xứ như Phật quá khứ, có thể chuyển Phạm luân, ở giữa đại chúng rống lên tiếng rống sư tử.</p>
 <p class="viet">“Mười lực này chỉ có Như Lai mới thành tựu. Đó chính là những sự khác biệt giữa Như Lai và Thanh văn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 684 - T99 0186b27–0187b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 684 - T99 0186b27–0187b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa684/vi/tue_sy-thang" target="_blank" rel="noopener">sa684/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Về giải thoát khỏi sắc, thọ, tưởng, hành, thức thì Như Lai và A-la-hán Tuệ giải thoát giống nhau. Chỗ khác nhau là Như Lai biết đạo chưa từng được biết và thành tựu mười lực; kinh kể đủ mười lực ấy.
@@ -179,7 +179,7 @@ Về giải thoát khỏi sắc, thọ, tưởng, hành, thức thì Như Lai v�
 <p class="viet">“Đứa trẻ lúc còn nhỏ, nhũ mẫu tùy thời săn sóc, trông chừng và khi nó lớn lên đầy đủ trí tuệ rồi, thì nhũ mẫu buông xả, không cần theo dõi, vì nó đã trưởng thành, không tự buông lung nữa.</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, nếu các Thanh văn mới học, trí tuệ chưa đầy đủ, thì Như Lai sẽ tùy thời đem giáo pháp truyền dạy mà trông nom; còn những Thanh văn nào đã học lâu, trí tuệ sâu xa, kiên cố, thì Như Lai buông xả, không còn tùy thời ân cần truyền dạy, vì đã thành tựu được trí tuệ nên không còn buông lung nữa. Cho nên Thanh văn có năm thứ học lực, còn Như Lai thì đã thành tựu mười trí lực, như trên đã nói đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 685 - T99 0187b08–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa685/vi/tue_sy-thang" target="_blank" rel="noopener">sa685/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 685 - T99 0187b08–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa685/vi/tue_sy-thang" target="_blank" rel="noopener">sa685/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ví dụ cho thấy hai mặt của người dạy: lúc cần thì can thiệp mạnh, dù người học thấy đau; lúc người học đã trưởng thành thì buông tay. Kinh kết bằng đối chiếu: Thanh văn có năm học lực, Như Lai có mười trí lực.
@@ -199,7 +199,7 @@ Kinh mở đầu nhóm kinh về các lực của Như Lai; "tiếng rống sư 
 <p class="viet">“Với Thiên nhãn thanh tịnh của Như Lai vượt qua mắt người thường thấy các chúng sanh chết nơi này sanh ra nơi kia. Như trên đã nói đầy đủ.Đó gọi là lực thứ năm của Như Lai.</p>
 <p class="viet">“Lại nữa, lậu kết của Như Lai đã diệt hết, tâm giải thoát vô lậu, tuệ giải thoát. Như trên đã nói đầy đủ… Cho đến ở giữa chúng, rống lên tiếng rống sư tử. Đó gọi là lực thứ sáu của Như Lai.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 686 - T99 0187b28–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa686/vi/tue_sy-thang" target="_blank" rel="noopener">sa686/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 686 - T99 0187b28–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa686/vi/tue_sy-thang" target="_blank" rel="noopener">sa686/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Sáu lực được kể: biết xứ và phi xứ (điều có thể và không thể xảy ra), biết các pháp thọ của tâm ba thời, biết thiền giải thoát và tam-muội, biết đời trước, thiên nhãn thấy chúng sanh chết đây sanh kia, và lậu tận. Phần nhiều kinh ghi "như trên đã nói đầy đủ", tức dẫn về các kinh giải rộng ở chỗ khác.

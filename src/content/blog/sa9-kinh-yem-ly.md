@@ -26,7 +26,7 @@ Kinh thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 9 - T99 0002a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 9 - T99 0002a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Chân thật chánh quán
@@ -36,7 +36,7 @@ Kinh thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Sắc vô thường, vô thường tức khổ, khổ tức phi ngã, phi ngã giả diệc phi ngã sở. Như thị quán giả, danh chân thực chánh quán. Như thị thọ, tưởng, hành, thức vô thường, vô thường tức khổ, khổ tức phi ngã, phi ngã giả diệc phi ngã sở. Như thị quán giả, danh chân thực quán.</p>
 <p class="viet">“Sắc là vô thường. Vô thường tức là khổ. Khổ tức là chẳng phải ta. Cái gì chẳng phải ta thì cũng chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
 <p class="viet">“Cũng vậy, thọ, tưởng, hành, thức là vô thường. Vô thường tức là khổ. Khổ tức chẳng phải ta. Cái gì chẳng phải ta thì cũng chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
-<span class="kinh-cite">SA 9 - T99 0002a03–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 9 - T99 0002a03–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Nhàm chán, ly tham, giải thoát
@@ -45,7 +45,7 @@ Kinh thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="han">「聖弟子！如是觀者，厭於色，厭受、想、行、識，厭故不樂，不樂故得解脫。解脫者真實智生：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thánh đệ tử! Như thị quán giả, yếm ư sắc, yếm thọ, tưởng, hành, thức, yếm cố bất lạc, bất lạc cố đắc giải thoát. Giải thoát giả chân thực trí sanh: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Thánh đệ tử quán sát như vậy thì sẽ nhàm tởm sắc, thọ, tưởng, hành, thức. Do nhàm tởm nên không ham muốn, vì không ham muốn nên được giải thoát. Đối với giải thoát, trí chân thật phát sanh, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết sẽ không tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 9 - T99 0002a07–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 9 - T99 0002a07–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Kinh thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 9 - T99 0002a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 9 - T99 0002a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

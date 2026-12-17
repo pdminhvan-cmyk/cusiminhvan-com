@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như người ném gậy lên giữa hư không, gậy liền rơi trở xuống, hoặc gốc chạm đất, hoặc thân chạm đất, hoặc đầu chạm đất. Cũng vậy, nếu Sa-môn, Bà-la-môn nào, không biết như thật về Khổ Thánh đế; không biết như thật về Khổ tậïp Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, nên biết, Sa-môn, Bà-la-môn này, hoặc đọa vào địa ngục, hoặc đọa vào súc sanh, hoặc đọa vào ngạ quỷ. Cho nên các Tỳ-kheo đối với bốn Thánh đế này, nếu chưa hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 430 - T99 0112b04–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa430/vi/tue_sy-thang" target="_blank" rel="noopener">sa430/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 430 - T99 0112b04–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa430/vi/tue_sy-thang" target="_blank" rel="noopener">sa430/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 430 - T99 0112b10–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa430/vi/tue_sy-thang" target="_blank" rel="noopener">sa430/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 430 - T99 0112b10–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa430/vi/tue_sy-thang" target="_blank" rel="noopener">sa430/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

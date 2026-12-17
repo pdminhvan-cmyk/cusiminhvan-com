@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức. Khi ấy, có Tỳ-kheo tên là Phả-cầu-na đang đứng sau, quạt hầu, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn ai ăn thức này?”</p>
-<span class="kinh-cite">SA 372 - T99 0102a13–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 372 - T99 0102a13–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không có người ăn, chỉ có duyên - SA 372 ¶3</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo pha cầu na: “Ngã bất ngôn hữu thực thức giả, ngã nhược ngôn hữu thực thức giả, nhữ ưng tác thị vấn, ngã thuyết thức thị thực. Nhữ ưng vấn ngôn: ‘Hà nhân duyên cố hữu thức thực?’ Ngã tắc đáp ngôn: ‘Năng chiêu vị lai hữu, lệnh tương tục sanh, hữu hữu cố hữu lục nhập xử, lục nhập xử duyên xúc.’”</p>
 <p class="viet">Phật bảo Phả-cầu-na:</p>
 <p class="viet">“Ta không nói có người ăn thức. Nếu Ta nói có người ăn thức, thì ngươi nên hỏi câu ấy. Ở đây Ta nói thức là thức ăn, vậy ngươi nên hỏi như vầy: ‘Do nhân duyên gì mà có thức ăn của thức?’ Ta sẽ đáp: ‘Thức ăn của thức, có thể chiêu cảm hữu trong vị lai khiến cho nó tiếp tục sanh; do có hữu nên có sáu nhập xứ; do sáu nhập xứ làm duyên nên có xúc.’”</p>
-<span class="kinh-cite">SA 372 - T99 0102a17–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 372 - T99 0102a17–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ai xúc, ai thọ? - SA 372 ¶4-5</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ai thọ?”</p>
 <p class="viet">Phật bảo Phả-cầu-na:</p>
 <p class="viet">“Ta không nói có người thọ. Nếu Ta nói có người thọ, thì ngươi nên hỏi: ‘Ai thọ?’ Ở đây ngươi nên hỏi: ‘Do nhân duyên gì nên có thọ?’ Ta sẽ đáp như vầy: ‘Do xúc làm duyên nên có thọ; thọ làm duyên nên có ái.’”</p>
-<span class="kinh-cite">SA 372 - T99 0102a21–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 372 - T99 0102a21–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ai ái, ai thủ, ai hữu? - SA 372 ¶6-8</div><div class="kinh-body">
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, ai hữu?”</p>
 <p class="viet">Phật bảo Phả-cầu-na:</p>
 <p class="viet">“Ta không nói có người hữu. Nếu Ta nói có người hữu thì ngươi nên hỏi: ‘Ai hữu?’ Ở đây ngươi nên hỏi: ‘Do duyên gì nên có hữu?’ Ta sẽ đáp: ‘Do duyên thủ nên có hữu; có thể chiêu cảm sự chuyện hiện của hữu trong vị lai.’ Đó gọi là do có hữu nên có sáu nhập xứ; sáu nhập xứ duyên xúc, xúc duyên thọ, thọ duyên ái, ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên lão, bệnh, tử, ưu, bi, khổ, não và thuần một khối khổ tụ tập như vậy. Ngược lại nếu lục nhập xứ diệt thì xúc diệt, xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì lão, bệnh, tử, ưu, bi, khổ, não diệt và thuần một khối khổ lớn đã tụ tập bị diệt.”</p>
-<span class="kinh-cite">SA 372 - T99 0102a28–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 372 - T99 0102a28–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 372 - T99 0102b16–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 372 - T99 0102b16–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

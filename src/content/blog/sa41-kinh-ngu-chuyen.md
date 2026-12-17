@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có năm thọ ấm. Đó là sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Ta đối với năm thọ ấm này, có năm như thật tri. Như thật tri về sắc, về sự tập khởi của sắc, về vị ngọt của sắc, về tai hại của sắc và về sự xuất ly sắc. Cũng vậy, như thật tri về thọ, tưởng, hành, thức, về sự tập khởi của thức, về vị ngọt của thức, về tai hại của thức và về sự xuất ly thức.</p>
-<span class="kinh-cite">SA 41 - T99 0009b08–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009b08–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như thật tri về sắc - SA 41 ¶3-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là như thật tri về vị ngọt của sắc? Do duyên vào sắc mà sanh ra hỷ lạc. Đó gọi là vị ngọt của sắc. Như vậy, như thật tri về vị ngọt của sắc.</p>
 <p class="viet">“Thế nào là như thật tri về sự tai hại của sắc? Sắc là vô thường, khổ, là pháp biến dịch. Đóù gọi là sự tai hại của sắc. Như vậy, như thật tri về sự tai hại của sắc.</p>
 <p class="viet">“Thế nào là như thật tri về sự xuất ly sắc? Đối với sắc mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly sắc. Như vậy, như thật tri về sự xuất ly sắc.</p>
-<span class="kinh-cite">SA 41 - T99 0009b12–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009b12–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như thật tri về thọ - SA 41 ¶8-12</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là như thật tri về vị ngọt của thọ? Hỷ lạc duyên vào sáu thọ mà sanh. Đó gọi là vị ngọt của thọ. Như vậy, như thật tri về vị ngọt của thọ.</p>
 <p class="viet">“Thế nào là như thật tri về sự tai hại của thọ? Thọ là vô thường, khổ, là pháp biến dịch. Đóù gọi là tai hại của thọ. Như vậy, như thật tri về sự tai hại của thọ.</p>
 <p class="viet">“Thế nào là như thật tri về sự xuất ly thọ? Đối với thọ mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là lìa thọ. Như vậy, như thật tri về sự lìa thọ.</p>
-<span class="kinh-cite">SA 41 - T99 0009b20–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009b20–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như thật tri về tưởng - SA 41 ¶13-17</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là như thật tri về vị ngọt của tưởng? Hỷ lạc do duyên vào tưởng mà sanh. Đó gọi là vị ngọt của tưởng. Như vậy, như thật tri về vị ngọt của tưởng.</p>
 <p class="viet">“Thế nào như thật tri về sự tai hại của tưởng? Tưởng là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của tưởng. Như vậy, như thật tri về sự tai hại của tưởng.</p>
 <p class="viet">“Thế nào là như thật tri về sự xuất ly tưởng? Đối với tưởng mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự lìa tưởng. Như vậy, như thật tri về sự lìa tưởng.</p>
-<span class="kinh-cite">SA 41 - T99 0009b28–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009b28–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như thật tri về hành - SA 41 ¶18-22</div><div class="kinh-body">
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là như thật tri về vị ngọt của hành? Hỷ lạc do duyên vào hành mà sanh. Đó gọi là vị ngọt của hành. Như vậy, như thật tri về vị ngọt của hành.</p>
 <p class="viet">“Thế nào gọi là như thật tri về sự tai hại của hành? Hành là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của hành. Như vậy, như thật tri về sự tai hại của hành.</p>
 <p class="viet">“Thế nào là như thật tri về sự xuất ly hành? Đối với hành mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự xuất ly hành. Như vậy, như thật tri về sự xuất ly hành.</p>
-<span class="kinh-cite">SA 41 - T99 0009c07–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009c07–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như thật tri về thức - SA 41 ¶23-27</div><div class="kinh-body">
@@ -93,7 +93,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là như thật tri về vị ngọt của thức? Hỷ lạc do duyên vào thức mà sanh. Đó gọi là vị ngọt của thức. Như vậy, như thật tri về vị ngọt của thức.</p>
 <p class="viet">“Thế nào là như thật tri về sự tại hại của thức? Thức là vô thường, khổ, là pháp biến dịch. Đó gọi là sự tai hại của thức. Như vậy, như thật tri về sự tai hại của thức.</p>
 <p class="viet">“Thế nào là như thật tri về sự xuất ly thức? Đối với thức mà điều phục được dục tham, đoạn trừ được dục tham, vượt qua khỏi dục tham. Đó gọi là sự lìa thức. Như vậy, như thật tri về sự xuất ly của thức.</p>
-<span class="kinh-cite">SA 41 - T99 0009c16–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009c16–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh hướng và giải thoát - SA 41 ¶28-29</div><div class="kinh-body">
@@ -101,7 +101,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Nhược sa-môn, Bà-la-môn ư sắc như thị tri, như thị kiến; như thị tri, như thị kiến, ly dục hướng, thị danh chánh hướng. Nhược chánh hướng giả, ngã thuyết bỉ nhập. Thọ, tưởng, hành, thức diệc phục như thị. Nhược sa-môn, Bà-la-môn ư sắc như thực tri, như thực kiến, ư sắc sanh yếm, ly dục, bất khởi chư lậu, tâm đắc giải thoát; nhược tâm đắc giải thoát giả, tắc vi thuần nhất; thuần nhất giả, tắc phạm hạnh lập; phạm hạnh lập giả, ly tha tự tại, thị danh khổ biên. Thọ, tưởng, hành, thức diệc phục như thị.”</p>
 <p class="viet">“Tỳ-kheo, nếu Sa-môn, Bà-la-môn nào, đối với sắc mà biết như vậy, mà thấy như vậy, thì do biết như vậy, thấy như vậy người đó hướng đến ly dục, đó gọi là chánh hướng. Nếu người nào hướng đến chân chánh, thì ta nói người đó đã được thể nhập. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào, đối với sắc mà biết như thật, thấy như thật; do biết như thật, thấy như thật, đối với sắc sanh yểm ly, ly dục, không khởi lên các lậu, tâm đạt được giải thoát. Nếu người nào đã đạt được tâm giải thoát, thì người đó thuần nhứt. Người nào đã được thuần nhứt, thì phạm hạnh đã lập. Người nào phạm hạnh đã lập, không còn bị ai khống chế. Đó gọi là biên tế của khổ. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 41 - T99 0009c24–0010a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0009c24–0010a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -110,7 +110,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 41 - T99 0010a02–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 41 - T99 0010a02–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa41/vi/tue_sy-thang" target="_blank" rel="noopener">sa41/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

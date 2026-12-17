@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bà-la-môn bạch Phật:</p>
 <p class="viet">“Thưa Cù-đàm, lành thay! Những sở hành về hạnh xả theo Pháp luật của Hiền thánh.”</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1040 - T99 0272a11–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1040/vi/tue_sy-thang" target="_blank" rel="noopener">sa1040/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1040 - T99 0272a11–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1040/vi/tue_sy-thang" target="_blank" rel="noopener">sa1040/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật không chê nghi lễ của Ba-la-môn mà chuyển nghĩa: "xả" thật sự là buông bỏ hành vi xấu, không phải gội rửa thân thể. Cách dạy này gặp nhiều lần trong A-hàm: dùng ngôn ngữ người nghe quen thuộc để chỉ về đạo đức.
@@ -92,7 +92,7 @@ Phật không chê nghi lễ của Ba-la-môn mà chuyển nghĩa: "xả" thật
 <p class="viet">“Lại nữa, này Bà-la-môn, nếu họ lại trì giới, thì sẽ được sanh lên cõi trời, vì họ nhờ vào những thí ân nên được hưởng những thứ phước báo về tài bảo, áo quần, đồ ăn thức uống,… cho đến những vật dụng trang nghiêm cõi trời.</p>
 <p class="viet">“Này Bà-la-môn, đó gọi là người bố thí hành thí; khi người bố thí thọ nhận đạt-thẩn, quả báo không mất.”</p>
 <p class="viet">Sau khi Bà-la-môn Sanh Văn nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1041 - T99 0272b09–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1041/vi/tue_sy-thang" target="_blank" rel="noopener">sa1041/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1041 - T99 0272b09–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1041/vi/tue_sy-thang" target="_blank" rel="noopener">sa1041/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1042 - Kinh Bề-La-Ma (1) (<span class="han">鞞聞摩</span>)
@@ -119,7 +119,7 @@ Phật không chê nghi lễ của Ba-la-môn mà chuyển nghĩa: "xả" thật
 <p class="viet">“Là nhân duyên lìa sát sanh … cho đến chánh kiến, mười nghiệp lành thì khi thân hoại mạng chung được sanh lên trời.</p>
 <p class="viet">“Này các gia chủ Bà-la-môn, nếu người nào có những hành động đúng pháp, hành động chân chánh này, muốn cầu sanh vào nhà quyền quý Sát-lợi, hoặc dòng họ Bà-la-môn uy thế, dòng họ Cư sĩ có tiếng, đều được sanh vào đó. Vì sao? Vì nhân duyên hành động đúng pháp và hành động chân chánh. Hoặc lại muốn sanh vào Tứ thiên vương, Tam thập tam thiên … cho đến Tha hóa tự tại thiên, đều sẽ được sanh về. Vì sao? Vì hành động đúng pháp và hành động chân chánh, trì tịnh giới nên tự nhiên sẽ đạt được tất cả những gì mình muốn. Hoặc lại có người nào hành động đúng pháp và hành động chân chánh như vậy, mà muốn cầu sanh vào Phạm thiên thì cũng được sanh về. Vì sao? Vì đã tạo hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm lìa ái dục nên sẽ đạt được những sở nguyện. Hoặc lại muốn cầu sanh về cõi Quang âm, Biến tịnh, … cho đến A-già-ni-tra cũng lại như vậy. Vì sao? Vì người này trì giới thanh tịnh, tâm ly dục. Hoặc lại muốn cầu ly dục, pháp ác bất thiện, có giác, có quán, … cho đến chứng và trụ đệ Tứ thiền, tất cả được thành tựu. Vì sao? Vì người này hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm ly ái dục, nên thành tựu mọi ước nguyện. Muốn cầu Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng nhập xứ, tất cả đều được. Vì sao? Vì hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm ly ái dục, nên đạt được mọi ước nguyện. Muốn cầu đoạn tận ba kết, đắc quả Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm, vô lượng thần thông, thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, lậu tận trí, tất cả đều đạt được. Vì sao? Vì hành động đúng pháp và chân chánh, trì giới, ly dục, nên đạt được mọi ước nguyện.”</p>
 <p class="viet">Sau khi các gia chủ Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ rồi ra về.</p>
-<span class="kinh-cite">SA 1042 - T99 0272c19–0273a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0272c19–0273a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Các gia chủ làng Bề-la-ma hỏi nhân duyên gì khiến chúng sanh chết đọa địa ngục hay sanh lên trời. Đức Phật trả lời bằng mười nghiệp: hành phi pháp, bất chánh nơi thân, miệng, ý thì đọa; hành đúng pháp, chân chánh thì được sanh thiện xứ, và người trì giới, ly dục thì mọi ước nguyện đều có thể đạt.
@@ -132,7 +132,7 @@ Các gia chủ làng Bề-la-ma hỏi nhân duyên gì khiến chúng sanh chế
 <p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ phía Bắc làng Bề-la-ma. Bấy giờ, các gia chủ Bà-la-môn trong làng Bề-la-ma nghe Thế Tôn đang nghỉ trong rừng cây Thân-thứ làng Bề-la-ma. Nghe vậy, họ đi xe ngựa trắng, có nhiều tùy tùng theo hai bên, cầm dù lọng cán vàng, bình tắm vàng, ra khỏi làng Bề-la-ma, đến rừng cây Thân-thứ. Đến đầu đường, họ xuống xe đi bộ, tiến vào cửa vườn, đến trước Thế Tôn, thăm hỏi an úy nhau xong, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Thưa Cù-đàm, vì nhân gì, duyên gì có người khi mạng chung sanh vào địa ngục, … cho đến sanh lên trời?” Nói đầy đủ như kinh trên.</p>
 <p class="viet">Sau khi các Bà-la-môn Tỳ-la-ma nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy, ra về.</p>
-<span class="kinh-cite">SA 1043 - T99 0273a29–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1043 - T99 0273a29–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh rất ngắn, cùng câu hỏi với kinh trước và được ghi tắt "nói đầy đủ như kinh trên". Điểm khác là cảnh các gia chủ Bà-la-môn đi xe ngựa trắng, dù lọng, có tùy tùng đến hầu Phật.
@@ -152,7 +152,7 @@ Kinh rất ngắn, cùng câu hỏi với kinh trước và được ghi tắt "
 <p class="viet">“Tôi còn không thích người nói lời thêu dệt, người khác cũng như thế. Vậy tại sao đối với người lại nói lời thêu dệt? Cho nên đối với người khác không nên nói lời thêu dệt. Nói như trên.</p>
 <p class="viet">“Bảy pháp như vậy gọi là Thánh giới. Lại nữa, thành tựu tín thanh tịnh bất hoại đối với Phật, thành tựu tín thanh tịnh bất hoại đối với Pháp, đối với Tăng. Đó gọi là Thánh đệ tử thành tựu bốn bất hoại tịnh. Tự mình quán sát ngay bây giờ có thể tự ký thuyết, mình không còn vào địa ngục, không còn vào ngạ quỷ, súc sanh và không còn vào tất cả đường ác; đạt được pháp Tu-đà-hoàn, không rơi vào pháp đường ác, quyết định thẳng đến Chánh giác, chỉ còn bảy lần qua lại cõi trời, người, cứu cánh biên tế khổ.”</p>
 <p class="viet">Sau khi gia chủ Bà-la-môn làng Bề-nữu nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1044 - T99 0273b10–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1044 - T99 0273b10–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Pháp tự thông là lấy chính mình làm thước đo: ta không muốn bị giết, bị trộm, bị lừa dối, thì cũng đừng làm vậy với người. Từ giới hạnh ấy cộng với lòng tin bất hoại nơi Phật, Pháp, Tăng, kinh nói người gia chủ có thể tự biết mình đã chứng quả, chỉ còn bảy lần qua lại cõi trời, người.
@@ -167,7 +167,7 @@ Pháp tự thông là lấy chính mình làm thước đo: ta không muốn b�
 <p class="viet">“Có những pháp thân cận, hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông giảng nói:</p>
 <p class="viet">“Những gì là pháp thân cận? Người sát sanh thân cận người sát sanh. Trộm cắp, tà dâm, vọng ngữ, nói hai lưỡi, nói lời ác, nói thêu dệt, tham, sân, tà kiến, chúng tùy theo loại thân cận nhau. Thí như vật bất tịnh cùng với vật bất tịnh tự hòa hợp nhau; cũng như vậy, sát sanh cùng sát sanh… cho đến tà kiến cùng tà kiến, tự thân cận nhau. Cũng vậy Tỳ-kheo, không sát sanh cùng với không sát sanh thân cận nhau… cho đến chánh kiến cùng với chánh kiến thân cận nhau. Thí như vật tịnh cùng vật tịnh hòa hợp nhau; sữa sanh lạc, lạc sanh tô, tô sanh đề hồ, đề hồ tự hòa hợp nhau. Cũng vậy, không sát sanh cùng với không sát sanh thân cận nhau… cho đến chánh kiến cùng với chánh kiến thân cận nhau. Đó gọi là pháp thân cận nhau của Tỳ-kheo.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1045 - T99 0273c09–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1045/vi/tue_sy-thang" target="_blank" rel="noopener">sa1045/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1045 - T99 0273c09–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1045/vi/tue_sy-thang" target="_blank" rel="noopener">sa1045/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1046 - Kinh Xà Hành (<span class="han">蛇行</span>)
@@ -180,7 +180,7 @@ Pháp tự thông là lấy chính mình làm thước đo: ta không muốn b�
 <p class="viet">“Thế nào là pháp rắn bò? Sát sanh, làm ác, tay thường tanh máu,… cho đến mười nghiệp ác, nói đầy đủ như kinh Thuần-đà trước. Lúc bấy giờ người ấy bò trườn với thân, bò trườn với miệng, bò trườn với ý. Khi bò trườn với thân, bò trườn với miệng, bò trườn với ý như vậy, một trong hai đường người đó đang hướng đến là địa ngục hoặc súc sanh. Chúng sanh bò trườn, là chỉ các loài chúng sanh đi bằng bụng như rắn, chuột, mèo, chồn. Đó gọi là pháp rắn bò.</p>
 <p class="viet">“Thế nào là pháp không phải rắn bò? Không sát sanh… cho đến chánh kiến, nói đầy đủ về mười nghiệp thiện như kinh Thuần-đà trước. Đó gọi là pháp không phải rắn bò. Khi thân không phải rắn bò, miệng không phải rắn bò, ý không phải rắn bò, thì một trong hai đường họ sẽ sanh về là cõi trời hoặc cõi người. Đó gọi là pháp không phải rắn bò.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1046 - T99 0273c22–0274a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1046/vi/tue_sy-thang" target="_blank" rel="noopener">sa1046/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1046 - T99 0273c22–0274a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1046/vi/tue_sy-thang" target="_blank" rel="noopener">sa1046/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1047 - Kinh Viên Châu (1) (<span class="han">圓珠</span>)
@@ -198,7 +198,7 @@ Pháp tự thông là lấy chính mình làm thước đo: ta không muốn b�
 <p class="viet">“Thế nào là tâm thiện? Không tham, không sân, đó gọi là tâm thiện.</p>
 <p class="viet">“Thế nào là kiến thiện? Chánh kiến, không điên đảo… cho đến kiến không tái sanh đời sau. Đó gọi là kiến thiện. Đây gọi là nhân nghiệp thiện, nhân tâm thiện, nhân kiến thiện, khi thân hoại mạng chung chắc sẽ được sanh về cõi trời. Giống như ném hạt ma ni có bốn phương vào hư không, nó rơi chỗ nào sẽ nằm yên chỗ đó; cũng vậy ba nhân thiện kia tùy thuộc vào chỗ thọ sanh mà an ổn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1047 - T99 0274a06–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1047/vi/tue_sy-thang" target="_blank" rel="noopener">sa1047/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1047 - T99 0274a06–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1047/vi/tue_sy-thang" target="_blank" rel="noopener">sa1047/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai hình ảnh đối nhau: hạt châu tròn ném lên không rơi xuống thì lăn mãi không dừng, "hạt ma ni có bốn phương" rơi đâu nằm yên đó. Ác nghiệp làm đời sống lăn trôi bất an; thiện nghiệp cho một chỗ đứng vững.

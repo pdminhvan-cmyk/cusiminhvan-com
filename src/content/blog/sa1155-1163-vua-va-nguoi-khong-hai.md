@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Điều phục tâm chống đối,<br>Những ý dục bất tín;<br>Dứt các bẩn chướng ngăn,<br>Mới hiểu lời thâm diệu.</p>
 <p class="viet">Khi ấy, Bà-la-môn Vi Nghĩa tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’</p>
 <p class="viet">Sau khi nghe những gì Phật dạy, hoan hỷ, tùy hỷ từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1155 - T99 0307c08–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1155/vi/tue_sy-thang" target="_blank" rel="noopener">sa1155/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1155 - T99 0307c08–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1155/vi/tue_sy-thang" target="_blank" rel="noopener">sa1155/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1156 - Kinh Bất Hại (<span class="han">無害</span>)
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Nếu thân không sát hại,<br>Cả khẩu, ý cũng vậy;<br>Thì đó lìa sát hại,<br>Không khủng bố chúng sanh.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Bất Hại nghe những gì Phật dạy, hoan hỷ, tùy hỷ quay đầu lại mà đi.</p>
-<span class="kinh-cite">SA 1156 - T99 0307c23–0308a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1156/vi/tue_sy-thang" target="_blank" rel="noopener">sa1156/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1156 - T99 0307c23–0308a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1156/vi/tue_sy-thang" target="_blank" rel="noopener">sa1156/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1157 - Kinh Hỏa Dữ (<span class="han">羅閣</span>)
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nay ông có thể xuất gia, thọ cụ túc và tu phạm hạnh ở trong Chánh pháp.”</p>
 <p class="viet">Bà-la-môn liền xuất gia và tự suy nghĩ đến lý do khiến những thiện gia nam tử cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo, không nhà… cho đến đắc A-la-hán, tâm khéo giải thoát.</p>
-<span class="kinh-cite">SA 1157 - T99 0308a04–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1157/vi/tue_sy-thang" target="_blank" rel="noopener">sa1157/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1157 - T99 0308a04–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1157/vi/tue_sy-thang" target="_blank" rel="noopener">sa1157/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1158 - Bà-tứ-tra và chồng Bà-la-đậu-bà-giá
@@ -139,7 +139,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nay, ông có thể xuất gia học đạo, tu các phạm hạnh, trong Pháp luật này.”</p>
 <p class="viet">Ông liền xuất gia, một mình ở chỗ vắng suy tư về lý do khiến người thiện nam cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo,…cho đến đắc A-la-hán, tâm khéo giải thoát.</p>
-<span class="kinh-cite">SA 1158 - T99 0308b21–0309a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1158 - T99 0308b21–0309a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1158/vi/tue_sy-thang" target="_blank" rel="noopener">sa1158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bà Bà-tứ-tra là người đã thấy đế, gặp việc gì cũng niệm Nam-mô Phật. Người chồng tức giận tìm đến định vấn nạn Đức Phật, nhưng sau khi nghe Phật đáp đã xin xuất gia, một mình ở chỗ vắng tu tập cho đến đắc A-la-hán.
@@ -166,7 +166,7 @@ Bà Bà-tứ-tra là người đã thấy đế, gặp việc gì cũng niệm N
 <p class="viet">Nhân thù thắng như vậy,<br>Được sanh về Phạm thiên;<br>Người bố thí như vậy,<br>Nhờ tâm kia bình đẳng.</p>
 <p class="viet">Nên sanh về Phạm thế,<br>Thọ mạng được lâu dài.</p>
 <p class="viet">Sau khi Bà-la-môn Ma-cù nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1159 - T99 0309a21–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1159/vi/tue_sy-thang" target="_blank" rel="noopener">sa1159/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1159 - T99 0309a21–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1159/vi/tue_sy-thang" target="_blank" rel="noopener">sa1159/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1160 - Kinh Cầm Lọng Vàng (<span class="han">剎利</span>)
@@ -190,7 +190,7 @@ Bà Bà-tứ-tra là người đã thấy đế, gặp việc gì cũng niệm N
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nên biết đúng thời.”</p>
 <p class="viet">Bà-la-môn dẫn tùy tùng cầm lọng hoa, mang xá-lặc, sau khi nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1160 - T99 0309b24–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1160/vi/tue_sy-thang" target="_blank" rel="noopener">sa1160/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1160 - T99 0309b24–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1160/vi/tue_sy-thang" target="_blank" rel="noopener">sa1160/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1161 - Kinh La-hán Pháp (<span class="han">火</span>)
@@ -209,7 +209,7 @@ Bà Bà-tứ-tra là người đã thấy đế, gặp việc gì cũng niệm N
 <p class="viet">Trí nhớ biết túc mạng,<br>Thấy sanh thiên, đường dữ;<br>Các thọ sanh đã đoạn,<br>Mâu-ni minh quyết định.</p>
 <p class="viet">Biết tâm khéo giải thoát,<br>Giải thoát tất cả tham;<br>Đầy đủ cả ba minh,<br>Ba minh Bà-la-môn.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1161 - T99 0309c20–0310a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1161/vi/tue_sy-thang" target="_blank" rel="noopener">sa1161/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1161 - T99 0309c20–0310a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1161/vi/tue_sy-thang" target="_blank" rel="noopener">sa1161/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1162 - Kinh Vợ Chồng Già (<span class="han">老夫婦</span>)
@@ -229,7 +229,7 @@ Bà Bà-tứ-tra là người đã thấy đế, gặp việc gì cũng niệm N
 <p class="viet">Vì không hành phạm hạnh;<br>Nên niên thiếu không của;<br>Suy nghĩ việc xa xưa,<br>Ngủ đất như cung cong.</p>
 <p class="viet">Không tu hành phạm hạnh;<br>Niên thiếu không tài sản;<br>Giống như chim hạc già,<br>Chờ chết nơi đầm hoang.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ, phụng hành.</p>
-<span class="kinh-cite">SA 1162 - T99 0310a05–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1162/vi/tue_sy-thang" target="_blank" rel="noopener">sa1162/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1162 - T99 0310a05–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1162/vi/tue_sy-thang" target="_blank" rel="noopener">sa1162/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một cảnh rất đời thường: hai người già ngồi sưởi bên đống rác cháy. Phật không quay đi mà dừng lại, chỉ cho A-nan thấy. Thời gian tuổi trẻ qua rất nhanh; dùng nó cho việc học, việc làm và việc lành.
@@ -246,7 +246,7 @@ Một cảnh rất đời thường: hai người già ngồi sưởi bên đố
 <p class="viet">Nhiếp hộ nương vào thiện,<br>Và tu thiền công đức.<br>Tùy sức mà bố thí,<br>Tiền tài và ẩm thực.</p>
 <p class="viet">Tỉnh thức giữa đám mê,<br>Không phải sống luống không.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn kia nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1163 - T99 0310b05–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1163/vi/tue_sy-thang" target="_blank" rel="noopener">sa1163/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1163 - T99 0310b05–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1163/vi/tue_sy-thang" target="_blank" rel="noopener">sa1163/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

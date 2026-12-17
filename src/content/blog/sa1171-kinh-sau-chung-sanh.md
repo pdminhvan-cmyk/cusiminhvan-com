@@ -38,20 +38,20 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cù-sư-la, tại nước Câu-diệm-di. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thí như người dạo trong căn nhà trống, bắt được sáu loài chúng sanh. Đầu tiên được con chó, liền bắt nó cột một chỗ. Kế đến được con chim, rồi được rắn độc, dã can, thất-thâu-ma-la và con khỉ. Sau khi bắt được những chúng sanh này, tất cả đều bị cột một chỗ. Con chó muốn vào làng; chim luôn muốn bay lên không; rắn luôn muốn bò vào hang; dã can muốn đến gò mả; thất-thâu-ma-la lúc nào cũng muốn vào biển; con khỉ muốn vào rừng núi. Sáu con vật này đều bị cột một chỗ, nhưng sở thích không giống nhau. Mỗi con đều muốn đến chỗ an ổn, không con nào thích bị cột vào chỗ mà nó không ưa thích, nên mỗi con tự dùng sức để trở về chỗ ưa thích của mình, mà không thể thoát được.</p>
-<span class="kinh-cite">SA 1171 - T99 0313a15–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1171 - T99 0313a15–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu căn, mỗi căn một cảnh giới - SA 1171 ¶3</div><div class="kinh-body">
 <p class="han">「如是六根種種境界，各各自求所樂境界，不樂餘境界。眼根常求可愛之色，不可意色則生其厭。耳根常求可意之聲，不可意聲則生其厭。鼻根常求可意之香，不可意香則生其厭。舌根常求可意之味，不可意味則生其厭。身根常求可意之觸，不可意觸則生其厭。意根常求可意之法，不可意法則生其厭。此六種根種種行處，種種境界，各各不求異根境界。此六種根其有力者，堪能自在，隨覺境界。如彼士夫繫六眾生於其堅柱，正出用力隨意而去，往反疲極，以繩繫故，終依於柱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị lục căn chủng chủng cảnh giới, các các tự cầu sở lạc cảnh giới, bất lạc dư cảnh giới. Nhãn căn thường cầu khả ái chi sắc, bất khả ý sắc tắc sanh kỳ yếm. Nhĩ căn thường cầu khả ý chi thanh, bất khả ý thanh tắc sanh kỳ yếm. Tỵ căn thường cầu khả ý chi hương, bất khả ý hương tắc sanh kỳ yếm. Thiệt căn thường cầu khả ý chi vị, bất khả ý vị tắc sanh kỳ yếm. Thân căn thường cầu khả ý chi xúc, bất khả ý xúc tắc sanh kỳ yếm. Ý căn thường cầu khả ý chi pháp, bất khả ý pháp tắc sanh kỳ yếm. Thử lục chủng căn chủng chủng hành xử, chủng chủng cảnh giới, các các bất cầu dị căn cảnh giới. Thử lục chủng căn kỳ hữu lực giả, kham năng tự tại, tùy giác cảnh giới. Như bỉ sĩ phu hệ lục chúng sanh ư kỳ kiên trụ, chánh xuất dụng lực tùy ý nhi khứ, vãng phản bì cực, dĩ thừng hệ cố, chung y ư trụ.</p>
 <p class="viet">“Cũng vậy, sáu căn có cảnh giới riêng của chúng, mỗi mỗi tự tìm đến cảnh giới ưa thích của nó, không ưa cảnh giới khác. Như mắt thường tìm đến sắc khả ái, nếu là sắc không vừa ý thì sẽ sanh ra chán. Tai thường tìm âm thanh vừa ý, nếu là âm thanh không vừa ý, thì sẽ sanh ra chán. Mũi thường tìm mùi vừa ý, nếu là mùi không vừa ý, thì sẽ sanh ra chán. Lưỡi thường tìm vị vừa ý, nếu là vị không vừa ý, thì sẽ sanh ra chán. Thân thường tìm chạm vật vừa ý, nếu xúc chạm vật không vừa ý, thì sẽ sanh ra chán. Ý thường tìm đến pháp vừa ý, nếu là pháp không vừa ý, thì sẽ sanh ra chán. Sáu căn này có bao nhiêu hành xứ, cảnh giới khác nhau, mỗi cái không tìm đến cảnh giới của căn khác. Sáu căn này, chúng có cái lực kham năng tự tại mà lãnh thọ cảnh giới của mình. Như người kia, cột sáu con vật vào cây cột bền chắc, cho dù chúng có dùng sức muốn thoát ra theo ý mình mà đi, nhưng lui tới chỉ mệt nhọc, vì đã bị dây cột, cuối cùng cũng bị dính vào cây trụ.</p>
-<span class="kinh-cite">SA 1171 - T99 0313a24–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1171 - T99 0313a24–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cây trụ chắc là niệm thân - SA 1171 ¶4</div><div class="kinh-body">
 <p class="han">「諸比丘！我說此譬，欲為汝等顯示其義。六眾生者，譬猶六根；堅柱者，譬身念處。若善修習身念處，有念、不念色，見可愛色則不生著，不可愛色則不生厭；耳聲、鼻香、舌味、身觸、意法，於可意法則不求欲，不可意法則不生厭。是故，比丘！當勤修習，多住身念處。」</p>
 <p class="viet">“Này các Tỳ-kheo, Ta nói thí dụ này là muốn vì các ông hiển bày nghĩa ấy. Sáu con vật là dụ cho sáu căn. Cây trụ chắc là dụ cho thân niệm xứ. Nếu thân niệm xứ được khéo tu tập, có niệm, không niệm sắc, thấy sắc khả ái thì không sanh đắm, sắc không khả ái thì không sanh chán. Tai đối với tiếng; mũi đối với mùi; lưỡi đối với vị; thân đối với xúc; ý đối với pháp, … đối với pháp khả ái, thì không tìm cầu ưa muốn; với pháp không khả ái thì không sanh chán. Cho nên, các Tỳ-kheo, phải siêng năng tu tập nhiều về thân niệm xứ.”</p>
-<span class="kinh-cite">SA 1171 - T99 0313b06–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1171 - T99 0313b06–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行！</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành!</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1171 - T99 0313b12–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1171 - T99 0313b12–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1171/vi/tue_sy-thang" target="_blank" rel="noopener">sa1171/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

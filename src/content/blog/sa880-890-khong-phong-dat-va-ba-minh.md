@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thí như có người tạo dựng công trình nơi thế gian, tất cả đều y cứ vào đất. Cũng vậy, Tỳ-kheo tu tập pháp thiền, tất cả cũng đều y cứ vào không buông lung để làm căn bản, lấy không buông lung làm tập khởi, lấy không buông lung làm sanh khởi, lấy không buông lung làm chuyển khởi. Tỳ-kheo nào không buông lung thì có khả năng tu tập bốn thiền.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 880 - T99 0221c10–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa880/vi/tue_sy-thang" target="_blank" rel="noopener">sa880/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 880 - T99 0221c10–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa880/vi/tue_sy-thang" target="_blank" rel="noopener">sa880/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA881 - Kinh Không Buông Lung (2) (<span class="han">斷貪等</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo như vậy có khả năng đoạn tham dục, sân nhuế, ngu si.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như đoạn tham dục, sân nhuế, ngu si. Cũng vậy, điều phục tham dục, sân nhuế, ngu si và sự rốt ráo đoạn tham dục, rốt ráo đoạn sân nhuế, ngu si, xuất yếu, viễn ly, Niết-bàn cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 881 - T99 0221c17–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa881/vi/tue_sy-thang" target="_blank" rel="noopener">sa881/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 881 - T99 0221c17–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa881/vi/tue_sy-thang" target="_blank" rel="noopener">sa881/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA882 - Không buông lung là gốc mọi pháp thiện
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thí như trong tất cả các pháp chúng, chúng của Như Lai là bậc nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong tất cả các giới, khổ hạnh, phạm hạnh; Thánh giới là đệ nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 882 - T99 0221c24–0222c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0221c24–0222c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Như trăm thứ cây cỏ đều nương đất mà lớn, mọi pháp thiện đều lấy không buông lung làm gốc. Kinh lặp lại khuôn ấy qua nhiều thí dụ như hương hắc trầm thủy đứng đầu các loại hương, để khẳng định không buông lung là căn bản đưa đến Niết-bàn.
@@ -128,7 +128,7 @@ Như trăm thứ cây cỏ đều nương đất mà lớn, mọi pháp thiện 
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền tam-muội cử thiện, nhưng chẳng phải chánh thọ cử thiện; có loại thiền chánh thọ cử thiện, nhưng chẳng phải tam-muội cử thiện; có loại thiền tam-muội cử thiện và chánh thọ cũng cử thiện; có loại thiền chẳng phải tam-muội cử thiện, mà cũng chẳng phải chánh thọ cử thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền tam-muội xả thiện, nhưng chẳng phải chánh thọ xả thiện; có loại thiền chánh thọ xả thiện, nhưng chẳng phải tam-muội xả thiện; có loại thiền tam-muội xả thiện, thì chánh thọ cũng xả thiện; có loại thiền chẳng phải tam-muội xả thiện và cũng chẳng phải chánh thọ xả thiện.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 883 - T99 0222c14–0223b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 883 - T99 0222c14–0223b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đức Phật phân biệt các loại thiền theo hai mặt: khéo léo trong tam-muội và khéo léo trong chánh thọ, cùng những cặp khác như trụ, khởi, xả. Có vị khéo mặt này mà không khéo mặt kia, có vị khéo cả hai; sự phân loại giúp hành giả tự biết chỗ còn thiếu trong định.
@@ -145,7 +145,7 @@ Như trăm thứ cây cỏ đều nương đất mà lớn, mọi pháp thiện 
 <p class="viet">Quán sát biết kiếp trước,<br>Thấy trời sanh đường ác.<br>Các lậu sanh tử hết,<br>Là Minh của Mâu-ni.</p>
 <p class="viet">Tâm ấy được giải thoát<br>Tất cả những tham ái;<br>Ba nơi đều thông suốt,<br>Nên gọi là Ba minh.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 884 - T99 0223b04–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa884/vi/tue_sy-thang" target="_blank" rel="noopener">sa884/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 884 - T99 0223b04–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa884/vi/tue_sy-thang" target="_blank" rel="noopener">sa884/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA885 - Kinh Ba Minh (2) (<span class="han">無學三明</span>)
@@ -162,7 +162,7 @@ Như trăm thứ cây cỏ đều nương đất mà lớn, mọi pháp thiện 
 <p class="viet">Quán sát biết đời trước,<br>Thấy trời sanh đường ác.<br>Các lậu sanh tử hết,<br>Là Minh của Mâu-ni.</p>
 <p class="viet">Tâm ấy được giải thoát<br>Tất cả những tham ái;<br>Ba nơi đều thông suốt,<br>Nên gọi là Ba minh.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 885 - T99 0223b13–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa885/vi/tue_sy-thang" target="_blank" rel="noopener">sa885/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 885 - T99 0223b13–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa885/vi/tue_sy-thang" target="_blank" rel="noopener">sa885/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Trong ba minh, minh thứ hai nhấn mạnh luật nghiệp: thân, khẩu, ý ác dẫn đến khổ, thân, khẩu, ý thiện dẫn đến lành. Minh thứ ba là đích đến: thấy Bốn Thánh đế và không còn tái sinh.
@@ -194,7 +194,7 @@ Trong ba minh, minh thứ hai nhấn mạnh luật nghiệp: thân, khẩu, ý �
 <p class="viet">Bà-la-môn bạch Phật:</p>
 <p class="viet">“Thưa Cù-đàm, đó là ba minh chân thật!”</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật đã dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 886 - T99 0223c14–0224a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa886/vi/tue_sy-thang" target="_blank" rel="noopener">sa886/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 886 - T99 0223c14–0224a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa886/vi/tue_sy-thang" target="_blank" rel="noopener">sa886/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Vị Bà-la-môn tự hào về dòng dõi, học vấn và ngoại hình. Phật không chê những điều ấy, chỉ nói rằng chúng không phải "minh". Ở thời nay, bằng cấp và vẻ ngoài cũng vậy: có giá trị, nhưng không thay được trí tuệ giải thoát.
@@ -210,7 +210,7 @@ Vị Bà-la-môn tự hào về dòng dõi, học vấn và ngoại hình. Phậ
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Tín có nghĩa là tin vào tăng thượng giới, vào bố thí, đa văn, huệ xả, trí tuệ. Đó gọi là Tín, chứ không phải tín chỉ là một danh tự suông.”</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 887 - T99 0224a11–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa887/vi/tue_sy-thang" target="_blank" rel="noopener">sa887/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 887 - T99 0224a11–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa887/vi/tue_sy-thang" target="_blank" rel="noopener">sa887/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA888 - Kinh Tên Là Tăng Ích (<span class="han">增益</span>)
@@ -224,7 +224,7 @@ Vị Bà-la-môn tự hào về dòng dõi, học vấn và ngoại hình. Phậ
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Tăng ích có nghĩa là tăng ích cho tín; tăng ích cho giới, đa văn, huệ xả và trí tuệ. Đó là Tăng ích, chứ không phải tăng ích chỉ là một danh tự suông.”</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 888 - T99 0224a17–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa888/vi/tue_sy-thang" target="_blank" rel="noopener">sa888/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 888 - T99 0224a17–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa888/vi/tue_sy-thang" target="_blank" rel="noopener">sa888/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA889 - Kinh Tên Là Đẳng Khởi (<span class="han">等起</span>)
@@ -238,7 +238,7 @@ Vị Bà-la-môn tự hào về dòng dõi, học vấn và ngoại hình. Phậ
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Đẳng khởi có nghĩa là làm phát khởi tín, phát khởi giới, đa văn, huệ xả và trí tuệ. Đó là Đẳng khởi, chứ không phải đẳng khởi chỉ là một danh tự suông.”</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 889 - T99 0224a23–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa889/vi/tue_sy-thang" target="_blank" rel="noopener">sa889/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 889 - T99 0224a23–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa889/vi/tue_sy-thang" target="_blank" rel="noopener">sa889/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA890 - Kinh Vô Vi (<span class="han">無為法</span>)
@@ -253,7 +253,7 @@ Vị Bà-la-môn tự hào về dòng dõi, học vấn và ngoại hình. Phậ
 <p class="viet">“Thế nào là Đạo tích vô vi? Tám Thánh đạo phần: Chánh kiến, chánh trí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là Đạo tích vô vi.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như Vô vi, cũng vậy nan kiến, bất động, bất khuất, bất tử, vô lậu, phú ấm, châu chữ, tế độ, y chỉ, ủng hộ, bất lưu chuyển, ly xí diệm, ly thiêu nhiên, lưu thông, thanh lương, vi diệu, an ổn, vô bệnh, vô sở hữu, Niết-bàn, cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 890 - T99 0224a29–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa890/vi/tue_sy-thang" target="_blank" rel="noopener">sa890/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 890 - T99 0224a29–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa890/vi/tue_sy-thang" target="_blank" rel="noopener">sa890/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

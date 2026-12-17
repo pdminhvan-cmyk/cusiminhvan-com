@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Sắc quá khứ, vị lai là vô thường huống chi là sắc hiện tại. Thánh đệ tử hãy quán sát như vầy: ‘Không hồi tưởng sắc quá khứ, không tìm cầu sắc vị lai, đối với sắc hiện tại thì nên nhàm tởm, ly dục, hướng thẳng đến diệt tận.’</p>
-<span class="kinh-cite">SA 8 - T99 0001c23–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 8 - T99 0001c23–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ, tưởng, hành, thức cũng vậy - SA 8 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Quá khứ, vị lai sắc vô thường, huống hiện tại sắc! Thánh đệ tử! Như thị quán giả, bất cố quá khứ sắc, bất dục vị lai sắc, ư hiện tại sắc yếm, ly dục, chánh hướng diệt tận. Như thị, quá khứ, vị lai thọ, tưởng, hành, thức vô thường, huống hiện tại thức! Thánh đệ tử! Như thị quán giả, bất cố quá khứ thức, bất hân vị lai thức, ư hiện tại thức yếm, ly dục, chánh hướng diệt tận. Như vô thường, khổ, không, phi ngã diệc phục như thị.”</p>
 <p class="viet">“Cũng vậy, thọ, tưởng, hành, thức quá khứ, vị lai là vô thường huống chi là… thức hiện tại. Thánh đệ tử hãy quán sát như vầy: ‘Không hồi tưởng thức quá khứ, không mong cầu thức vị lai và đối với thức hiện tại thì nên nhàm chán, ly dục, hướng thẳng đến diệt tận.’</p>
 <p class="viet">“Vô thường, khổ, không, phi ngã cũng lại như vậy.”</p>
-<span class="kinh-cite">SA 8 - T99 0001c23–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 8 - T99 0001c23–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 8 - T99 0001c29–0002a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 8 - T99 0001c29–0002a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

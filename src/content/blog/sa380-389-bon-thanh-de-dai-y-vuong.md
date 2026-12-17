@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 380 - T99 0104b02–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa380/vi/tue_sy-thang" target="_blank" rel="noopener">sa380/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 380 - T99 0104b02–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa380/vi/tue_sy-thang" target="_blank" rel="noopener">sa380/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA381 - Kinh Tứ Đế (2) (<span class="han">四聖諦</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Nếu Tỳ-kheo nào đối với bốn Thánh đế mà chưa hiện quán, thì phải nên tu tập hiện quán, khởi ý muốn tăng thượng, nỗ lực tìm phương tiện, chánh niệm, chánh tri, cần phải học.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 381 - T99 0104b07–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa381/vi/tue_sy-thang" target="_blank" rel="noopener">sa381/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 381 - T99 0104b07–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa381/vi/tue_sy-thang" target="_blank" rel="noopener">sa381/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA382 - Kinh Đương Tri (<span class="han">當知</span>)
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế nên biết, nên hiểu; đối với Khổ tập Thánh đế nên biết, nên đoạn; đối với Khổ diệt Thánh đế nên biết, nên chứng; đối với con đường đưa đến sự diệt tận của khổ Thánh đế nên biết, nên tu.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 382 - T99 0104b14–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa382/vi/tue_sy-thang" target="_blank" rel="noopener">sa382/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 382 - T99 0104b14–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa382/vi/tue_sy-thang" target="_blank" rel="noopener">sa382/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA383 - Kinh Dĩ Tri (<span class="han">已知</span>)
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Như vậy, Tỳ-kheo đoạn ái dục, cởi bỏ các kết sử, đối với mạn, chứng đắc hiện quán, đến nơi tột cùng của mé khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 383 - T99 0104b21–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa383/vi/tue_sy-thang" target="_blank" rel="noopener">sa383/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 383 - T99 0104b21–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa383/vi/tue_sy-thang" target="_blank" rel="noopener">sa383/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA384 - Kinh Lậu Tận (<span class="han">漏盡</span>)
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Như vậy, Tỳ-kheo này được gọi là A-la-hán, các lậu đã hết, việc làm đã xong, lìa các gánh nặng, đã đạt được mục đích mình, hết sạch các kết sử, chánh trí, khéo giải thoát.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 384 - T99 0104c01–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa384/vi/tue_sy-thang" target="_blank" rel="noopener">sa384/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 384 - T99 0104c01–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa384/vi/tue_sy-thang" target="_blank" rel="noopener">sa384/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA385 - Kinh Biên Tế (<span class="han">邊際</span>)
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Như vậy, Tỳ-kheo này đạt đến tận cùng cứu cánh, tận cùng lìa hết cấu nhiễm, tận cùng phạm hạnh đã hoàn thành, thuần nhất trong sạch, được gọi là Thượng sĩ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 385 - T99 0104c10–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa385/vi/tue_sy-thang" target="_blank" rel="noopener">sa385/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 385 - T99 0104c10–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa385/vi/tue_sy-thang" target="_blank" rel="noopener">sa385/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA386 - Kinh Hiền Thánh (1) (<span class="han">無有關鍵</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Như vậy, Tỳ-kheo không còn then khóa, san bằng thành hào, vượt qua các hiểm nạn, cởi mở các ràng buộc, được gọi là Hiền thánh dựng ngọn cờ Thánh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 386 - T99 0104c19–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa386/vi/tue_sy-thang" target="_blank" rel="noopener">sa386/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 386 - T99 0104c19–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa386/vi/tue_sy-thang" target="_blank" rel="noopener">sa386/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA387 - Kinh Hiền Thánh (2) (<span class="han">無有關鍵</span>)
@@ -129,7 +129,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là cởi mở các ràng buộc? Ái đã đoạn, đã biết.</p>
 <p class="viet">“Thế nào là dựng ngọn cờ Thánh đạo? Ngã mạn đã đoạn, đã biết; đó gọi là dựng ngọn cờ Thánh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 387 - T99 0104c28–0105a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa387/vi/tue_sy-thang" target="_blank" rel="noopener">sa387/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 387 - T99 0104c28–0105a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa387/vi/tue_sy-thang" target="_blank" rel="noopener">sa387/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA388 - Kinh Ngũ Chi Lục Phần (<span class="han">五支六分</span>)
@@ -141,7 +141,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn bảo năm vị Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Tỳ-kheo đối với Khổ Thánh đế đã biết, đã hiểu; đối với Khổ tập Thánh đế đã biết, đã đoạn; đối với Khổ diệt Thánh đế đã biết, đã chứng; đối với con đường đưa đến sự diệt tận của Khổ Thánh đế đã biết, đã tu. Đó gọi là Tỳ-kheo đoạn năm chi, thành sáu phần, thủ hộ một, nương dựa vào bốn, trừ bỏ các đế, lìa các đường ngả tư, chứng các giác tưởng, tự chính mình tạo tác, tâm khéo giải thoát, tuệ khéo giải thoát, thuần nhất trong sạch, đó gọi là Thượng sĩ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 388 - T99 0105a14–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa388/vi/tue_sy-thang" target="_blank" rel="noopener">sa388/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 388 - T99 0105a14–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa388/vi/tue_sy-thang" target="_blank" rel="noopener">sa388/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA389 - Kinh Lương Y (<span class="han">大醫王</span>)
@@ -158,7 +158,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như Lai, Ứng Cúng, Chánh Đẳng Giác là Bậc Đại Y vương đã thành tựu bốn đức, chữa lành bệnh chúng sanh cũng lại như vậy. Bốn đức là gì? là Như Lai biết như thật đây là Khổ Thánh đế; biết như thật đây là Khổ tập Thánh đế; đã biết như thật đây là Khổ diệt Thánh đế, biết như thật đây là Khổ diệt đạo tích Thánh đế.</p>
 <p class="viet">“Này các Tỳ-kheo, các lương y thế gian không biết như thật cách đối trị đối với cội gốc sanh, không biết như thật cách đối trị đối với cội gốc lão, bệnh, tử, ưu, bi, khổ, não. Như Lai, Ứng Cúng, Đẳng Chánh Giác là vị Đại Y vương, biết như thật cách đối trị đối với cội gốc sanh, lão, tử, ưu, bi, khổ, não. Vì thế nên Như Lai, Ứng Cúng, Đẳng Chánh Giác được gọi là Đại Y vương.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 389 - T99 0105a25–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa389/vi/tue_sy-thang" target="_blank" rel="noopener">sa389/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 389 - T99 0105a25–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa389/vi/tue_sy-thang" target="_blank" rel="noopener">sa389/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bốn Thánh đế có cấu trúc giống một lần khám bệnh: nhận ra khổ, tìm nguyên nhân, biết có thể lành, và đi theo phác đồ.

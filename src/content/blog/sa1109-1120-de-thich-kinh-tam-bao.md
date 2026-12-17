@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân nhờ nghị luận đúng nên hàng phục được A-tu-la. Này các Tỳ-kheo, Thích Đề-hoàn Nhân là vua Tự tại của cõi trời Tam thập tam, an trú nơi thiện nghị luận, khen ngợi những thiện nghị luận. Cũng nên như vậy, Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên an trú nơi thiện nghị luận và khen ngợi những thiện nghị luận. Nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1109 - T99 0292a01–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1109/vi/tue_sy-thang" target="_blank" rel="noopener">sa1109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1109 - T99 0292a01–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1109/vi/tue_sy-thang" target="_blank" rel="noopener">sa1109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đối thoại thay cho bạo lực. Thắng bằng lý lẽ hay hơn thắng bằng gươm đao.
@@ -96,7 +96,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thiên đế Thích kia là vua Tự tại của trời Tam thập tam còn cung kính Phật, cũng lại khen ngợi sự cung kính Phật. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà, cũng nên cung kính Phật như vậy, cũng nên khen ngợi sự cung kính Phật. Nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1111 - T99 0293a05–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1111/vi/tue_sy-thang" target="_blank" rel="noopener">sa1111/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1111 - T99 0293a05–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1111/vi/tue_sy-thang" target="_blank" rel="noopener">sa1111/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1112 - Kinh Kính Pháp (<span class="han">敬法</span>)
@@ -122,7 +122,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Người này chắc hơn đời<br>Nên Thiên vương kính lễ.<br>Tôi cũng nên như vậy,<br>Kính lễ theo Thiên vương.</p>
 <p class="viet">“Này các Tỳ-kheo, Thiên đế Thích chồng của Xá-chỉ kia kính lễ Pháp, Tăng, cũng còn khen ngợi người kính lễ Pháp, Tăng. Các ông đã chánh tín, xuất gia, học đạo, không nhà, cũng nên kính lễ Pháp, Tăng và khen ngợi người kính lễ Pháp, Tăng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1112 - T99 0293b11–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1112/vi/tue_sy-thang" target="_blank" rel="noopener">sa1112/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1112 - T99 0293b11–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1112/vi/tue_sy-thang" target="_blank" rel="noopener">sa1112/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1113 - Kinh Kính Tăng (<span class="han">敬僧</span>)
@@ -149,7 +149,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thiên đế Thích kia là vua Tự tại của trời Tam thập tam mà thường cung kính chúng Tăng, cũng thường khen ngợi công đức cung kính Tăng. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên cung kính chúng Tăng và cũng nên khen ngợi công đức cung kính chúng Tăng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1113 - T99 0293c09–0294a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1113/vi/tue_sy-thang" target="_blank" rel="noopener">sa1113/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1113 - T99 0293c09–0294a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1113/vi/tue_sy-thang" target="_blank" rel="noopener">sa1113/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1115 - Kinh Tiên Nhân (<span class="han">仙人</span>)
@@ -186,7 +186,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thiên đế Thích là vua Tự tại của cõi trời Tam thập tam mà cung kính người xuất gia, cũng thường khen ngợi người xuất gia, cũng thường khen ngợi đức cung kính. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà thường nên cung kính các bậc phạm hạnh, cũng nên khen ngợi đức cung kính.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1115 - T99 0294c20–0295b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1115/vi/tue_sy-thang" target="_blank" rel="noopener">sa1115/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1115 - T99 0294c20–0295b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1115/vi/tue_sy-thang" target="_blank" rel="noopener">sa1115/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1117 - Kinh Ngày Mồng Tám (<span class="han">月八日</span>)
@@ -218,7 +218,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Như ta đã từng tu,<br>Họ cũng tu như vậy.</p>
 <p class="viet">“Thì những lời nói như vậy mới là lời hay. Vì sao? Vì Tỳ-kheo A-la-hán đã lìa tham, sân, si, đã thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não. Cho nên bài kệ này là những lời nói hay.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1117 - T99 0295c11–0296a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1117/vi/tue_sy-thang" target="_blank" rel="noopener">sa1117/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1117 - T99 0295c11–0296a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1117/vi/tue_sy-thang" target="_blank" rel="noopener">sa1117/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1118 - Kinh Bệnh (<span class="han">病</span>)
@@ -239,7 +239,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân là vua Tự tại nơi cõi trời Tam thập tam, luôn luôn chân thật, không hư, không ngụy, hiền thiện, chất trực. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên không hư, không ngụy, hiền thiện, chất trực nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1118 - T99 0296a25–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1118/vi/tue_sy-thang" target="_blank" rel="noopener">sa1118/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1118 - T99 0296a25–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1118/vi/tue_sy-thang" target="_blank" rel="noopener">sa1118/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1119 - Kinh Bà-trĩ (<span class="han">婆稚</span>)
@@ -266,7 +266,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Lúc bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân là vua Tự tại của trời Tam thập tam, tu hạnh nhẫn, khen ngợi nhẫn. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên tu hạnh nhẫn, khen ngợi nhẫn như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1119 - T99 0296b26–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1119/vi/tue_sy-thang" target="_blank" rel="noopener">sa1119/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1119 - T99 0296b26–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1119/vi/tue_sy-thang" target="_blank" rel="noopener">sa1119/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA1120 - Kinh Thệ Ước (<span class="han">持一戒</span>)
@@ -297,7 +297,7 @@ Ngay trong một câu chuyện thần thoại về chiến tranh, kinh chọn đ
 <p class="viet">Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thiên đế Thích kia là vua Tự tại của trời Tam thập tam, không bị nhiễu loạn, cũng thường khen ngợi pháp không nhiễu loạn. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên không nhiễu loạn, cũng nên khen ngợi pháp không nhiễu loạn như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1120 - T99 0296c25–0297b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1120/vi/tue_sy-thang" target="_blank" rel="noopener">sa1120/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1120 - T99 0296c25–0297b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1120/vi/tue_sy-thang" target="_blank" rel="noopener">sa1120/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

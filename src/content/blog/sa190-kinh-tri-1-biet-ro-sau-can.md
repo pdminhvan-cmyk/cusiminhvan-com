@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu đối với mắt mà không phân biệt, không biết rõ, không đoạn trừ, không ly dục, thì không thể có khả năng hoàn toàn diệt tận khổ. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Này các Tỳ-kheo, đối với mắt hoặc phân biệt, hoặc biết rõ, hoặc đoạn trừ, hoặc ly dục, thì có thể chân chánh diệt tận khổ. Đối với tai, mũi, lưỡi, thân, ý hoặc phân biệt, hoặc biết rõ, hoặc đoạn trừ, hoặc xa lìa dục, thì có thể có khả năng hoàn toàn diệt tận khổ.”</p>
-<span class="kinh-cite">SA 190 - T99 0049b27–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa190/vi/tue_sy-thang" target="_blank" rel="noopener">sa190/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 190 - T99 0049b27–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa190/vi/tue_sy-thang" target="_blank" rel="noopener">sa190/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 190 - T99 0049c02–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa190/vi/tue_sy-thang" target="_blank" rel="noopener">sa190/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 190 - T99 0049c02–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa190/vi/tue_sy-thang" target="_blank" rel="noopener">sa190/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

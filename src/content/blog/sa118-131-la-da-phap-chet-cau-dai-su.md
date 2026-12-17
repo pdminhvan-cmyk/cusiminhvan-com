@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những lời ngươi nói là chân thật, không hủy báng Như Lai, không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc, nói như thuyết, nói như pháp, nói theo thuận thứ của pháp. Vì sao? Vì mục đích ở nơi sắc mà đoạn tận, ly dục, diệt, tịch tĩnh đối với tham, nhuế, si; ở nơi thọ tưởng, hành, thức mà đoạn tận, ly dục, diệt, tịch tĩnh đối với tham, nhuế, si nên theo Như Lai xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 118 - T99 0039a17–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa118/vi/tue_sy-thang" target="_blank" rel="noopener">sa118/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 118 - T99 0039a17–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa118/vi/tue_sy-thang" target="_blank" rel="noopener">sa118/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA119 - Kinh Dục Ái Hỷ (<span class="han">欲愛喜</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những lời ngươi nói là chân thật, không hủy báng Như Lai, không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc, nói như thuyết, nói như pháp, nói theo thuận thứ của pháp. Vì sao? Ở nơi sắc mà có ái, hỷ, vì để đoạn tận, ly dục, diệt, tịch tĩnh; ở nơi thọ, tưởng, hành, thức mà có ái, hỷ, vì để đoạn tận, ly dục, diệt, tịch tĩnh nên theo Như Lai xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 119 - T99 0039b07–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa119/vi/tue_sy-thang" target="_blank" rel="noopener">sa119/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 119 - T99 0039b07–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa119/vi/tue_sy-thang" target="_blank" rel="noopener">sa119/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA126 - Kinh Tử Pháp (<span class="han">死法</span>)
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
 <p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là pháp chết. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Ngoài ra như đã nói kinh trên.</p>
-<span class="kinh-cite">SA 126 - T99 0040c29–0041a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa126/vi/tue_sy-thang" target="_blank" rel="noopener">sa126/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 126 - T99 0040c29–0041a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa126/vi/tue_sy-thang" target="_blank" rel="noopener">sa126/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA128 - Kinh Đoạn Pháp (1) (<span class="han">斷法</span>)
@@ -98,7 +98,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; quán sát tất cả chúng đều là pháp đoạn tận. Đã quán sát như vậy rồi, thì đối với sắc, dục tham được đoạn trừ. Dục tham đã được đoạn trừ rồi, thì Ta nói đó là tâm khéo giải thoát. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng vậy, có mười bốn kinh, nội dung như trên.</p>
-<span class="kinh-cite">SA 128 - T99 0041a22–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa128/vi/tue_sy-thang" target="_blank" rel="noopener">sa128/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 128 - T99 0041a22–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa128/vi/tue_sy-thang" target="_blank" rel="noopener">sa128/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA129 - Kinh Đoạn Pháp (2) (<span class="han">斷法</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ Đức Thế Tôn bảo La-đà:</p>
 <p class="viet">“Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; quán sát tất cả chúng đều là pháp đoạn tận. Đã quán sát như vậy rồi, thì đối với sắc, dục tham được đoạn trừ. Dục tham đã được đoạn trừ rồi, thì Ta nói đó là tâm khéo giải thoát. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 129 - T99 0041b01–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa129/vi/tue_sy-thang" target="_blank" rel="noopener">sa129/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 129 - T99 0041b01–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa129/vi/tue_sy-thang" target="_blank" rel="noopener">sa129/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA130 - Kinh Cầu Đại Sư (<span class="han">求大師</span>)
@@ -124,7 +124,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như kinh “Đương đoạn”, các kinh tiếp theo cũng vậy, có tên như sau:</p>
 <p class="viet">Cũng như kinh “Cầu Đại sư”, các kinh sau đây có nội dung tương đồng (có năm mươi chín kinh):</p>
-<span class="kinh-cite">SA 130 - T99 0041b08–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa130/vi/tue_sy-thang" target="_blank" rel="noopener">sa130/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 130 - T99 0041b08–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa130/vi/tue_sy-thang" target="_blank" rel="noopener">sa130/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA131 - Kinh Tập Ư Sắc (<span class="han">習於色</span>)
@@ -138,7 +138,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như kinh “Tập cận”, các kinh sau đây có nội dung giống vậy:</p>
 <p class="viet">“Những Sa-môn, Bà-la-môn nào như vậy không bị ma chi phối” như nói ở kinh trên. Như đã nói ở trên.</p>
-<span class="kinh-cite">SA 131 - T99 0041b26–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa131/vi/tue_sy-thang" target="_blank" rel="noopener">sa131/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 131 - T99 0041b26–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa131/vi/tue_sy-thang" target="_blank" rel="noopener">sa131/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Không tập cận sắc là không lấy năm uẩn làm chỗ bám víu. Khi không bám, sợi dây trói tự lỏng ra.

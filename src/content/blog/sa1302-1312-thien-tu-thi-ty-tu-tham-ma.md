@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Với Chánh sĩ cùng ở.<br>Cùng Chánh sĩ cộng sự.<br>Nên biết pháp Chánh sĩ,<br>Càng thù thắng, phi ác.</p>
 <p class="viet">Sau khi Thiên tử Thi-tì kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1302 - T99 0358a20–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1302/vi/tue_sy-thang" target="_blank" rel="noopener">sa1302/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1302 - T99 0358a20–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1302/vi/tue_sy-thang" target="_blank" rel="noopener">sa1302/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1303 - Kinh Nguyệt Tự Tại (<span class="han">月自在</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Kia sẽ đến bờ kia,<br>Như cá cắn rách lưới.<br>Trụ thiền định đầy đủ,<br>Tâm thường đạt hỷ lạc.</p>
 <p class="viet">Sau khi Thiên tử Nguyệt Tự Tại kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1303 - T99 0358b03–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1303/vi/tue_sy-thang" target="_blank" rel="noopener">sa1303/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1303 - T99 0358b03–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1303/vi/tue_sy-thang" target="_blank" rel="noopener">sa1303/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1306 - Kinh Tu-thâm (<span class="han">須深摩</span>)
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xá-lợi-phất đa văn,<br>Trí sáng tuệ bình đẳng;<br>Trì giới, khéo điều phục,<br>Được Niết-bàn vô sanh.</p>
 <p class="viet">Thọ trì thân tối hậu,<br>Hàng phục các ma quân.</p>
 <p class="viet">Sau khi Thiên tử Tu Thâm cùng quyến thuộc nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1306 - T99 0358c10–0359a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1306/vi/tue_sy-thang" target="_blank" rel="noopener">sa1306/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1306 - T99 0358c10–0359a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1306/vi/tue_sy-thang" target="_blank" rel="noopener">sa1306/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân trọng điểm mạnh của người khác là một phẩm chất đẹp, cả trong tu tập lẫn làm việc nhóm.
@@ -128,7 +128,7 @@ Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân
 <p class="viet">Đối kiến tham đã đoạn,<br>Nên cúng dường Đại Sư.</p>
 <p class="viet">Đệ nhất thành Vương xá;<br>Tên núi Tỳ-phú-la;<br>Tuyết sơn hơn các núi,<br>Kim sí vua loài chim;<br>Tám phương, trên và dưới,<br>Tất cả cõi chúng sanh;<br>Ở trong các Trời, Người,<br>Tối thượng Đẳng Chánh Giác.</p>
 <p class="viet">Sau khi các Thiên tử nói kệ tán thán Phật rồi và nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1308 - T99 0359b23–0360b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1308/vi/tue_sy-thang" target="_blank" rel="noopener">sa1308/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1308 - T99 0359b23–0360b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1308/vi/tue_sy-thang" target="_blank" rel="noopener">sa1308/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1310 - Kinh Di-kỳ-ca (<span class="han">照明</span>)
@@ -143,7 +143,7 @@ Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân
 <p class="viet">Ánh đèn chiếu ngày đêm,<br>Chiếu soi mọi cảnh tượng.<br>Trên dưới và các phương,<br>Chúng sanh nhờ soi sáng.</p>
 <p class="viet">Trong ánh sáng Trời, Người,<br>Ánh sáng Phật hơn hết.</p>
 <p class="viet">Phật nói kinh này xong, Thiên tử Di-kỳ-ca nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1310 - T99 0360b18–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1310/vi/tue_sy-thang" target="_blank" rel="noopener">sa1310/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1310 - T99 0360b18–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1310/vi/tue_sy-thang" target="_blank" rel="noopener">sa1310/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1312 - Kinh Đa-la-kiền-đà (<span class="han">所斷</span>)
@@ -158,7 +158,7 @@ Phật công khai khen ngợi đệ tử của mình. Biết nhận ra và trân
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Đoạn năm, xả bỏ năm,<br>Tu năm pháp tăng thượng,<br>Vượt năm thứ tích tụ,<br>Gọi Tỳ-kheo vượt dòng.</p>
 <p class="viet">Sau khi Thiên tử Đa-la-kiện-đà nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1312 - T99 0360c20–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1312/vi/tue_sy-thang" target="_blank" rel="noopener">sa1312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1312 - T99 0360c20–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1312/vi/tue_sy-thang" target="_blank" rel="noopener">sa1312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

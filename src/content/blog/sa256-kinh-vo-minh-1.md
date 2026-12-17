@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi có những việc muốn hỏi, Nhân giả có rảnh thì giờ vì tôi mà nói cho không?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Tùy theo những gì Nhân giả hỏi, nếu biết tôi sẽ trả lời.”</p>
-<span class="kinh-cite">SA 256 - T99 0064b22–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 256 - T99 0064b22–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là vô minh - SA 256 ¶4-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Gọi là vô minh, vậy thế nào là vô minh? Ai có vô minh này?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Vô minh là không biết, không biết tức là vô minh. Không biết những gì? Sắc là vô thường, mà không biết như thật sắc là vô thường. Sắc là pháp ma diệt mà không biết như thật sắc là pháp ma diệt. Sắc là pháp sanh diệt mà không biết như thật sắc là pháp sanh diệt. Thọ, tưởng, hành, thức là pháp vô thường mà không biết như thật thọ, tưởng, hành, thức là pháp vô thường. Thức là pháp ma diệt mà không biết như thật thức là pháp ma diệt; thức là pháp sanh diệt mà không biết như thật thức là pháp sanh diệt. Này Ma-ha Câu-hi-la, đối với năm thọ ấm này mà không thấy, không biết như thật, không có vô gián đẳng, ngu si, mờ tối, không sáng tỏ, thì gọi là vô minh. Ai thành tựu những điều này gọi là vô minh.”</p>
-<span class="kinh-cite">SA 256 - T99 0064b28–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 256 - T99 0064b28–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là minh - SA 256 ¶7-9</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Biết những gì?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Sắc là vô thường; biết như thật sắc là vô thường. Sắc là pháp ma diệt, biết như thật sắc là pháp ma diệt. Sắc là pháp sanh diệt, biết như thật sắc là pháp sanh diệt. Thọ, tưởng, hành, thức là vô thường, biết như thật thọ, tưởng, hành, thức là vô thường. Thức là pháp ma diệt, biết như thật thức là pháp ma diệt. Thức là pháp sanh diệt, biết như thật thức là pháp sanh diệt. Này Tôn giả Câu-hi-la, đối với năm thọ ấm này, như thật biết, thấy, sáng tỏ, có giác, có tuệ, có vô gián đẳng, đó gọi là minh. Ai thành tựu những điều này thì gọi là người có minh.”</p>
-<span class="kinh-cite">SA 256 - T99 0064c08–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 256 - T99 0064c08–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">是二正士各聞所說，展轉隨喜，從坐而起，各還本處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị nhị chánh sĩ các văn sở thuyết, triển chuyển tùy hỷ, tòng tọa nhi khởi, các hoàn bản xử.</p>
 <p class="viet">Sau khi hai vị Chánh sĩ này, mỗi người nghe những điều được nói, tùy hỷ lẫn nhau, từ chỗ ngồi đứng dậy về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 256 - T99 0064c17–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 256 - T99 0064c17–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa256/vi/tue_sy-thang" target="_blank" rel="noopener">sa256/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

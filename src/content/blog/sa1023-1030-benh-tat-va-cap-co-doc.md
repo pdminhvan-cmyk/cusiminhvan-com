@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Duyên gì các căn Tỳ-kheo Phả-cầu-na không được vui tươi, tướng mạo thanh tịnh, da dẻ nhuận tươi, trước khi Tỳ-kheo Phả-cầu-na chưa bị bệnh, chưa đoạn năm hạ phần kết? Tỳ-kheo này tự mình được nghe từ sự chỉ dạy, nhắc nhở, thuyết pháp của Đại Sư, đoạn năm hạ phần kết.”</p>
 <p class="viet">Rồi Thế Tôn xác nhận Tôn giả Phả-cầu-na đã đắc quả A-na-hàm.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những lời Phật dạy, hoan hỷ, tùy hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 1023 - T99 0266c09–0267b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1023/vi/tue_sy-thang" target="_blank" rel="noopener">sa1023/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1023 - T99 0266c09–0267b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1023/vi/tue_sy-thang" target="_blank" rel="noopener">sa1023/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1024 - Tôn giả A-thấp-ba-thệ bệnh, mất định
@@ -92,7 +92,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi nghe Phật thuyết pháp này, Tôn giả A-thấp-ba-thệ không khởi các lậu, tâm được giải thoát, vui mừng, phấn khởi; vì tâm được vui mừng, phấn khởi nên thân bệnh liền dứt trừ.</p>
 <p class="viet">Phật nói kinh này làm cho Tôn giả A-thấp-ba-thệ hoan hỷ, tùy hỷ, rồi từ chỗ ngồi đứng dậy, ra về.</p>
 <p class="viet">Kinh Sai-ma-ca. Nh nói về ngũ thọ ấm.</p>
-<span class="kinh-cite">SA 1024 - T99 0267b06–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1024 - T99 0267b06–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả A-thấp-ba-thệ lo vì bệnh mà không còn nhập được định như trước. Đức Phật chỉ ra rằng chỗ dựa không phải là định, mà là thấy năm thọ ấm không phải ta, không phải của ta; thấy rõ như vậy thì tâm hoan hỷ, và kinh ghi thân bệnh cũng liền dứt.
@@ -143,7 +143,7 @@ Tôn giả A-thấp-ba-thệ lo vì bệnh mà không còn nhập được đị
 <p class="viet">“Tỳ-kheo kia đã qua đời kia thật sự là bảo vật. Nghe Ta nói pháp hiểu biết rõ ràng, đối với pháp không sợ hãi, đắc Bát-niết-bàn. Các ông nên cúng dường xá-lợi.”</p>
 <p class="viet">Bấy giờ, Thế Tôn thọ ký cho Tỳ-kheo này là bậc nhất.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1025 - T99 0267c08–0268a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1025/vi/tue_sy-thang" target="_blank" rel="noopener">sa1025/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1025 - T99 0267c08–0268a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1025/vi/tue_sy-thang" target="_blank" rel="noopener">sa1025/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh một người trẻ xa nhà, ít bạn bè, bệnh một mình rất gần với nhiều người đang sống xa quê. Kinh nhắc rằng người cô đơn nhất cũng xứng đáng được thăm hỏi. Nếu biết ai đang như vậy, một tin nhắn hỏi thăm cũng là đến thăm.
@@ -157,7 +157,7 @@ Hình ảnh một người trẻ xa nhà, ít bạn bè, bệnh một mình rấ
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Nói như trên chỉ có sự sai biệt là:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói. Nếu Tỳ-kheo nào nghĩ như vầy: Ta đối với thức thân này và tất cả tướng cảnh giới bên ngoài không thấy có ngã, ngã sở, ngã mạn trói buộc sai sử, cùng tâm giải thoát, tuệ giải thoát, thì hiện tại tự biết tác chứng, an trụ đầy đủ. Đối với thức thân này và tất cả tướng cảnh giới bên ngoài không thấy có ngã, ngã sở, ngã mạn trói buộc sai sử, cùng với tâm giải thoát, tuệ giải thoát kia, thì hiện tại tự biết tác chứng, an trụ đầy đủ. Tỳ-kheo kia đối với thức thân của mình và tất cả tướng cảnh giới bên ngoài, không thấy có ngã, ngã sở, ngã mạn trói buộc sai sử, tâm giải thoát, tuệ giải thoát, thì hiện tại tự biết tác chứng, an trụ đầy đủ. Đối với thức thân của mình và tất cả tướng của cảnh giới bên ngoài, không thấy có ngã, ngã sở, ngã mạn trói buộc, sai sử, cùng tâm giải thoát, tuệ giải thoát, thì hiện tại tự biết tác chứng, an trụ đầy đủ. Nếu Tỳ-kheo kia đối với thức thân này và tất cả tướng của cảnh giới bên ngoài không thấy có ngã, ngã sở, ngã mạn trói buộc, sai sử, cùng tâm giải thoát, tuệ giải thoát thì trong hiện tại tự biết tác chứng, an trụ đầy đủ. Đối với thức thân của mình và tất cả tướng của cảnh giới bên ngoài, không thấy có ngã, ngã sở, ngã mạn trói buộc sai sử, cùng tâm giải thoát, tuệ giải thoát thì hiện tại tự biết tác chứng, an trụ đầy đủ. Đó gọi là Tỳ-kheo đoạn ái dục, chuyển các kết, dừng ngã mạn, hiện quán cứu cánh thoát khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1026 - T99 0268a21–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1026/vi/tue_sy-thang" target="_blank" rel="noopener">sa1026/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1026 - T99 0268a21–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1026/vi/tue_sy-thang" target="_blank" rel="noopener">sa1026/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1027 - Kinh Tỳ-kheo Bệnh (<span class="han">病比丘</span>)
@@ -178,7 +178,7 @@ Hình ảnh một người trẻ xa nhà, ít bạn bè, bệnh một mình rấ
 <p class="viet">“Đúng vậy! Đúng vậy! Ông nên thật sự vì để ly tham dục nên ở chỗ Ta tu phạm hạnh. Vì ly sân nhuế, ngu si nên ở chỗ Ta tu phạm hạnh. Này Tỳ-kheo, vì tham dục trói buộc nên không ly được dục. Vì vô minh trói buộc nên tuệ không thanh tịnh. Cho nên Tỳ-kheo, ở nơi dục mà ly dục, tâm giải thoát. Do ly vô minh nên tuệ giải thoát. Nếu Tỳ-kheo nào, ở nơi mà dục ly dục, tự thân tác chứng tâm giải thoát. Do ly vô minh nên tuệ giải thoát. Đó gọi là Tỳ-kheo đoạn các ái dục, chuyển kết phược, dừng ngã mạn, hiện quán, cứu cánh biên tế khổ. Cho nên Tỳ-kheo đối với pháp này phải khéo tư duy.”</p>
 <p class="viet">Nói đầy đủ như trên… cho đến thọ ký bậc nhất.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1027 - T99 0268b11–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1027/vi/tue_sy-thang" target="_blank" rel="noopener">sa1027/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1027 - T99 0268b11–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1027/vi/tue_sy-thang" target="_blank" rel="noopener">sa1027/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1028 - Chánh niệm, chánh trí nơi giảng đường bệnh
@@ -214,7 +214,7 @@ Hình ảnh một người trẻ xa nhà, ít bạn bè, bệnh một mình rấ
 <p class="viet">Mạng chung nương trí tuệ,</p>
 <p class="viet">Niết-bàn, không đọa lạc.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1028 - T99 0268b28–0269a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268b28–0269a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đến giảng đường có nhiều Tỳ-kheo bệnh, lời dạy đầu tiên của Đức Phật là: nên chánh niệm, chánh trí để đợi thời. Chánh niệm được giải là bốn niệm xứ; chánh trí là biết rõ từng cử động. Người giữ được như vậy thì cảm thọ khổ, lạc khởi lên đều biết rõ, nên kệ nói mạng chung không đọa lạc.
@@ -249,7 +249,7 @@ Hình ảnh một người trẻ xa nhà, ít bạn bè, bệnh một mình rấ
 <p class="viet">Mạng chung nương trí tuệ,</p>
 <p class="viet">Niết-bàn không đọa lạc.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 1029 - T99 0269a13–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1029 - T99 0269a13–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này lặp lại bối cảnh kinh trước, chỉ khác ở chỗ chỉ thẳng cách quán: ở nơi sắc, thọ, tưởng, hành, thức mà giải thoát. Bài kệ cuối nhắc người trí không nhiễm trước nơi lạc, không xiêu động nơi khổ.
@@ -276,7 +276,7 @@ Kinh này lặp lại bối cảnh kinh trước, chỉ khác ở chỗ chỉ th
 <p class="viet">Gia chủ bạch Phật:</p>
 <p class="viet">“Hôm nay, con xin cung thỉnh Thế Tôn thọ thực ở đây.”</p>
 <p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời. Gia chủ liền dạy tôi tớ sửa soạn các thứ đồ ăn thức uống tinh khiết, ngon lành cúng dường Thế Tôn. Thế Tôn thọ thực xong, vì gia chủ nói đủ các pháp, chỉ dạy, soi sáng, làm cho an vui, rồi từ khỏi chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1030 - T99 0269b02–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1030/vi/tue_sy-thang" target="_blank" rel="noopener">sa1030/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1030 - T99 0269b02–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1030/vi/tue_sy-thang" target="_blank" rel="noopener">sa1030/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

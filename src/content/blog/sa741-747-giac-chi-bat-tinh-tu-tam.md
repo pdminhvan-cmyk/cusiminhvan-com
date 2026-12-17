@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nên tu Bất tịnh quán. Sau khi tu tập nhiều rồi, sẽ được quả lớn, phước lợi lớn. Thế nào là tu Bất tịnh quán và khi tu tập nhiều rồi, sẽ được quả lớn, phước lợi lớn? Tỳ-kheo ấy tu Bất tịnh quán song hành với Niệm giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả. Tu Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 741 - T99 0197b01–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa741/vi/tue_sy-thang" target="_blank" rel="noopener">sa741/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 741 - T99 0197b01–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa741/vi/tue_sy-thang" target="_blank" rel="noopener">sa741/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA742 - Kinh Niệm Sự Chết (<span class="han">死念</span>)
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào tu tập niệm tưởng về sự chết, tu tập nhiều, sẽ được quả lớn, phước lợi lớn. Thế nào là Tỳ-kheo tu tập niệm tưởng về sự chết, tu tập nhiều, sẽ được quả lớn, phước lợi lớn? Tỳ-kheo tu tập niệm tưởng về sự chết cùng Niệm giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả,… cho đến Xả giác phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 742 - T99 0197b09–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa742/vi/tue_sy-thang" target="_blank" rel="noopener">sa742/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 742 - T99 0197b09–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa742/vi/tue_sy-thang" target="_blank" rel="noopener">sa742/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nhớ rằng đời người có hạn giúp ta biết ưu tiên điều quan trọng và bớt phí thời gian vào những giận hờn vụn vặt.
@@ -70,7 +70,7 @@ Nhớ rằng đời người có hạn giúp ta biết ưu tiên điều quan tr
 <p class="viet">“Theo những lời nói của các xuất gia ngoại đạo kia, các ông nên hỏi lại là: Tu tập Từ tâm lấy gì làm chỗ tối thắng? Tu tập Bi, Hỷ, Xả tâm lấy gì làm tối thắng? Khi được hỏi như vậy, của các xuất gia ngoại đạo kia trong lòng giật mình kinh hãi, hoặc nói quàng sang chuyện khác, hoặc nổi giận, khinh mạn, chê bai, phản đối, không nhẫn thọ, hoặc im lặng, buồn hiu, cúi đầu không nói lời nào, lặng lẽ tư duy. Vì sao? Vì Ta không thấy ai trong chúng chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Trời, Người nghe những điều Ta nói mà tùy thuận ưa thích, chỉ trừ Như Lai và chúng Thanh văn.</p>
 <p class="viet">“Tỳ-kheo, tâm câu hữu với Từ, tu tập nhiều, tịnh là tối thắng; Bi tâm tu tập, tu tập nhiều, Không nhập xứ là tối thắng; Hỷ tâm tu tập, tu tập nhiều, Thức nhập xứ là tối thắng; Xả tâm tu tập, tu tập nhiều, Vô hữu nhập xứ là tối thắng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 743 - T99 0197b16–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa743/vi/tue_sy-thang" target="_blank" rel="noopener">sa743/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 743 - T99 0197b16–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa743/vi/tue_sy-thang" target="_blank" rel="noopener">sa743/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt viết "Không đoạn trừ năm triền cái...", trong khi bản Hán là 斷五蓋惱心 (đoạn năm triền cái làm não loạn tâm), không có chữ "không". Bài giữ nguyên văn; nên hiểu là đoạn trừ năm triền cái. Lần này các Tỳ-kheo im lặng không chỉ trích, khác với lần trước ở SA713.
@@ -83,7 +83,7 @@ Ghi chú bản dịch: bản Việt viết "Không đoạn trừ năm triền c�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo tu tập Từ tâm, tu tập nhiều, sẽ được quả lớn, phước lợi lớn. Thế nào là Tỳ-kheo tu tập Từ tâm sẽ được quả lớn, phước lợi lớn? Tỳ-kheo, tâm câu hữu với Từ, tu Niệm giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả. Cho đến tu tập Xả giác phần, y vào viễn ly, y vào vô dục, y vào diệt hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 744 - T99 0197c16–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa744/vi/tue_sy-thang" target="_blank" rel="noopener">sa744/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 744 - T99 0197c16–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa744/vi/tue_sy-thang" target="_blank" rel="noopener">sa744/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA745 - Kinh Không Nhập Xứ (<span class="han">滅</span>)
@@ -95,7 +95,7 @@ Ghi chú bản dịch: bản Việt viết "Không đoạn trừ năm triền c�
 <p class="viet">“Nếu Tỳ-kheo tu Không nhập xứ, tu tập nhiều, sẽ được quả lớn, phước lợi lớn. Thế nào là Tỳ-kheo tu Không nhập xứ, khi tu tập nhiều rồi sẽ được quả lớn, phước lợi lớn? Tỳ-kheo tâm câu hữu với Không nhập xứ, tu Niệm giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả. Cho đến tu tập Xả giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như tu Không nhập xứ, cũng vậy ba kinh Thức nhập xứ, Vô sở hữu xứ, Phi tưởng phi phi tưởng nhập xứ cũng nói như trên.</p>
-<span class="kinh-cite">SA 745 - T99 0197c24–0198a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa745/vi/tue_sy-thang" target="_blank" rel="noopener">sa745/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 745 - T99 0197c24–0198a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa745/vi/tue_sy-thang" target="_blank" rel="noopener">sa745/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA746 - Kinh An-na-ban-na Niệm (<span class="han">安那般那念</span>)
@@ -106,7 +106,7 @@ Ghi chú bản dịch: bản Việt viết "Không đoạn trừ năm triền c�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo tu tập A-na-ban-na niệm, tu tập nhiều, sẽ được quả lớn, phước lợi lớn. Thế nào là tu tập An-na-ban-na niệm, tu tập nhiều, sẽ được quả lớn, phước lợi lớn? Tỳ-kheo tâm câu hữu với An-na-ban-na niệm, tu Niệm giác phần, y viễn ly, y vô dục, y diệt hướng đến xả,… cho đến tu Xả giác phần, y viễn ly, y vô dục, y diệt hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 746 - T99 0198a05–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa746/vi/tue_sy-thang" target="_blank" rel="noopener">sa746/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 746 - T99 0198a05–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa746/vi/tue_sy-thang" target="_blank" rel="noopener">sa746/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA747 - Kinh Vô Thường Tưởng (<span class="han">無常</span>)
@@ -118,7 +118,7 @@ Ghi chú bản dịch: bản Việt viết "Không đoạn trừ năm triền c�
 <p class="viet">“Nếu Tỳ-kheo tu Vô thường tưởng, tu tập nhiều, sẽ được quả lớn, phước lợi lớn. Thế nào là Tỳ-kheo tu Vô thường tưởng, tu tập nhiều, sẽ được quả lớn, phước lợi lớn? Tỳ-kheo tâm câu hữu với Vô thường tưởng, tu Niệm giác phần, y viễn ly, y vô dục, y diệt hướng đến xả,… cho đến tu Xả giác phần, y viễn ly, y vô dục, y diệt hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Vô thường tưởng, cũng vậy hai mươi kinh: Vô thường khổ tưởng, Khổ vô ngã tưởng, Quán thực tưởng, Tất cả thế gian không khả lạc tưởng, Tận tưởng, Đoạn tưởng, Vô dục tưởng, Diệt tưởng, Hoạn tưởng, Tư tưởng, Bất tịnh tưởng, Thanh ứ tưởng, Nùng nội tưởng, Phùng trướng tưởng, Hoại tưởng, Thực bất tận tưởng, Huyết tưởng, Phân ly tưởng, Cốt tưởng, Không tưởng, mỗi một kinh cũng nói như trên.</p>
-<span class="kinh-cite">SA 747 - T99 0198a13–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa747/vi/tue_sy-thang" target="_blank" rel="noopener">sa747/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 747 - T99 0198a13–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa747/vi/tue_sy-thang" target="_blank" rel="noopener">sa747/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: danh sách tưởng trong bản Việt có "Tư tưởng" giữa Hoạn tưởng và Bất tịnh tưởng, bản Hán không có mục này. Bài giữ nguyên văn bản Việt.

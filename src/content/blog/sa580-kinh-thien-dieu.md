@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có một Thiên tử dung nhan tuyệt diệu, vào cuối đêm, đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa hào quang chiếu sáng khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Rồi, vị Thiên tử kia nói kệ bạch Phật:</p>
 <p class="viet">Nhờ pháp, khéo điều phục,<br>Không đọa các tà kiến;<br>Tuy còn đắm ngủ say,<br>Có thể tùy thời ngộ.</p>
-<span class="kinh-cite">SA 580 - T99 0154b06–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 580 - T99 0154b06–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Rốt ráo dứt vô tri - SA 580 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Nhược dĩ pháp điều phục, bất tùy dư dị kiến,<br>Vô tri dĩ cứu cánh, năng độ thế ân ái.”</p>
 <p class="viet">Thế Tôn nói kệ đáp lại:</p>
 <p class="viet">Nếu nhờ pháp điều phục,<br>Chẳng theo các tà kiến;<br>Rốt ráo dứt vô tri,<br>Hay vượt đời ân ái.</p>
-<span class="kinh-cite">SA 580 - T99 0154b10–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 580 - T99 0154b10–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 580 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chứng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt đời ân ái.</p>
-<span class="kinh-cite">SA 580 - T99 0154b13–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 580 - T99 0154b13–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này sau khi nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân rồi biến mất.</p>
-<span class="kinh-cite">SA 580 - T99 0154b16–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 580 - T99 0154b16–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa580/vi/tue_sy-thang" target="_blank" rel="noopener">sa580/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

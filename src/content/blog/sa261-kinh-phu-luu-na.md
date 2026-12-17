@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Tôn giả A-nan ở trong vườn Cù-sư-la tại nước Câu-diệm-di, bấy giờ Tôn giả A-nan nói với các Tỳ-kheo:</p>
 <p class="viet">“Tôn giả Phú-lưu-na Di-đa-la-ni Tử, khi tuổi niên thiếu, mới xuất gia, thì thường hay nói pháp sâu xa như vầy:</p>
 <p class="viet">“A-nan, đối với pháp đã sanh khởi mà chấp là ngã, chứ không phải pháp không sanh khởi. A-nan, thế nào là đối với pháp đã sanh khởi mà chấp là ta, chứ không phải pháp không sanh khởi? Sắc sanh khởi, sanh khởi là ta chứ không phải không sanh. Thọ, tưởng, hành, thức sanh khởi, sanh khởi là ta, chứ không phải không sanh. Giống như người tay cầm tấm gương sáng, hay dùng mặt nước trong, tự nhìn vào xem thấy mặt mình sanh ra. Vì có sanh nên thấy, chứ không phải không sanh. Cho nên, A-nan, sắc sanh khởi, vì có sanh khởi nên chấp là ngã, chứ không phải không sanh khởi. Cũng vậy, thọ, tưởng, hành, thức sanh khởi, vì có sanh khởi nên chấp là ngã, chứ chẳng phải không sanh khởi. Thế nào A-nan, sắc là thường hay vô thường?</p>
-<span class="kinh-cite">SA 261 - T99 0066a06–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 261 - T99 0066a06–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp: vô thường, khổ, vô ngã - SA 261 ¶4-6</div><div class="kinh-body">
@@ -67,14 +67,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu vô thường, khổ, là pháp biến dịch, vậy thì là đa văn Thánh đệ tử ở trong đó có chấp ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Thưa không.”</p>
-<span class="kinh-cite">SA 261 - T99 0066a15–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 261 - T99 0066a15–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán như thật năm uẩn - SA 261 ¶7</div><div class="kinh-body">
 <p class="han">「『阿難！是故，色若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在如實知，如實觀察。如是觀者，聖弟子於色生厭、離欲、解脫：「我生已盡，梵行已立，所作已作，自知不受後有。」如是受、想、行、識，生厭、離欲、解脫：「我生已盡，梵行已立，所作已作，自知不受後有。」』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “‘A-nan! Thị cố, sắc nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại. Như thị thọ, tưởng, hành, thức, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại như thực tri, như thực quán sát. Như thị quán giả, thánh đệ tử ư sắc sanh yếm, ly dục, giải thoát: “Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.” Như thị thọ, tưởng, hành, thức, sanh yếm, ly dục, giải thoát: “Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.”’</p>
 <p class="viet">“A-nan, cho nên đối với sắc hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, không khác ngã, chẳng ở trong nhau. Cũng vậy, thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, không khác ngã, không ở trong nhau. Cần phải biết như thật, quán sát như thật. Quán sát như vậy rồi, Thánh đệ tử đối với sắc sẽ sanh ra nhàm chán, xa lìa dục, giải thoát: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Cũng vậy, đối với thọ, tưởng, hành, thức cũng sanh ra nhàm chán, xa lìa dục, giải thoát: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
-<span class="kinh-cite">SA 261 - T99 0066a21–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 261 - T99 0066a21–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <div class="kinh"><div class="kinh-head">Ân nghĩa của Phú-lưu-na - SA 261 ¶8</div><div class="kinh-body">
 <p class="han">「諸比丘當知，彼尊者於我有大饒益，我從彼尊者所聞法已，遠塵離垢，得法眼淨。我從是來，常以此法為四眾說，非餘外道沙門、婆羅門出家者說。」</p>
 <p class="viet">“Các Tỳ-kheo nên biết, vị Tôn giả này đối với tôi có rất nhiều lợi ích. Tôi nghe những gì từ Tôn giả ấy rồi, liền xa lìa trần cấu, được mắt pháp thanh tịnh. Từ đó tới nay, tôi thường thuyết pháp này cho bốn chúng, chứ không thuyết cho các người ngoại đạo xuất gia, Sa-môn, Bà-la-môn.”</p>
-<span class="kinh-cite">SA 261 - T99 0066b02–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 261 - T99 0066b02–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa261/vi/tue_sy-thang" target="_blank" rel="noopener">sa261/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

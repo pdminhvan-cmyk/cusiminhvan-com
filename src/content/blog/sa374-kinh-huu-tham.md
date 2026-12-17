@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Đó, một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức. Nếu các Tỳ-kheo nào đối với bốn cách ăn này mà có hỷ, có tham thì thức ăn sẽ trụ và tăng trưởng. Do thức trụ và tăng trưởng nó nên nhập vào danh sắc. Vì nó nhập vào danh sắc nên các hành tăng trưởng. Vì hành tăng trưởng nên hữu đời sau sẽ tăng trưởng. Vì hữu đời sau tăng trưởng nên tụ tập sanh, lão, bệnh, tử, ưu, bi, khổ, não và tụ tập thuần một khối khổ lớn.</p>
-<span class="kinh-cite">SA 374 - T99 0102c29–0103a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 374 - T99 0102c29–0103a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không tham, không hỷ thì khổ diệt - SA 374 ¶3</div><div class="kinh-body">
 <p class="han">「若於四食無貪無喜，無貪無喜故，識不住、不增長，識不住、不增長故，不入名色，不入名色故，行不增長，行不增長故，當來有不生不長，當來有不生長故，於未來世生、老、病、死、憂、悲、惱、苦不起。如是純大苦聚滅。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược ư tứ thực vô tham vô hỷ, vô tham vô hỷ cố, thức bất trú, bất tăng trưởng, thức bất trú, bất tăng trưởng cố, bất nhập danh sắc, bất nhập danh sắc cố, hành bất tăng trưởng, hành bất tăng trưởng cố, đương lai hữu bất sanh bất trường, đương lai hữu bất sanh trưởng cố, ư vị lai thế sanh, lão, bệnh, tử, ưu, bi, não, khổ bất khởi. Như thị thuần đại khổ tụ diệt.”</p>
 <p class="viet">“Nếu đối với bốn loại thức ăn mà không tham, không hỷ thì vì không tham không hỷ nên thức ăn không trụ, không tăng trưởng; vì thức ăn không trụ, không tăng trưởng nên nó không nhập vào danh sắc; vì không nhập vào danh sắc nên hành không tăng trưởng; vì hành không tăng trưởng nên hữu đời sau không sanh, không lớn; vì hữu đời sau không sanh không lớn nên không khởi sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai và thuần một khối khổ đã tụ tập sẽ diệt.”</p>
-<span class="kinh-cite">SA 374 - T99 0103a06–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 374 - T99 0103a06–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 374 - T99 0103a11–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 374 - T99 0103a11–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

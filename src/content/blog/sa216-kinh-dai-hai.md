@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nói biển lớn, đó là lời nói của người ngu nói, chứ không phải là lời nói của bậc Thánh. Biển lớn này chỉ là một ít nước thôi. Biển mà Thánh nói là cái gì? Đó là, sắc được nhận thức bởi mắt, đáng mong muốn, đáng yêu thích, chìm đắm tham lạc liên hệ nghiệp thân, khẩu, ý; đó gọi là biển. Tất cả thế gian bao gồm chúng A-tu-la, cho đến trời, người tham lạc chìm đắm trong đó. Như trong ruột chó, như đống cỏ loạn; đời này và đời khác được nối kết chằng chịt lại cũng như vậy. Đối với tiếng được nhận thức bởi tai, mùi được nhận thức bởi mũi, vị được nhận thức bởi lưỡi, xúc được nhận thức bởi thân, đời này và đời khác được nối kết chằng chịt lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 216 - T99 0054b23–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa216/vi/tue_sy-thang" target="_blank" rel="noopener">sa216/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 216 - T99 0054b23–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa216/vi/tue_sy-thang" target="_blank" rel="noopener">sa216/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như nói về nghiệp thân, miệng, ý; tham, nhuế, si, già, bệnh, chết cũng nói chi tiết như vậy.</p>
 <p class="viet">Giống như ba kinh nói về năm căn, ba kinh nói về sáu căn cũng như vậy.</p>
-<span class="kinh-cite">SA 216 - T99 0054c01–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa216/vi/tue_sy-thang" target="_blank" rel="noopener">sa216/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 216 - T99 0054c01–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa216/vi/tue_sy-thang" target="_blank" rel="noopener">sa216/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

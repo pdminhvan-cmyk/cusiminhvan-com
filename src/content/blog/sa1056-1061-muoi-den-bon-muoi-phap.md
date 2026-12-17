@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu người nào thành tựu mười pháp, như mâu sắt đâm xuống nước; người kia khi thân hoại mạng chung sẽ hạ nhập vào địa ngục, đường ác. Những gì là mười? Đó là sát sanh… cho đến tà kiến. Nếu người nào thành tựu mười pháp, như mâu sắt chĩa lên hư không; khi thân hoại mạng chung được sanh lên trời. Những gì là mười? Đó là không sát sanh… cho đến chánh kiến.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1056 - T99 0275a28–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1056/vi/tue_sy-thang" target="_blank" rel="noopener">sa1056/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1056 - T99 0275a28–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1056/vi/tue_sy-thang" target="_blank" rel="noopener">sa1056/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1057 - Kinh Hai Mươi Pháp (<span class="han">二十法</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu người nào thành tựu hai mươi pháp, như mâu sắt đâm xuống nước, khi thân hoại mạng chung sẽ sanh vào địa ngục, đường ác. Những gì là hai mươi? Tự tay sát sanh, bảo người sát sanh,… cho đến tự mình hành tà kiến, lại dùng tà kiến dạy người hành. Đó gọi là thành tựu hai mươi pháp, như mâu sắt đâm xuống nước, khi thân hoại mạng chung sẽ hạ sanh vào địa ngục, đường ác.</p>
 <p class="viet">“Nếu người nào thành tựu hai mươi pháp, giống như mâu sắt chĩa lên hư không, khi thân hoại mạng chung sẽ được sanh lên trên trời. Những gì là hai mươi? Tự mình không sát sanh, dạy người không sát sanh,… cho đến tự mình hành chánh kiến, lại đem chánh kiến dạy người khác hành. Đó gọi là thành tựu hai mươi pháp, như mâu sắt chĩa lên hư không, khi thân hoại mạng chung sẽ được sanh lên trên trời.”</p>
 <p class="viet">Phật nói kinh nay xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1057 - T99 0275b06–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1057/vi/tue_sy-thang" target="_blank" rel="noopener">sa1057/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1057 - T99 0275b06–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1057/vi/tue_sy-thang" target="_blank" rel="noopener">sa1057/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1058 - Kinh Ba Mươi Pháp (<span class="han">三十法</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có ba mươi pháp, nếu người nào thành tựu, như mâu sắt đâm xuống nước, khi thân hoại mạng chung sẽ hạ sanh vào địa ngục, đường ác. Những gì là ba mươi? Tự mình sát sanh, dạy người sát sanh và khen ngợi sát sanh,… cho đến tự mình hành tà kiến, lại đem tà kiến dạy người khác hành và thường khen ngợi người hành tà kiến. Đó gọi là thành tựu ba mươi pháp, như mâu sắt đâm xuống nước, khi thân hoại mạng chung sẽ hạ sanh vào địa ngục, đường ác.</p>
 <p class="viet">“Có ba mươi pháp, nếu người nào thành tựu, giống như mâu sắt chĩa lên hư không, khi thân hoại mạng chung sẽ được sanh lên trên trời. Những gì là ba mươi? Tự mình không sát sanh, dạy người không sát sanh và thường khen ngợi công đức không sát sanh,… cho đến tự mình hành chánh kiến, lại đem chánh kiến dạy người hành và khen ngợi công đức chánh kiến. Đó gọi là thành tựu ba mươi pháp, như mâu sắt chĩa lên hư không, khi thân hoại mạng chung sẽ được sanh lên trên trời.”</p>
 <p class="viet">Các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1058 - T99 0275b18–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1058/vi/tue_sy-thang" target="_blank" rel="noopener">sa1058/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1058 - T99 0275b18–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1058/vi/tue_sy-thang" target="_blank" rel="noopener">sa1058/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1059 - Kinh Bốn Mươi (<span class="han">四十法</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có bốn mươi pháp, nếu thành tựu bốn mươi pháp này, như giáo sắt ném xuống nước, khi thân hoại mạng chung sẽ hạ sanh vào địa ngục, đường ác. Những gì là bốn mươi? Tự mình sát sanh, dạy người sát sanh, khen ngợi sát sanh, thấy người sát sanh sanh lòng hoan hỷ theo,… cho đến tự mình hành tà kiến, dạy người khác hành, khen ngợi tà kiến, thấy hành tà kiến sanh lòng hoan hỷ theo. Đó gọi là thành tựu bốn mươi pháp thì sẽ như giáo sắt ném xuống nước, khi thân hoại mạng chung sẽ hạ sanh vào địa ngục, đường ác.</p>
 <p class="viet">“Có bốn mươi pháp, nếu thành tựu bốn mươi pháp, như giáo sắt chĩa lên không, khi thân hoại mạng chung được sanh lên trên trời. Những gì là bốn mươi? Tự mình không sát sanh, dạy người không sát sanh, miệng thường khen ngợi công đức không sát sanh, thấy người không sát sanh, sanh lòng hoan hỷ theo,… cho đến tự mình hành chánh kiến, dạy người khác hành, thường khen ngợi công đức chánh kiến, thấy người hành chánh kiến sanh lòng hoan hỷ theo. Đó gọi là thành tựu bốn mươi pháp, như giáo sắt chĩa lên không, khi thân hoại mạng chung sẽ được sanh lên trên trời.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1059 - T99 0275c02–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1059/vi/tue_sy-thang" target="_blank" rel="noopener">sa1059/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1059 - T99 0275c02–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1059/vi/tue_sy-thang" target="_blank" rel="noopener">sa1059/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bậc thứ tư là thái độ bên trong: vui theo. Một lượt "thích" hay chia sẻ một nội dung ác ý trên mạng cũng là một dạng vui theo; một lời khen chân thành cho việc tử tế cũng thế.
@@ -98,7 +98,7 @@ Bậc thứ tư là thái độ bên trong: vui theo. Một lượt "thích" hay
 <p class="viet">“Thế nào là phi pháp? Sát sanh,… cho đến tà kiến. Đó gọi là phi pháp.</p>
 <p class="viet">“Thế nào là chánh pháp? Không sát sanh,… cho đến chánh kiến. Đó gọi là chánh pháp.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1060 - T99 0275c17–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1060/vi/tue_sy-thang" target="_blank" rel="noopener">sa1060/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1060 - T99 0275c17–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1060/vi/tue_sy-thang" target="_blank" rel="noopener">sa1060/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1061 - Kinh Phi Luật Chánh Luật (<span class="han">非律聖律</span>)
@@ -113,7 +113,7 @@ Bậc thứ tư là thái độ bên trong: vui theo. Một lượt "thích" hay
 <p class="viet">“Thế nào là chánh luật? Không sát sanh,… cho đến chánh kiến. Đó gọi là chánh luật.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Giống như Phi luật và chánh luật; cũng thế Phi Thánh và Thánh, Bất thiện và thiện, Phi thân cận và thân cận, Chẳng lành thay và lành thay, Hắc pháp và bạch pháp, Phi nghĩa và chánh nghĩa, Pháp kém và pháp hơn, Pháp tội và pháp không tội, Pháp bỏ và pháp không bỏ, tất cả đều nói như trên.</p>
-<span class="kinh-cite">SA 1061 - T99 0275c23–0276a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1061/vi/tue_sy-thang" target="_blank" rel="noopener">sa1061/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1061 - T99 0275c23–0276a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1061/vi/tue_sy-thang" target="_blank" rel="noopener">sa1061/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

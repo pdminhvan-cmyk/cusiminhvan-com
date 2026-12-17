@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Vào thời quá khứ, vua A-tu-la khởi bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh muốn đánh nhau với chư Thiên trời Tam thập tam. Lúc ấy, Thích Đề-hoàn Nhân nghe vua A-tu-la khởi bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, muốn đến gây chiến. Nghe rồi liền bảo Thiên tử Tú-tỳ-lê:</p>
 <p class="viet">“Bố biết không, A-tu-la đem bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, muốn gây chiến với trời Tam thập tam? Bố hãy ra lệnh chư Thiên cõi trời Tam thập tam đem bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, cùng đánh với A-tu-la kia.”</p>
-<span class="kinh-cite">SA 1114 - T99 0294a15–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1114 - T99 0294a15–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tú-tỳ-lê biếng nhác - SA 1114 ¶4-7</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Bố, quân A-tu-la đã ra giữa đường lộ, Bố hãy cấp tốc ra lệnh khởi bốn binh chủng ra đánh với A-tu-la.”</p>
 <p class="viet">Thiên tử Tú-tỳ-lê vâng lệnh Đế Thích trở lại Thiên cung, biếng nhác, lơi lỏng. Khi ấy vua A-tu-la đem quân áp sát. Thích Đề-hoàn Nhân nghe quân A-tu-la đã áp sát, lại bảo với Thiên tử Tú-tỳ-lê:</p>
 <p class="viet">“Bố có biết chăng? Quân A-tu-la đã áp sát. Bố hãy cấp tốc ra lệnh chư Thiên khởi bốn binh chủng.”</p>
-<span class="kinh-cite">SA 1114 - T99 0294a24–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1114 - T99 0294a24–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: nơi không khởi mà an vui - SA 1114 ¶8-13</div><div class="kinh-body">
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy, Đế Thích lại nói kệ:</p>
 <p class="viet">Nếu nơi không buông lung,<br>Không khởi, mà an vui;<br>Nếu ai được chỗ ấy,<br>Thì không tạo, không lo.</p>
 <p class="viet">Nếu ông được chỗ ấy,<br>Hãy đưa ta đến đó.</p>
-<span class="kinh-cite">SA 1114 - T99 0294b02–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1114 - T99 0294b02–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: biếng nhác và đường Niết-bàn - SA 1114 ¶14-18</div><div class="kinh-body">
@@ -88,14 +88,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy, Đế Thích lại nói kệ:</p>
 <p class="viet">Nếu thấy hoặc lại nghe,<br>Chúng sanh không làm gì;<br>Nếu ông được chỗ ấy,<br>Hãy đưa ta đến đó.</p>
 <p class="viet">Ông nếu sợ việc làm,<br>Chẳng nghĩ đến hữu vi;<br>Hãy nhanh chóng trừ sạch,<br>Là đường tắt Niết-bàn.</p>
-<span class="kinh-cite">SA 1114 - T99 0294b25–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1114 - T99 0294b25–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tú-tỳ-lê ra quân và thắng - SA 1114 ¶19</div><div class="kinh-body">
 <p class="han">「時，宿毘梨天子嚴四兵——象兵、馬兵、車兵、步兵，與阿修羅戰，摧阿修羅眾，諸天得勝，還歸天宮。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thời, túc tỳ lê thiên tử nghiêm tứ binh — — tượng binh, mã binh, xa binh, bộ binh, dữ A-tu-la chiến, tồi A-tu-la chúng, chư thiên đắc thắng, hoàn quy thiên cung.”</p>
 <p class="viet">Khi ấy, Thiên tử Tú-tỳ-lê chuẩn bị bốn binh chủng là tượng binh, mã binh, xa binh, bộ binh, cùng đánh với A-tu-la, diệt hết quân A-tu-la. Chư Thiên đắc thắng trở về cung trời.</p>
-<span class="kinh-cite">SA 1114 - T99 0294c10–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1114 - T99 0294c10–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân khởi bốn binh chủng cùng chiến đấu với A-tu-la, nhờ tinh cần nên thắng trận. Này các Tỳ-kheo, Thích Đề-hoàn Nhân là vua Tự tại của trời Tam thập tam, thường nhờ phương tiện tinh cần, cũng thường khen ngợi đức tinh cần. Tỳ-kheo các ông chánh tín, xuất gia, học đạo, không nhà cũng nên tinh cần tinh tấn và khen ngợi tinh cần.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1114 - T99 0294c13–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1114 - T99 0294c13–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1114/vi/tue_sy-thang" target="_blank" rel="noopener">sa1114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà nơi thành Vương xá. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói pháp nhân duyên và pháp duyên sanh.</p>
 <p class="viet">“Thế nào là pháp nhân duyên? Là cái này có nên cái kia có, như duyên vô minh nên có hành, duyên hành nên có thức, cho đến, tụ tập thuần một khối khổ lớn như vậy.</p>
-<span class="kinh-cite">SA 296 - T99 0084b13–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 296 - T99 0084b13–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp duyên sanh: dù Phật ra đời hay không vẫn thường trụ - SA 296 ¶4-6</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là pháp duyên sanh? Là vô minh, hành,… dù Phật có xuất hiện hay chưa xuất hiện ở thế gian thì pháp này vẫn thường trụ, pháp trụ, pháp giới. Pháp này Như Lai đã tự giác tri, thành Đẳng chánh giác, vì người diễn nói, chỉ dạy, hiển bày rằng: Duyên vô minh có hành, cho đến, duyên sanh nên có già, bệnh, chết, ưu, bi, khổ, não.</p>
 <p class="viet">“Dù Phật có xuất hiện hay chưa xuất hiện ở thế gian thì pháp này vẫn thường trụ, pháp trụ, pháp giới. Pháp này Như Lai đã tự giác tri, thành Đẳng chánh giác, vì người diễn nói, chỉ dạy, hiển bày rằng: duyên sanh nên có già, bệnh, chết, ưu, bi, khổ, não.</p>
 <p class="viet">“Các pháp này, pháp trụ, pháp không, pháp như, pháp nhĩ, pháp chẳng lìa như, pháp chẳng khác như, chân đế, chân thật, không điên đảo. Tùy thuận duyên khởi như vậy, đó gọi là pháp duyên sanh. Tức là: vô minh, hành, thức, danh sắc, lục nhập, xúc, thọ, ái, thủ, hữu, sanh, lão, bệnh, tử, ưu, bi, khổ, não. Đó gọi là pháp duyên sanh.</p>
-<span class="kinh-cite">SA 296 - T99 0084b16–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 296 - T99 0084b16–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử không truy tìm quá khứ, vị lai - SA 296 ¶7-8</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đa văn thánh đệ tử ư thử nhân duyên pháp, duyên sanh pháp chánh tri thiện kiến, bất cầu tiền tế, ngôn: ‘Ngã quá khứ thế nhược hữu, nhược vô? Ngã quá khứ thế hà đẳng loại? Ngã quá khứ thế hà như?’ Bất cầu hậu tế: ‘Ngã ư đương lai thế vi hữu, vi vô? Vân hà loại? Hà như?’ Nội bất do dự: ‘Thử thị hà đẳng? Vân hà hữu thử vi tiền? Thuỳ chung đương vân hà chi? Thử chúng sanh tòng hà lai? Ư thử một đương hà chi?’ Nhược sa-môn, Bà-la-môn khởi phàm tục kiến sở hệ, vị thuyết ngã kiến sở hệ, thuyết chúng sanh kiến sở hệ, thuyết thọ mạng kiến sở hệ, kỵ huý cát khánh kiến sở hệ, nhĩ thời tất đoạn, tất tri, đoạn kỳ căn bản, như tiệt đa-la thụ đầu, ư vị lai thế, thành bất sanh pháp. Thị danh đa văn thánh đệ tử ư nhân duyên pháp, duyên sanh pháp như thực chánh tri, thiện kiến, thiện giác, thiện tu, thiện nhập.”</p>
 <p class="viet">“Đa văn Thánh đệ tử đối với pháp nhân duyên và pháp duyên sanh này bằng chánh tri mà thấy rõ như thật, không truy tìm về đời trước mà nói rằng: ‘Tôi trong đời quá khứ hoặc có, hay không có? Tôi trong quá khứ là loài gì, tôi trong quá khứ như thế nào?’ Không truy tìm tương lai mà nói rằng: ‘Tôi ở đời vị lai hoặc có, hay không có? Tôi là loài gì, tôi sẽ như thế nào?’ Bên trong chẳng do dự: ‘Đây là những thứ gì? Tại sao có cái này? Trước đây chúng là cái gì? Sau này chúng sẽ là cái gì? Chúng sanh này từ đâu đến? Ở đây mất rồi sẽ đi về đâu?’</p>
 <p class="viet">“Nếu các Sa-môn, Bà-la-môn nào khởi các kết sử kiến phàm tục, tức là, kết sử của ngã kiến, kết sử của chúng sanh, kết sử của thọ mệnh, hoặc kết sử của kiến chấp cữ kiêng tốt xấu. Khi tất cả những điều đó được đoạn tận, được biến tri, cắt đứt gốc rễ, như chặt ngọn cây đa-la, ở đời vị lai thành pháp bất sanh. Đó gọi là đa văn Thánh đệ tử đối với pháp nhân duyên và pháp duyên sanh bằng chánh trí mà như thật khéo thấy, khéo tỉnh giác, khéo tu tập, khéo thể nhập.”</p>
-<span class="kinh-cite">SA 296 - T99 0084b26–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 296 - T99 0084b26–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 296 - T99 0084c09–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 296 - T99 0084c09–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa296/vi/tue_sy-thang" target="_blank" rel="noopener">sa296/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Duyên ý và pháp sanh ra ý thức. Ba sự hòa hợp sanh ra xúc, thọ câu sanh với xúc, tưởng, tư; bốn vô sắc ấm này, vàø bốn đại, là sở y của con người; những pháp này gọi là con người. Chi tiết đầy đủ như trên, cho đến diệt tận Niết-bàn.</p>
 <p class="viet">“Nếu có người nào, đối với các pháp này, tâm tùy nhập, an trú, giải thoát, không thoái chuyển, đối với người ấy những hệ lụy khởi lên đều không có ngã. Tỳ-kheo biết như vậy, thấy như vậy, thì đó là thấy pháp.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 306 - T99 0087c19–0088a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa306/vi/tue_sy-thang" target="_blank" rel="noopener">sa306/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 306 - T99 0087c19–0088a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa306/vi/tue_sy-thang" target="_blank" rel="noopener">sa306/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA307 - Kinh Kiến Pháp (<span class="han">見法</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu họ nói như vậy,<br>Nghe rồi càng nghi hoặc.</p>
 <p class="viet">Tham ái dứt không còn,<br>Vô minh lặng, diệt hẳn,<br>Ái sạch, các khổ dứt,<br>Vô thượng, Phật nói rõ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 307 - T99 0088a22–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa307/vi/tue_sy-thang" target="_blank" rel="noopener">sa307/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 307 - T99 0088a22–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa307/vi/tue_sy-thang" target="_blank" rel="noopener">sa307/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA313 - Kinh Kinh Pháp (<span class="han">經法</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với tai, mũi, lưỡi, thân, ý… pháp cũng nói như vậy.”</p>
 <p class="viet">“Này các Tỳ-kheo, đó gọi là có kinh pháp, mà các Tỳ-kheo sùng kính, hướng tới. Tuy đối với kinh pháp này, khác tín tâm, khác sở thích, khác sở văn, khác tư duy sở hành, khác kiến giải thẩm sát và nhẫn khả, nhưng có thể bằng chánh trí mà nói rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 313 - T99 0090b28–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa313/vi/tue_sy-thang" target="_blank" rel="noopener">sa313/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 313 - T99 0090b28–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa313/vi/tue_sy-thang" target="_blank" rel="noopener">sa313/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA314 - Kinh Đoạn Dục (<span class="han">斷欲</span>)
@@ -107,7 +107,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Hãy đoạn dục. Sau khi đã đoạn trừ dục nơi mắt, mắt cũng được đoạn tận, được biến tri, cắt đứt gốc rễ của nó, như chặt đầu cây đa-la, ở đời vị lai vĩnh viễn không tái sanh nữa. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 314 - T99 0090c20–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa314/vi/tue_sy-thang" target="_blank" rel="noopener">sa314/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 314 - T99 0090c20–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa314/vi/tue_sy-thang" target="_blank" rel="noopener">sa314/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA315 - Kinh Nhãn Sanh (<span class="han">眼生</span>)
@@ -119,7 +119,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu mắt sanh khởi, đình trú, chuyển sanh, xuất hiện, thì khổ sanh khởi, bệnh đình trú, già, chết xuất hiện. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy. Nếu mắt diệt tận, thì khổ sanh cũng diệt, bệnh dứt, (già) chết biến mất. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 315 - T99 0090c26–0091a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa315/vi/tue_sy-thang" target="_blank" rel="noopener">sa315/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 315 - T99 0090c26–0091a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa315/vi/tue_sy-thang" target="_blank" rel="noopener">sa315/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA316 - Kinh Nhãn Vô Thường (<span class="han">眼是常</span>)
@@ -131,7 +131,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Mắt là vô thường. Nếu mắt là thường thì đáng lý không phải chịu khổ bức bách và cũng có thể nói: ‘Đối với con mắt ta muốn nó phải như thế này, hay không muốn nó phải như thế này.’ Nhưng vì mắt là vô thường nên mắt phải chịu khổ bức bách sanh ra và đối với mắt không thể muốn nó như thế này, hay không muốn nó như thế này. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 316 - T99 0091a03–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa316/vi/tue_sy-thang" target="_blank" rel="noopener">sa316/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 316 - T99 0091a03–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa316/vi/tue_sy-thang" target="_blank" rel="noopener">sa316/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA317 - Kinh Nhãn Khổ (<span class="han">眼是樂</span>)
@@ -143,7 +143,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Mắt là khổ. Nếu mắt là lạc, thì đáng lý không phải chịu khổ bức bách; và đối với mắt có thể muốn nó phải được như thế này, hay không muốn nó phải như thế này. Nhưng vì mắt là khổ nên phải chịu khổ bức bách và đối với mắt không thể muốn nó phải như thế này, hay không muốn nó phải như thế này. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 317 - T99 0091a10–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa317/vi/tue_sy-thang" target="_blank" rel="noopener">sa317/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 317 - T99 0091a10–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa317/vi/tue_sy-thang" target="_blank" rel="noopener">sa317/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ta không ra lệnh được cho đôi mắt đừng mỏi, đừng già. Chính điều ấy cho thấy nó không phải là "của ta" theo nghĩa làm chủ.

@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-nan cùng các Tỳ-kheo đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, Tôn giả A-nan bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, các Tỳ-kheo trẻ tuổi này, nên dạy dỗ cho họ như thế nào? Nên nói pháp cho họ như thế nào?”</p>
-<span class="kinh-cite">SA 621 - T99 0173c13–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa621/vi/tue_sy-thang" target="_blank" rel="noopener">sa621/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 621 - T99 0173c13–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa621/vi/tue_sy-thang" target="_blank" rel="noopener">sa621/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn niệm xứ cho mọi bậc - SA 621 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tôn giả A-nan:</p>
 <p class="viet">“Các Tỳ-kheo trẻ tuổi này, nên dùng bốn Niệm xứ dạy cho họ tu tập. Những gì là bốn? Đó là: Sống chánh niệm quán thân trên thân, phương tiện tinh cần, không hành buông lung, chánh trí, chánh niệm, tâm tịch định… cho đến, biết rõ thân. Sống chánh niệm quán, thọ, tâm, pháp trên pháp, phương tiện tinh cần, không hành buông lung, chánh niệm, chánh trí, tâm định tĩnh… cho đến biết pháp. Vì sao? Vì nếu Tỳ-kheo còn trụ ở địa vị hữu học mà chưa thăng tiến được, nhưng đang chí cầu Niết-bàn an ổn, thì hãy sống chánh niệm quán thân trên thân, phương tiện tinh cần, không hành buông lung, chánh niệm, chánh trí, tâm tịch tịnh; sống quán thọ, tâm, pháp trên pháp, phương tiện tinh cần, không hạnh buông lung, chánh niệm, chánh trí, tâm tịch tịnh… cho đến xa lìa đối với pháp.</p>
 <p class="viet">“Nếu A-la-hán, các lậu đã hết, việc làm đã xong, đã bỏ hết gánh nặng, dứt hẳn các kết sử, bằng chánh tri mà khéo giải thoát; nhưng chính lúc này, cũng tu, sống quán thân trên thân, phương tiện tinh cần, không hạnh buông lung, chánh niệm, chánh trí, tâm vắng lặng, sống quán niệm thọ, tâm, pháp trên pháp,… cho đến xa lìa đối với pháp.”</p>
-<span class="kinh-cite">SA 621 - T99 0173c16–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa621/vi/tue_sy-thang" target="_blank" rel="noopener">sa621/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 621 - T99 0173c16–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa621/vi/tue_sy-thang" target="_blank" rel="noopener">sa621/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，尊者阿難歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả A-nan hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan, tùy hỷ hoan hỷ, đảnh lễ mà lui.</p>
-<span class="kinh-cite">SA 621 - T99 0173c29–0174a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa621/vi/tue_sy-thang" target="_blank" rel="noopener">sa621/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 621 - T99 0173c29–0174a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa621/vi/tue_sy-thang" target="_blank" rel="noopener">sa621/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

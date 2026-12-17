@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đại Mục-kiền-liên nói với trời Đế Thích:</p>
 <p class="viet">“Lành thay, lành thay! Kiều-thi-ca, ông nhờ thấy được quả báo thắng diệu này nên nói bài kệ vừa rồi.”</p>
 <p class="viet">Khi ấy Thiên đế Thích nghe Tôn giả Đại Mục-kiền-liên nói xong, tùy hỷ hoan hỷ, liền biến mất.</p>
-<span class="kinh-cite">SA 504 - T99 0133a22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa504/vi/tue_sy-thang" target="_blank" rel="noopener">sa504/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 504 - T99 0133a22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa504/vi/tue_sy-thang" target="_blank" rel="noopener">sa504/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA508 - Kinh Đồ Ngưu Nhi (<span class="han">屠牛兒</span>)
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thời quá khứ, chúng sanh có thân to lớn kia ở tại thành Vương xá này, làm người đồ tể giết trâu bò. Vì tội giết trâu bò nên đọa vào địa ngục trải qua trăm ngàn năm. Khi ra khỏi địa ngục, vì dư báo tội giết trâu bò, nên phải chịu cái thân như vậy, thường chịu những sự buồn lo đau khổ như vậy.”</p>
 <p class="viet">Như vậy, này các Tỳ-kheo, những gì Tôn giả Đại Mục-kiền-liên đã thấy là như thật không khác. Các ông cần nên ghi nhớ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 508 - T99 0135a09–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa508/vi/tue_sy-thang" target="_blank" rel="noopener">sa508/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 508 - T99 0135a09–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa508/vi/tue_sy-thang" target="_blank" rel="noopener">sa508/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA511 - Kinh Đồ Dương Đệ Tử (<span class="han">屠羊第子</span>)
@@ -92,7 +92,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Vương xá này, làm đệ tử của người giết dê. Vì tội này nên đọa vào địa ngục trải qua trăm ngàn năm, chịu vô lượng khổ. Nay nó phải chịu cái thân này, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là như thật không khác. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 511 - T99 0136a21–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa511/vi/tue_sy-thang" target="_blank" rel="noopener">sa511/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 511 - T99 0136a21–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa511/vi/tue_sy-thang" target="_blank" rel="noopener">sa511/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA512 - Kinh Đọa Thai (<span class="han">墮胎</span>)
@@ -105,7 +105,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này này thời quá khứ, ở tại thành Vương xá này, tự phá thai. Vì tội này nên đọa vào địa ngục trải qua trăm ngàn năm, chịu vô lượng khổ. Vì dư báo này nên vị ấy phải chịu cái thân như vậy, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là như thật không khác. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 512 - T99 0136a29–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa512/vi/tue_sy-thang" target="_blank" rel="noopener">sa512/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 512 - T99 0136a29–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa512/vi/tue_sy-thang" target="_blank" rel="noopener">sa512/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA519 - Kinh Bổ Ngư Sư (<span class="han">捕漁師</span>)
@@ -119,7 +119,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là chân thật không khác. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
 <p class="viet">Như người bắt cá, cũng vậy bắt chim, lưới thỏ lại cũng như vậy.</p>
-<span class="kinh-cite">SA 519 - T99 0137a08–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa519/vi/tue_sy-thang" target="_blank" rel="noopener">sa519/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 519 - T99 0137a08–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa519/vi/tue_sy-thang" target="_blank" rel="noopener">sa519/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA521 - Kinh Bốc Chiêm Sư (<span class="han">卜占師</span>)
@@ -132,7 +132,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Vương xá này, làm người bói toán mê hoặc nhiều người để mưu cầu tiền của. Vì tội này nên đọa vào địa ngục, chịu vô lượng khổ. Nay vì dư báo địa ngục nên nó phải chịu cái thân như vậy, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là chân thật không khác. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 521 - T99 0137a26–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa521/vi/tue_sy-thang" target="_blank" rel="noopener">sa521/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 521 - T99 0137a26–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa521/vi/tue_sy-thang" target="_blank" rel="noopener">sa521/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA522 - Kinh Háo Tha Dâm (<span class="han">好他婬</span>)
@@ -144,7 +144,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Vương xá này, ưa làm việc tà dâm. Vì tội này nên đọa vào địa ngục, chịu vô lượng khổ. Nay vì dư báo địa ngục nên nó phải chịu cái thân như vậy, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là chân thật không khác. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 522 - T99 0137b05–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa522/vi/tue_sy-thang" target="_blank" rel="noopener">sa522/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 522 - T99 0137b05–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa522/vi/tue_sy-thang" target="_blank" rel="noopener">sa522/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả Mục-kiền-liên không kể ngay giữa đường mà chờ về trước Thế Tôn. Chuyện nhạy cảm cần đúng lúc, đúng chỗ.

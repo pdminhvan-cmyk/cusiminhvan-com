@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Xá-lợi-phất, Tôn giả Đại Mục-kiền-liên và Tôn giả A-na-luật ở bên hồ tắm Thủ thành, nước Xá-vệ.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan đi đến chỗ Tôn giả A-na-luật, cùng thăm hỏi sức khỏe nhau, rồi ngồi lui qua một bên. Tôn giả A-nan hỏi Tôn giả A-na-luật:</p>
 <p class="viet">“Nhờ công đức gì, tu tập, tu tập nhiều, mà được thành tựu oai đức, oai lực và thần thông lớn như vậy?”</p>
-<span class="kinh-cite">SA 539 - T99 0140a27–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 539 - T99 0140a27–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn niệm xứ và thiên nhãn - SA 539 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật trả lời Tôn giả A-nan:</p>
 <p class="viet">“Đối với pháp bốn Niệm xứ tu tập, tu tập nhiều, nhờ đó nên thành tựu oai đức, thần lực lớn này. Bốn Niệm xứ là gì? Niệm xứ quán thân trên nội thân, tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Cũng vậy, niệm xứ quán thân trên ngoại thân, nội ngoại thân; nội thọ, ngoại thọ, nội ngoại thọ; nội tâm, ngoại tâm, nội ngoại tâm; nội pháp, ngoại pháp, nội ngoại pháp; tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Như vậy, Tôn giả A-nan, đối với bốn Niệm xứ này tôi tu tập, tu tập nhiều, nên chỉ cần chút phương tiện, bằng thiên nhãn thanh tịnh vượt hơn mắt người, xem thấy các chúng sanh lúc sanh, lúc chết, tướng mạo hoặc đẹp hoặc xấu, sắc cao quý, sắc hạ tiện, cõi lành, cõi ác, tùy theo nghiệp mà thọ sanh, tất cả đều thấy như thật. Chúng sanh như vậy do thân, miệng, ý đều tạo việc ác, phỉ báng Hiền thánh; do nhân duyên tà kiến hủy báng Hiền thánh, nên khi thân hoại mạng chung, sanh vào trong địa ngục. Chúng sanh như vậy do thân, miệng, ý làm việc lành, không phỉ báng Hiền thánh, thành tựu chánh kiến, do nhân duyên này nên khi chết được sanh lên cõi trời. Thí như người mắt sáng đứng nơi ngã tư đường thấy mọi người qua lại, hoặc nằm ngồi. Tôi cũng vậy, đối với bốn Niệm xứ tu tập, tu tập nhiều, nên thành tựu được oai đức, oai lực thần thông lớn này; thấy tất cả chúng sanh lúc sanh, lúc chết, cõi lành, cõi ác. Chúng sanh như vậy do thân, miệng, ý làm ác, phỉ báng Hiền thánh, do nhân duyên tà kiến mà sanh vào địa ngục. Chúng sanh như vậy do thân, miệng, ý làm việc lành, không phỉ báng Hiền thánh, thì vì nhân duyên chánh kiến này, khi thân hoại mạng chung sẽ được sanh lên cõi trời.</p>
 <p class="viet">“Như vậy, Tôn giả A-nan, đối với bốn Niệm xứ tôi tu tập, tu tập nhiều, nên thành tựu được oai đức, oai lực, thần thông lớn này.”</p>
-<span class="kinh-cite">SA 539 - T99 0140b03–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 539 - T99 0140b03–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士共論議已，各從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ cộng luận nghị dĩ, các tòng tọa khởi nhi khứ.</p>
 <p class="viet">Hai vị Tôn giả bàn luận xong, mỗi người từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 539 - T99 0140b24–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 539 - T99 0140b24–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà nơi thành Vương xá. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Trong núi Đại tuyết, chỗ hiểm trở băng giá, khỉ vượn sống còn không được, huống chi là con người. Hoặc có núi có khỉ, vượn ở mà không có người. Hoặc có núi nơi người và thú cùng ở chung. Trên lối đi của khỉ vượn, thợ săn dùng keo bôi lên cỏ. Những con vượn khỉ nào khôn ngoan thì tránh xa bỏ đi. Những vượn khỉ con ngu si không biết tránh xa, thì dùng tay chạm vào chút xíu, liền bị dính tay. Nó dùng tay kia để gỡ, tức thì dính cả hai tay. Nó lại dùng chân để gỡ, hai chân cũng bị keo dính luôn. Nó dùng miệng cắn cỏ, miệng cũng bị keo dính chặt. Năm chỗ đều bị dính keo, phải nằm co quắp trên đất. Thợ săn đi đến, vội lấy gậy xỏ vào khiêng đi.</p>
-<span class="kinh-cite">SA 620 - T99 0173b21–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 620 - T99 0173b21–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Rời cảnh giới của mình nên bị trói năm chỗ - SA 620 ¶3-4</div><div class="kinh-body">
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo đương tri, ngu si viên hầu xả tự cảnh giới phụ mẫu cư xử, du tha cảnh giới, trí tư khổ não. Như thị, Tỳ-kheo! Ngu si phàm phu y tụ lạc trú, thần triều trước y trì bát, nhập thôn khất thực, bất thiện hộ thân, bất thủ căn môn, nhãn kiến sắc dĩ, tắc sanh nhiễm trước; nhĩ thanh, tỵ hương, thiệt vị, thân xúc, giai sanh nhiễm trước. Ngu si Tỳ-kheo nội căn ngoại cảnh bị ngũ buộc dĩ, tùy ma sở dục. Thị cố, Tỳ-kheo! Đương như thị học, ư tự sở hành xử phụ mẫu cảnh giới y chỉ nhi trú, mạc tùy tha xử tha cảnh giới hành. Vân hà Tỳ-kheo tự sở hành xử phụ mẫu cảnh giới? Vị tứ niệm xử — — thân thân quán niệm trú, thọ, tâm, pháp pháp quán niệm trú.”</p>
 <p class="viet">“Tỳ-kheo nên biết, bọn vượn khỉ ngu si rời bỏ cảnh giới của mình, chỗ ở của cha mẹ, đi chơi nơi cảnh giới kẻ khác, nên bị khổ não này. Cũng vậy, Tỳ-kheo, phàm phu ngu si, sống nương ở nơi làng xóm, sáng sớm đắp y, mang bát vào thôn khất thực, không khéo hộ trì thân và không thủ hộ các căn. Mắt thấy sắc liền sanh ra nhiễm đắm; tai với âm thanh, mũi với mùi, lưỡi với vị, thân với xúc đều sanh ra nhiễm đắm. Tỳ-kheo ngu si sau khi các căn bên trong và các cảnh bên ngoài bị trói buộc năm chỗ, nên bị lệ thuộc vào ước muốn của ma. Cho nên các Tỳ-kheo cần nên học tập như vầy: ‘Hãy chỉ nơi đi lại của mình, chỗ ở của cha mẹ mà sống, chớ đi đến chỗ khác và cảnh giới kẻ khác.’</p>
 <p class="viet">“Thế nào là nơi đi lại của mình, nơi ở của cha mẹ Tỳ-kheo? Là chỉ cho bốn Niệm xứ: Sống với chánh niệm quán thân trên thân, sống quán thọ, tâm, pháp trên pháp.”</p>
-<span class="kinh-cite">SA 620 - T99 0173b29–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 620 - T99 0173b29–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 620 - T99 0173c10–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 620 - T99 0173c10–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa620/vi/tue_sy-thang" target="_blank" rel="noopener">sa620/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

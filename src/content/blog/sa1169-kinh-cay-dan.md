@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cù-sư-la, tại nước Câu-diệm-di, Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu với Tỳ-kheo hay Tỳ-kheo-ni nào, ở nơi sắc được nhận thức bởi con mắt mà phát sanh hoặc dục, hoặc thèm muốn, hoặc ái niệm, hoặc chỗ bị quyết định đắm trước; đối với những tâm như vậy, phải khéo tự phòng hộ. Vì sao? Vì những tâm này đều là con đường đưa đến sợ hãi, có chướng nạn. Đây là chỗ nương tựa của người ác, không phải chỗ nương tựa của người thiện. Cho nên, phải tự phòng hộ. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
-<span class="kinh-cite">SA 1169 - T99 0312b17–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1169 - T99 0312b17–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người giữ ruộng và con trâu - SA 1169 ¶3-6</div><div class="kinh-body">
@@ -49,13 +49,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đám mạ tốt, người giữ ruộng không tự buông lung, thì nếu trâu vào ruộng, sẽ dùng tay trái kéo dây mũi, tay phải cầm roi nện sả vào thân, đuổi ra khỏi ruộng. Này các Tỳ-kheo, ý các ông nghĩ sao? Khi con trâu kia đã bị thống khổ vậy rồi, thì từ làng về nhà, từ nhà ra làng, có còn dám ăn lúa mạ non như lỗi trước không?”</p>
 <p class="viet">Đáp rằng:</p>
 <p class="viet">“Bạch Thế Tôn, không. Vì sao? Vì nó nhớ lần trước vào ruộng, đã bị cái đau khổ bởi roi vọt.</p>
-<span class="kinh-cite">SA 1169 - T99 0312b24–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1169 - T99 0312b24–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử với sáu xúc nhập xứ - SA 1169 ¶7</div><div class="kinh-body">
 <p class="han">「如是，比丘！若心、若意、若識，多聞聖弟子於六觸入處極生厭離、恐怖，內心安住，制令一意。諸比丘！過去世時，有王聞未曾有好彈琴聲，極生愛樂，耽湎染著，問諸大臣：『此何等聲？甚可愛樂！』大臣答言：『此是琴聲。』語大臣：『取彼聲來。』大臣受教，即往取琴來，白言：『大王！此是琴作好聲者。』王語大臣：『我不用琴，取其先聞可愛樂聲來。』大臣答言：『如此之琴，有眾多種具，謂有柄、有槽、有麗、有絃、有皮，巧方便人彈之，得眾具因緣乃成音聲，非不得眾具而有音聲，前所聞聲，久已過去，轉亦盡滅，不可持來。』</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, nếu tâm, ý, hay thức của Thánh đệ tử đa văn đối với sáu xúc nhập xứ cực kỳ sanh lòng yểm ly, sợ hãi, nội tâm an trụ, chế ngự nhất tâm.</p>
-<span class="kinh-cite">SA 1169 - T99 0312c04–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1169 - T99 0312c04–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nhà vua và tiếng đàn - SA 1169 ¶8-9</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhĩ thời, đại vương tác thị niệm ngôn: ‘Đốt! Hà dụng thử hư nguỵ vật vi? Thế gian cầm giả thị hư nguỵ vật, nhi lệnh thế nhân đam miện nhiễm trước; nhữ kim trì khứ, phiến phiến tích phá, khí ư thập phương.’ Đại thần thọ giáo, tích vi bách phân, khí ư xử xử. Như thị, Tỳ-kheo! Nhược sắc, thọ, tưởng, tư, dục, tri thử chư pháp vô thường, hữu vi, tâm nhân duyên sanh, nhi tiện thuyết ngôn: ‘Thị ngã, ngã sở.’ Bỉ ư dị thời, nhất thiết tất vô. Chư Tỳ-kheo! Ưng tác như thị bình đẳng chánh trí, như thực quán sát.”</p>
 <p class="viet">“Này các Tỳ-kheo, thời quá khứ có ông vua nghe tiếng đàn hay chưa từng có được, nên sanh yêu thích, say mê, chìm đắm. Vua hỏi các vị đại thần rằng: ‘Đó là những âm thanh gì mà nghe khả ái quá vậy?’ Đại thần tâu: ‘Tâu bệ hạ, đó là những tiếng đàn.’ Vua nói với đại thần: ‘Khanh hãy đem những âm thanh đó đến đây.’ Đại thần vâng lời, liền đem cây đàn đến tâu: ‘Tâu đại vương, đây chính là cây đàn đã tạo ra âm thanh hay.’ Vua nói đại thần: ‘Ta không cần cây đàn, mà chỉ cần đem những âm thanh khả ái đã nghe lần trước đến.’ Đại thần tâu: ‘Cây đàn này cần phải có nhiều thứ, là phải có cán, có máng, có thùng, có dây, có da và người đàn giỏi. Cần phải hội đủ những nhân duyên này mới thành âm thanh. Nếu thiếu đi những dụng cụ này thì sẽ không có được âm thanh. Âm thanh mà bệ hạ đã nghe trước đây đã qua lâu rồi, chúng đã biến chuyển và cũng đã diệt mất rồi, không thể đem đến được.’ Lúc ấy, nhà vua tự nghĩ: ‘Ôi! Cần gì vật hư ngụy này! Đàn ở thế gian là vật hư ngụy, mà khiến cho người đời say đắm vậy sao? Bây giờ các khanh hãy đem chẻ ra từng mảnh, rồi vất bỏ khắp mười phương.’ Các đại thần vâng lệnh, chẻ ra thành trăm mảnh, ném khắp mọi nơi.</p>
 <p class="viet">“Như vậy, Tỳ-kheo, nếu đối với sắc, thọ, tưởng, tư, dục; biết những pháp này là vô thường, hữu vi, do tâm duyên sanh, rồi liền cho là ngã, ngã sở. Những thứ ấy, ở vào lúc khác, tất cả đều không. Này các Tỳ-kheo, hãy bằng chánh trí bình đẳng như vậy mà quán sát như thật.”</p>
-<span class="kinh-cite">SA 1169 - T99 0312c15–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1169 - T99 0312c15–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1169 - T99 0312c22–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1169 - T99 0312c22–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1169/vi/tue_sy-thang" target="_blank" rel="noopener">sa1169/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

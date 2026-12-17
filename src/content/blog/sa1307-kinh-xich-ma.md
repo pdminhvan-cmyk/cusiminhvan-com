@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Thời, hữu xích mã thiên tử, dung sắc tuyệt diệu, ư hậu dạ thời lai nghệ Phật sở, kê thủ Phật túc, thoái tọa nhất diện. Kỳ thân quang minh biến chiếu Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Thiên tử Xích Mã, dung sắc tuyệt diệu, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên; từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ Thiên tử Xích Mã kia bạch Phật:</p>
-<span class="kinh-cite">SA 1307 - T99 0359a11–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1307 - T99 0359a11–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không thể bước đi đến tận cùng thế giới - SA 1307 ¶2-4</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Không thể vượt qua biên tế thế giới, đến chỗ không sanh, không già, không chết được.”</p>
 <p class="viet">Thiên tử Xích Mã bạch Phật:</p>
 <p class="viet">“Lạ thay! Thế Tôn khéo nói nghĩa này! Như những gì Thế Tôn đã nói: ‘Không thể vượt qua biên tế thế giới, đến chỗ không sanh, không già, không chết được.’ Vì sao? Bạch Thế Tôn, con tự nhớ kiếp trước tên là Xích Mã, làm Tiên nhân ngoại đạo, đắc thần thông, lìa các ái dục. Lúc đó, con tự nghĩ: ‘Ta có thần túc nhanh chóng như vậy, giống như kiện sĩ, dùng mũi tên nhọn trong khoảnh khắc bắn xuyên qua bóng cây đa-la, có thể lên một núi Tu-di đến một núi Tu-di, cất bước từ biển Đông đến biển Tây.’ Lúc ấy con tự nghĩ: ‘Nay ta đạt được thần lực nhanh chóng như vậy, hôm nay có thể tìm đến biên tế của thế giới được chăng?’ Nghĩ vậy rồi liền khởi hành, chỉ trừ khi ăn, nghỉ, đại tiểu tiện và giảm bớt ngủ nghỉ, đi mãi đến một trăm năm, cho tới khi mạng chung, rốt cuộc không thể vượt đến biên tế của thế giới, đến nơi không sanh, không già, không chết.”</p>
-<span class="kinh-cite">SA 1307 - T99 0359a13–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1307 - T99 0359a13–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế giới trong thân một tầm - SA 1307 ¶5-9</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là sự diệt tận thế giới? Sự diệt tận của ái đương lai hữu, câu hữu với hỷ tham, ưa thích chỗ này chỗ kia; đoạn tận, xả ly không còn sót, vô dục, tịch diệt, tịch tĩnh. Đó gọi là sự diệt tận thế giới.</p>
 <p class="viet">“Thế nào là con đường đưa đến sự diệt tận thế giới? Tám Thánh đạo: Chánh kiến, chánh trí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là con đường đưa đến sự diệt tận thế giới.</p>
 <p class="viet">“Này Xích Mã, biết khổ thế giới, đoạn khổ thế giới; biết sự tập khởi thế giới, đoạn sự tập khởi thế giới; biết sự diệt tận thế giới, chứng sự diệt tận thế giới; biết con đường đưa đến sự diệt tận thế giới, tu con đường đưa đến sự diệt tận thế giới. Này Xích Mã, nếu Tỳ-kheo nào đối với khổ thế giới, hoặc biết hoặc đoạn; sự tập khởi thế giới, hoặc biết hoặc đoạn; sự diệt tận thế giới, hoặc biết hoặc chứng; con đường đưa đến sự diệt tận thế giới, hoặc biết hoặc tu, thì này Xích Mã, đó gọi là đạt đến biên tế thế giới, qua khỏi ái thế gian.”</p>
-<span class="kinh-cite">SA 1307 - T99 0359a27–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1307 - T99 0359a27–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: biên thế giới - SA 1307 ¶10-12</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không bao giờ dạo xa,<br>Mà đến biên thế giới.<br>Chưa đến biên thế giới,<br>Trọn không hết biên khổ.</p>
 <p class="viet">Vì vậy nên Mâu-ni,<br>Biết biên tế thế giới.<br>Khéo rõ biên thế giới,<br>Các phạm hạnh đã lập.</p>
 <p class="viet">Đối biên thế giới kia,<br>Bình đẳng mà giác tri;<br>Đó gọi hạnh Hiền thánh,<br>Qua bờ kia thế gian.</p>
-<span class="kinh-cite">SA 1307 - T99 0359b13–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1307 - T99 0359b13–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">是時，赤馬天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, xích mã thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Sau khi Thiên tử Xích Mã nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1307 - T99 0359b19–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1307 - T99 0359b19–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1307/vi/tue_sy-thang" target="_blank" rel="noopener">sa1307/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

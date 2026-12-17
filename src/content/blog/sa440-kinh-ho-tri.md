@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như ao hồ, sâu rộng năm mươi do tuần, nước đầy tràn. Nếu có người dùng một sợi tóc, hoặc sợi lông, hoặc đầu ngón tay thấm vào nước hồ này cho đến ba lần, thì thế nào, này các Tỳ-kheo, giọt nước thấm của người kia nhiều hay nước trong hồ nhiều?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nước trên sợi tóc, sợi lông, hay dầu ngón tay của người này rất ít, còn nước trong hồ thì nhiều vô lượng, vô số cho đến không thể dùng toán số, thí dụ để so sánh được.”</p>
-<span class="kinh-cite">SA 440 - T99 0113c14–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 440 - T99 0113c14–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khổ đã đoạn như nước hồ - SA 440 ¶4</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Như đại hồ thủy, thậm đa vô lượng. Như thị đa văn thánh đệ tử cụ túc kiến đế, đắc thánh đạo quả, đoạn chư khổ bản, như tiệt đa-la thụ đầu, ư vị lai thế thành bất sanh pháp, dư bất tận giả, như bỉ sĩ phu phát mao chỉ đoan sở đế chi thủy. Thị cố, Tỳ-kheo! Ư tứ thánh đế vị vô gian đẳng giả, đương cần phương tiện, khởi tăng thướng dục, học vô gian đẳng.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Nhiều như nước trong hồ lớn, nhiều vô lượng, là gốc rễ khổ bị cắt đứt như cây đa la bị chặt ngọn, thành các pháp không tái sanh trong tương lai, mà đa văn Thánh đệ tử đoạn trừ khi thành tựu kiến đế, đắc Thánh đạo quả. Những gì còn sót chưa đoạn tận, chỉ ít như nước đầu sợi tóc, sợi lông, ngón tay của người kia mà thôi. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 440 - T99 0113c20–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 440 - T99 0113c20–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như đại hồ thủy thí, như thị Tát-la đa tra ca, hằng già, da phù na, Tát-la du, y la bạt đề ma ê, cập tứ đại hải, kỳ thí diệc như thướng thuyết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như ví dụ hồ nước lớn, cũng vậy những ví dụ về hồ Tát-la-đa-tra-ca, Hằng-già, Da-phù-na, Tát-la-du, Y-la-bạt-đề, Ma-hê, cùng bốn biển lớn cũng nói như trên.</p>
-<span class="kinh-cite">SA 440 - T99 0113c25–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 440 - T99 0113c25–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

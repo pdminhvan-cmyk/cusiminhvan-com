@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn thần triều trước y trì bát, nhập Xá-vệ thành khất thực. Thời, hữu dị Bà-la-môn niên kỳ căn thục, nhiếp trượng trì bát, gia gia khất thực. Bỉ Bà-la-môn dao kiến Thế Tôn nhi tác thị niệm: “Sa-môn Cù-đàm nhiếp trượng trì bát, gia gia khất thực, ngã diệc nhiếp trượng trì bát, gia gia khất thực, ngã dữ Cù-đàm câu thị Tỳ-kheo.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ vào buổi sáng sớm, Đức Thế Tôn đắp y cầm bát vào thành Xá-vệ khất thực. Lúc ấy có một Bà-la-môn tuổi già sức yếu, chống gậy cầm bát đi khất thực từng nhà. Bà-la-môn này từ xa nhìn thấy Đức Thế Tôn liền tự nghĩ: “Sa-môn Cù-đàm chống gậy bưng bát, đi khất thực từng nhà. Ta cũng chống gậy ôm bát đi khất thực từng nhà. Ta cùng Cù-đàm đều là Tỳ-kheo.”</p>
-<span class="kinh-cite">SA 97 - T99 0026c27–0027a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa97/vi/tue_sy-thang" target="_blank" rel="noopener">sa97/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 97 - T99 0026c27–0027a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa97/vi/tue_sy-thang" target="_blank" rel="noopener">sa97/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật nói kệ: thế nào là Tỳ-kheo - SA 97 ¶2-3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Đức Thế Tôn nói kệ để trả lời:</p>
 <p class="viet">Được gọi là Tỳ-kheo,<br>Chẳng chỉ vì khất thực.</p>
 <p class="viet">Kẻ trì pháp tại gia,<br>Sao được gọi Tỳ-kheo?<br>Đã lìa dục tai hại,<br>Tu tập các chánh hạnh,<br>Tâm mình không sợ hãi,<br>Đó gọi là Tỳ-kheo.</p>
-<span class="kinh-cite">SA 97 - T99 0027a03–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa97/vi/tue_sy-thang" target="_blank" rel="noopener">sa97/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 97 - T99 0027a03–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa97/vi/tue_sy-thang" target="_blank" rel="noopener">sa97/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，彼婆羅門聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, bỉ Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn kia nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ làm lễ cáo lui.</p>
-<span class="kinh-cite">SA 97 - T99 0027a07–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa97/vi/tue_sy-thang" target="_blank" rel="noopener">sa97/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 97 - T99 0027a07–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa97/vi/tue_sy-thang" target="_blank" rel="noopener">sa97/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong xóm Tạp sắc mục ngưu, ở nước Câu-lưu.</p>
 <p class="viet">Bấy giờ Đức Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta do tri kiến mà diệt tận các lậu, chứ không phải không tri kiến. Thế nào là do tri kiến mà diệt tận các lậu, chứ không phải không tri kiến? Nghĩa là: ‘Đây là sắc, đây là sự tập khởi của sắc này, đây là sự diệt tận của sắc. Đây là thọ, tưởng, hành, thức; đây là sự tập khởi của thức, đây là sự diệt tận của thức.’ Nếu không cần phương tiện, tùy thuận thành tựu, mà dụng tâm cầu mong rằng: ‘Mong ta diệt sạch được các lậu, tâm được giải thoát,’ nên biết, Tỳ-kheo kia cuối cùng không thể diệt sạch được các lậu để giải thoát. Vì sao? Vì không tu tập. Không tu tập những gì? Không tu tập niệm xứ, chánh cần, như ý túc, căn, lực, giác, đạo.</p>
-<span class="kinh-cite">SA 263 - T99 0067a23–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 263 - T99 0067a23–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Gà mái không ấp trứng - SA 263 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo bất cần tu tập tùy thuận thành tựu, nhi dục lệnh đắc lậu tận giải thoát, vô hữu thị xử. Sở dĩ giả hà? Bất tu tập cố. Bất tu hà đẳng? Vị bất tu niệm xử, chánh cần, như ý túc, căn, lực, giác, đạo, nhược Tỳ-kheo tu tập tùy thuận thành tựu giả, tuy bất dục lệnh lậu tận giải thoát, nhi bỉ Tỳ-kheo tự nhiên lậu tận, tâm đắc giải thoát. Sở dĩ giả hà? Dĩ tu tập cố. Hà sở tu tập? Vị tu niệm xử, chánh cần, như ý túc, căn, lực, giác, đạo, như bỉ phục kê thiện dưỡng kỳ tử, tùy thời ấm lưu, lạnh noãn đắc sở, chánh phục bất dục lệnh tử phương tiện tự trác noãn xuất, nhiên kỳ chư tử tự năng phương tiện an ẩn xuất ［ cốc - hòa ＋ noãn ］. Sở dĩ giả hà? Dĩ bỉ phục kê tùy thời ấm lưu, lạnh noãn đắc sở cố.</p>
 <p class="viet">“Giống như gà mái đẻ ra nhiều trứng, nên không thể thường xuyên ấp, điều hòa nóng lạnh, mà lại mong cho gà con dùng móng chân, dùng mỏ để mổ vỏ trứng chui ra an toàn. Nên biết, gà con kia không đủ sức để dùng móng chân, dùng mỏ mổ vỏ trứng chui ra an toàn. Vì sao? Vì gà mái kia không thể thường xuyên ấp, điều hòa nóng lạnh, nuôi lớn gà con.</p>
 <p class="viet">“Cũng vậy, Tỳ-kheo không tinh cần tu tập, tùy thuạân thành tựu, mà lại mong diệt sạch hết các lậu để giải thoát, thì việc này không thể có được. Vì sao? Vì không tu tập. Không tu tập những gì? Không tu niệm xứ, chánh cần, như ý túc, căn, lực, giác, đạo.</p>
-<span class="kinh-cite">SA 263 - T99 0067b06–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 263 - T99 0067b06–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Gà mái ấp kỹ - SA 263 ¶5-7</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo tu tập, tùy thuận thành tựu, thì tuy không muốn diệt sạch các lậu để giải thoát, nhưng với Tỳ-kheo kia các lậu cũng tự diệt sạch, tâm được giải thoát. Vì sao? Vì nhờ đã tu tập. Tu tập những gì? Tu niệm xứ, chánh cần, như ý túc, căn, lực, giác, đạo.</p>
 <p class="viet">“Giống như gà mái khéo nuôi dưỡng con mình, thường xuyên ấp, điều hòa nóng lạnh, cho dù nó không muốn gà con tìm cách tự mổ vỏ trứng để ra, nhưng các con của nó cũng tự tìm đủ cách để thoát ra ngoài một cách an toàn. Vì sao? Vì gà mái thường xuyên ấp, điều hòa nóng lạnh.</p>
 <p class="viet">“Cũng vậy, Tỳ-kheo khéo cần phương tiện, thì cho dù không muốn diệt sạch các lậu để giải thoát, nhưng với Tỳ-kheo này các lậu tự hết, tâm được giải thoát. Vì sao? Vì đã nhờ vào sự chuyên cần tu tập. Tu tập những gì? Tu tập niệm xứ, chánh cần, như ý túc, căn, lực, giác, đạo.</p>
-<span class="kinh-cite">SA 263 - T99 0067b16–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 263 - T99 0067b16–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cán búa mòn dần - SA 263 ¶8-9</div><div class="kinh-body">
@@ -64,14 +64,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo tinh cần tu tập tùy thuận thành tựu, bất tự tri kiến kim nhật nhĩ sở lậu tận, minh nhật nhĩ sở lậu tận, nhiên bỉ Tỳ-kheo tri hữu lậu tận. Sở dĩ giả hà? Dĩ tu tập cố, hà sở tu tập? Vị tu tập niệm xử, chánh cần, như ý túc, căn, lực, giác, đạo. Thí như đại bạc, tại ư hải biên, kinh hạ lục nguyệt, phong phiêu nhật bạo, đằng chuyết tiêm đoạn.</p>
 <p class="viet">“Giống như một người thợ khéo, hay học trò của người thợ khéo, tay cầm cán búa, cầm mãi không rời, dần dần trên cán búa mòn đi, hiện rõ chỗ ngón tay cầm, nhưng chỗ mòn hiện ra vì quá vi tế nên người kia không biết cán búa bị mòn.</p>
 <p class="viet">“Cũng vậy, Tỳ-kheo tinh cần tu tập, tùy thuận thành tựu, thì sẽ không tự mình thấy biết là hôm nay lậu hết chừng mức nào, hay ngày mai lậu hết chừng mức nào; nhưng Tỳ-kheo kia biết là hữu lậu đã hết sạch. Vì sao? Vì nhờ đã tu tập. Tu tập những gì? Tu tập niệm xứ, chánh cần, như ý túc, căn, lực, giác, đạo.</p>
-<span class="kinh-cite">SA 263 - T99 0067b21–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 263 - T99 0067b21–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dây thuyền mục dần - SA 263 ¶10</div><div class="kinh-body">
 <p class="han">「如是，比丘精勤修習隨順成就，一切結縛、使、煩惱、纏，漸得解脫。所以者何？善修習故，何所修習？謂修習念處、正勤、如意足、根、力、覺、道。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo tinh cần tu tập tùy thuận thành tựu, nhất thiết kết buộc, sử, phiền não, triền, tiêm đắc giải thoát. Sở dĩ giả hà? Thiện tu tập cố, hà sở tu tập? Vị tu tập niệm xử, chánh cần, như ý túc, căn, lực, giác, đạo.”</p>
 <p class="viet">“Giống như chiếc thuyền lớn đậu bờ biển; trải qua tháng sáu mùa hè bị gió xát, mặt trời nung, dây cột đứt từ từ. Cũng vậy, Tỳ-kheo tinh cần tu tập, tùy thuận thành tựu, thì tất cả những kết, sử, phiền não, triền dần dần sẽ được giải thoát. Vì sao? Vì nhờ khéo tu tập. Tu tập những gì? Tu tập niệm xứ, chánh cần, như ý túc, căn, lực, giác, đạo.”</p>
-<span class="kinh-cite">SA 263 - T99 0067b27–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 263 - T99 0067b27–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết thị pháp thời, lục thập Tỳ-kheo bất khởi chư lậu, tâm đắc giải thoát. Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Khi nói pháp này, thì sáu mươi Tỳ-kheo không khởi lên các lậu, tâm được giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 263 - T99 0067c01–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 263 - T99 0067c01–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa263/vi/tue_sy-thang" target="_blank" rel="noopener">sa263/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

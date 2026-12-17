@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Phong trệ, thì không giải thoát. Không phong trệ, thì được giải thoát.</p>
 <p class="viet">“Thế nào là phong trệ không giải thoát?</p>
 <p class="viet">“Tỳ-kheo, thức vin bám vào bốn thủ ấm mà trụ. Bốn là những gì? Thức bị phong trệ bởi sắc mà trụ. Cũng vậy, thức bị phong trệ bởi thọ, tưởng và hành mà trụ… cho đến chẳng phải là cảnh giới. Đó gọi là phong trệ nên không giải thoát.</p>
-<span class="kinh-cite">SA 40 - T99 0009a28–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa40/vi/tue_sy-thang" target="_blank" rel="noopener">sa40/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 40 - T99 0009a28–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa40/vi/tue_sy-thang" target="_blank" rel="noopener">sa40/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không phong trệ thì giải thoát - SA 40 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Phong trệ giả bất giải thoát, bất phong trệ tắc giải thoát. Vân hà phong trệ bất giải thoát? Tỳ-kheo! Phan duyên tứ thủ ấm thức trú. Vân hà vi tứ? Sắc phong trệ thức trú, thọ, tưởng, hành phong trệ thức trú, nãi chí phi cảnh giới cố, thị danh phong trệ, cố bất giải thoát. Vân hà bất phong trệ tắc giải thoát? Ư sắc giới ly tham, thọ, tưởng, hành, thức ly tham, nãi chí thanh tịnh chân thực, thị tắc bất phong trệ tắc giải thoát.”</p>
 <p class="viet">“Thế nào là không bị phong tỏa trì trệ, thì giải thoát?</p>
 <p class="viet">“Đối với sắc giới ly tham; với thọ, tưởng, hành mà ly tham… cho đến thanh lương, thanh tịnh, chân thật. Đó gọi là không bị phong trệ, thì được giải thoát.”</p>
-<span class="kinh-cite">SA 40 - T99 0009a28–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa40/vi/tue_sy-thang" target="_blank" rel="noopener">sa40/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 40 - T99 0009a28–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa40/vi/tue_sy-thang" target="_blank" rel="noopener">sa40/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 40 - T99 0009b05–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa40/vi/tue_sy-thang" target="_blank" rel="noopener">sa40/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 40 - T99 0009b05–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa40/vi/tue_sy-thang" target="_blank" rel="noopener">sa40/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

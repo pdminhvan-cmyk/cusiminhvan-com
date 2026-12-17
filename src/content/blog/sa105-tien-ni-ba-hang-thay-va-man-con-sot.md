@@ -44,7 +44,7 @@ Kinh mở đầu bằng câu hỏi của một du sĩ ngoại đạo:
 <p class="viet">Bấy giờ có một ngoại đạo xuất gia tên là Tiên-ni đến chỗ Phật, cung kính thăm hỏi, rồi ngồi qua một bên, bạch Phật:</p>
 <p class="viet">“Ngày hôm qua, có các Sa-môn, Bà-la-môn, Giá-la-ca, cùng nhau tập trung tại giảng đường Hy hữu, khen ngợi như vầy: ‘Phú-lan-na Ca-diếp, là người lãnh đạo đồ chúng, có năm trăm đệ tử vây quanh trước sau. Trong số họ có người cực thông minh, có người đần độn, nhưng đến khi họ chết đi, không được xác nhận là họ sẽ tái sanh ở đâu. Lại có Mạc-ca-lê Cù-xá-lợi Tử là người lãnh đạo đồ chúng, có năm trăm đệ tử vây quanh trước sau. Trong số họ có người cực thông minh, có người đần độn, nhưng đến khi họ chết đi, không được xác nhận là họ sẽ tái sanh ở đâu. Cũng vậy, Tiên-xà-na Tỳ-la-chi Tử, A-kỳ-đa Xí-xá-khâm-bà-la, Ca-la-câu-đà Ca-chiên-diên, Ni-kiền-đà Nhã-đề Tử v.v… mỗi người đều có năm trăm đệ tử vây quanh trước sau, như đã nói trên.’</p>
 <p class="viet">“Sa-môn Cù-đàm lúc bấy giờ cũng được thảo luận trong đó, rằng: ‘Sa-môn Cù-đàm là thủ lãnh của đại chúng. Trong số đệ tử của Ngài nếu có ai mạng chung thì liền được ghi nhận là sẽ sanh vào chỗ này, sẽ sanh vào nơi kia. ‘Trước đây tôi có sanh nghi, vì sao Sa-môn Cù-đàm đạt được pháp như vậy?’”</p>
-<span class="kinh-cite">SA 105 - T99 0031c16–0032a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 105 - T99 0031c16–0032a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Ba hạng thầy
@@ -56,7 +56,7 @@ Phật không trả lời trực tiếp, mà phân biệt ba cách thấy về "
 <p class="viet">Phật bảo Tiên-ni:</p>
 <p class="viet">“Ông chớ sanh nghi ngờ. Vì có mê lầm nên sanh ra nghi hoặc. Tiên-ni nên biết, có ba hạng tôn sư. Những gì là ba? Có một hạng tôn sư thấy đời hiện tại chân thật là ngã, rồi theo chỗ biết ấy mà thuyết, nhưng không thể biết những việc sau khi chết. Đó là hạng thầy thứ nhất xuất hiện ở thế gian. Lại nữa, này Tiên-ni có một hạng tôn sư, thấy đời hiện tại chân thật là ngã, sau khi chết cũng thấy là ngã, rồi theo chỗ biết ấy mà thuyết. Lại nữa, này Tiên-ni có một hạng tôn sư, không thấy đời hiện tại chân thật là ngã, sau khi mạng chung cũng lại không thấy chân thật là ngã.</p>
 <p class="viet">“Này Tiên-ni, hạng tôn sư thứ nhất thấy đời hiện tại chân thật là ngã, rồi theo chỗ biết ấy mà thuyết, thì đó gọi là đoạn kiến. Hạng tôn sư thứ hai, thấy đời hiện tại và đời vị lai chân thật là ngã, rồi theo chỗ biết ấy mà thuyết, thì đó gọi là thường kiến. Hạng tôn sư thứ ba, không thấy đời hiện tại chân thật là ngã và sau khi chết cũng không thấy ngã, thì đó là Như Lai, Ứng Cúng, Đẳng Chánh Giác nói, hiện tại cắt đứt ái, ly dục, diệt tận, chứng Niết-bàn.”</p>
-<span class="kinh-cite">SA 105 - T99 0032a02–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 105 - T99 0032a02–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Càng nghe càng nghi
@@ -73,7 +73,7 @@ Tiên-ni thành thật nói mình càng nghi hơn:
 <p class="viet">“Bạch Thế Tôn, con đối với Thế Tôn có lòng tin thuần tịnh, xin Đức Thế Tôn vì con mà nói pháp, để ngay nơi chỗ ngồi này tuệ nhãn của con được thanh tịnh.”</p>
 <p class="viet">Phật bảo Tiên-ni:</p>
 <p class="viet">“Nay Ta sẽ tùy thuộc vào chỗ ưa thích của ông mà nói.”</p>
-<span class="kinh-cite">SA 105 - T99 0032a14–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 105 - T99 0032a14–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật không trách câu hỏi; Ngài nói nghi là đúng, vì vấn đề thật sự sâu. Sự thành thật của người hỏi mở đường cho bài pháp tiếp theo.
@@ -120,7 +120,7 @@ Phật dẫn Tiên-ni đi từng bước bằng câu hỏi:
 <p class="viet">“Phi sắc, phi thọ, tưởng, hành, thức có Như Lai không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 105 - T99 0032a22–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 105 - T99 0032a22–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Vì mạn còn sót lại
@@ -133,7 +133,7 @@ Phật dẫn Tiên-ni đi từng bước bằng câu hỏi:
 <p class="viet">Phật bảo Tiên-ni:</p>
 <p class="viet">“Các đệ tử của Ta nghe những gì Ta đã nói mà không hiểu nghĩa lý để khởi vô gián đẳng đối với mạn. Vì phi vô gián đẳng nên mạn không bị đoạn trừ. Vì không dứt trừ được mạn, nên khi bỏ ấm này thì ấm khác tiếp nối sinh. Do vậy, này Tiên-ni, Ta ký thuyết cho các đệ tử, sau khi thân hoại mạng chung sẽ sanh vào chỗ này hay chỗ kia. Vì sao? Vì mạn còn sót lại.</p>
 <p class="viet">“Này Tiên-ni, các đệ tử của Ta đối với những gì Ta đã nói, có khả năng hiểu rõ, thì đối với các mạn mà đạt được vô gián đẳng. Nhờ đạt được vô gián đẳng nên các mạn dứt trừ; vì các mạn được dứt trừ nên sau khi thân hoại mạng chung sẽ không còn có tương tục. Này Tiên-ni, những người đệ tử này, Ta không bảo là khi bỏ ấm này rồi, họ sẽ sinh vào chỗ này hay chỗ kia. Vì sao? Vì không có nhân duyên để có thể ký thuyết. Nếu muốn Ta ký thuyết, Ta sẽ ký thuyết rằng, họ đã đoạn trừ các ái dục, vĩnh viễn xa lìa kết sử hữu, chánh ý giải thoát, tận cùng mé khổ. Từ xưa tới nay và ngay trong hiện tại, Ta thường nói, mạn quá, mạn tập, mạn sanh, mạn khởi; nếu đối với mạn mà thường xuyên quán sát thì các khổ sẽ không sanh.”</p>
-<span class="kinh-cite">SA 105 - T99 0032b06–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 105 - T99 0032b06–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật ký thuyết nơi tái sanh không phải để khoe thần thông, mà vì người ấy còn mạn. Ai dứt mạn thì không còn "chỗ" nào để nói.
@@ -149,7 +149,7 @@ Phật ký thuyết nơi tái sanh không phải để khoe thần thông, mà v
 <p class="viet">“Ông có thể xuất gia, thọ giới Cụ túc, được làm Tỳ-kheo ở trong Chánh pháp.”</p>
 <p class="viet">Sau khi Tiên-ni đã được phép xuất gia rồi, một mình ở nơi vắng vẻ tu tập không buông lung, tự suy nghĩ về lý do nào mà người có dòng họ quý cạo bỏ râu tóc, chánh tín xuất gia học đạo, sống không gia đình, tu hành phạm hạnh, thấy pháp, tự biết đã chứng đắc: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đã đạt được quả A-la-hán.</p>
 <p class="viet">Sau khi đã nghe những gì Đức Phật đã nói, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 105 - T99 0032b19–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 105 - T99 0032b19–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa105/vi/tue_sy-thang" target="_blank" rel="noopener">sa105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

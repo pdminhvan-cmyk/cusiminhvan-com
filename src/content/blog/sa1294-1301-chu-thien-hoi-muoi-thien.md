@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn ái ân đời.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1294 - T99 0356b18–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1294/vi/tue_sy-thang" target="_blank" rel="noopener">sa1294/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1294 - T99 0356b18–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1294/vi/tue_sy-thang" target="_blank" rel="noopener">sa1294/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1295 - Kinh Xe (<span class="han">車乘</span>)
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1295 - T99 0356c05–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1295/vi/tue_sy-thang" target="_blank" rel="noopener">sa1295/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1295 - T99 0356c05–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1295/vi/tue_sy-thang" target="_blank" rel="noopener">sa1295/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1296 - Kinh Sanh Con (<span class="han">鋸陀女</span>)
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1296 - T99 0356c19–0357a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1296/vi/tue_sy-thang" target="_blank" rel="noopener">sa1296/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1296 - T99 0356c19–0357a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1296/vi/tue_sy-thang" target="_blank" rel="noopener">sa1296/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1297 - Kinh Số (<span class="han">算數</span>)
@@ -108,7 +108,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1297 - T99 0357a10–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1297/vi/tue_sy-thang" target="_blank" rel="noopener">sa1297/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1297 - T99 0357a10–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1297/vi/tue_sy-thang" target="_blank" rel="noopener">sa1297/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1298 - Kinh Vật Gì (<span class="han">何重</span>)
@@ -124,7 +124,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1298 - T99 0357a26–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1298/vi/tue_sy-thang" target="_blank" rel="noopener">sa1298/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1298 - T99 0357a26–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1298/vi/tue_sy-thang" target="_blank" rel="noopener">sa1298/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bốn câu dễ nhớ: nhân cách là thứ có sức nặng thật; cái tôi thì "cao" đến vô lý; ký ức lướt nhanh hơn gió; và suy nghĩ mọc ra nhiều hơn cỏ dại.
@@ -151,7 +151,7 @@ Bốn câu dễ nhớ: nhân cách là thứ có sức nặng thật; cái tôi 
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1299 - T99 0357b11–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1299/vi/tue_sy-thang" target="_blank" rel="noopener">sa1299/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1299 - T99 0357b11–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1299/vi/tue_sy-thang" target="_blank" rel="noopener">sa1299/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1300 - Kinh Mạng (<span class="han">因陀羅</span>)
@@ -171,7 +171,7 @@ Bốn câu dễ nhớ: nhân cách là thứ có sức nặng thật; cái tôi 
 <p class="viet">Thịt dày sanh tứ chi,<br>Và những thứ lông tóc;<br>Các căn tình gồm sắc,<br>Dần dần thành hình thể.</p>
 <p class="viet">Nhờ người mẹ ăn uống,<br>Nuôi lớn bào thai kia.</p>
 <p class="viet">Sau khi Thích Đề-hoàn Nhân nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1300 - T99 0357c16–0358a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1300/vi/tue_sy-thang" target="_blank" rel="noopener">sa1300/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1300 - T99 0357c16–0358a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1300/vi/tue_sy-thang" target="_blank" rel="noopener">sa1300/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu cuối kệ Phật đáp đầu tiên trong bản Hán là 受縛於命者 (thọ trói buộc mạng), bản Việt là "Ái trói buộc mạng này". Bài giữ nguyên văn bản Việt.
@@ -187,7 +187,7 @@ Ghi chú bản dịch: câu cuối kệ Phật đáp đầu tiên trong bản H�
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Khéo học lời vi diệu,<br>Gần gũi các Sa-môn;<br>Một mình không bạn bè,<br>Tịch mặc tĩnh các căn.</p>
 <p class="viet">Sau khi Thiên tử Trường Thắng kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1301 - T99 0358a08–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1301/vi/tue_sy-thang" target="_blank" rel="noopener">sa1301/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1301 - T99 0358a08–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1301/vi/tue_sy-thang" target="_blank" rel="noopener">sa1301/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

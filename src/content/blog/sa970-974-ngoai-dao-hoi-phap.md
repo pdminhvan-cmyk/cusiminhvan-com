@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Giống như người con gái muốn nói giọng đàn ông, nhưng khi phát ra tiếng, thì liền là tiếng đàn bà. Thầy cũng như vậy, ở trong chúng không có đệ tử của Sa-môn Cù-đàm thì làm sư tử rống.</p>
 <p class="viet">“Giống như con dã can muốn kêu tiếng chồn, như khi phát ra tiếng thì vẫn là tiếng dã can. Thầy cũng như vậy, lúc không có Sa-môn Cù-đàm thì thầy ở giữa chúng đệ tử của mình muốn làm sư tử rống.”</p>
 <p class="viet">Sau khi đệ tử phạm hạnh của Xá-la-bộ ở trước Xá-la-bộ nói ra những lời trách cứ, hủy báng rồi, liền từ chỗ ngồi đứng dậy bỏ đi.</p>
-<span class="kinh-cite">SA 970 - T99 0250a19–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa970/vi/tue_sy-thang" target="_blank" rel="noopener">sa970/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 970 - T99 0250a19–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa970/vi/tue_sy-thang" target="_blank" rel="noopener">sa970/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA971 - Kinh Thượng Tọa (<span class="han">上坐</span>)
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo xuất gia ngoại đạo Thượng Tọa:</p>
 <p class="viet">“Nay ông có thể xuất gia thọ cụ túc, trở thành Tỳ-kheo, ở nơi Chánh pháp luật.”</p>
 <p class="viet">Sau khi xuất gia ngoại đạo Thượng Tọa đã xuất gia và trở thành Tỳ-kheo rồi, tự suy nghĩ về lý do khiến cho người thiện nam cạo bỏ râu tóc, khoác áo ca-sa, chánh tín xuất gia học đạo, sống không nhà,… cho đến tâm thiện giải thoát, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 971 - T99 0250c10–0251a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa971/vi/tue_sy-thang" target="_blank" rel="noopener">sa971/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 971 - T99 0250c10–0251a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa971/vi/tue_sy-thang" target="_blank" rel="noopener">sa971/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA972 - Kinh Chân Đế (<span class="han">婆羅門出家</span>)
@@ -105,7 +105,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, Bà-la-môn nói vầy: ‘Không có ta bất cứ ở đâu, bất cứ sự gì, hoàn toàn không có gì. Không có ta bất cứ ở đâu, bất cứ sự gì, hoàn toàn không có gì.’ Đó là chân đế, chẳng phải hư vọng, như trước đã nói,… cho đến đối với chân đế kia không bị trói đắm và đối với tất cả thế gian vô ngã như nhau. Đó gọi là chân đế thứ ba của Bà-la-môn, Ta đã tự giác ngộ, thành Đẳng Chánh Giác và vì người diễn nói.”</p>
 <p class="viet">Bấy giờ các xuất gia Bà-la-môn đều ngồi yên im lặng. Thế Tôn nghĩ rằng: “Hôm nay Ta soi sáng sự ngu si của họ, tiêu diệt điều ác của họ, nhưng hiện tại trong chúng này không có một người có khả năng tự suy xét, muốn tạo nhân duyên để ở trong pháp của Sa-môn Cù-đàm tu hành phạm hạnh!”</p>
 <p class="viet">Ngài đã biết như vậy rồi, nên từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 972 - T99 0251a21–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa972/vi/tue_sy-thang" target="_blank" rel="noopener">sa972/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 972 - T99 0251a21–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa972/vi/tue_sy-thang" target="_blank" rel="noopener">sa972/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA973 - Kinh Chiên-đà (<span class="han">旃陀</span>)
@@ -139,7 +139,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ngoại đạo Chiên-đà thưa Tôn giả A-nan:</p>
 <p class="viet">“Đây là đạo hiền thiện vậy thay! Là tích hiền thiện vậy thay! Nếu tu tập, tu tập nhiều thì sẽ có khả năng đoạn tham dục, sân nhuế, ngu si.”</p>
 <p class="viet">Ngoại đạo Chiên-đà nghe Tôn giả A-nan nói xong, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 973 - T99 0251b21–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa973/vi/tue_sy-thang" target="_blank" rel="noopener">sa973/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 973 - T99 0251b21–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa973/vi/tue_sy-thang" target="_blank" rel="noopener">sa973/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu hỏi của Chiên-đà rất thẳng: tu để làm gì? Câu trả lời của A-nan cũng thẳng: để bớt tham, bớt giận, bớt mê. Không phải để được gì thêm, mà để bỏ bớt những gì làm mình khổ.
@@ -169,7 +169,7 @@ Câu hỏi của Chiên-đà rất thẳng: tu để làm gì? Câu trả lời 
 <p class="viet">Khi ấy, Bổ-lũ-đê-ca nói với Xá-lợi-phất:</p>
 <p class="viet">“Tôn giả chóng được thiện lợi nơi Chánh pháp luật… cho đến từ lâu đã được nghe và lãnh thọ giáo pháp.”</p>
 <p class="viet">Xuất gia ngoại đạo Bổ-lũ-để-ca nghe những gì Xá-lợi-phất nói xong, hoan hỷ, tùy hỷ, lên đường mà đi.</p>
-<span class="kinh-cite">SA 974 - T99 0251c23–0252a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa974/vi/tue_sy-thang" target="_blank" rel="noopener">sa974/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 974 - T99 0251c23–0252a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa974/vi/tue_sy-thang" target="_blank" rel="noopener">sa974/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

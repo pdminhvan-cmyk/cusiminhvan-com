@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xá-lợi-phất, đối với điều này Ta có nói thêm khi giải đáp câu hỏi của Ba-la-diên Phú-lân-ni-ca.</p>
 <p class="viet">Thế gian, xét sai biệt,<br>Bất động mọi hoàn cảnh;<br>Ai tịch tĩnh, sạch bụi,<br>Bứt rễ, không hy vọng;<br>Vượt qua biển ba hữu,<br>Không còn lo già chết.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Phật dạy, hoan hỷ Tùy hỷ, từ chỗ ngồi đứng dậy làm lễ mà lui.</p>
-<span class="kinh-cite">SA 982 - T99 0255b16–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa982/vi/tue_sy-thang" target="_blank" rel="noopener">sa982/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 982 - T99 0255b16–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa982/vi/tue_sy-thang" target="_blank" rel="noopener">sa982/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA983 - Kinh A-nan Xá-lợi-phất (2) (<span class="han">阿難舍利弗</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đoạn tận tưởng ái dục,<br>Ưu khổ cũng đều lìa;<br>Tỉnh giác đối ngủ nghỉ,<br>Diệt trừ trạo hối cái.</p>
 <p class="viet">Xả tham, nhuế, thanh tịnh,<br>Hiện tiền quán sát pháp;<br>Ta nói trí giải thoát,<br>Diệt trừ màn vô minh.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 983 - T99 0255c17–0256a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa983/vi/tue_sy-thang" target="_blank" rel="noopener">sa983/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 983 - T99 0255c17–0256a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa983/vi/tue_sy-thang" target="_blank" rel="noopener">sa983/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA984 - Kinh Ái (1) (<span class="han">愛</span>)
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này các Tỳ-kheo, tại sao ái là lưới, là chất keo… cho đến lưu chuyển qua lại, không lúc nào ngừng? Nghĩa là có ngã: ta tồn tại, ta ước muốn, ta như vầy, có ta, không ta, khác ta, ta sẽ tồn tại, ta sẽ không tồn tại, ta sẽ ươc muốn, ta sẽ như vầy, ta sẽ khác khác, mong ta ước muốn (tồn tại nơi đây), mong ta như vậy, mong ta khác, mong ta đúng như vậy, mong ta muốn như vậy, mong ta khác. Mười tám ái hành như vậy, phát khởi từ bên trong.</p>
 <p class="viet">“Tỳ-kheo nói rằng ta tồn tại nơi những gì đang có, rằng ta muốn, ta như vậy… cho đến mười tám ái hành, khởi lên từ bên ngoài. Tổng cộng với mười tám ái hành kia như vậy, tất cả là ba mươi sáu ái hành. Hoặc nói quá khứ khởi, hoặc vị lai, hoặc hiện tại khởi lên như vậy cộng lại là một trăm lẻ tám ái hành. Cho nên gọi đó là lưới, là chất keo, là dòng suối, là rễ sen hay làm chướng ngại chúng sanh, che lấp, dính chặt, giữ chặt, che phủ, đóng kín, bế tắc, tối tăm, như ruột chó, như cỏ rối, như tơ, từ đời này sang đời khác, từ đời khác đến đời này, lưu chuyển qua lại, không lúc nào ngừng.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo, nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 984 - T99 0256a18–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa984/vi/tue_sy-thang" target="_blank" rel="noopener">sa984/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 984 - T99 0256a18–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa984/vi/tue_sy-thang" target="_blank" rel="noopener">sa984/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA985 - Kinh Ái (2) (<span class="han">愛</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là hiềm người? Thấy ngã chân thật, mà khởi lên ngã mạn, ngã dục, ngã sử; không đoạn, không biến tri. Đó gọi là hiềm người.</p>
 <p class="viet">“Thế nào là không hiềm người? Không thấy ngã là chân thật, đối với ngã mạn, ngã dục, ngã sử đã đoạn, đã biến tri. Đó gọi là không hiềm người.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 985 - T99 0256b09–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa985/vi/tue_sy-thang" target="_blank" rel="noopener">sa985/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 985 - T99 0256b09–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa985/vi/tue_sy-thang" target="_blank" rel="noopener">sa985/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là cơ chế của "phe phái" trên mạng: yêu một thần tượng nên ghét người chê thần tượng ấy, ghét một người nên thích ai chê người đó. Kinh chỉ ra gốc chung là chấp ngã, và khi ngã mạn đã đoạn thì vòng này dừng lại.
@@ -129,7 +129,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tại gia tiền thu chi,<br>Cơm áo mọi vật dụng,<br>Tham ái bởi thế gian,<br>Muốn đoạn rất khó khăn.</p>
 <p class="viet">Tỳ-kheo đã lìa dục,<br>Tin xuất gia, không nhà;<br>Diệt trừ các tham ái,<br>Trì đoạn cũng khó làm.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 986 - T99 0256c28–0257a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa986/vi/tue_sy-thang" target="_blank" rel="noopener">sa986/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 986 - T99 0256c28–0257a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa986/vi/tue_sy-thang" target="_blank" rel="noopener">sa986/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

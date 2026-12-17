@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hôm nay, Ta bị đau lưng, muốn nằm nghỉ một chút. Hãy gấp Uất-đa-la-tăng làm bốn lớp cho Thế Tôn.”</p>
 <p class="viet">Tôn giả A-nan liền vâng lời dạy, gấp làm bốn lớp, trải Uất-đa-la-tăng xong bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn con đã gấp làm bốn lớp và đã trải Uất-đa-la-tăng rồi, xin Thế Tôn biết cho!”</p>
-<span class="kinh-cite">SA 727 - T99 0195c01–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 727 - T99 0195c01–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan nói bảy giác phần - SA 727 ¶5-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông hãy nói về bảy Giác phần.”</p>
 <p class="viet">Tôn giả A-nan liền bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, đó là Niệm giác phần, được Thế Tôn nói sau khi tự giác ngộ, thành Đẳng chánh giác, y viễn ly, y vô dục, y diệt, hướng đến xả. Và đối với Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần, được Thế Tôn nói sau khi thành Đẳng chánh giác, y viễn ly, y dục, y diệt, hướng đến xả.”</p>
-<span class="kinh-cite">SA 727 - T99 0195c05–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 727 - T99 0195c05–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chỉ tu tập tinh tấn - SA 727 ¶7-9</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Chỉ tu tập tinh tấn, tu tập nhiều, sẽ được Vô thượng Chánh đẳng Chánh giác.”</p>
 <p class="viet">Nói xong, Ngài ngồi ngay thẳng, cột niệm. Lúc này, có một Tỳ-kheo liền nói kệ rằng:</p>
-<span class="kinh-cite">SA 727 - T99 0195c12–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 727 - T99 0195c12–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ của một Tỳ-kheo - SA 727 ¶10-20</div><div class="kinh-body">
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vui sướng thân nhẹ nhàng,<br>Tâm tự vui cũng vậy;<br>Tâm vui được chứng nhập,<br>Chánh quán trong việc làm.</p>
 <p class="viet">Nhàm chán ba đường ác,<br>Lìa dục tâm giải thoát;<br>Chán các Hữu đường ác,<br>Không tạo nhân Trời, Người.</p>
 <p class="viet">Vô dư, như đèn tắt,<br>Cứu cánh Bát-niết-bàn;<br>Nghe pháp nhiều phước lợi,<br>Những lời dạy tối thắng;<br>Cho nên luôn tư duy,<br>Nghe lời Đại Sư dạy.</p>
-<span class="kinh-cite">SA 727 - T99 0195c16–0196a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 727 - T99 0195c16–0196a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">異比丘說此偈已，從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị Tỳ-kheo thuyết thử kệ dĩ, tòng tọa khởi nhi khứ.</p>
 <p class="viet">Tỳ-kheo này nói kệ xong, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 727 - T99 0196a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 727 - T99 0196a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

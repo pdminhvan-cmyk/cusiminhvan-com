@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về gánh nặng, thủ gánh nặng, xả gánh nặng, và người đang gánh nặng Hãy lắng nghe, và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
 <p class="viet">“Thế nào là gánh nặng? Là năm thọ ấm, đó là: Sắc thọ ấm, và thọ, tưởng, hành, thức thọ ấm.</p>
-<span class="kinh-cite">SA 73 - T99 0019a16–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 73 - T99 0019a16–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thủ gánh và xả gánh - SA 73 ¶4-5</div><div class="kinh-body">
@@ -47,14 +47,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà thủ đảm? Đương lai hữu ái, tham, hỷ câu, bỉ bỉ lạc trước. “Vân hà xả đảm? Nhược đương lai hữu ái, tham, hỷ câu, bỉ bỉ lạc trước vĩnh đoạn vô dư dĩ, diệt dĩ, thổ, tận, ly dục, diệt, một.</p>
 <p class="viet">“Thế nào là thủ gánh nặng? Ðó là ái, ái về hữu đương lai đi đôi với tham hỷ, đắm trước cái này hay cái kia.</p>
 <p class="viet">“Thế nào là xả gánh nặng? Tức là ái này, ái về hữu đương lai đi đôi với tham hỷ, đắm trước cái này hay cái kia, tất cả đều được đoạn trừ, diệt tận khổ, ly dục, tịch diệt, tĩnh chỉ.</p>
-<span class="kinh-cite">SA 73 - T99 0019a19–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 73 - T99 0019a19–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người đang gánh nặng - SA 73 ¶6</div><div class="kinh-body">
 <p class="han">「云何擔者？謂士夫是，士夫者，如是名，如是生，如是姓族，如是食，如是受苦樂，如是長壽，如是久住，如是壽命齊限。是名為重擔、取擔、捨擔、擔者。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà đảm giả? Vị sĩ phu thị, sĩ phu giả, như thị danh, như thị sanh, như thị tính tộc, như thị thực, như thị thọ khổ lạc, như thị trường thọ, như thị cửu trú, như thị thọ mạng tề hạn. Thị danh vi trọng đảm, thủ đảm, xả đảm, đảm giả.”</p>
 <p class="viet">“Thế nào là người đang gánh nặng? Chính là con người Con người này có tên như vậy, thọ sanh như vậy, dòng họ như vậy, ăn uống như vậy, cảm thọ khổ lạc như vậy, tồn tại như vậy, thọ mạng như vậy, giới hạn thọ mạng sống như vậy. Ðó gọi là gánh nặng, thủ gánh nặng, xả gánh nặng, và người đang gánh nặng.”</p>
-<span class="kinh-cite">SA 73 - T99 0019a21–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 73 - T99 0019a21–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: trút gánh là vui nhiều - SA 73 ¶7-8</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Ðức Thế Tôn nói kệ rằng:</p>
 <p class="viet">Ðã vứt bỏ gánh nặng,<br>Không nên nhận trở lại.<br>Gánh nặng là khổ lớn,<br>Trút gánh là vui nhiều.</p>
 <p class="viet">Ðoạn trừ tất cả ái,<br>Thì sạch tất cả hành.<br>Thấu triệt mọi cảnh khác,<br>Không còn luân chuyển hữu.</p>
-<span class="kinh-cite">SA 73 - T99 0019a25–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 73 - T99 0019a25–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 73 - T99 0019a29–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 73 - T99 0019a29–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa73/vi/tue_sy-thang" target="_blank" rel="noopener">sa73/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ở trong ngoại pháp, Ta không thấy một pháp nào có thể khiến cho pháp ác bất thiện chưa sanh, khiến sanh; pháp ác bất thiện đã sanh rồi, khiến tái sanh và làm tăng trưởng; pháp thiện chưa sanh, không cho sanh; pháp thiện đã sanh rồi, khiến cho diệt, như đã nói về ác tri thức, ác bạn đảng, ác tùy tùng. Các Tỳ-kheo, ác tri thức, ác bạn đảng, ác tùy tùng có thể khiến cho tà kiến chưa sanh, khiến sanh; tà kiến đã sanh rồi khiến tái sanh và làm tăng trưởng; hay chánh kiến chưa sanh, không cho sanh; chánh kiến đã sanh, khiến thoái thất. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định chưa sanh, khiến sanh; đã sanh rồi khiến tái sanh và làm tăng trưởng; chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh, khiến không sanh; đã sanh rồi, khiến thoái thất.</p>
 <p class="viet">“Này các Tỳ-kheo, ở trong ngoại pháp, Ta không thấy một pháp nào có thể khiến cho pháp ác bất thiện chưa sanh, khiến sanh; pháp ác bất thiện đã sanh rồi, khiến diệt; hay pháp thiện chưa sanh, khiến sanh; pháp thiện đã sanh rồi, khiến tái sanh và làm trăng trưởng, như đã nói về thiện tri thức, thiện bạn đảng, thiện tùy tùng. Các Tỳ-kheo, thiện tri thức, thiện bạn đảng, thiện tùy tùng có thể khiến cho tà kiến chưa sanh, không sanh; tà kiến đã sanh rồi khiến diệt; hay chánh kiến chưa sanh, khiến sanh; chánh kiến đã sanh, khiến tái sanh và làm tăng trưởng. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định chưa sanh, khiến không sanh; đã sanh rồi khiến cho diệt; hay chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh, khiến sanh; đã sanh rồi, khiến tái sanh và làm tăng trưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 780 - T99 0202a24–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa780/vi/tue_sy-thang" target="_blank" rel="noopener">sa780/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 780 - T99 0202a24–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa780/vi/tue_sy-thang" target="_blank" rel="noopener">sa780/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: ở đoạn về thiện tri thức, cả bản Hán (令未生惡不善法生) và bản Việt ("chưa sanh, khiến sanh") đều ghi điều ác chưa sanh "khiến sanh", trái với ý toàn đoạn; nên hiểu là "khiến không sanh". Bài giữ nguyên văn.
@@ -60,7 +60,7 @@ Ghi chú bản dịch: ở đoạn về thiện tri thức, cả bản Hán (令
 <p class="viet">“Này các Tỳ-kheo, ở trong nội pháp, Ta không thấy một pháp nào có thể khiến cho pháp ác bất thiện chưa sanh, khiến không sanh; pháp ác bất thiện đã sanh rồi, khiến cho diệt; hay pháp thiện chưa sanh, khiến cho sanh; pháp thiện đã sanh rồi, khiến tái sanh và làm tăng trưởng, như nói về chánh tư duy. Các Tỳ-kheo, chánh tư duy, thì có thể khiến cho tà kiến chưa sanh, không sanh; đã sanh rồi, khiến cho diệt; chánh kiến chưa sanh, khiến cho sanh; đã sanh rồi, khiến tái sanh và làm tăng trưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như đã nói về tà kiến và chánh kiến. Cũng vậy bảy kinh nói về tà chí, chánh chí; tà ngữ, chánh ngữ; tà nghiệp, chánh nghiệp; tà mạng, chánh mạng; tà phương tiện, chánh phương tiện; tà niệm, chánh niệm; tà định, chánh định cũng nói như trên. Như tám kinh nói về nội pháp. Cũng vậy, tám kinh nói về ngoại pháp cũng nói như vậy.</p>
-<span class="kinh-cite">SA 781 - T99 0202b16–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa781/vi/tue_sy-thang" target="_blank" rel="noopener">sa781/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 781 - T99 0202b16–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa781/vi/tue_sy-thang" target="_blank" rel="noopener">sa781/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA782 - Kinh Phi Pháp Và Chánh Pháp (<span class="han">非法是法</span>)
@@ -73,7 +73,7 @@ Ghi chú bản dịch: ở đoạn về thiện tri thức, cả bản Hán (令
 <p class="viet">“Có pháp sai và pháp đúng. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói. Những gì là pháp sai, là pháp đúng? Tà kiến là pháp sai; chánh kiến là pháp đúng… cho đến tà định là pháp sai; chánh định là pháp đúng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Phi pháp và Thị pháp. Cũng vậy, Phi luật và Chánh luật, Phi Thánh và Thị Thánh, Bất thiện pháp và Thiện pháp, Phi tập pháp và Tập pháp, Phi thiện tai pháp và Thiện tai pháp, Hắc pháp và Bạch pháp, Phi nghĩa và Chánh nghĩa, Ty pháp và Thắng pháp, Hữu tội pháp và Vô tội pháp, Ưng khử pháp và Bất khử pháp, kinh nào cũng đều nói như trên.</p>
-<span class="kinh-cite">SA 782 - T99 0202c04–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa782/vi/tue_sy-thang" target="_blank" rel="noopener">sa782/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 782 - T99 0202c04–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa782/vi/tue_sy-thang" target="_blank" rel="noopener">sa782/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA783 - Kinh Vì Sao Xuất Gia (<span class="han">斷貪</span>)
@@ -101,7 +101,7 @@ Ghi chú bản dịch: ở đoạn về thiện tri thức, cả bản Hán (令
 <p class="viet">“Tôn giả A-nan, quý tốt thay con đường đó, quý tốt thay dấu tích ấy, khi tu tập, tu tập nhiều có thể cắt đứt những thứ tham dục, nhuế, si ấy.”</p>
 <p class="viet">Khi Tôn giả A-nan nói pháp này, Bà-la-môn sau khi nghe những gì Tôn giả nói, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
 <p class="viet">Như cắt đứt tham, nhuế, si; cũng vậy, điều phục tham, nhuế, si và đắc Niết-bàn, cùng yểm ly và chẳng đến Niết-bàn, cùng nghĩa Sa-môn và nghĩa Bà-la-môn, cùng giải thoát và cắt đứt khổ, cùng cứu cánh mé khổ và chánh thức hết khổ, kinh nào cũng đều nói như trên.</p>
-<span class="kinh-cite">SA 783 - T99 0202c13–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa783/vi/tue_sy-thang" target="_blank" rel="noopener">sa783/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 783 - T99 0202c13–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa783/vi/tue_sy-thang" target="_blank" rel="noopener">sa783/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu trả lời của A-nan rất gọn: không vì danh, không vì lợi, mà "vì muốn cắt đứt" tham, sân, si. Mục đích tu tập được nói thẳng, và con đường cũng rõ ràng.
@@ -123,7 +123,7 @@ Câu trả lời của A-nan rất gọn: không vì danh, không vì lợi, mà
 <p class="viet">“Thế nào là chánh niệm? Là nhớ nghĩ không dối không hư, luôn tùy thuận.</p>
 <p class="viet">“Thế nào là chánh định? Là trụ tâm không loạn, kiên cố nhiếp trì, tĩnh chỉ, nhất tâm chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 784 - T99 0203a02–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa784/vi/tue_sy-thang" target="_blank" rel="noopener">sa784/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 784 - T99 0203a02–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa784/vi/tue_sy-thang" target="_blank" rel="noopener">sa784/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chánh mạng ở đây được nói cho người xuất gia (tìm y, thực, chỗ ở, thuốc đúng pháp); với người tại gia, tinh thần tương đương là kiếm sống lương thiện, không làm hại người khác.
@@ -160,7 +160,7 @@ Chánh mạng ở đây được nói cho người xuất gia (tìm y, thực, c
 <p class="viet">“Thế nào là chánh định thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành? Tâm trụ không loạn, không động, nhiếp thọ, tĩnh chỉ, chánh định, nhất tâm. Đó gọi là chánh định thuộc về thế tục, hữu lậu, hữu thủ, hướng đến đường lành.</p>
 <p class="viet">“Thế nào là chánh định thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ? Thánh đệ tử nơi Khổ tư duy Khổ; nơi Tập, Diệt, Đạo tư duy Đạo; tâm pháp tương ưng với tư duy vô lậu, an trụ không loạn không tán, nhiếp thọ, tĩnh chỉ, chánh định, nhất tâm. Đó gọi là chánh định thuộc về xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ, chuyển hướng đến thoát khổ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 785 - T99 0203a20–0204a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 785 - T99 0203a20–0204a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa785/vi/tue_sy-thang" target="_blank" rel="noopener">sa785/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mỗi chi của Bát chánh đạo được chia hai: một thuộc thế tục, hữu lậu, hữu thủ, hướng đến cõi thiện; một thuộc xuất thế gian của bậc Thánh, vô lậu, không thủ, chân chánh đoạn tận khổ. Kinh đi qua đủ tám chi theo cùng một khuôn này.
@@ -174,7 +174,7 @@ Mỗi chi của Bát chánh đạo được chia hai: một thuộc thế tục,
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo tâm hướng theo tà, là trái nghịch với pháp, không vui thích nơi pháp. Nếu hướng theo chánh, là không trái với pháp, tâm vui thích pháp. Những gì là tà? Tà kiến… cho đến tà định. Những gì là chánh? Là chánh kiến… cho đến chánh định.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 786 - T99 0204a17–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa786/vi/tue_sy-thang" target="_blank" rel="noopener">sa786/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 786 - T99 0204a17–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa786/vi/tue_sy-thang" target="_blank" rel="noopener">sa786/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA787 - Kinh Hướng Tà Hướng Chánh (2) (<span class="han">向邪</span>)
@@ -187,7 +187,7 @@ Mỗi chi của Bát chánh đạo được chia hai: một thuộc thế tục,
 <p class="viet">“Thế nào là hướng theo tà là trái nghịch pháp, không ưa thích pháp? Người tà kiến, thân nghiệp như được thấy, khẩu nghiệp như được thấy; hoặc tư niệm, hoặc ước muốn, hoặc ước nguyện, hoặc hành vi, tất cả những điều ấy đều tùy thuận đưa đến quả không khả ái, không khả niệm, không khả ý. Vì sao? Vì kiến ấy là ác, tức là tà kiến. Tà kiến khởi lên tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định. Đó gọi là hướng theo tà là trái lại với pháp, không ưa thích pháp.</p>
 <p class="viet">“Thế nào là hướng theo chánh là thích pháp, không trái nghịch pháp? Người chánh kiến, thân nghiệp như được thấy, hoặc khẩu nghiệp, hoặc tư niệm, hoặc ước muốn, hoặc ước nguyện, hoặc hành vi, tất cả những điều ấy đều tùy thuận đưa đến quả khả ái, khả niệm, khả ý. Vì sao? Vì kiến chân chánh, tức là chánh kiến. Chánh kiến khởi lên chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Đó gọi là hướng theo chánh là thích pháp, không trái nghịch pháp.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 787 - T99 0204a23–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa787/vi/tue_sy-thang" target="_blank" rel="noopener">sa787/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 787 - T99 0204a23–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa787/vi/tue_sy-thang" target="_blank" rel="noopener">sa787/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh trong kinh: thân nghiệp, khẩu nghiệp, ý muốn, ước nguyện "như được thấy", tức là đi theo quan điểm của mình. Thấy sai thì mọi hành động thuận theo cái sai, quả cũng không như ý.

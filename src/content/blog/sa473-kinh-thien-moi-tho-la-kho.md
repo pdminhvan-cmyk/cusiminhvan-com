@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có Tỳ-kheo một mình ở chỗ vắng, thiền tịnh, tư duy: ‘Thế Tôn nói ba thọ: lạc thọ, khổ thọ, không khổ không lạc thọ; lại nói những gì thuộc về thọ thảy đều là khổ. Vậy, điều này có nghĩa gì?”</p>
 <p class="viet">Tỳ-kheo này suy nghĩ như vậy rồi, sau khi từ thiền tịnh tỉnh giấc, đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi đứng lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con ở chỗ vắng, trong lúc thiền tịnh tư duy có nghĩ rằng: ‘Thế Tôn nói ba thọ: lạc thọ, khổ thọ, không khổ không lạc thọ; lại nói những gì thuộc về thọ đều là khổ. Vậy, điều này có nghĩa gì?”</p>
-<span class="kinh-cite">SA 473 - T99 0121a03–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 473 - T99 0121a03–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hành vô thường nên thọ là khổ - SA 473 ¶4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Ngã dĩ nhất thiết hành vô thường cố, nhất thiết chư hành biến dịch pháp cố, thuyết chư sở hữu thọ tất giai thị khổ.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Ta, vì tất cả hành đều vô thường, tất cả hành là pháp biến đổi nên nói những gì thuộc về thọ thảy đều là khổ.”</p>
-<span class="kinh-cite">SA 473 - T99 0121a09–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 473 - T99 0121a09–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về các thọ - SA 473 ¶5-7</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Biết các hành vô thường,<br>Đều là pháp biến dịch,<br>Nên nói thọ là khổ,<br>Chánh Giác biết điều này.</p>
 <p class="viet">Tỳ-kheo siêng phương tiện,<br>Chánh trí không lay động,<br>Đối với tất cả thọ,<br>Trí tuệ thường biết rõ.</p>
 <p class="viet">Biết rõ tất cả thọ,<br>Hiện tại hết các lậu,<br>Khi chết không đọa lạc,<br>An trụ Bát-niết-bàn.</p>
-<span class="kinh-cite">SA 473 - T99 0121a11–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 473 - T99 0121a11–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 473 - T99 0121a17–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 473 - T99 0121a17–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa473/vi/tue_sy-thang" target="_blank" rel="noopener">sa473/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

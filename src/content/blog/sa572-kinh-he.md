@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong rừng Am-la, cùng số đông các vị Tỳ-kheo Thượng tọa.</p>
 <p class="viet">Bấy giờ các Tỳ-kheo Thượng tọa tụ tập ở nhà ăn, cùng bàn luận như sau:</p>
 <p class="viet">“Các vị nghĩ thế nào, mắt trói buộc sắc chăng? Sắc trói buộc mắt chăng? Cũng thế, tai với âm thanh, mũi với mùi, lưỡi với vị, thân với xúc, ý với pháp, là ý trói buộc chăng? Hay pháp trói buộc ý?”</p>
-<span class="kinh-cite">SA 572 - T99 0152a01–a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 572 - T99 0152a01–a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trưởng giả Chất-đa-la hỏi chuyện - SA 572 ¶4-7</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa các Tôn giả, các Tôn giả sẽ nói thế nào về nghĩa này?”</p>
 <p class="viet">Các Thượng tọa nói:</p>
 <p class="viet">“Còn đối với trưởng giả, ông nghĩ sao?”</p>
-<span class="kinh-cite">SA 572 - T99 0152a04–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 572 - T99 0152a04–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ hai con bò và cái ách - SA 572 ¶8-10</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Thượng tọa đáp:</p>
 <p class="viet">“Này Trưởng giả, hỏi như thế không đúng. Vì sao? Vì chẳng phải bò đen trói buộc bò trắng và cũng không phải bò trắng trói buộc bò đen. Cái ách kia là vật trói buộc cả hai.”</p>
 <p class="viet">“Cũng vậy, thưa các Tôn giả, chẳng phải mắt trói buộc sắc, chẳng phải sắc trói buộc mắt cho đến không phải ý trói buộc pháp, không phải pháp trói buộc ý, nhưng ở giữa đó, tham dục là sự trói buộc.”</p>
-<span class="kinh-cite">SA 572 - T99 0152a12–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 572 - T99 0152a12–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，質多羅長者聞諸上座所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, Chất-đa-la trưởng giả văn chư thướng tọa sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Trưởng giả Chất-đa-la nghe các Tỳ-kheo Thượng tọa nói xong, tùy hỷ hoan hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 572 - T99 0152a21–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 572 - T99 0152a21–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa572/vi/tue_sy-thang" target="_blank" rel="noopener">sa572/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

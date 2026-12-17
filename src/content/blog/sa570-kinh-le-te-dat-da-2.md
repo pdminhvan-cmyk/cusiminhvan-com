@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong rừng Am-la tại làng Am-la cùng với chúng Tăng gồm các Tỳ-kheo Thượng tọa. Bấy giờ, trưởng giả Chất-đa-la đến chỗ các Thượng tọa, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên, thưa các Thượng tọa:</p>
 <p class="viet">“Theo cái thấy của thế gian, có người nói có ngã, hoặc nói chúng sanh, hoặc nói thọ mạng, hoặc nói việc tốt xấu ở thế gian. Thế nào, thưa Tôn giả, có sở kiến khác nhau đó là do gốc gì, tập gì, sanh gì, chuyển gì?”</p>
 <p class="viet">Các Thượng tọa im lặng chẳng đáp. Được hỏi ba lần như vậy, các Thượng tọa vẫn im lặng. Bấy giờ, có Tỳ-kheo hạ tọa là Lê-tê-đạt-đa thưa với các Thượng tọa:</p>
-<span class="kinh-cite">SA 570 - T99 0151a10–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 570 - T99 0151a10–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lê-tê-đạt-đa xin đáp - SA 570 ¶4</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa các Thượng tọa, con muốn đáp câu hỏi của Trưởng giả này.”</p>
 <p class="viet">Các Thượng tọa bảo:</p>
 <p class="viet">“Khéo đáp được thì đáp.”</p>
-<span class="kinh-cite">SA 570 - T99 0151a15–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 570 - T99 0151a15–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các kiến chấp đều từ thân kiến - SA 570 ¶5-7</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những sở kiến của thế gian do gốc gì, tập gì, sanh gì, chuyển gì?”</p>
 <p class="viet">Tôn giả Lê-tê-đạt-đa đáp:</p>
 <p class="viet">“Này Trưởng giả, những gì là sở kiến của thế gian, hoặc nói có ngã, hoặc nói chúng sanh, hoặc nói thọ mạng, hoặc nói việc tốt xấu của thế gian; các sở kiến ấy đều lấy thân kiến làm gốc, thân kiến tập, thân kiến sanh, thân kiến chuyển.”</p>
-<span class="kinh-cite">SA 570 - T99 0151a17–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 570 - T99 0151a17–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thân kiến và cách không có thân kiến - SA 570 ¶8-9</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Làm thế nào để không có thân kiến này?”</p>
 <p class="viet">Tôn giả đáp:</p>
 <p class="viet">“Này Trưởng giả, đa văn Thánh đệ tử chẳng thấy sắc là ngã, chẳng thấy sắc khác ngã, chẳng thấy sắc trong ngã, ngã trong sắc; chẳng thấy thọ, tưởng, hành, thức là ngã, chẳng thấy thức khác ngã, chẳng thấy thức trong ngã, ngã trong thức; đó gọi là không có thân kiến.”</p>
-<span class="kinh-cite">SA 570 - T99 0151a22–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 570 - T99 0151a22–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trưởng giả mời ở lại cúng dường - SA 570 ¶10-13</div><div class="kinh-body">
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Trưởng giả Chất-đa-la bảo Lê-tê-đạt-đa:</p>
 <p class="viet">“Nếu Tôn giả ở trong vườn Am-la này, suốt đời con xin cúng dường y phục, thức ăn và thuốc men.”</p>
 <p class="viet">Tôn giả Lê-tê-đạt-đa im lặng nhận lời. Vì Tôn giả Lê-tê-đạt-đa đã nhận sự cúng dường rồi nên thường bị chướng ngại, lâu ngày không đến chỗ Thế Tôn.</p>
-<span class="kinh-cite">SA 570 - T99 0151b01–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 570 - T99 0151b01–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư thướng tọa Tỳ-kheo vi Chất-đa-la trưởng giả chủng chủng thuyết pháp, thị, giáo, chiếu, hỷ; thị, giáo, chiếu, hỷ dĩ, Chất-đa-la trưởng giả hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Bấy giờ, các Thượng tọa vì trưởng giả Chất-đa-la nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ.</p>
 <p class="viet">Sau khi được sự khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, trưởng giả Chất-đa-la tùy hỷ hoan hỷ làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 570 - T99 0151b09–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 570 - T99 0151b09–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa570/vi/tue_sy-thang" target="_blank" rel="noopener">sa570/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

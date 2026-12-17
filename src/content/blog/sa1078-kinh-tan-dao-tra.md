@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên. Thời, hữu dị Tỳ-kheo, ư dạ minh tương xuất thời, xuất tháp bổ hà biên, thoát y trước ngạn biên, nhập thủy tẩy dục. Dục dĩ thướng ngạn, bị nhất y, đãi thân càn.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn trúc Ca-la-đà, tại thành Vương xá. Bấy giờ, có một Tỳ-kheo kia, lúc sáng sớm đi ra bên bờ sông Tháp-bổ, cởi y phục để trên bờ, xuống sông tắm rửa. Tắm xong, lên bờ, khoác sơ một cái y đợi thân khô.</p>
-<span class="kinh-cite">SA 1078 - T99 0281c04–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0281c04–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên tử khuyên hưởng dục khi còn trẻ - SA 1078 ¶2-8</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Điều mà Như Lai nói là thế nào, rằng dục là phi thời, ít vui, nhiều khổ? Điều mà Như Lai nói là thế nào, rằng lợi lạc trong đời hiện tại,… cho đến, tự giác tri?”</p>
 <p class="viet">Tỳ-kheo đáp:</p>
 <p class="viet">“Tôi trẻ tuổi xuất gia, không thể nói rõ hết ý nghĩa Chánh pháp luật của Như Lai. Thế Tôn đang ở trong vườn Trúc, khu Ca-lan-đà gần đây. Ngài có thể đến hỏi Thế Tôn điều nghi ngờ. Thế Tôn sẽ nói, tùy sự ghi nhớ mà lãnh thọ.”</p>
-<span class="kinh-cite">SA 1078 - T99 0281c06–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0281c06–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cùng đến gặp Phật - SA 1078 ¶9-13</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, vị Thiên tử này nếu là người thành thật chốc lát sẽ đến, nếu không thành thật sẽ không đến.”</p>
 <p class="viet">Lúc ấy vị Thiên tử kia từ xa nói vọng lại với Tỳ-kheo:</p>
 <p class="viet">“Tôi đã ở đây. Tôi đã ở đây.”</p>
-<span class="kinh-cite">SA 1078 - T99 0281c23–0282a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0281c23–0282a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về ái tưởng - SA 1078 ¶14-19</div><div class="kinh-body">
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông hiểu nghĩa này rồi có thể hỏi câu khác.”</p>
 <p class="viet">Thiên tử bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con không hiểu. Thưa Thiện Thệ, con không hiểu.”</p>
-<span class="kinh-cite">SA 1078 - T99 0282a02–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0282a02–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về hơn kém và đoạn ái - SA 1078 ¶20-24</div><div class="kinh-body">
@@ -107,7 +107,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông hiểu nghĩa này rồi mới nên hỏi.”</p>
 <p class="viet">Thiên tử bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu. Thưa Thiện Thệ, con đã hiểu.”</p>
-<span class="kinh-cite">SA 1078 - T99 0282a11–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0282a11–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -116,7 +116,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，彼天子聞佛所說，歡喜隨喜，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, tức một bất hiện.</p>
 <p class="viet">Đức Phật nói kinh này xong, Thiên tử nghe những gì Phật dạy, hoan hỷ tùy hỷ biến mất.</p>
-<span class="kinh-cite">SA 1078 - T99 0282a20–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0282a20–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

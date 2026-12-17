@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu nội tâm tịch tĩnh,<br>Quyết định biết chân thật.<br>Thức ngu thường an lạc,<br>Ruồi nhặng bị tận diệt.</p>
 <p class="viet">Thân cận bậc Chánh sĩ,<br>Khéo nói đường Hiền thánh;<br>Biết rõ bát Chánh đạo,<br>Không tái sanh thân sau.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1081 - T99 0283a20–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1081/vi/tue_sy-thang" target="_blank" rel="noopener">sa1081/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1081 - T99 0283a20–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1081/vi/tue_sy-thang" target="_blank" rel="noopener">sa1081/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1082 - Kinh Ung Nhọt (<span class="han">覆瘡</span>)
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lửa dục càng hừng hực,<br>Vọng tưởng giác bất thiện;<br>Thân tâm ngày đêm suy.</p>
 <p class="viet">Xa lìa đạo tịch tĩnh,<br>Nếu nội tâm vắng lặng,<br>Trí quyết định sáng suốt;<br>Không còn nhọt bướu kia,<br>Thấy Phật, đường an ổn,<br>Vết tích Chánh sĩ theo,<br>Hiền thánh khéo tuyên nói,<br>Con đường trí sáng biết,<br>Không còn thọ các hữu.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1082 - T99 0283b28–0284a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1082/vi/tue_sy-thang" target="_blank" rel="noopener">sa1082/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1082 - T99 0283b28–0284a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1082/vi/tue_sy-thang" target="_blank" rel="noopener">sa1082/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1083 - Kinh Ăn Củ Rễ (<span class="han">食藕根</span>)
@@ -107,7 +107,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Long tượng nhổ rễ sen,<br>Nước rửa sạch rồi ăn,<br>Voi giống khác bắt chước,<br>Ăn rễ dính lẫn bùn.</p>
 <p class="viet">Vì ăn nhằm bùn đất,<br>Gầy yếu bệnh đến chết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1083 - T99 0284a06–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1083/vi/tue_sy-thang" target="_blank" rel="noopener">sa1083/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1083 - T99 0284a06–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1083/vi/tue_sy-thang" target="_blank" rel="noopener">sa1083/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu chuyện bắt đầu từ việc một Tỳ-kheo trẻ cãi lại rằng các Thượng tọa cũng làm như vậy. Phật không bênh ai mà chỉ ra: điều quan trọng là hiểu đúng, không phải nhìn người khác để bắt chước.
@@ -127,7 +127,7 @@ Câu chuyện bắt đầu từ việc một Tỳ-kheo trẻ cãi lại rằng c
 <p class="viet">Thường bức bách chúng sanh,<br>Mạng sống thật ngắn ngủi;<br>Nên tinh tấn cần tu,<br>Như cứu lửa cháy dầu.</p>
 <p class="viet">Chớ lười dù chốc lát,<br>Khiến ma chết chợt đến.<br>Biết ngươi là ác ma,<br>Mau đi khỏi nơi đây.</p>
 <p class="viet">Thiên ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Liền hổ thẹn, lo buồn biến mất.</p>
-<span class="kinh-cite">SA 1084 - T99 0284b21–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1084/vi/tue_sy-thang" target="_blank" rel="noopener">sa1084/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1084 - T99 0284b21–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1084/vi/tue_sy-thang" target="_blank" rel="noopener">sa1084/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1085 - Kinh Thọ Mạng (<span class="han">河帝</span>)
@@ -144,7 +144,7 @@ Câu chuyện bắt đầu từ việc một Tỳ-kheo trẻ cãi lại rằng c
 <p class="viet">Ngày đêm luôn đổi dời,<br>Mạng cũng theo đó giảm.<br>Mạng người tạm tiêu mất,<br>Giống như dòng nước nhỏ.</p>
 <p class="viet">Ta biết ngươi ác ma,<br>Hãy tự tiêu mất đi.</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Liền hổ thẹn, lo buồn biến mất.</p>
-<span class="kinh-cite">SA 1085 - T99 0284c11–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1085/vi/tue_sy-thang" target="_blank" rel="noopener">sa1085/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1085 - T99 0284c11–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1085/vi/tue_sy-thang" target="_blank" rel="noopener">sa1085/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ma không đến bằng sức mạnh mà bằng một lời nghe có vẻ dễ chịu. Chỉ cần nhận ra "đây là tiếng nói của trì hoãn" thì nó tự lui.

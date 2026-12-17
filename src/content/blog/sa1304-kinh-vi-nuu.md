@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Thiên tử Tỳ-sấu-nữu dung sắc tuyệt diệu, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên; từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ, Thiên tử kia nói kệ:</p>
 <p class="viet">Cúng dường Đức Như Lai,<br>Thường tăng trưởng hoan hỷ.<br>An vui Chánh pháp luật,<br>Theo học không phóng dật.</p>
-<span class="kinh-cite">SA 1304 - T99 0358b15–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1304/vi/tue_sy-thang" target="_blank" rel="noopener">sa1304/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1304 - T99 0358b15–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1304/vi/tue_sy-thang" target="_blank" rel="noopener">sa1304/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: không phóng dật thì không bị ma chế ngự - SA 1304 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Nhược như thị thuyết pháp, phòng hộ bất phóng dật,<br>Dĩ bất phóng dật cố, bất tùy ma tự tại.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Nếu nói pháp như vậy,<br>Phòng hộ không phóng dật;<br>Vì nhờ không phóng dật,<br>Không bị ma chế ngự.</p>
-<span class="kinh-cite">SA 1304 - T99 0358b20–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1304/vi/tue_sy-thang" target="_blank" rel="noopener">sa1304/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1304 - T99 0358b20–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1304/vi/tue_sy-thang" target="_blank" rel="noopener">sa1304/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">於是，毘瘦紐天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, tỳ sấu nữu thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử Tỳ-sấu-nữu kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1304 - T99 0358b23–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1304/vi/tue_sy-thang" target="_blank" rel="noopener">sa1304/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1304 - T99 0358b23–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1304/vi/tue_sy-thang" target="_blank" rel="noopener">sa1304/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

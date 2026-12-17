@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Như lấy hết cây cỏ trên quả đất này, dùng làm cây thương và xâu hết tất cả các loài thủy vật trong biển lớn; có thể xuyên suốt được tất cả không?”</p>
-<span class="kinh-cite">SA 438 - T99 0113b20–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 438 - T99 0113b20–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo trả lời - SA 438 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo bạch Phật: “Bất năng. Thế Tôn! Sở dĩ giả hà? Đại hải chư trùng, chủng chủng hình loại, hoặc ư tế bất khả quán, hoặc cực đại bất khả quán.”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không thể được. Vì sao? Vì những con vật ở trong biển lớn đủ các hình tướng, chủng loại, hoặc có loài nhỏ quá, không thể xâu được, hoặc lớn quá, cũng không thể xâu được.”</p>
-<span class="kinh-cite">SA 438 - T99 0113b22–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 438 - T99 0113b22–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chúng sanh vô lượng, hãy siêng hiện quán - SA 438 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Như thị, như thị. Chúng sanh giới vô số vô lượng. Thị cố, Tỳ-kheo! Ư tứ thánh đế vị vô gian đẳng giả, đương cần phương tiện, khởi tăng thướng dục, học vô gian đẳng.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Đúng vậy, đúng vậy! Chúng sanh giới vô số vô lượng. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn mãnh liệt, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 438 - T99 0113b24–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 438 - T99 0113b24–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 438 - T99 0113b26–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 438 - T99 0113b26–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

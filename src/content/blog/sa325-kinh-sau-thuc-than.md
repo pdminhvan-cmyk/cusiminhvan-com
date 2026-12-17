@@ -26,7 +26,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 325 - T99 0092a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa325/vi/tue_sy-thang" target="_blank" rel="noopener">sa325/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 325 - T99 0092a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa325/vi/tue_sy-thang" target="_blank" rel="noopener">sa325/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Sáu thức thân
@@ -35,7 +35,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">爾時，世尊告諸比丘：「有六識身。云何為六？謂眼識身、耳識身、鼻識身、舌識身、身識身、意識身，是名六識身。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu lục thức thân. Vân hà vi lục? Vị nhãn thức thân, nhĩ thức thân, tỵ thức thân, thiệt thức thân, thân thức thân, ý thức thân, thị danh lục thức thân.”</p>
 <p class="viet">“Có sáu thức thân. Đó là nhãn thức thân, nhĩ thức thân, tỷ thức thân, thiệt thức thân, thân thức thân, ý thức thân. Đó gọi là sáu thức thân.”</p>
-<span class="kinh-cite">SA 325 - T99 0092a04–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa325/vi/tue_sy-thang" target="_blank" rel="noopener">sa325/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 325 - T99 0092a04–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa325/vi/tue_sy-thang" target="_blank" rel="noopener">sa325/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -44,7 +44,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 325 - T99 0092a06–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa325/vi/tue_sy-thang" target="_blank" rel="noopener">sa325/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 325 - T99 0092a06–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa325/vi/tue_sy-thang" target="_blank" rel="noopener">sa325/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

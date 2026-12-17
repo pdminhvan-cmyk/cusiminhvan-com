@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử tướng mạo tuyệt diệu, vào cuối đêm đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa ánh sáng chiếu khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Bấy giờ Thiên tử ấy nói kệ hỏi Phật:</p>
 <p class="viet">Đùi nai Y-ni-da,<br>Bậc tôn trong Tiên nhân;<br>Ăn ít, không đắm vị,<br>Thiền tư, thích núi rừng.</p>
 <p class="viet">Nay con kính cúi đầu,<br>Xin hỏi Đức Cù-đàm;<br>Làm sao lìa khỏi khổ?<br>Làm sao giải thoát khổ?<br>Nay con hỏi giải thoát,<br>Nơi đâu mà dứt sạch?</p>
-<span class="kinh-cite">SA 602 - T99 0161a04–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 602 - T99 0161a04–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nơi dục ấy không dục - SA 602 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ Thế Tôn nói kệ đáp:</p>
 <p class="viet">Năm dục của thế gian,<br>Tâm pháp là thứ sáu;<br>Nơi dục ấy không dục,<br>Giải thoát tất cả khổ.</p>
 <p class="viet">Như thế ra khỏi khổ,<br>Như thế giải thoát khổ;<br>Ông hỏi về giải thoát,<br>Chính nơi kia diệt tận.</p>
-<span class="kinh-cite">SA 602 - T99 0161a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 602 - T99 0161a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 602 ¶6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 602 - T99 0161a16–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 602 - T99 0161a16–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này sau khi nghe Phật dạy xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 602 - T99 0161a19–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 602 - T99 0161a19–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa602/vi/tue_sy-thang" target="_blank" rel="noopener">sa602/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

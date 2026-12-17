@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá.</p>
 <p class="viet">Bấy giờ có bốn mươi Thiên tử đến chỗ Tôn giả Mục-kiền-liên, cúi đầu đảnh lễ, rồi ngồi lui qua một bên.</p>
-<span class="kinh-cite">SA 507 - T99 0134c25–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 507 - T99 0134c25–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bất hoại tịnh với Phật, Pháp, Tăng - SA 507 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả Đại Mục-kiền-liên ngữ chư thiên tử ngôn: “Thiện tai! Chư thiên tử! Ư Phật bất hoại tịnh thành tựu, pháp, tăng bất hoại tịnh thành tựu.”</p>
 <p class="viet">Bấy giờ, Đại Tôn giả Mục-kiền-liên nói với các Thiên tử:</p>
 <p class="viet">“Lành thay! Các Thiên tử đã thành tựu bất hoại tịnh đối với Phật; thành tựu bất hoại tịnh đối với Pháp, Tăng; thành tựu Thánh giới.”</p>
-<span class="kinh-cite">SA 507 - T99 0134c26–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 507 - T99 0134c26–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời thưa của các Thiên tử - SA 507 ¶5-10</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với Tăng đã thành tựu bất hoại tịnh.”</p>
 <p class="viet">Có vị nói:</p>
 <p class="viet">“Đã được thành tựu Thánh giới, nên khi thân hoại mạng chung được sanh lên cõi Trời.”</p>
-<span class="kinh-cite">SA 507 - T99 0134c28–0135a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 507 - T99 0134c28–0135a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tự xác nhận quả Tu-đà-hoàn - SA 507 ¶11-12</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tứ thập thiên tử ư tôn giả Đại Mục-kiền-liên tiền, các tự ký thuyết đắc Tu-đà-hoàn quả, tức một bất hiện. Như tứ thập thiên tử. Như thị tứ bách, bát bách, thập thiên thiên tử diệc như thị thuyết.</p>
 <p class="viet">Bốn mươi Thiên tử đều đến trước Tôn giả đại Mục-kiền-liên, mỗi người tự thuật lại sự thành tựu của chính mình và tự xác nhận đã được quả Tu-đà-hoàn, rồi liền biến mất.</p>
 <p class="viet">Như bốn mươi Thiên tử cũng vậy, bốn trăm, tám trăm, mười ngàn Thiên tử cũng nói như vậy.</p>
-<span class="kinh-cite">SA 507 - T99 0135a04–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 507 - T99 0135a04–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa507/vi/tue_sy-thang" target="_blank" rel="noopener">sa507/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

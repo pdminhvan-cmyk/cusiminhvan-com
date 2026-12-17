@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà thành Vương xá. Bấy giờ có Tỳ-kheo tên là Ưu-ba-tiên-na ở trong khu Hàn lâm, giữa bãi tha ma, dưới chân núi Xà-đầu, hành xứ Ca-lan-đà tại thành Vương xá. Bấy giờ Tôn giả Ưu-ba-tiên-na đang ngồi thiền một mình trong hang đá, có một con rắn rất độc, dài khoảng một thước, từ trên phiến đá rơi xuống trên người Ưu-ba-tiên-na. Ưu-ba-tiên-na gọi Tôn giả Xá-lợi-phất đi nói với các Tỳ-kheo:</p>
 <p class="viet">“Có con rắn độc rơi xuống trên người tôi. Thân tôi đang bị trúng độc. Các ông hãy đến nhanh lên, khiêng người tôi ra để bên ngoài, chớ để người tôi hủy hoại như một đống trấu nát.”</p>
-<span class="kinh-cite">SA 252 - T99 0060c15–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 252 - T99 0060c15–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sắc mặt không đổi vì không chấp ngã - SA 252 ¶3-7</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu ai đó nói, ‘Con mắt là tôi, là của tôi. Tai, mũi, lưỡi, thân, ý là tôi, là của tôi. Sắc, thanh, hương, vị, xúc, pháp là tôi, là của tôi. Địa giới là tôi, là của tôi. Nước, lửa, gió, không, thức giới là tôi, là của tôi; đối với sắc ấm, chấp sắc ấm là tôi, là của tôi. Thọ, tưởng, hành, thức ấm là tôi, là của tôi. Với người đó, sắc mặt và các căn có thể biến đổi khác đi. Nhưng hiện tại tôi không như vậy. Mắt không phải là tôi, là không phải của tôi, cho đến, thức ấm không phải tôi, không phải của tôi, vì vậy cho nên sắc mặt và các căn không có biến đổi khác đi.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói:</p>
 <p class="viet">“Như vậy, này Ưu-ba-tiên-na, nếu thầy vĩnh viễn xa lìa ngã, ngã sở, ngã mạn kết sử, khiến đoạn tận gốc rễ của chúng như chặt ngọn cây đa-la, thì đối với đời vị lai vĩnh viễn không khởi lên trở lại, vậy làm sao sắc mặt và các căn biến đổi khác đi được?”</p>
-<span class="kinh-cite">SA 252 - T99 0060c21–0061a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 252 - T99 0060c21–0061a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất nói kệ - SA 252 ¶8-13</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Từ lâu, trồng phạm hạnh,<br>Khéo tu tám Thánh đạo,<br>Hoan hỷ xả bỏ thân,<br>Như người bệnh hết bệnh.</p>
 <p class="viet">Từ lâu, trồng phạm hạnh,<br>Khéo tu tám Thánh đạo,<br>Như ra khỏi nhà lửa,<br>Lúc chết không lo tiếc.</p>
 <p class="viet">Từ lâu, trồng phạm hạnh,<br>Khéo tu tám Thánh đạo,<br>Dùng tuệ quán thế gian,<br>Giống như cây cỏ thối,<br>Không còn mong gì nữa,<br>Cũng không tiếp tục nữa.</p>
-<span class="kinh-cite">SA 252 - T99 0061a07–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 252 - T99 0061a07–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất bạch Phật - SA 252 ¶14-17</div><div class="kinh-body">
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Ưu-ba-tiên-na tụng bài kệ này, thì sẽ không trúng độc và thân thể cũng không bị hủy hoại như đống trấu nát được.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, tụng những bài kệ nào và văn cú của nó ra sao?”</p>
-<span class="kinh-cite">SA 252 - T99 0061a19–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 252 - T99 0061a19–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ từ tâm với muôn loài - SA 252 ¶18-26</div><div class="kinh-body">
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tham dục, sân, nhuế, si,<br>Ba độc của thế gian,<br>Như ba ác độc này,<br>Vĩnh trừ gọi Phật bảo.</p>
 <p class="viet">Pháp bảo diệt các độc,<br>Tăng bảo cũng hoàn toàn,<br>Phá hoại ác hung độc,<br>Nhiếp thủ hộ người lành,<br>Phật phá tất cả độc,<br>Nay vì phá rắn độc,<br>Nên nói chú thuật này.</p>
 <p class="viet">Ô-đam-bà-lệ, đam-bà-lệ, đam-lục, ba-la-đam-lục, nại-tí, túc-nại-tí, chỉ-bạt-tí, văn-na-di, tam-ma-di, đàn-đế, ni-la-chỉ-thí, bà-la-câu-bế-ô-lệ, ô-ngu-lệ, tất-bà-ha.</p>
-<span class="kinh-cite">SA 252 - T99 0061a26–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 252 - T99 0061a26–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -100,7 +100,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, Tôn giả Ưu-ba-tiên-na chưa từng nghe bài kệ này, chưa từng nghe những câu chú thuật này. Hôm nay Thế Tôn mới nói nó, mục đích chính là vì đời sau.”</p>
 <p class="viet">Sau khi nghe Phật nói kinh này xong, Tôn giả Xá-lợi-phất hoan hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 252 - T99 0061b22–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 252 - T99 0061b22–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa252/vi/tue_sy-thang" target="_blank" rel="noopener">sa252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vì duyên giới mà sanh thuyết, chứ không phải không do giới. Duyên giới mà sanh kiến, không phải không do giới, Duyên giới mà sanh tưởng, không phải không do giới. Duyên giới hạ liệt, Ta nói, sanh thuyết hạ liệt, kiến hạ liệt, tưởng hạ liệt, tư hạ liệt, dục hạ liệt, nguyện hạ liệt, hạ sĩ phu hạ liệt, sở tác hạ liệt, thi thiết hạ liệt, kiến lập hạ liệt, hạ bộ phận hạ liệt, hạ hiển thị hạ liệt, hạ thọ sanh hạ liệt.</p>
 <p class="viet">“Trung giới cũng như vậy.</p>
 <p class="viet">“Cũng vậy, đối với giới thù thắng. Do duyên thắng giới, Ta nói kia sanh thuyết thù thắng, kiến thù thắng, tưởng thù thắng, nguyện thù thắng, sĩ phu thù thắng, sở tác thù thắng, thi thiết thù thắng, kiến lập thù thắng, bộ phận thù thắng, hiển thị thù thắng, thọ sanh thù thắng”.</p>
-<span class="kinh-cite">SA 457 - T99 0117a04–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 457 - T99 0117a04–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Bà-ca-lị - SA 457 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, hữu bà ca lợi Tỳ-kheo tại Phật hậu chấp thiên thiên Phật, bạch Phật ngôn: “Thế Tôn! Nhược ư Tam-miệu-tam-phật-đà khởi phi Tam-miệu-tam-phật-đà kiến, bỉ kiến diệc duyên giới nhi sanh da?”</p>
 <p class="viet">Bấy giờ có Tỳ-kheo Bà-ca-lị đang đứng sau, cầm quạt hầu Phật, bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, nếu đối với Chánh đẳng Chánh giác, mà khởi lên kiến giải không phải Chánh đẳng Chánh giác, thì các kiến giải này cũng duyên theo giới mà sanh chăng?”</p>
-<span class="kinh-cite">SA 457 - T99 0117a12–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 457 - T99 0117a12–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giới của phàm phu là vô minh giới - SA 457 ¶6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Ư Tam-miệu-tam-phật-đà khởi phi Tam-miệu-tam-phật-đà kiến, diệc duyên giới nhi sanh, phi bất giới. Sở dĩ giả hà? Phàm phu giới giả, thị vô minh giới, như ngã tiên thuyết, duyên hạ giới sanh hạ thuyết, hạ kiến, nãi chí hạ thọ sanh, trung thắng giới sanh thắng thuyết, thắng kiến, nãi chí thắng thọ sanh.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Đối với Chánh đẳng Chánh giác mà khởi kiến giải không phải Chánh đẳng Chánh giác, cũng duyên theo giới mà sanh ra, không phải không duyên giới. Vì sao? Giới của phàm phu là vô minh giới. Như trước Ta đã nói, duyên hạ giới sanh hạ thuyết, hạ kiến,… cho đến, hạ thọ sanh. Duyên trung giới cũng như vậy, đối với thắng giới, cũng sanh thắng thuyết, thắng kiến, cho đến, thắng thọ sanh.”</p>
-<span class="kinh-cite">SA 457 - T99 0117a15–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 457 - T99 0117a15–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 457 - T99 0117a19–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 457 - T99 0117a19–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

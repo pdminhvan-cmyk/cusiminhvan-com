@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong núi Kỳ-xà-quật, tại thành Vương xá. Bấy giờ, ban đêm, Thế Tôn dậy đi kinh hành, cho đến cuối đêm, rửa chân, vào phòng, thân ngồi ngay thẳng, cột niệm ở trước.</p>
 <p class="viet">Khi ấy, Ma Ba-tuần tự nghĩ: ‘Hiện tại Sa-môn Cù-đàm đang ở trong núi Kỳ-xà-quật, tại thành Vương xá, ban đêm Thế Tôn dậy đi kinh hành cho đến cuối đêm, rửa chân, vào phòng, thân ngồi ngay thẳng, cột niệm ở trước. Bây giờ, ta sẽ đến để gây trở ngại.’ Liền hóa thành một con rồng to quấn Phật bảy vòng, cất đầu đến trên đảnh Phật, thân như chiếc thuyền to, đầu như cái buồm lớn, mắt đỏ như lò đồng, lưỡi như điện chớp, hơi thở dữ dội như tiếng sấm. Bấy giờ, Thế Tôn tự nghĩ: ‘Ác Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
-<span class="kinh-cite">SA 1089 - T99 0285b17–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1089/vi/tue_sy-thang" target="_blank" rel="noopener">sa1089/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1089 - T99 0285b17–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1089/vi/tue_sy-thang" target="_blank" rel="noopener">sa1089/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: tâm Mâu-ni như nhà trống - SA 1089 ¶3-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vô lượng rồng hung ác,<br>Ruồi, muỗi, rệp, côn trùng;<br>Tụ lại ăn thân kia,<br>Cũng không động lông tóc.</p>
 <p class="viet">Dù phá nát hư không,<br>Nghiêng úp cả đại địa;<br>Tất cả loài chúng sanh,<br>Đều đến gây kinh sợ.</p>
 <p class="viet">Gươm, mâu, đao, tên bén,<br>Cũng đến hại thân Phật;<br>Mọi bạo hại như vậy,<br>Cũng không tổn mảy lông.</p>
-<span class="kinh-cite">SA 1089 - T99 0285b24–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1089/vi/tue_sy-thang" target="_blank" rel="noopener">sa1089/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1089 - T99 0285b24–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1089/vi/tue_sy-thang" target="_blank" rel="noopener">sa1089/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，魔波旬作是念：「沙門瞿曇已知我心。」內懷憂慼，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ba tuần tác thị niệm: “Sa-môn Cù-đàm dĩ tri ngã tâm.” Nội hoài ưu thích, tức một bất hiện.</p>
 <p class="viet">Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy lo buồn liền biến mất.</p>
-<span class="kinh-cite">SA 1089 - T99 0285c03–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1089/vi/tue_sy-thang" target="_blank" rel="noopener">sa1089/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1089 - T99 0285c03–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1089/vi/tue_sy-thang" target="_blank" rel="noopener">sa1089/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

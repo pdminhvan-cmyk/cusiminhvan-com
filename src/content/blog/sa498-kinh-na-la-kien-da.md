@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, con tin sâu xa về Thế Tôn rằng, trí tuệ của các Sa-môn, Bà-la-môn dù là quá khứ, vị lai hay hiện tại cũng không bằng sự giác ngộ của Thế Tôn, huống lại là hơn!”</p>
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Lành thay! Lành thay! Xá-lợi-phất! Lành thay những lời nói hi hữu đệ nhất này, ở giữa đại chúng rống lên tiếng rống sư tử, tự nói tin sâu xa về Thế Tôn rằng, trí tuệ có được của các Sa-môn, Bà-la-môn dù là quá khứ, vị lai hay hiện tại cũng không bằng sự giác ngộ của Thế Tôn, huống lại là hơn!”</p>
-<span class="kinh-cite">SA 498 - T99 0130c08–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0130c08–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật hỏi về tâm chư Phật - SA 498 ¶4-7</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ngươi có biết rõ giới tăng thượng của Phật hiện tại, cùng pháp như vậy, tuệ như vậy, minh như vậy, giải thoát như vậy và an trụ như vậy chăng?”</p>
 <p class="viet">Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con không biết.”</p>
-<span class="kinh-cite">SA 498 - T99 0130c16–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0130c16–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì sao lại rống tiếng sư tử? - SA 498 ¶8-9</div><div class="kinh-body">
@@ -72,20 +72,20 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu ông không biết trong tâm của chư Phật quá khứ, vị lai, hiện tại sở hữu các pháp đó, thì tại sao ở giữa đại chúng rống lên tiếng rống sư tử, tán thán như vầy: ‘Con tin sâu xa về Thế Tôn rằng: trí tuệ có được của các Sa-môn, Bà-la-môn dù là quá khứ, vị lai hay hiện tại cũng không bằng trí tuệ Thế Tôn, huống lại là hơn!’”</p>
 <p class="viet">Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con không biết giới hạn trong tâm của chư Phật Thế Tôn quá khứ, vị lai, hiện tại, nhưng con có thể biết giới hạn về pháp của chư Phật Thế Tôn. Con nghe pháp được Thế Tôn nói, càng lúc càng sâu xa, càng lúc càng thù thắng, càng lúc càng tăng thượng, càng lúc càng vi diệu. Con nghe pháp được Thế Tôn nói, khi biết một pháp tức thì đoạn một pháp, biết một pháp liền chứng một pháp, biết một pháp tức thì tu tập một pháp, cứu cánh đối với pháp. Cho nên đối với Đại Sư lòng tin được thanh tịnh và tâm được thanh tịnh. Thế Tôn là Bậc Đẳng Chánh Giác.</p>
-<span class="kinh-cite">SA 498 - T99 0130c25–0131a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0130c25–0131a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ thành chỉ có một cửa - SA 498 ¶10</div><div class="kinh-body">
 <p class="han">「世尊是等正覺。世尊！譬如國王有邊城，城周匝方直，牢固堅密，唯有一門，無第二門，立守門者，人民入出皆從此門，若入若出，其守門者，雖復不知人數多少，要知人民唯從此門，更無他處。如是，我知過去諸佛、如來、應、等正覺悉斷五蓋惱心，令慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。彼當來世諸佛世尊亦斷五蓋惱心，令慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。今現在諸佛世尊、如來、應、等正覺亦斷五蓋惱心，令慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。」</p>
 <p class="viet">“Bạch Thế Tôn, như quốc vương có thành trì ở biên giới, vòng thành vây quanh vuông vức, bốn mặt kiên cố, chắc chắn, chỉ có một cửa, không có cửa thứ hai, sai người đứng giữ cửa; nhân dân ra vào đều từ cửa này. Việc đi ra hoặc đi vào, tuy người giữ cửa này không biết số người nhiều hay ít, nhưng biết nhân dân chỉ đi từ cửa này, không đi chỗ khác. Cũng vậy, con biết chư Phật, Như Lai, Ứng Cúng, Đẳng Chánh Giác quá khứ, đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác. Chư Phật Thế Tôn đời vị lai cũng đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác. Ngày nay, chư Phật Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác hiện tại cũng đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác.”</p>
-<span class="kinh-cite">SA 498 - T99 0131a06–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0131a06–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con đường chung của chư Phật - SA 498 ¶11</div><div class="kinh-body">
 <p class="han">佛告舍利弗：「如是，如是。舍利弗！過去、未來、今現在佛悉斷五蓋惱心，慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。」</p>
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Đúng vậy! Đúng vậy! Này Xá-lợi-phất, chư Phật quá khứ, vị lai và hiện tại thảy đều đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác.”</p>
-<span class="kinh-cite">SA 498 - T99 0131a20–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0131a20–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，尊者舍利弗聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, tôn giả Xá-lợi-phất văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 498 - T99 0131a23–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0131a23–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong rừng trúc Ca-lan-đà, tại thành Vương xá. Bấy giờ, Tôn giả La-hầu-la đi đến chỗ Phật, đầu mặt lạy sát chân Phật, rồi đứng qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, biết như thế nào, thấy như thế nào để cho thân thức này của con cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có các kết sử trói buộc là ngã, ngã sở kiến, ngã mạn?”</p>
-<span class="kinh-cite">SA 23 - T99 0005a12–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 23 - T99 0005a12–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật xác nhận câu hỏi - SA 23 ¶3-4</div><div class="kinh-body">
@@ -50,14 +50,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đúng vậy, bạch Thế Tôn.”</p>
 <p class="viet">Phật dạy La-hầu-la:</p>
 <p class="viet">“Lành thay! Hãy lắng nghe, lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
-<span class="kinh-cite">SA 23 - T99 0005a15–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 23 - T99 0005a15–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán năm uẩn chẳng phải ngã - SA 23 ¶5</div><div class="kinh-body">
 <p class="han">佛告羅睺羅：「善哉！諦聽！諦聽！善思念之，當為汝說。羅睺羅！當觀若所有諸色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切悉皆非我、不異我、不相在，如是平等慧正觀。如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是平等慧如實觀。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo La-hầu-la: “Thiện tai! Đế thính! Đế thính! Thiện tư niệm chi, đương vị nhữ thuyết. La-hầu-la! Đương quán nhược sở hữu chư sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết tất giai phi ngã, bất dị ngã, bất tương tại, như thị bình đẳng tuệ chánh quán. Như thị thọ, tưởng, hành, thức, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại. Như thị bình đẳng tuệ như thực quán.</p>
 <p class="viet">“Này La-hầu-la, hãy quán sát, những gì thuộc về các sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc xấu, hoặc tốt; hoặc xa, hoặc gần; tất cả những thứ đó đều chẳng phải ngã, không khác ngã, không ở trong nhau; nên bằng tuệ bình đẳng mà quán sát như thật như vậy. Cũng vậy thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc xấu, hoặc tốt; hoặc xa, hoặc gần; tất cả những thứ đó đều chẳng phải ngã, không khác ngã, không ở trong nhau; nên bằng tuệ bình đẳng quán sát như thật như vậy.</p>
-<span class="kinh-cite">SA 23 - T99 0005a18–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 23 - T99 0005a18–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết thấy như vậy thì đạt biên tế của khổ - SA 23 ¶6-7</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, La-hầu-la! Tỳ-kheo như thị tri, như thị kiến. Như thị tri, như thị kiến giả, ư thử thức thân cập ngoại cảnh giới nhất thiết tương, vô hữu ngã, ngã sở kiến, ngã mạn sử hệ trước. “La-hầu-la! Tỳ-kheo nhược như thị ư thử thức thân cập ngoại cảnh giới nhất thiết tương, vô hữu ngã, ngã sở kiến, ngã mạn sử hệ trước giả, Tỳ-kheo thị danh đoạn ái dục, chuyển khứ chư kết, chánh vô gian đẳng, cứu cánh khổ biên.”</p>
 <p class="viet">“Như vậy, này La-hầu-la, Tỳ-kheo nên biết như vậy, thấy như vậy. Người nào biết như vậy, thấy như vậy, thì đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn.</p>
 <p class="viet">“Này La-hầu-la, Tỳ-kheo nếu như vậy đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn, thì Tỳ-kheo đó được gọi là người đoạn ái dục, chuyển đi các kết sử, chân chánh hiện quán đạt đến biên tế của khổ.”</p>
-<span class="kinh-cite">SA 23 - T99 0005a26–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 23 - T99 0005a26–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，羅睺羅聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, La-hầu-la văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">La-hầu-la sau khi nghe những lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 23 - T99 0005b03–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 23 - T99 0005b03–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa23/vi/tue_sy-thang" target="_blank" rel="noopener">sa23/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

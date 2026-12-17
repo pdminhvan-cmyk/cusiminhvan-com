@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thế nào gọi là thường?<br>Thường tức là Niết-bàn.<br>Thế nào là vô thường?<br>Chỉ các pháp hữu vi.</p>
 <p class="viet">Thế nào gọi là thẳng?<br>Chính là Bát Thánh đạo;<br>Thế nào gọi là cong?<br>Cong là lối mòn ác.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ xong, ngồi im lặng.</p>
-<span class="kinh-cite">SA 1356 - T99 0372b05–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1356/vi/tue_sy-thang" target="_blank" rel="noopener">sa1356/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1356 - T99 0372b05–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1356/vi/tue_sy-thang" target="_blank" rel="noopener">sa1356/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1357 - Kinh Bát Sành (<span class="han">瓦師</span>)
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất nói kệ:</p>
 <p class="viet">Trời Tam thập tam kia,<br>Diệm-ma, Đâu-suất-đà,<br>Hóa lạc, các Trời, Người,<br>Cùng Tha hóa Tự tại,<br>Được bát sành, nhờ tín,<br>Mà ngươi không sanh tín.</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kệ xong, im lặng đi ra khỏi nhà thợ gốm.</p>
-<span class="kinh-cite">SA 1357 - T99 0372b19–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1357/vi/tue_sy-thang" target="_blank" rel="noopener">sa1357/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1357 - T99 0372b19–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1357/vi/tue_sy-thang" target="_blank" rel="noopener">sa1357/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1358 - Kinh Người Nghèo (<span class="han">貧</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy Tỳ-kheo kia tự nghĩ: ‘Người nghèo này còn có thể nói kệ, nay sao ta không nói.’ Liền nói kệ:</p>
 <p class="viet">Nếu được Phật, Pháp, Tăng,<br>Tỳ-kheo khéo thuyết pháp;<br>Ta không bệnh, nghe luôn,<br>Không sợ các ma oán.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ này xong, ngồi im lặng.</p>
-<span class="kinh-cite">SA 1358 - T99 0372c13–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1358/vi/tue_sy-thang" target="_blank" rel="noopener">sa1358/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1358 - T99 0372c13–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1358/vi/tue_sy-thang" target="_blank" rel="noopener">sa1358/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1359 - Kinh Kiếp-bối (<span class="han">劫貝</span>)
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy, Tỳ-kheo kia lòng kinh hãi, thân sợ run, nói kệ:</p>
 <p class="viet">Thôi! Thôi! Không cần vải,<br>Nay đắp y phấn tảo;<br>Ngày thấy bộ xương múa,<br>Đêm lại thấy gì đây?</p>
 <p class="viet">Sau một phen tâm kinh sợ, Tỳ-kheo kia liền chánh tư duy, chuyên tinh tu tập, đoạn các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1359 - T99 0372c25–0373a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1359/vi/tue_sy-thang" target="_blank" rel="noopener">sa1359/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1359 - T99 0372c25–0373a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1359/vi/tue_sy-thang" target="_blank" rel="noopener">sa1359/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một ý nghĩ nhỏ về tấm vải đẹp cũng đủ kéo tâm ra khỏi việc tu. Kinh không chê vật dụng, mà nhắc chỗ đặt tâm.
@@ -113,7 +113,7 @@ Một ý nghĩ nhỏ về tấm vải đẹp cũng đủ kéo tâm ra khỏi vi�
 <p class="viet">Khi ấy Tỳ-kheo kia tự nghĩ:‘Cô con gái còn có thể nói kệ, sao ta không thể nói kệ đề đáp lại?”</p>
 <p class="viet">Phiền não đều đã bứt;<br>Qua vũng bùn sanh tử;<br>Trói buộc thảy rơi vãi,<br>Mười phương tôn, thấy ta.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ xong, ngồi im lặng.</p>
-<span class="kinh-cite">SA 1360 - T99 0373a10–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1360/vi/tue_sy-thang" target="_blank" rel="noopener">sa1360/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1360 - T99 0373a10–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1360/vi/tue_sy-thang" target="_blank" rel="noopener">sa1360/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1361 - Kinh Bên Bờ Sông (<span class="han">彈琴</span>)
@@ -129,7 +129,7 @@ Một ý nghĩ nhỏ về tấm vải đẹp cũng đủ kéo tâm ra khỏi vi�
 <p class="viet">Thọ trì giới thanh tịnh,<br>Nhớ thương Đẳng Chánh Giác;<br>Tắm gội ba giải thoát,<br>Khéo dùng rất mát trong.</p>
 <p class="viet">Nhập đạo đủ trang nghiêm,<br>Khoái lạc nào hơn đây?</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ xong, đứng im lặng.</p>
-<span class="kinh-cite">SA 1361 - T99 0373a24–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1361/vi/tue_sy-thang" target="_blank" rel="noopener">sa1361/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1361 - T99 0373a24–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1361/vi/tue_sy-thang" target="_blank" rel="noopener">sa1361/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1362 - Kinh Chim Bồ Câu (<span class="han">鴿鳥</span>)
@@ -144,7 +144,7 @@ Một ý nghĩ nhỏ về tấm vải đẹp cũng đủ kéo tâm ra khỏi vi�
 <p class="viet">Lúc ấy Tỳ-kheo kia tự nghĩ: ‘Kia cũng giác ngộ ta.’ Liền nói kệ:</p>
 <p class="viet">Phàm phu chứa pháp lành,<br>Cung kính nơi Tam bảo;<br>Khi thân hoại mạng chung,<br>Tinh thần, tâm an lạc.</p>
 <p class="viet">Sau khi Tỳ-kheo nói kệ xong, liền tỉnh ngộ, chuyên tâm tư duy, dứt trừ các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1362 - T99 0373b08–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1362/vi/tue_sy-thang" target="_blank" rel="noopener">sa1362/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1362 - T99 0373b08–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1362/vi/tue_sy-thang" target="_blank" rel="noopener">sa1362/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mỗi người đời nói kệ về điều mình mong; mỗi Tỳ-kheo đáp bằng cách đổi hướng mong cầu ấy sang Tam bảo, giới và giải thoát. Không ai bị chê trách, chỉ có một lựa chọn khác được đưa ra.

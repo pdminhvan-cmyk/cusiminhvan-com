@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ, kiết an cư ba tháng đầu mùa hạ xong, các Tỳ-kheo tập trung tại nhà ăn may y cho Thế Tôn. Bấy giờ có gia chủ Lê-sư-đạt-đa cùng Phú-lan-na, hai anh em đang chăm sóc ruộng nương ở trong đầm Lộc kính, nghe số đông các Tỳ-kheo ở tai nhà ăn may y cho Thế Tôn nói rằng: ‘Như Lai không bao lâu sau khi may y xong sẽ đắp y mang bát du hành trong nhân gian.’ Sau khi nghe xong bảo một người đàn ông rằng: ‘Nay người nên đến chỗ Thế Tôn xem Thế Tôn, nếu đã đi rồi, hãy nhanh chóng trở về báo cho ta hay.’</p>
 <p class="viet">Sau đó người đàn ông kia vâng lời dạy đến một chỗ kia, gặp Thế Tôn đang ra đi, liền vội vàng trở về báo cho Lê-sư-đạt-đa cùng Phú-lan-na là ‘Thế Tôn và đại chúng đang đến.’</p>
-<span class="kinh-cite">SA 860 - T99 0218c10–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 860 - T99 0218c10–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đón Phật và nỗi buồn chia xa - SA 860 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, lê sư đạt đa cập phú lan na vãng nghênh Thế Tôn. Thế Tôn dao kiến lê sư đạt đa cập phú lan na tùy lộ nhi lai, tức xuất lộ biên, phu ni-sư-đàn, chánh thân đoan tọa. Lê sư đạt đa cập phú lan na kê thủ Phật túc, thoái tọa nhất diện, bạch Phật ngôn: “Thế Tôn! Ngã kim tứ thể chi giải, tứ phương dịch vận, sở ức niệm sự, kim tất mê vong, hà thời đương phục đắc kiến Thế Tôn cập chư tri thức Tỳ-kheo? Thế Tôn kim xuất chí Câu-tát-la, tòng Câu-tát-la chí già thi, tòng già thi chí ma la, tòng ma la chí ma kiệt đà, tòng ma kiệt đà chí ương già, tòng ương già chí tu ma, tòng tu ma chí phân đà la, tòng phân đà la chí ca lăng già. Thị cố ngã kim cực sanh ưu khổ, hà thời đương phục đắc kiến Thế Tôn cập chư tri thức Tỳ-kheo?”</p>
 <p class="viet">Bấy giờ, Lê-sư-đạt-đa cùng Phú-lan-na đi nghinh đón Thế Tôn. Thế Tôn từ xa nhìn thấy Lê-sư-đạt-đa cùng Phú-lan-na theo con đường đang đi đến, liền ra ngoài lề đường trải tọa cụ, ngồi ngay thẳng. Lê-sư-đạt-đa cùng Phú-lan-na đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, hôm nay toàn thân thể con rã rời, bốn phương đổi dời; tất cả mọi ức niệm, nay đều mờ mịt quên hết, không biết lúc nào sẽ được gặp lại Phật cùng các Tỳ-kheo tri thức? Hôm nay Thế Tôn ra đi đến Câu-tát-la; từ Câu-tát-la đến Ca-thi; từ Ca-thi đến Ma-la; từ Ma-la đến Ma-kiệt-đà; từ Ma-kiệt-đà đến Ương-già, từ Ương-già đến Tu-ma; từ Tu-ma đến Phân-đà-la; từ Phân-đà-la đến Ca-lăng-già. Cho nên hôm nay con vô cùng khổ não, không biết lúc nào được gặp lại Thế Tôn cùng các Tỳ-kheo tri thức.”</p>
-<span class="kinh-cite">SA 860 - T99 0218c18–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 860 - T99 0218c18–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Gặp hay không gặp Như Lai, hãy tu sáu niệm - SA 860 ¶5</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo lê sư đạt đa cập phú lan na: “Nhữ kiến Như Lai cập bất kiến Như Lai, kiến chư tri thức Tỳ-kheo cập bất kiến, nhữ thả tùy thời tu tập lục niệm. Hà đẳng vi lục? Nhữ đương niệm Như Lai sự … …” quảng thuyết nãi chí “Niệm thiên. Nhiên kỳ trưởng giả! Tại gia hội náo, tại gia nhiễm trước; xuất gia không nhàn, nan khả tục nhân xử ư phi gia, nhất hướng tiên khiết, thuần nhất mãn tịnh, phạm hạnh thanh bạch.”</p>
 <p class="viet">Phật bảo Lê-sư-đạt-đa cùng Phú-lan-na:</p>
 <p class="viet">“Các người dù có gặp Như Lai hay chẳng gặp Như Lai, dù có gặp các Tỳ-kheo tri thức hay chẳng gặp, thì các người cũng nên tùy thời mà tu tập sáu niệm. Những gì là sáu niệm? Các người hãy niệm Như Lai sự, nói đầy đủ… cho đến niệm Thiên. Nhưng này các gia chủ! Vì tại gia thì rối rắm, tại gia thì đắm nhiễm. Còn xuất gia thì vô sự, nhàn nhã, nên khó cho người thế tục có thể sống không gia đình, một mực thanh khiết, hoàn toàn trong sạch, phạm hạnh thanh bạch.”</p>
-<span class="kinh-cite">SA 860 - T99 0218c29–0219a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 860 - T99 0218c29–0219a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giữ tâm khi chở các cung nữ - SA 860 ¶6-8</div><div class="kinh-body">
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Các thể nữ này vì muốn chiếm lòng vui thích của nhà vua nên mặc xiêm y lụa là sặc sỡ, trang điểm bằng anh lạc và các loại hương vi diệu. Lúc cùng dạo chơi con luôn luôn giữ ba điều: Một là điều khiển voi, sợ rằng lạc mất đường chính; hai tự giữ tâm mình, sợ rằng sẽ sanh ra đắm nhiễm; ba tự giữ gìn, sợ rằng sẽ bị rơi ngã. Bạch Thế Tôn, lúc bấy giờ, đối với các thể nữ của vua, con không giây phút nào là không chánh tư duy.”</p>
 <p class="viet">Phật bảo gia chủ:</p>
 <p class="viet">“Lành thay, lành thay! Có thể khéo giữ tâm mình.”</p>
-<span class="kinh-cite">SA 860 - T99 0219a06–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 860 - T99 0219a06–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tài sản chia sẻ, không kể là của mình - SA 860 ¶9-10</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những tài vật mà con có được ở tại gia, thường đem cúng dường cho Thế Tôn, cùng các Tỳ-kheo, Tỳ-kheo-ni và giúp đỡ cho Ưu-bà-tắc, Ưu-bà-di cùng chung thọ dụng, chứ không kể là của con.”</p>
 <p class="viet">Phật bảo gia chủ:</p>
 <p class="viet">“Lành thay, lành thay! Đối với của cải, gia chủ là người có tiền của giàu sang tột nhất tại nước Câu-tát-la, không ai có thể sánh bằng, mà không kể là của mình.”</p>
-<span class="kinh-cite">SA 860 - T99 0219a18–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 860 - T99 0219a18–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <div class="kinh"><div class="kinh-head">Phật thuyết pháp rồi ra về - SA 860 ¶11</div><div class="kinh-body">
 <p class="han">爾時，世尊為彼長者種種說法，示、教、照、喜，示、教、照、喜已，從座而去。</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn vì gia chủ này mà nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 860 - T99 0219a22–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 860 - T99 0219a22–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa860/vi/tue_sy-thang" target="_blank" rel="noopener">sa860/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

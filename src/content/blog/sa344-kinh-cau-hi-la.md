@@ -26,7 +26,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả Xá-lợi-phất, Tôn giả Ma-ha Câu-hi-la trụ Kỳ-xà-quật sơn. Thời, Tôn giả Ma-ha Câu-hi-la bô thời tùng thiền định khởi, nghệ Xá-lợi-phất sở, cộng tương khánh úy, cộng tương khánh úy dĩ, thoái tọa nhất diện, ngữ tôn giả Xá-lợi-phất:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất và Tôn giả Ma-ha Câu-hi-la đang ở tại núi Kỳ-xà-quật. Buổi chiều, sau khi từ thiền tịnh tỉnh giấc, Tôn giả Câu-hi-la đi đến chỗ Tôn giả Xá-lợi-phất, cùng nhau chào hỏi. Sau khi chào hỏi, ngồi lui qua một bên, nói với Tôn giả Xá-lợi-phất:</p>
-<span class="kinh-cite">SA 344 - T99 0094b03–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b03–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Câu hỏi: thế nào là có chánh kiến?
@@ -37,7 +37,7 @@ Câu-hi-la xin phép hỏi, Tôn giả Xá-lợi-phất nhận lời "nếu bi�
 <p class="han">多聞聖弟子於此法、律，成就何法，名為見具足，直見成就，成就於佛不壞淨，來入正法，得此正法，悟此正法？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đa văn thánh đệ tử ư thử pháp, luật, thành tựu hà pháp, danh vi kiến cụ túc, trực kiến thành tựu, thành tựu ư Phật bất hoại tịnh, lai nhập chính pháp, đắc thử chính pháp, ngộ thử chính pháp?</p>
 <p class="viet">Đa văn Thánh đệ tử, ở trong pháp luật này, thành tựu pháp nào để gọi là có đầy đủ chánh kiến, thành tựu được trực kiến; thành tựu bất hoại tín đối với Phật, thâm nhập Chánh pháp, đạt được Chánh pháp này, tỏ ngộ Chánh pháp này?</p>
-<span class="kinh-cite">SA 344 - T99 0094b09–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b09–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khuôn chung của năm lối vào
@@ -50,7 +50,7 @@ Khung **mở** mỗi lối: "biết như thật về X, biết như thật về 
 <p class="han">有。若多聞聖弟子於食如實知，食集、食滅、食滅道跡如實知。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu. Nhược đa văn thánh đệ tử ư thực như thật tri, thực tập, thực diệt, thực diệt đạo tích như thật tri.</p>
 <p class="viet">Có. Đa văn Thánh đệ tử biết như thật về thức ăn, biết như thật về sự tập khởi của thức ăn, về sự diệt tận của thức ăn, về con đường đưa đến sự diệt tận của thức ăn.</p>
-<span class="kinh-cite">SA 344 - T99 0094b27–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b27–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phần thứ tư của khung — **con đường** — ở lối nào cũng là một: [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/). Bản Hán kể đủ tám ngành ở lối thức ăn, các lối sau chỉ ghi "tám Thánh đạo như trên".
@@ -59,7 +59,7 @@ Phần thứ tư của khung — **con đường** — ở lối nào cũng là 
 <p class="han">云何食滅道跡如實知？謂八聖道——正見、正志、正語、正業、正命、正方便、正念、正定，是名食滅道跡，如是食滅道跡如實知。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà thực diệt đạo tích như thật tri? Vị bát thánh đạo—— chính kiến, chính chí, chính ngữ, chính nghiệp, chính mạng, chính phương tiện, chính niệm, chính định, thị danh thực diệt đạo tích, như thị thực diệt đạo tích như thật tri.</p>
 <p class="viet">Thế nào là biết như thật về con đường đưa đến sự diệt tận của thức ăn? Tám Thánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mệnh, chánh phương tiện, chánh niệm, chánh định; đó gọi là con đường đưa đến sự diệt tận của thức ăn. Biết như thật về con đường đưa đến sự diệt tận của thức ăn là như vậy.</p>
-<span class="kinh-cite">SA 344 - T99 0094c07–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094c07–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Khung **kết** mỗi lối là một câu điệp lặp: nhờ biết như thật như vậy, Thánh đệ tử "ở trong pháp luật này có đầy đủ chánh kiến, thành tựu trực kiến; thành tựu bất hoại tín đối với Phật, thâm nhập Chánh pháp, đạt được và tỏ ngộ Chánh pháp này". Dưới đây là câu kết của lối thứ nhất, làm mẫu cho cả năm lối.
@@ -68,7 +68,7 @@ Khung **kết** mỗi lối là một câu điệp lặp: nhờ biết như th�
 <p class="han">尊者摩訶拘絺羅！如是多聞聖弟子不善法如實知、不善根如實知、善法如實知、善根如實知，故於此法、律正見具足，直見成就，於佛不壞淨成就，來入正法，得此正法，悟此正法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Ma-ha Câu-hi-la! Như thị đa văn thánh đệ tử bất thiện pháp như thật tri, bất thiện căn như thật tri, thiện pháp như thật tri, thiện căn như thật tri, cố ư thử pháp, luật chính kiến cụ túc, trực kiến thành tựu, ư Phật bất hoại tịnh thành tựu, lai nhập chính pháp, đắc thử chính pháp, ngộ thử chính pháp.</p>
 <p class="viet">Này Tôn giả Ma-ha Câu-hi-la, như vậy, đa văn Thánh đệ tử biết như thật pháp bất thiện, biết như thật pháp thiện, biết như thật căn bất thiện, biết như thật về thiện pháp, biết như thật về thiện căn; cho nên ở trong pháp luật này, có đầy đủ chánh kiến, thành tựu trực kiến; thành tựu bất hoại tín đối với Phật, thâm nhập Chánh pháp, đạt được Chánh pháp này, tỏ ngộ Chánh pháp này.</p>
-<span class="kinh-cite">SA 344 - T99 0094b22–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b22–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Giữa hai lối là một câu **cầu nối** lặp lại: Câu-hi-la hỏi "thật chỉ có những pháp này, hay còn có pháp nào khác?", và Tôn giả Xá-lợi-phất lại mở thêm một lối mới.
@@ -77,7 +77,7 @@ Giữa hai lối là một câu **cầu nối** lặp lại: Câu-hi-la hỏi "t
 <p class="han">正有此等，更有餘耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chính hữu thử đẳng, cánh hữu dư da?</p>
 <p class="viet">Thật chỉ có những pháp này, hay ngoài ra còn có pháp nào khác?</p>
-<span class="kinh-cite">SA 344 - T99 0094b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Năm lối vào chánh kiến
@@ -98,7 +98,7 @@ Lối thứ nhất không theo khuôn "X – tập – diệt – đạo" mà h�
 <p class="viet">Thế nào là biết như thật bất thiện căn? Ba căn chẳng lành, tham là gốc (căn) chẳng lành, sân là gốc chẳng lành, si là gốc chẳng lành; đó gọi là bất thiện căn. Biết như thật bất thiện căn là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về thiện pháp? Các nghiệp lành của thân, miệng, ý; đó gọi là thiện pháp. Biết như thật về thiện pháp là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về thiện căn? Ba căn lành không tham, không sân, không si; đó gọi là ba thiêïn căn. Biết như thật về thiện căn là như vậy.</p>
-<span class="kinh-cite">SA 344 - T99 0094b12–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b12–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 2. Bốn loại thức ăn
@@ -111,7 +111,7 @@ Lối thứ nhất không theo khuôn "X – tập – diệt – đạo" mà h�
 <p class="viet">Thế nào là biết như thật về thức ăn? Có bốn loại thức ăn; đó là: Một là thức ăn nắm thô, hai là thức ăn tế xúc, ba là thức ăn bởi ý tư và bốn là thức ăn của thức; đó gọi là thức ăn. Biết như thật về thực là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về sự tập khởi của thức ăn? Khát ái đối với hữu tương lai, đi đôi với hỷ tham, tham đắm hệ lụy nơi này nơi kia; đó gọi là sự tập khởi của thức ăn. Biết như thật về sự tập khởi của thực là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về sự diệt tận của thức ăn? Khát ái đối với hữu tương lai, đi đôi với hỷ tham, tham đắm hệ lụy nơi này nơi kia, thảy đều dứt bỏ không còn sót, xả bỏ, nhả ra, đoạn tận, ly dục, diệt, tịch tĩnh; đó gọi là sự diệt tận của thức ăn. Biết như thật về sự diệt tận của thức ăn là như vậy.</p>
-<span class="kinh-cite">SA 344 - T99 0094b29–0094c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094b29–0094c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 3. Ba lậu hoặc
@@ -124,7 +124,7 @@ Lậu hoặc có **ba thứ**: **dục lậu, hữu lậu, vô minh lậu**. Kh�
 <p class="viet">Thế nào là biết như thật về lậu? Có ba thứ lậu: dục lậu, hữu lậu, vô minh lậu, đó gọi là lậu. Phải biết như thật về sự hiện hữu của lậu là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về sự tập khởi của lậu? Vô minh tập khởi là lậu tập khởi. Biết như thật về sự tập khởi của lậu là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về sự diệt tận của lậu? Vô minh diệt là lậu diệt. Biết như thật về sự diệt tận của lậu là như vậy.</p>
-<span class="kinh-cite">SA 344 - T99 0094c18–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0094c18–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 **Ghi chú lệch bản dịch (¶26).** Nguyên văn Hán Taishō ở lối này chép chữ <span class="han">病</span> (*bệnh*) chứ không phải <span class="han">漏</span> (*lậu*): "ba bệnh" là <span class="han">欲病、有病、無明病</span> (dục bệnh, hữu bệnh, vô minh bệnh). Đây gần như chắc chắn là chỗ chép khác (<span class="han">病</span> thế cho <span class="han">漏</span>) vì ba thứ được kể đúng là **ba lậu hoặc** (*āsava*) quen thuộc — dục lậu, hữu lậu, vô minh lậu — như bản Pāḷi tương đương MN9 (*kāmāsava, bhavāsava, avijjāsava*). Bản Việt của HT. Thích Đức Thắng dịch thẳng là "lậu"; khối trích giữ nguyên bản Việt, nêu ở đây để người đọc đối chiếu với nguyên văn Hán.
@@ -137,7 +137,7 @@ Lối thứ tư là trọn [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/). **Khổ** 
 <p class="han">云何苦如實知？謂生苦、老苦、病苦、死苦、恩愛別苦、怨憎會苦、所欲不得苦，如是略說五受陰苦，是名為苦，如是苦如實知。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà khổ như thật tri? Vị sinh khổ, lão khổ, bệnh khổ, tử khổ, ân ái biệt khổ, oán tăng hội khổ, sở dục bất đắc khổ, như thị lược thuyết ngũ thọ ấm khổ, thị danh vi khổ, như thị khổ như thật tri.</p>
 <p class="viet">Thế nào là biết như thật về khổ? Sanh khổ, già khổ, bệnh khổ, chết khổ, ái xa lìa là khổ, oán ghét gặp nhau là khổ, mong muốn không được là khổ. Như vậy, nói tóm, năm thọ ấm là khổ; đó gọi là khổ. Biết như thật về khổ là như vậy.</p>
-<span class="kinh-cite">SA 344 - T99 0095a01–a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0095a01–a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 5. Già chết và mười hai duyên khởi
@@ -149,7 +149,7 @@ Lối cuối đi vào guồng máy [duyên khởi](/tra-cuu/duyen-khoi/). Mở r
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị đa văn thánh đệ tử lão tử như thật tri, lão tử tập như thật tri, lão tử diệt như thật tri, lão tử diệt đạo tích như thật tri, như tiền phân biệt kinh thuyết. Vân hà lão tử tập như thật tri? Sinh tập thị lão tử tập, sinh diệt thị lão tử diệt, lão tử diệt đạo tích, vị bát chính đạo, như tiền thuyết, đa văn thánh đệ tử ư thử lão tử như thật tri, nãi chí lão tử diệt đạo tích như thật tri. Như thị thánh đệ tử ư ngã pháp, luật chính kiến cụ túc, trực kiến thành tựu, ư Phật bất hoại tịnh thành tựu, lai nhập chính pháp, đắc thử chính pháp, ngộ thử chính pháp.</p>
 <p class="viet">Còn có pháp khác. Đa văn Thánh đệ tử biết như thật về già chết, biết như thật về sự tập khởi của già chết, biết như thật về sự diệt tận của già chết, biết như thật về con đường đưa đến sự diệt tận của già chết. Như kinh Phân biệt đã nói ở trước.</p>
 <p class="viet">Thế nào là biết như thật về sự tập khởi của già chết? Sanh tập khởi thì già chết tập khởi, sanh diệt tận thì già chết diệt tận… Con đường đưa đến sự diệt tận của già chết là gồm tám Thánh đạo như trước đã nói. Đa văn Thánh đệ tử biết như thật đối với già chết này… cho đến, biết như thật về con đường đưa đến sự diệt tận của già chết. Như vậy Thánh đệ tử ở trong pháp luật này, có đầy đủ chánh kiến, thành tựu trực kiến; thành tựu bất hoại tín đối với Phật, thâm nhập Chánh pháp, đạt được Chánh pháp này, tỏ ngộ Chánh pháp này.</p>
-<span class="kinh-cite">SA 344 - T99 0095a16–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0095a16–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Rồi bản kinh **gom cả mười chi còn lại** — sanh, hữu, thủ, ái, thọ, xúc, lục nhập xứ, danh sắc, thức, hành — vào một câu "cũng vậy", và dừng lại kể đủ ở chi **hành**. Hành có **ba thứ**: thân hành, khẩu hành, ý hành; hành do **vô minh** làm duyên.
@@ -159,7 +159,7 @@ Rồi bản kinh **gom cả mười chi còn lại** — sanh, hữu, thủ, ái
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị sinh, hữu, thủ, ái, thọ, xúc, lục nhập xứ, danh sắc, thức, hành, thánh đệ tử ư hành như thật tri, hành tập, hành diệt, hành diệt đạo tích như thật tri. “Vân hà hành như thật tri? Hành hữu tam chủng—— thân hành, khẩu hành, ý hành, như thị hành như thật tri.</p>
 <p class="viet">Cũng vậy, đối với sanh, hữu, thủ, ái, thọ, xúc, lục nhập xứ, danh sắc, thức, hành. Thánh đệ tử biết như thật về hành, sự tập khởi của hành, sự diệt tận của hành, con đường đưa đến sự diệt tận của hành.</p>
 <p class="viet">Thế nào là biết như thật về hành? Hành có ba thứ: thân hành, khẩu hành và ý hành. Biết như thật về sự hiện hữu của hành là như vậy.</p>
-<span class="kinh-cite">SA 344 - T99 0095a23–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0095a23–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp năm lối vào
@@ -183,7 +183,7 @@ Câu-hi-la vẫn hỏi tiếp "chỉ có những pháp này, hay còn pháp nào
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma-ha Câu-hi-la! Nhữ hà vi trục, nhữ chung bất năng cứu cánh chư luận, đắc kỳ biên tế. Nhược thánh đệ tử đoạn trừ vô minh nhi sinh minh, hà tu cánh cầu?” Thời, nhị chính sĩ cộng luận nghĩa dĩ, các hoàn bản xứ.</p>
 <p class="viet">Tôn giả Ma-ha Câu-hi-la, thầy đuổi theo cái gì vậy, rốt cuộc rồi Thầy cũng không thể đến chỗ tột cùng của các luận thuyết, đạt đến biên tế của chúng được! Nếu Thánh đệ tử đã đoạn trừ vô minh và phát sanh minh trí, thì đâu cần tìm cầu gì nữa!</p>
 <p class="viet">Sau khi đàm đạo xong, hai vị Chánh sĩ mỗi người trở về trú xứ của mình.</p>
-<span class="kinh-cite">SA 344 - T99 0095b06–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 344 - T99 0095b06–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Khi ấy, có thị giả là Tỳ-kheo La-đà.</p>
 <p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
 <p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là ma. Đối với thọ, tưởng, hành, thức, hoặc quá khứ, hoặc là vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là ma.</p>
-<span class="kinh-cite">SA 124 - T99 0040b20–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 124 - T99 0040b20–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp: vô thường, khổ, không phải ngã - SA 124 ¶3-4</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy ngã chăng?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 124 - T99 0040b20–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 124 - T99 0040b20–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nhàm chán nên giải thoát - SA 124 ¶5-6</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thọ, tưởng, hành, thức diệc phục như thị. Thị cố, la đà! Đa văn thánh đệ tử ư sắc sanh yếm, ư thọ, tưởng, hành, thức sanh yếm, yếm cố bất lạc, bất lạc cố giải thoát, giải thoát tri kiến: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Cho nên này La-đà, đa văn Thánh đệ tử, đối với sắc sanh tâm nhàm chán; và đối với thọ, tưởng, hành, thức sanh tâm nhàm chán. Vì đã nhàm chán nên không thích, vì đã không thích nên giải thoát và giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 124 - T99 0040b29–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 124 - T99 0040b29–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, la đà Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 124 - T99 0040c04–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 124 - T99 0040c04–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

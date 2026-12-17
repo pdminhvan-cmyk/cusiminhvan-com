@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong hang núi Kỳ-xà-quật, tại thành Vương xá.</p>
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt:</p>
 <p class="viet">“Có Sa-môn, Bà-la-môn thấy như vầy, nói như vầy: ‘Không có nhân, không có duyên cho sự vô trí, vô kiến, của chúng sanh. Không nhân, không duyên cho trí kiến của chúng sanh.’ Như đã nói đầy đủ… cho đến vương tử Vô Úy, sau khi nghe những gì Đức Phật đã dạy, hoan hỷ, tùy hỷ, cúi đầu lễ dưới chân Phật, rồi lui.</p>
-<span class="kinh-cite">SA 712 - T99 0191a12–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa712/vi/tue_sy-thang" target="_blank" rel="noopener">sa712/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 712 - T99 0191a12–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa712/vi/tue_sy-thang" target="_blank" rel="noopener">sa712/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA713 - Kinh Chuyển Thú (<span class="han">轉趣</span>)
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sân nhuế có tướng sân nhuế. Nếu sân nhuế cùng với tướng sân nhuế, tức là triền cái, chẳng phải trí, chẳng phải đẳng giác, không chuyển đến Niết-bàn. Có thùy, có miên; thùy này, miên này tức là triền cái, chẳng phải trí, chẳng phải đẳng giác, không chuyển hướng đến Niết-bàn. Có trạo cử, có hối tiếc; trạo cử này, hối tiếc này tức là cái, chẳng phải trí, chẳng phải đẳng giác, không chuyển hướng đến Niết-bàn. Có nghi pháp thiện, có nghi pháp bất thiện; nghi pháp thiện này, nghi pháp bất thiện này tức là cái, chẳng phải trí, chẳng phải đẳng giác, không chuyển hướng đến Niết-bàn. Đó gọi là năm cái nói mười.</p>
 <p class="viet">“Bảy Giác phần nói là mười bốn là những gì? Có tâm an trú chánh niệm nơi pháp bên trong, có tâm an trú chánh niệm nói pháp bên ngoài. Niệm trụ pháp bên trong này chỉ cho Niệm giác phần, là trí, là đẳng giác, có thể chuyển hướng đến Niết-bàn; niệm trụ pháp bên ngoài này cũng chỉ cho Niệm giác phần, là trí, là đẳng giác, có thể chuyển hướng hướng đến Niết-bàn. Có tuyển trạch pháp thiện, tuyển trạch pháp chẳng thiện. Tuyển trạch pháp thiện kia là chỉ cho Trạch pháp giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn; tuyển trạch pháp chẳng thiện kia cũng chỉ cho Trạch pháp giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Có tinh tấn để đoạn pháp bất thiện, có tinh tấn để nuôi lớn pháp thiện. Tinh tấn để đoạn trừ pháp bất thiện kia là chỉ cho Tinh tấn giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Tinh tấn để nuôi lớn pháp thiện kia cũng chỉ cho Tinh tấn giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Có hỷ, có hỷ xứ. Hỷ này là Hỷ giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Hỷ xứ này cũng là Hỷ giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Có thân khinh an, có tâm khinh an. Thân khinh an này là Khinh an giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn; tâm khinh an này cũng là Khinh an giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Có định, có tướng định. Định này chỉ cho Định giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn; tướng định này cũng chỉ cho Định giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Có xả pháp thiện, có xả pháp bất thiện. Xả pháp thiện này chỉ cho Xả giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn; xả pháp bất thiện này cũng chỉ cho Xả giác phần, là trí, là đẳng giác, có thể chuyển đến Niết-bàn. Đó gọi là bảy Giác phần nói là mười bốn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 713 - T99 0191a18–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa713/vi/tue_sy-thang" target="_blank" rel="noopener">sa713/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 713 - T99 0191a18–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa713/vi/tue_sy-thang" target="_blank" rel="noopener">sa713/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt viết các Tỳ-kheo "vào thành Vương xá khất thực", trong khi bản Hán ghi 入舍衛城 (vào thành Xá-vệ), và câu sau của chính bản Việt cũng ghi "vào thành Xá-vệ khất thực". Bài giữ nguyên văn; nên hiểu là thành Xá-vệ. Điểm khác biệt Phật chỉ ra không nằm ở tên gọi mà ở sự hiểu sâu: mỗi triền cái, mỗi giác chi đều có hai mặt cần nhận ra.
@@ -90,7 +90,7 @@ Ghi chú bản dịch: bản Việt viết các Tỳ-kheo "vào thành Vương x
 <p class="viet">“Hoặc khi tâm điệu cử sanh khởi; nếu tâm điệu cử, do dự, thì nên tu Khinh an giác phần, Định giác phần, Xả giác phần. Vì sao? Vì khi tâm điệu cử sanh khởi; nếu tâm điệu cử, do dự, thì bằng các pháp này mà có thể khiến cho an trụ bên trong, nhất tâm nhiếp trì. Thí như lửa đang cháy, muốn cho nó tắt, chỉ cần cho than tro vào, thì lửa này sẽ tắt.</p>
 <p class="viet">“Như vậy, này các Tỳ-kheo, nếu tâm điệu cử, do dự, mà tu Trạch pháp giác phần, Tinh tấn giác phần, Hỷ giác phần thì không đúng thời; nếu tu Khinh an, Định, Xả giác phần thì tự nó mới đúng thời. Vì các pháp này khiến cho an trụ bên trong, nhất tâm, nhiếp trì. Niệm giác phần thì hỗ trợ cho tất cả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 714 - T99 0191c16–0192a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa714/vi/tue_sy-thang" target="_blank" rel="noopener">sa714/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 714 - T99 0191c16–0192a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa714/vi/tue_sy-thang" target="_blank" rel="noopener">sa714/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là lời khuyên rất thực tế: không có một cách tu đúng cho mọi lúc. Mệt mỏi, chán nản mà cố ngồi yên thì càng đờ đẫn; bồn chồn mà cố gắng thêm thì càng rối. Phải nhìn tâm mình trước rồi mới chọn cách điều chỉnh.
@@ -128,7 +128,7 @@ Ghi chú bản dịch: bản Việt viết các Tỳ-kheo "vào thành Vương x
 <p class="viet">“Những gì là thức ăn của Định giác phần? Tư duy về bốn Thiền, Định giác phần chưa sanh, khiến cho sanh khởi, Định giác phần đã sanh rồi, thì tái sanh khiến cho tăng rộng. Đó gọi là thức ăn của Định giác phần.</p>
 <p class="viet">“Những gì là thức ăn của Xả giác phần? Gồm có ba giới. Những gì là ba? Đó là đoạn giới, vô dục giới, diệt giới; tư duy về chúng, Xả giác phần chưa sanh khiến cho sanh khởi; Xả giác phần đã sanh rồi, thì tái sanh khiến cho tăng rộng. Đó gọi là thức ăn của Xả giác phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 715 - T99 0192a26–0193a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0192a26–0193a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Như thân phải nhờ thức ăn mới tồn tại, năm triền cái và bảy giác phần cũng có thức ăn nuôi lớn. Kinh lần lượt chỉ thức ăn khiến triền cái chưa sanh thì sanh, đã sanh thì tăng, và thức ăn khiến từng giác phần sanh khởi, tăng rộng; hiểu điều đó là biết nên nuôi cái gì, bỏ đói cái gì.
@@ -144,7 +144,7 @@ Như thân phải nhờ thức ăn mới tồn tại, năm triền cái và bả
 <p class="viet">“Ta không thấy một pháp nào có thể khiến cho pháp ác bất thiện chưa sanh thì không sanh; đã sanh rồi, khiến cho đoạn; pháp thiện chưa sanh, thì khiến sanh; đã sanh rồi, thì cho tái sanh khiến tăng rộng. Đó là tư duy chân chánh.</p>
 <p class="viet">“Này Tỳ-kheo, tư duy chân chánh thì tham dục cái chưa sanh, sẽ khiến không sanh; đã sanh rồi, khiến cho nó dứt. Sân nhuế, thùy miên, trạo hối, nghi cái chưa sanh, khiến không sanh; đã sanh rồi, khiến dứt. Niệm giác phần chưa sanh, khiến cho sanh; sanh rồi, cho tái sanh khiến tăng rộng; Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần chưa sanh, khiến cho sanh; đã sanh rồi, thì tái sanh khiến cho tăng rộng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 716 - T99 0193a09–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa716/vi/tue_sy-thang" target="_blank" rel="noopener">sa716/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 716 - T99 0193a09–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa716/vi/tue_sy-thang" target="_blank" rel="noopener">sa716/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: ở đoạn nói về không chánh tư duy, bản Hán đang dùng ghi các giác phần từ trạch pháp đến xả "未生令生，已生者重生令增廣" (chưa sanh thì sanh, đã sanh thì tăng), trái với ý toàn đoạn; bản Việt dịch theo ý "chưa sanh không cho sanh, đã sanh khiến giảm". Bài giữ nguyên văn cả hai.
@@ -160,7 +160,7 @@ Ghi chú bản dịch: ở đoạn nói về không chánh tư duy, bản Hán �
 <p class="viet">“Này các Tỳ-kheo, Ta không thấy một pháp nào, mà pháp ác bất thiện chưa sanh, khiến không sanh, đã sanh rồi, khiến nó dứt; khi pháp thiện chưa sanh, khiến sanh, đã sanh rồi, thì tái sanh khiến tăng rộng. Đó là thiện tri thức, thiện bạn đảng, thiện tùy tùng.</p>
 <p class="viet">“Với thiện tri thức, thiện bạn đảng, thiện tùy tùng, tham dục cái chưa sanh, thì không cho sanh; đã sanh rồi, thì khiến cho diệt đi; sân nhuế, thùy miên, trạo hối, nghi cái chưa sanh, thì khiến cho không sanh, đã sanh rồi, thì khiến dứt. Niệm giác phần chưa sanh, thì khiến sanh, đã sanh rồi, thì tái sanh khiến tăng rộng; Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần khi chưa sanh, thì khiến sanh, đã sanh rồi, thì tái sanh khiến chúng tăng rộng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 717 - T99 0193a27–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa717/vi/tue_sy-thang" target="_blank" rel="noopener">sa717/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 717 - T99 0193a27–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa717/vi/tue_sy-thang" target="_blank" rel="noopener">sa717/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chọn bạn là chọn môi trường cho tâm. Kinh không bảo xa lánh ai, mà nhắc rằng người mình thường ở bên sẽ nuôi lớn điều gì trong lòng mình.

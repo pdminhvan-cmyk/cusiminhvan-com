@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lạ thay, Tôn giả Đại Mục-kiền-liên! Hôm nay Tôn giả trụ trong tịch diẹât chánh thọ, tôi không nghe tiếng thở của Tôn giả.”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên trả lời:</p>
 <p class="viet">“Đó không phải là tịch diệt chánh thọ mà chỉ an trụ thô chánh thọ. Thưa Tôn giả Xá-lợi-phất, đêm nay tôi đã hầu chuyện với Đức Thế Tôn.”</p>
-<span class="kinh-cite">SA 503 - T99 0132c09–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 503 - T99 0132c09–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hầu chuyện Thế Tôn từ xa - SA 503 ¶5-7</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa Tôn giả Đại Mục-kiền-liên, Thế Tôn đang trú tại vườn Cấp cô độc, nước Xá-vệ, cách đây rất xa, làm sao cùng nói chuyện? Hiện tại Tôn giả đang ở Trúc viên, vậy làm sao hầu chuyện? Hay là Tôn giả đã dùng sức thần thông để đến chỗ Thế Tôn, hay Thế Tôn đã dùng sức thần thông đến chỗ Tôn giả?”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên nói với Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Tôi không dùng sức thần thông đến chỗ Đức Thế Tôn và Thế Tôn cũng không dùng thần thông để đến chỗ tôi. Nhưng đối với những lời Phật ở trong thành Vương xá, nước Xá-vệ, tôi vẫn nghe được; vì Thế Tôn và tôi đều có thiên nhãn và thiên nhĩ, nên tôi có thể hỏi Thế Tôn, được nói là ân cần tinh tấn. Thế nào là ân cần tinh tấn? Thế Tôn trả lời tôi: ‘Này Đại Mục-kiền-liên, ban ngày nếu Tỳ-kheo nào đi kinh hành hay ngồi thiền, bằng pháp không chướng ngại, mà tự tịnh tâm mình. Đầu hôm hoặc ngồi hay đi kinh hành, bằng pháp không chướng ngại, mà tự tịnh tâm mình. Vào giữa đêm ra khỏi phòng, rửa chân, trở vào nằm nghiêng sang hông bên phải, hai chân xếp lên nhau, cột niệm vào tướng sáng, chánh niệm, chánh trí, nghĩ muốn trỗi dậy. Đến cuối đêm, thức dậy từ từ, hoặc ngồi hay đi kinh hành, bằng pháp không chướng ngại, mà tự tịnh tâm mình. Này Đại Mục-kiền-liên, đó gọi là Tỳ-kheo ân cần tinh tấn.’”</p>
-<span class="kinh-cite">SA 503 - T99 0132c16–0133a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 503 - T99 0132c16–0133a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đá nhỏ cùng màu với núi - SA 503 ¶8-11</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả Đại Mục-kiền-liên thật là có sức thần thông lớn, sức công đức lớn, an tọa mà ngồi. Tôi cũng có sức lớn, được cùng ở chung với Tôn giả. Thưa Tôn giả Đại Mục-kiền-liên, ví như núi lớn có người cầm một hòn đá nhỏ ném vào, đá cùng màu vị với núi. Tôi cũng như vậy, được cùng với sức lớn, đức lớn của Tôn giả, ngồi cùng chỗ ngồi. Cũng như vật đẹp đẽ tươi tốt của thế gian được mọi người tôn trọng; đức lớn, sức lớn của Tôn giả Đại Mục-kiền-liên, cũng được những người phạm hạnh cung kính tôn trọng. Nếu ai được gặp Tôn giả Đại Mục-kiền-liên, qua lại kết giao, cung kính cúng dường, người ấy được ích lớn. Nay tôi được cùng Tôn giả Đại Mục-kiền-liên kết giao qua lại, cũng được thiện lợi.”</p>
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên nói với Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Nay tôi được cùng với bậc Đại trí, Đại đức Xá-lợi-phất ngồi cùng chỗ ngồi, cũng giống như cầm hòn đá nhỏ ném vào núi lớn, thì đá cùng màu với núi. Tôi cũng như vậy, được cùng với Tôn giả Xá-lợi-phất ngồi cùng chỗ ngồi và làm bạn nhau.”</p>
-<span class="kinh-cite">SA 503 - T99 0133a02–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 503 - T99 0133a02–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士共論議已，各從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ cộng luận nghị dĩ, các tòng tọa khởi nhi khứ.</p>
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ giã về chỗ của mình.</p>
-<span class="kinh-cite">SA 503 - T99 0133a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 503 - T99 0133a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa503/vi/tue_sy-thang" target="_blank" rel="noopener">sa503/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

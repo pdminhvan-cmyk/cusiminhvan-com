@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nay được an lạc.”</p>
 <p class="viet">Tôn giả Phú-lân-ni lại thưa:</p>
 <p class="viet">“Bạch Thế Tôn, Tôn giả Bạt-ca-lê ở tinh xá Kim-sư đau nặng nằm liệt giường, muốn gặp Thế Tôn. Nhưng sức yếu không thể tự đi đến chỗ Thế Tôn được. Lành thay, xin Thế Tôn thương xót, thỉnh Ngài đến tinh xá Kim-sư.”</p>
-<span class="kinh-cite">SA 1265 - T99 0346b08–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0346b08–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đến thăm - SA 1265 ¶6-10</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bạt-ca-lê bạch Phật:</p>
 <p class="viet">Nói đầy đủ như kinh Tỳ-kheo Xoa-ma ở trước.</p>
 <p class="viet">“Bạch Thế Tôn, thân con đau khổ quá chịu không nổi, muốn tìm dao tự sát, không thích sống khổ.”</p>
-<span class="kinh-cite">SA 1265 - T99 0346b21–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0346b21–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm uẩn vô thường, không đáng tham - SA 1265 ¶11-14</div><div class="kinh-body">
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đối với thọ, tưởng, hành, thức cũng nói như vậy.</p>
 <p class="viet">Phật bảo Bạt-ca-lê:</p>
 <p class="viet">“Nếu đối với thân kia không có gì đáng tham, đáng ham muốn, thì mạng chung tốt lành, đời sau cũng tốt lành.”</p>
-<span class="kinh-cite">SA 1265 - T99 0346b29–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0346b29–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hai vị trời báo tin - SA 1265 ¶15-19</div><div class="kinh-body">
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vị trời thứ hai thưa:</p>
 <p class="viet">“Tôn giả Bạt-ca-lê kia đã được giải thoát bằng sự giải thoát khéo léo.”</p>
 <p class="viet">Thưa những lời này xong cả hai cúi đầu lễ chân Phật, rồi biến mất.</p>
-<span class="kinh-cite">SA 1265 - T99 0346c07–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0346c07–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật sai Tỳ-kheo đến nhắn lời - SA 1265 ¶20-24</div><div class="kinh-body">
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông hãy đến chỗ Tỳ-kheo Bạt-ca-lê nói với Bạt-ca-lê rằng đêm qua có hai vị trời đến chỗ Ta cúi đầu đảnh lễ, đứng lui qua một bên thưa với Ta rằng: ‘Tôn giả Bạt-ca-lê bị khốn khổ vì bệnh tật, nên tư duy đến sự giải thoát, muốn cầm dao tự sát, không thích sống lâu nữa.’Vị trời thứ hai thưa: ‘Tôn giả Bạt-ca-lê kia đã được giải thoát bằng sự giải thoát khéo léo.’ Thưa những lời này xong liền biến mất. Đó là những lời của chư Thiên. Như Lai cũng nói lại với ông là, ông đối với thân này chớ khởi ham muốn thì mạng chung tốt lành, đời sau cũng sẽ tốt lành.”</p>
 <p class="viet">Bấy giờ, Tỳ-kheo kia vâng lời Thế Tôn, rồi đến phòng Bạt-ca-lê, tinh xá Kim-sư. Lúc ấy Bạt-ca-lê nói với người nuôi bệnh rằng:</p>
 <p class="viet">“Các vị hãy mang giường dây tới và khiêng giùm thân tôi ra đặt ngoài cổng tinh xá. Tôi muốn cầm dao tự sát, không thích sống lâu.”</p>
-<span class="kinh-cite">SA 1265 - T99 0346c15–0347a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0346c15–0347a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bạt-ca-lê nghe lời Phật - SA 1265 ¶25-39</div><div class="kinh-body">
@@ -126,7 +126,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả, Đại Sư khéo biết rõ điều cần biết, khéo thấy rõ điều cần thấy, hai vị Thiên kia cũng khéo biết rõ điều cần biết, khéo thấy rõ điều cần thấy. Nhưng hôm nay, tôi đối với sắc thân này là vô thường, quyết định không còn nghi ngờ. Vô thường là khổ, quyết định không còn nghi ngờ. Vô thường, khổ là pháp biến dịch, đối với chúng không gì đáng tham, không có gì đáng muốn, đã quyết định không còn nghi ngờ. Đối với thọ, tưởng, hành, thức cũng lại như vậy. Nhưng hôm nay tôi bệnh tật đau đớn vẫn bám theo thân. Tôi dùng dao tự sát, không thích sống lâu.”</p>
 <p class="viet">Nói rồi liền cầm dao tự sát. Bấy giờ vị Tỳ-kheo sứ giả cung dưỡng thi thể Bạt-ca-lê xong trở về chỗ Phật, cúi đầu lễ sát chân, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con đã đem lời dạy của Thế Tôn nói lại cho Tôn giả Bạt-ca-lê, Tôn giả nói rằng: ‘Đại Sư đã khéo biết rõ điều cần biết, khéo thấy rõ điều cần thấy. Hai vị Thiên tử kia cũng khéo biết rõ điều cần biết, khéo thấy rõ điều cần thấy.’ … nói đầy đủ cho đếncầm dao tự sát.”</p>
-<span class="kinh-cite">SA 1265 - T99 0347a03–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0347a03–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thần thức không sở trú - SA 1265 ¶40-45</div><div class="kinh-body">
@@ -144,7 +144,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật lại bảo các Tỳ-kheo:</p>
 <p class="viet">“Thiện nam tử Bạt-ca-lê, với thần thức không sở trú mà cầm dao tự sát.”</p>
 <p class="viet">Bấy giờ, Thế Tôn vì Bạt-ca-lê nói lời thọ ký đệ nhất.</p>
-<span class="kinh-cite">SA 1265 - T99 0347b02–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0347b02–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -153,7 +153,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1265 - T99 0347b12–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1265 - T99 0347b12–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1265/vi/tue_sy-thang" target="_blank" rel="noopener">sa1265/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

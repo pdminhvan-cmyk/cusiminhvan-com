@@ -48,7 +48,7 @@ Kinh mở đầu bằng lời Phật nói với A-nan về Ưu-ba-quật-đa, r�
 <p class="viet">Khi ấy, Thế Tôn đang khởi tâm thế tục. Bấy giờ, Thiên đế Thích và bốn Đại Thiên vương biết tâm niệm của Phật, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân, ngồi lui qua một bên.</p>
 <p class="viet">Bấy giờ, Thế Tôn bảo Thiên đế Thích và Tứ thiên vương:</p>
 <p class="viet">“Như Lai không còn bao lâu sẽ ở nơi Vô dư Niết-bàn mà vào Bát-niết-bàn. Sau khi Ta vào Bát-niết-bàn, các ông nên hộ trì Chánh pháp.”</p>
-<span class="kinh-cite">SA 640 - T99 0177b15–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0177b15–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Bốn vua ác và vua Nan Đương
@@ -70,7 +70,7 @@ Phật giao cho bốn Thiên vương hộ trì bốn phương, rồi kể cảnh
 <p class="viet">“Bấy giờ, có vị Thiên thần báo rằng:</p>
 <p class="viet">“–Đại vương nên lập Nan Đương lên làm vua, thì mới có đủ khả năng hàng phục bốn vua ác kia.”</p>
 <p class="viet">“Lúc ấy vua Ma-nhân-đà-la-tây-na vâng lời dạy của Thiên thần, liền nhường vương vị cho con, lấy hạt minh châu trong búi tóc, đặt lên đầu con mình. Tập hợp các đại thần, dùng nước thơm rưới lên đỉnh đầu con. Triệu tập những người con sanh cùng ngày của năm trăm đại thần, thân mặc giáp trụ, theo vua ra trận, đã chiến thắng và giết hại tất cả những người của bốn vua ác kia, làm vua cõi Diêm-phù-đề, cai trị nước Câu-diệm-di.”</p>
-<span class="kinh-cite">SA 640 - T99 0177c02–0178a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0177c02–0178a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Hai người xuất gia: vị Tam tạng và vị A-la-hán
@@ -84,7 +84,7 @@ Kinh giới thiệu hai nhân vật của đoạn kết: một người học r�
 <p class="viet">“Tại nước Ba-liên-phất, sẽ có Bà-la-môn tên là A-kỳ-ni-đạt-đa, thông đạt kinh luận Tỳ-đà. Bà-la-môn này sẽ cưới vợ, sau đó có chúng sanh trung ấm sẽ đến làm con. Lúc vào thai mẹ, người mẹ rất thích luận nghị cùng người. Bà-la-môn này liền hỏi các ông tướng. Thầy tướng trả lời rằng: ‘Vì chúng sanh ở trong thai này sẽ thông đạt tất cả các luận thuyết, cho nên khiến người mẹ sanh ra tâm ưa thích luận nghị với người như vậy.’ Như vậy, khi đủ ngày tháng, ra khỏi thai mẹ, trở thành một đồng tử thông đạt tất cả các thứ kinh luận. Thường dùng kinh luận để truyền dạy cho năm trăm người con Bà-la-môn; ngoài ra còn đem các thứ luận khác truyền dạy cho mọi người; dùng y phương dạy cho người học thuốc, nên có rất nhiều đệ tử như vậy. Vì có rất nhiều đệ tử nên gọi là ‘Đệ Tử’. Sau đó cầu xin cha mẹ đi xuất gia học đạo. Cho đến khi cha mẹ đã chấp thuận ông xuất gia, ông liền xuất gia học đạo ở trong pháp của Ta, thông đạt ba tạng, thường khéo thuyết pháp, nói năng biện tài lưu loát, thu phục rất nhiều quyến thuộc.”</p>
 <p class="viet">Lại nữa, Thế Tôn bảo Tứ đại Thiên vương:</p>
 <p class="viet">“Trong ấp Ba-liên-phất này sẽ có đại thương chủ tên là Tu-đà-na, có chúng sanh trung ấm đến nhập thai mẹ. Chúng sanh kia khi vào thai mẹ, khiến cho người mẹ chất trực, nhu hòa, không có tâm niệm tà, các căn trầm lặng. Bấy giờ thương chủ liền hỏi các ông tướng. Thầy tướng trả lời rằng: ‘Vì chúng sanh ở trong thai cực kỳ lương thiện cho nên khiến cho người mẹ như vậy,… cho đến các căn trầm lặng.’ Đến khi đủ ngày tháng, đồng tử ra đời, đặt tên là Tu-la-tha; theo năm tháng trưởng thành. Cho đến một hôm đồng tử bộc bạch cùng cha mẹ, cầu xin xuất gia học đạo, cha mẹ đều đồng lòng. Đồng tử này xuất gia học đạo ở trong pháp của Ta, luôn nỗ lực siêng năng tu tập đạo nghiệp, chứng đắc lậu tận, chứng quả A-la-hán. Song ít học, ít muốn, biết đủ và ít biết. Luôn luôn sống nơi núi rừng, núi có tên là Kiền-đà-ma-la.</p>
-<span class="kinh-cite">SA 640 - T99 0178a02–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0178a02–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Cúng dường đầy đủ, tu hành sa sút
@@ -109,7 +109,7 @@ Vua Nan Đương nghe pháp, phát nguyện cúng dường Tăng chúng mười 
 <p class="viet">Như pháp Phật đã dạy,<br>Dấu hiệu pháp tiêu mất,<br>Người nay ắt đã thấy,<br>Bị người trí khinh miệt.</p>
 <p class="viet">Hiện tượng này đã hiện,<br>Biển Chánh pháp Mâu-ni<br>Không bao lâu khô cạn,<br>Nay Chánh pháp ít thấy;<br>Kẻ ác còn đến diệt,<br>Hủy hoại Chánh pháp ta.</p>
 <p class="viet">“Bấy giờ, các loài Trời, Rồng, Thần đều lấy làm buồn, không còn ủng hộ các Tỳ-kheo nữa và cùng tuyên bố: ‘Pháp Phật sau bảy ngày nữa sẽ bị diệt tận.’ Họ cùng nhau thương khóc kêu gào và bảo nhau: ‘Đến ngày Tỳ-kheo thuyết giới họ cùng nhau đấu tranh, Chánh pháp Như Lai vì vậy mà bị tiêu diệt.’ Chư Thiên khóc lóc bi thương như vậy.</p>
-<span class="kinh-cite">SA 640 - T99 0178a27–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0178a27–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đoạn này là trọng tâm của kinh: chư Thiên than rằng chánh pháp mất vì "Tỳ-kheo thuyết giới họ cùng nhau đấu tranh", chứ không phải vì kẻ thù bên ngoài.
@@ -147,7 +147,7 @@ Năm trăm Ưu-bà-tắc khuyên can, rồi đến ngày mười lăm thuyết g
 <p class="viet">Pháp hội tuyệt từ nay;<br>Cờ pháp không thấy nữa.<br>Chân pháp không đi lại.</p>
 <p class="viet">Giới luật nghi mất luôn;<br>Đèn pháp không còn chiếu;<br>Bánh xe pháp không chuyển.<br>Cửa cam lộ bít kín.</p>
 <p class="viet">Pháp sư không ở đời,<br>Người thiện nói diệu đạo;<br>Chúng sanh không biết thiện,<br>Không khác nào dã thú.</p>
-<span class="kinh-cite">SA 640 - T99 0178c12–0179b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0178c12–0179b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. Phật mẫu Ma-da than khóc và chuỗi giết hại
@@ -174,7 +174,7 @@ Bà Ma-da (mẹ Phật) than khóc, rồi một cơn giận khởi lên trong ch
 <p class="viet">Bấy giờ, đệ tử của vị A-la-hán, thấy người đệ tử Thượng tọa kia sát hại thầy mình, không kiềm được cơn tức giận nên giết vị Tam tạng. Lúc này, chư Thiên và loài Người đều bi thương kêu khóc: ‘Than ôi, khổ thay! Chánh pháp Như Lai hiện tại không còn nữa.’ Chợt cõi đất chấn rung động sáu cách, vô lượng chúng sanh sầu não cực độ, kêu gào khóc lóc: ‘Than ôi! Ngày nay Chánh pháp không còn hiện hữu ở đời.’ Than xong những lời này rồi mọi người giải tán.</p>
 <p class="viet">“Bấy giờ, năm trăm Ưu-bà-tắc nước Câu-diệm-di nghe những lời này xong, đi vào chùa, đưa tay vỗ đầu, khóc lớn cao tiếng: ‘Than ôi! Như Lai thương xót thế gian, cứu giúp quần sanh không kể loài to lớn hay vi tế. Ai có thể vì chúng con mà nói nghĩa pháp? Từ nay Trời, Người không thể nào giải thoát được nữa. Chúng sanh ngày nay vẫn còn ở trong bóng tối, không có người dẫn đường; luôn luôn huân tập các thói ác và lấy đây làm vui thích như các loài dã thú mà không chịu nghe diệu pháp của Mâu-ni, để rồi khi thân hoại mạng chung đọa vào ba đường giống như sao rụng. Từ nay về sau người đời không còn nhớ đến trí tuệ tam-muội tịch tĩnh, pháp vi diệu thập lực.’</p>
 <p class="viet">“Bấy giờ, vua Câu-diệm-di nghe các Tỳ-kheo giết hại chân nhân A-la-hán và Pháp sư Tam tạng, sanh lòng buồn thương, hãi hùng than thở ngồi im. Lúc ấy, bọn tà kiến tranh nhau đánh phá tháp miếu và hãm hại Tỳ-kheo, từ đó pháp Phật tan tác chóng tàn.”</p>
-<span class="kinh-cite">SA 640 - T99 0179b10–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0179b10–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Hãy tinh tấn hộ trì chánh pháp
@@ -187,7 +187,7 @@ Phật kết lại với Đế Thích, bốn Thiên vương, chư Thiên và ng�
 <p class="viet">Bấy giờ, Đức Thế Tôn, bảo Thích Đề-hoàn Nhân, bốn Đại Thiên vương, chư Thiên và Người đời:</p>
 <p class="viet">“Sau khi Ta diệt độ, dấu hiệu diệt tận của pháp như trên đã nói. Cho nên, hiện tại các ông không thể không nỗ lực tinh tấn hộ trì Chánh pháp, để còn mãi tại thế gian.”</p>
 <p class="viet">Lúc ấy chư Thiên và loài Người, sau khi nghe những gì Đức Phật đã dạy, mọi người đều tỏ ra thương cảm, dùng tay lau nước mắt, đảnh lễ dưới chân Phật, rồi mọi người tự rút lui.</p>
-<span class="kinh-cite">SA 640 - T99 0179c28–0180a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 640 - T99 0179c28–0180a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa640/vi/tue_sy-thang" target="_blank" rel="noopener">sa640/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đọc kỹ sẽ thấy điểm then chốt không phải bốn vua ác mà là đoạn sau khi được cúng dường đầy đủ: người tu "hý luận cho hết ngày, nằm ngủ suốt đêm". Sự sung túc thiếu tỉnh thức làm hỏng điều quý giá nhất. Bài học này đúng với mọi tập thể, không riêng chùa chiền.

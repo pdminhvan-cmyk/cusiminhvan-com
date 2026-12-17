@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1287 - T99 0354c07–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1287/vi/tue_sy-thang" target="_blank" rel="noopener">sa1287/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1287 - T99 0354c07–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1287/vi/tue_sy-thang" target="_blank" rel="noopener">sa1287/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1288 - Kinh Xan Tham (<span class="han">慳貪</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1288 - T99 0354c21–0355a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1288/vi/tue_sy-thang" target="_blank" rel="noopener">sa1288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1288 - T99 0354c21–0355a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1288/vi/tue_sy-thang" target="_blank" rel="noopener">sa1288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bố thí ít mà từ đồng tiền lương thiện, với tâm trong sạch, quý hơn một bữa tiệc từ thiện lớn được tài trợ bằng tiền bóc lột. Giá trị nằm ở cách có được và tấm lòng cho đi.
@@ -105,7 +105,7 @@ Bố thí ít mà từ đồng tiền lương thiện, với tâm trong sạch, 
 <p class="viet">Tâm trụ dục kiêu mạn,<br>Không thể tự điều phục;<br>Không được định, tam-muội,<br>Chánh thọ của Mâu-ni.</p>
 <p class="viet">Một mình ở rừng núi,<br>Tâm kia thường phóng dật;<br>Với quân ma chết kia,<br>Không qua được bờ kia.</p>
 <p class="viet">Sau khi tám Thiên tử sơn thần kia tán thán xong, đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1289 - T99 0355a20–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1289/vi/tue_sy-thang" target="_blank" rel="noopener">sa1289/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1289 - T99 0355a20–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1289/vi/tue_sy-thang" target="_blank" rel="noopener">sa1289/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1290 - Kinh Đại Địa (<span class="han">大地</span>)
@@ -121,7 +121,7 @@ Bố thí ít mà từ đồng tiền lương thiện, với tâm trong sạch, 
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1290 - T99 0355c06–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1290/vi/tue_sy-thang" target="_blank" rel="noopener">sa1290/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1290 - T99 0355c06–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1290/vi/tue_sy-thang" target="_blank" rel="noopener">sa1290/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1291 - Kinh Lửa Không Thiêu (<span class="han">火不燒</span>)
@@ -139,7 +139,7 @@ Bố thí ít mà từ đồng tiền lương thiện, với tâm trong sạch, 
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1291 - T99 0355c20–0356a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1291/vi/tue_sy-thang" target="_blank" rel="noopener">sa1291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1291 - T99 0355c20–0356a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1291/vi/tue_sy-thang" target="_blank" rel="noopener">sa1291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu thứ ba của kệ hỏi trong bản Hán là 水災壞大地 (nạn nước phá đại địa), bản Việt là "Nạn lửa thiêu đại địa". Bài giữ nguyên văn bản Việt.
@@ -158,7 +158,7 @@ Ghi chú bản dịch: câu thứ ba của kệ hỏi trong bản Hán là 水�
 <p class="viet">Bấy giờ Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1292 - T99 0356a10–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1292/vi/tue_sy-thang" target="_blank" rel="noopener">sa1292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1292 - T99 0356a10–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1292/vi/tue_sy-thang" target="_blank" rel="noopener">sa1292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1293 - Kinh Rất Khó (<span class="han">甚能</span>)
@@ -176,7 +176,7 @@ Ghi chú bản dịch: câu thứ ba của kệ hỏi trong bản Hán là 水�
 <p class="viet">Bấy giờ, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1293 - T99 0356a26–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1293/vi/tue_sy-thang" target="_blank" rel="noopener">sa1293/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1293 - T99 0356a26–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1293/vi/tue_sy-thang" target="_blank" rel="noopener">sa1293/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

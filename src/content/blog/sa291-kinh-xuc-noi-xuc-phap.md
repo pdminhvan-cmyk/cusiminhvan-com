@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, có một Tỳ-kheo từ chỗ ngồi đứng dậy, sửa lại y phục, cúi đầu lễ dưới chân Phật, chắp tay bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, pháp nội xúc được nói, con đã bắt nắm rồi.”</p>
 <p class="viet">Lúc Tỳ-kheo này ở trước Phật tự mình xác nhận như vậy, nhưng dù là như vậy Thế Tôn vẫn tỏ vẻ không hài lòng. Bấy giờ, Tôn giả A-nan đang đứng phía sau cầm quạt hầu Phật. Phật bảo A-nan:</p>
-<span class="kinh-cite">SA 291 - T99 0082a29–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 291 - T99 0082a29–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan thỉnh Phật giảng - SA 291 ¶6-8</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nay thật đúng lúc, cúi xin Thế Tôn vì các Tỳ-kheo mà nói về nội xúc pháp trong pháp luật của Hiền thánh. Các Tỳ-kheo nghe xong sẽ lãnh thọ, thực hành.”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Này, A-nan, lành thay! Các Tỳ-kheo hãy lắng nghe, suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 291 - T99 0082b04–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 291 - T99 0082b04–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khổ do ức-ba-đề, ức-ba-đề do ái - SA 291 ¶9-10</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Thiện tai! Đế thính, đương vị nhữ thuyết. Thử chư Tỳ-kheo thủ nội xúc pháp, ưng như thị tư duy: ‘Nhược chúng sanh sở hữu chủng chủng chúng khổ sanh, thử khổ hà nhân, hà tập, hà sanh, hà xúc?’ Tác như thị thủ thời, đương tri thử khổ ức ba đề nhân, ức ba đề tập, ức ba đề sanh, ức ba đề chuyển. “Phục thứ, Tỳ-kheo nội xúc pháp, hựu ức ba đề hà nhân, hà tập, hà sanh, hà xúc? Bỉ thủ thời đương phục tri ức ba đề ái nhân, ái tập, ái sanh, ái xúc. “Phục thứ, Tỳ-kheo thủ nội xúc pháp, đương phục tri ái hà nhân, hà tập, hà sanh, hà xúc. Như thị thủ thời đương tri thế gian sở niệm đế chánh chi sắc, ư bỉ ái sanh nhi sanh, hệ nhi hệ, trú nhi trú.</p>
 <p class="viet">“Này các Tỳ-kheo, khi nắm bắt nội xúc pháp, nên tư duy như vầy: ‘Có nhiều loại khổ khác nhau của chúng sanh; khổ này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Lúc nắm bắt như vậy, nên biết cái khổ này do nhân là ức-ba-đề, tập là ức-ba-đề, sanh bởi ức-ba-đề, chuyển hiện ức-ba-đề.’</p>
 <p class="viet">“Lại nữa, này các Tỳ-kheo, với nội xúc pháp, lại nữa, ức-ba-đề do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì chuyển hiện? Vị ấy, trong khi nắm bắt, biết rằng, ức-ba-đề do ái là nhân, ái là tập, do ái mà sanh, do ái mà chuyển hiện. Lại nữa này các Tỳ-kheo, khi nắm bắt nội xúc pháp, nên biết ái do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì chuyển hiện? Khi nắm như vậy, thì nên biết rằng sắc được thế gian quan niệm là đẹp đẽ; ở nơi sắc này, ái sanh khi sanh nơi đó, ái hệ lụy khi hệ lụy nơi đó, ái cư trú khi cư trú nơi đó.</p>
-<span class="kinh-cite">SA 291 - T99 0082b08–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 291 - T99 0082b08–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thấy sắc là thường: uống nước có độc - SA 291 ¶11-12</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược chư sa-môn, Bà-la-môn ư thế gian sở niệm đế chánh chi sắc, tác thường tưởng, hằng tưởng, an ẩn tưởng, vô bệnh tưởng, ngã tưởng, ngã sở tưởng nhi kiến, tắc ư thử sắc ái tăng trưởng; ái tăng trưởng dĩ, ức ba đề tăng trưởng, ức ba đề tăng trưởng dĩ, khổ tăng trưởng; khổ tăng trưởng dĩ, tắc bất giải thoát sanh, lão, bệnh, tử, ưu, bi, não, khổ, ngã thuyết bỉ bất giải thoát khổ. Thí như lộ trắc thanh lương trì thủy, hương vị cụ túc, hữu nhân dĩ độc trước trung, dương xuân chi nguyệt, chư hành lộ giả phong nhiệt khát bức, cạnh lai dục ẩm. Hữu nhân ngữ ngôn: ‘Sĩ phu! Thử thị thanh lương, sắc hương vị cụ túc, nhiên trung hữu độc, nhữ đẳng vật ẩm. Nhược đương ẩm giả, hoặc lệnh nhữ tử, hoặc cận tử khổ. Nhi bỉ khát giả bất tín nhi ẩm, tuy đắc mỹ vị, tu du hoặc tử, hoặc cận tử khổ.’ Như thị, sa-môn Bà-la-môn kiến thế gian khả niệm đoan chính chi sắc, tác thường kiến, hằng kiến, an ẩn kiến, vô bệnh kiến, ngã, ngã sở kiến, nãi chí bất đắc giải thoát sanh, lão, bệnh, tử, ưu, bi, não, khổ.</p>
 <p class="viet">“Nếu các Sa-môn, Bà-la-môn nào, đối với sắc được thế gian quan niệm là đẹp đẽ, mà khởi tưởng là thường, tưởng là hằng, tưởng an ổn, tưởng không bệnh; tưởng là ngã, là ngã sở, thì ở nơi sắc này ái càng tăng trưởng. Khi ái đã tăng trưởng thì ức-ba-đề tăng trưởng; ức-ba-đề tăng trưởng thì khổ tăng trưởng. Nếu khổ tăng trưởng thì chắc chắn sẽ không giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não. Ta nói người này đối với khổ không giải thoát.</p>
 <p class="viet">“Ví như ao nước trong mát ở bên đường, đầy đủ hương vị, có người lén lấy chất độc bỏ vào ao. Tháng nắng mùa xuân, người đi đường bị gió nóng làm bức khát, tranh nhau muốn đến uống nước. Có người nói rằng: ‘Này các anh, đây là ao nước trong mát, đầy đủ hương vị sắc màu, nhưng trong ấy có chất độc, các anh chớ uống; nếu uống vào các anh sẽ chết, hoặc sẽ bị khổ như sắp chết.’ Những người khát nước này không tin lời, cứ uống; tuy được vị ngon, nhưng trong chốc lát lại bị chết, hoặc bị khổ đến gần chết. Cũng vậy, các Sa-môn, Bà-la-môn nào, đối với sắc được thế gian quan niệm là đẹp đẽ, mà khởi tưởng là thường, tưởng là hằng, tưởng an ổn, tưởng không bệnh; tưởng là ngã, là ngã sở, (chi tiết như trên, cho đến) sẽ không giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.</p>
-<span class="kinh-cite">SA 291 - T99 0082b17–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 291 - T99 0082b17–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán sắc như bệnh: biết độc mà nhịn khát - SA 291 ¶13-16</div><div class="kinh-body">
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ví như bên đường có ao nước trong mát, đầy đủ hương vị, có kẻ lén dùng chất độc bỏ vào trong nước. Tháng nắng mùa xuân, người đi đường bị gió nóng làm bức khát, tranh nhau muốn đến uống nước. Có người nói rằng: ‘Này các anh, đây là ao nước trong mát, đầy đủ hương vị sắc màu, nhưng trong ấy có chất độc, các anh chớ uống; nếu uống vào các anh sẽ chết, hoặc sẽ bị khổ như sắp chết.’ Những người kia nghĩ thầm: ‘Nước này có chất độc, nếu ta uống vào thì sẽ chết, hoặc bị khổ đến gần chết. Thôi ta cố chịu khát, ăn đỡ cơm khô, không dám uống nước.’</p>
 <p class="viet">“Cũng như vậy, Sa-môn, Bà-la-môn nào đối với sắc được thế gian quan niệm là đẹp đẽ, mà quán sát như bệnh, như ung nhọt, như gai nhọn, như giết hại, là vô thường, khổ, không, vô ngã, cho đến… sẽ giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.</p>
 <p class="viet">“Vì vậy, này A-nan, đối với pháp này thấy như vậy, nghe như vậy, cảm nhận như vậy, nhận thức như vậy; đối với quá khứ, hiện tại, vị lai, cũng theo như đạo lý này nên quán sát như vậy.”</p>
-<span class="kinh-cite">SA 291 - T99 0082c02–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 291 - T99 0082c02–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 291 - T99 0082c16–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 291 - T99 0082c16–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa291/vi/tue_sy-thang" target="_blank" rel="noopener">sa291/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

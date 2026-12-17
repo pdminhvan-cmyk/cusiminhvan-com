@@ -26,7 +26,7 @@ Kinh số 485 thuộc quyển 17 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ vua Bình-sa đi đến chỗ Tôn giả Ưu-đà-di, cúi đầu đảnh lễ, rồi ngồi lui qua một bên, bạch Tôn giả Ưu-đà-di:</p>
-<span class="kinh-cite">SA 485 - T99 0123c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0123c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Hai thọ hay ba thọ?
@@ -42,7 +42,7 @@ Kinh số 485 thuộc quyển 17 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">“Nói ba lần như vậy.”</p>
 <p class="viet">Tôn giả Ưu-đà-di không thể xác lập ba thọ với vua và vua cũng không thể xác lập hai thọ. Cả hai cùng đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên. Bấy giờ, Tôn giả Ưu-đà-di bạch lại với Phật những sự việc trên một cách đầy đủ:</p>
 <p class="viet">“Con cũng không thể xác lập được ba thọ và vua cũng không thể xác lập được hai thọ; nên nay chúng con cùng đến hỏi Thế Tôn, xin quyết định nghĩa này, là có mấy thọ?”</p>
-<span class="kinh-cite">SA 485 - T99 0123c22–0124a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0123c22–0124a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Từ một thọ đến một trăm lẻ tám thọ
@@ -62,7 +62,7 @@ Kinh số 485 thuộc quyển 17 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">“Thế nào là ba mươi sáu thọ? Hỷ y sáu tham trước, hỷ y sáu ly tham; ưu y sáu tham trước, ưu y sáu ly tham; xả y sáu tham trước, xả sáu ly tham. Đó gọi là ba mươi sáu thọ.</p>
 <p class="viet">“Thế nào là một trăm lẻ tám thọ? Ba mươi sáu thọ quá khứ, ba mươi sáu thọ vị lai và ba mươi sáu thọ hiện tại. Đó gọi là một trăm lẻ tám thọ.</p>
 <p class="viet">“Thế nào là vô lượng thọ? Như nói thọ này, thọ kia v.v… Này Tỳ-kheo, như vậy gọi là vô lượng thọ.</p>
-<span class="kinh-cite">SA 485 - T99 0124a04–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0124a04–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hiểu đúng thì không tranh luận - SA 485 ¶17-18</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Kinh số 485 thuộc quyển 17 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ưu-đà-di! Ngã như thị chủng chủng thuyết thọ như thực nghĩa, thế gian bất giải, cố nhi cộng tránh luận, cộng tương vi phản, chung cánh bất đắc ngã pháp, luật trung chân thực chi nghĩa dĩ tự chỉ tức. Ưu-đà-di! Nhược ư ngã thử sở thuyết chủng chủng thọ nghĩa, như thực giải tri giả, bất khởi tránh luận, cộng tương vi phản, khởi, vị khởi tránh năng dĩ pháp, luật chỉ lệnh hưu tức.</p>
 <p class="viet">“Này Ưu-đà-di, Ta bằng nhiều hình thức như vậy nói như thật nghĩa của thọ. Thế gian không hiểu, nên tranh luận và mâu thuẫn chống trái nhau, trọn không nắm được nghĩa chân thật trong pháp luật của Ta, để tự dừng lại.</p>
 <p class="viet">“Này Ưu-đà-di, nếu đối với nghĩa của nhiều loại thọ mà Ta đã nói đây, hiểu biết như thật, thì không khởi tranh luận và mâu thuẫn chống trái nhau. Với tranh luận đã khởi lên hay chưa khởi lên, có thể bằng pháp luật này mà ngăn ngừa, khiến cho nó đình chỉ.</p>
-<span class="kinh-cite">SA 485 - T99 0124a22–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0124a22–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Những tầng lạc thù thắng
@@ -81,14 +81,14 @@ Kinh số 485 thuộc quyển 17 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="viet">“Nhưng này Ưu-đà-di, có hai thọ: thọ dục và thọ ly dục. Thế nào là thọ dục? Thọ do nhân duyên năm công đức của dục sanh ra, đó gọi là thọ dục. Thế nào là thọ ly dục? Tỳ-kheo ly dục và pháp ác bất thiện, có giác, có quán, có hỷ lạc phát sanh do viễn ly, thành tựu và an trụ Sơ thiền, đó gọi là thọ ly dục.</p>
 <p class="viet">“Nếu có người nói: ‘Chúng sanh nương vào Sơ thiền này, chỉ có đây là lạc, ngoài ra không còn gì khác.’ Điều này không đúng. Vì sao? Vì còn có cái lạc thù thắng hơn cái lạc này. Đó là gì? Tỳ-kheo lìa có giác, lìa có quán, nội tĩnh, có hỷ lạc do định sanh, thành tựu và an trụ Nhị thiền; đó gọi là lạc thù thắng. Như vậy, cho đến, Phi tưởng phi phi tưởng nhập xứ, càng lên càng thù thắng hơn.</p>
 <p class="viet">“Nếu có người nói: ‘Chỉ có những xứ này, cho đến, Phi tưởng phi phi tưởng là cực lạc, không còn chỗ nào khác.’ Như vậy cũng lại không đúng. Vì sao? Vì còn có cái lạc thù thắng hơn những nơi này nữa. Đó là gì? Tỳ-kheo vượt qua tất cả Phi tưởng phi phi tưởng nhập xứ, tưởng thọ diệt, tự thân tác chứng thành tựu; đó là cái lạc thù thắng hơn cái lạc trên.</p>
-<span class="kinh-cite">SA 485 - T99 0124a27–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0124a27–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời đáp ngoại đạo và bốn loại lạc - SA 485 ¶22</div><div class="kinh-body">
 <p class="han">「若有異學出家作是說言：『沙門釋種子唯說想受滅，名為至樂。』此所不應。所以者何？應當語言：『此非世尊所說受樂數，世尊說受樂數者，如說。』「優陀夷！有四種樂。何等為四？謂離欲樂、遠離樂、寂滅樂、菩提樂。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược hữu dị học xuất gia tác thị thuyết ngôn: ‘Sa-môn thích chủng tử duy thuyết tưởng thọ diệt, danh vi chí lạc.’ Thử sở bất ưng. Sở dĩ giả hà? Ưng đương ngữ ngôn: ‘Thử phi Thế Tôn sở thuyết thọ lạc số, Thế Tôn thuyết thọ lạc số giả, như thuyết.’ “Ưu-đà-di! Hữu tứ chủng lạc. Hà đẳng vi tứ? Vị ly dục lạc, viễn ly lạc, tịch diệt lạc, bồ-đề lạc.”</p>
 <p class="viet">“Nếu có kẻ xuất gia dị học nói: ‘Sa-môn Thích tử chỉ nói đến tưởng thọ diệt và cho là đã đến chỗ tận cùng của lạc’, điều này không đúng. Vì sao? Vì đây không phải là danh nghĩa thọ lạc mà Thế Tôn đã nói. Danh nghĩa thọ lạc mà Thế Tôn nói là, như nói: ‘Này Ưu-đà-di, có bốn thứ lạc. Những gì là bốn? Đó là lạc ly dục, lạc viễn ly, lạc tịch diệt và lạc Bồ-đề.’”</p>
-<span class="kinh-cite">SA 485 - T99 0124b11–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0124b11–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -97,7 +97,7 @@ Kinh số 485 thuộc quyển 17 [Tạp A-hàm](/blog/category/kinh-dien/) (Tais
 <p class="han">佛說此經已，尊者優陀夷及瓶沙王聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả Ưu-đà-di cập bình sa vương văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Ưu-đà-di và vua Bình-sa nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 485 - T99 0124b16–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 485 - T99 0124b16–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

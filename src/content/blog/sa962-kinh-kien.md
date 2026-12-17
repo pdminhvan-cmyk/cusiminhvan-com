@@ -28,7 +28,7 @@ Người đến hỏi là **du sĩ họ Bà-sa** (<span class="han">婆蹉種出
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, bà tha chủng xuất gia lai nghệ Phật sở, dữ Thế Tôn diện tương vấn tấn, vấn tấn dĩ, thoái tọa nhất diện, bạch Phật ngôn:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ có xuất gia họ Bà-sa, đến chỗ Phật, cùng nhau thăm hỏi, thăm hỏi xong, ngồi lui qua một bên, bạch Phật rằng:</p>
-<span class="kinh-cite">SA 962 - T99 0245b27–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245b27–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa962-lua-v1.webp" alt="Minh hoạ: du sĩ họ Bà-sa ngồi đối diện Đức Phật bên một ngọn lửa nhỏ đốt bằng cỏ và củi đang lụi dần, trong vườn Trúc thành Vương Xá lúc chiều muộn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -42,7 +42,7 @@ Bà-sa mở đầu bằng một mệnh đề quen thuộc của các học phái
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Cù-đàm! Vân hà Cù-đàm tác như thị kiến, như thị thuyết: ‘Thế gian thường, thử thị chân thật, dư tắc hư vọng.’ Da?” Phật cáo bà tha chủng xuất gia: “Ngã bất tác như thị kiến, như thị thuyết: ‘Thế gian thường, thị tắc chân thật, dư tắc hư vọng.’”</p>
 <p class="viet">“Thưa Cù-đàm, thế nào, Cù-đàm có thấy như vầy, có nói như vầy: ‘Thế gian thường, đây là chân thật, ngoài ra là hư vọng.’?”</p>
 <p class="viet">“Ta không thấy như vầy, không nói như vầy: ‘Thế gian thường, đó là chân thật, ngoài ra là hư vọng.’?”</p>
-<span class="kinh-cite">SA 962 - T99 0245b28–0245c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245b28–0245c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tiếp đó Bà-sa gộp một lượt toàn bộ các mệnh đề còn lại; Thế Tôn vẫn đáp một câu "Ta không thấy, không nói như vậy" cho đến vế cuối.
@@ -52,7 +52,7 @@ Tiếp đó Bà-sa gộp một lượt toàn bộ các mệnh đề còn lại; 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Cù-đàm tác như thị kiến, như thị thuyết: ‘Thế gian vô thường, thường vô thường, phi thường phi vô thường, hữu biên, vô biên, biên vô biên, phi biên phi vô biên, mạng tức thị thân, mạng dị thân dị, Như Lai hữu hậu tử, vô hậu tử, hữu vô hậu tử, phi hữu phi vô hậu tử.’?” Phật cáo bà tha chủng xuất gia: “Ngã bất tác như thị kiến, như thị thuyết, nãi chí phi hữu phi vô hậu tử.”</p>
 <p class="viet">“Thế nào, thưa Cù-đàm, có thấy như vầy, có nói như vầy: ‘Thế gian vô thường, vừa thường, vừa vô thường; chẳng phải thường, chẳng phải vô thường; có biên, không biên; vừa biên, vừa vô biên; chẳng phải biên, chẳng phải vô biên; mạng tức là thân; mạng khác, thân khác; Như Lai, sau khi chết có còn, sau khi chết không còn; sau khi chết vừa có, vừa không; sau khi chết chẳng phải có, chẳng phải không’?”</p>
 <p class="viet">“Ta không thấy như vầy, không nói như vầy: … cho đến sau khi chết chẳng phải có, chẳng phải không.”</p>
-<span class="kinh-cite">SA 962 - T99 0245c03–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c03–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Gom lại, bản Hán nêu đủ **mười bốn kiến giải** — nhiều hơn mười câu của bản Pāḷi [MN72](/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/) ở chỗ với "thế gian" và "biên", nó khai triển thành bốn vế (tứ cú: phải, trái, vừa phải vừa trái, không phải không trái). Đây chính là nhóm câu hỏi **[vô ký](/tra-cuu/vo-ky/)** — những điều Thế Tôn không xác quyết:
@@ -84,7 +84,7 @@ Nghe cùng một câu đáp lặp lại, Bà-sa hỏi thẳng: các kiến giả
 <p class="han">爾時，婆蹉種出家白佛言：「瞿曇！於此見，見何等過患，而於此諸見，一切不說？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, bà tha chủng xuất gia bạch Phật ngôn: “Cù-đàm! Ư thử kiến, kiến hà đẳng quá hoạn, nhi ư thử chư kiến, nhất thiết bất thuyết?”</p>
 <p class="viet">“Thưa Cù-đàm, những kiến giải này có những sai lầm nào, mà đối với tất cả những kiến giải này Ngài không ký thuyết?”</p>
-<span class="kinh-cite">SA 962 - T99 0245c08–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c08–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thế Tôn trả lời bằng một chuỗi tên gọi cái hại của tà kiến: ôm giữ "thế gian thường" là **kiến giải điên đảo**, kiến giải do quán sát, dao động, cấu nhiễm, kết sử; là khổ, là ngại, là não, là nhiệt; bị **kiến kết trói buộc**, khiến phàm phu ngu si trong đời vị lai chịu sanh, già, bệnh, chết, ưu, bi, khổ, não. Với phần còn lại cũng vậy.
@@ -93,14 +93,14 @@ Thế Tôn trả lời bằng một chuỗi tên gọi cái hại của tà ki�
 <p class="han">佛告婆蹉種出家：「若作是見，世間常，此則真實，餘則虛妄者，此是倒見、此是觀察見、此是動搖見、此是垢污見、此是結見，是苦、是閡、是惱、是熱，見結所繫，愚癡無聞凡夫於未來世，生、老、病、死、憂、悲、惱、苦生。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo bà tha chủng xuất gia: “Nhược tác thị kiến, thế gian thường, thử tắc chân thật, dư tắc hư vọng giả, thử thị đảo kiến, thử thị quán sát kiến, thử thị động diêu kiến, thử thị cấu ô kiến, thử thị kết kiến, thị khổ, thị ngại, thị não, thị nhiệt, kiến kết sở hệ, ngu si vô văn phàm phu ư vị lai thế, sinh, lão, bệnh, tử, ưu, bi, não, khổ sinh.</p>
 <p class="viet">“Nếu thấy như vầy: ‘Thế gian thường, đó là chân thật, ngoài ra đều là hư vọng,’ thì đó là kiến giải điên đảo, là kiến giải do quán sát, là kiến giải dao động, là kiến giải cấu nhiễm, là kiến giải kết sử, là khổ, là ngại, là não, là nhiệt, bị kiến kết trói buộc; phàm phu ngu si không học ở đời vị lai sẽ bị sanh, già, bệnh, chết, ưu, bi, khổ, não sanh.</p>
-<span class="kinh-cite">SA 962 - T99 0245c10–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c10–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các kiến giải còn lại cũng vậy - SA 962 ¶8</div><div class="kinh-body">
 <p class="han">婆蹉種出家！若作是見，世間無常、常無常、非常非無常，有邊、無邊、邊無邊、非有邊非無邊，是命是身、命異身異，如來有後死、無後死、有無後死、非有非無後死。此是倒見，乃至憂、悲、惱、苦生。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà tha chủng xuất gia! Nhược tác thị kiến, thế gian vô thường, thường vô thường, phi thường phi vô thường, hữu biên, vô biên, biên vô biên, phi hữu biên phi vô biên, thị mạng thị thân, mạng dị thân dị, Như Lai hữu hậu tử, vô hậu tử, hữu vô hậu tử, phi hữu phi vô hậu tử. Thử thị đảo kiến, nãi chí ưu, bi, não, khổ sinh.”</p>
 <p class="viet">“Này Bà-sa xuất gia, nếu thấy như vầy: ‘Thế gian vô thường; vừa thường, vừa vô thường; chẳng phải thường, chẳng phải vô thường; có biên, không có biên; vừa biên, vừa vô biên; chẳng phải có biên, chẳng phải không biên; là mạng là thân; mạng khác thân khác; Như Lai, sau khi chết có còn, sau khi chết không còn; sau khi chết vừa có vừa không; sau khi chết chẳng phải có, chẳng phải không’, đó là đảo kiến, … cho đến ưu, bi, khổ, não sanh.”</p>
-<span class="kinh-cite">SA 962 - T99 0245c15–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c15–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm cần nhớ: Thế Tôn **không** bác các mệnh đề ấy bằng cách khẳng định mệnh đề ngược lại. Cả hai vế của mỗi cặp đều bị gác lại — kể cả "Như Lai sau khi chết không còn" (đoạn kiến) — nên không thể đọc kinh này thành lời dạy về sự hư vô.
@@ -114,7 +114,7 @@ Bà-sa hỏi tiếp, vậy chính Thế Tôn **thấy** gì. Đây là chỗ b�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà tha chủng xuất gia bạch Phật: “Cù-đàm! Hà sở kiến?” Phật cáo bà tha chủng xuất gia: “Như Lai sở kiến dĩ tất. Bà tha chủng xuất gia! Nhiên Như Lai kiến, vị kiến thử khổ thánh đế, thử khổ tập thánh đế, thử khổ diệt thánh đế, thử khổ diệt đạo tích thánh đế; tác như thị tri, như thị kiến dĩ, ư nhất thiết kiến, nhất thiết thọ, nhất thiết sinh, nhất thiết ngã, ngã sở kiến, ngã mạn hệ trước sử, đoạn diệt, tịch tĩnh, thanh lương, chân thật, như thị đẳng giải thoát. Tỳ-kheo! Sinh giả bất nhiên, bất sinh diệc bất nhiên.”</p>
 <p class="viet">“Thưa Cù-đàm, sở kiến của Ngài thế nào?”</p>
 <p class="viet">“Sở kiến của Như Lai đã hoàn toàn dứt hết. Này Bà-sa xuất gia, nhưng Như Lai thấy là thấy rằng ‘Đây là Khổ Thánh đế; đây là Khổ tập Thánh đế, sự diệt tận của Khổ diệt Thánh đế, đây là Khổ diệt đạo Thánh đế.’ Sau khi biết như vậy, thấy như vậy rồi, đối với tất cả kiến, tất cả thọ, tất cả sanh, tất cả kiến chấp về ngã, ngã sở, ngã mạn kết sử, đều khiến cho đoạn diệt, tịch tịnh, mát mẻ, chân thật. Đối với Tỳ-kheo giải thoát tất cả như vậy, sanh không đúng, không sanh cũng không đúng.”</p>
-<span class="kinh-cite">SA 962 - T99 0245c19–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c19–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chỗ này đáng để đối chiếu với bản Pāḷi: ở [MN72](/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/#như-lai-có-tri-kiến-nào-không), khi được hỏi câu tương tự, Thế Tôn nói điều Như Lai **đã thấy** là sự sanh và diệt của [năm uẩn](/tra-cuu/ngu-uan/) (sắc, thọ, tưởng, hành, thức). Bản Hán thì gói cái thấy ấy vào công thức **Bốn Thánh đế**. Hai lối diễn đạt chỉ về một chỗ: thấy suốt Khổ và con đường diệt Khổ, rồi buông.
@@ -127,7 +127,7 @@ Câu "sanh không đúng, không sanh cũng không đúng" khiến Bà-sa khó h
 <p class="han">婆蹉白佛：「瞿曇！何故說言生者不然？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà tha bạch Phật: “Cù-đàm! Hà cố thuyết ngôn sinh giả bất nhiên?</p>
 <p class="viet">“Thưa Cù-đàm, vì sao nói, sanh không đúng?”</p>
-<span class="kinh-cite">SA 962 - T99 0245c26–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c26–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thế Tôn không giảng lý thuyết mà đặt lại câu hỏi. Ngài hỏi: nếu có người đốt một ngọn lửa trước mặt Bà-sa, ông có thấy lửa cháy không; khi lửa tắt, ông có thấy nó tắt không?
@@ -136,7 +136,7 @@ Thế Tôn không giảng lý thuyết mà đặt lại câu hỏi. Ngài hỏi:
 <p class="han">佛告婆蹉：「我今問汝，隨意答我。婆蹉！猶如有人於汝前然火，汝見火然不？即於汝前火滅，汝見火滅不？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo bà tha: “Ngã kim vấn nhữ, tùy ý đáp ngã. Bà tha! Do như hữu nhân ư nhữ tiền nhiên hỏa, nhữ kiến hỏa nhiên bất? Tức ư nhữ tiền hỏa diệt, nhữ kiến hỏa diệt bất?”</p>
 <p class="viet">“Bây giờ, Ta hỏi ông, cứ tùy ý mà trả lời cho Ta. Này Ba-sa, giống như có người đốt lửa trước ông, ông có thấy lửa cháy không? Ngay đó dập tắt lửa trước ông, ông có thấy lửa tắt không?”</p>
-<span class="kinh-cite">SA 962 - T99 0245c27–c30 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c27–c30 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Rồi Ngài hỏi tiếp: nếu có người hỏi ngọn lửa vừa cháy đó nay **đi về phương nào** — Đông, Tây, Nam hay Bắc — thì Bà-sa trả lời ra sao? Bà-sa đáp ngay rằng câu hỏi ấy đặt sai: lửa cháy là nhờ **nhân duyên củi và cỏ**; khi không thêm củi thì lửa tắt, vĩnh viễn không khởi lại, nên nói nó đi về phương nào là **không đúng**.
@@ -148,7 +148,7 @@ Rồi Ngài hỏi tiếp: nếu có người hỏi ngọn lửa vừa cháy đó
 <p class="han">婆蹉白佛：「瞿曇！若有來作如是問者，我當作如是答：『若有於我前然火，薪草因緣故然，若不增薪，火則永滅，不復更起，東方、南方、西方、北方去者，是則不然。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà tha bạch Phật: “Cù-đàm! Nhược hữu lai tác như thị vấn giả, ngã đương tác như thị đáp: ‘Nhược hữu ư ngã tiền nhiên hỏa, tân thảo nhân duyên cố nhiên, nhược bất tăng tân, hỏa tắc vĩnh diệt, bất phục cánh khởi, đông phương, nam phương, tây phương, bắc phương khứ giả, thị tắc bất nhiên.’”</p>
 <p class="viet">“Thưa Cù-đàm, nếu có người nào đến hỏi như vậy, con sẽ trả lời như vầy: ‘Nếu có ai đốt lửa trước tôi, nhờ nhân duyên củi, cỏ nên lửa cháy. Nếu không thêm củi, lửa tắt, vĩnh viễn không sanh khởi trở lại được. Nói đi về phương Đông, phương Nam, phương Tây, phương Bắc thì không đúng.”</p>
-<span class="kinh-cite">SA 962 - T99 0245c30–0246a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0245c30–0246a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Năm uẩn đã đoạn tận gốc
@@ -159,7 +159,7 @@ Thế Tôn áp ví dụ ấy vào [năm uẩn](/tra-cuu/ngu-uan/). Cái "Như La
 <p class="han">佛告婆蹉：「我亦如是說，色已斷已知，受、想、行、識已斷已知，斷其根本，如截多羅樹頭，無復生分，於未來世永不復起。若至東方，南、西、北方，是則不然，甚深廣大，無量無數永滅。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo bà tha: “Ngã diệc như thị thuyết, sắc dĩ đoạn dĩ tri, thọ, tưởng, hành, thức dĩ đoạn dĩ tri, đoạn kỳ căn bản, như tiệt đa-la thụ đầu, vô phục sinh phân, ư vị lai thế vĩnh bất phục khởi. Nhược chí đông phương, nam, tây, bắc phương, thị tắc bất nhiên, thậm thâm quảng đại, vô lượng vô số vĩnh diệt.”</p>
 <p class="viet">“Ta cũng sẽ nói như vầy: ‘Sắc đã đoạn, đã biết; thọ, tưởng, hành, thức đã đoạn, đã biết. Đoạn tận gốc rễ của nó như chặt đứt ngọn cây đa-la không thể sanh lại được; đối với đời vị lai không thể sanh khởi trở lại nữa. Nếu bảo đến phương Đông, phương Nam, Tây, Bắc thì điều đó không đúng. Vì điều đó sâu xa, rộng lớn, vô lượng, vô số, vĩnh viễn tịch diệt.”</p>
-<span class="kinh-cite">SA 962 - T99 0246a06–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0246a06–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Ví dụ cây cổ thụ chỉ còn thân
@@ -170,7 +170,7 @@ Thế Tôn áp ví dụ ấy vào [năm uẩn](/tra-cuu/ngu-uan/). Cái "Như La
 <p class="han">婆蹉白佛：「瞿曇！譬如近城邑聚落，有好淨地，生堅固林，有一大堅固樹，其生已來經數千歲，日夜既久，枝葉零落，皮膚枯朽，唯幹獨立。如是，瞿曇！如來法、律離諸枝條柯葉，唯空幹堅固獨立。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà tha bạch Phật: “Cù-đàm! Thí như cận thành ấp tụ lạc, hữu hảo tịnh địa, sinh kiên cố lâm, hữu nhất đại kiên cố thụ, kỳ sinh dĩ lai kinh số thiên tuế, nhật dạ ký cửu, chi diệp linh lạc, bì phu khô hủ, duy cán độc lập. Như thị, Cù-đàm! Như Lai pháp, luật ly chư chi điều kha diệp, duy không cán kiên cố độc lập.”</p>
 <p class="viet">“Thưa Cù-đàm, thí như gần thành thị hay làng xóm, có một vùng đất mầu mỡ, mọc lên một khu rừng kiên cố. Có một cây to lớn bền chắc. Nó sanh trưởng đã trải qua hàng ngàn năm. Lâu ngày, cành lá rơi rụng; vỏ cây khô mục; chỉ còn gốc cây đứng trơ trọi. Cũng vậy, thưa Cù-đàm, Pháp luật của Như Lai lìa bỏ những thứ cành nhánh cọng lá, chỉ còn trơ gốc không, đứng một mình kiên cố.”</p>
-<span class="kinh-cite">SA 962 - T99 0246a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0246a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -181,7 +181,7 @@ Bản Hán khép lại rất ngắn. Khác với bản Pāḷi (nơi Vacchagotta
 <p class="han">爾時，婆蹉出家聞佛所說，歡喜隨喜，從坐起去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, bà tha xuất gia văn Phật sở thuyết, hoan hỷ tùy hỷ, tùng tọa khởi khứ.</p>
 <p class="viet">Bấy giờ, Bà-sa xuất gia nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 962 - T99 0246a16–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 962 - T99 0246a16–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa962/vi/tue_sy-thang" target="_blank" rel="noopener">sa962/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

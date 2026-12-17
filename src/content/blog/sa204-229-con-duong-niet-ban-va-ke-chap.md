@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo Tôn giả A-nan:</p>
 <p class="viet">“Đối với mắt, hãy biết như thật, thấy như thật. Hoặc sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc, hãy biết như thật, thấy như thật. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Khi đã biết như thật về chúng, đã thấy như thật về chúng rồi, đối với mắt sanh ra nhàm tởm. Đối với sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc, cũng sanh ra nhàm tởm. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Do nhàm tởm mà không ái lạc. Do không ái lạc mà được giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 204 - T99 0052a28–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa204/vi/tue_sy-thang" target="_blank" rel="noopener">sa204/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 204 - T99 0052a28–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa204/vi/tue_sy-thang" target="_blank" rel="noopener">sa204/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA205 - Kinh Ưu-đà-na (<span class="han">優陀那</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn nói những bài kệ Ưu-đà-na rồi, bảo Tôn giả A-nan:</p>
 <p class="viet">“Mắt là vô thường, khổ, là pháp biến dịch, dễ phân; sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc; chúng cũng vô thường, khổ, là pháp biến dịch, dễ phân. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đa văn Thánh đệ tử nên quán sát như vậy, đối với mắt sẽ được giải thoát; đối với sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc cũng được giải thoát. Đối với tai, mũi, lưỡi, thân, ý, pháp, ý, ý thức, ý xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là ý xúc, cũng sẽ được giải thoát. Ta bảo người này sẽ giải thoát được sanh, già, bệnh, chết, ưu, bi, khổ, não.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 205 - T99 0052b10–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa205/vi/tue_sy-thang" target="_blank" rel="noopener">sa205/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 205 - T99 0052b10–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa205/vi/tue_sy-thang" target="_blank" rel="noopener">sa205/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA207 - Kinh Tam-ma-đề (<span class="han">耆婆菴羅園</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chi tiết như trên… cho đến:</p>
 <p class="viet">“Các pháp này là vô thường, hữu vi, cũng được hiển hiện như thật như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 207 - T99 0052c01–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa207/vi/tue_sy-thang" target="_blank" rel="noopener">sa207/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 207 - T99 0052c01–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa207/vi/tue_sy-thang" target="_blank" rel="noopener">sa207/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA214 - Kinh Nhị Pháp (<span class="han">二法</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có hai nhân duyên sanh ra thức. Những gì là hai? Đó là: mắt và sắc; tai và mũi; lưỡi và vị; thân và xúc; ý và pháp. Nói chi tiết như trên, cho đến… chẳng phải là cảnh giới của thọ.</p>
 <p class="viet">“Vì sao? Vì mắt và sắc làm nhân duyên sanh ra nhãn thức, chúng là pháp hữu vi, vô thường, tâm duyên mà sanh; ba pháp này hòa hợp sanh ra xúc, xúc rồi sanh cảm thọ, cảm thọ rồi sanh tư, tư rồi sanh tưởng. Tất cả những pháp này là pháp hữu vi, vô thường, tâm duyên mà sanh, tức là: xúc, tưởng, tư. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 214 - T99 0054a23–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa214/vi/tue_sy-thang" target="_blank" rel="noopener">sa214/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 214 - T99 0054a23–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa214/vi/tue_sy-thang" target="_blank" rel="noopener">sa214/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA219 - Kinh Niết-bàn Đạo Tích (<span class="han">趣</span>)
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về con đường đưa đến Niết-bàn. Vậy, thế nào là con đường đưa đến Niết-bàn? Quán sát mắt là vô thường. Quán sát sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc; chúng cũng đều là vô thường. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Đó gọi là con đường đưa đến Niết-bàn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 219 - T99 0055a04–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa219/vi/tue_sy-thang" target="_blank" rel="noopener">sa219/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 219 - T99 0055a04–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa219/vi/tue_sy-thang" target="_blank" rel="noopener">sa219/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA220 - Kinh Tợ Thú Niết-bàn Đạo Tích (<span class="han">趣</span>)
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có con đường tương tợ đưa đến Niết-bàn. Vậy, thế nào là con đường tương tợ đưa đến Niết-bàn? Quán sát mắt chẳng phải ngã. Quán sát sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, chúng cũng được quán sát là vô thường. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Đó gọi là con đường tương tợ đưa đến Niết-bàn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 220 - T99 0055a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa220/vi/tue_sy-thang" target="_blank" rel="noopener">sa220/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 220 - T99 0055a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa220/vi/tue_sy-thang" target="_blank" rel="noopener">sa220/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA221 - Kinh Thủ (<span class="han">取</span>)
@@ -119,7 +119,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có con đường đưa đến tất cả thủ. Vậy, thế nào là con đường đưa đến tất cả thủ? Duyên con mắt và sắc mà nhãn thức phát sanh; cả ba hòa hợp sanh ra xúc. Xúc làm duyên sanh ra cảm thọ, thọ duyên ái, ái duyên thủ, vì được chấp thủ bởi thủ. Đối với tai, mũi, lưỡi, thân, ý, cũng vậy, vì được chấp thủ bởi thủ. Đó gọi là con đường đưa đến tất cả thủ.</p>
 <p class="viet">“Thế nào là con đường đoạn tận tất cả thủ? Duyên con mắt và sắc mà nhãn thức phát sanh; cả ba hòa hợp nhau sanh ra xúc. Nếu xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thủ diệt. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 221 - T99 0055a18–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa221/vi/tue_sy-thang" target="_blank" rel="noopener">sa221/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 221 - T99 0055a18–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa221/vi/tue_sy-thang" target="_blank" rel="noopener">sa221/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA225 - Kinh Đoạn (3) (<span class="han">斷</span>)
@@ -131,7 +131,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Ta không nói rằng một pháp không được biết rõ, không bị đoạn trừ mà có thể cứu cánh biên tế khổ. Vậy, thế nào là không nói rằng một pháp không được biết rõ, không bị đoạn trừ mà có thể cứu cánh biên tế khổ? Ta không nói mắt không được biết rõ, không bị đoạn trừ mà có thể cứu cánh biên tế khổ. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng, Ta không nói, không được biết rõ, không bị đoạn trừ mà có thể cứu cánh biên tế khổ. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 225 - T99 0055b23–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa225/vi/tue_sy-thang" target="_blank" rel="noopener">sa225/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 225 - T99 0055b23–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa225/vi/tue_sy-thang" target="_blank" rel="noopener">sa225/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA226 - Kinh Kế (1) (<span class="han">計</span>)
@@ -145,7 +145,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là không kế chấp? Không chấp sắc thấy là ngã, không chấp mắt là ngã sở, không chấp lệ thuộc vào nhau. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, đối với chúng cũng không mê chấp lạc là ngã, là ngã sở, không chấp là tương thuộc. Không chấp tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
 <p class="viet">“Người nào không chấp như vậy, đối với các pháp thế gian thường không có gì để chấp giữ. Vì không có gì để chấp giữ nên không có gì để đắm nhiễm. Vì không có gì để đắm nhiễm nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa’.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 226 - T99 0055c02–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa226/vi/tue_sy-thang" target="_blank" rel="noopener">sa226/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 226 - T99 0055c02–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa226/vi/tue_sy-thang" target="_blank" rel="noopener">sa226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA227 - Kinh Kế (2) (<span class="han">計</span>)
@@ -159,7 +159,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Này các Tỳ-kheo, người nào không chấp như vậy, đối với mắt sẽ không có gì để chấp giữ. Vì không có gì để giữ, nên không có gì để đắm nhiễm. Vì không có gì để đắm nhiễm nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như mắt… đã nói trên, còn tất cả những nội dung khác cũng như vậy.</p>
-<span class="kinh-cite">SA 227 - T99 0055c14–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa227/vi/tue_sy-thang" target="_blank" rel="noopener">sa227/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 227 - T99 0055c14–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa227/vi/tue_sy-thang" target="_blank" rel="noopener">sa227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA228 - Kinh Tăng Trưởng (<span class="han">增長</span>)
@@ -173,7 +173,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là pháp tổn diệt? Duyên con mắt và sắc mà nhãn thức phát sanh, cả ba hòa hợp nhau sanh ra xúc. Xúc diệt thì thọ diệt, chi tiết cho đến… thuần một tụ khổ lớn bị diệt tận. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy, đó gọi là pháp tổn diệt.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như pháp tăng trưởng và tổn diệt, thì pháp khởi, pháp xứ, pháp biến dịch, pháp tập khởi, pháp diệt tận cũng dạy như trên.</p>
-<span class="kinh-cite">SA 228 - T99 0055c27–0056a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa228/vi/tue_sy-thang" target="_blank" rel="noopener">sa228/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 228 - T99 0055c27–0056a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa228/vi/tue_sy-thang" target="_blank" rel="noopener">sa228/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 12. SA229 - Kinh Hữu Lậu Vô Lậu (<span class="han">有漏無漏</span>)
@@ -186,7 +186,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nay Ta sẽ nói về pháp hữu lậu và pháp vô lậu. Vậy, thế nào là pháp hữu lậu? Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc. Tai, mũi, lưỡi, thân, ý, pháp, ý thức, ý xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên ý xúc; thuộc thế tục, nên gọi là pháp hữu lậu.</p>
 <p class="viet">“Thế nào là pháp vô lậu? Là vượt ra ngoài thế gian ý, hoặc pháp, ý thức, ý xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên ý xúc, thuộc xuất thế gian, nên gọi là pháp vô lậu.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 229 - T99 0056a09–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa229/vi/tue_sy-thang" target="_blank" rel="noopener">sa229/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 229 - T99 0056a09–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa229/vi/tue_sy-thang" target="_blank" rel="noopener">sa229/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kế chấp là cái thói quen nghĩ "cái này là tôi, là của tôi". Kinh không bảo ghét bỏ sáu căn, chỉ bảo đừng chấp chúng là ngã.

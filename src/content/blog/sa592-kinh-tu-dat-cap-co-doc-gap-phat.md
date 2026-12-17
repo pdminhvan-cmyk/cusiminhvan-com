@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông làm gì? Có phải là gả con gái, hay cưới dâu, hoặc mời khách vua quan?”</p>
 <p class="viet">Gia chủ này trả lời ông Cấp Cô Độc :</p>
 <p class="viet">“Tôi không gả con, không cưới dâu, không mời khách vua quan gì cả, mà chỉ muốn thỉnh Phật và Tỳ-kheo Tăng để cúng dường.”</p>
-<span class="kinh-cite">SA 592 - T99 0157b19–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0157b19–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lần đầu nghe danh Phật - SA 592 ¶6-10</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hôm nay tôi có thể đến gặp Thế Tôn được không?”</p>
 <p class="viet">Gia chủ kia đáp:</p>
 <p class="viet">“Ông cứ ở đây. Tôi thỉnh Thế Tôn đến nhà tôi, ở đây ông sẽ gặp Ngài.”</p>
-<span class="kinh-cite">SA 592 - T99 0157b28–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0157b28–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đi trong đêm, ánh sáng tắt - SA 592 ¶11-13</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đến khi ông ra khỏi cửa thành rồi tướng sáng liền tắt, bỗng trở lại tối tăm. Trưởng giả Cấp Cô Độc cảm thấy trong lòng sợ hãi, toàn thân lông dựng đứng. “Có lẽ bị người lạ hay ma quỷ, hoặc kẻ gian làm cho ta sợ hãi đây?” Ông vội vàng muốn trở về. Bấy giờ, bên cửa thành có Thiên thần đang cư ngụ, thân tỏa ánh sáng từ cửa thành kia đến nghĩa địa Hàn lâm, ánh sáng chiếu khắp, Thiên thần bảo trưởng giả Cấp Cô Độc:</p>
 <p class="viet">“Ông hãy đi tới, có thể được lợi ích tốt đẹp, đừng trở lui.”</p>
 <p class="viet">Thiên thần liền nói kệ:</p>
-<span class="kinh-cite">SA 592 - T99 0157c12–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0157c12–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ của thiên thần: một bước hướng Phật - SA 592 ¶14-20</div><div class="kinh-body">
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên thần liền nói kệ:</p>
 <p class="viet">Gái nước Kim-bồ-xà,<br>Số đến cả trăm người,<br>Đủ các thứ báu đẹp,<br>Trang sức đầy châu ngọc,<br>Đem bố thí tất cả,<br>Cũng chẳng bằng công đức,<br>Hướng đến Phật một bước,<br>Bằng một phần mười sáu.</p>
 <p class="viet">“Thế nên, trưởng giả mau đi nhanh tới trước, sẽ được lợi ích tốt đẹp, đừng trở lui.”</p>
-<span class="kinh-cite">SA 592 - T99 0157c25–0158a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0157c25–0158a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên thần là ai - SA 592 ¶21-22</div><div class="kinh-body">
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên thần đáp:</p>
 <p class="viet">“Tôi là Ma-đầu-tức-kiện-đại ma-na-bà, trước đây là người quen của trưởng giả, đối với Tôn giả Xá-lợi-phất, Đại Mục-kiền-liên tôi khởi lòng tin kính, do công đức này được sanh cõi trời, trấn giữ cả thành này. Thế nên tôi bảo trưởng giả chỉ nên đi tới trước, chớ có trở lui cứ đi tới trước sẽ được lợi ích lớn, đừng trở về.”</p>
 <p class="viet">Trưởng giả Cấp Cô Độc suy nghĩ: “Đức Phật xuất hiện ở thế gian chẳng phải là việc nhỏ. Được nghe Chánh pháp chẳng phải là chuyện nhỏ. Bởi thế Thiên thần khuyên ta nên đi tới gặp Phật”.</p>
-<span class="kinh-cite">SA 592 - T99 0158a15–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0158a15–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Gặp Phật ở rừng Hàn lâm - SA 592 ¶23-24</div><div class="kinh-body">
@@ -105,14 +105,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, Ngài có được an ổn?”</p>
 <p class="viet">Thế Tôn nói kệ:</p>
 <p class="viet">Bà-la-môn, Niết-bàn,<br>Là luôn luôn an vui,<br>Chẳng đắm nhiễm ái dục,<br>Đã vĩnh viễn giải thoát,<br>Dứt tất cả mong cầu,<br>Điều phục tâm hừng hẫy,<br>Tâm được lặng, dừng bặt,<br>Tâm lặng, ngủ an ổn.</p>
-<span class="kinh-cite">SA 592 - T99 0158a23–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0158a23–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nghe pháp, quy y - SA 592 ¶25-26</div><div class="kinh-body">
 <p class="han">爾時，世尊將給孤獨長者往入房中，就座而坐，端身繫念。爾時，世尊為其說法，示、教、照、喜已，世尊說：「諸法無常，宜布施福事、持戒福事、生天福事，欲味、欲患、欲出，遠離之福。」給孤獨長者聞法、見法、得法、入法、解法，度諸疑惑，不由他信，不由他度，入正法、律，心得無畏，即從座起，正衣服，為佛作禮，右膝著地，合掌白佛言：「已度。世尊！已度。善逝！我從今日盡其壽命，歸佛、歸法、歸比丘僧，為優婆塞，證知我。」</p>
 <p class="viet">Thế Tôn dẫn trưởng giả Cấp Cô Độc vào trong phòng, ngồi trên chỗ ngồi, thân ngay thẳng, hệ niệm. Khi ấy Thế Tôn vì trưởng giả thuyết pháp, chỉ dạy, soi sáng, làm cho vui mừng. Xong rồi, Thế Tôn nói về các pháp vô thường, khuyên làm việc phước bố thí, trì giới, làm việc phước để sanh về cõi trời, vị ngọt của dục, tai hại của dục và sự xuất ly dục. Trưởng giả nghe pháp, thấy pháp, đắc pháp, thâm nhập pháp, hiểu rõ pháp, dứt hết mọi nghi hoặc, chẳng phải do người khác, được tin, chẳng phải do người khác được độ, vào Chánh pháp luật, tâm được vô úy, liền từ chỗ ngồi đứng lên, sửa lại y phục đảnh lễ Phật, gối phải sát đất, chắp tay bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con đã được độ! Bạch Thiện Thệ, con đã được độ. Từ nay đến suốt đời con quy y Phật, quy y Pháp, quy y Tăng, được làm Ưu-bà-tắc, xin chứng tri cho con!”</p>
-<span class="kinh-cite">SA 592 - T99 0158b01–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0158b01–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật bảo xây tinh xá - SA 592 ¶27-30</div><div class="kinh-body">
@@ -134,7 +134,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông hãy ở nơi ấy kiến lập tinh xá để các Tỳ-kheo lui tới tạm trú.”</p>
 <p class="viet">Trưởng giả bạch Phật:</p>
 <p class="viet">“Con chỉ mong Thế Tôn đến nước Xá-vệ, con sẽ cất tinh xá, Tăng phòng để các Tỳ-kheo lui tới dừng nghỉ.”</p>
-<span class="kinh-cite">SA 592 - T99 0158b11–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0158b11–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -143,7 +143,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，長者知佛世尊默然受請已，從座起，稽首佛足而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, trưởng giả tri Phật Thế Tôn mặc nhiên thọ thỉnh dĩ, tòng tọa khởi, kê thủ Phật túc nhi khứ.</p>
 <p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời, trưởng giả biết Thế Tôn im lặng nhận lời, từ chỗ ngồi đứng lên, cúi đầu lễ chân Phật rồi lui ra.</p>
-<span class="kinh-cite">SA 592 - T99 0158b22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 592 - T99 0158b22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa592/vi/tue_sy-thang" target="_blank" rel="noopener">sa592/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

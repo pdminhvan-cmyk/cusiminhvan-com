@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Tôn giả Mậu-sư-la, có tin tưởng khác… cho đến, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh nào như vậy phát sanh, tức là nói: ‘Hữu diệt là tịch diệt, Niết-bàn’ chăng?”</p>
 <p class="viet">Tôn giả Mậu-sư-la đáp:</p>
 <p class="viet">“Ngoại trừ tín,… cho đến, ngoại trừ thẩm sát nhẫn thọ, có tri kiến tự giác chân chánh như vậy phát sanh, tức là nói: ‘Hữu diệt là tịch diệt, Niết-bàn.’”</p>
-<span class="kinh-cite">SA 351 - T99 0098c02–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 351 - T99 0098c02–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mậu-sư-la có phải A-la-hán? - SA 351 ¶6-9</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thôi, Tôn giả cứ im lặng, tôi sẽ thay Tôn giả trả lời Tôn giả Na-la.”</p>
 <p class="viet">Tôn giả Mậu-sư-la nói:</p>
 <p class="viet">“Tôi xin dừng nơi đây, Tôn giả hãy giải đáp giúp tôi.”</p>
-<span class="kinh-cite">SA 351 - T99 0098c12–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 351 - T99 0098c12–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thù Thắng đáp thay - SA 351 ¶10-15</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi nói ‘Hữu diệt là tịch diệt, Niết-bàn,’ nhưng tôi chẳng phải là A-la-hán sạch hết các lậu.”</p>
 <p class="viet">Tôn giả Na-la nói:</p>
 <p class="viet">“Lời nói của Tôn giả không đồng nhất, trước sau mâu thuẫn. Như Tôn giả nói ‘Hữu diệt là tịch diệt, Niết-bàn;’ nhưng lại nói không phải là A-la-hán sạch hết các lậu, như vậy là thế nào?”</p>
-<span class="kinh-cite">SA 351 - T99 0098c17–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 351 - T99 0098c17–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ giếng nước không dây gàu - SA 351 ¶16</div><div class="kinh-body">
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả thù thắng ngữ tôn giả na la ngôn: “Kim đương thuyết thí, phu trí giả dĩ thí đắc giải, như khoáng dã lộ biên hữu tỉnh, vô thừng vô quán, đắc thủ kỳ thủy. Thời, hữu hành nhân, nhiệt khát sở bức, nhiễu tỉnh cầu mịch, vô thừng vô quán, đế quán tỉnh thủy, như thực tri kiến, nhi bất xúc thân. Như thị, ngã thuyết hữu diệt tắc tịch diệt, Niết-bàn, nhi tự bất đắc lậu tận A-la-hán.”</p>
 <p class="viet">Tôn giả Thù Thắng nói với Tôn giả Na-la:</p>
 <p class="viet">“Bây giờ sẽ nói thí dụ, người trí nhờ thí dụ sẽ hiểu liền. Như giữa cánh đồng vắng bên đường có giếng nước, nhưng không có dây cũng không có gàu để lấy nước. Người đi đường lúc ấy bị cơn khát bức bách, đi quanh giếng tìm nhưng không có dây, cũng không có gàu. Người ấy xem xét kỹ nước giếng thấy biết như thật mà chẳng chạm vào thân. Cũng như thế tôi nói ‘Hữu diệt là tịch diệt, Niết-bàn,’ nhưng tự mình chưa được là bậc A-la-hán sạch hết các lậu.”</p>
-<span class="kinh-cite">SA 351 - T99 0098c25–0099a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 351 - T99 0098c25–0099a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan hỏi lại Na-la - SA 351 ¶17-19</div><div class="kinh-body">
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Na-la trả lời Tôn giả A-nan:</p>
 <p class="viet">“Tôn giả Thù Thắng khéo nói và biết như thật, đâu còn gì để nói nữa.”</p>
 <p class="viet">Sau khi đàm đạo xong, các vị Chánh sĩ rời chỗ ngồi đứng lên, rồi ra đi.</p>
-<span class="kinh-cite">SA 351 - T99 0099a02–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 351 - T99 0099a02–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa351/vi/tue_sy-thang" target="_blank" rel="noopener">sa351/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

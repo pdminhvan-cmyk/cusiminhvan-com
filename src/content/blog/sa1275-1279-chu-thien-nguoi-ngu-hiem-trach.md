@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn ái ân đời.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật đã nói, hoan hỷ, tùy hỷ cúi đầu lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1275 - T99 0350c12–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1275/vi/tue_sy-thang" target="_blank" rel="noopener">sa1275/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1275 - T99 0350c12–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1275/vi/tue_sy-thang" target="_blank" rel="noopener">sa1275/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu cuối kệ của Thiên tử trong bản Hán là 不瞋不招瞋 (không sân thì không chuốc sân), bản Việt là "Không sân, không rời sân"; câu đầu kệ Phật đáp bản Hán là 有於不瞋人，而加之以瞋 (có người đem sân đối với người không sân), bản Việt là "Đừng đối người không sân". Bài giữ nguyên văn bản Việt.
@@ -69,7 +69,7 @@ Ghi chú bản dịch: câu cuối kệ của Thiên tử trong bản Hán là �
 <p class="viet">Khi ấy, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn ái ân đời.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật đã nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1276 - T99 0350c28–0351a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1276/vi/tue_sy-thang" target="_blank" rel="noopener">sa1276/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1276 - T99 0350c28–0351a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1276/vi/tue_sy-thang" target="_blank" rel="noopener">sa1276/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1277 - Kinh Hiềm Trách (<span class="han">嫌責</span>)
@@ -96,7 +96,7 @@ Ghi chú bản dịch: câu cuối kệ của Thiên tử trong bản Hán là �
 <p class="viet">Thiên tử kia lại nói kệ tiếp:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Đã đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn ái ân đời.</p>
 <p class="viet">Thiên tử kia nghe những gì Phật đã nói, hoan hỷ, tùy hỷ cúi đầu lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1277 - T99 0351a15–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1277/vi/tue_sy-thang" target="_blank" rel="noopener">sa1277/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1277 - T99 0351a15–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1277/vi/tue_sy-thang" target="_blank" rel="noopener">sa1277/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một lời xin lỗi chỉ có ý nghĩa khi trong lòng thật sự buông bỏ. Và câu hỏi cuối của Thiên tử thật gần gũi: ai mà không có lỗi? Nhận lỗi và sửa mới là điều quan trọng.
@@ -136,7 +136,7 @@ Một lời xin lỗi chỉ có ý nghĩa khi trong lòng thật sự buông b�
 <p class="viet">“Này Tỳ-kheo, Tỳ-kheo Cù-ca-lê mạng chung rơi vào địa ngục Ma-ha Bát-đàm-ma, vì Tỳ-kheo này đối với Xá-lợi-phất và Mục-kiền-liên sanh ác tâm phỉ báng. Cho nên, các Tỳ-kheo, nên học như vầy: Ở nơi chỗ tim đèn, mồi lửa đang cháy kia còn không muốn hủy hoại, huống là hủy hoại chúng sanh có thức.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo: “Hãy học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1278 - T99 0351b13–0352a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1278/vi/tue_sy-thang" target="_blank" rel="noopener">sa1278/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1278 - T99 0351b13–0352a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1278/vi/tue_sy-thang" target="_blank" rel="noopener">sa1278/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1279 - Kinh Bại Vong (<span class="han">輕賤</span>)
@@ -172,7 +172,7 @@ Một lời xin lỗi chỉ có ý nghĩa khi trong lòng thật sự buông b�
 <p class="viet">Khi ấy Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Mau đạt Bát-niết-bàn;<br>Qua rồi mọi sợ hãi,<br>Vượt hẳn đời ái ân.</p>
 <p class="viet">Sau khi Thiên tử kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ sát chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1279 - T99 0352a15–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1279/vi/tue_sy-thang" target="_blank" rel="noopener">sa1279/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1279 - T99 0352a15–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1279/vi/tue_sy-thang" target="_blank" rel="noopener">sa1279/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

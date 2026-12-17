@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại nước Ma-kiệt-đà, du hành trong nhân gian. Giữa Vương xá và Ba-la-lị-phất có một xóm Rừng trúc; tại đây vua dựng một ngôi nhà Phúc đức. Bấy giờ cùng với đại chúng dừng lại nghỉ một đêm trong nhà này. Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta cùng với các ông, đối với bốn Thánh đế mà không biết, không thấy, không tùy thuận giác, không tùy thuận lãnh thọ, cho nên phải dong ruổi trường kỳ trong sanh tử. Những gì là bốn? Đó là Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế.</p>
 <p class="viet">“Nhưng vì Ta cùng các ông đối với Khổ Thánh đế này đã tùy thuận giác tri, tùy thuận thâm nhập, nên dứt các dòng hữu, đoạn tận sanh tử, không tái sanh nữa; đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế đã tùy thuận giác tri, tùy thuận thâm nhập, nên dứt các dòng hữu, đoạn tận sanh tử, không tái sanh nữa. Cho nên, các Tỳ-kheo nếu đối với bốn Thánh đế mà chưa được hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu tập hiện quán.”</p>
-<span class="kinh-cite">SA 403 - T99 0108a05–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa403/vi/tue_sy-thang" target="_blank" rel="noopener">sa403/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 403 - T99 0108a05–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa403/vi/tue_sy-thang" target="_blank" rel="noopener">sa403/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: thấy Thánh đế thì dứt sanh tử - SA 403 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Ta thường cùng các ông,<br>Trường kỳ lội sanh tử;<br>Vì không thấy Thánh đế,<br>Khổ lớn ngày càng tăng.</p>
 <p class="viet">Nếu thấy bốn Thánh đế,<br>Dứt dòng biển hữu lớn,<br>Sanh tử đã trừ hết,<br>Không tái sanh đời sau.</p>
-<span class="kinh-cite">SA 403 - T99 0108a17–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa403/vi/tue_sy-thang" target="_blank" rel="noopener">sa403/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 403 - T99 0108a17–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa403/vi/tue_sy-thang" target="_blank" rel="noopener">sa403/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 403 - T99 0108a22–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa403/vi/tue_sy-thang" target="_blank" rel="noopener">sa403/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 403 - T99 0108a22–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa403/vi/tue_sy-thang" target="_blank" rel="noopener">sa403/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

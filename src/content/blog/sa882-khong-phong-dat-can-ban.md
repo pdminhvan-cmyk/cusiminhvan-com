@@ -42,7 +42,7 @@ Kinh mở đầu bằng thí dụ đất và cây cỏ, là khung cho toàn bộ
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thí như trăm thứ cây, cỏ, thảo dược đều nương vào đất mà được sanh trưởng. Cũng vậy, tất cả các pháp thiện đều y cứ vào không buông lung làm gốc. Như đã nói ở trên… cho đến Niết-bàn.</p>
-<span class="kinh-cite">SA 882 - T99 0221c24–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0221c24–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Hương, hoa, dấu chân voi
@@ -59,7 +59,7 @@ Nhóm thí dụ đầu lấy từ những thứ quen thuộc quanh đời sống
 <p class="viet">“Này các Tỳ-kheo, thí như trong tất cả các dấu chân của loài thú, dấu chân voi là hơn hết. Cũng vậy, trong tất cả các thiện pháp, không buông lung là pháp căn bản hơn cả. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong tất cả các loài thú, sư tử là đệ nhất, vì nó là chúa tể của loài thú. Cũng vậy, trong tất cả các thiện pháp, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như tất cả nhà cửa lầu các, cái nóc là trên hết. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng.</p>
-<span class="kinh-cite">SA 882 - T99 0221c26–0222a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0221c26–0222a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Quả, cây, núi, vàng, vải
@@ -76,7 +76,7 @@ Nhóm thí dụ thứ hai mở rộng ra cây cối, núi non, vàng bạc và l
 <p class="viet">“Thí như trong tất cả các loại vải, vải lông mịn già-thi là đệ nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong tất cả các loại màu, màu trắng là bậc nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong tất cả các loài chim, Kim-sí điểu là đệ nhất, vì nó là chúa tể của loài súc sanh. Cũng vậy, trong tất cả các thiện pháp, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
-<span class="kinh-cite">SA 882 - T99 0222a10–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0222a10–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Các vị vua và chư thiên
@@ -94,7 +94,7 @@ Nhóm thứ ba là các bậc đứng đầu trong cõi người và các cõi t
 <p class="viet">“Thí như trong cõi Hóa lạc thiên, Thiện Hóa lạc thiên vương là đệ nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong cõi Tha hóa tự tại thiên, Thiện Tha hóa tự tại Thiên tử là bậc nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong cõi Phạm thiên, Đại Phạm thiên vương là bậc nhất. Cũng vậy, trong các thiện pháp, tất cả đều lấy không buông lung làm căn bản. Như vậy… cho đến Niết-bàn.</p>
-<span class="kinh-cite">SA 882 - T99 0222a25–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0222a25–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Biển lớn, sông, mặt trăng
@@ -112,7 +112,7 @@ Nhóm thứ tư dùng hình ảnh nước chảy về biển và ánh sáng mặ
 <p class="viet">“Thí như trong các chúng sanh có thân lớn, La-hầu-la A-tu-la là bậc nhất. Cũng vậy, trong tất cả pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong các hạng hưởng thụ năm dục, Đảnh Sanh vương là đệ nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong các thần lực ở cõi Dục, Thiên ma Ba-tuần là bậc nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
-<span class="kinh-cite">SA 882 - T99 0222b13–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0222b13–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thí dụ nước mưa đều đổ về biển rất dễ hình dung: mọi việc lành nhỏ, nếu không buông lung, đều dồn về một hướng.
@@ -129,7 +129,7 @@ Kinh kết bằng những gì cao nhất trong Phật pháp:
 <p class="viet">“Thí như trong tất cả các pháp chúng, chúng của Như Lai là bậc nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.</p>
 <p class="viet">“Thí như trong tất cả các giới, khổ hạnh, phạm hạnh; Thánh giới là đệ nhất. Cũng vậy, trong tất cả các pháp thiện, không buông lung là căn bản của chúng. Như đã nói ở trên,… cho đến Niết-bàn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 882 - T99 0222c01–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 882 - T99 0222c01–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa882/vi/tue_sy-thang" target="_blank" rel="noopener">sa882/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba mươi lăm thí dụ nói cùng một ý. Với người trẻ, có thể hiểu không buông lung như "nền móng": học, làm, tu đều cần sự tỉnh táo và đều đặn trước khi nói đến kết quả.

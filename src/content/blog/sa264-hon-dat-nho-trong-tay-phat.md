@@ -43,7 +43,7 @@ Câu hỏi khởi lên ngay trong giờ thiền tọa:
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo nọ trong khi đang thiền tọa tư duy, suy nghĩ như vầy: ‘Có sắc nào là thường trú, vĩnh hằng, không biến dịch, tồn tại vĩnh cửu không? Cũng vậy, có thọ, tưởng, hành, thức nào là thường trú, vĩnh hằng, không biến dịch, tồn tại vĩnh cửu không?’</p>
 <p class="viet">Vào buổi chiều, sau khi Tỳ-kheo này từ thiền tọa dậy, đi đến chỗ Phật, đảnh lễ dưới chân, rồi ngồi qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, trong khi con đang thiền tọa tư duy, suy nghĩ như vầy: ‘Có sắc nào là thường trú, vĩnh hằng, không biến dịch, tồn tại vĩnh cửu không? Cũng vậy, có thọ, tưởng, hành, thức nào là thường trú, vĩnh hằng, không biến dịch, tồn tại vĩnh cửu không?’ Nay bạch Thế Tôn: ‘Có sắc nào là thường trú, vĩnh hằng, không biến dịch, tồn tại vĩnh cửu không? Và có thọ, tưởng, hành, thức nào là thường trú, vĩnh hằng, không biến dịch, tồn tại vĩnh cửu không?’</p>
-<span class="kinh-cite">SA 264 - T99 0067c05–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0067c05–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Hòn đất nhỏ
@@ -59,7 +59,7 @@ Phật trả lời bằng một vật nhỏ trong tay:
 <p class="viet">“Bạch Thế Tôn, con đã thấy.”</p>
 <p class="viet">Phật lại nói:</p>
 <p class="viet">“Tỳ-kheo, ngã nhỏ bằng một ít đất như vậy cũng là bất khả đắc. Nếu ngã là khả đắc, thì nó là pháp thường hằng, không biến dịch, tồn tại mãi mãi.”</p>
-<span class="kinh-cite">SA 264 - T99 0067c13–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0067c13–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Nhớ đời trước
@@ -70,7 +70,7 @@ Rồi Phật kể chuyện đời trước của chính Ngài:
 <p class="han">佛告比丘：「我自憶宿命，長夜修福，得諸勝妙可愛果報之事。曾於七年中，修習慈心，經七劫成壞，不還此世。七劫壞時生光音天，七劫成時還生梵世，空宮殿中作大梵王，無勝、無上，領千世界。從是已後，復三十六反，作天帝釋。復百千反，作轉輪聖王，領四天下，正法治化，七寶具足，所謂輪寶、象寶、馬寶、摩尼寶、玉女寶、主藏臣寶、主兵臣寶；千子具足，皆悉勇健；於四海內，其地平正，無諸毒刺，不威、不迫，以法調伏。</p>
 <p class="viet">Phật nói với Tỳ-kheo:</p>
 <p class="viet">“Ta nhớ lại đời trước, tu phước lâu dài, đã được quả báo thù thắng vi diệu, khả ái. Ta đã từng trong bảy năm tu tập tâm từ, trải qua bảy kiếp thành hoại, không tái sanh vào thế gian này. Trong bảy kiếp hoại Ta sanh lên cõi trời Quang âm, trong bảy kiếp thành Ta lại sanh vào trong cung điện trống không trong cõi Phạm, làm Đại Phạm vương, thống lãnh ngàn thế giới, không ai hơn, không ai trên. Từ đó trở về sau, ba mươi sáu lần Ta lại làm Thiên đế Thích, rồi lại trăm ngàn lần làm Chuyển luân Thánh vương, thống lãnh bốn thiên hạ, dùng chánh pháp để giáo hóa và cai trị; có đầy đủ bảy báu: báu xe, báu voi, báu ngựa, báu ma-ni, báu ngọc nữ, báu đại thần chủ kho tàng, báu đại thần chủ binh. Ta có đầy đủ ngàn người con tất cả đều dõng mãnh. Ở trong bốn biển, đất đai bằng phẳng, không có những thứ gai độc; chỉ dùng chánh pháp để điều phục, chứ không dùng oai thế, hay bức bách.</p>
-<span class="kinh-cite">SA 264 - T99 0067c16–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0067c16–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Tám vạn bốn ngàn
@@ -89,7 +89,7 @@ Kinh liệt kê sự giàu sang của một vị vua:
 <p class="viet">“Lại nữa, này Tỳ-kheo, pháp vua Quán đảnh có tám vạn bốn ngàn ngọc nữ, như nữ Sát-lợi, nữ tợ Sát-lợi, huống chi là những người nữ khác.</p>
 <p class="viet">“Lại nữa, này Tỳ-kheo, pháp vua Quán đảnh có tám vạn bốn ngàn đồ ăn thức uống đủ các hương vị.</p>
 <p class="viet">“Này Tỳ-kheo, trong tám vạn bốn ngàn ngọc nữ, chỉ có một người được vua chọn để hầu hạ; trong tám vạn bốn ngàn y phục báu, nhà vua chỉ mặc một y; trong tám vạn bốn ngàn giường báu, nhà vua chỉ nằm một giường; trong tám vạn bốn ngàn cung điện, nhà vua chỉ ở một cung; trong tám vạn bốn ngàn thành, nhà vua chỉ chọn ở một thành, đó là Câu-xá-bà-đề; trong tám vạn bốn ngàn xe báu, nhà vua chỉ đi có một xe đó là Tỳ-xà-da-nan-đề cù-sa, để ra khỏi thành du lãm; trong tám vạn bốn ngàn ngựa báu, nhà vua chỉ cưỡi có một con, đó là Bà-la-ha, lông đuôi màu xanh biếc; trong tám vạn bốn ngàn long tượng, nhà vua chỉ cưỡi một voi, đó là Bố-tát-đà để ra khỏi thành du quán.</p>
-<span class="kinh-cite">SA 264 - T99 0067c26–0068a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0067c26–0068a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Có tám vạn bốn ngàn thứ, nhưng mỗi lúc chỉ dùng một. Phần còn lại chỉ là con số để giữ.
@@ -121,7 +121,7 @@ Phật kết lại phần kể chuyện:
 <p class="viet">“Tỳ-kheo, nếu vô thường là khổ, là pháp biến dịch, vậy Thánh đệ tử ở trong đó có chấp ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 264 - T99 0068a27–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0068a27–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ngay cả quả phước lớn nhất cũng là "hành", cũng đã diệt. Biết đủ là điều Phật nêu ra giữa câu chuyện phú quý.
@@ -134,7 +134,7 @@ Ngay cả quả phước lớn nhất cũng là "hành", cũng đã diệt. Bi�
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Những gì thuộc về hữu sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, không khác ngã, không ở trong nhau. Cũng vậy, thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, không khác ngã, không ở trong nhau.</p>
 <p class="viet">“Tỳ-kheo, đối với sắc nên sanh tâm nhàm tởm. Do nhàm tởm mà ly dục, giải thoát. Cũng vậy, đối với thọ, tưởng, hành, thức cũng nên sanh tâm nhàm tởm. Do nhàm tởm mà ly dục, giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 264 - T99 0068b13–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0068b13–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Thí dụ nhúm đất
@@ -144,7 +144,7 @@ Ngay cả quả phước lớn nhất cũng là "hành", cũng đã diệt. Bi�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ Tỳ-kheo văn Phật sở thuyết, dũng dược hoan hỷ, tác lễ nhi khứ. Thường niệm thổ đoàn thí giáo thụ, độc nhất tĩnh xử, tinh cần tư duy, bất phóng dật trú; bất phóng dật trú dĩ: “Sở dĩ thiện nam tử thế trừ tu phát, chánh tín phi gia, xuất gia học đạo, vi cứu cánh vô thướng phạm hạnh, kiến pháp tự tri thân tác chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’” thời, bỉ tôn giả diệc tự tri pháp, tâm đắc giải thoát, thành A-la-hán.</p>
 <p class="viet">Khi Tỳ-kheo kia nghe những gì Đức Phật đã dạy, phấn khởi vui mừng, làm lễ mà lui. Sau đó luôn luôn nhớ về những lời dạy với thí dụ nhúm đất, một mình ở chỗ vắng vẻ, tinh tấn siêng năng tư duy, sống không buông lung. Sau khi sống không buông lung, vị ấy tư duy về lý do mà một thiện nam tử xuất gia, cạo bỏ râu tóc, mình mặc pháp y, có lòng tin, từ bỏ gia đình, sống không gia đình,… cho đến, tự biết không còn tái sanh đời sau nữa.</p>
 <p class="viet">Lúc ấy, Tôn giả này cũng tự biết pháp, tâm đạt được giải thoát, thành bậc A-la-hán.</p>
-<span class="kinh-cite">SA 264 - T99 0068b21–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 264 - T99 0068b21–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa264/vi/tue_sy-thang" target="_blank" rel="noopener">sa264/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

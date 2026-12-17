@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi có điều muốn hỏi, Hiền giả có rảnh để giải đáp cho không?”</p>
 <p class="viet">Tôn giả Ma-ha Câu-hi-la đáp lời Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Nhân giả cứ hỏi, điều gì biết được tôi sẽ trả lời.”</p>
-<span class="kinh-cite">SA 288 - T99 0081a10–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 288 - T99 0081a10–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Già chết không tự tác, không tha tác, do duyên sanh - SA 288 ¶6-9</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">"Thế nào, già chết là tự tác hay tha tác, là tự và tha tác, hay là chẳng phải tự chẳng phải tha mà vô nhân tác chăng?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, già chết chẳng phải tự tác, chẳng phải tha tác, chẳng phải tự và tha tác, cũng chẳng phải chẳng tự tha tác mà vô nhân tác. Nhưng do duyên sanh nên có già chết.”</p>
-<span class="kinh-cite">SA 288 - T99 0081a15–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 288 - T99 0081a15–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Danh sắc duyên thức, thức duyên danh sắc - SA 288 ¶10-14</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, thức này chẳng phải tự tác, chẳng phải tha tác, chẳng phải tự và tha tác, cũng chẳng phải chẳng tự tha tác mà vô nhân tác. Nhưng thức này do duyên danh sắc mà sanh.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất lại hỏi:</p>
 <p class="viet">“Tôn giả Ma-ha Câu-hi-la, trước đây Hiền giả nói danh sắc chẳng phải tự tác, chẳng phải tha tác, chẳng phải tự và tha tác, chẳng phải chẳng tự và tha, vô nhân tác, nhưng danh sắc này duyên thức mà sanh ra. Bây giờ, lại nói danh sắc duyên thức, vậy nghĩa này là thế nào?”</p>
-<span class="kinh-cite">SA 288 - T99 0081a22–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 288 - T99 0081a22–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ ba cây lau - SA 288 ¶15</div><div class="kinh-body">
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả ma ha câu hy la đáp ngôn: “Kim đương thuyết thí, như trí giả nhân thí đắc giải. Thí như tam lô lập ư không địa, triển chuyển tương y, nhi đắc thụ lập, nhược khứ kỳ nhất, nhị diệc bất lập, nhược khứ kỳ nhị, nhất diệc bất lập, triển chuyển tương y, nhi đắc thụ lập, thức duyên danh sắc diệc phục như thị. Triển chuyển tương y, nhi đắc sanh trưởng.”</p>
 <p class="viet">Tôn giả Ma-ha Câu-hi-la đáp:</p>
 <p class="viet">“Nay tôi sẽ nói thí dụ, nếu là người trí thì nhờ thí dụ sẽ hiểu được. Thí như ba cây lau được dựng lên nơi đất trống, nhờ nương tựa vào nhau mà có thể đứng vững; nếu lấy ra một cây thì hai cây kia cũng không đứng được; nếu lấy đi hai cây thì một cây cũng không đứng vững, vì chúng phải nương vào nhau mới có thể đứng được. Thức duyên danh sắc lại cũng như vậy, phải nương tựa lẫn nhau mới sanh trưởng được.”</p>
-<span class="kinh-cite">SA 288 - T99 0081b04–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 288 - T99 0081b04–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất tán thán và nói về Pháp sư - SA 288 ¶16-18</div><div class="kinh-body">
@@ -89,7 +89,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Trong hàng Thanh văn đệ tử của Thế Tôn, Tôn giả Câu-hi-la là người trí tuệ sáng suốt, khéo điều phục, không sợ hãi, thấy pháp cam lộ, tự thân chứng nghiệm đầy đủ với pháp cam lộ. Nghĩa là Tôn giả Ma-ha Câu-hi-la có nghĩa biện tài sâu xa như vậy, thì có thể giải đáp tất cả các nạn vấn. Như ngọc quý vô giá, mà thế gian đội trên đầu; nay tôi cũng xin đội Tôn giả Ma-ha Câu-hi-la trên đầu.</p>
 <p class="viet">“Bạch Tôn giả Ma-ha Câu-hi-la, hôm nay tôi rất vui mừng vì đã được nhiều lợi ích từ nơi Tôn giả. Còn những người phạm hạnh khác nhiều lần gặp được Tôn giả thì chắc chắn cũng được thiện lợi, vì Tôn giả khéo thuyết pháp. Nay tôi sẽ đem những điều được nghe từ Tôn giả Ma-ha Câu-hi-la thuyết pháp, dùng ba mươi cách tán thán mà khen ngợi, tùy hỷ.</p>
 <p class="viet">“Tôn giả Ma-ha Câu-hi-la, nói già, chết là đáng ghê tởm, ly dục, diệt tận, đó gọi là Pháp sư. Hay nói rằng: Sanh, hữu, thủ, ái, thọ, xúc, lục nhập, danh sắc, thức là đáng chán chê, ly dục, diệt tận, thì đó cũng gọi là Pháp sư. Nếu Tỳ-kheo nào, đối với già, chết mà nhàm tởm, lo sợ, hướng đến ly dục, diệt tận, thì đó gọi là Pháp sư. Cho đến, đối với thức mà nhàm tởm, lo sợ, hướng đến ly dục, diệt tận, thì đó cũng gọi là Pháp sư. Nếu Tỳ-kheo nào, đối với già chết mà nhàm tởm, lo sợ, ly dục, diệt tận, không khởi các lậu, tâm khéo giải thoát, thì đó gọi là Pháp sư. Cho đến, đối với thức mà nhàm tởm, lo sợ, ly dục, diệt tận, không khởi các lậu, tâm khéo giải thoát, thì đó gọi là Pháp sư.”</p>
-<span class="kinh-cite">SA 288 - T99 0081b08–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 288 - T99 0081b08–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -100,7 +100,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Ma-ha Câu-hi-la nói với Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Lành thay! Lành thay! Trong hàng Thanh văn đệ tử của Thế Tôn, người có trí tuệ sáng suốt, khéo điều phục, không sợ hãi, thấy pháp cam lộ, tự thân chứng nghiệm đầy đủ với pháp cam lộ. Vì Tôn giả Xá-lợi-phất là người có khả năng hỏi những điều sâu xa của chánh trí. Giống như hạt châu vô giá được người thế gian đội trên đầu. Ngày nay Tôn giả cũng vậy, được tất cả phạm hạnh cung kính, phụng sự một cách trân trọng. Hôm nay tôi rất vui mừng, vì được nhiều lợi ích nhờ cuộc đàm luận với Tôn giả về diệu nghĩa.”</p>
 <p class="viet">Hai vị Chánh sĩ tùy hỷ lẫn nhau, mỗi người trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 288 - T99 0081b25–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 288 - T99 0081b25–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa288/vi/tue_sy-thang" target="_blank" rel="noopener">sa288/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

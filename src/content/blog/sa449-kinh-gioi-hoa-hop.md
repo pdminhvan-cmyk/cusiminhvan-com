@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Nói đầy đủ như trên… cho đến, “Thắng tâm đi cùng thắng giới. Tâm hèn cùng đi với giới hèn. Khi sát sanh thì đi cùng giới sát sanh. Khi tâm trộm cắp, tà dâm, vọng ngữ, uống rượu thì đi cùng giới trộm cắp, tà dâm, vọng ngữ, uống rượu. Khi tâm không sát sanh đi cùng giới không sát sanh. Khi tâm không trộm cắp, không tà dâm, không vọng ngữ, không uống rượu đi cùng giới không trộm cắp, không tà dâm, không vọng ngữ, không uống rượu. Cho nên, Tỳ-kheo, phải khéo phân biệt các giới loại sai biệt.”</p>
-<span class="kinh-cite">SA 449 - T99 0115c07–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa449/vi/tue_sy-thang" target="_blank" rel="noopener">sa449/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 449 - T99 0115c07–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa449/vi/tue_sy-thang" target="_blank" rel="noopener">sa449/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 449 - T99 0115c13–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa449/vi/tue_sy-thang" target="_blank" rel="noopener">sa449/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 449 - T99 0115c13–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa449/vi/tue_sy-thang" target="_blank" rel="noopener">sa449/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

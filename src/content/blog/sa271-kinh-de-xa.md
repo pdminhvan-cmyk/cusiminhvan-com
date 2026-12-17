@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo tên là Đê-xá, cùng với một số đông Tỳ-kheo khác tập hợp tại nhà ăn. Tỳ-kheo Đê-xá nói với các Tỳ-kheo:</p>
 <p class="viet">“Thưa các Tôn giả, đối với pháp tôi không thể phân biệt. Tôi không thích tu phạm hạnh nữa, chỉ thích ngủ nghỉ nhiều và nghi hoặc đối với pháp.”</p>
-<span class="kinh-cite">SA 271 - T99 0071a05–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071a05–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Một Tỳ-kheo trình Phật - SA 271 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế Tôn, Tỳ-kheo Đê-xá, nhân lúc chúng tăng tập hợp tại nhà ăn, đã nói lên những lời như vầy: ‘Đối với pháp tôi không thể phân biệt. Tôi không thích tu phạm hạnh nữa, chỉ thích ngủ nghỉ nhiều và nghi hoặc đối với pháp.’”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Tỳ-kheo Đê-xá này là kẻ ngu si, không gìn giữ các căn, ăn uống không có chừng mực; đầu đêm, cuối đêm, tâm không tỉnh thức, giải đãi biếng nhác, không nỗ lực tinh tấn, không khéo quán sát tư duy pháp thiện. Tỳ-kheo này mà đối với phân biệt pháp, tâm thích tu phạm hạnh, xa lìa mọi sự ngủ nghỉ và ở trong chánh pháp mà xa lìa mọi sự nghi hoặc, thì việc này không thể xảy ra. Nếu Tỳ-kheo giữ gìn các căn, ăn uống chừng mực; đầu đêm, cuối đêm, tỉnh thức tinh tấn, quán sát pháp lành; với Tỳ-kheo ấy, sự yêu thích pháp phân biệt, ưa tu phạm hạnh, xa lìa mọi sự ngủ nghỉ, tâm không nghi ngờ pháp, điều này có thể xảy ra.”</p>
-<span class="kinh-cite">SA 271 - T99 0071a07–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071a07–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật cho gọi Đê-xá - SA 271 ¶6-10</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Đê-xá, có thật ngươi cùng với nhiều Tỳ-kheo tụ tập tại nhà ăn và tuyên bố những lời như vầy: ‘Thưa các trưởng lão, đối với pháp, tôi không thể phân biệt, tôi không thích tu phạm hạnh, mà chỉ thích ngủ nghỉ nhiều và đối với pháp còn nghi hoặc’?”</p>
 <p class="viet">Đê-xá bạch Phật:</p>
 <p class="viet">“Đúng như vậy, bạch Thế Tôn.”</p>
-<span class="kinh-cite">SA 271 - T99 0071a19–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071a19–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không lìa tham thì sanh sầu khổ - SA 271 ¶11-17</div><div class="kinh-body">
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, đúng như vậy, đối với thức mà chẳng lìa tham, chẳng lìa dục, chẳng lìa nhớ nghĩ, chẳng lìa khát vọng và khi thức này nếu biến đổi hoặc khác đi, thì thật sự sẽ khởi lên buồn lo và khổ não. Bạch Thế Tôn, thật như vậy, không khác.”</p>
 <p class="viet">Phật bảo Đê-xá:</p>
 <p class="viet">“Lành thay! Lành thay! Đê-xá, cần phải thuyết pháp như vậy, về sự không ly tham dục đối với thức.”</p>
-<span class="kinh-cite">SA 271 - T99 0071a27–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071a27–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lìa tham thì không sầu khổ - SA 271 ¶18-21</div><div class="kinh-body">
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ý ngươi nghĩ sao? đối với thọ, tưởng, hành, thức lìa tham, lìa dục, lìa ái, lìa nhớ nghĩ, lìa khát vọng và thức này nếu biến đổi hoặc khác đi, thì có sanh ra buồn lo, khổ não không?”</p>
 <p class="viet">Đê-xá bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không. Thật như vậy, chẳng khác.”</p>
-<span class="kinh-cite">SA 271 - T99 0071b14–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071b14–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ người biết đường - SA 271 ¶22-24</div><div class="kinh-body">
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thí dụ này như vầy: người không biết đường là ví cho kẻ phàm phu ngu si, còn người biết đường là ví cho Như Lai, Ứng Cúng, Chánh Đẳng Chánh Giác. Hai con đường trước là chỉ cho sự hồ nghi của chúng sanh. Con đường trái là chỉ cho ba pháp bất thiện: tham, nhuế và hại giác. Con đường bên phải là chỉ cho ba thiện giác: xuất yếu ly dục giác, bất sân giác, bất hại giác. Đi về đường bên trái là chỉ cho tà kiến, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định. Đi về đường bên phải là chỉ cho chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Còn hầm hố và dòng nước là chỉ cho sân nhuế, buồn lo, che lấp. Rừng cây là chỉ cho năm công đức của dục. Thành kia là chỉ cho Niết-bàn.”</p>
 <p class="viet">Phật bảo Đê-xá:</p>
 <p class="viet">“Phật là vị Đạo Sư, vì các hàng Thanh văn mà những gì cần làm đã làm xong. Như nay, vì lòng thương xót nên đưa đến sự lợi ích, an vui; phận sự Ta đã làm xong. Hôm nay ngươi hãy làm những việc phải làm. Hãy đến dưới bóng cây, hoặc chỗ đất trống, hoặc trong hang núi, trải cỏ làm chỗ ngồi, khéo tư duy chánh niệm, tu tập không buông lung, chớ để tâm hối hận về sau này. Nay Ta dạy ngươi như vậy.”</p>
-<span class="kinh-cite">SA 271 - T99 0071b19–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071b19–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -115,7 +115,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，低舍聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, đê xá văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, Đê-xá nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 271 - T99 0071c12–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 271 - T99 0071c12–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa271/vi/tue_sy-thang" target="_blank" rel="noopener">sa271/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

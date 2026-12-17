@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ có một Thiên tử, tướng mạo tuyệt diệu, vào cuối đêm đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên; ánh sáng từ thân chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ vị Thiên tử này nói kệ hỏi Phật:</p>
 <p class="viet">Tỳ-kheo A-luyện-nhã,<br>An trụ nơi vắng vẻ,<br>Lặng lẽ tu phạm hạnh,<br>Ăn chỉ một lần ngồi,<br>Do vì nhân duyên gì,<br>Nhan sắc được tươi sáng?</p>
-<span class="kinh-cite">SA 995 - T99 0260c25–0261a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 995 - T99 0260c25–0261a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: sống trong hiện tại - SA 995 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Với quá khứ không lo,<br>Vị lai không mơ thích;<br>Hiện tại tùy chỗ được,<br>Chánh trí buộc giữ niệm.</p>
 <p class="viet">Ăn uống luôn buộc niệm,<br>Nhan sắc thường tươi sáng.</p>
 <p class="viet">Tâm, tưởng ruỗi vị lai,<br>Buồn tiếc theo quá khứ;<br>Lửa ngu si tự nấu,<br>Như mưa đá chết cỏ.</p>
-<span class="kinh-cite">SA 995 - T99 0261a01–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 995 - T99 0261a01–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên tử tán thán - SA 995 ¶6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
-<span class="kinh-cite">SA 995 - T99 0261a07–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 995 - T99 0261a07–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 995 - T99 0261a10–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 995 - T99 0261a10–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa995/vi/tue_sy-thang" target="_blank" rel="noopener">sa995/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

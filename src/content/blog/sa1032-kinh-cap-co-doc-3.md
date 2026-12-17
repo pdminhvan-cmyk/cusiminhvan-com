@@ -28,7 +28,7 @@ Kinh thuộc quyển 37 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Tôn giả Xá-lợi-phất nghe tin gia chủ Cấp Cô Độc thân bị bệnh khổ. Nghe vạây, hỏi Tôn giả A-nan:</p>
 <p class="viet">“Thầy có biết chăng? Gia chủ Cấp Cô Độc thân đang bị bệnh khổ. Chúng ta hãy cùng đến thăm.”</p>
 <p class="viet">Tôn giả A-nan im lặng nhận lời. Khi ấy Tôn giả Xá-lợi-phất cùng Tôn giả A-nan đến nhà gia chủ Cấp Cô Độc. Gia chủ từ xa trông thấy Tôn giả Xá-lợi-phất, vịn giường muốn dậy… cho đến nói về ba thọ, đầy đủ như kinh Sai-ma,“… bệnh khổ của thân càng tăng chứ không giảm.”</p>
-<span class="kinh-cite">SA 1032 - T99 0269c09–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1032 - T99 0269c09–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Pháp không chấp trước
@@ -38,7 +38,7 @@ Kinh thuộc quyển 37 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Xá-lợi-phất cáo trưởng giả ngôn: “Đương như thị học: ‘Bất trước nhãn, bất y nhãn giới sanh tham dục thức; bất trước nhĩ, tỵ, thiệt, thân, ý diệc bất trước, bất y ý giới sanh tham dục thức. Bất trước sắc, bất y sắc giới sanh tham dục thức; bất trước thanh, hương, vị, xúc, pháp, bất y pháp giới sanh tham dục thức. Bất trước ư địa giới, bất y địa giới sanh tham dục thức; bất trước ư thủy, hoả, phong, không, thức giới, bất y thức giới sanh tham dục thức. Bất trước sắc ấm, bất y sắc ấm sanh tham dục thức; bất trước thọ, tưởng, hành, thức ấm, bất y thức ấm sanh tham dục thức.’”</p>
 <p class="viet">Tôn giả Xá-lợi-phất bảo gia chủ:</p>
 <p class="viet">“Nên học như vầy: Không chấp trước mắt, không có thức tham dục y trên nhãn giới mà sanh. Không chấp trước tai, mũi, lưỡi, thân, ý, không có thức tham dục y trên ý giới mà sanh. Không chấp trước sắc, không có thức tham dục y trên sắc giới sanh. Không chấp trước thanh, hương, vị, xúc, pháp, không có thức tham dục y trên pháp giới sanh. Không chấp trước địa giới, không có thức tham dục y trên địa giới sanh. Không chấp trước thủy, hỏa, phong, không, thức giới, không có thức tham dục y trên thức giới sanh. Không chấp trước sắc uẩn, không có thức tham dục y trên sắc uẩn sanh. Không chấp trước thọ, tưởng, hành, thức uẩn,… không có thức tham dục y trên thức ấm sanh.”</p>
-<span class="kinh-cite">SA 1032 - T99 0269c15–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1032 - T99 0269c15–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giọt nước mắt của người thí chủ
@@ -52,7 +52,7 @@ Kinh thuộc quyển 37 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">“Con không khiếp sợ hạ liệt. Con tự xét lại từ khi phụng sự Phật cho đến nay, đã hơn hai mươi năm, mà con chưa lần nào nghe Tôn giả Xá-lợi-phất nói pháp sâu xa, vi diệu như những gì vừa được nghe hôm nay.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất bảo gia chủ:</p>
 <p class="viet">“Từ lâu tôi cũng chưa từng vì các gia chủ nói pháp như vậy.”</p>
-<span class="kinh-cite">SA 1032 - T99 0269c23–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1032 - T99 0269c23–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lời thỉnh cầu cho người tại gia – Kết kinh
@@ -63,7 +63,7 @@ Kinh thuộc quyển 37 [Tạp A-hàm](/blog/category/kinh-dien/) (Taishō T2 s�
 <p class="viet">Gia chủ thưa Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Có bạch y tại gia nào có tín thù thắng, niệm thù thắng, lạc thù thắng, nhưng vì không nghe pháp sâu xa nên sanh ra thoái thất. Lành thay, Tôn giả Xá-lợi-phất! Xin Tôn giả thương xót vì hàng bạch y tại gia mà nói pháp thâm diệu. Tôn giả Xá-lợi-phất, hôm nay xin Tôn giả thọ thực tại đây.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất im lặng nhận lời. Gia chủ liền cho sửa soạn đồ ăn thức uống tinh khiết ngon lành cung kính cúng dường. Thọ thực xong, ngài lại vì gia chủ thuyết pháp, chỉ dạy, soi sáng, làm cho an vui, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1032 - T99 0269c28–0270a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1032 - T99 0269c28–0270a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1032/vi/tue_sy-thang" target="_blank" rel="noopener">sa1032/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

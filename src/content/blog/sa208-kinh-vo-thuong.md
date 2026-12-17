@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Mắt quá khứ, vị lai là vô thường, huống chi là mắt hiện tại. Đa văn Thánh đệ tử quán sát như vậy, sẽ không hoài niệm mắt quá khứ, không ham cầu mắt vị lai và đối với mắt hiện tại thì nhàm tởm, không ham muốn, ly dục, hướng đến chán bỏ. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.”</p>
-<span class="kinh-cite">SA 208 - T99 0052c08–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa208/vi/tue_sy-thang" target="_blank" rel="noopener">sa208/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 208 - T99 0052c08–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa208/vi/tue_sy-thang" target="_blank" rel="noopener">sa208/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như vô thường, đối với khổ, không, vô ngã cũng thuyết như vậy.</p>
 <p class="viet">Như bốn kinh nội nhập xứ, thì bốn kinh ngoại nhập xứ, sắc, thanh, hương, vị, xúc, pháp và bốn kinh nội ngoại nhập xứ cũng thuyết như vậy.</p>
-<span class="kinh-cite">SA 208 - T99 0052c12–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa208/vi/tue_sy-thang" target="_blank" rel="noopener">sa208/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 208 - T99 0052c12–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa208/vi/tue_sy-thang" target="_blank" rel="noopener">sa208/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

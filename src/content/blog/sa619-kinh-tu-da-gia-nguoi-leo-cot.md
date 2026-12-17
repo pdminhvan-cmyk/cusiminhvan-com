@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật tại Câu-tát-la nhân gian du hành, ư tư già đà tụ lạc bắc thân thứ lâm trung.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật du hành trong nhân gian đến trong rừng Thân-thứ, tại phía Bắc xóm Tư-già-đà. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 619 - T99 0173b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 619 - T99 0173b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thầy trò người leo cột phướn: hộ trì mình là hộ trì người - SA 619 ¶2-3</div><div class="kinh-body">
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Quá khứ thế thời hữu duyên tràng kỹ sư, kiên thướng thụ tràng, ngữ đệ tử ngôn: ‘Nhữ đẳng ư tràng thướng hạ hướng hộ ngã, ngã diệc hộ nhữ, điệt tương hộ trì, du hành hi hí, đa đắc tài lợi.’ Thời, kỹ đệ tử ngữ kỹ sư ngôn: ‘Bất như sở ngôn, đãn đương các các tự ái hộ, du hành hi hí, đa đắc tài lợi, thân đắc vô vi an ẩn nhi hạ.’ Kỹ sư đáp ngôn: ‘Như nhữ sở ngôn, các tự ái hộ, nhiên kỳ thử nghĩa diệc như ngã thuyết, kỷ tự hộ thời tức thị hộ tha, tha tự hộ thời diệc thị hộ kỷ; tâm tự thân cận, tu tập tùy hộ tác chứng, thị danh tự hộ hộ tha. Vân hà hộ tha tự hộ, bất khủng bố tha, bất vi tha, bất hại tha, từ tâm ai bỉ, thị danh hộ tha tự hộ.’ Thị cố, Tỳ-kheo! Đương như thị học. Tự hộ giả tu tứ niệm xử, hộ tha giả diệc tu tứ niệm xử.”</p>
 <p class="viet">“Thời quá khứ có một nghệ sư leo phướn, dựng cột phướn trên vai và bảo học trò: ‘Các con hãy leo lên, leo xuống cột phướn. Hãy hộ trì ta, ta cũng hộ trì các con; thay đổi nhau mà hộ trì, đi dạo làm trò vui, chúng ta sẽ kiếm được nhiều tiền của.’ Lúc ấy, người học trò bạch thầy: ‘Không bằng nói như vầy: Chỉ cần mỗi người tự chăm sóc hộ trì chính mình, đi dạo làm trò vui, thì sẽ kiếm được nhiều tiền của, thân được thư thả an ổn mà lên xuống.’ Ông thầy đáp: ‘Đúng như lời con nói, mỗi người phải tự chăm sóc hộ trì chính mình. Nhưng nghĩa này cũng như ta đã nói. Khi hộ trì mình, tức là hộ trì người khác. Khi hộ trì người khác cũng là hộ trì chính mình.’</p>
 <p class="viet">“Tâm tự thân cận, tu tập; tùy sự hộ trì mà tác chứùng. Đó gọi là tự hộ trì mình tức là hộ trì người. Thế nào là tự hộ trì mình tức là hộ trì người? Không khủng bố người khác, không chống trái người khác, không hại người khác, có từ tâm thương xót người. Đó gọi là tự hộ trì mình tức là hộ trì người. Cho nên các Tỳ-kheo cần phải học như vậy. Người tự hộ trì là tu tập bốn Niệm xứ. Hộ trì người cũng là tu tập bốn Niệm xứ.”</p>
-<span class="kinh-cite">SA 619 - T99 0173b06–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 619 - T99 0173b06–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 619 - T99 0173b18–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 619 - T99 0173b18–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa619/vi/tue_sy-thang" target="_blank" rel="noopener">sa619/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

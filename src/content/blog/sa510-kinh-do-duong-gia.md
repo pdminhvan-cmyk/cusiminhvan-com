@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thường khi nào Đức Phật và các đệ tử của Ngài vui vẻ mỉm cười là phải có duyên cớ. Vậy hôm nay Tôn giả vì nhân duyên gì lại mỉm cười như vậy?”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên đáp:</p>
 <p class="viet">“Câu hỏi chưa đúng lúc. Hãy vào thành Vương xá khất thực xong, trở về trước Thế Tôn rồi hãy hỏi việc này. Lúc ấy Thầy có thể hỏi và tôi sẽ trả lời Thầy.”</p>
-<span class="kinh-cite">SA 510 - T99 0135c18–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 510 - T99 0135c18–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Về trước Thế Tôn - SA 510 ¶6-8</div><div class="kinh-body">
@@ -51,14 +51,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên cùng Tôn giả Lặc-xoa-na vào thành Vương xá khất thực xong, trở về, rửa chân, cất y bát, rồi cùng đi đến chỗ Thế Tôn, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên.</p>
 <p class="viet">Tôn giả Lặc-xoa-na hỏi Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Sáng nay tôi cùng với Thầy ra khỏi núi Kỳ-xà-quật để đi khất thực. Đến chỗ nọ, Thầy lại vui vẻ mỉm cười. Tôi liền hỏi Thầy cười việc gì. Thầy nói tôi hỏi không đúng lúc. Bây giờ tôi hỏi lại, vì nhân duyên gì mà Thầy vui vẻ mỉm cười?”</p>
-<span class="kinh-cite">SA 510 - T99 0135c28–0136a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 510 - T99 0135c28–0136a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chúng sanh không có da - SA 510 ¶9-10</div><div class="kinh-body">
 <p class="han">尊者大目犍連語勒叉那：「我於路中見一大身眾生，舉身無皮，純一肉段，乘空而行，烏、鵄、鵰、鷲、野干、餓狗隨而擭食，或從脇肋探其內藏而取食之，苦痛切迫，啼哭號呼。我即思惟：『如是眾生得如是身，乃受如是不饒益苦。』」</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên nói với Tôn giả Lặc-xoa-na:</p>
 <p class="viet">“Giữa đường tôi thấy một chúng sanh to lớn, toàn thân không có da bao bọc, chỉ là một khối thịt, đi trong hư không, bị quạ, diều, két, kên kên, dã can chó đói rượt theo cấu xé để ăn, hoặc moi nội tạng ra khỏi xương sườn để ăn; thống khổ bức bách, kêu la, gào thét. Tôi liền nghĩ: ‘Chúng sanh này đã phải mang cái thân như vậy, mà còn phải chịu sự đau đớn vô ích như vậy.’”</p>
-<span class="kinh-cite">SA 510 - T99 0136a05–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 510 - T99 0136a05–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật xác nhận - SA 510 ¶11-13</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Trong chúng Thanh văn của Ta, người có thật nhãn, thật trí, thật nghĩa, thật pháp, thì sẽ thấy chúng sanh này nhất định không trở ngại. Ta cũng thấy chúng sanh này nhưng không nói, sợ người không tin. Vì sao? Những điều Như Lai nói, có kẻ không tin. Kẻ ngu si ấy phải chịu khổ lâu dài.</p>
 <p class="viet">“Này các Tỳ-kheo, chúng sanh kia, vào thời quá khứ, ở tại thành Vương xá này, đã làm nghề giết dê. Vì tội này nên đọa vào địa ngục trải qua trăm ngàn năm, chịu vô lượng khổ. Nay nó phải chịu cái thân như vậy, vì dư báo tội này, nên ngày nay phải tiếp tục chịu đau khổ như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy là như thật, không khác. Các ông cần nên ghi nhớ.”</p>
-<span class="kinh-cite">SA 510 - T99 0136a10–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 510 - T99 0136a10–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 510 - T99 0136a18–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 510 - T99 0136a18–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa510/vi/tue_sy-thang" target="_blank" rel="noopener">sa510/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

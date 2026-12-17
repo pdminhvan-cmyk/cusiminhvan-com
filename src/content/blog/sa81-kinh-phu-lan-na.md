@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Hiện Phú-lan-na Ca-diếp đang là thủ lãnh chúng ngoại đạo gồm năm trăm người, đang vây quanh trước sau, tiếng cười đùa huyên náo, bàn luận việc thế gian. Bấy giờ, Ca-diếp từ xa nhìn thấy Ly-xa Ma-ha-man đang đến, liền bảo các quyến thuộc của mình nên giữ yên tĩnh, ‘Các ông nên giữ yên lặng, đó là Ly-xa Ma-ha-man, là đệ tử của Sa môn Cù-đàm. Ông ta là đệ tử tại gia của Sa-môn Cù-đàm, và cũng là người đứng đầu ở Tỳ-da-ly. Ông ta luôn thích sự tĩnh lặng, và khen ngợi sự tĩnh lặng; chỗ Ông ta đến là nơi đồ chúng tĩnh lặng, vì thế cho nên các ông nên giữ sự yên lặng.’</p>
 <p class="viet">Khi Ma-ha-nam đến chỗ đồ chúng Phú-lan-na, cùng với Phú-lan-na thăm hỏi sức khỏe nhau, rồi ngồi qua một bên. Bấy giờ, Ma-ha-nam hỏi Phú-lan-na rằng:</p>
 <p class="viet">“Tôi nghe Phú-lan-na vì các đệ tử nói pháp rằng, sự cấu uế hiện có của chúng sanh không do nhân, không do duyên và, sự thanh tịnh hiện có của chúng sanh cũng không nhân, không duyên. Hiện thế gian đang truyền luận thuyết này. Ông nên xem xét lại, có phải đây là những lời hủy báng nhau của người ngoài, hay người đời bày đặt ra? đó là pháp, hay phi pháp? Ông có cùng tranh luận với người đời, bị nạn vấn, bị chỉ trích không?</p>
-<span class="kinh-cite">SA 81 - T99 0020b29–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 81 - T99 0020b29–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phú-lan-na: không nhân, không duyên - SA 81 ¶5</div><div class="kinh-body">
@@ -47,14 +47,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phú lan na Ca-diếp ngôn: “Thực hữu thử luận, phi thế vọng truyền. Ngã lập thử luận, thị như pháp luận, ngã thuyết thử pháp, giai thị thuận pháp, vô hữu thế nhân lai cộng nan vấn nhi a trách giả. Sở dĩ giả hà? Ma ha nam! Ngã như thị kiến, như thị thuyết: ‘Vô nhân, vô duyên chúng sanh hữu cấu, vô nhân, vô duyên chúng sanh thanh tịnh.’”</p>
 <p class="viet">Phú-lan-na Ca-diếp đáp:</p>
 <p class="viet">“Thật sự, có luận thuyết này, chứ không phải là người đời ngoa truyền. Tôi đã lập ra luận thuyết này. Ðó là luận như pháp. Tôi đã nói pháp này tất cả đều thuận theo pháp. Không có người thế gian nào đến đây nạn vấn và chỉ trích. Vì sao? Ma-ha-nam, tôi thấy như vậy, nói như vậy: ‘sự cấu uế hiện có của chúng sanh là không nhân, không duyên, và sự thanh tịnh hiện có của chúng sanh là không nhân, không duyên.’”</p>
-<span class="kinh-cite">SA 81 - T99 0020c17–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 81 - T99 0020c17–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ma-ha-nam trình Phật - SA 81 ¶6</div><div class="kinh-body">
 <p class="han">時，摩訶男聞富蘭那所說，心不喜樂，呵罵已，從坐起去，向世尊所，頭面禮足，却坐一面，以向與富蘭那所論事，向佛廣說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ha nam văn phú lan na sở thuyết, tâm bất hỷ lạc, a mạ dĩ, tòng tọa khởi khứ, hướng Thế Tôn sở, đầu diện lễ túc, khước tọa nhất diện, dĩ hướng dữ phú lan na sở luận sự, hướng Phật quảng thuyết.</p>
 <p class="viet">Khi Ma-ha-nam nghe những gì Phú-lan-na đã nói, lòng không vui, chỉ trích, rồi từ chỗ ngồi đứng dậy ra về. Ông đến chỗ Ðức Thế Tôn, đầu mặt lạy sát chân Phật, rồi ngồi qua một bên, đem tất cả mọi chuyện đã bàn luận cùng Phú-la-na trình hết lên Thế tôn.</p>
-<span class="kinh-cite">SA 81 - T99 0020c22–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 81 - T99 0020c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cấu uế có nhân, có duyên - SA 81 ¶7-11</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Ma-ha-nam, nếu sắc chỉ một mực là khổ, không phải lạc, không phải tùy lạc, không được trưởng dưỡng bởi lạc, xa lìa lạc, thì chúng sanh đã không nhân đây mà sanh ra sự ái lạc đắm trước. Nhưng, này Ma-ha-nam, sắc chẳng phải chỉ một mực là khổ, không phải lạc, mà là tùy lạc, được trưởng dưỡng bởi lạc, chẳng xa lìa lạc, cho nên chúng sanh nhiễm đắm sắc. Do nhiễm đắm nên bị trói buộc; vì bị trói buộc, nên có phiền não.</p>
 <p class="viet">“Này Ma-ha-nam, nếu thọ, tưởng, hành, thức chỉ một mực là khổ, không phải lạc, không phải tùy lạc, không được trưởng dưỡng bởi lạc, xa lìa lạc, thì chúng sanh đã không nhân đây mà sanh ra sự ái lạc đắm trước. Nhưng, này Ma-ha-nam, vì …… thức chẳng phải chỉ một mực là khổ, không phải lạc, mà là tùy lạc, được trưởng dưỡng bởi lạc, chẳng xa lìa lạc, cho nên chúng sanh nhiễm đắm …… thức. Vì đã bị nhiễm đắm nên bị trói buộc; vì bị trói buộc nên sanh ra phiền não.</p>
 <p class="viet">“Ðó gọi là có sự cấu uế của chúng sanh là có nhân, có duyên.</p>
-<span class="kinh-cite">SA 81 - T99 0020c24–0021a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 81 - T99 0020c24–0021a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thanh tịnh có nhân, có duyên - SA 81 ¶12-15</div><div class="kinh-body">
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Ma-ha-nam, nếu sắc chỉ một mực là lạc, chẳng phải khổ, chẳng phải tùy khổ, chẳng phải trưởng dưỡng ưu khổ, xa lìa khổ, thì chúng sanh không nên nhân sắc này mà sanh ra nhàm chán, xa lìa. Nhưng, này Ma-ha-nam, vì sắc chẳng phải chỉ một mực là lạc, mà là khổ, tùy khổ, nuôi lớn sầu khổ, chẳng xa lìa khổ, cho nên chúng sanh đối với sắc sanh ra nhàm chán, xa lìa. Vì nhàm chán nên không thích; vì không thích nên giải thóat.</p>
 <p class="viet">“Này Ma-ha-nam, nếu thọ, tưởng, hành, thức chỉ một mực là lạc, chẳng phải khổ, chẳng phải tùy khổ, chẳng phải trưởng dưỡng ưu khổ, xa lìa khổ, thì chúng sanh không nên nhân nơi …… thức mà sanh ra nhàm chán, xalìa. Nhưng, này Ma-ha-nam, vì thọ, tưởng, hành, thức chẳng phải chỉ một mực là lạc, mà là khổ, tùy khổ, nuôi lớn sầu khổ, chẳng xa lìa khổ, cho nên chúng sanh đối với sắc sanh ra nhàm chán, xa lìa. Vì nhàm chán nên không thích; vì không thích nên giải thóat.</p>
 <p class="viet">“Này Ma-ha-nam, đó gọi là sự thanh tịnh của chúng sanh là có nhân, có duyên.”</p>
-<span class="kinh-cite">SA 81 - T99 0021a11–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 81 - T99 0021a11–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi Ma-ha-nam nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Bài kệ tóm tắt</p>
 <p class="viet">Tri pháp cùng trọng đảm,<br>Vãng nghệ, quán, dục tham.<br>Kinh sanh, và lược thuyết,<br>Pháp ấn, Phú-lan-na.</p>
-<span class="kinh-cite">SA 81 - T99 0021a21–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 81 - T99 0021a21–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa81/vi/tue_sy-thang" target="_blank" rel="noopener">sa81/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

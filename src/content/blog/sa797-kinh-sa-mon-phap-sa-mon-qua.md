@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 797 - T99 0205b27–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa797/vi/tue_sy-thang" target="_blank" rel="noopener">sa797/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 797 - T99 0205b27–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa797/vi/tue_sy-thang" target="_blank" rel="noopener">sa797/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn quả đoạn những gì - SA 797 ¶2-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có pháp Sa-môn và quả Sa-môn. Hãy lắng nghe và suy nghĩ cho kỹ, Ta sẽ vì các ông mà nói:</p>
 <p class="viet">“Những gì là pháp Sa-môn? Đó là tám Thánh đạo, từ chánh kiến… cho đến chánh định. Những gì là quả Sa-môn? Đó là quả Tu-đà-hoàn, quả Tư-đà-hàm, quả A-na-hàm và quả A-la-hán.</p>
 <p class="viet">“Thế nào là quả Tu-đà-hoàn? Đoạn trừ ba kết. Thế nào là quả Tư-đà-hàm? Đoạn trừ ba kết; tham, nhuế, si mỏng. Thế nào là quả A-na-hàm? Đoạn sạch hết năm hạ phần kết. Thế nào là quả A-la-hán? Đoạn trừ vĩnh viễn tham, nhuế, si; đoạn trừ vĩnh viễn tất cả các thứ phiền não.”</p>
-<span class="kinh-cite">SA 797 - T99 0205b28–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa797/vi/tue_sy-thang" target="_blank" rel="noopener">sa797/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 797 - T99 0205b28–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa797/vi/tue_sy-thang" target="_blank" rel="noopener">sa797/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 797 - T99 0205c06–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa797/vi/tue_sy-thang" target="_blank" rel="noopener">sa797/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 797 - T99 0205c06–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa797/vi/tue_sy-thang" target="_blank" rel="noopener">sa797/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

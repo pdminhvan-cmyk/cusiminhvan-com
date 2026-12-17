@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đại vương từ đâu lại, mặc đồ tang, tóc bù xù vậy?”</p>
 <p class="viet">Vua Ba-tư-nặc thưa:</p>
 <p class="viet">“Bạch Thế Tôn, con đã mất bà nội mà con rất kính trọng. Bà đã bỏ con ra đi. Con đã đưa ra ngoài thành để hỏa táng, cúng dường xong, rồi đến Thế Tôn.”</p>
-<span class="kinh-cite">SA 1227 - T99 0335b10–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1227 - T99 0335b10–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không thể cứu được bà - SA 1227 ¶4-5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đại vương thương kính bà nội lắm phải không?”</p>
 <p class="viet">Vua Ba-tư-nặc bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, rất kính trọng thương mến. Bạch Thế Tôn, nếu đem những gì có được ở trong nước như voi, ngựa, bảy báu, cho đến ngai vàng đem bố thí hết cho người mà có thể cứu sống bà nội thì con sẽ bố thí hết. Nhưng vĩnh viễn đã không thể cứu được; kẻ sống người chết mãi mãi xa lìa; nhớ thương, buồn khổ, không tự mình vượt nổi. Con đã từng nghe Thế Tôn nói: ‘Tất cả chúng sanh, tất cả côn trùng, cho đến tất cả quỷ thần, có sanh đều phải chết, rốt cùng cũng phải chấm dứt, không có ai sanh ra mà không chết.’ Hôm nay con mới nhận thấy lời Thế Tôn nói đúng.”</p>
-<span class="kinh-cite">SA 1227 - T99 0335b12–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1227 - T99 0335b12–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Có sanh đều phải chết - SA 1227 ¶6-7</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đúng vậy! Đúng vậy! Tất cả chúng sanh, tất cả côn trùng, cho đến tất cả quỷ thần, có sanh đều phải chết, rốt cùng cũng phải chấm dứt, không có ai sanh ra mà không chết.”</p>
 <p class="viet">Phật bảo Đại vương tiếp:</p>
 <p class="viet">“Cho dù dòng họ Bà-la-môn, Sát-đế-lợi, hay gia chủ, nếu có sanh đều phải chết, không ai không chết. Cho dù là Đại vương Sát-đế-lợi, ở ngôi quán đảnh, làm vua bốn thiên hạ, được sức tự tại; đối với các địch quốc đều hàng phục, cuối cùng không ai là không chết. Lại nữa, Đại vương, dù sanh trời Trường thọ, làm vua Thiên cung, tự tại khoái lạc, cuối cùng cũng phải chấm dứt. Lại nữa, Đại vương, Tỳ-kheo A-la-hán các lậu đã hết, đã lìa các gánh nặng, việc cần làm đã làm xong, đã được lợi mình, hết các hữu kết, chánh trí, tâm khéo giải thoát, vị ấy cũng phải chấm dứt, xả thân vào Niết-bàn. Lại nữa, hàng Duyên giác, khéo điều phục, khéo tịch tĩnh, khi hết thân mạng này, cuối cùng cũng vào Niết-bàn. Chư Phật Thế Tôn đầy đủ mười lực, bốn vô sở úy, hơn tiếng rống sư tử, cuối cùng cũng xả thân vào Bát-niết-bàn. Vì vậy, Đại vương nên biết, tất cả chúng sanh, tất cả côn trùng, cho đến tất cả quỷ thần, có sanh đều phải chết, rốt cùng cũng phải chấm dứt, không có ai sanh ra mà không chết.”</p>
-<span class="kinh-cite">SA 1227 - T99 0335b23–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1227 - T99 0335b23–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: chúng sanh đi theo nghiệp mình - SA 1227 ¶8-10</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tất cả loài chúng sanh,<br>Có mạng đều phải chết;<br>Chúng đi theo nghiệp mình,<br>Tự nhận quả thiện ác.</p>
 <p class="viet">Nghiệp ác vào địa ngục,<br>Làm lành lên trên trời;<br>Tu tập đạo thắng diệu,<br>Lậu hết, Bát-niết-bàn.</p>
 <p class="viet">Như Lai và Duyên giác,<br>Thanh văn đệ tử Phật;<br>Đều phải bỏ thân mạng,<br>Huống là người phàm phu.</p>
-<span class="kinh-cite">SA 1227 - T99 0335c08–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1227 - T99 0335c08–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ba-tư-nặc vương văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1227 - T99 0335c14–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1227 - T99 0335c14–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1227/vi/tue_sy-thang" target="_blank" rel="noopener">sa1227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

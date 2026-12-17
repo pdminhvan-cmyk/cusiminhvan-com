@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, cây Kỳ-đà thuộc nước Xá-vệ. Bấy giờ có Bà-la-môn trẻ tuổi tên là Uất-đa-la đến chỗ Đức Phật. Sau khi chào hỏi xong, lui qua ngồi một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, con thường đi khất thực như pháp, đem cúng dường cho cha mẹ, khiến cho ông bà được an vui, xa lìa khổ. Bạch Thế Tôn, việc làm của con như vậy có nhiều phước không?”</p>
-<span class="kinh-cite">SA 88 - T99 0022b20–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa88/vi/tue_sy-thang" target="_blank" rel="noopener">sa88/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 88 - T99 0022b20–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa88/vi/tue_sy-thang" target="_blank" rel="noopener">sa88/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật: thật có nhiều phước - SA 88 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thật có nhiều phước. Vì sao? Vì nếu có người nào khất cầu đúng pháp, để cúng dường cha mẹ, làm cho an vui, trừ khổ não, thì thật là người có phước lớn.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn liền nói bài kệ rằng:</p>
 <p class="viet">Như ngươi đối cha mẹ,<br>Cung kính và cúng dường,<br>Đời này lưu tiếng thơm,<br>Khi chết được lên trời.</p>
-<span class="kinh-cite">SA 88 - T99 0022b25–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa88/vi/tue_sy-thang" target="_blank" rel="noopener">sa88/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 88 - T99 0022b25–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa88/vi/tue_sy-thang" target="_blank" rel="noopener">sa88/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，年少欝多羅歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, niên thiểu uất đa la hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 88 - T99 0022b29–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa88/vi/tue_sy-thang" target="_blank" rel="noopener">sa88/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 88 - T99 0022b29–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa88/vi/tue_sy-thang" target="_blank" rel="noopener">sa88/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

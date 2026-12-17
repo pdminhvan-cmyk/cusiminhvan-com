@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại giảng đường Trùng các, bên ao Di hầu, nước Tỳ-xá-ly. Bấy giờ có bốn mươi Tỳ-kheo ở làng Ba-lê-da, tất cả đều tu hạnh a-lan-nhã với y phấn tảo và đi khất thực, còn ở địa vị hữu học, chưa ly dục. Họ cùng đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên.</p>
 <p class="viet">Bấy giờ, Thế Tôn nghĩ thầm: ‘Bốn mươi Tỳ-kheo này đang ở làng Ba-lê-da, đều tu hạnh a-lan-nhã với y phấn tảo và đi khất thực, còn ở địa vị hữu học, chưa ly dục. Hôm nay Ta nên thuyết pháp cho họ để ngay đời này họ chẳng khởi các lậu, tâm được giải thoát.’ Thế Tôn bảo bốn mươi Tỳ-kheo ở làng Ba-lê-da:</p>
-<span class="kinh-cite">SA 937 - T99 0240b13–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 937 - T99 0240b13–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Máu đã đổ nhiều hơn bốn biển - SA 937 ¶3-8</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như chúng con hiểu ý nghĩa của lời Thế Tôn nói, chúng con đã trôi lăn trong sanh tử, thân bị phá hoại, máu tuôn chảy rất nhiều, nhiều hơn cả nước bốn biển lớn.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Các ông mãi luân chuyển sanh tử, máu trong thân thể tuôn chảy rất nhiều, hơn cả nước sông Hằng và nước bốn biển lớn. Vì sao? Vì các ông đã từng sanh trong loài voi, hoặc bị cắt tai, mũi, đầu, đuôi, bốn chân, máu huyết vô lượng; hoặc mang thân ngựa, thân lạc đà, thân trâu, chó, thân các loài cầm thú bị cắt đứt tai, mũi, đầu, chân, toàn thân, máu tuôn chảy vô lượng. Các ông đã từng bị giặc cướp, bị người sát hại, cắt đứt đầu, chân, tai, mũi, toàn thân bị phân ly, máu tuôn chảy vô lượng. Các ông đã từng chịu thân hoại mệnh chung bỏ trong nghĩa địa, máu huyết tanh nồng, tuôn chảy số lượng không lường; hoặc đọa địa ngục, súc sanh, ngạ quỷ, rồi thân hoại mênh chung, máu huyết tuôn chảy cũng vô lượng.”</p>
-<span class="kinh-cite">SA 937 - T99 0240b19–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 937 - T99 0240b19–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm uẩn vô thường, vô ngã - SA 937 ¶9-11</div><div class="kinh-body">
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối thọ, tưởng, hành, thức cũng lại như thế.”</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Những gì thuộc về sắc quá khứ, vị lai, hiện tại, hoặc trong hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp hoặc xấu, hoặc xa hoặc gần, tất cả đều chẳng phải ngã, chẳng khác ngã, chẳng ở trong nhau, biết như thật thế. Đối với thọ, tưởng, hành, thức cũng lại như vậy. Thánh đệ tử quán sát như thế đối với sắc sanh chán lìa, đối thọ, tưởng, hành, thức sanh chán lìa, đã chán lìa nên chẳng ưa thích, vì chẳng ưa thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, việc cần làm đã làm xong, tự biết không còn thọ thân sau.”</p>
-<span class="kinh-cite">SA 937 - T99 0240c10–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 937 - T99 0240c10–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是法時，四十比丘波梨耶聚落住者不起諸漏，心得解脫。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị pháp thời, tứ thập Tỳ-kheo ba lê da tụ lạc trú giả bất khởi chư lậu, tâm đắc giải thoát. Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Khi Phật nói pháp này, bốn mươi Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 937 - T99 0240c22–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 937 - T99 0240c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa937/vi/tue_sy-thang" target="_blank" rel="noopener">sa937/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

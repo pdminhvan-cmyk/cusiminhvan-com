@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá.</p>
 <p class="viet">Bấy giờ, Tôn giả Ni-câu-luật Tướng ở chỗ hoang dã nơi ở của cầm thú. Tôn giả Bà-kỳ-xá xuất gia chưa lâu mà có những oai nghi như vầy: sống nương vào thành ấp, làng xóm. Sáng sớm đắp y, ôm bát vào thành ấp, làng xóm đó khất thực, khéo bảo vệ thân mình, giữ gìn các căn môn, nhiếp tâm cột niệm. Ăn xong, trở về trú xứ, cất y bát, rửa chân xong, vào thất tọa thiền, giây lát xả thiền. Không chấp đắm khất thực, nhưng vị kia không tùy thời giáo thọ, giáo giới, nên tâm không an lạc, giống như sống trong chỗ thâm sau, chung quanh bị che kín.</p>
 <p class="viet">Rồi, Tôn giả Bà-kỳ-xá suy nghĩ: “Ta không được lợi, khó được, chứ không phải dễ được! Ta không được tùy thời giáo thọ, giáo giới, nên tâm không an lạc, giống như sống trong chỗ thâm sau, chung quanh bị che kín. Nay ta nên nói kệ tán thán sự nhàm chán của mình.” Liền nói kệ:</p>
-<span class="kinh-cite">SA 1213 - T99 0330c21–0331a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1213 - T99 0330c21–0331a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ tự nhàm chán, xa lìa - SA 1213 ¶4-10</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đại địa và hư không,<br>Các sắc tượng thế gian;<br>Chúng là pháp biến diệt,<br>Vắng lặng tự quyết định.</p>
 <p class="viet">Tu tập lâu pháp khí,<br>Mà được tam-ma-đề;<br>Không xúc, không dối nịnh,<br>Tâm này rất chuyên chú.</p>
 <p class="viet">Thánh kia Niết-bàn lâu,<br>Cột niệm đợi thời diệt.</p>
-<span class="kinh-cite">SA 1213 - T99 0331a02–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1213 - T99 0331a02–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，尊者婆耆舍說自厭離偈，心自開覺，於不樂等開覺已，欣樂心住。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả bà kỳ xá thuyết tự yếm ly kệ, tâm tự khai giác, ư bất lạc đẳng khai giác dĩ, hân lạc tâm trú.</p>
 <p class="viet">Khi Tôn giả nói kệ tự nhàm chán, xa lìa; tâm tự khai giác đối với những điều không vui, sau khi đã khai giác rồi thì tâm trụ hân hoan.</p>
-<span class="kinh-cite">SA 1213 - T99 0331a15–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1213 - T99 0331a15–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

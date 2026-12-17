@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chớ lạc, chớ khổ. Vì sao? Có địa ngục gọi là Sáu xúc nhập xứ. Chúng sanh sanh ở trong địa ngục này, mắt chỉ thấy sắc không đáng ưa, chứ không thấy sắc đáng ưa; chỉ thấy sắc không đáng tưởng nhớ, chứ không thấy sắc đáng được tưởng nhớ; chỉ thấy sắc không lành, chứ không thấy sắc lành. Vì những nhân duyên này nên chỉ một mực nhận lãnh buồn khổ mà thôi. Tai đối với âm thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý thức đối pháp cũng chỉ thấy không đáng yêu, chứ không thấy đáng yêu; chỉ thấy việc không đáng nhớ, chứ không thấy đáng nhớ; chỉ thấy pháp không lành, chứ không thấy pháp lành. Vì những nguyên nhân này nên luôn luôn phải chịu buồn khổ.</p>
-<span class="kinh-cite">SA 210 - T99 0053a12–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 210 - T99 0053a12–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cõi trời Sáu xúc - SA 210 ¶3</div><div class="kinh-body">
 <p class="han">「諸比丘！有六觸入處，其有眾生生彼處者，眼見可愛、不見不可愛，見可念色、非不可念色，見善色、非不善色，以是因緣故，一向長受喜樂。耳聲、鼻香、舌味、身觸、意所識法，可愛非不可愛、可念非不可念、見善非不善。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Hữu lục xúc nhập xử, kỳ hữu chúng sanh sanh bỉ xử giả, nhãn kiến khả ái, bất kiến bất khả ái, kiến khả niệm sắc, phi bất khả niệm sắc, kiến thiện sắc, phi bất thiện sắc, dĩ thị nhân duyên cố, nhất hướng trường thọ hỷ lạc. Nhĩ thanh, tỵ hương, thiệt vị, thân xúc, ý sở thức pháp, khả ái phi bất khả ái, khả niệm phi bất khả niệm, kiến thiện phi bất thiện.”</p>
 <p class="viet">“Này các Tỳ-kheo, có cõi trời gọi là Sáu xúc nhập xứ. Chúng sanh sanh vào nơi này, mắt chỉ thấy sắc đáng yêu, chứ không thấy sắc không đáng yêu; chỉ thấy sắc đáng nhớ, chứ không thấy sắc không đáng nhớ; chỉ thấy sắc lành, chứ không thấy sắc không lành. Vì những nguyên nhân này, nên luôn luôn chỉ cảm nhận vui thích mà thôi. Và tai đối với âm thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý thức đối với pháp là đáng yêu, chứ không phải không đáng yêu; là đáng nhớ, chứ không phải không đáng nhớ; là lành, chứ không phải là không lành.</p>
-<span class="kinh-cite">SA 210 - T99 0053a19–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 210 - T99 0053a19–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 210 - T99 0053a24–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 210 - T99 0053a24–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

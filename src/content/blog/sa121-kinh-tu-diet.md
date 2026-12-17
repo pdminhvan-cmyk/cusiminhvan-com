@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Bấy giờ có Tỳ-kheo thị giả tên là La-đà.</p>
 <p class="viet">Bấy giớ Thế Tôn nói với La-đà:</p>
 <p class="viet">“Những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều là pháp chết; những gì thuộc về thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều là pháp chết.”</p>
-<span class="kinh-cite">SA 121 - T99 0039c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 121 - T99 0039c15–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp: vô thường, khổ, không phải ngã - SA 121 ¶3-4</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này La-đà, nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy sắc là ngã, khác ngã, hay ở trong nhau chăng?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 121 - T99 0039c20–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 121 - T99 0039c20–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không chấp giữ, tự giác ngộ Niết-bàn - SA 121 ¶5</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo la đà: “Nhược đa văn thánh đệ tử ư thử ngũ thọ ấm như thực quán sát phi ngã, phi ngã sở giả, ư chư thế gian đô vô sở thủ, vô sở thủ giả vô sở trước, vô sở trước cố tự giác Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử đối với năm thọ ấm này không thấy là ngã, là ngã sở nên đối với các pháp thế gian không chấp giữ. Vì không có gì chấp giữ nên không có gì để dính mắc. Vì không có gì để dính mắc nên tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 121 - T99 0039c26–0040a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 121 - T99 0039c26–0040a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, la đà Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 121 - T99 0040a02–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 121 - T99 0040a02–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

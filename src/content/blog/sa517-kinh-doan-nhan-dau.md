@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại thành Vương xá… cho đến Tôn giả Đại Mục-kiền-liên giữa đường thấy một chúng sanh thân thể to lớn, không có đầu, hai bên có mắt, trước ngực có miệng, thân thể thường chảy máu, các loài trùng rúc rỉa, đau đớn tận xương tủy… cho đến Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Vương xá này, ưa cắt đầu người. Vì tội này nên ở trong trăm ngàn năm đọa vào địa ngục, chịu vô lượng khổ. Nay vì dư báo nên nó phải chịu cái thân như vậy, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là như thật không khác. Các ông cần nên ghi nhớ.”</p>
-<span class="kinh-cite">SA 517 - T99 0136c17–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa517/vi/tue_sy-thang" target="_blank" rel="noopener">sa517/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 517 - T99 0136c17–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa517/vi/tue_sy-thang" target="_blank" rel="noopener">sa517/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như đoạn nhân đầu, tróc đầu diệc như thị.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
 <p class="viet">Như chặt đầu người, nắm đầu người cũng như vậy.</p>
-<span class="kinh-cite">SA 517 - T99 0136c23–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa517/vi/tue_sy-thang" target="_blank" rel="noopener">sa517/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 517 - T99 0136c23–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa517/vi/tue_sy-thang" target="_blank" rel="noopener">sa517/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

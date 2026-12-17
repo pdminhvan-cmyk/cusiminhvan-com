@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, không.”</p>
 <p class="viet">“Tai, mũi, lưỡi, thân, ý lại cũng như vậy. Như vậy đa văn Thánh đệ tử đối với mắt sanh nhàm tởm; nhàm tởm nên không ưa thích, không ưa thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
 <p class="viet">Tỳ-kheo ấy nghe Phật thuyết về kinh thí dụ hai tay hợp lại phát tiếng, một mình đi đến chỗ vắng, tinh cần tư duy, sống không buông lung, … tự biết không còn thọ thân sau, thành A-la-hán.</p>
-<span class="kinh-cite">SA 273 - T99 0072b20–0073a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa273/vi/tue_sy-thang" target="_blank" rel="noopener">sa273/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 273 - T99 0072b20–0073a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa273/vi/tue_sy-thang" target="_blank" rel="noopener">sa273/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA275 - Kinh Nan-đà (<span class="han">難陀</span>)
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi ấy có Tỳ-kheo nọ nói kệ:</p>
 <p class="viet">Khéo đóng cửa các căn,<br>Nhiếp tâm, trú chánh niệm,<br>Ăn uống biết điều độ,<br>Giác biết các tướng tâm,<br>Thiện nam tử Nan-đà,<br>Được Thế Tôn khen ngợi.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 275 - T99 0073a23–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa275/vi/tue_sy-thang" target="_blank" rel="noopener">sa275/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 275 - T99 0073a23–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa275/vi/tue_sy-thang" target="_blank" rel="noopener">sa275/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA277 - Kinh Luật Nghi Bất Luật Nghi (<span class="han">律義不律義 </span>)
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có bất luật nghi và luật nghi, các Tỳ-kheo hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói. Thế nào là bất luật nghi? Nếu nhãn căn không được luật nghi thâu giữ, thì nhãn thức bị đắm sắc. Vì bị đắm sắc nên sanh ra khổ thọ. Vì khổ thọ nên không được nhất tâm. Vì không nhất tâm nên không thấy biết như thật. Vì không thấy biết như thật nên không lìa nghi hoặc. Vì không lìa nghi hoặc nên bị chúng làm mê lầm chịu khổ mãi mãi. Tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là bất luật nghi.</p>
 <p class="viet">“Thế nào là luật nghi? Nếu nhãn căn được luật nghi thâu giữ; khi nhãn thức nhận thức sắc, tâm không nhiễm trước. Khi tâm đã không nhiễm trước thì thường trụ an vui. Vì tâm đã trụ trong an vui nên thường được nhất tâm. Vì đã nhất tâm nên thấy biết như thật. Vì đã thấy biết như thật nên lìa nghi hoặc. Vì đã lìa nghi hoặc nên không bị chúng làm mê lầm và thường trụ trong an vui. Tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là luật nghi.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 277 - T99 0075c19–0076a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa277/vi/tue_sy-thang" target="_blank" rel="noopener">sa277/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 277 - T99 0075c19–0076a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa277/vi/tue_sy-thang" target="_blank" rel="noopener">sa277/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nan-đà được nhắc là người ái dục nặng nhất, vậy mà vẫn chuyển hóa được. Kinh cho thấy không ai bị định sẵn bởi thói quen cũ.

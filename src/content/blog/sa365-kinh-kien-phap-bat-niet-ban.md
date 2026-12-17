@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Gọi là ‘Bát-niết-bàn ngay trong đời hiện tại.’ Vậy thế nào là Như Lai nói về Bát-niết-bàn ngay trong đời hiện tại?”</p>
-<span class="kinh-cite">SA 365 - T99 0101a06–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 365 - T99 0101a06–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật - SA 365 ¶3</div><div class="kinh-body">
 <p class="han">諸比丘白佛：「世尊是法根、法眼、法依。善哉！世尊！唯願為說見法般涅槃，諸比丘聞已，當受奉行。云何比丘得見法般涅槃？」</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là căn bản của pháp, là con mắt của pháp, là sở y của pháp. Lành thay, Thế Tôn! Cúi xin vì chúng con mà nói về Niết-bàn ngay trong đời hiện tại. Các Tỳ-kheo nghe xong sẽ y theo lời dạy mà thực hành.”</p>
-<span class="kinh-cite">SA 365 - T99 0101a08–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 365 - T99 0101a08–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không khởi các lậu, tâm khéo giải thoát - SA 365 ¶4</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Đế thính, thiện tư, đương vị nhữ thuyết. Nhược hữu Tỳ-kheo ư lão, bệnh, tử, yếm, ly dục, diệt tận, bất khởi chư lậu, tâm thiện giải thoát, thị danh Tỳ-kheo đắc kiến pháp bát-niết-bàn.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói. Nếu có Tỳ-kheo đối với già, bệnh, chết sanh nhàm tởm, ly dục, diệt tận, không khởi lên các lậu, tâm khéo giải thoát, đó gọi là Tỳ-kheo Bát-niết-bàn ngay trong đời hiện tại.”</p>
-<span class="kinh-cite">SA 365 - T99 0101a11–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 365 - T99 0101a11–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 365 - T99 0101a14–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 365 - T99 0101a14–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa365/vi/tue_sy-thang" target="_blank" rel="noopener">sa365/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

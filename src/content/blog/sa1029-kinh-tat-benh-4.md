@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Nói như trên.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo tụ tập nơi giảng đường Già-lê-lệ, đa số đều bị bệnh. Nói như trên, chỉ có một vài sai biệt là: cho đến “… Thánh đệ tử nên quán sát như vầy, ở nơi sắc mà giải thoát, ở nơi thọ, tưởng, hành, thức giải thoát. Ta nói những người này giải thoát sanh, lão, bệnh, tử.”</p>
-<span class="kinh-cite">SA 1029 - T99 0269a13–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1029 - T99 0269a13–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về các thọ - SA 1029 ¶3-8</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Buộc niệm vào diệu cảnh,<br>Chánh hướng đợi hết đời.</p>
 <p class="viet">Nếu Tỳ-kheo tinh cần,<br>Chánh trí chẳng xiêu động;<br>Đối với mọi thọ này,<br>Kẻ trí thường giác tri.</p>
 <p class="viet">Thấu rõ các thọ rồi,<br>Hiện tại hết các lậu,<br>Mạng chung nương trí tuệ,<br>Niết-bàn không đọa lạc.</p>
-<span class="kinh-cite">SA 1029 - T99 0269a17–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1029 - T99 0269a17–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘歡喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo hoan hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 1029 - T99 0269a28–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1029 - T99 0269a28–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1029/vi/tue_sy-thang" target="_blank" rel="noopener">sa1029/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

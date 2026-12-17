@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có pháp Sa-môn, Sa-môn và nghĩa Sa-môn. Hãy lắng nghe và suy nghĩ cho kỹ, Ta sẽ vì các ông mà nói:</p>
 <p class="viet">“Những gì là pháp Sa-môn? Đó là tám Thánh đạo, từ chánh kiến… cho đến chánh định. Những gì là Sa-môn? Người thành tựu pháp Sa-môn này. Những gì là nghĩa Sa-môn? Đã đoạn trừ vĩnh viễn tham dục, sân nhuế, si mê; đoạn trừ vĩnh viễn tất cả các phiền não.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 798 - T99 0205c09–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa798/vi/tue_sy-thang" target="_blank" rel="noopener">sa798/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 798 - T99 0205c09–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa798/vi/tue_sy-thang" target="_blank" rel="noopener">sa798/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA800 - Kinh Pháp Bà-la-môn Và Phạm Hạnh (<span class="han">婆羅門</span>)
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如是婆羅門法、婆羅門、婆羅門義、婆羅門果。梵行法、梵行者、梵行義、梵行果亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị Bà-la-môn pháp, Bà-la-môn, Bà-la-môn nghĩa, Bà-la-môn quả. Phạm hạnh pháp, phạm hạnh giả, phạm hạnh nghĩa, phạm hạnh quả diệc như thướng thuyết.</p>
 <p class="viet">Cũng vậy, pháp Bà-la-môn, Bà-la-môn, nghĩa Bà-la-môn, quả Bà-la-môn; pháp phạm hạnh, người phạm hạnh, nghĩa phạm hạnh, quả phạm hạnh, đều nói như trên.</p>
-<span class="kinh-cite">SA 800 - T99 0205c21–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa800/vi/tue_sy-thang" target="_blank" rel="noopener">sa800/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 800 - T99 0205c21–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa800/vi/tue_sy-thang" target="_blank" rel="noopener">sa800/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA801 - Kinh Năm Pháp (<span class="han">饒益</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, Tỳ-kheo đầu đêm, cuối đêm, không đắm say ngủ nghỉ, mà luôn tinh cần tư duy. Đó là pháp thứ tư mang lại nhiều lợi ích cho sự tu An-na-ban-na niệm.</p>
 <p class="viet">“Lại nữa, Tỳ-kheo ở trong rừng hoang vắng, xa lìa những nơi náo nhiệt. Đó là pháp thứ năm mang lại nhiều lợi ích cho sự tu An-na-ban-na niệm.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 801 - T99 0205c24–0206a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa801/vi/tue_sy-thang" target="_blank" rel="noopener">sa801/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 801 - T99 0205c24–0206a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa801/vi/tue_sy-thang" target="_blank" rel="noopener">sa801/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt ôm việc, ăn uống vừa phải, ngủ đủ mà không ngủ nướng, có một góc yên tĩnh. Thiếu những điều kiện ấy thì ngồi thở cũng khó yên.
@@ -83,7 +83,7 @@ Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt �
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nên tu An-na-ban-na niệm. Nếu Tỳ-kheo tu tập An-na-ban-na niệm, tu tập nhiều, thân chỉ tức và tâm chỉ tức, có giác, có quán, tịch diệt, thuần nhất, phân minh tưởng, tu tập đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 802 - T99 0206a09–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa802/vi/tue_sy-thang" target="_blank" rel="noopener">sa802/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 802 - T99 0206a09–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa802/vi/tue_sy-thang" target="_blank" rel="noopener">sa802/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA804 - Kinh Đoạn Giác Tưởng (<span class="han">斷覺想</span>)
@@ -96,7 +96,7 @@ Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt �
 <p class="viet">“Hãy tu An-na-ban-na niệm tu tập An-na-ban-na niệm, tu tập nhiều, sẽ đoạn trừ các giác tưởng. Thế nào tu tập An-na-ban-na niệm, tu tập nhiều, sẽ đoạn trừ các giác tưởng? Tỳ-kheo nào nương vào làng xóm, thành ấp mà ở, nói đầy đủ như trên… cho đến khéo học đối với việc quán sát diệt khi hơi thở ra. Đó gọi là tu tập An-na-ban-na niệm, tu tập nhiều, sẽ đoạn trừ các giác tưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như đoạn trừ giác tưởng, cũng vậy không dao động, được quả lớn, phước lợi lớn; cũng vậy được cam lộ, cứu cánh cam lộ và được hai quả, bốn quả, bảy quả, kinh nào cũng nói như trên.</p>
-<span class="kinh-cite">SA 804 - T99 0206b16–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa804/vi/tue_sy-thang" target="_blank" rel="noopener">sa804/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 804 - T99 0206b16–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa804/vi/tue_sy-thang" target="_blank" rel="noopener">sa804/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA806 - Kinh Kế-tân-na (<span class="han">罽賓那</span>)
@@ -117,7 +117,7 @@ Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt �
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào nương vào làng xóm mà ở, sáng sớm đắp y mang bát vào thôn khất thực, ăn xong trở về tinh xá cất y bát, sau khi rửa chân xong, vào ngồi trong rừng, hoặc nơi phòng vắng, đất trống, cột niệm tư duy… cho đến, quán sát diệt, thở ra, phải khéo học. Đó gọi là Tam-muội, nếu Tỳ-kheo nào ngồi trang nghiêm suy tư, thân tâm sẽ bất động, an trụ thắng diệu trụ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 806 - T99 0206c15–0207a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa806/vi/tue_sy-thang" target="_blank" rel="noopener">sa806/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 806 - T99 0206c15–0207a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa806/vi/tue_sy-thang" target="_blank" rel="noopener">sa806/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt viết Phật và Tôn giả vào "thành Vương xá" khất thực, trong khi bản Hán ghi 舍衛城 (thành Xá-vệ), phù hợp với bối cảnh vườn Cấp Cô Độc. Bài giữ nguyên văn; nên hiểu là thành Xá-vệ.
@@ -136,7 +136,7 @@ Ghi chú bản dịch: bản Việt viết Phật và Tôn giả vào "thành V�
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu có chánh thuyết nào về Thánh trụ, Thiên trụ, Phạm trụ, Học trụ, Vô học trụ, Như Lai trụ; và hiện pháp lạc trụ của Thánh nhân vô học mà hàng hữu học chưa được sẽ được, chưa đến sẽ đến, chưa chứng sẽ chứng; đó là nói về An-na-ban-na niệm. Đây là chánh thuyết. Vì sao? Vì An-na-ban-na niệm là Thánh trụ, Thiên trụ, Phạm trụ… cho đến Vô học hiện pháp lạc trú.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 807 - T99 0207a09–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa807/vi/tue_sy-thang" target="_blank" rel="noopener">sa807/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 807 - T99 0207a09–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa807/vi/tue_sy-thang" target="_blank" rel="noopener">sa807/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chi tiết đáng chú ý: Phật mô tả chính mình cũng đi từ "tư duy thô" sang "tư duy vi tế". Niệm hơi thở không phải pháp dành riêng cho người mới, mà là chỗ an trú cả của bậc giác ngộ.
@@ -153,7 +153,7 @@ Chi tiết đáng chú ý: Phật mô tả chính mình cũng đi từ "tư duy 
 <p class="viet">“Này Ma-ha-nam, Học trụ khác, Như Lai trụ khác. Ma-ha-nam, Học trụ là do đoạn trừ năm triền cái mà an trụ nhiều. Như Lai trụ đối với năm triền cái đã đoạn, đã biến tri, chặt đứt gốc rễ của nó, như chặt đầu cây đa-la, làm cho không còn sanh trưởng nữa, ở đời vị lai trở thành pháp bất sanh.</p>
 <p class="viet">“Một thời, Thế Tôn ở trong rừng Nhất-xà-năng-già-la. Bấy giờ Thế Tôn bảo các Tỳ-kheo: ‘Ta muốn ở trong rừng Nhất-xà-năng-già-la này thiền tọa trong vòng hai tháng, Tỳ-kheo các ông chớ tới lui, chỉ trừ Tỳ-kheo đưa thức ăn và lúc bố-tát, nói đầy đủ như trước… cho đến Vô học hiện pháp lạc trụ.’ Này Ma-ha-nam, vì vậy cho nên biết, Học trụ khác, Như Lai trụ khác.”</p>
 <p class="viet">Sau khi Ma-ha-nam thuộc dòng họ Thích nghe những gì Tỳ-kheo Ca-ma đã nói, hoan hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 808 - T99 0207b07–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa808/vi/tue_sy-thang" target="_blank" rel="noopener">sa808/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 808 - T99 0207b07–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa808/vi/tue_sy-thang" target="_blank" rel="noopener">sa808/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

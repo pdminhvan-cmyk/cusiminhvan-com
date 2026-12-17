@@ -43,7 +43,7 @@ Kinh mở đầu khi A-nan đi khất thực đến nhà Ưu-bà-di Lộc Trụ:
 <p class="viet">Một thời Đức Phật ở trong vườn Trúc, khu Ca-lan-đà tại thành Vương xá. Bấy giờ, sáng sớm, Tôn giả A-nan đắp y, ôm bát, đi đến thành Xá-vệ, lần lượt khất thực, đến nhà Ưu-bà-di Lộc Trụ. Ưu-bà-di Lộc Trụ từ xa trông thấy Tôn giả A-nan vội vàng sửa soạn chỗ ngồi và mời Tôn giả A-nan an tọa. Sau đó, Ưu-bà-di Lộc Trụ cúi đầu lễ dưới chân Tôn giả A-nan, rồi đứng lui qua một bên, bạch Tôn giả A-nan:</p>
 <p class="viet">“Thưa Tôn giả, pháp của Thế Tôn cần được hiểu như thế nào? Cha của con là Phú-lan-na trước kia tu phạm hạnh, lìa dục, thanh tịnh, không đeo hương hoa, xa lìa những thứ phàm tục thô bỉ. Còn chú là Lê-sư-đạt-đa không tu phạm hạnh nhưng ông biết đủ. Cả hai người đều qua đời, mà Thế Tôn đều ký thuyết hai người sanh một nơi, cùng thọ sanh như nhau, đời sau đồng đắc Tư-đà-hàm, sanh về cõi trời Đâu-suất, một lần trở lại thế gian, cứu cánh biên tế của khổ.</p>
 <p class="viet">“Tại sao, thưa A-nan, người tu phạm hạnh và người không tu phạm hạnh lại cùng sanh một nơi, cùng thọ sanh như nhau và đời sau của họ cũng giống nhau?”</p>
-<span class="kinh-cite">SA 990 - T99 0257b27–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 990 - T99 0257b27–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. A-nan về thưa Phật
@@ -57,7 +57,7 @@ A-nan trả lời ngắn gọn rồi về thưa lại với Phật:
 <p class="viet">“Này cô, hãy thôi đi! Cô không thể biết được căn tánh sai biệt của chúng sanh thế gian. Như Lai tất biết rõ căn tính ưu, liệt của chúng sanh thế gian.”</p>
 <p class="viet">Nói như vậy xong, từ chỗ ngồi đứng dậy ra đi.</p>
 <p class="viet">Tôn giả A-nan trở về tinh xá, cất y bát, rửa chân, rồi đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên, đem những gì Ưu-bà-di Lộc Trụ nói bạch hết lên Thế Tôn.</p>
-<span class="kinh-cite">SA 990 - T99 0257c09–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 990 - T99 0257c09–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Hai hạng người phạm giới
@@ -77,7 +77,7 @@ Phật giải thích vì sao bề ngoài giống nhau mà hướng đi lại kh�
 <p class="viet">“Hoặc người kia sân hận, không biết như thật đối với tâm giải thoát, tuệ giải thoát, nhưng tâm sân hận của họ đã diệt không còn.</p>
 <p class="viet">“Hoặc người khổ tham, không biết như thật đối với tâm giải thoát, tuệ giải thoát, nhưng sự khổ tham của họ đã diệt không còn.”</p>
 <p class="viet">Ô uế và thanh tịnh, cũng được nói như trên… cho đến “Chỉ có Như Lai mới biết rõ người này với người kia mà thôi.”</p>
-<span class="kinh-cite">SA 990 - T99 0257c14–0258a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 990 - T99 0257c14–0258a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai người cùng "phạm giới" nhưng một người thăng tiến, một người thoái đọa, vì khác nhau ở chỗ có hiểu biết như thật về giải thoát hay không. Nhìn bề ngoài, ta không thấy được điều đó.
@@ -96,7 +96,7 @@ Phật trở lại câu hỏi của Lộc Trụ và kết luận:
 <p class="viet">“Lành thay! Lành thay! Như Lai nói pháp nếu là hai thì điều này không thể có. Này A-nan, nếu Phú-lan-na trì giới, Lê-sư-đạt-đa cũng là người trì giới, mà chỗ thọ sanh, là điều Phú-lan-na không thể biết được, rằng Lê-sư-đạt-đa sanh nơi nào, thọ sanh thế nào, đời sau thế nào? Nếu Lê-sư-đạt-đa thành tựu trí tuệ và Phú-lan-na cũng thành tựu trí tuệ này, thì Lê-sư-đạt-đa cũng không thể biết Phú-lan-na sẽ sanh nơi nào, thọ sanh thế nào, đời sau thế nào? A-nan, Phú-lan-na trì giới hơn, còn Lê-sư-đạt-đa trí tuệ hơn, nếu cả hai mạng chung, thì Ta nói hai người cùng sanh một nơi, cùng thọ sanh như nhau, đời sau cùng đắc Tư-đà-hàm, sanh lên cõi trời Đâu-suất, chỉ một lần sanh trở lại nơi này cứu cánh biên tế của khổ.</p>
 <p class="viet">“Giữa hai người này nếu chẳng phải Như Lai, thì ai có thể biết được? Cho nên A-nan, chớ nên so sánh người này với người kia. Nếu so sánh người này với người kia thì tự sanh tổn giảm. Chỉ có Như Lai mới có thể biết rõ người.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 990 - T99 0258a10–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 990 - T99 0258a10–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa990/vi/tue_sy-thang" target="_blank" rel="noopener">sa990/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thời mạng xã hội, chúng ta so sánh người khác mỗi ngày. Kinh nhắc: so sánh như vậy "tự sanh tổn giảm", tức chính mình bị thiệt trước.

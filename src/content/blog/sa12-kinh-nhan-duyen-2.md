@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Sắc là vô thường. Nhân và duyên sanh ra các sắc cũng vô thường. Vậy, các sắc được sanh từ nhân và duyên vô thường, làm sao có thể là thường được?</p>
-<span class="kinh-cite">SA 12 - T99 0002b05–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 12 - T99 0002b05–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ, tưởng, hành, thức cũng vậy - SA 12 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「色無常，若因、若緣生諸色者，彼亦無常。無常因、無常緣所生諸色，云何有常？受、想、行、識無常，若因、若緣生諸識者，彼亦無常。無常因、無常緣所生諸識。云何有常？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Sắc vô thường, nhược nhân, nhược duyên sanh chư sắc giả, bỉ diệc vô thường. Vô thường nhân, vô thường duyên sở sanh chư sắc, vân hà hữu thường? Thọ, tưởng, hành, thức vô thường, nhược nhân, nhược duyên sanh chư thức giả, bỉ diệc vô thường. Vô thường nhân, vô thường duyên sở sanh chư thức. Vân hà hữu thường?</p>
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức cũng là vô thường. Vậy, các thức được sanh ra từ nhân và duyên vô thường làm sao có thể là thường được?</p>
-<span class="kinh-cite">SA 12 - T99 0002b05–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 12 - T99 0002b05–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chân thật chánh quán - SA 12 ¶4</div><div class="kinh-body">
 <p class="han">「如是，比丘！色無常，受、想、行、識無常，無常者則是苦，苦者則非我，非我者則非我所。如是觀者，名真實觀。聖弟子！如是觀者，於色解脫，於受、想、行、識解脫。我說是等為解脫生、老、病、死、憂、悲、苦、惱。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Sắc vô thường, thọ, tưởng, hành, thức vô thường, vô thường giả tắc thị khổ, khổ giả tắc phi ngã, phi ngã giả tắc phi ngã sở. Như thị quán giả, danh chân thực quán. Thánh đệ tử! Như thị quán giả, ư sắc giải thoát, ư thọ, tưởng, hành, thức giải thoát. Ngã thuyết thị đẳng vi giải thoát sanh, lão, bệnh, tử, ưu, bi, khổ, não.”</p>
 <p class="viet">“Như vậy, các Tỳ-kheo, sắc là vô thường, thọ, tưởng, hành, thức là vô thường. Cái gì là vô thường thì cái đó là khổ. Cái gì khổ thì chúng chẳng phải ta. Cái gì chẳng phải ta thì không phải là sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán. Thánh đệ tử quán sát như vậy thì sẽ giải thoát khỏi sắc, giải thoát khỏi thọ, tưởng, hành và thức. Ta nói, đó cũng là giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não như vậy.”</p>
-<span class="kinh-cite">SA 12 - T99 0002b09–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 12 - T99 0002b09–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 12 - T99 0002b13–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 12 - T99 0002b13–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

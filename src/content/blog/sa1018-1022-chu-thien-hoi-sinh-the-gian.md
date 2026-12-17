@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1018 - T99 0265c18–0266a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1018/vi/tue_sy-thang" target="_blank" rel="noopener">sa1018/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1018 - T99 0265c18–0266a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1018/vi/tue_sy-thang" target="_blank" rel="noopener">sa1018/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1019 - Kinh Phi Đạo (<span class="han">非道</span>)
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1019 - T99 0266a03–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1019/vi/tue_sy-thang" target="_blank" rel="noopener">sa1019/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1019 - T99 0266a03–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1019/vi/tue_sy-thang" target="_blank" rel="noopener">sa1019/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1020 - Kinh Vô Thượng (<span class="han">最上勝</span>)
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1020 - T99 0266a18–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1020/vi/tue_sy-thang" target="_blank" rel="noopener">sa1020/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1020 - T99 0266a18–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1020/vi/tue_sy-thang" target="_blank" rel="noopener">sa1020/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ngày nay "danh" có thể hiểu là những nhãn dán: giàu, nghèo, giỏi, dở, hướng nội, thất bại. Người ta khổ nhiều vì nhãn dán hơn vì sự việc. Thấy nhãn chỉ là nhãn thì nhẹ hơn nhiều.
@@ -113,7 +113,7 @@ Ngày nay "danh" có thể hiểu là những nhãn dán: giàu, nghèo, giỏi,
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1021 - T99 0266b03–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1021/vi/tue_sy-thang" target="_blank" rel="noopener">sa1021/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1021 - T99 0266b03–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1021/vi/tue_sy-thang" target="_blank" rel="noopener">sa1021/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1022 - Kinh Biết Xe (<span class="han">別車</span>)
@@ -133,7 +133,7 @@ Ngày nay "danh" có thể hiểu là những nhãn dán: giàu, nghèo, giỏi,
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1022 - T99 0266b17–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1022/vi/tue_sy-thang" target="_blank" rel="noopener">sa1022/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1022 - T99 0266b17–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1022/vi/tue_sy-thang" target="_blank" rel="noopener">sa1022/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

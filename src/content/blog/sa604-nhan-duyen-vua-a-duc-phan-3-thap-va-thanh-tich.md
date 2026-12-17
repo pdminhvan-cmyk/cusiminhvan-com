@@ -44,7 +44,7 @@ Sau khi quy y, việc đầu tiên vua làm:
 <p class="viet">Trong thôn La-ma-la,<br>Nơi đó có tháp Phật;<br>Do Long vương thờ phụng,<br>Giữ gìn và cúng dường.<br>Vua đòi vua Rồng chia,<br>Các rồng sẵn lòng cho;<br>Vua cầm xá-lợi này,<br>Đem đến các phương khác.</p>
 <p class="viet">Vua làm tám muôn bốn ngàn hộp bằng vàng, bạc, lưu ly, pha lê để đựng xá-lợi Phật. Lại làm tám muôn bốn ngàn bình tứ bảo để chứa các ngàn hộp này. Rồi làm vô lượng trăm ngàn tràng phan, tàn lọng lụa trắng, khiến cho các quỷ thần mỗi vị cầm giữ đồ vật cúng dường xá-lợi. Vua lại ra lệnh cho các quỷ thần rằng: ‘Diêm-phù-đề cho đến làng, xóm, thành ấp, ven biển, đầy một ức nhà, hãy lập tháp Xá-lợi để thờ Thế Tôn.’</p>
 <p class="viet">Đương thời có nước tên là Đức-xoa-thi-la có ba mươi sáu ức nhà. Người nước ấy nói với quỷ thần: ‘Hãy cho chúng tôi ba mươi sáu hộp xá-lợi. Chúng tôi sẽ dựng tháp Phật.’ Vua làm phương tiện: nước nào ít dân, chia thêm cho đủ số dân mà dựng tháp.</p>
-<span class="kinh-cite">SA 604 - T99 0165a13–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0165a13–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Tám vạn bốn ngàn tháp
@@ -62,7 +62,7 @@ Vua tìm đến Thượng tọa Da-xá:
 <p class="viet">“Lành thay, Đại vương! Ấn định mười lăm ngày sau, khi nguyệt thực cho xây các tháp Phật cõi Diêm-phù-đề.”</p>
 <p class="viet">Như vậy chỉ trong một ngày, dựng tám muôn bốn ngàn tháp. Nhân dân thế gian vui mừng vô hạn cùng gọi là ‘Pháp A-dục vương’. Tán thán như bài kệ sau:</p>
 <p class="viet">Vua dòng thánh Khổng Tước,<br>An vui người thế gian.<br>Nơi Diêm-phù-đề này,<br>Kiến lập pháp thắng diệu.<br>Trước gọi là Ác vương,<br>Nay tạo nghiệp tốt lành;<br>Cùng xưng gọi Pháp vương,<br>Tương truyền mãi về sau.</p>
-<span class="kinh-cite">SA 604 - T99 0165b02–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0165b02–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Tìm người được Phật thọ ký
@@ -97,7 +97,7 @@ Vua không dừng ở tháp, mà hỏi về người làm Phật sự:
 <p class="viet">“Tôi nay thống lãnh cõi Diêm-phù-đề này, tuy ngồi ở ngôi vua mà không lấy làm vui. Hôm nay thấy được Tôn giả, vui mừng khôn xiết. Đệ tử của Như Lai mới có thể như vậy, thấy Tôn giả như thấy được Phật.”</p>
 <p class="viet">Và vua nói kệ:</p>
 <p class="viet">“Tịch diệt, đã qua đời,<br>Nay ngài làm Phật sự.<br>Dứt ngu si thế gian,<br>Như mặt trời Phật chiếu.<br>Vì đời làm Đạo sư,<br>Bậc thuyết pháp đệ nhất;<br>Chúng sanh đáng nương cậy,<br>Nay tôi rất hoan hỷ.”</p>
-<span class="kinh-cite">SA 604 - T99 0165b17–0166a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0165b17–0166a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Lời khuyên của Ưu-ba-quật
@@ -139,7 +139,7 @@ Gặp Tôn giả, vua bày tỏ và được khuyên:
 <p class="viet">“Chỉ cho tôi Pháp Phật,<br>Các nước và trú xứ;<br>Cúng dường và tin kính,<br>Vì chúng sanh đời sau.”</p>
 <p class="viet">Tôn giả nói:</p>
 <p class="viet">“Lành thay! Lành thay Đại vương, có thể phát diệu nguyện, tôi sẽ chỉ cho Đại vương nơi chỗ, để vì chúng sanh đời sau.”</p>
-<span class="kinh-cite">SA 604 - T99 0166a06–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0166a06–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Vua tự nhắc lại nắm cát thuở nhỏ, nối phần 3 với phần 1.
@@ -197,7 +197,7 @@ Tôn giả dẫn vua đi từng nơi:
 <p class="viet">“Ngài thấy thân Kim cương,<br>Thầy tôi, Bậc Vô Thượng,<br>Mặt như trăng sáng đầy,<br>Xin nói oai đức ngài,<br>Công đứùc của mười lực,<br>Lúc ngài đến đạo tràng.”</p>
 <p class="viet">Long vương đáp lại:</p>
 <p class="viet">“Nay tôi sẽ diễn nói,<br>Lúc chân đạp trên đất,<br>Cỡi đất sáu chấn động,<br>Ánh sáng nơi mặt trời,<br>Chiếu khắp ba ngàn cõi,<br>Đi đến cây Bồ-đề.”</p>
-<span class="kinh-cite">SA 604 - T99 0166b25–0167b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0166b25–0167b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. Bồ-đề, Lộc dã, Câu-thi-na
@@ -219,7 +219,7 @@ Các chặng lớn của đời Phật:
 <p class="viet">Tôn giả nói kệ:</p>
 <p class="viet">“Độ thoát các Trời, Người,<br>Rồng, Tu-la, Dạ-xoa;<br>Kiến lập pháp vô tận,<br>Phật sự đã hoàn tất.<br>Nơi hữu được tịch diệt,<br>Đại bi vào Niết-bàn;<br>Như củi hết lửa tắt;<br>Rốt ráo được thường trụ.”</p>
 <p class="viet">Vua nghe những lời này buồn bã, đau xót đến ngất xỉu trên đất. Bấy giờ các quan lấy nước rửa mặt cho vua. Một hồi lâu tỉnh lại, bật khóc, nước mắt ràn rụa. Sau đó vua cúng dường đủ thứ và cho xây dựng tháp miếu lớn.</p>
-<span class="kinh-cite">SA 604 - T99 0167b09–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0167b09–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. Tháp các đại đệ tử
@@ -294,7 +294,7 @@ Vua muốn cúng dường các đệ tử được Phật thọ ký:
 <p class="viet">Đèn Pháp còn ở đời,<br>Dứt lòng si tối này,<br>Đều nhờ nơi Tôn giả;<br>Vì thế cúng dường hơn.</p>
 <p class="viet">Như nước trong biển lớn,<br>Dấu chân trâu không chứa;<br>Như biển trí của Phật,<br>Người khác khó phụng trì.</p>
 <p class="viet">Duy Tôn giả A-nan,<br>Nghe qua đều nhớ hết,<br>Không khi nào quên mất;<br>Vì thế cúng dường hơn.</p>
-<span class="kinh-cite">SA 604 - T99 0167c13–0168b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0167c13–0168b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. Lời phát nguyện của vua
@@ -308,7 +308,7 @@ Khép lại phần 3:
 <p class="viet">“Nay tôi mang thân này,<br>Chẳng còn phụ thân này,<br>Tu vô lượng công đức,<br>Nay làm Vua loài người,<br>Tôi đem lòng kiên thật,<br>Tạo lập các tháp miếu,<br>Trang nghiêm nơi thế gian,<br>Như sao làm đẹp trăng.</p>
 <p class="viet">Vâng pháp đệ tử Phật,<br>Thực hành các lễ tiết,<br>Nay tôi đã làm hết,<br>Cúi đầu trước Tôn giả.</p>
 <p class="viet">Nhờ ân lực Tôn giả,<br>Nay thấy việc thắng diệu,<br>Chóng được lợi lành lớn,<br>Nhờ đây phân biệt pháp.”</p>
-<span class="kinh-cite">SA 604 - T99 0168b23–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0168b23–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 

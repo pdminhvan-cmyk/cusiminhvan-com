@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hà sở hữu cố, hà sở khởi? Hà sở hệ trước, hà sở kiến ngã? Lệnh chư chúng sanh tác như thị kiến, như thị thuyết: ‘Sắc thị ngã, dư tắc hư danh; vô sắc thị ngã, dư tắc hư danh; sắc phi sắc thị ngã, dư tắc hư danh; phi sắc phi vô sắc thị ngã, dư tắc hư danh; ngã hữu biên, dư tắc hư danh; ngã vô biên, dư tắc hư danh; ngã hữu biên vô biên, dư tắc hư danh; ngã phi hữu biên phi vô biên, dư tắc hư danh. Nhất tưởng, chủng chủng tưởng, đa tưởng, vô lượng tưởng, ngã nhất hướng lạc, nhất hướng khổ, nhược khổ, lạc, bất khổ bất lạc, dư tắc hư danh.’?”</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Sắc là ngã, ngoài ra chỉ là hư danh; không sắc là ngã, ngoài ra chỉ là hư danh; sắc phi sắc là ngã, ngoài ra chỉ là hư danh; phi sắc phi phi sắc là ngã, ngoài ra chỉ là hư danh; ngã là hữu biên, ngoài ra chỉ là hư danh; ngã là vô biên, ngoài ra chỉ là hư danh; ngã là hữu biên và vô biên, ngoài ra chỉ là hư danh; ngã chẳng phải là hữu biên và chẳng phải là vô biên, ngoài ra chỉ là hư danh; một tưởng, đa dạng thứ tưởng, nhiều tưởng, vô lượng tưởng; ngã chỉ một mực là lạc, chỉ một mực là khổ, hoặc vừa khổ vừa lạc, không khổ không lạc ngoài ra chỉ là hư danh’?”</p>
-<span class="kinh-cite">SA 166 - T99 0045a16–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa166/vi/tue_sy-thang" target="_blank" rel="noopener">sa166/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 166 - T99 0045a16–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa166/vi/tue_sy-thang" target="_blank" rel="noopener">sa166/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 166 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 166 - T99 0045a24–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa166/vi/tue_sy-thang" target="_blank" rel="noopener">sa166/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 166 - T99 0045a24–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa166/vi/tue_sy-thang" target="_blank" rel="noopener">sa166/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

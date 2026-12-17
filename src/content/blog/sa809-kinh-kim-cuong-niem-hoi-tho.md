@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong rừng Tát-la-lê, cạnh sông Bạt-cầu-ma tại tụ lạc Kim cương. Bấy giờ Đức Thế Tôn vì các Tỳ-kheo nói về bất tịnh quán, khen ngợi bất tịnh quán rằng:</p>
 <p class="viet">“Các Tỳ-kheo nên tu tập bất tịnh quán; tu tập bất tịnh quán nhiều thì sẽ được quả lớn, phước lợi lớn.”</p>
-<span class="kinh-cite">SA 809 - T99 0207b22–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 809 - T99 0207b22–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo hiểu sai, chán ghét thân - SA 809 ¶3-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo sau khi đã tu tập bất tịnh quán rồi, đều rất chán sợ thân này, hoặc dùng đao tự sát, hoặc uống thuốc độc, hoặc dùng dây tự vẫn, hoặc lao đầu vào vách núi tự sát, hoặc nhờ Tỳ-kheo khác giết.</p>
 <p class="viet">Có Tỳ-kheo kia sanh lòng cực kỳ nhàm chán sự bất tịnh xấu xa, nên đến chỗ con Phạm chí Lộc Lâm nói với người con Phạm chí Lộc Lâm rằng:</p>
 <p class="viet">“Hiền thủ! Người làm ơn giết tôi, y bát xin tặng lại ông.”</p>
-<span class="kinh-cite">SA 809 - T99 0207b24–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 809 - T99 0207b24–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người con Phạm chí Lộc Lâm và Ma thiên - SA 809 ¶6-11</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những Tỳ-kheo nào trì giới có đức, ai chưa được độ ta có thể độ cho, ai chưa thoát sẽ khiến cho thoát, ai chưa yên nghỉ sẽ khiến được yên nghỉ, chưa Niết-bàn sẽ khiến được Niết-bàn.”</p>
 <p class="viet">Lúc ấy, các Tỳ-kheo đang chán sợ thân này, đều ra khỏi phòng nói với con Phạm chí Lộc Lâm rằng:</p>
 <p class="viet">“Tôi chưa được độ, ông nên độ tôi; tôi chưa được thoát, ông nên giải thoát tôi; tôi chưa được yên nghỉ, ông nên khiến cho tôi được yên nghỉ; tôi chưa được Niết-bàn, ông nên khiến cho tôi được Niết-bàn.” Bấy giờ con Phạm chí Lộc Lâm liền dùng đao bén giết Tỳ-kheo này và lần lượt, giết chết cho đến sáu mươi người.</p>
-<span class="kinh-cite">SA 809 - T99 0207b29–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 809 - T99 0207b29–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật hỏi vì sao Tăng chúng giảm - SA 809 ¶12-14</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vì lý do gì mà các Tỳ-kheo càng lúc càng ít, càng lúc càng giảm, càng lúc càng hết như vậy?”</p>
 <p class="viet">A-nan bạch Phật rằng:</p>
 <p class="viet">“Thế Tôn đã vì các Tỳ-kheo nói về tu bất tịnh quán, khen ngợi bất tịnh quán. Khi các Tỳ-kheo tu tập bất tịnh quán, đâm ra chán sợ thân này, nói đầy đủ… cho đến giết hại sáu mươi Tỳ-kheo. Bạch Thế Tôn, vì lý do này nên khiến cho các Tỳ-kheo càng lúc càng ít, càng lúc càng giảm, càng lúc càng hết. Cúi xin Thế Tôn thuyết giảng pháp khác, để cho các Tỳ-kheo sau khi nghe xong tinh cần tu tập trí tuệ, an lạc mà tiếp thọ Chánh pháp; an vui sống trong Chánh pháp.”</p>
-<span class="kinh-cite">SA 809 - T99 0207c19–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 809 - T99 0207c19–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Niệm hơi thở như mưa lớn làm lắng bụi - SA 809 ¶15-18</div><div class="kinh-body">
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là tu tập an trụ vào An-na-ban-na niệm, theo đó mà khai mở giác, thì những pháp ác bất thiện dù đã khởi hay chưa khởi lên cũng có khả năng khiến chúng dừng lại?”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Nếu Tỳ-kheo, nương vào làng xóm mà ở, như đã nói đầy đủ ở trước… cho đến khéo học như quán diệt khi niệm hơi thở ra.”</p>
-<span class="kinh-cite">SA 809 - T99 0207c26–0208a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 809 - T99 0207c26–0208a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 809 - T99 0208a07–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 809 - T99 0208a07–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa809/vi/tue_sy-thang" target="_blank" rel="noopener">sa809/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

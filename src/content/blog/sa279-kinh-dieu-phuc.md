@@ -40,13 +40,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với sáu căn này mà không điều phục, không đóng kín, không thủ hộ, không chấp trì, không tu tập, thì đời vị lai sẽ chịu quả báo khổ.</p>
 <p class="viet">“Sáu căn là những gì? Nhãn căn không điều phục, không đóng kín, không thủ hộ, không chấp trì, không tu tập, thì ở đời vị lai sẽ chịu báo khổ. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
 <p class="viet">“Phàm phu ngu si không học, khi mắt thấy sắc, chấp thủ tướng chung, chấp thủ tướng riêng; bất kể nhãn căn hướng đến nơi nào, đều an trụ với bất luật nghi được chấp thọ; các ác pháp bất thiện tham ái của thế gian lọt vào tâm, những điều như thế đều do không thể chấp trì luật nghi, phòng hộ nhãn. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Như thế đối với sáu căn, không điều phục, không đóng kín, không giữ gìn, không chấp trì, không tu tập thì ở đời vị lai sẽ chịu quả báo khổ.</p>
-<span class="kinh-cite">SA 279 - T99 0076a21–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 279 - T99 0076a21–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu căn khéo điều phục thì an vui - SA 279 ¶5</div><div class="kinh-body">
 <p class="han">「云何六根善調伏、善關閉、善守護、善執持、善修習，於未來世必受樂報？多聞聖弟子眼見色，不取色相，不取隨形好，任其眼根之所趣向，常住律儀，世間貪、愛、惡不善法不漏其心，能生律儀，善護眼根。耳、鼻、舌、身、意根，亦復如是。如是六根善調伏、善關閉、善守護、善執持、善修習，於未來世必受樂報。」</p>
 <p class="viet">“Thế nào là sáu căn khéo điều phục, khéo đóng kín, khéo giữ gìn, khéo chấp trì, khéo tu tập thì ở đời vị lai sẽ được an vui? Đa văn Thánh đệ tử khi mắt thấy sắc không chấp thủ tướng chung, không chấp thủ tướng riêng; bất kể nhãn căn hướng đến nơi nào, vẫn thường an trú với luật nghi. Những pháp ác, bất thiện tham ái ở thế gian không lọt vào tâm, có thể sanh ra các luật nghi, khéo thủ hộ nhãn căn. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là sáu căn khéo điều phục, khéo đóng kín, khéo giữ gìn, khéo chấp trì, khéo tu tập, thì ở đời vị lai sẽ được an vui.</p>
-<span class="kinh-cite">SA 279 - T99 0076b02–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 279 - T99 0076b02–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ - SA 279 ¶6-15</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phải quán sát tâm ý,<br>Các tướng, các tướng kia,<br>Giả dối mà phân biệt,<br>Dục tham càng rộng lớn.</p>
 <p class="viet">Giác ngộ các ác kia,<br>An trú tâm lìa dục.</p>
 <p class="viet">Khéo nhiếp sáu căn này,<br>Sáu cảnh xúc không động,<br>Dẹp sạch các ma oán,<br>Vượt qua bờ sống chết.</p>
-<span class="kinh-cite">SA 279 - T99 0076b09–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 279 - T99 0076b09–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 279 - T99 0076c01–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 279 - T99 0076c01–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa279/vi/tue_sy-thang" target="_blank" rel="noopener">sa279/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ có một Thiên tử, tướng mạo tuyệt diệu, vào cuối đêm đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên; ánh sáng từ thân chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà.</p>
 <p class="viet">Bấy giờ vị Thiên tử này nói kệ hỏi Phật:</p>
 <p class="viet">Mẹ con vui với nhau,<br>Trâu chúa thích trâu mình.<br>Chúng sanh thích hữu dư,<br>Không ai thích vô dư.</p>
-<span class="kinh-cite">SA 1004 - T99 0263a15–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1004 - T99 0263a15–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật: có thì lo - SA 1004 ¶3</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Mẫu tử cánh tương ưu, ngưu chủ ưu kỳ ngưu,<br>Hữu dư chúng sanh ưu, vô dư tắc vô ưu.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Mẹ con lo lẫn nhau,<br>Trâu chúa lo trâu mình;<br>Hữu dư chúng sanh lo,<br>Vô dư thì không lo.</p>
-<span class="kinh-cite">SA 1004 - T99 0263a19–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1004 - T99 0263a19–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên tử tán thán - SA 1004 ¶4</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
-<span class="kinh-cite">SA 1004 - T99 0263a22–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1004 - T99 0263a22–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Vị Thiên tử này nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1004 - T99 0263a25–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1004 - T99 0263a25–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1004/vi/tue_sy-thang" target="_blank" rel="noopener">sa1004/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

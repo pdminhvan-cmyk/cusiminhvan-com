@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, nơi Tiên nhân trú xứ, nước Ba-la-nại.</p>
 <p class="viet">Bấy giờ Thế Tôn bảo năm vị Tỳ-kheo:</p>
 <p class="viet">“Sắc không có ngã. Nếu sắc mà có ngã, thì bệnh, khổ không thể sanh nơi sắc được, cũng không thể có ước muốn khiến cho như vầy hay không như vầy đối với sắc được. Vì sắc là vô ngã, cho nên nơi sắc bệnh, khổ sanh và cũng có thể có ước muốn khiến cho như vầy hay không như vầy được. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
-<span class="kinh-cite">SA 34 - T99 0007c14–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 34 - T99 0007c14–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vô thường, khổ, biến dịch: không nên thấy là ngã - SA 34 ¶3-4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo, vô thường là khổ, thì nó là pháp biến dịch. Đa văn Thánh đệ tử ở nơi sắc có nên thấy là ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Không nên, bạch Thế Tôn.”</p>
-<span class="kinh-cite">SA 34 - T99 0007c19–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 34 - T99 0007c19–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán mọi sắc chẳng phải ngã, chẳng phải ngã sở - SA 34 ¶5-7</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với thọ, tưởng, hành, thức cũng lại như vậy.</p>
 <p class="viet">“Cho nên, Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát như thật tất cả chúng chẳng phải là ngã, chẳng phải là ngã sở. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Này Tỳ-kheo, đa văn Thánh đệ tử đối với năm thọ ấm này, hãy quán sát như thật, thấy chẳng phải ngã, chẳng phải ngã sở. Quán sát như vậy, đối với thế gian đều không có gì để thủ. Vì không có gì để thủ, nên không có gì để đắm trước. Vì không có gì để đắm trước, cho nên tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 34 - T99 0007c23–0008a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 34 - T99 0007c23–0008a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，餘五比丘不起諸漏，心得解脫。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, dư ngũ Tỳ-kheo bất khởi chư lậu, tâm đắc giải thoát. Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 34 - T99 0008a02–a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 34 - T99 0008a02–a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa34/vi/tue_sy-thang" target="_blank" rel="noopener">sa34/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

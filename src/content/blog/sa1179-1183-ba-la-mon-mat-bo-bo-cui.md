@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nay ông có thể được xuất gia, thọ cụ túc giới, tu các phạm hạnh ở trong Chánh pháp luật …”. Chi tiết, cho đếnđắc A-la-hán, tâm khéo giải thoát.</p>
 <p class="viet">Bấy giờ tinh tấn Bà-la-môn Bà-la-đậu-bà-giá đắc A-la-hán, duyên tự tâm mà giác tri, được an lạc giải thoát, bèn nói kệ:</p>
 <p class="viet">Nay ta thật vui sướng,<br>Ở trong pháp Đại tiên;<br>Được vui lìa tham dục,<br>Không phí công thấy Phật.</p>
-<span class="kinh-cite">SA 1179 - T99 0318b13–0319a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1179/vi/tue_sy-thang" target="_blank" rel="noopener">sa1179/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1179 - T99 0318b13–0319a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1179/vi/tue_sy-thang" target="_blank" rel="noopener">sa1179/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bao nhiêu thứ ta "có" thì bấy nhiêu thứ ta có thể lo mất. Không phải ai cũng nên bỏ hết tài sản, nhưng bớt dính mắc thì bớt lo.
@@ -98,7 +98,7 @@ Bao nhiêu thứ ta "có" thì bấy nhiêu thứ ta có thể lo mất. Không 
 <p class="viet">Ngu cùng trí tụ hội,<br>Không nói, biết ai sáng?<br>Hay nói đạo tịch tĩnh,<br>Nghe nói, biết kẻ trí.</p>
 <p class="viet">Người nói, nêu Chánh pháp,<br>Kiến lập cờ Đại tiên;<br>Khéo nói là cờ Tiên,<br>Pháp là cờ La-hán.</p>
 <p class="viet">Bấy giờ, Thế Tôn vì các gia chủ Bà-la-môn nơi tụ lạc Bà-la kiến lập chánh pháp, khai thị, dạy dỗ, soi sáng, làm cho vui vẻ xong, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1180 - T99 0319a21–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1180/vi/tue_sy-thang" target="_blank" rel="noopener">sa1180/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1180 - T99 0319a21–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1180/vi/tue_sy-thang" target="_blank" rel="noopener">sa1180/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1181 - Kinh Thiên Tác (<span class="han">天敬</span>)
@@ -120,7 +120,7 @@ Bao nhiêu thứ ta "có" thì bấy nhiêu thứ ta có thể lo mất. Không 
 <p class="viet">Khéo biết tâm giải thoát,<br>Giải thoát tất cả tham;<br>Mới gọi Bà-la-môn.</p>
 <p class="viet">Thí kia được quả lớn.<br>Thí kia là thời thí,<br>Ruộng phước theo ý muốn.</p>
 <p class="viet">Sau khi Bà-la-môn Thiên Tác nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1181 - T99 0319b16–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1181/vi/tue_sy-thang" target="_blank" rel="noopener">sa1181/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1181 - T99 0319b16–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1181/vi/tue_sy-thang" target="_blank" rel="noopener">sa1181/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1182 - Kinh Nghề Ruộng (<span class="han">婆羅林</span>)
@@ -136,7 +136,7 @@ Bao nhiêu thứ ta "có" thì bấy nhiêu thứ ta có thể lo mất. Không 
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp lại:</p>
 <p class="viet">Vô sự ở rừng này,<br>Rễ rừng chặt từ lâu;<br>Nơi rừng, lìa thoát rừng,<br>Thiền tư, trừ bất lạc.</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật nói, hoan hỷ tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1182 - T99 0319c14–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1182/vi/tue_sy-thang" target="_blank" rel="noopener">sa1182/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1182 - T99 0319c14–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1182/vi/tue_sy-thang" target="_blank" rel="noopener">sa1182/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1183 - Kinh Nhặt Củi (<span class="han">聚薪</span>)
@@ -169,7 +169,7 @@ Bao nhiêu thứ ta "có" thì bấy nhiêu thứ ta có thể lo mất. Không 
 <p class="viet">Được gặp Bậc Đại Sư,<br>Đấng Lưỡng Túc Tôn Thắng;<br>Đại tinh tấn, rừng sâu,<br>Rộng độ sanh bậc nhất.</p>
 <p class="viet">Hàng đầu, Điều Ngự Sư,<br>Kính lễ Đấng Vô Úy.</p>
 <p class="viet">Sau khi Bà-la-môn nói đầy đủ kệ khen ngợi Phật xong, nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ ra về.</p>
-<span class="kinh-cite">SA 1183 - T99 0319c28–0320b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1183/vi/tue_sy-thang" target="_blank" rel="noopener">sa1183/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1183 - T99 0319c28–0320b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1183/vi/tue_sy-thang" target="_blank" rel="noopener">sa1183/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

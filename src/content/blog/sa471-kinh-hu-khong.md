@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như giữa hư không, gió lộng từ bốn phương thổi đến như gió có bụi bặm, gió không bụi bặm, gió tỳ-thấp-ba, gió tỳ-lam-bà, gió mỏng, gió dày, cho đến phong luân gió dậy. Gió cảm thọ trong thân cũng như vậy. Đủ các thứ thọ khởi lên như lạc thọ, khổ thọ, không khổ không lạc thọ. Đó là những cảm thọ lạc của thân, cảm thọ khổ của thân, cảm thọ không khổ không lạc của thân; cảm thọ lạc của tâm, cảm thọ khổ của tâm, cảm thọ không khổ không lạc của tâm; cảm thọ thực vị lạc, cảm thọ thực vị khổ, cảm thọ thực vị không khổ không lạc; cảm lạc thọ phi thực vị, cảm thọ khổ phi thực vị, cảm thọ không khổ không lạc phi thực vị; cảm thọ lạc do tham, cảm thọ khổ do tham, cảm thọ không khổ không lạc do tham; cảm thọ lạc xuất ly, cảm thọ khổ xuất ly, cảm thọ không khổ không lạc xuất ly.”</p>
-<span class="kinh-cite">SA 471 - T99 0120b16–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 471 - T99 0120b16–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ - SA 471 ¶3-7</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Hoặc lạc, hoặc khổ thọ,<br>Và không khổ không lạc,<br>Có ăn cùng không ăn,<br>Tham trước không tham trước.</p>
 <p class="viet">Tỳ-kheo siêng phương tiện,<br>Chánh trí không lay động,<br>Đối với các thọ này,<br>Trí tuệ thường biết rõ.</p>
 <p class="viet">Vì biết rõ các thọ,<br>Hiện tại sạch các lậu,<br>Khi chết không đọa lạc,<br>An trụ Bát-niết-bàn.</p>
-<span class="kinh-cite">SA 471 - T99 0120b24–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 471 - T99 0120b24–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 471 - T99 0120c06–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 471 - T99 0120c06–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

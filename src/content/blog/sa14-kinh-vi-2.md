@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Trước kia Ta đã từng đi tìm kiếm vị ngọt của sắc. Nếu khi cảm giác tùy thuận vị ngọt của sắc, thì đối với vị ngọt của sắc Ta dùng trí tuệ thấy rõ như thật.</p>
 <p class="viet">“Cũng vậy, Ta đã từng đi tìm kiếm vị ngọt của thọ, tưởng, hành, thức. Nếu khi cảm giác tùy thuận thọ, tưởng, hành, thức, thì đối với vị ngọt của thức Ta dùng trí tuệ thấy rõ như thật.</p>
-<span class="kinh-cite">SA 14 - T99 0002c12–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 14 - T99 0002c12–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ta đã tìm sự tai hại - SA 14 ¶4-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Ngã ư sắc hoạn hữu cầu hữu hành, nhược ư sắc hoạn tùy thuận giác, tắc ư sắc hoạn dĩ trí tuệ như thực kiến; như thị thọ, tưởng, hành, thức hoạn hữu cầu hữu hành, nhược ư thức hoạn tùy thuận giác, tắc ư thức hoạn dĩ trí tuệ như thực kiến.</p>
 <p class="viet">“Này các Tỳ-kheo, Ta đã từng đi tìm kiếm sự tai hại của sắc. Nếu khi cảm giác tùy thuận sự tai hại của sắc, thì đối với sự tai hại của sắc Ta dùng trí tuệ để thấy rõ như thật.</p>
 <p class="viet">“Cũng vậy, Ta đã từng đi tìm kiếm sự tai hại của thọ, tưởng, hành, thức. Nếu khi cảm giác tùy thuận sự tai hại của thức, thì đối với sự tai hại của thức Ta dùng trí tuệ để thấy rõ như thật.</p>
-<span class="kinh-cite">SA 14 - T99 0002c16–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 14 - T99 0002c16–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ta đã tìm sự xuất ly - SA 14 ¶6-7</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Ngã ư sắc ly hữu cầu hữu hành, nhược ư sắc ly tùy thuận giác, tắc ư sắc ly dĩ trí tuệ như thực kiến; như thị thọ, tưởng, hành, thức ly hữu cầu hữu hành, nhược ư thọ, tưởng, hành, thức ly tùy thuận giác, tắc ư thọ, tưởng, hành, thức ly dĩ trí tuệ như thực kiến.</p>
 <p class="viet">“Này các Tỳ-kheo, Ta đã từng đi tìm cầu sự xuất ly sắc. Nếu khi cảm giác tùy thuận sắc, thì đối với sự xuất ly sắc Ta dùng trí tuệ để thấy rõ như thật.</p>
 <p class="viet">“Cũng vậy, Ta đã từng đi tìm cầu sự xuất ly thọ, tưởng, hành, thức. Nếu khi cảm giác tùy thuận sự xuất ly thọ, tưởng, hành, thức thì đối với sự xuất ly thọ, tưởng, hành, thức Ta dùng trí tuệ để biết rõ như thật.</p>
-<span class="kinh-cite">SA 14 - T99 0002c19–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 14 - T99 0002c19–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật nên chứng Chánh giác - SA 14 ¶8-9</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Ngã ư ngũ thọ ấm bất như thực tri vị thị vị, hoạn thị hoạn, ly thị ly giả, ngã ư chư thiên, nhược ma, nhược phạn, sa-môn, Bà-la-môn, thiên, nhân chúng trung, bất thoát, bất ly, bất xuất, vĩnh trú điên đảo, bất năng tự chứng đắc a-nậu-đa-la tam-miệu tam-bồ-đề. “Chư Tỳ-kheo! Ngã dĩ như thực tri ngũ thọ ấm vị thị vị, hoạn thị hoạn, ly thị ly, ngã ư chư thiên nhân, nhược ma, nhược phạn, sa-môn, Bà-la-môn, thiên, nhân chúng trung, dĩ thoát, dĩ ly, dĩ xuất, vĩnh bất trú điên đảo, năng tự chứng đắc a-nậu-đa-la tam-miệu tam-bồ-đề.”</p>
 <p class="viet">“Này các Tỳ-kheo, nếu Ta đối với năm thọ ấm này mà không biết một cách như thạât vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, thì Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã không thể tự chứng, không được thoát, không vượt ra, không xa lìa, vĩnh viễn an trú trong sự điên đảo, cũng không thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">“Này các Tỳ-kheo, vì Ta đã biết năm thọ ấm này một cách như thật rằng vị ngọt là vị ngọt, tai hại là tai hại, xuất ly là xuất ly, nên Ta ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người đã có thể tự chứng, đã thoát, đã vượt ra, đã xa lìa, vĩnh viễn không an trú trong sự điên đảo, cũng có thể tự mình chứng đắc Vô thượng Chánh đẳng Chánh giác.”</p>
-<span class="kinh-cite">SA 14 - T99 0002c23–0003a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 14 - T99 0002c23–0003a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Bài kệ tóm tắt:</p>
 <p class="viet">Quá khứ nói bốn kinh<br>Yểm ly và giải thoát<br>Nói hai kinh nhân duyên<br>Vị ngọt cũng hai kinh.</p>
-<span class="kinh-cite">SA 14 - T99 0003a02–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 14 - T99 0003a02–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa14/vi/tue_sy-thang" target="_blank" rel="noopener">sa14/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -41,7 +41,7 @@ Kinh mở đầu bằng một ý nghĩ rất thật của một người tu chă
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên. Nhĩ thời, tôn giả nhị thập ức nhĩ trú Kỳ-xà-quật sơn, thường tinh cần tu tập bồ-đề phân pháp. Thời, tôn giả nhị thập ức nhĩ độc tĩnh thiền tư, nhi tác thị niệm: “Ư Thế Tôn đệ tử tinh cần thanh văn trung, ngã tại kỳ số, nhiên ngã kim nhật vị tận chư lậu, ngã thị danh tộc tính tử, đa nhiêu tài bảo, ngã kim ninh khả hoàn thọ ngũ dục, quảng hành thí tác phúc.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà thành Vương xá. Bấy giờ có Tôn giả Nhị-thập-ức-nhĩ ở núi Kỳ-xà-quật, thường tinh tấn chuyên cần tu tập pháp Bồ-đề phần. Rồi Tôn giả Nhị-thập-ức-nhĩ một mình lặng lẽ thiền tư và nghĩ rằng: “Ở trong hàng đệ tử Thanh văn tinh tấn chuyên cần của Đức Thế Tôn, thì ta có trong số đó. Nhưng hôm nay ta chưa diệt tận được các lậu. Ta là người thuộc dòng quý tộc, có nhiều của cải quí báu, nay thà hoàn tục để hưởng thọ ngũ dục, rồi làm phước, bố thí rộng rãi còn tốt hơn nhiều.”</p>
-<span class="kinh-cite">SA 254 - T99 0062b23–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0062b23–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Phật cho gọi
@@ -60,7 +60,7 @@ Phật không đợi Tôn giả bỏ đi:
 <p class="viet">“Có thật ngươi ở một mình lặng lẽ thiền tư và nghĩ rằng: ‘Ở trong hàng Thanh văn đệ tử tinh tấn chuyên cần của Đức Thế Tôn, thì ta có trong số đó. Nhưng mãi đến hôm nay ta vẫn chưa diệt tận được các lậu. Ta là người thuộc dòng dõi quý tộc, có nhiều của cải quí báu, ta thà hoàn tục để hưởng thọ ngũ dục, rồi làm phước, bố thí rộng rãi.’ Có phải không?”</p>
 <p class="viet">Khi ấy, Nhị-thập-ức-nhĩ nghĩ rằng: ‘Thế Tôn đã biết tâm ta.’ Vừa kinh ngạc vừa sợ hãi, lông dựng đứng, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, thật như vậy.”</p>
-<span class="kinh-cite">SA 254 - T99 0062b28–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0062b28–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Sợi dây đàn
@@ -84,7 +84,7 @@ Phật hỏi về điều Tôn giả giỏi nhất:
 <p class="viet">“Bạch Thế Tôn, đúng như vậy.”</p>
 <p class="viet">Phật bảo Nhị-thập-ức-nhĩ:</p>
 <p class="viet">“Người nào tinh tấn thái quá thì sẽ tăng thêm điệu hối, còn người thiếu tinh tấn quá thì sẽ sanh ra giải đãi. Cho nên, ngươi phải bình đẳng trong tu tập và nhiếp thọ, không đắm nhiễm, không buông lung, không chấp tướng.”</p>
-<span class="kinh-cite">SA 254 - T99 0062c09–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0062c09–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật dùng chính kinh nghiệm của người nghe để dạy. Cố gắng quá sức cũng là một cách lệch, giống như dây đàn căng quá sẽ không ra tiếng hay.
@@ -98,7 +98,7 @@ Tôn giả nhớ thí dụ và tu tập lại:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả nhị thập ức nhĩ văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ. Thời, tôn giả nhị thập ức nhĩ thường niệm Thế Tôn thuyết đạn cầm thí, độc tĩnh thiền tư. Như thướng sở thuyết, nãi chí lậu tận tâm đắc giải thoát, thành A-la-hán. Nhĩ thời, tôn giả nhị thập ức nhĩ đắc A-la-hán, nội giác giải thoát hỷ lạc, tác thị niệm: “Ngã kim ưng vãng vấn tấn Thế Tôn.” Nhĩ thời, tôn giả nhị thập ức nhĩ vãng nghệ Phật sở, kê thủ lễ túc, thoái tọa nhất diện, bạch Phật ngôn: “Thế Tôn! Ư Thế Tôn pháp trung đắc A-la-hán, tận chư hữu lậu, sở tác dĩ tác, xả ly trọng đảm, đãi đắc kỷ lợi, tận chư hữu kết, chánh trí tâm giải thoát, đương ư nhĩ thời giải thoát lục xử. Vân hà vi lục? Ly dục giải thoát, ly huệ giải thoát, viễn ly giải thoát, ái tận giải thoát, chư thủ giải thoát, tâm bất vong niệm giải thoát.</p>
 <p class="viet">Sau khi được Thế Tôn dạy, Tôn giả Nhị-thập-ức-nhĩ luôn luôn nghĩ về thí dụ cây đàn cầm của Đức Thế Tôn đã nói. Tôn giả một mình lặng lẽ thiền tư, như trên đã nói, cho đến các lậu được diệt hết, tâm được giải thoát, thành A-la-hán. Rồi Tôn giả Nhị-thập-ức-nhĩ đạt được A-la-hán, bên trong có cảm giác hỷ lạc giải thoát và tự nghĩ: ‘Nay ta nên đến thăm viếng Đức Thế Tôn.’ Và Tôn giả Nhị-thập-ức-nhĩ liền đến chỗ Phật, đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, trong pháp của Thế Tôn, đạt được A-la-hán, đoạn tận các lậu, việc cần làm đã làm xong, rời bỏ gánh nặng, đạt được mục đích của mình, dứt sạch các hữu kết, chánh trí tâm giải thoát. Ngay lúc đó được sáu xứ giải thoátù. Những gì sáu? Đó là: ly dục giải thoát, lìa nhuế giải thoát, viễn ly giải thoát, ái tận giải thoát, các thủ giải thoát, tâm không xao lãng giải thoát.</p>
-<span class="kinh-cite">SA 254 - T99 0062c18–0063a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0062c18–0063a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Giải thoát chân thật
@@ -113,7 +113,7 @@ Tôn giả phân biệt giải thoát thật và giải thoát tự cho là có:
 <p class="viet">“Nếu có người nào lại chỉ dựa vào sự tu tập để có lợi dưỡng mà bảo là đã viễn ly giải thoát, thì điều này cũng không đúng. Đoạn tận tham, nhuế, si, đó mới gọi là chân thật xa lìa được giải thoát.</p>
 <p class="viet">“Đoạn tận được tham, nhuế, si, cũng gọi là lìa ái, cũng là lìa thủ, cũng gọi là lìa xao lãng giải thoát.</p>
 <p class="viet">“Như vậy, bạch Thế Tôn, nếu các Tỳ-kheo chưa được La-hán, chưa đoạn tận các lậu, thì đối với sáu xứ này không được giải thoát.</p>
-<span class="kinh-cite">SA 254 - T99 0063a01–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0063a01–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. Học và vô học
@@ -125,7 +125,7 @@ Rồi Tôn giả nói về người đã xong việc học:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược phục Tỳ-kheo tại ư học địa, vị đắc tăng thướng lạc, Niết-bàn tập hướng tâm trú, nhĩ thời thành tựu học giới, thành tựu học căn, hậu thời đương đắc lậu tận, vô lậu tâm giải thoát, nãi chí tự tri bất thọ hậu hữu. Đương ư nhĩ thời đắc vô học giới, đắc vô học chư căn. Thí như anh đồng ngu tiểu ngưỡng ngoạ, nhĩ thời thành tựu đồng tử chư căn, bỉ ư hậu thời tiêm tiêm tăng trưởng, chư căn thành tựu, đương ư nhĩ thời thành tựu trưởng giả chư căn. Tại học địa giả diệc phục như thị, vị đắc tăng thướng an lạc, nãi chí thành tựu vô học giới, vô học chư căn. “Nhược nhãn thường thức sắc, chung bất năng phương tâm giải thoát, tuệ giải thoát, ý kiên trú cố, nội tu vô lượng thiện giải thoát, quán sát sanh diệt, nãi chí vô thường. Nhĩ thức thanh, tỵ thức hương, thiệt thức vị, thân thức xúc, ý thức pháp, bất năng phương tâm giải thoát, tuệ giải thoát, ý kiên trú cố, nội tu vô lượng thiện giải thoát, quán sát sanh diệt. Thí như thôn ấp cận đại thạch sơn, bất đoạn, bất hoại, bất xuyên, nhất hướng hậu mật, giả sử tứ phương phong xuy, bất năng động dao, bất năng xuyên quá. Bỉ vô học giả diệc phục như thị, nhãn thường thức sắc, nãi chí ý thường thức pháp, bất năng phương tâm giải thoát, tuệ giải thoát, ý kiên trú cố, nội tu vô lượng thiện giải thoát, quán sát sanh diệt.”</p>
 <p class="viet">“Lại nếu có Tỳ-kheo nào, còn ở nơi học địa, chưa được Niết-bàn an lạc tăng thượng, mà tu tập hướng về an trụ tâm, bấy giờ thành tựu được học giới, thành tựu được học căn và sau đó lậu hoặc sẽ được đoạn hết, được vô lậu tâm giải thoát, cho đến… ‘tự biết không còn tái sanh đời sau nữa.’ Ngay lúc bấy giờ được vô học giới, được vô học các căn. Như đứa trẻ mới sinh ngu ngơ, còn nằm ngửa, sau đó một thời gian các căn của đứa bé mới được thành tựu và từ từ tăng trưởng; bấy giờ mới thành tựu được các căn của người lớn. Người còn ở tại học địa lại cũng như vậy, khi chưa được an lạc tăng thượng và cho đến, thành tựu vô học giới, vô học các căn.</p>
 <p class="viet">“Nếu mắt thường phân biệt sắc, vẫn không hề phương hại tâm giải thoát, tuệ giải thoát. Vì ý an trụ chắc chắn, bên trong tu vô lượng thiện giải thoát và quán sát sanh diệt, cho đến vô thường. Tai phân biệt âm thanh, mũi phân biệt mùi hương, lưỡi phân biệt vị, thân phân biệt xúc chạm, ý phân biệt pháp trần, vẫn không hề phương hại tâm giải thoát, tuệ giải thoát. Vì ý đã an trụ chắc chắn, bên trong tu vô lượng thiện giải thoát, cùng quán sát sanh diệt. Như núi đá lớn ở gần thôn ấp, không chẻ đứt, không đập vỡ, không đục thủng nó được, vì núi đá dày đặc; giả sử như có gió bốn phương thổi đến thì cũng không làm cho nó lay động được, không thể xuyên thủng qua được. Người vô học kia cũng lại như vậy, mắt thường phân biệt sắc, cho đến ý thường phân biệt pháp trần, vẫn không hề phương hại tâm giải thoát, tuệ giải thoát. Vì ý đã an trụ chắc chắn, bên trong tu vô lượng thiện giải thoát, cùng quán sát sanh diệt.”</p>
-<span class="kinh-cite">SA 254 - T99 0063a10–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0063a10–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. Bài kệ núi đá
@@ -140,7 +140,7 @@ Tôn giả tóm lại bằng kệ:
 <p class="viet">Tâm giải thoát các thủ,<br>Và ý không mất niệm,<br>Rõ ràng nhập xứ sanh,<br>Ở kia tâm giải thoát.</p>
 <p class="viet">Người kia tâm giải thoát,<br>Tỳ-kheo ý dừng nghỉ,<br>Đã làm những gì cần,<br>Không còn việc để làm.</p>
 <p class="viet">Giống như núi đá lớn,<br>Gió bốn phương không động,<br>Sắc, thanh, hương, vị, xúc,<br>Và những pháp tốt xấu,<br>Thường đối sáu nhập xứ,<br>Không lay động tâm mình,<br>Tâm thường trụ vững chắc,<br>Quán sát pháp sanh diệt.</p>
-<span class="kinh-cite">SA 254 - T99 0063a27–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0063a27–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Không tự cao, không coi rẻ người
@@ -152,7 +152,7 @@ Tôn giả tóm lại bằng kệ:
 <p class="viet">Khi Tôn giả Nhị-thập-ức-nhĩ nghe Đức Phật nói pháp, tùy hỷ hoan hỷ, làm lễ mà lui.</p>
 <p class="viet">Sau khi biết Tôn giả Nhị-thập-ức-nhĩ đi không lâu, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Người có tâm khéo giải thoát, nên tuyên bố như vậy, giống như Nhị-thập-ức-nhĩ đã bằng trí tuệ mà tuyên bố, không phải tự cao, cũng không phải coi rẻ người, nói đúng nghĩa của nó, không phải như những người tăng thượng mạn, không đạt được nghĩa của nó, mà tự khen ngợi mình được pháp hơn người, để tự mình phải chuốc lấy tổn giảm.”</p>
-<span class="kinh-cite">SA 254 - T99 0063b09–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 254 - T99 0063b09–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa254/vi/tue_sy-thang" target="_blank" rel="noopener">sa254/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

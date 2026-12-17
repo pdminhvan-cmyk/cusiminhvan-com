@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở tại tinh xá của họ Thích trong thôn Ha-lê. Vị gia chủ thôn chủ Ha-lê đi đến chỗ Tôn giả Ma-ha Ca-chiên-diên cúi đầu đảnh lễ dưới chân Tôn giả, rồi ngồi lui qua một bên, thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
 <p class="viet">“Như lúc Đức Thế Tôn ở trong hang đá núi Giới cách đã nói với Thiên đế Thích rằng: ‘Này Kiều-thi-ca, nếu có Sa-môn, Bà-la-môn nào mà giải thoát vô thượng với sự diệt tận ái, tâm khéo chân chánh giải thoát, rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyệt đối thanh tịnh’. Làm thế nào mà ở trong pháp luật này đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh?”</p>
-<span class="kinh-cite">SA 552 - T99 0144c21–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 552 - T99 0144c21–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đoạn hỷ sanh từ sáu căn - SA 552 ¶3</div><div class="kinh-body">
 <p class="han">尊者摩訶迦旃延語長者言：「謂眼、眼識、眼識所識色相依生喜，彼若盡、無欲、滅、息、沒，於此法、律究竟邊際，究竟無垢，究竟梵行，畢竟清淨。耳、鼻、舌、身、意、意識、意識所識法相依生喜，彼若盡、滅、息、沒，比丘於此法、律究竟無垢，究竟梵行，畢竟清淨。」</p>
 <p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo gia chủ:</p>
 <p class="viet">“Con mắt, thức con mắt, sắc được nhận thức bởi con mắt, nương nhau sanh hỷ. Nếu hỷ này đoạn tận, vô dục, diệt tận, tịch diệt, tĩnh chỉ, thì ngay trong Pháp luật này sẽ đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh. Tai, mắt, lưỡi, thân, ý, ý thức; pháp được nhận thức bởi ý nhau sanh ra hỷ. Nếu hỷ này đoạn tận, vô dục, diệt tận, tịch diẹât, tĩnh chỉ, thì ngay trong Pháp luật này sẽ đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh.”</p>
-<span class="kinh-cite">SA 552 - T99 0144c28–0145a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 552 - T99 0144c28–0145a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，訶梨聚落主長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ha lê tụ lạc chủ trưởng giả văn tôn giả ma ha ca chiên diên sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Gia chủ thôn chủ Ha-lê, sau khi nghe lời chỉ dạy của Tôn giả Ma-ha Ca-chiên-diên, tùy hỷ hoan hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 552 - T99 0145a05–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 552 - T99 0145a05–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

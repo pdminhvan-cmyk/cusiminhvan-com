@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Biết xuất ly Dục giới,<br>Vượt luôn khỏi Sắc giới,<br>Tất cả hành tịch diệt,<br>Siêng tu, chánh phương tiện.</p>
 <p class="viet">Đoạn trừ tất cả ái,<br>Tất cả hành diệt tận.<br>Biết tất cả hữu dư,<br>Không xoay chuyển lại hữu.</p>
 <p class="viet">Khi Tôn giả A-nan nói kinh này xong, thì gia chủ Cù-sư-la tùy hỷ vui mừng làm lễ mà lui.</p>
-<span class="kinh-cite">SA 463 - T99 0118b03–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa463/vi/tue_sy-thang" target="_blank" rel="noopener">sa463/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 463 - T99 0118b03–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa463/vi/tue_sy-thang" target="_blank" rel="noopener">sa463/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA464 - Kinh Đồng Pháp (<span class="han">上座名者</span>)
@@ -89,7 +89,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tôn giả A-nan:</p>
 <p class="viet">“Thượng tọa này là A-la-hán, các lậu đã giũ sạch, đã vứt bỏ gánh nặng, đạt được chánh trí, tâm khéo giải thoát. Năm trăm vị Tỳ-kheo kia cũng đều như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 464 - T99 0118b16–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa464/vi/tue_sy-thang" target="_blank" rel="noopener">sa464/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 464 - T99 0118b16–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa464/vi/tue_sy-thang" target="_blank" rel="noopener">sa464/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA465 - Kinh Trước Sử (<span class="han">著使</span>)
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này La-hầu-la, Tỳ-kheo nào biết như vậy, thấy như vậy đối với thức thân này của chính mình và tất cả những tướng thuộc cảnh giới bên ngoài, thì không có kết sử ngã, ngã sở, ngã mạn.</p>
 <p class="viet">“Này La hầu la, nếu Tỳ-kheo nào đối với thức thân này và tất cả những tướng của cảnh giới ở bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn, thì đó gọi là dứt sự ràng buộc của ái, dứt các kết sử, đoạn trừ ái, dừng kiêu mạn, đắc hiện quán, đến tột cùng của mé khổ.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 465 - T99 0118c25–0119a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa465/vi/tue_sy-thang" target="_blank" rel="noopener">sa465/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 465 - T99 0118c25–0119a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa465/vi/tue_sy-thang" target="_blank" rel="noopener">sa465/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA477 - Kinh A-nan Sở Vấn (<span class="han">禪思</span>)
@@ -115,7 +115,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如異比丘問經，尊者阿難所問經亦如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như dị Tỳ-kheo vấn kinh, tôn giả A-nan sở vấn kinh diệc như thị.</p>
 <p class="viet">Như kinh Tỳ-kheo hỏi ở trên, kinh này Tôn giả A-nan cũng hỏi như vậy.</p>
-<span class="kinh-cite">SA 477 - T99 0122a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa477/vi/tue_sy-thang" target="_blank" rel="noopener">sa477/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 477 - T99 0122a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa477/vi/tue_sy-thang" target="_blank" rel="noopener">sa477/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA479 - Kinh Giải Thoát (<span class="han">如實知</span>)
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Ta không biết như thật đối với các thọ; không biết như thật đối với sự tập khởi của thọ, sự diệt tận của thọ, con đường đưa đến sự tập khởi của thọ, con đường đưa đến sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, xuất ly thọ, thì Ta ở giữa chư Thiên, thế gian, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người, không được giải thoát, xuất thọ, thoát khỏi các điên đảo, cũng không phải Chánh Đẳng Chánh Giác. Vì Ta biết như thật đối với các thọ, sự tập khởi của thọ, sự diệt tận của thọ, con đường đưa đến sự tập khởi của thọ, con đường đưa đến sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, xuất thọ, nên ở giữa chư Thiên, thế gian, Ma, Phạm, Sa-môn, Bà-la-môn và các chúng trời, người, Ta là Bậc Giải Thoát, là Bậc Xuất Ly, là Bậc ra khỏi các điên đảo và đạt được Vô Thượng Chánh Đẳng Chánh Giác.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 479 - T99 0122a16–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa479/vi/tue_sy-thang" target="_blank" rel="noopener">sa479/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 479 - T99 0122a16–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa479/vi/tue_sy-thang" target="_blank" rel="noopener">sa479/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA481 - Kinh Nhất-xa-năng-già-la (<span class="han">壹奢能伽羅</span>)
@@ -151,7 +151,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào, không biết như thật đối với duyên duyên, sự tập khởi của duyên duyên, sự diệt tận của duyên duyên, con đường đưa đến sự tập khởi của duyên duyên, con đường đưa đến sự diệt tận của duyên duyên như vậy, thì người này không phải là Sa-môn của Sa-môn, không phải Bà-la-môn của Bà-la-môn, không đồng với Sa-môn của Sa-môn, không đồng với Bà-la-môn của Bà-la-môn, không đúng nghĩa Sa-môn, không đúng nghĩa Bà-la-môn, đối với pháp hiện tại không tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào, mà biết như thật đối với duyên duyên, sự tập khởi của duyên duyên, sự diệt tận của duyên duyên, con đường đưa đến sự tập khởi của duyên duyên và con đường đưa đến sự diệt tận của duyên duyên như vậy, thì người này là Sa-môn của Sa-môn, là Bà-la-môn của Bà-la-môn, đồng với Sa-môn của Sa-môn, đồng với Bà-la-môn của Bà-la-môn, đúng nghĩa Sa-môn, đúng nghĩa Bà-la-môn, đối với pháp hiện tại tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 481 - T99 0122b14–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa481/vi/tue_sy-thang" target="_blank" rel="noopener">sa481/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 481 - T99 0122b14–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa481/vi/tue_sy-thang" target="_blank" rel="noopener">sa481/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chỉ là lắng xuống, quán là nhìn rõ. Như mặt hồ có lặng thì mới thấy đáy, mà thấy đáy rồi lòng càng lặng.

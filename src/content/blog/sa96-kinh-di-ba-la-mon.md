@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nay ông đã tuổi già sức yếu rồi, sao lại còn phải chống gậy cầm bát đi khất thực từng nhà?”</p>
 <p class="viet">Bà-la-môn bạch Phật:</p>
 <p class="viet">“Bạch Cù-đàm, bao nhiêu tài vật có được ở trong nhà tôi, tất cả đều giao cho con trai, cưới vợ cho con trai. Nhưng sau đó chúng lại đuổi ra khỏi nhà, nên phải chống gậy, cầm bát đi khất thực từng nhà.”</p>
-<span class="kinh-cite">SA 96 - T99 0026b19–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 96 - T99 0026b19–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật dạy bài kệ - SA 96 ¶4-8</div><div class="kinh-body">
@@ -55,13 +55,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đứa con quê mùa kia,<br>Nghịch, phụ ân cha mẹ,<br>Thân người, tâm La-sát,<br>Xua đuổi bậc già cả.</p>
 <p class="viet">Như ngựa già vô dụng,<br>Bị cướp mất thóc lúa,<br>Con trẻ mà cha già,<br>Phải xin ăn từng nhà.</p>
 <p class="viet">Gậy cong này hơn hết,<br>Ân ái hơn con đẻ,<br>Vì ta ngừa trâu dữ,<br>Tránh đất hiểm, được an,<br>Xua đuổi loài chó dữ,<br>Giúp ta qua chỗ tối,<br>Tránh hầm sâu, giếng thẳm,<br>Cây cỏ và gai gốc;<br>Nhờ sức oai cây gậy,<br>Đứng vững không té ngã.</p>
-<span class="kinh-cite">SA 96 - T99 0026b25–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 96 - T99 0026b25–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người con hổ thẹn đón cha về - SA 96 ¶9</div><div class="kinh-body">
 <p class="han">時，婆羅門從世尊受斯偈已，還歸婆羅門大眾中為子而說。先白大眾：「聽我所說。」然後誦偈……如上廣說。其子愧怖，即抱其父，還將入家，摩身洗浴，覆以青衣被，立為家主。</p>
 <p class="viet">Sau khi nhận bài kệ từ Đức Thế Tôn, người Bà-la-môn liền trở về giữa đám đông Bà-la-môn, đọc lại cho con trai nghe. Trước hết ông cáo bạch mọi người: “Hãy nghe tôi nói.” Sau đó ông đọc lại bài kệ như trên. Người con trai vừa xấu hổ vừa sợ hãi, liền ôm choàng người cha mình đưa vào nhà, tắm rửa lau mình, mặc áo quần sạch sẽ và lập làm gia chủ.</p>
-<span class="kinh-cite">SA 96 - T99 0026c09–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 96 - T99 0026c09–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bà-la-môn dâng y - SA 96 ¶10-13</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Bà-la-môn đem chiếc y quí giá nhất đến chỗ Đức Thế Tôn. Trước mặt Thế Tôn, cùng thăm hỏi sức khỏe rồi, sau đó ngồi lui qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Cù-đàm, ngày nay gia cư của con được thành tựu là nhờ vào oai lực của đức Cù-đàm. Như kinh điển bên con đã dạy: “Là Thầy thì cúng dường như là bậc Thầy, là Hòa thượng thì cúng dường như là Hòa thượng.” Ngày nay Cù-đàm là Thầy của con, xin thương xót con mà nhận chiếc y này.”</p>
 <p class="viet">Vì thương xót mà Đức Thế Tôn đã nhận chiếc y.</p>
-<span class="kinh-cite">SA 96 - T99 0026c13–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 96 - T99 0026c13–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn vi Bà-la-môn thuyết chủng chủng pháp, thị, giáo, chiếu, hỷ. Thời, Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn vì Bà-la-môn mà nói đủ các pháp, chỉ dạy, làm sáng tỏ, làm cho vui mừng.</p>
 <p class="viet">Bà-la-môn nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ, làm lễ cáo lui.</p>
-<span class="kinh-cite">SA 96 - T99 0026c23–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 96 - T99 0026c23–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa96/vi/tue_sy-thang" target="_blank" rel="noopener">sa96/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

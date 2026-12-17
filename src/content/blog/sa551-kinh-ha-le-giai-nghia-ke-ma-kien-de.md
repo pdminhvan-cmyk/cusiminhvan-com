@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Năm dục đã trống rỗng.</p>
 <p class="viet">Quyết không đầy trở lại;<br>Lời tranh tụng thế gian,<br>Chung cuộc không xảy nữa.</p>
 <p class="viet">Thưa Tôn giả Ma-ha Ca-chiên-diên, kệ này có ý nghĩa gì?”</p>
-<span class="kinh-cite">SA 551 - T99 0144a29–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 551 - T99 0144a29–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dòng chảy và không chảy - SA 551 ¶7-10</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào gọi là không chảy trào ra?”</p>
 <p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo gia chủ:</p>
 <p class="viet">“Thức của con mắt; ái và hỷ y trên sắc được nhận thức bởi mắt mà phát sanh, nếu chúng dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diêt, thì đó gọi là không chảy trào ra. Tai, mũi, lưỡi, thân, ý; là ý thức; tham dục y trên pháp được nhận thức bởi ý mà phát sanh, nếu chúng dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diẹât, thì đó gọi là không chảy trào ra.”</p>
-<span class="kinh-cite">SA 551 - T99 0144b08–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 551 - T99 0144b08–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nguồn của dòng và lấp nguồn - SA 551 ¶11-12</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Duyên con mắt và sắc sanh ra thức con mắt. Ba sự hòa hợp sanh ra xúc. Duyên xúc sanh cảm thọ, hoặc thọ lạc, thọ khổ, thọ không khổ không lạc. Từ đó phát xuất dòng nhiễm trước. Tai, mũi, lưỡi, thân, ý; ý thức, ý thức pháp, cả ba hòa hợp sanh ra xúc. Duyên xúc sanh cảm thọ, hoặc thọ lạc, thọ khổ, thọ không khổ không lạc. Dòng ái hỷ y nơi thọ này phát xuất, đó gọi là nguồn của dòng.”</p>
 <p class="viet">“Thế nào là lấp nguồn của dòng này?”</p>
 <p class="viet">“Sự hệ lụy do giới con mắt tiếp nhận cảnh giới tâm pháp; nếu sự hệ lụy này dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diệt, đó gọi là lấp nguồn của dòng. Sự hệ lụy do tai, mũi, lưỡi, thân, ý tiếp nhận cảnh giới tâm pháp; nếu sự hệ lụy này dứt sạch, vô dục, diệt tận, tịch tĩnh, tịch diệt, đó gọi là lấp nguồn của dòng.”</p>
-<span class="kinh-cite">SA 551 - T99 0144b16–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 551 - T99 0144b16–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thân cận và không khen ngợi - SA 551 ¶13-14</div><div class="kinh-body">
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lại hỏi:</p>
 <p class="viet">“Thế nào là không khen ngợi?”</p>
 <p class="viet">“Là tại gia, xuất gia không cùng thân cận, không cùng mừng, không cùng lo, không cùng khổ, không cùng vui; phàm làm việc gì cũng đều không cùng nhau vui vẻ tán thành; đó gọi là không khen ngợi.”</p>
-<span class="kinh-cite">SA 551 - T99 0144b25–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 551 - T99 0144b25–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dục trống không và không tranh tụng - SA 551 ¶15-22</div><div class="kinh-body">
@@ -96,7 +96,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đoạn tất cả các dòng,<br>Lấp kín nguồn nước chảy;<br>Sống thân cận làng xóm,<br>Mâu-ni không khen ngợi.</p>
 <p class="viet">Năm dục đã trống rỗng,<br>Quyết không đầy trở lại;<br>Lời tranh tụng thế gian,<br>Chung cuộc không xảy nữa.</p>
 <p class="viet">Đó gọi là sự phân biệt nghĩa lý bài kệ mà Như Lai đã nói.”</p>
-<span class="kinh-cite">SA 551 - T99 0144c02–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 551 - T99 0144c02–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -105,7 +105,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，訶梨聚落長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, ha lê tụ lạc trưởng giả văn tôn giả ma ha ca chiên diên sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Bấy giờ, gia chủ Ha-lê Tụ lạc khi nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ hoan hỷ, làm lễ rồi ra về.</p>
-<span class="kinh-cite">SA 551 - T99 0144c17–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 551 - T99 0144c17–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa551/vi/tue_sy-thang" target="_blank" rel="noopener">sa551/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

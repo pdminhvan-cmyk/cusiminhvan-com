@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử tướng mạo tuyệt diệu, vào cuối đêm đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa ánh sáng chiếu khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Bấy giờ Thiên tử ấy nói kệ hỏi Phật:</p>
 <p class="viet">Trói ngoài, không phải trói,<br>Trói trong trói chúng sanh;<br>Nay xin hỏi Cù-đàm,<br>Ai nơi trói lìa trói?</p>
-<span class="kinh-cite">SA 599 - T99 0160b14–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 599 - T99 0160b14–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: giới và tuệ - SA 599 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Trí giả kiến lập giới, nội tâm tu trí tuệ,<br>Tỳ-kheo cần tu tập, ư triền năng giải triền.”</p>
 <p class="viet">Thế Tôn nói kệ đáp:</p>
 <p class="viet">Người trí kiến lập giới,<br>Nội tâm tu trí tuệ;<br>Tỳ-kheo siêng tu tập,<br>Nơi trói hay thoát trói.</p>
-<span class="kinh-cite">SA 599 - T99 0160b18–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 599 - T99 0160b18–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên tử tán thán - SA 599 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 599 - T99 0160b21–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 599 - T99 0160b21–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 599 - T99 0160b24–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 599 - T99 0160b24–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa599/vi/tue_sy-thang" target="_blank" rel="noopener">sa599/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử tướng mạo tuyệt diệu, vào cuối đêm đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa ánh sáng chiếu khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Bấy giờ Thiên tử ấy nói kệ hỏi Phật:</p>
 <p class="viet">Chìm đắm trong ngủ nghỉ,<br>Ngáp dài, không vui vẻ;<br>Ăn no, tim hồi hộp,<br>Lười biếng, không siêng năng.</p>
 <p class="viet">Mười điều che chúng sanh,<br>Khiến Thánh đạo không hiện.</p>
-<span class="kinh-cite">SA 598 - T99 0160a27–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 598 - T99 0160a27–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tinh cần khai phát Thánh đạo - SA 598 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ Thế Tôn nói kệ đáp:</p>
 <p class="viet">Tâm chìm đắm ngủ nghỉ,<br>Ngáp dài, không vui vẻ;<br>Ăn no, tim hồi hộp,<br>Lười biếng, không siêng năng.</p>
 <p class="viet">Người tinh cần tu tập,<br>Hay khai phát Thánh đạo.</p>
-<span class="kinh-cite">SA 598 - T99 0160b03–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 598 - T99 0160b03–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 598 ¶6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 598 - T99 0160b07–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 598 - T99 0160b07–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử ấy nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 598 - T99 0160b10–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 598 - T99 0160b10–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa598/vi/tue_sy-thang" target="_blank" rel="noopener">sa598/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

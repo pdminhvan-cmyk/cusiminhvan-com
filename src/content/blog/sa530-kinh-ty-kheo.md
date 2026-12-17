@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà nước Xá-vệ … cho đến Tôn giả Đại Mục-kiền-liên nói, ở giữa đường ta thấy một chúng sanh thân hình to lớn, dùng một lá sắt quấn vào thân, áo quần, chăn mền, giường nằm đều là sắt nóng, tất cả đều bị đốt cháy hừng hực, ăn hòn sắt nóng, đi giữa hư không, khóc lóc kêu gào; cho đến Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh này, thời quá khứ, ở thành Xá-vệ, xuất gia làm Tỳ-kheo trong pháp Phật Ca-diếp, đi xin y áo và vật thực cho chúng Tăng; cúng dường Tăng xong, còn dư liền tự mình thọ dùng. Vì tội này nên đọa vào địa ngục chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông cần nên ghi nhớ.”</p>
-<span class="kinh-cite">SA 530 - T99 0138b18–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa530/vi/tue_sy-thang" target="_blank" rel="noopener">sa530/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 530 - T99 0138b18–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa530/vi/tue_sy-thang" target="_blank" rel="noopener">sa530/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như Tỳ-kheo, như thị Tỳ-kheo-ni, thức Xoa-ma na, sa di, sa di ni, Ưu-bà-tắc, ưu bà di, diệc phục như thị.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như Tỳ-kheo, cũng vậy Tỳ-kheo-ni, Thức-xoa-ma-na, Sa-di, Sa-di-ni, Ưu-bà-tắc, Ưu-bà-di cũng lại như vậy.</p>
-<span class="kinh-cite">SA 530 - T99 0138b26–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa530/vi/tue_sy-thang" target="_blank" rel="noopener">sa530/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 530 - T99 0138b26–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa530/vi/tue_sy-thang" target="_blank" rel="noopener">sa530/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

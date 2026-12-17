@@ -44,7 +44,7 @@ Kinh mở đầu bằng một lời hẹn giữa hai vị thiên thần:
 <p class="viet">“Thưa thôn chủ, hôm nay trong cung chúng tôi bỗng xuất hiện một vật báu chưa từng có là hoa ba-đàm-ma. Hoa có nghìn cánh, lớn như bánh xe, cọng báu màu vàng, mời đến xem qua.”</p>
 <p class="viet">Thiên thần Sa-đa-kỳ-lợi liền sai người đến nhà Thiên thần Hê-ma-ba-đê nói rằng:</p>
 <p class="viet">“Thưa thôn chủ, ba-đàm-ma trăm nghìn cánh ấy mà làm gì! Hôm nay trong cung chúng tôi có xuất hiện hoa ba-đàm-ma vĩ đại, của báu chưa từng có, tức là Đức Như Lai, Ứng Cúng, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Thôn chủ có thể đến phụng sự cúng dường.”</p>
-<span class="kinh-cite">SA 1329 - T99 0365c07–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1329 - T99 0365c07–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Hỏi về Như Lai (1)
@@ -77,7 +77,7 @@ Trước khi đến, Hê-ma-ba-đê hỏi kỹ về Phật. Các câu hỏi xoay
 <p class="viet">Xa lìa hại sanh mạng,<br>Không cho không lấy chăng?<br>Có xa lìa phóng đãng,<br>Không rời thiền tư chăng?</p>
 <p class="viet">Sa-đa-kỳ-lợi nói kệ đáp:</p>
 <p class="viet">Thường không hại chúng sanh,<br>Không cho, không lấy càn;<br>Xa lìa nơi phóng đãng,<br>Ngày đêm thường thiền tư.</p>
-<span class="kinh-cite">SA 1329 - T99 0365c19–0366a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1329 - T99 0365c19–0366a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hê-ma-ba-đê không tin ngay mà hỏi từng điều: có lòng từ không, có giữ giới không. Tìm hiểu kỹ trước khi theo học một người là thái độ rất đáng học.
@@ -112,7 +112,7 @@ Các câu hỏi tiếp tục về lời nói, giới hạnh và trí tuệ:
 <p class="viet">Hê-ma-ba-đê nói kệ hỏi:</p>
 <p class="viet">Đùi nai Y-ni-diên,<br>Thắng tướng của Tiên nhân;<br>Ít ăn, xả thân tham,<br>Chỗ Mâu-ni rừng thiền.</p>
 <p class="viet">Nay ông hãy cùng đi,<br>Kính lễ Cù-đàm kia.</p>
-<span class="kinh-cite">SA 1329 - T99 0366a24–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1329 - T99 0366a24–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Đến gặp Phật hỏi đạo
@@ -139,7 +139,7 @@ Hai vị cùng quyến thuộc đến gặp Phật và đặt câu hỏi:
 <p class="viet">Thế gian mấy pháp khởi,<br>Mấy pháp đời hòa hợp;<br>Đời mấy pháp chấp thủ,<br>Mấy pháp khiến đời diệt?</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Sáu pháp khởi thế gian,<br>Sáu pháp hòa hợp đời;<br>Sáu pháp chấp thủ đời,<br>Sáu pháp tổn giảm đời.</p>
-<span class="kinh-cite">SA 1329 - T99 0366b29–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1329 - T99 0366b29–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Qua dòng nước lũ
@@ -166,7 +166,7 @@ Câu hỏi cuối là câu hỏi lớn nhất: làm sao vượt dòng nước l�
 <p class="viet">Đáng danh xưng Vô Thượng,<br>Ắt thấy nghĩa chân thật;<br>Thành tựu trí tuệ lớn,<br>Với dục không nhiễm trước.</p>
 <p class="viet">Người trí nên quan sát,<br>Cứu giúp kẻ thế gian;<br>Được dấu đạo Hiền thánh,<br>Đó là Đại Tiên Nhân.</p>
 <p class="viet">Phật nói kinh này xong, Sa-đa-kỳ-lợi và Hê-ma-ba-đê cùng các quyến thuộc năm trăm quỷ thần nghe những gì Phật dạy, hoan hỷ, tùy hỷ lễ Phật, rồi ra về.</p>
-<span class="kinh-cite">SA 1329 - T99 0366c29–0367b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1329 - T99 0366c29–0367b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bốn câu trả lời ngắn mà đủ: niềm tin đúng để bắt đầu, không buông lung để đi đường dài, tinh tấn để vượt khó, trí tuệ để thanh tịnh.

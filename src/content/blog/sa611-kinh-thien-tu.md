@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có tụ thiện pháp và có tụ bất thiện pháp.</p>
 <p class="viet">“Thế nào là tụ thiện pháp? Chỉ cho bốn Niệm xứ. Đó gọi là chánh thuyết. Vì sao? Vì đây là tụï hoàn toàn thuần nhất thanh tịnh. Những gì là bốn? Niệm xứ quán thân trên thân; niệm xứ quán thọ, tâm, pháp trên pháp.</p>
 <p class="viet">“Thế nào là tụ bất thiện pháp? Chỉ cho năm cái, đây là thuyết chính. Vì sao? Vì đây là tụ hoàn toàn thuần nhất bất thiện. Những gì là năm? Tham dục cái, sân nhuế cái, thùy miên cái, trạo hối cái và nghi cái.”</p>
-<span class="kinh-cite">SA 611 - T99 0171b25–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa611/vi/tue_sy-thang" target="_blank" rel="noopener">sa611/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 611 - T99 0171b25–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa611/vi/tue_sy-thang" target="_blank" rel="noopener">sa611/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 611 - T99 0171c04–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa611/vi/tue_sy-thang" target="_blank" rel="noopener">sa611/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 611 - T99 0171c04–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa611/vi/tue_sy-thang" target="_blank" rel="noopener">sa611/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tự mình cung kính thỉnh,<br>Tự tay ban phát cho,<br>Mình người đều thanh tịnh;<br>Cho này được quả lớn.</p>
 <p class="viet">Kẻ trí cho như vậy,<br>Tín tâm được giải thoát.<br>Cõi đời vui, không tội,<br>Người trí sanh nơi đó.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Ưu-ba-ca nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 89 - T99 0022c04–0023a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa89/vi/tue_sy-thang" target="_blank" rel="noopener">sa89/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 89 - T99 0022c04–0023a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa89/vi/tue_sy-thang" target="_blank" rel="noopener">sa89/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA90 - Kinh Ưu-ba-ca (2) (<span class="han">優波迦</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vô vi, không các nạn,<br>Khi tế lễ thanh tịnh,<br>Thuận hành theo như pháp,<br>Giữ gìn các phạm hạnh,<br>Tiếng thơm khắp thế giới,<br>Vượt lên trên phàm tục.</p>
 <p class="viet">Đối với tế đàn thiện,<br>Phật khen ngợi lễ này.<br>Bố thí và cúng dường,<br>Tế lễ phải tùy thời,<br>Tịnh tín, cho bình đẳng,<br>Phạm hạnh ruộng phước tốt,<br>Người ban cho như vậy,<br>Là cúng ruộng La-hán.<br>Cho rộng lớn như vậy,<br>Chư Thiên sẽ khen ngợi,<br>Tự mình cung kính thỉnh,<br>Tự tay ban phát cho,<br>Mình người đều thanh tịnh;<br>Cho này được quả lớn.<br>Kẻ trí cho như vậy,<br>Tín tâm được giải thoát.<br>Cõi đời vui, không tội,<br>Người trí sanh nơi đó.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Ưu-ba-ca nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 90 - T99 0023a07–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa90/vi/tue_sy-thang" target="_blank" rel="noopener">sa90/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 90 - T99 0023a07–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa90/vi/tue_sy-thang" target="_blank" rel="noopener">sa90/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA91 - Kinh Uất-xà-ca (<span class="han">鬱闍迦</span>)
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tịnh tín, giới đầy đủ,<br>Bố thí lìa xan tật,<br>Thanh tịnh đường thăng tiến,<br>Đời sau được an lạc.</p>
 <p class="viet">Nếu sống đời tại gia,<br>Thành tựu tám pháp này,<br>Suy nghiệm lời Phật dạy,<br>Những điều Phật giác tri,<br>Thì hiện tại an ổn,<br>Sống hiện tại hỷ lạc,<br>Đời sau cũng hỷ lạc.</p>
 <p class="viet">Phật nói kinh này xong, Uất-xà-ca nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 91 - T99 0023a23–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa91/vi/tue_sy-thang" target="_blank" rel="noopener">sa91/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 91 - T99 0023a23–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa91/vi/tue_sy-thang" target="_blank" rel="noopener">sa91/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời dạy rất đời thường: làm nghề siêng năng, giữ của do mình làm ra đúng pháp, chọn bạn tốt, chi tiêu cân bằng, không hoang phí cũng không keo kiệt. Đây là kinh tế học của người Phật tử.
@@ -133,7 +133,7 @@ Lời dạy rất đời thường: làm nghề siêng năng, giữ của do mì
 <p class="viet">Như trăng trong không bợn,<br>Chu du khắp hư không;<br>Trong tất cả tinh tú,<br>Ánh trăng sáng hơn hết.</p>
 <p class="viet">Tịnh tín cũng như vậy,<br>Giới, văn, rộng bố thí,<br>Lìa bỏn sẻn trong đời,<br>Bố thí này sáng ngời.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Tăng-ca-la nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ từ chỗ ngồi đứng dậy cáo lui.</p>
-<span class="kinh-cite">SA 94 - T99 0025c03–0026a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa94/vi/tue_sy-thang" target="_blank" rel="noopener">sa94/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 94 - T99 0025c03–0026a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa94/vi/tue_sy-thang" target="_blank" rel="noopener">sa94/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA95 - Kinh Sanh Văn (<span class="han">生聞</span>)
@@ -155,7 +155,7 @@ Lời dạy rất đời thường: làm nghề siêng năng, giữ của do mì
 <p class="viet">Người ngu không trí tuệ,<br>Chưa từng nghe chánh pháp:<br>Cúng kia không quả lớn,<br>Vì không gần bạn lành.</p>
 <p class="viet">Nếu gần thiện tri thức,<br>Như Lai cùng Thanh văn,<br>Tín tịnh nơi Thiện Thệ,<br>Căn sanh, lực kiên cố,<br>Sẽ đi về đường lành,<br>Sanh vào dòng tôn quý,<br>Cứu cánh Bát-niết-bàn,<br>Đại Tiên nói như vậy.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Sanh Văn nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ làm lễ cáo lui.</p>
-<span class="kinh-cite">SA 95 - T99 0026a06–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa95/vi/tue_sy-thang" target="_blank" rel="noopener">sa95/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 95 - T99 0026a06–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa95/vi/tue_sy-thang" target="_blank" rel="noopener">sa95/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật nói cả việc đổ nước rửa bát cho sinh vật nhỏ cũng là cửa phước. Bố thí là tâm buông xả, không phải tranh giành người nhận.
@@ -174,7 +174,7 @@ Phật nói cả việc đổ nước rửa bát cho sinh vật nhỏ cũng là 
 <p class="viet">Phật thấy đời quá khứ,<br>Thấy vị lai cũng vậy,<br>Cũng thấy đời hiện tại,<br>Tất cả hành khởi diệt,<br>Trí sáng biết rõ ràng,<br>Điều cần tu đã tu,<br>Điều nên đoạn đã đoạn,<br>Cho nên gọi là Phật.</p>
 <p class="viet">Nhiều kiếp tìm lựa chọn,<br>Thuần khổ không chút vui,<br>Có sanh ắt có diệt,<br>Xa lìa dứt bụi nhơ,<br>Nhổ gốc gai kết sử,<br>Đẳng giác gọi là Phật.</p>
 <p class="viet">Phật nói kệ xong, Bà-la-môn nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ, từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 100 - T99 0028a04–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa100/vi/tue_sy-thang" target="_blank" rel="noopener">sa100/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 100 - T99 0028a04–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa100/vi/tue_sy-thang" target="_blank" rel="noopener">sa100/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA101 - Kinh Nhân Gian (<span class="han">人間</span>)
@@ -201,7 +201,7 @@ Phật nói cả việc đổ nước rửa bát cho sinh vật nhỏ cũng là 
 <p class="viet">Ta tuy sanh thế gian,<br>Chẳng bị nhiễm thế gian,<br>Nhiều kiếp thường lựa chọn,<br>Thuần khổ không chút vui.</p>
 <p class="viet">Tất cả hành hữu vi,<br>Thảy đều bị sanh diệt,<br>Trừ nhơ, không lay động,<br>Đã nhổ sạch gai góc,<br>Cùng tột bờ sanh tử,<br>Cho nên gọi là Phật.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Đậu-ma nghe những gì Đức Phật đã dạy, tùy hỷ hoan hỷ, rồi tiếp tục mà đi.</p>
-<span class="kinh-cite">SA 101 - T99 0028a21–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa101/vi/tue_sy-thang" target="_blank" rel="noopener">sa101/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 101 - T99 0028a21–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa101/vi/tue_sy-thang" target="_blank" rel="noopener">sa101/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA102 - Kinh Chiên-đà-la (<span class="han">旃陀羅</span>)
@@ -256,7 +256,7 @@ Phật nói cả việc đổ nước rửa bát cho sinh vật nhỏ cũng là 
 <p class="viet">Trái đạo, cầu thanh tịnh,<br>Cúng dường tế thần lửa,<br>Không biết đạo thanh tịnh,<br>Như kẻ mù bẩm sinh.</p>
 <p class="viet">Nay đã được an lạc,<br>Xuất gia thọ cụ túc,<br>Chứng đạt được ba minh.</p>
 <p class="viet">Lời Phật dạy đã làm,<br>Trước Bà-la-môn khó,<br>Nay là Bà-la-môn,<br>Đã tắm, sạch bụi bẩn,<br>Vượt chư Thiên bờ kia.</p>
-<span class="kinh-cite">SA 102 - T99 0028b20–0029b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa102/vi/tue_sy-thang" target="_blank" rel="noopener">sa102/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 102 - T99 0028b20–0029b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa102/vi/tue_sy-thang" target="_blank" rel="noopener">sa102/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mỗi câu kệ là một hành vi cụ thể: sân hận ôm hận, lừa đảo, chiếm đoạt, nói dối làm chứng, không nuôi cha mẹ già. Phẩm giá do việc mình làm, không do nơi mình sanh ra.

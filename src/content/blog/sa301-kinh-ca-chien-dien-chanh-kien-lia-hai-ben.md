@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại nhà khách trong rừng sâu, xóm Na-lê. Bấy giờ Tôn giả Tán-đà Ca-chiên-diên đi đến chỗ Phật, đảnh lễ, ngồi qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, như Ngài nói ‘Chánh kiến.’ Vậy thế nào là chánh kiến? Bạch Thế Tôn, vì sao Thế Tôn thi thiết chánh kiến?”</p>
-<span class="kinh-cite">SA 301 - T99 0085c18–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa301/vi/tue_sy-thang" target="_blank" rel="noopener">sa301/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 301 - T99 0085c18–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa301/vi/tue_sy-thang" target="_blank" rel="noopener">sa301/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lìa có và không: trung đạo duyên khởi - SA 301 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo ［ khiêu - triệu ＋ tản ］ đà ca chiên diên: “Thế gian hữu nhị chủng y, nhược hữu, nhược vô, vi thủ sở xúc; thủ sở xúc cố, hoặc y hữu, hoặc y vô. Nhược vô thử thủ giả, tâm cảnh hệ trước sử bất thủ, bất trú, bất kế ngã khổ sanh nhi sanh, khổ diệt nhi diệt, ư bỉ bất nghi, bất hoặc, bất do ư tha nhi tự tri, thị danh chánh kiến, thị danh Như Lai sở thí thiết chánh kiến. Sở dĩ giả hà? Thế gian tập như thực chánh tri kiến, nhược thế gian vô giả bất hữu, thế gian diệt như thực chánh tri kiến, nhược thế gian hữu giả vô hữu, thị danh ly ư nhị biên thuyết ư trung đạo, sở vị thử hữu cố bỉ hữu, thử khởi cố bỉ khởi, vị duyên vô minh hạnh, nãi chí thuần đại khổ tụ tập, vô minh diệt cố hành diệt, nãi chí thuần đại khổ tụ diệt.”</p>
 <p class="viet">Phật bảo Tán-đà Ca-chiên-diên:</p>
 <p class="viet">“Thế gian có hai sở y, hoặc có hoặc không, bị xúc chạm bởi thủ. Do bị xúc chạm bởi thủ nên hoặc y có hoặc y không. Nếu không có chấp thủ này vốn là kết sử hệ lụy của tâm và cảnh; nếu không thủ, không trụ, không còn chấp ngã, thì khi khổ sanh là sanh, khổ diệt là diệt, đối với việc này không nghi, không hoặc, không do người khác mà tự biết; đó gọi là chánh kiến. Đó gọi là chánh kiến do Như Lai thi thiết. Vì sao? Thế gian tập khởi, bằng chánh trí mà quán sát như thật, thì thế gian này không phải là không. Thế gian diệt, bằng chánh trí mà thấy như thật, thế gian này không phải là có. Đó gọi là lìa hai bên, nói pháp theo Trung đạo. Nghĩa là, ‘Cái này có nên cái kia có, cái này khởi nên cái kia khởi; tức là, duyên vô minh nên có hành,… cho đến, thuần một khối khổ lớn. Do vô minh diệt nên hành diệt,… cho đến, thuần một khối khổ lớn diệt.’”</p>
-<span class="kinh-cite">SA 301 - T99 0085c20–0086a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa301/vi/tue_sy-thang" target="_blank" rel="noopener">sa301/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 301 - T99 0085c20–0086a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa301/vi/tue_sy-thang" target="_blank" rel="noopener">sa301/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者［跳-兆＋散］陀迦旃延聞佛所說，不起諸漏，心得解脫，成阿羅漢。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả ［ khiêu - triệu ＋ tản ］ đà ca chiên diên văn Phật sở thuyết, bất khởi chư lậu, tâm đắc giải thoát, thành A-la-hán.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Tán-đà Ca-chiên-diên nghe những gì Phật đã dạy, chẳng khởi các lậu, tâm được giải thoát, thành A-la-hán.</p>
-<span class="kinh-cite">SA 301 - T99 0086a02–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa301/vi/tue_sy-thang" target="_blank" rel="noopener">sa301/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 301 - T99 0086a02–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa301/vi/tue_sy-thang" target="_blank" rel="noopener">sa301/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

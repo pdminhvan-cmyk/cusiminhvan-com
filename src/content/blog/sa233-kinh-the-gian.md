@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về thế gian, về sự tập khởi của thế gian, về sự diệt tận thế gian, về con đường đưa đến sự diệt tận thế gian. Hãy lắng nghe và suy nghĩ kỹ.</p>
-<span class="kinh-cite">SA 233 - T99 0056c03–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 233 - T99 0056c03–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế gian và sự tập khởi - SA 233 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà vi thế gian? Vị lục nội nhập xử. Vân hà lục? Nhãn nội nhập xử, nhĩ, tỵ, thiệt, thân, ý nội nhập xử. “Vân hà thế gian tập? Vị đương lai hữu ái, hỷ, tham câu, bỉ bỉ tập trước.</p>
 <p class="viet">“Thế nào là thế gian? Đó là sáu nội nhập xứ. Những gì là sáu? Nhãn nội nhập xứ, nhĩ, tỷ, thiệt, thân, ý nội nhập xứ.</p>
 <p class="viet">“Thế nào là sự tập khởi thế gian? Đó là tham ái đối hữu tương lai, đi đôi với tham và hỷ, ước vọng tái sanh chỗ này chỗ kia.</p>
-<span class="kinh-cite">SA 233 - T99 0056c04–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 233 - T99 0056c04–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Diệt tận và con đường - SA 233 ¶5-6</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà thế gian diệt? Vị đương lai hữu ái, hỷ, tham câu, bỉ bỉ tập trước vô dư đoạn, dĩ xả, dĩ thổ, dĩ tận, ly dục, diệt, chỉ, một. “Vân hà thế gian diệt đạo tích? Vị bát thánh đạo, chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
 <p class="viet">“Thế nào là sự diệt tận thế gian? Đó là tham ái đối hữu tương lai, đi đôi với tham và hỷ, ước vọng tái sanh chỗ này chỗ kia, đã được đoạn trừ không dư tàn, đã xả bỏ, đã nhả ra, đã dứt sạch, đã ly dục, tịch diệt, tịch tịnh, tĩnh chỉ.</p>
 <p class="viet">“Thế nào là con đường đưa đến sự diệt tận? Là tám Thánh đạo: chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
-<span class="kinh-cite">SA 233 - T99 0056c07–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 233 - T99 0056c07–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 233 - T99 0056c10–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 233 - T99 0056c10–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa233/vi/tue_sy-thang" target="_blank" rel="noopener">sa233/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,14 +39,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như những gì Ta đã nói về những câu hỏi của A-dật-đa trong Ba-la-diên-da bằng bài kệ:</p>
 <p class="viet">Người đã thông pháp số,<br>Người thành các môn học,<br>Oai nghi, hạnh đầy đủ,<br>Vì con phân biệt nói.</p>
 <p class="viet">“Này Xá-lợi-phất, học những gì? Những gì là pháp số?”</p>
-<span class="kinh-cite">SA 345 - T99 0095b11–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 345 - T99 0095b11–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất im lặng ba lần - SA 345 ¶5</div><div class="kinh-body">
 <p class="han">時，尊者舍利弗默然不答，第二、第三亦復默然。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả Xá-lợi-phất mặc nhiên bất đáp, đệ nhị, đệ tam diệc phục mặc nhiên.</p>
 <p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất im lặng, không đáp; lần thứ hai, lần thứ ba cũng im lặng.</p>
-<span class="kinh-cite">SA 345 - T99 0095b15–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 345 - T99 0095b15–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thực thể: thế nào là học - SA 345 ¶6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xá-lợi-phất, thực thể!”</p>
 <p class="viet">Tôn giả Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Thế Tôn, thực thể! Bạch Thế Tôn, Tỳ-kheo đối với thực thể mà nhàm tởm, ly dục, hướng đến diệt tận. Nó sanh khởi do tập khởi của thức ăn. Tỳ-kheo đối với thức ăn mà sanh nhàm tởm, ly dục, hướng đến diệt tận; đó gọi là thực thể diệt tận. Vị ấy, thức ăn diệt nên thực thể diệt, đã giác tri rồi, Tỳ-kheo này nhàm tởm, ly dục, hướng đến diệt tận. Đó gọi là học.</p>
-<span class="kinh-cite">SA 345 - T99 0095b16–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 345 - T99 0095b16–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thực thể: thế nào là pháp số - SA 345 ¶7-8</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế Tôn, thực thể! Bạch Thế Tôn, nếu Tỳ-kheo đối với thực thể mà nhàm tởm, ly dục, diệt tận, chẳng khởi lên các lậu, tâm khéo giải thoát. Nó sanh khởi do tập khởi của thức ăn. Vị ấy, thức ăn diệt nên thực thể diệt, đã giác tri rồi, Tỳ-kheo này nhàm tởm, ly dục, diệt tận, chẳng khởi lên các lậu, tâm khéo giải thoát. Đó gọi là pháp số.”</p>
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Đúng thế, đúng thế! Như Xá-lợi-phất nói, Tỳ-kheo đối với thực thể mà sanh ra nhàm tởm, ly dục, diệt tận, thì đây gọi là pháp số.”</p>
-<span class="kinh-cite">SA 345 - T99 0095b21–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 345 - T99 0095b21–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất nói có thể giảng bảy ngày đêm - SA 345 ¶9-10</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả Xá-lợi-phất tri Thế Tôn khứ dĩ, bất cửu, ngữ chư Tỳ-kheo: “Chư tôn! Ngã bất năng biện Thế Tôn sơ vấn, thị cố ngã mặc niệm trú. Thế Tôn tu du phục vi tác phát hỷ vấn, ngã tức khai giải như thử chi nghĩa, chánh sử Thế Tôn nhất nhật nhất dạ, nãi chí thất dạ, dị câu dị vị vấn tư nghĩa giả, ngã diệc tất năng, nãi chí thất dạ, dĩ dị câu dị vị nhi giải thuyết chi.”</p>
 <p class="viet">Nói như vậy rồi, Thế Tôn đứng lên đi vào thất tọa thiền. Tôn giả Xá-lợi-phất biết Đức Thế Tôn đã đi, sau đó không lâu nói với các Tỳ-kheo:</p>
 <p class="viet">“Chư vị, vì tôi không thể hiểu rõ câu hỏi đầu tiên của Đức Thế Tôn nên tôi im lặng. Sau một hồi, Đức Thế Tôn lại vì tôi hoan hỷ hỏi lại, tôi liền giải thích được nghĩa của nó như vậy. Giả sử Đức Thế Tôn trong một ngày một đêm hay cho đến bảy ngày đêm lại hỏi nghĩa này với những văn cú khác, ý vị khác thì tôi cũng có thể giải thích, nói rộng nghĩa này với những văn cú khác, ý vị khác suốt bảy ngày đêm.”</p>
-<span class="kinh-cite">SA 345 - T99 0095b28–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 345 - T99 0095b28–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Quả thật, nếu Ta một ngày một đêm, cho đến bảy ngày đêm, lại hỏi nghĩa lý của nó với những văn cú khác, ý vị khác, thì Tỳ-kheo Xá-lợi-phất, trong ý nghĩa những điều được hỏi, cũng có thể giải thích với câu khác, ý vị khác cho đến bảy ngày đêm. Vì sao? Vì Tỳ-kheo Xá-lợi-phất khéo nhập vào pháp giới.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 345 - T99 0095c04–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 345 - T99 0095c04–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa345/vi/tue_sy-thang" target="_blank" rel="noopener">sa345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

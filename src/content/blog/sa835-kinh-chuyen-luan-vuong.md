@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chuyển luân Thánh vương có đầy đủ bảy báu, thành tựu được bốn thứ thần lực trong cõi người, làm vua bốn thiên hạ, sau khi thân hoại mạng chung sẽ sanh lên cõi trời. Tuy lại làm Chuyển luân Thánh vương có đầy đủ bảy báu, thành tựu được thần lực trong cõi người, làm vua bốn thiên hạ và sau khi thân hoại mạng chung sẽ sanh lên cõi trời, nhưng vẫn còn chưa đoạn trừ được cái khổ của đường ác địa ngục, ngạ quỷ và súc sanh. Vì sao? Vì Chuyển luân vương chưa đạt được bất hoại tịnh đối với Phật, chưa được bất hoại tịnh đối với Pháp, Tăng và Thánh giới.</p>
-<span class="kinh-cite">SA 835 - T99 0214a23–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa835/vi/tue_sy-thang" target="_blank" rel="noopener">sa835/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 835 - T99 0214a23–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa835/vi/tue_sy-thang" target="_blank" rel="noopener">sa835/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử nghèo mà đã thoát khổ - SA 835 ¶3</div><div class="kinh-body">
 <p class="han">「多聞聖弟子持糞掃衣，家家乞食，草蓐臥具；而彼多聞聖弟子解脫地獄、畜生、餓鬼惡趣之苦。所以者何？以彼多聞聖弟子於佛不壞淨，法、僧不壞淨，聖戒成就。是故，諸比丘！當作是學：『於佛不壞淨，法、僧不壞淨，聖戒成就。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đa văn thánh đệ tử trì phân tảo y, gia gia khất thực, thảo nhục ngoạ cụ; nhi bỉ đa văn thánh đệ tử giải thoát địa ngục, súc sanh, ngạ quỷ ác thú chi khổ. Sở dĩ giả hà? Dĩ bỉ đa văn thánh đệ tử ư Phật bất hoại tịnh, pháp, tăng bất hoại tịnh, thánh giới thành tựu. Thị cố, chư Tỳ-kheo! Đương tác thị học: ‘Ư Phật bất hoại tịnh, pháp, tăng bất hoại tịnh, thánh giới thành tựu.’”</p>
 <p class="viet">Đa văn Thánh đệ tử mang y phấn tảo, xin ăn khắp mọi nhà, dùng ngọa cụ bằng cỏ, nhưng các vị đa văn Thánh đệ tử này đã giải thoát được cái khổ của các đường ác địa ngục, ngạ quỷ và súc sanh. Vì sao? Vì các vị đa văn Thánh đệ tử này đã thành tựu được bất hoại tịnh đối với Phật; đã thành tựu được bất hoại tịnh đối với Pháp, Tăng và Thánh giới. Cho nên các Tỳ-kheo phải học như vầy: ‘Ta sẽ thành tựu bất hoại tịnh đối với Phật; sẽ thành tựu bất hoại tịnh đối với Pháp, Tăng và Thánh giới.’”</p>
-<span class="kinh-cite">SA 835 - T99 0214a29–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa835/vi/tue_sy-thang" target="_blank" rel="noopener">sa835/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 835 - T99 0214a29–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa835/vi/tue_sy-thang" target="_blank" rel="noopener">sa835/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 835 - T99 0214b05–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa835/vi/tue_sy-thang" target="_blank" rel="noopener">sa835/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 835 - T99 0214b05–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa835/vi/tue_sy-thang" target="_blank" rel="noopener">sa835/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong núi Kỳ-xà-quật tại thành Vương xá. Bấy giờ vào lúc sáng sớm Thế Tôn đắp y bưng bát vào thành Vương xá khất thực. Lúc ấy Thiên ma Ba-tuần nghĩ rằng, “Vừa sáng sớm mà Sa-môn Cù-đàm đã đắp y mang bát vào thành Vương xá khất thực. Nay ta nên đến đó làm nhiễu loạn ý đạo của ông ta.” Bấy giờ, Ma Ba-tuần hóa làm một người đánh xe, cầm roi đi tìm bò, mặc đồ rách rưới, đầu tóc rối bù, tay chân nứt nẻ, tay cầm roi bò, đến trước Thế Tôn hỏi:</p>
 <p class="viet">“Cù-đàm có thấy con bò của tôi ở đâu không?”</p>
-<span class="kinh-cite">SA 246 - T99 0059a04–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 246 - T99 0059a04–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật nhận ra ma - SA 246 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn tác thị niệm: “Thử thị ác ma, dục lai loạn ngã.” Tức cáo ma ngôn: “Ác ma! Hà xử hữu ngưu? Hà dụng ngưu vi?”</p>
 <p class="viet">Đức Thế Tôn liền nghĩ, “Đây là ác ma, muốn đến gây nhiễu loạn Ta.” Ngài liền nói với ma:</p>
 <p class="viet">“Này ác ma, ở đâu có bò? Cần bò để làm gì?”</p>
-<span class="kinh-cite">SA 246 - T99 0059a09–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 246 - T99 0059a09–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xe của ma là sáu xúc nhập xứ - SA 246 ¶5-7</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Cù-đàm, Ngài muốn đi đến đâu?”</p>
 <p class="viet">Phật bảo ác ma:</p>
 <p class="viet">“Ngươi có nhãn xúc nhập xứ, nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ. Nếu kia là chỗ không có nhãn xúc nhập xứ, không có nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ, thì chỗ đó không đến được. Ta đi đến đó.”</p>
-<span class="kinh-cite">SA 246 - T99 0059a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 246 - T99 0059a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đối đáp bằng kệ - SA 246 ¶8-11</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu bảo rằng biết đạo,<br>An ổn đến Niết-bàn;<br>Ngài một mình đi đến,<br>Phiền gì dạy người khác?</p>
 <p class="viet">Đức Thế Tôn nói kệ đáp:</p>
 <p class="viet">Nếu có người lìa ma,<br>Hỏi đường qua bờ giác,<br>Vì họ nói bình đẳng,<br>Chân thật quyết không sót,<br>Tu tập không buông lung,<br>Thường khỏi ma chi phối.</p>
-<span class="kinh-cite">SA 246 - T99 0059a16–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 246 - T99 0059a16–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con quạ mổ đá - SA 246 ¶12-15</div><div class="kinh-body">
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xong không được vị kia;<br>Mỏ gãy mà bay đi.</p>
 <p class="viet">Ta nay giống như quạ,<br>Cù-đàm như cục đá,<br>Không được, thẹn mà đi.</p>
 <p class="viet">Như quạ bay giữa trời,<br>Trong lòng ôm sầu độc,<br>Biến nhanh mất đường bay.</p>
-<span class="kinh-cite">SA 246 - T99 0059a29–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 246 - T99 0059a29–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa246/vi/tue_sy-thang" target="_blank" rel="noopener">sa246/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Này các Tỳ-kheo, nếu nếm vị nơi mắt, thì nên biết, Sa-môn, Bà-la-môn đó không tự tại thoát khỏi bàn tay của ma, bị ma trói buộc và lọt vào sự trói buộc của ma. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Nếu Sa-môn, Bà-la-môn nào mà không nếm vị nơi mắt, thì nên biết Sa-môn, Bà-la-môn đó không chạy theo ma, thoát khỏi bàn tay của ma, không lọt vào sự trói buộc của ma.”</p>
-<span class="kinh-cite">SA 243 - T99 0058b28–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa243/vi/tue_sy-thang" target="_blank" rel="noopener">sa243/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 243 - T99 0058b28–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa243/vi/tue_sy-thang" target="_blank" rel="noopener">sa243/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như vị, như thị hoan hỷ, tán thán, nhiễm trước, kiên trú, ái lạc, tăng tật, diệc như thị thuyết. Như nội nhập xử thất kinh, ngoại nhập xử thất kinh, diệc như thị thuyết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như vị ngọt, đối với hoan hỷ, khen ngợi, đắm nhiễm, trụ vững, yêu thích, ghen ghét cũng thuyết như vậy. Như bảy kinh Nội nhập xứ, bảy kinh Ngoại nhập xứ cũng thuyết như vậy.</p>
-<span class="kinh-cite">SA 243 - T99 0058c04–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa243/vi/tue_sy-thang" target="_blank" rel="noopener">sa243/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 243 - T99 0058c04–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa243/vi/tue_sy-thang" target="_blank" rel="noopener">sa243/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

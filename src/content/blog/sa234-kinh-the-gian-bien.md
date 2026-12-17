@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Ta không nói là có người đi đến tận cùng biên tế của thế giới. Ta cũng không nói là không đi đến tận cùng biên tế của thế giới mà có thể cứu cánh tận cùng biên tế của khổ.”</p>
 <p class="viet">Ngài nói như vậy rồi vào thất thiền định.</p>
-<span class="kinh-cite">SA 234 - T99 0056c13–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 234 - T99 0056c13–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo nhờ A-nan giải thích - SA 234 ¶4-8</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Rồi thì, số đông Tỳ-kheo đến chỗ Tôn giả A-nan, thăm hỏi nhau rồi ngồi qua một bên, đem hết mọi chuyện trên hỏi Tôn giả A-nan.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, tôi sẽ vì các Tôn giả mà nói. Hoặc là thế gian, hoặc là danh của thế gian, giác của thế gian, ngôn từ của thế gian, ngữ thuyết của thế gian, tất cả những thứ này đều thuộc vào số mục của thế gian. Thưa các Tôn giả, mắt là thế gian, là danh của thế gian, là giác của thế gian, là ngôn từ của thế gian, là ngữ thuyết của thế gian, tất cả chúng đều thuộc vào số mục của thế gian. Tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đa văn Thánh đệ tử đối với sáu nhập xứ phải biết như thật về sự tập khởi, về sự diệt tận, về vị ngọt, về sự tai hại, về sự xuất ly của chúng. Đó gọi là đa văn Thánh đệ tử đã đến chỗ tận cùng của thế giới, biết được thế gian và sức nặng của thế gian và vượt qua khỏi thế gian.”</p>
-<span class="kinh-cite">SA 234 - T99 0056c15–0057a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 234 - T99 0056c15–0057a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: bờ thế giới - SA 234 ¶9-11</div><div class="kinh-body">
@@ -61,13 +61,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chẳng phải do bước đi,<br>Mà đến bờ thế giới.<br>Không đến bờ thế giới,<br>Thì không thoát khỏi khổ.</p>
 <p class="viet">Cho nên Đức Mâu-ni,<br>Là Đấng Biết Thế Gian,<br>Đã đến bờ thế giới,<br>Các phạm hạnh đã lập.</p>
 <p class="viet">Bờ thế giới chỉ có<br>Chánh trí mới biết rõ.<br>Giác tuệ đạt thế gian,<br>Nên nói vượt bờ kia.</p>
-<span class="kinh-cite">SA 234 - T99 0057a05–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 234 - T99 0057a05–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan kết lời - SA 234 ¶12</div><div class="kinh-body">
 <p class="han">「如是，諸尊！向者世尊略說法已，入室坐禪，我今為汝分別廣說。」</p>
 <p class="viet">“Như vậy các Tôn giả, vừa rồi Đức Thế Tôn đã tóm lược bài pháp, rồi vào thất thiền định. Nay tôi vì các Tôn giả phân biệt nói đầy đủ.”</p>
-<span class="kinh-cite">SA 234 - T99 0057a12–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 234 - T99 0057a12–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">尊者阿難說是法已，眾多比丘聞其所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan thuyết thị pháp dĩ, chúng đa Tỳ-kheo văn kỳ sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Khi Tôn giả A-nan nói bài pháp này rồi, số đông các Tỳ-kheo nghe những lời nói xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 234 - T99 0057a14–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 234 - T99 0057a14–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa234/vi/tue_sy-thang" target="_blank" rel="noopener">sa234/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

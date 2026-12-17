@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại nước Ma-kiệt-đà, du hành trong nhân gian. Giữ Vương xá và Ba-la-lị-phất có một xóm Rừng trúc; tại đây vua dựng một ngôi nhà Phúc đức. Bấy giờ cùng với đại chúng dừng lại nghỉ một đêm trong nhà này. Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông hãy cùng Ta đi đến rừng Thân-thứ.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn cùng đại chúng đi đến rừng Thân-thứ, rồi ngồi dưới bóng cây. Khi ấy, Đức Thế Tôn tay cầm nắm lá cây, hỏi các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 404 - T99 0108a25–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa404/vi/tue_sy-thang" target="_blank" rel="noopener">sa404/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 404 - T99 0108a25–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa404/vi/tue_sy-thang" target="_blank" rel="noopener">sa404/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lá trong tay và lá trong rừng - SA 404 ¶4-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, lá cây trong nắm tay Phật rất ít, còn lá cây trong rừng thì nhiều vô lượng, gấp trăm, ngàn, vạn, ức lần cho đến tính toán thí dụ cũng không thể so sánh.</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, Ta thành Đẳng chánh giác, những pháp mà Ta đã tự thấy, rồi tuyên thuyết cho mọi người như lá cây trong tay. Vì sao? Vì pháp này có lợi ích cho nghĩa, có ích lợi cho pháp, ích lợi cho Phạm hạnh, minh tuệ chánh giác, hướng thẳng Niết-bàn. Cũng nhiều như lá cây trong rừng lớn, chánh pháp mà Ta tự mình chứng tri, thành Đẳng chánh giác, không được Ta nói ra, cũng nhiều như thế. Vì sao? Vì những pháp ấy không lợi ích cho nghĩa, không ích lợi cho pháp, không ích lợi cho Phạm hạnh, minh tuệ chánh giác, hướng thẳng Niết-bàn. Cho nên, các Tỳ-kheo, đối với bốn Thánh đế nếu chưa được hiện quán thì nên siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 404 - T99 0108a29–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa404/vi/tue_sy-thang" target="_blank" rel="noopener">sa404/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 404 - T99 0108a29–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa404/vi/tue_sy-thang" target="_blank" rel="noopener">sa404/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 404 - T99 0108b11–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa404/vi/tue_sy-thang" target="_blank" rel="noopener">sa404/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 404 - T99 0108b11–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa404/vi/tue_sy-thang" target="_blank" rel="noopener">sa404/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu suy lường, vọng tưởng thì chắc chắn sẽ bị sai sử khiến thức duyên níu mà tồn tại. Vì có chỗ duyên níu cho thức tồn tại nên nó nhập vào danh sắc. Vì nhập vào danh sắc nên có qua lại. Vì có qua lại nên có sanh tử. Vì có sanh tử nên có sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai và tập hợp thuần một khối khổ lớn như vậy.</p>
-<span class="kinh-cite">SA 361 - T99 0100b12–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 361 - T99 0100b12–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không suy lường thì không sanh tử - SA 361 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「若有思量、有妄想，則有使攀緣識住；有攀緣識住故，入於名色；入名色故，則有往來；有往來故，則有生死；有生死故，則有未來世生、老、病、死、憂、悲、惱、苦。如是純大苦聚集，若不思量、無妄想，無使無攀緣識住；無攀緣識住故，不入名色；不入名色故，則無往來；無往來故，則無生死；無生死故，於未來世生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược hữu tư lượng, hữu vọng tưởng, tắc hữu sử phan duyên thức trú; hữu phan duyên thức trú cố, nhập ư danh sắc; nhập danh sắc cố, tắc hữu vãng lai; hữu vãng lai cố, tắc hữu sanh tử; hữu sanh tử cố, tắc hữu vị lai thế sanh, lão, bệnh, tử, ưu, bi, não, khổ. Như thị thuần đại khổ tụ tập, nhược bất tư lượng, vô vọng tưởng, vô sử vô phan duyên thức trú; vô phan duyên thức trú cố, bất nhập danh sắc; bất nhập danh sắc cố, tắc vô vãng lai; vô vãng lai cố, tắc vô sanh tử; vô sanh tử cố, ư vị lai thế sanh, lão, bệnh, tử, ưu, bi, não, khổ diệt, như thị thuần đại khổ tụ diệt.”</p>
 <p class="viet">“Nếu không suy lường, không vọng tưởng thì sẽ không bị sai sử khiến thức duyên níu mà tồn tại. Vì không có chỗ duyên níu cho thức tồn tại nên nó không nhập vào danh sắc. Vì không nhập vào danh sắc nên không qua lại. Vì không qua lại nên không sanh tử. Vì không sanh tử nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai đều bị diệt và thuần một khối khổ lớn như vậy cũng bị diệt.”</p>
-<span class="kinh-cite">SA 361 - T99 0100b12–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 361 - T99 0100b12–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 361 - T99 0100b20–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 361 - T99 0100b20–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

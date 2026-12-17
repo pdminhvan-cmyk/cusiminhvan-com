@@ -41,7 +41,7 @@ Kinh mở đầu bằng một nhận định thẳng thắn:
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có ba pháp mà thế gian không yêu thích, không nhớ nghĩ, không vừa ý. Những gì là ba? Đó là già, bệnh, chết. Thế gian nếu không có ba pháp không đáng yêu thích, không đáng nhớ nghĩ, không vừa ý này thì Như Lai, Ứng Cúng, Đẳng Chánh Giác không xuất hiện ở thế gian; thế gian cũng không biết có Chánh pháp luật được tri kiến và được tuyên thuyết bởi Như Lai, Ứng Cúng, Đẳng Chánh Giác. Vì thế gian có ba pháp già, bệnh, chết, không đáng yêu thích, không đáng nhớ nghĩ và không vừa ý này, cho nên Như Lai, Ứng Cúng, Đẳng Chánh Giác mới xuất hiện ở thế gian; thế gian biết có Chánh pháp luật được tri kiến và được tuyên thuyết bởi Như Lai, Ứng Cúng, Đẳng Chánh Giác.</p>
-<span class="kinh-cite">SA 346 - T99 0095c18–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 346 - T99 0095c18–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật nói Ngài xuất hiện chính vì có già, bệnh, chết. Đạo Phật bắt đầu từ chỗ nhìn thẳng vào những điều con người không muốn nghĩ tới.
@@ -62,7 +62,7 @@ Phật đi ngược từ già, bệnh, chết về gốc:
 <p class="viet">“Lại vì có ba pháp chưa đoạn nên không thể lìa không tin, khó dạy, lười biếng. Ba pháp đó là không muốn thấy bậc Thánh, chẳng muốn nghe pháp, thường hay tìm điều dở của người.</p>
 <p class="viet">“Lại vì có ba pháp chưa đoạn nên không thể xa lìa không muốn thấy bậc Thánh, không muốn nghe pháp, ưa tìm cầu điều dở của người. Ba pháp đó là không cung kính, nói năng ngang trái, quen theo bạn xấu.</p>
 <p class="viet">“Lại vì có ba pháp chưa đoạn nên không thể lìa được không cung kính, nói năng ngang trái, quen theo bạn xấu. Ba pháp đó là không tàm, không quý, buông lung. Vì ba pháp này không đoạn trừ nên không thể lìa được không cung kính, nói năng ngang trái, quen bạn xấu. Vì sao? Vì do không tàm, không quí nên buông lung; vì buông lung nên không cung kính; vì không cung kính nên quen theo bạn xấu; vì quen theo bạn xấu nên không muốn thấy bậc Thánh, không muốn nghe pháp, hay ưa tìm điều dở của người; vì ưa tìm điều dở của người nên không tin, khó dạy, nói năng ngang trái, lười biếng; vì lười biếng nên dao động, không luật nghi, không học giới; vì không học giới nên thất niệm, không chánh tri, loạn tâm; vì loạn tâm nên không chánh tư duy, thân cận tà đạo, tâm biếng nhác; vì tâm biếng nhác nên thân kiến, giới thủ, nghi; vì nghi nên không lìa tham, nhuế, si; vì không lìa tham, nhuế, si nên không thể lìa được già, bệnh, chết.</p>
-<span class="kinh-cite">SA 346 - T99 0095c25–0096a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 346 - T99 0095c25–0096a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chuỗi dài nhưng bắt đầu từ những điều rất đời thường: không biết hổ thẹn, buông lung, theo bạn xấu, hay tìm điều dở của người khác.
@@ -83,7 +83,7 @@ Rồi Phật đi theo chiều ngược lại:
 <p class="viet">“Lại vì dứt được ba pháp nên lìa được chẳng tin, khó dạy, biếng nhác. Ba pháp đó là không muốn thấy bậc Thánh, không ưa nghe pháp, ưa tìm điều dở của người. Vì dứt ba pháp này nên có thể lìa được không tin, khó dạy, biếng nhác.</p>
 <p class="viet">“Lại vì dứt ba pháp nên có thể lìa được tâm không muốn thấy bậc Thánh, không ưa nghe pháp, ưa tìm điều dở của người. Ba pháp đó là không cung kính, nói năng ngang trái, quen theo bạn xấu. Vì dứt được ba pháp này nên lìa sự không muốn thấy bậc Thánh, không muốn nghe pháp, ưa tìm điều dở của người.</p>
 <p class="viet">“Lại vì dứt ba pháp nên có thể lìa chẳng cung kính, nói năng ngang ngược, tập theo bạn xấu. Ba pháp đó là không tàm, không quí, buông lung. Vì sao? Vì do tàm quí nên không buông lung. Vì không buông lung nên tâm cung kính, nói năng hòa nhã, làm thiện tri thức. Vì là thiện tri thức nên ưa thấy Hiền thánh, ưa nghe Chánh pháp, chẳng tìm điều dở của người. Vì chẳng ưa tìm điều dở của người nên sanh lòng tin, nói năng hòa nhã và tinh tấn. Vì tinh tấn nên không dao động, an trú trong luật nghi, học giới. Nhờ học giới nên không thất niệm, an trú chánh tri, chẳng loạn tâm. Nhờ không loạn tâm nên chánh tư duy, gần gũi chánh đạo, tâm không biếng nhác. Nhờ tâm không biếng nhác nên không chấp trước thân kiến, không chấp trước giới thủ, vượt khỏi nghi hoặc. Nhờ chẳng nghi nên chẳng khởi tham, nhuế, si. Nhờ lìa tham, nhuế, si nên có thể dứt già, bệnh, chết.”</p>
-<span class="kinh-cite">SA 346 - T99 0096a22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 346 - T99 0096a22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Hoan hỷ phụng hành
@@ -92,7 +92,7 @@ Rồi Phật đi theo chiều ngược lại:
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 346 - T99 0096b23–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 346 - T99 0096b23–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa346/vi/tue_sy-thang" target="_blank" rel="noopener">sa346/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

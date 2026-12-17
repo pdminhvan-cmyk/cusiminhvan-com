@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này các Tỳ-kheo, đối với sắc, nếu biết, nếu rõ, nếu đoạn tận, nếu ly dục, thì có thể đoạn trừ khổ não.</p>
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành và thức, nếu biết, nếu rõ, nếu đoạn tận, nếu ly dục, thì có thể đoạn trừ khổ não.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 3 - T99 0001a29–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa3/vi/tue_sy-thang" target="_blank" rel="noopener">sa3/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 3 - T99 0001a29–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa3/vi/tue_sy-thang" target="_blank" rel="noopener">sa3/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA4 - Kinh Vô Tri (2) (<span class="han">無知</span>)
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này các Tỳ-kheo, người nào nếu biết, nếu rõ, nếu đoạn tận, nếu lìa tham dục, tâm giải thoát, thì có thể vượt qua khỏi sự sợ hãi về sanh, già, bệnh, chết.</p>
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức nếu người nào nếu biết, nếu rõ, nếu đoạn tận, lìa tham dục, tâm giải thoát, thì sẽ vượt qua khỏi sự sợ hãi về sanh, già, bệnh, chết.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 4 - T99 0001b07–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa4/vi/tue_sy-thang" target="_blank" rel="noopener">sa4/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 4 - T99 0001b07–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa4/vi/tue_sy-thang" target="_blank" rel="noopener">sa4/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA5 - Kinh Ư Sắc Hỷ Lạc (<span class="han">於色喜樂</span>)
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với sắc, nếu người nào biết, rõ, lìa tham dục, tâm giải thoát, thì sẽ có thể đoạn trừ được khổ não.</p>
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức nếu biết, rõ, lìa tham dục, tâm giải thoát, thì có thể đoạn trừ khổ não.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 5 - T99 0001b17–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa5/vi/tue_sy-thang" target="_blank" rel="noopener">sa5/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 5 - T99 0001b17–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa5/vi/tue_sy-thang" target="_blank" rel="noopener">sa5/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuyện. Thấy rõ điều mình đang bám víu là bước đầu để buông.
@@ -97,7 +97,7 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 <p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức nếu không biết, không rõ, không lìa tham dục, tâm không giải thoát, thì sẽ không vượt qua khỏi sự sợ hãi về sanh, già, bệnh, chết.</p>
 <p class="viet">“Này các Tỳ-kheo, đối với sắc nếu biết, nếu rõ, nếu lìa tham dục, tâm giải thoát, thì có thể vượt qua khỏi sự sợ hãi về sanh, già, bệnh, chết.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 6 - T99 0001c03–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa6/vi/tue_sy-thang" target="_blank" rel="noopener">sa6/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 6 - T99 0001c03–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa6/vi/tue_sy-thang" target="_blank" rel="noopener">sa6/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA11 - Kinh Nhân Duyên (1) (<span class="han">因</span>)
@@ -111,7 +111,7 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 <p class="viet">“Cũng vậy, thọ, tưởng, hành, thức là vô thường. Nhân và duyên sanh ra các thức, chúng cũng vô thường. Vậy, các thức được sanh ra từ nhân và duyên vô thường, làm sao có thể là thường được?</p>
 <p class="viet">“Như vậy, các Tỳ-kheo, sắc là vô thường, thọ, tưởng, hành, thức là vô thường. Cái gì là vô thường thì cái đó là khổ. Cái gì khổ thì chúng chẳng phải ta. Cái gì chẳng phải ta thì không phải là sở hữu của ta. Thánh đệ tử quán sát như vậy, nhàm chán sắc, nhàm chán thọ, tưởng, hành, thức. Do nhàm chán nên không thích. Vì không thích nên giải thoát và có tri kiến về giải thoát, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 11 - T99 0002a22–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa11/vi/tue_sy-thang" target="_blank" rel="noopener">sa11/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 11 - T99 0002a22–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa11/vi/tue_sy-thang" target="_blank" rel="noopener">sa11/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA15 - Kinh Sử (<span class="han">使</span>)
@@ -146,7 +146,7 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 <p class="viet">“Này Tỳ-kheo, nếu sắc không sai sử theo sử, thì sắc không chết theo sử. Không sai sử theo sử mà không chết theo sử thì đối với thủ được giải thoát.</p>
 <p class="viet">“Cũng vậy, nếu thọ, tưởng, hành, thức không sai sử theo sử, thì không chết theo sử. Không sai sử theo sử mà không chết theo sử thì đối với thủ được giải thoát.”</p>
 <p class="viet">Bấy giờ, vị Tỳ-kheo kia sau khi nghe Đức Phật dạy xong tâm rất vui mừng, lạy Phật rồi lui. Vị kia ở một mình nơi chỗ vắng tinh cần tu tập, sống không buông lung. Sau khi tinh cần tu tập sống không buông lung rồi, vị kia tư duy về lý do mà một thiện nam tử xuất gia, cạo bỏ râu tóc, mình mặc pháp y, có lòng tin, từ bỏ gia đình, sống không gia đình, … cho đến, tự biết không còn tái sanh đời sau nữa. Bấy giờ, vị Tỳ-kheo kia thành A-la-hán, tâm được giải thoát.</p>
-<span class="kinh-cite">SA 15 - T99 0003a07–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa15/vi/tue_sy-thang" target="_blank" rel="noopener">sa15/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 15 - T99 0003a07–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa15/vi/tue_sy-thang" target="_blank" rel="noopener">sa15/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Vị Tỳ-kheo không chỉ nghe mà tự diễn rộng lời dạy vắn tắt rồi được Phật xác nhận, sau đó một mình tinh cần tu tập. Hiểu bằng chính mình rồi thực hành là cách học được kinh khen.

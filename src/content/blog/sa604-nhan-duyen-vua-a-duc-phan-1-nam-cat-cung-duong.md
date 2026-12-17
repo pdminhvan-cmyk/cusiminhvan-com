@@ -42,7 +42,7 @@ Kinh mở đầu như mọi kinh:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú tại thành Vương xá, trong vườn Trúc, khu Ca-lan-đà.</p>
-<span class="kinh-cite">SA 604 - T99 0161b13–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0161b13–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Thế Tôn vào thành khất thực
@@ -60,7 +60,7 @@ Buổi sáng, Phật cùng chư Tăng vào thành; kinh tả cảnh đón Phật
 <p class="viet">Đất thấp liền bằng lên,<br>Đất cao thành thấp xuống;<br>Do oai thần của Phật,<br>Nên gai góc, sỏi đá,<br>Đều chẳng còn thấy nữa.<br>Người mù, điếc, câm, ngọng,<br>Liền được thấy, nghe, nói;<br>Nhạc khí trong thành quách,<br>Chẳng đánh, phát diệu âm.”</p>
 <p class="viet">Bấy giờ, Thế Tôn tỏa ánh sáng chiếu khắp như ánh sáng của ngàn mặt trời. Như kệ nói:</p>
 <p class="viet">Thế Tôn thân sáng chói,<br>Chiếu khắp cả thành ấp.<br>Nhân dân nhờ ánh Phật,<br>Mát như thoa chiên-đàn.</p>
-<span class="kinh-cite">SA 604 - T99 0161b14–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0161b14–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Hai em bé dâng cát
@@ -75,7 +75,7 @@ Chi tiết làm nên cả truyện:
 <p class="viet">Như bài kệ đã nói:</p>
 <p class="viet">Mâu-ni biết tâm kia,<br>Cùng ý kia mong muốn,<br>Được quả thêm căn lành,<br>Cùng với sức phước điền;<br>Phật với tâm đại bi,<br>Nhận nắm cát cúng dường.</p>
 <p class="viet">Xà-da nhờ căn lành này được làm vua, vua xứ Diêm-phù-đề, cho đến thành Vô thượng Chánh đẳng Chánh giác. Cho nên, Thế Tôn mỉm cười. A-nan thấy Phật mỉm cười, liền chắp tay hướng về Phật, bạch Phật:</p>
-<span class="kinh-cite">SA 604 - T99 0161c05–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0161c05–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Em bé không có gì ngoài cát, và em dâng đúng cái mình có.
@@ -95,7 +95,7 @@ A-nan thấy Phật mỉm cười liền hỏi lý do:
 <p class="viet">Sau khi Ta diệt độ,<br>Người này sẽ làm vua,<br>Họ Khổng Tước, tên Dục,<br>Ví như vua Đảnh sanh,<br>Nơi Diêm-phù-đề này,<br>Được tôn quý bậc nhất.</p>
 <p class="viet">“A-nan! Hãy lấy nắm cát được bố thí trong bát đổ ra nơi chỗ Như Lai kinh hành. Ta sẽ đi nơi đó.”</p>
 <p class="viet">A-nan vâng lời Phật dạy, liền lấy cát trong bát Phật rãi trên chỗ kinh hành.</p>
-<span class="kinh-cite">SA 604 - T99 0161c22–0162a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0161c22–0162a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Vua Tần-đầu-sa-la và người nữ Chiêm-bà
@@ -126,7 +126,7 @@ Phật kể trước về dòng vua sẽ sinh ra A-dục:
 <p class="viet">“Hòa thượng xem giùm hai đứa con của ta. Sau khi ta từ trần, ai sẽ làm vua?”</p>
 <p class="viet">Ba-la-môn đáp:</p>
 <p class="viet">“Xin đem các thái tử này ra khỏi thành, đến lầu Kim điện trong công viên. Ở nơi đó, tôi sẽ xem tướng.”</p>
-<span class="kinh-cite">SA 604 - T99 0162a16–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0162a16–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. Thầy tướng xem các vương tử
@@ -186,7 +186,7 @@ A-dục bị cha không thương, nhưng thầy tướng thấy tướng vua nơ
 <p class="viet">“Tôi sẽ nói nhưng lệnh bà hãy cẩn thận, chớ cho ai biết. Lệnh bà sanh được người con này là A-dục. Chính người này sẽ làm vua vậy.”</p>
 <p class="viet">Phu nhân bảo rằng:</p>
 <p class="viet">“Tôi nghe lời nói này hết sức vui mừng. Nếu nhà vua nghe được, đối với thầy tướng vua sẽ không còn tin kính nữa. Vậy thầy nên trở về chốn cũ. Nếu con tôi làm vua thì thầy cũng sẽ được tất cả những điều tốt đẹp. Tôi sẽ cúng dường suốt đời.”</p>
-<span class="kinh-cite">SA 604 - T99 0162b19–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0162b19–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kết phần 1: lời đoán được giữ kín, câu chuyện chuyển sang việc A-dục được sai đi dẹp loạn.

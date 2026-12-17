@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Ma-la-ca-cữu đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi qua một bên, bạch Phật:</p>
 <p class="viet">“Lành thay! Bạch Thế Tôn, xin vì con mà nói pháp. Khi nghe pháp xong, một mình con ở chỗ vắng vẻ, chuyên cần tinh tấn tư duy, sống không buông lung,… cho đến: không còn tái sanh đời sau nữa.”</p>
-<span class="kinh-cite">SA 312 - T99 0089c25–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0089c25–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật thử lòng người già - SA 312 ¶3-4</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Ma-la-ca-cữu:</p>
 <p class="viet">“Hãy thôi đi!”</p>
 <p class="viet">Ba lần nói như vậy.</p>
-<span class="kinh-cite">SA 312 - T99 0089c28–0090a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0089c28–0090a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sắc chưa từng thấy - SA 312 ¶5-7</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ma-la-ca-cữu đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không.”</p>
 <p class="viet">“Tai đối với âm thanh, mũi đối với hương, lưỡi đối với vị, thân đối với xúc, ý đối với pháp cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 312 - T99 0090a07–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0090a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thấy, do thấy giới hạn - SA 312 ¶8-9</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Này Ma-la-ca-cữu, thấy, do thấy giới hạn; nghe, do nghe giới hạn; cảm giác, do cảm giác giới hạn; nhận thức, do nhận thức giới hạn.”</p>
 <p class="viet">Và Phật nói bài kệ:</p>
 <p class="viet">Nếu ngươi chẳng phải kia,<br>Kia cũng chẳng phải đây,<br>Cũng chẳng giữa hai bên,<br>Thì đây là mé khổ.</p>
-<span class="kinh-cite">SA 312 - T99 0090a11–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0090a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ma-la-ca-cữu giải rộng bằng kệ - SA 312 ¶10-22</div><div class="kinh-body">
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chẳng nhiễm nơi các pháp,<br>Chánh trí, trụ chánh niệm,<br>Tâm mình chẳng nhiễm ô,<br>Lại cũng không thích đắm,<br>Chẳng khởi lên các ái,<br>Vô lượng pháp tập sanh,<br>Tham, sân, nhuế, hại, giác,<br>Chẳng lui giảm tâm mình,<br>Các khổ theo đó giảm,<br>Dần dần gần Niết-bàn.</p>
 <p class="viet">Ái tận, Bát-niết-bàn,<br>Thế Tôn đã nói thế.</p>
 <p class="viet">“Đó gọi là giải rộng nghĩa của pháp Phật đã lược nói.”</p>
-<span class="kinh-cite">SA 312 - T99 0090a16–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0090a16–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật khen ngợi - SA 312 ¶23-24</div><div class="kinh-body">
@@ -104,7 +104,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thật sự ngươi đã giải thích rộng nghĩa của nó đối với pháp Ta đã nói lược. Vì sao? Vì như ngươi đã nói kệ:</p>
 <p class="viet">Nếu mắt thấy các sắc,<br>Quên mất đi chánh niệm,<br>Thì đối sắc được thấy,<br>Giữ lấy tướng ái niệm.</p>
 <p class="viet">Như trên, nói đầy đủ chi tiết.</p>
-<span class="kinh-cite">SA 312 - T99 0090b17–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0090b17–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -114,7 +114,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả ma la ca cữu văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ. Nhĩ thời, tôn giả ma la ca cữu ư Thế Tôn lược thuyết pháp trung quảng giải kỳ nghĩa dĩ, ư độc nhất tĩnh xử, chuyên tinh tư duy, bất phóng dật trú, nãi chí thành A-la-hán, tâm đắc giải thoát.</p>
 <p class="viet">Tôn giả Ma-la-ca-cữu, sau khi nghe những gì Đức Phật đã dạy, hoan hỷ, làm lễ rồi đi.</p>
 <p class="viet">Sau khi, Tôn giả Ma-la-ca-cữu đã giải thích rộng nghĩa của nó, đối với pháp Thế Tôn đã nói lược, rồi một mình ở chỗ vắng, chuyên cần tinh tấn tư duy, sống không buông lung,… cho đến thành A-la-hán, tâm được giải thoát.</p>
-<span class="kinh-cite">SA 312 - T99 0090b22–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 312 - T99 0090b22–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa312/vi/tue_sy-thang" target="_blank" rel="noopener">sa312/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

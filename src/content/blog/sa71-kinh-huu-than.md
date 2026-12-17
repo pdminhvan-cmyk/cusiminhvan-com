@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là hữu thân? Là năm thọ ấm, đó là: sắc thọ ấm, thọ, tưởng, hành, thức thọ ấm. Ðó gọi là hữu thân.</p>
 <p class="viet">“Thế nào là sự tập khởi của hữu thân? Ðó là ái, ái về hữu đương lai đi đôi với tham hỷ, đắm trước cái này hay cái kia Ðó gọi là sự tập khởi của hữu thân.</p>
 <p class="viet">“Thế nào là sự diệt tận của hữu thân? Tức là ái này, ái về hữu đương lai đi đôi với tham hỷ, đắm trước cái này hay cái kia, tất cả đều được đoạn trừ, diệt tận khổ, ly dục, tịch diệt, tĩnh chỉ. Ðó gọi là sự diệt tận của hữu thân.</p>
-<span class="kinh-cite">SA 71 - T99 0018b29–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 71 - T99 0018b29–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con đường: Bát thánh đạo - SA 71 ¶6-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà hữu thân diệt đạo tích? Vị bát thánh đạo, chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định, thị danh hữu thân diệt đạo tích. Thị danh đương thuyết hữu thân, hữu thân tập, hữu thân diệt, hữu thân diệt đạo tích.”</p>
 <p class="viet">“Thế nào là con đường đưa đến sự diệt tận của hữu thân? Là chỉ cho Bát thánh đạo: Chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Ðó gọi là con đường đưa đến sự diệt tận của hữu thân.</p>
 <p class="viet">“Ðó là nói về hữu thân, về sự tập khởi của hữu thân, về sự diệt tận của hữu thân, về con đường đưa đến sự diệt tận của hữu thân.”</p>
-<span class="kinh-cite">SA 71 - T99 0018c06–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 71 - T99 0018c06–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các bản sai biệt về bậc A-la-hán - SA 71 ¶8-14</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lại có sự sai khác: “Ðó gọi là Tỳ kheo A-la-hán, sạch hết các lậu hoặc, những gì cần làm đã làm xong, đã trút bỏ gánh nặng, đã đạt được mục đích của mình, dứt sạch các kết sử, chánh trí tâm giải thóat.”</p>
 <p class="viet">Lại có sự sai biệt: “Ðó gọi là Tỳ kheo đã phá sập quan ải, vượt hào, siêu việt cảnh giới, đã phá sập quan ải, dựng cờ Thánh pháp.”</p>
 <p class="viet">Lại có sự sai biệt: “Thế nào là đã phá sập quan ải? Là đã dứt bỏ được năm hạ phần kết. Thế nào là vượt hào? Là vượt khỏi hào sâu vô minh. Thế nào là siêu việt khỏi cảnh giới? Là đến chỗ cùng tột không đầu mối của sanh tử. Thế nào là đã phá sập quan ải? Là ái đã hết sạch. Thế nào dựng cờ Thánh pháp? Là ngã mạn đã dứt sạch.”</p>
-<span class="kinh-cite">SA 71 - T99 0018c10–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 71 - T99 0018c10–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lại có sự sai biệt: “Ðó gọi là Tỳ kheo đoạn năm chi, thành tựu sáu chi, thủ hộ một, y bốn thứ, xả các đế, lìa các thứ mong cầu, tịnh các giác, thân hành tịch tĩnh, tâm khéo giải thoát, tuệ khéo giải thoát, thượng phạm hạnh thuần nhất đã lập.”</p>
 <p class="viet">Kệ tóm tắt</p>
 <p class="viet">Kỳ đạo, có ba kinh,<br>Thật giác cũng ba kinh,<br>Hữu thân Kinh thuyết,<br>La-hán có sáu hạng.</p>
-<span class="kinh-cite">SA 71 - T99 0018c27–0019a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 71 - T99 0018c27–0019a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa71/vi/tue_sy-thang" target="_blank" rel="noopener">sa71/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

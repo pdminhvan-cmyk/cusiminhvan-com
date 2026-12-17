@@ -46,7 +46,7 @@ Kinh mở đầu khi Phật vừa thành đạo chưa bao lâu, và Ma Ba-tuần
 <p class="viet">Thế Tôn tự nghĩ: ‘Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
 <p class="viet">Đã được tài lợi nhiều,<br>Tri túc, an tịch diệt,<br>Điều phục bọn quân ma,<br>Không đắm vào sắc dục.</p>
 <p class="viet">Một mình riêng thiền tư,<br>Nếm vị thiền diệu lạc,<br>Cho nên không cùng người,<br>Quanh quẩn gần gũi nhau.</p>
-<span class="kinh-cite">SA 1092 - T99 0286b23–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1092 - T99 0286b23–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Ma Ba-tuần thất bại
@@ -65,7 +65,7 @@ Ma hỏi tiếp, Phật đáp, và Ma tự so mình như con chim mổ vào hòn
 <p class="viet">Có đá như mỡ đặc,<br>Chim chóc muốn lại ăn,<br>Cuối cùng không được vị,<br>Trượt mỏ trở về không.</p>
 <p class="viet">Nay ta cũng như chúng<br>Luống nhọc về Thiên cung.</p>
 <p class="viet">Ma nói vậy xong, trong lòng cảm thấy lo buồn, tâm bỗng biến đổi, hối hận, cúi đầu sát đất, dùng ngón tay vẽ lên đất.</p>
-<span class="kinh-cite">SA 1092 - T99 0286c08–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1092 - T99 0286c08–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Ba ma nữ đến thử thách
@@ -88,7 +88,7 @@ Ba con gái của Ma xin đi trói Phật bằng dây ái:
 <p class="viet">“Pháp của Như Lai là lìa các ái dục.” Phật lặp lại như vậy ba lần.</p>
 <p class="viet">Bấy giờ, ba ma nữ lại bảo với nhau:</p>
 <p class="viet">“Nếu đàn ông chưa lìa dục trông thấy các hình thể tuyệt diệu của chúng ta, tâm sẽ bị mê loạn, dục khí dồn nén bốc lên, lồng ngực muốn vỡ, máu nóng đỏ bừng trên mặt. Nhưng hiện Sa-môn Cù-đàm không hề để ý đến chúng ta, nên biết Như Lai đã lìa dục, giải thoát, được thiện giải thoát tưởng. Bây giờ chúng ta mỗi người nên nói kệ để cật vấn.”</p>
-<span class="kinh-cite">SA 1092 - T99 0286c21–0287a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1092 - T99 0286c21–0287a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba cô thử đủ cách nhưng Phật "không hề để ý đến". Có thể hiểu: khi tâm đã không còn tham ái, những lời mời gọi bên ngoài không còn chỗ bám.
@@ -117,7 +117,7 @@ Không lay chuyển được Phật bằng hình sắc, ba cô hỏi bằng kệ
 <p class="viet">Mở ra trí tuệ sáng,<br>Vượt qua cảnh tử ma.</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Đại phương tiện, rộng độ,<br>Vào Pháp luật Như Lai,<br>Những người này đã độ,<br>Người trí còn lo gì?</p>
-<span class="kinh-cite">SA 1092 - T99 0287a18–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1092 - T99 0287a18–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Ma trêu ba con gái
@@ -135,7 +135,7 @@ Ba cô trở về, và chính Ma là người nói lên bài học:
 <p class="viet">Đã giải thoát hòa hợp,<br>Dễ làm gì dao động.</p>
 <p class="viet">Ở giữa biển sâu rộng,<br>Mà tìm đất đặt chân,<br>Như Lai đối tất cả,<br>Hòa hợp tất giải thoát,<br>Trong biển lớn Chánh giác,<br>Tìm dao động cũng vậy.</p>
 <p class="viet">Ma Ba-tuần trêu ba cô con gái rồi biến mất.</p>
-<span class="kinh-cite">SA 1092 - T99 0287b19–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1092 - T99 0287b19–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh "Muốn buộc dính chân gió" rất đẹp: người đã giải thoát thì như gió, như biển lớn, không có chỗ để nắm giữ hay lay động.

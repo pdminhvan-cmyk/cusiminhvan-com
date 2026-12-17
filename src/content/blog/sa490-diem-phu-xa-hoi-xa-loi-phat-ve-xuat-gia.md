@@ -42,7 +42,7 @@ Kinh mở đầu tại xóm Na-la:
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại xóm Na-la, nước Ma-kiệt-đề.</p>
 <p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất cũng ở xóm Na-la, Ma-kiệt-đề.</p>
-<span class="kinh-cite">SA 490 - T99 0126a07–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0126a07–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Điều gì là khó
@@ -69,7 +69,7 @@ Người bạn cũ hỏi câu đầu tiên:
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, đây là con đường tốt đẹp, đây là sự thực hành tốt đẹp, nếu được tu tập, tu tập nhiều, đối với các pháp thiện thường tu tập để tăng trưởng. Thưa Tôn giả Xá-lợi-phất, nếu người xuất gia luôn luôn tu tập con đường này, thì chẳng bao lâu sẽ nhanh chóng diệt tận được các hữu lậu.”</p>
 <p class="viet">Khi ấy hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
 <p class="viet">Tương tự như kinh trên, với những câu hỏi của Diêm-phù-xa, gồm bốn mươi kinh.</p>
-<span class="kinh-cite">SA 490 - T99 0126a09–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0126a09–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba bậc khó rất thật: bước vào đã khó, thích được con đường đã khó, giữ được việc lành mỗi ngày còn khó hơn.
@@ -100,7 +100,7 @@ Các câu hỏi tiếp theo về mục đích của đạo:
 <p class="viet">“Có con đường nào, có sự thực hành nào mà tu tập, tu tập nhiều thì có đoạn được tham dục, sân nhuế, ngu si không?”</p>
 <p class="viet">“Có. Đó là tám Thánh đạo, từ chánh kiến đến chánh định.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
-<span class="kinh-cite">SA 490 - T99 0126a21–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0126a21–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Lậu, A-la-hán, vô minh
@@ -145,7 +145,7 @@ Diêm-phù-xa hỏi về các danh từ căn bản:
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
 <p class="viet">“Gọi là hữu lậu. Thế nào là hữu lậu?”</p>
 <p class="viet">Như trên đã nói.</p>
-<span class="kinh-cite">SA 490 - T99 0126b14–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0126b14–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nghe định nghĩa vô minh, Diêm-phù-xa thốt lên: "Đây là khối u ám vĩ đại." Không biết là gốc của mọi điều khác.
@@ -191,7 +191,7 @@ Rồi đến các tên gọi của khổ và sanh tử:
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
 <p class="viet">“Nói là ách; thế nào là ách?”</p>
 <p class="viet">Ách cũng nói như lưu.</p>
-<span class="kinh-cite">SA 490 - T99 0126c14–0127a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0126c14–0127a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. Thủ, phược, kết, sử
@@ -233,7 +233,7 @@ Các câu hỏi về những gì trói buộc:
 <p class="viet">Xá-lợi-phất đáp:</p>
 <p class="viet">“Có. Đó là tám Thánh đạo, từ chánh kiến cho đến chánh định.”</p>
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
-<span class="kinh-cite">SA 490 - T99 0127a09–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0127a09–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. Dục và năm cái
@@ -263,7 +263,7 @@ Các câu hỏi về những gì trói buộc:
 <p class="viet">Xá-lợi-phất đáp:</p>
 <p class="viet">“Có. Đó là tám Thánh đạo, từ chánh kiến cho đến chánh định.”</p>
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
-<span class="kinh-cite">SA 490 - T99 0127b03–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0127b03–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Dục không nằm ở cảnh đẹp ngoài kia, mà ở ý nghĩ đeo bám vào cảnh. Người trí không cần chối bỏ thế gian, chỉ điều phục tâm ái dục.
@@ -339,7 +339,7 @@ Các câu hỏi về sự an ổn:
 <p class="viet">Xá-lợi-phất đáp:</p>
 <p class="viet">“Có. Đó là tám Thánh đạo, từ chánh kiến cho đến chánh định.”</p>
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
-<span class="kinh-cite">SA 490 - T99 0127b21–0128a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0127b21–0128a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Ái, nghiệp đạo, uế
@@ -372,7 +372,7 @@ Các câu hỏi về sự an ổn:
 <p class="viet">“Có. Đó là tám Thánh đạo, từ chánh kiến cho đến chánh định.”</p>
 <p class="viet">Hai vị Chánh sĩ bàn luận xong, mỗi người từ chỗ ngồi đứng dậy từ giã nhau.</p>
 <p class="viet">Như kinh Uế, cũng vậy các kinh nói về Cấu bẩn , Cấu ghét , Gai nhọn , Luyến và Hệ phược cũng như vậy.</p>
-<span class="kinh-cite">SA 490 - T99 0128a10–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 490 - T99 0128a10–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa490/vi/tue_sy-thang" target="_blank" rel="noopener">sa490/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

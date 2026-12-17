@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có pháp tăng, pháp giảm, hãy lắng nghe, khéo tư duy, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 358 - T99 0100a13–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 358 - T99 0100a13–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp tăng - SA 358 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「有增法、減法。諦聽，善思，當為汝說。云何增法？所謂此有故彼有，此起故彼起，謂緣無明行，緣行識，乃至純大苦聚集，是名增法。云何減法？謂此無故彼無，此滅故彼滅，所謂無明滅則行滅，乃至純大苦聚滅，是名減法。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tăng pháp, giảm pháp. Đế thính, thiện tư, đương vị nhữ thuyết. Vân hà tăng pháp? Sở vị thử hữu cố bỉ hữu, thử khởi cố bỉ khởi, vị duyên vô minh hạnh, duyên hành thức, nãi chí thuần đại khổ tụ tập, thị danh tăng pháp. Vân hà giảm pháp? Vị thử vô cố bỉ vô, thử diệt cố bỉ diệt, sở vị vô minh diệt tắc hành diệt, nãi chí thuần đại khổ tụ diệt, thị danh giảm pháp.”</p>
 <p class="viet">“Thế nào là pháp tăng? Vì cái này có nên cái kia có, vì cái này khởi nên cái kia khởi, là do duyên vô minh nên có hành, duyên hành nên có thức… cho đến thuần một khối khổ lớn tụ tậpï. Đó gọi là pháp tăng.</p>
-<span class="kinh-cite">SA 358 - T99 0100a13–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 358 - T99 0100a13–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp giảm - SA 358 ¶4</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「有增法、減法。諦聽，善思，當為汝說。云何增法？所謂此有故彼有，此起故彼起，謂緣無明行，緣行識，乃至純大苦聚集，是名增法。云何減法？謂此無故彼無，此滅故彼滅，所謂無明滅則行滅，乃至純大苦聚滅，是名減法。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu tăng pháp, giảm pháp. Đế thính, thiện tư, đương vị nhữ thuyết. Vân hà tăng pháp? Sở vị thử hữu cố bỉ hữu, thử khởi cố bỉ khởi, vị duyên vô minh hạnh, duyên hành thức, nãi chí thuần đại khổ tụ tập, thị danh tăng pháp. Vân hà giảm pháp? Vị thử vô cố bỉ vô, thử diệt cố bỉ diệt, sở vị vô minh diệt tắc hành diệt, nãi chí thuần đại khổ tụ diệt, thị danh giảm pháp.”</p>
 <p class="viet">“Thế nào là pháp giảm? Vì cái này không nên cái kia không, do cái này diệt nên cái kia diệt, là vì vô minh diệt nên hành diệt… cho đến thuần một khối khổ lớn diệt. Đó gọi là pháp giảm.”</p>
-<span class="kinh-cite">SA 358 - T99 0100a13–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 358 - T99 0100a13–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như pháp tăng và pháp giảm. Cũng vậy, pháp sanh, pháp biến dịch, pháp tập khởi, pháp diệt tận cũng nói như trên.</p>
 <p class="viet">Như ba kinh đang nói, nên biết có ba kinh cũng nói như trên.</p>
-<span class="kinh-cite">SA 358 - T99 0100a18–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 358 - T99 0100a18–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

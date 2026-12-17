@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hoặc có người lại đến hỏi về trí lực thiên nhãn của Như Lai, thì Ta như điều được sở tri, sở kiến, giác ngộ, thành Đẳng chánh giác, vì người kia mà nói về sở kiến thiên nhãn của Như Lai.</p>
 <p class="viet">“Hoặc có người đến hỏi về trí lực lậu tận của Như Lai, thì Ta như điều được sở tri, sở kiến, giác ngộ, thành Đẳng chánh giác, vì người kia mà nói về trí lực lậu tận của Như Lai.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 687 - T99 0187c14–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa687/vi/tue_sy-thang" target="_blank" rel="noopener">sa687/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 687 - T99 0187c14–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa687/vi/tue_sy-thang" target="_blank" rel="noopener">sa687/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm đáng chú ý không nằm ở các lực mà ở thái độ: ai đến hỏi, Như Lai trả lời "như điều được sở tri, sở kiến", tức nói đúng điều mình đã biết và thấy, không thêm bớt.
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tín lực, tinh tấn lực,<br>Tàm lực và quý lực;<br>Chánh niệm, định, tuệ lực,<br>Đó gọi là bảy lực.</p>
 <p class="viet">Người thành tựu bảy lực,<br>Là hết các hữu lậu.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 688 - T99 0187c28–0188a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa688/vi/tue_sy-thang" target="_blank" rel="noopener">sa688/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 688 - T99 0187c28–0188a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa688/vi/tue_sy-thang" target="_blank" rel="noopener">sa688/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA689 - Kinh Bảy Lực (2) (<span class="han">七力</span>)
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Có bảy lực như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Cho nên Tỳ-kheo, phải học như vầy: ‘Ta sẽ thành tựu Tín lực. Cũng vậy, Tinh tấn lực, Tàm lực, Quý lực, Niệm lực, Định lực, Tuệ lực cũng phải học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 689 - T99 0188a07–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa689/vi/tue_sy-thang" target="_blank" rel="noopener">sa689/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 689 - T99 0188a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa689/vi/tue_sy-thang" target="_blank" rel="noopener">sa689/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA690 - Kinh Bảy Lực (3) (<span class="han">七力</span>)
@@ -92,7 +92,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tín lực, Tinh tấn lực,<br>Cùng nói Tàm, Quý lực;<br>Niệm lực, Định, Tuệ lực,<br>Đó gọi là bảy lực.</p>
 <p class="viet">Người thành tựu bảy lực,<br>Dứt nhanh các hữu lậu.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 690 - T99 0188a13–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa690/vi/tue_sy-thang" target="_blank" rel="noopener">sa690/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 690 - T99 0188a13–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa690/vi/tue_sy-thang" target="_blank" rel="noopener">sa690/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA691 - Kinh Bảy Lực (4) (<span class="han">七力</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Định lực là những gì? Là chỉ cho bốn Thiền. Như trên đã nói.</p>
 <p class="viet">“Tuệ lực là những gì? Là chỉ cho bốn Thánh đế. Như trên đã nói.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 691 - T99 0188a20–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa691/vi/tue_sy-thang" target="_blank" rel="noopener">sa691/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 691 - T99 0188a20–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa691/vi/tue_sy-thang" target="_blank" rel="noopener">sa691/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mỗi lực được neo vào một pháp quen thuộc: tín là lòng tin vững chắc nơi Như Lai, tinh tấn là bốn chánh đoạn, tàm quý là hổ thẹn với điều ác, niệm là bốn niệm xứ, định là bốn thiền, tuệ là bốn Thánh đế.
@@ -125,7 +125,7 @@ Mỗi lực được neo vào một pháp quen thuộc: tín là lòng tin vữn
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có tám lực. Tám lực là những gì? Lực của vương giả là sự tự tại. Lực của đại thần là đoán sự. Lực của người nữ là sự kết hận. Lực của trẻ con là khóc. Lực của người ngu là sự khen chê. Lực của người hiệt tuệ là sự thẩm sát. Lực của người xuất gia là sự nhẫn nhục. Lực của người học rộng là sự tính toán.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 692 - T99 0188b03–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa692/vi/tue_sy-thang" target="_blank" rel="noopener">sa692/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 692 - T99 0188b03–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa692/vi/tue_sy-thang" target="_blank" rel="noopener">sa692/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Danh sách này giống một quan sát xã hội: mỗi người dựa vào một thứ để có ảnh hưởng. Trẻ con không có gì ngoài tiếng khóc, người ngu dựa vào khen chê của đám đông; còn người xuất gia thì dựa vào nhẫn nhục. Sức mạnh của người tu không phải là áp đảo mà là chịu đựng được.
@@ -140,7 +140,7 @@ Danh sách này giống một quan sát xã hội: mỗi người dựa vào m�
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Lực của vua tự tại, là sự biểu hiện oai lực của vua bằng sự tự tại. Lực của đại thần xử kiện, là sức mạnh của đại thần biểu hiện bằng cách xử kiện. Lực của người nữ kết hận là sức mạnh của người nữ bằng kết hận biểu hiện. Lực của trẻ khóc, là sức mạnh của đứa trẻ biểu hiện bằng tiếng khóc. Lực của người ngu khen chê, là sự khen chê khi xúc sự theo pháp của của người ngu. Lực của trí tuệ thẩm sát, là sự thẩm sát thường thể hiện của người trí tuệ. Lực của người xuất gia nhẫn nhục, là sự nhẫn nhục mà người xuất gia luôn luôn thể hiện. Lực của người học rộng tính toán, là sự suy tư tính toán mà người học rộng luôn luôn thể hiện.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 693 - T99 0188b09–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa693/vi/tue_sy-thang" target="_blank" rel="noopener">sa693/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 693 - T99 0188b09–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa693/vi/tue_sy-thang" target="_blank" rel="noopener">sa693/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA694 - Kinh Tám Lực Của Bậc Lậu Tận (<span class="han">八力</span>)
@@ -153,7 +153,7 @@ Danh sách này giống một quan sát xã hội: mỗi người dựa vào m�
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Tỳ-kheo lậu tận có tám lực. Những gì là tám? Tỳ-kheo lậu tận tâm thuận hướng về sự viễn ly, chảy rót vào viễn ly, chuyển vần sâu vào sự viễn ly; tâm thuận hướng về sự thoát ly, chảy rót vào thoát ly, chuyển vần sâu vào sự viễn ly thoát ly; thuận hướng về Niết-bàn, chảy rót vào Niết-bàn, chuyển vần sâu vào Niết-bàn. Nếu khi thấy năm dục thì như thấy hầm lửa; khi thấy rồi, đối với dục niệm, dục thọ, dục trước, tâm dứt khoát không trụ vào, tu bốn Niệm xứ, bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác phần, tám Thánh đạo phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 694 - T99 0188b19–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa694/vi/tue_sy-thang" target="_blank" rel="noopener">sa694/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 694 - T99 0188b19–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa694/vi/tue_sy-thang" target="_blank" rel="noopener">sa694/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh "thấy năm dục như hầm lửa" nói lên sự tỉnh táo: không phải ghét bỏ đời sống, mà thấy rõ chỗ nào sẽ làm mình bị bỏng.
@@ -164,7 +164,7 @@ Hình ảnh "thấy năm dục như hầm lửa" nói lên sự tỉnh táo: kh�
 <p class="han">如尊者舍利弗問經。如是異比丘問佛。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như tôn giả Xá-lợi-phất vấn kinh. Như thị dị Tỳ-kheo vấn Phật.</p>
 <p class="viet">Như kinh Tôn giả Xá-lợi-phất hỏi, kinh Tỳ-kheo khác hỏi Phật cũng vậy.</p>
-<span class="kinh-cite">SA 695 - T99 0188c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa695/vi/tue_sy-thang" target="_blank" rel="noopener">sa695/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 695 - T99 0188c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa695/vi/tue_sy-thang" target="_blank" rel="noopener">sa695/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA696 - Kinh Hỏi Các Tỳ-kheo (<span class="han">八力</span>)
@@ -173,7 +173,7 @@ Hình ảnh "thấy năm dục như hầm lửa" nói lên sự tỉnh táo: kh�
 <p class="han">問諸比丘經亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vấn chư Tỳ-kheo kinh diệc như thướng thuyết.</p>
 <p class="viet">Kinh hỏi các Tỳ-kheo, cũng nói như trên.</p>
-<span class="kinh-cite">SA 696 - T99 0188c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa696/vi/tue_sy-thang" target="_blank" rel="noopener">sa696/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 696 - T99 0188c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa696/vi/tue_sy-thang" target="_blank" rel="noopener">sa696/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA697 - Kinh Chín Lực (1) (<span class="han">九力</span>)
@@ -185,7 +185,7 @@ Hình ảnh "thấy năm dục như hầm lửa" nói lên sự tỉnh táo: kh�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có Chín lực. Những gì là chín? Đó là Tín lực, Tinh tấn lực, Tàm lực, Quý lực, Niệm lực, Định lực, Tuệ lực, Số lực, Tu lực.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 697 - T99 0188c04–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa697/vi/tue_sy-thang" target="_blank" rel="noopener">sa697/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 697 - T99 0188c04–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa697/vi/tue_sy-thang" target="_blank" rel="noopener">sa697/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 12. SA698 - Kinh Chín Lực (2) (<span class="han">九力</span>)
@@ -207,7 +207,7 @@ Hình ảnh "thấy năm dục như hầm lửa" nói lên sự tỉnh táo: kh�
 <p class="viet">“Tu lực là thế nào? Là tu bốn Niệm xứ. Như trước đã nói.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">]</p>
-<span class="kinh-cite">SA 698 - T99 0188c09–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa698/vi/tue_sy-thang" target="_blank" rel="noopener">sa698/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 698 - T99 0188c09–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa698/vi/tue_sy-thang" target="_blank" rel="noopener">sa698/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chín lực gom lại gần như toàn bộ phần Lực: năm học lực, niệm, định, cộng thêm số lực (suy xét hậu quả việc làm) và tu lực (tu bốn niệm xứ).

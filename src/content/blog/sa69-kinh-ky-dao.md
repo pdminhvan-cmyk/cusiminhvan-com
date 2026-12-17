@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về con đường dẫn đến sự tập khởi của hữu thân , và về con đường dẫn đến sự diệt tận của hữu thân.</p>
-<span class="kinh-cite">SA 69 - T99 0018a27–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 69 - T99 0018a27–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con đường dẫn đến tập khởi - SA 69 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「我今當說有身集趣道及有身集滅道。云何有身集趣道？愚癡無聞凡夫，見不如實知色集、色滅、色味、色患、色離。不如實知故，樂色、歎色、著色、住色；樂色、歎色、著色、住色故，愛樂取；緣取有，緣有生，緣生、老、病、死、憂、悲、苦、惱。如是純大苦聚生。如是受、想、行、識廣說，是名有身集趣道。比丘！有身集趣道，當知即是苦集趣道。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim đương thuyết hữu thân tập thú đạo cập hữu thân tập diệt đạo. Vân hà hữu thân tập thú đạo? Ngu si vô văn phàm phu, kiến bất như thực tri sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly. Bất như thực tri cố, lạc sắc, thán sắc, trước sắc, trú sắc; lạc sắc, thán sắc, trước sắc, trú sắc cố, ái lạc thủ; duyên thủ hữu, duyên hữu sanh, duyên sanh, lão, bệnh, tử, ưu, bi, khổ, não. Như thị thuần đại khổ tụ sanh. Như thị thọ, tưởng, hành, thức quảng thuyết, thị danh hữu thân tập thú đạo. Tỳ-kheo! Hữu thân tập thú đạo, đương tri tức thị khổ tập thú đạo.</p>
 <p class="viet">“Thế nào là con đường dẫn đến sự tập khởi của hữu thân? Phàm phu ngu si không học, nên không biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Vì không biết như thật, nên ưa thích sắc, khen ngợi sắc, đắm trước sắc, trụ vào sắc. Vì đã ưa thích sắc, khen nợi sắc, đắm trước sắc, trụ vào sắc, nên yêu thích chấp thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên lão, bệnh, tử, ưu, bi, khổ, não; thuần khối lớn đau khổ như vậy được sanh ra. Ðối với thọ, tưởng, hành, thức cũng nói rộng như vậy. Ðó gọi là con đường dẫn đến sự tập khởi của hữu thân. Tỳ kheo, nên biết, con đường dẫn đến sự tập khởi của hữu thân, chính là con đường dẫn đến sự tập khởi của khổ.</p>
-<span class="kinh-cite">SA 69 - T99 0018a27–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 69 - T99 0018a27–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con đường dẫn đến diệt tận - SA 69 ¶4</div><div class="kinh-body">
 <p class="han">「云何有身集滅道？多聞聖弟子如實知色、色集、色滅、色味、色患、色離。如實知故，於色不樂、不歎、不著、不住；不樂、不歎、不著、不住故，彼色愛樂滅；愛樂滅則取滅，取滅則有滅，有滅則生滅，生滅則老、病、死、憂、悲、苦、惱，純大苦聚滅。如色，受、想、行、識亦如是，是名有身滅道跡。有身滅道跡，則是苦滅道跡，是故說有身滅道跡。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà hữu thân tập diệt đạo? Đa văn thánh đệ tử như thực tri sắc, sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly. Như thực tri cố, ư sắc bất lạc, bất thán, bất trước, bất trú; bất lạc, bất thán, bất trước, bất trú cố, bỉ sắc ái lạc diệt; ái lạc diệt tắc thủ diệt, thủ diệt tắc hữu diệt, hữu diệt tắc sanh diệt, sanh diệt tắc lão, bệnh, tử, ưu, bi, khổ, não, thuần đại khổ tụ diệt. Như sắc, thọ, tưởng, hành, thức diệc như thị, thị danh hữu thân diệt đạo tích. Hữu thân diệt đạo tích, tắc thị khổ diệt đạo tích, thị cố thuyết hữu thân diệt đạo tích.”</p>
 <p class="viet">“Thế nào là con đường dẫn đến sự diệt tận của hữu thân? Ða văn Thánh đệ tử biết như thật về sắc, về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Vì đã biết như thật nên đối với sắc không ưa, không khen, không đắm, không trụ. Vì không ưa, không khen, không đắm, không trụ nên ái lạc sắc kia diệt. Ái lạc diệt, thì thủ cũng diệt; thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì lão, bệnh, tử, ưu, bi, khổ, não, thuần khối lớn đau khổ như vậy diệt. Cũng như sắc, đối với thọ, tưởng, hành, thức lại cũng như vậy. Ðó gọi là con đường đưa đến sự diệt tận của hữu thân. Con đường đưa đến sự diệt tận của hữu thân này cũng là con đường đưa đến sự diệt tận của khổ. Cho nên nói là con đường đưa đến sự diệt tận của hữu thân.”</p>
-<span class="kinh-cite">SA 69 - T99 0018b05–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 69 - T99 0018b05–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như đương thuyết, hữu cập đương tri, diệc như thị thuyết.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh Ðương thuyết, 2 Kinh Hữu và Ðương tri cũng vậy.</p>
-<span class="kinh-cite">SA 69 - T99 0018b13–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 69 - T99 0018b13–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa69/vi/tue_sy-thang" target="_blank" rel="noopener">sa69/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

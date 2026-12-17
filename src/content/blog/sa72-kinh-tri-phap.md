@@ -39,21 +39,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Ta sẽ nói về các pháp sở tri, trí và trí giả. Hãy lắng nghe, và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
 <p class="viet">“Thế nào là các pháp đã sở tri? Là năm thọ ấm, đó là: Sắc thọ ấm, và thọ, tưởng, hành, thức thọ ấm. Ðó gọi là những pháp sở tri.</p>
-<span class="kinh-cite">SA 72 - T99 0019a05–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 72 - T99 0019a05–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trí là điều phục dục tham - SA 72 ¶4</div><div class="kinh-body">
 <p class="han">「云何為智？調伏貪欲、斷貪欲、越貪欲，是名為智。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà vi trí? Điều phục tham dục, đoạn tham dục, việt tham dục, thị danh vi trí.</p>
 <p class="viet">“Thế nào là trí? Là sự điều phục dục tham, đoạn trừ dục tham, siêu việt dục tham. Ðó gọi là trí.</p>
-<span class="kinh-cite">SA 72 - T99 0019a08–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 72 - T99 0019a08–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trí giả là A-la-hán - SA 72 ¶5</div><div class="kinh-body">
 <p class="han">「云何智者？阿羅漢是。阿羅漢者，非有他世死、非無他世死、非有無他世死、非非有無他世死，廣說無量，諸數永滅。「是名說所知法、智及智者。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà trí giả? A-la-hán thị. A-la-hán giả, phi hữu tha thế tử, phi vô tha thế tử, phi hữu vô tha thế tử, phi phi hữu vô tha thế tử, quảng thuyết vô lượng, chư số vĩnh diệt. “Thị danh thuyết sở tri pháp, trí cập trí giả.”</p>
 <p class="viet">“Thế nào gọi là trí giả? Ðó là A-la-hán. A-la-hán chẳng phải tồn tại sau khi chết, chẳng phải không, chẳng phải có không tồn tại sau khi chết, chẳng phải chẳng có không tồn tại sau khi chết. Nói rộng ra vô lượng, các số đã vĩnh viễn dứt sạch. Ðó gọi là nói về các pháp sở tri, trí và trí giả.”</p>
-<span class="kinh-cite">SA 72 - T99 0019a09–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 72 - T99 0019a09–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 72 - T99 0019a13–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 72 - T99 0019a13–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa72/vi/tue_sy-thang" target="_blank" rel="noopener">sa72/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

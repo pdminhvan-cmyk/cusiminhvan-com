@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong rừng sâu Lộc dã, tại núi Thiết-thủ-bà-la, thuộc nước Bà-kỳ. Bấy giờ có trưởng giả Na-câu-la đã một trăm hai mươi tuổi, già nua, các căn suy nhược, yếu đuối bệnh khổ mà vẫn muốn diện kiến Đức Thế Tôn, cùng các Tỳ-kheo thân quen đáng kính trước đây. Ông đến chỗ Phật, đảnh lễ dưới chân, rồi lui ngồi sang một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nay con đã già nua, yếu đuối, bệnh khổ, tự gắng sức đến yết kiến Đức Thế Tôn cùng các vị Tỳ-kheo thân quen đáng kính trước đây. Xin Đức Thế Tôn vì con mà nói pháp khiến cho con luôn luôn được an lạc.”</p>
-<span class="kinh-cite">SA 107 - T99 0033a07–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 107 - T99 0033a07–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật dạy: thân bệnh, tâm không bệnh - SA 107 ¶3-5</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo gia chủ Na-câu-la:</p>
 <p class="viet">“Lành thay! Gia chủ, thật sự ông đã già nua, các căn suy nhược, yếu đuối bệnh hoạn, mà có thể tự mình đến diện kiến Như Lai cùng các Tỳ-kheo thân quen đáng kính khác. Gia chủ nên biết, ở nơi cái thân khổ hoạn này mà tu học thân không khổ hoạn.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn vì gia chủ Na-câu-la, khai mở, chỉ dạy, soi sáng, làm cho hoan hỷ rồi ngồi im lặng. Sau khi gia chủ Na-câu-la nghe những gì Đức Phật đã dạy, tùy hỷ vui mừng, lễ Phật mà lui.</p>
-<span class="kinh-cite">SA 107 - T99 0033a12–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 107 - T99 0033a12–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Gặp Xá-lợi-phất - SA 107 ¶6-12</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vừa rồi sao ông không hỏi lại Đức Thế Tôn, thế nào là thân bị bệnh khổ, là tâm bị bệnh khổ? Thế nào là thân bị bệnh khổ mà tâm không bị bệnh khổ?”</p>
 <p class="viet">Gia chủ đáp:</p>
 <p class="viet">“Vì lý do này nên con đến gặp Tôn giả, xin vì con nói tóm lược pháp yếu.”</p>
-<span class="kinh-cite">SA 107 - T99 0033a18–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 107 - T99 0033a18–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phàm phu: thân bệnh, tâm cũng bệnh - SA 107 ¶13</div><div class="kinh-body">
@@ -71,14 +71,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Xá-lợi-phất ngữ trưởng giả ngôn: “Thiện tai! Trưởng giả! Nhữ kim đế thính! Đương vị nhữ thuyết. Ngu si vô văn phàm phu ư sắc tập, sắc diệt, sắc hoạn, sắc vị, sắc ly bất như thực tri; bất như thực tri cố, ái lạc ư sắc, ngôn sắc thị ngã, thị ngã sở, nhi thủ nhiếp thọ. Bỉ sắc nhược hoại, nhược dị, tâm thức tùy chuyển, não khổ sanh; não khổ sanh dĩ, khủng bố, chướng ngại, cố niệm, ưu khổ, kết luyến. Ư thọ, tưởng, hành, thức diệc phục như thị. Thị danh thân tâm khổ hoạn.</p>
 <p class="viet">Tôn giả Xá-lợi-phất bảo gia chủ:</p>
 <p class="viet">“Lành thay! Gia chủ, nay ông hãy lắng nghe, tôi sẽ vì ông mà nói. Kẻ phàm phu ngu si không học, đối với sự tập khởi của sắc, sự diệt tận của sắc, sự tai hại của sắc, vị ngọt của sắc, sự xuất ly sắc không biết như thật. Vì không biết như thật nên ái lạc sắc, nói rằng sắc là ngã, là ngã sở, rồi chấp thủ, nhiếp thủ. Khi sắc này hoặc bị hư hoại, hoặc bị biến đổi; tâm thức cũng tùy theo mà biến chuyển, khổ não liền sanh. Khi khổ não đã sanh thì phát sinh sự sợ hãi, sự chướng ngại, sự hoài vọng, sự lo nghĩ buồn khổ tham luyến. Đối với thọ, tưởng, hành, thức lại cũng như vậy. Đó gọi là bệnh khổ của thân tâm.</p>
-<span class="kinh-cite">SA 107 - T99 0033b07–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 107 - T99 0033b07–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử: thân bệnh, tâm không bệnh - SA 107 ¶14</div><div class="kinh-body">
 <p class="han">「云何身苦患、心不苦患？多聞聖弟子於色集、色滅、色味、色患、色離如實知；如實知已，不生愛樂，見色是我、是我所，彼色若變、若異，心不隨轉惱苦生；心不隨轉惱苦生已，得不恐怖、障礙、顧念、結戀。受、想、行、識亦復如是。是名身苦患、心不苦患。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà thân khổ hoạn, tâm bất khổ hoạn? Đa văn thánh đệ tử ư sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly như thực tri; như thực tri dĩ, bất sanh ái lạc, kiến sắc thị ngã, thị ngã sở, bỉ sắc nhược biến, nhược dị, tâm bất tùy chuyển não khổ sanh; tâm bất tùy chuyển não khổ sanh dĩ, đắc bất khủng bố, chướng ngại, cố niệm, kết luyến. Thọ, tưởng, hành, thức diệc phục như thị. Thị danh thân khổ hoạn, tâm bất khổ hoạn.”</p>
 <p class="viet">“Thế nào là thân bị bệnh khổ mà tâm không bị bệnh khổ? Đa văn Thánh đệ tử biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về xuất ly của sắc. Khi đã biết như thật rồi thì không sanh ra ái lạc, thấy sắc là ngã, hay ngã sở. Sắc này nếu biến dịch hay đổi khác đi nữa, thì tâm cũng không thay đổi theo mà sanh ra khổ não. Khi tâm đã không biến chuyển theo mà sanh ra khổ não rồi, thì được sự không sợ hãi, chướng ngại, tiếc nuối, lo nghĩ, buồn khổ, tham luyến. Đối với thọ, tưởng, hành, thức lại cũng như vậy. Đó gọi là thân bị bệnh khổ mà tâm không bị bệnh khổ.”</p>
-<span class="kinh-cite">SA 107 - T99 0033b14–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 107 - T99 0033b14–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Na-câu-la đắc pháp nhãn, quy y - SA 107 ¶15-17</div><div class="kinh-body">
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi Tôn giả Xá-lợi-phất nói pháp này, gia chủ Na-câu-la đạt được mắt pháp trong sạch. Bấy giờ, gia chủ Na-câu-la thấy pháp, đắc pháp, biết pháp, thâm nhập pháp, vượt qua được mọi sự hồ nghi mà không do ai khác, ở trong chánh pháp tâm đạt được vô sở úy, rồi từ chỗ ngồi đứng dậy sửa lại y phục, chắp tay bạch Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Con đã vượt qua, đã được độ thoát. Nay con xin nương về Tam bảo Phật, Pháp, Tăng, làm người Ưu-bà-tắc; xin ngài chứng biết cho con. Nay con xin nguyện suốt đời nương về Tam bảo.”</p>
 <p class="viet">Sau khi gia chủ Na-câu-la đã nghe những gì Tôn giả Xá-lợi-phất nói rồi, tùy hỷ hoan hỷ, làm lễ ra đi.</p>
-<span class="kinh-cite">SA 107 - T99 0033b19–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 107 - T99 0033b19–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa107/vi/tue_sy-thang" target="_blank" rel="noopener">sa107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

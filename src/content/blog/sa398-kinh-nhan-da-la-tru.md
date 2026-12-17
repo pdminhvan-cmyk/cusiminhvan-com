@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Như một cục bông gòn nhỏ, hay cục bông kiếp-bối, đặt ở ngã tư đường, khi bốn phương gió thổi, thì tùy theo chiều gió mà bông bay về một hướng. Cũng vậy, nếu Sa-môn, Bà-la-môn nào mà không biết như thật Khổ Thánh đế; không biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, thì nên biết Sa-môn, Bà-la-môn này thường hay nhìn mặt người và thường hay nói theo người. Vì không biết như thật, nên nghe người khác nói, hướng theo lời nói đó mà thọ nhận, nên biết người này đời trước không tu tập trí tuệ.</p>
-<span class="kinh-cite">SA 398 - T99 0107a29–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 398 - T99 0107a29–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cây trụ nhân-đà-la - SA 398 ¶3</div><div class="kinh-body">
 <p class="han">「譬如因陀羅柱，銅鐵作之，於深入地中，四方猛風不能令動。如是，沙門、婆羅門於苦聖諦如實知，苦集聖諦、苦滅聖諦、苦滅道跡聖諦如實知者，當知是沙門、婆羅門不視他面，不隨他語。是沙門、婆羅門智慧堅固，本隨習故，不隨他語。是故，比丘！於四聖諦當勤方便，起增上欲，精進修學。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thí như nhân đà la trụ, đồng thiết tác chi, ư thâm nhập địa trung, tứ phương mãnh phong bất năng lệnh động. Như thị, sa-môn, Bà-la-môn ư khổ thánh đế như thực tri, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế như thực tri giả, đương tri thị sa-môn, Bà-la-môn bất thị tha diện, bất tùy tha ngữ. Thị sa-môn, Bà-la-môn trí tuệ kiên cố, bản tùy tập cố, bất tùy tha ngữ. Thị cố, Tỳ-kheo! Ư tứ thánh đế đương cần phương tiện, khởi tăng thướng dục, tinh tiến tu học.”</p>
 <p class="viet">“Giống như cây trụ nhân-đà-la dùng đồng, thiếc làm nên, rồi đem cắm sâu xuống đất, dù bốn phương gió mạnh cũng không thể làm lay động. Cũng vậy, nếu Sa-môn, Bà-la-môn nào biết như thật Khổ Thánh đế; biết như thật biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, nên biết Sa-môn, Bà-la-môn này không xem mặt người, không nói theo người; vì Sa-môn, Bà-la-môn này là người có trí tuệ vững chắc. Vì người này trước kia đã tùy tu tập nên không theo lời nói của người. Cho nên các Tỳ-kheo đối với bốn Thánh đế phải siêng năng tìm phương tiện, khởi ý muốn tăng thượng, tinh tấn tu học.”</p>
-<span class="kinh-cite">SA 398 - T99 0107b07–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 398 - T99 0107b07–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 398 - T99 0107b14–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 398 - T99 0107b14–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

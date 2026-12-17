@@ -26,7 +26,7 @@ Kinh số 815 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên hạ an cư. Nhĩ thời, chúng đa thướng tọa thanh văn ư Thế Tôn tả hữu thụ hạ, quật trung an cư. Thời, hữu chúng đa niên thiểu Tỳ-kheo nghệ Phật sở, kê thủ Phật túc, thoái tọa nhất diện.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật hạ an cư ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ số đông các Thượng tọa Thanh văn, an cư ở chung quanh Thế Tôn, hoặc dưới gốc cây, hoặc trong hang động.</p>
-<span class="kinh-cite">SA 815 - T99 0209b16–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0209b16–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Các Thượng tọa nhận kèm Tỳ-kheo trẻ
@@ -36,7 +36,7 @@ Kinh số 815 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật vi chư niên thiểu Tỳ-kheo chủng chủng thuyết pháp, thị, giáo, chiếu, hỷ; thị, giáo, chiếu, hỷ dĩ, mặc nhiên trú. Chư niên thiểu Tỳ-kheo văn Phật sở thuyết, hoan hỷ tùy hỷ, tòng tọa khởi, tác lễ nhi khứ. Chư niên thiểu Tỳ-kheo vãng nghệ thướng tọa Tỳ-kheo sở, lễ chư thướng tọa túc dĩ, ư nhất diện tọa. Thời, chư thướng tọa Tỳ-kheo tác thị niệm: “Ngã đẳng đương nhiếp thọ thử chư niên thiểu Tỳ-kheo, hoặc nhất nhân thọ nhất nhân, hoặc nhất nhân thọ nhị, tam, đa nhân.” Tác thị niệm dĩ, tức tiện nhiếp thọ, hoặc nhất nhân thọ nhất nhân, hoặc thọ nhị, tam, đa nhân, hoặc hữu thướng tọa nãi chí thọ lục thập nhân.</p>
 <p class="viet">Khi ấy, có số đông các Tỳ-kheo trẻ đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên. Đức Phật vì các Tỳ-kheo trẻ nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ rồi, Ngài ngồi im lặng. Các Tỳ-kheo trẻ sau khi nghe những gì Phật đã dạy, đều hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy làm lễ mà đi.</p>
 <p class="viet">Các Tỳ-kheo trẻ đến chỗ Tỳ-kheo Thượng tọa, lễ dưới chân Thượng tọa, rồi ngồi một bên. Khi ấy các Tỳ-kheo Thượng tọa suy nghĩ như vầy: ‘Chúng ta nên nhiếp thọ các Tỳ-kheo trẻ này. Hoặc một người nhận một người; hoặc một người nhận một, hai, ba hay nhiều người.’ Sau khi nghĩ như vậy xong liền nhiếp thọ hoặc một người nhận một người, hoặc nhận hai, ba, hay nhiều người; hoặc có Thượng tọa… cho đến nhận sáu mươi người.</p>
-<span class="kinh-cite">SA 815 - T99 0209b18–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0209b18–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bố-tát lần đầu – Phật khen ngợi - SA 815 ¶4-5</div><div class="kinh-body">
@@ -44,7 +44,7 @@ Kinh số 815 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thập ngũ nhật bố tát thời, ư đại chúng tiền phu tọa nhi tọa. Nhĩ thời, Thế Tôn quán sát chư Tỳ-kheo dĩ, cáo Tỳ-kheo: “Thiện tai! Thiện tai! Ngã kim hỷ chư Tỳ-kheo hành chư chánh sự. Thị cố, Tỳ-kheo! Đương cần tinh tiến.”</p>
 <p class="viet">Bấy giờ là ngày mười lăm, lúc bố-tát, Đức Thế Tôn trải chỗ ngồi mà ngồi ở trước đại chúng. Sau khi Đức Thế Tôn quán sát các Tỳ-kheo xong, bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Lành thay! Lành thay! Hôm nay Ta rất hoan hỷ vì các Tỳ-kheo đã làm những việc chính đáng. Cho nên Tỳ-kheo phải nỗ lực tinh tấn.”</p>
-<span class="kinh-cite">SA 815 - T99 0209b27–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0209b27–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Chư Tăng du hành trở về
@@ -55,7 +55,7 @@ Kinh số 815 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="viet">Ở tại Xá-vệ, sau khi tháng Ca-đê đã mãn, các Tỳ-kheo du hành trong nhân gian nghe rằng: ‘Đức Thế Tôn an cư ở nước Xá-vệ, tháng Ca-đê đã mãn, may y đã xong, đắp y mang bát đang du hành trong nhân gian ở nước Xá-vệ.’ Các Tỳ-kheo đi dần đến nước Xá-vệ, sau khi cất y bát, rửa chân xong, đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên.</p>
 <p class="viet">Bấy giờ, Thế Tôn vì các Tỳ-kheo du hành nhân gian nói pháp khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ rồi, Ngài ngồi im lặng. Sau khi các Tỳ-kheo du hành nhân gian nghe Phật nói pháp, đều hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy làm lễ mà đi. Họ đến chỗ Tỳ-kheo Thượng tọa, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên.</p>
 <p class="viet">Lúc này, các Tỳ-kheo Thượng tọa nghĩ như vầy: ‘Chúng ta nên nhiếp thọ các Tỳ-kheo du hành nhân gian này. Hoặc một người nhận một người, hoặc một người nhận một, hai, ba hay nhiều người.’ Sau đó liền nhiếp thọï, hoặc một người nhận một người, hoặc nhận hai, ba,… cho đến nhận sáu mươi người. Có Tỳ-kheo Thượng tọa nhận các Tỳ-kheo du hành nhân gian giáo giới, giáo thọ, làm khéo biết thứ lớp trước sau.</p>
-<span class="kinh-cite">SA 815 - T99 0209c01–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0209c01–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Một Tăng đoàn có đủ các bậc tu chứng
@@ -66,7 +66,7 @@ Kinh số 815 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="viet">Bấy giờ, ngày mười lăm, ngày bố-tát, Đức Thế Tôn trải chỗ ngồi mà ngồi trước đại chúng, sau khi quán sát chúng Tỳ-kheo, Ngài bảo các Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Các Tỳ-kheo, Ta rất hoan hỷ vì các ông đã làm những việc chính đáng. Các Tỳ-kheo, chư Phật quá khứ, cũng có chúng Tỳ-kheo mà sở hành chính đáng, như chúng hiện tại này vậy. Chư Phật vị lai cũng sẽ có chúng và cũng sẽ có những sở hành chính đáng như vậy, như chúng hiện tại này vậy. Vì sao? Vì các Tỳ-kheo Trưởng lão trong chúng hiện tại này, có vị đã đắc và an trụ đầy đủ Sơ thiền, đệ Nhị thiền, đệ Tam thiền, đệ Tứ thiền, Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng xứ. Có Tỳ-kheo ba kết đã hết, đắc Tu-đà-hoàn, không đọa vào pháp đường ác, nhất định hướng đến Vô thượng Chánh giác, chỉ còn bảy lần qua lại Trời, Người, cứu cánh hết khổ. Có Tỳ-kheo ba kết đã hết, tham, thuế, si mỏng, đắc Tư-đà-hàm. Có Tỳ-kheo năm hạ phần kết đã hết, đắc A-na-hàm, Sanh Bát-niết-bàn, không tái sanh vào cõi đời này nữa. Có Tỳ-kheo đắc cảnh giới Vô lượng thần thông Thiên nhĩ, Tha tâm trí, Túc mạng trí, Sanh tử trí, Lậu tận trí. Có Tỳ-kheo tu quán bất tịnh để đoạn tham dục, tu tâm từ để đoạn sân nhuế, tu vô thường để đoạn ngã mạn, tu An-na-ban-na niệm để đoạn giác tưởng.</p>
 <p class="viet">“Thế nào là tu An-na-ban-na niệm để đoạn giác tưởng? Tỳ-kheo nương vào làng xóm mà ở… cho đến quán diệt khi hơi thở ra, học như quán diệt hơi thở ra. Đó gọi là tu An-na-ban-na niệm để đoạn trừ giác tưởng.”</p>
-<span class="kinh-cite">SA 815 - T99 0209c13–0210a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0209c13–0210a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Kinh số 815 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 815 - T99 0210a04–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 815 - T99 0210a04–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa815/vi/tue_sy-thang" target="_blank" rel="noopener">sa815/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

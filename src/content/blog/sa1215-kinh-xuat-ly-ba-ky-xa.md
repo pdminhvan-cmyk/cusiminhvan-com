@@ -37,14 +37,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Thời, hữu nhất trưởng giả thỉnh Phật cập tăng tựu kỳ xá thực. Nhập kỳ xá dĩ, tôn giả bà kỳ xá trực nhật trú thủ, thỉnh kỳ thực phân.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có gia chủ thỉnh Phật và chúng Tăng về nhà họ thọ thực. Sau khi đã đến nhà họ rồi, chỉ có Tôn giả Bà-kỳ-xá vì gặp ngày trực, ở lại giữ tinh xá, nên để dành phần ăn.</p>
-<span class="kinh-cite">SA 1215 - T99 0331b11–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1215 - T99 0331b11–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm tham khởi, ngài quyết làm kệ yểm ly - SA 1215 ¶2</div><div class="kinh-body">
 <p class="han">時，有眾多長者婦女從聚落出，往詣精舍。時，尊者婆耆舍見年少女人容色端正，貪欲心起。時，尊者婆耆舍作是念：「我今不利，不得利，得苦不得樂，見他女人容色端正，貪欲心生。我今當說厭離偈。」念已，而說偈言：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, hữu chúng đa trưởng giả phụ nữ tòng tụ lạc xuất, vãng nghệ tinh xá. Thời, tôn giả bà kỳ xá kiến niên thiểu nữ nhân dung sắc đoan chánh, tham dục tâm khởi. Thời, tôn giả bà kỳ xá tác thị niệm: “Ngã kim bất lợi, bất đắc lợi, đắc khổ bất đắc lạc, kiến tha nữ nhân dung sắc đoan chánh, tham dục tâm sanh. Ngã kim đương thuyết yếm ly kệ.” Niệm dĩ, nhi thuyết kệ ngôn:</p>
 <p class="viet">Bấy giờ, một số đông phụ nữ của gia chủ ra khỏi tụ lạc, đi đến tinh xá. Bà-kỳ-xá thấy các thiếu nữ có dung mạo đoan chánh, liền khởi tâm tham dục. Lúc này, Tôn giả lại nghĩ: “Hôm nay ta bất lợi, không được lợi, bị khổ, không được vui. Thấy thiếu nữ nhan sắc đoan chánh kia, liền khởi lòng tham dục. Bây giờ, ta phải làm kệ yểm ly.” Nghĩ xong, liền nói kệ:</p>
-<span class="kinh-cite">SA 1215 - T99 0331b13–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1215 - T99 0331b13–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ: như đại tướng phá trận - SA 1215 ¶3-8</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không buông lung như vậy,<br>Trụ chánh thọ vắng lặng;<br>Đối tâm ta không ai<br>Huyễn hoặc, hay lừa dối.</p>
 <p class="viet">Quyết định khéo quán sát,<br>Đối chánh pháp, an trụ;<br>Dù cho vô số lượng,<br>Muốn đến mê hoặc ta.</p>
 <p class="viet">Những ác ma như vậy,<br>Không thể gặp được ta.</p>
-<span class="kinh-cite">SA 1215 - T99 0331b18–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1215 - T99 0331b18–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，尊者婆耆舍說是偈已，心得安住。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả bà kỳ xá thuyết thị kệ dĩ, tâm đắc an trú.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ xong, tâm được an trụ.</p>
-<span class="kinh-cite">SA 1215 - T99 0331b29–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1215 - T99 0331b29–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

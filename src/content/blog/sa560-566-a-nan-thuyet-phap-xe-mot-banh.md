@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, Tỳ-kheo, Tỳ-kheo-ni bị nắm giữ bởi sự động loạn, vì để điều phục tâm mà ngồi, ngồi ngay ngắn trụ tâm: Thiện xảo trụ tâm, cục bộ trụ tâm, điều phục tâm, chỉ quán, nhất tâm bình đẳng mà tiếp thọ hóa. Như thế chánh hướng an trụ nhiều, lìa được các sử. Nếu có Tỳ-kheo, Tỳ-kheo-ni trước mặt tôi tự xác nhận, thì tôi ủy dụ: ‘Như vậy, lành thay!’ Hoăïc suy cầu điều này. Đó là đạo thứ ba.</p>
 <p class="viet">“Lại nữa, Tỳ-kheo, Tỳ-kheo-ni chỉ và quán hòa hợp, cả hai cùng thực hành, tác ý như thế mà chánh hướng an trụ nhiều, thì sẽ dứt hết các sử. Nếu có Tỳ-kheo, Tỳ-kheo-ni trước mặt tôi tự xác nhận, thì tôi ủy dụ: ‘Như vậy, lành thay!’ Hoăïc suy cầu điều này. Đó là đạo thứ tư.”</p>
 <p class="viet">Sau khi các Tỳ-kheo nghe những gì Tôn giả A-nan dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 560 - T99 0146c21–0147a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa560/vi/tue_sy-thang" target="_blank" rel="noopener">sa560/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 560 - T99 0146c21–0147a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa560/vi/tue_sy-thang" target="_blank" rel="noopener">sa560/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA562 - Kinh Cù-sư (<span class="han">瞿師多</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-nan nói:</p>
 <p class="viet">“Tôi thử hỏi ông, ông đã chân thật trả lời nghĩa ấy như vậy, ông nên ghi nhận giữ gìn.”</p>
 <p class="viet">Trưởng giả Cù-sư-la sau khi nghe những gì Tôn giả A-nan chỉ dạy, hoan hỷ, tùy hỷ, làm lễ rồi lui ra.</p>
-<span class="kinh-cite">SA 562 - T99 0147b14–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa562/vi/tue_sy-thang" target="_blank" rel="noopener">sa562/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 562 - T99 0147b14–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa562/vi/tue_sy-thang" target="_blank" rel="noopener">sa562/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA563 - Kinh Ni-kiền (<span class="han">尼犍</span>)
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ly-xa Vô Úy đáp:</p>
 <p class="viet">“Vì tôi đang suy nghĩ nghĩa ấy nên im lặng. Ai nghe pháp được khéo giảng nói bởi Thế Tôn Sa-môn Cù-đàm, mà không tùy hỷ? Nếu có người nào nghe pháp được khéo giảng nói bởi Thế Tôn Sa-môn Cù-đàm mà không tùy hỷ thì đó là kẻ ngu si, sẽ lâu dài cam chịu khổ quả, không phải nghĩa lợi, không phải hữu ích.”</p>
 <p class="viet">Bấy giờ, đệ tử của Ni-kiền Tử là Ly-xa Vô Úy và đệ tử của A-kỳ-tỳ là Ly-xa Thông Minh nghe lại lời nói pháp của Phật do Tôn giả A-nan nói xong, tùy hỷ hoan hỷ, từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 563 - T99 0147c03–0148a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa563/vi/tue_sy-thang" target="_blank" rel="noopener">sa563/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 563 - T99 0147c03–0148a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa563/vi/tue_sy-thang" target="_blank" rel="noopener">sa563/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA564 - Kinh Tỳ-kheo-ni (<span class="han">比丘尼</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-nan bảo Tỳ-kheo-ni:</p>
 <p class="viet">“Bây giờ cô đã chân thật tự thấy tội, biết lỗi, ngu si, bất thiện. Cô tự biết đã tạo tội xấu xa. Cô tự biết, tự thấy và ăn năn lỗi lầm, ở đời vị lai sẽ được đầy đủ giới. Nay tôi nhận sự sám hối của cô, vì thương xót muốn khiến cô được tăng trưởng pháp lành trọn không thoái giảm. Vì sao? Vì nếu người tự thấy tội, tự biết tội, luôn sám hối thì ở đời vị lai sẽ được đầy đủ giới, pháp lành tăng trưởng, trọn không thoái giảm.”</p>
 <p class="viet">Sau khi Tỳ-kheo-ni này nghe Tôn giả A-nan nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 564 - T99 0148a14–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa564/vi/tue_sy-thang" target="_blank" rel="noopener">sa564/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 564 - T99 0148a14–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa564/vi/tue_sy-thang" target="_blank" rel="noopener">sa564/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA565 - Kinh Bà-đầu (<span class="han">婆頭</span>)
@@ -132,7 +132,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như thế từ người khác được nghe, bên trong chánh tư duy. Đó gọi là chánh kiến chưa khởi khiến khởi; chánh kiến đã khởi làm cho rộng thêm. Đó gọi là tuệ thân chưa đầy đủ làm cho đầy đủ; tuệ thân đã đầy đủ rồi, tùy thuận giữ gìn. Dục, tinh tấn, cho đến luôn luôn nhiếp thọ; đó gọi là Kiến tịnh đoạn.</p>
 <p class="viet">“Này các Hổ chủng, thế nào gọi là Giải thoát thanh tịnh đoạn? Thánh đệ tử đối với tâm tham mà vô dục được giải thoát; đối với tâm sân, si mà vô dục được giải thoát. Giải thoát như thế chưa đầy đủ khiến cho đầy đủ; đã đầy đủ rồi tùy thuận giữ gìn. Dục, tinh tấn, cho đến luôn luôn nhiếp thọ; đó gọi là Giải thoát tịnh đoạn.”</p>
 <p class="viet">Sau khi nghe Tôn giả A-nan chỉ dạy xong, các thiếu niên làng Bà-đầu, tùy hỷ, hoan hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 565 - T99 0148c12–0149a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa565/vi/tue_sy-thang" target="_blank" rel="noopener">sa565/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 565 - T99 0148c12–0149a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa565/vi/tue_sy-thang" target="_blank" rel="noopener">sa565/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA566 - Kinh Na-già-đạt-đa (1) (<span class="han">那迦達多</span>)
@@ -163,7 +163,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Na-già-đạt-đa nói:</p>
 <p class="viet">“Này Trưởng giả, ông được lợi ích tốt lành, ở nơi Phật pháp sâu xa này mà được thâm nhập bằng tuệ nhãn của Hiền thánh.”</p>
 <p class="viet">Trưởng giả Chất-đa-la sau khi nghe Tôn giả Na-già-đạt-đa nói xong, tùy hỷ, hoan hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 566 - T99 0149a29–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa566/vi/tue_sy-thang" target="_blank" rel="noopener">sa566/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 566 - T99 0149a29–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa566/vi/tue_sy-thang" target="_blank" rel="noopener">sa566/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chất-đa-la xin "im lặng chốc lát" để suy nghĩ trước khi trả lời. Một cư sĩ cũng có thể hiểu sâu nếu biết dừng lại mà nghĩ.

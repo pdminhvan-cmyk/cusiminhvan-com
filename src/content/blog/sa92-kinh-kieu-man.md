@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật từ nước Câu-tát-la du hành trong nhân gian đến vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ tại nước Xá-vệ có Bà-la-môn Kiêu Mạn, đang sống tại đây, dòng họ cha mẹ đều thuần tịnh không một tỳ vết nào đáng bị chê trách; bảy đời nối tiếp nhau, tất cả đều thuần tịnh; là bậc thầy của các Bà-la-môn. Ngôn luận thông suốt; điển tịch các luận, có hàng vạn tên, thảy đều biết rõ; hiểu pháp hơn thua, phân biệt tự nghĩa, ghi nhớ từng câu; tướng mạo đoan chánh. Do tự cao về huyết thống, tự cao về dòng họ, tự cao về tướng mạo, tự cao về sự thông minh, tự cao về sự giàu sang; ông không kính trọng cha mẹ, các bậc tôn túc, sư trưởng. Khi ông nghe tin Sa-môn Cù-đàm đã từ nước Câu-tát-la du hành trong nhân gian đến vườn Cấp cô độc, cây Kỳ-đà, thuộc nước Xá-vệ này, ông liền nghĩ: “Ta sẽ đến chỗ Sa-môn Cù-đàm này. Nếu Sa-môn có nói gì, ta sẽ cùng Sa-môn bàn luận. Nếu không nói gì, ta sẽ im lặng ra về.”</p>
 <p class="viet">Bấy giờ, Bà-la-môn Kiêu Mạn đi xe ngựa trắng, với các thiếu niên Bà-la-môn theo hầu trước sau, cầm lọng cán vàng, tay ôm bình vàng, đến gặp Đức Thế Tôn. Khi tới cửa vườn, ông xuống xe đi bộ vào. Lúc ấy, Đức Thế Tôn đang nói pháp cho đại chúng vây quanh. Thế Tôn không hề để ý đến Bà-la-môn Kiêu Mạn. Bà-la-môn Kiêu Mạn tự nghĩ: “Sa-môn Cù-đàm không để ý đến ta. Thôi ta nên về.”</p>
-<span class="kinh-cite">SA 92 - T99 0023c19–0024a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 92 - T99 0023c19–0024a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật biết tâm, nói kệ - SA 92 ¶3-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Kiêu Mạn đã đến đây,<br>Bất thiện lại tăng trưởng.<br>Trước vì nghĩa mà đến,<br>Hãy tăng trưởng nghĩa ấy.</p>
 <p class="viet">Bây giờ, Bà-la-môn Kiêu Mạn lại nghĩ: “Sa-môn Cù-đàm đã biết tâm ta.” Rồi ông sửa soạn hành lễ. Đức Thế Tôn bảo Bà-la-môn Kiêu Mạn:</p>
 <p class="viet">“Thôi! Thôi! Không cần phải làm lễ. Tâm tịnh là đủ rồi.”</p>
-<span class="kinh-cite">SA 92 - T99 0024a05–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 92 - T99 0024a05–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đại chúng kinh ngạc; Kiêu Mạn hỏi bằng kệ - SA 92 ¶7-10</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lạ thay! Thế Tôn, là Bậc Đại đức, Đại lực. Nay, Bà-la-môn Kiêu Mạn này, do tự cao về huyết thống, tự cao về dòng họ, tự cao về tướng mạo, tự cao về sự thông minh, tự cao về sự giàu sang; nên không kính trọng cha mẹ, các bậc tôn túc, sư trưởng, mà nay đối trước Sa-môn Cù-đàm lại khiêm hạ, hạ mình, muốn lễ sát chân Phật.”</p>
 <p class="viet">Bà-la-môn Kiêu Mạn trước mọi người lớn tiếng bảo lặng, rồi nói kệ rằng:</p>
 <p class="viet">Thế nào chẳng khởi mạn?<br>Thế nào khởi cung kính?<br>Thế nào khéo an ủi?<br>Thế nào khéo cúng dường?</p>
-<span class="kinh-cite">SA 92 - T99 0024a11–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 92 - T99 0024a11–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: không nên kiêu mạn với ai - SA 92 ¶11-13</div><div class="kinh-body">
@@ -68,14 +68,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đối cha mẹ, huynh trưởng,<br>Hòa thượng, các sư trưởng,<br>Cùng các bậc tôn trọng,<br>Không nên sanh kiêu mạn.</p>
 <p class="viet">Phải khéo lòng cung kính,<br>Khiêm hạ và hỏi thăm,<br>Tận tâm mà phụng sự,<br>Cùng các việc cúng dường.</p>
 <p class="viet">A-la-hán lậu tận,<br>Tâm lìa tham, nhuế, si,<br>Chánh trí khéo giải thoát,<br>Điều phục tâm kiêu mạn;<br>Đối các Hiền thánh này,<br>Chắp tay cúi đầu lễ.</p>
-<span class="kinh-cite">SA 92 - T99 0024a19–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 92 - T99 0024a19–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kiêu Mạn thấy pháp - SA 92 ¶14</div><div class="kinh-body">
 <p class="han">爾時，世尊為憍慢婆羅門種種說法，示、教、照、喜。如佛世尊次第說法，說布施、持戒、生天功德，愛欲味患煩惱，清淨、出要、遠離，諸清淨分……如是廣說，如白淨衣無諸黑惡，速受染色。憍慢婆羅門即於座上解四聖諦——苦、習、滅、道，得無間等。時，憍慢婆羅門見法、得法、知法、入法，度諸疑惑，不由他度，於正法中得無所畏。即從座起，整衣服，為佛作禮，合掌白佛：「我今可得於正法中出家、受具足不？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn vi kiêu mạn Bà-la-môn chủng chủng thuyết pháp, thị, giáo, chiếu, hỷ. Như Phật Thế Tôn thứ đệ thuyết pháp, thuyết bố thí, trì giới, sanh thiên công đức, ái dục vị hoạn phiền não, thanh tịnh, xuất yêu, viễn ly, chư thanh tịnh phân … … như thị quảng thuyết, như bạch tịnh y vô chư hắc ác, tốc thọ nhiễm sắc. Kiêu mạn Bà-la-môn tức ư tọa thướng giải tứ thánh đế — — khổ, tập, diệt, đạo, đắc vô gian đẳng. Thời, kiêu mạn Bà-la-môn kiến pháp, đắc pháp, tri pháp, nhập pháp, độ chư nghi hoặc, bất do tha độ, ư chánh pháp trung đắc vô sở uý. Tức tòng tọa khởi, chỉnh y phục, vi Phật tác lễ, cáp chưởng bạch Phật: “Ngã kim khả đắc ư chánh pháp trung xuất gia, thọ cụ túc bất?”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn vì Bà-la-môn Kiêu Mạn thuyết pháp bằng nhiều cách, khai thị, chỉ giáo, soi sáng, khiến hoan hỷ. Đức Phật nói pháp theo tuần tự, nói về bố thí, trì giới, công đức sanh thiên, về vị ngọt, sự tai hại của ái dục, về sự phiền não, thanh tịnh, về xuất yếu viễn ly, về các phần thanh tịnh; nói rộng như vậy. Như tấm vải trắng sạch, chưa bị nhuộm đen, thấm nhuộm màu nhanh chóng; Bà-la-môn Kiêu Mạn ngay tại chỗ ngồi hiểu rõ Bốn Thánh đế: Khổ, Tập, Diệt, Đạo, chứng đắc hiện quán. Bấy giờ Bà-la-môn Kiêu Mạn, thấy pháp, đắc pháp, biết pháp, chứng nhập pháp, vượt qua khỏi mọi nghi hoặc, mà không do người khác độ thoát, ở trong chánh pháp được vô sở úy, liền từ chỗ ngồi đứng dậy, sửa lại y phục, lễ Phật, rồi chắp tay bạch Phật:</p>
-<span class="kinh-cite">SA 92 - T99 0024a27–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 92 - T99 0024a27–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đức Phật bảo Bà-la-môn Kiêu Mạn:</p>
 <p class="viet">“Nay, ông có thể ở trong chánh pháp xuất gia thọ cụ túc.”</p>
 <p class="viet">Bà-la-môn kia liền xuất gia, một mình âm thầm tư duy về lý do người thiện nam cạo bỏ râu tóc, mặc áo ca-sa, chánh tín xuất gia học đạo, sống không gia đình, cho đến, đắc A-la-hán, tâm khéo giải thoát.</p>
-<span class="kinh-cite">SA 92 - T99 0024b08–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 92 - T99 0024b08–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa92/vi/tue_sy-thang" target="_blank" rel="noopener">sa92/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

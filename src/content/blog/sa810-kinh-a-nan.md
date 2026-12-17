@@ -28,7 +28,7 @@ Kinh số 810 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="viet">Một thời, Phật ở trong rừng Tát-la-lê, cạnh sông Bạt-cầu-ma tại tụ lạc Kim cương. Bấy giờ giờ Tôn giả A-nan ở một mình nơi vắng, thiền quán tư duy, tự nghĩ như vầy: ‘Có một pháp nào được tu tập, tu tập nhiều, khiến cho bốn pháp đầy đủ. Bốn pháp đã đầy đủ rồi, thì bảy pháp đầy đủ. Bảy pháp đã đầy đủ rồi, thì hai pháp đầy đủ?’</p>
 <p class="viet">Sau khi từ thiền tịnh tỉnh giấc, Tôn giả A-nan đến chỗ Phật, cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Khi con ở một mình nơi chỗ vắng, thiền quán tư duy tự nghĩ: ‘Có một pháp nào được tu tập, tu tập nhiều, khiến cho bốn pháp đầy đủ. Bốn pháp đã đầy đủ rồi, thì bảy pháp đầy đủ. Bảy pháp đã đầy đủ rồi, thì hai pháp đầy đủ?’.”</p>
-<span class="kinh-cite">SA 810 - T99 0208a10–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 810 - T99 0208a10–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Một pháp làm đầy bốn: niệm hơi thở và Bốn niệm xứ
@@ -42,7 +42,7 @@ Kinh số 810 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="viet">“Nếu có lúc Thánh đệ tử giác tri hỷ, giác tri lạc, giác tri tâm hành, giác tri tâm hành an tịnh, khi niệm hơi thở vào, học như tâm hành an tịnh niệm hơi thở vào; tâm hành an tịnh khi niệm hơi thở ra, học như tâm hành an tịnh niệm hơi thở ra. Thánh đệ tử lúc bấy giờ, an trụ chánh niệm quán thọ trên thọ. Nếu khác với thọ thì kia cũng tùy theo thọ tương tự tư duy.</p>
 <p class="viet">“Nếu có khi Thánh đệ tử giác tri tâm, giác tri tâm hoan hỷ, tâm định, tâm giải thoát, khi niệm hơi thở vào, học như tâm giải thoát niệm hơi thở vào. Tâm giải thoát khi niệm hơi thở ra, học như tâm giải thoát niệm hơi thở ra. Thánh đệ tử lúc bấy giờ, an trụ chánh niệm quán tâm nơi tâm. Nếu có tâm khác, kia cũng tùy theo tâm tương tự tư duy.</p>
 <p class="viet">“Nếu có khi Thánh đệ tử quán vô thường, đoạn, vô dục, diệt, học an trụ quán như vô thường, đoạn, vô dục, diệt. Thánh đệ tử lúc bấy giờ, an trụ chánh niệm quán pháp trên pháp. Nếu có pháp khác, kia cũng tùy theo pháp tương tự tư duy. Đó gọi là tu An-na-ban-na niệm, thì bốn Niệm xứ đầy đủ.”</p>
-<span class="kinh-cite">SA 810 - T99 0208a18–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 810 - T99 0208a18–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Bốn làm đầy bảy: Bốn niệm xứ và Bảy giác phần
@@ -53,7 +53,7 @@ Kinh số 810 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="viet">“Khi tu tập An-na-ban-na niệm như vậy, khiến cho bốn Niệm xứ đầy đủ. Thế nào là tu bốn Niệm xứ làm cho bảy Giác phần đầy đủ?”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Nếu Tỳ-kheo an trụ chánh niệm quán thân trên thân. Sau an trụ với chánh niệm, cột niệm trụ yên không cho mất, bấy giờ, phương tiện tu Niệm giác phần. Khi đã tu niệm giác phần rồi, niệm giác phần được đầy đủ. Khi niệm giác phần đã đầy đủ rồi, đối với pháp mà tuyển trạch, tư lường; bấy giờ phương tiện tu Trạch pháp giác phần. Khi đã tu trạch pháp giác phần rồi, trạch pháp giác phần được đầy đủ. Sau khi đối với pháp đã tuyển trạch, phân biệt, tư lường rồi, phương tiện tinh cần sẽ đạt được, lúc bấy giờ phương tiện tu tập Tinh tấn giác phần. Khi đã tu tinh tấn giác phần rồi, tinh tấn giác phần được đầy đủ. Sau khi phương tiện tinh tấn, tâm được hoan hỷ, lúc bấy giờ phương tiện tu Hỷ giác phần. Khi đã tu hỷ giác phần rồi, hỷ giác phần được đầy đủ. Khi đã có hoan hỷ rồi, thân tâm khinh an, lúc bấy giờ phương tiện tu Khinh an giác phần. Khi đã tu khinh an phần rồi, khinh an giác phần được đầy đủ. Sau khi thân tâm an lạc rồi đạt được tam-muội, lúc bấy giờ tu định giác phần. Sau khi đã tu Định giác phần rồi, định giác phần được đầy đủ. Khi định giác phần đã đầy đủ rồi, tham ưu thế gian bị diệt, đạt được xả bình đẳng, lúc bấy giờ phương tiện tu Xả giác phần. Sau khi đã tu xả giác phần rồi, xả giác phần được đầy đủ. Đối với thọ, tâm, pháp trên pháp niệm xứ cũng nói như vậy. Đó gọi là tu bốn Niệm xứ thì bảy Giác phần sẽ đầy đủ.”</p>
-<span class="kinh-cite">SA 810 - T99 0208b13–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 810 - T99 0208b13–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Bảy làm đầy hai: minh và giải thoát
@@ -65,7 +65,7 @@ Kinh số 810 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Nếu Tỳ-kheo tu Niệm giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả. Sau khi đã tu niệm giác phần rồi, minh giải thoát sẽ đầy đủ… cho đến khi tu xả giác phần y viễn ly, y vô dục, y diệt, hướng đến xả. Cũng vậy, khi đã tu xả giác phần rồi, minh giải thoát sẽ đầy đủ.</p>
 <p class="viet">“A-nan, đó gọi là mọi pháp đều tùy thuộc vào nhau, mọi pháp đều ảnh hưởng lẫn nhau. Mười ba pháp như vậy, một pháp làm tăng thượng, một pháp là cửa ngõ, theo thứ lớp tiến lên, tu tập đầy đủ.”</p>
-<span class="kinh-cite">SA 810 - T99 0208b29–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 810 - T99 0208b29–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -74,7 +74,7 @@ Kinh số 810 thuộc **Tương ưng An-na-ban-na** của [Tạp A-hàm](/blog/c
 <p class="han">佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 810 - T99 0208c08–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 810 - T99 0208c08–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa810/vi/tue_sy-thang" target="_blank" rel="noopener">sa810/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

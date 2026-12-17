@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
 <p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc là vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là pháp đoạn tận. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Đa văn Thánh đệ tử quán sát như vậy đối với sắc mà sanh nhàm chán; đối với thọ, tưởng, hành, thức mà sanh nhàm chán. Vì đã nhàm chán nên không thích, vì không thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 127 - T99 0041a06–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa127/vi/tue_sy-thang" target="_blank" rel="noopener">sa127/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 127 - T99 0041a06–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa127/vi/tue_sy-thang" target="_blank" rel="noopener">sa127/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, la đà Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như thị ngã quán sát đoạn pháp, như thị — — quán sát diệt pháp, quán sát khí xả pháp, quán sát vô thường pháp, quán sát khổ pháp, quán sát không pháp, quán sát phi ngã pháp, quán sát vô thường, khổ, không, phi ngã pháp, quán sát bệnh pháp, quán sát ung pháp, quán sát thích pháp, quán sát sát pháp, quán sát sát căn bản pháp, quán sát bệnh, ung, thích, sát, sát căn bản pháp. — — như thị chư kinh, giai như thướng thuyết.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như kinh “Ta quán sát pháp đoạn tận”, các kinh tiếp theo cũng vậy, gồm:</p>
-<span class="kinh-cite">SA 127 - T99 0041a13–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa127/vi/tue_sy-thang" target="_blank" rel="noopener">sa127/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 127 - T99 0041a13–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa127/vi/tue_sy-thang" target="_blank" rel="noopener">sa127/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

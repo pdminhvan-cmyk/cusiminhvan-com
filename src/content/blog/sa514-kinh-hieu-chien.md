@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại thành Vương xá… cho đếnTôn giả Đại Mục-kiền-liên giữa đường thấy một chúng sanh thân thể to lớn mọc đầy lông, lông bén nhọn như dao, rực lửa, trở lại cắt đứt chính thân thể, đau đớn tận xương tủy… cho đếnPhật bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh này, vào thời quá khứ, ở tại thành Vương xá này, ưa thích chiến tranh, dùng đao kiếm chém giết người. Vì tội này nên đọa vào địa ngục trải qua trăm ngàn năm, chịu vô lượng khổ. Nay vì dư báo địa ngục này nên nó phải chịu cái thân như vậy, tiếp tục chịu đau khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy, là như thật không khác. Các ông cần nên ghi nhớ.”</p>
-<span class="kinh-cite">SA 514 - T99 0136b19–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa514/vi/tue_sy-thang" target="_blank" rel="noopener">sa514/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 514 - T99 0136b19–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa514/vi/tue_sy-thang" target="_blank" rel="noopener">sa514/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 514 - T99 0136b25–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa514/vi/tue_sy-thang" target="_blank" rel="noopener">sa514/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 514 - T99 0136b25–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa514/vi/tue_sy-thang" target="_blank" rel="noopener">sa514/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

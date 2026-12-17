@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Biết như thật về sắc; biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về con đường đưa đến sự đoạn tận của sắc. Biết như thật về thọ, tưởng, hành, thức; biết như thật về sự tập khởi của thức, về sự diệt tận của thức, về con đường đưa đến sự diệt tận của thức. Này Câu-hi-la, đối với năm thọ ấm này, như thật biết, thấy, sáng tỏ, có giác, có tuệ, có vô gián đẳng, thì đó gọi là minh. Ai thành tựu những điều này thì gọi là người có minh.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ này, mỗi người nghe những điều được nói, tùy hỷ lẫn nhau, từ chỗ ngồi đứng dậy về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 257 - T99 0064c21–0065a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa257/vi/tue_sy-thang" target="_blank" rel="noopener">sa257/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 257 - T99 0064c21–0065a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa257/vi/tue_sy-thang" target="_blank" rel="noopener">sa257/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA260 - Kinh Diệt (<span class="han">滅</span>)
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đúng vậy! Đúng vậy! A-nan, như những gì Nhân giả đã nói, năm thọ ấm này là cái được tạo tác bởi hành trước kia, là cái được ước nguyện trước kia, là pháp vô thường, diệt. Pháp này diệt nên nói là diệt. Những gì là năm? Sắc thọ ấm là cái được tạo tác bởi hành trước kia, là cái được ước nguyện trước kia, là pháp vô thường, diệt. Pháp này diệt nên nói là diệt. Cũng vậy thọ, tưởng, hành, thức là cái được tạo tác bởi hành trước kia, là cái được ước nguyện trước kia, là pháp vô thường, diệt. Pháp này diệt nên nói là diệt.</p>
 <p class="viet">“Này A-nan, năm thọ ấm này, nếu không phải là cái được tạo tác bởi hành trước kia, là cái được ước nguyện trước kia, làm sao có thể bị diệt? Này A-nan, vì năm thọ ấm là cái được tạo tác bởi hành trước kia, là cái được ước nguyện trước kia, là pháp vô thường, diệt. Pháp này diệt nên nói là diệt.</p>
 <p class="viet">Hai vị Chánh sĩ nghe lẫn nhau những điều được nói, hoan hỷ ra về.</p>
-<span class="kinh-cite">SA 260 - T99 0065c13–0066a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa260/vi/tue_sy-thang" target="_blank" rel="noopener">sa260/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 260 - T99 0065c13–0066a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa260/vi/tue_sy-thang" target="_blank" rel="noopener">sa260/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai vị Tôn giả lớn vẫn hỏi nhau những câu căn bản nhất. Học Phật không ngại hỏi lại điều tưởng đã biết.

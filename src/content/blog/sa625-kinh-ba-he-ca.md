@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, lành thay! Thế Tôn, xin vì con mà nói pháp.”</p>
 <p class="viet">Như kinh đã nói đầy đủ với Tôn giả Uất-đề-ca ở trước, chỉ có sự sai biệt là:</p>
 <p class="viet">“Như vậy, này Bà-hê-ca, Tỳ-kheo làm sạch nghiệp bản sơ, là an trú chánh niệm quán thân trên thân, vượt qua các ma, an trú chánh niệm quán thọ, tâm, pháp trên pháp vượt qua các ma.”</p>
-<span class="kinh-cite">SA 625 - T99 0175a18–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa625/vi/tue_sy-thang" target="_blank" rel="noopener">sa625/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 625 - T99 0175a18–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa625/vi/tue_sy-thang" target="_blank" rel="noopener">sa625/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，婆醯迦比丘聞佛說法教誡已，歡喜隨喜，作禮而去。獨一靜處，專精思惟，不放逸住，乃至不受後有。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bà ê ca Tỳ-kheo văn Phật thuyết pháp giáo giới dĩ, hoan hỷ tùy hỷ, tác lễ nhi khứ. Độc nhất tĩnh xử, chuyên tinh tư duy, bất phóng dật trú, nãi chí bất thọ hậu hữu.</p>
 <p class="viet">Sau khi Tỳ-kheo Bà-hê-ca nghe Phật nói pháp, chỉ dạy xong, tùy hỷ hoan hỷ đảnh lễ lui ra. Sau đó một mình ở chỗ vắng, chuyên tinh tư duy, sống không buông lung… cho đến không còn tái sanh nữa.</p>
-<span class="kinh-cite">SA 625 - T99 0175a23–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa625/vi/tue_sy-thang" target="_blank" rel="noopener">sa625/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 625 - T99 0175a23–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa625/vi/tue_sy-thang" target="_blank" rel="noopener">sa625/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

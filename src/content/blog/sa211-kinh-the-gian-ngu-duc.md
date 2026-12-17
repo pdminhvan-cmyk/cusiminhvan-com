@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Xưa kia, khi Ta chưa thành Chánh giác, ở một mình nơi thanh vắng, thiền định tư duy, quán sát xem tự tâm phần nhiều hướng đến nơi nào? Tự tâm phần nhiều chạy theo năm công đức của dục quá khứ, phần ít chạy theo năm công đức của dục hiện tại, lại càng rất ít chạy theo đời vị lai. Khi Ta quán sát thấy tâm phần nhiều chạy theo năm dục quá khứ, bèn nỗ lực tìm phương tiện, tinh cần tự giữ gìn, không để chạy theo năm công đức của dục quá khứ nữa.</p>
-<span class="kinh-cite">SA 211 - T99 0053a27–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 211 - T99 0053a27–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tinh cần tự giữ - SA 211 ¶3-4</div><div class="kinh-body">
@@ -46,14 +46,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ngã dĩ thị tinh cần tự hộ cố, tiêm tiêm cận a-nậu-đa-la tam-miệu tam-bồ-đề. Nhữ đẳng chư Tỳ-kheo diệc phục đa trục quá khứ ngũ dục công đức, hiện tại, vị lai diệc phục vi thiểu, nhữ kim diệc đương dĩ tâm đa trục quá khứ ngũ dục công đức cố, tăng gia tự hộ, diệc đương bất cửu đắc tận chư lậu, vô lậu tâm giải thoát, tuệ giải thoát, hiện pháp tự tri tác chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’</p>
 <p class="viet">“Do tinh cần tự giữ, nên Ta dần dần tiếp cận được Vô thượng Chánh đẳng Chánh giác.</p>
 <p class="viet">“Này các Tỳ-kheo, các ông cũng phần nhiều chạy theo năm công đức của dục quá khứ, còn đối với hiện tại, vị lai thì lại cũng rất ít. Hiện tại, các ông cũng nên vì tâm phần nhiều chạy theo năm công đức của dục quá khứ đó, tăng cường tự phòng hộ, không bao lâu cũng sẽ chứng đắc lậu tận, vô lậu tâm giải thoát, tuệ giải thoát, ngay trong đời này tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
-<span class="kinh-cite">SA 211 - T99 0053b03–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 211 - T99 0053b03–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giác tri sáu nhập xứ - SA 211 ¶5</div><div class="kinh-body">
 <p class="han">「所以者何？眼見色因緣生內受，若苦、若樂、不苦不樂。耳、鼻、舌、身、意法因緣生內受，若苦、若樂、不苦不樂。是故，比丘！於彼入處當覺知，若眼滅，色想則離。耳、鼻、舌、身、意滅，法想則離。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Sở dĩ giả hà? Nhãn kiến sắc nhân duyên sanh nội thọ, nhược khổ, nhược lạc, bất khổ bất lạc. Nhĩ, tỵ, thiệt, thân, ý pháp nhân duyên sanh nội thọ, nhược khổ, nhược lạc, bất khổ bất lạc. Thị cố, Tỳ-kheo! Ư bỉ nhập xử đương giác tri, nhược nhãn diệt, sắc tưởng tắc ly. Nhĩ, tỵ, thiệt, thân, ý diệt, pháp tưởng tắc ly.”</p>
 <p class="viet">Vì sao? Vì mắt thấy sắc làm nhân duyên sanh ra nội cảm thọ, hoặc khổ, hoặc vui, hoặc không khổ không vui; tai, mũi, lưỡi, thân, ý tiếp xúc với pháp làm nhân duyên sanh ra nội cảm thọ, hoặc khổ, hoặc vui, hoặc không khổ không vui. Cho nên, các Tỳ-kheo, đối với những nhập xứ này cần phải giác tri, khi mắt kia diệt, sắc tưởng sẽ lìa; tai, mũi, lưỡi, thân, ý diệt thì pháp tưởng sẽ lìa.”</p>
-<span class="kinh-cite">SA 211 - T99 0053b09–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 211 - T99 0053b09–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo tìm đến A-nan - SA 211 ¶6-12</div><div class="kinh-body">
@@ -65,14 +65,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Họ lại nghĩ: ‘Chỉ có Tôn giả A-nan, luôn luôn hầu Đức Thế Tôn, thường được Thế Tôn và các vị phạm hạnh có trí khen ngợi. Chỉ có Tôn giả A-nan mới có thể vì chúng ta diễn nói lại nghĩa pháp đã được Đức Thế Tôn nói gọn đó. Nay, chúng ta cùng nhau đến chỗ Tôn giả A-nan hỏi về ý nghĩa quan trọng của chúng và theo những gì Tôn giả A-nan nói tất cả chúng ta sẽ phụng hành.’”</p>
 <p class="viet">Bấy giờ, số đông chúng Tỳ-kheo, đi đến chỗ Tôn giả A-nan, cùng nhau thăm hỏi rồi ngồi qua một bên, bạch Tôn giả A-nan:</p>
 <p class="viet">“Tôn giả, nên biết cho, Đức Thế Tôn vì chúng tôi đã nói gọn pháp yếu, (chi tiết như đã nói ở trên), xin Tôn giả vì chúng tôi nói đầy đủ nghĩa của chúng.”</p>
-<span class="kinh-cite">SA 211 - T99 0053b14–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 211 - T99 0053b14–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan giải rộng - SA 211 ¶13</div><div class="kinh-body">
 <p class="han">尊者阿難語諸比丘：「諦聽，善思，於世尊略說法中，當為汝等廣說其義，世尊略說者，即是滅六入處有餘之說，故言：『眼處滅，色想則離；耳、鼻、舌、身、意入處滅，法想則離。』世尊略說此法已，入室坐禪，我今已為汝等分別說義。」</p>
 <p class="viet">Tôn giả A-nan nói với các Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, tôi sẽ vì các thầy mà nói về pháp đã được Đức Thế Tôn nói gọn một cách đầy đủ nghĩa của chúng. Đức Thế Tôn đã nói tóm gọn chỉ cho việc diệt sáu nhập xứ, còn những điều khác sẽ nói là nhãn xứ diệt thì sắc tưởng sẽ lìa; và tai, mũi, lưỡi, thân, ý nhập xứ diệt, thì pháp tưởng sẽ lìa. Đức Thế Tôn nói gọn pháp này xong vào thất thiền định. Nay tôi đã vì các ông phân tích nghĩa này.”</p>
-<span class="kinh-cite">SA 211 - T99 0053b29–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 211 - T99 0053b29–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">尊者阿難說此義已，諸比丘聞其所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan thuyết thử nghĩa dĩ, chư Tỳ-kheo văn kỳ sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôn giả A-nan nói nghĩa này xong, các Tỳ-kheo nghe những gì Tôn giả đã nói, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 211 - T99 0053c05–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 211 - T99 0053c05–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa211/vi/tue_sy-thang" target="_blank" rel="noopener">sa211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

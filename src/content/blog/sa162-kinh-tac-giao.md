@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Làm, bảo làm, đoạn mạng, bảo đoạn mạng, nấu, bảo nấu; giết, bảo giết, sát hại chúng sanh; trộm của người; hành tà dâm; biết mà nói dối; uống rượu; khoét tường, bẻ khóa, cướp đoạt; đón đường, phá làng xóm, hại thành ấp, dùng kiếm cực bén chém, chặt, cắt chất thành đống thịt lớn; học tập như vậy, làm như vậy, chẳng phải là nhân duyên ác, cũng chẳng phải chiêu mời quả báo ác. Đi về phía Nam sông Hằng, sát hại. Đi đến phía Bắc sông Hằng mở đại hội cúng tế; làm như vậy, chẳng phải là nhân duyên phước hay là ác và cũng chẳng phải là chiêu mời quả báo phước hay là ác; bố thí, tự chế ngự, hộ trì, hành lợi, đồng lợi, những việc làm ở đây cũng chẳng phải là làm phước’?”</p>
-<span class="kinh-cite">SA 162 - T99 0044c01–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa162/vi/tue_sy-thang" target="_blank" rel="noopener">sa162/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 162 - T99 0044c01–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa162/vi/tue_sy-thang" target="_blank" rel="noopener">sa162/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 162 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp.(…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 162 - T99 0044c10–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa162/vi/tue_sy-thang" target="_blank" rel="noopener">sa162/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 162 - T99 0044c10–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa162/vi/tue_sy-thang" target="_blank" rel="noopener">sa162/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

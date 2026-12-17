@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như cái thang có bốn bậc đưa lên điện đường. Nếu có người nói: ‘Không cần nhờ vào bậc ban đầu mà lên ngay bậc thứ hai, bậc thứ ba, bậc thứ tư là lên được diện đường,’ thì không thể có được. Cũng vậy A-nan, nếu đối với Khổ Thánh đế chưa hiện quán mà đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế muốn hiện quán,’ điều này không thể có được. Vì sao? Vì nếu đối với Khổ Thánh đế chưa hiện quán mà đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế muốn hiện quán thì không thể có được.</p>
 <p class="viet">“Này A-nan, như cái thang có bốn bậc đưa lên điện đường, nếu có người nói: ‘Phải do bậc đầu tiên, sau đó mới lên bậc thứ hai, thứ ba, thứ tư rồi lên tới điện đường,’ nói như vậy mới đúng. Vì sao? Vì phải do vào bậc đầu tiên, tuần tự lên bậc thứ hai, thứ ba, thứ tư rồi mới tới điện đường, thì điều này có thể có được. Cũng vậy, A-nan đối với Khổ Thánh đế đã hiện quán rồi, tuần tự đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế có thể hiện quán;’ điều này có thể có được.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 437 - T99 0113b03–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa437/vi/tue_sy-thang" target="_blank" rel="noopener">sa437/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 437 - T99 0113b03–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa437/vi/tue_sy-thang" target="_blank" rel="noopener">sa437/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA441 - Kinh Thổ (<span class="han">土等</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những chúng sanh mà biết như thật Khổ Thánh đế, biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế cũng ít như hòn đất Ta đang cầm ở trong tay. Những chúng sanh mà không biết như thật khổ Thánh đế, không biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, nhiều hơn đất ở núi chúa Tuyết. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như núi chúa Tuyết. Cũng vậy các ví dụ về núi Ni-dân-đà-la, Tỳ-na-đa-ca, Mã-nhĩ, Thiện kiến, Khư-đề-la-ca, Y-sa-đà-la, Du-kiền-đà-la, Tu-di sơn vương và đất đai trên đại địa cũng lại như vậy. Như dụ trái lê, cũng vậy các ví dụ trái A-ma-lặc-ca, Bạt-đà-la, Ca-la-ca, quả đậu, cho đến ví dụ tép tỏi cũng nói như vậy.</p>
-<span class="kinh-cite">SA 441 - T99 0114a02–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa441/vi/tue_sy-thang" target="_blank" rel="noopener">sa441/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 441 - T99 0114a02–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa441/vi/tue_sy-thang" target="_blank" rel="noopener">sa441/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA443 - Kinh Tứ Thánh Đế Dĩ Sanh (<span class="han">四聖諦當生來生</span>)
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Trước kia, khi Ta chưa nghe pháp, đã có được chánh tư duy rằng, ‘Đây là Khổ Thánh đế’, chánh kiến đã phát sanh; ‘Đây là Khổ tập Thánh đế, đây là Khổ diệt Thánh đế, đây là Khổ diệt đạo tích Thánh đế’, chánh kiến đã phát sanh.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh nói về đã sanh. Cũng vậy, đang sanh, sẽ sanh; kinh nói về khởi, tập, cận (gần), tu, tu nhiều, xúc, tác chứng cũng như vậy.</p>
-<span class="kinh-cite">SA 443 - T99 0114c21–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa443/vi/tue_sy-thang" target="_blank" rel="noopener">sa443/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 443 - T99 0114c21–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa443/vi/tue_sy-thang" target="_blank" rel="noopener">sa443/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA444 - Kinh Nhãn Dược Hoàn (<span class="han">眼藥丸</span>)
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Như viên thuốc chữa mắt, rộng sâu một do tuần. Nếu có người nào lấy viên thuốc này đặt vào trong mỗi mỗi giới, có thể khiến cho hết nhanh chóng, nhưng đối với các giới kia cũng không thể cùng biên tế của nó được. Nên biết, số lượng các giới nhiều đến vô lượng. Cho nên, Tỳ-kheo, hãy học giới loại thiện. Đối với chủng loại sai biệt của giới thiện, hãy học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 444 - T99 0114c28–0115a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa444/vi/tue_sy-thang" target="_blank" rel="noopener">sa444/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 444 - T99 0114c28–0115a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa444/vi/tue_sy-thang" target="_blank" rel="noopener">sa444/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA445 - Kinh Bỉ Tâm (<span class="han">鄙心</span>)
@@ -96,7 +96,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà thuộc nước Xá-vệ, thì bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Thế nào là chúng sanh thường tụ hội cảnh giới? Khi chúng sanh hành tâm bất thiện thì cùng tụ hội với cảnh giới bất thiện. Khi tâm hành thiện thì cùng tụ hội với giới thiện. Thiện tâm đi cùng với thiện giới. Thắng tâm đi cùng thắng giới. Tâm hèn cùng đi với giới hèn. Cho nên, Tỳ-kheo, hãy học như vậy, chủng loại sai biệt của giới thiện.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 445 - T99 0115a06–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa445/vi/tue_sy-thang" target="_blank" rel="noopener">sa445/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 445 - T99 0115a06–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa445/vi/tue_sy-thang" target="_blank" rel="noopener">sa445/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA446 - Kinh Kệ (1) (<span class="han">偈</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Biếng nhác cũng như vậy.<br>Nên lìa xa biếng nhác;<br>Siêng năng hạng thấp hèn.</p>
 <p class="viet">Hiền thánh không giải đãi;<br>An trụ nơi viễn ly,<br>Thiền tinh tấn ân cần,<br>Vượt qua dòng sanh tử.</p>
 <p class="viet">Như sơn gặp lụa trắng;<br>Lửa gặp gió cháy bừng,<br>Ngọc và sữa cùng sắc;<br>Chúng sanh cùng theo giới,<br>Tương tợ thì hòa hợp,<br>Tăng trưởng cũng như vậy.</p>
-<span class="kinh-cite">SA 446 - T99 0115a13–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa446/vi/tue_sy-thang" target="_blank" rel="noopener">sa446/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 446 - T99 0115a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa446/vi/tue_sy-thang" target="_blank" rel="noopener">sa446/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA448 - Kinh Kệ (2) (<span class="han">偈</span>)
@@ -128,7 +128,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Biếng nhác cũng như vậy.<br>Nên lìa xa biếng nhác;<br>Siêng năng hạng thấp hèn.</p>
 <p class="viet">Hiền thánh không giải đãi;<br>An trụ nơi viễn ly,<br>Thiền tinh tấn ân cần,<br>Vượt qua dòng sanh tử.</p>
 <p class="viet">Như sơn gặp lụa trắng;<br>Lửa gặp gió cháy bừng,<br>Ngọc và sữa cùng sắc;<br>Chúng sanh lùng theo giới,<br>Tương tợ thì hòa hợp,<br>Tăng trưởng cũng như vậy.</p>
-<span class="kinh-cite">SA 448 - T99 0115b25–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa448/vi/tue_sy-thang" target="_blank" rel="noopener">sa448/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 448 - T99 0115b25–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa448/vi/tue_sy-thang" target="_blank" rel="noopener">sa448/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA452 - Kinh Xúc (1) (<span class="han">觸</span>)
@@ -143,7 +143,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là do duyên các chủng loại sai biệt giới nên sanh ra các chủng loại sai biệt xúc… cho đến, thế nào là do duyên các chủng loại sai biệt của thọ nên sanh ra các chủng loại sai biệt của ái? Do duyên nhãn giới nên sanh ra nhãn xúc. Do duyên nhãn xúc nên sanh ra nhãn thọ. Do duyên nhãn thọ nên sanh ra nhãn ái. Cũng vậy, đối với nhĩ, tỷ, thiệt, thân, ý, giới làm duyên nên sanh ra ý xúc. Do duyên ý xúc nên sanh ra ý thọ. Do duyên ý thọ sanh ra ý ái.</p>
 <p class="viet">“Này các Tỳ-kheo, không phải do duyên các chủng loại sai biệt của ái nên sanh ra các chủng loại sai biệt của thọ. Không phải do duyên các chủng loại sai biệt của thọ nên sanh ra các chủng loại sai biệt của xúc. Không phải do duyên các chủng loại sai biệt của xúc nên sanh ra các chủng loại sai biệt của giới. Chính là do duyên các chủng loại sai biệt của giới nên sanh ra các chủng loại sai biệt của xúc. Do duyên các chủng loại sai biệt của xúc nên sanh ra các chủng loại sai biệt của thọ. Do duyên các chủng loại sai biệt của thọ nên sanh ra các chủng loại sai biệt của ái. Này các Tỳ-kheo, đó gọi là do duyên các chủng loại sai biệt của giới nên sanh ra các chủng loại sai biệt của xúc. Do duyên các chủng loại sai biệt của xúc nên sanh ra các chủng loại sai biệt của thọ. Do duyên các chủng loại sai biệt của thọ nên sanh ra các chủng loại sai biệt của ái.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 452 - T99 0116a06–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa452/vi/tue_sy-thang" target="_blank" rel="noopener">sa452/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 452 - T99 0116a06–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa452/vi/tue_sy-thang" target="_blank" rel="noopener">sa452/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA453 - Kinh Xúc (2) (<span class="han">受</span>)
@@ -157,7 +157,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là các chủng loại sai biệt giới? Mười tám giới: nhãn giới, sắc giới, nhãn thức giới,… cho đến, ý giới, pháp giới, ý thức giới. Đó gọi là các chủng loại sai biệt của giới.</p>
 <p class="viet">“Thế nào là do duyên các chủng loại sai biệt giới nên sanh ra các chủng loại sai biệt xúc; do duyên các chủng loại sai biệt xúc nên sanh ra các thọ; do duyên các chủng loại sai biệt thọ nên sanh ra các chủng loại sai biệt ái? Do duyên nhãn giới nên sanh ra nhãn xúc. Không phải do duyên nhãn xúc sanh ra nhãn giới, mà là duyên nhãn giới nên sanh ra nhãn xúc. Do duyên nhãn xúc nên sanh ra nhãn thọ. Không phải duyên nhãn thọ sanh ra nhãn xúc, mà là duyên nhãn xúc nên sanh ra nhãn thọ. Do duyên nhãn thọ nên sanh ra nhãn ái. Không phải duyên nhãn ái nên sanh ra nhãn thọ, mà là duyên nhãn thọ nên sanh ra nhãn ái. Cũng vậy, đối với nhĩ, tỷ, thiệt, thân, ý; duyên ý giới nên sanh ra ý xúc. Không phải duyên ý xúc sanh ra ý giới, mà là duyên ý giới nên sanh ra ý xúc. Do duyên ý xúc nên sanh ra ý thọ. Không phải duyên ý thọ sanh ra ý xúc, mà duyên ý xúc nên sanh ra ý thọ. Do duyên ý thọ nên sanh ra ý ái. Không phải duyên ý ái sanh ra ý thọ, mà duyên ý thọ nên sanh ra ý ái. Cho nên, Tỳ-kheo, không phải vì sanh các chủng loại sai biệt ái sanh ra các chủng loại sai biệt thọ. Không phải vì duyên các thọ sanh ra các xúc, cũng không phải vì duyên các xúc sanh ra các giới, mà chỉ có vì duyên các giới nên sanh ra các xúc. Do duyên các chủng loại sai biệt xúc nên sanh ra các chủng loại sai biệt thọ; vì duyên các chủng loại sai biệt thọ nên sanh ra các chủng loại sai biệt ái. Này Tỳ-kheo, đó gọi là nên khéo phân biệt các chủng loại sai biệt giới.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 453 - T99 0116a23–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa453/vi/tue_sy-thang" target="_blank" rel="noopener">sa453/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 453 - T99 0116a23–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa453/vi/tue_sy-thang" target="_blank" rel="noopener">sa453/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA454 - Kinh Tưởng (1) (<span class="han">想</span>)
@@ -172,7 +172,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là do duyên các chủng loại sai biệt giới nên sanh ra các chủng loại sai biệt xúc… cho đến, duyên các thứ nóng bức nên sanh ra các mong cầu? Do duyên nhãn giới nên sanh ra nhãn xúc; duyên nhãn xúc nên sanh ra nhãn thọ; duyên nhãn thọ nên sanh ra nhãn tưởng; duyên nhãn tưởng nên sanh ra nhãn dục; do duyên nhãn dục nên sanh ra nhãn giác; duyên nhãn giác nên sanh ra nhãn nhiệt; duyên nhãn nhiệt nên sanh ra nhãn cầu. Cũng vậy, đối với nhĩ, tỷ, thiệt, thân, ý; do duyên ý giới nên sanh ra ý xúc; duyên ý xúc nên sanh ra ý thọ; duyên ý thọ nên sanh ra ý tưởng; duyên ý tưởng nên sanh ra ý giác; duyên ý giác nên sanh ra ý nhiệt; do duyên ý nhiệt nên sanh ra ý cầu. Này Tỳ-kheo, đó gọi là do duyên các chủng loại sai biệt giới nên sanh ra các chủng loại sai biệt xúc… cho đến, duyên các thứ nhiệt sanh ra các thứ cầu.</p>
 <p class="viet">“Này Tỳ-kheo, không phải do duyên các thứ mong cầu nên sanh ra các thứ nhiệt. Không phải do duyên các nhiệt nên sanh ra các thứ giác. Không phải do duyên các thứ giác nên sanh ra các thứ tưởng. Không phải vì duyên các thứ tưởng nên sanh ra các thứ thọ. Không phải do duyên các thứ thọ nên sanh ra các thứ xúc. Cũng không phải vì duyên các thứ xúc nên sanh ra các thứ giới, mà chỉ có duyên các chủng loại sai biệt giới sanh các chủng loại sai biệt xúc;… cho đến, duyên các thứ nhiệt sanh ra các thứ mong cầu.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 454 - T99 0116b15–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa454/vi/tue_sy-thang" target="_blank" rel="noopener">sa454/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 454 - T99 0116b15–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa454/vi/tue_sy-thang" target="_blank" rel="noopener">sa454/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 "Ngọc và sữa cùng sắc": ta dễ giống những người mình hay ở gần. Chọn bạn cũng là chọn hướng cho tâm.

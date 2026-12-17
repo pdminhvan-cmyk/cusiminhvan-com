@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Con cúi xin chư tôn nhận lễ cúng dường, bữa ăn đạm bạc của con.”</p>
 <p class="viet">Khi ấy các Thượng tọa im lặng nhận lời. Trưởng giả biết các Thượng tọa đã im lặng nhận lời mời, vội vã đảnh lễ rồi lui. Về nhà, sửa soạn các thứ đồ ăn thức uống, trải chỗ ngồi. Sáng sớm, sai người đến báo đã đến giờ. Các Thượng tọa đều đắp y mang bát đến nhà trưởng giả, ngồi vào chỗ ngồi dọn sẵn. Trưởng giả cúi đầu đảnh lễ các Thượng tọa, rồi ngồi lui qua một bên thưa rằng:</p>
 <p class="viet">“Thưa các Thượng tọa, gọi là đa dạng giới. Vậy thế nào là đa dạng giới?”</p>
-<span class="kinh-cite">SA 569 - T99 0150c09–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 569 - T99 0150c09–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Thượng tọa im lặng - SA 569 ¶6-7</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa các Tôn giả, con muốn đáp câu hỏi của trưởng giả này.”</p>
 <p class="viet">Các Thượng tọa đáp:</p>
 <p class="viet">“Được.”</p>
-<span class="kinh-cite">SA 569 - T99 0150c20–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 569 - T99 0150c20–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lê-tê-đạt-đa đáp - SA 569 ¶8-9</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa Tôn giả, đa dạng giới; những gì là đa dạng giới?”</p>
 <p class="viet">Lê-tê-đạt-đa đáp:</p>
 <p class="viet">“Này trưởng giả, nhãn giới khác, sắc giới khác, nhãn thức giới khác; nhĩ giới khác, thanh giới khác, nhĩ thức giới khác; tỷ giới khác, hương giới khác, tỷ thức giới khác; thiệt giới khác, vị giới khác, thiệt thức giới khác; thân giới khác, xúc giới khác, thân thức giới khác; ý giới khác, pháp giới khác, ý thức giới khác. Như vậy, Trưởng giả, đó gọi là đa dạng giới.”</p>
-<span class="kinh-cite">SA 569 - T99 0150c23–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 569 - T99 0150c23–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Cúng dường và lời khen - SA 569 ¶10-12</div><div class="kinh-body">
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, trưởng giả Chất-đa-la đem các thứ thức ăn ngon lành, tinh khiết cúng dường. Sau khi chúng Tăng thọ thực, súc miệng, cất y bát xong, trưởng giả Chất-đa-la trải một chỗ ngồi thấp ở trước các Thượng tọa để nghe pháp.</p>
 <p class="viet">Các Thượng tọa vì trưởng giả nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, sau đó các Thượng tọa rời chỗ ngồi mà đi. Dọc đường các Thượng tọa nói với Lê-tê-đạt-đa:</p>
 <p class="viet">“Lành thay, lành thay! Tỳ-kheo Lê-tê-đạt-đa, ông thật khéo biện tài và nói rất đúng lúc. Nếu ở trường hợp khác, ông cũng nên ứng đáp như vậy.”</p>
-<span class="kinh-cite">SA 569 - T99 0150c29–0151a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 569 - T99 0150c29–0151a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸上座聞梨犀達多所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư thướng tọa văn lê tê đạt đa sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Các Thượng tọa sau khi nghe những lời của Lê-tê-đạt-đa, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 569 - T99 0151a07–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 569 - T99 0151a07–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa569/vi/tue_sy-thang" target="_blank" rel="noopener">sa569/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

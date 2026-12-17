@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly, thì bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ví như đất liền đều biến thành biển lớn, có một con rùa mù, sống vô lượng kiếp; trăm năm mới trồi đầu lên một lần. Trong biển có một khúc gỗ nổi, chỉ có một lỗ hổng, lênh đênh trên sóng nước theo gió trôi nổi Đông Tây. Con rùa mù một trăm năm mới trồi đầu lên một lần kia, sẽ gặp được cái lỗ hổng này không?”</p>
-<span class="kinh-cite">SA 406 - T99 0108c07–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 406 - T99 0108c07–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan: không thể gặp được - SA 406 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan bạch Phật: “Bất năng. Thế Tôn! Sở dĩ giả hà? Thử manh quy nhược chí hải đông, phù mộc tùy phong, hoặc chí hải tây, nam, bắc tứ duy vi nhiễu diệc nhĩ, bất tất tương đắc.”</p>
 <p class="viet">Tôn giả A-nan bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không thể được. Vì sao? Vì con rùa mù này, nếu đến biển phía Đông, thì khúc gỗ có thể theo gió, hoặc đến biển phía Tây, Nam, Bắc. Cũng vậy, bốn phía xung quanh không dễ gì gặp được.”</p>
-<span class="kinh-cite">SA 406 - T99 0108c10–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 406 - T99 0108c10–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Được thân người còn khó hơn - SA 406 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Manh quy phù mộc, tuy phục sai vi, hoặc phục tương đắc. Ngu si phàm phu phiêu lưu ngũ thú, tạm phục nhân thân, thậm nan ư bỉ. Sở dĩ giả hà? Bỉ chư chúng sanh bất hành kỳ nghĩa, bất hành pháp, bất hành thiện, bất hành chân thực, triển chuyển sát hại, cường giả lăng nhược, tạo vô lượng ác cố. Thị cố, Tỳ-kheo! Ư tứ thánh đế đương vị vô gian đẳng giả, đương cần phương tiện, khởi tăng thướng dục, học vô gian đẳng.”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Con rùa mù và khúc gỗ nổi tuy trái chiều nhau, nhưng có thể gặp được. Phàm phu ngu si phiêu lưu trong năm đường, tạm thời được thân người còn khó hơn việc trên. Vì sao? Vì những chúng sanh này không thực hành nghĩa này, không thực hành pháp, không thực hành điều lành, không thực hành chân thật, lần lượt sát hại lẫn nhau, kẻ mạnh lấn áp người yếu, tạo ra vô lượng điều ác. Cho nên, các Tỳ-kheo, đối với bốn Thánh đế nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 406 - T99 0108c13–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 406 - T99 0108c13–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 406 - T99 0108c19–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 406 - T99 0108c19–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa406/vi/tue_sy-thang" target="_blank" rel="noopener">sa406/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Ma-ha-nam, nếu Ưu-bà-tắc đủ có chánh tín và cũng xác lập cho người khác; tự mình giữ tịnh giới, cũng xác lập tịnh giới cho người khác; tự mình hành bố thí và dạy người hành bố thí; tự mình đến chùa tháp gặp các Sa-môn, cũng dạy người khác đến gặp các Sa-môn; tự mình chuyên cần nghe pháp, cũng dạy người nghe; tự mình thọ trì pháp và dạy người khác thọ trì; tự mình quán sát nghĩa dạy người quán sát; tự mình biết nghĩa lý sâu xa tùy thuận tu, hành pháp thứ, pháp hướng, cũng lại dạy người hiểu rõ nghĩa lý sâu xa, tùy thuận tu hành hướng đến pháp, thứ pháp. Này Ma-ha-nam, người nào thành tựu mười sáu pháp như vậy, được gọi là Ưu-bà-tắc có thể tự an ủy và làm người khác được an ủy.</p>
 <p class="viet">“Này Ma-ha-nam, nếu Ưu-bà-tắc nào thành tựu mười sáu pháp như vậy, thì tất cả người trong các chúng Bà-la-môn, chúng Sát-lợi, chúng Trưởng giả, chúng Sa-môn đều đến chỗ họ. Ở trong các chúng này, oai đức của họ sáng chói. Giống như mặt trời, ánh sáng chiếu soi cả sáng, trưa, chiều. Cũng vậy, Ưu-bà-tắc nào thành tựu mười sáu pháp, thì oai đức họ cũng tỏ rạng cả đầu, giữa và cuối. Như vậy, này Ma-ha-nam, nếu Ưu-bà-tắc nào thành tựu mười sáu pháp thì đó là một điều mà thế gian khó thành tựu được.”</p>
 <p class="viet">Phật nói kinh này xong, Ma-ha-nam dòng họ Thích nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 929 - T99 0237a01–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa929/vi/tue_sy-thang" target="_blank" rel="noopener">sa929/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 929 - T99 0237a01–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa929/vi/tue_sy-thang" target="_blank" rel="noopener">sa929/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA930 - Kinh Tự Sợ (<span class="han">自輕</span>)
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Ma-ha-nam:</p>
 <p class="viet">“Ma-ha-nam cũng như vậy, khi mạng chung không sanh đường dữ, cũng không chết dữ. Vì sao? Vì ông đã lâu dài tu tập niệm Phật, niệm Pháp, niệm Tỳ-kheo Tăng, nên sau khi mạng chung, thân này bị hỏa thiêu, hay bỏ ngoài nghĩa địa, bị gió táp, nắng thiêu lâu ngày thành tro bụi, nhưng vì tâm ý thức đã lâu dài từ trước được huân tập bởi chánh tín, bởi tịnh giới, bố thí, đa văn, trí tuệ, nên thần thức sẽ hướng lên cõi an lạc, đời sau sanh về cõi trời.”</p>
 <p class="viet">Sau khi Ma-ha-nam nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 930 - T99 0237b22–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa930/vi/tue_sy-thang" target="_blank" rel="noopener">sa930/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 930 - T99 0237b22–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa930/vi/tue_sy-thang" target="_blank" rel="noopener">sa930/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đông đúc. Lời đáp của Phật không hứa hẹn phép lạ, mà nhấn vào thói quen: tâm được nuôi dưỡng mỗi ngày sẽ tự nghiêng về hướng ấy.
@@ -95,7 +95,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <p class="viet">“Cũng vậy, Ma-ha-nam, căn cứ vào năm pháp này, tu sáu niệm xứ. Những gì là sáu? Ma-ha-nam, niệm Như Lai, nên niệm như vầy: Như Lai, Ứng Cúng, Chánh Đẳng, Chánh Giác… cho đến Phật, Thế Tôn. Nên niệm Pháp, niệm Tăng, niệm Giới, niệm Thí, niệm Thiên sự… cho đến tự thực hành, đạt trí tuệ.</p>
 <p class="viet">“Cũng vậy, Ma-ha-nam, Thánh đệ tử thành tựu mười một pháp, thì sự học trọn không bại hoại, có khả năng tri kiến, có khả năng quyết định, trụ cửa cam lộ, gần vị giải thoát, chứ không thể tất cả cùng lúc chóng đắc cam lộ Niết-bàn. Ví như gà ấp trứng, năm hoặc mười trứng, tùy thời ấp nghỉ, thương yêu bảo vệ chăm sóc; cho dù khoảng giữa lại bỏ bê, cũng còn có thể dùng móng hoặc mỏ để mổ vỡ trứng cho gà con chui ra. Vì sao? Vì gà mẹ lúc ban đầu đã biết tùy thời ấp ủ hay nghỉ ngơi, khéo thương yêu bảo vệ. Cũng vậy, Thánh đệ tử thành tựu mười một pháp, là trụ nơi sự học trọn không bại hoại… không thể tất cả cùng lúc chóng đắc cam lộ Niết-bàn.”</p>
 <p class="viet">Phật nói kinh này xong, Ma-ha-nam dòng họ Thích nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ rồi lui.</p>
-<span class="kinh-cite">SA 932 - T99 0238b11–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa932/vi/tue_sy-thang" target="_blank" rel="noopener">sa932/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 932 - T99 0238b11–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa932/vi/tue_sy-thang" target="_blank" rel="noopener">sa932/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA933 - Kinh Mười Một Pháp (2) (<span class="han">十二</span>)
@@ -109,7 +109,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <p class="viet">Phật bảo Ma-ha-nam:</p>
 <p class="viet">“Dù có gặp hay chẳng gặp Như Lai và có gặp, hay chẳng gặp các Tỳ-kheo quen biết, ông lúc nào cũng vẫn phải siêng năng tu sáu pháp. Những gì là sáu pháp? Chánh tín là gốc; giới, thí, văn, không, tuệ là căn bản, chứ không phải không trí tuệ. Cho nên, Ma-ha-nam, căn cứ vào sáu pháp này, mà nỗ lực tu tập tăng thượng sáu tùy niệm: Từ niệm Như Lai sự… cho đến niệm Thiên. Thành tựu được mười hai niệm này, Thánh đệ tử đó giảm bớt các điều ác, không còn tăng trưởng và bị tiêu diệt không khởi nữa; lìa trần cấu, không tăng trần cấu; lìa bỏ không bám giữ, vì không bám giữ nên không dính mắc; vì không dính mắc nên tự chứng Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, nhũng việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.”</p>
 <p class="viet">Phật nói kinh này xong, Ma-ha-nam dòng họ Thích nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy đảnh lễ rồi lui.</p>
-<span class="kinh-cite">SA 933 - T99 0238c10–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa933/vi/tue_sy-thang" target="_blank" rel="noopener">sa933/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 933 - T99 0238c10–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa933/vi/tue_sy-thang" target="_blank" rel="noopener">sa933/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA934 - Kinh Giải Thoát (<span class="han">解脫</span>)
@@ -136,7 +136,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Những người họ Thích ở Ca-tỳ-la-vệ sẽ nhanh chóng được lợi tốt, bằng tuệ nhãn của Hiền thánh có thể thâm nhập vào pháp Phật sâu xa.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 934 - T99 0239a01–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa934/vi/tue_sy-thang" target="_blank" rel="noopener">sa934/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 934 - T99 0239a01–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa934/vi/tue_sy-thang" target="_blank" rel="noopener">sa934/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA935 - Kinh Sa-đà (<span class="han">含羅</span>)
@@ -163,7 +163,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <p class="viet">Phật bảo Ma-ha-nam:</p>
 <p class="viet">“Cho nên phải biết Tu-đà-hoàn thành tựu bốn pháp: Là đối với Phật, đối với Pháp, đối với Tăng có lòng tin thanh tịnh bất hoại và thành tựu Thánh giới và nên thọ trì như vậy.”</p>
 <p class="viet">Sau khi Ma-ha-nam họ Thích nghe những gì Phật đã dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy đảnh lễ rồi lui.</p>
-<span class="kinh-cite">SA 935 - T99 0239b13–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa935/vi/tue_sy-thang" target="_blank" rel="noopener">sa935/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 935 - T99 0239b13–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa935/vi/tue_sy-thang" target="_blank" rel="noopener">sa935/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA936 - Kinh Người Họ Thích Uống Rượu (<span class="han">麤手</span>)
@@ -187,7 +187,7 @@ Nỗi sợ của Ma-ha-nam rất gần với người sống ở thành phố đ
 <p class="viet">“Ma-ha-nam, ví như cây kiên cố này, đối với những gì Ta đã nói mà có thể hiểu nghĩa thì thật không có việc này; nếu nó có thể hiểu thì Ta cũng thọ ký, huống chi Bách Thủ họ Thích mà Ta không thọ ký đắc Tu-đà-hoàn.</p>
 <p class="viet">“Này Ma-ha-nam, Bách Thủ họ Thích lúc sắp chết, nhờ thọ trì tịnh giới, bỏ uống rượu nên sau khi mạnh chung Ta ký thuyết ông đắc Tu-đà-hoàn,… cho đến cứu cánh thoát khổ.”</p>
 <p class="viet">Ma-ha-nam họ Thích nghe những gì Phật nói, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy đảnh lễ rồi lui.</p>
-<span class="kinh-cite">SA 936 - T99 0239c22–0240b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa936/vi/tue_sy-thang" target="_blank" rel="noopener">sa936/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 936 - T99 0239c22–0240b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa936/vi/tue_sy-thang" target="_blank" rel="noopener">sa936/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú: bản Việt gọi người này là "Bách Thủ", bản Hán ghi 麤手 (Thô Thủ); kinh Pāḷi tương đương gọi là Sarakāni. Bài giữ nguyên văn bản Việt.
@@ -210,7 +210,7 @@ Ghi chú: bản Việt gọi người này là "Bách Thủ", bản Hán ghi 麤
 <p class="viet">“Bạch Thế Tôn, vô thường.”</p>
 <p class="viet">“… Thánh đệ tử đối với năm thọ ấm quán sát chẳng phải ngã, chẳng phải ngã sở, đối với tất cả pháp thế gian đều không chấp thủ, vì không chấp thủ nên không dính mắc, việc cần làm đã làm xong, tự biết không còn thọ thân sau.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 939 - T99 0241a19–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa939/vi/tue_sy-thang" target="_blank" rel="noopener">sa939/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 939 - T99 0241a19–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa939/vi/tue_sy-thang" target="_blank" rel="noopener">sa939/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành. Thời, hữu tôn giả danh viết tịnh thiên, tại bỉnh đề ha quốc nhân gian du hành, chí di hy la thành Am-la viên trung. Thời, tôn giả tịnh thiên thần triều trước y trì bát, nhập di hy la thành khất thực. Thứ đệ khất thực, đáo tự bản gia. Thời, tịnh thiên mẫu niên lão, tại trung đường trì thực tự hoả, cầu sanh phạn thiên, bất giác tôn giả tịnh thiên tại môn ngoại lập.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại thành Vương xá. Bấy giờ có Tôn giả tên là Tịnh Thiên, từ nước Tỳ-đề-ha du hành trong nhân gian đến trong vườn Am-la tại thành Di-hy-la. Sáng hôm ấy, Tôn giả Tịnh Thiên đắp y mang bát vào thành Di-hy-la khất thực, theo thứ tự khất thực, đi lần đến nhà cũ.</p>
-<span class="kinh-cite">SA 99 - T99 0027c01–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa99/vi/tue_sy-thang" target="_blank" rel="noopener">sa99/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 99 - T99 0027c01–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa99/vi/tue_sy-thang" target="_blank" rel="noopener">sa99/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiên vương nói kệ với mẹ Tịnh Thiên - SA 99 ¶2-10</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nên dự lập hòn đảo,<br>Khiến vị lai an lạc.<br>Bà xem ẩn sĩ này,<br>Đã qua dòng biển khổ.</p>
 <p class="viet">Cho nên hãy tín tâm,<br>Kịp thời cúng dường nhanh;<br>Nên dự lập hòn đảo,<br>Khiến vị lai an lạc.</p>
 <p class="viet">Thiên vương Tỳ-sa-môn,<br>Chỉ bày, bỏ thờ lửa.</p>
-<span class="kinh-cite">SA 99 - T99 0027c05–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa99/vi/tue_sy-thang" target="_blank" rel="noopener">sa99/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 99 - T99 0027c05–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa99/vi/tue_sy-thang" target="_blank" rel="noopener">sa99/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，尊者淨天即為其母種種說法，示、教、照、喜已，復道而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả tịnh thiên tức vi kỳ mẫu chủng chủng thuyết pháp, thị, giáo, chiếu, hỷ dĩ, phục đạo nhi khứ.</p>
 <p class="viet">Bấy giờ, Tôn giả Tịnh Thiên vì mẹ mình mà nói pháp bằng nhiều cách, soi sáng chỉ bày, làm cho an vui, rồi trở ra đường mà đi.</p>
-<span class="kinh-cite">SA 99 - T99 0027c29–0028a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa99/vi/tue_sy-thang" target="_blank" rel="noopener">sa99/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 99 - T99 0027c29–0028a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa99/vi/tue_sy-thang" target="_blank" rel="noopener">sa99/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

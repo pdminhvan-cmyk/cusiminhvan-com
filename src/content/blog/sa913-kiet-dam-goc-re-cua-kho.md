@@ -41,7 +41,7 @@ Kinh mở đầu khi thôn trưởng Kiệt-đàm nghe tin Phật đến gần l
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật du hành giữa những người Lực sĩ, đến ở rừng Anh vũ Diêm-phù, trú xứ của Uất-bệ-la. Bấy giờ có thôn chủ Kiệt-đàm nghe tin Sa-môn Cù-đàm du hành giữa những người Lực sĩ, đến ở rừng Anh vũ Diêm-phù, trú xứ của Uất-bệ-la. Ngài nói về sự tập khởi của khổ và sự tiêu diệt của khổ hiện tại. Ông nghĩ: ‘Ta nên đến chỗ Sa-môn Cù-đàm kia. Nếu ta đến thì chắc Sa-môn Cù-đàm sẽ vì ta mà nói về sự tập khởi của khổ và sự tiêu diệt của khổ hiện tại.’ Sau đó ông liền đến thôn Uất-bệ-la và đến chỗ Phật, đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, tôi nghe Thế Tôn thường vì người nói về sự tập khởi của khổ và sự tiêu diệt của khổ hiện tại. Lành thay! Thế Tôn vì tôi nói về sự tập khởi của khổ và sự tiêu diệt của khổ hiện tại.”</p>
-<span class="kinh-cite">SA 913 - T99 0229c04–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 913 - T99 0229c04–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Khổ hiện tại do dục làm gốc
@@ -63,7 +63,7 @@ Phật không giảng lý thuyết mà đặt câu hỏi từ chính đời số
 <p class="viet">Phật bảo thôn trưởng:</p>
 <p class="viet">“Cho nên ông phải biết, mọi cái khổ của chúng sanh được phát sanh, tất cả chúng đều do từ dục làm gốc: dục phát sanh, dục tập khởi, dục hiện khởi, dục là nhân, dục là duyên mà sanh ra các thứ khổ.</p>
 <p class="viet">“Này thôn trưởng, ýù ông thế nào? Nếu ông cùng cha mẹ nuôi mà không gặp nhau, thì có sanh lòng tham dục thương nhớ không?”</p>
-<span class="kinh-cite">SA 913 - T99 0229c11–0230a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 913 - T99 0229c11–0230a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu trả lời của thôn trưởng rất thật: ta chỉ đau khi người gặp nạn là người ta có gắn bó. Khổ không nằm ở sự việc, mà ở sợi dây ái nối ta với sự việc.
@@ -88,7 +88,7 @@ Phật dùng tình cảm gần gũi nhất của thôn trưởng để làm rõ 
 <p class="viet">“Cho nên ông phải biết, nếu các chúng sanh có được cái khổ phát sanh, thì tất cả đều do ái dục làm gốc: dục phát sanh, dục tập khởi, dục hiện khởi, dục là nhân, dục là duyên mà sanh ra các thứ khổ.”</p>
 <p class="viet">Thôn trưởng nói:</p>
 <p class="viet">“Lạ thay! Thế Tôn đã khéo nói thí dụ về cha mẹ nuôi như vậy. Tôi có cha mẹ nuôi, nhưng sống tại nơi khác. Hằng ngày tôi sai người thăm hỏi, vấn an sức khỏe thế nào. Khi họ đi chưa về tôi đã lấy làm lo lắng khổ sở, huống chi là lại bị vô thường mà không lo lắng khổ đau sao được!”</p>
-<span class="kinh-cite">SA 913 - T99 0230a04–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 913 - T99 0230a04–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Hoa sen không dính nước
@@ -108,7 +108,7 @@ Phật kết lại bằng một nguyên tắc rõ ràng và một bài kệ:
 <p class="viet">Trong khi Phật nói pháp này, thôn trưởng Kiệt-đàm xa lìa trần cấu, được pháp nhãn tịnh, thấy pháp, đắc pháp, thâm nhập pháp, thoát khỏi mọi nghi hoặc, không nhờ vào người khác, không do người khác độ, được vô sở úy ở trong Chánh pháp luật; từ chỗ ngồi đứng dậy sửa lại y phục, chắp tay bạch Phật:</p>
 <p class="viet">“Con đã được độ, đã siêu việt, bạch Thế Tôn, từ hôm nay con xin nương về Phật, nương về Pháp, nương về Tăng Tỳ-kheo; suốt đời con làm Ưu-bà-tắc. Xin Ngài nhớ nghĩ gia hộ con.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, thôn trưởng Kiệt-đàm nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 913 - T99 0230a15–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 913 - T99 0230a15–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa913/vi/tue_sy-thang" target="_blank" rel="noopener">sa913/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài học không phải là "đừng thương ai cho khỏi khổ", mà là thấy rõ chỗ khổ bắt đầu. Thương mà không bám víu, như hoa sen ở trong nước mà không dính nước.

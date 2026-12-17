@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta nay trong đời này là Phật, Như Lai, Ứng Cúng, Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn, nói pháp tịch diệt, Niết-bàn, chánh hướng đúng Bồ-đề, khéo đến Đẳng chánh giác. Tức là, ‘Cái này có nên cái kia có, cái này khởi nên cái kia khởi, nghĩa là duyên vô minh có hành, duyên hành có thức… cho đến tập khởi thành thuần một khối khổ lớn; vô minh diệt thì hành diệt… cho đến thuần một khối khổ lớn diệt.’</p>
 <p class="viet">“Này các Tỳ-kheo, các ông chỗ khó được đã được, sanh chỗ có bậc Thánh, các căn đầy đủ… cho đến tập khởi thành thuần một khối khổ lớn và thuần một khối khổ lớn diệt. Cho nên các Tỳ-kheo phải học như vậy: Tự lợi, lợi tha, tự tha đều lợi; sự xuất gia như vậy, không ngu, không si, có quả, có lạc, có quả báo lạc. Và người cúng dường y phục, ẩm thực, ngọa cụ, thuốc men, chắc chắn sẽ được quả báo tốt, phước lớn và lợi ích rộng lớn. Các Tỳ-kheo nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 349 - T99 0098b07–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa349/vi/tue_sy-thang" target="_blank" rel="noopener">sa349/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 349 - T99 0098b07–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa349/vi/tue_sy-thang" target="_blank" rel="noopener">sa349/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA350 - Kinh Thánh Đệ Tử (<span class="han">聖第子</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Đa văn Thánh đệ tử không nên nghĩ rằng: ‘Vì cái gì có nên cái này có, vì cái gì khởi nên cái này khởi; vì cái gì không nên cái này không; vì cái gì diệt nên cái này diệt.’ Nhưng đa văn Thánh đệ tử nên biết rằng: ‘Vì cái này có nên cái kia có, cái này khởi nên cái kia khởi, tức là duyên vô minh nên có hành… cho đến tập khởi thành thuần một khối khổ lớn; vô minh diệt nên hành diệt… cho đến thuần một khối khổ lớn diệt.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 350 - T99 0098b23–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa350/vi/tue_sy-thang" target="_blank" rel="noopener">sa350/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 350 - T99 0098b23–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa350/vi/tue_sy-thang" target="_blank" rel="noopener">sa350/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA356 - Kinh Chủng Trí (<span class="han">種智</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có bốn mươi bốn thứ trí, hãy lắng nghe, khéo suy nghĩ, Ta sẽ vì các ông mà nói.</p>
 <p class="viet">“Bốn mươi bốn thứ trí là gì? Đó là trí về già chết, trí về sự tập khởi của già chết, trí về sự diệt tận của già chết, trí về con đường đưa đến sự diệt tận của già chết. Cũng vậy, đối với trí sanh, hữu, thủ, ái, thọ, xúc, lục nhập xứ, danh sắc, thức, hành; trí về sự tập khởi của hành, trí về sự diệt tận của hành, trí về con đường đưa đến sự diệt tận của hành. Đây gọi là bốn mươi bốn trí.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 356 - T99 0099c20–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa356/vi/tue_sy-thang" target="_blank" rel="noopener">sa356/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 356 - T99 0099c20–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa356/vi/tue_sy-thang" target="_blank" rel="noopener">sa356/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA362 - Kinh Đa Văn Đệ Tử (<span class="han">多聞</span>)
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
 <p class="viet">“Này các Tỳ-kheo, nếu có Tỳ-kheo nào nghe pháp già, bệnh, chết sanh nhàm tởm, ly dục, diệt tận, thì đó gọi là Tỳ-kheo đa văn. Cũng vậy, đối với sanh, hữu, thủ, ái, thọ, xúc, lục nhập xứ, danh sắc, thức, hành, sanh nhàm tởm, ly dục, diệt tận, thì đó gọi là Tỳ-kheo đa văn. Đó là Như Lai tuyên bố về Tỳ-kheo đa văn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 362 - T99 0100b23–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa362/vi/tue_sy-thang" target="_blank" rel="noopener">sa362/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 362 - T99 0100b23–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa362/vi/tue_sy-thang" target="_blank" rel="noopener">sa362/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đa văn theo kinh không đo bằng số sách đã đọc, mà bằng việc nghe xong có thay đổi được cách sống hay không.

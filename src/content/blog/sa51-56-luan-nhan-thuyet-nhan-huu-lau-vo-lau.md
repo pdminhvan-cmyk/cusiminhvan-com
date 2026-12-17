@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nay Ta sẽ vì các ông nói pháp hoại và bất hoại. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
 <p class="viet">“Này các Tỳ-kheo, sắc là pháp hoại. Sắc kia diệt, Niết-bàn là pháp bất hoại. Thọ, tưởng, hành, thức là pháp hoại. Thức kia diệt, Niết-bàn, là pháp bất hoại.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 51 - T99 0012b26–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa51/vi/tue_sy-thang" target="_blank" rel="noopener">sa51/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 51 - T99 0012b26–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa51/vi/tue_sy-thang" target="_blank" rel="noopener">sa51/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA52 - Kinh Uất-để-ca (<span class="han">鬱低迦</span>)
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">鬱低迦修多羅，如增一阿含經四法中說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Uất đê ca tu-đa-la, như tăng nhất A-hàm kinh tứ pháp trung thuyết.</p>
 <p class="viet">Như trong Tăng Nhất A-hàm, phẩm Bốn pháp.</p>
-<span class="kinh-cite">SA 52 - T99 0012c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa52/vi/tue_sy-thang" target="_blank" rel="noopener">sa52/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 52 - T99 0012c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa52/vi/tue_sy-thang" target="_blank" rel="noopener">sa52/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA53 - Kinh Bà-la-môn (<span class="han">婆羅門</span>)
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nên biết đúng thời.”</p>
 <p class="viet">Phật nói kinh này xong, các Bà-la-môn nghe những gì Đức Phật đã dạy, hoan hỷ tùy hỷ, lễ dưới chân rồi lui.</p>
-<span class="kinh-cite">SA 53 - T99 0012c05–0013a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa53/vi/tue_sy-thang" target="_blank" rel="noopener">sa53/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 53 - T99 0012c05–0013a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa53/vi/tue_sy-thang" target="_blank" rel="noopener">sa53/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu trả lời của Phật là một chuỗi duyên: không biết như thật thì ái lạc, ái sanh thủ, thủ sanh hữu, rồi sanh, lão tử. Cắt ở ái thì cả chuỗi dừng.
@@ -123,7 +123,7 @@ Câu trả lời của Phật là một chuỗi duyên: không biết như thậ
 <p class="viet">Bà-la-môn bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, ở đây là nói như pháp, như những gì Đức Phật đã nói, hiển bày, khai mở. Cũng như có người bị chìm xuống nước được cứu hộ, người bị tù tội được giải thoát ra, người lạc đường được chỉ nẻo đi, nơi tăm tối được đèn sáng. Hôm nay, Đức Thế Tôn khéo nói pháp thù thắng, cũng lại hiển bày, khai phát như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn Tỳ-ca-đa-lỗ-ca nghe những gì Đức Phật đã dạy, hoan hỷ tùy hỷ, liền từ chỗ ngồi đứng dậy lễ dưới chân rồi lui.</p>
-<span class="kinh-cite">SA 54 - T99 0013a18–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa54/vi/tue_sy-thang" target="_blank" rel="noopener">sa54/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 54 - T99 0013a18–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa54/vi/tue_sy-thang" target="_blank" rel="noopener">sa54/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời đoán chắc chắn "nói thành, ắt là thành" không đứng vững trước sự thật mọi thứ đều sanh diệt. Bà-la-môn tự nhận ra và ví lời Phật như đèn sáng nơi tăm tối.
@@ -142,7 +142,7 @@ Lời đoán chắc chắn "nói thành, ắt là thành" không đứng vững 
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Kệ tóm tắt:</p>
 <p class="viet">Hai tín, hai A-nan,<br>Pháp hoại, Uất-để-ca,<br>Bà-la và thế gian,<br>Trừ pháp lậu, vô lậu.</p>
-<span class="kinh-cite">SA 56 - T99 0013b25–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa56/vi/tue_sy-thang" target="_blank" rel="noopener">sa56/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 56 - T99 0013b25–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa56/vi/tue_sy-thang" target="_blank" rel="noopener">sa56/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

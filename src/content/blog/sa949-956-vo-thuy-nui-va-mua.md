@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Có thể nói. Này Tỳ-kheo, thí như núi đá lớn không bị vỡ, không bị lở sụt, vuông vức một do-tuần. Nếu có người nào dùng mảnh lụa ca-thi kiếp-bối, cứ một trăm năm phủi qua một lần; phủi không ngừng nghỉ. Núi đá mòn hết, nhưng kiếp vẫn còn chưa hết. Này Tỳ-kheo, kiếp kia dài lâu như vậy, cả đến trăm, ngàn, vạn, ức kiếp chịu các khổ não… cho đến các Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 949 - T99 0242c02–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa949/vi/tue_sy-thang" target="_blank" rel="noopener">sa949/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 949 - T99 0242c02–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa949/vi/tue_sy-thang" target="_blank" rel="noopener">sa949/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA950 - Kinh Quá Khứ (<span class="han">過去</span>)
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Có thể nói. Này Tỳ-kheo, thí như có người sống tới trăm tuổi. Buổi sáng nhớ lại ba trăm ngàn kiếp. Buổi trưa nhớ lại ba trăm ngàn kiếp. Buổi chiều nhớ lại ba trăm ngàn kiếp. Ngày nào cũng nhớ nghĩ đến số kiếp như vậy, cho đến trăm tuổi mạng chung, cũng không thể nhớ được biên tế của số kiếp. Tỳ-kheo nên biết vô lượng số kiếp quá khứ như vậy. Vô lượng số kiếp quá khứ, mãi mãi chịu khổ và xương chất thành núi, máu mủ chảy thành sông, trong các đường ác địa ngục, súc sanh, ngạ quỷ. Cũng vậy, Tỳ-kheo từ vô thỉ sanh tử mãi luân hồi, không biết biên tế tối sơ của khổ. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng’.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 950 - T99 0242c14–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa950/vi/tue_sy-thang" target="_blank" rel="noopener">sa950/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 950 - T99 0242c14–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa950/vi/tue_sy-thang" target="_blank" rel="noopener">sa950/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA951 - Kinh Không Có Một Nơi (<span class="han">無地方處</span>)
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử, mãi luân hồi, không biết biên tế tối sơ của khổ. Không có một nơi nào mà không sanh không chết. Như vậy, từ vô thỉ sanh tử mãi mãi không biết biên tế tối sơ của khổ. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 951 - T99 0242c29–0243a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa951/vi/tue_sy-thang" target="_blank" rel="noopener">sa951/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 951 - T99 0242c29–0243a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa951/vi/tue_sy-thang" target="_blank" rel="noopener">sa951/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA952 - Kinh Không Nơi Nào Không (<span class="han">無不是</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử, mãi luân hồi, không biết biên tế tối sơ của khổ. Không có một nơi nào mà không có cha mẹ, anh em, vợ con, quyến thuộc, thân thích, Sư trưởng. Cũng vậy, Tỳ-kheo, từ vô thỉ sanh tử mãi mãi luân hồi không biết biên tế tối sơ của khổ. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng’.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 952 - T99 0243a07–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa952/vi/tue_sy-thang" target="_blank" rel="noopener">sa952/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 952 - T99 0243a07–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa952/vi/tue_sy-thang" target="_blank" rel="noopener">sa952/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA953 - Kinh Bong Bóng Nước Mưa (<span class="han">麤雨諦雨</span>)
@@ -107,7 +107,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử, mãi luân hồi, không biết biên tế tối sơ của khổ. Thí như trời mưa lớn, bong bóng nước thoáng sanh thoáng diệt. Cũng vậy, chúng sanh bị vô minh che lấp, ái cột cổ mình, từ vô thỉ sanh tử, nên sự sanh, sự chết mãi mãi luân hồi, không biết biên tế tối sơ của khổ. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 953 - T99 0243a14–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa953/vi/tue_sy-thang" target="_blank" rel="noopener">sa953/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 953 - T99 0243a14–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa953/vi/tue_sy-thang" target="_blank" rel="noopener">sa953/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA954 - Kinh Cơn Mưa Trút (<span class="han">縛掃篲</span>)
@@ -120,7 +120,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử, mãi luân hồi, không biết biên tế tối sơ của khổ. Thí như trời mưa lớn tầm tã khắp nơi, cả Đông, Tây, Nam, Bắc không nơi nào là không mưa. Cũng như, phương Đông, phương Nam, phương Tây, phương Bắc. Trong vô lượng quốc độ, kiếp thành, kiếp hoại giống như trời mưa lớn, giọt mưa khắp nơi trong thiên hạ, không nơi nào là không mưa. Cũng vậy, từ vô thỉ sanh tử luân hồi mãi mãi, không biết biên tế tối sơ của khổ.</p>
 <p class="viet">“Thí như ném gậy lên không trung, hoặc đầu rơi xuống đất, hoặc là đuôi rơi xuống đất, hoặc khoảng giữa rơi xuống đất. Cũng vậy, từ vô thỉ sanh tử luân hồi mãi mãi, hoặc đọa vào địa ngục, hoặc đọa vào súc sanh, hoặc đọa vào ngạ quỷ. Sanh tử vô thỉ như vậy, luân chuyển mãi mãi. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 954 - T99 0243a22–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa954/vi/tue_sy-thang" target="_blank" rel="noopener">sa954/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 954 - T99 0243a22–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa954/vi/tue_sy-thang" target="_blank" rel="noopener">sa954/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA955 - Kinh Bánh Xe Năm Tiết (<span class="han">轉輪</span>)
@@ -132,7 +132,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử, luân hồi mãi mãi, không biết biên tế tối sơ của khổ. Này Tỳ-kheo, thí như, hoặc có người lăn bánh xe năm tiết, luôn luôn lăn không nghỉ. Cũng vậy, chúng sanh lăn bánh xe vào năm đường, hoặc rơi vào đường địa ngục, súc sanh, ngạ quỷ, cùng đường Trời, Người, lúc nào cũng lăn không dừng. Cũng vậy, vô thỉ sanh tử luân hồi mãi mãi, không biết biên tế tối sơ của khổ. Cho nên Tỳ-kheo, nên học như vầy: ‘Đoạn trừ các hữu, chớ cho tăng trưởng.’”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 955 - T99 0243b05–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa955/vi/tue_sy-thang" target="_blank" rel="noopener">sa955/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 955 - T99 0243b05–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa955/vi/tue_sy-thang" target="_blank" rel="noopener">sa955/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA956 - Kinh Tỳ-phú-la (<span class="han">毘富羅</span>)
@@ -153,7 +153,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tên núi đều hoại diệt,<br>Dân chúng cũng không còn.<br>Chư Phật Bát-niết-bàn,<br>Đã có gì cũng mất.</p>
 <p class="viet">Tất cả hành vô thường,<br>Chúng là pháp sanh diệt.<br>Có sanh thì có diệt,<br>Chỉ tịch diệt là vui.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 956 - T99 0243b14–0244a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa956/vi/tue_sy-thang" target="_blank" rel="noopener">sa956/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 956 - T99 0243b14–0244a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa956/vi/tue_sy-thang" target="_blank" rel="noopener">sa956/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ngọn núi trước mắt người nghe từng mang tên khác, từng có những thế hệ người leo lên đỉnh. Tất cả đều đã qua. Kinh dùng điều có thể thấy để nói điều khó thấy: mọi thứ mình tưởng bền vững đều thay đổi.

@@ -42,7 +42,7 @@ Kinh mở đầu bằng khung bốn loại người thiền:
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn loại thiền. Có loại thiền, tam-muội thiện, nhưng chẳng phải chánh thọ thiện; có loại thiền, chánh thọ thiện, nhưng chẳng phải tam-muội thiện; có loại thiền tam-muội thiện, mà chánh thọ cũng lại thiện; có loại thiền chẳng phải tam-muội thiện và cũng chẳng phải chánh thọ thiện.</p>
-<span class="kinh-cite">SA 883 - T99 0222c14–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 883 - T99 0222c14–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Trụ, khởi và thời
@@ -55,7 +55,7 @@ Khung bốn được áp dụng lần lượt cho việc an trụ, việc ra kh�
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, trụ tam-muội thiện, nhưng chẳng phải trụ chánh thọ thiện; có loại thiền, trụ chánh thọ thiện, nhưng chẳng phải trụ tam-muội thiện; có loại thiền, trụ tam-muội thiện, nhưng cũng trụ chánh thọ thiện; có loại thiền, chẳng phải trụ tam-muội thiện, mà cũng chẳng phải trụ chánh thọ thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, tam-muội khởi thiện, nhưng chẳng phải chánh thọ khởi thiện; có loại thiền, chánh thọ khởi thiện, nhưng chẳng phải tam-muội khởi thiện; có loại thiền, tam-muội khởi thiện và chánh thọ cũng khởi thiện; có loại thiền, chẳng phải tam-muội khởi thiện và cũng chẳng phải chánh thọ khởi thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, thiện đối với thời của tam-muội, nhưng không phải thiện đối với thời của chánh thọ thiện; có loại thiền, thiện đối với thời của chánh thọ thiện, nhưng không phải thiện đối với thời của tam-muội; có loại thiền, thiện đối với thời của tam-muội thiện, cũng thiện đối với thời của chánh thọ thiện; có loại thiền, chẳng phải thiện đối với thời của tam-muội, cũng chẳng phải thiện đối với thời của chánh thọ.</p>
-<span class="kinh-cite">SA 883 - T99 0222c17–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 883 - T99 0222c17–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Xả, nghinh, niệm
@@ -69,7 +69,7 @@ Các bộ bốn tiếp theo:
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, tam-muội nghinh thiện, nhưng chẳng phải chánh thọ nghinh thiện; có loại thiền, chánh thọ nghinh thiện, nhưng chẳng phải tam-muội nghinh cũng thiện; có loại thiền, tam-muội nghinh thiện, chánh thọ nghinh thiện; có loại thiền chẳng phải tam-muội nghinh thiện và cũng chẳng phải chánh thọ nghinh thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, tam-muội niệm thiện, nhưng chẳng phải chánh thọ niệm thiện; có loại thiền, chánh thọ niệm thiện, nhưng chẳng phải tam-muội niệm thiện; có loại thiền, tam-muội niệm thiện, chánh thọ niệm cũng thiện; có loại thiền, chẳng phải tam-muội niệm thiện, cũng chẳng phải chánh thọ niệm thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, tam-muội niệm bất niệm thiện, nhưng chẳng phải chánh thọ niệm bất niệm thiện; có loại thiền, chánh thọ niệm bất niệm thiện, nhưng chẳng phải tam-muội niệm bất niệm thiện; có loại thiền, tam-muội niệm bất niệm thiện, nhưng chánh thọ niệm bất niệm cũng thiện; có loại thiền, chẳng phải tam-muội niệm bất niệm thiện, cũng chẳng phải chánh thọ niệm bất niệm thiện.</p>
-<span class="kinh-cite">SA 883 - T99 0222c26–0223a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 883 - T99 0222c26–0223a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Dẫn, ác, phương tiện
@@ -82,7 +82,7 @@ Tiếp tục với ba khía cạnh khác:
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, tam-muội đến thì thiện, nhưng chẳng phải chánh thọ đến thì thiện; có loại thiền, chánh thọ đến thì thiện, nhưng tam-muội đến thì không thiện; có loại thiền, tam-muội đến thì thiện, chánh thọ đến thì cũng thiện; có loại thiền, chẳng phải tam-muội đến thiện và cũng chẳng phải chánh thọ đến thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền, tam-muội ác thì thiện, chánh thọ ác thì không thiện; có loại thiền, chánh thọ ác thì thiện, tam-muội ác thì không thiện; có loại thiền, tam-muội ác thì thiện, chánh thọ ác cũng thiện; có loại thiền, chẳng phải tam-muội ác thiện và cũng chẳng phải chánh thọ ác thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền tam-muội phương tiện thiện, nhưng chẳng phải chánh thọ phương tiện thiện; có loại thiền chánh thọ phương tiện thiện, nhưng chẳng phải tam-muội phương tiện thiện; có loại thiền tam-muội phương tiện thiện và chánh thọ cũng phương tiện thiện; có loại thiền chẳng phải tam-muội phương tiện thiện, mà cũng chẳng phải chánh thọ phương tiện thiện.</p>
-<span class="kinh-cite">SA 883 - T99 0223a11–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 883 - T99 0223a11–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Chỉ, cử, xả
@@ -96,7 +96,7 @@ Ba bộ cuối và lời kết kinh:
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền tam-muội cử thiện, nhưng chẳng phải chánh thọ cử thiện; có loại thiền chánh thọ cử thiện, nhưng chẳng phải tam-muội cử thiện; có loại thiền tam-muội cử thiện và chánh thọ cũng cử thiện; có loại thiền chẳng phải tam-muội cử thiện, mà cũng chẳng phải chánh thọ cử thiện.</p>
 <p class="viet">“Lại có bốn loại thiền nữa. Có loại thiền tam-muội xả thiện, nhưng chẳng phải chánh thọ xả thiện; có loại thiền chánh thọ xả thiện, nhưng chẳng phải tam-muội xả thiện; có loại thiền tam-muội xả thiện, thì chánh thọ cũng xả thiện; có loại thiền chẳng phải tam-muội xả thiện và cũng chẳng phải chánh thọ xả thiện.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 883 - T99 0223a21–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 883 - T99 0223a21–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa883/vi/tue_sy-thang" target="_blank" rel="noopener">sa883/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh khô và lặp, nhưng ý thì gần gũi: kỹ năng nào cũng có nhiều mặt. Như người chơi nhạc có thể thuộc bài mà chưa biết lúc nào nên dừng, người thiền cũng cần biết nhiều mặt của định chứ không chỉ "ngồi được lâu".

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo nọ đi đến chỗ Phật thưa hỏi những việc như trên, nhưng có những sự sai biệt như sau:</p>
 <p class="viet">“Cái gì sai sử theo sử mà chết theo sử, thì cái đó tăng các số. Nếu không sai sử theo sử mà chết theo sử, thì không tăng các số.”</p>
-<span class="kinh-cite">SA 16 - T99 0003b15–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa16/vi/tue_sy-thang" target="_blank" rel="noopener">sa16/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 16 - T99 0003b15–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa16/vi/tue_sy-thang" target="_blank" rel="noopener">sa16/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật hỏi cách hiểu rộng - SA 16 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Nhữ vân hà ư ngã lược thuyết pháp trung, quảng giải kỳ nghĩa?”</p>
 <p class="viet">Đức Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Đối với những pháp mà Ta đã nói tóm tắt, ngươi hiểu rộng nghĩa của nó như thế nào?”</p>
-<span class="kinh-cite">SA 16 - T99 0003b17–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa16/vi/tue_sy-thang" target="_blank" rel="noopener">sa16/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 16 - T99 0003b17–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa16/vi/tue_sy-thang" target="_blank" rel="noopener">sa16/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo giải rộng theo năm uẩn - SA 16 ¶4-9</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cũng vậy, thọ, tưởng, hành, thức không sai sử theo sử thì không chết theo sử. Nếu không sai sử theo sử mà chết theo sử, thì không tăng các số.</p>
 <p class="viet">“Bạch Đức Thế Tôn, trong những pháp đã được nói tóm tắt, con đã hiểu nghĩa rộng của nó như vậy.”</p>
 <p class="viet">Như trên và cho đến …‘đạt được A-la-hán, tâm được giải thoát’.</p>
-<span class="kinh-cite">SA 16 - T99 0003b18–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa16/vi/tue_sy-thang" target="_blank" rel="noopener">sa16/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 16 - T99 0003b18–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa16/vi/tue_sy-thang" target="_blank" rel="noopener">sa16/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

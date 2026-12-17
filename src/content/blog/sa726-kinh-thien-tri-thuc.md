@@ -40,14 +40,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Tôn giả ở một mình nơi vắng, thiền tịnh tư duy và nghĩ như vầy: ‘Một nửa phạm hạnh tức là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng.’</p>
 <p class="viet">Rồi Tôn giả từ thiền tịnh tỉnh giấc, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, Con ở một mình nơi vắng, thiền định tư duy và nghĩ như vầy: ‘Một nửa phạm hạnh này là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng’.”</p>
-<span class="kinh-cite">SA 726 - T99 0195b11–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 726 - T99 0195b11–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật: bạn tốt là toàn bộ phạm hạnh - SA 726 ¶5</div><div class="kinh-body">
 <p class="han">佛告阿難：「莫作是言：『半梵行者，謂善知識、善伴黨、善隨從，非惡知識、惡伴黨、惡隨從。』所以者何？純一滿靜，梵行清白，所謂善知識、善伴黨、善隨從，非惡知識、惡伴黨、惡隨從。我為善知識故，有眾生於我所取念覺分，依遠離、依無欲、依滅、向於捨。如是擇法覺分，精進、喜、猗、定、捨覺分，依遠離、依無欲、依滅、向於捨。以是故當知，阿難！純一滿靜，梵行清白，謂善知識、善伴黨、善隨從，非惡知識、非惡伴黨、非惡隨從。」</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Chớ nghĩ như vầy: ‘Một nửa phạm hạnh này là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng.’ Vì sao? Thuần nhất mãn tịnh, phạm hạnh thanh bạch, chính là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng. Vì Ta là thiện tri thức nên có chúng sanh ở nơi Ta mà tiếp nhận Niệm giác phần, y viễn ly, y vô dục, y tịch diệt, hướng đến xả. Cũng vậy, Trạch giác phần, Tinh tấn giác phần, Hỷ, Khinh an, Định và Xả giác phần, y viễn ly, y vô dục, y tịch diệt, hướng đến xả. Vì vậy cho nên, A-nan, thuần nhất mãn tịnh, phạm hạnh thanh bạch chính là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng.”</p>
-<span class="kinh-cite">SA 726 - T99 0195b18–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 726 - T99 0195b18–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 726 - T99 0195b27–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 726 - T99 0195b27–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

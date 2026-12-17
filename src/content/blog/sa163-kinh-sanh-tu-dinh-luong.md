@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Ở đây có mười bốn trăm ngàn cửa sanh, sáu mươi ngàn, sáu trăm; có năm nghiệp, ba nghiệp, hai nghiệp, một nghiệp, nửa nghiệp; sáu mươi hai đạo tích, sáu mươi hai nội kiếp, một trăm hai mươi Nê-lê, một trăm ba mươi căn, ba mươi sáu tham giới, bốn mươi chín ngàn loại rồng, bốn mươi chín ngàn loại kim sí điểu, bốn mươi chín ngàn loại ngoại đạo tà mạng, bốn mươi chín ngàn loại ngoại đạo xuất gia, bảy kiếp tưởng, bảy kiếp vô tưởng, bảy A-tu-la, bảy Tỳ-xá-giá, bảy trời, bảy người, bảy trăm biển, bảy mộng, bảy trăm mộng, bảy vực thẳm, bảy trăm vực thẳm, bảy giác, bảy trăm giác, sáu sanh, mười tăng tiến, tám đại sĩ địa. Ở trong tám vạn bốn ngàn đại kiếp này, hoặc ngu si, hoặc trí tuệ, qua lại từng trải, rồi mới cùng tận mé khổ. Ở đó không có Sa-môn, Bà-la-môn có thể nói như vầy: ‘Tôi luôn luôn giữ giới, nhận các khổ hạnh, tu các phạm hạnh; để nghiệp chưa chín mùi khiến được chín mùi, nghiệp đã chín mùi rồi thì buông bỏ.’ Tiến thoái, không thể biết. Ở đây, khổ và lạc là thường trụ, sống và chết có giới hạn nhất định. Giống như ống chỉ, ném vào giữa hư không từ từ rơi xuống dần, cho tới đất rồi dừng lại; việc sống chết có giới hạn nhất định, trong tám vạn bốn ngàn đại kiếp cũng như vậy.’”</p>
-<span class="kinh-cite">SA 163 - T99 0044c13–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa163/vi/tue_sy-thang" target="_blank" rel="noopener">sa163/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 163 - T99 0044c13–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa163/vi/tue_sy-thang" target="_blank" rel="noopener">sa163/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thỉnh Phật giảng - SA 163 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 163 - T99 0044c28–0045a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa163/vi/tue_sy-thang" target="_blank" rel="noopener">sa163/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 163 - T99 0044c28–0045a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa163/vi/tue_sy-thang" target="_blank" rel="noopener">sa163/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

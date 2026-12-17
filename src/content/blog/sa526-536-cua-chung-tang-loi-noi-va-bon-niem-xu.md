@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia ở chỗ Phật Ca-diếp, làm Tỳ-kheo tri sự. Có nhiều thí chủ đem dầu đến cúng cho các Tỳ-kheo. Bấy giờ, có nhiều khách Tỳ-kheo. Vị tri sự này không chia dầu đúng thời, đợi cho các Tỳ-kheo khách đi rồi mới chia. Vì tội này nên đọa vào địa ngục chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 526 - T99 0138a02–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa526/vi/tue_sy-thang" target="_blank" rel="noopener">sa526/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 526 - T99 0138a02–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa526/vi/tue_sy-thang" target="_blank" rel="noopener">sa526/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA527 - Kinh Đạo Thủ Thất Quả (<span class="han">盜取七果</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia trong pháp Phật Ca-diếp, làm Sa-đi giữ vườn trái của chúng Tăng, trộm bảy trái đem dâng cho Hòa thượng. Do tội ấy cho nên bị đọa vào địa ngục, chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông phải nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 527 - T99 0138a14–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa527/vi/tue_sy-thang" target="_blank" rel="noopener">sa527/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 527 - T99 0138a14–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa527/vi/tue_sy-thang" target="_blank" rel="noopener">sa527/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA528 - Kinh Đạo Thực Thạch Mật (<span class="han">盜食石蜜</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia làm Sa-di trong pháp Phật Ca-diếp, dùng búa cắt đường phèn cúng dường chúng Tăng; đường phèn dính trên lưỡi búa, lấy cắp ăn. Do tội ấy cho nên bị đọa vào địa ngục, chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông phải nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 528 - T99 0138a25–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa528/vi/tue_sy-thang" target="_blank" rel="noopener">sa528/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 528 - T99 0138a25–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa528/vi/tue_sy-thang" target="_blank" rel="noopener">sa528/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA529 - Kinh Đạo Thủ Nhị Bính (<span class="han">盜取二 餅</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia làm Sa-di trong pháp Phật Ca-diếp, đem bánh ngọt cúng dường chúng Tăng, cắp lấy hai cái bánh kẹp vào nách. Do tội ấy cho nên bị đọa vào địa ngục, chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông phải nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 529 - T99 0138b07–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa529/vi/tue_sy-thang" target="_blank" rel="noopener">sa529/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 529 - T99 0138b07–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa529/vi/tue_sy-thang" target="_blank" rel="noopener">sa529/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA531 - Kinh Giá Thừa Ngưu Xa (<span class="han">駕乘牛車</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, đánh xe bò để sanh sống. Vì tội này nên đọa vào địa ngục chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Tôn giả Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông cần nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 531 - T99 0138c02–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa531/vi/tue_sy-thang" target="_blank" rel="noopener">sa531/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 531 - T99 0138c02–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa531/vi/tue_sy-thang" target="_blank" rel="noopener">sa531/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA532 - Kinh Ma-ma-đế (<span class="han">呵責諸比丘</span>)
@@ -108,7 +108,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia làm Tỳ-kheo trong pháp Phật Ca-diếp, làm Ma-ma-đế, quở trách các Tỳ-kheo rằng: ‘Này các Trưởng lão, các ông nên đi khỏi chỗ này, ở đây đạm bạc không thể cung cấp được. Mỗi người tùy ý tìm nơi sung túc, đầy đủ cơm áo, giường chiếu thuốc men, chữa bệnh, chắc có thể đầy đủ không thiếu’. Các Tỳ-kheo ở trước đó đều bỏ đi, còn khách Tăng nghe thế cũng không đến. Do tội ấy cho nên bị đọa vào địa ngục, chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông phải nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 532 - T99 0138c12–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa532/vi/tue_sy-thang" target="_blank" rel="noopener">sa532/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 532 - T99 0138c12–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa532/vi/tue_sy-thang" target="_blank" rel="noopener">sa532/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA533 - Kinh Ác Khẩu Hình Danh (<span class="han">惡口形名</span>)
@@ -121,7 +121,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia làm Tỳ-kheo trong pháp Phật Ca-diếp, làm Ma-ma-đế, bằng ác khẩu hình dung tên các Tỳ-kheo, hoặc nói đây là ông trọc xấu xa, đây là ông tác phong xấu, đây là ông y phục xấu. Do những lời nói ác như vậy khiến cho các Tỳ-kheo ở trước đó bỏ đi, các Tỳ-kheo chưa đến không muốn đến. Do tọâi này cho nên bị đọa vào địa ngục, chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như những gì Đại Mục-kiền-liên đã thấy là chân thật không sai. Các ông phải nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 533 - T99 0138c25–0139a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa533/vi/tue_sy-thang" target="_blank" rel="noopener">sa533/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 533 - T99 0138c25–0139a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa533/vi/tue_sy-thang" target="_blank" rel="noopener">sa533/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA534 - Kinh Hảo Khởi Tranh Tụng (<span class="han">好起諍訟</span>)
@@ -134,7 +134,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chúng sanh này, thời quá khứ, ở nước Xá-vệ, xuất gia làm Tỳ-kheo trong pháp Phật Ca-diếp, ưa thích tranh cãi, làm rối loạn chúng tăng, lắm mồm mép, làm mất sự hòa hợp. Các Tỳ-kheo ở trước chán bỏ đi, người chưa đến không muốn đến. Do tội ấy cho nên bị đọa vào địa ngục, chịu khổ vô lượng. Nay vì dư báo địa ngục nên nó phải mang cái thân này, tiếp tục chịu khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, như Đại Mục-kiền-liên là thấy chân thật không sai. Các ông phải nên ghi nhớ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 534 - T99 0139a08–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa534/vi/tue_sy-thang" target="_blank" rel="noopener">sa534/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 534 - T99 0139a08–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa534/vi/tue_sy-thang" target="_blank" rel="noopener">sa534/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA535 - Kinh Độc Nhất (1) (<span class="han">獨一</span>)
@@ -151,7 +151,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào gọi là tin ưa bốn Niệm xứ?”</p>
 <p class="viet">“Tôn giả Đại Mục-kiền-liên, nếu có Tỳ-kheo nào đối với niệm xứ quán thân trên thân, tâm duyên thân, an trụ với chánh niệm, điều phục, tĩnh chỉ, an tĩnh, tịch tĩnh, nhất tâm tăng tiến. Cũng vậy, đối với quán niệm xứ thọ, tâm, pháp, mà an trụ với chánh niệm, điều phục, tĩnh chỉ, an tĩnh, tịch tĩnh, nhất tâm tăng tiến. Thưa Tôn giả Đại Mục-kiền-liên, đó gọi là Tỳ-kheo tin ưa bốn Niệm xứ.”</p>
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên bằng tam-muội chánh thọ như vậy, từ cửa tinh xá Tòng lâm nước Xá-vệ, trở về rừng Khủng bố chỗ nuôi cầm thú trong núi Thất-thâu-ma-la nơi thôn Bạt-kỳ.</p>
-<span class="kinh-cite">SA 535 - T99 0139a17–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa535/vi/tue_sy-thang" target="_blank" rel="noopener">sa535/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 535 - T99 0139a17–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa535/vi/tue_sy-thang" target="_blank" rel="noopener">sa535/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA536 - Kinh Độc Nhất (2) (<span class="han">獨一</span>)
@@ -165,7 +165,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật nói với Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Nếu Tỳ-kheo, đối với nội thân khởi tưởng yểm ly; đối với nội thân khởi tưởng không yểm ly; tưởng yểm ly, tưởng không yểm ly đều xả, an trụ với chánh niệm, chánh tri. Cũng vậy, ngoại thân, nội ngoại thân, cảm thọ bên trong, cảm thọ bên ngoài, cảm thọ trong ngoài; tâm bên trong, tâm bên ngoài, tâm bên trong ngoài, pháp bên trong, pháp bên ngoài, pháp trong ngoài, khởi tưởng yểm ly, không khởi tưởng yểm ly, tưởng yểm ly và tưởng không yểm ly đều xả, an trụ với chánh niệm, chánh tri. Như vậy, Tôn giả Đại Mục-kiền-liên, đó gọi là tu tập, tu tập nhiều bốn Niệm xứ.”</p>
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên nhập tam-muội từ tinh xá Tòng lâm, nước Xá-vệ, nhờ sức thần thông tam-muội, như lực sĩ co duỗi canh tay, trong khoảnh khắc đã trở về rừng Khủng bố đầy cầm thú trong núi Thất-thâu-ma-la tại thôn Bạt-kỳ.</p>
-<span class="kinh-cite">SA 536 - T99 0139b26–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa536/vi/tue_sy-thang" target="_blank" rel="noopener">sa536/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 536 - T99 0139b26–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa536/vi/tue_sy-thang" target="_blank" rel="noopener">sa536/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Những lỗi được kể đều rất nhỏ: vài trái cây, hai cái bánh, một lời chê. Kinh nhắc rằng việc nhỏ với của chung, lời nói nhỏ với người chung sống vẫn có hậu quả.

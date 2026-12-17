@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo ở nơi mắt mà đoạn trừ dục tham. Dục tham đã đoạn, gọi là mắt đã đoạn, đã biến tri, chặt đứt gốc rễ của nó, như chặt ngọn cây đa-la, đối với đời vị lai sẽ thành pháp chẳng sanh. Như mắt, cũng vậy tai, mũi, lưỡi, thân, ý cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Sáu nội nhập xứ, cũng vậy Sáu ngoại nhập xứ,… cho đến Năm ấm cũng nói như vậy.</p>
-<span class="kinh-cite">SA 898 - T99 0225b20–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa898/vi/tue_sy-thang" target="_blank" rel="noopener">sa898/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 898 - T99 0225b20–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa898/vi/tue_sy-thang" target="_blank" rel="noopener">sa898/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA899 - Kinh Mắt Sinh (<span class="han">眼生</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo mắt sanh, trụ, thành tựu hiển hiện, thì khổ sanh, bệnh trụ, già chết hiển hiện. Cũng vậy,… cho đến ý cũng nói như vậy. Nếu mắt diệt mất đi, thì khổ sẽ được chấm dứt, bệnh sẽ dứt, già chết sẽ không còn,… cho đến ý cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Sáu nội nhập xứ, cũng vậy Sáu ngoại nhập xứ,… cho đến Năm ấm cũng nói như vậy.</p>
-<span class="kinh-cite">SA 899 - T99 0225b28–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa899/vi/tue_sy-thang" target="_blank" rel="noopener">sa899/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 899 - T99 0225b28–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa899/vi/tue_sy-thang" target="_blank" rel="noopener">sa899/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA900 - Kinh Vị Ngọt Của Mắt (<span class="han">眼著</span>)
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo đối với vị ngọt của mắt mà đắm nhiễm, sẽ sanh ra tùy phiền não. Tùy phiền não sanh, đối với các nhiễm ô tâm không được ly dục; những chướng ngại kia cũng không thể đoạn được,… cho đến ý nhập xứ cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Sáu nội nhập xứ, cũng vậy Sáu ngoại nhập xứ,… cho đến Năm ấm cũng nói như vậy.</p>
-<span class="kinh-cite">SA 900 - T99 0225c07–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa900/vi/tue_sy-thang" target="_blank" rel="noopener">sa900/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 900 - T99 0225c07–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa900/vi/tue_sy-thang" target="_blank" rel="noopener">sa900/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này rất gần với đời sống số: đôi mắt dính vào màn hình, lướt mãi không dừng, mỗi cái nhìn kéo theo một mong muốn mới. Đó chính là "tùy phiền não" sinh ra từ sự đắm vào vị ngọt của mắt.
@@ -85,7 +85,7 @@ Kinh này rất gần với đời sống số: đôi mắt dính vào màn hìn
 <p class="viet">“Thí như tất cả công việc ở thế gian đều nương vào đất để kiến lập. Cũng vậy, tất cả pháp thiện đều y cứ vào sáu nội nhập xứ để tạo lập.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Sáu nội nhập xứ, cũng vậy Sáu ngoại nhập xứ,… cho đến Năm ấm cũng nói như vậy.</p>
-<span class="kinh-cite">SA 901 - T99 0225c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa901/vi/tue_sy-thang" target="_blank" rel="noopener">sa901/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 901 - T99 0225c15–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa901/vi/tue_sy-thang" target="_blank" rel="noopener">sa901/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA902 - Kinh Như Lai Bậc Nhất (<span class="han">如來第一</span>)
@@ -96,7 +96,7 @@ Kinh này rất gần với đời sống số: đôi mắt dính vào màn hìn
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Khi Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Hoặc có chúng sanh không chân, hai chân, bốn chân, nhiều chân; sắc, không sắc, tưởng, không tưởng, chẳng phải tưởng, chẳng phải chẳng tưởng; đối với tất cả, Như Lai là bậc nhất,… cho đến, Thánh giới cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 902 - T99 0225c22–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa902/vi/tue_sy-thang" target="_blank" rel="noopener">sa902/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 902 - T99 0225c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa902/vi/tue_sy-thang" target="_blank" rel="noopener">sa902/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA903 - Kinh Pháp Ly Tham Bậc Nhất (<span class="han">離貪法第一</span>)
@@ -109,7 +109,7 @@ Kinh này rất gần với đời sống số: đôi mắt dính vào màn hìn
 <p class="viet">“Nếu mọi công việc của chúng sanh ở thế gian, tất cả đều nương vào đất mà kiến lập có được, cũng vậy trong tất cả các pháp hữu vi, vô vi, pháp ly tham dục là bậc nhất.”</p>
 <p class="viet">Nói đầy đủ như vậy,… cho đến Thánh giới cũng nói như vậy.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 903 - T99 0225c26–0226a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa903/vi/tue_sy-thang" target="_blank" rel="noopener">sa903/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 903 - T99 0225c26–0226a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa903/vi/tue_sy-thang" target="_blank" rel="noopener">sa903/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA904 - Kinh Thanh Văn Bậc Nhất (<span class="han">聲聞第一</span>)
@@ -122,7 +122,7 @@ Kinh này rất gần với đời sống số: đôi mắt dính vào màn hìn
 <p class="viet">“Nếu các chúng sanh ở thế gian, tất cả đều nương vào đất mà kiến lập được. Cũng vậy, trong tất cả chúng sanh, chúng Thanh văn của Như Lai là bậc nhất.”</p>
 <p class="viet">Nói đầy đủ như vậy,… cho đến Thánh giới.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 904 - T99 0226a03–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa904/vi/tue_sy-thang" target="_blank" rel="noopener">sa904/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 904 - T99 0226a03–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa904/vi/tue_sy-thang" target="_blank" rel="noopener">sa904/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

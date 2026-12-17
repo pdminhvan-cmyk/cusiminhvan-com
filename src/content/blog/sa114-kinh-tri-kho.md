@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Bấy giờ có Tỳ-kheo thị giả tên là La-đà.</p>
 <p class="viet">Khi ấy, có một số đông chúng xuất gia ngoại đạo, đến chỗ Tôn giả La-đà, cùng nhau thăm hỏi rồi ngồi lui qua một bên, hỏi La-đà:</p>
 <p class="viet">“Vì những lý do gì mà thầy theo Sa-môn Cù-đàm xuất gia tu phạm hạnh?”</p>
-<span class="kinh-cite">SA 114 - T99 0038a29–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 114 - T99 0038a29–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Để biết khổ - SA 114 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">La-đà trả lời:</p>
 <p class="viet">“Vì mục đích biết khổ nên theo Thế Tôn xuất gia tu phạm hạnh.”</p>
 <p class="viet">Khi các ngoại đạo nghe La-đà nói những lời như vậy, tâm không vui, liền từ chỗ ngồi đứng dậy trách mắng rồi ra đi.</p>
-<span class="kinh-cite">SA 114 - T99 0038b03–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 114 - T99 0038b03–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">La-đà trình Phật - SA 114 ¶6-7</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, la đà bô thời tòng thiền giác, vãng nghệ Phật sở, kê thủ Phật túc, thoái tọa nhất diện. Dĩ kỳ thướng sự cụ bạch Phật ngôn: “Thế Tôn! Ngã hướng sở thuyết, đắc vô huỷ báng Thế Tôn da? Tương bất lệnh tha nan vấn cật trách đoạ phụ xử da? Bất như thuyết thuyết, phi như pháp thuyết, phi pháp thứ pháp thuyết da?”</p>
 <p class="viet">Bấy giờ vào buổi chiều, sau khi xuất thiền, La-đà đến chỗ Phật, đảnh lễ dưới chân Phật rồi ngồi lui qua một bên, đem sự việc trên đó, bạch Phật đầy đủ:</p>
 <p class="viet">“Bạch Thế Tôn, con đã nói những lời như trên, không hủy báng Thế Tôn chăng? Sẽ không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc chăng? Nói không như thuyết, nói không như pháp, nói không theo thuận thứ của pháp chăng?”</p>
-<span class="kinh-cite">SA 114 - T99 0038b05–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 114 - T99 0038b05–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật xác nhận: năm uẩn là khổ - SA 114 ¶8</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo la đà: “Nhữ chân thực thuyết, bất huỷ Như Lai, bất lệnh tha nhân nan vấn cật trách đoạ phụ xử dã, thị như thuyết thuyết, như pháp thuyết, pháp thứ pháp thuyết. Sở dĩ giả hà? Sắc thị khổ, vi tri bỉ khổ cố, ư Như Lai sở xuất gia tu phạm hạnh; thọ, tưởng, hành, thức thị khổ, vi tri bỉ khổ cố, ư Như Lai sở xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những lời ngươi nói là chân thật, không hủy báng Như Lai, không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc, nói như thuyết, nói như pháp, nói theo thuận thứ của pháp. Vì sao? Sắc là khổ. Vì để biết nó là khổ nên theo Như Lai xuất gia tu phạm hạnh. Thọ, tưởng, hành, thức là khổ. Vì để biết thức là khổ nên theo Như Lai xuất gia tu phạm hạnh.”</p>
-<span class="kinh-cite">SA 114 - T99 0038b09–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 114 - T99 0038b09–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, la đà Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 114 - T99 0038b14–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 114 - T99 0038b14–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa114/vi/tue_sy-thang" target="_blank" rel="noopener">sa114/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

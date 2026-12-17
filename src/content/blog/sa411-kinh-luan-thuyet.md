@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có số đông Tỳ-kheo tụ tập nơi nhà ăn, bàn luận những đề tài như vầy: hoặc là bàn luận việc vua, việc giặc cướp, việc đấu tranh, việc tiền bạc, việc y phục, việc ăn uống, việc nam nữ, việc ngôn ngữ thế gian, việc sự nghiệp, việc trong biển cả. Bấy giờ, Đức Thế Tôn đang ở trong thiền định, bằng thiên nhĩ, nghe tiếng bàn luận của các Tỳ-kheo, liền từ chỗ ngồi đứng dậy, đi đến nhà ăn, trải tọa cụ mà ngồi trước đại chúng, rồi bảo các Tỳ-kheo:</p>
 <p class="viet">“Này các Tỳ-kheo, các ông tụ tập để bàn luận việc gì?”</p>
-<span class="kinh-cite">SA 411 - T99 0109c08–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 411 - T99 0109c08–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo thưa - SA 411 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Tỳ-kheo bạch Phật ngôn: “Thế Tôn! Ngã đẳng ư thử tụ tập, hoặc luận thuyết vương sự … …” như thướng quảng thuyết.</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, chúng con tụ tập ở đây bàn nói về việc vua…” Nói đầy đủ như trên.</p>
-<span class="kinh-cite">SA 411 - T99 0109c14–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 411 - T99 0109c14–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nếu bàn luận, hãy nói bốn Thánh đế - SA 411 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Nhữ đẳng mạc tác thị luận, luận thuyết vương sự, nãi chí bất hướng Niết-bàn. Nhược luận thuyết giả, ưng đương luận thuyết: ‘Thử khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế.’ Sở dĩ giả hà? Thử tứ thánh đế dĩ nghĩa nhiêu ích, pháp nhiêu ích, phạm hạnh nhiêu ích, chánh trí, chánh giác, chánh hướng Niết-bàn.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông chớ bàn luận những đề tài như vầy: Bàn luận những việc vua… cho đến, không hướng đến Niết-bàn. Nếu có bàn luận thì nên nói về Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Vì sao? Vì bốn Thánh đế này có lợi ích cho nghĩa, lợi ích cho pháp, lợi ích cho phạm hạnh, là chánh trí, chánh giác, chánh hướng Niết-bàn.”</p>
-<span class="kinh-cite">SA 411 - T99 0109c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 411 - T99 0109c15–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 411 - T99 0109c20–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 411 - T99 0109c20–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa411/vi/tue_sy-thang" target="_blank" rel="noopener">sa411/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

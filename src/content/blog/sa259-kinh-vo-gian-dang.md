@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi có những việc muốn hỏi, Nhân giả có rảnh thì giờ vì tôi mà nói cho không?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Tùy theo những gì Nhân giả hỏi, nếu biết tôi sẽ trả lời.”</p>
-<span class="kinh-cite">SA 259 - T99 0065b06–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 259 - T99 0065b06–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chưa đạt vô gián đẳng: quán năm ấm - SA 259 ¶4-6</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có Tỳ-kheo nào, chưa đạt được pháp vô gián đẳng mà muốn cầu pháp vô gián đẳng, thì phải dùng phương tiện nào mà tìm cầu; phải tư duy những pháp nào?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Nếu có Tỳ-kheo nào, chưa đạt được pháp vô gián đẳng, mà muốn tìm cầu pháp vô gián đẳng, thì phải tinh cần tư duy, năm thọ ấm là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đó là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì sẽ chứng được quả Tu-đà-hoàn.”</p>
-<span class="kinh-cite">SA 259 - T99 0065b11–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 259 - T99 0065b11–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Từ Tu-đà-hoàn đến A-na-hàm - SA 259 ¶7-10</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xá-lợi-phất, khi đã chứng được quả Tư-đà-hàm rồi, mà muốn chứng được quả A-na-hàm, thì phải tư duy những pháp nào?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói:</p>
 <p class="viet">“Câu-hi-la, khi đã chứng được quả Tư-đà-hàm rồi, mà muốn chứng được quả A-na-hàm, thì phải tinh cần tư duy năm pháp thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đây là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì cũng sẽ chứng được quả A-na-hàm. Sau khi đã chứng được quả A-na-hàm, mà muốn chứng được quả A-la-hán, cần phải tinh tấn tư duy về năm pháp thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đây là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì cũng sẽ chứng được quả A-la-hán.”</p>
-<span class="kinh-cite">SA 259 - T99 0065b17–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 259 - T99 0065b17–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lên A-la-hán và A-la-hán vẫn quán - SA 259 ¶11-13</div><div class="kinh-body">
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xá-lợi-phất, khi đã chứng được quả A-la-hán rồi, thì còn phải tư duy những pháp nào nữa?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói:</p>
 <p class="viet">“Ma-ha Câu-hi-la, A-la-hán lại cũng tư duy năm thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì để được điều chưa được, để chứng pháp chưa chứng, để có hiện pháp lạc trú.</p>
-<span class="kinh-cite">SA 259 - T99 0065c01–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 259 - T99 0065c01–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士各聞所說，歡喜而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ các văn sở thuyết, hoan hỷ nhi khứ.</p>
 <p class="viet">Hai vị Chánh sĩ nghe lẫn nhau những điều được nói, hoan hỷ ra về.</p>
-<span class="kinh-cite">SA 259 - T99 0065c10–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 259 - T99 0065c10–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

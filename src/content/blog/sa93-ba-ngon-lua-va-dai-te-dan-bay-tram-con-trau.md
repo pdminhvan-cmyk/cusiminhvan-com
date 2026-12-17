@@ -43,7 +43,7 @@ Kinh mở đầu bằng một lễ tế lớn đang được chuẩn bị:
 <p class="viet">Một thời, Đức Phật từ Câu-tát-la du hành trong nhân gian đến vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Bà-la-môn Trường Thân tổ chức đại tế đàn như vầy: đem bảy trăm con trâu đực sắp hàng cột vào trụ, còn những con trâu cái, trâu con, những con dê tơ, cùng những sanh vật nhỏ bé khác cũng đều bị trói cột. Rồi sửa soạn các món đồ ăn thức uống để bố thí một cách rộng rãi. Các nhóm ngoại đạo khác nhau từ nhiều nước khác nhau đều tụ tập trung đến đại tế đàn này.</p>
 <p class="viet">Bấy giờ, Bà-la-môn Trường Thân nghe Sa-môn Cù-đàm từ Câu-tát-la du hành trong nhân gian đến vườn Cấp cô độc, cây Kỳ-đà thuộc nước Xá-vệ này, thì tự nghĩ: “Nay, ta tổ chức đại tế đàn, đem bảy trăm con trâu đực sắp hàng cột vào trụ, cho đến những sanh vật bé nhỏ khác, tất cả đều bị trói cột. Các nhóm ngoại đạo khác nhau từ nhiều nước khác nhau đều tụ tập về dự đại tế đàn này. Nay, ta nên đến chỗ Sa-môn Cù-đàm hỏi về pháp tế tự, chớ để cho các phần số trong đại tế đàn mà ta tổ chức bị thiếu sót.” Suy nghĩ như vậy rồi, đi xe ngựa trắng, dẫn theo trước sau nhiều thiếu niên Bà-la-môn, cầm lọng cán vàng, ôm bình nước vàng, ra khỏi thành Xá-vệ, đến chỗ Đức Thế Tôn, cung kính thừa sự. Khi đến cổng tinh xá, ông xuống xe, đi bộ đến trước Phật. Sau khi chào hỏi xong, ông lui ngồi qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Bạch Cù-đàm, nay tôi muốn tổ chức lễ hội lớn tế lễ, với bảy trăm con trâu đực sắp hàng cột vào trụ, cho đến các loài sanh vật nhỏ bé khác, tất cả đều bị trói cột. Các nhóm ngoại đạo khác nhau từ nhiều nước khác nhau đều tụ tập về dự đại tế đàn này. Nay, tôi lại nghe Cù-đàm từ Câu-tát-la du hành trong nhân gian đã đến vườn Cấp cô độc, cây Kỳ-đà thuộc nước Xá-vệ, nên tôi đến đây để thỉnh vấn Cù-đàm về pháp tế tự và phần số của các phẩm vật, không để cho các phần số trong đại tế đàn mà tôi tổ chức bị thiếu sót.”</p>
-<span class="kinh-cite">SA 93 - T99 0024b14–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0024b14–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Ba đao kiếm của ý, miệng, thân
@@ -58,7 +58,7 @@ Phật không trả lời về "phần số" lễ vật, mà chỉ ra chỗ sanh
 <p class="viet">“Thế nào là đao kiếm bởi ý, sanh ra các quả báo khổ? Như có một người chủ tổ chức đại tế đàn, suy nghĩ: “Ta tổ chức đại hội tế tự, cần phải giết ngần ấy trâu đực mập mạnh, trâu cái, trâu con, dê tơ, cùng nhiều loài sanh vật nhỏ bé khác.” Đó gọi là đao kiếm bởi ý, sanh ra các quả báo khổ. Tuy người thí chủ có ý nghĩ là làm các việc bố thí và cúng dường như vậy, nhưng thật ra việc làm ấy sanh ra tội.</p>
 <p class="viet">“Thế nào là đao kiếm bởi miệng, sanh ra các quả báo khổ? Có một người chủ tổ chức lễ hội lớn, bảo như vầy: “Nay, ta tổ chức lễ hội lớn tế lễ, các ngươi phải giết ngần ấy trâu đực mập mạnh, cho đến ngần ấy sanh vật nhỏ bé khác.” Đó gọi là đao kiếm bởi miệng, sanh ra các quả báo khổ. Người chủ lễ hội lớn, tuy làm các việc bố thí, cúng dường, nhưng thật ra việc làm ấy sanh ra tội.</p>
 <p class="viet">“Thế nào là đao kiếm bởi thân, sanh ra các quả báo khổ? Có người chủ lễ hội lớn, tự tay mình giết trâu đực, cho đến giết hại các loài sanh vật bé nhỏ khác. Đó gọi là đao kiếm bởi thân sanh ra các quả báo khổ. Người chủ lễ hội lớn này, tuy nghĩ đến các việc bố thí, cúng dường, nhưng thật ra việc làm ấy sanh ra tội.</p>
-<span class="kinh-cite">SA 93 - T99 0024c07–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0024c07–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chỉ cần nghĩ đến việc giết, ra lệnh giết hay tự tay giết là đã có "đao kiếm". Danh nghĩa bố thí không đổi được bản chất của hành động.
@@ -77,7 +77,7 @@ Phật dùng chính hình ảnh thờ lửa của Bà-la-môn để chỉ ba b�
 <p class="viet">Bấy giờ, Đức Thế Tôn lại nói kệ rằng:</p>
 <p class="viet">Căn bản và cư gia,<br>Lửa ruộng phước xứng đáng;<br>Luôn cúng dường lửa này,<br>Vui an ổn sung túc.</p>
 <p class="viet">Cõi đời vui, không tội,<br>Người tuệ sanh về đó,<br>Của như pháp mở hội,<br>Cúng dường nơi đáng cúng;<br>Vì cúng dường đúng chỗ,<br>Nên tiếng thơm, sanh Thiên.</p>
-<span class="kinh-cite">SA 93 - T99 0024c23–0025a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0024c23–0025a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba "ngọn lửa" rất gần gũi: cha mẹ, gia đình và người làm việc cho mình, những người tu hành chân chánh. Tiền dùng cho họ phải là tiền "có được như pháp".
@@ -91,7 +91,7 @@ Rồi Phật nói đến ba ngọn lửa ngược lại:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhiên, Bà-la-môn! Kim thiện nam tử tiên sở cúng dường tam hoả ưng đoạn lệnh diệt. Hà đẳng vi tam? Vị tham dục hoả, sân huệ hoả, ngu si hoả. Sở dĩ giả hà? Nhược tham hoả bất đoạn bất diệt giả, tự hại hại tha, tự tha câu hại, hiện pháp đắc tội, hậu thế đắc tội, hiện pháp hậu thế đắc tội, duyên bỉ nhi sanh tâm pháp ưu khổ, huệ hoả, si hoả diệc phục như thị. Bà-la-môn! Nhược thiện nam tử sự tích tân hoả, tùy thời tân khổ, tùy thời nhiên, tùy thời diệt hoả nhân duyên thọ khổ.”</p>
 <p class="viet">“Nhưng, này Bà-la-môn, người thiện nam, nay đối với với ba thứ lửa mà trước kia đã từng cúng dường, hãy đoạn trừ, dập tắt. Những gì là ba? Lửa tham dục, lửa sân hận, lửa ngu si. Vì sao? Vì lửa tham mà không được đoạn trừ, không bị dập tắt, thì sẽ tự mình hại mình, hại người; mình người đều bị hại; hiện tại mắc tội, đời sau mắc tội, hiện tại và đời sau đều mắc tội. Vì duyên vào những tội này nên sanh ra tâm pháp buồn lo, khổ não. Đối với lửa sân, lửa si cũng lại như vậy.</p>
 <p class="viet">“Này Bà-la-môn, nếu người thiện nam phụng thờ thứ lửa do nhóm củi, thường xuyên phải khổ nhục, thường xuyên phải nhen nhóm, thường xuyên lửa tắt; vì những nhân duyên này mà chịu khổ.”</p>
-<span class="kinh-cite">SA 93 - T99 0025a22–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0025a22–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Thả hết mọi sanh vật
@@ -106,7 +106,7 @@ Trường Thân im lặng suy nghĩ, rồi quyết định:
 <p class="viet">Uất-đa-la bạch rằng:</p>
 <p class="viet">“Con xin vâng theo lời thầy dạy.”</p>
 <p class="viet">Uất-đa-la liền đi đến chỗ lễ hội tế lễ, thả hết mọi sanh vật và nói với chúng rằng: “Trường Thân Bà-la-môn đã cho phép các ngươi tùy theo sở thích đối với núi đồi, đầm ao, đồng hoang… ăn cỏ, uống nước, gió mát bốn bề, tự theo ý thích.”</p>
-<span class="kinh-cite">SA 93 - T99 0025a29–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0025a29–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kết quả đầu tiên của bài pháp là bảy trăm con trâu và mọi sanh vật được thả về đồng cỏ.
@@ -120,7 +120,7 @@ Phật nói pháp theo thứ lớp:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn tri uất đa la. Tri dĩ, vi trường thân Bà-la-môn chủng chủng thuyết pháp, thị, giáo, chiếu, hỷ. Như luật, Thế Tôn thuyết pháp tiên hậu, thuyết giới, thuyết thí cập sanh thiên công đức, ái dục vị hoạn, xuất yêu, thanh tịnh, phiền não thanh tịnh, khai thị hiện hiển. Thí như tiên tịnh bạch ［ điệp ＊ mao ］ dịch thọ nhiễm sắc, trường thân Bà-la-môn diệc phục như thị. Tức ư tọa thướng kiến tứ chân đế, đắc vô gian đẳng. Thời, trường thân Bà-la-môn kiến pháp, đắc pháp, tri pháp, nhập pháp, độ chư nghi hoặc, bất do tha độ, ư chánh pháp trung đắc vô sở uý. Tức tòng tọa khởi, chỉnh y phục, thiên đản hữu kiên, cáp chưởng bạch Phật: “Dĩ độ, Thế Tôn! Ngã tòng kim nhật tận kỳ thọ mạng, quy Phật, quy pháp, quy Tỳ-kheo tăng, vi Ưu-bà-tắc, chứng tri ngã. Duy nguyện Thế Tôn dữ chư đại chúng thọ ngã phạn thực. Nhĩ thời, Thế Tôn mặc nhiên nhi hứa.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn biết Uất-đa-la đã hoàn thành công việc xong, liền nói pháp cho Bà-la-môn Trường Thân, chỉ dạy, soi sáng, làm cho an vui, như cách thuyết pháp của các Đức Thế Tôn, theo thứ tự trước sau nói về việc trì giới, bố thí và công đức sanh lên cõi trời; về vị ngọt và sự tai hại của ái dục, về sự thanh tịnh của xuất ly, về sự thanh tịnh các phiền não; khai thị, tỏ bày. Giống như tấm lụa trắng sạch dễ thấm màu nhuộm, Trường Thân Bà-la-môn lại cũng như vậy, ngay nơi chỗ ngồi thấy được Bốn chân đế, chứng đắc hiện quán. Khi Trường Thân Bà-la-môn tự thân đã thấy pháp, đắc pháp, thâm nhập pháp, vượt qua khỏi những nghi hoặc, không do người khác độ thoát, ở trong chánh pháp đạt được vô sở úy, liền từ chỗ ngồi đứng dậy, sửa lại y phục, trịch áo vai hữu, chắp tay bạch Phật:</p>
 <p class="viet">“Con đã được độ, bạch Thế Tôn. Con, từ ngày hôm nay cho đến suốt đời, xin quy y Phật, quy y Pháp, quy y Tỳ-kheo Tăng, làm Ưu-bà-tắc. Ngưỡng mong Ngài chứng tri cho con. Ngưỡng mong Đức Thế Tôn và đại chúng nhận bữa ăn con cúng dường.”</p>
-<span class="kinh-cite">SA 93 - T99 0025b10–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0025b10–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Cúng dường bữa ăn
@@ -131,7 +131,7 @@ Phật nói pháp theo thứ lớp:
 <p class="viet">“Bạch Ngài đã đến giờ, xin Ngài biết cho!”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn khoác y cầm bát cùng với đại chúng theo sau, đi đến chỗ lễ hội của Trường Thân Bà-la-môn. Ngài ngồi trước đại chúng. Khi Trường Thân Bà-la-môn biết Đức Thế Tôn đã ngồi an định rồi, tự tay dâng cúng các thứ đồ ăn thức uống. Khi Đức Phật và đại chúng ăn xong; rửa tay, rửa bát xong, ông ngồi riêng ngay ngắn trên một chiếc ghế thấp đặt trước đại chúng để nghe pháp.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn vì Trường Thân Bà-la-môn mà nói pháp bằng nhiều cách, chỉ dạy, soi sáng, làm cho an vui, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 93 - T99 0025b21–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 93 - T99 0025b21–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa93/vi/tue_sy-thang" target="_blank" rel="noopener">sa93/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

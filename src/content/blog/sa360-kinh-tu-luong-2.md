@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu suy lường, vọng tưởng thì chắc chắn sẽ bị sai sử khiến thức duyên níu mà tồn tại. Vì có chỗ duyên níu cho thức tồn tại nên nó nhập vào danh sắc. Vì nhập vào danh sắc nên có sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai và tập hợp thuần một khối khổ lớn.</p>
-<span class="kinh-cite">SA 360 - T99 0100b03–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 360 - T99 0100b03–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không nhập danh sắc thì khổ diệt - SA 360 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「若思量、若妄想者，則有使攀緣識住；有攀緣識住故，入於名色；入名色故，有未來世生、老、病、死、憂、悲、惱、苦。如是純大苦聚集，若不思量、無妄想，無使無攀緣識住；無攀緣識住故，不入名色，不入名色故，生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược tư lượng, nhược vọng tưởng giả, tắc hữu sử phan duyên thức trú; hữu phan duyên thức trú cố, nhập ư danh sắc; nhập danh sắc cố, hữu vị lai thế sanh, lão, bệnh, tử, ưu, bi, não, khổ. Như thị thuần đại khổ tụ tập, nhược bất tư lượng, vô vọng tưởng, vô sử vô phan duyên thức trú; vô phan duyên thức trú cố, bất nhập danh sắc, bất nhập danh sắc cố, sanh, lão, bệnh, tử, ưu, bi, não, khổ diệt, như thị thuần đại khổ tụ diệt.”</p>
 <p class="viet">“Nếu không suy lường, không vọng tưởng thì sẽ không bị sai sử khiến thức duyên níu mà tồn tại. Vì không có chỗ duyên níu cho thức tồn tại nên nó không nhập vào danh sắc; vì không nhập vào danh sắc nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai bị diệt và thuần một khối khổ lớn như vậy bị diệt.”</p>
-<span class="kinh-cite">SA 360 - T99 0100b03–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 360 - T99 0100b03–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 360 - T99 0100b09–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 360 - T99 0100b09–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

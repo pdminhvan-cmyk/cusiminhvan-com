@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“–Nơi nào là chỗ ở tự do của ngươi?</p>
 <p class="viet">“La-bà đáp:</p>
 <p class="viet">“–Tôi có cảnh giới của mình nơi rãnh cày trong đồng ruộng. Đủ để tránh các tai nạn. Đó là nhà tôi, cảnh giới của cha mẹ nhà tôi.</p>
-<span class="kinh-cite">SA 617 - T99 0172c25–0173a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 617 - T99 0172c25–0173a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">La-bà thoát nạn, chim Ưng nát thân - SA 617 ¶4-11</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ta thông đạt tất cả,<br>Nên nương trong cõi mình;<br>Dẹp oán, tâm tùy hỷ,<br>Tự vui xét sức mình.</p>
 <p class="viet">Ngươi dầu có hung ác,<br>Sức trăm ngàn rồng, voi;<br>Không bằng trí tuệ ta,<br>Trong một phần mười sáu.</p>
 <p class="viet">Xem trí ta thù thắng,<br>Tiêu diệt được chim Ưng.”</p>
-<span class="kinh-cite">SA 617 - T99 0173a03–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 617 - T99 0173a03–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm dục và bốn niệm xứ - SA 617 ¶12-14</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như vậy, này Tỳ-kheo, như chim Ưng kia, ngu si bỏ cảnh giới của cha mẹ, dạo chơi nơi khác, đến nỗi phải bị tai hoạn. Tỳ-kheo các ông cũng nên như vậy, phải ở nơi chính cảnh giới sở hành của mình, nên khéo giữ gìn và tránh xa cảnh giới kẻ khác. Hãy nên học.</p>
 <p class="viet">“Này các Tỳ-kheo, chỗ của kẻ khác, cảnh giới của kẻ khác, là chỉ cho cảnh giới của năm dục: Sắc nhận thức bởi mắt, đẹp, đáng yêu, đáng thích, đáng nhớ, được đắm nhiễm với dục tâm; tai biết tiếng, mũi biết mùi, lưỡi biết vị, thân biết xúc, đáng yêu, đáng thích, đáng nhớ, được đắm nhiễm vời dục tâm. Đó gọi là chỗ của kẻ khác, cảnh giới của kẻ khác đối với Tỳ-kheo.</p>
 <p class="viet">“Này các Tỳ-kheo, ở nơi cảnh giới của cha mẹ mình, là chỉ cho bốn Niệm xứ. Những gì là bốn? Đó là niệm xứ quán thân trên thân; niệm xứ quán thọ, tâm, pháp trên pháp. Cho nên, Tỳ-kheo hãy đi dạo nơi cảnh giới của cha mẹ mình, tránh xa chỗ khác, cảnh giới kẻ khác. Hãy học như vậy.”</p>
-<span class="kinh-cite">SA 617 - T99 0173a16–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 617 - T99 0173a16–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ thực hành theo.</p>
-<span class="kinh-cite">SA 617 - T99 0173a27–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 617 - T99 0173a27–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa617/vi/tue_sy-thang" target="_blank" rel="noopener">sa617/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

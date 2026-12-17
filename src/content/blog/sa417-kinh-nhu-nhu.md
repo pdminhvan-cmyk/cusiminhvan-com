@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông có thọ trì những gì mà Ta đã dạy về bốn Thánh đế không?”</p>
-<span class="kinh-cite">SA 417 - T99 0110b28–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 417 - T99 0110b28–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như như, không lìa như, không khác như - SA 417 ¶3-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ngươi đã thọ trì như thế nào về bốn Thánh đế mà Ta đã dạy?”</p>
 <p class="viet">Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn nói khổ Thánh đế, con đều đã thọ trì, là như như, không lìa như, không khác như, chân thật, thẩm sát chân thật, không điên đảo, là lý chân thật của bậc Thánh. Đó là Khổ Thánh đế. Thế Tôn dạy về Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, là như như, không lìa như, không khác như, chân thật, thẩm sát chân thật, không điên đảo, là lý chân thật của bậc Thánh. Đó gọi là bốn Thánh đế mà Thế Tôn đã dạy, con đều đã thọ trì.”</p>
-<span class="kinh-cite">SA 417 - T99 0110b29–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 417 - T99 0110b29–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lành thay - SA 417 ¶7</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Thiện tai! Thiện tai! Nhữ chân thực trì ngã sở thuyết tứ thánh đế, như như, bất ly như, bất dị như, chân, thực, thẩm đế, bất điên đảo, thị danh Tỳ-kheo chân thực trì ngã tứ thánh đế.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Ông đã thọ trì chân thật về bốn Thánh đế mà Ta đã dạy là như như, không lìa như, không khác như, chân thật, thẩm sát chân thật, không điên đảo. Đó gọi là Tỳ-kheo thọ trì chân thật bốn Thánh đế của Ta.”</p>
-<span class="kinh-cite">SA 417 - T99 0110c08–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 417 - T99 0110c08–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 417 - T99 0110c11–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 417 - T99 0110c11–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa417/vi/tue_sy-thang" target="_blank" rel="noopener">sa417/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

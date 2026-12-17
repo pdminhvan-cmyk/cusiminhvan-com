@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như nhà khách có đủ hạng người đến ở. Hoặc Sát-đế-lợi, Bà-la-môn, gia chủ, cư sĩ, người nhà quê, thợ săn, người trì giới, người phạm giới, người tại gia, người xuất gia. Tất cả đều trọ ở trong đó. Thân này cũng lại như vậy. Đủ các thứ thọ sanh khởi như khổ thọ, lạc thọ, không khổ không lạc thọ; thân thọ lạc, thân thọ khổ, thân thọ không khổ không lạc; tâm thọ lạc, tâm thọ khổ, tâm thọ không khổ không lạc; cảm thọ thực vị lạc, cảm thọ thực vị khổ, cảm thọ thực vị không khổ không lạc; cảm thọ phi thực vị lạc, cảm thọ phi thực vị khổ, cảm thọ phi thực vị không khổ không lạc; cảm thọ lạc do tham trước, cảm thọ khổ do tham trước, cảm thọ không khổ không lạc do tham trước; cảm thọ lạc xuất ly, cảm thọ khổ xuất ly, cảm thọ không khổ không lạc xuất ly.”</p>
-<span class="kinh-cite">SA 472 - T99 0120c09–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 472 - T99 0120c09–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ - SA 472 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như ở trong nhà khách,<br>Đủ hạng người ở trọ,<br>Sát-lợi, Bà-la-môn,<br>Gia chủ và cư sĩ,<br>Chiên-đà-la, dân quê,<br>Người trì giới, phạm giới,<br>Kẻ tại gia, xuất gia,<br>Nhiều hạng người như vậy.</p>
 <p class="viet">Thân này cũng như vậy,<br>Các thứ cảm thọ sanh,<br>Hoặc vui, hoặc khổ thọ,<br>Và không khổ không lạc,<br>Thực vị, phi thực vị,<br>Tham đắm, không tham đắm.</p>
 <p class="viet">Tỳ-kheo siêng phương tiện,<br>Chánh trí không lay động,<br>Đối với các thọ này,<br>Trí tuệ thường biết rõ,<br>Vì biết rõ các thọ,<br>Hiện tại hết các lậu,<br>Khi chết không đọa lạc,<br>An trụ Bát-niết-bàn.</p>
-<span class="kinh-cite">SA 472 - T99 0120c17–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 472 - T99 0120c17–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 472 - T99 0120c29–0121a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 472 - T99 0120c29–0121a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

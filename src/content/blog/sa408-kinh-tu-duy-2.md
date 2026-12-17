@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Vương Xá thành Ca-lan-đà trúc viên. Thời, hữu chúng đa Tỳ-kheo tập ư thực đường, tác như thị luận, hoặc vị thế gian hữu thường, hoặc vị thế gian vô thường, thế gian hữu thường vô thường, thế gian phi hữu thường phi vô thường, thế gian hữu biên, thế gian vô biên, thế gian hữu biên vô biên, thế gian phi hữu biên phi vô biên, thị mạng thị thân, mạng dị thân dị, Như Lai tử hậu hữu, Như Lai tử hậu vô, Như Lai tử hậu hữu vô, Như Lai tử hậu phi hữu phi vô.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có số đông Tỳ-kheo tụ tập nơi nhà ăn, bàn luận như vầy: ‘Hoặc nói thế gian là thường, hoặc nói thế gian là vô thường, thế gian vừa hữu thường vừa vô thường, thế gian chẳng phải hữu thường chẳng phải vô thường; thế gian là hữu biên, thế gian là vô biên; thế gian là vừa hữu biên vừa vô biên; thế gian chẳng phải hữu biên chẳng phải vô biên. Mạng là thân, hay mạng khác thân khác. Như Lai sau khi chết là có, Như Lai sau khi chết là không, Như Lai sau khi chết vừa có vừa không, Như Lai sau khi chết chẳng phải có chẳng phải không.”</p>
-<span class="kinh-cite">SA 408 - T99 0109a28–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 408 - T99 0109a28–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đến nhà ăn - SA 408 ¶2-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Các Tỳ-kheo ở đây tụ tập để bàn nói việc gì vậy?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, Tỳ-kheo chúng con tụ tập ở nhà ăn này bàn luận, ‘Hoặc nói hữu thường, hoặc nói vô thường.’ Nói đầy đủ như trên.”</p>
-<span class="kinh-cite">SA 408 - T99 0109b04–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 408 - T99 0109b04–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hãy luận về bốn Thánh đế - SA 408 ¶5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Nhữ đẳng mạc tác như thị luận nghị. Sở dĩ giả hà? Như thử luận giả, phi nghĩa nhiêu ích, phi pháp nhiêu ích, phi phạm hạnh nhiêu ích, phi trí, phi chánh giác, phi chánh hướng Niết-bàn. Nhữ đẳng Tỳ-kheo ưng như thị luận nghị: ‘Thử khổ thánh đế, thử khổ tập thánh đế, thử khổ diệt thánh đế, thử khổ diệt đạo tích thánh đế.’ Sở dĩ giả hà? Như thị luận nghị, thị nghĩa nhiêu ích, pháp nhiêu ích, phạm hạnh nhiêu ích, chánh trí, chánh giác, chánh hướng Niết-bàn. Thị cố, Tỳ-kheo! Ư tứ thánh đế vị vô gian đẳng, đương cần phương tiện, khởi tăng thướng dục, học vô gian đẳng.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông chớ bàn luận nghĩa như vậy. Vì sao? Vì sự bàn luận này chẳng lợi ích gì cho pháp, chẳng lợi ích gì cho phạm hạnh, chẳng phải trí, chẳng phải giác, không thuận hướng Niết-bàn. Này các Tỳ-kheo, nên luận nghị như thế này, ‘Đây là Khổ Thánh đế, đây là Khổ tập Thánh đế, đây là Khổ diệt Thánh đế, đây là Khổ diệt đạo tích Thánh đế.’ Vì sao? Vì luận nghị này có lợi ích cho pháp, lợi ích cho phạm hạnh, là trí, là giác, thuận hướng Niết-bàn. Cho nên, Tỳ-kheo, đối với bốn Thánh đế nếu chưa được hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 408 - T99 0109b10–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 408 - T99 0109b10–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 408 - T99 0109b17–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 408 - T99 0109b17–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa408/vi/tue_sy-thang" target="_blank" rel="noopener">sa408/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

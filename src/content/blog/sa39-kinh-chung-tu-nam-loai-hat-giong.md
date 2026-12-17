@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có năm loại hạt giống. Năm loại đó là gì? Đó là, hạt giống từ rễ, hạt giống từ thân, hạt giống từ đốt, hạt giống tự rụng, hạt giống từ quả. Năm loại hạt giống này tuy không bị gián đoạn, không bị hư hoại, không bị mục thối, không bị trúng gió, vừa chín, chắc hạt, có đất, nhưng nếu không có nước, thì những loại hạt giống đó không thể sanh trưởng lớn mạnh được. Nếu những hạt giống mới vừa chín tới, chắc hạt này, tuy không bị gián đoạn, không bị hư hoại, không bị mục thối, không bị trúng gió, có nước, nhưng nếu không có đất, thì chúng cũng không sanh trưởng lớn mạnh được. Nếu những hạt giống mới vừa chín tới, chắc hạt này, mà không bị gián đoạn, không bị hư hoại, không bị mục thối, không bị trúng gió, có nước, có đất đầy đủ, thì những hạt giống này sẽ sanh trưởng lớn mạnh.</p>
-<span class="kinh-cite">SA 39 - T99 0008c27–0009a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 39 - T99 0008c27–0009a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ý nghĩa của ví dụ - SA 39 ¶3-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo, năm loại hạt giống này được ví cho các thọ ấm cùng hiện hữu với thức. Đất được ví cho bốn thức trụ. Nước được ví cho hỷ tham. Bốn thủ vin bám nơi thức mà trụ. Bốn là những gì? Thức trụ ở trong sắc, vin bám sắc, hỷ tham được ướt nhuần, sanh trưởng lớn mạnh. Cũng vậy, thức trụ trong thọ, tưởng và hành, vin bám thọ, tưởng, hành, hỷ tham được ướt nhuần, sanh trưởng lớn mạnh.</p>
 <p class="viet">“Tỳ-kheo, thức ở trong đó, hoặc đến, hoặc đi, hoặc hiện, hoặc mất, hoặc sanh trưởng lớn mạnh.</p>
 <p class="viet">“Tỳ-kheo, nếu lìa sắc, thọ, tưởng, hành mà thức có đến, có đi, có hiện, có mất, có sanh, thì chỉ có trên ngôn thuyết, chứ nếu hỏi đến thì sẽ không biết, càng làm cho si mê, vì không phải là cảnh giới.</p>
-<span class="kinh-cite">SA 39 - T99 0009a05–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 39 - T99 0009a05–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lìa tham, thức không chỗ trụ - SA 39 ¶6-7</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Nhược ly sắc, thọ, tưởng, hành, thức hữu nhược lai, nhược khứ, nhược trú, nhược sanh giả, bỉ đãn hữu ngôn số, vấn dĩ bất tri, tăng ích sanh si, dĩ phi cảnh giới cố. Sắc giới ly tham, ly tham dĩ, ư sắc phong trệ ý sanh buộc đoạn; ư sắc phong trệ ý sanh buộc đoạn dĩ, phan duyên đoạn; phan duyên đoạn dĩ, thức vô trú xử, bất phục sanh trưởng tăng quảng. Thọ, tưởng, hành giới ly tham, ly tham dĩ, ư hành phong trệ ý sanh xúc đoạn; ư hành phong trệ ý sanh xúc đoạn dĩ, phan duyên đoạn, phan duyên đoạn dĩ, bỉ thức vô sở trú, bất phục sanh trưởng tăng quảng. Bất sanh trưởng cố, bất tác hành; bất tác hành dĩ trú, trú dĩ tri túc, tri túc dĩ giải thoát; giải thoát dĩ, ư chư thế gian đô vô sở thủ, vô sở trước; vô sở thủ, vô sở trước dĩ, tự giác Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’ Ngã thuyết bỉ thức bất chí đông, tây, nam, bắc, tứ duy, thướng, hạ, vô sở chí thú, duy kiến pháp, dục nhập Niết-bàn, tịch diệt, thanh lương, thanh tịnh, chân thực.”</p>
 <p class="viet">“Đối với sắc giới mà lìa tham. Khi đã lìa tham rồi, sự trói buộc bởi ý sanh và sự ngưng trệ nơi sắc bị đoạn trừ. Khi sự trói buộc bởi ý sanh và sự ngưng trệ nơi thức bị đoạn trừ rồi, thì sự vin bám bị cắt đứt. Khi sự vin bám bị cắt đứt rồi, thì thức cũng không còn chỗ trụ để sanh trưởng lớn mạnh trở lại. Cũng vậy, đối với thọ, tưởng và hành giới lìa tham. Khi đã lìa tham rồi, thì ý sanh xúc và sự ngưng trệ nơi hành bị đoạn trừ. Khi ý sanh xúc và sự ngưng trệ nơi hành bị đoạn trừ rồi, thì sự vin bám bị cắt đứt. Khi sự vin bám bị cắt đứt rồi, thì thức cũng không còn chỗ trụ để sanh trưởng lớn mạnh trở lại. Vì đã không sanh trưởng cho nên không tác hành. Khi đã không tác hành, thì trụ vững. Do an trụ vững mà tri túc. Do tri túc mà giải thoát. Do giải thoát mà đối với các thế gian không còn gì để thủ, không còn gì để chấp trước. Khi đã không còn gì để thủ và không còn gì để chấp trước, do đó tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết sẽ không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Ta nói thức này, không đi sang Đông, Tây, Nam, Bắc, bốn phía, trên, dưới. Nó không đi đến đâu cả, mà chỉ ngay trong đời hiện tại sẽ nhập Niết-bàn, tịch diệt, thanh lương, thanh tịnh, chân thật.”</p>
-<span class="kinh-cite">SA 39 - T99 0009a11–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 39 - T99 0009a11–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 39 - T99 0009a25–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 39 - T99 0009a25–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa39/vi/tue_sy-thang" target="_blank" rel="noopener">sa39/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

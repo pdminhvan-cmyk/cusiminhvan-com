@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-nan sáng sớm đắp y, ôm bát vào thành Xá-vệ khất thực. Dọc đường suy nghĩ: ‘Nay ta đến chùa Tỳ-kheo-ni trước.’ Liền đi đến chùa Tỳ-kheo-ni. Từ xa các Tỳ-kheo-ni thấy Tôn giả A-nan đến, vội vàng trải sàng tọa mời ngồi. Các Tỳ-kheo-ni đảnh lễ dưới chân Tôn giả A-nan, rồi ngồi lui qua một bên, bạch Tôn giả A-nan:</p>
 <p class="viet">“Các Tỳ-kheo-ni chúng con đang sống buộc tâm tu bốn Niệm xứ, tự biết có sự trước sau lên xuống.”</p>
-<span class="kinh-cite">SA 615 - T99 0172a27–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 615 - T99 0172a27–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan tán thán và thuyết pháp - SA 615 ¶3-4</div><div class="kinh-body">
@@ -47,21 +47,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-nan bảo các Tỳ-kheo-ni:</p>
 <p class="viet">“Lành thay! Lành thay! Các cô! Hãy như những gì các cô đã nói mà học. Phàm tu tập bốn Niệm xứ, an trú với tâm được buộc chặt, tự biết có sự trước sau lên xuống như vậy.”</p>
 <p class="viet">Rồi, Tôn giả A-nan vì các Tỳ-kheo-ni thuyết pháp với nhiều hình thức. Sau khi thuyết pháp với nhiều hình thức xong, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 615 - T99 0172b03–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 615 - T99 0172b03–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan trình lại với Phật - SA 615 ¶5</div><div class="kinh-body">
 <p class="han">爾時，尊者阿難於舍衛城中乞食還，舉衣鉢，洗足已，詣世尊所，稽首佛足，退坐一面。以比丘尼所說具白世尊。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả A-nan ư Xá-vệ thành trung khất thực hoàn, cử y bát, tẩy túc dĩ, nghệ Thế Tôn sở, kê thủ Phật túc, thoái tọa nhất diện. Dĩ Tỳ-kheo-ni sở thuyết cụ bạch Thế Tôn.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan sau khi vào thành Xá-vệ khất thực trở về, cất y bát, rửa chân xong, đi đến chỗ Thế Tôn, cúi đầu lễ chân sát Phật, rồi ngồi lui qua một bên, đem những gì các Tỳ-kheo-ni đã nói, trình bày lại đầy đủ cho Thế Tôn. Phật bảo Tôn giả A-nan:</p>
-<span class="kinh-cite">SA 615 - T99 0172b08–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 615 - T99 0172b08–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khi tâm uể oải: nắm tướng thanh tịnh - SA 615 ¶6</div><div class="kinh-body">
 <p class="han">佛告阿難：「善哉！善哉！應如是學四念處善繫心住，知前後昇降。所以者何？心於外求，然後制令求其心，散亂心、不解脫皆如實知。若比丘於身身觀念住，於彼身身觀念住已，若身躭睡，心法懈怠，彼比丘當起淨信，取於淨相，起淨信心；憶念淨相已，其心則悅，悅已生喜；其心喜已，身則猗息；身猗息已，則受身樂；受身樂已，其心則定。心定者，聖弟子當作是學：『我於此義，外散之心攝令休息，不起覺想及已觀想，無覺無觀，捨念樂住；樂住已，如實知。』受、心、法念亦如是說。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Thiện tai! Thiện tai! Ưng như thị học tứ niệm xử thiện hệ tâm trú, tri tiền hậu thăng giáng. Sở dĩ giả hà? Tâm ư ngoại cầu, nhiên hậu chế lệnh cầu kỳ tâm, tản loạn tâm, bất giải thoát giai như thực tri. Nhược Tỳ-kheo ư thân thân quán niệm trú, ư bỉ thân thân quán niệm trú dĩ, nhược thân đam thuỵ, tâm pháp giải đãi, bỉ Tỳ-kheo đương khởi tịnh tín, thủ ư tịnh tương, khởi tịnh tín tâm; ức niệm tịnh tương dĩ, kỳ tâm tắc duyệt, duyệt dĩ sanh hỷ; kỳ tâm hỷ dĩ, thân tắc y tức; thân y tức dĩ, tắc thọ thân lạc; thọ thân lạc dĩ, kỳ tâm tắc định. Tâm định giả, thánh đệ tử đương tác thị học: ‘Ngã ư thử nghĩa, ngoại tản chi tâm nhiếp lệnh hưu tức, bất khởi giác tưởng cập dĩ quán tưởng, vô giác vô quán, xả niệm lạc trú; lạc trú dĩ, như thực tri.’ Thọ, tâm, pháp niệm diệc như thị thuyết.”</p>
 <p class="viet">“Lành thay! Lành thay! Nên học như vậy, an trụ nơi bốn Niệm xứ với tâm được buộc chặt, biết có sự trước sau lên xuống. Vì sao? Tâm tìm cầu bên ngoài, sau đó mới chế phục khiến tìm cầu tâm ấy; tâm tán loạn, không giải thoát, thảy đều như thật biết. Nếu Tỳ-kheo an trụ niệm xứ quán thân trên thân; vị ấy sau khi an trụ niệm xứ quán thân trên thân, nếu thân ham ngủ, tâm pháp biếng nhác, thì Tỳ-kheo này nên khởi tịnh tín, nắm lấy tướng tịnh. Sau khi khởi tín tâm thanh tịnh, nhớ nghĩ tướng tịnh rồi, tâm vị ấy sẽ khoan khoái; do tâm khoan khoái mà sanh hỷ. Do tâm hỷ nên thân khinh an. Sau khi thân khinh an thì sẽ được cảm thọ thân lạc. Sau khi cảm thọ thân lạc thì tâm sẽ định. Với tâm định, Thánh đệ tử hãy học điều này: ‘Tôi đối với nghĩa này, nếu tâm còn phân tán ra ngoài, thì nên nhiếp phục khiến cho nó dừng nghỉ, không còn khởi giác tưởng và quán tưởng. Không giác, không quán, an trụ lạc với xả và chánh niệm. Sau an trú lạc, thì biết như thật. Niệm xứ thọ, tâm, pháp cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 615 - T99 0172b10–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 615 - T99 0172b10–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 615 - T99 0172b21–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 615 - T99 0172b21–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa615/vi/tue_sy-thang" target="_blank" rel="noopener">sa615/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

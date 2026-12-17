@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">Nói như trên, chỉ có một vài điểm sai biệt như:</p>
-<span class="kinh-cite">SA 354 - T99 0099b20–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 354 - T99 0099b20–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không biết như thật thì không thể vượt thoát - SA 354 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘……如上說。差別者：「若諸沙門、婆羅門於六入處不如實知，而欲超度觸者，無有是處，觸集、觸滅、觸滅道跡超度者，無有是處。如是超度受、愛、取、有、生、老、死者，無有是處，超度老死集、老死滅、老死滅道跡者，無有是處。若沙門、婆羅門於六入處如實知，六入處集、六入處滅、六入處滅道跡如實知，而超度觸者，斯有是處。如是超度受、愛、取、有、生、老、死者，斯有是處，乃至超度老死滅道跡者，斯有是處。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo … … như thướng thuyết. Sai biệt giả: “Nhược chư sa-môn, Bà-la-môn ư lục nhập xử bất như thực tri, nhi dục siêu độ xúc giả, vô hữu thị xử, xúc tập, xúc diệt, xúc diệt đạo tích siêu độ giả, vô hữu thị xử. Như thị siêu độ thọ, ái, thủ, hữu, sanh, lão, tử giả, vô hữu thị xử, siêu độ lão tử tập, lão tử diệt, lão tử diệt đạo tích giả, vô hữu thị xử. Nhược sa-môn, Bà-la-môn ư lục nhập xử như thực tri, lục nhập xử tập, lục nhập xử diệt, lục nhập xử diệt đạo tích như thực tri, nhi siêu độ xúc giả, tư hữu thị xử. Như thị siêu độ thọ, ái, thủ, hữu, sanh, lão, tử giả, tư hữu thị xử, nãi chí siêu độ lão tử diệt đạo tích giả, tư hữu thị xử.”</p>
 <p class="viet">“Nếu các Sa-môn, Bà-la-môn nào không biết như thật về sáu nhập xứ mà muốn vượt thoát khỏi xúc, thì không thể có được; đối với sự tập khởi của xúc, sự diệt tận của xúc, con đường đưa đến sự diệt tận của xúc mà muốn vượt thoát, thì cũng không thể có được. Cũng vậy, đối với thọ, ái, thủ, hữu, sanh, già chết mà muốn vượt thoát khỏi chúng, điều này cũng không thể có được. Và muốn vượt thoát khỏi sự tập khởi của già chết, sự diệt tận của già chết, con đường đưa đến sự diệt tận của già chết, điều này không thể có được.</p>
-<span class="kinh-cite">SA 354 - T99 0099b20–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 354 - T99 0099b20–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật thì có thể vượt thoát - SA 354 ¶4</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘……如上說。差別者：「若諸沙門、婆羅門於六入處不如實知，而欲超度觸者，無有是處，觸集、觸滅、觸滅道跡超度者，無有是處。如是超度受、愛、取、有、生、老、死者，無有是處，超度老死集、老死滅、老死滅道跡者，無有是處。若沙門、婆羅門於六入處如實知，六入處集、六入處滅、六入處滅道跡如實知，而超度觸者，斯有是處。如是超度受、愛、取、有、生、老、死者，斯有是處，乃至超度老死滅道跡者，斯有是處。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo … … như thướng thuyết. Sai biệt giả: “Nhược chư sa-môn, Bà-la-môn ư lục nhập xử bất như thực tri, nhi dục siêu độ xúc giả, vô hữu thị xử, xúc tập, xúc diệt, xúc diệt đạo tích siêu độ giả, vô hữu thị xử. Như thị siêu độ thọ, ái, thủ, hữu, sanh, lão, tử giả, vô hữu thị xử, siêu độ lão tử tập, lão tử diệt, lão tử diệt đạo tích giả, vô hữu thị xử. Nhược sa-môn, Bà-la-môn ư lục nhập xử như thực tri, lục nhập xử tập, lục nhập xử diệt, lục nhập xử diệt đạo tích như thực tri, nhi siêu độ xúc giả, tư hữu thị xử. Như thị siêu độ thọ, ái, thủ, hữu, sanh, lão, tử giả, tư hữu thị xử, nãi chí siêu độ lão tử diệt đạo tích giả, tư hữu thị xử.”</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào biết như thật sáu nhập xứ; biết như thật đối với sự tập khởi của sáu nhập xứ, đối với sự diệt tận của sáu nhập xứ, đối với con đường đưa đến sự diệt tận của sáu nhập xứ, thì vượt thoát khỏi sự hiện hữu của xúc; điều này có thể có được. Cũng vậy, muốn vượt thoát khỏi thọ, ái, thủ, hữu, sanh, già chết, điều này có thể có được,… muốn vượt thoát khỏi con đường đưa đến sự diệt tận của già chết, điều này có thể có được.”</p>
-<span class="kinh-cite">SA 354 - T99 0099b20–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 354 - T99 0099b20–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như lão tử, nãi chí lục nhập xử tam kinh. Như thị lão tử, nãi chí hành tam kinh, diệc như thị thuyết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng vậy, từ già chết… lục nhập xứ có ba kinh, từ già chết đến hành có ba kinh cũng nói như vậy.</p>
-<span class="kinh-cite">SA 354 - T99 0099b29–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 354 - T99 0099b29–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa354/vi/tue_sy-thang" target="_blank" rel="noopener">sa354/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

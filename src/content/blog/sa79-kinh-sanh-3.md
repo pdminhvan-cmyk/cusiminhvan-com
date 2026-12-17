@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Sắc quá khứ, vị lai còn là vô thường, huống nữa là sắc hiện tại. Ða văn Thánh đệ tử quán sát như vậy rồi, không nuối tiếc sắc quá khứ, không cầu mong sắc vị lai, và đối với sắc hiện tại nhàm chán, ly dục, diệt tận. Ðối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
-<span class="kinh-cite">SA 79 - T99 0020a11–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa79/vi/tue_sy-thang" target="_blank" rel="noopener">sa79/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 79 - T99 0020a11–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa79/vi/tue_sy-thang" target="_blank" rel="noopener">sa79/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì có ba thời nên mới tu tập - SA 79 ¶3</div><div class="kinh-body">
 <p class="han">「比丘！若無過去色者，多聞聖弟子無不顧過去色；以有過去色故，多聞聖弟子不顧過去色。若無未來色者，多聞聖弟子無不欣未來色；以有未來色故，多聞聖弟子不欣未來色。若無現在色者，多聞聖弟子不於現在色生厭、離欲、滅盡向；以欲現在色故，多聞聖弟子於現在色生厭、離欲、滅盡向。受、想、行、識亦如是說。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Nhược vô quá khứ sắc giả, đa văn thánh đệ tử vô bất cố quá khứ sắc; dĩ hữu quá khứ sắc cố, đa văn thánh đệ tử bất cố quá khứ sắc. Nhược vô vị lai sắc giả, đa văn thánh đệ tử vô bất hân vị lai sắc; dĩ hữu vị lai sắc cố, đa văn thánh đệ tử bất hân vị lai sắc. Nhược vô hiện tại sắc giả, đa văn thánh đệ tử bất ư hiện tại sắc sanh yếm, ly dục, diệt tận hướng; dĩ dục hiện tại sắc cố, đa văn thánh đệ tử ư hiện tại sắc sanh yếm, ly dục, diệt tận hướng. Thọ, tưởng, hành, thức diệc như thị thuyết.”</p>
 <p class="viet">“Tỳ kheo, nếu không có sắc quá khứ, Ða văn Thánh đệ tử không có việc không nuối tiếc sắc quá khứ; vì có sắc quá khứ cho nên Ða văn Thánh đệ tử không nuối tiếc sắc quá khứ. Nếu không có sắc vị lai, Ða văn Thánh đệ tử không có việc không cầu mong sắc vị lai rồi; vì có sắc vị lai cho nên Ða văn Thánh đệ tử không cầu mong sắc vị lai. Nếu không có sắc hiện tại, Ða văn Thánh đệ tử không có việc đối với sắc hiện tại mà nhàm chán, hướng đến lìa dục, diệt tận; vì có sắc hiện tại cho nên Ða văn Thánh đệ tử đối với sắc hiện tại mà nhàm chán, hướng đến lìa dục, diệt tận. Ðối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 79 - T99 0020a14–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa79/vi/tue_sy-thang" target="_blank" rel="noopener">sa79/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 79 - T99 0020a14–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa79/vi/tue_sy-thang" target="_blank" rel="noopener">sa79/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。如無常，苦、空、非我三經，亦如是說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như vô thường, khổ, không, phi ngã tam kinh, diệc như thị thuyết.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 79 - T99 0020a22–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa79/vi/tue_sy-thang" target="_blank" rel="noopener">sa79/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 79 - T99 0020a22–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa79/vi/tue_sy-thang" target="_blank" rel="noopener">sa79/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

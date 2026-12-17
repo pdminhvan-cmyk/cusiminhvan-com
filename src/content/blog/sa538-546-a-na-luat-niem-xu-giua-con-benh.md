@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật trả lời Tôn giả Đại Mục-kiền-liên:</p>
 <p class="viet">“Đối với pháp bốn Niệm xứ tu tập, tu tập nhiều, nhờ đó nên thành tựu oai đức, thần lực lớn này. Bốn Niệm xứ là gì? Niệm xứ quán thân trên nội thân, tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Cũng vậy, niệm xứ quán thân trên ngoại, nội ngoại thân; nội thọ, ngoại thọ, nội ngoại thọ; nội tâm, ngoại tâm, nội ngoại tâm; nội pháp, ngoại pháp, nội ngoại pháp; tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Đó gọi là bốn Niệm xứ được tu tập, tu tập nhiều, sẽ thành tựu oai đức, thần lực lớn này. Đối với ngàn núi Tu-di, tôi chỉ dùng chút phương tiện mà có thể xem xét tất cả. Như người mắt sáng leo lên đỉnh núi cao, nhìn xuống thấy ngàn rừng cây đa-la. Cũng vậy, đối với bốn Niệm xứ, tôi tu tập, tu tập nhiều, nên thành tựu được oai đức, thần lực lớn này, tôi chỉ dùng chút phương tiện mà thấy được cả ngàn núi Tu-di. Như vậy, thưa Tôn giả Đại Mục-kiền-liên, đối với bốn Niệm xứ, tôi tu tập, tu tập nhiều, nên thành tựu oai đức, thần lực lớn này.”</p>
 <p class="viet">Hai vị Tôn giả bàn luận xong, mỗi người liền từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 538 - T99 0140a08–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa538/vi/tue_sy-thang" target="_blank" rel="noopener">sa538/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 538 - T99 0140a08–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa538/vi/tue_sy-thang" target="_blank" rel="noopener">sa538/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA540 - Kinh Sở Hoạn (1) (<span class="han">所患</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật bảo các Tỳ-kheo:</p>
 <p class="viet">“Tâm trụ bốn Niệm xứ nên mỗi khi tôi cử động, thân thể dù có bị đau đớn, cũng có thể chịu đựng được với chánh niệm, chánh tri. Những gì là bốn Niệm xứ? Đó là, niệm xứ quán thân trên nội thân cho đến niệm xứ quán thọ, tâm, pháp. Đó gọi là trụ bốn Niệm xứ, có thể chịu đựng tất cả mọi đau đớn nơi thân, với chánh niệm, chánh tri.”</p>
 <p class="viet">Các Tôn giả cùng nhau bàn luận xong, tùy hỷ vui vẻ, mỗi người từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 540 - T99 0140b27–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa540/vi/tue_sy-thang" target="_blank" rel="noopener">sa540/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 540 - T99 0140b27–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa540/vi/tue_sy-thang" target="_blank" rel="noopener">sa540/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA542 - Kinh Hữu Học Lậu Tận (<span class="han">盡諸漏</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo còn ở địa vị hữu học mà hướng thượng muốn cầu an trụ Niết-bàn an ổn; Thánh đệ tử tu tập, tu tập nhiều như thế nào để ở trong pháp luật này có thể dứt sạch các lậu, tâm giải thoát, tuệ giải thoát, ngay trong đời này tự biết tác chứng: Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa. Hãy an trụ nơi bốn Niệm xứ. Những gì là bốn Niệm xứ? Đó là, niệm xứ quán thân trên nội thân cho đến niệm xứ quán thọ, tâm, pháp. Tu tập bốn Niệm xứ như vậy, tu tập nhiều, ở trong pháp luật này có thể dứt sạch các lậu, tâm giải thoát vô lậu, tuệ giải thoát, ngay trong đời này tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Các Tỳ-kheo nghe Tôn giả A-na-luật nói xong, tùy hỷ vui vẻ, mỗi người từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 542 - T99 0140c26–0141a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa542/vi/tue_sy-thang" target="_blank" rel="noopener">sa542/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 542 - T99 0140c26–0141a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa542/vi/tue_sy-thang" target="_blank" rel="noopener">sa542/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA543 - Kinh A-la-hán Tỳ-kheo (<span class="han">阿漢羅比丘</span>)
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật trả lời các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào, các lậu đã dứt sạch, việc làm đã xong, đã trút bỏ gánh nặng, đã lìa các kết sử hữu, bằng chánh trí tâm khéo giải thoát; vị ấy cũng tu bốn Niệm xứ. Vì sao? Vì để đắc những gì chưa đắc, chứng những gì chưa chứng, hiện tại sống an lạc. Tại sao như thế? Vì tôi cũng đã lìa các hữu lậu, đã đắc quả A-la-hán, việc làm đã xong, tâm khéo giải thoát, cũng tu bốn Niệm xứ, để đắc những gì chưa đắc, chứng những gì chưa chứng, đến chỗ chưa đến,… cho đến hiện tại sống an lạc.”</p>
 <p class="viet">Các Tôn giả bàn luận xong, đều tùy hỷ vui vẻ, mỗi người từ chỗ ngồi đứng dậy, ra đi.</p>
-<span class="kinh-cite">SA 543 - T99 0141a16–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa543/vi/tue_sy-thang" target="_blank" rel="noopener">sa543/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 543 - T99 0141a16–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa543/vi/tue_sy-thang" target="_blank" rel="noopener">sa543/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA544 - Kinh Hà Cố Xuất Gia (<span class="han">何故出家</span>)
@@ -119,7 +119,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật bảo:</p>
 <p class="viet">“Các ông hãy lắng nghe và suy nghĩ kỹ, tôi sẽ vì các ông mà nói. Nếu Tỳ-kheo tu niệm xứ quán thân trên nội thân cho đến niệm xứ quán pháp trên pháp.”</p>
 <p class="viet">Bấy giờ, chúng xuất gia ngoại đạo nghe Tôn giả A-na-luật nói xong, tùy hỷ hoan hỷ, mỗi người từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 544 - T99 0141b02–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa544/vi/tue_sy-thang" target="_blank" rel="noopener">sa544/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 544 - T99 0141b02–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa544/vi/tue_sy-thang" target="_blank" rel="noopener">sa544/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA545 - Kinh Hướng Niết-bàn (<span class="han">松林</span>)
@@ -131,7 +131,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-na-luật ở tại tinh xá Tòng lâm, nước Xá-vệ. Khi ấy Tôn giả A-na-luật nói với các Tỳ-kheo:</p>
 <p class="viet">“Ví như cây lớn sanh trưởng mà nghiêng xuống dưới, càng nghiêng sâu càng muốn đổ. Nếu chặt rễ nó, cây sẽ phải ngã, thuận theo chiều nghiêng xuống. Cũng vậy, Tỳ-kheo tu bốn Niệm xứ, lâu ngày nhắm thẳng tới, đào sâu, vận chuyển, hướng đến viễn ly, nhắm thẳng tới, đào sâu, vận chuyển, hướng đến giải thoát; nhắm thẳng tới, đào sâu, vận chuyển, hướng đến Niết-bàn.”</p>
 <p class="viet">Tôn giả A-na-luật nói kinh này xong, các Tỳ-kheo nghe những gì đã nói, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 545 - T99 0141b15–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa545/vi/tue_sy-thang" target="_blank" rel="noopener">sa545/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 545 - T99 0141b15–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa545/vi/tue_sy-thang" target="_blank" rel="noopener">sa545/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA546 - Kinh Tháo Quán Trượng (<span class="han">澡灌杖</span>)
@@ -157,7 +157,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đức Thế Tôn hiện tại đang ở giữa những người Ba-la-kỳ, nơi rừng cây Kỳ-đà, vườn Cấp cô độc, thành Xá vệ, nước Câu-tát-la.”</p>
 <p class="viet">Bấy giờ, Phạm chí từ chỗ ngồi đứng dậy, sửa lại y phục, trịch vai áo bên hữu, gối phải quỳ sát đất, hướng về nơi ở của Phật chắp tay tán thán: ‘Nam-mô Phật! Nam-mô Phật Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác có thể lìa mọi sự ràng buộc của tham dục, hoàn toàn xa lìa mọi sự trói buộc của tham dục và các kiến dục, sạch hết cội gốc.’</p>
 <p class="viet">Bấy giờ, Phạm chí cầm gậy tháo quán nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ hoan hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 546 - T99 0141b23–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa546/vi/tue_sy-thang" target="_blank" rel="noopener">sa546/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 546 - T99 0141b23–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa546/vi/tue_sy-thang" target="_blank" rel="noopener">sa546/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tranh giành vì của cải là tham dục; tranh giành vì quan điểm là kiến dục. Cả hai đều là dây trói, chỉ khác hình thức.

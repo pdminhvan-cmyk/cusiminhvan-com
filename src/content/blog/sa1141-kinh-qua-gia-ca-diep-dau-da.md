@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Tôn giả Ma-ha Ca-diếp ở tại giảng đường Lộc tử mẫu trong vườn phía Đông nước Xá-vệ. Buổi chiều, sau khi từ thiền tịnh dậy, đến chỗ Phật, cúi đầu lễ dưới chân, ngồi xuống một bên. Khi ấy, Thế Tôn bảo Ma-ha Ca-diếp:</p>
 <p class="viet">“Ông nay đã già, các căn suy yếu, y phấn tảo nặng, y của Ta nhẹ tốt. Nay ông có thể ở trong chúng mặc y nhẹ hoại sắc do cư sĩ cúng.”</p>
-<span class="kinh-cite">SA 1141 - T99 0301c08–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1141 - T99 0301c08–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ca-diếp giữ hạnh đầu-đà vì hai nghĩa - SA 1141 ¶3-5</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thầy quán sát có bao nhiêu nghĩa mà tập hạnh a-luyện-nhã, tán thán pháp a-luyện-nhã; mặc y phấn tảo, khất thực, tán thán pháp mặc y phấn tảo, khất thực?”</p>
 <p class="viet">Ca-diếp bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con quán sát thấy có hai nghĩa: Hiện tại được nghĩa sống an lạc; đời vị lai, làm gương cho chúng sanh. Vì chúng sanh đời vị lai sẽ nghĩ như vầy: ‘Thượng tọa quá khứ có sáu thần thông, xuất gia lâu ngày, phạm hạnh thuần thục, được Thế Tôn khen ngợi và được những vị phạm hạnh trí tuệ phụng sự. Vị ấy lâu dài tập hạnh a-luyện-nhã, tán thán pháp a-luyện-nhã; mặc y phấn tảo, khất thực, tán thán pháp mặc y phấn tảo, khất thực.’ Nếu ai nghe được điều này, tâm họ sẽ thanh tịnh và tùy hỷ, lúc nào cũng được an lạc và lợi ích.”</p>
-<span class="kinh-cite">SA 1141 - T99 0301c12–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1141 - T99 0301c12–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật khen ngợi pháp đầu-đà - SA 1141 ¶6-7</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Ca-diếp, ông là người trong lâu dài đem lại nhiều lợi ích, an lạc cho chúng sanh, thương xót thế gian và an lạc trời, người.”</p>
 <p class="viet">Phật bảo Ca-diếp:</p>
 <p class="viet">“Nếu có người nào hủy báng pháp đầu-đà, tức là hủy báng Ta. Nếu có người nào tán thán pháp đầu-đà, tức là tán thán Ta. Vì sao? Vì pháp đầu-đà là pháp Ta luôn luôn xưng danh và tán thán. Cho nên, Ca-diếp, người a-luyện-nhã, nên tán thán a-luyện-nhã; người mặc y phấn tảo, khất thực, nên tán thán pháp mặc y phấn tảo khất thực.”</p>
-<span class="kinh-cite">SA 1141 - T99 0301c22–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1141 - T99 0301c22–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，摩訶迦葉聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ma-ha Ca-diếp văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, Ma-ha Ca-diếp nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1141 - T99 0301c29–c30 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1141 - T99 0301c29–c30 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1141/vi/tue_sy-thang" target="_blank" rel="noopener">sa1141/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

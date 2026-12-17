@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 167 - T99 0045a27–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa167/vi/tue_sy-thang" target="_blank" rel="noopener">sa167/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 167 - T99 0045a27–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa167/vi/tue_sy-thang" target="_blank" rel="noopener">sa167/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA169 - Kinh Thế Gian Ngã Thường (<span class="han">世間我常等</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên(kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 169 - T99 0045b16–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa169/vi/tue_sy-thang" target="_blank" rel="noopener">sa169/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 169 - T99 0045b16–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa169/vi/tue_sy-thang" target="_blank" rel="noopener">sa169/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA170 - Kinh Ngu Lạc Niết-bàn (<span class="han">娛樂涅槃</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 170 - T99 0045b27–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa170/vi/tue_sy-thang" target="_blank" rel="noopener">sa170/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 170 - T99 0045b27–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa170/vi/tue_sy-thang" target="_blank" rel="noopener">sa170/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA171 - Kinh Ngã Chánh Đoạn (<span class="han">我正斷</span>)
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 171 - T99 0045c06–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa171/vi/tue_sy-thang" target="_blank" rel="noopener">sa171/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 171 - T99 0045c06–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa171/vi/tue_sy-thang" target="_blank" rel="noopener">sa171/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA172 - Kinh Vô Thường Pháp Đương Đoạn (1) (<span class="han">無常法當斷</span>)
@@ -98,7 +98,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu pháp là vô thường, thì nên đoạn trừ; khi đãø đoạn trừ được pháp này rồi, thì sẽ được nhiều lợi ích và luôn luôn được an lạc. Pháp nào là vô thường? Sắc là vô thường; thọ, tưởng, hành, thức là vô thường.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 172 - T99 0045c16–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa172/vi/tue_sy-thang" target="_blank" rel="noopener">sa172/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 172 - T99 0045c16–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa172/vi/tue_sy-thang" target="_blank" rel="noopener">sa172/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA173 - Kinh Vô Thường Pháp Đương Đoạn (2) (<span class="han">無常法當斷</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu pháp quá khứ là vô thường, thì nên đoạn trừ; khi đã đoạn trừ pháp này rồi, thì sẽ được nhiều lợi ích và luôn luôn được an lạc. Pháp quá khứ nào là vô thường? Sắc quá khứ là pháp vô thường, dục quá khứ là pháp vô thường, nên pháp này phải đoạn trừ; khi đã đoạn trừ pháp này rồi, thì sẽ được nhiều lợi ích và luôn luôn được an lạc; đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng vậy, các kinh: Vị lai, Hiện tại, Quá khứ; Hiện tại-vị lai; Hiện tại-quá khứ; Vị lai-quá khứ; Vị lai-hiện tại; chi tiết như kinh trên.</p>
-<span class="kinh-cite">SA 173 - T99 0045c21–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa173/vi/tue_sy-thang" target="_blank" rel="noopener">sa173/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 173 - T99 0045c21–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa173/vi/tue_sy-thang" target="_blank" rel="noopener">sa173/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA174 - Kinh Cầu Đại Sư (<span class="han">求大師</span>)
@@ -126,7 +126,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cũng vậy, tám kinh sau đây:</p>
 <p class="viet">Các kinh sau đây, mỗi kinh thêm các chi tiết như tám kinh trên:</p>
 <p class="viet">Như kinh “Đoạn nghĩa” các kinh sau đây cũng có nội dung như vậy:</p>
-<span class="kinh-cite">SA 174 - T99 0046a01–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa174/vi/tue_sy-thang" target="_blank" rel="noopener">sa174/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 174 - T99 0046a01–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa174/vi/tue_sy-thang" target="_blank" rel="noopener">sa174/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA175 - Kinh Thiêu Đầu Y (<span class="han">燒頭衣</span>)
@@ -146,7 +146,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như tám kinh Thí dụ cứu lửa trên đầu đã nói chi tiết như trên.</p>
 <p class="viet">Cũng như “Cầu bậc Đại sư”, các kinh “Chủng chủng giáo”, “Tùy thuận giáo”, chi tiết như trên đã nói.</p>
 <p class="viet">Cũng ý nghĩa như “đoạn”, các kinh có nghĩa “tận, thổ, chỉ, xả, diệt, một” cũng chi tiết như vậy.</p>
-<span class="kinh-cite">SA 175 - T99 0046a17–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa175/vi/tue_sy-thang" target="_blank" rel="noopener">sa175/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 175 - T99 0046a17–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa175/vi/tue_sy-thang" target="_blank" rel="noopener">sa175/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu trả lời của các Tỳ-kheo rất tự nhiên: lửa cháy thì phải dập ngay. Phật chỉ lấy đúng phản xạ ấy đặt vào việc tu: điều gấp nhất là dập lửa tham ái nơi năm uẩn.
@@ -164,7 +164,7 @@ Câu trả lời của các Tỳ-kheo rất tự nhiên: lửa cháy thì phải
 <p class="viet">Vì muốn đoạn trừ chúng, nên tùy thuận tu quán trụ nội thân trên thân. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">Cũng như “Tùy thuận tu tập với sự quán trụ thân trên nội thân,” có các kinh với nội dung tương tự:</p>
 <p class="viet">Cũng như kinh với nghĩa “Đoạn trừ vô thường, hãy tu bốn Niệm xứ.” Cũng vậy các kinh: tri nghĩa, tận nghĩa, thổ nghĩa, chỉ nghĩa, xả nghĩa, diệt nghĩa, một nghĩa nên tùy thuận tu Tứ niệm xứ cũng dạy như trên.</p>
-<span class="kinh-cite">SA 176 - T99 0046b03–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa176/vi/tue_sy-thang" target="_blank" rel="noopener">sa176/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 176 - T99 0046b03–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa176/vi/tue_sy-thang" target="_blank" rel="noopener">sa176/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

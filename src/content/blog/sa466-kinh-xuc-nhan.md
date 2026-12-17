@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả La-hầu-la đi đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, biết cái gì, thấy cái gì, để ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn?”</p>
-<span class="kinh-cite">SA 466 - T99 0119a12–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 466 - T99 0119a12–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ba thọ lấy xúc làm nhân - SA 466 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo La-hầu-la: “Hữu tam thọ — — khổ thọ, lạc thọ, bất khổ bất lạc thọ. Thử tam thọ hà nhân, hà tập, hà sanh, hà chuyển? Vị thử tam thọ, xúc nhân, xúc tập, xúc sanh, xúc chuyển; bỉ bỉ xúc nhân, bỉ bỉ thọ sanh, nhược bỉ bỉ xúc diệt, bỉ bỉ thọ diệc diệt, chỉ, thanh lương, một. Như thị tri, như thị kiến ngã thử thức cập ngoại cảnh giới nhất thiết tương, đắc vô hữu ngã, ngã sở kiến, ngã mạn hệ trước sử.”</p>
 <p class="viet">Phật bảo La-hầu-la:</p>
 <p class="viet">“Có ba thứ thọ, đó là khổ thọ, lạc thọ, không khổ không lạc thọ. Ba thọ này do nhân gì, tập gì, sanh gì, chuyển gì? Tức là, ba thọ này, xúc là nhân, là tập, là sanh, là chuyển. Do xúc nhân như thế này, thế kia sanh các thọ như thế này, thế kia. Nếu xúc thế này thế kia diệt, thọ thế này thế kia cũng diệt, tĩnh chỉ, thanh lương, tịch tĩnh. Biết như vậy, thấy như vậy thì ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn.”</p>
-<span class="kinh-cite">SA 466 - T99 0119a15–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 466 - T99 0119a15–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả La-hầu-la văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 466 - T99 0119a20–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 466 - T99 0119a20–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

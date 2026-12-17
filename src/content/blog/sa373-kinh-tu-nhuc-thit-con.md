@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Đó, một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức.</p>
-<span class="kinh-cite">SA 373 - T99 0102b19–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 373 - T99 0102b19–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đoàn thực: hai vợ chồng ăn thịt con - SA 373 ¶3-6</div><div class="kinh-body">
@@ -54,28 +54,28 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Phàm ăn thức ăn vo nắm nên quán như vậy. Khi quán như vậy thì thức ăn vo nắm được đoạn, được biết; thức ăn vo nắm được đoạn, được biết rồi, đối với năm công đức của dục, tâm tham ái sẽ đoạn trừ. Đối với ngũ dục tâm tham ái đã đoạn trừ, Ta không thấy đa văn Thánh đệ tử kia trên năm công đức của dục còn có một kết sử nào mà không dứt. Bởi vì còn có một kết sử trói buộc thì sẽ tái sanh lại cõi đời này.</p>
-<span class="kinh-cite">SA 373 - T99 0102b21–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 373 - T99 0102b21–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xúc thực: con bò bị lột da - SA 373 ¶7</div><div class="kinh-body">
 <p class="han">「云何比丘觀察觸食？譬如有牛，生剝其皮，在在處處，諸蟲唼食，沙土坌塵，草木針刺，若依於地，地蟲所食，若依於水，水蟲所食，若依空中，飛蟲所食，臥起常有苦毒此身。如是，比丘！於彼觸食，當如是觀。如是觀者，觸食斷知，觸食斷知者，三受則斷，三受斷者，多聞聖弟子於上無所復作，所作已作故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo quán sát xúc thực? Thí như hữu ngưu, sanh bác kỳ bì, tại tại xử xử, chư trùng xiệp thực, sa thổ bộn trần, thảo mộc châm thích, nhược y ư địa, địa trùng sở thực, nhược y ư thủy, thủy trùng sở thực, nhược y không trung, phi trùng sở thực, ngoạ khởi thường hữu khổ độc thử thân. Như thị, Tỳ-kheo! Ư bỉ xúc thực, đương như thị quán. Như thị quán giả, xúc thực đoạn tri, xúc thực đoạn tri giả, tam thọ tắc đoạn, tam thọ đoạn giả, đa văn thánh đệ tử ư thướng vô sở phục tác, sở tác dĩ tác cố.</p>
 <p class="viet">“Tỳ-kheo quán sát thức ăn bằng xúc chạm như thế nào? Ví như con bò bị lột da sống, khắp mọi nơi trên thân bị các sâu bọ rút rỉa, đất cát, bụi bặm, cây cỏ châm chích. Nếu như nằm nơi đất thì bị trùng ở đất ăn, nếu nằm nơi nước thì bị trùng ở nước ăn, nếu ở nơi hư không thì bị phi trùng ăn; nằm xuống đứng lên thường bị đau đớn thân mình. Như vậy, Tỳ-kheo đối với xúc thực nên quán như thế. Khi quán như thế thì xúc thực được đoạn, được biết. Người đã đoạn đã biết xúc thực, thì ba thọ ắt sẽ đoạn trừ. Ba thọ đã được đoạn trừ, đa văn Thánh đệ tử không còn điều gì cần phải làm thêm nữa, vì những việc cần làm đã làm xong.</p>
-<span class="kinh-cite">SA 373 - T99 0102c06–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 373 - T99 0102c06–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ý tư thực: đống lửa lớn - SA 373 ¶8</div><div class="kinh-body">
 <p class="han">「云何比丘觀察意思食？譬如聚落城邑邊有火起，無煙無炎，時有士夫聰明黠慧，背苦向樂，厭死樂生，作如是念：『彼有大火，無煙無炎，行來當避，莫令墮中，必死無疑。』作是思惟，常生思願，捨遠而去。觀意思食，亦復如是。如是觀者，意思食斷；意思食斷者，三愛則斷；三愛斷者，彼多聞聖弟子於上更無所作，所作已作故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo quán sát ý tư thực? Thí như tụ lạc thành ấp biên hữu hoả khởi, vô yên vô viêm, thời hữu sĩ phu thông minh hiệt tuệ, bối khổ hướng lạc, yếm tử lạc sanh, tác như thị niệm: ‘Bỉ hữu đại hoả, vô yên vô viêm, hành lai đương tị, mạc lệnh đoạ trung, tất tử vô nghi.’ Tác thị tư duy, thường sanh tư nguyện, xả viễn nhi khứ. Quán ý tư thực, diệc phục như thị. Như thị quán giả, ý tư thực đoạn; ý tư thực đoạn giả, tam ái tắc đoạn; tam ái đoạn giả, bỉ đa văn thánh đệ tử ư thướng cánh vô sở tác, sở tác dĩ tác cố.</p>
 <p class="viet">“Tỳ-kheo quán sát thức ăn bằng ý chí như thế nào? Ví như ven làng xóm hay thành ấp bốc lửa, nhưng không có khói, không có ngọn lửa. Bấy giờ có người thông minh, có trí tuệ, xả bỏ khổ, hướng đến an vui, chán chết, thích sống, liền nghĩ như vầy: ‘Nơi kia có lửa lớn, nhưng không khói, không ngọn, người đi qua phải tránh, chớ để bị lạc vào trong đó, chắc chắn sẽ chết, không nghi gì nữa.’ Suy nghĩ như vậy rồi người này thường mong ước phải bỏ đi xa. Quán ý tư thực cũng như vậy. Người nào quán như vậy thì ý tư thực được đoạn; người trừ được ý tư thực thì ba ái chắc chắn sẽ dứt. Ba ái đã đoạn trừ, đa văn Thánh đệ tử không còn điều gì cần phải làm thêm nữa, vì những việc cần làm đã làm xong.</p>
-<span class="kinh-cite">SA 373 - T99 0102c13–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 373 - T99 0102c13–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thức thực: ba trăm mũi giáo - SA 373 ¶9</div><div class="kinh-body">
 <p class="han">「諸比丘！云何觀察識食？譬如國王，有防邏者，捉捕劫盜，縛送王所……」如前須深經廣說。「以彼因緣，受三百矛苦覺，晝夜苦痛，觀察識食，亦復如是。如是觀者，識食斷知，識食斷知者，名色斷知，名色斷知者，多聞聖弟子於上更無所作，所作已作故。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Vân hà quán sát thức thực? Thí như quốc vương, hữu phòng la giả, tróc bắt kiếp đạo, buộc tống vương sở … …” như tiền tu thâm kinh quảng thuyết. “Dĩ bỉ nhân duyên, thọ tam bách mâu khổ giác, trú dạ khổ thống, quán sát thức thực, diệc phục như thị. Như thị quán giả, thức thực đoạn tri, thức thực đoạn tri giả, danh sắc đoạn tri, danh sắc đoạn tri giả, đa văn thánh đệ tử ư thướng cánh vô sở tác, sở tác dĩ tác cố.”</p>
 <p class="viet">“Tỳ-kheo quán sát thức ăn của thức như thế nào? Ví như quốc vương có quân lính tuần phòng bắt được trộm cướp, trói lại đem đến chỗ nhà vua. (Như trong kinh Tu-thâm đã nói ở trước). Vì nhân duyên này nên phải chịu ba trăm mũi giáo, bị đau đớn khổ sở suốt ngày đêm. Quán sát thức thực cũng lại như vậy. Người nào quán như vậy thì thức thực được đoạn, được biết. Thức thực đã đoạn, đã biết rồi thì danh sắc sẽ được đoạn, được biết. Danh sắc đã đoạn, đã biết, đa văn Thánh đệ tử không còn điều gì cần phải làm thêm nữa, vì những việc cần làm đã làm xong.”</p>
-<span class="kinh-cite">SA 373 - T99 0102c21–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 373 - T99 0102c21–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 373 - T99 0102c26–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 373 - T99 0102c26–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa373/vi/tue_sy-thang" target="_blank" rel="noopener">sa373/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

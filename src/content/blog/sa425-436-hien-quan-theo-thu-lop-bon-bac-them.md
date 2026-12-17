@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Từ Tiểu thiên thế giới, con số được nhân lên đến một ngàn, thì đó gọi là Trung thiên thế giới. Khoảng giữa Trung thiên thế giới có chỗ tối tăm…” như trên đã nói, cho đến, “đối với bốn Thánh đế, nếu chưa hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 425 - T99 0111c27–0112a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa425/vi/tue_sy-thang" target="_blank" rel="noopener">sa425/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 425 - T99 0111c27–0112a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa425/vi/tue_sy-thang" target="_blank" rel="noopener">sa425/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA426 - Kinh Minh Ám (3) (<span class="han">千世界</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Từ Trung thiên thế giới, con số được nhân lên đến một ngàn, thì đó gọi là Tam thiên đại thiên thế giới. Khoảng giữa các thế giới này là chỗ tối tăm. Dù có mặt trời, mặt trăng vận hành, chiếu khắp thế giới đi nữa, nhưng những chúng sanh kia vẫn không thấy,…” cho đến “… rơi vào chỗ tối tăm của sanh, già, bệnh, chết, ưu, bi, khổ, não. Cho nên các Tỳ-kheo, đối với bốn Thánh đế, nếu chưa hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 426 - T99 0112a04–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa426/vi/tue_sy-thang" target="_blank" rel="noopener">sa426/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 426 - T99 0112a04–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa426/vi/tue_sy-thang" target="_blank" rel="noopener">sa426/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA427 - Kinh Thánh Đế (<span class="han">四聖諦</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh “Đương thuyết” (Ta sẽ nói) trên, cũng vậy, các kinh:</p>
 <p class="viet">Cũng nói như trên.</p>
-<span class="kinh-cite">SA 427 - T99 0112a12–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa427/vi/tue_sy-thang" target="_blank" rel="noopener">sa427/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 427 - T99 0112a12–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa427/vi/tue_sy-thang" target="_blank" rel="noopener">sa427/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA431 - Kinh Trượng (2) (<span class="han">杖</span>)
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như người ném gậy lên giữa hư không, gậy liền rơi trở xuống, hoặc rơi xuống đất sạch, hoặc rơi xuống đất không sạch. Cũng vậy, nếu Sa-môn, Bà-la-môn nào, không biết như thật về Khổ Thánh đế; không biết như thật về Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, vì không biết như thật, cho nên hoặc sanh vào đường lành, hoặc sanh vào đường ác. Thế nên các Tỳ-kheo đối với bốn Thánh đế, nếu chưa hiện quán, phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 431 - T99 0112b13–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa431/vi/tue_sy-thang" target="_blank" rel="noopener">sa431/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 431 - T99 0112b13–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa431/vi/tue_sy-thang" target="_blank" rel="noopener">sa431/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA432 - Kinh Ngũ Tiết Luân (<span class="han">五節</span>)
@@ -93,7 +93,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như cái bánh xe có năm tiết liên tục. Một người đại lực sĩ có thể quay nhanh bánh xe này. Cũng vậy, nếu Sa-môn, Bà-la-môn nào không biết như thật về Khổ Thánh đế, không biết như thật về Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, sẽ bị luân hồi trong năm đường, xoay vần một cách nhanh chóng; hoặc đọa vào địa ngục, hoặc đọa vào súc sanh, hoặc đọa vào ngạ quỷ, hoặc Trời, hoặc Người, rồi lại đọa vào đường ác, trường kỳ luân chuyển. Cho nên Tỳ-kheo nào đối với bốn Thánh đế, nếu chưa hiện quán, nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 432 - T99 0112b22–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa432/vi/tue_sy-thang" target="_blank" rel="noopener">sa432/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 432 - T99 0112b22–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa432/vi/tue_sy-thang" target="_blank" rel="noopener">sa432/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA433 - Kinh Tăng Thượng Thuyết Pháp (<span class="han">增上說法</span>)
@@ -104,7 +104,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như Lai, Ứng Cúng, Đẳng Chánh Giác thuyết pháp tăng thượng; nghĩa là bốn Thánh đế được khai thị, được thi thiết, được kiến lập, được phân biệt, được diễn giải, bày hiển hiện, được biểu lộ. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn mãnh liệt, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 433 - T99 0112c03–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa433/vi/tue_sy-thang" target="_blank" rel="noopener">sa433/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 433 - T99 0112c03–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa433/vi/tue_sy-thang" target="_blank" rel="noopener">sa433/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA434 - Kinh Hiệt Tuệ (<span class="han">黠慧</span>)
@@ -120,7 +120,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Nếu đối với bốn Thánh đế mà biết như thật, đó gọi là hiệt tuệ. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn mãnh liệt, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 434 - T99 0112c11–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa434/vi/tue_sy-thang" target="_blank" rel="noopener">sa434/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 434 - T99 0112c11–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa434/vi/tue_sy-thang" target="_blank" rel="noopener">sa434/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA435 - Kinh Tu-đạt (<span class="han">須達多</span>)
@@ -137,7 +137,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có người bảo: ‘Đối với Khổ Thánh đế chưa hiện quán mà đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế có thể hiện quán’, lời nói này không đúng. Vì sao? Vì đối với Khổ Thánh đế nếu chưa hiện quán mà đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế muốn hiện quán thì điều này không thể có được. Cũng giống như người lấy hai lá cây nhỏ xếp lại làm đồ đựng nước mang đi thời không thể có được. Cũng vậy, đối với Khổ Thánh đế chưa hiện quán mà đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế muốn hiện quán,’ thì điều này không thể có được.</p>
 <p class="viet">“Như có người lấy lá sen kết lại làm đồ chứa nước đem đi, thì việc này có thể có được. Cũng vậy, này gia chủ, đối với Khổ Thánh đế đã hiện quán rồi, thì đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế có thể hiện quán,’ điều này có thể có được. Cho nên, gia chủ, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn mãnh liệt, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 435 - T99 0112c22–0113a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa435/vi/tue_sy-thang" target="_blank" rel="noopener">sa435/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 435 - T99 0112c22–0113a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa435/vi/tue_sy-thang" target="_blank" rel="noopener">sa435/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA436 - Kinh Điện Đường (1) (<span class="han">殿堂</span>)
@@ -149,7 +149,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như có con đường bốn bậc thềm đi lên điện đường. Nếu có người nói: ‘Không cần lên bậc thứ nhất mà lên ngay bậc thứ hai, thứ ba, thứ tư, lên điện đường,’ thì điều này không thể có được. Vì sao? Phải do bậc đầu tiên rồi sau đó đến bậc thứ hai, bậc thứ ba, bậc thứ tư để lên được đến điện đường. Cũng vậy, Tỳ-kheo đối với Khổ Thánh đế chưa hiện quán mà đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế muốn hiện quán’, thì điều này không thể có được.</p>
 <p class="viet">“Này Tỳ-kheo, nếu có người nói: ‘Bằng bốn bậc thềm đưa lên điện đường, nhưng phải do từ bậc thềm đầu, rồi sau đó đến bậc thứ hai, bậc thứ ba, bậc thứ tư mới lên được điện đường,’ nói như vậy thì mới đúng. Vì sao? Vì phải do bậc thềm đầu tiên, sau đó mới leo lên bậc thềm thứ hai, thứ ba, thứ tư rồi lên được điện đường, việc này có thể có được. Cũng vậy Tỳ-kheo, nếu đối với Khổ Thánh đế đã hiện quán rồi, thì tuần tự đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế có thể hiện quán,’ nên nói như vậy. Vì sao? Vì đối với Khổ Thánh đế đã hiện quán, sau đó theo thứ lớp đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế hiện quán, việc này có thể có được.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 436 - T99 0113a13–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa436/vi/tue_sy-thang" target="_blank" rel="noopener">sa436/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 436 - T99 0113a13–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa436/vi/tue_sy-thang" target="_blank" rel="noopener">sa436/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Không ai bước lên bậc thứ tư mà bỏ qua bậc thứ nhất. Hiểu khổ là bậc đầu tiên, không thể nhảy cóc.

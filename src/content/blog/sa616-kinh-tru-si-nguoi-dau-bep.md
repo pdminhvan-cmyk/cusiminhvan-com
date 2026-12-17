@@ -37,14 +37,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy nắm chặt tướng tự tâm, chớ để phân tán ra ngoài. Vì sao? Vì nếu Tỳ-kheo ngu si, không hiểu biết rõ ràng, không khéo léo, không nắm lấy tướng nội tâm, mà chạy theo tướng bên ngoài, thì Tỳ-kheo này sau đó sẽ bị thoái giảm và tự sanh ra chướng ngại. Giống như người đầu bếp ngu si nếu không hiểu biết, không khéo léo điều hòa các vị để phụng dưỡng tôn chủ; chua, mặn, lạt, không vừa ý; không giỏi nắm bắt sở thích của chủ để điều các vị chua, mặn, lạt; không hay tự thân hầu hạ hai bên chủ, dò xem những nhu cầu của chủ, lắng nghe những sở thích của chủ, khéo nắm bắt được tâm ý chủ, rồi tùy ý pha chế điều hòa các vị để dâng cho chủ. Nếu không vừa ý, ông chủ sẽ không vui lòng; vì không vui lòng nên không ban thưởng và cũng không thương mến. Tỳ-kheo ngu si cũng lại như vậy, nếu không hiểu biết, không khéo léo, sống quán thân trên thân mà không thể dứt trừ tùy phiền não, không thể nhiếp giữ tâm mình; lại cũng không được nội tâm tịch tĩnh, không được chánh niệm, chánh tri thắng diệu; trong hiện tại, cũng không được bốn thứ pháp tăng thượng tâm sốngï an lạc nay trong hiện tại, cứu cánh Niết-bàn an ổn vốn chưa chứng đắc thì không thể chứng đắc. Đó gọi là Tỳ-kheo ngu si không hiểu biết, không khéo léo, không thể khéo thu nhiếp tướng nội tâm, mà chạy theo tướng bên ngoài, tự sanh chướng ngại.</p>
-<span class="kinh-cite">SA 616 - T99 0172b24–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 616 - T99 0172b24–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người đầu bếp khéo - SA 616 ¶3</div><div class="kinh-body">
 <p class="han">「若有比丘黠慧才辯，善巧方便，取內心已，然後取於外相，彼於後時終不退減，自生障閡。譬如厨士黠慧聰辯，善巧方便，供養尊主，能調眾味，酸醎酢淡，善取尊主所嗜之相，而和眾味，以應其心，聽其尊主所欲之味，數以奉之，尊主悅已，必得爵祿，愛念倍重。如是黠慧厨士善取尊主之心，比丘亦復如是。身身觀念住，斷上煩惱，善攝其心，內心寂止，正念正知，得四增心法，現法樂住，得所未得安隱涅槃，是名比丘黠慧辯才，善巧方便，取內心相，攝持外相，終無退減，自生障閡，受、心、法觀亦復如是。」</p>
 <p class="viet">“Nếu Tỳ-kheo nào, có trí tuệ biện tài, có phương tiện thiện xảo, sau khi nắm chặt nội tâm, rồi sau đó tiếp nhận tướng bên ngoài, thì Tỳ-kheo này về sau hoàn toàn không bị thoái giảm, hay tự tạo ra chướng ngại. Giống như người đầu bếp trí tuệ thông minh hiểu biết, có phương tiện thiện xảo, để cung phụng tôn chủ; có khả năng điều hòa các vị chua, ngọt, lạt, mặn; khéo bắt nắm dấu hiệu sở thích của chủ mà điều hòa các vị làm sao cho vừa lòng; lắng nghe vị mà chủ ưa thích, nhiều lần cung phụng. Khi chủ đã vừa lòng rồi, thì chắc chắn sẽ được yêu mến gấp bội và sẽ được trọng thưởng. Như vậy người đầu bếp có trí tuệ, khéo léo nắm bắt được tâm người chủ. Tỳ-kheo cũng lại như vậy, sống quán thân trên thân, đoạn trừ tùy phiền não, khéo biết nhiếp tâm mình, nội tâm tịch tĩnh, chánh niệm, chánh tri, đạt được bốn pháp tăng thượng tâm, sống an lạc ngay trong đời, đạt được cứu cánh an ổn Niết-bàn vốn chưa từng chứng đắc. Đó gọi là Tỳ-kheo có trí tuệ, biện tài, có phương tiện thiện xảo, hay nắm bắt tướng nội tâm và nắm bắt tướng bên ngoài, không bao giờ thoái giảm và tự bị chướng ngại.</p>
 <p class="viet">“Quán thọ, tâm, pháp cũng như vậy.”</p>
-<span class="kinh-cite">SA 616 - T99 0172c10–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 616 - T99 0172c10–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 616 - T99 0172c22–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 616 - T99 0172c22–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa616/vi/tue_sy-thang" target="_blank" rel="noopener">sa616/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

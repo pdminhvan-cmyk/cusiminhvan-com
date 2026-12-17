@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có Thiên tử Vô phiền tướng mạo tuyệt diệu, đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, thân tỏa ánh sáng chiếu khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Bấy giờ Thiên tử nói kệ:</p>
 <p class="viet">Sanh cõi trời Vô phiền,<br>Bảy Tỳ-kheo giải thoát;<br>Tham, sân, nhuế đã hết,<br>Siêu thoát vượt ân ái.</p>
 <p class="viet">Ai qua khỏi các dòng,<br>Quân ma chết khó vượt?<br>Ai bứt cùm ma chết,<br>Trọn thoát gông phiền não?</p>
-<span class="kinh-cite">SA 595 - T99 0159b05–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 595 - T99 0159b05–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy Tỳ-kheo giải thoát - SA 595 ¶4-7</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Với Bà-hưu-nan-đề,<br>Và Bà-tỳ-sấu-nậu;<br>Tất cả bảy vị này,<br>Đều vượt qua các dòng.</p>
 <p class="viet">Bứt tuyệt cùm ma chết,<br>Vượt chỗ khó vượt kia;<br>Bứt cùm các ma chết,<br>Siêu việt ách cõi trời.</p>
 <p class="viet">Nói pháp rất thâm diệu,<br>Giác ngộ người khó biết;<br>Khéo hỏi nghĩa sâu xa,<br>Hiện nay người là ai?</p>
-<span class="kinh-cite">SA 595 - T99 0159b11–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 595 - T99 0159b11–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con là A-na-hàm - SA 595 ¶8-9</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử ấy nói kệ bạch Phật:</p>
 <p class="viet">Con là A-na-hàm,<br>Sanh cõi trời Vô phiền;<br>Nên biết những điều ấy,<br>Bảy Tỳ-kheo giải thoát.</p>
 <p class="viet">Hết tham dục, sân nhuế,<br>Trọn thoát mọi ân ái.</p>
-<span class="kinh-cite">SA 595 - T99 0159b20–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 595 - T99 0159b20–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Danh sắc dứt sạch - SA 595 ¶10-11</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn lại nói kệ:</p>
 <p class="viet">Mắt, tai, mũi, lưỡi, thân,<br>Ý nhập xứ thứ sáu;<br>Nếu danh kia và sắc,<br>Được dứt sạch không còn.</p>
 <p class="viet">Biết rõ các pháp này,<br>Bảy Tỳ-kheo giải thoát;<br>Tham hữu đều đã hết,<br>Trọn thoát mọi ân ái.</p>
-<span class="kinh-cite">SA 595 - T99 0159b24–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 595 - T99 0159b24–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người thợ gốm Nan-đề-bà-la - SA 595 ¶12-17</div><div class="kinh-body">
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ông là bậc Hiền sĩ,<br>Như lời ông đã nói;<br>Thôn Bệ-bạt-lăng-già,<br>Tên Nan-đề-bà-la.</p>
 <p class="viet">Đệ tử Phật Ca-diếp,<br>Thọ pháp Ưu-bà-tắc;<br>Cúng dường bậc cha mẹ,<br>Lìa dục tu phạm hạnh.</p>
 <p class="viet">Trước kia bạn của ông,<br>Ông cũng là bạn họ;<br>Các Chánh sĩ như vậy,<br>Đời trước cùng hòa hợp,<br>Khéo tu thân tâm kia,<br>Còn giữ thân cuối này.</p>
-<span class="kinh-cite">SA 595 - T99 0159b29–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 595 - T99 0159b29–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，時彼天子聞佛所說，歡喜隨喜，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, thời bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, tức một bất hiện.</p>
 <p class="viet">Phật nói kinh này xong, Thiên tử nghe lời Phật dạy, tùy hỷ hoan hỷ rồi biến mất.</p>
-<span class="kinh-cite">SA 595 - T99 0159c16–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 595 - T99 0159c16–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa595/vi/tue_sy-thang" target="_blank" rel="noopener">sa595/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

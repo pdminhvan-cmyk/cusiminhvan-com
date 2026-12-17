@@ -40,14 +40,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế Tôn nói pháp hiện thấy, nói dập tắt sự rực cháy, nói không đợi thời, nói hướng đạo chân chánh, nói chính nơi đây mà thấy, nói duyên tự tâm mà giác ngộ. Vậy, bạch Thế Tôn thế nào là pháp hiện thấy, cho đến duyên tự tâm mà giác ngộ?</p>
 <p class="viet">Phật bảo Phú-lưu-na:</p>
 <p class="viet">“Lành thay! Phú-lưu-na có thể hỏi những điều này. Này Phú-lưu-na, hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
-<span class="kinh-cite">SA 215 - T99 0054b03–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 215 - T99 0054b03–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết rõ tham ái bên trong là pháp hiện thấy - SA 215 ¶4</div><div class="kinh-body">
 <p class="han">佛告富留那：「善哉！富留那！能作此問。富留那！諦聽，善思，當為汝說。富留那！比丘眼見色已，覺知色、覺知色貪，我此內有眼識色貪，我此內有眼識色貪如實知。富留那！若眼見色已，覺知色、覺知色貪，我此內有眼識色貪如實知者，是名現見法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo phú lưu na: “Thiện tai! Phú lưu na! Năng tác thử vấn. Phú lưu na! Đế thính, thiện tư, đương vị nhữ thuyết. Phú lưu na! Tỳ-kheo nhãn kiến sắc dĩ, giác tri sắc, giác tri sắc tham, ngã thử nội hữu nhãn thức sắc tham, ngã thử nội hữu nhãn thức sắc tham như thực tri. Phú lưu na! Nhược nhãn kiến sắc dĩ, giác tri sắc, giác tri sắc tham, ngã thử nội hữu nhãn thức sắc tham như thực tri giả, thị danh hiện kiến pháp.</p>
 <p class="viet">“Này Phú-lưu-na, mắt thấy sắc rồi giác tri sắc, giác tri sắc tham. Nếu bên trong ta có sự tham ái đối với sắc được nhận thức bởi mắt, thì biết như thật rằng bên trong ta có sự tham ái đối với sắc được nhận thức bởi mắt. Này Phú-lưu-na, nếu mắt thấy sắc rồi giác tri sắc, giác tri sắc tham, biết như thật rằng bên trong ta có sự tham ái đối với sắc được nhận thức bởi mắt. Đó gọi là pháp được hiện thấy.</p>
-<span class="kinh-cite">SA 215 - T99 0054b07–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 215 - T99 0054b07–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không khởi tham: dập tắt rực cháy, không đợi thời - SA 215 ¶5-6</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà diệt sí nhiên? Vân hà bất đãi thời? Vân hà chánh hướng? Vân hà tức thử kiến? Vân hà duyên tự giác? Phú lưu na! Tỳ-kheo nhãn kiến sắc dĩ, giác tri sắc, bất khởi sắc tham giác, ngã vô hữu nội nhãn thức sắc tham, bất khởi sắc tham giác, như thực tri. Nhược, phú lưu na! Tỳ-kheo nhãn kiến sắc dĩ, giác tri dĩ, bất khởi sắc tham giác, như thực tri sắc, bất khởi sắc tham giác như thực tri, thị danh diệt sí nhiên, bất đãi thời, chánh hướng, tức thử kiến, duyên tự giác. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị.”</p>
 <p class="viet">“Thế nào là dập tắt sự rực cháy? Thế nào là không đợi thời? Thế nào là hướng đạo chân chánh? Thế nào là chính nơi đây mà thấy? Thế nào là duyên tự tâm mà giác ngộ?</p>
 <p class="viet">“Này Phú-lưu-na, mắt thấy sắc rồi giác tri sắc, nhưng không khởi giác tri sắc tham; biết như thật rằng bên trong ta có sự tham ái đối với sắc được nhận thức nhưng không khởi giác tri sắc tham. Nếu Tỳ-kheo, Phú-lưu-na, khi mắt thấy sắc, rồi giác tri sắc, không khởi giác tri sắc tham và biết như thật về sắc, biết như thật là không khởi giác tri sắc tham; gọi đó là dập tắt sự rực cháy, không đợi thời, hướng đạo chân chánh, chính nơi đây mà thấy, duyên tự tâm mà giác ngộ. Tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 215 - T99 0054b12–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 215 - T99 0054b12–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，富留那比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, phú lưu na Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Phú-lưu-na nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 215 - T99 0054b19–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 215 - T99 0054b19–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa215/vi/tue_sy-thang" target="_blank" rel="noopener">sa215/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

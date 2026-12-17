@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Tỳ-kheo phải siêng năng phương tiện tu tập thiền định, tư duy, nội tâm tĩnh lặng. Vì sao? Vì Tỳ-kheo cần phải tinh tấn siêng năng phương tiện thiền định, tư duy, khiến nội tâm tĩnh lặng, hiển hiện như thật như vậy. Thế nào là hiển hiện như thật? Già chết được hiển hiện như thật, sự tập khởi của già chết, sự diệt tận của già chết, con đường đưa đến sự diệt tận của già chết được hiển hiện như thật. Sanh, hữu, thủ, ái, thọ, xúc, sáu nhập xứ, danh sắc, thức, hành được hiển hiện như thật; sự tập khởi của hành, sự diệt tận của hành, con đường đưa đến sự diệt tận của hành được hiển hiện như thật. Các pháp này vốn vô thường, hữu vi, hữu lậu, được hiển hiện như thật.”</p>
-<span class="kinh-cite">SA 367 - T99 0101b09–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa367/vi/tue_sy-thang" target="_blank" rel="noopener">sa367/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 367 - T99 0101b09–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa367/vi/tue_sy-thang" target="_blank" rel="noopener">sa367/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 367 - T99 0101b15–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa367/vi/tue_sy-thang" target="_blank" rel="noopener">sa367/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 367 - T99 0101b15–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa367/vi/tue_sy-thang" target="_blank" rel="noopener">sa367/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -26,7 +26,7 @@ Kinh mở đầu **Tương ưng Giới** (quyển 16 [Tạp A-hàm](/blog/catego
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 451 - T99 0115c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 451 - T99 0115c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Mười tám giới
@@ -36,7 +36,7 @@ Kinh mở đầu **Tương ưng Giới** (quyển 16 [Tạp A-hàm](/blog/catego
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Ngã kim đương thuyết chủng chủng chư giới. Đế thính, thiện tư, đương vị nhữ thuyết. Vân hà vi chủng chủng giới? Vị nhãn giới, sắc giới, nhãn thức giới, nhĩ giới, thanh giới, nhĩ thức giới, tỵ giới, hương giới, tỵ thức giới, thiệt giới, vị giới, thiệt thức giới, thân giới, xúc giới, thân thức giới, ý giới, pháp giới, ý thức giới, thị danh chủng chủng giới.”</p>
 <p class="viet">“Hôm nay Ta sẽ nói về các chủng loại sai biệt của giới. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
 <p class="viet">“Thế nào là các giới? Nhãn giới, sắc giới, nhãn thức giới; nhĩ giới, thanh giới, nhĩ thức giới; tỷ giới, hương giới, tỷ thức giới; thiệt giới, vị giới, thiệt thức giới; thân giới, xúc giới, thân thức giới; ý giới, pháp giới, ý thức giới. Đó gọi là các thứ giới.”</p>
-<span class="kinh-cite">SA 451 - T99 0115c28–0116a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 451 - T99 0115c28–0116a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -45,7 +45,7 @@ Kinh mở đầu **Tương ưng Giới** (quyển 16 [Tạp A-hàm](/blog/catego
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 451 - T99 0116a03–a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 451 - T99 0116a03–a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 | Căn (giác quan) | Cảnh (đối tượng) | Thức (nhận biết) |

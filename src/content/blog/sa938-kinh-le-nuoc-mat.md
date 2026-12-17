@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, rừng cây Kỳ-đà trong vườn Cấp cô độc. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh từ vô thỉ sanh tử cho đến nay, cứ mãi xoay vần, không biết được biên tế nguyên thủy của khổ.</p>
-<span class="kinh-cite">SA 938 - T99 0240c26–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 938 - T99 0240c26–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nước mắt nhiều hơn nước bốn biển - SA 938 ¶3-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Nước mắt của các ông tuôn rơi trong vòng sanh tử luân hồi rất nhiều, chứ không phải nước sông Hằng và nước bốn biển. Vì sao? Vì các ông đã từng bị mất cha mẹ, anh em, chị em, thân thuộc, người quen, bị mất mát tiền của, nước mắt tuôn rơi cho những sự mất mát đó nhiều vô lượng. Các ông cứ mãi bị ném ra nghĩa địa, máu tanh chảy ra, rồi sanh vào địa ngục, ngạ quỷ, súc sanh.</p>
 <p class="viet">“Này các Tỳ-kheo, các ông từ vô thỉ sanh tử luân hồi, máu và nước mắt trong thân rất nhiều, nhiều vô lượng.</p>
-<span class="kinh-cite">SA 938 - T99 0240c27–0241a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 938 - T99 0240c27–0241a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm uẩn vô thường, vô ngã - SA 938 ¶7-9</div><div class="kinh-body">
@@ -64,14 +64,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không.</p>
 <p class="viet">“Thọ, tưởng, hành, thức lại cũng như thế.</p>
-<span class="kinh-cite">SA 938 - T99 0241a08–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 938 - T99 0241a08–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử giải thoát - SA 938 ¶10</div><div class="kinh-body">
 <p class="han">「諸比丘！聖弟子如是知、如是見，乃至於色解脫，於受、想、行、識解脫，解脫生、老、病、死、憂、悲、惱、苦。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Thánh đệ tử như thị tri, như thị kiến, nãi chí ư sắc giải thoát, ư thọ, tưởng, hành, thức giải thoát, giải thoát sanh, lão, bệnh, tử, ưu, bi, não, khổ.”</p>
 <p class="viet">“Này các Tỳ-kheo, Thánh đệ tử biết như thế, thấy như thế… đối với sắc giải thoát, đối với thọ, tưởng, hành, thức, giải thoát, giải thoát sanh, già, bệnh, chết, ưu, bi, khổ, não.”</p>
-<span class="kinh-cite">SA 938 - T99 0241a14–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 938 - T99 0241a14–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 938 - T99 0241a16–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 938 - T99 0241a16–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa938/vi/tue_sy-thang" target="_blank" rel="noopener">sa938/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

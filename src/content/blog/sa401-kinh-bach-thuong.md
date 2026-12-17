@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với cácTỳ-kheo:</p>
 <p class="viet">“Giống như có người sống lâu trăm tuổi, có người nói với người ấy rằng: ‘Ông nếu muốn nghe pháp thì mỗi ngày ba thời phải chịu khổ: Sáng sớm chịu khổ của trăm mũi thương đâm vào; trưa, chiều lại cũng như vậy. Trong một ngày, chịu khổ ba trăm mũi thương đâm; như vậy ngày nào cũng tiếp tục cho đến trăm năm rồi sau đó nghe pháp, được hiện quán. Ông có thể chịu như vậy được không?’ Bấy giờ, người này vì muốn nghe pháp nên có thể chịu đựng tất cả. Vì sao? Vì con người sanh ra ở thế gian luôn luôn chịu khổ ở trong ba đường ác, khi thì địa ngục, khi thì súc sanh, khi thì ngạ quỷ, mà không cảm nhận các thứ khổ, cũng không nghe pháp. Cho nên nay vì muốn được hiện quán, nên chẳng cho rằng cái khổ ba trăm mũi thương đâm vào người trọn đời là cái khổ lớn. Thế nên các Tỳ-kheo nếu đối với bốn Thánh đế mà chưa được hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu học hiẹân quán.”</p>
-<span class="kinh-cite">SA 401 - T99 0107c12–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa401/vi/tue_sy-thang" target="_blank" rel="noopener">sa401/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 401 - T99 0107c12–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa401/vi/tue_sy-thang" target="_blank" rel="noopener">sa401/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 401 - T99 0107c23–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa401/vi/tue_sy-thang" target="_blank" rel="noopener">sa401/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 401 - T99 0107c23–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa401/vi/tue_sy-thang" target="_blank" rel="noopener">sa401/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

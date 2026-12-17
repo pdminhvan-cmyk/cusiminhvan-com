@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là tăng thượng Ý học? Tỳ-kheo thiên trọng giới, giới tăng thượng; thiên trọng định, định tăng thượng; không thiên trọng tuệ, tuệ không tăng thượng. Đối với từng phần từng phần giới vi tế… cho đến thọ trì học giới. Nếu Tỳ-kheo biết như vậy, thấy như vậy, đoạn được năm hạ phần kết, là thân kiến, giới thủ, nghi, tham dục, sân nhuế; nếu đoạn trừ được năm hạ phần này có thể được Trung Bát-niết-bàn. Ở địa vị này nếu chưa được Đẳng giác, thì được Sanh Bát-niết-bàn; ở địa vị này nếu chưa được Đẳng giác, thì được Vô hành Bát-niết-bàn; ở địa vị này nếu chưa được Đẳng giác, thì được Hữu hành Bát-niết-bàn; ở địa vị này nếu chưa được Đẳng giác, thì được Thượng lưu Bát-niết-bàn. Đó gọi là tăng thượng Ý học.</p>
 <p class="viet">“Thế nào là tăng thượng Tuệ học? Tỳ-kheo thiên trọng giới, giới tăng thượng; thiên trọng định, định tăng thượng; thiên trọng tuệ, tuệ tăng thượng. Tỳ-kheo biết như vậy, thấy như vậy, tâm giải thoát dục hữu lậu, tâm giải thoát hữu hữu lậu, tâm giải thoát vô minh hữu lậu; giải thoát tri kiến,‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đó gọi là tăng thượng Tuệ học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 821 - T99 0210c14–0211a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa821/vi/tue_sy-thang" target="_blank" rel="noopener">sa821/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 821 - T99 0210c14–0211a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa821/vi/tue_sy-thang" target="_blank" rel="noopener">sa821/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: ở đoạn tăng thượng giới học, bản Việt viết "gọi là Tư-đà-hoàn", trong khi bản Hán ghi 斯陀含 (Tư-đà-hàm), phù hợp với câu "tham, nhuế, si đã mỏng". Bài giữ nguyên văn.
@@ -62,7 +62,7 @@ Ghi chú bản dịch: ở đoạn tăng thượng giới học, bản Việt vi
 <p class="viet">“Thế nào là tăng thượng Ý học? Là Tỳ-kheo định đã đầy đủ, tam-muội đã đầy đủ, nhưng tuệ ít; đối với mỗi một phần giới vi tế, nếu phạm thì theo đó mà sám hối… cho đến nên gìn giữ học giới. Nếu Tỳ-kheo nào biết như vậy, thấy như vậy, thì sẽ đoạn trừ năm hạ phần kết đó là thân kiến, giới thủ, nghi, tham dục, sân nhuế; khi đã đoạn trừ năm hạ phần kết này rồi, được A-na-hàm, Sanh Bát-niết-bàn, không còn tái sanh vào đời này. Đó gọi là tăng thượng Ý học.</p>
 <p class="viet">“Thế nào là tăng thượng Tuệ học? Là Tỳ-kheo học giới đã đầy đủ, định đã đầy đủ, tuệ đã đầy đủ. Nếu Tỳ-kheo nào biết như vậy, thấy như vậy, giải thoát dục hữu lậu, tâm giải thoát hữu hữu lậu, giải thoát tâm vô minh hữu lậu, giải thoát tri kiến, ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đó gọi là tăng thượng Tuệ học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 822 - T99 0211a13–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa822/vi/tue_sy-thang" target="_blank" rel="noopener">sa822/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 822 - T99 0211a13–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa822/vi/tue_sy-thang" target="_blank" rel="noopener">sa822/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA823 - Kinh Ba Học (6) (<span class="han">學</span>)
@@ -77,7 +77,7 @@ Ghi chú bản dịch: ở đoạn tăng thượng giới học, bản Việt vi
 <p class="viet">“Thế nào là tăng thượng Ý học? Là Tỳ-kheo định đã đầy đủ, tam-muội đã đầy đủ, nhưng tuệ ít; đối với mỗi một phần giới vi tế, nếu phạm thì theo đó mà sám hối… cho đến nên gìn giữ học giới. Nếu Tỳ-kheo nào biết như vậy, thấy như vậy, thì sẽ đoạn trừ năm hạ phần kết đó là thân kiến, giới thủ, nghi, tham dục, sân nhuế; khi đã đoạn trừ năm hạ phần kết này rồi, thì sẽ được Trung Bát-niết-bàn. Ở đây nếu chưa được Đẳng giác, thì sẽ được Sanh Bát-niết-bàn; ở đây nếu chưa được Đẳng giác, thì sẽ được Vô hành Bát-niết-bàn; ở đây nếu chưa được Đẳng giác, thì sẽ được Hữu hành Bát-niết-bàn; ở đây nếu chưa được Đẳng giác, thì sẽ được Thượng lưu Bát-niết-bàn. Đó gọi là tăng thượng Ý học.</p>
 <p class="viet">“Thế nào là tăng thượng Tuệ học? Là Tỳ-kheo học giới đã đầy đủ, định đã đầy đủ, tuệ đã đầy đủ. Nếu Tỳ-kheo nào biết như vậy, thấy như vậy, thì sẽ giải thoát tâm dục hữu lậu, giải thoát tâm hữu hữu lậu, giải thoát tâm vô minh hữu lậu; giải thoát tri kiến, ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đó gọi là tăng thượng Tuệ học.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 823 - T99 0211b07–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa823/vi/tue_sy-thang" target="_blank" rel="noopener">sa823/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 823 - T99 0211b07–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa823/vi/tue_sy-thang" target="_blank" rel="noopener">sa823/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA824 - Kinh Hai Học (<span class="han">學</span>)
@@ -93,7 +93,7 @@ Ghi chú bản dịch: ở đoạn tăng thượng giới học, bản Việt vi
 <p class="viet">Thành bất động giải thoát,<br>Các hữu kết diệt hết;<br>Các căn kia đầy đủ,<br>Các căn vui vắng lặng.</p>
 <p class="viet">Giữ thân sau cùng này,<br>Hàng phục các ma oán.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 824 - T99 0211c02–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa824/vi/tue_sy-thang" target="_blank" rel="noopener">sa824/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 824 - T99 0211c02–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa824/vi/tue_sy-thang" target="_blank" rel="noopener">sa824/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA825 - Kinh Phước Lợi Học Giới (1) (<span class="han">學</span>)
@@ -107,7 +107,7 @@ Ghi chú bản dịch: ở đoạn tăng thượng giới học, bản Việt vi
 <p class="viet">Phước lợi theo học giới,<br>Thiền định chuyên tư duy;<br>Trí tuệ là tối thượng,<br>Đời này là tối hậu.</p>
 <p class="viet">Thân Mâu-ni cuối cùng,<br>Hàng ma qua bờ kia.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 825 - T99 0211c14–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa825/vi/tue_sy-thang" target="_blank" rel="noopener">sa825/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 825 - T99 0211c14–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa825/vi/tue_sy-thang" target="_blank" rel="noopener">sa825/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA826 - Kinh Phước Lợi Học Giới (2) (<span class="han">尸婆迦</span>)
@@ -125,7 +125,7 @@ Ghi chú bản dịch: ở đoạn tăng thượng giới học, bản Việt vi
 <p class="viet">Thân Mâu-ni cuối cùng,<br>Hàng ma qua bờ kia.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Kinh Thi-bà-ca như Phật sẽ nói ở sau. Cũng vậy, Tỳ-kheo A-nan và Tỳ-kheo khác hỏi, Đức Phật hỏi các Tỳ-kheo. Ba kinh này cũng nói như trên.</p>
-<span class="kinh-cite">SA 826 - T99 0211c24–0212a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa826/vi/tue_sy-thang" target="_blank" rel="noopener">sa826/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 826 - T99 0211c24–0212a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa826/vi/tue_sy-thang" target="_blank" rel="noopener">sa826/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Mười lợi ích của giới cho thấy giới không chỉ vì cá nhân: nó giữ cho cộng đồng hòa hợp, tạo niềm tin cho người ngoài, và giúp người biết hổ thẹn được sống an ổn.
@@ -141,7 +141,7 @@ Mười lợi ích của giới cho thấy giới không chỉ vì cá nhân: n�
 <p class="viet">“Cũng vậy, Tỳ-kheo đối với ba học này, phải khéo tùy thời mà học, nghĩa là phải khéo học Giới, khéo học Ý, khéo học Tuệ; khi đã học chúng rồi không nghĩ rằng: ‘Mong ta ngày nay không khởi lên các lậu, tâm khéo giải thoát, hoặc ngày mai hay ngày sau.’ Cũng không nghĩ rằng: ‘Mong có thần lực tự nhiên mà có thể khiến cho không khởi lên các lậu, tâm giải thoát ngay hôm nay, hoặc ngày mai hay ngày sau.’ Khi đã tùy thời học tăng thượng Giới, học tăng thượng Ý, học tăng thượng Tuệ rồi, thì tùy thời mà tự mình đạt không khởi lên các lậu, tâm khéo giải thoát.</p>
 <p class="viet">“Này Tỳ-kheo, thí như gà mái ấp trứng, có thể từ mười cho đến mười hai ngày; phải tùy thời thăm chừng, chăm sóc giữ gìn ấm lạnh. Con gà mái ấp kia không nghĩ rằng: ‘Ngay hôm nay, hoặc ngày mai hay ngày sau, ta sẽ dùng mỏ mổ, hoặc dùng móng cào, để cho con của thoát ra khỏi vỏ một cách an toàn.’ Nhưng gà mái ấp kia khéo ấp con nó, tùy thời chăm sóc thương yêu, con của nó sẽ tự nhiên thoát ra khỏi vỏ an toàn. Cũng vậy, Tỳ-kheo khéo học Ba học, tùy theo thời tiết sẽ tự đạt được không khởi lên các lậu, tâm khéo giải thoát.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 827 - T99 0212a25–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa827/vi/tue_sy-thang" target="_blank" rel="noopener">sa827/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 827 - T99 0212a25–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa827/vi/tue_sy-thang" target="_blank" rel="noopener">sa827/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt viết gà mái ấp trứng "từ mười cho đến mười hai ngày", bản Hán 若十乃至十二 có thể hiểu là mười đến mười hai quả trứng. Bài giữ nguyên văn. Ý chính của kinh không đổi: chăm lo đủ điều kiện, kết quả sẽ đến đúng lúc, đừng nóng vội "mổ vỏ".
@@ -161,7 +161,7 @@ Ghi chú bản dịch: bản Việt viết gà mái ấp trứng "từ mười c
 <p class="viet">Đối lời dạy Thiện Thệ,<br>Không muốn siêng phương tiện;<br>Tâm biếng nhác, khinh mạn,<br>Không được đạo Vô thượng.</p>
 <p class="viet">Như lừa trong đàn bò,<br>Mà luôn xa đàn bò.<br>Kia tuy theo đại chúng,<br>Nhưng luôn trái tâm hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 828 - T99 0212b19–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa828/vi/tue_sy-thang" target="_blank" rel="noopener">sa828/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 828 - T99 0212b19–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa828/vi/tue_sy-thang" target="_blank" rel="noopener">sa828/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA829 - Kinh Bạt-kỳ Tử (<span class="han">跋耆師</span>)
@@ -180,7 +180,7 @@ Ghi chú bản dịch: bản Việt viết gà mái ấp trứng "từ mười c
 <p class="viet">“Ông sẽ tùy thời mà học tăng thượng Giới, học tăng thượng Ý, học tăng thượng Tuệ; khi đã theo thời siêng năng học tăng thượng Giới, học tăng thượng Ý, học tăng thượng Tuệ rồi, thì không bao lâu các hữu lậu sẽ được hết, tâm giải thoát vô lậu, tuệ giải thoát, hiện tại tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Sau khi Bạt-kỳ Tử đã nghe những gì Phật đã dạy, hoan hỷ, tùy hỷ, làm lễ mà lui.</p>
 <p class="viet">Bấy giờ, Tôn giả Bạt-kỳ Tử sau khi nhận lãnh những lời dạy dỗ, giáo giới của Phật xong; một mình ở nơi vắng, chuyên tinh tư duy, như đã nói ở trên… cho đến tâm khéo giải thoát, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 829 - T99 0212c09–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa829/vi/tue_sy-thang" target="_blank" rel="noopener">sa829/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 829 - T99 0212c09–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa829/vi/tue_sy-thang" target="_blank" rel="noopener">sa829/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Mỡ gạo ướp thân tôi,<br>Cầm một bình mỡ gạo;<br>Núi, đất và cỏ cây,<br>Thấy chúng toàn màu vàng.</p>
 <p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất tự nghĩ: ‘Những ác thanh này được nói ra trong bài kệ, là do ác vật kia, ta há không thể dùng kệ đáp sao?’ Lúc này, Tôn giả Xá-lợi-phất liền nói kệ:</p>
 <p class="viet">Được ướp vị vô tưởng,<br>Cầm bình Không tam-muội;<br>Núi, đất và cỏ cây,<br>Thấy chúng như đờm giải.</p>
-<span class="kinh-cite">SA 1347 - T99 0371a25–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1347/vi/tue_sy-thang" target="_blank" rel="noopener">sa1347/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1347 - T99 0371a25–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1347/vi/tue_sy-thang" target="_blank" rel="noopener">sa1347/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1348 - Kinh Dã Can (<span class="han">離林</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo ở Câu-tát-la du hành trong nhân gian, nghỉ lại trong một khu rừng, tuy đã đắc tha tâm trí nhưng phiền não vẫn còn. Cách rừng không xa có cái giếng. Có dã can uống nước, cổ bị mắc kẹt trong cái gàu. Lúc đó dã can kia tìm đủ cách để thoát và tự nghĩ: ‘Trời sắp muốn sáng rồi, người nông dân nếu ra, sẽ khủng bố ta. Ngươi, cái gàu múc nước, làm ta sợ đã lâu, hãy để cho ta thoát ra.’ Lúc đó, Tỳ-kheo kia biết được tâm niệm con dã can này, liền nói kệ:</p>
 <p class="viet">Mặt trời tuệ Phật chiếu,<br>Lìa rừng nói pháp Không;<br>Từ lâu tâm sợ ngã,<br>Nay nên buông xả đi.</p>
 <p class="viet">Sau khi Tỳ-kheo tự nhắc nhở mình rồi, tất cả phiền não sạch hết, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1348 - T99 0371b09–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1348/vi/tue_sy-thang" target="_blank" rel="noopener">sa1348/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1348 - T99 0371b09–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1348/vi/tue_sy-thang" target="_blank" rel="noopener">sa1348/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1349 - Kinh Chim Ưu-lâu (<span class="han">優樓鳥</span>)
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở tại nước Câu-tát-la du hành trong nhân gian, nghỉ lại ở trong một khu rừng. Bấy giờ, có một Thiên thần nương ở rừng này, thấy dấu chân đi của Phật, cúi xuống xem kỹ, liền nhớ đến Phật. Lúc đó có con chim ưu-lâu đứng giữa đường, muốn bước lên dấu chân Phật. Bấy giờ, Thiên thần kia liền nói kệ:</p>
 <p class="viet">Nay, ngươi, chim ưu-lâu,<br>Mắt tròn đậu trên cây;<br>Chớ xóa vết Như Lai,<br>Hoại cảnh ta nhớ Phật.</p>
 <p class="viet">Sau khi Thiên thần nói kệ xong, im lặng niệm Phật.</p>
-<span class="kinh-cite">SA 1349 - T99 0371b19–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1349/vi/tue_sy-thang" target="_blank" rel="noopener">sa1349/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1349 - T99 0371b19–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1349/vi/tue_sy-thang" target="_blank" rel="noopener">sa1349/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1350 - Kinh Hoa Ba-tra-lợi (<span class="han">波吒利</span>)
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở tại nước Câu-tát-la du hành trong nhân gian, ở trong một khu rừng; dừng nghỉ dưới bóng cây ba-tra-lợi. Khi ấy có Thiên thần ở trong rừng này, liền nói kệ:</p>
 <p class="viet">Hôm nay gió chợt khởi,<br>Thổi cây ba-tra-lợi;<br>Hoa tra-lợi rơi đầy,<br>Cúng dường Đức Như Lai.</p>
 <p class="viet">Sau khi Thiên thần nói kệ xong, đứng im lặng.</p>
-<span class="kinh-cite">SA 1350 - T99 0371b27–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1350/vi/tue_sy-thang" target="_blank" rel="noopener">sa1350/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1350 - T99 0371b27–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1350/vi/tue_sy-thang" target="_blank" rel="noopener">sa1350/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1351 - Kinh Khổng Tước (<span class="han">孔雀</span>)
@@ -93,7 +93,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Mình công như gấm thêu,<br>Ở núi Bề-đề-hê;<br>Thỉnh thoảng hót tiếng hay,<br>Nhắc vị trì phấn tảo.</p>
 <p class="viet">Mình công như gấm thêu,<br>Ở núi Bề-đề-hê;<br>Thỉnh thoảng hót tiếng hay,<br>Nhắc vị ngồi bóng cây.</p>
 <p class="viet">Sau khi Thiên thần nói kệ xong, đứng im lặng.</p>
-<span class="kinh-cite">SA 1351 - T99 0371c04–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1351/vi/tue_sy-thang" target="_blank" rel="noopener">sa1351/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1351 - T99 0371c04–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1351/vi/tue_sy-thang" target="_blank" rel="noopener">sa1351/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1352 - Kinh Doanh Sự (<span class="han">那婆佉多</span>)
@@ -108,7 +108,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không thấy sông Khư-đa,<br>Bờ bên chợt sạt lở,<br>Đè chết người xây dựng,<br>Ba Tỳ-kheo doanh sự?<br>Tỳ-kheo nương bóng cây,<br>Cẩn thận chớ xây dựng.</p>
 <p class="viet">Không thấy sông Khư-đa,<br>Bờ bên chợt sạt lở.<br>Đè chết người xây dựng,<br>Ba Tỳ-kheo doanh sự?</p>
 <p class="viet">Sau khi Thiên thần kia nói kệ xong, liền đứng im lặng.</p>
-<span class="kinh-cite">SA 1352 - T99 0371c15–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1352/vi/tue_sy-thang" target="_blank" rel="noopener">sa1352/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1352 - T99 0371c15–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1352/vi/tue_sy-thang" target="_blank" rel="noopener">sa1352/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1353 - Kinh Núi Tần-đà (<span class="han">頻陀</span>)
@@ -122,7 +122,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy Tỳ-kheo kia tự nghĩ: ‘Nay, người thế tục này có thể nói kệ này, sao ta không nói kệ để đáp?’ Liền nói kệ:</p>
 <p class="viet">Tất cả hữu cháy rực,<br>Không tuệ nào dập tắt;<br>Thiêu đốt các thọ dục,<br>Cũng đốt khổ bất tác.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ xong, đứng im lặng.</p>
-<span class="kinh-cite">SA 1353 - T99 0372a01–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1353/vi/tue_sy-thang" target="_blank" rel="noopener">sa1353/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1353 - T99 0372a01–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1353/vi/tue_sy-thang" target="_blank" rel="noopener">sa1353/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1354 - Kinh Theo Dòng Trôi (<span class="han">恒河</span>)
@@ -135,7 +135,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi Tỳ-kheo kia thấy cô gái thiện gia này, nghe nói kệ như vậy, liền tự nghĩ: ‘Cô gái này còn có thể nói kệ, nay tại sao ta không nói kệ đáp?’ Liền nói kệ:</p>
 <p class="viet">Tịnh tín, nay ta muốn<br>Theo vào sông bát Thánh;<br>Trôi xuôi đến Niết-bàn,<br>Không gặp ma lung lạc.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ xong, đứng im lặng.</p>
-<span class="kinh-cite">SA 1354 - T99 0372a11–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1354/vi/tue_sy-thang" target="_blank" rel="noopener">sa1354/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1354 - T99 0372a11–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1354/vi/tue_sy-thang" target="_blank" rel="noopener">sa1354/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA1355 - Kinh Trăng Sáng (<span class="han">瓜</span>)
@@ -149,7 +149,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Tỳ-kheo kia tự nghĩ: ‘Kẻ trộm dưa còn có thể nói kệ, chẳng lẽ ta không thể nói kệ đáp trả sao?’ Liền nói kệ:</p>
 <p class="viet">Ác ma, ngươi chớ hiện,<br>Chờ ta đoạn phiền não;<br>Đoạn phiền não kia rồi,<br>Mặc ngươi hiện hay không.</p>
 <p class="viet">Sau khi Tỳ-kheo kia nói kệ xong, đứng im lặng.</p>
-<span class="kinh-cite">SA 1355 - T99 0372a23–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1355/vi/tue_sy-thang" target="_blank" rel="noopener">sa1355/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1355 - T99 0372a23–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1355/vi/tue_sy-thang" target="_blank" rel="noopener">sa1355/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bộ Tạp A-hàm khép lại bằng một hình ảnh rất đời: người trộm dưa sợ trăng lên. Người tu mượn chính câu ấy để nhắc mình tranh thủ thời gian dứt phiền não. Mọi chuyện thường ngày đều có thể trở thành bài học.

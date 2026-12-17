@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1009 - T99 0264a20–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1009/vi/tue_sy-thang" target="_blank" rel="noopener">sa1009/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1009 - T99 0264a20–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1009/vi/tue_sy-thang" target="_blank" rel="noopener">sa1009/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển được tâm thì không bị thế gian kéo đi. Thuật toán gợi ý, quảng cáo, áp lực bạn bè đều tác động qua tâm; nhận ra điều đó là bước đầu tự chủ.
@@ -71,7 +71,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1010 - T99 0264b05–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1010/vi/tue_sy-thang" target="_blank" rel="noopener">sa1010/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1010 - T99 0264b05–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1010/vi/tue_sy-thang" target="_blank" rel="noopener">sa1010/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1011 - Kinh Yểm (<span class="han">覆</span>)
@@ -91,7 +91,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1011 - T99 0264b19–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1011/vi/tue_sy-thang" target="_blank" rel="noopener">sa1011/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1011 - T99 0264b19–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1011/vi/tue_sy-thang" target="_blank" rel="noopener">sa1011/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1012 - Kinh Vô Minh (<span class="han">無明</span>)
@@ -118,7 +118,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1012 - T99 0264c05–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1012/vi/tue_sy-thang" target="_blank" rel="noopener">sa1012/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1012 - T99 0264c05–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1012/vi/tue_sy-thang" target="_blank" rel="noopener">sa1012/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1013 - Kinh Tín (<span class="han">信</span>)
@@ -137,7 +137,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1013 - T99 0264c27–0265a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1013/vi/tue_sy-thang" target="_blank" rel="noopener">sa1013/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1013 - T99 0264c27–0265a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1013/vi/tue_sy-thang" target="_blank" rel="noopener">sa1013/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1014 - Kinh Đệ Nhị (<span class="han">第二</span>)
@@ -155,7 +155,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1014 - T99 0265a17–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1014/vi/tue_sy-thang" target="_blank" rel="noopener">sa1014/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1014 - T99 0265a17–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1014/vi/tue_sy-thang" target="_blank" rel="noopener">sa1014/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1015 - Kinh Trì Giới (<span class="han">持戒至老</span>)
@@ -175,7 +175,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1015 - T99 0265b05–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1015/vi/tue_sy-thang" target="_blank" rel="noopener">sa1015/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1015 - T99 0265b05–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1015/vi/tue_sy-thang" target="_blank" rel="noopener">sa1015/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1016 - Kinh Chúng Sanh (1) (<span class="han">生世間</span>)
@@ -195,7 +195,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1016 - T99 0265b19–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1016/vi/tue_sy-thang" target="_blank" rel="noopener">sa1016/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1016 - T99 0265b19–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1016/vi/tue_sy-thang" target="_blank" rel="noopener">sa1016/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA1017 - Kinh Chúng Sanh (2) (<span class="han">生世間</span>)
@@ -215,7 +215,7 @@ Một câu kệ bốn dòng nhưng chứa cả con đường tu: điều khiển
 <p class="viet">Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Thoát hẳn đời ân ái.</p>
 <p class="viet">Vị Thiên tử ấy nghe những gì Phật nói, hoan hỷ, tùy hỷ, đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1017 - T99 0265c04–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1017/vi/tue_sy-thang" target="_blank" rel="noopener">sa1017/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1017 - T99 0265c04–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1017/vi/tue_sy-thang" target="_blank" rel="noopener">sa1017/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

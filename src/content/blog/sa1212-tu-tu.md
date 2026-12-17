@@ -43,7 +43,7 @@ Kinh mở đầu vào ngày rằm cuối mùa an cư tại vườn Trúc:
 <p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá. Bấy giờ, Phật kiết hạ an cư cùng với năm trăm Tỳ-kheo đều là bậc A-la-hán các lậu đã hết, việc cần làm đã làm, đã lìa các bỏ gánh nặng, dứt trừ hữu kết, chánh trí, tâm khéo giải thoát; chỉ trừ một Tỳ-kheo là Tôn giả A-nan, được Thế Tôn ký thuyết, ngay trong đời hiện tại Tôn giả sẽ đắc vô tri chứng.</p>
 <p class="viet">Bấy giờ, ngày mười lăm, vào giờ thực thọ, Thế Tôn trải tòa ngồi trước đại chúng, rồi bảo các Tỳ-kheo:</p>
 <p class="viet">“Ta là Bà-la-môn đắc Bát-niết-bàn, mang thân sau cùng, là Đại Y Sư, nhổ những gai nhọn. Ta là Bà-la-môn đắc Bát-niết-bàn, mang thân sau cùng, là Vô Thượng Y Sư, nhổ những gai nhọn. Các ông là con, từ miệng Ta sanh ra, từ pháp hóa sanh, được gia tài pháp. Hãy để Ta tự tứ. Chớ để cho thân, khẩu, ý Ta có điều đáng hiềm trách.”</p>
-<span class="kinh-cite">SA 1212 - T99 0330a05–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1212 - T99 0330a05–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Xá-lợi-phất thưa
@@ -57,7 +57,7 @@ Xá-lợi-phất đứng dậy thay đại chúng trả lời, rồi chính ông
 <p class="viet">“Bạch Thế Tôn, chúng con không thấy thân, khẩu và tâm ý của Thế Tôn có điều gì đáng hiềm trách. Vì sao? Vì Thế Tôn, với người không thể điều phục có thể khiến điều phục, người không tịch tĩnh có thể khiến tịch tĩnh, người không an nghỉ có thể khiến an nghỉ, người không Bát-niết-bàn có thể khiến Bát-niết-bàn. Như Lai biết đạo, Như Lai nói đạo, Như Lai hướng đạo. Các đệ tử sau đó thành tựu, tùy thuận đạo tôn sùng đạo, vâng theo lời dạy của Đạo sư sống đúng như những lời chỉ dạy, chánh hướng, hân lạc chân như thiện pháp. Đối với Thế Tôn con không thấy thân hành, khẩu hành, ý hành có điều gì đáng hiềm trách. Nay đối trước Thế Tôn, xin chỉ cho con các tội được thấy, được nghe, được nghi, hoặc thân, khẩu, ý có điều gì đáng hiềm trách?”</p>
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Ta không thấy ông có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách. Vì sao? Vì Xá-lợi-phất, ông trì giới, đa văn, thiểu dục, tri túc, tu hạnh viễn ly, tinh cần phương tiện, chánh niệm, chánh thọ, trí tuệ nhanh nhạy, trí tuệ sáng suốt sắc bén, trí tuệ giải thoát, trí tuệ yểm ly, trí tuệ lớn, trí tuệ rộng, trí tuệ sâu, trí tuệ không ai bằng, thành tựu trí tuệ bảo; khai thị, chỉ giáo, soi sáng, hoan hỷ; và thường cũng tán thán việc khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, mà vì chúng sanh thuyết pháp chưa từng mỏi mệt. Thí như thái tử thứ nhất của Chuyển luân Thánh vương đáng thọ lễ quán đảnh; nhưng chưa quán đảnh mà đang ở vào nghi pháp quán đảnh như pháp của vua cha, những gì người đã chuyển cũng sẽ theo đó mà chuyển. Nay ông cũng như vậy, là trưởng tử của Ta, gần được thọ quán đảnh, nhưng chưa quán đảnh mà đang ở vào nghi pháp. Những gì Ta đã chuyển, ông cũng theo đó chuyển và đạt được vô sở khởi; hết các hữu lậu, tâm khéo giải thoát. Cũng vậy, đối với ông, Ta không thấy có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách.”</p>
-<span class="kinh-cite">SA 1212 - T99 0330a15–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1212 - T99 0330a15–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Người thầy mời học trò góp ý, người học trò giỏi nhất cũng mời thầy góp ý. Đó là một văn hóa phản hồi rất đáng học hỏi.
@@ -77,7 +77,7 @@ Xá-lợi-phất hỏi tiếp cho cả đại chúng:
 <p class="viet">“Bạch Thế Tôn, năm trăm Tỳ-kheo này đã không có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách hết. Vậy trong đây có bao nhiêu Tỳ-kheo được Tam minh? Có bao nhiêu Tỳ-kheo được Câu giải thoát? Có bao nhiêu Tỳ-kheo được Tuệ giải thoát?”</p>
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Trong năm trăm Tỳ-kheo này, chín mươi Tỳ-kheo được Tam minh; chín mươi Tỳ-kheo được Câu giải thoát; những vị còn lại được Tuệ giải thoát. Này Xá-lợi-phất, những Tỳ-kheo này đã lìa khỏi mọi dao động, không có ai là vỏ ngoài, mà đều là lõi thật cứng chắc.”</p>
-<span class="kinh-cite">SA 1212 - T99 0330b12–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1212 - T99 0330b12–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Kệ của Bà-kỳ-xá
@@ -100,7 +100,7 @@ Kinh kết bằng bài kệ của vị Tỳ-kheo giỏi làm kệ:
 <p class="viet">Tâm kính tín phụng thờ,<br>Ba minh, lão, tử diệt;<br>Là chân tử của pháp,<br>Không lo lắng dao động.</p>
 <p class="viet">Nhổ sạch gai phiền não,<br>Kính lễ Đấng Nhật Thân.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1212 - T99 0330b27–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1212 - T99 0330b27–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm triền cái, bảy Giác phần, có thức ăn, không thức ăn. Nay Ta sẽ nói. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói. Thí như thân thể phải nhờ vào thức ăn mới tồn tại, chứ chẳng phải không nhờ thức ăn. Cũng vậy, năm triền cái nhờ vào thức ăn mới tồn tại, chứ chẳng phải không nhờ thức ăn.</p>
 <p class="viet">“Tham dục triền cái lấy gì làm thức ăn? Đó là tướng xúc. Đối với tướng ấy mà không tư duy đúng, tham dục chưa khởi sẽ khiến khởi; tham dục đã khởi rồi thì có thể khiến cho tăng rộng. Đó gọi là thức ăn của dục ái triền cái.</p>
-<span class="kinh-cite">SA 715 - T99 0192a26–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0192a26–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thức ăn của sân, thùy miên, trạo hối, nghi - SA 715 ¶4-7</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những gì là thức ăn của thùy miên cái? Gồm có năm pháp. Những gì là năm? Đó là yếu đuối, chẳng vui, ngáp ợ, ăn nhiều, lười biếng. Đối với chúng không tư duy đúng, khi thùy miên cái chưa khởi thì khiến khởi, thùy miên cái đã khởi rồi, có thể khiến cho nó tăng rộng. Đó gọi là thức ăn của thùy miên cái.</p>
 <p class="viet">“Những gì là thức ăn của trạo hối? Gồm có bốn pháp. Những gì là bốn? Đó là giác tưởng về thân thuộc, giác tưởng về mọi người, giác tưởng về chư Thiên, giác tưởng về những khoái lạc vốn đã tự kinh qua. Tự mình nhớ nghĩ hay dò người khác khiến nhớ nghĩ mà sanh giác tưởng. Đối với chúng khởi tư duy không chân chánh, khi trạo hối chưa khởi thì khiến khởi; trạo hối đã khởi rồi thì có thể khiến cho nó tăng rộng. Đó gọi là thức ăn của trạo hối.</p>
 <p class="viet">“Những gì là thức ăn của nghi cái? Có ba đời. Những gì là ba? Đó là đời quá khứ, đời vị lai, đời hiện tại. Đối với đời quá khứ còn do dự, đời vị lai còn do dự, đời hiện tại còn do dự. Đối với chúng khởi tư duy không chân chánh, nghi cái chưa khởi sẽ khiến khởi; nghi cái đã khởi thì có thể khiến cho nó tăng rộng. Đó gọi là thức ăn của nghi cái.</p>
-<span class="kinh-cite">SA 715 - T99 0192b01–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0192b01–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bảy giác chi khi bị bỏ đói - SA 715 ¶8-15</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những gì là chẳng phải là thức ăn của Khinh an giác phần? Có thân khinh an cùng tâm khinh an; đối với chúng không tư duy, khi Khinh an giác phần chưa sanh sẽ không cho khởi; Khinh an giác phần đã sanh sẽ khiến cho bị giảm đi. Đó gọi là chẳng phải thức ăn của Khinh an giác phần.</p>
 <p class="viet">“Những gì là chẳng phải là thức ăn của Định giác phần? Có bốn Thiền; đối với chúng không tư duy, Định giác phần chưa khởi sẽ không cho khởi; Định giác phần đã khởi sẽ khiến cho bị giảm đi. Đó gọi là chẳng phải thức ăn của Định giác phần.</p>
 <p class="viet">“Những gì là chẳng phải là thức ăn của Xả giác phần? Có ba giới; đó là đoạn giới, vô dục giới, diệt giới; đối với chúng không tư duy, Xả giác phần chưa khởi sẽ không cho khởi; Xả giác phần đã khởi sẽ khiến cho bị giảm đi. Đó gọi là chẳng phải thức ăn của Xả giác phần.</p>
-<span class="kinh-cite">SA 715 - T99 0192b15–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0192b15–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bỏ đói năm triền cái - SA 715 ¶16-20</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những gì là chẳng phải thức ăn của thùy miên cái? Tư duy về sự chiếu sáng kia, khi thùy miên chưa sanh, không cho khởi; thùy miên đã sanh rồi, khiến cho bị diệt đi. Đó gọi là chẳng phải thức ăn của thùy miên cái.</p>
 <p class="viet">“Những gì là chẳng phải thức ăn của trạo hối cái? Tư duy đúng về sự tĩnh chỉ kia, trạo hối cái chưa sanh sẽ không khởi; trạo hối cái đã sanh sẽ khiến cho diệt đi. Đó gọi là chẳng phải thức ăn của trạo hối cái.</p>
 <p class="viet">“Những gì là chẳng phải thức ăn của nghi cái? Tư duy về pháp duyên khởi, nghi cái chưa sanh sẽ không khởi; nghi cái đã sanh sẽ khiến cho diệt đi. Đó gọi là chẳng phải thức ăn của nghi cái.</p>
-<span class="kinh-cite">SA 715 - T99 0192c06–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0192c06–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nuôi lớn bảy giác chi - SA 715 ¶21-27</div><div class="kinh-body">
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những gì là thức ăn của Khinh an giác phần? Có thân khinh an, tâm khinh an; tư duy về chúng, nếu Khinh an giác phần chưa sanh, khiến sanh khởi, Khinh an giác phần đã sanh rồi, thì tái sanh khiến cho tăng rộng. Đó gọi là thức ăn của Khinh an giác phần.</p>
 <p class="viet">“Những gì là thức ăn của Định giác phần? Tư duy về bốn Thiền, Định giác phần chưa sanh, khiến cho sanh khởi, Định giác phần đã sanh rồi, thì tái sanh khiến cho tăng rộng. Đó gọi là thức ăn của Định giác phần.</p>
 <p class="viet">“Những gì là thức ăn của Xả giác phần? Gồm có ba giới. Những gì là ba? Đó là đoạn giới, vô dục giới, diệt giới; tư duy về chúng, Xả giác phần chưa sanh khiến cho sanh khởi; Xả giác phần đã sanh rồi, thì tái sanh khiến cho tăng rộng. Đó gọi là thức ăn của Xả giác phần.”</p>
-<span class="kinh-cite">SA 715 - T99 0192c18–0193a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0192c18–0193a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -92,7 +92,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 715 - T99 0193a06–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 715 - T99 0193a06–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa715/vi/tue_sy-thang" target="_blank" rel="noopener">sa715/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

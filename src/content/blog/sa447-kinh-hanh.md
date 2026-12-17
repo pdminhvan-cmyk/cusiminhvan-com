@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Thế nào là chúng sanh thường tụ hội cảnh giới? Khi chúng sanh hành tâm bất thiện thì cùng tụ hội với cảnh giới bất thiện. Khi tâm hành thiện thì cùng tụ hội với giới thiện. Thiện tâm đi cùng với thiện giới. Thắng tâm đi cùng thắng giới.</p>
-<span class="kinh-cite">SA 447 - T99 0115a25–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 447 - T99 0115a25–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các nhóm Tỳ-kheo kinh hành - SA 447 ¶3-16</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lại có Tôn giả La-hầu-la cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều khéo giữ gìn luật hạnh.</p>
 <p class="viet">Khi đó cũng có Tôn giả Đề-bà-đạt-đa cùng với nhiều Tỳ-kheo đang đi kinh hành gần đó. Tất cả đều huân tập nhiều ác hạnh.</p>
 <p class="viet">Đó gọi là Tỳ-kheo thường cùng đi và hòa hợp với nhau. Cho nên, Tỳ-kheo, nên khéo phân biệt các giới loại sai biệt.”</p>
-<span class="kinh-cite">SA 447 - T99 0115a28–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 447 - T99 0115a28–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經時。諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh thời. Chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 447 - T99 0115b22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 447 - T99 0115b22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

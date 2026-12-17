@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xin mời Tôn giả thọ thực tại đây.”</p>
 <p class="viet">Tôn giả A-nan im lặng nhận lời.</p>
 <p class="viet">Gia chủ liền cho sửa soạn các thứ đồ ăn thức uống tinh khiết, ngon lành, cúng dường Tôn giả A-nan. Sau khi thọ thực xong, lại vì gia chủ thuyết pháp, chỉ dạy, soi sáng, làm an vui, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1031 - T99 0269b20–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1031/vi/tue_sy-thang" target="_blank" rel="noopener">sa1031/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1031 - T99 0269b20–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1031/vi/tue_sy-thang" target="_blank" rel="noopener">sa1031/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1033 - Kinh Đạt-ma-đề-ly (<span class="han">達摩提離</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Gia chủ bạch Phật:</p>
 <p class="viet">“Xin Thế Tôn nhận lời thỉnh thọ thực của con.”</p>
 <p class="viet">Bấy giờ Thế Tôn im lặng nhận lời. Gia chủ biết Phật đã nhận lời, liền cho sửa soạn đồ ăn thức uống tinh khiết ngon lành, cung kính cúng dường. Thế Tôn thọ thực xong lại vì gia chủ nói pháp, chỉ dạy, soi sáng, làm cho an vui, rồi Ngài từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1033 - T99 0270a08–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1033/vi/tue_sy-thang" target="_blank" rel="noopener">sa1033/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1033 - T99 0270a08–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1033/vi/tue_sy-thang" target="_blank" rel="noopener">sa1033/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1035 - Kinh Bà-tẩu (<span class="han">婆藪</span>)
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú ba la ［ mộc ＊ nại ］ quốc tiên nhân trú xử lộc dã uyển trung. Thời, bà tẩu trưởng giả thân tao khổ hoạn. Nhĩ thời, Thế Tôn văn bà tẩu trưởng giả thân tao khổ hoạn … … như tiền đạt ma đề na trưởng giả tu-đa-la quảng thuyết, đắc A-na-hàm quả ký, nãi chí tòng tọa khởi nhi khứ.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Lộc dã, tại trú xứ Tiên nhân, nước Ba-la-nại. Bấy giờ gia chủ Bà-tẩu thân bị bệnh khổ. Nói đầy đủ như kinh Gia chủ Đạt-ma-đề-na ở trước… được thọ ký đắc quả A-na-hàm… cho đến từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1035 - T99 0270b16–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1035/vi/tue_sy-thang" target="_blank" rel="noopener">sa1035/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1035 - T99 0270b16–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1035/vi/tue_sy-thang" target="_blank" rel="noopener">sa1035/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1036 - Kinh Sa-la (<span class="han">沙羅</span>)
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Sa-la bạch Phật:</p>
 <p class="viet">“Xin Thế Tôn hôm nay, thọ thực tại nhà con.”</p>
 <p class="viet">Bấy giờ, Thế Tôn im lặng nhận lời. Gia chủ Sa-la liền cho sửa soạn đồ ăn thức uống tinh khiết, ngon lành, cung kính cúng dường. Thế Tôn thọ thực xong, lại vì gia chủ thuyết pháp, chỉ dạy, soi sáng, làm cho an vui, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1036 - T99 0270b21–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1036/vi/tue_sy-thang" target="_blank" rel="noopener">sa1036/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1036 - T99 0270b21–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1036/vi/tue_sy-thang" target="_blank" rel="noopener">sa1036/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1037 - Kinh Da-thâu (<span class="han">耶輸</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú na lê tụ lạc khúc cốc tinh xá. Nhĩ thời, da thâu trưởng giả tật bệnh khốn đốc … … như thị nãi chí đắc A-na-hàm quả ký, như đạt ma đề na tu-đa-la quảng thuyết.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú trong một tinh xá Khúc cốc, thôn Na-lê. Bấy giờ, gia chủ Da-thâu bị bệnh trầm trọng, như vậy… cho đến ký thuyết đắc quả A-na-hàm.Như đã nói đầy đủ trong kinh Đạt-ma-đề-na.</p>
-<span class="kinh-cite">SA 1037 - T99 0270c13–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1037/vi/tue_sy-thang" target="_blank" rel="noopener">sa1037/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1037 - T99 0270c13–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1037/vi/tue_sy-thang" target="_blank" rel="noopener">sa1037/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1038 - Kinh Ma-na-đề-na (<span class="han">摩那提那</span>)
@@ -144,7 +144,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật bảo gia chủ:</p>
 <p class="viet">“Hôm nay, gia chủ tự ký thuyết quả A-na-hàm.”</p>
 <p class="viet">Lúc này, gia chủ Ma-na-đề-na mang các thứ đồ ăn thức uống thanh khiết, ngon lành, tự tay cúng dường đầy đủ. Sau khi thọ thực và súc rửa miệng xong, gia chủ Ma-na-đề-na lại ngồi nơi ghế thấp nghe pháp. Tôn giả A-na-luật nói pháp, chỉ dạy, soi sáng, làm cho an vui, rồi từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1038 - T99 0270c16–0271a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1038/vi/tue_sy-thang" target="_blank" rel="noopener">sa1038/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1038 - T99 0270c16–0271a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1038/vi/tue_sy-thang" target="_blank" rel="noopener">sa1038/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Người cư sĩ bận "nhiều công việc vương gia" vẫn giữ được thói quen quán niệm, kể cả khi bệnh. Thực hành đều đặn lúc khỏe chính là chỗ dựa lúc yếu.

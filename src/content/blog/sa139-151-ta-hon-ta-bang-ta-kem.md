@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, nếu có kiến chấp cho rằng không phải cái tôi đời này, không phải cái của tôi đời này, không phải là tôi trong tương lai, không phải là cái của tôi trong tương lai; thì tất cả chúng cũng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Đó gọi là chánh tuệ.</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử ở nơi sáu kiến xứ này mà quán sát chẳng phải là ngã, chẳng phải ngã sở. Quán sát như vậy rồi, thì dứt hết mọi sự hồ nghi đối với Phật, dứt hết mọi sự hồ nghi đối với Pháp và đối với Tăng. Đó gọi là, Tỳ-kheo, đa văn Thánh đệ tử không còn trở lại tạo nghiệp thân, miệng, ý để đưa đến ba đường ác; giả sử có buông lung, Thánh đệ tử cũng nhất định hướng đến chánh giác, bảy lần qua lại trời người, rồi cứu cánh biên tế khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 139 - T99 0042c15–0043a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa139/vi/tue_sy-thang" target="_blank" rel="noopener">sa139/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 139 - T99 0042c15–0043a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa139/vi/tue_sy-thang" target="_blank" rel="noopener">sa139/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là kinh gốc của cả nhóm: năm uẩn vô thường, khổ; bám lấy và thấy ngã nơi chúng thì khổ chưa sanh liền sanh, đã sanh thì lớn thêm.
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">次經亦如是。差別者，苦、集、滅、道狐疑斷。次經亦如是。差別者，佛、法、僧、苦、集、滅、道狐疑斷。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thứ kinh diệc như thị. Sai biệt giả, khổ, tập, diệt, đạo hồ nghi đoạn. Thứ kinh diệc như thị. Sai biệt giả, Phật, pháp, tăng, khổ, tập, diệt, đạo hồ nghi đoạn.</p>
 <p class="viet">Kinh tiếp theo cũng như vậy, nhưng có sự sai biệt ở chỗ: Dứt hết mọi sự hồ nghi đối với Khổ-Tập-Diệt-Đạo.</p>
-<span class="kinh-cite">SA 140 - T99 0043a17–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa140/vi/tue_sy-thang" target="_blank" rel="noopener">sa140/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 140 - T99 0043a17–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa140/vi/tue_sy-thang" target="_blank" rel="noopener">sa140/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA141 - Kinh Ưu Bi Não Khổ (3) (<span class="han">憂悲惱苦</span>)
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">次經亦如是。差別者，苦、集、滅、道狐疑斷。次經亦如是。差別者，佛、法、僧、苦、集、滅、道狐疑斷。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thứ kinh diệc như thị. Sai biệt giả, khổ, tập, diệt, đạo hồ nghi đoạn. Thứ kinh diệc như thị. Sai biệt giả, Phật, pháp, tăng, khổ, tập, diệt, đạo hồ nghi đoạn.</p>
 <p class="viet">Kinh tiếp theo cũng như vậy, nhưng lại có sự sai biệt ở chỗ: Dứt hết mọi sự hồ nghi đối với Phật-Pháp-Tăng và Khổ-Tập-Diệt-Đạo.</p>
-<span class="kinh-cite">SA 141 - T99 0043a17–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa141/vi/tue_sy-thang" target="_blank" rel="noopener">sa141/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 141 - T99 0043a17–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa141/vi/tue_sy-thang" target="_blank" rel="noopener">sa141/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA142 - Kinh Ngã Ngã Sở (1) (<span class="han">我我所</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế Tôn là gốc pháp, là con mắt pháp, là sở y của pháp. Cúi xin Thế Tôn nói rộng ra; các Tỳ-kheo sau khi nghe xong sẽ hoan hỷ vâng lời thực hành.”</p>
 <p class="viet">(…) chi tiết như kinh trên (kinh 139), cho đến:</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 142 - T99 0043a21–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa142/vi/tue_sy-thang" target="_blank" rel="noopener">sa142/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 142 - T99 0043a21–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa142/vi/tue_sy-thang" target="_blank" rel="noopener">sa142/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA143 - Kinh Ngã Ngã Sở (2) (<span class="han">我我所</span>)
@@ -104,7 +104,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">第二、第三經亦復如上。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ nhị, đệ tam kinh diệc phục như thướng.</p>
 <p class="viet">Hai kinh này dạy cũng như kinh trên(kinh 139).</p>
-<span class="kinh-cite">SA 143 - T99 0043a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa143/vi/tue_sy-thang" target="_blank" rel="noopener">sa143/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 143 - T99 0043a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa143/vi/tue_sy-thang" target="_blank" rel="noopener">sa143/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA144 - Kinh Ngã Ngã Sở (3) (<span class="han">我我所</span>)
@@ -113,7 +113,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">第二、第三經亦復如上。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ nhị, đệ tam kinh diệc phục như thướng.</p>
 <p class="viet">Hai kinh này dạy cũng như kinh trên(kinh 139).</p>
-<span class="kinh-cite">SA 144 - T99 0043a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa144/vi/tue_sy-thang" target="_blank" rel="noopener">sa144/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 144 - T99 0043a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa144/vi/tue_sy-thang" target="_blank" rel="noopener">sa144/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA145 - Kinh Hữu Lậu Chướng Ngại (<span class="han">有漏障礙</span>)
@@ -127,7 +127,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là con mắt pháp, là sở y của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 145 - T99 0043a29–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa145/vi/tue_sy-thang" target="_blank" rel="noopener">sa145/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 145 - T99 0043a29–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa145/vi/tue_sy-thang" target="_blank" rel="noopener">sa145/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA146 - Kinh Tam Thọ (<span class="han">三受</span>)
@@ -141,7 +141,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là con mắt pháp, là sở y của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 146 - T99 0043b06–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa146/vi/tue_sy-thang" target="_blank" rel="noopener">sa146/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 146 - T99 0043b06–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa146/vi/tue_sy-thang" target="_blank" rel="noopener">sa146/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA147 - Kinh Tam Khổ (<span class="han">三苦</span>)
@@ -155,7 +155,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là con mắt pháp, là sở y của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 147 - T99 0043b11–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa147/vi/tue_sy-thang" target="_blank" rel="noopener">sa147/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 147 - T99 0043b11–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa147/vi/tue_sy-thang" target="_blank" rel="noopener">sa147/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA148 - Kinh Thế Bát Pháp (<span class="han">世八法</span>)
@@ -169,7 +169,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là con mắt pháp, là sở y của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 148 - T99 0043b16–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa148/vi/tue_sy-thang" target="_blank" rel="noopener">sa148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 148 - T99 0043b16–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa148/vi/tue_sy-thang" target="_blank" rel="noopener">sa148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA149 - Kinh Ngã Thắng (1) (<span class="han">我勝</span>)
@@ -183,7 +183,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là nơi nương tựa của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 149 - T99 0043b21–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa149/vi/tue_sy-thang" target="_blank" rel="noopener">sa149/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 149 - T99 0043b21–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa149/vi/tue_sy-thang" target="_blank" rel="noopener">sa149/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 12. SA150 - Kinh Ngã Thắng (2) (<span class="han">我勝</span>)
@@ -197,7 +197,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là con mắt pháp, là nơi sở y của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 150 - T99 0043b27–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa150/vi/tue_sy-thang" target="_blank" rel="noopener">sa150/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 150 - T99 0043b27–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa150/vi/tue_sy-thang" target="_blank" rel="noopener">sa150/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 13. SA151 - Kinh Ngã Thắng (3) (<span class="han">我勝</span>)
@@ -211,7 +211,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là nơi nương tựa của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 151 - T99 0043c04–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa151/vi/tue_sy-thang" target="_blank" rel="noopener">sa151/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 151 - T99 0043c04–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa151/vi/tue_sy-thang" target="_blank" rel="noopener">sa151/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ba kinh cuối cho thấy mọi kiểu so sánh, kể cả nghĩ mình kém, đều xuất phát từ một chỗ: thấy có cái ta để đem ra so. Đây là gốc của tự ti lẫn tự cao.

@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Người sân giận không tốt.</p>
 <p class="viet">Nếu hay lìa sân mạn,<br>Tu hành tâm khiêm hạ;<br>Sau đó ở nơi Ta,<br>Tu tập các phạm hạnh.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Đê-sa nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1068 - T99 0277b07–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1068/vi/tue_sy-thang" target="_blank" rel="noopener">sa1068/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1068 - T99 0277b07–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1068/vi/tue_sy-thang" target="_blank" rel="noopener">sa1068/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Quan hệ thân thích với người có địa vị không làm ta tốt hơn. Phật nói thẳng với chính người thân của mình: hãy khiêm hạ.
@@ -73,7 +73,7 @@ Quan hệ thân thích với người có địa vị không làm ta tốt hơn.
 <p class="viet">Nếu không có thuyết pháp,<br>Khó phân rõ ngu, trí.<br>“Đây ngu! Đây trí tuệ!”<br>Không do đâu hiển hiện.</p>
 <p class="viet">Khéo nói pháp tươi mát,<br>Nhân thuyết trí rõ ràng.<br>Thuyết pháp là sáng chiếu,<br>Sáng chói cờ Đại tiên.</p>
 <p class="viet">Phật nói kinh này xong; Tỳ-xá-khư Bát-xà-lê Tử nghe những gì Phât dạy, hoan hỷ, tùy hỷ, đảnh lễ rồi lui.</p>
-<span class="kinh-cite">SA 1069 - T99 0277b29–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1069/vi/tue_sy-thang" target="_blank" rel="noopener">sa1069/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1069 - T99 0277b29–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1069/vi/tue_sy-thang" target="_blank" rel="noopener">sa1069/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1070 - Kinh Niên Thiếu (<span class="han">年少</span>)
@@ -95,7 +95,7 @@ Quan hệ thân thích với người có địa vị không làm ta tốt hơn.
 <p class="viet">Hiền nhân trẻ tuổi này,<br>Sớm được chỗ thượng sĩ;<br>Lìa dục tâm giải thoát,<br>Niết-bàn dứt tái sanh.</p>
 <p class="viet">Giữ thân tối hậu này,<br>Hàng phục các ma quân.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1070 - T99 0277c20–0278a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1070/vi/tue_sy-thang" target="_blank" rel="noopener">sa1070/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1070 - T99 0277c20–0278a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1070/vi/tue_sy-thang" target="_blank" rel="noopener">sa1070/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1071 - Kinh Trưởng Lão (<span class="han">長老</span>)
@@ -123,7 +123,7 @@ Quan hệ thân thích với người có địa vị không làm ta tốt hơn.
 <p class="viet">Chiếu sáng khắp tất cả,<br>Biết khắp các thế gian;<br>Chẳng chấp tất cả pháp,<br>Lìa hết tất cả ái.</p>
 <p class="viet">Người này sống an lạc,<br>Ta nói là độc trụ.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Thượng Tọa nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ cáo từ.</p>
-<span class="kinh-cite">SA 1071 - T99 0278a13–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1071/vi/tue_sy-thang" target="_blank" rel="noopener">sa1071/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1071 - T99 0278a13–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1071/vi/tue_sy-thang" target="_blank" rel="noopener">sa1071/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1072 - Kinh Tăng-ca-lam (<span class="han">僧鉗</span>)
@@ -147,7 +147,7 @@ Quan hệ thân thích với người có địa vị không làm ta tốt hơn.
 <p class="viet">Ta nói Tỳ-kheo kia,<br>Chân thật Bà-la-môn;<br>Việc đến chẳng hoan hỷ,<br>Đi cũng chẳng lo buồn.</p>
 <p class="viet">Không nhiễm cũng không ưu,<br>Hai tâm đều vắng lặng;<br>Ta nói Tỳ-kheo này,<br>Là chân Bà-la-môn.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Tăng-già-lam nghe những gì Phật dạy, hoan hỷ làm lễ rồi đi.</p>
-<span class="kinh-cite">SA 1072 - T99 0278b12–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1072/vi/tue_sy-thang" target="_blank" rel="noopener">sa1072/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1072 - T99 0278b12–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1072/vi/tue_sy-thang" target="_blank" rel="noopener">sa1072/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1073 - Kinh A-nan (<span class="han">阿難</span>)
@@ -169,7 +169,7 @@ Quan hệ thân thích với người có địa vị không làm ta tốt hơn.
 <p class="viet">Hương thơm của tịnh giới,<br>Chánh thọ, chẳng phóng dật;<br>Chánh trí và giải thoát,<br>Ma đạo không thể vào.</p>
 <p class="viet">Đây là đạo an ổn,<br>Đạo này rất thanh tịnh;<br>Hướng thẳng diệu thiền định,<br>Bứt dây trói của ma.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, hoan hỷ tùy hỷ làm lễ rồi đi.</p>
-<span class="kinh-cite">SA 1073 - T99 0278c09–0279a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1073/vi/tue_sy-thang" target="_blank" rel="noopener">sa1073/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1073 - T99 0278c09–0279a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1073/vi/tue_sy-thang" target="_blank" rel="noopener">sa1073/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh rất dễ nhớ: tiếng tốt của người sống tử tế lan đi mọi hướng, không phụ thuộc "chiều gió" của dư luận.
@@ -209,7 +209,7 @@ Hình ảnh rất dễ nhớ: tiếng tốt của người sống tử tế lan 
 <p class="viet">“Ta là Thầy ông. Ông là đệ tử. Ông hãy bình an ngồi xuống đi.”</p>
 <p class="viet">Tôn giả Uất-bề-la Ca-diếp ngồi lại chỗ cũ. Các gia chủ Bà-la-môn xứ Ma-kiệt-đề đều nghĩ thầm: “Uất-bề-la Ca-diếp đã quyết định ở nơi Đại Sa-môn tu hành phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Bình-sa vua xứ Ma-kiệt-đề, cùng các gia chủ Bà-la-môn nghe những gì Phật dạy, đều hoan hỷ, tùy hỷ, làm lễ rồi cáo từ.</p>
-<span class="kinh-cite">SA 1074 - T99 0279a13–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1074/vi/tue_sy-thang" target="_blank" rel="noopener">sa1074/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1074 - T99 0279a13–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1074/vi/tue_sy-thang" target="_blank" rel="noopener">sa1074/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1075 - Tôn giả Đà-phiêu Ma-la Tử bị vu khống
@@ -278,7 +278,7 @@ Hình ảnh rất dễ nhớ: tiếng tốt của người sống tử tế lan 
 <p class="viet">Không vì phạm giới cấm,</p>
 <p class="viet">Ăn của thí cho Tăng.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1075 - T99 0279c15–0280b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1075 - T99 0279c15–0280b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả Đà-phiêu Ma-la Tử lo việc phân chia thức ăn và chỗ ở cho Tăng; Tỳ-kheo Từ Địa nhận phần không vừa ý nên cùng em gái vu khống Tôn giả. Đức Phật xét hỏi, Tôn giả xác nhận chưa từng nhớ có việc ấy; kinh kết bằng bài kệ răn: thà ăn viên sắt nóng còn hơn phạm giới mà ăn của tín thí.
@@ -297,7 +297,7 @@ Tôn giả Đà-phiêu Ma-la Tử lo việc phân chia thức ăn và chỗ ở 
 <p class="viet">Bấy giờ Thế Tôn nói kệ:</p>
 <p class="viet">Ví như đốt hòn sắt,<br>Lửa bừng sáng rực rỡ;<br>Sức nóng dần dần tắt,<br>Nào biết đi về đâu?<br>Cũng thế, sự giải thoát,<br>Vượt bùn lầy phiền não;<br>Đã cắt đứt các dòng,<br>Nào biết đi về đâu?<br>Chóng đắc dấu bất động,<br>Nhập Vô dư Niết-bàn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1076 - T99 0280b26–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1076/vi/tue_sy-thang" target="_blank" rel="noopener">sa1076/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1076 - T99 0280b26–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1076/vi/tue_sy-thang" target="_blank" rel="noopener">sa1076/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA1077 - Kinh Giặc (<span class="han">賊</span>)
@@ -418,7 +418,7 @@ Tôn giả Đà-phiêu Ma-la Tử lo việc phân chia thức ăn và chỗ ở 
 <p class="viet">Tùy thời được nghe pháp,</p>
 <p class="viet">Nghe rồi tu hành theo.</p>
 <p class="viet">Phật nói kinh này xong, Ương-cù-lợi-ma-la nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1077 - T99 0280c19–0281c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1077/vi/tue_sy-thang" target="_blank" rel="noopener">sa1077/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1077 - T99 0280c19–0281c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1077/vi/tue_sy-thang" target="_blank" rel="noopener">sa1077/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Dân chăn bò can Thế Tôn chớ đi vào rừng có giặc Ương-cù-lợi-ma-la, nhưng Ngài vẫn đi. Tên giặc đuổi theo mà không kịp; Thế Tôn nói Ta đã dừng, chỉ có ngươi chưa dừng. Hắn buông dao, xin xuất gia, và bài kệ cuối là lời Tôn giả tự thuật đời mình đã đổi thành hiền lành, nhẫn nhục.
@@ -490,7 +490,7 @@ Dân chăn bò can Thế Tôn chớ đi vào rừng có giặc Ương-cù-lợi-
 <p class="viet">Thiên tử bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu. Thưa Thiện Thệ, con đã hiểu.”</p>
 <p class="viet">Đức Phật nói kinh này xong, Thiên tử nghe những gì Phật dạy, hoan hỷ tùy hỷ biến mất.</p>
-<span class="kinh-cite">SA 1078 - T99 0281c04–0282a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1078 - T99 0281c04–0282a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một Tỳ-kheo tắm bên sông Tháp-bổ thì gặp Thiên tử tỏa ánh sáng, nêu câu hỏi mà vị ấy không trả lời được nên về thưa Phật. Đức Phật giải thích, rồi dạy Thiên tử phải hiểu nghĩa trước rồi mới nên hỏi; Thiên tử thưa đã hiểu và hoan hỷ biến mất.
@@ -536,7 +536,7 @@ Một Tỳ-kheo tắm bên sông Tháp-bổ thì gặp Thiên tử tỏa ánh s�
 <p class="viet">Cứu cánh dứt các luận,</p>
 <p class="viet">Nên Ta nói như vậy.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1079 - T99 0282a23–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1079/vi/tue_sy-thang" target="_blank" rel="noopener">sa1079/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1079 - T99 0282a23–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1079/vi/tue_sy-thang" target="_blank" rel="noopener">sa1079/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thiên tử đưa cho Tỳ-kheo một câu đố về gò mối đêm bốc khói ngày bốc lửa, người Bà-la-môn trí đào bới thấy then chốt, con rùa, con rồng… Đức Phật giải thích: gò mối là thân, đào là tinh tấn, mỗi vật là một chướng ngại như vô minh, phẫn nộ, nghi, ngã mạn; con rồng là bậc A-la-hán lậu tận.
@@ -558,7 +558,7 @@ Thiên tử đưa cho Tỳ-kheo một câu đố về gò mối đêm bốc khó
 <p class="viet">Với tâm kia mê loạn,<br>Không chuyên trụ hệ niệm;<br>Sáng sớm mang y bát,<br>Vào thành ấp khất thực.</p>
 <p class="viet">Dọc đường thấy Đại Sư,<br>Đầy oai đức, dung nghi;<br>Vui mừng sanh tàm quý,<br>Liền nhiếp trì các căn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1080 - T99 0282c19–0283a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1080/vi/tue_sy-thang" target="_blank" rel="noopener">sa1080/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1080 - T99 0282c19–0283a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1080/vi/tue_sy-thang" target="_blank" rel="noopener">sa1080/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

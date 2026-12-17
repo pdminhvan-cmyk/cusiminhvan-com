@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, Tỳ-kheo khi đã đắc các tam-muội, không cần được duy trì bởi hữu hành, được tịch tĩnh thắng diệu, được con đường dẫn đến an lạc của chỉ tức, nhất tâm nhất ý, diệt tận các hữu lậu; như thầy trò thợ vàng luyện lọc vàng nguyên cho đến khi nó nhẹ, mềm, bóng loáng, tùy ý uốn vào kéo ra.</p>
 <p class="viet">“Lại nữa, Tỳ-kheo lìa các giác quán, cho đến đắc đệ Nhị, đệ Tam, đệ Tứ thiền; chánh thọ như vậy thuần nhất thanh tịnh, lìa các phiền não, nhu nhuyến, chân thật, bất động. Nếu muốn tác chứng các nhập xứ kia tất có thể được tác chứng; như thợ vàng, luyện lọc vàng nguyên đến mức nhẹ, mềm, bóng loáng, không gãy, muốn làm đồ gì tùy theo ý muốn. Cũng vậy, Tỳ-kheo chứng nhập tam-muội,… cho đến đối các nhập xứ, đều có thể tác chứng được.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1246 - T99 0341b26–0342a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1246/vi/tue_sy-thang" target="_blank" rel="noopener">sa1246/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1246 - T99 0341b26–0342a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1246/vi/tue_sy-thang" target="_blank" rel="noopener">sa1246/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1247 - Kinh Ba Tướng (<span class="han">鑄金者</span>)
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Phải nên chuyên tâm phương tiện tùy thời tư duy về ba tướng. Những gì là ba? Tùy thời tư duy về tướng chỉ, tùy thời tư duy về tướng cử, tùy thời tư duy về tướng xả. Nếu Tỳ-kheo chỉ một mực tư duy tướng chỉ, thì ở nơi đó tâm trở thành hạ liệt. Nếu chỉ một mực tư duy tướng cử, thì ở nơi đó, tâm trạo loạn khởi lên. Nếu chỉ một mực tư duy tướng xả, thì ở nơi đó không được chánh định, để diệt tận các hữu lậu. Vì Tỳ-kheo kia tùy thời tư duy tướng chỉ, tùy thời tư duy tướng cử, tùy thời tư duy tướng xả, nên tâm được chánh định và diệt tận các hữu lậu. Như thầy trò thợ vàng, lấy vàng nguyên bỏ vào trong lò rồi cho tăng lửa, tùy thời quạt ống bệ, tùy thời dội nước, tùy thời ngưng cả hai. Nếu chỉ một mực thụt ống bệ, thì ở đây vàng nguyên sẽ tiêu tan hết. Nếu chỉ một mực dội nước, thì ở đây vàng nguyên trở thành chai cứng. Hoặc ngưng cả hai, thì ở đây vàng nguyên không chín tới, không thể dùng được. Cho nên thầy trò thợ vàng thiện xảo, đối với vàng nguyên kia tùy thời thụt bệ, tùy thời dội nước, tùy thời ngưng cả hai, vàng nguyên như vậy mới đúng độ, tùy theo việc mà sử dụng. Cũng vậy Tỳ-kheo chuyên tâm phương tiện thường xuyên tư duy niệm tưởng ba tướng, … cho đến lậu tận.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1247 - T99 0342a04–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1247/vi/tue_sy-thang" target="_blank" rel="noopener">sa1247/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1247 - T99 0342a04–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1247/vi/tue_sy-thang" target="_blank" rel="noopener">sa1247/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh rất gần đời thường: học hay làm việc mà chỉ thả lỏng thì trì trệ, chỉ căng thì bồn chồn, chỉ buông thì không thành gì. Biết khi nào nghỉ, khi nào gắng sức là cả một nghệ thuật.
@@ -93,7 +93,7 @@ Hình ảnh rất gần đời thường: học hay làm việc mà chỉ thả 
 <p class="viet">Tâm luôn luôn vui vẻ,</p>
 <p class="viet">Đến được nơi an ổn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1248 - T99 0342a23–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342a23–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Người chăn bò ngu không xem bờ sông, lùa bò qua chỗ nước xoáy nên bò chết; người khôn chọn chỗ cạn mà cho bò qua. Đức Phật ví mình như người chăn bò khéo, mở cửa cam lộ, chỉ con đường an ổn vượt khỏi dòng của ma.
@@ -118,7 +118,7 @@ Người chăn bò ngu không xem bờ sông, lùa bò qua chỗ nước xoáy n
 <p class="viet">“Thế nào là đối với các Thượng tọa, Đại đức đa văn kỳ cựu, … cho đến không hướng đến chỗ các vị thắng trí, phạm hạnh, xưng dương công đức kia, khiến cho họ tôn trọng thừa sự, cung dưỡng để được an vui? Là Tỳ-kheo không tán dương Thượng tọa kia, … cho đến khiến các bậc trí tuệ phạm hạnh đi đến chỗ đó, đem thân khẩu ý nghiệp tùy thuận thừa sự. Đó gọi là không hướng đến những bậc Thượng tọa đa văn kỳ túc,… cho đến, khiến tất cả tôn kính, phụng sự, cung dưỡng.</p>
 <p class="viet">“Người chăn bò kia nếu có đủ mười một pháp thì có thể làm cho đàn bò kia tăng trưởng, bảo vệ bầy bò, làm cho vui vẻ. Những gì là mười một? Biết sắc, biết tướng, nói rõ ràng phân biệt như trên, … cho đến có thể lãnh đàn, tùy thời liệu lý, khiến được an ổn. Đó gọi là người chăn bò có đủ mười một pháp, sẽ khiến cho bầy bò tăng trưởng, bảo vệ khiến chúng được an ổn. Cũng vậy, Tỳ-kheo có đầy đủ mười một pháp, tự mình sẽ được an lạc, cũng có thể làm cho người khác được an lạc. Những gì là mười một? Biết sắc, biết tướng, … cho đến nói đầy đủ phân biệt rõ ràng. Đó gọi là Tỳ-kheo có đủ mười một điều, tự mình an và làm cho người an.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1249 - T99 0342c12–0343b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1249 - T99 0342c12–0343b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Người chăn bò thiếu mười một điều như không biết sắc, không biết tướng, không trừ trùng, không băng vết thương thì bầy bò không tăng trưởng. Tỳ-kheo cũng vậy: có đủ mười một điều tương ứng thì tự mình an và làm cho người an.
@@ -150,7 +150,7 @@ Người chăn bò thiếu mười một điều như không biết sắc, khôn
 <p class="viet">“Này Na-đề-ca, Ta thấy nhiều Tỳ-kheo ăn ngon, ăn xong đi từ vườn này đến vườn kia, từ phòng này đến phòng kia, từ người này đến người kia, từ đám đông này đến đám đông kia. Thấy vậy rồi, Ta tự nghĩ, những trưởng lão kia như vậy không thể đạt được sự an lạc do xuất yếu, viễn ly, tịch diệt, Đẳng chánh giác; chỉ có Ta mới đạt được sự an lạc do xuất ly, viễn ly, tịch diệt, Đẳng chánh giác như thế ấy.</p>
 <p class="viet">“Lại nữa, này Na-đề-ca, một thời, Ta đi trên đường, thấy có Tỳ-kheo đi xa ở trước, lại cũng có Tỳ-kheo từ sau xa đến. Ta bấy giờ nhàn tĩnh vô vi, cũng không có sự mệt nhọc vì sự đại tiểu tiện. Vì sao? Y vào ăn uống, tham đắm mùi vị nên có đại tiểu tiện, đó là y tựa. Quán sát sự sanh diệt của năm thọ ấm, mà sống yểm ly, đó là y tựa. Đối với sáu xúc nhập xứ quán sát tập diệt, mà sống yểm ly, đó là y tựa. Đối với cái vui đám đông hội tụ, siêng năng tụ tập nhóm họp, mà chán ghét sự viễn ly, đó là y tựa. Ưa thích tu tập viễn ly, siêng năng nơi viễn ly, mà yểm ly đám đông tụ hội, đó là y tựa. Cho nên, này Na-đề-ca, nên học như vậy. Đối với năm thọ ấm, quán sát sanh diệt, đối với lục xúc nhập xứ, phải quán sát tập diệt, ưa thích viễn ly, tinh cần viễn ly, nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Na-đề-ca nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ rồi đi.</p>
-<span class="kinh-cite">SA 1250 - T99 0343b08–0344a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1250/vi/tue_sy-thang" target="_blank" rel="noopener">sa1250/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1250 - T99 0343b08–0344a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1250/vi/tue_sy-thang" target="_blank" rel="noopener">sa1250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1251 - Kinh Na-đề-ca (2) (<span class="han">那提迦</span>)
@@ -169,7 +169,7 @@ Người chăn bò thiếu mười một điều như không biết sắc, khôn
 <p class="viet">“Này Na-đề-ca, Ta lại thấy Tỳ-kheo sống trong rừng vắng nhàn tĩnh. Tỳ-kheo ấy về sau rời xa chỗ rừng vắng, tập xả giường, ngọa cụ, lại trở về tụ lạc nhận lấy giường, ngọa cụ. Này Na-đề-ca, Ta cũng không hài lòng Tỳ-kheo trở lại thôn xóm như vậy.</p>
 <p class="viet">“Lại nữa, này Na-đề-ca, Ta thấy Tỳ-kheo sống ở tinh xá nơi thôn xóm, đức nhiều nổi tiếng, được các thứ tài lợi, y phục, ẩm thực, thuốc men, đủ thứ. Tỳ-kheo ấy sau đó bỏ hết lợi dưỡng, làng xóm, sàng tọa, đến an nghỉ trong rừng vắng nhàn tĩnh. Na-đề-ca, Ta rất hài lòng Tỳ-kheo tập xả lợi dưỡng, chòm xóm, giường nằm, ngọa cụ như vậy, mà sống trong rừng vắng nhàn tĩnh. Na-đề-ca, Tỳ-kheo nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, Na-đề-ca nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ rồi đi.</p>
-<span class="kinh-cite">SA 1251 - T99 0344a09–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1251/vi/tue_sy-thang" target="_blank" rel="noopener">sa1251/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1251 - T99 0344a09–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1251/vi/tue_sy-thang" target="_blank" rel="noopener">sa1251/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1252 - Kinh Gối Gỗ (<span class="han">枕木</span>)
@@ -182,7 +182,7 @@ Người chăn bò thiếu mười một điều như không biết sắc, khôn
 <p class="viet">“Những người Ly-xa thường dùng cây gối đầu, tay chân chai cứng, nghi ngờ, sợ sệt, không để cho A-xà-thế vua nước Ma-kiệt-đề, con bà Vi-đề-hy thừa cơ hội thuận tiện, cho nên thường răn nhắc chính mình, không sống buông lung. Do họ sống không buông lung nên vua nước Ma-kiệt-đề, A-xà-thế con bà Vi-đề-hy không thể rình rập cơ hội thuận tiện. Trong đời vị lai không lâu, những người Ly-xa mặc tình hưởng lạc, vô sự; tay chân mềm mại, lụa là làm gối, tứ chi nằm yên, ngủ mặt trời mọc vẫn chưa dậy, sống buông lung. Vì họ sống buông lung nên vua nước Ma-kiệt-đề A-xà-thế, con bà Vi-đề-hy, tìm được cơ hội thuận tiện.</p>
 <p class="viet">“Như vậy, các Tỳ-kheo, phải tinh cần, phương tiện, kiên cố chịu đựng, không bỏ pháp lành; cho dù gầy còm da bọc xương, cũng phải tinh cần phương tiện, không bỏ pháp lành, cho đến nếu chưa đạt những điều đáng được, không lìa bỏ tinh tấn, thường nhiếp tâm sống không buông lung. Nhờ sống không buông lung nên ma vương Ba-tuần không tìm được cơ hội. Trong đời vị lai có các Tỳ-kheo mặc tình hưởng lạc, vô sự; tay chân mềm mại, lụa là làm gối, tứ chi nằm yên, ngủ mặt trời mọc vẫn chưa dậy, sống buông lung. Vì sống buông lung nên ác ma Ba-tuần tìm được cơ hội. Cho nên Tỳ-kheo phải học như vậy, tinh cần phương tiện, cho đến nếu chưa đạt những điều chưa được thì không từ bỏ phương tiện.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1252 - T99 0344b07–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1252/vi/tue_sy-thang" target="_blank" rel="noopener">sa1252/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1252 - T99 0344b07–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1252/vi/tue_sy-thang" target="_blank" rel="noopener">sa1252/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

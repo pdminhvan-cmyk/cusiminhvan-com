@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo kia, từ chỗ ngồi đứng dậy, trịch áo vai bên phải, lễ Phật rồi đứng sang một bên, bạch Phật rằng:</p>
 <p class="viet">“Lành thay, Thế Tôn! Nay xin vì con mà nói vắn tắt pháp yếu. Sau khi nghe pháp, con sẽ ở một mình nơi chỗ vắng, tu tập không buông lung. Khi tu tập không buông lung con sẽ tư duy về lý do mà một thiện nam tử xuất gia, cạo bỏ râu tóc, mình mặc pháp y, có lòng tin, từ bỏ gia đình, sống không gia đình, cho đến, tự biết không còn tái sanh đời sau nữa.”</p>
-<span class="kinh-cite">SA 21 - T99 0004b27–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 21 - T99 0004b27–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật khen và hỏi lại - SA 21 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Lành thay! Tỳ-kheo, đã khéo nói những lời này: ‘Nay xin vì con mà nói vắn tắt pháp yếu. Sau khi nghe pháp, con sẽ ở một mình nơi chỗ vắng, tu tập không buông lung… cho đến, tự biết không còn tái sanh đời sau nữa.’ Ông đã nói như vậy phải chăng?”</p>
 <p class="viet">Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Đúng như vậy, bạch Thế Tôn!”</p>
-<span class="kinh-cite">SA 21 - T99 0004c02–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 21 - T99 0004c02–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dao động thì bị ma trói - SA 21 ¶4-6</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Tỳ-kheo, người nào dao động thì sẽ bị ma trói. Nếu người nào không động thì sẽ giải thoát khỏi Ba-tuần.”</p>
 <p class="viet">Tỳ-kheo bạch Phật rằng:</p>
 <p class="viet">“Con đã hiểu, bạch Thế Tôn. Con đã hiểu, bạch Thiện Thệ.”</p>
-<span class="kinh-cite">SA 21 - T99 0004c06–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 21 - T99 0004c06–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo giải rộng - SA 21 ¶7-8</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đối với pháp đã được Ta nói tóm tắt, ông hiểu nghĩa rộng của nó như thế nào?”</p>
 <p class="viet">Tỳ-kheo bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, khi bị sắc làm dao động thì bị ma trói buộc. Nếu không dao động thì giải thoát khỏi Ba-tuần. Cũng vậy khi thọ, tưởng, hành, thức làm dao động thì bị ma trói buộc. Nếu không dao động thì giải thoát khỏi Ba-tuần. Cho nên đối với những pháp đã được Đức Thế Tôn nói tóm tắt, con đã hiểu được nghĩa rộng của nó.”</p>
-<span class="kinh-cite">SA 21 - T99 0004c09–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 21 - T99 0004c09–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật ấn chứng; thành A-la-hán - SA 21 ¶9</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Thiện tai! Thiện tai! Nhữ ư ngã lược thuyết pháp trung, quảng giải kỳ nghĩa. Sở dĩ giả hà? Nhược sắc động dao thời, tắc vi ma sở buộc; nhược bất động giả, tắc giải thoát ba tuần. Như thị thọ, tưởng, hành, thức động dao thời, tắc vi ma sở buộc; nhược bất động giả, tắc giải thoát ba tuần.” Nãi chí tự tri bất thọ hậu hữu, tâm đắc giải thoát, thành A-la-hán.</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Đối với những pháp đã được Ta nói tóm tắt, ông đã hiểu được nghĩa rộng của nó. Vì sao? Khi bị sắc làm dao động, thì bị ma trói buộc. Nếu không động, thì giải thoát khỏi Ba-tuần. Cũng vậy khi bị thọ, tưởng, hành, thức làm dao động, thì sẽ bị ma trói buộc. Nếu không động, thì giải thoát khỏi Ba-tuần”… cho đến: ‘… tự biết không còn tái sanh đời sau nữa.’ Tâm được giải thoát, thành bậc A-la-hán.</p>
-<span class="kinh-cite">SA 21 - T99 0004c14–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 21 - T99 0004c14–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa21/vi/tue_sy-thang" target="_blank" rel="noopener">sa21/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

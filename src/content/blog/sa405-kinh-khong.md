@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan, sáng sớm đắp y, mang bát vào thành Tỳ-da-ly khất thực. Sáng sớm hôm ấy có đám đông thiếu niên Ly-xa từ trong thành đi ra đến cửa tinh xá, đem cung tên tranh nhau bắn vào lỗ trống nơi cửa tinh xá. Tất cả các mũi tên đêàu lọt vào lỗ trống nơi cửa. Tôn giả A-nan thấy vậy, lấy làm lạ, thắc mắc “Các thiếu niên Ly-xa này có thể làm được một việc khó khăn như vậy!”</p>
-<span class="kinh-cite">SA 405 - T99 0108b14–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 405 - T99 0108b14–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan kể lại với Phật - SA 405 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan kiến dĩ, dĩ vi cơ đặc, bỉ chư ly xa đồng tử năng tác như thị nan sự. Nhập thành khất thực, hoàn cử y bát, tẩy túc dĩ, vãng nghệ Phật sở, kê thủ Phật túc, thoái trú nhất diện, bạch Phật ngôn: “Thế Tôn! Ngã kim thần triều trước y trì bát, nhập Tỳ-xá-ly thành khất thực, kiến hữu chúng đa ly xa đồng tử tòng thành nội xuất, chí tinh xá môn, cạnh xạ môn khổng, tiễn tiễn giai nhập. Ngã tác thị niệm: ‘Thử thậm cơ đặc! Chư ly xa đồng tử năng vi nan sự.’”</p>
 <p class="viet">Sau khi Tôn giả vào thành khất thực trở về, cất y bát, rửa chân rồi đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi đứng lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, sáng sớm hôm nay, con đắp y mang bát vào thành Tỳ-da-ly khất thực, gặp có đám đông thiếu niên Ly-xa từ trong thành đi ra đến trước cửa tinh xá, đem cung tên tranh nhau bắn vào lỗ trống nơi cửa tinh xá. Tất cả các mũi tên đêàu lọt vào lỗ trống nơi cửa. Con nghĩ thầm ‘Kỳ diệu thật, các thiếu niên Ly-xa này, có thể làm được một việc khó khăn như vậy!’”</p>
-<span class="kinh-cite">SA 405 - T99 0108b17–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 405 - T99 0108b17–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lỗ cửa và sợi lông chẻ trăm - SA 405 ¶5-6</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ngươi nghĩ thế nào? các thiếu niên Ly-xa tranh nhau bắn tên vào lỗ cửa và tất cả những mũi tên đó đều trúng vào. Việc này là khó hay chẻ một sợi lông thành trăm phần, rồi bắn trúng vào một phần sợi lông và tất cả những mũi tên đó đều trúng, là khó?”</p>
 <p class="viet">Tôn giả A-nan bạch Phật:</p>
 <p class="viet">“Nếu chẻ sợi lông thành trăm phần, rồi bắn vào một phần sợi lông, mỗi một phát đều trúng, điều này rất là khó.”</p>
-<span class="kinh-cite">SA 405 - T99 0108b24–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 405 - T99 0108b24–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết như thật bốn Đế khó hơn - SA 405 ¶7</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Vị nhược ư khổ thánh đế sanh như thực tri, thử tắc thậm nan. Như thị, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế như thực tri kiến, thử tắc thậm nan.”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Chưa bằng đối với Khổ Thánh đế mà biết như thật, thì điều này mới thật là khó hơn. Cũng vậy, đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế mà thấy biết như thật, điều này mới thật sự là khó.”</p>
-<span class="kinh-cite">SA 405 - T99 0108b28–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 405 - T99 0108b28–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ - SA 405 ¶8</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn nhi thuyết kệ ngôn: “Nhất mao vi bách phân, xạ nhất phân thậm nan,<br>Quán nhất nhất khổ ấm, phi ngã nan diệc nhiên.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ rằng:</p>
 <p class="viet">Sợi lông chẻ trăm phần,<br>Khó bắn trúng một phần.<br>Quán mỗi một khổ ấm,<br>Là phi ngã, khó hơn!</p>
-<span class="kinh-cite">SA 405 - T99 0108c02–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 405 - T99 0108c02–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 405 - T99 0108c04–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 405 - T99 0108c04–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa405/vi/tue_sy-thang" target="_blank" rel="noopener">sa405/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

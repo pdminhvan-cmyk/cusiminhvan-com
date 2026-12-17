@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ kheo:</p>
 <p class="viet">“Hãy lắng nghe, và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
 <p class="viet">“Phải chăng ở nơi sắc không thấy có ngã, khác ngã, ở trong nhau? Thọ, tưởng, hành, thức cũng lại như vậy?</p>
-<span class="kinh-cite">SA 85 - T99 0021c16–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 85 - T99 0021c16–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp về năm uẩn - SA 85 ¶6</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ kheo, nếu vô thường, khổ là pháp biến dịch, vậy Ða văn Thánh đệ tử ở trong đó có thấy ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Các Tỳ kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 85 - T99 0021c21–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 85 - T99 0021c21–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm uẩn ba thời đều chẳng phải ngã - SA 85 ¶7-8</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thọ, tưởng, hành, thức diệc phục như thị. Thị cố, Tỳ-kheo! Chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại. Thọ, tưởng, hành, thức diệc phục như thị. Tỳ-kheo! Đa văn thánh đệ tử quán sát ngũ thọ ấm phi ngã, phi ngã sở. Như thị quán sát giả, ư chư thế gian đô vô sở thủ, vô sở thủ giả vô sở trước, vô sở trước cố tự giác Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Thọ, tưởng, hành, thức cũng lại như vậy. Cho nên, Tỳ kheo, những gì thuộc sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng chẳng phải ngã, chẳng phải khác ngã, chẳng phải ở trong nhau. Thọ, tưởng, hành, thức lại cũng như vậy.</p>
 <p class="viet">“Tỳ kheo, Ða văn Thánh đệ tử quán sát năm thọ ấm là chẳng phải ngã, chẳng phải ngã sở. Khi quán sát như vậy, thì đối với các thế gian đều không có gì để chấp thủ; vì không có gì để chấp thủ nên không có gì để đắm; vì không có gì để đắm nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 85 - T99 0021c25–0022a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 85 - T99 0021c25–0022a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 85 - T99 0022a04–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 85 - T99 0022a04–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa85/vi/tue_sy-thang" target="_blank" rel="noopener">sa85/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

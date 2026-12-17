@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Đại Mục-kiền-liên và Tôn giả A-na-luật ở bên hồ tắm Thủ thành, nước Xá-vệ.</p>
 <p class="viet">Rồi Tôn giả Xá-lợi-phất đi đến chỗ Tôn giả A-na-luật, cùng thăm hỏi sức khỏe nhau, rồi ngồi lui qua một bên. Tôn giả Xá-lợi-phất hỏi Tôn giả A-na-luật:</p>
 <p class="viet">“Hy hữu thay, A-na-luật! Có đại oai đức, đại thần lực, do công đức gì, tu tập, tu tập nhiều mà được như vậy?”</p>
-<span class="kinh-cite">SA 537 - T99 0139c16–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 537 - T99 0139c16–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nhờ tu tập bốn niệm xứ - SA 537 ¶4-5</div><div class="kinh-body">
@@ -47,14 +47,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả a na luật ngữ tôn giả Xá-lợi-phất ngôn: “Ư tứ niệm xử tu tập đa tu tập, thành thử đại đức thần lực. Hà đẳng vi tứ niệm xử? Nội thân thân quán niệm xử, tinh cần phương tiện, chánh niệm chánh tri, điều phục thế gian tham ưu. Như thị ngoại thân, nội ngoại thân, nội thọ, ngoại thọ, nội ngoại thọ, nội tâm, ngoại tâm, nội ngoại tâm, nội pháp, ngoại pháp, nội ngoại pháp quán niệm xử, tinh cần phương tiện, chánh niệm chánh tri, như thị điều phục thế gian tham ưu. Tôn giả Xá-lợi-phất! Thị danh tứ niệm xử tu tập đa tu tập, thành thử đại đức thần lực.</p>
 <p class="viet">Tôn giả A-na-luật trả lời Tôn giả Xá-lợi-phất:</p>
 <p class="viet">“Đối với pháp bốn Niệm xứ tu tập, tu tập nhiều, nhờ đó nên thành tựu oai đức, thần lực lớn này. Bốn Niệm xứ là gì? Niệm xứ quán thân trên nội thân, tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Cũng vậy, niệm xứ quán thân trên ngoại thân, nội ngoại thân; thọ trên nội thọ, ngoại thọ, nội ngoại thọ; nội tâm, ngoại tâm, nội ngoại tâm; nội pháp, ngoại pháp, nội ngoại pháp; tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Đó gọi là bốn Niệm xứ được tu tập, tu tập nhiều, sẽ thành tựu oai đức, thần lực lớn này.</p>
-<span class="kinh-cite">SA 537 - T99 0139c22–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 537 - T99 0139c22–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như người mắt sáng trên lầu - SA 537 ¶6</div><div class="kinh-body">
 <p class="han">「尊者舍利弗！我於四念處善修習故，於小千世界少作方便，能遍觀察，如明目士夫於樓觀上，觀下平地種種之物，我少作方便，觀察小千世界亦復如是。如是我於四念處修習多修習，成此大德神力。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tôn giả Xá-lợi-phất! Ngã ư tứ niệm xử thiện tu tập cố, ư tiểu thiên thế giới thiểu tác phương tiện, năng biến quán sát, như minh mục sĩ phu ư lâu quán thướng, quán hạ bình địa chủng chủng chi vật, ngã thiểu tác phương tiện, quán sát tiểu thiên thế giới diệc phục như thị. Như thị ngã ư tứ niệm xử tu tập đa tu tập, thành thử đại đức thần lực.”</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, tôi đối với bốn Niệm xứ khéo tu tập, nên đối với tiểu thiên thế giới chỉ tạo ít phương tiện mà có thể quán sát khắp tất cả. Như người mắt sáng ở trên lầu nhìn xuống, thấy mọi vật trên đất bằng. Cũng như vậy, tôi cũng chỉ tạo ít phương tiện mà có thể quán tiểu thiên thế giới. Như vậy, tôi đối với bốn Niệm xứ tu tập, tu tập nhiều, nên thành tựu oai đức thần lực lớn này.”</p>
-<span class="kinh-cite">SA 537 - T99 0139c29–0140a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 537 - T99 0139c29–0140a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士共論議已，各從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ cộng luận nghị dĩ, các tòng tọa khởi nhi khứ.</p>
 <p class="viet">Hai vị Tôn giả cùng bàn luận xong, mỗi người từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 537 - T99 0140a05–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 537 - T99 0140a05–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa537/vi/tue_sy-thang" target="_blank" rel="noopener">sa537/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

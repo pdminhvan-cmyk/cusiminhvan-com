@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo kia, đến chỗ Phật, đầu mặt lạy sát chân Phật, rồi đứng qua một bên, bạch Phật rằng:</p>
 <p class="viet">“Như Thế Tôn nói ‘Pháp sư.’ Vậy thế nào gọi là Pháp sư?”</p>
-<span class="kinh-cite">SA 26 - T99 0005c10–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 26 - T99 0005c10–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật nhận lời giảng - SA 26 ¶3-4</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa vâng, bạch Thế Tôn.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.”</p>
-<span class="kinh-cite">SA 26 - T99 0005c12–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 26 - T99 0005c12–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nói pháp khiến sanh yểm ly gọi là Pháp sư - SA 26 ¶5</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Nhược ư sắc thuyết thị sanh yếm, ly dục, diệt tận, tịch tĩnh pháp giả, thị danh pháp sư; nhược ư thọ, tưởng, hành, thức, thuyết thị sanh yếm, ly dục, diệt tận, tịch tĩnh pháp giả, thị danh pháp sư, thị danh Như Lai sở thuyết pháp sư.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Nếu người nào đối với sắc mà nói pháp khiến sanh ra yểm ly, ly dục, diệt tận, tịch tĩnh, thì đó gọi là Pháp sư. Nếu người nào đối với thọ, tưởng, hành, thức mà nói pháp khiến sanh yểm ly, ly dục, diệt tận, tịch tĩnh, thì gọi đó là Pháp sư. Đó cũng gọi là những gì mà Như Lai đã nói về Pháp sư.”</p>
-<span class="kinh-cite">SA 26 - T99 0005c14–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 26 - T99 0005c14–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼比丘聞佛所說，踊躍歡喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ Tỳ-kheo văn Phật sở thuyết, dũng dược hoan hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Tỳ-kheo kia sau khi nghe những lời Phật dạy, phấn khởi vui mừng, lạy Phật mà lui.</p>
-<span class="kinh-cite">SA 26 - T99 0005c18–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 26 - T99 0005c18–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

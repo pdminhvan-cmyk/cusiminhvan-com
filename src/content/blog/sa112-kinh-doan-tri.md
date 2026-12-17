@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú ở tại núi Ma-câu-la. Bấy giờ có Tỳ-kheo thị giả tên là La-đà, vào buổi chiều, sau khi xuất thiền, đến chỗ Phật, lạy sát chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch, như Thế Tôn nói, ‘Biến tri sắc; biến tri thọ, tưởng, hành, thức.’ Bạch Thế Tôn, vậy thế nào là biến tri sắc; biến tri thọ, tưởng, hành, thức?”</p>
-<span class="kinh-cite">SA 112 - T99 0037c25–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa112/vi/tue_sy-thang" target="_blank" rel="noopener">sa112/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 112 - T99 0037c25–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa112/vi/tue_sy-thang" target="_blank" rel="noopener">sa112/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ưu bi khổ não hết gọi là biến tri - SA 112 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo la đà: “Thiện tai sở vấn, đương vị nhữ thuyết. Ư sắc ưu, bi, khổ, não tận, ly dục, diệt, tức, một, thị danh sắc đoạn tri; ư thọ, tưởng, hành, thức, ưu, bi, não, khổ tận, ly dục, diệt, tức, một, thị danh thọ, tưởng, hành, thức đoạn tri.”</p>
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Hay thay câu hỏi của ông! Ta sẽ vì ông mà nói. Đối với sắc mà ưu, bi, khổ, não hết, ly dục, diệt, tịch tĩnh; thì đó gọi là biến tri sắc. Đối với thọ, tưởng, hành, thức mà ưu, bi, khổ, não hết, ly dục, diệt, tịch tĩnh; thì đó gọi là biến tri thọ, tưởng, hành, thức.”</p>
-<span class="kinh-cite">SA 112 - T99 0037c28–0038a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa112/vi/tue_sy-thang" target="_blank" rel="noopener">sa112/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 112 - T99 0037c28–0038a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa112/vi/tue_sy-thang" target="_blank" rel="noopener">sa112/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, la đà Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 112 - T99 0038a02–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa112/vi/tue_sy-thang" target="_blank" rel="noopener">sa112/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 112 - T99 0038a02–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa112/vi/tue_sy-thang" target="_blank" rel="noopener">sa112/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

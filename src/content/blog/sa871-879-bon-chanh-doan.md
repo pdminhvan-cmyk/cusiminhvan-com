@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có vị Phong vân thiên nghĩ như vầy: ‘Hôm nay ta muốn dùng thần lực dạo chơi.’ Khi nghĩ như vậy thì mây gió liền nổi lên. Cũng vậy, như Phong vân thiên; Diệm điện thiên, Lôi chấn thiên, Vũ thiên, Tình thiên, Hàn thiên, Nhiệt thiên cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Nói như vậy, có Tỳ-kheo hỏi Phật, Phật bảo các Tỳ-kheo, cũng được nói như vậy.</p>
-<span class="kinh-cite">SA 871 - T99 0220b09–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa871/vi/tue_sy-thang" target="_blank" rel="noopener">sa871/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 871 - T99 0220b09–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa871/vi/tue_sy-thang" target="_blank" rel="noopener">sa871/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA872 - Kinh Dù Che Đèn (<span class="han">傘蓋覆燈</span>)
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Đúng vậy, đúng vậy! Như Lai cười không phải là không có lý do. Hôm nay khi ông cầm dù che đèn đi theo Ta, thì Ta thấy Phạm thiên cũng lại như vậy, cầm dù che đèn đi theo sau Tỳ-kheo Câu-lân; Thích Đề-hoàn Nhân cũng cầm dù che đèn đi theo sau Ma-ha Ca-diếp; Trật-lật-đế-la-sắc-tra-la Thiên vương cũng cầm dù che đèn đi theo sau Xá-lợi-phất; Tỳ-lâu-lặc-ca Thiên vương cũng cầm dù che đèn đi theo sau Đại Mục-kiền-liên; Tỳ-lâu-bặc-xoa Thiên vương cũng cầm dù đi theo sau Ma-ha Câu-hy-la; Tỳ-sa-môn Thiên vương cũng cầm dù che đèn đi theo sau Ma-ha Kiếp-tân-na.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 872 - T99 0220b17–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa872/vi/tue_sy-thang" target="_blank" rel="noopener">sa872/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 872 - T99 0220b17–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa872/vi/tue_sy-thang" target="_blank" rel="noopener">sa872/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một chi tiết rất người: đêm mưa, A-nan cẩn thận che ngọn đèn để soi đường cho thầy. Phật mỉm cười vì thấy sự tôn kính ấy cũng có ở khắp nơi, dành cho những người sống đời thanh tịnh.
@@ -80,7 +80,7 @@ Một chi tiết rất người: đêm mưa, A-nan cẩn thận che ngọn đèn
 <p class="viet">Pháp này khiến Tăng hảo,<br>Như mặt trời tự chiếu.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như điều phục. Cũng vậy, biện tài, nhu hòa, vô úy, đa văn, thông đạt pháp, nói pháp, pháp thứ pháp hướng, tùy thuận pháp hành cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 873 - T99 0220c05–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa873/vi/tue_sy-thang" target="_blank" rel="noopener">sa873/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 873 - T99 0220c05–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa873/vi/tue_sy-thang" target="_blank" rel="noopener">sa873/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA874 - Kinh Ba Loại Con (<span class="han">三種子</span>)
@@ -100,7 +100,7 @@ Một chi tiết rất người: đêm mưa, A-nan cẩn thận che ngọn đèn
 <p class="viet">Mây tan ánh trăng hiện,<br>Vẻ vang dòng quyến thuộc.</p>
 <p class="viet">Sau khi Đức Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như Năm giới. Cũng vậy, kinh Tín, Giới, Thí, Văn, Tuệ cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 874 - T99 0220c20–0221a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa874/vi/tue_sy-thang" target="_blank" rel="noopener">sa874/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 874 - T99 0220c20–0221a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa874/vi/tue_sy-thang" target="_blank" rel="noopener">sa874/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh không đánh giá con qua thành tích hay tiền bạc, mà qua đạo đức. Và kinh mở ra một hy vọng: dù gia đình không có nền tảng giữ giới, người con vẫn có thể tự chọn sống tốt và trở thành "con thắng sanh".
@@ -114,7 +114,7 @@ Kinh không đánh giá con qua thành tích hay tiền bạc, mà qua đạo đ
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Chánh đoạn. Những gì là bốn? Một là đoạn đoạn, hai là luật nghi đoạn, ba là tùy hộ đoạn, bốn là tu đoạn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 875 - T99 0221a10–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa875/vi/tue_sy-thang" target="_blank" rel="noopener">sa875/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 875 - T99 0221a10–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa875/vi/tue_sy-thang" target="_blank" rel="noopener">sa875/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA876 - Kinh Bốn Chánh Đoạn (2) (<span class="han">四正斷</span>)
@@ -128,7 +128,7 @@ Kinh không đánh giá con qua thành tích hay tiền bạc, mà qua đạo đ
 <p class="viet">Sau đó Thế Tôn liền nói kệ rằng:</p>
 <p class="viet">Đoạn đoạn và luật nghi,<br>Tùy hộ cùng tu tập;<br>Như bốn Chánh đoạn này,<br>Chư Phật đều đã dạy.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 876 - T99 0221a15–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa876/vi/tue_sy-thang" target="_blank" rel="noopener">sa876/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 876 - T99 0221a15–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa876/vi/tue_sy-thang" target="_blank" rel="noopener">sa876/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA877 - Kinh Bốn Chánh Đoạn (3) (<span class="han">四正斷</span>)
@@ -144,7 +144,7 @@ Kinh không đánh giá con qua thành tích hay tiền bạc, mà qua đạo đ
 <p class="viet">“Thế nào là tùy hộ đoạn? Pháp thiện chưa sanh thì khiến cho sanh khởi, khởi dục, phương tiện, tinh cần, nhiếp tâm gìn giữ. Đó gọi là tùy hộ đoạn.</p>
 <p class="viet">“Thế nào là tu đoạn? Pháp thiện đã khởi, khiến tu tập thêm ích lợi, khởi dục, phương tiện, tinh cần, nhiếp tâm gìn giữ. Đó gọi là tu đoạn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 877 - T99 0221a22–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa877/vi/tue_sy-thang" target="_blank" rel="noopener">sa877/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 877 - T99 0221a22–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa877/vi/tue_sy-thang" target="_blank" rel="noopener">sa877/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: ở mục luật nghi đoạn, bản Việt viết "Pháp ác bất thiện đã khởi thì đoạn trừ" (trùng với đoạn đoạn), trong khi bản Hán là 未起惡不善法不起 (pháp ác chưa khởi thì không cho khởi). Bài giữ nguyên văn; nên hiểu theo bản Hán. SA878 có cùng chỗ này.
@@ -164,7 +164,7 @@ Ghi chú bản dịch: ở mục luật nghi đoạn, bản Việt viết "Pháp
 <p class="viet">Sau đó Thế Tôn liền nói kệ rằng:</p>
 <p class="viet">Đoạn đoạn và luật nghi,<br>Tùy hộ cùng tu tập;<br>Như bốn Chánh đoạn này,<br>Chư Phật đều đã dạy.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 878 - T99 0221b04–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa878/vi/tue_sy-thang" target="_blank" rel="noopener">sa878/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 878 - T99 0221b04–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa878/vi/tue_sy-thang" target="_blank" rel="noopener">sa878/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA879 - Kinh Bốn Chánh Đoạn (5) (<span class="han">四正斷</span>)
@@ -184,7 +184,7 @@ Ghi chú bản dịch: ở mục luật nghi đoạn, bản Việt viết "Pháp
 <p class="viet">Tỳ-kheo siêng phương tiện,<br>Các lậu sẽ sạch hết.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như bốn Niệm xứ. Cũng vậy, bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác chi, Tám đạo chi, Bốn đạo, Bốn pháp cú, Chánh quán tu tập cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 879 - T99 0221b17–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa879/vi/tue_sy-thang" target="_blank" rel="noopener">sa879/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 879 - T99 0221b17–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa879/vi/tue_sy-thang" target="_blank" rel="noopener">sa879/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

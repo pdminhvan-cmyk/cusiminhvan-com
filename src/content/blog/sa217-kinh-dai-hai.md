@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nói biển lớn, đó là lời nói của người ngu nói, chứ không phải là lời nói của bậc Thánh. Bậc Thánh nói mắt là biển lớn của con người và sắc kia là sóng cả. Nếu người nào chịu nổi sắc ba đào, thì sẽ vượt qua bờ bên kia của biển cả của mắt, với các sóng cả, các dòng xoáy, sâu trùng độc hại và nữ quỷ La-sát. Tai, mũi, lưỡi, thân, ý; chúng là biển cả của con người, âm thanh, mùi hương, vị, xúc chạm và pháp là sóng cả. Nếu ai kham chịu nổi pháp ba đào này, thì sẽ vượt qua bờ bên kia của biển cả của mắt, với các sóng cả, các dòng xoáy, sâu trùng độc hại và nữ quỷ La-sát.”</p>
-<span class="kinh-cite">SA 217 - T99 0054c06–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 217 - T99 0054c06–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: khó vượt nhưng vượt được - SA 217 ¶3-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Biển cả sóng cuồn cuộn,<br>Quỷ, ác trùng, ghê sợ.</p>
 <p class="viet">Khó vượt nhưng vượt được;<br>Vĩnh viễn đoạn tập khởi,<br>Dứt trừ tất cả khổ,<br>Không tái sanh đời khác.</p>
 <p class="viet">Vĩnh viễn trụ Niết-bàn,<br>Không còn buông lung nữa.</p>
-<span class="kinh-cite">SA 217 - T99 0054c12–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 217 - T99 0054c12–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 217 - T99 0054c17–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 217 - T99 0054c17–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

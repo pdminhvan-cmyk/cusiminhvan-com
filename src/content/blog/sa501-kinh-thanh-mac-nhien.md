@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Đại Mục-kiền-liên đang ở trong núi Kỳ-xà-quật, thành Vương xá.</p>
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên bảo các Tỳ-kheo:</p>
 <p class="viet">“Một thời, Thế Tôn ở tại vườn Trúc, khu Ca-lan-đà; tôi đang ở trong núi Kỳ-xà-quật này, một mình ở chỗ vắng nghĩ như vầy: ‘Thế nào là sự im lặng của bậc Thánh?’ Lại nghĩ tiếp: ‘Nếu có Tỳ-kheo mà giác và quán đã dứt, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do đinh sanh, chứng và an trú Nhị thiền, đó gọi là sự im lặng của bậc Thánh.’ Lại nghĩ tiếp: ‘Nay ta cũng nên im lặng như bậc Thánh, với giác và quán đã dứt, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh, chứng và an trú nhiều lần.’ Sau khi đã an trụ nhiều rồi, tâm lại khởi có giác, có quán. Bấy giờ, Đức Thế Tôn biết ý nghĩ trong tâm tôi, tức thì Ngài biến mất ở tinh xá Trúc viên và hiện ra trong núi Kỳ-xà-quật, trước mặt tôi. Ngài nói với tôi rằng:</p>
-<span class="kinh-cite">SA 501 - T99 0132a14–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 501 - T99 0132a14–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ông nên im lặng như bậc Thánh - SA 501 ¶4-5</div><div class="kinh-body">
@@ -47,14 +47,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả Đại Mục-kiền-liên cáo chư Tỳ-kheo: “Nhất thời, Thế Tôn trú Vương Xá thành Ca-lan-đà trúc viên. Ngã ư thử Kỳ-xà-quật sơn trung trú, ngã độc nhất tĩnh xử, tác như thị niệm: ‘Vân hà vi thánh mặc nhiên?’ Phục tác thị niệm: ‘Nhược hữu Tỳ-kheo tức hữu giác hữu quán, nội tịnh nhất tâm, vô giác vô quán tam-muội sanh hỷ lạc, đệ nhị thiền cụ túc trú, thị danh thánh mặc nhiên.’ Phục tác thị niệm: ‘Ngã kim diệc đương thánh mặc nhiên, tức hữu giác hữu quán, nội tịnh nhất tâm, vô giác vô quán tam-muội sanh hỷ lạc, cụ túc trú đa trú; đa trú dĩ, phục hữu giác hữu quán tâm khởi.’ Nhĩ thời, Thế Tôn tri ngã tâm niệm, ư trúc viên tinh xá một, ư Kỳ-xà-quật sơn trung hiện ư ngã tiền, ngữ ngã ngôn: ‘Mục-kiền-liên! Nhữ đương thánh mặc nhiên, mạc sanh phóng dật.’ Ngã văn Thế Tôn thuyết dĩ, tức phục ly hữu giác hữu quán, nội tịnh nhất tâm, vô giác vô quán tam-muội sanh hỷ lạc, đệ nhị thiền cụ túc trú. Như thị tái tam, Phật diệc tái tam giáo ngã: ‘Nhữ đương thánh mặc nhiên, mạc phóng dật.’ Ngã tức phục tức hữu giác hữu quán, nội tịnh nhất tâm, vô giác vô quán tam-muội sanh hỷ lạc, đệ tam thiền cụ túc trú.</p>
 <p class="viet">“Này Mục-kiền-liên, ông nên im lặng như bậc Thánh, chớ sanh buông lung.</p>
 <p class="viet">“Tôi nghe Đức Thế Tôn nói xong, liền xa lìa hữu giác, hữu quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh, chứng và an trụ Nhị thiền. Ba lần như vậy, Phật cũng dạy tôi ba lần: ‘Ngươi nên im lặng như bậc Thánh chớ buông lung.’ Tôi lại dứt hữu giác, hữu quán, nội tĩnh nhất tâm; không giác, không quán, hỷ lạc do định sanh, chứng và an trú Nhị thiền.</p>
-<span class="kinh-cite">SA 501 - T99 0132a15–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 501 - T99 0132a15–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con của Phật, sanh từ pháp - SA 501 ¶6</div><div class="kinh-body">
 <p class="han">「若正說佛子從佛口生，從法化生，得佛法分者，則我身是也。所以者何？我是佛子，從佛口生，從法化生，得佛法分，以少方便，得禪、解脫、三昧、正受。譬如轉輪聖王長太子，雖未灌頂，已得王法，不勤方便，能得五欲功德。我亦如是，為佛之子，不勤方便，得禪、解脫、三昧、正受，於一日中，世尊以神通力三至我所，三教授我，以大人處所建立於我。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược chánh thuyết Phật tử tòng Phật khẩu sanh, tòng pháp hoa sanh, đắc Phật pháp phân giả, tắc ngã thân thị dã. Sở dĩ giả hà? Ngã thị Phật tử, tòng Phật khẩu sanh, tòng pháp hoa sanh, đắc Phật pháp phân, dĩ thiểu phương tiện, đắc thiền, giải thoát, tam-muội, chánh thọ. Thí như chuyển luân thánh vương trường thái tử, tuy vị quán đỉnh, dĩ đắc vương pháp, bất cần phương tiện, năng đắc ngũ dục công đức. Ngã diệc như thị, vi Phật chi tử, bất cần phương tiện, đắc thiền, giải thoát, tam-muội, chánh thọ, ư nhất nhật trung, Thế Tôn dĩ thần thông lực tam chí ngã sở, tam giáo thụ ngã, dĩ đại nhân xử sở kiến lập ư ngã.”</p>
 <p class="viet">“Nếu nói chân chính, con của Phật sanh từ miệng Phật, hóa sanh từ pháp, thừa hưởng gia tài Phật pháp, thì chính thân tôi là người này. Vì sao? Tôi là con của Phật sanh từ miệng Phật, hóa sanh từ pháp, thừa hưởng gia tài Phật pháp; bằng chút phương tiện mà được thiền, giải thoát, tam-muội, chánh thọ. Ví như thái tử lớn của Chuyển luân Thánh vương, tuy chưa làm lễ quán đảnh nhưng đã được vương pháp, không tinh cần phương tiện mà có thể được năm dục công đức. Tôi cũng như vậy, là con của Phật, không tinh cần phương tiện, mà có thể được thiền, giải thoát, tam-muội, chánh thọ. Trong vòng một ngày Đức Thế Tôn đã ba lần dùng thần thông đến chỗ tôi, ba lần dạy dỗ tôi, đem chỗ của bậc Đại nhân kiến lập cho tôi.”</p>
-<span class="kinh-cite">SA 501 - T99 0132b01–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 501 - T99 0132b01–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">尊者大目揵連說此經已，諸比丘聞其所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Đại Mục-kiền-liên thuyết thử kinh dĩ, chư Tỳ-kheo văn kỳ sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Tôn giả Mục-kiền-liên nói kinh này xong, các Tỳ-kheo hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 501 - T99 0132b09–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 501 - T99 0132b09–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa501/vi/tue_sy-thang" target="_blank" rel="noopener">sa501/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

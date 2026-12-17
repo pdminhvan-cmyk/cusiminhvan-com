@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nên biết tất cả pháp được liễu tri, tất cả pháp được nhận thức. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 222 - T99 0055a28–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 222 - T99 0055a28–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mắt, sắc, thức, thọ đều là pháp được liễu tri - SA 222 ¶3</div><div class="kinh-body">
 <p class="han">「云何一切知法、一切識法？諸比丘！眼是知法、識法，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼一切是知法、識法。耳、鼻、舌、身、意亦復如是。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà nhất thiết tri pháp, nhất thiết thức pháp? Chư Tỳ-kheo! Nhãn thị tri pháp, thức pháp, nhược sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, bất khổ bất lạc, bỉ nhất thiết thị tri pháp, thức pháp. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị.”</p>
 <p class="viet">Thế nào là tất cả pháp được liễu tri? Tất cả pháp được nhận thức? Này các Tỳ-kheo, mắt là pháp được liễu tri, được nhận thức. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng đều là pháp được liễu tri, được nhận thức. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.”</p>
-<span class="kinh-cite">SA 222 - T99 0055a29–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 222 - T99 0055a29–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 222 - T99 0055b04–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 222 - T99 0055b04–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

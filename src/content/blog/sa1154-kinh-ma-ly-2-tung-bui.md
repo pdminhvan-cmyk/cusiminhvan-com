@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc đông viên lộc tử mẫu giảng đường, Thế Tôn thần triều trước y trì bát, nhập Xá-vệ thành khất thực. Thời, kiện mạ bà la đậu bà già Bà-la-môn dao kiến Thế Tôn, tác thô ác bất thiện ngữ, sân mạ a trách, bả thổ bộn Phật. Thời, hữu nghịch phong, hoàn xuy kỳ thổ, phản tự bộn thân.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong giảng đường Lộc tử mẫu, phía Đông nước Xá-vệ. Bấy giờ sáng sớm Thế Tôn đắp y, ôm bát vào thành Xá-vệ khất thực. Khi ấy có Bà-la-môn Kiện Mạ Bà-la-đậu-bà-giá, vừa thấy Thế Tôn liền thốt ra những lời mắng nhiếc, sân si, thô ác, bất thiện; hốt bụi đất ném vào Phật. Khi ấy có gió ngược, thổi bụi bay trở lại, bụi này tự phản dính vào người ông.</p>
-<span class="kinh-cite">SA 1154 - T99 0307b24–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1154 - T99 0307b24–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: tung bụi ngược gió - SA 1154 ¶2-3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Nếu người không sân hận,<br>Thì mạ nhục đến đâu,<br>Vẫn sạch không dính nhơ,<br>Ác kia trở lại mình.</p>
 <p class="viet">Giống như người tung bụi,<br>Ngược gió hoàn tự nhơ.</p>
-<span class="kinh-cite">SA 1154 - T99 0307b27–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1154 - T99 0307b27–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bà-la-môn sám hối - SA 1154 ¶4</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ Bà-la-môn bạch Phật ngôn: “Hối quá! Cù-đàm! Như ngu như si, bất thiện bất biện, hà ư Cù-đàm diện tiền thô ác bất thiện ngữ, sân mạ a trách?”</p>
 <p class="viet">Lúc ấy, Bà-la-môn bạch Phật:</p>
 <p class="viet">“Bạch Cù-đàm, xin sám hối! Con thật ngu, thật si, không biết phân biệt, không tốt, sao ở trước mặt Cù-đàm thốt ra những lời mạ lỵ, quở trách, thô ác, bất thiện!”</p>
-<span class="kinh-cite">SA 1154 - T99 0307c02–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1154 - T99 0307c02–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，婆羅門聞佛所說，歡喜隨喜，復道而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ, phục đạo nhi khứ.</p>
 <p class="viet">Sau khi Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ quay đầu lại mà đi.</p>
-<span class="kinh-cite">SA 1154 - T99 0307c05–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1154 - T99 0307c05–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1154/vi/tue_sy-thang" target="_blank" rel="noopener">sa1154/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

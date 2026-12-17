@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Các Tỳ-kheo, quá khứ đã tu bảy Giác phần như vậy, vị lai cũng sẽ tu bảy Giác phần như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 730 - T99 0196a24–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa730/vi/tue_sy-thang" target="_blank" rel="noopener">sa730/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 730 - T99 0196a24–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa730/vi/tue_sy-thang" target="_blank" rel="noopener">sa730/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA731 - Kinh Chưa Khởi Thì Khởi (1) (<span class="han">支節</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo đối với Niệm giác phần thanh tịnh, trắng tinh, không có chi tiết, lìa các phiền não; giác chi ấy chưa khởi thì không khởi, trừ phi có Phật điều phục giáo thọ. Cho đến Xả giác phần cũng nói như vậy.</p>
 <p class="viet">“Nếu Tỳ-kheo đối với Niệm giác phần thanh tịnh, trắng tinh, không có chi tiết, lìa các phiền não; giác chi ấy chưa khởi thì khởi, vì được Phật điều phục giáo thọ, không phải khác. Cho đến Xả giác phần cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 731 - T99 0196a29–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa731/vi/tue_sy-thang" target="_blank" rel="noopener">sa731/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 731 - T99 0196a29–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa731/vi/tue_sy-thang" target="_blank" rel="noopener">sa731/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA732 - Kinh Chưa Khởi Thì Khởi (2) (<span class="han">起</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Giác chi chưa khởi không khởi, vì không có Thiện Thệ. Giác chi chưa khởi thì khởi, có Thiện Thệ điều phục giáo thọ, không phải khác.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 732 - T99 0196b08–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa732/vi/tue_sy-thang" target="_blank" rel="noopener">sa732/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 732 - T99 0196b08–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa732/vi/tue_sy-thang" target="_blank" rel="noopener">sa732/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA733 - Kinh Giác Phần Thứ Tự Khởi (1) (<span class="han">七道品</span>)
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo sống quán thân trên nội thân. Vị kia khi sống quán nội thân trên thân, nhiếp tâm cột niệm không quên, lúc bấy giờ phương tiện tu tập Niệm giác phần. Sau khi đã phương tiện tu tập Niệm giác phần, tu tập mãn túc. Khi Niệm giác phần đã được mãn túc, đối với pháp mà tuyển trạch, phân biệt, tư lường, lúc bấy giờ phương tiện tu tập Trạch pháp giác phần. Sau khi đã phương tiện tu tập, tu tập mãn túc. Như vậy cho đến tu tập mãn túc Xả giác phần. Như sống quán niệm nội thân trên thân, sống quán niệm ngoại thân, nội ngoại thân, thọ, tâm, pháp cũng vậy, lúc bấy giờ, chuyên tâm, cột niệm, không quên,… cho đến Xả giác phần cũng nói như vậy. An trú như vậy, thì giác phần khởi theo thứ tự; khi đã khởi theo thứ tự rồi, tu tập mãn túc.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 733 - T99 0196b13–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa733/vi/tue_sy-thang" target="_blank" rel="noopener">sa733/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 733 - T99 0196b13–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa733/vi/tue_sy-thang" target="_blank" rel="noopener">sa733/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm then chốt: giác chi không phải bảy món tách rời để chọn lựa, mà là một chuỗi. Có niệm mới có quan sát, có quan sát mới thấy cần nỗ lực, nỗ lực đúng thì sinh hỷ, rồi an, rồi định, rồi xả.
@@ -99,7 +99,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Nếu Tỳ-kheo đã tu tập bảy Giác phần như vậy, sẽ được hai loại quả: Hiện tại lậu tận mà Vô dư Niết-bàn, hoặc được quả A-na-hàm.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 734 - T99 0196c01–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa734/vi/tue_sy-thang" target="_blank" rel="noopener">sa734/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 734 - T99 0196c01–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa734/vi/tue_sy-thang" target="_blank" rel="noopener">sa734/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA735 - Kinh Bốn Quả (1) (<span class="han">果報</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Tỳ-kheo sau khi tu tập bảy Giác phần như vậy, tu tập nhiều, sẽ được bốn quả, bốn phước lợi. Những gì là bốn? Là quả Tu-đà-hoàn, quả Tư-đà-hàm, quả A-na-hàm và quả A-la-hán.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 735 - T99 0196c06–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa735/vi/tue_sy-thang" target="_blank" rel="noopener">sa735/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 735 - T99 0196c06–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa735/vi/tue_sy-thang" target="_blank" rel="noopener">sa735/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA736 - Kinh Bảy Quả (1) (<span class="han">七種果</span>)
@@ -123,7 +123,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Nếu Tỳ-kheo tu tập bảy Giác phần, tu tập nhiều, sẽ được bảy quả, bảy phước lợi. Những gì là bảy? Đó là Tỳ-kheo được niềm vui chứng chánh trí trong đời hiện tại. Hoặc lúc qua đời, mà không được niềm vui chứng chánh trí trong đời hiện tại, nhưng lúc qua đời mà đoạn tận năm hạ phần kết, đạt được Trung Bát-niết-bàn. Nếu không được Trung Bát-niết-bàn, thì được Sanh Bát-niết-bàn. Nếu không được Sanh Bát-niết-bàn, thì được Vô hành Bát-niết-bàn. Nếu không được Vô hành Bát-niết-bàn, thì được Hữu hành Bát-niết-bàn. Nếu không được Hữu hành Bát-niết-bàn, thì được Thượng lưu Bát-niết-bàn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tỳ-kheo nọ nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 736 - T99 0196c12–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa736/vi/tue_sy-thang" target="_blank" rel="noopener">sa736/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 736 - T99 0196c12–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa736/vi/tue_sy-thang" target="_blank" rel="noopener">sa736/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA737 - Kinh Giác Phần Thứ Tự Khởi (2) (<span class="han">七道品</span>)
@@ -141,7 +141,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là bảy Giác phần theo thứ lớp mà khởi. Sau khi theo thứ lớp khởi, sự tu tập được đầy đủ?”</p>
 <p class="viet">“Nếu Tỳ-kheo an trụ chánh niệm quán thân trên thân. Vị ấy sau khi an trụ chánh niệm quán thân trên thân, chuyên tâm cột niệm không quên, lúc bấy giờ tinh cần phương tiện tu Niệm giác phần. Sau khi tinh cần phương tiện tu Niệm giác phần, sự tu tập được đầy đủ. Nghĩa là khi đã tu Niệm giác phần rồi, thì tuyển trạch pháp, lúc bấy giờ tinh cần phương tiện tu tập Trạch pháp giác phần. Sau khi tinh cần phương tiện tu Trạch pháp giác phần rồi, sự tu tập được đầy đủ. Cũng vậy, đối với Tinh tấn, Hỷ, Khinh an, Định và Xả giác phần cũng nói như vậy. Như nội thân, cũng vậy an trụ chánh niệm quán ngoại thân, nội ngoại thân, thọ, tâm, pháp trên pháp, chuyên tâm, cột niệm, không quên lúc bấy giờ tinh cần phương tiện tu Niệm giác phần. Sau khi tinh cần phương tiện tu Niệm giác phần, sự tu tập được đầy đủ. Cho đến Xả giác phần cũng nói như vậy. Đó gọi là Tỳ-kheo đối với bảy Giác phần theo thứ lớp khởi; khi đã theo thứ lớp khởi rồi, sự tu tập đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 737 - T99 0196c22–0197a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa737/vi/tue_sy-thang" target="_blank" rel="noopener">sa737/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 737 - T99 0196c22–0197a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa737/vi/tue_sy-thang" target="_blank" rel="noopener">sa737/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA738 - Kinh Hai Quả (2) (<span class="han">果報</span>)
@@ -153,7 +153,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Tu tập bảy Giác phần này, tu tập nhiều, sẽ được hai quả: Hiện tại chứng trí; hoặc còn hữu dư y, chứng quả A-na-hàm.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 738 - T99 0197a11–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa738/vi/tue_sy-thang" target="_blank" rel="noopener">sa738/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 738 - T99 0197a11–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa738/vi/tue_sy-thang" target="_blank" rel="noopener">sa738/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA739 - Kinh Bốn Quả (2) (<span class="han">果報</span>)
@@ -165,7 +165,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có một vài sai biệt.</p>
 <p class="viet">“Nếu Tỳ-kheo tu tập bảy Giác phần, tu tập nhiều, sẽ được bốn quả. Những gì là bốn? Đó là quả Tu-đà-hoàn, quả Tư-đà-hàm, quả A-na-hàm và quả A-la-hán.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 739 - T99 0197a16–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa739/vi/tue_sy-thang" target="_blank" rel="noopener">sa739/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 739 - T99 0197a16–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa739/vi/tue_sy-thang" target="_blank" rel="noopener">sa739/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA740 - Kinh Bảy Quả (2) (<span class="han">果報</span>)
@@ -177,7 +177,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như đã nói ở trên, nhưng có sự sai biệt:</p>
 <p class="viet">“Nếu Tỳ-kheo tu tập bảy Giác phần, tu tập nhiều, sẽ được bảy quả. Những gì là bảy? Đó là hiện tại chánh trí hữu dư Niết-bàn. Cho đến khi qua đời, nếu không vậy. Nếu không như vậy, năm hạ phần kết hết, đạt được Trung Bát-niết-bàn. Nếu không như vậy, sẽ được Sanh Bát-niết-bàn. Nếu không như vậy, sẽ được Vô hành Bát-niết-bàn. Nếu không như vậy, sẽ được Hữu hành Bát-niết-bàn. Nếu không như vậy, sẽ được Thượng lưu Bát-niết-bàn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 740 - T99 0197a22–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa740/vi/tue_sy-thang" target="_blank" rel="noopener">sa740/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 740 - T99 0197a22–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa740/vi/tue_sy-thang" target="_blank" rel="noopener">sa740/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

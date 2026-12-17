@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, vua Ba-tư-nặc một mình ở nơi chỗ yên tĩnh tư duy, tự nghĩ: ‘Thế gian ít có người được tài lợi thắng diệu mà không phóng dật, không tham đắm, không tạo những ác hạnh đối với chúng sanh. Nhưng thế gian có nhiều người được tài lợi thắng diệu là hay sanh ra phóng dật, tăng trưởng tham đắm chúng, khởi lên các tà hạnh.’ Nghĩ vậy rồi, đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con một mình ở chỗ yên tĩnh tư duy, tự nghĩ: ‘Thế gian ít có người được tài lợi thắng diệu và đối với tài lợi đó không sanh ra phóng dật, không sanh ra tham đắm, không tạo ra tà hạnh. Nhưng thế gian có nhiều người được tài lợi thắng diệu là hay sanh ra phóng dật, sanh ra tham đắm, khởi lên các tà hạnh.’</p>
-<span class="kinh-cite">SA 1230 - T99 0336b20–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1230 - T99 0336b20–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví như thợ săn giăng lưới - SA 1230 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Ba-tư-nặc vương: “Như thị, đại vương! Như thị, đại vương! Thế thiểu hữu nhân đắc thắng diệu tài lợi năng bất tham trước, bất khởi phóng dật, bất khởi tà hành. Thế đa hữu nhân đắc thắng diệu tài lợi, ư tài phóng dật, nhi khởi tham trước, khởi chư tà hành. Đại vương đương tri, bỉ chư thế nhân đắc thắng tài lợi, ư tài phóng dật, nhi khởi tham trước, tác tà hành giả, ngu si nhân, trường dạ đương đắc bất nhiêu ích khổ. Đại vương! Thí như liệp sư, liệp sư đệ tử, không dã lâm trung trương võng thí quyến, đa sát cầm thú, khốn khổ chúng sanh, ác nghiệp tăng quảng. Như thị, thế nhân đắc thắng diệu tài lợi, ư tài phóng dật, nhi khởi tham trước, tạo chư tà hành, diệc phục như thị. Thị ngu si nhân, trường dạ đương đắc bất nhiêu ích khổ.” Nhĩ thời, Thế Tôn phục thuyết kệ ngôn:</p>
 <p class="viet">Phật bảo vua Ba-tư-nặc:</p>
 <p class="viet">“Đúng vậy, Đại vương! Đúng vậy, Đại vương! Thế gian ít có người được tài lợi thắng diệu mà không tham đắm, không sanh ra phóng dật, không khởi lên những tà hạnh. Nhưng thế gian có nhiều người được tài lợi thắng diệu và đối với tài lợi phóng dật, mà khởi lên tham đắm, khởi lên các tà hạnh.’ Đại vương nên biết, những người thế gian kia được tài lợi thắng diệu, đối với tài lợi mà phóng dật, mà khởi tham đắm, làm các tà hạnh, đó là những người ngu si, sẽ chịu khổ lâu dài, không lợi ích. Đại vương, giống như người thợ săn, học trò thợ săn, giăng lưới bắt giết nhiều thú vật, trong rừng hoang vắng; hại chúng sanh khốn khổ, nghiệp ác tăng trưởng. Cũng vậy, người thế gian được tài lợi thắng diệu, đối tài lợi sanh phóng dật, khởi lên tham đắm, tạo các tà hạnh; người ngu si này sẽ chịu khổ não lâu dài, không được lợi ích.”</p>
-<span class="kinh-cite">SA 1230 - T99 0336b28–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1230 - T99 0336b28–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về tham tài - SA 1230 ¶4-5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn lại nói kệ:</p>
 <p class="viet">Đối tài vật tham dục,<br>Bị tham làm mê say,<br>Cuồng loạn không tự biết;<br>Giống như người thợ săn.</p>
 <p class="viet">Vì sự phóng dật này,<br>Nên chịu báo khổ lớn.</p>
-<span class="kinh-cite">SA 1230 - T99 0336c10–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1230 - T99 0336c10–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ba-tư-nặc vương văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1230 - T99 0336c13–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1230 - T99 0336c13–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1230/vi/tue_sy-thang" target="_blank" rel="noopener">sa1230/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

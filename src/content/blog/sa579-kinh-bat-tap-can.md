@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ.</p>
 <p class="viet">Bấy giờ, có một Thiên tử dung nhan tuyệt diệu, vào cuối đêm, đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa hào quang chiếu sáng khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Rồi, vị Thiên tử kia nói kệ bạch Phật:</p>
 <p class="viet">Chẳng gần gũi Chánh pháp,<br>Ưa đắm các tà kiến;<br>Ngủ mê chẳng tự biết,<br>Nhiều kiếp tâm sao ngộ?</p>
-<span class="kinh-cite">SA 579 - T99 0154a21–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 579 - T99 0154a21–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chuyên tu Chánh pháp - SA 579 ¶4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Chuyên tu ư chánh pháp, viễn ly bất thiện nghiệp,<br>Thị lậu tận la hán, hiểm ác thế bình đẳng.”</p>
 <p class="viet">Bấy giờ Thế Tôn nói bài kệ trả lời:</p>
 <p class="viet">Chuyên tu nơi Chánh pháp,<br>Xa lìa nghiệp bất thiện;<br>Là La-hán lậu tận,<br>San phẳng đời gập ghềnh.</p>
-<span class="kinh-cite">SA 579 - T99 0154a25–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 579 - T99 0154a25–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 579 ¶5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố tất quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chứng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt đời ân ái.</p>
-<span class="kinh-cite">SA 579 - T99 0154a28–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 579 - T99 0154a28–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này sau khi Phật nói xong, tùy hỷ hoan hỷ, cúi đầu lễ dưới chân rồi biến mất.</p>
-<span class="kinh-cite">SA 579 - T99 0154b02–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 579 - T99 0154b02–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa579/vi/tue_sy-thang" target="_blank" rel="noopener">sa579/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

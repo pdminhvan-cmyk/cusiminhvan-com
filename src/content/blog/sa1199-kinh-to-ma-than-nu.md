@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hiền giả, ta muốn đi đến chỗ thật xa.”</p>
 <p class="viet">Lúc ấy, Ma Ba-tuần liền nói kệ:</p>
 <p class="viet">Chỗ ở của Tiên nhân,<br>Nơi đó khó đến được.<br>Trí bằng hai ngón tay,<br>Chẳng thể đến nơi đó.</p>
-<span class="kinh-cite">SA 1199 - T99 0326a18–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1199/vi/tue_sy-thang" target="_blank" rel="noopener">sa1199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1199 - T99 0326a18–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1199/vi/tue_sy-thang" target="_blank" rel="noopener">sa1199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tô-ma đáp: thân nữ có làm sao - SA 1199 ¶4-8</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đối với tưởng nam, nữ,<br>Nếu tâm không xa lìa,<br>Người đó nghe theo ma,<br>Ngươi nên đến đó nói.</p>
 <p class="viet">Lìa xa tất cả khổ,<br>Vất bỏ mọi tối tăm;<br>Mau diệt tận chứng đắc,<br>An trụ các lậu sạch.</p>
 <p class="viet">Biết rõ ngươi ác ma,<br>Hãy mau chóng tự diệt.</p>
-<span class="kinh-cite">SA 1199 - T99 0326b02–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1199/vi/tue_sy-thang" target="_blank" rel="noopener">sa1199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1199 - T99 0326b02–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1199/vi/tue_sy-thang" target="_blank" rel="noopener">sa1199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，魔波旬作是念：「蘇摩比丘尼已知我心。」內懷憂悔，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ba tuần tác thị niệm: “Tô ma Tỳ-kheo-ni dĩ tri ngã tâm.” Nội hoài ưu hối, tức một bất hiện.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: “Tỳ-kheo-ni Tô-ma này đã biết rõ tâm ta.” Rồi buồn bã không vui, liền biến mất.</p>
-<span class="kinh-cite">SA 1199 - T99 0326b12–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1199/vi/tue_sy-thang" target="_blank" rel="noopener">sa1199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1199 - T99 0326b12–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1199/vi/tue_sy-thang" target="_blank" rel="noopener">sa1199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

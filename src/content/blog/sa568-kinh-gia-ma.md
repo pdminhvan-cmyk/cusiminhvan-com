@@ -29,7 +29,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">“Hành, thế nào gọi là hành?”</p>
 <p class="viet">Tỳ-kheo Già-ma đáp:</p>
 <p class="viet">“Hành, nghĩa là có ba hành: thân hành, khẩu hành và ý hành.”</p>
-<span class="kinh-cite">SA 568 - T99 0150a18–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150a18–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Ba hành: thân, khẩu, ý
@@ -42,7 +42,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">“Vì sao hơi thở ra vào gọi là thân hành; có giác, có quán gọi là khẩu hành; có tưởng, tư gọi là ý hành? Này Trưởng giả, hơi thở ra vào là pháp của thân, y nơi thân, thuộc nơi thân, nương nơi thân mà chuyển, do đó hơi thở ra vào gọi là thân hành. Vì có giác, có quán nên miệng nói năng, thế nên có giác, có quán gọi là khẩu hành. Tưởng, tư là ý hành. Nương nơi tâm, thuộc về tâm, y tâm mà chuyển, do đó tưởng, tư là ý hành.”</p>
 <p class="viet">Trưởng giả lại hỏi Tôn giả:</p>
 <p class="viet">“Giác, quán rồi phát ra miêïng nói, thế nên giác, quán thuộc về khẩu hành. Tưởng, tư là tâm sở pháp, nương nơi tâm, thuộc nơi tâm mà tưởng chuyển, thế nên tưởng, tư gọi là ý hành.”</p>
-<span class="kinh-cite">SA 568 - T99 0150a22–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150a22–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khi bỏ thân này
@@ -54,7 +54,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">Lúc người bỏ thân này,<br>Thân xác nằm trên đất,<br>Ném vào trong gò mả,<br>Vô tâm như gỗ đá?</p>
 <p class="viet">Tôn giả đáp lại:</p>
 <p class="viet">Hơi ấm, thọ và thức,<br>Lúc xả thân đều bỏ,<br>Thân kia trong gò mả,<br>Vô tri như gỗ đá.</p>
-<span class="kinh-cite">SA 568 - T99 0150b04–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150b04–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Chết và Diệt tận định khác nhau thế nào
@@ -65,7 +65,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">Trưởng giả lại hỏi Tôn giả:</p>
 <p class="viet">“Người chết và người nhập chánh thọ Diệt tận có khác nhau không?”</p>
 <p class="viet">“- Xả thọ và hơi ấm, các căn hư hoại, thân mạng phân ly, đó gọi là chết. Người Diệt tận định, thân, khẩu, ý hành diệt, nhưng không xả thọ mạng, chẳng lìa hơi ấm, các căn không hoại, thân mạng thuộc nhau. Đó là tướng sai khác giữa người chết và người nhập Diệt tận định.”</p>
-<span class="kinh-cite">SA 568 - T99 0150b10–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150b10–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Vào và ra Diệt tận định
@@ -78,7 +78,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">“- Trưởng giả, người nhập Diệt tận chánh thọ không nói, ‘ta đang nhập Diệt tận chánh thọ, ta sẽ nhập Diệt tận chánh thọ’. Nhưng trước đó đã làm phương tiện tắt dần như thế; như phương tiện từ trước, hướng đến nhập Diệt tận chánh thọ.”</p>
 <p class="viet">“Lúc nhập Diệt tận chánh thọ, trước hết diệt pháp gì, là diệt thân hành, khẩu hành hay ý hành?”</p>
 <p class="viet">“- Này Trưởng giả, người nhập Diệt tận chánh thọ trước hết diệt khẩu hành, kế đến thân hành, sau đó là ý hành.”</p>
-<span class="kinh-cite">SA 568 - T99 0150b15–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150b15–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xuất định – thứ tự khởi - SA 568 ¶15-17</div><div class="kinh-body">
@@ -90,7 +90,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">“Trưởng giả, người xuất Diệt tận chánh thọ cũng không nghĩ rằng: ‘Ta nay xuất chánh thọ, ta sẽ xuất chánh thọ’. Nhưng trước kia đã tác thành tâm phương tiện; như tâm trước kia mà khởi.”</p>
 <p class="viet">“Khởi Diệt tận chánh thọ, pháp nào khởi trước, là thân hành, khẩu hành hay ý hành?”</p>
 <p class="viet">“- Này Trưởng giả, từ Diệt tận chánh thọ khởi, ý hành khởi trước, kế đến thân hành, rồi đến khẩu hành.”</p>
-<span class="kinh-cite">SA 568 - T99 0150b21–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150b21–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Định hướng về đâu, chạm điều gì, nhờ tu gì – Kết kinh
@@ -109,7 +109,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">Tôn giả đáp:</p>
 <p class="viet">“Này Trưởng giả, điều ấy nên hỏi trước, sao đến bây giờ mới hỏi? Nhưng tôi cũng nói cho ông biết. Tỳ-kheo nhập Diệt tận chánh thọ tu hai pháp: Chỉ và quán.”</p>
 <p class="viet">Sau khi trưởng giả Chất-đa-la nghe Tôn giả nói xong, tùy hỷ hoan hỷ làm lễ rồi đi.</p>
-<span class="kinh-cite">SA 568 - T99 0150b26–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 568 - T99 0150b26–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

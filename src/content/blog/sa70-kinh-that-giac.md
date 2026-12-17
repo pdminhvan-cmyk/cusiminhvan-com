@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là biên tế của hữu thân? Là chỉ cho năm thọ ấm, đó là: Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Ðó gọi là biên tế của hữu thân.</p>
 <p class="viet">“Thế nào là biên tế tập khởi của hữu thân? Ðó là ái, ái về hữu đương lai đi đôi với tham hỷ, đắm trước cái này hay cái kia Ðó gọi là tập khởi của hữu thân.</p>
 <p class="viet">“Thế nào là biên tế diệt tận của hữu thân? Tức là ái này, ái về hữu đương lai đi đôi với tham hỷ, đắm trước cái này hay cái kia, tất cả đều được đoạn trừ, diệt tận khổ, ly dục, tịch diệt, tĩnh chỉ. Ðó là biên tế sự diệt tận của hữu thân. Ðó là nói về biên tế hữu thân, về biên tế sự tập khởi của hữu thân , về biên tế sự đọan diệt của hữu thân.”</p>
-<span class="kinh-cite">SA 70 - T99 0018b17–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa70/vi/tue_sy-thang" target="_blank" rel="noopener">sa70/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 70 - T99 0018b17–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa70/vi/tue_sy-thang" target="_blank" rel="noopener">sa70/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như đương thuyết, hữu cập đương tri, diệc như thị thuyết.</p>
 <p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh Ðương thuyết, 2 Kinh Hữu và Ðương tri cũng vậy.</p>
-<span class="kinh-cite">SA 70 - T99 0018b25–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa70/vi/tue_sy-thang" target="_blank" rel="noopener">sa70/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 70 - T99 0018b25–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa70/vi/tue_sy-thang" target="_blank" rel="noopener">sa70/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

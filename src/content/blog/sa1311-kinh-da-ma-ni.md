@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Thiên tử Đà-ma-ni dung sắc tuyệt diệu, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên; từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ, Thiên tử kia nói kệ hỏi Phật:</p>
 <p class="viet">Phận sự Bà-la-môn,<br>Học hết chớ mỏi mệt.<br>Đoạn trừ các ái dục,<br>Không cầu thọ thân sau.</p>
-<span class="kinh-cite">SA 1311 - T99 0360c04–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1311/vi/tue_sy-thang" target="_blank" rel="noopener">sa1311/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1311 - T99 0360c04–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1311/vi/tue_sy-thang" target="_blank" rel="noopener">sa1311/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: đến bờ rồi quỳ làm gì - SA 1311 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bà-la-môn vô sự,<br>Việc cần làm đã làm;<br>Chừng nào chưa đến bờ,<br>Ngày đêm thường siêng quỳ.</p>
 <p class="viet">Đã đến trụ bờ kia,<br>Đến bờ, quỳ làm gì?<br>Đây là Bà-la-môn,<br>Chuyên tinh thiền lậu tận.</p>
 <p class="viet">Tất cả các ưu não,<br>Hừng hực, đã dứt hẳn;<br>Đó là đến bờ kia,<br>Niết-bàn vô sở cầu.</p>
-<span class="kinh-cite">SA 1311 - T99 0360c09–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1311/vi/tue_sy-thang" target="_blank" rel="noopener">sa1311/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1311 - T99 0360c09–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1311/vi/tue_sy-thang" target="_blank" rel="noopener">sa1311/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，陀摩尼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, đà ma ni thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Sau khi Thiên tử Đà-ma-ni nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1311 - T99 0360c16–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1311/vi/tue_sy-thang" target="_blank" rel="noopener">sa1311/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1311 - T99 0360c16–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1311/vi/tue_sy-thang" target="_blank" rel="noopener">sa1311/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

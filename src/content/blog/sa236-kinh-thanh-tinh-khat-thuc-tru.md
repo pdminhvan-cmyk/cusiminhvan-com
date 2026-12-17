@@ -27,7 +27,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trụ Xá-vệ quốc Kỳ Thụ Cấp Cô Độc viên. Nhĩ thời, tôn giả Xá-lợi-phất thần triều trước y trì bát, nhập Xá-vệ thành khất thực. Khất thực dĩ, hoàn tinh xá, cử y bát, tẩy túc dĩ, trì ni sư đàn, nhập lâm trung, trú nhật tọa thiền. Thời, Xá-lợi-phất tùng thiền giác, nghệ Thế Tôn sở, khể thủ lễ túc, thoái tọa nhất diện.</p>
 <p class="viet">Tôi nghe như vầy</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, vào buổi sáng sớm, Tôn giả Xá-lợi-phất đắp y mang bát vào thành Xá-vệ khất thực. Khất thực xong trở về tinh xá, cất y bát, rửa chân xong; cầm tọa cụ vào trong rừng, tọa thiền nghỉ trưa. Sau khi tọa thiền xong, Tôn giả Xá-lợi-phất đến chỗ Phật, đảnh lễ dưới chân, rồi ngồi lui qua một bên.</p>
-<span class="kinh-cite">SA 236 - T99 0057b03–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 236 - T99 0057b03–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa236-khat-thuc-v1.webp" alt="Minh hoạ: Tôn giả Xá-lợi-phất ngồi tọa thiền dưới tán rừng cây lúc sáng sớm, bình bát đặt bên cạnh, dáng an tịnh lặng soi tâm — Kinh Thanh Tịnh Khất Thực Trụ, SA236" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -40,7 +40,7 @@ Phật mở lời bằng một câu hỏi rất đời thường — "Ngươi t�
 <p class="han">爾時，佛告舍利弗：「汝從何來？」舍利弗答言：「世尊！從林中晝日坐禪來。」佛告舍利弗：「今入何等禪住？」舍利弗白佛言：「世尊！我今於林中入空三昧禪住。」佛告舍利弗：「善哉！善哉！舍利弗，汝今入上座禪住而坐禪。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Phật cáo Xá-lợi-phất: “Nhữ tùng hà lai?” Xá-lợi-phất đáp ngôn: “Thế Tôn! Tùng lâm trung trú nhật tọa thiền lai.” Phật cáo Xá-lợi-phất: “Kim nhập hà đẳng thiền trụ?” Xá-lợi-phất bạch Phật ngôn: “Thế Tôn! Ngã kim ư lâm trung nhập Không tam-muội thiền trụ.” Phật cáo Xá-lợi-phất: “Thiện tai! Thiện tai! Xá-lợi-phất, nhữ kim nhập thượng tọa thiền trụ nhi tọa thiền.</p>
 <p class="viet">Bấy giờ, Đức Phật hỏi Xá-lợi-phất:<br>“Ngươi từ đâu lại?”<br>Xá-lợi-phất đáp:<br>“Bạch Thế Tôn, con từ chỗ tọa thiền nghỉ trưa ở trong rừng lại.”<br>Phật hỏi Xá-lợi-phất:<br>“Hôm nay ngươi nhập vào thiền nào mà an trú?”<br>Xá-lợi-phất bạch Phật:<br>“Hôm nay con ở trong rừng, nhập an trụ thiền Không tam-muội.”<br>Phật bảo Xá-lợi-phất:<br>“Lành thay! Lành thay! Xá-lợi-phất, hôm nay ngươi đã nhập thiền trú bậc thượng tọa mà tọa thiền.</p>
-<span class="kinh-cite">SA 236 - T99 0057b08–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 236 - T99 0057b08–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khuôn tự soi nơi mắt thấy sắc
@@ -53,7 +53,7 @@ Nếu khi quán sát mà thấy nhãn thức *có* đắm nhiễm nơi sắc, th
 <p class="han">若諸比丘欲入上座禪者，當如是學：『若入城時、若行乞食時、若出城時，當作是思惟：「我今眼見色，頗起欲、恩愛、愛念著不？」』「舍利弗！比丘作如是觀時，若眼識於色有愛念染著者，彼比丘為斷惡不善故，當勤欲方便，堪能繫念修學。譬如有人，火燒頭衣，為盡滅故，當起增上方便，勤教令滅。彼比丘亦復如是，當起增上勤欲方便，繫念修學。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược chư Tỳ-kheo dục nhập thượng tọa thiền giả, đương như thị học: ‘Nhược nhập thành thời, nhược hành khất thực thời, nhược xuất thành thời, đương tác thị tư duy: “Ngã kim nhãn kiến sắc, phả khởi dục, ân ái, ái niệm trước bất?”’ “Xá-lợi-phất! Tỳ-kheo tác như thị quán thời, nhược nhãn thức ư sắc hữu ái niệm nhiễm trước giả, bỉ Tỳ-kheo vi đoạn ác bất thiện cố, đương cần dục phương tiện, kham năng hệ niệm tu học. Thí như hữu nhân, hỏa thiêu đầu y, vi tận diệt cố, đương khởi tăng thượng phương tiện, cần giáo lệnh diệt. Bỉ Tỳ-kheo diệc phục như thị, đương khởi tăng thượng cần dục phương tiện, hệ niệm tu học.</p>
 <p class="viet">Nếu các Tỳ-kheo nào, muốn nhập thiền thượng tọa, thì phải học như vầy:<br>“Khi vào thành, khi đi khất thực, hoặc lúc ra khỏi thành, thì phải tư duy như thế này: ‘Hôm nay mắt ta thấy sắc, có khởi lên dục, ân ái, ái lạc, niệm tưởng, đắm nhiễm không?’ Này Xá-lợi-phất, Tỳ-kheo quán sát như vậy, nếu nhãn thức đối với sắc mà có ái niệm, đắm nhiễm, thì Tỳ-kheo này vì để đoạn ác bất thiện nên phải phát khởi quyết ý tinh cần, có khả năng buộc chặt ý niệm để tu học. Ví như có người bị lửa đốt cháy đầu và áo, vì muốn dập tắt hết lửa, nên phải phát khởi nỗ lực quyết tâm để dập tắt lửa. Tỳ-kheo này lại cũng phải như vậy, phải phát khởi quyết ý tinh cần, buộc chặt ý niệm để tu học.</p>
-<span class="kinh-cite">SA 236 - T99 0057b12–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 236 - T99 0057b12–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 (Lưu ý bản dịch: cụm Hán <span class="han">愛念著</span> <span class="hanviet-inline">(ái niệm trước)</span> — "yêu thích, vướng mắc" — được bản Việt khai triển thành ba nhịp "ái lạc, niệm tưởng, đắm nhiễm" cho rõ nghĩa; còn <span class="han">愛念染著</span> <span class="hanviet-inline">(ái niệm nhiễm trước)</span> ở câu sau dịch là "ái niệm, đắm nhiễm".)
@@ -66,7 +66,7 @@ Chiều ngược lại: nếu khi quán sát — dù ở giữa đường, trong
 <p class="han">若比丘觀察時，若於道路、若聚落中行乞食、若出聚落，於其中間，眼識於色，無有愛念染著者，彼比丘願以此喜樂善根，日夜精勤，繫念修習，是名比丘於行、住、坐、臥淨除乞食，是故此經名清淨乞食住。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo quán sát thời, nhược ư đạo lộ, nhược tụ lạc trung hành khất thực, nhược xuất tụ lạc, ư kỳ trung gian, nhãn thức ư sắc, vô hữu ái niệm nhiễm trước giả, bỉ Tỳ-kheo nguyện dĩ thử hỷ lạc thiện căn, nhật dạ tinh cần, hệ niệm tu tập, thị danh Tỳ-kheo ư hành, trụ, tọa, ngọa tịnh trừ khất thực, thị cố thử kinh danh thanh tịnh khất thực trụ.</p>
 <p class="viet">Nếu Tỳ-kheo khi quán sát, hoặc ở giữa đường, hoặc đi khất thực ở trong làng xóm, hoặc đi ra khỏi làng xóm, ngay trong lúc đó mà nhãn thức đối với sắc không có ái niệm, đắm nhiễm, thì Tỳ-kheo này ước nguyện bằng thiện căn hỷ lạc này, ngày đêm tinh cần cột niệm tu tập. Đó gọi là Tỳ-kheo đi, đứng, ngồi, nằm, với sự khất thực đã được thanh tịnh. Cho nên kinh này gọi là Thanh tịnh khất thực trụ.</p>
-<span class="kinh-cite">SA 236 - T99 0057b21–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 236 - T99 0057b21–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -77,7 +77,7 @@ Bài kinh khép lại gọn: nghe Phật dạy xong, Tôn giả Xá-lợi-phất
 <p class="han">佛說此經已，尊者舍利弗聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả Xá-lợi-phất văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 236 - T99 0057b26–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 236 - T99 0057b26–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa236/vi/tue_sy-thang" target="_blank" rel="noopener">sa236/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

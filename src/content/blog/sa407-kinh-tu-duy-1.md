@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ có số đông Tỳ-kheo tụ tập tại nhà ăn, tư duy những điều thế gian tư duy. Bấy giờ, Thế Tôn biết tâm niệm của các Tỳ-kheo, đi đến nhà ăn, trải tòa ngồi, rồi bảo các Tỳ-kheo:</p>
 <p class="viet">“Này các Tỳ-kheo, cẩn thận chớ tư duy những điều thế gian tư duy. Vì sao? Vì những điều tư duy của thế gian chẳng lợi ích gì cho pháp, chẳng lợi ích gì cho phạm hạnh, chẳng phải trí, chẳng phải giác, không thuận Niết-bàn. Các ông nên chân chánh tư duy, ‘Đây là Khổ Thánh đế, đây là Khổ tập Thánh đế, đây là Khổ diệt Thánh đế, đây là Khổ diệt đạo tích Thánh đế.’ Vì sao? Vì tư duy như vậy có lợi ích cho pháp, có lợi ích cho phạm hạnh, là trí, là giác, thuận hướng Niết-bàn.</p>
-<span class="kinh-cite">SA 407 - T99 0108c28–0109a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 407 - T99 0108c28–0109a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người bên ao Câu-hy-la - SA 407 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Quá khứ thế thời, hữu nhất sĩ phu xuất Vương Xá thành, ư câu hy la trì trắc chánh tọa tư duy — — thế gian tư duy. Đương tư duy thời, kiến tứ chủng quân — — tượng quân, mã quân, xa quân, bộ quân, vô lượng vô số, giai tất nhập ư nhất ngẫu khổng trung. Kiến dĩ, tác thị niệm: ‘Ngã cuồng thất tính, thế gian sở vô, nhi kim kiến chi.’ Nhĩ thời, khứ trì bất viễn, cánh hữu đại chúng nhất xử tụ tập. Thời, bỉ sĩ phu nghệ đại chúng sở ngữ ngôn: ‘Chư nhân, ngã kim phát cuồng, ngã kim thất tính, thế gian sở vô, nhi ngã kim kiến, như thướng quảng thuyết.’ Thời, bỉ đại chúng giai vị sĩ phu cuồng phát thất tính, thế gian sở vô, nhi bỉ kiến chi.”</p>
 <p class="viet">“Vào thời quá khứ có một người ra khỏi thành Vương xá, đến bên bờ ao Câu-hy-la, ngồi tư duy về sự tư duy của thế gian. Trong lúc đang tư duy bỗng thấy một đoàn quân gồm bốn quân chủng: voi, ngựa, xe, bộ binh, vô lượng vô số, tất cả đều vào trong một cái lỗ của ngó sen. Thấy vậy, người đó liền nghĩ: ‘Ta đã điên cuồng, mất tâm tính; điều thế gian không có mà nay ta thấy có.’</p>
 <p class="viet">“Bấy giờ, cách ao này không xa, có nhiều người tụ tập lại một chỗ. Người này liền đi đến chỗ đám đông, nói rằng: ‘Các vị, nay tôi đã phát cuồng, tôi đã mất tâm tính, điều thế gian không có mà tôi thấy có.’ Người này kể đầy đủ như trên. Khi ấy mọi người đều bảo người này đã phát điên, mất tâm tính, những điều thế gian không có mà người này thấy có.”</p>
-<span class="kinh-cite">SA 407 - T99 0109a08–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 407 - T99 0109a08–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người ấy thấy thật - SA 407 ¶5</div><div class="kinh-body">
@@ -54,14 +54,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Nhiên bỉ sĩ phu phi cuồng thất tính, sở kiến chân thực. Sở dĩ giả hà? Nhĩ thời, khứ câu hy la trì bất viễn, hữu chư thiên A-tu-la hưng tứ chủng quân, chiến ư không trung. Thời, chư thiên đắc thắng, A-tu-la quân bại, thoái nhập bỉ trì nhất ngẫu khổng trung. Thị cố, Tỳ-kheo! Nhữ đẳng thận mạc tư duy thế gian. Sở dĩ giả hà? Thế gian tư duy phi nghĩa nhiêu ích, phi pháp nhiêu ích, phi phạm hạnh nhiêu ích, phi trí, phi giác, phi chánh hướng Niết-bàn, đương tư duy tứ thánh đế. Hà đẳng vi tứ? Khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế.”</p>
 <p class="viet">Phật nói các Tỳ-kheo:</p>
 <p class="viet">“Nhưng người này không phải điên cuồng mất tâm tính, mà là thấy chân thật. Vì sao? Vì lúc ấy cách ao Câu-hy-la không xa có các vị trời và A-tu-la khởi bốn thứ quân chủng chiến đấu giữa hư không. Lúc ấy, các vị trời đắc thắng, quân A-tu-la bại trận, nhập vào trong một cái lỗ ngó sen trong hồ này.</p>
-<span class="kinh-cite">SA 407 - T99 0109a17–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 407 - T99 0109a17–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hãy tư duy bốn Thánh đế - SA 407 ¶6</div><div class="kinh-body">
 <p class="han">佛告比丘：「然彼士夫非狂失性，所見真實。所以者何？爾時，去拘絺羅池不遠，有諸天阿修羅興四種軍，戰於空中。時，諸天得勝，阿修羅軍敗，退入彼池一藕孔中。是故，比丘！汝等慎莫思惟世間。所以者何？世間思惟非義饒益，非法饒益，非梵行饒益，非智、非覺，非正向涅槃，當思惟四聖諦。何等為四？苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Nhiên bỉ sĩ phu phi cuồng thất tính, sở kiến chân thực. Sở dĩ giả hà? Nhĩ thời, khứ câu hy la trì bất viễn, hữu chư thiên A-tu-la hưng tứ chủng quân, chiến ư không trung. Thời, chư thiên đắc thắng, A-tu-la quân bại, thoái nhập bỉ trì nhất ngẫu khổng trung. Thị cố, Tỳ-kheo! Nhữ đẳng thận mạc tư duy thế gian. Sở dĩ giả hà? Thế gian tư duy phi nghĩa nhiêu ích, phi pháp nhiêu ích, phi phạm hạnh nhiêu ích, phi trí, phi giác, phi chánh hướng Niết-bàn, đương tư duy tứ thánh đế. Hà đẳng vi tứ? Khổ thánh đế, khổ tập thánh đế, khổ diệt thánh đế, khổ diệt đạo tích thánh đế.”</p>
 <p class="viet">“Cho nên, Tỳ-kheo, các ông hãy cẩn thận chớ nên suy nghĩ về thế gian. Vì sao? Vì tư duy thế gian chẳng lợi ích gì cho nghĩa, chẳng lợi ích gì cho pháp, chẳng lợi ích gì cho phạm hạnh, chẳng phải trí, chẳng phải giác, không thuận Niết-bàn. Mà nên tư duy về bốn Thánh đế. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế.”</p>
-<span class="kinh-cite">SA 407 - T99 0109a17–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 407 - T99 0109a17–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 407 - T99 0109a25–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 407 - T99 0109a25–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa407/vi/tue_sy-thang" target="_blank" rel="noopener">sa407/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

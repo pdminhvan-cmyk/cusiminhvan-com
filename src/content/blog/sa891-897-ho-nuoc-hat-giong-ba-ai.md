@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như giọt nước trên đầu sợi lông, cũng vậy giọt nước dính trên đầu ngọn cỏ cũng như vậy. Như nước trong ao hồ, cũng vậy nước sông Tát-la-đa-tra-già, sông Hằng, Da-phù-na, Tát-la-du, Y-la-bạt-đề, Ma-hê và biển cả cũng nói như vậy.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 891 - T99 0224b12–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa891/vi/tue_sy-thang" target="_blank" rel="noopener">sa891/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 891 - T99 0224b12–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa891/vi/tue_sy-thang" target="_blank" rel="noopener">sa891/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh này đem lại hy vọng: bước vào dòng Thánh là một bước ngoặt lớn, phần đường còn lại tuy vẫn phải đi nhưng đã rất ngắn so với những gì đã vượt qua.
@@ -64,7 +64,7 @@ Hình ảnh này đem lại hy vọng: bước vào dòng Thánh là một bư�
 <p class="viet">“Có sáu nội nhập xứ. Những gì là sáu? Đó là nhãn nội nhập xứ, nhĩ, tỷ, thiệt, thân và ý nội nhập xứ. Đối với sáu pháp này kham nhẫn quán sát thì gọi là tín hành, siêu việt, rời sanh vị, rời địa vị phàm phu, nhưng chưa đắc quả Tu-đà-hoàn. Cho đến trước khi mạng chung chắc chắn đắc quả Tu-đà-hoàn. Hoặc đối các pháp này mà kham nhẫn tăng thượng quán sát, thì gọi là pháp hành, siêu việt, rời sanh vị, rời địa vị phàm phu, nhưng chưa đắc quả Tu-đà-hoàn. Cho đến trước khi mạng chung chắc chắn đắc quả Tu-đà-hoàn. Hoặc đối các pháp này mà quán sát như thật bằng chánh trí, ba kết là thân kiến, giới thủ và nghi đã đoạn tận, đã biến tri. Đó gọi là Tu-đà-hoàn, quyết định không bị đọa vào đường ác, mà nhất định hướng đến Chánh giác, chỉ còn bảy lần qua lại trời người, rốt ráo thoát khổ. Đối với các pháp này mà bằng chánh trí quán sát không khởi lên các lậu, ly dục, giải thoát, thì gọi là A-la-hán, các lậu đã dứt, những việc cần làm đã làm xong, đã lìa bỏ các gánh nặng, đã được lợi mình, các hữu kết chấm dứt, chánh trí tâm giải thoát.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như Sáu nội nhập xứ, cũng vậy Sáu ngoại nhập xứ, Sáu thức thân, Sáu xúc thân, Sáu thọ thân, Sáu tưởng thân, Sáu tự thân, Sáu ái thân, Sáu giới thân, Năm ấm cũng nói như trên.”</p>
-<span class="kinh-cite">SA 892 - T99 0224b27–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa892/vi/tue_sy-thang" target="_blank" rel="noopener">sa892/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 892 - T99 0224b27–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa892/vi/tue_sy-thang" target="_blank" rel="noopener">sa892/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA893 - Kinh Năm Loại Hạt Giống (<span class="han">五種種子</span>)
@@ -77,7 +77,7 @@ Hình ảnh này đem lại hy vọng: bước vào dòng Thánh là một bư�
 <p class="viet">“Có năm loại hạt giống sanh. Những gì là năm? Đó là hạt giống từ rễ, hạt giống từ thân, hạt giống từ cành, hạt giống từ đốt, hạt giống từ hạt. Các loại hạt giống này nếu không bị gián đoạn, không bị phá, không bị mục, không bị thương, không bị đục lủng; khi mới gặp đất mà không gặp nước, thì các loại hạt giống này không thể sanh trưởng lớn mạnh được. Hoặc nếu gặp nước mà không gặp đất, thì các loại hạt giống này cũng sẽ không thể sanh trưởng lớn mạnh được. Điều cần là phải gặp đất, gặp nước, các hạt giống này mới có thể sanh trưởng lớn mạnh được. Cũng vậy, nghiệp, phiền não phải có ái, kiến, mạn, thì vô minh mới sanh hành. Nếu có nghiệp mà không có phiền não, ái, kiến, vô minh, thì hành sẽ bị diệt.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">“Như Hành, cũng vậy Thức, Danh sắc, Lục nhập xứ, Xúc, Thọ, Ái, Thủ, Hữu, Sanh, Lão tử cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 893 - T99 0224c16–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa893/vi/tue_sy-thang" target="_blank" rel="noopener">sa893/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 893 - T99 0224c16–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa893/vi/tue_sy-thang" target="_blank" rel="noopener">sa893/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA894 - Kinh Biết Thế Gian (<span class="han">如實知</span>)
@@ -91,7 +91,7 @@ Hình ảnh này đem lại hy vọng: bước vào dòng Thánh là một bư�
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.”</p>
 <p class="viet">Như thế gian, sự tập khởi thế gian, sự diệt tận thế gian, sự xuất ly thế gian; sự tập khởi thế gian, sự diệt tận thế gian, vị ngọt thế gian, tai hoạn thế gian, sự xuất ly thế gian; sự tập khởi thế gian, sự diệt tận thế gian, sự xuất ly thế gian; sự tập khởi thế gian, con đường đưa đến sự diệt tận thế gian; sự tập khởi thế gian, sự diệt tận thế gian, con đường đưa đến sự tập khởi thế gian, con đường đưa đến sự diệt tận thế gian; sự tập khởi thế gian, sự diệt tận thế gian, vị ngọt thế gian, tai hoạn thế gian, sự xuất ly thế gian; sự tập khởi thế gian, sự diệt tận thế gian, con đường đưa đến sự tập khởi thế gian, con đường đưa đến sự diệt tận thế gian, vị ngọt thế gian, tai hoạn thế gian, sự xuất ly thế gian.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 894 - T99 0224c29–0225a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa894/vi/tue_sy-thang" target="_blank" rel="noopener">sa894/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 894 - T99 0224c29–0225a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa894/vi/tue_sy-thang" target="_blank" rel="noopener">sa894/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA895 - Kinh Ba Ái (<span class="han">三愛</span>)
@@ -104,7 +104,7 @@ Hình ảnh này đem lại hy vọng: bước vào dòng Thánh là một bư�
 <p class="viet">“Có ba ái. Những gì là ba? Đó là dục ái, sắc ái, vô sắc ái. Vì muốn đoạn trừ ba ái này nên phải cầu bậc Đại sư.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.”</p>
 <p class="viet">Như cầu bậc Đại sư, thứ sư, giáo sư, quảng đạo sư, độ sư, quảng độ sư, thuyết sư, quảng thuyết sư, tùy thuyết sư, A-xà-lê, đồng bạn, thiện hữu chân tri thức, thương xót, từ bi, muốn ý nghĩa, muốn an ổn, muốn an lạc, muốn xúc chạm, muốn thông suốt, người muốn, người tinh tấn, người phương tiện, người xuất ly, người kiên cố, người dõng mãnh, người kham năng, người nhiếp thọ, người thường, người học, người không buông lung, người tu, người tư duy, người nhớ nghĩ, người giác tưởng, người suy lường, người phạm hạnh, người thần lực, người trí, người thức, người tuệ, người phân biệt, niệm xứ, chánh cần, căn lực, giác đạo, chỉ quán niệm thân, cầu chánh tư duy cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 895 - T99 0225a18–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa895/vi/tue_sy-thang" target="_blank" rel="noopener">sa895/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 895 - T99 0225a18–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa895/vi/tue_sy-thang" target="_blank" rel="noopener">sa895/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Danh sách dài những "người cần tìm" (thầy, bạn đồng hành, thiện tri thức, người tinh tấn, người trí...) cho thấy con đường tu không đi một mình: cần người dẫn đường và bạn cùng đi.
@@ -119,7 +119,7 @@ Danh sách dài những "người cần tìm" (thầy, bạn đồng hành, thi�
 <p class="viet">“Có ba hữu lậu. Những gì là ba? Đó là dục hữu lậu, hữu hữu lậu và vô minh hữu lậu. Vì đoạn trừ ba hữu lậu này, nên cầu bậc Đại sư.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như cầu bậc Đại sư, cũng vậy… cho đến cầu Chánh tư duy cũng nói như vậy.</p>
-<span class="kinh-cite">SA 896 - T99 0225b02–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa896/vi/tue_sy-thang" target="_blank" rel="noopener">sa896/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 896 - T99 0225b02–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa896/vi/tue_sy-thang" target="_blank" rel="noopener">sa896/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA897 - Kinh La-hầu-la (<span class="han">羅睺羅</span>)
@@ -134,7 +134,7 @@ Danh sách dài những "người cần tìm" (thầy, bạn đồng hành, thi�
 <p class="viet">“Có sáu nội nhập xứ. Những gì là sáu? Đó là nhãn nhập xứ, nhĩ, tỷ, thiệt, thân, ý nhập xứ. Đối với các pháp này phải chánh trí quán sát, dứt sạch các hữu lậu, với chánh trí tâm khéo giải thoát. Đó gọi là A-la-hán, đã hết sạch các hữu lậu, những việc cần làm đã làm xong, đã trút hết gánh nặng, nhanh chóng được lợi mình, các hữu kết chấm dứt, chánh tri, tâm được giải thoát.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Như Sáu nội nhập xứ, cũng vậy Sáu ngoại nhập xứ,… cho đến Năm ấm cũng nói như vậy.</p>
-<span class="kinh-cite">SA 897 - T99 0225b08–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa897/vi/tue_sy-thang" target="_blank" rel="noopener">sa897/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 897 - T99 0225b08–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa897/vi/tue_sy-thang" target="_blank" rel="noopener">sa897/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

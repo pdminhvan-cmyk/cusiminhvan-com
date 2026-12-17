@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ có La-hầu-la A-tu-la vương che Nguyệt Thiên tử. Lúc ấy các Nguyệt Thiên tử đều sợ hãi, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi đứng lui sang một bên và nói kệ khen ngợi Phật:</p>
 <p class="viet">Nay lễ Tối Thắng Giác,<br>Hay thoát tất cả chướng;<br>Con nay gặp khổ não,<br>Thế nên đến quy y.</p>
 <p class="viet">Chúng con Nguyệt Thiên tử,<br>Quy y Đấng Thiện Thệ;<br>Phật thương xót thế gian,<br>Xin cứu thoát Tu-la.</p>
-<span class="kinh-cite">SA 583 - T99 0155a08–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 583 - T99 0155a08–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật nói kệ - SA 583 ¶5-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phá tan mọi tăm tối,<br>Ánh sáng chiếu hư không;<br>Nay Tỳ-lô-giá-na,<br>Bày ánh sáng thanh tịnh.</p>
 <p class="viet">La-hầu tránh hư không,<br>Phóng bay nhanh như thỏ.</p>
 <p class="viet">A-tu-la La-hầu,<br>Vội bỏ trăng trở về;<br>Toàn thân tuôn mồ hôi,<br>Kinh hoảng chẳng an ổn;<br>Thần hôn, chí mê loạn,<br>Giống như người bệnh nặng.</p>
-<span class="kinh-cite">SA 583 - T99 0155a14–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 583 - T99 0155a14–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">La-hầu và Bà-trĩ - SA 583 ¶8-11</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cù-đàm thuyết chú kệ;<br>Nếu không nhanh bỏ trăng.<br>Đầu vỡ làm bảy mảnh,<br>Chịu khổ như sắp chết.</p>
 <p class="viet">A-tu-la Bà-trĩ lại nói bài kệ:</p>
 <p class="viet">Phật xuất hiện, hiếm có;<br>An ổn cho thế gian.<br>Ngài thuyết kệ khiến cho<br>La-hầu bỏ mặt trăng.</p>
-<span class="kinh-cite">SA 583 - T99 0155a21–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 583 - T99 0155a21–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，時月天子聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, thời nguyệt thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này rồi, bấy giờ Nguyệt Thiên tử sau khi những điều Phật thuyết, hoan hỷ tùy hỷ, làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 583 - T99 0155b02–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 583 - T99 0155b02–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa583/vi/tue_sy-thang" target="_blank" rel="noopener">sa583/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

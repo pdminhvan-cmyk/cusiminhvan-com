@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Phàm phu ngu si không học sanh khổ thọ, lạc thọ, không khổ không lạc thọ. Đa văn Thánh đệ tử cũng sanh khổ thọ, lạc thọ, không khổ không lạc thọ. Này các Tỳ-kheo, như vậy giữa phàm phu và Thánh nhân có gì sai khác?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là căn bản của pháp, là con mắt của pháp, là sở y của pháp. Lành thay, Thế Tôn! Cúi xin nói đầy đủ, các Tỳ-kheo sau khi nghe xong sẽ lãnh thọ thực hành.”</p>
-<span class="kinh-cite">SA 470 - T99 0119c29–0120a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 470 - T99 0119c29–0120a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phàm phu trúng hai mũi tên - SA 470 ¶4-6</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
 <p class="viet">“Này các Tỳ-kheo, phàm phu ngu si không học, vì thân xúc chạm sanh các thọ, tăng thêm các khổ đau, cho đến bị cướp mất mạng sống, sầu bi, thán oán, khóc lóc, kêu gào, tâm sanh cuồng loạn. Ngay lúc đó hai thọ tăng trưởng, là thân thọ và tâm thọ. Như có người thân bị trúng hai mũi tên độc, vô cùng đau đớn. Phàm phu ngu si không học lại cũng như vậy. Hai thọ tăng trưởng: thân thọ, tâm thọ vô cùng đau đớn, khổ sở. Vì sao? Vì phàm phu ngu si không học này vì không biết rõ, nên ở nơi ngũ dục mà phát sanh cảm xúc lạc thọ, lãnh thọ năm thứ dục lạc. Do lãnh thọ năm thứ dục lạc nên bị tham sử sai khiến. Vì xúc chạm cảm thọ khổ nên sanh sân nhuế. Vì nổi sân nhuế nên bị nhuế sử sai khiến. Nếu đối với sự tập khởi, sự diệt tận, vị ngọt, tai hại và xuất ly của hai thọ này mà không biết như thật; vì không biết như thật nên sanh cảm thọ không khổ không lạc, bị si sử sai khiến. Nó bị lạc thọ trói buộc, mãi không thể lìa; bị khổ thọ trói buộc, trọn không thể lìa; bị cảm thọ không khổ không lạc trói buộc, cuối cùng không thể lìa.</p>
 <p class="viet">“Cái gì trói buộc? Bị tham, nhuế, si trói buộc; bị sanh, già, bệnh, chết, ưu, bi, khổ, não trói buộc.”</p>
-<span class="kinh-cite">SA 470 - T99 0120a05–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 470 - T99 0120a05–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử chỉ trúng một mũi tên - SA 470 ¶7-8</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đa văn thánh đệ tử thân xúc sanh khổ thọ, đại khổ bức bài, nãi chí đoạt mạng, bất khởi ưu bi xứng oán, đề khóc gào hô, tâm loạn phát cuồng, đương ư nhĩ thời, duy sanh nhất thọ, sở vị thân thọ, bất sanh tâm thọ. “Thí như sĩ phu bị nhất độc tiễn, bất bị đệ nhị độc tiễn, đương ư nhĩ thời, duy sanh nhất thọ, sở vị thân thọ, bất sanh tâm thọ. Vi lạc thọ xúc, bất nhiễm dục lạc, bất nhiễm dục lạc cố, ư bỉ lạc thọ, tham sử bất sử. Ư khổ xúc thọ bất sanh sân huệ, bất sanh sân huệ cố, huệ sử bất sử. Ư bỉ nhị sử, tập, diệt, vị, hoạn, ly như thực tri, như thực tri cố, bất khổ bất lạc thọ si sử bất sử, ư bỉ lạc thọ giải thoát bất hệ, khổ thọ, bất khổ bất lạc thọ giải thoát bất hệ. Ư hà bất hệ? Vị tham, huệ, si bất hệ, sanh, lão, bệnh, tử, ưu, bi, não, khổ bất hệ.”</p>
 <p class="viet">“Đa văn Thánh đệ tử, thân xúc sanh khổ thọ, khổ lớn bức bách… cho đến cướp mất sanh mạng, mà không khởi lo buồn, thán oán, khóc lóc, kêu gào, loạn tâm phát cuồng. Ngay lúc đó chỉ sanh một thứ thọ, đó là thân thọ, chứ không sanh tâm thọ. Như người bị một mũi tên độc, không bị mũi tên độc thứ hai, ngay khi đó chỉ sanh có một cảm thọ, đó là thân thọ mà không sanh tâm thọ. Khi xúc chạm lạc thọ, không nhiễm dục lạc. Vì không nhiễm dục lạc nên đối với lạc thọ này, tham sử không sai khiến. Khi xúc chạm khổ thọ không sanh sân nhuế. Vì không sanh sân nhuế, nên nhuế sử không thể sai khiến. Nếu đối với sự tập khởi, sự diệt tận, vị ngọt, tai hại, sự xuất ly của hai sử này mà biết như thật; vì biết như thật cảm thọ không khổ không lạc, nên si sử không thể sai khiến được. Đối với lạc thọ được giải thoát, không bị trói buộc; khổ thọ, không khổ không lạc thọ cũng được giải thoát, không bị trói buộc.</p>
 <p class="viet">“Không bị cái gì trói buộc? Tham, nhuế, si không trói buộc; sanh, già, bệnh, chết, ưu, bi, khổ, não không trói buộc.”</p>
-<span class="kinh-cite">SA 470 - T99 0120a22–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 470 - T99 0120a22–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ - SA 470 ¶9-12</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thọ lạc, không buông lung,<br>Gặp khổ không tăng sầu;<br>Khổ vui thảy đều bỏ,<br>Không thuận cũng không trái.</p>
 <p class="viet">Tỳ-kheo siêng phương tiện,<br>Chánh trí không khuynh động,<br>Đối với các thọ nàyï,<br>Trí tuệ thường biết rõ.</p>
 <p class="viet">Vì biết rõ các thọ,<br>Hiện tại sạch các lậu,<br>Khi chết không đọa lạc,<br>An trú Đại Niết-bàn.</p>
-<span class="kinh-cite">SA 470 - T99 0120b05–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 470 - T99 0120b05–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 470 - T99 0120b13–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 470 - T99 0120b13–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

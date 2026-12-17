@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Trưởng giả, ông nên phát nguyện làm Chuyển luân vương.”</p>
 <p class="viet">Trưởng giả Chất-đa-la nói với chư Thiên:</p>
 <p class="viet">“Nếu làm Chuyển luân vương; kia cũng vô thường, khổ, không, vô ngã.”</p>
-<span class="kinh-cite">SA 575 - T99 0153a04–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 575 - T99 0153a04–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thân quyến hiểu lầm - SA 575 ¶5-13</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chuyển luân vương đem chánh pháp cai trị, giáo hóa. Vì chư Thiên thấy phước lợi như vậy nên dạy tôi phát nguyện mong cầu.”</p>
 <p class="viet">Các quyến thuộc hỏi:</p>
 <p class="viet">“Nay ông dụng tâm như thế nào?”</p>
-<span class="kinh-cite">SA 575 - T99 0153a08–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 575 - T99 0153a08–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm nguyện không còn thọ sanh - SA 575 ¶14</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trưởng giả đáp ngôn: “Chư thân thuộc! Ngã kim tác tâm, duy bất phục kiến bào thai thọ sanh, bất tăng khâu trủng, bất thọ huyết khí, như Thế Tôn thuyết, ngũ hạ phân kết ngã bất kiến hữu, ngã bất tự kiến nhất kết bất đoạn, nhược kết bất đoạn, tắc hoàn sanh thử thế.”</p>
 <p class="viet">Trưởng giả đáp:</p>
 <p class="viet">“Này các thân quyến, ngày nay tâm tôi nguyện rằng chỉ không còn thọ sanh vào bào thai nữa, không thêm mồ mả, không thọ nhận huyết khí. Như Thế Tôn nói: Năm hạ phần kết sử, Ta không thấy có, không tự thấy một kết nào mà không đoạn. Nếu kết không đoạn thì còn sanh lại đời này.”</p>
-<span class="kinh-cite">SA 575 - T99 0153a19–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 575 - T99 0153a19–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ lúc lâm chung - SA 575 ¶15-22</div><div class="kinh-body">
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Kiến siêu việt như vậy,<br>Trên các cõi thù thắng;<br>Thường làm người bố thí,<br>Cuối cùng được quả lớn.</p>
 <p class="viet">Tập hành bố thí chúng,<br>Cho các ruộng phước tốt;<br>Nơi đời này mạng chung,<br>Hóa sanh về cõi trời.</p>
 <p class="viet">Năm dục được đầy đủ,<br>Tâm vô lượng mừng vui;<br>Được báo vi diệu này,<br>Vì không tâm keo bẩn;<br>Thọ sanh ở nơi nào,<br>Đều luôn được vui vẻ.</p>
-<span class="kinh-cite">SA 575 - T99 0153a23–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 575 - T99 0153a23–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sanh cõi trời, trở lại rừng Am-la - SA 575 ¶23-29</div><div class="kinh-body">
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nhờ tịnh giới đầy đủ,<br>Hệ niệm tự tịch tịnh;<br>Thân giải thoát đầy đủ,<br>Thân trí tuệ cũng thế.</p>
 <p class="viet">Tôi biết pháp nên đến,<br>Nhân giả cần nên biết;<br>Nên nơi Niết-bàn kia,<br>Pháp này pháp như vậy.</p>
 <p class="viet">Thiên tử Chất-đa-la nói kệ xong, liền biến mất.</p>
-<span class="kinh-cite">SA 575 - T99 0153b10–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 575 - T99 0153b10–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa575/vi/tue_sy-thang" target="_blank" rel="noopener">sa575/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

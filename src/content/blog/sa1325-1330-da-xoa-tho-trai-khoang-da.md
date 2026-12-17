@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc ấy, người mẹ Ưu-bà-di nói kệ đáp:</p>
 <p class="viet">Bỏ dục mà xuất gia,<br>Trở về muốn thụ hưởng;<br>Cho nên mẹ lo buồn,<br>Sợ bị Ma lung lạc.</p>
 <p class="viet">Sau khi Ưu-bà-di đã giác ngộ con mình như vậy, như vậy rồi, người con trở lại chỗ thanh vắng, tinh cần tư duy, đoạn trừ tất cả phiền não kết buộc, chứng đắc quả A-la-hán.</p>
-<span class="kinh-cite">SA 1325 - T99 0364a08–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1325/vi/tue_sy-thang" target="_blank" rel="noopener">sa1325/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1325 - T99 0364a08–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1325/vi/tue_sy-thang" target="_blank" rel="noopener">sa1325/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1326 - Kinh A-lạp Quỷ (<span class="han">矌野</span>)
@@ -115,7 +115,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nơi Kiệt-đàm-ma kia,<br>Thường phải báo ân này;<br>Bảo tôi: Đẳng Chánh Giác,<br>Bậc Vô Thượng Ngự Sư.</p>
 <p class="viet">Tôi đi liền hôm nay,<br>Thôn nọ đến thôn kia;<br>Hầu hạ Đẳng Chánh Giác,<br>Để nghe Ngài nói pháp.</p>
 <p class="viet">Sau khi, quỷ A-lạp nghe những gì Phật nói, hoan hỷ, tùy hỷ làm lễ, rồi ra về.</p>
-<span class="kinh-cite">SA 1326 - T99 0364b22–0365a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1326/vi/tue_sy-thang" target="_blank" rel="noopener">sa1326/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1326 - T99 0364b22–0365a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1326/vi/tue_sy-thang" target="_blank" rel="noopener">sa1326/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1327 - Kinh Thúc-ca-la (<span class="han">淨</span>)
@@ -133,7 +133,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ưu-bà-tắc trí tuệ,<br>Được phước lợi rất nhiều;<br>Cúng y Thúc-ca-la,<br>Nên lìa các phiền não.</p>
 <p class="viet">Ưu-bà-tắc trí tuệ,<br>Được phước lợi rất nhiều;<br>Vì cúng ăn Ca-la,<br>Nên lìa sự tích tụ.</p>
 <p class="viet">Sau khi vị quỷ thần kia nói kệ xong, liền biến mất.</p>
-<span class="kinh-cite">SA 1327 - T99 0365a25–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1327/vi/tue_sy-thang" target="_blank" rel="noopener">sa1327/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1327 - T99 0365a25–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1327/vi/tue_sy-thang" target="_blank" rel="noopener">sa1327/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1328 - Kinh Tỳ-la (<span class="han">雄</span>)
@@ -149,7 +149,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ưu-bà-tắc trí tuệ,<br>Nay được phước lợi nhiều;<br>Vì cúng y Tỳ-la,<br>Nên đoạn được phiền não.</p>
 <p class="viet">Ưu-bà-tắc trí tuệ,<br>Nay được phước lợi nhiều;<br>Vì cúng ăn Tỳ-la,<br>Nên lìa các hòa hiệp.</p>
 <p class="viet">Sau khi vị quỷ thần kia nói kệ xong, liền biến mất.</p>
-<span class="kinh-cite">SA 1328 - T99 0365b16–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1328/vi/tue_sy-thang" target="_blank" rel="noopener">sa1328/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1328 - T99 0365b16–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1328/vi/tue_sy-thang" target="_blank" rel="noopener">sa1328/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1329 - Hai thần Sa-đa-kỳ-lợi và Hê-ma-ba-đê
@@ -379,7 +379,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Được dấu đạo Hiền thánh,</p>
 <p class="viet">Đó là Đại Tiên Nhân.</p>
 <p class="viet">Phật nói kinh này xong, Sa-đa-kỳ-lợi và Hê-ma-ba-đê cùng các quyến thuộc năm trăm quỷ thần nghe những gì Phật dạy, hoan hỷ, tùy hỷ lễ Phật, rồi ra về.</p>
-<span class="kinh-cite">SA 1329 - T99 0365c07–0367b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1329 - T99 0365c07–0367b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1329/vi/tue_sy-thang" target="_blank" rel="noopener">sa1329/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai vị Dạ-xoa bàn nhau về Đức Phật rồi cùng năm trăm quyến thuộc đến hỏi đạo. Kinh phần lớn là kệ hỏi đáp về bậc Đại Tiên Nhân: người xa lìa dục, đã thoát lưới ma, được dấu đạo Hiền thánh.
@@ -407,7 +407,7 @@ Hai vị Dạ-xoa bàn nhau về Đức Phật rồi cùng năm trăm quyến th
 <p class="viet">Tâm kia như đá cứng,<br>Trụ vững không lay động;<br>Đã lìa tâm nhiễm trước,<br>Người sân không trả lại.</p>
 <p class="viet">Nếu tu tâm như vậy,<br>Sao có nỗi đớn đau!</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1330 - T99 0367b06–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1330/vi/tue_sy-thang" target="_blank" rel="noopener">sa1330/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1330 - T99 0367b06–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1330/vi/tue_sy-thang" target="_blank" rel="noopener">sa1330/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bị xúc phạm mà không đáp trả, cũng không ôm đau khổ trong lòng: đó là sức mạnh thật sự, khó hơn nhiều so với việc phản công.

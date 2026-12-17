@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, vua Ba-tư-nặc đến chỗ Phật, cúi đầu lễ dưới chân Phật, ngồi lui qua một bên.</p>
 <p class="viet">Khi ấy có bảy người Ni-kiền Tử, bảy người Xà-kỳ-la, bảy người Nhất-xá-la, thân thể thô lớn, đang đi lượn quanh, rồi đứng trước của tinh xá Kỳ-hoàn. Vua Ba-tư-nặc từ xa trông thấy họ đang lượn quanh ngoài cửa, liền từ chỗ ngồi đứng dậy, đi ra trước cửa, chắp tay bạch hỏi và tự xưng tên ba lần: “Tôi là vua Ba-tư-nặc, vua xứ Câu-tát-la.”</p>
-<span class="kinh-cite">SA 1148 - T99 0305c22–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0305c22–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vua nghĩ họ là A-la-hán - SA 1148 ¶3-4</div><div class="kinh-body">
@@ -48,14 +48,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vì cớ gì, hôm nay bệ hạ lại cung kính những người đó, chắp tay thưa hỏi, ba lần xưng tên họ?”</p>
 <p class="viet">Vua bạch Phật:</p>
 <p class="viet">“Con tự nghĩ ở thế gian nếu có những vị A-la-hán, thì chính họ là những vị đó.”</p>
-<span class="kinh-cite">SA 1148 - T99 0305c27–0306a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0305c27–0306a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phải sống gần lâu mới biết người - SA 1148 ¶5</div><div class="kinh-body">
 <p class="han">佛告波斯匿王：「汝今且止！汝亦不知是阿羅漢、非阿羅漢，不得他心智故。且當親近觀其戒行，久而可知，勿速自決！審諦觀察，勿但洛莫！當用智慧，不以不智。經諸苦難，堪能自辯；交契計挍，真偽則分。見說知明，久而則知，非可卒識，當須思惟，智慧觀察！」</p>
 <p class="viet">Phật dạy bảo vua Ba-tư-nặc:</p>
 <p class="viet">“Này bệ hạ, thôi đủ rồi. Chính bệ hạ cũng không phân biệt được đó có phải là A-la-hán thật, hay không phải là A-la-hán, vì không có được tha tâm trí. Vả lại cần phải gần gũi, xem xét giới hạnh của họ, một thời gian lâu mới có thể biết được; chớ tự quyết vội vàng. Hãy xem xét kỹ, không chỉ hời hợt; hãy dùng trí tuệ, chớ không phải vô trí. Phải kinh qua các khổ cực khó khăn, mới có khả năng tự mình biện biệt, đối chiếu so sánh, thật giả sẽ phân biệt được. Thấy lời nói mới biết sự sáng suốt, chứ không thể phân biệt vội vàng, cần phải dùng trí tuệ tư duy quán sát.”</p>
-<span class="kinh-cite">SA 1148 - T99 0306a01–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0306a01–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người nhà cũng mang hình tướng như vậy - SA 1148 ¶6-7</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vua bạch Phật:</p>
 <p class="viet">“Lạ thay! Bạch Thế Tôn, khéo nói lý này. Phải tiếp xúc chuyện trò một thời gian lâu, quán sát giới hạnh của họ… cho đến thấy sự nói năng hiểu biết rõ ràng.</p>
 <p class="viet">“Con có người nhà cũng đi xuất gia. Mang hình tướng cũng như những người này, đi khắp các nước và khi trở về lại, khi cởi bỏ y phục kia, là trở lại hưởng thọ ngũ dục. Cho nên, nên biết, Thế Tôn nói đúng, nên cùng họ sống chung để xem xét giới hạnh của họ,… cho đến nói năng mà biết có trí tuệ.”</p>
-<span class="kinh-cite">SA 1148 - T99 0306a07–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0306a07–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: đồng thếp vàng - SA 1148 ¶8-10</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không do thấy hình tướng,<br>Biết thiện ác của người.<br>Không phải vừa gặp nhau,<br>Mà cùng đồng tâm chí.</p>
 <p class="viet">Điều kín hiện thân, miệng,<br>Tâm tục không kiểm thúc;<br>Giống như miếng đồng xi,<br>Thếp lên lớp vàng ròng.</p>
 <p class="viet">Trong ôm lòng tạp mọn,<br>Ngoài hiện oai nghi Thánh;<br>Đi khắp các quốc độ,<br>Lừa dối khắp thế gian.</p>
-<span class="kinh-cite">SA 1148 - T99 0306a12–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0306a12–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，波斯匿王聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ba-tư-nặc vương văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1148 - T99 0306a18–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1148 - T99 0306a18–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1148/vi/tue_sy-thang" target="_blank" rel="noopener">sa1148/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

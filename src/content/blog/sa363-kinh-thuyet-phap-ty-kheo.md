@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Gọi là Tỳ-kheo thuyết pháp. Thế nào là Tỳ-kheo thuyết pháp? Như Lai tuyên bố như thế nào là một Tỳ-kheo thuyết pháp?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là căn bản của pháp, là con mắt của pháp, sở y của pháp, cúi xin vì chúng con mà nói; các Tỳ-kheo sau khi nghe xong sẽ y theo lời dạy mà thực hành.”</p>
-<span class="kinh-cite">SA 363 - T99 0100c05–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa363/vi/tue_sy-thang" target="_blank" rel="noopener">sa363/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 363 - T99 0100c05–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa363/vi/tue_sy-thang" target="_blank" rel="noopener">sa363/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nói về các chi duyên khởi để nhàm tởm, ly dục - SA 363 ¶4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo chư Tỳ-kheo: “Nhược hữu Tỳ-kheo thuyết lão, bệnh, tử, sanh yếm, ly dục, diệt tận pháp, thị danh thuyết pháp Tỳ-kheo. Như thị thuyết sanh, hữu, thủ, ái, thọ, xúc, lục nhập xử, danh sắc, thức, hành, thị sanh yếm, ly dục, diệt tận pháp, thị danh thuyết pháp Tỳ-kheo. Chư Tỳ-kheo! Thị danh Như Lai thí thiết thuyết pháp Tỳ-kheo.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào nói về già, bệnh, chết, sanh nhàm tởm, ly dục, diệt tận, thì đó là Tỳ-kheo thuyết pháp. Cũng vậy, nói các pháp sanh, thủ, hữu, ái, thọ, xúc, sáu nhập xứ, danh sắc, thức, hành, sanh nhàm tởm, ly dục, diệt tận, thì đó gọi là Tỳ-kheo nói pháp. Các Tỳ-kheo, đó là Như Lai nói về Tỳ-kheo nói pháp.”</p>
-<span class="kinh-cite">SA 363 - T99 0100c08–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa363/vi/tue_sy-thang" target="_blank" rel="noopener">sa363/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 363 - T99 0100c08–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa363/vi/tue_sy-thang" target="_blank" rel="noopener">sa363/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 363 - T99 0100c13–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa363/vi/tue_sy-thang" target="_blank" rel="noopener">sa363/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 363 - T99 0100c13–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa363/vi/tue_sy-thang" target="_blank" rel="noopener">sa363/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

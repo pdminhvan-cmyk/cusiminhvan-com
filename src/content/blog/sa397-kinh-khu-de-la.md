@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu ai nói như vầy ‘Tôi đối với Khổ Thánh đế chưa hiện quán; đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, chưa hiện quán,’ mà lại nói ‘Tôi sẽ đạt được hiện quán Khổ diệt đạo tích Thánh đế’. Lời nói này không đúng. Vì sao? Vì không có điều này. Nếu Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, chưa hiện quán mà muốn hiện quán Khổ diệt đạo tích Thánh đế, thì điều này không thể có được. Ví như có người nói: ‘Tôi muốn lấy lá khư-đề-la kết lại làm thành món đồ đựng nước để mang đi.’ Điều này không thể có được. Vì sao? Vì không có điều này. Hay nói như vầy: ‘Tôi đối với Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, chưa hiện quán mà muốn hiện quán Khổ diệt đạo tích Thánh đế chưa hiện quán’, điều này cũng không thể có được.</p>
 <p class="viet">“Nếu lại nói: ‘Tôi sau khi hiện quán Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, sẽ chứng đắc hiện quán Khổ diệt đạo tích Thánh đế’, đó là lời nói khéo. Vì sao? Vì việc này có thể có được. Nếu Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, đã được hiện quán rồi, mà muốn hiện quán Khổ diệt đạo tích Thánh đế, thì điều này có thể có được. Ví như có người nói: ‘Tôi lấy lá bát-đàm-ma, lá ma-lâu-ca kết lại thành đồ đựng nước mang đi’, đó là lời nói khéo. Vì sao? Vì điều này có thể có được. Như vậy, nếu nói rằng: ‘Tôi sau khi hiện quán Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, nay muốn đắc hiện quán Khổ diệt đạo tích Thánh đế’, đó là lời nói khéo. Vì sao? Vì điều này có thể có được. Nếu đối với Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, đã hiện quán và muốn hiện quán Khổ diệt đạo tích Thánh đế, thì điều này có thể có được.”</p>
-<span class="kinh-cite">SA 397 - T99 0107a04–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa397/vi/tue_sy-thang" target="_blank" rel="noopener">sa397/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 397 - T99 0107a04–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa397/vi/tue_sy-thang" target="_blank" rel="noopener">sa397/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 397 - T99 0107a26–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa397/vi/tue_sy-thang" target="_blank" rel="noopener">sa397/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 397 - T99 0107a26–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa397/vi/tue_sy-thang" target="_blank" rel="noopener">sa397/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

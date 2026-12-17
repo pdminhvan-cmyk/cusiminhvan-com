@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, đối với các pháp bị chấp thủ nên quán sát là vô thường, sanh diệt, ly dục, diệt tận, xả, tâm không tham luyến, tâm không hệ lụy, thì ái diệt; ái diệt thì thủ diệt, cho đến luôn khối khổ lớn thuần nhất đã tụ tập như vậy cũng diệt.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 285 - T99 0079c28–0080b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa285/vi/tue_sy-thang" target="_blank" rel="noopener">sa285/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 285 - T99 0079c28–0080b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa285/vi/tue_sy-thang" target="_blank" rel="noopener">sa285/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA293 - Kinh Thậm Thâm (<span class="han">甚深</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta đã vượt nghi, dứt trừ do dự, nhổ sạch gai tà kiến, không còn thoái chuyển, tâm không chấp trước nữa, thì nơi nào có ngã? Ta vì các Tỳ-kheo thuyết pháp, Ta vì các Tỳ-kheo nói pháp tùy thuận duyên khởi xuất thế của bậc Hiền thánh tương ưng với Không. Nghĩa là cái này có nên cái kia có, cái này khởi nên cái kia khởi; tức là duyên vô minh nên có hành, duyên hành nên có thức, duyên thức nên có danh sắc, duyên danh sắc nên có lục nhập xứ, duyên lục nhập xứ nên có xúc, duyên xúc nên có thọ, duyên thọ nên có ái, duyên ái nên có thủ, duyên thủ nên có hữu, duyên hữu nên có sanh, duyên sanh nên có lão, bệnh, tử, ưu, bi, khổ, não và tụ tập thuần một khối khổ lớn như vậy, (chi tiết ….)cho đến, thuần khối khổ lớn tụ tập như vậy bị diệt.</p>
 <p class="viet">“Thuyết pháp như vậy, nhưng Tỳ-kheo kia vẫn còn nghi hoặc, còn do dự. Trước chẳng đắc mà tưởng đắc, chẳng đạt mà tưởng đạt, chẳng chứng mà tưởng chứng. Nay nghe pháp xong tâm sanh lo khổ, hối hận, mê mờ, chướng ngại. Vì sao? Vì đây là chỗ sâu xa, tức là pháp duyên khởi. Lại càng sâu xa, khó thấy gấp bội, đó là lìa tất cả thủ, ái tận, vô dục, tịch tĩnh, Niết-bàn. Như hai pháp này, là pháp hữu vi và vô vi. Hữu vi, hoặc sanh. hoặc trụ, hoặc dị, hoặc diệt. Vô vi, là chẳng sanh, chẳng trụ, chẳng dị, chẳng diệt. Này các Tỳ-kheo, đó gọi là các hành là khổ; Niết-bàn là tịch diệt. Nhân tập nên khổ tập; nhân diệt nên khổ diệt; cắt đứt các nẻo, diệt hẳn tương tục. Tương tục diệt, đây gọi là khổ biên. Này các Tỳ-kheo, cái gì diệt? Đó là khổ hữu dư. Cái ấy nếu diệt, tĩnh chỉ, thanh lương, tịch tĩnh, nghĩa là đã diệt hết tất cả thủ, ái tận, vô dục, tịch tịnh, Niết-bàn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 293 - T99 0083c02–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa293/vi/tue_sy-thang" target="_blank" rel="noopener">sa293/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 293 - T99 0083c02–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa293/vi/tue_sy-thang" target="_blank" rel="noopener">sa293/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA295 - Kinh Phi Nhữ Sở Hữu (<span class="han">非汝所有</span>)
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thân này chẳng phải sở hữu của các ông, chẳng phải là sở hữu của người khác. Nghĩa là sáu xúc nhập xứ, vốn do ước nguyện mà tu hành trước kia nên thọ được thân này. Những gì là sáu? Nhãn xúc nhập xứ; nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ. Đa văn Thánh đệ tử đối với các duyên khởi mà khéo tư duy, quán sát chân chánh là có sáu thức thân, sáu xúc thân, sáu thọ thân, sáu tưởng thân, sáu tư thân này. Nghĩa là vì cái này có nên sẽ có sanh, già, bệnh, chết, ưu, bi, khổ, não trong tương lai và tụ tập thuần một khối khổ lớn như vậy. Đó gọi là có nhân có duyên để tập khởi thế gian. Trái lại, nếu cái này không, thì sáu thức thân không; sáu xúc thân, sáu thọ thân, sáu tưởng thân, sáu tư thân cũng không. Nghĩa là vì cái này không, nên không có sanh, già, bệnh, chết, ưu, bi, khổ, não trong tương lai, thuần một khối khổ lớn tụ tập cũng diệt.</p>
 <p class="viet">“Đa văn Thánh đệ tử, nếu đối với sự tập khởi của thế gian, sự diệt tận của thế gian, mà chánh trí như thật, khéo léo thấy, khéo tỉnh giác, khéo thể nhập, thì đó gọi là Thánh đệ tử chiêu cảm được pháp lành này, đạt được pháp lành này, biết pháp lành này, nhập pháp lành này; giác ngộ biết, giác ngộ thấy được sự sanh diệt của thế gian; thành tựu được sự xuất ly của Hiền thánh, dứt sạch khổ và đến nơi tận cùng của mé khổ một cách chân chánh. Vì sao? Vì đa văn Thánh đệ tử đã biết như thật về sự tập khởi của thế gian, về sự diệt tận của thế gian, nên khéo thấy, khéo tỉnh giác, khéo thể nhập.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 295 - T99 0084a24–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa295/vi/tue_sy-thang" target="_blank" rel="noopener">sa295/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 295 - T99 0084a24–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa295/vi/tue_sy-thang" target="_blank" rel="noopener">sa295/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA299 - Kinh Duyên Khởi Pháp (<span class="han">緣起法</span>)
@@ -95,7 +95,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Pháp duyên khởi chẳng phải do Ta tạo ra, cũng chẳng phải do người khác tạo ra. Nhưng dù Như Lai có xuất hiện hay chưa xuất hiện ở thế gian thì pháp giới này vẫn thường trụ. Như Lai tự giác ngộ pháp này, thành Đẳng chánh giác, vì tất cả chúng sanh mà phân biệt, diễn nói, chỉ dạy hiển bày; đó là: Cái này có nên cái kia có, cái này khởi nên cái kia khởi. Tức là do duyên vô minh nên có hành, … cho đến việc tụ tập thuần một khối khổ lớn. Do vô minh diệt nên hành cũng diệt,… cho đến việc thuần một khối khổ lớn tụ tập cũng bị diệt.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 299 - T99 0085b22–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa299/vi/tue_sy-thang" target="_blank" rel="noopener">sa299/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 299 - T99 0085b22–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa299/vi/tue_sy-thang" target="_blank" rel="noopener">sa299/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đèn cháy vì có dầu, khổ kéo dài vì có ái. Muốn đèn tắt không cần đập đèn, chỉ cần thôi châm dầu.

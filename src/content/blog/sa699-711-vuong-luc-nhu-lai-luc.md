@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có Mười lực. Những gì là mười? Lực của vương giả là tự tại. Lực của đại thần là đoán sự. Lực của công xảo là máy móc. Lực của giặc cướp là đao kiếm. Lực của người nữ là kết hận. Lực của trẻ con là khóc. Lực của người ngu là sự khen chê. Lực của người hiệt tuệ là sự thẩm sát. Lực của người xuất gia là sự nhẫn nhục. Lực của người học rộng là sự tính toán.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 699 - T99 0188c22–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa699/vi/tue_sy-thang" target="_blank" rel="noopener">sa699/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 699 - T99 0188c22–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa699/vi/tue_sy-thang" target="_blank" rel="noopener">sa699/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Danh sách mở rộng từ tám lực ở SA692: thêm người thợ với máy móc và kẻ cướp với đao kiếm. Mỗi người dựa vào một thứ để tạo ảnh hưởng; người xuất gia dựa vào nhẫn nhục.
@@ -58,7 +58,7 @@ Danh sách mở rộng từ tám lực ở SA692: thêm người thợ với má
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Lực của vua tự tại, là sự biểu hiện oai lực của vua bằng sự tự tại. Lực của đại thần xử kiện, là sức mạnh của đại thần biểu hiện bằng cách xử kiện. Lực của công xảo máy móc, là người chế tạo ra máy móc biểu hiện sức mạnh bằng công xảo của nó. Lực của giặc cướp đao kiếm, là bọn giặc cướp quyết biểu hiện sức mạnh của nó bằng đao kiếm. Lực của người nữ kết hận là sức mạnh của người nữ biểu hiện bằng kết hận. Lực của trẻ khóc, là sức mạnh của đứa trẻ biểu hiện bằng tiếng khóc. Lực của người ngu khen chê, là sự khen chê khi xúc sự theo pháp của của người ngu. Lực của trí tuệ thẩm sát, là sự thẩm sát thường thể hiện của người trí tuệ. Lực của người xuất gia nhẫn nhục, là sự nhẫn nhục mà người xuất gia luôn luôn thể hiện. Lực của người học rộng tính toán, là sự suy tư tính toán mà người học rộng luôn luôn thể hiện.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 700 - T99 0188c29–0189a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa700/vi/tue_sy-thang" target="_blank" rel="noopener">sa700/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 700 - T99 0188c29–0189a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa700/vi/tue_sy-thang" target="_blank" rel="noopener">sa700/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA702 - Kinh Trí Lực Xứ Phi Xứ (<span class="han">如來力</span>)
@@ -71,7 +71,7 @@ Danh sách mở rộng từ tám lực ở SA692: thêm người thợ với má
 <p class="viet">“Nếu có người đến hỏi Ta về trí lực xứ, phi xứ của Như Lai, thì Ta như điều được sở tri, sở kiến, giác ngộ, thành Đẳng Chánh Giác, vì người kia mà nói về trí lực, xứ, phi xứ của Như Lai.”</p>
 <p class="viet">Như đã nói đầy đủ ở trên.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 702 - T99 0189a15–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa702/vi/tue_sy-thang" target="_blank" rel="noopener">sa702/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 702 - T99 0189a15–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa702/vi/tue_sy-thang" target="_blank" rel="noopener">sa702/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA703 - Kinh Trí Lực Là Định (<span class="han">如來力</span>)
@@ -85,7 +85,7 @@ Danh sách mở rộng từ tám lực ở SA692: thêm người thợ với má
 <p class="viet">“Mười lực của Như Lai. Những gì là mười? Biết như thật xứø phi xứ. Như đã nói mười lực đầy đủ ở trên. Nếu có người đến hỏi Ta về trí lực xứ, phi xứ của Như Lai, thì Ta như điều được sở tri, sở kiến, giác ngộ, thành Đẳng chánh giác, vì người kia mà nói về trí lực xứ, phi xứ của Như Lai… cho đến trí lực lậu tận, cũng nói như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, trí lực xứ phi xứ đó Ta nói là định chứ chẳng phải không định,… cho đến trí lực lậu tận, ta nói là định, chẳng phải không định. Định là chánh đạo, Phi định là tà đạo.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 703 - T99 0189a21–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa703/vi/tue_sy-thang" target="_blank" rel="noopener">sa703/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 703 - T99 0189a21–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa703/vi/tue_sy-thang" target="_blank" rel="noopener">sa703/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh nhấn mạnh hai điều: người học trò phải ngay thẳng, không siểm nịnh, thì sáng nghe pháp chiều đã tiến bộ; và trí lực của Như Lai là "định", tức tâm vững vàng, còn tâm bất định là tà đạo. Không có gì huyền bí ở đây, chỉ là sự sáng suốt của tâm đã được rèn luyện.
@@ -99,7 +99,7 @@ Kinh nhấn mạnh hai điều: người học trò phải ngay thẳng, không 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm pháp bất thoái. Những gì là năm? Đó là tham dục, sân nhuế, thùy miên, trạo hối và nghi cái. Đó gọi là pháp thoái. Nếu tu tập bảy Giác chi, tu tập nhiều, sẽ khiến tăng rộng. Đó gọi là pháp bất thoái. Những gì là bảy? Đó Niệm giác chi, Trạch pháp giác chi, Tinh tấn giác chi, Khinh an giác chi, Hỷ giác chi, Định giác chi, Xả giác chi. Đó gọi là pháp bất thoái.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 705 - T99 0189b25–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa705/vi/tue_sy-thang" target="_blank" rel="noopener">sa705/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 705 - T99 0189b25–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa705/vi/tue_sy-thang" target="_blank" rel="noopener">sa705/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu mở đầu bản Việt viết "Có năm pháp bất thoái", trong khi bản Hán ghi 有五退法 (có năm pháp thoái) và chính câu sau của bản Việt cũng gọi năm triền cái là "pháp thoái". Bài giữ nguyên văn bản Việt; nên hiểu theo bản Hán: năm triền cái là pháp thoái.
@@ -113,7 +113,7 @@ Ghi chú bản dịch: câu mở đầu bản Việt viết "Có năm pháp bấ
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thánh đệ tử có tín tâm thanh tịnh, chuyên tinh nghe pháp, có thể đoạn được năm pháp, tu tập bảy pháp, khiến cho được đầy đủ. Những gì là năm? Là tham dục cái, sân nhuế, thùy miên, trạo hối và nghi cái. Đây là những cái cần đoạn. Những gì là bảy pháp? Là Niệm giác chi, Trạch pháp, Tinh tấn, Khinh an, Hỷ, Định, Xả giác chi. Bảy pháp này được tu tập đầy đủ, với người có tịnh tín; đó gọi là tâm giải thoát; người có trí gọi là tuệ giải thoát. Nếu người nào bị tham dục nhiễm tâm thì sẽ không có đắc, sẽ không có lạc; người nào bị vô minh nhiễm tâm, thì trí tuệ không trong sạch. Cho nên, Tỳ-kheo lìa tham dục, thì tâm giải thoát; lìa vô minh, thì tuệ giải thoát. Nếu Tỳ-kheo đó đã lìa tham dục, thì tự thân tác chứng tâm giải thoát; lìa vô minh, tuệ giải thoát, đó gọi là Tỳ-kheo đoạn ái phược, kết, mạn, chứng đắc hiện quán, cứu cánh biên tế khổ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 710 - T99 0190b10–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa710/vi/tue_sy-thang" target="_blank" rel="noopener">sa710/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 710 - T99 0190b10–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa710/vi/tue_sy-thang" target="_blank" rel="noopener">sa710/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tâm giải thoát đến từ lìa tham dục, tuệ giải thoát đến từ lìa vô minh. Điều kiện khởi đầu rất đơn giản: tín tâm trong sạch và chuyên chú lắng nghe.
@@ -143,7 +143,7 @@ Tâm giải thoát đến từ lìa tham dục, tuệ giải thoát đến từ 
 <p class="viet">Vô Úy bạch Phật:</p>
 <p class="viet">“Bạch Cù-đàm, đây là giác phần tối thắng. Bạch Cù-đàm, con là Vương tử, đã an lạc, mà vẫn thường cầu an lạc, nhưng ít khi ra vào. Nay lên trên núi, tứ chi tuy mỏi mệt, nhưng được nghe Cù-đàm nói kinh Giác Chi nên quên tất cả sự mệt nhọc.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, vương tử Vô Úy nghe những gì Phật đã dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng lên, cúi đầu lễ dưới chân Phật rồi lui.</p>
-<span class="kinh-cite">SA 711 - T99 0190b23–0191a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa711/vi/tue_sy-thang" target="_blank" rel="noopener">sa711/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 711 - T99 0190b23–0191a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa711/vi/tue_sy-thang" target="_blank" rel="noopener">sa711/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bảy giác chi được trình bày như một chuỗi nối tiếp: nhớ rõ dẫn đến xem xét, xem xét dẫn đến nỗ lực, nỗ lực sinh niềm vui, vui thì thân tâm nhẹ nhàng, nhẹ nhàng thì an lạc và định, định thì buông xả. Vị vương tử leo núi mệt nhoài mà nghe xong quên cả mỏi mệt.

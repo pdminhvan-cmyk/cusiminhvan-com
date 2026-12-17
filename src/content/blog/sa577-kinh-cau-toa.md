@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có một Thiên tử dung nhan tuyệt diệu, vào cuối đêm, đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa hào quang chiếu sáng khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Rồi, vị Thiên tử kia nói kệ bạch Phật:</p>
 <p class="viet">Bứt tất cả xiềng xích,<br>Mâu-ni không có nhà;<br>Sa-môn ham giáo hóa:<br>Tôi chẳng nói ‘Lành thay!’</p>
-<span class="kinh-cite">SA 577 - T99 0153c21–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 577 - T99 0153c21–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì thương xót mà dạy - SA 577 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Tất cả loài chúng sanh,<br>Thảy cùng ràng buộc nhau;<br>Kia có người trí tuệ,<br>Ai chẳng khỏi thương xót?<br>Thiện Thệ vì thương xót,<br>Thường dạy dỗ chúng sanh.</p>
 <p class="viet">Người thương xót chúng sanh,<br>Đó là đúng như pháp.</p>
-<span class="kinh-cite">SA 577 - T99 0153c25–0154a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 577 - T99 0153c25–0154a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 577 ¶5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia lại nói bài kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chứng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt đời ân ái.</p>
-<span class="kinh-cite">SA 577 - T99 0154a01–a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 577 - T99 0154a01–a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, tức một bất hiện.</p>
 <p class="viet">Thiên tử kia sau khi nghe Phật dạy, tùy hỷ hoan hỷ rồi liền biến mất.</p>
-<span class="kinh-cite">SA 577 - T99 0154a04–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 577 - T99 0154a04–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa577/vi/tue_sy-thang" target="_blank" rel="noopener">sa577/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

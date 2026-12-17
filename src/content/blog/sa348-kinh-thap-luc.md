@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Như Lai thành tựu mười lực, được bốn vô úy, biết trú xứ của Phật trước kia, thường chuyển Phạm luân, ở trong đại chúng phát lên tiếng gầm sư tử: ‘Cái này có nên cái kia có, cái này khởi nên cái kia khởi, có nghĩa là duyên vô minh nên có hành. Nói đầy đủ cho đến tập khởi thuần một khối khổ lớn và thuần một khối khổ lớn bị diệt.’ Này các Tỳ-kheo, đây là giáo pháp chân thật được hiển hiện, cắt đứt dòng sanh tử; cho đến, người ấy tất khéo hiển hiện. Giáo pháp chân thật được hiển hiện, cắt đứt dòng sanh tử như vậy, đủ khiến cho người thiện nam phát lòng tin, chân chánh xuất gia, phương tiện tu tập, sống không buông lung. Ở trong Chánh pháp luật, tinh tấn chuyên cần khổ hạnh, dù da bọc xương, máu thịt khô kiệt, nếu chưa đạt được điều cần phải đạt, thì không xả bỏ phương tiện ân cần tinh tấn, cứng rắn chịu đựng. Vì sao? Vì biếng nhác thì an trụ với khổ, hay sanh ra các ác pháp bất thiện, nên kết sử hữu tương lai bừng bừng, làm tăng trưởng sự sanh, già, bệnh, chết, ở trong đời sau; nghĩa lớn bị thoái giảm. Người tinh tấn vui đời sống cô độc, không sanh các ác pháp bất thiện đưa đến kết sử hữu tương lai, quả báo khổ bừøng bừng; không làm tăng trưởng sự sanh, già, bệnh, chết, ở trong đời sau; đây đủ nghĩa lớn, đạt thành trường giáo pháp bậc nhất. Đó là những người ở trước Đại sư, tự thân được nghe nói pháp, tịch diệt, Niết-bàn, chánh hướng Bồ-đề, chánh giác của Thiện Thệ. Cho nên các Tỳ-kheo phải quán sát tự lợi, lợi tha, tự tha đều lợi, nên siêng năng tu học; rằng ‘Ta nay xuất gia không ngu, không mê, có quả có lạc; những ai cúng dường các thứ y phục, ẩm thực, ngọa cụ, thuốc men, tất đều được quả báo lớn, phước lợi lớn’. Các ông nên học như vậy.”</p>
-<span class="kinh-cite">SA 348 - T99 0098a14–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa348/vi/tue_sy-thang" target="_blank" rel="noopener">sa348/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 348 - T99 0098a14–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa348/vi/tue_sy-thang" target="_blank" rel="noopener">sa348/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 348 - T99 0098b04–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa348/vi/tue_sy-thang" target="_blank" rel="noopener">sa348/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 348 - T99 0098b04–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa348/vi/tue_sy-thang" target="_blank" rel="noopener">sa348/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

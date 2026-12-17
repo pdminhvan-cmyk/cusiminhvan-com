@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phước đức hay vì người,<br>Kiến lập vui đời khác;<br>Phước đức được trời khen,<br>Cùng hạnh tu chánh khác.</p>
 <p class="viet">Hiện tại người không chê,<br>Chết sanh lên cõi trời.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1233 - T99 0337b25–0338a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1233/vi/tue_sy-thang" target="_blank" rel="noopener">sa1233/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1233 - T99 0337b25–0338a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1233/vi/tue_sy-thang" target="_blank" rel="noopener">sa1233/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1234 - Kinh Tế Tự (<span class="han">祠祀</span>)
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cũng vậy, tín Pháp, Tăng,<br>Từ tâm với chúng sanh;<br>Phước của đại hội kia,<br>Không bằng phần mười sáu.</p>
 <p class="viet">Nếu người ở thế gian,<br>Ức năm tạo nghiệp phước;<br>Không bằng một phần bốn.<br>Kính lễ vị trực tâm.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1234 - T99 0338a23–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1234/vi/tue_sy-thang" target="_blank" rel="noopener">sa1234/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1234 - T99 0338a23–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1234/vi/tue_sy-thang" target="_blank" rel="noopener">sa1234/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1235 - Kinh Hệ Phược (<span class="han">繁縛</span>)
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tâm ô nhiễm, luyến tiếc<br>Của báu, tiền, vợ con:<br>Dây trói bền lâu nhất;<br>Tuy lỏng nhưng khó thoát.</p>
 <p class="viet">Người trí không luyến tiếc<br>Lạc thú ngũ dục đời.<br>Đó là dứt được trói,<br>An ổn siêu xuất thế.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1235 - T99 0338b13–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1235/vi/tue_sy-thang" target="_blank" rel="noopener">sa1235/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1235 - T99 0338b13–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1235/vi/tue_sy-thang" target="_blank" rel="noopener">sa1235/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1236 - Kinh Chiến Đấu (1) (<span class="han">得勝</span>)
@@ -117,7 +117,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Chiến thắng thêm oán thù,<br>Bại khổ nằm không yên.<br>Thắng bại, bỏ cả hai,<br>Nằm yên vui tịch tịnh.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1236 - T99 0338c01–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1236/vi/tue_sy-thang" target="_blank" rel="noopener">sa1236/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1236 - T99 0338c01–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1236/vi/tue_sy-thang" target="_blank" rel="noopener">sa1236/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ này vẫn rất mới hôm nay: trong tranh chấp, kể cả cãi nhau trên mạng, người "thắng" thường mang thêm oán, người thua mang thêm đau. Buông cả hai mới yên.
@@ -135,7 +135,7 @@ Bài kệ này vẫn rất mới hôm nay: trong tranh chấp, kể cả cãi nh
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Cho dù sức tự tại,<br>Thường hay xâm lược người;<br>Sức tăng thì càng oán,<br>Bội thu lợi mình người.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc và vua A-xà-thế, con bà Vi-đề-hy, nghe những gì Phật dạy hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1237 - T99 0338c22–0339a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1237/vi/tue_sy-thang" target="_blank" rel="noopener">sa1237/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1237 - T99 0338c22–0339a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1237/vi/tue_sy-thang" target="_blank" rel="noopener">sa1237/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1238 - Kinh Không Buông Lung (1) (<span class="han">徒佛教</span>)
@@ -155,7 +155,7 @@ Bài kệ này vẫn rất mới hôm nay: trong tranh chấp, kể cả cãi nh
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Khen ngợi không buông lung,<br>Đó là chánh giáo Phật;<br>Tu thiền không buông lung,<br>Mau đạt được lậu tận.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1238 - T99 0339a11–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1238/vi/tue_sy-thang" target="_blank" rel="noopener">sa1238/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1238 - T99 0339a11–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1238/vi/tue_sy-thang" target="_blank" rel="noopener">sa1238/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1239 - Kinh Không Buông Lung (2) (<span class="han">一法</span>)
@@ -175,7 +175,7 @@ Bài kệ này vẫn rất mới hôm nay: trong tranh chấp, kể cả cãi nh
 <p class="viet">Xưng tán không buông lung,<br>Chê bai sự buông lung.<br>Có đủ không buông lung,<br>Thâu giữ gồm hai nghĩa.</p>
 <p class="viet">Một hiện tại được lợi,<br>Hai đời sau cũng vậy.<br>Đó gọi là hiện quán,<br>Của người trí sâu xa.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1239 - T99 0339b14–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1239/vi/tue_sy-thang" target="_blank" rel="noopener">sa1239/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1239 - T99 0339b14–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1239/vi/tue_sy-thang" target="_blank" rel="noopener">sa1239/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1240 - Kinh Ba Pháp (<span class="han">福田</span>)
@@ -192,7 +192,7 @@ Bài kệ này vẫn rất mới hôm nay: trong tranh chấp, kể cả cãi nh
 <p class="viet">Phàm phu luôn suy yếu,<br>Hình tướng tệ, xấu xí;<br>Suy già đến tàn lụn,<br>Người ngu tâm mê muội.</p>
 <p class="viet">Nếu người sống trăm tuổi,<br>Thường lo chết theo đến;<br>Già bệnh đuổi theo nhau,<br>Dò xét liền gia hoại.</p>
 <p class="viet">Phật nói kinh này xong, vua Ba-tư-nặc nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1240 - T99 0339c20–0340a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1240/vi/tue_sy-thang" target="_blank" rel="noopener">sa1240/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1240 - T99 0339c20–0340a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1240/vi/tue_sy-thang" target="_blank" rel="noopener">sa1240/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

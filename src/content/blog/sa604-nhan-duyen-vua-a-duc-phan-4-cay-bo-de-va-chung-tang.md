@@ -57,7 +57,7 @@ Phần cuối mở bằng một chuyện ghen tuông:
 <p class="viet">Nay Đại vương nên biết,<br>Cây này đang khô chết,<br>Sắc lá cũng biến khác,<br>Chẳng biết vì cớ sao?</p>
 <p class="viet">Nhà vua nghe lời này, liền ngất xỉu trên đất. Đám quần thần lấy nước rải lên mặt vua, một hồi lâu vua mới tỉnh lại, rơi nước mắt rồi bảo:</p>
 <p class="viet">Ta thấy cây Bồ-đề,<br>Như là thấy Như Lai,<br>Nay nghe cây này chết,<br>Ta cũng sẽ chết theo.</p>
-<span class="kinh-cite">SA 604 - T99 0168c04–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0168c04–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Cây tươi lại, vua mời chư Tăng
@@ -79,7 +79,7 @@ Phu nhân thấy vua khổ:
 <p class="viet">Thường thích nơi vắng lặng,<br>Giải thoát những chấp trước,<br>Chân tử của Như Lai,<br>Từ pháp mà hóa sanh,<br>Được chư Thiên cúng dường;<br>Nên vì thương xót con,<br>Nay xin đều nhóm lại,<br>Theo ý mọn của con.</p>
 <p class="viet">Chư Thánh khắp các nơi,<br>Kế-tân, Đa-ba-bà,<br>Đại lâm, Ly-bà-đa,<br>Bên ao lớn A-nậu,<br>Khắp sông ngòi rừng núi,<br>Như thế tất cả chỗ,<br>Các Thánh ở trong đó,<br>Nay nên đến nhóm lại,<br>Xin vì thương xót con,<br>Theo ý mọn của con.</p>
 <p class="viet">Lại ở trên cõi trời,<br>Cung điện Thi-lê-sa,<br>Trong thất đá Hương sơn,<br>Bậc thần thông đầy đủ,<br>Xin đều nhóm lại đây,<br>Vì thương xót con vậy.”</p>
-<span class="kinh-cite">SA 604 - T99 0168c29–0169b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0168c29–0169b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Ghế Thượng tọa để trống
@@ -110,7 +110,7 @@ Ba mươi vạn Tỳ-kheo hội họp:
 <p class="viet">Bấy giờ, Tôn giả Tân-đầu-lư đem vô lượng A-la-hán thứ lớp đi theo, ví như con nhạn chúa từ hư không đến, ngồi vào chỗ Thượng tọa. Tỳ-kheo Tăng đều kính lễ, theo thứ lớp ngồi xuống. Nhà vua trông thấy Tôn giả Tân-đầu-lư râu tóc bạc trắng, như thân Bích-chi-phật. Vua sụp xuống lễ chân Ngài, quỳ dài chắp tay, chiêm ngưỡng dung mạo của Tôn giả và nói kệ:</p>
 <p class="viet">Con nay ở ngôi vua,<br>Thống lãnh Diêm-phù-đề,<br>Chẳng lấy làm hoan hỷ,<br>Nay được thấy Tôn giả,<br>Con nay thấy Tôn giả,<br>Như thấy Phật tại thế,<br>Lòng con đầy phấn khởi.</p>
 <p class="viet">Hơn cả thấy ngôi vua.</p>
-<span class="kinh-cite">SA 604 - T99 0169b07–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0169b07–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Những lần thấy Phật
@@ -144,7 +144,7 @@ Vua hỏi người từng thấy Phật:
 <p class="viet">“Lại nữa, Như Lai dẫn chư Tỳ-kheo Tăng vào thành khất thực. Khi ấy vua cùng với hai em bé chơi đùa trên đất cát, thấy Phật từ xa đi tới, nắm một nắm cát dâng cúng Phật. Lúc ấy Phật thọ ký cho đứa bé kia: ‘Sau khi Ta diệt độ khoảng một trăm năm, đứa bé này sẽ làm vua nước Ba-liên-phất, thống lĩnh Diêm-phù-đề, gọi là A-dục, sẽ phân bố rộng rãi xá-lợi của Ta; trong một ngày sẽ dựng tám muôn bốn ngàn tháp.’ Nay chính là nhà vua, lúc đó tôi cũng có mặt ở đó.”</p>
 <p class="viet">Rồi Tôn giả nói bài kệ:</p>
 <p class="viet">“Lúc vua còn thơ ấu,<br>Đem cát dâng cúng Phật;<br>Lúc Phật thọ ký vua,<br>Chính tôi cũng ở đấy.”</p>
-<span class="kinh-cite">SA 604 - T99 0169c02–0170a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0169c02–0170a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả kể cả cảnh vua thuở nhỏ dâng cát, nối với phần 1.
@@ -186,7 +186,7 @@ Một cảnh cúng dường đua tranh:
 <p class="viet">Bấy giờ, vua, Thượng tọa và Tỳ-kheo Tăng lấy vò nước thơm tưới cây Bồ-đề. Cây Bồ-đề càng thêm tươi tốt, sum sê. Có bài kệ:</p>
 <p class="viet">“Vua tưới cây Bồ-đề,<br>Nơi Vô thượng Giác ngộ;<br>Cây càng thêm tươi tốt,<br>Cây lá đều mơn mởn.”</p>
 <p class="viet">Vua cùng quần thần vui mừng vô hạn. Vua tưới tắm cây Bồ-đề xong, kế đến vua lại cúng dường chúng Tăng. Bấy giờ, Thượng tọa Da-xá tâu vua:</p>
-<span class="kinh-cite">SA 604 - T99 0170a20–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0170a20–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Hai chú Sa-di
@@ -218,7 +218,7 @@ Kết truyện:
 <p class="viet">“Nay tôi nhân quý Tôn giả bố thí y cho chúng Tăng.”</p>
 <p class="viet">Cúng y cho chúng Tăng rồi, vua lại đem ba y cùng với bốn ức muôn lượng trân bảo bố thí cho năm bộ chúng, chú nguyện xong, lại đem bốn mươi ức muôn lượng trân bảo, chuộc lấy cung nhân, thể nữ, thái tử, quần thần của cõi Diêm-phù-đề.</p>
 <p class="viet">Vua A-dục đã tạo ra vô lượng công đức như vậy.”</p>
-<span class="kinh-cite">SA 604 - T99 0170b21–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0170b21–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 

@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Bấy giờ, có số đông Tỳ-kheo Thượng tọa trú ở tại vườn Cù-sư-la, nước Câu-xá-di. Lúc ấy cũng ở nước Câu-xá-di tại vườn Bạt-đà-lê có Tỳ-kheo Sai-ma thân mang trọng bệnh. Bấy giờ, Tỳ-kheo Đà-sa là người nuôi bệnh. Tỳ-kheo Đà-sa đến chỗ các Tỳ-kheo Thượng tọa, lễ dưới chân các Tỳ-kheo Thượng tọa rồi đứng sang một bên. Các Tỳ-kheo Thượng tọa bảo Tỳ-kheo Đà-sa rằng:</p>
 <p class="viet">“Thầy trở về chỗ Tỳ-kheo Sai-ma nói rằng: ‘Các Thượng tọa hỏi thăm thầy, thân thể có an ổn chút nào không? Đau đớn không tăng lắm chứ?’”</p>
-<span class="kinh-cite">SA 103 - T99 0029c06–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0029c06–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bệnh tình của Sai-ma - SA 103 ¶3-6</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo Sai-ma nói với Tỳ-kheo Đà-sa rằng:</p>
 <p class="viet">“Bệnh của tôi không bớt, thân không được an ổn, các thứ khổ bức bách càng tăng thêm, không cứu nổi. Giống như người có nhiều sức mạnh bắt lấy người gầy yếu đuối, dùng dây trói chặt vào đầu cùng hai tay, rồi siết chặt làm cho đau đớn vô cùng. Hiện tại sự thống khổ của tôi còn hơn cả người kia nữa. Giống như tên đồ tể dùng dao bén mổ bụng bò lấy nội tạng nó ra; sự đau đớn bụng con bò như thế nào có thể chịu nổi, còn hiện tại sự đau đớn bụng của tôi, hơn cả sự đau của con bò kia. Như hai lực sĩ bắt một người yếu đuối treo lên trên lửa rồi đốt hai chân họ, hiện nay hai chân của tôi còn nóng hơn người kia.”</p>
 <p class="viet">Bấy giờ, Tỳ-kheo Đà-sa đến lại chỗ các Thượng tọa, đem những lời đã nói về bệnh trạng của Tỳ-kheo Sai-ma bạch lại đầy đủ cho các Thượng tọa. Các Thượng tọa lại sai Tỳ-kheo Đà-sa trở về chỗ Tỳ-kheo Sai-ma và nói với Tỳ-kheo Sai-ma rằng: “Đức Thế Tôn đã dạy có năm thọ ấm, đó là: Sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Tỳ-kheo Sai-ma, thầy có thể quán sát một chút về năm thọ ấm này, không phải ngã, không phải ngã sở, được không?”</p>
-<span class="kinh-cite">SA 103 - T99 0029c13–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0029c13–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán năm ấm không phải ngã, nhưng chưa là A-la-hán - SA 103 ¶7-17</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo Sai-ma nói với Tỳ-kheo Đà-sa rằng:</p>
 <p class="viet">“Tôi có thể quán sát năm thọ ấm là không phải ngã, không phải ngã sở; nhưng chẳng phải là A-la-hán đã đoạn tận lậu hoặc.”</p>
 <p class="viet">Tỳ-kheo Đà-sa trở lại chỗ các Thượng tọa, bạch với các Thượng tọa, Tỳ-kheo Sai-ma nói, ‘Tôi có thể quán sát năm thọ ấm là không phải ngã, không phải ngã sở; nhưng chẳng phải là A-la-hán đã đoạn tận lậu hoặc.’”</p>
-<span class="kinh-cite">SA 103 - T99 0029c24–0030a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0029c24–0030a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ngã mạn chưa đoạn hết - SA 103 ¶18-25</div><div class="kinh-body">
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Thượng tọa lại sai Tỳ-kheo Đà-sa nói với Tỳ-kheo Sai-ma rằng: ‘Thầy nói có ngã. Vậy thì ở chỗ nào có ngã? Sắc là ngã hay ngã khác sắc? Và thọ, tưởng, hành, thức là ngã hay ngã khác thức?’</p>
 <p class="viet">Tỳ-kheo Sai-ma nói với Tỳ-kheo Đà-sa rằng:</p>
 <p class="viet">“Tôi không nói sắc là ngã hay ngã khác sắc; thọ, tưởng, hành, thức là ngã hay ngã khác thức. Nhưng đối với năm thọ ấm, ngã mạn, ngã dục, ngã sử tôi chưa đoạn hết, chưa biết rõ, chưa xa lìa, chưa nhàm tởm, chưa nhổ ra hết.”</p>
-<span class="kinh-cite">SA 103 - T99 0030a14–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0030a14–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sai-ma tự chống gậy đến - SA 103 ¶26-30</div><div class="kinh-body">
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thầy bảo ngã mạn; vậy chỗ nào thấy ngã? Sắc là ngã chăng? Ngã khác sắc chăng? Và thọ, tưởng, hành, thức là ngã chăng? Ngã khác thức chăng?”</p>
 <p class="viet">Tỳ-kheo Sai-ma bạch rằng:</p>
 <p class="viet">“Chẳng phải sắc là ngã, chẳng phải ngã khác sắc; chẳng phải thọ, tưởng, hành, thức là ngã, chẳng phải ngã khác thức. Nhưng đối với năm thọ ấm, ngã mạn, ngã dục, ngã sử tôi có thể chưa đoạn hết, chưa có thể biết rõ, chưa có thể xa lìa, chưa nhàm tởm, chưa nhổ ra hết.</p>
-<span class="kinh-cite">SA 103 - T99 0030b02–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0030b02–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ hương hoa và chiếc áo giặt - SA 103 ¶31-34</div><div class="kinh-body">
@@ -103,7 +103,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo Sai-ma lại nói:</p>
 <p class="viet">“Vậy thì ngã cũng như vậy. Chẳng phải sắc là ngã, ngã không lìa sắc và chẳng phải thọ, tưởng, hành, thức là ngã, ngã không lìa thức; nhưng đối với năm thọ ấm, tôi thấy không phải ngã, không phải ngã sở, mà đối với ngã mạn, ngã dục, ngã sử tôi chưa đoạn hết, chưa biết rõ, chưa xa lìa, chưa nhàm tởm, chưa nhổ ra hết.</p>
 <p class="viet">“Các Thượng tọa hãy nghe tôi nói thí dụ, vì người trí nhờ thí dụ mà được hiểu rõ. Giống như chiếc áo của người nhũ mẫu giao cho người giặt. Họ giặt bằng nước tro, tuy có sạch bụi nhơ, nhưng vẫn còn có mùi. Nếu muốn hết mùi này thì cần phải dùng các thứ hương thơm xông ướp. Cũng vậy, đa văn Thánh đệ tử xa lìa năm thọ ấm, quán sát chân chánh rằng không phải ngã, không phải ngã sở, có thể đối với năm thọ ấm, ngã mạn, ngã dục, ngã sử chưa đoạn hết, chưa biết rõ, chưa xa lìa, chưa nhàm chán, nhưng đối với năm thọ ấm sau đó vị ấy tư duy thêm nữa, quán sát sự sanh diệt của chúng, rằng: ‘Đây là sắc; đây là sự tập khởi của sắc này, đây là sự diệt tận của sắc này. Đây là thọ, tưởng, hành, thức này, đây là sự tập khởi… thức này và sự đoạn tận của… thức này cũng như vậy. Đối với năm thọ ấm khi đã quán sát sự sanh diệt của chúng như vậy rồi, thì ngã mạn, ngã dục, ngã sử, tất cả đều được tiêu trừ. Đó gọi là quán sát chân chánh chân thật.”</p>
-<span class="kinh-cite">SA 103 - T99 0030b16–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0030b16–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Thượng tọa đắc pháp nhãn - SA 103 ¶35-38</div><div class="kinh-body">
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, các Thượng tọa nói với Tỳ-kheo Sai-ma rằng:</p>
 <p class="viet">“Lần đầu chúng tôi được nghe những gì Nhân giả nói đã hiểu rõ và mừng vui, huống chi là được nghe lại nhiều lần. Sở dĩ chúng tôi hỏi nhiều là vì muốn phát khởi biện tài vi diệu của Nhân giả, chứ không phải có ý nhiễu loạn. Nhân giả là người có khả năng nói rộng chánh pháp của Như Lai, Ứng Cúng, Đẳng Chánh Giác.”</p>
 <p class="viet">Sau khi các Thượng tọa nghe những gì mà Tỳ-kheo Sai-ma nói xong, tất cả đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 103 - T99 0030c04–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 103 - T99 0030c04–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa103/vi/tue_sy-thang" target="_blank" rel="noopener">sa103/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

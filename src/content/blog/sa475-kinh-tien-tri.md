@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Phật Tỳ-bà-thi, khi chưa thành đạo, một mình ở chỗ thanh vắng thiền tịnh tư duy, bằng quán sát thọ như vầy mà quán sát các thọ: ‘Thế nào là thọ? Thế nào là sự tập khởi thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ? Thế nào là vị ngọt của thọ? Thế nào là sự tai hại của thọ? Thế nào là sự xuất ly thọ?’ Như vậy quán sát, có ba thọ: khổ thọ, lạc thọ, không khổ không lạc thọ. Khi xúc tập khởi thì thọ tập khởi, khi xúc diệt thì thọ diệt. Nếu đối với thọ mà ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự tập khởi của thọ. Nếu đối với thọ mà không ham muốn, khen ngợi, không đắm nhiễm, không hệ lụy, đó gọi là con đường đưa đến sự diệt tận của thọ. Hỷ lạc nếu do nhân duyên thọ mà sanh, đó gọi là vị ngọt của thọ. Nếu cảm thọ là vô thường, là pháp biến dịch, đó gọi là sự tai hại của thọ. Nếu đối với cảm thọ mà đoạn trừ dục tham, vượt qua dục tham, gọi đó là xuất ly thọ.”</p>
-<span class="kinh-cite">SA 475 - T99 0121b27–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa475/vi/tue_sy-thang" target="_blank" rel="noopener">sa475/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 475 - T99 0121b27–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa475/vi/tue_sy-thang" target="_blank" rel="noopener">sa475/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như tỳ bà thi Phật, như thị thức khí Phật, tỳ thấp ba phù Phật, ca la ca tôn đề Phật, ca na ca mưu ni Phật, Ca-diếp Phật, cập ngã Thích-ca văn Phật, vị thành Phật thời tư duy quán sát chư thọ, diệc phục như thị.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">“Giống như Phật Tỳ-bà-thi; Phật Thi-khí, Phật Tỳ-thấp-bà-phù, Phật Ca-la-ca Tôn-đề, Phật Ca-na-ca Mâu-ni, Phật Ca-diếp và Ta là Phật Thích-ca Văn, khi chưa thành Phật, cũng lại tư duy quán sát các thọ như vậy.”</p>
-<span class="kinh-cite">SA 475 - T99 0121c08–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa475/vi/tue_sy-thang" target="_blank" rel="noopener">sa475/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 475 - T99 0121c08–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa475/vi/tue_sy-thang" target="_blank" rel="noopener">sa475/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

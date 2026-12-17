@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Phàm phu ngu si không học, ở nơi các thọ phát sanh từ thân, các khổ bức bách, hoặc bị khốn quẫn, hoặc chết, sầu bi, thán oán, khóc lóc, kêu la, tâm loạn phát cuồng, mà trường kỳ chìm đắm, không chỗ dừng nghỉ.</p>
 <p class="viet">“Đa văn Thánh đệ tử, ở nơi các thọ phát sanh từ thân, các khổ bức bách, hoặc bị khốn quẫn, hoặc chết, sầu bi, thán oán, khóc lóc, kêu la, tâm loạn phát cuồng, mà không chìm đắm sanh tử, được chỗ dừng nghỉ.”</p>
 <p class="viet">Sau đó, Đức Thế Tôn nói bài kệ:</p>
-<span class="kinh-cite">SA 469 - T99 0119c08–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa469/vi/tue_sy-thang" target="_blank" rel="noopener">sa469/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 469 - T99 0119c08–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa469/vi/tue_sy-thang" target="_blank" rel="noopener">sa469/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: phàm phu chìm, Thánh đệ tử an ổn - SA 469 ¶5-7</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thân sanh các khổ thọ,<br>Bức bách cho đến chết,<br>Sầu bi không chịu nổi,<br>Than khóc, phát cuồng loạn.</p>
 <p class="viet">Tâm tự sanh khốn quẫn,<br>Chiêu tập các khổ tăng,<br>Mãi chìm biển sanh tử,<br>Nào biết chỗ dừng nghỉ.</p>
 <p class="viet">Xả các thọ nơi thân,<br>Khổ não sanh từ thân,<br>Bức bách cho đến chết,<br>Không khởi tưởng buồn lo,<br>Không than khóc kêu gào,<br>Thường nhẫn thọ các khổ,<br>Tâm không sanh chướng ngại,<br>Chiêu tập các khổ tăng,<br>Không chìm đắm sanh tử,<br>Quyết được nơi an ổn.</p>
-<span class="kinh-cite">SA 469 - T99 0119c17–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa469/vi/tue_sy-thang" target="_blank" rel="noopener">sa469/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 469 - T99 0119c17–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa469/vi/tue_sy-thang" target="_blank" rel="noopener">sa469/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 469 - T99 0119c26–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa469/vi/tue_sy-thang" target="_blank" rel="noopener">sa469/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 469 - T99 0119c26–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa469/vi/tue_sy-thang" target="_blank" rel="noopener">sa469/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

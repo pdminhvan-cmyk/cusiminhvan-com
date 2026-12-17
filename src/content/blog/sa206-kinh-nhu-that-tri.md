@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy chuyên cần phương tiện thiền tư để được nội tâm tịch tĩnh.Vì sao? Này các Tỳ-kheo, do phương tiện thiền tư, được nội tâm tịch tĩnh, nên tri kiến như thật, như vậy được hiển hiện. Hiển hiện như thật tri về cái gì? Hiển hiện như thật tri đối với mắt. Hiển hiện như thật tri đối với sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Các pháp này là vô thường, hữu vi cũng được hiển hiện như thật tri như vậy.”</p>
-<span class="kinh-cite">SA 206 - T99 0052b21–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa206/vi/tue_sy-thang" target="_blank" rel="noopener">sa206/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 206 - T99 0052b21–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa206/vi/tue_sy-thang" target="_blank" rel="noopener">sa206/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 206 - T99 0052b27–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa206/vi/tue_sy-thang" target="_blank" rel="noopener">sa206/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 206 - T99 0052b27–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa206/vi/tue_sy-thang" target="_blank" rel="noopener">sa206/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

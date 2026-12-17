@@ -38,28 +38,28 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong Chi-đề Thị-lợi-sa, tại Già-xà, cùng với một ngàn vị Tỳ-kheo mà trước kia là những Bà-la-môn bện tóc.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn vì một ngàn vị Tỳ-kheo thị hiện ba sự giáo hóa. Những gì là ba? Đó là, thị hiện thần túc biến hóa, thị hiện tha tâm, thị hiện giáo giới.</p>
-<span class="kinh-cite">SA 197 - T99 0050b15–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 197 - T99 0050b15–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thị hiện thần túc - SA 197 ¶3</div><div class="kinh-body">
 <p class="han">神足示現者，世尊隨其所應，而示現入禪定正受，陵虛至東方，作四威儀，行、住、坐、臥，入火三昧，出種種火光，青、黃、赤、白、紅、頗梨色，水火俱現、或身下出火，身上出水，身上出火，身下出水，周圓四方亦復如是。爾時，世尊作種種神變已，於眾中坐，是名神足示現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thần túc thị hiện giả, Thế Tôn tùy kỳ sở ưng, nhi thị hiện nhập thiền định chánh thọ, lăng hư chí đông phương, tác tứ uy nghi, hành, trú, tọa, ngoạ, nhập hoả tam-muội, xuất chủng chủng hoả quang, thanh, hoàng, xích, bạch, hồng, pha lê sắc, thủy hoả câu hiện, hoặc thân hạ xuất hoả, thân thướng xuất thủy, thân thướng xuất hoả, thân hạ xuất thủy, chu viên tứ phương diệc phục như thị. Nhĩ thời, Thế Tôn tác chủng chủng thần biến dĩ, ư chúng trung tọa, thị danh thần túc thị hiện.</p>
 <p class="viet">Thị hiện thần túc là, Đức Thế Tôn tùy theo sự thích hợpï mà thị hiện nhập thiền định chánh thọ; vượt qua hư không đến phương Đông hiện bốn oai nghi đi, đứng, nằm, ngồi; vào hỏa tam-muội, rồi cho ra ánh lửa màu xanh, vàng, đỏ, trắng, hồng, pha lê; cả nước, lửa đều hiện; hoặc dưới thân ra lửa, trên thân ra nước, hoặc trên thân ra lửa, dưới thân ra nước, bốn phía chung quanh lại cũng như vậy. Thế Tôn sau khi thị hiện thần biến rồi, trở lại ngồi giữa đại chúng, đó gọi là thị hiện thần túc.</p>
-<span class="kinh-cite">SA 197 - T99 0050b17–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 197 - T99 0050b17–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thị hiện tha tâm - SA 197 ¶4</div><div class="kinh-body">
 <p class="han">他心示現者，如彼心、如彼意、如彼識，彼應作如是念、不應作如是念、彼應作如是捨、彼應作如是身證住，是名他心示現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tha tâm thị hiện giả, như bỉ tâm, như bỉ ý, như bỉ thức, bỉ ưng tác như thị niệm, bất ưng tác như thị niệm, bỉ ưng tác như thị xả, bỉ ưng tác như thị thân chứng trú, thị danh tha tâm thị hiện.</p>
 <p class="viet">Thị hiện tha tâm là, như tâm người kia, tự thân an trú và chứng nghiệm, biết rằng ý của người kia như vậy, thức của người kia như vậy, người kia đang nghĩ như vậy, hay không đang nghĩ như vậy, đang xả như vậy. Đó gọi là thị hiện tha tâm.</p>
-<span class="kinh-cite">SA 197 - T99 0050b23–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 197 - T99 0050b23–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thị hiện giáo giới: tất cả đang bốc cháy - SA 197 ¶5</div><div class="kinh-body">
 <p class="han">教誡示現者，如世尊說：「諸比丘！一切燒然。云何一切燒然？謂眼燒然，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦燒然。如是耳、鼻、舌、身、意燒然，若法、意識、意觸、意觸因緣生受，若苦、若樂、不苦不樂，彼亦燒然，以何燒然，貪火燒然、恚火燒然、癡火燒然，生、老、病、死、憂、悲、惱、苦火燒然。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Giáo giới thị hiện giả, như Thế Tôn thuyết: “Chư Tỳ-kheo! Nhất thiết thiêu nhiên. Vân hà nhất thiết thiêu nhiên? Vị nhãn thiêu nhiên, nhược sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, nhược khổ, nhược lạc, bất khổ bất lạc, bỉ diệc thiêu nhiên. Như thị nhĩ, tỵ, thiệt, thân, ý thiêu nhiên, nhược pháp, ý thức, ý xúc, ý xúc nhân duyên sanh thọ, nhược khổ, nhược lạc, bất khổ bất lạc, bỉ diệc thiêu nhiên, dĩ hà thiêu nhiên, tham hoả thiêu nhiên, huệ hoả thiêu nhiên, si hoả thiêu nhiên, sanh, lão, bệnh, tử, ưu, bi, não, khổ hoả thiêu nhiên.”</p>
 <p class="viet">Thị hiện giáo giới là, như Thế Tôn nói: ‘Này các Tỳ-kheo, tất cả bị thiêu đốt. Thế nào tất cả bị thiêu đốt? Mắt bị thiêu đốt. Sắc, nhãn thức, nhãn xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là nhãn xúc, tất cả đều bị thiêu đốt. Cũng vậy, tai, mũi, lưỡi, thân, ý, bị thiêu đốt; pháp, ý thức, ý xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là ý xúc tất cả cũng bị thiêu đốt. Bị cái gì thiêu đốt? Bị lửa tham thiêu đốt, lửa nhuế thiêu đốt, lửa si thiêu đốt, lửa sanh, già, bệnh, chết, ưu, bi, khổ, não thiêu đốt.”</p>
-<span class="kinh-cite">SA 197 - T99 0050b26–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 197 - T99 0050b26–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, thiên Tỳ-kheo văn Phật sở thuyết, bất khởi chư lậu, tâm đắc giải thoát, Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, một ngàn vị Tỳ-kheo nghe những gì Đức Phật đã dạy, không còn khởi lên các lậu hoặc, tâm được giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 197 - T99 0050c04–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 197 - T99 0050c04–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có điều muốn hỏi, Tôn giả có rảnh rỗi để đáp cho không?”</p>
 <p class="viet">Tôn giả Tân-đầu-lô đáp:</p>
 <p class="viet">“Này Đại vương, Đại vương cứ hỏi, điều gì biết tôi sẽ đáp.”</p>
-<span class="kinh-cite">SA 1165 - T99 0311a04–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1165 - T99 0311a04–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì sao Tỳ-kheo trẻ sống an lạc? - SA 1165 ¶4-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nhân gì, duyên gì, mà các Tỳ-kheo tuổi trẻ mới học, xuất gia chưa lâu ở trong Pháp luật này, sống rất an lạc, các căn hòa duyệt, tướng mạo sáng sủa, da dẻ tươi tốt, thích tĩnh, ít động, mặc tình người khác mà sống, tâm như dã thú, kham năng suốt đời tu trì phạm hạnh, thanh tịnh thuần nhất?”</p>
 <p class="viet">Tôn giả Tân-đầu-lô đáp:</p>
 <p class="viet">“Như những gì Phật, Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, đã dạy các Tỳ-kheo: ‘Tỳ-kheo các ông, nếu gặp người nữ lớn tuổi thì nên coi như mẹ. Gặp người trung niên thì nên coi như chị em. Gặp người non trẻ thì nên coi như con. Vì nguyên nhân này nên các Tỳ-kheo tuổi trẻ xuất gia chưa bao lâu ở trong Pháp luật này sống an lạc, an ổn, các căn hòa duyệt, tướng mạo sáng sủa, da dẻ tươi mát, thích tĩnh, ít động, mặc tình người khác mà sống, tâm như dã thú, kham năng suốt đời tu trì phạm hạnh, thanh tịnh thuần nhất.”</p>
-<span class="kinh-cite">SA 1165 - T99 0311a08–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1165 - T99 0311a08–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm tham vẫn khởi: quán thân - SA 1165 ¶7-10</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hiện tại người thế gian, tâm tham cầu, dù có gặp người lớn tuổi coi như mẹ, trung niên coi như chị, non trẻ coi như con. Nhưng lúc đó tâm họ cũng theo sự thiêu đốt của tham dục, sân nhuế, ngu si mà khởi lên. Còn có nhân duyên nào đặc biệt hơn không?”</p>
 <p class="viet">Tôn giả Tân-đầu-lô nói với quốc vương Bà-sa Ưu-đà-diên-na:</p>
 <p class="viet">“Còn có nhân duyên khác nữa. Như Thế Tôn Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, đã dạy các Tỳ-kheo: ‘Thân này từ chân đến đỉnh đầu, bộ xương được trét bởi thịt, được che đậy bởi một lớp da mỏng, trong đó chứa dẫy đầy những thứ bất tịnh. Quán sát tất cả: tóc, lông, móng, răng, bụi dơ, nước dãi, da, thịt, xương trắng, gân, mạch, tim, gan, phổi, lá lách, thận, ruột, dạ dày, ruột non, ruột già, bào, nước mắt, mồ hôi, nước mũi, nước bọt, mỡ, tủy, đàm âm, mủ, máu, dịch não, phẩn, nước tiểu.’ Này Đại vương, vì nhân này, duyên này, nên các Tỳ-kheo tuổi trẻ xuất gia chưa bao lâu ở trong Pháp luật này, vẫn sống an lạc, an ổn… cho đến thanh tịnh tràn đầy thuần nhất.”</p>
-<span class="kinh-cite">SA 1165 - T99 0311a20–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1165 - T99 0311a20–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm phiêu nhanh: giữ các căn - SA 1165 ¶11-13</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tâm người hay phiêu nhanh. Nếu quán bất tịnh, có khi sẽ theo tưởng tịnh mà hiện. Vậy còn có nhân duyên nào khiến cho Tỳ-kheo tuổi trẻ xuất gia chưa bao lâu trong Pháp luật này, sống an lạc, an ổn… cho đến thanh tịnh tràn đầy thuần nhất không?”</p>
 <p class="viet">Tôn giả Tân-đầu-lô đáp:</p>
 <p class="viet">“Còn có nhân duyên khác nữa. Như Thế Tôn Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, đã dạy các Tỳ-kheo: ‘Các ông nên giữ gìn các căn môn, khéo thu nhiếp tâm mình. Nếu mắt thấy sắc, chớ nắm bắt sắc tướng, chớ nắm bắt hình tướng tốt đẹp, mà tăng thêm sự chấp giữ. Nếu đối với mắt mà không an trụ với sự thúc liễm, những pháp ác bất thiện tham ưu thế gian sẽ lọt vào tâm mình. Cho nên các ông phải giữ gìn luật nghi của mắt. Đối tai và âm thanh, mũi và mùi, lưỡi và vị, thân và xúc, ý và pháp cũng lại như vậy,… cho đến giữ gìn luật nghi của ý.”</p>
-<span class="kinh-cite">SA 1165 - T99 0311b03–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1165 - T99 0311b03–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vua kể kinh nghiệm của mình - SA 1165 ¶14-15</div><div class="kinh-body">
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, bà tha vương ưu đà diên na ngữ tôn giả tân đầu lô: “Thiện tai! Thiện thuyết pháp, nãi chí thọ trì chư căn luật nghi. Tôn giả tân đầu lô! Ngã diệc như thị, hữu thời bất thủ hộ thân, bất trì chư căn luật nghi, bất nhất kỳ niệm, nhập ư cung trung, kỳ tâm cực sanh tham dục sí nhiên, ngu si thiêu nhiên; chánh sử nhàn phòng độc xử, diệc phục tam độc thiêu nhiên kỳ tâm, huống phục cung trung! Hựu ngã hữu thời thiện hộ kỳ thân, thiện nhiếp chư căn, chuyên nhất kỳ niệm, nhập ư cung trung, tham dục, huệ, si bất khởi thiêu nhiên kỳ tâm, ư nội cung trung thượng bất thiêu thân, diệc bất thiêu tâm, huống phục nhàn độc! Dĩ thị chi cố, thử nhân thử duyên, năng lệnh niên thiểu Tỳ-kheo ư thử pháp, luật, xuất gia vị cửu, an ẩn lạc trú, nãi chí thuần nhất mãn tịnh.”</p>
 <p class="viet">Bấy giờ quốc vương Bà-sa, Ưu-đà-diên-na hỏi Tôn giả Tân-đầu-lô:</p>
 <p class="viet">“Lành thay! Khéo nói Pháp,… cho đến giữ gìn luật nghi các căn. Bạch Tôn giả Tân-đầu-lô, tôi cũng như vậy, có khi không giữ gìn thân, không giữ gìn luật nghi các căn, khi vào cung không nhất niệm, thì tâm mình sanh ra tham dục hừng hực, ngu si thiêu đốt. Ngay khi đóng cửa phòng ở một mình, ba độc cũng lại thiêu đốt tâm mình, huống lại là ở trong cung. Lại có lúc tôi khéo nhiếp hộ được các căn, nhiếp hộ được thân mình, chuyên tâm nhất niệm, thì khi vào trong cung, tham dục, nhuế, si không còn dấy khởi thiêu đốt tâm mình; khi ở trong cung nội còn không bị thiêu đốt thân tâm, huống chi là khi ở một mình. Vì vậy cho nên do nhân này, do duyên này hay khiến cho Tỳ-kheo tuổi trẻ xuất gia chưa bao lâu trong Pháp luật này sống an lạc, an ổn,… cho đến thanh tịnh tràn đầy thuần nhất.”</p>
-<span class="kinh-cite">SA 1165 - T99 0311b14–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1165 - T99 0311b14–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -83,7 +83,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，婆蹉王優陀延那聞尊者賓頭盧所說，歡喜隨喜，從坐起去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bà tha vương ưu đà diên na văn tôn giả tân đầu lô sở thuyết, hoan hỷ tùy hỷ, tòng tọa khởi khứ.</p>
 <p class="viet">Sau khi quốc vương Bà-sa, Ưu-đà-diên-na nghe những gì Tôn giả nói, hoan hỷ, tùy hỷ từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1165 - T99 0311b24–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1165 - T99 0311b24–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1165/vi/tue_sy-thang" target="_blank" rel="noopener">sa1165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

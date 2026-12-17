@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Cù-đàm, sao lại làm khó tôi! Tại sao có sự khác biệt này? Nay tôi có điều muốn hỏi, xin Ngài giải đáp cho.”</p>
 <p class="viet">Phật bảo Điếm-mâu-lưu:</p>
 <p class="viet">“Vậy thì tùy ý ông hỏi.”</p>
-<span class="kinh-cite">SA 303 - T99 0086b25–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa303/vi/tue_sy-thang" target="_blank" rel="noopener">sa303/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 303 - T99 0086b25–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa303/vi/tue_sy-thang" target="_blank" rel="noopener">sa303/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bốn câu hỏi về khổ vui - SA 303 ¶5-16</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo xuất gia ngoại đạo Điếm-mâu-lưu:</p>
 <p class="viet">“Nói rằng khổ, lạc chẳng phải tự, chẳng phải người khác, vô nhân tạo, điều này Ta không ký thuyết.”</p>
 <p class="viet">Phật dạy đầy đủ như kinh A-chi-la Ca-diếp ở trên, cho đến Thế Tôn thọ ký cho xuất gia ngoại đạo Điếm-mâu-lưu đầu tiên.</p>
-<span class="kinh-cite">SA 303 - T99 0086c05–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa303/vi/tue_sy-thang" target="_blank" rel="noopener">sa303/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 303 - T99 0086c05–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa303/vi/tue_sy-thang" target="_blank" rel="noopener">sa303/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

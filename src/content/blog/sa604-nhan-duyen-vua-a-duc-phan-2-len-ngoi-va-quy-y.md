@@ -51,7 +51,7 @@ Vua cha sai A-dục đi mà không cho quân cụ:
 <p class="viet">“Chúng tôi không phản Đại vương và vương tử A-dục. Nhưng bọn quan lại làm hại chúng tôi, nên chúng tôi mới trái nghịch với Thánh hóa.”</p>
 <p class="viet">Nhân dân đem các thức cúng dường vương tử; rước vương tử vào thành. Sau khi bình định nước này rồi, lai sai đi chinh phạt nước Khư-sa.</p>
 <p class="viet">Đương thời có hai vị đại lực sĩ giúp vua sửa sang đường sá, dời các đá núi. Lại có chư Thiên đến tuyên lệnh cho nước này rằng: ‘A-dục sẽ làm vua thiên hạ này. Các người chớ nên khởi ý chống đối.’ Quốc vương kia bèn quy hàng. Như thế, chi tiết cho đến, bình định thiên hạ này cho đến bờ biển.</p>
-<span class="kinh-cite">SA 604 - T99 0162c29–0163a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0162c29–0163a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. A-dục lên ngôi
@@ -75,7 +75,7 @@ Vua cha bệnh nặng, các quan chọn A-dục:
 <p class="viet">“Vương tử muốn làm vua, A-dục đang ở cửa Đông, đến đó đánh thắng được ông ấy, tự nhiên được làm vua.”</p>
 <p class="viet">Vương tử Tu-sư-ma vội vàng đi thẳng đến cửa Đông, liền bị rơi xuống hầm lửa mà chết.</p>
 <p class="viet">Bấy giờ, có một đại lực sĩ tên là Bạt-đà-la-do-đà nghe Tu-sư-ma đã chết, ông đâm ra chán đời, đem tất cả quyến thuộc vào trong Phật Pháp xuất gia học đạo, gắng sức tinh tấn, chẳng bao lâu sạch các lậu, thành A-la-hán.</p>
-<span class="kinh-cite">SA 604 - T99 0163a15–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0163a15–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Cơn giận và ngục Kỳ-lê
@@ -115,7 +115,7 @@ Vua cha bệnh nặng, các quan chọn A-dục:
 <p class="viet">“Bây giờ, xin vua một điều. Nếu người nào đã vào đây rồi thì không được ra.”</p>
 <p class="viet">Vua trả lời:</p>
 <p class="viet">“Ta chấp nhận như lời xin của ngươi.”</p>
-<span class="kinh-cite">SA 604 - T99 0163b17–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0163b17–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh không che giấu: một người có quyền mà không biết giữ tâm thì gây ra rất nhiều khổ đau.
@@ -150,7 +150,7 @@ Một Tỳ-kheo lỡ bước vào ngục:
 <p class="viet">Tỳ-kheo nói kệ đáp:</p>
 <p class="viet">Tâm tôi được giải thoát,<br>Vô minh tối tăm lớn.<br>Đoạn trừ các hữu cái,<br>Do giết giặc phiền não.<br>Mặt trời tuệ đã hiện,<br>Soi sáng tâm ý thức;<br>Rõ ràng thấy sanh tử,<br>Khởi lòng thương xót người.<br>Tùy thuận tu Chánh pháp,<br>Nay thân thể ta đây;<br>Muốn làm gì mặc ý,<br>Không còn có lẫn tiếc.</p>
 <p class="viet">Lúc bấy giờ, tên hung ác kia bắt Tỳ-kheo bỏ vào trong vạc dầu sắt, lấy củi đun vào nhưng lửa không cháy. Dù có cháy nhưng chẳng nóng. Tên ấy thấy lửa không cháy, liền đánh đập người bị sai, rồi tự đốt lửa. Lửa bỗng cháy bừng dữ dội. Thật khá lâu, nó mở nắp vạc sắt; thấy Tỳ-kheo ấy giữa vạc dầu sôi ngồi trên hoa sen. Tên hung ác vô cùng ngạc nhiên, lạ lùng, liền đến tâu với Quốc vương. Nhà vua vội vàng sai thắng xe ngựa, dẫn theo đám đông vô số người, đến xem Tỳ-kheo. Tỳ-kheo biết đã đến lúc có thể điều phục vua, liền phóng thân lên hư không như con chim nhạn chúa, phô bày các thứ biến hóa. Như kệ sau đây:</p>
-<span class="kinh-cite">SA 604 - T99 0163c24–0164b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0163c24–0164b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Vua sám hối, quy y
@@ -175,7 +175,7 @@ Vua đến xem và hỏi Tỳ-kheo:
 <p class="viet">Và vua nói kệ:</p>
 <p class="viet">Tôi nay quy y Phật,<br>Pháp thắng diệu vô thượng;<br>Chúng Tỳ-kheo tôn kính;<br>Nay tôi trọn quy mạng.<br>Nay tôi phải dũng mãnh,<br>Vâng lời Thế Tôn dạy;<br>Nơi Diêm-phù-đề này,<br>Dựng khắp các tháp Phật.<br>Cúng dường đủ các thứ,<br>Treo lụa và tràng phan;<br>Trang nghiêm tháp Thế Tôn,<br>Tráng lệ đời ít có.</p>
 <p class="viet">Tỳ-kheo độ A-dục xong, liền nương nơi hư không mà hóa. Nhà vua từ ngục mà ra, tên đao phủ tâu vua:</p>
-<span class="kinh-cite">SA 604 - T99 0164b25–0165a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0164b25–0165a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. Ra khỏi ngục
@@ -195,7 +195,7 @@ Khép lại phần 2:
 <p class="viet">“Chính tôi.”</p>
 <p class="viet">“Nếu như vậy, thì ngươi đáng chết trước.”</p>
 <p class="viet">Vua ra lệnh đem tên hung ác này bỏ vào nhà có bôi keo, lấy lửa đốt cháy. Rồi ra lệnh phá hoại địa ngục này, ban sự không sợ hãi cho chúng sanh.</p>
-<span class="kinh-cite">SA 604 - T99 0165a08–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 604 - T99 0165a08–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa604/vi/tue_sy-thang" target="_blank" rel="noopener">sa604/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 

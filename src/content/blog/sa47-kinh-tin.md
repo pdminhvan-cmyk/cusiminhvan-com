@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Thiện nam có lòng tin, cần suy nghĩ như vầy: ‘Ta nên thuận theo pháp. Ta hãy an trụ với sự tu tập, tu tập nhiều, về yểm ly đối với sắc; an trụ với sự tu tập, tu tập nhiều, về yểm ly đối với thọ, tưởng, hành, thức.’ Thiện nam tử có lòng tin bèn an trụ với sự tu tập, tu tập nhiều, về yểm ly đối với sắc; an trụ với sự tu tập tu tập nhiều, về yểm ly đối với thọ, tưởng, hành, thức, nên đối với sắc được yểm ly; đối với thọ, tưởng, hành, thức được yểm ly. Do yểm ly mà ly dục, giải thoát, giải thoát tri kiến, biết rằng ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 47 - T99 0012a10–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa47/vi/tue_sy-thang" target="_blank" rel="noopener">sa47/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 47 - T99 0012a10–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa47/vi/tue_sy-thang" target="_blank" rel="noopener">sa47/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 47 - T99 0012a16–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa47/vi/tue_sy-thang" target="_blank" rel="noopener">sa47/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 47 - T99 0012a16–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa47/vi/tue_sy-thang" target="_blank" rel="noopener">sa47/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

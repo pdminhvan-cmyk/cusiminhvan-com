@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay, bạch Thế Tôn! Cúi xin vì con mà nói pháp. Con nghe pháp rồi, sẽ một mình ở chỗ vắng, chuyên cần tinh tấn tư duy, sống không buông lung,… cho đến: tự biết không còn tái sanh đời sau nữa.”</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Lành thay! Lành thay! Lộc Nữu có thể hỏi Như Lai nghĩa như vậy. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.”</p>
-<span class="kinh-cite">SA 310 - T99 0089a13–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa310/vi/tue_sy-thang" target="_blank" rel="noopener">sa310/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 310 - T99 0089a13–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa310/vi/tue_sy-thang" target="_blank" rel="noopener">sa310/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hoan hỷ tập khởi thì khổ tập khởi - SA 310 ¶4-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Lộc Nữu:</p>
 <p class="viet">“Nếu có Tỳ-kheo mắt thấy sắc vừa ý, đáng yêu, đáng vui, đáng nhớ, trưởng dưỡng dục vọng, Tỳ-kheo này thấy rồi, hỷ lạc, tán thán, hệ lụy. Do hỷ lạc, tán thán, hệ lụy, nên hoan hỷ tập khởi. Do hoan hỷ tập khởi nên khổ tập khởi. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.</p>
 <p class="viet">“Này Lộc Nữu, nếu có Tỳ-kheo nào, mắt thấy sắc vừa ý, đáng yêu, đáng vui, đáng nhớ, trưởng dưỡng dục vọng, Tỳ-kheo này thấy rồi, không hỷ lạc, không tán thán, không hệ lụy. Do không hỷ lạc, không tán thán, không hệ lụy, nên hoan hỷ không tập khởi. Do hoan hỷ không tập khởi nên diệt tận khổ. Các pháp tai, mũi, lưỡi, thân, ý… pháp lại cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 310 - T99 0089a17–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa310/vi/tue_sy-thang" target="_blank" rel="noopener">sa310/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 310 - T99 0089a17–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa310/vi/tue_sy-thang" target="_blank" rel="noopener">sa310/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả lộc nữu văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ. Nhĩ thời, tôn giả lộc nữu văn Phật thuyết pháp giáo giới dĩ, độc nhất tĩnh xử, chuyên tinh tư duy, bất phóng dật trú, nãi chí đắc A-la-hán, tâm thiện giải thoát.</p>
 <p class="viet">Tôn giả Lộc Nữu sau khi nghe Phật dạy, hoan hỷ tùy hỷ, làm lễ lui ra.</p>
 <p class="viet">Bấy giờ, Tôn giả Lộc Nữu nghe Phật giáo giới xong, một mình ở chỗ vắng, chuyên tinh tư duy, sống không buông lung, cho đến đắc quả A-la-hán, tâm khéo giải thoát.</p>
-<span class="kinh-cite">SA 310 - T99 0089a25–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa310/vi/tue_sy-thang" target="_blank" rel="noopener">sa310/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 310 - T99 0089a25–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa310/vi/tue_sy-thang" target="_blank" rel="noopener">sa310/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

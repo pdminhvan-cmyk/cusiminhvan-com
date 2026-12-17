@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Khi bất tín thì đi cùng giới bất tín. Khi phạm giới thì đi cùng giới phạm giới. Khi không tàm không quý thì đi cùng giới không tàm không quý. Khi có lòng tín thì đi cùng giới có tín. Khi trì giới thì đi cùng giới trì giới. Khi tâm có tàm có quý thì đi cùng giới có tàm có quý. Cho nên, Tỳ-kheo, phải khéo phân biệt các giới loại sai biệt.”</p>
-<span class="kinh-cite">SA 450 - T99 0115c16–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa450/vi/tue_sy-thang" target="_blank" rel="noopener">sa450/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 450 - T99 0115c16–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa450/vi/tue_sy-thang" target="_blank" rel="noopener">sa450/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như tín, bất tín. Như thị tinh tiến, bất tinh tiến, thất niệm, bất thất niệm, chánh thọ, bất chánh thọ, đa văn, thiểu văn, khan giả, thí giả, ác tuệ, thiện tuệ, nan dưỡng, dịch dưỡng, nan mãn, dịch mãn, đa dục, thiểu dục, tri túc, bất tri túc, nhiếp thọ, bất nhiếp thọ giới câu, như thướng kinh. Như thị quảng thuyết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như tín hay bất tín. Cũng vậy: tinh tấn hay không tinh tấn, thất niệm hay không thất niệm, chánh thọ hay không chánh thọ, đa văn hay thiểu văn, xan lẫn hay bố thí, ác tuệ hay thiện tuệ, khó nuôi hay dễ nuôi, khó thỏa mãn hay dễ thỏa mãn, ham muốn nhiều hay ham muốn ít, biết đủ hay không biết đủ, điều phục hay không điều phục, tất cả đều đi cùng giới đó. Như kinh trên đã nói đầy đủ.</p>
-<span class="kinh-cite">SA 450 - T99 0115c21–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa450/vi/tue_sy-thang" target="_blank" rel="noopener">sa450/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 450 - T99 0115c21–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa450/vi/tue_sy-thang" target="_blank" rel="noopener">sa450/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

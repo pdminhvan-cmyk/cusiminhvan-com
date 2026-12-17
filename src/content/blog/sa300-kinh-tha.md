@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Cù-đàm, thế nào, tự mình làm và tự mình cảm thọ chăng?”</p>
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Ta nói điều này không khẳng định. Tự mình làm và tự mình cảm thọ, điều này không được khẳng định.”</p>
-<span class="kinh-cite">SA 300 - T99 0085c04–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 300 - T99 0085c04–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người khác làm người khác chịu? - SA 300 ¶4-5</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Cù-đàm, người khác làm và người khác cảm thọ chăng?”</p>
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Người khác làm và người khác cảm thọ; điều này không khẳng định.”</p>
-<span class="kinh-cite">SA 300 - T99 0085c07–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 300 - T99 0085c07–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Trung đạo: duyên khởi - SA 300 ¶6-7</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi hỏi, tự mình làm và tự mình cảm thọ chăng? Ngài đáp không khẳng định. Tôi hỏi, người khác làm và người khác cảm thọ chăng? Ngài đáp không khẳng định, nghĩa này như thế nào?”</p>
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Nếu tự mình làm và tự mình cảm thọ thì sẽ rơi vào thường kiến. Nếu người khác làm và người khác cảm thọ thì sẽ rơi vào đoạn kiến. Thuyết nghĩa, thuyết pháp là lìa hai bên này, Ta thuyết pháp ở nơi Trung đạo. Tức là nói rằng: ‘Cái này có nên cái kia có, cái này khởi nên cái kia khởi, duyên vô minh nên có hành… cho đến thuần một khối khổ lớn tụ tập. Nếu vô minh diệt thì hành diệt, cho đến việc thuần một khối khổ lớn bị diệt.’”</p>
-<span class="kinh-cite">SA 300 - T99 0085c08–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 300 - T99 0085c08–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，彼婆羅門歡喜隨喜，從座起去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, bỉ Bà-la-môn hoan hỷ tùy hỷ, tòng tọa khởi khứ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 300 - T99 0085c15–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 300 - T99 0085c15–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa300/vi/tue_sy-thang" target="_blank" rel="noopener">sa300/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

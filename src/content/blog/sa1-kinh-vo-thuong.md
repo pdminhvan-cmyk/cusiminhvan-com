@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Các ông hãy quán sát sắc là vô thường. Quán sát như vậy gọi là quán sát chân chánh. Khi đã quán sát chân chánh thì sẽ sanh ra nhàm tởm. Khi đã nhàm tởm thì dứt sạch hỷ tham. Sự dứt sạch hỷ tham được gọi là tâm giải thoát.</p>
-<span class="kinh-cite">SA 1 - T99 0001a06–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1 - T99 0001a06–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ, tưởng, hành, thức cũng vậy - SA 1 ¶3</div><div class="kinh-body">
 <p class="han">「如是觀受、想、行、識無常。如是觀者，則為正觀。正觀者，則生厭離；厭離者，喜貪盡；喜貪盡者，說心解脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị quán thọ, tưởng, hành, thức vô thường. Như thị quán giả, tắc vi chánh quán. Chánh quán giả, tắc sanh yếm ly; yếm ly giả, hỷ tham tận; hỷ tham tận giả, thuyết tâm giải thoát.</p>
 <p class="viet">“Cũng vậy, các ông hãy quán sát thọ, tưởng, hành, thức là vô thường. Quán sát như vậy gọi là quán sát chân chánh. Khi đã quán sát chân chánh thì sẽ sanh ra nhàm tởm. Khi đã nhàm tởm thì dứt sạch hỷ tham. Sự dứt sạch hỷ tham được gọi là tâm giải thoát.</p>
-<span class="kinh-cite">SA 1 - T99 0001a09–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1 - T99 0001a09–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm giải thoát có thể tự chứng - SA 1 ¶4-5</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Tâm giải thoát giả, nhược dục tự chứng, tắc năng tự chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’ “Như quán vô thường, khổ, không, phi ngã diệc phục như thị.”</p>
 <p class="viet">“Như vậy, Tỳ-kheo, nếu muốn tự chứng tâm giải thoát này thì có thể tự chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong và tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Cũng như quán sát vô thường, quán sát khổ, không, phi ngã cũng vậy.”</p>
-<span class="kinh-cite">SA 1 - T99 0001a12–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1 - T99 0001a12–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1 - T99 0001a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1 - T99 0001a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1/vi/tue_sy-thang" target="_blank" rel="noopener">sa1/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

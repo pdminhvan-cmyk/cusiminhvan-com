@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không. Vì sao? Vì những vật này chẳng phải ta, chẳng phải của ta.”</p>
-<span class="kinh-cite">SA 274 - T99 0073a03–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 274 - T99 0073a03–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xả bỏ cái không phải của mình - SA 274 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Sở dĩ giả hà? Bỉ diệc phi ngã, phi ngã sở cố, nhữ chư Tỳ-kheo diệc phục như thị. Ư phi sở hữu vật đương tận khí xả, khí xả bỉ pháp dĩ, trường dạ an lạc. Hà đẳng vi phi nhữ sở hữu? Vị nhãn, nhãn phi nhữ sở hữu, bỉ ưng khí xả, xả bỉ pháp dĩ, trường dạ an lạc. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị. Vân hà? Tỳ-kheo! Nhãn thị thường da? Vi phi thường da?”</p>
 <p class="viet">“Tỳ-kheo, các ông cũng lại như vậy, đối với vật không phải của mình, phải xả bỏ hết; khi đã xả bỏ những pháp này rồi, thì được an vui lâu dài. Những gì không phải sở hữu của các ông? Mắt, không phải của các ông, nên xả bỏ; khi đã xả bỏ rồi, thì được an vui lâu dài. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
 <p class="viet">“Thế nào, Tỳ-kheo, mắt là thường hay là vô thường?”</p>
-<span class="kinh-cite">SA 274 - T99 0073a07–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 274 - T99 0073a07–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vô thường, khổ - SA 274 ¶4</div><div class="kinh-body">
@@ -59,14 +59,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu là vô thường thì khổ phải không?”</p>
 <p class="viet">“Bạch Thế Tôn, là khổ.”</p>
 <p class="viet">Phật lại hỏi:</p>
-<span class="kinh-cite">SA 274 - T99 0073a12–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 274 - T99 0073a12–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán sáu nhập xứ, không chấp thủ - SA 274 ¶5</div><div class="kinh-body">
 <p class="han">「耳、鼻、舌、身、意亦復如是。多聞聖弟子於此六入處觀察非我、非我所，觀察已，於諸世間都無所取，無所取故無所著，無所著故自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị. Đa văn thánh đệ tử ư thử lục nhập xử quán sát phi ngã, phi ngã sở, quán sát dĩ, ư chư thế gian đô vô sở thủ, vô sở thủ cố vô sở trước, vô sở trước cố tự giác Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Nếu vô thường là khổ, là pháp biến dịch, vậy đa văn Thánh đệ tử đối với sáu nhập xứ này, nên quán sát chẳng phải ta, chẳng phải của ta. Khi quán sát rồi, đối với các pháp thế gian không chấp thủ. Vì không chấp thủ nên không đắm trước, do không đắm trước nên tự mình giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 274 - T99 0073a16–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 274 - T99 0073a16–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 274 - T99 0073a20–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 274 - T99 0073a20–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa274/vi/tue_sy-thang" target="_blank" rel="noopener">sa274/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

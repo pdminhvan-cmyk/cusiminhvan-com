@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Khi ấy, có thị giả là Tỳ-kheo La-đà.</p>
 <p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
 <p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần tất cả chúng đều là ma, tạo tác của ma. Và đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 125 - T99 0040c07–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 125 - T99 0040c07–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp: vô thường, khổ, không phải ngã - SA 125 ¶3-4</div><div class="kinh-body">
@@ -57,14 +57,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 125 - T99 0040c10–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 125 - T99 0040c10–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nhàm chán nên giải thoát - SA 125 ¶5</div><div class="kinh-body">
 <p class="han">「是故，羅陀！多聞聖弟子於色生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thị cố, la đà! Đa văn thánh đệ tử ư sắc sanh yếm, yếm cố bất lạc, bất lạc cố giải thoát, giải thoát tri kiến: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Vì vậy, này La-đà, đa văn Thánh đệ tử, đối với sắc nên sanh tâm nhàm chán. Vì đã nhàm chán nên không thích, vì đã không thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 125 - T99 0040c17–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 125 - T99 0040c17–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Kinh thứ ba cũng như vậy, nhưng có chỗ khác là:</p>
 <p class="viet">Phật bảo La-đà: Đa văn Thánh đệ tử ở nơi năm thọ ấm này mà quán sát là chẳng phải ngã, chẳng phải ngã sở. Khi đã quán sát, thì đối với các pháp trên thế gian đều không có gì để mà chấp giữ. Vì không có gì để chấp giữ nên không dính mắc, vì không dính mắc nên tự giác ngộ Niết-bàn: “Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 125 - T99 0040c20–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 125 - T99 0040c20–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

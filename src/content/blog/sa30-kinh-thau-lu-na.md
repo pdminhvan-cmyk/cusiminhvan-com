@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất ở trong núi Kỳ-xà-quật.</p>
 <p class="viet">Lúc ấy có con của một trưởng giả tên là Thâu-lũ-na, hằng ngày du hành đến núi Kỳ-xà-quật và ghé chỗ Tôn giả Xá-lợi-phất, sau khi chào đón thăm hỏi rồi, ngồi qua một bên, nói với Tôn giả Xá-lợi-phất rằng:</p>
-<span class="kinh-cite">SA 30 - T99 0006a25–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 30 - T99 0006a25–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ta hơn, ta bằng, ta kém - SA 30 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược sa-môn, Bà-la-môn ư vô thường sắc, bất an ẩn sắc, biến dịch ngôn: ‘Ngã thắng, ngã đẳng, ngã liệt.’ Hà sở kế nhi bất kiến chân thực? Ư vô thường, biến dịch, bất an ẩn thọ, tưởng, hành, thức ngôn: ‘Ngã thắng, ngã đẳng, ngã liệt.’ Hà sở kế nhi bất kiến chân thực?”</p>
 <p class="viet">“Có một số Sa-môn, Bà-la-môn đối với sắc vốn vô thường, biến dịch, không an ổn mà nói rằng, ‘Ta hơn, ta bằng, ta kém.’ Tại sao số Sa-môn, Bà-la-môn này lại có ý tưởng như vậy, mà không thấy cái chân thật? Cũng vậy, một số Sa-môn, Bà-la-môn đối với thọ, tưởng, hành, thức vốn vô thường, biến dịch, không an ổn, mà nói là: ‘Ta hơn, ta bằng, ta kém.’ Tại sao số Sa-môn, Bà-la-môn này lại có ý tưởng như vậy, mà không thấy cái chân thật?</p>
 <p class="viet">“Có một số Sa-môn, Bà-la-môn đối với sắc vốn vô thường, không an ổn, biến dịch mà nói rằng, ‘Ta hơn, ta bằng, ta kém.’ Vậy, do quan điểm gì mà họ không thấy cái chân thật? Cũng vậy đối với thọ, tưởng, hành, thức vốn vô thường, biến dịch, không an ổn, mà nói rằng, ‘Ta hơn, ta bằng, ta kém.’ Vậy, do quan điểm gì mà họ không thấy cái chân thật? Này Thâu-lũ-na, ý ông thế nào? Sắc là thường hay vô thường?”</p>
-<span class="kinh-cite">SA 30 - T99 0006b04–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 30 - T99 0006b04–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp về năm uẩn - SA 30 ¶5-9</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Thâu-lũ-na, thức nếu là vô thường là khổ, thì chúng là pháp biến dịch. Ý ông thế nào, Thánh đệ tử có nên ở trong đó thấy rằng thức là ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Không.”</p>
-<span class="kinh-cite">SA 30 - T99 0006b07–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 30 - T99 0006b07–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm uẩn ba thời đều chẳng phải ngã - SA 30 ¶10-12</div><div class="kinh-body">
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Thâu-lũ-na, nên biết rằng, sắc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những sắc ấy đều không phải là ngã, không phải khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
 <p class="viet">“Này Thâu-lũ-na, cũng vậy, đối với thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ ấy không phải là ngã, không phải khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
 <p class="viet">“Này Thâu-lũ-na, đối với sắc, thọ, tưởng, hành, thức sanh tâm yểm ly, ly dục, giải thoát, giải thoát tri kiến, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 30 - T99 0006b15–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 30 - T99 0006b15–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thâu-lũ-na đắc pháp nhãn, quy y - SA 30 ¶13-15</div><div class="kinh-body">
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi Tôn giả Xá-lợi-phất nói kinh này xong, Thâu-lũ-na, con trưởng giả, xa lìa được trần cấu, được mắt pháp thanh tịnh. Bấy giờ, Thâu-lũ-na, con trưởng giả, thấy pháp, chứng đắc pháp, không do từ ai khác, ở trong chánh pháp được vô sở úy, từ nơi chỗ ngồi đứng dậy, trịch áo vai bên phải, quỳ gối chắp tay, bạch Tôn giả Xá-lợi-phất rằng:</p>
 <p class="viet">“Nay, con đã được độ. Từ hôm nay con xin quy y Phật, quy y Pháp, quy y Tăng, làm Ưu-bà-tắc. Từ hôm nay cho đến suốt đời con luôn thanh tịnh quy y Tam bảo.”</p>
 <p class="viet">Khi Thâu-lũ-na con trưởng giả đã được nghe những gì Tôn giả Xá-lợi-phất dạy rồi, phấn khởi vui mừng, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 30 - T99 0006b24–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 30 - T99 0006b24–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

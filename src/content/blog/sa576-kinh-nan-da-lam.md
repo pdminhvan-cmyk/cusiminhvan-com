@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có một Thiên tử dung nhan tuyệt diệu, vào cuối đêm, đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, thân tỏa hào quang chiếu sáng khắp rừng Kỳ-đà, vườn Cấp cô độc. Vị Thiên tử kia nói kệ bạch Phật:</p>
 <p class="viet">Chẳng ở rừng Nan-đà,<br>Trọn chẳng được khoái lạc;<br>Trong cung trời Đao-lợi,<br>Được danh xưng Thiên đế.</p>
-<span class="kinh-cite">SA 576 - T99 0153c05–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 576 - T99 0153c05–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tất cả hành vô thường - SA 576 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Trẻ con, ngươi nào biết,<br>Điều A-la-hán nói:<br>Tất cả hành vô thường,<br>Đấy là pháp sanh-diệt.</p>
 <p class="viet">Đã sanh rồi lại diệt,<br>Tịch diệt cả là vui.</p>
-<span class="kinh-cite">SA 576 - T99 0153c10–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 576 - T99 0153c10–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 576 ¶5</div><div class="kinh-body">
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Bấy giờ, Thiên tử này lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chứng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt đời ân ái.</p>
-<span class="kinh-cite">SA 576 - T99 0153c14–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 576 - T99 0153c14–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này sau khi nghe Phật dạy xong, tùy hỷ hoan hỷ, cúi đầu lễ dưới chân Phật rồi liền biến mất.</p>
-<span class="kinh-cite">SA 576 - T99 0153c17–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 576 - T99 0153c17–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa576/vi/tue_sy-thang" target="_blank" rel="noopener">sa576/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

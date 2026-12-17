@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Chúng sanh, đối với sanh tử vô thỉ, vì bị vô minh che khuất, ái kết buộc ràng, luân hồi trong lâu dài, mà không biết được biên tế tối sơ của khổ.</p>
 <p class="viet">“Này các Tỳ-kheo, giống như con chó bị dây cột vào trụ. Dây trói không đứt, nó xoay chuyển quanh cây trụ, khi đứng, khi nằm, không rời khỏi trụ. Cũng vậy, chúng sanh phàm phu ngu muội, đối với sắc không lìa tham dục, không xa lìa ái, không lìa niệm, không xa lìa khát, luân hồi theo sắc, chuyển xoay theo sắc, khi đứng, khi ngồi, không rời khỏi sắc. Đối với thọ, tưởng, hành, thức cũng vậy, theo thọ, tưởng, hành, thức chuyển xoay, khi đứng, khi nằm không rời khỏi thức.</p>
-<span class="kinh-cite">SA 267 - T99 0069c03–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 267 - T99 0069c03–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hãy khéo quán sát tâm - SA 267 ¶4-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Đương thiện tư duy quán sát ư tâm. Sở dĩ giả hà? Trường dạ tâm vi tham dục sử nhiễm, sân huệ, ngu si sử nhiễm cố. Tỳ-kheo! Tâm não cố chúng sanh não, tâm tịnh cố chúng sanh tịnh. Tỳ-kheo! Ngã bất kiến nhất sắc chủng chủng như ban sắc điểu, tâm phục quá thị. Sở dĩ giả hà? Bỉ súc sanh tâm chủng chủng cố, sắc chủng chủng. “Thị cố, Tỳ-kheo! Đương thiện tư duy quán sát ư tâm. Chư Tỳ-kheo! Trường dạ tâm tham dục sở nhiễm, sân huệ, ngu si sở nhiễm, tâm não cố chúng sanh não, tâm tịnh cố chúng sanh tịnh. Tỳ-kheo đương tri, nhữ kiến ta lan na điểu chủng chủng tạp sắc bất?”</p>
 <p class="viet">“Này các Tỳ-kheo, hãy khéo quán sát tư duy tâm. Vì sao? Vì trong lâu đời tâm bị tham dục làm nhiễm ô, bị sân nhuế, ngu si làm nhiễm uế. Này các Tỳ-kheo, vì tâm não nên chúng sanh não; vì tâm thanh tịnh nên chúng sanh thanh tịnh.</p>
 <p class="viet">“Này các Tỳ-kheo, Ta không thấy có một sắc mà đa dạng như chim có sắc đốm, tâm mình lại còn hơn thế nữa. Vì sao? Tâm chúng sanh kia đa dạng, nên sắc cũng đa dạng. Cho nên này Tỳ-kheo, hãy tư duy quán sát rõ tâm mình. Này các Tỳ-kheo, trong lâu đời tâm bị tham dục làm nhiễm ô, bị sân nhuế, ngu si làm nhiễm uế. Này các Tỳ-kheo, vì tâm não nên chúng sanh não; vì tâm thanh tịnh nên chúng sanh thanh tịnh.</p>
-<span class="kinh-cite">SA 267 - T99 0069c10–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 267 - T99 0069c10–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chim Ta-lan-na nhiều màu - SA 267 ¶6-7</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế Tôn, đã từng thấy.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Này các Tỳ-kheo, như loài chim Ta-lan-na có nhiều màu sắc, Ta nói tâm của chúng cũng có nhiều như vậy. Vì sao? Vì tâm của chim Ta-lan-na đa dạng, nên màu sắc đa dạng. Cho nên này Tỳ-kheo, hãy tư duy quán sát rõ tâm mình. Này các Tỳ-kheo, trong lâu đời tâm bị tham dục làm nhiễm ô, bị sân nhuế, ngu si làm nhiễm uế. Này các Tỳ-kheo, vì tâm não nên chúng sanh não; vì tâm thanh tịnh nên chúng sanh thanh tịnh.</p>
-<span class="kinh-cite">SA 267 - T99 0069c18–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 267 - T99 0069c18–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như thợ vẽ vẽ nên các hình - SA 267 ¶8-10</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Giống như người thợ vẽ, hay học trò của người thợ vẽ, khéo dọn sạch đất, rồi dùng các thứ màu, theo ý mình vẽ nên các loại hình tượng khác nhau.</p>
 <p class="viet">“Cũng vậy Tỳ-kheo, chúng sanh phàm phu ngu si, không biết như thật về sắc, về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Không biết như thật về sắc nên thích thú đắm nhiễm sắc. Vì thích thú đắm nhiễm sắc, nên lại sanh ra các sắc vị lai. Cũng vậy, phàm phu ngu si, không biết như thật về thọ, tưởng, hành, thức; về sự tập khởi của thức, về sự diệt tận của thức, về vị ngọt của thức, về sự tai hại của thức, về sự xuất ly của thức. Không biết như thật nên thích thú đắm nhiễm thức. Thích thú đắm nhiễm thức, nên lại sanh ra các thức vị lai. Vì sắc, thọ, tưởng, hành, thức vị lai sẽ sanh nên đối với sắc không giải thoát; đối với thọ, tưởng, hành, thức cũng không giải thoát. Ta nói người này không giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.</p>
 <p class="viet">“Có đa văn Thánh đệ tử biết như thật về sắc, về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Biết như thật rồi nên không đắm nhiễm sắc. Không đắm nhiễm nên không sanh ra sắc vị lai. Biết như thật về thọ, tưởng, hành, thức; về sự tập khởi của thức, về sự diệt tận của thức, về vị ngọt của thức, về sự tai hại của thức, về sự xuất ly của thức. Biết như thật nên không nhiễm đắm thức, vì không đắm nhiễm nên không sanh ra các thức vị lai. Không thích nhiễm sắc, thọ, tưởng, hành, thức nên đối với sắc sẽ được giải thoát và đối với thọ, tưởng, hành, thức cũng sẽ được giải thoát. Ta nói những người này sẽ giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.”</p>
-<span class="kinh-cite">SA 267 - T99 0069c23–0070a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 267 - T99 0069c23–0070a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，時諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, thời chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 267 - T99 0070a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 267 - T99 0070a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa267/vi/tue_sy-thang" target="_blank" rel="noopener">sa267/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

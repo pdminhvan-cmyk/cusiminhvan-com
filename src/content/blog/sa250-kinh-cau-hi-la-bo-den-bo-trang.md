@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi có điều muốn hỏi, Nhân giả có rảnh để giải đáp cho chăng?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất trả lời:</p>
 <p class="viet">“Tùy theo những gì Nhân giả hỏi, nếu tôi biết, tôi sẽ trả lời.”</p>
-<span class="kinh-cite">SA 250 - T99 0060a23–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 250 - T99 0060a23–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mắt buộc sắc hay sắc buộc mắt? - SA 250 ¶6-9</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, thế nào, mắt kết buộc sắc, hay sắc kết buộc mắt? Tai và âm thanh, mũi và mùi, lưỡi và vị, thân và xúc, ý và pháp; ý kết buộc pháp hay pháp kết kết buộc ý?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất trả lời Tôn giả Ma-ha Câu-hi-la:</p>
 <p class="viet">“Chẳng phải mắt kết buộc sắc, cũng chẳng phải sắc kết buộc mắt, cho đến, chẳng phải ý kết buộc pháp, cũng chẳng phải pháp kết buộc ý. Tôn giả Ma-ha Câu-hi-la, ở giữa hai cái đó, cái gì là dục tham thì cái đó là kết buộc.</p>
-<span class="kinh-cite">SA 250 - T99 0060a28–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 250 - T99 0060a28–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ bò đen bò trắng - SA 250 ¶10-11</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả Ma-ha Câu-hi-la, giống như hai con bò, một đen một trắng, cùng bị buộc vào một cái ách. Có người hỏi, ‘Bò đen buộc bò trắng hay bò trắng buộc bò đen?’ Hỏi như vậy có đúng không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Không, Tôn giả Xá-lợi-phất, chẳng phải bò đen buộc bò trắng, cũng chẳng phải bò trắng buộc bò đen. Nhưng ở đây, hoặc là cái ách, hay là dây buộc cổ, là cái kết buộc chúng.”</p>
-<span class="kinh-cite">SA 250 - T99 0060b08–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 250 - T99 0060b08–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dục tham mới là cái buộc - SA 250 ¶12</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, tôn giả ma ha câu hy la! Phi nhãn hệ sắc, phi sắc hệ nhãn, nãi chí phi ý hệ pháp, phi pháp hệ ý, trung gian dục tham, thị kỳ hệ dã. “Tôn giả ma ha câu hy la! Nhược nhãn hệ sắc, nhược sắc hệ nhãn, nãi chí nhược ý hệ pháp, nhược pháp hệ ý, Thế Tôn bất giáo nhân kiến lập phạm hạnh, đắc tận khổ biên, dĩ phi nhãn hệ sắc, phi sắc hệ nhãn, nãi chí phi ý hệ pháp, phi pháp hệ ý, cố Thế Tôn giáo nhân kiến lập phạm hạnh, đắc tận khổ biên. “Tôn giả ma ha câu hy la! Thế Tôn nhãn kiến sắc nhược hảo, nhược ác, bất khởi dục tham, kỳ dư chúng sanh nhãn nhược kiến sắc nhược hảo, nhược ác, tắc khởi dục tham, thị cố Thế Tôn thuyết đương đoạn dục tham, tắc tâm giải thoát, nãi chí ý, pháp diệc phục như thị.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói:</p>
 <p class="viet">“Cũng vậy, Tôn giả Ma-ha Câu-hi-la, chẳng phải mắt kết buộc sắc, cũng chẳng phải sắc kết buộc mắt, cho đến, chẳng phải ý kết buộc pháp, cũng chẳng phải pháp kết buộc ý. Ở đây dục tham kết buộc chúng. Thưa Tôn giả Ma-ha Câu-hi-la, nếu mắt kết buộc sắc, hay nếu sắc kết buộc mắt và cho đến, nếu ý kết buộc pháp, hay nếu pháp kết buộc ý, thì Thế Tôn đã không dạy người kiến lập phạm hạnh để đoạn tận khổ. Vì chẳng phải mắt kết buộc sắc, cũng chẳng phải sắc kết buộc mắt và cho đến, chẳng phải ý kết buộc pháp, cũng chẳng phải pháp kết buộc ý, nên Đức Thế Tôn dạy người kiến lập phạm hạnh để đoạn tận khổ. Thưa Tôn giả Ma-ha Câu-hi-la, Thế Tôn khi mắt thấy sắc hoặc tốt, hoặc xấu, không khởi dục tham; còn những chúng sanh khác khi mắt thấy sắc hoặc tốt, hoặc xấu thì khởi dục tham. Cho nên Đức Thế Tôn nói hãy đoạn tận dục tham, thì tâm được giải thoát. Cho đến, ý và pháp lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 250 - T99 0060b10–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 250 - T99 0060b10–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士展轉隨喜，各還本處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ triển chuyển tùy hỷ, các hoàn bản xử.</p>
 <p class="viet">Bấy giờ, hai vị Chánh sĩ đều hoan hỷ, mỗi người trở về chỗ của mình.</p>
-<span class="kinh-cite">SA 250 - T99 0060b20–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 250 - T99 0060b20–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa250/vi/tue_sy-thang" target="_blank" rel="noopener">sa250/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Niệm xứ. Những gì là bốn? Đó là, niệm xứ quán thân trên thân; niệm xứ quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 605 - T99 0170c28–0171a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa605/vi/tue_sy-thang" target="_blank" rel="noopener">sa605/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 605 - T99 0170c28–0171a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa605/vi/tue_sy-thang" target="_blank" rel="noopener">sa605/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA606 - Kinh Niệm Xứ (2) (<span class="han">念處</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có bốn Niệm xứ. Những gì là bốn? Đó là, niệm xứ quán thân trên thân; niệm xứ quán thọ, tâm, pháp trên pháp.</p>
 <p class="viet">“Như vậy, Tỳ-kheo đối với bốn Niệm xứ này, tu tập đầy đủ, tinh cần phương tiện, chánh niệm, chánh tri, cần phải học.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 606 - T99 0171a04–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa606/vi/tue_sy-thang" target="_blank" rel="noopener">sa606/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 606 - T99 0171a04–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa606/vi/tue_sy-thang" target="_blank" rel="noopener">sa606/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA608 - Kinh Cam Lộ (<span class="han">甘露</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào lìa bốn Niệm xứ, là lìa Thánh pháp như thật. Người nào lìa Thánh pháp như thật, là sẽ lìa Thánh đạo. Ai lìa Thánh đạo, là lìa pháp cam lộ. Người nào lìa pháp cam lộ, là không thoát khỏi sanh, lão, bệnh, tử, ưu, bi, khổ, não. Ta nói người này không thoát được khổ. Nếu Tỳ-kheo nào không lìa bốn Niệm xứ, là không lìa Thánh pháp như thật; không lìa Thánh pháp như thật, là không lìa Thánh đạo; không lìa Thánh đạo, là không lìa pháp cam lộ; không lìa pháp cam lộ, là thoát khỏi sanh, lão, bệnh, tử, ưu, bi, khổ, não. Ta nói người này thoát khỏi các khổ.”</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 608 - T99 0171a16–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa608/vi/tue_sy-thang" target="_blank" rel="noopener">sa608/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 608 - T99 0171a16–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa608/vi/tue_sy-thang" target="_blank" rel="noopener">sa608/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chuỗi "lìa" trong kinh đi từ gần đến xa: lìa chánh niệm thì lìa Thánh pháp, lìa đạo, lìa cam lộ. Ngược lại, giữ được sự tỉnh thức hằng ngày là giữ được cửa thoát khổ.

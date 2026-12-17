@@ -39,21 +39,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ nói về sự tập khởi bốn Niệm xứ và sự tiêu thất của bốn Niệm xứ. Hãy lắng nghe, khéo suy nghĩ.”</p>
 <p class="viet">“Thế nào là tập khởi của bốn Niệm xứ? Tiêu thất của bốn Niệm xứ?</p>
-<span class="kinh-cite">SA 609 - T99 0171a27–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 609 - T99 0171a27–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thức ăn và thân, xúc và thọ - SA 609 ¶4</div><div class="kinh-body">
 <p class="han">「如是觸集則受集，觸滅則受沒。如是隨集法觀受住，隨滅法觀受住，隨集滅法觀受住，則無所依住，於諸世間都無所取。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị xúc tập tắc thọ tập, xúc diệt tắc thọ một. Như thị tùy tập pháp quán thọ trú, tùy diệt pháp quán thọ trú, tùy tập diệt pháp quán thọ trú, tắc vô sở y trú, ư chư thế gian đô vô sở thủ.</p>
 <p class="viet">“Thức ăn tập khởi thì thân tập khởi. Thức ăn diệt thì thân tiêu thất. Như vậy, hãy sống tùy quán theo tập khởi của thân, sống tùy quán theo sự diệt tận thân. Sống tùy quán theo tập–diệt của thân là sống với sự không sở y, đối với các thế gian vĩnh viễn không chấp thủ. Cũng vậy, xúc tập khởi thì thọ tập khởi. Xúc diệt thì thọ tiêu thất. Như vậy, hãy sống tùy quán thọ theo tập pháp; sống tùy quán thọ theo diệt pháp. Sống tùy quán thọ theo tập diệt pháp là sống với sự không sở y, đối với tất cả pháp thế gian đều không chấp thủ.</p>
-<span class="kinh-cite">SA 609 - T99 0171b02–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 609 - T99 0171b02–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Danh sắc và tâm - SA 609 ¶5</div><div class="kinh-body">
 <p class="han">「名色集則心集，名色滅則心沒。隨集法觀心住，隨滅法觀心住，隨集滅法觀心住，則無所依住，於諸世間則無所取。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Danh sắc tập tắc tâm tập, danh sắc diệt tắc tâm một. Tùy tập pháp quán tâm trú, tùy diệt pháp quán tâm trú, tùy tập diệt pháp quán tâm trú, tắc vô sở y trú, ư chư thế gian tắc vô sở thủ.</p>
 <p class="viet">“Danh sắc tập khởi thì tâm tập khởi. Danh sắc diệt thì tâm tiêu thất. Hãy sống tùy quán tâm tùy theo tập pháp; sống tùy quán tâm tùy theo diệt pháp. Sống tùy quán tâm tùy theo pháp tập–diệt là sống với sự không sở y, đối với các pháp thế gian thì không còn chấp thủ.</p>
-<span class="kinh-cite">SA 609 - T99 0171b05–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 609 - T99 0171b05–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ức niệm và pháp - SA 609 ¶6-7</div><div class="kinh-body">
@@ -61,7 +61,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ức niệm tập tắc pháp tập, ức niệm diệt tắc pháp một. Tùy tập pháp quán pháp trú, tùy diệt pháp quán pháp trú, tùy tập diệt pháp quán pháp trú, tắc vô sở y trú, ư chư thế gian tắc vô sở thủ. Thị danh tứ niệm xử tập, tứ niệm xử một.”</p>
 <p class="viet">“Ức niệm tập thì pháp tập, ức niệm diệt thì pháp tiêu thất. Hãy sống tùy quán pháp tùy theo tập pháp; sống tùy quán pháp tùy theo diệt pháp. Sống tùy quán pháp tùy theo pháp tập–diệt là sống với sự không sở y, đối với các pháp thế gian thì không còn chấp thủ.</p>
 <p class="viet">“Đó gọi là sự tập khởi bốn Niệm xứ và sự tiêu thất của bốn Niệm xứ.”</p>
-<span class="kinh-cite">SA 609 - T99 0171b08–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 609 - T99 0171b08–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 609 - T99 0171b12–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 609 - T99 0171b12–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa609/vi/tue_sy-thang" target="_blank" rel="noopener">sa609/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu có sanh thì sẽ có trói buộc, nếu không sanh thì sẽ không có trói buộc. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 44 - T99 0011a14–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 44 - T99 0011a14–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phàm phu chấp thủ, tâm biến theo sắc - SA 44 ¶3</div><div class="kinh-body">
 <p class="han">「云何若生則繫著？愚癡無聞凡夫於色集、色滅、色味、色患、色離不如實知故，於色愛喜、讚歎、取著，於色是我、我所而取；取已，彼色若變、若異，心隨變異；心隨變異故，則攝受心住，攝受心住故，則生恐怖、障礙、顧念，以生繫著故。受、想、行、識亦復如是。是名生繫著。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà nhược sanh tắc hệ trước? Ngu si vô văn phàm phu ư sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly bất như thực tri cố, ư sắc ái hỷ, tán thán, thủ trước, ư sắc thị ngã, ngã sở nhi thủ; thủ dĩ, bỉ sắc nhược biến, nhược dị, tâm tùy biến dị; tâm tùy biến dị cố, tắc nhiếp thọ tâm trú, nhiếp thọ tâm trú cố, tắc sanh khủng bố, chướng ngại, cố niệm, dĩ sanh hệ trước cố. Thọ, tưởng, hành, thức diệc phục như thị. Thị danh sanh hệ trước.</p>
 <p class="viet">“Thế nào là nếu có sanh thì sẽ có trói buộc? Phàm phu ngu si vô học, không biết như thật về sự tập khởi của sắc, sự diệt tận của sắc, vị ngọt của sắc, sự tai hại của sắc, sự xuất ly sắc, nên đối với sắc mà ái hỷ, tán thán, thủ trước; ở nơi sắc thấy là ngã, là ngã sở mà chấp thủ. Khi đã chấp thủ rồi, nếu sắc kia biến chuyển hay đổi khác, tâm theo đó mà biến khác. Vì tâm theo đó biến khác, nên nắm giữ tâm mà trụ. Vì nắm giữ tâm trụ nên sanh sợ hãi, chướng ngại, hoài vọng. Vì có sanh nên có sự trói buộc. Đối với thọ, tưởng, hành, thức cũng lại như vậy. Đó gọi là có sanh nên có sự trói buộc.</p>
-<span class="kinh-cite">SA 44 - T99 0011a15–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 44 - T99 0011a15–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử không chấp, không sợ hãi - SA 44 ¶4-5</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà bất sanh bất hệ trước? Đa văn thánh đệ tử sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly như thực tri. Như thực tri cố, bất ái hỷ, tán thán, thủ trước, bất hệ ngã, ngã sở nhi thủ; dĩ bất thủ cố, bỉ sắc nhược biến, nhược dị, tâm bất tùy biến dị; tâm bất tùy biến dị cố, tâm bất hệ trước nhiếp thọ tâm trú; bất nhiếp thọ tâm trú cố, tâm bất khủng bố, chướng ngại, cố niệm, dĩ bất sanh bất trước cố. Thọ, tưởng, hành, thức diệc phục như thị. Thị danh bất sanh bất hệ trước.”</p>
 <p class="viet">“Thế nào là nếu không sanh thì không trói buộc? Đa văn Thánh đệ tử biết như thật về sự tập khởi của sắc, về sự tận diệt của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Vì đã biết như thật, nên không ái hỷ, tán thán, thủ trước; không buộc chặt ngã và ngã sở, mà chấp thủ. Vì không chấp thủ nên sắc kia nếu biến chuyển hay đổi khác, tâm không theo đó mà biến khác. Vì tâm không theo sự biến khác, nên tâm không bị trói buộc, nắm giữ tâm mà trụ. Do không nắm giữ tâm mà trụ, nên tâm không sợ hãi, chướng ngại, hoài vọng; vì không sanh nên không trói buộc vậy. Đó gọi là không sanh, nên không có trói buộc.</p>
 <p class="viet">“Đối với thọ, tưởng, hành, thức cũng lại như vậy. Đó gọi là không sanh, nên không bị trói buộc.”</p>
-<span class="kinh-cite">SA 44 - T99 0011a21–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 44 - T99 0011a21–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 44 - T99 0011a28–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 44 - T99 0011a28–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa44/vi/tue_sy-thang" target="_blank" rel="noopener">sa44/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

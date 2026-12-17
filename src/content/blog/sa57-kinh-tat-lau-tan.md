@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả biết cho, Đức Thế Tôn, không nói với chúng, không bảo thị giả, một thân một mình ra đi du hành.”</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan nói với Tỳ-kheo kia:</p>
 <p class="viet">“Nếu như Đức Thế Tôn, không nói với chúng, không bảo thị giả, một thân một mình ra đi du hành, thì chúng ta không nên đi theo. Vì sao? Vì ngày hôm nay Đức Thế Tôn muốn ít bận rộn để an trụ tịch diệt.”</p>
-<span class="kinh-cite">SA 57 - T99 0013c08–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 57 - T99 0013c08–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan cùng chúng Tỳ-kheo đến hầu Phật - SA 57 ¶6-15</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Tôn giả A-nan cùng số đông Tỳ-kheo chờ qua đêm, sáng sớm đắp y ôm bát vào thành Xá-vệ khất thực. Khất thực xong trở về tinh xá, sắp xếp ngọa cụ, mang y bát, đi về hướng Tây du hành trong nhân gian, rồi quay về hướng Bắc, đến khu rừng có người giữ gìn, tại tụ lạc Ba-đà, thuộc nước Bán-xà.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan cùng số đông Tỳ-kheo sắp xếp y bát, rửa chân xong, đến chỗ Đức Thế Tôn, đầu mặt lạy sát chân Phật, rồi ngồi qua một bên.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn vì số đông Tỳ-kheo nói pháp, khai thị, giáo giới, làm cho lợi ích, làm cho an lạc.</p>
-<span class="kinh-cite">SA 57 - T99 0013c17–0014a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 57 - T99 0013c17–0014a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết thế nào, thấy thế nào để mau lậu tận - SA 57 ¶16-18</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vào lúc ấy, giữa chúng có một Tỳ-kheo nghĩ rằng: “Biết như thế nào, thấy như thế nào để nhanh chóng chứng đắc lậu tận?”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn biết được những ý nghĩ của Tỳ-kheo kia, nên bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu có Tỳ-kheo đang ở trong chỗ ngồi này nghĩ rằng: ‘Biết như thế nào, thấy như thế nào để nhanh chóng chứng đắc lậu tận?’ Ta đã từng nói pháp rằng: ‘Hãy khéo léo quán sát các ấm; đó là bốn Niệm xứ, bốn Chánh cần, bốn Như ý túc, năm Căn, năm Lực, bảy Giác phần, tám Thánh đạo phần.’ Ta đã từng nói những pháp như vậy để quán sát các ấm. Thế mà hiện nay vẫn còn có thiện nam tử, không muốn nỗ lực siêng thực hành, không nỗ lực siêng vui thích, không nỗ lực siêng suy nghĩ, không nỗ lực siêng tin tưởng, mà tự biếng lười, không nỗ lực tăng tiến để diệt tận được các lậu! Lại nữa, nếu có thiện nam tử đối với những gì Ta đã nói, mà quán sát các ấm, nỗ lực siêng ham muốn, nỗ lực siêng vui thích, nỗ lực siêng suy nghĩ, nỗ lực siêng tin tưởng, thì có thể nhanh chóng chứng đắc lậu tận.</p>
-<span class="kinh-cite">SA 57 - T99 0014a02–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 57 - T99 0014a02–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thấy ngã là hành; hành do ái, thọ, xúc - SA 57 ¶19-24</div><div class="kinh-body">
@@ -77,14 +77,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xúc này, cái gì làm nhân, cái gì là tập khởi; cái gì sanh, cái gì chuyển?</p>
 <p class="viet">Xúc này lấy sáu nhập xứ làm nhân, sáu nhập xứ là tập khởi; do sáu nhập xứ sanh, do sáu nhập xứ chuyển.</p>
 <p class="viet">“Sáu nhập xứ này là pháp hữu vi vô thường, là pháp duyên khởi của tâm; xúc thọ, hành thọ này là pháp hữu vi vô thường, là pháp duyên khởi của tâm.</p>
-<span class="kinh-cite">SA 57 - T99 0014a02–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 57 - T99 0014a02–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không lìa ngã mạn thì lại thấy ngã - SA 57 ¶25-26</div><div class="kinh-body">
 <p class="han">爾時，座中有一比丘作是念：「云何知、云何見，疾得漏盡？」爾時，世尊知彼比丘心之所念，告諸比丘：「若有比丘於此座中作是念：『云何知、云何見，疾得漏盡？』者，我已說法言：『當善觀察諸陰，所謂四念處、四正勤、四如意足、五根、五力、七覺分、八聖道分。』我已說如是法，觀察諸陰。而今猶有善男子不勤欲作、不勤樂、不勤念、不勤信，而自慢惰，不能增進得盡諸漏。若復善男子於我所說法，觀察諸陰，勤欲、勤樂、勤念、勤信，彼能疾得盡諸漏。愚癡無聞凡夫於色見是我，若見我者，是名為行。彼行何因？何集？何生？何轉？無明觸生愛，緣愛起彼行。彼愛何因？何集？何生？何轉？彼愛受因、受集、受生、受轉。彼受何因？何集？何生？何轉？彼受觸因、觸集、觸生、觸轉。彼觸何因？何集？何生？何轉？謂彼觸六入處因、六入處集、六入處生、六入處轉。彼六入處無常、有為、心緣起法；彼觸、受、行、愛，亦無常、有為、心緣起法……如是觀者，而見色是我……不見色是我，而見色是我所……不見色是我所，而見色在我……不見色在我，而見我在色……不見我在色，而見受是我……不見受是我，而見受是我所……不見受是我所，而見受在我……不見受在我，而見我在受……不見我在受，而見想是我……不見想是我，而見想是我所……不見想是我所，而見想在我……不見想在我，而見我在想……不見我在想，而見行是我……不見行是我，而見行是我所……不見行是我所，而見行在我……不見行在我，而見我在行……不見我在行，而見識是我……不見識是我，而見識是我所……不見識是我所，而見識在我……不見識在我，而見我在識……不見我在識，復作斷見、壞有見。不作斷見、壞有見，而不離我慢。不離我慢者，而復見我，見我者即是行。彼行何因？何集？何生？何轉？如前所說，乃至我慢。作如是知、如是見者，疾得漏盡。」</p>
 <p class="viet">“Người nào đã quán sát như vậy mà còn thấy sắc là ngã; hay không thấy sắc là ngã mà còn thấy sắc là ngã sở; hay không thấy sắc ngã sở mà còn thấy sắc ở trong ngã; hay không còn thấy sắc ở trong ngã mà thấy ngã ở trong sắc; hay không thấy ngã ở trong sắc mà còn thấy thọ là ngã; hay không thấy thọ là ngã mà còn thấy thọ là ngã sở; hay không thấy thọ là ngã sở mà còn thấy thọ ở trong ngã; hay không thấy thọ ở trong ngã mà còn thấy ngã ở trong thọ; hay không thấy ngã ở trong thọ mà còn thấy tưởng là ngã; hay không còn thấy tưởng là ngã mà còn thấy tưởng là ngã sở; hay không thấy tưởng ngã sở mà còn thấy tưởng ở trong ngã; hay không thấy tưởng ở trong ngã mà còn thấy ngã ở trong tưởng; hay không thấy ngã ở trong tưởng mà còn thấy hành là ngã; hay không thấy hành là ngã mà còn thấy hành là ngã sở; hay không thấy hành là ngã sở mà còn thấy hành ở trong ngã; hay không thấy hành ở trong ngã mà còn thấy ngã ở trong hành; hay không thấy ngã ở trong hành mà còn thấy thức là ngã; hay không thấy thức là ngã mà còn thấy thức là ngã sở; hay không còn thấy thức là ngã sở mà còn thấy thức ở trong ngã; hay không thấy thức ở trong ngã mà còn thấy ngã ở trong thức; hay không thấy ngã ở trong thức mà lại khởi lên đoạn kiến, hoại hữu kiến; hay không khởi đoạn kiến, hoại hữu kiến, nhưng không xa lìa ngã mạn. Người nào không xa lìa ngã mạn, thì lại thấy ngã. Thấy ngã, đó là hành. Hành này, cái gì làm nhân, cái gì là tập khởi; cái gì sanh, cái gì chuyển? thì như trước đã nói, cho đến, ngã mạn.</p>
 <p class="viet">“Người nào biết như vậy, thấy như vậy, nhanh chóng chứng đắc lậu tận.”</p>
-<span class="kinh-cite">SA 57 - T99 0014a02–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 57 - T99 0014a02–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -93,7 +93,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 57 - T99 0014b10–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 57 - T99 0014b10–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa57/vi/tue_sy-thang" target="_blank" rel="noopener">sa57/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

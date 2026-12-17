@@ -27,7 +27,7 @@ Kinh thuộc quyển 3 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Nên luôn luôn tu tập phương tiện thiền tư, cho trong tâm mình tịch lặng. Vì sao? Vì nhờ tu tập phương tiện thiền tư, trong tâm mình đã tịch lặng, để quán sát như thật. Thế nào là quán sát như thật? Quán sát như thật rằng đây là sắc ; đây là sự tập khởi của sắc, sự diệt tận của sắc. Ðây là thọ, tưởng, hành, thức, sự tập khởi của …… thức , sự diệt tận của …… thức.</p>
-<span class="kinh-cite">SA 66 - T99 0017b17–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 66 - T99 0017b17–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Thế nào là năm uẩn tập khởi
@@ -37,7 +37,7 @@ Kinh thuộc quyển 3 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc tập? Vân hà thọ, tưởng, hành, thức tập? Tỳ-kheo! Ngu si vô văn phàm phu bất như thực quán sát sắc tập, sắc vị, sắc hoạn, sắc ly cố, lạc bỉ sắc, tán thán ái trước, ư vị lai thế sắc phục sanh.” Thọ, tưởng, hành, thức diệc như thị quảng thuyết. “Bỉ sắc sanh, thọ, tưởng, hành, thức sanh dĩ, bất giải thoát ư sắc, bất giải thoát ư thọ, tưởng, hành, thức. Ngã thuyết bỉ bất giải thoát sanh, lão, bệnh, tử, ưu, bi, não, khổ, thuần đại khổ tụ, thị danh sắc tập, thọ, tưởng, hành, thức tập.</p>
 <p class="viet">“Thế nào là sự tập khởi của sắc? sự tập khởi của thọ, tưởng, hành, thức?</p>
 <p class="viet">“Này Tỳ kheo, phàm phu ngu si không học, không quán sát như thật về sự tập khởi của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc, nên ưa muốn sắc kia, khen ngợi yêu đắm, nên sắc sẽ tái sanh lại vào đời vị lai. Ðối với thọ, tưởng, hành, thức cũng nói rộng như vậy. Khi sắc kia sanh; thọ, tưởng, hành, thức sanh, mà đối với sắc không giải thóat; đối với thọ, tưởng, hành, thức không giải thóat, Ta nói người đó sẽ không giải thóat sanh, lão, bệnh, tử, ưu, bi, khổ, não; thuần khối lớn đau khổ. Ðó gọi là sự tập khởi của sắc; là sự tập khởi của thọ, tưởng, hành, thức.</p>
-<span class="kinh-cite">SA 66 - T99 0017b21–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 66 - T99 0017b21–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Thế nào là năm uẩn diệt tận
@@ -47,7 +47,7 @@ Kinh thuộc quyển 3 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc diệt, thọ, tưởng, hành, thức diệt? Đa văn thánh đệ tử như thực quán sát sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly, như thực tri. Như thực tri cố, bất lạc ư sắc, bất tán thán sắc, bất lạc trước sắc, diệc bất sanh vị lai sắc.” Thọ, tưởng, hành, thức diệc như thị quảng thuyết. “Sắc bất sanh, thọ, tưởng, hành, thức bất sanh cố, ư sắc đắc giải thoát, ư thọ, tưởng, hành, thức đắc giải thoát. Ngã thuyết bỉ giải thoát sanh, lão, bệnh, tử, ưu, bi, não, khổ tụ, thị danh sắc diệt, thọ, tưởng, hành, thức diệt.</p>
 <p class="viet">“Thế nào là sự diệt tận của sắc, và sự diệt tận của thọ, tưởng, hành, thức?</p>
 <p class="viet">“Ða văn Thánh đệ tử quán sát như thật về sự tập khởi của sắc, sự diệt tận của sắc, vị ngọt của sắc, sự tai hại của sắc, sự xa lìa sắc, biết như thật. Do biết như thật nên không thích sắc, không khen ngợi sắc, không ưa đắm sắc, cũng không sanh ra sắc vị lai. Ðối với thọ, tưởng, hành, thức cũng nói rộng như vậy. Sắc không sanh; thọ, tưởng, hành, thức không sanh, do đó đối với sắc được giải thóat, đối với thọ, tưởng, hành, thức được giải thóat. Ta nói người này giải thóat sanh, lão, bệnh, tử, ưu, bi, khổ, não, thuần khối lớn đau khổ. Ðó gọi là sự diệt tận của sắc; là sự diệt tận của thọ, tưởng, hành, thức.</p>
-<span class="kinh-cite">SA 66 - T99 0017b27–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 66 - T99 0017b27–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Lời khuyên và kết kinh
@@ -58,7 +58,7 @@ Kinh thuộc quyển 3 [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="h
 <p class="viet">“Cho nên, Tỳ kheo, nên luôn luôn tu tập phương tiện thiền tư, để bên trong tâm mình tịch lặng, và tinh tấn siệng năng phương tiện quán sát như thật.”</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như Kinh quán sát, cũng vậy, cho đến Kinh Tác chứng, gồm 12, cũng cần diễn rộng.</p>
-<span class="kinh-cite">SA 66 - T99 0017c05–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 66 - T99 0017c05–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

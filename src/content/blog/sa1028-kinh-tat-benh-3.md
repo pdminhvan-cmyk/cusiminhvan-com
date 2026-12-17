@@ -37,35 +37,35 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ có nhiều Tỳ-kheo cùng tụ tập ở giảng đường Già-lê-lệ. Lúc đó có nhiều Tỳ-kheo bệnh.</p>
 <p class="viet">Buổi chiều sau khi Thế Tôn từ thiền tịnh tỉnh giấc, đến giảng đường Già-lê-lệ, trải tòa ngồi trước đại chúng, rồi bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 1028 - T99 0268b28–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268b28–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh niệm và chánh trí - SA 1028 ¶3-4</div><div class="kinh-body">
 <p class="han">爾時，世尊晡時從禪覺，往至伽梨隸講堂，於大眾前敷座而坐。坐已，告諸比丘：「當正念正智以待時，是則為我隨順之教。比丘！云何為正念？謂比丘內身身觀念處，精勤方便，正念正智，調伏世間貪憂；外身身觀念處、內外身身觀念處，內受、外受、內外受，內心、外心、內外心，內法、外法、內外法法觀念處，精勤方便，正念正智，調伏世間貪憂，是名比丘正憶念。「云何正智？謂比丘若來若去，正知而住，瞻視觀察，屈申俯仰，執持衣鉢，行、住、坐、臥、眠、覺，乃至五十、六十，依語默正智行。比丘！是名正智。</p>
 <p class="viet">“Nên chánh niệm, chánh trí để đợi thời. Đó là giáo huấn của Ta. Này các Tỳ-kheo, thế nào là chánh niệm? Là Tỳ-kheo sống quán niệm thân trên thân, tinh cần, chánh niệm, chánh trí, điều phục tham ưu thế gian, sống quán niệm ngoại thân trên thân, sống quán niệm nội ngoại thân trên thân; nội thọ, ngoại thọ, nội ngoại thọ; nội tâm, ngoại tâm, nội ngoại tâm; sống quán niệm nội pháp, ngoại pháp, nội ngoại pháp, phương tiện tinh cần, chánh niệm, chánh trí, điều phục tham ưu thế gian. Đó gọi là Tỳ-kheo ức niệm chánh.</p>
 <p class="viet">“Thế nào là chánh trí? Tỳ-kheo hoặc tới hoặc lui, an trụ chánh trí; nhìn trông, quán sát, co, duỗi, cúi, ngước, nắm cầm y bát, đi, đứng, ngồi, nằm, ngủ, thức… cho đến năm mươi, sáu mươi người nói năng hay im lặng đều hành với chánh trí. Tỳ-kheo, đó gọi là chánh trí. Cũng thế, Tỳ-kheo nào an trụ vào chánh niệm, chánh trí, có thể khởi cảm thọ lạc, có nhân duyên chứ không phải không nhân duyên.</p>
-<span class="kinh-cite">SA 1028 - T99 0268b29–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268b29–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán thọ lạc: tham dục không sai sử - SA 1028 ¶5</div><div class="kinh-body">
 <p class="han">「如是，比丘！正念正智住者能起樂受，有因緣，非無因緣。云何因緣？謂緣於身，作是思惟：『我此身無常、有為、心因緣生；樂受亦無常、有為、心因緣生。』身及樂受觀察無常，觀察生滅，觀察離欲，觀察滅盡，觀察捨彼，觀察身及樂受無常，乃至捨已，若於身及樂受貪欲使者永不復使。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Chánh niệm chánh trí trú giả năng khởi lạc thọ, hữu nhân duyên, phi vô nhân duyên. Vân hà nhân duyên? Vị duyên ư thân, tác thị tư duy: ‘Ngã thử thân vô thường, hữu vi, tâm nhân duyên sanh; lạc thọ diệc vô thường, hữu vi, tâm nhân duyên sanh.’ Thân cập lạc thọ quán sát vô thường, quán sát sanh diệt, quán sát ly dục, quán sát diệt tận, quán sát xả bỉ, quán sát thân cập lạc thọ vô thường, nãi chí xả dĩ, nhược ư thân cập lạc thọ tham dục sử giả vĩnh bất phục sử.</p>
 <p class="viet">“Thế nào là nhân duyên? Duyên vào thân khởi suy nghĩ: ‘Thân này của ta là vô thường, hữu vi, tâm nhân duyên sanh. Cảm thọ lạc cũng vô thường, hữu vi, tâm nhân duyên sanh’. Quán sát thân và cảm thọ lạc, quán sát vô thường, quán sát sanh diệt, quán sát ly dục, quán sát diệt tận, quán sát xả. Vị ấy quán sát thân cùng với cảm thọ lạc là vô thường… cho đến xả. Nếu ở nơi thân và cảm thọ lạc mà kết sử tham dục vĩnh viễn không còn sai sử nữa. Cũng vậy, với chánh niệm, chánh trí, biết cảm thọ khổ phát sanh, có nhân duyên chứ không phải không nhân duyên.</p>
-<span class="kinh-cite">SA 1028 - T99 0268c10–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268c10–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán thọ khổ: sân nhuế không sai sử - SA 1028 ¶6</div><div class="kinh-body">
 <p class="han">「如是，正念正智生苦受因緣，非不因緣。云何為因緣？如是緣身，作是思惟：『我此身無常、有為、心因緣生；苦受亦無常、有為、心因緣生。』身及苦受觀察無常，乃至捨，於此及苦受瞋恚所使，永不復使。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, chánh niệm chánh trí sanh khổ thọ nhân duyên, phi bất nhân duyên. Vân hà vi nhân duyên? Như thị duyên thân, tác thị tư duy: ‘Ngã thử thân vô thường, hữu vi, tâm nhân duyên sanh; khổ thọ diệc vô thường, hữu vi, tâm nhân duyên sanh.’ Thân cập khổ thọ quán sát vô thường, nãi chí xả, ư thử cập khổ thọ sân huệ sở sử, vĩnh bất phục sử.</p>
 <p class="viet">“Thế nào là nhân duyên? Cũng vậy, duyên vào thân khởi tư duy: ‘Thân này của ta là vô thường, hữu vi, tâm nhân duyên sanh. Cảm thọ khổ cũng vô thường, hữu vi, tâm nhân duyên sanh’. Quán sát thân và cảm thọ khổ, là vô thường cho đến xả. Ở nơi thân này và cảm thọ khổ mà kết sử sân nhuế vĩnh viễn không còn sai sử nữa. Cũng vậy, với chánh niệm, chánh trí, biết cảm thọ không khổ, không vui phát sanh, có nhân duyên chứ không phải không nhân duyên.</p>
-<span class="kinh-cite">SA 1028 - T99 0268c17–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268c17–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán thọ không khổ không lạc: vô minh không sai sử - SA 1028 ¶7</div><div class="kinh-body">
 <p class="han">「如是，正念正智生不苦不樂受因緣，非不因緣。云何因緣？謂身因緣，作是思惟：『我此身無常、有為、心因緣生；彼不苦不樂受亦無常、有為、心因緣生。』彼身及不苦不樂受觀察無常，乃至捨，若所有身及不苦不樂受無明使使，使永不復使。多聞聖弟子如是觀者，於色厭離，於受、想、行、識厭離，厭離已離欲，離欲已解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, chánh niệm chánh trí sanh bất khổ bất lạc thọ nhân duyên, phi bất nhân duyên. Vân hà nhân duyên? Vị thân nhân duyên, tác thị tư duy: ‘Ngã thử thân vô thường, hữu vi, tâm nhân duyên sanh; bỉ bất khổ bất lạc thọ diệc vô thường, hữu vi, tâm nhân duyên sanh.’ Bỉ thân cập bất khổ bất lạc thọ quán sát vô thường, nãi chí xả, nhược sở hữu thân cập bất khổ bất lạc thọ vô minh sử sử, sử vĩnh bất phục sử. Đa văn thánh đệ tử như thị quán giả, ư sắc yếm ly, ư thọ, tưởng, hành, thức yếm ly, yếm ly dĩ ly dục, ly dục dĩ giải thoát, giải thoát tri kiến: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Thế nào là nhân duyên? Là duyên vào thân khởi suy nghĩ: ‘Thân này của ta là vô thường, hữu vi, tâm nhân duyên sanh. Cảm thọ chẳng khổ chẳng lạc, cũng vô thường, hữu vi, tâm nhân duyên sanh’. Quán sát thân và cảm thọ không khổ, không lạc kia, là vô thường cho đến xả. Nếu những gì ở nơi thân và cảm thọ không khổ không lạc mà kết sử vô minh sử vĩnh viễn không còn sai sử nữa. Đa văn Thánh đệ tử quán sát như vậy, đối với sắc yểm ly, đối với thọ, tưởng, hành, thức yểm ly. Đã yểm ly rồi, ly dục. Ly dục rồi, được giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 1028 - T99 0268c21–c30 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268c21–c30 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ về các thọ - SA 1028 ¶8-12</div><div class="kinh-body">
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Cảm thọ không lạc, khổ,<br>Đẳng Chánh Giác đã nói,<br>Người kia không thể biết,<br>Nên không qua bờ kia.</p>
 <p class="viet">Nếu Tỳ-kheo tinh tấn,<br>Chánh trí không xiêu động;<br>Nơi tất cả thọ kia,<br>Trí tuệ đều biết hết.</p>
 <p class="viet">Thường biết các thọ rồi,<br>Hiện tại hết các lậu;<br>Mạng chung nương trí tuệ,<br>Niết-bàn, không đọa lạc.</p>
-<span class="kinh-cite">SA 1028 - T99 0268c30–0269a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0268c30–0269a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1028 - T99 0269a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1028 - T99 0269a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1028/vi/tue_sy-thang" target="_blank" rel="noopener">sa1028/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất nói với Tôn giả A-nan:</p>
 <p class="viet">“Đúng vậy, đúng vậy! Do đoạn trừ được bốn pháp và thành tựu được bốn pháp mà Như Lai, Ứng Cúng, Đẳng Chánh Giác, bậc Tri giả, Kiến giả, ký thuyết cho người kia đắc Tu-đà-hoàn, không đọa vào pháp đường ác, quyết định hướng đến Chánh giác, chỉ còn bảy lần qua lại Trời, Người, mới rốt ráo thoát khổ.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ luận bàn xong, đều tùy hỷ từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 844 - T99 0215c03–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa844/vi/tue_sy-thang" target="_blank" rel="noopener">sa844/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 844 - T99 0215c03–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa844/vi/tue_sy-thang" target="_blank" rel="noopener">sa844/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA845 - Kinh Năm Sợ Hãi (<span class="han">恐怖</span>)
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào gọi là tri kiến như thật về Thánh đạo? Là biết như thật đây là Khổ Thánh đế, biết như thật đây là Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, đó gọi là tri kiến như thật về Thánh đạo.</p>
 <p class="viet">“Nếu đối với năm tội sợ hãi này mà dập tắt oán thù, đối với ba pháp quyết định xa lìa nghi hoặc, đối với Thánh đạo mà tri kiến như thật; Thánh đệ tử này có thể tự ký thuyết rằng: ‘Ta đã đoạn tận các đường ác địa ngục, ngạ quỷ, súc sanh, đắc Tu-đà-hoàn, không còn bị đọa vào pháp đường ác, quyết định hướng thẳng đến Chánh giác, chỉ còn bảy lần qua lại Trời, Người, rốt ráo thoát khổ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 845 - T99 0215c25–0216a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa845/vi/tue_sy-thang" target="_blank" rel="noopener">sa845/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 845 - T99 0215c25–0216a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa845/vi/tue_sy-thang" target="_blank" rel="noopener">sa845/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Năm giới ở đây được nhìn từ góc độ tâm lý: người làm hại, gian dối hay buông thả luôn mang theo nỗi lo bị trả thù, bị phát hiện. Giữ giới là tháo bỏ những nỗi sợ ấy.
@@ -83,7 +83,7 @@ Năm giới ở đây được nhìn từ góc độ tâm lý: người làm h�
 <p class="viet">Kinh tiếp cũng nói như vậy, nhưng có một vài sai khác:</p>
 <p class="viet">“Thế nào là tri kiến như thật về Thánh đạo? Tri kiến như thật về mười hai duyên khởi như đã nói: sự này có, nên sự kia có; sự này khởi, nên sự kia khởi. Như duyên vô minh có hành, duyên hành có thức, duyên thức có danh sắc, duyên danh sắc có lục nhập xứ, duyên lục nhập xứ có xúc, duyên xúc có thọ, duyên thọ có ái, duyên ái có thủ, duyên thủ có hữu, duyên hữu có sanh, duyên sanh có lão, bệnh, tử, ưu bi, khổ não. Đó gọi là tri kiến như thật của các Thánh đệ tử.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 846 - T99 0216a18–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa846/vi/tue_sy-thang" target="_blank" rel="noopener">sa846/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 846 - T99 0216a18–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa846/vi/tue_sy-thang" target="_blank" rel="noopener">sa846/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA847 - Kinh Bốn Thiên Đạo (1) (<span class="han">天道</span>)
@@ -95,7 +95,7 @@ Năm giới ở đây được nhìn từ góc độ tâm lý: người làm h�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn Thiên đạo của chư Thiên làm cho chúng sanh chưa tịnh khiến tịnh, đã tịnh, lại tịnh hơn. Những gì là bốn? Thánh đệ tử có bất hoại đối tịnh với Phật, có bất hoại tịnh đối với Pháp, Tăng, thành tựu Thánh giới. Đó gọi là bốn Thiên đạo của chư Thiên làm cho chúng sanh chưa tịnh khiến cho tịnh, đã tịnh lại khiến cho tịnh hơn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 847 - T99 0216a29–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa847/vi/tue_sy-thang" target="_blank" rel="noopener">sa847/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 847 - T99 0216a29–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa847/vi/tue_sy-thang" target="_blank" rel="noopener">sa847/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA848 - Kinh Bốn Thiên Đạo (2) (<span class="han">天道</span>)
@@ -109,7 +109,7 @@ Năm giới ở đây được nhìn từ góc độ tâm lý: người làm h�
 <p class="viet">“Lại nữa Tỳ-kheo, nếu đối với Tăng sự, khởi chánh niệm như vầy: ‘Tăng đệ tử của Thế Tôn, chánh trực thú hướng đáng được cung kính tôn trọng cúng dường, là ruộng phước vô thượng.’ Vị ấy chân chánh suy niệm Tăng sự như vậy, liền sanh tâm tùy hỷ. Do tùy hỷ, tâm hân hoan; do tâm hân hoan, thân khinh an; do thân khinh an, có cảm giác thọ lạc; do có cảm giác thọ lạc, được định tam-muội; do định tam-muội, Thánh đệ tử học như vầy: ‘Thế nào là Thiên đạo của chư Thiên?’ Và lại suy nghĩ: ‘Ta đã từng nghe không sân nhuế là Thiên đạo trên hết của chư Thiên.’ Rồi lại nghĩ: ‘Đối với thế gian, từ hôm nay dù ta gặp hoặc sợ hãi, hoặc an ổn, cũng không nổi sân giận; ta chỉ tự chọn cho mình Thiên đạo hoàn toàn thanh tịnh thuần nhất của chư Thiên. Đó gọi là Thiên đạo thứ hai của chư Thiên làm cho chúng sanh chưa tịnh khiến tịnh, đã tịnh rồi lại khiến tịnh hơn.</p>
 <p class="viet">“Lại nữa Thánh đệ tử tự nghĩ về những giới sự đã có, suy niệm nhớ nghĩ rằng: ‘Giới này của ta là giới không khuyết, giới không ô uế, giới không tạp; giới được bậc minh trí khen; giới được kẻ trí không chán.’ Đối với những giới sự như vậy, sau khi đã thật sự nhớ nghĩ đến rồi, thì tâm sẽ sanh ra tùy hỷ. Do tùy hỷ, tâm hân hoan; do tâm hân hoan, thân khinh an; do thân khinh an, có cảm giác thọ lạc; do có cảm giác thọ lạc, được định tam-muội; do định tam-muội, Thánh đệ tử học như vầy: ‘Thế nào là Thiên đạo của chư Thiên?’ Và lại suy nghĩ: ‘Ta đã từng nghe không sân nhuế là Thiên đạo trên hết của chư Thiên.’ Rồi lại nghĩ: ‘Đối với thế gian, từ hôm nay dù ta gặp hoặc sợ hãi, hoặc an ổn, cũng không nổi sân giận; ta chỉ tự chọn cho mình Thiên đạo hoàn toàn thanh tịnh thuần nhất của chư Thiên. Đó gọi là Thiên đạo thứ hai của chư Thiên làm cho chúng sanh chưa tịnh khiến tịnh, đã tịnh rồi lại khiến tịnh hơn.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 848 - T99 0216b07–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa848/vi/tue_sy-thang" target="_blank" rel="noopener">sa848/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 848 - T99 0216b07–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa848/vi/tue_sy-thang" target="_blank" rel="noopener">sa848/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Việt gọi cả thiên đạo thứ ba và thứ tư là "Thiên đạo thứ hai", trong khi bản Hán ghi 第三, 第四 (thứ ba, thứ tư). Bài giữ nguyên văn. Điểm đẹp của kinh là lời phát nguyện "dù sợ hãi hay an ổn, không nổi sân giận", một mục tiêu cụ thể cho đời sống hằng ngày.

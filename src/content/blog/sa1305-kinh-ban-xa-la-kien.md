@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Thiên tử Ban-xà-la-kiện dung sắc tuyệt diệu, vào lúc cuối đêm, đến chỗ Phật, đảnh lễ dưới chân Phật, ngồi lui qua một bên; từ thân tỏa ánh sáng chiếu khắp vườn Cấp cô độc, rừng cây Kỳ-đà. Bấy giờ Thiên tử kia nói kệ:</p>
 <p class="viet">Ở ngay chỗ ồn ào,<br>Bậc hiệt trí giác ngộ;<br>Giác ngộ bằng thiền giác,<br>Sức tư duy Mâu-ni.</p>
-<span class="kinh-cite">SA 1305 - T99 0358b27–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1305/vi/tue_sy-thang" target="_blank" rel="noopener">sa1305/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1305 - T99 0358b27–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1305/vi/tue_sy-thang" target="_blank" rel="noopener">sa1305/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật đáp: chánh niệm, nhất tâm - SA 1305 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Liễu tri hội loạn pháp, chánh giác đắc Niết-bàn,<br>Nhược đắc chánh hệ niệm, nhất tâm thiện chánh thọ.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Biết rõ pháp náo nhiệt,<br>Chánh giác được Niết-bàn.<br>Nếu được chánh hệ niệm,<br>Nhất tâm khéo chánh thọ.</p>
-<span class="kinh-cite">SA 1305 - T99 0358c03–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1305/vi/tue_sy-thang" target="_blank" rel="noopener">sa1305/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1305 - T99 0358c03–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1305/vi/tue_sy-thang" target="_blank" rel="noopener">sa1305/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，般闍羅健天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ban đồ la kiện thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Sau khi Thiên tử Ban-xà-la-kiện kia nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1305 - T99 0358c06–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1305/vi/tue_sy-thang" target="_blank" rel="noopener">sa1305/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1305 - T99 0358c06–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1305/vi/tue_sy-thang" target="_blank" rel="noopener">sa1305/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

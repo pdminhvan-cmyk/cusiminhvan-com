@@ -45,7 +45,7 @@ Kinh mở đầu khi Phật bảo A-nan chuẩn bị chỗ nằm giữa hai cây
 <p class="viet">Khi ấy Tôn giả A-nan vâng lời dạy, treo giường dây giữa hai cây Sa-la, đầu hướng về Bắc, rồi đến chỗ Phật, cúi đầu lễ dưới chân Phật, đứng lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, con đã treo giường dây giữa hai cây song thọ, đầu hướng về Bắc.”</p>
 <p class="viet">Bấy giờ, Thế Tôn đến nằm trên giường dây giữa hai cây, đầu quay về hướng Bắc, nghiêng bên hông phải, hai chân chồng lên nhau, cột niệm vào ánh sáng, chánh niệm, chánh trí.</p>
-<span class="kinh-cite">SA 979 - T99 0253c25–0254a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 979 - T99 0253c25–0254a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. A-nan ba lần từ chối
@@ -64,7 +64,7 @@ Một vị ngoại đạo cao tuổi nghe tin và muốn đến hỏi trước k
 <p class="viet">“Này Tu-bạt-đà-la, hôm nay Thế Tôn quá mệt mỏi, chớ nên làm nhọc Thế Tôn.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nhờ thiên nhĩ nghe những lời qua lại giữa A-nan và Tu-bạt-đà-la, liền bảo Tôn giả A-nan:</p>
 <p class="viet">“Đừng ngăn xuất gia ngoại đạo Tu-bạt-đà-la. Hãy để cho vào hỏi những điều nghi của ông ấy. Vì sao? Vì đây là lần cuối cùng luận nghị với xuất gia ngoại đạo và đây là vị thiện lai Tỳ-kheo Thanh văn chứng đắc sau cùng. Đó là Tu-bạt-đà-la.”</p>
-<span class="kinh-cite">SA 979 - T99 0254a03–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 979 - T99 0254a03–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 A-nan ngăn vì thương thầy, điều rất dễ hiểu. Nhưng Phật cho thấy lòng từ của Ngài không dừng lại cả khi kiệt sức: người còn nghi vẫn được tiếp.
@@ -82,7 +82,7 @@ Tu-bạt-đà-la hỏi điều đã làm ông băn khoăn, và Phật trả lờ
 <p class="viet">Tam-muội, minh, hạnh đủ,<br>Thường tu tập tịnh giới:<br>Lìa chút đạo phần này,<br>Ngoài đây không Sa-môn.</p>
 <p class="viet">Phật bảo Tu-bạt-đà-la:</p>
 <p class="viet">“Ở trong Chánh pháp luật, ai không được tám Chánh đạo, thì cũng không được sơ quả Sa-môn, cũng không được đệ nhị, đệ tam, đệ tứ quả Sa-môn. Này Tu-bạt-đà-la, ở trong Chánh pháp luật này, ai được tám Chánh đạo thì được Sơ quả Sa-môn, được đệ Nhị, đệ Tam, đệ Tứ quả Sa-môn. Ngoài đây ra, ngoại đạo không có Sa-môn. Ở đây các ông ngoại đạo kia, chỉ Sa-môn, Bà-la-môn suông mà thôi. Cho nên nay Ta ở trong chúng, rống lên tiếng rống sư tử.”</p>
-<span class="kinh-cite">SA 979 - T99 0254a28–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 979 - T99 0254a28–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Người đệ tử cuối cùng
@@ -99,7 +99,7 @@ Kinh kết bằng sự chuyển hóa của Tu-bạt-đà-la:
 <p class="viet">Bấy giờ, Thế Tôn bảo Tu-bạt-đà-la:</p>
 <p class="viet">“Tỳ-kheo này, hãy đến đây tu hành phạm hạnh.”</p>
 <p class="viet">Ngay lúc ấy Tôn giả Tu-bạt-đà-la liền được xuất gia thọ giới cụ túc, trở thành Tỳ-kheo. Từ đó tư duy như vậy… cho đến tâm thiện giải thoát, đắc A-la-hán. Khi Tôn giả Tu-bạt-đà-la đắc A-la-hán, được an lạc giải thoát, đã giác tri, tự nghĩ: “Ta không nỡ nhìn Phật Bát-niết-bàn, ta sẽ Bát-niết-bàn trước.” Lúc này, Tôn giả Tu-bạt-đà-la Bát-niết-bàn trước, sau đó Thế Tôn mới Bát-niết-bàn.</p>
-<span class="kinh-cite">SA 979 - T99 0254b14–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 979 - T99 0254b14–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một người 120 tuổi vẫn còn muốn tìm hiểu, và trong đêm cuối cùng ấy đã tìm thấy câu trả lời. Không bao giờ quá muộn để học.

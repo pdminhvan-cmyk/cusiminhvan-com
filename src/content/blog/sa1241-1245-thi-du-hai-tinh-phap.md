@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Lành thay! Lành thay, gia chủ! Ông nhờ lòng tin nên nói ra được như vậy. Như Lai đối với điều đó có tri kiến vô thượng, nên biết rõ mọi người ở nhà ông mạng chung đều sanh lên trời.”</p>
 <p class="viet">Sau khi gia chủ Cấp Cô Độc nghe những gì Phật dạy, hoan hỷ, tùy hỷ đảnh lễ Phật ra về.</p>
-<span class="kinh-cite">SA 1241 - T99 0340a20–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1241/vi/tue_sy-thang" target="_blank" rel="noopener">sa1241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1241 - T99 0340a20–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1241/vi/tue_sy-thang" target="_blank" rel="noopener">sa1241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: trong bản Hán, lời gia chủ ở đầu kinh là câu khẳng định (諸在我舍而命終者，皆得生天: những ai ở nhà con mà mạng chung đều được sanh trời), bản Việt chuyển thành câu hỏi. Bài giữ nguyên văn bản Việt.
@@ -74,7 +74,7 @@ Ghi chú bản dịch: trong bản Hán, lời gia chủ ở đầu kinh là câ
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Hãy sống cung kính. Hãy thường buộc tâm. Hãy thường cẩn thận sợ hãi. Hãy phục tùng các bậc tu phạm hạnh thượng, trung, hạ tọa. Vì sao? Vì nếu có Tỳ-kheo sống không cung kính, không buộc tâm, không cẩn thận sợ hãi, không phục tùng các vị tu phạm hạnh thượng, trung, hạ tọa khác mà muốn được đầy đủ các oai nghi, thì không hề có trường hợp đó. Vì nếu không đầy đủ oai nghi mà muốn học pháp viên mãn, thì không hề có trường hợp đó. Nếu học pháp không viên mãn mà muốn có giới thân, định thân, giải thoát thân, giải thoát tri kiến thân đầy đủ, thì cũng không hề có trường hợp đó. Nếu giải thoát tri kiến thân không đầy đủ mà muốn được Vô dư Niết-bàn, cũng không hề có trường hợp đóù. Như vậy, Tỳ-kheo cần phải cung kính, buộc tâm, cẩn thận sợ hãi, theo đức lực các vị tu phạm hạnh thượng, trung, hạ tọa khác thì oai nghi đầy đủ, điều này có thể xảy ra. Nếu oai nghi đã đầy đủ thì việc học pháp sẽ đầy đủ, việc này có thể xảy ra. Nếu học pháp đã đầy đủ rồi thì giới thân, định thân, tuệ thân, giải thoát thân, giải thoát tri kiến thân đầy đủ, việc này có thể xảy ra. Nếu giải thoát tri kiến thân đã đầy đủ rồi thì được vô dư Niết-bàn, việc này có thể xảy ra. Cho nên, Tỳ-kheo cần phải cung kính, buộc tâm, cẩn thận sợ hãi, theo đức lực các vị tu phạm hạnh thượng, trung, hạ tọa khác thì oai nghi được đầy đủ,… cho đến được Vô dư Niết-bàn, cần phải học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1242 - T99 0340c04–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1242/vi/tue_sy-thang" target="_blank" rel="noopener">sa1242/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1242 - T99 0340c04–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1242/vi/tue_sy-thang" target="_blank" rel="noopener">sa1242/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1243 - Kinh Tàm Quý (<span class="han">二淨法</span>)
@@ -89,7 +89,7 @@ Ghi chú bản dịch: trong bản Hán, lời gia chủ ở đầu kinh là câ
 <p class="viet">Nếu thế gian không có,<br>Hai pháp tàm và quý;<br>Vượt trái đạo thanh tịnh,<br>Hướng sanh, già, bệnh, chết.</p>
 <p class="viet">Nếu thế gian thành tựu,<br>Hai pháp tàm và quý;<br>Đạo thanh tịnh tăng trưởng,<br>Đóng kín cửa sanh tử.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1243 - T99 0340c23–0341a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1243/vi/tue_sy-thang" target="_blank" rel="noopener">sa1243/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1243 - T99 0340c23–0341a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1243/vi/tue_sy-thang" target="_blank" rel="noopener">sa1243/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tàm là tự hổ thẹn khi làm điều sai, quý là ngại người khác chê trách. Đây không phải mặc cảm, mà là "phanh" giữ cho các mối quan hệ trong gia đình, xã hội không đổ vỡ.
@@ -114,7 +114,7 @@ Tàm là tự hổ thẹn khi làm điều sai, quý là ngại người khác c
 <p class="viet">Quằn quại ở trong lửa,<br>Giống như cá nướng lửa.<br>Thống khổ kêu, la hét,<br>Như tiếng đàn voi chiến.</p>
 <p class="viet">Lửa lớn tự nhiên sanh,<br>Đó do nghiệp của chúng.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1244 - T99 0341a07–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1244/vi/tue_sy-thang" target="_blank" rel="noopener">sa1244/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1244 - T99 0341a07–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1244/vi/tue_sy-thang" target="_blank" rel="noopener">sa1244/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1245 - Kinh Ác Hành (<span class="han">惡行</span>)
@@ -126,7 +126,7 @@ Tàm là tự hổ thẹn khi làm điều sai, quý là ngại người khác c
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Người nào bỏ ác hành nơi thân, có thể đạt được sự đoạn trừ ác hành nơi thân. Người nào không đạt được sự đoạn trừ ác hành nơi thân, Ta không nói người đó xả bỏ ác hành nơi thân. Do vì người kia có thể đạt được sự đoạn trừ ác hành nơi thân, cho nên Ta nói người đó xả bỏ ác hành nơi thân. Thân ác hành, không đem lại nghĩa lợi an lạc cho chúng sanh. Lìa bỏ ác hành nơi thân, tất được nghĩa lợi an lạc. Cho nên Ta nói hãy xả bỏ thân ác hành. Khẩu, ý ác hành cũng nói như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1245 - T99 0341b18–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1245/vi/tue_sy-thang" target="_blank" rel="noopener">sa1245/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1245 - T99 0341b18–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1245/vi/tue_sy-thang" target="_blank" rel="noopener">sa1245/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

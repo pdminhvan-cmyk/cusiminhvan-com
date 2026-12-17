@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thật khó, bạch Thế Tôn! Thật khó, bạch Thiện thệ!”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Sở học là rất khó:<br>Giới, tam-muội đầy đủ;<br>Sống viễn ly không nhà,<br>Vui nhàn cư tịch tĩnh.</p>
-<span class="kinh-cite">SA 1313 - T99 0361a02–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1313 - T99 0361a02–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tịch mặc khó được - SA 1313 ¶4</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, tịch mặc thật khó được.”</p>
 <p class="viet">Bây giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Được điều học khó được,<br>Giới, tam-muội đầy đủ;<br>Ngày đêm thường chuyên tinh,<br>Tu tập điều thích ý.</p>
-<span class="kinh-cite">SA 1313 - T99 0361a07–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1313 - T99 0361a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chánh thọ khó được - SA 1313 ¶5</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, tâm chánh thọ khó được.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Trụ chánh thọ khó trụ<br>Các căn, tâm quyết định;<br>Cắt đứt lưới tử ma,<br>Bậc Thánh tùy ý tiến.</p>
-<span class="kinh-cite">SA 1313 - T99 0361a11–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1313 - T99 0361a11–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đường hiểm khó đi - SA 1313 ¶6-7</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Đường hiểm khó đi qua,<br>Thánh bình an vượt qua;<br>Phàm phu té ở đó,<br>Chân trên, đầu chúc xuống.</p>
 <p class="viet">Hiền thánh thẳng đường đi,<br>Đường hiểm tự nhiên bình.</p>
-<span class="kinh-cite">SA 1313 - T99 0361a15–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1313 - T99 0361a15–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，迦摩天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, Ca-ma thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Phật nói kinh này xong, Thiên tử Ca-ma nghe những gì Phật nói, hoan hỷ, tùy hỷ đảnh lễ dưới chân Phật, liền biến mất.</p>
-<span class="kinh-cite">SA 1313 - T99 0361a20–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1313 - T99 0361a20–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1313/vi/tue_sy-thang" target="_blank" rel="noopener">sa1313/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

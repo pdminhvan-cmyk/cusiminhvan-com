@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Ma-ha Ca-chiên-diên đáp:</p>
 <p class="viet">“Này Phạm chí, ông tự biết đúng thời.”</p>
 <p class="viet">Phạm chí nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ, vui mừng rồi trở về nhà mình.</p>
-<span class="kinh-cite">SA 547 - T99 0141c17–0142a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa547/vi/tue_sy-thang" target="_blank" rel="noopener">sa547/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 547 - T99 0141c17–0142a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa547/vi/tue_sy-thang" target="_blank" rel="noopener">sa547/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA549 - Kinh Ca-lê (<span class="han">迦梨</span>)
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay Tôn giả! Tôn giả đã nói nghĩa chân thật. Xin Tôn giả nhận lời mời thọ trai của con.”</p>
 <p class="viet">Bấy giờ, Tôn giả Ma-ha Ca-chiên-diên im lặng nhận lời.</p>
 <p class="viet">Ưu-bà-di Ca-lê-ca biết Tôn giả Ma-ha Ca-chiên-diên đã nhận lời mời rồi, liền sắm sửa các thứ đồ ăn thức uống ngon lành, cung kính tôn trọng, tự tay dâng thức ăn. Khi Ca-lê-ca biết Tôn giả Ma-ha Ca-chiên-diên đã thọ thực, rửa bát, súc miệng xong, liền sửa soạn một chỗ ngồi thấp trước Tôn giả Ma-ha Ca-chiên-diên, cung kính nghe pháp. Tôn giả Ma-ha Ca-chiên-diên vì nữ cư sĩ mà nói các pháp, khai thị, chỉ giáo, soi sáng, khiến cho hoan hỷ, sau đó Tôn giả từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 549 - T99 0143a03–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa549/vi/tue_sy-thang" target="_blank" rel="noopener">sa549/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 549 - T99 0143a03–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa549/vi/tue_sy-thang" target="_blank" rel="noopener">sa549/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA554 - Kinh Ha-lê (4) (<span class="han">訶梨</span>)
@@ -116,7 +116,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, gia chủ thưa:</p>
 <p class="viet">“Mời Tôn giả Ma-ha Ca-chiên-diên ở lại đây thọ trai.”</p>
 <p class="viet">Tôn giả Ma-ha Ca-chiên-diên nhận lời mời. Gia chủ thôn chủ Ha-lê, biết Tôn giả đã nhận lời, liền sửa soạn đầy đủ đồ ăn thức uống ngon, tự tay cúng dường. Thọ trai xong, sau khi rửa bát, súc miệng, Tôn giả vì gia chủ nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, xong Tôn giả liền từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 554 - T99 0145a25–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa554/vi/tue_sy-thang" target="_blank" rel="noopener">sa554/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 554 - T99 0145a25–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa554/vi/tue_sy-thang" target="_blank" rel="noopener">sa554/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA555 - Kinh Ha-lê (5) (<span class="han">訶梨</span>)
@@ -126,7 +126,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, tôn giả ma ha ca chiên diên ư thích thị ha lê tụ lạc trú. Thời, hữu bát thành trưởng giả danh viết đà thí, thân tao bệnh khổ. Tôn giả ma ha ca chiên diên văn đà thí trưởng giả thân tao khổ hoạn, thần triều trước y trì bát, nhập bát thành khất thực, thứ đáo đà thí trưởng giả xá, như ha lê trưởng giả kinh quảng thuyết.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở trong thôn Ha-lê của họ Thích. Lúc đó có gia chủ ở Bát thành tên là Đà-thí thân bị bệnh khổ. Tôn giả Ma-ha Ca-chiên-diên nghe gia chủ Đà-thí mắc bệnh, sáng sớm đắp y mang bát vào Bát thành khất thực, lần lượt đến nhà gia chủ Đà-thí. Như kinh gia chủ Ha-lê đã nói như vậy.</p>
-<span class="kinh-cite">SA 555 - T99 0145c13–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa555/vi/tue_sy-thang" target="_blank" rel="noopener">sa555/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 555 - T99 0145c13–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa555/vi/tue_sy-thang" target="_blank" rel="noopener">sa555/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA556 - Kinh Vô Tướng Tâm Tam-muội (<span class="han">無相心三昧</span>)
@@ -148,7 +148,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo-ni đều nói:</p>
 <p class="viet">“Lạ thay, Tôn giả A-nan! Đại Sư và đệ tử có cùng một câu nói, cùng một vị, cùng một nghĩa, tức là Đệ nhất cú nghĩa. Hôm nay các Tỳ-kheo-ni có đến chỗ Thế Tôn, đem câu nói như vậy, vị như vậy, nghĩa như vậy hỏi Thế Tôn. Thế Tôn cũng đã vì chúng con nói câu như vậy, vị như vậy và nghĩa như vậy, giống như những gì Tôn giả A-nan nói không khác. Cho nên thật là kỳ đặc, Đại Sư và đệ tử cùng nói một câu, cùng vị và cùng nghĩa.”</p>
 <p class="viet">Các Tỳ-kheo-ni sau khi nghe những gì Tôn giả A-nan nói, tất cả đều tùy hỷ hoan hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 556 - T99 0145c19–0146a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa556/vi/tue_sy-thang" target="_blank" rel="noopener">sa556/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 556 - T99 0145c19–0146a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa556/vi/tue_sy-thang" target="_blank" rel="noopener">sa556/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA557 - Kinh Xà-tri-la (<span class="han">闍知羅</span>)
@@ -166,7 +166,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lạ thay! Thưa Tôn giả A-nan, Đại Sư và đệ tử nói giống nhau cùng một câu, cùng một ý vị, cùng một nghĩa. Thưa Tôn giả A-nan, ngày trước, lúc Phật ở thành Sa-kỳ, trong rừng An-thiền, lúc đó, có nhiều Tỳ-kheo-ni đi đến chỗ Phật hỏi nghĩa này, Thế Tôn đã nói cho các Tỳ-kheo-ni nghe nói câu như vậy, ý vị như vậy, nghĩa cũng như vậy. Cho nên biết là kỳ đặc: Đại Sư và đệ tử cùng nói một câu, cùng một vị và cùng một nghĩa. Đó gọi là Đệ nhất cú nghĩa.”</p>
 <p class="viet">Sau khi Tỳ-kheo-ni Xà-tri-la nghe những gì Tôn giả A-nan nói xong, tùy hỷ hoan hỷ, làm lễ mà lui.</p>
 <p class="viet">Như Tỳ-kheo-ni Xà-tri-la đã hỏi, Tỳ-kheo-ni Ca-la-bạt cũng hỏi như vậy.</p>
-<span class="kinh-cite">SA 557 - T99 0146a14–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa557/vi/tue_sy-thang" target="_blank" rel="noopener">sa557/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 557 - T99 0146a14–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa557/vi/tue_sy-thang" target="_blank" rel="noopener">sa557/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA558 - Kinh A-nan (<span class="han">阿難</span>)
@@ -184,7 +184,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo này im lặng. Tôn giả A-nan nói với Tỳ-kheo này rằng:</p>
 <p class="viet">“Nếu Tỳ-kheo đã đạt tâm vô tướng tâm tam-muội, không vọt lên, không chìm xuống, sau khi giải thoát rồi an trụ, sau khi an trụ rồi giải thoát, thì Thế Tôn nói đó là trí quả, trí công đức.”</p>
 <p class="viet">Sau khi nghe Tôn giả A-nan nói pháp này xong, Tỳ-kheo tùy hỷ hoan hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 558 - T99 0146b02–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa558/vi/tue_sy-thang" target="_blank" rel="noopener">sa558/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 558 - T99 0146b02–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa558/vi/tue_sy-thang" target="_blank" rel="noopener">sa558/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tuổi đời không quyết định sự trưởng thành. Một người trẻ biết làm chủ ham muốn có thể "lớn" hơn người nhiều tuổi.

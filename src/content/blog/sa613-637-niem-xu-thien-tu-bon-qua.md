@@ -52,7 +52,7 @@ Kinh mở bằng một phép so sánh rất gọn: có "đống" bất thiện v
 <p class="viet">Ba giác là dục giác, nhuế giác, hại giác.</p>
 <p class="viet">Ba giới là Dục giới, Sắc giới, Vô sắc giới.</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 613 - T99 0171c23–0172a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa613/vi/tue_sy-thang" target="_blank" rel="noopener">sa613/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 613 - T99 0171c23–0172a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa613/vi/tue_sy-thang" target="_blank" rel="noopener">sa613/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm đáng chú ý là chữ "chánh thuyết": gọi ba căn bất thiện là đống bất thiện là nói đúng, vì mọi việc xấu đều mọc ra từ tham, sân, si. Ngược lại, bốn niệm xứ được gọi là đống thiện vì tự nó đã đủ, không lẫn bất thiện.
@@ -66,7 +66,7 @@ Kinh mở bằng một phép so sánh rất gọn: có "đống" bất thiện v
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Đối với bốn Niệm xứ mà tu tập, tu tập nhiều, sẽ đạt được bốn quả Thánh và, bốn loại phước lợi, đó là: Quả Tu-đà-hoàn, quả Tư-đà-hàm, quả A-na-hàm, quả A-la-hán.”</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 618 - T99 0173b01–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa618/vi/tue_sy-thang" target="_blank" rel="noopener">sa618/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 618 - T99 0173b01–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa618/vi/tue_sy-thang" target="_blank" rel="noopener">sa618/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh ngắn nhất nhóm nhưng nêu đích đến: bốn quả Thánh từ Tu-đà-hoàn đến [A-la-hán](/tra-cuu/a-la-han/) đều do tu tập, tu tập nhiều bốn niệm xứ.
@@ -79,7 +79,7 @@ Kinh ngắn nhất nhóm nhưng nêu đích đến: bốn quả Thánh từ Tu-�
 <p class="han">第二經亦如上說。差別者：「如是，比丘！超越生死。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ nhị kinh diệc như thướng thuyết. Sai biệt giả: “Như thị, Tỳ-kheo! Siêu việt sanh tử.”</p>
 <p class="viet">Kinh thứ hai cũng nói như kinh trên, chỉ có sự sai khác là: Như vậy, Tỳ-kheo vượt qua sanh tử.</p>
-<span class="kinh-cite">SA 626 - T99 0175a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa626/vi/tue_sy-thang" target="_blank" rel="noopener">sa626/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 626 - T99 0175a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa626/vi/tue_sy-thang" target="_blank" rel="noopener">sa626/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phần khác duy nhất là câu kết "vượt qua sanh tử". Bài không điền thêm nội dung mà kinh không ghi.
@@ -95,7 +95,7 @@ Phần khác duy nhất là câu kết "vượt qua sanh tử". Bài không đi�
 <p class="viet">Phật bảo A-na-luật:</p>
 <p class="viet">“Nếu Thánh đệ tử còn ở học địa chưa thăng tiến được, mà phương tiện tầm cầu an ổn Niết-bàn, vị ấy lúc bấy giờ hãy chánh niệm an trú quán thân trên nội thân, phương tiện tinh cần, chánh trí, chánh niệm, điều phục tham ưu thế gian. Cũng vậy, chánh niệm an trú quán thọ, tâm, pháp trên pháp, phương tiện tinh cần, chánh trí, chánh niệm, điều phục tham ưu thế gian. Khi Thánh đệ tử tu tập nhiều như vậy rồi, thì sẽ sạch hết các lậu… cho đến tự biết không còn tái sanh nữa.”</p>
 <p class="viet">Phật dạy kinh này xong, Tôn giả A-na-luật nghe những gì Phật dạy, tùy hỷ hoan hỷ làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 627 - T99 0175a29–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa627/vi/tue_sy-thang" target="_blank" rel="noopener">sa627/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 627 - T99 0175a29–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa627/vi/tue_sy-thang" target="_blank" rel="noopener">sa627/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu hỏi của A-na-luật là câu của người đang tu giữa chừng: chưa tiến lên được thì làm gì? Phật không đưa pháp mới, chỉ dạy an trú bốn niệm xứ cho tới khi lậu tận.
@@ -110,7 +110,7 @@ Câu hỏi của A-na-luật là câu của người đang tu giữa chừng: ch
 <p class="viet">Tôn giả A-nan bảo Tôn giả Ưu-đà-di:</p>
 <p class="viet">“Vì để tu tập bốn Niệm xứ. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ bàn luận xong, trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 628 - T99 0175b13–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa628/vi/tue_sy-thang" target="_blank" rel="noopener">sa628/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 628 - T99 0175b13–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa628/vi/tue_sy-thang" target="_blank" rel="noopener">sa628/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 A-nan trả lời: Phật dạy Thánh giới không đứt, không khuyết là "vì để tu tập bốn niệm xứ". Giới ở đây không phải mục đích tự thân mà là điều kiện cho tâm an trú.
@@ -128,7 +128,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <p class="viet">Tôn giả A-nan bảo Tôn giả Bạt-đà-la:</p>
 <p class="viet">“Có pháp tu tập, tu tập nhiều có thể khiến người tu hành không bị thoái chuyển, đó là bốn Niệm xứ. Những gì là bốn? Đó là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Sau khi hai Chánh sĩ bàn luận xong, trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 629 - T99 0175b25–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa629/vi/tue_sy-thang" target="_blank" rel="noopener">sa629/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 629 - T99 0175b25–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa629/vi/tue_sy-thang" target="_blank" rel="noopener">sa629/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA630 - Kinh Thanh Tịnh (<span class="han">行</span>)
@@ -142,7 +142,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <p class="viet">Tôn giả A-nan bảo Tôn giả Bạt-đà-la:</p>
 <p class="viet">“Có pháp tu tập, tu tập nhiều có thể khiến cho chúng sanh không thanh tịnh trở thành thanh tịnh và trở nên sáng chói, đó là bốn Niệm xứ. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Sau khi hai Tôn giả bàn luận xong, mỗi người trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 630 - T99 0175c04–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa630/vi/tue_sy-thang" target="_blank" rel="noopener">sa630/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 630 - T99 0175c04–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa630/vi/tue_sy-thang" target="_blank" rel="noopener">sa630/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA631 - Kinh Độ Bỉ Ngạn (<span class="han">行</span>)
@@ -156,7 +156,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <p class="viet">Tôn giả A-nan bảo Tôn giả Bạt-đà-la:</p>
 <p class="viet">“Có pháp tu tập, tu tập nhiều có thể khiến cho chúng sanh chưa qua bờ bên kia, sẽ được qua bờ bên kia, đó là bốn Niệm xứ. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ bàn luận xong, mỗi người trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 631 - T99 0175c12–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa631/vi/tue_sy-thang" target="_blank" rel="noopener">sa631/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 631 - T99 0175c12–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa631/vi/tue_sy-thang" target="_blank" rel="noopener">sa631/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA632 - Kinh A-la-hán (<span class="han">行</span>)
@@ -170,7 +170,7 @@ Bốn kinh SA629-632 là bốn cuộc hỏi đáp giữa Bạt-đà-la và A-nan
 <p class="viet">Tôn giả A-nan bảo Tôn giả Bạt-đà-la:</p>
 <p class="viet">“Có pháp tu tập, tu tập nhiều có thể đắc quả A-la-hán, đó là bốn Niệm xứ. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ bàn luận xong, mỗi người trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 632 - T99 0175c20–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa632/vi/tue_sy-thang" target="_blank" rel="noopener">sa632/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 632 - T99 0175c20–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa632/vi/tue_sy-thang" target="_blank" rel="noopener">sa632/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bốn câu hỏi (không thoái chuyển, thanh tịnh, qua bờ, A-la-hán) đều nhận một câu trả lời: bốn niệm xứ. Khuôn lặp giúp người nghe nhớ rằng một pháp tu có thể mang nhiều lợi ích.
@@ -184,7 +184,7 @@ Bốn câu hỏi (không thoái chuyển, thanh tịnh, qua bờ, A-la-hán) đ�
 <p class="viet">Một thời, Phật trú tại tinh xá Kê lâm, ấp Ba-liên-phất. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Được nói là tất cả các pháp. Tất cả pháp là bốn Niệm xứ, đó gọi là chánh thuyết. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Một thời, Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ thực hành theo.</p>
-<span class="kinh-cite">SA 633 - T99 0175c27–0176a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa633/vi/tue_sy-thang" target="_blank" rel="noopener">sa633/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 633 - T99 0175c27–0176a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa633/vi/tue_sy-thang" target="_blank" rel="noopener">sa633/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu "tất cả pháp là bốn niệm xứ" không có nghĩa ngoài bốn niệm xứ không có gì; ý là mọi điều cần thấy để giải thoát đều nằm trong bốn chỗ quán: thân, thọ, tâm, pháp.
@@ -199,7 +199,7 @@ Câu "tất cả pháp là bốn niệm xứ" không có nghĩa ngoài bốn ni�
 <p class="viet">“Nếu Tỳ-kheo nào, tu tập, tu tập nhiều đối với bốn Niệm xứ, thì gọi đó là Hiền thánh xuất ly. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như xuất ly, cũng vậy chính thức hết khổ, giải thoát khổ, được quả vị lớn, được pháp cam lộ, cứu cánh cam lộ, chứng pháp cam lộ, cũng nói đầy đủ như vậy.</p>
-<span class="kinh-cite">SA 634 - T99 0176a03–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa634/vi/tue_sy-thang" target="_blank" rel="noopener">sa634/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 634 - T99 0176a03–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa634/vi/tue_sy-thang" target="_blank" rel="noopener">sa634/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phần lược cuối kinh mở rộng: cũng vậy là hết khổ, giải thoát khổ, được quả lớn, được pháp cam lộ.
@@ -214,7 +214,7 @@ Phần lược cuối kinh mở rộng: cũng vậy là hết khổ, giải tho�
 <p class="viet">“Nếu Tỳ-kheo nào tu tập, tu tập nhiều đối với bốn Niệm xứ, có thể khiến cho chúng sanh không thanh tịnh trở thành thanh tịnh; chúng sanh đã thanh tịnh rồi khiến cho càng trở nên sáng chói. Những gì là bốn? Đóù là, sống quán thân trên thân; sống quán thọ, tâm, pháp trên pháp.”</p>
 <p class="viet">Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như thanh tịnh chúng sanh, cũng vậy chúng sanh chưa qua được bờ bên kia khiến cho qua, đắc A-la-hán, đắc Bích-chi-phật, đắc Vô thượng Bồ-đề cũng nói như trên.</p>
-<span class="kinh-cite">SA 635 - T99 0176a11–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa635/vi/tue_sy-thang" target="_blank" rel="noopener">sa635/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 635 - T99 0176a11–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa635/vi/tue_sy-thang" target="_blank" rel="noopener">sa635/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phần lược cuối kinh nối tiếp: qua bờ bên kia, đắc A-la-hán, đắc Bích-chi-phật, đắc Vô thượng Bồ-đề, cũng nói như trên.
@@ -233,7 +233,7 @@ Kinh dài nhất nhóm đặt bốn niệm xứ vào trọn con đường: Như 
 <p class="viet">“Người kia sau khi thành tựu được Giới luật Hiền thánh, lại khéo nhiếp thủ các căn, đi tới đi lui, quay nhìn, co duỗi, nằm ngồi, thức ngủ, nói năng, im lặng đều trụ ở trong chánh trí.</p>
 <p class="viet">“Người kia sau khi thành tựu Thánh giới, phòng hộ các căn môn này, lại tu tập chánh trí chánh niệm, tịch tịnh viễn ly; chỗ vắng, dưới bóng cây, hay trong phòng vắng, ngồi một mình, chánh thân, chánh niệm, buộc tâm an trụ, đoạn tham ưu thế gian, lìa tham dục, trừ sạch tham dục; dứt trừ các triền cái ở đời là sân nhuế, thùy miên, trạo hối, nghi; xa lìa các triền cái sân nhuế, thùy miên, trạo hối, nghi; trừ sạch các triền cái sân nhuế, thùy miên, trạo hối, nghi; đoạn trừ năm triền cái chúng làm tâm suy yếu tuệ bạc nhược, chướng ngại các giác phần, không hướng đến Niết-bàn. Thế nên, vị ấy an trú chánh niệm quán niệm thân trên nội thân, phương tiện tinh cần, chánh trí, chánh niệm, điều phục tham ưu của thế gian. Cũng vậy, an trú chánh niệm quán ngoại thân, nội ngoại thân, thọ tâm pháp trên pháp, cũng nói như vậy. Đó gọi là Tỳ-kheo tu bốn Niệm xứ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 636 - T99 0176a20–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa636/vi/tue_sy-thang" target="_blank" rel="noopener">sa636/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 636 - T99 0176a20–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa636/vi/tue_sy-thang" target="_blank" rel="noopener">sa636/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thứ tự này đáng nhớ: niệm xứ không đứng một mình. Trước đó là giới và phòng hộ các căn; ngay trước đó là bỏ năm triền cái (tham dục, sân nhuế, thùy miên, trạo hối, nghi) vốn "làm tâm suy yếu, tuệ bạc nhược".
@@ -247,7 +247,7 @@ Thứ tự này đáng nhớ: niệm xứ không đứng một mình. Trước �
 <p class="viet">Một thời, Phật trú tại tinh xá Kê lâm, ấp Ba-liên-phất. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nên tu bốn Niệm xứ. Nói đầy đủ như trên, chỉ có sự sai biệt là:… cho đến xuất gia như vậy, rồi ở nơi yên tĩnh, nhiếp trì Ba-la-đề-mộc-xoa, thành tựu luật nghi đầy đủ; đối với tội nhỏ nhặt cũng sanh lòng sợ hãi lớn, thọ trì học giới, lìa sát sanh, dứt sát sanh, không thích sát sanh,… cho đến tất cả nghiệp đạo như đã nói ở trước, y bát luôn ở bên mình, như chim có hai cánh. Thành tựu học giới như vậy là nhờ tu bốn Niệm xứ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 637 - T99 0176b21–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa637/vi/tue_sy-thang" target="_blank" rel="noopener">sa637/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 637 - T99 0176b21–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa637/vi/tue_sy-thang" target="_blank" rel="noopener">sa637/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh chỉ ghi phần khác với SA636: thay vì kể đủ, nói người xuất gia giữ Ba-la-đề-mộc-xoa, sợ cả lỗi nhỏ, y bát luôn bên mình "như chim có hai cánh".

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Tôn giả Ưu-đà-di đi qua nước Câu-tát-la, du hành trong nhân gian, đến thôn Câu-bàn-trà, trú trong vườn Am-la của nữ Bà-la-môn dòng họ Tỳ-nữu Ca-chiên-diên.</p>
 <p class="viet">Bấy giờ có những người đệ tử nhỏ tuổi của nữ Bà-la-môn Tỳ-nữu Ca-chiên-diên thị đi nhặt củi trong vườn Am-la, thấy Tôn giả Ưu-đà-di đang ngồi dưới bóng cây, tướng mạo đoan chánh, các căn vắng lặng, tâm ý an trụ, thành tựu sự điều phục bậc nhất; thấy vậy bèn đến chỗ ngài, cùng nhau thăm hỏi, rồi ngồi qua một bên. Bấy giờ, Tôn giả Ưu-đà-di vì các thiếu nữ, bằng nhiều hình thức, thuyết pháp, khích lệ họ xong, rồi im lặng. Sau khi nghe Tôn giả dạy, các thiếu niên tùy hỷ hoan hỷ, từ chỗ ngồi đứng dậy ra đi. Các thiếu nữ vác củi trở về chỗ nữ Bà-la-môn Tỳ-nữu Ca-chiên-diên thị, đặt củi xuống đất, rồi đến chỗ nữ Bà-la-môn Tỳ-nữu Ca-chiên-diên thị, thưa:</p>
 <p class="viet">“Hòa thượng ni của chúng con biết cho, trong vườn Am-la có Sa-môn Ưu-đà-di, dòng họ Cù-đàm đang ở nơi đó và nói pháp rất hay.”</p>
-<span class="kinh-cite">SA 253 - T99 0061c01–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0061c01–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời mời thọ trai - SA 253 ¶4-9</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả biết cho, nữ Bà-la-môn Tỳ-nữu Ca-chiên-diên, Hòa thượng của chúng con, mời Tôn giả ngày mai đến dùng cơm.”</p>
 <p class="viet">Bấy giờ, Ưu-đà-di im lặng nhận lời. Các thiếu nữ biết Tôn giả Ưu-đà-di đã nhận lời mời rồi, trở về chỗ nữ Bà-la-môn Tỳ-nữu Ca-chiên-diên, thưa:</p>
 <p class="viet">“Bạch Hòa thượng ni, chúng con đã vâng lời Hòa thượng ni mời Tôn giả Ưu-đà-di và Tôn giả Ưu-đà-di đã im lặng nhận lời mời rồi, xin Hòa- thượng-ni biết cho.”</p>
-<span class="kinh-cite">SA 253 - T99 0061c13–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0061c13–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ngồi không cung kính, Tôn giả không nói - SA 253 ¶10-14</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ở trong vườn Am-la Sa-môn Ưu-đà-di nói pháp rất hay.”</p>
 <p class="viet">Hòa thượng ni nói:</p>
 <p class="viet">“Ta cũng biết là ông ấy nói pháp rất hay. Nhưng qua ba lần mời đến cúng dường và hỏi pháp, luôn luôn bảo là chưa đúng lúc, không nói mà bỏ đi.”</p>
-<span class="kinh-cite">SA 253 - T99 0061c23–0062a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0061c23–0062a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các đệ tử nhắc về sự cung kính - SA 253 ¶15-19</div><div class="kinh-body">
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các đệ tử vâng lời dạy, thỉnh cúng dường trở lại như trước.</p>
 <p class="viet">Bấy giờ, Hòa thượng ni biết Tôn giả đã ăn uống xong xuôi, bà ta liền cởi giầy, sửa lại quần áo, ngồi xuống một chiếc ghế thấp, cung kính bạch:</p>
 <p class="viet">“Tôi có điều muốn hỏi, Tôn giả có rảnh mà trả lời cho không?”</p>
-<span class="kinh-cite">SA 253 - T99 0062a10–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0062a10–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khổ vui từ nhân duyên sanh - SA 253 ¶20-23</div><div class="kinh-body">
@@ -92,7 +92,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nghĩa ấy như thế nào?”</p>
 <p class="viet">Tôn giả Ưu-đà-di đáp:</p>
 <p class="viet">“A-la-ha nói, từ nhân duyên các khổ và lạc sanh.”</p>
-<span class="kinh-cite">SA 253 - T99 0062a17–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0062a17–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp về sáu căn - SA 253 ¶24-29</div><div class="kinh-body">
@@ -118,7 +118,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“A-la-ha nói, từ nhân duyên khổ vui sanh, là như vậy chăng?”</p>
 <p class="viet">Tôn giả Ưu-đà-di đáp:</p>
 <p class="viet">“Nữ Bà-la-môn, đúng như vậy.”</p>
-<span class="kinh-cite">SA 253 - T99 0062a24–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0062a24–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khổ vui diệt - SA 253 ¶30-33</div><div class="kinh-body">
@@ -133,7 +133,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cũng vậy, khi tai, mũi, lưỡi, thân, ý và tất cả thời cũng diệt tận vĩnh viễn không còn gì hết, thì bấy giờ còn tồn tại chăng các cảm thọ khổ, lạc, phi khổ phi lạc trong nội thân phát sanh bởi nhân duyên là ý xúc?”</p>
 <p class="viet">“Bạch Sa-môn, không.”</p>
 <p class="viet">“Như vậy, này nữ Bà-la-môn, đó là điều mà bậc A-la-ha nói, từ nhân duyên khổ vui, không khổ không vui diệt.”</p>
-<span class="kinh-cite">SA 253 - T99 0062b04–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0062b04–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -145,7 +145,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, nữ Bà-la-môn Tỳ-nữu Ca-chiên-diên, thấy pháp, đắc pháp, biết pháp, nhập pháp, vượt qua khỏi mọi nghi hoặc không do ai khác; thâm nhập vào giáo pháp của Phật, đối với pháp đạt được vô sở úy, từ chỗ ngồi đứng dậy sửa lại y phục, cung kính chắp tay bạch Tôn giả Ưu-đà-di:</p>
 <p class="viet">“Hôm nay, con quyết định, ngay từ bây giờ con xin qui y Phật, quy y Pháp, quy y Tăng, từ nay cho đến suốt đời con xin quy y Tam bảo.”</p>
 <p class="viet">Lúc bấy giờ Tôn giả Ưu-đà-di vì nữ Bà-la-môn nói pháp, soi sáng, chỉ bày, dạy bảo, làm cho vui vẻ, rồi từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 253 - T99 0062b13–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 253 - T99 0062b13–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa253/vi/tue_sy-thang" target="_blank" rel="noopener">sa253/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Đối chiếu tiếng Phạn

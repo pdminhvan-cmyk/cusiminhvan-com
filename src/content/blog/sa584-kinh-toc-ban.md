@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có một Thiên tử dung nhan tuyệt diệu, vào cuối đêm, đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, thân tỏa hào quang chiếu sáng khắp rừng Kỳ-đà, vườn Cấp cô độc. Vị Thiên tử kia nói kệ bạch Phật:</p>
 <p class="viet">Ngài có bản tộc chăng?<br>Có tộc nối dõi chăng?<br>Thân thuộc thảy đều không?<br>Làm sao cởi trói buộc?</p>
-<span class="kinh-cite">SA 584 - T99 0155b06–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 584 - T99 0155b06–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ta không có tộc bản - SA 584 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Ngã vô hữu tộc bản, diệc vô chuyển sanh tộc,<br>Câu tương thuộc vĩnh đoạn, giải thoát nhất thiết buộc.”</p>
 <p class="viet">Thế Tôn trả lời bằng bài kệ:</p>
 <p class="viet">Ta không có tộc bản<br>Cũng không tộc nối dõi;<br>Thân thuộc cắt vĩnh viễn,<br>Giải thoát mọi ràng buộc.</p>
-<span class="kinh-cite">SA 584 - T99 0155b10–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 584 - T99 0155b10–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là tộc bản? - SA 584 ¶4-5</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thế nào là tộc bản?<br>Thế nào là dòng tộc?<br>Thế nào có thân thuộc?<br>Thế nào dây trói chắc?</p>
 <p class="viet">Bấy giờ, Thế Tôn trả lời bằng bài kệ:</p>
 <p class="viet">Mẹ, tộc bản của đời;<br>Vợ là tộc nối dõi;<br>Có con có thân thuộc;<br>Ái là dây trói chặt.</p>
-<span class="kinh-cite">SA 584 - T99 0155b13–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 584 - T99 0155b13–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen giải thoát - SA 584 ¶6</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Thiện tai vô tộc bản, vô sanh tộc diệc thiện,<br>Thiện tai vô tướng thuộc, thiện tai buộc giải thoát.<br>Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết oán tất quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Rồi, Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lành thay không dòng họ,<br>Không sanh tộc cũng tốt;<br>Lành thay không tương thuộc!<br>Lành thay giải thoát buộc!<br>Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 584 - T99 0155b21–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 584 - T99 0155b21–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 584 - T99 0155b26–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 584 - T99 0155b26–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa584/vi/tue_sy-thang" target="_blank" rel="noopener">sa584/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

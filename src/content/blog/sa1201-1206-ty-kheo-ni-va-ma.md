@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đối tất cả ái hỷ,<br>Xa lìa mọi tối tăm;<br>Đối tịch diệt đã chứng,<br>Các lậu hết, an trụ.</p>
 <p class="viet">Biết rõ ngươi, ác ma,<br>Hãy biến khỏi nơi này.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: “Tỳ-kheo-ni Ưu-bát-la-sắc đã biết rõ tâm ta.” Rồi ôm lòng sầu lo, liền biến mất.</p>
-<span class="kinh-cite">SA 1201 - T99 0326c14–0327a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1201/vi/tue_sy-thang" target="_blank" rel="noopener">sa1201/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1201 - T99 0326c14–0327a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1201/vi/tue_sy-thang" target="_blank" rel="noopener">sa1201/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1202 - Kinh Thi-la (<span class="han">石室</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xả tất cả ưu khổ,<br>Xa lìa mọi tối tăm;<br>Đối tịch diệt, đã chứng,<br>Các lậu hết, an trụ.</p>
 <p class="viet">Đã biết ngươi, ác ma,<br>Hãy biến khỏi nơi này.</p>
 <p class="viet">Bấy giờ, Ma Ba-tuần tự nghĩ: ‘Tỳ-kheo-ni Thi-la đã biết rõ tâm ta.’ Nên ôm lòng lo lắng, liền biến mất.</p>
-<span class="kinh-cite">SA 1202 - T99 0327a20–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1202/vi/tue_sy-thang" target="_blank" rel="noopener">sa1202/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1202 - T99 0327a20–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1202/vi/tue_sy-thang" target="_blank" rel="noopener">sa1202/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Một trong những bài kệ vô ngã nổi tiếng nhất của Phật giáo được nói bởi một vị Tỳ-kheo-ni. Trí tuệ không phân biệt nam hay nữ.
@@ -94,7 +94,7 @@ Một trong những bài kệ vô ngã nổi tiếng nhất của Phật giáo �
 <p class="viet">Xả tất cả ưu khổ,<br>Xa lìa mọi tối tăm.<br>Đối tịch diệt, đã chứng,<br>Các lậu hết, an trụ.</p>
 <p class="viet">Vì biết ngươi, ác ma,<br>Hãy biến khỏi nơi này.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: “Tỳ-kheo-ni Tỳ-la đã biết rõ tâm ta.” Nên sanh lòng lo lắng, liền biến mất.</p>
-<span class="kinh-cite">SA 1203 - T99 0327b19–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1203/vi/tue_sy-thang" target="_blank" rel="noopener">sa1203/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1203 - T99 0327b19–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1203/vi/tue_sy-thang" target="_blank" rel="noopener">sa1203/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1205 - Kinh Giá-la (<span class="han">折羅</span>)
@@ -113,7 +113,7 @@ Một trong những bài kệ vô ngã nổi tiếng nhất của Phật giáo �
 <p class="viet">Lìa tất cả buồn vui,<br>Xả bỏ mọi tối tăm;<br>Đã tác chứng tịch diệt,<br>Phiền não hết, an trụ.</p>
 <p class="viet">Biết rõ ngươi, ác ma,<br>Hãy biến khỏi nơi này.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: ‘Tỳ-kheo-ni Giá-la đã biết rõ tâm ta.’ Trong lòng ôm lo lắng, liền biến mất.</p>
-<span class="kinh-cite">SA 1205 - T99 0328a16–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1205/vi/tue_sy-thang" target="_blank" rel="noopener">sa1205/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1205 - T99 0328a16–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1205/vi/tue_sy-thang" target="_blank" rel="noopener">sa1205/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1206 - Kinh Ưu-ba-giá-la (<span class="han">優婆折羅</span>)
@@ -133,7 +133,7 @@ Một trong những bài kệ vô ngã nổi tiếng nhất của Phật giáo �
 <p class="viet">Không động cũng không lay;<br>Không tập cận phàm phu;<br>Không rơi vào đường ma;<br>Ở nơi đó an vui;<br>Lìa tất cả ưu khổ,<br>Xả bỏ mọi tối tăm.</p>
 <p class="viet">Đã tác chứng tịch diệt,<br>Các lậu hết, an trụ.<br>Đã biết ngươi, ác ma,<br>Hãy biến khỏi nơi này.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: ‘Tỳ-kheo-ni Ưu-ba-giá-la đã biết rõ tâm ta’, trong lòng ôm lo, lặng lẽ biến mất.</p>
-<span class="kinh-cite">SA 1206 - T99 0328b17–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1206/vi/tue_sy-thang" target="_blank" rel="noopener">sa1206/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1206 - T99 0328b17–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1206/vi/tue_sy-thang" target="_blank" rel="noopener">sa1206/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

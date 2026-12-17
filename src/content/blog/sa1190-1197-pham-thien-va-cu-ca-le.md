@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Đúng vậy, Phạm thiên! Đúng vậy, Phạm thiên!</p>
 <p class="viet">Ở trong các chủng tánh,<br>Lưỡng túc tôn Sát-lợi;<br>Bậc Minh Hạnh đầy đủ,<br>Tối thắng trong loài người.</p>
 <p class="viet">Phật nói kinh này xong, Phạm thiên vương chủ thế giới Ta-bà nghe những gì Phật nói, hoan hỷ, tùy hỷ cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 1190 - T99 0322c05–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1190/vi/tue_sy-thang" target="_blank" rel="noopener">sa1190/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1190 - T99 0322c05–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1190/vi/tue_sy-thang" target="_blank" rel="noopener">sa1190/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1191 - Kinh Không Nhàn Xứ (<span class="han">空閑處</span>)
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tất cả Tu-đà-hoàn,<br>Hoặc đắc Tư-đà-hàm;<br>Cùng với A-na-hàm,<br>Số này cũng vô lượng.</p>
 <p class="viet">Không thể tính số được,<br>Sợ người bảo: nói dối.</p>
 <p class="viet">Sau khi Phạm thiên vương, chủ thế giới Ta-bà nghe những gì Phật nói, hoan hỷ, tùy hỷ, làm lễ Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 1191 - T99 0322c16–0323a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1191/vi/tue_sy-thang" target="_blank" rel="noopener">sa1191/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1191 - T99 0322c16–0323a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1191/vi/tue_sy-thang" target="_blank" rel="noopener">sa1191/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1192 - Kinh Tập Hội (<span class="han">集會</span>)
@@ -89,7 +89,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phạm thiên thứ tư nói kệ tiếp:</p>
 <p class="viet">Ai quy y nơi Phật,<br>Quyết không đọa đường ác;<br>Đã dứt thân làm người,<br>Được thân trời thọ lạc.</p>
 <p class="viet">Mỗi vị nói kệ xong, bốn Phạm thiên liền biến mất.</p>
-<span class="kinh-cite">SA 1192 - T99 0323a13–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1192/vi/tue_sy-thang" target="_blank" rel="noopener">sa1192/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1192 - T99 0323a13–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1192/vi/tue_sy-thang" target="_blank" rel="noopener">sa1192/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1193 - Kinh Cù-ca-lê (<span class="han">瞿迦黎</span>)
@@ -121,7 +121,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ở chỗ không thể lường,<br>Muốn khởi tâm suy lường;<br>Có người trí tuệ nào,<br>Mà sanh vọng tưởng này.</p>
 <p class="viet">Không thể lường, muốn lường,<br>Là che lấp phàm phu.”</p>
 <p class="viet">Phật nói kinh này xong, Phạm thiên vương, chủ thế giới Ta-bà nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy lễ Phật, rồi biến mất.</p>
-<span class="kinh-cite">SA 1193 - T99 0323b10–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1193/vi/tue_sy-thang" target="_blank" rel="noopener">sa1193/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1193 - T99 0323b10–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1193/vi/tue_sy-thang" target="_blank" rel="noopener">sa1193/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời phỉ báng dễ nói, khó rút lại. Kinh kể Cù-ca-lê được khuyên nhiều lần mà vẫn không dừng: điều đáng sợ nhất là không chịu nghe.
@@ -158,7 +158,7 @@ Lời phỉ báng dễ nói, khó rút lại. Kinh kể Cù-ca-lê được khuy
 <p class="viet">Có trăm ngàn địa ngục,<br>Tên Ni-la-phù-đà;<br>Ba ngàn sáu trăm ngục,<br>Và năm A-phù-đà.</p>
 <p class="viet">Chúng là ngục báng Phật,<br>Do ác nguyện miệng, ý.</p>
 <p class="viet">Phật nói kinh này xong, các Phạm thiên kia nghe những gì Phật dạy, hoan hỷ, tùy hỷ cúi đầu lễ dưới chân Phật, rồi biến mất.</p>
-<span class="kinh-cite">SA 1194 - T99 0323c17–0324b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1194/vi/tue_sy-thang" target="_blank" rel="noopener">sa1194/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1194 - T99 0323c17–0324b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1194/vi/tue_sy-thang" target="_blank" rel="noopener">sa1194/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1195 - Kinh Bà-cú Phạm (<span class="han">婆迦梵</span>)
@@ -191,7 +191,7 @@ Lời phỉ báng dễ nói, khó rút lại. Kinh kể Cù-ca-lê được khuy
 <p class="viet">Quyết định đã biết tôi,<br>Việc thọ mạng xưa nay;<br>Cũng biết hết tất cả,<br>Đây là Đấng Chánh Giác.</p>
 <p class="viet">Cho nên được thọ thân,<br>Ánh vàng chiếu rực khắp;<br>Thân Ngài đứng ở đây,<br>Sáng khắp cả thế gian.</p>
 <p class="viet">Bấy giờ, Thế Tôn vì Bà-cú Phạm thiên khai thị, chỉ giáo, soi sáng, là cho vui mừng xong. Ngài nhập chánh thọ như vậy biến khỏi cõi Phạm thiên và trở về thành Vương xá.</p>
-<span class="kinh-cite">SA 1195 - T99 0324b04–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1195/vi/tue_sy-thang" target="_blank" rel="noopener">sa1195/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1195 - T99 0324b04–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1195/vi/tue_sy-thang" target="_blank" rel="noopener">sa1195/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1196 - Kinh Tà Kiến (<span class="han">邪見</span>)
@@ -214,7 +214,7 @@ Lời phỉ báng dễ nói, khó rút lại. Kinh kể Cù-ca-lê được khuy
 <p class="viet">Bấy giờ, Tôn giả Đại Mục-kiền-liên liền nói kệ:</p>
 <p class="viet">Đại đức đủ ba minh,<br>Thông đạt biết tâm người;<br>Các La-hán lậu tận,<br>Số ấy không thể lường.</p>
 <p class="viet">Lúc ấy, Tôn giả Đại Mục-kiền-liên vì Phạm thiên kia thuyết pháp, khai thị, chỉ giáo, soi sáng và làm cho vui mừng xong, liền nhập tam-muội, với chánh thọ như vậy, biến khỏi cõi Phạm thiên và trở về nước Xá-vệ.</p>
-<span class="kinh-cite">SA 1196 - T99 0324c18–0325b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1196/vi/tue_sy-thang" target="_blank" rel="noopener">sa1196/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1196 - T99 0324c18–0325b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1196/vi/tue_sy-thang" target="_blank" rel="noopener">sa1196/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1197 - Kinh Nhập Diệt (<span class="han">入滅</span>)
@@ -243,7 +243,7 @@ Lời phỉ báng dễ nói, khó rút lại. Kinh kể Cù-ca-lê được khuy
 <p class="viet">Năm trăm lụa quấn thân,<br>Đốt cháy tiêu rụi hết.<br>Một ngàn tấm y mịn,<br>Y quấn thân Như Lai.</p>
 <p class="viet">Chỉ hai tấm không cháy,<br>Tối thượng và sấn thân.</p>
 <p class="viet">Khi Tôn giả A-nan nói kệ này rồi, thì các Tỳ-kheo im lặng thương nhớ.</p>
-<span class="kinh-cite">SA 1197 - T99 0325b03–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1197/vi/tue_sy-thang" target="_blank" rel="noopener">sa1197/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1197 - T99 0325b03–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1197/vi/tue_sy-thang" target="_blank" rel="noopener">sa1197/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

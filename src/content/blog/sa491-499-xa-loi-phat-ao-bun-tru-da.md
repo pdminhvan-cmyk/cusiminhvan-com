@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如閻浮車所問經，沙門出家所問亦如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Diêm-phù xa sở vấn kinh, sa-môn xuất gia sở vấn diệc như thị.</p>
 <p class="viet">Như kinh Diêm-phù-xa hỏi, kinh Sa-môn xuất gia hỏi cũng như vậy.</p>
-<span class="kinh-cite">SA 491 - T99 0128a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa491/vi/tue_sy-thang" target="_blank" rel="noopener">sa491/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 491 - T99 0128a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa491/vi/tue_sy-thang" target="_blank" rel="noopener">sa491/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA492 - Kinh Nê Thủy (<span class="han">泥水</span>)
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có Tỳ-kheo nào được vô lượng tam-muội, tự thân tác chứng, thành tựu và an trú, đối với sự diệt tận của hữu thân, Niết-bàn, này khi hoại diệt mà tâm sanh ra tin vui, không luyến tiếc hữu thân. Giống như người dùng bàn tay khô ráo, sạch sẽ, vịn vào cành cây, thì tay sẽ không bị dính theo cây. Vì sao? Vì bàn tay sạch. Cũng vậy, nếu Tỳ-kheo nào được vô lượng tam-muội, tự thân tác chứng, thành tựu và an trú, đối với sự diệt tận của hữu thân, Niết-bàn này khi hoại diệt mà tâm sanh ra tin vui, không luyến tiếc hữu thân; ngay trong đời này tùy thuận giáo pháp, cho đến khi mạng chung không còn sanh lại cõi này nữa.</p>
 <p class="viet">“Cho nên Tỳ-kheo phải siêng năng phương tiện phá tan vô minh. Giống như bên cạnh làng có ao bùn, nước từ bốn phía chảy vào, trời lại hay mưa, nước thường vào ao đầy dẫy, đồ dơ bẩn chảy ra hết, ao nước này trở nên trong sạch. Cũng vậy Tỳ-kheo ngay trong đời này mà tùy thuận giáo pháp; cho đến khi mạng chung sẽ không còn sanh trở lại cõi này. Bởi vậy, Tỳ-kheo phải siêng năng phương tiện phá tan vô minh.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe lời Tôn giả dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 492 - T99 0128b02–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa492/vi/tue_sy-thang" target="_blank" rel="noopener">sa492/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 492 - T99 0128b02–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa492/vi/tue_sy-thang" target="_blank" rel="noopener">sa492/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA493 - Kinh Thừa Thuyền Nghịch Lưu (<span class="han">乘船逆流</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo nào ở nơi đất trống, trong rừng hoặc dưới bóng cây, tư duy như vầy: ‘Trong nội tâm ta đã ly dục chưa?’ Tỳ-kheo này sẽ ở nơi cảnh giới hoặc tiếp nhận tịnh tướng, mà biết tâm mình đã xa lìa tướng ấy, không tùy thuận tiến vào dòng xoáy. Giống như lông chim vào lửa thì bị quắn lại, không có nở ra. Cũng vậy, Tỳ-kheo nào, hoặc tiếp nhận tịnh tướng mà tùy thuận viễn ly, không tùy thuận tiến vào dòng xoáy.</p>
 <p class="viet">“Tỳ-kheo, nên biết như vầy, đối với phương tiện thực hành tâm không biếng nhác, chứng đắc pháp, tịch tĩnh, tĩnh chỉ, an ổn, khoái lạc, thuần tịnh nhất tâm và tự nói: ‘Ta sau khi tư duy, đối với tịnh tướng, mà tùy thuận viễn ly, tùy thuận tu đạo, thì có thể tự xác nhận, đối với năm phẩm chất của dục, đã ly dục giải thoát.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe lời Tôn giả dạy, hoan hỷ, phụng hành.</p>
-<span class="kinh-cite">SA 493 - T99 0128b27–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa493/vi/tue_sy-thang" target="_blank" rel="noopener">sa493/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 493 - T99 0128b27–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa493/vi/tue_sy-thang" target="_blank" rel="noopener">sa493/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA494 - Kinh Khô Thọ (<span class="han">枯樹</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, sáng sớm, Tôn giả đắp y mang bát ra khỏi núi, vào thành Vương xá khất thực; thấy bên lề đường một cây đại thọ khô liền đến bên cây này trải tọa cụ ngồi ngay thẳng và nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu có Tỳ-kheo nào tu tập thiền tứ, đạt được thần thông, tâm được tự tại, muốn biến cây khô này thành đất, thì sẽ thành đất liền. Vì sao? Vì trong cây khô này có địa giới. Cho nên Tỳ-kheo có sức thần thông, tâm muốn tạo ra đất, tức thì thành đất không khác. Nếu có Tỳ-kheo nào đạt được sức thần thông, tự tại như ý, mà muốn khiến cây này thành nước, lửa, gió, vàng, bạc v.v… tất cả đều thành tựu không khác. Vì sao? Vì cây khô này có thủy giới. Cho nên, thiền tứ được sức thần thông, tự tại như ý; nếu muốn khiến cây khô này thành vàng, tức thì thành vàng không khác và những vật khác cũng đều thành tựu như vậy. Vì sao? Vì cây khô này có các giới. Cho nên, Tỳ-kheo thiền tứ, được sức thần thông, tự tại như ý, nến muốn làm thành các vật khác thì cũng đều thành tựu không khác. Tỳ-kheo nên biết, khi Tỳ-kheo thiền tứ, cảnh giới thần thông không thể nghĩ bàn. Cho nên, Tỳ-kheo phải tinh cần thiền tứ, học các thần thông.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe những gì Tôn giả dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 494 - T99 0128c20–0129a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa494/vi/tue_sy-thang" target="_blank" rel="noopener">sa494/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 494 - T99 0128c20–0129a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa494/vi/tue_sy-thang" target="_blank" rel="noopener">sa494/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA495 - Kinh Giới (<span class="han">戒</span>)
@@ -96,7 +96,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Người phạm giới, vì phá giới nên sở y sút giảm, tâm không an trú với sự an lạc. Vì tâm không an trú với sự an lạc nên mất hoan hỷ, tĩnh chỉ, an lạc, tam-muội tịch tĩnh; mất tri kiến như thật, sự yếm ly, ly dục, giải thoát, vĩnh viễn không thể đạt được Vô dư Niết-bàn. Giống như cây bị mục thì tất cả cành, lá, hoa, trái đều không thể thành tựu. Tỳ-kheo phạm giới lại cũng như vậy, công đức sút giảm, tâm không an trú với sự an lạc. Vì tâm không an trú với sự an lạc nên mất hoan hỷ, tĩnh chỉ, an lạc, tam-muội tịch tĩnh; mất tri kiến như thật, sự yếm ly, ly dục, giải thoát. Do thoái thất giải thoát nên vĩnh viễn không thể đạt được Vô dư Niết-bàn.</p>
 <p class="viet">“Tỳ-kheo trì giới, căn bản đầy đủ, sở y đầy đủ, tâm được tin vui. Vì được tin vui nên tâm được hoan hỷ, tĩnh chỉ, an lạc, đạt đến tam-muội tịch tĩnh, thấy biết như thật, yếm ly, ly dục, giải thoát. Do được giải thoát, nhanh chóng đạt đến Vô dư Niết-bàn. Ví như gốc cây không bị mục thời cành, lá, hoa, trái đều được thành tựu. Tỳ-kheo trì giới lại cũng như vậy, căn bản đầy đủ, sở y đầy đủ, tâm được tin vui. Vì được tin vui nên tâm được hoan hỷ, tĩnh chỉ, an lạc, đạt đến tam-muội tịch tĩnh, thấy biết như thật, yếm ly, ly dục, giải thoát. Do được giải thoát, nhanh chóng đạt đến Vô dư Niết-bàn.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe những gì đã nói, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 495 - T99 0129a10–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa495/vi/tue_sy-thang" target="_blank" rel="noopener">sa495/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 495 - T99 0129a10–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa495/vi/tue_sy-thang" target="_blank" rel="noopener">sa495/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA496 - Kinh Tránh (<span class="han">靜</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là Tỳ-kheo cử tội có thể tự phản tỉnh quán sát? Tỳ-kheo cử tội nên nghĩ như vầy: ‘Trưởng lão Tỳ-kheo này phạm tội không tốt khiến ta bắt gặp. Nếu vị ấy không phạm tội không tốt đó thì ta đâu có bắt gặp. Vì ta đã bắt gặp tội của người này khiến không vui nên phải nói ra. Còn những Tỳ-kheo khác nếu bắt gặp thì cũng sẽ không vui và cũng sẽ nêu tội. Sự tranh tụng cứ như vậy kéo dài tăng trưởng không dừng, không thể dùng Chánh pháp luật để ngăn chặn những tội đã làm, khiến cho dừng lại. Từ ngày hôm nay ta tự mình từ bỏ nó, như mình nộp thuế.’ Như vậy Tỳ-kheo cử tội nên khéo y cứ vào tư duy đúng, để nội tĩnh quán sát.</p>
 <p class="viet">“Cho nên, này các Tỳ-kheo, người có tội và người cử tội phải y cứ vào tư duy đúng, tự quán sát đừng để cho sự ngang ngạnh tăng trưởng thêm lên. Này các Tỳ-kheo, không nên tranh tụng nữa, nếu việc tranh tụng có khởi lên thì có thể dùng Chánh pháp luật ngăn chặn khiến nó dừng lại.”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe rồi, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 496 - T99 0129a28–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa496/vi/tue_sy-thang" target="_blank" rel="noopener">sa496/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 496 - T99 0129a28–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa496/vi/tue_sy-thang" target="_blank" rel="noopener">sa496/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA497 - Năm pháp của Tỳ-kheo cử tội
@@ -163,7 +163,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Nếu Tỳ-kheo nào cong vạy, giả dối, lừa gạt, bất tín, không hổ thẹn, biếng nhác, mất niệm, không định, ác tuệ, ngã mạn, trái với hạnh viễn ly, không kính Giới luật, không trọng hạnh Sa-môn, không cầu Niết-bàn, vì kế sống xuất gia, thì đối với Tỳ-kheo như vậy không nên dạy dỗ và nói chuyện. Vì sao? Vì những Tỳ-kheo này phá phạm hạnh. Nếu Tỳ-kheo nào không cong vạy, không giả dối, không lừa gạt, có lòng tin, hổ thẹn, tinh cần, chánh niệm, chánh định, trí tuệ, không ngã mạn, tâm giữ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, chí sùng Niết-bàn, vì pháp xuất gia, thì những Tỳ-kheo như vậy phải nên dạy dỗ. Vì sao? Vì những Tỳ-kheo này thường tu phạm hạnh, có thể tự đứng vững.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 497 - T99 0129b26–0130c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0129b26–0130c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả Xá-lợi-phất hỏi Tỳ-kheo muốn cử tội người khác cần những pháp gì. Phật dạy phải nói đúng lúc, đúng sự thật, lời nhu hòa, có lợi ích và với tâm từ; kinh còn chỉ cách người bị cử tội nên tự xét, và Tỳ-kheo thế nào thì nên dạy dỗ.
@@ -201,7 +201,7 @@ Tôn giả Xá-lợi-phất hỏi Tỳ-kheo muốn cử tội người khác c�
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Đúng vậy! Đúng vậy! Này Xá-lợi-phất, chư Phật quá khứ, vị lai và hiện tại thảy đều đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
-<span class="kinh-cite">SA 498 - T99 0130c08–0131a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 498 - T99 0130c08–0131a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tại Na-la-kiền-đà, Tôn giả Xá-lợi-phất nói lòng tin sâu xa rằng không Sa-môn, Bà-la-môn nào trong ba đời bằng sự giác ngộ của Thế Tôn. Phật hỏi lại, Tôn giả đáp mình biết theo pháp: chư Phật đều đoạn năm triền cái, trú bốn Niệm xứ, tu bảy Giác phần mà chứng Vô thượng Chánh đẳng giác.
@@ -231,7 +231,7 @@ Tại Na-la-kiền-đà, Tôn giả Xá-lợi-phất nói lòng tin sâu xa rằ
 <p class="viet">“Ví như trụ đá dài mười sáu khuỷu tay, cắm vào lòng đất tám khuỷu tay, gió bốn phương thổi đến cũng không thể lay động được. Cũng vậy, Tỳ-kheo với tâm pháp mà khéo tu tâm, có thể xa lìa tâm tham dục, tâm sân nhuế và tâm ngu si, được pháp không tham, không nhuế và không si, thì Tỳ-kheo này có thể tự xác nhận: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’</p>
 <p class="viet">“Ví như người đốt lửa chưa cháy, cháy rồi thì không đốt nữa. Cũng vậy, Tỳ-kheo với tâm pháp mà khéo tu tâm, có thể xa lìa tâm tham dục, tâm sân nhuế và tâm ngu si, được pháp không tham, không nhuế và không si, thì Tỳ-kheo này có thể tự xác nhận: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Tôn giả Xá-lợi-phất nói kinh này xong, các Tỳ-kheo nghe rồi, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 499 - T99 0131a26–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa499/vi/tue_sy-thang" target="_blank" rel="noopener">sa499/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 499 - T99 0131a26–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa499/vi/tue_sy-thang" target="_blank" rel="noopener">sa499/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Khi xung đột, cả người sai lẫn người chỉ ra cái sai đều có phần phải tự xét. Đó là cách giữ hòa khí mà không bỏ qua lỗi.

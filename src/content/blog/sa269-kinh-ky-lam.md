@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Những pháp không thích ứng của các ông, thì hãy nên lìa bỏ hết. Nếu buông bỏ những pháp này rồi, các ông sẽ được an vui lâu dài.</p>
 <p class="viet">“Tỳ-kheo, những pháp nào không thích ứng của các ông, mà các ông phải nhanh chóng lìa bỏ? Sắc, thọ, tưởng, hành, thức không phải là pháp thích ứng của các ông, hãy lìa bỏ hết. Nếu dứt sạch pháp này rồi các ông sẽ được an vui lâu dài.</p>
 <p class="viet">“Giống như cây cối trong rừng Kỳ-hoàn; có người đến chặt cành lá rồi đem đi, các ông cũng chẳng lấy làm lo buồn. Vì sao? Vì những cây này chẳng phải ta, chẳng phải sở hữu của ta. Cũng vậy, này các Tỳ-kheo, những gì không là thích ứng của các ông, hãy lìa bỏ tất cả. Nếu xa lìa hết rồi, các ông sẽ được an vui lâu dài. Những gì không phải thích ứng của các ông? Sắc không phải là thích ứng của các ông, phải lìa bỏ hết. Nếu xa lìa rồi thì sẽ được an vui lâu dài. Cũng vậy, thọ, tưởng, hành, thức không phải thích ứng của các ông, hãy nhanh chóng lìa bỏ. Nếu buông bỏ các pháp này rồi, sẽ được an vui lâu dài.</p>
-<span class="kinh-cite">SA 269 - T99 0070b02–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 269 - T99 0070b02–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỏi đáp về sắc - SA 269 ¶5-6</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu vô thường là khổ, là pháp biến dịch, vậy đa văn Thánh đệ tử ở trong đó có thấy có ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 269 - T99 0070b12–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 269 - T99 0070b12–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ, tưởng, hành, thức cũng vậy - SA 269 ¶7-8</div><div class="kinh-body">
@@ -74,14 +74,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu vô thường là khổ, là pháp biến dịch, vậy đa văn Thánh đệ tử ở trong đó có thấy có ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 269 - T99 0070b16–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 269 - T99 0070b16–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tất cả đều chẳng phải ngã - SA 269 ¶9</div><div class="kinh-body">
 <p class="han">「比丘！是故諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在。如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、不異我、不相在，聖弟子觀此五受陰非我、我所。如是觀時，於諸世間無所取著；無所取著者，自得涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Thị cố chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại. Như thị thọ, tưởng, hành, thức, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại, thánh đệ tử quán thử ngũ thọ ấm phi ngã, ngã sở. Như thị quán thời, ư chư thế gian vô sở thủ trước; vô sở thủ trước giả, tự đắc Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Tỳ-kheo, cho nên, những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng khác ngã, chẳng ở trong nhau. Cũng vậy, thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Thánh đệ tử phải quán sát năm thọ ấm này chẳng phải ngã, chẳng phải sở hữu của ngã. Lúc quán sát như vậy, đối với thế gian không có gì để chấp thủ. Vì không có gì để chấp thủ nên tự đạt Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 269 - T99 0070b20–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 269 - T99 0070b20–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，時諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, thời chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 269 - T99 0070b29–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 269 - T99 0070b29–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa269/vi/tue_sy-thang" target="_blank" rel="noopener">sa269/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

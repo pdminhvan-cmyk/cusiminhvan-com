@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Ta không nói có một pháp không được liễu tri, không được nhận thức, mà có thể cứu cánh biên tế khổ. Thế nào là không nói có một pháp không được liễu tri, không được nhận thức, mà cứu cánh biên tế khổ? Ta không nói, đối với mắt không được liễu tri, không được nhận thức, mà có thể cứu cánh biên tế khổ. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, Ta không nói không được liễu tri, không được nhận thức, mà có thể cứu cánh biên tế khổ. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 223 - T99 0055b07–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa223/vi/tue_sy-thang" target="_blank" rel="noopener">sa223/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 223 - T99 0055b07–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa223/vi/tue_sy-thang" target="_blank" rel="noopener">sa223/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 223 - T99 0055b13–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa223/vi/tue_sy-thang" target="_blank" rel="noopener">sa223/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 223 - T99 0055b13–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa223/vi/tue_sy-thang" target="_blank" rel="noopener">sa223/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

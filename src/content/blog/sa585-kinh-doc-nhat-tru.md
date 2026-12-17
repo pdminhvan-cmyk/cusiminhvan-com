@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sa-môn không lo buồn, không hoan hỷ phải không?”</p>
 <p class="viet">Phật bảo Thiên thần:</p>
 <p class="viet">“Đúng vậy! Đúng vậy!”</p>
-<span class="kinh-cite">SA 585 - T99 0155c01–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 585 - T99 0155c01–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Làm sao sống một mình? - SA 585 ¶4-5</div><div class="kinh-body">
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vì lìa các phiền não,<br>Vì chẳng có vui mừng;<br>Làm sao sống một mình,<br>Không bị buồn phá hoại?</p>
 <p class="viet">Thế Tôn nói kệ đáp:</p>
 <p class="viet">Giải thoát không ưu não,<br>Cũng không có hoan hỷ;<br>Buồn không thể phá hoại,<br>Nên Ta sống một mình.</p>
-<span class="kinh-cite">SA 585 - T99 0155c07–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 585 - T99 0155c07–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phiền não sanh hoan hỷ - SA 585 ¶6-7</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Làm sao không ưu não,<br>Làm sao không hoan hỷ;<br>Làm sao ngồi một mình,<br>Không bị buồn phá hoại?</p>
 <p class="viet">Thế Tôn nói kệ đáp:</p>
 <p class="viet">Phiền não sanh hoan hỷ,<br>Hoan hỷ sanh phiền não;<br>Không não cũng không hỷ,<br>Thiên thần nên gìn giữ.</p>
-<span class="kinh-cite">SA 585 - T99 0155c12–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 585 - T99 0155c12–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen - SA 585 ¶8</div><div class="kinh-body">
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên thần phục thuyết kệ ngôn: “Thiện tai vô phiền não, thiện tai vô hoan hỷ,<br>Thiện tai độc nhất trú, bất vi bất hỷ hoại.<br>Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên thần lại nói kệ:</p>
 <p class="viet">Lành thay! Không phiền não,<br>Lành thay! Không hoan hỷ;<br>Lành thay! Sống một mình,<br>Không bị buồn phá hoại?<br>Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 585 - T99 0155c18–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 585 - T99 0155c18–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -86,7 +86,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天神聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên thần văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên thần kia nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 585 - T99 0155c23–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 585 - T99 0155c23–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa585/vi/tue_sy-thang" target="_blank" rel="noopener">sa585/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

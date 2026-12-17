@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trên núi Kỳ-xà-quật, thành Vương xá.</p>
 <p class="viet">Bấy giờ Tôn giả La-hầu-la đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Biết như thế nào, thấy như thế nào, để nơi nội thức thân của con cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử?”</p>
-<span class="kinh-cite">SA 198 - T99 0050c08–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 198 - T99 0050c08–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật khen câu hỏi - SA 198 ¶4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo La-hầu-la: “Thiện tai! La-hầu-la! Năng vấn Như Lai thậm thâm chi nghĩa.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo La-hầu-la:</p>
 <p class="viet">“Lành thay, La-hầu-la! Ông đã có thể hỏi Như Lai về ý nghĩa sâu xa này.”</p>
-<span class="kinh-cite">SA 198 - T99 0050c11–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 198 - T99 0050c11–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán sáu căn như thật - SA 198 ¶5-7</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Mắt hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chẳng phải ngã, chẳng phải khác ngã, chẳng phải ở trong nhau, hãy biết như thật như vậy. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
 <p class="viet">“Này La-hầu-la, biết như vậy, thấy như vậy thì nơi nội thức thân của ta cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử.</p>
 <p class="viet">“Này La-hầu-la, như vậy, ngã, ngã sở, ngã mạn kết sử không sanh, thì này La-hầu-la, đó gọi là đoạn trừ kiến chấp ái trược, đắc chánh vô gián đẳng, cứu cánh biên tế của khổ.”</p>
-<span class="kinh-cite">SA 198 - T99 0050c12–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 198 - T99 0050c12–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả La-hầu-la văn Phật sở thuyết, hoan hỷ phụng hành. Như nội nhập xử, như thị ngoại nhập xử, sắc, thanh, hương, vị, xúc, pháp, nhãn thức, nhĩ, tỵ, thiệt, thân, ý thức, nhãn xúc, nhĩ, tỵ, thiệt, thân, ý xúc, nhãn xúc sanh thọ, nhĩ, tỵ, thiệt, thân, ý xúc sanh thọ, nhãn xúc sanh tưởng, nhĩ, tỵ, thiệt, thân, ý xúc sanh tưởng, nhãn xúc sanh tư, nhĩ, tỵ, thiệt, thân, ý xúc sanh tư, nhãn xúc sanh ái, nhĩ, tỵ, thiệt, thân, ý xúc sanh ái, diệc như thướng thuyết.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như nói về “nội nhập xứ,” cũng vậy, “ngoại nhập xứ: sắc, thanh, hương, vị, xúc, pháp; nhãn thức, nhĩ, tỷ, thiệt, thân, ý thức; nhãn xúc, nhĩ, tỷ, thiệt, thân, ý xúc; thọ phát sanh bởi nhãn xúc, thọ phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc; tưởng phát sanh bởi nhãn xúc, tưởng phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc; tư phát sanh bởi nhãn xúc, tư phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc; ái phát sanh bởi nhãn xúc, ái phát sanh bởi nhĩ, tỷ, thiệt, thân, ý xúc” đều nói như trên.</p>
-<span class="kinh-cite">SA 198 - T99 0050c19–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 198 - T99 0050c19–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa198/vi/tue_sy-thang" target="_blank" rel="noopener">sa198/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

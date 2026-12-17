@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, số đông Tỳ-kheo tụ tập nơi nhà ăn, có người có giác tưởng tham giác, có người có giác tưởng sân giác, hoặc có người có giác tưởng hại giác. Bấy giờ, Đức Thế Tôn biết tâm niệm của các Tỳ-kheo, nên đi đến nhà ăn, trải tọa cụ ngồi trước đại chúng, rồi bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông chớ khởi giác tưởng về tham giác, chớ khởi giác tưởng về nhuế giác, chớ khởi giác tưởng về hại giác. Vì sao? Vì những giác tưởng này chẳng lợi ích gì cho nghĩa, chẳng lợi ích gì cho pháp, chẳng lợi ích gì cho phạm hạnh, chẳng phải chánh trí, chẳng phải chánh giác, không chánh hướng Niết-bàn. Các ông nên khởi giác tưởng về Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Vì sao? Vì sự giác tưởng đối với bốn Thánh đế này có lợi ích cho nghĩa, lợi ích cho pháp, lợi ích cho phạm hạnh, là chánh trí, chánh giác, chánh hướng Niết-bàn. Cho nên, Tỳ-kheo, đối với bốn Thánh đế phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, chánh trí, chánh niệm, tinh tấn tu học.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 409 - T99 0109b20–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa409/vi/tue_sy-thang" target="_blank" rel="noopener">sa409/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 409 - T99 0109b20–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa409/vi/tue_sy-thang" target="_blank" rel="noopener">sa409/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA410 - Kinh Giác (2) (<span class="han">覺</span>)
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời… nói đầy đủ như trên, chỉ có sự sai biệt là:</p>
 <p class="viet">“Khởi giác tưởng về bà con thân thuộc; khởi giác tưởng về quốc thổ nhân dân; khởi giác tưởng về không chết, cho đến nghe lời Phật dạy, hoan hỷ phụng hành.”</p>
-<span class="kinh-cite">SA 410 - T99 0109c05–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa410/vi/tue_sy-thang" target="_blank" rel="noopener">sa410/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 410 - T99 0109c05–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa410/vi/tue_sy-thang" target="_blank" rel="noopener">sa410/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA413 - Kinh Vương Lực (<span class="han">大力</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói với các Tỳ-kheo:</p>
 <p class="viet">“Các ông bàn những việc về thế lực lớn, về sự giàu sang của các vua làm gì? Này các Tỳ-kheo, chớ luận bàn như vậy. Vì sao? Vì việc này không đem lại lợi ích gì cho nghĩa, pháp, phạm hạnh, cũng chẳng phải trí, chẳng phải chánh giác, chẳng đưa đến Niết-bàn. Các ông nên bàn Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Vì sao? Vì bốn Thánh đế này đem lại nhiều lợi ích về nghĩa, về pháp, về phạm hạnh, là chánh trí, chánh giác, chánh hướng Niết-bàn. Cho nên, Tỳ-kheo, đối với bốn Thánh đế, nếu chưa được hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 413 - T99 0110a04–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa413/vi/tue_sy-thang" target="_blank" rel="noopener">sa413/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 413 - T99 0110a04–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa413/vi/tue_sy-thang" target="_blank" rel="noopener">sa413/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA414 - Kinh Túc Mạng (<span class="han">宿命</span>)
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Này các Tỳ-kheo, các ông chớ bàn những việc đã làm đời trước. Vì sao? Vì việc này không đem lại nhiều lợi ích cho nghĩa, pháp, phạm hạnh, cũng chẳng phải trí, chẳng phải giác, chẳng đưa đến Niết-bàn. Này các Tỳ-kheo, các ông nên bàn Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Vì sao? Vì bốn Thánh đế này đem lại nhiều lợi ích cho nghĩa, pháp, phạm hạnh, là chánh trí, chánh giác, chánh hướng Niết-bàn. Cho nên, Tỳ-kheo, đối với bốn Thánh đế, nếu chưa được hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 414 - T99 0110a20–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa414/vi/tue_sy-thang" target="_blank" rel="noopener">sa414/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 414 - T99 0110a20–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa414/vi/tue_sy-thang" target="_blank" rel="noopener">sa414/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA415 - Kinh Đàn-việt (<span class="han">說論</span>)
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có số đông Tỳ-kheo tụ tập nơi nhà ăn, bàn luận như vầy: ‘Đàn-việt mỗ giáp kia làm thức ăn thô sơ, chúng ta ăn xong không thấy ngon, không thấy khỏe. Chi bằng chúng ta bỏ thức ăn thô này mà đi khất thực. Vì sao? Vì các Tỳ-kheo đi khất thực thường được thức ăn ngon, lại thấy sắc đẹp, có lúc lại nghe tiếng hay, có nhiều người quen biết, cũng được y phục, ngọa cụ, thuốc men.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn đang ở trong thiền định, bằng thiên nhĩ nghe tiếng bàn luận của các Tỳ-kheo, liền đi đến nhà ăn… Nói đầy đủ như vậy, cho đến, “hướng đúng Niết-bàn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 415 - T99 0110b06–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa415/vi/tue_sy-thang" target="_blank" rel="noopener">sa415/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 415 - T99 0110b06–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa415/vi/tue_sy-thang" target="_blank" rel="noopener">sa415/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA419 - Kinh Nghi (1) (<span class="han">疑</span>)
@@ -109,7 +109,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào đối với Phật có nghi, đối với Khổ Thánh đế cũng có nghi; Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế cũng có nghi. Nếu đối với Pháp, Tăng có nghi thì đối với Khổ Thánh đế cũng có nghi; Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế cũng có nghi. Nếu người nào đối với Phật không nghi hoặc, đối với Khổ Thánh đế cũng không nghi hoặc; đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế cũng không nghi hoặc. Nếu người nào đối với Pháp, Tăng không nghi hoặc, đối với Khổ Thánh đế cũng không nghi hoặc; Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế cũng không nghi hoặc.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 419 - T99 0111a02–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa419/vi/tue_sy-thang" target="_blank" rel="noopener">sa419/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 419 - T99 0111a02–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa419/vi/tue_sy-thang" target="_blank" rel="noopener">sa419/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA420 - Kinh Nghi (2) (<span class="han">疑</span>)
@@ -121,7 +121,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào đối với Khổ Thánh đế có nghi, thì đối với Phật cũng có nghi, đối với Pháp, Tăng có nghi. Đối với Khổ, Tập, Diệt, Đạo có nghi, thì đối với Phật cũng có nghi, đối với Pháp, Tăng có nghi. Nếu đối với Khổ Thánh đế không nghi, thì đối với Phật cũng không nghi, đối với Pháp, Tăng không nghi. Người đối với Tập, Diệt, Đạo Thánh đế không nghi, thì đối với Phật cũng không nghi, đối với Pháp, Tăng không nghi.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 420 - T99 0111a13–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa420/vi/tue_sy-thang" target="_blank" rel="noopener">sa420/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 420 - T99 0111a13–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa420/vi/tue_sy-thang" target="_blank" rel="noopener">sa420/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA423 - Kinh Đại Ám (<span class="han">大闇</span>)
@@ -136,7 +136,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Như vầy, còn có sự tối tăm đáng sợ hơn địa ngục này nữa. Đó là Sa-môn, Bà-la-môn đối với bốn Thánh đế không biết như thật, cho đến, rơi vào sự tối tăm cùng cực của sanh, lão, bệnh, tử, ưu, bi, khổ, não. Cho nên, các Tỳ-kheo đối với bốn Thánh đế, nếu chưa hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 423 - T99 0111b26–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa423/vi/tue_sy-thang" target="_blank" rel="noopener">sa423/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 423 - T99 0111b26–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa423/vi/tue_sy-thang" target="_blank" rel="noopener">sa423/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA424 - Kinh Minh Ám (1) (<span class="han">千明</span>)
@@ -151,7 +151,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Như vầy, còn có sự tối tăm đáng sợ hơn địa ngục này nữa. Đó là Sa-môn, Bà-la-môn đối với bốn Thánh đế không biết như thật, cho đến, rơi vào sự tối tăm cùng cực của sanh, lão, bệnh, tử, ưu, bi, khổ, não. Cho nên, các Tỳ-kheo đối với bốn Thánh đế, nếu chưa hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 424 - T99 0111c09–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa424/vi/tue_sy-thang" target="_blank" rel="noopener">sa424/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 424 - T99 0111c09–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa424/vi/tue_sy-thang" target="_blank" rel="noopener">sa424/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Những cuộc trò chuyện ở nhà ăn rất giống cuộc lướt mạng hôm nay: ai giàu hơn, ai giỏi hơn, quán nào dở. Kinh mời ta để ý thời gian của mình đang đi đâu.

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Lộc dã, Tiên nhân đọa xứ, nước Ba-la-nại.</p>
 <p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay, Ta sẽ nói về ấm và thọ ấm.</p>
-<span class="kinh-cite">SA 55 - T99 0013b14–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa55/vi/tue_sy-thang" target="_blank" rel="noopener">sa55/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 55 - T99 0013b14–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa55/vi/tue_sy-thang" target="_blank" rel="noopener">sa55/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là ấm và thọ ấm - SA 55 ¶2-4</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là ấm? Những gì là sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng được gọi chung là sắc ấm.</p>
 <p class="viet">“Tùy theo những gì là thọ, tưởng, hành, thức; tất cả được gọi chung là thọ, tưởng, hành, thức ấm. Đó gọi là ấm.</p>
 <p class="viet">“Thế nào là thọ ấm? Nếu sắc là hữu lậu, chấp thủ, thì sắc kia hoặc quá khứ, hoặc hiện tại, hoặc vị lai, phát sanh ra tham dục, sân nhuế, ngu si và các thứ tâm pháp tùy phiền não khác. Thọ, tưởng, hành, thức lại cũng như vậy. Đó gọi là thọ ấm.”</p>
-<span class="kinh-cite">SA 55 - T99 0013b14–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa55/vi/tue_sy-thang" target="_blank" rel="noopener">sa55/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 55 - T99 0013b14–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa55/vi/tue_sy-thang" target="_blank" rel="noopener">sa55/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 55 - T99 0013b22–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa55/vi/tue_sy-thang" target="_blank" rel="noopener">sa55/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 55 - T99 0013b22–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa55/vi/tue_sy-thang" target="_blank" rel="noopener">sa55/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

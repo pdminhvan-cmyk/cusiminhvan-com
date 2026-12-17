@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Người đời thật ít ai,<br>Vượt qua bờ bên kia.<br>Hết thảy các thế gian,<br>Quanh quẩn dạo bờ này.</p>
 <p class="viet">Nơi Chánh pháp luật này,<br>Nếu ai khéo tùy thuận;<br>Thì có thể vượt bờ,<br>Bờ sanh tử khó vượt.</p>
 <p class="viet">Sau khi Bà-la-môn Sanh Văn nghe những gì Phật đã dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 771 - T99 0201a26–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa771/vi/tue_sy-thang" target="_blank" rel="noopener">sa771/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 771 - T99 0201a26–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa771/vi/tue_sy-thang" target="_blank" rel="noopener">sa771/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ không phán xét mà chỉ quan sát: phần đông chúng ta "quanh quẩn bờ này", lặp lại những thói quen cũ. Bờ bên kia không ở xa, nó chính là cách thấy, nghĩ, nói, làm đúng.
@@ -59,7 +59,7 @@ Bài kệ không phán xét mà chỉ quan sát: phần đông chúng ta "quanh 
 <p class="han">如是，異比丘問尊者阿難、問佛、問諸比丘，此三經亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, dị Tỳ-kheo vấn tôn giả A-nan, vấn Phật, vấn chư Tỳ-kheo, thử tam kinh diệc như thướng thuyết.</p>
 <p class="viet">Ba kinh này cũng vậy: Có Tỳ-kheo nghe Tôn giả A-nan hỏi Phật, hỏi các Tỳ-kheo cũng nói như trên.</p>
-<span class="kinh-cite">SA 772 - T99 0201b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa772/vi/tue_sy-thang" target="_blank" rel="noopener">sa772/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 772 - T99 0201b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa772/vi/tue_sy-thang" target="_blank" rel="noopener">sa772/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Hán 異比丘問尊者阿難、問佛、問諸比丘 nghĩa là ba kinh: một Tỳ-kheo hỏi Tôn giả A-nan, hỏi Phật, hỏi các Tỳ-kheo; bản Việt viết "Có Tỳ-kheo nghe Tôn giả A-nan hỏi Phật, hỏi các Tỳ-kheo". Bài giữ nguyên văn bản Việt.
@@ -70,7 +70,7 @@ Ghi chú bản dịch: bản Hán 異比丘問尊者阿難、問佛、問諸比�
 <p class="han">如是，異比丘問尊者阿難、問佛、問諸比丘，此三經亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, dị Tỳ-kheo vấn tôn giả A-nan, vấn Phật, vấn chư Tỳ-kheo, thử tam kinh diệc như thướng thuyết.</p>
 <p class="viet">Ba kinh này cũng vậy: Có Tỳ-kheo nghe Tôn giả A-nan hỏi Phật, hỏi các Tỳ-kheo cũng nói như trên.</p>
-<span class="kinh-cite">SA 773 - T99 0201b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa773/vi/tue_sy-thang" target="_blank" rel="noopener">sa773/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 773 - T99 0201b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa773/vi/tue_sy-thang" target="_blank" rel="noopener">sa773/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA774 - Kinh Tỳ-kheo Hỏi Các Tỳ-kheo (<span class="han">彼岸</span>)
@@ -79,7 +79,7 @@ Ghi chú bản dịch: bản Hán 異比丘問尊者阿難、問佛、問諸比�
 <p class="han">如是，異比丘問尊者阿難、問佛、問諸比丘，此三經亦如上說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, dị Tỳ-kheo vấn tôn giả A-nan, vấn Phật, vấn chư Tỳ-kheo, thử tam kinh diệc như thướng thuyết.</p>
 <p class="viet">Ba kinh này cũng vậy: Có Tỳ-kheo nghe Tôn giả A-nan hỏi Phật, hỏi các Tỳ-kheo cũng nói như trên.</p>
-<span class="kinh-cite">SA 774 - T99 0201b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa774/vi/tue_sy-thang" target="_blank" rel="noopener">sa774/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 774 - T99 0201b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa774/vi/tue_sy-thang" target="_blank" rel="noopener">sa774/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA775 - Kinh Pháp Bên Trong (1) (<span class="han">一法</span>)
@@ -92,7 +92,7 @@ Ghi chú bản dịch: bản Hán 異比丘問尊者阿難、問佛、問諸比�
 <p class="viet">“Ở trong nội pháp, Ta không thấy một pháp nào có thể khiến pháp ác bất thiện chưa sanh, khởi sanh; đã sanh rồi khiến tái sanh và tăng trưởng, như nói về không chánh tư duy. Các Tỳ-kheo, không chánh tư duy, thì tà kiến chưa khởi khiến khởi, đã khởi rồi tái sanh khiến tăng trưởng. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định cũng nói như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, ở trong nội pháp, Ta không thấy một pháp nào khiến pháp ác bất thiện chưa sanh, không sanh; pháp ác bất thiện đã sanh rồi khiến cho diệt, như nói về chánh tư duy. Các Tỳ-kheo, chánh tư duy, thì tà kiến chưa sanh, khiến không sanh; đã sanh rồi, khiến cho diệt. Như tà kiến, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định cũng nói như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 775 - T99 0201b14–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa775/vi/tue_sy-thang" target="_blank" rel="noopener">sa775/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 775 - T99 0201b14–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa775/vi/tue_sy-thang" target="_blank" rel="noopener">sa775/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA776 - Kinh Pháp Bên Trong (2) (<span class="han">一法</span>)
@@ -105,7 +105,7 @@ Ghi chú bản dịch: bản Hán 異比丘問尊者阿難、問佛、問諸比�
 <p class="viet">“Ở trong nội pháp Ta không thấy một pháp nào khiến pháp thiện chưa sanh, không sanh; pháp thiện đã sanh rồi, khiến cho thoái thất như đã nói về không chánh tư duy. Các Tỳ-kheo, không chánh tư duy, thì chánh kiến chưa sanh, khiến cho không sanh; chánh kiến đã sanh rồi, khiến cho thoái thất. Cũng vậy, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh, khiến cho không sanh; đã sanh rồi, khiến cho thoái thất.</p>
 <p class="viet">“Này các Tỳ-kheo, ở trong nội pháp, Ta không thấy một pháp nào khiến pháp thiện chưa sanh, khiến cho sanh; pháp thiện đã sanh rồi khiến tái sanh và làm tăng trưởng, như đã nói về chánh tư duy. Các Tỳ-kheo chánh tư duy, thì chánh kiến chưa sanh, khiến cho sanh; chánh kiến đã sanh rồi khiến tái sanh và làm tăng trưởng. Cũng vậy, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh khiến cho sanh; đã sanh rồi khiến tái sanh và làm tăng trưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 776 - T99 0201b26–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa776/vi/tue_sy-thang" target="_blank" rel="noopener">sa776/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 776 - T99 0201b26–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa776/vi/tue_sy-thang" target="_blank" rel="noopener">sa776/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA777 - Kinh Pháp Bên Trong (3) (<span class="han">一法</span>)
@@ -118,7 +118,7 @@ Ghi chú bản dịch: bản Hán 異比丘問尊者阿難、問佛、問諸比�
 <p class="viet">“Ở trong nội pháp, Ta không thấy một pháp nào khiến pháp ác bất thiện chưa sanh, khiến cho sanh; pháp ác bất thiện đã sanh rồi, khiến tái sanh và làm tăng trưởng; pháp thiện chưa sanh, không cho sanh; đã sanh rồi khiến thoái thất, đó là không chánh tư duy. Các Tỳ-kheo, không chánh tư duy, thì tà kiến chưa sanh, khiến cho sanh, đã sanh rồi khiến tái sanh và làm tăng trưởng; chánh kiến chưa sanh, không cho sanh; đã sanh rồi, khiến thoái thất. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định chưa sanh, khiến cho sanh; đã sanh rồi, khiến tái sanh và làm tăng trưởng; chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh, không cho sanh; đã sanh rồi, khiến thoái thất.</p>
 <p class="viet">“Này các Tỳ-kheo, ở trong nội pháp, Ta không thấy một pháp nào là pháp ác bất thiện chưa sanh, khiến cho sanh; pháp ác bất thiện đã sanh rồi, khiến cho diệt; pháp thiện chưa sanh, khiến cho sanh; pháp thiện đã sanh rồi, khiến tái sanh và làm tăng trưởng, như nói về chánh tư duy. Các Tỳ-kheo, chánh tư duy, thì sẽ khiến cho tà kiến chưa sanh, không sanh; tà kiến đã sanh rồi, khiến cho diệt; chánh kiến chưa sanh, khiến cho sanh; chánh kiến đã sanh rồi, khiến tái sanh và làm tăng trưởng. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định chưa sanh, khiến không sanh; đã sanh rồi, khiến cho diệt; chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh, khiến sanh; đã sanh rồi khiến tái sanh và làm tăng trưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 777 - T99 0201c10–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa777/vi/tue_sy-thang" target="_blank" rel="noopener">sa777/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 777 - T99 0201c10–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa777/vi/tue_sy-thang" target="_blank" rel="noopener">sa777/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: ở đoạn về chánh tư duy, bản Việt viết "pháp ác bất thiện chưa sanh, khiến cho sanh", trong khi bản Hán là 未生惡不善法令不生 (chưa sanh thì khiến không sanh). Bài giữ nguyên văn; nên hiểu theo bản Hán.
@@ -133,7 +133,7 @@ Ghi chú bản dịch: ở đoạn về chánh tư duy, bản Việt viết "ph�
 <p class="viet">“Ở trong ngoại pháp, Ta không thấy một pháp nào khiến cho pháp ác bất thiện chưa sanh lại sanh; pháp ác bất thiện đã sanh rồi, khiến tái sanh và làm tăng trưởng, như nói về ác tri thức, ác bạn đảng, ác tùy tùng. Các Tỳ-kheo, ác tri thức, ác bạn đảng, ác tùy tùng có thể khiến cho tà kiến chưa sanh, khiến cho sanh; tà kiến đã sanh rồi, khiến tái sanh và làm tăng trưởng. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định chưa sanh khiến cho sanh; đã sanh rồi khiến tái sanh và làm tăng trưởng.</p>
 <p class="viet">“Này các Tỳ-kheo, ở trong ngoại pháp, Ta không thấy một pháp nào khiến cho pháp ác bất thiện chưa sanh, không sanh; pháp ác bất thiện đã sanh rồi, khiến cho diệt, như nói về thiện tri thức, thiện bạn đảng, thiện tùy tùng. Các Tỳ-kheo, thiện tri thức, thiện bạn đảng, thiện tùy tùng có thể khiến cho tà kiến chưa sanh, không sanh; tà kiến đã sanh rồi, khiến diệt. Cũng vậy, tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định chưa sanh, không cho sanh; đã sanh rồi, khiến diệt.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 778 - T99 0201c30–0202a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa778/vi/tue_sy-thang" target="_blank" rel="noopener">sa778/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 778 - T99 0201c30–0202a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa778/vi/tue_sy-thang" target="_blank" rel="noopener">sa778/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA779 - Kinh Pháp Bên Ngoài (2) (<span class="han">一法</span>)
@@ -145,7 +145,7 @@ Ghi chú bản dịch: ở đoạn về chánh tư duy, bản Việt viết "ph�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Ở trong ngoại pháp, Ta không thấy một pháp nào có thể khiến cho pháp thiện chưa sanh, khiến sanh; pháp thiện đã sanh rồi, khiến tái sanh và làm tăng trưởng, như đã nói về thiện tri thức, thiện bạn đảng, thiện tùy tùng. Các Tỳ-kheo, thiện tri thức, thiện bạn đảng, thiện tùy tùng có thể khiến cho chánh kiến chưa sanh, sanh; chánh kiến đã sanh rồi khiến tái sanh và làm tăng trưởng. Cũng vậy, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định chưa sanh, khiến sanh; đã sanh rồi khiến tái sanh và làm tăng trưởng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 779 - T99 0202a15–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa779/vi/tue_sy-thang" target="_blank" rel="noopener">sa779/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 779 - T99 0202a15–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa779/vi/tue_sy-thang" target="_blank" rel="noopener">sa779/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thiện tri thức không chỉ là thầy dạy, mà cả bạn bè và những người mình thường ở cùng. Môi trường quanh ta góp phần lớn vào việc ta trở thành người thế nào.

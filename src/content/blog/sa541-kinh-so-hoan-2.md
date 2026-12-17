@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả có được an ổn, cảm thấy an lạc không?”</p>
 <p class="viet">Tôn giả A-na-luật đáp:</p>
 <p class="viet">“Tôi được an ổn, cảm thấy an lạc. Các thứ đau đớn nơi thân thể đều đã bớt dần.”</p>
-<span class="kinh-cite">SA 541 - T99 0140c14–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 541 - T99 0140c14–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm trụ ở đâu? - SA 541 ¶5-6</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tâm trụ ở chỗ nào mà những đau nhức của thân dần dần được an ổn?”</p>
 <p class="viet">Tôn giả A-na-luật đáp:</p>
 <p class="viet">“An trụ bốn Niệm xứ, nên những đau nhức của thân dần dần được an ổn. Những gì là bốn Niệm xứ? Đó là, niệm xứ quán thân trên nội thân cho đến niệm xứ quán thọ, tâm, pháp. Đó gọi là trụ bốn Niệm xứ. Do an trụ bốn Niệm xứ này nên những đau nhức của thân dần dần được an ổn.”</p>
-<span class="kinh-cite">SA 541 - T99 0140c18–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 541 - T99 0140c18–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，諸正士共論議已，歡喜隨喜，各從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư chánh sĩ cộng luận nghị dĩ, hoan hỷ tùy hỷ, các tòng tọa khởi nhi khứ.</p>
 <p class="viet">Các Tôn giả bàn luận xong, tùy hỷ vui vẻ, mỗi người từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 541 - T99 0140c22–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 541 - T99 0140c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

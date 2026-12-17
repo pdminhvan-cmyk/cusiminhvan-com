@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi ấy, có Thiên tử khác nói kệ:</p>
 <p class="viet">Người đến Ma-già-đà,<br>Người đến Câu-tát-la;<br>Hoặc đến Kim cương địa,<br>Mọi nơi, tu viễn ly.</p>
 <p class="viet">Giống như cầm thú hoang,<br>Tùy sở thích dạo chơi.</p>
-<span class="kinh-cite">SA 1331 - T99 0367c02–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1331/vi/tue_sy-thang" target="_blank" rel="noopener">sa1331/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1331 - T99 0367c02–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1331/vi/tue_sy-thang" target="_blank" rel="noopener">sa1331/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1332 - Kinh Ham Ngủ (<span class="han">睡眠</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chuyên cầu Bát-niết-bàn,<br>Tại sao mà ham ngủ?<br>Khởi minh, đoạn vô minh,<br>Diệt tận các hữu lậu.</p>
 <p class="viet">Điều phục thân sau cùng,<br>Tại sao ham ngủ nghỉ?</p>
 <p class="viet">Khi vị Thiên thần kia nói kệ, Tỳ-kheo này nghe xong, chuyên tinh tư duy đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1332 - T99 0367c18–0368a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1332/vi/tue_sy-thang" target="_blank" rel="noopener">sa1332/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1332 - T99 0367c18–0368a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1332/vi/tue_sy-thang" target="_blank" rel="noopener">sa1332/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bản Việt viết "có các Tỳ-kheo" ở đầu kinh rồi nói về "Tỳ-kheo" số ít. Bài giữ nguyên văn bản Việt.
@@ -90,7 +90,7 @@ Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bả
 <p class="viet">Nơi pháp luật Như Lai,<br>Giữ tâm, chớ buông lung.<br>Trần cấu là ngu si,<br>Chẳng phải bụi thế gian.</p>
 <p class="viet">Người trí tuệ sáng suốt,<br>Phải xả trần cấu kia;<br>Nơi pháp luật Như Lai,<br>Giữ tâm không buông lung.</p>
 <p class="viet">Sau khi Thiên thần kia nói kệ rồi, Tỳ-kheo này nghe những gì vị kia đã nói, chuyên tinh tư duy, trừ bỏ phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1333 - T99 0368a13–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1333/vi/tue_sy-thang" target="_blank" rel="noopener">sa1333/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1333 - T99 0368a13–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1333/vi/tue_sy-thang" target="_blank" rel="noopener">sa1333/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1334 - Kinh Bất Chánh Tư Duy (<span class="han">倒淨</span>)
@@ -104,7 +104,7 @@ Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bả
 <p class="viet">Tôn trọng Phật, Pháp, Tăng,<br>Và tự giữ tịnh giới.<br>Luôn sanh tâm tùy hỷ,<br>Hỷ lạc càng tăng tiến.</p>
 <p class="viet">Nhờ tâm hoan hỷ đó,<br>Cứu cánh, thoát khổ nhanh.</p>
 <p class="viet">Sau khi Thiên thần kia nói kệ khuyến khích rồi, Tỳ-kheo này chuyên tinh tư duy, tận trừ các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1334 - T99 0368b10–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1334/vi/tue_sy-thang" target="_blank" rel="noopener">sa1334/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1334 - T99 0368b10–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1334/vi/tue_sy-thang" target="_blank" rel="noopener">sa1334/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1335 - Kinh Giữa Trưa (<span class="han">安住</span>)
@@ -119,7 +119,7 @@ Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bả
 <p class="viet">Hôm nay trời đứng bóng,<br>Chim chóc đều lặng thinh;<br>Hoang vắng chợt có tiếng,<br>Vì tâm ông không vui.</p>
 <p class="viet">Hay xả tâm không vui,<br>Chuyên vui tu chánh thọ.</p>
 <p class="viet">Sau khi Thiên thần kia nói kệ làm cho Tỳ-kheo này tỉnh ngộ rồi, Tỳ-kheo này chuyên tinh tư duy, trừ bỏ phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1335 - T99 0368b23–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1335/vi/tue_sy-thang" target="_blank" rel="noopener">sa1335/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1335 - T99 0368b23–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1335/vi/tue_sy-thang" target="_blank" rel="noopener">sa1335/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1336 - Kinh A-na-luật (<span class="han">闍利那</span>)
@@ -137,7 +137,7 @@ Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bả
 <p class="viet">Người cầu sanh nơi đó,<br>Đây cũng là khổ lớn.<br>Xà-lân-ni, nên biết,<br>Ta không nguyện sanh kia.</p>
 <p class="viet">Sanh tử đã hết hẳn,<br>Không còn tái sanh nữa.</p>
 <p class="viet">Sau khi Tôn giả A-na-luật nói những lời này, Thiên tử Xà-lân-ni nghe những gì Tôn giả A-na-luật nói, hoan hỷ, tùy hỷ liền biến mất.</p>
-<span class="kinh-cite">SA 1336 - T99 0368c06–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1336/vi/tue_sy-thang" target="_blank" rel="noopener">sa1336/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1336 - T99 0368c06–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1336/vi/tue_sy-thang" target="_blank" rel="noopener">sa1336/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1337 - Kinh Tụng Kinh (<span class="han">誦習</span>)
@@ -152,7 +152,7 @@ Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bả
 <p class="viet">Xưa, vì chưa lìa dục,<br>Tâm thường ưa pháp cú;<br>Nay, vì đã lìa dục,<br>Việc tụng thuyết đã xong.</p>
 <p class="viet">Trước, biết đạo đã đủ,<br>Thấy, nghe đạo làm gì?<br>Các thấy, nghe thế gian,<br>Bằng chánh trí buông hết.</p>
 <p class="viet">Sau khi Thiên thần nghe những gì Tỳ-kheo nói, hoan hỷ, tùy hỷ, liền biến mất.</p>
-<span class="kinh-cite">SA 1337 - T99 0368c24–0369a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1337/vi/tue_sy-thang" target="_blank" rel="noopener">sa1337/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1337 - T99 0368c24–0369a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1337/vi/tue_sy-thang" target="_blank" rel="noopener">sa1337/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1338 - Kinh Bát-đàm-ma (<span class="han">花</span>)
@@ -180,7 +180,7 @@ Ghi chú bản dịch: bản Hán kể về một Tỳ-kheo (有異比丘), bả
 <p class="viet">Lúc ấy, Thiên thần kia lại nói kệ:</p>
 <p class="viet">Tôi chẳng phải nô lệ<br>Ngài mua, hay người cho;<br>Làm sao luôn theo ngài,<br>Lúc nào cũng nhắc nhở?<br>Nay ngài nên tự biết,<br>Mọi việc lợi ích kia.</p>
 <p class="viet">Sau khi Thiên thần kia nói rồi, Tỳ-kheo này nghe những gì người ấy nói, hoan hỷ, tùy hỷ từ chỗ ngồi đứng dậy ra về, một mình nơi chỗ thanh vắng, chuyên tinh tư duy, đoạn các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1338 - T99 0369a10–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1338/vi/tue_sy-thang" target="_blank" rel="noopener">sa1338/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1338 - T99 0369a10–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1338/vi/tue_sy-thang" target="_blank" rel="noopener">sa1338/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Áo càng trắng, vết bẩn càng lộ. Người càng muốn sống tốt thì càng nên để ý những lỗi nhỏ, thay vì so mình với người làm sai lớn hơn.

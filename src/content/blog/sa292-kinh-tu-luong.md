@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Tư lương quán sát như thế để chân chánh diệt tận khổ, đạt đến nơi tột cùng của mé khổ? Khi tư lương về tất cả những cái khổ khác nhau của chúng sanh; các khổ này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Khi suy nghĩ thì biết rằng, do thủ làm nhân, thủ tập, thủ sanh, thủ xúc. Nếu thủ này diệt, không còn sót, thì chắc chắn các khổ này cũng sẽ diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ, nghĩa là thủ đã diệt.</p>
 <p class="viet">“Lại nữa, Tỳ-kheo tư lương quán sát, để chân chánh diệt khổ và đạt đến nơi tột cùng của mé khổ; khi ấy, tư duy thủ kia do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Tư duy, thủ này do ái làm nhân, ái tập, ái sanh, ái xúc. Khi ái này vĩnh viễn diệt, không còn, thì thủ cũng theo đó mà diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ, nghĩa là ái đã diệt.</p>
-<span class="kinh-cite">SA 292 - T99 0082c19–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 292 - T99 0082c19–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Từ ái lần ngược đến danh sắc - SA 292 ¶4-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, này các Tỳ-kheo, khi tư lương quán sát, để chân chánh diệt khổ và đến nơi tột cùng của mé khổ; tư duy thọ này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Nên biết thọ này do xúc làm nhân, xúc tập, xúc sanh, xúc duyên. Khi xúc này vĩnh viễn diệt mất, không còn sót, thì thọ cũng bị diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ.</p>
 <p class="viet">“Lại nữa, này các Tỳ-kheo, khi tư lương quán sát, để chân chánh diệt khổ và đến nơi tột cùng của mé khổ; tư duy xúc này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Nên biết xúc này do sáu nhập xứ làm nhân, sáu nhập xứ tập, sáu nhập xứ sanh, sáu nhập xứ xúc. Khi sáu nhập xứ này diệt, không còn sót, thì xúc cũng bị diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ.</p>
 <p class="viet">“Lại nữa, này các Tỳ-kheo, khi tư lương quán sát, để chân chánh diệt khổ và đến nơi tột cùng của mé khổ; tư duy sáu nhập xứ này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Nên biết sáu nhập xứ này là do danh sắc làm nhân, danh sắc tập, danh sắc sanh, danh sắc xúc; nên khi danh sắc này diệt hết, không còn sót, thì sáu nhập xứ cũng bị diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ, nghĩa là danh sắc diệt.</p>
-<span class="kinh-cite">SA 292 - T99 0082c29–0083a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 292 - T99 0082c29–0083a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Danh sắc do thức, thức do hành, hành do vô minh - SA 292 ¶8-10</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, này các Tỳ-kheo, khi tư lương quán sát, để chân chánh diệt khổ và đến nơi tột cùng của mé khổ; tư duy danh sắc này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Nên biết danh sắc là do thức làm nhân, thức tập, thức sanh, thức xúc; khi thức này diệt không còn, thì danh sắc cũng bị diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ, nghĩa là thức diệt.</p>
 <p class="viet">“Lại nữa, này các Tỳ-kheo, khi tư lương quán sát, để chân chánh diệt khổ và đến nơi tột cùng của mé khổ; tư duy thức này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Nên biết thức này là do hành làm nhân, hành tập, hành sanh, hành xúc. Khi làm các phước hành, thì thiện thức sanh; làm những hành không phước, không thiện thì thức bất thiện sanh; làm hành vô sở hữu, thì thức vô sở hữu sanh. Vì cái thức này do hành làm nhân, hành tập, hành sanh, hành xúc; nên khi hành kia diệt, không còn thì thức cũng bị diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ, nghĩa là hành diệt.</p>
 <p class="viet">“Lại nữa, này các Tỳ-kheo, khi tư lương quán sát, để chân chánh diệt khổ và đến nơi tột cùng của mé khổ; tư duy hành này do cái gì là nhân, cái gì là tập, cái gì sanh, cái gì xúc? Nên biết hành này do vô minh làm nhân, vô minh tập, vô minh sanh, vô minh xúc. Phước hành này do vô minh làm duyên, phi phước hành cũng do vô minh làm duyên, phi phước phi phi phước hành cũng do vô minh làm duyên. Nên biết hành này do vô minh là nhân, vô minh tập, vô minh sanh, vô minh xúc. Khi vô minh này hoàn toàn bị diệt không còn, thì hành này cũng bị diệt. Vị ấy biết như thật con đường đưa đến diệt tận khổ mà mình đang đi, tu hành hướng đến tùy thuận pháp; đó gọi là Tỳ-kheo chân chánh diệt khổ, cứu cánh biên tế khổ, nghĩa là vô minh diệt.”</p>
-<span class="kinh-cite">SA 292 - T99 0083a21–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 292 - T99 0083a21–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Minh sanh thì không còn tạo hành - SA 292 ¶11-12</div><div class="kinh-body">
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ý các ông nghĩ sao? Nếu không ái nhiễm vô minh mà sanh minh thì người ấy còn duyên vô minh này làm các phước hành, phi phước hạnh, hoặc làm vô sở hữu hành chăng?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không vậy. Vì sao? Vì đa văn Thánh đệ tử không ái nhiễm vô minh thì sanh minh; vô minh diệt thì hành diệt, hành diệt thì thức diệt, như vậy cho đến sanh, già, bệnh, chết, ưu, bi, khổ, não diệt và thuần một khối khổ lớn như vậy cũng diệt.”</p>
-<span class="kinh-cite">SA 292 - T99 0083b12–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 292 - T99 0083b12–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như đồ gốm nóng đặt xuống đất - SA 292 ¶13-14</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói:</p>
 <p class="viet">“Lành thay! Lành thay! Này các Tỳ-kheo, Ta cũng nói như vậy, các Tỳ-kheo cũng biết như vậy. Ở nơi pháp này pháp kia mà khởi lên pháp này pháp kia; sanh pháp này pháp kia, diệt pháp này pháp kia, diệt, tĩnh chỉ, thanh lương, tịch tĩnh. Đa văn Thánh đệ tử nếu ly nhiễm đối với vô minh mà sanh minh, khi cảm giác về cảm thọ trong giới hạn thân phần chừng nào, thì biết như thật cảm giác về cảm thọ trong giới hạn thân phần chừng ấy; khi cảm giác về cảm thọ trong giới hạn thọ mạng chừng nào, thì biết như thật cảm giác về cảm thọ trong giới hạn thọ mạng chừng ấy; khi thân hoại, mạng sống chấm dứt, thì ở đây tất cả cảm thọ được cảm nghiệm này đều diệt hết, không còn sót.</p>
 <p class="viet">“Ví như người lực sĩ lấy món đồ gốm vừa mới nung, còn nóng, đặt trên đất, chỉ trong chốc lát vật này bị tan hoại, sức nóng cũng tan mất. Cũng vậy, Tỳ-kheo ly nhiễm đối với vô minh mà sanh minh, khi cảm giác về cảm thọ trong giới hạn thân phần chừng nào, thì biết như thật cảm giác về cảm thọ trong giới hạn thân phần chừng ấy; khi cảm giác về cảm thọ trong giới hạn thọ mạng chừng nào, thì biết như thật cảm giác về cảm thọ trong giới hạn thọ mạng chừng ấy; khi thân hoại, mạng sống chấm dứt, thì ở đây tất cả cảm thọ được cảm nghiệm này đều diệt hết, không còn sót.”</p>
-<span class="kinh-cite">SA 292 - T99 0083b18–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 292 - T99 0083b18–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 292 - T99 0083b28–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 292 - T99 0083b28–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa292/vi/tue_sy-thang" target="_blank" rel="noopener">sa292/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

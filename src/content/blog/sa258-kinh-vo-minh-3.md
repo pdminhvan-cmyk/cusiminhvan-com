@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi có những việc muốn hỏi, Nhân giả có rảnh thì giờ vì tôi mà nói cho không?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Tùy theo những gì Nhân giả hỏi, nếu biết tôi sẽ trả lời.”</p>
-<span class="kinh-cite">SA 258 - T99 0065a14–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 258 - T99 0065a14–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là vô minh - SA 258 ¶4-6</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Không biết là vô minh.</p>
 <p class="viet">“Không biết những gì?”</p>
 <p class="viet">“Không biết như thật về sắc. Không biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Không biết như thật về thọ, tưởng, hành, thức. Không biết như thật về sự tập khởi của thọ, tưởng, hành, thức, về sự diệt tận của thọ, tưởng, hành, thức, về vị ngọt của thọ, tưởng, hành, thức, về sự tai hại của thọ, tưởng, hành, thức, về sự xuất ly của thọ, tưởng, hành, thức. Này Ma-ha Câu-hi-la, đối với năm thọ ấm này, mà không biết như thật, không thấy như thật, không có vô gián đẳng, mờ tối, hay ngu si, thì gọi là vô minh. Ai thành tựu những điều này, thì gọi là vô minh.”</p>
-<span class="kinh-cite">SA 258 - T99 0065a19–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 258 - T99 0065a19–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là minh - SA 258 ¶7-8</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Biết những gì?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
 <p class="viet">“Biết như thật về sắc; biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Biết như thật về thọ, tưởng, hành, thức; biết như thật về sự tập khởi của thọ, tưởng, hành, thức, về sự diệt tận của thọ, tưởng, hành, thức, về vị ngọt của thọ, tưởng, hành, thức, về sự tai hại của thọ, tưởng, hành, thức, về sự xuất ly của thọ, tưởng, hành, thức. Này Câu-hi-la, đối với năm thọ ấm này, biết như thật, thấy như thật, sáng tỏ, có giác, có quán, có vô gián đẳng, thì đó gọi là minh. Ai thành tựu những điều này thì gọi là người có minh.”</p>
-<span class="kinh-cite">SA 258 - T99 0065a27–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 258 - T99 0065a27–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，二正士各聞所說，歡喜而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, nhị chánh sĩ các văn sở thuyết, hoan hỷ nhi khứ.</p>
 <p class="viet">Sau khi hai vị Chánh sĩ này, mỗi người nghe những điều được nói, tùy hỷ lẫn nhau, từ chỗ ngồi đứng dậy về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 258 - T99 0065b03–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 258 - T99 0065b03–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cù-sư-la, nước Câu-diệm-di. Bấy giờ gia chủ Cù-sư-la đi đến chỗ Tôn giả A-nan, đảnh lễ dưới chân Tôn giả A-nan, rồi lui ngồi qua một bên, bạch Tôn giả A-nan:</p>
 <p class="viet">“Nói là nhiều chủng loại giới. Vậy thế nào là nhiều chủng loại giới?”</p>
-<span class="kinh-cite">SA 460 - T99 0117c24–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 460 - T99 0117c24–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hỷ xứ sanh lạc thọ - SA 460 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan cáo cù sư la trưởng giả: “Nhãn giới dị, sắc giới dị hỷ xử, nhị nhân duyên sanh thức, tam sự hòa cáp sanh xúc, hựu hỷ xúc nhân duyên sanh lạc thọ. Như thị nhĩ, tỵ, thiệt, thân, ý, pháp, diệc như thị thuyết. Phục thứ, trưởng giả! Hữu dị nhãn giới, dị sắc giới ưu xử, nhị nhân duyên sanh thức, tam sự hòa cáp sanh khổ xúc, bỉ khổ xúc nhân duyên sanh khổ thọ. Như thị nhĩ, tỵ, thiệt, thân, ý, pháp, diệc như thị thuyết.</p>
 <p class="viet">Tôn giả A-nan bảo gia chủ Cù-sư-la:</p>
 <p class="viet">“Nhãn giới khác, sắc giới khác thuộc về hỷ xứ. Hai nhân duyên sanh thức. Ba sự hòa hợp sanh xúc. Do nhân duyên hỷ xúc sanh lạc thọ. Cũng vậy, nhĩ, tỷ, thiệt, thân, ý pháp cũng nói như vậy.</p>
-<span class="kinh-cite">SA 460 - T99 0117c26–0118a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 460 - T99 0117c26–0118a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ưu xứ và xả xứ - SA 460 ¶4-5</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, trưởng giả! Dị nhãn giới, dị sắc giới xả xử, nhị nhân duyên sanh thức, tam sự hòa cáp sanh bất khổ bất lạc xúc, bất khổ bất lạc xúc nhân duyên sanh bất khổ bất lạc thọ. Như thị nhĩ, tỵ, thiệt, thân, ý, pháp, diệc như thị thuyết.”</p>
 <p class="viet">“Lại nữa, này gia chủ, có nhãn giới khác, sắc giới khác thuộc về ưu xứ. Hai nhân duyên sanh thức. Ba sự hòa hợp sanh khổ xúc. Do nhân duyên khổ sanh khổ thọ. Cũng vậy, nhĩ, tỷ, thiệt, thân, ý pháp cũng nói như vậy.</p>
 <p class="viet">“Lại nữa này gia chủ, nhãn giới khác, sắc giới khác thuộc về xả xứ. Hai nhân duyên sanh thức. Ba sự hòa hợp sanh xúc, không khổ, không lạc. Do nhân duyên xúc không khổ, không lạc sanh thọ, không khổ, không lạc. Cũng vậy, nhĩ, tỷ, thiệt, thân, ý pháp cũng nói như vậy.”</p>
-<span class="kinh-cite">SA 460 - T99 0118a03–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 460 - T99 0118a03–a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，瞿師羅長者聞尊者阿難所說，歡喜隨喜，禮足而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, cù sư la trưởng giả văn tôn giả A-nan sở thuyết, hoan hỷ tùy hỷ, lễ túc nhi khứ.</p>
 <p class="viet">Gia chủ Cù-sư-la sau khi nghe lời dạy của Tôn giả A-nan hoan hỷ, tùy hỷ, đảnh lễ rồi lui ra.</p>
-<span class="kinh-cite">SA 460 - T99 0118a06–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 460 - T99 0118a06–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa460/vi/tue_sy-thang" target="_blank" rel="noopener">sa460/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,13 +38,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo nào ở nơi vắng vẻ, dưới bóng cây, trong nhà trống, đôi khi bỗng khởi lên lòng sợ hãi, kinh hoàng đến độ lông dựng lên, thì nên niệm Phật, Pháp, Tăng, nói rộng như trước. Khi niệm đến Như Lai sự, Pháp sự, Tăng sự thì mọi sự sợ hãi tự tiêu trừ.</p>
-<span class="kinh-cite">SA 981 - T99 0255a26–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa981/vi/tue_sy-thang" target="_blank" rel="noopener">sa981/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 981 - T99 0255a26–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa981/vi/tue_sy-thang" target="_blank" rel="noopener">sa981/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ngọn cờ của Đế Thích - SA 981 ¶3</div><div class="kinh-body">
 <p class="han">「諸比丘！過去世時，釋提桓因與阿修羅共戰。爾時，帝釋語諸三十三天言：『諸仁者，諸天阿修羅共鬪戰時，若生恐怖，心驚毛竪者，汝當念我伏敵之幢。念彼幢時，恐怖即除。』如是。比丘！若於空閑、樹下、空舍而生恐怖，心驚毛竪者，當念如來：『如來、應、等正覺，乃至佛世尊。』彼當念時，恐怖即除。所以者何？彼天帝釋懷貪、恚、癡，於生、老、病、死、憂、悲、惱、苦不得解脫，有恐怖、畏懼、逃竄、避難，而猶告諸三十三天令念我摧伏敵幢，況復如來、應、等正覺，乃至佛世尊，離貪、恚、癡，解脫生、老、病、死、憂、悲、惱、苦，無諸恐怖、畏懼、逃避，而不能令其念如來者，除諸恐怖？」</p>
 <p class="viet">“Này các Tỳ-kheo, thời quá khứ Thích Đề-hoàn Nhân cùng đánh nhau với A-tu-la. Lúc ấy Đế Thích nói với các vị Tam thập tam thiên rằng: ‘Này các Nhân giả, khi chư Thiên đánh nhau với A-tu-la, nếu có ai sanh lòng sợ hãi, kinh hoàng đến độ lông dựng đứng lên, thì các vị nên niệm đến ngọn cờ hàng phục quân địch của ta. Khi niệm đến ngọn cờ này, thì mọi sự sợ hãi đều tiêu trừ.’ Cũng vậy, Tỳ-kheo nếu ở nơi vắng vẻ, dưới bóng cây, hoặc ở trong nhà trống mà sanh lòng sợ hãi, kinh hoàng đến độ lông dựng đứng lên, thì nên niệm Như Lai là Như Lai, Ứng Cúng, Đẳng Chánh Giác… cho đến Phật, Thế Tôn. Đương lúc niệm Phật, thì sự sợ hãi liền tiêu trừ. Vì sao? Vì Thiên đế Thích này còn giữ lòng tham, sân, si, đối với sanh, già, bệnh, chết, lo, buồn, khổ, não, không được giải thoát, kinh hoàng sợ hãi bỏ chạy, mà còn dặn lại chư Thiên Tam thập tam nên niệm đến ngọn cờ hàng phục quân địch của ông ấy. Huống chi Như Lai, Ứng Cúng, Đẳng Chánh Giác đã lìa tham, sân, si, giải thoát sanh, già, bệnh, chết, lo buồn, khổ não, không có điều sợ hãi, trốn tránh, mà không có thể khiến cho người niệm đến Như Lai trừ hết mọi sợ hãi?”</p>
-<span class="kinh-cite">SA 981 - T99 0255a29–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa981/vi/tue_sy-thang" target="_blank" rel="noopener">sa981/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 981 - T99 0255a29–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa981/vi/tue_sy-thang" target="_blank" rel="noopener">sa981/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 981 - T99 0255b13–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa981/vi/tue_sy-thang" target="_blank" rel="noopener">sa981/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 981 - T99 0255b13–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa981/vi/tue_sy-thang" target="_blank" rel="noopener">sa981/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

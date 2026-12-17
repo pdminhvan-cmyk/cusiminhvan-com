@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôn giả Xá-lợi-phất, nếu nói Như Lai có sanh tử đời sau, thì đó là thọ, là tưởng, là hành, là thức, là động, là tư lự, là hư dối, là hữu vi, là ái,… cho đến, chẳng phải có chẳng phải không có sanh tử đời sau cũng nói như vậy. Vì Như Lai, đã diệt tận ái, tâm khéo giải thoát, nên nói có sanh tử đời sau là không đúng; hoặc không đời sau; hoặc đời sau vừa có, đời sau vừa không; hay chẳng phải có, chẳng phải không đời sau, thì cũng không đúng. Vì Như Lai, đã diệt tận ái, nên tâm khéo giải thoát sâu xa, rộng lớn vô lượng, vô số, Niết-bàn vắng lặng.</p>
 <p class="viet">“Tôn giả Xá-lợi-phất, vì nhân như vậy, duyên như vậy, cho nên có người hỏi Thế Tôn: ‘Như Lai hoặc có hoặc không, hoặc vừa có vừa không, chẳng phải có chẳng phải không sanh tử đời sau.’ Ngài đã không thể ký thuyết.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ cùng bàn luận với nhau xong, cả hai trở về chỗ của mình.</p>
-<span class="kinh-cite">SA 905 - T99 0226a13–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa905/vi/tue_sy-thang" target="_blank" rel="noopener">sa905/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 905 - T99 0226a13–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa905/vi/tue_sy-thang" target="_blank" rel="noopener">sa905/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA906 - Kinh Chánh Pháp Tương Tợ (<span class="han">法減滅</span>)
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này Ca-diếp, có năm nhân duyên có khả năng làm cho Chánh pháp Như Lai chìm mất. Những gì là năm? Đó là nếu Tỳ-kheo đối với Đại Sư mà không kính, không trọng, không thành ý cúng dường; khi đối với Đại Sư đã không kính, không trọng, không thành ý cúng dường, sau đó vẫn nương tựa để sống. Đối với pháp, hoặc học giới, hoặc giáo giới tùy thuận, hay các phạm hạnh được Đại Sư khen ngợi cũng không kính, không trọng, không thành ý cúng dường mà vẫn sống y chỉ. Này Ca-diếp, đó gọi là năm nhân duyên làm cho Chánh pháp Như Lai nhân đây chìm mất.</p>
 <p class="viet">“Này Ca-diếp, có năm nhân duyên khiến cho pháp luật của Như Lai không chìm, không mất, không suy giảm. Những gì là năm? Đó là nếu Tỳ-kheo đối với Đại Sư mà cung kính, tôn trọng, thành ý cúng dường, sống y chỉ; đối với pháp, hoặc học giới, hoặc giáo giới tùy thuận, hay phạm hạnh được Đại Sư khen ngợi cũng cung kính, tôn trọng, thành ý cúng dường, sống y chỉ. Này Ca-diếp, đó gọi là năm nhân duyên làm cho pháp luật Như Lai không chìm, không mất, không sút giảm. Cho nên này Ca-diếp, nên học như vầy: ‘Đối với Đại Sư nên tu cung kính, tôn trọng, thành ý cúng dường, sống y chỉ; đối với pháp, hoặc học giới, hoặc giáo giới tùy thuận, hay các phạm hạnh mà được Đại Sư khen ngợi, cũng phải cung kính, tôn trọng, thành ý cúng dường, sống y chỉ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, Tôn giả Ma-ha Ca-diếp, hoan hỷ tùy hỷ làm lễ mà lui.</p>
-<span class="kinh-cite">SA 906 - T99 0226b26–0227a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa906/vi/tue_sy-thang" target="_blank" rel="noopener">sa906/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 906 - T99 0226b26–0227a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa906/vi/tue_sy-thang" target="_blank" rel="noopener">sa906/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA908 - Kinh Người Lính Chiến (<span class="han">爭鬥</span>)
@@ -112,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo thôn trưởng:</p>
 <p class="viet">“Đây là điều chân thật.”</p>
 <p class="viet">Sau khi thôn trưởng sống về chiến đấu nghe những gì Phật dạy, hoan hỷ tùy hỷ, liền từ chỗ ngồi đứng dậy làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 908 - T99 0227b11–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa908/vi/tue_sy-thang" target="_blank" rel="noopener">sa908/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 908 - T99 0227b11–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa908/vi/tue_sy-thang" target="_blank" rel="noopener">sa908/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần từ chối, rồi mới nói rõ: lúc ra trận, tâm muốn giết hại là tâm ác, và tâm ấy dẫn về khổ cảnh, không phải cõi trời. Kinh nhắc rằng một niềm tin phổ biến chưa chắc đúng.
@@ -149,7 +149,7 @@ Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần t
 <p class="viet">Phật bảo thôn trưởng:</p>
 <p class="viet">“Đây là điều chân thật.”</p>
 <p class="viet">Sau khi, Phật nói kinh này xong, thôn trưởng luyện ngựa nghe những gì Phật dạy, hoan hỷ tùy hỷ, liền từ chỗ ngồi đứng dậy làm lễ mà lui.</p>
-<span class="kinh-cite">SA 909 - T99 0227c13–0228a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa909/vi/tue_sy-thang" target="_blank" rel="noopener">sa909/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 909 - T99 0227c13–0228a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa909/vi/tue_sy-thang" target="_blank" rel="noopener">sa909/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA910 - Kinh Ác Tánh (<span class="han">惡性</span>)
@@ -170,7 +170,7 @@ Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần t
 <p class="viet">Phật bảo thôn trưởng:</p>
 <p class="viet">“Đây là điều chân thật.”</p>
 <p class="viet">Sau khi, Phật nói kinh này xong, thôn trưởng hung ác, hoan hỷ tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 910 - T99 0228a11–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa910/vi/tue_sy-thang" target="_blank" rel="noopener">sa910/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 910 - T99 0228a11–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa910/vi/tue_sy-thang" target="_blank" rel="noopener">sa910/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA911 - Kinh Ma-ni Châu Kế (<span class="han">頂髮</span>)
@@ -198,7 +198,7 @@ Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần t
 <p class="viet">“Này các Tỳ-kheo, trong khi quốc vương, đại thần cùng nhau hội họp bàn luận, thì thôn trưởng Ma-ni Châu Kế này nói như sư tử rống ở trước mọi người là: ‘Sa-môn Thích tử không được phép tự nhận và cất chứa vàng bạc, của báu.’</p>
 <p class="viet">“Này các Tỳ-kheo, từ hôm nay các ông cần cây thì xin cây, cần cỏ thì xin cỏ, cần xe thì xin xe, cần người giúp việc thì xin người giúp việc. Cẩn thận chớ nên vì mình mà nhận lấy vàng bạc và các thứ vật báu.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 911 - T99 0228b05–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa911/vi/tue_sy-thang" target="_blank" rel="noopener">sa911/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 911 - T99 0228b05–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa911/vi/tue_sy-thang" target="_blank" rel="noopener">sa911/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA914 - Kinh Đao Sư Thị (<span class="han">飢饉</span>)
@@ -223,7 +223,7 @@ Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần t
 <p class="viet">Bấy giờ, thôn trưởng Đao Sư Thị lòng đâm ra sợ hãi, toàn thân lông dựng đứng lên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, hiện tại con đã hối lỗi rồi, vì con như ngu như si, không tốt, không hiểu biết, nên đối với Cù-đàm con đã nói ra những lời dối trá hư vọng không thành thật.”</p>
 <p class="viet">Sau khi nghe những gì Phật dạy, thôn trưởng Đao Sư Thị hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 914 - T99 0230b04–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa914/vi/tue_sy-thang" target="_blank" rel="noopener">sa914/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 914 - T99 0230b04–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa914/vi/tue_sy-thang" target="_blank" rel="noopener">sa914/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA917 - Kinh Ba Loại Ngựa (1) (<span class="han">惡馬</span>)
@@ -237,7 +237,7 @@ Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần t
 <p class="viet">“Thế nào gọi là hạng người bén nhạy hoàn toàn, sắc đầy đủ, nhưng hình thể không đầy đủ? Hạng người biết như thật rằng ‘Đây là Khổ’, ‘Đây là Khổ tập’, ‘Đây là Khổ diệt’, ‘Đây là Khổ diệt đạo’… cho đến rốt ráo thoát khổ, đó gọi là bén nhạy hoàn toàn. Thế nào là sắc đầy đủ? Nếu có người hỏi về Luận, Luật… cho đến có thể vì họ mà giải nói, đó gọi là sắc đầy đủ. Thế nào gọi là hình thể không đầy đủ? Chẳng phải đức lớn, tiếng tăm, nên không thể cảm hóa đến: y phục, đồ ăn thức uống, ngọa cụ, thuốc men, đó gọi là người bén nhạy hoàn toàn, sắc đầy đủ, nhưng hình thể không đầy đủ.</p>
 <p class="viet">“Thế nào là hạng người bén nhạy hoàn toàn, sắc đầy đủ, hình thể đầy đủ? Hạng người biết như thật rằng ‘Đây là Khổ’, ‘Đây là Khổ tập’, ‘Đây là Khổ diệt’, ‘Đây là Khổ diệt đạo’… cho đến rốt ráo thoát khổ, thì đó gọi là nhạy bén hoàn toàn. Thế nào là sắc đầy đủ? Nếu có ai hỏi về Luận, Luật,… cho đến có thể giải nói, đó gọi là sắc đầy đủ. Những gì là hình thể đầy đủ? Đức lớn, tiếng tăm,… cho đến ngọa cụ, thuốc men, đó gọi là hình thể đầy đủ; và đó cũng gọi là hạng người bén nhạy hoàn toàn, sắc đầy đủ, hình thể đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 917 - T99 0232b25–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa917/vi/tue_sy-thang" target="_blank" rel="noopener">sa917/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 917 - T99 0232b25–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa917/vi/tue_sy-thang" target="_blank" rel="noopener">sa917/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA918 - Kinh Ba Loại Ngựa (2) (<span class="han">順調馬</span>)
@@ -251,7 +251,7 @@ Người lính tin rằng chết trận thì sanh lên trời. Phật ba lần t
 <p class="viet">“Thế nào là nhanh nhạy đầy đủ, sắc đầy đủ, nhưng hình thể chẳng đầy đủ? Hàng thiện nam biết như thật về Khổ Thánh đế này,… cho đến đạt được Sanh Bát-niết-bàn, chứng A-na-hàm, không sanh trở lại đời này nữa, đó gọi là nhanh nhạy đầy đủ. Thế nào là sắc đầy đủ? Nếu có ai hỏi về Luận, Luật, có khả năng đem văn nghĩa lần lượt tùy thuận quyết định mà giải nói, thì đó gọi là sắc đầy đủ. Thế nào là hình thể chẳng đầy đủ? Chẳng phải tiếng tăm, đức lớn, mà có khả năng cảm hóa tài lợi, cúng dường, y phục, đồ ăn thức uống, thuốc men tùy bệnh, thì đó gọi là thiện nam nhanh nhạy đầy đủ, sắc đầy đủ, nhưng hình thể chẳng đầy đủ.</p>
 <p class="viet">“Thế nào là thiện nam nhanh nhạy đầy đủ, sắc đầy đủ, hình thể đầy đủ? Hàng thiện nam biết như thật về Khổ Thánh đế này,… cho đến chứng đạt Sanh Bát-niết-bàn A-na-hàm, không còn sanh trở lại cõi đời này nữa, đó gọi là nhanh nhạy đầy đủ. Thế nào là sắc đầy đủ? Nếu có ai hỏi về Luận, Luật,… cho đến mà vì họ giải nói, đó gọi là sắc đầy đủ. Thế nào là hình thể đầy đủ? Là tiếng tăm, đức lớn có khả năng cảm hóa tài lợi,… cho đến các loại thuốc men, thì đó gọi là hình thể đầy đủ, đó cũng gọi là hành thiện nam nhanh nhạy đầy đủ, sắc đầy đủ, hình thể đầy đủ.”</p>
 <p class="viet">Sau khi Phật dạy kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, hoan hỷ vâng làm.</p>
-<span class="kinh-cite">SA 918 - T99 0233a01–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa918/vi/tue_sy-thang" target="_blank" rel="noopener">sa918/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 918 - T99 0233a01–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa918/vi/tue_sy-thang" target="_blank" rel="noopener">sa918/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

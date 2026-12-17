@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, nói: ‘chúng sanh’. Vậy thế nào là chúng sanh?”</p>
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Ở nơi sắc mà nhiễm đắm triền miên, do đó gọi là chúng sanh. Ở nơi thọ, tưởng, hành, thức mà nhiễm đắm triền miên, nên gọi là chúng sanh.”</p>
-<span class="kinh-cite">SA 122 - T99 0040a05–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 122 - T99 0040a05–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phá sập năm uẩn; ví dụ nhà đất của trẻ con - SA 122 ¶4-5</div><div class="kinh-body">
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Ta nói, ở nơi cảnh giới của sắc, hãy phá sập, tiêu diệt. Ở nơi cảnh giới của thọ, tưởng, hành, thức phá sập, tiêu diệt; đoạn tận ái dục. Ái tận thì khổ tận. Khổ tận, Ta nói đó là tận cùng biên tế của khổ.</p>
 <p class="viet">“Giống như trong làng xóm, những trẻ con trai gái chơi đùa, nhóm đất lại tạo thành nhà cửa, thành quách. Tâm chúng yêu thích, say đắm. Khi tâm yêu thích chưa hết, ước muốn chưa tan, nhớ nghĩ chưa dứt, thèm khát chưa tiêu, thì tâm chúng luôn luôn có sự yêu thích, giữ gìn và bảo là thành quách của ta, nhà cửa ta. Đối với những đống đất kia mà lòng yêu thích hết đi, ước muốn không còn, nhớ nghĩ đã dẹp, thèm khát đã tan, thì tay xô, chân đạp, khiến cho tiêu tán. Cũng vậy, này La-đà, đối với sắc mà phá sập, tiêu diệt; đoạn tận ái dục. Ái tận thì khổ tận. Khổ tận, Ta nói đó là tận cùng biên tế của khổ.”</p>
-<span class="kinh-cite">SA 122 - T99 0040a08–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 122 - T99 0040a08–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, la đà Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 122 - T99 0040a17–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 122 - T99 0040a17–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

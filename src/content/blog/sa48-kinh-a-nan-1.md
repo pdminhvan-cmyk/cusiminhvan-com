@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Thiện nam tử có lòng tin, chánh tín xuất gia, sống không gia đình, tự nghĩ: ‘Ta nên thuận theo pháp. Ta hãy an trụ với sự tu tập, tu tập nhiều về yểm ly đối với sắc; an trụ với sự tu tập, tu tập nhiều về yểm ly đối với thọ, tưởng, hành, thức.’ Thiện nam tử có lòng tin bèn an trụ với sự tu tập, tu tập nhiều về yểm ly đối với sắc; an trụ với sự tu tập, tu tập nhiều về yểm ly đối với thọ, tưởng, hành, thức, nên đối với sắc được yểm ly; đối với thọ, tưởng, hành, thức được yểm ly. Ta nói người ấy chắc chắn sẽ được thoát ly khỏi tất cả sanh, già, bệnh, chết, ưu bi, khổ não.”</p>
-<span class="kinh-cite">SA 48 - T99 0012a19–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa48/vi/tue_sy-thang" target="_blank" rel="noopener">sa48/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 48 - T99 0012a19–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa48/vi/tue_sy-thang" target="_blank" rel="noopener">sa48/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 48 - T99 0012a25–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa48/vi/tue_sy-thang" target="_blank" rel="noopener">sa48/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 48 - T99 0012a25–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa48/vi/tue_sy-thang" target="_blank" rel="noopener">sa48/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

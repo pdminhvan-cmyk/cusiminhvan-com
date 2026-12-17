@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tỳ-kheo lúc phương tiện tu Niệm giác phần, tư duy biết rằng ‘Tâm kia không khéo giải thoát, không bỏ ngủ nghỉ, không khéo điều phục trạo hối. Như tư duy về pháp Niệm giác xứ của ta, tuy phương tiện tinh tấn cũng không đạt được bình đẳng.’ Cũng vậy, Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần cũng nói như vậy.</p>
 <p class="viet">“Nếu Tỳ-kheo lúc phương tiện tu Niệm giác phần, trước hết tư duy: ‘Tâm khéo giải thoát, dẹp bỏ ngủ nghỉ, điều phục trạo hối, đối với pháp Niệm giác xứ này như ta tư duy rồi, sau đó tuy không tinh cần phương tiện mà đạt được bình đẳng. Như vậy A-đề-mục-đa, Tỳ-kheo biết phương tiện tu bảy Giác phần, chứng nhập với an trú lạc như vậy, chứng nhập với an trú khổ như vậy.”</p>
 <p class="viet">Sau khi hai vị Chánh sĩ cùng bàn luận với nhau xong, mỗi người từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 719 - T99 0193b29–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa719/vi/tue_sy-thang" target="_blank" rel="noopener">sa719/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 719 - T99 0193b29–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa719/vi/tue_sy-thang" target="_blank" rel="noopener">sa719/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA720 - Kinh A-na-luật (<span class="han">阿那律</span>)
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả A-na-luật bảo các Tỳ-kheo:</p>
 <p class="viet">“Tỳ-kheo phương tiện tu Niệm giác phần, mà khéo biết tư duy, tâm ta khéo giải thoát, khéo bỏ ngủ nghỉ, khéo điều phục trạo hối. Như pháp niệm giác phần xứ này, tư duy rồi, nỗ lực phương tiện, tâm không lười biếng, thân khinh an không loạn động, buộc tâm an trụ, không khởi loạn niệm, nhất tâm chứng nhập. Cũng vậy, đối với Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả giác phần cũng nói như vậy. Đó gọi là biết Tỳ-kheo lúc phương tiện tu bảy Giác phần, thì sanh ra lạc trú.”</p>
 <p class="viet">Sau khi các Tỳ-kheo nghe những gì Tôn giả A-na-luật đã nói, đều hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 720 - T99 0193c19–0194a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa720/vi/tue_sy-thang" target="_blank" rel="noopener">sa720/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 720 - T99 0193c19–0194a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa720/vi/tue_sy-thang" target="_blank" rel="noopener">sa720/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chữ "lạc" ở đây không phải niềm vui hưởng thụ mà là sự dễ chịu của tâm khi không còn bị ngủ gục và bồn chồn kéo đi: tâm không lười, thân nhẹ nhàng, ý không tán loạn.
@@ -81,7 +81,7 @@ Chữ "lạc" ở đây không phải niềm vui hưởng thụ mà là sự d�
 <p class="viet">“Trai giới, ngồi trên lầu quán, đại thần vây quanh, có bánh xe vàng báu xuất hiện từ phương Đông, bánh xe có ngàn căm, trục quay đều, vành bánh xe tròn, tướng bánh xe đầy đủ, vua nghĩ: ‘Có điềm lành này, nên chắc chắn là Chuyển luân Thánh vương. Ta nay nhất định là Luân vương.’ Liền dùng hai tay đỡ lấy bánh xe vàng báu, đặt vào giữa lòng tay trái, tay phải thì quay, nói rằng: ‘Nếu đây là bánh xe vàng báu của Chuyển luân Thánh vương, thì hãy quay theo con đường cổ xưa của Chuyển luân Thánh vương mà đi.’ Lúc ấy bánh xe báu liền xuất phát, lăn đi phía trước vua và số đông, ở phương Đông, nương vào hư không, nhắm hướng Đông mà đi, lăn theo con đường ngay thẳng của Thánh vương xưa. Vua theo bánh xe báu; bốn binh chủng cùng theo. Nếu đến nơi nào bánh xe báu dừng lại thì vua và bốn binh chủng cũng dừng lại nơi đó. Các Tiểu vương những xứ phương Đông thấy Thánh vương đến, tất cả đều quy phục.</p>
 <p class="viet">“Như Lai xuất hiện ở đời cũng có bảy Giác phần hiện ra ở thế gian; đó là Niệm giác phần, Trạch pháp giác phần, Tinh tấn giác phần, Hỷ giác phần, Khinh an giác phần, Định giác phần, Xả giác phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 721 - T99 0194a06–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa721/vi/tue_sy-thang" target="_blank" rel="noopener">sa721/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 721 - T99 0194a06–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa721/vi/tue_sy-thang" target="_blank" rel="noopener">sa721/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Hán kể đủ bảy báu, có cả 主兵臣寶 (quan giữ binh báu), bản Việt chỉ liệt kê sáu, thiếu báu này. Bài giữ nguyên văn bản Việt.
@@ -113,7 +113,7 @@ Ghi chú bản dịch: bản Hán kể đủ bảy báu, có cả 主兵臣寶 (
 <p class="viet">“Khi Thánh vương xuất hiện ở đời, có thần chủ binh hiện ra ở thế gian như thế nào? Có vị đại thần chủ binh thông minh, tài trí, biện thông. Cũng như người ở thế gian thành tựu sự suy tính khéo léo, thần này tùy theo chỗ cần của Đại vương mà đáp ứng như cần đi, cần dừng lại, cần xuất, cần nhập; hay bốn loại binh chủng của Thánh vương đang hành quân đường xa chợt dừng lại vẫn khiến không bị mệt mỏi; biết tất cả những gì vua cần nên làm, cùng những việc có công đức ngay trong hiện tại và đời sau đem trình tâu Thánh vương. Đó gọi là lúc Chuyển luân Thánh vương xuất hiện ở đời, có sự xuất hiện của thần chủ binh. Cũng vậy, khi Như Lai, Ứng Cúng, Đẳng Chánh Giác xuất hiện ở đời, có bảy Giác phần hiện ra ở thế gian.</p>
 <p class="viet">“Những gì là bảy? Đó là Niệm giác phần, Trạch pháp giác phần, Tinh tấn giác phần, Hỷ giác phần, Khinh an giác phần, Định giác phần, Xả giác phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 722 - T99 0194a24–0195a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa722/vi/tue_sy-thang" target="_blank" rel="noopener">sa722/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 722 - T99 0194a24–0195a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa722/vi/tue_sy-thang" target="_blank" rel="noopener">sa722/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Khi Chuyển luân Thánh vương ra đời thì bảy báu xuất hiện; kinh kể tường tận bánh xe vàng báu hiện ra thế nào. Cũng vậy, khi Như Lai ra đời thì bảy báu giác phần xuất hiện: Niệm, Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định và Xả.
@@ -126,7 +126,7 @@ Khi Chuyển luân Thánh vương ra đời thì bảy báu xuất hiện; kinh 
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Lành thay, Tỳ-kheo! Nương vào người mà nghe pháp, các Tỳ-kheo trẻ tuổi nên cúng dường, phụng sự các vị Trưởng lão tôn túc. Vì sao? Vì nếu Tỳ-kheo nhỏ tuổi nào cúng dường, phụng sự các vị Tỳ-kheo Trưởng lão, thì lúc nào cũng nghe được pháp thâm diệu. Sau khi đã nghe pháp thâm diệu rồi, sẽ thành tựu được hai việc chánh là thân chánh và tâm chánh; bấy giờ tu Niệm giác phần. Sau khi tu Niệm giác phần rồi, Niệm giác phần sẽ đầy đủ. Khi Niệm giác phần đã đầy đủ rồi, đối với pháp lựa chọn, phân biệt, suy lường; bấy giờ, phương tiện tu tập Trạch pháp giác phần, chi tiết cho đến, tu tập Xả giác phần sẽ đều đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 723 - T99 0195a12–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa723/vi/tue_sy-thang" target="_blank" rel="noopener">sa723/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 723 - T99 0195a12–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa723/vi/tue_sy-thang" target="_blank" rel="noopener">sa723/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời khuyên rất gần với người trẻ hôm nay: tìm học với người đi trước có đức hạnh, vì từ đó mà nghe được điều sâu sắc, giữ được thân và tâm ngay thẳng.
@@ -140,7 +140,7 @@ Lời khuyên rất gần với người trẻ hôm nay: tìm học với ngư�
 <p class="viet">“Nếu Tỳ-kheo trì giới, tu đức, có tàm quý, thành tựu pháp chân thật. Người nào thấy vị này, sẽ được nhiều quả báo. Hoặc lại nghe vị này, hoặc còn nhớ nghĩ đến, theo xuất gia, sẽ được nhiều công đức; huống chi là lại gần gũi, cung kính, phụng sự. Vì sao? Vì gần gũi, phụng sự người như vậy, thì lúc nào cũng sẽ được nghe pháp thâm diệu. Sau khi đã nghe pháp thâm diệu rồi, sẽ thành tựu hai việc chánh là thân chánh và tâm chánh, phương tiện tu tập Định giác phần. Sau khi đã tu tập rồi, sự tu tập sẽ đầy đủ… cho đến, Xả giác phần tu tập đầy đủ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">]</p>
-<span class="kinh-cite">SA 724 - T99 0195a22–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa724/vi/tue_sy-thang" target="_blank" rel="noopener">sa724/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 724 - T99 0195a22–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa724/vi/tue_sy-thang" target="_blank" rel="noopener">sa724/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA725 - Kinh Khối Thiện Bất Thiện (<span class="han">不善聚</span>)
@@ -152,7 +152,7 @@ Lời khuyên rất gần với người trẻ hôm nay: tìm học với ngư�
 <p class="viet">“Nói tụ bất thiện là nói năm triền cái, đó là chánh thuyết. Vì sao? Tụ thuần bất thiện, đó chính là năm triền cái. Những gì là năm? Đó là tham dục cái, sân nhuế cái, thùy miên cái, trạo hối cái và nghi cái.</p>
 <p class="viet">“Nói tụ thiện là nói bảy Giác phần, đó là chánh thuyết. Vì sao? Thuần nhất thanh tịnh, đó chính là bảy Giác phần. Những gì là bảy? Đó là Niệm giác phần, Trạch pháp giác phần, Tinh tấn giác phần, Hỷ giác phần, Khinh an giác phần, Định giác phần, Xả giác phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 725 - T99 0195b02–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa725/vi/tue_sy-thang" target="_blank" rel="noopener">sa725/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 725 - T99 0195b02–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa725/vi/tue_sy-thang" target="_blank" rel="noopener">sa725/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA726 - Thiện tri thức là trọn phạm hạnh
@@ -167,7 +167,7 @@ Lời khuyên rất gần với người trẻ hôm nay: tìm học với ngư�
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Chớ nghĩ như vầy: ‘Một nửa phạm hạnh này là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng.’ Vì sao? Thuần nhất mãn tịnh, phạm hạnh thanh bạch, chính là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng. Vì Ta là thiện tri thức nên có chúng sanh ở nơi Ta mà tiếp nhận Niệm giác phần, y viễn ly, y vô dục, y tịch diệt, hướng đến xả. Cũng vậy, Trạch giác phần, Tinh tấn giác phần, Hỷ, Khinh an, Định và Xả giác phần, y viễn ly, y vô dục, y tịch diệt, hướng đến xả. Vì vậy cho nên, A-nan, thuần nhất mãn tịnh, phạm hạnh thanh bạch chính là thiện tri thức, thiện bạn đảng, thiện tùy tùng, chẳng phải là ác tri thức, ác bạn đảng, ác tùy tùng.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 726 - T99 0195b11–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 726 - T99 0195b11–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa726/vi/tue_sy-thang" target="_blank" rel="noopener">sa726/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tôn giả A-nan nghĩ rằng thiện tri thức là một nửa phạm hạnh. Đức Phật dạy chớ nói vậy: thiện tri thức, thiện bạn đảng là toàn bộ phạm hạnh, vì nhờ Như Lai là thiện tri thức mà chúng sanh được tu bảy giác phần, thoát khỏi sanh lão bệnh tử.
@@ -239,7 +239,7 @@ Tôn giả A-nan nghĩ rằng thiện tri thức là một nửa phạm hạnh. 
 <p class="viet">Cho nên luôn tư duy,</p>
 <p class="viet">Nghe lời Đại Sư dạy.</p>
 <p class="viet">Tỳ-kheo này nói kệ xong, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 727 - T99 0195c01–0196a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 727 - T99 0195c01–0196a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa727/vi/tue_sy-thang" target="_blank" rel="noopener">sa727/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Trên đường giữa Câu-di-na-kiệt và sông Hy-liên, Thế Tôn đau lưng, bảo Tôn giả A-nan gấp y làm bốn lớp để nằm nghỉ, rồi bảo A-nan nói bảy giác phần. Nghe đến tinh tấn giác phần, Phật ngồi dậy khen ngợi; kinh kết bằng bài kệ của một Tỳ-kheo về phước lợi của sự nghe pháp.
@@ -252,7 +252,7 @@ Trên đường giữa Câu-di-na-kiệt và sông Hy-liên, Thế Tôn đau lư
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bảy Giác phần. Những gì là bảy? Đó là Niệm giác phần,… cho đến Xả giác phần.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 728 - T99 0196a13–a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa728/vi/tue_sy-thang" target="_blank" rel="noopener">sa728/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 728 - T99 0196a13–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa728/vi/tue_sy-thang" target="_blank" rel="noopener">sa728/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA729 - Kinh Tu Bảy Giác Phần (<span class="han">滅</span>)
@@ -263,7 +263,7 @@ Trên đường giữa Câu-di-na-kiệt và sông Hy-liên, Thế Tôn đau lư
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nên tu tập bảy Giác phần. Tu tập những gì là bảy Giác phần? Là Niệm giác phần,… cho đến Xả giác phần. Nếu Tỳ-kheo tu Niệm giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả. Cũng vậy, tu Trạch pháp, Tinh tấn, Hỷ, Ỷ, Định và Xả giác phần, y viễn ly, y vô dục, y diệt, hướng đến xả.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 729 - T99 0196a17–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa729/vi/tue_sy-thang" target="_blank" rel="noopener">sa729/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 729 - T99 0196a17–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa729/vi/tue_sy-thang" target="_blank" rel="noopener">sa729/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

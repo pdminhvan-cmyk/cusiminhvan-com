@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu sắc đẹp thế gian, người có sắc đẹp thế gian, lại có thể múa hát ca nhạc, có càng làm cho mọi người tụ tập lại để xem không?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, có vậy!”</p>
-<span class="kinh-cite">SA 623 - T99 0174b16–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 623 - T99 0174b16–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người bưng bát dầu đầy - SA 623 ¶4-5</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hoặc có sắc đẹp thế gian, người có sắc đẹp thế gian mà ở một chỗ múa hát, ca nhạc, diễn trò, lại có đám đông tụ tập lại một nơi. Nếu có người không ngu, không si, ham vui, chán khổ, tham sống, sợ chết. Có người khác bảo nó rằng: ‘Người đàn ông kia, ngươi hãy bưng bát dầu đầy này, đi qua giữa người đẹp thế gian và đám đông. Ta sai một kẻ giỏi giết người cầm đao theo sau. Nếu ngươi làm rơi đi một giọt dầu, thì sẽ bị chém chết liền.’ Thế nào, Tỳ-kheo, người bưng bát dầu này có thể không nghĩ đến bát dầu, không nghĩ đến kẻ giết người mà chỉ nhìn xem kỹ nữ và mọi người kia chăng?”</p>
 <p class="viet">Các Tỳ-kheo, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, không thể! Vì sao? Bạch Thế Tôn, vì người này tự thấy ở sau mình có người cầm đao, nên lúc nào cũng nghĩ rằng: ‘Nếu ta làm rơi đi một giọt dầu, thì tên đao phủ kia sẽ chém đầu ta.’ Nên chỉ để hết tâm chú ý vào bát dầu, bước đi chậm rãi giữa mọi người và sắc đẹp thế gian mà không dám liếc ngó quay nhìn.”</p>
-<span class="kinh-cite">SA 623 - T99 0174b21–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 623 - T99 0174b21–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo trụ thân niệm xứ - SA 623 ¶6-7</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Nhược hữu sa-môn, Bà-la-môn chánh thân tự trùng, nhất kỳ tâm niệm, bất cố thanh sắc, thiện nhiếp nhất thiết tâm pháp, trú thân niệm xử giả, tắc thị ngã đệ tử, tùy ngã giáo giả. Vân hà vi Tỳ-kheo chánh thân tự trùng, nhất kỳ tâm niệm, bất cố thanh sắc, nhiếp trì nhất thiết tâm pháp, trú thân niệm xử. Như thị, Tỳ-kheo! Thân thân quán niệm, tinh cần phương tiện, chánh trí chánh niệm, điều phục thế gian tham ưu, thọ, tâm, pháp pháp quán niệm trú diệc phục như thị. Thị danh Tỳ-kheo chánh thân tự trùng, nhất kỳ tâm niệm, bất cố thanh sắc, thiện nhiếp tâm pháp, trú tứ niệm xử.”</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, nếu có Sa-môn và Bà-la-môn nào thân mình ngồi ngay thẳng, tự ổn cố, chuyên nhất tâm mình, không chạy theo âm thanh hình sắc, khéo thu nhiếp tất cả tâm pháp, trụ nơi thân niệm xứ, thì đó là đệ tử của Ta, vâng lời Ta dạy.</p>
 <p class="viet">“Thế nào là Tỳ-kheo thân mình ngồi ngay thẳng, tự ổn cố, chuyên nhất tâm mình, không chạy theo âm thanh hình sắc, khéo thu nhiếp tất cả tâm pháp, trụ nơi thân niệm xứ, Như vậy, này các Tỳ-kheo sống quán niệm thân trên thân, phương tiện tinh cần, chánh trí, chánh niệm, điều phục tham ưu thế gian. Sống quán niệm thọ, tâm, pháp trên pháp, cũng lại như vậy, đó gọi là Tỳ-kheo thân mình ngồi ngay thẳng, tự ổn cố, chuyên nhất tâm mình, không chạy theo âm thanh hình sắc, khéo thu nhiếp tất cả tâm pháp, trụ nơi thân niệm xứ.”</p>
-<span class="kinh-cite">SA 623 - T99 0174c04–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 623 - T99 0174c04–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: giữ gìn bát dầu - SA 623 ¶8-11</div><div class="kinh-body">
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Rất khó vượt qua,<br>Vi tế thắng diệu;<br>Những gì Phật dạy,<br>Là lời gươm bén.</p>
 <p class="viet">Cần một lòng mình,<br>Chuyên tinh gìn giữ;<br>Không phải là việc;<br>Buông lung người đời.</p>
 <p class="viet">Như vậy thâm nhập,<br>Giáo không buông lung.</p>
-<span class="kinh-cite">SA 623 - T99 0174c12–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 623 - T99 0174c12–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -82,7 +82,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 623 - T99 0174c19–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 623 - T99 0174c19–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa623/vi/tue_sy-thang" target="_blank" rel="noopener">sa623/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

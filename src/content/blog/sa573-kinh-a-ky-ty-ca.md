@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nhân giả xuất gia đã hơn hai mươi năm, có được pháp siêu quá người thường, tột cùng tri kiến và an lạc trụ không?”</p>
 <p class="viet">A-kỳ-tỳ-ca đáp:</p>
 <p class="viet">“Này Trưởng giả, tuy tôi đã xuất gia hơn hai mươi năm mà chẳng được pháp siêu quá người thường, tột cùng tri kiến và an lạc trụ. Chỉ có lõa hình, nhổ tóc, khất thực, du hành trong nhân gian, nằm trên tro đất.”</p>
-<span class="kinh-cite">SA 573 - T99 0152a24–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 573 - T99 0152a24–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không phải pháp luật đúng danh xưng - SA 573 ¶5</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chất-đa-la trưởng giả ngôn: “Thử phi danh xưng pháp, luật, thử thị ác tri, phi xuất yêu đạo, phi viết đẳng giác, phi tán thán xử, bất khả y chỉ. Đường danh xuất gia quá nhị thập niên, loã hình, bạt phát, khất thực, nhân gian du hành, ngoạ hôi thổ trung.”</p>
 <p class="viet">Trưởng giả Chất-đa-la bảo:</p>
 <p class="viet">“Đây không phải là pháp luật đúng danh xưng. Đây là ác tri kiến; chẳng phải là con đường xuất yếu, chẳng gọi là Đẳng giác, chỗ chẳng đáng khen ngợi, chẳng có thể nương tựa. Luống gọi là người xuất gia hơn hai mươi năm, lõa hình, nhổ tóc, du hành khất thực trong nhân gian, nằm trên tro đất.”</p>
-<span class="kinh-cite">SA 573 - T99 0152b03–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 573 - T99 0152b03–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chất-đa-la đã đoạn năm hạ phần kết - SA 573 ¶6-9</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông là đệ tử của Sa-môn Cù-đàm đã hơn hai mươi năm, có được pháp siêu quá người thường, tột cùng tri kiến và an lạc trụ không?”</p>
 <p class="viet">Trưởng giả Chất-đa-la đáp:</p>
 <p class="viet">“Ông nên biết, trưởng giả Chất-đa-la sẽ không còn thọ sanh vào bào thai nữa, không còn tăng thêm mồ mả, không còn sanh khởi từ khí huyết. Như Thế Tôn nói: ‘Năm hạ phần kết sử, Ta không còn thấy một kết nào mà không đoạn. Nếu có một kết nào chưa đoạn, sẽ còn trở lại sau đời này’.”</p>
-<span class="kinh-cite">SA 573 - T99 0152b06–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 573 - T99 0152b06–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Rơi lệ và xin xuất gia - SA 573 ¶10-15</div><div class="kinh-body">
@@ -80,14 +80,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi nay tùy theo anh, xin chỉ dạy tôi việc cần làm.”</p>
 <p class="viet">Trưởng giả Chất-đa-la liền đưa A-kỳ-tỳ-ca đế chỗ các Thượng tọa, rồi ngồi lui qua một bên, thưa các Tỳ-kheo Thượng tọa:</p>
 <p class="viet">“A-kỳ-tỳ-ca này là chỗ thân hậu của tiên nhân của con, ngày nay xin được xuất gia làm Tỳ-kheo. Mong các Thượng tọa độ cho xuất gia. Con sẽ cung cấp y bát và các vật dụng cần thiết.”</p>
-<span class="kinh-cite">SA 573 - T99 0152b14–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 573 - T99 0152b14–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chứng A-la-hán - SA 573 ¶16</div><div class="kinh-body">
 <p class="han">諸上座即令出家，剃除鬚髮，著袈裟衣。出家已，思惟：「所以善男子剃除鬚髮，著袈裟衣，出家增進學道，淨修梵行……。」得阿羅漢。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư thướng tọa tức lệnh xuất gia, thế trừ tu phát, trước ca-sa y. Xuất gia dĩ, tư duy: “Sở dĩ thiện nam tử thế trừ tu phát, trước ca-sa y, xuất gia tăng tiến học đạo, tịnh tu phạm hạnh … ….” Đắc A-la-hán.</p>
 <p class="viet">Các Thượng tọa liền cho xuất gia, cạo bỏ râu tóc, mặc áo ca-sa. Xuất gia xong, A-kỳ-tỳ-ca suy nghĩ những lý do mà người thiện nam cạo bỏ râu tóc, mặc áo ca-sa, xuất gia tăng tiến học đạo, tịnh tu phạm hạnh, đắc quả A-la-hán.</p>
-<span class="kinh-cite">SA 573 - T99 0152b24–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 573 - T99 0152b24–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa573/vi/tue_sy-thang" target="_blank" rel="noopener">sa573/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

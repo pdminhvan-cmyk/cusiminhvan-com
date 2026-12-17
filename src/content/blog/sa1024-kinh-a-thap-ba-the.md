@@ -36,7 +36,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿濕波誓住東園鹿母講堂，身遭重病，極生苦患。尊者富隣尼瞻視供給……如前跋迦梨修多羅廣說，謂說三受，乃至「轉增無損。」</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Tôn giả A-thấp-ba-thệ ở giảng đường Lộc tử mẫu, vườn phía Đông, thân bị bệnh nặng, vô cùng đau khổ. Tôn giả Phú-lân-ni là vị chăm sóc, cung cấp. Nói đầy đủ như kinh Bạt-ca-lê ở trước. Đó là, ba thọ… cho đến chuyển tăng không giảm.</p>
-<span class="kinh-cite">SA 1024 - T99 0267b06–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1024 - T99 0267b06–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hối hận vì không nhập định được - SA 1024 ¶2-3</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông không phá giới sao hối hận?”</p>
 <p class="viet">A-thấp-ba-thệ bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, trước khi con chưa bệnh, con tu tập nhiều, chứng nhập tịnh lạc của thân an chỉ. Tu tập tam-muội nhiều. Còn hôm nay, con lại không nhập tam-muội kia được. Con tự suy nghĩ không lẽ tam-muội này thoái thất chăng?”</p>
-<span class="kinh-cite">SA 1024 - T99 0267b09–b16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1024 - T99 0267b09–b16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Có thấy năm uẩn là ngã không? - SA 1024 ¶4-6</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ông đã không thấy sắc là ngã, khác ngã, hoặc ở trong nhau; không thấy thọ, tưởng, hành, thức là ngã, khác ngã, hoặc ở trong nhau, vậy vì sao lại hối hận?”</p>
 <p class="viet">A-thấp-ba-thệ bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, vì không chánh tư duy.”</p>
-<span class="kinh-cite">SA 1024 - T99 0267b16–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1024 - T99 0267b16–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không vào định không phải là thoái thất - SA 1024 ¶7</div><div class="kinh-body">
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo a thấp ba thệ: “Nhược sa-môn, Bà-la-môn tam-muội kiên cố, tam-muội bình đẳng, nhược bất đắc nhập bỉ tam-muội, bất ưng tác niệm: ‘Ngã ư tam-muội thoái giảm.’ Nhược phục thánh đệ tử bất kiến sắc thị ngã, dị ngã, tương tại, bất kiến thọ, tưởng, hành, thức thị ngã, dị ngã, tương tại, đãn đương tác thị giác tri: ‘Tham dục vĩnh tận vô dư, sân huệ, ngu si vĩnh tận vô dư.’ Tham, huệ, si vĩnh tận vô dư dĩ, nhất thiết lậu tận, vô lậu tâm giải thoát, tuệ giải thoát, hiện pháp tự tri tác chứng: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">Phật bảo A-thấp-ba-thệ:</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào tam-muội kiên cố, tam-muội bình đẳng, mà không nhập được tam-muội kia, thì không nên khởi nghĩ rằng mình thoái thất đối với tam-muội. Nếu Thánh đệ tử lại không thấy sắc là ngã, khác ngã, hoặc ở trong nhau; không thấy thọ, tưởng, hành, thức là ngã, khác ngã, hoặc ở trong nhau. Mà chỉ nên giác tri như vậy, thì tham dục hoàn toàn sạch hết không còn; sân nhuế, ngu si hết hẳn không còn. Khi tất cả lậu đã tận trừ, tâm vô lậu giải thoát, hiện tại tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã xong, tự biết không còn tái sanh đời sau nữa.”</p>
-<span class="kinh-cite">SA 1024 - T99 0267b23–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1024 - T99 0267b23–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi nghe Phật thuyết pháp này, Tôn giả A-thấp-ba-thệ không khởi các lậu, tâm được giải thoát, vui mừng, phấn khởi; vì tâm được vui mừng, phấn khởi nên thân bệnh liền dứt trừ.</p>
 <p class="viet">Phật nói kinh này làm cho Tôn giả A-thấp-ba-thệ hoan hỷ, tùy hỷ, rồi từ chỗ ngồi đứng dậy, ra về.</p>
 <p class="viet">Kinh Sai-ma-ca. Nh nói về ngũ thọ ấm.</p>
-<span class="kinh-cite">SA 1024 - T99 0267c02–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1024 - T99 0267c02–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1024/vi/tue_sy-thang" target="_blank" rel="noopener">sa1024/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

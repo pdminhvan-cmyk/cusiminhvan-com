@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi các Tỳ-kheo đã nói những lời này rồi, mà Tỳ-kheo Diệm-ma-ca vẫn còn ôm chặt tà kiến ác này, lại nói như vầy:</p>
 <p class="viet">“Thưa các Tôn giả, chỉ có đây mới là sự thật, nếu khác đi thì là giả dối.”</p>
 <p class="viet">Thầy nói ba lần như vậy.</p>
-<span class="kinh-cite">SA 104 - T99 0030c13–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0030c13–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo nhờ Xá-lợi-phất - SA 104 ¶7-10</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất nói:</p>
 <p class="viet">“Vâng, tôi sẽ làm cho thầy này dứt bỏ tà kiến ác.”</p>
 <p class="viet">Sau khi nghe những lời Tôn giả Xá-lợi-phất nói rồi, số đông Tỳ-kheo tùy hỷ vui mừng, trở về chỗ ở của mình.</p>
-<span class="kinh-cite">SA 104 - T99 0030c23–0031a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0030c23–0031a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất hỏi về năm uẩn - SA 104 ¶11-19</div><div class="kinh-body">
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đáp:</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, không.”</p>
 <p class="viet">“Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 104 - T99 0031a06–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0031a06–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sắc là Như Lai chăng? - SA 104 ¶20-25</div><div class="kinh-body">
@@ -108,7 +108,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Như vậy, này Diệm-ma-ca, Như Lai ngay trong đời này là chân thật, như thật, thường trú, không thể nắm bắt, không thể giả thiết; sao thầy lại có thể nói, ‘Theo chỗ hiểu của tôi về những pháp mà Phật đã thuyết giảng, thì vị A-la-hán lậu tận, sau khi thân hoại mạng chung sẽ không còn gì nữa?’ Nói như vậy đúng thời chăng?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, không.”</p>
-<span class="kinh-cite">SA 104 - T99 0031a20–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0031a20–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Diệm-ma-ca bỏ tà kiến - SA 104 ¶26-31</div><div class="kinh-body">
@@ -125,7 +125,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xá-lợi-phất nói:</p>
 <p class="viet">“Lành thay! Lành thay! Tỳ-kheo Diệm-ma-ca, thầy nên đáp như vậy. Vì sao? Vì bậc A-la-hán lậu đã hết, thì thấy sắc là vô thường, mà vô thường là khổ. Nếu vô thường là khổ, thì là pháp sanh diệt. Đối với thọ, tưởng, hành, thức cũng lại như vậy.”</p>
 <p class="viet">Sau khi Tôn giả Xá-lợi-phất nói pháp này, thì Tỳ-kheo Diệm-ma-ca xa lìa trần cấu, được mắt pháp trong sạch. Tôn giả Xá-lợi-phất nói với Tỳ-kheo Diệm-ma-ca:</p>
-<span class="kinh-cite">SA 104 - T99 0031b04–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0031b04–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ kẻ thù giả làm bạn thân - SA 104 ¶32-37</div><div class="kinh-body">
@@ -142,14 +142,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Xá-lợi-phất bảo:</p>
 <p class="viet">“Cũng vậy, Tỳ-kheo Diệm-ma-ca, kẻ phàm phu ngu si không học, đối với năm thọ ấm tưởng là thường, tưởng là an ổn, tưởng là không bệnh, tưởng là ngã, tưởng là ngã sở. Đối với năm thọ ấm này giữ gìn, nuối tiếc, cuối cùng thì cũng bị năm thọ ấm oan gia này làm hại, như trưởng giả kia bị kẻ oan gia, giả làm người thân hại đi mà không hay biết.</p>
 <p class="viet">“Này Diệm-ma-ca, đa văn Thánh đệ tử đối với năm thọ ấm này phải quán sát như bệnh, như ung nhọt, như gai nhọn, như sát hại; là vô thường, khổ, không, chẳng phải ngã, chẳng phải ngã sở. Đối với năm thọ ấm này vị ấy không thọ lãnh, không đắm trước. Vì không thọ lãnh nên không đắm trước, vì không đắm trước nên tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 104 - T99 0031b19–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0031b19–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Diệm-ma-ca giải thoát - SA 104 ¶38</div><div class="kinh-body">
 <p class="han">尊者舍利弗說是法時，焰摩迦比丘不起諸漏，心得解脫，尊者舍利弗為焰摩迦比丘說法，示、教、照、喜已，從座起去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Xá-lợi-phất thuyết thị pháp thời, diễm ma ca Tỳ-kheo bất khởi chư lậu, tâm đắc giải thoát, tôn giả Xá-lợi-phất vi diễm ma ca Tỳ-kheo thuyết pháp, thị, giáo, chiếu, hỷ dĩ, tòng tọa khởi khứ.</p>
 <p class="viet">Khi Tôn giả Xá-lợi-phất nói bài pháp này, thì Tỳ-kheo Diệm-ma-ca không khởi các lậu hoặc, tâm được giải thoát. Tôn giả Xá-lợi-phất vì Tỳ-kheo Diệm-ma-ca nói pháp sáng soi, chỉ bày làm cho vui vẻ rồi, từ chỗ ngồi đứng dậy ra đi.</p>
-<span class="kinh-cite">SA 104 - T99 0031c11–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 104 - T99 0031c11–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa104/vi/tue_sy-thang" target="_blank" rel="noopener">sa104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào không tập cận sắc, thì những Sa-môn, Bà-la-môn ấy không bị ma chi phối, không rơi vào tay ma, không chạy theo ước muốn của ma, sẽ không bị ma trói buộc, thoát sợi dây trói của ma. Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cho đến “Thổ sắc” lại cũng như vậy.</p>
-<span class="kinh-cite">SA 132 - T99 0041c08–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa132/vi/tue_sy-thang" target="_blank" rel="noopener">sa132/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 132 - T99 0041c08–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa132/vi/tue_sy-thang" target="_blank" rel="noopener">sa132/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA133 - Kinh Hà Sở Hữu Cố (<span class="han">何所有故</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, nếu có kiến chấp cho rằng không phải cái này là tôi, không phải cái này là của tôi, không phải là tôi trong tương lai, không phải là của tôi trong tương lai; thì tất cả chúng cũng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Đó gọi là chánh tuệ.</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử ở nơi sáu kiến xứ này mà quán sát chẳng phải là ngã, chẳng phải ngã sở. Quán sát được như vậy rồi, thì dứt hết mọi sự hồ nghi đối với Phật, dứt hết mọi sự hồ nghi đối với Pháp và đối với Tăng. Đó gọi là, Tỳ-kheo, đa văn Thánh đệ tử không còn trở lại tạo nghiệp thân, miệng, ý để đưa đến ba đường ác; giả sử có buông lung, Thánh đệ tử cũng nhất định hướng đến giác ngộ, bảy lần qua lại trời người, rồi cứu cánh biên tế khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 133 - T99 0041c15–0042a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa133/vi/tue_sy-thang" target="_blank" rel="noopener">sa133/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 133 - T99 0041c15–0042a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa133/vi/tue_sy-thang" target="_blank" rel="noopener">sa133/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh mở rộng từ năm uẩn sang cả cái thấy, nghe, biết và những quan điểm về ta, về thế gian. Mọi thứ mình có thể nắm lấy làm "ta" đều được đặt dưới cùng một cái nhìn.
@@ -88,7 +88,7 @@ Kinh mở rộng từ năm uẩn sang cả cái thấy, nghe, biết và những
 <p class="viet">Nội dung chi tiết như kinh trên. Sai biệt ở chỗ:</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử ở nơi sáu kiến xứ này mà quán sát chẳng phải là ngã, chẳng phải ngã sở. Quán sát được như vậy rồi, thì đoạn trừ hồ nghi đối với Khổ, Tập, Diệt, Đạo… cho đến, rồi cứu cánh biên tế khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 134 - T99 0042a17–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa134/vi/tue_sy-thang" target="_blank" rel="noopener">sa134/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 134 - T99 0042a17–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa134/vi/tue_sy-thang" target="_blank" rel="noopener">sa134/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA135 - Kinh Cô Nghi Đoạn (2) (<span class="han">孤疑斷</span>)
@@ -101,7 +101,7 @@ Kinh mở rộng từ năm uẩn sang cả cái thấy, nghe, biết và những
 <p class="viet">Nội dung chi tiết như kinh trên. Sai biệt ở chỗ:</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử ở nơi sáu kiến xứ này mà quán sát chẳng phải là ngã, chẳng phải ngã sở. Quán sát được như vậy rồi, thì đoạn trừ hồ nghi đối với Phật, Pháp, Tăng, Khổ, Tập, Diệt, Đạo… cho đến, rồi cứu cánh biên tế khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 135 - T99 0042a25–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa135/vi/tue_sy-thang" target="_blank" rel="noopener">sa135/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 135 - T99 0042a25–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa135/vi/tue_sy-thang" target="_blank" rel="noopener">sa135/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA136 - Kinh Thị Sự Hữu Cố (<span class="han">是事有故</span>)
@@ -131,7 +131,7 @@ Kinh mở rộng từ năm uẩn sang cả cái thấy, nghe, biết và những
 <p class="viet">“Lại nữa, nếu có kiến chấp cho rằng không phải cái này là tôi, không phải cái này là của tôi, không phải là tôi trong tương lai, không phải là của tôi trong tương lai; thì tất cả chúng cũng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Đó gọi là chánh tuệ.</p>
 <p class="viet">“Nếu đa văn Thánh đệ tử ở nơi sáu kiến xứ này mà quán sát chẳng phải là ngã, chẳng phải ngã sở. Quán sát được như vậy rồi, thì dứt hết mọi sự hồ nghi đối với Phật, dứt hết mọi sự hồ nghi đối với Pháp và đối với Tăng. Đó gọi là Tỳ-kheo, đa văn Thánh đệ tử không còn trở lại tạo nghiệp thân, miệng, ý để đưa đến ba đường ác; giả sử có buông lung, Thánh đệ tử cũng nhất định hướng đến giác ngộ, bảy lần qua lại trời người, rồi cứu cánh biên tế khổ.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 136 - T99 0042b03–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa136/vi/tue_sy-thang" target="_blank" rel="noopener">sa136/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 136 - T99 0042b03–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa136/vi/tue_sy-thang" target="_blank" rel="noopener">sa136/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA137 - Kinh Cô Nghi Đoạn (3) (<span class="han">孤疑斷</span>)
@@ -140,7 +140,7 @@ Kinh mở rộng từ năm uẩn sang cả cái thấy, nghe, biết và những
 <p class="han">第二經亦如是。差別者，於苦、集、滅、道狐疑斷。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ nhị kinh diệc như thị. Sai biệt giả, ư khổ, tập, diệt, đạo hồ nghi đoạn.</p>
 <p class="viet">Kinh tiếp theo, nội dung cũng như vậy, chỉ sai khác ở chỗ: “Dứt hết mọi sự hồ nghi đối với Khổ-Tập-Diệt-Đạo.”</p>
-<span class="kinh-cite">SA 137 - T99 0042c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa137/vi/tue_sy-thang" target="_blank" rel="noopener">sa137/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 137 - T99 0042c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa137/vi/tue_sy-thang" target="_blank" rel="noopener">sa137/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA138 - Kinh Cô Nghi Đoạn (4) (<span class="han">孤疑斷</span>)
@@ -149,7 +149,7 @@ Kinh mở rộng từ năm uẩn sang cả cái thấy, nghe, biết và những
 <p class="han">第三經亦如是。差別者，於佛、法、僧狐疑斷，於苦、集、滅、道狐疑斷。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ tam kinh diệc như thị. Sai biệt giả, ư Phật, pháp, tăng hồ nghi đoạn, ư khổ, tập, diệt, đạo hồ nghi đoạn.</p>
 <p class="viet">Kinh thứ ba cũng như vậy, chỉ khác nhau ở chỗ: “Dứt hết mọi sự hồ nghi đối với Phật-Pháp-Tăng và dứt hết mọi sự hồ nghi đối với Khổ-Tập-Diệt-Đạo.”</p>
-<span class="kinh-cite">SA 138 - T99 0042c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa138/vi/tue_sy-thang" target="_blank" rel="noopener">sa138/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 138 - T99 0042c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa138/vi/tue_sy-thang" target="_blank" rel="noopener">sa138/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

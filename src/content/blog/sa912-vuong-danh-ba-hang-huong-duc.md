@@ -43,7 +43,7 @@ Kinh mở đầu khi thôn trưởng Vương Đảnh đến gặp Phật tại n
 <p class="viet">Một thời, Phật ở bên ao Yết-già tại nước Chiêm-bà. Bấy giờ có thôn trưởng Vương Đảnh đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên. Bấy giờ, Thế Tôn bảo thôn trưởng Vương Đảnh:</p>
 <p class="viet">“Hiện nay chúng sanh chạy theo hai khuynh hướng. Những gì là hai? Một là thích đắm vào năm dục, thuộc dạng phàm phu, tục tử quê mùa thấp kém. Hai là tự làm khổ mình một cách sai lầm không có bất cứ ý nghĩa lợi ích nào!</p>
 <p class="viet">“Này thôn trưởng, có ba hạng người thích hưởng thụ dục lạc, thuộc hàng phàm phu, tục tử, quê mùa thấp kém. Cũng có ba hạng người tự làm khổ mình một cách sai lầm không có bất cứ ý nghĩa lợi ích nào!</p>
-<span class="kinh-cite">SA 912 - T99 0228c16–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 912 - T99 0228c16–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Ba hạng người hưởng dục
@@ -59,7 +59,7 @@ Phật phân biệt ba hạng người hưởng dục theo cách họ kiếm ti�
 <p class="viet">“Thế nào là hạng thấp kém, hưởng thụ dục lạc? Là loại lạm chiếm bất hợp pháp,… cho đến chẳng cầu quả báo an lạc nơi tốt đẹp, mong đời sau sanh lên cõi trời, thì đó Ta gọi là hạng thấp kém hưởng thụ dục lạc.</p>
 <p class="viet">“Thế nào là hạng trung bình, hưởng thụ dục lạc? Là loại người hưởng thụ dục lạc bằng cách đúng pháp mà tìm cầu tài vật một cách bất hợp pháp,… cho đến chẳng mong đời sau sanh lên cõi trời, thì đó Ta gọi là hạng trung bình thứ hai hưởng thụ dục lạc.</p>
 <p class="viet">“Thế nào là hạng người, Ta nói hơn người, hưởng thụ dục lạc? Là loại người đúng pháp để tìm cầu tài vật,… cho đến đời sau sanh lên cõi trời, thì đó Ta gọi là hạng hơn người thứ ba hưởng thụ dục lạc.</p>
-<span class="kinh-cite">SA 912 - T99 0228c21–0229a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 912 - T99 0228c21–0229a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Điểm đáng chú ý: Phật đánh giá người tại gia theo hai câu hỏi rất thực tế, kiếm tiền có đúng không và dùng tiền có chia sẻ không.
@@ -79,7 +79,7 @@ Cực đoan thứ hai là tự hành khổ. Kinh cho thấy dù giữ giới hay
 <p class="viet">“Thế nào là tự làm khổ thuộc hạng trung bình? Nếu họ tự làm khổ, ban đầu chẳng phạm giới, chẳng ô nhiễm giới,… cho đến chẳng được tri kiến thắng diệu, trụ vào an lạc, Ta gọi đó là tự làm khổ thuộc hạng trung.</p>
 <p class="viet">“Thế nào là tự làm khổ thuộc hạng hơn người? Nếu họ tự làm khổ, bằng cách sống khắc khổ, ban đầu chẳng phạm giới, chẳng ô nhiễm giới,… cho đến chẳng được tri kiến thắng diệu, trụ vào an lạc, Ta gọi đó là tự làm khổ thuộc hạng hơn người.</p>
 <p class="viet">“Này thôn trưởng, đó gọi là ba hạng người tự làm khổ mình, cái khổ này chẳng phải pháp, chẳng đúng, chẳng có bất cứ ý nghĩa lợi ích nào.</p>
-<span class="kinh-cite">SA 912 - T99 0229a14–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 912 - T99 0229a14–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Con đường lìa hai cực đoan
@@ -96,7 +96,7 @@ Phật chỉ ra gốc của cả hai cực đoan là tham, sân, si, rồi nêu 
 <p class="viet">Trong lúc Đức Thế Tôn đang nói pháp này, thôn trưởng Vương Đảnh xa lìa trần cấu, được pháp nhãn tịnh. Sau khi thôn trưởng Vương Đảnh thấy pháp, đắc pháp, biết pháp, thâm nhập vào pháp, thoát nghi không nhờ người khác, ở trong Chánh pháp luật mà được vô sở úy, liền từ chỗ ngồi đứng dậy, sửa lại y phục chắp tay bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nay con đã được độ, xin nương về Phật, nương về Pháp, nương về Tăng Tỳ-kheo. Từ nay đến hết đời con xin làm Ưu-bà-tắc.”</p>
 <p class="viet">Sau khi nghe những gì Phật dạy, hoan hỷ tùy hỷ, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 912 - T99 0229b09–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 912 - T99 0229b09–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa912/vi/tue_sy-thang" target="_blank" rel="noopener">sa912/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Cả hai cực đoan đều có một điểm chung là tâm bị chướng ngại bởi tham, sân, si. Con đường trung đạo không phải "nửa sướng nửa khổ", mà là tám chi chánh đạo giúp tâm tự do ngay trong hiện tại.

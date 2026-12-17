@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nên chuyên cần thiền định tư duy, phát khởi chánh phương tiện, để nội tâm tịch tĩnh. Vì sao? Vì Tỳ-kheo nào thiền định tư duy, nội tâm tịch tĩnh đã thành tựu rồi, thì sẽ hiển hiện như thật. Hiển hiện như thật những gì? Hiển hiện như thật Khổ Thánh đế; hiển hiện như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế.”</p>
-<span class="kinh-cite">SA 428 - T99 0112a19–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa428/vi/tue_sy-thang" target="_blank" rel="noopener">sa428/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 428 - T99 0112a19–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa428/vi/tue_sy-thang" target="_blank" rel="noopener">sa428/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 428 - T99 0112a23–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa428/vi/tue_sy-thang" target="_blank" rel="noopener">sa428/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 428 - T99 0112a23–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa428/vi/tue_sy-thang" target="_blank" rel="noopener">sa428/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

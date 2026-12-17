@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ có một Thiên tử dung nhan tuyệt diệu, cuối đêm đi đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi ngồi lui qua một bên, từ thân tỏa hào quang chiếu sáng khắp rừng cây Kỳ-đà, vườn Cấp cô độc. Rồi, vị Thiên tử kia nói kệ bạch Phật:</p>
 <p class="viet">Thường tập lòng hổ thẹn,<br>Thường có hạng người này;<br>Hay xa lìa điều ác,<br>Như ngựa khôn thấy roi.</p>
-<span class="kinh-cite">SA 578 - T99 0154a07–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 578 - T99 0154a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Người này thật ít có - SA 578 ¶3</div><div class="kinh-body">
@@ -46,14 +46,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết kệ đáp ngôn: “Thường tập tàm quý tâm, thử nhân thực hy hữu,<br>Năng viễn ly chư ác, như cố tiên lương mã.”</p>
 <p class="viet">Bấy giờ, Thế Tôn nói bài kệ:</p>
 <p class="viet">Thường tập lòng hổ thẹn,<br>Người này thật ít có;<br>Hay xa lìa điều ác,<br>Như ngựa lành thấy roi.</p>
-<span class="kinh-cite">SA 578 - T99 0154a11–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 578 - T99 0154a11–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 578 ¶4</div><div class="kinh-body">
 <p class="han">時，彼天子復說偈言：「久見婆羅門，  逮得般涅槃，<br> 一切怖悉過，  永超世恩愛。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố tất quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Vị Thiên tử kia lại nói bài kệ:<br>Lâu thấy Bà-la-môn,<br>Chứng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt đời ân ái.</p>
-<span class="kinh-cite">SA 578 - T99 0154a14–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 578 - T99 0154a14–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử này sau khi nghe Phật nói kệ xong, tùy hỷ hoan hỷ, cúi đầu lễ Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 578 - T99 0154a17–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 578 - T99 0154a17–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa578/vi/tue_sy-thang" target="_blank" rel="noopener">sa578/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

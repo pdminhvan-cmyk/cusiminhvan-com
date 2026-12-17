@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Sao nói không đúng thời,<br>Đức mỏng, không tuệ biện?<br>Đã nghe cũng không hiểu,<br>Trong sáng cũng không thấy;<br>Đối mọi pháp thiện thắng,<br>Ngu si chẳng thể tỏ.</p>
 <p class="viet">Dù đốt mười ngón tay,<br>Chúng trọn không kiến đế.</p>
 <p class="viet">Sau khi Thiên thần nói kệ này xong, Tôn giả Thập Lực Ca-diếp liền im lặng.</p>
-<span class="kinh-cite">SA 1339 - T99 0369b18–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1339/vi/tue_sy-thang" target="_blank" rel="noopener">sa1339/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1339 - T99 0369b18–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1339/vi/tue_sy-thang" target="_blank" rel="noopener">sa1339/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1340 - Kinh Kiêu-mâu-ni (<span class="han">跋耆子</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một mình ở rừng vắng,<br>Giống cây khô bị bỏ.<br>Làm trời Tam thập tam,<br>Tâm thường mong an vui.</p>
 <p class="viet">Giống như trong địa ngục,<br>Mong tưởng sanh cõi người.</p>
 <p class="viet">Lúc đó Kim Cương Tử được vị Thiên thần khuyến khích rồi, chuyên tinh tư duy, đoạn các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1340 - T99 0369c03–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1340/vi/tue_sy-thang" target="_blank" rel="noopener">sa1340/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1340 - T99 0369c03–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1340/vi/tue_sy-thang" target="_blank" rel="noopener">sa1340/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1341 - Kinh Chỉ Trì Giới (<span class="han">非比丘法</span>)
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chẳng phải chỉ trì giới,<br>Cùng tu tập đa văn;<br>Độc tĩnh thiền tam-muội,<br>Nhàn cư tu viễn ly.</p>
 <p class="viet">Tỳ-kheo thiên khinh an,<br>Trọn không hết lậu được.<br>Vui chánh giác bình đẳng,<br>Xa lìa bọn phàm phu.</p>
 <p class="viet">Tỳ-kheo được Thiên thần khuyên tinh tấn, chuyên tinh tư duy, đoạn các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1341 - T99 0369c17–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1341/vi/tue_sy-thang" target="_blank" rel="noopener">sa1341/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1341 - T99 0369c17–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1341/vi/tue_sy-thang" target="_blank" rel="noopener">sa1341/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1342 - Kinh Na-ca-đạt-đa (<span class="han">龍與</span>)
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tỳ-kheo sớm ra đi,<br>Gần tối trở về rừng.<br>Đạo tục gần gũi nhau,<br>Khổ vui cùng chia xẻ.</p>
 <p class="viet">E buông thói tục gia,<br>Để cho ma lung lạc.</p>
 <p class="viet">Khi Tỳ-kheo Na-ca-đạt-đa được Thiên thần kia nhắc nhở như vậy rồi, chuyên tinh tư duy như vậy như vậy, đoạn các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1342 - T99 0369c29–0370a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1342/vi/tue_sy-thang" target="_blank" rel="noopener">sa1342/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1342 - T99 0369c29–0370a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1342/vi/tue_sy-thang" target="_blank" rel="noopener">sa1342/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1343 - Kinh Phóng Túng (<span class="han">眾多比丘</span>)
@@ -104,7 +104,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không chỉ tên dòng họ,<br>Không nêu đích danh ai,<br>Mà nói chung chúng này,<br>Nêu rõ điều bất thiện.</p>
 <p class="viet">Tướng lậu hoặc mới bày,<br>Phương tiện chỉ lỗi lầm.<br>Ai siêng năng tu tập,<br>Tôi quy y kính lễ.</p>
 <p class="viet">Sau khi được Thiên thần nhắc nhở rồi, các Tỳ-kheo kia đều chuyên tinh tư duy, đoạn các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1343 - T99 0370a12–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1343/vi/tue_sy-thang" target="_blank" rel="noopener">sa1343/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1343 - T99 0370a12–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1343/vi/tue_sy-thang" target="_blank" rel="noopener">sa1343/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1344 - Kinh Gia Phụ (<span class="han">嬉戲</span>)
@@ -122,7 +122,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không vì người ta nói,<br>Mà mình thành giặc cướp;<br>Cũng không vì người nói,<br>Mà mình đắc La-hán.</p>
 <p class="viet">Như ngài đã tự biết,<br>Chư Thiên cũng biết vậy.</p>
 <p class="viet">Sau khi được Thiên thần kia khai ngộ rồi, chuyên tinh tư duy, đoạn trừ các phiền não, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 1344 - T99 0370b03–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1344/vi/tue_sy-thang" target="_blank" rel="noopener">sa1344/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1344 - T99 0370b03–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1344/vi/tue_sy-thang" target="_blank" rel="noopener">sa1344/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu "Như ngài đã tự biết, Chư Thiên cũng biết vậy" rất đáng nhớ trong thời mạng xã hội: giá trị của mình không do bình luận của người khác quyết định. Đừng để tin đồn đẩy mình vào tuyệt vọng.
@@ -138,7 +138,7 @@ Câu "Như ngài đã tự biết, Chư Thiên cũng biết vậy" rất đáng 
 <p class="viet">Độ tất cả phương tiện,<br>Y phấn tảo, ít việc.<br>Bảy trăm vị Phạm thiên,<br>Nương cung điện đến đây.</p>
 <p class="viet">Thấy sanh tử hữu biên,<br>Lễ vị vượt bờ hữu.</p>
 <p class="viet">Sau khi Thiên thần kia nói kệ tán thán Tỳ-kheo Kiến-đa xong, liền biến mất.</p>
-<span class="kinh-cite">SA 1345 - T99 0370b28–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1345/vi/tue_sy-thang" target="_blank" rel="noopener">sa1345/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1345 - T99 0370b28–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1345/vi/tue_sy-thang" target="_blank" rel="noopener">sa1345/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1346 - Kinh Ham Ngủ (<span class="han">睡眠</span>)
@@ -172,7 +172,7 @@ Câu "Như ngài đã tự biết, Chư Thiên cũng biết vậy" rất đáng 
 <p class="viet">Tỳ-kheo nên như vậy,<br>Tin, xuất gia, không nhà;<br>Ôm ngu mà xuất gia,<br>Chóng được kiến thanh tịnh.</p>
 <p class="viet">Nay tôi hộ trì ông,<br>Trọn cả một đời này;<br>Khi nào ông ốm đau,<br>Tôi sẽ cúng thuốc hay.</p>
 <p class="viet">Sau khi Thiên thần kia nói kệ xong, liền biến mất.</p>
-<span class="kinh-cite">SA 1346 - T99 0370c10–0371a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1346/vi/tue_sy-thang" target="_blank" rel="noopener">sa1346/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1346 - T99 0370c10–0371a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1346/vi/tue_sy-thang" target="_blank" rel="noopener">sa1346/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu thứ hai trong kệ thứ hai của Thiên thần, bản Hán là 勿聲而大呼 (chớ lên tiếng kêu lớn), bản Việt là "Vật có tiếng, kêu lớn". Bài giữ nguyên văn bản Việt.

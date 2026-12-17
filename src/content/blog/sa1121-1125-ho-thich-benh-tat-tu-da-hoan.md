@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Thích thị:</p>
 <p class="viet">“Lành thay, các Cù-đàm, hãy làm những việc cần thiết.”</p>
 <p class="viet">Phật nói kinh này xong, những người họ Cù-đàm nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1121 - T99 0297b19–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1121/vi/tue_sy-thang" target="_blank" rel="noopener">sa1121/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1121 - T99 0297b19–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1121/vi/tue_sy-thang" target="_blank" rel="noopener">sa1121/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1122 - Kinh Tật Bệnh (<span class="han">疾病</span>)
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vị Thánh đệ tử kia nếu đã lìa bỏ sự mê luyến đối với hữu, chỉ vui với Niết-bàn, thì cũng nên tùy hỷ khuyến thiện.</p>
 <p class="viet">“Như vậy, Nan-đề, Thánh đệ tử kia từ từ trước sau được nhắc nhở chỉ dạy, khiến cho họ được Niết-bàn bất khởi; giống như Tỳ-kheo sống một trăm tuổi, giải thoát Niết-bàn.”</p>
 <p class="viet">Phật nói kinh này xong, Nan-đề họ Thích cùng mọi người nghe những gì Phật dạy, hoan hỷ, tùy hỷ, đảnh lễ ra về.</p>
-<span class="kinh-cite">SA 1122 - T99 0298a01–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1122/vi/tue_sy-thang" target="_blank" rel="noopener">sa1122/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1122 - T99 0298a01–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1122/vi/tue_sy-thang" target="_blank" rel="noopener">sa1122/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời dạy rất nhẹ nhàng: không ép người bệnh, mà dắt họ từng bước, bắt đầu từ chỗ họ đang lo lắng. Đây cũng là cách ngồi bên một người thân đang yếu.
@@ -100,7 +100,7 @@ Lời dạy rất nhẹ nhàng: không ép người bệnh, mà dắt họ từn
 <p class="viet">Phật bảo Bồ-đề:</p>
 <p class="viet">“Chớ nói như vậy, rằng: ‘Chúng con sung sướng được thiện lợi, là được làm thân quyến Thế Tôn.’ Này Bồ-đề, được gọi là thiện lợi là đối với Phật có tâm thanh tịnh bất hoại, đối với Pháp, Tăng có tâm thanh tịnh bất hoại và thành tựu Thánh giới. Cho nên, này Bồ-đề, nên học như vầy: Đối với Phật có tâm thanh tịnh bất hoại, đối với Pháp, Tăng có tâm thanh tịnh bất hoại và thành tựu Thánh giới.”</p>
 <p class="viet">Phật nói kinh này xong, Bồ-đề họ Thích nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1123 - T99 0298b15–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1123/vi/tue_sy-thang" target="_blank" rel="noopener">sa1123/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1123 - T99 0298b15–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1123/vi/tue_sy-thang" target="_blank" rel="noopener">sa1123/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1124 - Kinh Vãng Sanh (<span class="han">往生</span>)
@@ -113,7 +113,7 @@ Lời dạy rất nhẹ nhàng: không ép người bệnh, mà dắt họ từn
 <p class="viet">“Nếu có vị Thánh đệ tử nào đối với Phật mà thành tựu được lòng tin thanh tịnh bất hoại, thì ngay lúc đó, sẽ được các hàng chư Thiên mà trước kia đối với Phật đã thành tựu được lòng tin tịnh giới bất hoại và vì nhân duyên này họ được sanh lên cõi trời, họ đều rất hoan hỷ và khen ngợi rằng: ‘Ta, nhờ nhân duyên đối với Phật thành tựu được lòng tin thanh tịnh bất hoại, nên được sanh lên cõi trời tốt đẹp này. Vị Thánh đệ tử kia, ngày nay đối với Phật thành tựu lòng tin thanh tịnh bất hoại, vì nhân duyên đó cũng sẽ sanh lên cõi trời tốt đẹp này.’</p>
 <p class="viet">“Đối với Pháp và Tăng, lòng tin thanh tịnh bất hoại và thành tựu Thánh giới cũng nói như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1124 - T99 0298b25–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1124/vi/tue_sy-thang" target="_blank" rel="noopener">sa1124/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1124 - T99 0298b25–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1124/vi/tue_sy-thang" target="_blank" rel="noopener">sa1124/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1125 - Kinh Tu-đà-hoàn (1) (<span class="han">須陀恒</span>)
@@ -125,7 +125,7 @@ Lời dạy rất nhẹ nhàng: không ép người bệnh, mà dắt họ từn
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn đạo phần Tu-đà-hoàn: Thân cận người thiện nam, nghe chánh pháp, bên trong suy nghĩ chân chánh, pháp thứ pháp hướng.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1125 - T99 0298c05–c08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1125/vi/tue_sy-thang" target="_blank" rel="noopener">sa1125/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1125 - T99 0298c05–c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1125/vi/tue_sy-thang" target="_blank" rel="noopener">sa1125/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

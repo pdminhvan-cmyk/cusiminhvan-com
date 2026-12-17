@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn chi phần Tu-đà-hoàn. Những gì là bốn? Đối với Phật có tâm thanh tịnh bất hoại; đối với Pháp, Tăng có tâm thanh tịnh bất hoại, thành tựu Thánh giới. Đó gọi là đạo phần Tu-đà-hoàn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1126 - T99 0298c10–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1126/vi/tue_sy-thang" target="_blank" rel="noopener">sa1126/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1126 - T99 0298c10–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1126/vi/tue_sy-thang" target="_blank" rel="noopener">sa1126/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1127 - Kinh Bốn Pháp (<span class="han">四法</span>)
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu có người nào thành tựu bốn pháp thì biết người đó là Tu-đà-hoàn. Những gì là bốn? Đó là đối với Phật có tâm thanh tịnh bất hoại; đối với Pháp, Tăng, có tâm thanh tịnh bất hoại, thành tựu Thánh giới. Đó gọi là người thành tựu bốn pháp, nên biết họ là Tu-đà-hoàn.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Giống như nói mà không phân biệt, cũng vậy phân biệt về Tỳ-kheo, Tỳ-kheo-ni, Thức-xoa-ma-na, Sa-di, Sa-di-ni, Ưu-bà-tắc, Ưu-bà-di. Người nào thành tựu bốn pháp, thì biết họ là Tu-đà-hoàn. Các kinh đều nói như trên.</p>
-<span class="kinh-cite">SA 1127 - T99 0298c15–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1127/vi/tue_sy-thang" target="_blank" rel="noopener">sa1127/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1127 - T99 0298c15–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1127/vi/tue_sy-thang" target="_blank" rel="noopener">sa1127/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1128 - Kinh Bốn Quả (1) (<span class="han">四果</span>)
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có bốn quả Sa-môn. Những gì là bốn? Là quả Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm và A-la-hán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1128 - T99 0298c24–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1128/vi/tue_sy-thang" target="_blank" rel="noopener">sa1128/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1128 - T99 0298c24–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1128/vi/tue_sy-thang" target="_blank" rel="noopener">sa1128/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1129 - Kinh Bốn Quả (2) (<span class="han">四果</span>)
@@ -81,7 +81,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Có bốn quả Sa-môn. Những gì là bốn? Quả Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm và A-la-hán. Thế nào là quả Tu-đà-hoàn? Đoạn trừ ba kết gọi là Tu-đà-hoàn. Thế nào là quả Tư-đà-hàm? Đoạn trừ ba kết, tham, sân, si vơi mỏng, gọi là Tư-đà-hàm. Thế nào là quả A-na-hàm? Đoạn dứt năm hạ phần kết sử, gọi là quả A-na-hàm. Thế nào là quả A-la-hán? Nếu người nào dứt sạch tham dục, sân nhuế, ngu si và tất cả phiền não gọi là A-la-hán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Giống như nói mà không phân biệt, cũng vậy, phân biệt Tỳ-kheo, Tỳ-kheo-ni, Thức-xoa-ma-na, Sa-di, Sa-di-ni, Ưu-bà-tắc, Ưu-bà-di. Người nào thành tựu bốn pháp, thì biết họ là Tu-đà-hoàn. Các kinh đều nói như trên.</p>
-<span class="kinh-cite">SA 1129 - T99 0298c29–0299a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1129/vi/tue_sy-thang" target="_blank" rel="noopener">sa1129/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1129 - T99 0298c29–0299a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1129/vi/tue_sy-thang" target="_blank" rel="noopener">sa1129/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1130 - Kinh Hàn Xứ (<span class="han">行住坐臥</span>)
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ở bất cứ nơi nào, nếu có Tỳ-kheo đi kinh hành và ở nơi đó mà chứng được một trong bốn quả Sa-môn, thì khi Tỳ-kheo ấy mạng chung, thường nhớ đến chỗ mình chứng quả.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Giống như chỗ kinh hành, cũng vậy chỗ đứng, chỗ ngồi, chỗ nằm cũng nói như vậy. Cũng vậy Tỳ-kheo, Tỳ-kheo-ni, Thức-xoa-ma-na, Sa-di, Sa-di-ni, Ưu-bà-tắc, Ưu-bà-di. Các kinh đều nói như vậy.</p>
-<span class="kinh-cite">SA 1130 - T99 0299a10–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1130/vi/tue_sy-thang" target="_blank" rel="noopener">sa1130/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1130 - T99 0299a10–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1130/vi/tue_sy-thang" target="_blank" rel="noopener">sa1130/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1131 - Kinh Bốn Thức Ăn (<span class="han">四食</span>)
@@ -106,7 +106,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Giống như bốn loại thức ăn đối với tứ đại, để an lập chúng sanh, giúp ích và duy trì. Những gì là bốn? Đoàn thực, xúc thực, ý tư thực và thức thực. Cũng vậy, có bốn thứ thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành. Những gì là bốn? Đó là đối với Phật thành tựu tâm thanh tịnh bất hoại, là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành. Đối với Pháp, Tăng thành tựu tâm thanh tịnh bất hoại và thành tựu Thánh giới, là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1131 - T99 0299a18–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1131/vi/tue_sy-thang" target="_blank" rel="noopener">sa1131/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1131 - T99 0299a18–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1131/vi/tue_sy-thang" target="_blank" rel="noopener">sa1131/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thân cần ăn mỗi ngày; tâm cũng vậy. Niềm tin trong sáng và đời sống có giới là bữa ăn hằng ngày của tâm, không phải món ăn một lần.
@@ -122,7 +122,7 @@ Thân cần ăn mỗi ngày; tâm cũng vậy. Niềm tin trong sáng và đời
 <p class="viet">“Đối với Phật thành tựu tâm thanh tịnh bất hoại, là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành.</p>
 <p class="viet">“Đối với Pháp, Tăng, thành tựu tâm thanh tịnh bất hoại, các pháp đã được nghe, vừa ý, yêu thích. Thành tựu Thánh giới, là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1132 - T99 0299a26–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1132/vi/tue_sy-thang" target="_blank" rel="noopener">sa1132/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1132 - T99 0299a26–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1132/vi/tue_sy-thang" target="_blank" rel="noopener">sa1132/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1133 - Kinh Nhuận Trạch (2) (<span class="han">潤澤</span>)
@@ -135,7 +135,7 @@ Thân cần ăn mỗi ngày; tâm cũng vậy. Niềm tin trong sáng và đời
 <p class="viet">Nói như trên, nhưng chỉ có một vài sự sai khác là:</p>
 <p class="viet">“Đối với Phật thành tựu tâm thanh tịnh bất hoại, là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành. Nếu đối với pháp; hoặc tâm keo kiệt, cấu bẩn, trói buộc chúng sanh, thì tâm phải xa lìa các thứ keo kiệt, cấu bẩn đã dính nhiều vào đó, mà thực hành bố thí giải thoát. Thường bố thí, thích buông xả, tâm hành thí bình đẳng, là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1133 - T99 0299b03–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1133/vi/tue_sy-thang" target="_blank" rel="noopener">sa1133/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1133 - T99 0299b03–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1133/vi/tue_sy-thang" target="_blank" rel="noopener">sa1133/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA1134 - Kinh Nhuận Trạch (3) (<span class="han">潤澤</span>)
@@ -148,7 +148,7 @@ Thân cần ăn mỗi ngày; tâm cũng vậy. Niềm tin trong sáng và đời
 <p class="viet">Nói như trên, nhưng chỉ có một vài sự sai khác là:</p>
 <p class="viet">“Bốn thứ như vậy là thức ăn an lạc vốn thấm nhuần bởi phước đức, thấm nhuần bởi pháp lành. Quả báo và công đức của Thánh đệ tử kia không thể so sánh. Không thể nói có được bao nhiêu phước, bao nhiêu báo như vậy, mà chỉ nói phước báo nhiều của họ thuộc về công đức lớn đã tích tụ.” Giống như kinh Thí dụ ngũ hà đã nói,… cho đến nói kệ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1134 - T99 0299b10–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1134/vi/tue_sy-thang" target="_blank" rel="noopener">sa1134/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1134 - T99 0299b10–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1134/vi/tue_sy-thang" target="_blank" rel="noopener">sa1134/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA1135 - Kinh Bốn Mươi Thiên Tử (<span class="han">四十天子</span>)
@@ -169,7 +169,7 @@ Thân cần ăn mỗi ngày; tâm cũng vậy. Niềm tin trong sáng và đời
 <p class="viet">“Bạch Thế Tôn, đối với Thánh giới con đã thành tựu, nhờ công đức này nên khi thân hoại mạng chung con được sanh lên cõi trời.”</p>
 <p class="viet">Bấy giờ, bốn mươi Thiên tử ở trước Phật tự ký thuyết về quả Tu-đà-hoàn rồi liền biến mất.</p>
 <p class="viet">Giống như bốn mươi vị Thiên tử, cũng vậy, bốn trăm Thiên tử, tám trăm Thiên tử, mười ngàn Thiên tử, hai chục ngàn Thiên tử, ba chục ngàn Thiên tử, bốn chục ngàn Thiên tử, năm chục ngàn Thiên tử, sáu chục ngàn Thiên tử, bảy chục ngàn Thiên tử, tám chục ngàn Thiên tử, họ ở trước Phật tự ký thuyết về quả Tu-đà-hoàn xong liền biến mất.</p>
-<span class="kinh-cite">SA 1135 - T99 0299b17–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1135/vi/tue_sy-thang" target="_blank" rel="noopener">sa1135/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1135 - T99 0299b17–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1135/vi/tue_sy-thang" target="_blank" rel="noopener">sa1135/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

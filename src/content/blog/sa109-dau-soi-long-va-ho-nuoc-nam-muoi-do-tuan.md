@@ -45,7 +45,7 @@ Kinh mở đầu bằng một câu hỏi so sánh:
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Nước mà người kia dùng lông, dùng cỏ, hay móng tay để hất lên là rất ít, không đáng để nói. Nước hồ thì rất nhiều, gấp cả trăm ngàn vạn lần, không thể nào so sánh được.”</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, các khổ được đoạn trừ do thấy Thánh đế, cũng như nước hồ kia, vĩnh viễn không sanh lại trong đời vị lai.”</p>
-<span class="kinh-cite">SA 109 - T99 0034a25–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 109 - T99 0034a25–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Xá-lợi-phất khen thí dụ
@@ -59,7 +59,7 @@ Phật vào thất tọa thiền; Tôn giả Xá-lợi-phất tiếp lời giả
 <p class="viet">“Thật là điều chưa từng được nghe, hôm nay Đức Thế Tôn khéo nói thí dụ về cái hồ! Vì sao? Thánh đệ tử đầy đủ kiến đế, đạt được quả vô gián đẳng. Nếu kẻ phàm tục nào khởi tà kiến, thân kiến, căn bản thân kiến, tập thân kiến, sanh thân kiến, nghĩa là che giấu những cảm giác lo âu, giữ gìn tiếc thương những điều vui mừng, nói là ngã, nói là chúng sanh, nói là kỳ đặc, kiêu căng, tự cao. Các thứ tà như vậy tất cả đều bị trừ diệt, cắt đứt cội rễ như cây đa-la bị bẻ gãy, khiến cho đời vị lai không còn tái sanh lại nữa.</p>
 <p class="viet">“Này các Tỳ-kheo, những gì là các thứ tà kể trên bị đoạn trừ bởi Thánh đệ tử khi thấy Thánh đế, vị lai vĩnh viễn không khởi lên lại nữa?</p>
 <p class="viet">“Phàm phu ngu si không học, thấy sắc là ngã, là khác ngã, là ngã ở trong sắc, sắc ở trong ngã; thấy thọ, tưởng, hành, thức là ngã, là khác ngã, là ngã ở trong thức, là thức ở trong ngã.</p>
-<span class="kinh-cite">SA 109 - T99 0034b03–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 109 - T99 0034b03–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thân kiến được kể ra rất cụ thể: "nói là ngã, nói là chúng sanh", kiêu căng, tự cao. Đó là những gì được cắt đứt khi thấy Thánh đế.
@@ -75,7 +75,7 @@ Tôn giả giảng từng uẩn, bắt đầu từ sắc:
 <p class="viet">“Thế nào là sắc khác ngã? Nếu người kia thấy thọ là ngã; khi thấy thọ là ngã rồi thì thấy sắc là ngã sở; hoặc thấy tưởng, hành, thức tức là ngã thì thấy sắc là ngã sở.</p>
 <p class="viet">“Thế nào là thấy sắc ở trong ngã? Thấy thọ là ngã thì sắc ở trong ngã; nếu lại thấy tưởng, hành, thức tức là ngã thì sắc ở trong ngã.</p>
 <p class="viet">“Thế nào là thấy ngã ở trong sắc? Nếu thấy thọ tức là ngã thì nó hiện hữu trong sắc, nhập vào trong sắc, phổ biến khắp tứ chi; hay nếu thấy tưởng, hành, thức là ngã thì nó hiện hữu ở trong sắc và, biến khắp tứ chi. Đó gọi là ngã ở trong sắc.</p>
-<span class="kinh-cite">SA 109 - T99 0034b14–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 109 - T99 0034b14–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Thọ và tưởng
@@ -93,7 +93,7 @@ Khuôn bốn cách thấy được lặp lại với thọ và tưởng:
 <p class="viet">“Thế nào là thấy tưởng khác ngã? Nếu thấy sắc là ngã, thì tưởng là ngã sở; và nếu thức là ngã, thì tưởng là ngã sở. Đó gọi là tưởng khác ngã.</p>
 <p class="viet">“Thế nào là thấy tưởng ở trong ngã? Nếu sắc là ngã, thì tưởng hiện hữu ở trong nó; và nếu thọ, hành, thức là ngã, thì tưởng hiện hữu ở trong chúng. Đó gọi là tưởng ở trong ngã.</p>
 <p class="viet">“Thế nào là thấy ngã ở trong tưởng? Nếu sắc là ngã, thì nó hiện hữu trong tưởng và biến khắp toàn thân; và nếu thọ, hành, thức là ngã thì chúng hiện hữu trong tưởng và biến khắp toàn thân. Đó gọi là ngã ở trong tưởng.</p>
-<span class="kinh-cite">SA 109 - T99 0034b27–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 109 - T99 0034b27–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Hành và thức
@@ -111,7 +111,7 @@ Rồi với hành và thức:
 <p class="viet">“Thế nào là thấy thức khác ngã? Nếu thấy sắc là ngã, thì thức là ngã sở; và nếu thấy thọ, tưởng, hành là ngã, thì thức là ngã sở. Đó gọi là thức khác ngã.</p>
 <p class="viet">“Thế nào là thấy thức ở trong ngã? Nếu thấy sắc là ngã, thì thức hiện hữu ở trong nó; và nếu thọ, tưởng, hành là ngã, thì thức ở trong chúng. Đó gọi là thức ở trong ngã.</p>
 <p class="viet">“Thế nào là ngã ở trong thức? Nếu sắc là ngã, thì nó ở trong thức và biến khắp toàn thân; và nếu thọ, tưởng, hành là ngã thì chúng ở trong thức và biến khắp toàn thân. Đó gọi là ngã ở trong thức.</p>
-<span class="kinh-cite">SA 109 - T99 0034c14–0035a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 109 - T99 0034c14–0035a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai mươi cách thấy ngã (năm uẩn nhân bốn) đều cùng một gốc: lấy một phần của thân tâm làm "tôi", rồi đặt các phần khác vào "của tôi".
@@ -125,7 +125,7 @@ Hai mươi cách thấy ngã (năm uẩn nhân bốn) đều cùng một gốc: 
 <p class="viet">“Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, được tích tụ về một nơi, cần được quán như vầy: ‘Tất cả đều là vô thường, tất cả là khổ, tất cả là không, tất cả là phi ngã, không nên ái lạc, thâu lấy, chấp thủ. Đối với thọ, tưởng, hành, thức cũng lại như vậy, không nên ái lạc, chấp thủ, bảo trì.’ Khéo quán sát như vậy, buộc tâm an trụ, không mê mờ đối với pháp, lại luôn luôn tinh tấn quán sát, xa lìa tâm biếng nhác, thì sẽ đạt được hỷ lạc, thân tâm khinh an, tịch tĩnh, an trụ với xả; đầy đủ các phẩm đạo, tu hành trọn vẹn, vĩnh viễn xa lìa các thứ ác; không phải không tiêu tan, không phải không tịch diệt; diệt mà không khởi, giảm mà không tăng, đoạn mà không sanh, không chấp thủ, không đắm trước, tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
 <p class="viet">Khi Tôn giả Xá-lợi-phất nói pháp này, sáu mươi Tỳ-kheo không khởi lên các lậu hoặc, tâm được giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 109 - T99 0035a02–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 109 - T99 0035a02–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa109/vi/tue_sy-thang" target="_blank" rel="noopener">sa109/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

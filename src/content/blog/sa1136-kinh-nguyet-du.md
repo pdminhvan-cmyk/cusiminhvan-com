@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hãy sống như mặt trăng; khi đi vào nhà người khác với tàm quý, khiêm hạ, kiểm thúc tâm, thúc liễm thân hình như người mới học. Như người mắt sáng khi lội vực sâu, lên đỉnh núi, kiểm thúc tâm, thúc liễm thân hình và chậm rãi tiến tới trước.</p>
 <p class="viet">“Tỳ-kheo cũng vậy, sống như mặt trăng; khi đi vào nhà người khác với tàm quý, khiêm hạ, kiểm thúc tâm, thúc liễm thân hình như người mới học.</p>
 <p class="viet">“Tỳ-kheo Ca-diếp sống như mặt trăng; khi đi vào nhà người khác với tàm quý, khiêm hạ không cao mạn, kiểm thúc tâm, thúc liễm thân hình như người mới học. Như người mắt sáng lội vực sâu, lên đỉnh núi chế ngự tâm, thúc liễm thân, xem xét kỹ rồi mới tiến.”</p>
-<span class="kinh-cite">SA 1136 - T99 0299c07–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1136 - T99 0299c07–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo như thế nào mới nên vào nhà người? - SA 1136 ¶5-8</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông giảng nói.</p>
 <p class="viet">“Nếu Tỳ-kheo nào ở nhà người mà tâm không bị dính, không bị trói, không tham đắm dục lạc; đối với cái lợi mà người khác có, công đức mà người khác làm, hoan hỷ như là của chính mình, không sanh ra tư tưởng ganh tị; cũng không tự đề cao mình, hạ thấp người. Tỳ-kheo như vậy mới nên vào nhà người.”</p>
-<span class="kinh-cite">SA 1136 - T99 0299c14–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1136 - T99 0299c14–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bàn tay trong hư không - SA 1136 ¶9-14</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, không,”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Chỉ Tỳ-kheo Ca-diếp thường như vậy, với tâm không bị dính, không bị trói và không bị nhiễm khi vào nhà người.</p>
-<span class="kinh-cite">SA 1136 - T99 0299c21–0300a04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1136 - T99 0299c21–0300a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thuyết pháp không thanh tịnh và thanh tịnh - SA 1136 ¶15-21</div><div class="kinh-body">
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu lại có Tỳ-kheo nào thuyết pháp cho người, khởi nghĩ như vầy: ‘Chánh pháp luật được Thế Tôn hiển hiện, lìa các nhiệt não, không đợi thời tiết, ngay nơi hiện thân này, duyên nơi tự tâm mà giác tri, hướng thẳng Niết-bàn. Nhưng chúng sanh thì đắm chìm vào già, bệnh, chết, ưu, bi, khổ, não. Những chúng sanh như vậy nếu nghe được Chánh pháp, nhờ nghĩa lợi thì mãi mãi sẽ được an lạc. Nhờ nhân duyên Chánh pháp này, bằng tâm từ, tâm bi, tâm thương xót và tâm muốn Chánh pháp được trụ thế lâu dài mà thuyết cho người’. Đó gọi là thuyết pháp thanh tịnh.</p>
 <p class="viet">“Chỉ có Tỳ-kheo Ca-diếp mới có tâm thanh tịnh như vậy mà vì người thuyết pháp; bằng Chánh pháp luật của Như Lai,… cho đến vì tâm muốn làm Chánh pháp được trụ thế lâu dài mà vì người thuyết pháp.</p>
 <p class="viet">“Cho nên, các Tỳ-kheo, phải học như vậy, thuyết pháp như vậy, đối với Chánh pháp luật của Như Lai,… cho đến tâm muốn khiến cho Chánh pháp được thường trụ lâu dài mà vì người thuyết pháp.”</p>
-<span class="kinh-cite">SA 1136 - T99 0300a04–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1136 - T99 0300a04–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -97,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1136 - T99 0300a20–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1136 - T99 0300a20–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1136/vi/tue_sy-thang" target="_blank" rel="noopener">sa1136/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

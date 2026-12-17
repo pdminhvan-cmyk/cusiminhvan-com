@@ -49,7 +49,7 @@ Kinh mở đầu Căn tương ưng không nói năm căn mà nói ba căn: căn 
 <p class="viet">Bất động ý giải thoát,<br>Tất cả hữu đều dứt;<br>Các căn đầy đủ cả,<br>Vui nơi căn vắng lặng.</p>
 <p class="viet">Giữ thân sau cùng này,<br>Hàng phục các ma oán.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 642 - T99 0182a14–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa642/vi/tue_sy-thang" target="_blank" rel="noopener">sa642/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 642 - T99 0182a14–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa642/vi/tue_sy-thang" target="_blank" rel="noopener">sa642/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ đi theo đúng ba chặng: hiểu biết học địa, siêng năng hộ tâm; tự biết hết tái sanh; rồi "bất động ý giải thoát", giữ thân sau cùng. Hàng phục "ma oán" trong kệ là hàng phục phiền não và sự chết, không phải đánh nhau với ai.
@@ -63,7 +63,7 @@ Bài kệ đi theo đúng ba chặng: hiểu biết học địa, siêng năng h
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Căn. Những gì là năm? Đó là, căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 643 - T99 0182a27–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa643/vi/tue_sy-thang" target="_blank" rel="noopener">sa643/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 643 - T99 0182a27–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa643/vi/tue_sy-thang" target="_blank" rel="noopener">sa643/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA644 - Kinh Tu-đà-hoàn (<span class="han">須陀洹</span>)
@@ -75,7 +75,7 @@ Bài kệ đi theo đúng ba chặng: hiểu biết học địa, siêng năng h
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Căn. Những gì gọi là năm? Đó là, căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ. Nếu Tỳ-kheo nào khéo quán sát như thật đối với năm căn này, người ấy đối với ba kết mà đoạn biến tri; đó là thân kiến, giới thủ, nghi. Đó gọi là Tu-đà-hoàn, không còn rơi vào pháp đường ác, nhất định sẽ hướng thẳng đến Chánh giác, còn bảy lần qua lại Trời, Người, cuối cùng sẽ cứu cánh biên tế của khổ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 644 - T99 0182b03–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa644/vi/tue_sy-thang" target="_blank" rel="noopener">sa644/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 644 - T99 0182b03–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa644/vi/tue_sy-thang" target="_blank" rel="noopener">sa644/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ, nghi; không còn rơi vào đường ác, còn tối đa bảy lần qua lại cõi trời, người.
@@ -89,7 +89,7 @@ Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Đối với năm Căn này, người nào quán sát như thật, không khởi lên các lậu, tâm sẽ chứng đắc ly dục giải thoát. Đó gọi là A-la-hán, các lậu đã hết, việc cần làm đã làm xong, đã lìa các gánh nặng, đã được lợi mình, hết các hữu kết, bằng chánh trí mà tâm khéo giải thoát.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 645 - T99 0182b11–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa645/vi/tue_sy-thang" target="_blank" rel="noopener">sa645/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 645 - T99 0182b11–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa645/vi/tue_sy-thang" target="_blank" rel="noopener">sa645/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA646 - Kinh Nên Biết Năm Căn (<span class="han">當知</span>)
@@ -101,7 +101,7 @@ Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có năm Căn. Những gì gọi là năm? Căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ. Căn Tín, nên biết, đó là bốn Bất hoại tịnh. Căn Tinh tấn, nên biết, đó là bốn Chánh đoạn. Căn Niệm, nên biết, đó là bốn Niệm xứ. Căn Định, nên biết, đó là bốn Thiền. Căn Tuệ, nên biết, đó là bốn Thánh đế.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 646 - T99 0182b17–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa646/vi/tue_sy-thang" target="_blank" rel="noopener">sa646/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 646 - T99 0182b17–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa646/vi/tue_sy-thang" target="_blank" rel="noopener">sa646/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đây là kinh then chốt của nhóm: mỗi căn được "neo" vào một bộ pháp quen thuộc. Tín không phải tin mù quáng mà là niềm tin không lay chuyển vào Phật, Pháp, Tăng và giới; tuệ không phải hiểu biết chung chung mà là thấy bốn Thánh đế.
@@ -119,7 +119,7 @@ Tu-đà-hoàn (người vào dòng) đoạn ba kết: thân kiến, giới thủ
 <p class="viet">“Sao gọi là căn Định? Tỳ-kheo ly dục, ly pháp ác bất thiện, có giác có quán, có hỷ lạc do viễn ly sanh, cho đến, chứng và an trú Tứ thiền. Đó gọi là căn Định.</p>
 <p class="viet">“Sao gọi là căn Tuệ? Tỳ-kheo biết như thật về Khổ Thánh đế, biết như thật về Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Đó gọi là căn Tuệ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 647 - T99 0182b24–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 647 - T99 0182b24–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa647/vi/tue_sy-thang" target="_blank" rel="noopener">sa647/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh giải từng căn một: căn Tín là lòng tin thanh tịnh, bền chắc nơi Như Lai mà không ai lay chuyển được; căn Tinh tấn, Niệm, Định lần lượt được nêu rõ; căn Tuệ là biết như thật bốn Thánh đế. Đây là bản định nghĩa gọn nhất của năm căn trong nhóm kinh này.
@@ -134,7 +134,7 @@ Kinh giải từng căn một: căn Tín là lòng tin thanh tịnh, bền chắ
 <p class="viet">Như trên đã nói, chỉ có một vài sai biệt:</p>
 <p class="viet">“Nếu Tỳ-kheo nào khéo quán sát như thật đối với năm Căn này, người ấy đối với ba kết mà đoạn biến tri; đó là thân kiến, giới thủ, nghi. Đó gọi là Tu-đà-hoàn, không còn rơi vào pháp đường ác, nhất định sẽ hướng thẳng đến Chánh giác, còn bảy lần qua lại Trời, Người, cuối cùng sẽ cứu cánh biên tế của khổ.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 648 - T99 0182c15–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa648/vi/tue_sy-thang" target="_blank" rel="noopener">sa648/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 648 - T99 0182c15–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa648/vi/tue_sy-thang" target="_blank" rel="noopener">sa648/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA649 - Kinh Lậu Tận (<span class="han">漏盡</span>)
@@ -147,7 +147,7 @@ Kinh giải từng căn một: căn Tín là lòng tin thanh tịnh, bền chắ
 <p class="viet">Như trên đã nói, chỉ có một vài sai biệt:</p>
 <p class="viet">“Nếu Tỳ-kheo nào, đối với năm Căn này, sau khi đã quán sát như thật, dứt sạch các lậu, ly dục giải thoát; đó gọi là A-la-hán, các lậu đã hết, việc cần làm đã làm xong, đã lìa các gánh nặng, đã được lợi mình, hết các hữu kết, bằng chánh trí mà tâm khéo giải thoát.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 649 - T99 0182c22–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa649/vi/tue_sy-thang" target="_blank" rel="noopener">sa649/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 649 - T99 0182c22–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa649/vi/tue_sy-thang" target="_blank" rel="noopener">sa649/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA650 - Kinh Sa-môn Bà-la-môn (1) (<span class="han">沙門婆羅門</span>)
@@ -165,7 +165,7 @@ Hai kinh SA650-651 là lời Phật nói về chính mình, theo khuôn bốn đ
 <p class="viet">“Này các Tỳ-kheo, vì đối với căn Tín này, Ta bằng chánh trí mà quán sát như thật; vì đối với sự tập khởi của căn Tín, sự diệt tận của căn Tín, con đường đưa đến sự diệt tận của căn Tín, Ta bằng chánh trí mà quán sát như thật, nên ở giữa chúng chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Ta đã xuất, đã ly, tâm lìa điên đảo, thành tựu Vô thượng, Chánh đẳng Chánh giác.”</p>
 <p class="viet">Cũng như căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ cũng nói như vậy.</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 650 - T99 0182c29–0183a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa650/vi/tue_sy-thang" target="_blank" rel="noopener">sa650/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 650 - T99 0182c29–0183a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa650/vi/tue_sy-thang" target="_blank" rel="noopener">sa650/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Khuôn ở đây là: căn, sự tập khởi của căn, sự diệt tận của căn, con đường đưa đến diệt tận. Phật nói nếu không biết như thật như vậy thì không thể tự nhận là đã thành tựu Chánh giác giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn.
@@ -182,7 +182,7 @@ Khuôn ở đây là: căn, sự tập khởi của căn, sự diệt tận củ
 <p class="viet">Cũng vậy, căn Tín, căn Tinh tấn, căn Niệm, căn Định, căn Tuệ cũng nói như vậy.</p>
 <p class="viet">“Này các Tỳ-kheo, vì đối với căn Tín, sự tập khởi của căn Tín, sự diệt tận của căn Tín, vị ngọt của căn Tín, sự tai hoạn của căn Tín, sự xuất ly căn Tín, Ta biết như thật, nên ở trong chúng chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn Ta đã giải thoát, đã xuất, đã ly, tâm lìa điên đảo, thành tựu được Vô thượng Chánh đẳng Chánh giác.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 651 - T99 0183a13–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa651/vi/tue_sy-thang" target="_blank" rel="noopener">sa651/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 651 - T99 0183a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa651/vi/tue_sy-thang" target="_blank" rel="noopener">sa651/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 SA651 mở rộng khuôn: thêm vị ngọt (cái hấp dẫn), tai hoạn (mặt nguy hại) và xuất ly (lối ra). Ngay cả pháp lành như tín cũng cần được thấy rõ trọn vẹn, không bám chấp.
@@ -197,7 +197,7 @@ SA651 mở rộng khuôn: thêm vị ngọt (cái hấp dẫn), tai hoạn (mặ
 <p class="viet">Như trên đã nói, nhưng có một vài sai biệt.</p>
 <p class="viet">“Nếu Tỳ-kheo nào đối với năm Căn này, hoặc nhạy bén hay đầy đủ, thì đạt A-la-hán; hoặc mềm hay yếu kém, thì đạt A-na-hàm; hoặc mềm hay yếu kém hơn thì đạt Tư-đà-hàm; hoặc mềm hay yếu kém hơn nữa thì đạt Tu-đà-hoàn. Người nào đầy đủ, thì thành tựu việc đầy đủ; người nào không đầy đủ, thì thành tựu việc không đầy đủ. Đối với năm Căn này không phải trống không, không quả. Nếu người nào đối với năm Căn này tất cả đều cho là không, thì Ta nói họ thuộc về số phàm phu ngoại đạo.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 652 - T99 0183a25–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa652/vi/tue_sy-thang" target="_blank" rel="noopener">sa652/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 652 - T99 0183a25–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa652/vi/tue_sy-thang" target="_blank" rel="noopener">sa652/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu đáng nhớ: năm căn "không phải trống không, không quả"; ai cho rằng tất cả đều không thì thuộc "số phàm phu ngoại đạo". Tu ít được ít, tu đủ được đủ, không có công sức nào mất đi.
@@ -212,7 +212,7 @@ Câu đáng nhớ: năm căn "không phải trống không, không quả"; ai ch
 <p class="viet">Như trên đã nói, nhưng có một vài sự sai khác:</p>
 <p class="viet">“Nếu Tỳ-kheo nào, đối với năm Căn này mà có sự tăng thượng minh lợi, mãn túc thì sẽ đạt A-la-hán Câu phần giải thoát; hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Thân chứng; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Kiến đáo; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Tín giải thoát; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Nhất chủng; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Tư-đà-hàm; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Gia gia; nơi đó hoặc nhu nhuyến hay yếu kém thì sẽ đạt Thất hữu; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Pháp hành; nơi đó hoặc nhu nhuyến hay yếu kém, thì sẽ đạt Tín hành. Đó gọi là Tỳ-kheo vì nhân duyên căn ba-la-mật, nên biết quả ba-la-mật, vì nhân duyên quả ba-la-mật, nên biết người ba-la-mật. Người đầy đủ như vậy, thì làm việc đầy đủ; người giảm thiểu, thì làm việc giảm thiểu. Các căn này không phải rỗng không, không quả. Nếu người nào không có các căn này, thì Ta nói kẻ đó thuộc vào số phàm phu.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 653 - T99 0183b05–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa653/vi/tue_sy-thang" target="_blank" rel="noopener">sa653/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 653 - T99 0183b05–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa653/vi/tue_sy-thang" target="_blank" rel="noopener">sa653/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 SA653 chia mịn hơn SA652: từ A-la-hán câu phần giải thoát, thân chứng, kiến đáo, tín giải thoát, nhất chủng, Tư-đà-hàm, gia gia, thất hữu, đến pháp hành, tín hành. Đây là cách phân loại của truyền thống A-tỳ-đàm; điều cốt lõi là mỗi người đi theo sức của mình.

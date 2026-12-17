@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
 <p class="viet">“Nên luôn luôn tu tập phương tiện thiền tư , cho trong tâm mình tĩnh lặng. Vì sao? Vì Tỳ kheo luôn tu tập phương tiện thiền tư, thì trong tâm mình sẽ được tĩnh lặng, nên quán sát như thật. Thế nào là quán sát như thật? Ðây là sắc, đây là sự tập khởi của sắc, đây là sự diệt tận của sắc; đây là thọ, tưởng, hành, thức, đây là sự tập khởi của …… thức, đây là sự đoạn tận của …… thức.</p>
-<span class="kinh-cite">SA 65 - T99 0017a24–a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 65 - T99 0017a24–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sự tập khởi của năm uẩn - SA 65 ¶3</div><div class="kinh-body">
 <p class="han">「云何色集，受、想、行、識集？愚癡無聞凡夫於苦、樂、不苦不樂受，不如實觀察；此受集、受滅、受味、受患、受離不如實觀察故，於受樂著生取，取緣有，有緣生，生緣老、病、死、憂、悲、惱、苦。如是純大苦聚從集而生，是名色集，是名受、想、行、識集。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc tập, thọ, tưởng, hành, thức tập? Ngu si vô văn phàm phu ư khổ, lạc, bất khổ bất lạc thọ, bất như thực quán sát; thử thọ tập, thọ diệt, thọ vị, thọ hoạn, thọ ly bất như thực quán sát cố, ư thọ lạc trước sanh thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên lão, bệnh, tử, ưu, bi, não, khổ. Như thị thuần đại khổ tụ tòng tập nhi sanh, thị danh sắc tập, thị danh thọ, tưởng, hành, thức tập.</p>
 <p class="viet">“Thế nào là sự tập khởi của sắc? sự tập khởi của thọ, tưởng, hành, thức? Phàm phu ngu si vô học nên đối với các thọ khổ, vui, không khổ-không vui, không quán sát như thật rằng đây là sự tập khởi của thọ, sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, sự xuất ly của thọ. Vì không biết quán sát như thật, nên đối với thọ lại ưa thích tham đắm mà sanh ra chấp thủ, và thủ duyên hữu, hữu duyên sanh, sanh duyên lão, bệnh, tử, ưu, bi, khổ, não; khối lớn đau khổ như vậy từ tập mà sanh. Ðó gọi là sự tập khởi của sắc. Ðó là sự tập khởi của thọ, tưởng, hành, thức.</p>
-<span class="kinh-cite">SA 65 - T99 0017a28–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 65 - T99 0017a28–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sự diệt tận của năm uẩn - SA 65 ¶4</div><div class="kinh-body">
 <p class="han">「云何色滅，受、想、行、識滅？多聞聖弟子受諸苦、樂、不苦不樂受，如實觀察，受集、受滅、受味、受患、受離如實觀察故，於受樂著滅，著滅故取滅，取滅故有滅，有滅故生滅，生滅故老、病、死、憂、悲、惱、苦滅，如是純大苦聚皆悉得滅，是名色滅，受、想、行、識滅。「是故，比丘！常當修習方便禪思，內寂其心。比丘！禪思住，內寂其心，精勤方便，如實觀察。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc diệt, thọ, tưởng, hành, thức diệt? Đa văn thánh đệ tử thọ chư khổ, lạc, bất khổ bất lạc thọ, như thực quán sát, thọ tập, thọ diệt, thọ vị, thọ hoạn, thọ ly như thực quán sát cố, ư thọ lạc trước diệt, trước diệt cố thủ diệt, thủ diệt cố hữu diệt, hữu diệt cố sanh diệt, sanh diệt cố lão, bệnh, tử, ưu, bi, não, khổ diệt, như thị thuần đại khổ tụ giai tất đắc diệt, thị danh sắc diệt, thọ, tưởng, hành, thức diệt. “Thị cố, Tỳ-kheo! Thường đương tu tập phương tiện thiền tư, nội tịch kỳ tâm. Tỳ-kheo! Thiền tư trú, nội tịch kỳ tâm, tinh cần phương tiện, như thực quán sát.”</p>
 <p class="viet">“Thế nào là sự diệt tận của sắc? Sự diệt tận của thọ, tưởng, hành, thức? Ða văn Thánh đệ tử đối với các thọ khổ, vui, không khổ-không vui, quán sát như thật rằng đây là sự tập khởi của thọ, sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, sự xuất ly của thọ. Vì quán sát như thật nên đối với thọ sự ưa thích đắm trước bị đọan trừ. Vì sự đắm trước đã bị đọan trừ, nên chấp thủ cũng bị diệt. Vì thủ đã bị diệt, nên hữu cũng bị diệt. vì hữu đã bị diệt, nên sanh cũng bị diệt. Vì sanh đã bị diệt, cho nên lão, bệnh, tử, ưu, bi, khổ, não cũng bị diệt; khối lớn đau khổ như vậy tất cả đều diệt. Ðó gọi là sắc diệt. Ðó gọi là thọ, tưởng, hành, thức diệt. Cho nên này Tỳ kheo, hãy luôn luôn tu tập phương tiện thiền tư, cho tâm mình luôn tĩnh lặng. Tỳ kheo nào trụ vào thiền tư, thì bên trong tâm luôn tĩnh lặng. Hãy nổ lực siêng năng phương tiện quán sát như thật.”</p>
-<span class="kinh-cite">SA 65 - T99 0017b05–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 65 - T99 0017b05–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như quán sát, như thị phân biệt, chủng chủng phân biệt, tri, quảng tri, chủng chủng tri, thân cận, thân cận tu tập, nhập, xúc, chứng nhị kinh, diệc như thị quảng thuyết.</p>
 <p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như Kinh quán sát, cũng vậy, có 12 kinh tiếp theo là Phân biệt, Chủng chủng phân biệt, Tri, Quảng tri, Chủng chủng tri, Thân cận, Thân cận tu tập, Nhập, Xúc, và Chứng.</p>
-<span class="kinh-cite">SA 65 - T99 0017b12–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 65 - T99 0017b12–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

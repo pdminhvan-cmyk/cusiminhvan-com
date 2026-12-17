@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, như Đức Thế Tôn đã dạy, “Có người sống với người thứ hai; có người sống đơn độc một mình.” Vậy thế nào là sống với người thứ hai? Sống đơn độc một mình?”</p>
 <p class="viet">Phật bảo Lộc Nữu:</p>
 <p class="viet">“Lành thay! Lành thay! Ông đã hỏi Như Lai nghĩa này.”</p>
-<span class="kinh-cite">SA 309 - T99 0088c19–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 309 - T99 0088c19–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Còn hỷ ái: sống với người thứ hai - SA 309 ¶4-5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Lộc Nữu:</p>
 <p class="viet">“Nếu sắc được biết bởi mắt mà vừa ý, đáng yêu, đáng vui, đáng nhớ, trưởng dưỡng dục. Nếu Tỳ-kheo kia thấy rồi, sanh ra hỷ lạc, tán thán, hệ lụy; do hỷ lạc, tán thán, hệ lụy, tâm càng hoan hỷ; do hoan hỷ,ï càng đắm sâu hoan lạc; đắm sâu hoan lạc mà tham ái sanh; do tham ái sanh, mà bị ách ngại. Ở đây, hoan hỷ, đắm sâu hoan lạc, tham ái, ách ngại; chúng được gọi là sống với người thứ hai . Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.</p>
 <p class="viet">“Này Lộc Nữu, nếu có Tỳ-kheo nào giống như vậy, thì dù ngay lúc ở một mình nơi vắng vẻ, cũng gọi là sống với người thứ hai. Vì sao? Vì hỷ ái không đoạn, không diệt. Ái dục không được đoạn trừ, không được biến tri, chư Phật Như Lai gọi là sống với người thứ hai.</p>
-<span class="kinh-cite">SA 309 - T99 0088c23–0089a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 309 - T99 0088c23–0089a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hết tham ái: sống một mình - SA 309 ¶6-7</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược hữu Tỳ-kheo, ư khả ái, lạc, niệm, khả ý, trường dưỡng ư dục sắc; bỉ Tỳ-kheo kiến dĩ bất hỷ lạc, bất tán thán, bất hệ trước trú, bất hỷ lạc, bất tán thán, bất hệ trước trú dĩ, bất hoan hỷ, bất hoan hỷ cố bất thâm lạc, bất thâm lạc cố bất tham ái, bất tham ái cố bất ách ngại. Bất hoan hỷ, thâm lạc, tham ái, ách ngại giả, thị danh vi nhất nhất trú. Nhĩ, tỵ, thiệt, thân, ý diệc như thị thuyết. Lộc nữu! Như thị tượng loại Tỳ-kheo, chánh sử xử ư cao lâu trùng các, do thị nhất nhất trú giả. Sở dĩ giả hà? Tham ái dĩ tận, dĩ tri cố, tham ái dĩ tận, dĩ tri giả, chư Phật Như Lai thuyết danh nhất nhất trú.”</p>
 <p class="viet">“Nếu có Tỳ-kheo nào đối với sắc vừa ý, đáng yêu, đáng vui, đáng nhớ, trưởng dưỡng dục vọng, Tỳ-kheo này thấy rồi, không hỷ lạc, không tán thán, không hệ lụy. Do không hỷ lạc, không tán thán, không hệ lụy, nên không hoan hỷ. Do không hoan hỷ, không đắm sâu hoan lạc; không đắm sâu hoan lạc nên không tham ái; do không tham ái, nên không bị ách ngại. Ở đây, không hoan hỷ, không đắm sâu hoan lạc, không tham ái, không ách ngại; được gọi là sống đơn độc một mình. Đối với tai, mũi, lưỡi, thân, ý cũng nói như vậy.</p>
 <p class="viet">“Này Lộc Nữu, nếu có Tỳ-kheo nào giống như vậy, thì dù ở nơi lầu các, gác cao, cũng vẫn là sống đơn độc một mình. Vì sao? Vì tham ái đã diệt tận, đã biến tri. Người mà tham ái diệt tận, đã biến tri, chư Phật Như Lai gọi là người sống đơn độc một mình.”</p>
-<span class="kinh-cite">SA 309 - T99 0089a01–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 309 - T99 0089a01–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">爾時，尊者鹿紐聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả lộc nữu văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Bấy giờ Tôn giả Lộc Nữu nghe Phật dạy xong, hoan hỷ, đảnh lễ mà đi.</p>
-<span class="kinh-cite">SA 309 - T99 0089a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 309 - T99 0089a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa309/vi/tue_sy-thang" target="_blank" rel="noopener">sa309/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

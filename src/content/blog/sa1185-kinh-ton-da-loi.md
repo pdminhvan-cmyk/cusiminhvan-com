@@ -31,7 +31,7 @@ Kinh thuộc **Tương ưng Bà-la-môn** trong [Tạp A-hàm](/blog/category/ki
 <p class="viet">“Đến sông Tôn-đà-lợi để tắm rửa để làm gì?”</p>
 <p class="viet">Bà-la-môn bạch:</p>
 <p class="viet">“Bạch Cù-đàm, sông Tôn-đà-lợi là cứu độ, là an lành, là thanh tịnh. Nếu ai tắm rửa ở đó, có thể trừ hết mọi điều ác.”</p>
-<span class="kinh-cite">SA 1185 - T99 0321a25–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1185/vi/tue_sy-thang" target="_blank" rel="noopener">sa1185/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1185 - T99 0321a25–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1185/vi/tue_sy-thang" target="_blank" rel="noopener">sa1185/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Bài kệ: tắm trong giới hạnh
@@ -46,7 +46,7 @@ Kinh thuộc **Tương ưng Bà-la-môn** trong [Tạp A-hàm](/blog/category/ki
 <p class="viet">Những người thanh tịnh kia,<br>Cần tắm rửa làm gì?<br>Những người thanh tịnh kia,<br>Cần bố-tát làm gì?<br>Nghiệp tịnh do mình tịnh,<br>Đời này nên gìn giữ;<br>Không sát sanh, trộm cướp,<br>Không dâm, không nói dối;<br>Bố thí trừ keo bẩn,<br>Ở đó mà tắm rửa.</p>
 <p class="viet">Đối tất cả chúng sanh,<br>Thường khởi lòng từ bi;<br>Dùng nước giếng tắm rửa,<br>Già-da để làm gì?<br>Trong tâm tự thanh tịnh,<br>Không đợi tắm bên ngoài;<br>Kẻ nghèo cùng hạ tiện,<br>Thân thể nhiều nhơ bẩn.</p>
 <p class="viet">Dùng nước rửa bụi ngoài,<br>Không thể sạch ở trong.</p>
-<span class="kinh-cite">SA 1185 - T99 0321b02–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1185/vi/tue_sy-thang" target="_blank" rel="noopener">sa1185/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1185 - T99 0321b02–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1185/vi/tue_sy-thang" target="_blank" rel="noopener">sa1185/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Kinh thuộc **Tương ưng Bà-la-môn** trong [Tạp A-hàm](/blog/category/ki
 <p class="han">爾時，孫陀利河側婆羅門聞佛所說，歡喜隨喜，從座起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Tôn-đà-lợi hà trắc Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ, tòng tọa khởi nhi khứ.</p>
 <p class="viet">Sau khi Bà-la-môn bên sông Tôn-đà-lợi nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1185 - T99 0321b18–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1185/vi/tue_sy-thang" target="_blank" rel="noopener">sa1185/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1185 - T99 0321b18–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1185/vi/tue_sy-thang" target="_blank" rel="noopener">sa1185/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

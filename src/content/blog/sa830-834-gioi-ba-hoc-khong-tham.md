@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Giả sử Ca-diếp là một vị Thượng tọa, không muốn học giới, không coi trọng giới, không muốn chế giới, thì Tỳ-kheo như vậy Ta không khen ngợi. Vì sao? Vì nếu Đại Sư mà khen ngợi người này, thì những người khác sẽ lại gần gũi, cung kính, tôn trọng. Nếu người khác cùng gần gũi, tôn trọng, thì sẽ cũng có đồng kiến giải, đồng việc làm. Nếu người nào có việc làm giống như kia, thì mãi mãi sẽ chịu khổ không lợi ích gì. Cho nên Ta đối với Trưởng lão này, ban đầu không khen ngợi, vì vị ấy ngay lúc đầu đã không thích học giới. Như trưởng lão, trung niên, thiếu niên cũng như vậy.</p>
 <p class="viet">“Nếu Thượng tọa Trưởng lão này, ban đầu coi trọng học giới, khen ngợi việc chế giới, thì Trưởng lão như vậy, Ta sẽ khen ngợi, vì ban đầu đã thích học giới. Đại Sư sẽ khen ngợi người này thì những người khác sẽ lại gần gũi, cung kính, tôn trọng. Nếu người khác cùng gần gũi, tôn trọng, thì sẽ cũng có đồng kiến giải, đồng việc làm. Đồng sở kiến, cho nên, đời vị lai sẽ được ích lợi lâu dài. Cho nên đối với vị Trưởng lão Tỳ-kheo kia, thường phải khen ngợi, vì sơ thủy đã vui thích học giới. Vị trung niên, thiếu niên cũng lại như vậy.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 830 - T99 0213a05–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa830/vi/tue_sy-thang" target="_blank" rel="noopener">sa830/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 830 - T99 0213a05–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa830/vi/tue_sy-thang" target="_blank" rel="noopener">sa830/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: đoạn "Sau khi Ca-diếp Thị sám hối như vậy rồi, thì thiện pháp tăng trưởng..." trong bản Việt đặt ngoài lời Phật, nhưng bản Hán (迦葉氏！如是悔者，善法增長) là lời Phật nói với Ca-diếp Thị. Bài giữ nguyên văn. Điều đáng học ở câu chuyện: biết mình sai và chủ động sửa, không đợi ai nhắc.
@@ -69,7 +69,7 @@ Ghi chú bản dịch: đoạn "Sau khi Ca-diếp Thị sám hối như vậy r�
 <p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu các Tỳ-kheo Thượng tọa Trưởng lão, sơ thủy không vui thích học giới, không coi trọng học giới, thấy Tỳ-kheo khác ban đầu vui thích học giới, coi trọng giới, khen ngợi việc chế giới, vị ấy cũng không tùy thời khen ngợi, đối với những Tỳ-kheo này Ta cũng không khen ngợi, vì vị ấy sơ thủy không vui thích học giới. Vì sao? Vì nếu Đại Sư khen ngợi vị ấy, thì người khác sẽ lại gần gũi tôn trọng, đồng kiến giải. Vì đồng kiến giải nên lâu dài chịu khổ không có lợi ích. Cho nên Ta đối với các trưởng lão,… trung niên, thiếu niên kia, cũng lại như vậy. Người vui thích học giới như trước đã nói.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 831 - T99 0213b27–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa831/vi/tue_sy-thang" target="_blank" rel="noopener">sa831/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 831 - T99 0213b27–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa831/vi/tue_sy-thang" target="_blank" rel="noopener">sa831/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA832 - Kinh Ba Học (7) (<span class="han">三學</span>)
@@ -85,7 +85,7 @@ Ghi chú bản dịch: đoạn "Sau khi Ca-diếp Thị sám hối như vậy r�
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, đều hoan hỷ phụng hành.</p>
 <p class="viet">Các kinh khác nói về Ba học, như đã nói Niệm xứ ở trước.</p>
 <p class="viet">Như Thiền, Vô lượng, Vô sắc cũng vậy. Như bốn Thánh đế, cũng vậy bốn Niệm xứ, bốn Chánh đoạn, bốn Như ý túc, năm Căn, năm Lực, bảy Giác phần, tám Thánh đạo, Bốn đạo, Bốn pháp cú và tu tập Chỉ quán cũng nói như vậy.</p>
-<span class="kinh-cite">SA 832 - T99 0213c09–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa832/vi/tue_sy-thang" target="_blank" rel="noopener">sa832/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 832 - T99 0213c09–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa832/vi/tue_sy-thang" target="_blank" rel="noopener">sa832/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA833 - Kinh Nan-đà Người Luyện Voi (<span class="han">離車</span>)
@@ -102,7 +102,7 @@ Ghi chú bản dịch: đoạn "Sau khi Ca-diếp Thị sám hối như vậy r�
 <p class="viet">Nan-đà đáp rằng:</p>
 <p class="viet">“Nay ta không cần tắm gội theo thế gian, mà nay ta ở trong pháp thắng diệu này tự tắm gội; vì đối với Thế Tôn ta đã có được tín lạc thanh tịnh.”</p>
 <p class="viet">Sau khi người huấn luyện voi Ly-xa Nan-đà nghe những gì Phật đã dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy, làm lễ mà lui.</p>
-<span class="kinh-cite">SA 833 - T99 0213c25–0214a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa833/vi/tue_sy-thang" target="_blank" rel="noopener">sa833/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 833 - T99 0213c25–0214a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa833/vi/tue_sy-thang" target="_blank" rel="noopener">sa833/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Câu trả lời của Nan-đà rất đẹp: không phải chê việc tắm, mà muốn nói niềm vui thanh tịnh vừa có được còn mát hơn nước tắm. Và Phật nhấn mạnh người đệ tử ấy tin "không do người khác", tức tự mình thấy rõ.
@@ -116,7 +116,7 @@ Câu trả lời của Nan-đà rất đẹp: không phải chê việc tắm, m
 <p class="viet">Một thời, Phật ở trong giảng đường Trùng các, bên ao Di hầu tại Tỳ-xá-ly. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thánh đệ tử nếu thành tựu được bốn Bất hoại tịnh, thì ở giữa loài người không sống cuộc sống nghèo khốn; không bị lạnh rét, xin ăn; mà tự nhiên giàu sang đầy đủ. Những gì là bốn? Thành tựu bất hoại tịnh đối với Phật; thành tựu bất hoại tịnh đối với Pháp, Tăng, Thánh giới. Cho nên, Tỳ-kheo phải học như vầy: ‘Ta sẽ thành tựu bất hoại tịnh đối với Phật; sẽ thành tựu bất hoại tịnh đối với Pháp, Tăng, Thánh giới.”</p>
 <p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 834 - T99 0214a15–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa834/vi/tue_sy-thang" target="_blank" rel="noopener">sa834/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 834 - T99 0214a15–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa834/vi/tue_sy-thang" target="_blank" rel="noopener">sa834/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

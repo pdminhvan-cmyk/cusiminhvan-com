@@ -45,7 +45,7 @@ Kinh mở đầu tại núi Kỳ-xà-quật, khi A-nan trở về với số đ�
 <p class="viet">“Ông từ đâu đến mà đồ chúng quá ít?”</p>
 <p class="viet">A-nan đáp:</p>
 <p class="viet">“Từ nước Nam sơn, du hành trong nhân gian, có ba mươi Tỳ-kheo tuổi trẻ xả giới hoàn tục, đồ chúng giảm, nay còn lại phần nhiều là các trẻ nhỏ.”</p>
-<span class="kinh-cite">SA 1144 - T99 0302c14–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1144 - T99 0302c14–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Ông chỉ là trẻ con
@@ -64,7 +64,7 @@ Ca-diếp hỏi A-nan về lý do Phật chế giới ăn chung, rồi chỉ ra 
 <p class="viet">“Thế nào, đầu tôi đã hai thứ tóc mà vẫn còn gọi tôi là trẻ nhỏ sao, thưa Tôn giả Ma-ha Ca-diếp?“</p>
 <p class="viet">Tôn giả Ma-ha Ca-diếp nói:</p>
 <p class="viet">“Vào thời buổi đói kém, mà ông cùng nhiều đệ tử tuổi trẻ du hành trong nhân gian, lại để cho ba mươi người xả giới hoàn tục, chỉ còn lại các trẻ nhỏ. Đồ chúng tiêu giảm, không biết trù lượng, để cho đồ chúng niên thiếu bại hoại. Chúng của A-nan đã tan hết. Này A-nan, ông là trẻ con, không biết trù lượng.”</p>
-<span class="kinh-cite">SA 1144 - T99 0302c25–0303a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1144 - T99 0302c25–0303a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời trách nặng nhưng có lý do: dẫn người trẻ đi xa vào mùa đói mà không lo liệu, khiến nhiều người bỏ cuộc. Người dẫn dắt cần biết "trù lượng", tức tính toán, cân nhắc hoàn cảnh.
@@ -81,7 +81,7 @@ Có người bênh A-nan bằng lời không tốt về Ca-diếp, và A-nan xin
 <p class="viet">“Ông có thấy Tỳ-kheo-ni Đê-xá, tâm không hoan hỷ, miệng thốt ra những lời nói ác: ‘Ma-ha Ca-diếp gốc từ ngoại đạo mà dám quở trách A-lê A-nan Bề-đề-ha-mâu-ni, khiến cho cái danh trẻ con lan ra?”</p>
 <p class="viet">Tôn giả A-nan đáp:</p>
 <p class="viet">“Xin thôi! Tôn giả Ma-ha Ca-diếp! Hãy nhịn! Tôn giả Ma-ha Ca-diếp! Đó là mụ già ngu si, không có trí tự tánh.”</p>
-<span class="kinh-cite">SA 1144 - T99 0303a12–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1144 - T99 0303a12–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Ca-diếp kể chuyện xuất gia
@@ -104,7 +104,7 @@ Thay vì tranh cãi, Ca-diếp kể lại con đường của mình từ khi xu�
 <p class="viet">Phật liền tự tay trao y phấn tảo trao cho ta. Ta liền dâng Tăng-già-lê cho Phật. Rồi lần lượt giáo thọ như vậy, trong vòng tám ngày, ta đã học pháp lãnh thọ nơi khất thực, cho đến ngày thứ chín, ta đạt đến Vô học. Này A-nan, nếu có ai hỏi thẳng: ‘Ai là Pháp tử của Thế Tôn, từ miệng Phật sanh, từ pháp hóa sanh, được giao phó gia tài Phật pháp và các thiền giải thoát, tam-muội chánh thọ?’ Thì nên đáp, đó là ta. Như vậy là nói chân chánh.</p>
 <p class="viet">“Giống như người con trưởng thứ nhất của Chuyển luân Thánh vương, sẽ bằng phép quán đảnh mà ngồi lên vương vị, hưởng thụ ngũ dục của vua, không phải dùng phương tiện khổ, tự nhiên hưởng được. Ta cũng như vậy, là Pháp tử của Phật, từ miệng Phật sanh, từ pháp hóa sanh, đắc pháp và pháp tài khác như thiền định, giải thoát, tam-muội chánh thọ, không phải dùng phương tiện khổ, mà tự nhiên được.</p>
 <p class="viet">“Thí như voi báu của Chuyển luân Thánh vương cao bảy, tám khuỷu tay mà một lá đa-la có thể che rợp. Cũng vậy, sáu thần thông trí thành tựu của ta có thể che rợp. Nếu đối với cảnh giới thần thông và trí chứng, có người nào nghi hoặc, ta có thể vì họ phân biệt, ký thuyết về thiên nhĩ, tha tâm thông, túc mạng trí, sanh tử trí, lậu tận, tác chứng trí thông. Nếu có người nào nghi hoặc, ta có thể vì họ phân biệt, ký thuyết, khiến họ được quyết định.”</p>
-<span class="kinh-cite">SA 1144 - T99 0303a22–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1144 - T99 0303a22–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: A-nan kính tín
@@ -116,7 +116,7 @@ Kinh kết bằng sự đồng tình của A-nan:
 <p class="viet">Tôn giả A-nan thưa Tôn giả Ma-ha Ca-diếp:</p>
 <p class="viet">“Đúng vậy! Đúng vậy! Thưa Tôn giả Ma-ha Ca-diếp, như voi báu của Chuyển luân Thánh vương cao bảy, tám khuỷu tay mà dùng một lá đa-la có thể che rợp. Cũng vậy, Tôn giả Ma-ha Ca-diếp, sáu thần thông trí có thể che rợp. Nếu có người nào nghi hoặc về cảnh giới thần thông, tác chứng trí… cho đến lậu tận, tác chứng trí, Tôn giả Ma-ha Ca-diếp có thể vì họ ký thuyết khiến họ được quyết định. Đối với Tôn giả Ma-ha Ca-diếp tôi luôn luôn kính tín tôn trọng.”</p>
 <p class="viet">Vì có thần lực đức độ lớn như vậy, nên khi Tôn giả Đại Ca-diếp nói những lời này, Tôn giả A-nan nghe những gì ngài nói, hoan hỷ thọ trì.</p>
-<span class="kinh-cite">SA 1144 - T99 0303c14–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1144 - T99 0303c14–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1144/vi/tue_sy-thang" target="_blank" rel="noopener">sa1144/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai vị trưởng lão lớn nhất sau khi Phật mất có lúc không cùng quan điểm, nhưng cuộc trao đổi kết thúc bằng sự tôn trọng. Đó là bài học về cách xử lý bất đồng trong một tập thể.

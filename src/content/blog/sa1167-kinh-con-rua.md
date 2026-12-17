@@ -37,13 +37,13 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cù-sư-la, tại nước Câu-diệm-di. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Vào thời quá khứ, có đám cỏ trong sông và có con rùa sống trong bụi cỏ ấy. Khi đó có một con dã can đói đi tìm thức ăn. Vừa thấy con rùa, nó vội nhảy tới vồ lấy. Con rùa thấy vậy, liền thu hết đầu đuôi và bốn chân vào trong mai. Dã can canh đợi con rùa thò đầu, chân ra là chụp ăn liền. Nhưng chờ lâu quá, mà nhất định rùa không thò đầu và chân ra. Dã can đói quá, tức tối bỏ đi.</p>
-<span class="kinh-cite">SA 1167 - T99 0311c10–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1167 - T99 0311c10–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giữ gìn sáu căn như rùa giữ mai - SA 1167 ¶3</div><div class="kinh-body">
 <p class="han">「諸比丘！汝等今日亦復如是。知魔波旬常伺汝便，兾汝眼著於色、耳聞聲、鼻嗅香、舌甞味、身覺觸、意念法，欲令出生染著六境。是故，比丘！汝等今日常當執持眼律儀住，執持眼根律儀住，惡魔波旬不得其便，隨出隨緣；耳、鼻、舌、身、意亦復如是。於其六根若出若緣，不得其便，猶如龜蟲，野干不得其便。」</p>
 <p class="viet">“Này các Tỳ-kheo, ngày nay các ông cũng lại biết như vậy. Ma Ba-tuần luôn luôn dò xét tìm cơ hội bên các ông. Mong đợi mắt các ông đắm sắc, tai nghe tiếng, mũi ngửi mùi, lưỡi nếm vị, thân xúc chạm, ý nhớ pháp mà xúi dục sanh tâm đắm nhiễm sáu trần. Cho nên Tỳ-kheo, các ông phải luôn luôn giữ gìn luật nghi của mắt. Khi đã giữ gìn an trụ nơi luật nghi của mắt rồi, dù mắt có sanh khởi hoặc duyên cảnh đi nữa thì ác Ma Ba-tuần cũng không thể tìm được cơ hội. Tai mũi, lưỡi, thân, ý cũng lại như vậy. Dù sáu căn kia có sanh khởi hoặc duyên cảnh đi nữa, thì chúng cũng không thể tìm được tiện lợi. Giống như con rùa, dã can không thể tìm được cơ hội nào.”</p>
-<span class="kinh-cite">SA 1167 - T99 0311c14–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1167 - T99 0311c14–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ - SA 1167 ¶4-5</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ Phật liền nói kệ:</p>
 <p class="viet">Rùa vì sợ dã can,<br>Dấu thân vào trong mai.<br>Tỳ-kheo khéo nhiếp tâm,<br>Dấu kín các giác tưởng.</p>
 <p class="viet">Không nương, không sợ hãi,<br>Kín tâm, chớ nói năng.</p>
-<span class="kinh-cite">SA 1167 - T99 0311c22–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1167 - T99 0311c22–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1167 - T99 0311c25–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1167 - T99 0311c25–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1167/vi/tue_sy-thang" target="_blank" rel="noopener">sa1167/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở tại tinh xá của họ Thích trong thôn Ha-lê. Vị gia chủ thôn chủ Ha-lê đi đến chỗ Tôn giả Ma-ha Ca-chiên-diên cúi đầu đảnh lễ dưới chân Tôn giả, rồi ngồi lui qua một bên, thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
 <p class="viet">“Như khi Thế Tôn ở trong hang đá núi Giới cách đã nói với Đế Thích rằng: Này Kiều-thi-ca, nếu có Sa-môn, Bà-la-môn nào mà giải thoát vô thượng với sự dứt sạch ái, tâm khéo chân chánh giải thoát, đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyệt đối thanh tịnh. Làm thế nào mà ở trong Pháp luật này đạt đến rốt ráo biên tế, tốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh?”</p>
-<span class="kinh-cite">SA 553 - T99 0145a09–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 553 - T99 0145a09–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Dứt sạch hệ lụy nơi sáu căn - SA 553 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả ca chiên diên ngữ trưởng giả ngôn: “Nhược Tỳ-kheo nhãn giới thủ, tâm pháp cảnh giới hệ trước sử, bỉ nhược tận, vô dục, tức, một, ư thử pháp, luật cứu cánh biên tế, cứu cánh vô cấu, cứu cánh phạm hạnh, cứu cánh thanh tịnh. Nhĩ, tỵ, thiệt, thân, ý, ý giới thủ, tâm pháp cảnh giới hệ trước sử, nhược tận, ly, diệt, tức, một, ư thử pháp, luật cứu cánh biên tế, cứu cánh vô cấu, cứu cánh phạm hạnh, tất cánh thanh tịnh.”</p>
 <p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo gia chủ:</p>
 <p class="viet">“Nếu Tỳ-kheo nào, đối với sự hệ lụy đắm trước nơi cảnh giới của tâm pháp được tiếp nhận bởi giới con mắt; sự hệ lụy ấy nếu đã dứt sạch, vô dục, diệt tận, tịch diệt, tĩnh chỉ, thì ở trong Pháp luật này mà đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh. Đối với sự hệ lụy đắm trước nơi cảnh giới của tâm pháp được tiếp nhận bởi tai, mũi, lưỡi, thân, ý giới; sự hệ lụy ấy nếu đã dứt sạch, vô dục, diệt tận, tịch diệt, tĩnh chỉ, thì ở trong Pháp luật này mà đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyệt đối thanh tịnh.”</p>
-<span class="kinh-cite">SA 553 - T99 0145a16–a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 553 - T99 0145a16–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，訶梨聚落主長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ha lê tụ lạc chủ trưởng giả văn tôn giả ma ha ca chiên diên sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Gia chủ thôn Ha-lê, nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ hoan hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 553 - T99 0145a22–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 553 - T99 0145a22–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

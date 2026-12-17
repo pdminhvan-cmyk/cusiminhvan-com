@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo tên là Tam-di-ly-đề, đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nói rằng ‘Thế gian trống không.’ Vậy, thế nào gọi là ‘Thế gian trống không’?”</p>
-<span class="kinh-cite">SA 232 - T99 0056b22–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa232/vi/tue_sy-thang" target="_blank" rel="noopener">sa232/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 232 - T99 0056b22–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa232/vi/tue_sy-thang" target="_blank" rel="noopener">sa232/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mắt và tất cả những gì sanh từ mắt đều không - SA 232 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo tam di ly đề: “Nhãn không, thường, hằng, bất biến dịch pháp không, ngã sở không. Sở dĩ giả hà? Thử tính tự nhĩ, nhược sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, nhược khổ, nhược lạc, bất khổ bất lạc, bỉ diệc không, thường, hằng, bất biến dịch pháp không, ngã sở không. Sở dĩ giả hà? Thử tính tự nhĩ. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị, thị danh không thế gian.”</p>
 <p class="viet">Phật bảo Tam-di-ly-đề:</p>
 <p class="viet">“Mắt là không; pháp thường trú, vĩnh hằng, không biến dịch là không; ngã sở là không. Vì sao? Vì tánh của nó tự là như vậy. Sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng cũng không, pháp thường trú, vĩnh hằng, không biến dịch là không, ngã sở là không. Vì sao? Vì tánh của nó tự như vậy. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Đó gọi là thế gian không.”</p>
-<span class="kinh-cite">SA 232 - T99 0056b24–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa232/vi/tue_sy-thang" target="_blank" rel="noopener">sa232/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 232 - T99 0056b24–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa232/vi/tue_sy-thang" target="_blank" rel="noopener">sa232/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，三彌離提比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tam di ly đề Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Tam-di-ly-đề nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 232 - T99 0056b29–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa232/vi/tue_sy-thang" target="_blank" rel="noopener">sa232/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 232 - T99 0056b29–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa232/vi/tue_sy-thang" target="_blank" rel="noopener">sa232/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

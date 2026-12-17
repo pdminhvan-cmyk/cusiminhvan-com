@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là nơi nương tựa của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 152 - T99 0043c10–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa152/vi/tue_sy-thang" target="_blank" rel="noopener">sa152/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 152 - T99 0043c10–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa152/vi/tue_sy-thang" target="_blank" rel="noopener">sa152/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA153 - Kinh Bất Nhị (<span class="han">不二</span>)
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp (…).”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 153 - T99 0043c16–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa153/vi/tue_sy-thang" target="_blank" rel="noopener">sa153/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 153 - T99 0043c16–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa153/vi/tue_sy-thang" target="_blank" rel="noopener">sa153/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA154 - Kinh Vô Thí (<span class="han">無施</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 154 - T99 0043c22–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa154/vi/tue_sy-thang" target="_blank" rel="noopener">sa154/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 154 - T99 0043c22–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa154/vi/tue_sy-thang" target="_blank" rel="noopener">sa154/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền tảng đạo đức. Kinh xếp nó vào loại sanh từ chấp ngã.
@@ -89,7 +89,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 155 - T99 0044a02–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa155/vi/tue_sy-thang" target="_blank" rel="noopener">sa155/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 155 - T99 0044a02–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa155/vi/tue_sy-thang" target="_blank" rel="noopener">sa155/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA156 - Kinh Tử Hậu Đoạn Hoại (<span class="han">死後斷壤</span>)
@@ -103,7 +103,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 156 - T99 0044a12–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa156/vi/tue_sy-thang" target="_blank" rel="noopener">sa156/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 156 - T99 0044a12–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa156/vi/tue_sy-thang" target="_blank" rel="noopener">sa156/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA157 - Kinh Vô Nhân Vô Duyên (1) (<span class="han">無因無緣</span>)
@@ -117,7 +117,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 157 - T99 0044a23–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa157/vi/tue_sy-thang" target="_blank" rel="noopener">sa157/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 157 - T99 0044a23–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa157/vi/tue_sy-thang" target="_blank" rel="noopener">sa157/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA158 - Kinh Vô Nhân Vô Duyên (2) (<span class="han">無因無緣</span>)
@@ -131,7 +131,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 158 - T99 0044a29–b04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa158/vi/tue_sy-thang" target="_blank" rel="noopener">sa158/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 158 - T99 0044a29–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa158/vi/tue_sy-thang" target="_blank" rel="noopener">sa158/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA159 - Kinh Vô Nhân Vô Duyên (3) (<span class="han">無因無緣</span>)
@@ -145,7 +145,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp.(…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 159 - T99 0044b06–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa159/vi/tue_sy-thang" target="_blank" rel="noopener">sa159/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 159 - T99 0044b06–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa159/vi/tue_sy-thang" target="_blank" rel="noopener">sa159/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 9. SA160 - Kinh Vô Nhân Vô Duyên (4) (<span class="han">無因無緣</span>)
@@ -159,7 +159,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp.(…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 160 - T99 0044b12–b15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa160/vi/tue_sy-thang" target="_blank" rel="noopener">sa160/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 160 - T99 0044b12–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa160/vi/tue_sy-thang" target="_blank" rel="noopener">sa160/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 10. SA164 - Kinh Phong Bất Xuy (<span class="han">風不吹</span>)
@@ -173,7 +173,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 164 - T99 0045a03–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa164/vi/tue_sy-thang" target="_blank" rel="noopener">sa164/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 164 - T99 0045a03–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa164/vi/tue_sy-thang" target="_blank" rel="noopener">sa164/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 11. SA165 - Kinh Đại Phạm (<span class="han">大梵</span>)
@@ -187,7 +187,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
 <p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
-<span class="kinh-cite">SA 165 - T99 0045a10–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa165/vi/tue_sy-thang" target="_blank" rel="noopener">sa165/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 165 - T99 0045a10–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa165/vi/tue_sy-thang" target="_blank" rel="noopener">sa165/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

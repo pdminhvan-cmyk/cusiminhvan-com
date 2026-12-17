@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lội nước không dính mình,<br>An ổn qua bờ kia;<br>Chân đế khéo điều ngự,<br>Nhiếp hộ tu phạm hạnh.</p>
 <p class="viet">Từ bi là khổ hạnh,<br>Tâm chân thật thanh tịnh;<br>Dùng Chánh pháp tắm rửa,<br>Được người trí xưng tán.</p>
 <p class="viet">Sau khi Bà-la-môn bên sông Tôn-đà-lợi nghe những gì Phật dạy, hoan hỷ, tùy hỷ, trở lại đường cũ mà đi.</p>
-<span class="kinh-cite">SA 1184 - T99 0320b22–0321a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1184/vi/tue_sy-thang" target="_blank" rel="noopener">sa1184/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1184 - T99 0320b22–0321a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1184/vi/tue_sy-thang" target="_blank" rel="noopener">sa1184/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1186 - Kinh Búi Tóc (1) (<span class="han">髻髮</span>)
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
 <p class="viet">Nên thọ trì tịnh giới,<br>Trong tâm tu Chánh giác;<br>Chuyên tinh cần phương tiện,<br>Thì gỡ được búi tóc.</p>
 <p class="viet">Sau khi Bà-la-môn búi tóc nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1186 - T99 0321b22–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1186/vi/tue_sy-thang" target="_blank" rel="noopener">sa1186/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1186 - T99 0321b22–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1186/vi/tue_sy-thang" target="_blank" rel="noopener">sa1186/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 "Búi tóc" là hình ảnh của những rối rắm trong tâm: ham muốn, lo âu, so đo. Gỡ rối không cần nghi lễ, mà cần giới, tuệ và sự chuyên cần.
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Mắt, tai, cùng với mũi,<br>Lưỡi, thân, ý nhập xứ;<br>Đối với danh sắc kia,<br>Diệt hết khiến không còn.</p>
 <p class="viet">Các thức đã diệt hẳn,<br>Nơi đó dứt búi tóc.</p>
 <p class="viet">Phật nói kinh này xong, Bà-la-môn búi tóc Bà-la-đậu-bà-giá nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1187 - T99 0321c05–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1187/vi/tue_sy-thang" target="_blank" rel="noopener">sa1187/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1187 - T99 0321c05–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1187/vi/tue_sy-thang" target="_blank" rel="noopener">sa1187/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1188 - Kinh Tôn Trọng (<span class="han">尊重</span>)
@@ -120,7 +120,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Chư Phật thời quá khứ,<br>Và chư Phật vị lai;<br>Phật, Thế Tôn hiện tại,<br>Hay trừ chúng sanh ưu;<br>Hết thảy cung kính pháp,<br>Nương Chánh pháp mà sống.</p>
 <p class="viet">Sự cung kính như vậy<br>Đó là pháp chư Phật.</p>
 <p class="viet">Sau khi Phạm thiên vương nghe những gì Phật nói, hoan hỷ, tùy hỷ, cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 1188 - T99 0321c19–0322a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1188/vi/tue_sy-thang" target="_blank" rel="noopener">sa1188/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1188 - T99 0321c19–0322a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1188/vi/tue_sy-thang" target="_blank" rel="noopener">sa1188/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1189 - Kinh Phạm Thiên (1) (<span class="han">梵天</span>)
@@ -145,7 +145,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Vì thương xót chúng sanh,<br>Nên chuyển vì chúng sanh;<br>Che chở chúng trời, người,<br>Khiến đưa qua bờ kia.</p>
 <p class="viet">Cho nên các chúng sanh,<br>Đều cúi đầu đảnh lễ.</p>
 <p class="viet">Sau khi Phạm thiên vương nghe những gì Phật dạy, hoan hỷ, tùy hỷ cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 1189 - T99 0322a29–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1189/vi/tue_sy-thang" target="_blank" rel="noopener">sa1189/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1189 - T99 0322a29–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1189/vi/tue_sy-thang" target="_blank" rel="noopener">sa1189/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

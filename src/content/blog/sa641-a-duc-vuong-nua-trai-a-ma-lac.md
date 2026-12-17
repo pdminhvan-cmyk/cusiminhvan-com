@@ -48,7 +48,7 @@ Kinh mở đầu bằng câu hỏi của vua A-dục về người bố thí nhi
 <p class="viet">“Có đến ức ngàn vàng.”</p>
 <p class="viet">Vua nghe vậy, suy nghĩ như vầy: ‘Gia chủ kia còn có thể bỏ ra ức ngàn vàng. Nay ta là vua, vì lý do gì cũng lại bỏ ức ngàn vàng ra bố thí? Nên bỏ ra ức trăm ngàn vàng bố thí.’</p>
 <p class="viet">Bấy giờ, vua cho khởi công xây dựng tám vạn bốn ngàn tháp Phật và trong mỗi tháp này lại bỏ ra ngàn trăm vàng để cúng. Lại cứ năm năm tổ chức đại hội một lần. Mỗi hội có ba trăm ngàn vị Tỳ-kheo. Dùng ba trăm ức vàng cúng dường vào trong chúng Tăng đó. Phần thứ nhất là A-la-hán. Phần thứ hai là những vị hữu học. Phần thứ ba là những phàm phu chân thật. Trừ kho tàng riêng ra, vật gì ở Diêm-phù-đề này; gồm phu nhân, thể nữ, thái tử, đại thần, đều có thể đem cúng dường cho Thánh tăng, rồi dùng bốn mươi ức tiền vàng chuộc chúng trở lại. Như vậy mà tính toán cho đến dùng hết chín mươi sáu ức ngàn tiền vàng.</p>
-<span class="kinh-cite">SA 641 - T99 0180a07–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 641 - T99 0180a07–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Bệnh nặng và nửa trái a-ma-lặc
@@ -84,7 +84,7 @@ Khi vua bệnh nặng, một vị đại thần hỏi vì sao dung nhan vua khô
 <p class="viet">Theo sau, vô lượng chúng,<br>Đánh trống thổi loa ốc;<br>Thường chơi các kỹ nhạc,<br>Thụ hưởng vui năm dục.</p>
 <p class="viet">Thể nữ hàng trăm người,<br>Ngày đêm ta khoái lạc;<br>Hôm nay đều không còn,<br>Như cây không hoa trái.</p>
 <p class="viet">Tướng mạo dần khô kiệt,<br>Sắc lực cũng như vậy;<br>Như hoa dần héo tàn,<br>Nay ta cũng như vậy.</p>
-<span class="kinh-cite">SA 641 - T99 0180a20–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 641 - T99 0180a20–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đoạn kệ này rất "đời": người từng cai trị cả cõi Diêm-phù-đề giờ chỉ còn tự do với nửa trái cây. Kinh dùng chính lời vua để nói về vô thường: "Phú quý cũng như vậy, Qua rồi không trở lại."
@@ -112,7 +112,7 @@ Vua nhờ người hầu mang nửa trái a-ma-lặc đến chùa, gọi đó l�
 <p class="viet">Thái tử cùng các thần,<br>Đoạt vật vua bố thí;<br>Gởi nửa A-ma-lặc,<br>Hàng phục người tiếc của.</p>
 <p class="viet">Khiến họ sanh tâm chán,<br>Người ngu không biết thí;<br>Được diệu lạc nhân quả,<br>Chỉ cúng nửa Ma-lặc.</p>
 <p class="viet">Lúc ấy vị Thượng tọa nghĩ như vầy: ‘Làm thế nào để đem nửa trái A-ma-lặc này chia đều cho khắp tất cả chúng Tăng được?’ Sau đó bảo đem nghiền nát, bỏ vào trong nồi nấu lên, làm vậy xong tất cả chúng Tăng đều được chia đủ cả.</p>
-<span class="kinh-cite">SA 641 - T99 0180c10–0181a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 641 - T99 0180c10–0181a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Đem cõi Diêm-phù-đề cúng Tam bảo
@@ -136,7 +136,7 @@ Trước khi mất, vua ngồi dậy chắp tay và nói lên di nguyện:
 <p class="viet">Lúc này, các đại thần muốn lập thái tử lên nối ngôi vị vua, nhưng trong triều có một đại thần tên là A-nậu-lâu-đà, nói với các quần thần rằng:</p>
 <p class="viet">“Không được lập thái tử lên làm vua. Vì sao? Vì Đại vương A-dục lúc còn sanh tiền, vốn có nguyện đem mười vạn ức tiền vàng, làm công đức, nhưng còn thiếu bốn ức nữa, chưa đủ mười vạn. Vì muốn cho đủ số, nên nay cõi Diêm-phù-đề này đã được xả cúng cho Tam bảo. Nay đại địa này thuộc về Tam bảo, làm sao mà lập làm vua được?”</p>
 <p class="viet">Sau khi các đại thần nghe vậy, liền đem bốn ức tiền vàng cúng vào cho chùa, sau đó liền lập con của Pháp Ích lên làm vua tên là Tam-ba-đề. Kế đến nối tiếp vương vị là thái tử Tỳ-lê-ha-ba-đê; nối tiếp vương vị Tỳ-lê-ha-ba-đê là thái tử Tỳ-lê-ha-tây-na; nối tiếp vương vị Tỳ-lê-ha-tây-na là thái tử Phất-sa-tu-ma; nối tiếp vương vị Phất-sa-tu-ma là thái tử Phất-sa-mật-đa-la. Bấy giờ Phất-sa-mật-đa-la hỏi các vị đại thần rằng:</p>
-<span class="kinh-cite">SA 641 - T99 0181a19–b18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 641 - T99 0181a19–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Vua Phất-sa-mật-đa-la nghe lời nịnh thần
@@ -158,7 +158,7 @@ Trước khi mất, vua ngồi dậy chắp tay và nói lên di nguyện:
 <p class="viet">Tỳ-kheo đáp:</p>
 <p class="viet">“Không nên làm cả hai. Nếu vua muốn phá hoại chúng, thì thà phá hoại Tăng phòng, chớ nên phá hoại tháp Phật.”</p>
 <p class="viet">Lúc ấy vua sát hại các Tỳ-kheo, cùng phá hoại các tháp thờ và như vậy dần dần cho đến nước Bà-già-la. Lại ra sắc lệnh: ‘Nếu có người nào mang được đầu Sa-môn Thích tử đến, sẽ được thưởng ngàn tiền vàng.’</p>
-<span class="kinh-cite">SA 641 - T99 0181b18–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 641 - T99 0181b18–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Kết cục của việc phá hoại chánh pháp
@@ -171,7 +171,7 @@ Trước khi mất, vua ngồi dậy chắp tay và nói lên di nguyện:
 <p class="viet">“Nay ta gả con gái cho ngươi, song cùng lập giao ước là ngươi phải hàng phục vị vua này, chớ để ông ta tạo ra các việc ác, hoại diệt Chánh pháp.”</p>
 <p class="viet">Lúc này chỗ vua lại có một vị đại quỷ thần tên là Ô-trà, vì oai đức đầy đủ nên vị thần kia không thể làm gì vua được. Lúc này thần Nha Xỉ muốn tìm cách hủy diệt sức mạnh tự nhiên hiện tại của vua do vị thần này mang lại. Nay ta nên giả làm thân với hắn và như vậy cùng làm bạn tri thức với vị thần kia. Sau khi kết bạn tri thức thân nhau rồi, liền dẫn vị thần này đến giữa biển lớn phương Nam. Lúc đó thần Trùng mới sang dẹp núi lớn, xua đuổi bức bách từ trên vua cho đến bốn binh chúng không ai là không chết hết. Dân chúng đều reo hò: ‘Sướng thay, sướng thay!’ và người đời cùng truyền nhau từ ‘sướng thay’ này.</p>
 <p class="viet">Nhà vua này mất rồi, dòng dõi Khổng tước vĩnh viễn cáo chung từ đây. Cho nên sự giàu sang, sung sướng ở thế gian không đáng để tham. Đại vương A-dục là người có trí, giác ngộ cuộc đời là vô thường, thân mạng khó mà bảo tồn, của cải của năm nhà cũng như huyễn hóa. Khi đã giác ngộ được điều này rồi, thì phải nỗ lực tinh tấn tạo các thứ công đức, cho đến lúc mạng chung tâm luôn nhớ đến Tam bảo, niệm niệm không gián đoạn, không có gì phải luyến tiếc, chỉ có nguyện thành tựu rốt ráo Vô thượng, Chánh đẳng Chánh giác thôi.</p>
-<span class="kinh-cite">SA 641 - T99 0181c10–0182a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 641 - T99 0181c10–0182a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa641/vi/tue_sy-thang" target="_blank" rel="noopener">sa641/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hai vị vua đặt cạnh nhau: một người dùng của cải để làm phước và cuối đời vẫn buông xả được, một người muốn nổi tiếng bằng cách phá hoại. Danh tiếng của A-dục còn lại vì việc thiện; câu chuyện kia chỉ còn là lời cảnh tỉnh.

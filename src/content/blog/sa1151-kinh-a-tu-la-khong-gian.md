@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ.</p>
 <p class="viet">Khi ấy có một thiếu niên A-tu-la đến chỗ Phật, ở trước Phật dùng những lời bất thiện, thô ác, sân si, mạ lỵ, chỉ trích Phật.</p>
-<span class="kinh-cite">SA 1151 - T99 0306c27–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1151/vi/tue_sy-thang" target="_blank" rel="noopener">sa1151/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1151 - T99 0306c27–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1151/vi/tue_sy-thang" target="_blank" rel="noopener">sa1151/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: không giận thắng sân - SA 1151 ¶2-4</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không giận, thắng sân nhuế,<br>Lấy thiện phục bất thiện;<br>Bố thí phục keo kiệt,<br>Nói thật diệt nói dối.</p>
 <p class="viet">Không mắng cũng không ngược,<br>Luôn trụ tâm Thánh hiền.<br>Người ác ôm sân hận,<br>Bất động như núi đá.</p>
 <p class="viet">Kiềm giữ sân nhuế khởi,<br>Hơn giữ xe ngựa cuồng;<br>Ta nói đánh xe giỏi,<br>Không phải người cầm cương.</p>
-<span class="kinh-cite">SA 1151 - T99 0306c28–0307a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1151/vi/tue_sy-thang" target="_blank" rel="noopener">sa1151/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1151 - T99 0306c28–0307a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1151/vi/tue_sy-thang" target="_blank" rel="noopener">sa1151/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, thiếu niên A-tu-la, bạch Phật rằng:</p>
 <p class="viet">“Bạch Cù-đàm, con xin hối lỗi. Con thật ngu, thật si, không biết phân biệt, không tốt, ở trước mặt Cù-đàm dám trách mắng hủy nhục.”</p>
 <p class="viet">Sám hối như vậy xong, A-tu-la nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1151 - T99 0307a05–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1151/vi/tue_sy-thang" target="_blank" rel="noopener">sa1151/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1151 - T99 0307a05–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1151/vi/tue_sy-thang" target="_blank" rel="noopener">sa1151/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

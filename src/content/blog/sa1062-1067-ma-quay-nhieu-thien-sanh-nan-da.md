@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tịch tĩnh, sạch các lậu,<br>Tỳ-kheo trang nghiêm tốt;<br>Ly dục, đoạn các kết,<br>Không tái sanh, Niết-bàn.</p>
 <p class="viet">Giữ thân sau cùng này,<br>Hàng phục giặc ma oán.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1062 - T99 0276a09–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1062/vi/tue_sy-thang" target="_blank" rel="noopener">sa1062/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1062 - T99 0276a09–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1062/vi/tue_sy-thang" target="_blank" rel="noopener">sa1062/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1063 - Kinh Xú Lậu (<span class="han">惡色</span>)
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nào cần thân to lớn,<br>Thịt nhiều không trí tuệ.<br>Trí tuệ hiền thắng này,<br>Chính là bậc Thượng sĩ.</p>
 <p class="viet">Ly dục, đoạn các kết,<br>Không tái sanh, Niết-bàn.<br>Giữ thân sau cùng này,<br>Hàng phục các ma quân.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1063 - T99 0276a23–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1063/vi/tue_sy-thang" target="_blank" rel="noopener">sa1063/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1063 - T99 0276a23–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1063/vi/tue_sy-thang" target="_blank" rel="noopener">sa1063/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ngay cả trong hội chúng của Phật, người ta vẫn đánh giá nhau qua vẻ ngoài. Lời dạy này rất gần với đời sống hôm nay: ngoại hình không nói lên phẩm chất của một người.
@@ -94,7 +94,7 @@ Ngay cả trong hội chúng của Phật, người ta vẫn đánh giá nhau qu
 <p class="viet">Chuối sanh quả liền chết,<br>Lau tre cũng như vậy.<br>La mang thai thì chết;<br>Người vì tham mà chết.</p>
 <p class="viet">Thường làm hạnh phi nghĩa,<br>Biết nhiều không khỏi ngu;<br>Pháp lành ngày tổn giảm,<br>Cành khô, rễ cũng tàn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng.</p>
-<span class="kinh-cite">SA 1064 - T99 0276b21–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1064/vi/tue_sy-thang" target="_blank" rel="noopener">sa1064/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1064 - T99 0276b21–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1064/vi/tue_sy-thang" target="_blank" rel="noopener">sa1064/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1065 - Kinh Tượng Thủ (<span class="han">象首</span>)
@@ -113,7 +113,7 @@ Ngay cả trong hội chúng của Phật, người ta vẫn đánh giá nhau qu
 <p class="viet">Tâm không tham, nhuế, si,<br>Đó gọi là sáng suốt;<br>Phát từ trong, không hại,<br>Đó gọi là thắng xuất.</p>
 <p class="viet">Cho nên phải lìa tham,<br>Tăm tối si, sân nhuế;<br>Tỳ-kheo trí tuệ sáng,<br>Khổ tận, Bát-niết-bàn.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1065 - T99 0276c18–0277a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1065/vi/tue_sy-thang" target="_blank" rel="noopener">sa1065/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1065 - T99 0276c18–0277a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1065/vi/tue_sy-thang" target="_blank" rel="noopener">sa1065/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1066 - Kinh Nan-đà (1) (<span class="han">難陀</span>)
@@ -122,7 +122,7 @@ Ngay cả trong hội chúng của Phật, người ta vẫn đánh giá nhau qu
 <p class="han">如手比丘，難陀修多羅亦如是說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thủ Tỳ-kheo, nan đà tu-đa-la diệc như thị thuyết.</p>
 <p class="viet">Như Thủ Tỳ-kheo, kinh Nan-đà cũng nói như vậy.</p>
-<span class="kinh-cite">SA 1066 - T99 0277a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1066/vi/tue_sy-thang" target="_blank" rel="noopener">sa1066/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1066 - T99 0277a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1066/vi/tue_sy-thang" target="_blank" rel="noopener">sa1066/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1067 - Kinh Nan-đà (2) (<span class="han">難陀</span>)
@@ -148,7 +148,7 @@ Ngay cả trong hội chúng của Phật, người ta vẫn đánh giá nhau qu
 <p class="viet">Nan-đà, Ta muốn ngươi,<br>Tu tập a-lan-nhã;<br>Đi khất thực từng nhà,<br>Thân mặc áo phấn tảo.</p>
 <p class="viet">Thích ở chỗ núi khe,<br>Không tham luyến ngũ dục!</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Nan-đà nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1067 - T99 0277a11–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1067/vi/tue_sy-thang" target="_blank" rel="noopener">sa1067/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1067 - T99 0277a11–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1067/vi/tue_sy-thang" target="_blank" rel="noopener">sa1067/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật không mắng Nan-đà mà hỏi thẳng và chỉ một hướng sống khác. Nhiều kinh khác kể Nan-đà về sau trở thành bậc A-la-hán: con người có thể thay đổi.

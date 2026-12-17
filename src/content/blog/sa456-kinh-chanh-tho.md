@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà thuộc nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới, phi tưởng phi phi tưởng nhập xứ giới, hữu diệt giới.”</p>
-<span class="kinh-cite">SA 456 - T99 0116c12–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 456 - T99 0116c12–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Do duyên gì mà biết? - SA 456 ¶3-5</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, có quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới, phi tưởng phi phi tưởng nhập xứ giới, diệt giới. Các thứ giới như vậy do nhân duyên gì để có thể biết?”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Quang giới kia do duyên tối tăm mà được biết. Tịnh giới do duyên bất tịnh nên biết. Vô lượng không nhập xứ giới do duyên sắc mà biết. Vô lượng thức nhập xứ giới do không mà được biết. Vô sở hữu nhập xứ giới do duyên sở hữu mà được biết. Phi tưởng phi phi tưởng nhạâp xứ giới do duyên hữu đệ nhất mà được biết. Diệt giới là do duyên hữu thân mà được biết”.</p>
-<span class="kinh-cite">SA 456 - T99 0116c15–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 456 - T99 0116c15–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Do chánh thọ gì mà đạt? - SA 456 ¶6-7</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, từ quang giới cho đến diệt giới này do vào chánh thọ gì mà đạt được?”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới; các cõi này ngay nơi chánh thọ đang tự hành mà đạt được. Phi tưởng phi phi tưởng nhập xứ giới ở nơi chánh thọ của đệ nhất hữu mà đạt được và diệt giới do chánh thọ của diệt hữu thân mà đạt được.”</p>
-<span class="kinh-cite">SA 456 - T99 0116c24–0117a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 456 - T99 0116c24–0117a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 456 - T99 0117a01–a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 456 - T99 0117a01–a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

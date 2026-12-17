@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phụng dưỡng cho cha mẹ<br>Và tôn trưởng gia tộc;<br>Lời nhu hòa, cung kính,<br>Tránh lời thô, hai lưỡi.</p>
 <p class="viet">Điều phục tâm keo kiệt,<br>Thường nói lời chân thật,<br>Trời Tam thập tam kia,<br>Thấy người hành bảy pháp;<br>Tất cả đều nói rằng,<br>Tương lai sanh cõi này.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1104 - T99 0290b19–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1104/vi/tue_sy-thang" target="_blank" rel="noopener">sa1104/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1104 - T99 0290b19–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1104/vi/tue_sy-thang" target="_blank" rel="noopener">sa1104/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1105 - Kinh Ma-ha-ly (<span class="han">摩訶離</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phụng dưỡng cho cha mẹ<br>Và tôn trưởng gia tộc;<br>Lời nhu hòa, cung kính,<br>Lìa lời thô, hai lưỡi.</p>
 <p class="viet">Điều phục tâm keo kiệt,<br>Thường nói lời chân thật,<br>Trời Tam thập tam kia,<br>Thấy người hành bảy pháp;<br>Tất cả đều nói rằng,<br>Tương lai sanh cõi này.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1105 - T99 0290c05–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1105/vi/tue_sy-thang" target="_blank" rel="noopener">sa1105/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1105 - T99 0290c05–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1105/vi/tue_sy-thang" target="_blank" rel="noopener">sa1105/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: sau câu "Phật bảo Ly-xa:" bản Việt thiếu một đoạn; bản Hán là 我知天帝釋，亦知有鬼似天帝釋，亦知彼帝釋法 (Ta biết Thiên đế Thích, cũng biết có quỷ giống hình Đế Thích, cũng biết pháp của Đế Thích), rồi mới nói Đế Thích xưa khi còn làm người. Bài giữ nguyên văn bản Việt.
@@ -118,7 +118,7 @@ Ghi chú bản dịch: sau câu "Phật bảo Ly-xa:" bản Việt thiếu một
 <p class="viet">Bấy giờ, Thế Tôn liền nói kệ:</p>
 <p class="viet">Nói đầy đủ như trên.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1106 - T99 0290c21–0291a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1106/vi/tue_sy-thang" target="_blank" rel="noopener">sa1106/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1106 - T99 0290c21–0291a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1106/vi/tue_sy-thang" target="_blank" rel="noopener">sa1106/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1107 - Kinh Dạ-xoa (<span class="han">夜叉</span>)
@@ -141,7 +141,7 @@ Ghi chú bản dịch: sau câu "Phật bảo Ly-xa:" bản Việt thiếu một
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân ở cõi trời Tam thập tam là vua Tự tại, khen ngợi không sân nhuế. Cũng vậy, các ông chánh tín, xuất gia học đạo, không nhà, cũng nên khen ngợi không sân nhuế. Nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1107 - T99 0291a28–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1107/vi/tue_sy-thang" target="_blank" rel="noopener">sa1107/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1107 - T99 0291a28–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1107/vi/tue_sy-thang" target="_blank" rel="noopener">sa1107/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Hình ảnh rất dễ nhận ra trong đời sống mạng: một lời khiêu khích càng được đáp trả giận dữ thì càng lan rộng. Bình tĩnh và lễ độ làm nó tự tắt.
@@ -169,7 +169,7 @@ Hình ảnh rất dễ nhận ra trong đời sống mạng: một lời khiêu 
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thích Đề-hoàn Nhân đối với trời Tam thập tam là vua Tự tại, thường hành nhẫn nhục, cũng lại khen ngợi người hành nhẫn nhục. Tỳ-kheo các ông chánh tín, xuất gia học đạo, không nhà, cũng nên hành nhẫn nhục và khen ngợi người hành nhẫn nhục. Nên học như vậy.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1108 - T99 0291b25–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1108/vi/tue_sy-thang" target="_blank" rel="noopener">sa1108/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1108 - T99 0291b25–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1108/vi/tue_sy-thang" target="_blank" rel="noopener">sa1108/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

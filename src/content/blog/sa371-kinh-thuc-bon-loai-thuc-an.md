@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức. Bốn loại thức ăn này do nhân gì, tập gì, sanh gì, xúc gì? Bốn loại thức ăn này do ái là nhân, ái là tập, ái là sanh, ái là xúc. Ái này do nhân gì, tập gì, sanh gì, xúc gì? Ái do thọ là nhân, thọ là tập, thọ là sanh, thọ là xúc. Thọ này do nhân gì, tập gì, sanh gì, xúc gì? Thọ do xúc là nhân, xúc là tập, xúc là sanh, xúc là xúc. Xúc này do nhân là gì, tập gì, sanh gì, xúc gì? Xúc do sáu nhập xứ là nhân, sáu nhập xứ là tập, sáu nhập xứ là sanh, sáu nhập xứ là xúc. Khi sáu nhập xứ tụ tập thì xúc tụ tập, xúc tụ tập thì thọ tụ tập, thọ tụ tập thì ái tụ tập, ái tụ tập thì thức ăn tụ tập. Vì thức ăn tụ tập nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai tụ tập và thuần một khối khổ lớn tụ tập như vậy. Ngược lại nếu sáu nhập xứ diệt thì xúc diệt, xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thức ăn diệt. Vì thức ăn diệt nên sanh, lão, bêïnh, tử, ưu, bi, khổ, não ở đời vị lai cũng diệt và thuần một khối khổ lớn đã tụ tập cũng bị diệt.”</p>
-<span class="kinh-cite">SA 371 - T99 0101c26–0102a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa371/vi/tue_sy-thang" target="_blank" rel="noopener">sa371/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 371 - T99 0101c26–0102a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa371/vi/tue_sy-thang" target="_blank" rel="noopener">sa371/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 371 - T99 0102a10–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa371/vi/tue_sy-thang" target="_blank" rel="noopener">sa371/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 371 - T99 0102a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa371/vi/tue_sy-thang" target="_blank" rel="noopener">sa371/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

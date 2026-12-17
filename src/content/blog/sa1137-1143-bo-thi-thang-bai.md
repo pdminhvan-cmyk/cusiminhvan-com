@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu lại có Tỳ-kheo nào, muốn vào nhà người mà khởi nghĩ như vầy: ‘Người xuất gia mục đích đến nhà người, là do đâu được bố thí chứ không phải không bố thí, bố thí vội không phải bố thí từ từ, bố thí nhiều không phải bố thí ít, bố thí ngon không phải bố thí dở, bố thí nhanh không phải bố thí chậm?’ Nghĩ như vậy mới đến nhà người. Nếu người ta không bố thí,… cho đến bố thí chậm, tâm của Tỳ-kheo này không bị khuất nhục, cũng không bị thoái thất, không sanh chướng ngại.</p>
 <p class="viet">“Chỉ có Tỳ-kheo Ca-diếp nghĩ như vậy khi đến nhà người. Cho nên các Tỳ-kheo phải học như vậy, nghĩ như vậy khi vào nhà người: ‘Người xuất gia mục đích khi đến nhà người, do đâu được cúng chứ không phải không cúng,… cho đến cúng mau không phải cúng chậm?’</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1137 - T99 0300a23–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1137/vi/tue_sy-thang" target="_blank" rel="noopener">sa1137/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1137 - T99 0300a23–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1137/vi/tue_sy-thang" target="_blank" rel="noopener">sa1137/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1138 - Kinh Thắng (<span class="han">負勝</span>)
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo hai Tỳ-kheo:</p>
 <p class="viet">“Các ông đã thực biết tội, sám hối lỗi ngu si, không tốt, không biết phân biệt mà lại cùng tranh luận. Nay đã tự biết tội, tự thấy tội, tự biết hối lỗi, thì Giới luật nghi sẽ phát sanh ở đời vị lai. Nay Ta vì thương xót các ông mà nhận sự sám hối, để cho thiện pháp các ông tăng trưởng không bao giờ thoái giảm. Vì sao? Vì nếu có người tự biết tội, tự thấy tội, tự biết hối lỗi, thì Giới luật nghi sẽ phát sanh ở đời vị lai, không bao giờ thoái giảm.”</p>
 <p class="viet">Hai Tỳ-kheo sau khi nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1138 - T99 0300b10–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1138/vi/tue_sy-thang" target="_blank" rel="noopener">sa1138/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1138 - T99 0300b10–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1138/vi/tue_sy-thang" target="_blank" rel="noopener">sa1138/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1139 - Kinh Vô Tín (<span class="han">無信</span>)
@@ -111,7 +111,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Ca-diếp:</p>
 <p class="viet">“Đúng vậy! Đúng vậy! Người nào đối với các thiện pháp, mà không có lòng tin thì sẽ bị thoái thất”. Cũng như Ca-diếp lần lượt nói đầy đủ.</p>
 <p class="viet">Sau khi Tôn giả Ma-ha Ca-diếp nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy làm lễ ra về.</p>
-<span class="kinh-cite">SA 1139 - T99 0300c24–0301a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1139/vi/tue_sy-thang" target="_blank" rel="noopener">sa1139/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1139 - T99 0300c24–0301a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1139/vi/tue_sy-thang" target="_blank" rel="noopener">sa1139/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1140 - Kinh Phật Là Căn Bản (<span class="han">佛為根本</span>)
@@ -138,7 +138,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hiện nay, Tỳ-kheo tuổi trẻ thấy vị kia đến, biết đó là đại đức có tri kiến có thể chiêu cảm được mọi thứ tài vật như y phục, mền nệm, đồ ăn thức uống, giường nằm, thuốc men, nên cùng tiếp chuyện với họ, cung kính hỏi thăm, chào đón, rằng: ‘Ngài tên gì? Là đệ tử của ai?’ Và tán thán phước đức của họ để có thể chiêu cảm được lợi lớn như y phục, mền nệm, đồ ăn thức uống, giường nằm, thuốc men. Hoặc cùng gần gũi vị ấy cũng sẽ được đầy đủ mọi thứ y phục, mền nệm, đồ ăn thức uống, giường nằm, thuốc men. Hoặc lại có Tỳ-kheo-niên thiếu, thấy vị kia đến biết đó là đại đức, đại trí, có thể chiêu cảm được mọi thứ tài lợi như y phục, mền nệm, đồ ăn thức uống, giường nằm, thuốc men, nên vội vàng đứng dậy nghinh đón, cung kính chào hỏi: ‘Quý thay ngài đến đây! Bậc Đại đức, đại trí!’ để có thể chiêu cảm lợi lớn về y phục, mền nệm, đồ ăn thức uống, giường nằm, thuốc men. Này Ca-diếp, những Tỳ-kheo-niên thiếu như vậy, sẽ lâu dài bị đau khổ, phi nghĩa, không có lợi.</p>
 <p class="viet">“Như vậy, Ca-diếp, những Tỳ-kheo đó là tai hoạn của Sa-môn, là sự đắm chìm của phạm hạnh, là chướng ngại lớn, là pháp ác bất thiện, là cái hại của phiền não, trở lại thọ các hữu, chịu khổ báo sanh tử thiêu đốt trong đời vị lai đưa đến sanh, già, bệnh, chết, ưu, bi, khổ, não. Cho nên, Ca-diếp, phải tu học như vầy: Hãy xưng danh tán thán những vị a-luyện-nhã sống ở a-luyện-nhã; xưng danh tán thán vị mặc y phấn tảo khất thực, thiểu dục tri túc, tu hạnh viễn ly, tinh cần phương tiện, chánh niệm, chánh định, chánh trí lậu tận, tự thân tác chứng.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Ma-ha Ca-diếp nghe những gì Phật dạy, hoan hỷ làm lễ ra về.</p>
-<span class="kinh-cite">SA 1140 - T99 0301a21–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1140/vi/tue_sy-thang" target="_blank" rel="noopener">sa1140/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1140 - T99 0301a21–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1140/vi/tue_sy-thang" target="_blank" rel="noopener">sa1140/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1142 - Kinh Nạp Y Nặng (<span class="han">極老</span>)
@@ -164,7 +164,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta muốn thành tựu và an trụ Nhị thiền, Tam thiền, Tứ thiền, hoặc ngày, hoặc đêm, hoặc ngày đêm. Ma-ha Ca-diếp cũng lại như vậy,… cho đến thành tựu và an trụ Tứ thiền, hoặc ngày, hoặc đêm, hoặc ngày đêm.</p>
 <p class="viet">“Ta tùy theo sở dục mà thành tựu và an trụ Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng nhập xứ, thần thông hiện các cảnh giới, có trí thiên nhĩ, tha tâm, túc mạng, trí sanh tử và trí lậu tận, hoặc ngày, hoặc đêm, hoặc ngày đêm. Tỳ-kheo Đại Ca-diếp cũng lại như vậy,… cho đến thành tựu và an trụ trí lậu tận hoặc ngày, hoặc đêm, hoặc ngày đêm.”</p>
 <p class="viet">Sau khi Đức Thế Tôn ở giữa vô số đại chúng, tán thán công đức thắng diệu rộng lớn của Tôn giả Ma-ha Ca-diếp như mình rồi, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1142 - T99 0302a02–b01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1142/vi/tue_sy-thang" target="_blank" rel="noopener">sa1142/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1142 - T99 0302a02–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1142/vi/tue_sy-thang" target="_blank" rel="noopener">sa1142/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lại một lần nữa, như SA1063: người ta đánh giá theo bề ngoài, Phật nhìn vào phẩm chất. Người giản dị nhất trong đám đông có thể là người đáng kính nhất.
@@ -197,7 +197,7 @@ Lại một lần nữa, như SA1063: người ta đánh giá theo bề ngoài, 
 <p class="viet">A-nan đáp:</p>
 <p class="viet">“Đúng vậy, thưa Tôn giả Đại Ca-diếp!”</p>
 <p class="viet">Khi ấy Tôn giả Ma-ha Ca-diếp ở giữa chúng Tỳ-kheo-ni rống lên tiếng rống sư tử.</p>
-<span class="kinh-cite">SA 1143 - T99 0302b03–c12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1143/vi/tue_sy-thang" target="_blank" rel="noopener">sa1143/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1143 - T99 0302b03–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1143/vi/tue_sy-thang" target="_blank" rel="noopener">sa1143/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

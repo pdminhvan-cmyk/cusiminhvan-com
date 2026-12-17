@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Tỳ-kheo, phàm phu ngu si không học, thà dùng lửa đốt cháy que đồng rồi đem thui con mắt của mình, khiến cho nó cháy thiêu, chứ không để nhãn thức chấp vào sắc tướng mà chấp thủ hình dáng tốt đẹp. Vì sao? Vì chấp vào sắc tướng, chấp thủ những hình ảnh tốt đẹp, nên bị rơi vào đường ác, như hòn sắt bị chìm.</p>
-<span class="kinh-cite">SA 241 - T99 0058a08–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 241 - T99 0058a08–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tai, mũi, lưỡi, thân cũng vậy - SA 241 ¶3-6</div><div class="kinh-body">
@@ -47,28 +47,28 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Phàm phu ngu si, không học, thà dùng lưỡi dao bén cắt đứt mũi mình đi, còn hơn là dùng tỷ thức chấp vào mùi mà chấp thủ hương thơm. Vì sao? Vì chấp vào hương mà chấp thủ mùi thơm, thì khi thân hoại mạng chung sẽ rơi vào trong dường ác, như hòn sắt bị chìm.</p>
 <p class="viet">“Phàm phu ngu si, không học, thà dùng lưỡi dao bén cắt đứt lưỡi mình đi, còn hơn là dùng thiệt thức chấp vào vị mà chấp thủ vị ngon. Vì sao? Vì chấp vào vị mà chấp thủ vị ngon, thì khi thân hoại mạng chung sẽ rơi vào trong đường ác, như hòn sắt bị chìm.</p>
 <p class="viet">“Phàm phu ngu si, không học, thà dùng thanh sắt cứng, cây giáo mũi nhọn đâm vào thân thể mình, còn hơn là dùng thân thức chấp vào sự xúc chạm mà chấp thủ cảm giác xúc chạm êm ái. Vì sao? Vì chấp vào sự xúc chạm mà chấp thủ cảm giác xúc chạm êm ái, thì khi thân hoại mạng chung, sẽ rơi vào trong đường ác, như hòn sắt bị chìm.</p>
-<span class="kinh-cite">SA 241 - T99 0058a12–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 241 - T99 0058a12–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ngủ còn hơn khởi giác tưởng - SA 241 ¶7</div><div class="kinh-body">
 <p class="han">「諸比丘！睡眠者是愚癡活、是癡命，無利、無福，然諸比丘寧當睡眠，不於彼色而起覺想；若起覺想者，必生纏縛諍訟，能令多眾起於非義，不能饒益安樂天人。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Thuỵ miên giả thị ngu si hoạt, thị si mạng, vô lợi, vô phúc, nhiên chư Tỳ-kheo ninh đương thuỵ miên, bất ư bỉ sắc nhi khởi giác tưởng; nhược khởi giác tưởng giả, tất sanh triền buộc tránh tụng, năng lệnh đa chúng khởi ư phi nghĩa, bất năng nhiêu ích an lạc thiên nhân.</p>
 <p class="viet">“Này các Tỳ-kheo, ham ngủ là sinh hoạt của người ngu, là mạng sống của người ngu, không lợi, không phước. Nhưng này các Tỳ-kheo, thà nên mê ngủ còn hơn là đối với sắc kia mà khởi lên giác tưởng. Nếu khởi lên giác tưởng ắt sẽ sanh ra triền phược, tranh tụng, có thể khiến cho mọi người đưa đến việc làm phi nghĩa, không mang lại lợi ích và an lạc cho trời người.</p>
-<span class="kinh-cite">SA 241 - T99 0058a25–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 241 - T99 0058a25–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh đệ tử học như vầy - SA 241 ¶8-9</div><div class="kinh-body">
 <p class="han">「彼多聞聖弟子作如是學：『我今寧以熾然鐵槍以貫其目，不以眼識取於色相，墮三惡趣，長夜受苦。我從今日當正思惟：「觀眼無常、有為、心緣生法，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常、有為、心緣生法。」』耳、鼻、舌、身入處當如是學：『寧以鐵槍貫其身體，不以身識取於觸相及隨觸好故，墮三惡道。我從今日當正思惟：「觀身無常、有為、心緣生法，若觸、身識、身觸、身觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常、有為、心緣生法。」』「多聞聖弟子作如是學：『睡眠者是愚癡活、癡命，無果、無利、無福，我當不眠，亦不起覺想，起想者生於纏縛諍訟，令多人非義饒益，不得安樂。』</p>
 <p class="viet">“Đa văn Thánh đệ tử kia nên phải học như vầy: ‘Nay ta thà nung đỏ cây thương bằng sắt đem đâm vào con mắt, còn hơn là dùng nhãn thức để chạy theo sắc tướng thì chắc chắn sẽ bị rơi vào ba đường ác phải chịu khổ lâu dài. Từ hôm nay, ta phải tư duy chân chánh, quán sát mắt là vô thường, hữu vi, là pháp tâm duyên để sanh. Sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng đều là vô thường, hữu vi, là pháp tâm duyên để sanh. Đối với tai, mũi lưỡi, thân nhập xứ, cũng phải học như vậy. Thà dùng cây thương sắt đâm thủng thân mình, còn hơn là đem thân thức chấp vào sự xúc chạm mà chấp thủ cảm giác xúc chạm êm ái, thì sẽ rơi vào ba đường ác. Từ hôm nay, ta phải tư duy đúng, quán sát thân là pháp hữu vi vô thường, tâm duyên sanh. Hoặc xúc, thân thức, thân xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên thân xúc, chúng cũng là vô thường, hữu vi, là pháp tâm duyên để sanh.’</p>
 <p class="viet">“Đa văn Thánh đệ tử nên học như vầy: ‘Ham ngủ là sinh hoạt của người ngu, là mạng sống của người không lợi, không phước. Ta không ham ngủ, cũng không khởi giác tưởng. Nếu khởi giác tưởng thì sẽ sanh ra triền phược, tranh tụng, khiến cho mọi người làm những việc phi nghĩa, không lợi ích, không đem lại an lạc.’</p>
-<span class="kinh-cite">SA 241 - T99 0058a29–b14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 241 - T99 0058a29–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nhàm chán nên giải thoát - SA 241 ¶10</div><div class="kinh-body">
 <p class="han">「多聞聖弟子如是觀者，於眼生厭，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』耳、鼻、舌、身、意亦復如是。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đa văn thánh đệ tử như thị quán giả, ư nhãn sanh yếm, nhược sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, nội giác nhược khổ, nhược lạc, bất khổ bất lạc, bỉ diệc sanh yếm, yếm cố bất lạc, bất lạc cố giải thoát, giải thoát tri kiến: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’ Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị.”</p>
 <p class="viet">“Đa văn Thánh đệ tử quán sát như vậy đối với mắt sanh ra nhàm tởm. Sắc, nhãn thức, nhãn xúc và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, đối với chúng cũng sanh ra nhàm tởm. Do nhàm tởm nên không yêu thích; vì không yêu thích nên được giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
-<span class="kinh-cite">SA 241 - T99 0058b14–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 241 - T99 0058b14–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -77,7 +77,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 241 - T99 0058b19–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 241 - T99 0058b19–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa241/vi/tue_sy-thang" target="_blank" rel="noopener">sa241/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Giống như có người bị lửa đốt cháy đầu và áo, liền khởi ý muốn mãnh liệt, khẩn cấp dập tắt.”</p>
-<span class="kinh-cite">SA 400 - T99 0107b28–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 400 - T99 0107b28–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hãy gác việc đầu và áo - SA 400 ¶3-4</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Chớ nên nói như vậy! Hãy gác qua việc đầu và áo. Đối với bốn Thánh đế phải khởi ý muốn mãnh liệt, tinh tấn, siêng năng tìm phương tiện, tu tập hiện quán. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Nếu chưa được hiện quán, thì phải siêng năng tìm phương tiện, tu tập hiện quán. Vì sao?</p>
 <p class="viet">“Này Tỳ-kheo, vì ở địa ngục, súc sanh, ngạ quỷ, luôn luôn bị thiêu đốt mà các Tỳ-kheo không thấy đó là khổ cùng cực. Nếu như Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế mà chưa được hiện quán, Tỳ-kheo này nên nhẫn chịu khổ, lạc, ưu, bi; đối với bốn Thánh đế lại càng siêng năng tinh tấn tìm phương tiện, tu tập hiện quán, cần nên học như vậy.”</p>
-<span class="kinh-cite">SA 400 - T99 0107b29–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 400 - T99 0107b29–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 400 - T99 0107c09–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 400 - T99 0107c09–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Hãy giác tri về già chết, giác tri về sự tập khởi của già chết, về sự diệt tận của già chết, về con đường đưa đến sự diệt tận của già chết. Như vậy, cho đến giác tri về hành, về sự tập khởi của hành, về sự diệt tận của hành, về con đường đưa đến sự diệt tận của hành.</p>
-<span class="kinh-cite">SA 355 - T99 0099c05–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 355 - T99 0099c05–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giác tri già chết - SA 355 ¶3-6</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là hãy giác tri thế nào về sự tập khởi của già chết? Sanh tập khởi thì già chết tập khởi, như vậy gọi là giác tri về sự tập khởi của già chết.</p>
 <p class="viet">“Thế nào là hãy giác tri thế nào về sự diệt tận của già chết? Sanh diệt đi thì già chết cũng diệt, như vậy gọi là giác tri về sự diệt tận của già chết.</p>
 <p class="viet">“Thế nào là hãy giác tri thế nào về con đường đưa đến sự diệt tận của già chết? Tám Thánh đạo, đó là con đường đưa đến sự diệt tận của già chết, như vậy gọi là giác tri lão về con đường đưa đến sự diệt tận của tử.</p>
-<span class="kinh-cite">SA 355 - T99 0099c07–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 355 - T99 0099c07–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Giác tri hành - SA 355 ¶7-10</div><div class="kinh-body">
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào là hãy giác tri về sự tập khởi của hành? Vô minh tập khởi thì hành tập khởi; như vậy gọi là giác tri về sự tập khởi của hành.</p>
 <p class="viet">“Thế nào là hãy giác tri thế nào về sự diệt tận của hành? Vô minh diệt đi thì hành cũng diệt, như vậy gọi là giác tri về sự diệt tận của hành.</p>
 <p class="viet">“Thế nào là hãy giác tri thế nào về con đường đưa đến sự diệt tận của hành? Tám Thánh đạo, đó là con đường đưa đến sự diệt tận của hành, như vậy gọi là giác tri về con đường đưa đến sự diệt tận của hành.”</p>
-<span class="kinh-cite">SA 355 - T99 0099c07–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 355 - T99 0099c07–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 355 - T99 0099c17–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 355 - T99 0099c17–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa355/vi/tue_sy-thang" target="_blank" rel="noopener">sa355/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

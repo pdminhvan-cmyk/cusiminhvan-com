@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Tôn giả A-nan ở một mình chỗ vắng, trong lúc thiền tịnh nghĩ rằng: ‘Thế Tôn nói ba thọ: lạc thọ, khổ thọ, không khổ không lạc thọ; lại nói những gì thuộc về thọ đều là khổ. Vậy điều này có nghĩa gì?’</p>
 <p class="viet">Suy nghĩ vậy rồi, sau khi từ thiền tịnh tỉnh giấc, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi đứng lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, lúc con một mình ở chỗ vắng, thiền tịnh tư duy rằng: ‘Như lời Thế Tôn nói ba thọ: lạc thọ, khổ thọ, không khổ không lạc thọ; lại nói những gì thuộc về thọ đều là khổ. Vậy điều này có nghĩa gì?”</p>
-<span class="kinh-cite">SA 474 - T99 0121a20–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 474 - T99 0121a20–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vì các hành vô thường - SA 474 ¶4-5</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Ta, vì tất cả hành là vô thường, tất cả hành là pháp biến đổi, nên nói những gì thuộc về thọ đều là khổ. Lại nữa A-nan, Ta, vì các hành tuần tự tịch diệt, vì các hành tuần tự tĩnh chỉ, nên Ta nói tất cả thọ đều là khổ.”</p>
 <p class="viet">A-nan bạch Phật:</p>
 <p class="viet">“Thế Tôn vì các hành tuần tự tịch diệt mà nói, là nghĩa thế nào?”</p>
-<span class="kinh-cite">SA 474 - T99 0121a26–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 474 - T99 0121a26–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Các hành tuần tự tịch diệt, tĩnh chỉ - SA 474 ¶6-9</div><div class="kinh-body">
@@ -63,7 +63,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Khi nhập Sơ thiền, ngôn ngữ tĩnh chỉ. Nhập Nhị thiền thì giác quán tĩnh chỉ. Nhập Tam thiền, tâm hỷ tĩnh chỉ. Nhập Tứ thiền, hơi thở ra vào tĩnh chỉ. Nhập Không nhập xứ, sắc tưởng tĩnh chỉ. Nhập Thức nhập xứ, tưởng không nhập xứ tĩnh chỉ. Nhập Vô sở hữu nhập xứ, tưởng thức nhập xứ tĩnh chỉ. Nhập Phi tưởng phi phi tưởng nhập xứ, tưởng vô sở hữu nhập xứ tĩnh chỉ. Nhập Tưởng thọ diệt, tưởng và thọ tĩnh chỉ. Đó gọi là các hành tuần tự tĩnh chỉ.”</p>
 <p class="viet">A-nan bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, có phải đó gọi là các hành tuần tự tĩnh chỉ?”</p>
-<span class="kinh-cite">SA 474 - T99 0121b02–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 474 - T99 0121b02–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tĩnh chỉ vô thượng - SA 474 ¶10-12</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, những gì là tĩnh chỉ thù thắng, tĩnh chỉ kỳ đặc, tĩnh chỉ tối thượng, tĩnh chỉ vô thượng. Sự tĩnh chỉ như vậy, đối với những sự tĩnh chỉ khác, không có gì hơn được?”</p>
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Đối với tham dục, mà tâm ly nhiễm, giải thoát; với sân nhuế, mà tâm ly nhiễm, giải thoát; đó gọi là tĩnh chỉ thù thắng, tĩnh chỉ kỳ đặc, tĩnh chỉ tối thượng, tĩnh chỉ vô thượng. Sự tĩnh chỉ như vậy, đối với những sự tĩnh chỉ khác, không có gì hơn được.”</p>
-<span class="kinh-cite">SA 474 - T99 0121b17–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 474 - T99 0121b17–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả A-nan nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 474 - T99 0121b24–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 474 - T99 0121b24–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa474/vi/tue_sy-thang" target="_blank" rel="noopener">sa474/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

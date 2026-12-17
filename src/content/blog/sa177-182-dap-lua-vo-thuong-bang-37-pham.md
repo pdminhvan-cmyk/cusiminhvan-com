@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như vô thường, như quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường như vậy. Như tám kinh quán trụ thân trên nội thân, thì tám kinh quán thân trên ngoại thân, tám kinh quán thân trên nội ngoại thân như đã thuyết ở trên.</p>
 <p class="viet">Như hai mươi bốn kinh nói về thân niệm xứ, hai mươi bốn kinh nói về thọ niệm xứ, tâm niệm xứ, pháp niệm xứ cũng thuyết như trên vậy. Như chín mươi hai kinh nói về đoạn trừ vô thường, thì chín mươi kinh nói về nên hiểu biết (tri), nên nhàm chán (thổ), nên dứt trừ (tận), nên dừng nghỉ (chỉ), nên buông xả (xả), nên diệt tận (diệt), nên bặt dứt (một) cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 177 - T99 0046b20–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa177/vi/tue_sy-thang" target="_blank" rel="noopener">sa177/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 177 - T99 0046b20–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa177/vi/tue_sy-thang" target="_blank" rel="noopener">sa177/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA178 - Kinh Đoạn Ác Bất Thiện Pháp (<span class="han">（一七八）</span>)
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh vô thường, quá khứ là vô thường; vị lai là vô thường; hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lại, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường tám kinh cũng nói như trên vậy.</p>
 <p class="viet">Như pháp ác bất thiện đã sanh ra cần được đoạn trừ. Pháp ác bất thiện chưa sanh sẽ khiến không sanh. Pháp thiện chưa sanh sẽ khiến sanh ra và nếu đã sanh rồi, thì sẽ khiến tăng trưởng rộng, khởi lên ý muốn tìm cách nhiếp tâm làm tăng trưởng, trong tám kinh cũng nói như trên vậy.</p>
 <p class="viet">Như ba mươi hai kinh nói về đoạn trừ vô thường, ba mươi hai kinh nói về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng nói đầy đủ như trên vậy.</p>
-<span class="kinh-cite">SA 178 - T99 0046c11–0047a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa178/vi/tue_sy-thang" target="_blank" rel="noopener">sa178/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 178 - T99 0046c11–0047a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa178/vi/tue_sy-thang" target="_blank" rel="noopener">sa178/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA179 - Kinh Dục Định (<span class="han">（一七九）</span>)
@@ -89,7 +89,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường tám kinh cũng nói như trên vậy.</p>
 <p class="viet">Như kinh tu dục định, thì ba mươi hai kinh nói về tinh tấn định, ý định, tư duy định cũng như vậy. Như ba mươi hai kinh nói về nên đoạn trừ, ba mươi hai kinh nói về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng dạy như trên vậy.</p>
-<span class="kinh-cite">SA 179 - T99 0047a03–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa179/vi/tue_sy-thang" target="_blank" rel="noopener">sa179/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 179 - T99 0047a03–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa179/vi/tue_sy-thang" target="_blank" rel="noopener">sa179/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA180 - Kinh Tín Căn (<span class="han">（一八〇）</span>)
@@ -109,7 +109,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh nói về vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường cũng dạy như trên.</p>
 <p class="viet">Như tám kinh nói về tín căn, thì tám kinh nói về tu tinh tấn căn, niệm căn, định căn, tuệ căn cũng dạy như trên vậy.</p>
 <p class="viet">Như bốn mươi kinh nói về nên đoạn trừ, bốn mươi kinh nói về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 180 - T99 0047a20–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa180/vi/tue_sy-thang" target="_blank" rel="noopener">sa180/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 180 - T99 0047a20–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa180/vi/tue_sy-thang" target="_blank" rel="noopener">sa180/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA181 - Kinh Tín Lực (<span class="han">（一八一）</span>)
@@ -129,7 +129,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh dạy về vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường, tám kinh cũng dạy như trên vậy.</p>
 <p class="viet">Như kinh dạy về tín lực, tám kinh dạy về tinh tấn lực, niệm lực, định lực, tuệ lực cũng dạy như trên vậy.</p>
 <p class="viet">Như bốn mươi kinh dạy về đoạn trừ, trong mỗi một kinh của bốn mươi kinh dạy về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng dạy như trên vậy.</p>
-<span class="kinh-cite">SA 181 - T99 0047b07–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa181/vi/tue_sy-thang" target="_blank" rel="noopener">sa181/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 181 - T99 0047b07–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa181/vi/tue_sy-thang" target="_blank" rel="noopener">sa181/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA182 - Kinh Niệm Giác Phần (<span class="han">（一八二）</span>)
@@ -148,7 +148,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như kinh thuyết về vô thường, quá khứ là vô thường, vị lai là vô thường, hiện tại là vô thường; quá khứ, vị lai là vô thường; quá khứ, hiện tại là vô thường; vị lai, hiện tại là vô thường; quá khứ, vị lai, hiện tại là vô thường, tám kinh cũng dạy như trên vậy.</p>
 <p class="viet">Như tám kinh thuyết về niệm giác phần, trong mỗi một kinh của tám kinh thuyết về trạch pháp giác phần, tinh tấn giác phần, hỷ giác phần, trừ giác phần, xả giác phần, định giác phần cũng thuyết như trên vậy.</p>
 <p class="viet">Như năm mươi sáu kinh dạy về nên đoạn trừ, trong mỗi một kinh của năm mươi sáu kinh thuyết về nên hiểu biết, nên nhàm chán, nên dứt trừ, nên dừng nghỉ, nên buông xả, nên diệt tận, nên dứt bặt cũng thuyết như trên vậy.</p>
-<span class="kinh-cite">SA 182 - T99 0047b24–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa182/vi/tue_sy-thang" target="_blank" rel="noopener">sa182/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 182 - T99 0047b24–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa182/vi/tue_sy-thang" target="_blank" rel="noopener">sa182/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Sáu kinh như sáu cái gàu múc nước khác nhau cho cùng một đám cháy. Tùy căn cơ, người tu có thể bắt đầu từ niệm, từ tinh cần hay từ niềm tin.

@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nước Lại-tra-bàn-đề,<br>Có các khách buôn bán;<br>Giàu có nhiều của cải,<br>Tranh nhau mong làm giàu.</p>
 <p class="viet">Tìm cách cầu tài lợi,<br>Như đốt lửa cháy bùng;<br>Tâm tranh thắng như thế,<br>Dục tham luôn dong ruổi.</p>
 <p class="viet">Thế nào nên dứt tham,<br>Hết cần cầu thế gian.</p>
-<span class="kinh-cite">SA 589 - T99 0156b15–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 589 - T99 0156b15–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ái tận dứt tìm cầu - SA 589 ¶5-6</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thế Tôn nói kệ đáp:</p>
 <p class="viet">Bỏ tục sống không nhà,<br>Vợ con cùng tiền của;<br>Lìa dục, tham, sân, si,<br>La-hán sạch các lậu.</p>
 <p class="viet">Chánh trí tâm giải thoát,<br>Ái tận dứt phương tiện.</p>
-<span class="kinh-cite">SA 589 - T99 0156b22–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 589 - T99 0156b22–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ khen Bát-niết-bàn - SA 589 ¶7</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử phục thuyết kệ ngôn: “Cửu kiến Bà-la-môn, đãi đắc bát-niết-bàn,<br>Nhất thiết bố dĩ quá, vĩnh siêu thế ân ái.”</p>
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
-<span class="kinh-cite">SA 589 - T99 0156b26–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 589 - T99 0156b26–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，彼天子聞佛所說，歡喜隨喜，稽首佛足，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉ thiên tử văn Phật sở thuyết, hoan hỷ tùy hỷ, kê thủ Phật túc, tức một bất hiện.</p>
 <p class="viet">Thiên tử kia nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 589 - T99 0156b29–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 589 - T99 0156b29–c02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa589/vi/tue_sy-thang" target="_blank" rel="noopener">sa589/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

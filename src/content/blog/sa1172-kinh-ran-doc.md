@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cù-sư-la, tại nước Câu-diệm-di. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thí như có bốn con rắn hổ hung ác, độc nghiệt, đựng trong một cái tráp. Bấy giờ có một người thông minh, không ngu si, có trí tuệ, tìm lạc, nhàm khổ, cầu sống chán chết. Khi ấy, có một người kia nói với người này rằng: ‘Nay, anh giữ cái tráp đựng rắn độc này. Hãy lau chùi, tắm rửa cho chúng; gần gũi, cho chúng ăn. Thỉnh thoảng, cho chúng ra, vào. Nếu bốn con rắn này thoát ra, thì rất có hại, hoặc có thể cắn chết, hoặc gần chết. Bạn hãy coi chừng.’</p>
 <p class="viet">“Bấy giờ, người này sợ hãi bỏ chạy. Bỗng có năm kẻ oán thù cầm đao rượt theo muốn bắt giết: ‘Này bạn, hãy đề phòng.’ Trong lúc anh đang sợ bốn con rắn độc và năm kẻ oán thù hoa đao nên ruổi chạy, thì người kia lại nói: ‘Này bạn, bên trong còn có sáu tên giặc đang đuổi theo rình rập anh. Nếu bắt được, chúng nó sẽ giết. Anh nên đề phòng.’</p>
-<span class="kinh-cite">SA 1172 - T99 0313b15–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1172 - T99 0313b15–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Sáu tên giặc và xóm vắng - SA 1172 ¶4-5</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhân phục ngữ ngôn: ‘Sĩ phu! Nội hữu lục tặc, tùy trục tứ nhữ, đắc tiện đương sát, nhữ đương phòng hộ.’ Nhĩ thời, sĩ phu uý tứ độc xà, ngũ bạt đao oán cập nội lục tặc, khủng bố trì tẩu, hoàn nhập không thôn, kiến bỉ không xá, nguy hủ hủ huỷ, hữu chư ác vật, tróc giai nguy thuý, vô hữu kiên cố. “Nhân phục ngữ ngôn: ‘Sĩ phu! Thị không tụ lạc đương hữu quần tặc, lai tất yểm hại nhữ.’ Nhĩ thời, sĩ phu uý tứ độc xà, ngũ bạt đao tặc, nội lục ác tặc, không thôn quần tặc, nhi phục trì tẩu. Hốt nhĩ đạo lộ lâm nhất đại hà, kỳ thủy tuấn cấp, đãn kiến thử ngạn hữu chư bố uý, nhi kiến bỉ ngạn an ẩn khoái lạc, thanh lương vô uý, vô kiều thuyền khả độ đắc chí bỉ ngạn, tác thị tư duy: ‘Ngã thủ chư thảo mộc, buộc thúc thành phạt, thủ túc phương tiện, độ chí bỉ ngạn.’ Tác thị niệm dĩ, tức thiệp thảo mộc, y ư ngạn bàng, buộc thúc thành phạt, thủ túc phương tiện, tiệt lưu hoành độ.</p>
 <p class="viet">“Bấy giờ, người này vì sợ bốn con rắn độc, năm kẻ oán thù cầm dao, với sáu tên giặc ở bên trong, nên kinh hãi bỏ chạy, lại trở vào trong xóm vắng. Thấy một căn nhà trống mục nát nguy hoại kia, với những đồ vật xấu ác, dòn tan, dễ vỡ, không có gì chắc thật. Người kia lại nói: ‘Này bạn, thôn xóm vắng vẻ này sẽ có bọn giặc đến. Chúng sẽ hại anh.’</p>
 <p class="viet">“Khi ấy, người này vì sợ bốn con rắn độc, năm tên giặc hoa đao, sáu tên giặc dữ bên trong và một đám giặc trong xóm vắng, nên anh tiếp tục chạy. Chợt gặp một con sông lớn chắn ngang đường, dòng nước sâu đang chảy siết, chỉ thấy bờ bên này có nhiều sự sợ hãi, còn thấy bờ bên kia an ổn khoái lạc, mát mẻ, không có sợ hãi. Nhưng không có cầu, thuyền để đưa qua được đến bờ kia. Anh ta tự nghĩ: ‘Ta hãy lấy cây cỏ kết thành một chiếc bè, dùng tay chân làm phương tiện vượt qua bên kia sông.’ Nghĩ như vậy rồi, liền thâu thập cây cỏ, tại cạnh bờ sông kết lại thành chiếc bè, dùng tay chân làm phương tiện cắt dòng sang ngang. Như vậy, người này thoát khỏi bốn con rắn độc, năm kẻ oán thù hoa đao, sáu tên giặc ác bên trong và lại thoát được bọn giặc nơi xóm vắng; vượt qua khỏi dòng sâu, bỏ lại mọi sự sợ hãi ở bờ bên này, đến được bờ bên kia, an ổn, khoái lạc.</p>
-<span class="kinh-cite">SA 1172 - T99 0313b23–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1172 - T99 0313b23–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật giải nghĩa ví dụ - SA 1172 ¶6-12</div><div class="kinh-body">
@@ -59,14 +59,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Dòng nước xiết dụ cho bốn lưu: dục lưu, hữu lưu, kiến lưu và vô minh lưu.</p>
 <p class="viet">“Con sông dụ cho ba ái: dục ái, sắc ái và vô sắc ái.</p>
 <p class="viet">“Bờ bên này nhiều sợ hãi dụ cho hữu thân. Bờ bên kia mát mẻ, an lạc dụ cho Vô dư Niết-bàn. Chiếc bè dụ cho Bát chánh đạo. Dùng tay chân làm phương tiện cắt dòng sang sông dụ cho tinh tấn dõng mãnh đến bờ kia. Trụ xứ của Bà-la-môn dụ cho Như Lai, Ứng Cúng, Đẳng Chánh Giác.</p>
-<span class="kinh-cite">SA 1172 - T99 0313c06–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1172 - T99 0313c06–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ta đã làm xong, các ông hãy làm - SA 1172 ¶13</div><div class="kinh-body">
 <p class="han">「如是，比丘！大師慈悲安慰弟子，為其所作；我今已作，汝今亦當作其所作，於空閑樹下，房舍清淨，敷草為座，露地、塚間，遠離邊坐，精勤禪思，慎莫放逸，令後悔恨！此則是我教授之法。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, Tỳ-kheo! Đại sư từ bi an ủy đệ tử, vi kỳ sở tác; ngã kim dĩ tác, nhữ kim diệc đương tác kỳ sở tác, ư không nhàn thụ hạ, phòng xá thanh tịnh, phu thảo vi tọa, lộ địa, trủng gian, viễn ly biên tọa, tinh cần thiền tư, thận mạc phóng dật, lệnh hậu hối hận! Thử tắc thị ngã giáo thụ chi pháp.”</p>
 <p class="viet">“Như vậy, các Tỳ-kheo, Đại Sư từ bi, an ủi đệ tử. Những gì cần làm Ta đã làm xong. Nay các ông cũng phải nên làm những gì cần làm. Hoặc dưới bóng cây vắng vẻ, hay nơi phòng xá thanh tịnh, trải cỏ làm tòa, hoặc chỗ đất trống hay gò mả, xa lìa tất cả, tinh cần thiền tư, cẩn thận chớ buông lung mà sau này hối hận. Đây là giáo giới của Ta.”</p>
-<span class="kinh-cite">SA 1172 - T99 0313c25–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1172 - T99 0313c25–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行！</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành!</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1172 - T99 0313c29–0314a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1172 - T99 0313c29–0314a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1172/vi/tue_sy-thang" target="_blank" rel="noopener">sa1172/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

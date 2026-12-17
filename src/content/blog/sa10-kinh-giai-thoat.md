@@ -26,7 +26,7 @@ Kinh số 10 thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (Taish�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 10 - T99 0002a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 10 - T99 0002a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Quán năm uẩn: chân thật chánh quán
@@ -36,7 +36,7 @@ Kinh số 10 thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (Taish�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Sắc vô thường, vô thường tức khổ, khổ tức phi ngã, phi ngã giả tức phi ngã sở. Như thị quán giả, danh chân thực quán. Như thị thọ, tưởng, hành, thức vô thường, vô thường tức khổ, khổ tức phi ngã, phi ngã giả tức phi ngã sở. Như thị quán giả, danh chân thực quán.</p>
 <p class="viet">“Sắc là vô thường. Vô thường tức là khổ. Khổ tức là chẳng phải ta. Cái gì chẳng phải ta thì cũng chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
 <p class="viet">“Cũng vậy, thọ, tưởng, hành, thức là vô thường. Vô thường tức là khổ. Khổ tức chẳng phải ta. Chẳng phải ta tức chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
-<span class="kinh-cite">SA 10 - T99 0002a13–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 10 - T99 0002a13–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thoát khỏi năm uẩn và khổ đau
@@ -45,7 +45,7 @@ Kinh số 10 thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (Taish�
 <p class="han">「聖弟子！如是觀者，於色解脫，於受、想、行、識解脫。我說是等解脫於生、老、病、死、憂、悲、苦、惱。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thánh đệ tử! Như thị quán giả, ư sắc giải thoát, ư thọ, tưởng, hành, thức giải thoát. Ngã thuyết thị đẳng giải thoát ư sanh, lão, bệnh, tử, ưu, bi, khổ, não.”</p>
 <p class="viet">“Thánh đệ tử quán sát như vậy giải thoát khỏi sắc, giải thoát khỏi thọ, tưởng, hành, thức. Ta nói, đó cũng là sự giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.”</p>
-<span class="kinh-cite">SA 10 - T99 0002a17–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 10 - T99 0002a17–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -54,7 +54,7 @@ Kinh số 10 thuộc quyển 1 [Tạp A-hàm](/blog/category/kinh-dien/) (Taish�
 <p class="han">時，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 10 - T99 0002a19–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 10 - T99 0002a19–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

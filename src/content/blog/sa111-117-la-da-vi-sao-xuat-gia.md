@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hay thay câu hỏi của ông! Ta sẽ vì ông mà nói. Nói hữu lưu, tức là, những kẻ phàm phu ngu si, không học, không biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Vì không biết như thật nên, đối với sắc lại ái lạc, tán thán, chấp chặt, đắm nhiễm. Do duyên ái lạc sắc nên có thủ; duyên thủ nên có hữu; duyên hữu nên có sanh; duyên sanh nên có già, bệnh, chết, ưu, bi, khổ, não tăng trưởng; như vậy là tập khởi của thuần một khối khổ lớn. Đối với thọ, tưởng, hành, thức lại cũng như vậy. Đó gọi là hữu lưu.</p>
 <p class="viet">“Đa văn Thánh đệ tử biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Do biết như thật nên, đối với sắc kia không khởi ái lạc, tán thán, chấp chặt, đắm nhiễm. Vì không ái lạc, tán thán, chấp chặt, đắm nhiễm nên, sắc ái diệt; do ái diệt nên thủ diệt; do thủ diệt nên hữu diệt; do hữu diệt nên sanh diệt; do sanh diệt nên già, bệnh, chết, ưu, bi, khổ, não thuần một tụ khổ lớn như vậy diệt. Đối với thọ, tưởng, hành, thức lại cũng như vậy. Đó gọi là những lời dạy của Như Lai về hữu lưu và hữu lưu diệt.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 111 - T99 0037c06–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa111/vi/tue_sy-thang" target="_blank" rel="noopener">sa111/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 111 - T99 0037c06–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa111/vi/tue_sy-thang" target="_blank" rel="noopener">sa111/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA113 - Kinh Đoạn Sắc Khổ (<span class="han">斷色苦</span>)
@@ -70,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những gì thầy nói đều là lời thật, không hủy báng Như Lai, nói như lời dạy của Ta, nói như pháp, nói pháp và thứ pháp. Vì sao? Này La-đà, vì sắc là khổ, vì muốn dứt cái khổ này nên xuất gia tu phạm hạnh; và đối với thọ, tưởng, hành, thức là khổ, vì muốn dứt những cái khổ này nên xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 113 - T99 0038a05–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa113/vi/tue_sy-thang" target="_blank" rel="noopener">sa113/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 113 - T99 0038a05–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa113/vi/tue_sy-thang" target="_blank" rel="noopener">sa113/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nỗi lo của La-đà rất đáng học: sau khi trả lời, ông tự hỏi mình có nói đúng lời Phật không, rồi đến hỏi lại. Khiêm tốn kiểm chứng hiểu biết của mình là thái độ đúng.
@@ -92,7 +92,7 @@ Nỗi lo của La-đà rất đáng học: sau khi trả lời, ông tự hỏi 
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những lời ngươi nói là chân thật, không hủy báng Như Lai, không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc, nói như thuyết, nói như pháp, nói theo thuận thứ của pháp. Vì sao? Này La-đà, sắc là ưu, bi, khổ, não. Vì muốn dứt hết nó nên theo Như Lai xuất gia tu phạm hạnh. Thọ, tưởng, hành, thức là ưu, bi, khổ, não vì muốn dứt hết chúng nên theo Như Lai xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 115 - T99 0038b17–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa115/vi/tue_sy-thang" target="_blank" rel="noopener">sa115/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 115 - T99 0038b17–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa115/vi/tue_sy-thang" target="_blank" rel="noopener">sa115/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA116 - Kinh Ngã Ngã Sở (<span class="han">我我所</span>)
@@ -112,7 +112,7 @@ Nỗi lo của La-đà rất đáng học: sau khi trả lời, ông tự hỏi 
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những lời ngươi nói là chân thật, không hủy báng Như Lai, không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc, nói như thuyết, nói như pháp, nói theo thuận thứ của pháp. Vì sao? Ở nơi sắc thấy là ngã, ngã sở, ngã mạn, các kết sử trói buộc, vì muốn dứt bỏ chúng, ly dục, diệt, tịch tĩnh. Ở nơi thọ, tưởng, hành, thức thấy là ngã, ngã sở, ngã mạn, các kết sử trói buộc, muốn dứt bỏ chúng, ly dục, diệt, tịch tĩnh, nên theo Thế Tôn xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 116 - T99 0038c08–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa116/vi/tue_sy-thang" target="_blank" rel="noopener">sa116/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 116 - T99 0038c08–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa116/vi/tue_sy-thang" target="_blank" rel="noopener">sa116/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA117 - Kinh Hữu Lậu Chướng Ngại (<span class="han">有漏障閡</span>)
@@ -131,7 +131,7 @@ Nỗi lo của La-đà rất đáng học: sau khi trả lời, ông tự hỏi 
 <p class="viet">Phật bảo La-đà:</p>
 <p class="viet">“Những lời ngươi nói là chân thật, không hủy báng Như Lai, không khiến cho người khác đến nạn vấn, chỉ trích dồn vào chỗ bế tắc, nói như thuyết, nói như pháp, nói theo thuận thứ của pháp. Vì sao? Vì sắc hữu lậu, chướng ngại, bức xúc, sầu lo; vì để dứt bỏ chúng, ly dục, diệt, tịch tĩnh; thọ, tưởng, hành, thức hữu lậu, chướng ngại bức xúc, sầu lo; vì để dứt bỏ chúng, ly dục, diệt, tịch tĩnh nên theo Như Lai xuất gia tu phạm hạnh.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 117 - T99 0038c28–0039a15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa117/vi/tue_sy-thang" target="_blank" rel="noopener">sa117/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 117 - T99 0038c28–0039a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa117/vi/tue_sy-thang" target="_blank" rel="noopener">sa117/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

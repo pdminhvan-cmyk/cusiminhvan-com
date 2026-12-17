@@ -38,21 +38,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại xóm Điều ngưu, Câu-lưu-sưu. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nay Ta sẽ thuyết pháp, thuyết nghĩa về pháp duyên khởi, các ông hãy lắng nghe, suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
-<span class="kinh-cite">SA 298 - T99 0085a12–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 298 - T99 0085a12–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp thuyết: cái này có nên cái kia có - SA 298 ¶3</div><div class="kinh-body">
 <p class="han">「云何緣起法法說？謂此有故彼有，此起故彼起，謂緣無明行，乃至純大苦聚集，是名緣起法法說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà duyên khởi pháp pháp thuyết? Vị thử hữu cố bỉ hữu, thử khởi cố bỉ khởi, vị duyên vô minh hạnh, nãi chí thuần đại khổ tụ tập, thị danh duyên khởi pháp pháp thuyết.</p>
 <p class="viet">“Thế nào là thuyết pháp về pháp duyên khởi? Cái này có nên cái kia có, cái này khởi nên cái kia khởi. Tức là do duyên vô minh nên có hành… cho đến thuần một khối khổ lớn. Đó gọi là pháp thuyết về pháp duyên khởi.</p>
-<span class="kinh-cite">SA 298 - T99 0085a13–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 298 - T99 0085a13–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nghĩa thuyết: thế nào là vô minh - SA 298 ¶4</div><div class="kinh-body">
 <p class="han">「云何義說？謂緣無明行者。彼云何無明？若不知前際、不知後際、不知前後際，不知於內、不知於外、不知內外，不知業、不知報、不知業報，不知佛、不知法、不知僧，不知苦、不知集、不知滅、不知道，不知因、不知因所起法，不知善不善、有罪無罪、習不習、若劣若勝、染污清淨，分別緣起，皆悉不知；於六觸入處，不如實覺知，於彼彼不知、不見、無無間等、癡闇、無明、大冥，是名無明。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà nghĩa thuyết? Vị duyên vô minh hạnh giả. Bỉ vân hà vô minh? Nhược bất tri tiền tế, bất tri hậu tế, bất tri tiền hậu tế, bất tri ư nội, bất tri ư ngoại, bất tri nội ngoại, bất tri nghiệp, bất tri báo, bất tri nghiệp báo, bất tri Phật, bất tri pháp, bất tri tăng, bất tri khổ, bất tri tập, bất tri diệt, bất tri đạo, bất tri nhân, bất tri nhân sở khởi pháp, bất tri thiện bất thiện, hữu tội vô tội, tập bất tập, nhược liệt nhược thắng, nhiễm ô thanh tịnh, phân biệt duyên khởi, giai tất bất tri; ư lục xúc nhập xử, bất như thực giác tri, ư bỉ bỉ bất tri, bất kiến, vô vô gian đẳng, si ám, vô minh, đại minh, thị danh vô minh.</p>
 <p class="viet">“Thế nào là thuyết nghĩa? Tức là, duyên vô minh nên có hành. Thế nào là vô minh? Nếu chẳng biết tiền tế, chẳng biết hậu tế, chẳng biết cả tiền hậu tế; chẳng biết trong, chẳng biết ngoài, chẳng biết cả trong lẫn ngoài; chẳng biết nghiệp, chẳng biết báo, chẳng biết nghiệp báo; chẳng biết Phật, chẳng biết Pháp, chẳng biết Tăng; chẳng biết Khổ, chẳng biết Tập, chẳng biết Diệt, chẳng biết Đạo; chẳng biết nhân, chẳng biết pháp sanh khởi bởi nhân; chẳng biết thiện, bất thiện, có tội, không tội, tập, không tập; hoặc kém, hoặc hơn; nhiễm ô, hoặc thanh tịnh; phân biệt duyên khởi, tất cả đều chẳng biết; đối với sáu xúc nhập xứ không giác tri như thật, đối với các pháp này không thấy không biết, không hiện quán, bị si ám, không có minh, tối mù mịt, đó gọi là vô minh.</p>
-<span class="kinh-cite">SA 298 - T99 0085a16–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 298 - T99 0085a16–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Từ hành đến già chết - SA 298 ¶5-15</div><div class="kinh-body">
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Duyên vào thủ nên có hữu. Thế nào là hữu? Ba hữu: dục hữu, sắc hữu, vô sắc hữu.</p>
 <p class="viet">“Duyên hữu nên có sanh. Thế nào là sanh? Nếu mỗi mỗi chúng sanh kia nơi mỗi mỗi chủng loại thân kia, siêu việt, hòa hợp, xuất sanh, được ấm, được giới, được nhập xứ, được mệnh căn. Đó gọi là sanh.</p>
 <p class="viet">“Duyên sanh nên có già chết. Thế nào là già? Như tóc bạc đầu hói, da nhăn, các căn suy sụp, tay chân yếu ớt, lưng còm, đầu cúi, rên rỉ, hơi thở ngắn, mệt nhọc, chống gậy đi, thân thể đen sạm, tay chân nổ ban đốm, lú lẫn, làm việc gì cũng khó khăn, kém cỏi. Đó gọi là già. Thế nào là chết? Là mỗi mỗi chúng sanh kia nơi mỗi mỗi chủng loại thân kia chết đi, tuổi thọ chấm dứt, thân hoại, đổi dời, hơi ấm lìa thân, mệnh sống kết thúc, là đã đến lúc từ bỏ cái ấm thân. Đó gọi là chết. Chết này cùng già đã nói trước, gọi chung là già chết. Đó là thuyết nghĩa duyên khởi.”</p>
-<span class="kinh-cite">SA 298 - T99 0085a25–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 298 - T99 0085a25–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 298 - T99 0085b19–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 298 - T99 0085b19–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa298/vi/tue_sy-thang" target="_blank" rel="noopener">sa298/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

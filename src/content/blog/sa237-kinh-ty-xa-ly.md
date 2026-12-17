@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại giảng đường Trùng các, bên cạnh ao Di hầu tại Tỳ-da-ly. Bấy giờ có gia chủ tên là Úc-cù-lũ đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Vì sao có Tỳ-kheo nhập Niết-bàn ngay trong đời này và có Tỳ-kheo không nhập Niết-bàn ngay trong đời này?”</p>
-<span class="kinh-cite">SA 237 - T99 0057b29–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa237/vi/tue_sy-thang" target="_blank" rel="noopener">sa237/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 237 - T99 0057b29–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa237/vi/tue_sy-thang" target="_blank" rel="noopener">sa237/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ái nhiễm thì bị trói buộc - SA 237 ¶3</div><div class="kinh-body">
 <p class="han">佛告長者：「若有比丘眼識於色，愛念染著，以愛念染著故，常依於識；為彼縛故，若彼取故，不得見法般涅槃。耳、鼻、舌、身、意識法亦復如是。</p>
 <p class="viet">Phật bảo gia chủ:</p>
 <p class="viet">“Nếu Tỳ-kheo nào, đối với sắc được nhận thức bởi mắt mà có ái niệm, đắm nhiễm; do ái niệm, đắm nhiễm, thường y trên thức và bị nó trói buộc, bị nó giữ chặt, nên không thể nhập Niết-bàn ngay trong đời hiện tại. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.</p>
-<span class="kinh-cite">SA 237 - T99 0057c03–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa237/vi/tue_sy-thang" target="_blank" rel="noopener">sa237/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 237 - T99 0057c03–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa237/vi/tue_sy-thang" target="_blank" rel="noopener">sa237/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Không ái nhiễm thì nhập Niết-bàn hiện tại - SA 237 ¶4-6</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Tỳ-kheo nào, đối với sắc được nhận thức bởi mắt mà không ái niệm, đắm nhiễm; vì không có ái niệm, đắm nhiễm nên không y trên thức. Vì không bị xúc, không bị dính mắc, không bị chấp thủ, nên các Tỳ-kheo này nhập Niết-bàn ngay trong đời hiện tại. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
 <p class="viet">“Cho nên, này gia chủ, có Tỳ-kheo nhập Niết-bàn ngay trong đời này và có Tỳ-kheo không nhập Niết-bàn ngay trong đời này.”</p>
 <p class="viet">Như kinh Gia chủ hỏi, kinh A-nan hỏi và kinh Phật vì các Tỳ-kheo mà nói, cũng dạy như trên vậy.</p>
-<span class="kinh-cite">SA 237 - T99 0057c06–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa237/vi/tue_sy-thang" target="_blank" rel="noopener">sa237/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 237 - T99 0057c06–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa237/vi/tue_sy-thang" target="_blank" rel="noopener">sa237/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

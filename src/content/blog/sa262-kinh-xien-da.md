@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, số đông Tỳ-kheo Thượng tọa, trú ở Tiên nhân đọa xứ, trong vườn Lộc dã, nước Ba-la-nại. Phật vào Niết-bàn không bao lâu.</p>
 <p class="viet">Bấy giờ, vào sáng sớm, trưởng lão Xiển-đà đắp y mang bát vào thành Ba-la-nại khất thực. Ăn xong, thu dọn y bát, rửa chân, rồi cầm chìa khóa cửa, đi từ rừng này đến rừng khác, từ phòng này đến phòng khác, từ chỗ kinh hành này đến chỗ kinh hành khác, chỗ nào cũng yêu cầu các Tỳ-kheo:</p>
 <p class="viet">“Xin chỉ dạy tôi, nói pháp cho tôi, để cho tôi biết pháp, thấy pháp và tôi sẽ biết như pháp và quán như pháp.”</p>
-<span class="kinh-cite">SA 262 - T99 0066b07–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0066b07–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Biết vô thường, vô ngã mà vẫn sợ - SA 262 ¶4-7</div><div class="kinh-body">
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Xiển-đà lại thưa:</p>
 <p class="viet">“Nhưng tôi không thích nghe tất cả các hành đều không tịch, bất khả đắc, ly dục, ái tận, Niết-bàn. Ở trong đó làm sao có ngã mà nói là biết như vậy, thấy như vậy, đó gọi là thấy pháp?”</p>
 <p class="viet">Lần thứ hai, lần thứ ba cũng thưa như vậy. Xiển-đà lại thưa:</p>
-<span class="kinh-cite">SA 262 - T99 0066b12–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0066b12–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tìm đến Tôn giả A-nan - SA 262 ¶8-12</div><div class="kinh-body">
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Xiển-đà thưa Tôn giả A-nan:</p>
 <p class="viet">“Một thời, các Tỳ-kheo Thượng tọa, trú ở Tiên nhân đọa xứ, trong vườn Lộc dã, nước Ba-la-nại. Bấy giờ, vào sáng sớm, tôi đắp y mang bát vào thành Ba-la-nại khất thực. Ăn xong, thu dọn y bát, rửa chân, rồi cầm chìa khóa cửa, đi từ rừng này đến rừng khác, từ phòng này đến phòng khác, từ chỗ kinh hành này đến chỗ kinh hành khác, chỗ nào cũng yêu cầu các Tỳ-kheo: ‘Xin chỉ dạy tôi, nói pháp cho tôi, để cho tôi biết pháp, thấy pháp và tôi sẽ biết như pháp và quán như pháp.’ Khi ấy, các Tỳ-kheo nói pháp cho tôi rằng: ‘Sắc là vô thường. Thọ, tưởng, hành, thức là vô thường. Tất cả các hành đều vô thường. Tất cả các pháp đều vô ngã. Niết-bàn tịch diệt.’ Tôi bấy giờ thưa các Tỳ-kheo: ‘Tôi đã biết sắc là vô thường. Thọ, tưởng, hành, thức là vô thường. Tất cả các hành đều vô thường. Tất cả các pháp đều vô ngã. Niết-bàn tịch diệt. Nhưng tôi không thích nghe tất cả các hành đều không tịch, bất khả đắc, ly dục, ái tận, Niết-bàn. Ở trong đó làm sao có ngã mà nói là biết như vậy, thấy như vậy, đó gọi là thấy pháp?’ Rồi suy nghĩ như vầy: ‘Ở đây, vị nào có khả năng nói pháp cho tôi, khiến tôi biết pháp, thấy pháp?’ Tôi lại nghĩ: ‘Tôn giả A-nan, hiẹân nay đang ở trong vườn Cù-sư-la nước Câu-diệm-di, đã từng cúng dường gần gũi Đức Thế Tôn và được Phật khen ngợi; những bậc Phạm hạnh tất cả đều biết rõ. Tôn giả ắt có thể vì ta mà nói pháp, khiến cho ta biết pháp, thấy pháp.’</p>
 <p class="viet">“Lành thay, Tôn giả A-nan, nay hãy nói pháp cho tôi, khiến tôi biết pháp, thấy pháp.”</p>
-<span class="kinh-cite">SA 262 - T99 0066b19–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0066b19–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan khen sự không che giấu - SA 262 ¶13-14</div><div class="kinh-body">
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Tôn giả A-nan nói với Xiển-đà:</p>
 <p class="viet">“Lành thay! Xiển-đà, tôi rất hoan hỷ. Tôi chúc mừng Nhân giả, có thể đối trước người phạm hạnh không che giấu, phá bỏ gai nhọn giả dối. Này Xiển-đà, kẻ phàm phu ngu si không có thể hiểu sắc là vô thường; thọ, tưởng, hành, thức cũng là vô thường; tất cả các hành đều là vô thường, tất cả các pháp đều là vô ngã, Niết-bàn là tịch diệt. Nay ngươi có thể nhận lãnh pháp vi diệu hơn hết này. Thầy hãy lắng nghe. Tôi sẽ vì ngươi mà nói.”</p>
 <p class="viet">Lúc này, Xiển-đà tự nghĩ: “Nay ta rất vui mừng, có được cái tâm thù thắng vi diệu, được tâm phấn khởi hoan hỷ. Nay ta có thể nhận lãnh được pháp vi diệu thù thắng này.”</p>
-<span class="kinh-cite">SA 262 - T99 0066c18–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0066c18–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan dẫn lời Phật dạy Ca-chiên-diên - SA 262 ¶15</div><div class="kinh-body">
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, A-nan ngữ xiển đà ngôn: “Ngã thân tòng Phật văn, giáo ma ha ca chiên diên ngôn: ‘Thế nhân điên đảo y ư nhị biên, nhược hữu, nhược vô, thế nhân thủ chư cảnh giới, tâm tiện kế trước. Ca chiên diên! Nhược bất thọ, bất thủ, bất trú, bất kế ư ngã, thử khổ sanh thời sanh, diệt thời diệt. Ca chiên diên! Ư thử bất nghi, bất hoặc, bất do ư tha nhi năng tự tri, thị danh chánh kiến, Như Lai sở thuyết. Sở dĩ giả hà? Ca chiên diên! Như thực chánh quán thế gian tập giả, tắc bất sanh thế gian vô kiến, như thực chánh quán thế gian diệt, tắc bất sanh thế gian hữu kiến. Ca chiên diên! Như Lai ly ư nhị biên, thuyết ư trung đạo, sở vị thử hữu cố bỉ hữu, thử sanh cố bỉ sanh, vị duyên vô minh hữu hành, nãi chí sanh, lão, bệnh, tử, ưu, bi, não, khổ tập; sở vị thử vô cố bỉ vô, thử diệt cố bỉ diệt, vị vô minh diệt tắc hành diệt, nãi chí sanh, lão, bệnh, tử, ưu, bi, não, khổ diệt.’”</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan nói với Xiển-đà:</p>
 <p class="viet">“Chính tôi đã từng trực tiếp nghe từ Đức Phật dạy Tôn giả Ma-ha Ca-chiên-diên: ‘Người đời điên đảo nương chấp vào hai bên: hoặc là hữu, hoặc là vô. Người đời thủ các cảnh giới, tâm liền phân biệt chấp trước. Này Ca-chiên-diên, nếu không thọ, không thủ, không trụ, không phân biệt chấp trước ngã; khổ này khi sanh thì sanh, khi diệt thì diệt. Này Ca-chiên-diên, đối với điều đó không nghi ngờ, không mê hoặc, không do ai khác mà tự mình biết, đó gọi là chánh kiến mà Đức Như Lai đã giảng nói. Vì sao? Này Ca-chiên-diên, vì nếu quán sát như thật về sự tập khởi của thế gian, sẽ không sanh ra kiến chấp thế gian là vô. Quán sát như thật về sự diệt tận của thế gian, sẽ không sanh ra kiến chấp thế gian là hữu. Này Ca-chiên-diên, Như Lai đã xa lìa hai bên, thuyết ở Trung đạo, rằng: cái này có nên cái kia có, cái này sanh nên cái kia sanh; nghĩa là duyên vô minh nên có hành và, cho đến sự tập khởi của sanh, già, bệnh, chết, ưu, bi, khổ, não. Và rằng, cái này không nên cái kia không, cái này diệt nên cái kia diệt; có nghĩa là vô minh diệt thì hành diệt, cho đến sự diệt tận của sanh, già, bệnh, chết, ưu, bi, khổ, não.’”</p>
-<span class="kinh-cite">SA 262 - T99 0066c25–0067a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0066c25–0067a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Xiển-đà được pháp nhãn thanh tịnh - SA 262 ¶16-18</div><div class="kinh-body">
@@ -89,7 +89,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Cần phải như vậy, bậc trí tuệ Phạm hạnh, thiện tri thức, như vậy giáo thọ, giáo giới, nói pháp. Hôm nay tôi từ chỗ Tôn giả A-nan nghe pháp như vầy: ‘Tất cả hành đều không, đều tịch diệt, bất khả đắc, ái tận, ly dục, diệt tận, Niết-bàn, tâm an vui, hoàn toàn an trụ giải thoát, không còn quay lại, không còn thấy ngã, chỉ thấy chánh pháp.”</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan nói với Xiển-đà:</p>
 <p class="viet">“Nay, thầy đã được cái lợi tốt nhất, ở trong pháp Phật sâu xa đã đạt được tuệ nhãn của bậc Thánh.”</p>
-<span class="kinh-cite">SA 262 - T99 0067a08–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0067a08–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -100,7 +100,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lúc này hai vị Chánh sĩ tùy hỷ lẫn nhau, từ chỗ ngồi đứng dậy, họ trở về chỗ ở của mình.</p>
 <p class="viet">Bài kệ tóm tắt:</p>
 <p class="viet">Ba kinh Thâu-lũ-na,<br>Vô minh cũng có ba,<br>Vô gián đẳng và diệt,<br>Phú-lưu-na, Xiển-đà.</p>
-<span class="kinh-cite">SA 262 - T99 0067a18–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 262 - T99 0067a18–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa262/vi/tue_sy-thang" target="_blank" rel="noopener">sa262/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

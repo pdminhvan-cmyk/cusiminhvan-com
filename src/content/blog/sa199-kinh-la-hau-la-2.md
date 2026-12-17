@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bảo La-hầu-la:</p>
 <p class="viet">“Biết như thế nào, thấy như thế nào, để nơi nội thức thân này cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử?”</p>
-<span class="kinh-cite">SA 199 - T99 0050c28–0051a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 199 - T99 0050c28–0051a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">La-hầu-la thỉnh Phật giảng - SA 199 ¶3</div><div class="kinh-body">
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> La-hầu-la bạch Phật ngôn: “Thế Tôn thị pháp căn, pháp nhãn, pháp y. Thiện tai! Thế Tôn! Đương vi chư Tỳ-kheo quảng thuyết thử nghĩa, chư Tỳ-kheo văn dĩ, đương thọ phụng hành.”</p>
 <p class="viet">La-hầu-la bạch Phật:</p>
 <p class="viet">“Thế Tôn là căn bản của pháp, là con mắt của pháp, là sở y của pháp. Lành thay, Thế Tôn! Xin vì các Tỳ-kheo mà dạy đầy đủ nghĩa này. Các Tỳ-kheo sau khi nghe xong sẽ vâng lời thực hành.”</p>
-<span class="kinh-cite">SA 199 - T99 0051a01–a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 199 - T99 0051a01–a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán sáu căn chẳng phải ngã - SA 199 ¶4-6</div><div class="kinh-body">
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lành thay! Hãy lắng nghe cho kỹ, Ta sẽ vì các ông mà nói.</p>
 <p class="viet">“Những gì thuộc về mắt, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau, hãy quán sát chân chánh như vậy.</p>
 <p class="viet">“Này La-hầu-la, đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
-<span class="kinh-cite">SA 199 - T99 0051a03–a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 199 - T99 0051a03–a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Vượt cả hai, tịch diệt, giải thoát - SA 199 ¶7-9</div><div class="kinh-body">
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Này La-hầu-la, biết như vậy, thấy như vậy, nơi nội thức thân này cùng ở nơi tất cả những tướng bên ngoài không sanh ngã, ngã mạn, ngã sở và ngã mạn kết sử.”</p>
 <p class="viet">“Này La-hầu-la, Tỳ-kheo như vậy vượt cả hai, xa lìa các tướng, tịch diệt, giải thoát.</p>
 <p class="viet">“Này La-hầu-la, Tỳ-kheo như vậy đoạn trừ các ái dục, chuyển kết sử, cứu cánh biên tế khổ.”</p>
-<span class="kinh-cite">SA 199 - T99 0051a07–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 199 - T99 0051a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -76,7 +76,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, La-hầu-la văn Phật sở thuyết, hoan hỷ phụng hành. Như nội nhập, như thị ngoại nhập, nãi chí ý xúc nhân duyên sanh thọ, diệc như thị quảng thuyết.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Cũng như nói về “nội nhập,” cũng vậy, “ngoại nhập,” cho đến “ái phát sanh bởi nhân duyên là ý xúc,” cũng nói chi tiết như vậy.</p>
-<span class="kinh-cite">SA 199 - T99 0051a11–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 199 - T99 0051a11–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa199/vi/tue_sy-thang" target="_blank" rel="noopener">sa199/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

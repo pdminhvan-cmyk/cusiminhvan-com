@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú uất bỉnh la xử Ni-liên-thiền hà trắc đại bồ-đề thụ hạ, sơ thành Phật đạo. Thiên ma ba tuần tác thị niệm: “Thử sa-môn Cù-đàm tại uất bỉnh la trú xử Ni-liên-thiền hà trắc bồ-đề thụ hạ, sơ thành Phật đạo. Ngã kim đương vãng, vi tác lưu nan.” Tức tự biến thân, tác bách chủng tịnh, bất tịnh sắc, nghệ Phật sở. Phật dao kiến ba tuần bách chủng tịnh, bất tịnh sắc, tác thị niệm: “Ác ma ba tuần tác bách chủng tịnh, bất tịnh sắc, dục tác nhiêu loạn.” Tức thuyết kệ ngôn:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật mới thành đạo, ở dưới cây Bồ-đề lớn bên bờ sông Ni-liền-thiền, tại xứ Uất-bề-la. Thiên ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm mới thành đạo, đang ở dưới bóng cây Bồ-đề, bên bờ sông Ni-liền-thiền, xứ Uất-bề-la. Nay ta sẽ đến làm chướng ngại.’ Tức thì tự biến thân mình thành trăm thứ sắc tịnh và bất tịnh, đến chỗ Phật. Từ xa, Đức Phật trông thấy một trăm thứ sắc tịnh và bất tịnh của Ma Ba-tuần liền tự nghĩ: ‘Ác Ma Ba-tuần biến trăm thứ sắc tịnh và bất tịnh là muốn làm nhiễu loạn.’ Liền nói kệ:</p>
-<span class="kinh-cite">SA 1093 - T99 0287c08–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1093 - T99 0287c08–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kệ: thân, miệng, ý không chướng ngại - SA 1093 ¶2-3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Mãi mãi trong sanh tử,<br>Làm sắc tịnh bất tịnh,<br>Vì sao ngươi làm vậy?<br>Không vượt khổ, bờ kia.</p>
 <p class="viet">Nếu thân, miệng và ý,<br>Không làm chướng ngại người,<br>Không bị ma sai sử,<br>Không bị ma khống chế.</p>
 <p class="viet">Biết ma ác như vậy,<br>Ma liền tự biến mất.</p>
-<span class="kinh-cite">SA 1093 - T99 0287c13–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1093 - T99 0287c13–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，魔波旬作是念：「沙門瞿曇已知我心。」內懷憂慼，即沒不現。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, ma ba tuần tác thị niệm: “Sa-môn Cù-đàm dĩ tri ngã tâm.” Nội hoài ưu thích, tức một bất hiện.</p>
 <p class="viet">Khi ấy, Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
-<span class="kinh-cite">SA 1093 - T99 0287c18–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1093 - T99 0287c18–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

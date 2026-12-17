@@ -37,7 +37,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú tại Câu-tát-la nhân gian du hành, chí bỉnh nữu đa la tụ lạc bắc thân thứ lâm trung trú. Bỉnh nữu đa la tụ lạc Bà-la-môn trưởng giả văn Thế Tôn trú tụ lạc bắc thân thứ lâm trung, văn dĩ, cộng tương chiêu dẫn, vãng nghệ thân thứ lâm, chí Thế Tôn sở, diện tương ủy lao dĩ, thoái tọa nhất diện.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ, phía Bắc làng Bề-nữu-đa-la. Gia chủ Bà-la-môn làng Bề-nữu-đa-la nghe Phật đang nghỉ nơi này; sau đó rủ nhau đến rừng cây Thân-thứ, đến trước Thế Tôn thăm hỏi an úy nhau xong, ngồi lui qua một bên.</p>
-<span class="kinh-cite">SA 1044 - T99 0273b10–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1044 - T99 0273b10–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp tự thông: bảy điều mình không thích - SA 1044 ¶2-8</div><div class="kinh-body">
@@ -50,14 +50,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Tôi còn không thích người khác chia lìa thân hữu tôi, người khác cũng như vậy. Vậy tại sao nay tôi lại chia lìa thân hữu người khác? Cho nên không nói hai lưỡi. Nói như trên.</p>
 <p class="viet">“Tôi còn không thích người khác nói lời thô ác, người khác cũng như thế. Vậy tại sao đối với người khác mà lại mạ nhục? Cho nên đối với người khác không nên nói lời ác khẩu. Nói như trên.</p>
 <p class="viet">“Tôi còn không thích người nói lời thêu dệt, người khác cũng như thế. Vậy tại sao đối với người lại nói lời thêu dệt? Cho nên đối với người khác không nên nói lời thêu dệt. Nói như trên.</p>
-<span class="kinh-cite">SA 1044 - T99 0273b13–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1044 - T99 0273b13–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thánh giới và bốn bất hoại tịnh - SA 1044 ¶9</div><div class="kinh-body">
 <p class="han">「又復於佛不壞淨成就，於法、僧不壞淨成就，是名聖弟子四不壞淨成就。自現前觀察，能自記說：『我地獄盡，畜生、餓鬼盡，一切惡趣盡，得須陀洹，不墮惡趣法，決定正向三菩提，七有天人往生，究竟苦邊。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hựu phục ư Phật bất hoại tịnh thành tựu, ư pháp, tăng bất hoại tịnh thành tựu, thị danh thánh đệ tử tứ bất hoại tịnh thành tựu. Tự hiện tiền quán sát, năng tự ký thuyết: ‘Ngã địa ngục tận, súc sanh, ngạ quỷ tận, nhất thiết ác thú tận, đắc Tu-đà-hoàn, bất đoạ ác thú pháp, quyết định chánh hướng tam bồ-đề, thất hữu thiên nhân vãng sanh, cứu cánh khổ biên.’”</p>
 <p class="viet">“Bảy pháp như vậy gọi là Thánh giới. Lại nữa, thành tựu tín thanh tịnh bất hoại đối với Phật, thành tựu tín thanh tịnh bất hoại đối với Pháp, đối với Tăng. Đó gọi là Thánh đệ tử thành tựu bốn bất hoại tịnh. Tự mình quán sát ngay bây giờ có thể tự ký thuyết, mình không còn vào địa ngục, không còn vào ngạ quỷ, súc sanh và không còn vào tất cả đường ác; đạt được pháp Tu-đà-hoàn, không rơi vào pháp đường ác, quyết định thẳng đến Chánh giác, chỉ còn bảy lần qua lại cõi trời, người, cứu cánh biên tế khổ.”</p>
-<span class="kinh-cite">SA 1044 - T99 0273c01–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1044 - T99 0273c01–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -66,7 +66,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，鞞紐聚落婆羅門長者聞佛所說，歡喜隨喜，從坐起而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bỉnh nữu tụ lạc Bà-la-môn trưởng giả văn Phật sở thuyết, hoan hỷ tùy hỷ, tòng tọa khởi nhi khứ.</p>
 <p class="viet">Sau khi gia chủ Bà-la-môn làng Bề-nữu nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 1044 - T99 0273c06–c07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1044 - T99 0273c06–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1044/vi/tue_sy-thang" target="_blank" rel="noopener">sa1044/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

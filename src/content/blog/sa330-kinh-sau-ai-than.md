@@ -26,7 +26,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 330 - T99 0092a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa330/vi/tue_sy-thang" target="_blank" rel="noopener">sa330/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 330 - T99 0092a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa330/vi/tue_sy-thang" target="_blank" rel="noopener">sa330/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Sáu ái thân
@@ -35,7 +35,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">爾時，世尊告諸比丘：「有六愛身。云何為六愛身？謂眼觸生愛，耳、鼻、舌、身、意觸生愛，是名六愛身。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu lục ái thân. Vân hà vi lục ái thân? Vị nhãn xúc sanh ái, nhĩ, tỵ, thiệt, thân, ý xúc sanh ái, thị danh lục ái thân.”</p>
 <p class="viet">“Có sáu ái thân. Đó là mắt tiếp xúc sanh ra ái và tai, mũi, lưỡi, thân, ý tiếp xúc sanh ra ái. Đó gọi là sáu ái thân.”</p>
-<span class="kinh-cite">SA 330 - T99 0092a29–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa330/vi/tue_sy-thang" target="_blank" rel="noopener">sa330/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 330 - T99 0092a29–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa330/vi/tue_sy-thang" target="_blank" rel="noopener">sa330/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -44,7 +44,7 @@ Kinh nằm trong phần Tương ưng Sáu xứ, quyển 13 [Tạp A-hàm](/blog/
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 330 - T99 0092b02–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa330/vi/tue_sy-thang" target="_blank" rel="noopener">sa330/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 330 - T99 0092b02–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa330/vi/tue_sy-thang" target="_blank" rel="noopener">sa330/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

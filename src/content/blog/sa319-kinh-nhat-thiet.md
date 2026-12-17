@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Bà-la-môn Sanh Văn đi đến chỗ Phật, sau khi chào đón hỏi thăm nhau, ngồi một bên bạch Phật:</p>
 <p class="viet">“Bạch Cù-đàm, nói rằng ‘tất cả’, vậy thế nào là tất cả?”</p>
-<span class="kinh-cite">SA 319 - T99 0091a25–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa319/vi/tue_sy-thang" target="_blank" rel="noopener">sa319/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 319 - T99 0091a25–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa319/vi/tue_sy-thang" target="_blank" rel="noopener">sa319/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tất cả là mười hai xứ - SA 319 ¶3</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Bà-la-môn: “Nhất thiết giả, vị thập nhị nhập xử, nhãn sắc, nhĩ thanh, tỵ hương, thiệt vị, thân xúc, ý pháp, thị danh nhất thiết. Nhược phục thuyết ngôn thử phi nhất thiết, sa-môn Cù-đàm sở thuyết nhất thiết, ngã kim xả, biệt lập dư nhất thiết giả, bỉ đãn hữu ngôn thuyết, vấn dĩ bất tri, tăng kỳ nghi hoặc. Sở dĩ giả hà? Phi kỳ cảnh giới cố.”</p>
 <p class="viet">Phật bảo Bà-la-môn:</p>
 <p class="viet">“Tất cả, nghĩa là chỉ cho mười hai nhập xứ, mắt đối với sắc, tai đối với âm thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc chạm, ý đối với pháp, đó gọi là tất cả. Nếu có người lại nói rằng: ‘Đó không phải là tất cả, mà Sa-môn Cù-đàm nói là tất cả. Nay ta bỏ tất cả này mà lập riêng tất cả khác,’ thì người này chỉ nói trên ngôn thuyết. Nếu hỏi đến thì họ lại không biết và chỉ tăng thêm nghi hoặc. Vì sao? Vì chẳng phải là cảnh giới ấy.”</p>
-<span class="kinh-cite">SA 319 - T99 0091a27–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa319/vi/tue_sy-thang" target="_blank" rel="noopener">sa319/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 319 - T99 0091a27–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa319/vi/tue_sy-thang" target="_blank" rel="noopener">sa319/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">時，生聞婆羅門聞佛所說，歡喜隨喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, sanh văn Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ phụng hành.</p>
 <p class="viet">Bà-la-môn Sanh Văn nghe Phật nói xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 319 - T99 0091b02–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa319/vi/tue_sy-thang" target="_blank" rel="noopener">sa319/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 319 - T99 0091b02–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa319/vi/tue_sy-thang" target="_blank" rel="noopener">sa319/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -39,7 +39,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Xin thỉnh các Tôn giả nhận lời mời của con đến trại bò thọ thực.”</p>
 <p class="viet">Các Thượng tọa im lặng nhận lời mời. Trưởng giả Chất-đa-la biết các Thượng tọa im lặng nhận lời rồi, liền vội vàng trở về nhà. Suốt đêm trưởng giả chuẩn bị đầy đủ các thứ đồ ăn thức uống, sáng sớm sắp xếp chỗ ngồi, rồi sai người đến thưa với các Thượng tọa biết đã đến giờ. Các Thượng tọa đắp y mang bát đến nhà trưởng giả Chất-đa-la trong thôn trại bò. Khi đã ngồi xong, trưởng giả Chất-đa-la tự tay dâng các thứ đồ ăn thức uống cúng dường. Sau khi các Thượng tọa thọ trai, súc miệng, rửa bát xong, trưởng giả Chất-đa-la trải một chỗ ngồi thấp trước các Thượng tọa để nghe pháp.</p>
 <p class="viet">Bấy giờ, các Thượng tọa vì trưởng giả mà nói pháp, khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ. Sau khi khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, các Thượng tọa rời chỗ ngồi đứng dậy ra đi. Trưởng giả Chất-đa-la cũng đi theo sau. Các Thượng tọa vì ăn mật, tô, lạc, quá no, lúc ấy vào tháng cuối xuân, trời nóng bức, nên đi đường rất mệt nhọc.</p>
-<span class="kinh-cite">SA 571 - T99 0151b13–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 571 - T99 0151b13–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Mây mưa giữa trời nóng - SA 571 ¶5-8</div><div class="kinh-body">
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Việc làm này có thể dừng lại được chưa?”</p>
 <p class="viet">Các Thượng tọa đáp:</p>
 <p class="viet">“Hãy dừng đi.”</p>
-<span class="kinh-cite">SA 571 - T99 0151b24–c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 571 - T99 0151b24–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chất-đa-la thỉnh xem thần thông - SA 571 ¶9-17</div><div class="kinh-body">
@@ -72,7 +72,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Ma-ha-ca liền nhập tam-muội hỏa quang, từ lỗ trống then cửa phát ra ngọn lửa. Lửa đốt trụi đống củi, chỉ có tấm đệm trắng không cháy. Tôn giả bảo trưởng giả:</p>
 <p class="viet">“Nay ông thấy không?”</p>
 <p class="viet">“Đã thấy, thưa Tôn giả, thật là kỳ diệu!”</p>
-<span class="kinh-cite">SA 571 - T99 0151c03–c16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 571 - T99 0151c03–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Do không buông lung - SA 571 ¶18</div><div class="kinh-body">
@@ -80,7 +80,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả ma ha ca ngữ trưởng giả ngôn: “Đương tri thử giả giai dĩ bất phóng dật vi bản, bất phóng dật tập, bất phóng dật sanh, bất phóng dật chuyển, bất phóng dật cố đắc a-nậu-đa-la tam-miệu tam-bồ-đề. Thị cố, trưởng giả! Thử cập dư công đức, nhất thiết giai dĩ bất phóng dật vi bản, bất phóng dật tập, bất phóng dật sanh, bất phóng dật chuyển, bất phóng dật cố đắc a-nậu-đa-la tam-miệu tam-bồ-đề, cập dư đạo phẩm pháp.”</p>
 <p class="viet">Tôn giả Ma-ha-ca bảo trưởng giả:</p>
 <p class="viet">“Ông nên biết, đây đều do không buông lung làm gốc, không buông lung mà tập khởi, không buông lung mà sanh, không buông lung mà chuyển. Do không buông lung nên được Vô thượng Chánh đẳng Chánh giác. Này Trưởng giả, thế nên việc này cùng với công đức khác, tất cả đều do không buông lung làm gốc, không buông lung mà tập khởi, không buông lung mà sanh, không buông lung mà chuyển. Do không buông lung nên được Vô thượng Chánh đẳng Chánh giác và những pháp đạo phẩm khác.”</p>
-<span class="kinh-cite">SA 571 - T99 0151c16–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 571 - T99 0151c16–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ra đi không trở lại - SA 571 ¶19-23</div><div class="kinh-body">
@@ -91,7 +91,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôn giả Ma-ha-ca vì có việc phải đi nên không nhận lời mời của trưởng giả.</p>
 <p class="viet">Trưởng giả Chất-đa-la nghe pháp xong, tùy hỷ, hoan hỷ, liền từ chỗ ngồi đứng lên làm lễ rồi đi.</p>
 <p class="viet">Tôn giả Ma-ha-ca không muốn làm cho người cúng dường lợi dưỡng trở thành tội chướng, nên Tôn giả vội vã từ chỗ ngồi đứng dậy ra đi không trở lại.</p>
-<span class="kinh-cite">SA 571 - T99 0151c22–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 571 - T99 0151c22–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa571/vi/tue_sy-thang" target="_blank" rel="noopener">sa571/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

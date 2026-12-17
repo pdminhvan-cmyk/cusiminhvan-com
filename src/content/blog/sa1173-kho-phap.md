@@ -42,7 +42,7 @@ Kinh mở đầu tại vườn Cù-sư-la, Phật tóm lược toàn bộ ý ch�
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cù-sư-la, tại nước Câu-diệm-di. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Thánh đệ tử đa văn thấy biết như thật, đối với tất cả pháp khổ, tập, diệt, vị, hoạn, ly. Thấy ngũ dục như hầm lửa. Sau khi quán sát ngũ dục như vậy rồi, ở nơi ngũ dục mà dục tham, dục ái, dục niệm, dục trước vĩnh viễn không còn che đậy tâm; biết hành xứ và trụ xứ của dục tâm kia mà tự phòng hộ. Sau khi hành xứ, trụ xứ đã được phòng hộ, đóng chặt cửa rồi, pháp ác bất thiện và tham ưu thế gian không tùy theo hành xứ và trụ xứ kia mà lọt vào tâm mình.</p>
-<span class="kinh-cite">SA 1173 - T99 0314a03–a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1173 - T99 0314a03–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Năm dục như hầm lửa
@@ -55,7 +55,7 @@ Phật giải thích "biết như thật" là biết bốn Thánh đế, rồi �
 <p class="viet">“Thế nào gọi là Thánh đệ tử đa văn thấy biết như thật đối với tất cả pháp khổ, tập, diệt, vị, hoạn, ly? Thánh đệ tử đa văn biết như thật về Khổ Thánh đế này; biết như thật về Khổ tập này, về Khổ diệt này, về Khổ diệt đạo tích Thánh đế này. Đó gọi là Thánh đệ tử đa văn biết như thật tất cả pháp khổ, tập, diệt, vị, hoạn, ly.</p>
 <p class="viet">“Thế nào gọi là Thánh đệ tử đa văn thấy năm dục như hầm lửa,… cho đến các pháp ác bất thiện và tham ưu thế gian vĩnh viễn không còn che đậy tâm nữa?</p>
 <p class="viet">“Thí như bên cạnh thôn xóm có một cái hầm sâu đựng đầy lửa, không có khói và lửa ngọn. Khi ấy có một người không ngu si, thông minh trí tuệ, ưa lạc, chán khổ, ham sống, sợ chết. Ông tự nghĩ: ‘Ở đây có cái hầm đựng đầy lửa, nếu ta rơi vào trong đó chắc chắn phải chết không còn nghi nữa.’ Người kia phát sanh sự tránh xa, nghĩ tránh xa, muốn tránh xa. Cũng vậy, Thánh đệ tử đa văn thấy ngũ dục như hầm lửa… cho đến pháp ác bất thiện, tham ưu thế gian, vĩnh viễn không còn che đậy tâm. Nếu hành xứ, trụ xứ mà được phòng hộ trước, biết trước… cho đến các pháp ác bất thiện tham ưu thế gian không còn lọt vào tâm.</p>
-<span class="kinh-cite">SA 1173 - T99 0314a08–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1173 - T99 0314a08–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Chi tiết "không có khói và lửa ngọn" rất tinh: cái nguy nhất là cái không lộ ra nguy hiểm. Người khôn là người nhận ra hầm lửa dù nó trông bình thường.
@@ -69,7 +69,7 @@ Thí dụ thứ hai nói về cách sống giữa những thứ hấp dẫn:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thí như tụ lạc biên hữu ［ mộc ＊ nại ］ lâm, đa chư cức thích, thời, hữu sĩ phu nhập ư lâm trung, hữu sở doanh tác. Nhập lâm trung dĩ, tiền hậu tả hữu thướng hạ tận hữu cức thích. Nhĩ thời, sĩ phu chánh niệm nhi hành, chánh niệm lai khứ, chánh niệm minh mục, chánh niệm đoan thị, chánh niệm khuất thân. Sở dĩ giả hà? Mạc lệnh lợi thích thương hoại thân cố. Đa văn thánh đệ tử diệc phục như thị, nhược y tụ lạc thành ấp nhi trú, thần triều trước y trì bát, nhập thôn khất thực, thiện hộ kỳ thân, thiện chấp kỳ tâm, chánh niệm an trú, chánh niệm nhi hành, chánh niệm minh mục, chánh niệm quán sát. Sở dĩ giả hà? Mạc lệnh lợi thích thương thánh pháp, luật. “Vân hà lợi thích thương thánh pháp, luật? Vị khả ý ái niệm chi sắc, thị danh lợi thích thương thánh pháp, luật. Vân hà thị khả ý ái niệm chi sắc thương thánh pháp, luật? Vị ngũ dục công đức, nhãn thức sắc sanh ái niệm, trường dưỡng dục lạc; nhĩ thức thanh, tỵ thức hương, thiệt thức vị, thân thức xúc sanh ái niệm, trường dưỡng dục lạc, thị danh khả ái niệm sắc thương thánh pháp, luật; thị danh đa văn thánh đệ tử sở hành xử, sở trú xử nghịch phòng nghịch tri, nãi chí bất lệnh thế gian tham, ưu, bất thiện pháp dĩ lậu kỳ tâm.</p>
 <p class="viet">“Thí như bên cạnh thôn xóm có khu rừng nại nhiều cây gai nhọn. Khi ấy có người vào rừng có công việc. Sau khi vào rừng, thấy trước sau, phải trái, trên dưới hoàn toàn là gai nhọn. Bấy giờ người kia chánh niệm mà đi, chánh niệm tới lui, chánh niệm mở mắt sáng, chánh niệm nhìn thẳng, chánh niệm khom người. Vì sao? Vì không để gai nhọn làm tổn thương thân mình. Thánh đệ tử đa văn cũng lại như vậy. Nếu y tựa nơi làng xóm, thành ấp; sáng sớm đắp y, ôm bát vào xóm khất thực, phải khéo nhiếp hộ thân và giữ gìn tâm mình, chánh niệm an trú, chánh niệm mà đi, chánh niệm mở mắt sáng, chánh niệm quán sát. Vì sao? Vì không để cho gai nhọn làm tổn thương đến Chánh pháp luật. Thế nào là gai nhọn làm tổn thương đến Chánh pháp luật? Là sắc vừa ý, đáng yêu, đáng nhớ. Đó gọi là gai nhọn làm tổn thương đến Thánh pháp luật.</p>
 <p class="viet">“Thế nào là sắc vừa ý, đáng yêu, đáng nhớ, lại làm tổn thương đến Thánh pháp luật? Đó là năm công năng của dục. Mắt nhận thức thấy sắc sanh ra yêu, nhớ, nuôi lớn dục lạc; tai nhận thức nghe tiếng; mũi nhận thức ngửi mùi; lưỡi nhận thức nếm vị; thân nhận thức tiếp xúc sanh ra yêu, nhớ, nuôi lớn dục lạc. Đó gọi là sắc đáng yêu, nhớ, làm tổn thương đến Chánh pháp luật. Đó cũng gọi là Thánh đệ tử đa văn phòng hộ trước và biết trước chỗ hành xứ và trú xứ,… cho đến không để các pháp ác bất thiện, tham ưu thế gian lọt vào tâm.</p>
-<span class="kinh-cite">SA 1173 - T99 0314a21–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1173 - T99 0314a21–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Giọt nước trên sắt nóng
@@ -84,7 +84,7 @@ Kinh thừa nhận người tu cũng có lúc mất chánh niệm, rồi nói đ
 <p class="viet">“Thế nào, Tỳ-kheo, Thánh đệ tử đa văn có vì bổng lộc mời dụ của các thân tộc, đàn việt, đại thần, quốc vương mà họ sẽ hoàn giới thoái giảm không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không. Vì sao? Vì Thánh đệ tử đa văn đã thấy biết như thật đối với tất cả pháp khổ, tập, diệt, vị, hoạn, ly. Thấy ngũ dục như hầm lửa,… cho đến pháp ác bất thiện, tham ưu thế gian, vĩnh viễn không còn che đậy tâm nữa, nhờ đã phòng hộ trước và biết trước những hành xứ và trú xứ của phiền não,… cho đến các pháp ác bất thiện, tham ưu thế gian, không còn lọt vào tâm mình. Nếu quốc vương, đại thần hay thân tộc dùng bổng lộc mời dụ người ấy hoàn giới thoái giảm thì điều này không thể có được.”</p>
-<span class="kinh-cite">SA 1173 - T99 0314b08–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1173 - T99 0314b08–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Sông Hằng chảy về Đông
@@ -100,7 +100,7 @@ Phật kết bằng hình ảnh dòng sông:
 <p class="viet">“Bạch Thế Tôn, không thể. Vì sao? Vì dòng nước sông Hằng đã lâu ngày chảy về phương Đông mà muốn nó chảy về phương Tây thì không thể được. Những người kia, họ sẽ chịu khổ cực!”</p>
 <p class="viet">“Cũng vậy, Thánh đệ tử đa văn đã lâu ngày tâm xuôi về, rót về, đổ dốc về, hướng đến viễn ly,… cho đến muốn khiến thoái giảm, thì điều này không thể có được, họ phải chịu khổ cực mà thôi.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1173 - T99 0314b23–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1173 - T99 0314b23–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1173/vi/tue_sy-thang" target="_blank" rel="noopener">sa1173/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thói quen của tâm giống dòng sông: hướng về đâu lâu ngày thì thành dòng chảy. Muốn tâm vững thì phải cho nó chảy về hướng tốt từ sớm và đều đặn.

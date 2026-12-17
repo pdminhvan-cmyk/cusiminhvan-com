@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chứng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt đời ân ái.</p>
 <p class="viet">Thiên tử kia nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 581 - T99 0154b20–c15 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa581/vi/tue_sy-thang" target="_blank" rel="noopener">sa581/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 581 - T99 0154b20–c15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa581/vi/tue_sy-thang" target="_blank" rel="noopener">sa581/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA582 - Kinh La-hán (2) (<span class="han">羅漢</span>)
@@ -74,7 +74,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nếu Tỳ-kheo La-hán,<br>Việc mình đã làm xong;<br>Tất cả lậu hết sạch,<br>Chỉ còn thân sau cùng.</p>
 <p class="viet">Ta nói sạch các lậu,<br>Cũng chẳng chấp ngã sở;<br>Hiểu danh tự thế gian,<br>Bình đẳng giả danh nói.</p>
 <p class="viet">Thiên tử này nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu đảnh lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 582 - T99 0154c17–0155a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa582/vi/tue_sy-thang" target="_blank" rel="noopener">sa582/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 582 - T99 0154c17–0155a06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa582/vi/tue_sy-thang" target="_blank" rel="noopener">sa582/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA588 - Kinh Tứ Luân (<span class="han">四轉輪</span>)
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
 <p class="viet">Thiên tử kia nghe Phật nói xong, tùy hỷ hoan hỷ, cúi đầu lễ dưới chân Phật rồi biến mất.</p>
-<span class="kinh-cite">SA 588 - T99 0156b01–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa588/vi/tue_sy-thang" target="_blank" rel="noopener">sa588/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 588 - T99 0156b01–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa588/vi/tue_sy-thang" target="_blank" rel="noopener">sa588/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA590 - Kinh Giác Thụy Miên (<span class="han">古客</span>)
@@ -117,7 +117,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lâu xa nay mới thấy,<br>Các anh em nên đến;<br>Nhờ ân lực của người,<br>Khiến cả bọn thương nhân,<br>Được thoát khỏi giặc cướp;<br>Đi theo đường an ổn.</p>
 <p class="viet">Như thế, các Tỳ-kheo ở nước Câu-tát-la và cả đám thương nhân theo đường đi an ổn, thoát khỏi nơi hoang vắng, nguy hiểm.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 590 - T99 0156c04–0157a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa590/vi/tue_sy-thang" target="_blank" rel="noopener">sa590/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 590 - T99 0156c04–0157a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa590/vi/tue_sy-thang" target="_blank" rel="noopener">sa590/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA591 - Kinh Thâu-ba-la (<span class="han">輸波羅</span>)
@@ -134,7 +134,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Ngươi thấy kia vui pháp,<br>Mà nói dục vô thường;<br>Sao tự buông theo dục,<br>Chẳng đoạn dứt tham ái?<br>Vì sao vui thế gian,<br>Nuôi vợ con quyến thuộc?</p>
 <p class="viet">Vị Thiên thần ấy khai thị cho Ưu-bà-tắc kia như thế. Ưu-bà-tắc đó được giác ngộ, liền cạo bỏ râu tóc, mặc áo ca-sa, lòng tin chân chánh, không nhà xuất gia học đạo, tinh cần tu tập, dứt sạch hết các pháp hữu lậu, đắc quả A-la-hán.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 591 - T99 0157a27–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa591/vi/tue_sy-thang" target="_blank" rel="noopener">sa591/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 591 - T99 0157a27–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa591/vi/tue_sy-thang" target="_blank" rel="noopener">sa591/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA594 - Kinh Thủ Thiên Tử (<span class="han">首長者生天</span>)
@@ -158,7 +158,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thấy Phật không biết chán,<br>Nghe Pháp cũng không chán;<br>Cúng dường các chúng Tăng,<br>Cũng chưa từng biết đủ.</p>
 <p class="viet">Thọ trì pháp Hiền thánh,<br>Điều phục tham trước bẩn;<br>Ba pháp không biết đủ,<br>Nên sanh Vô nhiệt thiên.</p>
 <p class="viet">Thủ thiên tử sau khi nghe Phật dạy xong, tùy hỷ hoan hỷ, rồi biến mất.</p>
-<span class="kinh-cite">SA 594 - T99 0159a02–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa594/vi/tue_sy-thang" target="_blank" rel="noopener">sa594/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 594 - T99 0159a02–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa594/vi/tue_sy-thang" target="_blank" rel="noopener">sa594/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA597 - Kinh Thiên Tử (2) (<span class="han">顏色</span>)
@@ -176,7 +176,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Thiên tử kia lại nói kệ:</p>
 <p class="viet">Lâu thấy Bà-la-môn,<br>Chóng đắc Bát-niết-bàn;<br>Mọi sợ hãi đều qua,<br>Trọn vượt thoát ân ái.</p>
 <p class="viet">Thiên tử nghe Phật dạy, tùy hỷ hoan hỷ, cúi đầu làm lễ dưới chân Phật, rồi biến mất.</p>
-<span class="kinh-cite">SA 597 - T99 0160a07–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa597/vi/tue_sy-thang" target="_blank" rel="noopener">sa597/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 597 - T99 0160a07–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa597/vi/tue_sy-thang" target="_blank" rel="noopener">sa597/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Người đã buông chấp vẫn nói "tôi đi", "của tôi" như mọi người. Vô ngã không phải đổi cách nói, mà đổi cách bám víu.

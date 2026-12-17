@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Đức Phật Tỳ-bà-thi khi chưa thành Chánh giác, một mình ở chỗ vắng vẻ chuyên cần tinh tấn thiền định tư duy và nghĩ như vầy: ‘Tất cả thế gian đều nhập vào trong sanh tử, tự sanh, tự chín, tự diệt và tự chìm mất, nhưng những chúng sanh này chẳng biết như thật về con đường xuất thế gian, vượt qua khỏi già chết.’ Ngài liền tự quán sát: ‘Do duyên gì mà có già chết này?’ Ngài quán sát tư duy chân chánh như vậy, đạt được hiện quán như thật, khởi lên biết: ‘Vì có sanh nên có già chết này, vì duyên vào sanh nên có già chết.’ Ngài lại chân chánh tư duy: ‘Do duyên gì nên có sanh này?’ Ngài lại chân chánh tư duy nên đạt được hiện quán như thật, biết rằng: ‘Do duyên hữu nên có sanh.’ Ngài lại chân chánh tư duy: ‘Vì duyên gì nên có hữu?’ Ngài lại chân chánh tư duy, phát khởi hiện quán như thật, biết rằng: ‘Do có thủ nên có hữu.’ Ngài lại tư duy chân chánh: ‘Do duyên gì nên có thủ?’ Ngài lại tư duy chân chánh, phát khởi hiện quán như thật, quán sát thấy chấp thủ pháp, đắm trước vị, tham luyến, ái được tăng trưởng do duyên xúc. Nên biết, duyên ái nên có thủ; duyên thủ nên có hữu; duyên hữu nên có sanh; duyên sanh nên có lão, tử, ưu, bi, khổ, não và tụ tập thuần một khối khổ lớn như vậy. Ví như nhờ vào dầu và tim đèn nên đèn sáng. Nếu người kia lúc nào cũng châm thêm dầu và khơi tim, thì đèn kia luôn sáng, thắp sáng không ngừng.’ Chi tiết như thí dụ về cái thành trước đây.”</p>
-<span class="kinh-cite">SA 366 - T99 0101a17–b03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa366/vi/tue_sy-thang" target="_blank" rel="noopener">sa366/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 366 - T99 0101a17–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa366/vi/tue_sy-thang" target="_blank" rel="noopener">sa366/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như tỳ bà thi Phật, như thị thi khí Phật, tỳ thấp ba phù Phật, ca la ca tôn đề Phật, ca na ca mưu ni Phật, Ca-diếp Phật, giai như thị thuyết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như Phật Tỳ-bà-thi; cũng vậy Phật Thi-khí, Phật Tỳ-thấp-bà-phù, Phật Ca-la-ca-tôn-đề, Phật Ca-na-ca Mâu-ni, Phật Ca-diếp đều nói chi tiết như trên.</p>
-<span class="kinh-cite">SA 366 - T99 0101b03–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa366/vi/tue_sy-thang" target="_blank" rel="noopener">sa366/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 366 - T99 0101b03–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa366/vi/tue_sy-thang" target="_blank" rel="noopener">sa366/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

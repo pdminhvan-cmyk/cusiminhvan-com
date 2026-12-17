@@ -38,14 +38,14 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Tất cả đều vô thường. Thế nào là tất cả đều vô thường? Mắt là vô thường. Sắc, nhãn thức, nhãn xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là nhãn xúc, tất cả chúng đều là vô thường. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
-<span class="kinh-cite">SA 195 - T99 0050a12–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 195 - T99 0050a12–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán vô thường nên nhàm tởm, giải thoát - SA 195 ¶3</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「一切無常。云何一切無常？謂眼無常，若色、眼識、眼觸，若眼觸因緣生受，苦覺、樂覺、不苦不樂覺，彼亦無常。耳、鼻、舌、身、意亦復如是。多聞聖弟子如是觀者，於眼生厭，若色、眼識、眼觸、眼觸因緣生受，苦覺、樂覺、不苦不樂覺，於彼生厭。耳、鼻、舌、身、意，聲、香、味、觸、法、意識、意觸、意觸因緣生受，苦覺、樂覺、不苦不樂覺，彼亦生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhất thiết vô thường. Vân hà nhất thiết vô thường? Vị nhãn vô thường, nhược sắc, nhãn thức, nhãn xúc, nhược nhãn xúc nhân duyên sanh thọ, khổ giác, lạc giác, bất khổ bất lạc giác, bỉ diệc vô thường. Nhĩ, tỵ, thiệt, thân, ý diệc phục như thị. Đa văn thánh đệ tử như thị quán giả, ư nhãn sanh yếm, nhược sắc, nhãn thức, nhãn xúc, nhãn xúc nhân duyên sanh thọ, khổ giác, lạc giác, bất khổ bất lạc giác, ư bỉ sanh yếm. Nhĩ, tỵ, thiệt, thân, ý, thanh, hương, vị, xúc, pháp, ý thức, ý xúc, ý xúc nhân duyên sanh thọ, khổ giác, lạc giác, bất khổ bất lạc giác, bỉ diệc sanh yếm, yếm cố bất lạc, bất lạc cố giải thoát, giải thoát tri kiến: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’”</p>
 <p class="viet">“Đa văn Thánh đệ tử quán sát như vậy thì đối với mắt sẽ sanh nhàm tởm. Đối với sắc, nhãn thức, nhãn xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là nhãn xúc, đối với chúng cũng sanh nhàm tởm. Đối với tai, mũi, lưỡi, thân, ý và thanh, hương, vị, xúc, pháp, ý thức, ý xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là ý xúc, đối với tất cả chúng cũng sanh nhàm tởm. Do nhàm tởm nên không ái lạc, do không ái lạc nên được giải thoát, giải thoát tri kiến, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
-<span class="kinh-cite">SA 195 - T99 0050a12–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 195 - T99 0050a12–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như vô thường kinh, như thị khổ, không, vô ngã, diệc như thị thuyết.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như kinh nói về “vô thường,” các kinh nói về “khổ, không, phi ngã” cũng nói như trên vậy.</p>
-<span class="kinh-cite">SA 195 - T99 0050a21–a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 195 - T99 0050a21–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

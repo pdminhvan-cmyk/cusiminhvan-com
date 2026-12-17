@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Hãy lắng nghe, lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.”</p>
 <p class="viet">La-hầu-la bạch Phật:</p>
 <p class="viet">“Thưa vâng, con xin vâng lời.”</p>
-<span class="kinh-cite">SA 24 - T99 0005b06–b12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 24 - T99 0005b06–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Quán năm uẩn chẳng phải ngã - SA 24 ¶5</div><div class="kinh-body">
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo La-hầu-la: “Đương quán chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại. Như thị bình đẳng tuệ như thực quán. Như thị thọ, tưởng, hành, thức, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại. Như thị bình đẳng tuệ như thực quán.</p>
 <p class="viet">Phật bảo La-hầu-la:</p>
 <p class="viet">“Hãy quán sát những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ đó chẳng phải ngã, không khác ngã, không ở trong nhau; nên dùng tuệ bình đẳng quán sát như thật như vậy. Cũng vậy thọ, tưởng, hành và thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ đó chẳng phải ngã, không khác ngã, không ở trong nhau; nên dùng tuệ bình đẳng quán sát như thật như vậy.</p>
-<span class="kinh-cite">SA 24 - T99 0005b12–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 24 - T99 0005b12–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Siêu việt nghi tâm, tịch tịnh giải thoát - SA 24 ¶6-7</div><div class="kinh-body">
@@ -60,7 +60,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Như thị tri, như thị kiến ngã thử thức thân cập ngoại cảnh giới nhất thiết tương, vô hữu ngã, ngã sở kiến, ngã mạn sử hệ trước. “La-hầu-la! Tỳ-kheo như thị thức thân cập ngoại cảnh giới nhất thiết tương, vô hữu ngã, ngã sở kiến, ngã mạn sử hệ trước giả, siêu việt nghi tâm, viễn ly chư tương, tịch tĩnh giải thoát, thị danh Tỳ-kheo đoạn trừ ái dục, chuyển khứ chư kết, chánh vô gian đẳng, cứu cánh khổ biên.”</p>
 <p class="viet">“Tỳ-kheo biết như vậy, phải thấy như vậy, đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn.</p>
 <p class="viet">“Này La-hầu-la, Tỳ-kheo như vậy đối với thức thân này cùng tất cả những tướng trạng thuộc cảnh giới bên ngoài không có kết sử trói buộc là ngã kiến, ngã sở kiến, ngã mạn, sẽ siêu việt nghi tâm, xa lìa các tướng, tịch tịnh giải thoát. Đó gọi là Tỳ-kheo đoạn trừ ái dục, chuyển đi các kết sử, chân chánh hiện quán, đạt đến chỗ tận cùng của mé khổ một cách chân chính.”</p>
-<span class="kinh-cite">SA 24 - T99 0005b19–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 24 - T99 0005b19–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">La-hầu-la sau khi nghe những lời Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Kệ tóm tắt:</p>
 <p class="viet">Sử, tăng chư số,<br>Phi ngã, phi bỉ,<br>Kết phược, dao động,<br>Kiếp-ba sở vấn,<br>Cùng La-hầu-la,<br>Hai kinh sở vấn.</p>
-<span class="kinh-cite">SA 24 - T99 0005b24–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 24 - T99 0005b24–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa24/vi/tue_sy-thang" target="_blank" rel="noopener">sa24/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

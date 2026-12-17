@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, Tỳ-kheo khi bị các vị phạm hạnh cử tội bởi thấy, nghe, nghi; người bị cử tội liền xả giới, tự sanh thoái thất, đến trước cửa chùa nói rằng: ‘Ông mặc nhiên mà sống hoan hỷ khoái lạc, tôi tự xả giới lui về,’ như con ngựa dữ kia bốn chân chụm lại, phục sát đất không động. Đây gọi là lỗi thứ tám của con người trong Chánh pháp luật.</p>
 <p class="viet">Đó gọi là Tỳ-kheo đối trong Chánh pháp luật có tám điều lỗi lầm của con người.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 924 - T99 0235a07–b21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa924/vi/tue_sy-thang" target="_blank" rel="noopener">sa924/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 924 - T99 0235a07–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa924/vi/tue_sy-thang" target="_blank" rel="noopener">sa924/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA925 - Kinh Tám Đức (<span class="han">八種</span>)
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Lại nữa, trượng phu suốt đời nỗ lực tinh cần, không chán, không mệt. Đó là đức thứ tám của trượng phu.</p>
 <p class="viet">“Trượng phu thành tựu tám đức như vậy, tùy thuộc vào sự thực hành của mình mà có thể tiến triển nhanh chóng.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 925 - T99 0235b23–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa925/vi/tue_sy-thang" target="_blank" rel="noopener">sa925/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 925 - T99 0235b23–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa925/vi/tue_sy-thang" target="_blank" rel="noopener">sa925/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA926 - Kinh Sằn-đà Ca-chiên-diên (<span class="han">迦旃延</span>)
@@ -102,7 +102,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nam-mô Đại sĩ phu!<br>Nam-mô Đại sĩ phu!<br>Vì tôi không thể biết,<br>Ngài nương đâu mà thiền!</p>
 <p class="viet">Khi nghe Phật nói kinh này, thì Tỳ-kheo Sằn-đà Ca-chiên-diên xa lìa trần cấu, được pháp nhãn thanh tịnh. Tỳ-kheo Bạt-lợi-ca không còn khởi các lậu, tâm được giải thoát.</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Bạt-ca-lợi nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 926 - T99 0235c28–0236b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa926/vi/tue_sy-thang" target="_blank" rel="noopener">sa926/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 926 - T99 0235c28–0236b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa926/vi/tue_sy-thang" target="_blank" rel="noopener">sa926/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA927 - Kinh Ưu-bà-tắc (<span class="han">優婆塞</span>)
@@ -136,7 +136,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Ma-ha-nam:</p>
 <p class="viet">“Ưu-bà-tắc có trí tuệ đầy đủ là, biết như thật rằng ‘Đây là Khổ’, ‘Đây là Khổ tập’, ‘Đây là Khổ diệt’, ‘Đây là Khổ diệt đạo’. Ma-ha-nam, đó gọi là Ưu-bà-tắc có trí tuệ đầy đủ.”</p>
 <p class="viet">Ma-ha-nam họ Thích nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy làm lễ rồi lui.</p>
-<span class="kinh-cite">SA 927 - T99 0236b13–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa927/vi/tue_sy-thang" target="_blank" rel="noopener">sa927/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 927 - T99 0236b13–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa927/vi/tue_sy-thang" target="_blank" rel="noopener">sa927/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA928 - Kinh Cư Sĩ Đắc Quả (<span class="han">得果</span>)
@@ -164,7 +164,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Ma-ha-nam quay nhìn năm trăm Ưu-bà-tắc nói rằng:</p>
 <p class="viet">“Kỳ thay các vị Ưu-bà-tắc, sống tại gia thanh bạch, lại được công đức sâu xa như vậy!”</p>
 <p class="viet">Khi Ưu-bà-tắc Ma-ha-nam nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy đảnh lễ rồi lui.</p>
-<span class="kinh-cite">SA 928 - T99 0236c12–c28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa928/vi/tue_sy-thang" target="_blank" rel="noopener">sa928/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 928 - T99 0236c12–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa928/vi/tue_sy-thang" target="_blank" rel="noopener">sa928/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: ở định nghĩa Tư-đà-hàm, bản Việt viết "ba hạ phần kết sử đã đoạn tận", trong khi bản Hán là 三結已斷已知 (ba kết đã đoạn, đã biết), giống như Tu-đà-hoàn, thêm tham, nhuế, si mỏng; "năm hạ phần kết" là của A-na-hàm. Bài giữ nguyên văn; nên hiểu theo bản Hán.

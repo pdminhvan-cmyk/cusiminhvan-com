@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ.</p>
 <p class="viet">Bấy giờ, có một thiếu niên Bà-la-môn tên Tân-kỳ-ca, đến chỗ Phật, ở trước mặt Thế Tôn dùng những lời bất thiện, thô ác, sân si, mạ lỵ, chỉ trích Phật.</p>
-<span class="kinh-cite">SA 1152 - T99 0307a11–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1152 - T99 0307a11–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ví dụ thức ăn mời khách - SA 1152 ¶3-7</div><div class="kinh-body">
@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu không nhận vật thực thì vật thực ấy trở về tôi.”</p>
 <p class="viet">Phật bảo Tân-kỳ:</p>
 <p class="viet">“Cũng vậy, ở trước mặt Như Lai anh nói ra những lời mạ nhục, quở trách thô ác, bất thiện. Cuối cùng Ta không nhận, thì những lời trách mắng như vậy chúng sẽ thuộc về ai?”</p>
-<span class="kinh-cite">SA 1152 - T99 0307a12–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1152 - T99 0307a12–a19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế nào là tặng nhau - SA 1152 ¶8-11</div><div class="kinh-body">
@@ -68,7 +68,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Thế nào mới gọi là quà tặng nhau, gọi là cho nhau? Thế nào gọi là không nhận quà tặng nhau, không gọi là cho nhau?”</p>
 <p class="viet">Phật bảo Tân-kỳ:</p>
 <p class="viet">“Hoặc sẽ như vầy: mắng thì trả mắng, sân thì trả sân, đánh thì trả đánh, đấu thì trả đấu; gọi là quà tặng nhau, gọi là cho nhau. Lại nữa, Tân-kỳ, hoặc mắng không trả mắng, sân không trả sân, đánh không trả đánh, đấu không trả đấu; nếu như vậy thì không phải là quà tặng nhau, không gọi là cho nhau.”</p>
-<span class="kinh-cite">SA 1152 - T99 0307a19–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1152 - T99 0307a19–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Như Lai không sân - SA 1152 ¶12-15</div><div class="kinh-body">
@@ -79,7 +79,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Không sân sao có sân,<br>Chánh mạng để chế ngự;<br>Chánh trí, tâm giải thoát,<br>Người trí tuệ không sân.</p>
 <p class="viet">Người lấy sân báo sân,<br>Thì chính là người ác;<br>Không lấy sân báo sân,<br>Chế ngự giặc khó chế.</p>
 <p class="viet">Không sân thắng sân nhuế,<br>Ba kệ nói như trước.</p>
-<span class="kinh-cite">SA 1152 - T99 0307a27–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1152 - T99 0307a27–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -90,7 +90,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, thiếu niên Tân-kỳ bạch Phật:</p>
 <p class="viet">“Bạch Cù-đàm, con xin hối lỗi. Con thật ngu, thật si, không biết phân biệt, không tốt, ở trước mặt Sa-môn Cù-đàm dám nói ra lời trách mắng, sân si, thô ác, bất thiện.”</p>
 <p class="viet">Sau khi nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1152 - T99 0307b06–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1152 - T99 0307b06–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1152/vi/tue_sy-thang" target="_blank" rel="noopener">sa1152/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

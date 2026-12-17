@@ -26,7 +26,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chân □ đà lâm trung. Thời, hữu niên thiểu danh Uất-đa-la, thị Ba-la-xa-na đệ tử, lai nghệ Phật sở, cung kính vấn tấn dĩ, thoái tọa nhất diện.</p>
 <p class="viet">Tôi nghe như vầy</p>
 <p class="viet">Một thời, Phật ở tại Ca-vi-già-la Mâu-chân-lân-đà.<br>Bấy giờ có một niên thiếu tên là Uất-đa-la, là đệ tử của Ba-la-xa-na, đi đến chỗ Phật, cung kính hỏi thăm, rồi lui ngồi một bên.</p>
-<span class="kinh-cite">SA 282 - T99 0078a23–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078a23–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Cuộc tranh biện mở đầu: tu căn không phải bịt mắt che tai
@@ -37,7 +37,7 @@ Thế Tôn hỏi Uất-đa-la: thầy con là Ba-la-xa-na có dạy các con tu 
 <p class="han">欝多羅白佛言：「我師波羅奢那說，眼不見色，耳不聽聲，是名修根。」佛告欝多羅：「若如汝波羅奢那說，盲者是修根不？所以者何？如唯盲者眼不見色。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Uất-đa-la bạch Phật ngôn: “Ngã sư Ba-la-xa-na thuyết, nhãn bất kiến sắc, nhĩ bất thính thanh, thị danh tu căn.” Phật cáo Uất-đa-la: “Nhược như nhữ Ba-la-xa-na thuyết, manh giả thị tu căn bất? Sở dĩ giả hà? Như duy manh giả nhãn bất kiến sắc.”</p>
 <p class="viet">“Thầy con nói, mắt không nhìn thấy sắc, tai không nghe tiếng; đó là tu về căn.<br>Phật bảo Uất-đa-la:<br>“Nếu như lời thầy con nói thì những người mù tu căn chăng? Vì sao? Vì chỉ có người mù mới không thấy sắc bằng mắt.”</p>
-<span class="kinh-cite">SA 282 - T99 0078a28–0078b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078a28–0078b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đòn phản biện rất gọn: nếu "tu căn" là **không để căn tiếp xúc với trần**, thì kẻ mù bẩm sinh phải là bậc tu căn — một kết luận vô lý. Ngay lúc ấy, Tôn giả A-nan đang đứng phía sau cầm quạt hầu Phật liền tiếp lời, đẩy sự phi lý sang tai: vậy người điếc cũng là bậc tu căn sao?
@@ -46,7 +46,7 @@ Thế Tôn hỏi Uất-đa-la: thầy con là Ba-la-xa-na có dạy các con tu 
 <p class="han">爾時，尊者阿難在世尊後，執扇扇佛，尊者阿難語欝多言：「如波羅奢那所說，聾者是修根不？所以者何？如唯聾者耳不聞聲。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả A-nan tại Thế Tôn hậu, chấp phiến phiến Phật, tôn giả A-nan ngữ uất đa ngôn: “Như Ba-la-xa-na sở thuyết, lung giả thị tu căn bất? Sở dĩ giả hà? Như duy lung giả nhĩ bất văn thanh.”</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan đang đứng phía sau cầm quạt hầu Phật. Tôn giả nói với Uất-đa-la:<br>“Như lời của Ba-la-xà-na nói, thì người điếc tu căn chăng? Vì sao? Vì chỉ có người điếc tai mới không nghe tiếng.”</p>
-<span class="kinh-cite">SA 282 - T99 0078b02–b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078b02–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thấy lối tu của Ba-la-xa-na đã lộ chỗ bế tắc, Thế Tôn mở ra lời dạy chính: tu căn vô thượng trong pháp luật Hiền thánh **khác hẳn** như vậy. Tôn giả A-nan liền thỉnh Phật vì các Tỳ-kheo mà giảng, để nghe xong họ vâng lời thực hành.
@@ -55,7 +55,7 @@ Thấy lối tu của Ba-la-xa-na đã lộ chỗ bế tắc, Thế Tôn mở ra
 <p class="han">爾時，世尊告尊者阿難：「異於賢聖法、律無上修諸根。」阿難白佛言：「唯願世尊為諸比丘說賢聖法、律無上修根，諸比丘聞已，當受奉行。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo tôn giả A-nan: “Dị ư hiền thánh pháp, luật vô thượng tu chư căn.” A-nan bạch Phật ngôn: “Duy nguyện Thế Tôn vị chư Tỳ-kheo thuyết hiền thánh pháp, luật vô thượng tu căn, chư Tỳ-kheo văn dĩ, đương thọ phụng hành.”</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn nói với Tôn giả A-nan:<br>“Khác sự tu căn vô thượng trong pháp luật của Hiền thánh.”<br>Tôn giả A-nan bạch Phật:<br>“Xin Đức Thế Tôn vì các Tỳ-kheo nói về sự tu căn vô thượng trong pháp luật của Hiền thánh, để cho các Tỳ-kheo nghe xong sẽ vâng lời thực hành theo.”</p>
-<span class="kinh-cite">SA 282 - T99 0078b05–b08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078b05–b08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Tu căn vô thượng: năm trường hợp nơi mắt và sắc
@@ -72,7 +72,7 @@ Phật lấy **mắt gặp sắc** làm mẫu, chia phản ứng thành **năm t
 <p class="han">佛告阿難：「諦聽，善思，當為汝說。緣眼、色，生眼識，見可意色，欲修如來厭離正念正智。眼、色緣生眼識，不可意故，修如來不厭離正念正智，眼、色緣生眼識，可意不可意，欲修如來厭離、不厭離正念正智。眼、色緣生眼識，不可意可意，欲修如來不厭離、厭離正念正智。眼、色緣生眼識，可意不可意，可不可意，欲修如來厭、不厭、俱離捨心住正念正智。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Đế thính, thiện tư, đương vị nhữ thuyết. Duyên nhãn, sắc, sinh nhãn thức, kiến khả ý sắc, dục tu Như Lai yếm ly chính niệm chính trí. Nhãn, sắc duyên sinh nhãn thức, bất khả ý cố, tu Như Lai bất yếm ly chính niệm chính trí, nhãn, sắc duyên sinh nhãn thức, khả ý bất khả ý, dục tu Như Lai yếm ly, bất yếm ly chính niệm chính trí. Nhãn, sắc duyên sinh nhãn thức, bất khả ý khả ý, dục tu Như Lai bất yếm ly, yếm ly chính niệm chính trí. Nhãn, sắc duyên sinh nhãn thức, khả ý bất khả ý, khả bất khả ý, dục tu Như Lai yếm, bất yếm, câu ly xả tâm trụ chính niệm chính trí.</p>
 <p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.<br>“Duyên mắt và sắc, nhãn thức sanh, thấy sắc vừa ý, muốn tu sự nhàm tởm của Như Lai với chánh niệm chánh trí. Do duyên mắt và sắc, nhãn thức sanh, không vừa ý, muốn tu sự không nhàm tởm của Như Lai với chánh niệm chánh trí. Do duyên mắt và sắc, nhãn thức sanh, vừa ý không vừa ý, muốn tu sự nhàm tởm không nhàm tởm của Như Lai với chánh niệm chánh trí. Do duyên mắt và sắc, nhãn thức sanh, không vừa ý vừa ý, muốn tu sự không nhàm tởm của Như Lai với chánh niệm chánh trí. Do duyên mắt và sắc, nhãn thức sanh, vừa ý không vừa ý, vừa không vừa ý, muốn tu lìa bỏ cả hai, sự nhàm tởm và không nhàm tởm của Như Lai, an trụ xả tâm, với chánh niệm chánh trí.</p>
-<span class="kinh-cite">SA 282 - T99 0078b09–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078b09–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ai đối với năm trường hợp ấy mà **tâm khéo điều phục, khéo đóng kín, khéo thủ hộ, khéo nhiếp trì, khéo tu tập** thì gọi là ở nơi mắt và sắc mà tu căn vô thượng; năm căn còn lại — tai, mũi, lưỡi, thân, ý đối với pháp — cũng nói như vậy.
@@ -81,7 +81,7 @@ Ai đối với năm trường hợp ấy mà **tâm khéo điều phục, khéo
 <p class="han">「如是，阿難！若有於此五句，心善調伏、善關閉、善守護、善攝持、善修習，是則於眼、色無上修根。耳、鼻、舌、身、意法亦如是說。阿難！是名賢聖法，律無上修根。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, A-nan! Nhược hữu ư thử ngũ cú, tâm thiện điều phục, thiện quan bế, thiện thủ hộ, thiện nhiếp trì, thiện tu tập, thị tắc ư nhãn, sắc vô thượng tu căn. Nhĩ, tỵ, thiệt, thân, ý pháp diệc như thị thuyết. A-nan! Thị danh hiền thánh pháp, luật vô thượng tu căn.”</p>
 <p class="viet">“Như vậy, A-nan, nếu có người nào đối với năm trường hợp này, tâm khéo điều phục, khéo đóng kín, khéo thủ hộ, khéo nhiếp trì, khéo tu tập, thì đó là ở nơi mắt và sắc mà tu tập căn vô thượng. Đối với tai, mũi, lưỡi, thân, ý… pháp cũng lại như vậy.<br>“Này A-nan, đó gọi là tu căn vô thượng trong pháp luật của Hiền thánh.”</p>
-<span class="kinh-cite">SA 282 - T99 0078b17–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078b17–b20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khuôn chung: "Thánh đệ tử tu căn" nơi sáu căn
@@ -92,7 +92,7 @@ Tôn giả A-nan hỏi tiếp: thế nào là **Thánh đệ tử tu căn** (b�
 <p class="han">佛告阿難：「眼、色緣生眼識，生可意，生不可意，生可意不可意。彼聖弟子如是如實知：『我眼、色緣生眼識，生可意，生不可意，生可意不可意，此則寂滅，此則勝妙，所謂俱捨；得彼捨已，離厭、不厭。譬如力士頃。如是眼、色緣生眼識生可意，生不可意，生可意不可意，俄爾盡滅，得離厭、不厭，捨。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo A-nan: “Nhãn, sắc duyên sinh nhãn thức, sinh khả ý, sinh bất khả ý, sinh khả ý bất khả ý. Bỉ thánh đệ tử như thị như thật tri: ‘Ngã nhãn, sắc duyên sinh nhãn thức, sinh khả ý, sinh bất khả ý, sinh khả ý bất khả ý, thử tắc tịch diệt, thử tắc thắng diệu, sở vị câu xả; đắc bỉ xả dĩ, ly yếm, bất yếm. Thí như lực sĩ khoảnh. Như thị nhãn, sắc duyên sinh nhãn thức sinh khả ý, sinh bất khả ý, sinh khả ý bất khả ý, nga nhĩ tận diệt, đắc ly yếm, bất yếm, xả.’</p>
 <p class="viet">“Duyên và sắc, nhãn thức sanh; cái đã sanh vừa ý, cái đã sanh không vừa ý, cái đã sanh vừa ý không vừa ý. Thánh đệ tử kia cũng phải biết như thật như vầy: ‘Ta, duyên mắt và sắc, nhãn thức sanh; cái đã sanh vừa ý, cái đã sanh không vừa ý, cái đã sanh vừa ý không vừa ý. Đây là tịch diệt, đấy là thắng diệu, tức là xả. Khi đã xả, lìa bỏ cả nhàm tởm và không nhàm tởm. Giống như người lực sĩ trong khoảnh khắc khảy móng tay; cũng vậy, duyên mắt và sắc, nhãn thức sanh; sanh vừa ý, sanh không vừa ý, sanh vừa ý không vừa ý, trong chốc lát như vậy đều diệt hết, đạt đến chỗ lìa bỏ nhàm tởm và không nhàm tởm, an trụ xả.’</p>
-<span class="kinh-cite">SA 282 - T99 0078b21–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078b21–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa282-sau-can-v1.webp" alt="Sơ đồ sáu căn trong SA282 (Thánh đệ tử tu căn): mỗi căn — mắt, tai, mũi, lưỡi, thân, ý — kèm ảnh dụ tốc độ đoạn diệt, cái vừa ý/không vừa ý vừa sanh liền diệt, an trú xả" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -107,7 +107,7 @@ Tôn giả A-nan hỏi tiếp: thế nào là **Thánh đệ tử tu căn** (b�
 <p class="han">譬如大力士夫彈指，發聲即滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như đại lực sĩ phu đàn chỉ, phát thanh tức diệt.</p>
 <p class="viet">Giống như người lực sĩ trong khoảnh khắc khảy móng tay ra tiếng liền mất</p>
-<span class="kinh-cite">SA 282 - T99 0078c03–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078c03–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 3. Mũi ngửi mùi — hoa sen không nhiễm nước
@@ -116,7 +116,7 @@ Tôn giả A-nan hỏi tiếp: thế nào là **Thánh đệ tử tu căn** (b�
 <p class="han">譬如蓮荷，水所不染。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như liên hà, thủy sở bất nhiễm.</p>
 <p class="viet">Thí như hoa sen ở dưới nước không nhiễm bùn</p>
-<span class="kinh-cite">SA 282 - T99 0078c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 4. Lưỡi nếm vị — nhổ hết nước bọt đầu lưỡi
@@ -125,7 +125,7 @@ Tôn giả A-nan hỏi tiếp: thế nào là **Thánh đệ tử tu căn** (b�
 <p class="han">譬如力士舌端唾沫，盡唾令滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như lực sĩ thiệt đoan thóa mạt, tận thóa lệnh diệt.</p>
 <p class="viet">Như người lực sĩ nhổ hết vị ra không còn gì nữa</p>
-<span class="kinh-cite">SA 282 - T99 0078c18–c19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078c18–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 5. Thân cảm xúc — viên sắt nóng gặp giọt nước
@@ -134,7 +134,7 @@ Tôn giả A-nan hỏi tiếp: thế nào là **Thánh đệ tử tu căn** (b�
 <p class="han">譬如鐵丸燒令極熱，小渧水灑，尋即消滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như thiết hoàn thiêu lệnh cực nhiệt, tiểu đế thủy sái, tầm tức tiêu diệt.</p>
 <p class="viet">Thí như viên sắt đốt thật nóng, rưới vào một giọt nước, giọt nước liền tiêu mất</p>
-<span class="kinh-cite">SA 282 - T99 0078c25–c26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0078c25–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 6. Ý nhận thức pháp — chặt ngọn cây đa-la
@@ -143,7 +143,7 @@ Tôn giả A-nan hỏi tiếp: thế nào là **Thánh đệ tử tu căn** (b�
 <p class="han">譬如力士斷多羅樹頭。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như lực sĩ đoạn đa-la thụ đầu.</p>
 <p class="viet">Thí như người lực sĩ chặt ngọn cây ta-la</p>
-<span class="kinh-cite">SA 282 - T99 0079a04–a05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0079a04–a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp sáu căn
@@ -167,7 +167,7 @@ A-nan lại hỏi: thế nào là **hữu học thấy đạo** (<span class="ha
 <p class="han">眼、色緣生眼識，生可意，生不可意，生可意不可意，彼聖弟子慚恥厭惡。耳、鼻、舌、身、意法緣生意識，生可意，生不可意，生可意不可意，彼聖弟子慚恥厭惡。阿難！是名賢聖法、律覺見跡。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhãn, sắc duyên sinh nhãn thức, sinh khả ý, sinh bất khả ý, sinh khả ý bất khả ý, bỉ thánh đệ tử tàm sỉ yếm ố. Nhĩ, tỵ, thiệt, thân, ý pháp duyên sinh ý thức, sinh khả ý, sinh bất khả ý, sinh khả ý bất khả ý, bỉ thánh đệ tử tàm sỉ yếm ố. A-nan! Thị danh hiền thánh pháp, luật giác kiến tích.</p>
 <p class="viet">“Duyên mắt và sắc sanh nhãn thức, sanh vừa ý, sanh không vừa ý, sanh vừa ý không vừa ý, đa văn Thánh đệ tử kia hổ thẹn, ghét tởm. Đối với tai, mũi, lưỡi, thân, ý và pháp làm duyên nhau sanh ra ý thức, sanh vừa ý, sanh không vừa ý, sanh vừa ý không vừa ý, đa văn Thánh đệ tử kia hổ thẹn, ghét tởm. Này A-nan, đó gọi là hữu học thấy đạo trong pháp luật Hiền thánh.</p>
-<span class="kinh-cite">SA 282 - T99 0079a09–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0079a09–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa282-ba-kieu-v1.webp" alt="Sơ đồ ba kiểu tu căn trong SA282 đối chiếu MN152: vô thượng tu căn (năm trường hợp như Như Lai) · Thánh đệ tử tu căn (biết như thật, sáu ảnh dụ xả tức khắc) · hữu học thấy đạo (hổ thẹn, ghét tởm) — thứ tự đảo so với ba hạng người của MN152" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -182,7 +182,7 @@ Phật khép bằng lời sách tấn quen thuộc: việc một bậc Đạo s�
 <p class="han">佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 282 - T99 0079a17–a18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 282 - T99 0079a17–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa282/vi/tue_sy-thang" target="_blank" rel="noopener">sa282/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 > **Ghi chú bản dịch (§6.4):** Dòng kết Hán chép "<span class="han">尊者阿難聞佛所說，歡喜奉行</span> <span class="hanviet-inline">(Tôn giả A-nan văn Phật sở thuyết, hoan hỷ phụng hành)</span>" — tức **Tôn giả A-nan** nghe Phật dạy mà hoan hỷ (phù hợp với việc cả bài được giảng riêng cho A-nan); bản Việt chuyển thành "các Tỳ-kheo", theo công thức kết kinh quen thuộc.

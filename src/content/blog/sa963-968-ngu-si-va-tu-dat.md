@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Vì biết sắc nên không thấy như vầy, không nói như vầy: ‘Thế gian thường, đây là chân thật, ngoài ra đều là hư vọng… cho đến sau khi chết chẳng phải có, chẳng phải không’. Và vì biết thọ, tưởng, hành, thức nên không thấy như vầy, không nói như vầy: ‘Thế gian thường, đây là chân thật, ngoài ra đều là hư vọng… cho đến sau khi chết chẳng phải có, chẳng phải không’.”</p>
 <p class="viet">Cũng như không biết và biết, nên không thấy và thấy như vầy. Cũng vậy, không nhận thức, có nhận thức; không đoạn, đoạn; không quán, quán; không sát, sát; không giác, giác.</p>
 <p class="viet">Phật nói kinh này xong, Bà-sa xuất gia nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">SA 963 - T99 0246a19–b11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa963/vi/tue_sy-thang" target="_blank" rel="noopener">sa963/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 963 - T99 0246a19–b11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa963/vi/tue_sy-thang" target="_blank" rel="noopener">sa963/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA964 - Kinh Xuất Gia (<span class="han">出家</span>)
@@ -133,7 +133,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Chư Thiên đã nói trước cho Ta rồi, nay các ông lại nói. Như Lai đã thành tựu tri kiến đệ nhất, cũng như Tỳ-kheo Bà-sa có đức lực như vậy.”</p>
 <p class="viet">Bấy giờ Thế Tôn vì Tỳ-kheo Bà-sa kia mà nói thọ ký bậc nhất.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 964 - T99 0246b13–0247c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa964/vi/tue_sy-thang" target="_blank" rel="noopener">sa964/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 964 - T99 0246b13–0247c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa964/vi/tue_sy-thang" target="_blank" rel="noopener">sa964/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bà-sa hỏi về pháp thiện và bất thiện, rồi xin xuất gia trong Chánh pháp. Sau khi tu tập, vị ấy chứng quả và được Đức Phật thọ ký là bậc nhất; kinh nêu Bà-sa làm ví dụ cho đức lực của một Tỳ-kheo tu tập đến cùng.
@@ -161,7 +161,7 @@ Bà-sa hỏi về pháp thiện và bất thiện, rồi xin xuất gia trong Ch
 <p class="viet">Lúc ấy, Tôn giả A-nan đang cầm quạt đứng hầu sau Phật. Tôn giả bảo xuất gia ngoại đạo Uất-đê-ca:</p>
 <p class="viet">“Ban đầu ông đã hỏi nghĩa này. Nay lại hỏi theo cách nói khác, cho nên Thế Tôn không ký thuyết. Này Uất-đê-ca, nay tôi sẽ vì ông mà nói thí dụ. Phàm người trí mà nghe thí dụ thì sẽ hiểu. Ví như quốc vương có thành lũy bao quanh bốn bề kiên cố; đường giao thông bằng phẳng và chỉ có một cửa. Người đứng giữ cửa lại là một người thông minh, sáng suốt, thường khéo đoán xét. Bên ngoài có người đến, nếu người đáng vào thì cho phép vào; người không đáng vào thì không cho phép. Khắp chu vi vòng thành, muốn tìm cửa thứ hai cũng không thể được. Ngay đến lỗ ra vào của chó mèo cũng không, huống chi là cửa thứ hai! Người giữ cửa thành kia cũng không biết rõ người vào kẻ ra là ai, nhưng người này biết tất cả người ra hay vào chỉ từ cửa này, chứ không phải nơi nào khác. Cũng vậy, Thế Tôn tuy không dụng tâm để biết rõ tất cả chúng sanh thế gian, hay chỉ một phần ít, từ con đường này xuất. Nhưng biết chúng sanh hết khổ, cứu cánh biên tế khổ, tất cả đều từ đạo này mà xuất.”</p>
 <p class="viet">Sau khi xuất gia ngoại đạo Uất-đê-ca nghe những gì Phật nói, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 965 - T99 0247c15–0248a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa965/vi/tue_sy-thang" target="_blank" rel="noopener">sa965/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 965 - T99 0247c15–0248a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa965/vi/tue_sy-thang" target="_blank" rel="noopener">sa965/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA966 - Kinh Phú-lân-ni (<span class="han">分匿</span>)
@@ -179,7 +179,7 @@ Bà-sa hỏi về pháp thiện và bất thiện, rồi xin xuất gia trong Ch
 <p class="viet">“Như những gì ông đã nói, không hủy báng Như Lai, không mất thứ tự, như Ta ký thuyết; nói pháp như pháp, nói tùy thuận pháp, không bị các nhà luận nghĩ hiềm trách. Vì sao? Này Phú-lân-ni, vì trước tiên, các chúng sanh đã có ngã mạn, tà mạn; tà mạn bức bách, tà mạn tập khởi, không hiện quán tà mạn, rối loạn như ruột chó, như vòng móc sắt, như cỏ rối, qua lại rong ruổi đời này sang đời khác, đời khác sang đời này, rong ruổi tới lui không thể lìa xa.</p>
 <p class="viet">“Này Phú-lân-ni, tất cả chúng sanh đối với tà mạn, nếu ai vĩnh viễn diệt tận không còn sót, thì tất cả những chúng sanh đó lúc nào cũng an ổn, khoái lạc.”</p>
 <p class="viet">Phật nói kinh này xong, Tỳ-kheo Phú-lân-ni nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 966 - T99 0248a16–b10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa966/vi/tue_sy-thang" target="_blank" rel="noopener">sa966/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 966 - T99 0248a16–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa966/vi/tue_sy-thang" target="_blank" rel="noopener">sa966/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA967 - Kinh Câu-ca-na (<span class="han">俱迦那</span>)
@@ -223,7 +223,7 @@ Bà-sa hỏi về pháp thiện và bất thiện, rồi xin xuất gia trong Ch
 <p class="viet">Câu ca-na ngoại đạo nói:</p>
 <p class="viet">“Lạ thay! Đệ tử của Đại Sư mà ta được cùng luận nghị. Nếu ta biết Tôn giả này là Tôn giả A-nan-đà thì không dám mở lời hỏi.”</p>
 <p class="viet">Nói những lời này xong liền bỏ đi.</p>
-<span class="kinh-cite">SA 967 - T99 0248b12–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa967/vi/tue_sy-thang" target="_blank" rel="noopener">sa967/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 967 - T99 0248b12–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa967/vi/tue_sy-thang" target="_blank" rel="noopener">sa967/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA968 - Kinh Cấp Cô Độc (<span class="han">須達</span>)
@@ -287,7 +287,7 @@ Bà-sa hỏi về pháp thiện và bất thiện, rồi xin xuất gia trong Ch
 <p class="viet">Phật bảo gia chủ Cấp Cô Độc:</p>
 <p class="viet">“Lành thay! Lành thay! Hãy nên tùy lúc hàng phục các ngoại đạo ngu si, kiến lập chánh luận.”</p>
 <p class="viet">Phật nói kinh này xong, gia chủ Cấp Cô Độc nghe những gì Phật dạy, hoan hỷ tùy hỷ đảnh lễ mà lui.</p>
-<span class="kinh-cite">SA 968 - T99 0248c07–0249a28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa968/vi/tue_sy-thang" target="_blank" rel="noopener">sa968/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 968 - T99 0248c07–0249a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa968/vi/tue_sy-thang" target="_blank" rel="noopener">sa968/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Cấp Cô Độc không tranh luận bằng lý lẽ của người khác. Ông nói điều mình hiểu: cái gì do duyên sanh thì vô thường, vô thường là khổ, khổ thì không phải của ta. Một cư sĩ hiểu pháp chắc chắn như vậy được Phật khen ngợi.

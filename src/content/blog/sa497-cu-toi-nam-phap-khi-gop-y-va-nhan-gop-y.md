@@ -42,7 +42,7 @@ Kinh mở đầu bằng một câu hỏi rất thực tế:
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả Xá-lợi-phất đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nếu Tỳ-kheo cử tội muốn cử tội người khác, khiến cho tâm an trụ, thì cần có bao nhiêu pháp để được cử tội người khác?”</p>
-<span class="kinh-cite">SA 497 - T99 0129b26–b28 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0129b26–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Năm pháp
@@ -58,7 +58,7 @@ Phật đáp bằng năm điều:
 <p class="viet">“Bạch Thế Tôn, Tỳ-kheo bị cử tội, phải dùng bao nhiêu pháp để tự an được tâm mình?”</p>
 <p class="viet">Phật dạy Xá-lợi-phất:</p>
 <p class="viet">“Tỳ-kheo bị cử tội phải nhờ vào năm pháp khiến cho tâm mình được an. Phải nghĩ rằng, ‘Người này do đâu mà biết được? Hãy là sự thật chứ đừng là không thật. Mong cho đúng thời, chứ đừng khiến phi thời. Mong cho vì ích lợi chứ đừng khiến không vì ích lợi. Mong nhu nhuyến, đừng khiến thô bạo. Mong là từ tâm, đừng khiến sân hận. Này Xá-lợi-phất, người bị cử tội phải đủ năm pháp này thì mới tự an được tâm mình.”</p>
-<span class="kinh-cite">SA 497 - T99 0129b28–c09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0129b28–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Năm điều này dùng được cho cả hai phía: người góp ý tự xét mình trước khi nói, người nghe góp ý cũng tự hỏi lời ấy có thật, đúng lúc, có ích không.
@@ -78,7 +78,7 @@ Xá-lợi-phất hỏi đến trường hợp nêu lỗi sai:
 <p class="viet">“Bạch Thế Tôn, Tỳ-kheo bị cử tội không đúng sự thật, phải dùng bao nhiêu pháp để khiến cho không bị hối hận?”</p>
 <p class="viet">Phật dạy Xá-lợi-phất:</p>
 <p class="viet">“Tỳ-kheo bị cử tội không đúng, thì phải nhờ vào năm pháp để không tự mình phải hối hận. Người này phải nghĩ như vầy, ‘Tỳ-kheo kia cử tội không thật, chứ chẳng phải thật; phi thời chứ chẳng phải thời; không vì lợi ích chứ chẳng phải vì lợi ích, thô bạo chứ chẳng phải nhu nhuyến, sân hận chứ không phải từ tâm. Ta thật sự không phải hối hận.’ Tỳ-kheo bị cử tội không thật đó phải nhờ vào năm pháp này để tự an tâm mình, không tự mình phải hối hận.”</p>
-<span class="kinh-cite">SA 497 - T99 0129c09–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0129c09–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. Khi lời nêu lỗi đúng
@@ -96,7 +96,7 @@ Rồi đến trường hợp nêu lỗi đúng:
 <p class="viet">“Bạch Thế Tôn, Tỳ-kheo bị cử tội đúng, thì phải bằng bao nhiêu pháp vì lợi ích để không bị hối hận?”</p>
 <p class="viet">Phật dạy Xá-lợi-phất:</p>
 <p class="viet">“Tỳ-kheo bị cử tội đúng, thì phải bằng năm pháp lợi ích này để không bị hối hận. Nên nói như vầy, ‘Tỳ-kheo này cử tội đúng chứ không phải không đúng, ông chớ hối hận; đúng thời chứ không phải phi thời; nghĩa lợi chứ không phải không nghĩa lợi; nhu nhuyến chứ không phải thô bạo; có từ tâm chứ không phải sân hận, ông chớ hối hận.”</p>
-<span class="kinh-cite">SA 497 - T99 0129c27–0130a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0129c27–0130a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. Bị nêu lỗi đúng mà sân
@@ -114,7 +114,7 @@ Có khi lời nêu lỗi đúng mà người nghe vẫn giận:
 <p class="viet">“Bạch Thế Tôn, có người cử tội đúng, có người không đúng; đối với hai người này con tự an tâm. Nếu kia đúng sự thật thì con phải tự biết. Nếu kia không đúng thì con phải tự hóa giải rằng, ‘Điều đó không đúng, nay ta tự biết là không có lỗi này.’ Bạch Thế Tôn, con phải như vậy, như những gì Thế Tôn đã dạy trong kinh Thí dụ xẻ gỗ, dạy các Sa-môn: ‘Nếu có giặc đến bắt ông, rồi dùng cưa, cưa xẻ thân ông. Các ông đối với giặc mà khởi lên niệm ác, nói lời ác, thì tự sanh ra chướng ngại. Cho nên, Tỳ-kheo, nếu bị giặc dùng cưa, cưa xẻ thân các ông, các ông đối với giặc chớ khởi lòng ác và nói lời ác, chỉ tự làm chướng ngại mình mà thôi. Đối với những người đó nên sanh lòng từ bi, không oán hận; chứng nhập, thành tựu và trú với từ tâm cùng khắp bốn phương cảnh giới.’ Cho nên, bạch Thế Tôn, con phải như vậy, như lời Thế Tôn đã dạy, đối với cái khổ thân bị cưa xẻ mà còn tự an nhẫn; huống chi những cái khổ nhỏ nhặt, hay những lời phỉ báng nhỏ nhặt mà không an nhẫn được. Vì mục đích của Sa-môn, vì ước muốn của Sa-môn, muốn đoạn trừ pháp bất thiện, muốn tu tập pháp thiện thì đối với pháp bất thiện này nên đoạn trừ; và đối với pháp thiện thì nên phương tiện tu tập tinh cần, khéo tự phòng ngừa, buộc niệm tư duy, không để buông lung. Hãy tu học như vậy.”</p>
 <p class="viet">Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nếu con cử tội Tỳ-kheo khác, đúng sự thật chứ không phải không thật; đúng thời chứ không phải không đúng thời; có nghĩa lợi chứ không phải không nghĩa lợi; nhu nhuyến chứ không phải thô bạo; có từ tâm chứ không phải sân hận, nhưng có Tỳ-kheo bị cử tội kia vẫn ôm lòng thù hận.”</p>
-<span class="kinh-cite">SA 497 - T99 0130a11–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0130a11–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Xá-lợi-phất tự nói về mình: đúng thì tự biết, sai thì tự hóa giải. Tâm không phụ thuộc vào việc người khác nói đúng hay sai.
@@ -134,7 +134,7 @@ Phật hỏi lại Xá-lợi-phất:
 <p class="viet">“Những hạng Tỳ-kheo nào nghe ông cử tội mà không sân hận?”</p>
 <p class="viet">Xá-lợi-phất bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, nếu có Tỳ-kheo nào tâm không cong vạy, không giả dối, lừa gạt, có chánh tín, biết hổ thẹn, tinh cần chánh niệm, chánh định, trí tuệ, không ngã mạn, không bỏ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, tôn sùng Niết-bàn, vì pháp xuất gia, không vì kế sống; những Tỳ-kheo như vậy nghe con cử tội thì hoan hỷ nhận lãnh như uống cam lộ. Như người nữ dòng Sát-lợi hay Bà-la-môn tắm gội sạch sẽ, được hoa đẹp đẽ, yêu thích, đội lên đầu, cài lên đầu. Cũng vậy, nếu Tỳ-kheo nào không cong vạy, không giả dối, lừa gạt, chánh tín, có hổ thẹn, tinh cần, chánh niệm, chánh định, trí tuệ, không ngã mạn, tâm giữ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, siêng tu tập, tự tỉnh giác, vì pháp xuất gia, chí cầu Niết-bàn, thì Tỳ-kheo như vậy khi nghe con cử tội vui vẻ nhận lãnh như uống cam lộ.”</p>
-<span class="kinh-cite">SA 497 - T99 0130b07–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0130b07–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Ai nên được dạy dỗ
@@ -145,7 +145,7 @@ Phật hỏi lại Xá-lợi-phất:
 <p class="viet">Phật bảo Xá-lợi-phất:</p>
 <p class="viet">“Nếu Tỳ-kheo nào cong vạy, giả dối, lừa gạt, bất tín, không hổ thẹn, biếng nhác, mất niệm, không định, ác tuệ, ngã mạn, trái với hạnh viễn ly, không kính Giới luật, không trọng hạnh Sa-môn, không cầu Niết-bàn, vì kế sống xuất gia, thì đối với Tỳ-kheo như vậy không nên dạy dỗ và nói chuyện. Vì sao? Vì những Tỳ-kheo này phá phạm hạnh. Nếu Tỳ-kheo nào không cong vạy, không giả dối, không lừa gạt, có lòng tin, hổ thẹn, tinh cần, chánh niệm, chánh định, trí tuệ, không ngã mạn, tâm giữ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, chí sùng Niết-bàn, vì pháp xuất gia, thì những Tỳ-kheo như vậy phải nên dạy dỗ. Vì sao? Vì những Tỳ-kheo này thường tu phạm hạnh, có thể tự đứng vững.”</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 497 - T99 0130b25–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 497 - T99 0130b25–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

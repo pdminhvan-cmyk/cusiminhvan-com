@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu người sát sanh, mà tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, sẽ bị chết yểu. Sự lấy của không cho được tập nhiều, hành nhiều, sẽ rơi vào địa ngục. Nếu sanh vào loài người, tiền của nhiều khó khăn. Sự tà dâm được tập nhiều, hành nhiều, sẽ rơi vào địa ngục. Nếu sanh vào loài người, vợ con của nó bị người xâm phạm. Sự nói dối tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, sẽ bị người khác chê bai luôn. Sự nói hai lưỡi được tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, sẽ bị bạn bè thân hữu xa lìa, chia rẽ. Sự nói thô ác được tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, thường nghe những tiếng xấu. Sự nói lời thêu dệt được tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, lời nói không được tin dùng. Tham dục được tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, tham dục kia sẽ tăng trưởng. Sân nhuế được tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, sân nhuế kia sẽ tăng trưởng. Tà kiến được tập nhiều, hành nhiều, sẽ sanh vào địa ngục. Nếu sanh vào loài người, ngu si kia sẽ tăng trưởng.</p>
 <p class="viet">“Nếu sự lìa bỏ sát sanh được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, chắc sẽ được sống lâu. Nếu sự lìa bỏ trộm cướp được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, tiền tài sẽ không mất. Nếu sự không tà dâm được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, vợ con sẽ thuần lương. Nếu sự không nói dối được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, sẽ không bị chê bai. Nếu sự không nói hai lưỡi được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, thân hữu sẽ bền vững. Nếu sự không nói lời ác được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, sẽ được nghe những âm thanh dịu dàng. Nếu sự không nói lời thêu dệt được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, lời nói sẽ được tin dùng. Nếu sự không tham lam được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, ái dục sẽ không tăng trưởng. Nếu sự không sân nhuế được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh vào loài người, sân nhuế sẽ không tăng trưởng. Nếu chánh kiến được tu tập, tu tập nhiều, sẽ được sanh lên trời. Nếu sanh làm người, ngu si sẽ không tăng trưởng.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1048 - T99 0274a26–b22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1048/vi/tue_sy-thang" target="_blank" rel="noopener">sa1048/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1048 - T99 0274a26–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1048/vi/tue_sy-thang" target="_blank" rel="noopener">sa1048/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1049 - Kinh Na Nhân (<span class="han">徒生</span>)
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Sát sanh có ba thứ: Sanh khởi từ tham, sanh khởi từ sân, sanh khởi từ si,… cho đến tà kiến cũng có ba thứ: Sanh khởi từ tham, sanh khởi từ sân, sanh khởi từ si.</p>
 <p class="viet">“Lìa sát sanh cũng có ba thứ: Sanh khởi từ không tham, sanh khởi từ không sân, sanh khởi từ không si,… cho đến lìa tà kiến cũng có ba thứ: Sanh khởi từ không tham, sanh khởi từ không sân, sanh khởi từ không si.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1049 - T99 0274b24–b29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1049/vi/tue_sy-thang" target="_blank" rel="noopener">sa1049/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1049 - T99 0274b24–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1049/vi/tue_sy-thang" target="_blank" rel="noopener">sa1049/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA1050 - Kinh Pháp Xuất Không Xuất (<span class="han">出不出</span>)
@@ -69,7 +69,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, tại nước Xá-vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nói là có pháp xuất và pháp xuất không xuất. Những gì là pháp xuất và pháp xuất không xuất? Nghĩa là không sát sanh, là sự xuất ly đối với sát sanh,… cho đến chánh kiến, là sự xuất ly đối với tà kiến.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1050 - T99 0274c02–c05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1050/vi/tue_sy-thang" target="_blank" rel="noopener">sa1050/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1050 - T99 0274c02–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1050/vi/tue_sy-thang" target="_blank" rel="noopener">sa1050/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1051 - Kinh Bờ Kia Bờ Này (<span class="han">岸</span>)
@@ -87,7 +87,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Đối Chánh pháp luật này,<br>Nếu quán pháp, tướng pháp;<br>Thì họ qua bờ kia,<br>Hàng phục bọn ma chết.</p>
 <p class="viet">Sau khi Bà-la-môn Sanh Văn nghe những gì Phật dạy, hoan hỷ tùy hỷ, từ chỗ ngồi đứng dậy ra về.</p>
 <p class="viet">Cũng vậy, ba kinh: Những gì Tỳ-kheo khác hỏi, Tôn giả A-nan hỏi và Phật hỏi các Tỳ-kheo, cũng nói như trên.</p>
-<span class="kinh-cite">SA 1051 - T99 0274c07–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1051/vi/tue_sy-thang" target="_blank" rel="noopener">sa1051/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1051 - T99 0274c07–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1051/vi/tue_sy-thang" target="_blank" rel="noopener">sa1051/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bài kệ thừa nhận "một ít người" qua được bờ kia, nhiều người còn chạy quanh bờ này. Không phải lời chê bai, mà là lời mời: ai quán pháp đúng như pháp thì đều qua được.
@@ -103,7 +103,7 @@ Bài kệ thừa nhận "một ít người" qua được bờ kia, nhiều ngư
 <p class="viet">“Thế nào là pháp ác? Sát sanh, trộm cướp, tà dâm, nói dối, nói hai lưỡi, nói ác khẩu, nói thêu dệt, tham, sân, tà kiến. Đó gọi là pháp ác.</p>
 <p class="viet">“Thế nào là pháp chân thật? Lìa sát sanh,… cho đến chánh kiến. Đó gọi là pháp chân thật.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1052 - T99 0274c20–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1052/vi/tue_sy-thang" target="_blank" rel="noopener">sa1052/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1052 - T99 0274c20–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1052/vi/tue_sy-thang" target="_blank" rel="noopener">sa1052/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 6. SA1053 - Kinh Ác Pháp (<span class="han">惡法</span>)
@@ -119,7 +119,7 @@ Bài kệ thừa nhận "một ít người" qua được bờ kia, nhiều ngư
 <p class="viet">“Thế nào là pháp chân thật? Lìa sát sanh,… cho đến chánh kiến.</p>
 <p class="viet">“Thế nào là pháp chân thật chân thật? Tự mình không sát sanh, dạy người không sát sanh,… cho đến tự mình thực hành chánh kiến, lại đem chánh kiến dạy cho người thực hành. Đó gọi là pháp chân thật chân thật.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1053 - T99 0274c27–0275a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1053/vi/tue_sy-thang" target="_blank" rel="noopener">sa1053/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1053 - T99 0274c27–0275a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1053/vi/tue_sy-thang" target="_blank" rel="noopener">sa1053/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 7. SA1054 - Kinh Pháp Chân Nhân (<span class="han">善男子</span>)
@@ -133,7 +133,7 @@ Bài kệ thừa nhận "một ít người" qua được bờ kia, nhiều ngư
 <p class="viet">“Thế nào là người nam bất thiện? Người sát sanh,… cho đến người tà kiến. Đó gọi là người nam bất thiện.</p>
 <p class="viet">“Thế nào là người nam thiện? Người không sát sanh,… cho đến chánh kiến. Đó gọi là người nam thiện.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe nhũng gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1054 - T99 0275a09–a13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1054/vi/tue_sy-thang" target="_blank" rel="noopener">sa1054/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1054 - T99 0275a09–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1054/vi/tue_sy-thang" target="_blank" rel="noopener">sa1054/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 8. SA1055 - Kinh Mười Pháp (1) (<span class="han">不善男子</span>)
@@ -149,7 +149,7 @@ Bài kệ thừa nhận "một ít người" qua được bờ kia, nhiều ngư
 <p class="viet">“Thế nào là người nam thiện? Người không sát sanh… cho đến chánh kiến. Đó gọi là người nam thiện.</p>
 <p class="viet">“Thế nào là người nam thiện hơn người nam thiện? Tự mình không sát sanh và dạy người không sát sanh,… cho đến tự thực hành chánh kiến, lại đem chánh kiến dạy người khác thực hành. Đó gọi là người nam thiện.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1055 - T99 0275a15–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1055/vi/tue_sy-thang" target="_blank" rel="noopener">sa1055/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1055 - T99 0275a15–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1055/vi/tue_sy-thang" target="_blank" rel="noopener">sa1055/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Bậc cao nhất không chỉ là người tự giữ mình, mà là người còn giúp người khác sống thiện. Ảnh hưởng của mình lên người khác cũng là một phần của đạo đức.

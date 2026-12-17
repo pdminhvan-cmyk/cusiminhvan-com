@@ -29,7 +29,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 <p class="viet">“Chấp thủ nên sanh đắm trước. Không chấp thủ, không đắm trước. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Thưa vâng, chúng con xin theo lời dạy.”</p>
-<span class="kinh-cite">SA 43 - T99 0010c20–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 43 - T99 0010c20–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Vì chấp thủ mà tâm loạn
@@ -42,7 +42,7 @@ Thế Tôn mô tả một chuỗi nhân quả rất cụ thể. Người chưa h
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Thế nào là do chấp thủ nên sanh đắm trước? Phàm phu ngu si không học, đối với sắc thấy là ngã, khác ngã, hay ở trong nhau; thấy sắc là ngã, hay ngã sở để mà chấp thủ. Khi đã chấp thủ, nếu sắc kia chuyển biến hay đổi khác, thì tâm cũng chuyển theo. Khi tâm đã chuyển theo, thì sanh ra sự chấp thủ, nắm giữ tâm mà trụ. Sau khi trụ, sanh ra sợ hãi, chướng ngại tâm loạn, do thủ trước vậy.</p>
 <p class="viet">“Phàm phu ngu si vô học, ở nơi thọ, tưởng, hành, thức thấy là ngã, khác ngã, hay ở trong nhau; thấy thức là ngã, hay ngã sở để mà chấp thủ. Khi đã chấp thủ, nếu thức kia chuyển biến hay đổi khác, thì tâm cũng chuyển theo. Khi tâm đã chuyển theo, thì sanh ra sự chấp thủ, nắm giữ tâm mà trụ. Sau khi trụ, sanh ra sợ hãi, chướng ngại tâm loạn; do thủ trước vậy. Đó gọi là thủ trước.</p>
-<span class="kinh-cite">SA 43 - T99 0010c22–0011a01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 43 - T99 0010c22–0011a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Không chấp thủ thì không dao động
@@ -55,7 +55,7 @@ Phần đối lại giữ nguyên từng bước, chỉ đổi dấu: không th�
 <p class="viet">“Thế nào là không thủ, thì không đắm? Đa văn Thánh đệ tử ở nơi sắc không thấy ngã, khác ngã, hay ở trong nhau; ở nơi sắc không thấy ngã và ngã sở để mà chấp thủ. Không thấy ngã và ngã sở để mà chấp thủ, khi sắc kia chuyển biến, hay đổi khác, thì tâm cũng không chuyển theo. Tâm không chuyển theo, không sanh thủ trước, nắm giữ tâm mà trụ. Do không nắm giữ tâm mà trụ, không sanh sợ hãi, chướng ngại, tâm loạn; do không thủ trước vậy.</p>
 <p class="viet">“Cũng vậy, ở nơi thọ, tưởng, hành, thức không thấy ngã, khác ngã, hay ở trong nhau; ở nơi thức không thấy ngã và ngã sở để mà chấp thủ. Không thấy ngã và ngã sở để mà chấp thủ, khi thức kia chuyển biến, hay đổi khác, thì tâm cũng không chuyển theo. Tâm không chuyển theo, không sanh thủ trước, nắm giữ tâm mà trụ. Do không nắm giữ tâm mà trụ, không sanh sợ hãi, chướng ngại, tâm loạn; do không thủ trước vậy. Đó gọi là không thủ trước.</p>
 <p class="viet">“Đó gọi là thủ trước và không thủ trước.”</p>
-<span class="kinh-cite">SA 43 - T99 0011a01–a11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 43 - T99 0011a01–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -64,7 +64,7 @@ Phần đối lại giữ nguyên từng bước, chỉ đổi dấu: không th�
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 43 - T99 0011a11–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 43 - T99 0011a11–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa43/vi/tue_sy-thang" target="_blank" rel="noopener">sa43/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Các ông nghĩ thế nào, đất trên móng tay Ta nhiều, hay đất ở đại địa này nhiều?”</p>
 <p class="viet">Các Tỳ-kheo bạch Phật:</p>
 <p class="viet">“Bạch Thế Tôn, đất trong móng tay của Thế Tôn là rất ít, ít lắm, còn đất ở đại địa thì nhiều vô lượng, cho đến không thể dùng toán số, hay thí dụ để so sánh được.”</p>
-<span class="kinh-cite">SA 442 - T99 0114a22–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 442 - T99 0114a22–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chúng sanh thấy được và vi tế - SA 442 ¶4</div><div class="kinh-body">
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Như giáp thướng thổ giả, nhược chư chúng sanh, hình khả kiến giả, diệc phục như thị. Kỳ hình vi tế, bất khả kiến giả, như đại địa thổ. Thị cố, Tỳ-kheo! Ư tứ thánh đế vị vô gian đẳng giả, đương cần phương tiện, học vô gian đẳng.”</p>
 <p class="viet">Phật bảo các Tỳ-kheo:</p>
 <p class="viet">“Cũng như vậy, thân hình các chúng sanh mà có thể thấy được thì như đất trên móng tay; còn thân hình của chúng sanh vi tế không thể thấy được nhiều như đất trên đại địa. Cho nên, Tỳ-kheo, đối với bốn Thánh đế, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
-<span class="kinh-cite">SA 442 - T99 0114a26–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 442 - T99 0114a26–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như lục địa, như thị thủy tính diệc nhĩ.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <p class="viet">Như đất liền nói trên, về thủy tánh cũng lại như vậy.</p>
-<span class="kinh-cite">SA 442 - T99 0114a29–b02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 442 - T99 0114a29–b02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

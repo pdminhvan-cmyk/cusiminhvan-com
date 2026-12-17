@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Giống như trụ đá dài mười sáu khuỷu tay, được cắm sâu xuống đất tám khuỷu tay, dù bốn phương có gió thổi cũng không thể làm lay động. Cũng vậy, nếu Sa-môn, Bà-la-môn nào mà biết như thật Khổ Thánh đế; biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, Sa-môn, Bà-la-môn này có đến các chỗ luận nghị mà không thể bị khuất phục, tâm người này giải thoát, tuệ giải thoát, có thể khiến cho Sa-môn, Bà-la-môn khác ngược lại sanh ra lo khổ. Biết như thật, thấy như thật như vậy đều là do tập hành của đời trước nên khiến trí tuệ không thể khuynh động. Cho nên, Tỳ-kheo, đối với bốn Thánh đế phải siêng năng tìm phương tiện, khởi ý muốn tăng thượng, tinh tấn tu học.”</p>
-<span class="kinh-cite">SA 399 - T99 0107b17–b25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa399/vi/tue_sy-thang" target="_blank" rel="noopener">sa399/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 399 - T99 0107b17–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa399/vi/tue_sy-thang" target="_blank" rel="noopener">sa399/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -47,7 +47,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thị kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 399 - T99 0107b25–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa399/vi/tue_sy-thang" target="_blank" rel="noopener">sa399/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 399 - T99 0107b25–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa399/vi/tue_sy-thang" target="_blank" rel="noopener">sa399/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

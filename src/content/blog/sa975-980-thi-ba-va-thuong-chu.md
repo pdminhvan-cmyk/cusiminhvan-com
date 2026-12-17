@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bổ-lũ-để-ca bạch Phật:</p>
 <p class="viet">“Thưa Cù-đàm, ý nghĩa ấy là chỗ Tỳ-kheo cần nỗ lực. Sự kiên cố này là chỗ Tỳ-kheo cần nỗ lực. Đó chính là tận trừ các hữu lậu.”</p>
 <p class="viet">Sau khi nghe những gì Phật dạy, xuất gia ngoại đạo Bổ-lũ-đê-ca hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 975 - T99 0252a23–b26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa975/vi/tue_sy-thang" target="_blank" rel="noopener">sa975/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 975 - T99 0252a23–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa975/vi/tue_sy-thang" target="_blank" rel="noopener">sa975/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA976 - Kinh Thi-bà (1) (<span class="han">尸婆</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Phật bảo Thi-bà:</p>
 <p class="viet">“Nếu Tỳ-kheo A-la-hán nào các lậu đã tận… cho đến chánh trí khéo giải thoát, chính lúc này giác tri tham dục vĩnh viễn sạch hết không còn và giác tri sân nhuế, ngu si vĩnh viễn sạch hết không còn, nên không còn tạo lại các điều ác, lúc nào cũng thực hành các điều lành. Thi-bà, đó gọi là học những gì nên học.”</p>
 <p class="viet">Sau khi xuất gia ngoại đạo Thi-bà nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 976 - T99 0252b28–c11 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa976/vi/tue_sy-thang" target="_blank" rel="noopener">sa976/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 976 - T99 0252b28–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa976/vi/tue_sy-thang" target="_blank" rel="noopener">sa976/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 3. SA977 - Kinh Thi-bà (2) (<span class="han">尸婆</span>)
@@ -94,7 +94,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, hôm nay con có thể xuất gia, thọ cụ túc, trở thành Tỳ-kheo ở trong Chánh pháp luật chăng?”</p>
 <p class="viet">Phật bảo Thi-bà:</p>
 <p class="viet">“Nay người được xuất gia…” Nói như trên,… cho đến tâm thiện giải thoát, đắc A-la-hán.</p>
-<span class="kinh-cite">SA 977 - T99 0252c13–0253a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa977/vi/tue_sy-thang" target="_blank" rel="noopener">sa977/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 977 - T99 0252c13–0253a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa977/vi/tue_sy-thang" target="_blank" rel="noopener">sa977/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Kinh này rất cần cho người trẻ: khi bị bệnh, không nên tự trách "chắc do nghiệp" mà bỏ chữa trị. Phật chỉ ra nhiều nguyên nhân cụ thể như cơ thể, thời tiết, tự mình hay người khác làm hại. Bệnh thì đi khám; nghiệp thì sửa bằng việc làm hôm nay.
@@ -128,7 +128,7 @@ Kinh này rất cần cho người trẻ: khi bị bệnh, không nên tự trá
 <p class="viet">Phật bảo Thương chủ xuất gia ngoại đạo:</p>
 <p class="viet">“Nay ông có thể được xuất gia tu phạm hạnh, thọ giới cụ túc, trở thành Tỳ-kheo ở trong Chánh pháp luật.”</p>
 <p class="viet">Sau khi được xuất gia như vậy rồi ông tư duy… cho đến tâm thiện giải thoát, đắc quả A-la-hán.</p>
-<span class="kinh-cite">SA 978 - T99 0253a27–c23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa978/vi/tue_sy-thang" target="_blank" rel="noopener">sa978/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 978 - T99 0253a27–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa978/vi/tue_sy-thang" target="_blank" rel="noopener">sa978/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA979 - Tu-bạt-đà-la, đệ tử cuối cùng
@@ -171,7 +171,7 @@ Kinh này rất cần cho người trẻ: khi bị bệnh, không nên tự trá
 <p class="viet">Bấy giờ, Thế Tôn bảo Tu-bạt-đà-la:</p>
 <p class="viet">“Tỳ-kheo này, hãy đến đây tu hành phạm hạnh.”</p>
 <p class="viet">Ngay lúc ấy Tôn giả Tu-bạt-đà-la liền được xuất gia thọ giới cụ túc, trở thành Tỳ-kheo. Từ đó tư duy như vậy… cho đến tâm thiện giải thoát, đắc A-la-hán. Khi Tôn giả Tu-bạt-đà-la đắc A-la-hán, được an lạc giải thoát, đã giác tri, tự nghĩ: “Ta không nỡ nhìn Phật Bát-niết-bàn, ta sẽ Bát-niết-bàn trước.” Lúc này, Tôn giả Tu-bạt-đà-la Bát-niết-bàn trước, sau đó Thế Tôn mới Bát-niết-bàn.</p>
-<span class="kinh-cite">SA 979 - T99 0253c25–0254c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 979 - T99 0253c25–0254c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa979/vi/tue_sy-thang" target="_blank" rel="noopener">sa979/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đêm Đức Phật sắp nhập Niết-bàn giữa hai cây Sa-la, du sĩ Tu-bạt-đà-la xin được hỏi đạo. Nghe Phật dạy rằng chỉ nơi có Bát Thánh đạo mới có Sa-môn quả, vị ấy xuất gia, chứng A-la-hán, rồi không nỡ thấy Phật diệt độ nên nhập Niết-bàn trước.
@@ -202,7 +202,7 @@ Kinh này rất cần cho người trẻ: khi bị bệnh, không nên tự trá
 <p class="viet">Biết thế gian như thật,<br>Chánh kiến được đầy đủ;<br>Chánh đạo thấy vẹn toàn,<br>Hoàn toàn mà tiến lên;<br>Xa lìa mọi trần cấu,<br>Chóng đắc đạo Niết-bàn.</p>
 <p class="viet">Cứu cánh được thoát khổ,<br>Gọi là đủ công đức.</p>
 <p class="viet">Sau khi Thế Tôn vì các khách buôn ở Tỳ-xá-ly thuyết pháp, chỉ dạy soi sáng, làm cho an vui rồi, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">SA 980 - T99 0254c03–0255a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa980/vi/tue_sy-thang" target="_blank" rel="noopener">sa980/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 980 - T99 0254c03–0255a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa980/vi/tue_sy-thang" target="_blank" rel="noopener">sa980/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

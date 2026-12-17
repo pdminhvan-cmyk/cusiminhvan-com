@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Có sáu xúc nhập xứ. Những gì là sáu? Đó là, nhãn xúc nhập xứ nhĩ, tỷ, thiệt, thân, ý xúc nhập xứ. Nếu Sa-môn, Bà-la-môn nào đối với sáu xúc nhập xứ này mà không biết như thật về sự tập khởi, sự diệt tận, vị ngọt, sự tai hại và sự xuất ly, thì biết rằng Sa-môn, Bà-la-môn này cách xa pháp, luật của Ta như trời và đất.”</p>
-<span class="kinh-cite">SA 209 - T99 0052c18–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 209 - T99 0052c18–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Một Tỳ-kheo nói mình biết - SA 209 ¶3-4</div><div class="kinh-body">
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, hữu dị Tỳ-kheo tòng tọa khởi, chỉnh y phục, vi Phật tác lễ, cáp chưởng bạch Phật ngôn: “Ngã cụ túc như thực tri thử lục xúc nhập xử tập, diệt, vị, hoạn, ly.”</p>
 <p class="viet">Lúc ấy, có Tỳ-kheo từ chỗ ngồi đứng dậy, sửa lại y phục đảnh lễ Phật, rồi chắp tay bạch Phật:</p>
 <p class="viet">“Con có đầy đủ tri kiến như thật về sự tập khởi, sự diệt tận, vị ngọt, sự tai hại và sự xuất ly của sáu nhập xứ này.”</p>
-<span class="kinh-cite">SA 209 - T99 0052c22–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 209 - T99 0052c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Phật hỏi về mắt - SA 209 ¶5</div><div class="kinh-body">
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bây giờ, Ta hỏi ngươi, hãy theo câu hỏi của Ta mà trả lời. Này Tỳ-kheo, ngươi có thấy nhãn xúc nhập xứ là ngã, khác ngã, hay ở trong nhau không?”</p>
 <p class="viet">Đáp:</p>
 <p class="viet">“Bạch Thế Tôn, không.”</p>
-<span class="kinh-cite">SA 209 - T99 0052c24–c27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 209 - T99 0052c24–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chặt ngọn cây đa-la - SA 209 ¶6</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Thiện tai! Thiện tai! Ư thử nhãn xúc nhập xử phi ngã, phi dị ngã, bất tương tại, như thực tri kiến giả, bất khởi chư lậu, tâm bất nhiễm trước, tâm đắc giải thoát, thị danh sơ xúc nhập xử dĩ đoạn, dĩ tri, đoạn kỳ căn bản, như tiệt đa-la thụ đầu, ư vị lai pháp vĩnh bất phục khởi, sở vị nhãn thức cập sắc. Nhữ kiến nhĩ, tỵ, thiệt, thân, ý xúc nhập xử thị ngã, dị ngã, tương tại bất?”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Đối với nhãn xúc nhập xứ này là chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau, người nào thấy, biết như thật, thì sẽ không khởi lên các lậu hoặc, tâm sẽ không nhiễm đắm, tâm được giải thoát. Đó gọi là xúc nhập xứ đầu tiên đã đoạn trừ, đã biết rõ, đã đoạn trừ cội gốc của nó như chặt ngọn cây đa-la, đối với pháp vị lai, nhãn thức và sắc vĩnh viễn không khởi lên lại.</p>
-<span class="kinh-cite">SA 209 - T99 0052c27–0053a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 209 - T99 0052c27–0053a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tai, mũi, lưỡi, thân, ý - SA 209 ¶7-8</div><div class="kinh-body">
@@ -75,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Bạch Thế Tôn, không.”</p>
 <p class="viet">Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Đối với tai, mũi, lưỡi, thân, ý xúc nhập xứ, chẳng phải là ngã, chẳng phải khác ngã, chẳng ở trong nhau, người nào biết, thấy như thật như vậy, thì sẽ không khởi lên các lậu hoặc, tâm không đắm nhiễm, tâm đạt được giải thoát. Đó gọi là Tỳ-kheo đối với sáu xúc nhập xứ, đã đoạn trừ được, đã biết rõ, đã đoạn trừ được cội gốc này như chặt ngọn cây đa-la, ý thức và pháp sẽ không còn sanh trở lại ở đời vị lai nữa.”</p>
-<span class="kinh-cite">SA 209 - T99 0053a03–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 209 - T99 0053a03–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -84,7 +84,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 209 - T99 0053a09–a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 209 - T99 0053a09–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa209/vi/tue_sy-thang" target="_blank" rel="noopener">sa209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1207", "sa1208", "sa1209", "sa1210", "sa1211", "sa1217", "sa1219", "sa1220", "sa1221", "tam-minh", "tu-dieu-de", "ty-kheo-ni", "chanh-ngu", "niet-ban", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1207, 1208, 1209, 1210, 1211, 1217, 1219, 1220, 1221"
-uids: ["sa1207", "sa1208", "sa1209", "sa1210", "sa1211", "sa1217", "sa1219", "sa1220", "sa1221"]
+uids: ["sa1207", "sa1208", "sa1209", "sa1210", "sa1211", "sa1212", "sa1213", "sa1214", "sa1215", "sa1216", "sa1217", "sa1219", "sa1220", "sa1221"]
 heroImage: "/images/posts/sa1207-1221-hero-v1.webp"
 heroAlt: "Trăng rằm vừa mọc trên mặt hồ yên, hàng cây in bóng tối, không có người - Bà-kỳ-xá, nhà thơ của Tăng đoàn: trăng rằm, mũi tên và lời tán thán, Tạp A-hàm 1207-1221"
 faq:
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Lìa tất cả ái hỷ,<br>Xả bỏ mọi tối tăm;<br>Đã tác chứng, tịch diệt,<br>Các lậu hết, an trụ.</p>
 <p class="viet">Đã biết ngươi, ác ma,<br>Hãy biến khỏi nơi này.</p>
 <p class="viet">Bấy giờ Ma Ba-tuần tự nghĩ: ‘Tỳ-kheo-ni Thi-lợi-sa-giá-la đã biết rõ tâm ta.’ Trong lòng ôm lo lắng, liền biến mất.</p>
-<span class="kinh-cite">SA 1207 - T99 0328c20–0329a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1207/vi/tue_sy-thang" target="_blank" rel="noopener">sa1207/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1207 - T99 0328c20–0329a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1207/vi/tue_sy-thang" target="_blank" rel="noopener">sa1207/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. SA1208 - Kinh Ao Yết-già (<span class="han">揭伽他</span>)
@@ -73,7 +73,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Như trăng treo hư không,<br>Trong sáng không mây che;<br>Ánh sáng trong vằng vặc,<br>Chiếu khắp cả mười phương.</p>
 <p class="viet">Như Lai cũng như vậy,<br>Trí tuệ soi thế gian;<br>Công đức nổi tiếng thơm,<br>Lan tỏa khắp nơi nơi.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ xong, các Tỳ-kheo nghe lời Tôn giả nói đều rất hoan hỷ.</p>
-<span class="kinh-cite">SA 1208 - T99 0329a24–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1208/vi/tue_sy-thang" target="_blank" rel="noopener">sa1208/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1208 - T99 0329a24–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1208/vi/tue_sy-thang" target="_blank" rel="noopener">sa1208/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một cách thực hành chánh ngữ. Bà-kỳ-xá dùng tài năng của mình để nói về điều tốt của người khác.
@@ -95,7 +95,7 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Ở nơi a-luyện-nhã,<br>Luôn vui nơi viễn ly.<br>Điều đệ tử cần làm,<br>Chánh pháp Đại Sư dạy.</p>
 <p class="viet">Tất cả đều mở bày,<br>Chánh thọ, không phóng dật;<br>Sức đức lớn ba minh,<br>Trí tha tâm sáng tỏ;<br>Thượng tọa Kiều-trần-như,<br>Hộ tài sản Phật pháp;<br>Bằng cung kính tăng thượng,<br>Cúi đầu lễ chân Phật.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ xong, các Tỳ-kheo nghe lời Tôn giả nói đều rất hoan hỷ.</p>
-<span class="kinh-cite">SA 1209 - T99 0329b09–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1209/vi/tue_sy-thang" target="_blank" rel="noopener">sa1209/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1209 - T99 0329b09–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1209/vi/tue_sy-thang" target="_blank" rel="noopener">sa1209/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 4. SA1210 - Kinh Xá-lợi-phất (<span class="han">舍利弗</span>)
@@ -112,7 +112,7 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Đang lúc ngài nói pháp,<br>Từ cổ phát tiếng hay;<br>Âm thanh ái niệm vui,<br>Tiếng thư thả điều hòa.</p>
 <p class="viet">Ai nghe cũng ưa thích,<br>Chuyên nhớ không dời đổi.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá nói những lời này, các Tỳ-kheo nghe những gì Tôn giả nói đều rất hoan hỷ.</p>
-<span class="kinh-cite">SA 1210 - T99 0329b29–c14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1210/vi/tue_sy-thang" target="_blank" rel="noopener">sa1210/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1210 - T99 0329b29–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1210/vi/tue_sy-thang" target="_blank" rel="noopener">sa1210/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 5. SA1211 - Kinh Na-già Sơn (<span class="han">龍脅</span>)
@@ -131,10 +131,210 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Tôn giả Đại Mục-liên,<br>Thần thông thấu rõ hết;<br>Quán sát tâm đại chúng,<br>Thảy đều lìa tham dục.</p>
 <p class="viet">Độ đầy đủ như vậy,<br>Mâu-ni qua bờ kia;<br>Mang thân này sau chót,<br>Nay con cúi đầu lễ.</p>
 <p class="viet">Khi Tôn giả Bà-kỳ-xá những lời này, các Tỳ-kheo nghe những gì Tôn giả nói, đều rất hoan hỷ.</p>
-<span class="kinh-cite">SA 1211 - T99 0329c16–0330a03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1211/vi/tue_sy-thang" target="_blank" rel="noopener">sa1211/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1211 - T99 0329c16–0330a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1211/vi/tue_sy-thang" target="_blank" rel="noopener">sa1211/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA1217 - Kinh Bản Dục Cuồng Hoặc (<span class="han">本如醉酒</span>)
+## 6. SA1212 - Tự tứ giữa năm trăm A-la-hán
+
+<div class="kinh"><div class="kinh-head">Tự tứ giữa năm trăm A-la-hán - SA 1212 1-53</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園夏安居，與大比丘眾五百人俱，皆是阿羅漢，諸漏已盡，所作已作，離諸重擔，斷除有結，正智心善解脫，除一比丘，謂尊者阿難，世尊記說彼現法當得無知證。爾時，世尊臨十五日月食受時，於大眾前敷座而坐，坐已，告諸比丘：「我為婆羅門，得般涅槃，持後邊身，為大醫師，拔諸劍刺。我為婆羅門，得般涅槃，持此後邊身，無上醫師，能拔劍刺。汝等為子，從我口生，從法化生，得法餘財，當懷受我，莫令我若身、若口、若心有可嫌責事。」爾時，尊者舍利弗在眾會中，從座起，整衣服，為佛作禮，合掌白佛：「世尊向者作如是言：『我為婆羅門，得般涅槃，持最後身，無上大醫，能拔劍刺。汝為我子，從佛口生，從法化生，得法餘財。諸比丘！當懷受我，莫令我身、口、心有可嫌責。』我等不見世尊身、口、心有可嫌責事。所以者何？世尊不調伏者能令調伏，不寂靜者能令寂靜，不穌息者能令穌息，不般涅槃者能令般涅槃。如來知道，如來說道，如來向道，然後聲聞成就，隨道、宗道，奉受師教，如其教授，正向欣樂真如善法。「我於世尊都不見有可嫌責身、口、心行。我今於世尊所，乞願懷受見聞疑罪，若身、口、心有嫌責事。」佛告舍利弗：「我不見汝有見聞疑身、口、心可嫌責事。所以者何？汝舍利弗持戒多聞，少欲知足，修行遠離，精勤方便，正念正受，捷疾智慧、明利智慧、出要智慧、厭離智慧、大智慧、廣智慧、深智慧、無比智慧，智寶成就，示、教、照、喜，亦常讚歎示、教、照、喜，為眾說法，未曾疲倦。「譬如轉輪聖王，第一長子應受灌頂而未灌頂，已住灌頂儀法，如父之法，所可轉者亦當隨轉。汝今如是，為我長子，隣受灌頂而未灌頂，住於儀法，我所應轉法輪，汝亦隨轉，得無所起，盡諸有漏，心善解脫。如是，舍利弗！我於汝所，都無見聞疑身、口、心可嫌責事。」舍利弗白佛言：「世尊！若我無有見聞疑身、口、心可嫌責事，此諸五百諸比丘得無有見聞疑身、口、心可嫌責事耶？」佛告舍利弗：「我於此五百比丘亦不見有見聞疑身、口、心可嫌責事。所以者何？此五百比丘皆是阿羅漢，諸漏已盡，所作已作，已捨重擔，斷諸有結，正智心善解脫，除一比丘，謂尊者阿難，我記說彼於現法中得無知證。是故，諸五百比丘我不見其有身、口、心見聞疑罪可嫌責者。」舍利弗白佛言：「世尊！此五百比丘既無有見聞疑身、口、心可嫌責事，然此中幾比丘得三明？幾比丘俱解脫？幾比丘慧解脫？」佛告舍利弗：「此五百比丘中，九十比丘得三明，九十比丘得俱解脫，餘者慧解脫。舍利弗！此諸比丘離諸飄轉，無有皮膚，真實堅固。」時，尊者婆耆舍在眾會中，作是念：「我今當於世尊及大眾面前歎說懷受偈。」作是念已，即從座起，整衣服，為佛作禮，右膝著地，合掌白佛：「世尊！欲有所說。善逝！欲有所說。」佛告婆耆舍：「隨所樂說！」時，婆耆舍即說偈言：「十五清淨日，其眾五百人，斷除一切結，有盡大仙人。清淨相習近，清淨廣解脫，不更受諸有，生死已永絕。所作者已作，得一切漏盡，五蓋已雲除，拔刺根本愛。師子無所畏，離一切有餘，害諸有怨結，超越有餘境。諸有漏怨敵，皆悉已潛伏，猶如轉輪王，懷受諸眷屬。慈心廣宣化，海內悉奉用，能伏魔怨敵，為無上導師。信敬心奉事，三明老死滅，為法之真子，無有飄轉患。拔諸煩惱刺，敬禮日種胤。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá. Bấy giờ, Phật kiết hạ an cư cùng với năm trăm Tỳ-kheo đều là bậc A-la-hán các lậu đã hết, việc cần làm đã làm, đã lìa các bỏ gánh nặng, dứt trừ hữu kết, chánh trí, tâm khéo giải thoát; chỉ trừ một Tỳ-kheo là Tôn giả A-nan, được Thế Tôn ký thuyết, ngay trong đời hiện tại Tôn giả sẽ đắc vô tri chứng.</p>
+<p class="viet">Bấy giờ, ngày mười lăm, vào giờ thực thọ, Thế Tôn trải tòa ngồi trước đại chúng, rồi bảo các Tỳ-kheo:</p>
+<p class="viet">“Ta là Bà-la-môn đắc Bát-niết-bàn, mang thân sau cùng, là Đại Y Sư, nhổ những gai nhọn. Ta là Bà-la-môn đắc Bát-niết-bàn, mang thân sau cùng, là Vô Thượng Y Sư, nhổ những gai nhọn. Các ông là con, từ miệng Ta sanh ra, từ pháp hóa sanh, được gia tài pháp. Hãy để Ta tự tứ. Chớ để cho thân, khẩu, ý Ta có điều đáng hiềm trách.”</p>
+<p class="viet">Lúc ấy Tôn giả Xá-lợi-phất ở giữa đại chúng đứng dậy, sửa lại y phục, đảnh lễ chắp tay bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, Thế Tôn vừa nói rằng: ‘‘Ta là Bà-la-môn đắc Bát-niết-bàn, mang thân cuối cùng, là Đại Y Sư, nhổ những mũi nhọn. Các ông là con, sanh ra từ miệng Ta, được hóa sanh từ pháp, được gia tài pháp. Hãy để Ta tự tứ. Chớ để cho thân, khẩu, tâm ý Ta có điều đáng hiềm trách.’</p>
+<p class="viet">“Bạch Thế Tôn, chúng con không thấy thân, khẩu và tâm ý của Thế Tôn có điều gì đáng hiềm trách. Vì sao? Vì Thế Tôn, với người không thể điều phục có thể khiến điều phục, người không tịch tĩnh có thể khiến tịch tĩnh, người không an nghỉ có thể khiến an nghỉ, người không Bát-niết-bàn có thể khiến Bát-niết-bàn. Như Lai biết đạo, Như Lai nói đạo, Như Lai hướng đạo. Các đệ tử sau đó thành tựu, tùy thuận đạo tôn sùng đạo, vâng theo lời dạy của Đạo sư sống đúng như những lời chỉ dạy, chánh hướng, hân lạc chân như thiện pháp. Đối với Thế Tôn con không thấy thân hành, khẩu hành, ý hành có điều gì đáng hiềm trách. Nay đối trước Thế Tôn, xin chỉ cho con các tội được thấy, được nghe, được nghi, hoặc thân, khẩu, ý có điều gì đáng hiềm trách?”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Ta không thấy ông có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách. Vì sao? Vì Xá-lợi-phất, ông trì giới, đa văn, thiểu dục, tri túc, tu hạnh viễn ly, tinh cần phương tiện, chánh niệm, chánh thọ, trí tuệ nhanh nhạy, trí tuệ sáng suốt sắc bén, trí tuệ giải thoát, trí tuệ yểm ly, trí tuệ lớn, trí tuệ rộng, trí tuệ sâu, trí tuệ không ai bằng, thành tựu trí tuệ bảo; khai thị, chỉ giáo, soi sáng, hoan hỷ; và thường cũng tán thán việc khai thị, chỉ giáo, soi sáng, làm cho hoan hỷ, mà vì chúng sanh thuyết pháp chưa từng mỏi mệt. Thí như thái tử thứ nhất của Chuyển luân Thánh vương đáng thọ lễ quán đảnh; nhưng chưa quán đảnh mà đang ở vào nghi pháp quán đảnh như pháp của vua cha, những gì người đã chuyển cũng sẽ theo đó mà chuyển. Nay ông cũng như vậy, là trưởng tử của Ta, gần được thọ quán đảnh, nhưng chưa quán đảnh mà đang ở vào nghi pháp. Những gì Ta đã chuyển, ông cũng theo đó chuyển và đạt được vô sở khởi; hết các hữu lậu, tâm khéo giải thoát. Cũng vậy, đối với ông, Ta không thấy có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu con không có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách; vậy thì năm trăm Tỳ-kheo này có không các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách?”</p>
+<p class="viet">Phật đáp:</p>
+<p class="viet">“Đối với năm trăm Tỳ-kheo này, Ta cũng không thấy các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách. Vì sao? Vì năm trăm Tỳ-kheo này đều là A-la-hán, các lậu đã hết, những việc cần làm đã làm xong, đã bỏ gánh nặng, đoạn các kết sử, chánh trí, tâm khéo giải thoát. Trừ một Tỳ-kheo, đó là Tôn giả A-nan, Ta ký thuyết cho A-nan đối trong hiện pháp sẽ đắc vô trí chứng. Cho nên, năm trăm Tỳ-kheo, Ta không thấy họ có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, năm trăm Tỳ-kheo này đã không có các tội được thấy, được nghe, được nghi và thân, khẩu, ý có điều gì đáng hiềm trách hết. Vậy trong đây có bao nhiêu Tỳ-kheo được Tam minh? Có bao nhiêu Tỳ-kheo được Câu giải thoát? Có bao nhiêu Tỳ-kheo được Tuệ giải thoát?”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Trong năm trăm Tỳ-kheo này, chín mươi Tỳ-kheo được Tam minh; chín mươi Tỳ-kheo được Câu giải thoát; những vị còn lại được Tuệ giải thoát. Này Xá-lợi-phất, những Tỳ-kheo này đã lìa khỏi mọi dao động, không có ai là vỏ ngoài, mà đều là lõi thật cứng chắc.”</p>
+<p class="viet">Khi ấy Tôn giả Bà-kỳ-xá ở giữa hội chúng tự nghĩ: “Nay ta sẽ ở trước Thế Tôn và hội chúng nói kệ tán thán sự hoài thọ.” Nghĩ vậy xong, liền từ chỗ ngồi đứng dậy, sửa lại y phục, lễ Phật, gối phải quỳ sát đất chắp tay bạch:</p>
+<p class="viet">“Bạch Thế Tôn, con có điều muốn nói. Bạch Thiện Thệ, con có điều muốn nói.”</p>
+<p class="viet">Phật bảo Bà-kỳ-xá:</p>
+<p class="viet">“Cứ nói theo những gì muốn.”</p>
+<p class="viet">Lúc ấy, Bà-kỳ-xá liền nói kệ:</p>
+<p class="viet">Ngày mười lăm thanh tịnh,</p>
+<p class="viet">Chúng kia năm trăm người;</p>
+<p class="viet">Đoạn trừ tất cả kết,</p>
+<p class="viet">Đại Tiên diệt tận hữu.</p>
+<p class="viet">Thanh tịnh tập thân cận,</p>
+<p class="viet">Thanh tịnh rộng giải thoát;</p>
+<p class="viet">Không còn thọ các hữu,</p>
+<p class="viet">Sanh tử đã đoạn hẳn.</p>
+<p class="viet">Việc cần làm đã làm,</p>
+<p class="viet">Đã hết tất cả lậu;</p>
+<p class="viet">Mây ngũ cái đã trừ,</p>
+<p class="viet">Nhổ rễ gai ái dục.</p>
+<p class="viet">Sư tử không sợ hãi,</p>
+<p class="viet">Lìa tất cả hữu dư;</p>
+<p class="viet">Giết kẻ thù là hữu,</p>
+<p class="viet">Siêu việt cảnh hữu dư.</p>
+<p class="viet">Các oán địch hữu lậu,</p>
+<p class="viet">Thảy đều đã tiềm phục.</p>
+<p class="viet">Giống như Chuyển luân vương,</p>
+<p class="viet">Bao dung các quyến thuộc.</p>
+<p class="viet">Tâm từ rộng tuyên hóa,</p>
+<p class="viet">Mọi thần dân vâng theo.</p>
+<p class="viet">Hay phục địch ma oán,</p>
+<p class="viet">Là Đạo Sư Vô Thượng.</p>
+<p class="viet">Tâm kính tín phụng thờ,</p>
+<p class="viet">Ba minh, lão, tử diệt;</p>
+<p class="viet">Là chân tử của pháp,</p>
+<p class="viet">Không lo lắng dao động.</p>
+<p class="viet">Nhổ sạch gai phiền não,</p>
+<p class="viet">Kính lễ Đấng Nhật Thân.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1212 - T99 0330a05–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1212/vi/tue_sy-thang" target="_blank" rel="noopener">sa1212/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ngày rằm mãn hạ, Thế Tôn ngồi trước năm trăm Tỳ-kheo A-la-hán (chỉ trừ Tôn giả A-nan) và tự nói Ta là Đại Y Sư nhổ những gai nhọn, mời đại chúng chỉ ra lỗi nơi thân, khẩu, ý của Ta. Đại chúng không thấy lỗi gì; Bà-kỳ-xá nói kệ tán thán các vị là chân tử của pháp, đủ Ba minh, nhổ sạch gai phiền não, kính lễ Đấng Nhật Thân.
+
+## 7. SA1213 - Vắng người giáo thọ
+
+<div class="kinh"><div class="kinh-head">Vắng người giáo thọ - SA 1213 1-31</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者尼拘律相住於曠野禽獸住處。尊者婆耆舍出家未久，有如是威儀，依聚落城邑住，晨朝著衣持鉢，於彼聚落城邑乞食，善護其身，守諸根門，攝心繫念。食已，還住處，舉衣鉢，洗足畢，入室坐禪。速從禪覺，不著乞食，而彼無有隨時教授、無有教誡者，心不安樂，周圓隱覆。如是深住。時，尊者婆耆舍作是念：「我不得利，難得非易得。我不隨時得教授、教誡，不得欣樂周圓隱覆心住。我今當讚歎自厭之偈。」即說偈言：「當捨樂不樂，及一切貪覺，於隣無所作，離染名比丘。於六覺心想，馳騁於世間，惡不善隱覆，不能去皮膚。穢污樂於心，是不名比丘，有餘縛所縛，見聞覺識俱。於欲覺悟者，彼處不復染，如是不染者，是則為牟尼。大地及虛空，世間諸色像，斯皆磨滅法，寂然自決定。法器久修習，而得三摩提，不觸不諂偽，其心極專至。彼聖久涅槃，繫念待時滅。」時，尊者婆耆舍說自厭離偈，心自開覺，於不樂等開覺已，欣樂心住。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá.</p>
+<p class="viet">Bấy giờ, Tôn giả Ni-câu-luật Tướng ở chỗ hoang dã nơi ở của cầm thú. Tôn giả Bà-kỳ-xá xuất gia chưa lâu mà có những oai nghi như vầy: sống nương vào thành ấp, làng xóm. Sáng sớm đắp y, ôm bát vào thành ấp, làng xóm đó khất thực, khéo bảo vệ thân mình, giữ gìn các căn môn, nhiếp tâm cột niệm. Ăn xong, trở về trú xứ, cất y bát, rửa chân xong, vào thất tọa thiền, giây lát xả thiền. Không chấp đắm khất thực, nhưng vị kia không tùy thời giáo thọ, giáo giới, nên tâm không an lạc, giống như sống trong chỗ thâm sau, chung quanh bị che kín.</p>
+<p class="viet">Rồi, Tôn giả Bà-kỳ-xá suy nghĩ: “Ta không được lợi, khó được, chứ không phải dễ được! Ta không được tùy thời giáo thọ, giáo giới, nên tâm không an lạc, giống như sống trong chỗ thâm sau, chung quanh bị che kín. Nay ta nên nói kệ tán thán sự nhàm chán của mình.” Liền nói kệ:</p>
+<p class="viet">Phải bỏ vui, không vui,</p>
+<p class="viet">Cùng tất cả giác tham;</p>
+<p class="viet">Không gầy dựng xòm giềng,</p>
+<p class="viet">Lìa nhiễm gọi Tỳ-kheo.</p>
+<p class="viet">Với sáu giác tâm tưởng,</p>
+<p class="viet">Rong ruổi nơi thế gian;</p>
+<p class="viet">Che giấu ác bất thiện,</p>
+<p class="viet">Không thể lột bỏ vỏ.</p>
+<p class="viet">Nơi tâm vui ô uế,</p>
+<p class="viet">Đó không gọi Tỳ-kheo.</p>
+<p class="viet">Trói buộc bởi hữu dư,</p>
+<p class="viet">Cùng thấy, nghe, hiểu, biết.</p>
+<p class="viet">Với người giác ngộ dục,</p>
+<p class="viet">Nơi kia không còn nhiễm.</p>
+<p class="viet">Người không nhiễm như vậy,</p>
+<p class="viet">Thì đó là Mâu-ni.</p>
+<p class="viet">Đại địa và hư không,</p>
+<p class="viet">Các sắc tượng thế gian;</p>
+<p class="viet">Chúng là pháp biến diệt,</p>
+<p class="viet">Vắng lặng tự quyết định.</p>
+<p class="viet">Tu tập lâu pháp khí,</p>
+<p class="viet">Mà được tam-ma-đề;</p>
+<p class="viet">Không xúc, không dối nịnh,</p>
+<p class="viet">Tâm này rất chuyên chú.</p>
+<p class="viet">Thánh kia Niết-bàn lâu,</p>
+<p class="viet">Cột niệm đợi thời diệt.</p>
+<p class="viet">Khi Tôn giả nói kệ tự nhàm chán, xa lìa; tâm tự khai giác đối với những điều không vui, sau khi đã khai giác rồi thì tâm trụ hân hoan.</p>
+<span class="kinh-cite">SA 1213 - T99 0330c21–0331a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1213/vi/tue_sy-thang" target="_blank" rel="noopener">sa1213/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bà-kỳ-xá xuất gia chưa lâu, sống nương thành ấp, giữ gìn oai nghi, nhưng thầy là Tôn giả Ni-câu-luật Tướng ở nơi hoang dã không tùy thời giáo thọ nên tâm không an lạc. Tôn giả nói kệ tự nhàm chán, xa lìa; nhờ đó tâm tự khai giác đối với những điều không vui và trụ trong hân hoan.
+
+## 8. SA1214 - A-nan dạy diệt lửa tham
+
+<div class="kinh"><div class="kinh-head">A-nan dạy diệt lửa tham - SA 1214 1-26</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿難陀晨朝著衣持鉢，入舍衛城乞食，以尊者婆耆舍為伴。時，尊者婆耆舍見女人有上妙色，見已，貪欲心起。時，尊者婆耆舍作是念：「我今得不利，得苦非得樂，我今見年少女人有妙絕之色，貪欲心生。今為生厭離故，而說偈言：「貪欲所覆故，熾然燒我心，今尊者阿難，為我滅貪火。慈心哀愍故，方便為我說。」尊者阿難說偈答言：「以彼顛倒想，熾然燒其心，遠離於淨想，長養貪欲者。當修不淨觀，常一心正受，速滅貪欲火，莫令燒其心。諦觀察諸行，苦空非有我，繫念正觀身，多修習厭離。修習於無相，滅除憍慢使，得慢無間等，究竟於苦邊。」尊者阿難說是語時，尊者婆耆舍聞其所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả A-nan-đà sáng sớm đắp y, ôm bát vào thành Xá-vệ khất thực, cùng với bạn là Tôn giả Bà-kỳ-xá. Lúc này Tôn giả Bà-kỳ-xá thấy một cô gái rất xinh đẹp. Thấy rồi, tâm tham dục khởi lên. Lúc đó Tôn giả Bà-kỳ-xá suy nghĩ: “Hôm nay ta gặp bất lợi, bị khổ, không được vui. Nay ta đã gặp thiếu nữ xinh đẹp này, tâm tham dục sanh khởi. Bây giờ để sanh tâm yểm ly, ta hãy làm bài kệ.” Liền nói kệ:</p>
+<p class="viet">Bị tham dục che khuất,</p>
+<p class="viet">Hừng hực thiêu tâm ta.</p>
+<p class="viet">Xin Tôn giả A-nan,</p>
+<p class="viet">Vì tôi diệt lửa tham.</p>
+<p class="viet">Khởi lòng từ thương xót,</p>
+<p class="viet">Phương tiện vì tôi nói.</p>
+<p class="viet">Tôn giả A-nan nói kệ đáp:</p>
+<p class="viet">Vì tưởng kia điên đảo,</p>
+<p class="viet">Hừng hực thiêu tâm người.</p>
+<p class="viet">Đối tịnh tưởng xa lìa,</p>
+<p class="viet">Nuôi lớn lòng tham dục.</p>
+<p class="viet">Nên tu quán bất tịnh,</p>
+<p class="viet">Thường nhất tâm chánh thọ;</p>
+<p class="viet">Diệt nhanh lửa tham dục,</p>
+<p class="viet">Chớ để thiêu tâm thầy.</p>
+<p class="viet">Quán sát kỹ các hành,</p>
+<p class="viet">Khổ, không, cùng phi ngã;</p>
+<p class="viet">Buộc niệm quán thân chánh,</p>
+<p class="viet">Tu tập nhiều yểm ly.</p>
+<p class="viet">Đối vô tướng, tu tập,</p>
+<p class="viet">Diệt trừ sử kiêu mạn;</p>
+<p class="viet">Đối mạn được hiện quán,</p>
+<p class="viet">Rốt ráo đối mé khổ.</p>
+<p class="viet">Sau khi Tôn giả A-nan nói những lời này, Bà-kỳ-xá nghe những gì Tôn giả nói, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1214 - T99 0331a19–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đi khất thực cùng A-nan, Bà-kỳ-xá thấy cô gái xinh đẹp mà tâm tham dục khởi, liền nói kệ xin Tôn giả diệt lửa tham cho mình. A-nan đáp bằng kệ: vì tưởng điên đảo mà lửa tham thiêu đốt; hãy quán bất tịnh, tu tập vô tướng, nhiều yểm ly, diệt trừ sử kiêu mạn thì rốt ráo đến mé khổ.
+
+## 9. SA1215 - Ở lại giữ tinh xá
+
+<div class="kinh"><div class="kinh-head">Ở lại giữ tinh xá - SA 1215 1-26</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有一長者請佛及僧就其舍食。入其舍已，尊者婆耆舍直日住守，請其食分。時，有眾多長者婦女從聚落出，往詣精舍。時，尊者婆耆舍見年少女人容色端正，貪欲心起。時，尊者婆耆舍作是念：「我今不利，不得利，得苦不得樂，見他女人容色端正，貪欲心生。我今當說厭離偈。」念已，而說偈言：「我已得出離，非家而出家，貪欲隨逐我，如牛念他苗。當如大將子，大力執強弓，能破彼重陣，一人摧伏千。今於日種胤，面前聞所說，正趣涅槃道，決定心樂住。如是不放逸，寂滅正受住，無能於我心，幻惑欺誑者。決定善觀察，安住於正法，正使無量數，欲來欺惑我。如是等惡魔，莫能見於我。」時，尊者婆耆舍說是偈已，心得安住。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có gia chủ thỉnh Phật và chúng Tăng về nhà họ thọ thực. Sau khi đã đến nhà họ rồi, chỉ có Tôn giả Bà-kỳ-xá vì gặp ngày trực, ở lại giữ tinh xá, nên để dành phần ăn.</p>
+<p class="viet">Bấy giờ, một số đông phụ nữ của gia chủ ra khỏi tụ lạc, đi đến tinh xá. Bà-kỳ-xá thấy các thiếu nữ có dung mạo đoan chánh, liền khởi tâm tham dục. Lúc này, Tôn giả lại nghĩ: “Hôm nay ta bất lợi, không được lợi, bị khổ, không được vui. Thấy thiếu nữ nhan sắc đoan chánh kia, liền khởi lòng tham dục. Bây giờ, ta phải làm kệ yểm ly.” Nghĩ xong, liền nói kệ:</p>
+<p class="viet">Ta đã được xuất ly,</p>
+<p class="viet">Xuất gia, sống không nhà;</p>
+<p class="viet">Tham dục đuổi theo ta,</p>
+<p class="viet">Như trâu nhớ lúa mạ.</p>
+<p class="viet">Phải như con đại tướng,</p>
+<p class="viet">Sức mạnh cầm cung lớn;</p>
+<p class="viet">Bắn phá trận trùng điệp,</p>
+<p class="viet">Một người diệt cả nghìn.</p>
+<p class="viet">Mâu-ni Đấng Nhật Thân,</p>
+<p class="viet">Trước mặt được nghe nói;</p>
+<p class="viet">Hướng thẳng đạo Niết-bàn,</p>
+<p class="viet">Tâm quyết trụ an lạc.</p>
+<p class="viet">Không buông lung như vậy,</p>
+<p class="viet">Trụ chánh thọ vắng lặng;</p>
+<p class="viet">Đối tâm ta không ai</p>
+<p class="viet">Huyễn hoặc, hay lừa dối.</p>
+<p class="viet">Quyết định khéo quán sát,</p>
+<p class="viet">Đối chánh pháp, an trụ;</p>
+<p class="viet">Dù cho vô số lượng,</p>
+<p class="viet">Muốn đến mê hoặc ta.</p>
+<p class="viet">Những ác ma như vậy,</p>
+<p class="viet">Không thể gặp được ta.</p>
+<p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ xong, tâm được an trụ.</p>
+<span class="kinh-cite">SA 1215 - T99 0331b11–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1215/vi/tue_sy-thang" target="_blank" rel="noopener">sa1215/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ngày trực giữ tinh xá, Bà-kỳ-xá thấy các thiếu nữ của gia chủ đến chơi mà khởi tâm tham dục. Tôn giả liền làm kệ yểm ly, quyết khéo quán sát và an trụ nơi chánh pháp, để dù có vô số ác ma muốn mê hoặc cũng không gặp được mình; nói kệ xong, tâm được an trụ.
+
+## 10. SA1216 - Tự răn tâm kiêu mạn
+
+<div class="kinh"><div class="kinh-head">Tự răn tâm kiêu mạn - SA 1216 1-19</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者婆耆舍自以智慧堪能善說，於法聰明梵行所生憍慢心，即自心念：「我不利，不得利，得苦不得樂，我自以智慧輕慢於彼聰明梵行者，我今當說能生厭離偈。」即說偈言：「瞿曇莫生慢，斷慢令無餘，莫起慢覺想，莫退生變悔。莫隱覆於他，埿犁殺慢墮，正受能除憂，見道住正道。其心得喜樂，見道自攝持，是故無礙辯，清淨離諸蓋。斷一切諸慢，起一切明處，正念於三明，神足他心智。」時，尊者婆耆舍說此生厭離偈已，心得清淨。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả Bà-kỳ-xá tự cho trí tuệ của mình có khả năng nói hay, rồi đối với những vị phạm hạnh thông minh khác sanh tâm kiêu mạn, sau đó liền tự tâm nghĩ: ‘Ta bất lợi, sẽ không được lợi, bị khổ không được vui, ta tự cho mình có trí tuệ, mà đối với những người phạm hạnh thông minh khác khinh mạn. Bây giờ ta nên nói kệ sanh lòng yểm ly’, liền nói kệ:</p>
+<p class="viet">Cù-đàm không kiêu mạn,</p>
+<p class="viet">Đoạn mạn khiến vô dư;</p>
+<p class="viet">Không khởi giác tưởng mạn,</p>
+<p class="viet">Chớ thoái lùi sanh hối.</p>
+<p class="viet">Đối người không che giấu,</p>
+<p class="viet">Sát mạn rơi địa ngục;</p>
+<p class="viet">Chánh định hay trừ ưu,</p>
+<p class="viet">Thấy đạo trụ Chánh đạo.</p>
+<p class="viet">Tâm này được hỷ lạc,</p>
+<p class="viet">Thấy đạo tự thâu giữ;</p>
+<p class="viet">Cho nên biện không ngại,</p>
+<p class="viet">Thanh tịnh lìa chướng cái.</p>
+<p class="viet">Đoạn trừ tất cả mạn,</p>
+<p class="viet">Khởi minh tất cả nơi;</p>
+<p class="viet">Đối Tam minh, chánh niệm,</p>
+<p class="viet">Thần túc tha tâm trí.</p>
+<p class="viet">Khi Tôn giả Bà-kỳ-xá nói kệ sanh lòng yểm ly rồi, tâm được thanh tịnh.</p>
+<span class="kinh-cite">SA 1216 - T99 0331c03–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1216/vi/tue_sy-thang" target="_blank" rel="noopener">sa1216/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bà-kỳ-xá tự cho mình có trí tuệ, khéo nói, nên khinh mạn các vị phạm hạnh thông minh khác; biết vậy là bất lợi, Tôn giả nói kệ sanh lòng yểm ly. Kệ dạy noi gương Cù-đàm không kiêu mạn, đoạn trừ tất cả mạn, khởi minh khắp nơi; nói xong, tâm được thanh tịnh.
+
+## 11. SA1217 - Kinh Bản Dục Cuồng Hoặc (<span class="han">本如醉酒</span>)
 
 <div class="kinh"><div class="kinh-head">Từ say mê đến Tam minh - SA 1217 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者婆耆舍住舍衛國東園鹿子母講堂，獨一思惟，不放逸住，專修自業，逮得三明，身作證。時，尊者婆耆舍作是念：「我獨一靜處思惟，不放逸住，專修自業，起於三明，身作證，今當說偈讚歎三明。」即說偈言：「本欲心狂惑，  聚落及家家，<br> 遊行遇見佛，  授我殊勝法。<br> 瞿曇哀愍故，  為我說正法，<br> 聞法得淨信，  捨非家出家。<br> 聞彼說法已，  正住於法教，<br> 勤方便繫念，  堅固常堪能。<br> 逮得於三明，  於佛教已作，<br> 世尊善顯示，  日種苗胤說。<br> 為生盲眾生，  開其出要門，<br> 苦苦及苦因，  苦滅盡作證。<br> 八聖離苦道，  安樂趣涅槃，<br> 善義善句味，  梵行無過上。<br> 世尊善顯示，  涅槃濟眾生。」</p>
@@ -147,10 +347,10 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Vì chúng sanh mù lòa,<br>Mở cửa xuất yếu kia;<br>Khổ khổ và nhân khổ,<br>Khổ diệt hết, tác chứng.</p>
 <p class="viet">Bát Thánh lìa đường khổ,<br>An lạc đến Niết-bàn;<br>Nghĩa lành, cú vị lành,<br>Phạm hạnh không ai hơn.</p>
 <p class="viet">Thế Tôn khéo hiển bày,<br>Niết-bàn cứu chúng sanh.</p>
-<span class="kinh-cite">SA 1217 - T99 0331c19–0332a07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1217/vi/tue_sy-thang" target="_blank" rel="noopener">sa1217/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1217 - T99 0331c19–0332a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1217/vi/tue_sy-thang" target="_blank" rel="noopener">sa1217/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA1219 - Kinh Sườn Núi Na-già (<span class="han">龍脅</span>)
+## 12. SA1219 - Kinh Sườn Núi Na-già (<span class="han">龍脅</span>)
 
 <div class="kinh"><div class="kinh-head">Phật giữa nghìn vị A-la-hán - SA 1219 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城那伽山側，與千比丘俱，皆是阿羅漢，盡諸有漏，所作已作，離諸重擔，逮得己利，盡諸有結，正智心善解脫。爾時，尊者婆耆舍住王舍城寒林中丘塜間，作是念：「今世尊住王舍城那伽山側，與千比丘俱，皆是阿羅漢，諸漏已盡，所作已作，離諸重擔，逮得己利，盡諸有結，正智心善解脫。我今當往，各別讚歎世尊及比丘僧。」作是念已，即往詣佛所，稽首禮足，退住一面。而說偈言：「無上之導師，  住那伽山側，<br> 千比丘眷屬，  奉事於如來。<br> 大師廣說法，  清涼涅槃道，<br> 專聽清白法，  正覺之所說。<br> 正覺尊所敬，  處於大眾中，<br> 德陰之大龍，  仙人之上首。<br> 興功德密雲，  普雨聲聞眾，<br> 起於晝正受，  來奉覲大師。<br> 弟子婆耆舍，  稽首而頂禮。「世尊！欲有所說。唯然，善逝！欲有所說。」佛告婆耆舍：「隨汝所說，莫先思惟。」時，婆耆舍即說偈言：「波旬起微惡，  潛制令速滅，<br> 能掩障諸魔，  令自覺知過。<br> 觀察解結縛，  分別清白法，<br> 明照如日月，  為諸異道王。<br> 超出智作證，  演說第一法，<br> 出煩惱諸流，  說道無量種。<br> 建立於甘露，  見諦真實法，<br> 如是隨順道，  如是師難得。<br> 建立甘露道，  見諦崇遠離，<br> 世尊善說法，  能除人陰蓋。<br> 明見於諸法，  為調伏隨學。」尊者婆耆舍說是偈已，諸比丘聞其所說，皆大歡喜。</p>
@@ -173,10 +373,10 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Kiến lập đạo cam lộ,<br>Kiến đế, sùng viễn ly;<br>Thế Tôn khéo thuyết pháp,<br>Trừ ấm cái cho người.</p>
 <p class="viet">Thấy rõ đối các pháp,<br>Theo học để điều phục.</p>
 <p class="viet">Tôn giả Bà-kỳ-xá nói kệ này rồi, các Tỳ-kheo nghe những gì Tôn giả nói, đều rất hoan hỷ.</p>
-<span class="kinh-cite">SA 1219 - T99 0332b02–c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1219/vi/tue_sy-thang" target="_blank" rel="noopener">sa1219/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1219 - T99 0332b02–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1219/vi/tue_sy-thang" target="_blank" rel="noopener">sa1219/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA1220 - Kinh Nhổ Tên (<span class="han">拔毒箭</span>)
+## 13. SA1220 - Kinh Nhổ Tên (<span class="han">拔毒箭</span>)
 
 <div class="kinh"><div class="kinh-head">Thầy thuốc nhổ mũi tên - SA 1220 ¶1-11</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊為比丘眾說四聖諦相應法，謂此苦聖諦、此苦集聖諦、此苦滅聖諦、此苦滅道跡聖諦。時，尊者婆耆舍在會中，作是念：「我今當於世尊面前讚歎拔箭之譬。」如是念已，即從座起，整衣服，合掌白佛言：「唯然，世尊！欲有所說。唯然，善逝！欲有所說。」佛告婆耆舍：「隨所樂說！」時，尊者婆耆舍即說偈言：「我今敬禮佛，  哀愍諸眾生，<br> 第一拔利箭，  善解治眾病。<br> 迦露醫投藥，  波睺羅治藥，<br> 及彼瞻婆耆，  耆婆醫療病。<br> 或有病小差，  名為善治病，<br> 後時病還發，  抱病遂至死。<br> 正覺大醫王，  善投眾生藥，<br> 究竟除眾苦，  不復受諸有。<br> 乃至百千種，  那由他病數，<br> 佛悉為療治，  究竟於苦邊。<br> 諸醫來會者，  我今悉告汝，<br> 得甘露法藥，  隨所樂而服。<br> 第一拔利箭，  善覺知眾病，<br> 治中之最上，  故稽首瞿曇。」尊者婆耆舍說是語時，諸比丘聞其所說，皆大歡喜。</p>
@@ -196,10 +396,10 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Các ông thuốc nếu họp,<br>Con ắt sẽ bảo họ;<br>Được thuốc pháp cam lộ,<br>Tùy sở thích mà uống.</p>
 <p class="viet">Đệ nhất nhổ tên nhọn,<br>Khéo hiểu biết các bệnh;<br>Tối thượng trong chữa trị,<br>Con đảnh lễ Cù-đàm.</p>
 <p class="viet">Sau khi Tôn giả Bà-kỳ-xá nói những lời này, các Tỳ-kheo nghe những gì Tôn giả Bà-kỳ-xá nói, đều rất hoan hỷ.</p>
-<span class="kinh-cite">SA 1220 - T99 0332c08–0333a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1220/vi/tue_sy-thang" target="_blank" rel="noopener">sa1220/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1220 - T99 0332c08–0333a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1220/vi/tue_sy-thang" target="_blank" rel="noopener">sa1220/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA1221 - Kinh Ni-câu-luật Tưởng (<span class="han">尼瞿陀劫賓</span>)
+## 14. SA1221 - Kinh Ni-câu-luật Tưởng (<span class="han">尼瞿陀劫賓</span>)
 
 <div class="kinh"><div class="kinh-head">Tưởng nhớ thầy - SA 1221 ¶1-19</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有尊者尼拘律想住於曠野禽獸之處，疾病委篤，尊者婆耆舍為看病人，瞻視供養。彼尊者尼拘律想以疾病故，遂般涅槃。時，尊者婆耆舍作是念：「我和上為有餘涅槃？無餘涅槃？我今當求其相。」爾時，尊者婆耆舍供養尊者尼拘律想舍利已，持衣鉢，向王舍城。次第到王舍城，舉衣鉢，洗足已，詣佛所，稽首禮足，退住一面。而說偈言：「我今禮大師，  等正覺無滅，<br> 於此現法中，  一切疑網斷。<br> 曠野住比丘，  命終般涅槃，<br> 威儀攝諸根，  大德稱於世。<br> 世尊為制名，  名尼拘律想，<br> 我今問世尊，  彼不動解脫。<br> 精進勤方便，  功德為我說，<br> 我為釋迦種，  世尊法弟子。<br> 及餘皆欲知，  圓道眼所說，<br> 我等住於此，  一切皆欲聞。<br> 世尊為大師，  無上救世間，<br> 斷疑大牟尼，  智慧已具備。<br> 圓照神道眼，  光明顯四眾，<br> 猶如天帝釋，  曜三十三天。<br> 諸貪欲疑惑，  皆從無明起，<br> 若得遇如來，  斷滅悉無餘。<br> 世尊神道眼，  世間為最上，<br> 滅除眾生愚，  如風飄遊塵。<br> 一切諸世間，  煩惱覆隱沒，<br> 設餘悉無有，  明目如佛者。<br> 慧光照一切，  令同大精進，<br> 唯願大智尊，  當為眾記說。<br> 言出微妙聲，  我等專心聽，<br> 柔軟音演說，  諸世間普聞。<br> 猶如熱渴逼，  求索清涼水，<br> 如佛無減知，  我等亦求知。」尊者婆耆舍復說偈言：「今聞無上士，  記說其功德，<br> 不空修梵行，  我聞大歡喜。<br> 如說隨說得，  順牟尼弟子，<br> 滅生死長縻，  虛偽幻化縛。<br> 以見世尊故，  能斷除諸愛，<br> 度生死彼岸，  不復受諸有。」佛說此經已，尊者婆耆舍聞佛所說，歡喜隨喜，作禮而去。</p>
@@ -224,7 +424,7 @@ Lời khen chân thành, đúng lúc, bằng ngôn từ đẹp cũng là một c
 <p class="viet">Nói tùy thuận như thuyết,<br>Đệ tử thuận Mâu-ni;<br>Cắt dây dài sanh tử,<br>Và dây trói hư, huyễn.</p>
 <p class="viet">Vì nhờ gặp Thế Tôn,<br>Nên đoạn trừ các ái;<br>Qua khỏi bờ sanh tử,<br>Không còn thọ các hữu.</p>
 <p class="viet">Phật nói kinh này xong, Tôn giả Bà-kỳ-xá nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ ra về.</p>
-<span class="kinh-cite">SA 1221 - T99 0333a04–b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1221/vi/tue_sy-thang" target="_blank" rel="noopener">sa1221/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1221 - T99 0333a04–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1221/vi/tue_sy-thang" target="_blank" rel="noopener">sa1221/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

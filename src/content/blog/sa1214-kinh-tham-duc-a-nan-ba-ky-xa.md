@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả A-nan-đà sáng sớm đắp y, ôm bát vào thành Xá-vệ khất thực, cùng với bạn là Tôn giả Bà-kỳ-xá. Lúc này Tôn giả Bà-kỳ-xá thấy một cô gái rất xinh đẹp. Thấy rồi, tâm tham dục khởi lên. Lúc đó Tôn giả Bà-kỳ-xá suy nghĩ: “Hôm nay ta gặp bất lợi, bị khổ, không được vui. Nay ta đã gặp thiếu nữ xinh đẹp này, tâm tham dục sanh khởi. Bây giờ để sanh tâm yểm ly, ta hãy làm bài kệ.” Liền nói kệ:</p>
 <p class="viet">Bị tham dục che khuất,<br>Hừng hực thiêu tâm ta.<br>Xin Tôn giả A-nan,<br>Vì tôi diệt lửa tham.</p>
 <p class="viet">Khởi lòng từ thương xót,<br>Phương tiện vì tôi nói.</p>
-<span class="kinh-cite">SA 1214 - T99 0331a19–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1214 - T99 0331a19–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">A-nan chỉ cách quán chiếu - SA 1214 ¶4-7</div><div class="kinh-body">
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Nên tu quán bất tịnh,<br>Thường nhất tâm chánh thọ;<br>Diệt nhanh lửa tham dục,<br>Chớ để thiêu tâm thầy.</p>
 <p class="viet">Quán sát kỹ các hành,<br>Khổ, không, cùng phi ngã;<br>Buộc niệm quán thân chánh,<br>Tu tập nhiều yểm ly.</p>
 <p class="viet">Đối vô tướng, tu tập,<br>Diệt trừ sử kiêu mạn;<br>Đối mạn được hiện quán,<br>Rốt ráo đối mé khổ.</p>
-<span class="kinh-cite">SA 1214 - T99 0331a27–b07 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1214 - T99 0331a27–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -58,7 +58,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="han">尊者阿難說是語時，尊者婆耆舍聞其所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan thuyết thị ngữ thời, tôn giả bà kỳ xá văn kỳ sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Sau khi Tôn giả A-nan nói những lời này, Bà-kỳ-xá nghe những gì Tôn giả nói, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1214 - T99 0331b07–b09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1214 - T99 0331b07–b09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1214/vi/tue_sy-thang" target="_blank" rel="noopener">sa1214/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích

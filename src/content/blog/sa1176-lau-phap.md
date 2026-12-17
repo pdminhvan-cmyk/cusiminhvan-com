@@ -42,7 +42,7 @@ Kinh mở đầu khi những người dòng Thích ở Ca-tỳ-la-vệ dựng xo
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật du hành nhân gian, giữa những người họ Thích; rồi đến ở trong vườn Ni-câu-luật-đà, nước Ca-tỳ-la-vệ.</p>
 <p class="viet">Bấy giờ, những người họ Thích ở Ca-tỳ-la làm xong giảng đường mới, chưa có Sa-môn, Bà-la-môn, thiếu niên dòng họ Thích-ca và nhân dân nào ở trong đó. Họ nghe Thế Tôn du hành trong nhân gian, đến nước Ca-tỳ-la-vệ dòng họ Thích và đang trú trong vườn Ni-câu-lâu-đà, giảng về nghĩa khổ lạc. Họ bàn với nhau: “Nhà này mới hoàn thành, chưa có ai ở, nên thỉnh Thế Tôn và đại chúng về đây cúng dường, sẽ được công đức phước báo vô lượng, an ổn lâu dài. Rồi sau đó chúng ta mới sử dụng.” Bàn luận xong, họ cùng nhau ra khỏi thành, đến chỗ Thế Tôn, cúi đầu lễ dưới chân, rồi ngồi lui qua một bên.</p>
-<span class="kinh-cite">SA 1176 - T99 0316a10–a17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1176 - T99 0316a10–a17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 1. Thỉnh Phật đến giảng đường
@@ -60,7 +60,7 @@ Họ thỉnh Phật đến trước khi tự mình sử dụng giảng đường
 <p class="viet">Bấy giờ, Thế Tôn vì những người dòng họ Thích rộng nói pháp yếu, khai thị, soi sáng, làm cho vui mừng xong, rồi nói với những người dòng họ Thích:</p>
 <p class="viet">“Này các Cù-đàm, đã quá đầu đêm, bây giờ các người có thể trở về Ca-tỳ-la-vệ.”</p>
 <p class="viet">Khi ấy, những người dòng họ Thích nghe những gì Phật đã dạy, hoan hỷ, tùy hỷ ra về.</p>
-<span class="kinh-cite">SA 1176 - T99 0316a17–b06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1176 - T99 0316a17–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## 2. Phật đau lưng, Mục-kiền-liên giảng pháp hữu lậu
@@ -76,7 +76,7 @@ Khi các vị dòng Thích đã về, Phật nhờ Mục-kiền-liên thuyết p
 <p class="viet">Bấy giờ, Đại Mục-kiền-liên nói với các Tỳ-kheo:</p>
 <p class="viet">“Pháp của Thế Tôn đã dạy, khoảng đầu, khoảng giữa, khoảng cuối đều thiện, nghĩa thiện, vị thiện, thuần nhất, mãn tịnh, thanh bạch, phạm hạnh. Hôm nay, tôi sẽ nói về pháp hữu lậu và vô lậu. Các ông hãy lắng nghe:</p>
 <p class="viet">“Thế nào là pháp hữu lậu? Phàm phu ngu si vô học, khi mắt thấy sắc rồi, với sắc đáng nhớ khởi lên ưa đắm, với sắc không đáng nhớ khởi lên chán ghét, không trụ vào thân niệm xứ, không có một phần trí đối với tâm giải thoát và tuệ giải thoát; đủ các thứ pháp ác bất thiện khởi lên, không được hoàn toàn diệt trừ, không vĩnh viễn hoàn toàn đoạn tận. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Này Tỳ-kheo, người như vậy Thiên ma Ba-tuần sẽ đến chỗ họ để dò xét những chỗ yếu kém tai hại, ở nơi mắt thấy sắc, mà nắm chỗ được sơ hở. Đối với tai nghe âm thanh, mũi ngửi mùi, lưỡi niếm vị, thân với xúc, ý với pháp cũng lại như vậy, liền nắm được chỗ sơ hở. Giống như đống cỏ khô, nổi lửa bốn bên, bị cháy tiêu tức thì. Cũng vậy, Tỳ-kheo, ở nơi sắc được nhận thức bởi mắt của Tỳ-kheo, Thiên ma Ba-tuần liền nắm được chỗ sơ hở. Cũng vậy, Tỳ-kheo, không thắng ở nơi sắc. Tai đối với tiếng, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, … đối với bị pháp chế phục, không thắng được pháp. Không thắng sắc, không thắng âm thanh, mùi thơm, vị ngọt, xúc chạm và pháp. Cũng lại không thắng ý, cùng các pháp ác bất thiện phiền não, thiêu bức, khổ báo và sẽ bị sanh, già, bệnh, chết ở đời vị lai. Chư Tôn giả, Ta đã tự thân nhận lãnh các pháp hữu lậu này từ Đức Thế Tôn. Đó gọi là ‘kinh Pháp Hữu Lậu’.</p>
-<span class="kinh-cite">SA 1176 - T99 0316b06–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1176 - T99 0316b06–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Thí dụ đống cỏ khô rất trực quan: tâm để mặc cho ưa ghét dẫn dắt thì chỉ một đốm lửa nhỏ cũng đủ bùng cháy.
@@ -88,7 +88,7 @@ Mục-kiền-liên giảng tiếp chiều ngược lại:
 <div class="kinh"><div class="kinh-head">Không ưa đắm, không chán ghét qua sáu căn - SA 1176 ¶17</div><div class="kinh-body">
 <p class="han">「云何無漏法經？多聞聖弟子眼見色，於可念色不起樂著，不可念色不起憎惡，繫念而住，無量心解脫、慧解脫如實知，於彼已起惡不善法無餘滅盡；耳、鼻、舌、身、意亦復如是。「如是像類比丘，弊魔波旬往詣其所，於其眼色伺求其短，不得其短；於耳聲、鼻香、舌味、身觸、意法伺求其短，不得其短。譬如樓閣，墻壁牢固，窓戶重閉，埿塗厚密，四方火起，不能燒然。斯等比丘亦復如是，弊魔波旬往詣其所，伺求其短，不得其短。如是比丘能勝彼色，不為彼色之所勝也；勝於聲、香、味、觸、法，不為彼法之所勝也。若勝於色，勝於聲、香、味、觸、法已，亦復勝於惡不善法、煩惱熾燃苦報，及未來世生、老、病、死。我親從世尊面受此法，是名無漏法經。」</p>
 <p class="viet">“Thế nào là pháp vô lậu? Thánh đệ tử đa văn mắt thấy sắc, đối với sắc đáng nhớ không khởi ưa đắm, với sắc không đáng nhớ không khởi chán ghét, cột niệm an trụ, vô lượng tâm giải thoát, tuệ giải thoát, biết một cách như thật. Các pháp ác bất thiện đã khởi kia bị diệt tận không dư tàn. Tai, mũi, lưỡi, thân, ý lại cũng như vậy. Tỳ-kheo như vậy, ác Ma Ba-tuần có đến dò xét tìm sở đoản nơi sắc được thấy bởi mắt, cũng không thể tìm được sở đoản. Tai đối với tiếng, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý đối với pháp, để tìm cầu chỗ yếu kém, cũng không tìm được chỗ yếu kém đó. Giống như lầu các, nếu tường vách kiên cố, cửa ngõ nhiều lớp đóng, lấp dày kín, dù đốt lửa bốn bên cũng không thể cháy được. Các Tỳ-kheo này cũng lại như vậy, dù Ma Ba-tuần đến chỗ dò xét để tìm tòi chỗ yếu cũng không thể tìm được. Tỳ-kheo như vậy, có thể thắng được sắc kia, không bị sắc chiết phục. Và thắng được tiếng, mùi, vị, xúc và pháp không bị những pháp ấy chiết phục. Nếu thắng được sắc, tiếng, mùi, vị, xúc, pháp rồi thì cũng thắng luôn đối với những pháp ác bất thiện, phiền não, khổ báo dẫy đầy, cùng sanh, già, bệnh, chết đời vị lai. Tự thân tôi nhận được pháp này từ Đức Thế Tôn. Đó gọi là ‘kinh Pháp Vô Lậu’.”</p>
-<span class="kinh-cite">SA 1176 - T99 0316b27–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1176 - T99 0316b27–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Kết kinh: Phật khen ngợi
@@ -103,7 +103,7 @@ Phật thức dậy và xác nhận lời giảng của Mục-kiền-liên:
 <p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Các ông nên thọ trì kinh Pháp Hữu Lậu, Vô Lậu này. Hãy nói rộng cho mọi người. Vì sao? Vì nghĩa lý đầy đủ, pháp đầy đủ, phạm hạnh đầy đủ, khai mở thần túc, hướng thẳng Niết-bàn,… cho đến người thiện nam có lòng tin, ở nhà hay xuất gia cũng nên thọ trì đọc tụng và nói rộng cho mọi người.”</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1176 - T99 0316c13–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1176 - T99 0316c13–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa1176/vi/tue_sy-thang" target="_blank" rel="noopener">sa1176/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Phật dặn kinh này dành cho cả người "ở nhà hay xuất gia". Bài học dùng được hằng ngày: không phải tránh mọi thứ, mà là không để ưa và ghét kéo tâm đi.
