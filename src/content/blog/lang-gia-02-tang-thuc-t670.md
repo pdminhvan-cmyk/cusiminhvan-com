@@ -20,93 +20,1024 @@ index: false
 
 [Bài 1](/blog/lang-gia-01-dai-hue-hoi-t670/) đã đọc pháp hội và ví dụ gió thổi biển. Bản Việt vẫn là của **Hòa thượng Thích Duy Lực**. Lưu ý: bản dịch có chỗ **diễn ý** khá xa. Ví dụ trong kệ dưới đây, Hán văn kể "ngọc trắng, sữa, đường phèn" (<span class="han">珂乳及石蜜</span>), bản Việt dịch gọn là "các thứ đồ ăn ngon". Người đọc nên xem Hán văn đi kèm.
 
-## Kệ biển tạng thức
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Biển tạng thức, gió cảnh giới, sóng thức - T0670</div><div class="kinh-body">
-<p class="han">「譬如巨海浪，</p>
-<p class="han">斯由猛風起，</p>
-<p class="han">洪波鼓冥壑，</p>
-<p class="han">無有斷絕時。</p>
-<p class="han">藏識海常住，</p>
-<p class="han">境界風所動，</p>
-<p class="han">種種諸識浪，</p>
-<p class="han">騰躍而轉生。</p>
-<p class="han">青赤種種色，</p>
-<p class="han">珂乳及石蜜，</p>
-<p class="han">淡味眾華果，</p>
-<p class="han">日月與光明，</p>
-<p class="han">非異非不異。</p>
-<p class="han">海水起波浪，</p>
-<p class="han">七識亦如是，</p>
-<p class="han">心俱和合生。</p>
-<p class="viet">Ví như sóng biển cả,</p>
-<p class="viet">Là do gió thổi mạnh.</p>
-<p class="viet">Sóng to vỗ biển rộng,</p>
-<p class="viet">Chẳng có lúc ngừng nghỉ.</p>
-<p class="viet">Biển Tạng thức thường trụ,</p>
-<p class="viet">Gió cảnh giới lay động.</p>
-<p class="viet">Mỗi mỗi sóng của Thức,</p>
-<p class="viet">Aò ạt mà nổi dậî</p>
-<p class="viet">Các thứ màu sắc đẹp,</p>
-<p class="viet">Các thứ đồ ăn ngon,</p>
-<p class="viet">Các thứ hoa quả tốt,</p>
-<p class="viet">Ánh sáng của nhựt nguyệt,</p>
-<p class="viet">Hoặc khác hoặc chẳng khác,</p>
-<p class="viet">Như biển nổi làn sóng.</p>
-<p class="viet">Bảy thức cũng như thế,</p>
-<p class="viet">Tâm cảnh hòa hợp sanh.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 484b09–b16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_001" target="_blank" rel="noopener">CBETA T0670_001</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Duy Lực), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
 
-Ba điểm đọc kỹ:
+### Đoạn 1
 
-- **"Không có lúc ngừng nghỉ."** Sóng thức nổi liên tục, cũng như tâm ta suy nghĩ liên tục. Đây là mô tả, không phải lời trách.
-- **"Hoặc khác hoặc chẳng khác."** Sóng và nước không phải hai thứ tách rời, nhưng cũng không hoàn toàn là một. Các thức và tâm sâu xa cũng vậy.
-- **Gió đến từ cảnh giới.** Muốn sóng lặng, kinh không bảo đi tìm một cái biển khác, mà là thấy rõ gió và sóng.
-
-## Như Lai tạng có phải là cái ngã?
-
-<div class="kinh"><div class="kinh-head">Câu hỏi của Đại Huệ - T0670</div><div class="kinh-body">
-<p class="han">爾時，大慧菩薩摩訶薩白佛言：「世尊！世尊修多羅說，如來藏自性清淨，轉三十二相，入於一切眾生身中，如大價寶，垢衣所纏。如來之藏常住不變，亦復如是，而陰、界、入垢衣所纏，貪欲恚癡不實妄想塵勞所污，一切諸佛之所演說。云何世尊同外道說我，言有如來藏耶？世尊！外道亦說有常、作者離於求那，周遍不滅。世尊！彼說有我。」</p>
-<p class="viet">Khi ấy, Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Duy Lực</div><div class="kinh-body">
 <p class="viet">- Thế Tôn! Pháp sở thuyết trong kinh Phật nói tự Tánh của Như Lai Tạng vốn trong sạch thường trụ chẳng đoạn, chẳng có biến đổi. đầy đủ ba mươi hai tướng nơi thân của tất cả chúng sanh, vì áo nhơ ấm, giới, nhập che khuất, nên bị cấu bẩn vọng phân biệt tham, sân, si sở ô nhiễm, giống như bửu vật vô giá ẩn trong áo nhơ. Mà ngoại đạo có cái thuyết '' Chơn Ngã là kẻ tác giả thường trụ, lìa nơi y chỉ, tự tại chẳng diệt''. Vậy, cái nghĩa '' Như Lai Tạng '' của Phật sở thuyết, há chẳng đồng như cái thuyết '' Chơn Ngã '' của ngoại đạo ư?</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 489a25–b03 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_002" target="_blank" rel="noopener">CBETA T0670_002</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmksgqqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-Đại Huệ nêu đúng điểm dễ hiểu lầm: kinh nói có một "bửu vật vô giá ẩn trong áo nhơ", "thường trụ chẳng đoạn". Nghe rất giống ngoại đạo nói có một **chơn ngã** thường còn, làm chủ.
-
-<div class="kinh"><div class="kinh-head">Như Lai tạng không đồng với ngã của ngoại đạo - T0670</div><div class="kinh-body">
-<p class="han">佛告大慧：「我說如來藏，不同外道所說之我。大慧！有時說空、無相、無願、如、實際、法性、法身、涅槃、離自性、不生不滅、本來寂靜、自性涅槃，如是等句，說如來藏已。如來、應供、等正覺，為斷愚夫畏無我句故，說離妄想無所有境界如來藏門。大慧！未來現在菩薩摩訶薩，不應作我見計著。譬如陶家，於一泥聚，以人工水木輪繩方便，作種種器。如來亦復如是，於法無我離一切妄想相，以種種智慧善巧方便，或說如來藏，或說無我。以是因緣故，說如來藏，不同外道所說之我。是名說如來藏。開引計我諸外道故，說如來藏，令離不實我見妄想，入三解脫門境界，悕望疾得阿耨多羅三藐三菩提，是故如來、應供、等正覺作如是說如來之藏。若不如是，則同外道所說之我。是故，大慧！為離外道見故，當依無我如來之藏。」</p>
 <p class="viet">Phật bảo Đại Huệ :</p>
 <p class="viet">- Ta nói '' NHƯ LAI TẠNG '', chẳng đồng với cái thuyết '' Chơn Ngã '' của ngoại đạo. Đại Huệ! Ta có lúc nói Không, Vô Tướng, Vô Nguyện, như thật tế, Pháp tánh, Pháp thân Niết Bàn, lìa tự tánh, bất sanh bất diệt, bổn lai tịch tịnh, tự tánh Niết Bàn v.v... dùng những danh từ này để thuyết Như Lai Tạng xong, ấy là vì Như Lai Ứng Cúng Đẳng Chánh Giác muốn đoạn dứt sự e sợ danh từ Vô Ngã của phàm phu, nên nói cảnh giới lìa vọng tưởng, Vô Sở Hữu là Như Lai Tạng.</p>
 <p class="viet">- Đại Huệ! Bậc Bồ Tát vị lai, hiện tại, chẳng nên sanh ngã kiến chấp trước. Ví như thợ gốm nơi một đống đất dùng phương tiện nhơn công, nước, cây, bánh xe quay để làm ra các món đồ gốm, thì Như Lai cũng như thế; ở nơi pháp Vô Ngã lìa tất cả tướng của vọng tưởng, dùng đủ thứ trí huệ, phương tiện khéo léo, hoặc thuyết Như Lai Tạng, hoặc thuyết Vô Ngã. Do nhân duyên này, nên cái thuyết Như Lai Tạng của ta chẳng đồng với cái thuyết chơn ngã của ngoại đạo. Vì khai mở cái trói chấp ngã của các ngoại đạo, nên có cái thuyết Như Lai Tạng, khiến họ lìa vọng tưởng ngã kiến chẳng thật, ngộ nhập cảnh giới ba cửa giải thoát, mong họ chóng được Vô Thượng Bồ Đề. Cho nên Như Lai Ứng Cúng Đẳng Chánh Giác phải thuyết Như Lai Tạng như thế. Nếu chẳng như vậy, ắt đồng với ngoại đạo. Cho nên, Đại Huệ! Vì lìa kiến chấp của ngoại đạo cần phải y theo pháp Vô Ngã của Như Lai Tạng mà tu học.</p>
-<span class="kinh-cite">Hán: CBETA, T16, no. 670, p. 489b03–b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0670_002" target="_blank" rel="noopener">CBETA T0670_002</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmksgqqc_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu trả lời có ba ý:
+Bồ-tát Đại Huệ hỏi: Như Lai Tạng vốn thanh tịnh, thường trụ, bị ấm giới nhập che phủ như ngọc trong áo nhơ, vậy có khác gì thuyết "Chơn Ngã" của ngoại đạo? Đức Phật đáp: Như Lai nói Như Lai Tạng là để đoạn trừ nỗi sợ "vô ngã" của phàm phu, chỉ cảnh giới lìa vọng tưởng, vô sở hữu. Như thợ gốm từ một đống đất làm ra nhiều đồ, Như Lai dùng trí huệ phương tiện khi nói Như Lai Tạng, khi nói Vô Ngã, nên chẳng đồng với ngã của ngoại đạo.
 
-1. **Như Lai tạng là tên khác** của "Không, Vô Tướng, Vô Nguyện, Pháp tánh, Niết-bàn". Nó không phải một thực thể.
-2. **Vì sao phải nói như vậy?** "Muốn đoạn dứt sự e sợ danh từ Vô Ngã của phàm phu". Có người nghe "vô ngã" thì hoảng sợ, tưởng là hư vô. Kinh dùng chữ "tạng" như một cánh cửa dễ vào hơn.
-3. **Ví dụ người thợ gốm:** từ một đống đất làm ra nhiều loại đồ. Như Lai cũng vậy, "hoặc thuyết Như Lai Tạng, hoặc thuyết Vô Ngã", nhưng chỗ đứng vẫn là "pháp Vô Ngã". Câu kết: "cần phải y theo pháp Vô Ngã của Như Lai Tạng mà tu học".
+### Đoạn 2
 
-Đây là đoạn rất quan trọng để tránh hiểu sai: dù đọc kinh Đại thừa nào nói về "Phật tánh", "Như Lai tạng", cũng **không được biến nó thành một cái tôi vĩnh cửu**.
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Nhơn Ngã và ngũ ấm,</p>
+<p class="viet">Nhân duyên với vi trần.</p>
+<p class="viet">Tự tánh vốn tự tại,</p>
+<p class="viet">Duy tâm vọng phân biệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đặt cạnh SN 22.59: Kinh Vô Ngã Tướng
+Kệ tóm lại: nhơn ngã, ngũ ấm, nhân duyên, vi trần, tự tánh, tự tại, tất cả chỉ là tâm vọng phân biệt.
 
-Lời dạy gốc về vô ngã nằm trong bài pháp thứ hai Phật nói cho năm vị Tỳ-kheo:
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Sắc là vô ngã - SN22.59 2.1–2.4</div><div class="kinh-body">
-<p class="pali">“Rūpaṁ, bhikkhave, anattā. Rūpañca hidaṁ, bhikkhave, attā abhavissa, nayidaṁ rūpaṁ ābādhāya saṁvatteyya, labbhetha ca rūpe: ‘evaṁ me rūpaṁ hotu, evaṁ me rūpaṁ mā ahosī’ti. Yasmā ca kho, bhikkhave, rūpaṁ anattā, tasmā rūpaṁ ābādhāya saṁvattati, na ca labbhati rūpe:</p>
-<p class="viet">—Sắc, này các Tỷ-kheo, là vô ngã. Này các Tỷ-kheo, nếu sắc là ngã, thời sắc không thể đi đến bệnh hoạn và có thể được các sắc như sau: “Mong rằng sắc của tôi là như thế này! Mong rằng sắc của tôi chẳng phải như thế này!”</p>
-<p class="viet">Và này các Tỷ-kheo, vì sắc là vô ngã. Do vậy sắc đi đến bệnh hoạn, và không thể có được các sắc: “Mong rằng sắc của tôi như thế này! Mong rằng sắc của tôi chẳng phải như thế này!”</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.59/pli/ms" target="_blank" rel="noopener">sn22.59:2.1–2.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.59/vi/minh_chau" target="_blank" rel="noopener">sn22.59/vi/minh_chau</a>)</span>
-</div></div>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát quán chúng sanh đời vị lai, lại thỉnh Thế Tôn :</p>
+<p class="viet">- Cúi xin Thế Tôn thuyết về đại phương tiện tu hành chẳng gián đoạn của chư Đại Bồ Tát.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Đại phương tiện tu hành của bậc Đại Bồ Tát phải thành tựu bốn pháp. Thế nào là bốn?</p>
+<p class="viet">1. Khéo phân biệt tự tâm hiện.</p>
+<p class="viet">2. Quán ngoài tánh phi tánh.</p>
+<p class="viet">3. Lìa kiến chấp sanh trụ diệt.</p>
+<p class="viet">4. Được sự an lạc của đắc Tự Giác Thánh Trí.</p>
+<p class="viet">Ấy gọi là thành tựu bốn pháp Đại phương tiện tu hành của bậc Đại Bồ Tát.</p>
+<p class="viet">- Thế nào là Khéo Phân Biệt Tự Tâm Hiện của bậc Đại Bồ Tát? Ấy là quán ngằn mé duy tâm của tam giới, lìa ngã, ngã sở, chẳng lay động, chẳng khứ lai, biết do tập khí hư ngụy huân tập từ vô thỉ, kiến lập thân ( ngã ), tài ( ngã sở ), tùy theo vọng tưởng trói buộc hiện đủ thứ sắc hành của tam giới, ấy gọi là khéo phân biệt tự tâm hiện của bậc Đại Bồ Tát.</p>
+<p class="viet">- Thế nào là Khéo Quán Ngoài Tánh Phi Tánh? Là nói quán tự tánh của tất cả tánh do vọng tưởng tập khí hư ngụy từ vô thủy làm nhân mà thành, tất cả tánh đều giống như dương diệm, mộng huyễn v.v... Đại Bồ Tát khéo quán như thế, gọi là Khéo Quán Ngoài Tánh Phi Tánh.</p>
+<p class="viet">- Thế nào là Đại Bồ Tát Khéo Lìa Kiến Chấp Sanh, Trụ, Diệt? Nói tất cả tánh như mộng huyễn, tự tánh, tha tánh và cộng tánh vốn chẳng sanh, liền được vào cảnh giới Vô sanh của tự tâm, liễu tri ngằn mé của tự tâm qui vô sở đắc nên chẳng lìa mà tự lìa. Đã rõ ngằn mé của tự tâm, nên quán được ngoài tánh phi tánh, tất cả pháp sanh ở nơi tam giới trong ngoài đều bất khả đắc; quán được pháp sanh lìa tự tánh, thì kiến chấp về pháp sanh phải diệt. Vậy, khéo biết tự tánh của các pháp như huyễn thì chứng đắc Vô Sanh Pháp Nhẫn. Đắc Vô Sanh Pháp Nhẫn xong thì lìa kiến chấp sanh trụ diệt. Ấy gọi là Đại Bồ Tát khéo phân biệt Lìa Kiến Chấp Sanh, Trụ, Diệt.</p>
+<p class="viet">- Thế nào là Đại Bồ Tát Đắc Sự An Lạc Của Tự Giác Thánh Trí? Vì Đắc Vô Sanh Pháp Nhẫn rồi thì trụ nơi Bồ Tát Đệ Bát Địa, được lìa tâm, ý, ý thức, năm pháp tự tánh và hai tướng Vô Ngã, chứng đắc Ý Sanh Thân.</p>
+<p class="viet">Đại Huệ Bồ Tát hỏi :</p>
+<p class="viet">- Bạch Thế Tôn! Thế nào là Ý Sanh Thân?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Nói Ý Sanh Thân, ví như sự đi nhanh chóng của ý đi qua vách đá vô ngại, cho đến khoảng cách số dặm vô lượng ở phương xa, vì trước kia ý đã thấy, ghi nhớ chẳng quên, tự tâm lưu chú chẳng ngừng, thì Ý Sanh Thân cũng như thế, thành chẳng chướng ngại. Đại Huệ! Ý và thân như thế được sanh cùng một lúc, ý sanh thân của Đại Bồ Tát thuộc Thánh chủng diệu tướng trang nghiêm, do như huyễn Tam muội, có sức thần thông tự tại, nên trong một lúc cùng sanh, cũng như ý sanh, chẳng có chướng ngại, tùy theo cảnh giới của bổn nguyện ghi nhớ mà thành tựu cho chúng sanh, đắc sự an lạc của Tự Giác Thánh Trí. Như thế, Đại Bồ Tát đắc Vô Sanh Pháp Nhẫn, trụ Đệ Bát Địa, lần lượt xả bỏ tâm, ý, ý thức, năm pháp tự tánh và hai tướng Vô Ngã, thì chứng đắc Ý Sanh Thân. Ấy gọi là Đại Bồ Tát được sự an lạc của Tự Giác Thánh Trí.</p>
+<p class="viet">Nói tóm lại, thành tựu bốn pháp đại phương tiện tu hành của bậc Đại Bồ Tát kể trên, cần nên tu học.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
 
-So hai kinh:
+Đại Huệ thỉnh về đại phương tiện tu hành của Bồ-tát. Đức Phật dạy phải thành tựu bốn pháp: khéo phân biệt tự tâm hiện, quán ngoại tánh phi tánh, lìa kiến chấp sanh trụ diệt, và ưa cầu Tự Giác Thánh Trí. Kinh giải từng pháp: thấy ba cõi chỉ là tâm; thấy ngoại tánh như mộng huyễn; thấy tất cả do tự tâm vọng tưởng nên lìa sanh trụ diệt; và Ý Sanh Thân đi khắp như ý, không ngăn ngại. Thành tựu bốn pháp ấy, Bồ-tát đắc đại phương tiện tu hành.
 
-- **Giống nhau:** cả hai khẳng định **không có cái ngã** thường còn, làm chủ. SN 22.59 lý luận: nếu sắc là ngã thì ta đã điều khiển được nó; Lăng-già nói Như Lai tạng "chẳng đồng với cái thuyết chơn ngã".
-- **Khác nhau:** SN 22.59 nói thẳng "sắc là vô ngã", rồi quán từng uẩn. Lăng-già dùng thêm phương tiện "Như Lai tạng" cho người còn sợ chữ vô ngã, nhưng đích đến vẫn là vô ngã.
-- Đặt cạnh nhau, SN 22.59 là thước đo giúp đọc Lăng-già cho đúng.
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát lại bạch Thế Tôn rằng :</p>
+<p class="viet">- Cúi xin Phật thuyết tướng nhân duyên của tất cả các pháp, do giác đựơc tướng nhân duyên, khiến con và các Bồ Tát được lìa tất cả tánh của vọng kiến hữu vô, chẳng vọng chấp các pháp tiệm sanh, hoặc đốn sanh, hoặc tiệm đốn cộng sanh.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Tất cả pháp có hai thứ duyên tướng, là ngoại duyên và nội duyên. Ngoại Duyên là : Cục đất, cây cọc, bánh xe, sợi dây, nước, gỗ, nhân công, các thứ phương tiện làm duyên, sanh ra cái bình như bình đất, còn các thứ tơ, lụa, lát chiếu, giống mầm, tô lạc v.v... do ngoại duyên phương tiện sanh ra cũng như thế. Ấy gọi là tướng Ngoại Duyên.</p>
+<p class="viet">- Thế nào là Nội Duyên? Vì có vô minh ái nghiệp các pháp hòa hợp gọi là năng duyên, từ đó sanh khởi các pháp ấm, giới, nhập, gọi là sở duyên. Các pháp do tự tâm sở hiện vốn chẳng sai biệt, mà phàm phu vọng chấp, thành có sai biệt, ấy gọi là pháp Nội Duyên.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ hỏi về nhân duyên của các pháp. Đức Phật nói có hai: ngoại duyên, như đồ gốm do đất, cây, bánh xe, nước, nhân công hợp thành; và nội duyên, là vô minh, ái, nghiệp sanh ra ấm giới nhập. Tất cả chỉ là vọng tưởng của phàm phu phân biệt.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Đại Huệ! Nói về Nhân gồm có sáu thứ, ấy là : Đương hữu nhân, Tương tục nhân, Tướng nhân, Tác nhân, Hiển thị nhân, Đối đãi nhân.</p>
+<p class="viet">1. Đương Hữu Nhân : Vì thức thứ tám từ vô thỉ đến nay hay làm nhân cho tất cả pháp, từ nhân sanh quả, bất khả tư nghì, đương lúc đó làm nhân, nên gọi là Đương Hữu Nhân.</p>
+<p class="viet">2. Tương Tục Nhân : Vì bên trong nương thức thứ tám và thức thứ sáu, phan duyên ngoại cảnh, từ đó pháp trong ngoài làm nhân sanh quả như ngũ ấm chủng tử v.v... do hiện hành huân tập chủng tử, lại do chủng tử huân tập hiện hành, mà quả nhiễm tịnh theo đó liên tục sanh khởi chẳng dừng, nên gọi là Tương Tục Nhân.</p>
+<p class="viet">3. Tướng Nhân : Do cái đẳng Vô Gián Duyên ( duyên chẳng gián đoạn ) làm ra tướng Vô Gián, sanh ra quả tương tục. Nơi tương tục có tướng Vô Gián đã lìa nơi nhân mà chưa đến nơi quả, vì nó chẳng gián đoạn cho nên tương tục. Vì ở nơi chính giữa của nhân và quả mà có tướng,, nên gọi là Tướng Nhân.</p>
+<p class="viet">4. Tác Nhân : Tức là tăng thượng duyên, ấy là tạo nghiệp tăng thượng mà sanh ra quả, cũng như Chuyển Luân Vương, do thân thể chứng đắc Luân Vương làm bản nhân mà bánh xe Thất Bửu từ hư không bay đến, ấy là sự tăng thượng. Vì cảnh chẳng thể sanh quả, phải nhờ tâm làm tăng thượng, Luân Vương mới có thể làm ra thắng nhân. Vì tâm làm tăng thượng duyên cho cảnh ( bánh xe bay ), nên gọi là Tác Nhân.</p>
+<p class="viet">5. Hiển Thị Nhân : Sự vọng tưởng sanh rồi thì hiện cái tướng năng tác, sở tác, như cây đèn chiếu soi hiển thị sắc tướng v. v... gọi là Hiển Thị Nhân.</p>
+<p class="viet">6. Đối Đãi Nhân : Là lúc pháp diệt thì sự tương tục đoạn đứt, mà ngay đó tánh ''chẳng vọng tướng'' sanh khởi. Đại Huệ! Tự tướng vọng tưởng của phàm phu chẳng lần lượt sanh, chẳng cùng chúng sanh. Tại sao? Nếu cùng lúc sanh thì chẳng phân biệt được năng tác, sở tác, vì chẳng có tướng nhân. Nếu lần lượt sanh thì chẳng có tự tướng, cho nên chẳng thể có lần lượt sanh, như chẳng sanh con thì không được gọi là cha. Đại Huệ! Vì cha với con làm nhân đối đãi với nhau, không có cha thì không sanh được con, không có con thì không được gọi là cha; cha con đối đãi nhau mà sanh, nên gọi là Đối Đãi Nhân.</p>
+<p class="viet">- Đại Huệ! nói tóm lại, các thứ tướng sanh đều do các thứ nhân của tự tánh vọng tưởng chấp tướng mà sanh. Vì tự tâm hiện ra thọ dụng mà có tự tướng, cộng tướng, ngoại tánh, phi tánh; thực ra Lần Lượt Sanh và Cùng Lúc Sanh hai thứ đều chẳng thể sanh. Cho nên phải lìa hai thứ kiến chấp đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nêu sáu nhân: đương hữu nhân, tương tục nhân, tướng nhân, tác nhân, hiển thị nhân và đối đãi nhân, mỗi nhân đều được giải nghĩa. Sau đó Ngài dạy: các nhân ấy đều do phàm phu tự vọng tưởng chấp trước mà sanh, chẳng phải thứ lớp, chẳng phải đồng thời. Vì tự tâm hiện ra năng nhiếp sở nhiếp, nên phải lìa kiến chấp thứ lớp và đồng thời.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Tất cả đều Vô sanh,</p>
+<p class="viet">Cũng không nhân duyên diệt.</p>
+<p class="viet">Ở nơi tướng sanh diệt,</p>
+<p class="viet">Mà khởi nhân duyên tưởng.</p>
+<p class="viet">Pháp diệt rồi lại sanh,</p>
+<p class="viet">Do nhân duyên tương tục.</p>
+<p class="viet">Vì đoạn dứt si mê,</p>
+<p class="viet">Của tất cả chúng sanh.</p>
+<p class="viet">Nên thuyết pháp duyên khởi,</p>
+<p class="viet">Các pháp thật Vô Sanh.</p>
+<p class="viet">Do tập khí mê hoặc,</p>
+<p class="viet">Từ đó hiện tam giới.</p>
+<p class="viet">Duyên thật vốn Vô Sanh,</p>
+<p class="viet">Lại cũng chẳng có diệt.</p>
+<p class="viet">Tất cả pháp hữu vi,</p>
+<p class="viet">Như hoa đốm trên không.</p>
+<p class="viet">Nếu lìa bỏ kiến chấp,</p>
+<p class="viet">Năng nhiếp và sở nhiếp.</p>
+<p class="viet">Chẳng có Vô nhân sanh,</p>
+<p class="viet">Và đã sanh, sẽ sanh.</p>
+<p class="viet">Sự sanh vốn chẳng có,</p>
+<p class="viet">Thảy chỉ là ngôn thuyết.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ dạy: tất cả đều vô sanh, chẳng có nhân duyên diệt; pháp sanh diệt chỉ do nhân duyên vọng tưởng. Phàm phu chấp có nên thấy sanh, ai lìa kiến chấp thì thấy các pháp như hoa đốm trên không, vốn chẳng sanh.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát lại bạch Phật rằng :</p>
+<p class="viet">- Bạch Thế Tôn! Cúi xin vì chúng con nói tướng của Tâm Kinh và ngôn thuyết của vọng tưởng. Con và các Đại Bồ Tát nếu khéo biết tướng Tâm Kinh và ngôn thuyết của vọng tưởng, thì được thông đạt hai nghĩa năng thuyết và sở thuyết, chóng chứng đắc Vô Thượng Chánh Đẳng Chánh Giác, dùng hai thứ năng thuyết và sở thuyết tẩy sạch trần cấu của tất cả chúng sanh.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Hãy chú ý nghe và khéo ghi nhớ, ta sẽ vì ngươi mà thuyết.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Lành thay! Thế Tôn! Con xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Có bốn thứ tướng ngôn thuyết vọng tưởng là : Tướng ngôn thuyết, Mộng ngôn thuyết, Vọng tưởng chấp trước ngôn thuyết, và vô thỉ vọng tưởng ngôn thuyết.</p>
+<p class="viet">1. Tướng Ngôn Thuyết : Là từ tự tâm vọng tưởng chấp trước sắc tướng mà sanh.</p>
+<p class="viet">2. Mộng Ngôn Thuyết : Là cảnh giới xưa kia đã trải qua, nay tùy niệm tưởng nhớ mà sanh, Nếu giác ngộ rồi thì cảnh giới '' Vô Tánh '' được sanh.</p>
+<p class="viet">3. Vọng Tưởng Chấp Trước Ngôn Thuyết : Là như trước kia do oán ghét tạo thành nghiệp, nay tùy niệm tưởng nhớ mà sanh.</p>
+<p class="viet">4. Vô Thỉ Vọng Tưởng Ngôn Thuyết : Là lỗi từ vô thỉ hư ngụy, chấp trước tạp khí của tự chủng mà sanh. Ấy gọi là bốn thứ tướng của vọng tưởng ngôn thuyết.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thỉnh nói về vọng tưởng của ngôn thuyết. Đức Phật nêu bốn thứ: tướng ngôn thuyết, mộng ngôn thuyết, vọng tưởng chấp trước ngôn thuyết từ trước và ngôn thuyết vọng tưởng vô thỉ, rồi giải từng thứ.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát lại dùng nghĩa này khuyến thỉnh Thế Tôn :</p>
+<p class="viet">- Cúi xin Phật thuyết lại cảnh giới sở hiện của vọng tưởng ngôn thuyết. Bạch Thế Tôn! Ấy là ở nơi nào? Do cớ gì? Tại sao? Nhân gì mà sanh ra ngôn thuyết vọng tưởng của chúng sanh?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Do đầu, ngực, cổ họng, mũi, môi, lưỡi, nướu răng, hòa hợp mà phát ra âm thanh.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Ngôn thuyết với vọng tưởng là khác hay chẳng khác?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Ngôn thuyết và vọng tưởng, chẳng phải khác hay chẳng khác. Tại sao? Vì là vọng tưởng làm nhân sanh ra tướng ngôn thuyết. Nếu ngôn thuyết với vọng tưởng khác nhau thì vọng tưởng chẳng nên làm nhân; nếu chẳng khác thì lời nói chẳng hiển bày nghĩa lý. Nhưng sự thật thì chẳng như vậy. Cho nên chẳng phải khác hay chẳng khác.</p>
+<p class="viet">Đại Huệ Bồ Tát lại bạch Phật rằng :</p>
+<p class="viet">- Vậy ngôn thuyết là Đệ Nhất Nghĩa hay sở thuyết là Đệ Nhất Nghĩa?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Chẳng phải ngôn thuyết là Đệ Nhất Nghĩa, cũng chẳng phải sở thuyết là Đệ Nhất Nghĩa. Tại sao? Nói '' ĐỆ NHẤT NGHĨA " là do ngôn thuyết sở nhập, nghĩa là sự an vui của bậc Thánh, mới gọi là Đệ Nhất Nghĩa, chẳng phải ngôn thuyết là Đệ Nhất Nghĩa. Đệ Nhất Nghĩa là do Thánh Trí tự giác sở chứng đắc, chẳng phải cảnh giới của ngôn thuyết vọng tưởng, cho nên, ngôn thuyết vọng tưởng chẳng hiện thị Đệ Nhất Nghĩa. Lại nữa, Đại Huệ! Vì do tự tâm hiện lượng sở nhập nên mổi mổi tướng ngoài tánh phi tánh. Thì vọng tưởng ngôn thuyết chẳng hiển thị Đệ Nhất Nghĩa. cho nên, Đại Huệ! phải lìa tướng ngôn thuyết và vọng tưởng, mới có thể hiển bày được Đệ Nhất Nghĩa.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngôn thuyết sanh do đầu, ngực, cổ họng, mũi, môi, lưỡi hòa hợp. Ngôn thuyết và vọng tưởng chẳng phải khác, chẳng phải chẳng khác. Đức Phật dạy: ngôn thuyết chẳng phải Đệ Nhất Nghĩa; Đệ Nhất Nghĩa là chỗ Thánh Trí tự giác, chẳng phải cảnh giới của ngôn thuyết vọng tưởng, nên phải lìa ngôn thuyết vọng tưởng.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Các Pháp chẳng tự tánh,</p>
+<p class="viet">Cũng chẳng phải ngôn thuyết.</p>
+<p class="viet">Không Không nghĩa sâu tột,</p>
+<p class="viet">Phàm phu chẳng thể liễu.</p>
+<p class="viet">Tự tánh của pháp tánh,</p>
+<p class="viet">Lìa ngôn thuyết phân biệt.</p>
+<p class="viet">Sanh tử và Niết Bàn,</p>
+<p class="viet">Các pháp như mộng huyễn.</p>
+<p class="viet">Như vua và Trưởng giả,</p>
+<p class="viet">Vì muốn các con vui.</p>
+<p class="viet">Trước cho vật tương tự,</p>
+<p class="viet">Sau ban đồ chơn thật.</p>
+<p class="viet">Nay ta cũng như thế,</p>
+<p class="viet">Trước thuyết pháp tương tự,</p>
+<p class="viet">Sau mới vì họ giảng,</p>
+<p class="viet">Pháp thật tế tự chứng.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ: các pháp không tự tánh, cũng không có ngôn thuyết; phàm phu chẳng thấy nghĩa không, nên trôi lăn. Như người lấy tay chỉ trăng, kẻ ngu nhìn ngón tay mà chẳng thấy trăng.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Cúi xin Thế Tôn thuyết những pháp : Nhất hay dị, đồng hay chẳng đồng, hữu và vô, hay chẳng hữu chẳng vô, thường hay vô thường, chổ chẳng hành của tất cả ngoại đạo, là chổ hành của Tự Giác Thánh Trí, lìa vọng tưởng tự tướng cộng tướng, vào Đệ Nhất Nghĩa chơn thật. Các địa tương tục, dần dần tiến lên, đến chổ tướng cùng tột thanh tịnh, liền vào tướng địa của Như Lai, chẳng mở mang bản nguyện. Ví như hạt châu Ma Ni có nhiều hình sắc cảnh giới vô biên tướng hạnh, nay chỉ hiện tượng bộ phận trong tự tâm, nơi tất cả các pháp, nếu con và các vị Đại Bồ Tát, lìa kiến chấp tự tướng cộng tướng của vọng tưởng tự tánh như trên, sẽ chứng được Vô Thượng Bồ Đề, khiến tất cả chúng sanh đầy đủ sung mãn tất cả an lạc.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Lành thay! Lành thay! Ngươi khéo hỏi ta các nghĩa như thế, là thương mến tất cả chư Thiên, người đời, khiến họ được nhiều an lạc và nhiều lợi ích. Đại Huệ! hãy chú ý nghe và khéo ghi nhớ, Ta sẽ vì ngươi phân biệt giải thuyết.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Lành thay! Thế Tôn, con xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Phàm phu ngu si, chẳng biết tâm lượng, chấp lấy tánh trong ngoài, dựa theo vọng tưởng chấp trước nhất, dị, đồng, và chẳng đồng, hữu và vô, và phi hữu phi vô, thường và vô thường v.v... làm nhân, huân tập tự tánh, ví như bày nai khát nước, thấy dương diệm tưởng là nước, mê hoặc đuổi theo mà không biết chẳng phải nước. Phàm phu cũng thế, do vọng tưởng hư ngụy từ vô thỉ sở huân tập mà bị tam độc đốt tâm, ham cảnh giới sắc, thấy sanh, trụ, diệt, chấp tánh trong ngoài, nên đọa nơi vọng kiến nhiếp thọ, sanh ra tư tưởng nhất, dị, đồng, chẳng đồng, hữu, vô, phi hữu phi vô, thường và vô thường v. v... Như thành Càn Thát Bà vốn chẳng phải thành, mà phàm phu vô trí lại cho là có thành thiệt, ấy là do tập khí chấp trước từ vô thỉ mà hiện tướng, thật ra chẳng phải có thành, cũng chẳng phải không có thành. Như thế, ngoại đạo do tập khí chấp trước hư ngụy từ vô thỉ, mà nương theo kiến chấp nhất, dị, đồng, chẳng đồng... chẳng khéo liễu tri tự tâm hiện lượng. Ví như có người nằm mơ, thấy nam nữ, voi ngựa xe cộ, thành ấp, vườn rừng, núi sông, ao hồ, đủ thứ trang nghiêm, tự thân thọ dụng trong đó, sau khi thức rồi vẫn cò tưởng nhớ. Đại Huệ! Ý ngươi thế nào? Người ấy tưởng nhớ việc mộng trước kia mãi mãi chẳng bỏ như thế, là có trí huệ chăng?</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thỉnh nói về pháp lìa có không, một khác, thường vô thường, là cảnh giới Tự Giác Thánh Trí. Đức Phật dạy: phàm phu chẳng biết tự tâm hiện, chấp lấy ngoại tánh; như nai khát thấy dương diệm tưởng là nước, chạy theo mà không biết chẳng phải nước. Cũng như thành Càn Thát Bà, kẻ ngu do tập khí vô thỉ mà tưởng là thật.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Không ạ, Thế Tôn!</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Phàm phu như thế, chẳng biết tánh do tự tâm hiện như mộng huyễn, nương nơi kiến chấp nhất, dị, đồng, chẳng đồng v.v... Ví như bức tranh vốn chẳng cao thấp mà phàm phu cho là có cao thấp, vì bị ác kiến ăn nuốt, hoặc chấp trí huệ của ngoại đạo. Như thế, từ ngoại đạo xưa cho đến ngoại đạo đời vị lai, tập khí ác kiến sung mãn, do đó tự hoại hoại tha. Ngoại đạo cũng lập luận Vô Sanh, mà lọt vào ác kiến, phỉ báng nhân quả, cũng nói là vô, lại nhổ gốc thiện căn, hoại nhân thanh tịnh. Họ đọa vào kiến chấp tự sanh, tha sanh, cộng sanh và tư tưởng hữu vô, chìm nơi kiến lập và phỉ báng, do ác kiến này nên đoại địa ngục.</p>
+<p class="viet">- Ví như mắt nhặm, thấy có hoa đốm mà nói với chúng rằng : '' Các ngươi xem đây, ấy là hoa đốm, cứu cánh Phi tánh Phi vô tánh, thấy như chẳng thấy. " Vì ngoại đạo này vọng sanh hy vọng, dựa theo kiến chấp nhất, dị, đồng hay chẳng đồng v.v... mà phỉ báng chánh pháp, tự đọa và khiến người khác đạo theo.</p>
+<p class="viet">- Ví như vòng lửa chẳng phải vòng mà phàm phu tưởng là vòng. Ngoại đạo ác kiến hy vọng như thế, do đó tất cả tánh sanh. Ví như bọt nước giống như hạt châu Ma Ni, phàm phu Tiểu thừa chẳng có trí huệ lại tưởng là châu Ma Ni, và phi châu Ma Ni, chấp trước đuổi theo. Nhưng bọt nước kia chẳng phải châu Ma Ni, chẳng phải lấy hay chẳng lấy. Chỉ vì ác kiến của ngoại đạo do tập khí huân tập như thế, ở nơi Vô Sở Hữu mà nói có sự sanh, do duyên theo hữu lại nói có sự diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thưa không phải vậy. Đức Phật dạy: phàm phu cũng thế, do tự tâm hiện vọng tưởng mà chấp có, không, một, khác. Như gương hiện bóng, như vang trong núi, như dương diệm, đều không thật; người tu cần quán như thế mà lìa chấp.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Có ba thứ lượng (1) và năm phần luận (2) mỗi mỗi kiến lập xong, đem sự đắc Thánh Trí tự giác, lìa hai tự tánh, vọng tưởng chấp trước cho là có tánh.</p>
+<p class="viet">(1) BA THỨ LỰƠNG : Hiện Lượng, Tỷ Lượng và Thánh Ngôn Lượng. Nghĩa chữ Lượng là sự hiểu biểt đúng với mức độ của nghĩa lý, gọi là lượng.</p>
+<p class="viet">a. Hiện Lượng : Là sự vật hiện hữu trước mắt đang thấy, được hiểu biết, gọi là hiện lượng, cũng như thấy đang mưa biết là mưa.</p>
+<p class="viet">b. Tỷ Lượng : Là do thí dụ so sánh mà biết, cũng như sáng mới thức dậy, thấy ngoài sân sau vườn, mặt đất ướt đều hết, biết là đêm qua có mưa, gọi là tỷ lượng.</p>
+<p class="viet">c. Thánh Ngôn Lượng : Nghĩa là không thấy mưa, không thấy mặt đất ướt,chỉ nghe chỉ nghe bậc Thánh nói đêm qua có mưa, vì tin lời nói của bậc Thánh không có nói dối, gọi là Thánh ngôn lượng.</p>
+<p class="viet">(2) Năm Phần Luận : Là ba chi Tông, Nhơn, Dụ, và Hợp với Kết, tức là năm phần luận, cũng gọi là Nhân Minh Luận, người Tây phương gọi là Logic, dùng để chứng minh sự vật có đúng lý hay không.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói về ba thứ lượng và năm phần luận; lời phần chú thích nói rõ hiện lượng, tỷ lượng, Thánh ngôn lượng, và năm phần luận gồm tông, nhơn, dụ, hợp, kết.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Đại Huệ! Tâm, ý, ý thức, thân tâm chuyển biến tự tâm hiện năng nhiếp sở nhiếp v.v... Các vọng tưởng đoạn dứt, thì người tu hành Như Lai Địa, Tự Giác Thánh Trí, chẳng ở nơi những vọng tưởng ấy, khởi tưởng cho là tánh phi tánh. Nếu người tu hành có cảnh giới như thế, chấp lấy tướng sanh có tánh phi tánh, ấy tức là chấp lấy có sự nuôi dưỡng thiện căn, và chấp lấy ngã tướng nhơn tướng.</p>
+<p class="viet">- Đại Huệ! Thuyết pháp tánh tự tánh, tự tướng cộng tướng, tất cả đều là Hóa Phật sở thuyết, chẳng phải Pháp Phật thuyết. Những ngôn thuyết ấy đều do kiến chấp hy vọng của phàm phu mà thuyết. Chẳng phải vì người ham trụ chánh định, đắc Tự giác Thánh Trí, đặc biệt kiến lập thẳng vào tự tánh pháp. Nay phương tiện hiển thị, ví như trong nước có bóng cây hiện, ấy cũng chẳng phải bóng, chẳng phải phi bóng, chẳng phải hình cây, chẳng phải phi hình cây. Chỉ do ngoại đạo chẳng biết hiện lượng của tự tâm, theo vọng tưởng chấp trước huân tập thành kiến chấp, nương theo đó sanh tướng nhất, dị, đồng, chẳng đồng, hữu, vô, phi hữu phi vô, thường, vô thường v.v... Tự tâm hiện lượng ví như gương sáng, tùy duyên hiển hiện tất cả sắc tướng mà chẳng khởi vọng tưởng. Ấy chẳng phải tướng, chẳng phải phi tướng, mà thấy tướng phi tướng, phàm phu vọng tưởng cho là tướng thật. Ngoại đạo có ác kiến như thế, tướng tự tâm hiện vọng tưởng chấp trước, nương nơi nhất, dị, đồng, chẳng đồng, hữu, vô, v.v... mà sanh kiến chấp, cũng như gió với nước hoà hợp mà sanh ra âm thanh. Ấy chẳng phải tánh, chẳng phải phi tánh. Ví như đại địa chỗ chẳng có cây, do thấy dương diệm vọng cho là có dòng sông, làm sóng nổi dậy, ấy chẳng phải tánh, chẳng phải phi tánh, tham vô tham ( Tham tức là chấp thật ở chỗ chẳng thể chấp thật mà chấp cho là thật ), phàm phu cũng như thế, vì do tập khí hư ngụy từ vô thỉ huân tập vọng tưởng chấp trước, nương theo sanh, trụ, diệt, nhất, dị, đồng, chẳng đồng, v.v... phan duyên tự trụ những việc ấy, cũng như dương diệm nổi làn sóng kia.</p>
+<p class="viet">- Ví như có người dùng sức chú thuật, khiến tử thi, người máy hoạt động như hình chúng sanh, nhưng thật chẳng phải chúng sanh. Tất cả những việc kể trên, đều do ác kiến hy vọng của ngoại đạo hý luận chấp trước sự chẳng thật mà kiến lập.</p>
+<p class="viet">- Đại Huệ! Vì muốn thành tựu sự đắc Tự Giác Thánh Trí, phải lìa những ác kiến vọng tưởng sanh, trụ, diệt, nhất, dị, đồng, chẳng đồng, hữu vô, phi hữu phi vô, thường, vô thường, v.v...</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Người tu Như Lai Địa, đắc Tự Giác Thánh Trí, chẳng khởi tưởng tánh phi tánh nơi các vọng tưởng ấy. Pháp tự tánh, tự tướng cộng tướng là Hóa Phật thuyết, chẳng phải Pháp Phật thuyết, vốn tùy kiến chấp phàm phu. Như người dùng chú thuật khiến tử thi cử động, chẳng phải chúng sanh thật; vì thế phải lìa các ác kiến sanh trụ diệt, một khác, có không.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Bóng cây hiện trong nước,</p>
+<p class="viet">Như hoa đốm dương diệm.</p>
+<p class="viet">Quán tam giới như thế,</p>
+<p class="viet">Cứu cánh được giải thoát.</p>
+<p class="viet">Ví như nai khát nước,</p>
+<p class="viet">Khiến tâm mê loạn chuyển.</p>
+<p class="viet">Cho dương diệm là nước,</p>
+<p class="viet">Thật thì chẳng phải nước.</p>
+<p class="viet">Do chủng tử ý thức,</p>
+<p class="viet">Hoạt động hiện cảnh vọng.</p>
+<p class="viet">Phàm phu sanh vọng tưởng,</p>
+<p class="viet">Như mắt bị bệnh nhặm.</p>
+<p class="viet">Nơi vô thỉ sanh tử,</p>
+<p class="viet">Chấp có tánh nhiếp thọ.</p>
+<p class="viet">Nếu ngược chốt tháo chốt,</p>
+<p class="viet">Xả lìa tham nhiếp thọ (1).</p>
+<p class="viet">Như huyễn chú máy động,</p>
+<p class="viet">Như mây nổi điện chớp.</p>
+<p class="viet">Quán thế được giải thoát,</p>
+<p class="viet">Dứt hẳn ba tương tục (2),</p>
+<p class="viet">Nơi thật chẳng kẻ tạo,</p>
+<p class="viet">Như dương diệm hư không.</p>
+<p class="viet">Dù biết pháp như thế,</p>
+<p class="viet">Thật thì Vô Sở Tri.</p>
+<p class="viet">Ngôn giáo lập giả danh,</p>
+<p class="viet">Giả danh chẳng có tướng.</p>
+<p class="viet">Lại theo đó khởi vọng,</p>
+<p class="viet">Ngũ ấm và hiện hành.</p>
+<p class="viet">Như bức tranh hoa đốm,</p>
+<p class="viet">Mộng huyễn Càn Thát Bà.</p>
+<p class="viet">Vòng lửa và dương diệm.</p>
+<p class="viet">Từ không hiện thành có.</p>
+<p class="viet">Nhất dị, thường, vô thường,</p>
+<p class="viet">Đồng chẳng đồng cũng vậy.</p>
+<p class="viet">Lỗi tương tục vô thỉ,</p>
+<p class="viet">Do phàm phu si vọng.</p>
+<p class="viet">Như gương sáng Ma Ni,</p>
+<p class="viet">Hiện ra nhiều sắc tướng.</p>
+<p class="viet">Thật thì chẳng có gì,</p>
+<p class="viet">Tất cả tánh hiển hiện.</p>
+<p class="viet">Cảnh mộng huyễn cũng thế,</p>
+<p class="viet">Mỗi mỗi sắc tướng hiện,</p>
+<p class="viet">Đều chẳng thật như vậy.</p>
+<p class="viet">(1) NHIẾP THỌ : Có sự thọ nhận.</p>
+<p class="viet">(2) BA TƯƠNG TỤC : Thế giới tương tục, Chúng sanh tương tục và Nghiệp quả tương tục</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ dùng nhiều thí dụ: bóng cây trong nước, nai khát thấy dương diệm, máy động, mây nổi, điện chớp, gương ma ni hiện sắc tướng. Ba cõi được quán như thế thì cứu cánh giải thoát, dứt ba tương tục. Phần chú thích: nhiếp thọ là có sự thọ nhận; ba tương tục là thế giới, chúng sanh và nghiệp quả tương tục.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Như Lai thuyết pháp lìa tứ cú như thế. Là nhất, dị, đồng, chẳng đồng, hữu, vô, phi hữu phi vô, thường, vô thường, lìa nơi hữu vô, kiến lập, phủ nhận, phân biệt kết tập, chơn đế duyên khởi, đạo diệt, giải thoát... Sự thuyết pháp của Như Lai lấy đó làm gốc, phi tánh, phi tự tại, phi vô nhân, phi vi trần, phi thời, phi tự tánh tương tục mà vì chúng sanh thuyết pháp. Lại nữa, Đại Huệ! Vì tẩy sạch phiền não chướng và sở tri chướng, ví như thương chủ vì dẫn chúng đến nơi bảo sở, nên theo thứ lớp kiến lập một trăm lẻ tám câu Vô sở hữu này, khéo phân biệt Tam thừa ( phá phiền não chướng ) và tướng Thập Địa ( phá Sở tri chướng ).</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Như Lai thuyết pháp lìa tứ cú một khác, có không, thường vô thường, lìa kiến lập và phủ nhận; lời Phật dạy y chơn đế, đạo, diệt, giải thoát.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Có bốn thứ thiền. Thế nào là bốn? 1. Phàm phu sở hành thiền.</p>
+<p class="viet">2. Quán sát nghĩa thiền. 3. Phan duyên như thật thiền. 4. Như Lai thiền.</p>
+<p class="viet">- Thế nào là PHàM PHU SỞ HàNH THIỀN? Là nói Thanh Văn, Duyên Giác, ngoại đạo tu hành, quán nhân vô ngã tánh, tự tướng cộng tướng, lóng xương liền nhau, vô thường, khổ, tướng bất tịnh, v.v... do chấp trước làm gốc. Chỉ quán các tướng như thế, chẳng quán cái khác, thứ lớp tiến tới, tướng chẳng trừ diệt, ấy gọi là Phàm Phu Sở Hành Thiền.</p>
+<p class="viet">- Thế nào là QUÁN SÁT NGHĨA THIỀN? Nói quán nhơn ( người ) vô ngã, tướng cộng tướng, ngoại đạo, biết tự và tha đều vô tánh, xong quán pháp Vô Ngã, Nghĩa hành tướng của Thập Địa Bồ Tát thừa, dần dần tiến lên, gọi là Quán Sát Nghĩa Thiền.</p>
+<p class="viet">- Thế nào là PHAN DUYÊN NHƯ THậT THIỀN? Là nói vọng tưởng : hai thứ Vô Ngã là vọng tưởng; chỗ như thật thì chẳng sanh vọng tưởng, ấy gọi là Phan Duyên Như Thật Thiền.</p>
+<p class="viet">- Thế nào là NHƯ LAI THIỀN? Nói nhập Như Lai Địa, đắc ba thứ tướng trụ chánh định của Tự Giác Thánh Trí thì thành tựu việc bất tư nghì của chúng sanh, gọi là Như Lai Thiền.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói bốn thứ thiền: phàm phu sở hành thiền, quán sát nghĩa thiền, phan duyên như thật thiền và Như Lai thiền. Thiền phàm phu chấp tướng vô thường, khổ, bất tịnh; quán sát nghĩa thiền quán nhân và pháp vô ngã; phan duyên như thật thiền không sanh vọng tưởng; Như Lai thiền vào Như Lai Địa, làm việc bất tư nghì cho chúng sanh.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Phàm phu sở hành thiền,</p>
+<p class="viet">Quán sát tướng nghĩa thiền.</p>
+<p class="viet">Phan duyên như thật thiền,</p>
+<p class="viet">Như Lai thanh tịnh thiền.</p>
+<p class="viet">Ví như hình nhựt nguyệt,</p>
+<p class="viet">Bát Đầu Ma ( hoa sen đỏ ) trong bùn,</p>
+<p class="viet">Như lửa diệt nơi không,</p>
+<p class="viet">Người tu hành quán sát,</p>
+<p class="viet">Mỗi mỗi tướng như thế,</p>
+<p class="viet">Ngoại đạo chấp tướng thiền.</p>
+<p class="viet">Thanh Văn và Duyên Giác,</p>
+<p class="viet">Đọa nơi cảnh giới không.</p>
+<p class="viet">Nếu xả bỏ tất cả,</p>
+<p class="viet">Thì là Vô Sở Hữu.</p>
+<p class="viet">Tất cả cõi chư Phật,</p>
+<p class="viet">Dùng tay bất tư nghì,</p>
+<p class="viet">Nhất thời xoa đầu họ,</p>
+<p class="viet">Thuận nhập tướng Chơn Như.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ lặp lại bốn thiền: ngoại đạo chấp tướng, Thanh Văn Duyên Giác đọa cảnh giới không; nếu xả bỏ tất cả, chư Phật dùng tay bất tư nghì xoa đầu, người ấy thuận nhập tướng Chơn Như.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy Đại Huệ Bồ Tát lại bạch Phật rằng:</p>
+<p class="viet">- Thế Tôn nói pháp NIẾT BàN, thuyết pháp nào gọi là Niết Bàn?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Tập khí tự tánh của tất cả thức đều là pháp sanh tử, như tập khí Tạng thức ( Thức thứ tám ), tập khí ý ( Thức thứ bảy ), tập khí ý thức ( Thức thứ sáu ), tập khí kiến ( Tiền Ngũ Thức ). Nếu chuyển được các tập khí ấy, tức là chuyển sanh tử, gọi là Niết Bàn. Cái Niết Bàn của Ta và chư Phật sở thuyết, tức là cảnh giới tánh không của các pháp.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Niết Bàn là cảnh giới của Thánh Trí Tự Giác, lìa đoạn thường ( phi đoạn phi thường ), lìa vọng tưởng tánh phi tánh. Thế nào là phi thường? Là vọng tưởng của tự tướng cộng tướng đoạn dứt nên phi thường. Thế nào là phi đoạn? Nói tất cả bậc Thánh quá khứ, vị lai, hiện tại đều được tự giác nên phi đoạn. Đại Huệ! Niết Bàn bất hoại bất tử. Nếu Niết Bàn TỬ thì phải thọ sanh tương tục; nếu HOẠI, thì phải đọa tướng hữu vi. Cho nên Niết Bàn lìa hoại lìa tử, là chỗ quy y của người tu hành.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Niết Bàn phi xả phi đắc, phi đoạn phi thường, phi nhứt nghĩa, phi đa nghĩa, gọi là Niết Bàn.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Niết Bàn của Thanh Văn, Duyên Giác dựa theo khổ, không, vô thường, vô ngã, quán sát các pháp tự tướng cộng tướng vốn chẳng thật thể, quán Thập nhị nhân duyên cũng thế, đều là cảnh giới náo động, chẳng ưa thân cận, ham chỗ tịch lặng, tri kiến chẳng điên đảo thì vọng tưởng chẳng sanh. Vì họ chẳng thể chuyển Thức thành trí, trông thấy chỗ tịch lặng của Thức ấm cho là Niết Bàn, thật thì chẳng phải cứu cánh.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ hỏi thế nào là Niết Bàn. Đức Phật dạy: chuyển tập khí của các thức là Niết Bàn; Niết Bàn là cảnh giới Thánh Trí tự giác, phi đoạn phi thường, phi xả phi đắc. Niết Bàn của Thanh Văn, Duyên Giác dựa trên khổ, không, vô thường, chán náo động, ưa tịch lặng, khác với chỗ chứng của Bồ-tát.
+
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Có hai thứ tướng tự tánh. Thế nào là hai? 1.- Tướng chấp trước ngôn thuyết tự tánh : Là do tập khí chấp trước hư ngụy của ngôn thuyết từ vô thỉ mà sanh khởi. 2.- Tướng chấp trước sự tự tánh : Là do bất giác hiện ra ngằn mé tự tâm mà sanh khởi.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai thứ tướng tự tánh: chấp trước ngôn thuyết, do tập khí hư ngụy vô thỉ; và chấp trước sự, do chẳng biết tự tâm hiện ra.
+
+### Đoạn 20
+
+<div class="kinh"><div class="kinh-head">Đoạn 20 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Như Lai dùng hai thứ thần lực kiến lập, khiến Đại Bồ Tát đảnh lễ chư Phật, hỏi nghĩa và nghe pháp thọ giáo. Thế nào là hai thứ thần lực kiến lập? 1.- Là hiện thân thuyết pháp. 2.- Là vô ngôn thuyết, chỉ dùng tay quán đảnh, truyền thọ địa vị Như Lai.</p>
+<p class="viet">- Đại Huệ! Đại Bồ Tát chứng Sơ Địa, trụ nơi thần lực của Phật, nhập Đại thừa Chiếu Minh Tam Muội. Nhập Tam Muội này rồi, thì mười phương thế giới, tất cả chư Phật dùng sức thần thông thị hiện tất cả thân diệu ngôn thuyết, như Đại Bồ Tát Kim Cang Tạng, và như các Đại Bồ Tát khác đã thành tựu tướng công đức như thế. Đại Huệ, ấy gọi là Sơ Địa Bồ Tát.</p>
+<p class="viet">- Bậc Đại Bồ Tát được thần lực Tam muội chánh thọ, là do tích chứa thiện căn từ trăm ngàn kiếp sở thành tựu. Đối trị tướng sở trị ( tập khí xuất thế gian ) thứ lớp tiến lên chư Địa, cho đến Pháp Vân Địa, thông đạt cứu cánh, trụ nơi cung điện Đại Liên Hoa vi diệu, ngồi tòa sư tử Đại Bửu Liên Hoa, được quyến thuộc của các Đại Bồ Tát cùng loại vây quanh, các thứ báu anh lạc trang nghiêm thân thể, như hoa Chiêm Bặc bằng vàng, như ánh sáng nhựt nguyệt. Các Bồ Tát từ mười phương đến, nơi tòa đại Liên Hoa trong cung điện mà quán đảnh, cũng như sự quán đảnh của Tự Tại Chuyển Luân Thánh Vương và Thái Tử Đế Thích, ấy gọi là thần lực Bồ Tát trụ nơi hai thứ thần lực, thì sẽ gặp mặt chư Phật Như Lai, nếu chẳng thế thì chẳng thể gặp.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Những pháp hạnh thần túc, tam muội, phân biệt của Đại Bồ Tát, tất cả đều trụ nơi hai thứ thần lực của Như Lai. Đại Huệ! Nếu Đại Bồ Tát lìa hai thứ thần lực Phật mà có biện tài thuyết pháp, thì tất cả phàm phu cũng phải có biện tài thuyết pháp. Tại sao? Vì chẳng cần trụ nơi thần lực mà tự có vậy.</p>
+<p class="viet">- Đại Huệ! Khi Như Lai vào thành, hiện sức oai thần của Phật, khiến các thứ vô tình như núi đá, cây cối và nhạc cụ, thành ấp, cung điện đều tự nhiên phát ra tiếng âm nhạc, huống là người có tâm thức, dù mù, điếc, câm, ngọng có vô lượng khổ, đều được giải thoát. Như Lai có vô lượng thần lực như thế để lợi lạc chúng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Như Lai dùng hai thần lực kiến lập: hiện thân thuyết pháp và quán đảnh. Bồ-tát từ Sơ Địa trụ nơi thần lực Phật, nhập Tam muội, cho đến Pháp Vân Địa được chư Phật quán đảnh. Nếu lìa thần lực Phật thì Bồ-tát chẳng có biện tài thuyết pháp; khi Như Lai vào thành, cả vật vô tình cũng phát ra âm nhạc.
+
+### Đoạn 21
+
+<div class="kinh"><div class="kinh-head">Đoạn 21 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ Bồ Tát lại bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Do nhân duyên nào, Như Lai Ứng Cúng Đẳng Chánh Giác gia hộ thần lực cho bậc Bồ Tát đang trụ Tam muội chánh thọ và khi được Thắng Tiến Địa quán đảnh?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Vì lìa ma nghiệp phiền não nên chẳng đọa thiền của Thanh Văn thừa; vì đắc Như Lai Tự Giác Địa và đắc pháp tinh tấn, nên Như Lai Ứng Cúng Đẳng Chánh Giác, đều dùng thần lực kiến lập chư Đại Bồ Tát. Nếu chẳng dùng thần lực kiến lập, ắt phải đọa ác kiến vọng tưởng của ngoại đạo, hoặc đọa Thanh Văn thừa, hoặc đọa hy vọng của chúng ma, chẳng thể đắc Vô Thượng Chánh Đẳng Chánh Giác. Do đó, chư Phật Như Lai đều dùng thần lực nhiếp thọ chư Đại Bồ Tát.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Thần lực của chư Phật,</p>
+<p class="viet">Do đại nguyện trong sạch.</p>
+<p class="viet">Quán đảnh bậc Bồ Tát,</p>
+<p class="viet">Sơ Địa đến Thập Địa.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ hỏi vì sao Như Lai gia hộ thần lực. Đức Phật đáp: để Bồ-tát lìa ma nghiệp phiền não, chẳng đọa thiền Thanh Văn, chóng đắc Như Lai Địa. Kệ nói thần lực chư Phật do đại nguyện thanh tịnh, quán đảnh Bồ-tát từ Sơ Địa đến Thập Địa.
+
+### Đoạn 22
+
+<div class="kinh"><div class="kinh-head">Đoạn 22 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát lại bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Phật thuyết duyên khởi tức là thuyến nhân duyên sanh, chẳng thuyết đạo do tự tâm vọng tưởng phân biệt mà sanh. Thế Tôn! Ngoại đạo cũng thuyết nhân duyên, nói vi trần sanh khởi lúc ban sơ là nhớ tánh thắng tự tại của thần ngã, các tánh khác sanh khởi cũng như thế. Nhưng Thế Tôn nói nhân duyên hay sanh ra các tánh, là dùng Hữu Gián Tất Đàn hoặc Vô Gián Tất Đàn ( lý thành tựu ) để giáo hóa chúng sanh.</p>
+<p class="viet">- Thế Tôn! Ngoại đạo cũng thuyết Hữu Sanh và Vô Hữu Sanh, Thế Tôn cũng thuyết Vô Hữu Sanh, sanh rồi diệt. Như Thế Tôn sở thuyết Thập Nhị Nhân Duyên, từ vô minh duyên hành cho đến lão tử, ấy là Vô Nhân Thuyết của Thế Tôn, chẳng phải hữu nhân thuyết. Thế Tôn kiến lập cái thuyết như vậy, nói " có cái này nên có cái kia ", chẳng phải kiến lập cái nghĩa tiệm sanh. Cái thuyết " Quán tánh thắng " của ngoại đạo, chẳng phải cái thuyết của Như Lai vậy? Tại sao? Vì ngoại đạo thuyết cái nhân chẳng từ duyên sanh mà có sở sanh. Nhưng Thế Tôn thì thuyết quán nhân có quả, quán quả có nhân, nói nhân duyên tạp loạn như vậy, thế thì duyên nhau đến vô cùng tận vậy.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Ta chẳng thuyết Vô Nhân và thuyết Nhân Duyên tạp loạn, cái này có nên cái kia có, và năng nhiếp sở nhiếp đều phi tánh, là giác được tự tâm hiện lượng. Đại Huệ! Nếu chấp trước năng nhiếp sở nhiếp thì chẳng giác được tự tâm hiện lượng và ngoài cảnh giới tánh phi tánh, họ có cái lỗi như thế, chẳng phải cái thuyết duyên khởi của ta. Ta thường thuyết do nhân duyên hoà hợp mà sanh các pháp, chẳng phải Vô Nhân Sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thưa: ngoại đạo cũng nói nhân duyên, nói vi trần, thắng tánh, tự tại sanh ra các pháp; Phật nói mười hai nhân duyên dường như là vô nhân. Đức Phật dạy: Ngài chẳng nói vô nhân, cũng chẳng nói nhân duyên tạp loạn; cái này có nên cái kia có, năng nhiếp sở nhiếp đều phi tánh, giác được tự tâm hiện lượng.
+
+### Đoạn 23
+
+<div class="kinh"><div class="kinh-head">Đoạn 23 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ lại bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Chẳng phải ngôn thuyết hữu tánh là có tất cả tánh ư? Thế Tôn! Nếu vô tánh thì ngôn thuyết chẳng sanh, cho nên ngôn thuyết hữu tánh, nghĩa là có tất cả tánh.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Vô tánh mà có ngôn thuyết, như lông rùa sừng thỏ, là hiện ngôn thuyết của thế gian. Đại Huệ! Chẳng phải tánh, chỉ là ngôn thuyết mà thôi. Như lời người nói " Ngôn thuyết hữu tánh, có tất cả tánh " đó, lập luận của ngươi ắt bị lật đổ.</p>
+<p class="viet">- Đại Huệ! Chẳng phải tất cả quốc độ đều có ngôn thuyết, ngôn thuyết chỉ là tạo tác thôi. Hoặc có cõi Phật dùng ngó nhìn để hiển bày pháp, hoặc có cõi Phật làm ra hình tướng, hoặc nhướng mày, hoặc chớp mắt, hoặc cười, hoặc ngáp, hoặc tằng hắng, hoặc tưởng niệm, hoặc lay động, các cõi Phật ấy đều chẳng nhờ ngôn thuyết mà hiển bày các pháp. Đại Huệ! Như thế giới Hương Tích và quốc độ Phổ Hiền Như Lai, chỉ dùng ngó nhìn, khiến các Bồ Tát đắc Vô Sanh Pháp Nhẫn và Tam Muội Thù Thắng. Cho nên chẳng phải ngôn thuyết hữu tánh là có tất cả tánh. Đại Huệ! Như ngươi đã thấy, các loại ruồi, lằn, trùn, kiến trong thế giới này, những chúng sanh ấy chẳng có ngôn thuyết cung làm xong công việc.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Như hư không sừng thỏ,</p>
+<p class="viet">Và con của Thạch Nữ.</p>
+<p class="viet">Không mà có ngôn thuyết,</p>
+<p class="viet">Tánh vọng tưởng như thế.</p>
+<p class="viet">Nhân duyên hòa hợp sanh,</p>
+<p class="viet">Phàm phu khởi vọng tưởng.</p>
+<p class="viet">Chẳng thể đúng như thật,</p>
+<p class="viet">Nên luân hồi tam giới.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ hỏi có ngôn thuyết thì phải có tánh chăng. Đức Phật dạy: như lông rùa sừng thỏ, không có mà vẫn có lời nói; chẳng phải cõi nào cũng dùng ngôn thuyết, có cõi Phật hiển pháp bằng nhìn, nhướng mày, mỉm cười. Kệ: có ngôn thuyết mà không thật, phàm phu theo đó khởi vọng tưởng nên luân hồi ba cõi.
+
+### Đoạn 24
+
+<div class="kinh"><div class="kinh-head">Đoạn 24 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ Bồ Tát bạch Phật rằng : Thế Tôn! Âm thanh hiển bày nghĩa CHƠN THƯờNG ấy nương theo việc gì mà thuyết?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Vì sự mê hoặc mà thuyết. Do chúng sanh mê hoặc, nên chư Thánh thị hiện âm thanh thuyết pháp giáo hóa, gọi là Thanh Giáo, mà chẳng phải điên đảo. Đại Huệ! Như dương diệm, vòng lửa, hoa đốm, thành Càn Thát Bà, mộng huyễn, bóng trong gương v.v... là điên đảo của thế gian, chẳng phải minh trí của bậc Thánh vậy, nhưng chẳng phải không có hiện ra những việc trên.</p>
+<p class="viet">- Đại Huệ! Bọn mê hoặc có đủ thứ vọng hiện kể trên, chẳng phải mê hoặc tạo ra vô thường. Tại sao? Vì lìa tánh phi tánh vậy. Đại Huệ! Thế nào là mê hoặc lìa tánh phi tánh? Là nói mỗi mỗi cảnh giới của tất cả phàm phu, cũng như bọn ma quỷ thấy sông Hằng là lửa, chẳng thấy nước. Tánh mê hoặc này chỉ hiện nơi ngạ quỷ mà thôi, nơi chúng sanh khác thì hiện tánh chẳng mê hoặc, chứ chẳng phải vô tánh, vì họ đều thấy nước sông Hằng vậy. Tánh mê hoặc như thế, nên bậc Thánh lìa điên đảo và bất điên đảo, do đó nói mê hoặc là thường, vì mỗi mỗi tướng đều chẳng thể hoại vậy. Đại Huệ! Chẳng phải mỗi mỗi tướng mê hoặc hoại, chỉ là tướng vọng tưởng hoại, nên nói mê hoặc là thường.</p>
+<p class="viet">- Đại Huệ! Tại sao cho mê hoặc là chơn thật? Nếu nói theo nhân duyên, nghĩa là bậc Thánh ở nơi pháp mê hoặc, chẳng khởi cái giác tưởng điên đảo hoặc bất điên đảo. Nếu ở nơi pháp mê hoặc mà có ít phần tư tưởng thì chẳng phải Thánh Trí, vì có chút tư tưởng tức là hý luận của phàm phu, chẳng phải sự tướng của Thánh Trí vậy. Phàm nói hữu vô là phàm phu vọng thuyết, chẳng phải Thánh ngôn thuyết. Kẻ mê hoặc nói điên đảo, bất điên đảo, đều thuộc vọng tưởng, y theo mê hoặc mà sanh khởi hai thứ chủng tánh, ấy là Thánh chủng tánh và phàm phu chủng tánh.</p>
+<p class="viet">- THÁNH CHỦNG TÁNH : Chia làm ba loại : Thanh Văn Thừa, Duyên Giác Thừa, và Phật Thừa. Nếu Phàm phu vọng tưởng thì sanh Thanh Văn Thừa Chủng Tánh, vì chấp trước tự tướng cộng tướng, nên gọi là do vọng tưởng sanh khởi Thanh Văn Thừa Chủng Tánh. Đại Huệ! Cũng theo vọng tưởng mê hoặc kia mà sanh khởi Duyên Giác Thừa Chủng Tánh, nghĩa là ngay nơi mê hoặc tự tướng cộng tướng kia chẳng tự chấp trước mà khởi Duyên Giác Thừa Chủng Tánh. Tại sao người trí cũng theo sự mê hoặc kia mà khởi Phật Thừa Chủng Tánh? Vì giác được tự tâm hiện lượng ngoài tánh phi tánh, chẳng có tướng vọng tưởng, nên sanh khởi Phật Thừa Chủng Tánh, ấy gọi là ngay nơi mê hoặc kia mà khởi Phật Thừa Chủng Tánh.</p>
+<p class="viet">- Lại đối với mỗi mỗi sự và tánh, phàm phu khởi vọng tưởng thì sanh phàm phu chủng tánh. Cái nghĩa gọi là chủng tánh chẳng phải hữu sự, cũng chẳng phải vô sự Đại Huệ! Ngay sự mê hoặc chẳng vọng tưởng kia, những tâm, ý, ý thức, lỗi tập khí, pháp tự tánh, pháp chuyển biến v.v... của bậc Thánh đều gọi là NHƯ, cho nên nói NHƯ lìa tâm. Ta nói câu này là hiển thị lìa tưởng, tức là cái thuyết lìa tất cả tư tưởng.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ hỏi lời nói về nghĩa chơn thường y vào đâu. Đức Phật dạy: y nơi sự mê hoặc. Như dương diệm, vòng lửa, thành Càn Thát Bà, bậc Thánh thấy mà chẳng điên đảo, còn phàm phu khởi vọng tưởng. Nơi sự mê hoặc ấy, phàm phu sanh chủng tánh phàm phu, còn vọng tưởng khác nhau sanh chủng tánh Thanh Văn, Duyên Giác, Phật thừa.
+
+### Đoạn 25
+
+<div class="kinh"><div class="kinh-head">Đoạn 25 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Mê hoặc là hữu hay vô?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Pháp như huyễn chẳng có tướng chấp trước. Nếu mê hoặc có tướng chấp trước thì tánh chấp trước chẳng thể diệt. Pháp duyên khởi của ta thuyết, ắt đồng như pháp Nhân Duyên Sanh của ngoại đạo.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Nếu mê hoặc như huyễn thì phải làm nhân cho mê hoặc khác?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Chẳng phải nhân duyên mê hoặc nên chẳng có lỗi. Đại Huệ! Huyễn chẳng sanh lỗi, vì chẳng có vọng tưởng. Đại Huệ! Huyễn từ chỗ minh liễu sanh khởi, chẳng từ chỗ lỗi tập khí vọng tưởng của chính mình sanh khởi, cho nên chẳng có lỗi. Đại Huệ! Ấy là do tâm mê hoặc của phàm phu chấp trước, chẳng phải Thánh Hiền vậy.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Thánh chẳng thấy mê hoặc,</p>
+<p class="viet">Trong đó cũng chẳng thật.</p>
+<p class="viet">Trong đó nếu chơn thật,</p>
+<p class="viet">Mê hoặc tức chơn thật.</p>
+<p class="viet">Xa lìa tất cả mê,</p>
+<p class="viet">Nếu còn có tướng sanh,</p>
+<p class="viet">Ấy cũng là mê hoặc,</p>
+<p class="viet">Bất tịnh như bệnh nhặm.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật dạy pháp như huyễn chẳng có tướng chấp trước; huyễn chẳng làm nhân cho mê hoặc khác, vì chẳng có vọng tưởng. Kệ: Thánh chẳng thấy mê hoặc; nếu còn có tướng sanh thì vẫn là mê hoặc, như mắt bệnh thấy hoa đốm.
+
+### Đoạn 26
+
+<div class="kinh"><div class="kinh-head">Đoạn 26 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Đã nói mê hoặc tức chơn thật, thì như huyễn tức phi huyễn, phi huyễn tức như huyễn. Chơn thể của phi huyễn chẳng có tương tự, nay nói phi huyễn, chẳng phải không thấy tất cả pháp như huyễn.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Vì chấp trước đủ thứ tướng huyễn nên nói tất cả pháp như huyễn ư? Hoặc vì chấp trước đủ thứ tướng phi huyễn mà nói tất cả pháp như huyễn ư? Thế Tôn! Nếu như huyễn và phi huyễn có tánh khác biệt, ắt phải có tánh chẳng như huyễn. Tại sao? Vì mỗi mỗi sắc tướng chẳng có nhân. Thế Tôn! Nếu mỗi mỗi sắc tướng chẳng có nhân mà hiện tướng như huyễn, thì chẳng có đủ thứ tướng huyễn để chấp trước, cho có tánh tương tự là như huyễn.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Chẳng phải đủ thứ tướng huyễn chấp trước tương tự, nói tất cả pháp như huyễn. Vì tất cả pháp chẳng thật, chóng diệt như điện, ấy là như huyễn. Ví như điện chớp hiện trong sát na, mới hiện liền diệt. Tất cả tánh như thế, đều chẳng thuộc nơi hữu và vô, chỉ do tự tâm vọng tưởng chấp có tự tướng cộng tướng, nếu quán sát tất cả pháp vô tánh, thì chẳng phải sự hiện sắc tướng chấp trước của phàm phu.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Phi huyễn chẳng thể dụ,</p>
+<p class="viet">Thuyết pháp tánh như huyễn,</p>
+<p class="viet">Chẳng thật như điện chớp,</p>
+<p class="viet">Cho nên nói như huyễn.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Như huyễn tức phi huyễn. Đại Huệ hỏi vì sao nói tất cả pháp như huyễn. Đức Phật dạy: vì tất cả pháp chẳng thật, mau diệt như điện chớp, chẳng thuộc có hay không, nên gọi là như huyễn; kệ cũng nói như vậy.
+
+### Đoạn 27
+
+<div class="kinh"><div class="kinh-head">Đoạn 27 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ Bồ Tát lại bạch Phật rằng :</p>
+<p class="viet">- Như Thế Tôn sở thuyết, tất cả tánh Vô Sanh như huyễn, vậy chẳng phải pháp sở thuyết của Thế Tôn trước sau trái nhau ư? Sao nói Vô Sanh tánh như huyễn?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Chẳng phải ta nói " Vô Sanh tánh như huyễn " có lỗi trước sau trái nhau. Tại sao nói sanh mà vô sanh? Là dùng để giác hiện lượng nơi tự tâm, nói hữu phi hữu, ngoài tánh phi tánh, là phương tiện để hiện pháp Vô Sanh, chẳng phải cái thuyết của ta có lỗi trước sau trái nhau, vì bác bỏ cái thuyết nhân sanh của ngoại đạo, nên Ta thuyết tất cả tánh vô sanh. Đại Huệ! Ngoại đạo si mê, muốn cho hữu và vô hữu đều thật, vì chẳng biết do tự tâm vọng tưởng chấp trước đủ thứ nhân duyên mà sanh.</p>
+<p class="viet">- Đại Huệ! Ta dùng cái thuyết Vô Sanh để thuyết, vì phá cái chấp hữu và vô. Đại Huệ! Ta thuyết tánh âm thanh ( thanh giáo ), là vì đệ tử Ta tạo đủ thứ nghiệp mà nhiếp thọ sanh tử, và phá những người chấp vô kiến, đoạn kiến. Đại Huệ! Vì phàm phu đọa ác kiến hy vọng, chẳng biết tự tâm hiện lượng, vì khiến họ lìa các tướng tánh của tự tánh, nên thuyết tướng các pháp như huyễn; vì phá tướng chấp trước do nhân duyên sanh khởi của họ, nên nói tất cả pháp tướng tự tánh như mộng huyễn, là khiến lìa bả chấp trước ác kiến hy vọng tất cả pháp tự và tha, được thấy chỗ như thật, chẳng lập tà luận. Đại Huệ! Chỗ thấy tất cả pháp như thật, là siêu việt tự tâm hiện lượng.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Vô tác, tánh vô sanh,</p>
+<p class="viet">Chấp tánh nhiếp sanh tử.</p>
+<p class="viet">Quán sát pháp như huyễn,</p>
+<p class="viet">Nơi tướng chẳng khởi vọng.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ hỏi nói vô sanh lại nói như huyễn, có trái nhau chăng. Đức Phật dạy không trái: nói vô sanh để giác tự tâm hiện lượng, phá chấp có và không; nói tánh âm thanh để đệ tử biết nghiệp nhiếp thọ sanh tử, phá đoạn kiến. Kệ: quán pháp như huyễn thì nơi tướng chẳng khởi vọng.
+
+### Đoạn 28
+
+<div class="kinh"><div class="kinh-head">Đoạn 28 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Đại Bồ Tát khéo quán danh thân, cú thân, hình thân. Vì Đại Bồ Tát khéo quán danh, cú, hình, nên thuyết tướng danh, cú, hình, theo đó vào nghĩa cú thân, hình thân, chóng đắc Vô Thượng Chánh Đẳng Chánh Giác. Tự giác như thế rồi, lại giác cho tất cả chúng sanh. Đại Huệ! Nói " DANH THÂN ", là y sự lập danh, gọi là danh thân; nói " CÚ THÂN " là trong cú có nghĩa thân, để quyết định nghĩa cứu cánh của tự tánh, gọi là cú thân. Nói " HÌNH THÂN " là hiển thị nghĩa của danh cú, gọi là hình thân. Lại, nói HÌNH THÂN, còn có nghĩa là dài ngắn cao thấp; nói CÚ THÂN, còn có nghĩa đường đi dấu vết, như đường đi dấu vết của voi, ngựa, người và thú v.v... Đại Huệ! Nói danh và hình, là dùng danh để hiển bày bốn ấm Vô Sắc ( thọ, tưởng, hành, thức ) nên nói danh, vì hiện tự tướng nên nói hình, gọi chung là danh cú thân hình. Đối với ngằn mé của tướng danh cú thân hình, cần nên tu học.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Danh thân với cú thân,</p>
+<p class="viet">Và hình thân sai biệt,</p>
+<p class="viet">Phàm phu vọng chấp trước,</p>
+<p class="viet">Như voi mắc đầm lầy.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát khéo quán danh thân, cú thân, hình thân thì chóng đắc Chánh Giác. Kệ: phàm phu chấp danh, cú, hình như voi sa đầm lầy.
+
+### Đoạn 29
+
+<div class="kinh"><div class="kinh-head">Đoạn 29 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Người trí đời vị lai thông đạt nghĩa ta thuyết, dùng nghĩa lìa kiến chấp tướng nhất, dị, đồng, chẳng đồng v.v... hỏi người vô trí, thì họ đáp rằng : " Sự hỏi này chẳng đúng. Nói các sắc tướng thường hay vô thường, khác hay chẳng khác, ấy là chư hạnh của Niết Bàn, lập tướng sở tướng, y sở y, kiến sở kiến, tạo sở tạo, trần và vi trần, tu và kẻ tu v.v... là tướng lần lượt so sánh ". Thật ra, những câu của người trí hỏi kể trên, là vô ký và chỉ hý luận của Phật thuyết, có nghĩa thâm sâu, người si mê như họ chẳng thể biết, vì họ không đủ trí huệ nghe pháp vậy. Như Lai Ứng Cúng Đẳng Chánh Giác, vì khiến họ lìa sự kinh sợ, nên nói pháp Vô Ký và Chỉ Ký, cũng vì phá nhị kiến luận của ngoại đạo, chứ chẳng phải không thuyết.</p>
+<p class="viet">- Đại Huệ! Cái thuyết của ngoại đạo, nói mạng tức là thân, những lời nói như thế mới là Vô Ký luận. Đại Huệ! Các ngoại đạo ngu si, nơi nhân lập Vô Ký Luận, chứ chẳng phải sở thuyết của Ta. Đại Huệ! Sở thuyết của Ta lìa năng nhiếp, sở nhiếp, chẳng sanh vọng tưởng, chỉ để phá những kiến chấp của họ. Đại Huệ! Vì họ chấp trước năng nhiếp, sở nhiếp, chẳng biết tự tâm hiện lượng, nên phá sự chấp trước của họ. Đại Huệ! Như Lai Ứng Cúng Đảng Chánh Giác, dùng bốn thứ ký luận vì chúng sanh thuyết pháp. Đại Huệ! Ta thường thuyết Chỉ Ký Luận, là vì người căn chưa thuần thục mà thuyết, chẳng phải vì người căn đã thuần thục thuyết.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Tất cả pháp lìa nhân duyên sở tác, nghĩa là Vô Sanh, vì chẳng có kẻ tác, nên tất cả pháp Vô Sanh. Đại Huệ! Tại sao tất cả pháp lìa tự tánh? Vì lúc tự khởi giác quán, thấy tướng của tự tánh cộng tánh đều bất khả đắc, nên nói tất cả pháp Vô Sanh. Tại sao tất cả pháp chẳng thể đem lại, chẳng thể đem đi? Vì tự tướng cộng tướng bất khả đắc, nên muốn đem lại không có gì để đem lại, muốn đem đi không có gì để đem đi, nên nói tất cả pháp lìa đem lại đem đi. Đại Huệ! Tại sao tất cả pháp chẳng diệt? Vì chẳng có tánh tướng của tự tánh, thì tất cả pháp bất khả đắc, nên tất cả pháp chẳng diệt. Đại Huệ! Tại sao tất cả pháp vô thường? Vì tướng sanh khởi chẳng có tánh thường, nên nói tất cả pháp vô thường. Tại sao nói tất cả pháp thường? Vì tánh vô sanh chẳng có tướng sanh khởi, nên vô thường là thường, nên nói tất cả pháp thường.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Ký luận có bốn thứ (1) :</p>
+<p class="viet">Nhất hướng, phản cật vấn.</p>
+<p class="viet">Phân biệt và chỉ luận,</p>
+<p class="viet">Để đối trị ngoại đạo.</p>
+<p class="viet">Thầy Số Luận (2)</p>
+<p class="viet">Thắng Luận Hiển thị như thế này :</p>
+<p class="viet">Pháp hữu và phi hữu,</p>
+<p class="viet">Tất cả đều vô ký.</p>
+<p class="viet">Nếu chánh giác phân biệt,</p>
+<p class="viet">Tự tánh bất khả đắc.</p>
+<p class="viet">Vì lìa nơi ngôn thuyết,</p>
+<p class="viet">Nên nói lìa tự tánh.</p>
+<p class="viet">(1) KÝ LUẬN CÓ BỐN THỨ : Phật Thích Ca vì phá chấp của ngoại đạo, có bốn cách đáp sự vấn nạn họ :</p>
+<p class="viet">1.- Nhất Hướng : Khẳng định đáp.</p>
+<p class="viet">2.- Phản Cật Vấn : Hỏi ngược lại.</p>
+<p class="viet">3.- Phân biệt : Bất định đáp (đáp cả hai mặt).</p>
+<p class="viet">4.- Chỉ Luận : Tức là lương cửu, im lặng đáp.</p>
+<p class="viet">(2) SỐ LUẬN : Do môn đồ của Ngoại Đạo Tóc Vàng kiến lập, nói SỐ là số lượng để đo lường trí huệ, từ số mà sanh khởi Luận, luận cũng hay sanh ra số, nên gọi là Số Luận. Người tạo ra Số Luận và người học Số Luận gọi là Số Luận Sư.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Người vô trí hỏi những câu một khác, thường vô thường thì đáp là vô ký; Đức Phật nói vô ký là luận của ngoại đạo. Tất cả pháp vô sanh vì lìa nhân duyên tạo tác, lìa tự tánh vì tự tánh cộng tánh đều bất khả đắc. Kệ nói bốn cách ký luận để đối trị ngoại đạo; phần chú thích nêu bốn cách đáp và giải nghĩa Số Luận.
+
+### Đoạn 30
+
+<div class="kinh"><div class="kinh-head">Đoạn 30 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy Đại Huệ Bồ Tát lại bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Cúi xin vì đại chúng thuyết Tứ quả, Tứ hướng của thừa Thanh Văn về tướng thông nhau và sai biệt. Nếu Đại Bồ Tát khéo biết tướng thông và sai biệt của Tứ quả, Tứ hướng, thì có nhiều phương tiện vì chúng sanh thuyết pháp, khiến chúng sanh thông đạt cứu cánh, như hai thứ tướng vô ngã và trừ sạch hai thứ phiền não và sở tri chướng, trải qua tướng chư Địa, đến cảnh giới cứu cánh bất tư nghì của Như Lai. Giống như hạt châu Ma Ni tùy sắc, khéo dùng tất cả pháp cảnh giới vô tận thân tài để nhiếp thọ, lợi ích tất cả chúng sanh.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Hãy chú ý nghe và khéo ghi nhớ, nay Ta vì ngươi thuyết.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Lành thay Thế Tôn! Con xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Có ba thứ Tu Đà Hoàn, Tu Đà Hoàn quả sai biệt. Thế nào là ba? Nghĩa là hạ, trung, thượng. Hạ đó, bảy đời sanh mới vào Niết Bàn; Trung đó, ba hoặc năm đời mới vào Niết Bàn; Thượng đó, ngay đời ấy liền vào Niết Bàn. Ba hạng này còn tam kết hạ, trung, thượng, ấy là : Thân kiến, nghi kiến và giới thủ kiến, đó là tam kế sai biệt, dần dần tiến lên thì đắc quả A La Hán.</p>
+<p class="viet">THÂN KIếN có hai thứ : Là Câu Sanh ( mới sanh đã saün có ) và vọng tưởng, như duyên khởi vọng tưởng, tự tánh vọng tưởng, là nương theo duyên khởi tự tánh thì các thứ vọng tưởng tự tánh chấp trước sanh khởi. Vì tướng vọng tưởng chẳng thật, phi hữu phi vô, cũng chẳng phải hữu và vô mà phàm phu vọng tưởng chấp trước mỗi mỗi tự tánh vọng tưởng, như con nai đang khát tưởng dương diệm là nước, đó là thân kiến vọng tưởng của Tu Đà Hoàn. Bậc này tu theo nhơn ( người ) vô ngã, nhiếp thọ pháp vô tánh, dứt trừ vô tri chấp trước lâu đời.</p>
+<p class="viet">- Đại Huệ! Câu sanh là thân kiến của Tu Đà Hoàn, chấp có tự thân tha thân v.v... Vì có tướng bốn ấm Vô Sắc, có năng tạo và sở tạo lần lượt làm nhơn tướng mà sanh ra sắc. Vì đại chủng và sắc chẳng phải một, nên Tu Đà Hoàn quán pháp hữu và vô chẳng hiện thì thân kiến liền đoạn. Thân kiến đoạn thì tham dục chẳng sanh, ấy gọi là tướng thân kiến hết.</p>
+<p class="viet">- Đại Huệ! TƯớNG NGHI là tướng thấy được các pháp thiện ( tức là đắc nhơn vô ngã thì lý nghi dứt ) và hai thứ vọng tưởng thân kiến ở trên đã dứt, thì pháp nghi chẳng sanh. Không ở nơi khác khởi kiến chấp nghi bậc Sư là tịnh hay là bất tịnh thì nghi Sư ( Thầy ) dứt. Đến đây, nghi lý, nghi pháp, nghi Sư đều hết, ấy gọi là tướng Nghi của Tu Đà Hoàn đoạn dứt.</p>
+<p class="viet">- Đại Huệ! Thế nào là GIớI THỦ KIếN? Tu Đà Hoàn chẳng thủ giới, vì thấy rõ tướng khổ nơi vị lai thọ sanh nên chẳng thủ. Đại Huệ! Nói THỦ, là sự quyết định thực tập khổ hạnh tinh tấn của phàm phu, cầu sanh cảnh giới thú vui của cõi Trời. Bậc họ chẳng thủ, là hồi hướng chỗ tối thắng tự giác, vốn lìa vọng tưởng, tu pháp Vô Lậu, hành tướng phương tiện, dù chẳng thủ, nhưng cũng thọ trì giới chi ( Giới phần Vô Lậu ), ấy gọi là đoạn dứt tướng giới thủ của Tu Đà Hoàn. Tu Đà Hoàn đoạn dứt tam kết, tham si chẳng sanh, nếu Tu Đà Hoàn nghĩ như thế, nói " Ta chẳng thành tựu các kết này ", ắt có hai lỗi : Đọa thân kiến và các kết chẳng dứt.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Phật nói nhiều tham dục, vậy họ đoạn dứt tham dục gì?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Họ đoạn dứt những trói buộc như yêu thích người nữ, tham trước đủ thứ phương tiện, tạo thân khẩu ác nghiệp, thọ sự vui trước mắt mà gieo khổ đời vị lai v.v... chẳng sanh tham dục kể trên. Tại sao? Vì họ đắc sự vui của Tam muội chánh thọ, nên họ đoạn dứt tham dục thế gian mà chẳng phải đoạn dứt sự ham Niết Bàn.</p>
+<p class="viet">- Đại Huệ! Thế nào là tướng Tư Đà Hàm? Ấy là đốn chiếu soi sắc tướng vọng tưởng, chẳng sanh tướng thấy tướng sanh. Vì khéo thấy được tướng thiền hạnh, nền vãng lai thế gian này một lần, mong dứt sạch khổ để đắc Niết Bàn, nên gọi là Tư Đà Hàm.</p>
+<p class="viet">- Đại Huệ! Thế nào là A Na Hàm? Nghĩa là đoạn dứt sự sanh kiến chấp lỗi lầm của kết tập ( tập khí phiền não ), chẳng sanh vọng tưởng sắc tướng nơi quá khứ, vị lai, hiện tại, tánh phi tánh, gọi là A Na Hàm.</p>
+<p class="viet">- Đại Huệ! Nói là A La Hán, là do sức sáng suốt giải thoát Tam muội của chư Thiền, dứt sạch tất cả khổ, phiền não của vọng tưởng tánh phi tánh, nên gọi là A La Hán.</p>
+<p class="viet">Đại Huệ bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Phật thuyết ba hạng A La Hán, nói A La Hánh này là thuộc hạng nào? Thế Tôn! Vì đắc tịch tịnh của đạo Nhất thừa, nên Đại Bồ Tát phương tiện thị hiện A La Hán để giúp Phật giáo hóa.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Đắc tịch tịnh là đạo Nhất thừa của Thanh Văn, chẳng phải thừa khác. Thừa khác là hành hạnh Bồ Tát, do phương tiện khéo léo của bốn nguyện, nên ở nơi chúng sanh thị hiện thọ sanh và giúp Phật giáo hóa, cũng vì trang nghiêm quyến thuộc của Phật vậy. Đại Huệ! Ở nơi vọng tưởng thuyết đủ thứ pháp, nói đắc quả đắc thiền, thiền giả nhập thiền, thảy đều xa lìa, thị hiện chứng đắc tự tâm hiện lượng, đắc tướng quả, gọi là đắc quả. Lại nữa, Đại Huệ! Muốn siêu việt thiền của vô lượng Vô Sắc Giới, nên lìa tướng tự tâm hiện lượng. Đại Huệ! Nói chánh thọ, thọ tưởng, siêu việt tự tâm hiện lượng là chẳng đúng. Tại sao? Vì còn có tâm lượng vậy.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thỉnh nói về Tứ quả Thanh Văn. Đức Phật dạy Tu Đà Hoàn có ba bậc, đoạn ba kết: thân kiến, nghi, giới thủ; Tư Đà Hàm một lần trở lại; A Na Hàm chẳng sanh vọng tưởng sắc tướng ba đời; A La Hán dứt khổ nhờ Tam muội của chư thiền. Đạo nhất thừa tịch tịnh là của Thanh Văn; Bồ-tát do bốn nguyện phương tiện thị hiện A La Hán để giúp Phật giáo hóa.
+
+### Đoạn 31
+
+<div class="kinh"><div class="kinh-head">Đoạn 31 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Chư thiền Tứ Vô Lượng,</p>
+<p class="viet">Vô sắc Tam Ma Đề.</p>
+<p class="viet">Tất cả thọ, tưởng diệt,</p>
+<p class="viet">Tâm lượng vốn không có (1).</p>
+<p class="viet">Sơ quả và nhị quả,</p>
+<p class="viet">Tam quả A Na Hàm.</p>
+<p class="viet">Tứ quả A La Hán,</p>
+<p class="viet">Đều dứt tâm mê hoặc.</p>
+<p class="viet">Thiền giả duyên thiền định,</p>
+<p class="viet">Đoạn chấp thấy Chơn Đế.</p>
+<p class="viet">Dù vọng tưởng vô lượng,</p>
+<p class="viet">Giác ngộ liền giải thoát.</p>
+<p class="viet">BỐN CÂU TRƯỚC CỦA BAÌ KỆ là chỉ các thứ thiền phàm phu, ngoại đạo và Tiểu thừa, đã được giải ở trên.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ: chư thiền, tứ vô lượng, định vô sắc, diệt thọ tưởng đều là tâm lượng; bốn quả đều dứt tâm mê; dù vọng tưởng vô lượng, giác ngộ liền giải thoát. Phần chú thích nói bốn câu đầu chỉ các thiền phàm phu, ngoại đạo, Tiểu thừa.
+
+### Đoạn 32
+
+<div class="kinh"><div class="kinh-head">Đoạn 32 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Có hai thứ giác, là quán sát giác và Tướng vọng tưởng nhiếp thọ chấp trước kiến lập giác. Đại Huệ! Nói QUÁN SÁT GIÁC là tướng tự tánh của giác tánh, nếu quán sát sự phân biệt, lìa tứ cú bất khả đắc, ấy gọi là quán sát giác. Đại Huệ! Nói TỨ CÚ là lìa nhất, dị, đồng, chẳng đồng, hữu vô, phi hữu phi vô, thường, vô thường gọi là tứ cú. Đại Huệ! Lìa tứ cú này gọi là Nhất Thiết Pháp. Tứ cú quán sát Nhất Thiết Pháp này cần nên tu học.</p>
+<p class="viet">- Đại Huệ! Thế nào là TƯớNG VọNG TƯởNG NHIếP THọ CHẤP TRƯớC KIếN LậP GIÁC? Là nói tướng vọng tưởng nhiếp thọ chấp trước, tướng vọng tưởng chẳng thật, như điạ, thủy, hỏa, phong; tứ đại chủng và tướng tông, nhơn, thí dụ, giác được chỗ kiến lập chẳng thật mà chấp trước kiến lập, ấy gọi là tướng vọng tưởng nhiếp thọ chấp trước kiến lập giác.</p>
+<p class="viet">- Nếu Đại Bồ Tát thành tựu hai thứ giác tướng này, đến tướng cứu cánh của tướng Nhơn pháp Vô Ngã thì khéo biết phương tiện Vô Sở Hữu giác, quán sát Hành Địa, đắc Sơ Địa, vào trăm Tam muội đắc sai biệt Tam muội, thị hiện trăm Phật và trăm Bồ Tát, biết các việc trong trăm kiếp quá khứ và vị lai, ánh sáng tự tâm chiếu soi trăm quốc độ, biết tướng từng bậc của chư Địa Bồ Tát. Đại nguyện thù thắng, thần lực tự tại, đến Pháp Vân Địa quán đảnh, sẽ chứng đắc Như Lai Tự Đắc Địa, khéo dùng tâm Thập Vô Tận Cú(1) để thành tựu cho chúng sanh, đủ thứ biến hóa quang minh trang nghiêm, đắc Tự Giác Thánh Lạc Tam Muội Chánh Thọ.</p>
+<p class="viet">(1) THẬP VÔ TẬN CÚ : Cũng là mười thứ bất nhị của Như Lai. Chư Phật có mười thứ quyét định bất nhị : 1.- Tất cả chư Phật khéo thuyết lời thọ ký bất nhị. 2.- Hay tùy thuận tâm niệm chúng sanh, khiến họ thỏa nguyện bất nhị. 3.- Khéo biết tam thế tất cả Phật và Phật sở giáo hóa tất cả chúng sanh thể tánh bình đẳng bất nhị. 4.- Hay biết thế pháp và pháp tánh của chư Phật chẳng sai biệt, quyết định bất nhị. 5.- Khéo biết tam thế chư Phật đồng một thiện căn bất nhị. 6.- Hay thấu rõ tất cả pháp, diễ thuyết nghĩa lý bất nhị. 7.- Đầy đủ trí huệ của tam thế chư Phật bất nhị. 8.- Biết tất cả sát na nơi tam thế bất nhị.</p>
+<p class="viet">9.- Biết tam thế tất cả cõi Phật vào trong mộy cõi bất nhị. 10.- Biết lời nói của tất cả tam thế chư Phật tức là lời nói của một Phật bất nhị.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai thứ giác: quán sát giác, lìa tứ cú; và giác biết sự kiến lập chẳng thật. Bồ-tát thành tựu hai giác thì đắc Sơ Địa, vào trăm Tam muội, rồi đến Thập Vô Tận Cú; phần chú thích liệt kê mười thứ bất nhị của Như Lai.
+
+### Đoạn 33
+
+<div class="kinh"><div class="kinh-head">Đoạn 33 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Đại Bồ Tát nên khéo tạo sắc tứ đại chủng. Thế nào là Bồ Tát khéo tạo sắc tứ đại chủng? Đại Huệ! Đại Bồ Tát giác được chơn đế thì tứ đại chủng chẳng sanh, ở nơi tứ đại chẳng sanh mà quán sát như thế, quán sát rồi giác được ngằn mé danh tướng của vọng tưởng, ngằn mé của tự tâm hiện và ngoài tánh phi tánh, gọi là tâm hiện vọng tưởng ngằn mé. Quán tam giới kia, tánh lìa tạo sắc của tứ đại chủng, thông đạt tứ cú, lìa ngã, ngã sở, tự tướng như thật tướng và lìa trụ phần đoạn sanh tử, thành tựu tự tướng vô sanh.</p>
+<p class="viet">- Đại Huệ! Tứ đại chủng kia làm sao sanh khởi tạo sắc? Là nói vọng tưởng thấm nhuần đại chủng, trước sanh nội, ngoại thủy giới, rồi cái năng sanh của vọng tưởng đại chủng, sanh nội, ngoại hỏa giới. Vọng tưởng đại chủng phiêu động, sanh nội, ngoại phong giới, vọng tưởng đại chủng ngăn cách, sanh nội, ngoại địa giới. Do chấp sắc và hư không chấp trước lý tà thì có ngũ uẩn tập hợp, sự tạo sắc của tứ đại chủng do đó sanh khởi.</p>
+<p class="viet">- Đại Huệ! Nói THỨC ẤM là do ham thích đủ thứ sự thích cảnh giới của lục trần dính mắc chẳng bỏ, nên phải tương tục thọ sanh nơi các loài khác. Đại Huệ! Địa, thủy, hỏa, phong tứ đại chủng và sở tạo sắc pháp v.v... là do thức ấm duyên theo nghiệp mà sanh ra tứ đại, chẳng phải tứ đại tự làm duyên mà sanh ra thức ấm. Tại sao? Vì hình tưởng tự tánh, chỗ sở tác chỉ là phương tiện vô tánh, nên đại chủng chẳng sanh. Đại Huệ! Hình tướng tự tánh là do chỗ sở tác phương tiện hòa hợp mà sanh, chẳng phải vô hình. Cho nên tướng tứ đại tạo tác là vọng tưởng của ngoại đạo, chẳng phải thuyết của Ta.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Bồ-tát khéo quán tứ đại chẳng sanh. Tứ đại do vọng tưởng thấm nhuần mà sanh nội ngoại thủy, hỏa, phong, địa giới; thức ấm vì ham thích cảnh giới sáu trần nên tương tục thọ sanh, tứ đại theo nghiệp mà thành.
+
+### Đoạn 34
+
+<div class="kinh"><div class="kinh-head">Đoạn 34 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Nay sẽ thuyết tướng tự tánh của các ấm. Thế nào là tướng tự tánh của các ấm? Nói NGŨ ẤM là sắc, thọ, tưởng, hành, thức. Bốn ấm phi sắc là thọ, tưởng, hành, thức. Đại Huệ! Nói SẮC ẤM, là tứ đại và tạo sắc mỗi mỗi có tướng riêng khác biệt. Đại Huệ! Bốn ấm vô sắc chẳng phải Vô Sắc mà có bốn số ( thọ, tưởng, hành, thức ) như hư không. Ví như hư không siêu việt tướng số mà lìa nơi số, chẳng có số lượng mà vọng tưởng nói là một hư không. Đại Huệ! Như thế, bốn ấm Vô Sắc cũng siêu việt tướng số mà lìa nơi số, lìa tánh phi tánh, lìa tứ cú. Nói TƯớNG Số là ngôn thuyết của phàm phu, chẳng phải Thánh Hiền vậy.</p>
+<p class="viet">- Đại Huệ! Bậc Thánh như huyễn, mỗi mỗi sắc tướng lìa sự dựng lập, khác hay chẳng khác, cũng như thân bóng mộng của sĩ phu, lìa khác và chẳng khác. Đại Huệ! Nói Thánh Trí đồng như tướng vọng tưởng của ngũ ấm hiện, gọi là tướng tự tánh của các ấm, ngươi nên diệt trừ. Diệt rồi thuyết pháp tịch tịnh, dứt tất cả kiến chấp của các ngoại đạo nơi tất cả cõi Phật.</p>
+<p class="viet">- Đại Huệ! Lúc nói tịch tịnh, là thấy pháp Vô Ngã tịnh, và vào Bất Động Địa ( Đệ Bát Địa ). Vào Bất Động Địa rồi, đắc vô lượng Tam muội tự tại và đắc ý sanh thân, đắc như huyễn Tam muội, thông đạt sự cứu cánh sáng tỏ tự tại, cứu giúp lợi ích tất cả chúng sanh, giống như đại địa nuôi dưỡng chúng sanh, Đại Bồ Tát phổ độ chúng sanh cũng như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngũ ấm là sắc, thọ, tưởng, hành, thức; bốn ấm phi sắc như hư không, lìa số lượng. Bậc Thánh thấy như huyễn, lìa khác và chẳng khác. Thấy pháp vô ngã tịnh thì vào Bất Động Địa, đắc ý sanh thân, như huyễn Tam muội.
+
+### Đoạn 35
+
+<div class="kinh"><div class="kinh-head">Đoạn 35 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Các ngoại đạo có bốn thứ Niết Bàn. Thế nào là bốn? 1.- Tánh của tự tánh phi tánh Niết Bàn. 2.- Mỗi mỗi tướng của tự tánh phi tánh Niết Bàn. 3. Tướng giác của tự tánh phi tánh Niết Bàn. 4.- Tương tục lưu chú của tự tướng cộng tướng nơi ngũ ấm đoạn dứt Niết Bàn. Ấy gọi là bốn thứ Niết Bàn của các ngoại đạo, chẳng phải pháp sở thuyết của Ta. Đại Huệ! Pháp của Ta thuyết là các thức của vọng tưởng diệt, gọi là Niết Bàn.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn há chẳng kiến lập thức thứ tám ư?</p>
+<p class="viet">Phật đáp :</p>
+<p class="viet">- Kiến lập.</p>
+<p class="viet">Đại Huệ Bồ Tát bạch Phật rằng :</p>
+<p class="viet">- Nếu kiến lập thì tại sao chỉ lìa ý thức ( Thức thứ sáu ) mà chẳng lìa thức thứ bảy?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Vì lìa sự phan duyên của thức thứ sáu thì thức thứ bảy chẳng sanh. Ý thức là phân biệt cảnh giới phần đoạn của Tiền ngũ thức, đang lúc phân biệt, liền sanh khởi chấp trước, thì những tập khí nuôi dưỡng nơi tạng thức, khởi hiện hành huân tập chủng tử, do thức thứ bảy truyền vào ý thức, tức là cùng trong thức thứ tám vậy. Chấp trước ngã và ngã sở thì nhân duyên tư duy sanh khởi, thân tướng chẳng hoại, tạng thức do ý thức phan duyên thì cảnh giới tự tâm hiện, tâm chấp trước liền sanh. Các thức lần lượt làm nhân với nhau, cũng như làn sóng biển, do ngọn gió của cảnh giới tự tâm hiện thổi, làn sóng các thức hoặc sanh hoặc diệt cũng như thế. Cho nên, ý thức diệt thì thức thứ bảy theo đó cũng diệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngoại đạo có bốn thứ Niết Bàn, chẳng phải chỗ Như Lai nói. Đại Huệ hỏi vì sao chỉ lìa thức thứ sáu. Đức Phật dạy: lìa phan duyên của ý thức thì thức thứ bảy chẳng sanh; ý thức phân biệt cảnh giới, khởi chấp trước, huân tập nơi tạng thức.
+
+### Đoạn 36
+
+<div class="kinh"><div class="kinh-head">Đoạn 36 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lập lại nghĩa này mà thuyết rằng :</p>
+<p class="viet">Ta chẳng trụ Niết Bàn.</p>
+<p class="viet">Tướng năng tác, sở tác.</p>
+<p class="viet">Tánh Niết Bàn ta thuyết,</p>
+<p class="viet">Lìa vọng tưởng nhĩ diệm.</p>
+<p class="viet">Do thức phan duyên nhau,</p>
+<p class="viet">Thành đủ thứ thân hình.</p>
+<p class="viet">Gốc nhân chính là tâm,</p>
+<p class="viet">Nơi nương tựa của thức.</p>
+<p class="viet">Như dòng nước đã cạn,</p>
+<p class="viet">Thì làn sóng chẳng khởi.</p>
+<p class="viet">Vậy ý thức diệt rồi,</p>
+<p class="viet">Thì các thức chẳng sanh.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ: Niết Bàn lìa năng tác sở tác; thức nương nhau thành thân hình, gốc là tâm. Như nước cạn thì sóng chẳng khởi, ý thức diệt thì các thức chẳng sanh.
+
+### Đoạn 37
+
+<div class="kinh"><div class="kinh-head">Đoạn 37 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">- Lại nữa, Đại Huệ! Nay ta sẽ thuyết tướng thông phân biệt của vọng tưởng tự tánh. Nếu đối với tướng thông phân biệt của vọng tưởng tự tánh mà khéo phân biệt, thì ngươi và các Đại Bồ Tát được lìa vọng tưởng, đến chỗ Tự giác Thánh Trí, chẳng còn vọng tưởng thì mỗi mỗi tướng và hành duyên khởi từ vọng tưởng tự tánh và năng nhiếp sở nhiếp đều đoạn dứt, cũng là giác được kiến chấp thần thông của ngoại đạo.</p>
+<p class="viet">- Đại Huệ! Thế nào là tướng thông phân biệt của vọng tưởng tự tánh? Là gồm ngôn thuyết vọng tưởng, sở thuyết sự vọng tưởng, tướng vọng tưởng, lợi vọng tưởng, tự tánh vọng tưởng, nhân vọng tưởng, kiến vọng tưởng, thành vọng tưởng, sanh vọng tưởng, bất sanh vọng tưởng, tương tục vọng tưởng, phược bất phược ( trói chẳng trói ) vọng tưởng, ấy gọi là tướng thông phân biệt của vọng tưởng tự tánh.</p>
+<p class="viet">- Đại Huệ! Thế nào là NGÔN THUYẾT vọng tưởng? Là chấp đủ thứ điệu âm nhạc, cho là vui thú, gọi là Ngôn Thuyết vọng tưởng.</p>
+<p class="viet">- Thế nào là Sở THUYẾT Sự vọng tưởng? Là nói có sự sở thuyết của tự tánh, do Thánh Trí hiểu biết, theo đó mà sanh ngôn thuyết vọng tưởng, gọi là Sở Thuyết Sự vọng tưởng.</p>
+<p class="viet">- Thế nào là TƯớNG vọng tưởng? Là ngay nơi sự sở thuyết kia, như nai đang khát, tưởng dương diệm là nước, mỗi mỗi chẳng thật mà chấp là thật, nói tướng của tứ đại, tất cả tánh đều thuộc vọng tưởng, gọi là Tướng vọng tưởng.</p>
+<p class="viet">- Thế nào là LợI vọng tưởng? Nói ham thích đủ thứ vàng bạc châu báu, gọi là Lợi vọng tưởng.</p>
+<p class="viet">- Thế nào là Tự TÁNH vọng tưởng? Nói tự tánh có sự thật chấp trì như thế, chẳng khác với vọng tưởng ác kiến, gọi là Tự Tánh vọng tưởng.</p>
+<p class="viet">- Thế nào là NHÂN vọng tưởng? Nói hoặc nhân hoặc duyên để phân biệt hữu và vô thì tướng nhân sanh, gọi là Nhân vọng tưởng.</p>
+<p class="viet">- Thế nào là KIẾN vọng tưởng? Là đối với hữu, vô, nhất, dị, đồng, chẳng đồng, những vọng tưởng ác kiến của ngoại đạo, nổi vọng tưởng chấp trước, gọi là Kiến vọng tưởng.</p>
+<p class="viet">- Thế nào là THàNH vọng tưởng? Là đối với tư tưởng ngã và ngã sở, lập thành luận quyết định, gọi là Thành vọng tưởng.</p>
+<p class="viet">- Thế nào là SANH vọng tưởng? Nói duyên theo tánh hữu và vô, sanh khởi chấp trước, gọi là Sanh vọng tưởng.</p>
+<p class="viet">- Thế nào là BẤT SANH vọng tưởng? Là nói tất cả tánh vốn vô sanh vô chủng, do nhân duyên sanh cái thân vô nhân ( chẳng có cái nhân bắt đầu ), gọi là Bất Sanh vọng tưởng.</p>
+<p class="viet">- Thế nào là TƯƠNG TụC vọng tưởng? Là nói vật này vật kia liên hệ lẫn nhau, như kim và chỉ liền nhau mới có thể may vá, gọi là Tương Tục vọng tưởng.</p>
+<p class="viet">- Thế nào là PHƯợC BẤT PHƯợC vọng tưởng? Nói trói chẳng trói là do nhân duyên chấp trước, như phương tiện của sĩ phu hoặc trói hoặc mở trói, gọi là Phược Bất Phược vọng tưởng.</p>
+<p class="viet">- Đại Huệ! Nơi tướng thông và phân biệt của vọng tưởng tự tánh này, tất cả phàm phu chấp trước cho là hữu và vô. Đại Huệ! Do duyên khởi mà chấp trước mỗi mỗi vọng tưởng của tự tánh chấp trước, hiện ra đủ thứ thân hình như huyễn, phàm phu vọng tưởng, thấy mỗi thứ huyễn tướng khác nhau. Đại Huệ! Mỗi thứ tướng huyễn chẳng phải khác, cũng chẳng phải không khác. Nếu nói " khác " thì huyễn chẳng phải nhân của mỗi thứ kia; nếu nói " chẳng khác " thì huyễn và mỗi thứ kia chẳng sai biệt mà lại thấy sai biệt. Do đó, nói chẳng phải khác cũng chẳng phải không khác. Cho nên, Đại Huệ! Ngươi và các Đại Bồ Tát, đối với vọng tưởng tự tánh, duyên khởi tướng như huyễn, khác hay chẳng khác, hữu hay vô, chớ nên chấp trước.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói mười hai thứ vọng tưởng tự tánh: ngôn thuyết, sở thuyết sự, tướng, lợi, tự tánh, nhân, kiến, thành, sanh, bất sanh, tương tục, phược bất phược, và giải nghĩa từng thứ. Phàm phu nơi đó chấp có và không, do duyên khởi mà thấy đủ thứ thân hình như huyễn.
+
+### Đoạn 38
+
+<div class="kinh"><div class="kinh-head">Đoạn 38 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Trói tâm nơi cảnh giới,</p>
+<p class="viet">Trí giác tưởng chuyển theo.</p>
+<p class="viet">Thắng giải Vô Sở trụ,</p>
+<p class="viet">Trí huệ bình đẳng sanh.</p>
+<p class="viet">Vọng tưởng thì tánh hữu,</p>
+<p class="viet">Nơi duyên khởi thì vô.</p>
+<p class="viet">Vọng tưởng và nhiếp thọ,</p>
+<p class="viet">Phi vọng tưởng duyên khởi.</p>
+<p class="viet">Mỗi mỗi phân biệt sanh,</p>
+<p class="viet">Như huyễn lại chẳng thành.</p>
+<p class="viet">Dù hiện đủ thứ tướng,</p>
+<p class="viet">Vọng tưởng cũng chẳng thành.</p>
+<p class="viet">Chấp trước là lỗi lầm,</p>
+<p class="viet">Đều do tâm trói sanh.</p>
+<p class="viet">Vọng tưởng vốn vô tri,</p>
+<p class="viet">Nơi duyên khởi vọng tưởng.</p>
+<p class="viet">Tánh các vọng tưởng này,</p>
+<p class="viet">Tức là duyên khởi kia.</p>
+<p class="viet">Vọng tưởng có đủ thứ,</p>
+<p class="viet">Nơi duyên khởi vọng tưởng.</p>
+<p class="viet">Tục Đế Đệ Nhất Nghĩa,</p>
+<p class="viet">Ngoại đạo chấp thành ba (1).</p>
+<p class="viet">Cho là vô nhân sanh,</p>
+<p class="viet">Dứt vọng tưởng Tục Đế,</p>
+<p class="viet">Là cảnh giới bậc Thánh.</p>
+<p class="viet">Ví như sự tu hành,</p>
+<p class="viet">Một không ( hư không ) hiện nhiều mây.</p>
+<p class="viet">Hư không vốn chẳng mây,</p>
+<p class="viet">Lại hiện mây như thế.</p>
+<p class="viet">Tâm cũng như hư không,</p>
+<p class="viet">Vọng tưởng hiện nhiều sắc.</p>
+<p class="viet">Do duyên khởi mà hiện,</p>
+<p class="viet">Chẳng phải sắc phi sắc,</p>
+<p class="viet">Ví như luyện vàng ròng,</p>
+<p class="viet">Lọc bỏ các tạp chất,</p>
+<p class="viet">Vàng thiệt liền hiện ra.</p>
+<p class="viet">Vọng tưởng sạch cũng vậy.</p>
+<p class="viet">Tự tánh chẳng vọng tưởng,</p>
+<p class="viet">Vì duyên khởi thành có.</p>
+<p class="viet">Kiến lập và phủ định,</p>
+<p class="viet">Thảy đều do vọng tưởng.</p>
+<p class="viet">Vọng tưởng nếu vô tánh,</p>
+<p class="viet">Mà có tánh duyên khởi.</p>
+<p class="viet">Vô tánh sanh hữu tánh,</p>
+<p class="viet">Hữu tánh sanh vô tánh,</p>
+<p class="viet">Nương nhau nơi vọng tưởng,</p>
+<p class="viet">Mà thành tướng duyên khởi.</p>
+<p class="viet">Danh tướng thường theo nhau,</p>
+<p class="viet">Mà sanh các vọng tưởng,</p>
+<p class="viet">Độ thoát các vọng tưởng,</p>
+<p class="viet">Rồi thành trí trong sạch,</p>
+<p class="viet">Gọi là Đệ Nhất Nghĩa.</p>
+<p class="viet">Duyên khởi có sáu thứ,</p>
+<p class="viet">Vọng tưởng có mười hai.</p>
+<p class="viet">Tự giác và nhĩ diệm,</p>
+<p class="viet">Vốn chẳng có sai biệt.</p>
+<p class="viet">Năm pháp đều chân thật,</p>
+<p class="viet">Tự tánh có ba thứ.</p>
+<p class="viet">Tu hành thấu nghĩa này,</p>
+<p class="viet">Chẳng ngoài nơi như như.</p>
+<p class="viet">Các tướng và duyên khởi,</p>
+<p class="viet">Đều gọi "khởi vọng tưởng".</p>
+<p class="viet">Các tướng vọng tưởng kia,</p>
+<p class="viet">Từ duyên khởi mà sanh.</p>
+<p class="viet">Giác huệ khéo quán sát,</p>
+<p class="viet">Vô duyên vô vọng tưởng.</p>
+<p class="viet">Thành tựu tánh vô sanh,</p>
+<p class="viet">Thế nào giác vọng tưởng.</p>
+<p class="viet">Do tự giác vọng tưởng,</p>
+<p class="viet">Kiến lập hai tự tánh :</p>
+<p class="viet">Là hiện cảnh vọng tưởng,</p>
+<p class="viet">Và cảnh giới bậc Thánh.</p>
+<p class="viet">Vọng tưởng như tranh vẽ,</p>
+<p class="viet">Duyên khởi tức vọng tưởng.</p>
+<p class="viet">Nếu nói khác vọng tưởng,</p>
+<p class="viet">Là luận của ngoại đạo.</p>
+<p class="viet">Do nhị kiến hòa hợp,</p>
+<p class="viet">Sanh năng tưởng, sở tưởng.</p>
+<p class="viet">Lìa hai năng, sở ấy,</p>
+<p class="viet">Thành trí huệ bình đẳng.</p>
+<p class="viet">(1) TỤC ĐẾ ĐỆ NHẤT NGHĨA, NGOẠI ĐẠO CHẤP THÀNH BA : ngoại đạo nói Đệ Nhất là từ ban sơ sanh giác, Đệ Nhị từ giác sanh ngã tâm, Đệ Tam từ ngã tâm sanh ngũ trần sắc, thanh, hương, vị, xúc, chẳng biết căn bản của duyên khởi, lại cho là Vô Nhân sanh, thành ra ở ngoài Nhị đế chơn và tục.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ dài nói: vọng tưởng có tánh, nơi duyên khởi thì không; như hư không hiện mây, tâm hiện nhiều sắc; như luyện vàng bỏ tạp chất, vọng tưởng sạch thì trí hiện. Năm pháp, ba tự tánh, lìa năng tưởng sở tưởng thành trí bình đẳng. Phần chú thích nói về ba bậc mà ngoại đạo chấp.
+
+### Đoạn 39
+
+<div class="kinh"><div class="kinh-head">Đoạn 39 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ bồ tát lại bạch Phật rằng:</p>
+<p class="viet">-Thế Tôn! Cúi xin vì đại chúng thuyết tướng Tự Giác Thánh Trí và Nhất Thừa, khiến con và các bồ tát khéo tự giác, chẳng nhờ người khác mà thông đạt Phật pháp.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Hãy chú ý nghe và khéo ghi nhớ, ta sẽ vì ngươi mà thuyết.</p>
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng:</p>
+<p class="viet">- Cúi xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Theo sở tri của bậc thánh xưa là vọng tưởng vô tánh, từng đời truyền thọ nhau, nghĩa là đại bồ tát tự ở nơi thanh tịnh quán sát tự giác, chẳng do người khác mà được lìa kiến chấp vọng tưởng. Dần dần tiến lên, vào địa vị Như Lai, ấy gọi là TƯỚNG TỰ GIÁC THÁNH TRÍ.</p>
+<p class="viet">- Đại Huệ! Thế nào là TƯỚNG NHẤT THỪA? Ấy là giác được đạo Nhất Thừa, ta nói là Nhất Thừa. Thế nào là giác được đạo Nhất Thừa? Là nói nhiếp sở nhiếp của vọng tưởng, chỗ như thật thì chẳng sanh vọng tưởng, gọi là Nhất Thừa Giác. Đại Huệ! Nói NHẤT THỪA GIÁC, trừ Như Lai ra, chẳng phải hàng ngoại đạo, Thanh Văn, Duyên Giác và vua Phạm Thiên có thể giác được, nên gọi là Nhất Thừa.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thỉnh nói tướng Tự Giác Thánh Trí và Nhất Thừa. Đức Phật dạy: Bồ-tát tự quán sát, chẳng do người khác mà lìa vọng tưởng, dần vào Như Lai Địa; giác được chỗ như thật không sanh vọng tưởng gọi là Nhất Thừa Giác.
+
+### Đoạn 40
+
+<div class="kinh"><div class="kinh-head">Đoạn 40 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Tại sao nói Tam Thừa mà chẳng nói Nhất Thừa?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Vì tất cả Thanh Văn, Duyên Giác đối với pháp Niết Bàn chẳng thể tự chứng, nên chẳng nói Nhất Thừa. Do Như Lai muốn điều phục tất cả Thanh Văn, Duyên Giác, truyền thọ pháp tịch tịnh, bậc họ nhờ phương tiện mà đắc giải thoát, chẳng phải do sức của chính mình chứng đắc, nên chẳng nói Nhất Thừa.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Đối với người chẳng dứt tập khí nghiệp chướng phiền não, nên chẳng vì tất cả Thanh Văn, Duyên Giác nói Nhất Thừa. Đối với người chẳng dứt được</p>
+<p class="viet">pháp Vô Ngã chẳng lìa phần đoạn sanh tử, nên thuyết Tam Thừa. Đại Huệ! Các bậc họ nếu dứt được lỗi tập khí và giác được pháp Vô Ngã, thì tất cả lỗi tập khí phiền não chẳng sanh khởi, đối với sự phi tánh chấp trước ham thích mùi vị của Tam-muội, bậc Vô lậu đã giác được, giác rồi lại ra vào thế gian, dần dần từ bậc Vô lậu đến chỗ Bồ Đề viên mãn, sẽ chứng đắc tự tại Pháp thân bất tư nghì của Như Lai.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Vì Thanh Văn, Duyên Giác chẳng tự chứng Niết Bàn, chưa dứt tập khí và chưa đạt pháp vô ngã, nên Như Lai nói Tam Thừa mà chẳng nói Nhất Thừa. Khi họ dứt tập khí, giác pháp vô ngã, thì tỉnh khỏi say Tam muội mà đến Đại thừa.
+
+### Đoạn 41
+
+<div class="kinh"><div class="kinh-head">Đoạn 41 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng:</p>
+<p class="viet">Chư Thiên và Phạm chúng,</p>
+<p class="viet">Thừa Thanh Văn, Duyên Giác.</p>
+<p class="viet">Chư Phật Như Lai Thừa,</p>
+<p class="viet">Ta thuyết những thừa này.</p>
+<p class="viet">Cho đến tâm thức chuyển,</p>
+<p class="viet">Các thừa chẳng cứu cánh.</p>
+<p class="viet">Nếu tâm thức diệt sạch,</p>
+<p class="viet">Thì chẳng thừa vô thừa.</p>
+<p class="viet">Chẳng có "Thừa" kiến lập,</p>
+<p class="viet">Nên ta nói Nhất Thừa.</p>
+<p class="viet">Vì dẫn dắt chúng sanh,</p>
+<p class="viet">Phân biệt nói các thừa.</p>
+<p class="viet">Giải thoát có ba thứ;</p>
+<p class="viet">Nhân (người) và pháp Vô Ngã.</p>
+<p class="viet">Phiền não sở tri chướng</p>
+<p class="viet">Xa lìa được giải thoát.</p>
+<p class="viet">Như gỗ nổi mặt biển,</p>
+<p class="viet">Tùy làn sóng xoay chuyển.</p>
+<p class="viet">Bậc Thanh Văn cũng thế,</p>
+<p class="viet">Bị tướng gió thổi trôi.</p>
+<p class="viet">Tu tập diệt phiền não,</p>
+<p class="viet">Còn tập khí sót lại.</p>
+<p class="viet">Ham mùi vị Tam muội,</p>
+<p class="viet">An trụ cõi Vô Lậu.</p>
+<p class="viet">Chẳng đến chỗ cứu cánh,</p>
+<p class="viet">Cũng chẳng có lui sụt.</p>
+<p class="viet">Đắc các thân Tam muội,</p>
+<p class="viet">Bất giác (uổng) qua nhiều kiếp.</p>
+<p class="viet">Ví như người say rượu,</p>
+<p class="viet">Rượu tiêu rồi mới tỉnh.</p>
+<p class="viet">Pháp "giác" họ cũng thế,</p>
+<p class="viet">Cuối cùng vẫn thành Phật.</p>
+<p class="viet">QUYỂN NHÌ HẾT</p>
+<p class="viet">« Xem quyển trước « « Kinh này có tổng cộng 4 quyển » » Xem quyển tiếp theo »</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ: các thừa được nói để dẫn dắt chúng sanh; tâm thức diệt thì chẳng còn thừa. Thanh Văn như gỗ trôi theo sóng, say mùi vị Tam muội; như người say rượu tỉnh lại, cuối cùng vẫn thành Phật. Quyển hai kết thúc.
+
+### Đoạn 42
+
+<div class="kinh"><div class="kinh-head">Đoạn 42 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn bảo Đại Huệ bồ tát rằng:</p>
+<p class="viet">- Nay ta sẽ thuyết tướng thông phân biệt của ý sanh thân, ngươi hãy lắng nghe và khéo ghi nhớ.</p>
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng:</p>
+<p class="viet">- Lành thay, Thế Tôn! Cúi xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Có ba thứ ý sanh thân. Thế nào là ba? Ấy là : Tam muội lạc Chánh thọ ý sanh thân, Giác pháp tự tánh Tánh ý sanh thân, và Chủng loại Câu sanh vô hành tác ý sanh thân. Người tu hành liễu tri cái tướng ấy, từ Sơ Địa dần dần tiến lên, thì được ba thứ thân này.</p>
+<p class="viet">- Đại Huệ! Thế nào là Tam Muội Lạc Chánh Thọ Ý Sanh Thân? Ấy là Tam muội lạc Chánh thọ của Bồ Tát Tam Địa, Tứ Địa và Ngũ Địa, an trụ nơi biển tâm, tự tâm tịch tịnh, mỗi mỗi làn sóng của "thức tướng" chẳng sanh khởi, biết cảnh giới tự tâm hiện tánh phi tánh, gọi là Tam muội lạc Chánh thọ ý sanh thân.</p>
+<p class="viet">- Đại Huệ! Thế nào là Giác Pháp Tự Tánh Tánh Ý Sanh Thân? Là Bồ Tát Đệ Bát Địa quán sát các pháp như huyễn, thảy vốn chẳng có thì thân tâm chuyển biến, đắc như huyễn Tam muội và nhiều Tam muội môn khác. Sức tướng vô lượng tự tại quang minh như diệu hoa trang nghiêm, chóng được như ý. Cũng như mộng huyễn, trăng đáy nước, bóng trong gương, phi năng tạo, phi sở tạo, như tạo sở tạo, tất cả sắc mỗi mỗi khác biệt đều đầy đủ trang nghiêm, do đại chúng trong tất cả cõi Phật đều thông đạt pháp tự tánh, nên gọi là Giác Pháp Tự Tánh Tánh Ý Sanh Thân.</p>
+<p class="viet">- Đại Huệ! Thế nào là Chủng Loại Câu Sanh Vô Hành Tác Ý Sanh Thân? Là nói giác được tất cả Phật pháp, theo duyên đó tự đắc tướng hành, ấy gọi là Chủng Loại Câu Sanh Vô Hành Tác Ý Sanh Thân. Đại Huệ! Đối với sự quán sát giác liễu nơi ba thứ thân tướng này, cần nên tu học.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Ba thứ ý sanh thân: Tam muội lạc chánh thọ (Tam, Tứ, Ngũ Địa); giác pháp tự tánh tánh (Bát Địa, như huyễn Tam muội); chủng loại câu sanh vô hành tác (giác tất cả Phật pháp).
+
+### Đoạn 43
+
+<div class="kinh"><div class="kinh-head">Đoạn 43 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Phi thừa phi Đại thừa,</p>
+<p class="viet">Phi thuyết phi văn tự.</p>
+<p class="viet">Phi đế ( Chơn đế ) phi giải thoát,</p>
+<p class="viet">Phi cảnh giới hữu vô.</p>
+<p class="viet">Pháp Đại thừa Sở chứng</p>
+<p class="viet">Tự tại Tam Ma Đề</p>
+<p class="viet">Mỗi mỗi ý sanh thân,</p>
+<p class="viet">Hoa trang nghiêm tự tại.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ: pháp Đại thừa chẳng phải thừa, chẳng phải văn tự, chỗ chứng là Tam-ma-đề tự tại, mỗi mỗi ý sanh thân trang nghiêm.
+
+### Đoạn 44
+
+<div class="kinh"><div class="kinh-head">Đoạn 44 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ bồ tát bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Như Thế Tôn nói " Thiện nam, tín nữ hành nghiệp Ngũ Vô Gián mà chẳng đọa địa ngục A Tỳ". Thế Tôn! Tại sao thiện nam, tín nữ hành nghiệp Ngũ Vô Gián mà chẳng đọa địa ngục A Tỳ?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Hãy chú ý nghe và khéo ghi nhớ, ta sẽ vì ngươi mà thuyết.</p>
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng :</p>
+<p class="viet">- Lành thay thế Tôn! Cúi xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Thế nào là nghiệp NGŨ VÔ GIÁN? Ấy là giết cha mẹ, hại La Hán, phá hòa hợp tăng, ác tâm làm thân Phật ra máu.</p>
+<p class="viet">- Đại Huệ! Nói GIẾT CHA MẸ ở đây là ám chỉ hai thứ căn bản của sự thọ sanh, do tham ái làm mẹ, vô minh làm cha, đoạn dứt hai thứ căn bản ấy, gọi là giết cha mẹ.</p>
+<p class="viet">- Thế nào là HẠI LA HÁN? Dụ như con chuột bị độc chết, thì những tai hại do con chuột gây ra đều chẳng sanh khởi nữa, cũng như các pháp phiền não tập khí cứu cánh đoạn dứt, gọi là hại La Hán.</p>
+<p class="viet">- Thế nào là PHÁ HÒA HƠ.P TĂNG? Là nói các tướng tập khí phiền não khác nhau của ngũ ấm hòa hợp tích tụ, tất cả đều được đoạn dứt, gọi là phá hòa hợp Tăng.</p>
+<p class="viet">- Thế nào là ÁC TÂM LÀM THÂN PHẬT RA MÁU? Vì chẳng biết bản thể của bảy thứ thức là do tự tâm biến hiện, chẳng ngoài tự tướng cộng tướng, nay dùng ác tâm (tâm mãnh liệt) của Tam Vô Lậu giải thoát (Không, Vô tướng, Vô nguyện) để đoạn dứt bảy thứ thức nơi tự tánh Phật, gọi là ác tâm làm thân Phật ra máu. Nếu thiện nam, tín nữ hành những việc vô gián này, gọi là ngũ Vô Gián, cũng gọi là Đẳng Vô Gián.</p>
+<p class="viet">- Lại nữa, Đại Huệ! Có pháp ngoài Ngũ Vô gián, nay ta sẽ thuyết, ngươi và các Đại bồ tát nghe nghĩa này rồi, nơi đời vị lai chẳng đọa ngu si.</p>
+<p class="viet">- Thế nào là NGOÀI NGŨ VÔ GIÁN? Nghĩa là nếu người muốn chứng đắc pháp Ngũ Vô Gián kể trên, mà thực hành theo ba cửa giải thoát (Không, Vô tướng, Vô nguyện trong kinh Đại Bát Nhã) thì mỗi mỗi đều chẳng thể chứng đắc pháp Ngũ Vô Gián, như dùng cửa KHÔNG cũng chẳng thể chứng đắc, dùng cửa VÔ TƯỚNG cũng chẳng thể chứng đắc, dùng cửa VÔ NGUYỆN cũng chẳng thể chứng đắc, nên nói ở ngoài Ngũ Vô Gián.</p>
+<p class="viet">- Ngoại trừ pháp này ra, còn có các pháp, nhờ thần lực biến hóa mà hiện Vô Gián. Như thần lực biến hóa của Thanh Văn, thần lực biến hóa của Bồ Tát, thần lực biến hóa của Như Lai v.v...Đối với những kẻ tạo tội Vô Gián, vì sự sám hối tội lỗi và trừ nghi cho họ, cũng vì khuyến phát nhân lành cho họ, nên nhờ thần lực biến hóa mà hiện Vô Gián. Trừ khi người giác được tự tâm hiện lượng, lìa được vọng tưởng thân tài, lìa sự nhiếp thọ ngã và ngã sở, hoặc lúc gặp thiện tri thức khiến khai ngộ bản tâm thì mới được giải thoát sự sanh tử tương tục nơi các cõi, chứ chẳng phải trước kia đã tạo tội Vô gián mà chẳng bị đọa địa ngục Vô Gián vậy.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng :</p>
+<p class="viet">Tham ái gọi là mẹ,</p>
+<p class="viet">Vô minh gọi là cha.</p>
+<p class="viet">"Thức" giác ngộ là Phật,</p>
+<p class="viet">Phiền não là La Hán</p>
+<p class="viet">Ngũ ấm gọi là Tăng,</p>
+<p class="viet">Hành vô gián đoạn ác.</p>
+<p class="viet">Gọi là Ngũ Vô Gián,</p>
+<p class="viet">Chẳng đọa ngục A Tỳ.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Năm nghiệp vô gián được nói theo nghĩa nội: giết mẹ là đoạn tham ái, giết cha là đoạn vô minh, hại La Hán là dứt phiền não, phá hòa hợp Tăng là đoạn ngũ ấm, làm thân Phật ra máu là dùng ba cửa giải thoát đoạn bảy thức. Ai làm như vậy chẳng đọa A Tỳ.
+
+### Đoạn 45
+
+<div class="kinh"><div class="kinh-head">Đoạn 45 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ bồ tát lại bạch Phật rằng :</p>
+<p class="viet">- Thế Tôn! Cúi xin vì đại chúng giảng thuyết thế nào là tri giác của Phật?</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Giác được nhân và pháp Vô Ngã, liễu tri hai chướng phiền não và sở tri, lìa hai thứ sanh tử phần đoạn và biến dịch, đoạn dứt hai thứ phiền não vô minh và ái nghiệp, ấy gọi là tri giác của Phật. Thanh Văn, Duyên Giác đắc được pháp này cũng gọi là Phật, do nhân</p>
+<p class="viet">duyên này Ta thuyết Nhất Thừa.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng:</p>
+<p class="viet">Khéo biết hai vô ngã</p>
+<p class="viet">Hai chướng phiền não dứt</p>
+<p class="viet">Lìa hẳn hai sinh tử</p>
+<p class="viet">Gọi là tri giác Phật.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Tri giác của Phật là giác hai vô ngã, dứt hai chướng, lìa hai thứ sanh tử; vì vậy Phật nói Nhất Thừa.
+
+### Đoạn 46
+
+<div class="kinh"><div class="kinh-head">Đoạn 46 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng:</p>
+<p class="viet">- Thế Tôn! Tại sao Thế Tôn nơi đại chúng nói lời như thế : " Ta là tất cả Phật quá khứ và có đủ thứ thọ sanh. Xưa kia Ta làm Mạn Đà Chuyển Luân Thánh Vương, voi lớn sáu ngà và chim Anh Võ, Thích Đề Hoàn Nhân, Tiên nhơn Thiện Nhãn v.v...thuyết trăm ngàn quyển Kinh Thọ Sanh" như thế?</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Do bốn thứ bình đẳng nên Như Lai Ưng Cúng Chánh Đẳng Giác, nơi đại chúng nói lời như thế : "Khi ấy Ta làm Phật Câu Lưu Tôn, Phật Câu Na Hàm Mâu Ni, Phật Ca Diếp".</p>
+<p class="viet">Thế nào là BỐN THỨ BÌNH ĐẲNG? Ấy là Tự đẳng, Ngữ đẳng, Pháp đẳng và Thân đẳng. Vì bốn thứ bình đẳng này, nên Như Lai Ứng Cúng Đẳng Chánh Giác ở trong chúng nói lời như thế.</p>
+<p class="viet">- Thế nào là TỰ ĐẲNG? Là danh tự xưng Ta là Phật, cũng xưng tất cả chư Phật, mà tự tánh của danh tự chẳng có sai biệt, ấy gọi là Tự Đẳng.</p>
+<p class="viet">- Thế nào là NGỮ ĐẲNG? Ta dùng sáu mươi bốn thứ Phạm âm hiển bày tướng ngôn ngữ, các bậc Như Lai Ứng Cúng Đẳng Chánh Giác cũng dùng sáu mươi bốn thứ Phạm âm hiển bày tướng ngôn ngữ như thế, chẳng thêm, chẳng bớt, chẳng có sai biệt. Tánh Phạm âm vi diệu như Ca Lăng Tần Già, gọi là Ngữ Đẳng.</p>
+<p class="viet">- Thế nào là THÂN ĐẲNG? Nói thân Ta với pháp thân chư Phật, sắc thân và tướng tốt chẳng có sai biệt, trừ khi vì điều phục các loại chúng sanh sai biệt, mới thị hiện mỗi mỗi sắc thân sai biệt, ấy gọi là Thân Đẳng.</p>
+<p class="viet">- Thế nào là PHÁP ĐẲNG? Nói Ta và chư Phật đều dùng Pháp Bồ Đề Phần ba mươi bảy Phẩm, lược thuyết trí vô chướng ngại của Phật Pháp, gọi là Pháp Đẳng. Gọi chung là bốn thứ pháp bình đẳng. Cho nên Như Lai Ứng Cúng Đẳng Chánh Giác ở trong đại chúng nói lời như thế.</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng:</p>
+<p class="viet">Ca Diếp, Câu Lưu Tôn,</p>
+<p class="viet">Câu Na Hàm là Ta.</p>
+<p class="viet">Dùng bốn pháp bình đẳng</p>
+<p class="viet">Vì Phật tử thuyết pháp.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật nói Ngài là các Phật quá khứ do bốn thứ bình đẳng: tự đẳng, ngữ đẳng, thân đẳng và pháp đẳng.
+
+### Đoạn 47
+
+<div class="kinh"><div class="kinh-head">Đoạn 47 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Đại Huệ bồ tát lại bạch Phật rằng:</p>
+<p class="viet">- Như Thế Tôn sở thuyết :" Ta từ đêm kia đắc Tối Chánh Giác, cho đến đêm kia nhập Niết Bàn, ở nơi khoảng giữa đó chẳng thuyết một chữ, cũng chẳng phải đã thuyết, chẳng phải sẽ thuyết, nói "chẳng thuyết là Phật thuyết". Thế Tôn! Như lai Ứng Cúng Đẳng</p>
+<p class="viet">Chánh Giác vì sao nói "Chẳng thuyết tức là Phật thuyết?".</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Ta vì hai pháp nên nói như thế. Thế nào là hai pháp? Là Duyên Tự Đắc pháp và Bổn Trụ pháp, gọi là hai pháp. Do hai pháp này nên ta nói như thế.</p>
+<p class="viet">- Thế nào là DUYÊN TỰ ĐẮC PHÁP? Là pháp do chư Như Lai chứng đắc, Ta cũng chứng đắc, chẳng thêm chẳng bớt. Cảnh giới cứu cánh của Duyên Tự Đắc pháp lìa hai tướng ngôn thuyết và văn tự, chỉ có thể tự đắc, tự biết, nên gọi là Duyên Tự Đắc pháp.</p>
+<p class="viet">- Thế nào là BỒN TRU. PHÁP? Là đạo pháp của bậc Thánh xưa như tánh vàng bạc chẳng hoại, thường trụ nơi pháp giới, vô thỉ vô chung. Hoặc Như Lai ra đời, hoặc chẳng ra đời, đạo pháp vẫn thường trụ nơi pháp giới như thế, gọi là Bổn Trụ pháp.Ví như sĩ phu đi trong đồng vắng, thấy con đường bằng phẳng hướng về cổ thành, liền đi theo đường đó vào thành, được thọ sự vui như ý. Đại Huệ! Ý ngươi thế nào? Con đường và mỗi mỗi sự vui kia là do người ấy làm ra ư?</p>
+<p class="viet">Đáp rằng:</p>
+<p class="viet">- Không ạ, Thế Tôn.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Ta và quá khứ tất cả chư Phật thường trụ nơi pháp giới cũng như thế. Nên nói :"Ta từ đêm kia đắc Tối Chánh Giác, cho đến đêm kia nhập Niết Bàn, ở nơi khoảng giữa chẳng thuyết một chữ, cũng chẳng phải đã thuyết, chẳng phải sẽ thuyết".</p>
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này mà thuyết kệ rằng:</p>
+<p class="viet">Ta từ đêm thành đạo,</p>
+<p class="viet">Đến đêm nhập Niết Bàn.</p>
+<p class="viet">Nơi khoảng chính giữa này,</p>
+<p class="viet">Chẳng thuyết một chữ nào.</p>
+<p class="viet">Vì Duyên Tự Đắc Pháp,</p>
+<p class="viet">Và Pháp Bổn Trụ kia,</p>
+<p class="viet">Nên Ta và chư Phật,</p>
+<p class="viet">Thuyết pháp chẳng sai biệt.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Như Lai từ đêm thành đạo đến đêm Niết Bàn chẳng nói một chữ, vì hai pháp: duyên tự đắc pháp, lìa ngôn văn, và bổn trụ pháp, thường trụ như đường xưa trong rừng.
+
+### Đoạn 48
+
+<div class="kinh"><div class="kinh-head">Đoạn 48 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ bồ tát lại thỉnh Thế Tôn:</p>
+<p class="viet">- Cúi xin vì đại chúng thuyết tướng HỮU và VÔ của tất cả pháp, khiến con và các đại bồ tát lìa tướng hữu và vô, chóng đắc Vô Thượng Chánh Đẳng Chánh Giác.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Hãy chú ý nghe và khéo ghi nhớ, Ta sẽ vì ngươi mà thuyết.</p>
+<p class="viet">Đại Huệ bồ tát bạch Phật:</p>
+<p class="viet">- Lành thay Thế Tôn! Cúi xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Người thế gian nương theo hữu và vô, đọa vào hai thứ dục kiến và tánh phi tánh, nếu chẳng lìa tướng dục kiến thì chẳng thể lìa sanh tử. Đại Huệ! Tại sao người thế gian nương theo HỮU? Là nói thế gian do nhân duyên sanh, chẳng phải không có từ Hữu Sanh, cũng</p>
+<p class="viet">chẳng phải Vô Sanh. Đại Huệ! Họ thuyết như thế là nói thế gian vô nhân mà có. Đại Huệ! Tại sao người thế gian nương theo VÔ? Vì họ thọ nhận tánh tham, sân, si rồi, sau lại vọng tưởng chấp trước tánh tham, sân, si là phi tánh, chẳng chấp lấy hữu, lại chấp lấy vô. Đại Huệ! Nếu chẳng chấp lấy tánh hữu thì tánh tướng tịch tịnh, nên chư Như Lai và Thanh Văn, Duyên Giác chẳng chấp lấy tánh tham, sân, si cho là Hữu hay Vô.</p>
+<p class="viet">- Đại Huệ! Trong đó có cái nào là hoại (đoạn diệt)?</p>
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng:</p>
+<p class="viet">- Thế Tôn! Nếu họ trước kia chấp lấy tánh tham, sân, si rồi, về sau chẳng chấp lấy nữa, ấy gọi là hoại.</p>
+<p class="viet">Phật bảo Đại Huệ :</p>
+<p class="viet">- Lành thay! Lành thay! Đúng như ngươi hiểu. Đại Huệ! Chẳng những tánh tham, sân, si, phi tánh là hoại, đối với Thanh Văn, Duyên Giác và Phật, chẳng chấp lấy tham, sân, si cũng gọi là hoại. Tại sao? Vì trong ngoài bất khả đắc, nên tánh phiền não chẳng phải khác hay chẳng khác.</p>
+<p class="viet">-Đại Huệ! Sự tham, sân, si hoặc trong, hoặc ngoài đều bất khả đắc. Vì tánh của tham, sân, si chẳng có bản thể, nên chẳng thể chấp lấy, cho nên nói HOẠI, là hoại tánh tham, sân, si chứ chẳng phải hoại Phật và Thanh Văn, Duyên Giác. Vì Phật và Thanh Văn, Duyên Giác tự tánh vốn đã giải thoát, chẳng có tánh làm nhân năng trói và sở trói. Đại Huệ! Nếu có trói thì phải có nhân trói, nói HOẠI như thế là chẳng có tướng để hoại.</p>
+<p class="viet">- Đại Huệ! Vì thế nên ta nói :"Thà chấp lấy ngã kiến như núi Tu Di, chớ đừng khởi kiến chấp "Không" cho là Vô Sở Hữu, thành kẻ tăng thượng mạn". Đại Huệ! Kẻ tăng thượng mạn chấp trước Vô Sở Hữu, ấy gọi là hoại. Vì họ chẳng biết tự tâm hiện lượng, thấy ngoài tánh vô thường, sát na lần lượt biến hoại, ấm, giới, nhập tương tục lưu chú biến diệt, nên đọa kiến chấp hy vọng tự tướng cộng tướng, lìa tướng vọng tưởng văn tự, chấp trước đoạn diệt, ấy gọi là hoại.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Người đời nương có hoặc không. Chấp không tham sân si rồi bỏ là hoại; thà chấp ngã như núi Tu Di còn hơn chấp không thành tăng thượng mạn.
+
+### Đoạn 49
+
+<div class="kinh"><div class="kinh-head">Đoạn 49 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Thế Tôn muốn lặp lại nghĩa này, mà thuyết kệ rằng :</p>
+<p class="viet">Tâm thấy hữu hoặc vô,</p>
+<p class="viet">Là cảnh giới nhị biên.</p>
+<p class="viet">Trừ sạch cảnh giới ấy,</p>
+<p class="viet">Tâm bình đẳng tịch diệt.</p>
+<p class="viet">Tâm chẳng chấp cảnh giới,</p>
+<p class="viet">Hữu diệt chẳng phải vô.</p>
+<p class="viet">Hữu vô đều như như,</p>
+<p class="viet">Là cảnh giới Thánh Hiền.</p>
+<p class="viet">Vô chủng mà sanh hữu,</p>
+<p class="viet">Sanh rồi hữu lại diệt.</p>
+<p class="viet">Nhân duyên hữu và vô,</p>
+<p class="viet">Chẳng trụ giáo pháp ta.</p>
+<p class="viet">Phi ngoại đạo phi Phật,</p>
+<p class="viet">Phi ta cũng phi khác.</p>
+<p class="viet">Do nhân duyên sanh khởi,</p>
+<p class="viet">Tại sao có thể vô!</p>
+<p class="viet">Nhân duyên hợp nói Hữu,</p>
+<p class="viet">Nhân duyên tan nói Vô.</p>
+<p class="viet">Sanh kiến chấp tà luận,</p>
+<p class="viet">Vọng tưởng chấp hữu vô.</p>
+<p class="viet">Nếu biết pháp Vô Sanh,</p>
+<p class="viet">Cũng là pháp Vô Diệt.</p>
+<p class="viet">Quán pháp Không Tịch này,</p>
+<p class="viet">Hữu vô thảy đều lìa.</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ: tâm thấy có không là hai bên; lìa hai bên thì bình đẳng tịch diệt; biết vô sanh vô diệt thì lìa có không.
+
+### Đoạn 50
+
+<div class="kinh"><div class="kinh-head">Đoạn 50 - HT. Thích Duy Lực</div><div class="kinh-body">
+<p class="viet">Khi ấy, Đại Huệ bồ tát bạch Phật rằng:</p>
+<p class="viet">-Thế Tôn! Cúi xin vì con và các Đại Bồ Tát thuyết tướng Tông Thông, khiến con và các đại bồ tát thông đạt tướng này. Thông đạt tướng này rồi thì khéo phân biệt tướng Tông Thông, chẳng theo giác tưởng của chúng ma ngoại đạo, chóng thành tựu Vô Thượng</p>
+<p class="viet">Chánh Đẳng Chánh Giác.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<p class="viet">- Hãy chú ý nghe và khéo ghi nhớ, Ta sẽ vì ngươi mà thuyết.</p>
+<p class="viet">Đại Huệ bồ tát bạch Phật rằng:</p>
+<p class="viet">- Cúi xin thọ giáo.</p>
+<p class="viet">Phật bảo Đại Huệ:</p>
+<span class="kinh-cite">Việt: HT. Thích Duy Lực; trích nguyên văn trọn đoạn</span></div></div>
+
+Đại Huệ thỉnh nói tướng Tông Thông để chẳng theo giác tưởng của ma, ngoại đạo; Đức Phật bảo lắng nghe.
 
 ## Ý nghĩa
 
@@ -1053,4 +1984,3 @@ So hai kinh:
 - **Hán văn T670:** CBETA, T16, no. 670, 楞伽阿跋多羅寶經, 劉宋 求那跋陀羅譯, quyển 1-2 - <a href="https://cbetaonline.dila.edu.tw/zh/T0670_002" target="_blank" rel="noopener">bản gốc</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
 - **Bản Việt T670:** HT. Thích Duy Lực dịch, "Lăng Già A Bạt Đa La Bảo Kinh" - <a href="https://rongmotamhon.net/xem-kinh_bao-kinh-lang-gia-a-bat-da-la_cmkqqcgd_viet1.html" target="_blank" rel="noopener">bản gốc</a>. Chính tả giữ theo nguồn; bản dịch có chỗ diễn ý.
 - **Pāli SN 22.59:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/sn22.59/pli/ms" target="_blank" rel="noopener">bản gốc</a>; bản Việt HT. Thích Minh Châu, Kinh Tương Ưng.
-- Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.
