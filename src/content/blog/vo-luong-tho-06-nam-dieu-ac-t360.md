@@ -20,80 +20,59 @@ index: false
 
 Bản Việt trích là của **Ngài Thích Tuệ Đăng**. Phần năm điều ác có văn phong khác hẳn phần còn lại của kinh, dùng nhiều từ ngữ bản địa Trung Hoa (như "thần minh ghi nhớ", "thiên đạo tự nhiên"); giới nghiên cứu cho rằng đoạn này có thể được bổ sung khi kinh được dịch hay lưu truyền ở Trung Hoa. Bài chỉ đọc văn bản như CBETA lưu.
 
-## Vì sao cõi này khó tu?
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Ở cõi này mà không làm ác thì công đức rất lớn - T0360</div><div class="kinh-body">
-<p class="han">佛告彌勒：「汝等能於此世端心正意，不作眾惡，甚為至德，十方世界最無倫匹。所以者何？諸佛國土天人之類自然作善，不大為惡，易可開化。今我於此世間作佛，處於五惡、五痛、五燒之中，為最劇苦。教化群生令捨五惡、令去五痛、令離五燒；降化其意令持五善，獲其福德度世長壽泥洹之道。」</p>
-<p class="han">佛言：「何等為五惡？何等五痛？何等五燒？何等消化五惡、令持五善，獲其福德度世長壽泥洹之道？</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Thích Tuệ Đăng), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">- Các ông ở trong đời này, ngay lòng thật dạ, chẳng làm việc dữ, công đức rất lớn, mười phương thế giới chẳng ai sánh bằng. Tại sao? Vì cõi nước chư Phật, các hàng Trời và Người, chỉ làm các điều lành, chẳng làm những điều dữ, nên dễ dàng khai hóa. Nay ta làm Phật ở thế gian này, trong đó có năm sự dữ, năm sự đau, năm sự đốt, rất là cực khổ. Như Lai giáo hóa quần sinh khiến bỏ năm sự dữ, rời năm sự đau, lìa năm sự đốt; khiến giữ năm sự lành, để dẫn đến phúc đức trường thọ của Ðạo Niết Bàn, thật là vô cùng khó khăn.</p>
 <p class="viet">Năm sự dữ là gì? Năm sự đau là gì? Năm sự đốt là gì? Làm thế nào tiêu trừ năm sự dữ, khiến giữ năm sự lành, để cho đầy đủ phúc đức, khi chết đi được sinh lên cõi Trường Thọ Niết Bàn.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 275c17–c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Ý chính của đoạn mở: ở những cõi mà ai cũng làm lành, làm lành là dễ. Ở cõi đời này, giữa bao nhiêu điều ác, người vẫn "ngay lòng thật dạ, chẳng làm việc dữ" thì công đức **lớn hơn**. Kinh không bảo trốn khỏi đời, mà khen người sống tốt giữa đời.
+Phật dạy người ở đời này giữ lòng ngay thật, không làm ác thì công đức rất lớn, vì ở cõi chư Phật trời người chỉ làm lành nên dễ khai hóa. Thế gian này có năm sự dữ, năm sự đau, năm sự đốt; Như Lai giáo hóa khiến chúng sinh bỏ năm điều ác, giữ năm điều lành để được phúc đức trường thọ Niết-bàn, thật vô cùng khó. Ngài nêu câu hỏi năm điều ấy là gì và làm sao tiêu trừ.
 
-## Năm điều ác, tóm tắt theo văn kinh
+### Đoạn 2
 
-Mỗi điều ác trong kinh là một đoạn rất dài. Có thể tóm như sau (theo bản Việt):
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Sự dữ thứ nhất: Từ Trời, Người cho đến các loài giun, bọ, đều cùng ham làm những việc bạo ác, mạnh bắt nạt yếu, mưu hại lẫn nhau, chèn ép đánh giết, cắn nuốt lẫn nhau. Chẳng biết tu thiện, ác nghịch vô đạo, tự nhiên chịu lấy tội vạ về sau. Thần minh ghi nhớ, chẳng tha kẻ phạm. Thế nên có kẻ nghèo khó thấp hèn, ăn xin côi cút, câm ngọng điếc mù, xấu xa ngây dại, chẳng kịp được người. Vả lại, có kẻ giàu sang, thông minh tài trí là do tu thiện tích đức, thực hành thiện pháp trong những đời trước. Nhưng nay lại thành nghiệp ác gây nên tội lỗi. Lúc sống vướng phải pháp luật thế gian, lao tù đày đọa, chịu mọi hình phạt, rõ ràng trước mắt, khó mong ra khỏi. Ðến khi chết đi, vào cõi u minh, hoặc lâu hoặc mau, chuyển sang thân khác, phải chịu tam đồ thật là cực khổ. Thần hồn tình thức tự nhiên cùng sinh, báo oán lẫn nhau triền miên không dứt. Ác báo chưa hết, chẳng rời được nhau, loanh quanh trong đó, không hẹn ngày ra, khó được giải thoát, khổ đau rên xiết. Ðó là sự dữ thứ nhất, sự đau thứ nhất, sự đốt thứ nhất. Ví như lửa dữ đốt cháy thân người, nhưng nếu người biết được thì dù ở trong lửa dữ, một lòng chống ý, ngay mình sửa nết, làm mọi điều lành, chẳng làm điều dữ, liền được độ thoát, được phúc đức lớn, nên khi qua đời, được sinh lên cõi Thượng Thiên Nê Hoàn. Ðó là sự lành lớn thứ nhất.</p>
+<span class="kinh-cite">Việt: Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-| | Nội dung chính | Gần với giới |
-|---|---|---|
-| Thứ nhất | mạnh hiếp yếu, đánh giết, cắn nuốt lẫn nhau | không sát sinh |
-| Thứ hai | gia đình không nghĩa lý, lừa dối, người trên kẻ dưới gian trá | không trộm cắp, không gian dối |
-| Thứ ba | tà dâm, phung phí, cướp đoạt | không tà dâm |
-| Thứ tư | nói hai chiều, nói ác, nói dối, nói thêu dệt; bất hiếu, khinh thầy | không nói dối |
-| Thứ năm | lười biếng, bất hiếu, rượu chè, cờ bạc, không tin nhân quả | không uống rượu |
+Sự dữ thứ nhất là từ trời người đến loài nhỏ đều làm việc bạo ác, mạnh hiếp yếu, giết hại nuốt lẫn nhau, nên có quả báo nghèo hèn, tàn tật; đời này mắc pháp luật, chết đọa ba đường, oán báo triền miên. Nếu người biết được, dù ở trong lửa dữ ấy vẫn một lòng chế ý, sửa mình làm lành, không làm ác thì được độ thoát, chết sinh cõi Thượng Thiên Nê-hoàn; đó là điều lành thứ nhất.
 
-Cột "gần với giới" là cách đối chiếu của bài để dễ nhớ; kinh không tự lập bảng này.
+### Đoạn 3
 
-## Điều ác thứ tư: lời nói
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Sự dữ thứ hai: Người trong thế gian, cha con, anh em, chồng vợ không biết nghĩa lý, chẳng theo pháp luật, tâm ý buông lung, hoang dâm kiêu ngạo, nịnh nọt chẳng ngay, nói năng không thật; ghét người hiền, chê người thiện, bẫy người vào chỗ oan uổng. Bậc trên bất minh, tin dùng kẻ dưới; kẻ dưới tự ý, gian giảo nhiều bề, mưu mô tham nhũng, hại kẻ trung lương, trái nghịch ý trời. Dưới lừa dối trên, con lừa dối cha; bà con quen biết, dối gạt lẫn nhau; ai nấy đều mang lòng tham muốn, giận hờn, ngây dại, coi mình cao trọng, tham lam quá độ, sang hèn trên dưới, đều như vậy cả. Làng xóm chợ thôn, người ngu kẻ dại, bóc lột lẫn nhau, kết thành oan trái. Giầu có keo sẻn, chẳng chịu giúp người, tham ái quá nặng, khổ xác nhọc tâm. Cứ như thế mãi, không nơi nương cậy; trong cõi u minh, đi lại một mình; thiện ác họa phúc, theo nghiệp đầu thai. Hoặc ở chốn vui, hoặc vào nơi khổ, sau đó mới hối thì đã muộn rồi. Người trong thế gian tâm ngu trí mọn, chê ghét người lành, chẳng lòng kính mến. Hành động gian tham, rình lấy của người, khi tiêu xài hết lại đi tìm kiếm. Tâm tà chẳng chính, chẳng chịu nghĩ suy, việc đến xảy ra, bấy giờ mới hối.</p>
+<p class="viet">Lúc sống vướng phải pháp luật thế gian, theo tội mình làm, chịu lấy hình phạt. Ngoài ra thiên thần ghi tên vào sổ nên khi chết đi, thần hồn bị đọa vào trong đường dữ, khổ não không lường. Quanh quẩn trong đó, nhiều đời nhiều kiếp, không hẹn ngày ra, khổ đau khôn xiết! Ðó là sự dữ lớn thứ hai, sự đau thứ hai, sự đốt thứ hai. Ví như lửa dữ đốt cháy thân người. Nhưng nếu người biết được thì dù ở trong đó, một lòng chống ý, ngay mình sửa nết, không làm việc dữ, chỉ làm việc lành, liền được độ thoát, được phúc đức lớn, nên khi qua đời được sinh lên cõi Thượng Thiên Niết Bàn. Ðó là sự lành lớn thứ hai.</p>
+<span class="kinh-cite">Việt: Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Sự dữ thứ tư: nói hai chiều, nói ác, gièm pha, bất hiếu, khinh thầy - T0360</div><div class="kinh-body">
-<p class="han">佛言：「其四惡者，世間人民不念修善，轉相教令共為眾惡。兩舌、惡口、妄言、綺語、讒賊、鬪亂，憎嫉善人、敗壞賢明，於傍快喜。不孝二親、輕慢師長，朋友無信，難得誠實。尊貴自大謂己有道，橫行威勢侵易於人，不能自知，為惡無恥，自以強健欲人敬難，不畏天地、神明、日月，不肯作善，難可降化。自用偃蹇謂可常爾，無所憂懼，常懷憍慢。如是眾惡，天神記識，賴其前世頗作福德，小善扶接營護助之；今世為惡福德盡滅，諸善神鬼各去離之，身獨空立無所復依。壽命終盡諸惡所歸，自然迫促共趣奪之。又其名籍記在神明，殃咎牽引當往趣向，罪報自然無從捨離。但得前行入於火鑊，身心摧碎、精神痛苦，當斯之時悔復何及？天道自然，不得蹉跌，故有自然三塗無量苦惱。展轉其中，世世累劫無有出期，難得解脫痛不可言，是為四大惡、四痛、四燒，勤苦如是。</p>
-<p class="han">「譬如大火焚燒人身，人能於中一心制意、端身正行，獨作諸善、不為眾惡，身獨度脫，獲其福德度世上天泥洹之道，是為四大善也。」</p>
+Sự dữ thứ hai là người đời không giữ nghĩa lý: buông lung, kiêu ngạo, dối trá, gièm người hiền, trên không sáng, dưới gian tham, cha con bà con lừa dối nhau, giàu mà keo kiệt. Họ sống mắc pháp luật, chết bị đọa đường dữ nhiều kiếp. Nếu biết sửa mình làm lành thì được độ thoát; đó là điều lành thứ hai.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Sự dữ thứ ba: Người ta sinh trong thế gian đều là sống gửi, tuổi thọ chẳng được bao nhiêu. Trên là bậc hiền minh, trưởng giả, tôn quý hào phú; dưới là kẻ bần cùng hạ tiện, bại liệt ngu si; giữa là người ác, thường mang lòng tà, chỉ nghĩ dâm dật, phiền não, ái dục giao loạn, ngồi đứng chẳng yên; ý tham tiếc giữ, chỉ muốn lấy được; dòm ngó sắc đẹp, thói tà hiện ra, vợ mình chán ghét, đi lại ngoại tình; tổn hại gia cang, làm điều trái phép, tụ hợp kết bè, ra quân đánh lộn, chỉ nghĩ việc ác, làm càn làm bậy, trộm cắp của người; dông tâm phởn ý, mệt xác tìm vui chốc lát. Hoặc đối với họ hàng, chẳng kể người nên kẻ dưới, bà con nội ngoại buồn khổ chán ghét, lại cũng chẳng sợ phép nước cấm ngăn. Tội dữ như thế, chạm đến cả người và quỷ; nhật nguyệt soi thấy, thần minh xét biết, nên bị đọa vào tam đồ khổ não; quanh quẩn trong đó, nhiều đời nhiều kiếp, chẳng hẹn ngày ra, khổ đau khôn xiết! Ðó là sự dữ lớn thứ ba. Ví như lửa mạnh đốt cháy thân người. Nhưng nếu người biết được, thì dù ở trong đó, một lòng chống ý, ngay mình sửa nết, chỉ làm việc lành, chẳng làm việc dữ, liền được độ thoát, được phúc đức lớn, nên khi qua đời, được sinh lên cõi Thượng Thiên Niết Bàn. Ðó là sự lành lớn thứ ba.</p>
+<span class="kinh-cite">Việt: Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Sự dữ thứ ba là người đời sống gửi tuổi thọ ngắn ngủi mà mang lòng tà dâm, ngoại tình, kết bè đánh lộn, trộm cắp, làm khổ họ hàng, không sợ phép nước. Tội ấy nhật nguyệt soi thấy, thần minh xét biết, nên đọa ba đường khổ. Nếu biết sửa mình làm lành thì được độ thoát; đó là điều lành thứ ba.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Sự dữ thứ bốn: Người trong thế gian chẳng nghĩ tu thiện, chỉ xúi giục nhau làm những việc ác. Hoặc nói hai chiều, nói lời độc ác, nói lời gian dối, nói lời thêu dệt, gièm pha, ghen ghét, phá hại người hiền, chẳng hiếu cha mẹ, khinh nhờn sư trưởng, chẳng giữ thành tín với bầu bạn. Tự cao tự đại, cho mình có học, cậy thế làm càn, lấn át người khác; không biết xấu hổ, chẳng sợ Trời Ðất, Thần Minh, Nhật Nguyệt, coi thường tất cả. May nhờ đời trước làm nhiều phúc đức nên được tiếp giúp cho chút ơn lành. Ðời nay làm dữ, phúc đức mất hết, các thiện quỷ thần đều xa bỏ cả. Trơ trọi một mình, không nơi nương tựa. Tuổi thọ khi hết, sự dữ đi theo, tội báo kéo lôi, không sao lìa bỏ, đành phải đi trước vào trong vạc lửa, thân tâm tan nát, tinh thần đau khổ, tới lúc ấy rồi, ăn năn không kịp. Cho nên phải lăn lộn trong tam đồ khổ não nhiều đời nhiều kiếp, không hẹn ngày ra, khổ đau khôn xiết! Ðó là sự dữ thứ tư, sự đau thứ tư, sự đốt thứ tư, khổ sở khôn cùng. Ví như lửa dữ, đốt cháy thân người. Nhưng nếu người biết được thì dù ở trong đó, một lòng chống ý, ngay mình sửa nết, chỉ làm việc lành, chẳng làm việc dữ, liền được độ thoát, được phúc đức lớn, nên khi qua đời, được sinh lên cõi Thượng Thiên Niết Bàn. Ðó là sự lành thứ tư.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 276c08–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn này gần với đời sống người trẻ hôm nay hơn ta tưởng: "nói hai chiều", "gièm pha, ghen ghét, phá hại người hiền", "tự cao tự đại", "không biết xấu hổ". Thay chữ cổ bằng chữ mới, đó là nói xấu sau lưng, lan truyền tin đồn, bắt nạt trên mạng.
+Sự dữ thứ tư là người đời xúi nhau làm ác: nói hai chiều, nói ác, nói dối, nói thêu dệt, bất hiếu cha mẹ, khinh sư trưởng, không thành tín với bạn bè, tự cao cậy thế. Phúc đời trước hết thì thiện thần xa lìa, chết đi chịu khổ trong vạc lửa, ăn năn không kịp. Nếu biết sửa mình làm lành thì được độ thoát; đó là điều lành thứ tư.
 
-## "Lửa dữ đốt cháy thân người" và năm điều lành
+### Đoạn 6
 
-Mỗi đoạn đều kết bằng cùng một hình ảnh: thế gian như **lửa dữ đốt thân**, nhưng ai "một lòng chống ý, ngay mình sửa nết, làm mọi điều lành, chẳng làm điều dữ" thì được độ thoát. Đó là "năm điều lành" (ngũ thiện). Câu sau đây tóm lại nguyên lý của cả phần:
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Sự dữ thứ năm: Người ở thế gian dựa dẫm lười biếng, chẳng chịu làm lành, sửa mình tu tập. Cha mẹ dạy bảo, trợn mắt giận dữ, nói năng chẳng hòa, trái ngược ngang bướng. Giống như oan gia, chẳng hơn chẳng kém, lấy cho bừa bãi, ai cũng ghét chê, quên ơn trái nghĩa không tâm báo đền. Nghèo cùng túng thiếu, sinh tâm làm liều, dông dỡ chơi bời, bạc bài gian lận, số tiền lấy được, dùng nuôi thân mình, đắm say rượu thịt, ăn uống không chừng, tâm ý buông lung, ngang tàng xấc xược; chẳng biết phải trái, cưỡng ép tình người. Thấy người hiền thiện, đem lòng ganh ghét, không lễ không nghĩa, chẳng kiêng nể gì. Tự cho mình phải, chẳng kể khuyên can. Lục thân quyến thuộc hoặc no hay đói, chẳng cần. nghĩ đến; chẳng nghĩ công ơn cha mẹ, chẳng giữ đạo nghĩa thầy bạn. Tâm thường nghĩ điều dữ, miệng thường nói điều dữ, thân thường làm việc dữ, chẳng làm một chút lành. Chẳng tin chư Phật, kinh pháp, thánh hiền; chẳng tin tu đạo thì được giải thoát, chẳng tin chết rồi còn có sinh nữa, chẳng tin làm lành được lành, làm dữ chịu dữ. Lại muốn giết cả Phật, Thánh, khuấy rối chúng Tăng; muốn hại đến cả cha mẹ, anh em, họ hàng, lục thân ghét bỏ, mong cho chết đi. Tâm ý người đời phần nhiều như vậy. Ngu dại mờ tối, lại cho mình khôn ngoan sáng suốt; chẳng biết sinh từ đâu lại, chết sẽ đi đâu, chẳng nhân chẳng thuận, trái nghịch trời đất mà vẫn cầu mong được sống lâu. Phật có từ tâm dạy bảo, khiến cho tỏ ngộ đường sinh tử, thiện ác thì lại chẳng chịu tin theo. Tâm bị nghẽn lấp, ý chẳng mở mang. Ðến khi sắp chết, những sự ăn năn, sợ hãi dồn đến thì dù muốn lo làm lành, ăn năn sửa đổi, làm sao kịp được. Trong khoảng trời đất, năm đạo rõ ràng: Trời, Người, Ðịa Ngục, Ngã Quỷ, Súc Sinh mênh mông mờ mịt, thiện ác báo ứng, họa phúc theo nhau, tự mình chịu lấy, chẳng ai thay được. Người lành làm việc lành từ vui vào chỗ vui, từ sáng vào chỗ sáng; người dữ làm việc dữ từ khổ vào chỗ khổ, từ tối vào chỗ tối. Lẽ ấy không ai biết được, chỉ có Phật mới biết rõ thôi. Lời dạy chỉ bảo, nhưng ít kẻ tin theo. Sống chết chẳng ngừng, đường dữ chẳng dứt. Người đời như thế khó thể nói hết. Cho nên mới có ba đường khổ não, lăn lộn trong đó, nhiều đời nhiều kiếp khó được giải thoát, đau khổ nói sao cho xiết. Ðó là sự dữ thứ năm, sự đau thứ năm, sự đốt thứ năm, khổ sở không cùng. Ví như lửa mạnh đốt cháy thân người. Nhưng nếu người nào biết được, dù ở trong đó, một lòng chống ý, ngay mình sửa nết, chỉ làm việc lành, chẳng làm việc dữ thì được độ thoát, được phúc đức lớn, nên khi chết đi, được sinh lên cõi Thượng Thiên Niết Bàn. Ðó là sự lành thứ năm.</p>
+<span class="kinh-cite">Việt: Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Người lành từ sáng vào sáng, người dữ từ tối vào tối - T0360</div><div class="kinh-body">
-<p class="han">善人行善，從樂入樂、從明入明；惡人行惡，從苦入苦、從冥入冥。</p>
-<p class="viet">Người lành làm việc lành từ vui vào chỗ vui, từ sáng vào chỗ sáng; người dữ làm việc dữ từ khổ vào chỗ khổ, từ tối vào chỗ tối.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 277a26–b04 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>; trích một phần đoạn) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-## Đọc những chi tiết dễ hiểu lầm
-
-Phần năm điều ác có nhiều chi tiết nếu đọc theo nghĩa đen dễ dẫn tới mê tín hay định kiến. Bài đọc như sau:
-
-- **"Thần minh ghi nhớ, chẳng tha kẻ phạm", "thiện quỷ thần xa bỏ".** Đây là ngôn ngữ văn hóa Trung Hoa thời dịch kinh, dùng để nói rằng **nghiệp không mất**: việc mình làm luôn để lại hậu quả. Theo giáo lý nhà Phật, không có vị thần nào ghi sổ và phán xét; chính hành động tạo ra kết quả, như câu "tự mình chịu lấy, chẳng ai thay được" (trong đoạn thứ năm).
-- **Nghèo khó, khuyết tật được nói là do nghiệp đời trước.** Đoạn thứ nhất có nói vậy. Cần đọc cẩn trọng: kinh dùng điều đó để khuyên **chính mình** làm lành, không phải để phán xét người khác. Dùng câu ấy để coi thường người nghèo hay người khuyết tật là trái với lòng từ, trái với chính lời khen "người hiền thiện" của kinh.
-- **"Lửa dữ", "vạc lửa", "ba đường khổ".** Đây là những hình ảnh mạnh để diễn tả khổ đau do điều ác gây ra, cả bên trong lẫn bên ngoài. Điều kinh nhấn mạnh không phải nỗi sợ, mà là lối ra: "ngay mình sửa nết".
-
-## Đặt cạnh AN 5.174: năm sợ hãi hận thù
-
-Kinh Tăng Chi gọi năm điều trái với năm giới là "năm sợ hãi hận thù":
-
-<div class="kinh"><div class="kinh-head">Năm sợ hãi hận thù, và người từ bỏ chúng - AN5.174 2.1–4.2</div><div class="kinh-body">
-<p class="pali">“Pañca, gahapati, bhayāni verāni appahāya ‘dussīlo’ iti vuccati, nirayañca upapajjati. Katamāni pañca? Pāṇātipātaṁ, adinnādānaṁ, kāmesumicchācāraṁ, musāvādaṁ, surāmerayamajjapamādaṭṭhānaṁ— imāni kho, gahapati, pañca bhayāni verāni appahāya ‘dussīlo’ iti vuccati, nirayañca upapajjati. Pañca, gahapati, bhayāni verāni pahāya ‘sīlavā’ iti vuccati, sugatiñca upapajjati. Katamāni pañca? Pāṇātipātaṁ, adinnādānaṁ, kāmesumicchācāraṁ, musāvādaṁ, surāmerayamajjapamādaṭṭhānaṁ— imāni kho, gahapati, pañca bhayāni verāni pahāya ‘sīlavā’ iti vuccati, sugatiñca upapajjati. Yaṁ, gahapati, pāṇātipātī pāṇātipātapaccayā diṭṭhadhammikampi bhayaṁ veraṁ pasavati, samparāyikampi bhayaṁ veraṁ pasavati, cetasikampi dukkhaṁ domanassaṁ paṭisaṁvedeti, pāṇātipātā paṭivirato neva diṭṭhadhammikaṁ bhayaṁ veraṁ pasavati, na samparāyikaṁ bhayaṁ veraṁ pasavati, na cetasikaṁ dukkhaṁ domanassaṁ paṭisaṁvedeti. Pāṇātipātā paṭiviratassa evaṁ taṁ bhayaṁ veraṁ vūpasantaṁ hoti.</p>
-<p class="viet">—Này Gia chủ, ai không đoạn tận năm sợ hãi hận thù, được gọi là ác giới và sanh vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói láo, đắm say rượu men, rượu nấu.</p>
-<p class="viet">Này Gia chủ, ai không đoạn tận năm sợ hãi hận thù này, được gọi là ác giới và sanh vào địa ngục.</p>
-<p class="viet">—Này Gia chủ, ai đoạn tận năm sợ hãi hận thù, được gọi là có giới và sanh lên cõi Trời. Thế nào là năm? Sát sanh, lấy của không cho…đắm say rượu men, rượu nấu.</p>
-<p class="viet">Này Gia chủ, ai đoạn tận năm sợ hãi hận thù này, được gọi là có giới và sanh lên cõi Trời.</p>
-<p class="viet">Này Gia chủ, do duyên sát sanh, người sát sanh hiện tại sanh khởi sợ hãi hận thù, đời sau sanh khởi sợ hãi hận thù, tâm cảm thọ khổ ưu. Từ bỏ sát sanh, hiện tại không sanh khởi sợ hãi hận thù, đời sau không sanh khởi sợ hãi hận thù, tâm không cảm thọ khổ ưu. Người từ bỏ sát sanh, như vậy, sợ hãi hận thù ấy được tịnh chỉ.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/an5.174/pli/ms" target="_blank" rel="noopener">an5.174:2.1–4.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/an5.174/vi/minh_chau" target="_blank" rel="noopener">an5.174/vi/minh_chau</a>)</span>
-</div></div>
-
-So hai kinh:
-
-- **Giống nhau:** cả hai nói những hành vi như sát sinh, trộm cắp, tà dâm, nói dối, say sưa gây khổ **ngay đời này** (pháp luật, thù oán, lo âu) và cả đời sau. AN 5.174 nói rõ ba tầng: sợ hãi hiện tại, sợ hãi đời sau, và "tâm cảm thọ khổ ưu".
-- **Khác nhau:** AN 5.174 ngắn gọn, nói thẳng vào năm giới. Kinh Vô Lượng Thọ mô tả dài, nhiều hình ảnh, và đặt trong khung Tịnh độ: người giữ năm điều lành ở cõi này có công đức lớn.
-- Chi tiết "tâm cảm thọ khổ ưu" của AN 5.174 giúp hiểu chữ "đốt" trong Kinh Vô Lượng Thọ: điều ác **đốt cháy trước hết chính tâm người làm**.
+Sự dữ thứ năm là người lười biếng, ngỗ nghịch cha mẹ, quên ơn bội nghĩa, cờ bạc, rượu thịt, ganh ghét người hiền; thân miệng ý đều làm ác, không tin Phật pháp, không tin nhân quả và đời sau. Người lành từ vui vào vui, từ sáng vào sáng; người dữ từ khổ vào khổ, từ tối vào tối, tự mình chịu lấy không ai thay. Nếu biết một lòng chế ý, sửa mình làm lành thì được độ thoát; đó là điều lành thứ năm.
 
 ## Ý nghĩa
 

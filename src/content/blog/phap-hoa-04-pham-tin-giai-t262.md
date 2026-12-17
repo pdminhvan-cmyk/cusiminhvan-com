@@ -22,51 +22,198 @@ Ba phẩm đầu là lời Đức Phật. Phẩm 4 đảo vai: chính các đệ
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Phần kệ cuối phẩm không trích.
 
-## Người con trở về mà không nhận ra cha
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Cùng tử bỏ chạy - T262 phẩm 4</div><div class="kinh-body">
-<p class="han">譬若有人，年既幼稚，捨父逃逝，久住他國，或十、二十，至五十歲，年既長大，加復窮困，馳騁四方以求衣食。漸漸遊行，遇向本國。其父先來，求子不得，中止一城。其家大富，財寶無量——金、銀、琉璃、珊瑚、虎珀、頗梨珠等，其諸倉庫，悉皆盈溢；多有僮僕、臣佐、吏民；象馬車乘，牛羊無數——出入息利，乃遍他國，商估賈客亦甚眾多。時貧窮子遊諸聚落，經歷國邑，遂到其父所止之城。父每念子，與子離別五十餘年，而未曾向人說如此事，但自思惟，心懷悔恨，自念老朽，多有財物，金銀珍寶，倉庫盈溢；無有子息，一旦終沒，財物散失，無所委付。是以慇懃每憶其子，復作是念：我若得子，委付財物，坦然快樂，無復憂慮。世尊！爾時窮子傭賃展轉遇到父舍，住立門側。遙見其父、踞師子床，寶机承足，諸婆羅門、剎利、居士皆恭敬圍繞，以真珠瓔珞，價直千萬，莊嚴其身；吏民、僮僕，手執白拂，侍立左右。覆以寶帳，垂諸華幡，香水灑地，散眾名華，羅列寶物，出內取與，有如是等種種嚴飾，威德特尊。窮子見父有大力勢，即懷恐怖，悔來至此。竊作是念：此或是王，或是王等，非我傭力得物之處。不如往至貧里，肆力有地，衣食易得。若久住此，或見逼迫，強使我作。作是念已，疾走而去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí nhược hữu nhân, niên ký ấu trĩ, xả phụ đào thệ, cửu trụ tha quốc, hoặc thập, nhị thập, chí ngũ thập tuế, niên ký trường đại, gia phục cùng khốn, trì sính tứ phương dĩ cầu y thực. Tiệm tiệm du hành, ngộ hướng bản quốc. Kỳ phụ tiên lai, cầu tử bất đắc, trung chỉ nhất thành. Kỳ gia đại phú, tài bảo vô lượng: kim, ngân, lưu ly, san hô, hổ phách, pha lê châu đẳng, kỳ chư thương khố, tất giai doanh dật; đa hữu đồng bộc, thần tá, lại dân; tượng mã xa thừa, ngưu dương vô số: xuất nhập tức lợi, nãi biến tha quốc, thương cổ cổ khách diệc thậm chúng đa. Thời bần cùng tử du chư tụ lạc, kinh lịch quốc ấp, toại đáo kỳ phụ sở chỉ chi thành. Phụ mỗi niệm tử, dữ tử ly biệt ngũ thập dư niên, nhi vị tằng hướng nhân thuyết như thử sự, đãn tự tư duy, tâm hoài hối hận, tự niệm lão hủ, đa hữu tài vật, kim ngân trân bảo, thương khố doanh dật; vô hữu tử tức, nhất đán chung một, tài vật tán thất, vô sở ủy phó. Thị dĩ ân cần mỗi ức kỳ tử, phục tác thị niệm: Ngã nhược đắc tử, ủy phó tài vật, thản nhiên khoái lạc, vô phục ưu lự. Thế Tôn! Nhĩ thời cùng tử dong nhẫm triển chuyển ngộ đáo phụ xá, trụ lập môn trắc. Dao kiến kỳ phụ, cứ sư tử sàng, bảo kỷ thừa túc, chư bà la môn, sát lợi, cư sĩ giai cung kính vi nhiễu, dĩ trân châu anh lạc, giá trực thiên vạn, trang nghiêm kỳ thân; lại dân, đồng bộc, thủ chấp bạch phất, thị lập tả hữu. Phú dĩ bảo trướng, thùy chư hoa phan, hương thủy sái địa, tán chúng danh hoa, la liệt bảo vật, xuất nội thủ dữ, hữu như thị đẳng chủng chủng nghiêm sức, uy đức đặc tôn. Cùng tử kiến phụ hữu đại lực thế, tức hoài khủng bố, hối lai chí thử. Thiết tác thị niệm: Thử hoặc thị vương, hoặc thị vương đẳng, phi ngã dong lực đắc vật chi xứ. Bất như vãng chí bần lý, tứ lực hữu địa, y thực dịch đắc. Nhược cửu trụ thử, hoặc kiến bức bách, cường sử ngã tác. Tác thị niệm dĩ, tật tẩu nhi khứ.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ, các ngài Huệ mệnh Tu Bồ Đề, Ma Ha Ca Chiên Diên, Ma Ha Ca Diếp, Ma Ha Mục Kiền Liên, từ nơi Phật được nghe pháp chưa từng có. Đức Thế Tôn dự ghi cho Ngài Xá Lợi Phất sẽ thành Vô thượng Chánh đẳng Chánh giác, sanh lòng hy hữu hớn hở vui mừng, liền từ chỗ ngồi đứng dậy sửa y phục trịch bày vai hữu, gối hữu chấm đất, một lòng chấp tay cúi mình cung kính chiêm ngưỡng dung nhan Phật mà bạch cùng Phật rằng:</p>
+<p class="viet">Chúng con ở đầu trong hàng Tăng, tuổi đều già lụn, tự cho đã được Niết bàn không kham nhiệm gì nữa, chẳng còn thẳng cầu thêm đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Các ngài Tu Bồ Đề, Ma Ha Ca Chiên Diên, Ma Ha Ca Diếp, Ma Ha Mục Kiền Liên nghe pháp chưa từng có và thấy Đức Thế Tôn thọ ký cho ngài Xá Lợi Phất, vui mừng hớn hở, đứng dậy chắp tay thưa: các vị đứng đầu hàng Tăng, tuổi đã già, tự cho đã được Niết bàn, không còn gắng cầu Vô thượng Bồ đề.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Đức Thế Tôn thuở trước nói pháp đã lâu, lúc đó chúng con ngồi nơi toà thân thể mỏi mệt, chỉ nhớ nghĩ ba pháp: Không, Vô tướng, Vô tác, đối với các pháp du hý thần thông, tịnh cõi nước Phật, độ thoát chúng sanh của Bồ tát, lòng chúng con không ưa thích.</p>
+<p class="viet">Vì sao? Đức Thế Tôn khiến chúng con ra khỏi ba cõi được chứng Niết bàn, lại nay đây chúng con tuổi đã già nua ở nơi đạo Vô thượng Chánh đẳng Chánh giác của Phật dạy Bồ tát không hề sanh một niệm ưa thích. Chúng con hôm nay ở trước Phật nghe thọ ký cho Thanh văn sẽ được Vô thượng Chánh đẳng Chánh giác, lòng rất vui mừng được pháp chưa từng có, chẳng ngờ hôm nay bỗng nhiên được pháp hy hữu, tự rất mừng may được lợi lành lớn, vô lượng trân báu chẳng tìm cầu mà tự được.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Xưa khi Thế Tôn nói pháp, các vị chỉ nghĩ đến ba pháp Không, Vô tướng, Vô tác, không ưa các pháp thần thông, tịnh cõi Phật, độ chúng sinh của Bồ Tát; vì đã ra khỏi ba cõi, chứng Niết bàn. Nay nghe Thanh văn được thọ ký thành Phật, các vị rất vui mừng, như được vô lượng trân báu không tìm mà tự được.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Chúng con hôm nay xin nói thí dụ để chỉ rõ nghĩa đó.</p>
 <p class="viet">Thí như có người tuổi thơ bé, bỏ cha trốn đi qua ở lâu nơi nước khác, hoặc mười, hai mươi đến năm mươi năm; người đó tuổi đã lớn lại thêm nghèo cùng khốn khổ, dong ruổi bốn phương để cầu đồ mặc vật ăn, dạo đi lần lần tình cờ về bổn quốc.</p>
 <p class="viet">Người cha từ trước đến nay, tìm con không được bèn ở lại tại một thành trong nước đó. Nhà ông giàu lớn của báu vô lượng, các kho đụn, vàng, bạc, lưu ly, san hô, hổ phách, pha lê, châu ngọc,… thảy đều đầy tràn; tôi tớ, thần tá, lại dân rất đông, voi, ngựa, xe cộ bò dê nhiều vô số. Cho vay thâu vào lời lãi khắp đến nước khác, khách thương buôn bán cũng rất đông nhiều.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Các vị xin nói thí dụ: có người thuở nhỏ bỏ cha trốn đi, ở nước khác năm mươi năm, lớn lên nghèo khổ, rong ruổi kiếm ăn mặc, tình cờ trở về bổn quốc. Người cha tìm con không được, ở lại một thành, nhà giàu lớn, kho đầy vàng bạc châu báu, tôi tớ, voi ngựa vô số, buôn bán cho vay khắp nước khác.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
 <p class="viet">Bấy giờ, gã nghèo kia dạo đến các tụ lạc, trải qua xóm làng, lần hồi đến nơi thành của người cha ở.</p>
 <p class="viet">Người cha hằng nhớ con, cùng con biệt ly hơn năm mươi năm mà ông vẫn chưa từng đối với người nói việc như thế, chỉ tự suy nghĩ già nua và có nhiều của cải, vàng bạc, trân báu, kho đụn tràn đầy, không có con cái, một mai mà chết mất thì của cải tản thất không người giao phó. Cho nên ân cần nhớ luôn đến con. Ông lại nghĩ: Nếu ta gặp được con ủy phó của cải, thản nhiên khoái lạc không còn sầu lo.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Gã nghèo lần hồi đến thành cha ở. Người cha luôn nhớ con nhưng chưa từng nói với ai, chỉ nghĩ mình già, của cải nhiều mà không con nối dõi; nếu gặp được con để giao phó thì yên vui không còn lo.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
 <p class="viet">Thưa Thế Tôn! Bấy giờ gã cùng tử làm thuê làm mướn lần hồi tình cờ đến nhà người cha bèn đứng lại bên cửa, xa thấy cha ngồi giường sư tử, ghế báu đỡ chân, các hàng Bà la môn, Sát đế lợi, cư sĩ đều cung kính bao quanh. Trên thân ông đó dùng chuổi ngọc chân châu giá trị nghìn vạn để trang nghiêm, kẻ lại dân tôi tớ tay cầm phất trần trắng đứng hầu hai bên. Màn báu che trên, những phan đẹp thòng xuống, nước thơm rưới đất, rải các thứ danh hoa, các vật báu châng bày, phát ra, thâu vào, lấy, cho,… có các sự nghiêm sức dường ấy, uy đức rất tôn trọng.</p>
 <p class="viet">Gã cùng tử thấy cha có thế lực lớn liền sanh lòng lo sợ, hối hận về việc đến nhà này, nó thầm nghĩ rằng: Ông này chắc là vua, hoặc là bậc đồng vua, chẳng phải là chỗ của ta làm thuê mướn được tiền vật. Chẳng bằng ta qua đến xóm nghèo có chỗ cho ta ra sức dễ được đồ mặc vật ăn, nếu như ta đứng lâu ở đây hoặc rồi họ sẽ bức ngặt ép sai ta làm. Gã nghĩ như thế rồi, liền chạy mau đi thẳng.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 16b25–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_002" target="_blank" rel="noopener">CBETA T0262, quyển 2</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-4-tin-giai/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
 
-Câu chuyện thường được so với dụ ngôn "người con hoang đàng" trong Kinh Thánh, nhưng điểm nhấn khác hẳn. Ở đây người con **không biết mình là con**. Đứng trước cửa nhà cha, gã chỉ thấy quyền thế, nghĩ "đây không phải chỗ cho ta làm thuê", và sợ đến mức bỏ chạy.
+Gã làm thuê đến đứng ngoài cửa nhà cha, thấy cha ngồi giường sư tử, các hàng Bà la môn, Sát đế lợi, cư sĩ vây quanh, chuỗi ngọc, màn báu, uy đức rất tôn nghiêm. Gã sợ hãi, nghĩ đây là vua hay ngang vua, không phải chỗ mình làm thuê; ở lâu có thể bị bắt ép, nên vội bỏ chạy.
 
-Cái sợ ấy đến từ hình ảnh gã có về chính mình: một kẻ nghèo, chỉ đáng làm thuê ở xóm nghèo. Thí dụ chạm đến một điểm tâm lý rất thật: điều ngăn ta nhận lấy một điều tốt thường không phải điều kiện bên ngoài, mà là ý nghĩ "mình không xứng".
+### Đoạn 6
 
-## Phương tiện: cởi áo đẹp để đến gần con
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Khi đó, ông Trưởng giả ngồi nơi tòa sư tử thấy con bèn nhớ biết, lòng rất vui mừng mà tự nghĩ rằng: Của cải kho tàng của ta nay đã có người giao phó rồi, ta thường nghĩ nhớ đứa con này làm sao gặp được, nay bỗng nó tự đến rất vừa chỗ muốn của ta, ta dầu tuổi già có vẫn tham tiếc. Ông liền sai người hầu cận đuổi gấp theo bắt lại.</p>
+<p class="viet">Lúc ấy, kẻ sứ giả chạy mau qua bắt, gã cùng tử kinh ngạc lớn tiếng kêu oan: Tôi không hề xúc phạm, cớ sao lại bị bắt? Kẻ sứ giả bắt đó càng gấp cưỡng dắt đem về. Khi đó gã cùng tử tự nghĩ không tội chi mà bị bắt bớ đây chắc định phải chết, lại càng sợ sệt mê ngất ngã xuống đất.</p>
+<p class="viet">Người cha xa thấy vậy bèn nói với kẻ sứ giả rằng: Không cần người đó, chớ cưỡng đem đến, lấy nước lạnh rưới trên mặt cho nó tỉnh lại đừng nói chi với nó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Thuê con hốt phân - T262 phẩm 4</div><div class="kinh-body">
-<p class="han">爾時長者將欲誘引其子而設方便，密遣二人，形色憔悴無威德者：汝可詣彼，徐語窮子：此有作處，倍與汝直。窮子若許，將來使作。若言：欲何所作？便可語之：雇汝除糞。我等二人亦共汝作。時二使人即求窮子，既已得之，具陳上事。爾時窮子先取其價，尋與除糞。其父見子，愍而怪之。又以他日，於窓牖中遙見子身，羸瘦憔悴，糞土塵坌，污穢不淨。即脫瓔珞、細軟上服、嚴飾之具，更著麁弊垢膩之衣，塵土坌身，右手執持除糞之器，狀有所畏。語諸作人：汝等勤作，勿得懈息。以方便故，得近其子。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời trường giả tương dục dụ dẫn kỳ tử nhi thiết phương tiện, mật khiển nhị nhân, hình sắc tiều tụy vô uy đức giả: Nhữ khả nghệ bỉ, từ ngữ cùng tử: Thử hữu tác xứ, bội dữ nhữ trực. Cùng tử nhược hứa, tương lai sử tác. Nhược ngôn: Dục hà sở tác? Tiện khả ngữ chi: Cố nhữ trừ phẩn. Ngã đẳng nhị nhân diệc cộng nhữ tác. Thời nhị sử nhân tức cầu cùng tử, ký dĩ đắc chi, cụ trần thượng sự. Nhĩ thời cùng tử tiên thủ kỳ giá, tầm dữ trừ phẩn. Kỳ phụ kiến tử, mẫn nhi quái chi. Hựu dĩ tha nhật, ư song dũ trung dao kiến tử thân, luy sấu tiều tụy, phẩn thổ trần bộn, ô uế bất tịnh. Tức thoát anh lạc, tế nhuyễn thượng phục, nghiêm sức chi cụ, cánh trước thô tệ cấu nị chi y, trần thổ bộn thân, hữu thủ chấp trì trừ phẩn chi khí, trạng hữu sở úy. Ngữ chư tác nhân: Nhữ đẳng cần tác, vật đắc giải tức. Dĩ phương tiện cố, đắc cận kỳ tử.</p>
+Trưởng giả nhận ra con, mừng rỡ vì của cải đã có người giao phó, sai người đuổi bắt lại. Gã kêu oan, tưởng mình sắp chết, sợ quá ngất xỉu. Người cha từ xa bảo không cần người ấy nữa, lấy nước lạnh rưới cho tỉnh và đừng nói gì.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Vì sao? Cha biết con mình chí ý hạ liệt, tự biết mình giàu sang làm khiếp sợ cho con. Biết chắc là con rồi mà dùng phương tiện chẳng nói với người khác biết là con mình. Kẻ sứ giả nói với cùng tử: Nay ta thả ngươi đi đâu tùy ý.</p>
+<p class="viet">Gã cùng tử vui mừng được điều chưa từng có, từ dưới đất đứng dậy, qua đến xóm nghèo để tìm cầu sự ăn mặc.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Người cha biết con chí ý hạ liệt, sự giàu sang của mình làm con khiếp sợ, nên dùng phương tiện không nói cho ai biết đó là con. Sứ giả thả gã đi; gã mừng rỡ đến xóm nghèo kiếm ăn mặc.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
 <p class="viet">Bấy giờ ông Trưởng giả toan muốn dụ dẫn người con mà bày chước phương tiện, mật sai hai người, hình sắc tiều tụy không có oai đức: Hai người nên qua xóm kia từ từ nói với gã cùng tử, nơi đây có chỗ làm trả giá gấp bội. Gã cùng tử nếu chịu thời dắt về đây khiến làm. Nếu nó có hỏi muốn sai làm gì? Thì nên nói với nó rằng: Thuê người hốt phân, chúng ta hai người cũng cùng ngươi chung nhau làm. Khi đó hai người sứ liền tìm gã cùng tử, rồi thuật đủ việc như trên.</p>
 <p class="viet">Bấy giờ gã cùng tử trước hỏi lấy giá cả liền đến hốt phân. Người cha thấy con, thương xót và quái lạ. Lại một ngày khác ông ở trong cửa sổ xa thấy con ốm o tiều tụy, phân đất bụi bặm dơ dáy không sạch. Ông liền cởi chuỗi ngọc, áo tốt mịn màng cùng đồ trang sức, lại mặc áo thô rách trỉn dơ, bụi đất lấm thân, tay mặt cầm đồ hốt phân, bộ dạng đáng nể sợ, bảo những người làm rằng: Các ngươi phải siêng làm việc chớ nên lười nghỉ! Dùng phương tiện đó được đến gần người con.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 17a07–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_002" target="_blank" rel="noopener">CBETA T0262, quyển 2</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-4-tin-giai/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
 
-Người cha không ép. Ông sai hai người "hình sắc tiều tụy" đến rủ con làm việc hốt phân, rồi chính ông cởi chuỗi ngọc, mặc áo thô dơ, cầm đồ hốt phân để có thể đứng gần con. Hình ảnh này được truyền thống chú giải đọc như cách Đức Phật xuất hiện trong thân người, sống đời khất sĩ, dạy những điều vừa sức người nghe.
+Trưởng giả bày phương tiện: sai hai người hình sắc tiều tụy đến rủ gã về làm hốt phân với giá gấp đôi. Gã nhận làm. Người cha thương xót, một hôm cởi chuỗi ngọc áo đẹp, mặc áo thô dơ, cầm đồ hốt phân, đến khuyên những người làm siêng năng, nhờ đó được gần con.
 
-Phần tiếp theo kể rằng suốt hai mươi năm người con vẫn hốt phân, vẫn ở chỗ cũ, dù đã được gọi là con. Các đệ tử tự giải thích: "hốt phân" là việc **dọn trừ phiền não và hí luận**, và "cái giá một ngày" là Niết-bàn mà họ đã đạt rồi cho là đủ. Đó là lời các vị tự nói về mình, không phải sự coi nhẹ con đường ấy: dọn sạch phiền não là việc thật, cần thiết, và được người cha trả công đầy đủ.
+### Đoạn 9
 
-## Gia tài được trao lại
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Lúc sau lại bảo con rằng: Gã nam tử này! Ngươi thường làm ở đây đừng lại đi nơi khác, ta sẽ trả thêm giá cho ngươi; những đồ cần dùng như loại bồn, chậu, gạo, bột, muối, dấm, ngươi chớ tự nghi ngại. Cũng có kẻ tớ già hèn hạ, nếu cần ta cấp cho, nên phải an lòng, ta như cha của ngươi chớ có sầu lo.</p>
+<p class="viet">Vì sao? Vì ta tuổi tác già lớn mà ngươi thì trẻ mạnh, ngươi thường trong lúc làm việc không lòng dối khi trễ nải giận hờn nói lời thán oán, đều không thấy ngươi có các điều xấu đó như các người làm công khác. Từ ngày nay nhẫn sau như con đẻ của ta. Tức thời Trưởng giả lại đặt tên cho cùng tử gọi đó là con.</p>
+<p class="viet">Khi đó gã cùng tử, dầu mừng việc tình cờ đó song vẫn còn tự cho mình là khách, là người làm công hèn, vì cớ đó mà trong hai mươi năm thường sai hốt phân, sau đó lòng gã mới lần thể tin ra vào không ngại sợ, nhưng chỗ gã ở cũng vẫn nguyên chỗ cũ.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Người cha công bố - T262 phẩm 4</div><div class="kinh-body">
-<p class="han">復經少時，父知子意漸已通泰，成就大志，自鄙先心。臨欲終時，而命其子并會親族、國王、大臣、剎利、居士，皆悉已集，即自宣言：諸君當知！此是我子，我之所生。於某城中、捨吾逃走，伶俜辛苦五十餘年，其本字某。我名某甲，昔在本城懷憂推覓，忽於此間遇會得之。此實我子，我實其父。今我所有一切財物，皆是子有，先所出內，是子所知。世尊！是時窮子聞父此言，即大歡喜，得未曾有，而作是念：我本無心有所希求，今此寶藏自然而至。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục kinh thiểu thời, phụ tri tử ý tiệm dĩ thông thái, thành tựu đại chí, tự bỉ tiên tâm. Lâm dục chung thời, nhi mạng kỳ tử tịnh hội thân tộc, quốc vương, đại thần, sát lợi, cư sĩ, giai tất dĩ tập, tức tự tuyên ngôn: Chư quân đương tri! Thử thị ngã tử, ngã chi sở sinh. Ư mỗ thành trung, xả ngô đào tẩu, linh binh tân khổ ngũ thập dư niên, kỳ bản tự mỗ. Ngã danh mỗ giáp, tích tại bản thành hoài ưu thôi mịch, hốt ư thử gian ngộ hội đắc chi. Thử thật ngã tử, ngã thật kỳ phụ. Kim ngã sở hữu nhất thiết tài vật, giai thị tử hữu, tiên sở xuất nội, thị tử sở tri. Thế Tôn! Thị thời cùng tử văn phụ thử ngôn, tức đại hoan hỷ, đắc vị tằng hữu, nhi tác thị niệm: Ngã bản vô tâm hữu sở hy cầu, kim thử bảo tàng tự nhiên nhi chí.</p>
+Ông bảo gã cứ làm ở đây, sẽ tăng giá, cần gì cứ lấy, hãy an lòng, xem ông như cha; vì gã làm việc không dối trá, lười biếng, oán hờn như người khác, từ nay ông xem như con đẻ và đặt tên gọi là con. Gã mừng nhưng vẫn tự xem mình là người làm thuê hèn hạ, nên hai mươi năm vẫn hốt phân; sau đó lòng mới tin, ra vào không sợ, nhưng vẫn ở chỗ cũ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Bấy giờ Trưởng giả có bệnh, tự biết mình không bao lâu sẽ chết mới bảo cùng tử rằng: Ta nay rất nhiều vàng bạc, trân, báu, kho đụn tràn đầy, trong đó nhiều ít chỗ đáng xài dùng ngươi phải biết hết đó. Lòng ta như thế, ngươi nên thể theo ý ta.</p>
+<p class="viet">Vì sao? Nay ta cùng ngươi bèn là không khác, nên gắng dụng tâm chớ để sót mất.</p>
+<p class="viet">Khi ấy cùng tử liền nhận lời bảo lãnh biết các của vật, vàng, bạc, trân, báu và các kho tàng, mà trọn không có ý mong lấy của đáng chừng bữa ăn, chỗ của gã ở vẫn tại chỗ cũ, tâm chí hạ liệt cũng chưa bỏ được.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả bệnh, biết sắp chết, bảo gã phải biết hết vàng bạc, kho tàng, vì nay hai cha con không khác. Gã nhận coi sóc mọi của cải mà không có ý lấy dù một bữa ăn, vẫn ở chỗ cũ, tâm hạ liệt chưa bỏ được.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
 <p class="viet">Lại trải qua ít lâu sau, cha biết ý chí con lần đã thông thái trọn nên chí lớn, tự chê tâm ngày trước. Đến giờ sắp chết, ông gọi người con đến và hội cả thân tộc, quốc vương, quan đại thần, dòng sát lợi, hàng cư sĩ, khi đã nhóm xong, ông liền tự tuyên rằng: Các ngài nên rõ, người này là con ta, của ta sanh ra, ngày trước trong thành nọ, bỏ ta trốn đi, nổi trôi khổ sở, hơn năm mươi năm, nó vốn tên ấy, còn ta tên ấy. Xưa ta ở tại thành này lòng lo lắng tìm kiếm, bỗng ở nơi đây gặp được nó. Nó thật là con ta, ta thật là cha nó. Nay ta có tất cả bao nhiêu của cải, đều là của con ta có, trước đây của cải cho ra thâu vào, con ta đây coi biết.</p>
 <p class="viet">Thế Tôn! Khi đó gả cùng tử nghe cha nói như thế, liền rất vui mừng được điều chưa từng có, mà nghĩ rằng: Ta vốn không có lòng mong cầu, nay kho tàng báu này tự nhiên mà đến.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 17b07–b17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_002" target="_blank" rel="noopener">CBETA T0262, quyển 2</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-4-tin-giai/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
 
-Người cha chờ đến khi con "lần đã thông thái, trọn nên chí lớn, tự chê tâm ngày trước" mới công bố. Thứ tự này quan trọng: gia tài không đổi, cái thay đổi là tâm người nhận. Câu kết của người con — "ta vốn không có lòng mong cầu, nay kho tàng báu tự nhiên mà đến" — chính là tâm trạng của các đệ tử ở đầu phẩm.
+Ít lâu sau, cha biết chí con đã thông thái, lớn rộng, tự chê tâm ngày trước. Lúc sắp chết, ông nhóm thân tộc, vua quan, cư sĩ, tuyên bố người này thật là con ông, bỏ đi hơn năm mươi năm, nay tìm gặp; tất cả của cải đều là của con. Gã nghe vậy rất vui mừng: mình vốn không mong cầu mà kho báu tự nhiên đến.
 
-Hình ảnh "người thừa kế" có gốc rất sâu trong kinh Pāḷi. Trong [Kinh Thừa tự Pháp (MN 3)](/blog/mn3-kinh-thua-tu-phap-dhammadayada/), Đức Phật dặn các tỳ-kheo: "Hãy là người thừa tự Pháp của Ta, đừng là người thừa tự tài vật." Gia tài ở đây là Pháp, và Pháp vốn không bị giấu giếm — kinh Pāḷi cũng ghi lời Phật rằng Ngài không có "bàn tay nắm chặt" của một vị thầy giữ lại bí mật (DN 16).
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Ông phú Trưởng giả đó là Đức Như Lai, còn chúng con đều giống như con của Phật. Đức Như Lai thường nói chúng con là con.</p>
+<p class="viet">Thưa Thế Tôn! Chúng con vì ba món khổ nên ở trong sanh tử chịu các sự đau đớn mê lầm không hiểu biết, ưa thích các pháp Tiểu thừa. Ngày nay Đức Thế Tôn khiến chúng con suy nghĩ dọn trừ những phân dơ các pháp hí luận. Chúng con ở trong đó siêng gắng tinh tấn được đến Niết bàn, cái giá một ngày. Đã được đây rồi lòng rất vui mừng tự cho là đủ, mà tự nói rằng: Ở trong pháp của Phật; do siêng năng tinh tấn nên chỗ được rộng nhiều.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Các vị giải thích: Trưởng giả là Như Lai, các vị là con Phật. Vì ba món khổ, các vị ở trong sinh tử mê lầm, ưa pháp Tiểu thừa; Thế Tôn khiến các vị dọn trừ phân dơ hí luận, siêng tu đến Niết bàn như tiền công một ngày, rồi tự cho là đủ, cho là được nhiều.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Nhưng Đức Thế Tôn trước biết chúng con lòng ưa muốn sự hèn tệ, ham nơi pháp Tiểu thừa, chúng con bèn bị Phật buông bỏ chẳng vì phân biệt rằng: Các ông sẽ có phần bảo tàng tri kiến của Như Lai.</p>
+<p class="viet">Đức Thế Tôn dùng sức phương tiện nói bày trí huệ của Như Lai. Chúng con theo Phật được giá Niết bàn một ngày, cho là nhiều rồi, đối với pháp Đại thừa này không có chí cầu. Chúng con lại nhân trí huệ của Phật, vì các vị Bồ Tát mà chỉ bày diễn nói, nhưng chính tự mình lại không có chí muốn nơi pháp đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Thế Tôn biết các vị ưa pháp hèn kém nên không nói rằng các vị sẽ có phần kho tàng tri kiến Như Lai, mà dùng phương tiện nói trí tuệ Như Lai. Các vị được Niết bàn như tiền công một ngày đã cho là nhiều, không chí cầu Đại thừa; dù nhờ trí tuệ Phật mà giảng cho Bồ Tát, bản thân vẫn không có chí muốn pháp ấy.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Vì sao? Đức Phật biết chúng con ưa nơi pháp Tiểu thừa, nên dùng sức phương tiện thuận theo chúng con mà nói pháp, chúng con không tự biết thật là Phật tử. Ngày nay chúng con mới biết đức Thế Tôn ở nơi trí huệ của Phật không có lẫn tiếc.</p>
+<p class="viet">Vì sao? Chúng con từ xưa đến nay thật là Phật tử mà chỉ ưa nơi pháp Tiểu thừa, nếu chúng con có tâm ham Đại thừa, thời Phật vì chúng con mà nói pháp Đại thừa. Ở trong kinh này chỉ nói pháp Nhứt thừa. Lúc xưa Đức Phật ở trước Bồ Tát chê trách Thanh văn ham pháp Tiểu thừa.</p>
+<p class="viet">Nhưng Đức Phật thực dùng Đại thừa để giáo hóa, vì thế nên chúng con nói vốn không có lòng mong cầu mà nay báu lớn của đấng pháp vương tự nhiên đến, như chỗ nên được của Phật tử đều đã được có.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Vì Phật biết các vị ưa Tiểu thừa nên thuận theo mà nói, các vị không biết mình thật là Phật tử. Nay mới biết Thế Tôn không lẫn tiếc trí tuệ Phật; nếu các vị có tâm ham Đại thừa thì Phật đã nói Đại thừa. Trong kinh này Phật chỉ nói Nhất thừa; xưa trước Bồ Tát Phật chê Thanh văn ham Tiểu thừa, nhưng thật ra Phật dùng Đại thừa giáo hóa. Vì vậy các vị nói vốn không mong cầu mà nay báu lớn của Pháp vương tự nhiên đến.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Bấy giờ ngài Ma Ha Ca Diếp muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Chúng con ngày hôm nay<br>Nghe âm giáo của Phật<br>Lòng hớn hở mừng rỡ<br>Được pháp chưa từng có.<br>Phật nói hàng Thanh văn<br>Sẽ được thành quả Phật<br>Đống châu báu vô thượng<br>Chẳng cầu tự nhiên được.<br>Ví như gã đồng tử<br>Thơ bé không hiểu biết<br>Bỏ cha trốn chạy đi<br>Đến cõi nước xa khác<br>Nổi trôi khắp nước ngoài<br>Hơn năm mươi năm dài<br>Cha gã lòng buồn nhớ<br>Kiếm tìm khắp bốn phương<br>Kiếm tìm đó đã mỏi<br>Liền ở lại một thành<br>Xây dựng nên nhà cửa<br>Năm món dục tự vui.<br>Nhà ông giàu có lớn<br>Nhiều những kho vàng, bạc<br>Xà cừ, ngọc mã não<br>Trân châu, ngọc lưu ly<br>Voi ngựa cùng trâu dê<br>Kiệu, cán đủ xe cộ<br>Ruộng đất và tôi tớ<br>Nhân dân rất đông nhiều<br>Xuất nhập thâu lời lãi<br>Bèn khắp đến nước khác<br>Khách thương người buôn bán<br>Không xứ nào không có,<br>Nghìn muôn ức chúng hội<br>Vây quanh cung kính ông,<br>Thường được bậc vua chúa<br>Mến yêu nhớ tưởng đến,<br>Các quan, hạng hào tộc<br>Đều cũng đồng tôn trọng<br>Vì có các sự duyên<br>Người tới lui rất đông,<br>Giàu mạnh như thế đó<br>Có thế lực rất lớn<br>Mà tuổi đã già nua<br>Lại càng buồn nhớ con<br>Ngày đêm luống suy nghĩ<br>Giờ chết toan sắp đến<br>Con thơ dại bỏ ta<br>Hơn năm mươi năm tròn,<br>Các của vật kho tàng<br>Sẽ phải làm thế nào?</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài Ma Ha Ca Diếp nói kệ nhắc lại: nghe Phật nói Thanh văn sẽ thành Phật, như châu báu vô thượng không cầu mà được. Kệ kể lại người con bỏ cha đi hơn năm mươi năm, người cha tìm mỏi rồi ở lại một thành, giàu có, được vua quan tôn trọng, nhưng già rồi càng nhớ con, lo của cải không người giao phó.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Bấy giờ gã cùng tử<br>Đi tìm cầu ăn mặc<br>Ấp này đến ấp khác<br>Nước này sang nước nọ,<br>Hoặc có khi được của<br>Hoặc có khi không được,<br>Đói thiếu hình gầy gò<br>Thân thể sanh ghẻ lác.<br>Lần lựa đi trải qua<br>Đến thành cha gã ở<br>Xoay vần làm thuê mướn<br>Bèn đến trước nhà cha.<br>Lúc ấy ông Trưởng giả<br>Đang ở trong nhà ông<br>Giăng màn châu báu lớn<br>Ngồi tòa sư tử cao<br>Hàng quyến thuộc vây quanh<br>Đông người đứng hầu hạ,<br>Hoặc có người tánh toán<br>Vàng, bạc, cùng vật báu<br>Của cải ra hoặc vào<br>Biên chép ghi giấy tờ.<br>Gã cùng tử thấy cha<br>Quá mạnh giàu tôn nghiêm<br>Cho là vị quốc vương<br>Hoặc là đồng bậc vua,<br>Kinh sợ tự trách thầm<br>Tại sao lại đến đây?<br>Lại thầm tự nghĩ rằng:<br>Nếu ta đứng đây lâu<br>Hoặc sẽ bị bức ngặt<br>Ép buộc sai khiến làm.<br>Suy nghĩ thế đó rồi<br>Rảo chạy mà đi thẳng<br>Hỏi thăm xóm nghèo nàn<br>Muốn qua làm thuê mướn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Gã cùng tử đi kiếm ăn từ ấp này sang nước nọ, đói gầy ghẻ lác, đến trước nhà cha; thấy cha ngồi tòa sư tử, người hầu đông, kẻ ghi chép của cải ra vào, gã tưởng là vua, sợ bị bắt ép nên chạy đến xóm nghèo tìm việc.
+
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Lúc bấy giờ Trưởng giả<br>Ngồi trên tòa sư tử<br>Xa trông thấy con mình<br>Thầm lặng mà ghi nhớ,<br>Ông liền bảo kẻ sứ<br>Đuổi theo bắt đem về.<br>Gã cùng tử sợ kêu<br>Mê ngất ngã trên đất<br>Người này theo bắt tôi<br>Chắc sẽ bị giết chết<br>Cần gì đồ ăn mặc<br>Khiến tôi đến thế này!<br>Trưởng giả biết con mình<br>Ngu dại lòng hẹp hèn<br>Chẳng chịu tin lời ta<br>Chẳng tin ta là cha<br>Ông liền dùng phương tiện<br>Lại sai hai người khác<br>Mắt chột, thân lùn xấu<br>Hạng không có oai đức!<br>Các người nên bảo nó<br>Rằng ta sẽ thuê nó<br>Hốt dọn các phân nhơ<br>Trả giá bội cho nó.<br>Gã cùng tử nghe rồi<br>Vui mừng theo sứ về<br>Vì dọn các phân nhơ<br>Sạch sẽ các phòng nhà<br>Trưởng giả trong cửa sổ<br>Thường ngó thấy con mình<br>Nghĩ con mình ngu dại<br>Ưa thích làm việc hèn.<br>Lúc đó ông Trưởng giả<br>Mặc y phục cũ rách<br>Tay cầm đồ hốt phân<br>Qua đến chỗ con làm<br>Phương tiện lần gần gũi<br>Bảo rằng: rán siêng làm!<br>Đã thêm giá cho ngươi<br>Và cho dầu thoa chân<br>Đồ ăn uống đầy đủ<br>Thêm đệm chiếu đầy ấm<br>Cặn kẽ nói thế này:<br>Ngươi nên siêng làm việc!<br>Rồi lại dịu dàng bảo<br>Như con thật của ta.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Trưởng giả sai bắt, gã sợ ngất. Biết con ngu dại, lòng hẹp, không tin mình là cha, ông dùng phương tiện sai hai người xấu xí không oai đức đến thuê gã hốt phân. Ông nhìn qua cửa sổ thấy con ưa làm việc hèn, bèn mặc áo cũ, cầm đồ hốt phân đến gần, khuyên siêng làm, thêm giá, cho đủ đồ dùng, rồi dịu dàng xem như con thật.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Ông Trưởng giả có trí<br>Lần lần cho ra vào<br>Trải qua hai mươi năm<br>Coi sóc việc trong nhà,<br>Chỉ cho biết vàng, bạc,<br>Ngọc trân châu, pha lê<br>Các vật ra hoặc vào<br>Đều khiến gã biết rõ.<br>Gã vẫn ở ngoài cửa<br>Nương náu nơi am tranh<br>Tự nghĩ phận nghèo nàn<br>Ta không có vật đó.<br>Cha biết lòng con mình<br>Lần lần đã rộng lớn<br>Muốn giao tài vật cho<br>Liền nhóm cả thân tộc<br>Quốc vương các đại thần<br>Hàng sát lợi, cư sĩ<br>Rồi ở trong chúng này<br>Tuyên nói chính con ta<br>Bỏ ta đi nước khác<br>Trải hơn năm mươi năm,<br>Từ gặp con đến nay<br>Đã hai mươi năm rồi<br>Ngày trước ở thành kia<br>Mà mất đứa con này<br>Ta đi tìm khắp nơi<br>Bèn đến ngụ nơi đây<br>Phàm của cải ta có<br>Nhà cửa cùng nhân dân<br>Thảy đều phó cho nó<br>Mặc tình nó tiêu dùng.<br>Người con nhớ xưa nghèo<br>Chí ý rất kém hèn<br>Nay ở nơi cha mình<br>Được quá nhiều châu báu<br>Và cùng với nhà cửa<br>Gồm tất cả tài vật,<br>Lòng rất đỗi vui mừng<br>Được điều chưa từng có.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Hai mươi năm, ông cho gã ra vào coi sóc việc nhà, biết rõ của cải; gã vẫn ở am tranh ngoài cửa, nghĩ mình nghèo không có các vật ấy. Biết lòng con đã rộng lớn, ông nhóm thân tộc, vua quan, tuyên bố đó là con mình và giao phó tất cả; người con nhớ xưa nghèo hèn, nay được quá nhiều của báu, vui mừng chưa từng có.
+
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Đức Phật cũng như thế<br>Biết con ưa Tiểu thừa<br>Nên chưa từng nói rằng<br>Các ngươi sẽ thành Phật<br>Mà chỉ nói chúng con<br>Được có đức vô lậu<br>Trọn nên quả Tiểu thừa<br>Hàng Thanh văn đệ tử<br>Đức Phật bảo chúng con<br>Nói đạo pháp tối thượng<br>Người tu tập pháp này<br>Sẽ được thành Phật quả<br>Chúng con vâng lời Phật<br>Vì các Bồ tát lớn<br>Dùng các món nhân duyên<br>Cùng các món thí dụ<br>Bao nhiêu lời lẽ hay<br>Để nói đạo vô thượng.<br>Các hàng Phật tử thảy<br>Từ nơi con nghe pháp<br>Ngày đêm thường suy gẫm<br>Tinh tấn siêng tu tập.<br>Bấy giờ các Đức Phật<br>Liền thọ ký cho kia:<br>Các ông ở đời sau<br>Sẽ được thành Phật đạo.<br>Pháp mầu rất bí tàng<br>Của tất cả các Phật<br>Chỉ để vì Bồ tát<br>Mà dạy việc thật đó,<br>Nhưng chẳng vì chúng con<br>Nói pháp chân yếu này<br>Như gã cùng tử kia<br>Được gần bên người cha<br>Dầu lãnh biết các vật<br>Nhưng lòng chẳng mong cầu,<br>Chúng con dầu diễn nói<br>Tạng pháp báu của Phật<br>Tự mình không chí nguyện<br>Cũng lại như thế đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật cũng vậy: biết các vị ưa Tiểu thừa nên chưa nói các vị sẽ thành Phật, chỉ nói được vô lậu, thành quả Tiểu thừa. Phật bảo các vị nói đạo tối thượng cho Bồ Tát, các Bồ Tát nghe rồi tinh tấn tu và được chư Phật thọ ký; còn các vị, như gã cùng tử coi sóc của cải mà không mong cầu, dù nói tạng pháp của Phật mà tự mình không chí nguyện.
+
+### Đoạn 20
+
+<div class="kinh"><div class="kinh-head">Đoạn 20 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Chúng con diệt bề trong<br>Tự cho là đã đủ<br>Chỉ xong được việc này<br>Lại không biết việc khác.<br>Chúng con dầu có nghe<br>Pháp tịnh cõi nước Phật<br>Cùng giáo hóa chúng sanh<br>Đều không lòng ưa vui.<br>Như thế là vì sao?<br>Vì tất cả các pháp<br>Thảy đều là không lặng<br>Không sanh cũng không diệt<br>Không lớn cũng không nhỏ<br>Vô lậu và vô vi,<br>Suy nghĩ thế đó rồi<br>Chẳng sanh lòng ưa muốn.<br>Chúng con đã từ lâu<br>Đối với trí huệ Phật<br>Không tham không ưa thích<br>Không lại có chí nguyện,<br>Mà đối với pháp mình<br>Cho đó là rốt ráo.<br>Chúng con từ lâu nay<br>Chuyên tu tập pháp không<br>Được thoát khỏi hoạn nạn<br>Khổ não của ba cõi<br>Trụ trong thân rốt sau<br>Hữu dư y Niết bàn<br>Đức Phật dạy bảo ra<br>Chứng được đạo chẳng luống<br>Thời là đã có thể<br>Báo được ơn của Phật.<br>Chúng con dầu lại vì<br>Các hàng Phật tử thảy<br>Tuyên nói pháp Bồ tát<br>Để cầu chứng Phật đạo<br>Mà mình đối pháp đó<br>Trọn không lòng ham muốn<br>Đấng Đạo sư buông bỏ<br>Vì xem biết lòng con<br>Ban đầu không khuyên gắng<br>Nói những lợi có thực<br>Như ông Trưởng giả giàu<br>Biết con chí kém hèn<br>Bèn dùng sức phương tiện<br>Để hoà phục tâm con<br>Vậy sau mới giao phó<br>Tất cả tài vật báu<br>Đức Phật cũng thế đó<br>Hiện ra việc ít có<br>Biết con ưa Tiểu thừa<br>Bèn dùng sức phương tiện<br>Điều phục tâm của con<br>Rồi mới dạy trí lớn.<br>Chúng con ngày hôm nay<br>Được pháp chưa từng có<br>Chẳng phải chỗ trước mong<br>Mà nay tự nhiên được<br>Như gã cùng tử kia<br>Được vô lượng của báu.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Các vị diệt phiền não bên trong rồi tự cho là đủ; nghe pháp tịnh cõi Phật, giáo hóa chúng sinh không ưa, vì nghĩ các pháp đều không lặng, không sinh không diệt, vô lậu vô vi. Các vị cho Niết bàn hữu dư là rốt ráo, đã báo ơn Phật; dù giảng pháp Bồ Tát cho người mà tự mình không ham. Như trưởng giả dùng phương tiện điều phục tâm con rồi mới giao của, Phật cũng điều phục tâm các vị rồi mới dạy trí lớn; nay các vị không mong mà tự được.
+
+### Đoạn 21
+
+<div class="kinh"><div class="kinh-head">Đoạn 21 - HT. Thích Trí Tịnh dịch, phẩm 4</div><div class="kinh-body">
+<p class="viet">Thế Tôn! Chúng con nay<br>Được đạo và chứng quả<br>Ở nơi pháp vô lậu<br>Được huệ nhãn thanh tịnh<br>Chúng con từ lâu nay<br>Gìn tịnh giới Phật chế<br>Mới ở ngày hôm nay<br>Được hưởng quả báo đó,<br>Trong pháp của pháp vương<br>Lâu tu hành phạm hạnh<br>Ngày nay được vô lậu<br>Quả báo lớn vô thượng<br>Chúng con ngày hôm nay<br>Mới thật là Thanh văn<br>Đem tiếng đạo của Phật<br>Cho tất cả đều nghe<br>Chúng con ngày hôm nay<br>Thật là A la hán<br>Ở nơi các thế gian<br>Trời, người và ma, phạm,<br>Khắp ở trong chúng đó<br>Đáng lãnh của cúng dường<br>Ơn lớn của Thế Tôn<br>Đem việc ít có này<br>Thương xót dạy bảo cho<br>Làm lợi ích chúng con<br>Trải vô lượng ức kiếp<br>Ai có thể đền được.<br>Tay lẫn chân cung cấp<br>Đầu đảnh lễ cung kính<br>Tất cả đều cúng dường<br>Đều không thể đền được.<br>Hoặc dùng đầu đội Phật<br>Hai vai cùng cõng vác<br>Trong kiếp số hằng sa<br>Tận tâm mà cung kính,<br>Lại đem dưng đồ ngon<br>Y phục báu vô lượng<br>Và các thứ đồ nằm<br>Cùng các món thuốc thang<br>Gỗ ngưu đầu chiên đàn<br>Và các vật trân báu<br>Để dựng xây tháp miếu<br>Y báu lót trên đất<br>Như các việc trên đây<br>Đem dùng cúng dường Phật<br>Trải kiếp số hằng sa<br>Cũng không đền đáp được.<br>Các Phật thật ít có<br>Đấng vô lượng vô biên<br>Đến bất khả tư nghì<br>Đủ sức thần thông lớn,<br>Bậc vô lậu vô vi<br>Là vua của các pháp<br>Hay vì kẻ hạ liệt<br>Nhẫn việc cao thượng đó,<br>Hiện lấy tướng phàm phu<br>Tùy cơ nghi dạy nói<br>Các Phật ở nơi pháp<br>Được sức rất tự tại<br>Biết các hàng chúng sanh<br>Có những điều ưa muốn<br>Và chí lực của nó<br>Theo sức nó kham nhiệm<br>Dùng vô lượng thí dụ<br>Mà vì chúng nói pháp<br>Tùy theo các chúng sanh<br>Trồng căn lành đời trước<br>Lại biết đã thành thục<br>Hay là chưa thành thục<br>Suy lường những điều đó<br>Phân biệt biết rõ rồi<br>Ở nơi đạo nhất thừa<br>Tùy cơ nghi nói ba.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 4; trích nguyên văn trọn đoạn</span></div></div>
+
+Nay các vị mới thật là Thanh văn, đem tiếng đạo Phật cho tất cả nghe; thật là A la hán, đáng nhận cúng dường của trời người. Ơn Thế Tôn, dù đội Phật trên đầu, cõng trên vai, cúng dường đủ thứ suốt hằng sa kiếp cũng không đền được. Chư Phật là vua các pháp, vì kẻ hạ liệt mà nhẫn hiện tướng phàm phu, biết ưa muốn, chí lực, căn lành đã thuần thục hay chưa của chúng sinh, nên trên đạo Nhất thừa tùy cơ nghi mà nói ba.
 
 ## Ý nghĩa
 

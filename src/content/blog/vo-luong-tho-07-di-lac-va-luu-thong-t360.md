@@ -20,87 +20,114 @@ index: false
 
 Sau phần năm điều ác (bài 6), Phật bảo A-nan đứng dậy lễ Phật Vô Lượng Thọ; cả hội chúng được thấy cõi An Lạc. Từ đó Di-lặc hỏi tiếp về hai cách sinh. Bản Việt trích là của **Ngài Thích Tuệ Đăng**. Bản dịch có chỗ không khớp số với Hán văn (ví dụ cõi Phật Cam Lộ Vị: Hán "二百五十億", bản Việt ghi "hai trăm năm mươi"), nên các con số trong bài lấy theo Hán văn CBETA.
 
-## Vì sao có thai sinh, hóa sinh
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Thai sinh và hóa sinh - T0360</div><div class="kinh-body">
-<p class="han">佛告慈氏：「若有眾生以疑惑心修諸功德，願生彼國，不了佛智、不思議智、不可稱智、大乘廣智、無等無倫最上勝智，於此諸智疑惑不信；然猶信罪福，修習善本，願生其國。此諸眾生生彼宮殿，壽五百歲，常不見佛、不聞經法、不見菩薩聲聞聖眾，是故於彼國土謂之胎生。若有眾生明信佛智乃至勝智，作諸功德信心迴向，此諸眾生於七寶華中自然化生，加趺而坐，須臾之頃，身相光明，智慧功德如諸菩薩具足成就。</p>
-<p class="han">「復次，慈氏！他方諸大菩薩發心欲見無量壽佛，恭敬供養及諸菩薩聲聞之眾。彼菩薩等命終得生無量壽國，於七寶華中自然化生。彌勒當知，彼化生者智慧勝故。其胎生者皆無智慧，於五百歲中常不見佛、不聞經法、不見菩薩諸聲聞眾，無由供養於佛、不知菩薩法式、不得修習功德，當知此人宿世之時無有智慧，疑惑所致。」</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Ngài Thích Tuệ Đăng), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">- Nếu có chúng sinh tu các công đức, nguyện sinh về cõi kia, nhưng đem lòng ngờ vực thì chẳng rõ được trí của Phật, trí chẳng thể nghĩ bàn, trí chẳng thể ngợi khen, trí đại thặng rộng lớn, trí trên hơn hết, không có trí nào sánh bằng. Ðối với các thứ trí ấy, ngờ vực chẳng tin. Song còn biết tin tội tin phúc, tu tập điều lành, nguyện sinh về cõi Cực Lạc.</p>
 <p class="viet">Những chúng sinh đó khi mệnh chung lại được sinh nơi cung điện kia, thọ năm trăm tuổi, thường chẳng thấy Phật, chẳng nghe kinh Pháp, chẳng thấy Bồ Tát, Thanh Văn, Thánh chúng. Bởi thế, ở cõi nước kia gọi là thai sinh. Nếu có chúng sinh, tin rõ Phật trí cho đến Thắng trí, làm mọi công đức, lòng tin hồi hướng, sẽ được hóa sinh trong hoa thất bảo, ngồi xếp bằng tròn, trong khoảng giây phút, thân tướng trang nghiêm, công đức trí tuệ, đều trọn đủ cả, như các Bồ Tát vậy.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật dạy có chúng sinh tu công đức, nguyện sinh Cực Lạc nhưng còn ngờ vực Phật trí, trí bất khả tư nghị, trí đại thừa, trí vô thượng, dù vẫn tin tội phúc và tu điều lành. Họ sinh trong cung điện, năm trăm năm không thấy Phật, không nghe pháp, không thấy Bồ-tát Thánh chúng, gọi là thai sinh. Người tin rõ Phật trí, làm công đức, hồi hướng thì hóa sinh trong hoa thất bảo, trong chốc lát thân tướng và trí tuệ đủ như các Bồ-tát.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Lại nữa, Từ Thị! Các Ðại Bồ Tát ở phương khác phát tâm muốn được thấy đức Phật Vô Lượng Thọ và các chúng Bồ Tát, Thanh Văn bên nước của Ngài để cung kính cúng dường, thì các Bồ Tát ấy, khi mệnh chung được sinh về cõi Phật Vô Lượng Thọ, tự nhiên hóa sinh, trong hoa thất bảo. Di Lặc nên biết: Bậc hóa sinh thì có trí tuệ rộng lớn. Còn hạng thai sinh thì trí tuệ thấp kém, trong năm trăm năm chẳng được thấy Phật, chẳng nghe kinh Pháp, chẳng thấy Bồ Tát, các chúng Thanh Văn; không được cúng dường chư Phật, chẳng biết phép tắc Bồ Tát, chẳng được tu tập công đức. Hạng người này, bởi đời trước không có trí tuệ, ngờ vực trong lúc tu nhân, nên hậu quả là như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 278a22–b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Điểm then chốt: người "thai sinh" **vẫn làm lành**, vẫn "tin tội tin phúc, tu tập điều lành". Cái thiếu là **trí tuệ và lòng tin sáng rõ**: còn ngờ vực "trí của Phật. Kinh gọi đó là thai" vì như còn ở trong bào thai: có đủ mọi thứ nhưng chưa thấy ánh sáng. Ngược lại, người "tin rõ Phật trí, làm mọi công đức, lòng tin hồi hướng" thì "hóa sinh trong hoa thất bảo".
+Các Đại Bồ-tát phương khác muốn thấy Phật Vô Lượng Thọ để cúng dường thì khi mạng chung đều hóa sinh trong hoa thất bảo, trí tuệ rộng lớn. Hạng thai sinh thì trí tuệ thấp kém, năm trăm năm không thấy Tam Bảo, không được tu công đức, vì đời trước ngờ vực lúc tu nhân.
 
-## Ví dụ cung điện bảy báu
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Ví dụ nhà tù bảy báu của Chuyển Luân Vương - T0360</div><div class="kinh-body">
-<p class="han">佛告彌勒：「譬如轉輪聖王別有宮室，七寶莊飾，張設床帳，懸諸繒幡。若有諸小王子得罪於王，輒內彼宮中，繫以金鎖，供給飲食、衣服、床蓐、華香、伎樂，如轉輪王無所乏少。於意云何？此諸王子寧樂彼處不？」</p>
-<p class="han">對曰：「不也，但種種方便求諸大力欲自勉出。」</p>
-<p class="han">佛告彌勒：「此諸眾生亦復如是。以疑惑佛智生彼宮殿，無有刑罰乃至一念惡事，但於五百歲中不見三寶，不得供養修諸善本。以此為苦，雖有餘樂猶不樂彼處。若此眾生識其本罪，深自悔責求離彼處，即得如意，往詣無量壽佛所恭敬供養，亦得遍至無量無數諸如來所修諸功德。彌勒當知，其有菩薩生疑惑者，為失大利。是故，應當明信諸佛無上智慧。」</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Phật bảo Di Lặc:</p>
 <p class="viet">- Ví như Chuyển Luân Thánh Vương có nhà tù bằng bảy tứ báu, trang hoàng đẹp đẽ, trần thiết giường mùng, treo các dây lọng. Nếu có Thái Tử phạm tội với Vua, liền bị giam vào trong đó, cột bằng khóa vàng, rồi cung cấp cho mọi thứ: cơm nước, áo quần, giường nệm, hoa hương, kỹ nhạc, giống như vua Chuyển Luân, không thiếu thứ gì. Vậy theo ý ông, các vị Thái Tử có thích ở nơi ấy chăng?</p>
 <p class="viet">- Bạch đức thế Tôn! Chắc hẳn không thích. Chỉ muốn tìm đủ mọi cách, cầu mọi thế lực, mong được ra khỏi chốn ấy.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật hỏi Di-lặc: như vua Chuyển Luân có ngục bằng bảy báu, giam thái tử phạm tội, cung cấp đủ mọi thứ; thái tử có thích ở đó chăng. Di-lặc thưa chắc chắn không, chỉ muốn tìm mọi cách ra khỏi.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Phật bảo Di Lặc:</p>
 <p class="viet">- Chúng sinh tu phúc, cũng giống như thế, vì còn ngờ vực trí tuệ của Phật, nên tuy sinh vào cung điện bảy báu, không có hình phạt, không có khổ sở. Nhưng trong năm trăm năm, chẳng thấy Tam Bảo, chẳng được cúng dường, chẳng được tu các nhân lành, nên lấy đó làm khổ. Tuy vui có thừa, nhưng cũng chẳng vui bằng cõi Phật Vô Lượng Thọ. Nếu chúng sinh ấy biết được lỗi mình, ăn năn tự trách, cầu lìa khỏi đấy liền được như ý, dần được đến chỗ cõi Phật Vô Lượng Thọ và vô lượng vô số các cõi Phật khác, cung kính cúng dường và tu mọi công đức. Di Lặc nên biết: Hễ có Bồ Tát nào sinh tâm ngờ vực là mất lợi lớn. Vì thế, nên phải hiểu rõ và tin tưởng vào trí tuệ tuyệt vời của chư Phật.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 278b12–b26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Đây là đoạn đáng nhớ nhất của phần kết. Một nơi **đầy đủ tiện nghi**, "không thiếu thứ gì", mà các vương tử vẫn chỉ mong ra khỏi. Lý do: không thấy Tam Bảo, không được tu nhân lành. Kinh nói thẳng: "lấy đó làm khổ". Cách đọc theo tinh thần tu tâm:
+Phật dạy người tu phúc mà ngờ Phật trí cũng vậy: sinh trong cung điện bảy báu không có hình phạt, nhưng năm trăm năm không thấy Tam Bảo, không được cúng dường tu nhân lành nên lấy đó làm khổ. Nếu biết lỗi mình, ăn năn cầu ra thì được như ý, đến cõi Phật cúng dường tu công đức. Bồ-tát sinh tâm ngờ vực là mất lợi lớn, nên phải tin hiểu trí tuệ chư Phật.
 
-- **Hạnh phúc không đo bằng tiện nghi.** Một đời sống đủ ăn đủ mặc mà không có chỗ cho học hỏi, cho điều thiện, vẫn là cung điện có khóa vàng.
-- **Lối ra nằm ở chính mình.** Kinh nói người ấy "biết được lỗi mình, ăn năn tự trách, cầu lìa khỏi đấy liền được như ý". Không ai mở khóa thay; nhận ra mới là chìa khóa.
-- Hình ảnh cung điện, hoa sen, năm trăm năm là ngôn ngữ biểu tượng của kinh, để nói về **trạng thái của tâm**: còn ngờ vực thì còn bị che.
+### Đoạn 5
 
-## Bồ-tát mười phương cùng về
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Bồ Tát Di Lạc bạch Phật rằng:</p>
+<p class="viet">- Bạch Ðức Thế Tôn! Ở thế giới Sa Bà có được bao nhiêu vị Bất Thoái Bồ Tát, sinh về cõi Phật Vô Lượng Thọ?</p>
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Ở thế giới này có sáu mươi bảy ức vị Bất Thoái Bồ Tát vãng sinh sang cõi nước ấy. Mỗi một vị Bồ Tát đã từng cúng dường vô số chư Phật, gần bằng sự cúng dường của Di Lặc vậy. Còn các tiểu hạnh Bồ Tát và người tu tập công đức còn ít thì số vãng sinh chẳng thể kể xiết.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Kinh kể tên mười bốn cõi Phật có Bồ-tát vãng sinh (Viễn Chiếu, Bảo Tạng, Vô Lượng Âm, Cam Lộ Vị...) rồi Phật nói: "nếu nói rộng ra thì suốt đêm ngày, trong cả một kiếp, cũng không thể hết được". Ý chính: An Lạc là chỗ hội tụ của người cầu đạo khắp nơi, không riêng một xứ.
+Di-lặc hỏi ở cõi Sa-bà có bao nhiêu Bồ-tát Bất Thoái sinh về cõi ấy. Phật đáp có sáu mươi bảy ức vị, mỗi vị đã cúng dường vô số chư Phật gần bằng Di-lặc; còn Bồ-tát tiểu hạnh và người tu ít công đức vãng sinh thì không kể xiết.
 
-## Lời phó chúc Di-lặc
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Nghe kinh, vui mừng tin ưa, theo lời dạy mà tu hành - T0360</div><div class="kinh-body">
-<p class="han">佛語彌勒：「其有得聞彼佛名號，歡喜踊躍，乃至一念，當知此人為得大利，則是具足無上功德。是故，彌勒！設有大火充滿三千大千世界，要當過此。聞是經法，歡喜信樂，受持讀誦，如說修行。所以者何？多有菩薩欲聞此經而不能得。若有眾生聞此經者，於無上道終不退轉，是故應當專心信受持誦說行。吾今為諸眾生說此經法，令見無量壽佛及其國土一切所有，所當為者皆可求之，無得以我滅度之後復生疑惑。當來之世經道滅盡，我以慈悲哀愍特留此經止住百歲，其有眾生值斯經者，隨意所願皆可得度。」</p>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Chẳng những ở cõi ta, mà các cõi Phật phương khác cũng đều có các Bồ Tát vãng sinh sang cõi Cực Lạc.</p>
+<p class="viet">Một là cõi Phật Viễn Chiếu, cõi ấy có một trăm tám mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Hai là cõi Phật Bảo Tạng, cõi ấy có chín mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Ba là cõi Phật Vô Lượng Âm, cõi ấy có hai trăm hai mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Bốn là cõi Phật Cam Lộ Vị, cõi ấy có hai trăm năm mươi Bồ Tát, đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Năm là cõi Phật Long Thắng, cõi ấy có mười bốn ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Sáu là cõi Phật Thắng Lực, cõi ấy có một vạn bốn ngàn Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Bảy là cõi Phật Sư Tử, cõi ấy có năm trăm Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Tám là cõi Phật Ly Cấu Quang, cõi ấy có tám mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Chín là cõi Phật Ðức Thủ, cõi ấy có sáu mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười là cõi Phật Diệu Ðức Sơn, cõi ấy có sáu mươi ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười một là cõi Phật Nhân Vương, cõi ấy có mười ức Bồ Tát đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười hai là cõi Phật Vô Thượng Hoa, cõi ấy có vô số các bậc Bất Thoái Bồ Tát, trí tuệ dũng mãnh, đã từng cúng dường vô số chư Phật, Chỉ trong bảy ngày mà thu nhiếp được các pháp kiên cố của các Ðại Sĩ đã từng tu tập trăm ngàn ức kiếp. Các Bồ Tát ấy đã được vãng sinh sang cõi nước ấy.</p>
+<p class="viet">Mười ba là cõi Phật Vô Úy, cõi ấy có bảy trăm chín mươi ức Ðại Bồ Tát, còn Tiểu Bồ Tát và các Tỉ Khưu chẳng thể kể xiết, đã được vãng sinh sang cõi nước ấy.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Không chỉ cõi này, các cõi Phật phương khác cũng có Bồ-tát vãng sinh: Phật kể mười ba cõi từ Viễn Chiếu, Bảo Tạng, Vô Lượng Âm đến Vô Thượng Hoa và Vô Úy, mỗi cõi số ức Bồ-tát vãng sinh. Cõi Vô Thượng Hoa có vô số Bồ-tát Bất Thoái trí tuệ dũng mãnh, chỉ trong bảy ngày thu nhiếp được các pháp kiên cố mà Đại sĩ tu trăm ngàn ức kiếp.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Phật bảo Di Lặc:</p>
+<p class="viet">- Chẳng những chỉ có các vị Bồ Tát trong mười bốn cõi Phật ấy được vãng sinh, mà còn rất nhiều Bồ Tát ở mười phương thế giới cõi Phật, số được vãng sinh, cũng nhiều như vậy. Nay ta chỉ nói lược danh hiệu chư Phật mười phương và các Bồ Tát, Tỉ Khưu được sinh sang cõi ấy. Nếu nói rộng ra thì suốt đêm ngày, trong cả một kiếp, cũng không thể hết được.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Phật bảo Di-lặc: Bồ-tát mười phương vãng sinh cũng nhiều như thế; nay chỉ lược nói, nếu nói rộng thì suốt một kiếp cũng không hết.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Phật bảo Di Lặc:</p>
 <p class="viet">- Nếu có người được nghe danh hiệu của Ðức Phật Vô Lượng Thọ sinh tâm vui mừng chỉ trong một niệm, cũng biết người ấy, được lợi ích lớn, công đức tròn đầy.</p>
 <p class="viet">Này Di Lặc! Nếu có lửa dữ, đầy khắp ba ngàn Ðại Thiên thế giới, gắng sức vượt qua, được nghe Kinh này, vui mừng tin ưa, chịu giữ đọc tụng, theo như Phật dạy mà tu hành thì được lợi ích không thể kể xiết.</p>
 <p class="viet">Vì sao vậy? Vì có nhiều Bồ Tát muốn được nghe kinh này. Nếu lại có người, được nghe kinh này thì đạo Vô Thượng quyết không lui chuyển. Do đó, nên phải chuyên tâm tin chịu, trì tụng, khiến được thấy Phật Vô Lượng Thọ và tất cả cảnh vật kỳ diệu ở cõi nước Cực Lạc.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Người nghe danh hiệu Phật Vô Lượng Thọ mà vui mừng dù một niệm là được lợi ích lớn, công đức tròn đầy. Dù lửa dữ đầy ba ngàn đại thiên thế giới cũng nên vượt qua để nghe kinh này, tin ưa, đọc tụng, y lời dạy tu hành. Người được nghe kinh này thì đạo Vô thượng quyết không thối chuyển, nên phải chuyên tâm tin chịu trì tụng.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Nay Như Lai vì chúng sinh mà nói kinh này, nếu làm điều gì, trước nên cầu thỉnh và thực hành ngay. Ðừng để khi ta diệt độ rồi, lại sinh tâm ngờ vực. Như Lai đem lòng từ bi thương xót nói cho ông rõ: Về đời mạt pháp, kinh giáo diệt hết, chỉ còn riêng kinh này trụ lại một trăm năm, nếu có người nào gặp được kinh này, tùy theo ý nguyện, đều được độ thoát.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 279a01–a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Hai chi tiết cần đọc kỹ:
+Như Lai dặn có điều gì nên hỏi ngay, đừng để sau khi Ngài diệt độ lại sinh nghi. Vì lòng từ bi, Ngài nói đời mạt pháp kinh giáo diệt hết, riêng kinh này còn trụ lại một trăm năm, ai gặp được thì tùy nguyện đều được độ thoát.
 
-- **"Dù lửa dữ đầy khắp ba ngàn đại thiên thế giới, cũng gắng vượt qua"** là cách nói cường điệu của kinh để nhấn mạnh giá trị của việc nghe pháp, không phải một lời thách liều mạng. Kèm theo luôn là "theo như Phật dạy mà tu hành".
-- **"Kinh này trụ lại một trăm năm"** khi kinh giáo khác đã mất: đây là lời khích lệ quý trọng giáo pháp. Kinh đặt điều kiện "tùy theo ý nguyện" của người gặp kinh, tức là vẫn phải tự mình phát nguyện, tự mình tu.
+### Đoạn 10
 
-## Cái khó trong các cái khó
-
-<div class="kinh"><div class="kinh-head">Khó trong các điều khó - T0360</div><div class="kinh-body">
-<p class="han">佛語彌勒：「如來興世難值難見、諸佛經道難得難聞；菩薩勝法諸波羅蜜得聞亦難；遇善知識、聞法能行此亦為難；若聞斯經信樂受持，難中之難無過此難。是故我法，如是作、如是說、如是教，應當信順，如法修行。」</p>
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Phật bảo Di Lặc:</p>
 <p class="viet">- Như Lai ra đời, khó gặp khó thấy, kinh giáo của Phật khó được khó nghe, thắng pháp của Bồ Tát, các pháp Ba La Mật, cũng khó được nghe; gặp bậc thiện tri thức, được nghe pháp mà tu hành cũng lại là rất khó. Nếu người nghe Kinh này mà tín tâm chịu giữ thì lại càng khó, chẳng gì khó hơn. Vì thế, pháp của Như Lai, làm như vậy, nói như vậy, dạy như vậy, phải tin theo, đúng pháp mà tu hành.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 279a14–a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_002" target="_blank" rel="noopener">CBETA T0360_002</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmkcpdl_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Kinh xếp thành một bậc thang: Như Lai ra đời khó gặp; kinh giáo khó nghe; các pháp Ba-la-mật khó nghe; gặp thiện tri thức, nghe pháp mà làm được cũng khó; nghe kinh mà tin nhận thì "khó trong các điều khó". Câu chốt: "làm như vậy, nói như vậy, dạy như vậy, phải tin theo, đúng pháp mà tu hành".
-
-## Đặt cạnh SN 56.48: con rùa mù
-
-Kinh Tương Ưng có một ví dụ cùng tinh thần "khó gặp":
-
-<div class="kinh"><div class="kinh-head">Con rùa mù trăm năm mới nổi lên một lần - SN56.48 1.1–2.4</div><div class="kinh-body">
-<p class="pali">“Seyyathāpi, bhikkhave, ayaṁ mahāpathavī ekodakā assa. Tatra puriso ekacchiggaḷaṁ yugaṁ pakkhipeyya. Tamenaṁ puratthimo vāto pacchimena saṁhareyya, pacchimo vāto puratthimena saṁhareyya, uttaro vāto dakkhiṇena saṁhareyya, dakkhiṇo vāto uttarena saṁhareyya. Tatrassa kāṇo kacchapo. So vassasatassa vassasatassa accayena sakiṁ sakiṁ ummujjeyya. Taṁ kiṁ maññatha, bhikkhave, api nu kho kāṇo kacchapo vassasatassa vassasatassa accayena sakiṁ sakiṁ ummujjanto amusmiṁ ekacchiggaḷe yuge gīvaṁ paveseyyā”ti? “Adhiccamidaṁ, bhante, yaṁ so kāṇo kacchapo vassasatassa vassasatassa accayena sakiṁ sakiṁ ummujjanto amusmiṁ ekacchiggaḷe yuge gīvaṁ paveseyyā”ti. “Evaṁ adhiccamidaṁ, bhikkhave, yaṁ manussattaṁ labhati. Evaṁ adhiccamidaṁ, bhikkhave, yaṁ tathāgato loke uppajjati arahaṁ sammāsambuddho. Evaṁ adhiccamidaṁ, bhikkhave, yaṁ tathāgatappavedito dhammavinayo loke dibbati. Tassidaṁ, bhikkhave, manussattaṁ laddhaṁ, tathāgato loke uppanno arahaṁ sammāsambuddho, tathāgatappavedito ca dhammavinayo loke dibbati.</p>
-<p class="viet">—Ví như, này các Tỷ-kheo, quả đất lớn này chỉ toàn một bãi nước và một người đến ném xuống đấy một khúc cây có một lỗ hổng. Rồi gió phương Ðông thổi nó trôi về phương Tây; gió phương Tây thổi nó trôi về phương Ðông; gió phương Bắc thổi nó trôi về phương Nam; gió phương Nam thổi nó trôi về phương Bắc. Tại đấy, một con rùa mù cứ mỗi trăm năm nổi lên một lần.</p>
-<p class="viet">Các Ông nghĩ thế nào, này các Tỷ-kheo, con rùa mù ấy sau mỗi trăm năm nổi lên một lần, có thể chui cổ vào trong khúc cây có một lỗ hổng không?</p>
-<p class="viet">—Thật khó được vậy, bạch Thế Tôn, con rùa mù ấy, sau mỗi trăm năm nổi lên một lần, có thể chui cổ vào trong khúc cây có một lỗ hổng ấy!</p>
-<p class="viet">—Thật khó được vậy, này các Tỷ-kheo, là được làm người! Thật khó được vậy, này các Tỷ-kheo, là Như Lai xuất hiện ở đời, bậc A-la-hán, Chánh Ðẳng Giác! Thật khó được vậy, này các Tỷ-kheo, là Pháp và Luật này do Như Lai thuyết giảng chiếu sáng trên đời.</p>
-<p class="viet">Nhưng nay, này các Tỷ-kheo, các Ông đã được làm người, và Như Lai xuất hiện ở đời, bậc A-la-hán, Chánh đẳng Chánh giác. Và Pháp và Luật được Như Lai thuyết giảng chói sáng ở đời.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn56.48/pli/ms" target="_blank" rel="noopener">sn56.48:1.1–2.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn56.48/vi/minh_chau" target="_blank" rel="noopener">sn56.48/vi/minh_chau</a>)</span>
-</div></div>
-
-So hai kinh:
-
-- **Giống nhau:** cả hai nói được làm người, gặp Phật ra đời, gặp giáo pháp là điều **hiếm có**, và từ đó khuyên đừng bỏ phí.
-- **Khác nhau:** SN 56.48 kết bằng lời khuyên nỗ lực thấy bốn sự thật (khổ, nguyên nhân khổ, sự chấm dứt khổ, con đường). Kinh Vô Lượng Thọ kết bằng lời khuyên tin nhận và "như lời dạy mà tu hành" trong khung Tịnh độ.
-- Đặt cạnh nhau, hai kinh cùng nói một điều: sự hiếm có của cơ hội tu học là lý do để **bắt tay làm ngay**, không phải để tự hào.
+Phật bảo Di-lặc: Như Lai ra đời khó gặp, kinh giáo khó nghe, pháp Ba-la-mật khó nghe, gặp thiện tri thức nghe pháp tu hành cũng khó; nghe kinh này mà tin giữ lại càng khó hơn hết. Vì thế phải tin theo pháp Như Lai đã làm, đã nói, đã dạy, đúng pháp mà tu hành.
 
 ## Ý nghĩa
 

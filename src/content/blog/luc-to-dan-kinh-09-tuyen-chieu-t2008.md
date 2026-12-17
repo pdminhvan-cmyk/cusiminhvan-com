@@ -20,41 +20,70 @@ index: false
 
 Phẩm thứ chín ghi chiếu chỉ mời Lục Tổ và cuộc vấn đáp với sứ giả Tiết Giản. Bài này chỉ trích chính văn bản Hán và bản dịch của **HT. Thích Thanh Từ**, không trích lời chú của người dịch (như phần ghi năm theo Tây lịch). Vì cả cuộc vấn đáp nằm trong một đoạn Hán dài, bài trích từng phần nhỏ. Phiên âm Hán Việt trong khối trích do máy sinh, chỉ để tham khảo.
 
-## Đạo do tâm ngộ, há tại ngồi
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phẩm Tuyên Chiếu: đáp về ngồi thiền - T2008</div><div class="kinh-body">
-<p class="han">師曰：「道由心悟，豈在坐也。經云：『若言如來若坐若臥，是行邪道。』何故？無所從來，亦無所去。無生無滅，是如來清淨禪。諸法空寂，是如來清淨坐。究竟無證，豈況坐耶。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sư viết: “Đạo do tâm ngộ, khải tại tọa dã. Kinh vân: ‘Nhược ngôn Như Lai nhược tọa nhược ngoạ, thị hành tà đạo.’ Hà cố? Vô sở tòng lai, diệc vô sở khứ. Vô sanh vô diệt, thị Như Lai thanh tịnh thiền. Chư pháp không tịch, thị Như Lai thanh tịnh tọa. Cứu cánh vô chứng, khải huống tọa da.”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
+<p class="viet">PHẨM THỨ CHÍN: TUYÊN CHIẾU</p>
+<p class="viet">Niên hiệu Thần Long năm đầu (705 TL) vào ngày rằm tháng giêng vua Trung Tông và Tắc Thiên ban chiếu rằng: “Trẫm thỉnh hai sư An và Tú vào trong cung cúng dường, mỗi khi rảnh việc thì nghiên cứu về nhất thừa, hai Sư đều nhường rằng: Phương Nam có Huệ Năng Thiền sư được mật trao pháp y của Đại sư Hoằng Nhẫn, được truyền Phật tâm ấn, nên thỉnh người đến thưa hỏi. Nay sai Nội thị Tiết Giản mang chiếu nghinh thỉnh, mong Thầy từ niệm, chóng đến Kinh đô.” Tổ dâng biểu từ bệnh, nguyện trọn đời ở nơi rừng núi. Tiết Giản thưa: “Ở Kinh thành, các Thiền đức đều nói rằng: Muốn được hội đạo ắt phải tọa thiền tập định, nếu chẳng nhân nơi thiền định mà được giải thoát là chưa từng có vậy, chưa biết Thầy nói pháp như thế nào?”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Năm Thần Long thứ nhất (705), vua Trung Tông và Tắc Thiên ban chiếu: hai thiền sư An và Tú được thỉnh vào cung đều nhường rằng ở phương Nam có Thiền sư Huệ Năng được Ngũ Tổ Hoằng Nhẫn mật truyền y pháp và tâm ấn; nên sai Nội thị Tiết Giản mang chiếu thỉnh Lục Tổ về kinh. Tổ dâng biểu từ vì bệnh, nguyện trọn đời ở rừng núi. Tiết Giản thưa rằng các Thiền đức ở kinh thành cho rằng muốn hội đạo phải tọa thiền tập định, chưa từng có ai không nhân thiền định mà được giải thoát.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
 <p class="viet">Tổ bảo: “Đạo do tâm mà ngộ, há tại ngồi sao? Kinh nói: Nếu nói Như Lai hoặc ngồi hoặc nằm, ấy là người hành đạo tà. Vì cớ sao? Không từ đâu lại cũng không có chỗ đi, không sanh không diệt, ấy là Như Lai thanh tịnh thiền, các pháp rỗng lặng ấy là Như Lai thanh tịnh tọa, cứu kính không chứng, há lại có ngồi ư?”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c13–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
 
-## Sáng và tối
+Tổ đáp: đạo do tâm mà ngộ, đâu tại ngồi. Ngài dẫn kinh: ai nói Như Lai ngồi hay nằm là người hành đạo tà; không từ đâu đến, không đi về đâu, không sinh không diệt là thiền thanh tịnh của Như Lai, các pháp rỗng lặng là tọa thanh tịnh của Như Lai; rốt ráo còn không có chứng, huống là có ngồi.
 
-<div class="kinh"><div class="kinh-head">Phẩm Tuyên Chiếu: đạo không có sáng tối - T2008</div><div class="kinh-body">
-<p class="han">師云：「道無明暗，明暗是代謝之義。明明無盡，亦是有盡，相待立名故。《淨名經》云：『法無有比，無相待故。』」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sư vân: “Đạo vô minh ám, minh ám thị đại tạ chi nghĩa. Minh minh vô tận, diệc thị hữu tận, tương đãi lập danh cố. 《 tịnh danh kinh 》 vân: ‘Pháp vô hữu tỷ, vô tướng đãi cố.’”</p>
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
+<p class="viet">Tiết Giản thưa: “Đệ tử trở về kinh, Chúa thượng ắt hỏi, cúi mong Thầy từ bi chỉ bày tâm yếu, để tâu lại hai cung và những người học đạo ở kinh thành, ví như một ngọn đèn mồi trăm ngàn ngọn đèn, chỗ tối đều được sáng, sáng mãi không cùng.”</p>
 <p class="viet">Tổ bảo: “Đạo không có sáng tối, sáng tối ấy là nghĩa thay nhau, sáng mãi không cùng cũng là có ngày hết, vì đối đãi mà lập tên. Kinh Tịnh Danh nói: Pháp không có so sánh vì không có đối đãi.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c13–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
 
-## Phiền não tức Bồ-đề
+Tiết Giản xin Tổ chỉ tâm yếu để tâu lại hai cung và người học đạo ở kinh thành, như một ngọn đèn mồi trăm nghìn ngọn đèn, sáng mãi không cùng. Tổ bảo đạo không có sáng tối; sáng tối là nghĩa thay nhau, "sáng mãi không cùng" cũng là có lúc hết, vì đối đãi mà lập tên. Ngài dẫn kinh Tịnh Danh: pháp không có so sánh vì không có đối đãi.
 
-<div class="kinh"><div class="kinh-head">Phẩm Tuyên Chiếu: hỏi và đáp về trí tuệ, phiền não - T2008</div><div class="kinh-body">
-<p class="han">簡曰：「明喻智慧，暗喻煩惱。修道之人，倘不以智慧照破煩惱，無始生死憑何出離？」師曰：「煩惱即是菩提，無二無別。若以智慧照破煩惱者，此是二乘見解。羊鹿等機，上智大根，悉不如是。」</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
 <p class="viet">Tiết Giản thưa: “Sáng dụ cho trí tuệ, tối dụ cho phiền não, người tu đạo như chẳng dùng trí tuệ chiếu phá phiền não thì cái sanh tử từ vô thủy nương vào đâu mà ra khỏi.”</p>
 <p class="viet">Tổ bảo: “Phiền não tức là Bồ-đề, không hai, không khác, nếu dùng trí tuệ chiếu phá phiền não, đây là kiến giải của hàng Nhị thừa, căn cơ xe nai xe dê, còn những bậc thượng trí đại căn, ắt không như thế.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c13–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
 
-## Minh và vô minh không hai
+Tiết Giản cho rằng sáng dụ trí tuệ, tối dụ phiền não; không dùng trí tuệ chiếu phá phiền não thì làm sao ra khỏi sinh tử. Tổ đáp: phiền não tức là Bồ đề, không hai không khác; dùng trí tuệ chiếu phá phiền não là kiến giải Nhị thừa, căn cơ xe nai xe dê, bậc thượng trí đại căn không như vậy.
 
-<div class="kinh"><div class="kinh-head">Phẩm Tuyên Chiếu: kiến giải Đại thừa - T2008</div><div class="kinh-body">
-<p class="han">師曰：「明與無明，凡夫見二；智者了達，其性無二。無二之性，即是實性。實性者，處凡愚而不減，在賢聖而不增，住煩惱而不亂，居禪定而不寂。不斷不常，不來不去，不在中間及其內外，不生不滅，性相如如，常住不遷，名之曰道。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sư viết: “Minh dữ vô minh, phàm phu kiến nhị; trí giả liễu đạt, kỳ tính vô nhị. Vô nhị chi tính, tức thị thực tính. Thực tính giả, xử phàm ngu nhi bất giảm, tại hiền thánh nhi bất tăng, trú phiền não nhi bất loạn, cư thiền định nhi bất tịch. Bất đoạn bất thường, bất lai bất khứ, bất tại trung gian cập kỳ nội ngoại, bất sanh bất diệt, tính tương như như, thường trú bất thiên, danh chi viết đạo.”</p>
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
+<p class="viet">Tiết Giản thưa: “Thế nào là kiến giải Đại thừa?”</p>
 <p class="viet">Tổ đáp: “Minh cùng với vô minh, phàm phu thấy hai, người trí rõ suốt tánh nó không hai, tánh không hai tức là thật tánh; thật tánh ở phàm ngu mà chẳng giảm, ở Hiền Thánh mà chẳng tăng, trụ trong phiền não mà không loạn, ở trong thiền định mà chẳng lặng lẽ, chẳng đoạn chẳng thường, chẳng đến chẳng đi, chẳng ở khoảng giữa và trong ngoài, không sanh không diệt, tánh tướng như như, thường trụ chẳng đổi gọi đó là đạo.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c13–a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>; trích một phần đoạn) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Tiết Giản hỏi kiến giải Đại thừa. Tổ đáp: phàm phu thấy minh và vô minh là hai, người trí rõ tánh nó không hai; tánh không hai là thật tánh. Thật tánh ở phàm không giảm, ở thánh không tăng, ở phiền não không loạn, ở thiền định không lặng, chẳng đoạn chẳng thường, chẳng đến chẳng đi, không ở giữa hay trong ngoài, không sinh không diệt, tánh tướng như như, thường trụ không đổi; đó gọi là đạo.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
+<p class="viet">Tiết Giản thưa: “Thầy nói chẳng sanh chẳng diệt đâu khác với ngoại đạo ?”</p>
+<p class="viet">Tổ bảo: “Ngoại đạo nói chẳng sanh chẳng diệt là đem cái diệt để dừng cái sanh, lấy cái sanh để bày cái diệt, diệt vẫn chẳng diệt, sanh nói không sanh. Ta nói chẳng sanh chẳng diệt là vốn tự không sanh, nay cũng chẳng diệt, cho nên không đồng với ngoại đạo. Nếu ông muốn biết tâm yếu, chỉ tất cả thiện ác trọn chớ suy nghĩ, tự nhiên được vào tâm thể thanh tịnh, lặng lẽ thường tịch, diệu dụng hằng sa.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Tiết Giản hỏi "chẳng sinh chẳng diệt" khác gì ngoại đạo. Tổ đáp: ngoại đạo lấy diệt để dừng sinh, lấy sinh để bày diệt, nên diệt vẫn không diệt, sinh mà nói không sinh; còn Ngài nói vốn tự không sinh, nay cũng không diệt. Muốn biết tâm yếu, chỉ cần tất cả thiện ác đều chớ nghĩ đến, tự nhiên vào được tâm thể thanh tịnh, lặng lẽ thường tịch, diệu dụng như hằng sa.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Thanh Từ, phẩm thứ 9</div><div class="kinh-body">
+<p class="viet">Tiết Giản nhờ chỉ dạy, hoát nhiên đại ngộ, lễ từ trở về cung dâng biểu tâu lên những lời của Tổ. Ngày mùng ba tháng chín năm ấy có chiếu tưởng dụ Sư rằng: “Thầy từ vì già bệnh, vì trẫm mà tu hành, làm phước điền cho đất nước. Thầy cũng như ngài Tịnh Danh giả bệnh nơi thành Tì-da để xiển dương Đại thừa, truyền tâm chư Phật, nói pháp bất nhị. Tiết Giản truyền lại lời Thầy chỉ dạy tri kiến Như Lai, trẫm chứa được nhiều công đức lành, gieo được hạt giống lành đời trước, mới gặp Thầy ra đời, đốn ngộ pháp thượng thừa, cảm ân đức Thầy, đầu đội không thôi, cùng dâng chiếc Ma Nạp ca-sa và bát thủy tinh, sắc cho Thứ sử Thiều Châu sửa sang lại chùa và ban hiệu chùa cũ Thầy ở là chùa Quốc Ân.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 9; trích nguyên văn trọn đoạn</span></div></div>
+
+Tiết Giản nhờ lời dạy mà hoát nhiên đại ngộ, lễ từ về tâu lại. Ngày mùng ba tháng chín năm ấy có chiếu khen Tổ: Ngài vì già bệnh mà ở lại tu hành làm phước điền cho nước, như ngài Tịnh Danh giả bệnh ở thành Tỳ Da để xiển dương Đại thừa, nói pháp bất nhị; vua cảm ân đức, dâng ca sa Ma Nạp và bát thủy tinh, sắc Thứ sử Thiều Châu sửa chùa và ban hiệu chùa cũ của Tổ là chùa Quốc Ân.
 
 ## Ý nghĩa
 

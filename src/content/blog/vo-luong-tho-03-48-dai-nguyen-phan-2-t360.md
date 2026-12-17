@@ -22,153 +22,107 @@ Nửa đầu 48 nguyện tập trung vào người sinh về cõi An Lạc và v
 
 Bản Việt trích là của **Ngài Thích Tuệ Đăng**, đánh số nguyện theo bản Việt. Bài kệ Trùng Tụng được bản Việt dịch thành thơ năm chữ và gộp vào một đoạn; bài trích Hán văn bài kệ và tóm ý, người đọc có thể xem trọn bản Việt ở nguồn cuối bài.
 
-## Trí tuệ và biện tài của Bồ-tát (nguyện 25–30)
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Nguyện 25–30: nhất thiết trí, thân kim cang, muôn vật, cây đạo tràng, biện tài - T0360</div><div class="kinh-body">
-<p class="han">「『設我得佛，國中菩薩不能演說一切智者，不取正覺。</p>
-<p class="han">「『設我得佛，國中菩薩不得金剛那羅延身者，不取正覺。</p>
-<p class="han">「『設我得佛，國中人、天、一切萬物嚴淨光麗，形色殊特，窮微極妙，無能稱量。其諸眾生乃至逮得天眼，有能明了辨其名數者，不取正覺。</p>
-<p class="han">「『設我得佛，國中菩薩乃至少功德者，不能知見其道場樹無量光色高四百萬里者，不取正覺。</p>
-<p class="han">「『設我得佛，國中菩薩若受讀經法，諷誦持說而不得辯才智慧者，不取正覺。</p>
-<p class="han">「『設我得佛，國中菩薩智慧辯才若可限量者，不取正覺。</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (Ngài Thích Tuệ Đăng), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ hai mươi lăm: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con không diễn thuyết được Nhất Thiết Trí thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ hai mươi sáu: Nếu con được thành Phật, các Bồ Tát trong cõi nước con không được thân Kim Cương Na La Diên thì con chẳng trụ ở ngôi Chính Giác.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Phần này nhắc lại nguyện thứ hai mươi lăm và hai mươi sáu: Bồ-tát trong cõi nước diễn thuyết được Nhất Thiết Trí và được thân Kim Cương Na-la-diên.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ hai mươi bảy: Nếu con được thành Phật mà Trời, Người trong cõi nước cùng tất cả muôn vật không có hình sắc tốt đẹp, không thể tính lường, và hết thảy chúng sinh cho đến bậc đã được phép Thiên Nhãn mà không nói được rõ ràng danh số thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ hai mươi tám: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con, cho đến kẻ có ít công đức nhất không thấy được ánh sáng muôn mầu của cây Bồ Ðề cao bốn trăm vạn do tuần thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ hai mươi chín: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con thụ trì, đọc tụng, giảng thuyết kinh pháp, mà không được trí tuệ biện tài thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ ba mươi: Nếu con được thành Phật mà trí tuệ biện tài của các Bồ Tát trong cõi nước con còn có hạn lượng thì con chẳng trụ ở ngôi Chính Giác.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 268b21–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Ba trong sáu nguyện này (25, 29, 30) nói về **khả năng hiểu và giảng pháp**: Bồ-tát trong cõi ấy thọ trì, đọc tụng, giảng kinh thì được trí tuệ biện tài, và biện tài ấy không có giới hạn. Kinh đặt việc học và giảng giải vào trung tâm của cõi lý tưởng.
+Nguyện hai mươi bảy là muôn vật trong cõi nước hình sắc tốt đẹp không thể tính lường, người có Thiên nhãn cũng không nói được danh số. Nguyện hai mươi tám là Bồ-tát dù ít công đức nhất cũng thấy ánh sáng cây Bồ-đề cao bốn trăm vạn do-tuần. Nguyện hai mươi chín và ba mươi là Bồ-tát thọ trì giảng thuyết kinh pháp được trí tuệ biện tài, và biện tài ấy không có hạn lượng.
 
-Nguyện 26 nhắc đến "thân Kim Cương Na-la-diên" (<span class="han">金剛那羅延身</span>). Na-la-diên (*Nārāyaṇa*) là tên một vị thần sức mạnh trong văn hóa Ấn Độ; kinh mượn hình ảnh ấy để nói về một thân thể vững chắc, đủ sức theo đuổi việc tu tập lâu dài. Đây là ẩn dụ văn hóa, không phải lời dạy về thần linh.
+### Đoạn 3
 
-## Cõi nước như gương, hương thơm khiến người tu tập (nguyện 31–34)
-
-<div class="kinh"><div class="kinh-head">Nguyện 31–34: cõi nước soi thấy mười phương; hương thơm; ánh sáng làm thân tâm nhu hòa; vô sinh pháp nhẫn - T0360</div><div class="kinh-body">
-<p class="han">「『設我得佛，國土清淨，皆悉照見十方一切無量無數不可思議諸佛世界，猶如明鏡覩其面像；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，自地以上至于虛空，宮殿、樓觀、池流、華樹——國土所有一切萬物——皆以無量雜寶百千種香而共合成，嚴飾奇妙超諸人天，其香普薰十方世界，菩薩聞者皆修佛行；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，十方無量不可思議諸佛世界眾生之類，蒙我光明觸其體者，身心柔軟超過人天；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，十方無量不可思議諸佛世界眾生之類，聞我名字不得菩薩無生法忍、諸深總持者，不取正覺。</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ ba mươi mốt: Nếu con được thành Phật thì cõi nước con thanh tịnh, soi thấy tất cả vô lượng, vô số thế giới chư Phật ở mười phương không thể nghĩ bàn, như tấm gương sáng thấy được hình dạng mặt mày của mình. Nếu không được như vậy thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ ba mươi hai: Nếu con được thành Phật, trong cõi nước con, từ mặt đất đến hư không, cung điện, lâu đài, hồ ao, cây cỏ và muôn hoa đều được tạo nên bằng vô lượng của báu hòa lẫn với ngàn thứ hương thơm. Tất cả đều xinh đẹp lạ lùng hơn cả cõi Trời và cõi Người. Hương thơm của muôn vật tỏa ra ngào ngạt khắp mười phương thế giới. Bồ Tát ở các nơi ngửi hương thơm ấy đều tu theo hạnh của Phật. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ ba mươi ba: Nếu con được thành Phật, chúng sinh trong vô lượng thế giới chư Phật mười phương không thể nghĩ bàn, đều nhờ ánh quang minh của con chạm đến thân họ, khiến thân được nhẹ nhàng hơn cả Trời và Người. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
+
+Nguyện ba mươi mốt là cõi nước thanh tịnh soi thấy mười phương thế giới chư Phật như gương sáng soi mặt. Nguyện ba mươi hai là mọi vật từ đất đến hư không đều do vô lượng báu và ngàn thứ hương tạo nên, hương tỏa khắp mười phương khiến Bồ-tát các nơi tu theo hạnh Phật. Nguyện ba mươi ba là chúng sinh mười phương được quang minh của Ngài chạm đến thân thì thân nhẹ nhàng hơn trời người.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ ba mươi bốn: Nếu con được thành Phật mà chúng sinh trong vô lượng thế giới chư Phật mười phương không thể nghĩ bàn, nghe danh hiệu của con mà không được pháp Vô Sinh Pháp Nhẫn và các môn thâm tổng trì của bậc Bồ Tát thì con chẳng trụ ở ngôi Chính Giác.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 268c07–c20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-Mấy hình ảnh này có chung một hướng: môi trường **giúp người ta tu tập**. Cõi nước trong như gương soi thấy các cõi Phật khác (nguyện 31); hương thơm lan khắp mười phương và "Bồ-tát nghe thấy đều tu hạnh Phật" (nguyện 32); ánh sáng chạm vào thân ai thì thân tâm người ấy nhu hòa (nguyện 33). Đọc như biểu tượng, đây là hình ảnh một nơi mà mọi thứ xung quanh đều nhắc người ta sống tốt hơn. Đó là cách đọc của bài.
-
-## Nguyện 35 và bối cảnh lịch sử
-
-<div class="kinh"><div class="kinh-head">Nguyện 35–37: nữ nhân phát tâm Bồ-đề; Bồ-tát tu phạm hạnh; trời người kính lễ - T0360</div><div class="kinh-body">
-<p class="han">「『設我得佛，十方無量不可思議諸佛世界，其有女人聞我名字，歡喜信樂，發菩提心，厭惡女身，壽終之後復為女像者，不取正覺。</p>
-<p class="han">「『設我得佛，十方無量不可思議諸佛世界，諸菩薩眾聞我名字，壽終之後常修梵行至成佛道；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，十方無量不可思議諸佛世界，諸天人民聞我名字，五體投地稽首作禮，歡喜信樂修菩薩行，諸天世人莫不致敬；若不爾者，不取正覺。</p>
 <p class="viet">Ðiều nguyện thứ ba mươi lăm: Nếu con được thành Phật mà nữ nhân trong vô lượng thế giới chư Phật mười phương không thể nghĩ bàn, nghe danh hiệu con đều vui mừng, phát tâm Bồ Ðề, chán ghét thân gái. Sau khi mệnh chung mà còn phải làm thân nữ nhân nữa thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ ba mươi sáu: Nếu con được thành Phật mà các Bồ Tát trong vô lượng thế giới chư Phật mười phương không thể nghĩ bàn, nghe danh hiệu con, sau khi thọ chung, thường tu phạm hạnh cho đến khi thành Phật. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ ba mươi bảy: Nếu con được thành Phật mà Trời và Người trong cõi vô lượng thế giới chư Phật mười phương không thể nghĩ bàn, nghe danh hiệu con, cúi đầu đảnh lễ, năm vóc gieo xuống đất, vui mừng tu hạnh Bồ Tát, được hầu hết Trời và Người kính trọng. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 268c21–269a02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Nguyện 35 nói về người nữ nghe danh hiệu, vui mừng tin tưởng, phát tâm Bồ-đề và "chán ghét thân nữ" thì đời sau không còn mang thân nữ. Câu này cần được đọc trong **bối cảnh xã hội Ấn Độ cổ**, nơi phụ nữ chịu nhiều ràng buộc về hôn nhân, tài sản, quyền tự quyết; mong thoát khỏi thân nữ khi ấy gắn với mong thoát khỏi những ràng buộc đó. Kinh cũng không nói người nữ không thể phát tâm Bồ-đề: chính nguyện này bắt đầu bằng việc người nữ **phát tâm Bồ-đề**. Bài không suy rộng câu kinh thành một nhận định về giá trị của nam hay nữ; trong giáo lý chung của Phật giáo, giải thoát dựa trên giới, định, tuệ của mỗi người.
+Nguyện ba mươi bốn đến ba mươi bảy dành cho chúng sinh mười phương nghe danh hiệu Ngài: được Vô sinh pháp nhẫn và các môn tổng trì; người nữ nghe danh hiệu, phát tâm Bồ-đề thì sau khi mạng chung không còn thân nữ; Bồ-tát nghe danh hiệu thường tu phạm hạnh đến khi thành Phật; trời người nghe danh hiệu thì đảnh lễ, tu hạnh Bồ-tát, được trời người kính trọng.
 
-## Đời sống tự tại và niềm vui của người dứt lậu (nguyện 38–40)
+### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Nguyện 38–40: y phục tùy niệm; niềm vui như Tỳ-kheo lậu tận; thấy các cõi Phật trong cây báu - T0360</div><div class="kinh-body">
-<p class="han">「『設我得佛，國中人天欲得衣服隨念即至，如佛所讚應法妙服自然在身；若有裁縫、染治、浣濯者，不取正覺。</p>
-<p class="han">「『設我得佛，國中人天所受快樂不如漏盡比丘者，不取正覺。</p>
-<p class="han">「『設我得佛，國中菩薩隨意欲見十方無量嚴淨佛土，應時如願，於寶樹中皆悉照見，猶如明鏡覩其面像；若不爾者，不取正覺。</p>
+<div class="kinh"><div class="kinh-head">Đoạn 5 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ ba mươi tám: Nếu con được thành Phật mà Trời và Người trong cõi nước con muốn có y phục thì y phục tốt đẹp tùy theo tâm niệm của họ tự nhiên hiện ra trên mình họ. Nếu còn phải cắt may, nhuộm, giặt thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ ba mươi chín: Nếu con được thành Phật mà Trời và Người trong cõi nước con không được sự hưởng thụ vui sướng bằng vị Tỉ Khưu đã dứt hết mọi phiền não thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con tùy ý muốn thấy vô lượng thế giới trang nghiêm thanh tịnh của chư Phật ở mười phương đều được như nguyện. Chẳng hạn, nhìn trong cây báu thấy rõ hết cả như nhìn vào tấm gương sáng thấy rõ nhân diện. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 269a03–a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Nguyện 39 là một chi tiết dễ bị bỏ qua nhưng rất quan trọng: niềm vui của người trong cõi ấy được so với **niềm vui của vị Tỳ-kheo đã dứt hết lậu hoặc** (<span class="han">漏盡比丘</span>), tức vị A-la-hán. Thước đo hạnh phúc ở đây không phải là hưởng thụ giác quan mà là sự an lạc của một tâm đã sạch phiền não.
+Nguyện ba mươi tám là y phục tốt đẹp tự nhiên hiện ra theo tâm niệm, không phải may nhuộm giặt. Nguyện ba mươi chín là sự an vui của trời người bằng vị Tỳ-kheo dứt hết phiền não. Nguyện bốn mươi là Bồ-tát tùy ý thấy các cõi Phật trang nghiêm trong cây báu như nhìn gương sáng.
 
-## Các Bồ-tát ở cõi khác nghe danh hiệu (nguyện 41–48)
+### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Nguyện 41–45: Bồ-tát phương khác nghe danh hiệu: căn đầy đủ, định giải thoát, sinh nhà tôn quý, tu hạnh Bồ-tát, phổ đẳng tam muội - T0360</div><div class="kinh-body">
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，至于得佛，諸根缺陋不具足者，不取正覺。</p>
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，皆悉逮得清淨解脫三昧，住是三昧一發意頃，供養無量不可思議諸佛世尊而不失定意；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，壽終之後生尊貴家；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，歡喜踊躍，修菩薩行，具足德本；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，皆悉逮得普等三昧，住是三昧至于成佛，常見無量不可思議一切如來；若不爾者，不取正覺。</p>
+<div class="kinh"><div class="kinh-head">Đoạn 6 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ bốn mươi mốt: Nếu con được thành Phật mà các chúng Bồ Tát ở thế giới khác nghe danh hiệu con, từ đó đến khi thành Phật mà các sắc căn còn thiếu kém thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi hai: Nếu con được thành Phật mà các Bồ Tát ở thế giới phương khác nghe danh hiệu con, đều được chính định giải thoát thanh tịnh; rồi trụ vào chính định đó trong khoảng một ý niệm cúng dường vô lượng chư Phật Thế Tôn chẳng thể nghĩ bàn, mà vẫn không mất chính định. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi ba: Nếu con được thành Phật mà các Bồ Tát ở thế giới phương khác nghe danh hiệu con sau khi mệnh chung, thác sinh vào nhà tôn quý. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi tư: Nếu con được thành Phật mà các Bồ Tát ở thế giới phương khác nghe danh hiệu con vui mừng hớn hở, tu hạnh Bồ Tát, trọn đủ công đức. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi lăm: Nếu con được thành Phật mà các Bồ Tát ở thế giới phương khác nghe danh hiệu con đều được Phổ Ðẳng tam muội, rồi trụ vào tam muội đó cho đến khi thành Phật, thường được thấy chư Phật chẳng thể nghĩ bàn. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 269a12–a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Nguyện 46–48: nghe pháp tùy ý; bất thoái chuyển; ba pháp nhẫn - T0360</div><div class="kinh-body">
-<p class="han">「『設我得佛，國中菩薩隨其志願，所欲聞法自然得聞；若不爾者，不取正覺。</p>
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，不即得至不退轉者，不取正覺。</p>
-<p class="han">「『設我得佛，他方國土諸菩薩眾聞我名字，不即得至第一、第二、第三法忍，於諸佛法不能即得不退轉者，不取正覺。』」</p>
+Nguyện bốn mươi mốt đến bốn mươi lăm dành cho Bồ-tát phương khác nghe danh hiệu: các căn đầy đủ đến khi thành Phật; được chánh định giải thoát thanh tịnh, trong một niệm cúng dường vô lượng chư Phật mà không mất định; sau khi mạng chung sinh vào nhà tôn quý; vui mừng tu hạnh Bồ-tát đủ công đức; được Phổ Đẳng tam-muội, thường thấy chư Phật đến khi thành Phật.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Ðiều nguyện thứ bốn mươi sáu: Nếu con được thành Phật mà các Bồ Tát trong cõi nước con muốn nghe pháp gì, đều theo chí nguyện mình, tự nhiên được nghe. Nếu không được như thế thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi bảy: Nếu con được thành Phật mà các Bồ Tát ở thế giới phương khác nghe danh hiệu con mà chẳng tới được bậc Bất Thoái Chuyển thì con chẳng trụ ở ngôi Chính Giác.</p>
 <p class="viet">Ðiều nguyện thứ bốn mươi tám: Nếu con được thành Phật mà các Bồ Tát ở phương khác, nghe danh hiệu con mà chẳng tới ngay được ba đức nhẫn: Âm Hưởng Nhẫn, Nhu Thuận Nhẫn và Vô Sinh Pháp Nhẫn. Ðối với các pháp của Phật mà không chứng được bậc Bất Thoái Chuyển thì con chẳng trụ ở ngôi Chính Giác.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 269a29–b06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Tám nguyện cuối phần lớn dành cho các Bồ-tát **không sinh về cõi An Lạc**, chỉ nghe danh hiệu. Điều đó cho thấy lời nguyện của Pháp Tạng không chỉ nhằm "đưa người về một nơi" mà còn nhằm **nâng đỡ việc tu tập ở bất cứ nơi nào**. Nguyện cuối (48) nói đến ba pháp nhẫn; bản Việt chú tên là Âm Hưởng Nhẫn, Nhu Thuận Nhẫn, Vô Sinh Pháp Nhẫn, còn Hán văn T360 chỉ ghi đệ nhất, đệ nhị, đệ tam pháp nhẫn.
+Nguyện bốn mươi sáu là Bồ-tát trong cõi nước muốn nghe pháp gì đều tự nhiên được nghe. Nguyện bốn mươi bảy và bốn mươi tám là Bồ-tát phương khác nghe danh hiệu liền đến bậc Bất Thoái Chuyển, được ba pháp nhẫn: Âm Hưởng Nhẫn, Nhu Thuận Nhẫn và Vô Sinh Pháp Nhẫn.
 
-## Kệ Trùng Tụng: Tôi lập nguyện vượt đời
+### Đoạn 8
 
-Nói xong 48 nguyện, Pháp Tạng tóm lại bằng một bài kệ, thường gọi là kệ Trùng Tụng. Ba khổ đầu:
+<div class="kinh"><div class="kinh-head">Đoạn 8 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
+<p class="viet">Phật bảo A Nan rằng: “Khi Pháp Tạng Tỉ Khưu nói xong những lời nguyện đó, liền làm bài kệ khen ngợi rằng:</p>
+<p class="viet">Con lập nguyện hơn đời &amp;Quyết tới Ðạo Vô thượng &amp;Nguyện này không được toại &amp;Thể chẳng thành Ðẳng Giác. &amp;Con ở vô lượng kiếp &amp;Chẳng làm đại thí chủ &amp;Cứu giúp chúng sinh khổ &amp;Thề chẳng thành Ðẳng giác. &amp;Tới khi con thành Phật &amp;Khắp muôn phương thế giới &amp;Nếu chẳng ai nghe danh &amp;Thề chẳng thành Ðẳng Giác. &amp;Lìa dục tới chính niệm &amp;Tu hành theo Phạm hạnh &amp;Chí cầu ngôi tối thượng &amp;Làm thầy cả Trời, Người. &amp;Sức thần tỏa hào quang &amp;Soi khắp cả Ðại Thiên &amp;Tiêu trừ ba thứ độc &amp;Cứu chúng sinh nguy nan. &amp;Mở rộng mắt trí tuệ &amp;Diệt hết chốn tối tăm &amp;Ngăn lấp mọi đường dữ &amp;Khai thông các nẻo lành. &amp;Công phúc đều đầy đủ &amp;Oai rạng tỏ mười phương &amp;Nhật nguyệt hòa sức sáng &amp;Cũng không sao sánh bằng. &amp;Vì chúng khai tạng pháp &amp;Rộng truyền công đức báu &amp;Thường ở trong đại chúng &amp;Thuyết pháp giọng sư tử. &amp;Cúng dường tất cả Phật &amp;Trọn vẹn mọi công đức &amp;Tuệ nguyện đều đầy đủ &amp;Ðược làm thầy ba cõi. &amp;Trí vô ngại như Phật &amp;Soi thấu khắp mọi nơi &amp;Nguyện công đức của con &amp;Bằng ngôi tôn quý nhất. &amp;Nếu nguyện này thành tựu &amp;Cảm động đến ba cõi &amp;Các thiên Thần trên không &amp;Sẽ rải hoa nhiệm mầu. &amp;Phật bảo A Nan rằng:</p>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Kệ Trùng Tụng: ba lời thề "thề không thành Đẳng giác" (Hán văn) - T0360</div><div class="kinh-body">
-<p class="han">「『我建超世願，</p>
-<p class="han">必至無上道，</p>
-<p class="han">斯願不滿足，</p>
-<p class="han">誓不成等覺。</p>
-<p class="han">我於無量劫，</p>
-<p class="han">不為大施主，</p>
-<p class="han">普濟諸貧苦，</p>
-<p class="han">誓不成等覺。</p>
-<p class="han">我至成佛道，</p>
-<p class="han">名聲超十方，</p>
-<p class="han">究竟靡所聞，</p>
-<p class="han">誓不成等覺。</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 269b09–b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>)</span>
-</div></div>
+Nói xong các nguyện, Tỳ-kheo Pháp Tạng nói kệ: lập nguyện hơn đời, quyết đến đạo Vô thượng; nếu không làm đại thí chủ cứu khổ chúng sinh, nếu danh hiệu không vang khắp mười phương thì thề chẳng thành Đẳng Giác. Ngài nguyện mở mắt trí tuệ, ngăn đường dữ, mở nẻo lành, thuyết pháp giọng sư tử, làm thầy ba cõi; nếu nguyện thành tựu thì chư thiên sẽ rải hoa mầu nhiệm.
 
-Ý ba khổ đầu, theo Hán văn: nguyện này không thành thì thề không thành Phật; nếu trong vô lượng kiếp không làm người đại thí chủ cứu giúp kẻ nghèo khổ thì thề không thành Phật; khi thành Phật mà danh tiếng không vang khắp mười phương thì thề không thành Phật. Các khổ sau nói về việc "lìa dục, chánh niệm sâu, trí thanh tịnh, tu phạm hạnh", "mở mắt trí tuệ, diệt tối tăm", "đóng các đường ác, mở cửa nẻo lành". Khổ cuối:
+### Đoạn 9
 
-<div class="kinh"><div class="kinh-head">Khổ cuối kệ và cảnh đất rung, mưa hoa - T0360</div><div class="kinh-body">
-<p class="han">斯願若剋果，</p>
-<p class="han">大千應感動，</p>
-<p class="han">虛空諸天人，</p>
-<p class="han">當雨珍妙華。』」</p>
-<p class="han">佛語阿難：「法藏比丘說此頌已，應時普地六種震動，天雨妙華以散其上，自然音樂空中讚言：『決定必成無上正覺。』於是法藏比丘具足修滿如是大願，誠諦不虛，超出世間深樂寂滅。</p>
+<div class="kinh"><div class="kinh-head">Đoạn 9 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">- Tỉ Khưu Pháp Tạng nói, bài kệ đó xong thì khắp cõi đất có sáu thứ chấn động, chư Thiên rải hoa đẹp xuống đầu Ngài như mưa. Trên không tự nhiên nổi lên tiếng nhạc ngợi khen rằng: "Chắc chắn Ngài sẽ thành bậc Vô Thượng Chánh giác". Vì những điều nguyện lớn của ngài Tỉ Khưu Pháp Tạng trọn đủ công đức, đúng thật không hư, vui cảnh tịch diệt, vượt khỏi thế gian.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 269b29–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Cảnh đất rung sáu cách và trời mưa hoa là hình ảnh văn học quen thuộc trong kinh Phật để đánh dấu một khoảnh khắc trọng đại; kinh Nikāya cũng có hình ảnh mười ngàn thế giới rung động khi Đức Phật chuyển pháp luân (SN 56.11). Bài đọc chi tiết này như cách kinh nhấn mạnh sự nghiêm túc của lời nguyện.
+Kệ vừa dứt, cõi đất chấn động sáu cách, chư Thiên rải hoa như mưa, trên không có tiếng nhạc khen Ngài chắc chắn thành Vô thượng Chánh giác. Đó là vì các nguyện lớn của Tỳ-kheo Pháp Tạng trọn đủ công đức, đúng thật không hư.
 
-## Pháp Tạng tu hạnh Bồ-tát: không dục, không sân, không hại
+### Đoạn 10
 
-<div class="kinh"><div class="kinh-head">Pháp Tạng tu vô lượng đức hạnh: không khởi dục giác, sân giác, hại giác - T0360</div><div class="kinh-body">
-<p class="han">「阿難！法藏比丘於彼佛所諸天、魔、梵、龍神八部大眾之中發斯弘誓，建此願已，一向專志莊嚴妙土。所修佛國開廓廣大，超勝獨妙，建立常然，無衰、無變。於不可思議兆載永劫積殖菩薩無量德行，不生欲覺、瞋覺、害覺，不起欲想、瞋想、害想，不著色、聲、香、味、觸之法。忍力成就，不計眾苦。少欲知足，無染恚癡，三昧常寂，智慧無礙。無有虛偽諂曲之心，和顏軟語先意承問，勇猛精進志願無惓，專求清白之法。以慧利群生，恭敬三寶，奉事師長；以大莊嚴具足眾行，令諸眾生功德成就。住空、無相、無願之法，無作、無起，觀法如化。遠離麁言、自害、害彼、彼此俱害，修習善語，自利、利人、彼我兼利。棄國、捐王，絕去財色。自行六波羅蜜，教人令行。</p>
+<div class="kinh"><div class="kinh-head">Đoạn 10 - Ngài Thích Tuệ Đăng</div><div class="kinh-body">
 <p class="viet">Này ông A Nan! Ngài Tỉ Khưu Pháp Tạng ở chỗ đức Phật ấy, trong đại chúng tám bộ Thiên, Long, Dạ Xoa, Càn Thát Bà, A Tu La, Ca Lâu La, Khẩn Na La, Ma Hầu La Già phát lời thệ rộng, dựng lên nguyện lớn, rồi chuyên chí trang nghiêm cõi đất nhiệm mầu. Tỉ Khưu Pháp Tạng chăm lo cõi Phật, mở mang rộng lớn, xinh đẹp hơn các cõi khác. Công việc xây dựng liên tục, không suy, không biến, trải qua hàng triệu kiếp không thể nghĩ bàn. Ngài đã tu trồng vô lượng đức hạnh của bậc Bồ Tát, chẳng sinh ba tri giác: Dục giác, Sân giác và Hại giác; chẳng khởi ba tưởng: Dục tưởng, Sân tưởng và Hại tưởng, chẳng vướng sáu trần: Sắc, Thanh, Hương, Vị, Xúc và Pháp. Thành tựu được đức nhẫn nhục, chẳng nài gian khổ, ít ham muốn, biết tạm đủ, không nhiễm tính sân, si. Tâm thiền định thường yên lặng, trí tuệ không ngăn ngại. Không có lòng dối trá, nịnh bợ quanh co, nét mặt hiền hòa, lời nói thân thương biết trước ý người, sẵn lòng giải đáp. Chí nguyện ngài không hề mệt mỏi, dũng mãnh tinh tiến, chuyên cầu pháp thanh tịnh, làm lợi ích cho chúng sinh, biết cung kính Tam Bảo, phụng thờ sư trưởng. Ngài dùng sức trang nghiêm tất cả, đầy đủ hạnh nguyện, khiến chúng sinh được thành tựu công đức. Ngài trụ vào các pháp không: không chấp tướng, không phát nguyện, không tạo tác và không sinh khởi; quán tưởng các pháp như huyễn, lìa bỏ lời nói thô ác, hại người và hại mình, tu tập các việc tốt lành, khiến cho lợi người và lợi mình.</p>
-<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 269c06–c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Ngài Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: Ngài Thích Tuệ Đăng; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn văn này đáng đọc chậm vì nó cho thấy **làm sao** lời nguyện trở thành hiện thực: không phải nhờ phép màu mà nhờ vô lượng kiếp tu đức hạnh. Danh sách đức hạnh rất cụ thể: không khởi ý dục, ý sân, ý hại; nhẫn nhục; ít muốn biết đủ; không dối trá quanh co; nét mặt hiền hòa, lời nói thân thương; không nói lời thô ác hại mình hại người.
-
-Ba điều đầu tiên trùng khớp với định nghĩa **chánh tư duy** trong Bát Chánh Đạo:
-
-<div class="kinh"><div class="kinh-head">Chánh tư duy: xuất ly, vô sân, vô hại - SN45.8 4.1–4.3</div><div class="kinh-body">
-<p class="pali">Katamo ca, bhikkhave, sammāsaṅkappo? Yo kho, bhikkhave, nekkhammasaṅkappo, abyāpādasaṅkappo, avihiṁsāsaṅkappo— ayaṁ vuccati, bhikkhave, sammāsaṅkappo.</p>
-<p class="viet">Và này các Tỷ-kheo, thế nào là chánh tư duy? Này các Tỷ-kheo, chính là xuất ly tư duy, vô sân tư duy, vô hại tư duy. Này các Tỷ-kheo, đây gọi là chánh tư duy.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn45.8/pli/ms" target="_blank" rel="noopener">sn45.8:4.1–4.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn45.8/vi/minh_chau" target="_blank" rel="noopener">sn45.8/vi/minh_chau</a>)</span>
-</div></div>
-
-Đặt hai đoạn cạnh nhau: Kinh Phân Tích (SN 45.8) nêu ba tư duy đúng ở dạng tích cực (xuất ly, không sân, không hại); T360 nêu cùng ba điều ở dạng phủ định (không dục giác, không sân giác, không hại giác). Hạnh của vị Bồ-tát phát 48 đại nguyện, theo chính lời kinh, được xây trên nền của Bát Chánh Đạo.
+Sau khi phát nguyện trước tám bộ chúng, Ngài chuyên chí trang nghiêm cõi Phật trải vô lượng kiếp. Ngài không sinh ba giác dục, sân, hại, không vướng sáu trần, thành tựu nhẫn nhục, thiểu dục tri túc, thiền định yên lặng, trí tuệ vô ngại, nói năng hiền hòa, kính Tam Bảo, thờ sư trưởng. Ngài trụ các pháp không, vô tướng, vô nguyện, quán pháp như huyễn, lìa lời thô ác, tu việc lành lợi mình lợi người.
 
 ## Ý nghĩa
 

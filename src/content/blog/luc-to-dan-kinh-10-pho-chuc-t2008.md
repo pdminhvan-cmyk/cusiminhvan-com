@@ -20,41 +20,49 @@ index: false
 
 Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ trích chính văn bản Hán và bản dịch của **HT. Thích Thanh Từ**, không trích lời chú, phần ghi năm Tây lịch và phần phiên âm của người dịch. Phần kể chuyện về sau (tháp, y bát, các chuyện kỳ lạ) không trích. Phiên âm Hán Việt trong khối trích kệ do máy sinh, chỉ để tham khảo.
 
-## Kệ chân giả động tĩnh
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: chân và giả, động và bất động - T2008</div><div class="kinh-body">
-<p class="han">「一切無有真，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhất thiết vô hữu chân,</p>
-<p class="han">不以見於真，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất dĩ kiến ư chân,</p>
-<p class="han">若見於真者，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược kiến ư chân giả,</p>
-<p class="han">是見盡非真。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị kiến tận phi chân.</p>
-<p class="han">若能自有真，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược năng tự hữu chân,</p>
-<p class="han">離假即心真，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ly giả tức tâm chân,</p>
-<p class="han">自心不離假，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tự tâm bất ly giả,</p>
-<p class="han">無真何處真？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô chân hà xử chân?</p>
-<p class="han">有情即解動，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu tình tức giải động,</p>
-<p class="han">無情即不動，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô tình tức bất động,</p>
-<p class="han">若修不動行，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tu bất động hành,</p>
-<p class="han">同無情不動。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đồng vô tình bất động.</p>
-<p class="han">若覓真不動，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược mịch chân bất động,</p>
-<p class="han">動上有不動，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Động thướng hữu bất động,</p>
-<p class="han">不動是不動，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất động thị bất động,</p>
-<p class="han">無情無佛種。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô tình vô Phật chủng.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">PHẨM THỨ MƯỜI: PHÓ CHÚC</p>
+<p class="viet">Một hôm Tổ gọi đệ tử là Pháp Hải, Chí Thành, Pháp Đạt, Thần Hội, Trí Thường, Trí Thông, Chí Triệt, Chí Đạo, Pháp Trân, Pháp Như v.v... bảo rằng: “Các ông không đồng với những người khác, sau khi tôi diệt độ, mỗi người làm Thầy một phương, nay tôi dạy các ông nói pháp không mất bản tông, trước phải dùng ba khoa pháp môn, động dụng thành ba mươi sáu đối, ra vào tức lìa hai bên, nói tất cả pháp chớ lìa tự tánh; chợt có người hỏi pháp, ông xuất lời nói trọn trong đối đãi, đều lấy pháp đối đi lại làm nhân cho nhau, cứu kính hai pháp thảy đều trừ, lại không có chỗ đi. Ba khoa pháp môn là ấm, giới, nhập vậy. Ấm là ngũ ấm: sắc, thọ, tưởng, hành, thức; nhập là thập nhị nhập, ngoài có sáu trần là sắc, thanh, hương, vị, xúc, pháp, trong có sáu cửa là mắt, tai, mũi, lưỡi, thân, ý; giới là thập bát giới: sáu trần, sáu cửa và sáu thức. Tự tánh hay gồm muôn pháp gọi là hàm tàng thức, nếu khởi suy nghĩ tức là chuyển thức sanh sáu thức ra sáu cửa, thấy sáu trần, như thế thành mười tám giới, đều từ nơi tự tánh khởi dụng. Tự tánh nếu tà thì khởi mười tám tà, tự tánh nếu chánh thì khởi mười tám chánh, gồm ác dụng tức là dụng chúng sanh, thiện dụng tức là dụng Phật, dụng do những gì? Do tự tánh mà có.</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Lục Tổ gọi các đệ tử Pháp Hải, Chí Thành, Pháp Đạt, Thần Hội và những vị khác, dặn sau khi Ngài diệt độ mỗi người làm Thầy một phương. Ngài dạy cách nói pháp không mất bản tông: dùng ba khoa pháp môn ấm, giới, nhập, động dụng thành ba mươi sáu đối, ra vào lìa hai bên, nói mọi pháp chớ lìa tự tánh. Mười tám giới đều từ tự tánh khởi dụng; tự tánh tà thì khởi mười tám tà, chánh thì khởi mười tám chánh, ác dụng là dụng chúng sanh, thiện dụng là dụng Phật.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Đối pháp, ngoại cảnh vô tình có năm đối: Trời cùng đất đối, mặt trời cùng mặt trăng đối, sáng cùng tối đối, âm cùng dương đối, nước cùng lửa đối, đây là năm đối.</p>
+<p class="viet">Pháp tướng ngữ ngôn có mười hai đối: Ngữ cùng pháp đối, có cùng không đối, có sắc cùng không sắc đối, có tướng cùng không tướng đối, hữu lậu cùng vô lậu đối, sắc cùng không đối, động cùng tịnh đối, trong cùng đục đối, phàm cùng thánh đối, tăng cùng tục đối, già cùng trẻ đối, lớn cùng nhỏ đối, đây là mười hai đối vậy.</p>
+<p class="viet">Tự tánh khởi dụng có mười chín đối: Dài cùng ngắn đối, tà cùng chánh đối, si cùng tuệ đối, ngu cùng trí đối, loạn cùng định đối, từ cùng độc đối, giới cùng lỗi đối, thẳng cùng cong đối, thật cùng hư đối, hiểm cùng bình đối, phiền não cùng bồ-đề đối, thường cùng vô thường đối, bi cùng hại đối, hỉ cùng sân đối, xả cùng bỏn sẻn đối, tiến cùng thối đối, sanh cùng diệt đối, pháp thân cùng sắc thân đối, hóa thân cùng báo thân đối, đây là mười chín pháp đối vậy.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngài liệt kê các pháp đối: ngoại cảnh vô tình có năm đối như trời đất, sáng tối, nước lửa; pháp tướng ngữ ngôn có mười hai đối như có không, động tịnh, phàm thánh. Tự tánh khởi dụng có mười chín đối như tà chánh, ngu trí, phiền não và bồ-đề, sanh diệt, pháp thân và sắc thân.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Tổ bảo: “Ba mươi sáu pháp đối này nếu hiểu mà dùng tức là đạo, quán xuyến tất cả kinh pháp, ra vào tức lìa hai bên, tự tánh động dụng, cùng người nói năng, ngoài đối với tướng mà lìa tướng, trong đối với không mà lìa không, nếu toàn chấp tướng tức là tăng trưởng tà kiến, nếu toàn chấp không tức tăng trưởng vô minh, người chấp không là có chê bai kinh. Nói thẳng chẳng dùng văn tự, đã nói chẳng dùng văn tự thì người cũng chẳng nên nói năng, chỉ lời nói năng này liền là tướng văn tự. Lại bảo: Nói thẳng chẳng lập văn tự tức hai chữ chẳng lập này cũng là văn tự, thấy người nói liền chê bai người ta nói là chấp văn tự. Các ông nên biết tự mình mê thì còn khả dĩ, lại chê bai kinh Phật, không nên chê bai kinh vì đó là tội chướng vô số. Nếu chấp tướng bên ngoài mà tác pháp cầu chân, hoặc rộng lập đạo tràng, nói lỗi lầm có không, những người như thế nhiều kiếp không thể thấy tánh; chỉ nghe y pháp tu hành, lại chớ có trăm vật chẳng nghĩ, mà đối với đạo tánh sanh chướng ngại; nếu nghe nói chẳng tu khiến người biến sanh tà niệm, chỉ y pháp tu hành, bố thí pháp mà không trụ tướng. Các ông nếu ngộ, y đây mà nói, y đây mà dùng, y đây mà hành, y đây mà tạo tác, tức không mất bản tông. Nếu có người hỏi nghĩa ông, hỏi có thì đem không đáp, hỏi không thì đem có đáp, hỏi phàm thì đem thánh đáp, hỏi thánh lấy phàm đáp, hai bên làm nhân cho nhau sanh ra nghĩa trung đạo, như một hỏi một đáp, bao nhiêu câu hỏi khác đều y đây mà khởi tác dụng, tức không mất chân lý. Giả sử có người hỏi sao gọi là tối thì đáp rằng: Sáng là nhân, tối là duyên, sáng mất tức là tối, dùng sáng để hiển tối, dùng tối để hiển sáng, qua lại làm nhân cho nhau thành nghĩa trung đạo, ngoài ra hỏi những câu khác thảy đều như đây mà đáp. Các ông về sau truyền pháp y đây mà chỉ dạy cho nhau, chớ làm mất tông chỉ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Hiểu và dùng ba mươi sáu đối thì là đạo, ra vào lìa hai bên: ngoài đối tướng mà lìa tướng, trong đối không mà lìa không; chấp tướng tăng tà kiến, chấp không tăng vô minh. Tổ răn chớ chê bai kinh Phật bằng lời "chẳng lập văn tự", vì chính lời ấy cũng là văn tự; cũng chớ chấp tướng lập đạo tràng hay trăm vật chẳng nghĩ. Khi có người hỏi thì đem pháp đối mà đáp, như hỏi tối thì nói sáng là nhân, tối là duyên, hai bên làm nhân cho nhau thành nghĩa trung đạo.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Vào niên hiệu Thái Cực năm Nhâm Tý, Diên Hòa(Năm Nhâm Tí niên hiệu Thái Cực, tháng năm cải nguyên Diên Hòa, tháng tám cải nguyên Tiên Thiên.) tháng bảy (712 DL), Tổ sai đệ tử đến Tân Châu, chùa Quốc Ân dựng tháp và khiến thợ khởi công gấp, năm kế cuối mùa hạ lạc thành, ngày mùng một tháng bảy Tổ họp đồ chúng bảo rằng: “Tôi đến tháng tám muốn lìa thế gian, các ông có nghi phải hỏi nhau sớm, tôi vì các ông phá nghi khiến các ông dứt mê, nếu tôi đi rồi, sau không có người dạy các ông”. Ngài Pháp Hải v.v... nghe Tổ nói thảy đều rơi lệ chỉ có Thần Hội thần tình bất động, cũng không có khóc.</p>
+<p class="viet">Tổ bảo: “Thần Hội tiểu sư lại được thiện bất thiện cùng là đồng, khen chê chẳng động, vui buồn chẳng sanh, ngoài ra đều không được, ở trong núi mấy năm, cứu kính tu đạo gì? Nay các ông buồn khóc là vì lo cho ai? Nếu lo ta chẳng biết chỗ đi thì ta tự biết chỗ đi, nếu ta chẳng biết chỗ đi thì trọn không báo trước cho các ông, các ông buồn khóc bởi vì chẳng biết chỗ đi của ta, nếu biết chỗ đi của ta tức không nên buồn khóc. Pháp tánh vốn không sanh diệt đi lại, các ông ngồi đây ta sẽ vì các ông nói một bài kệ gọi là Chân giả động tịnh kệ. Các ông tụng bài này cùng với ta ý đồng, y đây mà tu hành thì không mất tông chỉ.” Chúng Tăng đều làm lễ, Tổ nói kệ rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Năm 712, Tổ cho dựng tháp ở chùa Quốc Ân, Tân Châu; năm sau, ngày mùng một tháng bảy, Ngài báo tháng tám sẽ lìa thế gian, ai có nghi hãy hỏi sớm. Đại chúng đều khóc, chỉ Thần Hội không động. Tổ khen Thần Hội được thiện bất thiện đồng, khen chê chẳng động, và dạy rằng Ngài tự biết chỗ đi, pháp tánh vốn không sanh diệt đi lại; rồi Ngài nói bài Chân giả động tịnh kệ.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
 <p class="viet">“Tất cả không có chân,</p>
 <p class="viet">Chẳng do thấy nơi chân,</p>
 <p class="viet">Nếu thấy được cái chân,</p>
@@ -71,42 +79,6 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Trên động có bất động,</p>
 <p class="viet">Bất động là bất động,</p>
 <p class="viet">Vô tình không Phật tánh.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 360c28–361a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-<div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: tông này vốn không tranh - T2008</div><div class="kinh-body">
-<p class="han">能善分別相，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Năng thiện phân biệt tương,</p>
-<p class="han">第一義不動，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đệ nhất nghĩa bất động,</p>
-<p class="han">但作如此見，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đãn tác như thử kiến,</p>
-<p class="han">即是真如用。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tức thị chân như dụng.</p>
-<p class="han">報諸學道人，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Báo chư học đạo nhân,</p>
-<p class="han">努力須用意，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nỗ lực tu dụng ý,</p>
-<p class="han">莫於大乘門，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mạc ư đại thừa môn,</p>
-<p class="han">却執生死智。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> khước chấp sanh tử trí.</p>
-<p class="han">若言下相應，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngôn hạ tương ưng,</p>
-<p class="han">即共論佛義；</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tức cộng luận Phật nghĩa;</p>
-<p class="han">若實不相應，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược thực bất tương ưng,</p>
-<p class="han">合掌令歡喜。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cáp chưởng lệnh hoan hỷ.</p>
-<p class="han">此宗本無諍，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử tông bản vô tránh,</p>
-<p class="han">諍即失道意，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tránh tức thất đạo ý,</p>
-<p class="han">執逆諍法門，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chấp nghịch tránh pháp môn,</p>
-<p class="han">自性入生死。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tự tính nhập sanh tử.”</p>
 <p class="viet">Hay khéo phân biệt tướng,</p>
 <p class="viet">Đệ nhất nghĩa bất động,</p>
 <p class="viet">Chỉ khởi cái thấy này,</p>
@@ -123,62 +95,200 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Tranh tức mất ý đạo,</p>
 <p class="viet">Chấp nghịch tranh pháp môn,</p>
 <p class="viet">Tự tánh vào sanh tử.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 361a07–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
 
-## Đất tâm chứa hạt giống
+Kệ dạy: thấy có cái chân để thấy thì cái thấy ấy không chân; lìa giả tức tâm chân. Tu bất động như vô tình là không đúng; trên động có bất động, khéo phân biệt tướng mà đệ nhất nghĩa bất động, ấy là dụng của chân như. Bàn luận tương ưng thì cùng bàn nghĩa Phật, không tương ưng thì chắp tay cho hoan hỷ; tông này vốn không tranh, tranh thì mất ý đạo.
 
-<div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: kệ đất tâm - T2008</div><div class="kinh-body">
-<p class="han">「心地含諸種，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tâm địa hàm chư chủng,</p>
-<p class="han">普雨悉皆萌，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phổ vũ tất giai manh,</p>
-<p class="han">頓悟華情已，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đốn ngộ hoa tình dĩ,</p>
-<p class="han">菩提果自成。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bồ-đề quả tự thành.”</p>
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">(Nhất thiết vô hữu chân,</p>
+<p class="viet">Bất dĩ kiến ư chân,</p>
+<p class="viet">Nhược kiến ư chân giả,</p>
+<p class="viet">Thị kiến tận phi chân.</p>
+<p class="viet">Nhược năng tự hữu chân,</p>
+<p class="viet">Ly giả tức tâm chân,</p>
+<p class="viet">Tự tâm bất ly giả,</p>
+<p class="viet">Vô chân hà xứ chân.</p>
+<p class="viet">Hữu tình tức giải động,</p>
+<p class="viet">Vô tình tức bất động,</p>
+<p class="viet">Nhược tu bất động hạnh,</p>
+<p class="viet">Đồng vô tình bất động.</p>
+<p class="viet">Nhược mích chân bất động,</p>
+<p class="viet">Động thượng hữu bất động,</p>
+<p class="viet">Bất động thị bất động,</p>
+<p class="viet">Vô tình vô Phật chủng.</p>
+<p class="viet">Năng thiện phân biệt tướng,</p>
+<p class="viet">Đệ nhất nghĩa bất động,</p>
+<p class="viet">Đãn tác như thử kiến,</p>
+<p class="viet">Tức thị chân như dụng.</p>
+<p class="viet">Báo chư học đạo nhân,</p>
+<p class="viet">Nỗ lực tu dụng ý,</p>
+<p class="viet">Mạc ư Đại thừa môn,</p>
+<p class="viet">Khước chấp sanh tử trí.</p>
+<p class="viet">Nhược ngôn hạ tương ưng,</p>
+<p class="viet">Tức cộng luận Phật nghĩa,</p>
+<p class="viet">Nhược thật bất tương ưng,</p>
+<p class="viet">Hiệp chưởng linh hoan hỷ.</p>
+<p class="viet">Thử tông bổn vô tránh,</p>
+<p class="viet">Tránh tức thất đạo ý,</p>
+<p class="viet">Chấp nghịch tránh pháp môn,</p>
+<p class="viet">Tự tánh nhập sanh tử.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Phần trong ngoặc là âm Hán-Việt bài Chân giả động tịnh kệ do dịch giả ghi kèm.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Khi ấy đồ chúng nghe Tổ nói kệ rồi thảy đều làm lễ, biết rõ ý Tổ, mỗi người nhiếp tâm, y theo pháp tu hành, lại không dám tranh cãi. Biết Tổ không còn ở đời bao lâu, Thượng tọa Pháp Hải lại đảnh lễ hỏi rằng: “Sau khi Hòa thượng nhập diệt, y pháp sẽ trao cho người nào?”</p>
+<p class="viet">Tổ bảo: “Tôi ở chùa Đại Phạm nói pháp cho đến ngày nay, sao chép để lưu hành, gọi là Pháp Bảo Đàn Kinh, các ông gìn giữ, truyền trao cho nhau, độ các quần sanh, chỉ y nơi lời nói này, ấy gọi là chánh pháp, nay vì các ông nói pháp chớ chẳng trao y, bởi vì các ông tín căn đã thuần thục, quyết định không còn nghi ngờ, kham nhận được đại sự, nhưng cứ theo ý bài kệ “Phó thọ” của Sơ tổ Đạt-ma, y không nên truyền. Kệ rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Đồ chúng nghe kệ đều nhiếp tâm y pháp tu hành, không dám tranh cãi. Pháp Hải hỏi y pháp sẽ trao cho ai; Tổ dạy pháp Ngài nói ở chùa Đại Phạm được chép lại gọi là Pháp Bảo Đàn Kinh, hãy giữ gìn truyền trao. Ngài chỉ nói pháp chứ không trao y, vì tín căn đại chúng đã thuần thục, và theo ý kệ Phó thọ của Sơ Tổ Đạt-ma thì y không nên truyền.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Ta đến ở cõi này,</p>
+<p class="viet">Truyền pháp cứu mê tình.</p>
+<p class="viet">Một hoa nở năm cánh,</p>
+<p class="viet">Kết quả tự nhiên thành.”</p>
+<p class="viet">(Ngô bản lai tư độ,</p>
+<p class="viet">Truyền pháp cứu mê tình,</p>
+<p class="viet">Nhất hoa khai ngũ diệp,</p>
+<p class="viet">Kết quả tự nhiên thành.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ Phó thọ của Tổ Đạt-ma: Ngài đến cõi này truyền pháp cứu mê tình, một hoa nở năm cánh, kết quả tự nhiên thành. Phần trong ngoặc là âm Hán-Việt do dịch giả ghi kèm.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Tổ lại bảo: “Các Thiện tri thức, các ông mỗi người nên tịnh tâm lắng nghe tôi nói pháp, nếu muốn thành tựu chủng trí phải đạt được nhất tướng tam-muội và nhất hạnh tam-muội. Nếu ở tất cả chỗ mà không trụ tướng, ở trong tướng kia, không sanh yêu ghét, cũng không thủ xả, chẳng nghĩ các việc lợi ích thành hoại v.v... an nhàn điềm tịnh, hư dung đạm bạc, đây gọi là nhất tướng tam-muội. Nếu ở tất cả chỗ đi đứng nằm ngồi thuần một trực tâm, không động đạo tràng, chân thành Tịnh độ, đây gọi là nhất hạnh tam-muội. Nếu người đủ hai tam-muội này như đất đã có chứa hạt giống, nuôi dưỡng lớn lên, thành thục được hạt kia, nhất tướng nhất hạnh cũng lại như thế. Nay tôi nói pháp ví như khi mưa ướt khắp cả quả đất, Phật tánh của các ông ví như là hạt giống gặp được sự thấm ướt này thảy đều phát sanh, nương lời chỉ dạy của tôi, quyết định được Bồ-đề, y theo hạnh của tôi, quyết định chứng được diệu quả, hãy nghe tôi nói kệ:</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ dạy muốn thành tựu chủng trí phải đạt nhất tướng tam-muội và nhất hạnh tam-muội. Ở mọi chỗ không trụ tướng, không yêu ghét, không thủ xả, an nhàn điềm tịnh là nhất tướng tam-muội; đi đứng nằm ngồi thuần một trực tâm là nhất hạnh tam-muội. Lời pháp của Ngài như mưa thấm khắp đất, Phật tánh như hạt giống gặp mưa đều nảy mầm.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
 <p class="viet">Đất tâm chứa hạt giống,</p>
 <p class="viet">Mưa rưới thảy nảy mầm,</p>
 <p class="viet">Đốn ngộ hoa tình rồi,</p>
 <p class="viet">Quả Bồ-đề tự thành.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 361b08–b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">(Tâm địa hàm chư chủng ,</p>
+<p class="viet">Phổ vũ tất giai manh,</p>
+<p class="viet">Đốn ngộ hoa tình dĩ,</p>
+<p class="viet">Bồ đề quả tự thành.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
 
-## Kệ tự tánh chân Phật
+Kệ nói đất tâm chứa hạt giống, mưa rưới đều nảy mầm, đốn ngộ hoa tình rồi thì quả Bồ-đề tự thành. Phần trong ngoặc là âm Hán-Việt do dịch giả ghi kèm.
 
-<div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: chân như tự tánh là chân Phật - T2008</div><div class="kinh-body">
-<p class="han">「真如自性是真佛，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chân như tự tính thị chân Phật,</p>
-<p class="han">邪見三毒是魔王，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tà kiến tam độc thị ma vương,</p>
-<p class="han">邪迷之時魔在舍，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tà mê chi thời ma tại xá,</p>
-<p class="han">正見之時佛在堂。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chánh kiến chi thời Phật tại đường.</p>
-<p class="han">性中邪見三毒生，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tính trung tà kiến tam độc sanh,</p>
-<p class="han">即是魔王來住舍，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tức thị ma vương lai trú xá,</p>
-<p class="han">正見自除三毒心，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chánh kiến tự trừ tam độc tâm,</p>
-<p class="han">魔變成佛真無假。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma biến thành Phật chân vô giả.</p>
-<p class="han">法身報身及化身，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Pháp thân báo thân cập hoa thân,</p>
-<p class="han">三身本來是一身，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tam thân bản lai thị nhất thân,</p>
-<p class="han">若向性中能自見，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hướng tính trung năng tự kiến,</p>
-<p class="han">即是成佛菩提因。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tức thị thành Phật bồ-đề nhân.</p>
-<p class="han">本從化身生淨性，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bản tòng hoa thân sanh tịnh tính,</p>
-<p class="han">淨性常在化身中，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tịnh tính thường tại hoa thân trung,</p>
-<p class="han">性使化身行正道，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tính sử hoa thân hành chánh đạo,</p>
-<p class="han">當來圓滿真無窮。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương lai viên mãn chân vô cùng.</p>
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Tổ nói kệ rồi bảo: “Pháp kia không hai, tâm kia cũng vậy, đạo kia thanh tịnh, cũng không các tướng, các ông dè dặt chớ quán tịnh và để tâm kia không, tâm này vốn tịnh, không nên thủ xả, mỗi người tự nỗ lực tùy duyên đi vui vẻ.” Khi ấy cả thảy chúng đều làm lễ thối lui.</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ dạy pháp không hai, tâm cũng vậy, đạo thanh tịnh không các tướng. Ngài răn chớ quán tịnh và để tâm không, vì tâm vốn tịnh, không nên thủ xả; mỗi người tự nỗ lực tùy duyên. Đại chúng lễ lui.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Đến ngày mùng tám tháng bảy, Tổ chợt bảo đệ tử rằng: “Tôi muốn trở về Tân Châu, các ông hãy chóng sửa sang thuyền chèo.” Đại chúng đều buồn bã, cố cầm Tổ ở lại. Tổ bảo: “Chư Phật xuất hiện còn phải thị tịch Niết-bàn, có lại tất có đi, lý vẫn thường nhiên, hình hài của tôi đây trở về ắt có chỗ.”</p>
+<p class="viet">Chúng thưa: “Thầy từ đây đi, bao giờ mới trở về?”</p>
+<p class="viet">Tổ bảo: “Lá rụng về cội, trở lại không hẹn ngày.”</p>
+<p class="viet">Lại hỏi rằng: “Chánh pháp nhãn tạng truyền trao cho người nào?”</p>
+<p class="viet">Tổ bảo: “Người có đạo thì được, người không tâm thì thông.”</p>
+<p class="viet">Lại hỏi: “Về sau có nạn hay chăng?”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Mùng tám tháng bảy, Tổ muốn về Tân Châu; đại chúng cầm lại, Ngài nói chư Phật còn thị tịch, có đến tất có đi. Hỏi bao giờ trở về, Ngài đáp lá rụng về cội, trở lại không hẹn ngày. Hỏi Chánh pháp nhãn tạng trao cho ai, Ngài đáp người có đạo thì được, người không tâm thì thông; rồi hỏi về sau có nạn chăng.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Tổ bảo: “Tôi diệt độ khoảng năm, sáu năm, sẽ có một người đến cắt đầu của tôi, nghe tôi huyền ký rằng:</p>
+<p class="viet">Trên đầu nuôi thân,</p>
+<p class="viet">Nơi miệng để ăn,</p>
+<p class="viet">Gặp nạn họ Mãn,</p>
+<p class="viet">Dương Liễu làm quan.”</p>
+<p class="viet">(Đầu thượng dưỡng thân,</p>
+<p class="viet">Khẩu lý tu xan,</p>
+<p class="viet">Ngộ Mãn chi nạn,</p>
+<p class="viet">Dương Liễu vi quan.)</p>
+<p class="viet">Lại nói: “Tôi đi khoảng bảy mươi năm, có hai vị Bồ-tát từ phương Đông lại, một người xuất gia, một người tại gia, đồng thời hưng hóa, dựng lập tông tôi, kiến thiết những ngôi già-lam, xương long cho chánh pháp tiếp nối.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ huyền ký năm, sáu năm sau có người đến lấy đầu Ngài, qua bài kệ nói về nạn họ Mãn và quan Dương Liễu; phần trong ngoặc là âm Hán-Việt do dịch giả ghi kèm. Ngài cũng báo trước khoảng bảy mươi năm sau có hai vị Bồ-tát từ phương Đông, một xuất gia một tại gia, hưng hóa và dựng lập tông Ngài.
+
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Hỏi: “Chưa biết từ trước Phật Tổ ứng hiện đến nay, sự truyền thọ được bao nhiêu đời, mong Ngài thương xót chỉ dạy.”</p>
+<p class="viet">Tổ bảo: “Cổ Phật hiện ra đời đã vô số lượng, không thể kể hết, nay kể từ bảy đức Phật làm đầu.</p>
+<p class="viet">Thuở quá khứ kiếp Trang Nghiêm có:</p>
+<p class="viet">Phật Tì-bà-thi,</p>
+<p class="viet">Phật Thi-khí,</p>
+<p class="viet">Phật Tỳ-xá-phù;</p>
+<p class="viet">Hiền kiếp này có:</p>
+<p class="viet">Phật Câu-lưu-tôn,</p>
+<p class="viet">Phật Câu-na-hàm-mâu-ni,</p>
+<p class="viet">Phật Ca-diếp</p>
+<p class="viet">và Phật Thích-ca-văn.</p>
+<p class="viet">Đó là bảy đức Phật. Nay do đức Phật Thích-ca-văn đầu tiên truyền cho:</p>
+<p class="viet">Tôn giả Ma-ha-ca-diếp,</p>
+<p class="viet">Tổ thứ 2 là A-nan,</p>
+<p class="viet">Tổ thứ 3 là Thương-na-hòa-tu,</p>
+<p class="viet">Tổ thứ 4 là Ưu-ba-cúc-đa,</p>
+<p class="viet">Tổ thứ 5 là Đề-đa-ca,</p>
+<p class="viet">Tổ thứ 6 là Di-giá-ca,</p>
+<p class="viet">Tổ thứ 7 là Bà-tu-mật-đa,</p>
+<p class="viet">Tổ thứ 8 là Phật-đà-nan-đề,</p>
+<p class="viet">Tổ thứ 9 là Phục-đà-mật-đa,</p>
+<p class="viet">Tổ thứ 10 là Hiếp tôn-giả,</p>
+<p class="viet">Tổ thứ 11 là Phú-na-dạ-xa,</p>
+<p class="viet">Tổ thứ 12 là Mã Minh,</p>
+<p class="viet">Tổ thứ 13 là Ca-tỳ-ma-la,</p>
+<p class="viet">Tổ thứ 14 là Long Thọ,</p>
+<p class="viet">Tổ thứ 15 là Ca-na-đề-bà,</p>
+<p class="viet">Tổ thứ 16 là La-hầu-la-đa,</p>
+<p class="viet">Tổ thứ 17 là Tăng-già-nan-đề,</p>
+<p class="viet">Tổ thứ 18 là Già-da-xá-đa,</p>
+<p class="viet">Tổ thứ 19 là Cưu-ma-la-đa,</p>
+<p class="viet">Tổ thứ 20 là Xà-dạ-đa,</p>
+<p class="viet">Tổ thứ 21 là Bà-tu-bàn-đầu,</p>
+<p class="viet">Tổ thứ 22 là Ma-noa-la,</p>
+<p class="viet">Tổ thứ 23 là Hạc-lặc-na,</p>
+<p class="viet">Tổ thứ 24 là Sư Tử,</p>
+<p class="viet">Tổ thứ 25 là Bà-xá-tư-đa,</p>
+<p class="viet">Tổ thứ 26 là Bất-như-mật-đa,</p>
+<p class="viet">Tổ thứ 27 là Bát-nhã-đa-la,</p>
+<p class="viet">Tổ thứ 28 là Bồ-đề-đạt-ma, Ngài cũng là Sơ Tổ ở Trung Hoa,</p>
+<p class="viet">Tổ thứ 29 là Huệ Khả,</p>
+<p class="viet">Tổ thứ 30 là Tăng Xán,</p>
+<p class="viet">Tổ thứ 31 là Đạo Tín,</p>
+<p class="viet">Tổ thứ 32 là Hoằng Nhẫn,</p>
+<p class="viet">Huệ Năng là Tổ thứ 33.</p>
+<p class="viet">Từ trước chư Tổ mỗi vị đều có bẩm thừa, các ông về sau phải theo thứ tự truyền trao, chớ khiến sai lầm.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Được hỏi về sự truyền thừa, Tổ kể bảy đức Phật từ Tì-bà-thi đến Thích-ca-văn, rồi các Tổ từ Tôn giả Ma-ha-ca-diếp. Ngài kể lần lượt đến Tổ thứ 28 là Bồ-đề-đạt-ma, Sơ Tổ ở Trung Hoa, qua Huệ Khả, Tăng Xán, Đạo Tín, Hoằng Nhẫn, và Ngài là Tổ thứ 33. Tổ dặn về sau phải theo thứ tự truyền trao, chớ để sai lầm.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Năm thứ hai niên hiệu Tiên Thiên (713 DL), năm Quí Sửu ngày mùng ba tháng tám (tháng mười hai năm ấy đổi là Khai Nguyên), Tổ ở tại chùa Quốc Ân sau buổi ngọ trai, bảo các đồ chúng rằng: “Các ông mỗi người cứ ngồi y chỗ cũ, tôi cùng các ông từ biệt.”</p>
+<p class="viet">Ngài Pháp Hải bạch rằng: “Hòa thượng để lại giáo pháp gì khiến cho những người mê đời sau được thấy Phật tánh?”</p>
+<p class="viet">Tổ bảo: “Các ông lắng nghe, những người mê đời sau nếu biết chúng sanh tức là Phật tánh, nếu chẳng biết chúng sanh muôn kiếp tìm Phật cũng khó gặp. Nay tôi dạy các ông biết tự tâm chúng sanh, thấy tự tâm Phật tánh. Muốn cầu thấy Phật, chỉ biết chúng sanh, chỉ vì chúng sanh mê Phật, chẳng phải Phật mê chúng sanh. Tự tánh nếu ngộ, chúng sanh là Phật, tự tánh nếu mê Phật là chúng sanh, tự tánh bình đẳng chúng sanh là Phật, tự tánh tà hiểm Phật là chúng sanh. Tâm các ông nếu hiểm khúc tức Phật ở trong chúng sanh, một niệm bình trực tức là chúng sanh thành Phật. Tâm tôi tự có Phật, tự Phật đó là chân Phật, nếu tự không có tâm Phật thì chỗ nào cầu được chân Phật ? Các ông tự tâm là Phật lại chớ hồ nghi, ngoài không một vật mà hay dựng lập đều là bản tâm sanh ra muôn pháp, nên kinh nói tâm sanh các thứ pháp sanh, tâm diệt các thứ pháp diệt. Nay tôi để bài kệ cùng các ông từ biệt gọi là Tự Tánh Chân Phật Kệ, người đời sau biết được ý kệ này, tự thấy bản tâm, tự thành Phật đạo. Kệ rằng:</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Ngày mùng ba tháng tám năm 713, sau ngọ trai ở chùa Quốc Ân, Tổ từ biệt đại chúng. Pháp Hải xin lời dạy cho người mê đời sau; Tổ dạy biết chúng sanh tức thấy Phật tánh, vì chúng sanh mê Phật chứ không phải Phật mê chúng sanh. Tự tánh ngộ thì chúng sanh là Phật, mê thì Phật là chúng sanh; một niệm bình trực là chúng sanh thành Phật, tâm sanh thì các pháp sanh, tâm diệt thì các pháp diệt. Ngài để lại bài Tự Tánh Chân Phật Kệ.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
 <p class="viet">Chân như tự tánh là chân Phật,</p>
 <p class="viet">Tà kiến tam độc là ma vương,</p>
 <p class="viet">Khi tà mê ma ở trong nhà,</p>
@@ -195,34 +305,10 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Tánh tịnh thường ở trong hóa thân,</p>
 <p class="viet">Tánh khiến hóa thân hành chánh đạo,</p>
 <p class="viet">Về sau viên mãn thật không cùng.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a08–a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
-
-<div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: chẳng thấy tự tánh mà tìm Phật bên ngoài - T2008</div><div class="kinh-body">
-<p class="han">今生若遇頓教門，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kim sanh nhược ngộ đốn giáo môn,</p>
-<p class="han">忽悟自性見世尊，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hốt ngộ tự tính kiến Thế Tôn,</p>
-<p class="han">若欲修行覓作佛，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược dục tu hành mịch tác Phật,</p>
-<p class="han">不知何處擬求真？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất tri hà xử nghĩ cầu chân?</p>
-<p class="han">若能心中自見真，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược năng tâm trung tự kiến chân,</p>
-<p class="han">有真即是成佛因，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu chân tức thị thành Phật nhân,</p>
-<p class="han">不見自性外覓佛，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất kiến tự tính ngoại mịch Phật,</p>
-<p class="han">起心總是大癡人。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khởi tâm tổng thị đại si nhân.</p>
-<p class="han">頓教法門今已留，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đốn giáo pháp môn kim dĩ lưu,</p>
-<p class="han">救度世人須自修，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cứu độ thế nhân tu tự tu,</p>
-<p class="han">報汝當來學道者，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Báo nhữ đương lai học đạo giả,</p>
-<p class="han">不作此見大悠悠。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất tác thử kiến đại du du.”</p>
+<p class="viet">Tánh dâm vốn là nhân tánh tịnh,</p>
+<p class="viet">Trừ dâm tức là thân tánh tịnh,</p>
+<p class="viet">Trong tánh mỗi tự lìa ngũ dục,</p>
+<p class="viet">Thấy tánh sát-na tức là chân.</p>
 <p class="viet">Đời này nếu gặp pháp đốn giáo,</p>
 <p class="viet">Chợt ngộ tự tánh thấy được Phật,</p>
 <p class="viet">Nếu muốn tu hành mong làm Phật,</p>
@@ -235,16 +321,81 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Cứu độ người đời phải tự tu,</p>
 <p class="viet">Bảo ông người học đạo đời sau,</p>
 <p class="viet">Không khởi thấy này rất xa xôi.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a18–a23 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
 
-## Lời dặn cuối
+Kệ dạy chân như tự tánh là chân Phật, tà kiến tam độc là ma vương; tà mê thì ma ở trong nhà, chánh kiến thì Phật ở trong nhà. Ba thân xưa nay là một thân, nhằm trong tánh tự thấy là nhân thành Phật; trong tánh lìa ngũ dục, thấy tánh trong sát-na là chân. Không thấy tự tánh mà tìm Phật bên ngoài là người đại si; pháp môn đốn giáo lưu truyền để người đời tự tu.
 
-<div class="kinh"><div class="kinh-head">Phẩm Phó Chúc: chớ khóc lóc theo thế gian - T2008</div><div class="kinh-body">
-<p class="han">師說偈已，告曰：「汝等好住。吾滅度後，莫作世情悲泣雨淚，受人弔問、身著孝服，非吾弟子，亦非正法。但識自本心，見自本性，無動無靜，無生無滅，無去無來，無是無非，無住無往。恐汝等心迷，不會吾意，今再囑汝，令汝見性。吾滅度後，依此修行，如吾在日；若違吾教，縱吾在世，亦無有益。」復說偈曰：</p>
+### Đoạn 17
+
+<div class="kinh"><div class="kinh-head">Đoạn 17 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">(Chân như tự tánh thị chân Phật,</p>
+<p class="viet">Tà kiến tam độc thị ma vương,</p>
+<p class="viet">Tà mê chi thời ma tại xá,</p>
+<p class="viet">Chánh kiến chi thời Phật tại đường.</p>
+<p class="viet">Tánh trung tà kiến tam độc sanh,</p>
+<p class="viet">Tức thị ma vương lai trụ xá,</p>
+<p class="viet">Chánh kiến tự trừ tam độc tâm,</p>
+<p class="viet">Ma biến thành Phật chân vô giả.</p>
+<p class="viet">Pháp thân, báo thân cập hóa thân,</p>
+<p class="viet">Tam thân bản lai thị nhất thân,</p>
+<p class="viet">Nhược hướng tánh trung năng tự kiến,</p>
+<p class="viet">Tức thị thành Phật Bồ đề nhân.</p>
+<p class="viet">Bản tùng hóa thân sanh tịnh tánh,</p>
+<p class="viet">Tịnh tánh thường tại hóa thân trung,</p>
+<p class="viet">Tánh sử hóa thân hành chánh đạo,</p>
+<p class="viet">Đương lai viên mãn chân vô cùng.</p>
+<p class="viet">Dâm tánh bản thị tịnh tánh nhân,</p>
+<p class="viet">Trừ dâm tức thị tịnh tánh thân,</p>
+<p class="viet">Tánh trung các tự ly ngũ dục,</p>
+<p class="viet">Kiến tánh sát na tức thị chân.</p>
+<p class="viet">Kim sanh nhược ngộ đốn giáo môn,</p>
+<p class="viet">Hốt ngộ tự tánh kiến Thế Tôn,</p>
+<p class="viet">Nhược dục tu hành mích tác Phật,</p>
+<p class="viet">Bất tri hà xứ nghĩ cầu chân.</p>
+<p class="viet">Nhược năng tâm trung tự kiến chân,</p>
+<p class="viet">Hữu chân tức thị thành Phật nhân,</p>
+<p class="viet">Bất kiến tự tánh ngoại mích Phật,</p>
+<p class="viet">Khởi tâm tổng thị đại si nhân.</p>
+<p class="viet">Đốn giáo pháp môn kim dĩ lưu,</p>
+<p class="viet">Cứu độ thế nhân tu tự tu,</p>
+<p class="viet">Báo nhữ đương lai học đạo giả,</p>
+<p class="viet">Bất tác thử kiến đại du du.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Phần trong ngoặc là âm Hán-Việt bài Tự Tánh Chân Phật Kệ do dịch giả ghi kèm.
+
+### Đoạn 18
+
+<div class="kinh"><div class="kinh-head">Đoạn 18 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
 <p class="viet">Tổ nói kệ rồi bảo rằng: “Các ông ở lại an vui, sau khi tôi diệt độ, chớ làm theo thế gian khóc lóc như mưa, nhận lễ vật điếu tang, thân mặc hiếu phục, chẳng phải là đệ tử của tôi cũng không phải là chánh pháp. Chỉ biết tự bản tâm, thấy tự bản tánh, không động không tịnh, không sanh không diệt, không đi không lại, không phải không quấy, không trụ không vãng, e các ông trong tâm mê, không hiểu ý tôi, nay lại dặn dò các ông khiến các ông thấy tánh. Sau khi tôi diệt độ, y theo đây tu hành, như ngày tôi còn sống, nếu trái lời tôi dạy, giả sử tôi còn ở đời, cũng không có lợi ích gì. Tổ lại nói kệ rằng:</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 362a24–b01 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Ngơ ngơ không tu thiện,</p>
+<p class="viet">Ngáo ngáo không làm ác,</p>
+<p class="viet">Lặng lẽ dứt thấy nghe,</p>
+<p class="viet">Thênh thang tâm không dính.</p>
+<p class="viet">(Ngột ngột bất tu thiện,</p>
+<p class="viet">Đằng đằng bất tạo ác,</p>
+<p class="viet">Tịch tịch đoạn kiến văn,</p>
+<p class="viet">Đãng đãng tâm vô trước.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ dặn sau khi Ngài diệt độ chớ khóc lóc, nhận lễ điếu tang, mặc hiếu phục như thế gian, vì như thế không phải đệ tử Ngài, không phải chánh pháp. Chỉ biết bản tâm, thấy bản tánh, không động không tịnh, không sanh không diệt, không đi không lại; y đây tu hành thì như ngày Ngài còn sống. Ngài nói kệ cuối: không tu thiện, không làm ác, lặng dứt thấy nghe, thênh thang tâm không dính; phần trong ngoặc là âm Hán-Việt do dịch giả ghi kèm.
+
+### Đoạn 19
+
+<div class="kinh"><div class="kinh-head">Đoạn 19 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Tổ nói kệ rồi ngồi ngay thẳng đến canh ba, chợt bảo đệ tử rằng: “Tôi đi nhé!” Rồi im lặng mà hóa. Khi ấy mùi hương lạ đầy cả thất, có một móng trắng vòng giáp đất, trong rừng cây cối đều biến thành màu trắng, cầm thú kêu vang bi thương.</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ ngồi ngay thẳng đến canh ba, bảo "Tôi đi nhé" rồi im lặng thị tịch. Khi ấy hương lạ đầy thất, có cầu vồng trắng, cây rừng đổi màu trắng, cầm thú kêu thương.
+
+### Đoạn 20
+
+<div class="kinh"><div class="kinh-head">Đoạn 20 - HT. Thích Thanh Từ, phẩm thứ 10</div><div class="kinh-body">
+<p class="viet">Đến tháng mười một, quan liêu cùng môn nhân tăng tục ba quận Quảng, Thiều, Tân, đua nhau tới đón thân của Tổ, không giải quyết được việc tranh giành mới thắp hương khấn đảo rằng: “Khói hương chỉ về chỗ nào là Tổ về chỗ ấy.” Khi ấy khói hương bay thẳng về Tào Khê. Ngày mười ba tháng mười một dời thần khám và những y bát được truyền trở về. Năm kế tháng bảy mới mở khám, đệ tử Phương Biện dùng đất trầm tô lên trên, đệ tử nhớ lại lời huyền ký sẽ bị lấy đầu của Tổ, mới lấy sắt lá bao quanh cổ để giữ cổ của Tổ rồi đưa vào trong tháp, chợt trong tháp có hào quang trắng hiện ra thẳng lên trên trời, ba ngày mới tan. Thiều Châu tâu lên vua và phụng sắc lập bia ghi đạo hạnh của Tổ. Tổ sống bảy mươi sáu tuổi, hai mươi bốn tuổi được truyền y, năm ba mươi chín tuổi mới thế phát, nói pháp lợi sanh ba mươi bảy năm, đệ tử nối pháp bốn mươi ba người, người ngộ đạo siêu phàm không biết bao nhiêu mà tính. Tín y của Tổ Đạt-ma truyền, áo Ma Nạp cùng với bát báu của vua Trung Tông ban cho và tượng của Phương Biện đắp cùng với những đạo cụ của Tổ để tại đạo tràng Bảo Lâm, lưu truyền kinh Pháp Bảo Đàn để bày tông chỉ của Tổ, hưng long Tam Bảo và lợi ích quần sanh.</p>
+<p class="viet">« Kinh này có tổng cộng 1 quyển »</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 10; trích nguyên văn trọn đoạn</span></div></div>
+
+Quan liêu và tăng tục ba quận tranh nhau đón nhục thân, khấn khói hương chỉ về đâu thì Tổ về đó; khói bay thẳng về Tào Khê. Đệ tử nhớ lời huyền ký nên lấy sắt lá bao quanh cổ trước khi đưa vào tháp, có hào quang trắng ba ngày mới tan. Tổ thọ bảy mươi sáu tuổi, hai mươi bốn tuổi được truyền y, ba mươi chín tuổi thế phát, nói pháp ba mươi bảy năm, đệ tử nối pháp bốn mươi ba người; y bát và đạo cụ được lưu ở đạo tràng Bảo Lâm, kinh Pháp Bảo Đàn lưu truyền để bày tông chỉ. Dòng cuối ghi kinh gồm một quyển.
 
 ## Ý nghĩa
 
@@ -498,7 +649,6 @@ Phẩm thứ mười kể những ngày cuối của Lục Tổ. Bài này chỉ
 <p class="viet">Tổ nói kệ rồi ngồi ngay thẳng đến canh ba, chợt bảo đệ tử rằng: “Tôi đi nhé!” Rồi im lặng mà hóa. Khi ấy mùi hương lạ đầy cả thất, có một móng trắng vòng giáp đất, trong rừng cây cối đều biến thành màu trắng, cầm thú kêu vang bi thương.</p>
 <p class="viet">Đến tháng mười một, quan liêu cùng môn nhân tăng tục ba quận Quảng, Thiều, Tân, đua nhau tới đón thân của Tổ, không giải quyết được việc tranh giành mới thắp hương khấn đảo rằng: “Khói hương chỉ về chỗ nào là Tổ về chỗ ấy.” Khi ấy khói hương bay thẳng về Tào Khê. Ngày mười ba tháng mười một dời thần khám và những y bát được truyền trở về. Năm kế tháng bảy mới mở khám, đệ tử Phương Biện dùng đất trầm tô lên trên, đệ tử nhớ lại lời huyền ký sẽ bị lấy đầu của Tổ, mới lấy sắt lá bao quanh cổ để giữ cổ của Tổ rồi đưa vào trong tháp, chợt trong tháp có hào quang trắng hiện ra thẳng lên trên trời, ba ngày mới tan. Thiều Châu tâu lên vua và phụng sắc lập bia ghi đạo hạnh của Tổ. Tổ sống bảy mươi sáu tuổi, hai mươi bốn tuổi được truyền y, năm ba mươi chín tuổi mới thế phát, nói pháp lợi sanh ba mươi bảy năm, đệ tử nối pháp bốn mươi ba người, người ngộ đạo siêu phàm không biết bao nhiêu mà tính. Tín y của Tổ Đạt-ma truyền, áo Ma Nạp cùng với bát báu của vua Trung Tông ban cho và tượng của Phương Biện đắp cùng với những đạo cụ của Tổ để tại đạo tràng Bảo Lâm, lưu truyền kinh Pháp Bảo Đàn để bày tông chỉ của Tổ, hưng long Tam Bảo và lợi ích quần sanh.</p>
 <p class="viet">« Kinh này có tổng cộng 1 quyển »</p>
-<p class="viet">Tải về dạng file RTF</p>
 </div></div>
 <div class="kinh"><div class="kinh-head">Hán văn - CBETA T48 no. 2008, Lục Tổ Đại Sư Pháp Bảo Đàn Kinh, phẩm 10</div><div class="kinh-body">
 <p class="han">師一日喚門人法海、志誠、法達、神會、智常、智通、志徹、志道、法珍、法如等，曰：「汝等不同餘人，吾滅度後，各為一方師。吾今教汝說法，不失本宗：先須舉三科法門，動用三十六對，出沒即離兩邊。說一切法，莫離自性。忽有人問汝法，出語盡雙，皆取對法，來去相因。究竟二法盡除，更無去處。三科法門者，陰、界、入也。陰是五陰——色、受、想、行、識是也。入是十二入，外六塵——色、聲、香、味、觸、法；內六門——眼、耳、鼻、舌、身、意是也。界是十八界，六塵、六門、六識是也。</p>

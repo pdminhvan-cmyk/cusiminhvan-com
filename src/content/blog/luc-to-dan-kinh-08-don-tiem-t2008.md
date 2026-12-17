@@ -20,80 +20,147 @@ index: false
 
 Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà người đời gán cho hai dòng thiền. Bài này chỉ trích chính văn bản Hán và bản dịch của **HT. Thích Thanh Từ**, không trích lời chú và phần phiên âm của người dịch. Phiên âm Hán Việt trong khối trích kệ do máy sinh, chỉ để tham khảo.
 
-## Ngồi mãi không nằm có phải là thiền
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: kệ khi sống ngồi không nằm - T2008</div><div class="kinh-body">
-<p class="han">「生來坐不臥，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Sanh lai tọa bất ngoạ,</p>
-<p class="han">死去臥不坐，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tử khứ ngoạ bất tọa,</p>
-<p class="han">一具臭骨頭，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất cụ xú cốt đầu,</p>
-<p class="han">何為立功課？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà vi lập công khoá?”</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Thanh Từ), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">PHẨM THỨ TÁM: ĐỐN TIỆM</p>
+<p class="viet">Khi ấy Tổ ở chùa Bảo Lâm tại Tào Khê, còn Thần Tú Đại sư ở chùa Ngọc Tuyền tại Kinh Nam. Bấy giờ hai Tông thạnh hóa, người đều gọi là Nam Năng Bắc Tú nên có hai Tông Nam Bắc, chia ra đốn tiệm, mà người học không biết tông thú. Tổ bảo chúng rằng: “Pháp vốn một tông, người có Nam Bắc, pháp tức là một thứ, thấy có mau và chậm. Sao gọi là đốn tiệm? Pháp không có đốn tiệm, người có lợi căn, độn căn, nên gọi là đốn tiệm.” Nhưng đồ đệ của ngài Thần Tú thường chê Tổ sư Nam Tông là không biết một chữ, có cái gì hay. Thần Tú nói rằng: “Kia (Tổ Huệ Năng) được trí vô sư, thâm ngộ được pháp thượng thừa, tôi không bằng vậy. Vả lại Thầy tôi là Ngũ Tổ, chính Ngài truyền y pháp, há lại suông ư? Tôi hận không thể đi xa để thân cận, luống thọ ân Quốc vương, vậy những người các ông không nên kẹt ở đây, nên đến Tào Khê tham hỏi.” Một hôm Ngài sai đệ tử là Chí Thành rằng: “Ông thông minh nhiều trí, nên vì tôi mà đến Tào Khê nghe pháp, nếu nghe được điều gì, hết lòng ghi lấy, trở về nói cho tôi nghe.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Phẩm mở đầu bằng bối cảnh hai tông Nam Năng Bắc Tú. Lục Tổ dạy pháp vốn một tông, chỉ người có lợi căn, độn căn nên thấy có mau chậm mà gọi là đốn tiệm. Ngài Thần Tú cũng tự nhận không bằng Lục Tổ, khuyên đồ chúng đến Tào Khê tham hỏi, và sai Chí Thành đi nghe pháp về thuật lại.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Chí Thành vâng mệnh đến Tào Khê, theo chúng tham thỉnh, không nói từ đâu đến. Khi ấy Lục Tổ bảo chúng rằng: “Ngày nay có người trộm pháp đang ẩn trong hội này.” Chí Thành liền ra lễ bái và thưa đầy đủ việc của ông. Tổ bảo: “Ông từ Ngọc Tuyền lại nên là kẻ do thám.”</p>
+<p class="viet">Chí Thành đáp: “Không phải.”</p>
+<p class="viet">Tổ hỏi: “Sao được không phải?”</p>
+<p class="viet">Chí Thành thưa: “Chưa nói là phải, đã thưa rồi là không phải.”</p>
+<p class="viet">Tổ bảo: “Thầy ông dùng cái gì chỉ dạy chúng?”</p>
+<p class="viet">Chí Thành thưa: “Thường chỉ dạy Đại chúng trụ tâm quán tịnh, thường ngồi chẳng nằm.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Chí Thành đến Tào Khê theo chúng nghe pháp, không nói từ đâu đến, nhưng Lục Tổ đã biết có người "trộm pháp" trong hội. Chí Thành ra lễ bái thưa thật; ông đáp "chưa nói là phải, đã thưa rồi là không phải". Tổ hỏi cách ngài Thần Tú dạy chúng, Chí Thành thưa là trụ tâm quán tịnh, thường ngồi chẳng nằm.
+
+### Đoạn 3
+
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Tổ bảo: “Trụ tâm quán tịnh là bệnh chứ không phải thiền, thường ngồi là câu chấp nơi thân, đối với lý có lợi ích gì.</p>
+<p class="viet">Hãy lắng nghe bài kệ của tôi đây:</p>
 <p class="viet">Khi sống ngồi không nằm,</p>
 <p class="viet">Khi chết nằm không ngồi,</p>
 <p class="viet">Vốn là đầu xương thúi,</p>
 <p class="viet">Vì sao lập công khóa.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358b24–b25 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">(Sanh lai tọa bất ngọa,</p>
+<p class="viet">Tử khứ ngọa bất tọa,</p>
+<p class="viet">Nguyên thị xú cốt đầu,</p>
+<p class="viet">Hà vi lập công khóa.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
 
-## Giới định tuệ nơi đất tâm
+Lục Tổ bảo trụ tâm quán tịnh là bệnh chứ không phải thiền, thường ngồi là câu chấp nơi thân, đối với lý không lợi ích. Bài kệ chỉ rõ thân này sống thì ngồi, chết thì nằm, vốn chỉ là bộ xương hôi, đâu cần lập công khóa trên đó. Phần trong ngoặc là âm Hán-Việt bài kệ do dịch giả ghi kèm.
 
-<div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: kệ giới định tuệ tự tánh - T2008</div><div class="kinh-body">
-<p class="han">「心地無非自性戒，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tâm địa vô phi tự tính giới,</p>
-<p class="han">心地無癡自性慧，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tâm địa vô si tự tính tuệ,</p>
-<p class="han">心地無亂自性定，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tâm địa vô loạn tự tính định,</p>
-<p class="han">不增不減自金剛，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất tăng bất giảm tự kim cương,</p>
-<p class="han">身去身來本三昧。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thân khứ thân lai bản tam-muội.”</p>
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Chí Thành lại lễ bái thưa rằng: “Đệ tử ở chỗ Đại sư Thần Tú, học đạo chín năm mà không được khế ngộ. Ngày nay nghe Hòa thượng nói một bài kệ liền khế ngộ được bản tâm. Sanh tử là việc lớn, đệ tử xin Hòa thượng vì lòng đại bi chỉ dạy thêm.”</p>
+<p class="viet">Tổ bảo: “Tôi nghe Thầy ông dạy học nhân pháp giới định tuệ, chưa biết Thầy ông nói giới định tuệ, hành tướng như thế nào, ông vì tôi nói xem.”</p>
+<p class="viet">Chí Thành thưa: “Đại sư Thần Tú nói: Các điều ác chớ làm gọi là giới, các điều thiện vâng làm gọi là tuệ, tự tịnh ý mình gọi là định. Ngài Thần Tú nói như thế, chưa biết Hòa thượng lấy pháp gì dạy người?”</p>
+<p class="viet">Tổ bảo: “Nếu tôi nói có pháp cho người tức là nói dối ông, chỉ tùy phương mở trói, giả danh là tam-muội. Như Thầy ông nói giới định tuệ thật là không thể nghĩ bàn, nhưng chỗ thấy giới định tuệ của tôi lại khác.”</p>
+<p class="viet">Chí Thành thưa: “Giới định tuệ chỉ là một thứ vì sao lại có khác?”</p>
+<p class="viet">Tổ bảo: “Thầy ông nói giới định tuệ là tiếp người Đại thừa, còn tôi nói giới định tuệ là tiếp người Tối thượng thừa, ngộ hiểu chẳng đồng, thấy có mau và chậm; ông nghe tôi nói cùng với kia đồng hay chăng? Tôi nói pháp chẳng lìa tự tánh, lìa thể nói pháp thì gọi là nói tướng, tự tánh thường mê, phải biết tất cả muôn pháp đều từ nơi tự tánh khởi dụng, ấy là pháp Chân giới, Chân định, Chân tuệ, hãy lắng nghe tôi nói kệ đây:</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Chí Thành cầu dạy thêm; Tổ hỏi về giới định tuệ của ngài Thần Tú. Theo lời thuật: các điều ác chớ làm là giới, các điều thiện vâng làm là tuệ, tự tịnh ý mình là định. Lục Tổ nói giới định tuệ ấy tiếp người Đại thừa, còn của Ngài tiếp người Tối thượng thừa; Ngài nói pháp chẳng lìa tự tánh, vì muôn pháp đều từ tự tánh khởi dụng.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
 <p class="viet">Đất tâm không lỗi tự tánh giới,</p>
 <p class="viet">Đất tâm không si tự tánh tuệ,</p>
 <p class="viet">Đất tâm không loạn tự tánh định.</p>
 <p class="viet">Chẳng tăng chẳng giảm tự kim cang,</p>
 <p class="viet">Thân đến thân đi vốn tam-muội.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358c12–c14 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">(Tâm địa vô phi tự tánh giới,</p>
+<p class="viet">Tâm địa vô si tự tánh tuệ,</p>
+<p class="viet">Tâm địa vô loạn tự tánh định,</p>
+<p class="viet">Bất tăng bất giảm tự kim cang,</p>
+<p class="viet">Thân khứ thân lai bản tam muội.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: kệ trình của Chí Thành - T2008</div><div class="kinh-body">
-<p class="han">「五蘊幻身，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ngũ uẩn huyễn thân,</p>
-<p class="han">幻何究竟？</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Huyễn hà cứu cánh?</p>
-<p class="han">迴趣真如，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hồi thú chân như,</p>
-<p class="han">法還不淨。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Pháp hoàn bất tịnh.”</p>
+Bài kệ nêu giới định tuệ nơi tự tánh: tâm địa không lỗi là tự tánh giới, không si là tự tánh tuệ, không loạn là tự tánh định. Tự tánh chẳng tăng chẳng giảm như kim cang, thân đến thân đi vốn là tam-muội. Phần trong ngoặc là âm Hán-Việt do dịch giả ghi kèm.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Chí Thành nghe kệ rồi hối tạ, mới trình một bài kệ:</p>
 <p class="viet">“Năm uẩn thân huyễn hóa,</p>
 <p class="viet">Huyễn làm sao cứu kính,</p>
 <p class="viet">Xoay lại tìm chân như,</p>
 <p class="viet">Pháp trở thành bất tịnh.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 358c16–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">(Ngũ uẩn huyễn thân,</p>
+<p class="viet">Huyễn hà cứu kính,</p>
+<p class="viet">Hồi thú chân như,</p>
+<p class="viet">Pháp hoàn bất tịnh.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
 
-## Chí Triệt: thường và vô thường
+Chí Thành nghe kệ liền hối tạ và trình kệ: thân năm uẩn là huyễn hóa, huyễn thì làm sao rốt ráo; xoay lại tìm chân như thì pháp vẫn còn bất tịnh. Lời kệ cho thấy ông đã nhận ra chỗ còn kẹt của lối quán tịnh trước kia.
 
-<div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: kệ ngộ của Hành Xương - T2008</div><div class="kinh-body">
-<p class="han">「因守無常心，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhân thủ vô thường tâm,</p>
-<p class="han">佛說有常性，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết hữu thường tính,</p>
-<p class="han">不知方便者，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất tri phương tiện giả,</p>
-<p class="han">猶春池拾礫。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do xuân trì thiệp lịch.</p>
-<p class="han">我今不施功，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã kim bất thí công,</p>
-<p class="han">佛性而現前，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tính nhi hiện tiền,</p>
-<p class="han">非師相授與，</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phi sư tương thụ dữ,</p>
-<p class="han">我亦無所得。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã diệc vô sở đắc.”</p>
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Tổ liền ấn khả đó, lại bảo Chí Thành rằng: “Giới định tuệ của Thầy ông là khuyên dạy người tiểu căn tiểu trí, còn giới định tuệ của tôi là dạy người đại căn đại trí. Nếu ngộ được tự tánh cũng chẳng lập Bồ-đề, Niết-bàn, cũng chẳng lập giải thoát tri kiến, không một pháp có thể được mới hay dựng lập muôn pháp. Nếu hiểu được ý này cũng gọi là thân Phật, cũng gọi là Bồ-đề Niết-bàn, cũng gọi là giải thoát tri kiến. Người thấy tánh lập cũng được, không lập cũng được, đi lại tự do, không bị trệ ngại, ứng dụng tùy việc làm, nói năng tùy đáp, khắp hiện hóa thân, chẳng lìa tự tánh, liền được tự tại thần thông, du hí tam-muội, ấy gọi là kiến tánh.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Lục Tổ ấn khả và phân biệt: giới định tuệ của ngài Thần Tú khuyên người tiểu căn tiểu trí, của Ngài dạy người đại căn đại trí. Ngộ được tự tánh thì chẳng lập Bồ-đề, Niết-bàn, giải thoát tri kiến, không một pháp có thể được mới dựng lập muôn pháp. Người thấy tánh lập cũng được, không lập cũng được, đi lại tự do, ứng dụng tùy việc mà chẳng lìa tự tánh; ấy gọi là kiến tánh.
+
+### Đoạn 8
+
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Chí Thành lại thưa: “Thế nào là nghĩa chẳng lập?”</p>
+<p class="viet">Tổ bảo: “Tự tánh không lỗi, không si, không loạn, niệm niệm Bát-nhã quán chiếu, thường lìa pháp tướng, tự do tự tại, dọc ngang trọn được, có gì nên lập? Tự tánh tự ngộ, đốn ngộ, đốn tu cũng không thứ lớp, cho nên chẳng lập tất cả pháp. Các pháp là lặng lẽ, có thứ lớp gì?”</p>
+<p class="viet">Chí Thành liền lễ bái, nguyện làm người hầu hạ, sớm chiều không lười mỏi. Chí Thành là người Thái Hòa Cát Châu.</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Hỏi nghĩa chẳng lập, Tổ đáp: tự tánh không lỗi, không si, không loạn, niệm niệm Bát-nhã quán chiếu, thường lìa pháp tướng thì có gì nên lập. Tự tánh tự ngộ, đốn ngộ đốn tu, không có thứ lớp nên chẳng lập tất cả pháp. Chí Thành lễ bái xin làm người hầu hạ, sớm chiều không lười mỏi.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Tăng Chí Triệt: quê ở Giang Tây, họ Trương tên Hành Xương, thuở nhỏ là một hiệp khách. Từ khi chia ra hai tông Nam Bắc, hai vị Tông chủ tuy quên bỉ ngã, nhưng đồ chúng tranh nhau khởi yêu ghét. Khi ấy đệ tử của Bắc Tông tự lập ngài Thần Tú làm Tổ thứ sáu mà kỵ (vì) Lục Tổ được truyền y, mọi người đều nghe nên mới dạy Hành Xương đến ám sát Lục Tổ. Tổ tâm thông dự biết việc ấy nên liền để mười lượng vàng ở dưới tòa. Khi ấy ban đêm Hành Xương vào trong thất toan muốn hại Tổ, Tổ đưa cổ cho chém, Hành Xương liền vung kiếm chặt ba lần đều không thương tổn. Tổ bảo: “Kiếm chánh chẳng tà, kiếm tà chẳng chánh, chỉ nợ vàng của ông, không nợ mạng của ông.” Hành Xương hoảng hốt té xỉu, giây lâu mới tỉnh, cầu xin sám hối, liền nguyện xuất gia. Tổ liền cho vàng bảo: “Ông hãy đi, e đồ chúng trở lại hại ông, một ngày khác ông có thể đổi hình dáng mà trở lại, tôi sẽ nhận ông.” Hành Xương vâng lời dạy, giữa đêm trốn đi, sau theo Tăng xuất gia, thọ giới cụ túc, tinh cần tu hành. Một hôm ông nhớ lại lời Tổ, từ xa đến lễ ra mắt Tổ. Tổ bảo: “Tôi nhớ ông đã lâu, sao ông đến muộn vậy?”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Đoạn kể nhân duyên Tăng Chí Triệt, tên cũ Hành Xương, từng làm hiệp khách. Đồ chúng Bắc tông sai ông đến ám sát Lục Tổ; Tổ biết trước, để sẵn mười lượng vàng, đưa cổ cho chém mà ba lần kiếm đều không gây thương tổn. Tổ nói chỉ nợ vàng chứ không nợ mạng, cho vàng bảo đi; Hành Xương sau xuất gia, tinh cần tu hành rồi trở lại lễ Tổ.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Hành Xương thưa: “Trước nhờ ơn Hòa thượng xá tội, ngày nay tuy xuất gia khổ hạnh, trọn khó đền đáp ân đức, đâu mong được truyền pháp độ sanh ư? Đệ tử thường xem kinh Niết-bàn, chưa hiểu được nghĩa thường và vô thường, cúi xin Hòa thượng từ bi lược vì giải nói.”</p>
+<p class="viet">Tổ bảo: “Vô thường tức là Phật tánh, hữu thường tức là tâm phân biệt tất cả pháp thiện ác vậy.”</p>
+<p class="viet">Hành Xương thưa rằng: “Hòa thượng nói pháp rất trái với văn kinh.”</p>
+<p class="viet">Tổ bảo: “Ta được truyền tâm ấn của Phật, đâu dám trái với kinh Phật.”</p>
+<p class="viet">Hành Xương thưa: “Kinh nói Phật tánh là thường, Hòa thượng lại nói là vô thường, các pháp thiện ác cho đến tâm Bồ-đề đều là vô thường mà Hòa thượng lại nói là thường, đây tức trái nhau, khiến cho học nhân càng thêm nghi ngờ.”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Hành Xương thưa thường đọc kinh Niết-bàn mà chưa hiểu nghĩa thường và vô thường. Tổ đáp vô thường tức là Phật tánh, hữu thường tức là tâm phân biệt các pháp thiện ác. Ông cho rằng lời ấy trái với văn kinh, vì kinh nói Phật tánh là thường, các pháp là vô thường; Tổ khẳng định Ngài truyền tâm ấn Phật, đâu dám trái kinh Phật.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Tổ bảo: “Kinh Niết-bàn thuở xưa tôi có nghe Ni Vô Tận Tạng đọc một lần liền vì bà giảng nói, không có một chữ, một nghĩa nào không hiệp với văn kinh, cho đến vì ông nói cũng trọn không có hai thuyết.”</p>
+<p class="viet">Hành Xương thưa: “Học nhân thức lượng cạn tối, cúi mong Hòa thượng lượng theo mà từ bi khai thị.”</p>
+<p class="viet">Tổ bảo: “Ông biết chăng, Phật tánh nếu thường lại nói gì là các pháp thiện ác, cho đến cùng kiếp không có một người phát tâm Bồ-đề, nên tôi nói là vô thường, mà chính là đạo Chân thường của Phật nói. Lại tất cả pháp nếu là vô thường, tức mỗi vật đều có tự tánh, dung thọ sanh tử mà tánh Chân thường có chỗ bất biến, nên tôi nói thường chính là Phật nói nghĩa chân vô thường. Phật xưa vì phàm phu ngoại đạo chấp tà thường, còn các hàng Nhị thừa thường mà chấp là vô thường, cọng thành tám thứ điên đảo, nên trong giáo lý liễu nghĩa kinh Niết-bàn phá thiên kiến kia mà hiển bày Chân thường, Chân lạc, Chân ngã, Chân tịnh. Nay ông y theo lời nói mà trái với nghĩa, dùng đoạn diệt vô thường và xác định cái tử thường mà lầm hiểu lời nói mầu nhiệm viên diệu tối hậu của Phật, dù có xem một ngàn biến kinh thì có lợi ích gì?”</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ dẫn việc từng nghe Ni Vô Tận Tạng đọc kinh Niết-bàn và giảng không sai nghĩa kinh. Ngài giải thích: nếu Phật tánh là thường thì còn nói gì các pháp thiện ác, trọn kiếp không ai phát tâm Bồ-đề, nên Ngài nói vô thường; nếu các pháp vô thường thì mỗi vật đều có tự tánh chịu sanh tử, nên Ngài nói thường. Kinh Niết-bàn phá thiên chấp của phàm phu và Nhị thừa mà hiển bày chân thường, chân lạc, chân ngã, chân tịnh; y lời trái nghĩa thì đọc ngàn biến cũng không ích gì.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Hành Xương bỗng nhiên đại ngộ, liền nói kệ rằng:</p>
 <p class="viet">“Vì giữ tâm vô thường,</p>
 <p class="viet">Phật nói có tánh thường,</p>
 <p class="viet">Không biết được phương tiện,</p>
@@ -102,23 +169,63 @@ Phẩm thứ tám nói về chuyện đốn (nhanh) và tiệm (dần) mà ngư�
 <p class="viet">Mà Phật tánh hiện tiền,</p>
 <p class="viet">Không phải Thầy trao cho,</p>
 <p class="viet">Tôi cũng không sở đắc.”</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359b07–b10 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">(Nhân thủ vô thường tâm,</p>
+<p class="viet">Phật thuyết hữu thường tánh,</p>
+<p class="viet">Bất tri phương tiện giả,</p>
+<p class="viet">Du xuân trì thập lịch.</p>
+<p class="viet">Ngã kim bất thi công,</p>
+<p class="viet">Phật tánh nhi hiện tiền,</p>
+<p class="viet">Phi sư tương thọ dữ,</p>
+<p class="viet">Ngã diệc vô sở đắc.)</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
 
-<div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: đặt tên Chí Triệt - T2008</div><div class="kinh-body">
-<p class="han">師曰：「汝今徹也，宜名志徹。」徹禮謝而退。</p>
+Hành Xương bỗng nhiên đại ngộ và nói kệ: vì giữ tâm vô thường nên Phật nói tánh thường; không biết phương tiện thì như nhặt sỏi trong ao xuân. Nay chẳng dụng công mà Phật tánh hiện tiền, không phải thầy trao, mình cũng không được gì. Phần trong ngoặc là âm Hán-Việt do dịch giả ghi kèm.
+
+### Đoạn 13
+
+<div class="kinh"><div class="kinh-head">Đoạn 13 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
 <p class="viet">Tổ bảo: “Nay ông mới triệt vậy, nên đặt tên ông là Chí Triệt.” Chí Triệt lễ tạ mà lui.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359b11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
 
-## Dẹp tâm hơn thua
+Tổ ấn khả và đặt tên là Chí Triệt, nghĩa là nay ông mới thấu triệt. Chí Triệt lễ tạ mà lui.
 
-<div class="kinh"><div class="kinh-head">Phẩm Đốn Tiệm: lời dạy khi các tông nạn vấn nhau - T2008</div><div class="kinh-body">
-<p class="han">師見諸宗難問咸起惡心，多集座下愍而謂曰：「學道之人，一切善念惡念應當盡除。無名可名，名於自性，無二之性，是名實性。於實性上建立一切教門，言下便須自見。」諸人聞說，總皆作禮，請事為師。</p>
+### Đoạn 14
+
+<div class="kinh"><div class="kinh-head">Đoạn 14 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Có một chú bé tên là Thần Hội: ở Tương Dương, con nhà họ Cao, mười ba tuổi, từ chùa Ngọc Tuyền đến tham lễ.</p>
+<p class="viet">Tổ hỏi: “Tri thức từ xa nhọc nhằn đến lại đem được cái gốc đến chăng? Nếu có gốc thì nên biết được ông chủ, thử nói xem?”</p>
+<p class="viet">Thần Hội thưa: “Lấy vô trụ làm gốc, thấy tức là chủ.”</p>
+<p class="viet">Tổ bảo: “Ông Sa-di này đâu nên nói như thế.”</p>
+<p class="viet">Thần Hội liền hỏi: “Hòa thượng tọa thiền lại thấy hay chẳng thấy?”</p>
+<p class="viet">Tổ cầm gậy đánh ba gậy hỏi: “Tôi đánh ông đau hay chẳng đau?”</p>
+<p class="viet">Thần Hội đáp: “Cũng đau cũng không đau.”</p>
+<p class="viet">Tổ bảo: “Tôi cũng thấy cũng chẳng thấy.”</p>
+<p class="viet">Thần Hội hỏi: “Thế nào là cũng thấy cũng chẳng thấy?”</p>
+<p class="viet">Tổ bảo: “Chỗ thấy của tôi thường thấy những lỗi lầm nơi tâm mình, không thấy phải quấy tốt xấu của người khác, ấy do cũng thấy mà cũng chẳng thấy. Ông nói cũng đau cũng chẳng đau là thế nào? Nếu ông chẳng đau thì đồng như cây đá, nếu ông đau thì đồng vớùi phàm phu, tức khởi sân hận, ông về trước thấy và chẳng thấy là hai bên, đau chẳng đau là sanh diệt, ông tự tánh lại chẳng thấy mà dám đùa với người.”</p>
+<p class="viet">Thần Hội liền lễ bái sám hối. Tổ lại nói: “Tâm ông nếu mê chẳng thấy thì hỏi Thiện tri thức để tìm đường, còn tâm ông nếu ngộ tức tự thấy tánh, y pháp tu hành, ông tự mê không thấy tâm mình, trở lại hỏi ta thấy cùng chẳng thấy. Ta thấy thì tự biết há thay cái mê cho ông, nếu ông tự thấy cũng chẳng thay được cái mê cho ta, sao chẳng tự biết tự thấy mà hỏi ta thấy cùng chẳng thấy.” Thần Hội lại lễ hơn một trăm lạy, xin sám hối tội lỗi rồi siêng năng hầu hạ bên cạnh không rời.</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Chú bé Thần Hội mười ba tuổi từ chùa Ngọc Tuyền đến; ông đáp lấy vô trụ làm gốc, thấy tức là chủ, rồi hỏi Tổ ngồi thiền thấy hay chẳng thấy. Tổ đánh ba gậy hỏi đau hay không đau; Ngài dạy chỗ thấy của Ngài là thường thấy lỗi tâm mình, chẳng thấy quấy tốt xấu của người, còn đau với chẳng đau là sanh diệt, thấy với chẳng thấy là hai bên. Tâm mê thì hỏi thiện tri thức tìm đường, tâm ngộ thì tự thấy tánh mà y pháp tu; Thần Hội sám hối và hầu hạ bên Tổ.
+
+### Đoạn 15
+
+<div class="kinh"><div class="kinh-head">Đoạn 15 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
+<p class="viet">Một hôm Tổ bảo chúng: “Tôi có một vật không đầu, không đuôi, không danh, không tự, không lưng, không mặt, các người lại biết chăng?”</p>
+<p class="viet">Thần Hội bước ra nói rằng: “Ấy là bản nguyên của chư Phật, là Phật tánh của Thần Hội.”</p>
+<p class="viet">Tổ bảo: “Tôi đã nói với ông không danh không tự, ông liền gọi là bản nguyên, là Phật tánh, ông nhằm đi lấy cỏ tranh che đầu, cũng chỉ thành cái hạng tông đồ của tri giải.”</p>
+<p class="viet">Sau khi Tổ diệt độ, ngài Thần Hội vào Kinh Lạc, hoằng truyền pháp đốn giáo Tào Khê, viết quyển Hiển Tông Ký, thạnh hành ở đời, gọi là Thiền sư Hà Trạch.</p>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Tổ hỏi chúng về một vật không đầu đuôi, không danh tự; Thần Hội đáp đó là bản nguyên chư Phật, là Phật tánh của Thần Hội. Tổ quở vừa nói không danh tự mà ông liền đặt tên, về sau cũng chỉ thành hạng tông đồ tri giải. Đoạn cuối ghi sau khi Tổ diệt độ, ngài Thần Hội hoằng truyền đốn giáo Tào Khê, viết Hiển Tông Ký, gọi là Thiền sư Hà Trạch.
+
+### Đoạn 16
+
+<div class="kinh"><div class="kinh-head">Đoạn 16 - HT. Thích Thanh Từ, phẩm thứ 8</div><div class="kinh-body">
 <p class="viet">Tổ thấy các tông nạn vấn nhau, đều khởi tâm ác, phần nhiều nhóm ở dưới tòa của Tổ, Ngài thương xót mới bảo rằng: “Người học đạo, tất cả niệm thiện, niệm ác nên phải dẹp sạch, không tên có thể gọi, ấy gọi là tự tánh, tánh không hai ấy gọi là thật tánh, trên thật tánh dựng lập tất cả giáo môn, ngay lời nói liền phải tự thấy.”</p>
 <p class="viet">Các người nghe nói, thảy đều làm lễ, xin thờ Ngài làm Thầy.</p>
-<span class="kinh-cite">Hán: CBETA, T48, no. 2008, p. 359c07–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T2008_001" target="_blank" rel="noopener">CBETA T2008_001</a>) · Bản dịch HT. Thích Thanh Từ (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-phap-bao-dan_kgkddcsp_viet1.html" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Thanh Từ, phẩm thứ 8; trích nguyên văn trọn đoạn</span></div></div>
+
+Thấy các tông nạn vấn nhau, khởi tâm ác, Tổ thương xót dạy: người học đạo nên dẹp sạch niệm thiện niệm ác, cái không tên có thể gọi ấy là tự tánh; tánh không hai là thật tánh, trên thật tánh dựng lập mọi giáo môn, ngay lời nói phải tự thấy. Mọi người nghe xong đều lễ bái xin thờ Ngài làm Thầy.
 
 ## Ý nghĩa
 

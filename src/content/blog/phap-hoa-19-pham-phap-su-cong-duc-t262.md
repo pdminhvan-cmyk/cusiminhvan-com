@@ -22,44 +22,128 @@ Bồ-tát Thường Tinh Tấn là người nghe. Đức Phật đi lần lượ
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
-## Năm hạnh và sáu căn
+## Đi theo kinh: từng đoạn, đúng thứ tự
 
-<div class="kinh"><div class="kinh-head">Tám trăm, nghìn hai trăm công đức - T262 phẩm 19</div><div class="kinh-body">
-<p class="han">爾時佛告常精進菩薩摩訶薩：若善男子、善女人，受持是法華經，若讀、若誦、若解說、若書寫，是人當得八百眼功德、千二百耳功德、八百鼻功德、千二百舌功德、八百身功德、千二百意功德，以是功德、莊嚴六根，皆令清淨。是善男子、善女人，父母所生清淨肉眼，見於三千大千世界內外所有山林河海，下至阿鼻地獄，上至有頂，亦見其中一切眾生，及業因緣、果報生處，悉見悉知。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời Phật cáo thường tinh tiến Bồ-tát ma-ha-tát: Nhược thiện nam tử, thiện nữ nhân, thọ trì thị Pháp-Hoa kinh, nhược độc, nhược tụng, nhược giải thuyết, nhược thư tả, thị nhân đương đắc bát bách nhãn công đức, thiên nhị bách nhĩ công đức, bát bách tỷ công đức, thiên nhị bách thiệt công đức, bát bách thân công đức, thiên nhị bách ý công đức, dĩ thị công đức, trang nghiêm lục căn, giai lệnh thanh tịnh. Thị thiện nam tử, thiện nữ nhân, phụ mẫu sở sinh thanh tịnh nhục nhãn, kiến ư tam thiên đại thiên thế giới nội ngoại sở hữu sơn lâm hà hải, hạ chí A-tỳ địa ngục, thượng chí hữu đỉnh, diệc kiến kỳ trung nhất thiết chúng sinh, cập nghiệp nhân duyên, quả báo sinh xứ, tất kiến tất tri.</p>
+Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn trích nguyên văn bản Việt (HT. Thích Trí Tịnh dịch), kèm vài câu dẫn giải bám sát nội dung đoạn ấy.
+
+### Đoạn 1
+
+<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
 <p class="viet">Lúc bấy giờ, Phật bảo Ngài Thường Tinh Tấn Đại Bồ Tát rằng:</p>
 <p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn thọ trì kinh Pháp Hoa này, hoặc đọc, hoặc tụng, hoặc giải nói, hoặc biên chép, người đó sẽ được 800 công đức nơi mắt, 1200 công đức nơi tai, 800 công đức nơi mũi, 1200 công đức nơi lưỡi, 800 công đức nơi thân, 1200 công đức nơi ý, dùng những công đức này trang nghiêm Lục căn đều được thanh tịnh.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Đức Phật bảo Bồ Tát Thường Tinh Tấn: người thiện nam, thiện nữ thọ trì kinh Pháp Hoa, hoặc đọc, tụng, giải nói, biên chép, sẽ được tám trăm công đức nơi mắt, một nghìn hai trăm nơi tai, tám trăm nơi mũi, một nghìn hai trăm nơi lưỡi, tám trăm nơi thân, một nghìn hai trăm nơi ý; dùng các công đức ấy trang nghiêm sáu căn đều được thanh tịnh.
+
+### Đoạn 2
+
+<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
 <p class="viet">Thiện nam tử và Thiện nữ nhơn đó, nhục nhãn thanh tịnh của cha mẹ sanh ra, thấy khắp cõi Tam thiên Đại thiên, trong ngoài có những núi, rừng, sông, biển, dưới đến địa ngục A Tỳ, trên đến cõi trời Hữu Đảnh, cũng thấy tất cả chúng sanh trong đó và nghiệp nhân duyên quả báo chỗ sanh ra thảy đều thấy biết.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 47c03-c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-19-phap-su-cong-duc/" target="_blank" rel="noopener">bản gốc</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
-</div></div>
+<p class="viet">Khi đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Nếu người ở trong chúng<br>Dùng tâm không sợ sệt<br>Nói kinh Pháp Hoa này<br>Ông nghe công đức đó<br>Người đó được 800<br>Công đức thù thắng nhãn<br>Do dùng đây trang nghiêm<br>Mắt kia rất thanh tịnh.<br>Mắt thịt cha mẹ sanh<br>Thấy cả cõi tam thiên<br>Trong ngoài núi Di Lâu<br>Núi Tu Di, Thiết Vi<br>Và các núi rừng khác<br>Biển lớn nước sông ngòi<br>Dưới đến ngục A Tỳ<br>Trên đến trời Hữu Đảnh<br>Chúng sanh ở trong đó<br>Tất cả đều thấy rõ<br>Dầu chưa được thiên nhãn<br>Sức nhục nhãn như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
 
-Con số 800 và 1.200 công đức thuộc lối tính của luận gia, không cần đong đếm. Điều đáng chú ý là chữ "con mắt thịt cha mẹ sanh" (<span class="han">父母所生清淨肉眼</span>): kinh không nói đến thiên nhãn, mà nói chính con mắt bình thường trở nên trong sạch. Kinh Pali dạy y như vậy về "phòng hộ các căn": thấy sắc mà không nắm giữ tướng chung, tướng riêng để tham ưu khỏi xâm nhập ([MN 38](/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/)). Thấy biết "nghiệp nhân duyên quả báo" là thấy [duyên khởi](/tra-cuu/duyen-khoi/) nơi mọi hiện tượng.
+Với mắt thịt thanh tịnh do cha mẹ sinh, người ấy thấy khắp cõi tam thiên đại thiên: núi rừng sông biển, dưới đến địa ngục A Tỳ, trên đến cõi trời Hữu Đảnh, thấy chúng sinh trong đó cùng nghiệp nhân duyên quả báo nơi họ sinh ra. Kệ tụng nhắc lại: dù chưa được thiên nhãn, sức của nhục nhãn đã như thế.
 
-## Lưỡi biến thành cam lồ
+### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Thiệt căn thanh tịnh - T262 phẩm 19 - T262 phẩm 19</div><div class="kinh-body">
-<p class="han">復次，常精進！若善男子、善女人，受持是經，若讀、若誦、若解說、若書寫，得千二百舌功德。若好、若醜，若美、不美，及諸苦澁物，在其舌根，皆變成上味，如天甘露，無不美者。若以舌根於大眾中有所演說，出深妙聲，能入其心，皆令歡喜快樂。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, thường tinh tiến! Nhược thiện nam tử, thiện nữ nhân, thọ trì thị kinh, nhược độc, nhược tụng, nhược giải thuyết, nhược thư tả, đắc thiên nhị bách thiệt công đức. Nhược hảo, nhược xú, nhược mỹ, bất mỹ, cập chư khổ sáp vật, tại kỳ thiệt căn, giai biến thành thượng vị, như thiên cam lộ, vô bất mỹ giả. Nhược dĩ thiệt căn ư đại chúng trung hữu sở diễn thuyết, xuất thâm diệu thanh, năng nhập kỳ tâm, giai lệnh hoan hỷ khoái lạc.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Lại nữa, Thường Tinh Tấn! Nếu có người Thiện nam tử, Thiện nữ nhơn, thọ trì kinh này, hoặc đọc, hoặc tụng, hoặc biên chép, hoặc giải nói, được 1200 nhĩ công đức, dùng tai thanh tịnh đó, nghe khắp cõi tam thiên, dưới đến địa ngục Vô Gián, trên đến trời Hữu Đảnh, trong ngoài các thứ lời lẽ giọng tiếng.</p>
+<p class="viet">Tiếng voi, tiếng ngựa, tiếng xe, tiếng trâu, tiếng khóc la, tiếng buồn than, tiếng ốc; tiếng trống, tiếng chuông, tiếng linh, tiếng cười, tiếng nói, tiếng trai, tiếng gái, tiếng đồng tử, tiếng đồng nữ, tiếng pháp, tiếng phi pháp, tiếng khổ, tiếng vui, tiếng phàm phu, tiếng thánh nhân, tiếng đáng ưa, tiếng chẳng đáng ưa, tiếng trời, tiếng rồng, tiếng Dạ xoa, tiếng Càn thát bà, tiếng A tu la, tiếng Ca nâu la, tiếng Khẩn na la, tiếng Ma hầu na dà, tiếng lửa, tiếng nước, tiếng gió, tiếng địa ngục, tiếng súc sanh, tiếng ngạ quỷ, tiếng Tỳ kheo, tiếng Tỳ kheo ni, tiếng Thanh văn, tiếng Bích chi Phật, tiếng Bồ Tát, tiếng Phật.</p>
+<p class="viet">Nói tóm đó, trong cõi Tam thiên Đại thiên, tất cả trong ngoài các thứ tiếng, dầu chưa được thiên nhĩ dùng tai tầm thường thanh tịnh của cha mẹ sanh thảy đều nghe biết, phân biệt các tiếng tăm như thế, mà chẳng hư Nhĩ căn.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Với một nghìn hai trăm công đức nơi tai, người ấy nghe khắp mọi âm thanh trong cõi tam thiên: tiếng voi ngựa xe, chuông trống, khóc cười, trai gái, pháp và phi pháp, khổ và vui, phàm và thánh, tiếng tám bộ chúng, ba đường ác, cho đến tiếng Thanh văn, Bích chi Phật, Bồ Tát và Phật. Dù chưa được thiên nhĩ, chỉ dùng tai thường cha mẹ sinh mà nghe biết, phân biệt được, nhĩ căn không bị hư.
+
+### Đoạn 4
+
+<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Lúc đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Tai cha mẹ sanh ra<br>Trong sạch không đục nhơ<br>Dù tai này thường nghe<br>Cả tiếng cõi Tam thiên<br>Tiếng voi, ngựa, trâu, xe<br>Tiếng chung linh loa cổ<br>Tiếng cầm, sắc, không hầu<br>Tiếng ống tiêu, ống dịch<br>Tiếng ca hay thanh tịnh<br>Nghe đó mà chẳng ham.<br>Tiếng vô số giống người<br>Nghe đều hiểu rõ được<br>Lại nghe tiếng các trời<br>Tiếng ca rất nhiệm mầu<br>Và nghe tiếng trai, gái,<br>Tiếng đồng tử, đồng nữ<br>Trong núi sông hang hiểm<br>Tiếng Ca lăng tần dà<br>Cộng mạng các chim thảy<br>Đều nghe tiếng của nó.<br>Địa ngục các đau đớn<br>Các thứ tiếng độc khổ<br>Ngạ quỷ đói khát bức<br>Tiếng tìm cầu uống ăn<br>Các hàng A tu la<br>Ở nơi bên biển lớn<br>Lúc cùng nhau nói năng<br>Vang ra tiếng tăm lớn<br>Như thế người nói pháp<br>An trụ ở trong đây<br>Xa nghe các tiếng đó<br>Mà chẳng hư Nhĩ căn<br>Trong cõi nước mười phương<br>Cầm thú kêu hô nhau<br>Người nói kinh Pháp Hoa<br>Ở đây đều nghe đó<br>Trên các trời Phạm Thế<br>Quang Âm cùng Biến Tịnh<br>Nhẫn đến trời Hữu Đảnh<br>Tiếng tăm của kia nói<br>Pháp sư ở nơi đây<br>Thảy đều được nghe đó.<br>Tất cả chúng Tỳ kheo<br>Và các Tỳ kheo ni<br>Hoặc đọc tụng kinh điển,<br>Hoặc vì người khác nói<br>Pháp sư ở nơi đây<br>Thảy đều được nghe đó.<br>Lại có các Bồ tát<br>Đọc tụng nơi kinh pháp<br>Hoặc vì người khác nói<br>Soạn tập giải nghĩa kinh<br>Các tiếng tăm như thế<br>Thảy đều được nghe đó.<br>Các Phật đấng Đại thánh<br>Giáo hóa hàng chúng sanh<br>Ở trong các Đại hội<br>Diễn nói pháp nhiệm mầu<br>Người trì Pháp Hoa nầy<br>Thảy đều được nghe đó.<br>Cõi Tam thiên Đại thiên<br>Các tiếng tăm trong ngoài<br>Dưới đến ngục A Tỳ<br>Trên đến trời Hữu Đảnh<br>Đều nghe tiếng tăm kia<br>Mà chẳng hư Nhĩ căn<br>Vì tai kia sáng lẹ<br>Đều hay phân biệt biết<br>Người trì kinh Pháp Hoa<br>Dầu chưa được thiên nhĩ<br>Chỉ dùng tai sanh ra<br>Công đức đã như thế.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: nghe tiếng nhạc hay mà chẳng ham, hiểu tiếng vô số giống người, nghe tiếng chư thiên, chim muông, tiếng khổ đau của địa ngục, ngạ quỷ, tiếng A tu la; nghe đến các tầng trời cao nhất, nghe Tỳ kheo, Bồ Tát tụng kinh, giảng nói, và nghe chư Phật nói pháp trong đại hội. Người trì Pháp Hoa dù chưa có thiên nhĩ, công đức của tai đã như thế.
+
+### Đoạn 5
+
+<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Lại nữa, Thường Tinh Tấn! Nếu có Thiện nam tử, Thiện nữ nhơn, thọ trì kinh này, hoặc đọc, hoặc tụng, hoặc giải nói, hoặc biên chép, trọn nên 800 tỷ công đức, dùng tỹ căn thanh tịnh đó, ngửi khắp cõi Tam thiên Đại thiên, trên dưới trong ngoài các thứ mùi: mùi hoa Tu mạn na, mùi hoa Xa đề, mùi hoa Mạt lợi, mùi hoa chiêm bặc, mùi hoa Ba la la, mùi hoa sen đỏ, mùi hoa sen xanh, mùi hoa sen trắng, mùi cây có hoa, mùi cây có trái, mùi chiên đàn, mùi trầm thủy, mùi Đa ma la bạt, mùi Đa da la, đến trăm nghìn thứ hòa lộn, hoặc là bột, hoặc là viên, hoặc là hương xoa, người trì kinh này ở trong đây đều có thể phân biệt.</p>
+<p class="viet">Và lại rõ biết mùi chúng sanh: mùi voi, mùi ngựa, mùi dê, trâu,… mùi trai, mùi gái, mùi đồng nữ và mùi cỏ cây lùm rừng, hoặc gần, hoặc xa, bao nhiêu thứ mùi có ra, thảy đều được ngữi rõ biết chẳng nhầm.</p>
+<p class="viet">Người trì kinh này dầu ở nơi đây cũng ngửi mùi trên các cõi trời: Mùi cây Ba lợi chất đa la, cây Câu bệ đa la, cùng mùi hoa Mạn đà la, hoa Đại mạn đa la, hoa Mạn thù sa, hoa Đại mạn thù sa, mùi gỗ chiên đàn, trầm thuỷ các thứ hương bột, mùi các hoa đẹp. Các thứ hương trời như thế hòa hợp thoảng ra mùi thơm đều ngửi biết.</p>
+<p class="viet">Lại ngửi mùi nơi thân của các vị trời: mùi của Thích Đề Hoàn Nhơn lúc ở trên thắng điện, năm món dục vui chơi, hoặc mùi lúc ở trên Diệu Pháp Đường vì các vị trời Đao Lợi nói pháp, hoặc mùi lúc dạo chơi trong vườn, cùng mùi nơi thân xác của các vị trời nam nữ khác, thảy đều xa ngửi biết. Xoay vần như thế nhẫn đến trời Phạm Thế, trên đến mùi nơi thân các vị trời Hữu Đảnh cũng đều ngửi biết.</p>
+<p class="viet">Và ngửi mùi hương của các vị trời đốt và mùi Thanh văn, mùi Bích chi Phật, mùi Bồ Tát, mùi nơi thân các Đức Phật, cũng đều xa ngửi biết chỗ ở của đó. Dầu ngửi biết hương ấy, nhưng nơi tỹ căn không hư không sai, nếu muốn phân biệt vì người khác nói, nghi nhớ không nhầm.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Với tám trăm công đức nơi mũi, người ấy ngửi và phân biệt mọi mùi trong cõi tam thiên: các loại hoa, hương chiên đàn, trầm thủy, mùi chúng sinh, cỏ cây xa gần; ngửi được hương trời, mùi thân chư thiên từ Đế Thích đến trời Hữu Đảnh, mùi Thanh văn, Bích chi Phật, Bồ Tát và thân chư Phật, biết chỗ ở của họ. Tỷ căn không hư không sai, muốn nói cho người thì nhớ không nhầm.
+
+### Đoạn 6
+
+<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Lúc đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Người đó mũi thanh tịnh<br>Ở trong thế giới này<br>Hoặc vật thơm hoặc hôi<br>Các thứ đều ngửi biết.<br>Tu mạn na, Xa đề<br>Đa ma la, chiên đàn<br>Trầm thủy và mùi quế<br>Mùi các thứ hoa trái<br>Và mùi các chúng sanh:<br>Mùi nam tử, nữ nhơn<br>Người nói pháp ở xa<br>Ngửi mùi biết chỗ nào.<br>Đại thế Chuyển luân vương<br>Tiểu chuyển luân và con<br>Bầy tôi, các cung nhân<br>Ngửi mùi biết chỗ nào.<br>Trân bảo đeo nơi thân<br>Cùng tạng báu trong đất<br>Bảo nữ của Luân vương<br>Ngửi hương biết chỗ nào.<br>Mọi người đồ nghiêm thân<br>Y phục và chuỗi ngọc<br>Các thứ hương xoa thân<br>Ngửi mùi biết thân kia.<br>Các trời hoặc đi, ngồi<br>Dạo chơi và thần biến<br>Người trì Pháp Hoa này<br>Ngửi mùi đều biết được.<br>Các cây hoa trái hột<br>Và mùi thơm dầu tô<br>Người trì kinh ở đây<br>Đều biết ở chỗ nào.<br>Các núi, chỗ sâu hiểm<br>Cây chiên đàn nở hoa<br>Chúng sanh ở trong đó<br>Ngửi mùi đều biết được.<br>Núi Thiết Vi, biển lớn<br>Các chúng sanh trong đất<br>Người trì kinh ngửi mùi<br>Đều biết đó ở đâu<br>Trai gái A tu la<br>Và quyến thuộc của chúng<br>Lúc đánh cãi, dạo chơi<br>Ngửi hương đều biết được.<br>Đồng trống, chỗ hiểm trở<br>Sư tử, voi, hùm, sói<br>Bò rừng, trâu nước thảy<br>Ngửi hương biết chỗ ở.<br>Nếu có người nghén chửa<br>Chưa rõ trai hay gái<br>Không căn và phi nhơn<br>Ngửi mùi đều biết được.<br>Do vì sức ngửi mùi<br>Biết người mới nghén chửa<br>Thành tựu hay chẳng thành<br>An vui đẻ con phước<br>Do vì sức ngửi mùi<br>Biết tâm niệm trai, gái<br>Lòng nhiễm dục ngu, hờn<br>Cũng biết người tu hành<br>Các phục tàng trong đất<br>Vàng, bạc, các trân bảo<br>Đồ đồng chỗ đựng chứa<br>Nghe nói đều biết được<br>Các thứ chuỗi ngọc báu<br>Không ai biết giá mấy<br>Ngửi mùi biết mắc rẻ<br>Chỗ sản xuất ở đâu.<br>Các thứ hoa trên trời<br>Mạn đà, Mạn thù sa<br>Cây Ba lợi chất đa<br>Ngửi mùi đều biết được.<br>Các cung điện trên trời<br>Thượng, trung, hạ sai khác<br>Các hoa báu trang nghiêm<br>Ngửi hương đều biết được.<br>Thắng điện vườn rừng trời<br>Các nhà Diệu pháp Đường<br>Ở trong đó vui chơi<br>Ngửi mùi đều biết được.<br>Các trời hoặc nghe pháp<br>Hoặc lúc hưởng ngũ dục<br>Lại, qua, đi, ngồi, nằm<br>Ngửi mùi đều biết được.<br>Thiên nữ mặc y phục<br>Hoa hương tốt trang nghiêm<br>Lúc quanh khắp dạo chơi<br>Ngửi mùi đều biết được.<br>Lần lượt lên như thế<br>Nhẫn đến trời Phạm Thế<br>Nhập thiền cùng xuất thiền<br>Ngửi mùi đều biết được.<br>Trời Quang Âm, Biến Tịnh<br>Nhẫn đến nơi Hữu Đảnh<br>Mới sanh và lui chết<br>Ngửi hương đều biết được.<br>Các hàng Tỳ kheo chúng<br>Nơi pháp thường tinh tấn<br>Hoặc ngồi hoặc kinh hành<br>Và đọc tụng kinh điển<br>Hoặc ở dưới rừng cây<br>Chuyên ròng mà ngồi thiền<br>Người trì kinh ngửi mùi<br>Đều biết ở tại đâu.<br>Bồ tát chí bền chắc<br>Ngồi thiền hoặc đọc tụng<br>Hoặc vì người nói pháp<br>Ngửi mùi đều biết được.<br>Nơi nơi chỗ Thế Tôn<br>Được mọi người cung kính<br>Thương chúng mà nói pháp<br>Ngửi mùi đều biết được.<br>Chúng sanh ở trước Phật<br>Nghe kinh đều mừng vui<br>Đúng pháp mà tu hành<br>Ngửi mùi đều biết được.<br>Dầu chưa được vô lậu<br>Pháp sanh tỷ Bồ Tát<br>Mà người trì kinh đây<br>Trước được tướng mũi này.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: nhờ ngửi mùi, người trì kinh biết chỗ ở của vua chúa, bảo vật, chúng sinh nơi núi biển, A tu la, thú rừng; biết thai nhi trai hay gái, biết tâm niệm nhiễm dục hay tu hành, biết kho báu trong đất; biết cung điện, sinh hoạt của chư thiên, lúc nhập thiền xuất thiền, biết Tỳ kheo, Bồ Tát đang tu, chư Phật đang nói pháp. Dù chưa được mũi vô lậu của Bồ Tát, người trì kinh đã được tướng mũi như thế.
+
+### Đoạn 7
+
+<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
 <p class="viet">Lại nữa Thường Tinh Tấn! Nếu có Thiện nam tử, cùng Thiện nữ nhơn thọ trì kinh này, hoặc đọc, hoặc tụng, hoặc giải nói, hoặc biên chép, được 1200 thiệt công đức.</p>
 <p class="viet">Những món hoặc tốt, hoặc xấu, hoặc ngon, hoặc dở và các vật đắng chát, ở trên lưỡi của người đó, đều biến thành vị ngon như vị cam lồ trên trời không món nào là chẳng ngon. Nếu được Thiệt căn đó ở trong đại chúng nói pháp có chỗ diễn ra tiếng sâu mầu có thể vào tâm chúng, đều làm cho vui mừng sướng thích.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 49b15-b20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-19-phap-su-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<p class="viet">Lại các vị Thiên tử, Thiên nữ, các trời Thích, Phạm, nghe tiếng tăm thâm diệu này diễn nói ngôn luân thứ đệ, thảy đều đến nghe. Và các hàng Long, Long nữ, Dạ xoa, Dạ xoa nữ, Càn thát bà, Càn thát bà nữ, A tu la, A tu la nữ, Ca lầu la, Ca lầu la nữ, Khẩn na la, Khẩn na la nữ, Ma hầu la dà, Ma hầu la dà nữ, vì để nghe pháp mà đều gần gũi cung kính cúng dường.</p>
+<p class="viet">Và Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di, quốc vương, vương tử, quần thần, quyến thuộc, tiểu Chuyển luân vương, Đại Chuyển luân vương, bảy báu, nghìn người con, cùng quyến thuộc trong ngoài, ngồi cung điện đồng đến nghe pháp.</p>
+<p class="viet">Vì vị Bồ tát này khéo nói pháp, nên hàng Bà la môn, cư sĩ, nhân dân trong nước trọn đời theo hầu cúng dường. Lại các Thanh văn, Bích chi Phật, Bồ tát các Đức Phật thường ưa thấy người đó, người đó ở chỗ nào, các Đức Phật đều xoay về phía đó nói pháp, người đó đều hay thọ trì tất cả Phật pháp, lại có thể nói ra tiếng pháp sâu mầu.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
 
-"Ngon, dở, đắng chát lên lưỡi đều thành vị cam lồ" - có thể hiểu như một tâm không còn phân biệt ưa ghét trước cảm thọ, điều mà kinh Tạp A-hàm gọi là tu căn: gặp cảnh vừa ý, không vừa ý mà tâm vẫn an trú xả ([SA 282, Kinh Chư Căn Tu](/blog/sa282-kinh-chu-can-tu/)). Nửa sau nói về lời nói: tiếng sâu mầu "vào được lòng người" - không phải nhờ thần lực, mà vì lời nói xuất phát từ tâm đã lắng sạch.
+Với một nghìn hai trăm công đức nơi lưỡi, mọi vị tốt xấu, đắng chát trên lưỡi người ấy đều thành vị cam lồ. Khi nói pháp, tiếng sâu mầu vào tâm đại chúng khiến vui mừng; chư thiên, tám bộ chúng cả nam lẫn nữ, bốn chúng, vua chúa, Chuyển luân vương cùng quyến thuộc đều đến nghe, cúng dường; Bà la môn, cư sĩ trọn đời theo hầu. Thanh văn, Bích chi Phật, Bồ Tát, chư Phật thường ưa thấy người ấy, chư Phật hướng về phía người ấy nói pháp; người ấy thọ trì được tất cả Phật pháp và nói ra tiếng pháp sâu mầu.
 
-## Ý căn thanh tịnh
+### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Lời đời đều thuận chánh pháp - T262 phẩm 19 - T262 phẩm 19</div><div class="kinh-body">
-<p class="han">復次，常精進！若善男子、善女人，如來滅後、受持是經，若讀、若誦、若解說、若書寫，得千二百意功德。以是清淨意根，乃至聞一偈一句，通達無量無邊之義，解是義已，能演說一句一偈至於一月、四月乃至一歲，諸所說法，隨其義趣，皆與實相不相違背。若說俗間經書、治世語言、資生業等，皆順正法。三千大千世界六趣眾生，心之所行、心所動作、心所戲論，皆悉知之。雖未得無漏智慧，而其意根、清淨如此。是人有所思惟、籌量、言說，皆是佛法，無不真實，亦是先佛經中所說。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, thường tinh tiến! Nhược thiện nam tử, thiện nữ nhân, Như Lai diệt hậu, thọ trì thị kinh, nhược độc, nhược tụng, nhược giải thuyết, nhược thư tả, đắc thiên nhị bách ý công đức. Dĩ thị thanh tịnh ý căn, nãi chí văn nhất kệ nhất cú, thông đạt vô lượng vô biên chi nghĩa, giải thị nghĩa dĩ, năng diễn thuyết nhất cú nhất kệ chí ư nhất nguyệt, tứ nguyệt nãi chí nhất tuế, chư sở thuyết pháp, tùy kỳ nghĩa thú, giai dữ thật tướng bất tướng vi bối. Nhược thuyết tục gian kinh thư, trị thế ngữ ngôn, tư sinh nghiệp đẳng, giai thuận chính pháp. Tam thiên đại thiên thế giới lục thú chúng sinh, tâm chi sở hành, tâm sở động tác, tâm sở hí luận, giai tất tri chi. Tuy vị đắc vô lậu trí tuệ, nhi kỳ ý căn, thanh tịnh như thử. Thị nhân hữu sở tư duy, trù lượng, ngôn thuyết, giai thị Phật pháp, vô bất chân thật, diệc thị tiên Phật kinh trung sở thuyết.</p>
+<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Khi đó, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Người đó lưỡi thanh tịnh<br>Trọn không thọ vị xấu<br>Người đó ăn uống chi<br>Đều biến thành cam lồ.<br>Dùng tiếng hay thâm tịnh<br>Ở trong chúng nói pháp<br>Đem các nhân duyên dụ<br>Dẫn dắt lòng chúng sanh<br>Người nghe đều vui mừng<br>Bày đồ cúng dường tốt.<br>Các trời, rồng, Dạ xoa<br>Cùng A tu la thảy<br>Đều dùng lòng cung kính<br>Mà đồng đến nghe pháp<br>Người nói kinh pháp đó<br>Nếu muốn dùng tiếng mầu<br>Khắp cùng cõi Tam thiên<br>Tuỳ ý liền được đến.<br>Đại Tiểu Chuyển luân vương<br>Và nghìn con quyến thuộc<br>Chấp tay lòng cung kính<br>Thường đến nghe thọ pháp,<br>Các trời, rồng, Dạ xoa<br>La sát, Tỳ xá xà<br>Cũng dùng lòng vui mừng<br>Thường ưa đến cúng dường,<br>Phạm Thiên vương, Ma vương,<br>Tự Tại, Đại Tự Tại<br>Các chúng trời như thế<br>Thường đến chỗ người đó.<br>Các Phật cùng đệ tử<br>Nghe người nói tiếng pháp<br>Thương nhớ giữ gìn cho<br>Hoặc lúc vì hiện thân.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: lưỡi thanh tịnh không thọ vị xấu, ăn uống gì cũng thành cam lồ; dùng tiếng hay, nhân duyên và thí dụ dẫn dắt chúng sinh; muốn tiếng vang khắp tam thiên thì tùy ý được; vua chúa, trời rồng, Phạm Thiên, Ma vương thường đến; chư Phật và đệ tử thương nhớ giữ gìn, có lúc hiện thân.
+
+### Đoạn 9
+
+<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Lại nữa, Thường Tinh Tấn! Nếu có Thiện nam tử cùng Thiện nữ nhơn thọ trì, hoặc đọc, hoặc tụng, hoặc giải nói, hoặc biên chép được 800 thân công đức, được thân thanh tịnh như lưu ly sạch chúng sanh ưa thấy. Vì thân đó trong sạch nên chúng sanh trong cõi Tam thiên Đại thiên, lúc sanh lúc chết, trên dưới, tốt xấu, sanh chỗ lành, chỗ dữ,… đều hiện rõ trong đó.</p>
+<p class="viet">Và núi Thiết Vi, núi Đại Thiết Vi, núi Di Lâu, núi Đại Di Lâu,… các núi cùng chúng sanh ở trong đó đều hiện rõ trong thân, dưới đến địa ngục A Tỳ, trên đến trời Hữu Đảnh cảnh vật cùng chúng sanh đều hiện rõ trong thân. Hoặc là Thanh văn, Duyên giác, Bồ tát cùng chư Phật nói pháp đều hiện sắc tượng ở trong thân.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Với tám trăm công đức nơi thân, người ấy được thân thanh tịnh như lưu ly sạch, chúng sinh ưa thấy. Trong thân ấy hiện rõ chúng sinh cõi tam thiên lúc sinh lúc chết, tốt xấu, chỗ lành chỗ dữ; các núi, từ địa ngục A Tỳ đến trời Hữu Đảnh; cùng Thanh văn, Duyên giác, Bồ Tát và chư Phật nói pháp.
+
+### Đoạn 10
+
+<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng.</p>
+<p class="viet">Nếu người trì Pháp Hoa<br>Thân thể rất thanh tịnh<br>Như lưu ly sạch kia<br>Chúng sanh đều ưa thấy.<br>Lại như gương sáng sạch<br>Đều thấy các sắc tượng<br>Bồ tát nơi tịnh thân<br>Thấy cả vật trong đời<br>Chỉ riêng mình thấy rõ<br>Người khác không thấy được,<br>Trong cõi nước Tam thiên<br>Tất cả các chúng sanh<br>Trời, người, A tu la<br>Địa ngục, quỷ, súc sanh<br>Các sắc tượng như thế<br>Đều hiện rõ trong thân.<br>Cung điện của các trời<br>Nhẫn đến trời Hữu Đảnh<br>Núi Thiết Vi, Di Lâu<br>Núi Ma Ha Di Lâu<br>Các biển nước lớn thảy<br>Đều hiện ở trong thân.<br>Các Phật cùng Thanh văn<br>Phật tử Bồ tát thảy<br>Hoặc riêng, hoặc tại chúng<br>Nói pháp thảy đều hiện.<br>Dầu chưa được diệu thân<br>Pháp tánh sạch các lậu<br>Dùng thân thanh tịnh thường<br>Tất cả hiện trong đó.</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: thân như lưu ly, như gương sáng hiện mọi sắc tượng, chỉ riêng mình thấy rõ: trời, người, A tu la, ba đường ác, cung trời, núi biển, chư Phật và Bồ Tát nói pháp. Dù chưa được diệu thân pháp tánh vô lậu, dùng thân thanh tịnh thường mà tất cả đều hiện trong đó.
+
+### Đoạn 11
+
+<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
 <p class="viet">Lại nữa Thường Tinh Tấn! Sau khi Đức Như Lai diệt độ, nếu có người Thiện nam tử cùng Thiện nữ nhơn thọ trì kinh này, hoặc đọc, hoặc tụng, hoặc giải nói, hoặc biên chép, thời được 1200 ý công đức.</p>
 <p class="viet">Dùng Ý căn thanh tịnh đó nhẫn đến nghe một kệ, một câu, suốt thấu vô lượng, vô biên nghĩa, hiểu nghĩa đó rồi, có thể diễn nói một câu, một kệ đến một tháng, bốn tháng nhẫn đến một năm. Các pháp nói ra tùy nghĩa thú kia đều thật tướng chẳng trái nhau.</p>
 <p class="viet">Nếu nói kinh sách trong đời, lời lẽ trị thế, nghề nghiệp nuôi sống,… đều thuận Chánh pháp. Sáu đường chúng sanh trong cõi Tam thiên Đại thiên, lòng nghĩ, tưởng, lòng động tác, lòng hý luận, thảy đều biết đó.</p>
 <p class="viet">Dầu chưa được trí huệ vô lậu mà Ý căn thanh tịnh như thế, người đó có suy nghĩ, tánh lường, nói năng những chi thời đều là Phật pháp cả, không có gì là chẳng chân thật, cũng là lời trong kinh của các Phật thuở trước nói.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 50a18-a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-19-phap-su-cong-duc/" target="_blank" rel="noopener">bản gốc</a>)</span>
-</div></div>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
 
-Đoạn quý nhất của phẩm: người ý căn thanh tịnh nói "sách vở đời, lời lẽ trị thế, nghề nghiệp nuôi sống" thảy đều thuận chánh pháp, và nói gì cũng không trái thật tướng. Không cần rời đời mới có Pháp: một tâm sáng suốt thì công việc hằng ngày cũng là đạo. Kinh Pali phân tích sáu căn - sáu trần - sáu thức trong [MN 148, Kinh Sáu Sáu](/blog/mn148-kinh-sau-sau-chachakka/) (tương đương [SA 304](/blog/sa304-kinh-luc-luc/)) và chỉ ra rằng không căn nào là "ta"; thấy như vậy thì sáu căn tự trong sạch.
+Với một nghìn hai trăm công đức nơi ý, sau khi Như Lai diệt độ, người thọ trì kinh chỉ nghe một kệ một câu mà thấu suốt vô lượng nghĩa, có thể diễn nói một câu một kệ suốt tháng, bốn tháng đến một năm, đều hợp thật tướng. Dù nói sách đời, việc trị thế, nghề nuôi sống cũng đều thuận Chánh pháp; biết tâm niệm của chúng sinh sáu đường. Dù chưa được trí vô lậu, những gì người ấy suy nghĩ, nói năng đều là Phật pháp, chân thật, hợp với lời chư Phật thuở trước.
+
+### Đoạn 12
+
+<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Trí Tịnh dịch, phẩm 19</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn muốn tuyên lại nghĩa trên mà nói kệ rằng:</p>
+<p class="viet">Ý người đó thanh tịnh<br>Sáng lanh không đục nhơ<br>Dùng Ý căn tốt đó<br>Biết pháp: thượng, trung, hạ<br>Nhẫn đến nghe một kệ<br>Thông đạt vô lượng nghĩa<br>Thứ đệ nói đúng pháp<br>Tháng, bốn tháng, đến năm.<br>Trong ngoài của cõi này<br>Tất cả các chúng sanh<br>Hoặc trời, rồng và người<br>Dạ xoa, quỷ, thần thảy<br>Kia ở trong sáu đường<br>Nghĩ tưởng bao nhiêu đều<br>Phước báo trì Pháp Hoa<br>Đồng thời thảy đều biết.<br>Vô số Phật mười phương<br>Trăm phước tướng trang nghiêm<br>Vì chúng sanh nói pháp<br>Đều nghe hay thọ trì.<br>Suy gẫm vô lượng nghĩa<br>Nói pháp cũng vô lượng<br>Sau trước chẳng quên lộn<br>Bởi thọ trì Pháp Hoa<br>Trọn biết các pháp tướng<br>Theo nghĩa rõ thứ đệ.<br>Suốt danh tự ngữ ngôn<br>Như chỗ biết diễn nói.<br>Người đó có nói ra<br>Là pháp của Phật trước<br>Vì diễn nói pháp này<br>Ở trong chúng không sợ.<br>Người trì kinh Pháp Hoa<br>Ý căn tịnh như thế<br>Dầu chưa được vô lậu<br>Trước có tướng dường ấy.<br>Người đó trì kinh này<br>An trụ bậc hy hữu<br>Được tất cả chúng sanh<br>Vui mừng mà mến kính.<br>Hay dùng nghìn muôn ức<br>Lời lẽ rất hay khéo<br>Phân biệt mà nói pháp<br>Bởi trì kinh Pháp Hoa.</p>
+<p class="viet">NAM MÔ PHÁP HOA HỘI THƯỢNG PHẬT BỒ TÁT MA HA TÁT</p>
+<span class="kinh-cite">Việt: HT. Thích Trí Tịnh dịch, phẩm 19; trích nguyên văn trọn đoạn</span></div></div>
+
+Kệ tụng nhắc lại: ý căn sáng sạch biết pháp thượng, trung, hạ; nghe một kệ thông đạt vô lượng nghĩa, nói đúng thứ lớp; biết tâm tưởng chúng sinh sáu đường; nghe và thọ trì pháp của vô số Đức Phật mười phương, trước sau không quên lộn; những gì nói ra đều là pháp của Phật trước, ở giữa chúng không sợ. Người trì kinh Pháp Hoa an trụ bậc hy hữu, được chúng sinh vui mừng kính mến, dùng nghìn muôn ức lời khéo phân biệt nói pháp.
 
 ## Ý nghĩa
 
