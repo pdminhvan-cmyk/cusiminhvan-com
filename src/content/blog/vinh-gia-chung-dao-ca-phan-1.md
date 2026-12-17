@@ -47,7 +47,7 @@ Phần này gồm thi ca 1 đến 10 theo cách chia của bản Việt. Mỗi t
 <p class="viet">Nó hiện hữu với thời gian vô tận</p>
 <p class="viet">Gọi tam độc thực tánh không hề độc</p>
 <p class="viet">Ví như bọt bèo, sanh diệt huyễn hư</p>
-<p class="viet">Hể u mê thì tam độc hoành hành</p>
+<p class="viet">Hễ u mê thì tam độc hoành hành</p>
 <p class="viet">Bằng tỉnh thức, không sao tìm được chúng.</p>
 <span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
@@ -58,7 +58,7 @@ Thi ca mở đầu nêu chân dung bậc tuyệt học vô vi nhàn đạo: khô
 <div class="kinh"><div class="kinh-head">Thi ca 2 - Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Chứng "thật tướng" thấy rõ cõi đời "vô tướng"</p>
 <p class="viet">VÔ TƯỚNG đồng với "vạn pháp giai không"</p>
-<p class="viet">Tướng "PHÁP", "NHƠN" mà còn chẵng có gì!</p>
+<p class="viet">Tướng "PHÁP", "NHƠN" mà còn chẳng có gì!</p>
 <p class="viet">A tỳ nghiệp vì gì mà hiện hữu</p>
 <p class="viet">Đấy lẽ thật, đây lời nói thật</p>
 <p class="viet">Nói cho mình và hy vọng đến với ai kia</p>
@@ -224,13 +224,13 @@ Người tu chấp nhận đi một mình trên đường đạo, vui theo nhị
 <p class="viet">Nó hiện hữu với thời gian vô tận</p>
 <p class="viet">Gọi tam độc thực tánh không hề độc</p>
 <p class="viet">Ví như bọt bèo, sanh diệt huyễn hư</p>
-<p class="viet">Hể u mê thì tam độc hoành hành</p>
+<p class="viet">Hễ u mê thì tam độc hoành hành</p>
 <p class="viet">Bằng tỉnh thức, không sao tìm được chúng.</p>
 </div></div>
 <div class="kinh"><div class="kinh-head">Thi ca 2 - Hòa thượng Thích Từ Thông dịch</div><div class="kinh-body">
 <p class="viet">Chứng "thật tướng" thấy rõ cõi đời "vô tướng"</p>
 <p class="viet">VÔ TƯỚNG đồng với "vạn pháp giai không"</p>
-<p class="viet">Tướng "PHÁP", "NHƠN" mà còn chẵng có gì!</p>
+<p class="viet">Tướng "PHÁP", "NHƠN" mà còn chẳng có gì!</p>
 <p class="viet">A tỳ nghiệp vì gì mà hiện hữu</p>
 <p class="viet">Đấy lẽ thật, đây lời nói thật</p>
 <p class="viet">Nói cho mình và hy vọng đến với ai kia</p>

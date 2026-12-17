@@ -116,7 +116,7 @@ Dù mặt trăng có nóng, mặt trời có lạnh, ma quân cũng không xuyê
 <p class="viet">Voi vĩ đại, không đi đường ngoằn ngoèo của thỏ</p>
 <p class="viet">Đại ngộ rồi, không câu chấp những nhỏ nhen</p>
 <p class="viet">Nhìn trời xanh, qua ống, thấy được bao nhiêu trời?</p>
-<p class="viet">Chưa hiễu rõ, tôi sẽ vì chư quân mà chỉ rõ.</p>
+<p class="viet">Chưa hiểu rõ, tôi sẽ vì chư quân mà chỉ rõ.</p>
 <span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
 
 Voi lớn không đi đường ngoằn ngoèo của thỏ, người đại ngộ không câu chấp điều nhỏ nhen. Nhìn trời qua ống thì thấy được bao nhiêu; ai chưa hiểu rõ, người nói sẽ vì mà chỉ rõ.
@@ -197,7 +197,7 @@ Voi lớn không đi đường ngoằn ngoèo của thỏ, người đại ngộ
 <p class="viet">Voi vĩ đại, không đi đường ngoằn ngoèo của thỏ</p>
 <p class="viet">Đại ngộ rồi, không câu chấp những nhỏ nhen</p>
 <p class="viet">Nhìn trời xanh, qua ống, thấy được bao nhiêu trời?</p>
-<p class="viet">Chưa hiễu rõ, tôi sẽ vì chư quân mà chỉ rõ.</p>
+<p class="viet">Chưa hiểu rõ, tôi sẽ vì chư quân mà chỉ rõ.</p>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

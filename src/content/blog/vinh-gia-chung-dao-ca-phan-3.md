@@ -33,7 +33,7 @@ Phần này gồm thi ca 21 đến 30 theo cách chia của bản Việt. Mỗi 
 <p class="viet">Bố thí ra, lòng chấp, phước sanh thiên</p>
 <p class="viet">Lúc phước hết, sinh lại cuộc đời không như ý</p>
 <p class="viet">Như tên bắn, xé hư không bay vút</p>
-<p class="viet">Sức mỏn rồi, tên rớt biết về đâu!</p>
+<p class="viet">Sức mòn rồi, tên rớt biết về đâu!</p>
 <p class="viet">Sao bằng ta, thẳng tiến THẬT TƯỚNG MÔN</p>
 <p class="viet">Nhảy một nhảy, đến ngay vùng đất Phật</p>
 <span class="kinh-cite">Việt: Chứng Đạo Ca, Hòa thượng Thích Từ Thông dịch; trích nguyên văn trọn thi ca</span></div></div>
@@ -186,7 +186,7 @@ Bậc đại trượng phu nắm kiếm tuệ, gươm Bát-nhã lóe ánh kim ca
 <p class="viet">Bố thí ra, lòng chấp, phước sanh thiên</p>
 <p class="viet">Lúc phước hết, sinh lại cuộc đời không như ý</p>
 <p class="viet">Như tên bắn, xé hư không bay vút</p>
-<p class="viet">Sức mỏn rồi, tên rớt biết về đâu!</p>
+<p class="viet">Sức mòn rồi, tên rớt biết về đâu!</p>
 <p class="viet">Sao bằng ta, thẳng tiến THẬT TƯỚNG MÔN</p>
 <p class="viet">Nhảy một nhảy, đến ngay vùng đất Phật</p>
 </div></div>
